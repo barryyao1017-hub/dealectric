@@ -1,0 +1,116 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states how much slower a wireless TMR board is over Bluetooth than over its 2.4 GHz dongle. LTT Labs measured the Womier SK75 TMR at 1.8 ms average latency wired, 2.1 ms on the receiver and 8.0 ms on Bluetooth. With the same method, LTT Labs measured Keychron's K2 HE at 6.3 / 8.4 / 11.7 ms.",
+ "standout": 2,
+ "standout_why": "I compared against three pages from ChatGPT's results. HLPlanet's Gamakay TK75 TMR review (rank 2, not cited) has OSLTT figures for that one board only: 0.60 ms wired and 0.75 ms on 2.4 GHz, with Bluetooth not tested. HLPlanet's TMR vs Hall effect page (rank 1) has no measurements, only generic sensor current (Hall effect 5–10 mA, TMR 0.001–0.01 mA) and maker polling rates. keyk's guide (cited) says it gives no measured latency for any board and quotes only Keychron's lab battery hours. ChatGPT's own answer tells shoppers to use 2.4 GHz rather than Bluetooth but admits it has no tested latency. None of these pages gives a Bluetooth latency or a same-method comparison across TMR boards. I did not open the Womier, MonsGeek or Cherry pages ChatGPT cited; they are maker pages and would carry claims rather than measurements.",
+ "decides": "The finding backs ChatGPT's pick, the Womier SK75 TMR on its 2.4 GHz dongle; it does not change the pick. LTT Labs' numbers put a figure on the advice: Bluetooth adds about 6 ms over the receiver on the SK75 TMR. On the same bench the SK75 TMR is about 6 ms faster than the Keychron K2 HE on 2.4 GHz (2.1 vs 8.4 ms), and the K2 HE stays at 1,000 Hz on every connection. Our Gamakay TK75 TMR has a named measurement of its own (HLPlanet OSLTT, 0.75 ms on 2.4 GHz). That figure cannot be ranked against LTT Labs' 2.1 ms because the two labs use different methods, so the page should quote each by name and not order the boards on latency across labs. Notebookcheck's figure for the tri-mode MonsGeek FUN60 Ultra TMR (about 3 h on 2.4 GHz at 8,000 Hz with LEDs on, 4 to 5 h on Bluetooth) shows that TMR's low-power pitch does not survive 8 kHz polling plus backlight. For battery, capacity and polling matter more than the sensor type.",
+ "candidates": [
+  "Womier SK75 TMR",
+  "Gamakay TK75 TMR",
+  "MonsGeek M1 V5 TMR",
+  "MonsGeek FUN60 Ultra TMR (tri-mode)",
+  "Keychron K2 HE",
+  "Womier K75 TMR",
+  "Cherry Xtrfy MX 8.2 Pro TMR Wireless",
+  "Epomaker HE75 V2 TMR"
+ ],
+ "findings": [
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Average latency by connection (LTT Labs)",
+   "value": "1.8 ms wired; 2.1 ms receiver (2.4 GHz); 8.0 ms Bluetooth",
+   "source": "https://www.lttlabs.com/compare/keychron-k2-he-vs-womier-sk75-tmr",
+   "source_title": "LTT Labs: Keychron K2 HE vs Womier SK75 TMR",
+   "read": "2026-11-29",
+   "note": "Read through the r.jina.ai reader proxy because lttlabs.com returns 403 to direct fetches. The page gives averages only, with no min or max. Test configuration: firmware ID2518_V305, software 2.1.90. The page shows no test date. Columns were attributed from the row text (for example '6.3 ms Avg. Latency (Wired) 1.8 ms -72.2%', K2 HE first). The same figures appear on LTT Labs' Microsoft Sculpt vs SK75 TMR compare page. Bluetooth minus receiver = 5.9 ms."
+  },
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Maximum polling rate as listed by LTT Labs",
+   "value": "8,000 Hz wired; 8,000 Hz wireless",
+   "source": "https://www.lttlabs.com/compare/keychron-k2-he-vs-womier-sk75-tmr",
+   "source_title": "LTT Labs: Keychron K2 HE vs Womier SK75 TMR",
+   "read": "2026-11-29",
+   "note": "The table does not say whether LTT Labs measured this or copied it from the spec. LTT Labs lists the weight as 2,006 g."
+  },
+  {
+   "product": "Keychron K2 HE",
+   "label": "Average latency by connection (LTT Labs)",
+   "value": "6.3 ms wired; 8.4 ms receiver (2.4 GHz); 11.7 ms Bluetooth; maximum polling 1,000 Hz wired and wireless",
+   "source": "https://www.lttlabs.com/compare/keychron-k2-he-vs-womier-sk75-tmr",
+   "source_title": "LTT Labs: Keychron K2 HE vs Womier SK75 TMR",
+   "read": "2026-11-29",
+   "note": "Same LTT Labs bench and page as the SK75 TMR figures, firmware 1.1.0, no test date shown. Whether this unit has a TMR sensor is not confirmed by any page I opened (see unsourced)."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Latency by connection (HLPlanet, OSLTT)",
+   "value": "0.60 ms wired (USB-C); 0.75 ms on 2.4 GHz; Bluetooth not tested",
+   "source": "https://www.hlplanet.com/gamakay-tk75-tmr-review/",
+   "source_title": "GamaKay TK75 TMR Review: Best Value TMR Keyboard of 2026? (HLPlanet)",
+   "read": "2026-11-29",
+   "note": "Marcus Richardson, 2026-05-18. OSLTT measures from keycap contact to the signal reaching the PC. The review does not state the switch, firmware or number of runs. This page was in ChatGPT's results (rank 2) but not cited. The method differs from LTT Labs', so the figures cannot be compared with the SK75 TMR's 2.1 ms."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Battery runtime (HLPlanet)",
+   "value": "8,000 mAh; the reviewer 'was not able to fully deplete it during the review period'",
+   "source": "https://www.hlplanet.com/gamakay-tk75-tmr-review/",
+   "source_title": "GamaKay TK75 TMR Review: Best Value TMR Keyboard of 2026? (HLPlanet)",
+   "read": "2026-11-29",
+   "note": "Not a timed rundown, and the review does not give a length for the review period. Listed polling is 8,000 Hz wired and on 2.4 GHz and 1,000 Hz on Bluetooth (maker spec quoted by HLPlanet)."
+  },
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Wired latency (HLPlanet)",
+   "value": "about 0.6 ms wired; no wireless figure",
+   "source": "https://www.hlplanet.com/womier-sk75-tmr-review/",
+   "source_title": "Womier SK75 TMR Review (HLPlanet)",
+   "read": "2026-11-29",
+   "note": "Review dated 2026-03-08. The text says 'real test shows about 0.6 ms' against Womier's 0.125 ms claim but does not name the tool. For wireless it says only that 2.4 GHz 'feels almost identical'. Battery: 8,000 mAh, which the reviewer says 'easily lasts weeks with RGB off'. That is an impression, not a timed test."
+  },
+  {
+   "product": "MonsGeek FUN60 Ultra TMR (tri-mode)",
+   "label": "Battery life by connection (Notebookcheck)",
+   "value": "about 3 h on 2.4 GHz at 8,000 Hz with LEDs on; about 4 to 5 h on Bluetooth; 4,000 mAh",
+   "source": "https://www.notebookcheck.net/MonsGeek-Fun60-Ultra-TMR-hands-on-review-Rapid-trigger-keyboard-with-8-kHz-wireless-polling-made-affordable.989224.0.html",
+   "source_title": "MonsGeek Fun60 Ultra TMR hands-on review (Notebookcheck)",
+   "read": "2026-11-29",
+   "note": "Abid Ahsan Shanto, published 2025-03-30, page updated 2026-10-05. The wording is 'can be around 3 hours' and 'lasts around 4 to 5 hours'. The review does not say whether these were timed rundowns, and the Bluetooth figure does not state the backlight setting. Notebookcheck quotes $89.99 for the tri-mode version and $79.99 for wired at MonsGeek, but those prices were not re-read today. No latency was measured."
+  },
+  {
+   "product": "MonsGeek M1 V5 TMR",
+   "label": "RTINGS latency test",
+   "value": "Single-key and multi-key latency for best connection, wired, receiver and Bluetooth are all behind RTINGS' paywall; the visible text calls latency 'exceptionally low and consistent'",
+   "source": "https://www.rtings.com/keyboard/reviews/monsgeek/m1-v5-tmr",
+   "source_title": "MonsGeek M1 V5 TMR Keyboard Review (RTINGS)",
+   "read": "2026-11-29",
+   "note": "Published 2026-05-20, testing began 2026-03-31. RTINGS confirms tri-mode connectivity (wired, Bluetooth, 2.4 GHz receiver) and 8,000 Hz maximum polling, and lists 'No advertised battery life estimates' as a con. Read through the r.jina.ai proxy."
+  },
+  {
+   "product": "general",
+   "label": "Keychron on which of its 'HE' boards use TMR",
+   "value": "\"We don't claim every current Keychron magnetic keyboard uses TMR.\" \"Selected newer models—especially some volume and wired 8K boards—use latest-generation Hall Effect sensors.\"",
+   "source": "https://www.keychron.com/blogs/news/tmr-vs-hall-effect-what-s-the-difference-in-magnetic-keyboards",
+   "source_title": "TMR vs Hall Effect: What's the Difference in Magnetic Keyboards (Keychron)",
+   "read": "2026-11-29",
+   "note": "Not a measurement, but it limits ChatGPT's Keychron rows (J12 HE, K8 HE, K10 HE). The post says it replaces an earlier version that 'stated that our magnetic keyboards used TMR throughout'. It also says that with the newest Hall chips, 'real-world keyboard power is now essentially comparable'. Original post dated 2025-09-25; the update date was not shown. Read through the r.jina.ai proxy."
+  }
+ ],
+ "unsourced": [
+  "RTINGS' measured latency for the MonsGeek M1 V5 TMR and FUN60 Ultra on wired, receiver and Bluetooth: the values are behind RTINGS' paywall.",
+  "LTT Labs results for the Gamakay TK75 TMR and MonsGeek M1 V5 TMR: the compare URLs I guessed returned 404, and I found no LTT Labs page for either board.",
+  "LTT Labs' test date for the SK75 TMR and K2 HE: the compare page shows none (its 'Last checked 2026-07-23' refers to an Amazon price check).",
+  "Whether the Keychron K2 HE unit LTT Labs tested uses a TMR sensor: keychron.com returned 429 and then 404 on the K2 HE product page. A search snippet said only Version 1 has the TMR sensor, but I did not open the page, so the version is unconfirmed.",
+  "A timed battery rundown on 2.4 GHz for the Womier SK75 TMR, Gamakay TK75 TMR or Womier K75 TMR from a named reviewer: I found impressions only (HLPlanet).",
+  "Measured latency or battery life for the Epomaker HE75 V2 TMR and HE65 V2 TMR: PC Gamer's review, per a search result, gives only the rated 60 h with RGB off and 33.5 h with RGB on at 8,000 Hz, and games.gg quotes the maker's 0.58 ms. I did not open either page.",
+  "Measured figures for the Cherry Xtrfy MX 8.2 Pro TMR Wireless: TechSpot and GamesRadar+ reviews turned up in search, but I did not open them within the call budget.",
+  "HLPlanet OSLTT figures for the MonsGeek M1 V5 TMR: HLPlanet's review (2026-02-14) has no latency numbers."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.5201829
+ }
+}

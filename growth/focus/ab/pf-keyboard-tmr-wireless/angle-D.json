@@ -1,0 +1,113 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Bluetooth itself limits polling: the Bluetooth SIG puts the shortest LE connection interval at 7.5 ms (about 133 Hz) before Core 6.2 and 375 µs (about 2,667 Hz) after it, so an '8,000 Hz' TMR keyboard reaches 8K only over its cable or 2.4 GHz dongle. Womier's 'Polling Rate(Wired/Wireless/Bluetooth): 8000Hz' cannot hold on Bluetooth.",
+ "standout": 2,
+ "standout_why": "Compared against keyk.com's TMR explainer (cited), HLPlanet's TMR vs Hall effect page, Cherry's press release (cited), Womier's SK75 TMR product page and K75 TMR blog post (both cited) and the MonsGeek URL (cited). Keyk gives one board's split ('125Hz over Bluetooth' on the Keychron K8 HE) but not the reason, and doesn't extend it to the TMR boards it lists. HLPlanet and keyk already cover TMR's lower current draw (HLPlanet: Hall 5-10 mA vs TMR 0.001-0.01 mA), so that is not new. Cherry says only that the MX 8.2 Pro 'runs wirelessly with an 8000 Hz polling rate', with no per-connection split. The cited Womier SK75 page says the opposite of the standard: 8000 Hz on Bluetooth. ChatGPT told the shopper to 'use the 2.4 GHz receiver, not Bluetooth' without saying why, and none of its pages give the Bluetooth SIG's interval limit.",
+ "decides": "It doesn't change which TMR boards are wireless. Every candidate has a 2.4 GHz dongle as well as Bluetooth. It does decide how the table states speed: '8K wireless' must be printed per connection (8,000 Hz on 2.4 GHz, 125 Hz on Bluetooth). Epomaker's spec tables say exactly that for the HE65 V2 TMR and HE75 V2 TMR. Womier's SK75 TMR spec line should not be quoted for Bluetooth. Our Gamakay TK75 TMR claims 8K only 'over USB-C and 2.4 GHz', which matches the standard. It keeps its place among the top picks (tri-mode, 8,000 mAh, $89.99 today), though Gamakay does not print a Bluetooth figure. A gamer who wants 8K without a cable needs the dongle, whatever the board.",
+ "candidates": [
+  "Gamakay TK75 TMR",
+  "Epomaker HE65 V2 TMR",
+  "Epomaker HE75 V2 TMR",
+  "Womier SK75 TMR",
+  "Womier K75 TMR",
+  "Cherry Xtrfy MX 8.2 Pro TMR Wireless"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Bluetooth LE minimum connection interval, before and after Core 6.2 (Shorter Connection Intervals)",
+   "value": "7.5 ms with 1.25 ms resolution before; 375 µs with 125 µs resolution in Core 6.2, and only when both devices support it",
+   "source": "https://www.bluetooth.com/bluetooth-core-6-2-feature-overview",
+   "source_title": "Bluetooth® Core 6.2 feature overview (Bluetooth SIG)",
+   "read": "2026-11-29",
+   "note": "SIG wording: 'the minimum interval was 7.5 ms with a 1.25 ms resolution'; SCI 'reduces the minimum interval to 375 µs, with 125 µs resolution'; 'If both peers advertise Shorter Interval support, new Link Layer PDUs may be used', otherwise 'the connection remains limited to Baseline Connection Interval Values.' Arithmetic, one report per interval: 1 / 7.5 ms = 133 Hz, 1 / 375 µs = 2,667 Hz. 8,000 Hz needs a 125 µs interval, one third of the Core 6.2 minimum."
+  },
+  {
+   "product": "general",
+   "label": "Practical HID polling ceiling with Bluetooth Core 6.2",
+   "value": "'over 2 kHz' in theory; 'between 1 and 2 kHz' in practice",
+   "source": "https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/whats-new-in-bluetooth-core-6-2-an-overview",
+   "source_title": "What's new in Bluetooth Core 6.2: An overview (Nordic Semiconductor, Joel Kauppo, 5 Nov 2025)",
+   "read": "2026-11-29",
+   "note": "Nordic (a Bluetooth chip maker): SCI 'extends the connection interval range to span from 375 µs to 4.0 s'; HID devices 'could, in practice, provide polling rates between 1 and 2 kHz.' Even the newest Bluetooth version stays well short of 8 kHz."
+  },
+  {
+   "product": "Epomaker HE75 V2 TMR",
+   "label": "Polling rate per connection (spec table)",
+   "value": "8,000 Hz on USB and 2.4 GHz; 125 Hz on Bluetooth",
+   "source": "https://epomaker.com/products/epomaker-he75-v2-tmr",
+   "source_title": "EPOMAKER HE75 V2 TMR (Epomaker US store)",
+   "read": "2026-11-29",
+   "note": "Spec line: '8000hz (USB/2.4Ghz) or 125hz (BT)'. The same page's headline says 'Bluetooth 5.0 with Up to 8000Hz Polling Rate', which conflicts with its own table; the table matches the Bluetooth limit. Tri-mode with a 2.4 GHz receiver; '8000mAh Battery (4000mAh*2)'. Store price $109.65 (list $129.00), in stock, read 2026-11-29 via storecheck. HWBusters (Robotronic, 2026-08-07) prints the same split, plus Epomaker's claimed '15ms Bluetooth' latency."
+  },
+  {
+   "product": "Epomaker HE65 V2 TMR",
+   "label": "Polling rate per connection and connection modes (spec table)",
+   "value": "8,000 Hz on USB and 2.4 GHz; 125 Hz on Bluetooth; tri-mode (2.4 GHz, Bluetooth, wired); 4,000 mAh",
+   "source": "https://epomaker.com/products/epomaker-he65-v2-tmr",
+   "source_title": "EPOMAKER HE65 V2 TMR (Epomaker US store)",
+   "read": "2026-11-29",
+   "note": "Spec lines: '2.4Ghz/Bluetooth/Wired', '8000hz (USB/2.4Ghz) or 125hz (Bluetooth)', '4000mAh Battery (2000mAh *2)'; box includes '1 2.4GHz Wireless Receiver'. This settles the research note that its connection modes were unread. Store price $59.99 (list $99.99), both colours in stock, read 2026-11-29 via storecheck. Epomaker's power claim: TMR is 'significantly more power-efficient, allowing you to enjoy high-performance gaming without constantly worrying about your battery' (no figure)."
+  },
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Maker's polling claim per connection",
+   "value": "'Polling Rate(Wired/Wireless/Bluetooth): 8000Hz'. The Bluetooth part is ruled out by the Bluetooth SIG's interval limit",
+   "source": "https://womierkeyboard.com/products/womier-sk75-tmr-magnetic-keyboard",
+   "source_title": "Womier SK75 TMR Rapid Trigger Magnetic Keyboard (Womier store)",
+   "read": "2026-11-29",
+   "note": "Read through the r.jina.ai reader because a direct fetch returned 429. Also: 'full 8000Hz in both wired and wireless'; 'Battery Capacity: 8000 mAh'; price $128.00 (compare-at $159.00); out of stock and backordered ('will ship as soon as it is back in stock'). The 8K figure is believable on 2.4 GHz but not on Bluetooth (see the SIG finding: 2,667 Hz at most even with Core 6.2)."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Polling rate per connection and connection modes",
+   "value": "Up to 8,000 Hz over USB-C and 2.4 GHz; Bluetooth also offered, with no Bluetooth rate stated; tri-mode; 8,000 mAh",
+   "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
+   "source_title": "GamaKay TK75 TMR 75% Mechanical Keyboard – 8K Polling Rate, Magnetic Switch (Gamakay store)",
+   "read": "2026-11-29",
+   "note": "Gamakay: 'USB-C and 2.4 GHz wireless support up to 8,000 Hz polling'; 'Bluetooth adds another connection option for everyday use'; 'Tri-mode wireless: Bluetooth, 2.4G, and wired'; 'Actual runtime varies with connection mode, polling rate, lighting, display settings and usage' (no hours given). Store price $89.99 (compare-at $159.99), all 8 variants (ANSI and ISO DE, Phoenix or Mercury V3) in stock, read 2026-11-29 via storecheck."
+  },
+  {
+   "product": "Womier K75 TMR",
+   "label": "Connection modes and battery",
+   "value": "Wired USB-C, 2.4 GHz and Bluetooth; 6,000 mAh (two 3,000 mAh cells)",
+   "source": "https://womierkeyboard.com/blogs/news/meet-womier-k75-tmr-wireless-magnetic-gaming-keyboard",
+   "source_title": "Meet the Womier K75 TMR Wireless Magnetic Gaming Keyboard (Womier blog)",
+   "read": "2026-11-29",
+   "note": "The post gives no polling rate for any connection and no battery hours."
+  },
+  {
+   "product": "Cherry Xtrfy MX 8.2 Pro TMR Wireless",
+   "label": "Maker's wireless claim",
+   "value": "'Thanks to TMR's efficiency, the keyboard runs wirelessly with an 8000 Hz polling rate'; launch price $249.99",
+   "source": "https://www.cherry.de/en-us/company/news/press/article/cherry-xtrfy-introduces-magnetic-switch-keyboards-with-tmr-technology",
+   "source_title": "CHERRY XTRFY introduces magnetic switch keyboards with TMR technology (Cherry press release)",
+   "read": "2026-11-29",
+   "note": "No connection split is given. By the Bluetooth SIG limit, the 8K figure can only apply to the dongle (or the cable). The sister K5 Pro TMR is 'corded' (wired only)."
+  },
+  {
+   "product": "MonsGeek M1 V5 TMR",
+   "label": "What the URL ChatGPT cited actually shows today",
+   "value": "A wired MonsGeek M1 V3 ('Connection: Wired'), $69.99–$94.99, with no TMR, battery or wireless content",
+   "source": "https://www.monsgeek.com/product/m1-v3/",
+   "source_title": "M1 V5 TMR Fully Assembled - MonsGeek (title as ChatGPT saw it)",
+   "read": "2026-11-29",
+   "note": "The cited page doesn't support ChatGPT's claim of 8,000 Hz over 2.4 GHz plus Bluetooth for the M1 V5 TMR. The M1 V5 TMR's own page was not opened."
+  }
+ ],
+ "unsourced": [
+  "Bluetooth polling rate for the Gamakay TK75 TMR: Gamakay's product page states 8K only for USB-C and 2.4 GHz and gives no Bluetooth figure. No manual or named review checked.",
+  "Per-connection polling for the Cherry Xtrfy MX 8.2 Pro TMR Wireless: the datasheet PDF ChatGPT cited (gzhls.at) had no extractable text, and the press release gives a single 8,000 Hz figure.",
+  "Keychron K8 HE polling per connection and sensor type from Keychron's own page: keychron.com returned HTTP 429. The 125 Hz Bluetooth figure is only on keyk.com.",
+  "Battery hours at 8,000 Hz versus 1,000 Hz for any TMR board: Gamakay, Womier and Epomaker give capacity only, no runtime; no named reviewer measurement found.",
+  "Any shipping keyboard or 2.4 GHz-free host stack that uses Bluetooth Core 6.2 Shorter Connection Intervals: none found.",
+  "Per-sensor current from a TMR sensor maker's datasheet: only HLPlanet's table (Hall 5-10 mA vs TMR 0.001-0.01 mA) and TechRadar as quoted by keyk; no maker's datasheet opened.",
+  "MonsGeek M1 V5 TMR and FUN60 Ultra TMR connection modes from MonsGeek's own product pages: not opened within the call budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.5671955000000002
+ }
+}

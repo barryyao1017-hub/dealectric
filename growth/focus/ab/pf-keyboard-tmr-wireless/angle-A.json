@@ -1,0 +1,205 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got says that the '8K' on wireless TMR keyboards is only reached over USB and the 2.4 GHz dongle. Over Bluetooth, Epomaker's HE65 V2 TMR and HE75 V2 TMR drop to 125 Hz, and HLPlanet lists the Gamakay TK75 TMR at 1,000 Hz. HLPlanet's OSLTT test of the Gamakay measured 0.60 ms wired and 0.75 ms on 2.4 GHz.",
+ "standout": 2,
+ "standout_why": "I compared against keyk (cited), Womier's K75 TMR blog post (cited), Womier's SK75 TMR store page (cited), the MonsGeek page ChatGPT cited, Cherry's press release (cited in chat 2), HLPlanet's TMR vs Hall effect page (rank 1) and HLPlanet's TK75 TMR review (rank 2). keyk gives a per-connection breakdown for only one board, the Keychron K8 HE: 1,000 Hz wired and 2.4 GHz, 125 Hz Bluetooth. HLPlanet's comparison table and Cherry's press release give one 8,000 Hz figure per board and never say which connection it applies to. Womier's K75 blog gives no polling rate, and the SK75 page says 8000Hz without naming a connection. The MonsGeek URL ChatGPT cited as 'M1 V5 TMR' actually opens an M1 V3 page whose spec table reads 'Connection: Wired', with no sensor or battery listed. HLPlanet's TK75 TMR review does have the per-connection split and the latency numbers, but ChatGPT got it at rank 2 and did not cite it. No rival lays out Bluetooth polling across brands or points out that only Keychron gives battery hours.",
+ "decides": "This confirms the Gamakay TK75 TMR as the wireless pick among the boards we link. Gamakay says it gets 8,000 Hz over both USB-C and 2.4 GHz. HLPlanet measured it at 0.75 ms on 2.4 GHz, the only wireless latency figure any of these boards has. It keeps 1,000 Hz on Bluetooth (HLPlanet), where Epomaker's boards drop to 125 Hz, and it has an 8,000 mAh battery. The Epomaker HE65 V2 TMR at $59.99 is the cheapest tri-mode TMR board I read, but it has half the battery (4,000 mAh) and 125 Hz Bluetooth. The Keychron K8 HE runs at 1,000 Hz on every connection, and the store description I read calls its switches 'Magnetic Hall Effect', so ChatGPT's claim that Keychron explicitly specifies TMR is not backed by that page. Cherry's K5 Pro TMR is a corded model, so it's the well-known TMR board that is not wireless.",
+ "candidates": [
+  "Gamakay TK75 TMR",
+  "Epomaker HE65 V2 TMR",
+  "Epomaker HE75 V2 TMR",
+  "Womier SK75 TMR",
+  "Womier K75 TMR",
+  "Keychron K8 HE",
+  "CHERRY XTRFY MX 8.2 Pro TMR Wireless",
+  "CHERRY XTRFY K5 Pro TMR (corded, not wireless)"
+ ],
+ "findings": [
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Polling rate by connection (maker)",
+   "value": "8,000 Hz over USB-C and 2.4 GHz; Bluetooth rate not stated",
+   "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
+   "source_title": "GamaKay TK75 TMR 75% Mechanical Keyboard – 8K Polling Rate, Magnetic Switch",
+   "read": "2026-11-29",
+   "note": "Page text: 'USB-C and 2.4 GHz wireless support up to 8,000 Hz polling' and 'Maximum polling over USB-C and 2.4 GHz.' Gamakay also notes that the 0.125 ms reporting interval 'is not a measurement of total key-to-screen latency.' Read through the r.jina.ai reader because the store returned HTTP 429."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Polling rate by connection (reviewer)",
+   "value": "8,000 Hz wired and 2.4 GHz; 1,000 Hz Bluetooth",
+   "source": "https://www.hlplanet.com/gamakay-tk75-tmr-review/",
+   "source_title": "GamaKay TK75 TMR Review: Best Value TMR Keyboard of 2026? (HLPlanet)",
+   "read": "2026-11-29",
+   "note": "HLPlanet spec line: 'Wired & 2.4G: 8,000 Hz · Bluetooth: 1,000 Hz'."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Measured latency (HLPlanet, OSLTT)",
+   "value": "0.60 ms wired; 0.75 ms on 2.4 GHz; Bluetooth not tested",
+   "source": "https://www.hlplanet.com/gamakay-tk75-tmr-review/",
+   "source_title": "GamaKay TK75 TMR Review: Best Value TMR Keyboard of 2026? (HLPlanet)",
+   "read": "2026-11-29",
+   "note": "HLPlanet measures from keycap contact to the signal reaching the computer. This is the only wireless latency measurement I found for any board in this set."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Battery",
+   "value": "8,000 mAh; Gamakay gives no hours",
+   "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
+   "source_title": "GamaKay TK75 TMR 75% Mechanical Keyboard – 8K Polling Rate, Magnetic Switch",
+   "read": "2026-11-29",
+   "note": "Gamakay: 'Actual runtime varies with connection mode, polling rate, lighting, display settings and usage.' HLPlanet did not run the battery flat during its review."
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "label": "Store price",
+   "value": "$89.99 (list price $159.99), in stock",
+   "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
+   "source_title": "GamaKay TK75 TMR 75% Mechanical Keyboard – 8K Polling Rate, Magnetic Switch",
+   "read": "2026-11-29",
+   "note": "From storecheck.py search; the page shows a 'Black Friday Sale' banner with no end date given. HLPlanet's review quoted $119.99. Our slug is gamakay-tk75-tmr, so the renderer should print our price."
+  },
+  {
+   "product": "Epomaker HE65 V2 TMR",
+   "label": "Connection and polling by connection",
+   "value": "Tri-mode (2.4 GHz, Bluetooth, wired); 8,000 Hz on USB and 2.4 GHz, 125 Hz on Bluetooth",
+   "source": "https://epomaker.com/products/epomaker-he65-v2-tmr",
+   "source_title": "EPOMAKER HE65 V2 TMR",
+   "read": "2026-11-29",
+   "note": "Spec text: '8000hz (USB/2.4Ghz) or 125hz (Bluetooth)'. Read through the r.jina.ai reader. This settles the research note's open question: the board is wireless."
+  },
+  {
+   "product": "Epomaker HE65 V2 TMR",
+   "label": "Battery",
+   "value": "4,000 mAh (2 × 2,000 mAh); no hours stated",
+   "source": "https://epomaker.com/products/epomaker-he65-v2-tmr",
+   "source_title": "EPOMAKER HE65 V2 TMR",
+   "read": "2026-11-29",
+   "note": "Epomaker says TMR is 'significantly more power-efficient', but gives no runtime to back that up."
+  },
+  {
+   "product": "Epomaker HE65 V2 TMR",
+   "label": "Store price",
+   "value": "$59.99 (list price $99.99), Black or White, Creamy Jade magnetic switch, in stock",
+   "source": "https://epomaker.com/products/epomaker-he65-v2-tmr",
+   "source_title": "EPOMAKER HE65 V2 TMR",
+   "read": "2026-11-29",
+   "note": "From storecheck.py product; variants 49178501841204 and 49178501873972."
+  },
+  {
+   "product": "Epomaker HE75 V2 TMR",
+   "label": "Connection, polling by connection, battery",
+   "value": "Tri-mode (BT, 2.4G, wired); 8,000 Hz on USB and 2.4 GHz, 125 Hz on Bluetooth; 8,000 mAh (2 × 4,000 mAh), no hours stated",
+   "source": "https://epomaker.com/products/epomaker-he75-v2-tmr",
+   "source_title": "EPOMAKER HE75 V2 TMR",
+   "read": "2026-11-29",
+   "note": "Spec text: '8000hz (USB/2.4Ghz) or 125hz (BT)'."
+  },
+  {
+   "product": "Epomaker HE75 V2 TMR",
+   "label": "Store price",
+   "value": "$109.65 (list price $129), Black or White, Creamy Jade, in stock",
+   "source": "https://epomaker.com/products/epomaker-he75-v2-tmr",
+   "source_title": "EPOMAKER HE75 V2 TMR",
+   "read": "2026-11-29",
+   "note": "From storecheck.py product; variants 49164958662964 and 49164958630196."
+  },
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Polling as stated by the maker",
+   "value": "'8000Hz polling rate' with no connection named; 2.4 GHz, Bluetooth and Type-C; 8,000 mAh",
+   "source": "https://womierkeyboard.com/products/womier-sk75-tmr-magnetic-keyboard",
+   "source_title": "Womier SK75 TMR Wireless Magnetic Switch Aluminum Keyboard",
+   "read": "2026-11-29",
+   "note": "From storecheck.py product (Shopify product JSON). Neither Womier nor HLPlanet's review states the 2.4 GHz or Bluetooth polling rate."
+  },
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Store price",
+   "value": "$128.00 (list price $159), Black or White, Womier Void magnetic switch, in stock",
+   "source": "https://womierkeyboard.com/products/womier-sk75-tmr-magnetic-keyboard",
+   "source_title": "Womier SK75 TMR Wireless Magnetic Switch Aluminum Keyboard",
+   "read": "2026-11-29",
+   "note": "Variants 42218630152263 and 42343313604679. ChatGPT's card showed $109.99 at MechanicalKeyboards, which I did not check."
+  },
+  {
+   "product": "Womier SK75 TMR",
+   "label": "Reviewer figures (HLPlanet)",
+   "value": "About 0.6 ms wired ('real test'); no measured 2.4 GHz figure; battery lasts 'weeks with RGB off'",
+   "source": "https://www.hlplanet.com/womier-sk75-tmr-review/",
+   "source_title": "Womier SK75 TMR Review (HLPlanet, 2026-03-08)",
+   "read": "2026-11-29",
+   "note": "The page does not name OSLTT for this number. For wireless HLPlanet says only that it 'feels almost identical'."
+  },
+  {
+   "product": "Womier K75 TMR",
+   "label": "Connection and battery (maker)",
+   "value": "Wired USB-C, 2.4 GHz and Bluetooth; 6,000 mAh (2 × 3,000 mAh); no polling rate or hours stated",
+   "source": "https://womierkeyboard.com/blogs/news/meet-womier-k75-tmr-wireless-magnetic-gaming-keyboard",
+   "source_title": "Meet the Womier K75 TMR Wireless Magnetic Gaming Keyboard",
+   "read": "2026-11-29",
+   "note": "Womier: 'Actual battery life varies with lighting, connection mode, and usage.'"
+  },
+  {
+   "product": "Keychron K8 HE",
+   "label": "Polling, battery, sensor wording",
+   "value": "1,000 Hz polling over 2.4 GHz, Bluetooth and wired; 4,000 mAh, 'up to 110 hours'; described as 'Magnetic Hall Effect switches'",
+   "source": "https://www.keychron.com/products/keychron-k8-he-wireless-magnetic-switch-custom-keyboard",
+   "source_title": "Keychron K8 HE Wireless Magnetic Switch Custom Keyboard",
+   "read": "2026-11-29",
+   "note": "From storecheck.py search (product description). The word TMR does not appear in the description text I read. keyk gives 125 Hz over Bluetooth and calls the 110 hours a lab figure. Price shown is $103.99 (list price $139.99), fully assembled ANSI. Keychron is the only maker in this set that gives battery hours, so it is the only one where battery capacity can be turned into runtime."
+  },
+  {
+   "product": "CHERRY XTRFY MX 8.2 Pro TMR Wireless",
+   "label": "Wireless polling and price (maker)",
+   "value": "'runs wirelessly with an 8000 Hz polling rate'; RRP $249.99; connection modes and battery not stated",
+   "source": "https://www.cherry.de/en-us/company/news/press/article/cherry-xtrfy-introduces-magnetic-switch-keyboards-with-tmr-technology",
+   "source_title": "CHERRY XTRFY introduces magnetic switch keyboards with TMR technology",
+   "read": "2026-11-29",
+   "note": "Launch price from the press release, not a store price read today."
+  },
+  {
+   "product": "CHERRY XTRFY K5 Pro TMR",
+   "label": "Not wireless",
+   "value": "Corded (wired-only) TMR keyboard",
+   "source": "https://www.cherry.de/en-us/company/news/press/article/cherry-xtrfy-introduces-magnetic-switch-keyboards-with-tmr-technology",
+   "source_title": "CHERRY XTRFY introduces magnetic switch keyboards with TMR technology",
+   "read": "2026-11-29",
+   "note": "Cherry: 'This corded model features CHERRY MK Crystal Magnetic switches with TMR sensing.' Use it as the 'does <that one> have it' row."
+  },
+  {
+   "product": "general",
+   "label": "ChatGPT's cited MonsGeek source",
+   "value": "The URL cited as 'M1 V5 TMR' (monsgeek.com/product/m1-v3/) opens an M1 V3 page whose spec table reads 'Connection: Wired', $69.99–$94.99",
+   "source": "https://www.monsgeek.com/product/m1-v3/",
+   "source_title": "M1 V5 TMR Fully Assembled - MonsGeek (page served as M1 V3)",
+   "read": "2026-11-29",
+   "note": "The page as served does not confirm ChatGPT's '8,000 Hz over 2.4 GHz, Bluetooth' claim. No sensor type or battery is listed."
+  },
+  {
+   "product": "general",
+   "label": "TMR vs Hall effect sensor current (HLPlanet table)",
+   "value": "Hall effect 5–10 mA; TMR 0.001–0.01 mA per sensor",
+   "source": "https://www.hlplanet.com/tmr-vs-hall-effect-sensors/",
+   "source_title": "TMR Keyboards - are they better than Hall effect (HE vs TMR)",
+   "read": "2026-11-29",
+   "note": "These are sensor-level figures. No maker in this set publishes a battery runtime that would show the saving on a whole keyboard."
+  }
+ ],
+ "unsourced": [
+  "Bluetooth polling rate for the Gamakay TK75 TMR from Gamakay itself (its page states USB-C and 2.4 GHz only; the 1,000 Hz figure is HLPlanet's)",
+  "2.4 GHz and Bluetooth polling for the Womier SK75 TMR and K75 TMR: neither Womier's pages nor HLPlanet's SK75 review states them",
+  "Battery runtime in hours for any TMR board other than the Keychron K8 HE: Gamakay, Epomaker, Womier and Cherry give capacity or nothing",
+  "MonsGeek M1 V5 TMR and FUN60 Ultra TMR connection modes and polling by connection: the M1 V5 TMR URL I guessed opened an open-box listing page, and the cited URL serves the wired M1 V3",
+  "CHERRY XTRFY MX 8.2 Pro TMR Wireless Bluetooth polling, battery and today's US store price: the datasheet PDF had no text layer, and the press release gives only RRP",
+  "Womier K75 TMR US store price: the Womier store search returned HTTP 403",
+  "Any statement on the Keychron K8 HE or K10 HE product page that the switches use TMR sensing: the K8 HE description I read says Hall Effect"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.5276680999999999
+ }
+}
