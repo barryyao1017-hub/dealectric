@@ -9109,6 +9109,23 @@ PRODUCTS = [
  "fit": "It suits someone who wants three extra 1920 × 1200 screens and finds 14-inch panels big enough, for $100 less than the S788. Anyone who wants larger 16-inch panels should pick the FOPO S788 16-inch. Anyone who only needs two extra screens and wants FOPO's driver-free connection should pick the FOPO S7 Dual 14-inch.",
  "caveats": ['FOPO sells a separate S780C 14-inch listing at the same $499.99. Check that the cart holds the S780 (the 14inch variant of the S780/S788 listing) and not the S780C.', "FOPO's warranty excludes drops and impacts, liquid damage, unauthorized repairs, cosmetic wear, and problems caused by incompatible devices, cables or incorrect setup.", "Change-of-mind returns go to FOPO's overseas warehouse at the buyer's cost, and the item must come back with all original accessories and packaging."]},
 
+{"slug": 'oupes-mega-1-lite',
+ "brand": 'OUPES',
+ "program": 'amazon:us',
+ "asin": 'B0GTQ7BHVL',
+ "category": 'power-station',
+ "name": 'OUPES Mega 1 Lite Portable Power Station, 1,024 Wh, 2,000 W',
+ "model": 'Mega 1 Lite',
+ "url": 'https://www.amazon.com/dp/B0GTQ7BHVL',
+ "price": None,
+ "verified": '2026-11-29',
+ "specs": [('Capacity', '1,024 Wh LiFePO4, 3,500+ cycles to 80% (OUPES)'), ('AC output', '2,000 W pure sine, 4,500 W surge (OUPES)'), ('Ports', '9 (OUPES)'), ('AC charging', '1,400 W input, 100% in 46 min (OUPES)'), ('Solar input', '800 W max through an Anderson input (OUPES)'), ('UPS', '20 ms switchover; OUPES gives no UPS wattage'), ('Extra battery', "OUPES's B2 V2 battery listing excludes the Mega 1 Lite")],
+ "warranty": '6 years (OUPES advertises 5 + 1 years), per https://oupes.com/blogs/blogs/mega-1-power-station-vs-other-mega-series-models-which-one-is-right-for-you',
+ "returns": "Returns follow the Amazon listing's terms, shown on the Amazon page at checkout",
+ "summary": "OUPES's lower-cost 1 kWh, 2,000 W station. It has the same rated capacity and inverter as the Mega 1 but no extra-battery path.",
+ "fit": 'A fixed 1 kWh station for running loads up to 2,000 W on battery, for a buyer who will never add capacity.',
+ "caveats": ["On OUPES's B2 V2 extra-battery page it is listed as not compatible ('Mega Series (except Mega 5 & Mega 1 Lite)').", "All figures are OUPES's claims; no independent test was read.", 'OUPES states no wattage limit for its UPS mode.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

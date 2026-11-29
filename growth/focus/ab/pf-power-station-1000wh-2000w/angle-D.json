@@ -1,0 +1,91 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the 2,000 W rating does not hold while the station is plugged into the wall: Anker caps the C1000 Gen 2's AC bypass at 1,800 W, DJI caps the 100–120 V Power 1000 V2's bypass at 12 A (about 1,440 W), and OUPES lists UPS backup on the Mega 1 at up to 2,000 W.",
+ "standout": 2,
+ "standout_why": "I read the cited GearJunkie, The Power Station Report and OffGrid Current pages and the uncited backup-power.org 1 kWh page. None of them gives a pass-through, bypass or UPS output limit, and none gives a per-outlet amp limit. GearJunkie only says 1,800 W is the most a 15 A wall outlet can supply for charging. Anker's own US page, which ChatGPT cited, lists 'AC (Bypass) 1,800W Max' in its spec table but never explains it, and ChatGPT's answer left it out. I could not load that exact cited URL (HTTP 429). I read the same spec table on ankersolix.com/c1000-gen2. No rival page compares bypass limits across the 2,000 W stations.",
+ "decides": "For camping or a short outage on battery alone, the pick stays as it is: all three candidates are rated 2,000 W or more. For a shopper who wants the station plugged in as a UPS (always on, taking over in an outage), the 2,000 W line is not met by the Anker (1,800 W bypass) or the DJI (12 A, about 1,440 W, bypass). Only OUPES claims 2,000 W in UPS mode for the Mega 1, and that is OUPES's own claim with no independent test I read. The page should say this beside the Anker pick and name the Mega 1 as the claimed choice for UPS use at 2,000 W.",
+ "candidates": [
+  "Anker SOLIX C1000 Gen 2",
+  "DJI Power 1000 V2",
+  "OUPES Mega 1",
+  "OUPES Mega 1 Lite"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "AC output rating (Anker's wording)",
+   "value": "120V~ 15A, 120V~ 16.66A, 60Hz, 2,000W Max",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen2 (ankersolix.com, United States / English)",
+   "read": "2026-11-29",
+   "note": "16.66 A × 120 V = 2,000 W, the total. 15 A × 120 V = 1,800 W, which reads as a per-outlet limit. That reading is my inference: Anker does not say what the 15 A figure applies to, and I could not read the manual to confirm it."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "AC bypass (pass-through) limit",
+   "value": "1,800 W max",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen2 (ankersolix.com, United States / English)",
+   "read": "2026-11-29",
+   "note": "Spec row 'AC (Bypass): 1,800W Max'. The same table gives AC input as '120V~ 12A Max', charging at 1,200 W and UltraFast charging at 1,600 W. UPS switchover is 10 ms, with no conditions stated. Anker gives no footnote on what conditions the 2,000 W rating needs (temperature, charge level or duration). Discharge range is -4 to 104 °F."
+  },
+  {
+   "product": "DJI Power 1000 V2",
+   "label": "AC output and bypass-mode current, 100–120 V model DYM1000V2L",
+   "value": "AC output max 20 A; bypass mode max 12 A (about 1,440 W at 120 V)",
+   "source": "https://www.dji.com/uk/power-1000-v2/specs?set_region=GB",
+   "source_title": "DJI Power 1000 V2 Specs (DJI UK site, lists all models)",
+   "read": "2026-11-29",
+   "note": "DJI's rows: 'DYM1000V2L: AC 100-120 V, 50/60 Hz, max current: 20 A' and, under AC Output (Bypass Mode), 'DYM1000V2L: AC 100-120 V, max current: 12 A'. DJI adds that 'AC output data varies by country and region'. 12 A × 120 V = 1,440 W. The US spec URL redirected to a 404, so this is the 100–120 V model as listed on DJI's UK page. Same page: 1,024 Wh, about 14.2 kg, power supply temperature 14 to 113 °F, cycle-life test at 1,000 W output and 25 °C."
+  },
+  {
+   "product": "OUPES Mega 1",
+   "label": "UPS output limit (OUPES's claim)",
+   "value": "Seamless UPS Backup (2,000W Max)",
+   "source": "https://www.oupes.com/products/oupes-mega-1-home-backup-portable-power-station-2000w-1024wh",
+   "source_title": "OUPES Mega 1 Home Backup & Portable Power Station | 2000W 1024Wh",
+   "read": "2026-11-29",
+   "note": "From the store's product feed (storecheck tool): 2,000 W pure sine inverter, 4,500 W surge, 2,200 W max input, 'Fully charge in 36 mins'. This is OUPES's own claim. I found no independent test of the Mega 1's UPS output. The page itself returned HTTP 429, so I could not read OUPES's footnotes."
+  },
+  {
+   "product": "OUPES Mega 1",
+   "label": "Price, OUPES US store",
+   "value": "$509.00 (compare-at $2,219.00), in stock",
+   "source": "https://www.oupes.com/products/oupes-mega-1-home-backup-portable-power-station-2000w-1024wh",
+   "source_title": "OUPES Mega 1 Home Backup & Portable Power Station | 2000W 1024Wh",
+   "read": "2026-11-29",
+   "note": "From the Shopify product feed via storecheck. I did not see a sale end date."
+  },
+  {
+   "product": "OUPES Mega 1 Lite",
+   "label": "Price and UPS wording, OUPES US store",
+   "value": "$439.00 (compare-at $1,439.00), in stock; '20md UPS Backup' with no wattage limit stated",
+   "source": "https://www.oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh",
+   "source_title": "OUPES Mega 1 Lite Home Backup & Portable Power Station | 2000W 1024Wh",
+   "read": "2026-11-29",
+   "note": "From the storecheck product feed: 1,024 Wh, 2,000 W pure sine (4,500 W surge), 9 ports, 1,400 W AC input, 3,500+ cycles to 80%. 'md' is OUPES's own typo for ms. The Lite is not expandable: OUPES's B2 V2 battery listing excludes the Mega 1 Lite."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Price, Anker SOLIX US store",
+   "value": "$699.99 for the 'Go Without Solar' variant, available",
+   "source": "https://us.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2 Portable Power Station - 1,024Wh | 2,000W",
+   "read": "2026-11-29",
+   "note": "This is the Shopify variant price from the storecheck feed, with no compare-at price set. The rendered page (HTTP 429) may show a Black Friday price the feed does not, so read the page again before quoting it. This does not match the $469.99 Anker-store lead in the research notes."
+  }
+ ],
+ "unsourced": [
+  "The text of Anker's C1000 Gen 2 (A1763) user manual: whether the 15 A figure is per outlet, and whether loads above the 1,800 W bypass limit are topped up from the battery or trip the unit. The manual PDFs (manuals.plus, Amazon) came back as unparsed binary, PDF extraction needed approval I don't have, and device.report returned 403.",
+  "DJI's US spec page for the Power 1000 V2 (it redirects to a 404) and DJI's US store page (it redirects to an account login). So I have no US price and no on-page wording for the 2,600 W 'continuous output until fully discharged' claim; that phrase appeared only in a search snippet I could not open.",
+  "How the DJI and Anker behave when a plugged-in load goes over the bypass limit (topped up from the battery, or overload shutdown). No maker page I read says.",
+  "The OUPES Mega 1 page's own footnotes on UPS at 2,000 W and on per-outlet current (HTTP 429 twice), and any wattage limit for the Mega 1 Lite's UPS mode.",
+  "Any independent test of 2,000 W sustained to empty, or of thermal derating, for the C1000 Gen 2, DJI Power 1000 V2 or Mega 1. GearJunkie says only that 'hot weather can lower inverter performance'."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.7144663
+ }
+}
