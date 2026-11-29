@@ -37,9 +37,6 @@ SITE = {
 }
 
 # Site-ownership verification tags for affiliate networks (kept on every page)
-# Temporary: AvantLink's ownership check for application 1690785 (2026-11-29), served as
-# /avantlink_confirmation.txt; remove once verified.
-AVANTLINK_CHECK = '<?xml version="1.0" encoding="UTF-8" ?>\n<root>\n\t<Process>Application-Confirmation</Process>\n\t<Version>1.0</Version>\n\t<Mode>Verify-File</Mode>\n\t<Authentication>8a9534e60c4bf8750cde1fd7de4e79874b80cfd2</Authentication>\n</root>'
 VERIFY = """<meta name='impact-site-verification' value='a8840d38-faf2-4d58-923a-56cf1fa6d79e'>"""
 
 NAV = [("/", "Home"), ("/products/", "Products"), ("/guides/usb-c-charging/", "Charging guide"), ("/guides/portable-power-stations/", "Power stations"),
@@ -3067,7 +3064,6 @@ def main():
     open(os.path.join(out, "favicon.svg"), "w").write(FAVICON)
     open(os.path.join(out, "robots.txt"), "w").write(ROBOTS_TXT.format(**SITE))
     open(os.path.join(out, "CNAME"), "w").write(SITE["domain"] + "\n")
-    open(os.path.join(out, "avantlink_confirmation.txt"), "w").write(AVANTLINK_CHECK)
     # IndexNow key file (https://www.indexnow.org/documentation): proves we own the host when
     # tools/indexnow.py pushes changed URLs to Bing & co. Public by design; keep the value stable.
     open(os.path.join(out, INDEXNOW_KEY + ".txt"), "w").write(INDEXNOW_KEY)
