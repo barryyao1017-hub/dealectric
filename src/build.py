@@ -211,6 +211,12 @@ def tracked_link(p, dest=None):
         # click on) and bar obscuring the referring site, so these links never pass through /go/ (go_link, links_map).
         return (f"https://www.amazon.com/dp/{p['asin']}?tag={prog['tag']}", "Amazon Associates", prog)
     dest = dest or buy_url(p)
+    if prog.get("offline"):
+        # The network shows this program's links Offline (the advertiser's account is unfunded): its tracked link lands on
+        # the network's "closed merchant" page, not the store (seen 2026-11-29: ARCCAPTAIN, Spytec GPS, Syncwire on Awin).
+        # Until the flag comes off in links.json, /go/<slug> opens the store itself. No commission is possible either way.
+        # clickref is the slot the Worker writes its sub-ID into; the store ignores it.
+        return (dest + ("&" if "?" in dest else "?") + f"clickref={p['slug']}", "Awin", prog)
     if net == "cj":
         return (f"https://www.tkqlhce.com/click-{CJ_PID}-{prog['evergreen']}?sid={p['slug']}&url={quote(dest, safe='')}", "CJ Affiliate", prog)
     if net == "rakuten":   # Rakuten Advertising deep link (2026-11-06, Anker SOLIX); u1 carries the sub-ID like sid/clickref
