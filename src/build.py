@@ -37,6 +37,8 @@ SITE = {
 }
 
 # Site-ownership verification tags for affiliate networks (kept on every page)
+# Temporary: AvantLink's ownership check for application 1690785 (2026-11-29). Homepage only; remove once verified.
+AVANTLINK_CHECK = '<script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=8a9534e60c4bf8750cde1fd7de4e79874b80cfd2"></script>\n'
 VERIFY = """<meta name='impact-site-verification' value='a8840d38-faf2-4d58-923a-56cf1fa6d79e'>"""
 
 NAV = [("/", "Home"), ("/products/", "Products"), ("/guides/usb-c-charging/", "Charging guide"), ("/guides/portable-power-stations/", "Power stations"),
@@ -117,7 +119,7 @@ def page(path, title, desc, body, jsonld=None, noindex=False, image=None):
 <meta name="twitter:image:alt" content="{html.escape(image['alt'])}">
 <link rel="image_src" href="{image['url']}">
 {VERIFY}
-{ld}
+{AVANTLINK_CHECK if path == '/' else ''}{ld}
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="/">{SITE['brand_html']}</a><nav>{nav}</nav></div></header>
