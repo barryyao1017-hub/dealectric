@@ -9294,6 +9294,23 @@ PRODUCTS = [
  "fit": "Phone and tablet charging on the go, especially an iPhone 17, 17 Pro or 17 Pro Max, where the bank's weight matters.",
  "caveats": ['Techtest saw output settle near 27 W once the bank was hot under a laptop load, so treat the 45 W figure as a phone and tablet figure.', "Under the budget only at Amazon's price; INIU's own store lists it higher.", "Amazon's listing title does not name the P51L-E2 model; check the model on the listing before buying."]},
 
+{"slug": 'yunzii-rt75-pro',
+ "brand": 'Yunzii',
+ "program": 'amazon:us',
+ "asin": 'B0FS1TBYNC',
+ "category": 'keyboard',
+ "name": 'YUNZII RT75 PRO Dual 8K Wireless Hall Effect Keyboard, 75%, Black, Outemu Magnetic Red switches',
+ "model": 'RT75 Pro',
+ "url": 'https://www.amazon.com/dp/B0FS1TBYNC',
+ "price": None,
+ "verified": '2026-11-29',
+ "specs": [('Sensor', 'Hall effect, Outemu magnetic Red switches (HLPlanet)'), ('Polling', '8,000 Hz wired and on 2.4 GHz (Yunzii); adjustable 125 to 8,000 Hz in the web driver (HLPlanet)'), ('Measured latency', '0.65 ms wired, 1.01 ms on 2.4 GHz, OSLTT, average of 10 tests (HLPlanet, 2026-01-02)'), ('Connection', 'USB-C, 2.4 GHz dongle, Bluetooth (Yunzii)'), ('Layout', '75%, 81 keys (Yunzii)'), ('Battery', '8,000 mAh (Yunzii)'), ('Switch sockets', 'Hot-swap magnetic: Gateron Magnetic Jade, Jade Pro and Jade Gaming; TTC Magneto, KOM and POM; other Outemu magnetic switches (HLPlanet)')],
+ "warranty": '12 months on the keyboard and 3 months on the battery. Yunzii repairs or replaces for factory defects; email support@yunzii.com with the invoice and a photo or video (Yunzii, read 2026-11-29)',
+ "returns": "7 days from receipt for sealed, unused items bought from Yunzii's store; sale items are excluded. A 35% restocking fee applies, and shipping is not refunded. Report damaged, wrong or faulty-on-arrival items within 7 days of delivery (Yunzii, read 2026-11-29)",
+ "summary": 'A 75% Hall effect board. Yunzii states 8,000 Hz on the 2.4 GHz dongle as well as on the cable, and HLPlanet measured 1.01 ms over that dongle with OSLTT.',
+ "fit": 'Gamers who want a board that is strictly Hall effect and keeps 8K polling on its 2.4 GHz dongle, backed by a named measurement.',
+ "caveats": ["Yunzii's '0.1 ms wired / 1 ms wireless' is a maker figure. HLPlanet measured 0.65 ms wired and 1.01 ms on 2.4 GHz.", 'Music-rhythm lighting works in wired mode only (Yunzii).', "Yunzii's product page gives no Bluetooth polling rate and no battery hours."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
