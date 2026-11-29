@@ -128,15 +128,30 @@ def cj_sales(now: datetime) -> tuple[list[dict], str | None]:
 
 
 def awin_sales(now: datetime) -> tuple[list[dict], str | None]:
-    """Awin transactions the Worker recorded in the last 30 days (D1 `sales`). Status is not known here: Awin
-    validates within about 30 days and a reversal arrives as a negative-commission row."""
+    """Awin transactions the Worker recorded in the last 30 days (D1 `sales`). Awin validates within about 30 days;
+    a declined order gets a correction row `<txn_id>:declined` with the amounts negated (since 2026-11-29), and the
+    order it reverses is marked declined so it leaves the credited count."""
     since = (now - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%S")
     rows, err = E.d1_query("SELECT ts, txn_id, advertiser, commission, sale, sub_id, event_date, voucher, click_time FROM sales "
-                           f"WHERE network='awin' AND ts >= '{since}' ORDER BY ts")
-    out = [{"network": "Awin", "id": str(r["txn_id"]), "advertiser": r.get("advertiser") or "?", "sale": r.get("sale"),
-            "commission": r.get("commission"), "status": "recorded (Awin validates in ~30 days)",
-            "posted": r["ts"], "event": r.get("event_date") or "", "locks": "", "coupon": r.get("voucher") or awin_code_credit(r),
-            "sub_id": r.get("sub_id") or ""} for r in rows]
+                           f"WHERE network='awin' AND (ts >= '{since}' OR txn_id LIKE '%:declined') ORDER BY ts")
+    declined = {str(r["txn_id"])[:-len(":declined")]: r["ts"] for r in rows if str(r["txn_id"]).endswith(":declined")}
+    out = []
+    for r in rows:
+        tid = str(r["txn_id"])
+        if r["ts"] < since and not tid.endswith(":declined"):
+            continue
+        if tid.endswith(":declined"):
+            if r["ts"] < since:
+                continue
+            status = f"declined by Awin {pt(r['ts'])} PT (reverses {tid[:-len(':declined')]})"
+        elif tid in declined:
+            status = f"declined by Awin {pt(declined[tid])} PT"
+        else:
+            status = "recorded (Awin validates in ~30 days)"
+        out.append({"network": "Awin", "id": tid, "advertiser": r.get("advertiser") or "?", "sale": r.get("sale"),
+                    "commission": r.get("commission"), "status": status, "declined": tid in declined,
+                    "posted": r["ts"], "event": r.get("event_date") or "", "locks": "",
+                    "coupon": r.get("voucher") or awin_code_credit(r), "sub_id": r.get("sub_id") or ""})
     return out, err
 
 
@@ -220,7 +235,8 @@ def main() -> int:
     cj, cj_err = ([], "skipped") if args.no_cj else cj_sales(now)
     awin, awin_err = awin_sales(now)
     sales = cj + awin
-    credited = [s for s in sales if money(s["commission"]) > 0]   # corrections (negative rows) don't count
+    # corrections (negative rows) don't count, nor an order the network declined
+    credited = [s for s in sales if money(s["commission"]) > 0 and not s.get("declined")]
     new = [s for s in sales if (t := when(s["posted"])) and now - t <= timedelta(hours=26)]
     brand_of = {p["slug"]: p["brand"].lower() for p in PRODUCTS}
     amz, amz_err = (None, "skipped") if args.no_amazon else amazon_read()
