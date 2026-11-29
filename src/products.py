@@ -9311,6 +9311,23 @@ PRODUCTS = [
  "fit": 'Gamers who want a board that is strictly Hall effect and keeps 8K polling on its 2.4 GHz dongle, backed by a named measurement.',
  "caveats": ["Yunzii's '0.1 ms wired / 1 ms wireless' is a maker figure. HLPlanet measured 0.65 ms wired and 1.01 ms on 2.4 GHz.", 'Music-rhythm lighting works in wired mode only (Yunzii).', "Yunzii's product page gives no Bluetooth polling rate and no battery hours."]},
 
+{"slug": 'lofree-flow-lite-2-100',
+ "brand": 'Lofree',
+ "program": 'cj:lofree',
+ "category": 'keyboard',
+ "name": 'Lofree Flow Lite 2 100 Low-profile Mechanical Keyboard, 100 keys with number pad, plastic case, Echo linear',
+ "model": 'Flow Lite 2 100',
+ "url": 'https://www.lofree.co/products/flow-lite-2-100-low-profile-mechanical-keyboard',
+ "price": 119.0,
+ "list_price": None,
+ "verified": '2026-11-29',
+ "specs": [('Switches', 'Ordinary mechanical switches, not magnetic: Lofree x Kailh Echo linear, full POM, 45 gf, hot-swappable (Lofree; KitGuru)'), ('Price', '$119 for all ten variants, White or Black, in stock (Lofree store, 2026-11-29)'), ('Layout', '100 keys with a number pad. US ANSI on this variant; UK, DE and FR ISO and JP JIS also sold'), ('Profile', 'Low profile, 22 mm tall; 374 × 142.5 × 22 mm (Lofree figures as listed by Green Keys)'), ('Key travel', '1.2 mm actuation, 2.8 mm total travel (Green Keys spec table)'), ('Connectivity', 'Bluetooth 5.3, 2.4 GHz dongle at 1,000 Hz, USB-C wired (Lofree)'), ('Battery', '3,000 mAh (Green Keys); Lofree rates up to 100 h on Bluetooth with the backlight off'), ('Weight', '625 g (Lofree figure as listed by Green Keys)'), ('Build', 'ABS plastic case (KitGuru), gasket mount (Lofree), 1.2 mm flex-cut PCB and 3 mm sound-dampening foam (Funkykit)'), ('Silent switches', 'None offered; Echo linear is the only switch (Green Keys)'), ('Keycaps and extras', 'PBT keycaps, built-in status display for connection, battery and OS mode, volume roller (Lofree; Green Keys)')],
+ "warranty": '12 months from delivery, battery included; claims need proof of purchase plus photos or video of the fault (Lofree warranty page, read 2026-11-29)',
+ "returns": 'Lofree accepts returns of items that are not faulty, but the buyer pays return shipping to its Hong Kong warehouse. Lofree refunds the product cost once the item arrives. A wrong or mismatched item has to be reported within 7 days of delivery. No general return window is stated (Lofree refund policy, read 2026-11-29)',
+ "summary": "This is Lofree's plastic-cased low-profile keyboard with a full number pad. It has 100 keys, hot-swappable Lofree x Kailh Echo linear switches at 45 gf, Bluetooth 5.3, a 2.4 GHz dongle at 1,000 Hz and USB-C, and every variant costs $119. Ryosuke Kawamura of Green Keys tested the white 100-key unit and lists Lofree's figures of 625 g, 22 mm tall and a 3,000 mAh battery. He found that the volume roller can't be reassigned and called Lofree's software somewhat underdeveloped.",
+ "fit": "It suits typists who want a short, laptop-like keyboard with a number pad and three ways to connect, at $50 less than the aluminum Lofree Flow 2 100. Anyone typing in a shared room should pick the Lofree Flow 2 100, which comes in a Void silent linear version for $179. Anyone who doesn't need the number pad can get the Lofree Flow Lite 2 84 for $109.",
+ "caveats": ['The only switch is the Echo linear. There is no tactile or silent version, and Green Keys found no silent option even on the Japanese layout.', 'At 45 gf, the Echo switches are heavier than the 40 gf switches on the first Flow Lite. Green Keys says they may feel a little heavier to owners of the old model.', 'Green Keys could not reassign the top-right roller from volume control.', "Green Keys' Ryosuke Kawamura called Lofree's software somewhat underdeveloped and said its setup still has room for improvement.", 'The case is ABS plastic, not aluminum like the Flow 2 100.', "Lofree's 100-hour battery rating applies to Bluetooth with the backlight off.", 'According to Green Keys, the box holds the keyboard, a USB cable, a 2.4 GHz dongle, spare keycaps (two Command keys, Option and Ctrl), a manual, a warranty card and a quality certificate.', 'Warranty: 12 months from delivery, battery included. Returns: the buyer pays shipping to Hong Kong for items that are not faulty (Lofree warranty and refund pages, read 2026-11-29).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
