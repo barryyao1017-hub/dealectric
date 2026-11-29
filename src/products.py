@@ -995,7 +995,7 @@ PRODUCTS = [
 
 {"slug": "ugreen-nexode-25000mah-200w-power-bank", "in_stock": True, "brand": "UGREEN", "program": "cj:ugreen", "category": "power-bank",
  "name": "UGREEN Nexode 200W Power Bank, 25,000 mAh, with Smart Digital Display", "model": "Nexode 200W (SKU 35525)",
- "url": "https://us.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w-with-smart-digital-display", "price": 80.0, "verified": '2026-11-29',
+ "url": "https://us.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w-with-smart-digital-display", "price": 129.99, "verified": '2026-11-29',
  "specs": [("Capacity", "25,000 mAh (90 Wh)"), ("Max output", "200 W total: USB-C1 140 W (PD 3.1, 28 V 5 A), USB-C2 100 W, USB-A 22.5 W"),
            ("Ports", "2× USB-C + 1× USB-A; the USB-C ports charge in and out"), ("Max input", "65 W on either USB-C"), ("Display", "TFT screen: battery, voltage, current, input and output"),
            ("Airline carry-on", "Yes — 90 Wh, under 100 Wh"), ("Protocols", "PD 3.0, PPS, QC 4+/3.0, AFC; SCP/FCP on USB-A"),
@@ -1005,7 +1005,7 @@ PRODUCTS = [
  "summary": "A 90 Wh bank with a 140 W PD 3.1 port and a 100 W second port, so it can charge two laptops at once, with a screen that shows the watts going in and out.",
  "fit": "Laptop users who fly: it stays under the 100 Wh airline limit, powers a 16-inch MacBook Pro at full speed and refills at 65 W.",
  "caveats": ["609 g (1.3 lb): heavier than most 20,000 mAh banks.", "Recharges at 65 W at most; UGREEN gives no time to full.", "No wireless charging.",
-             "The page's 'Save 30%' code took $40.00 off $129.99 in the cart on 2026-11-03 (30.8%); the store price has since been read at $80.00 (read 2026-11-29), and the code has not been re-tested at that price."]},
+             "The page's 'Save 30%' code took $40.00 off $129.99 in the cart on 2026-11-03 (30.8%); the store price was read at $129.99 again on 2026-11-29, the same price the code was tested at; the code itself has not been re-tested since 2026-11-03."]},
 
 {"slug": "ugreen-nexode-100w-4-port-gan-charger", "brand": "UGREEN", "program": "cj:ugreen", "category": "usb-c-charger",
  "name": "UGREEN Nexode 100W 4-Port GaN Charger, 3× USB-C + USB-A", "model": "Nexode 100W 4-port (SKU 40737)",
@@ -5081,7 +5081,7 @@ PRODUCTS = [
  "name": 'DDPAI Z90 Pro 4K Dash Cam, front + rear, 64 GB built-in eMMC + microSD',
  "model": 'Z90 Pro (2CH)',
  "url": 'https://store.ddpai.com/products/z90-pro',
- "price": 199.0,
+ "price": 269.0,
  "verified": '2026-11-29',
  "specs": [('Cameras', '4K front (Sony STARVIS 2 IMX678) + 1440p rear; interior camera in 3-channel bundles'), ('Built-in memory', '64 GB eMMC'), ('Card slot', 'microSD up to 512 GB'), ('Crash clips', 'Kept on the internal eMMC (D²save); records without a card'), ('Screen', '3-inch'), ('Wi-Fi', '5 GHz'), ('Operating temperature', '-4 to 158 °F (-20 to 70 °C)'), ('4G (optional bundle)', 'Remote live view, alerts, two-way voice')],
  "warranty": '1-year limited warranty on dash cams bought from the DDPAI store; accessories 3 months.',
@@ -8566,7 +8566,7 @@ PRODUCTS = [
  "fit": 'Wired gaming on a small desk where arrow keys still matter, on a budget under $50.',
  "caveats": ["Checked 2026-11-29 on Gamakay's US store: sold out.", 'No wireless on this variant; the Tri-mode variant is a separate option.', "The 0.01 mm and 0.125 ms figures are Gamakay's own; no named lab has published a latency test of this board.", "Sale price read 2026-11-21; Gamakay's Black Friday sale ends 2026-11-30.", 'A 35% restocking fee can apply to returns of opened packages.']},
 
-{"slug": 'gamakay-ns68-tri-mode',
+{"slug": 'gamakay-ns68-tri-mode', "alt": {'none': 'Nothing I could check today is an in-stock wireless 65% Hall effect board priced within ±25% of $39.99 ($29.99–$49.99). Our listed candidates are sold out (NS68 wired), not the same use (TK101 has mechanical switches and a 98% layout), or over the price band (NS75, TK75 series, Lofree). Other tri-mode 65% HE boards found (Attack Shark X68 PRO HE and X65 PRO HE at about $72, AULA WIN68 HE Pro at about $54) are also over the band. The same NS68 tri-mode on Amazon (B0F284BYSR) could not be read today (HTTP 503), so its price and stock are not confirmed. It is listed as a provisional runner-up for the upkeep to re-read live.', 'checked': '2026-11-29'},
  "brand": 'Gamakay',
  "program": 'awin:gamakay',
  "category": 'keyboard',
