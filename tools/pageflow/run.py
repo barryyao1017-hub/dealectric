@@ -1,8 +1,9 @@
 #!/usr/bin/env python3.12
 """Page flow, the routine (DLC-369; growth/pageflow/README.md): one run reads the signals, refreshes the maps that are
-due, gates their lines, builds the best few and reports. A run in which no line passes the gates builds nothing.
+due, gates their lines, and builds every line in the queue, best score first. No line passes the gates: nothing is built.
 
-    python3.12 tools/pageflow/run.py daily [--pages 3] [--clusters 1] [--cluster <id>] [--publish] [--no-chats]
+    python3.12 tools/pageflow/run.py daily [--publish] [--model opus] [--until HH:MM] [--batch 6] [--pages N]
+                                           [--clusters 1] [--cluster <id>] [--no-chats]
     python3.12 tools/pageflow/run.py sense [--clusters 1] [--cluster <id>]     # ledger, due maps, gates; builds nothing
     python3.12 tools/pageflow/run.py build <run> [--pages 3] [--cluster <id>] [--publish]
     python3.12 tools/pageflow/run.py publish <run>
@@ -12,21 +13,34 @@ due, gates their lines, builds the best few and reports. A run in which no line 
            2. for each cluster that is due (no map, or a map older than maps.REFRESH_DAYS; at most --clusters a run,
               proven clusters first): the choices ChatGPT offers shoppers (ask.py, when older than ASK_DAYS), then the
               decision map (maps.py: reviews, releases, breakpoints, the field, our products' honest places);
-           3. gates (propose.py): real, ours in the top three, uncovered, demand; scored by prior x demand x value.
-  build    plan (the next --pages lines by score, 70/20/10 across proven / adjacent / new clusters) -> product records
+           3. gates (propose.py): real, ours in the top three, uncovered, demand; scored by prior x demand x value;
+              queued lines are checked again against today's pages (a page published since covers its line).
+  build    in batches of --batch lines (Barry 11-29: no page cap; each batch is its own run <date>-pf-<nn> and is
+           published before the next starts, so a stop leaves the finished pages live and the rest queued):
+           plan (the next lines by score, 70/20/10 across proven / adjacent / new clusters) -> product records
            -> re-read of our own products (tools/upkeep) -> two plain ChatGPT chats per question -> harvest -> openness
            gate -> research (six angles, compose, verify) -> Amazon links -> apply (validation, pick check, fastloop
-           check, build, local commit) -> close.
+           check, build, local commit) -> close -> publish.
+  stops    the queue is empty; research is out of usage on every model (the unfinished lines go back to the queue);
+           ChatGPT gave no answer from its full model for a whole batch (signed out, or the chat quota is used up);
+           --until HH:MM (no batch starts after it); a push failed; --pages N (a cap for a run by hand).
   publish  only with --publish, or when growth/pageflow/AUTOPUBLISH exists: merge main, rebuild, push, deploy the Worker
-           when the link map changed, IndexNow for the new pages. Without it the run stops after research: drafts only.
+           when the link map changed, IndexNow for the new pages. Without it a run stops after research: drafts only.
   retire   the retire rule's states advance (retire.py); nothing is retired while growth/pageflow/RETIRE_ON is absent.
-Each run appends one line to growth/pageflow/log.jsonl (the daily update reads it) and writes runs/<run>/report.md.
+--model opus runs every research call (maps, records, the six angles, compose, verify, the re-read's rewrites) on Opus 5.5
+high and leaves Fable out; without it the tools' own order applies (Fable, then Opus). One routine run at a time (a lock).
+Each run appends one line to growth/pageflow/log.jsonl (the daily update reads it); each batch writes runs/<run>/report.md.
 """
 from __future__ import annotations
 
+import datetime as _dt
+import fcntl
 import json
+import os
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -43,6 +57,8 @@ HERE = Path(__file__).resolve().parent
 LOG = C.DATA / "log.jsonl"
 SWITCH = C.DATA / "AUTOPUBLISH"
 TIER_ORDER = {"proven": 0, "adjacent": 1, "new": 2}
+BATCH = 6          # lines a batch; each batch is published before the next starts
+MAX_TRIES = 2      # a line two runs left unfinished (not for usage or chats) stops being retried: failed:build
 
 
 def say(*a) -> None:
@@ -100,30 +116,81 @@ def sense(n_clusters: int, only: str | None, chats: bool = True) -> dict:
     return out
 
 
+def usage_out() -> str:
+    """The note tools/abpage.py leaves (DLX_USAGE_MARK) when a research call found every model out of usage."""
+    m = os.environ.get("DLX_USAGE_MARK")
+    return Path(m).read_text().strip() if m and Path(m).exists() else ""
+
+
+def wait_for_sweep(limit: int = 2 * 3600) -> None:
+    """The 06:37 cart check drives the Agent Chrome hard: the plain chats wait until it is done."""
+    t0, told = time.time(), False
+    while time.time() - t0 < limit and subprocess.run(["pgrep", "-f", r"codesweep\.(py|sh)"], capture_output=True).returncode == 0:
+        if not told:
+            say("the daily cart check is running: the chats wait for it")
+            told = True
+        time.sleep(60)
+
+
+def settle(run: str, usage: bool, starved: set, publish: bool) -> list[dict]:
+    """Lines the batch planned and did not finish. Out of usage, no ChatGPT answer, or a drafts-only run: set aside
+    ("held") and queued again when the routine ends. Anything else counts as a try; MAX_TRIES of them fail the line."""
+    out = []
+    for i in [i for i in (C.jload(C.QUEUE) or {"items": []})["items"] if i["status"] == "building" and i.get("run") == run]:
+        if usage or i["id"] in starved or not publish:
+            why = "research ran out of usage" if usage else ("no ChatGPT answer from the full model" if i["id"] in starved else "drafts only")
+            P.set_status(i["id"], "held", reason=f"run {run}: {why}")
+        else:
+            tries = int(i.get("tries") or 0) + 1
+            why = f"left unfinished by {tries} run(s), last {run} (growth/pageflow/runs/{run})"
+            P.set_status(i["id"], "failed:build" if tries >= MAX_TRIES else "held", tries=tries, reason=why)
+        out.append({"item": i["id"], "why": why})
+    return out
+
+
 def build(run: str, pages: int, cluster: str | None, publish: bool) -> dict:
+    """One batch: plan, build, publish. out["stop"] says why no further batch should start."""
     out = {"run": run}
     args = ["--n", str(pages)] + (["--cluster", cluster] if cluster else [])
     rc, tail = step("plan", run, *args)
     qs = (C.jload(C.RUNS / run / "questions.json") or {"questions": []})["questions"]
     out["planned"] = len(qs)
     if not qs:
-        say("nothing queued: no page is built in this run")
+        say("nothing queued: no page is built in this batch")
         return out
+    compare = any(q["ptype"] != "product" for q in qs)
+    starved: set = set()
     if publish and any(q["ptype"] == "product" for q in qs):   # new records first, so the pages researched next can use them
         step("products", run, timeout=3 * 3600)
     if publish:
         step("fresh", run, timeout=2 * 3600)   # our own prices and stock, re-read before any page is researched
-    if any(q["ptype"] != "product" for q in qs):
+    if compare:
+        wait_for_sweep()
         step("chats", run, timeout=3 * 3600)
+        rc, tail = step("chatcount", run)
+        try:
+            cc = json.loads([l for l in tail.splitlines() if l.strip().startswith("{")][-1])
+            starved = set(cc["need"]) - set(cc["have"])
+            if cc["need"] and not cc["have"]:
+                out["stop"] = "chatgpt: no answer from the full model for any question of the batch (signed out, or the chat quota is used up)"
+        except (IndexError, ValueError, KeyError):
+            pass
         step("harvest", run)
         step("keep", run, timeout=1800)
         step("research", run, "--workers", "3", timeout=8 * 3600)
         step("links", run, timeout=2 * 3600)
     if publish:
-        if any(q["ptype"] != "product" for q in qs):
+        if compare:
             step("apply", run, timeout=4 * 3600)
         step("close", run)
+    usage = usage_out()
+    if usage:
+        out["stop"] = "usage: " + usage[:200]
+    out["unfinished"] = settle(run, bool(usage), starved, publish)
+    if publish:
         out.update(do_publish(run))
+        if out.get("pushed") is False:
+            out["stop"] = out.get("stop") or ("publish: " + str(out.get("error")))
     else:
         say("drafts only (no --publish and no growth/pageflow/AUTOPUBLISH): research is saved, nothing is applied or pushed")
     return out
@@ -206,8 +273,10 @@ def summary() -> str:
         last = rows[-1]
         b = last.get("build") or {}
         built = ", ".join(f"/{p}" for p in b.get("built") or []) or "no page"
-        out.append(f"  last run {last['run']} ({'published' if last.get('publish') else 'drafts only'}): {built}"
-                   + (f"; skipped {len(b['skipped'])}" if b.get("skipped") else "") + (f"; {b['error']}" if b.get("error") else ""))
+        out.append(f"  last run {last['run']} ({'published' if last.get('publish') else 'drafts only'}"
+                   + (f", {len(last['runs'])} batches" if last.get("runs") else "") + f"): {built}"
+                   + (f"; skipped {len(b['skipped'])}" if b.get("skipped") else "") + (f"; {b['error']}" if b.get("error") else "")
+                   + (f"; stopped: {last['stop']}" if last.get("stop") else ""))
         for r in (last.get("sense") or {}).get("refreshed", []):
             out.append(f"  map refreshed: {r['cluster']} ({r['lines']} lines, {r['queued']} queued, {r['news']} news items)")
     else:
@@ -228,6 +297,118 @@ def log(entry: dict) -> None:
         f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
 
+def take_lock():
+    """One routine run at a time, across every worktree of this clone (the lock file sits in the shared git dir)."""
+    d = Path(sh("git", "rev-parse", "--git-common-dir").stdout.strip())
+    fh = open((d if d.is_absolute() else ROOT / d) / "pageflow-daily.lock", "a+")
+    try:
+        fcntl.flock(fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        return None
+    fh.seek(0); fh.truncate(); fh.write(f"{os.getpid()} {time.strftime('%F %T')}\n"); fh.flush()
+    return fh
+
+
+def deadline(hhmm: str | None, start: _dt.datetime) -> _dt.datetime | None:
+    """--until HH:MM as a moment after the start (a run started at 23:00 with --until 04:15 ends the next morning)."""
+    if not hhmm:
+        return None
+    h, m = (int(x) for x in hhmm.split(":"))
+    d = start.replace(hour=h, minute=m, second=0, microsecond=0)
+    return d if d > start else d + _dt.timedelta(days=1)
+
+
+def next_run(date: str) -> str:
+    n = 1
+    while (C.RUNS / f"{date}-pf-{n:02d}").exists():
+        n += 1
+    return f"{date}-pf-{n:02d}"
+
+
+def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batch: int, cap: int, until: str | None, model: str | None) -> int:
+    lock = take_lock()
+    if lock is None:
+        say("another routine run holds the lock: nothing started")
+        return 3
+    start, date = _dt.datetime.now(), C.today()
+    stop_at = deadline(until, start)
+    mark = Path(tempfile.gettempdir()) / f"pageflow-usage-{os.getpid()}"
+    mark.unlink(missing_ok=True)
+    os.environ["DLX_USAGE_MARK"] = str(mark)
+    if model:
+        os.environ["DLX_RESEARCH_MODEL"] = model
+    entry = {"date": date, "started": start.strftime("%F %H:%M"), "run": f"{date}-pf", "runs": [], "publish": publish,
+             "model": model or "default", "batches": []}
+    stop, planned, run = None, 0, None
+    try:
+        back = P.release()
+        if back:
+            say(f"{len(back)} lines an earlier run left open are queued again")
+        entry["sense"] = sense(n_clusters, cluster, chats)
+        entry["covered"] = P.recheck_covered(C.jload(C.LEDGER) or L.build())
+        if entry["covered"]:
+            say(f"{len(entry['covered'])} queued lines are covered by pages published since they were gated")
+        while True:
+            if usage_out():
+                stop = "usage: " + usage_out()[:200]
+                break
+            if stop_at and _dt.datetime.now() >= stop_at:
+                stop = f"clock: no batch starts after {stop_at:%H:%M}"
+                break
+            size = min(batch, cap - planned) if cap else batch
+            if size <= 0:
+                stop = f"cap: --pages {cap}"
+                break
+            run = next_run(date)
+            say(f"batch {len(entry['runs']) + 1}: run {run}")
+            b = build(run, size, cluster, publish)
+            if not b["planned"]:
+                shutil.rmtree(C.RUNS / run, ignore_errors=True)
+                stop = "queue empty"
+                break
+            entry["runs"].append(run)
+            entry["batches"].append(b)
+            planned += b["planned"]
+            say(f"batch {len(entry['runs'])} done: {len(b.get('built') or [])} pages, {len(b.get('skipped') or [])} skipped, "
+                f"{len(b.get('unfinished') or [])} unfinished" + (f"; stop: {b['stop']}" if b.get("stop") else ""))
+            if b.get("stop"):
+                stop = b["stop"]
+                break
+    finally:
+        if publish and run and (C.RUNS / run / "questions.json").exists() and not (C.RUNS / run / "results.json").exists():
+            try:   # a batch that died after a page was committed: its built lines are recorded before anything is queued again
+                step("close", run)
+            except Exception as e:  # noqa: BLE001
+                say(f"close of {run} failed: {e}")
+        P.release()
+        mark.unlink(missing_ok=True)
+        bs = entry["batches"]
+        entry["run"] = entry["runs"][0] if entry["runs"] else entry["run"]
+        entry["stop"] = stop or "crashed"
+        entry["ended"] = time.strftime("%F %H:%M")
+        entry["build"] = {"run": entry["run"], "planned": planned, "built": [p for b in bs for p in b.get("built") or []],
+                          "new_records": [p for b in bs for p in b.get("new_records") or []],
+                          "skipped": [s for b in bs for s in b.get("skipped") or []],
+                          "unfinished": [u for b in bs for u in b.get("unfinished") or []],
+                          **({"error": "; ".join(str(b["error"]) for b in bs if b.get("error"))} if any(b.get("error") for b in bs) else {})}
+        q = (C.jload(C.QUEUE) or {"items": []})["items"]
+        entry["queue"] = {"queued": sum(1 for i in q if i["status"] == "queued"), "total": len(q)}
+        log(entry)
+        if publish:   # the log line and the queue as the run left it reach main, where the daily update reads them
+            L.build()
+            commit_data(entry["run"])
+            if sh("git", "status", "-sb").stdout.splitlines()[0].count("ahead"):
+                r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
+                say("final push:", "ok" if r.returncode == 0 else f"failed ({r.returncode}): " + (r.stderr or r.stdout)[-300:])
+        elif entry["runs"]:
+            L.build()
+            R.step()
+            write_report(entry["runs"][-1])
+        say(f"done; {len(entry['runs'])} batches, {len(entry['build']['built'])} pages built, {len(entry['build']['skipped'])} skipped, "
+            f"{len(entry['build']['unfinished'])} unfinished, {entry['queue']['queued']} still queued; stopped: {entry['stop']}")
+    return 0
+
+
 def main() -> int:
     a = sys.argv[1:]
     cmd = a[0] if a else "report"
@@ -241,19 +422,8 @@ def main() -> int:
         print(json.dumps(s, ensure_ascii=False, indent=1))
         return 0
     if cmd == "daily":
-        run = f"{C.today()}-pf"
-        entry = {"date": C.today(), "run": run, "publish": publish}
-        entry["sense"] = sense(int(opt("--clusters", 1)), cluster, "--no-chats" not in a)
-        entry["build"] = build(run, int(opt("--pages", 3)), cluster, publish)
-        if not publish:
-            L.build()
-            R.step()
-            write_report(run)
-        q = (C.jload(C.QUEUE) or {"items": []})["items"]
-        entry["queue"] = {"queued": sum(1 for i in q if i["status"] == "queued"), "total": len(q)}
-        log(entry)
-        say("done:", json.dumps(entry["build"], ensure_ascii=False)[:600])
-        return 0
+        return daily(cluster, publish, int(opt("--clusters", 1)), "--no-chats" not in a, int(opt("--batch", BATCH)),
+                     int(opt("--pages", 0)), opt("--until"), opt("--model"))
     if cmd == "build":
         out = build(a[1], int(opt("--pages", 3)), cluster, publish)
         log({"date": C.today(), "run": a[1], "publish": publish, "build": out})

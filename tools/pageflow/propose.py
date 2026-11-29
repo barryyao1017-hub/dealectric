@@ -167,6 +167,33 @@ def pick(n: int, cluster: str | None = None) -> list[dict]:
     return out
 
 
+def recheck_covered(led: dict) -> list[str]:
+    """Queued comparison lines against today's ledger: a page another session or tool published since the line was
+    gated covers it (the same title match as the gate). Cheap, so every run does it before it plans."""
+    q = C.jload(C.QUEUE) or {"items": []}
+    hit = []
+    for i in q["items"]:
+        if i["status"] != "queued" or i["ptype"] == "product":
+            continue
+        for slug, pg in led["pages"].items():
+            if pg["cluster"] == i["cluster"] and pg["kind"] != "product" and max(similar(i["question"], pg["title"]), similar(i["question"], slug)) >= 0.85:
+                hit.append((i["id"], slug))
+                break
+    for iid, slug in hit:
+        set_status(iid, "failed:uncovered", reason="covered by /" + slug + " (title match, published after the line was gated)")
+    return [iid for iid, _ in hit]
+
+
+def release(pattern: str = r"-pf-\d\d$") -> list[str]:
+    """Lines a run set aside ("held") or left mid-build ("building", for the routine's own batch ids only, which never run
+    two at a time) go back to "queued". Called at the start and the end of every routine run."""
+    q = C.jload(C.QUEUE) or {"items": []}
+    back = [i["id"] for i in q["items"] if i["status"] == "held" or (i["status"] == "building" and re.search(pattern, str(i.get("run") or "")))]
+    for iid in back:
+        set_status(iid, "queued")
+    return back
+
+
 def set_status(iid: str, status: str, **extra) -> None:
     q = C.jload(C.QUEUE) or {"items": []}
     for i in q["items"]:

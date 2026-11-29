@@ -86,6 +86,9 @@ PAGE_RULES = """- Title and H1: the shopper's question in its own plain words, w
   return status "skip" with the reason."""
 
 
+USAGE = re.compile(r"usage limit|limit reached|reached your \w+ limit|out of (extra )?usage|weekly limit|session limit|usage credits", re.I)
+
+
 def rdir(run: str) -> Path:
     return C.RUNS / run
 
@@ -358,6 +361,9 @@ def products(run: str) -> list[dict]:
         if not draft:
             draft = A.claude(product_prompt(q), timeout=2400)
             draft.pop("_meta", None)
+            if draft.get("status") == "error" and USAGE.search(str(draft.get("reason"))):   # out of usage: the line stays open for the next run
+                out.append({"folder": q["slug"], "status": "usage", "reason": str(draft.get("reason"))[:200]})
+                continue
             C.jsave(d / "draft.json", draft)
         if draft.get("status") != "ok" or not draft.get("products"):
             draft["gate"] = {"date": C.today(), "pass": False, "skipped": True, "errors": [draft.get("reason") or "no record returned"]}
@@ -463,6 +469,10 @@ def main() -> int:
         return chats(run)
     if cmd == "fresh":
         return fresh(run)
+    if cmd == "chatcount":   # read by run.py: a batch whose questions got no answer from the full model stops the run
+        need = [q for q in questions(run) if q["ptype"] in TYPE_RULES]
+        print(json.dumps({"need": [q["item"] for q in need], "have": [q["item"] for q in need if _chat_files(run, q["slug"])]}))
+        return 0
     if cmd == "keep":
         k = keep(run)
         for f, v in k["folders"].items():

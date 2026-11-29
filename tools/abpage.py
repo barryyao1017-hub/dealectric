@@ -32,6 +32,7 @@ import ast
 import concurrent.futures as cf
 import datetime as _dt
 import json
+import os
 import re
 import subprocess
 import sys
@@ -73,6 +74,25 @@ ANGLES = {
           "picks and catalog cards, our products, what the cited rival pages list), each priced from the maker's or "
           "the shown retailer's page today with the date, and the one reason each loses where it loses."),
 }
+
+
+def models() -> list[tuple[str, str]]:
+    """The models a call tries, read at call time. DLX_RESEARCH_MODEL=opus (page flow runs, Barry 11-29: "Opus 5.5 on
+    high") leaves Fable out; unset, it is MODELS."""
+    if os.environ.get("DLX_RESEARCH_MODEL", "").lower() in ("opus", "claude-opus-5-5"):
+        return [m for m in MODELS if m[0].startswith("claude-opus")]
+    return MODELS
+
+
+def _mark_usage(last: dict) -> None:
+    """Every model answered with a usage limit: leave a note where the caller asked for one (DLX_USAGE_MARK), so a long
+    run stops instead of marking the rest of its work as failed (tools/pageflow/run.py)."""
+    mark = os.environ.get("DLX_USAGE_MARK")
+    if mark:
+        try:
+            Path(mark).write_text(f"{_dt.datetime.now().isoformat(timespec='seconds')} {last.get('model')}: {str(last.get('reason'))[:300]}\n")
+        except OSError:
+            pass
 
 
 def today() -> str:
@@ -158,7 +178,7 @@ def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threadin
     t = str(ROOT / "tools")
     allowed = ["WebSearch", "WebFetch", f"Bash(python3.12 {t}/storecheck.py:*)", f"Bash(python3.12 {t}/amzcheck.py:*)"]
     last = None
-    for model, effort in MODELS:
+    for model, effort in models():
         if model.startswith("claude-fable") and _fable_out.is_set():
             continue
         cmd = [E.claude_cli(), "-p", prompt, "--model", model, "--effort", effort, "--output-format", "json"]
@@ -198,6 +218,8 @@ def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threadin
             out = {"status": "error", "reason": "no parsable JSON in the reply", "raw": msg[-2000:]}
         out["_meta"] = {"model": model, "effort": effort, "turns": d.get("num_turns"), "cost_usd_list": d.get("total_cost_usd")}
         return out
+    if last:
+        _mark_usage(last)
     return last or {"status": "error", "reason": "no model answered"}
 
 
