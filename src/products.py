@@ -9277,6 +9277,23 @@ PRODUCTS = [
  "fit": 'It suits typists who enter numbers every day and want a thin, all-aluminum wireless board with a number pad that works on Mac and Windows. Shoppers on a budget who want a number pad should look at the Gamakay TK101 ($47.99, 98%, wireless). Anyone who can do without the number pad can get the same Flow 2 hardware in a smaller case with the Lofree Flow 2 84 ($159).',
  "caveats": ['Pulse switches are tactile and not silent. For a shared room, the Void silent linear version costs $179 and comes only in Silver.', 'PCWorld calls the layout cramped: the arrow keys have no gap around them, and the 3 cm strip to the right of the number pad only adjusts volume.', 'PCWorld found that VIA remapping is fiddly and needs a configuration file you request from Lofree.', "PCWorld notes the battery level is hard to check. Lofree's 120 h rating falls to about 14 h with the backlight at full.", "The USB-C port is on the right edge (Notebookcheck). The cable in the box is USB-C to USB-A (Igor'sLab), so a laptop with only USB-C ports needs an adapter.", "The connection-mode switch is hidden under one of the flip-out feet (Igor'sLab).", 'FR (AZERTY) and DE (QWERTZ) layouts cost $175 or more, and DE was out of stock on 2026-11-29.', 'Warranty: 12 months from delivery, battery included (Lofree warranty page, read 2026-11-29).', "Returns: the buyer pays shipping to Lofree's Hong Kong warehouse, and the page states no return window (Lofree refund policy, read 2026-11-29)."]},
 
+{"slug": 'iniu-carry-20k-45w-p51l-e2',
+ "brand": 'INIU',
+ "program": 'amazon:us',
+ "asin": 'B0DCZ56QNL',
+ "category": 'power-bank',
+ "name": 'INIU Carry 20K Power Bank, 20,000 mAh, 45 W (P51L-E2)',
+ "model": 'P51L-E2',
+ "url": 'https://www.amazon.com/dp/B0DCZ56QNL',
+ "price": None,
+ "verified": '2026-11-29',
+ "specs": [('Capacity', '20,000 mAh (INIU)'), ('Max to one device', '45 W USB-C (INIU rating)'), ('Delivered capacity', '18,518–19,660 mAh, 93–98% of rated (Techtest)'), ('Under a sustained laptop load', 'About 40 W, falling to 17 W after about 30 min; about 27 W once hot (Techtest)'), ('Recharge', 'About 4 h at up to 27 W input (Techtest)'), ('Weight', '330 g, measured by Techtest')],
+ "warranty": '3 years; INIU replaces units with quality issues (iniushop.com)',
+ "returns": "Bought on iniushop.com: you can request a return within 30 days of receiving it. The bank must be unused, in its original packaging, with proof of purchase. INIU's policy excludes sale items (iniushop.com refund policy).",
+ "summary": "A 20,000 mAh bank whose 45 W USB-C rating clears Apple's 40 W fast-charge line for iPhone 17, 17 Pro and 17 Pro Max. Techtest measured 93–98% of its rated capacity reaching the device.",
+ "fit": "Phone and tablet charging on the go, especially an iPhone 17, 17 Pro or 17 Pro Max, where the bank's weight matters.",
+ "caveats": ['Techtest saw output settle near 27 W once the bank was hot under a laptop load, so treat the 45 W figure as a phone and tablet figure.', "Under the budget only at Amazon's price; INIU's own store lists it higher.", "Amazon's listing title does not name the P51L-E2 model; check the model on the listing before buying."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

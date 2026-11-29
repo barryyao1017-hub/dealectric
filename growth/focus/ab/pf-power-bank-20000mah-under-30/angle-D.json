@@ -1,0 +1,65 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the 20,000 mAh / 45 W Baseus EnerFill's own label caps total output at 5V/3A (15 W) when more than one output is in use. Its 45 W per cable and its 'four devices at once' only hold one device at a time. The same label gives rated capacity at 5 V as 12,000 mAh, 60% of the 20,000 mAh on the box.",
+ "standout": 2,
+ "standout_why": "Compared against dealectric.com/best-20000mah-power-bank-under-50 (ChatGPT cited it), powerbank-online.com/article/best-20000mah-power-bank/ and mobilecpu.com/best-20000mah-power-banks/. Our under-$50 page gives the 15 W shared fallback only for the Anker Zolo A1689 (from Techtest). For the Baseus FC11 it says the split is unknown ('has not said how power is split across outputs'). powerbank-online says in general terms that output may 'drop sharply when a second device is plugged in' and names no figure for any under-$30 bank. mobilecpu only says the NOBIS 45 W is 'shared'. Notebookcheck's FC11 article (Polly Allcock, 2026-02-18) says 'it is unclear how the power is distributed'. No rival quotes a 5 V rated-capacity figure from a label: powerbank-online and mobilecpu only give the 3.7 V cell figure (74 Wh), and powerbank-online adds a general 60–70% delivery estimate. Rivals already cover throttling (INIU Carry, on our page) and general power sharing, so this adds a figure, not a new topic.",
+ "decides": "This confirms the pick and does not flip it. Under $30, both 45 W banks (INIU Carry 20K 45W P51L-E2 and Baseus EnerFill FC11 20K 45W) should be ranked on what one port gives one device. The FC11's four-cable, four-device pitch should not count as a speed advantage: per the label ChargerLab photographed, every output together shares 15 W once a second device joins. That is less than the onn 20W gives a single phone. The page should tell a shopper who picks 20,000 mAh 'for several devices' that two phones at once charge at phone-trickle speed on this bank. The 12,000 mAh at 5 V figure backs the cluster rule that mAh is a size class, not a charge count. I could not get the INIU's own multi-device figure (see unsourced), so the page must not claim the INIU behaves differently.",
+ "candidates": [
+  "INIU Carry 20K 45W (P51L-E2)",
+  "Baseus EnerFill FC11 20,000 mAh 45W",
+  "Cuktech CP253L 20K",
+  "onn 20,000mAh 20W Power Bank"
+ ],
+ "findings": [
+  {
+   "product": "Baseus EnerFill 20,000 mAh 45W with dual built-in cables (FC11 family)",
+   "label": "Total output with more than one output in use (label)",
+   "value": "5V/3A (15 W)",
+   "source": "https://www.chargerlab.com/teardown-of-the-baseus-enerfill-20000mah-45w-power-bank-with-dual-built-in-cables/",
+   "source_title": "Teardown of the Baseus EnerFill 20000mAh 45W Power Bank with Dual Built-in Cables (ChargerLAB, 2026-10-27)",
+   "read": "2026-11-29",
+   "note": "Label text as ChargerLAB transcribed it: 'Total Output: 5V/3A'. 5 V × 3 A = 15 W. Per-port lines on the same label: USB-C and USB-C cable up to 20V/2.25A (45 W), USB-A up to 11V/3A. Variant caution: the unit torn down has one USB-C cable, one Lightning cable (OUT4) and NFC. The US FC11 Dealectric links has two USB-C cables. Baseus's US page returned HTTP 429 on four tries, so I could not confirm the US label carries the same line."
+  },
+  {
+   "product": "Baseus EnerFill 20,000 mAh 45W with dual built-in cables (FC11 family)",
+   "label": "Rated capacity at 5 V output (label)",
+   "value": "12,000 mAh at 5V/3A; rated energy 73 Wh (7.3 V / 10,000 mAh, two 10,000 mAh cells)",
+   "source": "https://www.chargerlab.com/teardown-of-the-baseus-enerfill-20000mah-45w-power-bank-with-dual-built-in-cables/",
+   "source_title": "Teardown of the Baseus EnerFill 20000mAh 45W Power Bank with Dual Built-in Cables (ChargerLAB, 2026-10-27)",
+   "read": "2026-11-29",
+   "note": "12,000 ÷ 20,000 = 60% of the box figure reaches a USB device at 5 V, by the maker's own label. ChargerLAB reports the cells as EVE 136079GS3, 3.65 V, 10,000 mAh, 36.5 Wh each. Same variant caution as above."
+  },
+  {
+   "product": "Baseus EnerFill 20,000 mAh 45W with dual built-in cables (FC11 family)",
+   "label": "Power controller",
+   "value": "One Injoinic IP5385 synchronous buck-boost power-bank SoC",
+   "source": "https://www.chargerlab.com/teardown-of-the-baseus-enerfill-20000mah-45w-power-bank-with-dual-built-in-cables/",
+   "source_title": "Teardown of the Baseus EnerFill 20000mAh 45W Power Bank with Dual Built-in Cables (ChargerLAB, 2026-10-27)",
+   "read": "2026-11-29",
+   "note": "ChargerLAB describes it as 'a synchronous buck-boost power bank controller integrating UFCS fast charging', with the fast-charge protocol controller, MCU and converter in one chip. That is one converter serving every output. Linking this to the 5V/3A multi-output total is my reading of the teardown; ChargerLAB does not say it."
+  },
+  {
+   "product": "Baseus EnerFill FC11 20,000 mAh 45W (US/international)",
+   "label": "Maker's per-output ratings and device count, as Notebookcheck reports them",
+   "value": "Two built-in USB-C cables up to 45 W each; USB-C port 45 W; USB-A 33 W; four devices at once; 30 W USB-C input; about 363 g",
+   "source": "https://www.notebookcheck.net/Baseus-releasing-new-20K-45W-portable-power-bank-globally.1229345.0.html",
+   "source_title": "Baseus releasing new 20K 45W portable power bank globally (Notebookcheck, Polly Allcock, 2026-02-18)",
+   "read": "2026-11-29",
+   "note": "Notebookcheck: 'it is unclear how the power is distributed when multiple outputs are in use.' The teardown label above answers that. The article's $29.99 Amazon price is from February, not today."
+  }
+ ],
+ "unsourced": [
+  "INIU Carry 20K 45W (P51L-E2): output when two or three devices charge at once, and rated capacity at 5 V. iniushop.com (US, en-ca and en-au pages) returned HTTP 429 to WebFetch and HTTP 403 to storecheck.py. A search snippet quotes INIU saying only that 'total output power is shared'. I found no manual PDF or named-reviewer figure.",
+  "INIU Carry 20K 45W (P51L-E2) recharge input: a search snippet from iniushop.com/en-au shows '27W(MAX)'. I could not open the page, so it is left out.",
+  "Baseus EnerFill FC11 20K 45W, US label or manual total-output line and today's price: baseus.com and eu.baseus.com returned HTTP 429 on every try. The manuals.plus page for E00311 returned 403.",
+  "Cuktech CP253L 20K and onn 20,000mAh 20W: multi-device output and rated capacity at 5 V. I ran out of tool budget before opening their maker or retailer pages.",
+  "Amazon prices and listings: amzcheck.py search returned nothing (Amazon walled it), so no Amazon price was read today.",
+  "No price for any candidate was read today; price rows need another agent's reading."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 1.5526851999999995
+ }
+}
