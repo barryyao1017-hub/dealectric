@@ -1,0 +1,118 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got works out how much of a laptop's battery each 120 Hz+ monitor uses per hour. Worked out from ServeTheHome's USB-C power measurements and Apple's 53.8 Wh 13-inch MacBook Air M5 battery, the Arzopa Z3FC uses about 18% of the battery per hour at 50% brightness (22% at full), against 11% (17%) for the Arzopa Z1FC and at most 12.6% for the ASUS ZenScreen MB16NCG at its rated 6.79 W.",
+ "standout": 2,
+ "standout_why": "Read in full for this: Portable Monitor Gear HQ (cited), thisUSB (cited) and PCWorld's best-of (cited). Portable Monitor Gear HQ gives rated watts (Z3FC 12.9 W, MB16NCG 6.79 W, ViewSonic VX1654 11.6 W) but says no per-hour drain and 'no watt figure per refresh rate'. thisUSB gives MB16NCG ≤6.79 W rated and says only 'Your laptop battery drains faster'. PCWorld has no watts, no PPI and no drain figure. None of the three states pixel density. Not readable: Wired (cited; fetch blocked, and the cluster notes say Wired measured watts, so Wired may have the raw input but probably not the per-laptop drain), TechRepublic (403) and TechRadar (body truncated). That is why this scores 2, not 3: rivals have some of the inputs (rated or measured watts), but none has the derived drain.",
+ "decides": "Confirms the Z3FC as the overall pick and adds a cost to it. Its sharper 182 ppi panel and 180 Hz come with about 1.7× the Z1FC's measured power at 50% brightness (9.8 W vs 5.8 W). On a laptop running on battery, that is about 4.0 h vs 5.7 h until a 13-inch MacBook Air M5 is empty. So the Z1FC becomes the honest pick for running unplugged, and the MB16NCG (≤6.79 W rated, 189 ppi) for sharp text with a small power draw. It does not reorder a plugged-in gaming ranking. The Duex Float 2 Pro could not be placed on this axis because its maker page was blocked.",
+ "candidates": [
+  "Arzopa Z3FC",
+  "Arzopa Z1FC",
+  "ASUS ZenScreen MB16NCG",
+  "Mobile Pixels Duex Float 2 Pro"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "13-inch MacBook Air (M5) battery capacity",
+   "value": "53.8 Wh",
+   "source": "https://www.apple.com/macbook-air/specs/",
+   "source_title": "MacBook Air - Technical Specifications - Apple",
+   "read": "2026-11-29",
+   "note": "Apple: 'Built-in 53.8-watt-hour lithium-polymer battery'; 'Up to 15 hours wireless web'. Same page: supports up to two external displays; one display up to 4K at 240Hz or 5K at 120Hz. This is the reference laptop for the drain arithmetic below."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Measured power draw at 50% / 100% brightness",
+   "value": "9.8 W (232 nits) / 11.8 W (409 nits)",
+   "source": "https://www.servethehome.com/arzopa-z3fc-16-1in-180hz-2-5k-portable-monitor/2/",
+   "source_title": "Arzopa Z3FC 16.1in 180Hz 2.5K Portable Monitor (page 2) - ServeTheHome",
+   "read": "2026-11-29",
+   "note": "Sam Sabinash, ServeTheHome, measured 'on the Type-C power input at different brightness levels': 0% 5.9 W, 25% 7.8 W, 50% 9.8 W, 75% 10.8 W, 100% 11.8 W. The refresh rate during the test is not stated. STH gives $143 retail at time of writing (April 2026), not a current price."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Share of a 13-inch MacBook Air M5 battery used per hour (derived)",
+   "value": "18.2%/h at 50% brightness; 21.9%/h at 100%",
+   "source": "https://www.servethehome.com/arzopa-z3fc-16-1in-180hz-2-5k-portable-monitor/2/",
+   "source_title": "ServeTheHome Z3FC review p.2 + apple.com/macbook-air/specs",
+   "read": "2026-11-29",
+   "note": "9.8 W ÷ 53.8 Wh = 18.2% per hour; 11.8 ÷ 53.8 = 21.9% per hour. Assumes the monitor runs off the laptop's USB-C port; USB-C conversion losses are ignored, so the real drain is a little higher."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Estimated hours until a 13-inch MacBook Air M5 is empty with the monitor attached, light web use, 50% monitor brightness (derived)",
+   "value": "≈4.0 h",
+   "source": "https://www.apple.com/macbook-air/specs/",
+   "source_title": "Apple MacBook Air specs + ServeTheHome Z3FC p.2",
+   "read": "2026-11-29",
+   "note": "53.8 ÷ (53.8/15 + 9.8) = 53.8 ÷ 13.39 = 4.0 h. Apple's 15 h wireless-web figure implies about 3.59 W average laptop draw; STH's 9.8 W is added on top. This is an estimate that combines two different tests, so present it as one."
+  },
+  {
+   "product": "Arzopa Z1FC",
+   "label": "Measured power draw at 50% / 100% brightness",
+   "value": "5.8 W / 9.0 W",
+   "source": "https://www.servethehome.com/arzopa-z1fc-16-1in-144hz-portable-monitor-review/",
+   "source_title": "Arzopa Z1FC 16.1in 144Hz Portable Monitor Review - ServeTheHome",
+   "read": "2026-11-29",
+   "note": "Sam Sabinash, ServeTheHome: 0% 3.5 W, 25% 4.6 W, 50% 5.8 W, 75% 7.3 W, 100% 9.0 W. Input and refresh rate during the test are not stated."
+  },
+  {
+   "product": "Arzopa Z1FC",
+   "label": "Share of a 13-inch MacBook Air M5 battery used per hour (derived)",
+   "value": "10.8%/h at 50% brightness; 16.7%/h at 100%",
+   "source": "https://www.servethehome.com/arzopa-z1fc-16-1in-144hz-portable-monitor-review/",
+   "source_title": "ServeTheHome Z1FC review + apple.com/macbook-air/specs",
+   "read": "2026-11-29",
+   "note": "5.8 ÷ 53.8 = 10.8% per hour; 9.0 ÷ 53.8 = 16.7% per hour. Estimated time to empty, light web use: 53.8 ÷ (3.59 + 5.8) = 5.7 h."
+  },
+  {
+   "product": "ASUS ZenScreen MB16NCG",
+   "label": "Rated power consumption and derived share of a 13-inch MacBook Air M5 battery used per hour",
+   "value": "≤6.79 W rated → ≤12.6%/h",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-mb16ncg/techspec/",
+   "source_title": "ZenScreen MB16NCG Tech Specs | ASUS USA",
+   "read": "2026-11-29",
+   "note": "ASUS: 'Power Consumption : ≤6.79W' (maker rating, not measured). 6.79 ÷ 53.8 = 12.6% per hour. The same page gives 2560x1600, 16-inch, 400 cd/m² typ., 0.90 kg (1.98 lbs), USB-C 48~155 Hz, mini HDMI 48~120 Hz."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Pixel density (derived)",
+   "value": "182 ppi",
+   "source": "https://portablemonitorgearhq.com/blog/best-high-refresh-rate-portable-monitors-120hz-144hz",
+   "source_title": "Best 120Hz & 144Hz Portable Monitors (2026) | Portable Monitor Gear HQ",
+   "read": "2026-11-29",
+   "note": "√(2560² + 1440²) ÷ 16.1 = 2937.2 ÷ 16.1 = 182.4 ppi. Inputs are 16.1-inch, 2560 × 1440, 180 Hz USB-C / 144 Hz HDMI, as listed on that page (Arzopa's own page returned 429)."
+  },
+  {
+   "product": "Arzopa Z1FC",
+   "label": "Pixel density (derived)",
+   "value": "137 ppi",
+   "source": "https://portablemonitorgearhq.com/blog/best-high-refresh-rate-portable-monitors-120hz-144hz",
+   "source_title": "Best 120Hz & 144Hz Portable Monitors (2026) | Portable Monitor Gear HQ",
+   "read": "2026-11-29",
+   "note": "√(1920² + 1080²) ÷ 16.1 = 2202.9 ÷ 16.1 = 136.8 ppi. Inputs are 16.1-inch, 1920 × 1080, 144 Hz, as listed on that page."
+  },
+  {
+   "product": "ASUS ZenScreen MB16NCG",
+   "label": "Pixel density (derived)",
+   "value": "189 ppi",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-mb16ncg/techspec/",
+   "source_title": "ZenScreen MB16NCG Tech Specs | ASUS USA",
+   "read": "2026-11-29",
+   "note": "√(2560² + 1600²) ÷ 16 = 3018.9 ÷ 16 = 188.7 ppi."
+  }
+ ],
+ "unsourced": [
+  "Mobile Pixels Duex Float 2 Pro power draw, resolution and today's price: mobilepixels.us/products/duex-float returned 429 to WebFetch (also the .json endpoint), and storecheck returned HTTP 403. A search for its manual found nothing. A search snippet attributes 7.5 W typical to B&H, but that is a retailer and I did not open it, so I left it out. Because of this, its drain and ppi are not in the findings. If its 16-inch 2560×1600 is confirmed, the ppi would equal the MB16NCG's 189.",
+  "Arzopa's own spec pages for the Z3FC and Z1FC (rated watts, price today): arzopa.com returned 429 three times and storecheck returned 403. Portable Monitor Gear HQ cites 12.9 W rated for the Z3FC, but I could not check that against Arzopa's page.",
+  "Today's prices for all four candidates. Arzopa and Mobile Pixels stores were blocked; Amazon was not tried because of the tool budget and the cluster note that the Z3FC's Amazon reading ($31.44 on 2026-11-27) was unusable.",
+  "Power draw at different refresh rates (e.g. 60 vs 180 Hz). ServeTheHome tested brightness only, and a reader asked about refresh without getting an answer.",
+  "Wired's measured watts and sRGB: wired.com could not be fetched, and the UGA mirror failed its SSL handshake, so I could not check whether Wired already gives a per-hour drain."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.4386733
+ }
+}

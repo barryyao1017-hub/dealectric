@@ -1,0 +1,119 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that USB-C DisplayPort Alt Mode drops to two of its four lanes when the same cable also carries USB 3 data (as most hubs and docks do). By VESA's own example, those two lanes are sized for 4K at 60 Hz. The Arzopa Z3FC's 2560×1440 at 180 Hz is 663.6 million pixels a second, 33% more than 4K at 60 Hz (497.7 million), so it needs a direct four-lane port. The 120 Hz modes at 1440p (442.4 million) and at the Duex Float 2 Pro's 2560×1600 (491.5 million) stay under that example.",
+ "standout": 2,
+ "standout_why": "I compared four pages. Portable Monitor Gear HQ (cited) has the per-input caps (Z3FC 180 Hz USB-C only, 144 Hz over mini HDMI 2.0; MB16NCG HDMI 120 Hz), says consoles stop at 120 Hz, and says the cable 'has to have the bandwidth', but it never mentions lanes, hubs or docks. thisUSB (cited) names DP 1.2 Alt Mode on 60 Hz models and suggests a hub as a first purchase, but has nothing on lanes or bandwidth. PCWorld (cited) only explains that Alt Mode turns USB-C into a video input. The part of TechRadar (cited) I could read has none of it. I could not open Wired (fetch blocked), so I could not check it. None of the pages I read says that a hub or dock passing USB 3 data cuts the video bandwidth in half.",
+ "decides": "This confirms the Z3FC as the pick, with one condition: its 180 Hz needs a direct USB-C port with DP Alt Mode (or Thunderbolt/USB4), not a hub or dock. If the shopper's setup runs through a USB-C hub or dock that keeps USB 3 data, the 180 Hz is out of reach and the 120 Hz rows (Mobile Pixels Duex Float 2 Pro at 2560×1600, or any 1440p panel at 120 Hz) lose nothing. That puts a mechanism-based reason behind the 120 Hz floor and lets our Duex Float 2 Pro honestly win the 'through a dock or hub, 16:10' segment.",
+ "candidates": [
+  "Arzopa Z3FC",
+  "Arzopa Z1FC",
+  "Mobile Pixels Duex Float 2 Pro",
+  "ASUS ZenScreen MB16NCG"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "DP Alt Mode lane split when USB 3 data shares the cable",
+   "value": "DisplayPort runs on one or two of the four lanes; 'the other two lanes can be used for SuperSpeed USB data at the same time'",
+   "source": "https://www.displayport.org/pr/vesa-brings-displayport-new-usb-type-c-connector/",
+   "source_title": "VESA Brings DisplayPort to New USB Type-C Connector (VESA, 22 Sep 2014)",
+   "read": "2026-11-29",
+   "note": "VESA's own words. The same release gives the docking example: 'two lanes for DisplayPort at 8.1 Gbps per lane would allow simultaneous transfer of SuperSpeed USB data … while also supporting a 4K UHD (3840 x 2160) DisplayPort monitor.'"
+  },
+  {
+   "product": "general",
+   "label": "Per-lane link rate",
+   "value": "8.1 Gbps per lane (DisplayPort 1.3 and later); 5.4 Gbps per lane (DisplayPort 1.2a)",
+   "source": "https://www.displayport.org/pr/vesa-brings-displayport-new-usb-type-c-connector/",
+   "source_title": "VESA Brings DisplayPort to New USB Type-C Connector (VESA, 22 Sep 2014)",
+   "read": "2026-11-29",
+   "note": "Two lanes give 16.2 Gbps raw at 8.1 Gbps per lane and 10.8 Gbps raw at 5.4 Gbps per lane, before line coding and blanking."
+  },
+  {
+   "product": "general",
+   "label": "VESA's stated ceiling for DP over USB-C with simultaneous USB 3.1",
+   "value": "4K @ 60 Hz, 24-bit colour, without compression",
+   "source": "https://www.displayport.org/displayport-over-usb-c/",
+   "source_title": "DisplayPort over USB-C (displayport.org)",
+   "read": "2026-11-29",
+   "note": "Quote: '4K @60Hz 24-bit color (without compression) with simultaneous USB 3.1'. Same page: full performance 'up to 8k at 60Hz' when no USB 3 data is carried."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Pixel rate at full spec vs VESA's two-lane example",
+   "value": "663.6 Mpx/s at 2560×1440 @ 180 Hz vs 497.7 Mpx/s for 4K @ 60 Hz (+33%)",
+   "source": "https://www.displayport.org/displayport-over-usb-c/",
+   "source_title": "DisplayPort over USB-C (displayport.org)",
+   "read": "2026-11-29",
+   "note": "My arithmetic on active pixels only: 2560×1440×180 = 663,552,000; 3840×2160×60 = 497,664,000. At 24 bits that is 15.93 Gbps of pixel data against the 16.2 Gbps raw that two 8.1 Gbps lanes carry. That leaves under 2% for blanking and line coding, so 180 Hz needs four-lane Alt Mode (a direct port with no USB 3 hub on the same cable). 1440p @ 144 Hz = 530.8 Mpx/s, which is also above VESA's example. 1440p @ 120 Hz = 442.4 Mpx/s, which is under it."
+  },
+  {
+   "product": "Mobile Pixels Duex Float 2 Pro",
+   "label": "Pixel rate at full spec vs VESA's two-lane example",
+   "value": "491.5 Mpx/s at 2560×1600 @ 120 Hz, under the 497.7 Mpx/s of 4K @ 60 Hz",
+   "source": "https://www.displayport.org/displayport-over-usb-c/",
+   "source_title": "DisplayPort over USB-C (displayport.org)",
+   "read": "2026-11-29",
+   "note": "My arithmetic: 2560×1600×120 = 491,520,000. Its full 120 Hz mode stays under the 4K60 load VESA says two 8.1 Gbps lanes carry alongside USB 3.1 data. Resolution and refresh are from our record (Mobile Pixels figures). On a DP 1.2 host (5.4 Gbps per lane, 10.8 Gbps raw over two lanes) it would not fit: 491.5 Mpx/s × 24 = 11.8 Gbps."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Price, maker's US store",
+   "value": "$132.98 (Z3FC + Protective Case and Z3FC + Case + Bag in stock; Sleeve Bag variant sold out; compare-at $359.99)",
+   "source": "https://www.arzopa.com/products/arzopa-z3fc-16-1-180hz-2560x1440-qhd-portable-gaming-monitor",
+   "source_title": "Arzopa Z3FC 16.1\" 2.5K 180Hz Portable Gaming Monitor FreeSync",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product (Shopify JSON). The listing text says 180 Hz, 1440p, 400 nits, 780 g, 'Optimized for PS5, Xbox, and Steam Deck'."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Refresh by input",
+   "value": "180 Hz over USB-C only; 144 Hz over mini HDMI 2.0",
+   "source": "https://portablemonitorgearhq.com/blog/best-high-refresh-rate-portable-monitors-120hz-144hz",
+   "source_title": "Best 120Hz & 144Hz Portable Monitors (2026) | Portable Monitor Gear HQ",
+   "read": "2026-11-29",
+   "note": "Rival page that ChatGPT cited, so this is not new. Included so the writer can tell what is already covered. Arzopa's own page returned HTTP 429 twice."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Bundled cables",
+   "value": "Two USB-C cables in the box; 'only one supports carrying video'",
+   "source": "https://www.servethehome.com/arzopa-z3fc-16-1in-180hz-2-5k-portable-monitor/",
+   "source_title": "Arzopa Z3FC 16.1in 180Hz 2.5K Portable Monitor (ServeTheHome, Sam Sabinash, 12 Apr 2026)",
+   "read": "2026-11-29",
+   "note": "Sabinash: the monitor has 'two full-feature USB Type-C ports with DisplayPort Alt Mode capabilities'; the power-only cable 'does not support carrying a display signal'."
+  },
+  {
+   "product": "Arzopa Z3FC",
+   "label": "Measured brightness and gamut",
+   "value": "close to 400 nits SDR; 99% sRGB, 78% DCI-P3 and AdobeRGB",
+   "source": "https://www.pcworld.com/article/2915268/arzopa-z3fc-review-a-portable-monitor-with-a-180hz-refresh-rate.html",
+   "source_title": "Arzopa Z3FC review: A portable monitor with a 180Hz refresh rate (PCWorld, Matthew S. Smith, 29 Sep 2025)",
+   "read": "2026-11-29",
+   "note": "Smith also found 'an 18-watt power source was adequate'. No power brick is included; one is needed for HDMI input or for USB-C video without power. The review does not say which source or port drove 180 Hz."
+  },
+  {
+   "product": "Mobile Pixels Duex Float 2 Pro",
+   "label": "Price, maker's US store",
+   "value": "$247.99 (single variant, in stock; compare-at $389.99)",
+   "source": "https://www.mobilepixels.us/products/duex-float",
+   "source_title": "Duex Float 2 Pro – Mobile Pixels",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product; matches our record's store price."
+  }
+ ],
+ "unsourced": [
+  "A maker or VESA page I opened that states DisplayPort 1.x 8b/10b line coding (the 12.96 Gbps two-lane payload figure). I only saw it in a search snippet (ktcplay.com), so the arithmetic above uses raw lane rates and VESA's 4K60 example instead.",
+  "A named reviewer who ran a 120 Hz+ portable monitor through a USB-C hub or dock and reported the refresh rate it fell back to. Looked at ServeTheHome, PCWorld and Tom's Hardware for the Z3FC; Tom's Hardware's body came back truncated.",
+  "Arzopa's own statement of per-input refresh and source-port requirements for the Z3FC. arzopa.com returned HTTP 429 twice, and the manuals.plus copy of the manual returned 403.",
+  "Mobile Pixels' statement of what the laptop port needs for the Duex Float 2 Pro's 120 Hz, and whether 120 Hz works over HDMI. The store's product text is only 'Instantly Plug & Play', and the product page returned 429.",
+  "Wired's portable-monitor guide: WebFetch is blocked from wired.com, so I could not check it for lane or dock content.",
+  "Sony's PS5 and Microsoft's Xbox pages on the 120 Hz output limit. Not attempted within the call budget; the 120 Hz console cap seen here is only Portable Monitor Gear HQ's statement."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.4953565
+ }
+}
