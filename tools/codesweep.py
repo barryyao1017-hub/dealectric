@@ -751,7 +751,10 @@ def _publish(today: str, summary: dict, push: bool, deploy: bool, links: str | N
         why = next((l.strip() for l in r.stderr.splitlines() if "rejected" in l), r.stderr.strip()[:200])
         log(f"push rejected ({why}); rebuilding on top of main and retrying once")
         sh(["git", "reset", "-q", "HEAD~1"])
-        sh(["git", "checkout", "-q", "--", "docs", "worker/src/links-map.json", "worker/src/dash-meta.json"])
+        # growth/stock/page-index.json is a build product too (src/pageindex.py): left modified, the pull's autostash
+        # clashed on it on 2026-11-29 and the day's results stayed unpushed
+        sh(["git", "checkout", "-q", "--", "docs", "worker/src/links-map.json", "worker/src/dash-meta.json",
+            "growth/stock/page-index.json"])
         sh(["git", "clean", "-fdq", "--", "docs"])
         r = sh(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"])
         clash = sh(["git", "diff", "--name-only", "--diff-filter=U"]).stdout.split()
