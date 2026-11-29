@@ -1,0 +1,63 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states the electrical reason a power station's car socket can't start a car while VTOMAN's jump port can. VTOMAN's Jump 1500X manual rates the 12 V socket and the two DC ports at 120 W combined, about 10 A at 12 V. VTOMAN's Jump 600 manual rates its separate jump-start socket for 12 V vehicle batteries at 500 A starting current and 2,000 A peak, and that socket works only with VTOMAN's clamp cable, which has a blue connector.",
+ "standout": 2,
+ "standout_why": "ChatGPT's answers say only that 'a regular power station's 12V accessory outlet alone cannot jump-start an engine', with no current figures. I compared against the results it got: the VTOMAN jumper-cable page (read today) gives no amp rating, no gauge and no engine limit, and the user-manual hub and series pages are only index pages. I could not open the cited Jump 600X and V-BEYOND product pages: vtoman.com returned HTTP 429 three times today, and the reader proxy served the homepage instead. So I can't rule out that the 600X page states a jump current. That doubt is why this scores 2 and not 3.",
+ "decides": "This confirms the page's main point: the feature is a separate high-current port plus a brand-specific clamp cable. A station's 12 V car socket (about 10 A / 120 W on VTOMAN's own units, and the same class on the BLUETTI, ALLPOWERS, Anker and EcoFlow rows we link) is not a jump starter. None of our linked stations can fill this row. It also makes the cable a deciding fact. The US cable page names only the FlashSpeed 2400 and Jump 1800 as compatible, so a 600X buyer in the US has no confirmed matching cable. That favours the FlashSpeed 2400, which is sold with the cable, and the Jump 1800 at the top. None of our linked stations has a jump-start port, so under the page rules this row can't feature any of our products. That points to 'skip' unless another angle finds one.",
+ "candidates": [
+  "VTOMAN Jump 1800",
+  "VTOMAN FlashSpeed 2400",
+  "VTOMAN Jump 600X (299 Wh original)",
+  "VTOMAN Jump 1500X"
+ ],
+ "findings": [
+  {
+   "product": "VTOMAN Jump 600 (JUMP600, the earlier 600 model, not the 600X)",
+   "label": "Jump-start current rating, maker's manual",
+   "value": "500 A starting current, 2,000 A peak, for 12 V vehicle batteries",
+   "source": "https://manualslib.es/manual/829421/Vtoman-Jump-600.html?page=9",
+   "source_title": "VTOMAN Jump 600 manual, section 4.3 Jump Start Your Vehicle (manualslib.es copy)",
+   "read": "2026-11-29",
+   "note": "VTOMAN's own manual text, read from a third-party copy. Step 1: plug the blue connector of the clamp cable into the jump starter socket. Search snippets give the same 500 A / 2,000 A for the Jump 1800 manual, but I couldn't open that manual (manuals.plus 403, manuals.online 404), so I don't carry the figure over to the 600X or 1800. Step 2 in the manual says 'red clamp to negative (+)', an obvious misprint."
+  },
+  {
+   "product": "VTOMAN Jump 1500X",
+   "label": "12 V socket and DC port rating compared with the jump socket",
+   "value": "DC output rated 120 W for the cigarette-lighter socket and two DC ports together; a separate socket labelled '12V Jump start' has no rating in the spec table",
+   "source": "https://cdn.shopify.com/s/files/1/0596/3507/3193/files/Jump1500X-User_Manual_ee4bfa7c-978a-493f-bc15-b64d4d7b0eb2.pdf",
+   "source_title": "Jump1500X User Manual (VTOMAN, Shopify CDN)",
+   "read": "2026-11-29",
+   "note": "120 W ÷ 12 V = 10 A, compared with 500 A starting current on the Jump 600's jump socket: about 50 times more. The same manual says to wait at least 30 seconds after a failed start and not to jump start more than four times in a row. Read through the r.jina.ai proxy."
+  },
+  {
+   "product": "VTOMAN Jumper Cable for 12V Vehicles",
+   "label": "US compatibility, price and owner ratings",
+   "value": "'compatible with FlashSpeed 2400 and Jump1800'; $39.99 (was $59.00); 3.1 stars from 14 reviews; page shows both 'Sold out' and 'Pre order'",
+   "source": "https://vtoman.com/products/vtoman-jumper-cable-for-vtoman-power-station",
+   "source_title": "Jumper Cable for 12V Vehicles | Quick Start Solution (VTOMAN US)",
+   "read": "2026-11-29",
+   "note": "Read through the r.jina.ai proxy because vtoman.com returned 429. No amp rating, gauge or engine limit on the page. Several reviewers call the cables too short, one saying 'Jumper cables too short to be useful'. The Jump 600X isn't in the compatibility line."
+  },
+  {
+   "product": "VTOMAN Jump 600X",
+   "label": "Jump cable in the box",
+   "value": "Not included: 'VTOMAN doesn't include the jump starter cable in the package of the Jump 600X'",
+   "source": "https://www.nikktech.com/main/articles/gadgets/portable-batteries/16043-vtoman-flashspeed-600-jump-600x-supersafe-lifebms-power-stations-review?start=2",
+   "source_title": "VTOMAN FlashSpeed 600 & Jump 600X SuperSafe LifeBMS Power Stations Review, page 3 (Nikktech, published 31 December 2025)",
+   "read": "2026-11-29",
+   "note": "The reviewer's name wasn't shown on the page I read."
+  }
+ ],
+ "unsourced": [
+  "Jump-start amps for the Jump 600X, Jump 1800 and FlashSpeed 2400 from VTOMAN's own page or manual. Product pages returned HTTP 429. VTOMAN's Jump 600X manual PDF (cdn.shopify.com …PB-20A_-Jump_600X.pdf) was over 10 MB for WebFetch and came back empty through the proxy. The manuals.online and manuals.plus copies returned 403 or 404. The vtoman.com/pages/vtoman-product-specification page lists jump current only for the standalone VX1 and V4000 jump starters.",
+  "The text of the comparison table on the Jump 600X page showing the 268.8 Wh V-BEYOND without jump start (page returned 429 three times).",
+  "Battery pack voltage of the Jump 600X (whether it's a 12.8 V pack wired straight to the jump port). No VTOMAN source I could open gives it.",
+  "Engine-size limit for any VTOMAN station's jump port, and a named reviewer's test starting a car from one."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.5560255
+ }
+}

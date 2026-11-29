@@ -9345,6 +9345,23 @@ PRODUCTS = [
  "fit": 'Flyers who need a wall-style outlet for a camera charger or a laptop brick, plus a 100 W USB-C port for a modern laptop.',
  "caveats": ["The outlet is modified sine wave. Goal Zero's guidance says not to run devices with motors, older devices, or sensitive electronics such as medical or pro-audio gear on its modified-sine inverters.", 'Only the bottom USB-C port gives 100 W. The top port stops at 60 W.', 'The Sherpa 100PD looks the same and has the same battery but no AC outlet. Check that the listing says 100AC.', "MakeUseOf's MacBook Pro went from 10% to 73% before the Sherpa ran flat, so a large laptop may get less than one full charge.", 'Check who sells the Amazon listing before you buy. Goal Zero also sells it direct.']},
 
+{"slug": 'vtoman-flashspeed-2400-amazon',
+ "brand": 'VTOMAN',
+ "program": 'amazon:us',
+ "asin": 'B0GTLLYDQT',
+ "category": 'power-station',
+ "name": 'VTOMAN FlashSpeed 2400 Portable Power Station with Jumper Cable, 1,408 Wh LiFePO4, 2,400 W',
+ "model": 'FlashSpeed 2400',
+ "url": 'https://www.amazon.com/dp/B0GTLLYDQT',
+ "price": None,
+ "verified": '2026-11-29',
+ "specs": [('Jump start', '12 V jump start port; VTOMAN rates it for engines up to 8 L gas / 6 L diesel (VTOMAN US store); the Amazon listing says it comes with a heavy-duty jumper cable'), ('Capacity', '1,408 Wh LiFePO4, 3,000 cycles to 80% (VTOMAN)'), ('AC output', '2,400 W continuous, 3,200 W peak, 120 V pure sine (VTOMAN)'), ('Weight', '19 kg (41.89 lb) (VTOMAN)'), ('AC charging', 'Full in 58 min (Amazon listing title); about 1 hour at 1,500 W AC input (Amazon bullets, VTOMAN)')],
+ "warranty": "2 years (Amazon listing, 2026-11-29). VTOMAN's own terms are 12 months, plus 12 more months if you register as a VTOMAN member (VTOMAN warranty extension page, which covers purchases from VTOMAN's own site)",
+ "returns": "Returnable on Amazon until Jan 31, 2027 under Amazon's 2026 holiday window. Amazon's usual window is 30 days from delivery. The seller is VTOMAN-US (Amazon listing, 2026-11-29)",
+ "summary": 'The one VTOMAN power station sold with its jumper cable and an engine-size rating for jump starting, plus a 1,408 Wh battery and 2,400 W AC for camping and outages.',
+ "fit": 'Shoppers who want one box for camping or outage power that can also start a 12 V car with a dead battery.',
+ "caveats": ['VTOMAN gives no peak or cranking amp figure for the jump port, only the 8 L gas / 6 L diesel engine limit.', "The Amazon box-contents list doesn't name the jumper cable, though the listing's feature text says one comes with it. Check the box on arrival.", "No named reviewer has tested a jump start from it. CGMag called the included cables 'rather short'.", "VTOMAN's US store page shows 'Sold out' and 'Pre order' labels next to an available US variant. Amazon says it usually ships within 4 to 5 days."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
