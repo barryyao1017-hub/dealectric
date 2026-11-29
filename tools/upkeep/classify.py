@@ -48,6 +48,9 @@ Rules:
 - Pages also print notes for OTHER products (add-ons, other variants, "you may also need", old notices from past
   years). Ignore any note that is not about this product or one of its bundle items. If the page doesn't let you tell,
   status "unknown".
+- "store_data_lists_variant_available": true means the store's own product data lists this exact variant as
+  purchasable today: it is then "now" or "pre", never "sold". Notes for other variants, other products on the page or
+  a comparison table ("Out of stock", "Sold out") do not change that.
 - price: the price shown for this exact variant, a number, or null when the excerpt doesn't show it.
 - evidence: quote the note you relied on (or "no ship note for this product").
 
@@ -84,8 +87,25 @@ def _rule(r: dict) -> dict | None:
     return None
 
 
+BUY_BTN = re.compile(r"add( selected)? to cart|add to bag|buy (it )?now|pre-?order|checkout", re.I)
+NOT_BUY = re.compile(r"sold|out of stock|unavailable|notify", re.I)
+
+
+def _not_sold_when_listed(r: dict, x: dict) -> dict:
+    """A Shopify variant the store's data lists as available is not sold out, whatever stray text the page carries
+    (2026-11-29: hidden option labels and other products' "Out of stock" notes were read as sold out). With a buy
+    button on the page it ships now; without one the read is left undecided, and the record keeps what it had."""
+    if r.get("kind") != "shopify" or r.get("v_avail") is not True or x.get("status") != "sold":
+        return x
+    buy = [b for b in r.get("btns") or [] if BUY_BTN.search(b) and not NOT_BUY.search(b)]
+    return {**x, "status": "now" if buy else "unknown", "ships_text": None, "ships_date": None,
+            "evidence": "store data lists this variant as available" + (f" and the page shows '{buy[0]}'" if buy else ", but no buy button was read")
+                        + f"; the page text read as sold out was: {str(x.get('evidence'))[:200]}"}
+
+
 def _item_text(r: dict, p: dict) -> str:
     return json.dumps({"slug": r["slug"], "product": p["name"], "variant": r.get("vtitle"), "store_price": r.get("v_price"),
+                       "store_data_lists_variant_available": r.get("v_avail"),
                        "buttons": r.get("btns"), "stock_lines": r.get("stock_lines", [])[:40],
                        "text_from_title": (r.get("buy_area") or "")[:2500]}, ensure_ascii=False)
 
@@ -106,6 +126,7 @@ def classify(reads: list[dict], by_slug: dict, batch: int = 10) -> dict:
         for r in chunk:
             x = got.get(r["slug"]) or {"status": "unknown", "evidence": res.get("reason") or "no answer for this slug"}
             x["how"] = res.get("_model", "model")
+            x = _not_sold_when_listed(r, x)
             if x.get("price") is None and r.get("v_price") is not None:
                 x["price"] = r["v_price"]
             out[r["slug"]] = x

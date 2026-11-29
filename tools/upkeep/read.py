@@ -32,6 +32,11 @@ STOCK_LINE = re.compile(r"pre-?order|ship(s|ping|ped)?\b|dispatch|deliver|sold ?
                         r"available|notify me|coming soon|release|reserve|orders placed|restock|discontinued", re.I)
 
 
+# Shopify's default screen-reader label on every variant option, whatever the stock (2026-11-29: the classifier read it
+# as "sold out" on 23 products the stores were selling). JS_PAGE hides the usual classes; this drops the phrase itself.
+HIDDEN_LABEL = re.compile(r"variant sold out or unavailable", re.I)
+
+
 def page_parts(text: str, title: str | None) -> dict:
     """The text from the product's own title on (where the price, variant picker and ship notes sit), and every line on
     the page that talks about stock or shipping: stores print those notes in different places, and a page also
@@ -43,6 +48,7 @@ def page_parts(text: str, title: str | None) -> dict:
             if i >= 0:
                 break
     start = max(0, i) if i >= 0 else 0
+    text = HIDDEN_LABEL.sub("", text)
     lines, seen = [], set()
     for l in text.split("\n"):
         l = l.strip()
@@ -56,7 +62,14 @@ JS_PAGE = r"""(()=>{
  const vis=e=>!!(e.offsetParent)&&e.getBoundingClientRect().width>0;
  const btns=[...document.querySelectorAll('button,input[type=submit],a[class*=btn],a[class*=button]')].filter(vis)
    .map(b=>(b.innerText||b.value||'').trim().replace(/\s+/g,' ')).filter(t=>t&&t.length<60&&/cart|buy|pre-?order|sold|notify|stock|unavailable|reserve|back ?order/i.test(t));
- return JSON.stringify({title:document.title,url:location.href,btns:[...new Set(btns)].slice(0,12),text:document.body?document.body.innerText:''});
+ // Text a shopper cannot see is left out: themes carry screen-reader labels in the page (Shopify's "Variant sold out or
+ // unavailable" sits on every option of every product), and innerText returns them like visible text.
+ const st=document.createElement('style');
+ st.textContent='.visually-hidden,.visuallyhidden,.sr-only,.screen-reader-text,.screen-reader-only,.u-visually-hidden,.hidden-label,[class*="visually-hidden"],[class*="sr-only"]{display:none!important}';
+ (document.head||document.documentElement).appendChild(st);
+ const text=document.body?document.body.innerText:'';
+ st.remove();
+ return JSON.stringify({title:document.title,url:location.href,btns:[...new Set(btns)].slice(0,12),text});
 })()"""
 
 JS_AMAZON = r"""(()=>{const q=s=>{const e=document.querySelector(s);return e?e.innerText.trim().replace(/\s+/g,' '):null};
