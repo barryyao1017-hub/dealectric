@@ -1,0 +1,113 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states the 2026 rule in a regulator's own words: under ICAO's addendum, in force since 27 March 2026, a power bank 'Must not be recharged on board the aircraft' and 'Should not be used to charge other portable electronic devices on board the aircraft' (UK CAA). That means any station under 160 Wh is cargo during the flight and only useful once you land.",
+ "standout": 1,
+ "standout_why": "Compared against the results ChatGPT got. RuntimeWise (rank 6/7, uncited) has part of it: ICAO's two-per-passenger limit, the ban on recharging in flight, and per-airline bans on use (Cathay, Singapore, Lufthansa, Korean). It does not give the regulator-level line that power banks should not be used to charge devices on board. govinfo and Cornell (uncited) carry 49 CFR 175.10(a)(18), including the UN 38.3 test requirement, so that part is not new. The cited FAA PackSafe pages and the cited American Airlines page returned HTTP 403 to my fetches, so I could not confirm what they lack. The IATA operator PDF (rank 4) would not decode, and apnews.com could not be fetched.",
+ "decides": "It confirms the pick rather than changing it. Since you can't use or recharge the station on board, the AC outlet only matters once you land, and the 100 Wh line becomes the deciding figure. A ≤100 Wh unit such as the Goal Zero Sherpa 100AC (95 Wh, maker says 'airline-approved') needs no approval. The 128 Wh BLUETTI Elite 10 mini needs approval from the operating airline: 49 CFR 175.10 allows 101–160 Wh only 'with operator approval', and American bans BLUETTI by name. The Elite 10 mini is our only qualifying linked product. It honestly wins only the 101–160 Wh segment: the most capacity for travellers whose airline approves it. BLUETTI's own blog muddies its case by saying BLUETTI U.S. sells no generator rated 100–160 Wh.",
+ "candidates": [
+  "Goal Zero Sherpa 100AC",
+  "BLUETTI Elite 10 mini",
+  "Jackery Explorer 100 Plus",
+  "GOOLOO Discovery 100",
+  "Westinghouse iGen160s",
+  "Swiss Tech 99.9Wh Portable Power Station"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "ICAO 2026 power bank addendum",
+   "value": "Limited to two per passenger; passengers prohibited from recharging them during flights; effective 27 March 2026",
+   "source": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
+   "source_title": "New power bank restrictions will safeguard international aviation (ICAO)",
+   "read": "2026-11-29",
+   "note": "ICAO release dated 27 March 2026. Quotes: 'these devices will now be limited to two per passenger'; 'passengers will be prohibited from recharging them during flights'. The release gives no Wh limit and says nothing about using a power bank to charge other devices."
+  },
+  {
+   "product": "general",
+   "label": "Using a power bank to charge devices on board (ICAO addendum as stated by the UK CAA)",
+   "value": "'Should not be used to charge other portable electronic devices on board the aircraft'; 'Must not be recharged on board the aircraft'; maximum two per person; >100 Wh up to 160 Wh 'requires approval from the operator'",
+   "source": "https://caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks",
+   "source_title": "Changes to rules on the carriage of lithium cells/batteries and power banks (UK Civil Aviation Authority)",
+   "read": "2026-11-29",
+   "note": "Page says 'Effective from 27 March 2026' and gives no publication date. It does not define 'power bank'. RuntimeWise and the FAA poster it quotes treat power stations under the same lithium-battery rules."
+  },
+  {
+   "product": "general",
+   "label": "US limit and test requirement (49 CFR 175.10(a)(18))",
+   "value": "Lithium ion ≤100 Wh; up to 160 Wh with operator approval; no more than two spares >100 Wh; spares carry-on only; each battery 'of a type proven to meet' UN Manual of Tests and Criteria Part III, 38.3",
+   "source": "https://www.law.cornell.edu/cfr/text/49/175.10",
+   "source_title": "49 CFR § 175.10 - Exceptions for passengers, crewmembers, and air operators (LII)",
+   "read": "2026-11-29",
+   "note": "This is the US rule behind the FAA PackSafe pages. The UN 38.3 type-test requirement is the paperwork an airline can ask for when approving a 101–160 Wh unit."
+  },
+  {
+   "product": "general",
+   "label": "Airline-level bans on in-flight use",
+   "value": "12 of 15 airlines read restrict in-flight use or recharging; 6 ban both (e.g. Cathay: 'No use or recharging at any time during flight'); Delta: power banks 'must not be recharged on board'",
+   "source": "https://www.runtimewise.com/data/airline-battery-rules/",
+   "source_title": "Airline Power Bank and Battery Rules (2026) | RuntimeWise",
+   "read": "2026-11-29",
+   "note": "Page updated 2026-11-26. It also states '58 of the 59 portable power stations we track are over 160 Wh', with the Elite 10 Mini (128 Wh) the only one in the 101–160 Wh band."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC",
+   "label": "Capacity, airline claim and price",
+   "value": "95 Wh; '100W AC' outlet; maker calls it 'airline-approved'; $249.95 (compare-at $274.85), in stock",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product on Goal Zero's US Shopify store. 'Airline-approved' is the maker's claim. The page also says 'Take the outlet with you, on the plane', which conflicts with the 2026 rule against using power banks to charge devices on board. The text I read cut off before the battery-details block."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Capacity, AC output and price",
+   "value": "128 Wh LiFePO4; 200 W AC; Deep Grey $129.99; '2–5 Business Days Delivery', not marked pre-sale",
+   "source": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 10 Mini Power Station | 200W 128Wh",
+   "read": "2026-11-29",
+   "note": "The FAQ 'Can I bring the Elite 10 on a plane?' appears on the page with no answer text. At 128 Wh it falls in the 101–160 Wh band, so operator approval is required under 49 CFR 175.10."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "BLUETTI's own flight guidance",
+   "value": "'The smallest solar generator we currently sell is our Elite 10 rated at 128 Wh' alongside 'BLUETTI U.S. does not currently sell any solar generators that are rated between 100 - 160 Wh'",
+   "source": "https://bluettipower.com/blogs/news/bluetti-solar-generators-airplane",
+   "source_title": "Can You Take BLUETTI Solar Generators On An Airplane?",
+   "read": "2026-11-29",
+   "note": "Byline 'Bluetti Team', May 11, 2026. The two statements contradict each other. The post gives no Elite 10-specific approval guidance."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Reviewer on flying with it",
+   "value": "Juli Clover (MacRumors): Bluetti says it is 'in the airline-approved range for carry-on batteries', but 'I'm not sure I'd try to bring it on a plane'; 128 Wh; about four pounds",
+   "source": "https://www.macrumors.com/review/bluetti-elite-10-power-station/",
+   "source_title": "Bluetti Elite 10 Mini Power Station Review - MacRumors",
+   "read": "2026-11-29",
+   "note": "Review dated 2026-06-03. Weight is the reviewer's 'four pounds', not a scale reading."
+  },
+  {
+   "product": "Jackery Explorer 100 Plus",
+   "label": "Capacity and availability on Jackery US",
+   "value": "99 Wh LFP, 2,000 cycles to 80%; $149.00; both variants unavailable (sold out)",
+   "source": "https://www.jackery.com/products/jackery-explorer-100-plus-portable-power-station",
+   "source_title": "Jackery Explorer 100 Plus Portable Power Station",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product. Both variants (standard and Dune White) show available=false. No AC outlet. American Airlines bans Jackery by name, according to ChatGPT's answer and RuntimeWise."
+  }
+ ],
+ "unsourced": [
+  "Text of the FAA PackSafe pages (airline-passengers-and-batteries, lithium-batteries) and American Airlines' restricted-items page: all returned HTTP 403, and curl was not approved, so I could not check whether they mention the 2026 ban on using power banks on board.",
+  "IATA 'Guidance to operators - power banks' PDF (31 March 2026) and IATA 'Passengers travelling with lithium batteries' PDF: the text streams would not decode and pdftotext was not approved.",
+  "AP 'One Tech Tip' article (2026-06-03): apnews.com could not be fetched.",
+  "Whether ICAO's addendum defines a power station with an AC inverter as a 'power bank': neither the ICAO release nor the UK CAA page defines the term.",
+  "BLUETTI Elite 10 mini pack voltage and Ah, and the answer to the plane FAQ on BLUETTI's US product page (it shows the question with no answer).",
+  "Goal Zero Sherpa 100AC battery details (pack V, mAh, chemistry): goalzero.com returned 429 to WebFetch, and the storecheck output was cut off before that block.",
+  "GOOLOO Discovery 100, Westinghouse iGen160s and Swiss Tech 99.9Wh: maker pages and prices not read today (the tool-call budget went on the mechanism)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 29,
+  "cost_usd_list": 1.7439861000000003
+ }
+}

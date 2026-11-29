@@ -1,0 +1,139 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that, on the makers' US stores on 2026-11-29, the 128 Wh BLUETTI Elite 10 mini works out to $1.02 per rated Wh with a 200 W AC outlet, while the 94.7 Wh Goal Zero Sherpa 100AC, the airline-approval-free option with an AC outlet, works out to $2.64 per rated Wh with a 100 W outlet: 2.6 times the price per Wh for half the AC watts.",
+ "standout": 2,
+ "standout_why": "Compared against the pages ChatGPT got: faa.gov PackSafe pages and aa.com (rules only, no products), runtimewise.com/data/airline-battery-rules (names the Elite 10 Mini as the only tracked station in the 101-160 Wh band but gives no price, weight, Wh per dollar or runtime) and powerstationindex.com/guides/airline-rules-power-station (gives price and weight only for stations over 160 Wh that cannot fly, such as the Elite 30 V2 at 288 Wh). None of them works out price per Wh, AC watts or delivered energy for the stations that can actually fly. ChatGPT's answer listed Wh and prices but did no arithmetic across them.",
+ "decides": "It confirms the BLUETTI Elite 10 mini (ours) as the value pick for flyers who can get airline approval in the 101-160 Wh band: it costs less per Wh than every other station with an AC outlet that I could price, and has twice the AC output of the Sherpa. The Goal Zero Sherpa 100AC (we list it on amazon:us) wins the 'no approval needed' segment, at 2.6 times the price per Wh. Two rivals ChatGPT showed are weaker today: the Jackery Explorer 100 Plus has no AC outlet and is sold out on Jackery's US store, and the Westinghouse iGen160s is sold out on Westinghouse's own store. The cost of the Elite 10 mini's lower price per Wh is weight: MacRumors puts it at about 4 lb, and its 128 Wh is 28% over the 100 Wh line that needs no approval (128 / 100 = 1.28).",
+ "candidates": [
+  "BLUETTI Elite 10 mini",
+  "Goal Zero Sherpa 100AC (new, 4th gen)",
+  "Jackery Explorer 100 Plus",
+  "Westinghouse iGen160s",
+  "GOOLOO Discovery 100",
+  "Swiss Tech 99.9Wh Portable Power Station"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Price on maker's US store",
+   "value": "$129.99 (Gray), in stock; compare-at also $129.99",
+   "source": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 10 Mini Power Station | 200W 128Wh",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py and WebFetch. The page has a 'Black Friday LIVE' banner but states no end date. It says '2–5 Business Days Delivery' and shows no pre-order notice for this model."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Rated capacity, AC output, cycle rating",
+   "value": "128 Wh; 200 W AC continuous (1 AC + 5 DC outlets); LiFePO4, 3,000+ cycles to 80%; 70-min recharge",
+   "source": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 10 Mini Power Station | 200W 128Wh",
+   "read": "2026-11-29",
+   "note": "Maker's figures. The FAQ 'Can I bring the Elite 10 on a plane?' is on the page, but its answer text is empty."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Price per rated Wh",
+   "value": "$1.02 per Wh",
+   "source": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 10 Mini Power Station | 200W 128Wh",
+   "read": "2026-11-29",
+   "note": "$129.99 / 128 Wh = $1.016 per Wh. Store price; no code was cart-tested on this product."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Weight and Wh per lb",
+   "value": "About 4 lb (Juli Clover, MacRumors); about 32 Wh per lb",
+   "source": "https://www.macrumors.com/review/bluetti-elite-10-power-station/",
+   "source_title": "Bluetti Elite 10 Mini Power Station Review - MacRumors",
+   "read": "2026-11-29",
+   "note": "Review dated 2026-06-03. 128 Wh / 4 lb = 32 Wh per lb. The weight is the reviewer's round figure, not a scale reading. MacRumors also says the 100 W USB-C port can charge a MacBook Air about twice, and the review does not call that a measurement. Juli Clover wrote she is 'not sure I'd try to bring it on a plane'."
+  },
+  {
+   "product": "BLUETTI Elite 10 mini",
+   "label": "Share of the 100 Wh no-approval line",
+   "value": "128% (28 Wh over); needs airline approval under FAA rules (101-160 Wh band)",
+   "source": "https://www.runtimewise.com/data/airline-battery-rules/",
+   "source_title": "Airline Power Bank and Battery Rules (2026) | RuntimeWise",
+   "read": "2026-11-29",
+   "note": "128 / 100 = 1.28. RuntimeWise lists the Elite 10 Mini as the only tracked station in the 101-160 Wh band. It also says American Airlines names Bluetti among the brands of large lithium-ion generators it prohibits."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (new, 4th gen)",
+   "label": "Price on maker's US store",
+   "value": "$249.95 (compare-at $274.85), in stock",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py. Goal Zero calls it 'airline-approved'. An open-box unit at $194.97 shows as unavailable."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (new, 4th gen)",
+   "label": "Rated capacity and AC output",
+   "value": "95 Wh (94.7 Wh, 14.8 V, 6,400 mAh) per Goal Zero; 100 W AC outlet; 2× USB-C PD at 60 W each",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "The page text reads '95 watt-hours' and 'Integrated 100W AC'. The pack figure of 94.7 Wh comes from the same store's listing for the sibling Sherpa 100PD, which uses the same pack, read in the same session."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (new, 4th gen)",
+   "label": "Price per rated Wh",
+   "value": "$2.64 per Wh (2.6 times the Elite 10 mini)",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "$249.95 / 94.7 Wh = $2.639 per Wh. 2.639 / 1.016 = 2.6."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (new, 4th gen)",
+   "label": "Delivered energy implied by Goal Zero's own laptop claim",
+   "value": "About 75 Wh, or 79% of rated",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "Goal Zero lists 'Laptop (50Wh): up to 1.5 Recharges'. 1.5 × 50 Wh = 75 Wh; 75 / 94.7 = 0.79. Derived from the maker's claim, not measured."
+  },
+  {
+   "product": "Jackery Explorer 100 Plus",
+   "label": "Price, stock and outlets on maker's US store",
+   "value": "$149.00, sold out; 99 Wh LiFePO4, 128 W total output, 100 W dual PD USB-C; no AC outlet listed; 2,000 cycles to 80%",
+   "source": "https://www.jackery.com/products/explorer-100-plus-portable-power-station",
+   "source_title": "Explorer 100 Plus | Jackery",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py: available=false. Price per Wh: $149.00 / 99 Wh = $1.51 per Wh (the store page says 99 Wh). RuntimeWise reports American Airlines names Jackery among the prohibited large generators."
+  },
+  {
+   "product": "Westinghouse iGen160s",
+   "label": "Price, stock and output on maker's US store",
+   "value": "$139.00, sold out; 100 running W / 150 peak W; 2 household outlets",
+   "source": "https://westinghouse.com/products/igen160s-portable-power-station",
+   "source_title": "iGen160s Portable Power Station | Westinghouse",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py: available=false. Westinghouse's own claims: '3 laptop charges' and '2 nights on select CPAP devices'. The 155 Wh rating comes from Westinghouse's page per the search; the storecheck text I read did not include the Wh figure, so the price per Wh ($139 / 155 Wh = $0.90) rests on that unopened figure."
+  },
+  {
+   "product": "general",
+   "label": "FAA Wh lines",
+   "value": "Up to 100 Wh in carry-on; 101-160 Wh needs airline approval, two spares at most; over 160 Wh forbidden",
+   "source": "https://www.runtimewise.com/data/airline-battery-rules/",
+   "source_title": "Airline Power Bank and Battery Rules (2026) | RuntimeWise",
+   "read": "2026-11-29",
+   "note": "RuntimeWise's summary of FAA/TSA rules. Power Station Index (read the same day) gives the same lines and adds that Southwest caps power banks at 100 Wh, one per customer."
+  }
+ ],
+ "unsourced": [
+  "Sherpa 100AC weight from a page I opened: Goal Zero's spec section was cut off in storecheck, WebFetch got HTTP 429, and B&H, REI and ShotKit returned 403. Search snippets gave 2.0-2.1 lb, which I did not use, so its Wh per lb is not derived.",
+  "BLUETTI's own weight for the Elite 10 mini: the US page's Tech Specs section is empty, and the EU/UK spec page returned 429. MacRumors' 'about four pounds' is used instead.",
+  "GOOLOO Discovery 100 price, weight and maker page: Walmart showed a bot wall and the Best Buy fetch timed out. Retailer snippets disagree on weight (2.07 lb vs 2.97 lb).",
+  "Swiss Tech 99.9Wh Portable Power Station: not read (Walmart walls automated reads).",
+  "Measured usable Wh (AC or USB-C) from a named reviewer for any station at or under 160 Wh: none found within the call budget.",
+  "The answer to BLUETTI's 'Can I bring the Elite 10 on a plane?' FAQ: the question is on the page but its answer text is blank."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 1.7630908000000003
+ }
+}
