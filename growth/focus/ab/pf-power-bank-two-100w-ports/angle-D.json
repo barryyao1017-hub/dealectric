@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that 100 W from a USB-C port means 20 V at 5 A, and that USB-IF certifies USB-C-to-USB-C cables only as 60 W (20 V/3 A) or 240 W. So each laptop needs its own 240 W/5 A cable or that port tops out at 60 W. None of them says either that an Anker bank briefly cuts power to the laptop already charging when a second device is plugged in.",
+ "standout": 1,
+ "standout_why": "I compared against SpecSource /fits/power-bank-two-laptops (cited), Anker's high-wattage collection (cited), Anker A110A and A1340 product pages, and Notebookcheck's UGREEN 200W news (cited). The manuals.plus PDF (cited) would not extract. SpecSource lists only single-port max and total, says only 'Check each model's per-port split', and says nothing about cables. Anker's A110A page asks for a 5 A cable only for INPUT (recharging the bank), not for output to laptops. None mentions USB-IF's 60 W/240 W cable labels or the disconnect when ports change. This counts as partial overlap because ChatGPT's first answer already told the shopper in its own words to use 'two 5A e-marked USB-C cables rated for at least 100W', without a source. The new part for the page is the USB-IF label rule, which turns that into something a shopper can check (look for the 240 W logo), plus Anker's own description of the disconnect.",
+ "decides": "This confirms the pick and does not change it. Banks rated for 100 W or more on each of two USB-C ports at the same time are: Anker Prime 26K 300W (140 W + 140 W, Anker FAQ), UGREEN 200W with built-in cables (100 W each with two devices, Notebookcheck) and AOHi Future Starship (140 W + 100 W, ChargerLab table). Each only reaches those figures if every laptop is on a 240 W-labelled (5 A) cable. A 60 W-labelled cable caps that laptop at 20 V/3 A. Built-in-cable banks take the cable out of the question. AOHi's second port measured 94.17 W in ChargerLab's two-port test, so it falls just short of 100 W in that test.",
+ "candidates": [
+  "Anker Prime Power Bank (26K, 300W) A110A",
+  "UGREEN 200W 25,000mAh Power Bank with Built-in Cables",
+  "AOHi The Future Starship 240W 27,600mAh",
+  "Anker Prime Power Bank (20K, 200W) A1336",
+  "UGREEN 300W 48,000mAh Power Bank"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "USB-IF cable power labels",
+   "value": "Certified USB-C to USB-C cables are labelled either 60 W or 240 W. A cable that 'supports 20V at 3A must be marked with the Combined Performance and Power 20Gbps/60W logo'",
+   "source": "https://compliance.usb.org/index.asp?For=&UpdateFile=Cables+and+Connectors",
+   "source_title": "USB-IF Compliance Updates: Cables and Connectors (ID 147, USB-C to USB-C Cable Logo Requirements, March 2022)",
+   "read": "2026-11-29",
+   "note": "Notice text: 'must be labelled with either a power capability of 60W or 240W'. 100 W = 20 V × 5 A, so a 60 W (3 A) cable cannot carry a 100 W laptop contract. The 240 W label is the one that covers 5 A."
+  },
+  {
+   "product": "general",
+   "label": "100 W cable certification retired",
+   "value": "'100 Watt USB Type-C to USB Type-C cables are replaced by 240W USB Type-C to USB Type-C cables'. USB-IF stopped certifying 100 W cables on 2021-12-22",
+   "source": "https://compliance.usb.org/index.asp?For=&UpdateFile=Cables+and+Connectors",
+   "source_title": "USB-IF Compliance Updates: Cables and Connectors (ID 140, Deprecation of 100W USB Type-C to USB Type-C Cables)",
+   "read": "2026-11-29",
+   "note": "So the certified cable a shopper should look for to get 100 W per laptop is one with the 240 W logo."
+  },
+  {
+   "product": "Anker Prime Power Bank (26K, 300W) A110A",
+   "label": "Two laptops at once",
+   "value": "140 W + 140 W + up to 20 W at the same time (maker's figure)",
+   "source": "https://www.anker.com/collections/high-wattage-power-bank",
+   "source_title": "High-Wattage Power Banks - Anker US (FAQ: Can high-wattage power banks charge multiple devices at once?)",
+   "read": "2026-11-29",
+   "note": "Verbatim: 'can charge a MacBook Pro at 140W, a second laptop or tablet at 140W, and a phone at up to 20W — all at the same time.' This is a maker claim, not a measurement."
+  },
+  {
+   "product": "Anker Prime Power Bank (26K, 300W) A110A",
+   "label": "USB-C output profile, capacity, price",
+   "value": "Each USB-C: 20V⎓5A / 28V⎓5A (140W Max), 300 W total; 26,250 mAh (99.75 Wh); $159.99, in stock",
+   "source": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank",
+   "source_title": "Anker Prime Power Bank (26K, 300W) - Anker US",
+   "read": "2026-11-29",
+   "note": "The 100 W and 140 W levels both need 5 A, so a 240 W (5 A) cable is required per laptop. The page's only cable note is for input: 'Achieve 140W input with a compatible 140W charger and a 5A cable.' 99.75 Wh is under the 100 Wh airline limit."
+  },
+  {
+   "product": "Anker Prime Power Bank (26K, 300W) A110A",
+   "label": "Derating notes in maker FAQ",
+   "value": "'When charging and recharging simultaneously, the output power is about 70 to 80% of the input power.' Under heat, 'the power may be reduced after some time'",
+   "source": "https://service.anker.com/article-description/Anker-Prime-Power-Bank-26K-300W-FAQ",
+   "source_title": "Anker Prime Power Bank (26K, 300W) FAQ",
+   "read": "2026-11-29",
+   "note": "The FAQ also says 'Make sure the charging cable supports 140W (5A). Use the included cable if possible' (recharging question). It gives no figure for how long two 100 W loads are held before heat reduces output."
+  },
+  {
+   "product": "Anker 737 Power Bank (PowerCore 24K) A1289",
+   "label": "What happens when a second device is plugged in",
+   "value": "'Every time the connected devices change, the power bank will disconnect first, resend the PDO to redistribute the power, and then continue to work.'",
+   "source": "https://service.anker.com/eu/article-description/Anker-737-Power-Bank-Special-Issues-Troubleshooting-FAQs",
+   "source_title": "Anker 737 Power Bank Special Issues & Troubleshooting & FAQs",
+   "read": "2026-11-29",
+   "note": "This is Anker's description of how its multi-port USB PD banks share power: the laptop on the first USB-C port briefly stops charging when the second laptop is plugged in. It is stated for the 737. The Prime 26K FAQ does not address it, so don't attribute it to the Prime."
+  },
+  {
+   "product": "AOHi The Future Starship 240W 27,600mAh",
+   "label": "Two USB-C ports together: rated vs measured",
+   "value": "Rated 'USB-C1+USB-C2 Output: 240W Max (140W+100W)'. ChargerLab measured 118.68 W + 94.17 W; spec total 222.5 W; 99.36 Wh",
+   "source": "https://chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011",
+   "source_title": "Review of AOHi Starship 240W PD3.1 27600mAh Power Bank (ChargerLAB, 2025-04-28)",
+   "read": "2026-11-29",
+   "note": "The second port measured 94.17 W, just under 100 W, in ChargerLab's two-port test (devices not named). The single included cable is engraved '140W', so a second 5 A cable has to be bought for the second laptop. Three ports: 93.55 W + 85.93 W + 13.46 W."
+  },
+  {
+   "product": "UGREEN 200W 25,000mAh Power Bank with Built-in Cables",
+   "label": "Two devices at 100 W each",
+   "value": "'Each can output up to 100W when charging a single device or even two devices simultaneously'",
+   "source": "https://www.notebookcheck.net/New-Ugreen-25-000mAh-power-bank-with-200W-output-and-built-in-cables-arrives-in-the-US.1291258.0.html",
+   "source_title": "New Ugreen 25,000mAh power bank with 200W output and built-in cables arrives in the US - Notebookcheck News",
+   "read": "2026-11-29",
+   "note": "The two 100 W outputs are built-in cables (one retractable, one lanyard), so the shopper does not need to buy a 5 A cable. This is a news report of the maker's claim, not a test. The article's $139.99/$89.99 is the price at publication, not today's."
+  }
+ ],
+ "unsourced": [
+  "USB Type-C specification text that cables rated above 3 A must be electronically marked: usb.org's Type-C Spec R2.0 PDF exceeded the fetch size limit, and the USB PD slides PDF would not extract.",
+  "Today's price, per-port split and built-in cable rating on UGREEN's own US store for the 200W built-in-cable bank, for the Nexode 200W Smart Digital Display (35525) two-port split, and for the 300W 48,000 mAh bank: us.ugreen.com returned HTTP 429 on all three tries.",
+  "The Anker Prime 20K 200W (A1336) 100 W + 100 W split from its manual: the manuals.plus PDF text would not extract, and local extraction tools were not permitted.",
+  "What cable comes in the box with the Anker Prime 26K 300W: the A110A product page has no 'What's in the box' section.",
+  "Whether the Anker Prime 26K 300W (rather than the 737) disconnects and renegotiates when a second device is attached: its FAQ does not say."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.52575
+ }
+}

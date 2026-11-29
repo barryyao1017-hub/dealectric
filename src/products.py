@@ -9243,6 +9243,23 @@ PRODUCTS = [
  "fit": 'It suits a household that wants one large 120 V battery to keep a fridge, router, lights and a computer running through a one- to three-day outage, and that will mostly leave it in one place. RV owners who need a 30 A TT-30 plug should pick the BLUETTI Elite 300 ($1,299, 3,014 Wh, TT-30 outlet) or the Growatt HELIOS 3600 ($1,599, TT-30 and NEMA 6-20 outlets, 240 V with a second unit and the hub). Anyone who may want more storage later should look at the BLUETTI Apex 200 ($1,149), which takes expansion batteries up to 33 kWh.',
  "caveats": ["Checked 2026-11-29 on BLUETTI's US store: pre-order; the page says ships mid-January.", "The price went up. The store's own compare-at price is $1,399, lower than today's $1,499, and StorageReview (2026-11-02) and TechRadar both quoted $1,399.", "In the box: the Elite 400, a 1.8 m (5.91 ft) AC charging cable, a grounding screw and the user manual. BLUETTI's box list has no solar panel, no solar or car charging cable and no Charger 1 or Charger 2. Those come in the bundles.", "It can't be expanded, so 3,840 Wh is the most it will ever hold (TechRadar, Fstoppers).", 'It has 120 V outlets only: no TT-30 RV outlet, no 12 V/30 A DC port and no 240 V. StorageReview notes that the Elite 300 has the TT-30 and 12 V/30 A ports this model drops.', "StorageReview says all four AC outlets share the 2,600 W limit with no per-outlet protection. It also quotes BLUETTI's manual: the UPS function is not intended for devices such as data servers or workstations.", 'At 85.98 lb it is heavy to lift. StorageReview found the wheels narrow and short, so it is less suited to gravel or soft ground.', 'Charging from empty to 80% in 70 minutes needs AC and solar input at the same time. AC alone takes 1.9 hours to reach 80% (BLUETTI).']},
 
+{"slug": 'anker-prime-power-bank-26k-300w',
+ "brand": 'Anker',
+ "program": 'amazon:us',
+ "asin": 'B0F66LNB8D',
+ "category": 'power-bank',
+ "name": 'Anker Prime Power Bank (26K, 300W), 26,250 mAh, 99.75 Wh, two 140 W USB-C ports (A110A)',
+ "model": 'A110A',
+ "url": 'https://www.amazon.com/dp/B0F66LNB8D',
+ "price": None,
+ "verified": '2026-11-29',
+ "specs": [('Capacity', '26,250 mAh / 99.75 Wh (Anker); under the 100 Wh airline line'), ('USB-C output', 'Each port up to 140 W (28 V⎓5 A) (Anker)'), ('Two laptops at once', "140 W + 140 W, plus a phone at up to 20 W, at the same time (Anker's high-wattage collection page)"), ('USB-A output', '22.5 W max (Anker)'), ('Total output', '300 W across three ports (Anker)'), ('Recharge input', '250 W max using both USB-C ports with 5 A cables and 140 W chargers (Anker)'), ('Weight', '1.32 lb (600 g) (Anker)'), ('Delivered energy', 'Macworld Test Score 125% (two refills of a 14-inch MacBook Pro, percentages added)')],
+ "warranty": "Anker Hassle-Free Warranty, named on Anker's US product page (the page gives no term)",
+ "returns": "Amazon's return terms for the listing; Anker's own US store offers a 30-day money-back guarantee",
+ "summary": 'Anker rates this bank at 140 W on each of its two USB-C ports at the same time. Its 99.75 Wh flies without airline approval.',
+ "fit": 'Two laptops that each draw 100 W or more, including two 16-inch MacBook Pros, on trips that include a flight.',
+ "caveats": ["The 140 W + 140 W split is Anker's statement; no named reviewer has published a two-laptop meter reading.", 'Each laptop needs a 240 W (5 A) USB-C cable to draw more than 60 W.', 'At a steady 200 W, its 99.75 Wh lasts at most about 30 minutes before losses (99.75 ÷ 200 × 60).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
