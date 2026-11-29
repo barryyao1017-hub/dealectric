@@ -72,6 +72,9 @@ CREATE INDEX IF NOT EXISTS agent_pages_ts ON agent_pages (ts);
 
 -- Added 2026-11-05: one row per commission the Worker has alerted on (index.js "sale alerts"). CJ rows come from the
 -- 30-minute commissions API poll, Awin rows from its Transaction Notifications callback. Never written to the repo.
+-- Reversals are negative-commission rows: CJ corrections and Rakuten refunds arrive as their own records; an Awin
+-- decline (Awin only changes the original's status) is written as txn_id '<original>:declined' with sale and
+-- commission negated and ts = Awin's validation time, and dashboard/daily-update order counts take that order back.
 CREATE TABLE IF NOT EXISTS sales (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   ts TEXT NOT NULL,            -- ISO 8601 UTC, when the Worker first saw it
