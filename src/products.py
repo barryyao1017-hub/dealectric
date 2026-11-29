@@ -9142,6 +9142,23 @@ PRODUCTS = [
  "fit": 'Cars parked for days with the dash cam hardwired to the battery, where one front camera is enough.',
  "caveats": ['The 7 mA figure came from an early unit on pre-release firmware. DashCamGuys says it has not reproduced it.', 'The low-power mode saves no footage from before the impact. The clip starts about 1.4 s after the hit (rcg530).', "Records at 30 fps only, at about 37 Mb/s (DashCamGuys). That is lower than the A119M Pro's 62.0 Mb/s (DashCamTalk).", 'No scored review yet: DashCamTalk has no review page for it.', 'Parking needs a hardwire kit or a battery pack, sold separately (DashCamGuys).']},
 
+{"slug": 'allpowers-volix-p300-256wh',
+ "brand": 'ALLPOWERS',
+ "program": 'cj:allpowers',
+ "category": 'power-station',
+ "name": 'ALLPOWERS VOLIX P300 Portable Power Station, 256 Wh LiFePO4, 300 W',
+ "model": 'VOLIX P300',
+ "url": 'https://iallpowers.com/products/allpowers-volix-p300-portable-power-station',
+ "price": 139.0,
+ "list_price": 249.0,
+ "verified": '2026-11-29',
+ "specs": [('Capacity', '256 Wh LiFePO4 (12.8 V, 20 Ah per the spec sheet quoted by mychooz)'), ('Cycle life', '4,000+ cycles (9to5Toys); the spec sheet mychooz quotes gives 4,000 cycles to more than 70% capacity'), ('AC output', '300 W continuous, 600 W surge, pure sine; 1 AC outlet'), ('Outlets', '5 in all: 1 AC, 1 USB-C, 2 USB-A, 1 car port'), ('USB / DC', 'USB-C 100 W max, 2× USB-A 18 W, car port 120 W (spec sheet quoted by mychooz)'), ('AC charging', '300 W max input; 0–100% in about 1 hour (ALLPOWERS)'), ('Solar / car input', 'Solar up to 110 W; 12/24 V car charging up to 110 W; AC and solar can charge at the same time'), ('UPS', '20 ms switchover (9to5Toys)'), ('Weight', '3.57 kg (7.87 lb) (ALLPOWERS)'), ('Size', "260 × 210 × 115 mm in mychooz's text; its spec sheet lists 125 mm tall"), ('Add-on battery / outlet type', 'No add-on battery; a single household AC outlet, with no 30 A RV plug and no 240 V'), ('Price', "$139.00 on ALLPOWERS' US store, compare-at $249 (read 2026-11-29); a kit with a 100 W panel is $216.99")],
+ "warranty": "24 months from the date of purchase under ALLPOWERS' US warranty policy (read 2026-11-29). The VOLIX P300 is not on that page's 5-year or 2-year product lists. Registering on ALLPOWERS' site can extend the warranty on some products. The charging adapter is not covered, and only units bought from official sellers qualify.",
+ "returns": "30-day returns on ALLPOWERS' US refund policy (read 2026-11-29). The item must be unused, in its original packaging, with proof of purchase. The buyer pays return shipping unless the item arrived damaged or wrong. The same page says sale items can't be returned, and the P300 is currently marked down from $249.",
+ "summary": 'The VOLIX P300 is a small LiFePO4 power station with 256 Wh of capacity, a 300 W pure-sine AC outlet (600 W surge), a 100 W USB-C port and a one-hour wall recharge. It weighs 3.57 kg (7.87 lb). Alexander Moiseenko of mychooz tested the 220–240 V European version and got 151 Wh out of the AC outlet, with 5% still left in the battery. It took about 50 minutes to charge at up to 320 W.',
+ "fit": 'It suits someone who wants the cheapest LiFePO4 station with a real AC outlet, for phones, laptops, lights and small 12 V gear on a camping trip or in a short outage. Anyone who needs more than 300 W from the outlet, or a faster USB-C port, should look at the BLUETTI Elite 30 V2 instead: 600 W AC and a 140 W USB-C port. It is on pre-order until early January 2027.',
+ "caveats": ["Checked 2026-11-29 on ALLPOWERS' US store: in stock, one variant. No pre-order label or ship date appeared in the store data.", 'Only one AC outlet, rated 300 W continuous.', 'Solar input tops out at 110 W, and car charging at about 110 W.', 'No add-on battery.', 'The cycle rating in the spec sheet mychooz quotes is to 70% capacity, not the usual 80%.', 'Alexander Moiseenko (mychooz) measured 151 Wh from the AC outlet on the 220–240 V version, about 59% of the rated 256 Wh.', 'mychooz measured 43 dB at 1 m and up to 65 dB close to the unit at full load. In fast-charge mode it kept drawing 60–80 W from the wall after reaching 100%.', 'Warranty is 24 months, shorter than the 5 years ALLPOWERS gives its R-series stations.', "ALLPOWERS' refund page excludes sale items from returns, and this unit is on sale."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
