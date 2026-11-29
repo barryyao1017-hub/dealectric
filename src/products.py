@@ -9092,6 +9092,23 @@ PRODUCTS = [
  "fit": 'A laptop that draws more than 100 W through the built-in cable, or a laptop plus a second laptop on USB-C2.',
  "caveats": ["Price read on 2026-11-27 from UGREEN US's retractable collection page ($99.98, compare-at $149.99). UGREEN's product feed listed $149.99 the same day, and the product page was rate-limited, so check the cart price.", "The 140 W cable rating is UGREEN's, repeated by Notebookcheck (Abhinav Fating) and PCWorld (Gabriela Vatu). No reviewer we read published a meter reading through the cable.", "AVS: Notebookcheck's protocol list includes PD 3.2 but omits AVS. Do not claim the iPhone 18 Pro top tier on these sources.", 'With all ports in use, the cable drops to 65 W (PCWorld).']},
 
+{"slug": 'fopo-s780-14-inch-triple-laptop-screen-extender',
+ "brand": 'FOPO',
+ "program": 'awin:fopo',
+ "category": 'portable-monitor',
+ "name": 'FOPO S780 14-inch Triple Laptop Screen Extender, 3× 1920×1200 IPS',
+ "model": 'S780',
+ "url": 'https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender?variant=62934751183218',
+ "price": 499.99,
+ "list_price": 999.99,
+ "verified": '2026-11-29',
+ "specs": [('Added screens', 'Three (triple laptop screen extender)'), ('Screen size', '14-inch panels (the S780 is the 14-inch version; the S788 on the same listing is 16-inch)'), ('Resolution', '1920 × 1200 per panel'), ('Panel', 'IPS'), ('Price', "$499.99 at FOPO's US store (read 2026-11-29), $100 under the 16-inch S788 on the same listing"), ('Compare-at price', "$999.99 (FOPO's listing)")],
+ "warranty": "1-year limited warranty from the date of purchase, covering manufacturing defects, hardware failures in normal use and display faults; FOPO's warranty page (read 2026-11-29) mentions no extension for registered members",
+ "returns": "30 days from receipt, in original condition with all accessories and packaging; FOPO pays return shipping for quality faults it confirms, and the buyer pays to ship change-of-mind returns to FOPO's overseas warehouse (FOPO refund policy, read 2026-11-29)",
+ "summary": "The FOPO S780 is the 14-inch version of FOPO's S788 triple laptop screen extender. It adds three 14-inch 1920 × 1200 IPS panels around the laptop. FOPO's US store listed it at $499.99 on 2026-11-29 against a $999.99 compare-at price, which is $100 less than the 16-inch S788.",
+ "fit": "It suits someone who wants three extra 1920 × 1200 screens and finds 14-inch panels big enough, for $100 less than the S788. Anyone who wants larger 16-inch panels should pick the FOPO S788 16-inch. Anyone who only needs two extra screens and wants FOPO's driver-free connection should pick the FOPO S7 Dual 14-inch.",
+ "caveats": ['FOPO sells a separate S780C 14-inch listing at the same $499.99. Check that the cart holds the S780 (the 14inch variant of the S780/S788 listing) and not the S780C.', "FOPO's warranty excludes drops and impacts, liquid damage, unauthorized repairs, cosmetic wear, and problems caused by incompatible devices, cables or incorrect setup.", "Change-of-mind returns go to FOPO's overseas warehouse at the buyer's cost, and the item must come back with all original accessories and packaging."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
