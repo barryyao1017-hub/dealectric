@@ -103,6 +103,17 @@ def _not_sold_when_listed(r: dict, x: dict) -> dict:
                         + f"; the page text read as sold out was: {str(x.get('evidence'))[:200]}"}
 
 
+FOREIGN_PRICE = re.compile(r"[£€]\s?\d|\d\s?(GBP|EUR)\b")
+
+
+def _usd_only(r: dict, x: dict) -> dict:
+    """Records hold US-dollar prices. A store that shows this browser another market's prices (2026-11-29: Blackview's
+    store answered in pounds, and £375 was written as $375) gives a stock answer but no price."""
+    if x.get("price") is not None and FOREIGN_PRICE.search((r.get("buy_area") or "")[:600]):
+        return {**x, "price": None, "evidence": f"{x.get('evidence')} (price not taken: the page shows another currency)"}
+    return x
+
+
 def _item_text(r: dict, p: dict) -> str:
     return json.dumps({"slug": r["slug"], "product": p["name"], "variant": r.get("vtitle"), "store_price": r.get("v_price"),
                        "store_data_lists_variant_available": r.get("v_avail"),
@@ -115,7 +126,7 @@ def classify(reads: list[dict], by_slug: dict, batch: int = 10) -> dict:
     for r in reads:
         s = _rule(r)
         if s:
-            out[r["slug"]] = s
+            out[r["slug"]] = _usd_only(r, s)
         elif r["slug"] in by_slug:
             todo.append(r)
     today = dt.date.today().isoformat()
@@ -126,7 +137,7 @@ def classify(reads: list[dict], by_slug: dict, batch: int = 10) -> dict:
         for r in chunk:
             x = got.get(r["slug"]) or {"status": "unknown", "evidence": res.get("reason") or "no answer for this slug"}
             x["how"] = res.get("_model", "model")
-            x = _not_sold_when_listed(r, x)
+            x = _usd_only(r, _not_sold_when_listed(r, x))
             if x.get("price") is None and r.get("v_price") is not None:
                 x["price"] = r["v_price"]
             out[r["slug"]] = x
