@@ -24,7 +24,7 @@ the link check and the Amazon price refresh.
 
 ## When and where it runs
 
-Every day at 10:00, from the Claude scheduled task `dealectric-catalog-upkeep` (Barry, 2026-11-27: visible in the app's
+Every day at 10:00, from the Claude scheduled task `dealectric-weekly-upkeep` (titled "Dealectric daily catalog upkeep"; the ID is from its weekly start) (Barry, 2026-11-27: visible in the app's
 Scheduled list, and a Claude session supervises the run; weekly until 11-29, daily since), after the daily cart sweep
 (launchd 06:37). It works in a
 fresh worktree of origin/main and rebases before it pushes. The app must be open: a run due while it is closed starts

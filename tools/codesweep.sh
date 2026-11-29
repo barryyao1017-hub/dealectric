@@ -72,7 +72,7 @@ LOG="$LOG_DIR/dealectric-codesweep.log"
   else
     echo "gapmine skipped: sweep exit $rc or src/docs not clean"
   fi
-  # The daily catalog upkeep (tools/upkeep/run.py) runs from its own Claude scheduled task, dealectric-catalog-upkeep
+  # The daily catalog upkeep (tools/upkeep/run.py) runs from its own Claude scheduled task, dealectric-weekly-upkeep
   # (10:00 every day; Barry 2026-11-27, daily since 11-29), not from here. It is the only stock read now. It works in its
   # own worktree and rebases before it pushes.
   end $rc
