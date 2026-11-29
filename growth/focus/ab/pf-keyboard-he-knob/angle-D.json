@@ -1,0 +1,130 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got explains how a keyboard volume knob works: QMK's documentation shows the knob's turns mapped to the Volume Down / Volume Up keycodes (ENCODER_CCW_CW(KC_VOLD, KC_VOLU)) and sent through the normal keycode pipeline, and QMK states those volume codes sit on the USB HID Consumer page, not the Keyboard page. So a knob changes volume as an ordinary media key, and only changing what it does needs the maker's app. On the Lemokey P1 HE that app works only over a cable.",
+ "standout": 2,
+ "standout_why": "I compared the four cited pages I could read on 2026-11-29: Arkivo (AULA WIN68 HE vs Keychron Q1 HE), KeebFinder (Q1 HE vs MonsGeek M1 HE), MonsGeek's M1 V5 HE page and Keychron's Lemokey P1 HE page. Keychron's Q6 HE page blocked the read with HTTP 429. Arkivo says its sources don't state what the Q1 HE knob does by default, what encoder it uses, which software sets it or which systems it works on. KeebFinder only marks 'Knob: Yes' and quotes MonsGeek's claim that the knob adjusts volume and brightness. MonsGeek says 'Programmable Knob with Multi-function Control' and nothing more. Lemokey says only that its Launcher can 'remap each key and knob function' over a cable. None of them says how a knob turn reaches the computer as a volume change, or which knob is a fixed part versus a removable module.",
+ "decides": "The finding confirms the shortlist rather than changing it. A knob that sends Consumer-page volume codes works as a media key, so the knob itself doesn't separate the boards. What separates them is a yes/no question: does a knob come fitted? The Epomaker HE75 V2's knob is a module that 'is swappable as 2 Keys', so a board set up with keys has no knob. The other split is whether the shopper wants to reassign the knob, which goes through each maker's own app (Lemokey Launcher, MonsGeek Driver, EPOMAKER V4); Lemokey's needs a cable. Ranking still falls to price and connection speed: the Gamakay x NaughShark NS75 at {price:gamakay-ns75}, with tri-mode and 8,000 Hz wired per Gamakay, stays the budget pick if the shopper can buy a variant.",
+ "candidates": [
+  "Gamakay x NaughShark NS75",
+  "Epomaker HE75 V2",
+  "MCHOSE Ace 75",
+  "Lemokey P1 HE",
+  "Keychron Q1 HE",
+  "MonsGeek M1 V5 HE",
+  "Keychron Q6 HE"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "How a knob is wired into keyboard firmware (QMK)",
+   "value": "QMK supports 'Basic (EC11 compatible) encoders'. Its example maps a knob's two directions to volume: ENCODER_CCW_CW(KC_VOLD, KC_VOLU). 'Using encoder mapping pumps events through the normal QMK keycode processing pipeline'.",
+   "source": "https://docs.qmk.fm/features/encoders",
+   "source_title": "QMK Firmware: Encoders",
+   "read": "2026-11-29",
+   "note": "This is the open-source project's own documentation. Keychron's and Lemokey's HE boards are sold as QMK boards. Gamakay, Epomaker and MonsGeek use their own firmware, so this describes the general mechanism, not their code."
+  },
+  {
+   "product": "general",
+   "label": "Which USB HID page volume codes use",
+   "value": "QMK says its media keycodes 'are not part of the Keyboard/Keypad usage page' and are 'located in the Consumer page'. The table lists KC_AUDIO_MUTE (Mute), KC_AUDIO_VOL_UP (Volume Up) and KC_AUDIO_VOL_DOWN (Volume Down).",
+   "source": "https://docs.qmk.fm/keycodes_basic",
+   "source_title": "QMK Firmware: Basic Keycodes",
+   "read": "2026-11-29",
+   "note": "QMK also lists separate Keyboard-page codes KC_KB_MUTE / KC_KB_VOLUME_UP / KC_KB_VOLUME_DOWN under Commands, with no note on which systems they work on. The page doesn't list operating-system support for the volume codes, so the page shouldn't claim per-system support from this source."
+  },
+  {
+   "product": "Lemokey P1 HE",
+   "label": "Knob remapping and the connection it needs",
+   "value": "The Lemokey Launcher web app lets you 'remap each key and knob function'. To use it, 'connect the keyboard to your device via wired mode'.",
+   "source": "https://www.keychron.com/products/lemokey-p1-he-wireless-magnetic-switch-custom-gaming-keyboard",
+   "source_title": "Lemokey P1 HE Wireless Magnetic Switch Custom Gaming Keyboard – Keychron",
+   "read": "2026-11-29",
+   "note": "Read through the r.jina.ai proxy after a direct 429. Specs: '75%, ANSI, with knob', in two versions: 'Fully Assembled Knob' and 'Fully Assembled Knob (Shine-Through)'."
+  },
+  {
+   "product": "Lemokey P1 HE",
+   "label": "Polling rate per connection",
+   "value": "1,000 Hz wired and 2.4 GHz; 125 Hz Bluetooth",
+   "source": "https://www.keychron.com/products/lemokey-p1-he-wireless-magnetic-switch-custom-gaming-keyboard",
+   "source_title": "Lemokey P1 HE Wireless Magnetic Switch Custom Gaming Keyboard – Keychron",
+   "read": "2026-11-29",
+   "note": "Maker spec: '1000 Hz (2.4 GHz and wired) / 125 Hz (Bluetooth mode)'."
+  },
+  {
+   "product": "Lemokey P1 HE",
+   "label": "Price",
+   "value": "$135.99 sale (regular $169.99), 'Stocked in the US warehouse'",
+   "source": "https://www.keychron.com/products/lemokey-p1-he-wireless-magnetic-switch-custom-gaming-keyboard",
+   "source_title": "Lemokey P1 HE Wireless Magnetic Switch Custom Gaming Keyboard – Keychron",
+   "read": "2026-11-29",
+   "note": "Keychron's US store. The page names no sale end date."
+  },
+  {
+   "product": "Epomaker HE75 V2",
+   "label": "How it has the knob",
+   "value": "'80 Keys + 1 Knob (Knob is swappable as 2 Keys)'. The box includes '2x Keycaps for the Swappable Knob'.",
+   "source": "https://epomaker.com/products/epomaker-he75-v2",
+   "source_title": "EPOMAKER HE75 V2 — 75% Wireless Keyboard",
+   "read": "2026-11-29",
+   "note": "Read through the r.jina.ai proxy after a direct 429. The knob is a removable module; with the two keys fitted, there is no knob. Programming is through 'EPOMAKER 3.0 Software (EPOMAKER V4)'. The page doesn't say what the knob does by default."
+  },
+  {
+   "product": "Epomaker HE75 V2",
+   "label": "Polling rate per connection and price",
+   "value": "8,000 Hz USB and 2.4 GHz; 125 Hz Bluetooth. $76.49 (was $89.99), Black, EPOMAKER Creamy Jade Magnetic switch",
+   "source": "https://epomaker.com/products/epomaker-he75-v2",
+   "source_title": "EPOMAKER HE75 V2 — 75% Wireless Keyboard",
+   "read": "2026-11-29",
+   "note": "Maker figures. The page shows both 'Add to Cart' and 'Notify me when available' and says it 'Ships from our U.S. warehouse', so stock per variant is unclear."
+  },
+  {
+   "product": "Gamakay x NaughShark NS75",
+   "label": "Knob as Gamakay describes it",
+   "value": "'multi-function rotary knob'; image alt text: 'customizable press-and-rotate volume control with software key mapping and macro support'",
+   "source": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger",
+   "source_title": "GamaKay x NaughShark NS75 Hall Effect Keyboard – 8K Polling Rate",
+   "read": "2026-11-29",
+   "note": "Read through storecheck.py and the r.jina.ai proxy. Gamakay states tri-mode connection (Wired / 2.4G / Bluetooth) and 'True Wired 8K Polling Rate'. The spec list says 10K scan rate and the description says 16K, which conflict."
+  },
+  {
+   "product": "Gamakay x NaughShark NS75",
+   "label": "Store price",
+   "value": "$63.99 (compare-at $99.99)",
+   "source": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger",
+   "source_title": "GamaKay x NaughShark NS75 Hall Effect Keyboard – 8K Polling Rate",
+   "read": "2026-11-29",
+   "note": "storecheck.py returned available: true. The proxied page showed 'Sale has ended!' in the header, and both switch variants (Outemu White Jade, Magnetic Phoenix) as 'Variant sold out or unavailable'. Re-check before publishing."
+  },
+  {
+   "product": "MonsGeek M1 V5 HE",
+   "label": "Knob, polling rate and availability",
+   "value": "'Programmable Knob with Multi-function Control'. 8,000 Hz wired and 2.4 GHz. $84.99–$109.99; button reads 'Unavailable' with a pre-order notice",
+   "source": "https://www.monsgeek.com/keyboard/m1-v5-he-magnetic-switch-keyboard/",
+   "source_title": "M1 V5 HE Fully Assembled - MonsGeek",
+   "read": "2026-11-29",
+   "note": "Software: 'MonsGeek Driver & Web-Based Driver'. Bluetooth polling isn't stated. The page doesn't name the knob's default function."
+  },
+  {
+   "product": "Keychron Q1 HE",
+   "label": "Knob press, per a cited rival page",
+   "value": "Arkivo cites the owner's manual: 'Fn + knob (press) turns the backlight on or off'. Arkivo cites Tom's Guide for a top-right volume knob that clicks when pressed.",
+   "source": "https://arkivo.dev/compare/aula-win68-he-vs-keychron-q1-he",
+   "source_title": "AULA WIN68 HE Series vs Keychron Q1 HE | Arkivo",
+   "read": "2026-11-29",
+   "note": "This is a second-hand rival page, already cited by ChatGPT. Use it only to show what rivals already cover, not as a primary source. Arkivo shows the AULA WIN68 HE with 0 knobs."
+  }
+ ],
+ "unsourced": [
+  "Gamakay TK75HE V2 and TK75 TMR knobs: Gamakay's manual PDFs (TK75HE-V2.pdf, TK75-TMR_user_Manual.pdf) downloaded, but the page text is compressed and couldn't be extracted. The TK75HE V2 product URL redirected to Gamakay's home page. manuals.plus showed a CAPTCHA, and TechRadar's review returned 403 directly and through the proxy. A search snippet says the TK75HE V2 manual lists a CNC knob for media and volume, but I couldn't open it, so it is left out.",
+  "Gamakay NS75 knob default, Fn+knob combinations, and whether remapping works over 2.4 GHz or Bluetooth: the product page doesn't say, and Gamakay's manual page lists no NS75 manual.",
+  "Keychron Q1 HE knob default as stated by Keychron: keychron.com returned 429 for the Q1 HE and Q6 HE pages, so Keychron's own statement wasn't read. The Macworld Q1 HE review wasn't opened.",
+  "MCHOSE Ace 75 volume knob and dedicated rapid trigger button: not reached within the tool budget, so neither the maker page nor the price was read today.",
+  "Any maker or standard statement that knob volume codes work on game consoles (PS5, Xbox): not searched for within the budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 29,
+  "cost_usd_list": 1.4725873
+ }
+}
