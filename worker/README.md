@@ -63,7 +63,7 @@ GitHub Pages unchanged (since 2026-10-28 the Worker is routed for `dealectric.co
   logged to the footprint log as `direct-fetch`; exit 0 when its row is in D1 and the page is unchanged).
 
 - `GET /hook/awin?k=<key>&tid=...` and the 30-minute cron (since 2026-11-05) — sale alerts: every new commission
-  emails Barry (barrryyao@gmail.com, a verified Email Routing destination) from `sales@dealectric.com`, and writes
+  emails Barry (barryyao1017@gmail.com, his own inbox, since 2026-11-29; before that the agent inbox barrryyao@gmail.com; both are verified Email Routing destinations) from `sales@dealectric.com`, and writes
   one row to D1 `sales` (unique per network + transaction id, so a sale alerts once).
   - Awin: Toolbox → Transaction Notifications is Enabled, method GET, callback
     `https://dealectric.com/hook/awin?k=<key>&tid=!!!transactionId!!!&c=!!!commission!!!&amt=!!!transactionAmount!!!&cur=!!!transactionCurrency!!!&mid=!!!merchantId!!!&cr=!!!clickRef!!!&date=!!!transactionDate!!!&ct=!!!clickTime!!!`
