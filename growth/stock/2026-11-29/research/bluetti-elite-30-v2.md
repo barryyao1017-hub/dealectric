@@ -4,27 +4,26 @@ Status 2026-11-29: ships early January. Verdict: pending: provisional pick
 
 Winner: BLUETTI Elite 30 V2 Portable Power Station (https://www.amazon.com/dp/B0FMJGBBXK)
 
-Reason on the page: same 288 Wh LiFePO4 Elite 30 V2 and 600 W output, on Amazon
+Reason on the page: Same Elite 30 V2 (288 Wh LiFePO4, 600 W) sold on Amazon
 
-Why it beats the runner-up: Today the original ships in early January from BLUETTI's own store. The single US variant (SKU EL30V2-US-GY-BL) is $299.99 and takes pre-sale orders. The page says Light Gray ships Dec 28, and the only pink option that read as buyable is the +60W bundle at $399.99, which is a different kit and over the +25% cap of $375. Nothing in our own pool qualifies. The Elite 30 mini is sold out. The VOLIX P300 ($139, 300 W) and Elite 100 mini ($379, 700 W, 1 kWh) are out of the ±25% band ($225–$375) and are not the same size class. Every other record is a 1–3.7 kWh unit. Outside our records, the closest matches are the Elite 30 V2 itself on Amazon and the EcoFlow RIVER 3 Plus (286 Wh LiFePO4, 600 W, UPS under 10 ms). The Elite 30 V2 on Amazon ranks first because it is the identical product: same specs, same brand, and it earns through our Amazon tag. The rules let the same product on Amazon win every rule when it ships sooner. It was last reported there at about $227 (Nov 27), inside the band and below the original. The RIVER 3 Plus is an equally close spec match, with the extra advantage of an expansion battery, but it is another brand with only a single port-for-port difference. So it only takes over if the Amazon listing turns out to be backordered past early January. This pick is provisional. Amazon (HTTP 503) and EcoFlow (HTTP 429) could not be read today, so neither candidate's price or stock is confirmed same-day. The upkeep must re-read Amazon B0FMJGBBXK live before publishing. If it does not ship now, fall back to the RIVER 3 Plus after a live read. No cart-tested code is known for either, so the line should show no code.
+Why it beats the runner-up: The best substitute for the Elite 30 V2 is the Elite 30 V2 itself. The rules say the same product on Amazon wins every rule when it ships sooner. It matches capacity, chemistry and output exactly, it's the same brand, and an Amazon link earns with our tag. The EcoFlow RIVER 3 Plus is the closest other-brand match: 286 Wh LFP, 600 W, 380 W charging and <10 ms UPS. But it is a different brand, its surge is lower (1,200 W against 1,500 W), its solar input is 220 W, and EcoFlow isn't one of our affiliate programs. So it ranks below the same product on Amazon. Nothing in our own pool qualifies. The Elite 30 mini ($199) is outside the ±25% band ($225–$375) and has only 300 W of output. Every other station we list is 1 kWh or larger and costs $379 or more. This pick is provisional. Amazon, camelcamelcamel, EcoFlow, B&H, Best Buy and Walmart all blocked live reads today, so neither the Amazon price nor whether it ships now is confirmed. The upkeep must re-read B0FMJGBBXK live, use it only if it ships now within $225–$375, and otherwise fall back to the RIVER 3 Plus after a live read. One more lead: BLUETTI's own page today showed a Blush Pink Elite 30 V2 at $289.99 with no pre-order label, while Deep Gray ships in early January and Light Gray on Dec 28. That page's .js data lists only one variant, the gray SKU at $299.99, so whether the pink one ships now is not confirmed. It is worth checking because it would also earn through Awin.
 
-Runner-up: {"slug": null, "brand": "EcoFlow", "name": "EcoFlow RIVER 3 Plus Portable Power Station", "model": "RIVER 3 Plus", "url": "https://www.amazon.com/dp/B0DCCB657J", "asin": "B0DCCB657J", "price": null, "stock": "not confirmed: Amazon returned 503 and us.ecoflow.com returned 429 on 2026-11-29", "specs": [["Capacity", "286 Wh, expandable to 858 Wh with the Extra Battery"], ["Chemistry", "LiFePO4, 10+ years to 80% (EcoFlow)"], ["AC output", "600 W pure sine; 3 AC outlets"], ["Outputs", "7 in all: 3 AC, USB-C, USB-A, car port"], ["AC charging", "0–100% in about 1 h"], ["Solar charging", "about 1.5 h to full; max input wattage not confirmed"], ["UPS", "<10 ms switchover"], ["Weight", "10.4 lb"], ["Noise", "under 30 dB"]], "warranty": "5 years (EcoFlow page)", "returns": "not confirmed", "summary": "EcoFlow's 286 Wh LiFePO4 station has 600 W output, a switchover under 10 ms and an optional extra battery.", "fit": "It suits buyers who want a 288 Wh-class, 600 W LiFePO4 unit from another brand, plus the option to add battery later."}
+Runner-up: {"slug": null, "brand": "EcoFlow", "name": "EcoFlow RIVER 3 Plus Portable Power Station", "model": "RIVER 3 Plus (EFRIVER3PLUS-US)", "url": "https://us.ecoflow.com/products/river-3-plus-portable-power-station", "asin": null, "price": null, "stock": "not confirmed: EcoFlow's store returned HTTP 429 and B&H, Walmart and camelcamelcamel blocked every read today", "specs": [["Capacity", "286 Wh"], ["Chemistry", "LFP, 3,000 cycles to 80%"], ["AC output", "600 W across 3 outlets; 1,200 W surge / X-Boost"], ["USB", "1× USB-C 100 W, 2× USB-A (24 W total)"], ["Car output", "126 W max"], ["Solar input", "220 W"], ["AC input", "380 W, 0–100% in 60 min"], ["UPS", "<10 ms (9 ms measured)"], ["Expandable", "To 572 Wh with EB300 or 858 Wh with EB600"], ["Weight / size", "10.4 lb; 9.2 × 9.1 × 5.8 in"]], "warranty": "not confirmed", "returns": "not confirmed", "summary": "A 286 Wh LFP power station with 600 W of AC output and expandable capacity. Its specs come from StorageReview's review, not from EcoFlow's own page.", "fit": "For buyers who want a 600 W unit about the size of the Elite 30 V2 and might add an extra battery later."}
 
-| | Elite 30 V2 (original, BLUETTI store) | Elite 30 V2 on Amazon (winner) | EcoFlow RIVER 3 Plus (runner-up) | BLUETTI Elite 30 mini (pool) | ALLPOWERS VOLIX P300 (pool) |
-|---|---|---|---|---|---|
-| Capacity | 288 Wh | 288 Wh | 286 Wh (expandable to 858 Wh) | 288 Wh | 256 Wh |
-| Chemistry | LiFePO4, 3,000+ cycles | same | LiFePO4, 10+ yrs to 80% | 6,000+ cycles | LiFePO4, 4,000+ |
-| AC output | 600 W / 1,500 W lifting, 2 outlets | same | 600 W, 3 outlets | 300 W / 600 W lifting | 300 W, 1 outlet |
-| USB-C max | 140 W | 140 W | not confirmed | 140 W | 100 W |
-| Solar input | 200 W | 200 W | not confirmed (≈1.5 h to full) | 100 W | not confirmed |
-| AC charge | 380 W, full ~70 min | same | full ~1 h | full 103 min | not confirmed |
-| UPS | ≤10 ms | ≤10 ms | <10 ms | <10 ms | not confirmed |
-| Weight | 4.3 kg | 4.3 kg | 10.4 lb (≈4.7 kg) | ≈3.3 kg | not confirmed |
-| Price today | $299.99 | not confirmed (≈$227 on Nov 27) | not confirmed | $199 | $139 (outside ±25%) |
-| Status today | ships early January | not confirmed | not confirmed | sold out | pre-order, ships Dec 15 |
-| Earns | awin:bluetti_us | Amazon tag | Amazon tag | awin | cj |
+| | Elite 30 V2 (original, BLUETTI store) | Elite 30 V2 on Amazon (winner) | EcoFlow RIVER 3 Plus (runner-up) | Elite 30 mini (our pool) |
+|---|---|---|---|---|
+| Capacity | 288 Wh | 288 Wh | 286 Wh | 288 Wh |
+| Chemistry | LiFePO4, 3,000+ cycles | same | LFP, 3,000 cycles to 80% | LFP, 6,000+ cycles |
+| AC output | 600 W (1,500 W lifting) | same | 600 W (1,200 W X-Boost) | 300 W (600 W lifting) |
+| USB-C max | 140 W | 140 W | 100 W | 140 W |
+| Solar input | 200 W | 200 W | 220 W | 100 W |
+| AC charge | 380 W, ~70 min | same | 380 W, 60 min | 80% in 46 min |
+| UPS | ≤10 ms | ≤10 ms | <10 ms | <10 ms |
+| Weight | 4.3 kg | 4.3 kg | 10.4 lb (4.7 kg) | 3.3 kg |
+| Price | $299.99 | not confirmed | not confirmed | $199 (outside ±25%) |
+| Status | ships early January | not confirmed | not confirmed | ships now |
 
-Reviews: https://www.techradar.com/pro/bluetti-elite-30-v2-portable-power-station-deal, https://backuppowerhub.com/bluetti-elite-30-v2-review/, https://www.storagereview.com/review/ecoflow-river-3-plus-review-compact-power-station-with-600w-output-ups-support
+Reviews: https://www.techradar.com/pro/bluetti-elite-30-v2-portable-power-station-deal, https://www.androidauthority.com/bluetti-elite-30-v2-portable-power-station-3611640, https://www.storagereview.com/review/ecoflow-river-3-plus-review-compact-power-station-with-600w-output-ups-support
 
 None reason: -
 
