@@ -1,4 +1,4 @@
-"""Step 2b of the weekly upkeep: write each status into its product record (src/products.py) and Amazon's reads into
+"""Step 2b of the daily upkeep: write each status into its product record (src/products.py) and Amazon's reads into
 src/amazon_prices.json. Structured fields only: in_stock, preorder, price, list_price (when the record keeps one),
 verified, and the one managed caveat "Checked <date> on <store>: <status>." The record's prose (summary, fit, other
 caveats) is reread and corrected by the page step (pages.py), like every other page that mentions the product.
@@ -65,10 +65,16 @@ def _set(block: str, key: str, val) -> str:
     return re.sub(r'("price": (?:[-\d.]+|None))', lambda m: m.group(1) + f', "{key}": {val!r}', block, count=1)
 
 
+# The daily sweep's tools/amzprice.py refreshes src/amazon_prices.json every morning (Amazon's price is shown with the
+# date it was read), so by the time the upkeep runs that file already holds today's price and a change would never reach
+# the pages' prose. The upkeep compares instead with the price it last saw itself, kept here.
+AMAZON_SEEN = Path(__file__).resolve().parents[2] / "growth" / "stock" / "amazon-seen.json"
+
 def apply(products: list[dict], statuses: dict, reads: dict, today: str | None = None) -> list[dict]:
     today = today or dt.date.today().isoformat()
     txt = PRODUCTS_PY.read_text()
     amz = json.loads(AMAZON.read_text())
+    seen = json.loads(AMAZON_SEEN.read_text()) if AMAZON_SEEN.exists() else {}
     changes = []
     for p in products:
         s = statuses.get(p["slug"])
@@ -90,7 +96,8 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
         price = s.get("price")
         if str(p.get("program", "")).startswith("amazon"):
             if p.get("asin") and price is not None:
-                old = (amz["asins"].get(p["asin"]) or {}).get("price")
+                old = seen[p["asin"]] if p["asin"] in seen else (amz["asins"].get(p["asin"]) or {}).get("price")
+                seen[p["asin"]] = price
                 amz["asins"][p["asin"]] = {"at": reads.get(p["slug"], {}).get("read_at", today + "T00:00:00Z"), "in_stock": now_in, "price": price}
                 if old != price:
                     changes.append({"slug": p["slug"], "field": "price", "old": old, "new": price})
@@ -103,7 +110,7 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
                 new = _set(new, "list_price", cmp_ if cmp_ and cmp_ > float(price) else None)
         if price is not None or s["status"] == "sold":
             new = re.sub(r'"verified": [\'"][\d-]+[\'"]', f'"verified": {today!r}', new, count=1)
-        # the managed caveat: replace last week's, else put it first
+        # the managed caveat: replace the last run's, else put it first
         cav = caveat(p, s, today)
         olds = [c for c in p.get("caveats") or [] if MANAGED.match(c)]
         if olds:
@@ -118,4 +125,5 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
             txt = txt[:a] + new + txt[b:]
     PRODUCTS_PY.write_text(txt)
     AMAZON.write_text(json.dumps(amz, indent=1, sort_keys=True) + "\n")
+    AMAZON_SEEN.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n")
     return changes

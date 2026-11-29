@@ -1,12 +1,15 @@
 #!/usr/bin/env python3.12
-"""Weekly catalog upkeep for every brand (growth/stock/README.md): read every listed product, update records and every
+"""Daily catalog upkeep for every brand (growth/stock/README.md): read every listed product, update records and every
 page that mentions a changed product, keep each sold-out or long-pre-order product's alternative right, rebuild,
-commit, deploy and check the links, and write the week's report for the daily update.
+commit, deploy and check the links, and write the day's report for the daily update.
 
-Run once a week (Sundays 10:00) by the Claude scheduled task dealectric-weekly-upkeep, in a fresh worktree of
-origin/main, after the daily code sweep. By hand:
-    python3.12 tools/upkeep/run.py [--brands BLUETTI,OSCAL] [--slugs a,b] [--no-push] [--max-research 15] [--tabs 3]
+Run every day (10:00) by the Claude scheduled task dealectric-catalog-upkeep, in a fresh worktree of origin/main,
+after the daily code sweep. It is the only stock read: since 11-29 the sweep no longer writes src/stock.json. By hand:
+    python3.12 tools/upkeep/run.py [--brands BLUETTI,OSCAL] [--slugs a,b] [--no-push] [--max-research 15]
+                                   [--max-pages 60] [--tabs 3]
 --no-push: everything up to and including the local commit; nothing is pushed or deployed (a test run).
+--max-pages: page rewrites per run (stock, ship-date and alternative changes first, then price-only, oldest first); the
+rest, and pages whose edits failed, wait in growth/stock/pending-pages.json for the next run.
 """
 from __future__ import annotations
 
@@ -101,9 +104,10 @@ def write_report(day_dir: Path, today: str, by: dict, changes: list, alt: dict, 
     rep = {"date": today, "changes": changes, "alternatives": alt, "pages": pg, "unlisted": index.get("unlisted", []),
            "soldout_clicks": clicks, **extra, "usage": llm.usage_line()}
     (day_dir / "report.json").write_text(json.dumps(rep, indent=1, ensure_ascii=False) + "\n")
-    L_ = [f"# Weekly catalog upkeep, {today}", "", f"Read {extra.get('read', 0)} products; {len(changes)} record changes; "
+    L_ = [f"# Daily catalog upkeep, {today}", "", f"Read {extra.get('read', 0)} products; {len(changes)} record changes; "
           f"{len(alt['added'])} alternatives added, {len(alt['replaced'])} replaced, {len(alt['removed'])} removed, "
-          f"{len(alt['none'])} with none, {len(alt['pending'])} pending; {len(pg['pages'])} pages edited, {len(pg['failed'])} failed. "
+          f"{len(alt['none'])} with none, {len(alt['pending'])} pending; {len(pg['pages'])} pages edited, {len(pg['failed'])} failed, "
+          f"{pg.get('deferred', 0)} over the page cap and {len(pg.get('carry', []))} waiting for the next run. "
           f"Model use: {llm.usage_line()}.", ""]
     L_ += ["## Flags changed", ""] + [f"- [{name(by, c['slug'])}](https://dealectric.com/{c['slug']}): {c['field']} {c['old']} → {c['new']}" for c in changes] + [""]
     L_ += ["## Alternatives", ""]
@@ -115,6 +119,8 @@ def write_report(day_dir: Path, today: str, by: dict, changes: list, alt: dict, 
     L_ += ["", "## Pending (needs the next run or a hand step)", ""] + [f"- {name(by, a['slug'])}: {a['why']}" for a in alt["pending"]]
     L_ += ["", "## Pages edited", ""] + [f"- [{x['page']}](https://dealectric.com{x['page']}) ({x['source']}): {x['edits']} edits{'; skipped ' + str(len(x['skipped'])) if x['skipped'] else ''}" for x in pg["pages"]]
     L_ += [f"- FAILED [{x['page']}](https://dealectric.com{x['page']}): {x['why']}" for x in pg["failed"]]
+    L_ += [f"- waiting (over the cap or retried) [{x['page']}](https://dealectric.com{x['page']}): since {x['since']}, "
+           + "; ".join(f"{s}: {', '.join(v)}" for s, v in x["changes"].items())[:300] for x in pg.get("carry", []) if not x.get("tries")]
     L_ += ["", "## Mentioned on a page but not in the product list", ""] + sorted({f"- {u['brand']} {u['model']} on [{u['page']}](https://dealectric.com{u['page']})" for u in index.get("unlisted", [])})
     L_ += ["", "## Clicks on sold-out products, last 7 days (the cost of keeping the original link)", ""] + \
           [f"- [{name(by, c['slug'])}](https://dealectric.com/{c['slug']}): {c['clicks']} clicks ({c.get('chatgpt') or 0} from ChatGPT)" for c in clicks]
@@ -165,8 +171,15 @@ def main(argv: list[str]) -> int:
     for a in alt["removed"]:
         changed.setdefault(a["slug"], []).append(f"alternative line removed ({a['why']})")
     index = json.loads((ROOT / "growth" / "stock" / "page-index.json").read_text())
-    pg = G.run(changed, index) if E.claude_cli_login() else {"pages": [], "failed": [{"page": "-", "source": "-", "why": "claude CLI not logged in"}]}
-    log(f"pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed")
+    carry_f = ROOT / "growth" / "stock" / "pending-pages.json"
+    carry = json.loads(carry_f.read_text()) if carry_f.exists() else []
+    if E.claude_cli_login():
+        pg = G.run(changed, index, carry=carry, max_pages=int(opt("--max-pages") or 60))
+    else:   # nothing is lost: today's changes join the carry-over for tomorrow
+        pg = G.run(changed, index, carry=carry, max_pages=0)
+        pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})
+    carry_f.write_text(json.dumps(pg["carry"], indent=1, ensure_ascii=False) + "\n")
+    log(f"pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg['deferred']} over the cap, {len(pg['carry'])} carried to the next run")
     b = sh(["python3.12", "tools/repolock.py", "run", "upkeep", "--", "python3.12", "src/build.py"], timeout=3600)
     if b.returncode != 0:
         log("build failed:\n" + (b.stdout + b.stderr)[-2000:])
@@ -181,7 +194,7 @@ def main(argv: list[str]) -> int:
     extra = {"read": len(reads)}
     write_report(day_dir, today, by, changes, alt, pg, index, clicks, extra)
     sh(["git", "add", "src", "docs", "worker/src", "growth/stock"])
-    msg = (f"upkeep: weekly catalog read {today}: {len(changes)} record changes, alternatives +{len(alt['added'])} "
+    msg = (f"upkeep: daily catalog read {today}: {len(changes)} record changes, alternatives +{len(alt['added'])} "
            f"~{len(alt['replaced'])} -{len(alt['removed'])}, {len(pg['pages'])} pages edited\n\nDetails: growth/stock/{today}/CHANGES.md\n\n"
            "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
     c = sh(["git", "commit", "-q", "-m", msg])

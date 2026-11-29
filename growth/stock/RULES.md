@@ -34,4 +34,4 @@ If nothing qualifies, no alternative is added, and the verdict says why.
 - Reasoning: one paragraph on why the winner beats the runner-up.
 - Code check: our code on the winner must have passed its cart test (the daily sweep tests every published code); the
   line shows a code only when it passed on that exact product.
-- Where it goes: growth/stock/<date>/research/<slug>.md, the week's CHANGES.md, the daily report and the commit message.
+- Where it goes: growth/stock/<date>/research/<slug>.md, the day's CHANGES.md, the daily report and the commit message.

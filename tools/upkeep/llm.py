@@ -1,4 +1,4 @@
-"""`claude -p` calls for the weekly upkeep (plan usage, no API spend), with the token use of every call added up so the
+"""`claude -p` calls for the daily upkeep (plan usage, no API spend), with the token use of every call added up so the
 run's report can say what it cost. Isolated from the repo's CLAUDE.md and settings (evallib.CLI_ISOLATION)."""
 from __future__ import annotations
 

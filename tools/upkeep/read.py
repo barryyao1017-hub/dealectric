@@ -1,4 +1,4 @@
-"""Step 1 of the weekly upkeep (growth/stock/README.md): read every listed product the way a shopper sees it.
+"""Step 1 of the daily upkeep (growth/stock/README.md): read every listed product the way a shopper sees it.
 
 Every record is opened in a background tab of the Agent Chrome (localhost:9222), several tabs at once:
 - Shopify stores: the listing's product data (/products/<handle>.js, fetched inside the page so it carries the browser's

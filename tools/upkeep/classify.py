@@ -1,4 +1,4 @@
-"""Step 2a of the weekly upkeep: turn each read into a status: ships now, pre-order (with the date its last item ships),
+"""Step 2a of the daily upkeep: turn each read into a status: ships now, pre-order (with the date its last item ships),
 or sold out, plus the price as read.
 
 Rules decide what they can: a Shopify variant the store marks unavailable is sold out; an Amazon listing that is

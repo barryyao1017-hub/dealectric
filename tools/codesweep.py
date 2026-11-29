@@ -858,9 +858,7 @@ def main() -> int:
         links = (links + "\n\n" if links else "") + refresh_amazon_prices()
     except Exception as e:  # noqa: BLE001
         log(f"amzprice hook: {type(e).__name__}: {e}; the sweep continues")
-    stock = read_stock()
-    if stock:
-        links = (links + "\n\n" if links else "") + stock
+    # read_stock() (DLC-201) is off since 11-29: the daily catalog upkeep (tools/upkeep) reads stock and rewrites the pages
     publish(today, summary, push=not args.no_push, deploy=not args.no_deploy, links=links)
     return 0
 

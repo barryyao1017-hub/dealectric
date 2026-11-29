@@ -1,6 +1,6 @@
 ---
 name: catalog-upkeep
-description: How Dealectric keeps product stock, ship dates, prices and ships-now alternatives true on every page (the weekly upkeep in tools/upkeep, rules in growth/stock). Use when changing a product's stock or pre-order state, adding or replacing an alternative, editing a page because a product sold out or moved its ship date, running or debugging the weekly upkeep, or reading its report.
+description: How Dealectric keeps product stock, ship dates, prices and ships-now alternatives true on every page (the daily upkeep in tools/upkeep, rules in growth/stock). Use when changing a product's stock or pre-order state, adding or replacing an alternative, editing a page because a product sold out or moved its ship date, running or debugging the daily upkeep, or reading its report.
 ---
 
 # Catalog upkeep
@@ -24,6 +24,8 @@ before acting. In short:
 - **Publish** as the repo's CLAUDE.md says: build under `tools/repolock.py`, commit, push, `bash worker/deploy.sh` when
   the link map changed, check `/go/` links with `curl -A dealectric-linkcheck-bot` (302 expected).
 
-Tools: `python3.12 tools/upkeep/run.py [--brands A,B] [--slugs x,y] [--no-push] [--max-research N]` runs it all;
+Tools: `python3.12 tools/upkeep/run.py [--brands A,B] [--slugs x,y] [--no-push] [--max-research N] [--max-pages N]` runs it all;
 `read.py`, `classify.py`, `apply.py`, `alts.py`, `pages.py` are its steps. The Claude scheduled task
-`dealectric-weekly-upkeep` runs it on Sundays at 10:00.
+`dealectric-catalog-upkeep` runs it every day at 10:00 (weekly until 11-29). It is the only stock read: never flip a
+product's stock alone (the old `src/stock.json` route), because the rest of its pages would contradict it. Page edits
+left over (cap, failures) wait in `growth/stock/pending-pages.json`.

@@ -407,9 +407,11 @@ def return_policy(p):
     return pol
 
 
-# DLC-201: src/stock.json is the daily stock read (tools/pricecheck.py --stock-out, run by the cart sweep): {"date": ...,
-# "in_stock": {slug: bool}}. It overrides a record's in_stock when it is at least as new as the record's verified date, so a
-# product that sells out or comes back between weekly checks flips within a day, and its /go/ link with it (sold_out_alt).
+# DLC-201: src/stock.json was the daily stock read (tools/pricecheck.py --stock-out, run by the cart sweep until 11-29):
+# {"date": ..., "in_stock": {slug: bool}}. Since 11-29 (Barry) the daily catalog upkeep (tools/upkeep) is the only stock
+# read: it updates the record and rewrites every page that mentions the product, where this file flipped only the status
+# line and left the rest of the page contradicting it. The file is frozen at 2026-11-29 and overrides a record only while
+# it is newer than the record's verified date (a product the upkeep has not read since); it can go once none is left.
 try:
     STOCK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "stock.json"), encoding="utf-8"))
 except FileNotFoundError:
@@ -621,9 +623,9 @@ def gap_compare(c, p, short=False):
 
 
 def _stock_read(p):
-    """The daily read for this record, when it is at least as new as the record's own verified date, else None."""
+    """The frozen 11-29 read for this record, when it is newer than the record's own verified date, else None."""
     v = STOCK["in_stock"].get(p["slug"])
-    return v if v is not None and STOCK["date"] >= verified_on(p) else None
+    return v if v is not None and STOCK["date"] > verified_on(p) else None
 
 
 def in_stock(p):

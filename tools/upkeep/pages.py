@@ -1,11 +1,11 @@
-"""Step 4 of the weekly upkeep: correct every page that mentions a product whose stock, ship date, price or alternative
+"""Step 4 of the daily upkeep: correct every page that mentions a product whose stock, ship date, price or alternative
 changed this run (Barry, 11-27: reread the entire page and change everything about that product that depends on its
 stock, price or ship status, not just the sentence that states them).
 
 For each hand-written page source the page index (growth/stock/page-index.json) lists for a changed product (a
 comparison entry in src/gaps.py or src/compare.py, a buy box in src/focus.py, the product's own record prose in
 src/products.py), one `claude -p` call (llm.DEEP) gets the page's whole source entry, the page as published, and the
-week's changes for the products on it, and returns exact text replacements. Each replacement must match exactly once
+run's changes for the products on it, and returns exact text replacements. Each replacement must match exactly once
 inside that entry; the file must still parse afterwards, or the page's edits are dropped and it is listed for a hand
 pass. Picks, row order and the page's structure stay as they are.
 """
@@ -29,7 +29,8 @@ SCHEMA = {"type": "object", "properties": {"edits": {"type": "array", "items": {
     "notes": {"type": "string"}}, "required": ["edits"]}
 
 PROMPT = """You maintain one page of Dealectric, a shopping site whose pages are read by shoppers and by AI assistants.
-Today is {today}. This week's store reads changed facts about products on this page:
+Today is {today}. Today's store reads changed facts (a change marked "since <date>" was
+read then and this page has not been corrected for it yet) about products on this page:
 
 {changes}
 
@@ -95,7 +96,8 @@ def describe(slug: str, items: list[str]) -> str:
     return f"- {slug}: " + "; ".join(items)
 
 
-def _ask(key, slugs, changed, today) -> tuple:
+def _ask(key, chmap, today) -> tuple:
+    """chmap: {slug: [change, ...]} for the changed products on this page."""
     source, entry, page = key
     lines = (ROOT / source).read_text().split("\n")
     if source == "src/focus.py":
@@ -105,22 +107,58 @@ def _ask(key, slugs, changed, today) -> tuple:
         if not sp:
             return key, {"status": "error", "reason": f"entry {entry} not found in {source}"}
         src = "\n".join(lines[sp[0]:sp[1]])
-    ch = "\n".join(describe(s, changed[s]) for s in sorted(set(slugs)))
+    ch = "\n".join(describe(s, chmap[s]) for s in sorted(chmap))
     res = llm.ask(PROMPT.format(today=today, changes=ch, source=source, entry=entry, src=src[:60000], page=page_text(page)),
                   models=llm.DEEP, schema=SCHEMA)
     return key, res
 
 
-def run(changed: dict, index: dict, workers: int = 3) -> dict:
-    """changed: {slug: ["stock: in stock → sold out", "price: 549 → 499", "alternative line added: ...", ...]}."""
+MAX_TRIES = 3   # a page that fails this many runs in a row leaves the carry-over list and is reported for a hand pass
+
+
+def _urgent(chmap: dict) -> bool:
+    """Stock, ship-date and alternative changes go before price-only ones when the run's page cap bites."""
+    return any(not c.startswith("price:") for items in chmap.values() for c in items)
+
+
+def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None, max_pages: int | None = None) -> dict:
+    """changed: {slug: ["stock: in stock → sold out", "price: 549 → 499", "alternative line added: ...", ...]}.
+    carry: pages earlier runs left undone ({"source", "entry", "page", "changes": {slug: [...]}, "since", "tries"}), merged
+    with today's. Pages over max_pages, or whose edits failed, come back in report["carry"] for the next run: the record
+    is already updated, so a page edit not made today would otherwise never be made."""
     today = dt.date.today().isoformat()
-    tg = targets(changed, index)
-    report = {"pages": [], "failed": []}
+    work: dict = {}   # (source, entry, page) -> {"changes": {slug: [...]}, "since", "tries"}
+    for c in carry or []:
+        k = (c["source"], c["entry"], c["page"])
+        w = work.setdefault(k, {"changes": {}, "since": c.get("since", today), "tries": c.get("tries", 0)})
+        for s, items in c["changes"].items():
+            w["changes"].setdefault(s, []).extend(f"{x} (since {w['since']})" if "(since " not in x else x for x in items)
+    for k, slugs in targets(changed, index).items():
+        w = work.setdefault(k, {"changes": {}, "since": today, "tries": 0})
+        for s in set(slugs):
+            w["changes"].setdefault(s, []).extend(changed[s])
+    for w in work.values():   # a carried change and today's may say the same thing
+        w["changes"] = {s: list(dict.fromkeys(v)) for s, v in w["changes"].items()}
+    order = sorted(work, key=lambda k: (not _urgent(work[k]["changes"]), work[k]["since"], k))
+    todo = order[:max_pages] if max_pages is not None else order
+    report = {"pages": [], "failed": [], "carry": [], "deferred": 0}
+    for k in order[len(todo):]:
+        report["carry"].append({"source": k[0], "entry": k[1], "page": k[2], **work[k]})
+        report["deferred"] += 1
+
+    def fail(k, why):
+        w = work[k]
+        if w["tries"] + 1 >= MAX_TRIES:
+            report["failed"].append({"page": k[2], "source": k[0], "why": f"{why} ({w['tries'] + 1} runs in a row; needs a hand pass)"})
+        else:
+            report["failed"].append({"page": k[2], "source": k[0], "why": f"{why} (retried next run)"})
+            report["carry"].append({"source": k[0], "entry": k[1], "page": k[2], **w, "tries": w["tries"] + 1})
+
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        results = list(ex.map(lambda kv: _ask(kv[0], kv[1], changed, today), tg.items()))
+        results = list(ex.map(lambda k: _ask(k, work[k]["changes"], today), todo))
     for (source, entry, page), res in results:
         if res.get("status") == "error":
-            report["failed"].append({"page": page, "source": source, "why": res.get("reason", "")[:200]})
+            fail((source, entry, page), res.get("reason", "")[:200])
             continue
         edits = res.get("edits") or []
         if not edits:
@@ -144,7 +182,7 @@ def run(changed: dict, index: dict, workers: int = 3) -> dict:
         try:
             ast.parse(new)
         except SyntaxError as err:
-            report["failed"].append({"page": page, "source": source, "why": f"edits broke the file ({err.msg}); dropped"})
+            fail((source, entry, page), f"edits broke the file ({err.msg}); dropped")
             continue
         f.write_text(new)
         report["pages"].append({"page": page, "source": source, "edits": len(edits) - len(bad), "skipped": bad,

@@ -1,4 +1,4 @@
-"""Step 3 of the weekly upkeep: keep each record's alternative ("alt") right, under the rules in growth/stock/RULES.md.
+"""Step 3 of the daily upkeep: keep each record's alternative ("alt") right, under the rules in growth/stock/RULES.md.
 
 - An original that ships again (now, or a pre-order within 14 days) loses its alternative line (its "alt" is removed).
 - A sold-out original, or a pre-order more than 14 days out, keeps its alternative while that alternative still ships
