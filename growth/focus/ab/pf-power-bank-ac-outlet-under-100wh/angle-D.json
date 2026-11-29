@@ -1,0 +1,90 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the AC outlet on its top pick, the Goal Zero Sherpa, is a modified-sine-wave inverter, or that Goal Zero says modified-sine inverters should not run motors, older devices or sensitive electronics such as medical or pro-audio gear and are 'best suited for laptop and camera power supplies'.",
+ "standout": 2,
+ "standout_why": "I compared this against what ChatGPT's two answers said, the cited FAA and IATA pages (I could not open them: FAA returned 403 and the IATA PDF would not decode), ICAO's power-bank notice, and the Omnicharge listing ChatGPT cited. ChatGPT said 'modified sine' only about the Omni 20+ ('may not suit sensitive equipment'). It named no device types, and it called the Sherpa 100AC its first choice without saying that its outlet is modified sine too. The FAA and IATA material ChatGPT cited is about watt-hours, how many banks you may carry and recharging on board. It says nothing about which plug-in devices an AC power bank's inverter can run. ICAO's 27 March 2026 notice bans recharging power banks in flight. It does not address using them to charge devices.",
+ "decides": "It confirms the Sherpa 100AC for this question as a laptop and camera outlet: 95 Wh carried in the cabin, AC outlet up to 100 W (Goal Zero's own figure). It also rules the Sherpa out, and the modified-sine Omni 20+ with it, for the flyer who wants AC for a CPAP or other medical device, anything with a motor, or audio gear. By Goal Zero's own guidance, that buyer needs a pure-sine AC source or the device's own DC or USB-C cord. The page should say this in its how-to-tell-it-has-the-feature lines, because 'has an AC outlet' does not mean 'runs anything a wall outlet runs'.",
+ "candidates": [
+  "Goal Zero Sherpa 100AC (New, 4th gen)",
+  "Omnicharge Omni 20+"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What a modified-sine-wave inverter (as in the Sherpa) suits and should not run, in Goal Zero's words",
+   "value": "Goal Zero: 'The Sherpa inverter and the Yeti 150 and 400 use modified sine wave inverters'; the modified sine wave inverter is 'best suited for laptop and camera power supplies'; 'Devices that have motors should not be used'; 'Older devices (10+ years) and ones with sensitive electronics' should be avoided (it names professional audio and medical equipment); reason: 'The modified sine wave can deliver too much power per wave for these devices.'",
+   "source": "https://goalzero.com/blogs/news/portable-solar-power-101",
+   "source_title": "Goal Zero – Portable Solar Power 101",
+   "read": "2026-11-29",
+   "note": "This is an older Goal Zero blog post from the Yeti 1250 era. It names 'the Sherpa inverter' (the earlier plug-on inverter module), not the current Sherpa 100AC. CPAP is not named; 'medical equipment' is. Goal Zero's listings, as quoted in search results I could not open, give the current 100AC outlet as modified sine wave."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (New)",
+   "label": "Store price and availability",
+   "value": "$249.95 (compare-at $274.85), in stock",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC – Goal Zero",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py (Shopify product data), default variant 42563980984489."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (New)",
+   "label": "Capacity, AC outlet and flying, in the maker's words",
+   "value": "'airline-approved', '95 watt-hours of power', 'Integrated 100W AC — Take the outlet with you, on the plane or in the wild … Perfect for keeping cameras and laptops charged.'",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC – Goal Zero",
+   "read": "2026-11-29",
+   "note": "From the product description text returned by storecheck.py. The maker itself pitches the outlet for cameras and laptops, which matches its modified-sine guidance."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (New)",
+   "label": "USB-C output per port (maker text)",
+   "value": "'Two High-Speed Power Delivery Ports At 60 Watts each'",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC – Goal Zero",
+   "read": "2026-11-29",
+   "note": "This differs from our record's '100 W USB-C PD'. A B&H search snippet (not opened) lists one 60 W and one 100 W USB-C port. Check the spec table before printing either figure."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC (New)",
+   "label": "Amazon ASIN in our record",
+   "value": "B0BFBTR94M is listed as 'Goal Zero Sherpa 100PD Wireless Power Bank, 100W USB-C PD, 25600mAh', $39.99",
+   "source": "https://www.amazon.com/dp/B0BFBTR94M",
+   "source_title": "Amazon listing B0BFBTR94M",
+   "read": "2026-11-29",
+   "note": "Read with amzcheck.py asin. The title is the 100PD, which has no AC outlet, so our goalzero-sherpa-100ac record links to the wrong product. The $39.99 is implausible for either model; do not use it. An amzcheck search for the 100AC returned nothing."
+  },
+  {
+   "product": "Omnicharge Omni 20+",
+   "label": "Store price and availability",
+   "value": "$249.00, in stock (SKU OP2HA004)",
+   "source": "https://www.omnicharge.co/products/omni-20",
+   "source_title": "Omni 20+ – Omnicharge",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py search. ChatGPT already cited this page for '71Wh, 100W AC, modified sine'; I could not re-read those specs here (WebFetch 429)."
+  },
+  {
+   "product": "general",
+   "label": "ICAO in-flight rule for power banks",
+   "value": "Limited to two per passenger; passengers 'will be prohibited from recharging them during flights'; effective 27 March 2026",
+   "source": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
+   "source_title": "ICAO – New power bank restrictions will safeguard international aviation",
+   "read": "2026-11-29",
+   "note": "The notice does not mention using a power bank to charge devices on board, Wh limits, or AC outlets. ChatGPT already covered the two-bank limit and the no-recharge rule (citing IATA), so this is not new."
+  }
+ ],
+ "unsourced": [
+  "The Sherpa 100AC AC spec line ('110V, up to 0.9A (100W max), 60Hz, modified sine wave'). It appears only in search snippets of goalzero.com; the product page returned HTTP 429 on four tries, and storecheck's text cuts off before the spec table.",
+  "Goal Zero's answer to its product-page FAQ 'Is modified sine safe for my application?' (page rate-limited).",
+  "Surge rating and inverter efficiency of the Sherpa 100AC outlet (usable AC Wh out of 95 Wh). The user guide PDF on cdn.shopify.com would not decode, and the manualmachine and manuals.plus mirrors returned 403.",
+  "Whether the Sherpa 100AC or the Omni 20+ AC outlet runs a specific CPAP. No maker page I opened names CPAP.",
+  "Airline rules on using a power bank, as opposed to recharging it, during flight: Lufthansa Group's page (403), IATA operator guidance PDF (would not decode), FAA PackSafe page (403).",
+  "Pure-sine AC power banks under 100 Wh (e.g. ZeroKor, Daran, powkey, as leads from the research notes). I ran out of the call budget before opening any maker page."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 33,
+  "cost_usd_list": 1.8129854
+ }
+}

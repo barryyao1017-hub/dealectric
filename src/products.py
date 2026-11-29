@@ -9328,6 +9328,23 @@ PRODUCTS = [
  "fit": "It suits typists who want a short, laptop-like keyboard with a number pad and three ways to connect, at $50 less than the aluminum Lofree Flow 2 100. Anyone typing in a shared room should pick the Lofree Flow 2 100, which comes in a Void silent linear version for $179. Anyone who doesn't need the number pad can get the Lofree Flow Lite 2 84 for $109.",
  "caveats": ['The only switch is the Echo linear. There is no tactile or silent version, and Green Keys found no silent option even on the Japanese layout.', 'At 45 gf, the Echo switches are heavier than the 40 gf switches on the first Flow Lite. Green Keys says they may feel a little heavier to owners of the old model.', 'Green Keys could not reassign the top-right roller from volume control.', "Green Keys' Ryosuke Kawamura called Lofree's software somewhat underdeveloped and said its setup still has room for improvement.", 'The case is ABS plastic, not aluminum like the Flow 2 100.', "Lofree's 100-hour battery rating applies to Bluetooth with the backlight off.", 'According to Green Keys, the box holds the keyboard, a USB cable, a 2.4 GHz dongle, spare keycaps (two Command keys, Option and Ctrl), a manual, a warranty card and a quality certificate.', 'Warranty: 12 months from delivery, battery included. Returns: the buyer pays shipping to Hong Kong for items that are not faulty (Lofree warranty and refund pages, read 2026-11-29).']},
 
+{"slug": 'goalzero-new-sherpa-100ac',
+ "brand": 'Goal Zero',
+ "program": 'amazon:us',
+ "asin": 'B0HN3WQXRL',
+ "category": 'power-bank',
+ "name": 'Goal Zero New Sherpa 100AC Power Bank with AC Outlet, 94.7 Wh',
+ "model": 'New Sherpa 100AC',
+ "url": 'https://www.amazon.com/dp/B0HN3WQXRL',
+ "price": None,
+ "verified": '2026-11-29',
+ "specs": [('Capacity', '94.7 Wh (25,600 mAh at 3.7 V, user guide); Goal Zero markets it as 95 Wh and airline-approved'), ('AC outlet', '110 V, up to 0.9 A (100 W max), 60 Hz, modified sine wave (user guide)'), ('USB-C', 'Bottom port 100 W out / 60 W in; top port 60 W in and out (Goal Zero Sherpa page)'), ('Wireless', 'Up to 15 W Qi pad (Goal Zero)'), ('Weight', "2.0 lb on Goal Zero's Sherpa page; 2.2 lb (985 g) in the user guide"), ('Recharge', '65 W USB-C charger, not included: about 2 h (Goal Zero)')],
+ "warranty": '2 years (Goal Zero)',
+ "returns": "Amazon's return terms for the listing",
+ "summary": 'A power bank with a built-in 100 W AC outlet and a 94.7 Wh battery, under the 100 Wh carry-on line. Its bottom USB-C port gives 100 W to a laptop.',
+ "fit": 'Flyers who need a wall-style outlet for a camera charger or a laptop brick, plus a 100 W USB-C port for a modern laptop.',
+ "caveats": ["The outlet is modified sine wave. Goal Zero's guidance says not to run devices with motors, older devices, or sensitive electronics such as medical or pro-audio gear on its modified-sine inverters.", 'Only the bottom USB-C port gives 100 W. The top port stops at 60 W.', 'The Sherpa 100PD looks the same and has the same battery but no AC outlet. Check that the listing says 100AC.', "MakeUseOf's MacBook Pro went from 10% to 73% before the Sherpa ran flat, so a large laptop may get less than one full charge.", 'Check who sells the Amazon listing before you buy. Goal Zero also sells it direct.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

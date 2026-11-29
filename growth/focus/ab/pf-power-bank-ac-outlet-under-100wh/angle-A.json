@@ -1,0 +1,123 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the Sherpa 100AC's two '100 W' figures mean different things: its AC outlet is rated 100 W at 110 V, and only one of its two USB-C ports gives 100 W while the other stops at 60 W. Goal Zero's own US store copy says 'two ports at 60 watts each'. The Omni 20+ at nearly the same price ($249.00 vs $249.95) tops out at 60 W on USB-C.",
+ "standout": 2,
+ "standout_why": "I compared against the results ChatGPT cited: faa.gov 'Airline Passengers and Batteries' (403 when opened), the faa.gov lithium page, the omnicharge.co Omni 20+ page (429 three times; read only through storecheck, which gave price, stock and SKU but no spec text), the IATA passenger PDF (it opened as an unreadable binary) and plughopper.com (429). I could not read the FAA and plughopper texts in full, so the comparison rests on their titles and on what ChatGPT drew from them. Those are airline-rule pages and say nothing about the Sherpa. The Omnicharge page covers only its own product. ChatGPT's answer already called the Omni modified sine wave, so the waveform point is not new. What is new: which Sherpa port gives 100 W, that the AC outlet is 110 V rather than 120 V, and that Goal Zero contradicts itself on per-port watts.",
+ "decides": "This confirms the Sherpa 100AC as the pick, with a correction. On the cluster's first criterion (most watts one port gives one device), the Sherpa's bottom USB-C port gives 100 W against 60 W from the Omni 20+'s USB-C port (Omnicharge spec quoted by Android Central), at nearly the same maker price ($249.95 vs $249.00 on 2026-11-29). The page should tell a laptop owner to use the Sherpa's bottom USB-C port rather than its AC outlet, and should treat both AC outlets as 100 W modified-sine-wave or unconfirmed-waveform outlets that are a tie between the two.",
+ "candidates": [
+  "Goal Zero Sherpa 100AC (New, 4th gen, SKU 22200)",
+  "Omnicharge Omni 20+",
+  "ZeroKor R65",
+  "SinKeu HP500S Pro",
+  "MASALUO P7-2",
+  "Paopaoyu 98Wh 120W AC"
+ ],
+ "findings": [
+  {
+   "product": "Goal Zero Sherpa 100AC",
+   "label": "USB-C output by port",
+   "value": "Top USB-C: 60 W in/out. Bottom USB-C: 60 W in / 100 W out",
+   "source": "https://www.goalzero.com/pages/sherpa-wireless-100-power-banks",
+   "source_title": "THE ALL NEW: Sherpa 100 | Goal Zero",
+   "read": "2026-11-29",
+   "note": "Maker's wording: 'Top = 60W in/out', 'Bottom = 60W in/100W out'. So '100 W USB-C' is true of one port only. Our record says 'USB-C: 100 W PD output' and should name the bottom port."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC",
+   "label": "Maker store copy contradicts its spec page",
+   "value": "'Two High-Speed Power Delivery Ports At 60 Watts each'",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product. The store's highlights text says 60 W per port. The Sherpa landing page and Notebookcheck both give 100 W on one port. This is the footnote for the table."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC",
+   "label": "AC outlet voltage and watts",
+   "value": "110 V, up to 100 W",
+   "source": "https://www.notebookcheck.com/Sherpa-100AC-Neue-noch-kompakte-Powerbank-bietet-bis-zu-100-Watt-Ladeleistung-Wireless-Charging-und-Solar-Ladung.654698.0.html",
+   "source_title": "Notebookcheck: Sherpa 100AC: Neue, noch kompakte Powerbank bietet bis zu 100 Watt Ladeleistung (2022-09-21)",
+   "read": "2026-11-29",
+   "note": "Notebookcheck: '110 Volt-Geräte können mit bis zu 100 Watt versorgt werden' (110-volt devices get up to 100 W). The same article gives 60 W on one USB-C port and 100 W on the other, 94.7 Wh, about 950 g (2.09 lb), model 22200, $300 at launch. Goal Zero's own pages say only '100W AC'."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC",
+   "label": "Capacity (airline figure)",
+   "value": "94.7 Wh (Goal Zero markets it as 95 Wh, 'airline approved')",
+   "source": "https://www.notebookcheck.com/Sherpa-100AC-Neue-noch-kompakte-Powerbank-bietet-bis-zu-100-Watt-Ladeleistung-Wireless-Charging-und-Solar-Ladung.654698.0.html",
+   "source_title": "Notebookcheck: Sherpa 100AC (2022-09-21)",
+   "read": "2026-11-29",
+   "note": "Goal Zero's landing page gives '95 Watt hours capacity' and 'airline approved'. Both figures are under the 100 Wh no-approval line."
+  },
+  {
+   "product": "Goal Zero Sherpa 100PD (sister model, same 94.7 Wh figure)",
+   "label": "How Goal Zero states Wh",
+   "value": "94.7 Wh = 14.8 V × 6,400 mAh; 'single cell equivalent' 25,600 mAh at 3.7 V",
+   "source": "https://www.goalzero.com/products/new-sherpa-100pd-wireless-power-bank",
+   "source_title": "New Sherpa 100PD | Goal Zero",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py search. This shows Goal Zero rates the pack at 14.8 V, so its 6,400 mAh can't be compared with the 3.7 V mAh other makers print: 6.4 Ah × 14.8 V = 94.72 Wh = 25.6 Ah × 3.7 V. This is the 100PD's spec block; I could not open the 100AC's own battery block."
+  },
+  {
+   "product": "Goal Zero Sherpa 100AC",
+   "label": "Maker US store price",
+   "value": "$249.95 (compare-at $274.85), in stock",
+   "source": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+   "source_title": "New Sherpa 100AC | Goal Zero",
+   "read": "2026-11-29",
+   "note": "storecheck.py product; variant 'Default Title', available: true. No pre-order notice in the text. Open-box unit $194.97 is sold out."
+  },
+  {
+   "product": "Omnicharge Omni 20+",
+   "label": "AC outlet",
+   "value": "120 V, 60 Hz, modified sine wave, 100 W continuous; separate 150 V HVDC mode",
+   "source": "https://www.androidcentral.com/omnicharge-20-review",
+   "source_title": "Android Central: OmniCharge 20+ review (Phil Nickinson, 2019-06-14)",
+   "read": "2026-11-29",
+   "note": "The review quotes Omnicharge's own specs, not a measurement."
+  },
+  {
+   "product": "Omnicharge Omni 20+",
+   "label": "USB-C max and capacity",
+   "value": "USB-C PD 60 W max (5–20 V, up to 3 A); 20,000 mAh, 72 Wh",
+   "source": "https://www.androidcentral.com/omnicharge-20-review",
+   "source_title": "Android Central: OmniCharge 20+ review (2019-06-14)",
+   "read": "2026-11-29",
+   "note": "From the maker's spec list as quoted in the review. ChatGPT gave 71 Wh, probably from Omnicharge's '71Wh ± 5%', but I could not open that page."
+  },
+  {
+   "product": "Omnicharge Omni 20+",
+   "label": "Maker US store price",
+   "value": "$249.00, in stock (SKU OP2HA004)",
+   "source": "https://www.omnicharge.co/products/omni-20",
+   "source_title": "Omni 20+ | Omnicharge",
+   "read": "2026-11-29",
+   "note": "storecheck.py product; variant 'Default Title', available: true."
+  },
+  {
+   "product": "general",
+   "label": "Normalised comparison: watts from one port at the maker's price",
+   "value": "Sherpa 100AC: 100 W USB-C (bottom port) / 100 W AC at 110 V, $249.95. Omni 20+: 60 W USB-C / 100 W AC at 120 V, modified sine, $249.00",
+   "source": "https://www.goalzero.com/pages/sherpa-wireless-100-power-banks",
+   "source_title": "THE ALL NEW: Sherpa 100 | Goal Zero (with Android Central's Omni 20+ review)",
+   "read": "2026-11-29",
+   "note": "Put together from the findings above. The AC watts are a tie. USB-C decides it for a 100 W laptop, and only through the Sherpa's bottom port."
+  }
+ ],
+ "unsourced": [
+  "Sherpa 100AC AC waveform and surge: search snippets give '110V, up to 0.9A (100W max), 60Hz, modified sine wave' and '150W surge', but the Goal Zero product page returned 429 three times, and manuals.online, manualshive (Anubis bot wall), REI and B&H all blocked me. So the opened sources show only '100W AC' and '110 V'. The modified-sine claim in our record still needs an opened source.",
+  "Omni 20+ maker spec page (71 Wh ± 5%, HVDC 'recommended for laptop power adapters' per the manual): omnicharge.co returned 429 three times, and storecheck gave no spec text.",
+  "ZeroKor R65 (88.8 Wh, 110 V 65 W modified sine wave, AC off while charging, runtime = Wh × 0.85 ÷ load W): snippets only. manuals.plus returned 403, and I found no zerokor.com page.",
+  "SinKeu HP500S Pro (86.58 Wh, 65 W AC, claimed pure sine): snippets only. No maker page found, and sources disagree on its AC watts.",
+  "MASALUO P7-2 and Paopaoyu 98 Wh/120 W AC: not opened. Within the call budget I could only reach marketplace listings for them.",
+  "Inverter efficiency (energy reaching an AC load vs USB-C) for any of these banks: no named reviewer measurement found.",
+  "Text of the cited rival pages (FAA airline-passengers page: 403; plughopper: 429; IATA PDF: unreadable binary). The standout score rests on their titles and on what ChatGPT drew from them.",
+  "A well-known bank shoppers might assume has an AC outlet: the old Anker PowerHouse URL (anker.com/products/a1710) now opens a general storefront with no AC-outlet power bank listed, so I can't name its current status from a product page."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 33,
+  "cost_usd_list": 1.6065645999999996
+ }
+}
