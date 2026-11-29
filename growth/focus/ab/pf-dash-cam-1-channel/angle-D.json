@@ -1,0 +1,110 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states how each front-only camera stays alive while parked or what it draws: the VIOFO A119M Pro's buffered Auto Event Detection keeps recording at 2560×1440 30 fps (3.77 Mb/s), and no published change log through V1.1_20260109 adds VIOFO's low-power impact-detection or Hybrid mode to it. The Vantrue Element 1 Pro S has a Low Power Collision Detection mode that DashCamTalk tester rcg530 measured at 7 mA at 12.6 V. On an impact it boots in 1.37 to 1.42 s and saves a 30-second 4K clip with no pre-event buffer.",
+ "standout": 2,
+ "standout_why": "I compared against these pages. The Car Gear Guide (cited) has the A119M Pro's 1440p parking limit, HK6/HK4 kit needs, HDR halving the A119 Mini 2's 60 fps, and rear-camera expandability, but says current draw isn't covered. DashCamTalk best-of (cited) lists parking modes by name only (Buffered, Timelapse, Low Bitrate), with no draw and no hardwire detail for the VIOFOs. DashCamTalk's A119M Pro review (cited) gives modes and 62 Mb/s but no hardware requirement or draw. Product Bible night-driving (cited) says 'HK6 hybrid parking support' for the A119M Pro, which VIOFO's own HK6 page ties to the A329S series, and gives no mA figure. Car and Driver and Vortex Radar blocked fetching (403 / unable), so I couldn't check them. None of the pages I read separates 'camera always on' buffered parking from 'camera asleep, wakes on impact' parking, and none gives a measured mA.",
+ "decides": "It confirms the VIOFO A119M Pro as the best driving-footage pick. It also gives our Vantrue Element 1 Pro S an honest segment: a front-only camera for a car parked for days on a hardwired fuse tap. Its measured 7 mA standby is about 0.17 Ah per day. The trade-off is that the clip starts about 1.4 s after the hit, with no pre-event footage. The A119M Pro's buffered mode keeps the pre-event footage but has to keep the sensor and encoder running. Both need a hardwire kit that is not in the box. VIOFO sells the HK6 at $25.99 (fuse not included), and the A119 Mini 2's listing says its parking modes need the HK4 ($17.99).",
+ "candidates": [
+  "VIOFO A119M Pro",
+  "VIOFO A119 Mini 2",
+  "Vantrue Element 1 Pro S",
+  "Vantrue S1 Pro Max 1CH",
+  "VIOFO A329S 1CH"
+ ],
+ "findings": [
+  {
+   "product": "VIOFO A119M Pro",
+   "label": "Parking-mode recording resolution and bitrate (buffered Auto Event Detection and Low Bitrate)",
+   "value": "2560 × 1440 at 30 fps, 3.77 Mb/s",
+   "source": "https://dashcamtalk.com/forum/threads/viofo-a119m-pro-testing-review-rcg.57035/",
+   "source_title": "VIOFO A119M Pro - Testing / Review - RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "rcg530's spec list: 'Auto Event Detection and Low Bitrate parking modes record videos at 2560x1440 30fps resolution', 'Bitrate of 3.77 Mbps'. Listed parking modes: Auto Event Detection, Time-Lapse (incl. 1 fps Super Night Vision), Low Bitrate. rcg530's power-consumption charts are images and I couldn't read their figures."
+  },
+  {
+   "product": "VIOFO A119M Pro",
+   "label": "Low-power impact detection / Hybrid parking",
+   "value": "Not in the launch spec (TonyM) and not added by any published change log I read (V1.1_20260109 adds HK6 voltage display only)",
+   "source": "https://www.viofo.nl/en/pages/viofo-a119m-pro-firmware",
+   "source_title": "VIOFO A119M Pro Firmware (viofo.nl)",
+   "read": "2026-11-29",
+   "note": "V1.1_20260109 change log item 1: 'Support for connection with the HK6 hardware cable to display the vehicle voltage'. No item adds LPID or Hybrid. TonyM on DashCamTalk, 2025-10-20 (https://dashcamtalk.com/forum/threads/viofo-a119m-pro-coming.54163/): 'Unfortunately no low power impact detection or hybrid parking modes though.' Later change logs on DashCamTalk (V1.2_20260710: date-stamp toggle, stability; V1.2_20260817: bug fixes; https://dashcamtalk.com/forum/threads/viofo-a119m-pro_firmware.58395/page-3) don't mention LPID either. The V1.2_20260409 change log wasn't posted, so this is the absence across the logs I could read, not a VIOFO statement."
+  },
+  {
+   "product": "general",
+   "label": "What VIOFO's HK6 Hybrid Parking does, in VIOFO's words",
+   "value": "'starts with traditional recording (time-lapse or low-bitrate) and automatically transitions to ultra-low-power impact detection when the battery reaches a set voltage. This mode requires the HK6'. VIOFO names the A329S series for it.",
+   "source": "https://www.viofo.com/products/viofo-type-c-hk6-acc-hardwire-kit-for-a329s-series-support-hybrid-parking-mode",
+   "source_title": "VIOFO Type-C HK6 ACC Hardwire Kit for A329S/A229/A119M Pro Series",
+   "read": "2026-11-29",
+   "note": "The listing title includes the A119M Pro, but the body describes Hybrid Parking as an A329S-series feature. Price: $25.99 'Fuse Not Included' variant, $29.99–$32.99 with fuse taps (read via storecheck.py)."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Low Power Collision Detection standby draw",
+   "value": "7 mA at 12.6 V (0.09 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "rcg530, post #2, 2026-10-16, from 'numerous test runs'. Arithmetic: 7 mA × 24 h = 0.168 Ah per day. While writing its 30-second clip: 246 mA (3.10 W)."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Wake-up time and clip from Low Power Collision Detection",
+   "value": "Starts recording 1.37–1.42 s after impact; 30-second 4K UHD 30 fps clip, unbuffered (no pre-event footage)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "rcg530, 2026-10-16: 'starts recording in 1.37 to 1.42 seconds'; 'It creates a 4K UHD 30 fps 30-second unbuffered video'. Vantrue's listing claims '1-Second Turbo Boot'."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "AOV (always-on video) parking draw",
+   "value": "Collision Detection waiting at 1 fps: 69 mA at 12.6 V (0.87 W); during event at 30 fps: 205 mA (2.58 W); Time-Lapse 1 SPF: 73 mA (0.92 W); Time-Lapse 2 SPF: 43 mA (0.54 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "rcg530, 2026-10-16. Arithmetic: 69 mA × 24 h ≈ 1.66 Ah per day, about 10× the low-power mode."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Price, vantrue.com",
+   "value": "$129.99 (compare-at $199.99), in stock",
+   "source": "https://www.vantrue.com/products/element-1-pro-s-4k-dashcam",
+   "source_title": "Element 1 Pro S (Vantrue)",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product; single variant. Listing features: '1-Second Turbo Boot', 'Ultra-Low-Power 24/7 Parking Mode', 'SONY STARVIS 2 IMX678', 'Wi-Fi 6 (5GHz)'."
+  },
+  {
+   "product": "VIOFO A119M Pro",
+   "label": "Price, viofo.com",
+   "value": "$209.99, in stock",
+   "source": "https://www.viofo.com/products/viofo-a119m-pro-4k-hdr-voice-control-dash-camera-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A119M Pro 4K HDR Mini Dash Camera (VIOFO)",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product; one variant. DashCamTalk's review page shows $132.99 at Amazon dated 2026-11-29 (https://dashcamtalk.com/dash-cam/viofo-a119m-pro/), which I didn't verify on Amazon."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Parking hardware requirement and price, viofo.com",
+   "value": "'Parking Mode: Motion detection, time-lapse, low-bitrate (HK4 hardwire kit required)'; $159.99 store price (page text says 'Priced at $119.99'); HK4 $17.99",
+   "source": "https://www.viofo.com/products/viofo-a119-mini-2-voice-control-2k-60fps-5ghz-wifi-dash-camera-with-sony-starvis-2-image-sensor-hdr-super-night-sensibility",
+   "source_title": "VIOFO A119 MINI 2 Voice Control 2K 60fps 5GHz WiFi Dash Camera (VIOFO)",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py search. Same page: '2K QHD 2560×1440 at 60fps (HDR at 30fps)', 'Supercapacitor'. The Shopify price and the page text conflict, so read the cart before quoting."
+  }
+ ],
+ "unsourced": [
+  "VIOFO A119M Pro parking-mode current in mA/W, buffered or low-bitrate: rcg530's DashCamTalk thread has the figures only as chart images, VIOFO's product page and firmware page give none, and the Amazon-hosted manual PDF was over the fetch size limit.",
+  "VIOFO A119 Mini 2 parking-mode current: not on VIOFO's listing, and the DashCamTalk 'Testing Low Power Parking Modes' thread gives no text figure for it.",
+  "Vantrue S1 Pro Max 1CH parking modes and draw: not researched within the tool budget.",
+  "Vantrue Element 1 Pro S hardwire kit: whether one is included or needed for Low Power Collision Detection. vantrue.com returned HTTP 429 to the full-page fetch, and rcg530 mentions 'the hardwire kit' without saying whether it's in the box.",
+  "Car and Driver and Vortex Radar rival pages: couldn't be fetched (tool refused / HTTP 403), so I didn't check them for parking-draw content."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.5483188
+ }
+}

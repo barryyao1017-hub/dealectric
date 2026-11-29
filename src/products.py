@@ -9126,6 +9126,22 @@ PRODUCTS = [
  "fit": 'A fixed 1 kWh station for running loads up to 2,000 W on battery, for a buyer who will never add capacity.',
  "caveats": ["On OUPES's B2 V2 extra-battery page it is listed as not compatible ('Mega Series (except Mega 5 & Mega 1 Lite)').", "All figures are OUPES's claims; no independent test was read.", 'OUPES states no wattage limit for its UPS mode.']},
 
+{"slug": 'vantrue-element-1-pro-s',
+ "brand": 'Vantrue',
+ "program": 'awin:vantrue',
+ "category": 'dash-cam',
+ "name": 'Vantrue Element 1 Pro S Front Dash Cam, 4K, Sony STARVIS 2 IMX678, Wi-Fi 6, GPS, low-power parking',
+ "model": 'Element 1 Pro S (E1 Pro S)',
+ "url": 'https://www.vantrue.com/products/element-1-pro-s-4k-dashcam',
+ "price": 129.99,
+ "verified": '2026-11-29',
+ "specs": [('Channels', '1: front only'), ('Front camera', '3840 × 2160 at 30 fps, Sony STARVIS 2 IMX678 (Vantrue). No 60 fps mode at any size (DashCamGuys)'), ('Bitrate', '37 Mb/s H.264 in MP4 (DashCamGuys, MediaInfo on its own file)'), ('Low-power parking standby', '7 mA at 12.6 V (0.09 W) in Low Power Collision Detection; 246 mA while writing the clip (rcg530, DashCamTalk, early firmware)'), ('Impact clip from standby', '30 s of 4K at 30 fps, starting 1.37–1.42 s after the hit, no pre-event footage (rcg530)'), ('Storage', 'microSD, 32 GB to 1 TB, U3 (DashCamGuys)'), ('Wi-Fi and GPS', 'Wi-Fi 6 (5 GHz), built-in GPS (Vantrue)')],
+ "warranty": '12 months; 18 months if you register the camera with Vantrue',
+ "returns": '30 days from the Vantrue store',
+ "summary": "A 4K front-only dash cam with the same Sony STARVIS 2 IMX678 sensor as VIOFO's A119M Pro, plus a sleep-until-impact parking mode that rcg530 measured at 7 mA.",
+ "fit": 'Cars parked for days with the dash cam hardwired to the battery, where one front camera is enough.',
+ "caveats": ['The 7 mA figure came from an early unit on pre-release firmware. DashCamGuys says it has not reproduced it.', 'The low-power mode saves no footage from before the impact. The clip starts about 1.4 s after the hit (rcg530).', "Records at 30 fps only, at about 37 Mb/s (DashCamGuys). That is lower than the A119M Pro's 62.0 Mb/s (DashCamTalk).", 'No scored review yet: DashCamTalk has no review page for it.', 'Parking needs a hardwire kit or a battery pack, sold separately (DashCamGuys).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
