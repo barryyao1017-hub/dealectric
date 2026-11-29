@@ -80,7 +80,7 @@ A run works the whole queue down. What bounds it is what is scarce, and each is 
 |---|---|
 | the queue is empty | nothing is left |
 | research is out of usage on every model | back to the queue for the next run; the pages already drafted are still applied and published |
-| ChatGPT gave no full-model answer for a whole batch (signed out, or the chat quota is used up) | back to the queue |
+| ChatGPT is signed out in the Agent Chrome (checked before every batch's chats), or gave no full-model answer for a whole batch (quota used up) | back to the queue |
 | `--until HH:MM`: no batch starts after it | never planned, still queued |
 | a push failed | the batch's commits stay in the run's worktree; nothing more is built on top |
 | `--pages N` | a cap for a run by hand only |

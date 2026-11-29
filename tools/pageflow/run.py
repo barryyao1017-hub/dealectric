@@ -166,13 +166,14 @@ def build(run: str, pages: int, cluster: str | None, publish: bool) -> dict:
         step("fresh", run, timeout=2 * 3600)   # our own prices and stock, re-read before any page is researched
     if compare:
         wait_for_sweep()
-        step("chats", run, timeout=3 * 3600)
+        rc_chats, _ = step("chats", run, timeout=3 * 3600)
         rc, tail = step("chatcount", run)
         try:
             cc = json.loads([l for l in tail.splitlines() if l.strip().startswith("{")][-1])
             starved = set(cc["need"]) - set(cc["have"])
             if cc["need"] and not cc["have"]:
-                out["stop"] = "chatgpt: no answer from the full model for any question of the batch (signed out, or the chat quota is used up)"
+                out["stop"] = ("chatgpt: signed out in the Agent Chrome" if rc_chats == 4 else
+                               "chatgpt: no answer from the full model for any question of the batch (the chat quota is used up, or ChatGPT is down)")
         except (IndexError, ValueError, KeyError):
             pass
         step("harvest", run)

@@ -249,11 +249,36 @@ def fresh(run: str) -> int:
 
 # ---------------------------------------------------------------- chats, and the openness gate
 
+def chatgpt_signed_in() -> bool | None:
+    """ChatGPT's own session endpoint, read in a background Agent Chrome tab: True, False, or None when it could not be
+    read. A signed-out ChatGPT answers nothing the scan can use, and the scan then retries its first question for
+    hours (2026-11-29: 36 minutes lost before the sign-in was restored by hand)."""
+    import time
+    sys.path.insert(0, str(ROOT / "growth" / "evals"))
+    try:
+        import ui
+        t = ui.Tab("https://chatgpt.com/")
+        try:
+            for _ in range(30):
+                time.sleep(1)
+                if t.eval("location.host") == "chatgpt.com" and t.eval("document.readyState") == "complete":
+                    break
+            v = t.eval("fetch('/api/auth/session').then(r => r.json()).then(j => (j && j.user) ? 'in' : 'out').catch(() => 'unread')")
+            return {"in": True, "out": False}.get(v)
+        finally:
+            t.close()
+    except Exception:  # noqa: BLE001  (no browser, a hung tab: the scan itself will say so)
+        return None
+
+
 def chats(run: str, n: int = 2) -> int:
     qf = rdir(run) / "questions.json"
     only = ",".join(q["slug"] for q in questions(run) if q["ptype"] in TYPE_RULES and not _chat_files(run, q["slug"]))
     if not only:
         return 0
+    if chatgpt_signed_in() is False:
+        print("ChatGPT is signed out in the Agent Chrome: no chat is run (sign in with Google as CLAUDE.md says, then run again)", flush=True)
+        return 4
     r = subprocess.run(["python3.12", str(ROOT / "growth/evals/visibility_scan.py"), "--questions", str(qf), "--run-id", harvest_run(run),
                         "--n", str(n), "--only", only], cwd=ROOT)
     return r.returncode
