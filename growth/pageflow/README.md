@@ -62,17 +62,43 @@ and new clusters (`tier` in `clusters.json`).
 
 ## One run (`run.py daily`)
 
-    sense    ledger -> ask (when the choices are 30+ days old) -> map for the clusters that are due -> gates -> queue
-    build    plan -> product records (one researched record per product line) -> re-read of our own products on
+    sense    ledger -> ask (when the choices are 30+ days old) -> map for the cluster that is due -> gates -> queue ->
+             queued lines checked again against today's pages (a page published since covers its line)
+    build    every queued line, best score first, in batches of six; each batch is its own run <date>-pf-<nn>:
+             plan -> product records (one researched record per product line) -> re-read of our own products on
              their stores (tools/upkeep: records and every page that mentions a changed one) -> 2 plain ChatGPT chats
              per question -> harvest -> openness gate -> research (six angle agents, compose, verify: tools/abpage.py)
              -> Amazon links -> apply (validation, pick check, fastloop check, build, local commit) -> close (results
-             back to the queue and the map)
-    publish  merge main, rebuild, push, Worker deploy when the link map changed, IndexNow
+             back to the queue and the map) -> publish (merge main, rebuild, push, Worker deploy when the link map
+             changed, IndexNow) -> next batch
     retire   advance the retire states (below)
 
+**No page cap** (Barry, 2026-11-29: "as many as possible as long as we are handling the retiring process correctly").
+A run works the whole queue down. What bounds it is what is scarce, and each is a stop the run makes by itself:
+
+| Stop | What happens to the lines not finished |
+|---|---|
+| the queue is empty | nothing is left |
+| research is out of usage on every model | back to the queue for the next run; the pages already drafted are still applied and published |
+| ChatGPT gave no full-model answer for a whole batch (signed out, or the chat quota is used up) | back to the queue |
+| `--until HH:MM`: no batch starts after it | never planned, still queued |
+| a push failed | the batch's commits stay in the run's worktree; nothing more is built on top |
+| `--pages N` | a cap for a run by hand only |
+
+Because each batch is published before the next starts, a stop leaves the finished pages live. A line that two runs
+leave unfinished for no known reason becomes `failed:build` and is not tried again. One routine run at a time (a lock in
+the shared git dir), and the plain chats wait while the daily cart sweep is using the Agent Chrome.
+
 `--publish`, or the file `growth/pageflow/AUTOPUBLISH`, lets a run apply and push. Without it a run stops after research:
-drafts only. Every run appends a line to `log.jsonl` and writes `runs/<run>/report.md`.
+drafts only. `--model opus` keeps every research call (maps, records, six angles, compose, verify, the re-read's
+rewrites) on Opus 5.5 high; without it the tools' own order applies (Fable, then Opus when Fable is out). Every run
+appends a line to `log.jsonl`; each batch writes `runs/<run>/report.md`.
+
+**Scheduled** (since 2026-11-29): the Claude scheduled task `dealectric-page-flow`, nightly at 23:00, separate from the
+cart sweep and the daily update (Barry: its own task, so it can be questioned and improved by itself). It runs
+`run.py daily --publish --model opus --until 04:15` in a fresh worktree `pageflow-<date>`, supervises it, verifies the
+new pages and sends one push notification. The night hours keep its usage and its ChatGPT chats away from the day's
+sessions, and the last batch is done before the 06:37 sweep. A night with nothing queued and no map due builds nothing.
 
 By hand:
 
@@ -80,13 +106,15 @@ By hand:
     python3.12 tools/pageflow/ask.py run <cluster>
     python3.12 tools/pageflow/maps.py build <cluster> [--force] | show <cluster>
     python3.12 tools/pageflow/propose.py gate <cluster> | queue | pick <n>
-    python3.12 tools/pageflow/driver.py plan|products|fresh|chats|harvest|keep|research|links|apply|close|status <run>
-    python3.12 tools/pageflow/run.py daily [--pages 3] [--clusters 1] [--cluster <id>] [--publish]
+    python3.12 tools/pageflow/driver.py plan|products|fresh|chats|chatcount|harvest|keep|research|links|apply|close|status <run>
+    python3.12 tools/pageflow/run.py daily [--publish] [--model opus] [--until HH:MM] [--pages N] [--batch 6] [--clusters 1] [--cluster <id>]
     python3.12 tools/pageflow/retire.py report
 
 Costs: a map is one research agent (about 70 tool calls, plan usage). A page is 2 ChatGPT chats, 6 angle agents, a
-compose and a verify agent. Three pages and one map a day is the default; the ChatGPT account's quota (about 300 chats)
-and the plan's usage are shared with the other tools, so raise it only when the readings justify it.
+compose and a verify agent; a batch of six takes 60 to 90 minutes. The ChatGPT account's quota (about 300 chats) and the
+plan's usage are shared with the other tools, which is why the run stops itself on either. After a backlog is built,
+supply is the limit: lines only appear when a map refresh (every 14 days a cluster, one map a run) finds something new,
+or a cluster, product or partner is added.
 
 ## Adding a cluster
 
@@ -142,4 +170,7 @@ keyboard lines, EcoFlow's new stations), 4 hunches without demand.
 - ChatGPT's shopping-research quiz (the literal multiple-choice screen) is not captured: its composer menu does not open
   from a background tab. The choices are read from plain chats instead, which give the questions it asks back and the
   figures it sorts by.
-- The retired-page stub for comparison pages is not in `src/build.py` yet; it is needed before `RETIRE_ON`.
+- Clusters are added by hand (`clusters.json`): the routine deepens the clusters it knows and never adds one. 436 of 763
+  product records sat in 88 categories with no map on 2026-11-29. Barry (11-29): fine for now.
+- The retired-page stub for comparison pages is in `src/build.py` (`retired_compare_page`, a `retired` flag on the
+  record); no record carries the flag, and `RETIRE_ON` waits for the 28-day readings.
