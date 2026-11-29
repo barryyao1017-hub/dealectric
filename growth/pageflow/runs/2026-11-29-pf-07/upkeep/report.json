@@ -1,0 +1,2013 @@
+{
+ "date": "2026-11-29",
+ "changes": [
+  {
+   "slug": "ddpai-z90-pro",
+   "field": "price",
+   "old": 269.0,
+   "new": 199.0
+  },
+  {
+   "slug": "anker-solix-s2000",
+   "field": "ship date",
+   "old": "late February 2027",
+   "new": "Feb 28, 2027"
+  },
+  {
+   "slug": "bluetti-elite-30-mini",
+   "field": "stock",
+   "old": "in stock",
+   "new": "sold out"
+  }
+ ],
+ "alternatives": {
+  "kept": [
+   {
+    "slug": "bluetti-elite-200-v2",
+    "alt": "growatt-infinity-2000-pro"
+   },
+   {
+    "slug": "bluetti-elite-300",
+    "alt": "growatt-helios-3600-amazon"
+   },
+   {
+    "slug": "bluetti-elite-100-v2",
+    "alt": "allpowers-p1800-1024wh"
+   }
+  ],
+  "removed": [],
+  "added": [
+   {
+    "slug": "bluetti-elite-30-v2",
+    "alt": "bluetti-elite-30-v2-portable-power-station-amazon",
+    "was": null,
+    "why": "long pre-order",
+    "reason": "Same Elite 30 V2 on Amazon (Blush Pink): 288 Wh LiFePO4, 600 W"
+   },
+   {
+    "slug": "gamakay-tk75he-v2",
+    "alt": "gamakay-tk75he-v2-rapid-trigger-wireless-keyboard-amazon",
+    "was": null,
+    "why": "sold out",
+    "reason": "Same TK75HE V2 with Phoenix switches, in stock on Amazon, $85.99"
+   }
+  ],
+  "replaced": [],
+  "none": [
+   {
+    "slug": "gamakay-ns68-tri-mode",
+    "why": "Nothing I could check today is an in-stock wireless 65% Hall effect board priced within ±25% of $39.99 ($29.99–$49.99). Our listed candidates are sold out (NS68 wired), not the same use (TK101 has mechanical switches and a 98% layout), or over the price band (NS75, TK75 series, Lofree). Other tri-mode 65% HE boards found (Attack Shark X68 PRO HE and X65 PRO HE at about $72, AULA WIN68 HE Pro at about $54) are also over the band. The same NS68 tri-mode on Amazon (B0F284BYSR) could not be read today (HTTP 503), so its price and stock are not confirmed. It is listed as a provisional runner-up for the upkeep to re-read live.",
+    "carried": true
+   }
+  ],
+  "pending": [
+   {
+    "slug": "gamakay-ns75",
+    "why": "over this run's research cap; next run"
+   },
+   {
+    "slug": "anker-solix-s2000",
+    "why": "over this run's research cap; next run"
+   },
+   {
+    "slug": "gamakay-ns68-wired",
+    "why": "over this run's research cap; next run"
+   },
+   {
+    "slug": "ugreen-nexode-20000mah-130w-power-bank",
+    "why": "over this run's research cap; next run"
+   },
+   {
+    "slug": "bluetti-elite-30-mini",
+    "why": "over this run's research cap; next run"
+   },
+   {
+    "slug": "gamakay-tk75-tmr",
+    "why": "provisional pick GamaKay TK75 TMR Rapid Trigger Keyboard (Phoenix V3 silent, black): not confirmed today, so not published"
+   }
+  ]
+ },
+ "pages": {
+  "pages": [
+   {
+    "page": "/lifepo4-vs-nmc-power-stations",
+    "source": "src/compare.py",
+    "edits": 1,
+    "skipped": [],
+    "notes": "I didn't change the pre-order and early-January 2027 ship date on BLUETTI's store. They were already read on 2026-11-29, and today's reads only add the Amazon listing. I left out an Amazon price for the Blush Pink unit because the page gives two different Amazon figures for the Elite 30 V2 ($249.98 in the header pick, $227 in the R600 alternative line), and the new read doesn't give one. Nothing else depends on this product's price or stock: the table cells and the {buy:}/{deal:} placeholders update themselves, the Wh/kg figure doesn't involve price, and there are no price-per-Wh or savings numbers in the text.",
+    "log": [
+     {
+      "old": "140 W USB-C; on pre-order, shipping early January 2027 as read on 2026-11-29)",
+      "new": "140 W USB-C; on pre-order on bluettipower.com, shipping early January 2027 as read on 2026-11-29; the same Elite 30 V2 in Blush Pink, 288 Wh LiFePO4 and 600 W, is also sold on Amazon as read on 2026-11-29)",
+      "why": "The page now shows an Amazon Blush Pink listing for the Elite 30 V2. The weekend advice called it pre-order only, so it now says the pre-order is on BLUETTI's own store and the same model is also on Amazon."
+     }
+    ]
+   },
+   {
+    "page": "/best-2000wh-power-station",
+    "source": "src/gaps.py",
+    "edits": 1,
+    "skipped": [],
+    "notes": "The only text in the source that depends on the S2000's ship date is the one sentence in the \\\"Not recommended\\\" section. The next sentence, \\\"you can wait until then\\\", still reads correctly with the exact date. The S2000 table price cell is built from the product record, so it should show the new date by itself; I didn't edit it. Nothing on the page computes figures from the S2000's price, so no numbers needed changing. I left \\\"read 2026-11-29\\\" as it was because that is today's read.",
+    "log": [
+     {
+      "old": "It now ships in late February 2027 (ankersolix.com, read 2026-11-29).",
+      "new": "It now ships on February 28, 2027 (ankersolix.com, read 2026-11-29).",
+      "why": "The store now gives an exact ship date, Feb 28, 2027, instead of late February 2027."
+     }
+    ]
+   },
+   {
+    "page": "/best-2000wh-power-station-under-600",
+    "source": "src/gaps.py",
+    "edits": 2,
+    "skipped": [],
+    "notes": "The source mentions the old ship date twice, and both edits change it to Feb 28, 2027. I kept the \"(read 2026-11-29)\" and \"on 2026-11-29\" dates because the new date was read that same day. The point that the S2000 isn't an option for anyone who needs backup power before then is still true, so that wording stays. The S2000 row on the published page also says 'ships late February 2027', but the build fills that cell from the product record, not from this source, so it should update on the next build. I left the $649.99 Black Friday price and the 'Dec 1' sale end alone because neither is part of this change.",
+    "log": [
+     {
+      "old": "and it ships in late February 2027 (read 2026-11-29), so it is not an option",
+      "new": "and it ships on Feb 28, 2027 (read 2026-11-29), so it is not an option",
+      "why": "Anker's ship date for the S2000 is now the specific date Feb 28, 2027 instead of 'late February 2027'"
+     },
+     {
+      "old": "showed new S2000 orders shipping in late February 2027.",
+      "new": "showed new S2000 orders shipping on Feb 28, 2027.",
+      "why": "Same ship-date change, in the paragraph under the maker-price table"
+     }
+    ]
+   },
+   {
+    "page": "/best-2000wh-solar-generator-kit-with-panels",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "I changed only the S2000 ship date. The S2000 + PS400 kit's Amazon stock (2026-11-21) and Anker's 4–9-week quote are separate facts, so I left them alone. One thing doesn't match: the \"What ships when\" text says the table shows Amazon's price for the S2000 + PS400 kit, but the published row shows the ankersolix.com Black Friday price. That has nothing to do with today's change, so I left it.",
+    "log": [
+     {
+      "old": "on 2026-11-29 it listed the bare S2000 station as shipping in late February 2027.",
+      "new": "on 2026-11-29 it listed the bare S2000 station as shipping Feb 28, 2027.",
+      "why": "S2000 ship date is now Feb 28, 2027 (read 2026-11-29)"
+     },
+     {
+      "old": "listed the bare S2000 station as shipping in late February 2027 on 2026-11-29",
+      "new": "listed the bare S2000 station as shipping Feb 28, 2027 on 2026-11-29",
+      "why": "S2000 ship date is now Feb 28, 2027 (read 2026-11-29)"
+     },
+     {
+      "old": "the bare station ships in late February 2027 (read 2026-11-29)",
+      "new": "the bare station ships Feb 28, 2027 (read 2026-11-29)",
+      "why": "Source note updated to the new ship date"
+     }
+    ]
+   },
+   {
+    "page": "/best-75-percent-hall-effect-keyboard-under-100",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The three edits add the in-stock Amazon option for the TK75HE V2 and leave the 'sold out at Gamakay' statements in place, since those are still true for Gamakay's own store. The new fact only gives the Amazon listing's title, and that title does not name a layout. So the ISO row now tells shoppers to check the layout instead of saying ISO is available. I did not add a source entry because no Amazon URL came with the read.\n\nOne problem I left alone because it isn't caused by today's change: 'Where the line was drawn' says the TK75 TMR and TK75HE V2 'both list above $100'. The published table shows the TK75HE V2's regular price as $89.99, so that part of the sentence looks wrong for the TK75HE V2. It is probably worth fixing in a separate pass.",
+    "log": [
+     {
+      "old": "{after:gamakay-tk75he-v2}; sold out at Gamakay on 2026-11-29</td>",
+      "new": "{after:gamakay-tk75he-v2}; sold out at Gamakay on 2026-11-29. The same board with Phoenix switches was in stock on Amazon at $85.99 (read 2026-11-29), but that listing does not name a layout, so check it is ISO before ordering</td>",
+      "why": "Phoenix-switch TK75HE V2 is now in stock on Amazon at $85.99. The ISO row should mention it without claiming the Amazon listing is ISO."
+     },
+     {
+      "old": "the NS75 and TK75HE V2 are the Hall effect boards we link, though both were sold out at Gamakay on 2026-11-29.",
+      "new": "the NS75 and TK75HE V2 are the Hall effect boards we link, though both were sold out at Gamakay on 2026-11-29; the TK75HE V2 with Phoenix switches was in stock on Amazon at $85.99 the same day.",
+      "why": "The Hall-sensor fallback advice said the TK75HE V2 was unavailable. It can now be bought on Amazon."
+     },
+     {
+      "old": "All three Gamakay boards were sold out at Gamakay on 2026-11-29, so check stock as well as price.",
+      "new": "All three Gamakay boards were sold out at Gamakay on 2026-11-29, so check stock as well as price. The TK75HE V2 with Phoenix switches was in stock on Amazon at $85.99 on 2026-11-29, under the line.",
+      "why": "Adds the in-stock Amazon option and its price, which is under the $100 line."
+     }
+    ]
+   },
+   {
+    "page": "/best-bluetti-power-station",
+    "source": "src/gaps.py",
+    "edits": 2,
+    "skipped": [],
+    "notes": "Both edits are for the Elite 30 mini. The 'Other models' list said it was 'in stock on 2026-11-29', and its source line said 'in stock (read 2026-11-29)'. Both now say 'sold out' with the same date. Its $239.99 price, read on 2026-11-18, is unchanged. For the Elite 30 V2, the only change is a new alternative line (the same model in Blush Pink on Amazon). The build adds that line under the row by itself. No text in the source depends on it, and its price and stock didn't change, so I made no edits for it. Its row, the 'Phones, laptop, router' pick and its per-Wh figures stay as they are.",
+    "log": [
+     {
+      "old": "Elite 30 mini: in stock on 2026-11-29.",
+      "new": "Elite 30 mini: sold out on 2026-11-29.",
+      "why": "Store read on 2026-11-29 shows the Elite 30 mini as sold out, not in stock"
+     },
+     {
+      "old": "price re-read 2026-11-18); in stock (read 2026-11-29)",
+      "new": "price re-read 2026-11-18); sold out (read 2026-11-29)",
+      "why": "Source note for the Elite 30 mini must match the new stock status"
+     }
+    ]
+   },
+   {
+    "page": "/best-hall-effect-keyboard-under-100",
+    "source": "src/gaps.py",
+    "edits": 4,
+    "skipped": [],
+    "notes": "The store read gave only the Amazon listing title for the Phoenix-switch TK75HE V2. That listing may not offer ISO, which is the reason the use table gives for this row, so I added a note telling ISO buyers to check the listing first. The read doesn't say whether the gamakay.com TK75HE V2 is still sold out. I kept the page's existing 2026-11-29 sold-out wording and added the Amazon route next to it. I didn't change the table's price cell or the {after:gamakay-tk75he-v2} placeholder because the build fills them in. The new text contains only double quotes, so the single-quoted Python strings need no new escaping.",
+    "log": [
+     {
+      "old": "On 2026-11-29 gamakay.com showed all four Gamakay boards sold out; if the TK75 TMR returns after the sale ends on 2026-11-30, its regular price puts it over the line.",
+      "new": "On 2026-11-29 gamakay.com showed all four Gamakay boards sold out; if the TK75 TMR returns after the sale ends on 2026-11-30, its regular price puts it over the line. The same day, the TK75HE V2 with Phoenix magnetic switches was in stock on Amazon at $85.99, also under the line.",
+      "why": "The TK75HE V2 can now be bought on Amazon at $85.99, so the sold-out note needs that in-stock route and its price."
+     },
+     {
+      "old": "With every Gamakay board on this page sold out at gamakay.com on 2026-11-29, the HE65 V2 TMR is the remaining option here for 8,000 Hz on a dongle; its price was last read on 2026-11-21.",
+      "new": "Every Gamakay board on this page was sold out at gamakay.com on 2026-11-29, but the TK75HE V2 with Phoenix magnetic switches was in stock on Amazon at $85.99 that day; Gamakay gives one 8 kHz figure for the board and claims 0.06 ms \"wired and 2.4G wireless\", without a named timing. Nearer $60, the H",
+      "why": "The HE65 V2 TMR is no longer the only orderable board here with 8,000 Hz on a dongle, because the TK75HE V2 is in stock on Amazon."
+     },
+     {
+      "old": "Of the four, only the HE68 Lite was not shown sold out: gamakay.com listed the NS75, TK75HE V2 and NS68 as sold out on 2026-11-29.",
+      "new": "On 2026-11-29 gamakay.com listed the NS75, TK75HE V2 and NS68 as sold out; the HE68 Lite was not shown sold out, and the TK75HE V2 with Phoenix magnetic switches was in stock on Amazon at $85.99.",
+      "why": "The HE68 Lite is no longer the only one of the four that can be ordered."
+     },
+     {
+      "old": "<td>ANSI or ISO (Gamakay); one 8 kHz figure for the board</td>",
+      "new": "<td>ANSI or ISO (Gamakay); one 8 kHz figure for the board; sold out at gamakay.com on 2026-11-29, while a Phoenix-switch version was in stock on Amazon at $85.99 that day (confirm that listing offers ISO before ordering)</td>",
+      "why": "A shopper choosing this row needs to know how to get the board. The ISO option was confirmed only on gamakay.com."
+     }
+    ]
+   },
+   {
+    "page": "/best-power-bank-with-ac-outlet-for-laptop",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "1) The $249.98 Amazon price (checked 2026-11-29) is copied from the published row, where the build filled it in. The update itself didn't give the Amazon listing's stock or ship date. So the new text says 'also listed on Amazon' and tells the shopper to check the delivery date, rather than saying it ships now. Amazon deal prices can be Prime-only. 2) I left the BLUETTI store price in the price-per-Wh line at $289.99 (dated 2026-11-14) because that price wasn't in today's list of changes. The published row now shows $299.99 for the pre-order on 2026-11-29. If that change counts too, the line should read $299.99 / 288 Wh = $1.04, and the sources entry ('Elite 30 V2 price $289.99') would also be out of date. 3) Picks, row order and page structure are unchanged. At $0.87/Wh on Amazon, the Elite 30 V2 still costs more per Wh than the T320 ($0.75), so the T320 stays the 'longest run for the money' pick.",
+    "log": [
+     {
+      "old": "Elite 30 V2 $289.99 / 288 Wh = $1.01. T320",
+      "new": "Elite 30 V2 $289.99 / 288 Wh = $1.01 (on Amazon, $249.98 / 288 Wh = $0.87, read 2026-11-29). T320",
+      "why": "The Elite 30 V2 now has an Amazon listing at a lower price, so its price per Wh is lower there. The T320 still costs the least per Wh."
+     },
+     {
+      "old": "600 W rated AC, 140 W PD 3.1 USB-C; ships early January 2027 (read 2026-11-29)</td>",
+      "new": "600 W rated AC, 140 W PD 3.1 USB-C; BLUETTI's own store ships it early January 2027, and the same model is also listed on Amazon (Blush Pink) (read 2026-11-29)</td>",
+      "why": "The early-January ship date applies only to BLUETTI's store. The new Amazon line is another place to buy it."
+     },
+     {
+      "old": "but the Elite 30 V2 ships early January 2027 (read 2026-11-29), so it won't cover a CPAP trip or outage before then.",
+      "new": "and while BLUETTI's own store has the Elite 30 V2 on pre-order shipping early January 2027, the same model is also listed on Amazon (Blush Pink) (read 2026-11-29), so check the Amazon listing's delivery date before counting on it for a CPAP trip or outage before then.",
+      "why": "Saying it 'won't cover' anything before January depended on the BLUETTI pre-order being the only way to buy it. That's no longer true."
+     }
+    ]
+   },
+   {
+    "page": "/best-power-station-for-12v-fridge",
+    "source": "src/gaps.py",
+    "edits": 1,
+    "skipped": [],
+    "notes": "The only hand-written mention of the S2000 ship date in the source is in the \"Your trip\" table. I changed it to the exact date the store gave and kept the existing \"read 2026-11-29\" stamp. The next sentence still holds: \"for a trip before then\" now means before Feb 28, 2027, and the Jackery is still the next lightest choice. The S2000 price and ship-date cell in the main table (\"pre-order, ships late February 2027\") isn't written in the source. It's filled in from the product record when the page is built, so it should update on the next build without an edit. No other text on the page depends on the S2000's ship date or price.",
+    "log": [
+     {
+      "old": "ships late February 2027, read 2026-11-29",
+      "new": "ships Feb 28, 2027, read 2026-11-29",
+      "why": "S2000 ship date now read as Feb 28, 2027 instead of late February 2027"
+     }
+    ]
+   },
+   {
+    "page": "/best-power-station-under-1000",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The S2000 ship date appears three times in the source: the table row, the 'Light loads' use-case row and the sources list. All three now say Feb 28, 2027, and each keeps its read date of 2026-11-29. Nothing else on the page depends on the ship date. No advice or ranking relied on 'late February' instead of a specific day, and no price or computed figure changed. The S2000 still ships last of all the rows either way, so the framing stays the same. The published price cell (which comes from the product record) says the Black Friday price runs 'through Dec 1'. The 'Sale dates' paragraph says Anker's sale is 'dated Nov 27 to 30'. These two don't match, but neither is part of today's change, so I left both alone. Someone should check them.",
+    "log": [
+     {
+      "old": "'35.7 lb; ships late February 2027 (read 2026-11-29)'",
+      "new": "'35.7 lb; ships Feb 28, 2027 (read 2026-11-29)'",
+      "why": "S2000 ship date in the table row is now Feb 28, 2027"
+     },
+     {
+      "old": "a wait until late February 2027 (read 2026-11-29)",
+      "new": "a wait until Feb 28, 2027 (read 2026-11-29)",
+      "why": "Use-case table: S2000 ship date is now Feb 28, 2027"
+     },
+     {
+      "old": "(Anker SOLIX US store, read 2026-11-27); ships late February 2027 (read 2026-11-29)",
+      "new": "(Anker SOLIX US store, read 2026-11-27); ships Feb 28, 2027 (read 2026-11-29)",
+      "why": "Source citation: S2000 ship date is now Feb 28, 2027"
+     }
+    ]
+   },
+   {
+    "page": "/best-power-station-under-200",
+    "source": "src/gaps.py",
+    "edits": 5,
+    "skipped": [],
+    "notes": "The page still picks the Elite 30 mini, and its rows and order are unchanged. Its stock is now \"sold out\" in the short answer, the stock cell, the after-table paragraph, the use table and the sources line. While it is out, the copy points shoppers to the VTOMAN Jump 600X as the next row on watt-hours per dollar. It doesn't call the VTOMAN in stock, because the page never states its stock. I didn't change the Wh-per-dollar figures because they depend only on the price, which hasn't changed. The Elite 30 V2 appears only in the 'Left out' sentence, as a {price:bluetti-elite-30-v2} placeholder. The new Amazon Blush Pink line has no price of its own in today's facts, and nothing on the page depends on it, so I didn't edit that sentence. If the build fills the placeholder from the Amazon listing, the '(pre-order, ships early January 2027)' text will update by itself.",
+    "log": [
+     {
+      "old": "BLUETTI listed it as in stock on 2026-11-29; the next row on watt-hours per dollar is the VTOMAN Jump 600X (1.50).",
+      "new": "BLUETTI listed it as sold out on 2026-11-29; until it returns, the next row on watt-hours per dollar is the VTOMAN Jump 600X (1.50).",
+      "why": "Elite 30 mini is now sold out at BLUETTI"
+     },
+     {
+      "old": "'stock': 'In stock at BLUETTI (2026-11-29)'",
+      "new": "'stock': 'Sold out at BLUETTI (2026-11-29)'",
+      "why": "Stock cell for Elite 30 mini"
+     },
+     {
+      "old": "Its list price is $249.99. BLUETTI listed it as in stock on 2026-11-29.</p>",
+      "new": "Its list price is $249.99. BLUETTI listed it as sold out on 2026-11-29, so that price is only available once it is back in stock; until then the VTOMAN Jump 600X is the next row on watt-hours per dollar (1.50).</p>",
+      "why": "Stock statement and buy-now framing for the pick"
+     },
+     {
+      "old": "3-year warranty (The Gadgeteer); in stock at BLUETTI on 2026-11-29</td>",
+      "new": "3-year warranty (The Gadgeteer); sold out at BLUETTI on 2026-11-29</td>",
+      "why": "Use-table stock note for Elite 30 mini"
+     },
+     {
+      "old": "box contents (read 2026-11-27); in stock (read 2026-11-29)",
+      "new": "box contents (read 2026-11-27); sold out (read 2026-11-29)",
+      "why": "Source line stock status"
+     }
+    ]
+   },
+   {
+    "page": "/best-power-station-under-300",
+    "source": "src/gaps.py",
+    "edits": 2,
+    "skipped": [],
+    "notes": "Elite 30 mini: the only stock statement on the page is in the 'Lightest carry' row. I changed it to sold out and kept the mini as the pick for that use. The page's ranking is per dollar, and its price per Wh comes from the price placeholder, so neither depends on stock. Elite 30 V2: the store-only framing appears in three places: the short answer, the UPS row and 'Not recommended'. I only reworded 'Not recommended', because it's the only one that advises against buying based on the store's ship date. The other two still truthfully say what BLUETTI's store listed, and the {buy:} placeholder in the UPS row already brings in the Amazon offer. I didn't give an Amazon ship date or price because the new facts don't include either. Wh per dollar for the V2 stays on {price:bluetti-elite-30-v2}, and the 'about 1 rated Wh per dollar' wording is left as is.",
+    "log": [
+     {
+      "old": "small fans. In stock at BLUETTI on 2026-11-29",
+      "new": "small fans. Sold out at BLUETTI on 2026-11-29",
+      "why": "Elite 30 mini stock changed from in stock to sold out"
+     },
+     {
+      "old": "The Elite 30 V2, if you need it this month: BLUETTI\\'s store listed it as shipping in early January 2027 on 2026-11-29.",
+      "new": "The Elite 30 V2 from BLUETTI\\'s store, if you need it this month: the store listed it as shipping in early January 2027 on 2026-11-29. The same Elite 30 V2 in Blush Pink is also listed on Amazon (2026-11-29); check its delivery date there before ordering.",
+      "why": "An Amazon listing (Blush Pink) is now shown for the Elite 30 V2, so the early-January ship date applies only to BLUETTI's store"
+     }
+    ]
+   },
+   {
+    "page": "/best-quiet-mechanical-keyboard-for-the-office",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The new read is an alternative line under the TK75HE V2. My edits assume this means Gamakay's own store still shows the board as sold out and only Amazon has it in stock. If gamakay.com has restocked too, the 'sold out on gamakay.com' wording needs changing again. The Amazon listing title says 'Phoenix Magnetic Switch'. It does not say 'Phoenix V3 silent', so the page says that and doesn't claim it's the silent switch. No Amazon URL came with the read, so I didn't add a source entry for the $85.99 price. One should be added once the URL is known. The {buy:gamakay-tk75he-v2} placeholder and the NS75, TK75 TMR, Lofree and other product facts are unchanged.",
+    "log": [
+     {
+      "old": "Gamakay's Black Friday sale ends 2026-11-30, but the NS75, TK75 TMR and TK75HE V2 were all sold out when read on 2026-11-29.</p>",
+      "new": "Gamakay's Black Friday sale ends 2026-11-30, but the NS75, TK75 TMR and TK75HE V2 were all sold out on gamakay.com when read on 2026-11-29. The same TK75HE V2 with Phoenix magnetic switches was in stock on Amazon at $85.99 that day.</p>",
+      "why": "The TK75HE V2 is no longer unavailable everywhere: it is in stock on Amazon at $85.99."
+     },
+     {
+      "old": "cannot be bought unless they restock first; quiet is described by named reviewers, with no dBA reading",
+      "new": "cannot be bought unless they restock first. The TK75HE V2 with Phoenix switches was in stock on Amazon at $85.99 (read 2026-11-29). Named reviewers describe the quiet, but none gives a dBA reading",
+      "why": "This row's advice assumed no Phoenix-switch Gamakay board could be bought. An in-stock option now exists."
+     },
+     {
+      "old": "The {buy:gamakay-tk75he-v2} is offered with the same switch, but it was also sold out on 2026-11-29.",
+      "new": "The {buy:gamakay-tk75he-v2} is offered with the same switch. It was also sold out at Gamakay's store on 2026-11-29, but Amazon had the same board with Phoenix magnetic switches in stock at $85.99 that day (the listing title does not say V3 or silent).",
+      "why": "Replaces the claim that it was sold out with the Amazon option that is in stock. The note says what the listing title does and does not name."
+     }
+    ]
+   },
+   {
+    "page": "/best-solar-generator-kit-under-1000-for-home-backup",
+    "source": "src/gaps.py",
+    "edits": 2,
+    "skipped": [],
+    "notes": "I changed only the S2000 ship date, and only in two places: the \"Not recommended\" paragraph and its source line. I wrote it as \"February 28, 2027\" to match how the page writes other full dates, such as \"December 5, 2026.\" The S2000 still ships after this winter, so the \"too late to count on for backup\" advice stays. I didn't touch two other mismatches because today's change doesn't cover them. In the body, the S2000 is $649.99 alone and $1,119.99 with the 400 W panel, with the sale running through Dec 1. The source line says $699.99 and $1,199.99 (read 2026-11-14). You may want to check those prices against the store again.",
+    "log": [
+     {
+      "old": "on 2026-11-29 the S2000 was not shipping until late February 2027, too late",
+      "new": "on 2026-11-29 the S2000 was not shipping until February 28, 2027, too late",
+      "why": "Anker's store now gives an exact ship date, February 28, 2027, in place of \"late February.\" It is still too late for this winter, so the advice stays the same."
+     },
+     {
+      "old": "S2000 ships late February 2027 (read 2026-11-29)",
+      "new": "S2000 ships February 28, 2027 (read 2026-11-29)",
+      "why": "The source label now gives the same exact ship date as the body text."
+     }
+    ]
+   },
+   {
+    "page": "/best-solar-generator-kit-under-500",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The Elite 30 V2 change only adds an Amazon alternative line, which the build renders itself. It's for the station alone in Blush Pink, without the panel. Nothing in the page text depends on it, so I made no edit for it. If the editors want to point to it as a way to get the station now and add a panel separately, that's a new recommendation and their call. In the lead I pointed to the Anker C300X DC + 60 W as the in-stock kit under $500. That uses the page's existing reading of 'in stock' from 2026-11-21, which is older than today's reads. The P1800 + 200 W also ships now, but it costs $638, so I didn't present it as a fit for the under-$500 question. The Elite 30 mini's price didn't change, so its cost-per-Wh figures ($1.35/Wh) and the '$100 more' comparison are still correct.",
+    "log": [
+     {
+      "old": "For a kit that ships now, the Elite 30 mini + 100 W kit is in stock (BLUETTI, read 2026-11-29), with a 300W inverter and the same 100W panel.",
+      "new": "The Elite 30 mini + 100 W kit, with a 300W inverter and the same 100W panel, is sold out (BLUETTI, read 2026-11-29), so neither BLUETTI 100W kit ships now. The Anker SOLIX C300X DC + 60 W kit was in stock (Anker SOLIX, read 2026-11-21), but it has no AC outlet.",
+      "why": "The lead offered the Elite 30 mini kit as the in-stock alternative, but it is now sold out."
+     },
+     {
+      "old": "Only the Elite 30 mini + 100 W kit ships now: it is in stock (BLUETTI, read 2026-11-29), while the Elite 30 V2 + 100 W ships in early January 2027 (BLUETTI, read 2026-11-29).",
+      "new": "Neither ships now: the Elite 30 mini + 100 W kit is sold out (BLUETTI, read 2026-11-29), and the Elite 30 V2 + 100 W ships in early January 2027 (BLUETTI, read 2026-11-29).",
+      "why": "This comparison relied on the mini kit being in stock, which is no longer true."
+     },
+     {
+      "old": "in stock on 2026-11-21 and on 2026-11-29",
+      "new": "in stock on 2026-11-21, sold out on 2026-11-29",
+      "why": "The source line now records the new stock read."
+     }
+    ]
+   },
+   {
+    "page": "/electric-coolers-for-camping-battery-included",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The only new fact is that a Blush Pink Elite 30 V2 is now listed on Amazon. It doesn't say whether that listing is in stock. Because the build shows it with a price, I assumed it can be bought now, but I didn't add a ship date or say it 'ships now'. I left the hardcoded $289.99 Elite 30 V2 price alone, along with the totals built on it ($519.98, $459.98, $280.01 savings). They're dated maker-source figures, and today's change doesn't include a price change. However, the published buy line now shows $299.99 on bluettipower.com and $249.98 on Amazon, so those totals no longer match the live prices. A follow-up price correction may be worth doing.",
+    "log": [
+     {
+      "old": "but the Elite 30 V2 ships in early January 2027 (read 2026-11-29), so until it arrives the BougeRV fridge can only run from the car.",
+      "new": "but BLUETTI's own store ships the Elite 30 V2 in early January 2027 (read 2026-11-29). The same Elite 30 V2 (288 Wh LiFePO4, 600 W) in Blush Pink is also listed on Amazon (read 2026-11-29), so shoppers don't have to wait for BLUETTI's shipment before the BougeRV fridge can run away from the car.",
+      "why": "The Amazon Blush Pink listing means waiting for BLUETTI's January shipment is no longer the only option, so 'until it arrives the fridge can only run from the car' is now out of date"
+     },
+     {
+      "old": "BougeRV 42 qt + BLUETTI Elite 30 V2 (the station ships in early January 2027)",
+      "new": "BougeRV 42 qt + BLUETTI Elite 30 V2 (BLUETTI's store ships it in early January 2027; a Blush Pink one is listed on Amazon)",
+      "why": "The early-January date applies to BLUETTI's own store only. The Amazon Blush Pink listing is another way to buy it"
+     },
+     {
+      "old": "Station for the BougeRV route (ships early January 2027, read 2026-11-29): {buy:bluetti-elite-30-v2}",
+      "new": "Station for the BougeRV route (Blush Pink on Amazon; BLUETTI's own store ships early January 2027, read 2026-11-29): {buy:bluetti-elite-30-v2}",
+      "why": "The buy line shows the Amazon Blush Pink listing first, so a blanket 'ships early January 2027' label would wrongly apply to it too"
+     }
+    ]
+   },
+   {
+    "page": "/lightest-2000wh-power-station",
+    "source": "src/gaps.py",
+    "edits": 6,
+    "skipped": [],
+    "notes": "The date is written as \"Feb. 28, 2027\" to match the page's existing style (\"Dec. 11\", \"Nov. 27\"). I didn't change the {price:anker-solix-s2000} and {buy:anker-solix-s2000} placeholders. On the published page they still show \"(pre-order, ships late February 2027)\", which should update from the product record when the page is rebuilt. I also didn't change the \"updated\"/\"checked\" fields (still 2026-11-27) because the instructions limit edits to what the new facts make wrong. Someone may want to set \"updated\" to 2026-11-29. The answer's line \"Lightest 2kWh shipping in 2026: Jackery...\" is still correct and was left alone.",
+    "log": [
+     {
+      "old": "but Anker gives a ship date of late February 2027 (read 2026-11-29). Lightest 2kWh",
+      "new": "but Anker gives a ship date of Feb. 28, 2027 (read 2026-11-29). Lightest 2kWh",
+      "why": "Ship date is now a specific day"
+     },
+     {
+      "old": "'ships': 'Late February 2027 (Anker US store, read 2026-11-29)'",
+      "new": "'ships': 'Feb. 28, 2027 (Anker US store, read 2026-11-29)'",
+      "why": "Table row ship date updated"
+     },
+     {
+      "old": "on Nov. 29 Anker's store gave late February 2027 for the S2000, about 12 to 13 weeks out (Nov. 29 + 12 weeks = Feb. 21, 2027; + 13 weeks = Feb. 28, 2027).",
+      "new": "on Nov. 29 Anker's store gave Feb. 28, 2027 for the S2000, 13 weeks out (Nov. 29 + 13 weeks = Feb. 28, 2027).",
+      "why": "The new exact date makes the 12-13 week range a single figure; arithmetic checked (91 days)"
+     },
+     {
+      "old": "loads under 1,500 W, shipping in late February 2027 is fine",
+      "new": "loads under 1,500 W, shipping on Feb. 28, 2027 is fine",
+      "why": "Use-table framing tied to the old ship date"
+     },
+     {
+      "old": "First, if you need the station before the end of February: Anker's US store gave a ship date of late February 2027 on 2026-11-29.",
+      "new": "First, if you need the station before Feb. 28, 2027: Anker's US store gave a ship date of Feb. 28, 2027 on 2026-11-29.",
+      "why": "Not-recommended case restated against the exact ship date"
+     },
+     {
+      "old": "ship date late February 2027 (read 2026-11-29)', 'https://www.ankersolix.com/products/s2000-portable-power-station'",
+      "new": "ship date Feb. 28, 2027 (read 2026-11-29)', 'https://www.ankersolix.com/products/s2000-portable-power-station'",
+      "why": "Source note updated to the new ship date"
+     }
+    ]
+   },
+   {
+    "page": "/portable-solar-panel-with-charge-controller",
+    "source": "src/gaps.py",
+    "edits": 2,
+    "skipped": [],
+    "notes": "The store read doesn't say whether the Amazon station ships now, so neither edit says when it ships. I also didn't say whether its solar input takes MC4 panels, because the read doesn't give the connector type. The Amazon price comes from the placeholder, so I didn't write it into the text. The 'Portable power station' row in the decision table still holds as written (the kit ships in January; a plain MC4 panel is the option for a station someone already owns), so I left it alone. The new text has no apostrophes, so it doesn't need escaping inside the single-quoted strings.",
+    "log": [
+     {
+      "old": "manage the solar charging themselves; the kit ships early January 2027 (read 2026-11-29)'",
+      "new": "manage the solar charging themselves; the kit ships early January 2027 (read 2026-11-29); the Amazon listing is the Elite 30 V2 station alone (Blush Pink), with no panel (read 2026-11-29)'",
+      "why": "The Buy cell now shows an Amazon price for the station without the panel; without this note a shopper would take it for the kit's price"
+     },
+     {
+      "old": "though it ships early January 2027 (read 2026-11-29). A shopper who already owns",
+      "new": "though the kit ships early January 2027 (read 2026-11-29). The Amazon line is the Elite 30 V2 station alone in Blush Pink (288 Wh LiFePO4, 600 W) with no panel included, so a panel has to be bought separately (read 2026-11-29). A shopper who already owns",
+      "why": "The {buy:} placeholder now shows the station-only Amazon listing first, which reads like the price of the panel kit; this says what that listing includes"
+     }
+    ]
+   },
+   {
+    "page": "/power-station-for-outdoor-camping",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The only change provided was the S2000's ship date, so I left its price and the math based on it alone. The page still has a separate stale price problem. The live S2000 box on the published page shows a $649.99 Black Friday price that runs through Dec 1 (checked 2026-11-29). The source text still says $699.99 in four places: the answer, the cost-per-Wh line (2026-11-13), the 'Price per Wh' paragraph and the sources entry. It also claims the S2000 costs the same as the C1000 Gen 2. If the next pass treats the price as changed, those spots and the $0.35-per-Wh figure need correcting; $649.99 ÷ 2,010 Wh = $0.32. The other products' live prices also differ from the 2026-11-13 store prices in the text (Elite 100 V2 $549 vs $499, C1000 Gen 2 $469.99 on Amazon). I didn't touch them because they're outside this change.",
+    "log": [
+     {
+      "old": "Anker lists the S2000 as shipping in late February 2027 (read 2026-11-29), so it suits a shopper who can wait for trips after that.",
+      "new": "Anker lists the S2000 as shipping on Feb 28, 2027 (read 2026-11-29), so it suits a shopper who can wait for trips after that.",
+      "why": "Ship date is now a specific day, Feb 28, 2027"
+     },
+     {
+      "old": "for the same Anker-store price; ships late February 2027</td>",
+      "new": "for the same Anker-store price; ships Feb 28, 2027</td>",
+      "why": "Ship date in the fit table updated to the exact date"
+     },
+     {
+      "old": "Anker lists the S2000 as shipping in late February 2027 (read 2026-11-29), so it will not arrive in time for a trip before then.",
+      "new": "Anker lists the S2000 as shipping on Feb 28, 2027 (read 2026-11-29), so it will not arrive in time for a trip before then.",
+      "why": "Ship date in the trade-offs list updated to the exact date"
+     }
+    ]
+   },
+   {
+    "page": "/power-station-to-charge-an-ebike-camping",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "I made three edits, all to the S2000 ship date, changing 'late February 2027' to 'Feb 28, 2027' in the short answer, the 'Your weekend' table and the sources. It's still a pre-order and still ships after the Elite 300 (Dec 28), so the pick and the advice around it stay the same.\n\nThe price-per-Wh line still uses the S2000's $699.99 from the 2026-11-13 read. The published page shows $649.99 (a Black Friday price through Dec 1, labeled 'regular $999.99'). I didn't change it because only the ship date was reported as changed.\n\nIf that line should match the current price, it would be 649.99 ÷ 1,900 = $0.34. The $999.99 'regular' price also doesn't match the $699.99 from the earlier read, so the product record may need checking.",
+    "log": [
+     {
+      "old": "the S2000 is a pre-order expected to ship in late February 2027",
+      "new": "the S2000 is a pre-order expected to ship Feb 28, 2027",
+      "why": "Ship date is now a specific day: Feb 28, 2027 (read 2026-11-29)"
+     },
+     {
+      "old": "expected to ship in late February 2027 (2026-11-29)",
+      "new": "expected to ship Feb 28, 2027 (2026-11-29)",
+      "why": "Updates the S2000 ship date in the 'Your weekend' table"
+     },
+     {
+      "old": "pre-order, ships late February 2027 (read 2026-11-29)",
+      "new": "pre-order, ships Feb 28, 2027 (read 2026-11-29)",
+      "why": "Updates the S2000 ship date in the source list"
+     }
+    ]
+   },
+   {
+    "page": "/rapid-trigger-hall-effect-keyboard-wireless-mode",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "I left 'While the TK75 TMR is sold out, the Aula is the board here to buy for 8,000 Hz on a dongle' unchanged. The Aula's listing names 2.4 GHz for its 8,000 Hz figure. Gamakay's blog only says 'Wireless & Wired' for the TK75HE V2, so the Aula is still the stronger pick for 8K on a dongle. The Amazon variant uses Phoenix switches, while the gamakay.com row may have a different default switch. Because of that, the page calls it 'the same board with Phoenix magnetic switches'. I added no link for the Amazon listing, on the assumption that the build shows the alternative line under the row. The row price {buy:...}/table cells for TK75HE V2 come from placeholders/product records and were left alone.",
+    "log": [
+     {
+      "old": "it gives no separate 2.4 GHz and Bluetooth figures. Sold out on gamakay.com on 2026-11-29</td>",
+      "new": "it gives no separate 2.4 GHz and Bluetooth figures. Sold out on gamakay.com on 2026-11-29; the same board with Phoenix magnetic switches was in stock on Amazon at $85.99 (read 2026-11-29)</td>",
+      "why": "Phoenix-switch TK75HE V2 is in stock on Amazon at $85.99, so this board can be bought despite the gamakay.com sellout"
+     },
+     {
+      "old": "If you want a Hall sensor specifically, the NS75 and TK75HE V2 rows use one, but both were sold out on gamakay.com on 2026-11-29; the Aula Hero75 HE is the Hall-sensor board here that was in stock when read (2026-11-21).",
+      "new": "If you want a Hall sensor specifically, the NS75 and TK75HE V2 rows use one. Both were sold out on gamakay.com on 2026-11-29, but the TK75HE V2 with Phoenix magnetic switches was in stock on Amazon at $85.99 (read 2026-11-29). That is $2.96 more than the Aula Hero75 HE ($85.99 − $83.03), which was i",
+      "why": "The Aula is no longer the only Hall-sensor board in stock; the TK75HE V2 Phoenix variant is on Amazon"
+     },
+     {
+      "old": "read on 2026-11-21, with Gamakay stock read again on 2026-11-29.",
+      "new": "read on 2026-11-21, with Gamakay stock and the Amazon listing for the TK75HE V2 read again on 2026-11-29.",
+      "why": "Records the new 2026-11-29 Amazon read"
+     }
+    ]
+   },
+   {
+    "page": "/silent-hall-effect-keyboard",
+    "source": "src/gaps.py",
+    "edits": 4,
+    "skipped": [],
+    "notes": "The Amazon listing says \\\"Phoenix Magnetic Switch\\\" and doesn't say V3. The text therefore says \\\"Phoenix switches\\\" and doesn't claim Phoenix V3 for the Amazon unit. Gamakay also sells V1 Phoenix switches that only fit the TK75HE V1, so it would help to confirm the switch version on the listing. I didn't add a new source entry because I don't have the Amazon URL or ASIN. Someone should add one so the $85.99 figure is sourced. The {buy:gamakay-tk75he-v2} placeholders were left unchanged. The existing price-gap math (89.99 for the TK75HE V2, and the TK75 TMR line computed from 89.99) wasn't caused by this change, so I didn't touch it.",
+    "log": [
+     {
+      "old": "It was sold out on gamakay.com on 2026-11-29, as were the NS75 and TK75 TMR, the other two boards here sold with Phoenix V3; Gamakay also lists",
+      "new": "It was sold out on gamakay.com on 2026-11-29, as were the NS75 and TK75 TMR, the other two boards here sold with Phoenix V3, but the same TK75HE V2 in black with Phoenix switches was in stock on Amazon at $85.99 (read 2026-11-29). Gamakay also lists",
+      "why": "Pick is buyable again via Amazon; the answer only said it was sold out"
+     },
+     {
+      "old": "Both versions were sold out on 2026-11-29.</li>",
+      "new": "Both versions were sold out on gamakay.com on 2026-11-29; the black Phoenix version was in stock on Amazon at $85.99 that day, 85.99 − 79.19 = $6.80 above the Gamakay sale price.</li>",
+      "why": "Adds the in-stock Amazon price and how much more it costs than the sold-out store price"
+     },
+     {
+      "old": "Epomaker HE68 Lite: 89.99 − 42.49 = $47.50 less.</li>",
+      "new": "Epomaker HE68 Lite: 89.99 − 42.49 = $47.50 less. On Amazon, where the TK75HE V2 with Phoenix switches was in stock on 2026-11-29, it was $85.99, 89.99 − 85.99 = $4.00 under that regular price.</li>",
+      "why": "Price comparison should show the one price a shopper can actually buy at now"
+     },
+     {
+      "old": "Bluetooth; sold out on gamakay.com on 2026-11-29</td></tr><tr><td>Same silent switch",
+      "new": "Bluetooth; sold out on gamakay.com on 2026-11-29, in stock on Amazon at $85.99 (black, Phoenix switches) the same day</td></tr><tr><td>Same silent switch",
+      "why": "The use-case row for the pick said only sold out; it can now be bought on Amazon"
+     }
+    ]
+   },
+   {
+    "page": "/anker-solix-s2000",
+    "source": "src/products.py",
+    "edits": 1,
+    "skipped": [],
+    "notes": "The published caveat still says 'late February 2027', but the source caveat already says 'the page says ships Feb 28.', so I left it alone. The published pre-order/dispatch line seems to come from the preorder field, which already says 'Feb 28, 2027', so it should correct itself on rebuild. The price and per-Wh math ($649.99 / 2,010 Wh ≈ $0.32) are unchanged.",
+    "log": [
+     {
+      "old": "it ships late February 2027.",
+      "new": "it ships Feb 28, 2027.",
+      "why": "Ship date read 2026-11-29 is now Feb 28, 2027 instead of late February 2027"
+     }
+    ]
+   },
+   {
+    "page": "/best-4k-front-and-rear-dash-cam-under-250",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "I left the code-discounted Z90 Pro price uncomputed. The $236.72 figure came from testing the code against $269. Whether SAVEBIGBF still takes 12% off at $199 wasn't re-tested, and the {buy:ddpai-z90-pro} placeholder fills in the current code price anyway. The Vantrue 4K + 4K ($239.99) is still the row priced closest to $250, so that sentence stays. I didn't add a Sources entry for the 2026-11-29 Z90 Pro read, because the page doesn't list one for the earlier read either.",
+    "log": [
+     {
+      "old": "Since then the DDPAI Z90 Pro has gone up to $269 on store.ddpai.com (read 2026-11-29), which is over the line. It comes in under $250 only through our link with code SAVEBIGBF, and that code ends 2026-11-30.",
+      "new": "The DDPAI Z90 Pro was $199 on store.ddpai.com (read 2026-11-29), under the line without any code.",
+      "why": "Z90 Pro is now $199, not $269. It no longer depends on the code to stay under $250."
+     },
+     {
+      "old": "$269 on DDPAI\\'s store on 2026-11-29, over $250 without code SAVEBIGBF, which ends 2026-11-30",
+      "new": "$199 on DDPAI\\'s store on 2026-11-29, under $250 without a code. Code SAVEBIGBF ends 2026-11-30",
+      "why": "The new price is under $250 on its own, so the 'over $250 without code' framing is wrong."
+     },
+     {
+      "old": "The kit also carries the DDPAI Z90 Pro past $250: it was $269 on store.ddpai.com on 2026-11-29, and $269 + $29.99 = $298.99. With 12% off from code SAVEBIGBF (if the code still applies at the new price; it ends 2026-11-30), $236.72 + $29.99 = $266.71, still over $250.",
+      "new": "The DDPAI Z90 Pro stays under $250 with the kit: it was $199 on store.ddpai.com on 2026-11-29, and $199 + $29.99 = $228.98.",
+      "why": "Redid the kit total at $199. It is now under $250, and the old $236.72 code price came from the $269 price."
+     }
+    ]
+   },
+   {
+    "page": "/dash-cam-with-built-in-memory",
+    "source": "src/gaps.py",
+    "edits": 3,
+    "skipped": [],
+    "notes": "The {buy:ddpai-z90-pro} placeholder and the Pro's price cell in the table update themselves, so I left them alone. On the last published page, the code price through the link was $236.72 (tested 2026-11-21). That's higher than the new $199 store price. The build should recompute it on the next update, but the code result may need re-testing. I didn't change the Z90 Master's $299 because it's another product's fact. Its table cell says 2026-11-17 on the published page and 2026-11-10 in the source.",
+    "log": [
+     {
+      "old": "Z90 Master $299 − Z90 Pro $269 (read 2026-11-29) = $30.",
+      "new": "Z90 Master $299 − Z90 Pro $199 (read 2026-11-29) = $100.",
+      "why": "Z90 Pro price fell from $269 to $199, so the difference from the Master is now $100"
+     },
+     {
+      "old": "for $30 less ($269, read 2026-11-29)",
+      "new": "for $100 less ($199, read 2026-11-29)",
+      "why": "Updates the Pro price and the saving against the $299 Master"
+     },
+     {
+      "old": "64 GB eMMC + 512 GB microSD, $269.00 (DDPAI US store, read 2026-11-29)",
+      "new": "64 GB eMMC + 512 GB microSD, $199.00 (DDPAI US store, read 2026-11-29)",
+      "why": "The source entry still showed the old price"
+     }
+    ]
+   }
+  ],
+  "failed": [],
+  "carry": [],
+  "deferred": 0
+ },
+ "unlisted": [
+  {
+   "brand": "UGREEN",
+   "lines": [
+    18,
+    38
+   ],
+   "model": "Nexode Power Bank 20,000 mAh 100W",
+   "page": "/best-power-banks-for-flying",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    161,
+    178
+   ],
+   "model": "Nexode Power Bank 20,000 mAh 165W with Retractable USB-C Cable (PB726)",
+   "page": "/best-power-bank-for-steam-deck",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    161,
+    178
+   ],
+   "model": "Nexode Power Bank 20,000 mAh 130W with Smart Digital Display",
+   "page": "/best-power-bank-for-steam-deck",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    241,
+    258
+   ],
+   "model": "C2000 Gen 2",
+   "page": "/best-power-station-for-travel-trailer",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    259,
+    281
+   ],
+   "model": "C2000 Gen 2",
+   "page": "/best-power-station-for-window-air-conditioner",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    282,
+    306
+   ],
+   "model": "C300X DC + 60 W solar panel",
+   "page": "/best-solar-generator-kit-under-500",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Mobile Pixels",
+   "lines": [
+    325,
+    342
+   ],
+   "model": "Duex DS Series (Duex Plus DS 13.3-inch / Duex Max DS 14.1-inch)",
+   "page": "/best-portable-monitor-above-laptop-screen",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    419,
+    436
+   ],
+   "model": "NASync DXP4800 GT",
+   "page": "/best-4-bay-nas-10gbe-under-700",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    419,
+    436
+   ],
+   "model": "NASync DXP4800 Pro",
+   "page": "/best-4-bay-nas-10gbe-under-700",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    746,
+    763
+   ],
+   "model": "C2000 Gen 2",
+   "page": "/power-station-to-run-a-refrigerator-for-24-hours",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESmart",
+   "lines": [
+    1402,
+    1419
+   ],
+   "model": "HKS201-M24 HDMI 2.1 KVM, 2 PCs, 1 monitor",
+   "page": "/kvm-switch-for-a-mac-and-pc-4k-144hz",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "AV Access",
+   "lines": [
+    1402,
+    1419
+   ],
+   "model": "iDock B10 KVM dock, 1 laptop + 1 desktop",
+   "page": "/kvm-switch-for-a-mac-and-pc-4k-144hz",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESmart",
+   "lines": [
+    1402,
+    1419
+   ],
+   "model": "HKS202-M24 HDMI 2.1 KVM, 2 PCs, 2 monitors",
+   "page": "/kvm-switch-for-a-mac-and-pc-4k-144hz",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    1528,
+    1544
+   ],
+   "model": "48V 100Ah Bluetooth Golf Cart Battery (2C) + LiTime 58.4V 18A charger",
+   "page": "/best-48v-lithium-golf-cart-battery-kit-with-charger-club-car",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Birdfy",
+   "lines": [
+    1635,
+    1652
+   ],
+   "model": "Feeder (2K, standard kit)",
+   "page": "/bird-feeder-camera-case-for-a-blink-or-wyze-camera-no-subscription",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "MOJAWA",
+   "lines": [
+    1653,
+    1670
+   ],
+   "model": "Run Plus (Refurbished)",
+   "page": "/best-swimming-headphones-with-mp3-storage-under-100",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    1671,
+    1688
+   ],
+   "model": "[Like New] 12V 100Ah Group 24 Bluetooth (open-box)",
+   "page": "/best-group-24-lifepo4-battery-with-bluetooth-for-a-trolling-motor-under-300",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    1972,
+    1990
+   ],
+   "model": "C300 (station only; panel sold separately)",
+   "page": "/solar-generator-kit-for-an-apartment-balcony",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    1991,
+    2009
+   ],
+   "model": "SOLIX C300X DC + 60 W Solar Panel",
+   "page": "/best-solar-generator-kit-for-tent-camping",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    1991,
+    2009
+   ],
+   "model": "SOLIX C300 (station)",
+   "page": "/best-solar-generator-kit-for-tent-camping",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    2169,
+    2187
+   ],
+   "model": "Apex 200 + B300K",
+   "page": "/bluetti-apex-200-vs-apex-300",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESmart",
+   "lines": [
+    2226,
+    2244
+   ],
+   "model": "HDC202-X24 Thunderbolt KVM",
+   "page": "/best-kvm-switch-for-laptop-and-desktop-dual-monitor",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "AV Access",
+   "lines": [
+    2226,
+    2244
+   ],
+   "model": "iDock C10",
+   "page": "/best-kvm-switch-for-laptop-and-desktop-dual-monitor",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESmart",
+   "lines": [
+    2226,
+    2244
+   ],
+   "model": "HDC202-P23-N",
+   "page": "/best-kvm-switch-for-laptop-and-desktop-dual-monitor",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    2283,
+    2300
+   ],
+   "model": "Nexode Pro 160W with Retractable Cable (X776)",
+   "page": "/ugreen-nexode-pro-vs-anker-prime-160w",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    2283,
+    2300
+   ],
+   "model": "Nexode Pro 160W 4-Port (X763, older)",
+   "page": "/ugreen-nexode-pro-vs-anker-prime-160w",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "ESR",
+   "lines": [
+    2341,
+    2359
+   ],
+   "model": "Geo Magnetic Wallet Stand",
+   "page": "/best-iphone-case-with-wallet",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Nature's Generator",
+   "lines": [
+    2552,
+    2570
+   ],
+   "model": "MyGrid 10K Gen 2",
+   "page": "/best-solar-and-wind-generator",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    2590,
+    2611
+   ],
+   "model": "C2000 Gen 2",
+   "page": "/best-2000wh-power-station",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    2708,
+    2726
+   ],
+   "model": "LiHeat 12V 100Ah Group 24 Dual-Mode Self Heating",
+   "page": "/best-self-heating-lithium-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vatrer",
+   "lines": [
+    2708,
+    2726
+   ],
+   "model": "12V 100Ah Group 24 Heated",
+   "page": "/best-self-heating-lithium-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Revopoint",
+   "lines": [
+    2803,
+    2821
+   ],
+   "model": "POP 3 Plus",
+   "page": "/best-3d-scanner-for-3d-printing",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    2993,
+    3011
+   ],
+   "model": "Nexode Power Bank 20,000 mAh 130W with Smart Digital Display",
+   "page": "/best-fast-charging-power-bank",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    3302,
+    3319
+   ],
+   "model": "12V 100Ah Group 24 Bluetooth",
+   "page": "/best-12v-lifepo4-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    3410,
+    3427
+   ],
+   "model": "48V 100Ah Bluetooth Lithium Battery (golf cart / lawn mower)",
+   "page": "/best-48v-lifepo4-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    3410,
+    3427
+   ],
+   "model": "48V 100Ah Bluetooth Golf Cart Lithium Battery (200A)",
+   "page": "/best-48v-lifepo4-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vatrer",
+   "lines": [
+    3446,
+    3463
+   ],
+   "model": "48V 105Ah Heated (charger included, warms from charger input below 32°F)",
+   "page": "/best-golf-cart-lithium-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    3446,
+    3463
+   ],
+   "model": "48V 100Ah Conversion Kit (58.4 V 18 A charger, monitor, hold-down)",
+   "page": "/best-golf-cart-lithium-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    3446,
+    3463
+   ],
+   "model": "48V 100Ah Bluetooth battery (battery only)",
+   "page": "/best-golf-cart-lithium-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BougeRV",
+   "lines": [
+    3572,
+    3589
+   ],
+   "model": "12V 42 Quart (40L) Portable Fridge/Freezer",
+   "page": "/electric-coolers-for-camping-battery-included",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Birdfy",
+   "lines": [
+    3626,
+    3643
+   ],
+   "model": "Feeder Wood",
+   "page": "/solar-powered-smart-bird-feeder-camera",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESSAN",
+   "lines": [
+    3644,
+    3661
+   ],
+   "model": "Flat Plug Surge Protector Power Strip 1026",
+   "page": "/best-long-cord-power-strip-15-ft-25-ft",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESSAN",
+   "lines": [
+    3644,
+    3661
+   ],
+   "model": "PS09 10 ft Surge Protector",
+   "page": "/best-long-cord-power-strip-15-ft-25-ft",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESSAN",
+   "lines": [
+    3662,
+    3680
+   ],
+   "model": "European Travel Plug Adapter with AC & USB Ports (Type C)",
+   "page": "/travel-adapter-for-europe-type-c-plug-rating",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "3DMakerpro",
+   "lines": [
+    3789,
+    3806
+   ],
+   "model": "Moose Lite 3D Scanner (pair with QIDI Q2)",
+   "page": "/3d-printer-with-scanner-combo-vs-separate",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Creality",
+   "lines": [
+    3789,
+    3806
+   ],
+   "model": "K1 Max + Raptor combo",
+   "page": "/3d-printer-with-scanner-combo-vs-separate",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Creality",
+   "lines": [
+    3789,
+    3806
+   ],
+   "model": "K2 Pro Combo + Raptor Pro combo",
+   "page": "/3d-printer-with-scanner-combo-vs-separate",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Creality",
+   "lines": [
+    3789,
+    3806
+   ],
+   "model": "K2 Plus + Raptor Pro combo",
+   "page": "/3d-printer-with-scanner-combo-vs-separate",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Creality",
+   "lines": [
+    3789,
+    3806
+   ],
+   "model": "Otter Lite + 3D Printer (All-In-One Combo)",
+   "page": "/3d-printer-with-scanner-combo-vs-separate",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "K&F Concept",
+   "lines": [
+    3879,
+    3896
+   ],
+   "model": "AA 1.5V Lithium 3600 mWh, 8-pack with charger (KF28.0112)",
+   "page": "/best-rechargeable-lithium-aa-batteries-measured-vs-label",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Fosi Audio",
+   "lines": [
+    3951,
+    3968
+   ],
+   "model": "M01-BT",
+   "page": "/best-amplifier-for-passive-subwoofer",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "GardePro",
+   "lines": [
+    3969,
+    3986
+   ],
+   "model": "E8 2.0 Pro",
+   "page": "/trail-camera-that-connects-to-home-wifi",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "GardePro",
+   "lines": [
+    3969,
+    3986
+   ],
+   "model": "A80 Pro",
+   "page": "/trail-camera-that-connects-to-home-wifi",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESmart",
+   "lines": [
+    4041,
+    4058
+   ],
+   "model": "HKS801-EB23",
+   "page": "/best-8-port-kvm-switch",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Tenergy",
+   "lines": [
+    4059,
+    4076
+   ],
+   "model": "Premium D 10,000 mAh, 4-pack (P/N 90424)",
+   "page": "/best-rechargeable-d-batteries",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "DDPAI",
+   "lines": [
+    4077,
+    4094
+   ],
+   "model": "Z90 Master",
+   "page": "/dash-cam-with-built-in-memory",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Redodo",
+   "lines": [
+    4131,
+    4148
+   ],
+   "model": "12V 120Ah Group 24 Trolling Motor Bluetooth",
+   "page": "/best-lithium-trolling-motor-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    4131,
+    4148
+   ],
+   "model": "12V 100Ah TM with Bluetooth",
+   "page": "/best-lithium-trolling-motor-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "TESmart",
+   "lines": [
+    4185,
+    4202
+   ],
+   "model": "HDC202-X24",
+   "page": "/best-kvm-switch-docking-station",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4329,
+    4346
+   ],
+   "model": "Elite 200 V2 + 2×350W Solar (bundle)",
+   "page": "/refrigerator-backup-power-supply-battery-and-solar",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4365,
+    4382
+   ],
+   "model": "Elite 200 V2 + 2× 350 W Solar (bundle)",
+   "page": "/emergency-battery-pack-for-home-backup",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4419,
+    4437
+   ],
+   "model": "Apex 300 + 2×B300K + 2×500W bundle",
+   "page": "/tiny-home-solar-power-kit",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4419,
+    4437
+   ],
+   "model": "Apex 300 + B300K + 2×350W bundle",
+   "page": "/tiny-home-solar-power-kit",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4419,
+    4437
+   ],
+   "model": "Apex 300 + 2×500W bundle",
+   "page": "/tiny-home-solar-power-kit",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4419,
+    4437
+   ],
+   "model": "Apex 300 + B300K + 2×200W bundle",
+   "page": "/tiny-home-solar-power-kit",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    4456,
+    4473
+   ],
+   "model": "48V (51.2V) 150Ah Lithium Golf Cart and UTV Battery",
+   "page": "/best-48v-lithium-battery-for-golf-cart",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Lectron",
+   "lines": [
+    4765,
+    4783
+   ],
+   "model": "Tesla (NACS) to J1772 48A (older model)",
+   "page": "/best-tesla-to-j1772-adapter",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "AlorAir",
+   "lines": [
+    4784,
+    4802
+   ],
+   "model": "Sentinel HDi65S Black WiFi",
+   "page": "/best-crawl-space-dehumidifier-with-pump",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "AlorAir",
+   "lines": [
+    4784,
+    4802
+   ],
+   "model": "Sentinel HDi90 (Built-in Pump)",
+   "page": "/best-crawl-space-dehumidifier-with-pump",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vatrer",
+   "lines": [
+    4821,
+    4839
+   ],
+   "model": "Vatrer 24V 200Ah Heated",
+   "page": "/best-24v-lifepo4-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Redodo",
+   "lines": [
+    4821,
+    4839
+   ],
+   "model": "Redodo 24V 200Ah",
+   "page": "/best-24v-lifepo4-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    4821,
+    4839
+   ],
+   "model": "24V 100Ah Bluetooth (low-temp cut-off)",
+   "page": "/best-24v-lifepo4-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    4899,
+    4917
+   ],
+   "model": "Elite 200 V2 + 2×350W Solar bundle",
+   "page": "/cabin-off-grid-solar-system-kits",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    5073,
+    5092
+   ],
+   "model": "C2000 Gen 2 + 400 W",
+   "page": "/balcony-solar-system-with-battery-us",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "VEVOR",
+   "lines": [
+    5093,
+    5112
+   ],
+   "model": "200W Foldable Solar Panel with Frame, 30A PWM Controller",
+   "page": "/portable-solar-panel-with-charge-controller",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5132,
+    5151
+   ],
+   "model": "LiHeat 12V 165Ah Dual-Mode Self Heating",
+   "page": "/best-lifepo4-battery-for-rv",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    5249,
+    5267
+   ],
+   "model": "AC70",
+   "page": "/portable-power-station-for-tv-measured-runtime",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5268,
+    5287
+   ],
+   "model": "12V 100Ah Group 24 Bluetooth",
+   "page": "/lifepo4-battery-with-bms-amp-rating",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Redodo",
+   "lines": [
+    5268,
+    5287
+   ],
+   "model": "12V 100Ah Group 24 Deep Cycle (no Bluetooth)",
+   "page": "/lifepo4-battery-with-bms-amp-rating",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5308,
+    5326
+   ],
+   "model": "48(58.4) V 18A LiFePO4 Charger, IP65",
+   "page": "/best-48v-lithium-golf-cart-charger",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vatrer",
+   "lines": [
+    5308,
+    5326
+   ],
+   "model": "E15-58.4V20A Golf Cart Charger (pre-order)",
+   "page": "/best-48v-lithium-golf-cart-charger",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vatrer",
+   "lines": [
+    5346,
+    5365
+   ],
+   "model": "1000W Pure Sine Wave Inverter 12V",
+   "page": "/portable-power-station-or-inverter",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Sun Gold Power",
+   "lines": [
+    5346,
+    5365
+   ],
+   "model": "2000W 12V Pure Sine Wave Inverter With Charger",
+   "page": "/portable-power-station-or-inverter",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Sun Gold Power",
+   "lines": [
+    5366,
+    5384
+   ],
+   "model": "SGK-PRO3 12 V Off-Grid Solar Kit",
+   "page": "/off-grid-solar-system-for-rv-kits",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5404,
+    5423
+   ],
+   "model": "LiHeat 12V 100Ah Group 24 Dual-Mode Self Heating",
+   "page": "/lifepo4-battery-with-heater-12v-100ah",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vatrer",
+   "lines": [
+    5404,
+    5423
+   ],
+   "model": "12V 100Ah Group 24 Heated (pre-order)",
+   "page": "/lifepo4-battery-with-heater-12v-100ah",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Growatt",
+   "lines": [
+    5444,
+    5462
+   ],
+   "model": "SPF 5000US (SPF 5000 ES)",
+   "page": "/best-off-grid-solar-inverter-48v-split-phase",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Sun Gold Power",
+   "lines": [
+    5463,
+    5481
+   ],
+   "model": "SPH6548P + one SG48100P",
+   "page": "/home-battery-backup-with-inverter-kits",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Sun Gold Power",
+   "lines": [
+    5463,
+    5481
+   ],
+   "model": "SGM-6510M kit with 6 × 370 W panels",
+   "page": "/home-battery-backup-with-inverter-kits",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5482,
+    5500
+   ],
+   "model": "48V 100Ah Bluetooth Lithium Battery (1C)",
+   "page": "/best-budget-lithium-golf-cart-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5482,
+    5500
+   ],
+   "model": "48V (51.2V) 100Ah Bluetooth Golf Cart Battery (200A)",
+   "page": "/best-budget-lithium-golf-cart-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    5578,
+    5596
+   ],
+   "model": "Solar Charging Cable (MC4 to DC7909)",
+   "page": "/best-solar-panel-to-power-station-cable",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "LiTime",
+   "lines": [
+    5597,
+    5615
+   ],
+   "model": "Lithium Golf Cart Battery RS485 Monitoring Display",
+   "page": "/best-golf-cart-lithium-battery-meter",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    5654,
+    5674
+   ],
+   "model": "Apex 300 + 2 × 500W (bundle listing)",
+   "page": "/solar-generator-with-240v-outlet",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    5654,
+    5674
+   ],
+   "model": "Apex 300 + B300K + SolarX 4K",
+   "page": "/solar-generator-with-240v-outlet",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "GardePro",
+   "lines": [
+    5695,
+    5713
+   ],
+   "model": "T5NG Pro (Non-Cellular)",
+   "page": "/best-trail-camera-without-wifi-sd-card",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "GardePro",
+   "lines": [
+    5695,
+    5713
+   ],
+   "model": "E5 2.0 Non-Cellular",
+   "page": "/best-trail-camera-without-wifi-sd-card",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    5734,
+    5752
+   ],
+   "model": "MultiCooler (42 qt)",
+   "page": "/electric-cooler-with-wheels-battery-runtime",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "VEVOR",
+   "lines": [
+    5734,
+    5752
+   ],
+   "model": "T60 12V Car Refrigerator, 63 qt dual zone",
+   "page": "/electric-cooler-with-wheels-battery-runtime",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "NEBULA",
+   "lines": [
+    5888,
+    5906
+   ],
+   "model": "Capsule 3 Laser",
+   "page": "/best-portable-projector-for-presentations",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "ARCCAPTAIN",
+   "lines": [
+    5983,
+    6001
+   ],
+   "model": "TIG200P AC/DC Foot Pedal Kit",
+   "page": "/best-cheap-tig-welder",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Giraffe Tools",
+   "lines": [
+    6021,
+    6039
+   ],
+   "model": "Grandfalls Plus",
+   "page": "/best-wall-mounted-pressure-washer",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "SIRUI",
+   "lines": [
+    6135,
+    6157
+   ],
+   "model": "Traveler 7A (aluminum)",
+   "page": "/travel-tripod-for-dslr-load-per-pound",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "SIRUI",
+   "lines": [
+    6135,
+    6157
+   ],
+   "model": "Traveler 5A (aluminum)",
+   "page": "/travel-tripod-for-dslr-load-per-pound",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "QIDI",
+   "lines": [
+    6283,
+    6304
+   ],
+   "model": "Plus4",
+   "page": "/enclosed-3d-printer-that-heats-up-fastest",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    6305,
+    6325
+   ],
+   "model": "C1000 Gen 2 + 100 W Bifacial Solar Panel",
+   "page": "/balcony-solar-kit-with-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    6305,
+    6325
+   ],
+   "model": "Solarbank 2 E1600 Plus",
+   "page": "/balcony-solar-kit-with-battery",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    6471,
+    6491
+   ],
+   "model": "Elite 100 V2 + Charger 2 (bundle)",
+   "page": "/power-station-that-charges-fastest-from-a-car",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    6725,
+    6744
+   ],
+   "model": "F3000 + 400 W Bifacial Solar Panel",
+   "page": "/best-solar-generator-kit-under-3000",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    7046,
+    7065
+   ],
+   "model": "S5000 + Expansion Battery + 2× 400W Solar Panel",
+   "page": "/best-10kwh-solar-generator-kit-with-solar-panels",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    7086,
+    7105
+   ],
+   "model": "SOLIX F3000 + 400 W Bifacial Solar Panel",
+   "page": "/best-solar-generator-kit-under-4000",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Autel Robotics",
+   "lines": [
+    7232,
+    7249
+   ],
+   "model": "EVO II Dual 640T RTK V3",
+   "page": "/drone-with-thermal-camera",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Vantrue",
+   "lines": [
+    7495,
+    7516
+   ],
+   "model": "Nexus 5 (N5)",
+   "page": "/best-4-channel-dash-cam-under-300",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    8184,
+    8206
+   ],
+   "model": "Nexode Pro Power Bank 10000mAh 45W with Built-in Cable",
+   "page": "/best-10000mah-power-bank-with-built-in-cable",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Baseus",
+   "lines": [
+    8184,
+    8206
+   ],
+   "model": "EnerFill FC11 10000mAh 45W, dual built-in USB-C cables",
+   "page": "/best-10000mah-power-bank-with-built-in-cable",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "AOHi",
+   "lines": [
+    8229,
+    8250
+   ],
+   "model": "Starship 40K with 140 W Magcube Pro GaN+ 3-port charger (bundle)",
+   "page": "/best-40000mah-power-bank-for-laptop",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    8650,
+    8671
+   ],
+   "model": "F3000",
+   "page": "/best-3000wh-power-station",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BougeRV",
+   "lines": [
+    8879,
+    8901
+   ],
+   "model": "JuiceGo 240Wh + 100 W solar panel kit",
+   "page": "/best-small-solar-generator-kit-under-300-phones-laptops",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "BougeRV",
+   "lines": [
+    8879,
+    8901
+   ],
+   "model": "JuiceGo 240Wh + 50 W solar panel kit",
+   "page": "/best-small-solar-generator-kit-under-300-phones-laptops",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "DDPAI",
+   "lines": [
+    8995,
+    9017
+   ],
+   "model": "N2 Front",
+   "page": "/best-dash-cam-under-50",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "DDPAI",
+   "lines": [
+    8995,
+    9017
+   ],
+   "model": "MINI2X 2K",
+   "page": "/best-dash-cam-under-50",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    9064,
+    9086
+   ],
+   "model": "200W Power Bank 25,000 mAh with Built-in Cables (Nexode Pro)",
+   "page": "/power-bank-two-laptops-100w-each",
+   "source": "src/gaps.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    119,
+    219
+   ],
+   "model": "C300 DC",
+   "page": "/lifepo4-vs-nmc-power-stations",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    119,
+    219
+   ],
+   "model": "C1000 Gen 2",
+   "page": "/lifepo4-vs-nmc-power-stations",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    119,
+    219
+   ],
+   "model": "C2000 Gen 2",
+   "page": "/lifepo4-vs-nmc-power-stations",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    220,
+    307
+   ],
+   "model": "PS400 Bifacial",
+   "page": "/solar-watts-to-recharge-power-station",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    220,
+    307
+   ],
+   "model": "350W Solar Panel",
+   "page": "/solar-watts-to-recharge-power-station",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "Anker SOLIX",
+   "lines": [
+    220,
+    307
+   ],
+   "model": "PS200 Bifacial",
+   "page": "/solar-watts-to-recharge-power-station",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "BLUETTI",
+   "lines": [
+    220,
+    307
+   ],
+   "model": "SP200L 200 W",
+   "page": "/solar-watts-to-recharge-power-station",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    308,
+    463
+   ],
+   "model": "MagFlow Pro Qi2 25W 3-in-1 Wireless Charger",
+   "page": "/qi2-vs-qi2-2-vs-magsafe-chargers",
+   "source": "src/compare.py"
+  },
+  {
+   "brand": "UGREEN",
+   "lines": [
+    308,
+    463
+   ],
+   "model": "MagFlow Pro 10000mAh Qi2 25W Magnetic Power Bank",
+   "page": "/qi2-vs-qi2-2-vs-magsafe-chargers",
+   "source": "src/compare.py"
+  }
+ ],
+ "soldout_clicks": [
+  {
+   "slug": "gamakay-tk75-tmr",
+   "clicks": 5,
+   "chatgpt": 0
+  },
+  {
+   "slug": "gamakay-ns68-wired",
+   "clicks": 3,
+   "chatgpt": 0
+  },
+  {
+   "slug": "bluetti-elite-30-mini",
+   "clicks": 3,
+   "chatgpt": 0
+  },
+  {
+   "slug": "gamakay-tk75he-v2",
+   "clicks": 2,
+   "chatgpt": 0
+  },
+  {
+   "slug": "gamakay-ns68-tri-mode",
+   "clicks": 2,
+   "chatgpt": 0
+  },
+  {
+   "slug": "gamakay-ns75",
+   "clicks": 1,
+   "chatgpt": 0
+  }
+ ],
+ "read": 44,
+ "usage": "claude-sonnet-5-5: 4 calls, 67,356 new tokens + 11,436 cache reads; claude-opus-5-5: 54 calls, 792,129 new tokens + 644,030 cache reads"
+}
