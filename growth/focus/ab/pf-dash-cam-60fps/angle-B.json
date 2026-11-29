@@ -1,0 +1,168 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states how much data each frame gets in the 60 fps mode. The A329S front records at about 65 Mb/s whether it runs 4K60 or 4K30 HDR, so each 4K60 frame gets 1.08 Mb, half the 2.18 Mb a 4K30 HDR frame gets. A 2-channel A329S at 4K60 also fills a 256 GB card in about 6.2 hours before loop recording starts overwriting.",
+ "standout": 2,
+ "standout_why": "I opened three of the pages ChatGPT got. VIOFO's A329S 2CH and 1CH listings give 4K 60fps and the sensors but no bitrate and no recording time. VIOFO's A119 Mini 2 listing says '2K 60fps (HDR at 30fps)' and gives no bitrate. Garmin's 47/57/67W video settings page says 1080p60 has no HDR and that higher frame rates 'use more memory card space', with no figures. The cited VIOFO FAQ and the 2026 VIOFO buyer's guide did not load this session (viofo.com returned HTTP 429), so I have not checked them. None of the pages I opened gives bits per frame, bits per pixel or card hours for any 60 fps mode.",
+ "decides": "It confirms the pick and does not change it. The A329S is still the only 4K60 camera, and its bits per pixel (0.131) are about the same as the A119 Mini 2 at 1440p60 (0.120). So the 4K60 frames are not compressed harder than a 1440p60 camera's, and each frame has 2.25× the pixels. The caveat for the page is that 60 fps keeps the same bitrate cap, so each frame gets half the data of 30 fps, and on both VIOFOs and the Garmins HDR turns off. A shopper who drives mostly at night may prefer 4K30 HDR. None of our partner cameras records 4K at 60 fps, and I found no sourced 60 fps bitrate for any of them, so this angle adds no derived row for our products.",
+ "candidates": [
+  "VIOFO A329S 2CH",
+  "VIOFO A329S 1CH",
+  "VIOFO A119 Mini 2",
+  "DDPAI N5 Pro",
+  "Vantrue S1 Pro",
+  "Vantrue E360",
+  "THINKWARE U3000 PRO",
+  "Garmin Dash Cam 57 / 67W"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Distance a car moves between frames at 60 mph",
+   "value": "2.93 ft at 30 fps; 1.47 ft at 60 fps",
+   "source": "https://www8.garmin.com/manuals/webhelp/GUID-C4D79BA0-3BA1-4AD4-8E26-9B5A95FB9350/EN-US/GUID-1C6EAA03-B48B-42AF-811A-9B6C15799E23.html",
+   "source_title": "Garmin Dash Cam 47/57/67W Owner's Manual - Video Resolution Settings",
+   "read": "2026-11-29",
+   "note": "60 mph = 88 ft/s; 88 ÷ 30 = 2.93 ft; 88 ÷ 60 = 1.47 ft. Unit conversion only. The source is for the 30/60 fps modes that the arithmetic applies to."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Front bitrate at 4K 60 fps (DashCamTalk spec table)",
+   "value": "65.0 Mb/s, H.264, IMX678; rear 1440p 30 fps at 27.0 Mb/s",
+   "source": "https://dashcamtalk.com/?p=10152",
+   "source_title": "VIOFO A329S – DashCamTalk",
+   "read": "2026-11-29",
+   "note": "DashCamTalk review dated 2026-01-04. This is the named figure for bitrate under the cluster rules."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Data per frame, front, 4K60",
+   "value": "1.08 Mb per frame",
+   "source": "https://dashcamtalk.com/?p=10152",
+   "source_title": "VIOFO A329S – DashCamTalk",
+   "read": "2026-11-29",
+   "note": "65.0 Mb/s ÷ 60 fps = 1.08 Mb/frame."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Data per frame, front, 4K30 HDR (same bitrate cap)",
+   "value": "2.18 Mb per frame",
+   "source": "https://dashcamtalk.com/forum/threads/a329-what-is-this.51705/post-625603",
+   "source_title": "A329. What is this? (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "Vortex Radar, 2024-09-27, wrote: 'When running at the max bitrate, it's always 65.5 Mb/s on the front cam', for both 4K60 and 4K30 HDR, 1CH and 2CH. This was measured on the original A329, the predecessor on the same front platform. 65.5 ÷ 30 = 2.18 Mb/frame, double the 4K60 figure."
+  },
+  {
+   "product": "VIOFO A329S 1CH",
+   "label": "Front bitrate at 4K60, 1-channel, max bitrate setting (A329 platform)",
+   "value": "97.5 Mb/s, which works out to 1.63 Mb per frame",
+   "source": "https://dashcamtalk.com/forum/threads/viofo-a329-2ch-testing-review-rcg.51797/post-632425",
+   "source_title": "VIOFO A329 2CH - Testing / Review - RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "Chuck McCoy, 2025-01-02, firmware V1.1_241227: '4K60fps / 1-CH configuration / 97.5 Mbps'. rcg530 confirmed 97.5 Mb/s in 1-channel at max bitrate on 2025-01-07. Measured on the A329, not the A329S. 97.5 ÷ 60 = 1.63 Mb/frame."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Bits per pixel, front, 4K60",
+   "value": "0.131 bits per pixel",
+   "source": "https://dashcamtalk.com/?p=10152",
+   "source_title": "VIOFO A329S – DashCamTalk",
+   "read": "2026-11-29",
+   "note": "65.0e6 ÷ (3840 × 2160 × 60 = 497.7e6 px/s) = 0.131."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Hours of front 4K60 + rear 1440p30 on a 256 GB card",
+   "value": "about 6.2 h (41.4 GB/h)",
+   "source": "https://dashcamtalk.com/?p=10152",
+   "source_title": "VIOFO A329S – DashCamTalk",
+   "read": "2026-11-29",
+   "note": "(65.0 + 27.0) Mb/s × 3600 s ÷ 8 ÷ 1000 = 41.4 GB/h; 256 ÷ 41.4 = 6.2 h before loop overwrite. Ignores file-system overhead."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Store price, 6 m rear cable variant",
+   "value": "$459.99",
+   "source": "https://www.viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A329S 2CH 4K 60FPS+2K HDR Dash Cam (viofo.com)",
+   "read": "2026-11-29",
+   "note": "storecheck product: in stock, no compare-at price. Longer rear cables are $462.99 to $474.99."
+  },
+  {
+   "product": "VIOFO A329S 1CH",
+   "label": "Store price",
+   "value": "$379.99",
+   "source": "https://www.viofo.com/products/viofo-a329s-1ch-4k-60fps-wi-fi-6-front-hdr-dash-cam-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A329S 1CH 4K 60FPS Wi-Fi 6 HDR Dash Cam (viofo.com)",
+   "read": "2026-11-29",
+   "note": "storecheck search, in stock. The 3CH kit is labelled '4K 30FPS Front' at $519.99, so 60 fps applies to one or two cameras only."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Measured bitrate at 1440p 60 fps",
+   "value": "26.6 Mb/s",
+   "source": "https://dashcamtalk.com/forum/goto/post?id=605052",
+   "source_title": "VIOFO A119 Mini 2 - Test and Review RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "speedingcheetah, 2023-10-27: '2560x1440 60fps 26.6 Mb/s', daytime, no HDR. Firmware not stated."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Data per frame and bits per pixel at 1440p60",
+   "value": "0.443 Mb per frame; 0.120 bits per pixel",
+   "source": "https://dashcamtalk.com/forum/goto/post?id=605052",
+   "source_title": "VIOFO A119 Mini 2 - Test and Review RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "26.6 ÷ 60 = 0.443 Mb/frame; 26.6e6 ÷ (2560 × 1440 × 60 = 221.2e6) = 0.120 bpp. DashCamTalk's spec table lists 1440p30 at 30.0 Mb/s (https://dashcamtalk.com/viofo-a119-mini-2/), which is 1.0 Mb/frame."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Hours of 1440p60 on a 256 GB card",
+   "value": "about 21.4 h (11.97 GB/h)",
+   "source": "https://dashcamtalk.com/forum/goto/post?id=605052",
+   "source_title": "VIOFO A119 Mini 2 - Test and Review RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "26.6 × 3600 ÷ 8 ÷ 1000 = 11.97 GB/h; 256 ÷ 11.97 = 21.4 h."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "60 fps mode and HDR, plus store price",
+   "value": "2560 × 1440 at 60 fps, HDR only at 30 fps; $159.99",
+   "source": "https://www.viofo.com/products/viofo-a119-mini-2-voice-control-2k-60fps-5ghz-wifi-dash-camera-with-sony-starvis-2-image-sensor-hdr-super-night-sensibility",
+   "source_title": "VIOFO A119 MINI 2 Voice Control 2K 60fps Dash Camera (viofo.com)",
+   "read": "2026-11-29",
+   "note": "VIOFO's text: 'Resolution: 2K QHD 2560×1440 at 60fps (HDR at 30fps)'. The variant price is $159.99, although the page body says 'Priced at $119.99'. Use $159.99."
+  },
+  {
+   "product": "Garmin Dash Cam 57 / 67W",
+   "label": "60 fps mode",
+   "value": "1920 × 1080 at 60 fps, no HDR; 1440p only at 30 fps with HDR",
+   "source": "https://www8.garmin.com/manuals/webhelp/GUID-C4D79BA0-3BA1-4AD4-8E26-9B5A95FB9350/EN-US/GUID-1C6EAA03-B48B-42AF-811A-9B6C15799E23.html",
+   "source_title": "Garmin Dash Cam 47/57/67W Owner's Manual - Video Resolution Settings",
+   "read": "2026-11-29",
+   "note": "Garmin's manual. The 47 has no 60 fps mode. Pixel rate at 1080p60 = 124.4e6 px/s, 25% of the A329S's 497.7e6."
+  },
+  {
+   "product": "DDPAI N5 Pro",
+   "label": "Store price, N5 Pro Dual variant",
+   "value": "$179.00 (compare-at $279)",
+   "source": "https://store.ddpai.com/products/n5-pro-dash-cam",
+   "source_title": "N5 Pro (store.ddpai.com)",
+   "read": "2026-11-29",
+   "note": "storecheck product. The store's search card shows $259, which matches no variant. Variants are Dual $179, Dual + Hardwire $189, Dual 4G $209, Dual + Radar $209. The product page text was empty, so the 3K60 claim was not readable there."
+  }
+ ],
+ "unsourced": [
+  "DDPAI N5 Pro bitrate in its 3K 60 fps mode, and whether HDR and the rear camera stay on at 60 fps: the store page text was empty, and searching DashCamTalk turned up only Z60 Pro posts (3K60 without HDR, per forum users), not N5 Pro measurements.",
+  "Vantrue S1 Pro bitrate at 1440p 60 fps and whether HDR survives at 60: the Vantrue store text for the S1 Pro 1CH and 2CH lists no 60 fps mode or bitrate, and DashCamTalk search found no S1 Pro spec table.",
+  "Vantrue E360 bitrate in its 1440p + 1440p 60 fps mode: I did not reopen Notebookcheck within the call budget.",
+  "THINKWARE U3000 PRO bitrate in its 1440p 60 fps front mode: search found only the 4K30 figure (30 Mb/s, DashCamTalk snippet, page not opened), and nothing for 1440p60.",
+  "VIOFO's own A329S bitrate and recording-time table: viofo.com returned HTTP 429 to WebFetch, so the FAQ and the 2026 buyer's guide that ChatGPT cited were not read.",
+  "A329S 4K30 HDR bitrate measured on the A329S itself: the 65.5 Mb/s figure is from the original A329 (Vortex Radar, 2024)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.4305279000000002
+ }
+}

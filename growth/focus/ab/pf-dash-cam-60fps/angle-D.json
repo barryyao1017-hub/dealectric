@@ -1,0 +1,124 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the HDR mode on Sony STARVIS 2 sensors (DOL-HDR) builds each output frame from 2 or 3 sensor frames, which explains in the sensor's own terms why the same camera gives 60 fps or HDR but not both. Only VIOFO's FAQ says HDR forces 4K 30 fps 'to allow time for HDR processing', and Garmin's manual says HDR 'combines multiple exposure levels for each video frame'.",
+ "standout": 1,
+ "standout_why": "I compared against VIOFO's FAQ (cited in chat 1), Garmin's Dash Cam 47/57/67W manual page on video resolution (cited) and VIOFO's A329 launch blog (cited in chat 2). Between them they already say that HDR drops the A329S to 4K 30 fps 'to allow time for HDR processing', that 3-channel mode drops it to 4K 30 fps 'to allocate processing power', and that HDR 'combines multiple exposure levels for each video frame'. None of them says the merge happens at the sensor: e-con Systems says DOL-HDR 'uses 2 or 3 frames per frame time'. That makes the trade a property of every DOL-HDR STARVIS 2 camera, not one maker's firmware choice. This is the only new part, and it adds an explanation without changing who wins.",
+ "decides": "It confirms the map's pick rather than changing it. The VIOFO A329S is the only camera here with a maker-stated 4K 60 fps front mode, and only with HDR off and with no more than two cameras recording. Any 60 fps mode should be read as 'HDR off' unless the maker says otherwise. I could not find a statement from DDPAI (N5 Pro 3K 60 fps) or Vantrue (S1 Pro 1440p 60 fps) on whether HDR stays on at 60 fps, so the page should not claim it for our rows.",
+ "candidates": [
+  "VIOFO A329S",
+  "VIOFO A329",
+  "VIOFO A119 Mini 2",
+  "DDPAI N5 Pro",
+  "DDPAI Z60 Pro",
+  "Vantrue S1 Pro",
+  "Vantrue E360",
+  "Garmin Dash Cam 57",
+  "Garmin Dash Cam 67W",
+  "THINKWARE U3000 PRO"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "DOL-HDR exposures per output frame",
+   "value": "2 or 3 sensor frames per output frame ('uses 2 or 3 frames per frame time')",
+   "source": "https://www.e-consystems.com/blog/camera/technology/clear-hdr-vs-dol-hdr-which-hdr-technology-is-right-for-your-application/",
+   "source_title": "Clear HDR vs DOL HDR: Which HDR Technology is Right for Your Application? (e-con Systems, Prabu Kumar, 2026-01-23, updated 2026-02-19)",
+   "read": "2026-11-29",
+   "note": "e-con Systems is a camera-module maker, so this is a named engineering source, not Sony's own flyer. My inference, not their statement: if each HDR frame needs two sensor frames, a sensor running at 60 fps outputs 30 fps in HDR, which matches VIOFO's 4K 60 fps vs 4K 30 fps HDR modes. The article gives no frame-rate figure itself."
+  },
+  {
+   "product": "general",
+   "label": "Which STARVIS 2 sensors use DOL-HDR",
+   "value": "IMX675, IMX676 and IMX678 'feature HDR and DOL HDR technologies'",
+   "source": "https://www.e-consystems.com/blog/camera/technology/clear-hdr-vs-dol-hdr-which-hdr-technology-is-right-for-your-application/",
+   "source_title": "Clear HDR vs DOL HDR (e-con Systems)",
+   "read": "2026-11-29",
+   "note": "The A329/A329S front uses the IMX678 and the rear the IMX675 (VIOFO A329 blog). Vantrue S1 Pro Max and N4 Pro S fronts are IMX678 (our records)."
+  },
+  {
+   "product": "general",
+   "label": "The other HDR method and its motion trade-off",
+   "value": "Clear HDR (single exposure, dual gain) 'captures two pictures at once, and there will be no motion artifacts'. DOL HDR 'can introduce motion artifacts in moving scenes'.",
+   "source": "https://www.e-consystems.com/blog/camera/technology/clear-hdr-vs-dol-hdr-which-hdr-technology-is-right-for-your-application/",
+   "source_title": "Clear HDR vs DOL HDR (e-con Systems)",
+   "read": "2026-11-29",
+   "note": "No dash-cam maker I read says which HDR method its camera uses."
+  },
+  {
+   "product": "general",
+   "label": "IMX678 sensor full-resolution frame rate",
+   "value": "3840 × 2160 at 60 fps",
+   "source": "https://framos.com/de/produkte/sony-starvis-2-imx678aaqr1-c-25491",
+   "source_title": "FRAMOS: Sony STARVIS 2 IMX678AAQR1-C",
+   "read": "2026-11-29",
+   "note": "From a sensor distributor's product page, with no bit-depth breakdown and no HDR-mode frame rate. 60 fps is the sensor's ceiling at 4K, so a 4K HDR mode built from two readouts cannot exceed 30 fps (arithmetic)."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "4K 60 fps vs HDR (2CH and 1CH)",
+   "value": "Front 4K at 60 fps with HDR off. 'With HDR enabled, the front camera records at 4K 30fps to allow time for HDR processing.' The 1CH model records 4K 60 fps with HDR off or 4K 30 fps with HDR on.",
+   "source": "https://www.viofo.com/pages/faq",
+   "source_title": "FAQ | VIOFO",
+   "read": "2026-11-29",
+   "note": "Maker's own statement. The FAQ also says 'It doesn't support 4K 60fps with HDR'. The rear 'always records at 2K with HDR'. This page was cited in ChatGPT's first chat."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "Effect of recording 3 cameras",
+   "value": "In 3-channel mode the front records 4K 30 fps 'to allocate processing power'. '4K 60fps is only available when using two cameras.'",
+   "source": "https://www.viofo.com/pages/faq",
+   "source_title": "FAQ | VIOFO",
+   "read": "2026-11-29",
+   "note": "Second limit: the processor's budget per camera. In 2-channel mode 'the processor dedicates more resources to the front camera, enabling 4K at 60 frames per second'."
+  },
+  {
+   "product": "VIOFO A329",
+   "label": "Sensor, chipset and HDR mode",
+   "value": "Front Sony STARVIS 2 IMX678 1/1.8-inch 8 MP. Rear IMX675 1/2.8-inch 5 MP. 'Quad Core ARM Cortex A53 chipset'. HDR means switching to 4K 30 fps.",
+   "source": "https://www.viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/meet-viofo-a329-world-s-first-4k-60fps-dash-cam-with-extreme-clarity-and-pioneering-technology",
+   "source_title": "Meet VIOFO A329: World's First 4K 60FPS Dash Cam (VIOFO, 2024-10-31)",
+   "read": "2026-11-29",
+   "note": "The blog does not explain why HDR is limited to 30 fps and does not name the SoC."
+  },
+  {
+   "product": "Garmin Dash Cam 57 / 67W",
+   "label": "60 fps mode and HDR",
+   "value": "1920 × 1080 at 60 fps (no HDR listed). 1440p at 30 fps with HDR. 'HDR combines multiple exposure levels for each video frame.'",
+   "source": "https://www8.garmin.com/manuals/webhelp/GUID-C4D79BA0-3BA1-4AD4-8E26-9B5A95FB9350/EN-US/GUID-1C6EAA03-B48B-42AF-811A-9B6C15799E23.html",
+   "source_title": "Garmin Dash Cam 47/57/67W Owner's Manual: Video Resolution Settings",
+   "read": "2026-11-29",
+   "note": "This cited rival page already holds the general 'multiple exposures per frame' idea. Garmin lists the 1440p size as 2560 × 1400 px."
+  },
+  {
+   "product": "DDPAI N5 Pro",
+   "label": "Variant prices, DDPAI US store",
+   "value": "N5 Pro Dual $179.00; + Hardwire Kit $189.00; Dual 4G $209.00; + Radar Accessory (Radar + OBD & hardwire kit) $209.00",
+   "source": "https://store.ddpai.com/products/n5-pro-dash-cam",
+   "source_title": "N5 Pro | DDPAI store",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product. The store's description text was empty, so it gives no 3K 60 fps or HDR-at-60 statement. The search tool showed $259 for this listing, which does not match any variant; use the variant prices."
+  },
+  {
+   "product": "DDPAI Z60 Pro",
+   "label": "60 fps claim on a sibling DDPAI model",
+   "value": "'4K UHD Resolution 3K 60fps High-Frame Rate'; 'Dual Sony STARVIS & HDR'; $189.00",
+   "source": "https://store.ddpai.com/products/z60-pro-4k-dash-cam",
+   "source_title": "Z60 Pro | DDPAI store",
+   "read": "2026-11-29",
+   "note": "From the store's search-result text via storecheck.py search, which is DDPAI's own listing text. It does not say whether HDR stays on in the 3K 60 fps mode."
+  }
+ ],
+ "unsourced": [
+  "Sony's own IMX678 flyer (sony-semicon.com/files/62/flyer_security/IMX678-AAQR_AAQR1_Flyer.pdf) for the 10/12-bit frame-rate ceiling and the DOL-HDR frame rate at 3840 × 2160. The PDF is encrypted and WebFetch could not read it. The 1stvision copy was also encrypted, and local pdftotext needed approval I did not have.",
+  "Vantrue S1 Pro manual text on whether its 1440p 60 fps mode turns HDR off. cdn.vantruecam.com's PDF did not parse, manuals.plus returned 403, and Vantrue's store text has no 60 fps line.",
+  "DDPAI N5 Pro's 3K 60 fps mode and whether HDR is available in it. The store description is empty and the product page returned 429.",
+  "VIOFO A329S variant prices today. The product page returned 429, so I read no price; the map's $379.99 (1CH) and $459.99 (2CH) are not confirmed.",
+  "Which HDR method (DOL-HDR or Clear HDR) any dash-cam maker uses. No maker page I read names it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.4949314999999999
+ }
+}
