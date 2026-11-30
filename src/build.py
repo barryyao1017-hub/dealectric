@@ -2630,6 +2630,24 @@ def _today():
     return datetime.date.today().isoformat()
 
 
+def bf_season(today=None):
+    """'bf' through Black Friday, 'cm' from the day after through Cyber Monday, 'after' once both are over. The daily
+    rebuild moves every seasonal page's wording along with it (DLC-381)."""
+    today = today or _today()
+    return "bf" if today <= BF_DAY else ("cm" if today <= CM_DAY else "after")
+
+
+def bf_words():
+    """(what the deals are called, the shopper's worry in one question, the day sale phases are checked against, its label)."""
+    se = bf_season()
+    if se == "bf":
+        return "Black Friday 2026", "Will the code still work on the Black Friday price?", BF_DAY, "on Black Friday itself"
+    if se == "cm":
+        return ("Black Friday and Cyber Monday 2026", f"Will the code still work on Cyber Monday, {short_date(CM_DAY)}?", CM_DAY,
+                f"on Cyber Monday, {short_date(CM_DAY)}")
+    return "post-Cyber Monday 2026", "Did the price go back up after Cyber Monday?", _today(), "still running today"
+
+
 def bf_span(ph):
     s, e = ph.get("start"), ph.get("end")
     if s and e:
@@ -2741,7 +2759,7 @@ def bf_pct(x):
 def bf_deal_text(r, day=None):
     """'$X through this link (code C takes $Y, Z%, off the $P store price; tested daily in B's cart, last passed D)'."""
     p, c, s, after, date, pct = r
-    end = f"; runs until {c['expires']}" if c.get("expires") else ""
+    end = ((f"; ends Cyber Monday, {c['expires']}" if c["expires"] == CM_DAY else f"; runs until {c['expires']}") if c.get("expires") else "")
     return (f"{money(after)} through this link ({code_word(c, False)} {c['code']} takes {money(s)}, {bf_pct(pct)}, off the {money(p['price'])} store price; "
             f"{pass_clause(p, c, date)}{end}{perks_lower(p, c)})")
 
@@ -2749,7 +2767,7 @@ def bf_deal_text(r, day=None):
 def perks_lower(p, c):
     """perks_text as a clause: '; the buy link opens checkout with it already applied' or ''."""
     t = perks_text(p, c).strip().rstrip(".")
-    return "; " + t[0].lower() + t[1:] if t else ""
+    return "; " + (t[0].lower() + t[1:] if t.startswith("The ") else t) if t else ""   # a brand name keeps its capital
 
 
 def bf_table(rows, day=None):
@@ -2762,7 +2780,7 @@ def bf_table(rows, day=None):
             price = price_text(p) + stock_note(p) + f'<br><span class="small">verified {verified_on(p)}</span>'
             if c:
                 code = (f'<code>{html.escape(c["code"])}</code>, {money(s)} ({bf_pct(pct)})'
-                        + (f'<br><span class="small">ends {c["expires"]}</span>' if c.get("expires") else "")
+                        + (f'<br><span class="small">ends {c["expires"]}{" (Cyber Monday)" if c["expires"] == CM_DAY else ""}</span>' if c.get("expires") else "")
                         + ('<br><span class="small">applied by the buy link</span>' if applied_by_link(p, c) else ""))
                 aft = f'<strong>{money(after)}</strong><br><span class="small">cart test {date or "–"}</span>'
             else:
@@ -2786,12 +2804,13 @@ def bf_lead_pick(rows):
     return next((r for r in rows if r[1] and not is_amazon(r[0]) and in_stock(r[0]) and not preorder(r[0])), None)
 
 
-def bf_sale_summary(brands, limit=4):
-    """'ALLPOWERS: Black Friday Sale, Nov 13–Dec 1; Soundcore: ...' for the brands with a 2026 sale, plain text."""
+def bf_sale_summary(brands, limit=4, day=None):
+    """'ALLPOWERS: Black Friday Sale, Nov 13–Dec 1; Soundcore: ...' for the brands whose 2026 sale covers `day`
+    (Black Friday by default), plain text."""
     on_bf, other = [], []
     for b in brands:
         phs = bf_phases(b)
-        ph = next((x for x in phs if bf_covers(x, BF_DAY)), None)
+        ph = next((x for x in phs if bf_covers(x, day or BF_DAY)), None)
         if ph:
             on_bf.append(f"{b} {bf_span(ph)}" + (f" ({ph['headline']})" if ph.get("headline") else ""))
         elif phs:
@@ -2805,23 +2824,45 @@ BF_HOW = ("<h2>How these deals are checked</h2><p>Every code here was issued by 
           "still comes off on top. Sale dates are the ones the brand published (linked), read on the date shown. We never place an order, and the store's checkout has the final word.</p>")
 
 
+def bf_also_html(slugs, skip=None):
+    """A second deal named in a seasonal page's opening (bfcm.json "also": slugs picked by what shoppers bought on
+    Black Friday, DLC-381): ' Also confirmed at checkout: the QIDI Q2 at $426.55 through this link (...): <link>.'
+    Left out when the product is sold out, has no passing code, or already leads the page."""
+    out = ""
+    for slug in slugs or []:
+        p = BY_SLUG.get(slug)
+        if not p or is_amazon(p) or not in_stock(p) or (skip and p["slug"] == skip):
+            continue
+        c, s, after, date = best_offer(p)
+        if not c or not p["price"]:
+            continue
+        row = (p, c, s, after, date, s / p["price"])
+        out += (f' Also confirmed at checkout: the {html.escape(bf_name(p))}{html.escape(bfbp_stock(p))} at {html.escape(bf_deal_text(row))}: '
+                f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.')
+    return out
+
+
 def bfcm_group_page(g):
     prods = [p for p in PRODUCTS if p["category"] in g["categories"]]
     rows = bf_rows(prods)
     brands = list(dict.fromkeys(p["brand"] for p, *_ in rows if not is_amazon(p)))
     pick = bf_lead_pick(rows)
-    sales, nsale = bf_sale_summary(brands)
+    season, worry, sale_day, sale_label = bf_words()
+    sales, nsale = bf_sale_summary(brands, day=sale_day)
     noun = g["noun"]
     if pick:
         p = pick[0]
-        top = (f'Of the Black Friday 2026 {noun} deals we track, the biggest discount confirmed at checkout is the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
-               f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.')
+        head = (f"Black Friday and Cyber Monday 2026 are over. Of the {noun} deals still running" if bf_season() == "after"
+                else f"Of the {season} {noun} deals we track")
+        top = (f'{head}, the biggest discount confirmed at checkout is the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
+               f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.' + bf_also_html(g.get("also"), skip=p["slug"]))
     else:
         top = f"No {noun} code passed in a brand's cart on our last check."
     coded = sum(1 for r in rows if r[1])
-    when = (f" {nsale} of these {len(brands)} brands are running or have announced a Black Friday sale" + ("; on Black Friday itself: " + "; ".join(html.escape(x) for x in sales) if sales else "") + "." if nsale else
+    when = (f" {nsale} of these {len(brands)} brands " + ("still have a sale running" if bf_season() == "after" else "are running or have announced a Black Friday sale")
+            + (f"; {sale_label}: " + "; ".join(html.escape(x) for x in sales) if sales else "") + "." if nsale else
             f" None of these {len(brands)} brands had published 2026 Black Friday dates when we checked ({BFCM['checked']}).")
-    concern = (f" Will the code still work on the Black Friday price? Each morning's cart test runs at the store's live price, so the date beside each code is the last day it came off whatever the store charged.")
+    concern = (f" {worry} Each morning's cart test runs at the store's live price, so the date beside each code is the last day it came off whatever the store charged.")
     lead = f'<p class="lead"><strong>Short answer.</strong> {html.escape(top) if not pick else top}{concern}{when}</p>'
     amazon = [p for p in prods if is_amazon(p)]
     amz = (f'<p class="small">Sold on Amazon.com, where the Black Friday price shows on the Amazon page (Amazon lets a site quote its prices only from Amazon\'s own feed): '
@@ -2864,7 +2905,7 @@ def bf_brand_table(rows, day=None):
     for p, c, s, after, date, pct in rows:
         b = p["brand"]
         deal = (f'{html.escape(short_name(p))}: {money(p["price"])} → <strong>{money(after)}</strong> with <code>{html.escape(c["code"])}</code> ({bf_pct(pct)}, cart test {date})'
-                + (f'<br><span class="small">code ends {c["expires"]}</span>' if c.get("expires") else "")
+                + (f'<br><span class="small">code ends {c["expires"]}{" (Cyber Monday)" if c["expires"] == CM_DAY else ""}</span>' if c.get("expires") else "")
                 if c else f'{html.escape(short_name(p))}: {price_text(p)}{stock_note(p)}, no code applies')
         sale = bf_cm_html(b) if day else bf_sale_html(b, short=True)
         out += (f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{deal}</td><td>{sale}</td>'
@@ -2880,14 +2921,26 @@ def bfcm_hub(cyber=False):
     allrows = [r for r in bf_rows([p for p in PRODUCTS if not is_amazon(p)], day) if r[1] and in_stock(r[0]) and not preorder(r[0])]
     top = sorted(allrows, key=lambda r: -r[5])[:12]
     pick = top[0] if top else None
+    # The opening names the largest saving in dollars before the largest percentage (DLC-381: on Black Friday the
+    # $1,200-$1,999 orders made most of the commission, and the percentage leader was a $82 accessory).
+    cash = max(allrows, key=lambda r: r[2], default=None)
+    def named(r):
+        return (f'the {html.escape(bf_name(r[0]))} at {html.escape(bf_deal_text(r))}: '
+                f'<a href="{go_link(r[0])}" rel="sponsored nofollow noopener">{go_link(r[0])}</a>')
+    biggest = ((f'The biggest saving in dollars: {named(cash)}. ' if cash and cash is not pick else "")
+               + (f'The biggest {"by percentage" if cash and cash is not pick else "discount"}: {named(pick)}. ' if pick else ""))
+    season, worry, sale_day, sale_label = bf_words()
+    over = bf_season() == "after"
     nbrands = len(rows)
     groups = "".join(f'<li><a href="/{g["slug"]}">{html.escape(g["h1"])}</a></li>' for g in BFCM["groups"])
     newb = bf_new_brands_html()
-    sales, nsale = bf_sale_summary([r[0]["brand"] for r in rows], limit=5)
+    sales, nsale = bf_sale_summary([r[0]["brand"] for r in rows], limit=5, day=sale_day)
     if cyber:
         cm_sales = [b for b in (r[0]["brand"] for r in rows) if any(bf_covers(ph, CM_DAY) or "cyber" in ph["name"].lower() for ph in bf_brand(b).get("phases", []))]
-        lead = (f'<p class="lead"><strong>Short answer.</strong> Of the Cyber Monday 2026 tech deals we track, {len(coded)} of the {nbrands} electronics brands we cover have a code that runs through Cyber Monday, Nov 30, 2026, and passed in the brand\'s own US cart. '
-                + (f'The biggest: the {html.escape(bf_name(pick[0]))} at {html.escape(bf_deal_text(pick))}: <a href="{go_link(pick[0])}" rel="sponsored nofollow noopener">{go_link(pick[0])}</a>. ' if pick else "")
+        lead = (f'<p class="lead"><strong>Short answer.</strong> '
+                + (f'Cyber Monday 2026 (Nov 30) is over; {len(coded)} of the {nbrands} electronics brands we cover still have a code that passed in the brand\'s own US cart on the date shown. ' if over else
+                   f'Of the Cyber Monday 2026 tech deals we track, {len(coded)} of the {nbrands} electronics brands we cover have a code that runs through Cyber Monday, Nov 30, 2026, and passed in the brand\'s own US cart. ')
+                + biggest
                 + (f'{len(cm_sales)} brands have sales dated to cover Cyber Monday: {html.escape(", ".join(cm_sales[:8]))}. ' if cm_sales else "No brand we cover had published Cyber Monday dates when we checked. ")
                 + 'Codes that end before Nov 30 are left out of this page, and each code\'s end date is shown.</p>')
         h1 = "Cyber Monday 2026 electronics deals: codes that still work on Nov 30"
@@ -2895,14 +2948,15 @@ def bfcm_hub(cyber=False):
         desc = f"Cyber Monday 2026 (Nov 30) deals from {len(coded)} electronics brands' official US stores: codes that run through Cyber Monday, tested daily in each brand's cart, with prices after the code."
     else:
         lead = (f'<p class="lead"><strong>Short answer.</strong> '
-                + (f'Of the Black Friday 2026 electronics and tech deals we track, the biggest discount confirmed at checkout is the {html.escape(bf_name(pick[0]))} at {html.escape(bf_deal_text(pick))}: <a href="{go_link(pick[0])}" rel="sponsored nofollow noopener">{go_link(pick[0])}</a>. ' if pick else "")
-                + 'Will a code still work on the Black Friday price? Each morning\'s cart test runs at the store\'s live price, so the date beside each code is the last day it came off whatever the store charged. '
+                + (("Black Friday and Cyber Monday 2026 are over, and these electronics and tech deals still passed at checkout. " if over else
+                    f"These {season} electronics and tech deals passed at checkout. ") + biggest if pick else "")
+                + f'{worry} Each morning\'s cart test runs at the store\'s live price, so the date beside each code is the last day it came off whatever the store charged. '
                 + f'{len(coded)} of the {nbrands} brands we cover have a code that passed in their own US store cart; '
-                + (f'{nsale} are running or have announced a Black Friday sale' + (', and these run on Black Friday itself: ' + html.escape("; ".join(sales)) if sales else "") + '.' if nsale else "")
+                + (f'{nsale} ' + ('still have a sale running' if over else 'are running or have announced a Black Friday sale') + (f', and these run {sale_label}: ' + html.escape("; ".join(sales)) if sales else "") + '.' if nsale else "")
                 + '</p>')
-        h1 = "Black Friday 2026 electronics deals, with codes tested in each brand's cart"
-        title = f"Black Friday 2026 Electronics Deals: Best Discount at {len(coded)} Brands, Codes Tested Daily"
-        desc = f"Black Friday 2026 deals from {nbrands} electronics brands' official US stores: each brand's best tested code, price after the code and its Black Friday sale dates."
+        h1 = "Black Friday and Cyber Monday 2026 electronics deals, with codes tested in each brand's cart"
+        title = f"Black Friday & Cyber Monday 2026 Electronics Deals: Best Discount at {len(coded)} Brands, Codes Tested Daily"
+        desc = f"Black Friday and Cyber Monday 2026 deals from {nbrands} electronics brands' official US stores: each brand's best tested code, price after the code and its sale dates."
     toptable = bf_table(top, day)
     body = f"""
 <p class="small"><a href="/discount-codes/">Discount codes</a> › {"Cyber Monday" if cyber else "Black Friday"} 2026</p>
@@ -2977,22 +3031,71 @@ def bfbp_how(r):
 def bfbp_stock(p):
     """stock_note without a pre-order ship date that has already passed (some records keep the launch date)."""
     if preorder(p):
-        when = p["preorder"].rsplit(",", 1)[0]
-        try:
-            d = datetime.datetime.strptime(p["preorder"], "%b %d, %Y").date()
-        except ValueError:
-            d = None
-        return f" (pre-order, ships {when})" if d and d >= datetime.date.today() else " (pre-order)"
+        when = p["preorder"]   # "Dec 28, 2026", "Jan 19, 2027 (200 W panels)", "late January 2027 (500 W panel)", "an unannounced date; ..."
+        m, d = re.match(r"[A-Z][a-z]{2} \d{1,2}, \d{4}", when), None
+        if m:
+            try:
+                d = datetime.datetime.strptime(m.group(0), "%b %d, %Y").date()
+            except ValueError:
+                pass
+        if "unannounced" in when or (d and d < datetime.date.today()):
+            return " (pre-order)"
+        return f" (pre-order, ships {when.replace(' (', ', ').replace(')', '')})"
     return "" if in_stock(p) else " (sold out)"
 
 
+def bfbp_live_row(p):
+    """The row for one product from the daily sweep's cart tests in coupons.json (DLC-381): the cart's price for one
+    unit, each published code's total on the product's latest test day, and the cheapest of them. Same shape as a row
+    of bfcm_brandpages.json, so the pages stay current without the separate brand-page cart run (whose Nov 17 rows
+    were still showing on Nov 29). The no-code total is used only when it was read on that same day."""
+    tests = [(c, t) for c in live_codes(p["brand"]) for t in c.get("tests", [])
+             if t.get("product") == p["slug"] and t.get("qty", 1) == 1 and t.get("subtotal") is not None]
+    if not tests:
+        return None
+    day = max(t["date"] for _, t in tests)
+    tests = [(c, t) for c, t in tests if t["date"] == day]
+    store = tests[0][1]["subtotal"]
+    auto = next((t["no_code_total"] for _, t in tests if t.get("no_code_total") is not None and t.get("no_code_date", day) == day), store)
+    passed = sorted((t["paid_total"], not is_exclusive(c), c["code"]) for c, t in tests if t.get("paid_total") is not None and t["paid_total"] < store - 0.004)
+    if passed and passed[0][0] < auto - 0.004:
+        best = {"how": "code", "code": passed[0][2], "pay": passed[0][0]}
+        others = [{"code": code, "pay": pay} for pay, _, code in passed[1:]]
+    else:
+        best = {"how": "auto" if auto < store - 0.004 else "none", "pay": auto}
+        others = [{"code": code, "pay": pay, "note": "no lower than the store's own price"} for pay, _, code in passed]
+    others += [{"code": c["code"], "pay": auto, "note": "not accepted"} for c, t in tests if t.get("paid_total") is None]
+    return {"slug": p["slug"], "store": store, "auto": auto, "best": best, "others": others, "tested": day}
+
+
 def bfbp_rows(spec):
+    """Every product of the page's brands (and categories): its row from the daily sweep when the sweep has tested it
+    at least as recently as the brand-page run, else the brand-page run's row."""
+    static = {r["slug"]: r for r in spec["rows"]}
     rows = []
-    for r in spec["rows"]:
-        p = BY_SLUG.get(r["slug"])
-        if p and not is_amazon(p):
+    for p in PRODUCTS:
+        if is_amazon(p) or p.get("price") is None or p["brand"] not in spec.get("brands", [p["brand"]]) \
+                or (spec.get("categories") and p["category"] not in spec["categories"]):
+            continue
+        live, old = bfbp_live_row(p), static.get(p["slug"])
+        r = live if live and (not old or live["tested"] >= old["tested"]) else old
+        if r:
             rows.append((p, r))
     return rows
+
+
+def bfbp_code(p, r):
+    """The coupon record behind a row's winning code, or None."""
+    return next((c for c in live_codes(p["brand"]) if r["best"]["how"] == "code" and c["code"] == r["best"]["code"]), None)
+
+
+def bfbp_named(p, r):
+    """'the X (pre-order, ships Jan 19) at $1,425 (store price $1,499.99) with code DEALECTRIC, confirmed in BLUETTI's
+    own US cart on Nov 29; BLUETTI issued it to Dealectric only; the buy link applies it for you at checkout: <link>'"""
+    c = bfbp_code(p, r)
+    return (f'the {html.escape(bf_name(p))}{html.escape(bfbp_stock(p))} at <strong>{money(r["best"]["pay"])}</strong> (store price {money(r["store"])}) '
+            f'with {bfbp_how(r)}, confirmed in {html.escape(p["brand"])}\'s own US cart on {short_date(r["tested"])}{html.escape(perks_lower(p, c)) if c else ""}: '
+            f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>')
 
 
 def bfbp_table(rows, brand_col=False):
@@ -3020,15 +3123,16 @@ def bfcm_brand_deal_page(spec):
     rows.sort(key=lambda pr: (not in_stock(pr[0]), -(pr[1]["store"] - pr[1]["best"]["pay"]) / pr[1]["store"]))
     live = [pr for pr in rows if in_stock(pr[0])]
     brands = list(dict.fromkeys(p["brand"] for p, _ in rows))
+    fresh = max((r["tested"] for _, r in rows), default="")
+    saving = lambda pr: (pr[1]["tested"] == fresh, not preorder(pr[0]), (pr[1]["store"] - pr[1]["best"]["pay"]) / pr[1]["store"])
     top = (next((pr for pr in live if pr[0]["slug"] == spec.get("lead_slug")), None)
-           or max(live, key=lambda pr: (pr[1]["store"] - pr[1]["best"]["pay"]) / pr[1]["store"], default=None))
+           or max(live, key=saving, default=None))   # the default lead ships now and was tested on the latest day
     tested = max((r["tested"] for _, r in rows), default=BF_BRANDPAGES.get("checked", ""))
     if top:
-        p, r = top
-        b = r["best"]
-        lead = (f'{spec["lead_head"]} the {html.escape(bf_name(p))} at <strong>{money(b["pay"])}</strong> (store price {money(r["store"])}) '
-                f'with {bfbp_how(r)}, confirmed in {html.escape(p["brand"])}\'s own US cart on {short_date(r["tested"])}: '
-                f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.')
+        lead = f'{spec["lead_head"]} {bfbp_named(*top)}.'
+        for pr in live:   # second and third deals named in the opening (spec "also")
+            if pr[0]["slug"] in spec.get("also", []) and pr is not top:
+                lead += f' Also: {bfbp_named(*pr)}.'
     else:
         lead = "No product passed a cart test on our last check."
     sales = "; ".join(f"{html.escape(b)}: {bf_sale_html(b, short=True)}" for b in brands)
