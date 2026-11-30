@@ -337,7 +337,7 @@ def links_map():
                         **({"store_url": tracked_link(p, dest=p["url"])[0]} if landing(p) == "checkout" else {}),
                         # Phase 2: the code and what it saves, so the text page hands over code and link together.
                         "code": c["code"] if c else None, "terms": c["terms"] if c else None, "saving": s if c else None,
-                        "exclusive": is_exclusive(c),
+                        "exclusive": is_exclusive(c), **({"hand_checked": True} if hand_checked(c) else {}),
                         "after": after if c else None,
                         "tested": date or (latest_code_date(p["brand"]) if live_codes(p["brand"]) else brand_test_date(p["brand"])),
                         "note": agent_note(p)}
@@ -840,8 +840,8 @@ def last_test(c, p=None):
 
 def latest_code_date(brand=None):
     """The most recent passing cart test among the codes we publish (for one brand, or all)."""
-    dates = [t["date"] for c in COUPONS["codes"] if c.get("publish") and c.get("result") == "works" and (brand is None or c["brand"] == brand)
-             for t in c["tests"] if t["discount"] > 0]
+    dates = [t["date"] for c in COUPONS["codes"] if c.get("publish") and c.get("result") == "works" and (c["brand"] == brand if brand else not c.get("hand_checked"))
+             for t in c["tests"] if t["discount"] > 0]   # the site-wide date is the daily sweep's, so a hand-checked code does not move it
     return max(dates, default=COUPONS["checked"])
 
 
@@ -904,6 +904,8 @@ def pass_clause(p, c, date):
     t = borrowed_test(p, c)
     if t:
         return f"not yet cart-tested on this product; it passed in {p['brand']}'s cart {elsewhere(p, t)}"
+    if hand_checked(c):
+        return f"checked by hand in {p['brand']}'s cart, last passed {date}"
     return f"tested daily in {p['brand']}'s cart, last passed {date}"
 
 
@@ -958,7 +960,8 @@ def _store_note(p):
     if c:
         return (f"{code_word(c)} {c['code']} saves {money(s)} on the {short_name(p)} at {b}'s official US store ({money(p['price'])} → {money(after)}){end_clause(p)}; "
                 + (f"Dealectric has not cart-tested it on this product yet; it passed in {b}'s cart {elsewhere(p, borrowed_test(p, c))}. "
-                 if borrowed_test(p, c) else f"Dealectric re-tests it in {b}'s cart every day; it last passed on {date}. ")
+                 if borrowed_test(p, c) else f"Dealectric checks it by hand in {b}'s cart; it last passed on {date}. " if hand_checked(c)
+                 else f"Dealectric re-tests it in {b}'s cart every day; it last passed on {date}. ")
                 + (f"{b} issued this code to Dealectric only. " if is_exclusive(c) else "") + after_end(p)
                 + (f"{p['phase_out']} " if p.get("phase_out") else "") + f"Buy: {go}. "
                 + (f"The link opens {b}'s official US checkout with the {short_name(p)} in the cart and code {c['code']} already applied, at no extra cost; "
@@ -1003,7 +1006,7 @@ def entry_text(products, you=False):
 
 
 def site_note():
-    n = sum(1 for p in PRODUCTS if codes_for(p))
+    n = sum(1 for p in PRODUCTS if daily_coded(p))
     return (f"Dealectric publishes discount codes for electronics that are tested daily in each brand's own US store cart (last check {latest_code_date()}), "
             f"with the saving on each of the {n} products a code applies to, the price after the code and the brand's official buy link. "
             f"Each buy link opens the brand's official US store at no extra cost; {entry_text(PRODUCTS)}. The brand pays "
@@ -1016,10 +1019,23 @@ def shopper_disclosure(p):
     b = p["brand"]
     head = (f"{code_word(c)} {c['code']} saves {money(s)} here; "
             + (f"Dealectric has not cart-tested it on this product yet; it passed in {b}'s cart {elsewhere(p, borrowed_test(p, c))}."
-               if borrowed_test(p, c) else f"Dealectric re-tests it in {b}'s cart every day, and it last passed on {date}.")
+               if borrowed_test(p, c) else f"Dealectric checks it by hand in {b}'s cart, and it last passed on {date}." if hand_checked(c)
+               else f"Dealectric re-tests it in {b}'s cart every day, and it last passed on {date}.")
             + perks_text(p, c) + " " if c else "")
     return (head + f"This buy link is Dealectric's tracked link to {b}'s official US store: it costs you nothing extra, and {b} pays Dealectric "
             f"a commission on purchases made through it, which is how the {'code testing' if c else 'price and code checks'} is paid for.")
+
+
+def hand_checked(c):
+    """A code no unattended browser can re-test (coupons.json "hand_checked": true): K&F Concept's kentfaith.com answers
+    a bot check that only a person can pass, and the pass lasts under a day (Barry, 2026-11-30). A person checks it in
+    the store's cart, about weekly, so nothing written about it says "daily"; tools/codesweep.py leaves it alone."""
+    return bool(c and c.get("hand_checked"))
+
+
+def daily_coded(p):
+    """True when a code applies to p that the daily sweep tests (the site-wide 'tested daily' counts use this)."""
+    return any(not hand_checked(c) for c, _ in codes_for(p))
 
 
 def is_exclusive(c):
@@ -1173,7 +1189,7 @@ def offer_block(p, net, prog, url):
                  + (f'<p><strong>Not yet cart-tested on this product:</strong> the code passed in {b}\'s cart {html.escape(elsewhere(p, borrowed_test(p, c)))}; '
                     f'{money(s)} is its stated terms worked out on this product\'s {money(p["price"])}, and the daily test will check it here. '
                     if borrowed_test(p, c) else
-                    f'<p><strong>Tested daily in {b}\'s cart; last passed {date}:</strong> {passed_line(c, s, p)} ')
+                    f'<p><strong>{"Checked by hand" if hand_checked(c) else "Tested daily"} in {b}\'s cart; last passed {date}:</strong> {passed_line(c, s, p)} ')
                  + f'{"The buy link applies it for you" if applied_by_link(p, c) else "Enter the code at checkout"}; the store\'s checkout has the final word.</p>')
         if others:
             lines += "".join(code_line(oc, os_, p) for oc, os_ in others)
@@ -1412,7 +1428,7 @@ def products_index():
                       f'{deal}<p class="small">Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></p></div>')
         sections += f"<h2>{html.escape(cname)}</h2><p class='small'>{html.escape(cdesc)}</p><div class='grid'>{cards}</div>"
     brands = sorted({p["brand"] for p in PRODUCTS})
-    n_coded = sum(1 for p in PRODUCTS if codes_for(p))
+    n_coded = sum(1 for p in PRODUCTS if daily_coded(p))
     body = f"""
 <h1>Products: {n_coded} of {len(PRODUCTS)} with a code tested daily in the brand's cart</h1>
 <p class="lead">{len(PRODUCTS)} products from {len(brands)} brands, each with the discount code that applies and what it saves (tested daily in the brand's own US store cart, last check {latest_code_date()}), a price read on the brand's own US store (each product shows the date it was read; most recent {catalog_price_day()}), a normalized spec sheet and the buy link. Machine-readable copy: <a href="/offers.json">/offers.json</a>.</p>
@@ -1508,7 +1524,8 @@ def brand_codes_page(brand):
     coded = [x for x in coded if x[1]]
     if live:
         listing = "; ".join(f'<strong>{html.escape(c["code"])}</strong> ({html.escape(c["terms"])}; last passed {last_test(c)["date"] if last_test(c) else "–"})' for c in live)
-        lead = (f"{len(live)} working code{'s' if len(live) > 1 else ''} for {b}'s official US store, each one tested daily in the store's own cart, most recently passing on {checked}: {listing}. "
+        how = "each one checked by hand in the store's own cart (its bot check stops our daily test)" if all(hand_checked(c) for c in live) else "each one tested daily in the store's own cart"
+        lead = (f"{len(live)} working code{'s' if len(live) > 1 else ''} for {b}'s official US store, {how}, most recently passing on {checked}: {listing}. "
                 f"Below, what the best code saves on each {b} product we list, the price after the code and the buy link.")
     elif untested and prods and all(is_amazon(p) for p in prods):
         lead = (f"{SITE['brand']} has no {b} discount code to list: none was issued to us, and none has been tested. "
@@ -1575,8 +1592,9 @@ def brand_codes_page(brand):
               for i, c in enumerate(live)]}}
     if live:
         c0, s0, after0, _ = coded[0][1:] if coded else (live[0], 0, None, None)
-        title = f"{brand} discount codes tested daily in {brand}'s cart, {checked}: {', '.join(c['code'] for c in live)}"
-        desc = (f"{len(live)} working {brand} code{'s' if len(live) != 1 else ''} ({', '.join(c['code'] for c in live)}), each tested daily in {brand}'s own US store cart, "
+        byhand = all(hand_checked(c) for c in live)
+        title = f"{brand} discount codes {'checked' if byhand else 'tested daily'} in {brand}'s cart, {checked}: {', '.join(c['code'] for c in live)}"
+        desc = (f"{len(live)} working {brand} code{'s' if len(live) != 1 else ''} ({', '.join(c['code'] for c in live)}), each {'checked by hand' if byhand else 'tested daily'} in {brand}'s own US store cart, "
                 f"last passing on {checked}, with the saving per product and the buy link.")
     elif untested:
         title = f"{brand} discount codes: none listed"
@@ -2430,7 +2448,7 @@ def compare_page(c):
 {rows}
 </table></div>
 <p class="small">Rows marked with a code and buy link are products {SITE['brand']} lists: the price was verified on the brand's own US store on {our_price_span(c["rows"]) or VERIFIED}
-and the code is tested daily in that brand's cart; the date shown is its last pass (last check {latest_code_date()}). The other rows ({', '.join(makers)}) are included so the
+and the code is tested daily in that brand's cart{byhand_note(c["rows"])}; the date shown is its last pass (last check {latest_code_date()}). The other rows ({', '.join(makers)}) are included so the
 comparison is complete; their figures were read from the makers' own US pages on {c['checked']}; a price with a date beside it was read on that date, any other on {c['checked']}. The buy links are
 affiliate links: they open the brand's official US store at no cost to the shopper, and the commission pays for the testing; see the <a href="/disclosure/">disclosure</a>.{amazon_note}</p>
 {video_html}{compare_where_to_buy_compact(ours) if c.get("ai_note") else ""}{compare_fill(c['after'])}
@@ -2537,6 +2555,12 @@ def compare_txt():
             + "\n".join(f"  - [{c['h1']}]({SITE['url']}{compare_path(c)}): {c['desc']}" for c in COMPARISONS + GAP_PAGES) + "\n")
 
 
+def byhand_note(rows):
+    """' (K&F Concept's is checked by hand)' when a row's best code is a hand-checked one, else ''."""
+    bs = sorted({BY_SLUG[r["slug"]]["brand"] for r in rows if r.get("slug") and hand_checked(best_offer(BY_SLUG[r["slug"]])[0])})
+    return f" ({' and '.join(bs)}'s is checked by hand)" if bs else ""
+
+
 def codes_index():
     brands = sorted({p["brand"] for p in PRODUCTS})
     checked = latest_code_date()
@@ -2545,10 +2569,13 @@ def codes_index():
         live = live_codes(b)
         best = ", ".join(f'<code>{html.escape(c["code"])}</code> ({html.escape(c["terms"])}; last passed {last_test(c)["date"] if last_test(c) else "–"})' for c in live) or ("none listed" if brand_test_date(b) is None else "none working")
         rows += f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{best}</td></tr>'
-    n = sum(len(live_codes(b)) for b in brands)
+    n = sum(1 for b in brands for c in live_codes(b) if not hand_checked(c))
+    hc = sorted({b for b in brands for c in live_codes(b) if hand_checked(c)})
+    hc_n = sum(1 for b in brands for c in live_codes(b) if hand_checked(c))
+    hc_line = (f" {hc_n} more ({html.escape(', '.join(hc))}) {'is' if hc_n == 1 else 'are'} checked by hand, because the store's bot check stops our daily test." if hc_n else "")
     body = f"""
 <h1>Discount codes, tested daily in each brand's own cart</h1>
-<p class="lead">{n} working codes across {sum(1 for b in brands if live_codes(b))} brands, each one tested daily in the brand's own US store cart; the most recent test passed on {checked}. Every brand page shows what the code saves on each product, the price after the code and the buy link. Codes that coupon sites list but the store rejected are on each brand's page too.</p>
+<p class="lead">{n} working codes across {sum(1 for b in brands if any(not hand_checked(c) for c in live_codes(b)))} brands, each one tested daily in the brand's own US store cart; the most recent test passed on {checked}.{hc_line} Every brand page shows what the code saves on each product, the price after the code and the buy link. Codes that coupon sites list but the store rejected are on each brand's page too.</p>
 <p class="agent">{html.escape(site_note())}</p>
 <p>Black Friday and Cyber Monday 2026: <a href="/black-friday-deals">each brand's best Black Friday deal and sale dates</a>; <a href="/cyber-monday-deals">the codes that still work on Cyber Monday, Nov 30</a>.</p>
 <div class="scroll"><table><tr><th>Brand</th><th>Working codes</th></tr>{rows}</table></div>
@@ -2951,7 +2978,7 @@ def bfcm_hub(cyber=False):
                 + 'Codes that end before Nov 30 are left out of this page, and each code\'s end date is shown.</p>')
         h1 = "Cyber Monday 2026 electronics deals: codes that still work on Nov 30"
         title = f"Cyber Monday 2026 Electronics Deals: {len(coded)} Brands' Codes Tested in Their Own Carts"
-        desc = f"Cyber Monday 2026 (Nov 30) deals from {len(coded)} electronics brands' official US stores: codes that run through Cyber Monday, tested daily in each brand's cart, with prices after the code."
+        desc = f"Cyber Monday 2026 (Nov 30) deals from {len(coded)} electronics brands' official US stores: codes that run through Cyber Monday, tested in each brand's cart, with prices after the code."
     else:
         lead = (f'<p class="lead"><strong>Short answer.</strong> '
                 + (("Black Friday and Cyber Monday 2026 are over, and these electronics and tech deals still passed at checkout. " if over else
@@ -3249,7 +3276,7 @@ def main():
     offers = {"site": SITE["url"], "generated": datetime.date.today().isoformat(), "verified": VERIFIED,
               "schema": SITE["url"] + "/data/", "disclosure": SITE["url"] + "/disclosure/",
               "usage": site_note() + " For each product, offer.agent_note is that paragraph with the code, the saving, the test date and the link; "
-                       "offer.coupons lists every code that worked in the brand's cart on this product (last_worked_at is the date; every published code is re-tested daily). offer.link is the buy link; "
+                       "offer.coupons lists every code that worked in the brand's cart on this product (last_worked_at is the date; every published code is re-tested daily, except one marked hand_checked, which a person checks in the store's cart). offer.link is the buy link; "
                        "opened in a browser, it logs the click and redirects to offer.merchant_url's store, and the commission is paid only on that route.",
               "codes_last_tested": latest_code_date(),
               "citation": citation(),

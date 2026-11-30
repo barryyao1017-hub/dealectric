@@ -85,6 +85,19 @@ passed <date>": the claim is daily testing, and the date is the evidence. Never 
 
 By hand: `python3.12 tools/codesweep.py --dry-run` lists the checks; `--no-push` checks, merges and rebuilds only.
 
+### Codes checked by hand (`"hand_checked": true`, since 2026-11-30, Barry)
+
+K&F Concept's US store, kentfaith.com, answers every unattended browser (the sweep's Agent Chrome tab included) with a
+"Verifying your connection" bot check that only a person can pass, and the pass lasts under a day. Its codes are
+therefore checked by hand, about once a week: Barry passes the check in the built-in browser pane, then the cart test
+runs from that page (OpenCart: POST `index.php?route=checkout/cart/add` with `product_id`, then
+`route=extension/total/coupon/coupon` with `coupon`; the control code first; read `route=checkout/cart`; empty the
+cart afterwards; never check out). A code with `"hand_checked": true` in `src/coupons.json` is skipped by the sweep,
+and the site says "checked by hand in K&F Concept's cart, last passed <date>" for it, never "tested daily"; such codes
+are left out of the site-wide "tested daily" counts and the site-wide last-check date. Give every hand-checked code an
+`expires` date (Awin's promotions list has it), because nothing notices early when one dies. The codes run on
+kentfaith.com only; kfconcept.com rejects them.
+
 ## Product links: the daily link check (DLC-35)
 
 After the cart checks and before it publishes, the sweep runs `tools/linkcheck.py` in its own process (15 min timeout;

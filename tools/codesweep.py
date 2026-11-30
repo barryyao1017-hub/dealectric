@@ -237,7 +237,8 @@ def browser_ok() -> str | None:
 def live_published(codes: list[dict], today: str) -> list[dict]:
     """Published codes to re-test, plus "pending" ones (network- or brand-issued codes added untested, 2026-11-06, DLC-192):
     the site shows a pending code nowhere; its first sweep with an answer makes it works (shown) or rejected."""
-    return [c for c in codes if c.get("publish") and c.get("result") in ("works", "pending") and not (c.get("expires") and c["expires"] < today)]
+    return [c for c in codes if c.get("publish") and c.get("result") in ("works", "pending") and not (c.get("expires") and c["expires"] < today)
+            and not c.get("hand_checked")]   # a store only a person can get into (K&F Concept, 2026-11-30): checked by hand, never by the sweep
 
 
 def in_scope(c: dict, p: dict) -> bool:
