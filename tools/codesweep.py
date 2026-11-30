@@ -403,8 +403,11 @@ def retry_after_s(v) -> float | None:
         return None
 
 
-def sweep(checks: list[dict], out: Path) -> list[dict]:
+def sweep(checks: list[dict], out: Path, control: "bool | set[str]" = True) -> list[dict]:
     """Run every check, stores interleaved, with each store's own pacing (see GAP_PER_STORE and below).
+
+    control: True runs the made-up control code first on every store (the daily sweep); a set of cart hosts runs it on
+    those stores only (tools/storecheck runs it when a store is new and once a month, not daily).
 
     Every planned check ends as exactly one row: answered (applicable true/false), inconclusive (the store could not
     put the item in the cart), or unanswered (429s or errors until it gave up). Only answered rows count in merge()."""
@@ -416,7 +419,8 @@ def sweep(checks: list[dict], out: Path) -> list[dict]:
     queue: dict[str, list[dict]] = {}
     for origin, items in by_store.items():
         first = items[0]
-        queue[origin] = [{**first, "code": CONTROL, "qty": 1, "control": True}] + items
+        with_control = control is True or (bool(control) and urlsplit(origin).netloc in control)
+        queue[origin] = ([{**first, "code": CONTROL, "qty": 1, "control": True}] if with_control else []) + items
     plain = {o for o in queue if urlsplit(o).netloc in PLAIN_HTTP}
     t0, m0 = time.time(), time.monotonic()
 

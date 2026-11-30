@@ -50,6 +50,8 @@ Every new product and every new code goes through both checks before its page sh
 
 ## Re-checking: the daily sweep (since 2026-10-22, DLC-46)
 
+**Since 2026-11-30 the cart checks run inside the daily store check (`growth/storecheck/README.md`), which orders them, records the answers and leaves retiring a code to its agent; the 06:37 launchd sweep is paused. The pacing and cart mechanics below still hold.**
+
 `tools/codesweep.py` re-tests every published code on every catalog product it applies to, every day, through the
 agent's Chrome (a tab on each store, cart calls from the page's own context, so the store sees a normal browser
 session; Soundcore's tab opens on `https://us.soundcore.com/cart.js`, a JSON URL that is not sent on to the non-Shopify

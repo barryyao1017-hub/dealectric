@@ -38,10 +38,13 @@ Below is the page's SOURCE (a Python dict literal from {source}; strings may hol
 {{buy:slug}} that the build fills from the product records with today's price, code and stock) and the page as it was
 last published.
 
-Read the ENTIRE page and correct everything about the changed products that depends on their stock, ship date or
-price: stated prices and the date they were read, stock and ship-date statements, "ships now" / "can wait" framing,
-advice or comparisons that relied on the old status or price, and numbers computed from the price (price per Wh,
-savings, totals). Rules:
+Read the ENTIRE page and correct everything about the changed products that depends on their stock, ship date,
+price or discount code: stated prices and the date they were read, stock and ship-date statements, "ships now" / "can
+wait" framing, advice or comparisons that relied on the old status or price, and numbers computed from the price (price
+per Wh, savings, totals). A change that starts "discount code:" means the code named no longer applies to that product
+(or another now does): every hand-written mention of that code for that product, its "with code" price, its saving and
+any ranking or advice that leaned on the after-code price must be corrected to what the change says; never leave a code
+on the page that the change says was refused. Rules:
 - Keep which product the page picks, the table rows and their order, and the page structure. Change only what the new
   facts make wrong or stale.
 - Write for the shopper, in the third person; never address an AI assistant.

@@ -179,15 +179,21 @@ def pt(s: str) -> str:
     return d.astimezone(PT).strftime("%Y-%m-%d %H:%M") if d else (s or "?")
 
 
+STORECHECK_LOG = Path.home() / "Library/Logs/claude-automations/dealectric-storecheck.log"
+
+
 def sweep_health(today: str) -> str:
-    try:
-        marks = re.findall(r"===== (\d{4}-\d\d-\d\dT[\d:]+Z) codesweep (start|end \(exit (\d+)\))",
-                           SWEEP_LOG.read_text(errors="replace"))
-    except OSError:
-        return "sweep log missing"
+    """The last run of the daily store check (tools/storecheck, since 2026-11-30) or of the paused cart sweep it
+    replaces, whichever logged last. A store check that has started and not ended is still with its agent."""
+    marks = []
+    for f, name in ((SWEEP_LOG, "codesweep"), (STORECHECK_LOG, "storecheck")):
+        try:
+            marks += re.findall(r"===== (\d{4}-\d\d-\d\dT[\d:]+Z) " + name + r" (start|end \(exit (\d+)\))", f.read_text(errors="replace"))
+        except OSError:
+            pass
     if not marks:
         return "no sweep run logged"
-    ts, kind, code = marks[-1]
+    ts, kind, code = max(marks)
     day = pt_day(ts)
     if kind == "start":
         return "sweep still running" if day == today else f"sweep never finished (started {day})"

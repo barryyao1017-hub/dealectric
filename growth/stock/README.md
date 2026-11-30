@@ -1,5 +1,7 @@
 # Daily catalog upkeep (all brands)
 
+**Since 2026-11-30 the upkeep's steps run inside the daily store check (`growth/storecheck/README.md`); the separate 10:04 task is paused. What follows describes those steps and still holds.**
+
 Barry, 2026-11-27: the ALLPOWERS/BLUETTI stock fix (DLC-358, 2026-11-26) as a routine for every brand. It keeps three
 things true on every page: each product's stock state, ship date and price; everything a page says that depends on
 them; and, for a product shoppers can't get soon, one researched alternative that ships now.
