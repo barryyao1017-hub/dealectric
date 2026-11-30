@@ -2633,7 +2633,7 @@ def _today():
 
 def bf_season(today=None):
     """'bf' through Black Friday, 'cm' from the day after through Cyber Monday, 'after' once both are over. The daily
-    rebuild moves every seasonal page's wording along with it (DLC-381)."""
+    rebuild moves every seasonal page's wording along with it (DLC-395)."""
     today = today or _today()
     return "bf" if today <= BF_DAY else ("cm" if today <= CM_DAY else "after")
 
@@ -2827,7 +2827,7 @@ BF_HOW = ("<h2>How these deals are checked</h2><p>Every code here was issued by 
 
 def bf_also_html(slugs, skip=None):
     """A second deal named in a seasonal page's opening (bfcm.json "also": slugs picked by what shoppers bought on
-    Black Friday, DLC-381): ' Also confirmed at checkout: the QIDI Q2 at $426.55 through this link (...): <link>.'
+    Black Friday, DLC-395): ' Also confirmed at checkout: the QIDI Q2 at $426.55 through this link (...): <link>.'
     Left out when the product is sold out, has no passing code, or already leads the page."""
     out = ""
     for slug in slugs or []:
@@ -2922,7 +2922,7 @@ def bfcm_hub(cyber=False):
     allrows = [r for r in bf_rows([p for p in PRODUCTS if not is_amazon(p)], day) if r[1] and in_stock(r[0]) and not preorder(r[0])]
     top = sorted(allrows, key=lambda r: -r[5])[:12]
     pick = top[0] if top else None
-    # The opening names the largest saving in dollars before the largest percentage (DLC-381: on Black Friday the
+    # The opening names the largest saving in dollars before the largest percentage (DLC-395: on Black Friday the
     # $1,200-$1,999 orders made most of the commission, and the percentage leader was a $82 accessory).
     cash = max(allrows, key=lambda r: r[2], default=None)
     def named(r):
@@ -3046,7 +3046,7 @@ def bfbp_stock(p):
 
 
 def bfbp_live_row(p):
-    """The row for one product from the daily sweep's cart tests in coupons.json (DLC-381): the cart's price for one
+    """The row for one product from the daily sweep's cart tests in coupons.json (DLC-395): the cart's price for one
     unit, each published code's total on the product's latest test day, and the cheapest of them. Same shape as a row
     of bfcm_brandpages.json, so the pages stay current without the separate brand-page cart run (whose Nov 17 rows
     were still showing on Nov 29). The no-code total is used only when it was read on that same day."""
