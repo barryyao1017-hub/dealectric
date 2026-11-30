@@ -328,18 +328,27 @@ def plain_check(host: str, handle: str, want: int | None, code: str, qty: int, v
     return cart_answer(cart, code, v["title"], v["available"])
 
 
+# Stores whose address in products.py redirects, and where the cart then answered in the tab: record host -> landed host.
+LANDED: dict[str, str] = {}
+
+
 def run_check(tab: "Tab | None", host: str, handle: str, want: int | None, code: str, qty: int, variants: dict) -> dict:
     if tab is None or host in PLAIN_HTTP:
         return plain_check(host, handle, want, code, qty, variants)
-    # A store that moves the tab off its cart host would make the relative fetches below hit the wrong host.
-    origin = tab.eval("location.origin")
-    if origin != f"https://{host}":
-        return plain_check(host, handle, want, code, qty, variants)
+    # A store whose address redirects (www.iaohi.com -> iaohi.com, www.esrgear.com -> www.esrtech.com) lands the tab,
+    # and every shopper, on another host, and the cart lives there: the check runs in the tab on that host (the fetches
+    # below are relative). Until 2026-11-29 such a store went to plain HTTP on the record's host, which Shopify answers
+    # with a 429 on every call, so eight stores (57 checks a day) had gone unanswered for two to four weeks (DLC-392).
+    # Plain HTTP is kept only for a landed host that does not have the product (a non-Shopify front end, as Soundcore's).
+    landed = urlsplit(tab.eval("location.origin")).netloc
+    if not landed:   # about:blank or Chrome's error page: the sweep reopens the tab and tries again
+        raise RuntimeError("the store's tab is not on a page")
+    moved = landed != host
     cached = variants.get((host, handle, want))
     if cached and not cached.get("available"):
         return {"soldout": True, "error": "sold out (no available variant)", "product": cached.get("title"),
                 "variant_available": False, "network": False}
-    tab.fresh_cart(host)
+    tab.fresh_cart(landed)
     js = (CHECK_JS.replace("HANDLE", urllib.parse.quote(handle)).replace("QTY", str(int(qty))).replace("PAUSE", str(REQ_PAUSE_MS))
           .replace("FETCH_MS", str(FETCH_TIMEOUT_MS)).replace("PICK", json.dumps(want))
           .replace("CODE", json.dumps(code)).replace("VARIANT", json.dumps(cached)))   # CODE and VARIANT last: they hold store text
@@ -348,6 +357,12 @@ def run_check(tab: "Tab | None", host: str, handle: str, want: int | None, code:
         return {"error": f"no result ({r!r})"[:300], "transient": True}
     if r.get("variant"):
         variants[(host, handle, want)] = r.pop("variant")
+    if moved and LANDED.get(host) != landed:
+        if str(r.get("error") or "").startswith("product 404"):   # the landed host is not this store's cart
+            return plain_check(host, handle, want, code, qty, variants)
+        if not r.get("error"):
+            LANDED[host] = landed
+            log(f"{host}: the store sends its visitors to {landed}; its checks run there")
     if r.get("error"):
         return r
     return cart_answer(r["cart"], code, r["product"], r["variant_available"])
