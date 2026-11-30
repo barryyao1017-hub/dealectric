@@ -102,7 +102,12 @@ CART_HOST = {"www.soundcore.com": "us.soundcore.com"}
 # Python. Every failing run had made its first Soundcore call seconds after the agent's Chrome loaded the other Shopify
 # stores and ran their cart calls from the same IP. So the plain-HTTP stores now go first and alone: no store tab opens
 # until their queues are done or PLAIN_HEAD_START has passed (a hypothesis to confirm in the 10-27 log, not a proven cause).
-PLAIN_HTTP = {"us.soundcore.com"}
+# 2026-11-30 (DLC-392 follow-up): that plain-HTTP first call 429'd on every run from 11-26 to 11-29 too, while a tab
+# parked on https://us.soundcore.com/cart.js (a JSON URL, so no redirect to www.soundcore.com) answered the product
+# and cart calls with 200s. Soundcore's checks now run in such a tab; PLAIN_HTTP stays as the mechanism, empty.
+PLAIN_HTTP: set[str] = set()
+# The path a store's tab opens on, when the store's home page would send the tab away from its cart host.
+TAB_PATH = {"us.soundcore.com": "/cart.js"}
 BY_SLUG = {p["slug"]: p for p in PRODUCTS}
 
 # Five cart calls per check (the product lookup only on a product's first check; its variant is cached), a short pause
@@ -466,7 +471,7 @@ def sweep(checks: list[dict], out: Path) -> list[dict]:
                 s0 = asleep()
                 try:
                     if origin not in tabs:
-                        tabs[origin] = None if origin in plain else Tab(origin + "/")
+                        tabs[origin] = None if origin in plain else Tab(origin + TAB_PATH.get(urlsplit(origin).netloc, "/"))
                         if tabs[origin] is not None:
                             time.sleep(6)   # let the store's page load before the first in-page fetch
                     res = run_check(tabs[origin], ch["host"], ch["handle"], ch["variant"], ch["code"], ch["qty"], variants)
@@ -478,7 +483,7 @@ def sweep(checks: list[dict], out: Path) -> list[dict]:
                         except Exception:  # noqa: BLE001
                             pass
                         try:
-                            tabs[origin] = Tab(origin + "/")
+                            tabs[origin] = Tab(origin + TAB_PATH.get(urlsplit(origin).netloc, "/"))
                             time.sleep(4)
                         except Exception as e2:  # noqa: BLE001
                             log(f"{origin}: could not reopen the tab ({e2}); plain HTTP from here")
