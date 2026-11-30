@@ -822,7 +822,8 @@ def codes_for(p):
         found.append((c, s))
     # Equal savings: the code that runs longer leads, so a page doesn't name a code about to end (EXTRA12 and APBF12).
     found.sort(key=lambda cs: cs[0].get("expires") or "9999-12-31", reverse=True)
-    return sorted(found, key=lambda cs: -cs[1])
+    # Still equal: a code the brand issued to Dealectric alone leads (Giraffe Tools' DEALECTRIC5 beside GTAW40IC, 11-29).
+    return sorted(found, key=lambda cs: (-cs[1], not is_exclusive(cs[0])))
 
 
 def last_test(c, p=None):
