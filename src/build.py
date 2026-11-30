@@ -232,7 +232,12 @@ def tracked_link(p, dest=None):
 # /discount/ is a 404), and the stores with no published code. A BLUETTI record with `cart_variant` keeps the checkout
 # landing below until the share link is checked from a home connection.
 DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "aurzen.com",
-                       "us.ugreen.com"}  # us.ugreen.com checked 2026-11-03 (DLC-148): 302 to the product path, cjevent kept, discount_code cookie set
+                       "us.ugreen.com",  # us.ugreen.com checked 2026-11-03 (DLC-148): 302 to the product path, cjevent kept, discount_code cookie set
+                       # checked 2026-11-30 in a background Agent Chrome tab (curl gets 403 from these stores): the share
+                       # link lands on the product page, awc / cjevent stays in the URL, discount_code cookie is set
+                       # (AWDE10, DEALECTRIC5, VS3CJM; DLC-373). store.feiyu-tech.com passes too but drops ?variant=,
+                       # so its records keep the cart_variant checkout landing.
+                       "fosiaudio.com", "giraffetools.com", "vividstormscreen.com"}
 
 
 def landing(p):
