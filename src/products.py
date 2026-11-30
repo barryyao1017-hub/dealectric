@@ -5830,7 +5830,7 @@ PRODUCTS = [
  "name": 'Redodo 24V 100Ah LiFePO4 Lithium Battery, 100 A BMS, 2,560 Wh',
  "model": '24V 100Ah LiFePO4',
  "url": 'https://www.redodopower.com/products/24v-100ah-lifepo4-battery',
- "price": 930.58, "list_price": 1319.99,
+ "price": 469.99, "list_price": 759.99,
  "verified": '2026-11-29',
  "specs": [('Voltage / capacity', '25.6 V, 100 Ah'), ('Energy', '2,560 Wh'), ('BMS', '100 A'), ('Weight', '45.59 lb'), ('Trolling motors (Redodo)', '70–100 lb thrust'), ('Charging', 'Full in 5 h with a 29.2 V 20 A LiFePO4 charger'), ('Expansion', 'Up to 4P2S')],
  "warranty": "5 years (Redodo's battery warranty, as on its other LiFePO4 batteries)",
