@@ -26,6 +26,7 @@ The Claude scheduled task `dealectric-daily-store-check` (05:00 daily; prompt in
 | `retire BRAND CODE --reason` | agent | The decommission. The products that showed the code join the page reread. |
 | `pages` | script (one model call per page) + agent review | Whole-page reread of every page naming a product whose stock, ship date, price, alternative **or code** changed. The agent then greps for any retired code still named in hand-written text. |
 | `publish` | script | One build, commit, push (rebase and rebuild if main moved), Worker deploy when the link map changed, IndexNow, /go/ check, report. |
+| code tracker | script, then agent | After a published run: `tools/codetracker.py` rebuilds the code rows (state, end date, last check, orders by code) and the agent uploads them to the Dealectric Code Tracker dashboard (`growth/codes/tracker/README.md`). It reads only, and a failure here never fails the run. |
 
 Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), cart rows
 `growth/codes/<day>-checks.jsonl`, the run's state and report `growth/storecheck/<day>/state.json` and `REPORT.md`,

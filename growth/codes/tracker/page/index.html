@@ -1,0 +1,529 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .ct { display: grid; gap: var(--cds-gap-xl); color: var(--color-fg); font-family: var(--font-anthropic-sans); --ct-ours: var(--color-fg-muted); }
+  .ct h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .ct h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .ct p { margin: 0; }
+  .ct-head { display: grid; gap: var(--cds-gap-sm); }
+  .ct-lede { font-size: var(--cds-font-size-heading); max-width: 62ch; }
+  .ct-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 80ch; }
+  .ct-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+  .ct-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); align-content: start; min-width: 0; }
+  .ct-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; }
+  .ct-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .ct-value small { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); color: var(--color-fg-muted); }
+  .ct-change { font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; color: var(--color-fg-muted); }
+  .ct-change b { font-weight: var(--cds-font-weight-medium); }
+  .ct-up { color: var(--color-ok); } .ct-down { color: var(--color-bad); }
+  .ct-section { display: grid; gap: var(--cds-gap-md); min-width: 0; }
+  .ct-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--cds-gap-lg); }
+  .ct-chartbox { display: grid; gap: var(--cds-gap-sm); min-width: 0; }
+  .ct-chart { position: relative; min-height: 220px; min-width: 0; }
+  .ct-chart svg { display: block; max-width: 100%; }
+  .ct-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); font-variant-numeric: tabular-nums; }
+  .ct-chart text.ct-val { fill: var(--color-fg); }
+  .ct-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; z-index: 2; }
+  .ct-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .ct-dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; margin-right: .4em; vertical-align: baseline; }
+  .ct-s-ours { background: var(--ct-ours); } .ct-s-network { background: var(--color-ok); } .ct-s-none { background: var(--color-border-line); }
+  .ct-s-live { background: var(--color-ok); } .ct-s-failed { background: var(--color-bad); } .ct-s-waiting { background: var(--color-warn); }
+  .ct-s-held { background: var(--cds-chart-muted); } .ct-s-off { background: var(--color-border-line); }
+  .ct-crows { display: grid; gap: var(--cds-gap-lg); min-height: 420px; }
+  .ct-crow { display: grid; gap: var(--cds-gap-xs); min-width: 0; }
+  .ct-ctop { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--cds-gap-xs) var(--cds-gap-md); }
+  .ct-cname { background: none; border: 0; padding: 0; color: inherit; font: inherit; font-weight: var(--cds-font-weight-medium); cursor: pointer; text-align: left; text-decoration: underline; text-decoration-color: var(--color-border-line); text-underline-offset: 3px; }
+  .ct-cname:focus-visible { outline: 2px solid var(--ct-ours); outline-offset: 2px; }
+  .ct-cnum { font-variant-numeric: tabular-nums; }
+  .ct-bar { display: flex; height: 18px; border-radius: 4px; overflow: hidden; background: var(--color-border-line); }
+  .ct-bar span { display: block; height: 100%; min-width: 0; }
+  .ct-cparts { display: flex; flex-wrap: wrap; gap: 2px var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .ct-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); align-items: end; }
+  .ct-controls label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: grid; gap: 2px; }
+  .ct-count { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .ct-tablewrap { overflow-x: auto; min-width: 0; }
+  .ct table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; }
+  .ct th { text-align: left; font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .ct td { padding: var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .ct th.ct-num, .ct td.ct-num { text-align: right; white-space: nowrap; }
+  .ct td.ct-brand { font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+  .ct td.ct-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: var(--cds-font-size-caption); white-space: nowrap; }
+  .ct td.ct-nowrap { white-space: nowrap; }
+  .ct td.ct-small { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); min-width: 14ch; }
+  .ct td.ct-why { min-width: 18ch; }
+  .ct .ct-sub { display: block; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-family: var(--font-anthropic-sans); }
+  .ct .ct-soon { color: var(--color-warn); } .ct .ct-late { color: var(--color-bad); }
+  .ct details { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
+  .ct summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .ct details p { margin-top: var(--cds-gap-sm); max-width: 80ch; color: var(--color-fg-muted); }
+</style>
+
+<div class="ct" id="code-tracker">
+  <header class="ct-head" id="top">
+    <h1 id="title">Dealectric Code Tracker</h1>
+    <p class="ct-lede" id="lede"><b data-draw="kpi-value" data-metric="live" data-source="kpi" data-field="value" data-where="metric=live">—</b> discount codes are live on <b data-draw="kpi-value" data-metric="brands" data-source="kpi" data-field="value" data-where="metric=brands">—</b> of our <b data-draw="kpi-value" data-metric="partner_brands" data-source="kpi" data-field="value" data-where="metric=partner_brands">—</b> partner brands. <b data-draw="kpi-value" data-metric="ending" data-source="kpi" data-field="value" data-where="metric=ending">—</b> end within 14 days, and <b data-draw="kpi-value" data-metric="attention" data-source="kpi" data-field="value" data-where="metric=attention">—</b> need a look.</p>
+    <p class="ct-muted" id="asof-note">Codes as of <span data-draw="as-of" data-source="daily" data-field="date">—</span>. The last full cart check ran on <span data-draw="checks-date" data-source="daily" data-field="checks_date">—</span>: <span data-draw="checks-passed" data-source="daily" data-field="checks_passed">—</span> of <span data-draw="checks-ran" data-source="daily" data-field="checks_ran">—</span> code-and-product tests took the discount off, and <span data-draw="checks-unanswered" data-source="daily" data-field="checks_unanswered">—</span> got no answer from the store.</p>
+    <p class="ct-muted" id="home-link">Part of the <a href="https://claude.ai/artifact/Gr1CNvr1u1dZ39SARa1siq">Dealectric Command Center</a>; kept current by its daily store check.</p>
+  </header>
+
+  <section class="ct-kpis" id="kpis" aria-label="Headline figures">
+    <div class="ct-card" id="kpi-live">
+      <div class="ct-label">Live codes</div>
+      <div class="ct-value dash-skeleton" data-draw="kpi-value" data-metric="live" data-source="kpi" data-field="value" data-where="metric=live">—</div>
+      <div class="ct-change" data-draw="kpi-change" data-metric="live">—</div>
+      <div class="ct-muted">Shown on the site: passed a cart test, not ended.</div>
+    </div>
+    <div class="ct-card" id="kpi-brands">
+      <div class="ct-label">Brands with a live code</div>
+      <div class="ct-value"><span class="dash-skeleton" data-draw="kpi-value" data-metric="brands" data-source="kpi" data-field="value" data-where="metric=brands">—</span> <small>of <span data-draw="kpi-value" data-metric="partner_brands" data-source="kpi" data-field="value" data-where="metric=partner_brands">—</span></small></div>
+      <div class="ct-change" data-draw="kpi-change" data-metric="brands">—</div>
+      <div class="ct-muted">Partner brands: products on the site through their own program.</div>
+    </div>
+    <div class="ct-card" id="kpi-ours">
+      <div class="ct-label">Dealectric-only codes</div>
+      <div class="ct-value dash-skeleton" data-draw="kpi-value" data-metric="ours" data-source="kpi" data-field="value" data-where="metric=ours">—</div>
+      <div class="ct-change" data-draw="kpi-change" data-metric="ours">—</div>
+      <div class="ct-muted">Issued by the brand to Dealectric alone.</div>
+    </div>
+    <div class="ct-card" id="kpi-ending">
+      <div class="ct-label">Ending within 14 days</div>
+      <div class="ct-value dash-skeleton" data-draw="kpi-value" data-metric="ending" data-source="kpi" data-field="value" data-where="metric=ending">—</div>
+      <div class="ct-change" data-draw="kpi-change" data-metric="ending" data-tone="none">—</div>
+      <div class="ct-muted">Live codes with an end date in that window.</div>
+    </div>
+    <div class="ct-card" id="kpi-orders">
+      <div class="ct-label">Orders by code, last 7 days</div>
+      <div class="ct-value dash-skeleton" data-draw="kpi-value" data-metric="orders7" data-source="kpi" data-field="value" data-where="metric=orders7">—</div>
+      <div class="ct-change" data-draw="kpi-change" data-metric="orders7" data-versus="the 7 days before">—</div>
+      <div class="ct-muted"><span data-draw="kpi-value" data-metric="sales7" data-fmt="usd" data-source="kpi" data-field="value" data-where="metric=sales7">—</span> in order value credited to a tracked code.</div>
+    </div>
+  </section>
+
+  <section class="ct-section" id="attention">
+    <h2 id="h-attention">Codes that need a look</h2>
+    <div class="ct-controls" id="attention-controls">
+      <label for="ct-reason">Reason
+        <select class="dash-select" id="ct-reason" aria-label="Reason">
+          <option value="">All reasons</option>
+          <option value="ends">Ending within 14 days</option>
+          <option value="failed">Failed the last check</option>
+          <option value="never passed">Never passed a cart test</option>
+          <option value="not tested">Not tested lately</option>
+          <option value="hand check">Hand check overdue</option>
+        </select>
+      </label>
+      <span class="ct-count"><span data-draw="attention-count">—</span> codes</span>
+    </div>
+    <div class="ct-tablewrap">
+      <table id="attention-table" data-source="codes" data-row-key="brand,code">
+        <thead><tr>
+          <th data-field="brand">Brand</th>
+          <th data-field="code">Code</th>
+          <th data-field="attention">Why</th>
+          <th data-field="ends">Ends</th>
+          <th data-field="last_checked">Last checked</th>
+          <th data-field="discount">Discount</th>
+          <th data-field="kind">Kind</th>
+          <th data-field="clusters">Cluster</th>
+        </tr></thead>
+        <tbody data-draw="attention-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ct-section" id="trend">
+    <div class="ct-two">
+      <div class="ct-chartbox" id="chart-live-box">
+        <h2 id="h-live">Live codes, day by day</h2>
+        <div class="ct-chart dash-skeleton" data-draw="chart-live" data-source="daily"></div>
+      </div>
+      <div class="ct-chartbox" id="chart-orders-box">
+        <h2 id="h-orders">Orders credited to a code, day by day</h2>
+        <div class="ct-chart dash-skeleton" data-draw="chart-orders" data-source="daily"></div>
+      </div>
+    </div>
+    <p class="ct-muted" id="trend-note">Days before this tracker started are rebuilt from the repo's history of the codes file. Order days are UTC. An order counts for a code when the network names that code on it (CJ), or when an Awin order arrives with no link click of ours behind it, which only a code assigned to us can cause; those go to the brand's Dealectric-only code.</p>
+  </section>
+
+  <section class="ct-section" id="clusters">
+    <h2 id="h-clusters">Code cover by cluster</h2>
+    <div class="ct-legend" id="legend">
+      <span><i class="ct-dot ct-s-ours"></i>Brand with a Dealectric-only code</span>
+      <span><i class="ct-dot ct-s-network"></i>Brand with a network or brand code</span>
+      <span><i class="ct-dot ct-s-none"></i>Partner brand with no live code</span>
+    </div>
+    <div class="ct-crows dash-skeleton" data-draw="cluster-rows" data-source="clusters"></div>
+    <p class="ct-muted" id="cluster-note">A brand, and a code, counts in every cluster it has products in, so a brand selling both power stations and solar kits appears in both rows and its orders are shown under each.</p>
+  </section>
+
+  <section class="ct-section" id="codes">
+    <h2 id="h-codes">Every code, by cluster and brand</h2>
+    <div class="ct-controls" id="code-controls">
+      <label for="ct-cluster">Cluster
+        <select class="dash-select" id="ct-cluster" data-draw="cluster-select" aria-label="Cluster" data-source="clusters"></select>
+      </label>
+      <label for="ct-brand">Brand
+        <select class="dash-select" id="ct-brand" data-draw="brand-select" aria-label="Brand" data-source="codes"></select>
+      </label>
+      <label for="ct-state">State
+        <select class="dash-select" id="ct-state" aria-label="State">
+          <option value="site">On the site</option>
+          <option value="">All states</option>
+          <option value="Failed last check">Failed last check</option>
+          <option value="Awaiting first test">Awaiting first test</option>
+          <option value="Works, not shown">Works, not shown</option>
+          <option value="Ended">Ended</option>
+          <option value="Rejected">Rejected</option>
+          <option value="Inconclusive">Inconclusive</option>
+        </select>
+      </label>
+      <label for="ct-kind">Kind
+        <select class="dash-select" id="ct-kind" aria-label="Kind">
+          <option value="">All kinds</option>
+          <option value="Dealectric-only">Dealectric-only</option>
+          <option value="Network or brand">Network or brand</option>
+          <option value="Coupon site">Coupon site</option>
+        </select>
+      </label>
+      <span class="ct-count"><span data-draw="code-count">—</span> codes</span>
+    </div>
+    <div class="ct-tablewrap">
+      <table id="codes-table" data-source="codes" data-row-key="brand,code">
+        <thead><tr>
+          <th data-field="brand">Brand</th>
+          <th data-field="code">Code</th>
+          <th data-field="discount">Discount</th>
+          <th data-field="applies_to">Applies to</th>
+          <th data-field="kind">Kind</th>
+          <th data-field="state">State</th>
+          <th data-field="ends">Ends</th>
+          <th data-field="last_checked">Last checked</th>
+          <th class="ct-num" data-field="orders_30d">Orders, 30 days</th>
+          <th class="ct-num" data-field="sales_30d">Order value, 30 days</th>
+          <th data-field="clusters">Cluster</th>
+        </tr></thead>
+        <tbody data-draw="code-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ct-section" id="brands">
+    <h2 id="h-brands">Every partner brand and its code</h2>
+    <div class="ct-controls" id="brand-controls">
+      <label for="ct-cluster-2">Cluster
+        <select class="dash-select" id="ct-cluster-2" data-draw="cluster-select" aria-label="Cluster" data-source="clusters"></select>
+      </label>
+      <label for="ct-standing">Standing
+        <select class="dash-select" id="ct-standing" aria-label="Standing">
+          <option value="">All brands</option>
+          <option value="Dealectric-only code">Dealectric-only code</option>
+          <option value="Network or brand code">Network or brand code</option>
+          <option value="No live code">No live code</option>
+        </select>
+      </label>
+      <span class="ct-count"><span data-draw="brand-count">—</span> brands</span>
+    </div>
+    <div class="ct-tablewrap">
+      <table id="brands-table" data-source="brands" data-row-key="brand">
+        <thead><tr>
+          <th data-field="brand">Brand</th>
+          <th data-field="standing">Standing</th>
+          <th data-field="best_code">Best live code</th>
+          <th data-field="best_discount">Discount</th>
+          <th data-field="next_end">Next end date</th>
+          <th class="ct-num" data-field="live_codes">Live codes</th>
+          <th class="ct-num" data-field="products_with_code">Products with a code</th>
+          <th class="ct-num" data-field="products">Products</th>
+          <th class="ct-num" data-field="orders_by_code_30d">Orders by code, 30 days</th>
+          <th class="ct-num" data-field="orders_30d">All orders, 30 days</th>
+          <th data-field="clusters">Cluster</th>
+        </tr></thead>
+        <tbody data-draw="brand-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="notes">
+    <summary>How to read this, and where it comes from</summary>
+    <p><b>Live</b> means the code is shown on dealectric.com: it took the discount off in the brand's own cart and has not reached its end date. <b>Failed last check</b> is still shown but did not work in the most recent test. <b>Awaiting first test</b> has never passed. <b>Works, not shown</b> passes but is held back, mostly codes found only on coupon sites. <b>Ended</b> is past its end date, and <b>Rejected</b> is refused by the store.</p>
+    <p><b>Dealectric-only</b> codes were issued by the brand to Dealectric alone. <b>Network or brand</b> codes come from the brand's affiliate program or its own site and are open to other partners.</p>
+    <p><b>Ends</b> shows the end date the brand or network gave. "No end date" means it told us the code runs on; "Not known" means nobody stated one. <b>Last checked</b> is the newest cart test on record, pass or fail; codes marked "by hand" sit behind a bot check and are tested by a person about once a week.</p>
+    <p>A code "needs a look" when it ends within 14 days, failed its last check, has never passed, or has gone more than 3 days without a test (7 for hand-checked codes).</p>
+    <p>Orders come from the networks' sale reports. Codes are kept in src/coupons.json by the daily check; rows here are built by tools/codetracker.py.</p>
+  </details>
+</div>
+
+<script>
+(() => {
+  const root = document.querySelector('.ct');
+  if (root) root.style.setProperty('--ct-ours', dash.colors[0]);
+  const state = window.ctState = window.ctState || {cluster: '', brand: '', cstate: 'site', kind: '', standing: '', reason: ''};
+  const num = d3.format(',');
+  const usd = d3.format('$,.2f');
+  const cap = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+  const dayOf = (s) => new Date(s + 'T00:00:00Z');
+  const isDay = (s) => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s);
+  const short = d3.utcFormat('%b %-d'), long = d3.utcFormat('%b %-d, %Y');
+  let today = '';
+  const fmtDay = (s) => !isDay(s) ? (s || '—') : (today && s.slice(0, 4) === today.slice(0, 4) ? short(dayOf(s)) : long(dayOf(s)));
+  const inCluster = (r) => !state.cluster || (r.cluster_ids || '').includes('|' + state.cluster + '|');
+  const STATE_CLASS = {'Live': 'live', 'Failed last check': 'failed', 'Awaiting first test': 'waiting', 'Works, not shown': 'held', 'Ended': 'off', 'Rejected': 'off', 'Inconclusive': 'off'};
+  const STAND_CLASS = {'Dealectric-only code': 'ours', 'Network or brand code': 'network', 'No live code': 'none'};
+
+  dash.calc('kpi', {
+    title: 'Headline figures',
+    description: 'Today against 7 days ago, from the daily counts. Orders compare the last 7 days with the 7 before.',
+    inputs: ['daily'],
+    fn: (daily) => {
+      if (!daily.length) return [];
+      const now = daily[daily.length - 1], prev = daily.length > 7 ? daily[daily.length - 8] : null;
+      const d = (a, b) => (b === null || b === undefined) ? null : a - b;
+      const sum = (rows, f) => Math.round(rows.reduce((s, r) => s + (r[f] || 0), 0) * 100) / 100;
+      const w1 = daily.slice(-7), w0 = daily.slice(-14, -7);
+      const row = (metric, f) => ({metric, value: now[f], prev: prev ? prev[f] : null, change: d(now[f], prev && prev[f])});
+      return [
+        row('live', 'live_codes'), row('brands', 'brands_with_code'), row('ours', 'dealectric_only_codes'), row('ending', 'ending_soon'),
+        {metric: 'partner_brands', value: now.partner_brands, prev: null, change: null},
+        {metric: 'attention', value: now.needs_attention, prev: null, change: null},
+        {metric: 'orders7', value: sum(w1, 'orders_by_code'), prev: w0.length === 7 ? sum(w0, 'orders_by_code') : null, change: w0.length === 7 ? sum(w1, 'orders_by_code') - sum(w0, 'orders_by_code') : null},
+        {metric: 'sales7', value: sum(w1, 'sales_by_code'), prev: null, change: null},
+      ];
+    },
+  });
+
+  const kpiRow = (metric) => { const k = dash.data('kpi'); return k.status === 'ok' && k.data ? k.data.find((r) => r.metric === metric) : null; };
+  const lastDay = () => { const d = dash.data('daily'); return d.status === 'ok' && d.data.length ? d.data[d.data.length - 1] : null; };
+
+  dash.onData(() => { const r = lastDay(); if (r) today = r.date; });
+
+  dash.draw('kpi-value', (e) => {
+    const k = dash.data('kpi'), r = kpiRow(e.dataset.metric);
+    if (k.status !== 'loading') e.classList.remove('dash-skeleton');
+    if (!r || r.value === null || r.value === undefined) { e.textContent = '—'; return; }
+    e.textContent = e.dataset.fmt === 'usd' ? usd(r.value) : num(r.value);
+  });
+
+  dash.draw('kpi-change', (e) => {
+    const r = kpiRow(e.dataset.metric);
+    e.replaceChildren();
+    if (!r || r.change === null) { e.textContent = '—'; return; }
+    const tone = e.dataset.tone === 'none' ? '' : r.change > 0 ? 'ct-up' : r.change < 0 ? 'ct-down' : '';
+    const b = el('b', tone);
+    b.dataset.source = 'kpi'; b.dataset.field = 'change'; b.dataset.where = 'metric=' + r.metric;
+    b.textContent = (r.change > 0 ? '+' : r.change < 0 ? '−' : '') + num(Math.abs(r.change));
+    e.append(b, document.createTextNode(' vs ' + (e.dataset.versus || '7 days ago')));
+  });
+
+  const lastField = (name, field, fmt) => dash.draw(name, (e) => {
+    const r = lastDay();
+    e.textContent = r && r[field] !== undefined && r[field] !== null && r[field] !== '' ? fmt(r[field]) : '—';
+    if (r) e.dataset.where = 'date=' + r.date;
+  });
+  lastField('as-of', 'date', (v) => long(dayOf(v)));
+  lastField('checks-date', 'checks_date', (v) => long(dayOf(v)));
+  lastField('checks-passed', 'checks_passed', num);
+  lastField('checks-ran', 'checks_ran', num);
+  lastField('checks-unanswered', 'checks_unanswered', num);
+
+  function chart(e, field, label, kind, tipText) {
+    const w = dash.data('daily');
+    if (w.status === 'loading') return;
+    e.classList.remove('dash-skeleton');
+    e.replaceChildren();
+    if (w.status !== 'ok' || !w.data.length) { e.textContent = w.status === 'error' ? 'The daily counts did not load.' : '—'; return; }
+    const data = w.data, W = Math.max(260, e.clientWidth || 320), H = 220, m = {t: 26, r: 22, b: 26, l: 22};
+    const x = d3.scalePoint().domain(data.map((r) => r.date)).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([0, d3.max(data, (r) => r[field]) || 1]).nice().range([H - m.b, m.t]);
+    const svg = d3.select(e).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', label + ', by day, from ' + num(data[0][field]) + ' on ' + short(dayOf(data[0].date)) + ' to ' + num(data[data.length - 1][field]) + ' on ' + short(dayOf(data[data.length - 1].date)));
+    svg.append('line').attr('x1', m.l - 8).attr('x2', W - m.r + 8).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+    const top = d3.max(data, (r) => r[field]) || 0;
+    svg.append('line').attr('x1', m.l - 8).attr('x2', W - m.r + 8).attr('y1', y(top)).attr('y2', y(top)).style('stroke', 'var(--cds-chart-grid)');
+    const last = data.length - 1;
+    if (kind === 'bar') {
+      const bw = Math.max(2, Math.min(18, x.step() * 0.7));
+      svg.selectAll('rect.b').data(data).join('rect').attr('class', 'b').attr('x', (r) => x(r.date) - bw / 2).attr('y', (r) => y(r[field]))
+        .attr('width', bw).attr('height', (r) => Math.max(0, y(0) - y(r[field]))).attr('rx', 2).style('fill', dash.colors[0]);
+    } else {
+      svg.append('path').attr('d', d3.line().x((r) => x(r.date)).y((r) => y(r[field]))(data)).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+      svg.append('circle').attr('cx', x(data[last].date)).attr('cy', y(data[last][field])).attr('r', 5).style('fill', dash.colors[0]);
+    }
+    const peak = data.findIndex((r) => r[field] === top);
+    const labelled = [...new Set(kind === 'bar' ? [peak, last] : [0, last])].filter((i) => i >= 0);
+    svg.selectAll('text.ct-val').data(labelled).join('text').attr('class', 'ct-val')
+      .attr('text-anchor', (i) => i === last ? 'end' : i === 0 ? 'start' : 'middle')
+      .attr('x', (i) => x(data[i].date) + (i === last ? 6 : i === 0 ? -6 : 0)).attr('y', (i) => y(data[i][field]) - 9).text((i) => num(data[i][field]));
+    const every = Math.max(7, Math.ceil(data.length / Math.max(2, Math.floor(W / 90)) / 7) * 7);
+    const ticks = data.map((r, i) => i).filter((i) => (last - i) % every === 0);
+    svg.selectAll('text.t').data(ticks).join('text').attr('class', 't')
+      .attr('text-anchor', (i) => i === last ? 'end' : 'middle')
+      .attr('x', (i) => x(data[i].date) + (i === last ? 8 : 0)).attr('y', H - 8).text((i) => short(dayOf(data[i].date)));
+    const tip = el('div', 'ct-tip'); tip.hidden = true; e.append(tip);
+    svg.selectAll('rect.hit').data(data).join('rect').attr('class', 'hit').attr('x', (r) => x(r.date) - x.step() / 2).attr('y', 0)
+      .attr('width', Math.max(1, x.step())).attr('height', H).style('fill', 'transparent')
+      .on('pointerenter pointermove', (ev, r) => {
+        tip.textContent = short(dayOf(r.date)) + ': ' + tipText(r);
+        tip.hidden = false;
+        const left = Math.min(Math.max(0, x(r.date) - tip.offsetWidth / 2), W - tip.offsetWidth);
+        tip.style.left = left + 'px'; tip.style.top = '0px';
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+  }
+  dash.draw('chart-live', (e) => chart(e, 'live_codes', 'Codes live on the site', 'line',
+    (r) => num(r.live_codes) + ' live codes on ' + num(r.brands_with_code) + ' brands, ' + num(r.dealectric_only_codes) + ' Dealectric-only'));
+  dash.draw('chart-orders', (e) => chart(e, 'orders_by_code', 'Orders credited to a tracked code', 'bar',
+    (r) => num(r.orders_by_code) + (r.orders_by_code === 1 ? ' order' : ' orders') + ' by code, ' + usd(r.sales_by_code)));
+
+  const redrawTables = () => ['cluster-select', 'brand-select', 'code-rows', 'code-count', 'brand-rows', 'brand-count'].forEach((n) => dash.draw(n));
+
+  dash.draw('cluster-rows', (e) => {
+    const c = dash.data('clusters');
+    if (c.status === 'loading') return;
+    e.classList.remove('dash-skeleton');
+    if (c.status !== 'ok') { e.textContent = c.status === 'error' ? 'The cluster rows did not load.' : '—'; return; }
+    const parts = [['brands_dealectric_only', 'ours', 'a Dealectric-only code'], ['brands_network_code', 'network', 'a network or brand code'], ['brands_no_code', 'none', 'no live code']];
+    const mark = (r, field, text) => { const s = el('span', '', text); s.dataset.source = 'clusters'; s.dataset.field = field; s.dataset.where = 'cluster=' + encodeURIComponent(r.cluster); return s; };
+    const rows = [...c.data].sort((a, b) => (a.cluster === 'outside') - (b.cluster === 'outside') || b.live_codes - a.live_codes);
+    e.replaceChildren(...rows.map((r) => {
+      const row = el('div', 'ct-crow'); row.id = 'cluster-' + r.cluster;
+      const top = el('div', 'ct-ctop');
+      const name = el('button', 'ct-cname', cap(r.name)); name.type = 'button';
+      name.addEventListener('click', () => { state.cluster = r.cluster; state.brand = ''; redrawTables(); const t = document.getElementById('codes'); if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'}); });
+      const n = el('div', 'ct-cnum');
+      const withCode = r.brands_dealectric_only + r.brands_network_code;
+      n.append(el('b', '', num(withCode)), document.createTextNode(' of '), mark(r, 'brands', num(r.brands)), document.createTextNode(' brands have a live code · '), mark(r, 'live_codes', num(r.live_codes)), document.createTextNode(r.live_codes === 1 ? ' live code' : ' live codes'));
+      top.append(name, n);
+      const bar = el('div', 'ct-bar'); bar.setAttribute('role', 'img');
+      bar.setAttribute('aria-label', cap(r.name) + ': ' + parts.map((p) => r[p[0]] + ' brands with ' + p[2]).join(', '));
+      parts.forEach((p) => { if (r[p[0]] > 0) { const s = el('span', 'ct-s-' + p[1]); s.style.width = (r[p[0]] / Math.max(1, r.brands) * 100) + '%'; bar.append(s); } });
+      const legend = el('div', 'ct-cparts');
+      parts.forEach((p) => { const s = el('span'); s.append(el('i', 'ct-dot ct-s-' + p[1]), mark(r, p[0], num(r[p[0]])), document.createTextNode(' with ' + p[2])); legend.append(s); });
+      const prod = el('span'); prod.append(mark(r, 'products_with_code', num(r.products_with_code)), document.createTextNode(' of '), mark(r, 'products', num(r.products)), document.createTextNode(' products carry a code')); legend.append(prod);
+      const end = el('span'); end.append(mark(r, 'ending_soon', num(r.ending_soon)), document.createTextNode(' ending within 14 days')); legend.append(end);
+      const ord = el('span'); ord.append(mark(r, 'orders_by_code_30d', num(r.orders_by_code_30d)), document.createTextNode((r.orders_by_code_30d === 1 ? ' order' : ' orders') + ' by code in 30 days, '), mark(r, 'sales_by_code_30d', usd(r.sales_by_code_30d))); legend.append(ord);
+      row.append(top, bar, legend);
+      return row;
+    }));
+  });
+
+  const key = (r) => encodeURIComponent(r.brand) + ',' + encodeURIComponent(r.code);
+  const pill = (cls, text) => { const td = el('td', 'ct-nowrap'); td.append(el('i', 'ct-dot ct-s-' + cls), document.createTextNode(text)); return td; };
+  const endsCell = (r) => {
+    const td = el('td', 'ct-nowrap', fmtDay(r.ends));
+    if (r.days_left !== null && r.days_left !== undefined && r.on_site) {
+      const txt = r.days_left === 0 ? 'today' : r.days_left < 0 ? Math.abs(r.days_left) + ' days ago' : 'in ' + r.days_left + (r.days_left === 1 ? ' day' : ' days');
+      td.append(el('span', 'ct-sub' + (r.days_left <= 3 ? ' ct-late' : r.days_left <= 14 ? ' ct-soon' : ''), txt));
+    }
+    return td;
+  };
+  const checkedCell = (r) => {
+    const td = el('td', 'ct-nowrap', r.last_checked ? fmtDay(r.last_checked) : 'Never');
+    const bits = [];
+    if (r.check === 'By hand') bits.push('by hand');
+    if (r.last_passed && r.last_passed !== r.last_checked) bits.push('last passed ' + fmtDay(r.last_passed));
+    if (bits.length) td.append(el('span', 'ct-sub', bits.join(', ')));
+    return td;
+  };
+  const tableState = (tb, d, cols, what) => {
+    if (d.status === 'ok') return false;
+    tb.replaceChildren();
+    if (d.status === 'error') { const tr = el('tr'); const td = el('td', 'ct-small', 'The ' + what + ' did not load.'); td.colSpan = cols; tr.append(td); tb.append(tr); }
+    return true;
+  };
+  const emptyRow = (tb, cols, text) => { const tr = el('tr'); const td = el('td', 'ct-small', text); td.colSpan = cols; tr.append(td); tb.append(tr); };
+
+  const attentionRows = () => {
+    const d = dash.data('codes');
+    if (d.status !== 'ok') return [];
+    const rank = (r) => /ends/.test(r.attention) ? 0 : /failed/.test(r.attention) ? 1 : /never passed/.test(r.attention) ? 2 : 3;
+    return d.data.filter((r) => r.urgent && (!state.reason || r.attention.includes(state.reason)))
+      .sort((a, b) => rank(a) - rank(b) || (a.days_left ?? 9999) - (b.days_left ?? 9999) || (b.days_since_check ?? 0) - (a.days_since_check ?? 0) || a.brand.localeCompare(b.brand));
+  };
+  dash.draw('attention-rows', (tb) => {
+    const d = dash.data('codes');
+    if (tableState(tb, d, 8, 'code rows')) return;
+    const rows = attentionRows();
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = el('tr'); tr.dataset.key = key(r);
+      tr.append(el('td', 'ct-brand', r.brand), el('td', 'ct-code', r.code), el('td', 'ct-why', cap(r.attention)), endsCell(r), checkedCell(r),
+        el('td', 'ct-nowrap', r.discount), el('td', 'ct-nowrap', r.kind), el('td', 'ct-small', cap(r.clusters)));
+      return tr;
+    }));
+    if (!rows.length) emptyRow(tb, 8, 'No code needs a look for that reason.');
+  });
+  dash.draw('attention-count', (e) => { const d = dash.data('codes'); e.textContent = d.status === 'ok' ? num(attentionRows().length) : '—'; });
+
+  dash.draw('cluster-select', (sel) => {
+    const c = dash.data('clusters');
+    const list = c.status === 'ok' ? [...c.data].sort((a, b) => (a.cluster === 'outside') - (b.cluster === 'outside')) : [];
+    sel.replaceChildren(new Option('All clusters', ''), ...list.map((r) => new Option(cap(r.name), r.cluster)));
+    sel.value = state.cluster;
+    sel.onchange = () => { state.cluster = sel.value; state.brand = ''; redrawTables(); };
+  });
+
+  dash.draw('brand-select', (sel) => {
+    const d = dash.data('codes');
+    const names = d.status === 'ok' ? [...new Set(d.data.filter(inCluster).map((r) => r.brand))].sort((a, b) => a.localeCompare(b)) : [];
+    if (state.brand && !names.includes(state.brand)) state.brand = '';
+    sel.replaceChildren(new Option('All brands', ''), ...names.map((n) => new Option(n)));
+    sel.value = state.brand;
+    sel.onchange = () => { state.brand = sel.value; dash.draw('code-rows'); dash.draw('code-count'); };
+  });
+
+  const codeRows = () => {
+    const d = dash.data('codes');
+    if (d.status !== 'ok') return [];
+    const order = ['Failed last check', 'Live', 'Awaiting first test', 'Works, not shown', 'Inconclusive', 'Ended', 'Rejected'];
+    return d.data.filter((r) => inCluster(r) && (!state.brand || r.brand === state.brand) && (!state.kind || r.kind === state.kind)
+      && (state.cstate === 'site' ? r.on_site : !state.cstate || r.state === state.cstate))
+      .sort((a, b) => a.brand.localeCompare(b.brand) || order.indexOf(a.state) - order.indexOf(b.state) || (b.kind === 'Dealectric-only') - (a.kind === 'Dealectric-only') || a.code.localeCompare(b.code));
+  };
+  dash.draw('code-rows', (tb) => {
+    const d = dash.data('codes');
+    if (tableState(tb, d, 11, 'code rows')) return;
+    const rows = codeRows();
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = el('tr'); tr.dataset.key = key(r);
+      const disc = el('td', 'ct-nowrap', r.discount);
+      if (r.min_order) disc.append(el('span', 'ct-sub', 'over $' + num(r.min_order)));
+      const applies = el('td', 'ct-small', r.applies_to); applies.title = r.terms || '';
+      tr.append(el('td', 'ct-brand', r.brand), el('td', 'ct-code', r.code), disc, applies, el('td', 'ct-nowrap', r.kind),
+        pill(STATE_CLASS[r.state] || 'off', r.state), endsCell(r), checkedCell(r),
+        el('td', 'ct-num', num(r.orders_30d)), el('td', 'ct-num', usd(r.sales_30d)), el('td', 'ct-small', cap(r.clusters)));
+      return tr;
+    }));
+    if (!rows.length) emptyRow(tb, 11, 'No code matches those filters.');
+  });
+  dash.draw('code-count', (e) => { const d = dash.data('codes'); e.textContent = d.status === 'ok' ? num(codeRows().length) : '—'; });
+
+  const brandRows = () => {
+    const d = dash.data('brands');
+    if (d.status !== 'ok') return [];
+    const order = ['Dealectric-only code', 'Network or brand code', 'No live code'];
+    return d.data.filter((r) => r.products > 0 && inCluster(r) && (!state.standing || r.standing === state.standing))
+      .sort((a, b) => b.orders_30d - a.orders_30d || order.indexOf(a.standing) - order.indexOf(b.standing) || b.products - a.products || a.brand.localeCompare(b.brand));
+  };
+  dash.draw('brand-rows', (tb) => {
+    const d = dash.data('brands');
+    if (tableState(tb, d, 11, 'brand rows')) return;
+    const rows = brandRows();
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = el('tr'); tr.dataset.key = encodeURIComponent(r.brand);
+      tr.append(el('td', 'ct-brand', r.brand), pill(STAND_CLASS[r.standing] || 'none', r.standing), el('td', 'ct-code', r.best_code || '—'),
+        el('td', 'ct-nowrap', r.best_discount || '—'), el('td', 'ct-nowrap', r.next_end ? fmtDay(r.next_end) : '—'),
+        el('td', 'ct-num', num(r.live_codes)), el('td', 'ct-num', num(r.products_with_code)), el('td', 'ct-num', num(r.products)),
+        el('td', 'ct-num', num(r.orders_by_code_30d)), el('td', 'ct-num', num(r.orders_30d)), el('td', 'ct-small', cap(r.clusters)));
+      return tr;
+    }));
+    if (!rows.length) emptyRow(tb, 11, 'No brand matches those filters.');
+  });
+  dash.draw('brand-count', (e) => { const d = dash.data('brands'); e.textContent = d.status === 'ok' ? num(brandRows().length) : '—'; });
+
+  const listen = (id, f) => { const s = document.getElementById(id); if (s) s.addEventListener('change', () => f(s.value)); };
+  listen('ct-state', (v) => { state.cstate = v; dash.draw('code-rows'); dash.draw('code-count'); });
+  listen('ct-kind', (v) => { state.kind = v; dash.draw('code-rows'); dash.draw('code-count'); });
+  listen('ct-standing', (v) => { state.standing = v; dash.draw('brand-rows'); dash.draw('brand-count'); });
+  listen('ct-reason', (v) => { state.reason = v; dash.draw('attention-rows'); dash.draw('attention-count'); });
+})();
+</script>
