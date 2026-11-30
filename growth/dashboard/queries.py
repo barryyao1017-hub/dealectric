@@ -1,4 +1,10 @@
-"""Dashboard queries (SQLite / D1). Each is self-contained: one SELECT that the dashboard stores as a live query."""
+"""Dashboard queries (SQLite / D1). Each is self-contained: one SELECT that the dashboard stores as a live query.
+
+This file is an early mirror: the live queries in the Sales Dashboard artifact (TpCiDy6f...) have moved on since
+(declined orders, cached dash_hc/dash_hv, goods sold) and are the source of truth. Since 2026-11-30 their `sa` CTE is
+the network sales (`sa0`) UNION ALL one row per day of D1 `amazon_daily` (tools/amzsales.py --store): orders = items
+shipped less returns, commission = earnings, goods sold = shipped revenue, page '(amazon)', brand and platform Amazon.
+"""
 
 # Pacific day of an ISO UTC timestamp (PST, UTC-8; Pacific Daylight Time is not modelled).
 PT = "datetime({c}, '-8 hours')"

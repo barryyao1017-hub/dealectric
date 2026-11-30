@@ -16,7 +16,7 @@ Sources:
   matched to that brand's /go/ clicks.
 - Awin: the Worker's D1 `sales` rows (network='awin', written by Awin's Transaction Notifications callback, with the
   voucher code since 2026-11-08). Awin has no cheap read API for us; the callback is the record.
-- Amazon Associates (since 2026-11-26): tools/amzsales.py reads Associates Central's own summary JSON in a background
+- Amazon Associates (since 2026-11-26; stored in D1 `amazon_daily` for the sales dashboard since 11-30): tools/amzsales.py reads Associates Central's own summary JSON in a background
   tab of the Agent Chrome (no reporting API exists). Shown beside the North Star, not counted in it: Amazon gives
   totals per day, not orders, and lumps the test tracking ID in with dealectric-20.
 - The sweep log's last 'codesweep end' line.
@@ -205,7 +205,12 @@ def sweep_health(today: str) -> str:
 def amazon_read() -> tuple[dict | None, str | None]:
     try:
         import amzsales
-        return amzsales.read()
+        r, err = amzsales.read()
+        if r:   # keep D1 amazon_daily current for the sales dashboard (2026-11-30)
+            serr = amzsales.store(r)
+            if serr:
+                print(f"  (Amazon read ok, but D1 amazon_daily not written: {serr[:160]})", file=sys.stderr)
+        return r, err
     except Exception as e:  # noqa: BLE001  (a broken Amazon read never stops the update)
         return None, f"{type(e).__name__}: {e}"[:200]
 

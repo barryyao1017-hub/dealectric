@@ -17,6 +17,7 @@ own page on 11-26, so which products sold is not read here.
 
     python3.12 tools/amzsales.py          # human summary
     python3.12 tools/amzsales.py --json   # the parsed numbers
+    python3.12 tools/amzsales.py --store  # also write the days into D1 `amazon_daily` (the sales dashboard reads it)
 """
 from __future__ import annotations
 
@@ -101,6 +102,31 @@ def read(days: int = 30) -> tuple[dict | None, str | None]:
             "updated": d.get("last_updated", "")}, None
 
 
+def store(r: dict) -> str | None:
+    """Upsert every day of a read into D1 `amazon_daily` (worker/schema.sql). Returns an error or None."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "growth" / "evals"))
+    import evallib
+    from datetime import datetime, timezone
+    at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = []
+    for day, v in sorted(r["days"].items()):
+        if len(day) != 10 or not day[:4].isdigit():
+            continue
+        rows.append(f"('{day}', {int(v['clicks'])}, {int(v['ordered_items'])}, {v['ordered_revenue']:.2f}, "
+                    f"{int(v['shipped_items'])}, {v['shipped_revenue']:.2f}, {int(v['returned_items'])}, "
+                    f"{v['total_earnings']:.2f}, '{at}')")
+    if not rows:
+        return "no days to store"
+    sql = ("INSERT INTO amazon_daily (day, clicks, ordered_items, ordered_revenue, shipped_items, shipped_revenue, "
+           "returned_items, earnings, read_at) VALUES " + ", ".join(rows) +
+           " ON CONFLICT(day) DO UPDATE SET clicks=excluded.clicks, ordered_items=excluded.ordered_items, "
+           "ordered_revenue=excluded.ordered_revenue, shipped_items=excluded.shipped_items, "
+           "shipped_revenue=excluded.shipped_revenue, returned_items=excluded.returned_items, "
+           "earnings=excluded.earnings, read_at=excluded.read_at")
+    _, err = evallib.d1_query(sql)
+    return err
+
+
 def line(r: dict) -> str:
     t, y = r["total"], r["yesterday"]
     return (f"Amazon {r['start']}..{r['end']}: {t['clicks']:.0f} clicks, {t['ordered_items']:.0f} items ordered "
@@ -114,6 +140,9 @@ def main(argv: list[str]) -> int:
     if err:
         print(f"Amazon: {err}")
         return 1
+    if "--store" in argv:
+        err = store(r)
+        print(f"D1 amazon_daily: {err or str(len(r['days'])) + ' days written'}")
     if "--json" in argv:
         print(json.dumps(r, indent=1))
         return 0

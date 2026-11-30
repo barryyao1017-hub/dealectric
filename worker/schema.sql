@@ -162,3 +162,14 @@ CREATE TABLE IF NOT EXISTS meta_sync (id INTEGER PRIMARY KEY CHECK (id = 1), eta
 -- Added 2026-11-11: the dashboard's queries read only human rows; these keep each load's D1 reads small.
 CREATE INDEX IF NOT EXISTS clicks_kind_bot ON clicks (kind, bot_like);
 CREATE INDEX IF NOT EXISTS pageviews_bot ON pageviews (bot_like);
+
+-- Added 2026-11-30 (sales dashboard): Amazon Associates numbers per day, read from Associates Central by
+-- tools/amzsales.py --store (run by tools/dailyupdate.py every morning; it rewrites the last 30 days, so late shipments
+-- and returns land). Amazon has no reporting API and lumps every tracking ID together; `day` is Amazon's report day
+-- (Pacific). Earnings are dated by the day items shipped, not the day they were ordered.
+CREATE TABLE IF NOT EXISTS amazon_daily (
+  day TEXT PRIMARY KEY,
+  clicks INTEGER, ordered_items INTEGER, ordered_revenue REAL, shipped_items INTEGER, shipped_revenue REAL,
+  returned_items INTEGER, earnings REAL,
+  read_at TEXT                   -- ISO 8601 UTC of the read that wrote the row
+);
