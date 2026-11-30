@@ -9362,6 +9362,23 @@ PRODUCTS = [
  "fit": 'Shoppers who want one box for camping or outage power that can also start a 12 V car with a dead battery.',
  "caveats": ['VTOMAN gives no peak or cranking amp figure for the jump port, only the 8 L gas / 6 L diesel engine limit.', "The Amazon box-contents list doesn't name the jumper cable, though the listing's feature text says one comes with it. Check the box on arrival.", "No named reviewer has tested a jump start from it. CGMag called the included cables 'rather short'.", "VTOMAN's US store page shows 'Sold out' and 'Pre order' labels next to an available US variant. Amazon says it usually ships within 4 to 5 days."]},
 
+{"slug": 'ugreen-nexode-20000mah-165w-retractable-cable',
+ "brand": 'UGREEN',
+ "program": 'cj:ugreen',
+ "category": 'power-bank',
+ "name": 'UGREEN Nexode Power Bank 20000mAh 165W with Retractable USB-C Cable',
+ "model": 'Nexode 20000mAh 165W retractable (SKU 55987)',
+ "url": 'https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah',
+ "price": 99.99,
+ "list_price": None,
+ "verified": '2026-11-29',
+ "specs": [('Capacity', '20,000 mAh printed; rated 11,600 mAh at 5 V (UGREEN)'), ('Watt-hours', '72 Wh (Macworld spec list), under the 100 Wh airline carry-on limit; UGREEN calls it airline-approved'), ('Max to one device', '100 W from USB-C1, the retractable cable (PD 3.0)'), ('Built-in cable', 'Retractable USB-C, 0.65 m, seven lock lengths, tested to 25,000 retractions (UGREEN)'), ('Two devices at once', '100 W + 65 W across the two USB-C outputs, 165 W total'), ('Other ports', 'USB-C2 (in and out) and USB-A up to 33 W; USB-C2 + USB-A share 20 W when used together'), ('Recharge', '100 W USB-C input; full in under 2 hours (UGREEN)'), ('Display', 'Smart display that shows battery level and charging status'), ('Magnetic wireless charging', 'None; wired ports only'), ('Price', '$99.99 at UGREEN US (read 2026-11-29)')],
+ "warranty": "2-year (24-month) limited warranty from the delivery date. It covers defects in materials and workmanship. You need proof of purchase from UGREEN or an authorized reseller. Read on UGREEN's warranty page on 2026-11-29.",
+ "returns": "30 calendar days from delivery. Refunds only, no exchanges. The item must come back clean, complete and in its original packaging. The buyer pays return shipping unless the product is faulty, and original shipping is not refunded. Read on UGREEN's returns page on 2026-11-29.",
+ "summary": "A 20,000 mAh (72 Wh) bank with a retractable USB-C cable that delivers 100 W to a laptop, plus a second USB-C port that adds 65 W, for 165 W across two devices. It refills at 100 W in under two hours. The Gadgeteer's Andy Chen measured 12,245–12,628 mAh at 5 V (about 60 Wh), above UGREEN's 11,600 mAh rating. Macworld's Simon Jary charged a 14-inch M2 MacBook Pro to nearly 80% from it.",
+ "fit": "It suits people who carry a 13- to 14-inch laptop and a phone and don't want to pack a separate cable: the cable gives the laptop 100 W while the second port charges a phone, and the bank stays under the airline limit. Owners of a 16-inch MacBook Pro or other 140 W laptops should pick the UGREEN 145W 25000mAh 3-Port Power Bank ($59.98), which gives 140 W from one port and has more capacity for less money. If two built-in cables matter more than 165 W, the Baseus EnerFill FC41 20,000 mAh 100W ($59.99) has two built-in USB-C cables at up to 100 W each.",
+ "caveats": ['Only one built-in cable: USB-C1 is the retractable cable. A second laptop needs its own cable in USB-C2, which gives it 65 W when both are in use.', 'When all three outputs run, the cable keeps 100 W but the USB-C2 port and USB-A port share 20 W (Macworld).', "Weight figures disagree: UGREEN's spec table lists about 535 g with cable, while Macworld and The Gadgeteer list 335 g.", "UGREEN's US product page has no in-the-box list. The Gadgeteer found the bank, a drawstring pouch, a USB-C cable and documents. No wall charger is included.", 'UGREEN rates the battery to keep 70% health after 1,000 cycles. It is meant to work between 0 and 35 °C.', "The product page shows $69.99 (from $99.99) with code UL55987, labeled 'Time-Limited Discount' and 'cannot be combined with other offers' (read 2026-11-29). The code has not been tried in a cart."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
