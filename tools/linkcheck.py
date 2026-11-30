@@ -27,6 +27,11 @@ as broken), UNANSWERED (bot challenge or network error after one retry, never co
 challenge to both tries gets no more requests that run, and its other products are unanswered), GO (the Worker's answer
 does not match the link map), MAP (links-map.json is missing the product or names another merchant URL than products.py).
 
+Upkeep reads first (2026-11-30): steps 1 and 2 are taken from the daily catalog upkeep's read of the product in an Agent
+Chrome tab (growth/stock/<date>/reads.jsonl, at most READS_MAX_AGE_H old, same URL as the record): the URL the tab
+ended on, the page title, and the record's variant in the product JSON. Shopify stores answer this script's own
+plain-HTTP reads with 429s even at rest, so only products the upkeep has not read get the requests below.
+
 Throttling (DLC-306: after the daily sweeps the stores answer this script with 429s). Requests are spread: each one goes
 to the store that has waited longest (spread()), never sooner than GAP / STORE_GAP after the last request to that store,
 so a slow store holds up only its own products. A 429 is not waited out: the URL is read through https://r.jina.ai/<url>
@@ -92,7 +97,15 @@ GAP = 3.0                 # seconds between two requests to one store (pages and
 STORE_GAP = {"iallpowers.com": 6.0, "soundcore.com": 6.0, "bluettipower.com": 20.0}
 # Tenergy (power.tenergy.com) answers every non-browser client with a Cloudflare challenge (403, cf-mitigated:
 # challenge): its products come back unanswered every run. This script does not try to get past the challenge.
-GO_GAP = 1.0              # between two /go/ requests to our own Worker
+GO_GAP = 0.3              # between two /go/ requests to our own Worker (~650 a run: about 3 min)
+# Upkeep reads (2026-11-30). Every Shopify store answered this script's plain-HTTP reads with 429s, even at rest with
+# nothing else running (11-30 00:35 PST: 0 of 651 products checked, 579 throttled; the 11-26..11-29 sweeps: 0 ok each
+# day), while the daily catalog upkeep reads the same products in Agent Chrome tabs with no 429s (11-29: 770 of 773).
+# So a product the upkeep read in the last READS_MAX_AGE_H hours, at the URL its record still has, is judged from that
+# read and the store gets no request from this script; only products without one are read here.
+READS_DIR = ROOT / "growth" / "stock"
+READS_MAX_AGE_H = 36
+GO_RESERVE = 60           # seconds kept back from the store reads for the /go/ requests, on top of GO_GAP each
 RETRY_WAIT = 10.0         # before the one retry after a network error or a 5xx
 RETRY_AFTER_MAX = 60.0    # longest Retry-After honoured before the one direct retry after a 429 (r.jina.ai reads meanwhile)
 JINA_KEY = "r.jina.ai"
@@ -348,6 +361,59 @@ class Client:
         return out
 
 
+# ---------------------------------------------------------------- the upkeep's reads
+
+def load_reads(products: list[dict]) -> tuple[dict[str, dict], str | None]:
+    """{slug: row} from the newest growth/stock/<date>/reads.jsonl rows (tools/upkeep/read.py) read within
+    READS_MAX_AGE_H at the record's current URL and without an error, and the file they came from."""
+    files = sorted(READS_DIR.glob("2*/reads.jsonl"))
+    if not files:
+        return {}, None
+    urls = {p["slug"]: p["url"] for p in products}
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=READS_MAX_AGE_H)
+    out: dict[str, dict] = {}
+    for f in files[-2:]:   # yesterday's file fills what today's (maybe partial) one lacks; the newer row wins
+        for line in f.open(encoding="utf-8"):
+            try:
+                r = json.loads(line)
+                at = dt.datetime.fromisoformat(r["read_at"].replace("Z", "+00:00"))
+            except (ValueError, KeyError, TypeError):
+                continue
+            if r.get("error") or r.get("kind") == "amazon" or at < cutoff or urls.get(r.get("slug")) != r.get("url"):
+                continue
+            if not r.get("final_url"):
+                continue
+            out[r["slug"]] = r
+    return out, str(files[-1].relative_to(ROOT))
+
+
+def page_from_read(p: dict, rd: dict) -> dict:
+    """fetch()'s answer shape, from the upkeep's rendered read: the URL the tab ended on and the page's title (a store's
+    not-found page shows in its title; judge_page() reads it). No HTTP status is kept by the read: 200 stands for
+    "the page rendered"."""
+    title = str(rd.get("page_title") or "").replace("<", " ").replace(">", " ")
+    return {"url": p["url"], "status": 200, "redirects": 0 if rd["final_url"].split("?")[0] == p["url"].split("?")[0] else 1,
+            "final_url": rd["final_url"], "hops": [], "body": f"<title>{title}</title>", "upkeep": rd["read_at"]}
+
+
+def stock_from_read(p: dict, rd: dict) -> dict:
+    """judge_stock()'s answer shape from the upkeep read: the variant it matched (named, cart_variant, or by name and
+    price) and its availability in the product JSON the tab fetched."""
+    src = f"upkeep read {rd['read_at']}"
+    if rd.get("kind") != "shopify":
+        return {"available": None, "source": src, "detail": "not a Shopify store; the upkeep reads its stock from the page text"}
+    if rd.get("listing"):   # the product JSON did not load at that URL
+        return {"available": None, "source": src, "detail": f"product JSON: {rd['listing']}"}
+    how = str(rd.get("variant_how") or "")
+    if rd.get("v_avail") is None:
+        gone = how.startswith("named variant missing")
+        return {"available": None, "source": src, **({"gone": True} if gone else {}),
+                "detail": (f"variant {p.get('cart_variant') or variant_of(p['url'])} is no longer on the listing" if gone
+                           else f"variant not matched ({how})")}
+    return {"available": bool(rd["v_avail"]), "source": f"{src} (variant {rd.get('variant')}, {how})",
+            "store_price": rd.get("v_price"), "detail": ""}
+
+
 # ---------------------------------------------------------------- one product
 
 def throttled_reason(r: dict) -> str | None:
@@ -387,7 +453,8 @@ def judge_page(p: dict, r: dict) -> tuple[str, str]:
         home = re.fullmatch(r"(/[a-z]{2}(-[a-z]{2})?)?", norm_path(b.path))
         return "delisted", f"lands on the store's {'home' if home else 'listing'} page {r['final_url']}"
     if NOT_FOUND_TITLE.search(r["body"][:200000]):
-        return "broken", f"HTTP {st} but the page title says not found ({r['final_url']})"
+        return "broken", (f"the page title says not found ({r['final_url']})" if r.get("upkeep")
+                          else f"HTTP {st} but the page title says not found ({r['final_url']})")
     ha, hb = handle_of(a.path), handle_of(b.path)
     same_path = (ha == hb) if (ha and hb) else norm_path(a.path) == norm_path(b.path)
     if not same_host or not same_path:
@@ -604,12 +671,32 @@ def run(args) -> int:
         return 0
 
     started = now_utc()
-    client = Client(time.monotonic() + DEADLINE)
+    t_start = time.monotonic()
+    go_deadline = t_start + DEADLINE
+    # the store reads stop early enough for every /go/ request to be made
+    client = Client(go_deadline - GO_RESERVE - GO_GAP * (len(products) + len(aliases)))
     rows = {p["slug"]: {"slug": p["slug"], "brand": p["brand"], "url": p["url"], "in_stock": p.get("in_stock")} for p in products}
     order = interleave(products)
-    # 1. product pages
+    reads, reads_file = load_reads(products)
+    print(f"linkcheck: {len(reads)} of {len(products)} products judged from the upkeep's reads ({reads_file or 'none found'}); "
+          f"the rest are read from the stores")
+    # 0. products the upkeep read: no request to the store
     pages = {}
-    for p in spread(order, client, lambda p: p["url"]):
+    for p in order:
+        rd = reads.get(p["slug"])
+        if not rd:
+            continue
+        r = pages[p["slug"]] = page_from_read(p, rd)
+        verdict, detail = judge_page(p, r)
+        if verdict not in ("ok",):
+            detail += f" (upkeep read {rd['read_at']})"
+        rows[p["slug"]].update(checked_at=rd["read_at"], status=None, redirects=r["redirects"], final_url=r["final_url"],
+                               hops=[], page=verdict, page_detail=detail, source="upkeep read")
+        rows[p["slug"]]["stock"] = (stock_from_read(p, rd) if verdict in ("ok", "moved")
+                                    else {"available": None, "source": None, "detail": "not checked (page " + verdict + ")"})
+    left = [p for p in order if p["slug"] not in reads]
+    # 1. product pages
+    for p in spread(left, client, lambda p: p["url"]):
         r = client.get(p["url"], "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8")
         pages[p["slug"]] = r
         verdict, detail = judge_page(p, r)
@@ -623,7 +710,7 @@ def run(args) -> int:
     def js_url_of(p: dict) -> str | None:
         return product_json_url(p, pages[p["slug"]]["final_url"]) if rows[p["slug"]]["page"] in ("ok", "moved") else None
 
-    for p in spread(order, client, js_url_of):
+    for p in spread(left, client, js_url_of):
         row, page = rows[p["slug"]], pages[p["slug"]]
         if row["page"] not in ("ok", "moved"):
             row["stock"] = {"available": None, "source": None, "detail": "not checked (page " + row["page"] + ")"}
@@ -637,7 +724,7 @@ def run(args) -> int:
         entry = lmap.get(slug)
         if entry is None:
             r = {"status": None, "location": None}
-        elif time.monotonic() > client.deadline:
+        elif time.monotonic() > go_deadline:
             r = {"status": None, "location": None, "error": f"run deadline ({DEADLINE // 60} min) passed before this request"}
         else:
             if i:
@@ -691,7 +778,8 @@ def run(args) -> int:
         f["line"] = f"{f['kind'].upper()} {f['slug']}: {f['detail']}"
     row_list = [rows[p["slug"]] for p in products]
     line = summary_line(row_list, findings)
-    counts = {"products": len(row_list), "go_links": len(row_list) + len(alias_rows), "requests_to_stores": client.requests,
+    counts = {"products": len(row_list), "go_links": len(row_list) + len(alias_rows), "from_upkeep_reads": len(reads),
+              "requests_to_stores": client.requests,
               "requests_through_jina": client.jina_requests,
               "ok": sum(1 for r in row_list if r["slug"] not in {f["slug"] for f in findings})}
     for f in findings:
@@ -699,7 +787,7 @@ def run(args) -> int:
     out = Path(args.out) if args.out else OUT_DIR / f"{today}-links.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     doc = {"date": today, "started_at": started, "finished_at": now_utc(), "tool": "tools/linkcheck.py (DLC-35)",
-           "summary_line": line, "counts": counts, "throttled_stores": {k: t["why"] for k, t in client.throttled.items()},
+           "summary_line": line, "counts": counts, "upkeep_reads": reads_file, "throttled_stores": {k: t["why"] for k, t in client.throttled.items()},
            "findings": findings, "rows": row_list, "retired_aliases": alias_rows}
     out.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
