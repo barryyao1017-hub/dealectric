@@ -1,0 +1,110 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got gives the MacBook Air's measured charging current. On a 96 W Apple adapter with a 5 A cable, an M5 Air drew only 67.3 W (19.8 V × 3.39 A). Apple's own '70W' adapter offers 20 V/3.4 A (68 W) and delivered 65.1 W. So fast charging depends on one port holding about 3.4 A at 20 V over a 5 A e-marked cable: a 3 A cable stops every charger at 60 W, a 65 W rung stops at 3.25 A, and power above about 68 W does nothing for the Air.",
+ "standout": 2,
+ "standout_why": "I compared against Macworld's best MacBook charger guide (cited), thisUSB's MacBook Air guide (cited), Apple Support 102378, canitcharge.com and mynewcharger.com. thisUSB already says a 3 A cable carries at most 60 W, and thisUSB and mynewcharger quote Apple's 'Fast-charge capable with 70W or higher USB PD power source'. None of them gives a measured Air draw or current. canitcharge lists the Air's 'max input' as 70 W, which is a spec, not a reading. None of them notes that Apple's own 70W adapter offers only 20 V/3.4 A (68 W). ChatGPT said 100 W is 'not necessarily' faster but had no figure behind it.",
+ "decides": "This backs a single-port 70 W pick over a 100 W one when the Air is charged alone: one 20 V ≥3.4 A port plus a 5 A cable is all the Air uses. It also makes the split figure the deciding number for 'Air plus phone' buyers. By Anker's own table, the Anker Nano 70W (A121A) drops to 60 W + 5 W or 45 W + 22.5 W once a second device is plugged in, which is under the line. AOHi The Youth's 65 W + 65 W is 20 V × 3.25 A, about 2 W under the Air's measured 3.39 A. UGREEN's Nexode 200W (100 W + 100 W, UGREEN's figure) keeps the Air above the line with a phone plugged in. The shopper should also be told that the cable in the box decides the speed: a 3 A cable holds even Apple's adapters to 60 W.",
+ "candidates": [
+  "Anker Nano Charger 70W (A121A)",
+  "Baseus EnerFill FE22 GaN6 70W",
+  "AOHi The Youth 140W",
+  "UGREEN Nexode 200W 4-Port",
+  "UGREEN Nexode 100W 4-Port",
+  "Apple 70W USB-C Power Adapter"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Apple's fast-charge rule for the M5 MacBook Air (13- and 15-inch)",
+   "value": "\"Fast-charge capable with 70W or higher USB PD power source\"; in the box: \"40W Dynamic Power Adapter with 60W Max\"",
+   "source": "https://www.apple.com/macbook-air/specs/",
+   "source_title": "MacBook Air - Technical Specifications - Apple",
+   "read": "2026-12-01",
+   "note": "Same wording on the 13-inch and 15-inch columns. The rule names any USB PD source, not Apple adapters only. The 70W USB-C Power Adapter is a configure-to-order option."
+  },
+  {
+   "product": "general",
+   "label": "Apple's fast-charge pairings for MacBook Air (2022 or later)",
+   "value": "140W, 96W or 70W USB-C Power Adapter with a USB-C to MagSafe 3 Cable or a USB-C charge cable; 67W for 13.6-inch models only; claim: up to 50% in around 30 minutes",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro - Apple Support",
+   "read": "2026-12-01",
+   "note": "The page gives no cable rating and lists no third-party adapters."
+  },
+  {
+   "product": "general",
+   "label": "MacBook Air M5 measured peak draw on a larger adapter",
+   "value": "67.3 W live (19.8 V × 3.39 A) on Apple's 96W adapter, which advertised 94 W (20 V/4.7 A)",
+   "source": "https://usbconnectioninformation.com/tested/apple-96w-usb-c/",
+   "source_title": "Apple 96W USB-C tested - USB Connection Information",
+   "read": "2026-12-01",
+   "note": "MacBook Air M5 16 GB/1 TB (test laptop named on usbconnectioninformation.com/gear/), low battery, Apple 240W woven 5 A cable. Readings come from the site's own app, not an inline meter. No byline or test date (footer © Daniel Gauthier). The Air pulls about 3.4 A at 20 V even when 4.7 A is on offer."
+  },
+  {
+   "product": "general",
+   "label": "Same charger on a 3 A (non-e-marked) cable",
+   "value": "Contract drops to 60 W (20 V, up to 3 A)",
+   "source": "https://usbconnectioninformation.com/tested/apple-96w-usb-c/",
+   "source_title": "Apple 96W USB-C tested - USB Connection Information",
+   "read": "2026-12-01",
+   "note": "Apple 60W woven charge cable (1 m). The page says the wire, not the charger, sets the limit."
+  },
+  {
+   "product": "Apple 70W USB-C Power Adapter",
+   "label": "Advertised top profile and live draw on a MacBook Air",
+   "value": "Advertises 68 W (20 V up to 3.4 A); label reads 20.6 V at 3.4 A; live draw 65.1 W (19.8 V × 3.29 A); 60 W on a 3 A cable",
+   "source": "https://usbconnectioninformation.com/tested/apple-70w-usb-c/",
+   "source_title": "Apple 70W USB-C tested - USB Connection Information",
+   "read": "2026-12-01",
+   "note": "Anker 240W 5 A EPR cable, Air with a low battery. Apple's own 70 W part offers 3.4 A at 20 V, not 3.5 A."
+  },
+  {
+   "product": "Apple 67W USB-C Power Adapter",
+   "label": "Advertised top profile and live draw on a MacBook Air",
+   "value": "Advertises 65.4 W (20 V up to 3.27 A); live draw 62.5 W (19.7 V × 3.17 A); 60 W on a 3 A cable",
+   "source": "https://usbconnectioninformation.com/tested/apple-67w-usb-c/",
+   "source_title": "Apple 67W USB-C tested - USB Connection Information",
+   "read": "2026-12-01",
+   "note": "Puts the 65-67 W class about 2.6 W below the 70 W adapter's live draw on the same rig."
+  },
+  {
+   "product": "Anker Nano Charger 70W (A121A)",
+   "label": "Per-port profiles and two-device split (maker)",
+   "value": "USB-C1: 5V/3A, 9V/3A, 15V/3A, 20V/3.5A (70W Max); USB-C2 adds 10V/2.25A; two ports: \"45W + 22.5W or 60W + 5W\"; three ports: 45W + 7.5W + 7.5W",
+   "source": "https://www.anker.com/products/a121a-70w-3-ports-charger",
+   "source_title": "Anker Nano Charger (70W, 3 Ports) - Anker US",
+   "read": "2026-12-01",
+   "note": "Anker's figures ('internal lab testing'). With a phone plugged in, the laptop port gets at most 60 W, under Apple's 70 W line. The US store page showed 'Sold Out' with Notify Me and no price on 2026-12-01."
+  },
+  {
+   "product": "Anker Nano Charger 70W (A121A)",
+   "label": "PDO read and sustained load (tester)",
+   "value": "Both USB-C ports: 5V/3A, 9V/3A, 15V/3A, 20V/3.5A; PPS 5-11 V at 5 A, 5-16 V at 3 A, 5-21 V at 3.5 A; held 70 W for 4 hours with no throttling; efficiency 85.8-92.7%",
+   "source": "https://charge-test.com/anker-nano-70w-a121a-review-record-efficiency-in-a-pocket-sized-3-port-charger/",
+   "source_title": "Anker Nano 70W (A121A) Review: Record Efficiency in a Pocket-Sized 3-Port Charger - Charge-Test",
+   "read": "2026-12-01",
+   "note": "Michael Barton, 2026-04-06. Not tested on a MacBook. Charge-Test gives the two-port split as 45 W + 20 W."
+  },
+  {
+   "product": "Baseus EnerFill FE22 GaN6 70W",
+   "label": "Store listing",
+   "value": "$39.99 (compare-at $39.99), one variant, available",
+   "source": "https://www.baseus.com/products/enerfill-fe22-gan-fast-charger-2c-u-70w",
+   "source_title": "Baseus EnerFill FE22 GaN6 3-Port Fast Charger 2C+U 70W",
+   "read": "2026-12-01",
+   "note": "Read from the product .js via the r.jina.ai proxy because the direct page returned 429. The description gives only '70W ... across 2C+U ports': no per-port PDO, no split table, no input range, no PPS/AVS."
+  }
+ ],
+ "unsourced": [
+  "A MacBook Air test on any third-party 70 W charger (Anker A121A, Baseus FE22) showing live draw or Apple's 50%-in-30-minutes result: I looked at USB Connection Information's tested index, Charge-Test and search results and found none.",
+  "Whether the Air reaches Apple's 50%-in-30-minutes on a 60 W contract (3 A cable) or on 20 V/3.25 A (65 W rung). No Apple or tester page measured time-to-50% at those limits.",
+  "Baseus FE22 per-port PDOs, two-device split and US input range: the baseus.com description has none, and I found no tester's PDO read.",
+  "The A121A price today: anker.com shows Sold Out with no price, and I did not read Amazon."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 22,
+  "cost_usd_list": 1.3907231999999996
+ }
+}
