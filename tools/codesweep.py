@@ -106,8 +106,11 @@ CART_HOST = {"www.soundcore.com": "us.soundcore.com"}
 # parked on https://us.soundcore.com/cart.js (a JSON URL, so no redirect to www.soundcore.com) answered the product
 # and cart calls with 200s. Soundcore's checks now run in such a tab; PLAIN_HTTP stays as the mechanism, empty.
 PLAIN_HTTP: set[str] = set()
-# The path a store's tab opens on, when the store's home page would send the tab away from its cart host.
-TAB_PATH = {"us.soundcore.com": "/cart.js"}
+# The path a store's tab opens on, when the store's home page would send the tab away from its cart host, or when
+# the store's own page scripts freeze the tab after a cart add (Aurzen, 2026-11-30: adding the ZIP Pro froze a tab on
+# its home page, even fetch's 20 s abort never fired, every check on it went unanswered; from /cart.js, no store
+# script loads and all calls answered in under a second).
+TAB_PATH = {"us.soundcore.com": "/cart.js", "aurzen.com": "/cart.js"}
 BY_SLUG = {p["slug"]: p for p in PRODUCTS}
 
 # Five cart calls per check (the product lookup only on a product's first check; its variant is cached), a short pause
