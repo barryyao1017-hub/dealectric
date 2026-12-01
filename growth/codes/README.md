@@ -97,7 +97,7 @@ runs from that page (OpenCart: POST `index.php?route=checkout/cart/add` with `pr
 cart afterwards; never check out). A code with `"hand_checked": true` in `src/coupons.json` is skipped by the sweep,
 and the site says "checked by hand in K&F Concept's cart, last passed <date>" for it, never "tested daily"; such codes
 are left out of the site-wide "tested daily" counts and the site-wide last-check date. Give every hand-checked code an
-`expires` date (Awin's promotions list has it), because nothing notices early when one dies. The codes run on
+`expires` date (Awin's promotions list has it), because nothing notices early when one dies. WooCommerce stores (Zowietek, AV Access) are tested with `tools/codecheck_woo.py`; until the daily store check calls it, their codes carry the flag too. The codes run on
 kentfaith.com only; kfconcept.com rejects them.
 
 ## Product links: the daily link check (DLC-35)
