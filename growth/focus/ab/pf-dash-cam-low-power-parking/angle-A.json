@@ -1,0 +1,121 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states where each 'under 40 mA' figure was measured. rcg530 meters the 12 V side of the hardwire kit, so his 7 mA for the Vantrue E1 Pro S includes the kit. The owner reading for the VIOFO A329S 2CH that comes close to 40 mA (41 mA) was taken at 5 V on the USB-C lead between the HK6 and the camera, which is about 17 mA at 12 V. VIOFO's own 20 mA at 12 V covers the camera alone, uses a 3CH unit, and leaves out the HK6. The E1 Pro S also stays under 40 mA only in plain low-power collision detection: its AOV parking modes draw 43–73 mA, and it draws 246 mA while writing each impact clip.",
+ "standout": 2,
+ "standout_why": "I compared five pages ChatGPT got. Dashlore's measured table (cited) lists rcg530's 7 mA and 69 mA AOV figures for the E1 Pro S, and its 34 mA for the A329S 3CH, without saying that rcg530 meters the kit's 12 V side. It notes kit draw only for the VIOFO A149 Pro Duo (HK6 6 mA) and the T330 (HK4 3 mA), and it has nothing on 5 V vs 12 V or on current while a clip is written. GearNudge gives the A329S as '~29mA (1-channel) or ~39mA (2-channel)' and the U3000 as 'about 10mA' with no voltage or method. Dashlore's battery-drain guide and Thinkware's US parking page give no measurement point. Thinkware's page gives no mA at all. BlackVue's wake-up test page says 'under 1mA' with no voltage and no word on the hardwiring cable. ChatGPT's answer put the E1 Pro S at 7 mA and the A329S 2CH at 39 mA as if both were figures taken the same way at the battery.",
+ "decides": "This confirms the E1 Pro S (ours) as the third pick, but only when it is set to Low-Power Collision Detection. rcg530 measured 7 mA at 12.6 V on the 12 V side of the hardwire kit, with recording starting 1.37–1.42 s after an impact. Its AOV modes, which Vantrue promotes, go over the 40 mA line (43–73 mA, and Augustus measured 1.15 W ≈ 91 mA at 12.6 V in AOV 1 fps), so the page has to name the mode. Each impact clip costs about 2 mAh (246 mA × 30 s), so even 10 events a day add only about 0.85 mA averaged over the day. The VIOFO A329S 2CH should be footnoted rather than ranked as a measured fit. The one 12 V reading near the line (39 mA, Safe Drive Solutions via Dashlore) sits 1 mA under it. Camera-only figures (17 mA from the 5 V reading, VIOFO's 20 mA for a 3CH) need the HK6's idle draw added, and the HK6 idle figure I found is secondhand. The order at the top is unchanged: the Vueroid S1 4K Infinite (1 mA at 12.6 V, rcg530; wake 1 s) and the BlackVue Elite 9 (BlackVue's manual: ≤1 mA in Power Saving Mode) are both about 7× below the E1 Pro S.",
+ "candidates": [
+  "Vueroid S1 4K Infinite",
+  "BlackVue Elite 9 2CH",
+  "Vantrue Element 1 Pro S",
+  "Thinkware U3000 Pro",
+  "VIOFO A329S 2CH",
+  "BlackVue Elite 8"
+ ],
+ "findings": [
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Low-power collision detection, idle",
+   "value": "7 mA at 12.6 V (0.09 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, post #2, 2026-10-16. Tested on pre-release firmware EFI242 supplied at the end of September; rcg530 says shipping units may differ. The post mentions a hardwire kit without naming it. In the A329S thread (post #5, 2026-05-12) rcg530 says he monitors the 12 V side of the hardwire kit, so this reading includes the kit."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Current while writing an impact clip (low-power collision detection)",
+   "value": "246 mA at 12.6 V (3.10 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, post #2. The clip is 30 s, so each event costs 246 × 30 / 3600 ≈ 2.05 mAh. Ten events a day ≈ 20.5 mAh, or about 0.85 mA averaged over 24 h. Recording starts 1.37–1.42 s after the impact."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "AOV parking modes (over the 40 mA line)",
+   "value": "AOV collision detection idle 69 mA; AOV time-lapse 1 SPF 73 mA; 2 SPF 43 mA; all at 12.6 V",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, post #2. Separately, Augustus (post #4, 2026-10-23, https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-testing-vortex-radar.61873/) measured 1.15 W in AOV 1 fps collision detection with a VP03 (II) hardwire cable, against Vantrue's pre-release claim of 0.4 W. 1.15 W / 12.6 V ≈ 91 mA."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Low Power Impact Detection: owner reading at 5 V on the camera lead",
+   "value": "41 mA at 5.005 V (≈ 17 mA at 12 V, camera only)",
+   "source": "https://dashcamtalk.com/forum/threads/viofo-a329s-low-impact-parking-mode-usage.61244/",
+   "source_title": "Viofo a329s Low impact parking mode usage | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "Forester25 (posts #1 and #4, 2026-05-11/12) used a USB-C tester between the HK6 and the camera on a 2CH unit. LateralNW (#2) and GPak (#6) converted the reading to ≈17 mA at 12 V. GPak (#3), relaying a 2025 chart from memory, puts the HK6's own idle draw at about 8 mA and the total at 'approximately 42mA, or so'. GPak's two numbers do not add up (17 + 8 ≈ 25 mA), and no one in the thread measured the total on the 12 V battery side."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "Maker's Low Power Impact Detection standby figure",
+   "value": "0.24 W / 20 mA at 12 V (measured on an A329S 3CH)",
+   "source": "https://www.viofo.com/products/viofo-type-c-hk6-acc-hardwire-kit-for-a329s-series-support-hybrid-parking-mode",
+   "source_title": "VIOFO HK6 USB-C Hardwire Kit for A329S Series Hybrid Parking Mode",
+   "read": "2026-12-01",
+   "note": "Read through r.jina.ai after a 429 on the direct fetch. The page says 'Test data based on A329S 3CH' and gives the HK6's own draw only with the camera off (≤300 µA). Price: HK6 $25.99 without fuses, $32.99 for the 8-piece fuse set. VIOFO's blog (https://www.viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/highlights-of-the-a329s-series-what-are-low-power-impact-mode-hybrid-parking-mode) also says 20 mA at 12 V and that recording starts within 2 s of an impact."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Tester reading at 12 V, LPID, 2CH",
+   "value": "39 mA at 12 V",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "Safe Drive Solutions, as listed by Dashlore. Dashlore does not say whether the HK6 is included. On the same page rcg530 measured the A329S 3CH at 34 mA at 12.6 V on the kit's 12 V side."
+  },
+  {
+   "product": "Vueroid S1 4K Infinite",
+   "label": "Extreme Low Power Mode (ELPM), idle",
+   "value": "1 mA at 12.6 V (0.01 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vueroid-s1-4k-infinite-testing-review-rcg.54872/post-650977",
+   "source_title": "Vueroid S1-4K Infinite - Testing/Review - RCG | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, 2025-09-06. Recording starts 1 s after the impact. Draw is slightly higher for the first 20 s after an impact while the interior camera stays on (no figure given). A 3-wire hardwire cable is in the box and parking mode needs it; the lowest cutoff is 11.0 V."
+  },
+  {
+   "product": "BlackVue Elite 9 2CH",
+   "label": "Maker's power figures by mode",
+   "value": "Power Saving ≤1 mA; parking mode (GPS off, 2CH) avg. 360 mA at 12 V; normal (GPS on, 2CH) avg. 460 mA at 12 V",
+   "source": "https://manual.blackvue.com/?p=10473",
+   "source_title": "BlackVue ELITE 9 manual – product specifications",
+   "read": "2026-12-01",
+   "note": "The manual gives 12 V for the averaged modes but no voltage on the Power Saving line, and does not say whether the hardwiring cable's draw is counted. Its 1CH heading repeats the 2CH numbers (460/360 mA), which looks like a labelling error. BlackVue's wake-up test page (https://media.blackvue.com/elite-power-saving-parking-mode-wakeup-test-blackvue-deep-dive/) says Elite models start recording 'in under 1 second', without naming the model tested."
+  },
+  {
+   "product": "Thinkware U3000 (original, not Pro)",
+   "label": "Tester readings by parking mode, 2CH",
+   "value": "Energy saving 9 mA; radar 16 mA; motion detection 260–270 mA; all at 13.8 V",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "Safe Drive Solutions, as listed by Dashlore. Converted at constant power to the 12.6 V used for the Vantrue and Vueroid readings: 9 × 13.8 / 12.6 ≈ 9.9 mA and 16 × 13.8 / 12.6 ≈ 17.5 mA. These are for the original U3000, not the U3000 Pro."
+  },
+  {
+   "product": "general",
+   "label": "How the 'under 1 mA' class was metered",
+   "value": "Fluke 117 in line, average-current display; Elite 8 read 0.000–0.001 mA",
+   "source": "https://dashcamtalk.com/forum/threads/testing-low-power-parking-modes.55778/",
+   "source_title": "Testing Low Power Parking Modes | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "Vortex Radar, post #1, 2025-09-29. He puts traditional parking modes at 300–600 mA. Setups differed (Thinkware and BlackVue on 2 channels, the others on 3), and IR LED states were not controlled. Per-model figures for the A329S, S1-4K and U3000 are in chart images only."
+  }
+ ],
+ "unsourced": [
+  "A measured idle draw for the VIOFO HK6 with the camera running in LPID. Only GPak's secondhand '~8 mA' recollection exists; VIOFO gives only ≤300 µA with the camera off.",
+  "Whether BlackVue's ≤1 mA Power Saving figure for the Elite 9 includes the hardwiring cable, and at what voltage. The manual is silent, and the AU support page returned 403.",
+  "A Thinkware or named-tester mA figure for the U3000 Pro in radar or energy-saving mode. Thinkware's US parking page and the DashCamTalk U3000 Pro review give none; a retailer snippet's '4.8 mA' was not opened or verified.",
+  "Vantrue's own parking-current claim for the Element 1 Pro S. The /products/e1-pro-s URL returns 'Page not found', and I did not open the separate Element 1 Pro S listing.",
+  "Current draw of Vantrue's VP03 (II) hardwire cable itself.",
+  "The A329S 2CH measured as a total at the 12 V battery side with the HK6 in line. The forum thread never got that reading, and Dashlore's 39 mA does not say whether the kit was included."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.4751328000000006
+ }
+}

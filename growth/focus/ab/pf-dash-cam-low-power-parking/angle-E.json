@@ -1,0 +1,165 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states what the sub-10 mA cameras cost once an impact wakes them. rcg530 (DashCamTalk) timed the Vueroid S1-4K Infinite at 1 s, the BlackVue Elite 9 at within 1 s and the Vantrue E1 Pro S at 1.37-1.42 s from impact to recording, and the first clip from each is unbuffered. rcg530 also measured the E1 Pro S at 246 mA at 12.6 V for its 30-second clip, so each impact uses about as much charge as 18 minutes of its 7 mA standby.",
+ "standout": 2,
+ "standout_why": "I compared five pages: Dashlore's measured table (cited), GearNudge (cited), BlackVue's wake-up test page (cited), the DashCamTalk 'Testing Low Power Parking Modes' thread (cited) and the Thinkware parking pages. Dashlore lists standby mA only, and it says none of its rows report wake time or clip draw. BlackVue's page gives 'under 1 second' for ELITE models in general and does not compare other brands. GearNudge gives figures without naming who measured them. The DashCamTalk thread gives the Elite 8 0.000-0.001 mA reading but no wake times. No page puts the wake delay, buffering and clip-time current of the under-40 mA candidates side by side. None separates VIOFO's camera-side figure from its battery-side figure either. Several pages cite the A329S at 39 mA, which Dashlore credits to Safe Drive Solutions, but none says VIOFO's own claim is 20 mA at 12 V.",
+ "decides": "The finding confirms the three picks rather than changing them. Measured standby is 1 mA for the Vueroid S1-4K Infinite and BlackVue Elite 9 and 7 mA for the Vantrue E1 Pro S, all at about 12.6 V. Within the line it separates them: the Vueroid and BlackVue start recording within about 1 s, and the Vantrue takes 1.4 s in its 7 mA mode. The E1 Pro S only meets the line in Low Power Collision Detection: its AOV collision mode measured 69 mA at 12.6 V (rcg530), so the page must name that mode. The VIOFO A329S 2CH is a borderline case: 39 mA at 12 V battery-side (Safe Drive Solutions, via Dashlore) against VIOFO's claimed 20 mA. A DashCamTalk forum estimate put the camera plus HK6 kit near 42 mA. List it as 'just inside the line on one tester's reading', not as a clear pass. For the Thinkware U3000 Pro there is no mA figure at a stated voltage, so it cannot be ranked on draw.",
+ "candidates": [
+  "Vueroid S1-4K Infinite",
+  "BlackVue Elite 9 2CH",
+  "Vantrue Element 1 Pro S (E1 Pro S)",
+  "VIOFO A329S 2CH",
+  "Thinkware U3000 Pro 2CH",
+  "BlackVue Elite 8 1CH",
+  "Thinkware U3000 2CH"
+ ],
+ "findings": [
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Standby draw, Low Power Collision Detection",
+   "value": "7 mA at 12.6 V (0.09 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, post #2, 2026-10-16. Pre-release firmware (EFI242 is named in the same post). The post does not name the instrument or the hardwire kit."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Draw while recording the impact clip",
+   "value": "246 mA at 12.6 V (3.10 W) for a 30 s clip",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, 2026-10-16. Arithmetic: 246 mA × 30 s = 2.05 mAh per impact, the same charge as 2.05 / 7 = 0.29 h (about 18 min) of standby. 24 h of standby at 7 mA uses 168 mAh."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Impact to recording start, Low Power Collision Detection",
+   "value": "1.37-1.42 s; 4K 30 fps, 30 s, unbuffered",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, 2026-10-16, 'based on numerous test runs'."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Standby draw, AOV Collision Detection (1 fps)",
+   "value": "69 mA at 12.6 V (0.87 W); 205 mA after impact",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, 2026-10-16. Over the 40 mA line, so only the Low Power Collision mode qualifies. In AOV mode Vortex Radar timed the switch to full recording at 0.6 s (https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-testing-vortex-radar.61873/, post #7, 2026-11-02)."
+  },
+  {
+   "product": "Vueroid S1-4K Infinite",
+   "label": "Standby draw, Extreme Low Power Mode (ELPM)",
+   "value": "1 mA at 12.6 V (0.01 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vueroid-s1-4k-infinite-testing-review-rcg.54872/",
+   "source_title": "Vueroid S1-4K Infinite - Testing/Review - RCG | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, post #2, 2025-09-06; power notes added 2025-09-08, post last edited 2026-06-15. The instrument is not named. ELPM runs together with the Impact & Motion or Impact & Time-Lapse mode."
+  },
+  {
+   "product": "Vueroid S1-4K Infinite",
+   "label": "Impact to recording start, ELPM",
+   "value": "1 s; 30 s clips, unbuffered, from every parking camera",
+   "source": "https://dashcamtalk.com/forum/threads/vueroid-s1-4k-infinite-testing-review-rcg.54872/",
+   "source_title": "Vueroid S1-4K Infinite - Testing/Review - RCG | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530 also notes slightly higher draw for the first 20 s after an impact with the 'ICOff' settings. The clip-time current appears only in chart images, which could not be read."
+  },
+  {
+   "product": "Vueroid S1-4K Infinite",
+   "label": "Low-power mode draw as Notebookcheck states it",
+   "value": "under 2 mA",
+   "source": "https://www.notebookcheck.net/Vueroid-S1-4K-Infinite-2-channel-dash-cam-review.1401185.0.html",
+   "source_title": "Vueroid S1-4K Infinite 2-channel dash cam review | Notebookcheck",
+   "read": "2026-12-01",
+   "note": "Stephen Pereyra, 2026-09-17. The review does not say whether Notebookcheck measured this or took it from Vueroid."
+  },
+  {
+   "product": "BlackVue Elite 9 2CH",
+   "label": "Standby draw, Power Saving Mode",
+   "value": "1 mA (0.01 W)",
+   "source": "https://dashcamtalk.com/forum/threads/blackvue-elite-9-testing-review-rcg.59275/",
+   "source_title": "BlackVue Elite 9 - Testing/Review - RCG | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, post #13, 2025-12-12 (updated 2025-12-14), firmware 1.002. The supply read 12.52-12.72 V in the same tests. The camera records for 3 minutes after ACC turns off before it enters low power."
+  },
+  {
+   "product": "BlackVue Elite 9 2CH",
+   "label": "Impact to recording start, Power Saving Mode",
+   "value": "within 1 s; 60 s clip at 30 fps, unbuffered",
+   "source": "https://dashcamtalk.com/forum/threads/blackvue-elite-9-testing-review-rcg.59275/",
+   "source_title": "BlackVue Elite 9 - Testing/Review - RCG | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, 2025-12-12. Later impacts in the 4-minute window after a clip get buffered clips with 10-12 s before impact. On 2025-12-14 rcg530 reported impacts missed 10-15% of the time from the low-power state, and could not reproduce it on 2025-12-15 after swapping cables and power supplies."
+  },
+  {
+   "product": "BlackVue Elite (series)",
+   "label": "Maker's Power Saving claims",
+   "value": "under 1 mA; wakes and records in under 1 s; may have no pre-impact buffer",
+   "source": "https://media.blackvue.com/elite-power-saving-parking-mode-wakeup-test-blackvue-deep-dive/",
+   "source_title": "ELITE Power Saving Parking Mode Wakeup Test | BlackVue Deep Dive",
+   "read": "2026-12-01",
+   "note": "Maker's page, dated 2025-09-19. It covers ELITE models generally and links the ELITE 8. It gives no figure for clip-time current. ChatGPT already cited this page."
+  },
+  {
+   "product": "BlackVue Elite 8 1CH",
+   "label": "Standby draw, low-power parking",
+   "value": "0.000-0.001 mA (at the meter's resolution floor)",
+   "source": "https://dashcamtalk.com/forum/threads/testing-low-power-parking-modes.55778/",
+   "source_title": "Testing Low Power Parking Modes | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "Vortex Radar, post #1, 2025-09-29, Fluke 117 inline. The voltage is not stated. The same post puts regular parking modes on five models at roughly 300-600 mA. ChatGPT already cited this thread."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "Maker's Low Power Impact Detection standby figure",
+   "value": "20 mA at 12 V (0.24 W); HK6 kit ≤300 µA with the camera off",
+   "source": "https://www.viofo.com/products/viofo-type-c-hk6-acc-hardwire-kit-for-a329s-series-support-hybrid-parking-mode",
+   "source_title": "VIOFO HK6 USB-C Hardwire Kit for A329S Series Hybrid Parking Mode",
+   "read": "2026-12-01",
+   "note": "VIOFO's claim. Read through the r.jina.ai proxy. HK6 is from $25.99 without fuses, $32.99 with the 8-fuse set, read 2026-12-01."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Low Power Impact Detection, camera side of the HK6",
+   "value": "41 mA at 5.005 V (USB-C side), about 16 mA at 12.6 V by power",
+   "source": "https://dashcamtalk.com/forum/threads/viofo-a329s-low-impact-parking-mode-usage.61244/",
+   "source_title": "Viofo a329s Low impact parking mode usage | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "Forester25, post #1, 2026-05-11, with a USB-C tester between the HK6 and the camera. Arithmetic: 0.041 A × 5.005 V = 0.205 W, and 0.205 / 12.6 = 16.3 mA, ignoring kit losses (LateralNW gave about 17 mA). GPak (2026-05-12) estimated about 42 mA at 12 V with the HK6 added, recalling an idle HK6 draw of about 8 mA. That is an estimate, not a reading. rcg530 (post #5) says his chart values were taken at 12.6 V on the kit's 12 V side."
+  },
+  {
+   "product": "VIOFO A329S 2CH / 3CH",
+   "label": "Low Power Impact Detection, battery side",
+   "value": "2CH 39 mA at 12 V (Safe Drive Solutions); 3CH 34 mA at 12.6 V (rcg530)",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "Dashlore's table, citing the named testers. I did not open the original Safe Drive Solutions source. The battery-side readings are about twice VIOFO's 20 mA claim. ChatGPT already cited this page."
+  },
+  {
+   "product": "Thinkware U3000 2CH (not the Pro)",
+   "label": "Standby draw, Energy Saving and Radar modes",
+   "value": "9 mA (Energy Saving) and 16 mA (Radar), at 13.8 V regulated",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "Safe Drive Solutions as Dashlore cites it, with front and rear cameras. These readings are for the original U3000, not the U3000 Pro that Dealectric lists. ChatGPT already cited this page."
+  }
+ ],
+ "unsourced": [
+  "Thinkware U3000 Pro radar or Energy Saving standby in mA at a stated voltage. BlackboxMyCar's U3000 Pro page (read through the proxy) gives only a 5.6 W 2CH mean and no mA figure. A search snippet showed a '4.8mA' fragment from a BlackboxMyCar listing, but it was not on the page I opened. I found no DashCamTalk or other named measurement for the Pro.",
+  "Clip-time current for the Vueroid S1-4K Infinite and BlackVue Elite 9 after a low-power wake: rcg530's figures for both are in spreadsheet images that could not be read, and BlackVue's page gives none.",
+  "The hardwire kit and instrument rcg530 used for the E1 Pro S 7 mA reading. Post #2 names neither, so I could not confirm whether the reading includes the kit's own draw. In a separate thread (61873) Vortex Radar used a VP03 kit, but those readings are in images.",
+  "An independent reading of the HK6's own idle draw with the A329S connected. GPak recalled about 8 mA from another thread, with the figures in images, and VIOFO's ≤300 µA applies with the camera off."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.6621267999999998
+ }
+}

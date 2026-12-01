@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the under-40 mA figures only apply once the camera has actually entered its low-power state through the maker's ACC hardwire kit. VIOFO's Low Power Impact Detection appears only with an HK4 or HK6 kit. In VIOFO's Hybrid mode the camera records normal parking first and switches to LPID only at the set cut-off voltage or time. Thinkware says that if the ACC wire is on a constant fuse, the camera never enters parking mode and draws full power (about 3-4 W) all night.",
+ "standout": 2,
+ "standout_why": "I compared the cited pages: dashlore parking-draw-ma, gearnudge, the BlackVue Elite wake-up test, thinkwarestore parking-mode, the DashCamTalk 'Testing Low Power Parking Modes' thread and BlackboxMyCar's recommendation article. I also checked the uncited Dashlore guide and milewitness. None of the cited pages says that low-power mode needs a specific ACC kit, describes VIOFO's Hybrid switch-over, or warns about the constant-fuse wiring fault. Dashlore lists HK4 (3 mA) and HK6 (6 mA) kit draws in two rows only. BlackboxMyCar covers the missing pre-impact buffer but not the wiring. Milewitness, which ChatGPT did not cite, has a general wrong-fuse warning and the HK6 300 µA figure but nothing on Hybrid or LPID availability. The fact that BlackVue's own ELITE 10 FAQ gives 'within 2 seconds', not the promo's 'under 1 second', is also absent from every cited page.",
+ "decides": "The pick doesn't change: BlackVue Elite or Vueroid under 1 mA, then the Vantrue Element 1 Pro S at 7 mA, then the Thinkware U3000 Pro, all below 40 mA. What changes is the condition attached to each row. A camera meets the number only when it is hardwired with the ACC lead on a switched fuse and its impact-only low-power mode is selected. The VIOFO A329S row has to say 'with HK4/HK6 and LPID selected; Hybrid mode draws normal parking current until the cut-off'. For every sub-40 mA row the trade-off is no footage before the impact: the Vantrue starts recording 1.37-1.42 s after the hit and the BlackVue ELITE 10 within 2 s. That supports offering Thinkware radar, which wakes before contact, as the alternative for shoppers who need to see the approach.",
+ "candidates": [
+  "BlackVue Elite 9 2CH",
+  "Vueroid S1 4K Infinite",
+  "Vantrue Element 1 Pro S",
+  "Thinkware U3000 Pro 2CH",
+  "VIOFO A329S"
+ ],
+ "findings": [
+  {
+   "product": "VIOFO A329S",
+   "label": "Hybrid Parking Mode only switches to low power at a cut-off",
+   "value": "Records in normal parking mode (1 fps time-lapse, low bitrate or event detection) and switches to Low Power Impact Mode once the preset cut-off voltage or cut-off time is reached",
+   "source": "https://www.viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/highlights-of-the-a329s-series-what-are-low-power-impact-mode-hybrid-parking-mode",
+   "source_title": "Highlights of the A329S Series: What Are Low Power Impact Mode & Hybrid Parking Mode? (VIOFO, 2025-12-24)",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai proxy because viofo.com returned 429. Cut-off voltage needs the HK6; the HK4 only supports cut-off time. In Hybrid mode the draw stays at normal parking levels until the switch, so the under-40 mA figure applies only after it."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "LPID draw (maker)",
+   "value": "20 mA at 12 V (0.24 W), A329S 3CH; recording starts within 2 s of impact",
+   "source": "https://www.viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/highlights-of-the-a329s-series-what-are-low-power-impact-mode-hybrid-parking-mode",
+   "source_title": "Highlights of the A329S Series (VIOFO)",
+   "read": "2026-12-01",
+   "note": "VIOFO calls this its 'minimum' draw. Clips run 1 to 3 minutes and the article mentions no pre-impact footage. The HK6 product page repeats '0.24W (20mA at 12V)... Test data based on A329S 3CH'."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "LPID availability depends on the power cable",
+   "value": "LPID is 'only available if you are using an HK4 or HK6 hardwiring kit' (or a battery pack with a spliced output cable)",
+   "source": "https://support.blackboxmycar.com/en-US/why-is-the-low-power-impact-detection-parking-mode-not-available-on-my-viofo-a329sa329t-dash-cam-2590980",
+   "source_title": "Why is the Low Power Impact Detection parking mode not available on my VIOFO A329S/A329T dash cam? (BlackboxMyCar)",
+   "read": "2026-12-01",
+   "note": "BlackboxMyCar is a named retailer's support page. Its other advice is to update to the latest firmware. A 12 V socket adapter does not offer the mode."
+  },
+  {
+   "product": "VIOFO A329S",
+   "label": "HK6 hardwire kit own draw and price",
+   "value": "≤300 µA with the camera off; $25.99 (no fuses) or $32.99 (8-piece fuse set)",
+   "source": "https://www.viofo.com/products/viofo-type-c-hk6-acc-hardwire-kit-for-a329s-series-support-hybrid-parking-mode",
+   "source_title": "VIOFO HK6 USB-C Hardwire Kit for A329S Series Hybrid Parking Mode",
+   "read": "2026-12-01",
+   "note": "Read through the proxy. The page says it 'offers 4 voltage cut-off options' but the text gives no values. It switches automatically between normal parking and LPID based on Cut-off Voltage and Cut-off Time. Supports the A229 Ultra, A119 M Pro and A329S Series."
+  },
+  {
+   "product": "general",
+   "label": "ACC wire on a constant fuse means parking mode never starts",
+   "value": "'If the Red ACC wire is mis wired to a constant fuse, the dash cam will never enter Parking Mode' and 'will draw full power continuously overnight'; full operating draw about 3-4 W",
+   "source": "https://support.thinkware.com/hc/en-us/articles/56427794617875-My-vehicle-battery-drains-after-installing-the-dash-cam",
+   "source_title": "My vehicle battery drains after installing the dash cam – Thinkware Help Center",
+   "read": "2026-12-01",
+   "note": "Read through the proxy because the page returned 403 directly. Thinkware recommends a 12.0 V cut-off, or 12.2 V for older batteries. With the OBD-II cable, entering parking mode takes the waiting time (30 s default, up to 5 min) plus about 5 min for gas cars or 10 min for EVs and hybrids. Arithmetic: 3-4 W ÷ 12 V ≈ 250-330 mA, roughly 6-8 times the 40 mA line."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Low-power collision detection draw and wake",
+   "value": "7 mA at 12.6 V (0.09 W) waiting; recording starts 1.37-1.42 s after impact; 30 s unbuffered 4K clip at 246 mA at 12.6 V",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A (DashCamTalk, rcg530, post #2, 2026-10-16)",
+   "read": "2026-12-01",
+   "note": "rcg530 tested on pre-release firmware supplied at the end of September. The mode uses the TurboBoot kernel. The thread doesn't say whether the hardwire kit's draw is included. The AOV collision mode, which keeps a 1 fps pre-impact record, draws 69 mA at 12.6 V, above the 40 mA line. This is the thread the research notes asked to re-open; it is live."
+  },
+  {
+   "product": "BlackVue Elite 10",
+   "label": "Power Saving Mode wake and buffer (maker)",
+   "value": "'Pre-buffering is not supported in Power Saving Mode'; 'Event recording begins within 2 seconds of impact detection'; Battery Protection cut-off 11.8-12.5 V on 12 V systems",
+   "source": "https://forum.blackvue.com/hc/en-us/articles/59519000616089-ELITE-10-Series-Frequently-Asked-Questions",
+   "source_title": "ELITE 10 Series Frequently Asked Questions (BlackVue Help Center)",
+   "read": "2026-12-01",
+   "note": "Read through the proxy because the page returned 403 directly. This contradicts BlackVue's promo page, which says ELITE models wake 'in under 1 second' (media.blackvue.com, 2025-09-19). Battery Protection is available only with a hardwiring cable or parking battery."
+  },
+  {
+   "product": "BlackVue Elite series",
+   "label": "Standby draw (maker)",
+   "value": "Under 1 mA in Power Saving Parking Mode",
+   "source": "https://media.blackvue.com/elite-power-saving-parking-mode-wakeup-test-blackvue-deep-dive/",
+   "source_title": "ELITE Power Saving Parking Mode Wakeup Test | BlackVue Deep Dive",
+   "read": "2026-12-01",
+   "note": "Maker claim. Vortex Radar measured 0.000-0.001 mA on an Elite 8 (DashCamTalk 'Testing Low Power Parking Modes' thread, read 2026-12-01)."
+  }
+ ],
+ "unsourced": [
+  "BlackVue's own hardwiring kit standby draw for the Elite series. The search turned up only a snippet for the discontinued Power Magic Pro (<200 µA), which I did not open, and the BlackVue 'Time Lapse vs Motion Impact vs Power Saving' article returned 404 through the proxy. I looked on forum.blackvue.com and manual.blackvue.com.",
+  "The HK6's four cut-off voltage values. VIOFO's product page names four options but lists no values; 11.8 V appeared only in search snippets from resellers and forums.",
+  "Thinkware's own mA figure for U3000 Pro radar or Energy Saving parking. thinkwarestore.com/parking-mode gives no current figure, and the 9 and 16 mA figures are SafeDriveSolutions' numbers for the non-Pro U3000, cited through dashlore.",
+  "Vantrue's own mA figure for the Element 1 Pro S low-power mode. Vantrue's page says 'Ultra-Low-Power' with no number, and Vortex Radar's E1 Pro S thread gives its per-mode figures only in a chart image I couldn't read.",
+  "The Vueroid S1 4K Infinite wake mechanism, wake time and hardwire requirement. I ran out of my call budget before opening Vueroid's page."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.5765511
+ }
+}

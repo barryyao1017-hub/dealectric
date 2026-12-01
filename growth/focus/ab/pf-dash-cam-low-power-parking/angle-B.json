@@ -1,0 +1,157 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states what one parked impact clip costs the battery: on the Vantrue Element 1 Pro S a 30-second clip draws 246 mA at 12.6 V, which is 2.05 mAh or about 18 minutes of its 7 mA standby. It would take 82 clips in a day to double its 168 mAh daily standby drain.",
+ "standout": 2,
+ "standout_why": "I compared against Dashlore's measured mA table (cited), Dashlore's battery-drain guide, GearNudge (cited), BlackVue's ELITE wakeup test (cited), BlackboxMyCar's extended-parking FAQ (cited), THINKWARE US parking mode (cited) and page 1 of DashCamTalk's 'Testing Low Power Parking Modes' (cited). Dashlore says outright 'Wake-event current: Not reported' and gives no days-to-cutoff figures. GearNudge states no hardwire kit draw or wake-event energy. BlackVue gives no current while recording. Thinkware's figures are only in images. ChatGPT's answers multiply standby mA by hours and stop there. Dashlore does note that the HK6 kit adds 6 mA on the A149 Pro Duo, so the point about kit draw is partly covered. The cost of an event clip and the A329S's draw measured on the battery side of its kit are not covered.",
+ "decides": "It supports placing the Vantrue Element 1 Pro S (ours) inside the line. Its 7 mA standby holds up even with frequent wake-ups: 10 impact clips a day add 20.5 mAh, or 12% of the daily drain, so it stays far below the 960 mAh a day that a 40 mA draw would cost. The 1 mA cameras (BlackVue Elite 9, Vueroid S1-4K) still lead on standby. For the Vueroid, 75-110 s of normal parking mode before its 1 mA ELPM starts also counts. The VIOFO A329S 2CH is the one just short: VIOFO claims under 40 mA, but rcg530's chart, as quoted on DashCamTalk, reads 41 mA at 12.6 V on the 12 V side of the hardwire kit. It belongs in the 'left out for being just short' note, not in a row.",
+ "candidates": [
+  "Vueroid S1-4K Infinite",
+  "BlackVue Elite 9 2CH",
+  "Vantrue Element 1 Pro S",
+  "THINKWARE U3000 PRO 2CH",
+  "VIOFO A329S 2CH"
+ ],
+ "findings": [
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Standby draw, Low Power Collision Detection",
+   "value": "7 mA at 12.6 V (0.09 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk (rcg530, post #2, 2026-10-16)",
+   "read": "2026-12-01",
+   "note": "rcg530's measurement on pre-release firmware given to him at the end of September 2026. He says production units may differ."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Current while writing an impact clip",
+   "value": "246 mA at 12.6 V (3.10 W) for a 30-second unbuffered 4K 30 fps clip; recording starts 1.37-1.42 s after impact",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk (rcg530, post #2, 2026-10-16)",
+   "read": "2026-12-01",
+   "note": "rcg530, same post and same pre-release firmware."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Derived: battery cost of one impact clip",
+   "value": "2.05 mAh per clip, equal to about 18 minutes of standby",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "246 mA × 30 s ÷ 3600 s/h = 2.05 mAh; 2.05 mAh ÷ 7 mA = 0.29 h ≈ 18 min. Ignores the 1.4 s wake and the hardwire kit's own draw (unsourced)."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Derived: daily standby drain and clips needed to double it",
+   "value": "168 mAh per day; 82 clips a day double it; 10 clips a day add 20.5 mAh (+12%)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "7 mA × 24 h = 168 mAh; 168 ÷ 2.05 = 82 clips; 10 × 2.05 = 20.5 mAh ÷ 168 = 12%. For comparison, 40 mA × 24 h = 960 mAh a day."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Store price",
+   "value": "$169.99 (compare-at $199.99), available",
+   "source": "https://www.vantrue.com/products/element-1-pro-s-4k-dashcam",
+   "source_title": "Element 1 Pro S | Vantrue (storecheck search)",
+   "read": "2026-12-01",
+   "note": "Vantrue's text says 'Ultra-Low-Power 24/7 Parking Mode' and '1-Second Turbo Boot' but gives no mA figure."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Maker's claim, Low Power Impact Detection",
+   "value": "under 40 mA at 12.6 V; wakes all cameras in under 2 s",
+   "source": "https://www.viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A329S 2CH 4K 60FPS+2K HDR Dash Cam | VIOFO",
+   "read": "2026-12-01",
+   "note": "VIOFO's store text. VIOFO's blog post of 2025-12-24 instead gives '0.24W/20mA power consumption at 12V' (https://www.viofo.com/blogs/viofo-car-dash-camera-guide-faq-and-news/highlights-of-the-a329s-series-what-are-low-power-impact-mode-hybrid-parking-mode)."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Draw measured on the 12 V side of the hardwire kit",
+   "value": "41 mA at 12.6 V (Low Power Impact, 2 cameras)",
+   "source": "https://dashcamtalk.com/forum/threads/viofo-a329s-low-impact-parking-mode-usage.61244/",
+   "source_title": "Viofo a329s Low impact parking mode usage | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "Forester25 (post #4, 2026-05-12) quotes rcg530's chart. rcg530 (post #5, same day) says the values were taken on the 12 V side of the kit, so they include the kit. Derived: 41 × 24 h = 984 mAh a day, which is 1 mA over the shopper's 40 mA line at the battery."
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "label": "Kit price (camera + VIOFO HK6 hardwire kit)",
+   "value": "$485.98 ($459.99 + $25.99)",
+   "source": "https://www.viofo.com/products/viofo-type-c-hk6-acc-hardwire-kit-for-a329s-series-support-hybrid-parking-mode",
+   "source_title": "VIOFO Type-C HK6 ACC Hardwire Kit | VIOFO (storecheck search; camera price from the A329S 2CH listing)",
+   "read": "2026-12-01",
+   "note": "VIOFO says the HK6 is needed for Hybrid Parking Mode and cut-off voltage. A329S 1CH + HK6 = $379.99 + $25.99 = $405.98."
+  },
+  {
+   "product": "VIOFO A329S 3CH",
+   "label": "Derived: average draw from Vortex Radar's battery-pack runtime",
+   "value": "≈35 mA at 12.6 V",
+   "source": "https://support.blackboxmycar.com/en-US/which-dash-cam-do-you-recommend-for-extended-parking-mode-recording-220058",
+   "source_title": "Which dash cam do you recommend for extended parking mode recording? | BlackboxMyCar",
+   "read": "2026-12-01",
+   "note": "BlackboxMyCar quotes Vortex Radar: 'just under 9 days' in LPID on a 96 Wh pack. 96 Wh ÷ (9 × 24 h) = 0.444 W ÷ 12.6 V = 35 mA. This agrees with rcg530's 34 mA at 12.6 V in Dashlore's table, so the measured figures hold up."
+  },
+  {
+   "product": "general",
+   "label": "Hardwire kit's own draw (VIOFO HK6)",
+   "value": "6 mA; a 1 mA camera totals 7 mA at 12.6 V",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "Dashlore's note on rcg530's VIOFO A149 Pro Duo test. 6 ÷ 7 = 86% of the total is the kit. A cited rival already states this."
+  },
+  {
+   "product": "Vueroid S1-4K Infinite",
+   "label": "Extreme Low Power Mode draw and delay before it starts",
+   "value": "1 mA at 12.6 V (0.01 W), reached after 75 s in IM&MO or 110 s in IM&TL; impacts record 30-second unbuffered clips starting 1 s after the hit",
+   "source": "https://dashcamtalk.com/forum/threads/vueroid-s1-4k-infinite-testing-review-rcg.54872/",
+   "source_title": "Vueroid S1-4K Infinite - Testing/Review - RCG | DashCamTalk (rcg530, 2025-09-06, edited 2026-06-15)",
+   "read": "2026-12-01",
+   "note": "Derived: 1 mA × 24 h = 24 mAh a day of standby. The current during the 75-110 s pre-ELPM phase is in image tables only."
+  },
+  {
+   "product": "BlackVue Elite 9 2CH",
+   "label": "Measured standby, power-saving parking",
+   "value": "1 mA (voltage not stated); derived 24 mAh a day",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "rcg530, monitoring after a 3-minute recording window, firmware 1.002 (per Dashlore). 1 mA × 24 h = 24 mAh. BlackVue's wakeup test says ELITE wakes 'in under 1 second' and gives no current while recording."
+  },
+  {
+   "product": "THINKWARE U3000 PRO 2CH",
+   "label": "Amazon price",
+   "value": "$579.99 (B0FP137YT4; the hardwiring bundle B0FNZY1GSM is also $579.99)",
+   "source": "https://www.amazon.com/dp/B0FP137YT4",
+   "source_title": "THINKWARE U3000 PRO Dash Cam 4K Front and 2K Rear, Dual STARVIS 2 | Amazon (amzcheck)",
+   "read": "2026-12-01",
+   "note": "No mA figure for the PRO was found on a page I opened. The draw figures below are for the U3000 2CH."
+  },
+  {
+   "product": "THINKWARE U3000 2CH",
+   "label": "Measured standby and derived daily drain",
+   "value": "Radar 16 mA → 384 mAh a day; Energy Saving 9 mA → 216 mAh a day (both at 13.8 V regulated)",
+   "source": "https://dashlore.com/measured/parking-draw-ma/",
+   "source_title": "Parking-mode current draw (LPID dormant): measured vs claimed | Dashlore",
+   "read": "2026-12-01",
+   "note": "SafeDriveSolutions via Dashlore. 16 × 24 = 384; 9 × 24 = 216. BlackboxMyCar cites rcg530: 'over 20 days' in radar mode and 'over 36 days' in Energy Saving on standby, battery capacity not given."
+  }
+ ],
+ "unsourced": [
+  "Vantrue's hardwire kit or OBD cable quiescent draw: I looked in Vantrue's store text and rcg530's Q&A post; neither gives it, so the E1 Pro S total at the battery cannot be stated.",
+  "Current while recording an impact clip for the BlackVue Elite 9, Vueroid S1-4K, THINKWARE U3000/PRO and VIOFO A329S: the BlackVue wakeup test, rcg530's Vueroid thread and the A329S threads give it only in image charts or not at all.",
+  "THINKWARE U3000 PRO radar or energy-saving mA: thinkwarestore.com/parking-mode has no figures in text, only an image graphic.",
+  "Vueroid S1-4K Infinite store price: storecheck search on vueroid.com returned non-JSON; I did not read another price.",
+  "BlackVue Elite 9 2CH US price and maker mA figure: blackvue.com/elite-9-2ch/ returned 404.",
+  "The 300-600 mA range for traditional parking modes was attributed to Vortex Radar only in a search snippet; page 1 of the DashCamTalk thread did not show it in text, so I did not use it to cost Vueroid's 75-110 s pre-ELPM phase.",
+  "A sourced usable-Ah budget for a car starter battery between 12.6 V and a 12.4 V cutoff, needed to turn mA into days before cutoff: not found on any page opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.7251988
+ }
+}

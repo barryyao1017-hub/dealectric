@@ -1,0 +1,111 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states which power hookup each of the 1-7 mA modes needs: VIOFO sells the A329S without a hardwire kit and needs the HK4 or HK6 for parking mode, with only the HK6 giving cut-off and Hybrid. The Vueroid S1 4K Infinite reaches its 1 mA mode only through its 3-wire cable with the red ACC lead switched, so an always-on battery pack or power station keeps it recording at full power. Vantrue names no kit for the Element 1 Pro S.",
+ "standout": 2,
+ "standout_why": "I compared against the two pages ChatGPT got and cited that cover parking-mode compatibility (BlackVue forum, Thinkware US), and against Dashlore, GearNudge and Milewitness. The BlackVue forum page says Elite Low Power Mode runs from a hardwiring cable, an OBD-II cable or a B-130A battery. Thinkware's page says parking needs a hardwiring or OBD-II cable and that only the U3000 has the radar built in. Milewitness lists which cameras the HK6 fits and gives its 300 µA draw. GearNudge warns that putting both leads on constant power means 24/7 recording. Dashlore notes which kit rcg530 used for its T330 and A149 readings. None of them says that the A329S comes without a kit, that HK4 vs HK6 decides whether cut-off and Hybrid are available, that the Vueroid S1 needs its red ACC lead switched to enter ELPM (an always-on power station keeps it recording), or that Vueroid's wire colours are the reverse of other brands. None says that Vantrue names no kit for the E1 Pro S.",
+ "decides": "This confirms the ranking rather than changing it. The mA figures still order the picks, but the finding adds a row-by-row 'what you must buy and wire' line. For the A329S, add the HK6 to its price, because only the HK6 gives cut-off and Hybrid. For the Vueroid S1, the 1 mA figure applies only when it is hardwired with ignition sensing on the ACC lead, not on an always-on pack. For the BlackVue Elite, the maker names a hardwiring cable, OBD-II cable or B-130A battery. For our Vantrue Element 1 Pro S, the page has to say that the 7 mA comes from rcg530 on pre-release firmware, with the test kit not named, and that Vantrue's own pages give no kit or mA figure.",
+ "candidates": [
+  "Vueroid S1 4K Infinite",
+  "BlackVue Elite 9 2CH",
+  "Vantrue Element 1 Pro S",
+  "VIOFO A329S",
+  "Thinkware U3000 Pro"
+ ],
+ "findings": [
+  {
+   "product": "VIOFO A329S 1CH",
+   "label": "Hardwire kit needed for parking mode",
+   "value": "\"Hardwire Kit (Required for Parking Mode)… Compatible with HK4 / HK6 (Sold Separately)\"",
+   "source": "https://www.viofo.com/products/viofo-a329s-1ch-4k-60fps-wi-fi-6-front-hdr-dash-cam-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A329S 1CH 4K 60fps Wi-Fi 6 Front HDR Dash Cam",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai reader proxy because viofo.com rate-limits direct reads. The camera's input is DC 5 V / 2 A."
+  },
+  {
+   "product": "VIOFO A329S 1CH",
+   "label": "What only the HK6 unlocks",
+   "value": "HK6 \"is required to unlock Hybrid Parking Mode, cut-off voltage protection, and Bluetooth battery monitoring\"; Hybrid cut-off is \"only available with the HK6 hardwire kit\"",
+   "source": "https://www.viofo.com/products/viofo-a329s-1ch-4k-60fps-wi-fi-6-front-hdr-dash-cam-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A329S 1CH 4K 60fps Wi-Fi 6 Front HDR Dash Cam",
+   "read": "2026-12-01",
+   "note": "The page does not say whether Low Power Impact Detection works on the HK4. It says LPID wakes 'in about 2 seconds' and records one minute. The page shows the 1CH at sale price $379.99. The HK6's own product page returned 404 today, so I could not re-read its price."
+  },
+  {
+   "product": "Vueroid S1 4K Infinite",
+   "label": "Cable required for parking modes, and ELPM draw",
+   "value": "Parking modes \"Requires the use of the 3-wire 12V/24V hardwire cable\"; ELPM \"draws only 1 mA @ 12.6V [0.01W]\"",
+   "source": "https://dashcamtalk.com/forum/threads/vueroid-s1-4k-infinite-testing-review-rcg.54872/",
+   "source_title": "Vueroid S1-4K Infinite - Testing/Review - RCG | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg, post #2, 2025-09-06. ELPM starts after IM&MO (75 s wait) or IM&TL (110 s wait). The lowest cut-off setting is 11.0 V, meant for use on a dash cam battery pack. The post gives no firmware number."
+  },
+  {
+   "product": "Vueroid S1 4K Infinite",
+   "label": "Battery-pack / power-station exclusion",
+   "value": "On an always-on power station feed the S1 \"did not enter parking mode\"; rcg530: the ACC (red) lead must be switched on/off, \"The ACC wire is used only to detect/sense when non-zero voltage [12V] is present\"; Vueroid's colours are reversed (yellow = BAT+, red = ACC)",
+   "source": "https://dashcamtalk.com/forum/threads/s1-infinite-on-bluetti-power-bank.57027/",
+   "source_title": "S1 Infinite on Bluetti Power Bank | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "Posts dated 2025-10-19 to 2025-10-22, from gunnye7t (Bluetti owner), rcg530 and forcefed. forcefed reported that on an EcoFlow 12 V port the camera entered parking mode only after the car's ground was tied to the EcoFlow ground. No one posted a runtime test."
+  },
+  {
+   "product": "BlackVue Elite 8 / 9 / 10",
+   "label": "Power sources for Low Power Mode",
+   "value": "\"Parking Mode requires continuous power\": hardwiring cable, OBD-II power cable, or a BlackVue battery pack (example: Power Magic Ultra Battery B-130A); under 1 mA in standby; \"ELITE 8 / 9 / 10 / 10 CABIN Only\"",
+   "source": "https://forum.blackvue.com/hc/en-us/articles/49099730587161-Parking-Mode-How-It-Works-and-How-to-Use-It",
+   "source_title": "Parking Mode — How It Works and How to Use It – BlackVue Forum",
+   "read": "2026-12-01",
+   "note": "ChatGPT already cited this page. I include it for the table's Elite row. Read through the reader proxy because the page returns 403 direct. BlackVue says the Cloud/LTE modem is off while asleep and powers up on impact, and that there is no pre-buffer."
+  },
+  {
+   "product": "BlackVue Elite 8 / 9 / 10",
+   "label": "Firmware that added EV parking power",
+   "value": "Elite 9 and Elite 10 v1.006, Elite 8 v1.010: \"Added EV Accessory Power (G-Sensor Parking Mode)\"",
+   "source": "https://media.blackvue.com/firmware-update-elite-8-9-10-updates/",
+   "source_title": "Firmware Update: Elite 8, 9, 10 Updates | BlackVue",
+   "read": "2026-12-01",
+   "note": "The Elite 9 firmware download page (media.blackvue.com/download/elite-9-firmware/) dates v1.006 to 2026-02-25. Neither page says whether this EV mode is the same as the under-1 mA Low Power Mode, so treat it only as the firmware floor for EV owners."
+  },
+  {
+   "product": "Thinkware U3000",
+   "label": "Parking hookup and radar",
+   "value": "Parking Surveillance \"Requires Hardwiring Cable or OBD II Power Cable and installation\"; \"U3000: Built-in Radar Module. U1000 Plus and Q1000: Optional Radar Module\"",
+   "source": "https://thinkwarestore.com/parking-mode/",
+   "source_title": "Parking Mode - THINKWARE US | Official Site",
+   "read": "2026-12-01",
+   "note": "ChatGPT already cited this page. It names the U3000 but not the U3000 PRO, and gives no mA figure. Energy Saving mode is described as 'up to three times' longer parking."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "What Vantrue's own page states",
+   "value": "Lists 'Ultra-Low-Power Collision Detection' and a 30 s recording; names no hardwire kit and gives no mA figure; $169.99 (regular $199.99)",
+   "source": "https://www.vantrue.com/products/element-1-pro-s-4k-dashcam",
+   "source_title": "Vantrue Element 1 Pro S 4K Dash Cam",
+   "read": "2026-12-01",
+   "note": "Page also shows 'Europe: Order Now – Shipping Starts Around Dec. 10.' Vantrue's manual/firmware page (vantrue.com/pages/user-manual-firmware) lists only the E1 Pro, not the E1 Pro S. The 5-Level Adjustable Hardwire Kit page ($34.99, shows 'Sold Out') has no compatibility list."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Measured low-power draw and test conditions",
+   "value": "7 mA at 12.6 V (0.09 W) in low-power collision detection; 246 mA at 12.6 V while writing the 30 s clip; starts recording in 1.37-1.42 s",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-q-a.61839/",
+   "source_title": "Vantrue E1 Pro S - Q&A | DashCamTalk",
+   "read": "2026-12-01",
+   "note": "rcg530, posts #2 and #5, 2026-10-16. Tested on firmware Vantrue gave rcg530 at the end of September. rcg530 writes that production units 'may' ship with newer firmware. The posts do not name the hardwire kit used or say whether its draw is included."
+  }
+ ],
+ "unsourced": [
+  "I could not find which Vantrue hardwire kit (VP01/VP03/VP05, voltage-display, 5-level) supports the E1 Pro S's Ultra-Low-Power Collision Detection, or whether a minimum firmware is needed. Vantrue's product page, its manual/firmware page and its 5-level kit page all name no kit, and rcg530's thread does not name one either.",
+  "I could not find whether VIOFO's LPID runs on the HK4 as well as the HK6, or the HK6's current price and standby draw. The A329S page is silent on HK4 + LPID, and both HK6 product URLs returned 404 through the proxy today.",
+  "I could not find an official Vueroid manual or product page saying that ELPM requires the 3-wire cable or that Vueroid's OBD cable supports ELPM. Only rcg's DashCamTalk review and the owners' thread state the cable requirement.",
+  "I could not find whether BlackVue's 'EV Accessory Power (G-Sensor Parking Mode)' is the same as the under-1 mA Low Power Mode. The release notes do not say.",
+  "I could not find whether the Elite 9 2CH box includes the hardwiring cable. BlackVue's pages I found sell an X/Elite hardwiring kit separately, and I opened no Elite 9 contents list.",
+  "I could not find whether Thinkware's radar and Energy Saving modes apply to the U3000 PRO. Thinkware's parking page names only the U3000."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.5736319000000005
+ }
+}

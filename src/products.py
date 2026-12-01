@@ -9381,6 +9381,23 @@ PRODUCTS = [
  "fit": "It suits people who carry a 13- to 14-inch laptop and a phone and don't want to pack a separate cable: the cable gives the laptop 100 W while the second port charges a phone, and the bank stays under the airline limit. Owners of a 16-inch MacBook Pro or other 140 W laptops should pick the UGREEN 145W 25000mAh 3-Port Power Bank ($59.98), which gives 140 W from one port and has more capacity for less money. If two built-in cables matter more than 165 W, the Baseus EnerFill FC41 20,000 mAh 100W ($59.99) has two built-in USB-C cables at up to 100 W each.",
  "caveats": ['Only one built-in cable: USB-C1 is the retractable cable. A second laptop needs its own cable in USB-C2, which gives it 65 W when both are in use.', 'When all three outputs run, the cable keeps 100 W but the USB-C2 port and USB-A port share 20 W (Macworld).', "Weight figures disagree: UGREEN's spec table lists about 535 g with cable, while Macworld and The Gadgeteer list 335 g.", "UGREEN's US product page has no in-the-box list. The Gadgeteer found the bank, a drawstring pouch, a USB-C cable and documents. No wall charger is included.", 'UGREEN rates the battery to keep 70% health after 1,000 cycles. It is meant to work between 0 and 35 °C.', "The product page shows $69.99 (from $99.99) with code UL55987, labeled 'Time-Limited Discount' and 'cannot be combined with other offers' (read 2026-11-29). The code has not been tried in a cart."]},
 
+{"slug": 'vueroid-s1-4k-infinite-2ch-amazon',
+ "brand": 'Vueroid',
+ "program": 'amazon:us',
+ "asin": 'B0DXF8CYNY',
+ "category": 'dash-cam',
+ "name": 'Vueroid S1 4K Infinite 2-Channel Dash Cam, 4K front + 2.5K rear, Extreme Low Power parking',
+ "model": 'S1 4K Infinite (2CH)',
+ "url": 'https://www.amazon.com/dp/B0DXF8CYNY',
+ "price": None,
+ "verified": '2026-12-01',
+ "specs": [('Channels', '2: 4K front + 2.5K (1440p) rear (Amazon listing)'), ('Parking standby', '1 mA at 12.6 V in Extreme Low Power Mode (rcg530, DashCamTalk); Vueroid claims under 1 mA'), ('Impact to recording', '1 s; 30 s unbuffered clip from each parking camera (rcg530)'), ('Parking hookup', 'Hardwire kit in the box (Amazon listing); parking modes need the 3-wire cable with the red ACC lead on a switched fuse (rcg530)'), ('Entry into low power', 'After 75 s (Impact & Motion) or 110 s (Impact & Time-Lapse) of normal parking (rcg530)')],
+ "warranty": '1 year from purchase, extended to 1 year 6 months if you register the camera. This covers Amazon US units sold by Vueroid (Vueroid warranty policy).',
+ "returns": "Free refund or replacement on Amazon until Jan 31, 2027, under Amazon's holiday window for purchases made Nov 1-Dec 31, 2026 (Amazon listing). Vueroid also offers a free refund or replacement within one month of purchase, requested through the store you bought from (Vueroid warranty policy).",
+ "summary": 'Front-and-rear dash cam whose Extreme Low Power parking mode rcg530 measured at 1 mA at 12.6 V, recording 1 s after an impact.',
+ "fit": 'Drivers who park for days and want front and rear footage of a hit at the lowest measured standby draw, with the hardwire kit included.',
+ "caveats": ['No pre-impact buffer from the sleep state: the first clip starts 1 s after the hit (rcg530).', 'The 1 mA mode starts only after 75-110 s of normal parking mode, and only when the red ACC lead is switched. On an always-on power-station feed, one owner reports it never entered parking mode (DashCamTalk).', "Vueroid's wire colours are the reverse of most brands: yellow is BAT+ and red is ACC (rcg530)."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
