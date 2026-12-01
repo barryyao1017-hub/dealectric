@@ -42,7 +42,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import websocket  # websocket-client (python3.12 -m pip install --user websocket-client)
 
@@ -276,7 +276,9 @@ def store_of(url: str) -> tuple[str, str, str]:
     """(cart origin, cart host, product handle) for a Shopify product URL."""
     s = urlsplit(url)
     host = CART_HOST.get(s.netloc, s.netloc)
-    handle = s.path.rstrip("/").split("/products/")[1]
+    # decoded, because the cart calls quote() it: a handle kept percent-encoded (ALLPOWERS' R2500 V2 kits end in
+    # "%E5%89%AF%E6%9C%AC") was encoded twice and every check on it read "product 404" (2026-11-30)
+    handle = unquote(s.path.rstrip("/").split("/products/")[1])
     return f"{s.scheme}://{host}", host, handle
 
 
