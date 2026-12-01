@@ -240,13 +240,20 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        "fosiaudio.com", "giraffetools.com", "vividstormscreen.com"}
 
 
+# WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
+# shopper's session, redirects to the product page with the network's click ID kept, and the discount shows as soon as
+# the item is in the cart. Checked 2026-11-30 for zowietek.com on all three records, also through the real Awin link
+# (Store API cart read from an Agent Chrome tab; DLC-373). Add a store only after the same check.
+COUPON_PARAM_HOSTS = {"zowietek.com": "apply_coupon"}
+
+
 def landing(p):
     """Where /go/<slug> lands: "applied" (the product page with today's passing code attached, DISCOUNT_LINK_HOSTS),
     "checkout" (the store's checkout with the product in the cart and the code applied, `cart_variant`; DLC-71,
     2026-10-28: BLUETTI's AC200L page renders no buy button), or "store" (the product page, code typed at checkout)."""
     if is_amazon(p):
         return "store"
-    if best_offer(p)[0] and urlsplit(p["url"]).netloc in DISCOUNT_LINK_HOSTS:
+    if best_offer(p)[0] and urlsplit(p["url"]).netloc in (DISCOUNT_LINK_HOSTS | set(COUPON_PARAM_HOSTS)):
         return "applied"
     return "checkout" if p.get("cart_variant") else "store"
 
@@ -256,6 +263,8 @@ def buy_url(p):
     the cart permalink /cart/<variant>:1?discount=<code>, or the record's product page."""
     where, s = landing(p), urlsplit(p["url"])
     c = best_offer(p)[0]
+    if where == "applied" and s.netloc in COUPON_PARAM_HOSTS:
+        return p["url"] + ("&" if s.query else "?") + f"{COUPON_PARAM_HOSTS[s.netloc]}={quote(c['code'])}"
     if where == "applied":
         path = s.path + (f"?{s.query}" if s.query else "")
         # unquote first: a store handle that is already percent-encoded (ALLPOWERS' "...-kit-%E5%89%AF%E6%9C%AC") was
