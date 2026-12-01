@@ -4470,7 +4470,7 @@ PRODUCTS = [
  "specs": [('Extension displays', '14-inch × 2'), ('Resolution per display', '1920 × 1200, 16:10, IPS, non-touch'), ('Brightness', '250 cd/m²'), ('Contrast ratio', '1000:1'), ('Refresh rate', '60 Hz'), ('Weight and size', '1.61 kg; 346 × 219 × 39.6 mm folded'), ('Laptop size range', '12–17.3 inches'), ('Connection', 'Video-capable USB-C or Thunderbolt for each screen, or HDMI with a USB power connection'), ('Driver', 'Not required'), ('In the box', 'Connection cables and a carrying bag')],
  "warranty": '1 year (FOPO store policy)',
  "returns": '30 days for eligible orders (FOPO store policy)',
- "summary": 'Two 14-inch 1920×1200 screens that make a three-screen laptop setup with no driver, with taller 16:10 panels than the S1 and a wider fit range of 12 to 17.3-inch laptops.',
+ "summary": 'Two 14-inch 1920×1200 screens that make a three-screen laptop setup with no driver, with taller 16:10 panels than 16:9 duals and a wider fit range of 12 to 17.3-inch laptops.',
  "fit": '12–17.3-inch laptops with two video-capable outputs, including 17-inch models that most clip-on extenders do not list.',
  "caveats": ['Each screen needs its own video output; check that the laptop drives two external displays', "FOPO's S7 page names no Mac chips: it says MacBook compatibility depends on the model's video ports and its supported number of external displays", '250 cd/m² panels']},
 
