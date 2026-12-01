@@ -1,0 +1,93 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the iPad Pro M5 negotiates 20 V over USB PD and then draws only about 2 A (38–40.5 W) from every charger of 40 W or more: Apple's 40W Dynamic, a Google 67 W, a OnePlus 100 W, a Hangjia 65 W and an Anker 140 W power bank all measured the same. That means the 60 W is a brief ceiling, and paying for 65, 70 or 100 W from one port does not charge it faster.",
+ "standout": 3,
+ "standout_why": "I compared against the four pages ChatGPT cited. Apple Support 125066 (en-us and en-ie) gives only the 'USB-C compliant, 60W or higher' rule, the two adapters Apple tested and '50 percent in around 30 minutes', with no measured watts. ChargerLAB's English M5 page (chargerlab.com/charging-compatibility-test-of-apple-ipad-pro-m5) is a video stub with only the line 'upgraded to a maximum of 20V/3A 60W' and no per-charger readings. Both ChatGPT answers repeated 60 W as the working figure and ranked 65–100 W chargers above it on 'headroom'. The full Chinese ChargerLAB compatibility test, with per-charger V/A/W readings and the 'PD 40 W or more is enough' conclusion, was in none of ChatGPT's results.",
+ "decides": "It confirms the 60 W line as Apple's buying rule but takes away the reason to rank by single-port watts above it. A 65 W charger (UGREEN Nexode Air 65W, Anker Nano Charger Neo) gave the iPad the same ~40 W as Apple's $39 40W Dynamic in ChargerLAB's measurements. Inside the line, the ranking should therefore turn on price today and on multi-port split (whether the iPad port keeps 20 V at 40 W or more with a phone plugged in), not on 65 vs 70 vs 100 W. The peak (60 W = 20 V × 3 A) also fits the 3 A non-e-marked cable in the box, so no 5 A cable is needed for this iPad. The 5 A cable rule for 65 W and 70 W ports buys nothing here. Note for the page: Apple's 50%-in-30-minutes claim is still tied to adapters of 60 W or more, so rows should stay at or above 60 W as the maker states it, even though measured sustained draw is about 40 W.",
+ "candidates": [
+  "UGREEN Nexode Air 65W",
+  "Anker Nano Charger Neo (A120M)",
+  "Apple 40W Dynamic Power Adapter with 60W Max (A3351)",
+  "Apple 70W USB-C Power Adapter (A2305)",
+  "Baseus EnerFill FE22 GaN6 70W",
+  "UGREEN Nexode 100W 4-Port GaN Charger"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What the iPad Pro M5 draws from 40 W+ PD chargers (ChargerLAB compatibility test, 100+ chargers)",
+   "value": "about 38–40.5 W at 19.5–19.7 V, about 2 A",
+   "source": "https://zhuanlan.zhihu.com/p/1973824210813089630",
+   "source_title": "苹果40W适配器是为它准备的？iPad Pro M5充电兼容性测试 (ChargerLAB / 充电头网)",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai reader because Zhihu returns 403 directly. ChargerLAB measured with a POWER-Z KM003C: Apple 40W 19.54 V 1.96 A 38.21 W; Google 67W 19.73 V 2.00 A 39.37 W; OnePlus 100W 19.60 V 2.02 A 39.65 W; Hangjia 65W 40.52 W; Hangjia 100W 40.46 W; Anker GaNPrime 140W (737) power bank 19.69 V 2.04 A 40.16 W; Samsung 45W car charger 19.60 V 1.96 A 38.36 W. The article's own words: '40W及以上功率的充电器均达到38W左右的充电功率' and '选择PD 40W以上的充电器即可获得优秀的充电体验'. It says the iPad 'only supports the PD protocol' (仅支持PD协议). It does not say whether the 20 V contract is a fixed PDO or AVS."
+  },
+  {
+   "product": "general",
+   "label": "Protocol the iPad Pro M5 charges on",
+   "value": "USB PD only, at 20 V",
+   "source": "https://zhuanlan.zhihu.com/p/1973824210813089630",
+   "source_title": "苹果40W适配器是为它准备的？iPad Pro M5充电兼容性测试 (ChargerLAB / 充电头网)",
+   "read": "2026-12-01",
+   "note": "Most chargers 握手20V电压 (handshake at 20 V). An OPPO 80 W car charger with no 20 V contract ran at 14.88 V 1.91 A = 28.39 W. ChargerLAB gives no AVS or PPS requirement, and Apple's support page names none."
+  },
+  {
+   "product": "general",
+   "label": "Peak vs sustained power, and charge curve, iPad Pro 11 (M5) on Apple 40W Dynamic",
+   "value": "up to 60 W at startup from low battery; about 40 W everyday; peak 41 W in the full-charge run; 50% at 30 min; 80% at 64 min; 100% at 2 h 06 min",
+   "source": "https://www.chongdiantou.com/archives/1762737832984.html",
+   "source_title": "60分钟可充至80%，功率稳定40W+，iPad Pro 11 M5充电评测 (充电头网, 五姐, 2025-11-07)",
+   "read": "2026-12-01",
+   "note": "Test run in a 25 °C chamber. Power climbed to 41 W in the first 17 minutes, fell to 24 W by 47 minutes, and tapered to trickle at 1 h 13 m. So the Apple 40W Dynamic adapter alone met Apple's '50% in about 30 minutes' figure in this test."
+  },
+  {
+   "product": "general",
+   "label": "Cable in the iPad Pro M5 box",
+   "value": "3 A USB-C to USB-C, no e-marker chip",
+   "source": "https://www.chongdiantou.com/archives/1762737832984.html",
+   "source_title": "60分钟可充至80%，功率稳定40W+，iPad Pro 11 M5充电评测 (充电头网, 五姐, 2025-11-07)",
+   "read": "2026-12-01",
+   "note": "Read with a POWER-Z KM003C. The iPad's 60 W ceiling is 20 V × 3 A = 60 W, which a 3 A cable carries. A 65 W (20 V × 3.25 A) or 70 W (20 V × 3.5 A) port would need a 5 A e-marked cable to exceed 60 W, but the iPad never asks for more than 60 W."
+  },
+  {
+   "product": "general",
+   "label": "Negotiated maximum, iPad Pro M5",
+   "value": "20 V / 3 A = 60 W",
+   "source": "https://www.chargerlab.com/charging-compatibility-test-of-apple-ipad-pro-m5",
+   "source_title": "Charging Compatibility Test of Apple iPad Pro M5 - ChargerLAB",
+   "read": "2026-12-01",
+   "note": "This is the only figure on the English page, which is cited by a rival. The page has no per-charger readings."
+  },
+  {
+   "product": "general",
+   "label": "Apple's fast-charge condition, iPad Pro (M5)",
+   "value": "USB-C compliant power adapter of 60 W or more; 50% in around 30 minutes",
+   "source": "https://support.apple.com/en-us/125066",
+   "source_title": "Fast charge your iPad - Apple Support",
+   "read": "2026-12-01",
+   "note": "Apple tested with the 40W Dynamic Power Adapter with 60W Max (A3351) or the 70W USB-C Power Adapter (A2305), on pre-production units, Aug–Sep 2025. The page does not mention AVS or PD by name."
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max (A3351)",
+   "label": "Maker's description and US price",
+   "value": "'dynamically deliver up to 60W of output'; $39.00; lists iPad Pro 11-inch and 13-inch (M5) as compatible",
+   "source": "https://www.apple.com/shop/product/mgkn4am/a/40w-dynamic-power-adapter-with-60w-max",
+   "source_title": "40W Dynamic Power Adapter with 60W Max - Apple",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai reader. Apple does not say on this page what conditions trigger 60 W rather than 40 W. ChargerLAB measured 38.21 W sustained from it on the M5."
+  }
+ ],
+ "unsourced": [
+  "A tester's reading of the iPad Pro M5 on the UGREEN Nexode Air 65W or the Anker Nano Charger Neo A120M specifically. ChargerLAB's text names only Hangjia 65 W, Google 67 W and OnePlus 100 W among 65 W-class wall chargers. Searched ChargerLAB EN/CN and Zhihu.",
+  "Whether the iPad Pro M5's 20 V contract is a fixed 20 V PDO or SPR AVS. ChargerLAB says PD and 20 V but publishes no PDO or RDO capture in the text I could read.",
+  "A measured iPad Pro M5 reading on a 30 W or 35 W charger, to show where the 40 W plateau starts. ChargerLAB's text gives only the 20 W figure (about 18 W, from the reader summary; I did not see the verbatim line).",
+  "The text of Apple's iPad Pro 13-inch (M5) en-gb info PDF on adapter wattage. The PDF fetched as binary, and the local text extraction was not approved.",
+  "Store prices for the candidates. That is not this angle's job, and I did not re-read them."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 14,
+  "cost_usd_list": 1.1939984
+ }
+}

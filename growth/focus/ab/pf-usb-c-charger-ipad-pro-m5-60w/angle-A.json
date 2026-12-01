@@ -1,0 +1,120 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got says how long each charger's 60 W+ lasts compared with the iPad Pro M5's 30-minute fast charge to 50%: in LTT Labs' test Apple's 40W Dynamic held 60 W for about 35 minutes before it began switching between 60 W and 40 W, while Anker says its 'Dynamic 45W–65W' Nano Charger Neo starts reducing its power after about 20 minutes at 65 W.",
+ "standout": 2,
+ "standout_why": "I compared against Apple Support 125066 (cited), ChargerLAB's iPad Pro M5 test (cited; the article text gives only the 20 V/3 A 60 W maximum, and the per-charger results are only in the video), canitcharge.com (lists every 60 W+ charger as '60 W full speed' and does not separate peak from sustained output), and GearExplained (says '40W sustained, 60W peak' for Apple's adapter and gives Engadget's 23→70% in 35 min). GearExplained already makes the peak-versus-sustained point for the Apple adapter, so rivals have part of this. None of them says how long the peak lasts, and none says that the Anker Neo, a top-three pick in the cluster map, also has a time-limited 65 W.",
+ "decides": "It confirms that Apple's 40W Dynamic ($39) is enough for this question. LTT Labs measured about 35 minutes at 60 W, which covers Apple's 30 minutes to 50%. It weakens the Anker Nano Charger Neo: its 65 W is a burst that Anker says starts tapering after about 20 minutes, before the 30-minute mark, and Anker does not say what level it falls to. That favours chargers with a fixed rating, such as the UGREEN Nexode Air 65W (ours; fixed 20 V/3.25 A profile in Notebookcheck's read) and Apple's 70W, for the budget slot. The iPad itself stops at 20 V/3 A (ChargerLAB), so a 65 W or 70 W rating buys no extra speed over a true 60 W, and a 3 A cable is enough. Our cluster rule about needing a 5 A cable above 60 W does not affect this device.",
+ "candidates": [
+  "Apple 40W Dynamic Power Adapter with 60W Max (A3351)",
+  "Apple 70W Power Adapter",
+  "UGREEN Nexode Air 65W",
+  "Anker Nano Charger Neo (A120M)",
+  "Baseus EnerFill FE22 GaN6 70W"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "iPad Pro M5 maximum charging profile",
+   "value": "20 V / 3 A = 60 W",
+   "source": "https://www.chargerlab.com/charging-compatibility-test-of-apple-ipad-pro-m5",
+   "source_title": "Charging Compatibility Test of Apple iPad Pro M5 - ChargerLAB",
+   "read": "2026-12-01",
+   "note": "ChargerLAB (Joey, 2025-11-21), 11-inch model. Because the iPad requests at most 3 A at 20 V, the extra 0.25 A of a 65 W (20 V/3.25 A) charger or 0.5 A of a 70 W (20 V/3.5 A) charger goes unused, and a 3 A cable carries the full 60 W. The per-charger measurements are only in the linked video (youtube.com/watch?v=KOpFmmcexi8), not in the article text."
+  },
+  {
+   "product": "general",
+   "label": "Apple's fast-charge line for iPad Pro (M5)",
+   "value": "50% in about 30 min with a USB-C compliant 60 W or higher adapter; tested with Apple 40W Dynamic (A3351) and Apple 70W (A2305)",
+   "source": "https://support.apple.com/en-us/125066",
+   "source_title": "Fast charge your iPad - Apple Support",
+   "read": "2026-12-01",
+   "note": "Apple tested preproduction 11-inch and 13-inch M5 units in August and September 2025, starting from a drained battery and timing from the Apple logo. Apple says fast charging may not work when the iPad is too hot or too cold. The page names no AVS requirement."
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "label": "Time at 60 W before stepping down (constant load)",
+   "value": "2,093 s (34.9 min) at 60 W, then repeating cycles of roughly 6–7 min at 60 W and 3 min at 40 W",
+   "source": "https://www.lttlabs.com/blog/2025/10/28/40w-dynamic-power-adapter-and-iphone-17-charging",
+   "source_title": "40W Dynamic Power Adapter and iPhone 17 Charging - LTT Labs",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai reader proxy because the direct fetch returned 403. Ambient was about 21 °C. The article's appendix says 'just over 36m43s', which does not match its table; I quote the table. Cycle 2 arithmetic using the author's 38 W for the low phase: (398 s × 60 W + 198 s × 38 W) / 596 s ≈ 52.7 W average after the first step-down. The first 35 minutes cover Apple's 30-minute claim to 50%. This was a load-bank test, not an iPad."
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "label": "Price, apple.com US",
+   "value": "$39.00",
+   "source": "https://www.apple.com/shop/product/MGKN4AM/A",
+   "source_title": "40W Dynamic Power Adapter with 60W Max - Apple",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai proxy. The page shows Add to Bag; no delivery date was shown."
+  },
+  {
+   "product": "Anker Nano Charger Neo (A120M)",
+   "label": "How long 65 W lasts",
+   "value": "Starts derating gradually after about 20 minutes at 65 W; the level it drops to is not stated",
+   "source": "https://service.anker.com/article-description/How-is-A120M-65W-Power-Derating-Duration-A120M",
+   "source_title": "How is A120M 65W Power Derating Duration? - Anker Support",
+   "read": "2026-12-01",
+   "note": "Anker's own FAQ calls this 'normal thermal-protection behavior'. The timing varies with ambient temperature, the device and its battery level. The Amazon title is 'Dynamic 45W - 65W ... with 65W Max', and Notebookcheck's news piece (Elvis Shida, 2026-09-19) calls it a '45W charger with 65W dynamic output'. Treat 65 W as a peak, not a rating."
+  },
+  {
+   "product": "Anker Nano Charger Neo (A120M)",
+   "label": "Price, amazon.com",
+   "value": "$19.99",
+   "source": "https://www.amazon.com/dp/B0H7C7BH83",
+   "source_title": "Anker Nano Charger Neo, Dynamic 45W - 65W USB C Charger Block with 65W Max",
+   "read": "2026-12-01",
+   "note": "Read with amzcheck.py asin B0H7C7BH83. The tool does not show whether the price is Prime-only; the cluster notes record $25.99 regular and $19.99 Prime."
+  },
+  {
+   "product": "UGREEN Nexode Air 65W",
+   "label": "20 V profile and behaviour under load",
+   "value": "Fixed PDOs 5/9/12/15 V at 3 A and 20 V at 3.25 A; wall draw peaked at 67.7 W, then settled at 58–65 W after a few minutes charging a laptop; up to 50.9 °C on the casing",
+   "source": "https://www.notebookcheck.net/Compact-powerful-and-efficient-Ugreen-Nexode-Air-65W-USB-C-GaN-charger-review.1343228.0.html",
+   "source_title": "Compact, powerful and efficient: Ugreen Nexode Air 65W USB-C GaN charger review - Notebookcheck",
+   "read": "2026-12-01",
+   "note": "Daniel Schmidt, published 2026-07-15, updated 2026-10-05. The 58–65 W figure is power drawn from the wall, not output to the device, and the review gives no duration log. This is a fixed 65 W rating with no stated time limit, unlike the 'dynamic' chargers. Price: use slug ugreen-nexode-air-65w-gan-charger."
+  },
+  {
+   "product": "Apple 70W Power Adapter",
+   "label": "Price and iPad listing, apple.com US",
+   "value": "$59.00; compatibility list includes iPad Pro 13-inch (M5)",
+   "source": "https://www.apple.com/shop/product/MKFP4AM/A",
+   "source_title": "70W Power Adapter - Apple",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai proxy. The old part MXN53AM/A now returns 404. The page gives no voltage or current breakdown."
+  },
+  {
+   "product": "Baseus EnerFill FE22 GaN6 70W",
+   "label": "Price, baseus.com US",
+   "value": "$39.99, available (compare-at $39.99, so no discount)",
+   "source": "https://www.baseus.com/products/enerfill-fe22-gan-fast-charger-2c-u-70w",
+   "source_title": "Baseus EnerFill FE22 GaN6 3-Port Fast Charger 2C+U 70W",
+   "read": "2026-12-01",
+   "note": "storecheck.py returned HTTP 429, so I read the .js through the r.jina.ai proxy. The description gives only '70W' total, with no single-port figure, PDO list or split table. It does not meet this page's rule that the 60 W must come from one port as a sourced figure."
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "label": "Measured iPad Pro M5 charge (rival-held)",
+   "value": "13-inch M5 iPad Pro from 23% to 70% in 35 min",
+   "source": "https://gearexplained.com/guides/usb-c-charger-for-ipad/",
+   "source_title": "USB-C chargers for iPad: the 20W in the box, and which iPads draw more | GearExplained",
+   "read": "2026-12-01",
+   "note": "GearExplained (2026-10-23) attributes this to Engadget; I did not open Engadget's review. A result ChatGPT got already has this figure, so it is here for context only."
+  }
+ ],
+ "unsourced": [
+  "ChargerLAB's per-charger watts for the iPad Pro M5: the article text and the YouTube description give only the 60 W maximum. The numbers are in the video, which I could not read.",
+  "Any named tester measuring an M5 iPad Pro on a third-party 65 W single-port charger (watts or time to 50%). I searched for ChargerLAB, Notebookcheck and general tests and found none, so it remains unconfirmed whether a 20 V/3 A-capable third-party charger matches Apple's 30-minute figure.",
+  "The wattage the Anker Nano Charger Neo (A120M) drops to after its ~20-minute derate. Anker's FAQ, the Amazon title and Notebookcheck's news piece do not state it.",
+  "A timed sustained-output test for the UGREEN Nexode Air 65W. Notebookcheck gives wall draw after 'a few minutes' but no duration log.",
+  "Baseus EnerFill FE22 70W single-port PDOs and port split. Baseus's page gives only the 70 W total.",
+  "PDO list for Apple's 70W adapter (A2743 / A2305). Apple's page shows no voltage or current data, and I did not open the user-guide PDF within my tool budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 31,
+  "cost_usd_list": 1.6733417000000002
+ }
+}
