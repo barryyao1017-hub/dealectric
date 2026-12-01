@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states Anker's own product-page FAQ figure for the Prime Power Bank 9.6K 65W Fusion: once a connected device draws more than 30W (PD 20W), the bank stops recharging itself to put the device first. So a laptop pulling 65 W from the wall prongs leaves the bank's own cells empty until the laptop's draw falls, even though the Anker blog ChatGPT cited says it delivers 65W 'while topping its own 9,600 mAh cells'.",
+ "standout": 1,
+ "standout_why": "I compared against the cited pages: thisusb.com's GaN hybrid guide, the Anker blog, both Belkin support articles and the Anker A1637 page. I also read Engadget's best power banks page, which ChatGPT got but did not cite. thisusb.com already says 'connected-device demand can pause the bank's recharge' and mentions a 'PD 20W' qualifier, but it does not give the 30 W threshold or quote Anker's 'prioritize the device' wording. The Anker blog says the opposite: both refill at once. Belkin's FAQ already states that its Hybrid charges devices first, then its own battery, and only in AC mode. Engadget mentions only the 10K Fusion's 'foldable two-prong plug for charging the bank itself' and says nothing about pass-through. None of these pages gives TORRAS EasyGo's pass-through recharge times.",
+ "decides": "This keeps the Anker Prime 9.6K Fusion as the pick for laptop owners, since it gives 65 W from either port in both charger and battery mode (Anker service spec). It also makes the plan of one outlet overnight with both laptop and bank full a caveat on the page: Anker, Belkin and TORRAS all charge the device before their own cells. For phones the TORRAS EasyGo is the clearest case, because TORRAS states pass-through and gives recharge times of about 1 h alone and 2 to 3 h with a device attached. Separately, on 2026-12-01 both EcoFlow 3-in-1 models with prongs were pre-order only with every variant sold out on us.ecoflow.com. That weakens EcoFlow's slot in the map's top three and helps TORRAS EasyGo move up; the ranking agent should confirm.",
+ "candidates": [
+  "Anker Prime Power Bank 9.6K 65W Fusion (A1339)",
+  "Anker Power Bank 10K Fusion Built-In Cable / Nano 3-in-1 (A1637)",
+  "Belkin UltraCharge Hybrid Wall Charger 35W + 10K",
+  "TORRAS EasyGo Power Bank 10K",
+  "EcoFlow RAPID 10K 45W 3-in-1 AC Plug",
+  "EcoFlow RAPID Pro 3-in-1 10,000mAh 67W"
+ ],
+ "findings": [
+  {
+   "product": "Anker Prime Power Bank 9.6K 65W Fusion (A1339)",
+   "label": "When the bank stops refilling while plugged in",
+   "value": "Recharging pauses when a connected device draws more than 30W (PD 20W), to put the device first; it also pauses on a high-temperature warning",
+   "source": "https://www.anker.com/products/a1339-anker-prime-power-bank-9600mah-65w-fusion",
+   "source_title": "Anker Prime Power Bank (9.6K, 65W, Fusion) - Anker US",
+   "read": "2026-12-01",
+   "note": "From the product-page FAQ 'Why does the display show a recharging time of 99H 59M?'. Anker's words: 'This occurs when a connected device's power consumption exceeds 30W (PD 20W)', 'temporarily halting recharging to prioritize the device'. Read through the r.jina.ai reader. anker.com/products/a1339 returns a 404."
+  },
+  {
+   "product": "Anker Prime Power Bank 9.6K 65W Fusion (A1339)",
+   "label": "Output in charger mode vs battery mode",
+   "value": "65 W max from USB-C1 or USB-C2 in both modes (20V⎓3.25A); both ports together give 45 W + 20 W",
+   "source": "https://www.anker.com/products/a1339-anker-prime-power-bank-9600mah-65w-fusion",
+   "source_title": "Anker Prime Power Bank (9.6K, 65W, Fusion) - Anker US",
+   "read": "2026-12-01",
+   "note": "The spec rows 'Output Charger Mode' and battery mode both list 5V⎓3A / 9V⎓3A / 12V⎓3A / 15V⎓3A / 20V⎓3.25A (65W Max). The two-port split is 'Total Output 65W (USB-C1: 45W /USB-C2: 20W)'. Anker's service page lists the same charger and battery rows: https://service.anker.com/product-description/a08J1000000Xn2rIAC/anker-prime-power-bank-96k-65w-fusion"
+  },
+  {
+   "product": "Anker Prime Power Bank 9.6K 65W Fusion (A1339)",
+   "label": "AC input range, recharge time, price",
+   "value": "100V-240V~, 50-60Hz, 2.0A; about 2 to 2.5 h to recharge at 25 °C; $89.99, In Stock",
+   "source": "https://www.anker.com/products/a1339-anker-prime-power-bank-9600mah-65w-fusion",
+   "source_title": "Anker Prime Power Bank (9.6K, 65W, Fusion) - Anker US",
+   "read": "2026-12-01",
+   "note": "Read through the reader proxy. The page says 'Estimated delivery in 3 - 7 business days'. Anker states usable output as about 5,200 to 6,700 mAh of the 9,600 mAh (3 × 3,200 mAh); the page gives no Wh figure."
+  },
+  {
+   "product": "Belkin UltraCharge Hybrid Wall Charger 35W + 10K",
+   "label": "Charging order when plugged into the wall",
+   "value": "Connected devices charge first, then the internal battery; no pass-through in battery mode; in AC mode the USB-C port is output only; no 35W→20W slowdown in AC mode",
+   "source": "https://www.belkin.com/support-article/?articleNum=337883",
+   "source_title": "Belkin Official Support - UltraCharge Hybrid Wall Charger 35W + 10K Power Bank FAQs",
+   "read": "2026-12-01",
+   "note": "This page was cited by ChatGPT, so it is not new. I include it to show that device-first charging is the norm across these banks. With 2 to 4 ports in use, Belkin gives a shared total of 5V/4A (20 W)."
+  },
+  {
+   "product": "TORRAS EasyGo Power Bank 10K",
+   "label": "Pass-through and recharge time through the prongs",
+   "value": "Pass-through: yes. About 1 h to recharge with nothing connected; about 2–3 h while it also charges a phone, laptop or other device",
+   "source": "https://torraslife.com/products/easygo-power-bank-10k-mah",
+   "source_title": "TORRAS EasyGo Power Bank 10K",
+   "read": "2026-12-01",
+   "note": "From the page FAQ. TORRAS: 'plug your Torras power bank into the wall, connect your phone to it, and wake up with both devices fully charged.' The plug is described as a 'Built-in Foldable US Plug'. Image alt text reads '45W wall charger and power bank modes'. The page shows a sale price of $99.99 (regular $159.99) for the selected variant; the 45W 3.3 ft and 35W 2.3 ft variants are not priced separately. Direct fetch and storecheck returned HTTP 429, so I read it through r.jina.ai."
+  },
+  {
+   "product": "EcoFlow RAPID 10K 45W 3-in-1 AC Plug",
+   "label": "Availability on the maker's US store",
+   "value": "USD $69.99; 'This is a pre order item'; Black, White and Blue all marked Sold out; no ship date",
+   "source": "https://us.ecoflow.com/products/ecoflow-rapid-3-in-1-power-bank-10k-45w-retractable-cable-ac-plug",
+   "source_title": "RAPID 10K 45W 3-in-1 AC Plug Power Bank | EcoFlow",
+   "read": "2026-12-01",
+   "note": "Spec table lists Single Output 45W Max and Input 30W Max. It gives no Wh, no AC voltage range and no pass-through statement. Read through r.jina.ai because the direct fetch returned 429."
+  },
+  {
+   "product": "EcoFlow RAPID Pro 3-in-1 10,000mAh 67W",
+   "label": "Wall plug and availability",
+   "value": "Has a folding 67W AC plug; 67 W single-port output; 45 W input; USD $59.99 (regular $119.00); pre-order, both variants marked Sold out",
+   "source": "https://us.ecoflow.com/products/ecoflow-rapid-pro-3-in-1-power-bank-10000mah-67w",
+   "source_title": "EcoFlow RAPID Pro 3-in-1 Power Bank (10,000mAh, 67W)",
+   "read": "2026-12-01",
+   "note": "The page says that in wall mode the bank sends more current to 67W devices first while also recharging itself (device first). It does not use the term 'pass-through'. It has prongs, but it cannot take first place while it is pre-order and sold out."
+  },
+  {
+   "product": "Anker Power Bank 10K Fusion Built-In Cable (A1637)",
+   "label": "AC input range and charger-mode total",
+   "value": "AC Input 100-240V~50-60Hz / 1.5A; charger-mode total listed as 5V⎓3A in the spec table and 5V⎓3.6A in the bullets; $52.99, In Stock",
+   "source": "https://www.anker.com/products/a1637",
+   "source_title": "Anker Power Bank (10K, Fusion, Built-In Cable) - Anker US",
+   "read": "2026-12-01",
+   "note": "Anker's page gives no pass-through or charging-order statement. Battery listed as 5000mAh 7.2VDC/36Wh. Recharging Time 210 min. A banner said 'Best Price of the Year! Ends Nov. 30', so the $52.99 may revert. Read through r.jina.ai."
+  }
+ ],
+ "unsourced": [
+  "Whether Anker's A1637 / Nano 3-in-1 charges the phone or its own cells first in wall mode: the Anker A1637 page and its FAQ do not say, and I did not find the A1637 manual.",
+  "TORRAS EasyGo AC input voltage range (needed to say whether it works abroad with only a plug adapter): the product page has no input spec.",
+  "EcoFlow RAPID 10K 45W 3-in-1 pass-through behaviour and two-device split: the US product page lists only Single Output 45W and Input 30W; I did not open a manual.",
+  "INIU 'Pocket Ultra' wall-mode output (ChatGPT's 30 W charger figure): search found no INIU page by that name, so it is unconfirmed."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.3973065999999998
+ }
+}
