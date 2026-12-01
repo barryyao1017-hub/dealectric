@@ -1,0 +1,108 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got gives a specific station's idle draw or its low-load auto-off settings. The Solar Lab measured about 13.5 W of idle draw on the BLUETTI Elite 100 mini with the inverter on, which is roughly 108 Wh over an 8-hour night on top of the CPAP's 600 Wh. BLUETTI's Elite 100 V2 manual says AC-ECO can be set to cut the AC output below 10–40 W after 1–4 hours, and that it ships turned off.",
+ "standout": 2,
+ "standout_why": "Compared against sheltertactics.com (ranks AC180, C1000, Jackery 1000 v2 and DELTA 3; mentions the 12 V socket and a DC converter but no idle draw and nothing on ECO or auto-off) and sleepbackuplab.com (CITED; gives a generic 'inverter alone idles at about 10W or more' for 2–4 kWh stations and says a DC converter adds 10–20% runtime, but has no per-model idle figure and nothing on ECO or auto-off). So rivals cover part of it: the idea that idle draw exists and that DC helps. None gives a measured idle watt figure for a 1 kWh kit station, or the ECO threshold, timer and factory setting. solargenreview's CPAP page returned HTTP 429 and could not be checked. ChatGPT's own answer said to 'make sure the power station does not turn itself off', but none of its sources gave it a figure.",
+ "decides": "This confirms the 1 kWh line rather than overturning it. With about 108 Wh of inverter idle a night (Elite 100 mini, The Solar Lab), a 600 Wh CPAP night costs about 708 Wh from the battery. A 1,004.8 Wh rated station still covers one night with margin, about 1.4 nights before conversion losses. But the solar panel must replace about 700 Wh a day, not 600, which pushes a 200 W kit toward about 4.7 hours of full sun (at 150 W real output). The ECO fact matters most for a dry CPAP (15–40 W), which is exactly where ECO could switch the outlet off in the night. On the Elite 100 V2 it is off by default, so the plan works unless the owner turns it on. Running the CPAP from the 12 V socket through ResMed's converter (12 V, 10 A input) skips the inverter. On the Elite 100 V2 that uses the whole 10 A shared by the car socket and DC5521 ports.",
+ "candidates": [
+  "BLUETTI Elite 100 mini + 200 W",
+  "BLUETTI Elite 100 V2 + 100 W",
+  "ALLPOWERS P1800 + SF200",
+  "ResMed AirSense 11 DC/DC Converter"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "Measured idle draw, AC inverter on, no load",
+   "value": "about 13.5 W (≈108 Wh over an 8-hour night)",
+   "source": "https://www.thesolarlab.com/review/bluetti-elite-100-mini",
+   "source_title": "BLUETTI Elite 100 Mini Review: Small, Simple, and Effective? | The Solar Lab",
+   "read": "2026-12-01",
+   "note": "The Solar Lab left the unit idle with the inverter on and nothing plugged in. The review writes it as '13.5W per hour'. 13.5 W × 8 h = 108 Wh. The same review measured 97% AC efficiency and has a section called 'Practical for Powering a CPAP'. No author or date shown on the page."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "AC efficiency measured",
+   "value": "97%",
+   "source": "https://www.thesolarlab.com/review/bluetti-elite-100-mini",
+   "source_title": "BLUETTI Elite 100 Mini Review: Small, Simple, and Effective? | The Solar Lab",
+   "read": "2026-12-01",
+   "note": "The Solar Lab's figure. The review did not measure usable capacity."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "AC-ECO low-load auto-off: threshold, timer, factory setting",
+   "value": "AC-ECO 10–40 W, DC-ECO 5–20 W, auto-off after 1–4 h, set in the app; 'AC-ECO and DC-ECO modes are disabled by default'",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/4bacc59f-3d8b-44be-9627-159956a5b92f.pdf",
+   "source_title": "BLUETTI Elite 100 V2 Portable Power Station User Manual V5.1, section 5.4 ECO Mode",
+   "read": "2026-12-01",
+   "note": "Manual wording: the unit 'will shut off the AC or DC output after a period of low or no load'. A dry CPAP at 15–40 W sits inside the threshold range, so ECO must stay off for overnight use. Read through the r.jina.ai proxy because the PDF would not extract directly. The V3.1 manual (…/81a69e72-…pdf) gives the same figures."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Self-consumption (maker)",
+   "value": "about 10 W",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/4bacc59f-3d8b-44be-9627-159956a5b92f.pdf",
+   "source_title": "BLUETTI Elite 100 V2 Portable Power Station User Manual V5.1, FAQ",
+   "read": "2026-12-01",
+   "note": "The FAQ says 'The Elite 100 V2 self-consumption is about 10W' but does not say whether AC is on. That is about 80 Wh over 8 h. This is the maker's claim, not a measurement."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "12 V car socket rating",
+   "value": "12 V / 10 A, shared in parallel with the DC5521 ports (10 A total)",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/4bacc59f-3d8b-44be-9627-159956a5b92f.pdf",
+   "source_title": "BLUETTI Elite 100 V2 Portable Power Station User Manual V5.1, spec table",
+   "read": "2026-12-01",
+   "note": "The manual: 'The cigarette lighter port and DC5521 ports are wired in parallel with a total maximum output of 10A.'"
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Measured usable capacity",
+   "value": "890 Wh of 1,024 Wh rated (87%)",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/bluetti-elite-100-v2",
+   "source_title": "BLUETTI Elite 100 V2 Review | OutdoorGearLab (Kenji Mowrey, 2026-07-23)",
+   "read": "2026-12-01",
+   "note": "The page does not name the test load. OutdoorGearLab calls it 'Plenty comfortable to run CPAP machines and fans overnight.' It gives no idle or ECO figures."
+  },
+  {
+   "product": "ResMed AirSense 11 DC/DC Converter",
+   "label": "Input and output; humidifier on DC",
+   "value": "Input 12 V / 24 V at 10 A / 5 A; output 24 V, 3.75 A (90 W); powers an AirSense 11 with HumidAir humidifier and ClimateLineAir heated tube",
+   "source": "https://shop.resmed.com/cpap-spare-parts/airsense-11-converter/p/39231",
+   "source_title": "AirSense™ 11 DC/DC Converter | ResMed shop",
+   "read": "2026-12-01",
+   "note": "This is ResMed's UK shop page; the price is in GBP and it was out of stock online. 24 V × 3.75 A = 90 W. ResMed recommends a deep-cycle battery and says nothing about power stations. At 12 V the converter's 10 A input uses all of the Elite 100 V2's shared 10 A DC budget."
+  },
+  {
+   "product": "ALLPOWERS P1800",
+   "label": "UPS switchover and solar input (maker spec table)",
+   "value": "≤10 ms automatic switchover; XT60 solar 650 W max, 11–60 V, 95 V Voc, 13 A",
+   "source": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+   "source_title": "ALLPOWERS P1800 Portable Power Station 1024Wh | 1800W",
+   "read": "2026-12-01",
+   "note": "The page has no ECO, auto-off, idle-draw or car-socket rating. ALLPOWERS' user-guides page lists no P1800 manual."
+  },
+  {
+   "product": "ALLPOWERS P1800 + SF200",
+   "label": "Store price seen in store search today",
+   "value": "$618.55 (compare-at $1,059.98), available",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "source_title": "ALLPOWERS 1800W Solar Generator P1800 1024Wh with 200W Solar Panel",
+   "read": "2026-12-01",
+   "note": "Read with storecheck.py search. Our record shows a store price of $638.00 read earlier today. The price agent should re-check this, because the link price may also have changed."
+  }
+ ],
+ "unsourced": [
+  "ALLPOWERS P1800 idle draw with the AC on, and any AC auto-off or ECO timer: the maker's page has neither, ALLPOWERS' user-guides page lists no P1800 manual, and I found no named reviewer who measured it (batteryskills tested an IEETek P1800, a different brand).",
+  "BLUETTI Elite 100 mini ECO-mode threshold and factory setting: storecheck returned no page text, the proxy returned only a tracking pixel, and I found no mini manual (the s4.bluettipower.com PDFs were Elite 100 V2 manuals).",
+  "Whether BLUETTI's 'about 10 W' self-consumption for the Elite 100 V2 is with the AC on: the manual's FAQ does not say.",
+  "solargenreview.com's CPAP page (a result ChatGPT got) returned HTTP 429, so I could not check whether it covers idle draw or auto-off. I did not open voltandvalley, stormwatts or thiswatt for this angle."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 29,
+  "cost_usd_list": 2.0664163
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the BLUETTI Elite 100 V2 manual (V3.1) has a DC-ECO setting. Once set, it switches off the 12 V outputs when the load stays at a chosen 5–20 W for a chosen 1–4 hours, which is the range of a dry CPAP running on a DC converter. None says that the station's car socket shares one 10 A limit with its DC5521 ports, while ResMed rates its AirSense 11 DC/DC converter at 10 A input on 12 V.",
+ "standout": 2,
+ "standout_why": "Compared against sheltertactics.com (CPAP camping, 2026-11-19), voltandvalley.com (cited), the ChatGPT answer text, and the result list. Sheltertactics says all four of its stations have a 12 V car socket 'which is the port your CPAP's DC converter wants'. It gives no amp rating for any port. On ECO it has only owner reports of the Anker C1000 port 'cutting out at very low draw', with no maker threshold. Volt & Valley gives no 12 V port amps and no ECO or auto-off information. ChatGPT's answer says only 'Make sure the power station does not turn itself off during periods of low power consumption.' No page names a maker's DC-ECO threshold, its delay, or the shared 10 A limit set against the CPAP converter's rated input. solargenreview.com's CPAP page returned HTTP 429 and could not be read.",
+ "decides": "This confirms the BLUETTI Elite 100 V2 kits for the 600 Wh CPAP night, on two maker-documented conditions. First, keep DC-ECO off: it is off by default in manual V3.1 but on by default in V2.1. Second, keep the DC5521 ports free while an AirSense 11 converter runs at full humidification, because the car socket and DC5521 ports share 10 A. ALLPOWERS' US P1800 page publishes no 12 V port rating and no ECO behaviour, so the cheapest kit in the map's top three cannot be shown to suit a CPAP DC converter from the maker's US page. That makes the Elite 100 V2 the better-documented pick for running a CPAP on DC. The ranking on capacity and price stays as it is.",
+ "candidates": [
+  "ALLPOWERS P1800 + SF200 200 W",
+  "BLUETTI Elite 100 mini + 200 W",
+  "BLUETTI Elite 100 V2 + 100 W",
+  "BLUETTI Elite 100 V2 + 200 W"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "DC-ECO auto-off threshold and delay",
+   "value": "DC-ECO cuts DC output at a 5–20 W load after 1–4 h; AC-ECO at 10–40 W; both off by default",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/81a69e72-f8b6-41e9-a057-24a767ff28a5.pdf",
+   "source_title": "BLUETTI Elite 100 V2 User Manual V3.1 (P/N 17.0303.0880-03A3)",
+   "read": "2026-12-01",
+   "note": "Read as text through the r.jina.ai proxy. The threshold and delay are set in the BLUETTI app. The manual says to turn ECO off for small devices or critical appliances. The cover says V3.1 but the box-contents list says 'User Manual V1.0'."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "ECO default in the earlier manual",
+   "value": "AC-ECO and DC-ECO on by default; BLUETTI says to disable ECO for devices under 60 W or critical appliances",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2025/07/f530cba7-24cc-4d2f-a0d3-b3ce8ed81add.pdf",
+   "source_title": "BLUETTI Elite 100 V2 User Manual V2.1 (English)",
+   "read": "2026-12-01",
+   "note": "Read as text through the r.jina.ai proxy. This contradicts V3.1's 'off by default', so units on older firmware may ship with DC-ECO on. A CPAP on a DC converter draws well under 60 W."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "12 V car socket and DC5521 current limit",
+   "value": "Car socket 12 V / 10 A; two DC5521 at 12 V, 5 A each, 8 A combined; car socket and DC5521 wired in parallel, 10 A total",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/81a69e72-f8b6-41e9-a057-24a767ff28a5.pdf",
+   "source_title": "BLUETTI Elite 100 V2 User Manual V3.1",
+   "read": "2026-12-01",
+   "note": "The V2.1 manual gives the same 10 A shared limit. 10 A × 12 V = 120 W for all 12 V outputs together."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Solar input window",
+   "value": "12–60 V open-circuit, 20 A max, 1,000 W max",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/81a69e72-f8b6-41e9-a057-24a767ff28a5.pdf",
+   "source_title": "BLUETTI Elite 100 V2 User Manual V3.1",
+   "read": "2026-12-01",
+   "note": "Open-circuit voltage must not exceed 60 V. BLUETTI's 100 W and 200 W kit panels are about 24.6 V open-circuit (Dealectric record), so they sit inside this window."
+  },
+  {
+   "product": "ResMed AirSense 11 DC/DC Converter (ref 39231)",
+   "label": "Converter input, output and compatibility",
+   "value": "Input 12 V / 24 V at 10 A / 5 A; output 24 V, 3.75 A (90 W)",
+   "source": "https://shop.resmed.com/cpap-spare-parts/airsense-11-converter/p/39231",
+   "source_title": "AirSense™ 11 DC/DC Converter – ResMed Shop",
+   "read": "2026-12-01",
+   "note": "This is ResMed's UK shop, read through the r.jina.ai proxy; I could not open ResMed's US page. Per the page, the converter is for the AirSense 11 with HumidAir and ClimateLineAir. Its user guide is titled 'DC/DC Converter 90W' (24 V × 3.75 A = 90 W). ResMed recommends a deep-cycle battery and does not mention power stations. Rated input of 10 A at 12 V uses the whole of the Elite 100 V2's shared 10 A 12 V budget."
+  },
+  {
+   "product": "ResMed Air10 / S9 DC Converter 90W",
+   "label": "Converter input and power, AirSense 10 generation",
+   "value": "Input 12 V / 24 V at 13 / 6.5 A, 20 A fast-blow fuse; output 24 V, 3.75 A; typical 51 W, peak 106 W; only for AirSense 10, AirCurve 10 and Lumis",
+   "source": "https://www.resmed.com/de-de/dam/documents/products/accessory/air-10-s9-90w-dc-converter/user-guide/air10-s9-dc-converter-90w_user-guide_glo_mul.pdf",
+   "source_title": "ResMed Air10 / S9 DC Converter 90W User Guide",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai proxy (English section). The rated 13 A input at 12 V is above a 10 A car socket, though a typical 51 W draw is about 4.3 A at 12 V (51 ÷ 12). ResMed says to use it only on a 12 V or 24 V negative-ground DC supply. The two converters are generation-locked: an Air10 converter is not for an AirSense 11, and the reverse."
+  },
+  {
+   "product": "ALLPOWERS P1800",
+   "label": "Solar input window and DC-port data on ALLPOWERS' US page",
+   "value": "XT60, 650 W max, 11–60 V input, 95 V open-circuit, 13 A max; the spec table gives no 12 V car-port rating and no ECO or auto-off description",
+   "source": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+   "source_title": "ALLPOWERS P1800 Portable Power Station 1024Wh | 1800W",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai proxy. The station page shows Sold out and PRE-ORDER with blank estimated ship-date fields. The SP037 panel's 45.3 V open-circuit voltage fits the 95 V limit. The page lists app functions only as 'control output, adjust settings'."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2 + 200 W",
+   "label": "Kit price at BLUETTI US",
+   "value": "$699.00 (compare-at $729.00)",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-200w-solar",
+   "source_title": "Elite 100 V2 + 200W – BLUETTI US",
+   "read": "2026-12-01",
+   "note": "Read with storecheck search, which shows available: true. Our record says the 200 W panel is a pre-order shipping Jan 19, 2027. The Elite 100 V2 + 100 W kit read $679.00 at https://www.bluettipower.com/products/elite-100-v2-100w the same day."
+  }
+ ],
+ "unsourced": [
+  "Did not read the ALLPOWERS P1800's 12 V car-port amp rating or its ECO/auto-off behaviour on a maker US document. The US product page has neither, and no P1800 manual PDF turned up in search. ALLPOWERS' EU page reportedly lists 'Car Port 12V⎓10A, 120W Max', but I did not open it and it is not the US page.",
+  "Did not read the BLUETTI Elite 100 mini's 12 V port rating or ECO thresholds. Its manual PDF did not turn up, and the BLUETTI PDFs I found are the Elite 100 V2.",
+  "Did not open a ResMed or Philips document for CPAP draw with and without a humidifier. Sheltertactics cites ResMed for the AirSense 10 at about 11 W dry and 59 W at maximum humidifier with a heated tube via DC, but I did not open ResMed's source.",
+  "Did not reach ResMed's US support page for the AirSense 11 DC/DC converter (HTTP 403). The converter figures come from ResMed's UK shop page.",
+  "Did not open a Philips DreamStation 2 DC cable specification."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 29,
+  "cost_usd_list": 1.9244413999999999
+ }
+}

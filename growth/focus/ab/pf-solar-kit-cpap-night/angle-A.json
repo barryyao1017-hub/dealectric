@@ -1,0 +1,111 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got normalises the 1 kWh candidates to CPAP conditions. At a CPAP's double-digit-watt load, Techreviewer found the BLUETTI Elite 100 V2 gives about 80% of its 1,024 Wh (about 820 Wh, roughly 1.4 nights of 600 Wh, not the 1.7 implied by the rating), against 946 Wh at a 500 W load. The Solar Lab measured the Elite 100 mini idling at about 13.5 W with AC on, roughly 108 Wh over an 8-hour night. The cycle ratings also stop at different points: the ALLPOWERS P1800's 3,000+ cycles run to ≥70% capacity, the Elite 100 V2's 4,000+ to 80%, and the Elite 100 mini's 6,000+ has no end point.",
+ "standout": 2,
+ "standout_why": "I compared against sheltertactics.com (CPAP camping), sleepbackuplab.com (cited) and the stations' own pages. Sheltertactics applies a flat 85% usable factor to every station. It gives a cycle end point only for the Jackery 1000 v2 (4,000 to 70%) and has no idle-draw figures. Sleep Backup Lab uses a generic 75% AC / 88% DC usable fraction and says only that 2–4 kWh inverters idle at 'about 10 W or more'. It has no per-model idle draw, no low-load measurement and no cycle end points. Both of ChatGPT's answers used about 85% (11.6 h on 1,024 Wh). Neither rival page covers the map's top three (P1800, Elite 100 mini, Elite 100 V2) with a measured low-load figure or a cycle end point. solargenreview.com returned HTTP 429 and was not read.",
+ "decides": "This confirms that a rated 1 kWh kit covers one 600 Wh night even at measured low-load efficiency (about 820 Wh usable). It does not cover two, so a shopper who wants a spare night without sun needs the ~2 kWh tier ChatGPT also suggested. Within the 1 kWh line, normalising cycle life favours the BLUETTI Elite 100 V2: 4,000+ cycles to 80% is a stricter rating than the P1800's 3,000+ to ≥70%. The P1800 kit stays the price leader. The Elite 100 mini's 6,000+ cycles can't be ranked against the others because BLUETTI gives no end-of-life capacity, and its measured 13.5 W idle eats about 18% of a 600 Wh night on top of the CPAP's draw.",
+ "candidates": [
+  "ALLPOWERS P1800 + SF200 200 W",
+  "BLUETTI Elite 100 mini + 200 W",
+  "BLUETTI Elite 100 V2 + 100 W",
+  "Anker SOLIX C1000 Gen 2 + 2×100 W",
+  "Jackery Explorer 1000 v2 + 200 W"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Measured usable energy at 500 W constant load",
+   "value": "946 Wh (about 93% of 1,024 Wh)",
+   "source": "https://www.techreviewer.eu/bluetti-elite-100-v2-review/",
+   "source_title": "Techreviewer: BLUETTI Elite 100 V2 review (Timo Altmeyer, 2026-01-28)",
+   "read": "2026-12-01",
+   "note": "Quote: 'With a constant load of 500 watts, we were able to draw 946 Wh.'"
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Usable share at CPAP-like (double-digit-watt) loads",
+   "value": "about 80% of rated, about 819 Wh",
+   "source": "https://www.techreviewer.eu/bluetti-elite-100-v2-review/",
+   "source_title": "Techreviewer: BLUETTI Elite 100 V2 review (Timo Altmeyer, 2026-01-28)",
+   "read": "2026-12-01",
+   "note": "The reviewer says relative self-consumption rises at loads in the double-digit watt range and usable capacity drops to about 80%. Arithmetic: 1,024 × 0.80 = 819 Wh, and 819 ÷ 600 = 1.37 nights. At rated capacity the same sum gives 1.71 nights. The page gives no exact idle wattage."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Measured energy out (OutdoorGearLab)",
+   "value": "890 Wh of 1,024 Wh (87%)",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/bluetti-elite-100-v2",
+   "source_title": "OutdoorGearLab: BLUETTI Elite 100 V2 review (2026-07-23)",
+   "read": "2026-12-01",
+   "note": "The review doesn't state the test load. Do not rank this against Techreviewer's figures without saying the load is unstated."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Cycle rating and end point",
+   "value": "4,000+ cycles to 80% of original capacity",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station",
+   "source_title": "BLUETTI US: Elite 100 V2 Portable Power Station",
+   "read": "2026-12-01",
+   "note": "From the spec table. The same table lists ≤10 ms UPS and '30 dB under 600 W'. The page gives no ECO/auto-off threshold or idle figure."
+  },
+  {
+   "product": "ALLPOWERS P1800",
+   "label": "Cycle rating and end point",
+   "value": "3,000+ cycles to ≥70% remaining capacity",
+   "source": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+   "source_title": "ALLPOWERS US: P1800 Portable Power Station 1024Wh | 1800W",
+   "read": "2026-12-01",
+   "note": "Read through the r.jina.ai proxy because a direct fetch returned 429. The feature chart says '3000+ cycles, ≥70% remaining capacity' and lists ≤10 ms switchover. The page has no ECO/auto-off, idle or noise figure. Normalised, its end point is 10 points looser than the Elite 100 V2's 80%."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "Idle draw, AC on, no load (The Solar Lab)",
+   "value": "about 13.5 W",
+   "source": "https://www.thesolarlab.com/review/bluetti-elite-100-mini",
+   "source_title": "The Solar Lab: BLUETTI Elite 100 Mini Review",
+   "read": "2026-12-01",
+   "note": "The reviewer wrote '13.5W per hour'; read as an average draw of 13.5 W. Arithmetic: 13.5 W × 8 h = 108 Wh per night, about 18% of a 600 Wh CPAP night, drawn from the battery on top of the CPAP's own use. The page shows no author or date. It also states '97% efficient' but gives no measured usable Wh."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "Cycle rating and AC limit",
+   "value": "6,000+ cycles (no end-of-life capacity stated); 700 W total AC",
+   "source": "https://www.bluettipower.com/products/elite-100-mini-portable-power-station",
+   "source_title": "BLUETTI US: Elite 100 mini Portable Power Station | 1,004Wh 700W",
+   "read": "2026-12-01",
+   "note": "The page footnotes 6,000+ cycles as 'up to 17 years… based on one full charge cycle per day' and gives no 80%/70% end point, so it can't be ranked against the others. The page names CPAP as a UPS use, with a 10 ms UPS."
+  },
+  {
+   "product": "Jackery Explorer 1000 v2",
+   "label": "Cycle end point as reported by a rival page",
+   "value": "4,000 cycles to 70%",
+   "source": "https://sheltertactics.com/best-power-station-for-cpap-camping/",
+   "source_title": "ShelterTactics: Best Power Station for CPAP Camping (2026)",
+   "read": "2026-12-01",
+   "note": "Rival page, attributed to Jackery; I did not open Jackery's page. This is the only cycle end point the rival pages give, and it sits at the same 70% as the P1800."
+  },
+  {
+   "product": "general",
+   "label": "Rival usable-energy assumptions",
+   "value": "85% flat (ShelterTactics); 75% AC / 88% DC (Sleep Backup Lab)",
+   "source": "https://www.sleepbackuplab.com/blog/best-solar-generator-for-cpap",
+   "source_title": "Sleep Backup Lab: Best Solar Generator for CPAP: Multi-Day Outage Picks (2026)",
+   "read": "2026-12-01",
+   "note": "Sleep Backup Lab also gives AirSense 11 planning loads of 18 W dry, 28 W low humidity and 48 W high humidity (144–384 Wh per 8-hour night). Both rival pages apply generic factors, not per-model measurements."
+  }
+ ],
+ "unsourced": [
+  "ALLPOWERS P1800 measured usable Wh and idle draw from a named reviewer. The only test figure I found (978 Wh at 500 W) is for the IEETek P1800, a different product, and the Reddit 95–99% claim is anecdotal.",
+  "Default ECO/AC auto-off threshold for the BLUETTI Elite 100 V2. The manual on manuals.plus returned 403. BLUETTI forum posts give 17 W / 1 h for the Elite 30 V2 and ≤10 W / 4 h for the EB3A, which are other models. This matters because a dry CPAP at 11–18 W could trip a low-load cutoff.",
+  "Anker SOLIX C1000 Gen 2 cycle end point and idle draw. ankersolix.com/products/c1000-gen-2 returned 404 and I ran out of budget for another URL.",
+  "12 V car-port amps for the P1800 and Elite 100 mini (no rating on either page). Techreviewer gives 12 V / 10 A for the Elite 100 V2.",
+  "Measured usable Wh at CPAP-level load for the Elite 100 mini. Backup Power Hub's 854 Wh is an 85% estimate and The Cool Down's 903 Wh was not opened.",
+  "Price note, not for the table: storecheck search today shows the P1800 + 200 W kit at $618.55 store price against $638.00 in our record. The renderer uses the record; please re-read before publishing."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.7294079000000004
+ }
+}
