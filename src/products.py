@@ -1513,7 +1513,7 @@ PRODUCTS = [
            ("Monitor outputs", "2× HDMI, 4K@60 Hz each"), ("EDID emulation", "Yes"), ("Switching", "Button + wired remote"),
            ("Mac dual extended", "Yes on M4/M5 and any Pro/Max; M3 Air with the lid closed; base M1/M2 drive one external display")],
  "warranty": "1 year (AV Access)", "returns": "30 days; buyer pays return shipping unless defective",
- "summary": "A KVM dock that gives a MacBook two extended 4K monitors through a two-plug USB-C cable, shared with a desktop; $246.49 on 2026-12-01.",
+ "summary": "A KVM dock that gives a MacBook two extended 4K monitors through a two-plug USB-C cable, shared with a desktop; $289.99 on 2026-12-02.",
  "fit": "A Mac laptop and a desktop sharing two monitors.",
  "caveats": ["Uses two USB-C ports on the Mac; base M1/M2 MacBooks can drive only one external display whatever the dock (Apple)."]},
 
