@@ -1876,7 +1876,7 @@ def method_line(c):
     """One honest line on how the table was made (research-angles §6 H). No claim of hands-on testing."""
     ours = any(r.get("slug") for r in c["rows"])
     tail = (f" Rows with a Buy link are products {SITE['brand']} lists: the links are affiliate links, and their codes are "
-            f"re-tested in the brand's own cart every day (last check {latest_code_date()})." if ours else "")
+            f"re-tested in the brand's own cart every day{byhand_note(c['rows'])} (last check {latest_code_date()})." if ours else "")
     return (f'<p class="small">How this table was made: each figure comes from the maker\'s own US product page or manual, '
             f'or from the reviewer named next to it, checked {c["checked"]}. {SITE["brand"]} does not test units itself.{tail}</p>\n')
 

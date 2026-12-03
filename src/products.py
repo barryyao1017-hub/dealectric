@@ -1508,7 +1508,7 @@ PRODUCTS = [
 
 {"slug": "avaccess-idock-m10", "brand": "AV Access", "program": "awin:avaccess", "category": "kvm-switch",
  "name": "AV Access iDock M10 KVM Dock for a MacBook and a PC, 2 Monitors", "model": "iDock M10",
- "url": "https://www.avaccess.com/products/idock-m10/", "price": 246.49, "verified": '2026-12-01',
+ "url": "https://www.avaccess.com/products/idock-m10/", "price": 289.99, "verified": '2026-12-02',
  "specs": [("Laptop input", "Dual-head USB-C cable (uses two Mac ports), 100 W charging"), ("Desktop input", "HDMI + DisplayPort + USB host"),
            ("Monitor outputs", "2× HDMI, 4K@60 Hz each"), ("EDID emulation", "Yes"), ("Switching", "Button + wired remote"),
            ("Mac dual extended", "Yes on M4/M5 and any Pro/Max; M3 Air with the lid closed; base M1/M2 drive one external display")],
@@ -5469,7 +5469,7 @@ PRODUCTS = [
  "model": 'iDock C20',
  "url": 'https://www.avaccess.com/products/idock-c20/',
  "price": 259.99,
- "verified": '2026-11-10',
+ "verified": '2026-12-02',
  "specs": [('Computers', 'Two USB-C laptops; each port needs DP Alt Mode and DP MST for two extended screens'), ('Laptop charging', 'Up to 60 W to each laptop at the same time'), ('Power adapter', '20 V 10 A (200 W)'), ('Video out', '2× HDMI 2.0 (HDCP 2.2), up to two 4K 60 Hz; 3440×1440 at 60 Hz; 5120×1440 limited to 3840×1080'), ('Display mode', 'Extended on Windows, mirrored on a MacBook'), ('USB', '2× USB-A 5 Gb/s, 4× USB-A 2.0 (480 Mb/s), 1× USB-C 5 Gb/s'), ('Ethernet', 'Gigabit, RJ-45'), ('Switching', 'Panel button or optional remote, average 2-3 s (AV Access rating)')],
  "warranty": '1-year limited warranty on the main unit (AV Access)',
  "returns": '30 days to return it for your money back (AV Access)',
