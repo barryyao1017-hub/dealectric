@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[2]
 PRODUCTS_PY = ROOT / "src" / "products.py"
 AMAZON = ROOT / "src" / "amazon_prices.json"
 MANAGED = re.compile(r"^Checked 20\d\d-\d\d-\d\d on ")
+# The same caveat as a Python string literal inside a record's text, with the ", " that joins it to its neighbour.
+MANAGED_LIT = re.compile(r"""(?:,\s*)?(?P<q>['"])Checked 20\d\d-\d\d-\d\d on (?:(?!(?P=q))[^\\]|\\.)*(?P=q)""")
 
 
 def record_span(txt: str, slug: str) -> tuple[int, int]:
@@ -76,10 +78,12 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
     amz = json.loads(AMAZON.read_text())
     seen = json.loads(AMAZON_SEEN.read_text()) if AMAZON_SEEN.exists() else {}
     changes = []
+    done = set()
     for p in products:
         s = statuses.get(p["slug"])
-        if not s or s["status"] == "unknown":
-            continue
+        if not s or s["status"] == "unknown" or p["slug"] in done:
+            continue   # one write per slug: statuses holds one status per slug, and record_span finds the first record
+        done.add(p["slug"])
         a, b = record_span(txt, p["slug"])
         block = new = txt[a:b]
         was_in, was_pre, was_price = p.get("in_stock", True), p.get("preorder"), p.get("price")
@@ -110,17 +114,16 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
                 new = _set(new, "list_price", cmp_ if cmp_ and cmp_ > float(price) else None)
         if price is not None or s["status"] == "sold":
             new = re.sub(r'"verified": [\'"][\d-]+[\'"]', f'"verified": {today!r}', new, count=1)
-        # the managed caveat: replace the last run's, else put it first
+        # the managed caveat: exactly one per record, first in the list. Read what the record's text holds (not the
+        # parsed p, which can lag the text), drop every earlier copy and put today's first, so a second call on the same
+        # record (a rerun, or a duplicate slug before build.py refused them) replaces rather than appends.
         cav = caveat(p, s, today)
-        olds = [c for c in p.get("caveats") or [] if MANAGED.match(c)]
-        if olds:
-            for c in olds:
-                for lit in (repr(c), '"' + c.replace('"', '\\"') + '"', "'" + c.replace("'", "\\'") + "'"):
-                    if lit in new:
-                        new = new.replace(lit, repr(cav), 1)
-                        break
-        elif s["status"] != "now" or was_pre or not was_in:
-            new = re.sub(r'"caveats": \[', lambda m: '"caveats": [' + repr(cav) + (", " if p.get("caveats") else ""), new, count=1)
+        k = new.find('"caveats": [')
+        if k >= 0 and (MANAGED_LIT.search(new, k) or s["status"] != "now" or was_pre or not was_in):
+            tail = MANAGED_LIT.sub("", new[k:])                     # only inside the caveats list (the record's last field)
+            tail = re.sub(r'^"caveats": \[\s*,\s*', '"caveats": [', tail)
+            empty = re.match(r'"caveats": \[\s*\]', tail)
+            new = new[:k] + '"caveats": [' + repr(cav) + ("" if empty else ", ") + tail[len('"caveats": ['):].lstrip()
         if new != block:
             txt = txt[:a] + new + txt[b:]
     PRODUCTS_PY.write_text(txt)

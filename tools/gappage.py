@@ -269,7 +269,19 @@ def _insert(draft: dict, item: dict) -> int:
         if f'"{k}":' not in s[:s.index("PRODUCTS = [")]:
             j = s.index("}", s.index("CATEGORIES = {"))
             s = s[:j] + f'    "{k}": ({label!r}, {desc!r}),\n' + s[j:]
-    add = "".join(product_text(p) for p in draft.get("products") or [])
+    # Check slugs against the file as it is now, under the lock, not against the PRODUCTS imported when the draft was
+    # validated: on 2026-11-08 five A/B rebuilds drafted at once each brought the same new NAS records and each
+    # appended them, leaving up to four records per slug (build.py read the last, the daily store check wrote the first).
+    # A product that is already listed keeps its record; the page's rows reuse the slug.
+    have = set(re.findall(r'^\{"slug": [\'"]([^\'"]+)[\'"]', s, re.M))
+    prods, seen = [], set()
+    for p in draft.get("products") or []:
+        if p["slug"] in have or p["slug"] in seen:
+            print(f"gappage: product {p['slug']} is already in src/products.py; keeping that record", flush=True)
+            continue
+        seen.add(p["slug"])
+        prods.append(p)
+    add = "".join(product_text(p) for p in prods)
     i = s.index(END_MARK)
     pp.write_text(s[:i] + add + s[i:])
     if draft.get("status") == "products_only":

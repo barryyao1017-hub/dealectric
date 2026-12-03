@@ -1125,6 +1125,9 @@ def product_record(p):
     return rec
 
 
+_dups = sorted(s for s, n in __import__("collections").Counter(p["slug"] for p in PRODUCTS).items() if n > 1)
+if _dups:   # BY_SLUG would keep the last record while tools/upkeep and setfact edit the first (fixed 2026-12-03)
+    raise SystemExit("duplicate product slugs in src/products.py (merge each into one record): " + ", ".join(_dups))
 BY_SLUG = {p["slug"]: p for p in PRODUCTS}
 
 
