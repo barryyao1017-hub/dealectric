@@ -33,6 +33,16 @@ Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), c
 record and page detail `growth/stock/<day>/CHANGES.md` (the upkeep's format). The daily update reads the start and end
 lines in `~/Library/Logs/claude-automations/dealectric-storecheck.log`.
 
+## Changes made outside the run (`src/facts.py`, `tools/setfact.py`, since 2026-12-03)
+
+The page reread used to start only from this run's own settle step, so a record fixed by hand in another session
+updated the generated prices and left every hand-written sentence quoting the old figure (the iDock M10, 12-02). Now:
+a fact changed by hand goes through `tools/setfact.py`, which edits the record and rereads the pages at once; and every
+build compares the records with `growth/stock/facts.json` and queues the pages of any product whose price, stock, ship
+date or code moved, whoever moved it. The `pages` step marks the products it handled in the snapshot so the publish
+build does not queue them twice; what the publish build finds is left in the queue for the next run's `pages`. The page
+step's edits to a record may not change its price, stock, ship date, url or program (`pages.py` drops such an edit).
+
 ## Check order (`plan.py`)
 
 Every live code is still tested on every product it applies to, every day, because each product page says "tested

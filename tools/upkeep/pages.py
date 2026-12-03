@@ -64,6 +64,21 @@ PUBLISHED PAGE TEXT:
 {page}"""
 
 
+FACT_KEYS = ("price", "list_price", "in_stock", "preorder", "url", "asin", "program", "slug", "verified")
+_FACT_VAL = r'\s*:\s*(\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\]|\\.)*"|[-\d.]+|True|False|None)'
+
+
+def _facts(record_text: str) -> dict:
+    """The structured fields of a product record, which only the store check's settle step and tools/setfact.py write.
+    A page-step edit that changes one is dropped: on 12-02 a reread carried a stale queued read (Redodo's 2-pack price)
+    back into the record's price."""
+    out = {}
+    for k in FACT_KEYS:
+        m = re.search(r'["\']%s["\']' % k + _FACT_VAL, record_text)
+        out[k] = m.group(1) if m else None
+    return out
+
+
 def _entry_span(lines: list[str], entry: str) -> tuple[int, int] | None:
     starts = [(i, m.group(1)) for i, l in enumerate(lines) if (m := SLUG_KEY.match(l))]
     for k, (i, s) in enumerate(starts):
@@ -180,7 +195,11 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
             if seg.count(e["old"]) != 1:
                 bad.append(e["old"][:80])
                 continue
-            seg = seg.replace(e["old"], e["new"], 1)
+            nxt = seg.replace(e["old"], e["new"], 1)
+            if source == "src/products.py" and _facts(nxt) != _facts(seg):
+                bad.append("fact field: " + e["old"][:70])   # the page step edits prose only (12-02: it wrote a stale price back)
+                continue
+            seg = nxt
         new = txt[:a] + seg + txt[b:]
         try:
             ast.parse(new)

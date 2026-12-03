@@ -3315,8 +3315,13 @@ def main():
     import dashmeta
     # growth/stock/README.md: where each product is written about, for the weekly upkeep's page rewrites
     import pageindex
-    pageindex.write(pageindex.build(PRODUCTS, GAP_PAGES, COMPARISONS, KITS, BUYBOX, compare_path,
-                                    {p["brand"] for p in PRODUCTS if not str(p.get("program", "")).startswith("amazon")}))
+    pidx = pageindex.build(PRODUCTS, GAP_PAGES, COMPARISONS, KITS, BUYBOX, compare_path,
+                           {p["brand"] for p in PRODUCTS if not str(p.get("program", "")).startswith("amazon")})
+    pageindex.write(pidx)
+    # src/facts.py (Barry, 2026-12-03): a product whose price, stock, ship date or code moved since the last build,
+    # whoever changed it, sends every page that names it to the page reread queue (growth/stock/pending-pages.json).
+    import facts
+    facts.on_build(PRODUCTS, best_offer, amz_price, pidx)
     dashmeta.write(os.path.join(repo, "worker", "src", "dash-meta.json"), PRODUCTS, GAP_PAGES, COMPARISONS, KITS, LINKS,
                    codes_path, urls, lmap)
     sync_tree(out, final)

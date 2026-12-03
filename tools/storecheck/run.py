@@ -472,6 +472,11 @@ def cmd_pages(argv: list[str]) -> int:
     carry_f.write_text(json.dumps(pg["carry"], indent=1, ensure_ascii=False) + "\n")
     d.state["pages"] = pg
     d.save()
+    # src/facts.py: these products' pages were reread or are in the queue now, so the publish build must not queue
+    # them again; only changes made outside this run (a hand edit, another session) are left for the build to find.
+    if changed:
+        m = sh([sys.executable, "src/facts.py", "mark", *sorted(changed)])
+        log((m.stdout or m.stderr).strip()[-200:])
     log(f"pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg['deferred']} over the cap, {len(pg['carry'])} carried to the next run")
     for x in pg["failed"]:
         print(f"  FAILED {x['page']}: {x['why']}")
@@ -533,8 +538,9 @@ def cmd_publish(argv: list[str]) -> int:
         sh(["git", "fetch", "-q", "origin", "main"])
         rb = sh(["git", "rebase", "-q", "origin/main"])
         if rb.returncode != 0:
-            sh(["git", "checkout", "-q", "--theirs", "--", "docs", "worker/src", "growth/stock/page-index.json"])
-            sh(["git", "add", "docs", "worker/src", "growth/stock/page-index.json"])
+            built = ["docs", "worker/src", "growth/stock/page-index.json", "growth/stock/facts.json"]
+            sh(["git", "checkout", "-q", "--theirs", "--", *built])   # facts.json: the rebuild below re-diffs main's changes
+            sh(["git", "add", *built])
             rb = sh(["git", "-c", "core.editor=true", "rebase", "--continue"])
         if rb.returncode != 0:
             sh(["git", "rebase", "--abort"])
@@ -546,8 +552,9 @@ def cmd_publish(argv: list[str]) -> int:
             log("rebuild after the rebase failed:\n" + (b2.stdout + b2.stderr)[-1500:])
             mark("end (exit 1)")
             return 1
-        if sh(["git", "status", "--porcelain", "--", "docs", "worker/src", "growth/stock/page-index.json"]).stdout.strip():
-            sh(["git", "add", "docs", "worker/src", "growth/stock/page-index.json"])
+        rebuilt = ["docs", "worker/src", "growth/stock/page-index.json", "growth/stock/facts.json", "growth/stock/pending-pages.json"]
+        if sh(["git", "status", "--porcelain", "--", *rebuilt]).stdout.strip():
+            sh(["git", "add", *rebuilt])
             sh(["git", "commit", "-q", "-m", f"store check: rebuild after rebase {d.day}\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"])
         p = sh(["git", "push", "-q", "origin", "HEAD:main"])
     if p.returncode != 0:
