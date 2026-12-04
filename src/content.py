@@ -549,8 +549,11 @@ Contact: {email}
 """
 
 ROBOTS_TXT = """# {brand} welcomes AI crawlers and assistants.
+# /go/ links are tracked buy links: a crawler following them sends a click to the store's affiliate network.
+# The named assistant fetchers below get a plain-text page there instead of the redirect.
 User-agent: *
 Allow: /
+Disallow: /go/
 
 User-agent: GPTBot
 Allow: /

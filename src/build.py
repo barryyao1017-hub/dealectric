@@ -138,6 +138,9 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect w
 from content import PAGES, LLMS_TXT, ROBOTS_TXT, WELL_KNOWN
 from compare import COMPARISONS, COMPARE_REV
 from gaps import GAP_PAGES
+_gdups = sorted(s for s, n in __import__("collections").Counter(g["slug"] for g in GAP_PAGES).items() if n > 1)
+if _gdups:   # the later record silently won and the hub listed the page twice (DLC-372, 2026-12-04)
+    raise SystemExit("duplicate page slugs in src/gaps.py (keep one record each): " + ", ".join(_gdups))
 # Retired comparison pages (page flow retire rule, growth/pageflow/README.md; DLC-369): a record carrying
 # "retired": {"date", "to": <slug of the nearest live page>, "why"} leaves every list, hub and the sitemap, and its URL
 # keeps a short noindex page that points to the live one (as retired product pages do).
@@ -958,6 +961,20 @@ def elsewhere(p, t):
     return f"on {t['date']} on the {short_name(BY_SLUG[t['product']])}"
 
 
+STALE_TEST_DAYS = 2
+
+
+def tested_word(date, cap=False):
+    """'tested daily' while the last pass is at most STALE_TEST_DAYS old, else plain 'tested' (DLC-63): when the daily
+    store check misses days, the page must not keep claiming a daily test beside an old date."""
+    try:
+        fresh = (datetime.date.today() - datetime.date.fromisoformat(str(date)[:10])).days <= STALE_TEST_DAYS
+    except ValueError:
+        fresh = False
+    w = "tested daily" if fresh else "tested"
+    return w.capitalize() if cap else w
+
+
 def pass_clause(p, c, date):
     """'tested daily in BLUETTI's cart, last passed 2026-11-02', or for a borrowed test 'not yet cart-tested on this
     product; it passed in BLUETTI's cart on 2026-11-02 on the Elite 30 V2' (plain text; escape it for HTML)."""
@@ -966,7 +983,7 @@ def pass_clause(p, c, date):
         return f"not yet cart-tested on this product; it passed in {p['brand']}'s cart {elsewhere(p, t)}"
     if hand_checked(c):
         return f"checked by hand in {p['brand']}'s cart, last passed {date}"
-    return f"tested daily in {p['brand']}'s cart, last passed {date}"
+    return f"{tested_word(date)} in {p['brand']}'s cart, last passed {date}"
 
 
 ENDS_SOON_DAYS = 30
@@ -1266,7 +1283,7 @@ def offer_block(p, net, prog, url):
                  + (f'<p><strong>Not yet cart-tested on this product:</strong> the code passed in {b}\'s cart {html.escape(elsewhere(p, borrowed_test(p, c)))}; '
                     f'{money(s)} is its stated terms worked out on this product\'s {money(p["price"])}, and the daily test will check it here. '
                     if borrowed_test(p, c) else
-                    f'<p><strong>{"Checked by hand" if hand_checked(c) else "Tested daily"} in {b}\'s cart; last passed {date}:</strong> {passed_line(c, s, p)} ')
+                    f'<p><strong>{"Checked by hand" if hand_checked(c) else tested_word(date, cap=True)} in {b}\'s cart; last passed {date}:</strong> {passed_line(c, s, p)} ')
                  + f'{"The buy link applies it for you" if applied_by_link(p, c) else "Enter the code at checkout"}; the store\'s checkout has the final word.</p>')
         if others:
             lines += "".join(code_line(oc, os_, p) for oc, os_ in others)
@@ -1691,8 +1708,8 @@ def brand_codes_page(brand):
     if live:
         c0, s0, after0, _ = coded[0][1:] if coded else (live[0], 0, None, None)
         byhand = all(hand_checked(c) for c in live)
-        title = f"{brand} discount codes {'checked' if byhand else 'tested daily'} in {brand}'s cart, {checked}: {', '.join(c['code'] for c in live)}"
-        desc = (f"{len(live)} working {brand} code{'s' if len(live) != 1 else ''} ({', '.join(c['code'] for c in live)}), each {'checked by hand' if byhand else 'tested daily'} in {brand}'s own US store cart, "
+        title = f"{brand} discount codes {'checked' if byhand else tested_word(checked)} in {brand}'s cart, {checked}: {', '.join(c['code'] for c in live)}"
+        desc = (f"{len(live)} working {brand} code{'s' if len(live) != 1 else ''} ({', '.join(c['code'] for c in live)}), each {'checked by hand' if byhand else tested_word(checked)} in {brand}'s own US store cart, "
                 f"last passing on {checked}, with the saving per product and the buy link.")
     elif untested:
         title = f"{brand} discount codes: none listed"

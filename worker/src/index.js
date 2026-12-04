@@ -345,7 +345,12 @@ async function handleGo(url, request, env, ctx) {
     .then(() => flagBurst(env, ua, cf, url.searchParams.get("utm_source") || ""))
     .catch((e) => console.error("click insert / burst check failed", e)));
 
-  if (aiFetch) return aiFetchPage(slug, entry);
+  // A user agent that names itself a crawler gets the same text page and no hop, so it never fires a click at the
+  // affiliate network (DLC-334). Only the user-agent test: network and burst rules can catch a person (DLC-376), and a
+  // person must always reach the store.
+  // Our own checkers (dealectric-linkcheck-bot, audit-curl, landingcheck) and plain curl/wget/python keep the hop: they test
+  // that the link reaches the store.
+  if (aiFetch || (looksLikeBot(ua) && !HOP_KEEPERS.test(ua))) return aiFetchPage(slug, entry);
 
   return new Response(null, {
     status: 302,
@@ -706,8 +711,13 @@ function clip(s, n) {
   // Also strip tags so nothing stored can render as HTML if it is ever shown on a page.
   return String(s).replace(/<[^>]*>/g, "").slice(0, n);
 }
+const HOP_KEEPERS = /dealectric-|audit-curl|^curl\/|^wget\/|python/i;
+
 function looksLikeBot(ua) {
-  return /bot|crawl|spider|slurp|fetch|python|curl|wget|http|headless|preview|scan|safety|google-|gpt|claude|perplexity|anthropic|dataprovider/i.test(ua)
+  return /bot|crawl|spider|slurp|fetch|python|curl|wget|http|headless|preview|scan|safety|google-|gpt|claude|perplexity|anthropic|dataprovider|panscient/i.test(ua)
+    // DLC-334 (2026-11-19): a user agent that is only a domain name ("panscient.com") is a crawler naming itself; it
+    // followed 328 /go/ links in 3 hours as bot_like = 0.
+    || /^[a-z0-9.-]+\.[a-z]{2,}(\/[\w.-]*)?$/i.test(ua.trim())
     // DLC-216 (2026-11-09): iOS 13.2.3 is the stock fake user agent of scraper kits (hundreds of untagged clicks from
     // cloud networks in 11 countries, none ever from ChatGPT), and a bare "Mozilla/5.0 (compatible)" is no browser.
     || /iPhone OS 13_2_3 /.test(ua) || /^Mozilla\/5\.0 \(compatible\)$/.test(ua.trim());
