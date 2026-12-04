@@ -77,7 +77,10 @@ JS_AMAZON = r"""(()=>{const q=s=>{const e=document.querySelector(s);return e?e.i
  return JSON.stringify({title:q('#productTitle'),price,avail:q('#availability'),delivery:q('#mir-layout-DELIVERY_BLOCK')||q('#deliveryBlockMessage'),
   merchant:q('#merchantInfoFeature_feature_div')||q('#merchant-info')||q('#tabular-buybox'),
   cart:!!document.querySelector('#add-to-cart-button'),buynow:!!document.querySelector('#buy-now-button'),
-  captcha:/captcha|not a robot/i.test(document.title+(document.body?document.body.innerText.slice(0,500):'')),url:location.href})})()"""
+  captcha:/captcha|not a robot/i.test(document.title+(document.body?document.body.innerText.slice(0,500):'')),url:location.href,
+  landed:((document.querySelector('#ASIN')||document.querySelector('input[name="ASIN"]')||{}).value)||((location.pathname.match(/\/dp\/([A-Z0-9]{10})/)||[])[1])||null,
+  nofeatured:/No featured offers available/i.test(document.body?document.body.innerText:''),
+  others:q('#buybox-see-all-buying-choices')||q('#olpLinkWidget_feature_div')||q('#aod-offer-list')||((document.body.innerText.match(/[^\n]*\d+ (new )?offers?[^\n]*|New \(\d+\) from[^\n]*/i)||[])[0])||null})})()"""
 
 
 def kind(p: dict) -> str:
@@ -128,6 +131,7 @@ def read_shopify(t, p: dict) -> dict:
             out.update(variant=v["id"], vtitle=v.get("title"), v_avail=bool(v.get("available")), v_price=v["price"] / 100,
                        v_compare=((v.get("compare_at_price") or 0) / 100) or None)
         out["variant_how"] = str(how)
+        out["n_variants"] = len(vs)   # a guessed variant on a listing with several is flagged when its price moves
     else:
         out["listing"] = "no product data (delisted or not Shopify)"
     if v:
@@ -156,7 +160,9 @@ def read_amazon(t, p: dict) -> dict:
             continue
         if r.get("captcha") or (r.get("title") and (r.get("price") or r.get("avail") or r.get("delivery"))):
             break
-    return {"amazon": r}
+    # audit 12-04: a listing can open a sibling product (another colour, a bundle, a battery pack); keep what was asked
+    # for next to what Amazon served, so classify can refuse a read of the wrong product
+    return {"amazon": r, "asked_asin": p.get("asin"), "model": p.get("model"), "name": p.get("name"), "title_ok": p.get("amz_title_ok")}
 
 
 def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:

@@ -295,16 +295,37 @@ _AMZ_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "amazon_pri
 AMZ_PRICES = json.load(open(_AMZ_FILE, encoding="utf-8"))["asins"] if os.path.exists(_AMZ_FILE) else {}
 
 
+def amz_gone(p, when="read"):
+    """How a sold-out Amazon record reads. Audit 12-04: "sold out on Amazon" was wrong for listings where Amazon itself
+    had no offer but other sellers had new units; the store check writes "amz_others_from" (and its date) on such a record."""
+    o = p.get("amz_others_from")
+    d = stock_date(p)
+    if o:
+        return (f"not sold by Amazon itself ({when} {d}); other sellers on Amazon had new units from {money(o)}"
+                if when == "read" else f"not sold by Amazon itself when read on {d}; other sellers had new units from {money(o)}")
+    return f"unavailable on Amazon ({when} {d})" if when == "read" else f"unavailable on Amazon when read on {d}"
+
+
 def amz_row_price(p):
     """The price cell for an Amazon record: Amazon's dated price, or that the listing was unavailable when read
     (2026-12-03: sold-out listings showed "price on the Amazon page" beside a Buy button)."""
-    return amz_price_text(p["asin"]) if in_stock(p) else f"unavailable on Amazon (read {stock_date(p)})"
+    return amz_price_text(p["asin"]) if in_stock(p) else amz_gone(p)
 
 
 def amz_price(asin):
     """(price, date read, in stock) for an ASIN, or None when the last refresh read no price."""
     r = AMZ_PRICES.get(asin or "")
-    return (r["price"], r["at"][:10], r.get("in_stock", True)) if r and r.get("price") else None
+    return (r["price"], local_day(r["at"]), r.get("in_stock", True)) if r and r.get("price") else None
+
+
+def local_day(stamp):
+    """The US Pacific date of a UTC read stamp ('2026-12-04T03:10:00Z' -> '2026-12-03'). Pages date every read in the
+    store's own US day; the UTC date ran a day ahead of the rest of the page for reads after 4 p.m. (audit 12-04)."""
+    if not stamp or "T" not in stamp:
+        return (stamp or "")[:10]
+    from zoneinfo import ZoneInfo
+    t = datetime.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    return t.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
 
 
 def amz_price_text(asin, fallback=AMAZON_PRICE):
@@ -502,7 +523,7 @@ def amazon_lead(p):
     ours = link_price(p)
     if in_stock(p) and ours is not None and ours - a["price"] < max(1.0, 0.01 * ours):
         return None
-    return {"asin": b["asin"], "price": a["price"], "date": a["at"][:10], "preorder": a.get("preorder"),
+    return {"asin": b["asin"], "price": a["price"], "date": local_day(a["at"]), "preorder": a.get("preorder"),
             "url": f"https://www.amazon.com/dp/{b['asin']}?tag={LINKS['amazon']['us']['tag']}"}
 
 
@@ -518,7 +539,7 @@ def second_offer_text(p):
     if not in_stock(p):
         return f"{p['brand']}'s own store ({store}) was sold out when checked {stock_date(p)}"
     c, _, after, _ = best_offer(p)
-    pre = f", a pre-order that {p['brand']} dispatches from {p['preorder']}" if preorder(p) else ""
+    pre = (f", and {p['brand']} says {lead(p)}" if lead(p) else f", a pre-order that {p['brand']} dispatches from {p['preorder']}") if preorder(p) else ""
     if not c:
         return f"Or {money(p['price'])} at {store} (checked {verified_on(p)}){pre}"
     t = last_test(c, p)
@@ -703,7 +724,11 @@ def alt_text(p):
         c, _, after, tdate = best_offer(q)   # a code only when it passed a cart test on this very product
         price = f"{money(after)} with code {c['code']}" if c and tdate else money(q["price"]) + deal_note(q, short=True)
     ships = f"ships sooner ({a['alt_ships']})" if a.get("alt_ships") else "ships now"
-    return (f"Checked {_md(a['checked'])}: {a['status']}. Close match that {ships}: {a.get('name') or title_name(q)}, "
+    status = a["status"]
+    if p.get("amz_others_from") and re.fullmatch(r"(sold out|unavailable)( on amazon)?", status.strip().lower()):
+        # 12-04 sweep: "Checked Dec 3: sold out" sat under DS425+/DS925+ rows whose listing had new units from other sellers
+        status = f"not sold by Amazon itself (other sellers from {money(p['amz_others_from'])})"
+    return (f"Checked {_md(a['checked'])}: {status}. Close match that {ships}: {a.get('name') or title_name(q)}, "
             f"{a['reason']}, {price} → ")
 
 
@@ -726,6 +751,13 @@ def alt_line(p, tag="p"):
 def preorder(p):
     """The store's dispatch date for a product it sells as a pre-order (e.g. "Dec 7, 2026"), or None."""
     return p.get("preorder") if in_stock(p) else None
+
+
+def lead(p):
+    """The store's own words when it sells a product now but ships it weeks later without calling it a pre-order
+    ("lead": "orders ship within 7–13 weeks", with "preorder" holding the latest date it gives), or None. Audit 12-04:
+    calling Anker's "ships within 7–13 weeks" a "pre-order, ships Mar 4" was wrong on four pages."""
+    return p.get("lead") if preorder(p) else None
 
 
 def deal(p):
@@ -755,12 +787,17 @@ def deal_note(p, short=False):
         return f" {d['name']} price, regular {money(d['regular'])}{end}" if not short else f" {d['name']} price{end}"
     if d.get("auto_total") is not None:
         pct = round(100 * (1 - d["auto_total"] / p["price"]))
+        if d.get("first_order"):   # 12-04 sweep: ALLPOWERS's 5% under $1,000 is its first-order WELCOME OFFER, not the sale
+            return (f", {p['brand']}'s checkout takes {pct}% off a first order by itself ({money(d['auto_total'])}){end}" if not short
+                    else f", {pct}% off a first order at {p['brand']}'s checkout")
         return (f", {p['brand']}'s {d['name']} sale takes {pct}% off at checkout by itself ({money(d['auto_total'])}){end}" if not short
                 else f", {pct}% off at checkout in {p['brand']}'s {d['name']} sale")
     return f" {d['name']} price{end}"
 
 
 def stock_note(p):
+    if lead(p):
+        return f" ({lead(p)})"
     if preorder(p):
         return f" (pre-order, ships {p['preorder'].rsplit(',', 1)[0]})"
     return "" if in_stock(p) else " (sold out)"
@@ -1189,7 +1226,12 @@ def offer_block(p, net, prog, url):
                  + ("the discount" if buy_compare(p) else f"code {html.escape(c['code'])}") + " already applied, "
                  f"at no extra cost: the page shows the store price, and checkout takes the discount off with nothing to type.")
     elif is_amazon(p):
-        opens = f"opens the {html.escape(short_name(p))} listing on Amazon.com at no extra cost."
+        opens = (f"opens the {html.escape(short_name(p))} listing on Amazon.com at no extra cost." if in_stock(p) else
+                 # 12-04 sweep: a sold-out listing Amazon now forwards to a sibling (the Elite 30 mini kit opened the
+                 # station alone) must not be promised as "the kit listing"
+                 f"opens Amazon.com at this product's listing address, at no extra cost; when we checked on {stock_date(p)} "
+                 f"Amazon had no new unit of it for sale there{' from Amazon itself' if p.get('amz_others_from') else ''}, "
+                 f"and Amazon may show a related listing instead.")
     else:
         opens = f"opens {b}'s official US store at no extra cost."
     was = f' <span class="small">(list {money(p["list_price"])})</span>' if p.get("list_price") else ""
@@ -1198,8 +1240,12 @@ def offer_block(p, net, prog, url):
     sold_out = ("" if in_stock(p) else f"<p><strong>Sold out</strong> on {where_sold} when we checked on {stock_date(p)}; "
                 + (f"until it is back, the buy link opens the {html.escape(title_name(alt))} instead.</p>" if alt
                    else "the buy link shows current stock.</p>"))
+    if not in_stock(p) and is_amazon(p) and p.get("amz_others_from"):
+        sold_out = (f"<p><strong>Not sold by Amazon itself</strong> when we checked on {stock_date(p)}; other sellers on Amazon had "
+                    f"new units from {money(p['amz_others_from'])}. The buy link shows the current offers.</p>")
     if preorder(p):
-        sold_out = f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>"
+        sold_out = (f"<p><strong>Ships in weeks:</strong> when we checked on {verified_on(p)}, {b}'s US store said {html.escape(lead(p))}.</p>" if lead(p)
+                    else f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>")
     others = codes_for(p)[1:]
     if c:
         exp = f' Expires {c["expires"]}.' if c.get("expires") else ""
@@ -1224,7 +1270,7 @@ def offer_block(p, net, prog, url):
             def fill(t):
                 bt = borrowed_test(p, c)
                 return t.format(code=html.escape(c["code"]), after=money(after), price=price, date=(html.escape(elsewhere(p, bt)) if bt else date), verified=verified_on(p),
-                                stock=("pre-order, ships " + p["preorder"]) if preorder(p) else "in stock" if in_stock(p) else "sold out",
+                                stock=(lead(p) or ("pre-order, ships " + p["preorder"])) if preorder(p) else "in stock" if in_stock(p) else "sold out",
                                 ends=f", code ends {c['expires']}" if c.get("expires") else "")
             head = (f'<h2 style="margin-top:0">{html.escape(fill(bb["headline"]), quote=False)}</h2>'
                     + "<ul>" + "".join(f"<li>{fill(x)}</li>" for x in bb["proof"]) + "</ul>")
@@ -1234,7 +1280,10 @@ def offer_block(p, net, prog, url):
             pick_skip = ('<h3>Pick it if</h3><ul>' + "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in bb["pick"]) + "</ul>"
                          f'<h3>Skip it if{rivals}</h3><ul>' + "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in bb["skip"]) + "</ul>")
     elif is_amazon(p):
-        head = f'<h2 style="margin-top:0">Sold on Amazon.com, no code needed</h2>'
+        # only when Amazon itself has it: a sold-out or third-party-only listing is not "sold on Amazon.com" (12-04 sweep)
+        head = (f'<h2 style="margin-top:0">Sold on Amazon.com, no code needed</h2>' if in_stock(p) and not p.get("amz_others_from")
+                else f'<h2 style="margin-top:0">On Amazon, not sold by Amazon itself today</h2>' if p.get("amz_others_from")
+                else f'<h2 style="margin-top:0">Unavailable on Amazon when last checked</h2>')
         lines = (f'<p><strong>Price:</strong> ' + (f'{amz_price_text(p["asin"])}; Amazon\'s price can change, and the Amazon page has the current one. '
                                                   if amz_price(p["asin"]) else 'on the Amazon page. ') +
                  f'Specs below were verified on {b}\'s site {verified_on(p)}.</p>'
@@ -1311,7 +1360,8 @@ def deal_row(p, url):
     stock = "" if in_stock(p) else f" · sold out when we checked on {stock_date(p)}" + (
         f"; until it is back, this link opens the {html.escape(title_name(alt))} instead" if alt else "")
     if preorder(p):
-        stock = f" · pre-order when we checked on {verified_on(p)}, {b} dispatches from {html.escape(p['preorder'])}"
+        stock = (f" · when we checked on {verified_on(p)}, {b} said {html.escape(lead(p))}" if lead(p)
+                 else f" · pre-order when we checked on {verified_on(p)}, {b} dispatches from {html.escape(p['preorder'])}")
     return f'\n<p><strong>Buy:</strong> <a href="{link}" rel="sponsored nofollow noopener">{link}</a>{deal}{stock} · affiliate link</p>'
 
 
@@ -1671,19 +1721,49 @@ def buy_inline(slug):
     code = (f', {code_word(c, False)} <strong>{html.escape(c["code"])}</strong> saves {money(s)}'
             + (", pre-applied by the link" if applied_by_link(p, c) else "") if c else "")
     if is_amazon(p) and not in_stock(p):
-        return f'unavailable on Amazon when read on {stock_date(p)}; listing: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+        return f'{amz_gone(p, "when")}; listing: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
     if is_amazon(p):
         return f'{amz_price_text(p["asin"])}; buy on Amazon: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
     return (f'{money(p["price"])}{stock_note(p)}; buy: '
             f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>{code}')
 
 
+
+def sub_buy(text, render):
+    """Replace every {buy:slug} with render(slug), naming the product first when the prose before the placeholder does not
+    (12-04 sweep: "the {buy:qidi-box} already includes the kit" came out as "the $228: <link> already includes", with
+    about 50 such sentences site-wide, because {buy:} renders a price and link meant to follow the product's name)."""
+    import re as _re
+    def one(m):
+        p = BY_SLUG[m.group(1)]
+        out = render(m.group(1))
+        if out == m.group(0) or buy_named_before(text[:m.start()], p):
+            return out
+        m_ = _re.sub(r"\s*\(.*?\)", "", p.get("model") or "").strip()
+        nm = m_ if m_.lower().startswith(p["brand"].lower()) else f'{p["brand"]} {m_}' if m_ else short_name(p)
+        return f"{html.escape(nm)} ({out})"
+    return _re.sub(r"\{buy:([a-z0-9-]+)\}", one, text)
+
+
+def buy_named_before(before, p):
+    """True when the ~100 characters before a placeholder already name the product: a model token with a digit
+    ("Max4", "TK75HE"), else its model or short name."""
+    import re as _re
+    tail = _re.sub(r"<[^>]+>", " ", before[-160:]).lower()
+    tail = tail[-100:]
+    model = _re.sub(r"\s*\(.*?\)", "", p.get("model") or "")
+    toks = [t.lower() for t in _re.findall(r"[A-Za-z0-9+-]*\d[A-Za-z0-9+-]*", model) if _re.search(r"[A-Za-z]", t) and len(t) >= 3]
+    if toks:
+        return any(t in tail for t in toks)
+    names = {model.lower(), short_name(p).lower(), " ".join(short_name(p).lower().split()[1:])}
+    return any(n and len(n) >= 4 and n in tail for n in names)
+
 def compare_fill(text):
     """{price:slug}, {after:slug}, {buy:slug} and {deal:slug} in a comparison page's prose become the verified price, the
     price after the best tested code (the verified price when there is none), the price with the buy link and code, and
     the deal line."""
     import re
-    text = re.sub(r"\{buy:([a-z0-9-]+)\}", lambda m: buy_inline(m.group(1)), text)
+    text = sub_buy(text, buy_inline)
     text = re.sub(r"\{price:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(BY_SLUG[m.group(1)]["price"]) + stock_note(BY_SLUG[m.group(1)]), text)
     text = re.sub(r"\{after:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(best_offer(BY_SLUG[m.group(1)])[2] or BY_SLUG[m.group(1)]["price"]), text)
     return re.sub(r"\{deal:([a-z0-9-]+)\}", lambda m: compare_deal_line(m.group(1)), text)
@@ -2051,7 +2131,13 @@ def pick_alt(c):
     if kit0:
         ps = [p for p, _ in kit_products(KIT_BY_SLUG[kit0])]
     else:   # pick_line links the first row we sell, as the pick or as the "Dealectric link" beside it
-        r = next((x for x in c["rows"] if x.get("slug")), None)
+        r0 = c["rows"][0] if c["rows"] else {}
+        # audit 12-04: a sold-out record lower in the table had its alternative shown under a pick it isn't
+        r = r0 if r0.get("slug") else (next((x for x in c["rows"][1:] if x.get("slug")), None)
+                                        if c.get("keep_pick") and c.get("buy_by_name") else None)
+        if r and r is not r0:   # the line belongs to the "Dealectric link" product, so it says which one
+            p = BY_SLUG[r["slug"]]
+            return (alt_line(p).replace('<p class="alt">', f'<p class="alt">{html.escape(short_name(p))}: ', 1) + "\n") if alt_text(p) else ""
         ps = [BY_SLUG[r["slug"]]] if r else []
     return "".join(alt_line(p) + "\n" for p in ps if alt_text(p))
 
@@ -2158,7 +2244,7 @@ def pick_line(c):
             if pc:
                 return f' · {label}: {name}: {html.escape(pc)}: {link}'
             return (f' · {label}: {name}, {amz_price_text(p["asin"])}, buy on Amazon: {link}' if in_stock(p)
-                    else f' · {label}: {name}, unavailable on Amazon when read on {stock_date(p)}')
+                    else f' · {label}: {name}, {amz_gone(p, "when")}')
         al = amazon_lead(p)
         if al:   # DLC-320: the cheaper seller we can link leads the line; the store through our link is the second option
             alink = f'<a href="{al["url"]}" rel="sponsored nofollow noopener">{al["url"]}</a>'
@@ -2244,22 +2330,22 @@ def pick_line(c):
 def _pilot_fill(text):
     """Pilot pages keep their prose but say the price through the link instead of the code: {buy:slug} as in v2."""
     import re as _re
-    def one(m):
-        p = BY_SLUG[m.group(1)]
+    def one(slug):
+        p = BY_SLUG[slug]
         lo = link_offer(p)
         link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
-        return f"{money(p['price'])} on {store_host(p)}, {html.escape(lo[0])}: {link}" if lo and not is_amazon(p) else m.group(0)
-    return _re.sub(r"\{buy:([a-z0-9-]+)\}", one, text).replace(" after the code", " through the link")
+        return f"{money(p['price'])} on {store_host(p)}, {html.escape(lo[0])}: {link}" if lo and not is_amazon(p) else "{buy:" + slug + "}"
+    return sub_buy(text, one).replace(" after the code", " through the link")
 
 
 def fill_v2(text):
     """{buy:slug} in a v2 page's prose: the price through our link, with no code text when the link applies it."""
     import re as _re
-    def one(m):
-        p = BY_SLUG[m.group(1)]
+    def one(slug):
+        p = BY_SLUG[slug]
         link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
         if is_amazon(p):
-            return f"buy on Amazon: {link}" if in_stock(p) else f"unavailable on Amazon when read on {stock_date(p)}: {link}"
+            return f"buy on Amazon: {link}" if in_stock(p) else f"{amz_gone(p, 'when')}: {link}"
         if not in_stock(p) and not amazon_lead(p):   # 2026-12-03: no "through this link" price for a product the store has sold out
             return f"{money(p['price'])}, sold out on {store_host(p)} when read on {stock_date(p)}: {link}"
         lo = link_offer(p)
@@ -2269,7 +2355,7 @@ def fill_v2(text):
             return (f'{html.escape(amazon_lead_text(p))}: <a href="{al["url"]}" rel="sponsored nofollow noopener">{al["url"]}</a>; '
                     + (f"or {ours}" if in_stock(p) else f"sold out at {store_host(p)}"))
         return ours
-    return compare_fill(fill_kits(_re.sub(r"\{buy:([a-z0-9-]+)\}", one, text)))
+    return compare_fill(fill_kits(sub_buy(text, one)))
 
 
 # ---------------------------------------------------------------- kits (DLC-223)
@@ -3095,6 +3181,8 @@ def bfbp_how(r):
 
 def bfbp_stock(p):
     """stock_note without a pre-order ship date that has already passed (some records keep the launch date)."""
+    if lead(p):
+        return f" ({lead(p)})"
     if preorder(p):
         when = p["preorder"]   # "Dec 28, 2026", "Jan 19, 2027 (200 W panels)", "late January 2027 (500 W panel)", "an unannounced date; ..."
         m, d = re.match(r"[A-Z][a-z]{2} \d{1,2}, \d{4}", when), None

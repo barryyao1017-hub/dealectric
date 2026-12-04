@@ -25,6 +25,9 @@ affected page reread, and publishes once.
         The agent's decommission of a dead code; the products that showed it join the page reread.
     python3.12 tools/storecheck/run.py pages    [--max-pages 60]
         Whole-page reread of every page that names a product whose stock, ship date, price, alternative or code changed.
+    python3.12 tools/storecheck/run.py lint     [--pages a,b] [--days 14]
+        Build, then list every sentence on today's pages (and the pages of every changed product) that contradicts
+        today's records (tools/storecheck/claimlint.py). The agent fixes each flag in src/ or confirms it, then publishes.
     python3.12 tools/storecheck/run.py publish  [--no-push]
         One build, commit, push, Worker deploy when the link map changed, IndexNow, /go/ check, and the day's report.
 """
@@ -424,6 +427,15 @@ def cmd_settle(argv: list[str]) -> int:
     for c in changes:
         if c["field"] == "price" and c["old"] and c["new"] and abs(float(c["new"]) - float(c["old"])) / float(c["old"]) >= 0.30:
             flags.append(f"{c['slug']}: price {c['old']} → {c['new']} (a move of 30% or more; confirm it is the same variant)")
+    for c in changes:   # audit 12-04: Wasserstein's store opened on its 3-pack; a guessed variant's price is not news
+        r = reads.get(c["slug"]) or {}
+        if c["field"] == "price" and (r.get("n_variants") or 0) > 1 and r.get("variant_how") != "named":
+            flags.append(f"{c['slug']}: price {c['old']} → {c['new']} read on a guessed variant ({r.get('vtitle')!r} of {r.get('n_variants')}); "
+                         f"confirm it is the record's variant and put ?variant=<id> in its url")
+    for s, st in statuses.items():   # audit 12-04: Amazon listings that open another product (classify.amazon_identity)
+        if st.get("identity"):
+            flags.append(f"{s}: IDENTITY {st['identity']}. Nothing was recorded from this read. If it is another product, mark the "
+                         f"record sold out with tools/setfact.py and say which product the listing opens now; if it is ours, add amz_title_ok")
     for s, r in reads.items():
         if r.get("listing") or "missing" in str(r.get("variant_how") or ""):
             flags.append(f"{s}: {r.get('listing') or r.get('variant_how')} at {r.get('url')} (moved or delisted? find the product's new URL or retire the record)")
@@ -480,6 +492,38 @@ def cmd_pages(argv: list[str]) -> int:
     log(f"pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg['deferred']} over the cap, {len(pg['carry'])} carried to the next run")
     for x in pg["failed"]:
         print(f"  FAILED {x['page']}: {x['why']}")
+    return 0
+
+
+# ---------------------------------------------------------------- lint
+
+def cmd_lint(argv: list[str]) -> int:
+    """After `pages`: build, then list every sentence on today's pages that contradicts today's records (wrong stock word,
+    "pre-order" for a ships-in-N-weeks product, "sold out" for an Amazon listing other sellers still stock, a figure no
+    record holds, a buy link standing where a product name should be, a price dated more than 14 days back). The
+    12-03 fact check and the 12-04 blind audit found these left behind after the page step on most pages it touched.
+    The agent fixes each flag in src/ (or confirms it), then runs `lint` again; `publish` builds once more."""
+    d = Day()
+    b = sh([sys.executable, "tools/repolock.py", "run", "storecheck-lint", "--", sys.executable, "src/build.py"], timeout=3600)
+    if b.returncode != 0:
+        log("lint: build failed: " + (b.stdout or b.stderr).strip()[-300:])
+        return 1
+    index = json.loads((ROOT / "growth" / "stock" / "page-index.json").read_text())
+    pages = {x["page"].strip("/") for x in (d.state.get("pages") or {}).get("pages", [])}
+    for slug in (d.state.get("changed") or {}):
+        pages |= {x["page"].strip("/") for x in index.get("products", {}).get(slug, [])}
+    if opt(argv, "--pages"):
+        pages |= set(opt(argv, "--pages").split(","))
+    sys.path.insert(0, str(ROOT / "tools" / "storecheck"))
+    import claimlint
+    res = claimlint.lint(sorted(pages), int(opt(argv, "--days") or 14))
+    d.state["lint"] = {"pages": len(pages), "findings": res}
+    d.save()
+    kinds: dict[str, int] = {}
+    for r in res:
+        kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
+        print(f"  {r['kind'].upper()} {r['page']} [{r['product']}] {r['record']}\n      {r['says'][:240]}")
+    log(f"lint: {len(res)} findings on {len(pages)} pages: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
     return 0
 
 
@@ -587,7 +631,7 @@ def cmd_publish(argv: list[str]) -> int:
 
 
 CMDS = {"check": cmd_check, "status": cmd_status, "retry": cmd_retry, "retest": cmd_retest, "settle": cmd_settle,
-        "retire": cmd_retire, "pages": cmd_pages, "publish": cmd_publish}
+        "retire": cmd_retire, "pages": cmd_pages, "lint": cmd_lint, "publish": cmd_publish}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS:

@@ -1,0 +1,207 @@
+#!/usr/bin/env python3.12
+"""Claim lint: find sentences on built pages whose price or stock no longer matches the product records (audit 12-04).
+
+The 12-03 fact check and the 12-04 blind audit found the same kinds of leftover errors again and again: a hand-written
+sentence, table cell or Sources line still quoting a product's old price ("$879" after it went to $899), calling a
+sold-out product "in stock" or an in-stock one "sold out", calling a "ships within 7–13 weeks" product a "pre-order",
+and figures for products we hold no record of, dated weeks back. The page step only rereads pages whose products changed
+today and fixes the sentence the change points at; this lint reads the whole built page and lists every sentence that
+contradicts today's records, so the agent can fix each one (or confirm it is right).
+
+It reads docs/<page>.html (build first) and src/ records; it changes nothing.
+
+    python3.12 tools/storecheck/claimlint.py [--pages slug,slug | --file pages.txt | --today-changed] [--days 14] [--json]
+
+Each finding: page, kind (stock / price / preorder / stale), the sentence, and what the record says.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DOCS = ROOT / "docs"
+sys.path.insert(0, str(ROOT / "src"))
+
+SOLD = re.compile(r"\b(sold out|out of stock|currently unavailable|unavailable on amazon|unavailable at|not available to buy)\b", re.I)
+# a sentence about another listing, a restock or a past state is not a claim about the record's own listing today
+ASIDE = re.compile(r"\b(second|another|other sellers?|third-party|once|back in stock|wait|restock|was|were|had been|until|no longer|not a pre-?order|close match|alternative)\b", re.I)
+ANYDATE = re.compile(r"\b(20\d\d-\d\d-\d\d)\b")
+INSTOCK = re.compile(r"\b(in stock|ships now|available now|ships immediately|ready to ship)\b", re.I)
+PRE = re.compile(r"\bpre-?orders?\b", re.I)
+MONEY = re.compile(r"\$\s?([\d,]+(?:\.\d\d)?)")
+DATED = re.compile(r"\b(?:read|checked|on|as of)\s+(20\d\d-\d\d-\d\d)\b")
+ARITH = re.compile(r"[÷×=]|\bper\b|¢|\bless than\b|\bmore than\b|\bsaves?\b|\bdifference\b|\btotal\b|\bwas\b|\bregular\b|"
+                   r"\bcompare\b|\blist\b|\bBlack Friday\b|\bsale\b|\bfrom \$|→|\ba year\b|\bkWh\b|\bover \$|\bunder \$|\bbudget\b|\bcode\b|\bmore\b|\bless\b|\bunder\b|\bover\b", re.I)
+# tokens that name a spec, not a product
+GENERIC = re.compile(r"(?i)v\d+|gen\d+|lifepo4|ddr\d|ip\d\d|usb[\w-]*|pcie\w*|wi-?fi\w*|qi\d\w*|[45]g|lte\w*|\d+k|\d+p|"
+                     r"\d+(?:\.\d+)?(?:wh|w|mah|ah|v|a|tb|gb|mm|in|ft|lb|kw|kwh|hz|mp|l)")
+BLOCK = re.compile(r"<(p|li|td|th|h1|h2|h3|span class=\"alt\")[^>]*>(.*?)</(?:p|li|td|th|h1|h2|h3|span)>", re.S | re.I)
+
+
+def text_blocks(page_html: str) -> list[str]:
+    """Sentences of the page's text. A table row is one block, its cells joined by " | ", because a price or stock
+    cell names no product: the row's first cell does (the live 12-03 pages said "$999.99 (pre-order, ships Mar 4)" in
+    the S2000 row's price cell)."""
+    page_html = re.sub(r"<script.*?</script>|<style.*?</style>", "", page_html, flags=re.S)
+    clean = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+    out = []
+    for m in re.finditer(r"<tr[^>]*>(.*?)</tr>", page_html, re.S | re.I):
+        cells = [clean(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", m.group(1), re.S | re.I)]
+        if any(cells):
+            out.append(" | ".join(cells))
+    page_html = re.sub(r"<tr[^>]*>.*?</tr>", "", page_html, flags=re.S | re.I)
+    for m in BLOCK.finditer(page_html):
+        t = clean(m.group(2))
+        if t:
+            out.extend(s.strip() for s in re.split(r"(?<=[a-z0-9)\]])\.\s+(?=[A-Z])", t) if s.strip())
+    return out
+
+
+def name_patterns(products: list[dict]) -> list[tuple[re.Pattern, dict]]:
+    """A pattern per record that names it in prose: its model, or its name without the brand when the model is short."""
+    pats = []
+    for p in products:
+        model = re.sub(r"\s*\(.*?\)", "", p.get("model") or "").strip()
+        if len(re.sub(r"[^A-Za-z0-9]", "", model)) < 3 or not re.search(r"\d", model):
+            continue   # "Plus", "Mini": too common to pin a sentence on
+        # a variant word or a "+ kit part" right after the model names another product ("DELTA 3" in "DELTA 3 Max",
+        # "Elite 100 V2" in "Elite 100 V2 + 200 W"), so the match stops there
+        for tok in set(re.findall(r"[A-Za-z]*[A-Za-z][A-Za-z0-9+-]*\d[A-Za-z0-9+-]*|[A-Za-z0-9-]*\d[A-Za-z][A-Za-z0-9+-]*", model)):
+            # a distinctive model token on its own ("S2000", "DS925+", "TS-464"): prose often drops the series name
+            if len(tok) >= 4 and tok.lower() != model.lower() and not GENERIC.fullmatch(tok):
+                pats.append((re.compile(r"(?<![A-Za-z0-9])" + re.escape(tok)
+                                        + r"(?![A-Za-z0-9+])(?![\s-]*(?:\+|&|Max|Plus|Pro|Ultra|Mini|Air|Lite|SE|Combo|Kit|V\d|Gen\b|\d))", re.I), p))
+        pats.append((re.compile(r"(?<![A-Za-z0-9])" + re.escape(model).replace(r"\ ", r"[\s-]?")
+                                + r"(?![A-Za-z0-9+])(?![\s-]*(?:\+|&|Max|Plus|Pro|Ultra|Mini|Air|Lite|SE|Combo|Kit|V\d|Gen\b|\d))", re.I), p))
+    return pats
+
+
+def known_prices(p: dict, B) -> set[float]:
+    vals = {p.get("price"), p.get("list_price"), p.get("amz_others_from")}
+    try:
+        c, _, after, _ = B.best_offer(p)
+        vals.add(after)
+    except Exception:
+        pass
+    if p.get("asin"):
+        vals.add((B.AMZ_PRICES.get(p["asin"]) or {}).get("price") if hasattr(B, "AMZ_PRICES") else None)
+    d = p.get("deal") or {}
+    vals |= {d.get("regular"), d.get("auto_total")}
+    return {round(float(v), 2) for v in vals if v is not None}
+
+
+def lint(pages: list[str], days: int = 14) -> list[dict]:
+    import build as B   # the generator's own view of every record: stock read, Amazon price, best offer
+    today = dt.date.today()
+    prods = [p for p in B.PRODUCTS if p.get("slug")]
+    pats = name_patterns(prods)
+    amz = json.loads((ROOT / "src" / "amazon_prices.json").read_text())["asins"]
+    out = []
+    for page in pages:
+        f = DOCS / f"{page}.html"
+        if not f.exists():
+            continue
+        for sent in text_blocks(f.read_text()):
+            hits = []   # (start, end, record); a match inside a longer one ("DELTA 3" in "DELTA 3 Max") is dropped
+            for pat, p in pats:
+                for m in pat.finditer(sent):
+                    hits.append((m.start(), m.end(), p))
+            named = {}
+            for a, b, p in hits:
+                if not any(a2 <= a and b <= b2 and (b2 - a2) > (b - a) for a2, b2, _ in hits):
+                    named[p["slug"]] = p
+            # one product named: its stock and price words must agree with its record
+            if len(named) == 1:
+                p = next(iter(named.values()))
+                ins, pre, lead = B.in_stock(p), B.preorder(p), B.lead(p) if hasattr(B, "lead") else None
+                # an Amazon record's claims are about its Amazon listing: a sentence that never says Amazon is about
+                # another seller (the maker's store, a second listing) and is left to the reader
+                aside = ASIDE.search(sent) or (bool(p.get("asin")) and not re.search(r"amazon", sent, re.I))
+                if SOLD.search(sent) and not ins and p.get("amz_others_from") and not re.search(r"not sold by amazon|other sellers|third-party", sent, re.I):
+                    out.append({"page": page, "kind": "stock", "product": p["slug"], "says": sent[:300],
+                                "record": f"not sold by Amazon itself; other sellers on Amazon from ${p['amz_others_from']:,.2f}"})
+                if SOLD.search(sent) and ins and not pre and not aside:
+                    out.append({"page": page, "kind": "stock", "product": p["slug"], "says": sent[:300], "record": "in stock"})
+                if INSTOCK.search(sent) and not ins and not SOLD.search(sent) and not aside:
+                    out.append({"page": page, "kind": "stock", "product": p["slug"], "says": sent[:300], "record": "sold out"})
+                if PRE.search(sent) and (lead or (ins and not pre)) and not re.search(r"no longer|not a pre-?order|ended", sent, re.I):
+                    out.append({"page": page, "kind": "preorder", "product": p["slug"], "says": sent[:300],
+                                "record": f"not a pre-order: {lead}" if lead else "in stock, not a pre-order"})
+                # prices: only undated ones, or ones dated on or after the record's last read (older dated
+                # figures are the stale check's business); arithmetic, ranges and history lines are skipped
+                dates = ANYDATE.findall(sent)
+                fresh = not dates or max(dates) >= str(p.get("verified") or "")
+                history = len(set(dates)) > 1 or "through this link" in sent
+                if fresh and not history and not aside and not ARITH.search(sent):
+                    ok = known_prices(p, B) | {round(float((amz.get(p.get("asin") or "") or {}).get("price") or 0), 2)}
+                    ok.discard(0.0)
+                    # only the figures in the clause that names the product: "the Kobra is $899 and the K2 Plus
+                    # Combo is $1,099" checks $1,099 against the K2 Plus Combo, not $899
+                    clause = sent
+                    for pat_, q_ in pats:
+                        if q_ is p:
+                            mm = pat_.search(sent)
+                            if mm:
+                                end = re.search(r";|\.\s|,? and (?:the |a |an )|, (?:the |while |against )", sent[mm.end():])
+                                clause = sent[mm.start(): mm.end() + (end.start() if end else len(sent))]
+                            break
+                    for m in MONEY.finditer(clause):
+                        v = round(float(m.group(1).replace(",", "")), 2)
+                        if v >= 20 and ok and not any(abs(v - k) < 0.011 for k in ok):
+                            out.append({"page": page, "kind": "price", "product": p["slug"], "says": sent[:300],
+                                        "record": "known prices " + ", ".join(f"${k:,.2f}" for k in sorted(ok) if k)})
+                            break
+            if re.search(r"\b(?:the|a|an|take the|buy the)\s+\$[\d,.]+:\s+https?://", sent, re.I):
+                out.append({"page": page, "kind": "unnamed", "product": "-", "says": sent[:300],
+                            "record": "a buy link stands where the product's name should be"})
+            # a dollar figure whose own read date (the first date after it, before the next figure or cell) is more
+            # than `days` old: re-read it, or say plainly that it is a past price
+            for m in MONEY.finditer(sent):
+                nxt = MONEY.search(sent, m.end())
+                span = sent[m.end(): min(nxt.start() if nxt else len(sent), m.end() + 120)].split(" | ")[0]
+                dm = ANYDATE.search(span)
+                if not dm or re.search(r"\b(was|were|then|ended|until|before|earlier|on sale)\b", span[:dm.start()], re.I):
+                    continue
+                d = dt.date.fromisoformat(dm.group(1))
+                if (today - d).days > days:
+                    out.append({"page": page, "kind": "stale", "product": ",".join(named) or "-", "says": sent[:300],
+                                "record": f"{m.group(0)} read {dm.group(1)}, {(today - d).days} days ago"})
+                    break
+    return out
+
+
+def main(argv: list[str]) -> int:
+    pages: list[str] = []
+    if "--pages" in argv:
+        pages = argv[argv.index("--pages") + 1].split(",")
+    elif "--file" in argv:
+        pages = [l.strip() for l in Path(argv[argv.index("--file") + 1]).read_text().split() if l.strip()]
+    elif "--today-changed" in argv:   # the pages the store check's page step touched today
+        day = dt.date.today().isoformat()
+        st = json.loads((ROOT / "growth" / "storecheck" / day / "state.json").read_text())
+        pages = sorted({x["page"].strip("/") for x in (st.get("pages") or {}).get("pages", [])})
+    days = int(argv[argv.index("--days") + 1]) if "--days" in argv else 14
+    global DOCS
+    if "--html-dir" in argv:   # saved copies of live pages (an audit's snapshots), for checking what the lint catches
+        DOCS = Path(argv[argv.index("--html-dir") + 1])
+        pages = pages or sorted(f.stem for f in DOCS.glob("*.html"))
+    res = lint(pages, days)
+    if "--json" in argv:
+        print(json.dumps(res, indent=1, ensure_ascii=False))
+    else:
+        for r in res:
+            print(f"{r['page']} | {r['kind']} | {r['product']} | {r['record']}\n    {r['says']}")
+        kinds = {}
+        for r in res:
+            kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
+        print(f"{len(res)} findings on {len(pages)} pages: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

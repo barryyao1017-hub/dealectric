@@ -25,6 +25,7 @@ The Claude scheduled task `dealectric-daily-store-check` (05:00 daily; prompt in
 | `settle` | script, then agent review | Reads become record changes (`tools/upkeep` classify + apply); cart answers are recorded (`codes.py`, never retiring a code); alternatives researched; every product whose facts changed is listed. The agent checks the flagged items (a price move of 30%+, a moved or delisted listing) before going on. |
 | `retire BRAND CODE --reason` | agent | The decommission. The products that showed the code join the page reread. |
 | `pages` | script (one model call per page) + agent review | Whole-page reread of every page naming a product whose stock, ship date, price, alternative **or code** changed. The agent then greps for any retired code still named in hand-written text. |
+| `lint` | script, then agent | Builds, then `tools/storecheck/claimlint.py` lists every sentence on today's pages that contradicts the records (see Mistake patterns). The agent fixes each flag in `src/` or confirms it, and runs `lint` again until only confirmed flags remain. |
 | `publish` | script | One build, commit, push (rebase and rebuild if main moved), Worker deploy when the link map changed, IndexNow, /go/ check, report. |
 | code tracker | script, then agent | After a published run: `tools/codetracker.py` rebuilds the code rows (state, end date, last check, orders by code) and the agent uploads them to the Dealectric Code Tracker dashboard (`growth/codes/tracker/README.md`). It reads only, and a failure here never fails the run. |
 
@@ -32,6 +33,31 @@ Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), c
 `growth/codes/<day>-checks.jsonl`, the run's state and report `growth/storecheck/<day>/state.json` and `REPORT.md`,
 record and page detail `growth/stock/<day>/CHANGES.md` (the upkeep's format). The daily update reads the start and end
 lines in `~/Library/Logs/claude-automations/dealectric-storecheck.log`.
+
+## Mistake patterns (fact check 12-03, blind audits from 12-04)
+
+A fact check of the 44 pages the 12-02 run touched found about 33 still wrong, and a blind audit of 12 of them (after a
+first fix) still found 24 wrong claims of 117. Every pattern below was seen at least once, and each now has a guard.
+**When an audit finds a new kind of mistake, add a row here and a guard (code, the page-step prompt, or a step in the
+scheduled task's SKILL.md) before the next run.**
+
+| # | Pattern (example) | Guard |
+|---|---|---|
+| 1 | An Amazon ASIN now opens another product (Sherpa 100AC → 100PD, RIVER 3 → RIVER 2, the Elite 30 mini kit → the station alone) and its price was recorded as ours. | `read.py` records the landed ASIN and title; `classify.amazon_identity` turns a mismatch into status `unknown` with an `IDENTITY` flag in `settle` (titles that never carry the model: `amz_title_ok` on the record); `amzprice.py` drops a redirected ASIN's price. The agent works every IDENTITY flag: find the right listing or mark the record sold out. |
+| 2 | Two records for one product, or a second listing, read on the same day give two answers (DS225+). | Duplicate slugs are refused at build; a second listing is an alternative, never a second record. |
+| 3 | A Shopify read takes the default variant when the record means another (F4-424 Pro 16 GB vs 32 GB, F4-425 Pro N305 vs N350, a kit vs its add-on panel's pre-order label). | `settle` flags a price move on a guessed variant (`n_variants > 1`, not matched by name); the agent reads the variant the record names. Labels count only on the variant itself, never on a "Recommended add-on". |
+| 4 | "Sold out on Amazon" for a listing with no Amazon offer but new units from other sellers (DS425+ from $517.49, DS925+, TS-464). | `amz_others_from`/`amz_others_date` on the record; pages say "not sold by Amazon itself; other sellers from $X", never "sold out". The alternative line and the product page header follow it. |
+| 5 | "Pre-order, ships Mar 4" where the store says "orders placed since Nov. 26 ship within 7–13 weeks" (S2000, Elite 200 V2, Elite 100 V2, C2000 Gen 2). | The `lead` field quotes the store's own words; the generator prints it instead of "pre-order". The page step quotes the store's words; `claimlint` flags "pre-order" for a record with a `lead`. |
+| 6 | Typed figures that the record change never reached: a table cell, a Sources line, a spec row, a range written "6-12" instead of "6–12", a comparison ("$50 more") built on the old price. | Page-step prompt: every mention counts, in every number and dash form, and every comparison that used a moved price is rechecked. `claimlint` lists every sentence naming a record with a figure the record does not hold. |
+| 7 | Figures for products we hold no record of, read weeks ago and since changed (AFERIY $602.10 → $699 sold out, Bambu X2D $589 → $599, EcoFlow DELTA Pro Ultra X $7,899 → $8,199). | `claimlint` flags every dollar figure whose own read date is more than 14 days old; the agent re-reads it or rewrites it as a past price. |
+| 8 | A sentence points at something the page does not show, or a pick's alternative appears under another pick (the EP40's alternative under the P125M). | Prompt rule against structure claims that are not there; `pick_alt` uses the pick row's own alternative only. |
+| 9 | CHECK flags from `settle` left unresolved (the 12-02 run had one and nobody worked it). | SKILL.md: every IDENTITY and guessed-variant flag is worked before `pages`. |
+| 10 | Read dates printed in UTC ("checked 2026-12-04" on the evening of 12-03). | `build.local_day()` prints every Amazon read in US Pacific time. |
+| 11 | A `{buy:slug}` written in place of the product's name ("the {buy:qidi-box} already includes") came out as "the $228: <link> already includes" (about 50 sentences site-wide). | `build.sub_buy` names the product when the prose before the placeholder does not; `claimlint` flags "the $X: <link>". |
+| 12 | A store's automatic discount credited to the wrong thing (ALLPOWERS's 5% under $1,000 is its first-order WELCOME OFFER, not the Black Friday sale). | Name the discount by the label the cart shows; `deal.first_order` for a first-order offer. |
+| 13 | "Sold on Amazon.com" on the product page of a sold-out or third-party-only listing; a buy line promising "the kit listing" Amazon no longer shows. | The product page header and buy line follow `in_stock` and `amz_others_from`. |
+| 14 | A fix that was itself wrong (the QIDI Plus4 at $699 instead of $649; an auditor's $1,044 from a collection page against $1,099 on the product page). | Read the product page the record or row links, not a collection or offer card; when two reads disagree, read again before editing. |
+| 15 | A superlative that ignored another row ("the closest in-stock option is the Growatt at $799" with the ECO-WORTHY at $759 in the same table). | Page-step prompt: recheck every "cheapest / closest / only / lowest" claim against the whole page when any row moves. |
 
 ## Changes made outside the run (`src/facts.py`, `tools/setfact.py`, since 2026-12-03)
 

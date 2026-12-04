@@ -35,3 +35,14 @@ If nothing qualifies, no alternative is added, and the verdict says why.
 - Code check: our code on the winner must have passed its cart test (the daily sweep tests every published code); the
   line shows a code only when it passed on that exact product.
 - Where it goes: growth/stock/<date>/research/<slug>.md, the day's CHANGES.md, the daily report and the commit message.
+
+## Stock words on pages (fact check 12-03)
+
+- **Not sold by Amazon itself**: an Amazon listing with no offer from Amazon but new units from other sellers carries
+  `amz_others_from` (the lowest new offer) and `amz_others_date`. Pages say "not sold by Amazon itself; other sellers
+  from $X", never "sold out" or "unavailable".
+- **Lead time, not pre-order**: when the store sells the product now but says it ships later ("orders placed since
+  Nov. 26 ship within 7–13 weeks"), the record keeps `preorder` for the date logic and adds `lead` with the store's own
+  words; pages print the lead. "Pre-order" only when the store uses that word.
+- **First-order offers**: an automatic cart discount that applies to a first order only is `deal.first_order`; pages
+  say so.

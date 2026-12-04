@@ -60,6 +60,55 @@ Products:
 Answer with JSON {{"items": [...]}}, one entry per slug, same slugs."""
 
 
+def _norm(t: str) -> str:
+    return re.sub(r"[^a-z0-9+]", "", (t or "").lower())
+
+
+def amazon_identity(r: dict) -> str | None:
+    """Why this Amazon read is not of the record's product, or None. Amazon sends a /dp/ link to a sibling ASIN (another
+    colour or bundle, or a different item in the family): the landed ASIN must be the one asked for, and the record's
+    model must appear in the landed title (audit 12-04: F2400 -> "Fossibot F2400 pink" from a reseller, Apex 300 -> the
+    B300K x2 battery pack, Elite 30 kit -> the station alone)."""
+    a = r.get("amazon") or {}
+    asked, landed = r.get("asked_asin"), a.get("landed")
+    if asked and landed and landed != asked:
+        return f"Amazon opened another listing: {landed} ({(a.get('title') or '')[:90]}), not {asked}"
+    title = a.get("title") or ""
+    ok = r.get("title_ok")   # a title the agent confirmed is this product ("amz_title_ok" in the record: a prefix)
+    if title and not (ok and title.lower().startswith(ok.lower())):
+        model = r.get("model") or ""
+        toks = model_tokens(model)
+        tj = _norm(title)
+        whole = _norm(re.sub(r"\(.*?\)", "", model))
+        if toks and not (len(whole) >= 4 and whole in tj) and not any(t in tj for t in toks):
+            return (f"the landed title names none of {sorted(toks)[:6]}: {title[:110]} (if it is the same product, put "
+                    f"\"amz_title_ok\": '<start of that title>' in the record)")
+    return None
+
+
+UNIT = re.compile(r"\d+(\.\d+)?(w|wh|kwh|mah|v|a|ah|gb|tb|mm|cm|in|ft|lb|kg|k|p|hz|l|pack|pk|x|ch|db|nm|gbe)$|ip\d\d|ddr\d|lifepo4|usb\w*")
+
+
+def model_tokens(text: str) -> set[str]:
+    """Model-like tokens of a record's model and name: mixed letters and digits (F2400, DS925+, 100AC, EP40), not
+    sizes or ratings (160W, 1300mAh, 2-pack) or bare numbers."""
+    text = re.sub(r"\(amazon[^)]*\)", "", text.lower())
+    out = set()
+    for t in re.findall(r"[a-z0-9+]+", text):
+        if re.search(r"\d", t) and re.search(r"[a-z]", t) and len(t) >= 3 and not UNIT.fullmatch(t):
+            out.add(t)
+    return out
+
+
+def others_from(a: dict) -> float | None:
+    """The lowest new price other sellers offer when Amazon itself has no offer, or None."""
+    t = a.get("others") or ""
+    if not (a.get("nofeatured") or re.search(r"offers?|from", t, re.I)):
+        return None
+    m = re.search(r"\$\s?([\d,]+(?:\.\d\d)?)", t)
+    return float(m.group(1).replace(",", "")) if m else None
+
+
 def _rule(r: dict) -> dict | None:
     if r.get("error"):
         return {"status": "unknown", "evidence": r["error"], "how": "rule"}
@@ -68,13 +117,20 @@ def _rule(r: dict) -> dict | None:
         price = float(re.sub(r"[^\d.]", "", a["price"])) if a.get("price") and re.search(r"\d", a["price"]) else None
         if a.get("captcha") or not a.get("title"):
             return {"status": "unknown", "evidence": "Amazon page did not load (captcha or no title)", "how": "rule"}
+        wrong = amazon_identity(r)
+        if wrong:   # audit 12-04: three listings opened another product and their prices were taken as ours for weeks
+            return {"status": "unknown", "evidence": wrong, "how": "rule", "identity": wrong}
         av = (a.get("avail") or "")
         m = re.search(r"released on (\w+ \d{1,2}(, \d{4})?)", av, re.I)
         if m:
             return {"status": "pre", "ships_text": m.group(1), "ships_date": None, "price": price, "evidence": av, "how": "rule",
                     "delivery": a.get("delivery")}
         if re.search(r"currently unavailable|out of stock|unavailable", av, re.I) or not a.get("cart"):
-            return {"status": "sold", "price": price, "evidence": av or "no Add to Cart button", "how": "rule"}
+            x = {"status": "sold", "price": price, "evidence": av or "no Add to Cart button", "how": "rule"}
+            others = others_from(a)
+            if others is not None:   # audit 12-04: "no featured offers" with new units from other sellers is not "sold out"
+                x.update(others_from=others, evidence=f"no offer from Amazon itself; other sellers new from ${others:,.2f}")
+            return x
         return {"status": "now", "price": price, "evidence": av or "Add to Cart", "how": "rule", "delivery": a.get("delivery")}
     if r["kind"] == "shopify":
         if r.get("v_avail") is False:

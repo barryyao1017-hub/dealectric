@@ -52,6 +52,22 @@ on the page that the change says was refused. Rules:
 - Placeholders ({{buy:...}}, {{price:...}}) already update themselves: leave them as they are.
 - Keep the source valid Python: the text you return goes inside the same string literal, so match its quoting and
   escaping exactly as it appears in the source.
+- Every mention counts, wherever it sits: the short answer, table cells, spec rows, caveats, "Fits" tables, arithmetic,
+  and the Sources list. A Sources line that still gives the old figure or stock as current is wrong: update its figure
+  and read date. Search for the old figure in every form ($879, $879.00, 879) and every range form (6–12, 6-12).
+- Quote the store's own shipping words. Say "pre-order" only when the store calls it one; a store that sells now and
+  ships later says something like "orders ship within 7–13 weeks", and the page should say that.
+- An Amazon listing with no offer from Amazon itself but new units from other sellers is "not sold by Amazon itself;
+  other sellers from $X", never "sold out".
+- Never write a sentence that points at something on the page ("shown under its row", "the alternative below") unless
+  the page really shows it; when in doubt, name the product and give its {{buy:slug}} placeholder.
+- When a product's price moves, recheck every comparison that used it: "cheaper than", "over this page's budget",
+  per-Wh or per-litre figures, differences and totals. Recheck every superlative against every row on the page
+  ("cheapest", "closest in-stock option", "the only model that ships now", "lowest price"): a row that moved, or a
+  row nobody moved, can make it false.
+- Never write a product's {{buy:slug}} in place of its name: write the name, then the placeholder ("the QIDI Box
+  {{buy:qidi-box}}"), because the placeholder prints a price and a link, not a name.
+- Name a store's automatic discount by the label its cart shows (a first-order welcome offer is not a holiday sale).
 - If nothing on the page depends on the changes, return no edits.
 
 Return JSON: {{"edits": [{{"old": "<exact text copied from the SOURCE, unique within it>", "new": "<replacement>",
