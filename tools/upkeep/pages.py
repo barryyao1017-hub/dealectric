@@ -68,6 +68,12 @@ on the page that the change says was refused. Rules:
 - Never write a product's {{buy:slug}} in place of its name: write the name, then the placeholder ("the QIDI Box
   {{buy:qidi-box}}"), because the placeholder prints a price and a link, not a name.
 - Name a store's automatic discount by the label its cart shows (a first-order welcome offer is not a holiday sale).
+- Never count a wait from a past date ("four weeks from Nov. 27 is Dec. 25"): give the store's own date, or count from
+  today's date and say so.
+- When a sum adds a product and an add-on from the same maker ("Q2 + Box = $449 + $228"), check the records and the page
+  for the maker's combo or bundle price; if one is lower, lead with it and give the separate sum beside it.
+- A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one
+  the kit's date.
 - If nothing on the page depends on the changes, return no edits.
 
 Return JSON: {{"edits": [{{"old": "<exact text copied from the SOURCE, unique within it>", "new": "<replacement>",

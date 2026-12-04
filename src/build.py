@@ -1287,7 +1287,9 @@ def offer_block(p, net, prog, url):
         lines = (f'<p><strong>Price:</strong> ' + (f'{amz_price_text(p["asin"])}; Amazon\'s price can change, and the Amazon page has the current one. '
                                                   if amz_price(p["asin"]) else 'on the Amazon page. ') +
                  f'Specs below were verified on {b}\'s site {verified_on(p)}.</p>'
-                 f'<p><strong>Discount code:</strong> none; {SITE["brand"]} has no {b} code, and any Amazon coupon shows on the Amazon page itself.</p>')
+                 + (f'<p><strong>Discount code:</strong> none on Amazon. {SITE["brand"]}\'s {b} code{"s" if len(live_codes(p["brand"])) > 1 else ""} work{"" if len(live_codes(p["brand"])) > 1 else "s"} only at {b}\'s own store; any Amazon coupon shows on the Amazon page itself.</p>'
+                    if live_codes(p["brand"]) else
+                    f'<p><strong>Discount code:</strong> none; {SITE["brand"]} has no {b} code, and any Amazon coupon shows on the Amazon page itself.</p>'))
     else:
         d0 = deal(p) or {}   # a store that takes its sale discount off at checkout (Lofree, 2026-11-21): lead with what is paid
         auto = d0.get("auto_total") if d0.get("auto_total") is not None and d0["auto_total"] < p["price"] - 0.005 else None
@@ -1764,7 +1766,10 @@ def compare_fill(text):
     the deal line."""
     import re
     text = sub_buy(text, buy_inline)
-    text = re.sub(r"\{price:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(BY_SLUG[m.group(1)]["price"]) + stock_note(BY_SLUG[m.group(1)]), text)
+    # 12-04 audit: a stock note inside a sum ("$949 (BLUETTI expects ... early January) ÷ 2,073.6") breaks the arithmetic;
+    # in a calculation the price stands alone, and the product's stock is said where it is named
+    in_sum = lambda m: bool(re.match(r"\s*[÷×+−=*/]", m.string[m.end():]) or re.search(r"[÷×+−=*/]\s*$", m.string[:m.start()]))
+    text = re.sub(r"\{price:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(BY_SLUG[m.group(1)]["price"]) + ("" if in_sum(m) else stock_note(BY_SLUG[m.group(1)])), text)
     text = re.sub(r"\{after:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(best_offer(BY_SLUG[m.group(1)])[2] or BY_SLUG[m.group(1)]["price"]), text)
     return re.sub(r"\{deal:([a-z0-9-]+)\}", lambda m: compare_deal_line(m.group(1)), text)
 

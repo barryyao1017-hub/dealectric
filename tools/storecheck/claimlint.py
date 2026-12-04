@@ -12,7 +12,7 @@ It reads docs/<page>.html (build first) and src/ records; it changes nothing.
 
     python3.12 tools/storecheck/claimlint.py [--pages slug,slug | --file pages.txt | --today-changed] [--days 14] [--json]
 
-Each finding: page, kind (stock / price / preorder / stale), the sentence, and what the record says.
+Each finding: page, kind (stock / price / preorder / stale / unnamed / relative / pick), the sentence, and what the record says.
 """
 from __future__ import annotations
 
@@ -38,8 +38,12 @@ DATED = re.compile(r"\b(?:read|checked|on|as of)\s+(20\d\d-\d\d-\d\d)\b")
 ARITH = re.compile(r"[÷×=]|\bper\b|¢|\bless than\b|\bmore than\b|\bsaves?\b|\bdifference\b|\btotal\b|\bwas\b|\bregular\b|"
                    r"\bcompare\b|\blist\b|\bBlack Friday\b|\bsale\b|\bfrom \$|→|\ba year\b|\bkWh\b|\bover \$|\bunder \$|\bbudget\b|\bcode\b|\bmore\b|\bless\b|\bunder\b|\bover\b", re.I)
 # tokens that name a spec, not a product
-GENERIC = re.compile(r"(?i)v\d+|gen\d+|lifepo4|ddr\d|ip\d\d|usb[\w-]*|pcie\w*|wi-?fi\w*|qi\d\w*|[45]g|lte\w*|\d+k|\d+p|"
+GENERIC = re.compile(r"(?i)\d+-(?:port|outlet|pack|bay|in-\d+)|v\d+|gen\d+|lifepo4|ddr\d|ip\d\d|usb[\w-]*|pcie\w*|wi-?fi\w*|qi\d\w*|[45]g|lte\w*|\d+k|\d+p|"
                      r"\d+(?:\.\d+)?(?:wh|w|mah|ah|v|a|tb|gb|mm|in|ft|lb|kw|kwh|hz|mp|l)")
+MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+# "Four weeks from Nov. 27 is Dec. 25": a wait counted from a past read date goes stale the next day (audit 12-04)
+RELATIVE = re.compile(r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|twelve)\s+(?:weeks?|days?|months?)\s+(?:from|after)\s+"
+                      r"(?:(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})|(20\d\d-\d\d-\d\d))", re.I)
 BLOCK = re.compile(r"<(p|li|td|th|h1|h2|h3|span class=\"alt\")[^>]*>(.*?)</(?:p|li|td|th|h1|h2|h3|span)>", re.S | re.I)
 
 
@@ -106,6 +110,7 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
         f = DOCS / f"{page}.html"
         if not f.exists():
             continue
+        prev_one = None   # the one product the previous sentence named, for "It is sold out." (audit 12-04)
         for sent in text_blocks(f.read_text()):
             hits = []   # (start, end, record); a match inside a longer one ("DELTA 3" in "DELTA 3 Max") is dropped
             for pat, p in pats:
@@ -115,6 +120,9 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
             for a, b, p in hits:
                 if not any(a2 <= a and b <= b2 and (b2 - a2) > (b - a) for a2, b2, _ in hits):
                     named[p["slug"]] = p
+            if not named and prev_one and re.match(r"(It|Its|It's|This one|The unit|The station)\b", sent):
+                named = {prev_one["slug"]: prev_one}
+            prev_one = next(iter(named.values())) if len(named) == 1 else (None if " | " in sent else prev_one if not named else None)
             # one product named: its stock and price words must agree with its record
             if len(named) == 1:
                 p = next(iter(named.values()))
@@ -172,6 +180,27 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
                     out.append({"page": page, "kind": "stale", "product": ",".join(named) or "-", "says": sent[:300],
                                 "record": f"{m.group(0)} read {dm.group(1)}, {(today - d).days} days ago"})
                     break
+            for m in RELATIVE.finditer(sent):
+                if m.group(3):
+                    d = dt.date.fromisoformat(m.group(3))
+                else:
+                    mo, dy = MONTHS[m.group(1).lower()[:3]], int(m.group(2))
+                    d = dt.date(today.year if mo <= today.month else today.year - 1, mo, dy)
+                if (today - d).days > 3:
+                    out.append({"page": page, "kind": "relative", "product": "-", "says": sent[:300],
+                                "record": f"a wait counted from {d}, {(today - d).days} days ago: count from today or give the store's date"})
+        # the header's "Pick:" must be the product the short answer recommends (audit 12-04: Pick Kasa EP40 over a
+        # short answer that picks the Hughes PWD30EPOW)
+        full = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", f.read_text())))
+        pm, am = re.search(r"· Pick: (.{3,120}?)(?::|,| · |\(|Short answer|$)", full), re.search(r"Short answer\.(.*?)(?:</p>|$)", re.sub(r"\s+", " ", html.unescape(re.sub(r"<(?!/p>)[^>]+>", " ", f.read_text()))))
+        if pm and am:
+            toks = [t for t in re.findall(r"[A-Za-z0-9+.-]*\d[A-Za-z0-9+.-]*|[A-Z][A-Za-z]{2,}", pm.group(1))
+                    if not GENERIC.fullmatch(t.strip(".-")) and t.lower() not in {"pick", "with", "the", "and", "kit", "solar", "panel", "portable", "power", "station"}]
+            model = [t for t in toks if re.search(r"\d", t)]   # a model number names the product; brand words alone do not
+            toks = model or toks
+            if toks and not any(re.search(r"(?<![A-Za-z0-9])" + re.escape(t) + r"(?![A-Za-z0-9])", am.group(1), re.I) for t in toks):
+                out.append({"page": page, "kind": "pick", "product": "-", "says": "Pick: " + pm.group(1)[:120],
+                            "record": "the short answer never names the header's pick: " + am.group(1)[:160]})
     return out
 
 
