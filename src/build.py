@@ -511,6 +511,15 @@ except FileNotFoundError:
 BESTOFFER_DAYS = 10   # a seller check older than this claims nothing (same window as PRICECHECK_DAYS)
 
 
+def fresh_check(b):
+    """A seller comparison from src/buycompare.json or buycompare_ab.json, or None once it is older than BESTOFFER_DAYS
+    (DLC-275, 2026-12-04: 21 pages still said 'Lowest price checked 2026-11-13' three weeks on; bestoffer.json and
+    pricecheck.json already expired this way)."""
+    if not b or not b.get("date"):
+        return None
+    return b if (datetime.date.today() - datetime.date.fromisoformat(b["date"][:10])).days <= BESTOFFER_DAYS else None
+
+
 def link_price(p):
     """What the shopper pays through our link today: the store price less the code that applies, cart offers included."""
     c, _, after, _ = best_offer(p)
@@ -619,7 +628,7 @@ def buy_compare(p, short=False):
     """'$247 through this link, discount applied in Vatrer's cart (tested on this model 2026-11-11); Walmart $299.99,
     vatrer.com $259.99 without it, checked 2026-11-11' (plain text), or None when the product has no comparison or its
     discount was not cart-tested on this exact product (DLC-239)."""
-    b = None if p["slug"] in BESTOFFER["products"] else BUYCOMPARE["products"].get(p["slug"])   # DLC-320: see buy_first()
+    b = None if p["slug"] in BESTOFFER["products"] else fresh_check(BUYCOMPARE["products"].get(p["slug"]))   # DLC-320: see buy_first()
     c, _, after, _ = best_offer(p)
     if not b or not c or not applied_by_link(p, c) or borrowed_test(p, c):
         return None
@@ -636,7 +645,7 @@ def lowest_parts(p):
     """(price through our link, store, cart-test date, 'Lowest of N sellers checked <date>', [(seller, price), ...]) when
     our link is the lowest of the sellers checked (src/buycompare.json) and its discount was cart-tested on this exact
     product (DLC-239), else None."""
-    b = best_sellers(p) if p["slug"] in BESTOFFER["products"] else BUYCOMPARE_AB["products"].get(p["slug"])   # DLC-320
+    b = best_sellers(p) if p["slug"] in BESTOFFER["products"] else fresh_check(BUYCOMPARE_AB["products"].get(p["slug"]))   # DLC-320
     c, _, after, _ = best_offer(p)
     if not b or not c or not applied_by_link(p, c) or borrowed_test(p, c):
         return None
