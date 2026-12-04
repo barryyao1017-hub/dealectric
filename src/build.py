@@ -2695,7 +2695,7 @@ def codes_index():
 <h1>Discount codes, tested daily in each brand's own cart</h1>
 <p class="lead">{n} working codes across {sum(1 for b in brands if any(not hand_checked(c) for c in live_codes(b)))} brands, each one tested daily in the brand's own US store cart; the most recent test passed on {checked}.{hc_line} Every brand page shows what the code saves on each product, the price after the code and the buy link. Codes that coupon sites list but the store rejected are on each brand's page too.</p>
 <p class="agent">{html.escape(site_note())}</p>
-<p>Black Friday and Cyber Monday 2026: <a href="/black-friday-deals">each brand's best Black Friday deal and sale dates</a>; <a href="/cyber-monday-deals">the codes that still work on Cyber Monday, Nov 30</a>.</p>
+{bf_codes_line()}
 <div class="scroll"><table><tr><th>Brand</th><th>Working codes</th></tr>{rows}</table></div>
 <h2>Every product with a code</h2>
 {coded_table_html()}
@@ -2786,6 +2786,47 @@ def bf_season(today=None):
     rebuild moves every seasonal page's wording along with it (DLC-395)."""
     today = today or _today()
     return "bf" if today <= BF_DAY else ("cm" if today <= CM_DAY else "after")
+
+
+def bf_over():
+    """True once Black Friday and Cyber Monday 2026 are both past: titles, headings and notes drop the present tense
+    (DLC-396, 12-03: three days on, the hubs still called themselves Black Friday deals)."""
+    return bf_season() == "after"
+
+
+def bf_after_title(title):
+    """'Black Friday & Cyber Monday 2026 X Deals: ...' -> 'X Deals After Black Friday 2026: ...'."""
+    t = title.replace("Black Friday & Cyber Monday 2026 ", "", 1)
+    return t.replace(" Deals:", " Deals After Black Friday 2026:", 1) if " Deals:" in t else t + " (after Black Friday 2026)"
+
+
+def bf_after_h1(h1):
+    """'Black Friday and Cyber Monday 2026 x deals, codes ...' -> 'X deals after Black Friday 2026, codes ...'."""
+    t = h1.replace("Black Friday and Cyber Monday 2026 ", "", 1)
+    t = t[:1].upper() + t[1:]
+    return t.replace(" deals,", " deals after Black Friday 2026,", 1) if " deals," in t else t + " (after Black Friday 2026)"
+
+
+BF_HOME_LINE = '<p class="small">Black Friday and Cyber Monday 2026: <a href="/black-friday-deals">each brand\'s best Black Friday deal with a code tested in its own cart</a>, <a href="/cyber-monday-deals">the codes that still work on Cyber Monday</a>, and Black Friday deals on <a href="/black-friday-power-station-deals">portable power stations</a>, <a href="/black-friday-headphone-deals">headphones and earbuds</a>, <a href="/black-friday-charger-power-bank-deals">chargers and power banks</a>, <a href="/black-friday-projector-deals">projectors</a>, <a href="/black-friday-lifepo4-battery-deals">LiFePO4 batteries</a>, <a href="/black-friday-3d-printer-deals">3D printers and scanners</a>, <a href="/black-friday-security-camera-deals">security, pet and bird feeder cameras</a> and <a href="/black-friday-camera-lens-deals">camera lenses and filters</a>.</p>'
+
+
+def bf_home_line():
+    """The home page's line of links to the seasonal pages: as written through Cyber Monday, reworded once both days are over."""
+    if not bf_over():
+        return BF_HOME_LINE
+    return (BF_HOME_LINE.replace("Black Friday and Cyber Monday 2026:", "After Black Friday and Cyber Monday 2026:")
+            .replace("each brand's best Black Friday deal with a code tested in its own cart", "each brand's best deal now, with a code tested in its own cart")
+            .replace("the codes that still work on Cyber Monday", "the codes that outlasted Cyber Monday")
+            .replace("and Black Friday deals on", "and deals on"))
+
+
+def bf_codes_line():
+    """The same pointer on /discount-codes."""
+    if bf_over():
+        return ('<p>After Black Friday and Cyber Monday 2026: <a href="/black-friday-deals">each brand\'s best deal now and any sale still running</a>; '
+                '<a href="/cyber-monday-deals">the codes that outlasted Cyber Monday</a>.</p>')
+    return ('<p>Black Friday and Cyber Monday 2026: <a href="/black-friday-deals">each brand\'s best Black Friday deal and sale dates</a>; '
+            '<a href="/cyber-monday-deals">the codes that still work on Cyber Monday, Nov 30</a>.</p>')
 
 
 def bf_words():
@@ -2939,7 +2980,7 @@ def bf_table(rows, day=None):
         out += (f'<tr><td>{name}</td><td>{price}</td><td>{code}</td><td>{aft}</td><td>{bf_cm_html(p["brand"]) if day else bf_sale_html(p["brand"], short=True)}</td>'
                 f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
     return (f'<div class="scroll"><table><tr><th>Product</th><th>Store price</th><th>Best tested code</th><th>Price after code</th>'
-            f'<th>Brand\'s {"Cyber Monday" if day else "Black Friday"} sale</th><th>Buy link</th></tr>{out}</table></div>')
+            f'<th>Brand\'s {"sale now" if bf_over() else "Cyber Monday sale" if day else "Black Friday sale"}</th><th>Buy link</th></tr>{out}</table></div>')
 
 
 def bf_calendar(brands):
@@ -2947,7 +2988,7 @@ def bf_calendar(brands):
         f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{bf_sale_html(b)}</td><td>{bf_cm_html(b)}</td>'
         f'<td>{", ".join("<code>" + html.escape(c["code"]) + "</code>" + (" to " + c["expires"] if c.get("expires") else "") for c in live_codes(b)) or "none"}</td></tr>'
         for b in brands)
-    return (f'<div class="scroll"><table><tr><th>Brand</th><th>Black Friday 2026 sale (brand\'s US store)</th><th>Cyber Monday</th>'
+    return (f'<div class="scroll"><table><tr><th>Brand</th><th>{"Sale now or coming" if bf_over() else "Black Friday 2026 sale"} (brand\'s US store)</th><th>{"Its Cyber Monday (Nov 30) sale" if bf_over() else "Cyber Monday"}</th>'
             f'<th>Codes tested in its cart</th></tr>{out}</table></div>')
 
 
@@ -2969,10 +3010,17 @@ def bf_sale_summary(brands, limit=4, day=None):
     return on_bf[:limit], len(on_bf) + len(other)
 
 
+def bf_how():
+    """BF_HOW, without the sentence about Black Friday prices going live once the sales are over."""
+    return BF_HOW if not bf_over() else BF_HOW.replace(
+        "so once a brand's Black Friday prices go live, the next test shows whether the code still comes off on top.",
+        "so the date beside each code is the last day it came off the price the store was charging.")
+
+
 BF_HOW = ("<h2>How these deals are checked</h2><p>Every code here was issued by the brand's affiliate program (CJ Affiliate, Awin or Rakuten) "
           "or printed on the brand's own US site. Each morning we put each product in the brand's official US store cart, enter the code and record what the store takes off; "
-          "the date shown is the last pass. That test runs at the store's live price, so once a brand's Black Friday prices go live, the next test shows whether the code "
-          "still comes off on top. Sale dates are the ones the brand published (linked), read on the date shown. We never place an order, and the store's checkout has the final word.</p>")
+          "the date shown is the last pass. That test runs at the store's live price, so once a brand's Black Friday prices go live, the next test shows whether the code still comes off on top. "
+          "Sale dates are the ones the brand published (linked), read on the date shown. We never place an order, and the store's checkout has the final word.</p>")
 
 
 def bf_also_html(slugs, skip=None):
@@ -3018,26 +3066,30 @@ def bfcm_group_page(g):
     amazon = [p for p in prods if is_amazon(p)]
     amz = (f'<p class="small">Sold on Amazon.com, where the Black Friday price shows on the Amazon page (Amazon lets a site quote its prices only from Amazon\'s own feed): '
            + ", ".join(f'{html.escape(bf_name(p))} (<a href="{go_link(p)}" rel="sponsored nofollow noopener">Amazon</a>)' for p in amazon) + ".</p>") if amazon else ""
-    others = "".join(f'<li><a href="/{x["slug"]}">{html.escape(x["h1"])}</a></li>' for x in BFCM["groups"] if x["slug"] != g["slug"])
+    over = bf_over()
+    if over:
+        amz = amz.replace("where the Black Friday price shows on the Amazon page", "where today's price shows on the Amazon page")
+    title, h1 = (bf_after_title(g["title"]), bf_after_h1(g["h1"])) if over else (g["title"], g["h1"])
+    others = "".join(f'<li><a href="/{x["slug"]}">{html.escape(bf_after_h1(x["h1"]) if over else x["h1"])}</a></li>' for x in BFCM["groups"] if x["slug"] != g["slug"])
     body = f"""
-<p class="small"><a href="/black-friday-deals">Black Friday deals</a> › {html.escape(g['crumb'])}</p>
-<h1>{html.escape(g['h1'])}</h1>
+<p class="small"><a href="/black-friday-deals">{"Deals" if over else "Black Friday deals"}</a> › {html.escape(g['crumb'])}</p>
+<h1>{html.escape(h1)}</h1>
 {lead}
-<p class="small">{coded} of the {len(rows)} {html.escape(g['noun_plural'])} below have a code that passed in the brand's own US cart; prices are each store's own, verified on the date shown. Cyber Monday (Nov 30) list: <a href="/cyber-monday-deals">Cyber Monday deals</a>.</p>
+<p class="small">{coded} of the {len(rows)} {html.escape(g['noun_plural'])} below have a code that passed in the brand's own US cart; prices are each store's own, verified on the date shown.{"" if over else ' Cyber Monday (Nov 30) list: <a href="/cyber-monday-deals">Cyber Monday deals</a>.'}</p>
 <h2>Every {html.escape(noun)} deal, biggest discount first</h2>
 {bf_table([r for r in rows if not is_amazon(r[0])])}
 {amz}
-<h2>Black Friday and Cyber Monday 2026 dates for these brands</h2>
+<h2>{"Sale dates for these brands" if over else "Black Friday and Cyber Monday 2026 dates for these brands"}</h2>
 {bf_calendar(brands)}
-{BF_HOW}
-<h2>Other Black Friday deal pages</h2><ul>{others}</ul>
+{bf_how()}
+<h2>{"Other deal pages" if over else "Other Black Friday deal pages"}</h2><ul>{others}</ul>
 {DISCLOSURE}
 """
-    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": g["h1"], "dateModified": _today(), "url": SITE["url"] + "/" + g["slug"],
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": h1, "dateModified": _today(), "url": SITE["url"] + "/" + g["slug"],
           "mainEntity": {"@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": i + 1, "url": SITE["url"] + f"/products/{r[0]['slug']}/", "name": full_name(r[0])} for i, r in enumerate(rows[:20])]}}
-    desc = (f"{g['desc_head']} " + (f"Top pick: {bf_name(pick[0])} {money(pick[3])} after code {pick[1]['code']} ({bf_pct(pick[5])} off), tested in {pick[0]['brand']}'s cart {pick[4]}." if pick else ""))
-    return g["title"], html.escape(desc, quote=True), body, ld
+    desc = (f"{g['desc_head'].replace('Black Friday and Cyber Monday 2026 ', 'After Black Friday 2026: ', 1) if over else g['desc_head']} " + (f"Top pick: {bf_name(pick[0])} {money(pick[3])} after code {pick[1]['code']} ({bf_pct(pick[5])} off), tested in {pick[0]['brand']}'s cart {pick[4]}." if pick else ""))
+    return title, html.escape(desc, quote=True), body, ld
 
 
 def bf_brand_rows(day=None):
@@ -3066,7 +3118,7 @@ def bf_brand_table(rows, day=None):
 
 
 def bfcm_hub(cyber=False):
-    day = CM_DAY if cyber else None
+    day = CM_DAY if cyber and not bf_over() else None   # once Cyber Monday is past, both hubs list what passes today
     rows = bf_brand_rows(day)
     coded = [r for r in rows if r[1]]
     allrows = [r for r in bf_rows([p for p in PRODUCTS if not is_amazon(p)], day) if r[1] and in_stock(r[0]) and not preorder(r[0])]
@@ -3083,7 +3135,7 @@ def bfcm_hub(cyber=False):
     season, worry, sale_day, sale_label = bf_words()
     over = bf_season() == "after"
     nbrands = len(rows)
-    groups = "".join(f'<li><a href="/{g["slug"]}">{html.escape(g["h1"])}</a></li>' for g in BFCM["groups"])
+    groups = "".join(f'<li><a href="/{g["slug"]}">{html.escape(bf_after_h1(g["h1"]) if over else g["h1"])}</a></li>' for g in BFCM["groups"])
     newb = bf_new_brands_html()
     sales, nsale = bf_sale_summary([r[0]["brand"] for r in rows], limit=5, day=sale_day)
     if cyber:
@@ -3092,11 +3144,14 @@ def bfcm_hub(cyber=False):
                 + (f'Cyber Monday 2026 (Nov 30) is over; {len(coded)} of the {nbrands} electronics brands we cover still have a code that passed in the brand\'s own US cart on the date shown. ' if over else
                    f'Of the Cyber Monday 2026 tech deals we track, {len(coded)} of the {nbrands} electronics brands we cover have a code that runs through Cyber Monday, Nov 30, 2026, and passed in the brand\'s own US cart. ')
                 + biggest
-                + (f'{len(cm_sales)} brands have sales dated to cover Cyber Monday: {html.escape(", ".join(cm_sales[:8]))}. ' if cm_sales else "No brand we cover had published Cyber Monday dates when we checked. ")
-                + 'Codes that end before Nov 30 are left out of this page, and each code\'s end date is shown.</p>')
-        h1 = "Cyber Monday 2026 electronics deals: codes that still work on Nov 30"
-        title = f"Cyber Monday 2026 Electronics Deals: {len(coded)} Brands' Codes Tested in Their Own Carts"
-        desc = f"Cyber Monday 2026 (Nov 30) deals from {len(coded)} electronics brands' official US stores: codes that run through Cyber Monday, tested in each brand's cart, with prices after the code."
+                + ("Each code's end date is shown.</p>" if over else
+                   (f'{len(cm_sales)} brands have sales dated to cover Cyber Monday: {html.escape(", ".join(cm_sales[:8]))}. ' if cm_sales else "No brand we cover had published Cyber Monday dates when we checked. ")
+                   + 'Codes that end before Nov 30 are left out of this page, and each code\'s end date is shown.</p>'))
+        h1 = "Electronics codes that outlasted Cyber Monday 2026" if over else "Cyber Monday 2026 electronics deals: codes that still work on Nov 30"
+        title = (f"After Cyber Monday 2026: {len(coded)} Electronics Brands' Codes Still Passing in Their Own Carts" if over else
+                 f"Cyber Monday 2026 Electronics Deals: {len(coded)} Brands' Codes Tested in Their Own Carts")
+        desc = (f"Cyber Monday 2026 is over: codes from {len(coded)} electronics brands' official US stores that still pass, tested in each brand's cart, with prices after the code." if over else
+                f"Cyber Monday 2026 (Nov 30) deals from {len(coded)} electronics brands' official US stores: codes that run through Cyber Monday, tested in each brand's cart, with prices after the code.")
     else:
         lead = (f'<p class="lead"><strong>Short answer.</strong> '
                 + (("Black Friday and Cyber Monday 2026 are over, and these electronics and tech deals still passed at checkout. " if over else
@@ -3105,24 +3160,27 @@ def bfcm_hub(cyber=False):
                 + f'{len(coded)} of the {nbrands} brands we cover have a code that passed in their own US store cart; '
                 + (f'{nsale} ' + ('still have a sale running' if over else 'are running or have announced a Black Friday sale') + (f', and these run {sale_label}: ' + html.escape("; ".join(sales)) if sales else "") + '.' if nsale else "")
                 + '</p>')
-        h1 = "Black Friday and Cyber Monday 2026 electronics deals, with codes tested in each brand's cart"
-        title = f"Black Friday & Cyber Monday 2026 Electronics Deals: Best Discount at {len(coded)} Brands, Codes Tested Daily"
-        desc = f"Black Friday and Cyber Monday 2026 deals from {nbrands} electronics brands' official US stores: each brand's best tested code, price after the code and its sale dates."
+        h1 = ("Electronics deals after Black Friday 2026, with codes tested in each brand's cart" if over else
+              "Black Friday and Cyber Monday 2026 electronics deals, with codes tested in each brand's cart")
+        title = (f"Electronics Deals After Black Friday 2026: Best Discount at {len(coded)} Brands, Codes Tested Daily" if over else
+                 f"Black Friday & Cyber Monday 2026 Electronics Deals: Best Discount at {len(coded)} Brands, Codes Tested Daily")
+        desc = (f"After Black Friday 2026: deals from {nbrands} electronics brands' official US stores, with each brand's best tested code, price after the code and any sale still running." if over else
+                f"Black Friday and Cyber Monday 2026 deals from {nbrands} electronics brands' official US stores: each brand's best tested code, price after the code and its sale dates.")
     toptable = bf_table(top, day)
     body = f"""
-<p class="small"><a href="/discount-codes/">Discount codes</a> › {"Cyber Monday" if cyber else "Black Friday"} 2026</p>
+<p class="small"><a href="/discount-codes/">Discount codes</a> › {"After " if over else ""}{"Cyber Monday" if cyber else "Black Friday"} 2026</p>
 <h1>{html.escape(h1)}</h1>
 {lead}
-<h2>The biggest discounts{" on Cyber Monday" if cyber else ""}, by percentage off</h2>
+<h2>The biggest discounts{" on Cyber Monday" if cyber and not over else ""}, by percentage off</h2>
 {toptable}
-<h2>Each brand's best deal{" on Cyber Monday" if cyber else ""}</h2>
+<h2>Each brand's best deal{" on Cyber Monday" if cyber and not over else ""}</h2>
 <p class="small">One row per brand: the product where its best tested code takes the most off, or its first product when no code applies. Brand pages list every product and code.</p>
 {bf_brand_table(rows, day)}
-<h2>Black Friday and Cyber Monday 2026 dates, brand by brand</h2>
+<h2>{"Sale dates, brand by brand" if over else "Black Friday and Cyber Monday 2026 dates, brand by brand"}</h2>
 {bf_calendar([r[0]["brand"] for r in rows])}
 {newb}
-<h2>Deals by product type</h2><ul>{groups}<li><a href="/{"black-friday-deals" if cyber else "cyber-monday-deals"}">{"Black Friday deals" if cyber else "Cyber Monday deals: codes that still work on Nov 30"}</a></li></ul>
-{BF_HOW}
+<h2>Deals by product type</h2><ul>{groups}<li><a href="/{"black-friday-deals" if cyber else "cyber-monday-deals"}">{("Each brand's best deal now" if cyber else "Codes that outlasted Cyber Monday") if over else ("Black Friday deals" if cyber else "Cyber Monday deals: codes that still work on Nov 30")}</a></li></ul>
+{bf_how()}
 {DISCLOSURE}
 """
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": h1, "dateModified": _today(),
@@ -3290,17 +3348,17 @@ def bfcm_brand_deal_page(spec):
         lead = "No product passed a cart test on our last check."
     sales = "; ".join(f"{html.escape(b)}: {bf_sale_html(b, short=True)}" for b in brands)
     body = f"""
-<p class="small"><a href="/black-friday-deals">Black Friday deals</a> › {html.escape(spec['crumb'])}</p>
+<p class="small"><a href="/black-friday-deals">{"Deals" if bf_over() else "Black Friday deals"}</a> › {html.escape(spec['crumb'])}</p>
 <h1>{html.escape(spec['h1'])}</h1>
 <p class="lead"><strong>Short answer.</strong> {lead} {spec['concern']} {sales}.</p>
 <h2>{html.escape(spec['table_head'])}</h2>
 <p class="small">Each price is what the cart charged for one unit on the test date, before tax and shipping. Where a code beat the store's own discount the row names the code; where it didn't, the row says to pay the store's price with no code, even though our code is listed elsewhere on this site.</p>
 {bfbp_table(rows, brand_col=len(brands) > 1)}
 {spec.get('sections_html', '')}
-<h2>Black Friday and Cyber Monday 2026 dates</h2>
+<h2>{"Sale dates" if bf_over() else "Black Friday and Cyber Monday 2026 dates"}</h2>
 {bf_calendar(brands)}
-{BF_HOW}
-<p>More: <a href="/black-friday-deals">all Black Friday 2026 deals</a>, <a href="/black-friday-power-station-deals">Black Friday power station deals</a>, <a href="/cyber-monday-deals">Cyber Monday deals</a>.</p>
+{bf_how()}
+<p>More: {'<a href="/black-friday-deals">each brand\'s best deal now</a>, <a href="/black-friday-power-station-deals">power station deals</a>' if bf_over() else '<a href="/black-friday-deals">all Black Friday 2026 deals</a>, <a href="/black-friday-power-station-deals">Black Friday power station deals</a>, <a href="/cyber-monday-deals">Cyber Monday deals</a>'}.</p>
 {DISCLOSURE}
 """
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": spec["h1"], "dateModified": tested, "url": SITE["url"] + "/" + spec["slug"],
@@ -3333,6 +3391,7 @@ def main():
     SITE["guides_power_html"] = guides_index_html(cats={"power-station", "solar-kit", "solar-panel", "lithium-battery"})
     SITE["coded_table_html"] = coded_table_html()
     SITE["site_note"] = site_note()
+    SITE["bf_home_line"] = bf_home_line()
     SITE["entry_text"] = entry_text   # (products, you=False) → how the code gets off: applied by the link, or entered
     SITE["codes_checked"] = latest_code_date()
     SITE["coded_count"] = sum(1 for p in PRODUCTS if codes_for(p))
