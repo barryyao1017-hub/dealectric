@@ -806,7 +806,7 @@ def stock_note(p):
         return f" ({lead(p)})"
     if preorder(p):
         return f" (pre-order, ships {p['preorder'].rsplit(',', 1)[0]})"
-    return "" if in_stock(p) else " (sold out)"
+    return "" if in_stock(p) else " (sold out; last listed price)"   # audit 12-04 r5: the store may show no price while sold out
 
 
 def lowest_seen(p):

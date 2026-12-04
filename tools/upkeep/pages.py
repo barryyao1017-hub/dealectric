@@ -84,6 +84,10 @@ on the page that the change says was refused. Rules:
 - Price a maker's product from its US store: if the page shows a region or currency selector or a "US customers"
   banner, follow it to the US store first.
 - When prose sets an Amazon offer against a store's ship wait, give Amazon's delivery date as well.
+- A kit's latest-part ship date goes in every mention of the kit on the page (short answer, fit rows, alternatives).
+- Read a price from the US buy box or cart, never from a "from $X" banner or the maker's comparison table.
+- Every product the short answer recommends carries its stock state when it is not in stock; arithmetic on a sold-out
+  product's price says "last listed".
 - Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
   {{price:slug}} token: the token already writes it, so the cell would say it twice.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one
