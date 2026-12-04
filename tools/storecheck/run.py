@@ -470,7 +470,12 @@ def cmd_settle(argv: list[str]) -> int:
     for s in d.state["steps"].get("reads", {}).get("errors", []):
         flags.append(f"{s}: the store page could not be read today")
     d.state["settle"] = {"changes": changes, "alt": alt, "codes": cres, "flags": flags, "code_changes": len(code_ch), "at": time.strftime("%H:%M")}
-    d.state["changed"] = changed
+    # A second settle on the same day (a rerun after a fix) adds to the list: replacing it dropped the first pass's
+    # changes from the page step (12-02: 82 products settled, a rerun kept 15, and the publish build queued the other 67).
+    prev = d.state.get("changed") or {}
+    for s, items in changed.items():
+        prev.setdefault(s, []).extend(x for x in items if x not in prev[s])
+    d.state["changed"] = prev
     d.save()
     print(status_text(d), flush=True)
     log("settled in the worktree; review `git diff src/`, then retire codes, then `pages`")
