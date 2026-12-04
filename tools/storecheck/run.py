@@ -349,6 +349,8 @@ def status_text(d: Day) -> str:
               f"{len(se['codes']['newly_refused'])} pairs newly refused, {len(se['codes']['excluded_added'])} pairs excluded, "
               f"{len(se['codes']['partial'])} codes with a partial answer, {len(se['codes']['silent'])} codes silent for 3+ days. "
               f"Products with changed facts for the page reread: {len(d.state.get('changed', {}))}."]
+        if d.state.get("facts_build"):
+            L.append(f"Publish build (changes made outside this run, queued for the next page step): {d.state['facts_build']['line']}")
         for c in se["codes"]["candidates"]:
             L.append(f"  - CANDIDATE {c['brand']} {c['code']}: refused on all {c['refused_on']} products, strike {c['strikes']}, last passed "
                      f"{c['last_passed']}" + (f", EXCLUSIVE, agreed end {c['expires'] or 'none'}" if c["exclusive"] else f", ends {c['expires'] or 'not dated'}"))
@@ -589,6 +591,17 @@ def cmd_publish(argv: list[str]) -> int:
         log("build failed:\n" + (b.stdout + b.stderr)[-2000:])
         mark("end (exit 1)")
         return 1
+    # src/facts.py: what this build queued for the next run's page step. The run's own changes were marked by `pages`,
+    # so only changes made outside the run (hand edits, other sessions) should appear; many more means the marking
+    # missed something (DLC-411, 12-04: a second settle had dropped 67 products from the page step).
+    fl = next((x for x in b.stdout.splitlines() if x.startswith("facts:")), "facts: nothing queued")
+    log(fl[:400])
+    n_q = int(fl.split()[1]) if fl.split()[1].isdigit() else 0
+    d.state["facts_build"] = {"line": fl[:400], "queued": n_q}
+    if n_q > 25:
+        log(f"WARNING: the publish build queued {n_q} products for a page reread that this run did not mark; check the "
+            "settle and pages steps before the queue grows (growth/stock/pending-pages.json)")
+    d.save()
     g = sh([sys.executable, "tools/docsguard.py"])
     if g.returncode != 0:
         log("docs guard refused: " + g.stdout[-500:])
