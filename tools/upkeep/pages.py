@@ -88,6 +88,8 @@ on the page that the change says was refused. Rules:
 - Read a price from the US buy box or cart, never from a "from $X" banner or the maker's comparison table.
 - Every product the short answer recommends carries its stock state when it is not in stock; arithmetic on a sold-out
   product's price says "last listed".
+- A free gift or included part that ships later belongs in the ship notice.
+- A typed sale price in a row with no record is not re-read by the daily check: reread it whenever the page is open.
 - Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
   {{price:slug}} token: the token already writes it, so the cell would say it twice.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one

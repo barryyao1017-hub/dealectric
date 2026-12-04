@@ -90,6 +90,8 @@ scheduled task's SKILL.md) before the next run.**
 | 45 | The Prusa CORE One+ was priced from the page's "from $1,299 / from $999" headline; the US buy box and cart show $1,202.78 and $925 (import duties included). The fix session first rejected the auditor's correct reading on the strength of that headline. | Read the buy box or cart for a US shopper, never a "from $X" banner or comparison table. When an auditor's figure differs from yours, read the buy box before rejecting it. |
 | 46 | A sold-out product's price was shown as if current ("$2,999.99 (sold out)") while the store showed no price, and other lines built "$600 less" on it. | Generator: a sold-out price reads "(sold out; last listed price)". Arithmetic on a sold-out product's price says "last listed". |
 | 47 | A short answer suggested the BLUETTI Apex 300 "for essentials" with no stock note, while it was sold out at every seller the page links. | Every product a short answer recommends carries its stock state when it is not in stock. |
+| 48 | "The Max4 ships now" while its included free Polar Cooler (needed for some materials) "will be shipped separately within 1 month". | A free gift or included part that ships later is part of the ship notice, like a kit's panel (pattern 20). |
+| 49 | A sale price typed into a table row with no product record (Kobra S1 Max, $599 Black Friday price ending within hours) is never re-read by the daily check; the stale lint only flags it after 14 days. | Give any row whose price is a sale price a record (or an `asin`) so the daily read covers it; until then, the page step rereads rows whose cell says "Black Friday" or "sale" each day. |
 
 ## Changes made outside the run (`src/facts.py`, `tools/setfact.py`, since 2026-12-03)
 
