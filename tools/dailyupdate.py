@@ -313,6 +313,12 @@ def main() -> int:
           f" yesterday {len(agent_y)}, 7 days {len(agent_w)}.")
     for (src, slug), k in Counter((c["utm_source"], c["slug"]) for c in agent_w).most_common(8):
         print(f"  {k:3d}  {src}  /go/{slug}")
+    try:   # ChatGPT's page reads per brand, kept past Cloudflare's 8 days (tools/chatgptreads.py, DLC-375)
+        import chatgptreads
+        chatgptreads.store()
+        print(f"\nChatGPT page reads (outside chats): {chatgptreads.summary()}")
+    except Exception as e:  # noqa: BLE001
+        print(f"\nChatGPT page reads: not stored ({e})")
     print(f"\nSweep: {sweep_health(today)} ({SWEEP_LOG})")
     try:   # the store check's daily blind audit (tools/storecheck/audit.py, since 2026-12-04): 7-day wrong share, causes, repeats
         import importlib.util as _ilu
