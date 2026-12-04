@@ -75,6 +75,12 @@ on the page that the change says was refused. Rules:
 - A sum of several units of one product (batteries, panels) uses the store's multi-pack price and any spend-threshold
   gift the store shows, when they make it lower; say which.
 - Never type an Amazon price into prose: write {{price:slug}} (the build fills Amazon's latest read with its date).
+- Never restate the table's read dates in prose ("Prices are from the stores on <date>, except ..."): say "on the dates shown
+  in the table". Scope "only" and "none" claims to this page unless the whole store was searched.
+- After any edit, reread the short answer, the header pick and every pointer ("above", "below", "in the table", "we don't
+  link") against the whole page; a superlative ("cheapest", "best per Wh") must hold against every row on the page.
+- Before writing "unavailable on Amazon", look for another Amazon listing of the same model and configuration; link it if
+  one is in stock.
 - Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
   {{price:slug}} token: the token already writes it, so the cell would say it twice.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one

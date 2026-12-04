@@ -110,6 +110,7 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
         f = DOCS / f"{page}.html"
         if not f.exists():
             continue
+        prev_said = False
         prev_one = None   # the one product the previous sentence named, for "It is sold out." (audit 12-04)
         for sent in text_blocks(f.read_text()):
             hits = []   # (start, end, record); a match inside a longer one ("DELTA 3" in "DELTA 3 Max") is dropped
@@ -196,9 +197,23 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
                 figs = [re.search(r"\$[\d,.]+\d", cell[m.end(): m.end() + 90]) for m in re.finditer(
                     r"not sold by Amazon\.com|unavailable on Amazon|sold out on Amazon", cell, re.I)]
                 figs = [f.group(0) for f in figs if f]
-                if len(figs) != len(set(figs)):
+                # a stock status with its read date said twice ("unavailable on Amazon when read on 12-03: … (sold out
+                # when read on 12-03 …)"), or a typed "It was sold out …" after a token that already said it (audit 12-04 r4)
+                said = re.findall(r"(?:sold out|unavailable)(?:[^.|;(]|\.(?=\S)){0,60}?(?:read|read on|checked)\s+20\d\d-\d\d-\d\d", cell, re.I)
+                if len(figs) != len(set(figs)) or len(said) > 1 or (prev_said and re.match(r"It (?:was|is) (?:sold out|unavailable)", cell)):
                     out.append({"page": page, "kind": "double", "product": "-", "says": cell[:300],
-                                "record": "the same Amazon status twice: drop the typed one and let the {buy:}/{price:} token say it"})
+                                "record": "the same stock status twice: drop the typed one and let the {buy:}/{price:} token say it"})
+            prev_said = bool(re.search(r"(?:sold out|unavailable)(?:[^.|;(]|\.(?=\S)){0,60}?(?:read|read on|checked)\s+20\d\d-\d\d-\d\d", sent, re.I))
+        # a product name said twice in a row inside one cell or paragraph ("QIDI Q2 QIDI Q2 ($449 …)", "Anker SOLIX SOLIX
+        # S2000"): a typed name in front of a {buy:} token that names the product itself (audit 12-04 r4)
+        for blk in re.split(r"</?(?:td|th|p|li|h[1-6]|div|tr|table|ul|ol|nav|header|footer|section)[^>]*>", f.read_text()):
+            t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", blk)))
+            for m in re.finditer(r"\b([A-Z][A-Za-z0-9+-]*(?: [A-Za-z0-9+-]+){0,3}) \1\b|\b([A-Z][A-Za-z]+) ([A-Z][A-Za-z]+) \3\b", t):
+                w = m.group(1) or m.group(3)
+                if re.search(r"[A-Za-z]\d|\d[A-Za-z]|[A-Z]{3,}", w) and " + " not in w and "›" not in t[max(0, m.start() - 3): m.start()] \
+                        and not re.match(r" (?:Pro|Plus|Max|Ultra|Mini|Lite)\b", t[m.end():]) and '"keywords"' not in t:
+                    out.append({"page": page, "kind": "double", "product": "-", "says": t[max(0, m.start() - 60): m.end() + 60],
+                                "record": f"\"{w}\" twice in a row: drop the typed name before the {{buy:}} token"})
         # the header's "Pick:" must be the product the short answer recommends (audit 12-04: Pick Kasa EP40 over a
         # short answer that picks the Hughes PWD30EPOW)
         full = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", f.read_text())))

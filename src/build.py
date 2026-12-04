@@ -794,7 +794,8 @@ def deal_note(p, short=False):
         pct = round(100 * (1 - d["auto_total"] / p["price"]))
         if d.get("first_order"):   # 12-04 sweep: ALLPOWERS's 5% under $1,000 is its first-order WELCOME OFFER, not the sale
             return (f", {p['brand']}'s checkout takes {pct}% off a first order by itself ({money(d['auto_total'])}){end}" if not short
-                    else f", {pct}% off a first order at {p['brand']}'s checkout")
+                    else f", {pct}% off a first order at {p['brand']}'s checkout by itself ({money(d['auto_total'])}), which a code replaces")
+            # audit 12-04 r4: "5% off a first order …, $718.20 through this link" read as 5% giving $718.20 (the link's 10% code)
         return (f", {p['brand']}'s {d['name']} sale takes {pct}% off at checkout by itself ({money(d['auto_total'])}){end}" if not short
                 else f", {pct}% off at checkout in {p['brand']}'s {d['name']} sale")
     return f" {d['name']} price{end}"
@@ -1539,6 +1540,11 @@ def guide_deal_line(slug):
     return f'{deal} Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
 
 
+def bm(brand, model):
+    """Brand and model for a table row, without "Anker SOLIX SOLIX C300" (audit 12-04 r4): see full_name."""
+    return full_name({"brand": brand, "name": model})
+
+
 def full_name(p):
     if p["name"].lower().startswith(p["brand"].lower()):
         return p["name"]
@@ -1715,8 +1721,8 @@ def compare_row(c, r):
                 f'<strong>{code_word(c0)} {html.escape(c0["code"])}</strong> saves {money(s0)}: {money(after0)} after the code; {html.escape(pass_clause(p, c0, date0))}.{" Already applied by the buy link." if applied_by_link(p, c0) else ""}'
                 if c0 else "No discount code applies.")
     else:
-        name = (f'<a href="{html.escape(r["url"])}" rel="nofollow noopener">{html.escape(r["brand"] + " " + r["model"])}</a>' if r.get("url")
-                else html.escape(r["brand"] + " " + r["model"]))
+        name = (f'<a href="{html.escape(r["url"])}" rel="nofollow noopener">{html.escape(bm(r["brand"], r["model"]))}</a>' if r.get("url")
+                else html.escape(bm(r["brand"], r["model"])))
         price = r["cells"].get("price") or "—"
         deal = f'Not sold through {SITE["brand"]}; listed for comparison.'
     if r.get("note"):
@@ -1752,7 +1758,7 @@ def sub_buy(text, render):
         if out == m.group(0) or buy_named_before(text[:m.start()], p):
             return out
         m_ = _re.sub(r"\s*\(.*?\)", "", p.get("model") or "").strip()
-        nm = m_ if m_.lower().startswith(p["brand"].lower()) else f'{p["brand"]} {m_}' if m_ else short_name(p)
+        nm = full_name({**p, "name": m_}) if m_ else short_name(p)   # full_name drops "Anker SOLIX SOLIX S2000"
         return f"{html.escape(nm)} ({out})"
     return _re.sub(r"\{buy:([a-z0-9-]+)\}", one, text)
 
@@ -1764,10 +1770,11 @@ def buy_named_before(before, p):
     tail = _re.sub(r"<[^>]+>", " ", before[-160:]).lower()
     tail = tail[-100:]
     model = _re.sub(r"\s*\(.*?\)", "", p.get("model") or "")
-    toks = [t.lower() for t in _re.findall(r"[A-Za-z0-9+-]*\d[A-Za-z0-9+-]*", model) if _re.search(r"[A-Za-z]", t) and len(t) >= 3]
-    if toks:
-        return any(t in tail for t in toks)
-    names = {model.lower(), short_name(p).lower(), " ".join(short_name(p).lower().split()[1:])}
+    toks = [t.lower() for t in _re.findall(r"[A-Za-z0-9+-]*\d[A-Za-z0-9+-]*", model) if _re.search(r"[A-Za-z]", t) and len(t) >= 2]
+    if toks and any(_re.search(r"(?<![a-z0-9])" + _re.escape(t) + r"(?![a-z0-9])", tail) for t in toks):
+        return True   # audit 12-04 r4: "QIDI Q2 {buy:qidi-q2}" came out "QIDI Q2 QIDI Q2" (two-letter models were skipped)
+    head = _re.split(r",| – | - ", model)[0].strip().lower()   # "Run Plus, Original edition, black" -> "run plus"
+    names = {model.lower(), head, " ".join(head.split()[:2]), short_name(p).lower(), " ".join(short_name(p).lower().split()[1:])}
     return any(n and len(n) >= 4 and n in tail for n in names)
 
 def compare_fill(text):
@@ -2111,8 +2118,8 @@ def compare_row_v2(c, r):
                        + (f'; or {a}{money(link_price(p))} at {store_host(p)}</a> through this link' if in_stock(p) else f'; sold out at {store_host(p)}')
                        + '</span>')
     else:
-        name = (f'<a href="{html.escape(r["url"])}" rel="nofollow noopener">{html.escape(r["brand"] + " " + r["model"])}</a>'
-                if r.get("url") else html.escape(r["brand"] + " " + r["model"]))
+        name = (f'<a href="{html.escape(r["url"])}" rel="nofollow noopener">{html.escape(bm(r["brand"], r["model"]))}</a>'
+                if r.get("url") else html.escape(bm(r["brand"], r["model"])))
         price, buy = r["cells"].get("price") or "", ""
         if r.get("asin"):   # DLC-208 third A push (Barry 11-12): Amazon Associates is the fallback link for a brand we have no program with
             buy = f'<a href="{amazon_row_link(r["asin"])}" rel="sponsored nofollow noopener">Buy on Amazon</a>'
@@ -2318,7 +2325,7 @@ def pick_line(c):
         u = html.escape(first["url"])
         seller = html.escape(first["seller"]) if first.get("seller") else html.escape(first["brand"]) + "'s site"   # a dealer's page when it beats the maker (11-27: DJI at Micro-Tools)
         sn = f', {html.escape(first["stock_note"])}' if first.get("stock_note") else ""   # a sold-out keep_pick row says so in the pick line
-        line = (f' · Pick: {html.escape(first["brand"] + " " + first["model"])}{sn}, on {seller}: '
+        line = (f' · Pick: {html.escape(bm(first["brand"], first["model"]))}{sn}, on {seller}: '
                 f'<a href="{u}" rel="nofollow noopener">{u}</a>')
         if c.get("buy_by_name"):   # open2 run: the pick has no link of ours, so name the best row we do link, as other pages do
             nxt = next((r for r in c["rows"][1:] if r.get("slug")), None)
@@ -2328,16 +2335,16 @@ def pick_line(c):
     if c.get("all_links") and not c.get("keep_pick"):
         if first.get("asin"):
             link = amazon_row_link(first["asin"])
-            return (f' · Pick: {html.escape(first["brand"] + " " + first["model"])}, {amz_price_text(first["asin"])}, buy on Amazon: '
+            return (f' · Pick: {html.escape(bm(first["brand"], first["model"]))}, {amz_price_text(first["asin"])}, buy on Amazon: '
                     f'<a href="{link}" rel="sponsored nofollow noopener">{link}</a>')
         nxt = next((r for r in c["rows"] if r.get("slug") or r.get("asin")), None)
         if nxt and nxt.get("slug"):
             return ours(nxt, "Pick")
         if nxt:
             link = amazon_row_link(nxt["asin"])
-            return (f' · Pick: {html.escape(nxt["brand"] + " " + nxt["model"])}, buy on Amazon: '
+            return (f' · Pick: {html.escape(bm(nxt["brand"], nxt["model"]))}, buy on Amazon: '
                     f'<a href="{link}" rel="sponsored nofollow noopener">{link}</a>')
-    line = f' · Pick: {html.escape(first["brand"] + " " + first["model"])}'
+    line = f' · Pick: {html.escape(bm(first["brand"], first["model"]))}'
     nxt = next((r for r in c["rows"] if r.get("slug")), None)
     return line + (ours(nxt, "Dealectric link") if nxt else "")
 
@@ -2508,7 +2515,7 @@ def compare_page_v2(c):
             t = t[:room - 1].rsplit(" ", 1)[0]
         kept.append(t)
         room -= len(t) + 1
-    tags = "".join(f"<span>{html.escape(t)}</span>" for t in kept)
+    tags = "".join(f"<span>{html.escape(t)}</span>" for t in kept if t.strip())   # no empty "Searched as:" line (audit 12-04 r4)
     heads = "".join(f"<th>{h}</th>" for _, h in c["columns"])
     rows = "".join(compare_row_v2(c, r) for r in c["rows"])
     body = f"""
@@ -3616,7 +3623,7 @@ def csv_exports(out):
                     name, ours, price, read_on, src = (r.get("model") or short_name(pr), "yes", pr["price"], verified_on(pr),
                                                        f"{SITE['url']}/{pr['slug']}")
                 else:
-                    name, ours, price, read_on, src = (f"{r['brand']} {r['model']}", "no", plain(r["cells"].get("price", "")),
+                    name, ours, price, read_on, src = (bm(r['brand'], r['model']), "no", plain(r["cells"].get("price", "")),
                                                        c["checked"], r.get("url", ""))
                 for key, label in c["columns"]:
                     w.writerow([c["slug"], plain(c["h1"]), f"{SITE['url']}/{c['slug']}", name, ours, label,

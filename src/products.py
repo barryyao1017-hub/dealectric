@@ -330,7 +330,7 @@ PRODUCTS = [
 
 {"slug": "bluetti-elite-300", "alt": {'slug': 'dabbsson-3000l-portable-power-station-amazon', 'checked': '2026-12-03', 'status': 'ships early February', 'reason': 'similar 3,072 Wh LiFePO4, 3,000 W output, TT-30 RV outlet', 'note': "The Dabbsson 3000L is the closest ships-now match to the Elite 300 and the cheapest qualifying one. Like the Elite 300 it is a compact, non-expandable 3 kWh LiFePO4 unit (3,072 Wh vs 3,014.4 Wh; 25.8 kg vs 26.3 kg) with a TT-30 RV outlet, 1,200 W / 12–60 V solar input and 1,800 W wall charging, and its 3,000 W output covers the Elite 300's 2,400 W. Amazon shows it In Stock with delivery Dec 11, nearly two months before the Elite 300 ships in early February 2027, and its $1,069 regular price is 18% below $1,299, inside the ±25% band ($974.25–$1,623.75); it earns through our Amazon tag. The runner-up, Nature's Generator "},  "deal": {'name': 'Black Friday', 'ends': '2026-11-30', 'regular': 1199.0, 'show_end': False}, "brand": "BLUETTI", "program": "awin:bluetti_us", "cart_variant": 48309260058843, "category": "power-station",
  "name": "BLUETTI Elite 300 Portable Power Station", "model": "Elite 300",
- "url": "https://www.bluettipower.com/products/elite-300-portable-power-station", "price": 1299.0, "preorder": 'early February 2027', "verified": '2026-12-02',
+ "url": "https://www.bluettipower.com/products/elite-300-portable-power-station", "price": 1299.0, "preorder": 'early February 2027', "lead": 'BLUETTI says orders placed since Nov. 30 ship starting early February', "verified": '2026-12-02',
  "specs": [("Capacity", "3,014.4 Wh"), ("Chemistry", "LiFePO4, 6,000+ cycles"), ("AC output", "2,400 W continuous; 4,800 W Power Lifting; 4× 120 V + 1× TT-30"),
            ("USB", "USB-C 140 W, USB-C 100 W, 2× USB-A 15 W"), ("DC", "12 V / 30 A XT90, 12 V car port (30 A shared)"), ("Solar input", "1,200 W, 12–60 V, 22 A"), ("AC input", "1,800 W, full in ~2 h; ~1.6 h with AC + solar together"),
            ("UPS", "10 ms"), ("Expandable", "No — standalone unit"), ("Size / weight", "366 × 305 × 298 mm, 26.3 kg"), ("App", "Yes")],
@@ -2245,7 +2245,7 @@ PRODUCTS = [
  "model": 'MP22Z',
  "url": 'https://minoston.com/products/minoston-z-wave-800-series-smart-plug-for-outdoor-and-indoor-mp22z',
  "price": 26.35, "in_stock": False,
- "verified": '2026-12-02',
+ "verified": '2026-12-03',
  "specs": [('Radio', 'Z-Wave 800 series, 908.42 MHz, S2 security, SmartStart'), ('Long Range', 'Up to 1,300 ft in the open when the hub supports Z-Wave LR'), ('Max load', '15 A / 1,875 W resistive, 125 V'), ('Rated temperature', '-4°F to 122°F (current 800-series revision)'), ('Weather rating', 'IP65; hang vertically, do not submerge'), ('Outlets', '1, on/off only'), ('Hub', 'Z-Wave hub required (SmartThings, Hubitat, Home Assistant, HomeSeer, Vera, Ring); no direct Echo pairing')],
  "warranty": '1-year limited warranty against manufacturing defects (per the manual; the store page does not state a term)',
  "returns": '30 days, unused and in original packaging; return approval required, buyer pays return shipping, 2% processing fee deducted',
