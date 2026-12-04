@@ -526,6 +526,36 @@ def link_price(p):
     return bc_after(p, after) if c else p.get("price")
 
 
+import unicodedata as _ud
+
+
+def _tnorm(s):
+    s = _ud.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"(?<=\d),(?=\d{3}\b)", "", s)
+    return " " + re.sub(r"[^a-z0-9]+", " ", s).strip() + " "
+
+
+def amz_title_mismatch(name, title):
+    """Why the Amazon listing tools/amzprice.py read today is not the record's item, or '' (also '' with no title).
+    2026-12-04: two same-item ASINs from 11-18 (Elite 30 V2 kits) had become the Elite 30 Mini at $249.99 and the
+    pages offered that price for the kits; Amazon reuses ASIN pages without redirecting. Tested on all 44 same-item
+    listings that day: it flags those two and the AC180 + 200 W ASIN (now the Elite 100 mini) and nothing else."""
+    if not title:
+        return ""
+    n, t = _tnorm(re.sub(r"\([^)]*\)", " ", name)), _tnorm(title)
+    for v in re.findall(r"\bv\d+\b|\bgen \d+\b", n):              # a version is the identity: Elite 30 V2 vs Elite 30 Mini
+        if f" {v} " not in t and v.replace(" ", "") not in t.replace(" ", ""):
+            return f"title lacks {v!r}"
+    extra = [w for w in ("mini", "pro", "max", "ultra", "plus", "lite") if f" {w} " in t and f" {w} " not in n]
+    if extra:                                                        # a tier the record doesn't have
+        return f"title adds {', '.join(extra)}"
+    ids = [w for w in n.split()[:5] if re.search(r"\d", w) and re.search(r"[a-z]", w) and len(w) >= 4
+           and not re.fullmatch(r"\d+(wh|w|ah|mah|a|v|qt|kw|lb|in|ft|mm|gb|tb|hz)", w)]
+    if ids and not any(i in t.replace(" ", "") for i in ids):       # the model id near the front of the name
+        return f"title lacks {', '.join(ids)}"
+    return ""
+
+
 def amazon_lead(p):
     """{asin, price, date, url, preorder} when the same item on Amazon (bestoffer.json "asin") is in stock there and is
     the cheaper offer we can link today: below the price through our link by the larger of $1 and 1%, or the brand's own
@@ -536,6 +566,10 @@ def amazon_lead(p):
         return None
     a = AMZ_PRICES.get(b["asin"])
     if not a or not a.get("price") or not a.get("in_stock", True):
+        return None
+    why = amz_title_mismatch(p["name"], a.get("title"))
+    if why:
+        print(f"WARNING bestoffer {p['slug']}: Amazon {b['asin']} is not the same item ({why}); no Amazon lead", file=sys.stderr)
         return None
     ours = link_price(p)
     if in_stock(p) and ours is not None and ours - a["price"] < max(1.0, 0.01 * ours):
