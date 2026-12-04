@@ -314,7 +314,27 @@ def record_variant(slug: str | None) -> int | None:
 
 # ---------------------------------------------------------------- one check
 
+# Checkout add-ons some stores put in every cart by themselves (Seel "Worry-Free Purchase" on gardepro.com, thedryair.com,
+# bougerv.com: DLC-319/341). They are not the product: their price is left out of subtotal and total, so a record's
+# price and saving are compared with the product line alone.
+ADDON_LINE = re.compile(r"\bseel\b|worry[- ]free|shipping protection|package protection|route protection|insure|insurance", re.I)
+
+
+def strip_addons(cart: dict) -> dict:
+    items = cart.get("items") or []
+    extra = [it for it in items if ADDON_LINE.search(" ".join(str(it.get(k) or "") for k in ("title", "product_title", "vendor", "product_type")))]
+    if not extra or len(extra) == len(items):
+        return cart
+    out = dict(cart)
+    out["original_total_price"] = cart["original_total_price"] - sum(it.get("original_line_price", it.get("line_price", 0)) for it in extra)
+    out["total_price"] = cart["total_price"] - sum(it.get("final_line_price", it.get("line_price", 0)) for it in extra)
+    out["items"] = [it for it in items if it not in extra]
+    out["addons_removed"] = [str(it.get("title"))[:60] for it in extra]
+    return out
+
+
 def cart_answer(cart: dict, code: str, product: str, available) -> dict:
+    cart = strip_addons(cart)
     dc = next((d for d in cart.get("discount_codes", []) if str(d.get("code", "")).upper() == code.upper()), None)
     apps = ([{"title": a.get("title"), "type": a.get("type"), "value": a.get("value"), "value_type": a.get("value_type"),
               "amount": (a.get("total_allocated_amount") or 0) / 100} for a in cart.get("cart_level_discount_applications", [])]
