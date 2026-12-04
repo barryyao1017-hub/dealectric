@@ -99,6 +99,8 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
                 changes.append({"slug": p["slug"], "field": "ship date", "old": was_pre or "ships now", "new": now_pre or "ships now"})
         if str(p.get("program", "")).startswith("amazon"):   # audit 12-04: no offer from Amazon itself is not "sold out"
             others = s.get("others_from") if not now_in else None
+            if others is None and not now_in and s.get("others_unpriced"):
+                others = p.get("amz_others_from")   # offers listed without a figure: keep the last read (classify)
             if (p.get("amz_others_from") or None) != (others or None):
                 new = _set(new, "amz_others_from", others)
                 new = _set(new, "amz_others_date", today if others else None)

@@ -130,6 +130,11 @@ def _rule(r: dict) -> dict | None:
             others = others_from(a)
             if others is not None:   # audit 12-04: "no featured offers" with new units from other sellers is not "sold out"
                 x.update(others_from=others, evidence=f"no offer from Amazon itself; other sellers new from ${others:,.2f}")
+            elif re.search(r"buying (choices|options)|offers?", a.get("others") or "", re.I):
+                # 12-04: "See All Buying Options" with no figure means other sellers still list it; the price is on the
+                # offer list, not this page. Never read it as "no other sellers" (DS425+, DS925+, TS-464 lost their
+                # figures and the page step wrote "no new units from other sellers" on 14 pages).
+                x.update(others_unpriced=True)
             return x
         return {"status": "now", "price": price, "evidence": av or "Add to Cart", "how": "rule", "delivery": a.get("delivery")}
     if r["kind"] == "shopify":
