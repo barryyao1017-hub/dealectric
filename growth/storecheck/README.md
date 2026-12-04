@@ -102,6 +102,17 @@ scheduled task's SKILL.md) before the next run.**
 | 57 | "The closest in-stock 2,048 Wh option is the ECO-WORTHY PS2400 at $759" while the Dabbsson 2000L (2,048 Wh, a record of ours) was $659 on Amazon. | A "closest", "cheapest" or "only" claim is checked against every record in the class, not just the page's rows (pattern 36). |
 | 58 | "Left out: the BLUETTI Elite 300 at $1,234.05" gave the price after our code as if it were the store price ($1,299). | A price after the code says so ("through our link") next to the store price. |
 
+## Daily audit (`audit.py`, Barry, since 2026-12-04)
+
+The fact check of 12-03/12-04 ran seven rounds of blind auditors over the same 44 pages. Wrong claims fell from 21% (round 1) to 1–2% by round 3 and stayed there: each round fixed only the instances it was shown, so a known kind kept coming back (a row quoting one store and linking another was found again in round 7 on five rows), stores moved under the fixes (Jackery's ship date changed overnight), and each auditor caught old errors the others missed. So the audit now measures the routine itself, every day, after it publishes (SKILL step 9c):
+
+- **Two strata, one blind sample.** `flagged`: pages the run touched (the page step's edits, every changed product's pages, lint hits); errors there are wrong fixes. `fine`: the rest of the site, drawn by 30-day shopper visits (four in five) and uniformly (one in five); errors there are misses. 7 pages per auditor, 2 auditors, the strata mixed in each list; auditors never learn which is which.
+- **Auditors**: Agent tool, `general-purpose`, model `fable`, effort `high` (Barry). Brief: `growth/storecheck/audit-brief.md` (traps from rounds 1 to 7); they end their results with a JSON block.
+- **Every finding gets a cause** from the agent's own store read: `miss`, `bad_fix`, `drift`, `repeat:<pattern>`, `auditor_error`. A miss or bad fix becomes a pattern row with a guard; a repeat means the guard failed and is tightened. Either way the whole kind is fixed site-wide, never just the quoted instance.
+- **Log**: `growth/storecheck/audit-log.jsonl` (one line per audited page and per finding). `audit.py summary` gives the 7-day line the daily update prints. A daily figure (about 300 claims) is too noisy to compare day to day; read the 7-day one (about 2,000 claims).
+- **Targets**: 1% or less wrong overall, zero repeats of a known pattern. Baseline on the 44 audited pages: rounds 3–7 at 0.8–2.5% wrong (round 7: 11 of 674).
+- The measured rate is a floor: auditors miss errors too (an Argus Eco Ultra panel claim survived six rounds).
+
 ## Changes made outside the run (`src/facts.py`, `tools/setfact.py`, since 2026-12-03)
 
 The page reread used to start only from this run's own settle step, so a record fixed by hand in another session

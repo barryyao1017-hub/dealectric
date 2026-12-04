@@ -314,6 +314,14 @@ def main() -> int:
     for (src, slug), k in Counter((c["utm_source"], c["slug"]) for c in agent_w).most_common(8):
         print(f"  {k:3d}  {src}  /go/{slug}")
     print(f"\nSweep: {sweep_health(today)} ({SWEEP_LOG})")
+    try:   # the store check's daily blind audit (tools/storecheck/audit.py, since 2026-12-04): 7-day wrong share, causes, repeats
+        import importlib.util as _ilu
+        _aspec = _ilu.spec_from_file_location("sc_audit", Path(__file__).resolve().parent / "storecheck" / "audit.py")
+        _audit = _ilu.module_from_spec(_aspec)
+        _aspec.loader.exec_module(_audit)
+        print(f"Audit: {_audit.summary(7)}")
+    except Exception as e:
+        print(f"Audit: not read ({e})")
     try:   # the page flow's own lines (growth/pageflow/README.md, DLC-369): last run, queue, how its pages read, retire states
         import importlib.util   # loaded by path: "run" is too common a module name to import by name
         _spec = importlib.util.spec_from_file_location("pageflow_run", Path(__file__).resolve().parent / "pageflow" / "run.py")
