@@ -14,8 +14,8 @@ PT = "datetime({c}, '-8 hours')"
 HC = """seen AS (SELECT user_agent AS ua, IFNULL(country, '') AS country, date(datetime(ts, '-8 hours')) AS day,
             COALESCE(MAX(CASE WHEN platform NOT IN ('internal', 'direct') THEN platform END), 'direct') AS platform
           FROM pageviews WHERE bot_like = 0 GROUP BY 1, 2, 3),
-burst AS (SELECT user_agent AS ua, IFNULL(country, '') AS country, date(datetime(ts, '-8 hours')) AS day FROM clicks
-          WHERE kind = 'redirect' AND bot_like = 0 GROUP BY 1, 2, 3 HAVING COUNT(DISTINCT slug) >= 5),
+burst AS (SELECT user_agent AS ua, IFNULL(country, '') AS country, IFNULL(asn, 0) AS asn, date(datetime(ts, '-8 hours')) AS day FROM clicks
+          WHERE kind = 'redirect' AND bot_like = 0 GROUP BY 1, 2, 3, 4 HAVING COUNT(DISTINCT slug) >= 5),
 hc AS (
   SELECT c.*, date(datetime(c.ts, '-8 hours')) AS day,
     CASE
@@ -53,9 +53,10 @@ hc AS (
     AND (c.tag <> '' OR (IFNULL(c.referrer, '') <> '' AND c.referrer NOT LIKE 'https://dealectric.com%')
          OR (c.referrer LIKE 'https://dealectric.com%' AND EXISTS (SELECT 1 FROM seen WHERE seen.ua = substr(c.user_agent, 1, 300)
                AND seen.country = IFNULL(c.country, '') AND seen.day = date(datetime(c.ts, '-8 hours')))))
-    -- One browser opening 5+ different offers in a day is a link checker, not a shopper.
+    -- One browser (agent + country + network) opening 5+ different offers in a day is a link checker, not a shopper.
+    -- The network is in the key since 2026-12-04 (DLC-420): shared iPhone/Android agents pooled different shoppers.
     AND NOT EXISTS (SELECT 1 FROM burst WHERE burst.ua = c.user_agent AND burst.country = IFNULL(c.country, '')
-               AND burst.day = date(datetime(c.ts, '-8 hours')))
+               AND burst.asn = IFNULL(c.asn, 0) AND burst.day = date(datetime(c.ts, '-8 hours')))
 )"""
 
 # Human page views (bot_like = 0) with a visitor key: one browser on one Pacific day.
