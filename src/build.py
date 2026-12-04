@@ -3410,10 +3410,22 @@ def bfbp_table(rows, brand_col=False):
     return f'<div class="scroll"><table><tr>{head}</tr>{out}</table></div>'
 
 
+def ships_this_month(p):
+    """In stock and either shipping now or a pre-order dated within the current month (DLC-408, Barry 12-04: once the
+    sales were over, the hubs opened with a BLUETTI kit shipping in February; a shopper buying in December wants it
+    this month). Only for choosing what a hub opens with; the tables still list everything."""
+    if not in_stock(p):
+        return False
+    pre = preorder(p)
+    return not pre or bool(re.search(r"\b" + datetime.date.today().strftime("%b").lower(), str(pre).lower()))
+
+
 def bfcm_brand_deal_page(spec):
     rows = bfbp_rows(spec)
     rows.sort(key=lambda pr: (not in_stock(pr[0]), -(pr[1]["store"] - pr[1]["best"]["pay"]) / pr[1]["store"]))
     live = [pr for pr in rows if in_stock(pr[0])]
+    if bf_over():   # after the sales, open only with what ships this month (DLC-408); fall back to all when none does
+        live = [pr for pr in live if ships_this_month(pr[0])] or live
     brands = list(dict.fromkeys(p["brand"] for p, _ in rows))
     fresh = max((r["tested"] for _, r in rows), default="")
     saving = lambda pr: (pr[1]["tested"] == fresh, not preorder(pr[0]), (pr[1]["store"] - pr[1]["best"]["pay"]) / pr[1]["store"])
