@@ -1313,7 +1313,7 @@ def offer_block(p, net, prog, url):
                  f'the link takes {money(s)} off in {b}\'s cart, with nothing to type at checkout.</p>' + low_line(p))
         pick_skip = ""
     net_line = (f"Affiliate program: Amazon Associates; tracking cookie: 24 hours. As an Amazon Associate, {SITE['brand']} earns from qualifying purchases."
-                if is_amazon(p) else f"Affiliate network: {net}; tracking cookie: {prog.get('cookie_days', 30)} days.")
+                if is_amazon(p) else f"Affiliate network: {net}" + (f"; tracking cookie: {prog['cookie_days']} day{'s' if prog['cookie_days'] != 1 else ''}." if prog.get("cookie_days") else "."))   # was "None days" (audit 12-04 r5)
     return f"""
 <div class="card offer" style="margin:18px 0">
   {head}
@@ -1758,6 +1758,8 @@ def sub_buy(text, render):
         if out == m.group(0) or buy_named_before(text[:m.start()], p):
             return out
         m_ = _re.sub(r"\s*\(.*?\)", "", p.get("model") or "").strip()
+        if m_ and not set(m_.lower().split()) & set(short_name(p).lower().split()[1:]):
+            m_ = ""   # a model field holding a colour or pack ("Black, 1 pack") is not a name (audit 12-04 r5)
         nm = full_name({**p, "name": m_}) if m_ else short_name(p)   # full_name drops "Anker SOLIX SOLIX S2000"
         return f"{html.escape(nm)} ({out})"
     return _re.sub(r"\{buy:([a-z0-9-]+)\}", one, text)
@@ -1775,7 +1777,26 @@ def buy_named_before(before, p):
         return True   # audit 12-04 r4: "QIDI Q2 {buy:qidi-q2}" came out "QIDI Q2 QIDI Q2" (two-letter models were skipped)
     head = _re.split(r",| – | - ", model)[0].strip().lower()   # "Run Plus, Original edition, black" -> "run plus"
     names = {model.lower(), head, " ".join(head.split()[:2]), short_name(p).lower(), " ".join(short_name(p).lower().split()[1:])}
-    return any(n and len(n) >= 4 and n in tail for n in names)
+    if any(n and len(n) >= 4 and n in tail for n in names):
+        return True
+    # A short label at the start of a table cell or list item names it when it holds the brand or a distinctive word of
+    # the name: "<td>Vantrue N4S {buy:…}", "<td>Frostbite 257 mm {buy:…}", "<td>Wasserstein Solar Panel for Blink {buy:…}"
+    # (audit 12-04 r5: these came out "Vantrue N4S Vantrue Nexus 4S"). Only there: in prose ("such as the {buy:…}") the
+    # name is still needed even when the sentence mentions the brand earlier.
+    cut = max(before.rfind("<td>"), before.rfind("<li>"))
+    if cut < 0 or any(before.rfind(x) > cut for x in ("<p>", "</td>", "</li>", ". ")):
+        return False
+    near = _re.sub(r"<[^>]+>", " ", before[cut + 4:]).strip().lower()
+    if not near or len(near) > 50:
+        return False
+    if _re.search(r"(?<![a-z0-9])" + _re.escape(p["brand"].lower()) + r"(?![a-z0-9])", near):
+        return True
+    common = {"solar", "panel", "power", "station", "portable", "battery", "batteries", "charger", "charging", "camera",
+              "wireless", "outdoor", "smart", "with", "plus", "pro", "max", "mini", "ultra", "lite", "kit", "pack", "black",
+              "white", "bank", "cable", "monitor", "printer", "generator", "home", "backup", "series", "edition", "dual",
+              "server", "rack"}
+    words = [x for x in _re.findall(r"[a-z0-9+-]+", short_name(p).lower())[1:] if x not in common and (len(x) >= 5 or _re.search(r"\d", x) and _re.search(r"[a-z]", x))]
+    return any(_re.search(r"(?<![a-z0-9])" + _re.escape(x) + r"(?![a-z0-9])", near) for x in words)
 
 def compare_fill(text):
     """{price:slug}, {after:slug}, {buy:slug} and {deal:slug} in a comparison page's prose become the verified price, the

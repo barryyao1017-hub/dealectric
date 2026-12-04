@@ -81,6 +81,9 @@ on the page that the change says was refused. Rules:
   link") against the whole page; a superlative ("cheapest", "best per Wh") must hold against every row on the page.
 - Before writing "unavailable on Amazon", look for another Amazon listing of the same model and configuration; link it if
   one is in stock.
+- Price a maker's product from its US store: if the page shows a region or currency selector or a "US customers"
+  banner, follow it to the US store first.
+- When prose sets an Amazon offer against a store's ship wait, give Amazon's delivery date as well.
 - Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
   {{price:slug}} token: the token already writes it, so the cell would say it twice.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one

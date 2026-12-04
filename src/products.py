@@ -4557,7 +4557,7 @@ PRODUCTS = [
  "model": 'Argus 4 Pro (Solar Panel Included)',
  "url": 'https://www.amazon.com/dp/B0HP5JX5R8',
  "price": None, "in_stock": False,
- "verified": '2026-12-02',
+ "verified": '2026-12-03',
  "specs": [('Battery', '5,000 mAh, 18 Wh (Reolink)'), ('Battery life claim', 'about 2 months at 300 s of recording a day (Reolink)'), ('Measured drain without sun', 'about 1 month (techtest.org, Michael Barton)'), ('Solar panel', 'Reolink Solar Panel 2, 6 W'), ('Solar charging range', '32°F to 113°F (Reolink support)'), ('Operating temperature', '14°F to 131°F'), ('Field of view', '180° horizontal, 50° vertical, fixed'), ('Wi-Fi', '2.4/5 GHz'), ('Charging port', 'USB-C')],
  "warranty": '2-year limited warranty from Reolink, extended by 6 months if you register the product. For a unit bought from another seller, Reolink says to contact that seller for warranty service (Reolink Argus 4 Pro page and warranty policy, read 2026-11-10).',
  "returns": "Reolink's own store gives a 30-day money-back guarantee from delivery. You pay return shipping unless the unit arrived dead or faulty. Reolink refunds only orders from its own store, so an Amazon order is returned through Amazon (Reolink Argus 4 Pro page and return policy, read 2026-11-10).",
