@@ -3256,7 +3256,8 @@ def bfcm_group_page(g):
             f" None of these {len(brands)} brands had published 2026 Black Friday dates when we checked ({BFCM['checked']}).")
     concern = (f" {worry} Each morning's cart test runs at the store's live price, so the date beside each code is the last day it came off whatever the store charged.")
     lead = f'<p class="lead"><strong>Short answer.</strong> {html.escape(top) if not pick else top}{concern}{when}</p>'
-    amazon = [p for p in prods if is_amazon(p)]
+    # audit 12-04: list only Amazon listings that sell the product now (not sold out, not redirected to another item)
+    amazon = [p for p in prods if is_amazon(p) and in_stock(p) and not p.get("amz_redirect")]
     amz = (f'<p class="small">Sold on Amazon.com, where the Black Friday price shows on the Amazon page (Amazon lets a site quote its prices only from Amazon\'s own feed): '
            + ", ".join(f'{html.escape(bf_name(p))} (<a href="{go_link(p)}" rel="sponsored nofollow noopener">Amazon</a>)' for p in amazon) + ".</p>") if amazon else ""
     over = bf_over()

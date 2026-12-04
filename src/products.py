@@ -5707,7 +5707,7 @@ PRODUCTS = [
  "returns": "30 days from purchase for a refund from Tenergy's store. The item must be new, in its original box with all packing, manuals and accessories, and approved for an RMA first. You pay return shipping, and Tenergy may charge a restocking fee of at least 15% if those conditions aren't met (Tenergy)",
  "summary": "Tenergy's charger-and-cells bundle on Amazon: an 8-bay USB-powered NiMH charger with 8 AA and 8 AAA Premium Pro cells.",
  "fit": 'Homes that run AA game controllers alongside AAA remotes, mice and toys and want both sizes charging in one 8-bay unit.',
- "caveats": ['No wall adapter in the box: needs a USB supply of at least 5 V 2 A, such as the Amazon Basics 12 W (2.4 A) charger in this kit.', 'NiMH/NiCd only; keep 1.5 V lithium AA cells out of it.', 'At 500 mA per AA, a 2,800 mAh cell needs at least 5.6 h (2,800 ÷ 500).']},
+ "caveats": ['No wall adapter in the box: needs a USB supply of at least 5 V 2 A (a 12 W, 2.4 A USB charger is enough).', 'NiMH/NiCd only; keep 1.5 V lithium AA cells out of it.', 'At 500 mA per AA, a 2,800 mAh cell needs at least 5.6 h (2,800 ÷ 500).']},
 
 {"slug": 'tenergy-tn480u-combo-4-aa-4-aaa',
  "brand": 'Tenergy',
@@ -6523,7 +6523,7 @@ PRODUCTS = [
  "returns": '30-day money-back for unused items in the original package; buyer pays return shipping',
  "summary": "BLUETTI's one-SKU 48 V RV system: hub, 5.12 kWh battery and 600 W of panels that wire into the coach's 120 V and 12 V panels.",
  "fit": "Full-time or long-stay boondockers who want the coach's own outlets, lights, pump and fans running from solar.",
- "caveats": ["Checked 2026-12-04 on BLUETTI's US store: ships now (no pre-order label or ship date on the page).", "The 12 V output is 100 A. BLUETTI says leveling systems that draw more than 100 A at startup need a B1210 or the coach's existing 12 V lead-acid battery, and neither is in the box.", "Panels must be wired in parallel (PV100 FX 41.4 V Voc against the 50 V limit). The box list includes no Y-branch connectors, and BLUETTI's own Y-branch pair was out of stock on 2026-11-13.", "The kit page does not name the 100 W panel model, so PV100 FX figures are inferred from it being BLUETTI's RV panel.", 'PV2 is shared with the alternator charger, so with alternator charging fitted, only PV1 takes solar.']},
+ "caveats": ["Checked 2026-12-04 on BLUETTI's US store: ships now (no pre-order label or ship date on the page).", "The 12 V output is 100 A. BLUETTI says leveling systems that draw more than 100 A at startup need a B1210 or the coach's existing 12 V lead-acid battery, and neither is in the box.", "Panels must be wired in parallel (PV100 FX 41.4 V Voc against the 50 V limit). The box list includes no Y-branch connectors; BLUETTI sells a $39 Y-branch pair (in stock on 2026-12-04).", "The kit page does not name the 100 W panel model, so PV100 FX figures are inferred from it being BLUETTI's RV panel.", 'PV2 is shared with the alternator charger, so with alternator charging fitted, only PV1 takes solar.']},
 
 {"slug": 'bluetti-b1210-12v-100ah', 
  "brand": 'BLUETTI',

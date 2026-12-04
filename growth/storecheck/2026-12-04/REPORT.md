@@ -126,3 +126,13 @@ Publish build (changes made outside this run, queued for the next page step): fa
 Pages: 32 edited, 2 failed, 266 over the cap, 268 waiting.
 
 Record, alternative and page detail: growth/stock/2026-12-04/CHANGES.md
+
+## Agent notes (2026-12-04)
+
+- Audit: audit 1d (2026-12-04..2026-12-04): 3.0% wrong overall; flagged 13/216 wrong (6.0%), 5 inconsistent; fine 27/1131 wrong (2.4%), 7 inconsistent; findings by cause: bad_fix 5, drift 4, miss 19, repeat 24; repeats of known patterns: 24 (target 0)
+- Codes retired: Baseus AM52 (automatic $9 for every cart, control code included; page no longer prints it), Redodo DLECT and DLECT10 (exclusive; refused on all 17 products 12-02 to 12-04 while AW10 works; code-ask draft for Barry), UGREEN UL35525, UL65636, UL90409 (pages no longer print them; replaced by a store-wide 26XMAS banner; prices now at or below the old code prices). BougeRV RVLIFE8 passed its retest (blip).
+- Record fixes by hand: three BLUETTI Amazon listings back in stock from Amazon.com (AC180 + 200 W kit, Apex 300, Apex 300 + B300K); amz_redirect on five redirected listings; amz_title_ok on TEAC AD-850-SE and UGREEN CD244; Sun Gold SG48100P "5.12 kWh" record repriced from the 2-unit variant to one unit ($1,090); ?variant= pinned on 13 guessed-variant records; ALLPOWERS S2000 Pro Amazon kits back to "December 20, 2026"; DS425+/DS925+/TS-464 other-seller figures restored ($517.49 / $899.99 / $642.99).
+- Reverted: the page step's edits on 14 NAS pages that wrote "no new units from other sellers" (bad read; pattern 64); two S2000 lines that replaced Anker's own "ship within 7–13 weeks" with our computed date.
+- Tool fixes (separate commits): record field clearing on multi-line records (setfact --stock in), other-sellers figure kept when Amazon shows buying options without a price, Amazon release dates kept.
+- Row links: 79 moved URLs updated; 10 broken and 3 delisted rows fixed or unlinked with "when last listed" prices; 47 matcher misses confirmed in rowlinks-ok.json; MonsGeek's site returned WordPress errors all day (3 rows left as is).
+- Not done: typedships.py rereads (pattern 54/62) and the 685 stale-figure lint flags; 268 pages wait for the next page step.
