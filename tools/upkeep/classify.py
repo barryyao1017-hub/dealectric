@@ -123,7 +123,11 @@ def _rule(r: dict) -> dict | None:
         av = (a.get("avail") or "")
         m = re.search(r"released on (\w+ \d{1,2}(, \d{4})?)", av, re.I)
         if m:
-            return {"status": "pre", "ships_text": m.group(1), "ships_date": None, "price": price, "evidence": av, "how": "rule",
+            try:   # 12-04: an undated record ("no date given") lost Amazon's own release date
+                sd = dt.datetime.strptime(m.group(1), "%B %d, %Y").date().isoformat()
+            except ValueError:
+                sd = None
+            return {"status": "pre", "ships_text": m.group(1), "ships_date": sd, "price": price, "evidence": av, "how": "rule",
                     "delivery": a.get("delivery")}
         if re.search(r"currently unavailable|out of stock|unavailable", av, re.I) or not a.get("cart"):
             x = {"status": "sold", "price": price, "evidence": av or "no Add to Cart button", "how": "rule"}
