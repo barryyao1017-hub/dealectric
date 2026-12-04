@@ -399,7 +399,7 @@ GAP_PAGES = [
 # from reviews that quote them (named in Sources). We don't test NAS units or chargers; every figure is the maker's.
 # ---------------- best-nas-for-unraid-truenas (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-nas-for-unraid-truenas',
- "question": 'G16 (UGREEN funnel: prebuilt NAS for Unraid / TrueNAS)',
+ "question": 'G470 (UGREEN funnel: prebuilt NAS for Unraid / TrueNAS)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'A',
  "searched_as": ['2026 best prebuilt NAS install Unraid TrueNAS UGREEN DXP4800 Plus Minisforum N5 Pro compatibility', '2026 best prebuilt NAS install Unraid TrueNAS UGREEN DXP4800 Plus Aoostar WTR Pro Minisforum N5 Pro compatibility', '2026 best prebuilt NAS install Unraid TrueNAS UGREEN DXP6800 Pro TerraMaster F4-424 Pro compatibility'],
@@ -417,7 +417,7 @@ GAP_PAGES = [
 
 # ---------------- best-4-bay-nas-10gbe-under-700 (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-4-bay-nas-10gbe-under-700',
- "question": 'G17 (UGREEN funnel: 4-bay NAS with built-in 10GbE under $700)',
+ "question": 'G471 (UGREEN funnel: 4-bay NAS with built-in 10GbE under $700)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'B',
  "searched_as": ['2026 4 bay NAS native 10GbE under $700 UGREEN DXP4800 Plus TerraMaster F4-424 Max QNAP TS-432X price', '4 bay NAS built in 10GbE 2026 under $700 UGREEN TerraMaster QNAP prices specifications', '2026 4 bay NAS built in 10GbE under $700 price UGREEN DXP4800 Plus TerraMaster F4-424 Max QNAP TS-432X', '2026 4 bay NAS built in 10GbE UGREEN DXP4800 Plus TerraMaster F4-424 Max QNAP TS-432X price specifications', '2026 4 bay NAS built in 10GbE under $700 UGREEN DXP4800 Plus TerraMaster F4-424 Max prices', '2026 4 bay NAS built in 10GbE under $700 UGREEN DXP4800 Plus TerraMaster F4-424 Max price specs'],
@@ -435,7 +435,7 @@ GAP_PAGES = [
 
 # ---------------- usb-c-charger-two-laptops-100w (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'usb-c-charger-two-laptops-100w',
- "question": 'G18 (UGREEN funnel: charger for two laptops at 100 W each)',
+ "question": 'G472 (UGREEN funnel: charger for two laptops at 100 W each)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'B',
  "searched_as": ['200W USB C charger dual 100W simultaneous ports official Anker Ugreen Satechi 2026', 'USB C charger 2 ports 100W 100W simultaneously 240W 300W Anker Ugreen Satechi power distribution', 'dual USB C 100W each simultaneously charger 200W Anker Prime Ugreen Nexode Satechi port distribution', 'USB C charger simultaneous 100W 100W two USB C ports power distribution official specifications', 'USB C charger simultaneous 100W 100W two ports official specifications Anker Prime 250W UGREEN Nexode 300W Satechi 200W', 'USB C charger simultaneous two ports 100W 100W 200W Satechi 200W Ugreen 300W Anker Prime 250W power distribution'],
@@ -5902,7 +5902,7 @@ GAP_PAGES = [
 # ---------------- G314: best-240v-portable-power-station (gap mining daily) ----------------
 # ---------------- best-240v-portable-power-station (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-240v-portable-power-station',
- "question": 'G314 (brand page for Mango Power: 240v portable power station)',
+ "question": 'G473 (brand page for Mango Power: 240v portable power station)',
  "method": 'ab-2026-11', "all_links": True, "keep_pick": True,
  "angle": 'A',
  "searched_as": ['Anker F3800 single unit 120 240V split phase EcoFlow Delta Pro Ultra Jackery Explorer 5000 Plus Bluetti Apex 300 specs 240V outlet', 'portable power station single unit 240V output F3800 Delta Pro Ultra Jackery Explorer 5000 Plus Bluetti Apex 300 specifications', 'single unit 240V split phase power station Anker F3800 EcoFlow Delta Pro Ultra Jackery Explorer 5000 Plus Bluetti Apex 300 specifications'],
@@ -5921,7 +5921,7 @@ GAP_PAGES = [
 # ---------------- G315: best-iphone-17-case-with-card-holder (gap mining daily) ----------------
 # ---------------- best-iphone-17-case-with-card-holder (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-iphone-17-case-with-card-holder',
- "question": 'G315 (brand page for Smartish: iphone 17 case with card holder)',
+ "question": 'G474 (brand page for Smartish: iphone 17 case with card holder)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'B',
  "searched_as": ['iPhone 17 wallet case cards remain inserted MagSafe wireless charging compatible 2026', 'iPhone 17 case built in card holder supports MagSafe wireless charging without removing cards 2026'],
@@ -5940,7 +5940,7 @@ GAP_PAGES = [
 # ---------------- G316: best-ev-charger-for-dryer-outlet (gap mining daily) ----------------
 # ---------------- best-ev-charger-for-dryer-outlet (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-ev-charger-for-dryer-outlet',
- "question": 'G316 (brand page for EVDANCE: ev charger for dryer outlet)',
+ "question": 'G475 (brand page for EVDANCE: ev charger for dryer outlet)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'D',
  "searched_as": ['Tesla mobile connector NEMA 14-30 adapter 24 amps official;J plus Booster 2 NEMA 14-30 UL listed 24A;dryer outlet EV charging safety receptacle continuous load', 'best UL listed portable EV charger NEMA 14-30 24 amp dryer outlet 2026 safety'],
@@ -5959,7 +5959,7 @@ GAP_PAGES = [
 # ---------------- G317: best-4-channel-dash-cam (gap mining daily) ----------------
 # ---------------- best-4-channel-dash-cam (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-4-channel-dash-cam',
- "question": 'G317 (brand page for Vantrue: best 4 channel dash cam)',
+ "question": 'G476 (brand page for Vantrue: best 4 channel dash cam)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'A',
  "searched_as": ['best true 4 channel dash cam front rear left right side cameras 2026 reviews', 'best true four channel dash camera front rear left right side exterior coverage 2026 Vantrue N5 alternatives'],
@@ -5978,7 +5978,7 @@ GAP_PAGES = [
 # ---------------- G318: best-cheap-tig-welder (gap mining daily) ----------------
 # ---------------- best-cheap-tig-welder (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-cheap-tig-welder',
- "question": 'G318 (brand page for ARCCAPTAIN: best cheap tig welder)',
+ "question": 'G477 (brand page for ARCCAPTAIN: best cheap tig welder)',
  "method": 'ab-2026-11', "all_links": True,
  "angle": 'C',
  "searched_as": ['best budget AC DC TIG welder beginner aluminum steel 2026 PrimeWeld TIG225X Yeswelder Eastwood price warranty', 'best budget AC DC TIG welders beginner aluminum steel 2026 PrimeWeld YESWELDER Eastwood comparison'],
@@ -6378,9 +6378,9 @@ GAP_PAGES = [
  "published": '2026-11-17',
  "checked": '2026-11-17',
  "updated": '2026-11-17'},
-# ---------------- G335: power-station-that-starts-the-biggest-appliances-for-its-size (research method ab-2026-11, 2026-11-17) ----------------
+# ---------------- G478: power-station-that-starts-the-biggest-appliances-for-its-size (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'power-station-that-starts-the-biggest-appliances-for-its-size',
- "question": 'G335 (gap mining daily 2026-11-17, research method ab-2026-11: which power station can start the biggest appliances for its size)',
+ "question": 'G478 (gap mining daily 2026-11-17, research method ab-2026-11: which power station can start the biggest appliances for its size)',
  "run": 'open2-1117',
  "buy_by_name": True,
  "method": 'ab-2026-11',
@@ -6399,9 +6399,9 @@ GAP_PAGES = [
  "updated": '2026-11-17',
  "all_links": True},
 
-# ---------------- G336: solar-generators-released-in-2026-worth-buying (research method ab-2026-11, 2026-11-17) ----------------
+# ---------------- G479: solar-generators-released-in-2026-worth-buying (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'solar-generators-released-in-2026-worth-buying',
- "question": 'G336 (gap mining daily 2026-11-17, research method ab-2026-11: which solar generators that came out in 2026 are worth buying over older models)',
+ "question": 'G479 (gap mining daily 2026-11-17, research method ab-2026-11: which solar generators that came out in 2026 are worth buying over older models)',
  "run": 'open2-1117',
  "buy_by_name": True,
  "method": 'ab-2026-11',
@@ -6979,9 +6979,9 @@ GAP_PAGES = [
  "updated": '2026-12-01',
  "all_links": True},
 
-# ---------------- G363: best-1000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
+# ---------------- G480: best-1000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-1000-watt-solar-generator-with-solar-panels-included',
- "question": 'G363 (gap mining daily 2026-11-18, research method ab-2026-11: best 1000 watt solar generator with solar panels included)',
+ "question": 'G480 (gap mining daily 2026-11-18, research method ab-2026-11: best 1000 watt solar generator with solar panels included)',
  "run": 'kits-1117',
  "method": 'ab-2026-11',
  "angle": 'B',
@@ -7099,9 +7099,9 @@ GAP_PAGES = [
  "updated": '2026-12-01',
  "all_links": True},
 
-# ---------------- G364: best-laptop-screen-extender (research method ab-2026-11, 2026-11-18) ----------------
+# ---------------- G481: best-laptop-screen-extender (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender',
- "question": 'G364 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender)',
+ "question": 'G481 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender)',
  "run": 'monitors-1118',
  "buy_by_name": True,
  "method": 'ab-2026-11',
@@ -7120,9 +7120,9 @@ GAP_PAGES = [
  "updated": '2026-12-01',
  "all_links": True},
 
-# ---------------- G365: best-laptop-screen-extender-under-300 (research method ab-2026-11, 2026-11-18) ----------------
+# ---------------- G482: best-laptop-screen-extender-under-300 (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender-under-300',
- "question": 'G365 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender under $300)',
+ "question": 'G482 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender under $300)',
  "run": 'monitors-1118',
  "buy_by_name": True,
  "method": 'ab-2026-11',
@@ -7141,9 +7141,9 @@ GAP_PAGES = [
  "updated": '2026-12-01',
  "all_links": True},
 
-# ---------------- G366: best-laptop-screen-extender-for-16-inch-laptop (research method ab-2026-11, 2026-11-18) ----------------
+# ---------------- G483: best-laptop-screen-extender-for-16-inch-laptop (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender-for-16-inch-laptop',
- "question": 'G366 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender for a 16 inch laptop)',
+ "question": 'G483 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender for a 16 inch laptop)',
  "run": 'monitors-1118',
  "buy_by_name": True,
  "method": 'ab-2026-11',
@@ -7162,9 +7162,9 @@ GAP_PAGES = [
  "updated": '2026-11-18',
  "all_links": True},
 
-# ---------------- G367: best-triple-laptop-screen-extender-under-400 (research method ab-2026-11, 2026-11-18) ----------------
+# ---------------- G484: best-triple-laptop-screen-extender-under-400 (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-triple-laptop-screen-extender-under-400',
- "question": 'G367 (gap mining daily 2026-11-18, research method ab-2026-11: best triple laptop screen extender under $400)',
+ "question": 'G484 (gap mining daily 2026-11-18, research method ab-2026-11: best triple laptop screen extender under $400)',
  "run": 'monitors-1118',
  "buy_by_name": True,
  "method": 'ab-2026-11',
@@ -7183,9 +7183,9 @@ GAP_PAGES = [
  "updated": '2026-12-01',
  "all_links": True},
 
-# ---------------- G368: best-laptop-screen-extender-for-17-inch-laptop (research method ab-2026-11, 2026-11-18) ----------------
+# ---------------- G485: best-laptop-screen-extender-for-17-inch-laptop (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender-for-17-inch-laptop',
- "question": 'G368 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender for a 17 inch laptop)',
+ "question": 'G485 (gap mining daily 2026-11-18, research method ab-2026-11: best laptop screen extender for a 17 inch laptop)',
  "run": 'monitors-1118',
  "buy_by_name": True,
  "method": 'ab-2026-11',

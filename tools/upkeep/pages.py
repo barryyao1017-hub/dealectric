@@ -74,7 +74,10 @@ on the page that the change says was refused. Rules:
   for the maker's combo or bundle price; if one is lower, lead with it and give the separate sum beside it.
 - A sum of several units of one product (batteries, panels) uses the store's multi-pack price and any spend-threshold
   gift the store shows, when they make it lower; say which.
-- Never type an Amazon price into prose: write {{price:slug}} (the build fills Amazon's latest read with its date).
+- On a comparison page (src/gaps.py, src/compare.py) never type an Amazon price into prose: write {{price:slug}} (the build
+  fills Amazon's latest read with its date). In a product record (src/products.py) the build fills no tokens: write
+  the figure with its read date ("$833.15 on Amazon, read 2026-12-04") and never a {{price:...}} token (12-04: nine
+  record pages showed the raw token and tools/docsguard.py refused the commit).
 - Never restate the table's read dates in prose ("Prices are from the stores on <date>, except ..."): say "on the dates shown
   in the table". Scope "only" and "none" claims to this page unless the whole store was searched.
 - After any edit, reread the short answer, the header pick and every pointer ("above", "below", "in the table", "we don't
