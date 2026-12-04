@@ -1752,6 +1752,16 @@ def buy_inline(slug):
 
 
 
+_BUY_CTX = ""
+SHIP_SAID = re.compile(r"pre-order|preorder|ships|shipping|dispatch|in stock|arriv|deliver", re.I)
+
+
+def ship_note(p):
+    """stock_note for a {buy:} in prose, unless the row or paragraph around it already gives the ship time (audit 12-04 r6:
+    the R2500 V2 offered under $600 with no word of its pre-order; the note must not repeat a typed ship line)."""
+    return "" if not in_stock(p) or SHIP_SAID.search(_BUY_CTX) else stock_note(p)
+
+
 def sub_buy(text, render):
     """Replace every {buy:slug} with render(slug), naming the product first when the prose before the placeholder does not
     (12-04 sweep: "the {buy:qidi-box} already includes the kit" came out as "the $228: <link> already includes", with
@@ -1759,6 +1769,11 @@ def sub_buy(text, render):
     import re as _re
     def one(m):
         p = BY_SLUG[m.group(1)]
+        global _BUY_CTX   # the row or paragraph around the token, so a renderer can skip what the prose already says
+        bef, aft = text[max(0, m.start() - 600): m.start()], text[m.end(): m.end() + 600]
+        cut = max(bef.rfind(x) for x in ("<tr", "<p>", "<p ", "<li"))
+        ends = [i for i in (aft.find(x) for x in ("</tr>", "</p>", "</li>")) if i >= 0]
+        _BUY_CTX = _re.sub(r"<[^>]+>", " ", (bef[cut:] if cut >= 0 else bef[-250:]) + " " + (aft[:min(ends)] if ends else aft[:250]))
         out = render(m.group(1))
         if out == m.group(0) or buy_named_before(text[:m.start()], p):
             return out
@@ -2382,7 +2397,8 @@ def _pilot_fill(text):
         p = BY_SLUG[slug]
         lo = link_offer(p)
         link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
-        return f"{money(p['price'])} on {store_host(p)}, {html.escape(lo[0])}: {link}" if lo and not is_amazon(p) else "{buy:" + slug + "}"
+        sn = ship_note(p)
+        return f"{money(p['price'])} on {store_host(p)}{sn}, {html.escape(lo[0])}: {link}" if lo and not is_amazon(p) else "{buy:" + slug + "}"
     return sub_buy(text, one).replace(" after the code", " through the link")
 
 
@@ -2397,7 +2413,8 @@ def fill_v2(text):
         if not in_stock(p) and not amazon_lead(p):   # 2026-12-03: no "through this link" price for a product the store has sold out
             return f"{money(p['price'])}, sold out on {store_host(p)} when read on {stock_date(p)}: {link}"
         lo = link_offer(p)
-        ours = f"{money(p['price'])} on {store_host(p)}, {html.escape(lo[0])}: {link}" if lo else f"{money(p['price'])}: {link}"
+        sn = ship_note(p)   # audit 12-04 r6: a pre-order or weeks-out ship time was dropped in prose
+        ours = f"{money(p['price'])} on {store_host(p)}{sn}, {html.escape(lo[0])}: {link}" if lo else f"{money(p['price'])}{sn}: {link}"
         al = amazon_lead(p)
         if al:   # DLC-320: Amazon first while it is the cheaper seller we can link
             return (f'{html.escape(amazon_lead_text(p))}: <a href="{al["url"]}" rel="sponsored nofollow noopener">{al["url"]}</a>; '

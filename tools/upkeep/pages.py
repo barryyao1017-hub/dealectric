@@ -93,6 +93,9 @@ on the page that the change says was refused. Rules:
 - A row's link goes to the store whose price the row quotes.
 - When an Amazon listing opens another product, say once what it opens (product, ASIN, price, seller); never also "sold out" or "the buy link shows current stock".
 - A table row's model cell names the brand.
+- A typed ship notice ("pre-order, ships by …") for a product with no record goes stale within days: reread its store page and fix it in every place `tools/storecheck/typedships.py` lists.
+- "Closest", "cheapest" or "only" is checked against every record in the class, not just this page's rows.
+- A price after our code says "through our link" next to the store price.
 - "Other sellers from $X" is the lowest new offer on the listing, imports included, unless the sentence names what it leaves out ("US sellers from $X").
 - Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
   {{price:slug}} token: the token already writes it, so the cell would say it twice.
