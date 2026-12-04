@@ -1637,6 +1637,52 @@ def code_last_date(c):
     return max((t["date"] for t in c["tests"]), default=COUPONS["checked"])
 
 
+# Cart test log on the brand code pages (DLC-255, 2026-12-04): the tests themselves, not only their date. Each store's
+# cart also gets a made-up control code (tools/codesweep.py CONTROL) when it is new and every 30 days after; the date
+# it was last refused is in growth/storecheck/stores.json, written by the daily store check.
+CONTROL_CODE = "ZZNOTACODE7Q"
+_STORES_F = os.path.join(os.path.dirname(__file__), "..", "growth", "storecheck", "stores.json")
+STORE_CFG = json.load(open(_STORES_F)) if os.path.exists(_STORES_F) else {}
+
+
+def control_refused(prods):
+    """Latest date any of these products' stores refused the made-up control code, or None."""
+    hosts = {urlsplit(p["url"]).netloc.lower().removeprefix("www.") for p in prods if p.get("url")}
+    dates = [v.get("control_rejected") for h, v in STORE_CFG.items() if h.lower().removeprefix("www.") in hosts]
+    return max((d for d in dates if d), default=None)
+
+
+def test_log(brand, live, prods, limit=12):
+    """Table of the latest cart test of each live code on each product, newest first."""
+    latest = {}
+    for c in live:
+        for t in c["tests"]:
+            if t["product"] not in BY_SLUG:
+                continue
+            k = (c["code"], t["product"])
+            if k not in latest or t["date"] > latest[k][1]["date"]:
+                latest[k] = (c, t)
+    rows = sorted(latest.values(), key=lambda x: (x[1]["date"], x[1]["discount"]), reverse=True)[:limit]
+    if not rows:
+        return ""
+    b = html.escape(brand)
+    tr = ""
+    for c, t in rows:
+        qty = f'{t["qty"]} × ' if t.get("qty", 1) > 1 else ""
+        paid = t.get("paid_total")
+        if paid is None:
+            paid = t["subtotal"] - t["discount"]
+        ok = t["discount"] > 0
+        tr += (f'<tr><td>{t["date"]}</td><td>{qty}{html.escape(short_name(BY_SLUG[t["product"]]))}</td><td><code>{html.escape(c["code"])}</code></td>'
+               f'<td>{money(t["subtotal"])}</td><td>{money(t["discount"]) if ok else "refused"}</td><td>{money(paid) if ok else "–"}</td></tr>')
+    ctl = control_refused(prods)
+    ctl_line = (f" On {ctl} {b}'s cart refused our made-up control code <code>{CONTROL_CODE}</code>, so a discount in this log is the code's own, "
+                f"not a cart that takes any text." if ctl else "")
+    return (f'<h2>{b} cart test log</h2><p class="small">The latest test of each code on each product, newest first: what {b}\'s own US store cart showed '
+            f'before the code, what the code took off, and the total after it. No order is placed.{ctl_line}</p>'
+            f'<div class="scroll"><table><tr><th>Tested</th><th>Product</th><th>Code</th><th>Cart before the code</th><th>Code took off</th><th>Total after</th></tr>{tr}</table></div>')
+
+
 def brand_codes_page(brand):
     live = live_codes(brand)
     rejected = [c for c in COUPONS["codes"] if c["brand"] == brand and c["result"] == "rejected"]
@@ -1698,6 +1744,7 @@ def brand_codes_page(brand):
 <p class="lead">{lead}</p>
 {bf_brand_block(brand)}
 {table}
+{test_log(brand, live, prods) if live else ''}
 <h2>{b} products on {SITE['brand']}: code, saving, price after the code, buy link</h2>
 {codes_small}
 <div class="scroll"><table><tr><th>Product</th><th>Price</th><th>Code</th><th>Saves</th><th>After code</th><th>Tested</th><th>Buy link</th></tr>{prow}</table></div>
