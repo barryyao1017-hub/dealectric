@@ -435,7 +435,9 @@ def cmd_settle(argv: list[str]) -> int:
     for s, st in statuses.items():   # audit 12-04: Amazon listings that open another product (classify.amazon_identity)
         if st.get("identity"):
             flags.append(f"{s}: IDENTITY {st['identity']}. Nothing was recorded from this read. If it is another product, mark the "
-                         f"record sold out with tools/setfact.py and say which product the listing opens now; if it is ours, add amz_title_ok")
+                         f"record sold out with tools/setfact.py and set amz_redirect on it to what the listing opens now (\"the Elite 30 mini "
+                         f"station alone (B0HMJ527CS, $249.99, sold by Bluetti), with no solar panel\"), so its page says that once instead of "
+                         f"\"unavailable\" + \"sold out\" + \"no new unit\" (pattern 52); if it is ours, add amz_title_ok")
     for s, r in reads.items():
         if r.get("listing") or "missing" in str(r.get("variant_how") or ""):
             flags.append(f"{s}: {r.get('listing') or r.get('variant_how')} at {r.get('url')} (moved or delisted? find the product's new URL or retire the record)")

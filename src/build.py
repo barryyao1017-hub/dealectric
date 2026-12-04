@@ -1235,9 +1235,10 @@ def offer_block(p, net, prog, url):
         opens = (f"opens the {html.escape(short_name(p))} listing on Amazon.com at no extra cost." if in_stock(p) else
                  # 12-04 sweep: a sold-out listing Amazon now forwards to a sibling (the Elite 30 mini kit opened the
                  # station alone) must not be promised as "the kit listing"
-                 f"opens Amazon.com at this product's listing address, at no extra cost; when we checked on {stock_date(p)} "
-                 f"Amazon had no new unit of it for sale there{' from Amazon.com' if p.get('amz_others_from') else ''}, "
-                 f"and Amazon may show a related listing instead.")
+                 ("opens that Amazon listing address at no extra cost (what it opens is said just above)." if p.get("amz_redirect") else
+                  f"opens Amazon.com at this product's listing address, at no extra cost; when we checked on {stock_date(p)} "
+                  f"Amazon had no new unit of it for sale there{' from Amazon.com' if p.get('amz_others_from') else ''}, "
+                  f"and Amazon may show a related listing instead."))
     else:
         opens = f"opens {b}'s official US store at no extra cost."
     was = f' <span class="small">(list {money(p["list_price"])})</span>' if p.get("list_price") else ""
@@ -1249,6 +1250,9 @@ def offer_block(p, net, prog, url):
     if not in_stock(p) and is_amazon(p) and p.get("amz_others_from"):
         sold_out = (f"<p><strong>Not sold by Amazon.com</strong> when we checked on {stock_date(p)}; other sellers on Amazon had "
                     f"new units from {money(p['amz_others_from'])}" + (f"; {html.escape(p['amz_others_note'])}" if p.get("amz_others_note") else "") + ". The buy link shows the current offers.</p>")
+    if not in_stock(p) and is_amazon(p) and p.get("amz_redirect"):   # audit 12-04 r6: one status, saying what the listing opens
+        sold_out = (f"<p><strong>Not available on Amazon as listed:</strong> when we checked on {stock_date(p)}, its listing "
+                    f"opened {html.escape(p['amz_redirect'])}.</p>")
     if preorder(p):
         sold_out = (f"<p><strong>Ships in weeks:</strong> when we checked on {verified_on(p)}, {b}'s US store said {html.escape(lead(p))}.</p>" if lead(p)
                     else f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>")
@@ -1289,9 +1293,10 @@ def offer_block(p, net, prog, url):
         # only when Amazon itself has it: a sold-out or third-party-only listing is not "sold on Amazon.com" (12-04 sweep)
         head = (f'<h2 style="margin-top:0">Sold on Amazon.com, no code needed</h2>' if in_stock(p) and not p.get("amz_others_from")
                 else f'<h2 style="margin-top:0">On Amazon, not sold by Amazon.com today</h2>' if p.get("amz_others_from")
+                else f'<h2 style="margin-top:0">Its Amazon listing now opens another offer</h2>' if p.get("amz_redirect")
                 else f'<h2 style="margin-top:0">Unavailable on Amazon when last checked</h2>')
         lines = (f'<p><strong>Price:</strong> ' + (f'{amz_price_text(p["asin"])}; Amazon\'s price can change, and the Amazon page has the current one. '
-                                                  if amz_price(p["asin"]) else 'on the Amazon page. ') +
+                                                  if amz_price(p["asin"]) else 'none for this offer; the listing now opens another one (below). ' if p.get("amz_redirect") and not in_stock(p) else 'on the Amazon page. ') +
                  f'Specs below were verified on {b}\'s site {verified_on(p)}.</p>'
                  + (f'<p><strong>Discount code:</strong> none on Amazon. {SITE["brand"]}\'s {b} code{"s" if len(live_codes(p["brand"])) > 1 else ""} work{"" if len(live_codes(p["brand"])) > 1 else "s"} only at {b}\'s own store; any Amazon coupon shows on the Amazon page itself.</p>'
                     if live_codes(p["brand"]) else

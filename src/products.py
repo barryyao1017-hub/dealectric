@@ -13222,7 +13222,7 @@ PRODUCTS = [
  "model": 'Elite 30 mini + 100W',
  "url": 'https://www.amazon.com/dp/B0HMKR7119',
  "price": None,
- "asin": 'B0HMKR7119',
+ "asin": 'B0HMKR7119', "amz_redirect": 'the Elite 30 mini station alone (B0HMJ527CS, $249.99, sold by Bluetti), with no solar panel',
  "in_stock": False,
  "verified": '2026-12-03',
  "specs": [('Battery', '288 Wh LiFePO4; 6,000+ cycles (BLUETTI)'), ('AC output', '300 W; 600 W Power Lifting (BLUETTI)'), ('Ports', '7, incl. built-in retractable 140 W USB-C cable (BLUETTI); 2 AC outlets (Amazon listing)'), ('Panel', '1× BLUETTI 100 W folding panel (included per Amazon listing)'), ('Solar input', '100 W max, 12–28 V, 8 A, XT60 (BLUETTI FAQ, from our record; not on the page text read today)'), ('Solar recharge with this kit', "As little as 3.5 h in ideal conditions (BLUETTI's Amazon listing)"), ('UPS', 'Under 10 ms (BLUETTI)'), ('Weight', '7.3 lb / 3.3 kg station (BLUETTI)')],

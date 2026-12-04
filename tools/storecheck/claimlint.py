@@ -12,7 +12,7 @@ It reads docs/<page>.html (build first) and src/ records; it changes nothing.
 
     python3.12 tools/storecheck/claimlint.py [--pages slug,slug | --file pages.txt | --today-changed] [--days 14] [--json]
 
-Each finding: page, kind (stock / price / preorder / stale / unnamed / relative / pick / double), the sentence, and what the record says.
+Each finding: page, kind (stock / price / preorder / stale / unnamed / relative / pick / double / seller), the sentence, and what the record says.
 """
 from __future__ import annotations
 
@@ -226,6 +226,43 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
             if toks and not any(re.search(r"(?<![A-Za-z0-9])" + re.escape(t) + r"(?![A-Za-z0-9])", am.group(1), re.I) for t in toks):
                 out.append({"page": page, "kind": "pick", "product": "-", "says": "Pick: " + pm.group(1)[:120],
                             "record": "the short answer never names the header's pick: " + am.group(1)[:160]})
+    out += seller_mismatch(pages)
+    return out
+
+
+STORE = re.compile(r"(?:\bat|\bon|\bfrom) ((?:[A-Z][\w&'.-]*)(?: [A-Z][\w&'.-]*){0,3})(?:'s)? (?:US |online )?(?:store|cart|shop|site)\b"
+                   r"|\(((?:[A-Z][\w&'.-]*)(?: [A-Z][\w&'.-]*){0,3}),? (?:read |)20\d\d-")
+
+
+def seller_mismatch(pages: list[str]) -> list[dict]:
+    """A row whose price cell names one store while its link goes to another (audit 12-04 r6: RV Upgrade Store cart
+    prices on rows linking powerwatchdog.com/shop). Names a store only by its own words; "maker" and "Amazon" rows
+    linked to the maker's site or Amazon pass."""
+    import gaps as G
+    from urllib.parse import urlparse
+    norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    out = []
+    want = set(pages)
+    for g in getattr(G, "GAP_PAGES", []):
+        if g.get("slug") not in want:
+            continue
+        for r in g.get("rows", []):
+            url = r.get("url") or ""
+            if not url or not r.get("cells"):
+                continue
+            host = urlparse(url).netloc.lower()
+            core = norm(re.sub(r"^(www|us|store|shop|ca|eu)\.", "", host).rsplit(".", 1)[0])
+            cell = " ".join(str(v) for v in r["cells"].values() if "$" in str(v))
+            for m in STORE.finditer(cell):
+                name = (m.group(1) or m.group(2) or "").strip()
+                n = norm(re.sub(r"'s$|\b(US|Store|Shop|Official)\b", "", name))
+                if not n or len(n) < 3 or n in {"maker", "brand", "amazon", "walmart"} and n in core:
+                    continue
+                if n in {"maker", "brand"} or (r.get("seller") and (n in norm(r["seller"]) or norm(r["seller"]) in n)) or n in core or core in n or norm(r.get("brand", "")) in n and norm(r.get("brand", "")) and norm(r.get("brand", ""))[:5] in core:
+                    continue
+                out.append({"page": g["slug"], "kind": "seller", "product": r.get("model", "-")[:60], "says": cell[:300],
+                            "record": f"price names {name!r} but the row links {host}: link the store whose price it quotes"})
+                break
     return out
 
 

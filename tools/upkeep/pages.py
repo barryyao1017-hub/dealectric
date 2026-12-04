@@ -90,6 +90,10 @@ on the page that the change says was refused. Rules:
   product's price says "last listed".
 - A free gift or included part that ships later belongs in the ship notice.
 - A typed sale price in a row with no record is not re-read by the daily check: reread it whenever the page is open.
+- A row's link goes to the store whose price the row quotes.
+- When an Amazon listing opens another product, say once what it opens (product, ASIN, price, seller); never also "sold out" or "the buy link shows current stock".
+- A table row's model cell names the brand.
+- "Other sellers from $X" is the lowest new offer on the listing, imports included, unless the sentence names what it leaves out ("US sellers from $X").
 - Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
   {{price:slug}} token: the token already writes it, so the cell would say it twice.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one
