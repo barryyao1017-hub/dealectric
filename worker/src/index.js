@@ -744,7 +744,9 @@ const HOSTING_ASNS = new Set([132203, 45090, 14618, 16509, 16276, 14061, 24940, 
 const VPN_ASNS = new Set([9009, 212238, 3257, 21859, 46635]);
 // A search engine shows the store page a /go/ link redirects to, never the /go/ URL, so a /go/ click "from" a search
 // results page is a forged referrer (2026-11-02..09: a Windows Chrome 131 agent from GB, ES, US and HostRoyale).
-const SEARCH_REFERRER = /^https?:\/\/([a-z0-9-]+\.)*(google|bing|duckduckgo|yahoo|yandex|baidu)\.[a-z.]+\/?$/i;
+// Only the engines' own search hosts: mail.google.com is a person opening a link they emailed themselves (DLC-376: a
+// 3DMakerpro buyer's click on 11-27 was stored as a bot under the old any-subdomain pattern).
+const SEARCH_REFERRER = /^https?:\/\/(www\.|search\.|[a-z]{2}\.search\.)?(google|bing|duckduckgo|yahoo|yandex|baidu)\.[a-z.]+\/?$/i;
 const AGENT_TAGS = new Set(["muse", "chatgpt-agent", "signed-agent"]);
 // Affiliate-network and brand dashboards (2026-11-12): a page or /go/ link opened from one of them is a program manager
 // reviewing the site after our application (9 of 25 browser visits on 11-12 came from ui.awin.com, app.awin.com and

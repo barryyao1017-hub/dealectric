@@ -291,6 +291,27 @@ def variant_of(url: str) -> int | None:
     return int(v) if v.isdigit() else None
 
 
+_CART_VARIANT: dict | None = None
+
+
+def record_variant(slug: str | None) -> int | None:
+    """The record's cart_variant, for a record whose URL names no ?variant= (DLC-319, 2026-12-04: 153 records name
+    their variant only there, so their cart test added the listing's first available variant, sometimes another product
+    or size, as the read step already avoided via upkeep/read.py)."""
+    global _CART_VARIANT
+    if not slug:
+        return None
+    if _CART_VARIANT is None:
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+            import products  # noqa: PLC0415
+            _CART_VARIANT = {p["slug"]: p["cart_variant"] for p in products.PRODUCTS if str(p.get("cart_variant", "")).isdigit()}
+        except Exception:  # noqa: BLE001
+            _CART_VARIANT = {}
+    v = _CART_VARIANT.get(slug)
+    return int(v) if v is not None else None
+
+
 # ---------------------------------------------------------------- one check
 
 def cart_answer(cart: dict, code: str, product: str, available) -> dict:
@@ -419,7 +440,8 @@ def sweep(checks: list[dict], out: Path, control: "bool | set[str]" = True) -> l
     by_store: dict[str, list[dict]] = {}
     for ch in checks:
         origin, host, handle = store_of(ch["url"])
-        by_store.setdefault(origin, []).append({**ch, "host": host, "handle": handle, "variant": variant_of(ch["url"])})
+        by_store.setdefault(origin, []).append({**ch, "host": host, "handle": handle,
+                                                "variant": variant_of(ch["url"]) or record_variant(ch.get("slug"))})
     # the control code first on each store, on its first product (moved to another product if that one is sold out)
     queue: dict[str, list[dict]] = {}
     for origin, items in by_store.items():
