@@ -332,7 +332,15 @@ def status_text(d: Day) -> str:
             L.append(f"Kits: {s.get('n', 0)} re-tested" + (f"; did not pass: {', '.join(s['failed'])}" if s.get("failed") else "; all passed") + (f" ({s['error']})" if s.get("error") else "") + ".")
         elif k in ("links", "rowlinks"):
             L.append(f"{label}: {s.get('line') or 'check failed: ' + str(s.get('error'))}")
-            L += [f"  - {f}" for f in (s.get("findings") or [])[:40]]
+            fs = s.get("findings") or []
+            if k == "rowlinks":   # every shopper-facing flag in full; moved links (still the right product) last
+                fs = sorted(fs, key=lambda f: f.startswith("moved"))
+                L += [f"  - {f}" for f in fs if not f.startswith("moved")]
+                mv = [f for f in fs if f.startswith("moved")]
+                if mv:
+                    L.append(f"  - {len(mv)} moved (right product, new URL): see growth/codes/{d.codes_day}-rowlinks.json")
+            else:
+                L += [f"  - {f}" for f in fs[:40]]
         else:
             L.append(f"{label}: {s.get('line')} (exit {s.get('rc')})")
     se = d.state.get("settle")
