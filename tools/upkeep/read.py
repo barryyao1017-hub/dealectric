@@ -83,9 +83,28 @@ JS_AMAZON = r"""(()=>{const q=s=>{const e=document.querySelector(s);return e?e.i
   others:q('#buybox-see-all-buying-choices')||q('#olpLinkWidget_feature_div')||q('#aod-offer-list')||((document.body.innerText.match(/[^\n]*\d+ (new )?offers?[^\n]*|New \(\d+\) from[^\n]*/i)||[])[0])||null})})()"""
 
 
+# Stores whose storefront does not serve Shopify's /products/<handle>.js (growth/storecheck/stores.json, 2026-12-04):
+# `product_json_host` names the host that does (a headless front on Shopify: store.creality.com ->
+# crealityusa.myshopify.com, fetched from the store's own tab, which that host allows); `product_json: false` marks a
+# store read as rendered text: not Shopify at all (WooCommerce, custom), or a headless front whose backend .js does not
+# carry the price the page sells at (Soundcore, Anker SOLIX). Before this the store check flagged 33 live products a day
+# as "no product data".
+STORES_CFG = ROOT / "growth" / "storecheck" / "stores.json"
+try:
+    _STORES = json.loads(STORES_CFG.read_text())
+except (OSError, ValueError):
+    _STORES = {}
+
+
+def _store(url: str) -> dict:
+    return _STORES.get(urllib.parse.urlsplit(url or "").netloc, {})
+
+
 def kind(p: dict) -> str:
     if str(p.get("program", "")).startswith("amazon"):
         return "amazon"
+    if _store(p.get("url")).get("product_json") is False:
+        return "other"
     return "shopify" if "/products/" in (p.get("url") or "") else "other"
 
 
@@ -107,10 +126,12 @@ def read_shopify(t, p: dict) -> dict:
     u = urllib.parse.urlsplit(p["url"])
     base = f"{u.scheme}://{u.netloc}{u.path}"
     want = urllib.parse.parse_qs(u.query).get("variant", [""])[0] or p.get("cart_variant")
+    jh = _store(p["url"]).get("product_json_host")
+    js_url = f"https://{jh}{u.path.rstrip('/')}.js" if jh else f"{base.rstrip('/')}.js"
     out: dict = {}
     t.call("Page.navigate", url=base)
     settle(t, need=300, cap=15)
-    t.eval(f"window.__pj=null;fetch('{base.rstrip('/')}.js').then(r=>r.ok?r.json():null).then(j=>window.__pj=JSON.stringify(j)).catch(e=>window.__pj='null')")
+    t.eval(f"window.__pj=null;fetch('{js_url}').then(r=>r.ok?r.json():null).then(j=>window.__pj=JSON.stringify(j)).catch(e=>window.__pj='null')")
     d = None
     for _ in range(12):
         time.sleep(1)
