@@ -42,8 +42,10 @@ JS_READ = r"""(()=>{
     if (e) { price = e.textContent.trim(); break; } }
   const av = document.querySelector('#availability');
   const title = document.querySelector('#productTitle');
+  const asinEl = document.querySelector('#ASIN, input[name="ASIN"]');
+  const m = location.pathname.match(/\/dp\/([A-Z0-9]{10})/);
   return {price, avail: av ? av.innerText.trim().slice(0, 120) : null, title: title ? title.innerText.trim().slice(0, 120) : null,
-          captcha, ready: document.readyState};
+          captcha, ready: document.readyState, landed: (asinEl && asinEl.value) || (m && m[1]) || null};
 })()"""
 
 
@@ -92,6 +94,7 @@ def main(argv: list[str]) -> int:
     asins = argv or all_asins()
     prev = json.loads(OUT.read_text()) if OUT.exists() else {"asins": {}}
     got, miss, blocked = 0, [], 0
+    redirected: list[str] = []
     tab = codesweep.Tab("about:blank")
     try:
         for i, a in enumerate(asins):
@@ -108,6 +111,13 @@ def main(argv: list[str]) -> int:
             if r.get("captcha"):
                 blocked += 1
             price = parse_price(r.get("price"))
+            if price and r.get("landed") and r["landed"] != a:
+                # 2026-12-03: Amazon sends a listing it no longer sells to a sibling (B0HMKR7119, the Elite 30 mini kit,
+                # opened the station alone; B0GQGZ5J8N, a DELTA Pro Ultra X bundle, opened the Smart Home Panel 2). That
+                # price is another product's: record none, and list the ASIN so its page rows and records get a look.
+                print(f"{a}: Amazon redirected to {r['landed']} ({(r.get('title') or '')[:60]!r}); no price recorded", flush=True)
+                redirected.append(a)
+                price = None
             now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             if price:
                 av = (r.get("avail") or "").lower()
@@ -128,7 +138,8 @@ def main(argv: list[str]) -> int:
     finally:
         tab.close()
     OUT.write_text(json.dumps(prev, indent=1, sort_keys=True) + "\n")
-    print(f"prices {got}/{len(asins)}; no price {len(miss)}; captcha {blocked}", flush=True)
+    print(f"prices {got}/{len(asins)}; no price {len(miss)}; captcha {blocked}"
+          + (f"; redirected to another product: {' '.join(redirected)}" if redirected else ""), flush=True)
     return 0
 
 

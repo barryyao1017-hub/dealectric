@@ -257,7 +257,7 @@ def landing(p):
         return "store"
     if best_offer(p)[0] and urlsplit(p["url"]).netloc in (DISCOUNT_LINK_HOSTS | set(COUPON_PARAM_HOSTS)):
         return "applied"
-    return "checkout" if p.get("cart_variant") else "store"
+    return "checkout" if p.get("cart_variant") and in_stock(p) else "store"   # a sold-out cart link only errors
 
 
 def buy_url(p):
@@ -293,6 +293,12 @@ AMAZON_PRICE = "price on the Amazon page"   # shown for an Amazon listing whose 
 # tools/amzprice.py (run by the daily sweep) into src/amazon_prices.json; an ASIN missing there shows AMAZON_PRICE.
 _AMZ_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "amazon_prices.json")
 AMZ_PRICES = json.load(open(_AMZ_FILE, encoding="utf-8"))["asins"] if os.path.exists(_AMZ_FILE) else {}
+
+
+def amz_row_price(p):
+    """The price cell for an Amazon record: Amazon's dated price, or that the listing was unavailable when read
+    (2026-12-03: sold-out listings showed "price on the Amazon page" beside a Buy button)."""
+    return amz_price_text(p["asin"]) if in_stock(p) else f"unavailable on Amazon (read {stock_date(p)})"
 
 
 def amz_price(asin):
@@ -1188,11 +1194,12 @@ def offer_block(p, net, prog, url):
         opens = f"opens {b}'s official US store at no extra cost."
     was = f' <span class="small">(list {money(p["list_price"])})</span>' if p.get("list_price") else ""
     alt = sold_out_alt(p)
-    sold_out = ("" if in_stock(p) else f"<p><strong>Sold out</strong> on {b}'s US store when we checked on {stock_date(p)}; "
+    where_sold = "this Amazon listing" if is_amazon(p) else f"{b}'s US store"
+    sold_out = ("" if in_stock(p) else f"<p><strong>Sold out</strong> on {where_sold} when we checked on {stock_date(p)}; "
                 + (f"until it is back, the buy link opens the {html.escape(title_name(alt))} instead.</p>" if alt
                    else "the buy link shows current stock.</p>"))
     if preorder(p):
-        sold_out = f"<p><strong>Pre-order</strong> on {b}'s US store when we checked on {verified_on(p)}: {b} dispatches from {html.escape(p['preorder'])}.</p>"
+        sold_out = f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>"
     others = codes_for(p)[1:]
     if c:
         exp = f' Expires {c["expires"]}.' if c.get("expires") else ""
@@ -1395,6 +1402,10 @@ def product_page(p):
     elif c and buy_compare(p):   # DLC-241/243 pilot: answer "where to buy <model>", with no code text to relay
         title = f"Where to buy the {title_name(p)}: {money(bc_after(p, after))} with the discount applied"
         desc = f"{re.split(r'\s*\(', short_name(p))[0]}: {buy_compare(p)}. Buy: {url}"
+    elif not in_stock(p) and not is_amazon(p):   # 2026-12-03: a sold-out product's title and summary no longer sell it "with code"
+        title = f"{title_name(p)}: sold out at {p['brand']}"
+        desc = (f"{short_name(p)}: sold out at {p['brand']}'s official US store when read on {stock_date(p)}"
+                + (f" ({money(p['price'])} when listed)" if p["price"] is not None else "") + f". Store page: {url}")
     elif c:
         e = code_end(p)
         title = f"{title_name(p)}: {money(after)} with code {c['code']}" + (f" (ends {short_date(e[0])})" if e else "")   # DLC-32: the test date is in the description
@@ -1633,7 +1644,7 @@ def compare_row(c, r):
                 f'Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>')
         if c.get("ai_note") and os.path.exists(os.path.join(IMG_SRC, f"{p['slug']}-square.png")):
             name = (f'<img class="thumb" src="/img/{p["slug"]}-square.png" width="72" height="72" alt="{html.escape(short_name(p))}">' + name)
-        price = amz_price_text(p["asin"]) if is_amazon(p) else money(p["price"]) + stock_note(p)
+        price = amz_row_price(p) if is_amazon(p) else money(p["price"]) + stock_note(p)
         bc = gap_compare(c, p) if c.get("buy_compare") else None
         lo = link_offer(p) if c.get("buy_compare") and c0 and applied_by_link(p, c0) and not bc else None
         deal = (f'<strong>{money(after0)} through this link</strong>, discount applied in {html.escape(p["brand"])}\'s cart; '
@@ -1659,6 +1670,8 @@ def buy_inline(slug):
     c, s, after, date = best_offer(p)
     code = (f', {code_word(c, False)} <strong>{html.escape(c["code"])}</strong> saves {money(s)}'
             + (", pre-applied by the link" if applied_by_link(p, c) else "") if c else "")
+    if is_amazon(p) and not in_stock(p):
+        return f'unavailable on Amazon when read on {stock_date(p)}; listing: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
     if is_amazon(p):
         return f'{amz_price_text(p["asin"])}; buy on Amazon: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
     return (f'{money(p["price"])}{stock_note(p)}; buy: '
@@ -1915,8 +1928,9 @@ def link_offer(p):
 def checkable_offer(p, short=False):
     """Bluetti-four run (11-15, DLC-281 test): the saving as text a reader can check beside the buy link: the price
     through the link, the code, the amount saved and the date of the cart test on this exact product, and who sells
-    it. None when there is no code, no test on this product (a borrowed test), or the record is an Amazon listing."""
-    if is_amazon(p):
+    it. None when there is no code, no test on this product (a borrowed test), the record is an Amazon listing, or it is
+    sold out (2026-12-03: a sold-out Apex 300 showed a "with code" price no cart had tested at that price)."""
+    if is_amazon(p) or not in_stock(p):
         return None
     cd, sv, after, date = best_offer(p)
     if not cd or not date or borrowed_test(p, cd) or sv <= 0:
@@ -1973,15 +1987,15 @@ def compare_row_v2(c, r):
             name += (f'<br><span class="small">{a}Buy from {html.escape(p["brand"])}</a>: {money(p["price"])} on {store_host(p)}, '
                      f'{html.escape(co)}</span>')
         if is_amazon(p) and c.get("buy_by_name"):   # bluetti-four run: the Amazon link beside the name, with Amazon's dated price
-            name += f'<br><span class="small">{a}Buy on Amazon</a>: {amz_price_text(p["asin"])}</span>'
+            name += f'<br><span class="small">{a}Buy on Amazon</a>: {amz_row_price(p)}</span>'
         if is_amazon(p):
-            price, buy = amz_price_text(p["asin"]), f'{a}Buy on Amazon</a>'
+            price, buy = amz_row_price(p), f'{a}{"Buy on Amazon" if in_stock(p) else "Amazon listing"}</a>'
         else:
             dn = deal_note(p)
             price = (money(p["price"]) + stock_note(p) + (f'<br><span class="small">{html.escape(dn.lstrip(", "))}</span>' if dn else "")
                      + f' <span class="small">on {store_host(p)}, {verified_on(p)}</span>')
             cd, sv, after, date = best_offer(p)
-            lo = link_offer(p)
+            lo = link_offer(p) if in_stock(p) else None   # a sold-out product shows no "through this link" price
             bc = gap_compare(c, p) if c.get("buy_compare") and c.get("all_links") else None
             if bc:   # DLC-208 third A push, Barry 11-13 form: our price as the lowest of the sellers checked that day
                 lp, _, tdate, head, sellers = lowest_parts(p)
@@ -2143,7 +2157,8 @@ def pick_line(c):
         if is_amazon(p):
             if pc:
                 return f' · {label}: {name}: {html.escape(pc)}: {link}'
-            return f' · {label}: {name}, {amz_price_text(p["asin"])}, buy on Amazon: {link}'
+            return (f' · {label}: {name}, {amz_price_text(p["asin"])}, buy on Amazon: {link}' if in_stock(p)
+                    else f' · {label}: {name}, unavailable on Amazon when read on {stock_date(p)}')
         al = amazon_lead(p)
         if al:   # DLC-320: the cheaper seller we can link leads the line; the store through our link is the second option
             alink = f'<a href="{al["url"]}" rel="sponsored nofollow noopener">{al["url"]}</a>'
@@ -2151,7 +2166,7 @@ def pick_line(c):
             line = f' · {label}: {name}: {html.escape(amazon_lead_text(p))}: {alink}'
             second = (f'. {html.escape(second_offer_text(p))}: {link}' if in_stock(p) else f'. {html.escape(second_offer_text(p))}')
             return line + second if len(re.sub(r"<[^>]+>", "", line + second)) <= room else line
-        lo = link_offer(p)
+        lo = link_offer(p) if in_stock(p) else None
         bc = gap_compare(c, p) if c.get("buy_compare") else None
         if pc:
             forms = [html.escape(pc), html.escape(price_check(p, short=True)), html.escape(price_check(p, short=True).split(";")[0])]
@@ -2201,7 +2216,8 @@ def pick_line(c):
     if c.get("keep_pick") and first.get("url"):   # accuracy first (Barry 11-12): the seller's own page
         u = html.escape(first["url"])
         seller = html.escape(first["seller"]) if first.get("seller") else html.escape(first["brand"]) + "'s site"   # a dealer's page when it beats the maker (11-27: DJI at Micro-Tools)
-        line = (f' · Pick: {html.escape(first["brand"] + " " + first["model"])}, on {seller}: '
+        sn = f', {html.escape(first["stock_note"])}' if first.get("stock_note") else ""   # a sold-out keep_pick row says so in the pick line
+        line = (f' · Pick: {html.escape(first["brand"] + " " + first["model"])}{sn}, on {seller}: '
                 f'<a href="{u}" rel="nofollow noopener">{u}</a>')
         if c.get("buy_by_name"):   # open2 run: the pick has no link of ours, so name the best row we do link, as other pages do
             nxt = next((r for r in c["rows"][1:] if r.get("slug")), None)
@@ -2243,7 +2259,9 @@ def fill_v2(text):
         p = BY_SLUG[m.group(1)]
         link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
         if is_amazon(p):
-            return f"buy on Amazon: {link}"
+            return f"buy on Amazon: {link}" if in_stock(p) else f"unavailable on Amazon when read on {stock_date(p)}: {link}"
+        if not in_stock(p) and not amazon_lead(p):   # 2026-12-03: no "through this link" price for a product the store has sold out
+            return f"{money(p['price'])}, sold out on {store_host(p)} when read on {stock_date(p)}: {link}"
         lo = link_offer(p)
         ours = f"{money(p['price'])} on {store_host(p)}, {html.escape(lo[0])}: {link}" if lo else f"{money(p['price'])}: {link}"
         al = amazon_lead(p)
