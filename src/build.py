@@ -245,7 +245,9 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        # so its records keep the cart_variant checkout landing.
                        "fosiaudio.com", "giraffetools.com", "vividstormscreen.com",
                        # www.iaohi.com checked 2026-12-01 the same way (it redirects to iaohi.com, awc and the cookie kept)
-                       "www.iaohi.com"}
+                       "www.iaohi.com",
+                       # checked 2026-12-04 the same way (inbox run): redodopower.com with AW8, store.3dmakerpro.com with ECTRIC15
+                       "www.redodopower.com", "store.3dmakerpro.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
