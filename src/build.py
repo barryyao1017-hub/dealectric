@@ -301,8 +301,13 @@ def amz_gone(p, when="read"):
     o = p.get("amz_others_from")
     d = stock_date(p)
     if o:
-        return (f"not sold by Amazon itself ({when} {d}); other sellers on Amazon had new units from {money(o)}"
-                if when == "read" else f"not sold by Amazon itself when read on {d}; other sellers had new units from {money(o)}")
+        n = f"; {p['amz_others_note']}" if p.get("amz_others_note") else ""   # a cheaper offer that arrives months later (audit 12-04)
+        return (f"not sold by Amazon.com ({when} {d}); other sellers on Amazon had new units from {money(o)}{n}"
+                if when == "read" else f"not sold by Amazon.com when read on {d}; other sellers had new units from {money(o)}{n}")
+    r = p.get("amz_redirect")   # audit 12-04: the listing now opens another product; say what, not just "unavailable"
+    if r:
+        return (f"its Amazon listing now opens {r} ({when} {d})" if when == "read"
+                else f"its Amazon listing opened {r} when read on {d}")
     return f"unavailable on Amazon ({when} {d})" if when == "read" else f"unavailable on Amazon when read on {d}"
 
 
@@ -727,7 +732,7 @@ def alt_text(p):
     status = a["status"]
     if p.get("amz_others_from") and re.fullmatch(r"(sold out|unavailable)( on amazon)?", status.strip().lower()):
         # 12-04 sweep: "Checked Dec 3: sold out" sat under DS425+/DS925+ rows whose listing had new units from other sellers
-        status = f"not sold by Amazon itself (other sellers from {money(p['amz_others_from'])})"
+        status = f"not sold by Amazon.com (other sellers from {money(p['amz_others_from'])}" + (f"; {p['amz_others_note']}" if p.get("amz_others_note") else "") + ")"
     return (f"Checked {_md(a['checked'])}: {status}. Close match that {ships}: {a.get('name') or title_name(q)}, "
             f"{a['reason']}, {price} → ")
 
@@ -1230,7 +1235,7 @@ def offer_block(p, net, prog, url):
                  # 12-04 sweep: a sold-out listing Amazon now forwards to a sibling (the Elite 30 mini kit opened the
                  # station alone) must not be promised as "the kit listing"
                  f"opens Amazon.com at this product's listing address, at no extra cost; when we checked on {stock_date(p)} "
-                 f"Amazon had no new unit of it for sale there{' from Amazon itself' if p.get('amz_others_from') else ''}, "
+                 f"Amazon had no new unit of it for sale there{' from Amazon.com' if p.get('amz_others_from') else ''}, "
                  f"and Amazon may show a related listing instead.")
     else:
         opens = f"opens {b}'s official US store at no extra cost."
@@ -1241,8 +1246,8 @@ def offer_block(p, net, prog, url):
                 + (f"until it is back, the buy link opens the {html.escape(title_name(alt))} instead.</p>" if alt
                    else "the buy link shows current stock.</p>"))
     if not in_stock(p) and is_amazon(p) and p.get("amz_others_from"):
-        sold_out = (f"<p><strong>Not sold by Amazon itself</strong> when we checked on {stock_date(p)}; other sellers on Amazon had "
-                    f"new units from {money(p['amz_others_from'])}. The buy link shows the current offers.</p>")
+        sold_out = (f"<p><strong>Not sold by Amazon.com</strong> when we checked on {stock_date(p)}; other sellers on Amazon had "
+                    f"new units from {money(p['amz_others_from'])}" + (f"; {html.escape(p['amz_others_note'])}" if p.get("amz_others_note") else "") + ". The buy link shows the current offers.</p>")
     if preorder(p):
         sold_out = (f"<p><strong>Ships in weeks:</strong> when we checked on {verified_on(p)}, {b}'s US store said {html.escape(lead(p))}.</p>" if lead(p)
                     else f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>")
@@ -1282,7 +1287,7 @@ def offer_block(p, net, prog, url):
     elif is_amazon(p):
         # only when Amazon itself has it: a sold-out or third-party-only listing is not "sold on Amazon.com" (12-04 sweep)
         head = (f'<h2 style="margin-top:0">Sold on Amazon.com, no code needed</h2>' if in_stock(p) and not p.get("amz_others_from")
-                else f'<h2 style="margin-top:0">On Amazon, not sold by Amazon itself today</h2>' if p.get("amz_others_from")
+                else f'<h2 style="margin-top:0">On Amazon, not sold by Amazon.com today</h2>' if p.get("amz_others_from")
                 else f'<h2 style="margin-top:0">Unavailable on Amazon when last checked</h2>')
         lines = (f'<p><strong>Price:</strong> ' + (f'{amz_price_text(p["asin"])}; Amazon\'s price can change, and the Amazon page has the current one. '
                                                   if amz_price(p["asin"]) else 'on the Amazon page. ') +
@@ -1535,7 +1540,12 @@ def guide_deal_line(slug):
 
 
 def full_name(p):
-    return p["name"] if p["name"].lower().startswith(p["brand"].lower()) else p["brand"] + " " + p["name"]
+    if p["name"].lower().startswith(p["brand"].lower()):
+        return p["name"]
+    head, _, last = p["brand"].rpartition(" ")   # "TP-Link Tapo" + "Tapo P400M …" was "TP-Link Tapo Tapo P400M" (audit 12-04)
+    if head and p["name"].lower().startswith(last.lower() + " "):
+        return head + " " + p["name"]
+    return p["brand"] + " " + p["name"]
 
 
 def product_index_html():
@@ -2945,8 +2955,7 @@ def bf_rows(prods, day=None):
 
 def bf_name(p):
     """'ALLPOWERS R2500 V2 Portable Power Station' (brand first, no spec list)."""
-    n = title_name(p)
-    return n if n.lower().startswith(p["brand"].lower()) else f"{p['brand']} {n}"
+    return full_name({**p, "name": title_name(p)})
 
 
 def bf_pct(x):

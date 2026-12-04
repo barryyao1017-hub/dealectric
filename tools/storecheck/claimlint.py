@@ -12,7 +12,7 @@ It reads docs/<page>.html (build first) and src/ records; it changes nothing.
 
     python3.12 tools/storecheck/claimlint.py [--pages slug,slug | --file pages.txt | --today-changed] [--days 14] [--json]
 
-Each finding: page, kind (stock / price / preorder / stale / unnamed / relative / pick), the sentence, and what the record says.
+Each finding: page, kind (stock / price / preorder / stale / unnamed / relative / pick / double), the sentence, and what the record says.
 """
 from __future__ import annotations
 
@@ -189,6 +189,16 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
                 if (today - d).days > 3:
                     out.append({"page": page, "kind": "relative", "product": "-", "says": sent[:300],
                                 "record": f"a wait counted from {d}, {(today - d).days} days ago: count from today or give the store's date"})
+            # the same Amazon status said twice in one cell or sentence, with the same figure (audit 12-04: a typed
+            # "not sold by Amazon.com (read …; other sellers from $517.49)" left in front of a {buy:} token that now
+            # writes the same status itself)
+            for cell in sent.split(" | "):
+                figs = [re.search(r"\$[\d,.]+\d", cell[m.end(): m.end() + 90]) for m in re.finditer(
+                    r"not sold by Amazon\.com|unavailable on Amazon|sold out on Amazon", cell, re.I)]
+                figs = [f.group(0) for f in figs if f]
+                if len(figs) != len(set(figs)):
+                    out.append({"page": page, "kind": "double", "product": "-", "says": cell[:300],
+                                "record": "the same Amazon status twice: drop the typed one and let the {buy:}/{price:} token say it"})
         # the header's "Pick:" must be the product the short answer recommends (audit 12-04: Pick Kasa EP40 over a
         # short answer that picks the Hughes PWD30EPOW)
         full = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", f.read_text())))

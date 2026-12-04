@@ -277,7 +277,7 @@ PRODUCTS = [
  "caveats": ["Slow recharge: about 8 hours from the wall.", "Solar input is 5–24 V, so typical 100 W+ folding panels (Voc 20–45 V, including the ALLPOWERS SP037) are too high-voltage; use a 12 V-class panel.", "Not airline-legal (300 Wh)."]},
 
 # ---------------- BLUETTI (Awin 59271 for US store) ----------------
-{"slug": "bluetti-elite-200-v2", "alt": {'slug': 'growatt-infinity-2000-pro', 'checked': '2026-12-03', 'status': 'ships early January', 'reason': '2,048 Wh LiFePO4 and 2,400 W, close to 2,074 Wh and 2,600 W', 'note': "$799 vs $854.05 with code DEALECTRIC (-6%). Amazon's Elite 200 V2 delivers Jan 14."},  "brand": "BLUETTI", "program": "awin:bluetti_us", "cart_variant": 46252054544603, "category": "power-station",
+{"slug": "bluetti-elite-200-v2", "alt": {'slug': 'growatt-infinity-2000-pro', 'checked': '2026-12-03', 'status': 'ships early January', 'reason': '2,048 Wh LiFePO4 and 2,400 W, close to 2,073.6 Wh and 2,600 W', 'note': "$799 vs $854.05 with code DEALECTRIC (-6%). Amazon's Elite 200 V2 delivers Jan 14."},  "brand": "BLUETTI", "program": "awin:bluetti_us", "cart_variant": 46252054544603, "category": "power-station",
  "newer": ("bluetti-apex-200", "BLUETTI's newer 2.5 kWh station (on sale since 2026-11-04) costs $244.95 more at $1,099 (launch price to Nov 18) than the Elite 200 V2's $854.05 with code DEALECTRIC "
            "and adds what the Elite 200 V2 lacks: expansion batteries up to 33 kWh, a TT-30 RV outlet and 3,200 W."),
  "name": "BLUETTI Elite 200 V2 Portable Power Station", "model": "Elite 200 V2",
@@ -4217,7 +4217,7 @@ PRODUCTS = [
  "name": 'Synology DiskStation DS925+ 4-Bay NAS, AMD Ryzen V1500B, 4 GB DDR4 ECC',
  "model": 'DS925+',
  "url": 'https://www.amazon.com/dp/B0F43SZHWV',
- "price": None, "in_stock": False, "amz_others_from": 899.99, "amz_others_date": '2026-12-03',
+ "price": None, "in_stock": False, "amz_others_from": 899.99, "amz_others_date": '2026-12-03', "amz_others_note": 'an import sold by Amazon Germany at $891.98 delivers in April–June 2027',
  "verified": '2026-12-03',
  "specs": [('CPU', 'AMD Ryzen V1500B, 4 cores / 8 threads, 2.2 GHz'), ('Memory', '4 GB DDR4 ECC, 32 GB maximum (16 GB × 2)'), ('USB', '2× USB 3.2 Gen 1'), ('Virtualization', 'Virtual Machine Manager, 8 recommended VM instances, USB 2.0/3.0 passthrough')],
  "warranty": '3 years (Synology)',
@@ -5332,7 +5332,7 @@ PRODUCTS = [
  "name": 'Anker SOLIX E10 (2× Power Module + 4× B6000 Battery) + Power Dock, 24.6 kWh, 15.36 kW rated / 20 kW turbo, 120/240 V',
  "model": 'Anker SOLIX E10 2× Power Module + 4× Battery + Power Dock',
  "url": 'https://www.ankersolix.com/products/e10-b?o_c=&s_main=B17E114D&varId=61010492555594',
- "price": 13798.0, "preorder": 'mid-January 2027 outside California and Texas (in CA/TX the system ships now and the Power Dock follows in early January)',
+ "price": 13798.0, "preorder": 'mid-January 2027 outside California and Texas (in CA/TX the system ships now and the Power Dock follows in early January)', "lead": 'Anker ships the system now in California and Texas (the Power Dock follows in early January) and in mid-January elsewhere',
  "verified": '2026-12-03',
  "specs": [('Rated output', '7,680 W (32 A) per power module, 15,360 W for two; 120/240 VAC split phase'), ('Turbo output', '10,000 W per power module for 90 minutes (with 2+ batteries); 20 kW for this bundle'), ('Capacity', '4 × 6,144 Wh B6000 = 24.576 kWh; up to 5 batteries per power module, 90 kWh max with 3 modules on one Power Dock'), ('Switchover', 'Power Dock: 200 A max grid and subpanel connection, ≤20 ms switchover'), ('Cycle life', '80% capacity after 4,000 cycles'), ('Weight', 'Power module 60.6 lb; B6000 battery 130 lb')],
  "warranty": '5 years (power module and battery module)',
@@ -6029,7 +6029,7 @@ PRODUCTS = [
 {"slug": 'fossibot-f2400-2048wh',
  "brand": 'FOSSiBOT',
  "program": 'amazon:us',
- "asin": 'B0H4W51ZMH',
+ "asin": 'B0H4W51ZMH', "amz_redirect": 'a pink F2400 sold by a third party (HK Hongli Tech) at $2,999',
  "category": 'power-station',
  "name": 'FOSSiBOT F2400 Portable Power Station, 2,048 Wh LiFePO4, 2,400 W',
  "model": 'F2400',

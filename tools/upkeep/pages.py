@@ -57,7 +57,7 @@ on the page that the change says was refused. Rules:
   and read date. Search for the old figure in every form ($879, $879.00, 879) and every range form (6–12, 6-12).
 - Quote the store's own shipping words. Say "pre-order" only when the store calls it one; a store that sells now and
   ships later says something like "orders ship within 7–13 weeks", and the page should say that.
-- An Amazon listing with no offer from Amazon itself but new units from other sellers is "not sold by Amazon itself;
+- An Amazon listing with no offer from Amazon itself but new units from other sellers is "not sold by Amazon.com;
   other sellers from $X", never "sold out".
 - Never write a sentence that points at something on the page ("shown under its row", "the alternative below") unless
   the page really shows it; when in doubt, name the product and give its {{buy:slug}} placeholder.
@@ -72,6 +72,11 @@ on the page that the change says was refused. Rules:
   today's date and say so.
 - When a sum adds a product and an add-on from the same maker ("Q2 + Box = $449 + $228"), check the records and the page
   for the maker's combo or bundle price; if one is lower, lead with it and give the separate sum beside it.
+- A sum of several units of one product (batteries, panels) uses the store's multi-pack price and any spend-threshold
+  gift the store shows, when they make it lower; say which.
+- Never type an Amazon price into prose: write {{price:slug}} (the build fills Amazon's latest read with its date).
+- Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
+  {{price:slug}} token: the token already writes it, so the cell would say it twice.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one
   the kit's date.
 - If nothing on the page depends on the changes, return no edits.
