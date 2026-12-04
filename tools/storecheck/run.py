@@ -218,6 +218,22 @@ def do_kits(d: Day) -> None:
     log(f"kits: {len(res)} re-tested, {len(d.state['steps']['kits']['failed'])} did not pass")
 
 
+def do_rowlinks(d: Day) -> None:
+    """Links typed into table rows with no product record (rowlinks.py); after the Amazon read, whose titles it uses."""
+    out = ROOT / "growth" / "codes" / f"{d.codes_day}-rowlinks.json"
+    r = sh([sys.executable, "tools/storecheck/rowlinks.py", "--date", d.codes_day], timeout=90 * 60)
+    step = {"rc": r.returncode, "at": time.strftime("%H:%M")}
+    try:
+        data = json.loads(out.read_text())
+        step.update(line=data["summary_line"], findings=[f"{f['verdict']} {f.get('url') or 'amazon ' + f['asin']} [{f['name']}] "
+                                                         f"{f['detail']} (pages: {', '.join(f['pages'][:3])})"[:300] for f in data.get("findings", [])])
+    except Exception as e:  # noqa: BLE001
+        step["error"] = f"{type(e).__name__}: {e}; {(r.stderr or r.stdout)[-300:]}"
+    d.state["steps"]["rowlinks"] = step
+    d.save()
+    log(step.get("line") or f"row links: check failed ({step.get('error')})")
+
+
 def do_links(d: Day) -> None:
     out = ROOT / "growth" / "codes" / f"{d.codes_day}-links.json"
     r = sh([sys.executable, "tools/linkcheck.py", "--date", d.codes_day], timeout=20 * 60)
@@ -262,6 +278,8 @@ def cmd_check(argv: list[str]) -> int:
         do_kits(d)
     if "links" not in skip:
         do_links(d)
+        if not d.state.get("selection"):
+            do_rowlinks(d)
     d.state["checked"] = time.strftime("%Y-%m-%d %H:%M")
     d.save()
     print(status_text(d), flush=True)
@@ -306,14 +324,14 @@ def status_text(d: Day) -> str:
         L.append("  Refused on every product answered (strike candidates; `retest` each before deciding): " + ", ".join(v["all_refused"]))
     if v["bad_stores"]:
         L.append("  CONTROL CODE ACCEPTED (this store's answers prove nothing today and are dropped): " + ", ".join(v["bad_stores"]))
-    for k, label in (("amazon", "Amazon prices"), ("kits", "Kits"), ("links", "Links")):
+    for k, label in (("amazon", "Amazon prices"), ("kits", "Kits"), ("links", "Links"), ("rowlinks", "Row links")):
         s = st.get(k)
         if not s:
             L.append(f"{label}: not run.")
         elif k == "kits":
             L.append(f"Kits: {s.get('n', 0)} re-tested" + (f"; did not pass: {', '.join(s['failed'])}" if s.get("failed") else "; all passed") + (f" ({s['error']})" if s.get("error") else "") + ".")
-        elif k == "links":
-            L.append(f"Links: {s.get('line') or 'check failed: ' + str(s.get('error'))}")
+        elif k in ("links", "rowlinks"):
+            L.append(f"{label}: {s.get('line') or 'check failed: ' + str(s.get('error'))}")
             L += [f"  - {f}" for f in (s.get("findings") or [])[:40]]
         else:
             L.append(f"{label}: {s.get('line')} (exit {s.get('rc')})")

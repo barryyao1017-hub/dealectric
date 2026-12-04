@@ -122,7 +122,8 @@ def main(argv: list[str]) -> int:
             if price:
                 av = (r.get("avail") or "").lower()
                 prev["asins"][a] = {"price": price, "at": now,
-                                    "in_stock": not any(w in av for w in ("unavailable", "out of stock"))}
+                                    "in_stock": not any(w in av for w in ("unavailable", "out of stock")),
+                                    "title": (r.get("title") or "")[:120]}   # rowlinks.py checks a typed row's model against it
                 rel = re.search(r"released on ([A-Z][a-z]+ \d{1,2}, \d{4})", r.get("avail") or "")
                 if rel:   # a pre-order listing: Amazon's own release date, shown beside the price (DLC-320)
                     prev["asins"][a]["preorder"] = rel.group(1)

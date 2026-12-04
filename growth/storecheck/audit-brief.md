@@ -11,6 +11,7 @@ Check only against the live stores. Do not read git history, src/, growth/ or an
    - stock / shipping: in stock, sold out, unavailable, pre-order, ships by/in/now, delivery windows.
    - code: a discount code, its saving and after-code price.
    - structure: a sentence that points at something on the page ("shown under its row", "the alternative below") must be true on the page.
+   - link: every buy link and every product-name link in the tables, and each link in the short answer and prose that names a product. It must land on the product it is attached to (same model and configuration as the row or sentence names), on the store it names, on a US page where that product can be ordered or where the page itself says it cannot. How to follow each kind without creating traffic is in "Links" below. Count each distinct link once per page.
    Skip specs, review quotes and test results.
 2. Read the exact seller page for each claim and record the current value. Traps:
    - Amazon can redirect a listing to a sibling product (another colour, a bundle, a different item): compare the landed product title and ASIN with the product the claim names.
@@ -46,8 +47,13 @@ Test each distinct code once on one product it is claimed for, without buying: <
   Never call Page.bringToFront, never /json/new, never Claude in Chrome or computer-use tools, never another Chrome or port. One tab at a time; close every tab you open. Other agents use the same Chrome at the same time: leave tabs you did not open alone.
 - Don't log in anywhere; change nothing on the site or in the repo; write only your output file.
 
-## Links
-Never open a dealectric.com/go/... link (it logs a click). To learn where a /go/ link leads, read https://dealectric.com/offers.json (each offer's "url" and "target"), then read that target store page directly.
+## Links (never create traffic that looks like a shopper's)
+- Read dealectric.com itself only with curl (or WebFetch), whose user agent the site counts as a bot. Never open a dealectric.com page in the agent's Chrome or any browser.
+- A /go/ link (https://dealectric.com/go/<slug>): never open it in a browser and never follow its redirect (that is a click, and the affiliate network would count one too). Ask for the redirect alone, as the bot the site leaves out of every count:
+  `curl -s -o /dev/null -A 'Mozilla/5.0 (compatible; dealectric-linkcheck-bot/1.0)' -w '%{http_code} %{redirect_url}\n' https://dealectric.com/go/<slug>`
+  It should answer 302. The Location is a network link (awin1.com … ued=<store URL>, tkqlhce.com/anrdoezrs.net … url=<store URL>, click.linksynergy.com … murl=<store URL>) or a store URL with a clickref parameter. Never open the Location. Take the store URL out of it (URL-decode the parameter; for a direct store URL drop clickref and the other query parameters), check that it is the product's offer.merchant_url in https://dealectric.com/offers.json (products[].id = <slug>), then read that store page directly. A 404, a 200, or a store URL for another product is "wrong".
+- An Amazon link (amazon.com/dp/<ASIN>?tag=…): open https://www.amazon.com/dp/<ASIN> WITHOUT the tag (a tagged visit counts as an Associates click). Compare the landed ASIN and title with the product the row names.
+- Any other link (a maker's own page typed into a table row): open it directly. A store home, collection or search page, a not-found page, or another model is "wrong"; the right product on a different store than the one whose price the row quotes is "internally inconsistent".
 
 ## Output
 Write your results to {AUDIT_DIR}/aK-results.md, where aK is the name of your page list (a1.txt → a1-results.md); keep scratch files under {AUDIT_DIR}/aK-work/. One section per page with a table of EVERY claim you checked (claim, where, store value, verdict), then the findings in detail. For each finding: the exact quoted text on the page (enough to find it with a text search), where it sits (header / table row / prose / sources / spec row), what the store shows now (value, seller, landed title, URL), read time UTC, and the corrected wording you would use.
