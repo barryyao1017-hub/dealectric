@@ -61,7 +61,7 @@ def caveat(p: dict, s: dict, today: str) -> str:
 def _set(block: str, key: str, val) -> str:
     pat = re.compile(r'"%s": (\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\]|\\.)*"|[-\d.]+|True|False|None)' % key)
     if val is None:
-        return re.sub(r', "%s": (\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\]|\\.)*"|[-\d.]+|True|False|None)' % key, "", block, count=1)
+        return re.sub(r',\s*"%s": (\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\]|\\.)*"|[-\d.]+|True|False|None)' % key, "", block, count=1)
     if pat.search(block):
         return pat.sub(lambda m: f'"{key}": {val!r}', block, count=1)
     return re.sub(r'("price": (?:[-\d.]+|None))', lambda m: m.group(1) + f', "{key}": {val!r}', block, count=1)
