@@ -231,7 +231,11 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
 
 
 STORE = re.compile(r"(?:\bat|\bon|\bfrom) ((?:[A-Z][\w&'.-]*)(?: [A-Z][\w&'.-]*){0,3})(?:'s)? (?:US |online )?(?:store|cart|shop|site)\b"
-                   r"|\(((?:[A-Z][\w&'.-]*)(?: [A-Z][\w&'.-]*){0,3}),? (?:read |)20\d\d-")
+                   r"|\(((?:[A-Z0-9][\w&'.-]*)(?: [A-Z][\w&'.-]*){0,3}),? (?:read |)20\d\d-")
+
+
+NONSTORE = {"soundguys", "energysage", "notebookcheck", "thechargeport", "engadget", "cleanenergyreviews", "rtings",
+            "outdoorgearlab", "thesolarlab", "dashcamtalk", "nascompares"}   # quoted list prices from reviews, not stores
 
 
 def seller_mismatch(pages: list[str]) -> list[dict]:
@@ -253,12 +257,22 @@ def seller_mismatch(pages: list[str]) -> list[dict]:
             host = urlparse(url).netloc.lower()
             core = norm(re.sub(r"^(www|us|store|shop|ca|eu)\.", "", host).rsplit(".", 1)[0])
             cell = " ".join(str(v) for v in r["cells"].values() if "$" in str(v))
+            # audit 12-04 r7: "$539.99 on Amazon for the N95 / 8 GB version" on a row linking terra-master.com, and "$639.00 on
+            # a second Amazon listing" on one linking qnap.com: an Amazon price needs the row's asin (its Buy on Amazon link)
+            if re.search(r"\$[\d,.]+[^.;]{0,60}\b(?:on|at) (?:a second )?Amazon\b|\bAmazon(?:\.com)?,? (?:20\d\d-|read|checked)", cell) \
+                    and not r.get("asin") and "amazon." not in host \
+                    and not (r.get("seller") and norm(r["seller"]) in norm(cell)):   # "$379.99 at Micro-Tools …; $469.99 on Amazon" on a Micro-Tools row
+                out.append({"page": g["slug"], "kind": "seller", "product": r.get("model", "-")[:60], "says": cell[:300],
+                            "record": f"an Amazon price on a row that links {host} and has no asin: add the listing's asin"})
+                continue
             for m in STORE.finditer(cell):
                 name = (m.group(1) or m.group(2) or "").strip()
                 n = norm(re.sub(r"'s$|\b(US|Store|Shop|Official)\b", "", name))
                 if not n or len(n) < 3 or n in {"maker", "brand", "amazon", "walmart"} and n in core:
                     continue
-                if n in {"maker", "brand"} or (r.get("seller") and (n in norm(r["seller"]) or norm(r["seller"]) in n)) or n in core or core in n or norm(r.get("brand", "")) in n and norm(r.get("brand", "")) and norm(r.get("brand", ""))[:5] in core:
+                if n == "amazon" and r.get("asin"):   # the row carries its Buy on Amazon link
+                    continue
+                if n in NONSTORE or n in {"maker", "brand"} or (r.get("seller") and (n in norm(r["seller"]) or norm(r["seller"]) in n)) or n in core or core in n or norm(r.get("brand", "")) in n and norm(r.get("brand", "")) and norm(r.get("brand", ""))[:5] in core:
                     continue
                 out.append({"page": g["slug"], "kind": "seller", "product": r.get("model", "-")[:60], "says": cell[:300],
                             "record": f"price names {name!r} but the row links {host}: link the store whose price it quotes"})

@@ -19,6 +19,17 @@ def check(root: str = ROOT) -> None:
     have = sum(len(fs) for _, _, fs in os.walk(docs))
     if have < len(tracked) - TOLERANCE:
         raise SystemExit(f"REFUSING TO COMMIT: docs/ holds {have} files but git tracks {len(tracked)} (tolerance {TOLERANCE}); looks truncated (DLC-149).")
+    # 12-04: a generator token the build did not resolve ({price:slug}, {amzp:slug} in record prose) would publish as text
+    import re
+    left = []
+    for name in os.listdir(docs):
+        if name.endswith(".html"):
+            with open(os.path.join(docs, name), encoding="utf-8") as fh:
+                if re.search(r"\{(?:price|after|buy|deal|amzp):[a-z0-9-]+\}", fh.read()):
+                    left.append(name)
+    if left:
+        raise SystemExit(f"REFUSING TO COMMIT: unresolved {{price:}}/{{buy:}}/{{after:}}/{{deal:}}/{{amzp:}} tokens in {left[:10]}: "
+                         "a token in record prose is not substituted; write the figure with its read date there.")
 
 
 if __name__ == "__main__":

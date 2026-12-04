@@ -1762,6 +1762,20 @@ def ship_note(p):
     return "" if not in_stock(p) or SHIP_SAID.search(_BUY_CTX) else stock_note(p)
 
 
+def row_link_label(r):
+    """The words on a table row's plain link: the maker's page only when the link is the maker's site (audit 12-04 r7:
+    "FranklinWH's page" opened a reseller, Self2Solar, and "Tesla's page" opened an EnergySage review)."""
+    from urllib.parse import urlparse
+    host = re.sub(r"^www\.", "", urlparse(r.get("url") or "").netloc.lower())
+    if r.get("seller"):
+        return r["seller"]
+    key = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    words = [key(w) for w in re.split(r"[\s/-]+", r.get("brand", "")) if len(key(w)) >= 3]
+    if any(w in key(host) for w in words):
+        return f"{r['brand']}'s page"
+    return host or f"{r['brand']}'s page"
+
+
 def sub_buy(text, render):
     """Replace every {buy:slug} with render(slug), naming the product first when the prose before the placeholder does not
     (12-04 sweep: "the {buy:qidi-box} already includes the kit" came out as "the $228: <link> already includes", with
@@ -1827,6 +1841,9 @@ def compare_fill(text):
     # 12-04 audit: a stock note inside a sum ("$949 (BLUETTI expects ... early January) ÷ 2,073.6") breaks the arithmetic;
     # in a calculation the price stands alone, and the product's stock is said where it is named
     in_sum = lambda m: bool(re.match(r"\s*[÷×+−=*/]", m.string[m.end():]) or re.search(r"[÷×+−=*/]\s*$", m.string[:m.start()]))
+    # {amzp:slug}: the Amazon price of a record that also has an asin (a maker-store record sold faster or cheaper on Amazon,
+    # audit 12-04 r7: the S2000 at $749.99 from AnkerDirect against $999.99 on Anker's store); {price:} stays the record's store price
+    text = re.sub(r"\{amzp:([a-z0-9-]+)\}", lambda m: (money(amz_price(BY_SLUG[m.group(1)]["asin"])[0]) if BY_SLUG[m.group(1)].get("asin") and amz_price(BY_SLUG[m.group(1)]["asin"]) else "Amazon's current price"), text)
     text = re.sub(r"\{price:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(BY_SLUG[m.group(1)]["price"]) + ("" if in_sum(m) else stock_note(BY_SLUG[m.group(1)])), text)
     text = re.sub(r"\{after:([a-z0-9-]+)\}", lambda m: amz_price_text(BY_SLUG[m.group(1)]["asin"]) if is_amazon(BY_SLUG[m.group(1)]) else money(best_offer(BY_SLUG[m.group(1)])[2] or BY_SLUG[m.group(1)]["price"]), text)
     return re.sub(r"\{deal:([a-z0-9-]+)\}", lambda m: compare_deal_line(m.group(1)), text)
@@ -2168,7 +2185,7 @@ def compare_row_v2(c, r):
             if c.get("buy_by_name"):   # bluetti-four run: the Amazon link beside the name, with Amazon's dated price
                 name += f'<br><span class="small">{buy}: {amz_price_text(r["asin"])}</span>'
         elif r.get("url") and c.get("all_links"):   # no program and no Amazon listing: the maker's own page, no commission
-            buy = f'<a href="{html.escape(r["url"])}" rel="nofollow noopener">{html.escape(r["brand"])}\'s page</a>'
+            buy = f'<a href="{html.escape(r["url"])}" rel="nofollow noopener">{html.escape(row_link_label(r), quote=False)}</a>'
     if r.get("note"):
         name += f'<br><span class="small">{r["note"]}</span>'
     return f"<tr><td>{name}</td>{cells}<td>{price}</td><td>{buy}</td></tr>" + alt_rows(c, r)
