@@ -25,7 +25,7 @@
 // no chat text, and recommend's free-text `situation` is dropped before logging (Anthropic directory policy 1E/1G). worker/README.md has the table and the test commands.
 
 const SITE = "https://dealectric.com";
-const VERSION = "2.0.0";
+const VERSION = "2.0.1";
 const PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
 const CACHE_MS = 5 * 60 * 1000;
 
@@ -486,13 +486,35 @@ const RUN = {
     const near = rows.filter((r) => r.missed.length === 1).sort(byPrice).slice(0, 3);
     const sit = new Set(words(args.situation).filter((w) => w.length >= 4));
     const want = new Set([...needs.map((n) => n.axis), ...(args.max_price ? ["price"] : [])]);
+    // Every product named gets a store link: the compared row's link, else the catalog's, else none (rare).
+    const rowByName = Object.fromEntries(rows.map((r) => [r.product.toLowerCase(), r]));
+    const linkFor = (name) => {
+      const r = rowByName[String(name || "").toLowerCase()];
+      if (r) return { link: r.link, affiliate_link: !!r.affiliate_link };
+      const p = findProduct(name, data);
+      if (p) { const s = summary(p, data); return { link: s.buy_link, affiliate_link: !!s.affiliate_link }; }
+      return {};
+    };
     const similar = (m.questions || []).map((q) => {
       const ax = Object.keys(q.axes || {}).filter((k) => want.has(k)).length * 2;
       const ws = words(`${q.question} ${q.why}`).filter((w) => sit.has(w)).length;
       return [ax + ws, q];
     }).filter(([sc]) => sc > 0).sort((a, b) => b[0] - a[0]).slice(0, 2)
-      .map(([, q]) => ({ question: q.question, picks: q.top3, page: q.page || undefined }));
-    const tidy = (r) => { const { id: _id, ...rest } = r; return Object.fromEntries(Object.entries(rest).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && !v.length))); };
+      .map(([, q]) => ({ question: q.question, picks: q.top3.map((t) => ({ ...t, ...linkFor(t.product) })), page: q.page || undefined }));
+    // Product and link first, so the link stays next to the name wherever the result is quoted.
+    const tidy = (r) => {
+      const { id: _id, product, link, ...rest } = r;
+      return Object.fromEntries(Object.entries({ product, link, ...rest }).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && !v.length)));
+    };
+    const line = (r, i) => {
+      const price = r.price !== null && r.price !== undefined
+        ? `$${r.price}${r.price_date ? ` (${r.price_source && r.price_source.startsWith("brand") ? "store price" : "price read"} ${r.price_date})` : ""}`
+        : "price not read";
+      const code = r.best_code ? `, code ${r.best_code.code} applied` : "";
+      const ship = r.ships_now === false ? `, ${r.stock_note ? r.stock_note.replace(/^Checked [^:]*:\s*/, "").replace(/\.$/, "") : "not shipping now"}` : "";
+      const miss = r.missed && r.missed.length ? `; misses ${r.missed.join(", ")}` : "";
+      return `${i + 1}. ${r.product}: ${price}${code}${ship}${miss}. ${r.affiliate_link ? "Store link (affiliate)" : "Store link"}: ${r.link || "none"}`;
+    };
     const shown = fits.slice(0, limit).map(tidy);
     const stated = needs.length || args.max_price || args.ships_now;
     const text = !stated
@@ -501,8 +523,10 @@ const RUN = {
       ? `${fits.length} of ${rows.length} ${m.name} compared in Dealectric's research (${m.built}) meet the stated needs; ${shown.length} shown, cheapest first. ` +
         `Prices marked "re-read daily" are today's store prices; others are dated research readings. Where a figure isn't published the need is listed as unknown.`
       : `None of the ${rows.length} ${m.name} compared meets every stated need. The closest misses and what they miss are below.`;
+    const listed = (shown.length ? `\n\nFits:\n${fits.slice(0, limit).map(line).join("\n")}` : "") +
+      (near.length ? `\n\nClosest misses:\n${near.map(line).join("\n")}` : "");
     return {
-      text, count: shown.length,
+      text: text + listed, count: shown.length,
       data: { category: id, research_date: m.built, needs_applied: needs, needs_ignored: ignored.length ? ignored : undefined,
         fits: shown, near_misses: near.map(tidy), similar_questions: similar, codes_last_tested: data.codesTested,
         disclosure: `${SITE}/disclosure` },
@@ -533,7 +557,9 @@ const RUN = {
     const text = hits.length
       ? `${hits.length} product${hits.length > 1 ? "s" : ""} from Dealectric's catalog. Prices are the brands' own US store prices on the dates given; codes passed the cart test on the dates given.`
       : `No product in Dealectric's catalog matches${cat ? ` in category ${cat}` : ""}${max !== null ? ` at or under $${max}` : ""}. Categories covered: ${cats.join(", ")}.`;
-    return { text, count: hits.length, data: { results: hits, categories: hits.length ? undefined : cats, disclosure: `${SITE}/disclosure` } };
+    const listed = hits.map((h, i) => `${i + 1}. ${h.name}: $${h.price_after_code ?? h.store_price} (store price ${h.price_verified_on})` +
+      `${h.best_code ? `, code ${h.best_code.code} applied` : ""}. ${h.affiliate_link ? "Store link (affiliate)" : "Store link"}: ${h.buy_link}`).join("\n");
+    return { text: hits.length ? `${text}\n\n${listed}` : text, count: hits.length, data: { results: hits, categories: hits.length ? undefined : cats, disclosure: `${SITE}/disclosure` } };
   },
 
   check_codes(args, data) {
