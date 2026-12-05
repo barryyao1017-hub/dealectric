@@ -390,14 +390,14 @@ function amazonPlain(u) {
 function candidate(x, data) {
   const live = x.id ? data.byId[x.id] : null;
   // An Amazon-sold row: the map links it to Amazon (some "amazon" rows link the brand's own store instead).
-  const amazon = /amazon\.com\//i.test(x.url || "") || (!x.url && live && live.offer.network === "Amazon Associates") ||
-    (live && live.offer.network === "Amazon Associates" && x.link_kind === "amazon");
-  if (live && live.offer.network === "Amazon Associates" && !amazon) {
+  const amazon = x.url ? /amazon\.com\//i.test(x.url) : !!(live && live.offer.network === "Amazon Associates");
+  const amazonRecord = !!(live && live.offer.network === "Amazon Associates");
+  const row = { product: x.product, brand: x.brand, figures: x.figures, id: live && !amazon && !amazonRecord ? live.id : undefined };
+  if (amazonRecord && !amazon) {
     // A brand-store link for a product whose record is Amazon: research reading, plain store link.
-    return Object.assign(row, { id: undefined, price: x.price, price_note: x.price_note || undefined, price_date: x.price_read,
+    return Object.assign(row, { price: x.price, price_note: x.price_note || undefined, price_date: x.price_read,
       price_source: "read during research", ships_now: null, store: x.brand, link: x.url, affiliate_link: false });
   }
-  const row = { product: x.product, brand: x.brand, figures: x.figures, id: live && !amazon ? live.id : undefined };
   if (live && !amazon) {
     const s = summary(live, data);
     Object.assign(row, {
