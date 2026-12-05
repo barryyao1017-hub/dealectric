@@ -1,5 +1,12 @@
 # Dealectric ChatGPT app: go/no-go brief (2026-11-06)
 
+**Status 2026-12-05: v2 live (DLC-422, Barry's yes).** `/mcp` 2.0.0 adds `what_matters` and `recommend` over the
+page-flow decision maps (7 clusters, `/decision-maps.json`), so the app is a buying advisor first: what matters, the
+real cut-offs, products that fit (rivals included), then store price, stock and tested code. The listing in
+`plugin/plugin.json` is rewritten to match (no discount pitch); the ZIP is rebuilt once the demo video URL is set. ALLPOWERS, Aurzen, Lofree and
+Creality now get plain store links and no code (the CJ "software" question below, DLC-183). Claude's directory:
+`claude-connector.md`. Submitting to either directory is still Barry's step.
+
 **Status 2026-11-06: built (Barry's yes).** The server is `worker/src/mcp.js` at `https://dealectric.com/mcp`, with
 three tools: `search_products`, `check_codes` and `price_history`. Its data is `/offers.json` plus the new
 `/price-history.json` (48 products, 336 daily readings since 10-21). Calls are logged in D1 `mcp_calls`, and the
