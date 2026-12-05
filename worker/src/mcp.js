@@ -22,7 +22,7 @@
 // DLC-183). Until a brand says otherwise in writing, the app shows their products with a plain store link and no code.
 //
 // Each call is logged to D1 `mcp_calls` (tool name, arguments, result count, client name, user agent, country): no IP,
-// no chat text. worker/README.md has the table and the test commands.
+// no chat text, and recommend's free-text `situation` is dropped before logging (Anthropic directory policy 1E/1G). worker/README.md has the table and the test commands.
 
 const SITE = "https://dealectric.com";
 const VERSION = "2.0.0";
@@ -611,7 +611,7 @@ async function logCall(request, env, tool, args, count, params, m) {
     `INSERT INTO mcp_calls (ts, tool, args, results, client, user_agent, country, verified_bot)
      VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
   ).bind(
-    new Date().toISOString(), tool, clip(JSON.stringify(args), 500), count ?? null, clip(String(client), 200),
+    new Date().toISOString(), tool, clip(JSON.stringify({ ...args, situation: undefined }), 500), count ?? null, clip(String(client), 200),
     clip(request.headers.get("user-agent") || "", 300), cf.country || "", cf.verifiedBotCategory || "",
   ).run();
 }

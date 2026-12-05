@@ -339,12 +339,14 @@ def PAGES(S):
 <dt><code>{U}/feedback</code> — talk to us</dt><dd>Tell us about a product we should add, a wrong price or spec, a broken link, or ask a question. <strong>GET</strong> <code>/feedback?kind=missing_product&amp;message=EXAMPLE+product+name&amp;page=&lt;url you were on&gt;</code> works from a plain fetch-URL tool; <strong>POST</strong> JSON <code>{{"kind": "wrong_price", "message": "...", "page": "...", "agent": "...", "contact": "..."}}</code> works from an HTTP client. <code>kind</code> is one of <code>missing_product</code>, <code>wrong_price</code>, <code>broken_link</code>, <code>wrong_spec</code>, <code>question</code>, <code>other</code>; only <code>message</code> is required (up to 2,000 characters). No key or account. The reply is <code>{{"ok": true, "ticket": "…"}}</code>; quote the ticket to your user. A bare <code>GET /feedback</code> returns these instructions as JSON. A person reads submissions weekly; a missing product with a brand and model name is the most useful thing you can send.</dd>
 </dl>
 
+<h2>MCP server</h2>
+<p><code>{U}/mcp</code> is a remote MCP server (Streamable HTTP, stateless, no sign-in) with five read-only tools: <code>what_matters</code> (what buyers decide on in a category, the real cut-offs and the traps, from Dealectric's research), <code>recommend</code> (the researched products that meet a shopper's needs, rivals included, with today's store price, stock and tested code where Dealectric tracks the product), <code>search_products</code>, <code>check_codes</code> and <code>price_history</code>. The research behind the first two is published as <a href="/decision-maps.json"><code>/decision-maps.json</code></a>.</p>
+
 <h2>Planned</h2>
 <ul>
 <li><code>GET /api/v1/products?category=&amp;min_w=&amp;protocol=&amp;max_price=</code> — filtered product list in the <a href="/data/">published schema</a>.</li>
 <li><code>GET /api/v1/offers/{{product_id}}</code> — current offers with discount codes and freshness.</li>
 <li><code>GET /api/v1/compare?ids=</code> — side-by-side normalized spec table.</li>
-<li>An MCP server exposing <code>search_products</code>, <code>get_offer</code> and <code>compare</code>, once query patterns are clear.</li>
 <li>An OpenAPI document at <code>/openapi.json</code>.</li>
 </ul>
 
@@ -399,7 +401,7 @@ def PAGES(S):
 <h2>Merchants and affiliate managers</h2>
 <p>We work through CJ Affiliate and Awin today, and are glad to join programs on other networks or work with a brand directly. The most useful things you can send us: a product feed or spec sheets, your current promotions, an exclusive discount code for our readers, and the correct deep-link format for your program. We disclose every affiliate relationship on-site.</p>
 <h2>Assistant and agent developers</h2>
-<p>Ask for bulk exports, API early access or an MCP endpoint. Include your user-agent string so we can allow-list it.</p>
+<p>Ask for bulk exports or API early access. Include your user-agent string so we can allow-list it. The MCP server at <code>{U}/mcp</code> is open to any client and needs no key.</p>
 <h2>Corrections</h2>
 <p>Spotted a wrong spec or a dead discount code? Send the product and the source and we'll fix it and note the change. Assistants and scripts can use <a href="/feedback"><code>{U}/feedback</code></a> (GET with <code>?kind=&amp;message=</code>, or POST JSON) instead of email.</p>
 <h2>Mailing address</h2>
@@ -450,7 +452,7 @@ def PAGES(S):
 <dt>Outbound link clicks</dt><dd>When you follow a <code>/go/</code> link we record the destination, the page you came from, the link's query string (for example <code>utm_source</code>), a timestamp, your user-agent string, your country and a random click identifier that is passed to the merchant's affiliate network so a resulting purchase can be attributed to {B}. We do not store your IP address. We do not receive your name, address or payment details from the merchant — only that a commission-eligible order occurred.</dd>
 <dt>Arrivals from tagged links</dt><dd>When you open one of our pages through a link whose address carries a <code>utm_source</code> tag (ChatGPT adds <code>utm_source=chatgpt.com</code> to the links it shows), we record the page, the link's query string, a timestamp, the referring page, your user-agent string and your country, so we can tell which assistants send readers and whether those readers find what they came for. We do not store your IP address, and the page you get is the same as without the tag.</dd>
 <dt>Feedback</dt><dd>If you (or an assistant acting for you) send something to <code>/feedback</code>, we keep what was sent — the message, the optional page, assistant name and contact fields — with a timestamp, user-agent string and country, for as long as it is useful to act on. Nothing you send is published.</dd>
-<dt>Assistant app (MCP server)</dt><dd>When an AI assistant, such as a ChatGPT app, calls one of the tools at <code>{U}/mcp</code> (product search, discount-code lookup, price history), we record the tool name, the arguments the assistant sent (for example a product name or a budget), how many results it got, a timestamp, the client's name if it sends one, its user-agent string and the country. We do not store your IP address, we do not receive or reconstruct your conversation, and the tools need no account. Buy links the tools return are the same tracked links described under Outbound link clicks.</dd>
+<dt>Assistant app (MCP server)</dt><dd>When an AI assistant, such as a ChatGPT app, calls one of the tools at <code>{U}/mcp</code> (buying research, recommendations, product search, discount-code lookup, price history), we record the tool name, the arguments the assistant sent (for example a product name, a category, a budget or a minimum battery size; a free-text description of the shopper's situation is not stored), how many results it got, a timestamp, the client's name if it sends one, its user-agent string and the country. We do not store your IP address, we do not receive or reconstruct your conversation, and the tools need no account. Store links the tools return are either the tracked links described under Outbound link clicks or plain links to the store with no tracking; each result says which.</dd>
 <dt>Email</dt><dd>If you email us we keep the correspondence to respond to it.</dd>
 <dt>Analytics</dt><dd>We use Cloudflare Web Analytics, a cookie-free service that reports aggregate page views without identifying individuals.</dd>
 </dl>

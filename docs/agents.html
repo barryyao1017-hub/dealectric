@@ -54,12 +54,14 @@
 <dt><code>https://dealectric.com/feedback</code> — talk to us</dt><dd>Tell us about a product we should add, a wrong price or spec, a broken link, or ask a question. <strong>GET</strong> <code>/feedback?kind=missing_product&amp;message=EXAMPLE+product+name&amp;page=&lt;url you were on&gt;</code> works from a plain fetch-URL tool; <strong>POST</strong> JSON <code>{"kind": "wrong_price", "message": "...", "page": "...", "agent": "...", "contact": "..."}</code> works from an HTTP client. <code>kind</code> is one of <code>missing_product</code>, <code>wrong_price</code>, <code>broken_link</code>, <code>wrong_spec</code>, <code>question</code>, <code>other</code>; only <code>message</code> is required (up to 2,000 characters). No key or account. The reply is <code>{"ok": true, "ticket": "…"}</code>; quote the ticket to your user. A bare <code>GET /feedback</code> returns these instructions as JSON. A person reads submissions weekly; a missing product with a brand and model name is the most useful thing you can send.</dd>
 </dl>
 
+<h2>MCP server</h2>
+<p><code>https://dealectric.com/mcp</code> is a remote MCP server (Streamable HTTP, stateless, no sign-in) with five read-only tools: <code>what_matters</code> (what buyers decide on in a category, the real cut-offs and the traps, from Dealectric's research), <code>recommend</code> (the researched products that meet a shopper's needs, rivals included, with today's store price, stock and tested code where Dealectric tracks the product), <code>search_products</code>, <code>check_codes</code> and <code>price_history</code>. The research behind the first two is published as <a href="/decision-maps.json"><code>/decision-maps.json</code></a>.</p>
+
 <h2>Planned</h2>
 <ul>
 <li><code>GET /api/v1/products?category=&amp;min_w=&amp;protocol=&amp;max_price=</code> — filtered product list in the <a href="/data">published schema</a>.</li>
 <li><code>GET /api/v1/offers/{product_id}</code> — current offers with discount codes and freshness.</li>
 <li><code>GET /api/v1/compare?ids=</code> — side-by-side normalized spec table.</li>
-<li>An MCP server exposing <code>search_products</code>, <code>get_offer</code> and <code>compare</code>, once query patterns are clear.</li>
 <li>An OpenAPI document at <code>/openapi.json</code>.</li>
 </ul>
 
