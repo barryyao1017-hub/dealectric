@@ -11,27 +11,96 @@
 // records (Amazon's tagged links belong on the site), and tool descriptions that say what the tool does without
 // steering the model toward Dealectric (the same rule as the site copy, growth/claude-line-rules.md).
 //
+// v2 (2026-12-05, DLC-422): buying guidance first. what_matters returns, for each category with a decision map (the
+// page flow's research in growth/pageflow/maps, published as /decision-maps.json by src/decisionmaps.py), what buyers
+// decide on, the real breakpoints and why, the traps and recent market changes; recommend filters the compared products
+// (ours and rivals alike) by the shopper's needs and adds today's store price, stock and tested code for the ones we
+// track. Rivals stay in the results with their dated research price and a plain store link: the ranking is the
+// research's, not the commission's (OpenAI 5.4 "advertising vehicle"; Claude's directory review).
+//
+// CJ's "software" promotional method is not allowed on ALLPOWERS, Aurzen, Lofree and Creality (read 2026-11-18,
+// DLC-183). Until a brand says otherwise in writing, the app shows their products with a plain store link and no code.
+//
 // Each call is logged to D1 `mcp_calls` (tool name, arguments, result count, client name, user agent, country): no IP,
 // no chat text. worker/README.md has the table and the test commands.
 
 const SITE = "https://dealectric.com";
-const VERSION = "1.0.1";
+const VERSION = "2.0.0";
 const PROTOCOLS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
 const CACHE_MS = 5 * 60 * 1000;
 
 const INSTRUCTIONS =
-  "Dealectric checks consumer-electronics prices and discount codes in each brand's own US store. Every published code " +
-  "is re-tested daily in the brand's cart; results carry the date of the last passing test. Prices are the store's own, " +
-  "with the date they were read. Buy links open the brand's official US store; the brand pays Dealectric a commission " +
-  "on purchases through them, at no extra cost to the shopper (disclosure: https://dealectric.com/disclosure).";
+  "Dealectric researches consumer electronics for US shoppers: what matters for each kind of product and where the " +
+  "real cut-offs are, which models fit a given need, and each brand's own US store price, stock and discount codes, " +
+  "re-checked daily. For a buying question in a covered category, what_matters gives the questions that decide the " +
+  "choice and recommend gives the products that fit. Prices and code results carry the date they were read. Store links " +
+  "marked affiliate pay Dealectric a commission at no extra cost to the shopper (disclosure: https://dealectric.com/disclosure).";
+
+// Brands whose CJ terms don't allow the "software" promotional method (DLC-183): plain store link, no code.
+const NO_APP_LINK = new Set(["allpowers", "aurzen", "lofree", "creality"]);
 
 const TOOLS = [
+  {
+    name: "what_matters",
+    title: "What matters when choosing",
+    description:
+      "For one kind of product (portable power stations, solar generator kits, power banks, USB-C chargers, dash cams, " +
+      "portable monitors, keyboards), returns what buyers actually decide on, ranked, with the real cut-off values and " +
+      "why each matters (with sources), common spec traps, recent price and model changes, and example shopper " +
+      "questions. Use it to know which questions to ask the shopper before recommending, and the axis ids recommend takes.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        category: { type: "string", description: "The kind of product, e.g. \"power station\", \"solar generator\", \"power bank\", \"dash cam\"." },
+      },
+      required: ["category"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "recommend",
+    title: "Recommend products for a need",
+    description:
+      "Filters the products compared in one category's research by the shopper's needs (minimums, maximums or " +
+      "features on the axes from what_matters, a price cap, shipping now) and returns the ones that fit, cheapest " +
+      "first, with their figures, the store price and date, stock, any discount code that passed the latest cart test, " +
+      "and the store link; then the closest misses and why they miss, and researched picks for similar shopper questions. " +
+      "Includes brands Dealectric earns nothing on.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        category: { type: "string", description: "The kind of product, as in what_matters." },
+        needs: {
+          type: "array",
+          description: "Requirements on what_matters axis ids. Each item sets min and/or max for a number axis, or has for a feature.",
+          items: {
+            type: "object",
+            properties: {
+              axis: { type: "string", description: "An axis id from what_matters, e.g. capacity, watts, weight, channels." },
+              min: { type: "number", description: "Lowest acceptable value, in the axis unit." },
+              max: { type: "number", description: "Highest acceptable value, in the axis unit." },
+              has: { type: "string", description: "Text the product's figure must contain, e.g. \"TT-30\", \"Hall effect\", \"built-in\"." },
+            },
+            required: ["axis"],
+            additionalProperties: false,
+          },
+        },
+        max_price: { type: "number", description: "Optional upper limit in USD on the price (after a tested code where there is one)." },
+        ships_now: { type: "boolean", description: "Only products in stock now (leave out pre-orders and sold-out ones)." },
+        situation: { type: "string", description: "The shopper's situation in a few words, e.g. \"CPAP and fridge through a 2-day outage\"; used to pick similar researched questions." },
+        limit: { type: "integer", minimum: 1, maximum: 10, description: "How many fitting products to return (default 6)." },
+      },
+      required: ["category"],
+      additionalProperties: false,
+    },
+  },
   {
     name: "search_products",
     title: "Find products",
     description:
       "Search Dealectric's catalog of consumer electronics sold on brands' own US stores (power stations, solar kits, " +
-      "power banks, chargers, NAS, headphones, projectors and more). Matches the shopper's need against product names, " +
+      "power banks, chargers, NAS, headphones, projectors and more), including categories what_matters doesn't cover. " +
+      "Matches the shopper's need against product names, " +
       "specs and fit notes. Returns each match with its verified store price and date, the best discount code that " +
       "passed the latest cart test and the price after it, stock, key caveats, and a buy link to the brand's store.",
     inputSchema: {
@@ -172,15 +241,17 @@ async function loadData(env) {
     if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
     return r.json();
   };
-  let historyOk = true;
-  const [offers, history] = await Promise.all([
+  let partsOk = true;
+  const [offers, history, maps] = await Promise.all([
     get("/offers.json"),
-    get("/price-history.json").catch((e) => { historyOk = false; console.error("price history", e); return { products: {} }; }),
+    get("/price-history.json").catch((e) => { partsOk = false; console.error("price history", e); return { products: {} }; }),
+    get("/decision-maps.json").catch((e) => { partsOk = false; console.error("decision maps", e); return { clusters: {} }; }),
   ]);
   // Amazon Associates records stay on the site only: their tagged links and prices follow Amazon's own rules.
   const products = offers.products.filter((p) => p.offer && p.offer.network !== "Amazon Associates");
-  const data = { at: Date.now(), offers, products, history: history.products || {}, codesTested: offers.codes_last_tested };
-  if (historyOk) cached = data;   // a failed history fetch is used once, not kept for CACHE_MS
+  const byId = Object.fromEntries(offers.products.map((p) => [p.id, p]));
+  const data = { at: Date.now(), offers, products, byId, history: history.products || {}, maps: maps.clusters || {}, codesTested: offers.codes_last_tested };
+  if (partsOk) cached = data;   // a failed history or map fetch is used once, not kept for CACHE_MS
   return data;
 }
 
@@ -221,7 +292,31 @@ function bestCode(p) {
   return cs[0] || null;
 }
 
+function noAppLink(brand) { return NO_APP_LINK.has(String(brand || "").toLowerCase()); }
+
+// A pre-order shows as in stock in the store's own flag; the first caveat says so ("Checked <day> on <store>: pre-order ...").
+function stockNote(p) {
+  const c = (p.caveats || [])[0] || "";
+  return /^Checked /.test(c) ? c : null;
+}
+function shipsNow(p) {
+  if (p.offer.in_stock === false) return false;
+  const n = (stockNote(p) || "").replace(/^Checked [^:]*:\s*/, "");
+  if (/^ships now\b/i.test(n)) return true;   // "ships now (no pre-order label or ship date on the page)"
+  if (/pre-?order|sold out|out of stock|backorder/i.test(n)) return false;
+  return p.offer.in_stock === true ? true : null;
+}
+
 function summary(p, data) {
+  if (noAppLink(p.brand)) {
+    const o = p.offer;
+    return {
+      id: p.id, name: p.name, brand: p.brand, category: p.category, store: o.merchant, store_price: o.price,
+      price_verified_on: o.verified, best_code: null, price_after_code: null, in_stock: o.in_stock, fit: p.fit,
+      caveats: (p.caveats || []).slice(0, 2), buy_link: o.merchant_url, affiliate_link: false,
+      note: "Plain store link; codes for this brand are not listed in apps.", page: p.page,
+    };
+  }
   const o = p.offer, c = bestCode(p);
   return {
     id: p.id,
@@ -238,12 +333,182 @@ function summary(p, data) {
     fit: p.fit,
     caveats: (p.caveats || []).slice(0, 2),
     buy_link: appLink(p),
+    affiliate_link: !!o.affiliate,
     page: p.page,
   };
 }
 
 // ---------------------------------------------------------------- tools
+// ---------------------------------------------------------------- decision maps
+// "power station", "Portable power stations", "solar generator", "expansion battery" -> the cluster id.
+const ALIASES = { "solar-kit": ["solar generator", "solar generators", "solar kit", "solar panel"], "power-bank": ["portable charger", "battery pack"],
+  "usb-c-charger": ["wall charger", "gan charger", "phone charger", "laptop charger"], "portable-monitor": ["laptop screen", "screen extender", "travel monitor"],
+  "keyboard": ["mechanical keyboard", "gaming keyboard", "hall effect"], "dash-cam": ["dashcam", "car camera"], "power-station": ["portable power station", "generator", "battery backup"] };
+function findCluster(q, data) {
+  const s = String(q || "").toLowerCase().trim().replace(/[_]+/g, "-");
+  if (!s) return null;
+  const maps = data.maps;
+  if (maps[s]) return [s, maps[s]];
+  const plain = s.replace(/-/g, " ").replace(/s\b/g, "");
+  // The longest name found in the query wins, so "solar generator" is a solar kit, not a power station ("generator").
+  let best = null, bestLen = 0;
+  for (const [id, m] of Object.entries(maps)) {
+    const names = [id, ...(m.categories || []), m.noun || "", m.name || "", ...(ALIASES[id] || [])].map((x) => x.toLowerCase().replace(/-/g, " ").replace(/s\b/g, ""));
+    for (const n of names) {
+      if (!n) continue;
+      const len = n === plain || plain.includes(n) ? n.length + 100 : plain.length >= 5 && n.includes(plain) ? plain.length : 0;
+      if (len > bestLen) { best = [id, m]; bestLen = len; }
+    }
+  }
+  return best;
+}
+
+function noCluster(q, data) {
+  const covered = Object.entries(data.maps).map(([id, m]) => `${id} (${m.name})`);
+  return {
+    text: `No buying research for "${clip(String(q), 60)}". Researched categories: ${covered.join(", ")}. For anything else, search_products covers the full catalog.`,
+    count: 0, data: { found: false, categories: Object.keys(data.maps) },
+  };
+}
+
+// "2,073.6 Wh" -> 2073.6, "2.4 kWh" -> 2400 (axis in Wh), "65-70" -> 65, "2560x1600" -> 2560.
+function num(v, unit) {
+  const t = String(v ?? "");
+  const m = t.match(/-?\d[\d,]*(?:\.\d+)?/);
+  if (!m) return null;
+  let n = parseFloat(m[0].replace(/,/g, ""));
+  if (/^(wh|w)$/i.test(unit || "") && new RegExp(`^\\s*k${unit}\\b`, "i").test(t.slice(m.index + m[0].length))) n *= 1000;
+  return Number.isFinite(n) ? n : null;
+}
+
+function amazonPlain(u) {
+  const m = String(u || "").match(/amazon\.com\/(?:[^/]+\/)?dp\/([A-Z0-9]{10})/i);
+  return m ? `https://www.amazon.com/dp/${m[1]}` : u;
+}
+
+// One compared product, with today's store data where Dealectric tracks it and the research reading otherwise.
+function candidate(x, data) {
+  const live = x.id ? data.byId[x.id] : null;
+  // An Amazon-sold row: the map links it to Amazon (some "amazon" rows link the brand's own store instead).
+  const amazon = /amazon\.com\//i.test(x.url || "") || (!x.url && live && live.offer.network === "Amazon Associates") ||
+    (live && live.offer.network === "Amazon Associates" && x.link_kind === "amazon");
+  if (live && live.offer.network === "Amazon Associates" && !amazon) {
+    // A brand-store link for a product whose record is Amazon: research reading, plain store link.
+    return Object.assign(row, { id: undefined, price: x.price, price_note: x.price_note || undefined, price_date: x.price_read,
+      price_source: "read during research", ships_now: null, store: x.brand, link: x.url, affiliate_link: false });
+  }
+  const row = { product: x.product, brand: x.brand, figures: x.figures, id: live && !amazon ? live.id : undefined };
+  if (live && !amazon) {
+    const s = summary(live, data);
+    Object.assign(row, {
+      price: s.price_after_code ?? s.store_price, store_price: s.store_price, price_date: s.price_verified_on,
+      price_source: "brand's US store, re-read daily", best_code: s.best_code, ships_now: shipsNow(live), stock_note: stockNote(live),
+      store: s.store, link: s.buy_link, affiliate_link: s.affiliate_link, page: s.page, note: s.note,
+    });
+  } else if (amazon) {
+    // Untagged Amazon link, and the price read during research with its date (Amazon prices move daily).
+    Object.assign(row, { price: x.price, price_note: x.price_note || undefined, price_date: x.price_read,
+      price_source: "read on Amazon during research; check the listing for today's price", ships_now: null,
+      store: "Amazon", link: amazonPlain(x.url || (live && live.offer.link)), affiliate_link: false });
+  } else {
+    Object.assign(row, { price: x.price, price_note: x.price_note || undefined, price_date: x.price_read, price_source: "read during research",
+      ships_now: null, store: x.brand, link: x.url, affiliate_link: false });
+  }
+  return row;
+}
+
+function judge(row, needs, axes, args) {
+  const met = [], missed = [], unknown = [];
+  for (const n of needs) {
+    const ax = axes[n.axis];
+    const v = n.axis === "price" ? row.price : row.figures[n.axis];
+    const label = n.axis;
+    if (v === undefined || v === null || v === "") { unknown.push(label); continue; }
+    let ok = true;
+    if (n.min !== undefined || n.max !== undefined) {
+      const x = n.axis === "price" ? v : num(v, ax.unit);
+      if (x === null) { unknown.push(label); continue; }
+      if (n.min !== undefined && x < n.min) ok = false;
+      if (n.max !== undefined && x > n.max) ok = false;
+    }
+    if (ok && n.has) {
+      const want = words(n.has), have = String(v).toLowerCase();
+      ok = want.length ? want.filter((w) => have.includes(w)).length / want.length >= 0.5 : true;
+    }
+    (ok ? met : missed).push(ok ? label : `${label} (${v})`);
+  }
+  if (args.max_price !== undefined && args.max_price !== null) {
+    if (row.price === null || row.price === undefined) unknown.push("price");
+    else (row.price <= args.max_price ? met : missed).push(row.price <= args.max_price ? "price" : `price ($${row.price})`);
+  }
+  if (args.ships_now) {
+    if (row.ships_now === false) missed.push(`ships now (${row.stock_note || "not in stock"})`);
+    else if (row.ships_now === null) unknown.push("ships now");
+    else met.push("ships now");
+  }
+  return { met, missed, unknown };
+}
+
 const RUN = {
+  what_matters(args, data) {
+    const hit = findCluster(args.category, data);
+    if (!hit) return noCluster(args.category, data);
+    const [id, m] = hit;
+    const out = {
+      category: id, name: m.name, research_date: m.built, summary: m.summary,
+      decide_on: m.axes.map((a) => ({ axis: a.id, label: a.label, unit: a.unit, kind: a.kind, why: a.why, cutoffs: a.breakpoints })),
+      traps: m.rules,
+      recent_changes: (m.news || []).slice(0, 4),
+      example_questions: (m.questions || []).map((q) => q.question),
+      products_compared: (m.field || []).length,
+      next: "Ask the shopper about the top axes their message leaves open, then call recommend with needs on those axis ids.",
+    };
+    const text = `${m.name}: ${m.axes.length} things buyers decide on, most important first (research of ${m.built}): ` +
+      m.axes.slice(0, 5).map((a) => `${a.label}${a.breakpoints.length ? ` (cut-offs ${a.breakpoints.map((b) => b.value).slice(0, 5).join(", ")}${a.unit && a.unit !== "$" ? " " + a.unit : ""})` : ""}`).join("; ") + ".";
+    return { text, count: m.axes.length, data: out };
+  },
+
+  recommend(args, data) {
+    const hit = findCluster(args.category, data);
+    if (!hit) return noCluster(args.category, data);
+    const [id, m] = hit;
+    const axes = Object.fromEntries(m.axes.map((a) => [a.id, a]));
+    const given = Array.isArray(args.needs) ? args.needs.filter((n) => n && typeof n.axis === "string") : [];
+    const needs = given.filter((n) => axes[n.axis] || n.axis === "price");
+    const ignored = given.filter((n) => !axes[n.axis] && n.axis !== "price").map((n) => n.axis);
+    const limit = Math.min(10, Math.max(1, parseInt(args.limit, 10) || 6));
+    const rows = (m.field || []).map((x) => {
+      const row = candidate(x, data);
+      return { ...row, ...judge(row, needs, axes, args) };
+    });
+    const byPrice = (a, b) => (a.price ?? Infinity) - (b.price ?? Infinity);
+    const fits = rows.filter((r) => !r.missed.length).sort((a, b) => a.unknown.length - b.unknown.length || byPrice(a, b));
+    const near = rows.filter((r) => r.missed.length === 1).sort(byPrice).slice(0, 3);
+    const sit = new Set(words(args.situation).filter((w) => w.length >= 4));
+    const want = new Set([...needs.map((n) => n.axis), ...(args.max_price ? ["price"] : [])]);
+    const similar = (m.questions || []).map((q) => {
+      const ax = Object.keys(q.axes || {}).filter((k) => want.has(k)).length * 2;
+      const ws = words(`${q.question} ${q.why}`).filter((w) => sit.has(w)).length;
+      return [ax + ws, q];
+    }).filter(([sc]) => sc > 0).sort((a, b) => b[0] - a[0]).slice(0, 2)
+      .map(([, q]) => ({ question: q.question, picks: q.top3, page: q.page || undefined }));
+    const tidy = (r) => { const { id: _id, ...rest } = r; return Object.fromEntries(Object.entries(rest).filter(([, v]) => v !== undefined && v !== null && !(Array.isArray(v) && !v.length))); };
+    const shown = fits.slice(0, limit).map(tidy);
+    const stated = needs.length || args.max_price || args.ships_now;
+    const text = !stated
+      ? `No needs given: ${shown.length} of the ${rows.length} ${m.name} compared in Dealectric's research (${m.built}), cheapest first. Ask what_matters for the questions that narrow it down.`
+      : shown.length
+      ? `${fits.length} of ${rows.length} ${m.name} compared in Dealectric's research (${m.built}) meet the stated needs; ${shown.length} shown, cheapest first. ` +
+        `Prices marked "re-read daily" are today's store prices; others are dated research readings. Where a figure isn't published the need is listed as unknown.`
+      : `None of the ${rows.length} ${m.name} compared meets every stated need. The closest misses and what they miss are below.`;
+    return {
+      text, count: shown.length,
+      data: { category: id, research_date: m.built, needs_applied: needs, needs_ignored: ignored.length ? ignored : undefined,
+        fits: shown, near_misses: near.map(tidy), similar_questions: similar, codes_last_tested: data.codesTested,
+        disclosure: `${SITE}/disclosure` },
+    };
+  },
+
   search_products(args, data) {
     const ws = words(args.query);
     const cat = args.category ? String(args.category).toLowerCase().trim() : null;
@@ -276,6 +541,9 @@ const RUN = {
       const p = findProduct(args.product, data);
       if (!p) return notFound(args.product, data);
       const o = p.offer;
+      if (noAppLink(p.brand)) {
+        return { text: `Codes for ${p.brand} are not listed in apps. ${p.name}: $${o.price} at ${o.merchant} (read ${o.verified}).`, count: 0, data: { product: summary(p, data), codes: [] } };
+      }
       const codes = (o.coupons || []).map((c) => ({
         code: c.code, terms: c.terms, saving_on_this_product: c.saving, last_worked_in_cart: c.last_worked_at,
         min_order: c.min_order, expires: c.expires, source: c.source, exclusive_to_dealectric: !!c.exclusive_to_dealectric,
@@ -293,6 +561,9 @@ const RUN = {
         return { text: `Dealectric does not cover ${clip(args.brand, 40)}. Brands covered: ${brands.join(", ")}.`, count: 0, data: { products: [], brands } };
       }
       const rows = ps.map((p) => summary(p, data));
+      if (noAppLink(ps[0].brand)) {
+        return { text: `Codes for ${ps[0].brand} are not listed in apps; ${rows.length} of its products are in the catalog with store prices.`, count: rows.length, data: { brand: ps[0].brand, products: rows } };
+      }
       const withCode = rows.filter((r) => r.best_code);
       const text = `${ps[0].brand}: ${withCode.length} of ${rows.length} products have a code that passed the latest cart test (${data.codesTested}).`;
       return { text, count: rows.length, data: { brand: ps[0].brand, products: rows, brand_codes_page: ps[0].offer.codes_page } };

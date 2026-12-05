@@ -3669,6 +3669,9 @@ def main():
               "products": [product_record(p) for p in PRODUCTS]}
     open(os.path.join(out, "offers.json"), "w").write(json.dumps(offers, indent=1, ensure_ascii=False))
     open(os.path.join(out, "price-history.json"), "w").write(json.dumps(price_history(), indent=1, ensure_ascii=False))
+    # DLC-422: the page-flow decision maps, public fields only, for the MCP app's what_matters and recommend tools.
+    import decisionmaps
+    open(os.path.join(out, "decision-maps.json"), "w").write(json.dumps(decisionmaps.slim_maps(), indent=1, ensure_ascii=False))
     csv_exports(out)
     # Image sitemap extension (https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps):
     # lists each product page's images so image indexes (Google, Bing) find them without rendering the page.
