@@ -16,6 +16,10 @@ unless a path says otherwise. The app is the Free plan, signed in, temporary cha
 - **New URLs get fetched fast.** [observed, 2] TN438 in 13 h; the Marshall pages the next night. The solar gap page's
   first fetch was 10-29 07:12Z, four days after launch. A new URL linked from the home page is
   the fastest route in.
+- **Refetches follow the page's JSON-LD type.** [measured 12-06, correlational] For pages first crawled before
+  11-20: Product-typed pages (654) 1% refetched since 11-20; Article pages (384) 90%, about daily; WebPage (157) 28%.
+  Inlinks from the most-fetched pages, sitemap `lastmod` and appearing in results did not predict refetches. On 12-06
+  every product page became an Article whose `about` holds the Product (commit e2d496a6e); DLC-423 reads the result.
 - **Sitemap `lastmod`** has been exact since 10-28. [effect unmeasured] No official OpenAI URL-submission route was
   found.
 - **Part of OpenAI's crawl shows as unverified in Cloudflare** since 10-28. [observed, one sweep] `storedcopy.py`
