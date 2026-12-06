@@ -1,0 +1,140 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Revopoint's MetroY ($1,319), which Revopoint sells as a wireless handheld, has no built-in battery. Revopoint says it needs the supplied power adapter or a power bank. The battery grip (Mobile Kit, $119, 120 min) comes only with the $1,759 MetroY Pro. Revopoint lists macOS support as 'coming soon', so during a scan it still streams over USB-C or Wi-Fi 6 to a Windows PC that needs at least a 13th-gen i7 or Ryzen 7 5800, 32 GB of RAM and an RTX 3060.",
+ "standout": 2,
+ "standout_why": "I compared against theprinterreview.com's under-$1,000 guide, reverse-engineering guide, Raptor Pro review and main best-3D-scanners guide (all read 2026-12-06). Those pages already give the computer each scanner needs: MetroX Pro (32 GB, RTX 3060, M2 Pro Mac, 'AMD and MAC GPUs do not currently support acceleration'), Raptor Pro (NVIDIA 6/8 GB or Apple silicon, Scan Bridge $284/$299), Einstar 2 and Rockit (macOS Tahoe 26.2, Rockit 64 GB RAM). None of them covers the MetroY: its battery-less power, the separately sold $119 Mobile Kit, its Mac status or its PC minimum. The Raptor Pro review even says 'confirm [phone] support with Creality'. None gives the phone chip and RAM Creality's app guide lists for Raptor-series phone scanning (Snapdragon 8 Gen 3+ with 12 GB, or A16+ iPhone with 8 GB). None notes that the Raptor manual says 16 GB for iPhones instead.",
+ "decides": "This confirms the MetroX Pro as the pick at this line: same published 0.02 + 0.04 mm/m as the MetroY, $110 less, and both need the same class of Windows PC. The MetroY's 'wireless' advantage is narrower than its title suggests. It must still stream to a PC, and to scan cord-free you need the $119 Mobile Kit battery grip: $1,319 + $119 = $1,438, still under $1,500. Revopoint lists its Mac support as 'coming soon', so a Mac owner should go to the MetroX Pro (M2 Pro minimum) or the Raptor Pro (Apple silicon) instead. Of the three, only the Raptor Pro also scans from a phone, and that needs the $299 Scan Bridge plus a recent flagship phone.",
+ "candidates": [
+  "Revopoint MetroX Pro",
+  "Revopoint MetroY",
+  "Creality Raptor Pro",
+  "Creality CR-Scan Raptor",
+  "EINSTAR 2",
+  "EINSTAR Rockit",
+  "3DMakerpro Toucan"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroY",
+   "label": "Power source",
+   "value": "No built-in battery: 'requires the supplied power adapter or power bank supply to power the scanner' (DC 12 V, 3 A)",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY & MetroY Pro: Wireless Blue Laser 3D Scanners for Small to Medium Workpieces",
+   "read": "2026-12-06",
+   "note": "Revopoint's FAQ on the product page. Direct fetch returned 403, so I read it through the r.jina.ai reader proxy, twice, with the same wording both times."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Operating systems and GPU",
+   "value": "'Windows 10/11 (64-bit), macOS 11.0(coming soon) or better'; 'Supports NVIDIA GPU, AMD GPU, and Apple Mac GPU'",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY & MetroY Pro: Wireless Blue Laser 3D Scanners for Small to Medium Workpieces",
+   "read": "2026-12-06",
+   "note": "Spec table on the product page, read through the reader proxy. Revopoint lists Mac GPUs as supported but marks macOS itself 'coming soon'."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Minimum and recommended computer",
+   "value": "Minimum: Windows Intel i7 13th gen or AMD Ryzen 7 5800, 32 GB RAM, NVIDIA RTX 3060 (8 GB); macOS M2 Pro, 16 GB. Recommended: i9 12th gen or better, 64 GB, RTX 4060 (8 GB); macOS M4 Pro, 24 GB",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY & MetroY Pro: Wireless Blue Laser 3D Scanners for Small to Medium Workpieces",
+   "read": "2026-12-06",
+   "note": "Maker's system-requirements block. Connectivity is 'USB-C-to-PC & Wi-Fi 6'. The FAQ says scan data is 'streamed in real time via USB or Wi Fi', and the page names 'PC-to-Mobile Scan Streaming' through Revo Mirror. It does not say the scanner runs without a computer."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Mobile Kit inclusion and edition prices",
+   "value": "Base MetroY box has no Mobile Kit; MetroY Pro box includes 'Mobile Kit (3rd Gen)'. MetroY $1,319.00, MetroY Pro $1,759.00, both available",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy.js",
+   "source_title": "Revopoint MetroY & MetroY Pro (Shopify product JSON)",
+   "read": "2026-12-06",
+   "note": "Prices from the .js variant JSON (131900 / 175900 cents, available: true). Box contents are from the product page. Shipping text: 'Usually, free shipping, 3-5 business days delivery.'"
+  },
+  {
+   "product": "Revopoint Mobile Kit for MetroY, MetroY Pro",
+   "label": "Contents, runtime, compatibility, price",
+   "value": "$119.00; battery grip 5,500 mAh, 120 min battery life, 80 min recharge, 12 V/1.5 A output; phone holder; USB-C cable; quick-release plate. Compatible: MetroY, MetroY Pro only",
+   "source": "https://www.revopoint3d.com/products/mobile-kit-for-metroy-series",
+   "source_title": "Mobile Kit for MetroY, MetroY Pro",
+   "read": "2026-12-06",
+   "note": "Read through the reader proxy. A separate $139 'Mobile kit for MetroY Ultra, POP 4 and RANGE 3' (mobile-kit-4th-gen) does not list MetroY or MetroY Pro. My arithmetic for a cord-free MetroY: $1,319 + $119 = $1,438."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Phone scanning condition",
+   "value": "Raptor, Raptor X and Raptor Pro work with the CrealityScan phone app only with an accessory: 'Connecting to a mobile phone wirelessly requires a Wi-Fi Scan Bridge'. Blue laser mode is supported on the phone for the Raptor series",
+   "source": "https://wiki.creality.com/en/3d-scanner/crealityscan-app",
+   "source_title": "CrealityScan APP User Guide | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy because the page renders with JavaScript. Pika needs no bridge."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Recommended phone for Raptor series",
+   "value": "Android: Snapdragon 8 Gen 3 or later, Android 10+, 12 GB RAM or more. iPhone: A16 or later, iOS 15+, 8 GB RAM or more",
+   "source": "https://wiki.creality.com/en/3d-scanner/crealityscan-app",
+   "source_title": "CrealityScan APP User Guide | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "The column is headed Raptor/Sermoon S1. Ferret/Otter need less (8 Gen 1+, 8 GB; A15+, 6 GB). Pika needs 8 Gen 4+ or A18+. See the next finding for the Raptor manual's conflicting iPhone RAM line."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "iPhone RAM in the Raptor-series manual",
+   "value": "'(For iPhone, it recommend 16G RAM or above.)' under 'Recommended moblie phone models(Same for RaptorX and Raptor pro)'",
+   "source": "https://wiki.creality.com/en/3d-scanner/cr-scan-raptor/software-manual",
+   "source_title": "Software Manual for Creality Raptor Series | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "This conflicts with the app guide's 8 GB+ for the Raptor series. Quote both and name the page for each. The same manual's computer guidance: Windows 10/11 64-bit, recommended i7 8th gen, NVIDIA card, 16 GB; Mac recommended Apple M1-M4, 16 GB, macOS 11.7.7+; Creality Scan v3.1.22 or later."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Wi-Fi via Scan Bridge: firmware condition",
+   "value": "'Use the latest PC software version CrealityScan_3.3.36 to connect to Raptor Pro via wifi' and 'upgrade the Scan Bridge firmware to Scan Bridge 1.1.3 or above'",
+   "source": "https://wiki.creality.com/en/3d-scanner/troubleshooting/raptorpsb",
+   "source_title": "Creality Wiki: Raptor Pro Scan Bridge troubleshooting",
+   "read": "2026-12-06",
+   "note": "The page says bridge firmware 1.1.2 or below may fail to recognise the Raptor Pro."
+  },
+  {
+   "product": "Creality Scan Bridge",
+   "label": "Price, version and compatibility",
+   "value": "Raptor/Sermoon S1 version $299.00 (list $449.00); Otter version $279.00. Listed 'for Sermoon S1 & Raptor Series'; 'Please pick your correct version (Otter or Raptor)'. Estimated shipping Dec 6 - Dec 8",
+   "source": "https://store.creality.com/products/creality-scan-bridge",
+   "source_title": "Creality Scan Bridge | Creality Store",
+   "read": "2026-12-06",
+   "note": "Read through the reader proxy. The store page does not name the Raptor Pro Max, Pika or Ferret either way."
+  },
+  {
+   "product": "3DMakerpro Toucan",
+   "label": "Standalone operation and availability",
+   "value": "'Can independently complete scanning and meshing tasks without being tethered to a computer'; a computer is optional, through JMStudio, for further processing. Standard $1,199.00, Premium $1,319.00; labelled 'Pre-order'",
+   "source": "https://store.3dmakerpro.com/products/toucan",
+   "source_title": "3DMakerpro Toucan",
+   "read": "2026-12-06",
+   "note": "Read through the reader proxy. The accuracy shown is '0.03 mm Accuracy', not split into single-frame and volumetric. The page gives no PC requirements or battery runtime."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Wireless and phone use",
+   "value": "Swappable built-in battery 'up to 3 hours'; built-in Wi-Fi 6, 'no extra hub needed'; 'Connect wirelessly ... with your phone'; $899.00 (regular $1,249.00)",
+   "source": "https://www.einstar.com/products/einstar-2",
+   "source_title": "EINSTAR 2 | Einstar",
+   "read": "2026-12-06",
+   "note": "Read through the reader proxy. The product page names no phone OS and no phone-supported modes. Rival pages already cover the Windows (32 GB, RTX 3060 laptop) and macOS Tahoe 26.2 requirements."
+  }
+ ],
+ "unsourced": [
+  "Whether the MetroY's Mobile Kit or Revo Mirror lets it scan from a phone without a PC running: the MetroY page names 'PC-to-Mobile Scan Streaming', and the Mobile Kit page lists a phone holder but does not say what it enables.",
+  "A date or firmware version for MetroY macOS support: Revopoint's page says only 'coming soon'.",
+  "Android phone models and chip for the Raptor series in the Raptor manual: they are shown only in an image, so I used the CrealityScan app guide's table instead.",
+  "The EINSTAR 2 phone app's (EXStar Mobile) iOS and Android requirements and which modes run on a phone: the einstar.com product page and the search results did not state them.",
+  "3DMakerpro Toucan's battery runtime, computer requirements for JMStudio, and pre-order ship date: the store page lists none.",
+  "Whether the Creality Scan Bridge supports the Raptor Pro Max: the store page names only the 'Raptor Series' and Sermoon S1."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.5715804000000009
+ }
+}

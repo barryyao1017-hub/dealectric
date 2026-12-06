@@ -1,0 +1,80 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the 0.02 + 0.04 mm/m blue laser on the $1,319 MetroY can only track with markers. Revopoint lists 'Marker, Global Marker' as its only tracking methods and wants at least five markers in every frame. The same is not true of the MetroX Pro: its full-field mode can track by features. The Raptor Pro's marker-free laser mode has limits too: Creality says it works only over USB, runs at no more than 30 fps, and is 'not suitable' for metals, black or glazed parts, or small objects.",
+ "standout": 2,
+ "standout_why": "I compared against The Printer Review's under-$1,000 guide, its reverse-engineering guide, its accuracy explainer, its Raptor Pro review and its best-3D-scanners guide. They already quote Revopoint ('markers must be placed when using any laser-scanning mode') and Creality ('When scanning in Blue Laser Mode, you must use markers'). They also give the RTX 3060 minimum and say 'AMD and MAC GPUs do not currently support acceleration'. So the general marker rule is not new. What they lack: (1) None of them covers the MetroY, so nothing says it has no feature tracking at all, that its macOS support is still 'coming soon', or that it runs from an adapter or power bank. (2) The Raptor Pro review lists the Raptor Pro's marker-free laser as 'Not stated'. Creality's markerless page names the Raptor Pro and gives the limits: wired only, 30 fps, no metal, black or small parts. (3) None of them says Revopoint's manual limits GPU acceleration to RTX 30 and 40 series cards.",
+ "decides": "This backs the MetroX Pro ({after:revopoint-metrox-pro-standard}) as the top pick in the 0.02 + 0.04 mm/m line. The MetroY ({after:revopoint-metroy}) has the same published formula, but it costs $110 more at Revopoint today. Every scan with it means sticking markers, at least five in view, because it has no feature tracking. Its Mac support is listed as 'coming soon'. The MetroX Pro can drop markers in its full-field structured-light mode on 'objects with distinct surface features'. The Raptor Pro ({after:creality-raptor-pro}) does have a marker-free laser mode. But it only runs wired over USB and tops out at 30 fps, half the 60 fps it reaches with markers. Creality also excludes the metal and black parts the Raptor line is bought for. So a buyer who wants to avoid markers on machined parts gets no real advantage from it, and its volumetric rate (0.08 mm/m) is also double the MetroX Pro's. These are all maker statements. Nobody has measured them.",
+ "candidates": [
+  "Revopoint MetroX Pro",
+  "Revopoint MetroY",
+  "Creality Raptor Pro"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroY",
+   "label": "Tracking methods (base model)",
+   "value": "Marker and Global Marker only. Feature tracking is listed only for the MetroY Pro. FAQ: 'Markers are crucial for laser scanning mode' and 'Always have at least five marker points visible in the frame while scanning.'",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY Blue Laser 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy. The page's '5 Blue Light Scanning Modes' headline refers to the MetroY Pro. The base MetroY has three laser modes: 30 cross lines, 15 parallel lines and 1 single line."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Price, accuracy, OS and power",
+   "value": "$1,319.00. Volumetric accuracy 0.02 + 0.04 mm × L (m), so 0.06 mm at 1 m. OS listed as 'Windows 10/11 (64-bit), macOS 11.0(coming soon) or better'. FAQ says the scanner 'requires the supplied power adapter or power bank supply'. Connects by USB-C or Wi-Fi 6.",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY Blue Laser 3D Scanner",
+   "read": "2026-12-06",
+   "note": "0.02 + 0.04 × 1 = 0.06 mm (maker lab figure). Shipping text: 'Usually, free shipping, 3-5 business days delivery.' The page has no stock line."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Markers by mode",
+   "value": "FAQ: markers 'are necessary for laser scanning modes', and are 'optional in structured light scanning'. Tracking methods: Feature, Marker, Global Marker. Volumetric accuracy 0.02 mm + 0.04 mm × L (m). Sale price $1,209.00.",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX / MetroX Pro Blue Laser 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy. The page does not say which mode the volumetric formula was measured in. Windows minimum: i7 13th gen or Ryzen 7 5800, 32 GB, RTX 3060 8 GB. Mac minimum: M2 Pro with 16 GB."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Revo Metro manual: markers and GPU acceleration",
+   "value": "Cross Lines, Parallel Lines and Single Line each 'Requires markers for tracking'. 'Ensure at least 5 markers can be detected in a single frame.' Feature Scan, offered in the Full Field and Auto Turntable workflows, suits 'objects with distinct surface features and no repeating patterns'. Acceleration 'only supports NVIDIA GeForce RTX 30 Series and 40 Series GPUs on Windows'. AMD and Mac GPUs 'do not currently support acceleration'.",
+   "source": "https://revopedia.revopoint3d.com/en/Revometro/Usermanual",
+   "source_title": "Revopedia: Revo Metro user manual (MetroX series, MetroY series, INSPIRE 2)",
+   "read": "2026-12-06",
+   "note": "The manual says only the laser line modes need a dedicated graphics card. It lists no RTX 50 series, while the product pages say 'Supports NVIDIA GPU, AMD GPU, and Apple Mac GPU'. Revopoint's two pages disagree, so a buyer with an RTX 50 card should check with Revopoint before buying."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Marker-free blue-laser conditions",
+   "value": "Raptor Pro is named as supported. 'Currently supported with a USB wired connection'. 'Maximum frame rate in marker-free mode: 30 fps', stable 23–28 fps. Unsuitable for mirrors, black light-absorbing materials, glazed materials, and 'Metals and other special materials'. 'Not suitable for small objects'. Memory use is higher than in laser mode with markers, and CPU use is about 100%.",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: Blue Laser Markerless Scanning",
+   "read": "2026-12-06",
+   "note": "Direct fetch returns only the title; read through the r.jina.ai proxy. Compare the 60 fps blue-laser figure in our Raptor Pro record (Creality spec): 30 fps is half of it. The page also lists Raptor, RaptorX, Sermoon P1/S1/X1 and Pika."
+  },
+  {
+   "product": "general",
+   "label": "Why laser line scanners lean on markers (maker's words)",
+   "value": "Markers 'help to distribute alignment errors evenly across the scan' by 'providing a network of fixed points that enable the software to realign and recalibrate'. 'Without them, errors can accumulate, especially on large, featureless surfaces.' The table lists MetroY Series at 0.02 mm + 0.04 mm × L and MetroX at 0.025 mm + 0.05 mm × L.",
+   "source": "https://www.revopoint3d.com/blogs/blog/understanding-volumetric-accuracy",
+   "source_title": "Revopoint: Understanding Volumetric Accuracy",
+   "read": "2026-12-06",
+   "note": "Posted 2025-09-05. The post does not say whether the volumetric formulas were measured with markers."
+  }
+ ],
+ "unsourced": [
+  "Whether Revopoint's MetroX Pro and MetroY volumetric formulas were measured with markers or global markers: the product pages and the volumetric-accuracy blog do not say.",
+  "Creality's Raptor Pro wiki user manual with its tracking-mode table: wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro/user-manual returns 404, and search turned up only the Raptor Pro Max manual.",
+  "Raptor Pro accuracy in marker-free mode: Creality's markerless page gives no accuracy figure for it.",
+  "MetroY frame rate over Wi-Fi compared with USB: neither the product page nor the Revo Metro manual gives numeric frame rates."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 18,
+  "cost_usd_list": 1.422658
+ }
+}
