@@ -1,0 +1,104 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that none of the under-$300 picks (Moose Lite, Seal Lite, Lynx, Fox, Ferret SE) has a named measured accuracy test. The nearest lab data is for sibling models: Kersten et al. (ISPRS, 2026-07-22) measured the full 3DMakerpro Moose against a ZEISS ATOS 5 reference at 0.10-0.13 mm standard deviation on 100-160 mm objects, the best of the three low-cost scanners they tested. Notebookcheck (2026-07-16) measured the Ferret Pro 0.335 mm short on a 150 mm gauge, against its 0.1 mm claim.",
+ "standout": 2,
+ "standout_why": "I compared four pages ChatGPT cited and one result it also got: theprinterreview.com best-cheap-3d-scanners (2026-11-30), buildnreview.com Moose Lite, scan3dlab.com teens/school (2026-10-23), 3dprinting.com/3d-scanners (July 2026) and theprinterreview.com small-objects. Every one uses maker accuracy figures only. theprinterreview says 'We haven't tested these scanners hands-on; every figure is the maker's own', scan3dlab says 'manufacturer figures, not measured by us', and buildnreview calls its page a preview 'compiled from manufacturer specifications'. None cites Kersten, Notebookcheck's gauge test or 3D Printing Industry's Seal and Mole measurements. ChatGPT's own answer says its accuracy chart is 'not independently measured whole-object accuracy'. It scores 2 rather than 3 because no measurement is of an in-band model.",
+ "decides": "It does not overturn the pick, because nothing in band was measured. It does change how the pick should be worded. The Moose Lite (store $239, sale to about Dec 14) can be described as the budget version of the scanner a university lab found the most accurate of three low-cost units. Its own 0.05 mm figure stays labelled as the maker's claim, and the page must say the test was on the $419 Moose, not the Lite. For the Ferret SE 'best for large objects' row, the page should warn that its Ferret Pro sibling measured 0.335 mm off on a 150 mm gauge, about three times its 0.1 mm claim. The Seal Lite stays the small-object pick on maker figures and on Fabbaloo's hands-on remark ('slightly less good' than the Seal, 'tracking seemed a little bit more difficult'). Its sibling Seal was measured by 3D Printing Industry at 0.02 mm (X/Z) and -0.16 mm (Y) on a 15 × 20 × 25 mm block.",
+ "candidates": [
+  "3DMakerpro Moose Lite",
+  "3DMakerpro Seal Lite",
+  "3DMakerpro Lynx",
+  "3DMakerpro Fox",
+  "3DMakerpro Mole",
+  "Creality CR-Scan Ferret SE"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Moose (full model, not Lite)",
+   "label": "Deviation from ZEISS ATOS 5 reference, Einstein bust (160 mm high)",
+   "value": "mean 0.03 mm, standard deviation 0.13 mm, span 1.19 mm (POP 3 Plus SD 1.26 mm, MetroX SD 0.47 mm)",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten, Marsmann, Przybilla: Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End, ISPRS Archives XLIX-B1-2026, pp. 263-270 (2026-07-22)",
+   "read": "2026-12-06",
+   "note": "From Table 3, read through r.jina.ai. Settings: handheld EasyScan mode, Fine resolution, geometry tracking, factory calibration only, JMStudio, scanned March 2025. The paper lists the Moose at EUR 700. The Moose Lite was not tested."
+  },
+  {
+   "product": "3DMakerpro Moose (full model, not Lite)",
+   "label": "Deviation from ZEISS ATOS 5 reference, staircase model (100 × 100 × 100 mm) and Moai figure (140 mm)",
+   "value": "Staircase: mean 0.09 mm, SD 0.10 mm, span 1.36 mm. Moai: mean 0.05 mm, SD 0.10 mm.",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026 (2026-07-22)",
+   "read": "2026-12-06",
+   "note": "Tables 5 and 6. MetroX also had SD 0.10 mm on the staircase but a span of 8.04 mm. The paper's conclusion: 'the Moose scanner from 3DMakerPro proved to be the most accurate system' and 'the most robust against different material properties'."
+  },
+  {
+   "product": "3DMakerpro Moose (full model, not Lite)",
+   "label": "Flatness deviation, granite plate 300 × 300 mm",
+   "value": "mean 0.89 mm, SD 0.60 mm, max ±1.89 mm (MetroX: mean -0.40 mm, SD 0.29 mm)",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026 (2026-07-22)",
+   "read": "2026-12-06",
+   "note": "Table 2. This is the one test object where the MetroX beat the Moose: error grew on a large flat part. The abstract says the Moose came close to high-end scanners only 'in some cases'."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro (sibling of the Ferret SE)",
+   "label": "Length error on a 150 mm setting gauge",
+   "value": "0.335 mm short (scan 149.67 mm vs caliper 150.005 mm; maker claim 0.1 mm)",
+   "source": "https://www.notebookcheck.com/3D-Scanner-zum-kleinen-Preis-Was-der-Creality-Ferret-Pro-kann.1343967.0.html",
+   "source_title": "Notebookcheck (Silvio Werner): 3D-Scanner zum kleinen Preis: Was der Creality Ferret Pro kann (published 2026-07-16, updated 2026-10-05)",
+   "read": "2026-12-06",
+   "note": "The gauge is specified to 0.003 mm, and the caliper display uncertainty is about ±0.035 mm. Length was taken with the CrealityScan quick-measure tool. The scanner held a continuous 30 fps on an RTX 3070 laptop. This is the Pro ($359), not the SE. The article does not say whether they share optics, though both carry the same maker specs (0.1 mm, 0.16 mm, 30 fps, 105 g)."
+  },
+  {
+   "product": "3DMakerpro Seal (full model, sibling of the Seal Lite)",
+   "label": "Measured dimensional error",
+   "value": "15 × 20 × 25 mm block: 0.02 mm on X and Z, -0.16 mm on Y. Motorcycle indicator: -0.053 mm. Suspension leg: 0.104 mm.",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "3D Printing Industry (Alex Tyrer-Jones): Review: 3DMakerpro Seal (2024-02-08)",
+   "read": "2026-12-06",
+   "note": "Block scanned in turntable mode. The article gives no instrument or nominal sizes for the indicator and suspension parts. The Seal Lite was not tested."
+  },
+  {
+   "product": "3DMakerpro Seal Lite",
+   "label": "Hands-on comparison with the Seal (qualitative, no mm)",
+   "value": "'the scan was slightly less good, but still excellent'; 'tracking seemed a little bit more difficult with the Seal Lite'",
+   "source": "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-seal-3d-scanner-part-3",
+   "source_title": "Fabbaloo: Hands On With The 3DMakerpro Seal 3D Scanner, Part 3 (2023-08-29)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai because the site returns 403 directly. The article has no measured figures."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Scan-then-print hole diameters, motorbike triple clamp (average of 5 measurements)",
+   "value": "49.87 → 49.98 mm, 49.92 → 49.97 mm, 39.96 → 40.02 mm (original → printed copy)",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "source_title": "3D Printing Industry (Timur Kuznetsov): Review: 3DMakerPro Mole 3D scanner (2023-08-08)",
+   "read": "2026-12-06",
+   "note": "These figures combine scan and print error; they are not scan-only. The instrument is not named. Standard deviation was 0.022-0.027 mm on the original and 0.040-0.062 mm on the print, so the differences are +0.05 to +0.11 mm."
+  },
+  {
+   "product": "3DMakerpro Moose Lite",
+   "label": "Hands-on results (qualitative, no mm)",
+   "value": "Grapes failed ('could not see the grapes'), a shiny drink can came out 'surprisingly good', a hand drill gave intermittent 'wrong distance' areas, and texture mode was 'a bit misaligned'",
+   "source": "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-moose-lite-3d-scanner-part-3",
+   "source_title": "Fabbaloo: Hands On With The 3DMakerPro Moose Lite 3D Scanner, Part 3 (2024-06-05)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai because the site returns 403 directly. No measured figures. The store page (read 2026-12-06) shows $239, compare-at $399, with a Black Friday countdown ending in about 7.6 days. Maker specs: NIR, mono, 0.05 mm, 10 fps, 15-1,500 mm."
+  }
+ ],
+ "unsourced": [
+  "A measured accuracy test of the Moose Lite. Fabbaloo parts 1-3 have no figures, buildnreview is an untested spec preview, and Kersten tested only the full Moose.",
+  "A measured accuracy test of the Seal Lite. Fabbaloo is qualitative, and 3D Printing Industry tested only the full Seal.",
+  "A measured accuracy test of the 3DMakerpro Lynx. The 3dtechvalley review (2026-03-20) gives specs and a buyer quote only, with no caliper or reference test.",
+  "A measured accuracy test of the 3DMakerpro Fox. None was found in this pass or the 2026-12-06 under-$200 pass.",
+  "A measured accuracy test of the Ferret SE or the original Ferret. The 3dwithus Ferret review gives specs only, and Notebookcheck covers the Ferret Pro.",
+  "Whether the Ferret SE shares the Ferret Pro's scanner optics. The Notebookcheck article does not say.",
+  "Whether the ±7.60 mm and ±15.3 mm maxima Kersten reports for the POP 3 Plus and MetroX are a clipping limit. The paper does not say."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.6258810999999995
+ }
+}
