@@ -1,0 +1,134 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got says that the volumetric-accuracy formula each maker prints for its sub-$5,000 scanner covers only one scan mode: the RaptorX's 0.02 + 0.06 mm/m is for its 7-parallel-line detail mode, and its fast 34-cross-line mode is 0.05 + 0.1 mm/m (0.15 mm on a 1 m part). The EinScan Rigil's 0.04 + 0.06 mm/m is Laser HD only; its IR Rapid mode is 0.1 + 0.4 mm/m (0.50 mm at 1 m). Revopoint prints one formula each for the Trackit SR (0.065 mm at 1 m) and the MetroY Ultra (0.055 mm at 1 m), but names no mode for either.",
+ "standout": 2,
+ "standout_why": "I compared against The Printer Review's accuracy guide and its reverse-engineering guide (both cited by ChatGPT, read 2026-12-06). The accuracy guide gives the RaptorX one formula, 0.02 + 0.06 mm/m, with 'mode not stated'. It gives the Rigil only the laser formula, 0.04 + 0.06. It has no Rigil IR formula, no RaptorX cross-line formula, and no Trackit SR or MetroY Ultra row. The reverse-engineering guide does not mention the Trackit SR, the MetroY Ultra or the Sermoon P1S. Both ChatGPT answers used the RaptorX's best-mode 0.02 + 0.06 in their charts and called it 'best for automotive' or 'best for larger mechanical parts', without saying that the large-part (crossed-line) mode carries 0.05 + 0.1. Only the Raptor Pro's per-mode split, which equals the Pro Max's, is already printed in a rival page.",
+ "decides": "At a 1 m part in each scanner's fastest laser mode, the maker formulas rank: MetroY Ultra 0.055 mm, Trackit SR 0.065 mm, Rigil Laser HD 0.10 mm, Raptor Pro Max 0.10 mm (both laser modes), RaptorX 0.15 mm (34-cross). This keeps the Trackit SR (ours, $3,699, the only one with an external tracker so no markers go on the part) and the MetroY Ultra (ours, $1,899) at the top for error over part length. It also demotes ChatGPT's RaptorX automotive pick: in the mode you would use on a car part it is rated worse than the Raptor Pro Max (ours, $1,619), which costs $1,010 less. The Rigil wins on standalone use, not on error. Caveats: Revopoint does not say which mode its formulas cover, and the only named lab test (Kersten et al., ISPRS 2026) found earlier Revopoint scanners 'low' with 'systematic deviations'. Every formula here is the maker's lab claim, so the page should rank on these figures but cite Kersten next to the Revopoint rows.",
+ "candidates": [
+  "Revopoint Trackit SR",
+  "Revopoint MetroY Ultra",
+  "EinScan Rigil",
+  "EinScan Rigil Lite",
+  "Creality RaptorX",
+  "Creality Raptor Pro Max",
+  "Creality Sermoon P1S",
+  "Revopoint MetroX Pro"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Volumetric accuracy (maker)",
+   "value": "0.025 mm + 0.04 mm × L (m), listed under 'Tracking system'; 0.065 mm at 1 m, 0.105 mm at 2 m",
+   "source": "https://www.revopoint3d.com/pages/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR 3D Scanner: Wireless Optical Tracking",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The page names no scan mode for this formula. Single-frame accuracy is 0.02 mm, footnote ① 'Based on VDI/VDE 2634 part 3 and ISO 10360-13' (acceptance test). The text of footnotes ② and ③ is missing from the page. No accuracy figure is given for standalone Marker Scan mode. Arithmetic: 0.025 + 0.04×1 = 0.065; 0.025 + 0.04×2 = 0.105."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Tracking volume and tracker distance (maker)",
+   "value": "3 m³; tracker working distance 800-2,500 mm; tracking frame 587 × 569 mm at 800 mm to 2,075 × 1,778 mm at 2,500 mm",
+   "source": "https://www.revopoint3d.com/pages/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR 3D Scanner: Wireless Optical Tracking",
+   "read": "2026-12-06",
+   "note": "This is the condition behind its marker-free claim: the part has to sit inside the tracker's field. The page also says the scanner 'operates wirelessly and independently for standalone marker scanning', so standalone use still needs markers."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "US store price",
+   "value": "$3,699 Standard Edition (in stock); $4,399 CMM Edition",
+   "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR: Wireless Optical Tracking 3D Scanner | Marker-free & Portable",
+   "read": "2026-12-06",
+   "note": "Read with storecheck.py product. Variant 53500981674349 is available, compare-at equals price. The bundles with Revo Design Pro ($5,039) and Geomagic Design X Go ($6,573) are over $5,000."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Volumetric accuracy (maker)",
+   "value": "0.015 mm + 0.04 mm × L (m); 0.055 mm at 1 m, 0.095 mm at 2 m",
+   "source": "https://www.revopoint3d.com/pages/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra 3D Scanner - Engineered for Measurement",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. No mode or alignment condition is named, and no test standard is given, only that figures come 'from a controlled lab' and actual results 'might vary'. Single-frame accuracy is up to 0.015 mm and precision up to 0.01 mm. Marker-free is stated only for full-field structured light ('feature-rich workpieces marker-free'), which needs spray on dark or shiny surfaces. The page does not say whether the laser-line modes can run marker-free. Laser modes need an NVIDIA RTX 3060 8 GB at minimum; 'AMD and MAC GPUs do not currently support acceleration'."
+  },
+  {
+   "product": "EinScan Rigil",
+   "label": "Volumetric accuracy per mode (maker)",
+   "value": "Laser HD: up to 0.04 + 0.06 mm/m (0.10 mm at 1 m); IR Rapid: up to 0.1 + 0.4 mm/m (0.50 mm at 1 m)",
+   "source": "https://www.einstar.com/pages/einscan-rigil-specs",
+   "source_title": "EinScan Rigil specs (EINSTAR)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The 24 GB and 32 GB columns have the same figures. The page gives no test standard and no footnotes. Alignment: Laser HD 'Global Markers / Markers / Features'; IR Rapid 'Global Markers / Markers / Features / Texture / Hybrid'. Light: 25+25 crossed blue lines (4,800,000 points/s), 7 parallel (1,620,000 points/s), IR VCSEL (16,000,000 points/s). Arithmetic at 1 m: 0.04 + 0.06 = 0.10; 0.1 + 0.4 = 0.5."
+  },
+  {
+   "product": "EinScan Rigil",
+   "label": "US store price and marker-free condition",
+   "value": "$4,699 (24 GB / 32 GB; the page shows no price difference); marker-free blue laser 'through a Laser + IR hybrid scan mode'",
+   "source": "https://www.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | EINSTAR",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. No stock or pre-order notice is shown. A free Accessories Pro Kit ($399 regular) comes with it. Marker-free laser relies on geometric features, with color-based Texture-Assisted Alignment on low-feature surfaces. No volumetric figure is printed for the hybrid mode. The product page today has no per-device verification wording; that phrase ('confirmed of each device') comes from The Printer Review."
+  },
+  {
+   "product": "EinScan Rigil Lite",
+   "label": "US store price; accuracy",
+   "value": "$3,099 (compare-at $3,499), 24 GB + 512 GB SSD; no accuracy figure printed on the product or specs page",
+   "source": "https://www.einstar.com/pages/einscan-rigil-lite-specs",
+   "source_title": "EinScan Rigil Lite specs (EINSTAR)",
+   "read": "2026-12-06",
+   "note": "Price is from https://www.einstar.com/products/einscan-rigil-lite, read the same day through r.jina.ai, with no stock notice shown. Specs: 17+17 crossed blue lines (2,940,000 points/s), 7 parallel (1,620,000 points/s), IR VCSEL. Laser HD alignment: Global Markers / Markers / Features. The product page says 'marker-free laser scanning with natural geometric features as tracking references'."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "Volumetric accuracy per mode (maker)",
+   "value": "7 blue parallel lines: 0.02 mm + 0.06 mm/m (0.08 mm at 1 m); 34 blue cross lines: 0.05 mm + 0.1 mm/m (0.15 mm at 1 m); NIR: '/' (none printed)",
+   "source": "https://www.creality.com/products/creality-raptorx-3d-scanner",
+   "source_title": "Creality RaptorX",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The spec table came out flattened, so the cell alignment is a careful reading, not a clean grid. A search snippet (not opened) shows Digitec and 3DJake listing the same 0.05 + 0.1 for the 34-cross mode. Footnote [1]: 'Accuracy is evaluated in laboratory conditions (measurement object is 100mm sphere pair)'. Marker-free laser: 'Available in wired PC scanning mode.' The 0.02 + 0.06 that ChatGPT and The Printer Review quote is the slower parallel-line mode only."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "US store price",
+   "value": "$2,629 (compare-at $4,599); estimated shipping Dec 6 - Dec 8",
+   "source": "https://store.creality.com/products/creality-raptorx",
+   "source_title": "Creality RaptorX 3D Scanner (Creality Store)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai (the store is headless). The URL with the -3d-scanner suffix returns a 404. Not on Amazon by amzcheck search."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Volumetric accuracy and tracking per mode (maker)",
+   "value": "7 parallel blue laser: 0.02 + 0.08 mm/m; 42 cross blue laser: 0.02 + 0.08 mm/m (0.10 mm at 1 m in either laser mode); NIR: 0.075 + 0.1 mm/m (0.175 mm at 1 m)",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Raptor Pro Max user manual (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Tracking modes: both laser columns 'Marker/Global Marker/Marker-Free'; NIR 'Geometry/Texture'. Scanning rates: 420,000 / 1,260,000 / 3,580,000 points/s. Footnote: figures are from lab conditions, and vibration and temperature can change results. The fast crossed mode keeps the same formula as the detail mode, unlike the RaptorX. Our record already carries the wired-PC-only marker-free condition from creality.com."
+  },
+  {
+   "product": "general",
+   "label": "Only named lab test of Revopoint maker formulas",
+   "value": "'The accuracy of both Revopoint scanners is low, and they exhibit systematic deviations' (Pop 3 Plus and MetroX vs ZEISS ATOS 5 reference)",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/",
+   "source_title": "Kersten, Marsmann, Przybilla: Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (ISPRS Archives XLIX-B1-2026)",
+   "read": "2026-12-06",
+   "note": "From the abstract. It tested the MetroX, not the MetroX Pro, MetroY Ultra or Trackit SR, so cite it as a caution next to Revopoint formulas, not as a measurement of these models."
+  }
+ ],
+ "unsourced": [
+  "A volumetric accuracy figure for the EinScan Rigil Lite: none on its product page or einstar.com specs page.",
+  "A volumetric figure for the Rigil's marker-free Laser + IR hybrid mode: not on the product or specs page. The hornero3dx Rigil brochure PDF was too large to open.",
+  "The RaptorX NIR volumetric figure: the creality.com spec table shows '/'.",
+  "The Sermoon P1S per-mode accuracy table: the wiki user-manual URL I tried returned a 404.",
+  "The text of the Trackit SR spec footnotes ② and ③, which may say which mode the 0.025 + 0.04 formula covers: missing from the page.",
+  "Which mode and alignment the MetroY Ultra's 0.015 + 0.04 formula covers: the page does not say.",
+  "Per-scanner numeric errors from Kersten et al. 2026: only the abstract was opened.",
+  "A named reviewer's measured volumetric error for the Trackit SR, MetroY Ultra, Rigil, Rigil Lite or RaptorX: not searched within the call budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.6222324000000004
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states any measured accuracy figure for a candidate. The one named lab test of a Revopoint Metro scanner, Kersten et al. (ISPRS 2026, ZEISS ATOS 5 reference), measured the MetroX at a 0.10 mm standard deviation on a 100 mm staircase and 0.29 mm on a 300 mm granite plate, far above what its maker formula implies. CNC Kitchen's ball bars put the Raptor Pro within about ±0.02 mm on bars of about 150 and 250 mm.",
+ "standout": 2,
+ "standout_why": "Pages compared: The Printer Review's accuracy guide (2026-11-30, cited), its reverse-engineering guide (2026-11-30, cited), 3dprinting.com/3d-scanners (cited) and smashingrobotics.com's handheld guide (in the results). Every accuracy figure on these pages is a maker spec or arithmetic on one. The Printer Review says outright that it hasn't tested the scanners and that every figure is the maker's rating. None of the four cites Kersten/ISPRS, CNC Kitchen or 3DVF. The only 'tested' line I found was smashingrobotics' Raptor gauge block, which 'came in within the published spec' with no figure given. ChatGPT's own answer says its figures are 'not independently verified measurements'. Its accuracy charts rank the MetroX Pro first on the Revopoint formula.",
+ "decides": "It undercuts ChatGPT's main argument for the MetroX Pro, that it is the most precise for the money according to its formula. The only lab test of a MetroX (the base model, turntable mode) found 'low' accuracy with systematic deviations. So formula rankings should not decide the pick, and any Revopoint formula used must carry the Kersten caveat. It does not decide among the map's top three: the Trackit SR, Rigil and Rigil Lite have no named measured accuracy. The Trackit SR's marker-free case rests on 3D With Us's hands-on test (marker-free table scan, first calibration over an hour), not on a measured error. If a measured figure has to anchor the page, the CNC Kitchen-tested Raptor Pro (ours, cj:creality) is the only candidate under $5,000 with a named ball-bar result within spec. The Raptor Pro Max shares its rating but has not been tested.",
+ "candidates": [
+  "Revopoint Trackit SR",
+  "EINSTAR EinScan Rigil",
+  "EINSTAR EinScan Rigil Lite",
+  "Revopoint MetroY Ultra",
+  "Creality RaptorX",
+  "Creality Raptor Pro Max",
+  "Creality Raptor Pro",
+  "Revopoint MetroX Pro",
+  "Revopoint MetroX",
+  "EINSTAR Rockit",
+  "3DMakerpro Moose"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroX",
+   "label": "Mean deviation and standard deviation vs ZEISS ATOS 5 reference, 100 × 100 × 100 mm PLA staircase",
+   "value": "mean -0.13 mm, SD 0.10 mm, span 8.04 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten, Marsmann, Przybilla: Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (ISPRS Archives XLIX-B1-2026, 263-270)",
+   "read": "2026-12-06",
+   "note": "Table 5. The PDF was read through r.jina.ai. The study tested the base MetroX, not the MetroX Pro, in turntable mode at 0.05 mm resolution after user calibration on a reference plate. Published 2026-07-22. For comparison on the same object: Hexagon MARVELSCAN SD 0.08 mm, 3DMakerpro Moose SD 0.10 mm, Revopoint POP 3 Plus SD 0.66 mm."
+  },
+  {
+   "product": "Revopoint MetroX",
+   "label": "Flatness deviation on a 300 × 300 mm granite surface plate",
+   "value": "mean -0.40 mm, SD 0.29 mm, max ±1.41 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026",
+   "read": "2026-12-06",
+   "note": "Table 2. MARVELSCAN on the same plate: SD 0.08 mm, max ±0.25 mm. Abstract (read on the article page the same day): 'The accuracy of both Revopoint scanners is low, and they exhibit systematic deviations.' The paper reports no sphere-distance or length errors, so this is not a volumetric test in the VDI/VDE sense."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Standard deviation vs ZEISS ATOS 5 reference, Einstein bust (160 mm tall) and staircase",
+   "value": "SD 0.13 mm (bust), 0.10 mm (staircase)",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026",
+   "read": "2026-12-06",
+   "note": "Tables 3 and 5. Hand-held EasyScan, Fine mode, markerless geometry tracking, factory calibration. The abstract says the Moose 'in some cases' comes close to the high-end scanners. MARVELSCAN on the bust: SD 0.13 mm. This is a low-budget reference point, not a contender under $5,000."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Ball-bar length error (bars with roughly 250 mm and 150 mm sphere spacing)",
+   "value": "within about ±0.02 mm of reference, one reading slightly over spec",
+   "source": "https://www.cnckitchen.com/blog/creality-raptor-pro-vs-revopoint-metro-y-pro",
+   "source_title": "CNC Kitchen: Creality Raptor Pro vs. Revopoint Metro Y Pro: Which 3D Scanner Should You Buy?",
+   "read": "2026-12-06",
+   "note": "Stefan Hermann, 2026-09-06. Both units were provided for review, and the article says it is not sponsored by either maker. The maker formula 0.02 + 0.08 mm/m allows 0.032 mm at 150 mm and 0.04 mm at 250 mm. Per-reading values appear only in chart images. The Raptor Pro Max carries the same rating but was not tested."
+  },
+  {
+   "product": "Revopoint MetroY Pro",
+   "label": "Ball-bar length error, same test",
+   "value": "within about ±0.03 mm, two short-bar readings slightly over spec",
+   "source": "https://www.cnckitchen.com/blog/creality-raptor-pro-vs-revopoint-metro-y-pro",
+   "source_title": "CNC Kitchen: Creality Raptor Pro vs. Revopoint Metro Y Pro",
+   "read": "2026-12-06",
+   "note": "The maker formula 0.02 + 0.04 mm/m allows 0.026 mm at 150 mm and 0.03 mm at 250 mm. This is the MetroY Pro, not the MetroY or MetroY Ultra that we list. The same article measured the Raptor Pro's finest resolution at 0.07 mm vs 0.15 mm on the MetroY Pro."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Ball-plate verification against the 0.015 mm spec",
+   "value": "first two attempts over 0.015 mm; about 0.0002 mm after recalibration",
+   "source": "https://3dvf.com/en/redaction/revopoint-metroy-ultra-3d-scanner-0-015mm-accuracy-one-click-verification/",
+   "source_title": "3DVF: Revopoint MetroY Ultra 3D scanner: 0.015mm accuracy, One-Click Verification!",
+   "read": "2026-12-06",
+   "note": "3DVF, 2026-06-03. The article is labelled 'In partnership with Revopoint'. The failed attempts have no numeric values. This uses Revopoint's own ball plate and software, not an independent reference, so it checks calibration rather than measuring volumetric error on a part."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Hands-on marker-free and setup observations",
+   "value": "first calibration took more than 1 hour; marker-free dining-table test needed 9 scans and 5 manually picked match points; Sea-Doo took about 2-3 h scanning plus 2-3 h processing",
+   "source": "https://3dwithus.com/revopoint-trackit-sr-review-large-object-3d-scanning",
+   "source_title": "3D With Us: Revopoint Trackit SR Review: Hands-On Large Object 3D Scanning",
+   "read": "2026-12-06",
+   "note": "Max Funkner, 2026-09-15 (updated 2026-10-07). He ran the CMM Edition ball-plate check but published no deviation values. Only the dining-table test was stated as marker-free, and the kit ships with 20 magnetic and 200 sticky markers. The page does not say whether the unit was supplied."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "Battery runtime and recharge, reviewer-observed",
+   "value": "about 3-4 h per charge, about 1.5 h to recharge",
+   "source": "https://maketecheasier.com/review/creality-raptorx-review/",
+   "source_title": "Make Tech Easier: 3D Scan Yourself or Even a Car With The Creality RaptorX",
+   "read": "2026-12-06",
+   "note": "Crystal Crowder, 2024-12-27, marked as a sponsored article made possible by Creality. There is no accuracy or dimensional test, and the trash-can scan used at least 80 markers."
+  }
+ ],
+ "unsourced": [
+  "A named measured accuracy figure for the EinScan Rigil or Rigil Lite. All3DP, 3DPrinting.com, 3D Printing Industry and TCT carry launch coverage only. Shining 3D's per-unit 1,000 mm sphere-rod test is a maker claim. A 3dtechvalley.com 'review' gives figures with no method, so I left it out.",
+  "A measured accuracy or deviation figure for the Trackit SR. 3D With Us ran the ball plate but printed no result. The All3DP review of the original Trackit returned 403.",
+  "Any hands-on measured test of the Raptor Pro Max (launched 2026-11-19). Search found only launch news and the Creality manual.",
+  "A measured accuracy test of the RaptorX. The only hands-on review (Make Tech Easier, sponsored) reports none.",
+  "Any named lab test of the MetroX Pro. Kersten tested the base MetroX in turntable mode, so its figures cannot be moved over to the Pro's laser modes.",
+  "Per-reading ball-bar values in the CNC Kitchen article (image-only charts) and the numeric errors for 3DVF's two failed MetroY Ultra attempts.",
+  "The Hackster Raptor Pro review returned 403. 3DPrint.com's Raptor Pro review (2025-05-08, unit provided by Creality) gives no measured figures, only images.",
+  "A measured test of the EINSTAR Rockit (not re-read today)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.6593072000000002
+ }
+}

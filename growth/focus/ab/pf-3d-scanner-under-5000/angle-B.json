@@ -1,0 +1,148 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states the rated error at a given part length for the Trackit SR, MetroY Ultra or Sermoon P1S. Worked out from the makers' formulas, the $1,899 MetroY Ultra rates lower than every more expensive pick at every length up to its 2 m maximum (0.055 mm at 1 m, against 0.065 mm for the Trackit SR and 0.10 mm for the Rigil). Above 2 m, the Trackit SR is the only candidate under $5,000 that both tracks without markers on the part and is rated under 0.2 mm at 4 m (0.185 mm).",
+ "standout": 2,
+ "standout_why": "I compared three cited The Printer Review pages: the accuracy guide, the reverse-engineering guide (prices checked 2026-11-30) and the best 3D scanners guide. They already work out error at 300 mm, 1 m and 2 m for the MetroX Pro, Raptor Pro / Pro Max, RaptorX and EinScan Rigil (Rigil 0.10 mm at 1 m), so those rows add nothing new. None of the three names the Trackit SR, MetroY Ultra or Sermoon P1S, and none works out error at the 4 m maximum that the Trackit SR, P1S and Raptor Pro Max claim. This is not a 3 because ChatGPT's own second answer already showed a 500 mm slider estimate for the MetroY Ultra and Trackit SR (0.035 and 0.045 mm). All the figures are maker lab claims, and no named test covers any of these models.",
+ "decides": "This changes the pick. ChatGPT made the EinScan Rigil its overall #1, but its maker formula is higher than the Trackit SR's at every length (0.04 + 0.06 mm/m against 0.025 + 0.04 mm/m) and it costs $1,000 more. What the Rigil's extra money buys is the built-in computer, not accuracy. For the lowest rated error per dollar, the MetroY Ultra (ours, $1,899) beats every more expensive option up to 2 m. Its laser modes need markers and it needs a PC with an RTX 3060, or a Mac with an M2 Pro. For parts of 2 to 4 m, or work without markers on the part, the Trackit SR (ours, $3,699) wins. The $1,800 more it costs than the MetroY Ultra buys optical tracking and range, not accuracy: the two formulas share the same 0.04 mm/m rate, so the Trackit SR is rated a constant 0.01 mm worse at every length. The Rigil keeps the standalone segment. Wherever a Revopoint formula decides a pick, cite Kersten et al. (ISPRS 2026), who rated two other Revopoint scanners low with systematic deviations.",
+ "candidates": [
+  "Revopoint MetroY Ultra",
+  "Revopoint Trackit SR",
+  "EINSTAR EinScan Rigil",
+  "EINSTAR EinScan Rigil Lite",
+  "Creality Sermoon P1S",
+  "Creality RaptorX",
+  "Creality Raptor Pro Max",
+  "Revopoint MetroX Pro"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Rated volumetric error at 0.5 / 1 / 2 m (maker formula)",
+   "value": "0.035 mm / 0.055 mm / 0.095 mm",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra: Advanced Blue Light Metrology Scanner",
+   "read": "2026-12-06",
+   "note": "0.015 + 0.04 × L: 0.015+0.02=0.035; 0.015+0.04=0.055; 0.015+0.08=0.095. The page gives a maximum scan volume of 2 × 2 × 2 m and names no mode for the formula. Laser-line modes use markers or global markers; only the structured-light mode is marker-free. Read through r.jina.ai."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Price and stock",
+   "value": "$1,899 Standard Edition, in stock",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra: Advanced Blue Light Metrology Scanner",
+   "read": "2026-12-06",
+   "note": "From storecheck .js: variant 53192326250861 $1,899, available. The page says In Stock and delivery in 3-5 business days. The minimum computer is Windows with an i7 13th Gen, 32 GB and an RTX 3060 8 GB, or macOS with an M2 Pro and 16 GB."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Rated volumetric error at 0.5 / 1 / 2 / 4 m (maker formula, tracking system)",
+   "value": "0.045 mm / 0.065 mm / 0.105 mm / 0.185 mm",
+   "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR: Wireless Optical Tracking 3D Scanner",
+   "read": "2026-12-06",
+   "note": "0.025 + 0.04 × L: 0.045; 0.065; 0.105; 0.025+0.16=0.185. The page labels it 'Volumetric Accuracy (Tracking system)'. Object range 10 mm to 4 m, tracking volume 3 m³, tracker at 800-2,500 mm. Markers are still used in standalone Marker Scan mode and when the tracker is repositioned. The proxy page showed a cached-403 warning."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Price and stock",
+   "value": "$3,699 Standard Edition, available",
+   "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR: Wireless Optical Tracking 3D Scanner",
+   "read": "2026-12-06",
+   "note": "From storecheck .js: variant 53500981674349 $3,699, compare-at $3,699, available. The CMM Edition is $4,399."
+  },
+  {
+   "product": "Revopoint Trackit SR vs MetroY Ultra",
+   "label": "Extra cost of the Trackit SR and the difference in rated error",
+   "value": "$1,800 more; rated 0.010 mm worse at every length",
+   "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR: Wireless Optical Tracking 3D Scanner",
+   "read": "2026-12-06",
+   "note": "$3,699 − $1,899 = $1,800. (0.025 + 0.04L) − (0.015 + 0.04L) = 0.010 mm at any L. The inputs come from both store pages, both read 2026-12-06."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Rated volumetric error at 0.5 / 1 / 2 m (maker formula)",
+   "value": "0.070 mm / 0.100 mm / 0.160 mm",
+   "source": "https://www.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | EINSTAR",
+   "read": "2026-12-06",
+   "note": "0.04 + 0.06 × L. The page gives the formula with no mode and no maximum object size. Compared with the Trackit SR, (0.04+0.06L) − (0.025+0.04L) = 0.015 + 0.02L > 0, so it is rated higher at every length. Read through r.jina.ai."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Price",
+   "value": "$4,699, with a free $399 Accessories Pro Kit",
+   "source": "https://www.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | EINSTAR",
+   "read": "2026-12-06",
+   "note": "The page shows one price and no compare-at price. The banner 'Limited Time: Buy Rigil, Get a FREE $399 Accessory Bundle!' gives no end date. There is no pre-order notice. Marker-free laser works on feature-rich objects in Standalone and PC modes."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil Lite",
+   "label": "Price",
+   "value": "$3,099 (regular $3,499)",
+   "source": "https://www.einstar.com/products/einscan-rigil-lite",
+   "source_title": "EinScan Rigil Lite | EINSTAR",
+   "read": "2026-12-06",
+   "note": "The page prints no accuracy figure, so no error at length is worked out. It lists 17+17 crossed and 7 parallel laser lines, 24 GB of RAM, and marker-free laser for feature-rich surfaces."
+  },
+  {
+   "product": "Creality Sermoon P1S",
+   "label": "Rated volumetric error at 1 / 2 / 4 m (maker formula)",
+   "value": "0.10 mm / 0.18 mm / 0.34 mm",
+   "source": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
+   "source_title": "Creality Sermoon P1S All-in-One 3D Scanner",
+   "read": "2026-12-06",
+   "note": "0.02 + 0.08 × L, no mode given. The stated range is 5 mm to 4,000 mm for blue laser and NIR combined. The price is $2,069 (compare-at $2,299), with an estimated ship date of Dec 6-8. The marker-free asterisk has no footnote on the page. Read through r.jina.ai."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Rated volumetric error at 1 / 2 / 4 m (maker formula, blue laser)",
+   "value": "0.10 mm / 0.18 mm / 0.34 mm",
+   "source": "https://www.creality.com/products/creality-raptor-pro-max",
+   "source_title": "Creality Raptor Pro Max",
+   "read": "2026-12-06",
+   "note": "0.02 + 0.08 × L. Footnote: 'Accuracy measured under laboratory conditions.' Blue laser covers objects from 5 to 4,000 mm. Marker-free blue laser is 'for suitable objects', and the footnote says '*Available in wired PC scanning mode.'"
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Rated volumetric error at 0.5 / 1 m (maker formula)",
+   "value": "0.040 mm / 0.060 mm; nothing above 1 m",
+   "source": "https://store.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro: Professional 3D Laser Scanner",
+   "read": "2026-12-06",
+   "note": "0.02 + 0.04 × L. The maximum scan volume is 1 × 1 × 1 m. The Standard Edition is $1,209. Rival pages already work out the 1 m figure."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "Price and stock",
+   "value": "$2,629 (compare-at $4,599), estimated ship Dec 6-8",
+   "source": "https://store.creality.com/products/creality-raptorx",
+   "source_title": "Creality RaptorX",
+   "read": "2026-12-06",
+   "note": "The maker page prints only 'up to 0.02 mm' with no type and no volumetric formula, so no error at length is worked out. The Printer Review's 0.02 + 0.06 mm/m does not appear on the maker page."
+  },
+  {
+   "product": "general",
+   "label": "Named lab test of Revopoint formulas",
+   "value": "Kersten et al. call both tested Revopoint scanners (POP 3 Plus, MetroX) 'low' in accuracy, with systematic deviations",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/",
+   "source_title": "Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (ISPRS Archives XLIX-B1-2026)",
+   "read": "2026-12-06",
+   "note": "Published 2026-07-22. It did not test the MetroY Ultra or the Trackit SR. Cite it wherever a Revopoint formula decides a pick."
+  }
+ ],
+ "unsourced": [
+  "A volumetric figure for the EinScan Rigil Lite and the Creality RaptorX on their maker pages (both opened 2026-12-06; neither prints one), so neither has an error-at-length figure.",
+  "Which mode the volumetric formulas on the Rigil, Sermoon P1S and MetroY Ultra pages refer to (none of the pages says), and the Rigil's maximum object size.",
+  "Computer requirements for the Trackit SR on its product page (none listed apart from the CMM Edition's Windows-only Revo Measure).",
+  "Any named independent measurement of the MetroY Ultra, Trackit SR, Rigil, Rigil Lite, Sermoon P1S or RaptorX; every error-at-length figure here is maker arithmetic."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 18,
+  "cost_usd_list": 1.4217232999999996
+ }
+}

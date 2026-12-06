@@ -1,0 +1,202 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states the conditions on the two pro picks. The EinScan Rigil scans marker-free blue laser only in its Laser + IR hybrid mode, and its frame rate falls from up to 110 fps with a PC to up to 50 fps standalone. Revopoint's Trackit SR software (Revo Track) is x86_64-only, calibrates only over a cable, and its marker-free Track Scan needs the tracker and the part to stay still.",
+ "standout": 2,
+ "standout_why": "I compared The Printer Review's reverse-engineering guide and handheld guide and 3DPrinting.com's /3d-scanners/ guide, all three cited by ChatGPT. Neither Printer Review page mentions the Trackit SR or MetroY Ultra. Its handheld guide gives no computer or standalone details for the full Rigil, and its reverse-engineering guide says the same about compatibility. 3DPrinting.com says the Trackit covers '10mm to 6m without markers' and calls the Rigil 'fully standalone' and 'marker-free in hybrid mode', with no other conditions. None of them gives the Rigil's 50 vs 110 fps split, its PC spec (RTX 3060 Laptop, 8 GB VRAM, 64 GB DDR5, or an M1 Max-class Mac on Tahoe 26.2 with MacBook Air excluded), or its IR Rapid formula of 0.1 + 0.4 mm/m. None says Revo Track is x86_64-only, that Trackit SR calibration is wired only, or that Revo Measure runs only on Windows. ChatGPT also cited the Trackit SR user manual on Revopedia. It loaded empty directly; through the reader proxy it shows the per-mode marker rules and wired-only calibration, so those two Trackit facts are not new against chat 2's sources. The x86_64 and Windows-only Revo Measure limits and the tracker's 800-2,500 mm working distance come from Revopoint's support and product pages, which ChatGPT did not get.",
+ "decides": "The top two stay the same, but the reason to choose between them becomes concrete. The Rigil (and the Rigil Lite at $3,099) is the pick for a buyer with no workstation: it scans and processes on the device, at up to 50 fps rather than 110. A PC adds speed only if it is an NVIDIA RTX 3060 Laptop-class machine with 64 GB RAM, or an M1 Max-class Mac (not a MacBook Air). The Trackit SR always needs a computer running Revo Track, which Revopoint says is x86_64-only, and its CMM software is Windows-only. That makes the Trackit SR a Windows-workstation pick for repeated marker-free work on stationary parts within 0.8-2.5 m of the tracker. The MetroY Ultra is not a marker-free choice: its laser modes list only marker or global-marker tracking, and its GPU acceleration works only on NVIDIA.",
+ "candidates": [
+  "Revopoint Trackit SR",
+  "EINSTAR EinScan Rigil",
+  "EINSTAR EinScan Rigil Lite",
+  "Revopoint MetroY Ultra",
+  "Creality Raptor Pro Max",
+  "Creality Sermoon P1S"
+ ],
+ "findings": [
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Marker-free blue laser condition",
+   "value": "Marker-free blue laser only 'through a Laser + IR hybrid scan mode in both Standalone and PC modes'",
+   "source": "https://www.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | The Tri-Mode Laser 3D scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The spec page's alignment row for Laser HD lists only Global Markers / Markers / Features. Hybrid and Texture appear only in the IR Rapid row."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Frame rate, standalone vs PC",
+   "value": "Up to 50 fps standalone; up to 110 fps in wireless or wired PC modes",
+   "source": "https://www.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | The Tri-Mode Laser 3D scanner",
+   "read": "2026-12-06",
+   "note": "Taken from image captions on the maker's product page. Maker's claim."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "PC needed for the faster PC modes (Windows, recommended)",
+   "value": "Intel Core i7-13700H or above; NVIDIA GeForce RTX 3060 Laptop GPU or above with 8 GB VRAM; 64 GB DDR5 dual-channel; USB 3.0; Windows 11 64-bit",
+   "source": "https://einstar.com/pages/einscan-rigil-specs",
+   "source_title": "EinScan Rigil Specification",
+   "read": "2026-12-06",
+   "note": "Same rows for the 24 GB and 32 GB editions. The page lists recommended configurations only, with no minimum."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "PC needed for the faster PC modes (macOS, recommended)",
+   "value": "M1 Max / M1 Ultra / M2 Max / M2 Ultra / M3 Pro / M3 Max / M3 Ultra / M4 Pro / M4 Max / M5 and above; 24 GB RAM or more; macOS Tahoe 26.2 or later; 'MacBook Air is not among the recommended models.'",
+   "source": "https://einstar.com/pages/einscan-rigil-specs",
+   "source_title": "EinScan Rigil Specification",
+   "read": "2026-12-06",
+   "note": "Quoted from the maker's spec page."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Volumetric accuracy per mode",
+   "value": "Laser HD up to 0.04 + 0.06 mm/m; IR Rapid up to 0.1 + 0.4 mm/m",
+   "source": "https://einstar.com/pages/einscan-rigil-specs",
+   "source_title": "EinScan Rigil Specification",
+   "read": "2026-12-06",
+   "note": "Maker figures with no test conditions given. At 1 m: 0.10 mm in laser mode and 0.5 mm in IR mode (base + rate × 1 m). ChatGPT quoted only the laser figure."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Price, editions and gift",
+   "value": "$4,699, one price shown for both the 24 GB and 32 GB editions; Accessories Pro Kit ($399 regular) shown as a limited-time free gift; Add to cart, no pre-order notice",
+   "source": "https://www.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | The Tri-Mode Laser 3D scanner",
+   "read": "2026-12-06",
+   "note": "The Printer Review's handheld guide gives $4,999 for the 32 GB edition. The maker page read today shows one price, $4,699."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil",
+   "label": "Output formats",
+   "value": "STL, OBJ, PLY, 3MF, ASC, LAS",
+   "source": "https://einstar.com/pages/einscan-rigil-specs",
+   "source_title": "EinScan Rigil Specification",
+   "read": "2026-12-06",
+   "note": "The spec page lists the work mode as 'Wireless Standalone', plus 'PC- Wireless / PC-Wired' for extra computing resources."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil Lite",
+   "label": "Alignment per light source",
+   "value": "Laser HD: Global Markers / Markers / Features; IR Rapid: Markers / Features / Texture (freely combinable) / Global Marker",
+   "source": "https://einstar.com/pages/einscan-rigil-lite-specs",
+   "source_title": "EinScan Rigil Lite Specification",
+   "read": "2026-12-06",
+   "note": "Unlike the full Rigil, the Lite's spec page lists no Hybrid mode. Marker-free laser relies on part features: the product page says 'marker-free laser scanning with natural geometric features'. No volumetric accuracy row is printed."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil Lite",
+   "label": "Work modes and PC spec",
+   "value": "Standalone / PC wireless / PC wired (for extra computing); PC recommendation identical to the Rigil: RTX 3060 Laptop with 8 GB VRAM and 64 GB DDR5 on Windows 11, or M1 Max-class Apple silicon with 24 GB on Tahoe 26.2+ (no MacBook Air)",
+   "source": "https://einstar.com/pages/einscan-rigil-lite-specs",
+   "source_title": "EinScan Rigil Lite Specification",
+   "read": "2026-12-06",
+   "note": "Editions: Regular 24 GB LPDDR5 + 512 GB SSD; Limited 32 GB LPDDR5 + 1 TB SSD. Net weight 870 g with batteries; operating range -10 to 40 °C."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil Lite",
+   "label": "Price and battery",
+   "value": "$3,099 (regular $3,499), 24 GB + 512 GB option; replaceable battery rated up to 3 hours; on-device software EinScan Rigil v1.3.2",
+   "source": "https://www.einstar.com/products/einscan-rigil-lite",
+   "source_title": "EinScan Rigil Lite",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The Accessories Pro Kit is a $399 add-on here, not a gift. Optional 6 mm markers $80 on sale."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Marker rules per scan mode",
+   "value": "Track Scan: no markers, tracker required. Multi-position Scan: markers and tracker required, at least 5 markers visible. Marker Scan: markers required, no tracker",
+   "source": "https://revopedia.revopoint3d.com/en/TrackitSR/UserManual",
+   "source_title": "Trackit SR User Manual | Revopoint 3D",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai (a direct fetch returned only the page title). The manual also says 'Track Scan requires keeping the Tracker and object stationary'."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Calibration connection",
+   "value": "'Trackit SR calibration is supported only via a wired connection'; the computer must be on mains power during calibration",
+   "source": "https://revopedia.revopoint3d.com/en/TrackitSR/UserManual",
+   "source_title": "Trackit SR User Manual | Revopoint 3D",
+   "read": "2026-12-06",
+   "note": "Wired setup: the tracker's PC port goes to a USB-C port on the PC, and the tracker's 12V SCAN port goes to the scanner's USB-C port. Wi-Fi is set up once over the wired connection in Revo Track."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Software architecture and OS",
+   "value": "Revo Track 'is only compatible with x86_64 architecture'; Windows V5.7.9 (2026-07-27) and Mac V5.7.8 (2026-07-14), Mac installer named RevoTrack-5.7.8.159-mac-x86_64.pkg",
+   "source": "https://www.revopoint3d.com/pages/support-trackit-sr",
+   "source_title": "Trackit SR Support",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Revopoint does not say whether the Mac build runs on Apple silicon through translation. Only the x86_64 statement and the file name are reported here."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Measurement software OS",
+   "value": "Revo Measure (CMM Edition): 'Only Windows 10/11 Supported'; Revo Track: Windows and macOS",
+   "source": "https://www.revopoint3d.com/pages/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR 3D Scanner: Wireless Optical Tracking",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Revo Track output formats: PLY, OBJ, STL, ASC, 3MF, GLTF, FBX."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Tracker working distance and volume",
+   "value": "800-2,500 mm; tracking frame 587 × 569 mm at 800 mm to 2,075 × 1,778 mm at 2,500 mm; 3 m³ tracking volume",
+   "source": "https://www.revopoint3d.com/pages/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR 3D Scanner: Wireless Optical Tracking",
+   "read": "2026-12-06",
+   "note": "Maker spec rows. The scanner and tracker each have Wi-Fi 6; scanner battery life is up to 2.5 hours."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Battery Grip",
+   "value": "Not included in the Standard Edition ('Battery Grip is sold separately'); included in the CMM Edition with a ball plate and Revo Measure",
+   "source": "https://www.revopoint3d.com/pages/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR 3D Scanner: Wireless Optical Tracking",
+   "read": "2026-12-06",
+   "note": "The user manual repeats it: 'The Battery Grip is not included in the standard edition.'"
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Dark and shiny parts, operating temperature",
+   "value": "The 30 cross-line laser mode 'enables direct scanning of black, reflective, and metallic surfaces without markers'; recommended ambient 20-25 °C",
+   "source": "https://www.revopoint3d.com/pages/support-trackit-sr",
+   "source_title": "Trackit SR Support",
+   "read": "2026-12-06",
+   "note": "Maker FAQ claims. The FAQ also says markers are needed for standalone Marker Scan and when repositioning the tracker."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Computer and GPU acceleration",
+   "value": "Windows minimum: Intel i7 13th Gen or AMD Ryzen 7 5800, 32 GB RAM, NVIDIA RTX 3060 (8 GB); recommended RTX 4060 (8 GB) and 64 GB. macOS minimum: M2 Pro with 16 GB. 'AMD and MAC GPUs do not currently support acceleration' (laser modes)",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra: Advanced Blue Light Metrology Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Supported OS: Windows 10/11 64-bit and macOS 11.0+. Revo Metro is free on Windows and macOS. Revo Measure is Windows-only."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Tracking per mode",
+   "value": "Laser line modes: marker and global-marker tracking; full-field structured light: feature, marker and global-marker tracking (marker-free only on feature-rich parts); 500 × 6 mm markers in the Standard box",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra: Advanced Blue Light Metrology Scanner",
+   "read": "2026-12-06",
+   "note": "Standard $1,899, CMM Edition $2,499, In Stock, 3-5 business days. No built-in battery; Battery Grip averages about 2.5 h. Streams to a PC over Wi-Fi 6, so it is not standalone. Colour scanning works only in Auto Turntable Mode. 'The power adapter may vary depending on the country or region.'"
+  }
+ ],
+ "unsourced": [
+  "Revo Track minimum CPU, GPU and RAM for the Trackit SR: the Trackit SR product and support pages list none, the Revo Track manual on Revopedia returned HTTP 429 through the proxy, and the quick-start PDF and brochure PDF would not convert to text.",
+  "Whether Revo Track runs on Apple-silicon Macs: Revopoint's support page gives only the x86_64 statement and an x86_64 Mac installer.",
+  "How the EinScan Rigil and Rigil Lite export files off the device with no PC (USB, cloud or Wi-Fi): the product and spec pages list the output formats but not the method. Only a reseller page mentions U-disk export, so it is not used.",
+  "Rigil Lite volumetric accuracy: the maker's spec page prints none, so it is left out.",
+  "Whether the Trackit SR tracker works with any Revopoint scanner other than its own: no maker statement found on the pages read.",
+  "Creality RaptorX compatibility and price: not read this session; the Raptor Pro Max wired-only marker-free condition is already in The Printer Review's handheld and reverse-engineering guides, so it is not repeated here."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.7048773000000008
+ }
+}
