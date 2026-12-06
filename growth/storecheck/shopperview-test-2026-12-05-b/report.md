@@ -30,6 +30,24 @@ made it skip Redodo's automatic 5%.
 run and blocked nearly every reader and both adjudicators (v1 worker 12 of 14 blocked). Nobody clicked it. All
 Amazon fields are left out of the score; the Amazon offers-list power is untested.
 
+## Haiku 5.5 (added 12-06, Barry)
+Two Haiku 5.5 agents on the same brief and powers, the 26 store products only (Amazon still behind its bot check),
+read the morning after the others. Every field where Haiku differed from the 12-05 settled answer went to a fresh blind
+Opus 5.5 adjudicator on 12-06; there was one.
+
+| Reader | Right | Wrong | Accuracy | Time per product | Tokens per product (harness figure) |
+|---|---|---|---|---|---|
+| haiku_agent | 103 | 1 | 99.0% | 50–65 s | 13.5k–15.3k |
+| sonnet_agent | 103 | 1 | 99.0% | 34–42 s | 7.6k–10.5k |
+| fable_agent | 99 | 5 | 95.2% | 81–84 s | 9.5k–10.6k |
+
+Haiku's one miss: Redodo identity "different_variant" (it took the Options switcher's "Group 31 Basic", a separate
+product, for the item; the page sells the named low-temp battery). It got every cart-only discount, Hcalory's $188,
+UGREEN's no-auto-code $149.99 and the null list prices right. Caveat: read a day later, so a store change overnight could
+hide or add a miss; the one adjudicated field showed no change. It was slower than Sonnet (more tool calls per product).
+Its readers also reported shared-cart leftovers in the Agent Chrome (VIVIDSTORM VS3CJM, TORRAS WelcomeBack, ALLPOWERS
+DEALECTRIC10) and one clicked Add to Cart three times on Creality before emptying it.
+
 ## Misses by cause
 - worker v1 (14): cart-only automatic discounts 6 (BougeRV, VIVIDSTORM, Redodo, Lofree, Rexing, Hcalory), GB region
   3 (Blackview), real misreads 5 (Baseus $51.99 not on the page, BLUETTI kit identity, eSUN redirect, Tenways "unclear").

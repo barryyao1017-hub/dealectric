@@ -68,7 +68,7 @@ def baseline_norm(b: dict, item: dict) -> dict:
     return out
 
 
-AGENTS = [("a", "auditor"), ("s", "sonnet_agent"), ("f", "fable_agent")]
+AGENTS = [("a", "auditor"), ("s", "sonnet_agent"), ("f", "fable_agent"), ("h", "haiku_agent")]
 BOT = re.compile(r"bot check|captcha|robot check", re.I)
 
 
@@ -110,7 +110,8 @@ def load(d: Path):
         a = srcs.setdefault(name, {})
         for r in rows:
             if r["slug"] not in items:   # a reader that lengthened the slug (12-05 b: "...-single-apex-300")
-                r["slug"] = next((k for k in items if r["slug"].startswith(k)), r["slug"])
+                r["slug"] = next((k for k in items if r["slug"].startswith(k)), None) or \
+                    (__import__("difflib").get_close_matches(r["slug"], list(items), 1, 0.93) or [r["slug"]])[0]
             if r["slug"] not in items:
                 continue
             n = norm(r, items[r["slug"]]["amazon"])
