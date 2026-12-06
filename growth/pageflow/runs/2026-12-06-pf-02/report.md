@@ -9,7 +9,7 @@
 | which 3D scanner has no software subscription | finder | built | [3d-scanner-no-software-subscription](https://dealectric.com/3d-scanner-no-software-subscription) |
 | best 3D scanner under $200 | numbered | built | [best-3d-scanner-under-200](https://dealectric.com/best-3d-scanner-under-200) |
 
-Queue after the run: 10 queued, 0 failed:real, 30 failed:ours, 35 failed:uncovered, 4 failed:demand, 11 skipped, 56 built
+Queue after the run: 11 queued, 0 failed:real, 30 failed:ours, 35 failed:uncovered, 4 failed:demand, 11 skipped, 56 built
 
 Retire rule (off: no page is retired yet), ledger of 2026-12-06:
 - 0 pages are 45+ days old with no shopper visit, click or sale (first step for each: one rework)
