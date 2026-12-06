@@ -1,0 +1,96 @@
+{
+ "angle": "E",
+ "gap": "Among the results ChatGPT got, only the HafenCity University paper (rank 22, unquoted in both answers) gives any measured figure for a scanner under $1,000. It found that the 3DMakerpro Moose, scanning handheld with no markers, came within 0.03 mm mean and 0.13 mm standard deviation of a ZEISS ATOS 5 reference on a bust. The base Revopoint MetroX was off by -0.15 mm mean and 0.47 mm standard deviation on the same bust. No buying guide ChatGPT got states either result, or that nobody has published a measured figure for the Raptor, EINSTAR 2 or POP 4.",
+ "standout": 1,
+ "standout_why": "I compared against The Printer Review's under-$1,000 guide, its EINSTAR 2 vs Raptor comparison and its reverse-engineering guide, plus BuildNReview's best-3D-scanners list. The Printer Review pages say 'We haven't tested these scanners hands-on; every figure is the maker's own' and carry no measured figure. BuildNReview gives only an unnamed 'testers' engine-bay time. The ISPRS paper is in chat 1's results (rank 22) and its source list, so its numbers are not new to the result set. However, neither ChatGPT answer quotes them, and chat 1 even calls its accuracy chart 'theoretical manufacturer ratings, not independently measured results'. A page that puts the measured Moose and MetroX numbers next to the unmeasured top three would be new to shoppers, but the source is not new.",
+ "decides": "It does not change the top three. No named reviewer or lab has measured the Raptor, EINSTAR 2 or POP 4, so the ranking inside $1,000 still has to use the makers' volumetric figures. It supports the Moose (ours, {after:3dmakerpro-moose-3d-scanner}) as the budget pick with a named-lab figure: it beat the base MetroX on the bust, staircase and Moai, but lost to it on flatness over a granite plate (mean 0.89 vs -0.40 mm). It weakens the base MetroX: the authors describe 'very unstable scan fusion' for both Revopoint units, though they tested it in blue structured-light turntable mode, not its laser modes. The cluster rule 'no named lab has published a measured figure for these scanners in 2026' is wrong as written. It should say no named lab has measured the Raptor, EINSTAR 2, POP 4, Pika, Otter, EZ GO or MetroX Pro.",
+ "candidates": [
+  "Creality CR-Scan Raptor",
+  "EINSTAR 2",
+  "Revopoint POP 4",
+  "Revopoint MetroX Pro",
+  "Creality Pika",
+  "Creality CR-Scan Otter",
+  "EINSTAR EZ GO",
+  "3DMakerpro Moose",
+  "Revopoint MetroX (base)"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Measured deviation vs ZEISS ATOS 5 reference, Einstein bust (HafenCity University lab)",
+   "value": "mean 0.03 mm, std dev 0.13 mm, span 1.19 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten, Marsmann, Przybilla: Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (ISPRS Archives XLIX-B1-2026, pp. 263-270, published 2026-07-22)",
+   "read": "2026-12-06",
+   "note": "Table 3. Settings: factory calibration file, handheld EasyScan mode (TableScan 'impractical'), geometry-based markerless tracking, Fine mode. For comparison, the high-end Hexagon MARVELSCAN on the same bust: mean -0.00 mm, std dev 0.13 mm, span 1.06 mm. I read the PDF text through the r.jina.ai proxy because a direct fetch returned compressed binary."
+  },
+  {
+   "product": "Revopoint MetroX (base)",
+   "label": "Measured deviation vs ZEISS ATOS 5 reference, Einstein bust (HafenCity University lab)",
+   "value": "mean -0.15 mm, std dev 0.47 mm, span 15.20 mm (max ±7.60 mm)",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026 (published 2026-07-22)",
+   "read": "2026-12-06",
+   "note": "Table 3. Settings: listed as blue structured light (no laser mode stated), user calibration with the supplied plate, turntable mode with target markers, 0.05 mm point-cloud resolution. This is the base MetroX, not the MetroX Pro."
+  },
+  {
+   "product": "3DMakerpro Moose vs Revopoint MetroX (base)",
+   "label": "Measured flatness on a granite surface plate vs adjusted plane (HafenCity University lab)",
+   "value": "Moose: mean 0.89 mm, std dev 0.60 mm, max ±1.89 mm; MetroX: mean -0.40 mm, std dev 0.29 mm, max ±1.41 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026 (published 2026-07-22)",
+   "read": "2026-12-06",
+   "note": "Table 2. This is the one test where the MetroX beat the Moose. For reference, the MARVELSCAN measured mean -0.04 mm and std dev 0.08 mm. The paper's section 5.1 quotes MetroX as 0.29 mm, which is its standard deviation, not its mean."
+  },
+  {
+   "product": "3DMakerpro Moose vs Revopoint MetroX (base)",
+   "label": "Measured deviation vs ATOS 5, staircase model and Moai figure (HafenCity University lab)",
+   "value": "Staircase: Moose mean 0.09 mm, std 0.10 mm, span 1.36 mm; MetroX mean -0.13 mm, std 0.10 mm, span 8.04 mm. Moai: Moose mean 0.05 mm, std 0.10 mm; MetroX mean -0.24 mm, std 1.07 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026 (published 2026-07-22)",
+   "read": "2026-12-06",
+   "note": "Tables 5 and 6. The authors conclude 'the Pop 3 Plus and MetroX from Revopoint indicates very unstable scan fusion' and call the Moose 'suitable for applications requiring moderate levels of accuracy'. Their claim that the Moose was 'the most accurate system' overstates Tables 2-5, where the high-end MARVELSCAN and AS1 usually did better."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Caliper vs mesh measurement (Lidar News, Nathan Roe)",
+   "value": "0.04 mm difference on a Raspberry Pi",
+   "source": "https://lidarnews.com/3dmakerpro-moose-3d-scanner-review/",
+   "source_title": "3DMakerPro Moose Review: Consumer-Grade Structured Light Scanner (Lidar News)",
+   "read": "2026-12-06",
+   "note": "Single dimension, measured on the mesh in JM Studio against calipers on the part. Neither raw reading is given, and the author says measurements 'may not have been perfectly orthogonal'. Published 2025-09-02, updated 2026-10-27."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Observed frame rate in NIR mode on a mid-range phone (CNX Software, Jean-Luc Aufranc)",
+   "value": "about 1 fps on an OPPO A98 5G, against Creality's 20 fps phone spec",
+   "source": "https://www.cnx-software.com/2026/07/26/creality-pika-review-an-affordable-portable-3d-scanner-with-infrared-and-blue-laser-modes/",
+   "source_title": "Creality Pika review: an affordable portable 3D scanner with infrared and blue laser modes (CNX Software, 2026-07-26)",
+   "read": "2026-12-06",
+   "note": "The author called phone scanning 'basically unusable' and abandoned a scan at about 30 minutes. On a PC (Khadas Mind 2, Core Ultra 7 258H, RTX 5060 Ti 16 GB) he estimated 2-3 minutes; that is an estimate, not a timed figure. Calibration only worked over USB. No accuracy measurement."
+  },
+  {
+   "product": "general",
+   "label": "Hands-on testing statement in the top-ranked rival guide",
+   "value": "'We haven't tested these scanners hands-on; every figure is the maker's own.'",
+   "source": "https://theprinterreview.com/buying-guides/best-3d-scanners-under-1000",
+   "source_title": "Best 3D Scanners Under $1,000 (2026) | The Printer Review",
+   "read": "2026-12-06",
+   "note": "Its 300 mm and 1 m volumetric figures (POP 4 about 0.045 mm at 300 mm; MetroX Pro about 0.032 mm at 300 mm) are its own arithmetic on maker formulas, not measurements. The reverse-engineering guide carries the same disclaimer."
+  }
+ ],
+ "unsourced": [
+  "A measured accuracy, deviation or scan-time figure by a named reviewer or lab for the Creality CR-Scan Raptor, EINSTAR 2, Revopoint POP 4, Revopoint MetroX Pro, Creality CR-Scan Otter or EINSTAR EZ GO. Searches turned up only maker specs, unmeasured hands-on reviews (Hackster, CGMagazine and Make: on the Raptor Pro; 3DWithUs on the POP 4) and figures for other models (3D Tech Valley on the RaptorX and Rockit).",
+  "Notebookcheck has measured reviews only of the Creality Sermoon S1 and P1 and a Ferret Pro test; its Pika page (notebookcheck.net/1349309.html) is a launch article with maker specs only.",
+  "Tom's Hardware's Pika review and its best-3D-scanners list: the body text was truncated on a direct fetch and the r.jina.ai proxy returned 403, so I could not check either for measured figures.",
+  "3D Printing Industry's Moose 'torture test' results: the numbers were not visible in the search snippet, and I did not open the page within the call budget.",
+  "EINSTAR's support article on how it tests accuracy (random sample tests on aligned data): seen only in a search snippet and not opened, so I left it out."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.7329190000000003
+ }
+}

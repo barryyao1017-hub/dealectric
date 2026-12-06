@@ -1,0 +1,150 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that, under $1,000 at maker-store prices, a published whole-part (volumetric) accuracy and marker-free laser scanning never come on the same scanner. The only volumetric figure, POP 4's 0.03 + 0.05 mm/m (0.045 mm on a 300 mm part), applies only in its multi-line laser mode, where Revopoint says markers are 'a must' and a PC is required. Creality now advertises marker-free laser scanning for the Raptor, but only in wired PC mode and with no volumetric figure. EINSTAR 2 and EZ GO publish no accuracy figure at all.",
+ "standout": 2,
+ "standout_why": "Compared against The Printer Review's under-$1,000 guide (cited) and its Einstar 2 vs Raptor comparison (cited). Both list POP 4's formula and say markers are required in laser mode. Both say the Raptor 'requires markers in laser mode' and give it no volumetric figure. Neither ties the volumetric formula to the marker and PC condition it is stated under. Neither reports Creality's current marker-free laser claim for the Raptor or its wired-PC-only condition. Neither notes that MetroX Pro costs $1,209 at Revopoint today, so it sits over the line. ChatGPT's answers also list 'requires markers in laser mode' as the Raptor's downside and show MetroX Pro at $846–$907 from Amazon/sale prices.",
+ "decides": "Confirms the Raptor as the general-purpose pick and changes its stated downside. Creality's product page now claims marker-free laser scanning, but only wired to a PC, while Creality's own wiki still says the laser mode needs markers, so treat it as conditional. For buyers who rank whole-part error first (decision factor 4), POP 4 ($839 at Revopoint) is the only scanner under the line with a maker volumetric figure at its store price, provided they accept markers and a PC. Base MetroX at $999 (0.025 + 0.05 mm/m, 0.040 mm at 300 mm) sits right at the line. MetroX Pro ($1,209 at Revopoint) is out unless an Amazon sale holds. All figures are maker lab claims, not measurements.",
+ "candidates": [
+  "Creality CR-Scan Raptor",
+  "Revopoint POP 4",
+  "EINSTAR 2",
+  "Creality Pika",
+  "EINSTAR EZ GO",
+  "Revopoint MetroX (Standard)",
+  "Revopoint MetroX Pro (over the line at store price)"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint POP 4",
+   "label": "Volumetric accuracy and the mode it applies to",
+   "value": "0.03 mm + 0.05 mm × L (m), stated for Multi-line Laser Mode; works out to 0.045 mm at 300 mm and 0.08 mm at 1 m",
+   "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
+   "source_title": "Revopoint POP 4 product page",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy because the direct request returned 429. Arithmetic: 0.03 + 0.05×0.3 = 0.045; 0.03 + 0.05×1 = 0.08. Single-frame figures differ by mode: line laser 0.03 mm, full-field structured light 0.08 mm, VCSEL 0.10 mm at 300–500 mm."
+  },
+  {
+   "product": "Revopoint POP 4",
+   "label": "Conditions for laser mode (the mode the volumetric figure covers)",
+   "value": "Markers: 'using markers is a must' in laser line mode; laser mode needs a PC over Wi-Fi and cannot run on a phone alone; Windows minimum NVIDIA RTX 3060 8 GB, Mac minimum M1 Pro",
+   "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
+   "source_title": "Revopoint POP 4 product page",
+   "read": "2026-12-06",
+   "note": "Full-field infrared can run on a phone. Structured light needs markers on featureless objects."
+  },
+  {
+   "product": "Revopoint POP 4",
+   "label": "Store price",
+   "value": "$839.00 Standard Edition (Premium $969.00)",
+   "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
+   "source_title": "Revopoint POP 4 product page",
+   "read": "2026-12-06",
+   "note": "No pre-order notice. The page says delivery takes 3–5 working days."
+  },
+  {
+   "product": "Revopoint MetroX (Standard)",
+   "label": "Volumetric accuracy and store price",
+   "value": "0.025 mm + 0.05 mm × L (m), about 0.040 mm at 300 mm and 0.075 mm at 1 m; $999.00 Standard Edition",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro product page",
+   "read": "2026-12-06",
+   "note": "Revopoint's formula; the cluster rules note that 3DPrinting.com's review quotes 0.03 + 0.1 mm/m instead. Markers are 'necessary for laser scanning modes'. Arithmetic: 0.025 + 0.015 = 0.040."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Volumetric accuracy and store price",
+   "value": "0.02 mm + 0.04 mm × L (m), about 0.032 mm at 300 mm; $1,209.00 Standard Edition at Revopoint (over $1,000)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro product page",
+   "read": "2026-12-06",
+   "note": "ChatGPT's $846.30 and $907 were Amazon or sale figures; the maker store is above the line today. Single-frame precision of 0.01 mm is listed separately from 0.02 mm accuracy."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Marker-free laser claim and its condition",
+   "value": "'Marker-free laser scanning*' with footnote '*Available in wired PC scanning mode'",
+   "source": "https://www.creality.com/products/creality-cr-scan-raptor",
+   "source_title": "CR-Scan Raptor 3D Scanner | Creality Official",
+   "read": "2026-12-06",
+   "note": "Read through the proxy; the page served with an 'EU Official' title tag. It gives no accuracy or volumetric figure."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Creality's own wiki on laser-mode markers (contradicts the product page)",
+   "value": "Blue laser mode 'requires circular reflective marker assistance for scanning'; infrared 'enables markerless scanning'",
+   "source": "https://wiki.creality.com/en/3d-scanner/cr-scan-raptor/tutorial",
+   "source_title": "CR Scan Raptor Instruction",
+   "read": "2026-12-06",
+   "note": "The wiki is undated and states no software version, so it may predate the marker-free claim. It gives 'a maximum accuracy of 0.02mm' with no test condition."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Store price and dispatch",
+   "value": "$879.00 (compare-at $1,499.00); estimated shipping Dec 6–8",
+   "source": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "CR-Scan Raptor 3D Scanner | Metrology Grade Accuracy, 7 Blue Laser Lines",
+   "read": "2026-12-06",
+   "note": "Page claims 'Metrology Grade Accuracy, up to 0.02mm' with no volumetric figure and no test condition. Scan Bridge accessory for cordless use is $299.00."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Accuracy and marker-free condition",
+   "value": "'up to 0.03mm accuracy' with no test condition and no volumetric figure; 'For many everyday objects, Pika supports laser marker-free scanning'; markers may still help on featureless, reflective or complex objects; must be connected to a phone, tablet or computer",
+   "source": "https://store.creality.com/products/creality-pika-3d-scanner",
+   "source_title": "Creality Pika 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Price $629.00 (compare-at $699.00), ships Dec 6–8. The page's footnote text behind the marker-free claim was not captured."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Accuracy and laser alignment",
+   "value": "No accuracy or volumetric figure published; Laser HD alignment 'Global Marker/Markers' only; IR Rapid: Global Marker/Markers/Features/Texture/Hybrid; resolution 0.05–10 mm laser",
+   "source": "https://www.einstar.com/pages/einstar-2-specs",
+   "source_title": "EINSTAR 2 3D Scanner Specs | EINSTAR",
+   "read": "2026-12-06",
+   "note": "Computer: Windows 11 with RTX 3060 Laptop GPU or better; macOS Tahoe 26.2. Phone: Android 15+, iOS 26+."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Store price",
+   "value": "$899.00 (regular $1,249.00)",
+   "source": "https://www.einstar.com/products/einstar-2",
+   "source_title": "EINSTAR 2 product page",
+   "read": "2026-12-06",
+   "note": "No pre-order notice."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Accuracy statement and price",
+   "value": "No accuracy figure; resolution 0.05–10 mm (Laser HD) with the caveat 'Resolution describes sampling detail and should not be read as an accuracy specification'; $899.00 until Dec 11, regular $999.00",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EINSTAR EZ GO product page",
+   "read": "2026-12-06",
+   "note": "Claims marker-free laser and infrared workflows; for surface conditions it refers to 'the final product manual'. Listed as in stock, ships in 1–2 business days. Runs from a phone (iOS 26+/Android 15+) or a PC; macOS Tahoe 26.2."
+  },
+  {
+   "product": "general",
+   "label": "Normalised error on a 300 mm part, maker formulas only",
+   "value": "MetroX Pro 0.032 mm ($1,209, over the line); MetroX 0.040 mm ($999); POP 4 0.045 mm ($839); Raptor, Pika, EINSTAR 2, EZ GO: no maker formula",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro product page (POP 4 figure from its own product page)",
+   "read": "2026-12-06",
+   "note": "Formula: base + rate × length in metres. All are maker lab claims; every formula applies to laser modes that need markers. None of the four marker-free laser claims comes with a volumetric figure."
+  }
+ ],
+ "unsourced": [
+  "The Raptor's '0.02 mm @ 100 mm sphere pair' test condition: The Printer Review cites the manual, but the Creality store page, creality.com page and wiki I opened give no condition. Creality's original Raptor product URL (creality.com/products/cr-scan-raptor-3d-scanner) returned 404.",
+  "Volumetric accuracy formulas for the CR-Scan Raptor, Pika, EINSTAR 2 and EZ GO: none on the maker pages, spec pages or wiki I opened.",
+  "Which Creality Scan software version added marker-free laser scanning to the original Raptor, and which surfaces count as suitable: no release note found.",
+  "Text of the Pika marker-free footnote on Creality's page: creality.com/products/creality-pika-3d-scanner returned 404, and the store page's footnote text was not captured.",
+  "A named lab's measured volumetric error for any of these scanners in 2026: none found.",
+  "Amazon prices: not read with amzcheck within the call budget, so MetroX Pro's sub-$1,000 Amazon price quoted by ChatGPT is not confirmed today.",
+  "Creality Otter's accuracy test condition and Raptor Pro's maker page: not opened, so neither is used."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.7562914
+ }
+}
