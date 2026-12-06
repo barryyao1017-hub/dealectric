@@ -1,0 +1,63 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that, of the scanners under $200, only the 3DMakerpro Mole has a named reviewer's measured result: in 3D Printing Industry's 2023 test, the Mole scanned a motorbike triple clamp, the scan was printed, and the printed holes came out 0.05-0.11 mm larger than the original's (49.87→49.98, 49.92→49.97, 39.96→40.02 mm). No named outlet has published a measured result for the Fox or the Seal Lite.",
+ "standout": 2,
+ "standout_why": "I compared it with the cited theprinterreview.com Best Cheap 3D Scanners guide (2026-11-30), which says 'haven't tested these scanners hands-on' and gives only maker specs plus its own estimates, and with 3dprintgearlab.com Best 3D Scanner 2026 (maker claims only, and no Mole, Fox or Seal Lite at all). I also checked culturera.com (it says 'We have not tested these scanners'), 3dprinting.com's Mole review (no measurements) and 3DTechValley's Seal Lite review (specs only). ChatGPT's answer itself says its accuracy figures are 'not independently verified'. None of these pages has a measured dimension for any candidate.",
+ "decides": "This supports the Mole as the top pick under $200. It is the only candidate whose maker's 0.05 mm claim has a named, published real-part check, and that check landed within about 0.1 mm on 40-50 mm holes after printing. The Fox's 0.07 mm and the Seal Lite's 0.02 mm (Seal Lite is $200 only with our code) are maker claims with no named test behind them. The Mole's number comes from scanning and then printing, so it is not scanner-only accuracy, and it dates from 2023. The page should say both things and should not present it as a 2026 lab result.",
+ "candidates": [
+  "3DMakerpro Mole",
+  "3DMakerpro Fox",
+  "3DMakerpro Seal Lite",
+  "Creality CR-Scan Ferret SE"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Measured hole diameters, original part vs print made from the Mole scan (5 readings each, averaged)",
+   "value": "Large hole left 49.87 → 49.98 mm (+0.11 mm); large hole right 49.92 → 49.97 mm (+0.05 mm); medium hole 39.96 → 40.02 mm (+0.06 mm)",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "source_title": "Review: 3DMakerpro Mole 3D Scanner – a Versatile and Affordable gateway into 3D Scanning (3D Printing Industry, Timur Kuznetsov, 2023-08-08)",
+   "read": "2026-12-06",
+   "note": "Motorbike triple clamp scanned in JMStudio, 3D printed, holes on both parts measured five times. The table is captioned 'Data by 3D Printing Industry', and the article does not name the instrument. Deltas are my arithmetic on the averages. The reported std deviation of the original is 0.022-0.027 mm and of the print 0.040-0.062 mm. This measures the whole scan-to-print chain, not scanner-only accuracy. Published 2023, not 2026."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Maker accuracy claim being checked",
+   "value": "0.05 mm accuracy, 0.1 mm resolution, 10 fps, 200 × 100 mm single capture",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "source_title": "Review: 3DMakerpro Mole 3D Scanner (3D Printing Industry spec table)",
+   "read": "2026-12-06",
+   "note": "These are the maker's figures as reprinted in the review's spec table, not something the reviewers measured."
+  },
+  {
+   "product": "3DMakerpro Fox",
+   "label": "Maker specs (no named measured test exists)",
+   "value": "Accuracy 0.07 mm, resolution 0.10 mm, NIR, 10 fps, 210 g, objects 40-1,200 mm, working distance 150-400 mm; Windows 10/11 64-bit, macOS 12/13, Android 10+, iOS 15+",
+   "source": "https://store.3dmakerpro.com/products/fox",
+   "source_title": "3DMakerpro Fox product page (read via r.jina.ai)",
+   "read": "2026-12-06",
+   "note": "Price $199, compare-at $249. The Black Friday widget says 'Ends Dec 14, 10:00 UTC'. The page shows a 'Sold out' label next to the price but also an Add to cart button. https://store.3dmakerpro.com/products/fox.js reports the single variant (Default Title) as available=true at 19900 cents."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro (context, above $200)",
+   "label": "Measured length on a 150 mm setting gauge",
+   "value": "149.67 mm in CrealityScan vs 150.005 mm on a DAkkS-calibrated caliper = 0.335 mm deviation",
+   "source": "https://www.notebookcheck.com/3D-Scanner-zum-kleinen-Preis-Was-der-Creality-Ferret-Pro-kann.1343967.0.html",
+   "source_title": "3D-Scanner zum kleinen Preis: Was der Creality Ferret Pro kann (Notebookcheck, Silvio Werner, 2026-07-16, updated 2026-10-05)",
+   "read": "2026-12-06",
+   "note": "This is the nearest named 2026 measurement for the Ferret family. The Ferret Pro is $359 at Creality, so it is not a row on this page. Use it only to show what a 0.1 mm-rated NIR scanner measured over 150 mm (about 3× its rating). It contradicts the cluster note that no named lab measured these scanners in 2026."
+  }
+ ],
+ "unsourced": [
+  "Measured accuracy for the 3DMakerpro Fox: searched for reviews. All3DP's launch piece is sponsored, the store blog belongs to the brand, beamandscan.com says no independent hands-on review existed as of 2026-11-30, and avalidreview.com is based on owner reports with no figures. No named outlet has published a measured dimension.",
+  "Measured accuracy for the 3DMakerpro Seal Lite: 3DTechValley's review (2026-03-19) gives specs only, and no other named test turned up. 3DPI's 2024 Seal test (0.02 mm X/Z, -0.16 mm Y on a 15×20×25 mm cuboid) is for the full Seal, not the Lite.",
+  "Measured accuracy for the Creality CR-Scan Ferret SE: none found. 3DTechValley's testing section came back without numbers.",
+  "Creative Bloq's Mole review (Paul Hatton, 2024-01-25, headline 'Great accuracy'): the body was truncated directly and returned 403 through r.jina.ai, so it is unknown whether it contains a measured figure. The Tom's Hardware Mole review and Fabbaloo's Mole hands-on also returned 403."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.4523091000000004
+ }
+}

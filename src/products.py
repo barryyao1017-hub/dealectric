@@ -9451,6 +9451,23 @@ PRODUCTS = [
  "fit": 'Parts from about 100 mm to 1 m that you measure for fit, scanned in laser mode on a Windows PC with an NVIDIA GPU or an Apple-silicon Mac; phone scanning without an add-on.',
  "caveats": ['VCSEL mode is rated 0.35 mm on a 300 mm part, nearly four times the laser-mode figure.', 'Markerless laser scanning needs surface texture or color variation; color tracking is PC only with a dedicated GPU.', 'Revopoint calls for spray on transparent or specular surfaces and makes no black or metal claim for this model.', "Revopoint's pages do not say whether laser mode runs from a phone.", "No named reviewer has published a measured accuracy for it; all figures are Revopoint's lab claims."]},
 
+{"slug": '3dmakerpro-fox-3d-scanner',
+ "brand": '3DMakerpro',
+ "program": 'awin:3dmakerpro',
+ "asin": None,
+ "category": '3d-scanner',
+ "name": '3DMakerpro Fox 3D Scanner, near-infrared, 0.07 mm accuracy, 210 g',
+ "model": 'Fox',
+ "url": 'https://store.3dmakerpro.com/products/fox',
+ "price": 199.0,
+ "verified": '2026-12-06',
+ "specs": [('Accuracy (maker)', '0.07 mm'), ('Resolution (maker)', '0.10 mm'), ('Light source', 'Near-infrared, mono texture'), ('Single capture', '200 × 100 mm at 10 fps'), ('Working distance', '150–400 mm'), ('Object size (maker)', '40–1,200 mm'), ('Weight', '210 g'), ('Computer (maker minimum)', 'Windows 10/11 64-bit or macOS 12/13; Intel i5 8th gen, 16 GB RAM, MX250 2 GB'), ('Phone scanning', 'Needs the Smart Grip ($299, sold separately); processing and export stay on the computer'), ('In the box', 'Manual turntable')],
+ "warranty": '1-year limited warranty from purchase per the Seal user manual; 3DMakerpro lists lifetime software support.',
+ "returns": "Refunds only for defects or items not as described, requested within 7 days of delivery; buyer pays return shipping unless the error is 3DMakerpro's; the store policy excludes sale-priced items from refunds.",
+ "summary": "3DMakerpro's 210 g near-infrared scanner. It has the same 200 × 100 mm capture and 10 fps as the Mole, with a looser 0.07 mm rating and a 40 mm smallest object.",
+ "fit": 'Shoppers under $200 who want the lightest scanner, a turntable in the box, or a phone-capture route later through the $299 Smart Grip.',
+ "caveats": ["The product page shows a 'Sold out' label beside a working Add to cart button. The store's data reads it as available (2026-12-06).", 'The Black Friday price of $199 (regular $249) ends Dec 14, 10:00 UTC, according to the store banner.', "Phone capture costs $299 more for the Smart Grip. The grip's own spec row leaves the Fox out, while its overview and the Fox page list it."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
