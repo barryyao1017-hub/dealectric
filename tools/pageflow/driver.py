@@ -108,7 +108,10 @@ def plan(run: str, n: int, cluster: str | None) -> list[dict]:
         if it["id"] in have:
             continue
         m = C.jload(C.MAPS / f"{it['cluster']}.json")
-        line = next(l for l in m["lines"] if l["id"] == it["line"])
+        line = next((l for l in m["lines"] if l["id"] == it["line"]), None)
+        if line is None:   # the map was rebuilt since the line was gated and no longer has it (12-06: its product got a record)
+            P.set_status(it["id"], "failed:gone", reason=f"line no longer in the {it['cluster']} map built {m.get('built', '?')}")
+            continue
         c = C.clusters()[it["cluster"]]
         folder = folder_for(it["cluster"], it["line"])
         qs.append({"qid": f"{folder}--plain", "slug": folder, "item": it["id"], "cid": it["cluster"], "cluster": c["name"], "line": it["line"],
