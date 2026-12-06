@@ -1,5 +1,7 @@
 # Dealectric ChatGPT app: go/no-go brief (2026-11-06)
 
+**Status 2026-12-06: upload blocked on verification.** Listing copy rewritten around picking electronics and where to buy (brand's own store or Amazon), with the ranking stated as research-led and every affiliate link marked; shortDescription cut to OpenAI's 30-character limit ("Pick electronics, find deals"). `demo_recording_url` is left out of the ZIP so it can be entered in the dashboard's Review details; `build_zip.sh` now builds without it. platform.openai.com/plugins refuses any upload until the org ("Personal") has a verified developer identity (Settings → Organization → General → Verifications: Individual or Business). That is Barry's.
+
 **Status 2026-12-05: v2 live (DLC-422, Barry's yes).** `/mcp` 2.0.0 adds `what_matters` and `recommend` over the
 page-flow decision maps (7 clusters, `/decision-maps.json`), so the app is a buying advisor first: what matters, the
 real cut-offs, products that fit (rivals included), then store price, stock and tested code. The listing in

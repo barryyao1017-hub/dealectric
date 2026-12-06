@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dealectric",
-  "version": "2.0.0",
-  "description": "Buying research for consumer electronics: what matters for each kind of product and where the real cut-offs are, which models fit a shopper's needs (from every brand compared, not only the ones Dealectric earns on), and each brand's own US store price and stock, re-read daily.",
+  "version": "2.0.1",
+  "description": "Help picking consumer electronics: what matters for a shopper's need, which models fit (every brand compared, including ones Dealectric earns nothing on), and where to buy each: the brand's own US store price, re-read daily, with any discount code that passed a daily cart test, or the Amazon price on the date it was read.",
   "author": {
     "name": "Dealectric",
     "email": "hello@dealectric.com",
@@ -14,14 +14,15 @@
     "electronics",
     "buying guide",
     "recommendations",
+    "deals",
     "power stations"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Dealectric",
-        "shortDescription": "Researched electronics buying help",
-        "longDescription": "Dealectric researches consumer electronics for US shoppers and answers buying questions with that research: portable power stations, solar generator kits, power banks, USB-C chargers, dash cams, portable monitors and keyboards, plus a wider catalog of products sold on brands' own US stores.\n\nWhat it does:\n- What matters: for each researched category, the things buyers actually decide on, ranked, with the real cut-off values and why they matter (with sources), the spec traps to avoid and recent model and price changes. ChatGPT uses this to ask you the right questions.\n- Recommendations: the products from the research that meet your needs (size, output, weight, features, budget, shipping now), cheapest first, with their figures, the closest misses and why they miss, and researched picks for similar questions. Brands Dealectric earns nothing on are included.\n- Store facts: for the products Dealectric tracks, the brand's own US store price and stock, re-read daily, and any discount code that passed Dealectric's daily cart test, with dates. Daily cart price history shows whether today's price is a typical one.\n\nLimits: US stores only. Research dates are shown with every answer; prices for products Dealectric doesn't track are readings from the research date. Purchases happen on the store's own website; nothing is bought inside ChatGPT. Some store links are affiliate links: the store pays Dealectric a commission on purchases through them, at no extra cost to the shopper, and each result says whether its link is one (https://dealectric.com/disclosure). No account or sign-in is needed.",
+        "shortDescription": "Pick electronics, find deals",
+        "longDescription": "Dealectric helps US shoppers pick consumer electronics: portable power stations, solar generator kits, power banks, USB-C chargers, dash cams, portable monitors and keyboards, plus a wider catalog of products sold on brands' own US stores. A chatbot answer about these products usually has little to go on beyond spec sheets and a few reviews. Dealectric adds the research behind a good choice and where to buy it today.\n\nWhat it does:\n- What matters: for each category, the things buyers actually decide on, ranked, with the real cut-off values and why they matter (with sources), the spec traps to avoid and recent model and price changes. ChatGPT uses this to ask you the right questions.\n- Products that fit: the researched models that meet your needs (capacity, output, weight, features, budget, shipping now), with their figures, the closest misses and why they miss, and researched picks for similar questions.\n- Where to buy: for each pick, a store link and price. That is the brand's own official US store, re-read daily, with any discount code that passed Dealectric's daily cart test, or Amazon (where the seller may be the brand or a third party) at the price read on the date shown. Daily price history shows whether today's price is a typical one.\n\nHow picks are made: the research decides the ranking, not commissions. Every brand compared is included, many of which Dealectric earns nothing on, and products that fit are ordered by price. No brand pays for placement. Some store links are affiliate links: the store pays Dealectric a commission on purchases through them, at no extra cost to the shopper, and every result says whether its link is one (https://dealectric.com/disclosure).\n\nLimits: US stores only. Dealectric checks the brand's own store and Amazon, not every retailer, so a lower price may exist elsewhere. Research and price dates are shown with every answer. Purchases happen on the store's website; nothing is bought inside ChatGPT. No account or sign-in is needed.",
         "developerName": "Dealectric",
         "category": "Shopping",
         "capabilities": [
@@ -56,13 +57,13 @@
               "description": "Recommend products that meet stated needs",
               "prompt": "I need a power station with at least 1,000 Wh and 1,500 W of AC output, under $800, that ships now.",
               "tools_triggered": "recommend",
-              "expected_behavior": "Lists the researched power stations that meet all four needs, cheapest first, from several brands including ones Dealectric earns nothing on, each with its figures, price and the date and source of that price, stock where known and a store link marked affiliate or not; then the closest misses and what each misses."
+              "expected_behavior": "Lists the researched power stations that meet all four needs, ordered by price, from several brands including ones Dealectric earns nothing on, each with its figures, price and the date and source of that price, stock where known and a store link marked affiliate or not; then the closest misses and what each misses."
             },
             {
               "description": "Recommend in another category",
               "prompt": "Which dash cam records front, rear and cabin for under $200?",
               "tools_triggered": "recommend",
-              "expected_behavior": "Lists researched dash cams with three or more channels priced at or under $200, cheapest first, with their figures, dated prices and store links, and researched picks for a similar question."
+              "expected_behavior": "Lists researched dash cams with three or more channels priced at or under $200, ordered by price, with their figures, dated prices and store links, and researched picks for a similar question."
             },
             {
               "description": "Judge today's price against the history",
@@ -92,7 +93,6 @@
             }
           ]
         },
-        "demo_recording_url": "REPLACE_WITH_VIDEO_URL",
         "commerce": true,
         "commerce_description": "The plugin does not sell anything or take payment in ChatGPT. It returns links to product pages on stores' own websites, where any purchase happens. Some links are affiliate links (CJ Affiliate, Awin and Rakuten Advertising): the store pays Dealectric a commission on purchases made through them, at no extra cost to the shopper. Others are plain store links with no tracking, for brands Dealectric earns nothing on. Each result marks which kind its link is. Links never open a checkout page directly."
       },
