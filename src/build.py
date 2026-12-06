@@ -1553,6 +1553,14 @@ def product_page(p):
                 title = f"{title_name(p)}: {money(_d['auto_total'])} at {p['brand']}'s checkout"   # the sale comes off in the cart
             desc = (f"{short_name(p)}: {money(p['price']) if p['price'] is not None else 'see the store'} at {p['brand']}'s official US store, verified {verified_on(p)}; "
                     f"no {p['brand']} discount code applied in the cart. Buy: {url}")
+    # 2026-12-06 (Barry): the page is an Article about the Product, not a bare Product. OAI-SearchBot refetched 1% of
+    # Product-typed pages after their first crawl and 90% of Article pages (daily), so OpenAI's copies of product pages
+    # were weeks old (expired EXTRA10, non-crediting AFF5OFF). The Product with its Offer stays whole under "about".
+    ld.pop("@context", None)
+    ld.pop("mainEntityOfPage", None)
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+          "author": {"@type": "Organization", "name": SITE["brand"]}, "publisher": {"@type": "Organization", "name": SITE["brand"]},
+          "dateModified": verified_on(p), "url": rec["url"], "image": ld.get("image"), "about": ld}
     return title, html.escape(desc, quote=True), body, ld, wide
 
 
