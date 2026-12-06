@@ -1,0 +1,111 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got says where the scan is turned into a model: 3DMakerpro's JMStudio phone app only captures data and needs the desktop app to make the model, while EINSTAR's EXStar Mobile and Creality Scan fuse and export on the phone; and, among those, only EINSTAR states laser alignment by features (no markers) inside the phone app, while a named reviewer found the Pika's laser 'demands markers' on a phone.",
+ "standout": 2,
+ "standout_why": "Compared against theprinterreview.com's Android guide and beginners guide (both cited), Revopoint's OS-requirements article (cited) and Creality's compatibility blog (cited in chat 2). The Printer Review covers Revopoint's 'laser mode needs a PC', the EZ GO chip minimums and 'both modes are marker-free', and calls Fox phone use 'data capture only'. Creality's blog has the Raptor chip rows and the Pixel/Exynos 'not recommended' note. None of them covers the Moose's phone workflow (JMStudio mobile captures only; the model is made on the desktop), the Pika at all (Snapdragon 8 Gen 4 / A18 needed; laser on a phone needs markers per 3DPrinting.com), or EINSTAR's statement that laser Feature alignment is offered in the mobile app itself. Rivals have part of the EZ GO point, so this is new and useful, not by itself decisive.",
+ "decides": "It confirms the EINSTAR EZ GO as the pick for scanning, fusing and exporting from a phone in both laser and infrared, with laser alignment by features (no markers) offered in the phone app, per EINSTAR. The Creality Pika holds as the cheaper blue-laser-on-phone row, but only with markers on a phone and only on a Snapdragon 8 Gen 4 / A18 or newer phone. The 3DMakerpro Moose ({after:3dmakerpro-moose-3d-scanner}) should be demoted or flagged: with the $299 Smart Grip a phone only captures, Moose needs an extra 'DIY accessory' per 3DMakerpro, and a PC is still needed to make the model. The Ferret Pro ({price:creality-cr-scan-ferret-pro}) is a valid phone-only infrared option, because Creality Scan exports PLY/STL/OBJ/ASC on the phone. INSPIRE 2 and POP 4 work on a phone only in full-field/VCSEL modes.",
+ "candidates": [
+  "EINSTAR EZ GO",
+  "Creality Pika",
+  "Creality CR-Scan Ferret Pro",
+  "3DMakerpro Moose",
+  "Revopoint INSPIRE 2",
+  "Revopoint POP 4",
+  "Revopoint RANGE 3 Pro"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Moose",
+   "label": "What the phone app does",
+   "value": "Captures scan data only; the model is generated in the JMStudio desktop app after a Wi-Fi export",
+   "source": "https://apps.apple.com/us/app/jmstudio/id6448431905",
+   "source_title": "JMStudio - App Store",
+   "read": "2026-12-06",
+   "note": "The App Store description says the app focuses on '3D data acquisition' and is used to 'Browse and manage the scan data and export it via Wifi into the JMStudio desktop app to generate models.' Its version history lists Moose, Moose Lite, Seal, Seal Lite, Fox and Lynx. Requires iOS 15.0 or later; iPhone 12 or newer recommended."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Smart Grip fit and phone requirements",
+   "value": "Smart Grip $299 (USB Type-C, phone needs OTG); Moose works 'using required DIY accessory'; Android 10+ (8 GB RAM recommended, 4 GB minimum), iOS 15+",
+   "source": "https://store.3dmakerpro.com/products/smart-grip",
+   "source_title": "Smart Grip: Mobile Handheld Scanning Accessory | 3DMakerpro",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Compatible list: Fox, Seal, Seal Lite, Moose, Moose Lite. The page shows both 'Sold out' and 'Add to cart'; a past .js read said available, so treat stock as unconfirmed."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Alignment modes in the phone app",
+   "value": "EXStar Mobile laser mode: Marker, Feature, Global Marker; IR mode: Marker, Feature, Texture, Hybrid, Global Marker",
+   "source": "https://wiki.einstar.com/en/EINSTAR-EZ-GO/FAQ",
+   "source_title": "FAQ about EINSTAR EZ GO | EINSTAR Wiki",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Feature alignment is the marker-free option, so laser scanning with no markers is offered inside the phone app (maker statement; no named phone test exists). The FAQ also says scan size depends on 'the performance of the connected computer or mobile device', and the scanner connects to phones wired or wireless."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Phone minimum / recommended",
+   "value": "Android: Snapdragon 8 Gen 2, Android 15, 8 GB min / 8 Gen 4, 12 GB rec. iPhone: A15, iOS 26, 6 GB min / A17 Pro, 8 GB rec. iPad: A16 / mini A17 Pro / Air-Pro M1 min",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EINSTAR EZ GO: AI-Powered Wireless 3D Scanner for Phones",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai (direct fetch returns 429). No 'coming soon' note for iPhone appeared on the page today. Mobile 3D Gaussian splatting is Android-only. $899 sale (regular $999); banner reads 'Ends Dec 11!'"
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Phone app OS support",
+   "value": "EXStar Mobile 1.1.0: Android 15+ and iOS 26+/iPadOS 26+; the earlier 1.0.0-55 was Android-only",
+   "source": "https://support.einstar.com/support/solutions/articles/60001648942-download-exstar-mobile-mobile-application-for-einstar-ez-go-einstar-rockit-einstar-2-",
+   "source_title": "Download EXStar Mobile (Mobile Application for Einstar EZ GO & Einstar Rockit & Einstar 2) : Einstar Support",
+   "read": "2026-12-06",
+   "note": "Explains why ChatGPT's second chat called iPhone support 'Unclear': iOS arrived with 1.1.0, which also 'Added compatibility for the newly launched EINSTAR EZ GO'. The EXStar Mobile wiki says the app can 'Scan, process, and manage 3D projects directly on your phone/tablet, without a computer'."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Phone needed for the Creality Scan app",
+   "value": "Snapdragon 8 Gen 4 or newer, 12 GB+ RAM, Android 10+; or A18 or newer, 8 GB+, iOS 15+; no bridge needed",
+   "source": "https://wiki.creality.com/en/3d-scanner/crealityscan-app",
+   "source_title": "CrealityScan App | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Blue laser on a phone is 'supported on Raptor Series, Sermoon S1, and Pika'. Raptor/Sermoon S1 need 8 Gen 3 / A16; Ferret/Otter need 8 Gen 1 / A15. The app exports PLY, STL, OBJ and ASC on the phone. Pika's software manual names A17 instead (see earlier read); quote both."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Laser on a phone, measured by a named reviewer",
+   "value": "Laser 'demands markers' over the phone; markerless laser only over USB to a computer; NIR on a Galaxy S25 Ultra ran at 8 to 15 fps (Creality claims 20)",
+   "source": "https://3dprinting.com/reviews/creality-pika-review/",
+   "source_title": "Creality Pika Review | 3DPrinting.com",
+   "read": "2026-12-06",
+   "note": "Tester Ronald van Leeuwen, last reviewed 2026-11-24. Processing a crate scan on the phone used 14% of the phone's battery. Creality's spec is 40 fps laser / 20 fps NIR on a phone."
+  },
+  {
+   "product": "Revopoint INSPIRE 2 / POP 4",
+   "label": "Laser mode on a phone",
+   "value": "Multi-line laser needs a PC (Revo Metro over Wi-Fi); full-field (and VCSEL on POP 4) runs on a phone alone; POP 4 listed for iOS, not Android",
+   "source": "https://support.revopoint3d.com/hc/en-us/articles/16660918097819-What-OS-operating-system-does-the-scanner-require",
+   "source_title": "What OS(operating system) does the scanner require? – Revopoint 3D Support",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Already cited by ChatGPT, so this is not new. Phone minimums: Android 9.0+, 8 GB RAM; iPhone after X, iOS 14+, >4 GB RAM. MetroX/MetroY/Trackit are Windows/macOS only."
+  },
+  {
+   "product": "general",
+   "label": "Creality phones not recommended",
+   "value": "Google Pixel series and Samsung Exynos models",
+   "source": "https://store.creality.com/blogs/tutorial/creality-3d-scanner-compatibility-system-requirements",
+   "source_title": "Creality 3D Scanner Compatibility & System Requirements",
+   "read": "2026-12-06",
+   "note": "This page is in ChatGPT's results (cited in chat 2), so it is not new. It says 'Wireless scanning relies heavily on CPU and RAM for frame processing'. It doesn't cover the Pika."
+  }
+ ],
+ "unsourced": [
+  "Whether the Revopoint RANGE 3 / RANGE 3 Pro laser-line mode runs on a phone: the product page and Revopoint's OS article don't say (the OS article doesn't list RANGE 3).",
+  "A named reviewer's phone test of EZ GO laser Feature alignment: none found (the Make: piece is sponsored).",
+  "What exactly the Moose's 'required DIY accessory' for the Smart Grip is: the Smart Grip page and wiki don't name it; Fabbaloo's hands-on returned 403.",
+  "Which Creality Scan modes the Ferret Pro runs on a phone and at what fps: the Creality wiki gives the chip table and the on-phone export but no per-model mode list or phone frame rate."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 20,
+  "cost_usd_list": 1.5215203000000002
+ }
+}
