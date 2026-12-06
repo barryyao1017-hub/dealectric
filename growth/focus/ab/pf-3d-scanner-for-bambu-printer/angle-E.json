@@ -1,0 +1,90 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that a 2026 university lab test (Kersten, Marsmann and Przybilla, HafenCity University Hamburg, ISPRS, 22 July 2026) found the Revopoint POP 3 Plus and MetroX had 'low' accuracy with systematic deviations against a ZEISS ATOS 5 reference, while the 3DMakerpro Moose 'sometimes approaches high-end accuracy'. ChatGPT's 'best overall' scanner for a Bambu printer was the POP 3 Plus.",
+ "standout": 2,
+ "standout_why": "I compared this against scannerfacts.com/articles/3d-scanner-for-bambu-lab (cited in both chats) and theprinterreview.com/guides/3d-scan-to-stl (cited in both chats). scannerfacts cites Kersten et al. 2026 only for mesh file sizes and says the study did not test slicers; it gives no accuracy result and no prices. The Printer Review contains no measured figures at all; its Raptor '0.02 mm' is a maker rating. Neither page mentions the Bambu Lab S1 or Bambu Scan, and no result ChatGPT got carries a named tester's measurement for any candidate. The Revopoint pages ChatGPT cited give only maker figures.",
+ "decides": "This confirms the map's top three and demotes ChatGPT's picks. The POP 3 Plus ('best overall') and the MetroX line both rank low in the only 2026 lab comparison, so the MetroX Pro's place rests on Revopoint's 0.02 + 0.04 mm/m rating alone. The CR-Scan Raptor is the only top-three scanner with a named measurement: CNC Kitchen's 100.25 mm ball bar read 100.22 to 100.25 mm, but Creality sponsored the test. The Bambu S1 has no named measured review as of 2026-12-01 (Expert Extrusion). Only Bambu's lab rating of 0.02 + 0.06 mm/m (blue laser) supports it, so the page should present S1 accuracy as a claim and not as a tested figure. Among our products, the Moose gets independent lab support. The cluster rule 'no named lab has published a measured figure in 2026' is wrong: Notebookcheck (2026-07-16, Ferret Pro) and Kersten et al. (2026-07-22) both did, and the rule should be corrected.",
+ "candidates": [
+  "Bambu Lab S1",
+  "Creality CR-Scan Raptor",
+  "Revopoint MetroX Pro",
+  "Revopoint POP 3 Plus",
+  "Revopoint MetroX",
+  "Creality CR-Scan Ferret Pro",
+  "3DMakerpro Seal",
+  "3DMakerpro Seal Lite",
+  "3DMakerpro Moose",
+  "Revopoint INSPIRE 2",
+  "Creality CR-Scan Otter",
+  "Creality Raptor Pro"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint POP 3 Plus; Revopoint MetroX; 3DMakerpro Moose",
+   "label": "Lab accuracy comparison against a ZEISS ATOS 5 structured-light reference (5 objects incl. granite plate, Einstein bust, Moai figure)",
+   "value": "Both Revopoint scanners: 'The accuracy of both Revopoint scanners is low, and they exhibit systematic deviations.' Moose: 'sometimes approaches high-end accuracy'. The high-end Hexagon MARVELSCAN and Absolute Arm AS1: 'consistently provide high precision and reproducibility'.",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/",
+   "source_title": "Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (Kersten, Marsmann, Przybilla; ISPRS Archives XLIX-B1-2026, 263-270; published 2026-07-22)",
+   "read": "2026-12-06",
+   "note": "These are the abstract's qualitative conclusions. The per-object deviation tables are in the PDF, which I could not extract (see unsourced). The base MetroX was tested, not the MetroX Pro. Scannerfacts cites the same study only for file sizes."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Ball bar test, 100.25 mm nominal centre-to-centre",
+   "value": "100.24, 100.25 and 100.22 mm in three orientations (largest error −0.03 mm); the blog states this as 'around 0.3 mm deviation per meter'",
+   "source": "https://www.cnckitchen.com/blog/3d-scanning-tips-creality-raptor",
+   "source_title": "10 Tips for Better 3D Scans (feat. Creality CR-Scan Raptor), CNC Kitchen, 2024-09-14",
+   "read": "2026-12-06",
+   "note": "Scanned in Creality Scan, exported as STL, and measured in GOM Inspect with sphere fits. The scan mode and marker use are not stated. Creality sponsored the video. The post has no byline; the site footer credits Stefan Hermann. Same post: an M3 MacBook Pro 'quadrupled my FPS' compared with a travel ultrabook that has no dedicated GPU. The >6 mm GOM deviation in the post is a warped PETG print, not scanner error."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "150 mm setting gauge (specified to 0.003 mm), measured in CrealityScan quick-measure",
+   "value": "149.67 mm against a calibrated-caliper reading of 150.005 mm: a deviation of 0.335 mm (scanner reads short)",
+   "source": "https://www.notebookcheck.com/3D-Scanner-zum-kleinen-Preis-Was-der-Creality-Ferret-Pro-kann.1343967.0.html",
+   "source_title": "Notebookcheck, Silvio Werner, 3D-Scanner zum kleinen Preis: Was der Creality Ferret Pro kann (2026-07-16, updated 2026-10-05)",
+   "read": "2026-12-06",
+   "note": "Scanned on a PC; the scan mode is not stated. The author says the deviation is about 10× the caliper's ±0.035 mm uncertainty, and adds that it does not prove Creality's specs are optimistic. Steady 30 fps on a PC with a mobile RTX 3070, Ryzen 7 5800H and 32 GB RAM."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "15 × 20 × 25 mm cuboid, turntable mode, JMStudio",
+   "value": "0.02 mm on the X and Z axes, −0.16 mm on the Y axis; motorcycle indicator −0.053 mm; e-scooter suspension part 0.104 mm",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "3D Printing Industry, Alex Tyrer-Jones, Review: 3DMakerpro Seal (2024-02-08)",
+   "read": "2026-12-06",
+   "note": "This tested the Seal (0.01 mm rated), not the Seal Lite that ChatGPT showed. The review does not say who supplied the unit. The mode for the indicator and suspension tests is not stated."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Maker accuracy rating (no named measurement exists)",
+   "value": "Blue laser 0.02 mm + 0.06 mm/m; IR structured light 0.06 mm + 0.1 mm/m, both 'Data obtained under standard laboratory test conditions'. That works out to about 0.026 mm at a 100 mm part and 0.038 mm at 300 mm (blue laser). $1,699 pre-order, 'Ship around December 21, 2026'.",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab US store, Bambu Lab S1 3D Scanner (read through r.jina.ai)",
+   "read": "2026-12-06",
+   "note": "Arithmetic: 0.02 + 0.06 × 0.1 = 0.026 mm; 0.02 + 0.06 × 0.3 = 0.038 mm. Same page: Windows 10/11 x64 PC with an NVIDIA GPU required (minimum RTX 2060 with 6 GB VRAM and 16 GB RAM); no macOS, ARM Windows or non-NVIDIA support. 'a single click imports it into Bambu Studio'. IR texture/feature alignment needs no markers; some blue-laser presets use markers."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "State of independent testing",
+   "value": "'no established 3D printing outlet or scanner specialist has published a review with measured results'. The only outside figure is an unnamed creator's caliper locked at 100 mm, which read 100.01 and 100.02 mm in Bambu Scan; the article calls it 'a sanity check, not a verification of the 0.02 mm rating'.",
+   "source": "https://expertextrusion.com/guides/bambu-lab-s1-review/",
+   "source_title": "Expert Extrusion, Bambu Lab S1 3D Scanner Review: Specs, Price and What Is Still Untested (updated 2026-12-01)",
+   "read": "2026-12-06",
+   "note": "The creator is not named, so per the house rule the 100.01/100.02 mm figure cannot go on the page as a named measurement. Use this source only to say the S1 is untested."
+  }
+ ],
+ "unsourced": [
+  "Bambu Lab S1 named measurement: a search snippet attributes a ball-plate test to David of the Making for Motorsport channel (96.9995 mm specified, 96.99 mm in Bambu Scan, 96.994 mm in CNC Kitchen's Scan Ruler), via 3druck.com/en/scanner/bambu-lab-s1-tests-reviews-32166711/. That page returned 403 directly and a bot-check page through r.jina.ai, and I could not find the video URL, so the figure is left out.",
+  "Numeric per-object deviations (flatness, RMS) for the POP 3 Plus, MetroX and Moose in Kersten et al. 2026: the PDF came back as binary through WebFetch, and local extraction with pdftotext needed approval that was not granted.",
+  "3DPrint.com's Creality Raptor Pro accuracy test (Prusa Core One part, two attempts; Orville Wright IV, 2025-05-08) gives its results only in images. The page text has no numbers.",
+  "Named measured accuracy for the Revopoint MetroX Pro, INSPIRE 2 and MINI 2, the 3DMakerpro Seal Lite, and the Creality CR-Scan Otter: I searched maker pages and reviews (Creative Bloq, 3DPrinting.com, 3DWithUs, iGorsLab for the base MetroX) and found none with a measured deviation.",
+  "POP 3 Plus caliper test: 3DWithUs scanned a 34 mm coin, but the snippet does not give the scanned value, and I did not open the page within budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.8593949999999997
+ }
+}

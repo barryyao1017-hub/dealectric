@@ -1,0 +1,157 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states how much error each scanner's own volumetric-accuracy formula gives for a part as long as a Bambu bed (256 mm on the A1). That error is 0.030 mm for MetroX Pro, 0.035 mm for Bambu's S1 blue laser and 0.076 mm for INSPIRE 2. Every candidate stays under a fifth of the A1's 0.4 mm nozzle width.",
+ "standout": 2,
+ "standout_why": "I compared against scannerfacts.com/articles/3d-scanner-for-bambu-lab (cited in both chats) and theprinterreview.com/guides/3d-scan-to-stl (cited in both chats). Scannerfacts gives no accuracy figures, no volumetric formulas, no prices and no build-plate sizes, and never mentions the Bambu S1. The Printer Review gives only headline figures ('up to 0.02 mm at 100 mm' for the Raptor), says 'volumetric' nowhere, and also never mentions the S1. Neither page relates scanner error to Bambu's build sizes or nozzle width. ChatGPT's own answers quote only single-frame figures (0.02, 0.05 and 0.08 mm).",
+ "decides": "It supports a MetroX Pro (ours, awin:revopoint) vs S1 choice and shows accuracy isn't what separates the top picks. On the maker formulas, MetroX Pro has a slightly smaller error at 256 mm than Bambu's own S1 (0.030 vs 0.035 mm). It costs $490 less, works on a Mac and ships now. The S1 is a $1,699 pre-order with an ETD around Dec 21, runs on Windows with an NVIDIA GPU only, and its one feature no rival matches is the one-click import into Bambu Studio. Every candidate's error at a bed-length part is between 7.6% and 18.9% of a 0.4 mm line, so the shopper chooses on price, computer and workflow. The S1 wins for 'native Bambu workflow on a Windows/NVIDIA PC'. MetroX Pro wins for 'Mac, or best published volumetric figure under $1,300'. The CR-Scan Raptor ($879) has no volumetric formula on any Creality page I opened, so it can't be ranked on this figure. All figures are maker lab numbers, and no named lab has measured any of them.",
+ "candidates": [
+  "Bambu Lab S1",
+  "Revopoint MetroX Pro",
+  "Creality CR-Scan Raptor",
+  "Revopoint INSPIRE 2",
+  "Revopoint POP 4",
+  "Revopoint MetroX",
+  "Creality Raptor Pro Max"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Bambu A1 build volume (longest straight edge used as L)",
+   "value": "256 × 256 × 256 mm",
+   "source": "https://bambulab.com/en-us/a1/tech-specs",
+   "source_title": "Bambu Lab A1 Tech Specs",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader proxy because bambulab.com returns 403 directly. L = 0.256 m in every line below."
+  },
+  {
+   "product": "general",
+   "label": "Bambu A1 mini build volume",
+   "value": "180 × 180 × 180 mm",
+   "source": "https://bambulab.com/en-us/a1-mini/tech-specs",
+   "source_title": "Bambu Lab A1 mini Tech Specs",
+   "read": "2026-12-06",
+   "note": "Via reader proxy. Used for the L = 0.18 m lines."
+  },
+  {
+   "product": "general",
+   "label": "Bambu H2D build volume",
+   "value": "325 × 320 × 325 mm single nozzle; 300 × 320 × 320 mm dual nozzle",
+   "source": "https://bambulab.com/en-us/h2d/tech-specs",
+   "source_title": "Bambu Lab H2D Tech Specs",
+   "read": "2026-12-06",
+   "note": "Via reader proxy. Used for the L = 0.325 m lines."
+  },
+  {
+   "product": "general",
+   "label": "Bambu A1 included nozzle",
+   "value": "0.4 mm (0.2, 0.6 and 0.8 mm optional)",
+   "source": "https://bambulab.com/en-us/a1/tech-specs",
+   "source_title": "Bambu Lab A1 Tech Specs",
+   "read": "2026-12-06",
+   "note": "Benchmark for the error-as-share-of-line-width lines. The spec page lists no print-accuracy figure."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Price, status and computer requirement",
+   "value": "$1,699.00; pre-order, 'ETD: Ship around December 21, 2026'; Windows PC with NVIDIA GPU required (min RTX 2060 6 GB, 16 GB RAM); 'macOS support … coming soon'",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner – Bambu Lab US store",
+   "read": "2026-12-06",
+   "note": "Via reader proxy. The page also says ARM Windows PCs and PCs without an NVIDIA GPU are not supported."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Volumetric accuracy (maker)",
+   "value": "0.02 mm + 0.06 mm/m blue laser; 0.06 mm + 0.1 mm/m IR structured light",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner – Bambu Lab US store",
+   "read": "2026-12-06",
+   "note": "Bambu says these are lab-test figures. The blue-laser formula also appears on https://bambulab.com/en-us/s1, which says 'a single click imports it into Bambu Studio for printing'."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Error at a 256 mm (A1/bed-length) part, blue laser",
+   "value": "0.035 mm (8.9% of a 0.4 mm line)",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner – Bambu Lab US store",
+   "read": "2026-12-06",
+   "note": "0.02 + 0.06 × 0.256 = 0.0354 mm; 0.0354 / 0.4 = 8.9%. At 180 mm: 0.02 + 0.06 × 0.18 = 0.031 mm. At 325 mm: 0.02 + 0.06 × 0.325 = 0.040 mm. IR mode at 256 mm: 0.06 + 0.1 × 0.256 = 0.086 mm."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Price, ship text, volumetric accuracy, OS (maker)",
+   "value": "Standard Edition $1,209.00; 'Usually, free shipping, 3-5 business days delivery'; 0.02 mm + 0.04 mm × L; Windows 10/11 or macOS 11+ (min M2 Pro 16 GB); exports STL, OBJ, 3MF, PLY, ASC, GLTF, FBX",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Via reader proxy; the proxy header flagged a 403 on the target, so the content may be cached. The price matches our record's $1,209."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Error at a 256 mm part",
+   "value": "0.030 mm (7.6% of a 0.4 mm line)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "0.02 + 0.04 × 0.256 = 0.0302 mm; 0.0302 / 0.4 = 7.6%. At 180 mm: 0.02 + 0.04 × 0.18 = 0.027 mm. At 325 mm: 0.02 + 0.04 × 0.325 = 0.033 mm. Price per 0.001 mm of error isn't meaningful; the useful comparison is $490 less than the S1 for 0.005 mm less error at 256 mm."
+  },
+  {
+   "product": "Revopoint MetroX",
+   "label": "Error at a 256 mm part (Revopoint formula)",
+   "value": "0.038 mm",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Revopoint formula 0.025 + 0.05 × L: 0.025 + 0.05 × 0.256 = 0.0378 mm. Standard Edition $999.00 on the same page. 3DPrinting.com's review gives a different formula (0.03 + 0.1 mm/m), so name the source wherever this figure is quoted."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "Error at a 256 mm part",
+   "value": "0.076 mm (18.9% of a 0.4 mm line)",
+   "source": "https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2",
+   "source_title": "Revopoint INSPIRE 2 product page",
+   "read": "2026-12-06",
+   "note": "Formula on the page: '0.05 mm + 0.1 mm × L (m)'. 0.05 + 0.1 × 0.256 = 0.0756 mm; 0.0756 / 0.4 = 18.9%. Standard $549.00. The page read today shows no pre-order text ('3-5 business days'), but our record says the store ships Jan 5, 2027, so check before stating availability. OS: Windows, macOS 11+, iOS 14+, Android."
+  },
+  {
+   "product": "Revopoint POP 4",
+   "label": "Error at a 256 mm part",
+   "value": "0.043 mm (10.7% of a 0.4 mm line)",
+   "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
+   "source_title": "Revopoint POP 4 product page",
+   "read": "2026-12-06",
+   "note": "Formula on the page: '0.03 mm + 0.05 mm × L (m)'. 0.03 + 0.05 × 0.256 = 0.0428 mm. Standard $839.00; no stock or pre-order text; iOS 'Coming Soon'."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Error at a 256 mm part, blue laser",
+   "value": "0.040 mm (10.1% of a 0.4 mm line)",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Wiki – Raptor Pro Max user manual",
+   "read": "2026-12-06",
+   "note": "Manual: '0.02mm+0.08mm/m' in both blue-laser modes. 0.02 + 0.08 × 0.256 = 0.0405 mm. NIR: 0.075 + 0.1 × 0.256 = 0.101 mm. Min. Windows: i7 Gen 7, NVIDIA GPU with 6 GB, 16 GB RAM. Min. macOS: 12+, M1, 16 GB."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Price, ship window, published accuracy",
+   "value": "$879.00; 'Estimated Shipping Date: Dec 6 - Dec 8'; 'Metrology Grade Accuracy, up to 0.02mm'; objects 5-2000 mm",
+   "source": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "Creality CR-Scan Raptor 3D Scanner – Creality store",
+   "read": "2026-12-06",
+   "note": "Via reader proxy. The page gives no volumetric formula, so there is no error-at-256 mm figure for this model. creality.com/products/creality-cr-scan-raptor also shows none and says marker-free laser is 'Available in wired PC scanning mode'."
+  }
+ ],
+ "unsourced": [
+  "CR-Scan Raptor (original) volumetric accuracy formula: not on store.creality.com/products/cr-scan-raptor-3d-scanner or creality.com/products/creality-cr-scan-raptor, and wiki.creality.com/en/3d-scanners/cr-scan-raptor returns 404. Search snippets giving 0.02 + 0.08 mm/m belong to the Raptor Pro or Pro Max, so I did not use them.",
+  "Raptor Pro volumetric formula on a Creality page I opened: store.creality.com/products/creality-raptor-pro-3d-scanner ($1,349.00, ships Dec 4-6) shows no accuracy figures, and the other two slugs I tried return 404.",
+  "P1S/X1 build volume from Bambu's own spec page (bambulab.com/en-us/p1s returned 404 through the proxy), so the 256 mm line is sourced to the A1 only.",
+  "Export format list for the Bambu S1 (bambulab.com/en-us/s1 and the US store page list none) and for the Creality Raptor family (the Pro Max manual says only 'complete 3D model').",
+  "Any measured (not maker-lab) volumetric error for these scanners at a 200-300 mm part from a named reviewer; I found none in this session."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.4515518000000003
+ }
+}

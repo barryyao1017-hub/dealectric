@@ -1,0 +1,196 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "D",
+  "why_angle": "Neither cited rival page (scannerfacts.com/articles/3d-scanner-for-bambu-lab, theprinterreview.com/guides/3d-scan-to-stl) mentions Bambu's own S1. So neither covers its one-click import into Bambu Studio or the fact that it runs only on 64-bit Windows with an NVIDIA RTX 2060 (6 GB) or better. Neither says which scanner apps close the mesh in one step, and Bambu's own Bambu Scan manual says a scan needs a closed mesh before it prints. This page adds all three, each with its source.",
+  "slug": "3d-scanner-for-bambu-lab-printer",
+  "must": [
+   "Only Bambu Lab's own S1 sends a scan to Bambu Studio in one click",
+   "NVIDIA RTX 2060 (6 GB)"
+  ],
+  "products": [],
+  "page": {
+   "title": "Which 3D scanner works with a Bambu Lab printer: one-click import or any closed STL, OBJ or 3MF",
+   "h1": "Which 3D scanner works with a Bambu Lab printer? One-click import vs. a closed STL, OBJ or 3MF mesh",
+   "desc": "Any scanner that exports a closed STL, OBJ or 3MF mesh prints on a Bambu Lab printer. Only Bambu's own scanner imports in one click, and it needs Windows with an NVIDIA RTX 2060.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Any 3D scanner that exports a closed STL, OBJ or 3MF mesh works with a Bambu Lab printer. Only Bambu Lab's own S1 sends a scan to Bambu Studio in one click, but it needs Windows with an NVIDIA RTX 2060 (6 GB). On a Mac, Creality's CR-Scan Raptor closes the mesh in one step.</p>",
+   "columns": [
+    [
+     "how",
+     "How the scan gets into Bambu Studio"
+    ],
+    [
+     "close",
+     "Closing the mesh for printing"
+    ],
+    [
+     "computer",
+     "What it runs on"
+    ],
+    [
+     "acc",
+     "Accuracy (maker) and any named measurement"
+    ]
+   ],
+   "rows": [
+    {
+     "brand": "Bambu Lab",
+     "model": "S1",
+     "url": "https://bambulab.com/en-us/s1",
+     "cells": {
+      "how": "One click from Bambu Scan into Bambu Studio (Bambu). Pre-order, ships around Dec 21, 2026",
+      "close": "Semi-closed or Fully Closed mesh types. Bambu says an unclosed mesh “cannot be directly used for 3D printing” (Bambu Scan manual)",
+      "computer": "64-bit Windows 10/11, NVIDIA 2060 or better with 6 GB VRAM, 16 GB RAM. No macOS, no ARM Windows, no non-NVIDIA PCs (Bambu)",
+      "acc": "Blue laser 0.02 mm + 0.06 mm/m = 0.035 mm at 256 mm (Bambu lab figure)",
+      "price": "$1,699 (maker, 2026-12-06)"
+     }
+    },
+    {
+     "slug": "creality-cr-scan-raptor",
+     "model": "Creality CR-Scan Raptor",
+     "cells": {
+      "how": "Exports STL or OBJ from Creality Scan. Colour exports as an OBJ + PNG texture package (Creality wiki)",
+      "close": "One-step Watertight option seals every hole (Creality Scan wiki)",
+      "computer": "64-bit Windows (NVIDIA recommended) or macOS 10.15.7 or later; Creality Scan 3.1.22 or later (Creality)",
+      "acc": "Up to 0.02 mm blue laser (Creality). CNC Kitchen measured 100.22 to 100.25 mm on a 100.25 mm ball bar (Creality-sponsored)"
+     }
+    },
+    {
+     "slug": "revopoint-metrox-pro-standard",
+     "model": "Revopoint MetroX Pro",
+     "cells": {
+      "how": "Exports 3MF, STL or OBJ (Revopoint); 3MF opens straight in Bambu Studio",
+      "close": "Auto hole filling is “for small holes”; you fill larger holes by hand (Revo Metro manual)",
+      "computer": "Windows 10/11 64-bit with RTX 3060 8 GB and 32 GB RAM, or macOS 11 or later on M2 Pro with 16 GB (Revopoint)",
+      "acc": "0.02 mm + 0.04 mm/m = 0.030 mm at 256 mm (Revopoint lab figure)"
+     }
+    },
+    {
+     "slug": "einstar-2",
+     "model": "EINSTAR 2",
+     "cells": {
+      "how": "Exports 3MF, STL or OBJ (EINSTAR spec page)",
+      "close": "Watertight mesh type: “The data can directly be 3D printed” (EXStar Hub manual)",
+      "computer": "Windows 11 with an RTX 3060 Laptop GPU (6 GB) and 32 GB RAM; macOS Tahoe 26.2 on M1 MacBook Pro or later; Android 15 or iOS 26 (EINSTAR)",
+      "acc": "EINSTAR publishes resolution, not accuracy: 0.05-10 mm in Laser HD mode"
+     }
+    },
+    {
+     "slug": "creality-cr-scan-ferret-pro",
+     "model": "Creality CR-Scan Ferret Pro",
+     "cells": {
+      "how": "Exports STL or OBJ from Creality Scan, the same app the Raptor uses (Creality wiki)",
+      "close": "Same one-step Creality Scan Watertight option (Creality Scan wiki)",
+      "computer": "Mac, iOS, Windows and Android (Creality store)",
+      "acc": "0.1 mm (Creality). Notebookcheck measured a 150.005 mm gauge at 149.67 mm"
+     }
+    }
+   ],
+   "after": "<p>A scanner works with a Bambu Lab printer when two things are true. First, its software exports a format Bambu Studio opens: Bambu's wiki lists .3mf, .stl, .obj, .step, .stp and .amf, and not .ply. Second, the mesh is closed, because Bambu's own Bambu Scan manual says an unclosed mesh “cannot be directly used for 3D printing”. You need both if you scan a part to reprint it. To check a scanner, read the maker's export list and look for a one-step watertight or closed mode in its software. Only Bambu says, on its own store page, that its scanner hands the model to Bambu Studio in one click. Dealectric does not test units. Every accuracy figure below is the maker's lab number, except the two measurements credited to Notebookcheck and CNC Kitchen.</p><h2>What the differences mean</h2><ul><li><strong>Error over a full-plate part.</strong> The Bambu A1 build volume is 256 × 256 × 256 mm, so L = 0.256 m. S1 blue laser: 0.02 + 0.06 × 0.256 = 0.035 mm. MetroX Pro: 0.02 + 0.04 × 0.256 = 0.030 mm.</li><li><strong>Against a printed line.</strong> The A1 ships with a 0.4 mm nozzle. 0.035 / 0.4 = 8.8% of one line width for the S1 and 0.030 / 0.4 = 7.5% for the MetroX Pro. On the maker figures, neither scanner's error is what limits a print.</li><li><strong>A named measurement on a budget scanner.</strong> Notebookcheck's Ferret Pro test: 150.005 − 149.67 = 0.335 mm short, which is 0.335 / 0.4 = 84% of a 0.4 mm line. That matters for parts that must fit.</li><li><strong>A named measurement on the Raptor.</strong> CNC Kitchen's ball bar test: 100.25 − 100.22 = 0.03 mm largest error across three orientations. Creality sponsored that test.</li><li><strong>Price and wait.</strong> The S1 is $1,699 and ships around Dec 21, 2026. The CR-Scan Raptor is {price:creality-cr-scan-raptor} and Creality lists shipping for Dec 6-8. The MetroX Pro is {price:revopoint-metrox-pro-standard}.</li></ul><table><thead><tr><th>Your setup</th><th>Fits</th></tr></thead><tbody><tr><td>Windows PC with an NVIDIA RTX 2060 (6 GB) or better, and you want Bambu's one-click hand-off</td><td>Bambu Lab S1 (pre-order)</td></tr><tr><td>A Mac, or you want it this week, with a one-step watertight mesh and colour</td><td>CR-Scan Raptor {buy:creality-cr-scan-raptor}</td></tr><tr><td>Long functional parts where the tightest maker formula counts, and Mac support on an M2 Pro or later</td><td>MetroX Pro {buy:revopoint-metrox-pro-standard}</td></tr><tr><td>Scanning from an iPhone, iPad or Android device, with 3MF export and a watertight mesh</td><td>EINSTAR 2 {buy:einstar-2}</td></tr><tr><td>Smallest budget, on a phone or a computer</td><td>Ferret Pro {buy:creality-cr-scan-ferret-pro}</td></tr></tbody></table><h2>One click or a closed mesh: how each scanner gets a printable file to a Bambu</h2><p><strong>Bambu Lab S1.</strong> Bambu's store page says: “Once you have finished adjusting your model in Bambu Scan, a single click imports it into Bambu Studio for printing.” The one click still comes after the mesh step. Bambu Scan has Unclosed, Semi-closed and Fully Closed meshes, and Bambu says the fully closed one is “usually requiring additional repair and sealing steps”. It is not a Mac scanner today: Bambu says “Support is not currently available for macOS computers”, and it also rules out ARM Windows PCs and PCs without an NVIDIA card.</p><p><strong>Creality Scan (CR-Scan Raptor, Ferret Pro).</strong> The Watertight option “completely seals the scanned model so that its surface has no holes”. Creality's scan-to-print guide says to turn it on before export, because “Models containing holes cannot be sliced or printed correctly.” Creality also warns that a very large hole may not be filled in the object's real shape. Textured exports come only as PLY or an OBJ package. Choose the OBJ package for Bambu Studio, because .ply is not on Bambu's import list.</p><p><strong>EXStar Hub (EINSTAR 2).</strong> The Watertight mesh type fills all holes automatically, and EINSTAR says the result “can directly be 3D printed”. Laser HD mode aligns with markers only. Feature and texture alignment are in IR Rapid mode.</p><p><strong>Revo Metro (MetroX Pro).</strong> Auto hole filling “is for small holes”, and you close larger gaps with the manual Fill Holes tool. Revo Metro has no one-step watertight mode. What it adds is a direct 3MF export and the tightest length formula among these rows. Revopoint scans colour only in auto-turntable mode, so handheld laser scans come out single-colour.</p>",
+   "sources": [
+    [
+     "Bambu Lab S1: $1,699 pre-order, ships around Dec 21, 2026; one-click import into Bambu Studio; Windows + NVIDIA 2060 6 GB requirement, no macOS; 0.02 + 0.06 mm/m blue laser",
+     "https://us.store.bambulab.com/products/s1"
+    ],
+    [
+     "Bambu Scan mesh types; an unclosed mesh cannot be printed directly",
+     "https://wiki.bambulab.com/en/software/bambu-scan/manual/mesh_processing"
+    ],
+    [
+     "File formats Bambu Studio imports (.3mf .stl .stp .step .amf .obj)",
+     "https://wiki.bambulab.com/en/software/bambu-studio/studio-quick-start"
+    ],
+    [
+     "Bambu A1 build volume 256 × 256 × 256 mm, 0.4 mm nozzle included",
+     "https://bambulab.com/en-us/a1/tech-specs"
+    ],
+    [
+     "Creality Scan system requirements, export formats, textured OBJ package, Closed mode",
+     "https://wiki.creality.com/en/3d-scanner/cr-scan-raptor/software-manual"
+    ],
+    [
+     "Creality Scan Watertight option",
+     "https://wiki.creality.com/en/3d-scanner/crealityscan/Meshing"
+    ],
+    [
+     "Creality scan-to-print guide: enable Watertight before export",
+     "https://wiki.creality.com/en/3d-scanner/tutorials/general/scan-to-print"
+    ],
+    [
+     "CR-Scan Raptor: up to 0.02 mm, 24-bit colour, ships Dec 6-8",
+     "https://store.creality.com/products/cr-scan-raptor-3d-scanner"
+    ],
+    [
+     "CR-Scan Ferret Pro: 0.1 mm accuracy, supports Mac, iOS, Win and Android",
+     "https://store.creality.com/products/cr-scan-ferret-pro-3d-scanner"
+    ],
+    [
+     "CNC Kitchen ball bar test of the CR-Scan Raptor (Creality-sponsored)",
+     "https://www.cnckitchen.com/blog/3d-scanning-tips-creality-raptor"
+    ],
+    [
+     "MetroX Pro: 0.02 + 0.04 mm/m, exports 3MF/STL/OBJ, Windows or macOS 11+, colour only in auto-turntable mode",
+     "https://www.revopoint3d.com/products/3d-laser-scanner-metrox"
+    ],
+    [
+     "Revo Metro auto hole filling is for small holes",
+     "https://revopedia.revopoint3d.com/en/Revometro/Usermanual"
+    ],
+    [
+     "EINSTAR 2: exports STL/OBJ/PLY/3MF/ASC, resolution, computer and phone requirements, alignment modes",
+     "https://www.einstar.com/pages/einstar-2-specs"
+    ],
+    [
+     "EXStar Hub Watertight mesh can be printed directly",
+     "https://docs.shining3d.com/exstar-hub/1.1.2/einstar2/en-us/pc-mesh/"
+    ],
+    [
+     "Notebookcheck Ferret Pro gauge measurement (149.67 mm vs 150.005 mm)",
+     "https://www.notebookcheck.com/3D-Scanner-zum-kleinen-Preis-Was-der-Creality-Ferret-Pro-kann.1343967.0.html"
+    ]
+   ]
+  }
+ },
+ "checked": 52,
+ "changed": [
+  {
+   "where": "after: 'Against a printed line' bullet, S1 share of line width",
+   "was": "0.035 / 0.4 = 8.9% of one line width",
+   "now": "0.035 / 0.4 = 8.8% of one line width",
+   "why": "Arithmetic: 0.035 / 0.4 = 8.75%, which rounds to 8.8%. Even unrounded (0.03536 / 0.4 = 8.84%) it is 8.8%, not 8.9%."
+  },
+  {
+   "where": "after: 'Against a printed line' bullet, MetroX Pro share of line width",
+   "was": "0.030 / 0.4 = 7.6%",
+   "now": "0.030 / 0.4 = 7.5%",
+   "why": "Arithmetic: the expression as written, 0.030 / 0.4, equals 7.5%. 7.6% only comes from the unrounded 0.03024 mm, which the page does not show."
+  },
+  {
+   "where": "sources (added after the CR-Scan Raptor store entry)",
+   "was": "(no source for the Ferret Pro 'Creality store' platform cell or its 0.1 mm Creality accuracy)",
+   "now": "[\"CR-Scan Ferret Pro: 0.1 mm accuracy, supports Mac, iOS, Win and Android\", \"https://store.creality.com/products/cr-scan-ferret-pro-3d-scanner\"]",
+   "why": "The Ferret Pro row credits the Creality store, but no source in the list carried it. Read 2026-12-06: the store page says \"0.1mm accuracy\" and \"Support Mac, iOS, Win, and Android\". The handle cr-scan-ferret-pro returns 404, and this is the handle that works. Notebookcheck's spec table agrees (0.1 mm; iOS, Android, PC, Mac)."
+  }
+ ],
+ "removed": [],
+ "log": [
+  "All 14 draft sources were re-read on 2026-12-06 through r.jina.ai. EINSTAR 2 specs and the EXStar Hub doc returned 429 on the first try and loaded on the retry. Every source loaded and supports the claims it is cited for.",
+  "S1 store: $1,699.00, Pre-order, 'ETD: Ship around December 21, 2026'. The one-click quote is verbatim. Minimum spec: 64-bit Win 10/11, 16 GB RAM, NVIDIA 2060 or better with at least 6 GB VRAM. Blue laser 0.02 mm + 0.06 mm/m (lab tests). The page contradicts itself on macOS: the Overview says 'Support is not currently available for macOS computers', which the draft quotes verbatim, but Product Features says 'macOS support for Bambu Lab S1 is coming soon'. The draft's 'No macOS' and 'not a Mac scanner today' match both statements, so I kept them.",
+  "Bambu Scan wiki: Unclosed / Semi-closed / Fully Closed mesh types confirmed. The full Unclosed wording is 'cannot be directly used for 3D printing or CNC machining', so the draft quotes an exact substring. The Fully Closed quote 'usually requiring additional repair and sealing steps' is verbatim.",
+  "Bambu Studio quick start lists '.3mf .stl .stp .step .amf .obj'. No .ply. A1 specs: 256mm*256mm*256mm and a 0.4 mm nozzle.",
+  "Creality Raptor software manual: 'Windows 10/11 (64-bit)', Nvidia card recommended, macOS 10.15.7 minimum, Creality Scan ≥ v3.1.22. Textured export only as .ply or an .obj package with a .png. The Meshing page carries the Watertight quote verbatim. The large-hole warning sits under Fill Small Holes, and the draft does not tie it to Watertight, so I kept it. The scan-to-print quote is verbatim.",
+  "Raptor store page: $879 (was $1,499), 'up to 0.02mm', 24-bit colour, 7 blue laser lines, 'Estimated Shipping Date: Dec 6 - Dec 8'. The row has a slug, so its displayed price comes from Dealectric's records.",
+  "CNC Kitchen: nominal 100.25 mm; measured 100.24 / 100.25 / 100.22 mm; Creality sponsored the video.",
+  "MetroX Pro: '0.02 mm + 0.04 mm × L (m)'. Exports include 3MF, STL and OBJ. Minimum: Win 10/11 64-bit with RTX 3060 8 GB and 32 GB RAM, or macOS 11.0+ on M2 Pro with 16 GB. 'Color Scanning Only in Auto Turntable Mode'. Standard Edition is $1,209 (slug row, price not taken from the cells).",
+  "Revo Metro manual: 'The Hole Filling (Auto) function is for small holes'; use the Fill Holes tool for larger holes. No watertight mode.",
+  "EINSTAR 2 specs: exports STL, OBJ, PLY, 3MF, ASC. Laser HD resolution 0.05-10 mm. No accuracy figure. Laser HD aligns with Global Marker or Markers only; Features and Texture are IR Rapid only. Minimum: Windows 11 with an RTX 3060 Laptop GPU, 6 GB VRAM and 32 GB RAM; macOS Tahoe 26.2 on a MacBook Pro M1 (or MacBook M3+); Android 15+; iOS 26+. EXStar Hub: Watertight 'All holes will be filled automatically. The data can directly be 3D printed.'",
+  "Notebookcheck: 150 mm gauge, caliper 150,005 mm, CrealityScan 149,67 mm, 0,335 mm deviation, spec 0.1 mm. 0.335 / 0.4 = 83.75%, which rounds to 84%, so that figure is right.",
+  "Arithmetic re-checked: 0.02 + 0.06 × 0.256 = 0.0354 → 0.035 mm; 0.02 + 0.04 × 0.256 = 0.0302 → 0.030 mm; 100.25 − 100.22 = 0.03 mm."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 0.6134803
+ }
+}

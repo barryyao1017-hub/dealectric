@@ -1,0 +1,145 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that, by each maker's own volumetric formula, a 250 mm part comes out at about 0.035 mm on the Bambu Lab S1's blue laser (0.085 mm in its infrared mode), 0.030 mm on the Revopoint MetroX Pro and 0.040 mm on the Creality Raptor Pro, so the '0.02 mm' all three print is a single-frame figure; and none states that Bambu Scan exports STL/OBJ/PLY/ASC but not 3MF, while Bambu Studio opens STL/OBJ/3MF but not PLY.",
+ "standout": 2,
+ "standout_why": "I compared against the two rival pages ChatGPT cited, scannerfacts.com/articles/3d-scanner-for-bambu-lab and theprinterreview.com/guides/3d-scan-to-stl. Neither mentions the Bambu Lab S1. Neither gives a volumetric accuracy figure or separates it from single-frame accuracy. theprinterreview quotes the Raptor as 'up to 0.02 mm at 100 mm', a headline number, and scannerfacts lists 'no export list found' for the CR-Scan Raptor. The Revopoint POP 3 Plus and INSPIRE 2 pages ChatGPT cited are about other models. So the error-over-length comparison, and the S1's missing 3MF export with Bambu's own import list next to it, are new. Bambu's one-click send to Bambu Studio is on Bambu's S1 page, but no cited page carries it.",
+ "decides": "The S1 stays the pick for 'works with a Bambu': on its own maker's page it is the only scanner with a one-click import into Bambu Studio. But it costs $1,699, is a pre-order shipping around Dec 21, 2026, and Bambu Scan runs only on 64-bit Windows with an NVIDIA RTX 2060 (6 GB) or newer. Worked out at a part's length, Revopoint's spec for the MetroX Pro is a little tighter than the S1's blue laser (0.030 vs 0.035 mm at 250 mm; 0.06 vs 0.08 mm at 1 m). It costs {price:revopoint-metrox-pro-standard}, runs on macOS 11 or later (M2 Pro minimum) and exports 3MF directly. That makes it our honest pick for Mac owners and for the tightest maker spec on long parts under $1.5k. The CR-Scan Raptor ($879, ships Dec 6-8) has no volumetric figure in any Creality text I opened, so its 0.02 mm can't be put on the same scale. Its sibling, the Raptor Pro, is rated 0.02 + 0.08 mm/m (0.040 mm at 250 mm). All of these are maker lab figures. No named lab measurement was found.",
+ "candidates": [
+  "Bambu Lab S1",
+  "Revopoint MetroX Pro",
+  "Creality CR-Scan Raptor",
+  "Creality Raptor Pro",
+  "Revopoint MetroX"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab S1",
+   "label": "Single-frame vs volumetric accuracy",
+   "value": "Single-frame up to 0.02 mm (blue laser), up to 0.06 mm (IR structured light); volumetric 0.02 mm + 0.06 mm/m (blue laser), 0.06 mm + 0.1 mm/m (IR)",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 specs",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader because the direct fetch returned 403. Bambu: 'Data obtained under standard laboratory test conditions.' Worked out at 0.25 m: blue 0.02 + 0.06×0.25 = 0.035 mm; IR 0.06 + 0.1×0.25 = 0.085 mm. At 1 m: blue 0.08 mm, IR 0.16 mm."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Smallest object by mode",
+   "value": "Blue laser 5 × 5 × 5 mm; IR 150 × 150 × 150 mm",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 specs",
+   "read": "2026-12-06",
+   "note": "Small parts need the blue laser modes, which have the tighter formula. The IR mode's figures only apply to objects 150 mm or larger."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Computer needed",
+   "value": "64-bit Windows 10/11; Intel i7 7th Gen or Ryzen 7; 16 GB RAM; NVIDIA RTX 2060 or newer with 6 GB VRAM minimum (recommended: RTX 3060 8 GB, 32 GB RAM); 'macOS support coming soon'",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 specs",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The battery is 4,800 mAh × 2 with a 3.5-hour runtime, and the S1 connects over Wi-Fi 6."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "How it 'works with Bambu'",
+   "value": "One-click import into Bambu Studio ('a single click imports it into Bambu Studio for printing')",
+   "source": "https://bambulab.com/en-us/s1",
+   "source_title": "Bambu Lab S1 product page",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The page shows volumetric accuracy as 0.02 mm + 0.06 mm/m, footnoted, with no headline single-frame figure."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Bambu Scan export formats",
+   "value": "STL, PLY, OBJ, ASC (point cloud) export; STEP (.stp) import only, for the measurement module; no 3MF listed",
+   "source": "https://wiki.bambulab.com/en/software/bambu-scan/manual/file-format",
+   "source_title": "Bambu Scan wiki: File format",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. For .obj the page says 'Can be imported into Bambu Studio for slicing and printing'. The page shows no date."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "US store price and availability",
+   "value": "$1,699.00, pre-order, 'ETD: Ship around December 21, 2026'",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "New Bambu Lab S1 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The Order Info block's '1-3 business days' line conflicts with the pre-order ETD; the ETD is the one to quote. In the box: calibration plate, 6 mm and 3 mm markers, Type-C cable, fast charger, lanyard and carry bag."
+  },
+  {
+   "product": "general",
+   "label": "Files Bambu Studio imports",
+   "value": ".3mf .stl .stp .step .amf .obj (PLY not listed)",
+   "source": "https://wiki.bambulab.com/en/software/bambu-studio/studio-quick-start",
+   "source_title": "Bambu Studio quick start (Bambu Lab wiki)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. A scan saved as PLY (Bambu Scan, Creality Scan and Revo Scan all offer it) needs re-exporting as STL, OBJ or 3MF. scannerfacts says the macOS build adds PLY; I did not check that against Bambu."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Single-frame vs volumetric accuracy",
+   "value": "Single-frame up to 0.02 mm (precision up to 0.01 mm); volumetric 0.02 mm + 0.04 mm × L (m)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai, which flagged a 403 upstream but returned the page content. /products/blue-laser-3d-scanner-metrox-pro is a 404. At 0.25 m: 0.02 + 0.04×0.25 = 0.030 mm; at 1 m: 0.06 mm."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Export formats and computer",
+   "value": "Exports PLY, OBJ, STL, ASC, 3MF, GLTF, FBX; Windows 10/11 64-bit (i7 13th Gen or Ryzen 7 5800, 32 GB RAM, RTX 3060 8 GB) or macOS 11.0+ (M2 Pro, 16 GB RAM minimum)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Same read. Pro Standard Edition shown at $1,209.00 with no pre-order notice. 3MF is a format Bambu Studio opens directly."
+  },
+  {
+   "product": "Revopoint MetroX",
+   "label": "Volumetric accuracy (base model)",
+   "value": "0.025 mm + 0.05 mm × L (m)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Revopoint's own formula. 3DPrinting.com's review quotes 0.03 + 0.1 mm/m, so name the source each time. At 0.25 m: 0.025 + 0.0125 = 0.0375 mm."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Accuracy as stated and US store status",
+   "value": "'Metrology Grade Accuracy, up to 0.02mm' with no volumetric figure; $879.00 (compare-at $1,499.00); 'Estimated Shipping Date: Dec 6 - Dec 8'; objects 5-2,000 mm",
+   "source": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "Creality CR-Scan Raptor 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The store page states no export formats or computer requirements."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Marker-free condition",
+   "value": "'Marker-free laser scanning*' with footnote '*Available in wired PC scanning mode.'",
+   "source": "https://www.creality.com/products/creality-cr-scan-raptor",
+   "source_title": "Creality CR-Scan Raptor (creality.com)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. This page also has no spec table and no volumetric figure."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Volumetric accuracy and store status",
+   "value": "0.02 mm + 0.08 mm/m; $1,349.00 (compare-at $1,999.00); ships Dec 6 - Dec 8",
+   "source": "https://store.creality.com/products/creality-raptor-pro-3d-scanner",
+   "source_title": "Creality Raptor Pro 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The page does not say which mode the formula applies to; Dealectric's record places it on the blue laser. At 0.25 m: 0.02 + 0.08×0.25 = 0.040 mm; at 1 m: 0.10 mm."
+  }
+ ],
+ "unsourced": [
+  "A Creality-published volumetric accuracy for the base CR-Scan Raptor. I checked store.creality.com/products/cr-scan-raptor-3d-scanner, creality.com/products/creality-cr-scan-raptor and wiki.creality.com/en/3d-scanner/cr-scan-raptor/manual (spec content is images only, unreadable as text). A Creality CDN PDF was too large to fetch. Retailers (Adorama) list 0.02 + 0.08 mm/m, but that was not confirmed on a Creality page.",
+  "CR-Scan Raptor export formats and computer requirements on a Creality page. Only theprinterreview's guide lists Creality Scan as OBJ, STL, PLY.",
+  "A named hands-on measurement of the S1's or the MetroX Pro's accuracy. Notebookcheck's S1 article returned 403 and, from its title, is launch news rather than a test. No lab-measured figures were found for any row.",
+  "The Bambu printer bed size from a Bambu page. I used 250 mm as an example part length rather than quote a bed size I hadn't opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.7095427000000005
+ }
+}

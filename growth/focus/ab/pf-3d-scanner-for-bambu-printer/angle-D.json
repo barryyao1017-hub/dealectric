@@ -1,0 +1,128 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Bambu Lab's own S1 is the only scanner that hands a model to Bambu Studio in one click, and that it runs only on 64-bit Windows with an NVIDIA GPU (RTX 2060-class, 6 GB VRAM) and not on macOS. Every other scanner gets to a Bambu printer through an exported STL, and Bambu's own Bambu Scan manual says an unclosed mesh 'cannot be directly used for 3D printing'. Creality Scan and EINSTAR's EXStar have a one-step Watertight mode. Revopoint's Revo Scan 5 and Revo Metro manuals only auto-fill small holes.",
+ "standout": 2,
+ "standout_why": "I compared this against the cited scannerfacts.com/articles/3d-scanner-for-bambu-lab and theprinterreview.com/guides/3d-scan-to-stl, and against the Bambu and Revopoint pages ChatGPT got. Scannerfacts lists the formats Bambu Studio opens (STL/OBJ/3MF/GLTF/GLB/FBX, with PLY only in the macOS build) and says an import 'does not mean the mesh is closed'. It never names the S1 and doesn't say which scanner apps close the mesh. The Printer Review explains watertight meshes using Blender's wording, says Bambu Studio's Netfabb repair works only on Windows, and says to turn off Arc Fitting. It also doesn't name the S1, its Windows/NVIDIA requirement or its one-click import, and doesn't say which scanner apps offer a Watertight mode. The Bambu user-manual PDFs ChatGPT got cover only Bambu Studio import formats.",
+ "decides": "This confirms that the S1 is the pick for a Bambu owner on a Windows PC with an NVIDIA card: Bambu's store page says the model goes from Bambu Scan into Bambu Studio in one click. It also rules the S1 out for Mac owners and for Windows PCs without NVIDIA. For them the next question is how easily the scanner's own app exports a closed mesh. That favours the Creality CR-Scan Raptor (Creality Scan has a Watertight toggle and Creality's scan-to-print guide says to enable it before export) and EINSTAR 2 (EXStar's Watertight type 'can directly be 3D printed'). The Revopoint MetroX Pro still works through Revo Metro's auto plus manual hole fill, but its manual names no one-step closed-mesh mode.",
+ "candidates": [
+  "Bambu Lab S1",
+  "Creality CR-Scan Raptor",
+  "Revopoint MetroX Pro",
+  "EINSTAR 2",
+  "Creality Raptor Pro",
+  "Revopoint MINI 2"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab S1",
+   "label": "Hand-off to Bambu Studio",
+   "value": "One click from Bambu Scan into Bambu Studio",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner (US store)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai because the direct fetch returns 402. Bambu's words: 'Once you have finished adjusting your model in Bambu Scan, a single click imports it into Bambu Studio for printing.' Bambu Scan is 'Built specifically for Bambu Lab S1'."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Computer it needs",
+   "value": "64-bit Windows 10/11; NVIDIA 2060 or better with at least 6 GB VRAM; 16 GB RAM minimum (32 GB recommended); no macOS",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner (US store)",
+   "read": "2026-12-06",
+   "note": "Bambu's FAQ on the page: 'Support is not currently available for macOS computers' and none for 'Windows PCs without an NVIDIA graphics card'. A banner says macOS support is 'coming soon'."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Price and availability",
+   "value": "$1,699.00, pre-order, 'Ship around December 21, 2026'",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner (US store)",
+   "read": "2026-12-06",
+   "note": "The page also shows a generic '1-3 business days' order note that conflicts with the pre-order ETD. Quote the ETD."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Volumetric accuracy (maker)",
+   "value": "0.02 mm + 0.06 mm/m (blue laser); IR structured light up to 0.06 mm",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner (US store)",
+   "read": "2026-12-06",
+   "note": "Maker lab figure. The page says actual results may vary."
+  },
+  {
+   "product": "general",
+   "label": "Which meshes print (Bambu's own words)",
+   "value": "Unclosed mesh 'cannot be directly used for 3D printing'; fully closed mesh 'Can be used for 3D printing'",
+   "source": "https://wiki.bambulab.com/en/software/bambu-scan/manual/mesh_processing",
+   "source_title": "Bambu Scan manual: Mesh Processing",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Bambu Scan has three mesh types: Unclosed, Semi-closed (closes holes below a threshold) and Fully Closed, 'usually requiring additional repair and sealing steps'."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Bambu Scan file formats",
+   "value": "STL and OBJ import and export (STL 'can be imported into Bambu Studio for slicing and printing'); STEP import only",
+   "source": "https://wiki.bambulab.com/en/software/bambu-scan/manual/file-format",
+   "source_title": "Bambu Scan manual: File Format",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. STL 'usually without color information'. OBJ keeps colour through linked material and texture files."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Closed-mesh mode in its software",
+   "value": "Creality Scan has a Watertight option: 'Completely seals the scanned model so that its surface has no holes'",
+   "source": "https://wiki.creality.com/en/3d-scanner/crealityscan/Meshing",
+   "source_title": "Creality Wiki: CrealityScan Meshing",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The page suggests it for 3D printing. Very large holes may not match the object's real shape. No app version is stated (image paths show 4.2.x). It applies to Creality Scan, so it also covers the Raptor Pro, Pro Max, Ferret Pro and Otter."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Creality scan-to-print step",
+   "value": "'Enable Watertight or Hole Filling to ensure that the model is completely closed before exporting'; 'Models containing holes cannot be sliced or printed correctly'",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/scan-to-print",
+   "source_title": "Creality Wiki: Scan to Print tutorial",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. It names STL as the export format. The slicers it names are Creality Print, Cura and PrusaSlicer, not Bambu Studio. It covers the Ferret, Otter, Raptor and Sermoon series."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Closed-mesh mode in its software",
+   "value": "EXStar Hub Watertight mesh type: 'All holes will be filled automatically'; 'The data can directly be 3D printed'",
+   "source": "https://docs.shining3d.com/exstar-hub/1.1.2/einstar2/en-us/pc-mesh/",
+   "source_title": "EXStar Hub 1.1.2 (EINSTAR 2) PC Mesh",
+   "read": "2026-12-06",
+   "note": "Three types: Unwatertight, Semi-watertight and Watertight. Only Watertight is described as printable as-is."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Closed-mesh mode in its software",
+   "value": "Revo Metro: Hole Filling (Auto) 'is for small holes' (fills holes below a Ratio of the mesh size); larger holes need the manual Fill Holes tool; the manual names no watertight mode",
+   "source": "https://revopedia.revopoint3d.com/en/Revometro/Usermanual",
+   "source_title": "Revopedia: Revo Metro User Manual",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The export section says 'Selectable file formats depend on the model state being exported' and does not list them."
+  },
+  {
+   "product": "Revopoint MINI 2",
+   "label": "Closed-mesh mode in its software",
+   "value": "Revo Scan 5: Hole Filling (Auto) fills holes smaller than a Ratio of the mesh size and 'applies to small holes'; the manual names no watertight mode",
+   "source": "https://revopedia.revopoint3d.com/en/Revoscan/Revoscan5usermanual/Modelediting",
+   "source_title": "Revopedia: Revo Scan 5 Model Editing",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai (the direct fetch shows only the title). It also applies to INSPIRE 2 and POP-series scanners that use Revo Scan 5. Larger holes need the manual Fill Holes tool."
+  }
+ ],
+ "unsourced": [
+  "Whether 3DMakerpro's JMStudio (Seal, Seal Lite, Mole, Moose) has a watertight/closed-mesh mode: searched 3DMakerpro docs, and the manuals.plus JMStudio guide returned 403.",
+  "Whether Bambu Scan can import and process scan data from other brands' scanners: the Bambu Scan file-format page lists formats but doesn't say.",
+  "Any triangle-count or file-size limit in Bambu Studio for scan meshes: neither the Bambu Scan wiki nor the Bambu Studio pages read give one.",
+  "A named reviewer's measured S1 accuracy or a timed scan-to-print test: none found within budget, so all accuracy figures above are maker claims."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 22,
+  "cost_usd_list": 1.522665
+ }
+}
