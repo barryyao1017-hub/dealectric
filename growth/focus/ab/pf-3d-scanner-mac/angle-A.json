@@ -1,0 +1,152 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that 'works with a Mac' means three different things across these makers: a native Apple-silicon app (Revopoint's Revo Scan 6 for macOS, V6.4.5 of 2026-11-20, whose download note says it is ARM64-only and which now lists MetroX, MetroX Pro and MetroY; also EINSTAR's EXStar Hub), an Intel-only x86_64 build (Revopoint's Revo Track for the Trackit SR and its Revo Scan 5) that, by Apple's notice of 2026-09-01, stops running on Apple-silicon Macs after macOS 27, or a requirements table that doesn't say which chip the app is built for (Creality, 3DMakerpro).",
+ "standout": 2,
+ "standout_why": "Compared against the four Mac guides in ChatGPT's results: scannerfacts.com, theprinterreview.com (2026-11-30), 3dscannermatch.com and picklog.cc (2026-10-15). theprinterreview and picklog do say Revo Track and Revo Scan 5 are x86_64-only. None of them connects this to Apple's statement that macOS 27 is the last release to run Intel-only apps. 3dscannermatch is out of date: for MetroX and MetroX Pro it still says the 'download says x86_64' and tells readers to ask Revopoint, but the ARM64 Revo Scan 6 build dated 2026-11-20 now supports both. theprinterreview also says EZ GO runs 'from a phone… not from a Mac', but EINSTAR's own EZ GO page lists macOS Tahoe 26.2 requirements. No rival gives Creality's current per-model Mac tiers, which split by model: M2 and 32 GB for the Raptor, M3 and 32 GB for the Raptor Pro and Pro Max and the Pika.",
+ "decides": "This confirms the map's lead pick, EINSTAR 2: it runs on a native Apple-silicon app, but only with macOS Tahoe 26.2 or later and an M1 Pro, M2 Pro, M3 or newer Mac with 16 GB. For a Mac owner it moves Revopoint's MetroX Pro (and the MINI 2 and INSPIRE 2) up, since they now run natively under Revo Scan 6 and their tables give no Tahoe floor. The CR-Scan Raptor stays a pick, but the page should say Creality now recommends an M2 with 32 GB, not the M1 and 16 GB in older pages, and that Creality doesn't publish the app's chip architecture. Trackit SR should be named once as the scanner Mac shoppers might assume works but whose Mac app is Intel-only, so it depends on Rosetta, which Apple ends after macOS 27. The 3DMakerpro Moose gets a caveat: JMStudio for Mac lists only macOS 12, 13 and 14, and its hardware table names Intel and NVIDIA parts only.",
+ "candidates": [
+  "EINSTAR 2",
+  "EINSTAR EZ GO",
+  "EINSTAR Rockit",
+  "Creality CR-Scan Raptor",
+  "Creality Raptor Pro Max",
+  "Revopoint MetroX Pro",
+  "Revopoint MINI 2",
+  "Revopoint INSPIRE 2",
+  "3DMakerpro Moose",
+  "Revopoint Trackit SR"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Last macOS release that runs Intel-only apps on Apple silicon",
+   "value": "macOS 27 ('Final release to support Rosetta — Intel-only apps will no longer run on Mac computers with Apple silicon after this update'); only older, unmaintained games keep Rosetta support",
+   "source": "https://developer.apple.com/news/?id=w5ngl9k2",
+   "source_title": "Upcoming changes to Rosetta support for Intel-based macOS apps - Apple Developer",
+   "read": "2026-12-06",
+   "note": "Apple developer news post dated September 1, 2026. Any scanner app shipped only as x86_64 depends on Rosetta, so it stops running on Apple-silicon Macs after macOS 27 unless the maker ships an ARM64 build."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Mac app and build architecture",
+   "value": "Revo Scan 6 macOS V6.4.5, updated 2026-11-20, package RevoScan6-6.4.5.449-mac-arm64.pkg; note: 'MacOS version is compatible with ARM 64 architecture only'",
+   "source": "https://www.revopoint3d.com/pages/support-download",
+   "source_title": "3D Scanner Software Downloads for Windows, macOS, iOS and Android | Revopoint",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The macOS compatibility list names MetroX, MetroX Pro, MetroY, MetroY Pro, MetroY Ultra, RANGE 3 Pro, RANGE 3, POP 4, INSPIRE 2, INSPIRE, MINI 2, RANGE 2, POP 3 Plus, POP 3 and the MIRACO models. The V6.4.5 release notes say this update adds MetroX, MetroX Pro and MetroY compatibility. The page also shows a 'Coming Soon' label next to the download buttons; what it refers to is unclear."
+  },
+  {
+   "product": "Revopoint MINI 2",
+   "label": "Mac app and build architecture",
+   "value": "Native Apple silicon: listed under Revo Scan 6 macOS V6.4.5 (ARM64 only); Intel Macs not supported by Revo Scan 6",
+   "source": "https://www.revopoint3d.com/pages/support-download",
+   "source_title": "3D Scanner Software Downloads for Windows, macOS, iOS and Android | Revopoint",
+   "read": "2026-12-06",
+   "note": "The MINI 2 is also on the Revo Scan 5 macOS list, and that build is x86_64 only (RevoScan5-5.5.5.5-mac-x86_64.pkg, 2025-12-20). A Mac buyer should use Revo Scan 6."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "Which Mac app runs it",
+   "value": "Revo Scan 6 macOS V6.4.5 (ARM64 only); not Revo Scan 5 on Mac ('INSPIRE 2 works only with iOS and Android Revo Scan 5')",
+   "source": "https://www.revopoint3d.com/pages/support-download",
+   "source_title": "3D Scanner Software Downloads for Windows, macOS, iOS and Android | Revopoint",
+   "read": "2026-12-06",
+   "note": "Revo Scan 5 for macOS is labelled 'only compatible with x86_64 architecture'."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "Mac app and build architecture",
+   "value": "Revo Track macOS V5.7.11, updated 2026-12-01, package RevoTrack-5.7.11.299-mac-x86_64.pkg; note: 'The software is only compatible with x86_64 architecture'",
+   "source": "https://www.revopoint3d.com/pages/support-download",
+   "source_title": "3D Scanner Software Downloads for Windows, macOS, iOS and Android | Revopoint",
+   "read": "2026-12-06",
+   "note": "Compatible with Trackit and Trackit SR. On an Apple-silicon Mac this x86_64-only build runs only through Rosetta, which Apple says ends after macOS 27 (developer.apple.com/news/?id=w5ngl9k2). That conclusion combines the two sources; Revopoint itself does not state it."
+  },
+  {
+   "product": "Revopoint (Revo Metro, Metro-series app)",
+   "label": "Native Apple-silicon status of Revo Metro (Revopoint staff)",
+   "value": "'The support for native Apple silicon is still in process', 'not official ETA yet' (staff member PUTV, 2026-06-18)",
+   "source": "https://forum.revopoint3d.com/t/revo-metro-mac-support-in-2026/43148",
+   "source_title": "Revo Metro Mac support in 2026 - Revopoint forum",
+   "read": "2026-12-06",
+   "note": "On 2026-08-30 PUTV added 'The support will end probably next year', in the context of Apple's support ending. A user (StephenR) reported 90+ fps in laser cross-line mode with a MetroY Ultra on a Mac mini M4 Pro (24 GB). That is one user's report, not a test. Revo Scan 6's ARM64 build has supported the Metro scanners since 2026-11-20."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Mac app and minimum Mac",
+   "value": "EXStar Hub for macOS: minimum macOS Tahoe 26.2, MacBook Pro M1 or MacBook M3 and above, 16 GB RAM; recommended MacBook Pro M3 or newer (Max/Ultra recommended), 24 GB+",
+   "source": "https://www.einstar.com/blogs/news/exstar-hub-for-macos-is-available-now",
+   "source_title": "EXStar Hub for macOS is available now - EINSTAR",
+   "read": "2026-12-06",
+   "note": "Post dated Jan 29, 2026. It lists EINSTAR 2 and EINSTAR Rockit as the supported scanners. picklog.cc counted 0 of 600 Intel-only files in the EXStar Hub package, which means it doesn't rely on Rosetta."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Mac requirement on the maker page",
+   "value": "macOS Tahoe 26.2; minimum M1 Pro, M2 Pro, M3, M4 or M5 with 16 GB; recommended M1 Max/Ultra, M2 Max/Ultra, M3 Pro/Max/Ultra, M4 Pro/Max or M5 with 16 GB+",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EINSTAR EZ GO - EINSTAR",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The page doesn't name the Mac app. For comparison, it lists Windows 11 with an RTX 3060 Laptop GPU (6 GB VRAM) and 32 GB RAM minimum, and iOS 26 on an A15 or newer. Only stated platform limit: 3DGS on mobile is Android-only. Price $899 sale (regular $999); banner 'EZ GO: Up to 15% Off — Ends Dec 11!'; 'In stock! Ship within 1-2 business days'. This contradicts theprinterreview.com's line that EZ GO runs from a phone 'not from a Mac'."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Creality's current recommended Mac",
+   "value": "Apple M2 or later with 32 GB RAM (Raptor); Apple M3 or later with 32 GB for Raptor X/Pro/Pro Max, Sermoon and Pika; Ferret and Otter series: macOS 14 or above, M2 or later, 16 GB",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/performance",
+   "source_title": "Requirements and compatibility (Purpose of Writing) - Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. Creality's Mac chip rating table: M4 5 stars, M3 4, M2 3, M1 2. The Windows tier for the Raptor line is a 13th-gen Core i7, an NVIDIA 4060 with 8 GB and 32 GB RAM. This replaces the older 'macOS 11.7.7+, M1/M2/M3, 16 GB' line in earlier Creality pages."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Store price and dispatch",
+   "value": "$879.00 (list $1,499.00); 'Estimated Shipping Date: Dec 6 - Dec 8'",
+   "source": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "Creality CR-Scan Raptor 3D Scanner - Creality Store",
+   "read": "2026-12-06",
+   "note": "The product page lists no Mac or Windows requirements."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Store price and dispatch",
+   "value": "$1,619.00 (list $1,799.00); 'Estimated Shipping Date: Dec 6 - Dec 8'; Raptor Pro Max + Scan Bridge combo $1,799.00",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 3D Scanner - Creality Store",
+   "read": "2026-12-06",
+   "note": "The product page lists no OS requirements. Creality's wiki puts its Mac tier at M3 or later with 32 GB."
+  },
+  {
+   "product": "Creality (CrealityScan 4.2.2 for Mac)",
+   "label": "Marker-free laser on Mac",
+   "value": "Release notes name Sermoon P1 and S1 modules for marker-free laser scanning via USB on Mac, and Ferret Pro via its wireless bridge; no Raptor-line marker-free mention",
+   "source": "https://wiki.creality.com/en/software/scan-software/4x-release/4-2-2-mac",
+   "source_title": "CrealityScan 4.2.2 Mac release - Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The page gives no date, minimum macOS or chip architecture."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "JMStudio for Mac",
+   "value": "JMStudio-MAC-2.3.15 dated 2026/4/7; compatible 'MacOS 12/13/14'; hardware table lists only Intel Core i5/i7 8th gen, 16 GB, NVIDIA MX250/3060",
+   "source": "https://store.3dmakerpro.com/pages/jmstudio",
+   "source_title": "JMStudio for 3D scanners - 3DMakerpro",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. Scanners listed: Fox, Toucan, Moose, Seal, Lynx, Mole, Whale. The page names no Apple chip and no build architecture, and doesn't list macOS 15 Sequoia or 26 Tahoe."
+  }
+ ],
+ "unsourced": [
+  "CrealityScan for Mac build architecture (ARM64, x86_64 or universal): the crealitycloud.com download page showed Windows entries only, the wiki software-support page has a bare 'Download for macOS' link, and the Mac App Store listing was not found.",
+  "JMStudio for Mac architecture and whether it runs on macOS 15 or 26: the 3DMakerpro JMStudio page lists only macOS 12/13/14. The Download Center at forum.jimumeta.com was not opened.",
+  "Minimum macOS version for Revo Scan 6 V6.4.5: not stated in the download-page read. The Revopoint support article 'What OS does the scanner require?' returned HTTP 403.",
+  "Measured laser-mode frame rate on any Mac for any of these scanners: only one user's forum report (MetroY Ultra, 90+ fps on an M4 Pro). No named reviewer was found with a Mac figure.",
+  "Whether Creality's marker-free mode for the Raptor, Raptor Pro and Raptor Pro Max works on macOS: no Creality page found that states it either way.",
+  "Which app EZ GO uses on a Mac: EINSTAR's EZ GO page lists macOS requirements but doesn't name the app."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.6006837999999999
+ }
+}
