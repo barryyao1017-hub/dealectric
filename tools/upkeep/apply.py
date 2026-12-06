@@ -67,6 +67,44 @@ def _set(block: str, key: str, val) -> str:
     return re.sub(r'("price": (?:[-\d.]+|None))', lambda m: m.group(1) + f', "{key}": {val!r}', block, count=1)
 
 
+DEAL = re.compile(r',?\s*"deal": \{[^{}]*\}')
+
+
+def _set_deal(block: str, val: dict | None) -> str:
+    """Set or drop the record's "deal" dict (_set handles only plain values)."""
+    if val is None:
+        return DEAL.sub("", block, count=1)
+    lit = f'"deal": {val!r}'
+    if DEAL.search(block):
+        return DEAL.sub(lambda m: (", " if m.group(0).startswith(",") else "") + lit, block, count=1)
+    return re.sub(r'("in_stock": (?:True|False|None))', lambda m: m.group(1) + ", " + lit, block, count=1) if '"in_stock"' in block \
+        else re.sub(r'(\{"slug": [\'"][^\'"]+[\'"])', lambda m: m.group(1) + ", " + lit, block, count=1)
+
+
+def auto_deal(p: dict, s: dict, today: str) -> tuple[dict | None, str | None, str | None] | None:
+    """The store's automatic cart discount as the agent reader saw it (status "auto", agentread.py) against the record's
+    deal: (new deal or None, old text, new text), or None for no change. A live sale-price deal ("regular") is the
+    store's own sale and is left alone; only an automatic-total deal ("auto_total") is written or dropped."""
+    if "auto" not in s or str(p.get("program", "")).startswith("amazon") or s.get("status") == "sold":
+        return None
+    d = p.get("deal") or None
+    live = d if d and not (d.get("ends") and d["ends"] < today) else None
+    a = s["auto"]
+    if live and live.get("regular") is not None:
+        return None
+    if a is None:
+        if live and live.get("auto_total") is not None:
+            return None, f"{live.get('name')}: {live['auto_total']}", "no automatic discount in the cart"
+        return None
+    if live and live.get("auto_total") is not None and abs(float(live["auto_total"]) - float(a["total"])) < 0.01:
+        return None
+    new = {"name": a["label"], "auto_total": a["total"], "seen": today}
+    if a.get("first_order"):
+        new["first_order"] = True
+    old = f"{live.get('name')}: {live.get('auto_total')}" if live else "none"
+    return new, old, f"{a['label']}: {a['total']}"
+
+
 # The daily sweep's tools/amzprice.py refreshes src/amazon_prices.json every morning (Amazon's price is shown with the
 # date it was read), so by the time the upkeep runs that file already holds today's price and a change would never reach
 # the pages' prose. The upkeep compares instead with the price it last saw itself, kept here.
@@ -117,9 +155,18 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
             new = _set(new, "price", float(price))
             changes.append({"slug": p["slug"], "field": "price", "old": was_price, "new": float(price)})
             r = reads.get(p["slug"], {})
-            if "list_price" in p:
+            if "list_price" in p and "list_price" not in s:
                 cmp_ = r.get("v_compare")
                 new = _set(new, "list_price", cmp_ if cmp_ and cmp_ > float(price) else None)
+        if "list_price" in s and "list_price" in p and not str(p.get("program", "")).startswith("amazon") \
+                and (p.get("list_price") or None) != (s["list_price"] or None):   # the agent reader's crossed-out figure
+            # keep the key (None, not dropped), so a crossed-out price that comes back is written again
+            new = re.sub(r'"list_price": (?:[-\d.]+|None)', f'"list_price": {s["list_price"]!r}', new, count=1)
+            changes.append({"slug": p["slug"], "field": "list price", "old": p.get("list_price"), "new": s["list_price"]})
+        ad = auto_deal(p, s, today)
+        if ad:
+            new = _set_deal(new, ad[0])
+            changes.append({"slug": p["slug"], "field": "automatic discount", "old": ad[1], "new": ad[2]})
         if price is not None or s["status"] == "sold":
             new = re.sub(r'"verified": [\'"][\d-]+[\'"]', f'"verified": {today!r}', new, count=1)
         # the managed caveat: exactly one per record, first in the list. Read what the record's text holds (not the

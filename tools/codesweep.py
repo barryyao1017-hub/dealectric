@@ -184,12 +184,29 @@ def browser_call(method: str, **params):
         ws.close()
 
 
+def new_context() -> str:
+    """An isolated browser context in the Agent Chrome (like a fresh incognito profile: its own cookies, carts and
+    region), for one reader agent (Barry 12-06: one Agent Chrome, one context per agent, so agents never share a cart
+    or inherit another reader's code or a store's GB region cookie). It lives until dispose_context()."""
+    return browser_call("Target.createBrowserContext", disposeOnDetach=False)["browserContextId"]
+
+
+def dispose_context(ctx: str) -> None:
+    try:
+        browser_call("Target.disposeBrowserContext", browserContextId=ctx)
+    except Exception:
+        pass
+
+
 class Tab:
     """A tab opened in the background (Target.createTarget background=true, closed with Target.closeTarget), so the
-    sweep never brings Chrome's window to the front; /json/new and /json/close would."""
+    sweep never brings Chrome's window to the front; /json/new and /json/close would. In the browser context named by
+    `context` or $DLC_BROWSER_CONTEXT (a reader agent's own context, new_context), else the default one."""
 
-    def __init__(self, url: str):
-        self.target_id = browser_call("Target.createTarget", url=url, background=True)["targetId"]
+    def __init__(self, url: str, context: str | None = None):
+        ctx = context or os.environ.get("DLC_BROWSER_CONTEXT")
+        self.target_id = browser_call("Target.createTarget", url=url, background=True,
+                                      **({"browserContextId": ctx} if ctx else {}))["targetId"]
         self.info = None
         end = time.monotonic() + 15
         while not self.info and time.monotonic() < end:
@@ -222,6 +239,10 @@ class Tab:
                     self.call("Network.deleteCookies", name=name, domain=dom)
                 except RuntimeError:   # a CDP error; a timeout or a dead socket goes up (the sweep reopens the tab)
                     pass
+            try:   # 12-05: the domain form can leave a host-only cookie in place; the url form removes it
+                self.call("Network.deleteCookies", name=name, url=f"https://{host}/")
+            except RuntimeError:
+                pass
 
     def close(self):
         try:
@@ -344,7 +365,10 @@ def cart_answer(cart: dict, code: str, product: str, available) -> dict:
             "applicable": bool(dc and dc.get("applicable")),
             "subtotal": cart["original_total_price"] / 100, "total": cart["total_price"] / 100, "discount": cart["total_discount"] / 100,
             "code_amount": round(sum(a["amount"] for a in apps if (a.get("title") or "").upper() == code.upper()), 2),
-            "applications": apps}
+            "applications": apps,
+            # what else the cart held (12-06, Barry: a line other than our item calls the code auditor)
+            "lines": [{"title": str(it.get("title"))[:80], "qty": it.get("quantity")} for it in cart.get("items", [])],
+            "addons": cart.get("addons_removed") or []}
 
 
 def plain_check(host: str, handle: str, want: int | None, code: str, qty: int, variants: dict) -> dict:

@@ -7,10 +7,12 @@ the Claude scheduled task dealectric-daily-store-check: the scripts only read th
 answered; the agent that runs them decides what the answers mean, retries what failed, retires codes, has every
 affected page reread, and publishes once.
 
-    python3.12 tools/storecheck/run.py check    [--brands A,B] [--slugs a,b] [--skip reads,cart,amazon,kits,links] [--tabs 3]
+    python3.12 tools/storecheck/run.py check    [--brands A,B] [--slugs a,b] [--skip reads,agents,cart,code_audit,amazon,kits,links] [--tabs 3] [--agents 10]
         Read every product in Agent Chrome tabs (stock, ship date, price, where the link lands), then cart-test the
         codes in the order of tools/storecheck/plan.py, Amazon prices alongside, then the kit carts and the link
-        check. Writes results only: growth/stock/<day>/reads.jsonl, growth/codes/<day>-checks.jsonl,
+        check. Store products (not Amazon) are also read by Haiku agents (tools/storecheck/agentread.py, Barry 12-06),
+        alongside, each in its own browser context; settle takes their answer over the script reader's.
+        Writes results only: growth/stock/<day>/reads.jsonl, agent/ and agent-status.json, growth/codes/<day>-checks.jsonl,
         src/kits-tested.json, src/amazon_prices.json, growth/codes/<day>-links.json. No record, code or page changes.
     python3.12 tools/storecheck/run.py status
         What the day's results hold so far and what needs the agent.
@@ -51,12 +53,13 @@ sys.path.insert(0, str(HERE))
 import codesweep as C  # noqa: E402
 import plan as P  # noqa: E402
 import codes as KC  # noqa: E402
+import agentread as AR  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("upkeep_run", ROOT / "tools" / "upkeep" / "run.py")
 U = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(U)   # the upkeep's own steps: read (R), classify (K), apply (A), alts (L), pages (G), llm
 
-MARKS = Path.home() / "Library/Logs/claude-automations/dealectric-storecheck.log"
+MARKS = Path(os.environ.get("DLC_STORECHECK_MARKS") or Path.home() / "Library/Logs/claude-automations/dealectric-storecheck.log")   # a test run points it elsewhere
 OUT = ROOT / "growth" / "storecheck"
 
 
@@ -200,6 +203,23 @@ def do_cart(d: Day) -> None:
     d.save()
 
 
+def do_code_audit(d: Day) -> None:
+    """Barry 12-06: cart answers that show a sign of doubt go to auditor agents (tools/storecheck/codeaudit.py), whose
+    answer becomes the pair's newest row; the agent reviews every answer the auditor overturned."""
+    step = {"at": time.strftime("%H:%M")}
+    for args, to in ((["signals", "--day", d.codes_day, "--stock-day", d.day], 600), (["run", "--day", d.codes_day], 3 * 3600),
+                     (["apply", "--day", d.codes_day], 600)):
+        r = sh([sys.executable, "tools/storecheck/codeaudit.py", *args], timeout=to)
+        step[args[0]] = ((r.stdout or "").strip().splitlines() or [(r.stderr or "")[-200:]])[0][:300]
+    try:
+        step["overturned"] = json.loads((ROOT / "growth" / "codes" / f"{d.codes_day}-audit" / "applied.json").read_text())["disagree"]
+    except Exception as e:  # noqa: BLE001
+        step["error"] = f"{type(e).__name__}: {e}"
+    d.state["steps"]["code_audit"] = step
+    d.save()
+    log(f"code audit: {step.get('apply') or step.get('error')}")
+
+
 def do_kits(d: Day) -> None:
     try:
         import kits as KT
@@ -258,6 +278,15 @@ def cmd_check(argv: list[str]) -> int:
     d.save()
     mark("start")
     sel = selection(d.state)
+    agents = None
+    if "agents" not in skip:
+        a_slugs = ",".join(p["slug"] for p in sel) if d.state.get("selection") else None
+        cmd = [sys.executable, "tools/storecheck/agentread.py", "run", "--day", d.day, "--agents", opt(argv, "--agents") or "10"]
+        (d.stock_dir / "agent").mkdir(parents=True, exist_ok=True)
+        agent_log = (d.stock_dir / "agent" / "run.log").open("a")
+        agents = subprocess.Popen(cmd + (["--slugs", a_slugs] if a_slugs else []), cwd=ROOT, stdout=agent_log,
+                                  stderr=subprocess.STDOUT, text=True)
+        log("agent reads started (Haiku agents, one browser context each)")
     if "reads" not in skip:
         do_reads(d, sel, int(opt(argv, "--tabs") or 3))
     amz = None
@@ -265,6 +294,8 @@ def cmd_check(argv: list[str]) -> int:
         amz = subprocess.Popen([sys.executable, "tools/amzprice.py"], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     if "cart" not in skip:
         do_cart(d)
+        if "code_audit" not in skip:
+            do_code_audit(d)
     if amz is not None:
         try:
             outp, _ = amz.communicate(timeout=5400)
@@ -274,6 +305,18 @@ def cmd_check(argv: list[str]) -> int:
             d.state["steps"]["amazon"] = {"rc": 124, "line": "timed out after 90 min; yesterday's prices kept"}
         d.save()
         log(f"amazon prices: {d.state['steps']['amazon']['line']}")
+    if agents is not None:
+        try:
+            agents.wait(timeout=4 * 3600)
+            outp = (d.stock_dir / "agent" / "run.log").read_text()
+        except subprocess.TimeoutExpired:
+            agents.kill()
+            outp = "timed out after 4 h; the products left unread keep the script reader's answer"
+        sh([sys.executable, "tools/storecheck/agentread.py", "merge", "--day", d.day])
+        lines = (outp or "").strip().splitlines()
+        d.state["steps"]["agents"] = {"rc": agents.returncode, "line": (lines or [""])[-1][:300], "at": time.strftime("%H:%M")}
+        d.save()
+        log(f"agent reads: {d.state['steps']['agents']['line']}")
     if "kits" not in skip and not d.state.get("selection"):
         do_kits(d)
     if "links" not in skip:
@@ -324,6 +367,12 @@ def status_text(d: Day) -> str:
         L.append("  Refused on every product answered (strike candidates; `retest` each before deciding): " + ", ".join(v["all_refused"]))
     if v["bad_stores"]:
         L.append("  CONTROL CODE ACCEPTED (this store's answers prove nothing today and are dropped): " + ", ".join(v["bad_stores"]))
+    ag = st.get("agents")
+    L.append(f"Agent reads (store products, Haiku): {ag.get('line')}" if ag else "Agent reads: not run.")
+    ca = st.get("code_audit")
+    if ca:
+        L.append(f"Code audit: {ca.get('signals', '')} {ca.get('apply', '')}".strip())
+        L += [f"  - OVERTURNED {x}" for x in ca.get("overturned") or []]
     for k, label in (("amazon", "Amazon prices"), ("kits", "Kits"), ("links", "Links"), ("rowlinks", "Row links")):
         s = st.get(k)
         if not s:
@@ -426,6 +475,22 @@ def cmd_settle(argv: list[str]) -> int:
     log("classifying the reads")
     statuses = U.K.classify([reads[p["slug"]] for p in sel if p["slug"] in reads and "error" not in reads[p["slug"]]], by)
     (d.stock_dir / "status.json").write_text(json.dumps(statuses, indent=1, ensure_ascii=False) + "\n")
+    # Barry 12-06: store products are read by Haiku agents (agentread.py); their answer wins over the script reader's.
+    # An agent that could not tell (blocked, unclear) leaves the script's answer; one that found another product on the
+    # page records nothing and is flagged below.
+    ag = AR.load_status(d.day)
+    sel_slugs0 = {p["slug"] for p in sel}
+    used = 0
+    for s_, x in ag.items():
+        if s_ not in sel_slugs0 or s_ not in by:
+            continue
+        if x["status"] == "unknown" and not x.get("store_identity") and s_ in statuses:
+            continue
+        statuses[s_] = x
+        used += 1
+    if ag:
+        log(f"agent reads used for {used} of {len(ag)} store products")
+        (d.stock_dir / "status-final.json").write_text(json.dumps(statuses, indent=1, ensure_ascii=False) + "\n")
     for p in sel:   # an alternative already chosen is a product too
         a = (p.get("alt") or {}).get("slug")
         if a and a in by and a not in statuses:
@@ -466,10 +531,18 @@ def cmd_settle(argv: list[str]) -> int:
                          f"record sold out with tools/setfact.py and set amz_redirect on it to what the listing opens now (\"the Elite 30 mini "
                          f"station alone (B0HMJ527CS, $249.99, sold by Bluetti), with no solar panel\"), so its page says that once instead of "
                          f"\"unavailable\" + \"sold out\" + \"no new unit\" (pattern 52); if it is ours, add amz_title_ok")
+    for s, st in statuses.items():   # 12-06: the agent reader found another product, variant or no buy box at the record's url
+        if st.get("store_identity"):
+            flags.append(f"{s}: STORE IDENTITY {st['store_identity']}. Nothing was recorded from this read. Open the record's url: if "
+                         f"the store moved the product, fix the url (and ?variant=); if it no longer sells it, mark the record sold out")
     for s, r in reads.items():
+        if s in ag and ag[s]["status"] != "unknown":
+            continue   # the agent read it
         if r.get("listing") or "missing" in str(r.get("variant_how") or ""):
             flags.append(f"{s}: {r.get('listing') or r.get('variant_how')} at {r.get('url')} (moved or delisted? find the product's new URL or retire the record)")
     for s in d.state["steps"].get("reads", {}).get("errors", []):
+        if s in ag and ag[s]["status"] != "unknown":
+            continue
         flags.append(f"{s}: the store page could not be read today")
     d.state["settle"] = {"changes": changes, "alt": alt, "codes": cres, "flags": flags, "code_changes": len(code_ch), "at": time.strftime("%H:%M")}
     # A second settle on the same day (a rerun after a fix) adds to the list: replacing it dropped the first pass's

@@ -18,7 +18,7 @@ The Claude scheduled task `dealectric-daily-store-check` (05:00 daily; prompt in
 
 | Step | Who | What |
 |---|---|---|
-| `check` | script | Reads every product in Agent Chrome tabs (stock, ship date, price, where the link lands), then cart-tests the codes (order below), Amazon prices alongside, then the kit carts and the link check. Results only: nothing in a record, a code or a page changes. |
+| `check` | script + agents | Reads every product in Agent Chrome tabs (stock, ship date, price, where the link lands), while Haiku agents read every store product (see "Agent reads"); then cart-tests the codes (order below) and sends doubtful cart answers to auditor agents ("Code audit"), Amazon prices alongside, then the kit carts and the link check. Results only: nothing in a record, a code or a page changes. |
 | `status` | script | What the stores answered and what needs the agent. |
 | `retry` | agent | Second pass on failed reads and unanswered cart checks (after a wait when a store was limiting). |
 | `retest BRAND CODE` | agent | Confirms a refusal: the control code, then the code again on products it last passed on. |
@@ -33,6 +33,57 @@ Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), c
 `growth/codes/<day>-checks.jsonl`, the run's state and report `growth/storecheck/<day>/state.json` and `REPORT.md`,
 record and page detail `growth/stock/<day>/CHANGES.md` (the upkeep's format). The daily update reads the start and end
 lines in `~/Library/Logs/claude-automations/dealectric-storecheck.log`.
+
+## Agent reads and code audit (Barry, 2026-12-06)
+
+**Why.** The script reader parses each store its own way, and its misses were one-offs that kept coming back: an
+automatic discount that shows only in the cart (BougeRV, Lofree, Redodo, Rexing, VIVIDSTORM), a store that answered in
+pounds because a cookie in the shared Chrome said GB (Blackview), a guessed variant. In the 12-05/06 test on 26 store
+products (`growth/storecheck/shopperview-test-2026-12-05-b/report.md`), blind Opus adjudicators scored the script
+reader's screenshot successor at 86.5% of fields right, and an agent on the auditor's brief with its powers (rendered
+page, variants, US view, a no-code cart) at 99.0% on Haiku 5.5 and Sonnet 5.5 alike (Fable 5.2 95.2%): the powers
+matter, not the model.
+
+**Agent reads** (`tools/storecheck/agentread.py`, brief `reader-brief.md`). Every store product (not Amazon) goes to a
+Haiku 5.5 agent, 20 products per agent, 10 agents at a time, each in its own isolated browser context of the Agent
+Chrome (`codesweep.new_context`, passed as `$DLC_BROWSER_CONTEXT`): its own cookies, cart and region, so no agent
+inherits another reader's code or a foreign-region cookie, and it is still the one Agent Chrome. The agent reads the
+page, the variants, the US view and one unit in a cart with no code. `merge` turns the answers into the classify status
+shape plus `list_price` and `auto` (the store's automatic cart discount); `settle` takes the agent's status over the
+script's for every product the agent answered (an agent that could not tell leaves the script's), writes the list
+price, and writes or drops a record's automatic-total `deal` (`apply.auto_deal`; a sale-price `deal` with `regular` is
+left alone). An agent that finds another product, variant or no buy box records nothing and raises a STORE IDENTITY
+flag. The script reader still runs: Amazon, the link check and the kit carts use its reads, and it is the fallback.
+Measured on 4 products on 12-06: 3 minutes, about 150,000–290,000 tokens per product (mostly cache reads; about $0.01
+per product at Haiku's list price).
+
+**Amazon** is left to the script reader and `amzprice.py` (Barry 12-06). Five readers at once tripped Amazon's
+"Continue shopping" check in the Agent Chrome for hours on 12-05; it is never clicked. Barry helps an agent read the
+Amazon products on weekends.
+
+**Trial** until 2026-12-08: settle uses the agents' answers; `agentread.py diff` lists where they disagree with the
+script reader and the run's agent reads up to 10 of them itself and reports right / wrong / unclear.
+
+**Code audit** (`tools/storecheck/codeaudit.py`, brief `code-audit-brief.md`). After the cart checks, a pair goes to an
+auditor (a Haiku 5.5 agent in its own browser context) when its answer shows a sign of doubt:
+
+| Signal | Why (the case it would have caught) |
+|---|---|
+| refused, above all after a pass at the last run | the BLUETTI kits wrongly marked refused |
+| changed since the last run: accepted ↔ refused, or the share taken off moved | |
+| the cart held lines other than our item: an add-on, a protection plan, a gift (`lines`, `addons` on the cart row) | BougeRV's Worry-Free line, the Seel line Creality added |
+| the amount differs from the code's stated percent or dollar value, or a discount line in the cart is not our code | GGP10 (automatic), Lumary |
+| a kit or bundle, or a variant the read could not match by name | |
+| the test errored, timed out, was inconclusive or rate-limited | |
+| the first test of a new code | |
+
+Strongest signals first, at most 12 pairs a day per store (or the store's cart `budget`), rotating daily within a
+signal, one auditor per store. The auditor carts the item, applies the code, reads every line and discount, and reads
+the cart again without the code. `apply` records each definite answer as the pair's newest row (`"auditor": true`), so
+`settle` counts it; an auditor that could not cart the item never overturns a cart answer. Every answer that overturns
+the script is listed as OVERTURNED in `status` for the run's agent to review. On 12-04's answers (retested 12-06) 233
+of 371 pairs showed a signal (198 of them kits, mostly BLUETTI and ALLPOWERS) and 107 went to the auditor; three of four
+"refused after a pass" pairs, a BLUETTI kit among them, were accepted when audited.
 
 ## Mistake patterns (fact check 12-03, blind audits from 12-04)
 
