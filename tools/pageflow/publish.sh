@@ -7,15 +7,19 @@ cd "$(dirname "$0")/../.."
 log(){ echo "[publish $(date +%H:%M:%S)] $*"; }
 if [ -n "$(git status --porcelain src docs worker/src | grep -v -e 'docs/offers.json$' -e 'docs/price-history.json$')" ]; then log "src/ or docs/ dirty: commit or finish the apply first"; exit 2; fi
 git checkout -q -- docs/offers.json docs/price-history.json 2>/dev/null
+# The apply step's builds rewrite growth/stock/ (facts snapshot, page queue: src/facts.py) without committing it; a dirty
+# file there made the merge below refuse silently, so every push was non-fast-forward (2026-12-06-pf-02). Commit it first.
+if [ -n "$(git status --porcelain growth/stock)" ]; then git add -A growth/stock && git commit -q -m "pageflow: facts snapshot from the apply build"; fi
 for try in 1 2 3 4; do
   git fetch -q origin || { log "fetch failed"; exit 3; }
   if ! git merge-base --is-ancestor origin/main HEAD; then
     python3.12 tools/repolock.py run pageflow-publish -- bash -c '
       set -u
       git merge -q --no-commit origin/main >/dev/null 2>&1
+      git rev-parse -q --verify MERGE_HEAD >/dev/null || { echo "merge did not start (dirty tree?)"; git status --short | head -5; exit 8; }
       for f in $(git diff --name-only --diff-filter=U); do
         case "$f" in
-          docs/*|worker/src/links-map.json|worker/src/dash-meta.json|growth/stock/page-index.json) git checkout --theirs -- "$f" 2>/dev/null || git rm -q --cached "$f"; git add -A -- "$f" ;;   # rebuilt below
+          docs/*|worker/src/links-map.json|worker/src/dash-meta.json|growth/stock/*) git checkout --theirs -- "$f" 2>/dev/null || git rm -q --cached "$f"; git add -A -- "$f" ;;   # rebuilt below
           growth/focus/ab/LIBRARY.md|growth/focus/ab/library.json) git checkout --theirs -- "$f"; git add -- "$f"; REINDEX=1 ;;   # generated index: rebuilt below
           growth/pageflow/ledger.json) git checkout --ours -- "$f"; git add -- "$f" ;;   # regenerated on every run
           *) echo "UNRESOLVED $f"; git merge --abort; exit 4 ;;
@@ -25,7 +29,7 @@ for try in 1 2 3 4; do
       REPOLOCK_HELD=1 python3.12 src/build.py > "${TMPDIR:-/tmp}/pageflow-publish-build.log" 2>&1 || { echo "build failed after merge"; tail -5 "${TMPDIR:-/tmp}/pageflow-publish-build.log"; git merge --abort; exit 6; }
       python3.12 tools/docsguard.py | tail -1
       if [ "${REINDEX:-}" = 1 ]; then python3.12 tools/research_library.py build >/dev/null 2>&1; git add growth/focus/ab/LIBRARY.md growth/focus/ab/library.json; fi
-      git add -A src docs worker/src growth/stock/page-index.json
+      git add -A src docs worker/src growth/stock
       git commit -q --no-edit -m "Merge main into the page flow run; docs rebuilt from the merged src" || true
     ' || { log "merge failed ($?)"; exit 1; }
   fi
