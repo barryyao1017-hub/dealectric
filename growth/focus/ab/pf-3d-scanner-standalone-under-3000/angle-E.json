@@ -1,0 +1,100 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that PC-Welt measured the Creality Sermoon P1S at a median of 100.13 mm on a 100 mm caliper, an error of 0.13 mm where Creality promises under 0.03 mm. The P1S is the decision map's standalone top-three pick, and the error is about 4.6 times its 0.02 + 0.08 mm/m formula at 100 mm.",
+ "standout": 2,
+ "standout_why": "I compared against the cited Printer Review pages (reverse-engineering guide and Raptor Pro review), the cited 3DWork MetroY Pro review and Revopedia's comparison, and the uncited Kersten ISPRS PDF in ChatGPT's results. Both Printer Review pages say every accuracy figure is the maker's rating, cite no named test, and never mention the Sermoon P1S, MetroY Ultra or RaptorX. 3DWork already has a measured MetroY Pro figure (ball bars mostly within ±0.03 mm), so that row is not new. The Kersten PDF has measured figures, but only for the base MetroX in structured-light mode, and ChatGPT did not use it: both answers say the figures are 'not independently verified'. None of the results has a measured figure for the P1S, Raptor Pro Max, MetroY Ultra or RaptorX.",
+ "decides": "It confirms the P1S belongs on the page only as the best scanner that runs with no computer, not on accuracy. Its one named measurement misses Creality's claim by about 0.1 mm at 100 mm. PC-Welt still calls the result adequate for FDM spare parts and brackets. The accuracy ranking stays on maker formulas (MetroY Ultra 0.055 mm at 1 m, MetroX Pro 0.06 mm at 1 m). Those must be labelled maker lab claims next to Kersten et al., who measured the base MetroX at a 0.29 mm standard deviation on a granite plate and 0.10 mm on a staircase model in structured-light mode. Measurements also lend some support to the MetroY (Pro): 3DWork's ball bars were mostly within ±0.03 mm. None exists for the Raptor Pro Max, ChatGPT's 'best overall', so its accuracy is the maker's claim only.",
+ "candidates": [
+  "Revopoint MetroY Ultra",
+  "Revopoint MetroX Pro",
+  "Creality Sermoon P1S",
+  "Creality Raptor Pro Max",
+  "Creality RaptorX",
+  "Revopoint MetroY (Pro)",
+  "EINSTAR Rockit",
+  "Creality Raptor Pro",
+  "EINSTAR VEGA",
+  "Revopoint MIRACO Pro",
+  "Creality Sermoon S1",
+  "Creality CR-Scan Raptor"
+ ],
+ "findings": [
+  {
+   "product": "Creality Sermoon P1S",
+   "label": "Measured length on a 100 mm caliper (PC-Welt)",
+   "value": "Median 100.13 mm (four readings 100.08-100.14 mm, one outlier 100.35 mm), an error of about 0.13 mm",
+   "source": "https://www.pcwelt.de/article/3301314/3d-scanner-creality-sermoon-p1s-test.html",
+   "source_title": "Creality Sermoon P1S im Test: Wie gut ist der 3D-Scanner ohne PC? (PC-Welt)",
+   "read": "2026-12-06",
+   "note": "PC-Welt, 2026-12-01, test images credited to Michael Rupp. Method: matte silver caliper locked at 100 mm and clamped; scanned with cross + parallel laser at the finest 0.2 mm resolution; meshed at the lowest smoothing level; sent over the scanner's hotspot to Creality Scan on a PC; inner jaw gap measured five times. The review does not mention markers. PC-Welt notes that hand-placed measuring points can account for a few hundredths, as the outlier shows. Creality claims 'under three hundredths of a millimetre' over this distance; its formula 0.02 + 0.08 × 0.1 m gives 0.028 mm, so the measured median is about 4.6 times that. Contra list: 'measured deviation exceeds the manufacturer's specification'. Reviewer's verdict: about 0.1 mm is within what an FDM printer's own tolerance is anyway. Review price: €2,399 (EU)."
+  },
+  {
+   "product": "Revopoint MetroX (base model, not the Pro)",
+   "label": "Flatness on a granite plate against a ZEISS ATOS 5 reference (Kersten et al.)",
+   "value": "Average distance -0.40 mm, standard deviation 0.29 mm, max ±1.41 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten, Marsmann, Przybilla, ISPRS Archives XLIX-B1-2026, pp. 263-270 (XXV ISPRS Congress, Toronto, July 2026)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Table 2. Mode: structured light, turntable, target markers placed near the object; laser modes not tested. Reference: ZEISS ATOS 5 (10-30 µm). Same table, Hexagon MARVELSCAN: -0.04 mm average, 0.08 mm standard deviation. The paper's text calls MetroX's 0.29 mm 'acceptable deviations'. This is the base MetroX, not the MetroX Pro we list. The PDF was result #15 in ChatGPT's first chat but was not cited."
+  },
+  {
+   "product": "Revopoint MetroX (base model, not the Pro)",
+   "label": "Staircase model and Einstein bust against the ZEISS ATOS 5 reference (Kersten et al.)",
+   "value": "Staircase: average -0.13 mm, standard deviation 0.10 mm, span 8.04 mm. Bust: average -0.15 mm, standard deviation 0.47 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten, Marsmann, Przybilla, ISPRS Archives XLIX-B1-2026, pp. 263-270",
+   "read": "2026-12-06",
+   "note": "Tables 3 and 5. Same structured-light turntable mode. For comparison, 3DMakerpro Moose (handheld, markerless): staircase standard deviation 0.10 mm, bust 0.13 mm. Authors' conclusion: 'low-cost scanners complement, but do not replace, high-end devices.' The paper has no ball bar or length-measurement test."
+  },
+  {
+   "product": "Revopoint MetroY (Pro)",
+   "label": "Reference ball bar check (3DWork)",
+   "value": "Most readings within ±0.03 mm; two readings on the short bar slightly out of spec",
+   "source": "https://3dwork.io/en/revopoint-metroy-pro/",
+   "source_title": "Revopoint MetroY Pro review: the wireless blue-laser 3D scanner tested - 3DWork",
+   "read": "2026-12-06",
+   "note": "Reviewer JJR, 2026-11-20. Bar lengths, nominal values and the measuring method are not given. ChatGPT cited this page, so a rival already has this figure. The review contradicts itself on the formula (0.02 + 0.04 mm × L in its spec table, '0.02 + 0.05 mm × L, close to what we have measured' in its pros). It lists discount codes but no prices."
+  },
+  {
+   "product": "Creality Sermoon S1",
+   "label": "Scanbench and part checks (Notebookcheck)",
+   "value": "Scanbench ball within 0.02-0.04 mm; most facets under 0.30 mm; depth features 0.50-0.60 mm; overall 'under 0.1 mm in most' cases, up to 0.4 mm in some",
+   "source": "https://www.notebookcheck.net/Creality-Sermoon-S1-3D-scanner-review-Precision-for-everyday-engineering.1172583.0.html",
+   "source_title": "Creality Sermoon S1 3D scanner review: Precision for everyday engineering (Notebookcheck)",
+   "read": "2026-12-06",
+   "note": "Vineet Washington, published 2025-12-02, updated 2026-10-05. All three blue laser modes, with markers on a turntable. Measured in MeshMixer and QuickSurface against calipers. Verdict: 'Not as accurate as Creality's claims but still accurate enough.' Notebookcheck's Sermoon P1 review (2026-06-25) has no measurements of its own."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Ball bar centre distance (CNC Kitchen)",
+   "value": "100.24 / 100.25 / 100.22 mm against a nominal 100.25 mm (largest error 0.03 mm)",
+   "source": "https://www.cnckitchen.com/blog/3d-scanning-tips-creality-raptor",
+   "source_title": "3D scanning tips, Creality Raptor (CNC Kitchen)",
+   "read": "2026-12-06",
+   "note": "2024-09-14, CNC Kitchen (Stefan Hermann). Sponsored by Creality. Three scans in three orientations, spheres fitted in GOM Inspect. The nominal comes from calipers. Scan mode and markers not stated. Author's extrapolation: about 0.3 mm per metre. This is the base Raptor, not the Raptor Pro, Pro Max or RaptorX."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "Bracket and part deviations (3D Tech Valley)",
+   "value": "0.03-0.04 mm average on a 150 mm machined bracket; ±0.08 mm against CAD on a 350 mm intake manifold",
+   "source": "https://www.3dtechvalley.com/creality-raptorx-3d-scanner-review/",
+   "source_title": "Creality RaptorX 3D Scanner Review (2026): Industrial-Grade Accuracy at a Prosumer Price",
+   "read": "2026-12-06",
+   "note": "Charles Tellier, 2026-01-17, affiliate site. No nominal values, method, software or marker use given, and the page's price range ($3,500-$4,500) is stale. Low weight: cite only as an unverified owner-style test, if at all."
+  }
+ ],
+ "unsourced": [
+  "MetroY Ultra measured by a named tester: the only test, 3DVF's, is labelled 'in partnership with Revopoint' and measures flatness. Revopoint's forum quotes 0.0002 mm from it, which is promotional. Owner posts on the Revopoint forum (about 0.02 mm on a ball test) are anonymous.",
+  "Raptor Pro Max measured accuracy: searches found no hands-on review with figures (the scanner launched 2026-11-19).",
+  "MetroX Pro measured accuracy: Kersten tested the base MetroX only. The igorslab.de MetroX test returned 403. The duqira.github.io gauge-block report is from an unnamed site, so I did not use it.",
+  "EINSTAR Rockit measured accuracy: 3D Tech Valley's caliper check and a YouTube summary of a reviewer who got free units showed only in search snippets, which I did not open. A Revopoint-forum competitor test (PrintedForFun) published Trackit numbers only, and the Trackit is over budget at $3,699.",
+  "EINSTAR VEGA, Revopoint MIRACO Pro/Plus and Raptor Pro measured accuracy: searches found none with figures. The Rigil test in ChatGPT's results is on reddit, which I could not fetch, and the Rigil is over budget anyway at $4,699.",
+  "Tom's Hardware Sermoon P1 review: the Sermoon P1 is not the P1S, and tomshardware.com blocks reads, so its measurements, if any, are unread."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.7546232999999998
+ }
+}

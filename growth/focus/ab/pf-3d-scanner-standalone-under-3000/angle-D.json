@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Sermoon P1S's marker-free blue-laser scanning works only when the scanner is wired to a computer by USB and 'is not supported in standalone mode'. That means the only standalone blue-laser scanner under $3,000 needs marker dots on the part whenever it runs without a computer.",
+ "standout": 2,
+ "standout_why": "I compared The Printer Review's best-3d-scanners, best-3d-scanners-for-reverse-engineering (cited) and best-wireless-3d-scanners (cited) pages. The reverse-engineering guide already says the Raptor Pro Max goes marker-free only when wired to a PC, that MetroX Pro laser modes need markers, and that 'AMD and MAC GPUs do not currently support acceleration' on the MetroX Pro. The wireless guide gives the P1S's 100 fps on a PC and 60 fps standalone but says nothing about markers, and no rival page covers the MetroY Ultra. So rivals have the pattern for other models but not the P1S standalone limit, the MetroY Ultra's laser tracking methods, or its 90 vs 60 fps NVIDIA split.",
+ "decides": "Two of the cluster map's top three keep their places, each with a condition. The Sermoon P1S stays the standalone pick, but when it runs without a computer it needs markers, and its marker-free blue laser needs a wired PC (Windows with a 6 GB NVIDIA card, or an Apple M2 Mac). The MetroY Ultra's leading formula (0.015 + 0.04 mm/m) is for laser-line modes. Revopoint lists only marker and global-marker tracking for those modes and offers marker-free scanning only in structured light on feature-rich parts, and only NVIDIA GPUs lift the laser modes from 60 to 90 fps. A shopper who wants blue laser without markers under $3,000 needs a PC either way: the P1S or Raptor Pro Max wired, or a MetroY Ultra in structured light. The Rigil Lite, which ChatGPT offered as the no-computer pick, costs $3,099 at the EINSTAR store today, so it falls just over the line.",
+ "candidates": [
+  "Revopoint MetroY Ultra",
+  "Revopoint MetroX Pro",
+  "Creality Sermoon P1S",
+  "Creality Raptor Pro Max",
+  "EINSTAR Rockit",
+  "Revopoint MIRACO Pro"
+ ],
+ "findings": [
+  {
+   "product": "Creality Sermoon P1S",
+   "label": "Marker-free blue-laser condition",
+   "value": "Wired PC only: 'The Blue Line Laser marker-free scanning is only supported when the scanner is connected to a computer via USB cable.' 'This is not supported in standalone mode.'",
+   "source": "https://wiki.creality.com/en/3d-scanner/sermoon-series/p1s/troubleshooting",
+   "source_title": "Creality Wiki: Sermoon P1S troubleshooting / FAQ",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The same FAQ says 'PC mode is better suited for scenarios that require higher frame rates and marker-free scanning.' It does not state a marker-free condition for NIR; it says only 'for objects with simple geometry, marker tracking is recommended.'"
+  },
+  {
+   "product": "Creality Sermoon P1S",
+   "label": "Standalone limits",
+   "value": "Up to 60 fps blue laser and 20 fps infrared standalone, against 100 fps and 30 fps on a PC; up to 40,000 frames (blue laser) and 20,000 frames (infrared) per scan standalone",
+   "source": "https://wiki.creality.com/en/3d-scanner/sermoon-series/p1s/troubleshooting",
+   "source_title": "Creality Wiki: Sermoon P1S troubleshooting / FAQ",
+   "read": "2026-12-06",
+   "note": "Maker's figures. The FAQ adds: 'Due to the memory limitations of the Sermoon P1S, lag may occur when the data is too large.'"
+  },
+  {
+   "product": "Creality Sermoon P1S",
+   "label": "Computer needed for PC mode (and so for marker-free laser)",
+   "value": "Minimum: Windows 10/11 64-bit, Intel Core i7 Gen 7, NVIDIA card with 6 GB VRAM; or macOS 12+, Apple M2, 16 GB RAM. Recommended: i7 13th Gen, RTX 4060 8 GB, 32 GB; or macOS 14+, Apple M3, 32 GB",
+   "source": "https://wiki.creality.com/en/3d-scanner/sermoon-series/p1s/troubleshooting",
+   "source_title": "Creality Wiki: Sermoon P1S troubleshooting / FAQ",
+   "read": "2026-12-06",
+   "note": "Connection is USB 3.0 Type-C with the original cable."
+  },
+  {
+   "product": "Creality Sermoon P1S",
+   "label": "Store price and marker-free claim on the product page",
+   "value": "$2,069 (compare-at $2,299), 'Estimated Shipping Date: Dec 6 - Dec 8'. The page says 'Marker-free laser scanning*' but shows no footnote for the asterisk.",
+   "source": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
+   "source_title": "Creality Sermoon P1S All-in-One 3D Scanner, Creality US store",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai (headless store). The page lists blue laser 'up to 100 FPS (PC) / 60 FPS (Standalone)'. The condition behind the asterisk is in the wiki finding above."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Tracking in laser-line modes",
+   "value": "'MetroY Pro and MetroY Ultra support marker and global marker tracking with laser line scanning'; feature (marker-free) tracking only in full-field structured light: 'Quickly capture feature-rich workpieces marker-free at up to 7 million points per second'",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra: High-Performance Wireless 3D Scanner for Small to Medium Workpieces",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai; the page returned 403 but the content was captured. The spec list gives 'Tracking Methods: Marker, Global Marker, Feature' without a per-mode breakdown. The FAQ lines above assign feature tracking to structured light only."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "GPU dependence of laser modes",
+   "value": "'Only in Laser Line Scanning modes, a dedicated graphics card is required for acceleration. AMD and MAC GPUs do not currently support acceleration.' Scanning speed: NVIDIA GPU 90 fps, CPU 60 fps. Minimum: NVIDIA RTX 3060 (8 GB), i7 13th Gen or Ryzen 7 5800, 32 GB RAM; or macOS on an M2 Pro with 16 GB. Recommended: RTX 4060 8 GB, i9 12th Gen, 64 GB RAM; or M4 Pro with 24 GB",
+   "source": "https://www.revopoint3d.com/pages/metroy-ultra-metrology-solution",
+   "source_title": "MetroY Ultra metrology solution, Revopoint",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The same page says Revo Measure is 'Only Windows 10/11 Supported'. On a Mac the laser modes run at the CPU figure (60 fps) by Revopoint's statement."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Store price and stock",
+   "value": "Standard Edition $1,899 (CMM Edition $2,499), 'In Stock', 'Usually, free shipping, 3-5 business days delivery'. Volumetric accuracy (maker): 0.015 mm + 0.04 mm × L (m)",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra: High-Performance Wireless 3D Scanner for Small to Medium Workpieces",
+   "read": "2026-12-06",
+   "note": "Price confirmed by storecheck search (1899.0, available: true). The volumetric figure is the maker's lab claim."
+  },
+  {
+   "product": "EINSTAR EinScan Rigil Lite",
+   "label": "Store price (the no-computer pick ChatGPT offered)",
+   "value": "$3,099 (compare-at $3,499), variant 24GB LPDDR5 + 512GB SSD, available",
+   "source": "https://www.einstar.com/products/einscan-rigil-lite",
+   "source_title": "EinScan Rigil Lite, EINSTAR store",
+   "read": "2026-12-06",
+   "note": "Read with storecheck product. $99 over the $3,000 line, so ChatGPT's 'approximately $2,974 on promotion' is not the EINSTAR store price today."
+  }
+ ],
+ "unsourced": [
+  "Raptor Pro Max marker-free condition on Creality's own page: not re-read this session (Creality's US store is headless). The Printer Review's reverse-engineering guide and our record both say 'wired PC only, suitable objects'.",
+  "Whether the Sermoon P1S's NIR mode tracks without markers when standalone: the Creality wiki FAQ covers only the blue-laser marker-free limit, and the store page's asterisk has no footnote.",
+  "A Revopoint sentence saying markers are 'required' in MetroY Ultra laser-line modes: Revopoint lists only marker and global-marker tracking for laser lines. 'Markers must be placed when using any laser-scanning mode' is quoted by The Printer Review for the MetroX Pro, not the Ultra.",
+  "RaptorX computer requirements and marker-free condition, and today's MIRACO Plus US store price: not read within the call budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 18,
+  "cost_usd_list": 1.47176
+ }
+}
