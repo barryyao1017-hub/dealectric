@@ -1,0 +1,111 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that skipping markers in blue-laser mode costs speed and fails on metal. Bambu's wiki caps the S1 at 20 fps with hybrid (no-marker) alignment, against 90 fps with markers only. Creality's marker-free laser mode is USB-wired only and tops out at 30 fps. Creality also lists 'poor recognition on low-texture surfaces' including metals and black, light-absorbing materials, and says the mode is not suitable for small objects. Revopoint's manual says every MetroX/MetroY laser-line mode 'Requires markers for tracking.' So for the shiny or dark engineering parts that a blue laser is bought for, every scanner in the $1,200–1,700 band ends up using marker dots.",
+ "standout": 2,
+ "standout_why": "I compared three pages. The Printer Review's reverse-engineering guide (cited) and its best-3D-scanners guide (cited in chat 2) give the conditions as 'feature-rich parts, wired to a PC' and '64 GB RAM'. They quote Revopoint's markers-in-laser-mode rule and the GPU minimums, but neither gives the frame-rate penalty of marker-free laser or Creality's list of surfaces it fails on (metal, black, glazed, mirror-like, small objects). Neither gives Bambu's 90→20 fps hybrid cap. Adrian Collier's 14-scanner guide (cited in chat 2) gets it wrong. It calls marker-free 'the default workflow now' and says the Metro line and S1 do markerless tracking, which Revopoint's own manual contradicts for laser modes. The GPU and OS limits are already covered: the Printer Review gives MetroX Pro's 'AMD and MAC GPUs do not currently support acceleration', and Adrian Collier gives the S1's Windows + NVIDIA 2060 6 GB minimum. That part is not new. The RTX 30/40-only clause is new.",
+ "decides": "This confirms the Revopoint MetroX Pro as the pick for engineering parts. The marker-free claims that might justify the costlier Raptor Pro Max ($1,619), Bambu S1 ($1,699, pre-order) or EINSTAR Rockit ($1,519) don't hold on bare metal or black parts, where all of them fall back to markers. Once every scanner is using markers, the deciding figure goes back to volumetric accuracy at the part's length, which the MetroX Pro leads in the band. Marker-free laser remains a real advantage only for textured or feature-rich parts such as castings, reliefs and painted panels, on a wired PC, at a third or less of the marker frame rate. Two compatibility points can rule a scanner out entirely. The S1 is out for anyone without an NVIDIA GPU on Windows: Bambu excludes macOS, Windows on ARM and PCs without an NVIDIA GPU. The MetroX Pro scans on a Mac or an AMD card but without laser-mode GPU acceleration, and Revopoint lists only RTX 30 and 40 series cards for acceleration.",
+ "candidates": [
+  "Revopoint MetroX Pro",
+  "Bambu Lab S1",
+  "Creality Raptor Pro Max",
+  "EINSTAR Rockit",
+  "Creality Raptor Pro",
+  "Revopoint MetroY"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab S1",
+   "label": "Blue-laser frame rate, marker-only alignment vs hybrid (no-marker) alignment",
+   "value": "up to 90 fps with markers only; 20 fps with hybrid alignment (markers, geometry, texture); also 20 fps with colour on",
+   "source": "https://wiki.bambulab.com/en/software/bambu-scan/manual/scan",
+   "source_title": "Scan configuration and related scan functions | Bambu Lab Wiki",
+   "read": "2026-12-06",
+   "note": "Bambu's wording: 'Blue laser + Marker-based Alignment can reach up to 90 frames.' 'Blue laser + Hybrid Alignment (markers, geometry, texture) is only 20 frames.' Direct fetch returned HTTP 402, so the page was read through the r.jina.ai reader. The page shows no last-edited date."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Where feature/texture alignment is weak, and when markers take over",
+   "value": "Weak on 'large-scale flat monochromatic objects or scenes with a large amount of repetitive structures'. In hybrid mode markers lead only when at least 4 are in a single frame.",
+   "source": "https://wiki.bambulab.com/en/software/bambu-scan/manual/scan",
+   "source_title": "Scan configuration and related scan functions | Bambu Lab Wiki",
+   "read": "2026-12-06",
+   "note": "Bambu also says 'Marker-based Alignment alone is recommended' and that it 'provides better scanning accuracy and detail'."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Computer it needs, and US price/status",
+   "value": "Windows 10/11 64-bit with an NVIDIA 2060 or better with at least 6 GB VRAM (3060 with more than 8 GB recommended) and at least 16 GB RAM. macOS, ARM Windows and PCs without an NVIDIA GPU are not supported. $1,699.00, 'Pre-order', 'Ship around December 21, 2026'.",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 3D Scanner | Bambu Lab US Store",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader after a direct HTTP 402. Maker volumetric accuracy on the same page: blue laser 0.02 mm + 0.06 mm/m, so 0.08 mm at 1 m. These are maker lab figures, not tested."
+  },
+  {
+   "product": "Creality Raptor series / Pika (marker-free blue laser)",
+   "label": "Conditions and limits of marker-free blue-laser mode",
+   "value": "USB wired connection only. Maximum 30 fps, stable 23–28 fps. 'Poor recognition on low-texture surfaces' (mirror-like reflective, black light-absorbing, glazed, metals). 'Not suitable for small objects'.",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue Laser Marker-free Scanning Instructions | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "The page lists Raptor, Raptor Pro, RaptorX, Sermoon P1/S1/X1 and Pika. It does not name the Raptor Pro Max; the Pro Max manual (next finding) lists Marker-Free as a tracking mode. Raptor-series firmware must be v1.5.7 or later with CrealityScan v4.3.2 or later. Direct fetch returned only the title; the full text came through the r.jina.ai reader. No date on the page."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Tracking modes, marker guidance, frame rate and computer requirements (maker manual)",
+   "value": "Both blue-laser modes list 'Marker/Global Marker/Marker-Free'. Large objects in cross-line mode: 'you need to stick the markers on the surface of the object for high-speed scanning'. Up to 60 fps for both blue-laser modes, 30 fps NIR. Windows minimum: NVIDIA GPU with 6 GB VRAM, 16 GB RAM (RTX 4060 8 GB and 32 GB recommended). macOS minimum: macOS 12, Apple M1, 16 GB.",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Raptor Pro Max 3D Scanner User Manual | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. Arithmetic: the 60 fps laser figure against Creality's 30 fps marker-free maximum means marker-free runs at half the marker frame rate or less."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "US store price, shipping and volumetric accuracy",
+   "value": "$1,619.00 (was $1,799.00). 'Estimated Shipping Date: Dec 6 - Dec 8'. Volumetric accuracy 0.02 mm + 0.08 mm/m, so 0.10 mm at 1 m.",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 42-Line Blue Laser 3D Scanner | Creality Store",
+   "read": "2026-12-06",
+   "note": "The store page carries no marker-free or computer-requirement text; those come from the wiki manual. Accuracy is a maker figure."
+  },
+  {
+   "product": "Revopoint MetroX Pro (Revo Metro software, MetroX series)",
+   "label": "Markers in laser modes",
+   "value": "Cross Lines, Parallel Lines and Single Line are each marked '(Requires markers for tracking.)'. Full Field structured light and Auto Turntable offer Marker Scan or Feature Scan.",
+   "source": "https://revopedia.revopoint3d.com/en/Revometro/Usermanual",
+   "source_title": "Revo Metro User Manual | Revopedia",
+   "read": "2026-12-06",
+   "note": "The manual says 'Scanning modes differ by scanner model'. Full Field is described as 'Designed for efficiently capturing feature-rich objects'. So the MetroX Pro scans without markers only in structured-light or turntable mode, not in laser mode. This contradicts Adrian Collier's 'markerless' description of the Metro line."
+  },
+  {
+   "product": "Revopoint MetroX Pro (Revo Metro software)",
+   "label": "GPU acceleration for laser modes",
+   "value": "'Only in Laser Line Scanning modes, a dedicated graphics card is required for acceleration.' 'AMD and MAC GPUs do not currently support acceleration.' 'GPU acceleration only supports NVIDIA GeForce RTX 30 Series and 40 Series GPUs on Windows.' Windows minimum: RTX 3060 (8 GB), 32 GB RAM. macOS: 11.0 or later, M2 Pro, 16 GB RAM or more for the MetroX Pro.",
+   "source": "https://revopedia.revopoint3d.com/en/Revometro/Usermanual",
+   "source_title": "Revo Metro User Manual | Revopedia",
+   "read": "2026-12-06",
+   "note": "The manual gives no frame rate with and without acceleration. RTX 50-series cards are not in Revopoint's supported list as written."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Marker-free conditions on the maker page",
+   "value": "'Skip the markers — scan feature-rich objects effortlessly'. System memory '≥ 64 GB' recommended. 'Up to 90 fps' stated only 'with marker alignment'. US price $1,519.00 (regular $1,899.00).",
+   "source": "https://www.einstar.com/products/einstar-rockit",
+   "source_title": "EINSTAR Rockit | EINSTAR",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. Shining 3D publishes no marker-free frame rate and no list of surfaces where it fails."
+  }
+ ],
+ "unsourced": [
+  "Rockit marker-free frame rate and failing surfaces: I looked on the einstar.com product page and found neither; I did not reach the system-requirements page.",
+  "A Raptor Pro Max-specific marker-free frame rate: Creality's marker-free wiki lists the Raptor series but not the Pro Max by name, and the Pro Max manual gives no marker-free fps.",
+  "MetroX Pro laser frame rate with and without NVIDIA acceleration: the Revo Metro manual gives none, and I did not open a Revopoint spec page or a named review for it.",
+  "A maker or standards explanation of why laser-line modes need markers (sparse stripes per frame): none of the Bambu, Creality, Revopoint or EINSTAR pages I opened explain it. They state the rule and the failing surfaces only.",
+  "Last-edited dates for the Bambu and Creality wiki pages: neither page shows one."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.5947096999999995
+ }
+}

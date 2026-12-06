@@ -1,0 +1,186 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got works out error over the part's length for the Bambu Lab S1 or the ELEGOO M1 Ultra. Both rate 0.02 + 0.06 mm/m, which gives 0.038 mm at 300 mm and 0.080 mm at 1 m. No result gives the longest part each scanner keeps under 0.1 mm either: Raptor Pro Max reaches 1.0 m, S1 and M1 Ultra 1.33 m, MetroX Pro 1 m (its scan-volume limit) and MetroY Ultra 2 m. Nor does any result give the Raptor Pro Max's rated error at its own 4 m maximum, which is 0.34 mm.",
+ "standout": 1,
+ "standout_why": "The Printer Review's reverse-engineering guide (cited) already gives errors at 300 mm, 1 m and 2 m for the MetroX Pro (0.032/0.060 mm, and notes its 1 m object limit) and the Raptor Pro/Pro Max (0.044/0.100/0.180 mm). ChatGPT's chat 2 already showed the MetroY Ultra at 0.055 mm at 1 m. Adrian Collier lists the S1's 0.02 + 0.06 mm/m but works out no length. Neither page covers the ELEGOO M1 Ultra, and neither gives a 'longest part within 0.1 mm' figure or the error at a scanner's own maximum object size. So the S1/M1 Ultra figures and the reach-within-0.1 mm figure are new. The core comparison (MetroX Pro beats Raptor Pro Max per metre) is not.",
+ "decides": "It confirms the MetroX Pro as the accuracy pick for parts up to 1 m. Its formula is the best under $1,700 at every length, but it stops at a 1 × 1 × 1 m scan volume. For parts of 1-2 m, only the MetroY Ultra ($1,899, in stock) stays under 0.1 mm by its maker's formula, at 0.095 mm at 2 m. The S1 and M1 Ultra rate better than the Raptor Pro Max at every length (0.080 vs 0.100 mm at 1 m), but both are $1,699 pre-orders. The Raptor Pro Max ($1,619) ships now and scans the biggest objects (to 4 m), but its own formula gives 0.34 mm at that size. That makes it the large-object pick, not the precision pick. All figures are the makers' lab ratings, and no named lab measured any of these units.",
+ "candidates": [
+  "Revopoint MetroX Pro",
+  "Revopoint MetroX",
+  "Revopoint MetroY",
+  "Revopoint MetroY Ultra",
+  "Bambu Lab S1",
+  "ELEGOO M1 Ultra",
+  "Creality Raptor Pro Max",
+  "Creality Raptor Pro",
+  "EINSTAR Rockit"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Volumetric accuracy formula, max scan volume, Standard Edition price",
+   "value": "0.02 mm + 0.04 mm × L (m); max scan volume 1 × 1 × 1 m; $1,209.00",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro: Blue Laser Line and Full-field Structured Light 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read via r.jina.ai proxy. Maker's lab figure."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Rated error at 300 mm / 1 m; longest part within 0.1 mm",
+   "value": "0.032 mm / 0.060 mm; 1.0 m (formula allows 2.0 m, scan volume caps it at 1 m)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro product page",
+   "read": "2026-12-06",
+   "note": "0.02+0.04×0.3=0.032; 0.02+0.04×1=0.060; (0.1−0.02)/0.04=2.0 m, capped at 1 m scan volume."
+  },
+  {
+   "product": "Revopoint MetroX",
+   "label": "Volumetric formula, rated error at 300 mm / 1 m, price",
+   "value": "0.025 mm + 0.05 mm × L; 0.040 mm / 0.075 mm; $999.00 (Standard)",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro product page",
+   "read": "2026-12-06",
+   "note": "Revopoint's own formula. 0.025+0.05×0.3=0.040; 0.025+0.05×1=0.075. Max scan volume 1 m."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Volumetric formula, max scan volume, price, stock",
+   "value": "0.015 mm + 0.04 mm × L (m); 2 × 2 × 2 m max; $1,899.00 Standard Edition; 'In Stock', 3-5 business days",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra metrology solution",
+   "read": "2026-12-06",
+   "note": "/products/metroy-ultra returns 404; this is the live handle. Windows + NVIDIA RTX 3060 8 GB minimum."
+  },
+  {
+   "product": "Revopoint MetroY Ultra",
+   "label": "Rated error at 300 mm / 1 m / 2 m; longest part within 0.1 mm",
+   "value": "0.027 mm / 0.055 mm / 0.095 mm; 2.0 m (formula allows 2.125 m)",
+   "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+   "source_title": "Revopoint MetroY Ultra metrology solution",
+   "read": "2026-12-06",
+   "note": "0.015+0.04×0.3=0.027; ×1=0.055; ×2=0.095; (0.1−0.015)/0.04=2.125 m, capped at 2 m scan volume."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Volumetric formula and list price; rated error at 300 mm / 1 m",
+   "value": "0.02 mm + 0.04 mm/m, $1,319; 0.032 mm / 0.060 mm",
+   "source": "https://adriancollier.com/articles/which-handheld-3d-scanner-should-you-buy-all-14-from-369-to-2-199",
+   "source_title": "Which Handheld 3D Scanner Should You Buy: All 14, From $369 to $2,199 (adriancollier.com)",
+   "read": "2026-12-06",
+   "note": "Adrian Collier quotes Revopoint's figure; maker's page for MetroY not opened today. Same arithmetic as MetroX Pro."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Volumetric formula per mode, laser lines",
+   "value": "Blue laser 0.02 mm + 0.06 mm/m; IR structured light 0.06 mm + 0.1 mm/m; single, 7- and 34-line laser; Windows only ('macOS support coming soon'), NVIDIA 2060 6 GB minimum",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 specs",
+   "read": "2026-12-06",
+   "note": "Read via r.jina.ai (direct read was 403). Page gives no maximum object size, only a 491 × 367 mm laser field at 600 mm."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Rated error at 300 mm / 1 m / 2 m (blue laser); longest part within 0.1 mm",
+   "value": "0.038 mm / 0.080 mm / 0.140 mm; 1.33 m",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 specs",
+   "read": "2026-12-06",
+   "note": "0.02+0.06×0.3=0.038; ×1=0.080; ×2=0.140; (0.1−0.02)/0.06=1.33 m."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Price and availability (MatterHackers)",
+   "value": "$1,699.00, Pre-order, 'Est. In Stock: Dec 23rd'",
+   "source": "https://www.matterhackers.com/store/l/bambu-lab-s1-3d-scanner/sk/MDU67VM1",
+   "source_title": "Bambu Lab S1 3D Scanner | MatterHackers",
+   "read": "2026-12-06",
+   "note": "Bambu US store product URL returned 404 and storecheck search 404, so the maker-store price was not read today."
+  },
+  {
+   "product": "ELEGOO M1 Ultra",
+   "label": "Price, availability, volumetric formula, object size",
+   "value": "$1,699.00 USD pre-order ('M1 Ultra: Before December 15' shipping note); laser 0.02 mm + 0.06 mm/m × L; NIR markerless 0.05 mm + 0.1 mm/m; 34 crossed + 7 parallel + 1 single blue line; 5 × 5 × 5 mm to 4,000 × 4,000 × 4,000 mm",
+   "source": "https://www.elegoo.com/products/elegoo-m1-ultra-3d-scanner",
+   "source_title": "Elegoo M1 Ultra | All-in-One Smart 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read via r.jina.ai. Specs appear past character 100,000 of the page. No affiliate route per research notes."
+  },
+  {
+   "product": "ELEGOO M1 Ultra",
+   "label": "Rated error at 300 mm / 1 m / 4 m max (laser); longest part within 0.1 mm",
+   "value": "0.038 mm / 0.080 mm / 0.26 mm; 1.33 m",
+   "source": "https://www.elegoo.com/products/elegoo-m1-ultra-3d-scanner",
+   "source_title": "Elegoo M1 Ultra product page",
+   "read": "2026-12-06",
+   "note": "0.02+0.06×0.3=0.038; ×1=0.080; ×4=0.26; (0.1−0.02)/0.06=1.33 m."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Price and ship date",
+   "value": "$1,619.00 (was $1,799.00); 'Estimated Shipping Date: Dec 6 - Dec 8'",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 3D Scanner – Creality Store",
+   "read": "2026-12-06",
+   "note": "Read via r.jina.ai."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Volumetric formula, object size, marker-free condition, computer",
+   "value": "0.02 mm + 0.08 mm/m; blue laser scans 5 to 4,000 mm; marker-free 'for suitable objects', '*Available in wired PC scanning mode'; Windows 10/11 + NVIDIA 6 GB minimum, or macOS 12 + Apple M1 minimum",
+   "source": "https://www.creality.com/products/creality-raptor-pro-max",
+   "source_title": "Creality Raptor Pro Max",
+   "read": "2026-12-06",
+   "note": "Maker's lab figure; the -3d-scanner slug 404s on creality.com."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Rated error at 300 mm / 1 m / 4 m max; longest part within 0.1 mm",
+   "value": "0.044 mm / 0.100 mm / 0.34 mm; 1.0 m",
+   "source": "https://www.creality.com/products/creality-raptor-pro-max",
+   "source_title": "Creality Raptor Pro Max",
+   "read": "2026-12-06",
+   "note": "0.02+0.08×0.3=0.044; ×1=0.100; ×4=0.34; (0.1−0.02)/0.08=1.0 m."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Volumetric formula; rated error at 300 mm / 1 m / 2 m",
+   "value": "0.02 mm + 0.08 mm/m laser; 0.044 / 0.100 / 0.180 mm",
+   "source": "https://theprinterreview.com/buying-guides/best-3d-scanners-for-reverse-engineering",
+   "source_title": "Best 3D Scanners for Reverse Engineering (2026) | The Printer Review",
+   "read": "2026-12-06",
+   "note": "Already computed on the cited rival page. Same formula as Raptor Pro Max."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Price; published accuracy",
+   "value": "$1,519.00 sale (regular $1,899.00); the specs page lists only resolution (Laser HD 0.05-10 mm, IR 0.2-10 mm), no accuracy formula",
+   "source": "https://www.einstar.com/pages/einstar-rockit-specs",
+   "source_title": "EINSTAR Rockit specs",
+   "read": "2026-12-06",
+   "note": "Price from https://www.einstar.com/products/einstar-rockit, read the same day via proxy. No error-over-length figure can be worked out."
+  },
+  {
+   "product": "general",
+   "label": "Rival coverage check",
+   "value": "The Printer Review computes 300 mm / 1 m / 2 m errors for MetroX Pro and Raptor Pro/Pro Max only. Adrian Collier lists formulas (incl. S1 0.02+0.06, MetroY Ultra 0.015+0.04) but computes no length. Neither covers ELEGOO M1 Ultra.",
+   "source": "https://adriancollier.com/articles/which-handheld-3d-scanner-should-you-buy-all-14-from-369-to-2-199",
+   "source_title": "Which Handheld 3D Scanner Should You Buy: All 14 (adriancollier.com)",
+   "read": "2026-12-06",
+   "note": "Also compared against https://theprinterreview.com/buying-guides/best-3d-scanners-for-reverse-engineering and https://theprinterreview.com/buying-guides/best-3d-scanners, both read 2026-12-06."
+  }
+ ],
+ "unsourced": [
+  "Bambu Lab S1 price on Bambu's own US store: bambulab.com returned 403, the us.store.bambulab.com product URL 404, and the storecheck search 404. Used the MatterHackers price instead.",
+  "Bambu Lab S1 maximum object size: the specs page gives only minimum scan volume and field of view, so there is no error at its own maximum size.",
+  "EINSTAR Rockit, EINSTAR 2 and EINSTAR VEGA volumetric or single-frame accuracy: the Rockit specs page gives resolution only, and the Printer Review also says 'Not published'.",
+  "Revopoint MetroY (non-Ultra) maximum object size and today's maker-store price: the maker page wasn't opened today, so its figures come from Adrian Collier.",
+  "Any independently measured volumetric error for these scanners: no named lab figure found. Every number above is the maker's lab rating, with the arithmetic done by us."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.5556912999999997
+ }
+}

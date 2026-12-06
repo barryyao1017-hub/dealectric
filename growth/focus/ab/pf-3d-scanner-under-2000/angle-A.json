@@ -1,0 +1,126 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got puts the cross-line mode side by side for each scanner. The scanners run their laser modes one at a time, so the '49/45-line' totals ChatGPT used add up modes that never run together. In cross-line mode alone, the Raptor Pro Max's 42 lines are rated at 1.26 M points/s (Creality manual). That is fewer than the MetroX Pro's 30 lines at 2.0 M, the M1 Ultra's 34 lines at 2.04 M and the Rockit's 38 lines at 2.8 M. The Pro Max also has the loosest published volumetric figure in the band: 0.100 mm at 1 m, against 0.080 mm for the Bambu S1 and ELEGOO M1 Ultra and 0.060 mm for the MetroX Pro.",
+ "standout": 2,
+ "standout_why": "I compared against The Printer Review's reverse-engineering guide (cited in both chats), its accuracy guide, and adriancollier.com (cited in chat 2). The Printer Review gives error at 0.3/1/2 m only for the MetroX Pro, Raptor Pro, Raptor Pro Max and Rigil. It has no Bambu S1 or ELEGOO M1 Ultra and no points-per-second figures. Adrian Collier lists the S1 formula but works out no error at any length, has no M1 Ultra and no points/s. ChatGPT's own tables sum the line counts across modes (Pro Max '49', Rockit '45', MetroX Pro '45'). Neither chat has a 1 m or 2 m comparison that includes the S1 or M1 Ultra. Rivals already cover error at 1 m for the MetroX Pro and Raptor Pro/Pro Max, and EINSTAR's lack of a published accuracy figure, so only part of this is new.",
+ "decides": "It confirms the MetroX Pro (ours, {after:revopoint-metrox-pro-standard}) as the pick for parts up to 1 m: 0.060 mm at 1 m, the best figure in the band, and its cross mode is rated faster than the Pro Max's despite fewer lines. It also weakens ChatGPT's 'Raptor Pro Max best overall' call. For $80 more, the S1 and M1 Ultra each publish a tighter formula at every length, though the S1 is a Windows-only pre-order. For parts over 1 m, past the MetroX Pro's rated 1 × 1 × 1 m, the paper leader is S1 or M1 Ultra (0.14 mm at 2 m) rather than the Pro Max (0.18 mm). The Rockit publishes no accuracy figure, so it can't be ranked on accuracy. Every figure here is a maker lab claim; no named lab has measured these scanners.",
+ "candidates": [
+  "Revopoint MetroX Pro",
+  "Creality Raptor Pro Max",
+  "Bambu Lab S1",
+  "ELEGOO M1 Ultra",
+  "EINSTAR Rockit",
+  "Revopoint MetroY",
+  "Revopoint MetroX",
+  "Creality Raptor Pro",
+  "EINSTAR 2",
+  "EINSTAR VEGA"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Volumetric accuracy, cross-line count, laser points/s, object size, marker rule",
+   "value": "0.02 mm + 0.04 mm × L; 30 blue cross lines (plus 15 parallel in a separate mode); 2,000,000 points/s multi-line laser; object 10 mm to 1 × 1 × 1 m; 'Markers are necessary for laser scanning modes'",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro: Blue Laser Line and Full-field Structured Light 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai cache, because the direct read gave 403/429. The page says you pause and switch modes, so modes run one at a time. Error from the formula: 0.040 mm at 0.5 m, 0.060 mm at 1 m. Not rated past 1 m. Standard Edition $1,209 on the page. The figures carry no footnote on test conditions."
+  },
+  {
+   "product": "Revopoint MetroX",
+   "label": "Volumetric accuracy (Revopoint's own table)",
+   "value": "0.025 mm + 0.05 mm × L; 14 cross lines; 800,000 points/s laser",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro: Blue Laser Line and Full-field Structured Light 3D Scanner",
+   "read": "2026-12-06",
+   "note": "0.075 mm at 1 m. Standard Edition $999 on the page. This is the Revopoint formula; 3DPrinting.com's review quotes 0.03 + 0.1 mm/m."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Volumetric accuracy (MetroY series)",
+   "value": "0.02 mm + 0.04 mm × L (m)",
+   "source": "https://global.revopoint3d.com/blogs/blog/understanding-volumetric-accuracy",
+   "source_title": "Understanding Volumetric Accuracy (Revopoint blog, 2025-09-11)",
+   "read": "2026-12-06",
+   "note": "Same formula as the MetroX Pro, so 0.060 mm at 1 m. The blog says the figure comes from scanning reference artifacts such as spheres, bars or calibration panels. It names no standard and doesn't say whether markers were used."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Per-mode spec table",
+   "value": "42 cross blue lines: 1,260,000 points/s, 0.02 mm + 0.08 mm/m, 200-550 mm working distance; 7 parallel lines: 420,000 points/s, 0.02 mm + 0.08 mm/m; NIR: 3,580,000 points/s, 0.075 mm + 0.1 mm/m; tracking 'Marker/Global Marker/Marker-Free' for both laser modes",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Raptor Pro Max user manual (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "Blue-laser error from the formula: 0.060 mm at 0.5 m, 0.100 mm at 1 m, 0.180 mm at 2 m. The table lists Marker-Free, but the manual text also says that for cross-line high-speed scanning 'you need to stick the markers on the surface of the object'. That is a conflict inside Creality's own document. Phone use needs the 'wireless scanning accessories'. Windows needs an NVIDIA GPU with ≥6 GB VRAM; macOS 12+ on M1 is supported."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Store price, ship date, accuracy footnote",
+   "value": "$1,619.00 (struck $1,799.00); 'Estimated Shipping Date: Dec 6 - Dec 8'; accuracy 'Based on tests by the Creality 3D Scanner Measurement Lab'",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 3D Scanner – Creality Store",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The Raptor Pro Max + Scan Bridge combo is $1,799.00."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Volumetric accuracy, lines, price, OS",
+   "value": "Blue laser 0.02 mm + 0.06 mm/m; IR 0.06 mm + 0.1 mm/m; '34-Line' crossed blue laser mode; up to 90 fps (no points/s published); $1,699.00 pre-order, 'Ship around December 21, 2026'; Windows PC only, macOS 'coming soon'",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "Bambu Lab S1 – Bambu Lab US Store",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Error from the formula: 0.050 mm at 0.5 m, 0.080 mm at 1 m, 0.140 mm at 2 m. Footnote 4: 'based on tests conducted by Bambu Lab laboratories in specific test environments'. Blue-laser alignment: texture, feature or marker. Minimum PC: NVIDIA 2060 with 6 GB VRAM."
+  },
+  {
+   "product": "ELEGOO M1 Ultra",
+   "label": "Volumetric accuracy, lines, points/s, object size, price",
+   "value": "Blue laser 0.02 mm + 0.06 mm/m × L; NIR 0.05 mm + 0.1 mm/m; 34 crossed blue lines; up to 2,040,000 points/s blue laser; objects 5 mm to 4,000 mm; $1,699.00; ships 'Before December 15'",
+   "source": "https://us.elegoo.com/products/elegoo-m1-ultra-3d-scanner",
+   "source_title": "ELEGOO M1 Ultra 3D Scanner – ELEGOO US",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai at offset 100000; the specs sit deep in a 239k-character page. Error from the formula is the same as the S1: 0.080 mm at 1 m, 0.140 mm at 2 m. Not affiliate-linkable. The PC requirements were past the part I read."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Per-mode spec table (no accuracy figure)",
+   "value": "38 crossed blue lines (19 + 19) plus 7 parallel; laser up to 2,800,000 points/s, IR 4,800,000 points/s; resolution 0.05-10 mm; alignment 'Global Marker/Markers/Features'; no accuracy or volumetric figure in the table",
+   "source": "https://us.einstar.com/products/einstar-rockit",
+   "source_title": "EINSTAR Rockit | Rock-it in Your Pocket",
+   "read": "2026-12-06",
+   "note": "The FAQ says it 'supports Marker-free laser scanning in crossed and parallel lines, aligning data via feature recognition', and markers are used for parts with few features. Windows 11 + RTX 3060 Laptop GPU, 32 GB minimum and 64 GB recommended; macOS Tahoe 26.2. The proxy text showed a 'Sold out' label, but storecheck .js shows every variant available, with the base at $1,519.00 (compare-at $1,899.00)."
+  },
+  {
+   "product": "general",
+   "label": "Rival coverage of error at length",
+   "value": "The Printer Review works out 0.3/1/2 m error for the MetroX Pro (0.032/0.060/beyond the 1 m limit) and Raptor Pro/Pro Max (0.044/0.100/0.180), and lists the Rockit as 'Not published'. It has no S1 or M1 Ultra and no points/s.",
+   "source": "https://theprinterreview.com/buying-guides/best-3d-scanners-for-reverse-engineering",
+   "source_title": "Best 3D Scanners for Reverse Engineering (2026): Accuracy + CAD | The Printer Review",
+   "read": "2026-12-06",
+   "note": "This is the baseline the gap is measured against. Its accuracy guide (https://theprinterreview.com/guides/3d-scanner-accuracy) also says 'Line counting: The article doesn't cover this'."
+  },
+  {
+   "product": "general",
+   "label": "Rival coverage of the S1 formula",
+   "value": "S1 0.02 mm + 0.06 mm/m listed at $1,699 with 'Windows 10/11 only'; no error at length worked out; no M1 Ultra",
+   "source": "https://adriancollier.com/articles/which-handheld-3d-scanner-should-you-buy-all-14-from-369-to-2-199",
+   "source_title": "Which Handheld 3D Scanner Should You Buy: All 14, From $369 to $2,199 // adriancollier.com",
+   "read": "2026-12-06",
+   "note": "Cited in ChatGPT chat 2. This is why the volumetric part of the finding is partly covered already."
+  }
+ ],
+ "unsourced": [
+  "Raptor Pro (22 cross lines) points/s. The 660,000 points/s figure appeared only in a MatterHackers search snippet, which I did not open.",
+  "Raptor Pro Max and Bambu S1 maximum object size. Neither the Creality manual nor the Bambu store page states one. The 5-4,000 mm range in the cluster map traces to the older Raptor Pro.",
+  "Bambu S1 points/s. The Bambu US store gives only fps (90).",
+  "Volumetric or single-frame accuracy for the EINSTAR Rockit, EINSTAR 2 and EINSTAR VEGA. None appears in the us.einstar.com spec table, and the rival guides also list none.",
+  "Whether any maker's volumetric formula was measured with markers or with feature tracking. Revopoint, Creality, Bambu and ELEGOO all cite only their own lab tests and name no standard (VDI/VDE 2634 or ISO 10360-13).",
+  "ELEGOO M1 Ultra computer/OS requirements. They sit past offset 200000 in the page, which I did not read.",
+  "Revopoint MetroY maximum object size and line counts on its own product page, which I did not open. The formula comes from Revopoint's blog."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.8000804
+ }
+}

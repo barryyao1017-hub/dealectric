@@ -1,0 +1,111 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Revopoint's MetroX Pro page now lists support for NVIDIA, AMD and Apple Mac GPUs (Revo Scan 6 V6.3.0 added GPU acceleration on NVIDIA, AMD and Mac cards). Of the top three picks, the maker's documents name only the MetroX Pro for a Windows PC with an AMD Radeon card. Bambu says the S1 is not supported on Windows PCs without an NVIDIA card and has no macOS version yet. Creality's Raptor Pro Max manual lists only Nvidia cards for Windows.",
+ "standout": 2,
+ "standout_why": "Pages compared: The Printer Review's 'Best 3D Scanners for Reverse Engineering' (cited), 'Best 3D Scanners' (cited) and 'Raptor Pro review' (cited), plus adriancollier.com (cited). The Printer Review's reverse-engineering page says 'Revopoint says AMD and Mac GPUs don't currently support acceleration' for the MetroX Pro. Revopoint's current MetroX page and Revo Scan 6 release notes say the opposite. Adrian Collier already has the S1 as Windows-only with an Nvidia 2060 minimum. The Printer Review already has the Raptor Pro Max as wired-PC-only for marker-free scanning, Rockit on macOS Tahoe 26.2+, and Revo Design as Windows-only. None of these pages sets the three picks against the GPU brand the buyer already owns. None gives the Raptor Pro Max's minimum Mac spec (M1, 16 GB, macOS 12), its USB 3.0 port requirement, or the fact that Revo Scan 6 for Mac runs only on Apple-silicon (ARM64) Macs.",
+ "decides": "This confirms the map's top pick, the MetroX Pro, and adds a deciding rule for buyers who already own a computer. On a Windows PC with an AMD Radeon card, or on an Apple-silicon Mac (M2 Pro minimum), the MetroX Pro is the only one of the top three that its maker says runs with GPU acceleration. The Bambu S1 is off the list for Mac owners and for Windows PCs without an NVIDIA card. The Raptor Pro Max runs on an M1 Mac with 16 GB or on a Windows PC with an Nvidia card. It does marker-free laser scanning only when wired to a PC, and phones need the Scan Bridge, which is sold separately or in a $1,799 combo. Of the four, only the S1 and Rockit have Wi-Fi built in.",
+ "candidates": [
+  "Revopoint MetroX Pro",
+  "Creality Raptor Pro Max",
+  "Bambu Lab S1",
+  "EINSTAR Rockit",
+  "Creality Raptor Pro",
+  "Revopoint MetroY"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "GPU brands supported (maker spec table, note ②)",
+   "value": "\"Supports NVIDIA GPU, AMD GPU, and Apple Mac GPU.\"",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader proxy because the direct fetch returned 429. The /products/metrox-pro-3d-scanner URL returns 404. This contradicts The Printer Review's cited claim that AMD and Mac GPUs lack acceleration."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Minimum and recommended computer (maker)",
+   "value": "Minimum: Windows 10/11 64-bit, Intel i7 13th Gen or AMD Ryzen 7 5800, 32 GB RAM, NVIDIA RTX 3060 8 GB; or macOS 11.0+ on an M2 Pro with 16 GB. Recommended: Intel i9 12th Gen+, 64 GB, RTX 4060 8 GB+; or M4 Pro+ with 24 GB.",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX Series 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Same page, read via proxy. Connection: USB Type-C to Type-C. The Standard Edition box includes the dual-axis turntable. The page says markers are 'necessary for laser scanning modes but are optional in structured light scanning'. Store price $1,209 for the Standard Edition."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Software: GPU acceleration and Mac architecture (Revo Scan 6)",
+   "value": "V6.3.0 'Supports GPU acceleration for full-field HD scan point cloud fusion' on NVIDIA, AMD and Mac graphics. Revopoint tested AMD RX 7700 XT, RX 9070 XT and RX 6750 GRE. 'MacOS version is compatible with ARM 64 architecture only'. Revo Scan 6 is at V6.4.5 on Windows and macOS. MetroX models are listed under Revo Scan 6, not Revo Scan 5.",
+   "source": "https://www.revopoint3d.com/pages/support-download",
+   "source_title": "Revopoint Support – Download",
+   "read": "2026-12-06",
+   "note": "Read via reader proxy. Intel Macs are excluded because the Mac build is ARM64 only. The release notes tie AMD acceleration to full-field (structured-light) fusion, so the page does not show that laser-mode frame rate matches NVIDIA on AMD cards."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Supported computers (maker store)",
+   "value": "Windows 10/11 64-bit only. Minimum: i7 7th Gen or Ryzen 7, 16 GB RAM, Nvidia 2060 with 6 GB+ VRAM. Recommended: i7 13th Gen or Ryzen 9, 32 GB, Nvidia 3060 with 8 GB+ VRAM. 'macOS support for Bambu Lab S1 is coming soon.' 'Support is not currently available for… Windows PCs without an NVIDIA graphics card.'",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "New Bambu Lab S1 3D Scanner – Bambu Lab US Store",
+   "read": "2026-12-06",
+   "note": "Read via reader proxy. $1,699.00 pre-order, 'ETD: Ship around December 21, 2026'. Box: scanner, calibration plate, 6 mm and 3 mm markers, Type-C cable, fast charger, lanyard, carry bag."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Connection and alignment (maker specs)",
+   "value": "Wi-Fi 6 (802.11 a/n/ac/ax). Blue laser: texture-, feature- or marker-based alignment in any combination. IR structured light: texture- or feature-based only. Volumetric accuracy: blue laser 0.02 mm + 0.06 mm/m; IR 0.06 mm + 0.1 mm/m (lab figures).",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 – Specs",
+   "read": "2026-12-06",
+   "note": "Read via reader proxy because the direct fetch returned 403. The specs page does not use the word 'marker-free'. The product page mentions wired and wireless connection."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Minimum and recommended computer (maker manual)",
+   "value": "Windows minimum: 10/11 64-bit, i7 Gen 7, 'Nvidia graphics card (6GB video memory and above)', 16 GB. Windows recommended: i7 Gen 13, Nvidia 4060 8 GB, 32 GB. macOS minimum: 12+, Apple M1 series, 16 GB. macOS recommended: 14+, M3 series, 32 GB.",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Raptor Pro Max user manual – Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read via reader proxy because the direct fetch returned an empty shell. The manual names only Nvidia cards for Windows and does not mention AMD. Cable: 'Plug the Type-A port of the data cable into the USB 3.0 port of the computer.' System support: 'Windows/macOS; Android / iOS (requires wireless scanning accessories)'. Blue-laser tracking is listed as 'Marker/Global Marker/Marker-Free'. This manual does not state the wired-only condition. The Printer Review quotes the store's 'in wired PC scanning mode' wording."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Wireless/phone accessory and price (maker store)",
+   "value": "Scanner $1,619.00. The Scan Bridge is not included; it is listed as 'Scan Bridge for Sermoon S1& Raptor Series'. The '[Combo Offer] Raptor Pro Max + Scan Bridge' costs $1,799.00. Estimated shipping: Dec 4 – Dec 6.",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 3D Scanner – Creality Store",
+   "read": "2026-12-06",
+   "note": "Direct fetch. Both prices are under $2,000. The store page itself shows no system requirements."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Wireless and marker-free condition (maker store)",
+   "value": "'Built-in Wi-Fi module, without extra hub or adapter setup'. 'Built-in, swappable battery with up to 3 hours runtime'. Cable connection available if Wi-Fi interference occurs. Markers can be skipped on feature-rich objects, with 'Recommended system memory: ≥ 64 GB'. Sale price $1,519.00 (regular $1,899.00).",
+   "source": "https://www.einstar.com/products/einstar-rockit",
+   "source_title": "EINSTAR Rockit – EINSTAR store",
+   "read": "2026-12-06",
+   "note": "Read via reader proxy. /products/rockit returns 404."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Desktop software requirements (EXStar Hub, covers Rockit, EZ GO, Einstar 2)",
+   "value": "Windows 10/11 64-bit: minimum NVIDIA RTX 2060 and 32 GB RAM; recommended RTX 3060+ and ≥64 GB. macOS Tahoe 26.2+: integrated graphics, minimum 16 GB, recommended ≥24 GB.",
+   "source": "https://support.einstar.com/support/solutions/articles/60001635292-download-exstar-hub",
+   "source_title": "Download EXStar Hub (Desktop software for Einstar EZ GO & Einstar Rockit & Einstar 2)",
+   "read": "2026-12-06",
+   "note": "Read via reader proxy. Latest builds are 2.1.0-14 and 2.1.0-13. The page gives no AMD GPU path on Windows."
+  }
+ ],
+ "unsourced": [
+  "MetroX Pro laser-mode frame rate on AMD or Apple GPUs versus NVIDIA. The MetroX page gives only 'Up to 60 FPS' with no per-GPU figure, and the Revo Scan notes tie AMD acceleration to full-field fusion.",
+  "Whether Creality Scan supports AMD Radeon GPUs for the Raptor Pro Max on Windows. The manual lists only Nvidia and has no explicit exclusion; the Creality performance wiki page was not opened.",
+  "Standalone Scan Bridge price at Creality's US store today. Only the $1,799 combo was read; the $284/$299 figures come from The Printer Review.",
+  "Bambu Lab S1 phone/app support. Neither the store page nor the specs page mentions a phone app.",
+  "A Rockit-specific Windows requirements table from Einstar. The general 'Einstar system requirements' support article (NVIDIA/CUDA-only wording seen in a search snippet) returned 404, so the NVIDIA-only claim rests on the EXStar Hub table, which lists only NVIDIA cards."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.4989065
+ }
+}
