@@ -54,7 +54,17 @@ it lands on.
 Traps: Shopify opens a default variant (price the one the product names); "pre-order" vs "orders ship within N weeks"
 (quote the store); a kit can carry two ship notices; a hidden "pre-order" block in the page source is not what the
 shopper sees (read the rendered text); another product's "sold out" on the same page (add-ons, recommendations) is not
-this item's; a protection plan or gift line the store adds to the cart is not the item.
+this item's; a protection plan or gift line the store adds to the cart is not the item; a "Region" or warehouse picker
+(GL.iNet: "US warehouse" vs "CN warehouse") means cart the variant a US shopper is offered, not the .js default, and a
+cart line "cannot be delivered to your region" means you carted the wrong warehouse, not that the item is sold out;
+an "Out of stock" element in the page source can be hidden (Hcalory: display none beside a visible Add To Cart): when
+.js says available and Add to Cart shows, add one to the cart before calling it sold out, and when the cart takes it,
+it is in stock; a dispatch timeline ("Ordered Dec 6th / Order Ready Dec 7th–8th / Delivered Dec 16th–18th", FOPO) is
+the store's normal handling time, not a pre-order or a ship-later notice; a "Pre-Order" or "Est. ship" label inside a
+showcase or recommendation grid belongs to the product it sits under, not this item (Autel); a month and day with no
+year that is already past when you read it ("ships late Nov", "estimated to ship around June 26" read in December) is a
+stale notice, never next year's date: give ships_date null, quote it, and weigh it against the page's other lines
+("Only 18 left", "delivered Dec 08 - Dec 12" means it ships now) (Redodo, Oukitel, BLUETTI).
 
 ## Reading rules on this Mac
 - The repo checkout is the path your instructions give as <repo>. Read nothing in it except

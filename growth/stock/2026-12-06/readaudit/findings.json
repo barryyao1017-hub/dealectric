@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-06",
+ "products": [
+  {
+   "slug": "aosu-video-doorbell-r1-ultra",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "baseus-enerfill-fc11-20000mah-45w",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "birdfy-hum-feeder",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "bluetti-elite-100-v2-350w-solar-kit",
+   "stratum": "unchanged",
+   "checked": 6
+  },
+  {
+   "slug": "creality-k2-plus",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "enabot-ebo-air-2",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "esun-tpu-lw",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "evdance-level-2-nema-10-30-24a-nacs",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "gamakay-tk75he-v2",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "glinet-beryl-7-gl-mt3600be",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "longer-lk10-plus",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "mojawa-purra-swim-32gb-bone-conduction",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "natures-generator-l6000-2x200w",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "redodo-12v-100ah-group-24-bluetooth-low-temp",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "redodo-12v-100ah-self-heating-lifepo4",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "sirui-astra-50mm-t1-8-1-33x-af-anamorphic",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "tesmart-hks201-m24",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "ugreen-nasync-idx6011-32gb",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "wasserstein-solar-panel-blink-outdoor-4",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "zosi-zr16fk-16-channel-1080p-dvr",
+   "stratum": "unchanged",
+   "checked": 5
+  }
+ ],
+ "findings": [
+  {
+   "slug": "esun-tpu-lw",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "redirect to www.esun3d.com/etpu-lw-product; page: 'Inquiry' 'Add to Wish List' 'NET WEIGHT 0.75KG/Spool'; no price, no add-to-cart, so no cart step. .js on the old store returns 404. Shipping lines are the site-wide 'Delivery and Shipping' block.",
+   "fable_evidence": "page_product/identity: landed on https://www.esun3d.com/etpu-lw-product, title 'TPU-LW Lightweight TPU Filament | Flexible Foaming TPU for 3D Printing'; page 'DIAMETER SIZE 1.75mm', 'NET WEIGHT 0.75KG/Spool', 'ColorBLACK'. price/list_price: the buy area reads only 'TPU-LW / Add to Wish List / ColorBLACK / Inquiry'; no $ figure in the rendered page text for this item (same after selecting WHITE and",
+   "url": "https://esun3dstore.com/products/tpu-lw",
+   "cause": "fable",
+   "note": "My read 12-06: esun3dstore.com/products/tpu-lw redirects to esun3d.com/etpu-lw-product, a catalog page with only \"Add to Wish List\" and \"Inquiry\", no price or cart: per the brief that is not_a_product_page, so Haiku's flag is right and Fable's \"match\" is wrong."
+  },
+  {
+   "slug": "glinet-beryl-7-gl-mt3600be",
+   "stratum": "changed",
+   "field": "status",
+   "haiku": "sold",
+   "fable": "now",
+   "haiku_evidence": "page: \"Current price $129.99\" \"Region: CN warehouse - US plug\" \"ADD TO CART\"; cart: \"Beryl 7 (GL-MT3600BE) Dual-band Wi-Fi 7 Travel Router\" line marked cart-item--unavailable under \"Items in red cannot be delivered to your region\"; \"Subtotal $129.99\"; the Shipping & Delivery Protection line ($2.65) is not in the subtotal; cart emptied afterwards",
+   "fable_evidence": "page_product/identity: page heading \"Beryl 7 (GL-MT3600BE) Dual-band Wi-Fi 7 Travel Router\", \"Region: US warehouse - US plug\"; landed on /en-us/products/gl-mt3600be. price: page \"Current price $129.99\", .js price 12999. list_price: none shown, .js compare_at null. cart: /en-us/cart.js total_price 12999, total_discount 0, no discount applications; cart page \"Subtotal $129.99\", \"Taxes and shipping c",
+   "url": "https://www.gl-inet.com/products/gl-mt3600be/",
+   "cause": "haiku",
+   "note": "My read 12-06 in a fresh context: /en-us/products/gl-mt3600be opens on \"Region: US warehouse - US plug\" with ADD TO CART at $129.99. Haiku carted the CN-warehouse variant (the .js default), which the cart refuses for US delivery; the US-warehouse variant ships."
+  }
+ ]
+}

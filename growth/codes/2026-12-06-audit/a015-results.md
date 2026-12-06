@@ -1,0 +1,31 @@
+```json
+{"items": [
+ {"id": "c054",
+  "verdict": "accepted",
+  "code_amount": 40.00,
+  "subtotal": 259.99,
+  "total": 219.99,
+  "auto_total": 259.99,
+  "lines": [{"title": "UGREEN NVMe SSD Enclosure", "qty": 1, "price": 259.99}],
+  "addons": [],
+  "discounts": [{"title": "UL45789", "amount": 40.00, "code": true}],
+  "matches_terms": false,
+  "matches_terms_why": "code_terms say $100.00 off; the cart takes a fixed $40.00 off $259.99 (15.4%), and the product page now advertises the code as \"Save 15% Code: UL45789\"",
+  "message": "Discount: UL45789 (-$40.00)",
+  "evidence": "us.ugreen.com US/USD, variant 41861453840446 (SKU 45789, Default Title, the only variant): /cart.js after /discount/UL45789 shows discount_codes UL45789 applicable true, a line-level fixed_amount 40.0, total $219.99; cart page reads \"Sale price $219.99, Regular price $259.99, Discount -$40.00\"; the same cart before the code was $259.99 with no discount line. Cart emptied.",
+  "checked_at": "2026-12-06T12:52:18Z"},
+ {"id": "c116",
+  "verdict": "accepted",
+  "code_amount": 14.99,
+  "subtotal": 149.99,
+  "total": 135.00,
+  "auto_total": 141.00,
+  "lines": [{"title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient - Black / US Plug+Smart Control", "qty": 1, "price": 149.99}],
+  "addons": [],
+  "discounts": [{"title": "HCALORY-SAS2", "amount": 14.99, "code": true}],
+  "matches_terms": true,
+  "message": "HCALORY-SAS2(-$14.99)",
+  "evidence": "hcalory.com (www redirects there) US/USD, variant 42120326610987 (Black / US Plug+Smart Control, the page's default; Gray US is $159.99, EU/UK plugs sold out): with no code the cart takes an automatic line discount \"2026 Cyber Monday 6% OFF\" (-$8.99) to $141.00; after /discount/HCALORY-SAS2 that line is gone and /cart.js shows discount_codes HCALORY-SAS2 applicable true, cart-level 10% = $14.99, total $135.00 (cart page: SUBTOTAL $149.99, -$14.99, $135.00). The code replaces the automatic 6%, so it is $6.00 better than no code. Cart emptied.",
+  "checked_at": "2026-12-06T12:53:36Z"}
+]}
+```
