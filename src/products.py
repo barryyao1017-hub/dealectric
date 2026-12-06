@@ -9435,6 +9435,22 @@ PRODUCTS = [
  "fit": 'Shoppers who have no computer at all and want a finished model file off the scanner, or who scan away from a desk.',
  "caveats": ["Revopoint publishes only single-frame accuracy (up to 0.05 mm) and no volumetric figure, so error over a long part can't be worked out.", "Revopoint's flash-drive tutorial exports a 'Project' and names no file format.", 'The 16 GB base MIRACO ($1,499) on the same listing is sold out (store .js, 2026-12-06). The Pro variant is in stock.', "Battery runtime is the maker's figure. No named reviewer has published a timed runtime for the Pro.", 'The refund policy page gives no warranty length; it links to a separate warranty page.']},
 
+{"slug": 'revopoint-range-3-pro-3d-scanner',
+ "brand": 'Revopoint',
+ "program": 'awin:revopoint',
+ "category": '3d-scanner',
+ "name": 'Revopoint RANGE 3 Pro Wireless 3D Scanner, 11 infrared laser lines + near-infrared VCSEL, mobile kit included',
+ "model": 'RANGE 3 Pro',
+ "url": 'https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner',
+ "price": 459,
+ "verified": '2026-12-06',
+ "specs": [('Volumetric accuracy (maker, lab)', 'Multi-line laser: 0.03 mm + 0.2 mm × L (m); VCSEL: 0.05 mm + 1 mm × L (m), L is the length of the object'), ('Light sources', '11 parallel infrared laser lines + near-infrared VCSEL structured light'), ('Scan volume', '20 × 20 × 20 mm to 4 × 4 × 4 m'), ('Working distance', 'Laser 200-600 mm; VCSEL 200-1,000 mm'), ('Frame rate', 'Laser 80-105 fps with an NVIDIA GPU, 40-60 fps on CPU; VCSEL 20-30 fps'), ('Tracking', 'Feature, color, marker, global marker; color tracking is PC only, dedicated GPU required'), ('Computer (maker minimum)', 'Windows 10/11 x86_64, i7 13th Gen or Ryzen 7 5800, 16 GB, RTX 3060 8 GB; macOS 11 or later on M1 Pro/Max/Ultra, 16 GB (Mac build ARM64 only)'), ('In the box', 'Scanner, 2 m USB-C cable, calibration board, 200 markers, 5,000 mAh battery grip, magnetic phone holder (mobile kit)'), ('Connection and weight', 'Wi-Fi 6; 220 g')],
+ "warranty": '2 years on the scanner, 1 year on accessories (Revopoint warranty page; orders from the official store only)',
+ "returns": '30 calendar days from receipt if new/unused or defective; buyer pays return shipping unless the defect is confirmed (Revopoint refund policy)',
+ "summary": 'The only scanner under $500 with infrared laser lines and a published volumetric formula for each mode. Laser mode is rated 0.09 mm on a 300 mm part.',
+ "fit": 'Parts from about 100 mm to 1 m that you measure for fit, scanned in laser mode on a Windows PC with an NVIDIA GPU or an Apple-silicon Mac; phone scanning without an add-on.',
+ "caveats": ['VCSEL mode is rated 0.35 mm on a 300 mm part, nearly four times the laser-mode figure.', 'Markerless laser scanning needs surface texture or color variation; color tracking is PC only with a dedicated GPU.', 'Revopoint calls for spray on transparent or specular surfaces and makes no black or metal claim for this model.', "Revopoint's pages do not say whether laser mode runs from a phone.", "No named reviewer has published a measured accuracy for it; all figures are Revopoint's lab claims."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

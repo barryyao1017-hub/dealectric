@@ -1,0 +1,85 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that named reviewers have measured these scanners with calipers: Notebookcheck measured the Ferret Pro 0.335 mm short on a 150 mm setting gauge (Creality rates it 0.1 mm), and 3D Printing Industry measured the Seal within 0.02 mm on X and Z but -0.16 mm on Y on a 15 × 20 × 25 mm block.",
+ "standout": 2,
+ "standout_why": "I checked six rival pages. The Printer Review's under-$500 guide (cited) says 'We haven't tested these scanners hands-on; every figure is the maker's own.' Its Ferret Pro review (cited) gives only Creality's 0.1 mm rating and does not claim hands-on testing. Planet3DP (cited) says 'Nick hasn't tested a scanner yet' and calls every pick spec-based. 3DPrintPicks has qualitative 'field notes' but no figures in mm. The cited Creative Bloq INSPIRE 2 review came back truncated, and the part I could read had no figures. ChatGPT's own answers say that its accuracy figures are maker claims and 'not independently measured.' None of these pages has a measured dimensional result for any candidate.",
+ "decides": "The measurements back the map's ranking but do not change it. The Seal is the only candidate with a named measurement at the 0.02 mm scale, and that was on a small block in turntable mode, so it confirms the Seal's place for small parts (10-300 mm). Notebookcheck's 0.335 mm result over 150 mm is more than three times Creality's 0.1 mm rating, so it argues against putting the Ferret Pro on a dimensional or reverse-engineering list. For the Moose there are only rough single-dimension checks: about 0.13 mm on a part of roughly 60 mm (The Technology Man), and 3D Printing Industry's '+0.018' with no unit. No named test exists for the RANGE 3 Pro or the Otter Lite, so their placement rests on maker specs alone, and the page should say so. The cluster note that 'no named lab has published a measured figure for these scanners in 2026' is wrong for the Ferret Pro. Notebookcheck published its test on 2026-07-16. The Seal and Moose tests are from 2024.",
+ "candidates": [
+  "3DMakerpro Moose",
+  "3DMakerpro Seal",
+  "3DMakerpro Seal Lite",
+  "Revopoint RANGE 3 Pro",
+  "Creality Otter Lite Basic",
+  "Creality CR-Scan Ferret Pro",
+  "Revopoint INSPIRE 2"
+ ],
+ "findings": [
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "Measured length error on a 150 mm setting gauge (Notebookcheck, Silvio Werner)",
+   "value": "0.335 mm (149.67 mm scanned vs 150.005 mm by caliper)",
+   "source": "https://www.notebookcheck.com/3D-Scanner-zum-kleinen-Preis-Was-der-Creality-Ferret-Pro-kann.1343967.0.html",
+   "source_title": "3D-Scanner zum kleinen Preis: Was der Creality Ferret Pro kann (Notebookcheck)",
+   "read": "2026-12-06",
+   "note": "Published 2026-07-16 and updated 2026-10-05. The gauge is 150 mm, specified to 0.003 mm. Notebookcheck read it as 150.005 mm with a DAkkS-calibrated caliper (uncertainty ±0.035 mm) and as 149.67 mm with the quick-measure tool in CrealityScan. Notebookcheck calls the deviation about ten times the caliper's uncertainty. Creality rates the scanner at 0.1 mm accuracy and 0.16 mm point distance."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Measured error on a 15 × 20 × 25 mm reference cuboid (3D Printing Industry, Alex Tyrer-Jones)",
+   "value": "0.02 mm on X and Z; -0.16 mm on Y",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "Review: 3DMakerpro Seal, an affordable, user-friendly and high-quality 3D scanner (3D Printing Industry)",
+   "read": "2026-12-06",
+   "note": "Published 2024-02-08. Turntable mode, JMStudio software. The review compares the result with the block's known dimensions but does not say how. This is the standard Seal, not the Lite. 3DMakerpro rates the Seal at 0.01 mm."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Measured discrepancies on real parts (3D Printing Industry)",
+   "value": "-0.053 mm (motorcycle indicator); 0.104 mm (e-scooter suspension leg height)",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/",
+   "source_title": "Review: 3DMakerpro Seal, an affordable, user-friendly and high-quality 3D scanner (3D Printing Industry)",
+   "read": "2026-12-06",
+   "note": "Published 2024-02-08. Scanning spray was used on both parts, and the suspension took four scans. The review gives neither the reference dimensions nor the measuring method."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Caliper check on a ~60 mm power-tool feature (The Technology Man, Gidon)",
+   "value": "60.13 mm scanned vs 'almost exactly 60 mm' by caliper (about 0.13 mm)",
+   "source": "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating",
+   "source_title": "Moose 3D Scanner Review: Accurate, Detailed … and a Bit Frustrating (The Technology Man)",
+   "read": "2026-12-06",
+   "note": "Published 2025-07-02. The scan was measured with JMStudio's measure tool on the back of a Milwaukee impact driver. The reference is approximate, so the 0.13 mm difference is my own arithmetic. The reviewer also reports a DJI Neo scan 'accurate to within 0.5mm' and measured capture at 'just over 10 fps'. 3DMakerpro rates the Moose at 0.03 mm."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Caliper check on a hydraulic reservoir lid (3D Printing Industry engineering team)",
+   "value": "+0.018 (unit not stated in the review)",
+   "source": "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/",
+   "source_title": "3DMakerpro Moose: a high-quality, user-friendly, full-color 3D scanner (3D Printing Industry)",
+   "read": "2026-12-06",
+   "note": "Published 2024-09-04. The team measured the lid with a digital vernier caliper and compared it with the exported STL. The review gives neither the reference dimension nor a unit, so do not quote this as mm without that caveat."
+  },
+  {
+   "product": "general",
+   "label": "Hands-on measurement on the pages ChatGPT used",
+   "value": "None: The Printer Review and Planet3DP say outright that they did not test; 3DPrintPicks has qualitative notes only",
+   "source": "https://theprinterreview.com/buying-guides/best-3d-scanners-under-500",
+   "source_title": "Best 3D Scanners Under $500 (2026) | The Printer Review",
+   "read": "2026-12-06",
+   "note": "Quote: 'We haven't tested these scanners hands-on; every figure is the maker's own.' Planet3DP (https://planet3dp.com/best-3d-scanners/, read 2026-12-06) says 'Nick hasn't tested a scanner yet.'"
+  }
+ ],
+ "unsourced": [
+  "A named reviewer's or lab's measured accuracy for the Revopoint RANGE 3 Pro. Search found only Revopoint's lab formula (0.03 mm + 0.2 mm × L in laser mode), launch coverage (3DVF, 3DPrinting.com) and a YouTube first-impressions video whose findings I could not read.",
+  "A named measured result for the Creality Otter Lite. The hands-on reviews I found (3DTechValley, Digitec) cover the original CR-Scan Otter, and Planet3DP marks the Otter Lite 'Not tested'.",
+  "A named measured result for the 3DMakerpro Seal Lite. Only the standard Seal has a test (3D Printing Industry), and the Seal Lite's 0.02 mm is the maker's figure.",
+  "Measured figures in Creative Bloq's INSPIRE 2 review (Paul Hatton, 2026-03-15). The page text came back truncated after the introduction.",
+  "Any measured figure for the 3DMakerpro Mole or Moose Lite. I did not open Fabbaloo's Moose Lite hands-on, and its search snippet shows only qualitative alignment notes."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.4276641999999997
+ }
+}

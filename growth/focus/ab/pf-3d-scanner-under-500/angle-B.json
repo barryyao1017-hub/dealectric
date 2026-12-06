@@ -1,0 +1,111 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the RANGE 3 Pro's volumetric error on a 300 mm part is 0.09 mm only in its infrared-laser mode and 0.35 mm in its VCSEL mode, or what each pick costs once it can scan from a phone: $459 for the RANGE 3 Pro with the kit in the box, $508 for the RANGE 3 plus the $139 kit (over the line), and about $703 for the Moose or Seal plus the $299 Smart Grip, which is sold out today.",
+ "standout": 2,
+ "standout_why": "Compared against The Printer Review's under-$500 guide (cited in both chats), Planet3DP's best-3D-scanners guide and 3DPrintPicks' under-$500 guide. The Printer Review already works out RANGE 3 Pro laser error at 300 mm (0.09 mm) and 1 m (0.23 mm), and says the Seal or Moose with the $299 Smart Grip comes to over $700, so the error arithmetic is partly covered. It doesn't say whether the Pro's mobile kit is included. It doesn't give the Pro's VCSEL-mode figure under the Pro, how laser speed drops without an NVIDIA GPU, the $139 kit that puts the RANGE 3 over $500, or that the Smart Grip is sold out. It still prices the INSPIRE 2 at $384, but it is $549 on Amazon today. Planet3DP and 3DPrintPicks give no volumetric formula for any scanner under $500.",
+ "decides": "This backs the RANGE 3 Pro ($459, not ours) as the pick for parts you measure. Inside $500 it is the only scanner with a published volumetric formula, and the only one that ships with its phone kit. The catch is the condition: its 0.09 mm figure is laser mode, which runs at about half speed without an NVIDIA GPU, and its phone-friendly VCSEL mode is rated 0.35 mm on a 300 mm part. The INSPIRE 2 (0.08 mm at 300 mm) drops out at $549. Our Moose and Seal ({after:3dmakerpro-moose-3d-scanner}, {after:3dmakerpro-seal-3d-scanner}) keep their segments: cheapest blue light for 15 to 1,500 mm objects, and the finest single-frame figure (0.01 mm) for 10 to 300 mm objects. Both publish only single-frame figures, so no error at part length can be worked out for them. Phone scanning costs roughly $300 more than the scanner because of the sold-out Smart Grip.",
+ "candidates": [
+  "3DMakerpro Moose",
+  "Revopoint RANGE 3 Pro",
+  "3DMakerpro Seal",
+  "Creality Otter Lite Basic (Wired)",
+  "3DMakerpro Seal Lite",
+  "Creality CR-Scan Ferret Pro",
+  "Revopoint RANGE 3",
+  "3DMakerpro Moose Lite"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Volumetric error on a 300 mm / 1 m part, multi-line infrared laser mode",
+   "value": "0.09 mm at 300 mm; 0.23 mm at 1 m",
+   "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner",
+   "source_title": "RANGE 3 Detail | Revopoint",
+   "read": "2026-12-06",
+   "note": "Maker lab formula 'Multi-line Laser Mode: 0.03 mm + 0.2 mm × L (m)'. 0.03 + 0.2×0.3 = 0.09 mm; 0.03 + 0.2×1 = 0.23 mm. Read through the r.jina.ai proxy. Not independently measured."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Volumetric error on a 300 mm / 1 m part, VCSEL structured-light mode",
+   "value": "0.35 mm at 300 mm; 1.05 mm at 1 m",
+   "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner",
+   "source_title": "RANGE 3 Detail | Revopoint",
+   "read": "2026-12-06",
+   "note": "Maker formula 'VCSEL Mode: 0.05 mm + 1 mm × L (m)', the same for RANGE 3 and RANGE 3 Pro. 0.05 + 1×0.3 = 0.35 mm, about 3.9× the laser-mode 0.09 mm (0.35/0.09)."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Laser-mode frame rate without an NVIDIA GPU, as a share of the GPU rate",
+   "value": "40-60 fps vs 80-105 fps, about half (0.50-0.57)",
+   "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner",
+   "source_title": "RANGE 3 Detail | Revopoint",
+   "read": "2026-12-06",
+   "note": "Page: 'Multi-line Laser Scan: 80 - 105 fps (NVIDIA GPU), 40 - 60 fps (CPU)'. 40/80 = 0.50; 60/105 = 0.57. Visual color tracking in laser mode is marked '*PC Only, Dedicated GPU Required'. The page says laser-mode markerless scanning uses 'feature-based and color tracking'. VCSEL mode: 20-30 fps."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Price, with mobile kit included",
+   "value": "$459.00 (available); mobile kit, 5,000 mAh battery grip, magnetic phone holder and 200 markers in the box",
+   "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 / RANGE 3 Pro product page (and .js variant JSON)",
+   "read": "2026-12-06",
+   "note": ".js variant 'RANGE 3 Pro' $459.00, compare-at $459.00, available true. Page: 'Mobile kit included with RANGE 3 Pro.' Shipping 'Usually, free shipping, 3-5 business days delivery.' Store blocks storecheck (403), so read through r.jina.ai. Windows minimum: i7 13th Gen / Ryzen 7 5800, 16 GB, RTX 3060 8 GB; macOS minimum M1 Pro, 16 GB. Phone minimum: Snapdragon 8 Gen1 class with 12 GB on Android; iPhone after X on iOS 14+."
+  },
+  {
+   "product": "Revopoint RANGE 3",
+   "label": "Cost to scan from a phone (scanner + mobile kit)",
+   "value": "$508 ($369 + $139), over $500",
+   "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 / RANGE 3 Pro product page",
+   "read": "2026-12-06",
+   "note": ".js: RANGE 3 $369.00, available. Add-on 'Mobile kit for MetroY Ultra, POP 4 and RANGE 3' $139.00. RANGE 3 box: scanner, 2 m USB-C cable, calibration board, no mobile kit. 369 + 139 = 508. VCSEL only: 0.35 mm at 300 mm (0.05 + 1×0.3)."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Cost to scan from a phone (scanner through our link + Smart Grip)",
+   "value": "$703 ($404 + $299); Smart Grip sold out",
+   "source": "https://store.3dmakerpro.com/products/smart-grip",
+   "source_title": "3DMakerpro Smart Grip",
+   "read": "2026-12-06",
+   "note": "Smart Grip $299.00, page shows 'Sold out'. Compatible with 'Fox, Seal, Seal Lite, Moose, Moose Lite', and the image caption says Moose-series use needs a 'required DIY accessory'. The phone needs OTG, Android 10+ or iOS 15+. Moose $404 through our link (cart-tested 2026-12-06). 404 + 299 = 703. Moose store page: Standard $419 (regular $699), 0.03 mm (single-frame or volumetric not stated), 200×100 mm capture, 10 fps, 15-1,500 mm objects, 'AI Visual Tracking' marker-free. The page shows a 'Sold out' label next to an Add to cart button, so stock is unclear."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Cost to scan from a phone (scanner through our link + Smart Grip)",
+   "value": "$703 ($404 + $299); Smart Grip sold out",
+   "source": "https://store.3dmakerpro.com/products/smart-grip",
+   "source_title": "3DMakerpro Smart Grip",
+   "read": "2026-12-06",
+   "note": "Seal $404 through our link (cart-tested 2026-12-06) + Smart Grip $299 = 703. 3DMakerpro publishes no volumetric formula for the Seal (0.01 mm single-frame), so no error at part length can be worked out."
+  },
+  {
+   "product": "Creality Otter Lite Basic (Wired)",
+   "label": "Price and stated accuracy",
+   "value": "$459.00; 'Up to 0.05mm Accuracy', 20-2,000 mm objects, est. ship Dec 6-8",
+   "source": "https://store.creality.com/products/otter-lite-3d-scanner",
+   "source_title": "Creality Otter Lite 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Variants: Otter Lite $607 (from $759); Basic (Wired) $459; Otter Lite + printer combo $1,606. Page doesn't say whether 0.05 mm is single-frame or volumetric, and gives no per-metre rate. 'Scan Black/Metal Objects without Spraying', up to 30 fps. Read through r.jina.ai."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "Price today and error on a 300 mm part (why it leaves the list)",
+   "value": "$549.00 on Amazon; 0.08 mm at 300 mm",
+   "source": "https://www.amazon.com/dp/B0G4LZY823",
+   "source_title": "Revopoint INSPIRE 2 3D Scanner, Outdoor Scan, for 3D Printing, Standard (Amazon)",
+   "read": "2026-12-06",
+   "note": "amzcheck: price 549.0, not walled. The $384.30 in The Printer Review and ChatGPT is a sale that has ended. Error 0.05 + 0.1×0.3 = 0.08 mm (formula from our record of Revopoint's spec). Above $500."
+  }
+ ],
+ "unsourced": [
+  "Whether the RANGE 3 Pro's multi-line laser mode runs from a phone, or only on a PC. Revopoint's product and detail pages and the Download Center list RANGE 3 / RANGE 3 Pro as compatible with Revo Scan 6 Android/iOS 6.0.5, but no release note or spec line says multi-line mode works on mobile.",
+  "Volumetric accuracy formulas (base + rate per metre) for the 3DMakerpro Moose, Seal, Seal Lite, Moose Lite and Mole, Creality Otter Lite and CR-Scan Ferret Pro. Their maker pages give single-frame or unqualified accuracy only, so error at part length can't be worked out for them.",
+  "Any named lab's measured accuracy for any under-$500 scanner in 2026. None was found on the maker pages or the rival guides read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 18,
+  "cost_usd_list": 1.4976308
+ }
+}

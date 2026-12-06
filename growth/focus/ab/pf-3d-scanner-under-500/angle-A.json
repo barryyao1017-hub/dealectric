@@ -1,0 +1,111 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the RANGE 3 Pro has two volumetric formulas. Its laser mode is 0.03 mm + 0.2 mm/m: 0.05 mm on a 100 mm part and 0.23 mm at 1 m. Its infrared VCSEL mode is 0.05 mm + 1 mm/m: 0.15 mm at 100 mm and 1.05 mm at 1 m. The only other length-tied figure under the line is the Otter Lite's 0.05 mm, measured in the lab on a 100 mm sphere pair, which matches the Pro's laser mode at that length. Moose (0.03 mm), Seal (0.01 mm) and Ferret Pro (0.1 mm) publish no test length, so their numbers cannot be placed on the same scale.",
+ "standout": 2,
+ "standout_why": "The Printer Review's under-$500 guide (cited, 2026-11-30) gives only the RANGE 3 Pro's laser formula (0.03 + 0.2 mm/m). It shows the 1 mm/m rate only for the non-Pro RANGE 3. It lists the Otter Lite as '0.05 mm at 100 mm (type not stated)' and does not say this is a 100 mm sphere-pair lab test, which makes it comparable to a volumetric figure at 0.1 m. It does say Seal, Moose and POP 3 Plus publish no volumetric figure. Planet 3DP (cited, 2026-11-22) and 3DPrintPicks (2026-11-02) give no accuracy type and no volumetric formula for any scanner under $500. None of the three works every scanner out at the same part length.",
+ "decides": "This confirms the RANGE 3 Pro as the pick for parts longer than about 100 mm, but only in its laser mode. Once a part is 1 m long its VCSEL mode is 4.5x worse (1.05 vs 0.23 mm). At 100 mm, the Otter Lite Basic at the same $459 is level with it on maker figures (0.05 vs 0.05 mm). Creality also claims 'Scan Black/Metal Objects Without Spraying' for the Otter Lite. Revopoint's RANGE 3 Pro page does not mention black or metal parts at all, so the map's line that the Pro is 'the first under $500 that handles dark and metal parts' needs rewording. Moose and Seal (ours, {after:3dmakerpro-moose-3d-scanner} / {after:3dmakerpro-seal-3d-scanner}) cannot be ranked on volumetric accuracy because their makers state no test length. Seal's 0.01 mm figure wins only the small-object segment (10-300 mm). Moose's maker image caption has metal parts sprayed. All figures are maker lab claims; no named lab measured any of these scanners.",
+ "candidates": [
+  "Revopoint RANGE 3 Pro",
+  "Creality Otter Lite Basic (Wired)",
+  "3DMakerpro Moose",
+  "3DMakerpro Seal",
+  "3DMakerpro Seal Lite",
+  "Creality CR-Scan Ferret Pro",
+  "Revopoint INSPIRE 2 (above the line at $549)"
+ ],
+ "findings": [
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Volumetric accuracy, multi-line laser mode",
+   "value": "0.03 mm + 0.2 mm × L (m): 0.05 mm at 100 mm, 0.09 mm at 300 mm, 0.23 mm at 1 m",
+   "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 & RANGE 3 Pro: Wireless VCSEL & Laser 3D Scanner for Large Objects",
+   "read": "2026-12-06",
+   "note": "Revopoint wording: 'L is the length of the object'. Footnote: 'obtained using a standard test method in a controlled laboratory environment'. The page returned 403 direct and through r.jina.ai, so this was read from the proxy's cached text. Arithmetic: 0.03 + 0.2×0.1 = 0.05; 0.03 + 0.2×0.3 = 0.09; 0.03 + 0.2×1 = 0.23."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Volumetric accuracy, VCSEL (infrared structured light) mode",
+   "value": "0.05 mm + 1 mm × L (m): 0.15 mm at 100 mm, 0.35 mm at 300 mm, 1.05 mm at 1 m",
+   "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 & RANGE 3 Pro: Wireless VCSEL & Laser 3D Scanner for Large Objects",
+   "read": "2026-12-06",
+   "note": "Same formula as the non-Pro RANGE 3. Arithmetic: 0.05 + 1×0.1 = 0.15; 0.05 + 1×0.3 = 0.35; 0.05 + 1×1 = 1.05. The laser rate (0.2 mm/m) is one fifth of the VCSEL rate."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Price and markers",
+   "value": "$459 (Standard); $639 with Revo Design Personal 1-year licence; no sold-out or pre-order notice; laser mode 'markerless scanning in laser line mode' when the surface has texture; box includes 200 markers and a 5,000 mAh battery grip",
+   "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 & RANGE 3 Pro: Wireless VCSEL & Laser 3D Scanner for Large Objects",
+   "read": "2026-12-06",
+   "note": "Read from proxy cached text (403). The page mentions spray for 'transparent or specular surfaces' and says nothing about black or metal parts. Windows minimum is an NVIDIA RTX 3060 8 GB; macOS minimum is M1 Pro/Max/Ultra. Laser mode runs at 80-105 fps on an NVIDIA GPU, 40-60 fps on CPU."
+  },
+  {
+   "product": "Creality Otter Lite",
+   "label": "Accuracy and its test condition",
+   "value": "0.05 mm @ 100 mm, lab-measured on a 100 mm sphere pair; no per-metre rate published",
+   "source": "https://www.creality.com/products/creality-cr-scan-otter-lite-3d-scanner",
+   "source_title": "Creality Otter Lite",
+   "read": "2026-12-06",
+   "note": "Footnote: 'Accuracy is evaluated in laboratory conditions (measurement object is 100mm sphere pair)'. A sphere-pair distance error over 100 mm is closest to a volumetric figure at L = 0.1 m, where it equals the RANGE 3 Pro laser mode (0.05 mm). Light: NIR binocular structured light. Working distance 120-1,200 mm. Objects 20 mm to 2,000 mm. Alignment: marker / geometry / texture. Claims 'Scan Black/Metal Objects Without Spraying'. Read via r.jina.ai."
+  },
+  {
+   "product": "Creality Otter Lite Basic (Wired)",
+   "label": "Price and ship date",
+   "value": "$459; 'Estimated Shipping Date: Dec 6 - Dec 8'",
+   "source": "https://store.creality.com/products/otter-lite-3d-scanner",
+   "source_title": "Otter Lite 3D Scanner - Creality Store",
+   "read": "2026-12-06",
+   "note": "Same page lists Otter Lite (wireless) at $607 (was $759). No sold-out notice. Read via r.jina.ai."
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "label": "Accuracy as the maker states it",
+   "value": "0.03 mm, resolution 0.07 mm; no test length, test object or accuracy type stated",
+   "source": "https://store.3dmakerpro.com/products/moose",
+   "source_title": "3DMakerpro Moose 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Searched the page text for 'single-frame', 'tested by' and a footnote: none tied to the 0.03 mm figure ('single-frame encoded structured light' describes the technology). Light: Blue LED. 15-1,500 mm. 150-400 mm working distance. 10 fps. AI visual tracking, marker-free. Image caption: 'Spray the AESUB Blue Scanning Spray to the metal machine'. Store $419 (compare-at $699). The .js shows the Standard variant available: true, even though the buy box reads 'Sold out' next to Add to cart. storecheck.py returned HTTP 403, so this was read via r.jina.ai."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Accuracy as the maker states it",
+   "value": "0.01 mm, 0.05 mm point spacing; no qualifier or test length; objects 10-300 mm; single capture 100 × 75 mm at 180-280 mm",
+   "source": "https://store.3dmakerpro.com/products/seal",
+   "source_title": "3DMakerpro Seal 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Blue structured light, 10 fps, visual tracking. The page says reflective and transparent surfaces may need spray. The .js shows $419 (compare-at $699), available: true; the Smart Grip add-on is sold out. Read via r.jina.ai (storecheck 403)."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "Accuracy as the maker states it",
+   "value": "0.1 mm; no test length or condition in page text",
+   "source": "https://www.creality.com/products/cr-scan-ferret-pro",
+   "source_title": "CR-Scan Ferret Pro 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Spec table is an image the proxy could not read. Page text: 'For medium to large objects, Ranging from 15cm to 2meter'."
+  },
+  {
+   "product": "general",
+   "label": "Under-$500 rival coverage of accuracy types",
+   "value": "The Printer Review gives volumetric formulas for INSPIRE 2 (0.05 + 0.1 mm/m), RANGE 3 (0.05 + 1 mm/m) and RANGE 3 Pro (0.03 + 0.2 mm/m, laser only); Planet 3DP and 3DPrintPicks give none",
+   "source": "https://theprinterreview.com/buying-guides/best-3d-scanners-under-500",
+   "source_title": "Best 3D Scanners Under $500 (2026): INSPIRE 2, Seal, POP 3 Plus | The Printer Review",
+   "read": "2026-12-06",
+   "note": "Also checked https://planet3dp.com/best-3d-scanners/ and https://3dprintpicks.com/blog/best-3d-scanner-under-500, read 2026-12-06. Neither labels any sub-$500 accuracy figure by type."
+  }
+ ],
+ "unsourced": [
+  "A volumetric accuracy figure or test length for 3DMakerpro Moose and Seal: checked both store pages, Moose's 2024 launch release on newswire.ca and a web search for a 3DMakerpro manual; none states one.",
+  "Ferret Pro accuracy test condition: creality.com puts the spec table in an image the proxy cannot read, and the store.creality.com/creality.com slug cr-scan-ferret-pro-3d-scanner returned 404.",
+  "Whether the RANGE 3 Pro's laser mode runs on a phone or only on a PC/Mac: the Revopoint page ties laser frame rates to NVIDIA GPU/CPU only and does not say.",
+  "A measured (not maker) accuracy for any sub-$500 scanner from a named lab in 2026: none found in the rival pages read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.6671063999999998
+ }
+}
