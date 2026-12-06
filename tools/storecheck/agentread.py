@@ -99,11 +99,11 @@ def parse_results(f: Path) -> list[dict]:
     return []
 
 
-def results(d: Path, slugs: set) -> dict:
+def results(d: Path, slugs: set, sub: str = "agent") -> dict:
     """{slug: the agent's row}; a slug the agent copied with a word added or dropped is mapped back (12-05/06 test)."""
     import difflib
     out = {}
-    for f in sorted((d / "agent").glob("b*-results.md")):
+    for f in sorted((d / sub).glob("b*-results.md")):
         for r in parse_results(f):
             s = r.get("slug") or ""
             if s not in slugs:
@@ -115,8 +115,8 @@ def results(d: Path, slugs: set) -> dict:
 
 # ---------------------------------------------------------------- run
 
-def run_batch(d: Path, name: str, items: list[dict], model: str) -> dict:
-    a = d / "agent"
+def run_batch(d: Path, name: str, items: list[dict], model: str, sub: str = "agent") -> dict:
+    a = d / sub
     lst, out = a / f"{name}.json", a / f"{name}-results.md"
     lst.write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
     exe = E.claude_cli()

@@ -328,6 +328,13 @@ def main() -> int:
         print(f"Audit: {_audit.summary(7)}")
     except Exception as e:
         print(f"Audit: not read ({e})")
+    try:   # the store check's reader audit (tools/storecheck/readaudit.py, since 2026-12-06): Fable re-reads a sample of Haiku's reads
+        _rspec = _ilu.spec_from_file_location("sc_readaudit", Path(__file__).resolve().parent / "storecheck" / "readaudit.py")
+        _raudit = _ilu.module_from_spec(_rspec)
+        _rspec.loader.exec_module(_raudit)
+        print(f"Reader audit: {_raudit.summary(7)}")
+    except Exception as e:
+        print(f"Reader audit: not read ({e})")
     try:   # the page flow's own lines (growth/pageflow/README.md, DLC-369): last run, queue, how its pages read, retire states
         import importlib.util   # loaded by path: "run" is too common a module name to import by name
         _spec = importlib.util.spec_from_file_location("pageflow_run", Path(__file__).resolve().parent / "pageflow" / "run.py")

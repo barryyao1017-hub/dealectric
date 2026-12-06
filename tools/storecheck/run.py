@@ -7,7 +7,7 @@ the Claude scheduled task dealectric-daily-store-check: the scripts only read th
 answered; the agent that runs them decides what the answers mean, retries what failed, retires codes, has every
 affected page reread, and publishes once.
 
-    python3.12 tools/storecheck/run.py check    [--brands A,B] [--slugs a,b] [--skip reads,agents,cart,code_audit,amazon,kits,links] [--tabs 3] [--agents 10]
+    python3.12 tools/storecheck/run.py check    [--brands A,B] [--slugs a,b] [--skip reads,agents,read_audit,cart,code_audit,amazon,kits,links] [--tabs 3] [--agents 10]
         Read every product in Agent Chrome tabs (stock, ship date, price, where the link lands), then cart-test the
         codes in the order of tools/storecheck/plan.py, Amazon prices alongside, then the kit carts and the link
         check. Store products (not Amazon) are also read by Haiku agents (tools/storecheck/agentread.py, Barry 12-06),
@@ -317,12 +317,29 @@ def cmd_check(argv: list[str]) -> int:
         d.state["steps"]["agents"] = {"rc": agents.returncode, "line": (lines or [""])[-1][:300], "at": time.strftime("%H:%M")}
         d.save()
         log(f"agent reads: {d.state['steps']['agents']['line']}")
+    raud = None
+    if agents is not None and "read_audit" not in skip and AR.load_status(d.day):
+        # Barry 12-06: Fable agents re-read, blind, a random sample of Haiku's reads, half changed, half unchanged.
+        ra = f"{sys.executable} tools/storecheck/readaudit.py"
+        raud = subprocess.Popen(["sh", "-c", f"{ra} sample --day {d.day} && {ra} run --day {d.day} && {ra} compare --day {d.day}"],
+                                cwd=ROOT, stdout=(d.stock_dir / "readaudit.log").open("a"), stderr=subprocess.STDOUT, text=True)
+        log("reader audit started (Fable re-reads a sample of Haiku's reads)")
     if "kits" not in skip and not d.state.get("selection"):
         do_kits(d)
     if "links" not in skip:
         do_links(d)
         if not d.state.get("selection"):
             do_rowlinks(d)
+    if raud is not None:
+        try:
+            raud.wait(timeout=90 * 60)
+        except subprocess.TimeoutExpired:
+            raud.kill()
+        outp = (d.stock_dir / "readaudit.log").read_text() if (d.stock_dir / "readaudit.log").exists() else ""
+        line = next((l for l in reversed(outp.splitlines()) if l.startswith("reader audit (Fable")), None)
+        d.state["steps"]["read_audit"] = {"rc": raud.returncode, "line": line or (outp.strip().splitlines() or ["no output"])[-1][:300]}
+        d.save()
+        log(f"reader audit: {d.state['steps']['read_audit']['line']}")
     d.state["checked"] = time.strftime("%Y-%m-%d %H:%M")
     d.save()
     print(status_text(d), flush=True)
@@ -369,6 +386,9 @@ def status_text(d: Day) -> str:
         L.append("  CONTROL CODE ACCEPTED (this store's answers prove nothing today and are dropped): " + ", ".join(v["bad_stores"]))
     ag = st.get("agents")
     L.append(f"Agent reads (store products, Haiku): {ag.get('line')}" if ag else "Agent reads: not run.")
+    ra = st.get("read_audit")
+    if ra:
+        L.append(f"Reader audit: {ra.get('line')} (findings: growth/stock/{d.day}/readaudit/findings.json; set each cause, then `readaudit.py close`)")
     ca = st.get("code_audit")
     if ca:
         L.append(f"Code audit: {ca.get('signals', '')} {ca.get('apply', '')}".strip())

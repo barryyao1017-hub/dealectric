@@ -64,8 +64,19 @@ Amazon products on weekends.
 **Trial** until 2026-12-08: settle uses the agents' answers; `agentread.py diff` lists where they disagree with the
 script reader and the run's agent reads up to 10 of them itself and reports right / wrong / unclear.
 
+**Reader audit** (`tools/storecheck/readaudit.py`, Barry 12-06): are the Haiku readers right? Once the agents' reads
+are merged, a random sample of them (seeded by the day) is read again, blind, by Fable 5.2 agents on the same brief,
+each in its own browser context: 10 products whose Haiku answer would change the record (stock, price, ship date, list
+price, automatic discount, a page that no longer sells the item), which catches invented changes, and 10 whose answer
+matches the record, which catches missed changes. The Fable agents are not told the stratum or Haiku's answer.
+`compare` lists every field where the two disagree; the run's agent re-reads the store for each and sets its cause
+(`haiku`, `fable`, `drift`, `unclear`); `close` puts Fable's answer into agent-status.json for every `haiku` finding,
+so settle writes the right fact, and logs the day to `readaudit-log.jsonl`. `summary` (also in the daily update) gives
+the 7-day share of fields Haiku got wrong per stratum. Test 12-06: 4 products, 20 fields, no disagreement, 2.5 min,
+about $0.54 per product at Fable's list price. The page-level blind audit (step 9c, "Daily audit") still runs too.
+
 **Code audit** (`tools/storecheck/codeaudit.py`, brief `code-audit-brief.md`). After the cart checks, a pair goes to an
-auditor (a Haiku 5.5 agent in its own browser context) when its answer shows a sign of doubt:
+auditor (a Fable 5.2 agent in its own browser context; Barry 12-06: the auditor is Fable, the readers Haiku) when its answer shows a sign of doubt:
 
 | Signal | Why (the case it would have caught) |
 |---|---|

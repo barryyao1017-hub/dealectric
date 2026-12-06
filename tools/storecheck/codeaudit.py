@@ -1,6 +1,6 @@
 #!/usr/bin/env python3.12
 """Code cart audit (Barry, 2026-12-06): the cart-test script's answer goes to an auditor agent when it shows a sign of
-doubt. The auditor (a Haiku 5.5 agent on growth/storecheck/code-audit-brief.md, in its own browser context of the Agent
+doubt. The auditor (a Fable 5.2 agent, Barry 12-06, on growth/storecheck/code-audit-brief.md, in its own browser context of the Agent
 Chrome) tests the pair again the way a shopper would and its answer is recorded as the pair's newest row, so `settle`
 counts it.
 
@@ -41,6 +41,8 @@ import codesweep as C  # noqa: E402
 import plan as P  # noqa: E402
 import codes as KC  # noqa: E402
 import agentread as AR  # noqa: E402
+
+MODEL = "claude-fable-5-2"   # Barry 12-06: the auditor is Fable; the readers stay Haiku (agentread.MODEL)
 
 BRIEF = ROOT / "growth" / "storecheck" / "code-audit-brief.md"
 KIT = re.compile(r"\bkit\b|bundle|combo|\s\+\s", re.I)
@@ -243,9 +245,9 @@ def cmd_run(argv: list[str]) -> int:
         groups.append(cur)
     start = len(list(d.glob("a[0-9][0-9][0-9].json")))
     batches = [(f"a{start + i + 1:03d}", g) for i, g in enumerate(groups)]
-    print(f"code audit: {len(todo)} pairs in {len(batches)} batches, {n} {AR.MODEL} auditors at a time", flush=True)
+    print(f"code audit: {len(todo)} pairs in {len(batches)} batches, {n} {MODEL} auditors at a time", flush=True)
     with ThreadPoolExecutor(max_workers=n) as pool:
-        for f in [pool.submit(run_batch, d, name, its, opt(argv, "--model") or AR.MODEL) for name, its in batches]:
+        for f in [pool.submit(run_batch, d, name, its, opt(argv, "--model") or MODEL) for name, its in batches]:
             f.result()
     return 0
 
