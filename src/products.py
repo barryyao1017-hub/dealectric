@@ -9419,6 +9419,22 @@ PRODUCTS = [
  "fit": 'Small to medium objects with some shape or texture, scanned from a phone or computer without placing dots.',
  "caveats": ['$899 is a sale price; the banner says the sale ends Dec 11, after which the regular price is $999.', 'EINSTAR publishes no accuracy figure and no marker-free frame rate.', 'EINSTAR says to follow the final product manual for surface guidance; no named reviewer has tested it yet.']},
 
+{"slug": 'revopoint-miraco-pro',
+ "brand": 'Revopoint',
+ "program": 'awin:revopoint',
+ "category": '3d-scanner',
+ "name": 'Revopoint MIRACO Pro Standalone 3D Scanner, built-in computer, 32 GB RAM, 6-inch 2K AMOLED',
+ "model": 'MIRACO Pro',
+ "url": 'https://www.revopoint3d.com/products/standalone-3d-scanner-miraco?variant=43041893613768',
+ "price": 1999.0,
+ "verified": '2026-12-06',
+ "specs": [('Built-in computer', '32 GB DDR4 (Pro only), 256 GB eMMC, 6-inch 2K AMOLED touchscreen'), ('On the device', 'Fusion, meshing and editing without transferring the project to a PC (Revopoint)'), ('Export with no computer', 'Flash drive in the USB-C port (USB-A drives through a Type-C adapter): Model Hub > project > Share > Your Flashdrive (Revopoint support)'), ('Light source', 'Class 1 infrared'), ('Single-frame accuracy', 'Up to 0.05 mm (maker); no volumetric figure published'), ('Object size', '10 × 10 × 10 mm to 4,000 × 4,000 × 4,000 mm; working distance 100–1,000 mm'), ('Battery', '5,000 mAh built in, up to 2 hours of continuous scanning (maker)'), ('Weight', '750 g'), ('Export formats', 'PLY, OBJ, STL, ASC, 3MF, GLTF, FBX (spec sheet)')],
+ "warranty": 'Revopoint lists a 1-year warranty on its scanners; confirm on the product page before buying.',
+ "returns": '30 calendar days from receipt if new/unused, or 30 days for a manufacturing defect (Revopoint refund policy, read 2026-12-06)',
+ "summary": 'An all-in-one infrared 3D scanner with a built-in computer and screen. It scans, fuses, meshes and edits on the device, and Revopoint documents saving a project straight to a flash drive with no computer.',
+ "fit": 'Shoppers who have no computer at all and want a finished model file off the scanner, or who scan away from a desk.',
+ "caveats": ["Revopoint publishes only single-frame accuracy (up to 0.05 mm) and no volumetric figure, so error over a long part can't be worked out.", "Revopoint's flash-drive tutorial exports a 'Project' and names no file format.", 'The 16 GB base MIRACO ($1,499) on the same listing is sold out (store .js, 2026-12-06). The Pro variant is in stock.', "Battery runtime is the maker's figure. No named reviewer has published a timed runtime for the Pro.", 'The refund policy page gives no warranty length; it links to a separate warranty page.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
