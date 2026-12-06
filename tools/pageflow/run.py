@@ -162,8 +162,8 @@ def build(run: str, pages: int, cluster: str | None, publish: bool) -> dict:
     starved: set = set()
     if publish and any(q["ptype"] == "product" for q in qs):   # new records first, so the pages researched next can use them
         step("products", run, timeout=3 * 3600)
-    if publish:
-        step("fresh", run, timeout=2 * 3600)   # our own prices and stock, re-read before any page is researched
+    # Barry 12-06: no store re-read here. The daily store check read every record this morning (the page flow only
+    # runs on a day it published), and new records were read by the page research minutes ago.
     if compare:
         wait_for_sweep()
         rc_chats, _ = step("chats", run, timeout=3 * 3600)
@@ -326,7 +326,23 @@ def next_run(date: str) -> str:
     return f"{date}-pf-{n:02d}"
 
 
+def store_check_published(date: str) -> str | None:
+    """Barry 12-06: the page flow runs only on a day the daily store check finished and published, since pages are
+    built from the product records it refreshes. Returns None when it did, else why not."""
+    subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, capture_output=True)
+    # the publish step's own commit; its state.json "published" stamp is written after the push and never reaches main
+    r = subprocess.run(["git", "log", "-1", "--format=%h %ci", "--fixed-strings", f"--grep=store check: daily run {date}", "origin/main"],
+                       cwd=ROOT, capture_output=True, text=True)
+    if r.stdout.strip():
+        return None
+    return f"no \"store check: daily run {date}\" commit on main (it failed, is still running, or did not run)"
+
+
 def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batch: int, cap: int, until: str | None, model: str | None) -> int:
+    why = store_check_published(C.today())
+    if why:
+        say(f"page flow not run: {why}. Pages are built from the records the store check refreshes; nothing started.")
+        return 4
     lock = take_lock()
     if lock is None:
         say("another routine run holds the lock: nothing started")

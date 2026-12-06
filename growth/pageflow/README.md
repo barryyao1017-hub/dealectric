@@ -62,11 +62,14 @@ and new clusters (`tier` in `clusters.json`).
 
 ## One run (`run.py daily`)
 
+Only on a day the daily store check published (Barry 12-06): `daily` first looks for the "store check: daily run
+<today>" commit on main and, without it, starts nothing and exits 4. Pages are built from the product records the
+store check refreshed that morning, so the flow no longer re-reads our products itself.
+
     sense    ledger -> ask (when the choices are 30+ days old) -> map for the cluster that is due -> gates -> queue ->
              queued lines checked again against today's pages (a page published since covers its line)
     build    every queued line, best score first, in batches of six; each batch is its own run <date>-pf-<nn>:
-             plan -> product records (one researched record per product line) -> re-read of our own products on
-             their stores (tools/upkeep: records and every page that mentions a changed one) -> 2 plain ChatGPT chats
+             plan -> product records (one researched record per product line) -> 2 plain ChatGPT chats
              per question -> harvest -> openness gate -> research (six angle agents, compose, verify: tools/abpage.py)
              -> Amazon links -> apply (validation, pick check, fastloop check, build, local commit) -> close (results
              back to the queue and the map) -> publish (merge main, rebuild, push, Worker deploy when the link map
