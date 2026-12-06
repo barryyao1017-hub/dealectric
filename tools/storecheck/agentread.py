@@ -229,9 +229,19 @@ def to_status(r: dict) -> dict:
         x.update(ships_text=r.get("ships_text"), ships_date=r.get("ships_date"), waiting_item=wi)
         if x["ships_date"]:
             try:
-                dt.date.fromisoformat(x["ships_date"])
+                sd = dt.date.fromisoformat(x["ships_date"])
             except ValueError:
-                x["ships_date"] = None
+                x["ships_date"] = sd = None
+            # 12-06: a yearless month-day already past ("Cable ships late Nov", "ship around June 26", read in
+            # December) came back as late Nov 2027 / Jun 26, 2027. A date over 180 days out whose year the store
+            # never printed is a stale notice, not next year's: record it as a passed date.
+            seen = f"{r.get('ships_text') or ''} {json.dumps(r.get('ship_words') or [])}"
+            try:
+                read = dt.date.fromisoformat(str(r.get("read_at") or "")[:10])
+            except ValueError:
+                read = dt.date.today()
+            if sd and (sd - read).days > 180 and str(sd.year) not in seen:
+                x.update(ships_date=None, ships_text="date passed, none given")
     if usd:
         x["list_price"] = money(r.get("list_price"))
         lp = x["list_price"]
