@@ -1,0 +1,172 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got says that, among scanners that publish a volumetric accuracy and are rated past 1 m, the Creality Raptor Pro costs $1,349 today and ships Dec 6-8 with the same 0.02 mm + 0.08 mm/m formula (0.18 mm on a 2 m part) as the $1,619 Raptor Pro Max, or that ChatGPT's 'full vehicle' pick, the EinScan Rigil ($4,999), is a pre-order that ships 30 days after purchase.",
+ "standout": 2,
+ "standout_why": "theprinterreview.com/buying-guides/best-3d-scanners-for-car-parts (cited, prices checked 2026-11-30) gives both Raptors the 0.02 + 0.08 mm/m formula and works out 0.180 mm at 2 m. But it prices the Raptor Pro at $1,274, a past sale that no longer holds, and it does not price the full Rigil. firstprintcheck.com (cited) has the Raptor Pro at $1,349 with its 4 m range but leaves out the Raptor Pro Max, Rigil and RaptorX. 3dprinting.com (cited, 2026-03-09) has the Rigil at $4,999 but no ship timing, and it lists the RaptorX at $3,599 with no volumetric figure. None of the three says the Rigil and the Toucan are pre-orders. None says the RaptorX is gone from Creality's US store (the US URL returns 404) and sells at B&H for $2,629.",
+ "decides": "This confirms the Creality Raptor family as the pick for parts over 1 m at a known price. The Raptor Pro Max wins on how it works: Creality's wiki gives it a 480 × 330 mm field at 550 mm in 42-line cross-laser mode, and The Printer Review says it can scan without markers, but only wired to a PC. Our Raptor Pro ties it on the published error at any part length and costs $270 less, so it honestly wins the budget slot. That gives us a linked row in the top two. For lower error per metre, the next model shipping today is the RaptorX at B&H for $2,629 (0.14 mm at 2 m). The MIRACO Plus ($2,199, 0.12 mm at 2 m) has a lower figure, but one cited page (firstprintcheck) rules it out because Revopoint says dark or reflective surfaces need spray. The Rigil should lose its 'full vehicle' slot to the RaptorX or Raptor Pro Max because of its 30-day ship time. EINSTAR 2 and Rockit have the widest infrared field (1,170 × 1,385 mm, about 10 times the Pro Max's cross-laser field), but they publish no volumetric accuracy. They fit as the wide-field infrared choice, not the accuracy pick.",
+ "candidates": [
+  "Creality Raptor Pro Max",
+  "Creality Raptor Pro",
+  "Creality RaptorX",
+  "EINSTAR 2",
+  "EINSTAR Rockit",
+  "EINSTAR VEGA",
+  "Shining 3D EinScan Rigil",
+  "Shining 3D EinScan Trak",
+  "Revopoint MIRACO Plus",
+  "Revopoint MIRACO",
+  "3DMakerpro Toucan",
+  "Revopoint MetroY",
+  "Revopoint MetroX Pro",
+  "Revopoint INSPIRE 2",
+  "Creality Pika",
+  "Creality CR-Scan Ferret Pro",
+  "EINSTAR EZ GO"
+ ],
+ "findings": [
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Store price, ship date",
+   "value": "$1,619.00 (compare-at $1,799.00); Raptor Pro Max + Scan Bridge combo $1,799.00; estimated shipping Dec 6 - Dec 8",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 3D Scanner | Creality Store",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader because the store is headless; storecheck.py returned HTTP 404. Partner product (cj:creality) with no record yet. Variant: scanner alone. No pre-order notice on the page."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Volumetric accuracy and field per mode (maker, lab)",
+   "value": "7-line parallel and 42-line cross laser: 0.02 mm + 0.08 mm/m; NIR: 0.075 mm + 0.1 mm/m. Single capture: 42-line 480 × 330 mm at 550 mm; 7-line 386 × 243 mm at 400 mm; NIR 700 × 655 mm at 1,200 mm",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Raptor Pro Max User Manual | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai (a direct fetch returned only the page shell). Creality notes the accuracy is 'evaluated in laboratory conditions'. Worked out as base + rate × metres: laser 0.14 mm at 1.5 m, 0.18 mm at 2 m, 0.26 mm at 3 m; NIR 0.275 mm at 2 m. The wiki gives no maximum object size. Laser alignment modes: Marker, Global Marker, Marker-Free. Windows needs an NVIDIA GPU with at least 6 GB of video memory (RTX 4060 recommended); macOS 12+ on M1 or newer."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Marker-free condition and object size (reviewer)",
+   "value": "Markers optional only when wired to a PC; objects 5 mm to 4 m; laser field 480 × 330 mm at 550 mm",
+   "source": "https://theprinterreview.com/buying-guides/best-3d-scanners-for-car-parts",
+   "source_title": "Best 3D Scanners for Car Parts (2026): Brackets to Body Panels | The Printer Review",
+   "read": "2026-12-06",
+   "note": "Cited rival page, prices checked 2026-11-30. The Creality store page and wiki I opened state neither the wired-only condition nor the 4 m maximum. The RaptorX page states the same wired-only marker-free condition for that model."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Store price, ship date, volumetric accuracy, object size",
+   "value": "$1,349.00 (compare-at $1,999.00); estimated shipping Dec 6 - Dec 8; 0.02 mm + 0.08 mm/m; objects 5 to 4,000 mm",
+   "source": "https://store.creality.com/products/creality-raptor-pro-3d-scanner",
+   "source_title": "Creality Raptor Pro 3D Scanner | Creality Store",
+   "read": "2026-12-06",
+   "note": "Our product (creality-raptor-pro). Same formula as the Pro Max, so 0.18 mm at 2 m and 0.26 mm at 3 m. $270 less than the Pro Max ($1,619 - $1,349). The page gives no field-of-view figure and no marker-free statement. The Pro Max page claims a '40% larger single-frame scanning area' than this model."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "Price and stock (B&H, the retailer ChatGPT showed)",
+   "value": "$2,629.00, In Stock, delivery Mon, Dec 14 (B&H # CRAPTORXSCNR)",
+   "source": "https://www.bhphotovideo.com/c/search?q=creality%20raptorx",
+   "source_title": "B&H search: creality raptorx",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Creality's US store URL (store.creality.com/products/creality-raptorx-3d-scanner) returned 404 the same day. amzcheck search found no RaptorX listing on Amazon."
+  },
+  {
+   "product": "Creality RaptorX",
+   "label": "Volumetric accuracy, object size, marker-free condition (maker)",
+   "value": "Laser 0.02 mm + 0.06 mm/m; laser objects 5 mm to 4,000 mm, NIR 150 to 2,000 mm; marker-free 'Available in wired PC scanning mode'",
+   "source": "https://www.creality.com/products/creality-raptorx-3d-scanner",
+   "source_title": "Creality RaptorX Wireless Hybrid 3D Scanner | Creality Official",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. Works out to 0.11 mm at 1.5 m, 0.14 mm at 2 m and 0.20 mm at 3 m. The page shows no price. Windows needs an NVIDIA GPU (6 GB VRAM minimum); macOS 11.7.7+ on M1/M2/M3."
+  },
+  {
+   "product": "Shining 3D EinScan Rigil",
+   "label": "US store price and dispatch",
+   "value": "$4,999.00 (32GB); $4,699.00 (24GB); 'This product is a pre-order item and will be shipped 30 days after purchase'",
+   "source": "https://us.einstar.com/products/einscan-rigil",
+   "source_title": "EinScan Rigil | The Tri-Mode Laser 3D scanner",
+   "read": "2026-12-06",
+   "note": "storecheck.py product read. ChatGPT chat 1 used its 0.04 mm + 0.06 mm/m formula (0.16 mm at 2 m, the formula as 3dprinting.com prints it). I did not open a Shining 3D page for that formula."
+  },
+  {
+   "product": "Shining 3D EinScan Trak",
+   "label": "US store price",
+   "value": "$6,999.00, available",
+   "source": "https://us.einstar.com/products/einscan-trak",
+   "source_title": "EinScan Trak Wireless Marker-Free Tracking System",
+   "read": "2026-12-06",
+   "note": "Same price as ChatGPT's Walmart card. It is a tracking system used with a separate scanner, so it does not belong in a scanner row on its own."
+  },
+  {
+   "product": "Revopoint MIRACO Plus",
+   "label": "Store price",
+   "value": "$2,199.00 (compare-at $8,079.00), available",
+   "source": "https://www.revopoint3d.com/products/all-in-one-3d-scanner-miracoplus",
+   "source_title": "MIRACO Plus: First Standalone 3D Scanner with Photogrammetric Metrology Capabilities",
+   "read": "2026-12-06",
+   "note": "From storecheck.py search on revopoint3d.com. The cited 3dprinting.com guide gives 0.02 mm + 0.05 mm/m (0.12 mm at 2 m) and a 4 × 4 × 4 m volume. Cited firstprintcheck.com rules it out because Revopoint says dark or reflective surfaces need spray. The base MIRACO is $1,499 on the same store."
+  },
+  {
+   "product": "3DMakerpro Toucan",
+   "label": "Store price, pre-order, field, object size",
+   "value": "Standard $1,199.00 / Premium $1,319.00; page heading reads 'Pre-order' with no ship date; '≤0.03 mm Accuracy' with no volumetric figure; objects 15-4,000 mm; field up to 1,000 × 750 mm",
+   "source": "https://store.3dmakerpro.com/products/toucan",
+   "source_title": "Toucan 3D Scanner | 3DMakerpro",
+   "read": "2026-12-06",
+   "note": "storecheck.py and an r.jina.ai read. Runs standalone. Markers are optional but recommended where features are unclear. With no volumetric figure, its error over a part's length cannot be ranked."
+  },
+  {
+   "product": "Revopoint MetroY",
+   "label": "Why it is left out: maximum scan volume",
+   "value": "Maximum 1 × 1 × 1 m; 0.02 mm + 0.04 mm × L; MetroY $1,319.00, MetroY Pro $1,759.00",
+   "source": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "source_title": "Revopoint MetroY & MetroY Pro: Wireless Blue Laser 3D Scanners for Small to Medium Workpieces",
+   "read": "2026-12-06",
+   "note": "Our product (revopoint-metroy). Maker-rated maximum is 1 m, just short of 'over 1 m', as with the MetroX Pro (The Printer Review: 'stops at 1 m'). The FAQ says laser modes need at least five markers in frame."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Field of view, alignment, accuracy figures published",
+   "value": "Crossed laser 545 × 620 mm; 7-line 355 × 425 mm; IR Rapid 1,170 × 1,385 mm; laser alignment Global Marker / Markers / Features; the spec page lists resolution (laser 0.05-10 mm) but no accuracy or volumetric figure",
+   "source": "https://www.einstar.com/pages/einstar-rockit-specs",
+   "source_title": "EINSTAR Rockit Specs | EINSTAR",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The IR field (1.62 m²) is about 10 times the Raptor Pro Max's 42-line field (0.158 m²) and 3.5 times its NIR field (0.459 m²). Our record (einstar-rockit) has the store price. macOS Tahoe 26.2 or later; Windows needs an RTX 3060 Laptop GPU and 32 GB RAM."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Store price",
+   "value": "$899.00 (compare-at $999.00); + Turntable $984.00",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EZ GO | EINSTAR",
+   "read": "2026-12-06",
+   "note": "storecheck.py read. The maker pitches it for 'creators, makers, and educators'. I found no maximum object size, so it does not meet the over-1 m line on the maker's own figures."
+  },
+  {
+   "product": "general",
+   "label": "Which cited rivals compute error at part length",
+   "value": "The Printer Review computes 0.180 mm at 2 m for Raptor Pro and Pro Max; 3DPrinting.com and FirstPrintCheck give formulas but no worked figure",
+   "source": "https://3dprinting.com/scanners/best-3d-scanners-for-large-objects/",
+   "source_title": "Best 3D Scanners for Large Objects 2026 | 3DPrinting.com",
+   "read": "2026-12-06",
+   "note": "Compared against the three cited pages. All accuracy figures are maker lab numbers. The Printer Review says it did not test hands-on, and none of the pages I opened carries a measured volumetric figure."
+  }
+ ],
+ "unsourced": [
+  "EINSTAR 2 and EINSTAR Rockit volumetric accuracy: the Rockit spec page gives resolution only, and ChatGPT and The Printer Review also list it as not published.",
+  "Raptor Pro single-frame field of view: the Creality wiki manual URL for the Raptor Pro returned 404 and the store page gives no field.",
+  "Raptor Pro Max maximum object size and wired-only marker-free condition on a Creality page: the store page and wiki state neither. Sourced only to The Printer Review.",
+  "RaptorX price on Creality's US store: the product URL returned 404. Only B&H was priced.",
+  "Shining 3D's own page for the EinScan Rigil volumetric formula: not opened. The 0.04 + 0.06 mm/m figure comes from 3dprinting.com and ChatGPT.",
+  "3DMakerpro Toucan volumetric accuracy and pre-order ship date: the page gives neither.",
+  "Revopoint MIRACO Plus volumetric formula on Revopoint's own page: not opened. Taken from 3dprinting.com.",
+  "Creality Pika volumetric accuracy, needed to rank it against the 2 m class: not in our record and not looked up.",
+  "Creaform HandySCAN MAX/BLACK prices: quote-only, so there is no store price to read.",
+  "Any named lab's measured volumetric error for these scanners in 2026: none found on the pages read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.5015909
+ }
+}

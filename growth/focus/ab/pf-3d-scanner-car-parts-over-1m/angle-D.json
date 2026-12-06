@@ -1,0 +1,108 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Creality Raptor Pro Max's wide NIR mode (700 × 655 mm frame) can only align by geometry or texture and cannot use markers. On a smooth panel over 1 m, its only marker-tracked modes are the blue-laser modes, with a frame of at most 480 × 330 mm and markers every 60–100 mm. The EINSTAR 2 and Rockit IR Rapid mode accepts markers and global markers across a 1,170 × 1,385 mm frame.",
+ "standout": 2,
+ "standout_why": "I compared against theprinterreview.com's car-parts guide (cited) and its 'How to 3D Scan a Car' guide (top result), firstprintcheck.com (cited) and 3dprinting.com's large-objects guide (cited). All of them already say that smooth body panels need markers and that error grows with length. 3DPrinting covers drift and theprinterreview covers RAM (Rockit 64 GB, Raptor 32 GB). theprinterreview's car guide even recommends scanning 'in a long-range infrared mode, with markers scattered on the paint'. But it gives no marker rule for the Raptor Pro Max NIR mode and does not say which infrared scanners take markers. firstprintcheck lists the EINSTAR 2 IR alignment modes, but only the older CR-Scan Raptor's blue-laser 'Marker' mode. No page states that the Raptor Pro Max NIR mode has no marker alignment. None gives Creality's 60–100 mm cross-line marker spacing or its four-markers-in-view rule.",
+ "decides": "It confirms the Raptor Pro Max as the pick when you need a dimensional figure over the full length: its blue-laser modes with markers are the only rows with a published volumetric rate, 0.02 mm + 0.08 mm/m. But on a smooth or black bumper or hood, that means placing markers at 60–100 mm spacing and scanning in a frame of 480 × 330 mm or smaller. The fast 700 × 655 mm NIR mode can't take markers, so it is the wrong tool for featureless paint. The EINSTAR 2 ({after:einstar-2}) and Rockit ({after:einstar-rockit}) win the coverage segment for large smooth panels: their 1,170 × 1,385 mm infrared frame can be locked to markers or a reusable global-marker file. The trade-off is that EINSTAR publishes no accuracy or volumetric figure, and its resolution is 0.2 mm. Both are rows we link, so the page can honestly split 'dimensional reverse engineering' (Raptor Pro Max) from 'fast whole-panel capture on smooth paint' (EINSTAR 2, or Rockit for laser markerless on featured parts).",
+ "candidates": [
+  "Creality Raptor Pro Max",
+  "EINSTAR 2",
+  "EINSTAR Rockit",
+  "Creality Raptor Pro"
+ ],
+ "findings": [
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Alignment modes per scan mode",
+   "value": "Blue parallel (7 lines) and blue cross (42 lines): Marker / Global Marker / Marker-Free. NIR: Geometry / Texture (no marker option)",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Raptor Pro Max User Manual | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader proxy because direct fetch returns an empty shell. The manual also says that for large objects you select cross-line mode and 'you need to stick the markers on the surface of the object for high-speed scanning.'"
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Single-capture frame per mode",
+   "value": "Cross blue laser: 480 × 330 mm at 550 mm (working distance 200–550 mm). Parallel blue laser: 386 × 243 mm at 400 mm. NIR: 700 × 655 mm at 1,200 mm (working distance 170–1,200 mm)",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Raptor Pro Max User Manual | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "The largest frame that can be tracked with markers is 480 × 330 mm (cross line)."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Volumetric accuracy per mode",
+   "value": "Blue parallel and cross: 0.02 mm + 0.08 mm/m. NIR: 0.075 mm + 0.1 mm/m",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Raptor Pro Max User Manual | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Maker lab figures; the only condition stated is 'Accuracy is evaluated in laboratory conditions.' Arithmetic at 1.5 m: blue 0.02 + 0.08 × 1.5 = 0.14 mm; NIR 0.075 + 0.1 × 1.5 = 0.225 mm. Not independently measured."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Store price and dispatch",
+   "value": "$1,619.00 (marked down from $1,799.00), 'Estimated Shipping Date: Dec 6 - Dec 8'",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max | Creality Store",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy. The page states 'volumetric accuracy of 0.02 mm + 0.08 mm/m' with no conditions."
+  },
+  {
+   "product": "general (Creality Raptor series)",
+   "label": "Marker spacing and markers in view",
+   "value": "Cross-line mode: markers 60–100 mm apart. Parallel-line mode: 20–50 mm apart. At least 4 markers visible in the CrealityScan view; adjacent frames 'must share at least four common points'",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/marker",
+   "source_title": "Marker tutorial | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Creality also says markers go on flat or large curved surfaces in an irregular pattern, not on edges. Our arithmetic, assuming even spacing on one 1.5 × 0.6 m bumper face (0.9 m²): about 90 markers at 100 mm spacing and about 250 at 60 mm spacing."
+  },
+  {
+   "product": "general (Creality blue-laser markerless)",
+   "label": "Markerless conditions",
+   "value": "USB wired connection only, firmware v1.5.7+ and CrealityScan v4.3.2+. For 'objects with strong texture features'; performs poorly on highly reflective, black or light-absorbing, glazed and metal surfaces. Max 30 fps (stable 23–28 fps) in marker-free mode",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue laser markerless scanning | Creality Wiki",
+   "read": "2026-12-06",
+   "note": "The page lists Raptor, Raptor Pro, RaptorX, Sermoon and Pika. The Raptor Pro Max is not named here, but its manual lists Marker-Free for its blue modes. The low-texture exclusions cover black plastic trim and bare metal car parts."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Alignment modes and frame per mode",
+   "value": "Laser HD: Global Marker / Markers, max FOV 490 × 580 mm. IR Rapid: Global Marker / Markers / Features / Texture / Hybrid, max FOV 1,170 × 1,385 mm, working distance 160–1,400 mm, resolution 0.2–10 mm",
+   "source": "https://www.einstar.com/pages/einstar-2-specs",
+   "source_title": "EINSTAR 2 Specs | EINSTAR",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy. No accuracy or volumetric accuracy is listed. PC: RTX 3060 Laptop, 6 GB VRAM, 32 GB RAM minimum / 64 GB recommended; macOS Tahoe 26.2."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Alignment modes and frame per mode",
+   "value": "Laser HD: Global Marker / Markers / Features; crossed laser (19 + 19) FOV 545 × 620 mm, parallel (7) 355 × 425 mm. IR Rapid: Global Marker / Markers / Features / Texture / Hybrid, FOV 1,170 × 1,385 mm",
+   "source": "https://www.einstar.com/pages/einstar-rockit-specs",
+   "source_title": "EINSTAR Rockit Specs | EINSTAR",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy. No accuracy or volumetric accuracy is listed. 64 GB RAM recommended, 32 GB minimum."
+  },
+  {
+   "product": "general (EINSTAR software)",
+   "label": "Global markers workflow for medium and large objects",
+   "value": "Scan 1 captures only the markers with the projector off; markers are optimised and saved as a .P3 file; scan 2 captures the object. 'Using global markers alignment will increase the accuracy in general'",
+   "source": "https://support.einstar.com/support/solutions/articles/60000824238-einstar-global-markers",
+   "source_title": "Einstar - Global Markers | EINSTAR Support",
+   "read": "2026-12-06",
+   "note": "The article names the Object mode option 'Medium and large objects - Global Markers'. It gives no spacing or count guidance."
+  }
+ ],
+ "unsourced": [
+  "A volumetric accuracy figure for EINSTAR 2 or Rockit in any mode: checked the EINSTAR 2 and Rockit spec pages and rival guides; Shining 3D publishes none.",
+  "Whether Creality's 0.02 + 0.08 mm/m figure was measured with markers, global markers or marker-free: the Raptor Pro Max manual and store page give only 'laboratory conditions'.",
+  "EINSTAR's marker spacing for handheld IR Rapid or Laser HD on large objects: the Global Markers article gives none. The 6–10 cm figure in a search snippet comes from an accessory-kit page about magnetic marker balls, which I did not open.",
+  "A named reviewer's measured error over a 1 m+ part for any of these scanners: none found in the rival pages; all figures are maker ratings."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 19,
+  "cost_usd_list": 1.4328422
+ }
+}
