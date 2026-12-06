@@ -1,0 +1,150 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that Creality's own marker-free laser guide covers the CR-Scan Raptor and Raptor Pro as well as Pika (firmware v1.5.7+, USB only), and that it limits every Creality marker-free laser scan to a resolution of 0.2 mm or coarser and 30 fps, and rules out black, metal, glazed and small parts.",
+ "standout": 2,
+ "standout_why": "I compared against the two cited Printer Review pages. The markers guide (3d-scanning-markers) and the best-handheld guide both state the wired-PC condition for Pika and Raptor Pro Max, and the Rockit's feature-rich and 64 GB conditions. Neither mentions frame rate, resolution or firmware in marker-free mode: the handheld guide says outright 'no marker-free-specific resolution, point-distance or frame-rate cap for any scanner'. Neither says Creality's guide excludes black and metal. Both say the CR-Scan Raptor and Raptor Pro have no marker-free laser mode ('Required in laser mode'), but Creality's wiki lists both with firmware v1.5.7+. ChatGPT's answer lists 'MetroX Pro: structured light, markerless' and correctly notes that its laser modes need markers, so that part is already covered.",
+ "decides": "The finding confirms the EINSTAR Rockit and EZ GO ahead of Creality for detail work. Creality's marker-free laser drops Pika from its 110 fps headline to 30 fps and drops the Raptor from 0.02 mm point distance to 0.2 mm or coarser, so it fits coarse scans of mid-size, non-black, non-metal parts with the scanner wired to a PC. Pika ({after:creality-pika-3d-scanner}) stays the budget entry on those terms. The finding also adds two of our linked rows to the 'has it' list: the CR-Scan Raptor (parallel lines) and Raptor Pro (cross lines). Both carry the same caps and have firmware and USB conditions. The Revopoint Trackit SR ($3,699) is the only row whose marker-free tracking doesn't depend on the part's features, because an optical tracker follows the scanner instead. The EINSTAR 2 (ours) and Revopoint MetroX/MetroY laser modes need markers and should be named once as the scanners shoppers wrongly assume have the feature. EINSTAR publishes no marker-free frame rate or resolution for the Rockit or EZ GO, so the page can't claim they avoid Creality's 0.2 mm limit. It can only say EINSTAR states none.",
+ "candidates": [
+  "Revopoint Trackit SR",
+  "EINSTAR Rockit",
+  "EINSTAR EZ GO",
+  "Creality Raptor Pro Max",
+  "Creality Pika",
+  "Creality CR-Scan Raptor",
+  "Creality Raptor Pro",
+  "3DMakerpro Toucan",
+  "Revopoint MetroX Pro"
+ ],
+ "findings": [
+  {
+   "product": "general (Creality Raptor, Raptor Pro, RaptorX, Sermoon P1/S1/X1, Pika)",
+   "label": "Creality marker-free blue laser: models covered and firmware needed",
+   "value": "Raptor series firmware v1.5.7+ with CrealityScan v4.3.2+; Pika CrealityScan v4.3.0+; Sermoon S1 fw v1.1.2+, P1 fw v1.0.47+, X1 fw v1.1.5+",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue Laser Marker-free Scanning Instructions (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai because a direct fetch returns an empty page. The page is undated. It doesn't name the Raptor Pro Max."
+  },
+  {
+   "product": "general (Creality marker-free blue laser)",
+   "label": "Connection, frame rate and resolution in marker-free mode",
+   "value": "USB wired only; 30 fps max (23-28 fps stable); real-time and fusion resolution 0.2 mm or coarser",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue Laser Marker-free Scanning Instructions (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "Quote: 'Currently supported with a USB wired connection.' For finer resolution the page tells users to switch to 'with marker' mode. Arithmetic: against Pika's 110 fps PC headline, 30 fps is 27%. Against the Raptor's 0.02 mm minimum point distance (our record, Creality manual), 0.2 mm is 10 times coarser."
+  },
+  {
+   "product": "general (Creality marker-free blue laser)",
+   "label": "Which laser lines run marker-free",
+   "value": "Raptor: parallel lines only; Raptor Pro and RaptorX: cross lines only; Sermoon: cross lines only; Pika: parallel lines only",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue Laser Marker-free Scanning Instructions (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "This is the 'how each row has it' column for the Creality rows."
+  },
+  {
+   "product": "general (Creality marker-free blue laser)",
+   "label": "Surfaces and objects Creality says marker-free mode does not suit",
+   "value": "Low-texture, mirror-like, black or light-absorbing, glazed or slightly reflective surfaces, metals; 'Not suitable for small objects'",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue Laser Marker-free Scanning Instructions (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "The Printer Review's handheld guide says the Raptor Pro 'scans black and metal without spray'. That claim is about scanning in general. Creality excludes black and metal parts from marker-free mode specifically."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Marker-free condition",
+   "value": "Marker-free on blue parallel (7) and cross (42) lines, 'For suitable objects', '*Available in wired PC scanning mode'",
+   "source": "https://www.creality.com/products/creality-raptor-pro-max",
+   "source_title": "Creality Raptor Pro Max (creality.com)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The wiki user manual (https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual) lists 'Marker/Global Marker/Marker-Free' for both blue modes and 'Geometry/Texture' for NIR. It gives volumetric accuracy of 0.02 mm + 0.08 mm/m under 'laboratory conditions' and a 60 fps headline. The marker-free wiki doesn't name the Pro Max, so whether its 0.2 mm and 30 fps limits apply to the Pro Max is unstated."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Price, store",
+   "value": "$1,619 (compare-at $1,799); Raptor Pro Max + Scan Bridge combo $1,799; ships Dec 6-8",
+   "source": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
+   "source_title": "Creality Raptor Pro Max 3D Scanner (Creality store)",
+   "read": "2026-12-06",
+   "note": "The store page carries no marker-free text or footnote."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Marker-free condition (store wording)",
+   "value": "'For many everyday objects, Pika supports laser marker-free scanning'; 'certain featureless, reflective, or complex objects' may still need markers",
+   "source": "https://store.creality.com/products/creality-pika-3d-scanner",
+   "source_title": "Creality Pika 3D Scanner (Creality store)",
+   "read": "2026-12-06",
+   "note": "The page lists $629 (compare-at $699), shipping Dec 6-8. The caption 'Marker-free laser scanning*' has an asterisk with no matching footnote on the page. The USB-only, 30 fps, 0.2 mm and parallel-lines-only conditions come from the wiki above."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Marker-free modes and price",
+   "value": "Marker-free in laser (15+15 crossed lines, single line) and infrared; laser alignment Marker/Feature/Hybrid/Global Markers, IR adds Texture; $899 sale (regular $999), banner 'Ends Dec 11'; 'In stock! Ship within 1-2 business days'",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EINSTAR EZ GO (einstar.com)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. No accuracy figure: 'Resolution describes sampling detail and should not be read as an accuracy specification.' Laser resolution is 0.05-10 mm with no marker-free floor stated. Connects over Wi-Fi 6 or USB-C. The page doesn't say marker-free mode needs a wired connection."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Marker-free condition",
+   "value": "'Skip the markers — scan feature-rich objects effortlessly'; recommended system memory 64 GB or more; 'Up to 90 fps with marker alignment' (no marker-free fps given); $1,519 (regular $1,899)",
+   "source": "https://www.einstar.com/products/einstar-rockit",
+   "source_title": "EINSTAR Rockit (einstar.com)",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai. The specs page (https://www.einstar.com/pages/einstar-rockit-specs, read 2026-12-06) lists Laser HD alignment as 'Global Marker/Markers/Features' and gives laser resolution as 0.05-10 mm. It publishes no accuracy or fps figure."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Laser mode alignment (shoppers may assume marker-free)",
+   "value": "Laser HD: 'Global Marker/Markers' only; IR Rapid: Global Marker/Markers/Features/Texture/Hybrid",
+   "source": "https://www.einstar.com/pages/einstar-2-specs",
+   "source_title": "EINSTAR 2 Specs (einstar.com)",
+   "read": "2026-12-06",
+   "note": "Our linked EINSTAR 2 is marker-free only in infrared, not in laser. The Rockit's Laser HD adds 'Features'."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "How it scans without markers, accuracy, price",
+   "value": "Optical tracker follows the scanner (no markers on the part); tracker working distance 800-2,500 mm, tracking volume 3 m³; volumetric 0.025 mm + 0.04 mm × L(m); Standard Edition $3,699, CMM Edition $4,399; 'free shipping, 3-5 business days'",
+   "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR: Wireless Optical Tracking 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai, which served a cached copy (the origin returned 403). The page says markers are still required in standalone Marker Scan mode and for multi-position alignment. Arithmetic: at 1 m the volumetric figure is 0.065 mm, the same as the Raptor Pro Max's 0.02 + 0.08 = 0.10 mm... correction: the Pro Max's is 0.10 mm, so Trackit SR is 0.035 mm better at 1 m. Both are maker lab figures."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Which modes run marker-free",
+   "value": "'Markers are necessary for laser scanning modes but are optional in structured light scanning'; full-field structured light: 'Scan feature-rich workpieces marker-free'; MetroX Pro $1,209, MetroX $999",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro: Professional 3D Laser Scanner",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai, which served a cached copy (the origin returned 403). The laser modes need markers. Only the full-field structured-light mode is marker-free, and only on feature-rich parts."
+  },
+  {
+   "product": "3DMakerpro Toucan",
+   "label": "Marker condition and status",
+   "value": "'You can apply markers, but you don't need to'; markers 'recommended if the object's features are unclear'; Standard $1,199, Premium $1,319; header 'Pre-order', no ship date",
+   "source": "https://store.3dmakerpro.com/products/toucan",
+   "source_title": "3DMakerpro Toucan (3DMakerpro store)",
+   "read": "2026-12-06",
+   "note": "Blue-laser structured light (phase-shifting), not line laser. The 0.03 mm accuracy isn't labelled single-frame or volumetric. Standalone: scans and meshes with no computer attached."
+  }
+ ],
+ "unsourced": [
+  "EINSTAR's marker-free frame rate and resolution floor for the Rockit and EZ GO laser modes. Neither einstar.com/products/einstar-rockit, /pages/einstar-rockit-specs nor /products/ez-go states them (the Rockit gives 90 fps only 'with marker alignment').",
+  "Whether Creality's 0.2 mm, 30 fps and USB-only marker-free limits apply to the Raptor Pro Max. The Pro Max isn't named on the wiki marker-free page, and its user manual and store page give no marker-free figures.",
+  "A named reviewer's measured accuracy in marker-free mode for any of these scanners. The two cited Printer Review pages give none; no other reviewer page was opened.",
+  "Trackit SR computer requirements (GPU, RAM, OS) beyond 'Revo Measure: Only Windows 10/11'. The product page lists none.",
+  "3DMakerpro Toucan frame rate and the type of its 0.03 mm accuracy figure. The store page states neither."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.5488054000000004
+ }
+}

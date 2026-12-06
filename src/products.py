@@ -9387,6 +9387,38 @@ PRODUCTS = [
  "fit": 'Car panels and other objects past 1 m, up to 4 m, where 0.1 to 0.34 mm of rated error is acceptable.',
  "caveats": ["Creality's Pro Max page says marker-free laser scanning works in wired PC scanning mode. Creality's marker-free guide, written for the Raptor, Raptor Pro and RaptorX rather than the Pro Max, adds a 30 fps maximum and poor recognition on metals and black, light-absorbing surfaces.", 'The manual says to stick markers on large objects for high-speed cross-line scanning.', 'Scanning from a phone needs the Scan Bridge, sold separately or in a combo.']},
 
+{"slug": 'revopoint-trackit-sr-standard',
+ "brand": 'Revopoint',
+ "program": 'awin:revopoint',
+ "category": '3d-scanner',
+ "name": 'Revopoint Trackit SR Wireless Optical Tracking 3D Scanner, blue laser scanner + NIR tracker, marker-free tracking (Standard Edition)',
+ "model": 'Trackit SR Standard Edition',
+ "url": 'https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr?variant=53500981674349',
+ "price": 3699,
+ "verified": '2026-12-06',
+ "specs": [('Tracking', 'External tracker follows the scanner, so no markers go on the part (standalone Marker Scan mode and tracker repositioning still use markers)'), ('Volumetric accuracy (maker)', '0.025 mm + 0.04 mm per metre (0.065 mm at 1 m)'), ('Laser lines', '30 blue cross lines, 17 blue parallel lines, 1 blue single line'), ('Scan speed', 'Up to 2,000,000 points/s'), ('Tracking volume', '3 m³, tracker working distance 800-2,500 mm'), ('Connection', 'Scanner and tracker to a PC over Wi-Fi 6; Revo Measure (CMM Edition) Windows 10/11 only')],
+ "warranty": 'Revopoint lists a 1-year warranty on its scanners; confirm on the product page before buying.',
+ "returns": "Per Revopoint's store policy; not verified today.",
+ "summary": 'A blue-laser handheld scanner sold with an optical tracker that follows the scanner, so the part needs no marker dots. Revopoint says its 30-line mode scans black, reflective and metal surfaces without markers.',
+ "fit": 'Smooth, symmetrical, black or shiny parts where feature tracking loses its place, within a 3 m³ tracking volume.',
+ "caveats": ["All accuracy figures are Revopoint's lab numbers; no named reviewer has published a measured test.", 'Markers are still needed in standalone Marker Scan mode and as global markers when the tracker is moved.', 'Revopoint lists PC requirements only for Revo Measure (Windows 10/11).', 'Activated software in the bundles is non-refundable (Revopoint).']},
+
+{"slug": 'einstar-ez-go',
+ "brand": 'EINSTAR',
+ "program": 'awin:einstar',
+ "category": '3d-scanner',
+ "name": 'EINSTAR EZ GO Wireless Handheld 3D Scanner, 15 + 15 crossed blue laser + infrared VCSEL, marker-free laser and infrared',
+ "model": 'EZ GO',
+ "url": 'https://www.einstar.com/products/ez-go?variant=68011686297774',
+ "price": 899,
+ "verified": '2026-12-06',
+ "specs": [('Alignment', 'Laser: Marker / Feature / Hybrid / Global Markers; infrared adds Texture'), ('Laser lines', '15 + 15 crossed blue lines plus a single line'), ('Scan speed', '1,150,000 points/s laser; 6,550,000 points/s infrared'), ('Field of view', 'Laser 450 × 500 mm at 550 mm; infrared 610 × 660 mm at 800 mm'), ('Resolution', 'Laser 0.05-10 mm; infrared 0.2-10 mm (EINSTAR: not an accuracy figure)'), ('Runs on', 'iPhone A15+ on iOS 26, Android Snapdragon 8 Gen 2+ on Android 15, Windows 11 with RTX 3060 Laptop and 32 GB, macOS Tahoe 26.2 with 16 GB; Wi-Fi 6 or USB-C')],
+ "warranty": '1 year (einstar.com)',
+ "returns": '14-day risk-free trial; complimentary shipping and returns (einstar.com)',
+ "summary": "EINSTAR's lowest-priced scanner whose maker says it scans without markers in both laser and infrared, for small to medium objects, from a phone, a Windows PC or a Mac.",
+ "fit": 'Small to medium objects with some shape or texture, scanned from a phone or computer without placing dots.',
+ "caveats": ['$899 is a sale price; the banner says the sale ends Dec 11, after which the regular price is $999.', 'EINSTAR publishes no accuracy figure and no marker-free frame rate.', 'EINSTAR says to follow the final product manual for surface guidance; no named reviewer has tested it yet.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

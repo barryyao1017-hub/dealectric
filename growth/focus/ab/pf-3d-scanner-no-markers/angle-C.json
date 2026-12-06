@@ -1,0 +1,157 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Creality's marker-free blue-laser mode has firmware and software minimums for each model: Raptor series firmware v1.5.7+ with CrealityScan v4.3.2+. It works only over a USB cable, uses one line mode per model (parallel lines on the CR-Scan Raptor and Pika, cross lines on the Raptor Pro and RaptorX) and is capped at 30 fps. Creality says it is not suitable for small objects. This contradicts The Printer Review's claim that the CR-Scan Raptor's blue laser always needs markers.",
+ "standout": 2,
+ "standout_why": "I compared theprinterreview.com/guides/3d-scanning-markers (cited) and theprinterreview.com/buying-guides/best-wireless-3d-scanners (cited). The markers guide says the CR-Scan Raptor's blue laser needs markers, quoting user manual V2.1. It says Raptor Pro Max and Pika are marker-free 'in wired PC mode', but it gives no firmware or software version and no line-mode split. It does not mention the 30 fps cap or that small objects are excluded, and it does not cover the Raptor Pro at all. The wireless guide repeats Pika's 'wired PC mode only' and gives EZ GO's phone requirements. Neither page names Creality's marker-free support page, its list of supported models or its version table.",
+ "decides": "The CR-Scan Raptor ({after:creality-cr-scan-raptor}) and the Raptor Pro ({after:creality-raptor-pro}) both qualify for the feature table, with stated conditions: USB cable, update first, medium-to-large parts with texture. The ChatGPT answers either left them out or said markers were required. The pick does not change. EINSTAR EZ GO ($899) still leads on flexibility, because its maker states marker-free in both laser and infrared modes with a phone, Windows or macOS Tahoe 26.2, and lists no wired-only condition. EINSTAR Rockit ({after:einstar-rockit}) remains the crossed-laser pick, but its specs page lists 'Features' as a Laser HD alignment option and recommends 64 GB RAM. One caution on the Raptor row: Creality's CR-Scan Raptor download page lists firmware V1.4.8, below the v1.5.7 that the marker-free page requires. That row should say 'after updating to firmware v1.5.7 via CrealityScan'. It should not claim marker-free out of the box.",
+ "candidates": [
+  "EINSTAR EZ GO",
+  "EINSTAR Rockit",
+  "Creality Raptor Pro",
+  "Creality CR-Scan Raptor",
+  "Creality Pika",
+  "Creality Raptor Pro Max",
+  "Revopoint Trackit SR"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Creality scanners named as supporting marker-free blue-laser scanning",
+   "value": "Raptor, Raptor Pro, RaptorX, Sermoon P1, Sermoon S1, Sermoon X1, Creality Pika (after the firmware and software update)",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: BL Markerless Scanning",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The page has no date stamp. The Raptor Pro Max is not on this list, although its own manual lists Marker-Free for both laser modes."
+  },
+  {
+   "product": "Creality CR-Scan Raptor / Raptor Pro / RaptorX",
+   "label": "Minimum versions for marker-free blue laser",
+   "value": "Firmware v1.5.7 or later and CrealityScan v4.3.2 or later",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: BL Markerless Scanning",
+   "read": "2026-12-06",
+   "note": "Other minimums on the same table: Sermoon S1 fw 1.1.2+ / CrealityScan 4.2.0+; Sermoon P1 fw 1.0.47+ / 4.2.2+; Sermoon X1 fw 1.1.5+ / 4.3.0+; Pika CrealityScan 4.3.0+ with no firmware version listed."
+  },
+  {
+   "product": "general (Creality)",
+   "label": "Connection required for marker-free blue laser",
+   "value": "USB wired connection only ('Currently supported with a USB wired connection')",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: BL Markerless Scanning",
+   "read": "2026-12-06",
+   "note": "It follows that a Wi-Fi link through the Creality Scan Bridge accessory (offered at $299 on the CR-Scan Raptor store page) does not give marker-free laser scanning. That is my inference from 'USB wired connection only'; Creality does not say it about the Bridge in so many words."
+  },
+  {
+   "product": "general (Creality)",
+   "label": "Line mode that supports marker-free, by model",
+   "value": "Raptor: parallel lines only. Raptor Pro and RaptorX: cross lines only. Sermoon series: cross lines only. Pika: parallel lines only.",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: BL Markerless Scanning",
+   "read": "2026-12-06",
+   "note": ""
+  },
+  {
+   "product": "general (Creality)",
+   "label": "Frame rate in marker-free mode",
+   "value": "30 fps maximum; stable at 23-28 fps",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: BL Markerless Scanning",
+   "read": "2026-12-06",
+   "note": "Creality says marker-free mode uses more memory and roughly 100% CPU. For comparison, the Raptor's record gives up to 60 fps in blue laser."
+  },
+  {
+   "product": "general (Creality)",
+   "label": "Objects Creality excludes from marker-free scanning",
+   "value": "Not suitable for small objects. Poor results on low-texture surfaces: mirrors and other highly reflective items, black light-absorbing materials, glossy materials, metals.",
+   "source": "https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Creality Wiki: BL Markerless Scanning",
+   "read": "2026-12-06",
+   "note": "Creality lists medium to large objects as the suitable case. It gives no size in mm."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Latest firmware on Creality's download page",
+   "value": "V1.4.8, dated May 28, 2026; CrealityScan V4.3.3, dated Oct 25, 2026",
+   "source": "https://www.creality.com/pages/download-cr-scan-raptor",
+   "source_title": "Creality download: CR-Scan Raptor",
+   "read": "2026-12-06",
+   "note": "The V1.4.8 firmware listed here is below the v1.5.7 that the marker-free page requires. Creality's wiki says firmware is normally installed from the update prompt in CrealityScan, so a newer build may arrive that way. I did not confirm that. The software version meets the 4.3.2 minimum."
+  },
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Latest firmware and software on Creality's download page",
+   "value": "CrealityScan V4.3.3 (Oct 25, 2026). The firmware entry is dated Dec 06, 2026 but shows no version number.",
+   "source": "https://www.creality.com/download/creality-raptor-pro",
+   "source_title": "Creality download: Raptor Pro",
+   "read": "2026-12-06",
+   "note": "The page says the software is 'Only supported on Windows and Mac'."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Creality store product page on markers",
+   "value": "No mention of markers or marker-free. It claims 'Scan Black/Metal Objects Without Sprays'. $879.00, ships Dec 6-8.",
+   "source": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "Creality CR-Scan Raptor 3D Scanner - Creality Store",
+   "read": "2026-12-06",
+   "note": "Marker-free support for this model comes only from the wiki page, not from the product page."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Tracking options per light mode (user manual)",
+   "value": "7 parallel and 42 cross blue laser: Marker / Global Marker / Marker-Free. NIR: Geometry / Texture.",
+   "source": "https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/user-manual",
+   "source_title": "Creality Wiki: Raptor Pro Max user manual",
+   "read": "2026-12-06",
+   "note": "Phone use needs the wireless scanning accessories ('Android / iOS (requires wireless scanning accessories)'). Windows minimum: Nvidia GPU with 6 GB VRAM and 16 GB RAM; recommended: RTX 4060 8 GB and 32 GB RAM. macOS minimum: 12+ on M1 with 16 GB. The manual says markers are still needed for high-precision parallel-line scanning."
+  },
+  {
+   "product": "Creality Pika",
+   "label": "Marker-free tracking condition and phone exclusion (software manual)",
+   "value": "Blue laser marker-free 'works well on medium-to-large objects with rich textures'. CrealityScan 4.2.3 or later on Windows and on macOS 14 and later. Samsung Exynos phones are not supported.",
+   "source": "https://wiki.creality.com/en/3d-scanner/pika-series/software-manual",
+   "source_title": "Creality Wiki: Pika software manual",
+   "read": "2026-12-06",
+   "note": "The marker-free page sets a higher minimum for Pika marker-free: CrealityScan v4.3.0+. This manual does not say whether marker-free works on a phone."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Alignment per mode and device support",
+   "value": "Laser HD: Marker / Feature / Hybrid / Global Markers. IR Rapid: Marker / Feature / Hybrid / Texture / Global Markers. Maker: 'supports marker-free scanning workflows in laser and infrared modes'. Devices: iPhone A15+ on iOS 26+; Android Snapdragon 8 Gen 2+ on Android 15+ with 8 GB; Windows 11 with RTX 3060 Laptop 6 GB and 32 GB RAM (64 GB recommended); macOS Tahoe 26.2 on M1 Pro+ with 16 GB.",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EINSTAR EZ GO - einstar.com",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai because the direct request returned 429. $899.00 sale (regular $999.00); a banner says the sale ends Dec 11. 'In stock! Ship within 1-2 business days.' The page names no wired-only condition for marker-free. Mobile 3D Gaussian Splatting is Android-only."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Alignment per mode and device support (specs page)",
+   "value": "Laser HD: Global Marker / Markers / Features. IR Rapid: Global Marker / Markers / Features / Texture / Hybrid. Windows 11 with RTX 3060 Laptop 6 GB and 32 GB RAM minimum (64 GB recommended); macOS Tahoe 26.2, MacBook Pro M1 or MacBook M3+ with 16 GB; iPhone A15+ on iOS 26; Android Snapdragon 8 Gen 2+ on Android 15.",
+   "source": "https://www.einstar.com/pages/einstar-rockit-specs",
+   "source_title": "EINSTAR Rockit specs - einstar.com",
+   "read": "2026-12-06",
+   "note": "The product page (https://www.einstar.com/products/einstar-rockit) says 'Skip the markers — scan feature-rich objects effortlessly' and lists 'Recommended system memory: ≥ 64 GB' in that marker-free section. Neither page says which alignment modes work on a phone. $1,519.00 sale (regular $1,899.00)."
+  },
+  {
+   "product": "Revopoint Trackit SR",
+   "label": "How it tracks without markers, and where markers are still used",
+   "value": "An external NIR tracker follows the scanner. Tracker working distance 800-2,500 mm; tracking volume 3 m³; volumetric accuracy 0.025 mm + 0.04 mm/m (maker). Markers are still used in the scanner's standalone 'Marker Scan' mode and as global markers for multi-position scans.",
+   "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+   "source_title": "Revopoint Trackit SR - Revopoint 3D US",
+   "read": "2026-12-06",
+   "note": "Read through r.jina.ai, which reported a 403 warning, so this may be a cached copy. Standard Edition $3,699.00; a search snippet showed a $3,144 sale, which I did not see on the page. Scanner and tracker connect to a PC over Wi-Fi 6. Revo Measure (CMM Edition) is Windows 10/11 only. The page gives no GPU, RAM or Mac requirements."
+  }
+ ],
+ "unsourced": [
+  "A firmware v1.5.7 build for the original CR-Scan Raptor: Creality's download page lists only V1.4.8. I found no release note confirming that the CrealityScan update prompt delivers 1.5.7.",
+  "The Raptor Pro firmware version number: the Dec 06, 2026 entry on Creality's download page shows no version.",
+  "Whether Creality's marker-free laser works on a phone over USB (Android). The marker-free page says only 'USB wired connection'. The Pika manual lists Windows and macOS software versions but gives no phone rule for marker-free.",
+  "Which EINSTAR alignment modes work on a phone versus a PC for EZ GO and Rockit: neither einstar.com page splits modes by device.",
+  "A named reviewer's measured test of marker-free laser on any of these scanners. I found none in the pages I opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 20,
+  "cost_usd_list": 1.5540182999999999
+ }
+}
