@@ -1,0 +1,131 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states the rule that settles it: scanning black or metal parts without spray only works on dull, non-reflective finishes and in the laser-line modes. Creality's own Ferret Pro listing says 'black/metal(non-reflective)'. Revopoint, for the INSPIRE 2, and Creality, for the Sermoon S1, still recommend spray on mirror-like surfaces. CG Magazine found the Raptor Pro's 22 cross lines lost accuracy on metal without matting spray. Creality's marker-free laser mode lists black and metal surfaces as poor, so a spray-free scan of black metal still needs marker dots.",
+ "standout": 2,
+ "standout_why": "I compared five Printer Review pages: the cited shiny/black guide, structured light vs laser, best handheld, best 3D scanners and best for reverse engineering. Only the first three were opened today. They do carry Revopoint's general line ('Transparent or specular surfaces still require scanning spray', about the MetroX Pro) and the claim that structured light 'often needs spray'. They do not carry: the CG Magazine test showing the Raptor Pro's 22-line mode losing accuracy on metal without spray; Creality's 'non-reflective' qualifier on its own Ferret Pro; the fact that INSPIRE 2 is spray-free only 'in multi-line laser mode'; or that Creality's marker-free laser mode does poorly on black, metal and reflective surfaces. The handheld guide even repeats Shining 3D's unqualified Rockit claim. ChatGPT's answer recommended the Rockit for 'spray-free and marker-free' scanning, but no page it got states that those two hold at the same time on black metal.",
+ "decides": "This confirms a blue-laser pick for the question, with two conditions the answer has to state. First, separate dull from shiny. Dull, black and cast or machined metal is spray-free in laser mode on the Raptor, Raptor Pro, INSPIRE 2, EINSTAR 2, Rockit and MetroX Pro, on each maker's word. Polished or mirror metal still needs spray by every maker's own guidance, so no scanner wins 'shiny without spray'. Second, on the Raptor Pro, scan metal with the 7 parallel lines rather than the 22 cross lines (CG Magazine), and plan to use markers. It is the only candidate with a named test of the claim, so it stays the top pick. The CR-Scan Raptor ({after:creality-cr-scan-raptor}) wins the budget segment on Creality's claim alone. The Ferret Pro and Otter (infrared) should be dropped or demoted for shiny metal, because Creality limits the Ferret Pro's claim to non-reflective parts.",
+ "candidates": [
+  "Creality Raptor Pro",
+  "Creality CR-Scan Raptor",
+  "Revopoint INSPIRE 2",
+  "Revopoint MetroX Pro",
+  "EINSTAR 2",
+  "EINSTAR Rockit",
+  "Creality Sermoon S1",
+  "Creality CR-Scan Ferret Pro"
+ ],
+ "findings": [
+  {
+   "product": "Creality Raptor Pro",
+   "label": "Named hands-on: black and metal without spray",
+   "value": "'It reads dull metal and black plastic without spray'; 'the shinier sections posed challenges'; 'metallic or mixed-finish objects scanned in 22-line mode can show reduced accuracy without the use of matting spray'",
+   "source": "https://www.cgmagonline.com/review/hardware/creality-raptor-pro-3d-scanner",
+   "source_title": "Creality Raptor Pro 3D Scanner Review | CGMagazine",
+   "read": "2026-12-06",
+   "note": "Reviewer Brendan Frye, published 2025-08-26. A qualitative hands-on test with no measured deviation. The same review says blue-laser mode needs the marker stickers."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "Maker's spray-free claim, with a qualifier",
+   "value": "'Scan black/metal(non-reflective) objects without scanning spray'",
+   "source": "https://r.jina.ai/https://store.creality.com/products/cr-scan-ferret-pro-3d-scanner",
+   "source_title": "Creality CR-Scan Ferret Pro 3D Scanner – Creality Store",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai proxy because Creality's store is headless. This is an infrared scanner. The maker's own words exclude reflective metal. The page showed $359."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Maker's spray-free claim",
+   "value": "'Scan Black/Metal Objects Without Sprays'; no qualifier, footnote or mode named",
+   "source": "https://r.jina.ai/https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "CR-Scan Raptor 3D Scanner – Creality Store",
+   "read": "2026-12-06",
+   "note": "The page showed $879 (was $1,499). It says nothing about markers in blue-laser mode."
+  },
+  {
+   "product": "general (Creality scanners)",
+   "label": "Maker's procedure for black and reflective objects",
+   "value": "Black: 'Adjust the laser brightness until the laser lines in the preview are sharp and continuous' (blue laser) or raise IR exposure (infrared). Reflective: 'scan reflective objects at different angles to minimize light reflection'. 'If the above methods cannot solve the problem, it is recommended to spray the object with powder (spray developer)'",
+   "source": "https://r.jina.ai/https://wiki.creality.com/en/3d-scanner/tutorials/general/black",
+   "source_title": "How to Scan Black/Reflective/Transparent Objects – Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Mechanism in Creality's words: black is 'light-absorbing', reflective is 'light-reflecting'. Transparent objects 'must be sprayed'."
+  },
+  {
+   "product": "Creality Raptor Pro Max",
+   "label": "Maker's caveat on black, reflective and transparent materials",
+   "value": "'We cannot guarantee that all such materials can be scanned directly.' 'Optical acquisition is affected by light absorption, reflection, and transmission'",
+   "source": "https://r.jina.ai/https://wiki.creality.com/en/3d-scanner/raptor_series/raptor-pro-max/troubleshooting",
+   "source_title": "Raptor Pro Max Troubleshooting – Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Applies to all modes. Creality says to test a small area first."
+  },
+  {
+   "product": "general (Creality Raptor / Raptor Pro / RaptorX / Sermoon / Pika)",
+   "label": "Marker-free laser mode surface limits",
+   "value": "Poor results on 'highly reflective surfaces (such as mirrors)', black or light-absorbing materials, glazed or slightly reflective materials, and metals. USB wired only; max 30 fps (23-28 stable); resolution ≥ 0.2 mm",
+   "source": "https://r.jina.ai/https://wiki.creality.com/en/3d-scanner/tutorials/general/bl-markerless-scanning",
+   "source_title": "Blue Laser Markerless Scanning – Creality Wiki",
+   "read": "2026-12-06",
+   "note": "Needs Raptor firmware 1.5.7 or later with CrealityScan 4.3.2, or Sermoon S1 firmware 1.1.2. The surface list comes from the page itself, so a spray-free scan of black metal on these units means scanning with markers."
+  },
+  {
+   "product": "Creality Sermoon S1",
+   "label": "Maker's spray claim and caveat",
+   "value": "Product page: 'Spray-free for Black or Metal Surfaces' (no mode named). S1 FAQ: 'For transparent or highly reflective surfaces, a scanning spray may be required'; 'Markers are mandatory in blue laser mode'",
+   "source": "https://r.jina.ai/https://wiki.creality.com/en/3d-scanner/sermoon-series/s1-faq",
+   "source_title": "What are the standout features of the S1 compared to previous scanners? – Creality Wiki",
+   "read": "2026-12-06",
+   "note": "I read the product-page line at https://r.jina.ai/https://www.creality.com/products/sermoon-s1-3d-scanner, which showed no price. The FAQ's 'markers mandatory' line conflicts with the markerless wiki, which lists S1 firmware 1.1.2 as supported; it is probably older text."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "Maker's spray-free claim, by mode",
+   "value": "'The INSPIRE 2 can scan highly reflective or black surfaces in multi-line laser mode without scanning spray.' Spec table: 'Using scanning spray is recommended when scanning transparent, specular surfaces.'",
+   "source": "https://r.jina.ai/https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2",
+   "source_title": "Revopoint INSPIRE 2 3D Scanner",
+   "read": "2026-12-06",
+   "note": "Infrared laser lines (11), not blue. The FAQ also says that for 'mirror-like reflective objects, we recommend applying scanning spray'. The proxy read carried a 403 warning, and the page showed $549 with no pre-order text, while our record says pre-order, ships Jan 5, 2027. Re-check before publishing."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Maker's spray guidance",
+   "value": "'its laser modes can scan black or shiny surfaces without spray in suitable conditions'; 'Transparent or specular surfaces still require scanning spray'",
+   "source": "https://r.jina.ai/https://www.revopoint3d.com/blogs/blog/scan-black-reflective-transparent-objects-3d-scanner",
+   "source_title": "How to Scan Black, Reflective and Transparent Objects with a 3D Scanner – Revopoint",
+   "read": "2026-12-06",
+   "note": "Published 2026-09-24. Mechanism in Revopoint's words: 'A very dark surface can return a weak signal'; 'a mirror-like surface may send projected light away from the scanner or create bright highlights'. The rival Printer Review guide already quotes the specular line."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Maker's spray-free claim and mode",
+   "value": "The scanner 'can handle reflective surfaces without spray'; 'the laser mode for small to medium objects and the infrared mode for large object and expansive areas'",
+   "source": "https://r.jina.ai/https://www.einstar.com/pages/einstar-2-faq",
+   "source_title": "EINSTAR 2 FAQ",
+   "read": "2026-12-06",
+   "note": "The FAQ does not tie the no-spray claim to a mode."
+  },
+  {
+   "product": "EINSTAR Rockit",
+   "label": "Maker's spray-free claim",
+   "value": "'works well on black and reflective surfaces without spray' (no mode named); marker-free claim limited to 'feature-rich objects'",
+   "source": "https://r.jina.ai/https://www.einstar.com/products/einstar-rockit",
+   "source_title": "EINSTAR Rockit",
+   "read": "2026-12-06",
+   "note": "Page showed $1,519 (regular $1,899) with no pre-order notice. EINSTAR's own dark and shiny guide (https://www.einstar.com/blogs/news/how-to-3d-scan-dark-and-shiny-objects-with-einstar-3d-scanner, 2025-05-06, read 2026-12-06) still recommends matte spray and maximum exposure for black parts."
+  }
+ ],
+ "unsourced": [
+  "A named measured test (deviation in mm) of any scanner on unsprayed black or polished metal. CG Magazine's Raptor Pro test is qualitative, and I found no named test of the Ferret Pro, INSPIRE 2, RANGE 3 Pro or Sermoon S1 on metal.",
+  "Revopoint RANGE 3 Pro surface or spray wording: revopoint3d.com/products/range-3-pro-3d-scanner returned 404 through the proxy.",
+  "Which mode the Raptor, Raptor Pro, S1 and Rockit no-spray claims apply to: none of the maker pages names one.",
+  "Whether EINSTAR's Rockit feature (marker-free) alignment works on black or reflective metal: no EINSTAR page I read addresses that combination.",
+  "Sermoon S1 price today: the creality.com S1 page showed no price."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.6688755000000006
+ }
+}
