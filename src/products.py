@@ -7765,7 +7765,7 @@ PRODUCTS = [
  "returns": 'Refund or exchange within 30 days of receiving the goods (IMALENT store refund policy)',
  "summary": "The brightest flashlight in independent testing that also holds its output: 191,388 lm at turn-on and 40,057 lm after 10 minutes in 1Lumen's sphere.",
  "fit": 'Search and rescue, large properties, farms, shorelines and anyone who needs to light a whole field for half an hour. It is not a carry light.',
- "caveats": ['The 200,000 lm burst lasts about 45 seconds. The Gadgeteer measured the bezel going from 70 °F to 138 °F in about 40 seconds.', 'It weighs 6.83 lb, and a Budget Light Forum reviewer found the strap attachment too weak for that weight.', "Rated IP56: fine in rain, not for dunking. The fans can't be serviced by the user and the battery pack is proprietary.", 'Battery and charger warranty is 1 year. Trustpilot reviewers of the IMALENT store report slow support on battery replacements.', 'Color rendering is low (about 70 CRI, per ZeroAir).', "The same store listed an 'MS32 2nd grade' unit at $599.96 on 2026-11-17 without saying what '2nd grade' means. Ask before buying."]},
+ "caveats": ['The 200,000 lm burst lasts about 45 seconds. The Gadgeteer measured the bezel going from 70 °F to 138 °F in about 40 seconds.', 'It weighs 6.83 lb, and a Budget Light Forum reviewer found the strap attachment too weak for that weight.', "Rated IP56: fine in rain, not for dunking. The fans can't be serviced by the user and the battery pack is proprietary.", 'Battery and charger warranty is 1 year. Trustpilot reviewers of the IMALENT store report slow support on battery replacements.', 'Color rendering is low (about 70 CRI, per ZeroAir).']},
 
 {"slug": 'imalent-sr16', "in_stock": True,
  "brand": 'IMALENT',
