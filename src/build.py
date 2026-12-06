@@ -780,11 +780,20 @@ def alt_text(p):
         c, _, after, tdate = best_offer(q)   # a code only when it passed a cart test on this very product
         price = f"{money(after)} with code {c['code']}" if c and tdate else money(q["price"]) + deal_note(q, short=True)
     ships = f"ships sooner ({a['alt_ships']})" if a.get("alt_ships") else "ships now"
-    status = a["status"]
+    status, checked = a["status"], a["checked"]
+    # audit 12-06 (pattern 68): a kept alternative printed the product's ship status from the day it was researched
+    # ("Checked Nov 26: ships Jan 11") after the record moved to late February. Say what the record says now.
+    if str(p.get("verified") or "") > str(checked):
+        if p.get("in_stock") is False:
+            status, checked = "sold out", p["verified"]
+        elif p.get("preorder"):
+            pre = str(p["preorder"])
+            status = p.get("lead") or ("the store's dispatch date has passed" if "passed" in pre else f"ships {pre}")
+            checked = p["verified"]
     if p.get("amz_others_from") and re.fullmatch(r"(sold out|unavailable)( on amazon)?", status.strip().lower()):
         # 12-04 sweep: "Checked Dec 3: sold out" sat under DS425+/DS925+ rows whose listing had new units from other sellers
         status = f"not sold by Amazon.com (other sellers from {money(p['amz_others_from'])}" + (f"; {p['amz_others_note']}" if p.get("amz_others_note") else "") + ")"
-    return (f"Checked {_md(a['checked'])}: {status}. Close match that {ships}: {a.get('name') or title_name(q)}, "
+    return (f"Checked {_md(checked)}: {status}. Close match that {ships}: {a.get('name') or title_name(q)}, "
             f"{a['reason']}, {price} → ")
 
 
@@ -3415,7 +3424,9 @@ def bf_brand_block(brand):
         return ""
     b = html.escape(brand)
     return (f'<h2>{b} Black Friday and Cyber Monday 2026</h2><p><strong>Black Friday:</strong> {bf_sale_html(brand)} '
-            f'<strong>Cyber Monday:</strong> {bf_cm_html(brand)}. The codes below are re-tested in {b}\'s cart every morning, at whatever price the store charges that day. '
+            f'<strong>Cyber Monday:</strong> {bf_cm_html(brand)}. '
+            # audit 12-06: AnywhereCam's page said "The codes below are re-tested..." over no code at all
+            + (f'The codes below are re-tested in {b}\'s cart every morning, at whatever price the store charges that day. ' if live_codes(brand) else '') +
             f'All brands: <a href="/black-friday-deals">Black Friday deals</a>, <a href="/cyber-monday-deals">Cyber Monday deals</a>.</p>')
 
 
