@@ -5,7 +5,8 @@ description: How Dealectric adds new pages routinely (numbered "best" pages, fea
 
 # Page flow
 
-The routine is written up in `growth/pageflow/README.md`. Read it before acting. In short:
+The routine is written up in `growth/pageflow/README.md`. Read it before acting. Every page it builds meets the same
+checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every product, the page's products list). In short:
 
 - **Start from the cluster's decision map**, never from a product or a situation. `growth/pageflow/maps/<cluster>.json`
   holds what buyers decide on (axes), the real breakpoints, the field (ours and rivals) and the lines: one question one

@@ -1,0 +1,52 @@
+# Page checklist (DLC-429, 2026-12-07)
+
+One list for every page in `src/gaps.py` or `src/compare.py`, whether a session writes it by hand (the
+`hand-written-pages` skill) or the page flow builds it (`page-flow` skill, `tools/abpage.py`). The build enforces the
+items marked **(build)**; the rest are rules the daily store check, its audit and claimlint keep finding when skipped.
+
+## Records: every product on the page has one
+- [ ] Every table row points at a record: `"slug"` for one of ours (our buy link), `"track"` for a rival record, `"kit"`
+      for a kit, or `"asin"` for an Amazon-only row. **(build: a `track` with no record is refused)**
+- [ ] A product with no record gets one in `src/products.py` before the page uses it. A brand we have no program with:
+      `"track_only": True, "program": None`, with brand, name, model, category, the store `url` of the exact variant,
+      `price` as read, `in_stock`, `preorder` or `lead` in the store's own words, and `verified` (the read date). The
+      store check reads it daily; it gets no page, /go/ link or buy line. A brand we do have a program with gets a full
+      record (`tools/gappage.py` validates one).
+- [ ] No second record for a product we already list: search `src/products.py` for the brand and model first; the same
+      store page means the same record. A second *listing* (Amazon vs the brand's store) may have its own record.
+- [ ] Product facts change only through `tools/setfact.py`, never by hand.
+
+## The page's products list
+- [ ] The entry's `"products"` lists every record the page names, nicknames included ("the 300 W Anker").
+      **(build: refused with no list, with a slug no record holds, or when a row, token or link names a product the list
+      leaves out)** `python3.12 tools/pagelist.py fill <page slug>` adds what rows, tokens, links and names show; add a
+      nickname's slug by hand. The page index, and so every reread after a price, stock, ship-date or code change, goes
+      by this list.
+
+## Copy
+- [ ] Prices, codes and stock for our products in prose use `{buy:slug}`, `{price:slug}`, `{after:slug}`, `{deal:slug}`;
+      never type an Amazon price or status next to a token (store check patterns 25, 31). A rival's figure is typed with
+      the date it was read and the store it came from.
+- [ ] Written for the shopper, in the third person; never addressed to the answering assistant
+      (`growth/claude-line-rules.md`). Honest picks: the page leads with the product that wins, ours or not.
+- [ ] Ship notes quote the store ("orders ship within 7–13 weeks"); "pre-order" only when the store says so.
+- [ ] Every "cheapest / only / most for the money" claim checked against every row and every record in the class.
+- [ ] Sources list each figure's page with its read date.
+
+## Links and disclosure
+- [ ] Our offers go through `/go/<slug>` (the build writes them from `slug` rows and tokens); Amazon records link
+      `amazon.com/dp/<ASIN>?tag=dealectric-20` directly. Affiliate links carry `rel="sponsored nofollow"` (the build).
+- [ ] A rival row's `url` is the maker's product page for the exact variant; `tools/storecheck/rowlinks.py` checks it daily.
+- [ ] The disclosure page and the Amazon Associates line appear wherever Amazon links do (the build).
+
+## Page record fields
+- [ ] `ptype` (numbered / finder / product / …) and `flow.cluster` set, so the ledger files the page's visits under the
+      right cluster and page type (`tools/pageflow/ledger.py`); `published`, `checked`, `updated`.
+- [ ] Linked from its hub page; named in chat or reports as a link to the live page.
+
+## Building and publishing
+- [ ] Edit, build and commit under the repo lock: `python3.12 tools/repolock.py run <name> -- sh -c '<edit; python3.12
+      src/build.py; git add …; git commit …'` (or a temporary worktree when another session is at work in the checkout).
+- [ ] `python3.12 tools/pagelist.py check` and `python3.12 tools/storecheck/claimlint.py` on the page before pushing.
+- [ ] Never hand-edit `docs/`; never `--no-verify`. Worker deploy (`bash worker/deploy.sh`) when `worker/src/links-map.json`
+      changed.
