@@ -1,5 +1,20 @@
 Store check 2026-12-07: 1498 products read, 531 record changes; cart checks 383 accepted, 14 refused, 1 unanswered; 1 codes retired; 420 pages reread and edited, 337 waiting.
 
+## Run agent's review (2026-12-07)
+
+- **Fable audits skipped**: Fable paused until 2026-12-10T00:00Z (fable-paused.json): no code audit, no reader audit, no blind audit (step 9c).
+- **Agent reads trial** (agentread.py diff: 176 disagreements with the script reader). Read 10 myself (our records, status and price first): agents **right 5, wrong 4, unclear 1**. Wrong: SORA 500 ("ship in 1.20" read as a passed date), Elite 200 V2 + 200 W / + 2×200 W kits (dropped the "*200W panel ships from 1.19" footnote, pattern 20 again), ALLPOWERS R2500 V2 + 2×SP037 (missed the kit option's PRE-ORDER, dispatch Dec 11), S5000 kit (took the station's $3,599.99). Unclear: R2500 V2 ("from Dec 4, 2026", a passed date). All fixed with setfact; reader-brief Traps updated; README patterns 72–74.
+- Also fixed: Jackery Explorer 2000 v2 duplicate rival record (both URLs show "Pre-order · Order ships by Dec. 23"; the agent said ships now).
+- **Flags worked**: 7 Amazon IDENTITY (6 already carried amz_redirect; Apex 300 + B300K + TT-30 now opens the B300K×2 alone → sold out + amz_redirect); 151 store flags (44 ours, 107 rivals: 30%+ moves, guessed variants, STORE IDENTITY) read by 5 Sonnet agents and settled by hand: about 60 variant pins, ~45 price/stock/ship fixes. Moved: QIDI Plus4 → /products/plus4-3d-printer ($649), DELTA 3 Ultra → new 3072wh page ($1,369, ships late December), ViewSonic VA1655 row → US page. Gone → sold out: Fosi M03, Anker PS400/PS200 Bifacial, eSUN PLA-LW/TPU-LW, Syncwire 3.3 ft, DELTA 3 Plus + 400 W.
+- **Bug found and fixed (a185713a4)**: tools/upkeep/apply.py `_set` matched only double-quoted keys; the 82 records onboard.py wrote today with 'price': keys took no settle or setfact change all day while their pages were rewritten to the new figures. Records normalized, 65 missed changes re-applied (29 kept at my hand-checked values).
+- **Bug found and fixed (3dd7bd82b)**: publish skipped the Worker deploy (lint had rebuilt the link map first); deployed by hand at 11:4x; /go/ check now skips rival records (all 271 "failures" were track-only rivals with no /go/ link).
+- **Typed notices** (typedships.py): 142 URLs; 33 with no record reread by an agent: 14 changed, 1 gone. Fixed the body text (Jackery Explorer 5000 Plus sold out, 500X bundle by Jan. 18; PECRON F5000LFP sold out, sales resume late Dec; EcoFlow Double Voltage Hub in stock; UPERFECT 16-inch triple $749.99). Dated source lines left as history.
+- **Page step**: 420 edited, 17 failed (edits broke the file, retried next run; none at 3 tries), 320 over the cap. Hand corrections after it: DDPAI N5 Pro $179 → $259 (US store), S5000 + battery + 2×400 W "$3,599.99" → sold out, last listed $7,699.99 (4 pages, incl. the per-Wh line), SORA 500 "ships now" → Jan 20, PECRON "in stock" → sold out, "Anker SOLIX SOLIX C300".
+- **Lint left**: 1,742 flags, 1,534 stale dated figures (not worked, as on 12-04/12-06); the rest are dated source lines, two DOUBLE false positives (two products in one sentence), 26 pre-existing PICK flags, BLUETTI kits still called "pre-order" (pattern 37, pre-existing), and flags on pages still in the reread queue.
+- **Codes**: UL45789 (UGREEN) retired: refused at 14:44Z and on the 17:57Z retest; UGREEN's page no longer prints it and cut the enclosure to $159.98. BACK5 (Autel) and BK08 (BougeRV) refused again on a first strike (Awin lists both active): left for tomorrow. Fosi Audio AWDE10 unanswered: its only product (M03) is delisted (404).
+- **Rival records with no buy box**: 112 rival records (from the 12-07 backfill) point at spec pages, dealers or blocked stores (76 no buy box, 12 blocked, 24 no product data); nothing is recorded from them daily. They need a buyable URL or a no-store marker (follow-up for DLC-428).
+
+
 # Store check 2026-12-07: what the stores answered
 
 Reads: 1498 products read, 0 failed.
