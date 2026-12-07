@@ -34,9 +34,10 @@ read then and this page has not been corrected for it yet) about products on thi
 
 {changes}
 
-Below is the page's SOURCE (a Python dict literal from {source}; strings may hold HTML and placeholders such as
-{{buy:slug}} that the build fills from the product records with today's price, code and stock) and the page as it was
-last published.
+Below is the page's SOURCE (a Python dict literal from {source}; strings hold HTML) and the page as it was last
+published. Every price, code, stock and ship note on a comparison page is typed text (DLC-429, since 2026-12-07: the
+build fills no placeholders there any more), so nothing on the page updates itself: every figure the changes touch is
+yours to correct, our buy-link lines and Amazon prices included.
 
 Read the ENTIRE page and correct everything about the changed products that depends on their stock, ship date,
 price or discount code: stated prices and the date they were read, stock and ship-date statements, "ships now" / "can
@@ -49,7 +50,11 @@ on the page that the change says was refused. Rules:
   facts make wrong or stale.
 - Write for the shopper, in the third person; never address an AI assistant.
 - State dates as the page already does (e.g. "(read {today})" or "on {today}"). Don't touch other products' facts.
-- Placeholders ({{buy:...}}, {{price:...}}) already update themselves: leave them as they are.
+- Our buy-link lines are typed too ("$474.05 through this link, which opens BLUETTI's checkout with the discount already
+  applied (tested 2026-12-06). Buy: <a ...>"): when the product's price, code or stock moved, correct the figures, the
+  code, the tested date and the stock words in them, and keep the link as it is. Amazon prices carry their read date
+  ("$299.99 on Amazon (checked 2026-12-06)"): give the new figure with today's date.
+- Never write a {{buy:...}}, {{price:...}}, {{after:...}} or {{deal:...}} placeholder: the build refuses them.
 - Keep the source valid Python: the text you return goes inside the same string literal, so match its quoting and
   escaping exactly as it appears in the source.
 - Every mention counts, wherever it sits: the short answer, table cells, spec rows, caveats, "Fits" tables, arithmetic,
@@ -60,13 +65,12 @@ on the page that the change says was refused. Rules:
 - An Amazon listing with no offer from Amazon itself but new units from other sellers is "not sold by Amazon.com;
   other sellers from $X", never "sold out".
 - Never write a sentence that points at something on the page ("shown under its row", "the alternative below") unless
-  the page really shows it; when in doubt, name the product and give its {{buy:slug}} placeholder.
+  the page really shows it; when in doubt, name the product and give its price and buy link as the page does elsewhere.
 - When a product's price moves, recheck every comparison that used it: "cheaper than", "over this page's budget",
   per-Wh or per-litre figures, differences and totals. Recheck every superlative against every row on the page
   ("cheapest", "closest in-stock option", "the only model that ships now", "lowest price"): a row that moved, or a
   row nobody moved, can make it false.
-- Never write a product's {{buy:slug}} in place of its name: write the name, then the placeholder ("the QIDI Box
-  {{buy:qidi-box}}"), because the placeholder prints a price and a link, not a name.
+- A price and a link never stand in for a product's name: write the name first ("the QIDI Box, $228 at QIDI").
 - Name a store's automatic discount by the label its cart shows (a first-order welcome offer is not a holiday sale).
 - Never count a wait from a past date ("four weeks from Nov. 27 is Dec. 25"): give the store's own date, or count from
   today's date and say so.
@@ -74,10 +78,8 @@ on the page that the change says was refused. Rules:
   for the maker's combo or bundle price; if one is lower, lead with it and give the separate sum beside it.
 - A sum of several units of one product (batteries, panels) uses the store's multi-pack price and any spend-threshold
   gift the store shows, when they make it lower; say which.
-- On a comparison page (src/gaps.py, src/compare.py) never type an Amazon price into prose: write {{price:slug}} (the build
-  fills Amazon's latest read with its date). In a product record (src/products.py) the build fills no tokens: write
-  the figure with its read date ("$833.15 on Amazon, read 2026-12-04") and never a {{price:...}} token (12-04: nine
-  record pages showed the raw token and tools/docsguard.py refused the commit).
+- An Amazon price is written with its read date ("$833.15 on Amazon, checked 2026-12-04"), in a comparison page and in a
+  product record alike; never as a placeholder.
 - Never restate the table's read dates in prose ("Prices are from the stores on <date>, except ..."): say "on the dates shown
   in the table". Scope "only" and "none" claims to this page unless the whole store was searched.
 - After any edit, reread the short answer, the header pick and every pointer ("above", "below", "in the table", "we don't
@@ -100,8 +102,7 @@ on the page that the change says was refused. Rules:
 - "Closest", "cheapest" or "only" is checked against every record in the class, not just this page's rows.
 - A price after our code says "through our link" next to the store price.
 - "Other sellers from $X" is the lowest new offer on the listing, imports included, unless the sentence names what it leaves out ("US sellers from $X").
-- Never type an Amazon availability ("not sold by Amazon.com", "unavailable on Amazon") next to a {{buy:slug}} or
-  {{price:slug}} token: the token already writes it, so the cell would say it twice.
+- Say a product's Amazon availability once per cell or sentence: never a second status or a second date beside the first.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one
   the kit's date.
 - If nothing on the page depends on the changes, return no edits.

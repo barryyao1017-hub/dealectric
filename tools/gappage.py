@@ -291,6 +291,8 @@ def _insert(draft: dict, item: dict) -> int:
     n = next_gnum()
     j = g.rstrip().rfind("]")
     gp.write_text(g[:j] + page_text(draft, n, item) + "\n" + g[j:])
+    import subprocess as _sp   # typed text, not tokens (DLC-429 step 3): a fresh process sees the entry just written
+    _sp.run([sys.executable, "tools/detokenize.py", draft["slug"]], cwd=ROOT, check=True)
     import pagelist   # the page's products list, which the build requires (DLC-429)
     pagelist.fill([draft["slug"]])
     return n

@@ -20,7 +20,7 @@ Commit growth/stock/facts.json and growth/stock/pending-pages.json with the docs
 queue is thrown away with its snapshot, the next build finds the same differences and queues them again.
 
     python3.12 src/facts.py mark SLUG [SLUG ...]   # the snapshot takes these products' current facts (no queueing)
-    python3.12 src/facts.py diff                   # what the next build would queue, without writing anything
+    python3.12 src/facts.py diff [--json]          # what the next build would queue, without writing anything
 """
 from __future__ import annotations
 
@@ -60,32 +60,23 @@ def _money(v) -> str:
     return "none" if v is None else f"{float(v):g}"
 
 
-# Not worth a page reread (DLC-411, 12-04: the 12-02 publish build queued 93 products, 25 for reworded ship dates and 8
-# for Amazon moves like $1,199 → $1,200). Pages quote Amazon's price through {price:slug}, which every build refills,
-# so only a move that could change a sentence's sense counts. The snapshot keeps the last reread figure, so small moves
-# add up until they cross the line.
-AMZ_MIN_ABS, AMZ_MIN_REL = 10.0, 0.02
-
-
-def _ship_date(v) -> str | None:
-    """The date part of a pre-order note ("Dec 7, 2026 (400 W solar panel)" -> "Dec 7, 2026"): the parenthesis names
-    what ships late and is reworded by store reads without the date moving."""
-    return str(v).split(" (")[0].strip() or None if v else None
+# Every move counts (DLC-429 step 4, Barry 12-07): pages are typed text, so a figure the build used to refill (an
+# Amazon price, a reworded ship note) now stands on the page as written until a reread corrects it. The DLC-411
+# threshold (Amazon moves under $10 and 2%, ship notes reworded without a new date) is gone.
 
 
 def describe(old: dict, new: dict, today: str) -> list[str]:
     """The changes in the page step's words ("price: 246.49 → 289.99", as the store check writes them)."""
     out = []
     p0, p1 = old.get("price"), new.get("price")
-    small_amazon = (new.get("amazon") and p0 and p1 and abs(p1 - p0) < AMZ_MIN_ABS and abs(p1 - p0) / p0 < AMZ_MIN_REL)
-    if p0 != p1 and not small_amazon:
+    if p0 != p1:
         out.append(f"price: {_money(p0)} → {_money(p1)}")
     if old.get("list_price") != new.get("list_price"):
         out.append(f"list price: {_money(old.get('list_price'))} → {_money(new.get('list_price'))}")
     if old.get("in_stock") != new.get("in_stock"):
         st = lambda v: "in stock" if v else "sold out"
         out.append(f"stock: {st(old.get('in_stock'))} → {st(new.get('in_stock'))}")
-    if _ship_date(old.get("preorder")) != _ship_date(new.get("preorder")):
+    if (old.get("preorder") or None) != (new.get("preorder") or None):
         out.append(f"ship date: {old.get('preorder') or 'ships now'} → {new.get('preorder') or 'ships now'}")
     c0, c1 = old.get("code"), new.get("code")
     if c0 != c1 and ("code" in old or "code" in new):
@@ -165,8 +156,7 @@ def on_build(products, best_offer, amz_price, index: dict) -> dict:
         added = enqueue(changed, index, today)
         print(f"facts: {len(changed)} products changed since the last build; their pages joined the reread queue "
               f"({added} new queue entries): {', '.join(sorted(changed)[:12])}{' …' if len(changed) > 12 else ''}")
-    # products with no change worth a reread keep their last reread facts, so small moves add up against them
-    _write_snap({s: (cur[s] if s in changed or s not in snap else snap[s]) for s in cur})
+    _write_snap(cur)
     return changed
 
 
@@ -197,6 +187,9 @@ if __name__ == "__main__":
     elif len(sys.argv) >= 2 and sys.argv[1] == "diff":
         B = _build_module()
         d = diff(current(B.ALL_PRODUCTS, B.best_offer, B.amz_price), _load(SNAP, {}), datetime.date.today().isoformat())
+        if "--json" in sys.argv:
+            print(json.dumps(d, ensure_ascii=False))
+            sys.exit(0)
         for s, items in sorted(d.items()):
             print(f"{s}: " + "; ".join(items))
         print(f"{len(d)} products would be queued")

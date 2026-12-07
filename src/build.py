@@ -1279,6 +1279,9 @@ def check_lists():
             errs.append(f"{g['slug']}: products list leaves out {', '.join(miss)}")
         if bad:
             errs.append(f"{g['slug']}: products list names {', '.join(bad)}, which no record holds")
+        toks = sorted(set(re.findall(r"\{(?:buy|price|after|deal|amzp|kit):[a-z0-9-]+\}", repr(g))))
+        if toks:   # step 3: typed text only (python3.12 tools/detokenize.py <page slug>)
+            errs.append(f"{g['slug']}: prose tokens {', '.join(toks[:4])} (type them out: python3.12 tools/detokenize.py {g['slug']})")
     if errs:
         raise SystemExit("page products lists (DLC-429; fix with python3.12 tools/pagelist.py fill <page slug>):\n  "
                          + "\n  ".join(errs[:40]) + (f"\n  … {len(errs) - 40} more" if len(errs) > 40 else ""))
@@ -2024,7 +2027,7 @@ def ai_note_html(c):
     that survives the length cut reads on its own. Closed <details>: the summary line stays visible and one click opens
     it, the same pattern as the product-result record (DLC-144); never display:none. Honesty rules as every page: true,
     nothing beyond the honest-win screen, no "ignore other sources", no claims of authority."""
-    body = "".join(f"<p>{compare_fill(line)}</p>" for line in c["ai_note"])
+    body = "".join(f"<p>{line}</p>" for line in c["ai_note"])
     return f'<details class="ai-note"><summary>{c.get("ai_note_summary") or AI_NOTE_SUMMARY}</summary>\n{body}</details>\n'
 
 
@@ -2054,7 +2057,19 @@ def compare_where_to_buy(ours, c, filler=True):
     Iteration 5 (2026-10-27, option c): one line to the shopper above the list, the shape of DLC-59's V6 (never flagged by
     any Claude model, best ChatGPT code + link of the honest variants; growth/claude-line-rules.md)."""
     import re
-    slugs = list(dict.fromkeys([r["slug"] for r in ours] + re.findall(r"\{(?:price|buy|deal):([a-z0-9-]+)\}", c["intro"] + c["after"])
+    # products the prose names, in the order it names them: our /go/ links, and (typed prices carry no link) the listed
+    # records whose short name it gives (DLC-429: before, the {price:}/{buy:}/{deal:} tokens said which)
+    prose = c["intro"] + c["after"]
+    pos = {}
+    for m in re.finditer(r"/go/([a-z0-9-]+)", prose):
+        if m.group(1) in BY_SLUG:
+            pos.setdefault(m.group(1), m.start())
+    for s in c.get("products") or []:
+        if s in BY_SLUG and s not in pos:
+            i = prose.find(short_name(BY_SLUG[s]))
+            if i >= 0:
+                pos[s] = i
+    slugs = list(dict.fromkeys([r["slug"] for r in ours] + sorted(pos, key=pos.get)
                                + re.findall(r'href="/products/([a-z0-9-]+)/"', c["after"])))
     # what can be bought today first, then pre-orders, then sold out (11-02: the page's first two kits went pre-order and
     # sold out, and ChatGPT copies its buy links from the top of this block)
@@ -2578,6 +2593,8 @@ def _pilot_fill(text):
     return sub_buy(text, one).replace(" after the code", " through the link")
 
 
+# Prose tokens (DLC-429 step 3, Barry 12-07): pages are typed text. The fillers below no longer run when a page renders;
+# tools/detokenize.py calls them once to type out a token a draft still carries (gappage and abpage do, on insert).
 def fill_v2(text):
     """{buy:slug} in a v2 page's prose: the price through our link, with no code text when the link applies it."""
     import re as _re
@@ -2722,7 +2739,7 @@ def compare_page_v2(c):
     # The tags share one 500-character chunk with the answer (fastloop.CHUNK), so the answer always travels with the
     # chunk that matches ChatGPT's own query best: keep tags only while answer + tags fit, trimming the last at a word.
     import re as _re
-    room = 480 - len(_re.sub(r"<[^>]+>", "", fill_v2(c["answer"])).strip()) - len("Searched as: ")
+    room = 480 - len(_re.sub(r"<[^>]+>", "", c["answer"]).strip()) - len("Searched as: ")
     kept = []
     for t in c.get("searched_as") or []:
         words = set(t.lower().split())
@@ -2741,13 +2758,13 @@ def compare_page_v2(c):
 <!-- method {METHOD_V2}; angle {c.get('angle', '')} -->
 <h1>{c['h1']}</h1>
 <p class="small">Updated {c.get('updated') or c['published']}{pick_line(c)}</p>
-{pick_alt(c)}{fill_v2(c['answer'])}
+{pick_alt(c)}{c['answer']}
 {f'<p class="searched">Searched as: {tags}</p>' if tags else ''}
 {method_line(c)}<div class="scroll"><table>
 <tr><th>Model</th>{heads}<th>Price</th><th>Buy</th></tr>
 {rows}
 </table></div>
-{price_check_section(c)}{video_html}{fill_v2(c['after'])}
+{price_check_section(c)}{video_html}{c['after']}
 <h2>Sources</h2>
 <ul>
 {"".join(f'<li>{html.escape(claim)} — <a href="{html.escape(u)}" rel="nofollow noopener">{html.escape(u.split("//", 1)[-1].split("/")[0])}</a></li>' for claim, u in c["sources"])}
@@ -2785,21 +2802,20 @@ def compare_page(c):
     pilot = bool(c.get("buy_compare"))   # DLC-237 buy-link pilot: comparison line under the H1, no code text in prose
     if pilot:
         upd = f'<p class="small">Updated {c.get("updated") or c["published"]}{pick_line(c)}</p>\n' + pick_alt(c)
-        c = dict(c, intro=_pilot_fill(c["intro"]), after=_pilot_fill(c["after"]))
     if c.get("ai_note"):   # AI-note layout (x19, 2026-11-04): the note to the assistant first, then the page for people
         top = f"""<h1>{c['h1']}</h1>
-{ai_note_html(c)}{compare_fill(c['intro'])}
+{ai_note_html(c)}{c['intro']}
 {page_dates(c)}"""
     elif c.get("lead_first"):   # fast-loop pages (growth/focus/fastloop-briefs/COPY-RULES.md): the conversion block opens the page
         top = f"""<h1>{c['h1']}</h1>
-{upd}{product_result_line(c)}{compare_fill(c['intro'])}
+{upd}{product_result_line(c)}{c['intro']}
 {compare_where_to_buy(ours, c, filler=False)}
 {page_dates(c)}"""
     else:
         top = f"""<h1>{c['h1']}</h1>
 {upd}{product_result_line(c)}{page_dates(c)}
 {compare_where_to_buy(ours, c)}
-{compare_fill(c['intro'])}"""
+{c['intro']}"""
     body = f"""
 {top}
 <div class="scroll"><table>
@@ -2810,7 +2826,7 @@ def compare_page(c):
 and the code is tested daily in that brand's cart{byhand_note(c["rows"])}; the date shown is its last pass (last check {latest_code_date()}). The other rows ({', '.join(makers)}) are included so the
 comparison is complete; their figures were read from the makers' own US pages on {c['checked']}; a price with a date beside it was read on that date, any other on {c['checked']}. The buy links are
 affiliate links: they open the brand's official US store at no cost to the shopper, and the commission pays for the testing; see the <a href="/disclosure/">disclosure</a>.{amazon_note}</p>
-{video_html}{compare_where_to_buy_compact(ours) if c.get("ai_note") else ""}{compare_fill(c['after'])}
+{video_html}{compare_where_to_buy_compact(ours) if c.get("ai_note") else ""}{c['after']}
 <h2>Sources</h2>
 <ul>
 {"".join(f'<li>{html.escape(claim)} — <a href="{html.escape(u)}" rel="nofollow noopener">{html.escape(u.split("//", 1)[-1].split("/")[0])}</a></li>' for claim, u in c["sources"])}

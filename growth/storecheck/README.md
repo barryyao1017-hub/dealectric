@@ -194,6 +194,18 @@ page rereads like any record's; the page step edits the row's typed cells and ev
 IDENTITY or moved-listing flag on a rival record is worked like any other: fix its url or mark it sold out. The backfill
 was `tools/trackbackfill.py` (690 records). Cost of reading them: DLC-428.
 
+## Typed text and every move reread (DLC-429 steps 3 and 4, Barry 2026-12-07)
+
+Comparison pages carry no `{buy:}`, `{price:}`, `{after:}`, `{deal:}`, `{amzp:}` or `{kit:}` tokens any more: on 12-07
+`tools/detokenize.py` typed out 1,724 tokens on 488 pages as the build rendered them that day, and the build refuses a
+token since. Nothing on such a page updates itself, so `src/facts.py` queues every move of a listed product's price
+(Amazon's included, however small), list price, stock, ship note (any rewording) or code, and the page step rereads them
+the same morning: `pages` merges the build's facts diff into the settle step's changes, so Amazon moves are not left for
+the next day. The page step runs 10 workers and up to 600 pages a run (was 3 and 60). Patterns 25, 31 and 56 (Amazon
+prices typed beside tokens, a status said twice beside a token, a {buy:} that dropped the ship note) change meaning:
+there is no token to lean on, so the page step corrects every typed figure itself. A typed "last passed <date>" for a
+code is not a fact the snapshot follows; claimlint's stale check flags it after 14 days.
+
 ## Daily audit (`audit.py`, Barry, since 2026-12-04)
 
 The fact check of 12-03/12-04 ran seven rounds of blind auditors over the same 44 pages. Wrong claims fell from 21% (round 1) to 1–2% by round 3 and stayed there: each round fixed only the instances it was shown, so a known kind kept coming back (a row quoting one store and linking another was found again in round 7 on five rows), stores moved under the fixes (Jackery's ship date changed overnight), and each auditor caught old errors the others missed. So the audit now measures the routine itself, every day, after it publishes (SKILL step 9c):

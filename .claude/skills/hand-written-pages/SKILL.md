@@ -18,8 +18,9 @@ Steps for a new page:
 2. Records first. For each product: ours already? (`grep -n '<model>' src/products.py`). Ours, by a brand we have a
    program with: a full record. A rival: a `track_only` record (fields in the checklist). Amazon-only: an `asin` row or
    an Amazon record.
-3. Write the entry: rows with `slug` / `track` / `kit` / `asin`; tokens for our prices; `ptype`, `flow.cluster`,
-   `published`, `checked`.
+3. Write the entry: rows with `slug` / `track` / `kit` / `asin`; every price, code and stock note typed with its read
+   date (a draft with `{buy:slug}`-style tokens: `python3.12 tools/detokenize.py <slug>` types them out as the build
+   rendered them; the build refuses tokens); `ptype`, `flow.cluster`, `published`, `checked`.
 4. `python3.12 tools/pagelist.py fill <slug>`, then add any nickname the page uses to `"products"` by hand.
 5. Build, `python3.12 tools/pagelist.py check`, claimlint, commit and push under the repo lock (checklist, last part).
 

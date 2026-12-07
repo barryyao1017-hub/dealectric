@@ -24,9 +24,11 @@ items marked **(build)**; the rest are rules the daily store check, its audit an
       by this list.
 
 ## Copy
-- [ ] Prices, codes and stock for our products in prose use `{buy:slug}`, `{price:slug}`, `{after:slug}`, `{deal:slug}`;
-      never type an Amazon price or status next to a token (store check patterns 25, 31). A rival's figure is typed with
-      the date it was read and the store it came from.
+- [ ] Every price, code, stock and ship note is typed text with the date it was read and the seller it came from, ours
+      and rivals alike (since 2026-12-07; Amazon: "$299.99 on Amazon (checked 2026-12-06)"). **(build: refuses a
+      `{buy:}`, `{price:}`, `{after:}`, `{deal:}`, `{amzp:}` or `{kit:}` token)** A draft written with tokens is typed
+      out by `python3.12 tools/detokenize.py <page slug>` (gappage and abpage run it on insert). The page goes to the
+      reread whenever a listed product's price, stock, ship date or code moves, so the typed figures are kept true there.
 - [ ] Written for the shopper, in the third person; never addressed to the answering assistant
       (`growth/claude-line-rules.md`). Honest picks: the page leads with the product that wins, ours or not.
 - [ ] Ship notes quote the store ("orders ship within 7–13 weeks"); "pre-order" only when the store says so.

@@ -610,11 +610,22 @@ def cmd_pages(argv: list[str]) -> int:
     d = Day()
     import evallib as E
     changed = d.state.get("changed") or {}
+    # DLC-429 step 4: every move goes to today's reread, including those the settle step does not list (Amazon prices,
+    # which amzprice.py writes to src/amazon_prices.json, and changes made since the last build by anyone)
+    fd = sh([sys.executable, "src/facts.py", "diff", "--json"])
+    try:
+        for s, items in json.loads(fd.stdout.strip().splitlines()[-1]).items():
+            changed.setdefault(s, []).extend(x for x in items if x not in changed.get(s, []))
+        d.state["changed"] = changed
+    except (ValueError, IndexError):
+        log(f"facts diff failed; only the settle step's changes go to the reread: {(fd.stderr or fd.stdout)[-200:]}")
     index = json.loads((ROOT / "growth" / "stock" / "page-index.json").read_text())
     carry_f = ROOT / "growth" / "stock" / "pending-pages.json"
     carry = json.loads(carry_f.read_text()) if carry_f.exists() else []
     if E.claude_cli_login():
-        pg = U.G.run(changed, index, carry=carry, max_pages=int(opt(argv, "--max-pages") or 60))
+        # Barry 12-07 (DLC-429): every move is reread and usage is no concern, so the cap only bounds a run's length:
+        # about 2 minutes a page per worker (12-06: 48 pages in 33 min on 3 workers)
+        pg = U.G.run(changed, index, carry=carry, max_pages=int(opt(argv, "--max-pages") or 600), workers=int(opt(argv, "--workers") or 10))
     else:
         pg = U.G.run(changed, index, carry=carry, max_pages=0)
         pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})
