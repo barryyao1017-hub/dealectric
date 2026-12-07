@@ -75,6 +75,11 @@ so settle writes the right fact, and logs the day to `readaudit-log.jsonl`. `sum
 the 7-day share of fields Haiku got wrong per stratum. Test 12-06: 4 products, 20 fields, no disagreement, 2.5 min,
 about $0.54 per product at Fable's list price. The page-level blind audit (step 9c, "Daily audit") still runs too.
 
+**Fable pause** (Barry 12-06): when Fable's usage limit is reached, the three Fable checks (reader audit, code audit,
+the step-9c blind audit) are skipped, with no fallback model, until the time in `fable-paused.json`; delete the file to
+resume early. Set on 12-06 after the first run used up Fable's quota (code audit 117 pairs $29, reader audit $7 at list
+price); it resets Dec 9 4 pm PT, so the 12-07, 12-08 and 12-09 runs go without Fable audits.
+
 **Code audit** (`tools/storecheck/codeaudit.py`, brief `code-audit-brief.md`). After the cart checks, a pair goes to an
 auditor (a Fable 5.2 agent in its own browser context; Barry 12-06: the auditor is Fable, the readers Haiku) when its answer shows a sign of doubt:
 

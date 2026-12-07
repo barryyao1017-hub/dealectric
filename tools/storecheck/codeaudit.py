@@ -217,6 +217,9 @@ def run_batch(d: Path, name: str, items: list[dict], model: str) -> dict:
 
 
 def cmd_run(argv: list[str]) -> int:
+    if AR.fable_paused() and not opt(argv, "--model"):
+        print(f"{'code' if 'code' in __file__ else 'reader'} audit: {AR.fable_paused()}", flush=True)
+        return 0
     day = opt(argv, "--day") or dt.datetime.now(dt.timezone.utc).date().isoformat()
     d = audit_dir(day)
     sig = json.loads((d / "signals.json").read_text())

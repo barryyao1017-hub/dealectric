@@ -52,6 +52,22 @@ Your products are in {items}; work through them all, in the order listed.
 Write your results to {out}. Do not open any other file under {root} except the ones the brief names."""
 
 
+FABLE_PAUSE = ROOT / "growth" / "storecheck" / "fable-paused.json"
+
+
+def fable_paused() -> str | None:
+    """Barry 12-06: when Fable's usage limit is reached, the Fable audits are skipped (no fallback model) until the time in
+    growth/storecheck/fable-paused.json; delete the file to resume early. Returns why, or None when Fable may run."""
+    try:
+        j = json.loads(FABLE_PAUSE.read_text())
+        until = dt.datetime.fromisoformat(j["until"].replace("Z", "+00:00"))
+    except (OSError, ValueError, KeyError):
+        return None
+    if dt.datetime.now(dt.timezone.utc) >= until:
+        return None
+    return f"skipped: Fable paused until {j['until']} ({j.get('why', '')[:120]})"
+
+
 def opt(argv, k, default=None):
     return argv[argv.index(k) + 1] if k in argv else default
 

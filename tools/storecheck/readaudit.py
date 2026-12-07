@@ -127,6 +127,9 @@ def cmd_sample(argv) -> int:
 
 
 def cmd_run(argv) -> int:
+    if AR.fable_paused() and not opt(argv, "--model"):
+        print(f"{'code' if 'code' in __file__ else 'reader'} audit: {AR.fable_paused()}", flush=True)
+        return 0
     day = day_of(argv)
     d = rdir(day)
     items = json.loads((d / "sample.json").read_text())["items"]

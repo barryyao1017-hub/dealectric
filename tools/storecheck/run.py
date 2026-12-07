@@ -207,6 +207,11 @@ def do_code_audit(d: Day) -> None:
     """Barry 12-06: cart answers that show a sign of doubt go to auditor agents (tools/storecheck/codeaudit.py), whose
     answer becomes the pair's newest row; the agent reviews every answer the auditor overturned."""
     step = {"at": time.strftime("%H:%M")}
+    if AR.fable_paused():
+        d.state["steps"]["code_audit"] = {**step, "skipped": AR.fable_paused()}
+        d.save()
+        log(f"code audit: {AR.fable_paused()}")
+        return
     for args, to in ((["signals", "--day", d.codes_day, "--stock-day", d.day], 600), (["run", "--day", d.codes_day], 3 * 3600),
                      (["apply", "--day", d.codes_day], 600)):
         r = sh([sys.executable, "tools/storecheck/codeaudit.py", *args], timeout=to)
@@ -318,7 +323,11 @@ def cmd_check(argv: list[str]) -> int:
         d.save()
         log(f"agent reads: {d.state['steps']['agents']['line']}")
     raud = None
-    if agents is not None and "read_audit" not in skip and AR.load_status(d.day):
+    if agents is not None and "read_audit" not in skip and AR.fable_paused():
+        d.state["steps"]["read_audit"] = {"line": AR.fable_paused()}
+        d.save()
+        log(f"reader audit: {AR.fable_paused()}")
+    elif agents is not None and "read_audit" not in skip and AR.load_status(d.day):
         # Barry 12-06: Fable agents re-read, blind, a random sample of Haiku's reads, half changed, half unchanged.
         ra = f"{sys.executable} tools/storecheck/readaudit.py"
         raud = subprocess.Popen(["sh", "-c", f"{ra} sample --day {d.day} && {ra} run --day {d.day} && {ra} compare --day {d.day}"],
@@ -388,10 +397,10 @@ def status_text(d: Day) -> str:
     L.append(f"Agent reads (store products, Haiku): {ag.get('line')}" if ag else "Agent reads: not run.")
     ra = st.get("read_audit")
     if ra:
-        L.append(f"Reader audit: {ra.get('line')} (findings: growth/stock/{d.day}/readaudit/findings.json; set each cause, then `readaudit.py close`)")
+        L.append(f"Reader audit: {ra.get('line')}" if str(ra.get("line", "")).startswith("skipped") else f"Reader audit: {ra.get('line')} (findings: growth/stock/{d.day}/readaudit/findings.json; set each cause, then `readaudit.py close`)")
     ca = st.get("code_audit")
     if ca:
-        L.append(f"Code audit: {ca.get('signals', '')} {ca.get('apply', '')}".strip())
+        L.append(f"Code audit: {ca['skipped']}" if ca.get("skipped") else f"Code audit: {ca.get('signals', '')} {ca.get('apply', '')}".strip())
         L += [f"  - OVERTURNED {x}" for x in ca.get("overturned") or []]
     for k, label in (("amazon", "Amazon prices"), ("kits", "Kits"), ("links", "Links"), ("rowlinks", "Row links")):
         s = st.get(k)
