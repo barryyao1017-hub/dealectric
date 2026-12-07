@@ -64,6 +64,10 @@ def _set(block: str, key: str, val) -> str:
         return re.sub(r',\s*"%s": (\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\]|\\.)*"|[-\d.]+|True|False|None)' % key, "", block, count=1)
     if pat.search(block):
         return pat.sub(lambda m: f'"{key}": {val!r}', block, count=1)
+    if re.search(r"'%s': " % key, block) or ("'price': " in block and '"price": ' not in block):
+        # 12-07: records written with single-quoted keys ('price': ...) matched nothing here, so every change to them
+        # was reported but never written. Refuse instead of returning the block unchanged.
+        raise ValueError(f"record uses single-quoted keys; _set cannot write {key!r}: {block[:80]}")
     return re.sub(r'("price": (?:[-\d.]+|None))', lambda m: m.group(1) + f', "{key}": {val!r}', block, count=1)
 
 

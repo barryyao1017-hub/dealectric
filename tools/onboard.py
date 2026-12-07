@@ -55,8 +55,10 @@ def program_entry(program: str) -> dict:
 
 
 def record_line(rec: dict) -> str:
-    rest = {k: v for k, v in rec.items() if k != "slug"}
-    return '{"slug": ' + json.dumps(rec["slug"]) + ", " + repr(rest)[1:] + ","
+    # Top-level keys double-quoted like every other record: tools/upkeep/apply.py's _set and setfact.py match
+    # "price": etc. only (12-07: 71 records written with repr()'s 'price' took no store-check change all day)
+    rest = ", ".join(f"{json.dumps(k)}: {v!r}" for k, v in rec.items() if k != "slug")
+    return '{"slug": ' + json.dumps(rec["slug"]) + ", " + rest + "},"
 
 
 def promote(rec: dict, program: str, today: str) -> dict:
