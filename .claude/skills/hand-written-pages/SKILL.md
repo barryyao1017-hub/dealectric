@@ -16,7 +16,7 @@ Steps for a new page:
 1. Research and draft the page (the `chatgpt-discoverability` skill for titles and copy; `page-flow` when it belongs to
    a cluster's decision map, which it usually does: prefer adding the line to the map).
 2. Records first. For each product: ours already? (`grep -n '<model>' src/products.py`). Ours, by a brand we have a
-   program with: a full record. A rival: a `track_only` record (fields in the checklist). Amazon-only: an `asin` row or
+   program with: a full record. A rival: a `track_only` record (fields in the checklist) whose url sells it: run `tools/rivalcheck.py check <slug>`, or `nostore` (the build refuses a rival with neither). Amazon-only: an `asin` row or
    an Amazon record.
 3. Write the entry: rows with `slug` / `track` / `kit` / `asin`; every price, code and stock note typed with its read
    date (a draft with `{buy:slug}`-style tokens: `python3.12 tools/detokenize.py <slug>` types them out as the build

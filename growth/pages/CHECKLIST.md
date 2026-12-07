@@ -12,6 +12,7 @@ items marked **(build)**; the rest are rules the daily store check, its audit an
       `price` as read, `in_stock`, `preorder` or `lead` in the store's own words, and `verified` (the read date). The
       store check reads it daily; it gets no page, /go/ link or buy line. A brand we do have a program with gets a full
       record (`tools/gappage.py` validates one).
+      The rival record's `url` must be a page where that exact product can be bought (a buy box with a price: the maker's US store first, else a major retailer), never a spec page, help article, dealer locator or 404. Confirm it with `python3.12 tools/rivalcheck.py check <slug>` (stamps `buy_ok`), or, when nowhere sells it new in the US, `rivalcheck.py nostore <slug> --why "..."`. **(build: refuses a rival record with neither `buy_ok` nor `no_store`; Barry 12-07.)**
 - [ ] No second record for a product we already list: search `src/products.py` for the brand and model first; the same
       store page means the same record. A second *listing* (Amazon vs the brand's store) may have its own record.
 - [ ] Product facts change only through `tools/setfact.py`, never by hand.

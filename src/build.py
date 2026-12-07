@@ -1263,6 +1263,13 @@ _badtrack = sorted({f'{g["slug"]}: {r["track"]}' for g in GAP_PAGES + COMPARISON
                     if r.get("track") and r["track"] not in TRACK_BY_SLUG and r["track"] not in BY_SLUG})
 if _badtrack:
     raise SystemExit("rows whose \"track\" names no record in src/products.py: " + ", ".join(_badtrack))
+# Barry 12-07: a rival record points at a page where it can be bought (buy_ok) or says there is none (no_store);
+# a url with no buy box costs a read every day and its table rows never refresh. Fix with tools/rivalcheck.py.
+_nobuy = sorted(s for s, p in TRACK_BY_SLUG.items() if not p.get("buy_ok") and not p.get("no_store"))
+if _nobuy:
+    raise SystemExit(f"rival records with no confirmed buy page ({len(_nobuy)}): " + ", ".join(_nobuy[:30])
+                     + ("…" if len(_nobuy) > 30 else "") + "\nRun python3.12 tools/rivalcheck.py check <slug> (a reader confirms the "
+                     "url sells it), or find a US page that does (seturl), or mark it: rivalcheck.py nostore <slug> --why \"...\"")
 
 
 def check_lists():

@@ -64,6 +64,15 @@ Amazon products on weekends.
 **Trial** until 2026-12-08: settle uses the agents' answers; `agentread.py diff` lists where they disagree with the
 script reader and the run's agent reads up to 10 of them itself and reports right / wrong / unclear.
 
+**Rival records: buyable or "no store"** (Barry 12-07, follow-up to DLC-428/429). Every `track_only` record carries
+`buy_ok: "<date>"` (a reader found the exact product with a price at its url) or `no_store: "<date>: <why>"`; the
+build refuses one with neither (`tools/rivalcheck.py`: check, seturl, nostore, missing). No-store records are left out
+of the daily agent and script reads except once a week, on the weekday they were marked (`agentread.due`), and settle
+flags NO-STORE BUYABLE when that weekly read finds one for sale again. Rival records on amazon.com (no program, an
+Amazon url) are left to the script reader like ours. 12-07: 476 of 601 rivals stamped buy_ok from that day's agent
+reads; the other 125 (spec pages, help articles, dealers, blocked stores, no url) were researched by Sonnet agents on
+`rival-backfill-brief.md` and re-pointed or marked no store.
+
 **Disagreement judge** (`tools/storecheck/judge.py`, brief `judge-brief.md`, Barry 12-07). Where the Haiku agent
 and the script reader disagree on stock, price or ship date (12-06: 65 of 659 products, 9.9%; 12-07: 176 of 1,333,
 13.2%), a Fable 5.2 agent gets the record's facts and both answers with their evidence, reads the store itself on the

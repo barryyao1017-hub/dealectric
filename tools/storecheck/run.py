@@ -129,7 +129,8 @@ class Day:
 
 def selection(state: dict) -> list[dict]:
     sel = state.get("selection") or {}
-    return U.R.select(U.fresh_products(), set(sel["slugs"]) if sel.get("slugs") else None, set(sel["brands"]) if sel.get("brands") else None)
+    ps = U.R.select(U.fresh_products(), set(sel["slugs"]) if sel.get("slugs") else None, set(sel["brands"]) if sel.get("brands") else None)
+    return ps if sel.get("slugs") else [p for p in ps if AR.due(p)]   # Barry 12-07: no_store records once a week
 
 
 def demand_slugs() -> set:
@@ -593,6 +594,11 @@ def cmd_settle(argv: list[str]) -> int:
                          f"record sold out with tools/setfact.py and set amz_redirect on it to what the listing opens now (\"the Elite 30 mini "
                          f"station alone (B0HMJ527CS, $249.99, sold by Bluetti), with no solar panel\"), so its page says that once instead of "
                          f"\"unavailable\" + \"sold out\" + \"no new unit\" (pattern 52); if it is ours, add amz_title_ok")
+    for s, st in statuses.items():   # Barry 12-07: a record marked no_store that reads as buyable again (its weekly read)
+        p_ = by.get(s) or {}
+        if p_.get("no_store") and st.get("status") in ("now", "pre") and st.get("price") is not None:
+            flags.append(f"{s}: NO-STORE BUYABLE: marked \"{p_['no_store']}\", but today's read found it for ${st['price']} at {p_.get('url')}. "
+                         f"If it is this exact product, run python3.12 tools/rivalcheck.py check {s} (it clears no_store)")
     for s, st in statuses.items():   # 12-06: the agent reader found another product, variant or no buy box at the record's url
         if st.get("store_identity"):
             flags.append(f"{s}: STORE IDENTITY {st['store_identity']}. Nothing was recorded from this read. Open the record's url: if "

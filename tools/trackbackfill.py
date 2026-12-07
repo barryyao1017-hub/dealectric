@@ -143,7 +143,8 @@ def main(apply: bool) -> int:
     head = ("\n\n# ---------------- rival records (track_only, DLC-429): read daily, never linked; one per comparison-table "
             "product we have no record of ----------------\n")
     pp.write_text(txt[:i] + head + body.rstrip(",\n") + ",\n" + txt[i + 1:])
-    print("written")
+    print("written; the build refuses the new rival records until each is confirmed buyable or marked no store: "
+          "python3.12 tools/rivalcheck.py missing, then check <slugs> / nostore <slug> --why ... (Barry 12-07)")
     return 0
 
 

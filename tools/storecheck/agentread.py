@@ -76,8 +76,21 @@ def day_dir(day: str) -> Path:
     return ROOT / "growth" / "stock" / day
 
 
-def is_amazon(p: dict) -> bool:
-    return str(p.get("program", "")).startswith("amazon")
+def is_amazon(p: dict) -> bool:   # 12-07: rival records on Amazon carry no program, only an amazon.com url
+    return str(p.get("program") or "").startswith("amazon") or "amazon.com/" in (p.get("url") or "")
+
+
+def due(p: dict, day: dt.date | None = None) -> bool:
+    """Barry 12-07: a record marked no_store (nowhere to buy it) is read once a week, on the weekday it was marked, in case
+    it goes on sale again; every other record every day."""
+    ns = p.get("no_store")
+    if not ns:
+        return True
+    try:
+        since = dt.date.fromisoformat(str(ns)[:10])
+    except ValueError:
+        return True
+    return ((day or dt.date.today()) - since).days % 7 == 0
 
 
 def target_url(p: dict) -> str:
@@ -92,7 +105,7 @@ def store_products(slugs: set | None = None) -> list[dict]:
     import products
     importlib.reload(products)
     return [p for p in getattr(products, "ALL_PRODUCTS", products.PRODUCTS) if p["slug"] not in products.RETIRED and not is_amazon(p) and p.get("url")
-            and (not slugs or p["slug"] in slugs)]
+            and (not slugs or p["slug"] in slugs) and (slugs or due(p))]
 
 
 def item(p: dict) -> dict:
