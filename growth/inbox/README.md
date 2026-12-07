@@ -50,8 +50,11 @@ due.
    `growth/codes/README.md`. A code that fails the cart test is recorded `publish: false` and the brand is told what
    the cart answered. A store whose cart cannot be tested unattended (bot check) leaves the code unpublished and goes
    to "Held for Barry".
-4. **Approvals**: a new approval gets `src/links.json`, its products and pages (the brand onboarding recipe, as for
-   Rexing on 2026-12-04) and a code ask. A large onboarding (more than ~8 records) may be started as its own Claude
+4. **Approvals**: a new approval gets `src/links.json` (ids, home, rate, cookie_days), then
+   `python3.12 tools/onboard.py <Brand> --program <network:key>` (DLC-429, since 2026-12-07), which turns the brand's
+   rival records (the `track_only` products our comparison tables already name) into ours and gives their rows our buy
+   link; build, check the pages that gained a link, publish. Then its other products and pages (the brand onboarding
+   recipe, as for Rexing on 2026-12-04) and a code ask. A large onboarding (more than ~8 records) may be started as its own Claude
    session; the report says which.
 5. **Other program work the mail calls for**: accepting a network invitation to join a program; answering a
    network's or brand's questions about our site, traffic sources or promotion methods (truthfully, from the repo and

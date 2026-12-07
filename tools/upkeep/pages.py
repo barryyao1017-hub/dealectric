@@ -261,4 +261,10 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
         f.write_text(new)
         report["pages"].append({"page": page, "source": source, "edits": len(edits) - len(bad), "skipped": bad,
                                 "notes": res.get("notes", ""), "log": [{"old": e["old"][:300], "new": e["new"][:300], "why": e.get("why", "")} for e in edits if e["old"][:80] not in bad]})
+    edited = sorted({p["page"].strip("/") for p in report["pages"] if p["source"] in ("src/gaps.py", "src/compare.py")})
+    if edited:   # an edit that names another product (a {buy:} token, a link) adds it to the page's products list (DLC-429)
+        import sys as _sys
+        _sys.path.insert(0, str(ROOT / "tools"))
+        import pagelist
+        pagelist.fill(edited)
     return report

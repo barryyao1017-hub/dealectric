@@ -92,7 +92,12 @@ def main(apply: bool) -> int:
                 key = norm_url(r["url"]) if r.get("url") else f'{r.get("brand", "")}|{r.get("model", "")}'.lower()
                 groups.setdefault(key, []).append((src, slug, r, rn))
     records, inserts = [], collections.defaultdict(list)
+    ours_url = {norm_url(p["url"]): p["slug"] for p in P.PRODUCTS if p.get("url")}
     for key, items in groups.items():
+        if key in ours_url:   # a row linking the store page of a record we have: point it there (12-07: 15 such rows)
+            for src, pg, _, rn in items:
+                inserts[src].append((rn.lineno, rn.col_offset, ours_url[key]))
+            continue
         src, page, r, _ = items[0]
         names = collections.Counter((x[2].get("brand") or "", x[2].get("model") or "") for x in items)
         brand, model = names.most_common(1)[0][0]

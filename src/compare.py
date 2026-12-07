@@ -110,7 +110,8 @@ COMPARISONS = [
   ("La Crosse BC1000 page and manual", "https://www.lacrossetechnology.com/products/bc1000"),
   ("SkyRC MC3000 page and manual v1.17", "https://www.skyrc.com/MC3000_Charger"),
  ],
- "published": "2026-10-23", "checked": "2026-10-23"},
+ "published": "2026-10-23", "checked": "2026-10-23",
+ "products": ['bonai-16-bay-aa-aaa-charger', 'ebl-808u-c9041uw-8-bay', 'ebl-c9008-8-bay-lcd', 'la-crosse-technology-bc1000-alpha-power', 'panasonic-eneloop-bq-cc63', 'panasonic-eneloop-bq-cc65', 'powerex-maha-energy-mh-c800s', 'powerex-maha-energy-mh-c801d', 'skyrc-mc3000', 'tenergy-premium-pro-aa-2800mah-20-pack', 'tenergy-tn438-16-bay-nimh-charger', 'tenergy-tn480u-8-bay-nimh-charger', 'xtar-bc8']},
 
 # ---------------- Q17: LiFePO4 vs NMC ----------------
 # Agent queries seen: "portable power station LiFePO4 NMC battery chemistry manufacturer comparison 2026", "LiFePO4 vs NMC
@@ -211,7 +212,8 @@ COMPARISONS = [
   ("Goal Zero product pages (Yeti 1000X, 1500X, PRO 4000)", "https://goalzero.com/products/yeti-pro-4000-power-station"),
   ("DJI Power 1000 specifications", "https://www.dji.com/power-1000/specs"),
  ],
- "published": "2026-10-23", "checked": "2026-10-23"},
+ "published": "2026-10-23", "checked": "2026-10-23",
+ "products": ['allpowers-p1800-1024wh', 'allpowers-r4000-3456wh', 'allpowers-r600-299wh', 'allpowers-s2000-pro-1451wh', 'anker-solix-c1000-gen-2-2', 'anker-solix-c2000-gen-2', 'anker-solix-c2000-gen-2-2', 'anker-solix-c300-dc', 'anker-solix-c300-dc-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bluetti-elite-300', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'goal-zero-yeti-1000x', 'goal-zero-yeti-1500x', 'goal-zero-yeti-pro-4000', 'jackery-explorer-1000-original', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-explorer-300d', 'tenergy-t320-300wh-power-station']},
 
 # ---------------- Q21: solar watts to recharge 1,000 Wh ----------------
 # Agent queries seen: "how many watts solar panel to recharge 1000Wh portable power station solar charging losses peak sun
@@ -295,7 +297,8 @@ COMPARISONS = [
   ("DJI Power solar panel adapter module (MPPT): 12–30 V, 200 W per channel, 400 W per station; 300W set recharge times", "https://store.dji.com/product/dji-power-solar-panel-adapter-module-mppt"),
   ("Panel pages: EcoFlow 400W, NextGen 220W Bifacial and 160W; Jackery SolarSaga 200W and 100 Prime; Anker SOLIX PS200 and PS400 Bifacial; BLUETTI 350W and SP200L; Goal Zero Nomad 200 and Boulder 200; Renogy 200W suitcase; DJI Zignes 100W (US stores, 2026-10-23)", "https://us.ecoflow.com/products/400w-portable-solar-panel"),
  ],
- "published": "2026-10-23", "checked": "2026-10-23"},
+ "published": "2026-10-23", "checked": "2026-10-23",
+ "products": ['allpowers-p1800-1024wh', 'allpowers-r600-299wh', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'anker-solix-ps200-bifacial', 'anker-solix-ps400-bifacial', 'bluetti-350w-solar-panel', 'bluetti-ac180', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bluetti-sp200l-200-w', 'dji-power-1000', 'dji-zignes-100w', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-nextgen-160w', 'ecoflow-nextgen-220w-bifacial', 'goal-zero-boulder-200-briefcase', 'goal-zero-nomad-200', 'goal-zero-yeti-1000x', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-solarsaga-100-prime', 'jackery-solarsaga-200w-bifacial', 'renogy-200-w-12-v-n-type-suitcase-kit', 'tenergy-t320-300wh-power-station']},
 
 # ---------------- Q12 (Q04, Q05, Q09): Qi2 vs Qi2.2 vs MagSafe ----------------
 # DLC-24 topic 3. Shopper questions: "What's the difference between Qi2, Qi2.2 and MagSafe?" (Q12), "Which power banks
@@ -457,6 +460,7 @@ COMPARISONS = [
   ("UGREEN product pages: MagFlow Pro Qi2 25W 3-in-1 (iPhone 16 needs iOS 26; 45 W adapter; TEC cooling) and MagFlow Pro 10,000 mAh power bank", "https://us.ugreen.com/products/magflow-pro-qi2-25w-3-in-1-wireless-charger"),
   ("ESR and Baseus product pages for the six Dealectric products (ESR CryoBoost 3-in-1, Magnetic Charging Pad, HaloLock car charger, 100W 6-in-1; Baseus PicoGo AM52, Nomos 5-in-1)", "https://www.esrtech.com/products/3-in-1-25w-qi2-2-wireless-charging-station-us-plug-black"),
  ],
- "published": "2026-10-27", "checked": "2026-10-27"},
+ "published": "2026-10-27", "checked": "2026-10-27",
+ "products": ['anker-maggo-2-pro-a110r', 'anker-prime-wireless-charging-station-3-in-1-dock-stand-a25x7', 'apple-iphone-air-magsafe-battery', 'apple-magsafe-charger-1-m-or-2-m', 'baseus-nomos-5-in-1-140w-qi2', 'baseus-picogo-am52-qi2-2-10000mah-45w', 'belkin-ultracharge-3-in-1-foldable-magnetic-charger-wiz037', 'belkin-ultracharge-magnetic-charger-qi2-25w-wia014', 'belkin-ultracharge-magnetic-wireless-car-charger-vent-mount-qi2', 'belkin-ultracharge-pro-10k-magnetic-ring-power-bank-bpd014', 'belkin-ultracharge-pro-3-in-1-magnetic-charging-dock-with-qi2', 'esr-100w-6-in-1-magsafe-cryoboost-station', 'esr-cryoboost-3-in-1-qi2-2-25w-stand', 'esr-halolock-15w-wireless-car-charger-cryoboost', 'esr-qi2-mini-wireless-charger-15w', 'google-pixelsnap-charger', 'ugreen-magflow-pro-10000mah-qi2-25w-magnetic-power-bank', 'ugreen-magflow-pro-qi2-25w-3-in-1-wireless-charger']},
 
 ]

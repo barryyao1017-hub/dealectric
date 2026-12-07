@@ -291,6 +291,8 @@ def _insert(draft: dict, item: dict) -> int:
     n = next_gnum()
     j = g.rstrip().rfind("]")
     gp.write_text(g[:j] + page_text(draft, n, item) + "\n" + g[j:])
+    import pagelist   # the page's products list, which the build requires (DLC-429)
+    pagelist.fill([draft["slug"]])
     return n
 
 

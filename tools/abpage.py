@@ -623,6 +623,11 @@ def apply(slug: str, local: bool) -> dict:
             g = gp.read_text()
             j = g.rstrip().rfind("]")
             gp.write_text(g[:j] + text + "\n" + g[j:])
+        import pagelist   # the page's products list, which the build requires (DLC-429); a rebuild keeps the old list's slugs
+        old_list = (old or {}).get("products") if isinstance(old, dict) else None
+        if old_list:
+            pagelist.write_lists({slug: list(old_list)})
+        pagelist.fill([slug])
         gappage.end_edit()   # restore() puts back only what this run wrote (DLC-267)
         if draft.get("products"):
             sh("python3.12", "tools/images.py", *[p["slug"] for p in draft["products"]])

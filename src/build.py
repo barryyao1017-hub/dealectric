@@ -1259,6 +1259,31 @@ if _badtrack:
     raise SystemExit("rows whose \"track\" names no record in src/products.py: " + ", ".join(_badtrack))
 
 
+def check_lists():
+    """DLC-429 (Barry 12-07): every page in gaps.py / compare.py lists the records it names in "products", which the page
+    index is built from. Refuse a page with no list, a list naming a slug no record holds, or a row, {buy:}-style token or
+    /go/ or /products/ link whose product the list leaves out. Fix: python3.12 tools/pagelist.py fill <page slug>."""
+    import pageindex as _pi
+    known = set(BY_SLUG) | set(TRACK_BY_SLUG)
+    allby = {**BY_SLUG, **TRACK_BY_SLUG}
+    errs = []
+    for g in GAP_PAGES + [c for c in COMPARISONS if not c.get("retired")]:
+        lst = g.get("products")
+        if lst is None:
+            errs.append(f"{g['slug']}: no products list")
+            continue
+        found = _pi.detect(g, KITS, [], allby)
+        miss = sorted(s for s, h in found.items() if h & {"row", "kit row", "buy", "link"} and s not in lst)
+        bad = sorted(s for s in lst if s not in known)
+        if miss:
+            errs.append(f"{g['slug']}: products list leaves out {', '.join(miss)}")
+        if bad:
+            errs.append(f"{g['slug']}: products list names {', '.join(bad)}, which no record holds")
+    if errs:
+        raise SystemExit("page products lists (DLC-429; fix with python3.12 tools/pagelist.py fill <page slug>):\n  "
+                         + "\n  ".join(errs[:40]) + (f"\n  … {len(errs) - 40} more" if len(errs) > 40 else ""))
+
+
 def short_name(p):
     """The name up to its spec list: cut at the first comma that is not a thousands separator, and drop a parenthesis
     the cut leaves open ("... Solar Panel Kit (7,680 Wh, 3,200 W)" used to come out as "... Solar Panel Kit (7", 2026-11-17)."""
@@ -3602,6 +3627,7 @@ def bfcm_brand_deal_page(spec):
 
 
 def main():
+    check_lists()
     import tempfile
     final = os.path.join(os.path.dirname(__file__), "dist")
     out = tempfile.mkdtemp(prefix="dealectric-build-")
