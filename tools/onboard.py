@@ -81,6 +81,24 @@ def rows_to_ours(slugs: set) -> int:
         if new != text:
             ast.parse(new)
             f.write_text(new)
+        # our rows print the row's "model" as the product name, so it needs the brand the rival row printed beside it
+        text, ents = pagelist._entries(path)
+        edits = []
+        for e, keys in ents.values():
+            for rn in e.values[keys.index("rows")].elts:
+                if not isinstance(rn, ast.Dict):
+                    continue
+                rk = [k.value if isinstance(k, ast.Constant) else None for k in rn.keys]
+                r = {k: ast.literal_eval(v) for k, v in zip(rk, rn.values) if k in ("slug", "brand", "model")}
+                if r.get("slug") in slugs and r.get("brand") and r.get("model") and not r["model"].lower().startswith(r["brand"].lower()):
+                    v = rn.values[rk.index("model")]
+                    edits.append((pagelist._pos(text, v.lineno, v.col_offset), pagelist._pos(text, v.end_lineno, v.end_col_offset),
+                                  repr(f"{r['brand']} {r['model']}")))
+        for a, b, s in sorted(edits, reverse=True):
+            text = text[:a] + s + text[b:]
+        if edits:
+            ast.parse(text)
+            f.write_text(text)
     return n
 
 
