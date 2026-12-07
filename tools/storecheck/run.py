@@ -698,7 +698,9 @@ def write_reports(d: Day, extra: dict) -> None:
 def cmd_publish(argv: list[str]) -> int:
     d = Day()
     push = "--no-push" not in argv
-    before = (ROOT / "worker" / "src" / "links-map.json").read_bytes()
+    # The committed map, not the file: `lint` has already rebuilt the file, so comparing with it found no change on
+    # 12-07 and the Worker kept sending the day's moved links (QIDI Plus4, DDPAI) to their old pages.
+    before = subprocess.run(["git", "show", "HEAD:worker/src/links-map.json"], cwd=ROOT, capture_output=True).stdout
     # every code named in typed page text carries its last cart-test pass date (Barry, 12-07; tools/storecheck/codedates.py)
     cd = sh([sys.executable, "tools/repolock.py", "run", "codedates", "--", sys.executable, "tools/storecheck/codedates.py"], timeout=600)
     log((cd.stdout.strip().splitlines() or ["codedates: no output"])[-1][:300] if cd.returncode == 0
@@ -777,7 +779,8 @@ def cmd_publish(argv: list[str]) -> int:
     time.sleep(90)   # let GitHub Pages publish
     changed = d.state.get("changed") or {}
     by = {p["slug"]: p for p in U.fresh_products()}
-    bad = U.check_links([s for s in changed if s in by and not str(by[s].get("program", "")).startswith("amazon")])
+    bad = U.check_links([s for s in changed if s in by and not by[s].get("track_only")   # rivals have no /go/ link
+                         and not str(by[s].get("program", "")).startswith("amazon")])
     if bad:
         extra["link_failures"] = bad
         write_reports(d, extra)
