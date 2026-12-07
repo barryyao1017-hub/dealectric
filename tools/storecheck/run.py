@@ -699,6 +699,11 @@ def cmd_publish(argv: list[str]) -> int:
     d = Day()
     push = "--no-push" not in argv
     before = (ROOT / "worker" / "src" / "links-map.json").read_bytes()
+    # every code named in typed page text carries its last cart-test pass date (Barry, 12-07; tools/storecheck/codedates.py)
+    cd = sh([sys.executable, "tools/repolock.py", "run", "codedates", "--", sys.executable, "tools/storecheck/codedates.py"], timeout=600)
+    log((cd.stdout.strip().splitlines() or ["codedates: no output"])[-1][:300] if cd.returncode == 0
+        else "WARNING: codedates failed, typed code dates not refreshed:\n" + (cd.stdout + cd.stderr)[-800:])
+    d.state["codedates"] = (cd.stdout.strip().splitlines() or [""])[-1][:300]
     b = sh([sys.executable, "tools/repolock.py", "run", "storecheck", "--", sys.executable, "src/build.py"], timeout=3600)
     if b.returncode != 0:
         log("build failed:\n" + (b.stdout + b.stderr)[-2000:])

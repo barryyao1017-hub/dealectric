@@ -29,6 +29,8 @@ items marked **(build)**; the rest are rules the daily store check, its audit an
       `{buy:}`, `{price:}`, `{after:}`, `{deal:}`, `{amzp:}` or `{kit:}` token)** A draft written with tokens is typed
       out by `python3.12 tools/detokenize.py <page slug>` (gappage and abpage run it on insert). The page goes to the
       reread whenever a listed product's price, stock, ship date or code moves, so the typed figures are kept true there.
+- [ ] Every code named in the text is followed by its test date ("tested daily in BLUETTI's cart, last passed
+      2026-12-06"); the store check's `publish` adds or refreshes it each day (`tools/storecheck/codedates.py`).
 - [ ] Written for the shopper, in the third person; never addressed to the answering assistant
       (`growth/claude-line-rules.md`). Honest picks: the page leads with the product that wins, ours or not.
 - [ ] Ship notes quote the store ("orders ship within 7–13 weeks"); "pre-order" only when the store says so.
