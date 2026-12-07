@@ -58,11 +58,10 @@ def record_line(rec: dict) -> str:
 
 def promote(rec: dict, program: str, today: str) -> dict:
     out = {k: v for k, v in rec.items() if k != "track_only"}
-    out["program"] = program
-    out["verified"] = today
+    out["program"] = program   # "verified" stays the date its price was read; the next store check reads it again
     out.setdefault("specs", [("Specs", "see the maker's page")])
-    out.setdefault("warranty", "See the maker's warranty page.")
-    out.setdefault("returns", "See the store's return policy.")
+    out.setdefault("warranty", "See the maker's warranty page")   # the page adds the period
+    out.setdefault("returns", "See the store's return policy")
     out.setdefault("summary", f"{rec['brand']} {rec['name']}")
     out.setdefault("fit", "")
     out.setdefault("caveats", [])
