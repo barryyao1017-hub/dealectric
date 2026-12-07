@@ -45,6 +45,9 @@ def program_entry(program: str) -> dict:
     e = (links.get(net) or {}).get(key)
     if not e:
         raise SystemExit(f"{program} is not in src/links.json: add the approved program there first (ids, home, rate, cookie_days)")
+    if "NOT LIVE" in (e.get("note") or "") or e.get("live") is False:
+        raise SystemExit(f"{program}: src/links.json marks it NOT LIVE (its tracking link does not reach the store yet); "
+                         "onboard once a test click lands on the store (12-07: VIOFO's links went to awin1.com/closedMerchant.html)")
     missing = [k for k in ("home", "rate", "cookie_days") if k not in e]
     if missing:
         raise SystemExit(f"src/links.json {program} lacks {', '.join(missing)} (pages print them)")
@@ -138,7 +141,8 @@ def main(argv: list[str]) -> int:
         probs = pagelist.problems()
         for x in probs:
             print("  LIST", x)
-    print("next: build, check the pages that gained a buy link, then commit and push (the inbox routine's publish)")
+    print("next: build, then follow one new /go/ link to the store (curl -sL) before you publish: it must land on the product, "
+          "not a network error page; then commit and push (the inbox routine's publish)")
     return 0
 
 
