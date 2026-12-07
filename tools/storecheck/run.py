@@ -596,9 +596,9 @@ def cmd_settle(argv: list[str]) -> int:
                          f"\"unavailable\" + \"sold out\" + \"no new unit\" (pattern 52); if it is ours, add amz_title_ok")
     for s, st in statuses.items():   # Barry 12-07: a record marked no_store that reads as buyable again (its weekly read)
         p_ = by.get(s) or {}
-        if p_.get("no_store") and st.get("status") in ("now", "pre") and st.get("price") is not None:
-            flags.append(f"{s}: NO-STORE BUYABLE: marked \"{p_['no_store']}\", but today's read found it for ${st['price']} at {p_.get('url')}. "
-                         f"If it is this exact product, run python3.12 tools/rivalcheck.py check {s} (it clears no_store)")
+        if (p_.get("no_store") or p_.get("not_retail")) and st.get("status") in ("now", "pre") and st.get("price") is not None:
+            flags.append(f"{s}: NO-STORE BUYABLE: marked \"{p_.get('no_store') or p_.get('not_retail')}\", but today's read found it for ${st['price']} at {p_.get('url')}. "
+                         f"If it is this exact product, run python3.12 tools/rivalcheck.py check {s} (it clears the mark)")
     for s, st in statuses.items():   # 12-06: the agent reader found another product, variant or no buy box at the record's url
         if st.get("store_identity"):
             flags.append(f"{s}: STORE IDENTITY {st['store_identity']}. Nothing was recorded from this read. Open the record's url: if "

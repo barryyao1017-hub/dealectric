@@ -1265,11 +1265,36 @@ if _badtrack:
     raise SystemExit("rows whose \"track\" names no record in src/products.py: " + ", ".join(_badtrack))
 # Barry 12-07: a rival record points at a page where it can be bought (buy_ok) or says there is none (no_store);
 # a url with no buy box costs a read every day and its table rows never refresh. Fix with tools/rivalcheck.py.
-_nobuy = sorted(s for s, p in TRACK_BY_SLUG.items() if not p.get("buy_ok") and not p.get("no_store"))
+# Barry 12-07, how pages show a rival: (a) the exact item on Amazon US (the record's "asin", checked to be the same item)
+# is the row's buy link, through our Associates tag; (b) else the seller's own US page (the record's url, the page a
+# reader confirmed sells it), a plain link; (c) a rival nobody sells (no_store) is not listed: its row is dropped here,
+# and the page step rewrites the page's text around it (tools/upkeep/pages.py). A rival bought another way (not_retail:
+# a subscription, a dealer or installer quote, the used market, a factory option, parts sold separately) keeps its row,
+# unlinked, and the page says how it is bought: dropping those would gut pages built around them (the golf-cart page's
+# Club Car, the cassette page's vintage decks, the iCloud page's iCloud).
+RIVAL_DROPPED: dict[str, list[str]] = {}
+for _g in GAP_PAGES + COMPARISONS:
+    if not _g.get("rows"):
+        continue
+    _keep = []
+    for _r in _g["rows"]:
+        _rec = TRACK_BY_SLUG.get(_r.get("track")) if not _r.get("slug") else None
+        if _rec is not None:
+            if _rec.get("no_store"):
+                RIVAL_DROPPED.setdefault(_g["slug"], []).append(_r["track"])
+                continue
+            if _rec.get("asin") and not _r.get("asin"):
+                _r["asin"] = _rec["asin"]
+            if _rec.get("buy_ok") and _rec.get("url") and "amazon.com/" not in _rec["url"]:
+                _r["url"] = _rec["url"]
+        _keep.append(_r)
+    _g["rows"] = _keep
+_nobuy = sorted(s for s, p in TRACK_BY_SLUG.items() if not p.get("buy_ok") and not p.get("no_store") and not p.get("not_retail"))
 if _nobuy:
     raise SystemExit(f"rival records with no confirmed buy page ({len(_nobuy)}): " + ", ".join(_nobuy[:30])
                      + ("…" if len(_nobuy) > 30 else "") + "\nRun python3.12 tools/rivalcheck.py check <slug> (a reader confirms the "
-                     "url sells it), or find a US page that does (seturl), or mark it: rivalcheck.py nostore <slug> --why \"...\"")
+                     "url sells it), or find a US page that does (seturl), or mark it: rivalcheck.py nostore <slug> --why \"...\" "
+                     "(nobody sells it) or notretail <slug> --why \"...\" (bought another way: a service, a quote, used)")
 
 
 def check_lists():
@@ -1911,6 +1936,9 @@ def compare_row(c, r):
                 else html.escape(bm(r["brand"], r["model"])))
         price = r["cells"].get("price") or "—"
         deal = f'Not sold through {SITE["brand"]}; listed for comparison.'
+        if r.get("asin"):   # Barry 12-07: a rival whose exact item Amazon sells links there through our Associates tag
+            price = amz_price_text(r["asin"], price)
+            deal = f'<a href="{amazon_row_link(r["asin"])}" rel="sponsored nofollow noopener">Buy on Amazon</a>'
     if r.get("note"):
         name += f'<br><span class="small">{r["note"]}</span>'
     cells = "".join(f"<td>{r['cells'].get(k, '—')}</td>" for k, _ in c["columns"])

@@ -3,13 +3,18 @@
 
 Every track_only record carries one of two marks, and the build refuses one that carries neither:
   "buy_ok": "<date>"            a reader found this exact product with a price and a buy box at its url on that date;
-  "no_store": "<date>: <why>"   nowhere to buy it in the US (discontinued, dealer-only, a service, a store that blocks us).
-The daily store check leaves no_store records out of its reads except once a week (agentread.due), and flags one that
+  "no_store": "<date>: <why>"   nobody sells it new in the US (discontinued, EU-only, gone from every store): the build
+                                drops its table rows and the page step writes it out of the page;
+  "not_retail": "<date>: <how>" bought another way, with no store page to link: a subscription, a dealer or installer
+                                quote, the used market, a factory option, parts sold separately. Its rows stay, unlinked,
+                                and the page says how it is bought.
+The daily store check leaves no_store and not_retail records out of its reads except once a week (agentread.due), and flags one that
 reads as buyable again.
 
     python3.12 tools/rivalcheck.py check SLUG [SLUG ...]     # read each url with a Haiku agent on the reader brief;
                                                             # buy_ok when it is this product with a price, else exit 1
     python3.12 tools/rivalcheck.py nostore SLUG --why "..."  # mark a record no_store
+    python3.12 tools/rivalcheck.py notretail SLUG --why "..."  # mark a record not_retail (how it is bought)
     python3.12 tools/rivalcheck.py seturl SLUG URL           # point a record at a new page (then run check)
     python3.12 tools/rivalcheck.py stamp --day D             # buy_ok for every rival a day's agent reads found buyable
     python3.12 tools/rivalcheck.py missing                   # rival records with neither mark (what the build refuses)
@@ -79,7 +84,7 @@ def cmd_check(argv) -> int:
     for p in ps:
         r = got.get(p["slug"])
         if r and buyable(r):
-            write(p["slug"], buy_ok=today(), no_store=None)
+            write(p["slug"], buy_ok=today(), no_store=None, not_retail=None)
             print(f"{p['slug']}: buy_ok (${AR.money(r['price'])} at {p['url']})")
         else:
             bad += 1
@@ -93,8 +98,17 @@ def cmd_nostore(argv) -> int:
     slug, why = argv[0], opt(argv, "--why")
     if not why:
         raise SystemExit("--why is required")
-    write(slug, no_store=f"{today()}: {why}", buy_ok=None)
+    write(slug, no_store=f"{today()}: {why}", buy_ok=None, not_retail=None)
     print(f"{slug}: no_store ({why})")
+    return 0
+
+
+def cmd_notretail(argv) -> int:
+    slug, why = argv[0], opt(argv, "--why")
+    if not why:
+        raise SystemExit("--why is required (how it is bought: \"a subscription bought in iCloud settings\", \"dealer quote\")")
+    write(slug, not_retail=f"{today()}: {why}", buy_ok=None, no_store=None)
+    print(f"{slug}: not_retail ({why})")
     return 0
 
 
@@ -116,7 +130,7 @@ def cmd_stamp(argv) -> int:
             rows[r["slug"]] = r
     n = 0
     for s, p in rv.items():
-        if not p.get("buy_ok") and not p.get("no_store") and s in rows and buyable(rows[s]):
+        if not p.get("buy_ok") and not p.get("no_store") and not p.get("not_retail") and s in rows and buyable(rows[s]):
             write(s, buy_ok=day)
             n += 1
     print(f"buy_ok stamped on {n} rival records from {day}'s agent reads")
@@ -124,17 +138,17 @@ def cmd_stamp(argv) -> int:
 
 
 def missing() -> list[str]:
-    return sorted(s for s, p in rivals().items() if not p.get("buy_ok") and not p.get("no_store"))
+    return sorted(s for s, p in rivals().items() if not p.get("buy_ok") and not p.get("no_store") and not p.get("not_retail"))
 
 
 def cmd_missing(argv) -> int:
     m = missing()
-    print(f"{len(m)} rival records with neither buy_ok nor no_store" + (": " + ", ".join(m) if m else ""))
+    print(f"{len(m)} rival records with none of buy_ok, no_store, not_retail" + (": " + ", ".join(m) if m else ""))
     return 1 if m else 0
 
 
 if __name__ == "__main__":
-    cmds = {"check": cmd_check, "nostore": cmd_nostore, "seturl": cmd_seturl, "stamp": cmd_stamp, "missing": cmd_missing}
+    cmds = {"check": cmd_check, "nostore": cmd_nostore, "notretail": cmd_notretail, "seturl": cmd_seturl, "stamp": cmd_stamp, "missing": cmd_missing}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         print(__doc__)
         sys.exit(2)

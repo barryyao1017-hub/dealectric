@@ -26,6 +26,12 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **No page cap** (Barry 11-29): a run builds every queued line, best score first, in batches of six that are each
   published before the next starts. It stops by itself when the queue is empty, research is out of usage, ChatGPT gives
   no full-model answer for a batch, `--until` passes or a push fails; unfinished lines go back to the queue.
+- **Rival products** (Barry 12-07, same rule as `growth/pages/CHECKLIST.md`): a rival worth showing links the exact same
+  item on Amazon US through our Associates tag (record `"asin"`, checked to be the same item) first; else the seller's own
+  US page, a plain link with its dated price (record `url`, `tools/rivalcheck.py check`); a product nobody sells new in the
+  US (`no_store`) is not on the page at all: no row, no pick. The build drops no_store rows and the page step rewrites
+  the text around them; a new page never adds one. A `not_retail` rival (a subscription, a dealer quote, used, a
+  factory option, separate parts) keeps an unlinked row and the text says how it is bought.
 - **Publishing** needs `--publish` or `growth/pageflow/AUTOPUBLISH`; without it a run leaves drafts only.
 - **Scheduled** as its own Claude task `dealectric-page-flow` (nightly 23:00, `--publish --model opus --until 04:15`),
   kept apart from the cart sweep and the daily update. Barry improves this workflow himself: don't change gates, scores,

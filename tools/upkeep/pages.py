@@ -105,6 +105,16 @@ on the page that the change says was refused. Rules:
 - Say a product's Amazon availability once per cell or sentence: never a second status or a second date beside the first.
 - A kit ships when its last part ships: keep the later of its notices (station and panel) and never call the earlier one
   the kit's date.
+- Rival products (Barry 12-07; a rival is a product we have no program for): (a) when Amazon US sells the exact same
+  item, its row links there through our Associates tag and shows Amazon's dated price (the build does the link: write
+  the price as "$X on Amazon (checked <date>)"); (b) otherwise its row links the seller's own US page with a plain
+  link and shows that store's price and read date; (c) a change that says "no store" means nobody sells it any more:
+  the build has already dropped its row, so remove it from the short answer, picks, rankings, comparisons and every
+  other mention, and when it was the page's pick, re-pick from the products still listed. This is the one case where
+  the pick and the rows may change. A change that says "back on sale" means it may be named again. A change that
+  says "how it is bought" means the rival has no store page to link (a subscription, a dealer quote, the used market,
+  a factory option, parts sold separately): its row stays, unlinked; make the text say how it is bought, and never
+  give it a store price it does not have.
 - If nothing on the page depends on the changes, return no edits.
 
 Return JSON: {{"edits": [{{"old": "<exact text copied from the SOURCE, unique within it>", "new": "<replacement>",

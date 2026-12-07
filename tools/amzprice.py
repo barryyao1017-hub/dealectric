@@ -52,8 +52,10 @@ JS_READ = r"""(()=>{
 def all_asins() -> list[str]:
     from products import PRODUCTS
     import gaps
+    import products as _P, compare
     out = [p["asin"] for p in PRODUCTS if p["program"].startswith("amazon:") and p.get("asin")]
-    out += [r["asin"] for c in gaps.GAP_PAGES for r in c.get("rows", []) if r.get("asin")]
+    out += [r["asin"] for c in gaps.GAP_PAGES + compare.COMPARISONS for r in c.get("rows", []) if r.get("asin")]
+    out += [p["asin"] for p in getattr(_P, "TRACKED", []) if p.get("asin") and not p.get("no_store")]   # rivals' Amazon listings (Barry 12-07)
     bo = ROOT / "src" / "bestoffer.json"   # DLC-320: the same item on Amazon for products we link at the brand's store
     if bo.exists():
         out += [v["asin"] for v in json.loads(bo.read_text())["products"].values() if v.get("asin")]

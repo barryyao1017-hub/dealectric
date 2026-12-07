@@ -40,7 +40,7 @@ def current(products, best_offer, amz_price) -> dict:
     """{slug: facts} as the build shows them right now."""
     out = {}
     for p in products:
-        amazon = str(p.get("program", "")).startswith("amazon")
+        amazon = str(p.get("program", "")).startswith("amazon") or bool(p.get("track_only") and p.get("asin"))   # a rival shown at Amazon (Barry 12-07)
         price = p.get("price")
         if amazon:
             a = amz_price(p.get("asin"))
@@ -49,6 +49,10 @@ def current(products, best_offer, amz_price) -> dict:
              "list_price": p.get("list_price"),
              "in_stock": p.get("in_stock", True) is not False,
              "preorder": p.get("preorder") or None}
+        if p.get("track_only"):   # Barry 12-07: a rival nobody sells is not listed; one sold at Amazon is linked there
+            f["no_store"] = str(p["no_store"])[:200] if p.get("no_store") else None
+            if p.get("not_retail"):
+                f["not_retail"] = str(p["not_retail"])[:200]
         if not amazon and p.get("price") is not None and not p.get("track_only"):   # rivals carry no code of ours
             c, s, after, _ = best_offer(p)
             f["code"] = [c["code"], round(float(s or 0), 2)] if c else None
@@ -78,6 +82,21 @@ def describe(old: dict, new: dict, today: str) -> list[str]:
         out.append(f"stock: {st(old.get('in_stock'))} → {st(new.get('in_stock'))}")
     if (old.get("preorder") or None) != (new.get("preorder") or None):
         out.append(f"ship date: {old.get('preorder') or 'ships now'} → {new.get('preorder') or 'ships now'}")
+    if (old.get("no_store") or None) != (new.get("no_store") or None):
+        if new.get("no_store"):
+            out.append(f"no store: nobody sells this rival new in the US now ({new['no_store']}), so the page no longer lists it "
+                       "(the build drops its table row); remove it from the short answer, picks, rankings and every other mention, "
+                       "and re-pick where it was the pick")
+        elif not new.get("not_retail"):
+            out.append("back on sale: this rival can be bought again, so its table row is back; it may be named again")
+    if new.get("not_retail") and not old.get("not_retail"):
+        out.append(f"how it is bought: this rival has no store page to link ({new['not_retail']}); its row stays, without a "
+                   "link; the text should say how it is bought (a subscription, a dealer quote, used) and give no store price "
+                   "for it that it does not have")
+    if new.get("amazon") and not old.get("amazon") and "no_store" in new:
+        out.append("where to buy: this rival is now linked at Amazon (the exact item, through our Associates tag), and the "
+                   "page shows Amazon's price; text that gives only another store's price for it, or says it is sold only "
+                   "elsewhere, is out of date")
     c0, c1 = old.get("code"), new.get("code")
     if c0 != c1 and ("code" in old or "code" in new):
         if c0 and not c1:

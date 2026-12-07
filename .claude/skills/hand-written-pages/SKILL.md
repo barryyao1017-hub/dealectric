@@ -16,7 +16,14 @@ Steps for a new page:
 1. Research and draft the page (the `chatgpt-discoverability` skill for titles and copy; `page-flow` when it belongs to
    a cluster's decision map, which it usually does: prefer adding the line to the map).
 2. Records first. For each product: ours already? (`grep -n '<model>' src/products.py`). Ours, by a brand we have a
-   program with: a full record. A rival: a `track_only` record (fields in the checklist) whose url sells it: run `tools/rivalcheck.py check <slug>`, or `nostore` (the build refuses a rival with neither). Amazon-only: an `asin` row or
+   program with: a full record. A rival: a `track_only` record (fields in the checklist) whose url sells it: run `tools/rivalcheck.py check <slug>`, or `nostore` / `notretail` (the build refuses a rival with none of the three).
+   Rival products (Barry 12-07; a rival is a product we have no affiliate program for), in this order: (a) if Amazon US
+   sells the exact same item (variant, pack, kit), the row links it through our Associates tag: give the rival record the
+   listing's `"asin"` after checking it is the same item; the build makes the row's `https://www.amazon.com/dp/<ASIN>?tag=dealectric-20`
+   link and shows Amazon's dated price, and the site footer carries the Amazon Associates line; (b) otherwise the row links
+   the seller's own US product page with a plain link (no /go/, no sponsored tag: we earn nothing) and shows its price and
+   read date: the record's `url`, confirmed with `tools/rivalcheck.py check`; (c) a product nobody sells new in the US (a
+   `no_store` record) is not listed at all: no table row, no pick, no mention; the build drops such rows. A rival bought another way, with no store page to link (a `not_retail` record: a subscription, a dealer or installer quote, the used market, a factory option, parts sold separately), keeps its row without a link, and the text says how it is bought; it may still be the pick. Amazon-only: an `asin` row or
    an Amazon record.
 3. Write the entry: rows with `slug` / `track` / `kit` / `asin`; every price, code and stock note typed with its read
    date (a draft with `{buy:slug}`-style tokens: `python3.12 tools/detokenize.py <slug>` types them out as the build

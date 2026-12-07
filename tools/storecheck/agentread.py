@@ -83,7 +83,7 @@ def is_amazon(p: dict) -> bool:   # 12-07: rival records on Amazon carry no prog
 def due(p: dict, day: dt.date | None = None) -> bool:
     """Barry 12-07: a record marked no_store (nowhere to buy it) is read once a week, on the weekday it was marked, in case
     it goes on sale again; every other record every day."""
-    ns = p.get("no_store")
+    ns = p.get("no_store") or p.get("not_retail")   # not_retail (a service, a dealer quote, used) likewise
     if not ns:
         return True
     try:
