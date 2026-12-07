@@ -64,7 +64,13 @@ the store's normal handling time, not a pre-order or a ship-later notice; a "Pre
 showcase or recommendation grid belongs to the product it sits under, not this item (Autel); a month and day with no
 year that is already past when you read it ("ships late Nov", "estimated to ship around June 26" read in December) is a
 stale notice, never next year's date: give ships_date null, quote it, and weigh it against the page's other lines
-("Only 18 left", "delivered Dec 08 - Dec 12" means it ships now) (Redodo, Oukitel, BLUETTI).
+("Only 18 left", "delivered Dec 08 - Dec 12" means it ships now) (Redodo, Oukitel, BLUETTI). But a month that comes
+AFTER the current month in the calendar's next turn is a coming date: BLUETTI writes month.day ("expected to ship in
+1.20", "*200W panel ships from 1.19", "ships 12.25"), so "1.20" read in December is Jan 20 of next year, never a passed
+date (SORA 500, 12-07). A kit's part notice sits in the bundle picker under the kit's own card ("*200W panel ships from
+1.19" under "Elite 200 V2 + 200W Solar"), not in the station's banner: open the kit's variant and read its card; the kit
+ships with its latest part (Elite 200 V2 kits, 12-07). A "PRE-ORDER" badge or "Estimated dispatch" line on the selected
+kit's own option is this item's, even when the banner names only the station (ALLPOWERS R2500 V2 + 2×SP037, 12-07).
 
 ## Reading rules on this Mac
 - The repo checkout is the path your instructions give as <repo>. Read nothing in it except
