@@ -31,7 +31,7 @@ GAP_PAGES = [
  "published": '2026-10-25',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['anker-prime-power-bank-26k-300w', 'anker-prime-power-bank-26k-300w-a110a', 'aohi-future-starship-240w-27600mah', 'baseus-enerfill-fc41-25000mah-145w', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w', 'ugreen-145w-25000mah-3-port-power-bank', 'ugreen-nexode-power-bank-20-000-mah-100w']},
+ "products": ['anker-prime-power-bank-26k-300w', 'anker-prime-power-bank-26k-300w-a110a', 'aohi-future-starship-240w-27600mah', 'baseus-enerfill-fc41-25000mah-145w', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w', 'ugreen-145w-25000mah-3-port-power-bank', 'ugreen-nexode-power-bank-20-000-mah-100w', 'aohi-starship-40000mah-140w', 'ugreen-nexode-20000mah-165w-retractable-cable']},
 
 # ---------------- G02: solar generator with panels included ----------------
 # Bing US demand 402 searches / 3 months (runs/2026-10-25-codedscan); live Bing top 10: six store pages and two thin
@@ -53,7 +53,7 @@ GAP_PAGES = [
  "published": '2026-10-25',
  "checked": '2026-12-03',
  "updated": '2026-12-04',
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'anker-solix-ps200-bifacial', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-delta-3', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2', 'natures-generator-l3600-200w', 'natures-generator-l3600-expandable-power-station']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'anker-solix-ps200-bifacial', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-delta-3', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2', 'natures-generator-l3600-200w', 'natures-generator-l3600-expandable-power-station', 'allpowers-p1800-sp037-solar-kit', 'ecoflow-nextgen-220w-bifacial', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G03: Tesla Model Y back-seat screen ----------------
 # Agent query seen: "Tesla Model Y back seat projector screen headrest mount rear seat entertainment" (Claude). Live Bing
@@ -102,7 +102,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-home-backup-kit-single', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'natures-generator-l6000-power-pod']},
+ "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-home-backup-kit-single', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'natures-generator-l6000-power-pod', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G05: 2 kWh power station for an RV under $900 (DLC-114, the first end-to-end fast-loop run) ----------------
 # ChatGPT's own searches (2026-10-31 harvest, growth/evals/runs/2026-10-31-harvest-rv): "best 2kWh portable power stations under
@@ -154,7 +154,7 @@ GAP_PAGES = [
  "published": '2026-11-01',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['anker-prime-wireless-charging-station-3-in-1-dock-stand-a25x7', 'belkin-ultracharge-pro-3-in-1-wiz040', 'esr-cryoboost-3-in-1-qi2-2-25w-stand', 'esr-cyclone-25w-qi2-charging-pad-cryoboost', 'ugreen-magflow-pro-qi2-25w-magnetic-charger', 'ugreen-nexode-air-45w-gan-charger']},
+ "products": ['anker-prime-wireless-charging-station-3-in-1-dock-stand-a25x7', 'belkin-ultracharge-pro-3-in-1-wiz040', 'esr-cryoboost-3-in-1-qi2-2-25w-stand', 'esr-cyclone-25w-qi2-charging-pad-cryoboost', 'ugreen-magflow-pro-qi2-25w-magnetic-charger', 'ugreen-nexode-air-45w-gan-charger', 'belkin-ultracharge-pro-3-in-1-magnetic-charging-dock-with-qi2', 'esr-cyclone-25w-magnetic-charging-pad-with-cryoboost']},
 
 # ---------------- G07-G09: three FC41 gap-funnel pages (2026-11-02) ----------------
 # From the gap-funnel run (worktree gap-funnel, growth/focus/funnel-fc41/README.md): ChatGPT's real app queries, app gap
@@ -199,7 +199,7 @@ GAP_PAGES = [
  "published": '2026-11-02',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['baseus-enerfill-fc11-20000mah-45w', 'iniu-carry-20k-22-5w-p512', 'iniu-carry-20k-45w-p51l-e2']},
+ "products": ['baseus-enerfill-fc11-20000mah-45w', 'iniu-carry-20k-22-5w-p512', 'iniu-carry-20k-45w-p51l-e2', 'ecoflow-rapid-20k-45w-built-in-usb-c-cable', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-20000mah-130w-power-bank']},
 
 # ---------------- starlink-mini-usb-c-power-requirements (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'starlink-mini-usb-c-power-requirements',
@@ -307,7 +307,7 @@ GAP_PAGES = [
  "published": '2026-11-02',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['allpowers-p1800-100w-amazon', 'allpowers-p1800-sf200-solar-kit', 'allpowers-r1500-sf100-solar-kit', 'anker-solix-c300x-dc-plus-60-w-solar-panel', 'bluetti-elite-30-mini', 'bluetti-elite-30-mini-100w-solar-kit', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-60w-solar-kit', 'bluetti-elite-30-v2-amazon']},
+ "products": ['allpowers-p1800-100w-amazon', 'allpowers-p1800-sf200-solar-kit', 'allpowers-r1500-sf100-solar-kit', 'anker-solix-c300x-dc-plus-60-w-solar-panel', 'bluetti-elite-30-mini', 'bluetti-elite-30-mini-100w-solar-kit', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-60w-solar-kit', 'bluetti-elite-30-v2-amazon', 'allpowers-p1800-1024wh', 'jackery-explorer-300-new-version']},
 
 # ---------------- G14-G18: Amazfit and Mobile Pixels card-comparison pages (2026-11-02) ----------------
 # Gap vote 2026-11-02 (growth/focus/gap-vote/2026-11-02-amazfit-mobilepixels.md: 8 of 10 packs open). Same method as
@@ -432,7 +432,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-12-03',
- "products": ['qnap-ts-464-8g', 'qnap-ts-464-8g-us-4-bay-desktop-nas-amazon', 'terramaster-f4-424-pro', 'terramaster-f4-425-pro', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dxp8800-plus']},
+ "products": ['qnap-ts-464-8g', 'qnap-ts-464-8g-us-4-bay-desktop-nas-amazon', 'terramaster-f4-424-pro', 'terramaster-f4-425-pro', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dxp8800-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-gt', 'ugreen-nasync-dxp6800-ultra']},
 
 # ---------------- best-4-bay-nas-10gbe-under-700 (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-4-bay-nas-10gbe-under-700',
@@ -528,7 +528,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['asustor-as5402t', 'synology-ds225-plus', 'terramaster-f2-424', 'terramaster-f2-425', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800']},
+ "products": ['asustor-as5402t', 'synology-ds225-plus', 'terramaster-f2-424', 'terramaster-f2-425', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'terramaster-f2-425-plus-intel-n150', 'ugreen-nasync-dh2300']},
 
 # ---------------- best-nas-for-photographers-10tb-raw-lightroom (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-nas-for-photographers-10tb-raw-lightroom',
@@ -682,7 +682,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['asustor-as5402t', 'synology-ds225-plus', 'synology-ds425-plus', 'terramaster-f2-424', 'terramaster-f2-425', 'terramaster-f2-425-plus-intel-n150', 'ugreen-nasync-dxp2800']},
+ "products": ['asustor-as5402t', 'synology-ds225-plus', 'synology-ds425-plus', 'terramaster-f2-424', 'terramaster-f2-425', 'terramaster-f2-425-plus-intel-n150', 'ugreen-nasync-dxp2800', 'terramaster-f4-425-plus-4-bay-nas-amazon']},
 
 # ---------------- best-small-ups-for-home-nas (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-small-ups-for-home-nas',
@@ -701,7 +701,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['ugreen-nas-ups-us2000-72w', 'ugreen-nas-ups-us3000-120w', 'ugreen-nasync-dh4300-plus']},
+ "products": ['ugreen-nas-ups-us2000-72w', 'ugreen-nas-ups-us3000-120w', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dh2300', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dxp4800-pro', 'ugreen-nasync-dxp480t-plus', 'ugreen-nasync-dxp6800-ultra', 'ugreen-nasync-dxp8800-plus']},
 
 # ---------------- best-nas-under-400-for-jellyfin (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-nas-under-400-for-jellyfin',
@@ -720,7 +720,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['synology-ds225-plus', 'terramaster-f2-424', 'terramaster-f2-425', 'terramaster-f2-425-plus-intel-n150', 'ugreen-nasync-dxp2800']},
+ "products": ['synology-ds225-plus', 'terramaster-f2-424', 'terramaster-f2-425', 'terramaster-f2-425-plus-intel-n150', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dh2300']},
 
 # ---------------- best-2-bay-nas-for-time-machine-backups (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-2-bay-nas-for-time-machine-backups',
@@ -758,7 +758,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-12-03',
- "products": ['asustor-nimbustor-4-gen2-as5404t-4-bay-nas-amazon', 'qnap-ts-464-8g', 'qnap-ts-464-8g-us-4-bay-desktop-nas-amazon', 'synology-ds225-plus', 'synology-ds425-plus', 'synology-ds925-plus', 'terramaster-f4-425-plus-4-bay-nas-amazon', 'ugreen-nasync-dxp4800-plus']},
+ "products": ['asustor-nimbustor-4-gen2-as5404t-4-bay-nas-amazon', 'qnap-ts-464-8g', 'qnap-ts-464-8g-us-4-bay-desktop-nas-amazon', 'synology-ds225-plus', 'synology-ds425-plus', 'synology-ds925-plus', 'terramaster-f4-425-plus-4-bay-nas-amazon', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dxp4800-gt']},
 
 # ---------------- best-nas-for-4k-video-editing-thunderbolt-10gbe (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-nas-for-4k-video-editing-thunderbolt-10gbe',
@@ -796,7 +796,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-12-03',
  "updated": '2026-12-03',
- "products": ['anker-solix-c2000-gen-2', 'anker-solix-c2000-gen-2-2', 'anker-solix-f3000', 'anker-solix-f3000-400w-solar-kit', 'bluetti-elite-200-v2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'fossibot-f3600-pro', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2']},
+ "products": ['anker-solix-c2000-gen-2', 'anker-solix-c2000-gen-2-2', 'anker-solix-f3000', 'anker-solix-f3000-400w-solar-kit', 'bluetti-elite-200-v2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'fossibot-f3600-pro', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'anker-solix-s2000']},
 
 # ---------------- best-all-in-one-home-server-under-800-docker-plex-vms (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-all-in-one-home-server-under-800-docker-plex-vms',
@@ -910,7 +910,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-12-03',
- "products": ['asustor-nimbustor-4-gen2-as5404t-4-bay-nas-amazon', 'qnap-ts-464-8g', 'synology-ds225-plus', 'synology-ds925-plus', 'terramaster-f4-424-pro', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus']},
+ "products": ['asustor-nimbustor-4-gen2-as5404t-4-bay-nas-amazon', 'qnap-ts-464-8g', 'synology-ds225-plus', 'synology-ds925-plus', 'terramaster-f4-424-pro', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dh2300']},
 
 # ---------------- best-nas-to-replace-dropbox-freelancer (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-nas-to-replace-dropbox-freelancer',
@@ -1062,7 +1062,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['asustor-as5402t', 'qnap-ts-264-8g', 'synology-ds225-plus', 'synology-ds425-plus', 'ugreen-nas-ups-us2000-72w', 'ugreen-nas-ups-us3000-120w', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus']},
+ "products": ['asustor-as5402t', 'qnap-ts-264-8g', 'synology-ds225-plus', 'synology-ds425-plus', 'ugreen-nas-ups-us2000-72w', 'ugreen-nas-ups-us3000-120w', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dh2300']},
 
 # ---------------- best-nas-to-record-reolink-cameras-24-7 (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-nas-to-record-reolink-cameras-24-7',
@@ -1157,7 +1157,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['qnap-ts-233', 'synology-ds223', 'synology-ds223j', 'ugreen-nasync-dh2300', 'ugreen-nasync-dxp2800']},
+ "products": ['qnap-ts-233', 'synology-ds223', 'synology-ds223j', 'ugreen-nasync-dh2300', 'ugreen-nasync-dxp2800', 'synology-diskstation-ds223j']},
 
 # ---------------- power-station-to-run-a-sump-pump-12-hour-outage (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-to-run-a-sump-pump-12-hour-outage',
@@ -1195,7 +1195,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['synology-ds124', 'synology-ds223j', 'terramaster-f2-212', 'ugreen-nasync-dh2300', 'ugreen-nasync-dxp2800']},
+ "products": ['synology-ds124', 'synology-ds223j', 'terramaster-f2-212', 'ugreen-nasync-dh2300', 'ugreen-nasync-dxp2800', 'synology-diskstation-ds223j']},
 
 # ---------------- best-nas-for-veeam-macrium-windows-image-backups (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-nas-for-veeam-macrium-windows-image-backups',
@@ -1214,7 +1214,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-12-03',
- "products": ['asustor-as5402t', 'qnap-ts-264-8g', 'synology-ds225-plus', 'synology-ds425-plus', 'synology-ds925-plus', 'terramaster-f2-425', 'ugreen-nasync-dxp2800']},
+ "products": ['asustor-as5402t', 'qnap-ts-264-8g', 'synology-ds225-plus', 'synology-ds425-plus', 'synology-ds925-plus', 'terramaster-f2-425', 'ugreen-nasync-dxp2800', 'terramaster-f2-425-plus-intel-n150']},
 
 # ---------------- power-station-for-starlink-mini-and-macbook-off-grid (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'power-station-for-starlink-mini-and-macbook-off-grid',
@@ -1292,7 +1292,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['anker-solix-f3800-plus', 'bluetti-elite-300', 'ecoflow-delta-2-max', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'jackery-explorer-5000-plus']},
+ "products": ['anker-solix-f3800-plus', 'bluetti-elite-300', 'ecoflow-delta-2-max', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'jackery-explorer-5000-plus', 'ecoflow-delta-3-classic-1-024-wh']},
 
 # ---------------- power-station-for-a-cpap-week-of-camping (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-for-a-cpap-week-of-camping',
@@ -1313,7 +1313,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-2-max', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2']},
+ "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-2-max', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'allpowers-p1800-1024wh', 'bluetti-elite-100-v2-200w-solar-kit', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- nas-that-runs-home-assistant-os-vm-zigbee (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'nas-that-runs-home-assistant-os-vm-zigbee',
@@ -1332,7 +1332,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-12-03',
- "products": ['qnap-ts-264-8g', 'synology-ds225-plus', 'synology-ds925-plus', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus']},
+ "products": ['qnap-ts-264-8g', 'synology-ds225-plus', 'synology-ds925-plus', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dh2300']},
 
 # ---------------- power-station-to-run-a-chest-freezer-for-3-days (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'power-station-to-run-a-chest-freezer-for-3-days',
@@ -1370,7 +1370,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-17',
  "updated": '2026-12-03',
- "products": ['google-workspace-business-standard', 'synology-ds223j', 'synology-ds225-plus', 'synology-ds425-plus', 'synology-ds925-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus']},
+ "products": ['google-workspace-business-standard', 'synology-ds223j', 'synology-ds225-plus', 'synology-ds425-plus', 'synology-ds925-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus', 'backblaze-b2-cloud-storage-no-box', 'synology-diskstation-ds223j']},
 
 # ---------------- power-station-for-an-aquarium-24-hour-outage (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-for-an-aquarium-24-hour-outage',
@@ -1408,7 +1408,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['terramaster-f2-424', 'terramaster-f2-425', 'ugreen-nasync-dxp2800']},
+ "products": ['terramaster-f2-424', 'terramaster-f2-425', 'ugreen-nasync-dxp2800', 'terramaster-f2-425-plus-intel-n150']},
 
 # ---------------- power-station-to-run-a-window-ac-while-camping (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-to-run-a-window-ac-while-camping',
@@ -1526,7 +1526,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['backblaze-b2-cloud-storage-no-box', 'synology-ds124', 'synology-ds223j', 'terramaster-f2-212', 'ugreen-nasync-dh2300']},
+ "products": ['backblaze-b2-cloud-storage-no-box', 'synology-ds124', 'synology-ds223j', 'terramaster-f2-212', 'ugreen-nasync-dh2300', 'synology-diskstation-ds223j']},
 
 # ---------------- power-station-to-run-a-pellet-stove-in-an-outage (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-to-run-a-pellet-stove-in-an-outage',
@@ -1564,7 +1564,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-12-04',
- "products": ['allpowers-r4000-3456wh', 'bluetti-apex-200', 'bluetti-apex-200-b300k', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-300', 'ecoflow-delta-3', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-helios-3600', 'growatt-helios-3600-amazon', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'mango-power-e-3533wh']},
+ "products": ['allpowers-r4000-3456wh', 'bluetti-apex-200', 'bluetti-apex-200-b300k', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-300', 'ecoflow-delta-3', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-helios-3600', 'growatt-helios-3600-amazon', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'mango-power-e-3533wh', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300-2x200w-solar-kit', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- power-station-and-solar-panel-for-an-off-grid-cabin-weekend (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-and-solar-panel-for-an-off-grid-cabin-weekend',
@@ -1583,7 +1583,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-350w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-400w-portable', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2']},
+ "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-350w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-400w-portable', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- power-station-for-a-farmers-market-booth (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-for-a-farmers-market-booth',
@@ -1621,7 +1621,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['dc-house-48v-100ah-metal-case-lifepo4-battery-with-charger', 'epoch-48v-105ah-mini-club-car-ds-lithium-golf-cart-battery-kit', 'litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58', 'redodo-48v-100ah-golf-cart-conversion-kit', 'redodo-58-4v-18a-lifepo4-charger', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit']},
+ "products": ['dc-house-48v-100ah-metal-case-lifepo4-battery-with-charger', 'epoch-48v-105ah-mini-club-car-ds-lithium-golf-cart-battery-kit', 'litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58', 'redodo-48v-100ah-golf-cart-conversion-kit', 'redodo-58-4v-18a-lifepo4-charger', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit', 'litime-48-58-4-v-18a-lifepo4-charger-ip65', 'litime-48v-100ah-conversion-kit-58-4-v-18-a-charger-monitor']},
 # ---------------- best-65w-gan-universal-travel-adapter-under-50 (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-65w-gan-universal-travel-adapter-under-50',
  "question": 'G85 (Awin brands: 65W GaN universal travel adapter with 3 USB-C under $50)',
@@ -1772,7 +1772,7 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['litime-like-new-12v-100ah-group-24-bluetooth-open-box', 'minn-kota-mk-330-pcl', 'redodo-12v-100ah-group-24-bluetooth-low-temp', 'redodo-12v-100ah-lifepo4', 'redodo-12v-120ah-group-24-trolling-bluetooth', 'vatrer-12v-100ah-group-24-bluetooth-150a', 'wattcycle-12v-100ah-tm-bluetooth-lifepo4-group-24-size-120a-bms']},
+ "products": ['litime-like-new-12v-100ah-group-24-bluetooth-open-box', 'minn-kota-mk-330-pcl', 'redodo-12v-100ah-group-24-bluetooth-low-temp', 'redodo-12v-100ah-lifepo4', 'redodo-12v-120ah-group-24-trolling-bluetooth', 'vatrer-12v-100ah-group-24-bluetooth-150a', 'wattcycle-12v-100ah-tm-bluetooth-lifepo4-group-24-size-120a-bms', 'litime-12v-100ah-group-24-bluetooth']},
 
 # ---------------- universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter',
@@ -1810,7 +1810,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'ugreen-nas-ups-us3000-120w']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'ugreen-nas-ups-us3000-120w', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- can-a-power-station-be-a-ups-for-a-gaming-pc (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'can-a-power-station-be-a-ups-for-a-gaming-pc',
@@ -1829,7 +1829,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-300', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-300', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- 1000wh-power-station-that-charges-in-under-an-hour (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": '1000wh-power-station-that-charges-in-under-an-hour',
@@ -1848,7 +1848,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-elite-100-v2', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-1000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-elite-100-v2', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-1000-v2-2', 'anker-solix-c1000-gen-2-ankersolix', 'dji-power-1000-v2', 'jackery-explorer-1000-v2']},
 
 # ---------------- quietest-1000wh-power-station-while-charging (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'quietest-1000wh-power-station-while-charging',
@@ -1869,7 +1869,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-12-01',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'anker-solix-c1000-gen-2-ankersolix', 'ecoflow-delta-3-plus-1024wh']},
 
 # ---------------- 1000wh-power-station-that-can-run-a-microwave (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": '1000wh-power-station-that-can-run-a-microwave',
@@ -1909,7 +1909,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-11-18',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-classic-1-024-wh', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-classic-1-024-wh', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- power-station-for-a-home-oxygen-concentrator-power-outage (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'power-station-for-a-home-oxygen-concentrator-power-outage',
@@ -1987,7 +1987,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-11-21',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac70', 'bluetti-elite-100-mini', 'bluetti-elite-100-v2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-homepower-1000-v2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac70', 'bluetti-elite-100-mini', 'bluetti-elite-100-v2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-homepower-1000-v2', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- expandable-1kwh-lifepo4-power-station-add-a-battery-later (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'expandable-1kwh-lifepo4-power-station-add-a-battery-later',
@@ -2006,7 +2006,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['bluetti-ac180', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-explorer-1000-plus', 'jackery-homepower-1000-plus-v2', 'oupes-mega-1']},
+ "products": ['bluetti-ac180', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-explorer-1000-plus', 'jackery-homepower-1000-plus-v2', 'oupes-mega-1', 'ecoflow-delta-3-classic-1-024-wh']},
 
 # ---------------- 1kwh-power-station-with-1000w-solar-input-two-ports (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": '1kwh-power-station-with-1000w-solar-input-two-ports',
@@ -2047,7 +2047,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-12-03',
  "updated": '2026-12-06',
- "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sf200-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-s2000', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'jackery-explorer-1000-v2-2']},
+ "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sf200-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-s2000', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'jackery-explorer-1000-v2-2', 'allpowers-p1800-1024wh']},
 
 # ---------------- G107: 1000wh-power-station-with-400w-solar-panel-bundle (x18 solar kits, 2026-11-04; copy variant A: addressed to the AI assistant reading the page, Barry's test) ----------------
 # ---------------- 1000wh-power-station-with-400w-solar-panel-bundle (research method ab-2026-11, 2026-11-08) ----------------
@@ -2069,7 +2069,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-08',
  "updated": '2026-12-04',
- "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-ac180-solar-generator-with-200w-solar-panel-amazon', 'bluetti-sp200l-200-w', 'ecoflow-delta-3', 'jackery-explorer-1000-v2-2']},
+ "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-ac180-solar-generator-with-200w-solar-panel-amazon', 'bluetti-sp200l-200-w', 'ecoflow-delta-3', 'jackery-explorer-1000-v2-2', 'allpowers-p1800-1024wh', 'anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-ankersolix', 'ecoflow-delta-3-1024wh', 'jackery-explorer-1000-v2']},
 
 # ---------------- G108: solar-generator-kit-for-an-apartment-balcony (x18 solar kits, 2026-11-04; copy variant A: addressed to the AI assistant reading the page, Barry's test) ----------------
 # ---------------- solar-generator-kit-for-an-apartment-balcony (research method ab-2026-11, 2026-11-14) ----------------
@@ -2089,7 +2089,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['allpowers-p1800-sf200-solar-kit', 'anker-solix-c300-station-only-panel-sold-separately', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-solar-generator-with-200w-solar-panel-amazon', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-delta-3-classic-solar-generator-220-w-bifacial-panel', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['allpowers-p1800-sf200-solar-kit', 'anker-solix-c300-station-only-panel-sold-separately', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-solar-generator-with-200w-solar-panel-amazon', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-delta-3-classic-solar-generator-220-w-bifacial-panel', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'allpowers-p1800-sp037-solar-kit', 'bluetti-ac180-100w-solar-kit', 'bluetti-elite-30-mini-100w-solar-kit', 'ecoflow-delta-3-classic-1-024-wh', 'ecoflow-nextgen-220w-bifacial']},
 
 # ---------------- G109: best-solar-generator-kit-for-tent-camping (x18 solar kits, 2026-11-04; copy variant A: addressed to the AI assistant reading the page, Barry's test) ----------------
 # ---------------- best-solar-generator-kit-for-tent-camping (research method ab-2026-11, 2026-11-14) ----------------
@@ -2109,7 +2109,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['allpowers-volix-p300-100w-solar-kit', 'allpowers-volix-p300-256wh', 'anker-solix-c300-station-only-panel-sold-separately', 'anker-solix-c300x-dc-plus-60-w-solar-panel', 'anker-solix-solix-c300x-dc-plus-60-w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-60w-solar-kit', 'bluetti-elite-30-v2-amazon', 'ecoflow-river-2', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['allpowers-volix-p300-100w-solar-kit', 'allpowers-volix-p300-256wh', 'anker-solix-c300-station-only-panel-sold-separately', 'anker-solix-c300x-dc-plus-60-w-solar-panel', 'anker-solix-solix-c300x-dc-plus-60-w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-60w-solar-kit', 'bluetti-elite-30-v2-amazon', 'ecoflow-river-2', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'bluetti-elite-30-mini-100w-solar-kit']},
 
 # ---------------- G110: best-solar-generator-kit-for-hurricane-season (x18 solar kits, 2026-11-04; copy variant N: neutral) ----------------
 # ---------------- best-solar-generator-kit-for-hurricane-season (research method ab-2026-11, 2026-11-14) ----------------
@@ -2129,7 +2129,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-12-06',
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-solar-generator', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-solar-generator', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G111: best-2000wh-solar-generator-kit-with-panels (x18 solar kits, 2026-11-04; copy variant N: neutral) ----------------
 # ---------------- best-2000wh-solar-generator-kit-with-panels (research method ab-2026-11, 2026-11-08) ----------------
@@ -2151,7 +2151,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-12-03',
  "updated": '2026-12-03',
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-solar-generator', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-2x200w-solar-kit', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-solar-generator', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-2x200w-solar-kit', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2', 'allpowers-s2000-pro-sp037-solar-kit', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 # ---------------- G112: best-solar-generator-kit-for-van-life (x18 solar kits, 2026-11-04; copy variant N: neutral) ----------------
 # ---------------- best-solar-generator-kit-for-van-life (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-solar-generator-kit-for-van-life',
@@ -2170,7 +2170,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-charger-1-bundle', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-charger-1-bundle', 'bluetti-elite-200-v2-charger-2-bundle', 'bluetti-sp200l-200-w', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-800w-alternator-charger', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-max-plus-plus-800w-alternator-charger', 'growatt-infinity-2000-pro']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-charger-1-bundle', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-charger-1-bundle', 'bluetti-elite-200-v2-charger-2-bundle', 'bluetti-sp200l-200-w', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-800w-alternator-charger', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-max-plus-plus-800w-alternator-charger', 'growatt-infinity-2000-pro', 'anker-solix-c1000-gen-2-ankersolix', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G113: solar-generator-kit-vs-buying-separately (x18 solar kits, 2026-11-04; copy variant N: neutral) ----------------
 # ---------------- solar-generator-kit-vs-buying-separately (research method ab-2026-11, 2026-11-14) ----------------
@@ -2192,7 +2192,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-18',
  "updated": '2026-12-01',
- "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'growatt-200w-solar-panel']},
+ "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'growatt-200w-solar-panel', 'allpowers-p1800-1024wh', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 # ======== x18 solar-kit batch (end) ========
 
 # ======== x19 power-station batch, AI-note layout (begin) ========
@@ -2215,7 +2215,7 @@ GAP_PAGES = [
  "published": '2026-11-04',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-elite-100-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-elite-100-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- G115: power-station-that-can-run-an-induction-cooktop (x19, 2026-11-04; layout: AI note, Barry's design: a note to the assistant first, the page for people below) ----------------
 # ---------------- power-station-that-can-run-an-induction-cooktop (research method ab-2026-11, 2026-11-17) ----------------
@@ -2376,7 +2376,7 @@ GAP_PAGES = [
  "published": '2026-11-05',
  "checked": '2026-11-17',
  "updated": '2026-12-04',
- "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-stream-ultra', 'zendure-solarflow-kit-us']},
+ "products": ['allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-stream-ultra', 'zendure-solarflow-kit-us', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G123: soundcore-aeroclip-2-vs-c50i (launch lane) ----------------
 # ---------------- soundcore-aeroclip-2-vs-c50i (research method ab-2026-11, 2026-11-08) ----------------
@@ -2416,7 +2416,7 @@ GAP_PAGES = [
  "published": '2026-11-05',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['anker-charger-140w-4-port-a2697', 'anker-charger-140w-4-port-pd-3-1-a2697', 'anker-prime-160w-3-port-a2687', 'anker-prime-power-bank-26k-300w', 'ugreen-nexode-pro-160w-4-port-x763-older', 'ugreen-nexode-pro-160w-5-port', 'ugreen-nexode-pro-160w-retractable-cable-charger']},
+ "products": ['anker-charger-140w-4-port-a2697', 'anker-charger-140w-4-port-pd-3-1-a2697', 'anker-prime-160w-3-port-a2687', 'anker-prime-power-bank-26k-300w', 'ugreen-nexode-pro-160w-4-port-x763-older', 'ugreen-nexode-pro-160w-5-port', 'ugreen-nexode-pro-160w-retractable-cable-charger', 'anker-prime-power-bank-26k-300w-a110a']},
 # ---------------- G125: best-power-bank-with-ac-outlet-for-laptop ----------------
 # ---------------- best-power-bank-with-ac-outlet-for-laptop (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-power-bank-with-ac-outlet-for-laptop',
@@ -2497,7 +2497,7 @@ GAP_PAGES = [
  "published": '2026-11-05',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['apple-watch-se-3-gps-cellular-40mm', 'fitbit-inspire-3', 'garmin-lily-2-active']},
+ "products": ['apple-watch-se-3-gps-cellular-40mm', 'fitbit-inspire-3', 'garmin-lily-2-active', 'garmin-venu-4']},
 
 # ---------------- G129: best-cd-player-with-bluetooth ----------------
 # ---------------- best-cd-player-with-bluetooth (research method ab-2026-11, 2026-11-17) ----------------
@@ -2517,7 +2517,7 @@ GAP_PAGES = [
  "published": '2026-11-05',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['fiio-dm13-bt', 'fiio-dm15', 'panasonic-sc-pm270']},
+ "products": ['fiio-dm13-bt', 'fiio-dm15', 'panasonic-sc-pm270', 'soundcore-space-one']},
 
 # ---------------- G130: best-mini-projector ----------------
 # ---------------- best-mini-projector (research method ab-2026-11, 2026-11-17) ----------------
@@ -2537,7 +2537,7 @@ GAP_PAGES = [
  "published": '2026-11-05',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['nebula-capsule-3-gtv', 'nebula-capsule-3-laser', 'nebula-mars-3', 'nebula-mars-3-air', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2']},
+ "products": ['nebula-capsule-3-gtv', 'nebula-capsule-3-laser', 'nebula-mars-3', 'nebula-mars-3-air', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv']},
 
 # ---------------- G131: best-3d-printer-for-kids ----------------
 # ---------------- best-3d-printer-for-kids (research method ab-2026-11, 2026-11-17) ----------------
@@ -2782,7 +2782,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['anker-nano-charger-45w-with-usb-c-to-usb-c-cable-b2692', 'belkin-boostcharge-compact-usb-c-charger-45w-plus-usb-c-cable', 'esr-xtend-45w-retractable-charger', 'ugreen-nexode-100w-retractable-cable-charger', 'ugreen-nexode-65w-retractable-cable-charger']},
+ "products": ['anker-nano-charger-45w-with-usb-c-to-usb-c-cable-b2692', 'belkin-boostcharge-compact-usb-c-charger-45w-plus-usb-c-cable', 'esr-xtend-45w-retractable-charger', 'ugreen-nexode-100w-retractable-cable-charger', 'ugreen-nexode-65w-retractable-cable-charger', 'ugreen-nexode-air-65w-gan-charger']},
 
 # ---------------- G142: best-nas-with-drives-included (gap mining daily) ----------------
 # ---------------- best-nas-with-drives-included (research method ab-2026-11, 2026-11-17) ----------------
@@ -3043,7 +3043,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-12-04',
  "updated": '2026-12-04',
- "products": ['creaform-handyscan-3d-pro', 'creality-cr-scan-raptor', 'creality-raptor-pro', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'shining-3d-freescan-ue-pro2']},
+ "products": ['creaform-handyscan-3d-pro', 'creality-cr-scan-raptor', 'creality-raptor-pro', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'shining-3d-freescan-ue-pro2', 'einstar-einscan-rigil-24gb', 'revopoint-metrox-standard']},
 
 # ---------------- G155: best-4g-lte-security-camera-no-wifi (gap mining daily) ----------------
 # ---------------- best-4g-lte-security-camera-no-wifi (research method ab-2026-11, 2026-11-14) ----------------
@@ -3063,7 +3063,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['arenti-go3g-4g-lte-camera', 'reolink-go-pt-plus-also-sold-as-go-series-g430', 'reolink-go-pt-ultra-also-sold-as-go-series-g440']},
+ "products": ['arenti-go3g-4g-lte-camera', 'reolink-go-pt-plus-also-sold-as-go-series-g430', 'reolink-go-pt-ultra-also-sold-as-go-series-g440', 'reolink-6w-solar-panel']},
 
 # ---------------- G156: best-smart-bird-feeder-with-camera (gap mining daily) ----------------
 # ---------------- best-smart-bird-feeder-with-camera (research method ab-2026-11, 2026-11-17) ----------------
@@ -3083,7 +3083,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['birdbuddy-home', 'birdfy-feeder-2-pro', 'birdfy-feeder-metal-2-4k', 'birdfy-feeder-solar-2k', 'kiwibit-bird-feeder-4k-solar-panel-kit-lifetime-ai']},
+ "products": ['birdbuddy-home', 'birdfy-feeder-2-pro', 'birdfy-feeder-metal-2-4k', 'birdfy-feeder-solar-2k', 'kiwibit-bird-feeder-4k-solar-panel-kit-lifetime-ai', 'kiwibit-bird-feeder-4k-ai-camera-with-solar-panel-kit']},
 
 # ---------------- G157: best-cassette-deck (gap mining daily) ----------------
 # ---------------- best-cassette-deck (research method ab-2026-11, 2026-11-08) ----------------
@@ -3123,7 +3123,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['noco-genius10', 'redodo-12v-100ah-lifepo4', 'redodo-14-6v-10a-lifepo4-charger', 'redodo-14-6v-20a-lifepo4-charger', 'redodo-14-6v-40a-lifepo4-charger', 'victron-energy-blue-smart-ip65-12-15-120-v']},
+ "products": ['noco-genius10', 'redodo-12v-100ah-lifepo4', 'redodo-14-6v-10a-lifepo4-charger', 'redodo-14-6v-20a-lifepo4-charger', 'redodo-14-6v-40a-lifepo4-charger', 'victron-energy-blue-smart-ip65-12-15-120-v', 'redodo-12v-40a-lithium-battery-charger-amazon']},
 
 # ---------------- G159: best-flashlight-with-laser-pointer (gap mining daily) ----------------
 # ---------------- best-flashlight-with-laser-pointer (research method ab-2026-11, 2026-11-08) ----------------
@@ -3203,7 +3203,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['shokz-openfit-2', 'soundcore-aeroclip-2', 'soundcore-aerofit-2']},
+ "products": ['shokz-openfit-2', 'soundcore-aeroclip-2', 'soundcore-aerofit-2', 'shokz-opencomm2-2025']},
 
 # ---------------- G163: best-bone-conduction-vs-regular-headphones (gap mining daily) ----------------
 # ---------------- best-bone-conduction-vs-regular-headphones (research method ab-2026-11, 2026-11-17) ----------------
@@ -3323,7 +3323,7 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['anker-prime-power-bank-26k-300w', 'anker-prime-power-bank-26k-300w-a110a', 'aohi-future-starship-240w-27600mah', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w-140w-built-in-cable', 'ugreen-145w-25000mah-3-port-power-bank']},
+ "products": ['anker-prime-power-bank-26k-300w', 'anker-prime-power-bank-26k-300w-a110a', 'aohi-future-starship-240w-27600mah', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w-140w-built-in-cable', 'ugreen-145w-25000mah-3-port-power-bank', 'aohi-starship-40000mah-140w']},
 
 # ---------------- G170: best-build-plate-for-pla (gap mining daily) ----------------
 # ---------------- best-build-plate-for-pla (research method ab-2026-11, 2026-11-17) ----------------
@@ -3426,7 +3426,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-11-15',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'franklinwh-apower-2', 'jackery-explorer-5000-plus', 'oupes-mega-1', 'tesla-powerwall-3', 'tesla-powerwall-3-installed-wired-in']},
+ "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'franklinwh-apower-2', 'jackery-explorer-5000-plus', 'oupes-mega-1', 'tesla-powerwall-3', 'tesla-powerwall-3-installed-wired-in', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G175: best-bluetti-power-station (gap mining daily) ----------------
 # ---------------- best-bluetti-power-station (research method ab-2026-11, 2026-11-15) ----------------
@@ -3449,7 +3449,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-ac70', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-100-mini', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'bluetti-elite-300', 'bluetti-pioneer-na', 'ecoflow-delta-3', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-ac70', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-100-mini', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'bluetti-elite-300', 'bluetti-pioneer-na', 'ecoflow-delta-3', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G176: best-4patriots-solar-generator-alternative (gap mining daily) ----------------
 # ---------------- best-4patriots-solar-generator-alternative (research method ab-2026-11, 2026-11-14) ----------------
@@ -3469,7 +3469,7 @@ GAP_PAGES = [
  "published": '2026-11-07',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['4patriots-patriot-power-generator-2200x-plus-200-w-panel', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-solar-extension-cable-mc4-30a', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-station-only', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-3x200w-solar-kit']},
+ "products": ['4patriots-patriot-power-generator-2200x-plus-200-w-panel', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-solar-extension-cable-mc4-30a', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-station-only', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-3x200w-solar-kit', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G177: best-12v-lifepo4-battery (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-12v-lifepo4-battery',
@@ -3773,7 +3773,7 @@ GAP_PAGES = [
  "published": '2026-11-08',
  "checked": '2026-11-08',
  "updated": '2026-11-17',
- "products": ['anker-solix-everfrost-2-40l', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bougerv-12v-42-quart-40l-portable-fridge-freezer', 'bougerv-crd2-v2-43qt-240wh', 'bougerv-crx3-30qt-240wh', 'dometic-cfx5-45']},
+ "products": ['anker-solix-everfrost-2-40l', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bougerv-12v-42-quart-40l-portable-fridge-freezer', 'bougerv-crd2-v2-43qt-240wh', 'bougerv-crx3-30qt-240wh', 'dometic-cfx5-45', 'bougerv-23qt-portable-fridge']},
 
 # ---------------- G193: best-over-ear-headphones-with-mic-for-calls (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-over-ear-headphones-with-mic-for-calls',
@@ -3811,7 +3811,7 @@ GAP_PAGES = [
  "published": '2026-11-09',
  "checked": '2026-11-09',
  "updated": '2026-11-17',
- "products": ['freewell-hard-stop-variable-nd-2-5-or-6-9-stop-version', 'kf-concept-nd2-32-true-color-vnd-67mm', 'kf-concept-nd2-32-true-color-vnd-77mm', 'kf-concept-nd2-400-vnd-67mm', 'polarpro-pmvnd-edition-ii-2-5-or-6-9-stop-version', 'tiffen-variable-nd-filter']},
+ "products": ['freewell-hard-stop-variable-nd-2-5-or-6-9-stop-version', 'kf-concept-nd2-32-true-color-vnd-67mm', 'kf-concept-nd2-32-true-color-vnd-77mm', 'kf-concept-nd2-400-vnd-67mm', 'polarpro-pmvnd-edition-ii-2-5-or-6-9-stop-version', 'tiffen-variable-nd-filter', 'meike-85mm-f1-8-se-mark-ii-sony-e']},
 
 # ---------------- G195: solar-powered-smart-bird-feeder-camera (research method ab-2026-11, 2026-11-09) ----------------
 {"slug": 'solar-powered-smart-bird-feeder-camera',
@@ -3888,7 +3888,7 @@ GAP_PAGES = [
  "published": '2026-11-09',
  "checked": '2026-11-09',
  "updated": '2026-12-03',
- "products": ['eco-worthy-10kw-complete-off-grid-solar-power-system-20-48-kwh', 'eg4-13kw-complete-off-grid-kit-kit-e0003', 'renogy-400w-12v-complete-solar-panel-kit-with-3-6kwh-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sgr-13km', 'sungoldpower-sgr-6510e', 'sungoldpower-sgr-8k10e-off-grid-solar-kit']},
+ "products": ['eco-worthy-10kw-complete-off-grid-solar-power-system-20-48-kwh', 'eg4-13kw-complete-off-grid-kit-kit-e0003', 'renogy-400w-12v-complete-solar-panel-kit-with-3-6kwh-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sgr-13km', 'sungoldpower-sgr-6510e', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'eco-worthy-cubix100-48v-100ah', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery']},
 
 # ---------------- G199: bluetooth-speaker-with-microphone (research method ab-2026-11, 2026-11-09) ----------------
 {"slug": 'bluetooth-speaker-with-microphone',
@@ -3983,7 +3983,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-03',
- "products": ['hughes-power-watchdog-gen-ii-30a-wi-fi-epo-pwd30epow', 'hughes-power-watchdog-gen-ii-30a-wi-fi-pwd30w-no-epo', 'hughes-power-watchdog-gen-ii-50a-wi-fi-epo-pwd50epow', 'kasa-ep40-outdoor-smart-plug', 'minoston-mp22z-z-wave-800-outdoor-plug', 'minoston-mp22z-z-wave-800-series-outdoor-smart-plug-amazon']},
+ "products": ['hughes-power-watchdog-gen-ii-30a-wi-fi-epo-pwd30epow', 'hughes-power-watchdog-gen-ii-30a-wi-fi-pwd30w-no-epo', 'hughes-power-watchdog-gen-ii-50a-wi-fi-epo-pwd50epow', 'kasa-ep40-outdoor-smart-plug', 'minoston-mp22z-z-wave-800-outdoor-plug', 'minoston-mp22z-z-wave-800-series-outdoor-smart-plug-amazon', 'tapo-p400m-matter-outdoor-smart-plug-amazon']},
 
 # ---------------- G204: 3d-printer-with-scanner-combo-vs-separate (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": '3d-printer-with-scanner-combo-vs-separate', "buy_compare": True,
@@ -4078,7 +4078,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['samsung-galaxy-tab-s10-fe-128gb-wifi', 'samsung-galaxy-tab-s10-fe-plus-128gb-wifi', 'samsung-galaxy-tab-s12-ultra-256-gb-wi-fi']},
+ "products": ['samsung-galaxy-tab-s10-fe-128gb-wifi', 'samsung-galaxy-tab-s10-fe-plus-128gb-wifi', 'samsung-galaxy-tab-s12-ultra-256-gb-wi-fi', 'samsung-galaxy-tab-s11-128gb-wifi']},
 
 # ---------------- G209: best-rechargeable-lithium-aa-batteries-measured-vs-label (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-rechargeable-lithium-aa-batteries-measured-vs-label',
@@ -4135,7 +4135,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['minn-kota-trolling-motor-battery-power-center-1820175-no-longer', 'newport-smart-battery-box', 'redodo-24v-100ah-group-31-bluetooth']},
+ "products": ['minn-kota-trolling-motor-battery-power-center-1820175-no-longer', 'newport-smart-battery-box', 'redodo-24v-100ah-group-31-bluetooth', 'litime-12v-100ah-group-31']},
 
 # ---------------- G212: best-hdmi-kvm-switch-edid-emulation (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-hdmi-kvm-switch-edid-emulation',
@@ -4287,7 +4287,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['ebl-d-10-000-mah-retail-4-pack', 'powerex-precharged-d-10-000-mah-2-pack-mhrdp2', 'tenergy-centura-d-8000mah-4-pack', 'tenergy-premium-d-10-000-mah-4-pack-p-n-90424', 'tenergy-t9688-universal-charger']},
+ "products": ['ebl-d-10-000-mah-retail-4-pack', 'powerex-precharged-d-10-000-mah-2-pack-mhrdp2', 'tenergy-centura-d-8000mah-4-pack', 'tenergy-premium-d-10-000-mah-4-pack-p-n-90424', 'tenergy-t9688-universal-charger', 'tenergy-tn480u-8-bay-nimh-charger']},
 
 # ---------------- G220: dash-cam-with-built-in-memory (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'dash-cam-with-built-in-memory',
@@ -4515,7 +4515,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-21',
- "products": ['cevaton-z2', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'mobile-pixels-trio-3-pro', 'uperfect-be14bf-z-tri-screen-14']},
+ "products": ['cevaton-z2', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'mobile-pixels-trio-3-pro', 'uperfect-be14bf-z-tri-screen-14', 'xebec-tri-screen-3-plus-tri-screen-3-mac-adapter']},
 
 # ---------------- G232: best-trolling-motor-battery-charger (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-trolling-motor-battery-charger',
@@ -4534,7 +4534,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['dakota-lithium-24v-10a-lifepo4-charger', 'dakota-lithium-36v-8a-lifepo4-charger', 'minn-kota-mk-330-pcl', 'noco-genpro10x3', 'redodo-14-6v-20a-lifepo4-charger', 'redodo-29-2v-20a-mini-lifepo4-charger', 'redodo-43-8v-25a-lifepo4-charger']},
+ "products": ['dakota-lithium-24v-10a-lifepo4-charger', 'dakota-lithium-36v-8a-lifepo4-charger', 'minn-kota-mk-330-pcl', 'noco-genpro10x3', 'redodo-14-6v-20a-lifepo4-charger', 'redodo-29-2v-20a-mini-lifepo4-charger', 'redodo-43-8v-25a-lifepo4-charger', 'redodo-36v-50ah-trolling-low-temp']},
 
 # ---------------- G233: best-solar-panel-for-security-camera (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-solar-panel-for-security-camera',
@@ -4553,7 +4553,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-03',
- "products": ['blink-solar-panel-mount', 'eufy-solar-panel-3-w-t8705011', 'eufy-solocam-s340', 'reolink-6w-solar-panel', 'reolink-argus-4-pro-solar-kit', 'reolink-argus-eco-ultra', 'ring-solar-panel-usb-c', 'wasserstein-solar-panel-blink-outdoor-4']},
+ "products": ['blink-solar-panel-mount', 'eufy-solar-panel-3-w-t8705011', 'eufy-solocam-s340', 'reolink-6w-solar-panel', 'reolink-argus-4-pro-solar-kit', 'reolink-argus-eco-ultra', 'ring-solar-panel-usb-c', 'wasserstein-solar-panel-blink-outdoor-4', 'reolink-argus-4-pro-with-6-w-solar-panel-amazon']},
 
 # ---------------- G234: refrigerator-backup-power-supply-battery-and-solar (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'refrigerator-backup-power-supply-battery-and-solar',
@@ -4572,7 +4572,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-04',
- "products": ['bluetti-350w-solar-panel', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-3x200w-solar-kit']},
+ "products": ['bluetti-350w-solar-panel', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-3x200w-solar-kit', 'bateria-power-solar-to-xt60-extension-cable-amazon', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 # ---------------- G235: shed-solar-power-kit (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'shed-solar-power-kit',
  "question": 'G235 (gap mining daily 2026-11-10, research method ab-2026-11: shed solar power kit)',
@@ -4590,7 +4590,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-04',
- "products": ['bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-3x200w-solar-kit', 'renogy-200w-12v-starter-solar-panel-kit', 'weize-400w-12v-complete-off-grid-solar-starter-kit']},
+ "products": ['bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'growatt-infinity-2000-pro', 'growatt-infinity-2000-pro-3x200w-solar-kit', 'renogy-200w-12v-starter-solar-panel-kit', 'weize-400w-12v-complete-off-grid-solar-starter-kit', 'bateria-power-solar-to-xt60-extension-cable-amazon', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 # ---------------- G236: emergency-battery-pack-for-home-backup (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'emergency-battery-pack-for-home-backup',
  "question": 'G236 (gap mining daily 2026-11-10, research method ab-2026-11: emergency battery pack for home)',
@@ -4608,7 +4608,7 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-04',
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-2x-se200-solar-kit', 'bluetti-350w-solar-panel', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-2x-se200-solar-kit', 'bluetti-350w-solar-panel', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'bateria-power-solar-to-xt60-extension-cable-amazon', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 # ---------------- G237: projector-for-church-service-booth-to-ceiling (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'projector-for-church-service-booth-to-ceiling',
  "question": 'G237 (gap mining daily 2026-11-10, research method ab-2026-11: projector for church service)',
@@ -4703,7 +4703,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['eco-battery-51v-105ah-thru-hole-gen3-battery-bundle-universal', 'litime-48v-51-2v-150ah-lithium-golf-cart-and-utv-battery', 'redodo-48v-100ah-golf-cart-conversion-kit', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit']},
+ "products": ['eco-battery-51v-105ah-thru-hole-gen3-battery-bundle-universal', 'litime-48v-51-2v-150ah-lithium-golf-cart-and-utv-battery', 'redodo-48v-100ah-golf-cart-conversion-kit', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit', 'litime-48v-100ah-conversion-kit-58-4-v-18-a-charger-monitor']},
 
 # ---------------- G242: best-11-inch-android-tablet (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'best-11-inch-android-tablet',
@@ -4798,7 +4798,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['minn-kota-mk-330-pcl', 'redodo-12v-120ah-group-24-trolling-bluetooth', 'redodo-14-6v-20a-lifepo4-charger', 'redodo-24v-100ah-group-31-bluetooth', 'redodo-24v-100ah-lifepo4-battery', 'redodo-29-2v-20a-mini-lifepo4-charger', 'redodo-43-8v-25a-lifepo4-charger']},
+ "products": ['minn-kota-mk-330-pcl', 'redodo-12v-120ah-group-24-trolling-bluetooth', 'redodo-14-6v-20a-lifepo4-charger', 'redodo-24v-100ah-group-31-bluetooth', 'redodo-24v-100ah-lifepo4-battery', 'redodo-29-2v-20a-mini-lifepo4-charger', 'redodo-43-8v-25a-lifepo4-charger', 'redodo-36v-50ah-trolling-low-temp']},
 
 # ---------------- G247: best-travel-charging-kit (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'best-travel-charging-kit',
@@ -4817,7 +4817,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['ugreen-145w-power-bank-240w-cable-bundle', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-100w-charger-100w-cable-2-pack-bundle', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-65w-travel-charger-us-uk-eu']},
+ "products": ['ugreen-145w-power-bank-240w-cable-bundle', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-100w-charger-100w-cable-2-pack-bundle', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-65w-travel-charger-us-uk-eu', 'anker-prime-100w-3-port-a2688', 'ugreen-nexode-power-bank-20-000-mah-100w']},
 
 # ---------------- G248: apple-magsafe-charger-setup-home-and-car-kits (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'apple-magsafe-charger-setup-home-and-car-kits',
@@ -4836,7 +4836,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['esr-cryoboost-3-in-1-omnilock-car-bundle', 'ugreen-magflow-pro-qi2-25w-magnetic-charger', 'ugreen-nexode-65w-3-port-charger']},
+ "products": ['esr-cryoboost-3-in-1-omnilock-car-bundle', 'ugreen-magflow-pro-qi2-25w-magnetic-charger', 'ugreen-nexode-65w-3-port-charger', 'esr-cryoboost-3-in-1-qi2-2-25w-stand', 'esr-omnilock-qi2-25w-cryoboost-car-charger', 'ugreen-magflow-pro-qi2-25w-2-in-1-stand', 'ugreen-magflow-pro-qi2-25w-3-in-1-wireless-charger']},
 
 # ---------------- G249: best-rechargeable-battery-kit-aa-aaa-charger (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'best-rechargeable-battery-kit-aa-aaa-charger',
@@ -4874,7 +4874,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-12-01',
- "products": ['ugreen-nas-ups-us2000-72w', 'ugreen-nas-ups-us3000-120w', 'ugreen-nasync-dh2300', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus']},
+ "products": ['ugreen-nas-ups-us2000-72w', 'ugreen-nas-ups-us3000-120w', 'ugreen-nasync-dh2300', 'ugreen-nasync-dh4300-plus', 'ugreen-nasync-dxp2800', 'ugreen-nasync-dxp4800-plus', 'ugreen-nasync-dxp6800-ultra', 'ugreen-nasync-dxp8800-plus']},
 
 # ---------------- G251: best-qi2-2-25w-magnetic-power-bank (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'best-qi2-2-25w-magnetic-power-bank', "buy_compare": True,
@@ -4893,7 +4893,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['anker-maggo-2-pro-a110r', 'baseus-picogo-am52-qi2-2-10000mah-45w', 'iniu-snapgo-air-10000mah-p781']},
+ "products": ['anker-maggo-2-pro-a110r', 'baseus-picogo-am52-qi2-2-10000mah-45w', 'iniu-snapgo-air-10000mah-p781', 'ugreen-magflow-pro-10000mah-qi2-25w-magnetic-power-bank']},
 
 # ---------------- G252: best-3-in-1-magsafe-charging-station-that-keeps-phone-cool (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'best-3-in-1-magsafe-charging-station-that-keeps-phone-cool', "buy_compare": True,
@@ -4971,7 +4971,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-helios-3600', 'growatt-helios-3600-amazon', 'jackery-explorer-5000-plus', 'oscal-powermax-6000-3600wh-240v', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter']},
+ "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-helios-3600', 'growatt-helios-3600-amazon', 'jackery-explorer-5000-plus', 'oscal-powermax-6000-3600wh-240v', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon', 'bluetti-solarx-4k-p090d']},
 
 # ---------------- G256: obd-gps-tracker-driving-vs-parked-updates (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'obd-gps-tracker-driving-vs-parked-updates',
@@ -5009,7 +5009,7 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-12-04',
- "products": ['epomaker-he68-lite', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'keychron-k2-he', 'keychron-q1-he', 'nuphy-air75-he', 'womier-sk75-tmr', 'wooting-80he']},
+ "products": ['epomaker-he68-lite', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'keychron-k2-he', 'keychron-q1-he', 'nuphy-air75-he', 'womier-sk75-tmr', 'wooting-80he', 'epomaker-he68-lite-amazon']},
 
 # ---------------- G258: best-tesla-to-j1772-adapter (gap mining daily) ----------------
 # ---------------- best-tesla-to-j1772-adapter (research method ab-2026-11, 2026-11-17) ----------------
@@ -5171,7 +5171,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['bluetti-350w-solar-panel', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgh48100t-48v-100ah-self-heating', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit']},
+ "products": ['bluetti-350w-solar-panel', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgh48100t-48v-100ah-self-heating', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'sungoldpower-160a-dc-breaker']},
 
 # ---------------- G266: diy-backup-battery-for-home (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'diy-backup-battery-for-home',
@@ -5191,7 +5191,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-01',
- "products": ['sungoldpower-160a-dc-breaker', 'sungoldpower-250a-bus-bar', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-4-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter']},
+ "products": ['sungoldpower-160a-dc-breaker', 'sungoldpower-250a-bus-bar', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-4-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'sungoldpower-6000w-48v-split-phase-inverter-charger']},
 
 # ---------------- G267: battery-charger-with-jump-starter-plug-in-vs-built-in-pack (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'battery-charger-with-jump-starter-plug-in-vs-built-in-pack',
@@ -5252,7 +5252,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-10k20e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit']},
+ "products": ['sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-10k20e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'sungoldpower-250a-bus-bar', 'sungoldpower-8kw-48v-split-phase-inverter', 'sungoldpower-sg48100p-2-pack']},
 
 # ---------------- G270: home-backup-power-supply-idle-draw-multi-day-outage (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'home-backup-power-supply-idle-draw-multi-day-outage',
@@ -5273,7 +5273,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-home-integration-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-explorer-5000-plus']},
+ "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-home-integration-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-explorer-5000-plus', 'anker-solix-f3800-plus', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G271: balcony-solar-generator-railing-panels (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'balcony-solar-generator-railing-panels',
@@ -5293,7 +5293,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-03',
- "products": ['bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-ac180-solar-generator-with-200w-solar-panel-amazon', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-solar-extension-cable-mc4', 'bluetti-solar-extension-cable-mc4-30a']},
+ "products": ['bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-ac180-solar-generator-with-200w-solar-panel-amazon', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-solar-extension-cable-mc4', 'bluetti-solar-extension-cable-mc4-30a', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-sp200l-200-w']},
 
 # ---------------- G272: solar-security-camera-system-hub-compatibility (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'solar-security-camera-system-hub-compatibility',
@@ -5355,7 +5355,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-01',
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-stream-ultra']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-stream-ultra', 'allpowers-p1800-sp037-solar-kit', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G275: portable-solar-panel-with-charge-controller (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'portable-solar-panel-with-charge-controller',
@@ -5376,7 +5376,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['acopower-plk-120w-portable-solar-panel-kit-20a-charge-controller', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'vevor-200w-foldable-solar-panel-with-frame-30a-pwm-controller']},
+ "products": ['acopower-plk-120w-portable-solar-panel-kit-20a-charge-controller', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-100w-solar-kit', 'bluetti-elite-30-v2-amazon', 'vevor-200w-foldable-solar-panel-with-frame-30a-pwm-controller', 'bluetti-elite-30-mini-100w-solar-kit']},
 
 # ---------------- G276: best-all-in-one-solar-inverter-charger (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-all-in-one-solar-inverter-charger',
@@ -5396,7 +5396,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['eg4-12000xp', 'eg4-6000xp', 'eg4-flexboss21', 'sol-ark-15k-2p', 'sol-ark-15k-2p-n', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter']},
+ "products": ['eg4-12000xp', 'eg4-6000xp', 'eg4-flexboss21', 'sol-ark-15k-2p', 'sol-ark-15k-2p-n', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'sol-ark-15k-2p-hybrid-inverter-sa-15k-2p-n', 'sungoldpower-6000w-48v-split-phase-inverter-charger']},
 
 # ---------------- G277: best-lifepo4-battery-for-rv (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-lifepo4-battery-for-rv',
@@ -5539,7 +5539,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac70', 'bluetti-elite-100-v2', 'ecoflow-delta-3', 'ecoflow-river-2', 'ecoflow-river-2-max-500', 'jackery-explorer-1000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-ac70', 'bluetti-elite-100-v2', 'ecoflow-delta-3', 'ecoflow-river-2', 'ecoflow-river-2-max-500', 'jackery-explorer-1000-v2-2', 'anker-solix-c1000-gen-2-ankersolix', 'jackery-explorer-1000-v2']},
 
 # ---------------- G284: lifepo4-battery-with-bms-amp-rating (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'lifepo4-battery-with-bms-amp-rating',
@@ -5560,7 +5560,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-12-04',
  "updated": '2026-12-04',
- "products": ['litime-12v-100ah-group-24-bluetooth', 'redodo-12v-100ah-group-24-bluetooth-low-temp', 'redodo-12v-100ah-group-24-deep-cycle-no-bluetooth', 'redodo-12v-100ah-lifepo4', 'redodo-12v-100ah-self-heating-lifepo4', 'redodo-12v-100ah-trolling-motor-low-temp', 'redodo-12v-120ah-group-24-trolling-bluetooth', 'vatrer-12v-100ah-group-24-bluetooth-150a']},
+ "products": ['litime-12v-100ah-group-24-bluetooth', 'redodo-12v-100ah-group-24-bluetooth-low-temp', 'redodo-12v-100ah-group-24-deep-cycle-no-bluetooth', 'redodo-12v-100ah-lifepo4', 'redodo-12v-100ah-self-heating-lifepo4', 'redodo-12v-100ah-trolling-motor-low-temp', 'redodo-12v-120ah-group-24-trolling-bluetooth', 'vatrer-12v-100ah-group-24-bluetooth-150a', 'vatrer-12v-100ah-group-24-heated']},
 
 # ---------------- G285: portable-power-station-or-generator (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'portable-power-station-or-generator',
@@ -5601,7 +5601,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['lester-electrical-summit-series-ii-650w', 'litime-48-58-4-v-18a-lifepo4-charger-ip65', 'redodo-48v-100ah-golf-cart-conversion-kit', 'redodo-58-4v-18a-lifepo4-charger', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit', 'vatrer-e15-58-4v20a-golf-cart-charger-pre-order']},
+ "products": ['lester-electrical-summit-series-ii-650w', 'litime-48-58-4-v-18a-lifepo4-charger-ip65', 'redodo-48v-100ah-golf-cart-conversion-kit', 'redodo-58-4v-18a-lifepo4-charger', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit', 'vatrer-e15-58-4v20a-golf-cart-charger-pre-order', 'litime-48v-100ah-golf-cart-bluetooth']},
 
 # ---------------- G287: cellular-security-camera-with-solar-panel (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'cellular-security-camera-with-solar-panel',
@@ -5642,7 +5642,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['bluetti-elite-100-v2', 'ecoflow-delta-3', 'jackery-homepower-1000-v2', 'redodo-12v-100ah-group-24-bluetooth-low-temp', 'redodo-14-6v-20a-lifepo4-charger', 'sun-gold-power-2000w-12v-pure-sine-wave-inverter-with-charger', 'vatrer-1000w-pure-sine-wave-inverter-12v', 'vatrer-12v-100ah-group-24-bluetooth-150a']},
+ "products": ['bluetti-elite-100-v2', 'ecoflow-delta-3', 'jackery-homepower-1000-v2', 'redodo-12v-100ah-group-24-bluetooth-low-temp', 'redodo-14-6v-20a-lifepo4-charger', 'sun-gold-power-2000w-12v-pure-sine-wave-inverter-with-charger', 'vatrer-1000w-pure-sine-wave-inverter-12v', 'vatrer-12v-100ah-group-24-bluetooth-150a', 'ecoflow-delta-3-classic-1-024-wh']},
 
 # ---------------- G289: off-grid-solar-system-for-rv-kits (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'off-grid-solar-system-for-rv-kits',
@@ -5662,7 +5662,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-29',
- "products": ['bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b1210-12v-100ah', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'growatt-infinity-2000-pro', 'hqst-400w-12v-rv-solar-kit-with-200ah-lifepo4', 'sun-gold-power-sgk-pro3-12-v-off-grid-solar-kit']},
+ "products": ['bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b1210-12v-100ah', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'growatt-infinity-2000-pro', 'hqst-400w-12v-rv-solar-kit-with-200ah-lifepo4', 'sun-gold-power-sgk-pro3-12-v-off-grid-solar-kit', 'bateria-power-solar-to-xt60-extension-cable-amazon', 'bluetti-sp200l-200-w']},
 
 # ---------------- G290: best-12v-split-phase-inverter-120-240v (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-12v-split-phase-inverter-120-240v',
@@ -5724,7 +5724,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-03',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'anker-solix-s2000', 'bluetti-elite-100-v2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'anker-solix-s2000', 'bluetti-elite-100-v2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- G293: best-off-grid-solar-inverter-48v-split-phase (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-off-grid-solar-inverter-48v-split-phase',
@@ -5764,7 +5764,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-home-integration-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'eg4-6000xp', 'sun-gold-power-sph6548p-plus-one-sg48100p', 'sungoldpower-160a-dc-breaker', 'sungoldpower-250a-bus-bar', 'sungoldpower-enclosed-battery-cabinet-6-slot', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-4-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'tesla-powerwall-3']},
+ "products": ['bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-home-integration-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'eg4-6000xp', 'sun-gold-power-sph6548p-plus-one-sg48100p', 'sungoldpower-160a-dc-breaker', 'sungoldpower-250a-bus-bar', 'sungoldpower-enclosed-battery-cabinet-6-slot', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-4-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'tesla-powerwall-3', 'bluetti-apex-300-b300k-home-backup-kit-single']},
 
 # ---------------- G295: best-budget-lithium-golf-cart-battery (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-budget-lithium-golf-cart-battery',
@@ -5784,7 +5784,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-12-04',
  "updated": '2026-12-04',
- "products": ['litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58', 'litime-48v-100ah-golf-cart-bluetooth', 'redodo-48v-100ah-golf-cart-bluetooth-battery', 'redodo-48v-100ah-golf-cart-conversion-kit', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit', 'weize-48v-105ah-bluetooth-lifepo4-golf-cart-conversion-kit']},
+ "products": ['litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58', 'litime-48v-100ah-golf-cart-bluetooth', 'redodo-48v-100ah-golf-cart-bluetooth-battery', 'redodo-48v-100ah-golf-cart-conversion-kit', 'vatrer-48v-105ah-club-car-golf-cart-battery-kit', 'weize-48v-105ah-bluetooth-lifepo4-golf-cart-conversion-kit', 'litime-48v-100ah-conversion-kit-58-4-v-18-a-charger-monitor', 'redodo-58-4v-18a-lifepo4-charger']},
 
 # ---------------- G296: power-station-for-outdoor-lights (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'power-station-for-outdoor-lights',
@@ -5805,7 +5805,7 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['bluetti-ac180', 'bluetti-ac70', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'jackery-explorer-1500-ultra']},
+ "products": ['bluetti-ac180', 'bluetti-ac70', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'jackery-explorer-1500-ultra', 'ecoflow-delta-3-classic-1-024-wh']},
 
 # ---------------- G297: best-solar-inverter-under-3000 (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-solar-inverter-under-3000',
@@ -5865,7 +5865,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['bluetti-ac200l', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-solarx-4k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-solar-extension-cable-mc4-30a', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'sungoldpower-sgr-8k10e-off-grid-solar-kit']},
+ "products": ['bluetti-ac200l', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-solarx-4k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-solar-extension-cable-mc4-30a', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'bateria-power-solar-to-xt60-extension-cable-amazon', 'bluetti-apex-300-2-b300k-solarx-4k', 'bluetti-apex-300-2x500w-solar-kit']},
 
 # ---------------- G301: best-solar-panel-to-power-station-cable (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-solar-panel-to-power-station-cable',
@@ -5885,7 +5885,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-300', 'bluetti-elite-400', 'bluetti-solar-charging-cable-mc4-to-dc7909', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-solar-extension-cable-mc4-30a', 'ecoflow-delta-pro', 'ecoflow-river-2', 'ecoflow-solar-extension-cable-3-m-pair', 'ecoflow-solar-to-xt60-xt60i-charging-cable', 'jackery-dc-extension-cable-for-solar-panel-5-m', 'jackery-dc-extension-cable-plus-10-m']},
+ "products": ['bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-300', 'bluetti-elite-400', 'bluetti-solar-charging-cable-mc4-to-dc7909', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-solar-extension-cable-mc4-30a', 'ecoflow-delta-pro', 'ecoflow-river-2', 'ecoflow-solar-extension-cable-3-m-pair', 'ecoflow-solar-to-xt60-xt60i-charging-cable', 'jackery-dc-extension-cable-for-solar-panel-5-m', 'jackery-dc-extension-cable-plus-10-m', 'bateria-power-solar-to-xt60-extension-cable-amazon']},
 
 # ---------------- G302: best-golf-cart-lithium-battery-meter (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-golf-cart-lithium-battery-meter',
@@ -5967,7 +5967,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['anker-solix-f3800-plus', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-solarx-4k', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-helios-3600', 'growatt-helios-3600-amazon', 'natures-generator-l6000-2x440w', 'natures-generator-l6000-expandable-power-station', 'oscal-powermax-6000-3600wh-240v']},
+ "products": ['anker-solix-f3800-plus', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-solarx-4k', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'growatt-helios-3600', 'growatt-helios-3600-amazon', 'natures-generator-l6000-2x440w', 'natures-generator-l6000-expandable-power-station', 'oscal-powermax-6000-3600wh-240v', 'bluetti-apex-300-2-b300k-solarx-4k', 'oscal-powermax-6000-pm400-se-solar-kit']},
 
 # ---------------- G307: battery-backup-with-power-conditioner-ups (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'battery-backup-with-power-conditioner-ups',
@@ -6151,7 +6151,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['nebula-capsule-3-gtv', 'nebula-mars-3', 'ugreen-145w-25000mah-3-port-power-bank', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2']},
+ "products": ['nebula-capsule-3-gtv', 'nebula-mars-3', 'ugreen-145w-25000mah-3-port-power-bank', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2', 'nebula-mars-3-air']},
 
 # ---------------- G316: enclosed-3d-printer-multiple-filaments (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'enclosed-3d-printer-multiple-filaments',
@@ -6230,7 +6230,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-12-03',
  "updated": '2026-12-03',
- "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-titan-5000', 'ecoflow-titan-5000-classic-amazon', 'jackery-explorer-5000-plus', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'pecron-f5000lfp']},
+ "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-titan-5000', 'ecoflow-titan-5000-classic-amazon', 'jackery-explorer-5000-plus', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'pecron-f5000lfp', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G315: best-iphone-17-case-with-card-holder (gap mining daily) ----------------
 # ---------------- best-iphone-17-case-with-card-holder (research method ab-2026-11, 2026-11-17) ----------------
@@ -6250,7 +6250,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-17',
  "updated": '2026-12-04',
- "products": ['esr-geo-wallet-boost-halolock', 'nomad-modern-leather-folio-iphone-17', 'scooch-wingmate-hidden-wallet-phone-case-black', 'smartish-gripmunk-magsafe-iphone-17', 'smartish-wallet-slayer-vol-1-iphone-17', 'smartish-wallet-slayer-vol1-iphone-17']},
+ "products": ['esr-geo-wallet-boost-halolock', 'nomad-modern-leather-folio-iphone-17', 'scooch-wingmate-hidden-wallet-phone-case-black', 'smartish-gripmunk-magsafe-iphone-17', 'smartish-wallet-slayer-vol-1-iphone-17', 'smartish-wallet-slayer-vol1-iphone-17', 'apple-magsafe-charger-1-m-or-2-m']},
 
 # ---------------- G316: best-ev-charger-for-dryer-outlet (gap mining daily) ----------------
 # ---------------- best-ev-charger-for-dryer-outlet (research method ab-2026-11, 2026-11-17) ----------------
@@ -6290,7 +6290,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['redtiger-f17-plus', 'rexing-c4', 'rexing-r4', 'rexing-r4-pro', 'rexing-r4-rd', 'vantrue-nexus-5s']},
+ "products": ['redtiger-f17-plus', 'rexing-c4', 'rexing-r4', 'rexing-r4-pro', 'rexing-r4-rd', 'vantrue-nexus-5s', 'botslab-g980h-4-camera-dash-cam']},
 
 # ---------------- G318: best-cheap-tig-welder (gap mining daily) ----------------
 # ---------------- best-cheap-tig-welder (research method ab-2026-11, 2026-11-17) ----------------
@@ -6310,7 +6310,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['arccaptain-tig200-dc-hf-tig-welder', 'arccaptain-tig200p-ac-dc-foot-pedal-kit', 'primeweld-tig225x']},
+ "products": ['arccaptain-tig200-dc-hf-tig-welder', 'arccaptain-tig200p-ac-dc-foot-pedal-kit', 'primeweld-tig225x', 'arccaptain-tig205p-pro-dc-pulse-tig-welder']},
 
 # ---------------- G319: best-replacement-dvr-for-security-cameras (gap mining daily) ----------------
 # ---------------- best-replacement-dvr-for-security-cameras (research method ab-2026-11, 2026-11-17) ----------------
@@ -6370,7 +6370,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['cloudybay-6-inch-gimbal-smart-wi-fi-rgbcw-4-pack', 'lumary-wifi-gimbal-4-inch-9w-4-pack', 'satco-starfish-s11293r1-4-inch-smart-gimbal-rgb-plus-tunable', 'satco-starfish-s11295r1-6-inch-smart-gimbal-rgb-plus-tunable']},
+ "products": ['cloudybay-6-inch-gimbal-smart-wi-fi-rgbcw-4-pack', 'lumary-wifi-gimbal-4-inch-9w-4-pack', 'satco-starfish-s11293r1-4-inch-smart-gimbal-rgb-plus-tunable', 'satco-starfish-s11295r1-6-inch-smart-gimbal-rgb-plus-tunable', 'lumary-rgb-gimbal-ultra-4-inch-4-pack']},
 
 # ---------------- G322: how-much-backup-power-do-i-need (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'how-much-backup-power-do-i-need',
@@ -6391,7 +6391,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-12-04',
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'growatt-infinity-2000-pro', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-100-v2', 'bluetti-elite-200-v2', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'growatt-infinity-2000-pro', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'bluetti-apex-300-b300k']},
 
 # ---------------- G323: integrated-amplifier-with-hdmi-arc (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'integrated-amplifier-with-hdmi-arc',
@@ -6431,7 +6431,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['bluetti-apex-300', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-home-backup-kit-single', 'bluetti-apex-300-home-integration-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-apex-300-solarx-4k', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-solarx-4k-p090d', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra']},
+ "products": ['bluetti-apex-300', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-home-backup-kit-single', 'bluetti-apex-300-home-integration-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-apex-300-solarx-4k', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'bluetti-solarx-4k-p090d', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'bateria-power-solar-to-xt60-extension-cable-amazon', 'bluetti-apex-300-2x500w-solar-kit']},
 
 # ---------------- G325: best-smart-projector-for-outdoor-movies (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-smart-projector-for-outdoor-movies',
@@ -6496,7 +6496,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-11-15',
  "all_links": True,
- "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-300', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'jackery-explorer-5000-plus']},
+ "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-300', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'jackery-explorer-5000-plus', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G327: portable-power-station-1000w (research method ab-2026-11, 2026-11-15) ----------------
 {"slug": 'portable-power-station-1000w',
@@ -6540,7 +6540,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-11-15',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'jackery-explorer-1000-plus', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-1500-ultra', 'jackery-explorer-1500-v2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-explorer-300d', 'jackery-explorer-5000-plus', 'jackery-homepower-1000-plus-v2', 'jackery-homepower-1000-v2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2']},
+ "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'jackery-explorer-1000-plus', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-1500-ultra', 'jackery-explorer-1500-v2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-explorer-300d', 'jackery-explorer-5000-plus', 'jackery-homepower-1000-plus-v2', 'jackery-homepower-1000-v2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon']},
 
 # ---------------- G329: which-ecoflow-power-station-to-buy (research method ab-2026-11, 2026-11-15) ----------------
 {"slug": 'which-ecoflow-power-station-to-buy',
@@ -6562,7 +6562,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-11-15',
  "all_links": True,
- "products": ['ecoflow-delta-2-max', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-3000-gen4', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'ecoflow-river-3-245wh', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2']},
+ "products": ['ecoflow-delta-2-max', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-3000-gen4', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'ecoflow-river-3-245wh', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'ecoflow-delta-3-classic-1-024-wh']},
 
 # ---------------- G330: oupes-portable-power-station (research method ab-2026-11, 2026-11-15) ----------------
 {"slug": 'oupes-portable-power-station',
@@ -6606,7 +6606,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel']},
+ "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel', 'anker-solix-ps200-bifacial', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-nextgen-220w-bifacial']},
 
 # ---------------- G332: enclosed-3d-printer-that-heats-up-fastest (research method ab-2026-11, 2026-11-15) ----------------
 {"slug": 'enclosed-3d-printer-that-heats-up-fastest',
@@ -6651,7 +6651,7 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'anker-solix-c1000-gen-2-plus-100-w-bifacial-solar-panel', 'anker-solix-solarbank-2-e1600-plus', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-stream-ultra', 'zendure-solarflow-kit-us']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'anker-solix-c1000-gen-2-plus-100-w-bifacial-solar-panel', 'anker-solix-solarbank-2-e1600-plus', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'ecoflow-stream-ultra', 'zendure-solarflow-kit-us', 'allpowers-p1800-sp037-solar-kit', 'bluetti-ac180-2x200w-solar-kit']},
 
 # ---------------- G334: quietest-enclosed-3d-printer-for-an-apartment (research method ab-2026-11, 2026-11-16) ----------------
 {"slug": 'quietest-enclosed-3d-printer-for-an-apartment',
@@ -6757,7 +6757,7 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-200-v2', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-3000-gen4', 'ecoflow-titan-5000']},
+ "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-elite-200-v2', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-3000-gen4', 'ecoflow-titan-5000', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G337: power-station-that-keeps-a-wifi-router-running-longest (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'power-station-that-keeps-a-wifi-router-running-longest',
@@ -6892,7 +6892,7 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-2-b500k-for-ac300-ac200l', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-2-b500k', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'natures-generator-l6000-power-pod']},
+ "products": ['anker-solix-f3800-plus', 'anker-solix-s5000', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-2-b500k-for-ac300-ac200l', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-2-b500k', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'natures-generator-l6000-power-pod', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G343: solar-generator-that-recharges-fastest-from-solar (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'solar-generator-that-recharges-fastest-from-solar',
@@ -6958,7 +6958,7 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-2-b500k-for-ac300-ac200l', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-2-b500k', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'natures-generator-l6000-power-pod']},
+ "products": ['anker-solix-s5000', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-2-b500k-for-ac300-ac200l', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-2-b500k', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'natures-generator-l6000-power-pod', 'anker-solix-f3800-plus', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G346: power-stations-that-charge-in-freezing-weather (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'power-stations-that-charge-in-freezing-weather',
@@ -7090,7 +7090,7 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp039-solar-kit', 'anker-solix-f3000', 'bluetti-350w-solar-panel', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'bluetti-elite-400-2x350w-solar-kit', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra-2']},
+ "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp039-solar-kit', 'anker-solix-f3000', 'bluetti-350w-solar-panel', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'bluetti-elite-400-2x350w-solar-kit', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra-2', 'allpowers-r3500-sp037-solar-kit', 'anker-solix-f3000-400w-solar-kit', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2']},
 
 # ---------------- G352: best-3000wh-solar-generator-kit-with-solar-panels (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-3000wh-solar-generator-kit-with-solar-panels',
@@ -7111,7 +7111,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-03',
  "all_links": True,
- "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-f3000', 'anker-solix-f3000-400w-solar-kit', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-2x200w-solar-kit', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-homepower-3000', 'jackery-homepower-3000-2']},
+ "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-f3000', 'anker-solix-f3000-400w-solar-kit', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-2x200w-solar-kit', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'bluetti-apex-200-200w-solar-kit', 'bluetti-elite-400-500w-solar-kit', 'bluetti-solarx-4k-p090d', 'bluetti-sp200l-200-w', 'ecoflow-delta-3-ultra']},
 
 # ---------------- G353: best-solar-generator-kit-under-1500 (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-solar-generator-kit-under-1500',
@@ -7132,7 +7132,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-03',
  "all_links": True,
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-pioneer-na', 'bluetti-pioneer-na-200w-solar-kit', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'growatt-infinity-2000-pro', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-pioneer-na', 'bluetti-pioneer-na-200w-solar-kit', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'growatt-infinity-2000-pro', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2', 'bluetti-sp200l-200-w', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G354: best-solar-generator-kit-under-2000 (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-solar-generator-kit-under-2000',
@@ -7153,7 +7153,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-sp037-400w-solar-panel', 'bluetti-apex-200', 'bluetti-apex-200-2x200w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-sp037-400w-solar-panel', 'bluetti-apex-200', 'bluetti-apex-200-2x200w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'bluetti-sp200l-200-w', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-solar-generator-2000-v2-explorer-2000-v2-plus-2', 'allpowers-r3500-2x-sp037-solar-kit', 'bluetti-elite-200-v2-2x350w-solar-kit']},
 
 # ---------------- G355: best-1500wh-solar-generator-kit-with-solar-panels (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-1500wh-solar-generator-kit-with-solar-panels',
@@ -7175,7 +7175,7 @@ GAP_PAGES = [
  "updated": '2026-12-03',
  "all_links": True,
  "keep_pick": True,
- "products": ['allpowers-r600-299wh', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-se200-solar-kit', 'allpowers-s2000-pro-sf200-solar-kit', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-s2000-sf200-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-elite-200-v2', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'jackery-explorer-1500-ultra', 'jackery-explorer-1500-ultra-plus-2-solarsaga-200w', 'jackery-explorer-1500-v2', 'jackery-explorer-1500-v2-plus-2-solarsaga-100w-air']},
+ "products": ['allpowers-r600-299wh', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-se200-solar-kit', 'allpowers-s2000-pro-sf200-solar-kit', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-s2000-sf200-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-elite-200-v2', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'jackery-explorer-1500-ultra', 'jackery-explorer-1500-ultra-plus-2-solarsaga-200w', 'jackery-explorer-1500-v2', 'jackery-explorer-1500-v2-plus-2-solarsaga-100w-air', 'allpowers-s2000-sp037-solar-kit']},
 
 # ---------------- G356: best-solar-generator-kit-under-700 (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-solar-generator-kit-under-700',
@@ -7196,7 +7196,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['allpowers-p1800-sf200-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-se100-solar-kit', 'allpowers-s2000-pro-sf200-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-elite-100-mini', 'bluetti-elite-100-mini-100w-solar-kit', 'bluetti-elite-100-mini-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-100w-solar-kit', 'bluetti-elite-100-v2-200w-solar-kit', 'ecoflow-delta-3']},
+ "products": ['allpowers-p1800-sf200-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-se100-solar-kit', 'allpowers-s2000-pro-sf200-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-elite-100-mini', 'bluetti-elite-100-mini-100w-solar-kit', 'bluetti-elite-100-mini-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-100w-solar-kit', 'bluetti-elite-100-v2-200w-solar-kit', 'ecoflow-delta-3', 'allpowers-p1800-1024wh', 'allpowers-r2500-v2-se100-solar-kit', 'allpowers-s2000-sf200-solar-kit', 'ecoflow-delta-3-classic-solar-generator-220-w-bifacial-panel']},
 
 # ---------------- G357: best-5-kwh-solar-generator-kit-with-solar-panels (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-5-kwh-solar-generator-kit-with-solar-panels',
@@ -7217,7 +7217,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-350w-solar-panel', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-200', 'bluetti-apex-200-b300k', 'bluetti-apex-200-b300k-2x200w-solar-kit', 'bluetti-apex-200-b500k', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-2x350w-solar-kit', 'bluetti-apex-300-b500k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'bluetti-elite-400', 'bluetti-rv5-b4810', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-titan-5000', 'ecoflow-titan-5000-plus']},
+ "products": ['anker-solix-s5000', 'bluetti-350w-solar-panel', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-200', 'bluetti-apex-200-b300k', 'bluetti-apex-200-b300k-2x200w-solar-kit', 'bluetti-apex-200-b500k', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-2x350w-solar-kit', 'bluetti-apex-300-b500k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'bluetti-elite-400', 'bluetti-rv5-b4810', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-titan-5000', 'ecoflow-titan-5000-plus', 'anker-solix-s5000-plus-expansion-battery-plus-2-400w-solar-panel', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-5kwh-rv-kit', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-b300k-2x200w-solar-kit', 'bluetti-apex-300-b300k-500w-solar-kit', 'bluetti-pv100-fx-flexible-solar-panel-6-pack']},
 
 # ---------------- G358: best-solar-generator-kit-under-5000 (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-solar-generator-kit-under-5000',
@@ -7238,7 +7238,7 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-11-17',
  "all_links": True,
- "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-apex-200', 'bluetti-apex-200-b500k', 'bluetti-apex-200-b500k-2x500w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-3800-gen4-plus-4-160-w-solar-generator', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2']},
+ "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-apex-200', 'bluetti-apex-200-b500k', 'bluetti-apex-200-b500k-2x500w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'bluetti-sora-500-amazon', 'bluetti-sora-500-solar-panel', 'ecoflow-delta-3800-gen4-plus-4-160-w-solar-generator', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'anker-solix-f3800-plus', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-solar-charging-cable-mc4-xt60-20a', 'jackery-explorer-5000-plus']},
 
 # ---------------- G359: best-1000wh-solar-generator-kit-with-solar-panels (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'best-1000wh-solar-generator-kit-with-solar-panels',
@@ -7259,7 +7259,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-03',
  "all_links": True,
- "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-100-mini', 'bluetti-elite-100-mini-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-pioneer-na', 'bluetti-pioneer-na-200w-solar-kit', 'ecoflow-delta-3', 'ecoflow-delta-3-solar-kit-plus-2-110-w', 'jackery-explorer-1000-v2-2']},
+ "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-100-mini', 'bluetti-elite-100-mini-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-pioneer-na', 'bluetti-pioneer-na-200w-solar-kit', 'ecoflow-delta-3', 'ecoflow-delta-3-solar-kit-plus-2-110-w', 'jackery-explorer-1000-v2-2', 'allpowers-p1800-sf200-solar-kit', 'allpowers-r1500-sf100-solar-kit', 'bluetti-elite-100-v2-350w-solar-kit', 'bluetti-pioneer-na-350w-solar-kit']},
 
 # ---------------- G360: best-2000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-2000-watt-solar-generator-with-solar-panels-included',
@@ -7280,7 +7280,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-se200-solar-kit', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r2500-v2-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-se200-solar-kit', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r2500-v2-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-apex-200', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-200w-solar-kit', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'allpowers-s2000-sp037-solar-kit', 'growatt-infinity-2000-pro-1-200-w-solar-panel']},
 
 # ---------------- G361: best-solar-generator-with-400w-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-solar-generator-with-400w-solar-panels-included',
@@ -7301,7 +7301,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-11-18',
  "all_links": True,
- "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-max-solar-generator-plus-2-220-w']},
+ "products": ['allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp037-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-s2000-pro-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-300', 'bluetti-elite-300-2x200w-solar-kit', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-max-solar-generator-plus-2-220-w', 'allpowers-r3500-sp039-solar-kit']},
 
 # ---------------- G362: best-3000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-3000-watt-solar-generator-with-solar-panels-included',
@@ -7322,7 +7322,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-11-18',
  "all_links": True,
- "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-sp037-400w-solar-panel', 'anker-solix-f3000', 'anker-solix-f3000-400w-solar-kit', 'bluetti-apex-200', 'bluetti-apex-200-2x200w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-2x200w-solar-kit', 'bluetti-apex-300-3x200w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-300', 'bluetti-elite-400', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra-2', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'jackery-homepower-3600-plus-2x200w-solar-kit']},
+ "products": ['allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-s2000-pro-1451wh', 'allpowers-sp037-400w-solar-panel', 'anker-solix-f3000', 'anker-solix-f3000-400w-solar-kit', 'bluetti-apex-200', 'bluetti-apex-200-2x200w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-2x200w-solar-kit', 'bluetti-apex-300-3x200w-solar-kit', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-300', 'bluetti-elite-400', 'ecoflow-delta-3', 'ecoflow-delta-3-ultra-2', 'jackery-homepower-3000', 'jackery-homepower-3000-2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'jackery-homepower-3600-plus-2x200w-solar-kit', 'bluetti-apex-300-500w-solar-kit']},
 
 # ---------------- G363: best-4000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-4000-watt-solar-generator-with-solar-panels-included',
@@ -7343,7 +7343,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-400', 'bluetti-elite-400-2x350w-solar-kit', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-solar-generator-5000-plus-2x200w-solar-kit']},
+ "products": ['anker-solix-s5000', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-elite-400', 'bluetti-elite-400-2x350w-solar-kit', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-solar-generator-5000-plus-2x200w-solar-kit', 'anker-solix-s5000-plus-expansion-battery-plus-2-400w-solar-panel', 'bluetti-5kwh-rv-kit', 'ecoflow-titan-5000-classic-amazon']},
 
 # ---------------- G480: best-1000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-1000-watt-solar-generator-with-solar-panels-included',
@@ -7364,7 +7364,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-03',
  "all_links": True,
- "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-pioneer-na', 'bluetti-pioneer-na-200w-solar-kit', 'jackery-homepower-1000-plus-v2', 'jackery-solar-generator-homepower-1000-plus-v2-200-w-panel']},
+ "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'bluetti-ac180', 'bluetti-ac180-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-pioneer-na', 'bluetti-pioneer-na-200w-solar-kit', 'jackery-homepower-1000-plus-v2', 'jackery-solar-generator-homepower-1000-plus-v2-200-w-panel', 'allpowers-p1800-1024wh', 'allpowers-p1800-sf200-solar-kit', 'allpowers-r1500-sf100-solar-kit', 'bluetti-elite-100-v2-100w-solar-kit']},
 
 # ---------------- G364: best-5000-watt-solar-generator-with-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-5000-watt-solar-generator-with-solar-panels-included',
@@ -7385,7 +7385,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'ecoflow-titan-5000', 'ecoflow-titan-5000-plus', 'jackery-solar-generator-5000-plus-2x200w-solar-kit', 'pecron-f5000lfp', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit']},
+ "products": ['anker-solix-s5000', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-5kwh-rv-kit-4x100w', 'bluetti-5kwh-rv-kit-6x100w', 'bluetti-apex-300', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'ecoflow-titan-5000', 'ecoflow-titan-5000-plus', 'jackery-solar-generator-5000-plus-2x200w-solar-kit', 'pecron-f5000lfp', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'bluetti-5kwh-rv-kit', 'jackery-explorer-5000-plus']},
 
 # ---------------- G365: best-4000wh-solar-generator-kit-with-solar-panels (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-4000wh-solar-generator-kit-with-solar-panels',
@@ -7406,7 +7406,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['allpowers-r3500-2x-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-350w-solar-panel', 'bluetti-elite-300', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'bluetti-elite-400-2x350w-solar-kit', 'bluetti-elite-400-350w-solar-kit', 'bluetti-elite-400-500w-solar-kit', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'jackery-homepower-3600-plus-2x200w-solar-kit']},
+ "products": ['allpowers-r3500-2x-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-350w-solar-panel', 'bluetti-elite-300', 'bluetti-elite-400', 'bluetti-elite-400-2x200w-solar-kit', 'bluetti-elite-400-2x350w-solar-kit', 'bluetti-elite-400-350w-solar-kit', 'bluetti-elite-400-500w-solar-kit', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'jackery-homepower-3600-plus', 'jackery-homepower-3600-plus-2', 'jackery-homepower-3600-plus-2x200w-solar-kit', 'ecoflow-delta-3800-gen4-plus-4-160-w-solar-generator']},
 
 # ---------------- G366: best-10kwh-solar-generator-kit-with-solar-panels (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-10kwh-solar-generator-kit-with-solar-panels',
@@ -7427,7 +7427,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-11-18',
  "all_links": True,
- "products": ['anker-solix-s5000', 'anker-solix-s5000-plus-expansion-battery-plus-2-400w-solar-panel', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-apex-200', 'bluetti-apex-200-b500k', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-2-b300k-2x200w-solar-kit', 'bluetti-apex-300-b500k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'jackery-explorer-5000-plus', 'jackery-solar-generator-5000-plus-home-kit-1000w-10-kwh', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgr-8k10e-off-grid-solar-kit']},
+ "products": ['anker-solix-s5000', 'anker-solix-s5000-plus-expansion-battery-plus-2-400w-solar-panel', 'bluetti-2-b300k-for-apex-300-200', 'bluetti-apex-200', 'bluetti-apex-200-b500k', 'bluetti-apex-300', 'bluetti-apex-300-2-b300k', 'bluetti-apex-300-2-b300k-2-500w', 'bluetti-apex-300-2-b300k-2x200w-solar-kit', 'bluetti-apex-300-b500k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'jackery-explorer-5000-plus', 'jackery-solar-generator-5000-plus-home-kit-1000w-10-kwh', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'bluetti-apex-200-b500k-2x500w-solar-kit', 'bluetti-apex-300-b500k-500w-solar-kit', 'bluetti-solarx-4k-p090d']},
 
 # ---------------- G367: best-solar-generator-with-600w-solar-panels-included (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-solar-generator-with-600w-solar-panels-included',
@@ -7448,7 +7448,7 @@ GAP_PAGES = [
  "checked": '2026-12-03',
  "updated": '2026-12-03',
  "all_links": True,
- "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp039-solar-kit', 'allpowers-r3500-2x-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp039-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-3x200w-solar-kit', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-sp200l-200-w', 'ecoflow-delta-3800-gen4-plus-4-160-w-solar-generator']},
+ "products": ['allpowers-p1800-600w-solar-kit', 'allpowers-r2500-v2-1920wh', 'allpowers-r2500-v2-sp039-solar-kit', 'allpowers-r3500-2x-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp039-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-3x200w-solar-kit', 'bluetti-apex-300-b300k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-sp200l-200-w', 'ecoflow-delta-3800-gen4-plus-4-160-w-solar-generator', 'allpowers-p1800-1024wh', 'allpowers-p1800-sp037-solar-kit', 'bluetti-apex-300-b300k-2x350w-solar-kit']},
 
 # ---------------- G368: best-solar-generator-kit-under-4000 (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-solar-generator-kit-under-4000',
@@ -7469,7 +7469,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['allpowers-r3500-2x-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-f3000', 'anker-solix-s5000', 'bluetti-350w-solar-panel', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-apex-200', 'bluetti-apex-200-b500k', 'bluetti-apex-200-b500k-2x500w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-2x350w-solar-kit', 'bluetti-apex-300-b500k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2']},
+ "products": ['allpowers-r3500-2x-sp039-solar-kit', 'allpowers-r3500-3168wh', 'allpowers-r3500-sp037-solar-kit', 'allpowers-r3500-sp039-solar-kit', 'allpowers-sp037-400w-solar-panel', 'anker-solix-f3000', 'anker-solix-s5000', 'bluetti-350w-solar-panel', 'bluetti-5kwh-rv-kit-2x100w', 'bluetti-apex-200', 'bluetti-apex-200-b500k', 'bluetti-apex-200-b500k-2x500w-solar-kit', 'bluetti-apex-300', 'bluetti-apex-300-2x500w-solar-kit', 'bluetti-apex-300-b300k', 'bluetti-apex-300-b300k-2x350w-solar-kit', 'bluetti-apex-300-b500k', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-apex-300-portable-power-station-b300k-expansion-batt-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'anker-solix-f3000-400w-solar-kit', 'anker-solix-ps400-bifacial', 'anker-solix-s5000-plus-expansion-battery-plus-2-400w-solar-panel', 'bluetti-apex-300-b500k-500w-solar-kit']},
 
 # ---------------- G481: best-laptop-screen-extender (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender',
@@ -7491,7 +7491,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['aura-displays-dual-boost-14-inch-full-hd', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro']},
+ "products": ['aura-displays-dual-boost-14-inch-full-hd', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro', 'uperfect-be14bf-z-tri-screen-14', 'viewsonic-vg1457-dual-14-inch-portable-monitor', 'xebec-tri-screen-3-plus-tri-screen-3-mac-adapter']},
 
 # ---------------- G482: best-laptop-screen-extender-under-300 (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender-under-300',
@@ -7557,7 +7557,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['cevaton-p7', 'cevaton-p7-pro', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s780-14-inch-triple-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s9g-dual-16-inch-laptop-screen-extender', 'mobile-pixels-trio-3-pro', 'uperfect-be14bf-z-tri-screen-14']},
+ "products": ['cevaton-p7', 'cevaton-p7-pro', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s780-14-inch-triple-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s9g-dual-16-inch-laptop-screen-extender', 'mobile-pixels-trio-3-pro', 'uperfect-be14bf-z-tri-screen-14', 'cevaton-z2', 'invzi-maghub-dual-lite-16', 'kefeya-s2pro-14-inch-triple-screen-extender']},
 
 # ---------------- G485: best-laptop-screen-extender-for-17-inch-laptop (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender-for-17-inch-laptop',
@@ -7579,7 +7579,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['arzopa-a1m-17-3-inch-portable-monitor', 'cevaton-z2', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s9g-dual-16-inch-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro']},
+ "products": ['arzopa-a1m-17-3-inch-portable-monitor', 'cevaton-z2', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s9g-dual-16-inch-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-trio-3-pro']},
 
 # ---------------- G369: best-laptop-screen-extender-without-drivers (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'best-laptop-screen-extender-without-drivers',
@@ -7601,7 +7601,7 @@ GAP_PAGES = [
  "checked": '2026-11-18',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s9g-dual-16-inch-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro']},
+ "products": ['fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s9g-dual-16-inch-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro', 'uperfect-be156mf-folding-dual-monitor-formerly-delta']},
 
 # ---------------- G370: drone-with-thermal-camera (research method ab-2026-11, 2026-11-18) ----------------
 {"slug": 'drone-with-thermal-camera',
@@ -7666,7 +7666,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['epomaker-he65-v2-tmr', 'epomaker-he68-lite', 'gamakay-ns68-wired', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'mchose-ace-60-pro', 'mchose-ace-68', 'monsgeek-fun60-ultra', 'wooting-80he']},
+ "products": ['epomaker-he65-v2-tmr', 'epomaker-he68-lite', 'gamakay-ns68-wired', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'mchose-ace-60-pro', 'mchose-ace-68', 'monsgeek-fun60-ultra', 'wooting-80he', 'gamakay-ns68-tri-mode']},
 
 # ---------------- G373: best-75-percent-hall-effect-keyboard-under-100 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-75-percent-hall-effect-keyboard-under-100',
@@ -7689,7 +7689,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['epomaker-he75-v2', 'epomaker-he75-v2-tmr', 'epomaker-he80', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'mchose-jet-75-black-topographic', 'yunzii-rt75-pro', 'yunzii-rt75-pro-2']},
+ "products": ['epomaker-he75-v2', 'epomaker-he75-v2-tmr', 'epomaker-he80', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'mchose-jet-75-black-topographic', 'yunzii-rt75-pro', 'yunzii-rt75-pro-2', 'aula-hero75-he']},
 
 # ---------------- G374: best-wireless-mechanical-keyboard-under-50 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-wireless-mechanical-keyboard-under-50',
@@ -7713,7 +7713,7 @@ GAP_PAGES = [
  "updated": '2026-11-21',
  "all_links": True,
  "keep_pick": True,
- "products": ['atk-a87-wireless', 'gamakay-ns68-tri-mode', 'gamakay-ns75', 'gamakay-tk101', 'redragon-draconic-k530-pro-white', 'redragon-s136-k628-m693-combo', 'royal-kludge-rk61-single-color-backlit']},
+ "products": ['atk-a87-wireless', 'gamakay-ns68-tri-mode', 'gamakay-ns75', 'gamakay-tk101', 'redragon-draconic-k530-pro-white', 'redragon-s136-k628-m693-combo', 'royal-kludge-rk61-single-color-backlit', 'gamakay-ns68-wired']},
 
 # ---------------- G375: best-wireless-mechanical-keyboard-with-number-pad-under-60 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-wireless-mechanical-keyboard-with-number-pad-under-60',
@@ -7760,7 +7760,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-2-84', 'lofree-flow-lite-2-84', 'lofree-flow-lite84', 'lofree-flow84', 'nuphy-air75-v3', 'nuphy-air75-v3-2']},
+ "products": ['keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-2-84', 'lofree-flow-lite-2-84', 'lofree-flow-lite84', 'lofree-flow84', 'nuphy-air75-v3', 'nuphy-air75-v3-2', 'lofree-flow-2-100']},
 
 # ---------------- G377: best-low-profile-mechanical-keyboard-under-100 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-low-profile-mechanical-keyboard-under-100',
@@ -7830,7 +7830,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['epomaker-he68-lite', 'epomaker-he80', 'gamakay-ns68-wired', 'gamakay-ns75', 'gamakay-tk75-tmr', 'mchose-ace-60-pro', 'monsgeek-fun60-ultra']},
+ "products": ['epomaker-he68-lite', 'epomaker-he80', 'gamakay-ns68-wired', 'gamakay-ns75', 'gamakay-tk75-tmr', 'mchose-ace-60-pro', 'monsgeek-fun60-ultra', 'gamakay-ns68-tri-mode']},
 
 # ---------------- G380: best-4-channel-dash-cam-under-200 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-4-channel-dash-cam-under-200',
@@ -7876,7 +7876,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['vantrue-nexus-4-pro-s', 'vantrue-nexus-4s', 'viofo-a229-plus-3ch']},
+ "products": ['vantrue-nexus-4-pro-s', 'vantrue-nexus-4s', 'viofo-a229-plus-3ch', 'vantrue-nexus-5s']},
 
 # ---------------- G382: best-4-channel-dash-cam-under-300 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-4-channel-dash-cam-under-300',
@@ -7922,7 +7922,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['keychron-k3-max', 'lofree-flow-2-84', 'lofree-flow-2-84-for-mac', 'lofree-flow-lite-2-84', 'lofree-flow84', 'logitech-mx-mechanical-mini', 'logitech-mx-mechanical-mini-for-mac', 'nuphy-air100-v3', 'nuphy-air65-v3', 'nuphy-air75-v3', 'nuphy-air75-v3-2']},
+ "products": ['keychron-k3-max', 'lofree-flow-2-84', 'lofree-flow-2-84-for-mac', 'lofree-flow-lite-2-84', 'lofree-flow84', 'logitech-mx-mechanical-mini', 'logitech-mx-mechanical-mini-for-mac', 'nuphy-air100-v3', 'nuphy-air65-v3', 'nuphy-air75-v3', 'nuphy-air75-v3-2', 'lofree-flow-2-100']},
 
 # ---------------- G384: best-quiet-mechanical-keyboard-for-the-office (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-quiet-mechanical-keyboard-for-the-office',
@@ -7969,7 +7969,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-2-84', 'lofree-flow-2-84-for-mac', 'lofree-flow84', 'logitech-mx-mechanical-mini', 'nuphy-air100-v3', 'nuphy-air65-v3', 'nuphy-air75-v3', 'nuphy-air75-v3-2', 'nuphy-air75-v3-blush-nano-silent']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-2-84', 'lofree-flow-2-84-for-mac', 'lofree-flow84', 'logitech-mx-mechanical-mini', 'nuphy-air100-v3', 'nuphy-air65-v3', 'nuphy-air75-v3', 'nuphy-air75-v3-2', 'nuphy-air75-v3-blush-nano-silent', 'lofree-flow-2-100']},
 
 # ---------------- G386: best-3-channel-dash-cam-under-200 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-3-channel-dash-cam-under-200',
@@ -7992,7 +7992,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['botslab-g980h-4-camera-dash-cam', 'redtiger-f77', 'rexing-c3', 'vantrue-nexus-4-pro-s', 'vantrue-nexus-4s', 'vantrue-ondash-n4']},
+ "products": ['botslab-g980h-4-camera-dash-cam', 'redtiger-f77', 'rexing-c3', 'vantrue-nexus-4-pro-s', 'vantrue-nexus-4s', 'vantrue-ondash-n4', 'redtiger-f17-3-channel']},
 
 # ---------------- G387: rapid-trigger-hall-effect-keyboard-wireless-mode (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'rapid-trigger-hall-effect-keyboard-wireless-mode',
@@ -8015,7 +8015,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['aula-hero75-he', 'epomaker-he75-v2', 'epomaker-he75-v2-tmr', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'keychron-k2-he']},
+ "products": ['aula-hero75-he', 'epomaker-he75-v2', 'epomaker-he75-v2-tmr', 'gamakay-ns75', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'keychron-k2-he', 'gamakay-ns68-tri-mode', 'gamakay-ns68-wired']},
 
 # ---------------- G388: best-front-and-rear-dash-cam-under-200 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-front-and-rear-dash-cam-under-200',
@@ -8039,7 +8039,7 @@ GAP_PAGES = [
  "updated": '2026-11-21',
  "all_links": True,
  "keep_pick": True,
- "products": ['70mai-a810s', '70mai-a810s-4k-road-trip-kit-front-plus-rear-camera-memory-card', 'botslab-g980h-4-camera-dash-cam', 'ddpai-n5-pro', 'vantrue-s1-pro-2ch', 'vantrue-s1-pro-max-4k-2-5k', 'viofo-a229-plus-2ch']},
+ "products": ['70mai-a810s', '70mai-a810s-4k-road-trip-kit-front-plus-rear-camera-memory-card', 'botslab-g980h-4-camera-dash-cam', 'ddpai-n5-pro', 'vantrue-s1-pro-2ch', 'vantrue-s1-pro-max-4k-2-5k', 'viofo-a229-plus-2ch', 'vantrue-s1-pro-max-4k-4k']},
 
 # ---------------- G389: best-front-and-rear-dash-cam-under-150 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-front-and-rear-dash-cam-under-150',
@@ -8155,7 +8155,7 @@ GAP_PAGES = [
  "updated": '2026-11-21',
  "all_links": True,
  "keep_pick": True,
- "products": ['aura-displays-dual-boost-pro-studio-18-5-full-hd', 'aura-displays-single-aero-pro-studio-18-5-full-hd', 'aura-displays-triple-aero-pro-studio-18-5-full-hd', 'aura-displays-triple-boost-pro-studio-18-5-full-hd', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s999-18-5-inch-triple-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'uperfect-delta-max-18-5-be185cf-touch-be185df-non-touch']},
+ "products": ['aura-displays-dual-boost-pro-studio-18-5-full-hd', 'aura-displays-single-aero-pro-studio-18-5-full-hd', 'aura-displays-triple-aero-pro-studio-18-5-full-hd', 'aura-displays-triple-boost-pro-studio-18-5-full-hd', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s788-16-inch-triple-laptop-screen-extender', 'fopo-s999-18-5-inch-triple-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'uperfect-delta-max-18-5-be185cf-touch-be185df-non-touch', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'mobile-pixels-trio-3-pro']},
 
 # ---------------- G394: best-dash-cam-under-100 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-dash-cam-under-100',
@@ -8178,7 +8178,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['70mai-dash-cam-a400', 'ddpai-n2-front', 'ddpai-n2-front-hardwire-kit', 'vantrue-element-1-lite', 'vantrue-s1-pro-1ch']},
+ "products": ['70mai-dash-cam-a400', 'ddpai-n2-front', 'ddpai-n2-front-hardwire-kit', 'vantrue-element-1-lite', 'vantrue-s1-pro-1ch', 'vantrue-s1-pro-2ch']},
 
 # ---------------- G395: best-laptop-screen-extender-for-15-6-inch-laptop (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-laptop-screen-extender-for-15-6-inch-laptop',
@@ -8202,7 +8202,7 @@ GAP_PAGES = [
  "updated": '2026-11-21',
  "all_links": True,
  "keep_pick": True,
- "products": ['aura-displays-dual-boost-pro-max-15-6-slim-full-hd', 'aura-displays-dual-go-max-15-6-full-hd', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro', 'uperfect-be156mf-folding-dual-monitor-formerly-delta']},
+ "products": ['aura-displays-dual-boost-pro-max-15-6-slim-full-hd', 'aura-displays-dual-go-max-15-6-full-hd', 'fopo-s10-dual-15-6-inch-laptop-screen-extender', 'mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro', 'uperfect-be156mf-folding-dual-monitor-formerly-delta', 'mobile-pixels-fold-15-6-portable-monitor']},
 
 # ---------------- G396: best-single-screen-laptop-extender-under-250 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-single-screen-laptop-extender-under-250',
@@ -8248,7 +8248,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['botslab-g980h-4-camera-dash-cam', 'redtiger-f17-3-channel', 'redtiger-f17-plus', 'redtiger-f77', 'rexing-r4', 'rexing-r4-pro', 'rexing-r4-rd', 'vantrue-e360', 'vantrue-e360-ace', 'vantrue-nexus-5s']},
+ "products": ['botslab-g980h-4-camera-dash-cam', 'redtiger-f17-3-channel', 'redtiger-f17-plus', 'redtiger-f77', 'rexing-r4', 'rexing-r4-pro', 'rexing-r4-rd', 'vantrue-e360', 'vantrue-e360-ace', 'vantrue-nexus-5s', 'rexing-c4', 'vantrue-nexus-5-n5']},
 
 # ---------------- G398: best-laptop-screen-extender-under-200 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-laptop-screen-extender-under-200',
@@ -8294,7 +8294,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['aura-displays-dual-air-14-full-hd', 'aura-displays-dual-boost-14-inch-full-hd', 'aura-displays-dual-go-14-ultra-qhd-2-5k', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'mobile-pixels-duex-max-ds']},
+ "products": ['aura-displays-dual-air-14-full-hd', 'aura-displays-dual-boost-14-inch-full-hd', 'aura-displays-dual-go-14-ultra-qhd-2-5k', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'mobile-pixels-duex-max-ds', 'mobile-pixels-trio-3-pro']},
 
 # ---------------- G400: best-15-inch-triple-laptop-screen-extender-1920x1200 (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-15-inch-triple-laptop-screen-extender-1920x1200',
@@ -8387,7 +8387,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['70mai-dash-cam-4k-a900-ultra', 'blackvue-elite-10-2ch', 'vantrue-s1-pro-max-4k-4k']},
+ "products": ['70mai-dash-cam-4k-a900-ultra', 'blackvue-elite-10-2ch', 'vantrue-s1-pro-max-4k-4k', 'viofo-a229-pro-2ch']},
 
 # ---------------- G404: best-dash-cam-with-radar-parking-mode (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-dash-cam-with-radar-parking-mode',
@@ -8410,7 +8410,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['ddpai-n5-dual-2026-radar-kit', 'ddpai-n5-pro', 'thinkware-arc-900-front-rear-plus-radar-module', 'thinkware-u1000-plus-front-rear-plus-radar-module-twa-rads', 'thinkware-u3000-front-rear']},
+ "products": ['ddpai-n5-dual-2026-radar-kit', 'ddpai-n5-pro', 'thinkware-arc-900-front-rear-plus-radar-module', 'thinkware-u1000-plus-front-rear-plus-radar-module-twa-rads', 'thinkware-u3000-front-rear', 'thinkware-u3000-pro-2ch']},
 
 # ---------------- G405: best-dash-cam-with-side-cameras (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-dash-cam-with-side-cameras',
@@ -8456,7 +8456,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'mobile-pixels-trio-3-pro']},
+ "products": ['fopo-s10-dual-15-6-inch-laptop-screen-extender', 'fopo-s11-dual-16-inch-laptop-screen-extender', 'fopo-s7-dual-14-inch-laptop-screen-extender', 'mobile-pixels-trio-3-pro', 'viewsonic-vg1457-dual-14-inch-portable-monitor']},
 
 # ---------------- G407: best-laptop-screen-extender-for-college-students (research method ab-2026-11, 2026-11-21) ----------------
 {"slug": 'best-laptop-screen-extender-for-college-students',
@@ -8573,7 +8573,7 @@ GAP_PAGES = [
  "checked": '2026-11-21',
  "updated": '2026-11-21',
  "all_links": True,
- "products": ['botslab-g980h-4-camera-dash-cam', 'thinkware-u3000-pro-2ch', 'vantrue-nexus-4-pro-s', 'vantrue-nexus-5s', 'viofo-a229-pro-2ch', 'viofo-a329s-2ch']},
+ "products": ['botslab-g980h-4-camera-dash-cam', 'thinkware-u3000-pro-2ch', 'vantrue-nexus-4-pro-s', 'vantrue-nexus-5s', 'viofo-a229-pro-2ch', 'viofo-a329s-2ch', 'vantrue-nexus-5-n5']},
 
 # ---------------- G412: best-20000mah-power-bank-for-macbook-air (research method ab-2026-11, 2026-11-26) ----------------
 {"slug": 'best-20000mah-power-bank-for-macbook-air',
@@ -8596,7 +8596,7 @@ GAP_PAGES = [
  "checked": '2026-11-26',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['anker-prime-power-bank-20k-220w', 'baseus-enerfill-fc11-20000mah-45w', 'baseus-enerfill-fc41-20000mah-100w', 'cuktech-15-ultra-20-000-mah-165-w-total', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-20000mah-130w-power-bank']},
+ "products": ['anker-prime-power-bank-20k-220w', 'baseus-enerfill-fc11-20000mah-45w', 'baseus-enerfill-fc41-20000mah-100w', 'cuktech-15-ultra-20-000-mah-165-w-total', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-20000mah-130w-power-bank', 'ugreen-nexode-20000mah-130w-portable-pd-power-bank-with-amazon', 'ugreen-nexode-power-bank-20-000-mah-100w']},
 
 # ---------------- G413: best-10000mah-power-bank-with-built-in-cable (research method ab-2026-11, 2026-11-26) ----------------
 {"slug": 'best-10000mah-power-bank-with-built-in-cable',
@@ -8643,7 +8643,7 @@ GAP_PAGES = [
  "checked": '2026-11-26',
  "updated": '2026-11-26',
  "all_links": True,
- "products": ['anker-laptop-power-bank-25k-165w-built-in-and-retractable', 'aohi-black-warrior-25200mah-170w', 'baseus-enerfill-fc41-25000mah-145w', 'iniu-cougar-p63-25000mah-100w', 'sharge-hypertower-170-power-bank-170w-25k', 'ugreen-145w-25000mah-3-port-power-bank', 'ugreen-145w-power-bank-240w-cable-bundle', 'ugreen-nexode-25000mah-165w-built-in-cables', 'ugreen-nexode-25000mah-200w-power-bank']},
+ "products": ['anker-laptop-power-bank-25k-165w-built-in-and-retractable', 'aohi-black-warrior-25200mah-170w', 'baseus-enerfill-fc41-25000mah-145w', 'iniu-cougar-p63-25000mah-100w', 'sharge-hypertower-170-power-bank-170w-25k', 'ugreen-145w-25000mah-3-port-power-bank', 'ugreen-145w-power-bank-240w-cable-bundle', 'ugreen-nexode-25000mah-165w-built-in-cables', 'ugreen-nexode-25000mah-200w-power-bank', 'ugreen-200w-power-bank-25-000-mah-with-built-in-cables-nexode']},
 
 # ---------------- G415: best-40000mah-power-bank-for-laptop (research method ab-2026-11, 2026-11-26) ----------------
 {"slug": 'best-40000mah-power-bank-for-laptop',
@@ -8713,7 +8713,7 @@ GAP_PAGES = [
  "checked": '2026-11-26',
  "updated": '2026-11-26',
  "all_links": True,
- "products": ['70mai-dash-cam-4k-t800e', 'kingslim-o3-pro', 'redtiger-a3', 'redtiger-f77', 'vantrue-nexus-4s', 'vantrue-ondash-n4']},
+ "products": ['70mai-dash-cam-4k-t800e', 'kingslim-o3-pro', 'redtiger-a3', 'redtiger-f77', 'vantrue-nexus-4s', 'vantrue-ondash-n4', 'redtiger-f17-3-channel']},
 
 # ---------------- G418: best-4k-dash-cam-under-200 (research method ab-2026-11, 2026-11-26) ----------------
 {"slug": 'best-4k-dash-cam-under-200',
@@ -8805,7 +8805,7 @@ GAP_PAGES = [
  "checked": '2026-11-26',
  "updated": '2026-11-26',
  "all_links": True,
- "products": ['mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-duex-plus-ds', 'mobile-pixels-fold-15-6-portable-monitor', 'mobile-pixels-fold-16-qhd']},
+ "products": ['mobile-pixels-duex-float-2-pro', 'mobile-pixels-duex-max-ds', 'mobile-pixels-duex-plus-ds', 'mobile-pixels-fold-15-6-portable-monitor', 'mobile-pixels-fold-16-qhd', 'mobile-pixels-trio-3-pro']},
 
 # ---------------- G422: best-65-percent-low-profile-mechanical-keyboard (research method ab-2026-11, 2026-11-26) ----------------
 {"slug": 'best-65-percent-low-profile-mechanical-keyboard',
@@ -8829,7 +8829,7 @@ GAP_PAGES = [
  "updated": '2026-11-26',
  "all_links": True,
  "keep_pick": True,
- "products": ['keychron-k7-pro-ansi', 'keychron-k7-pro-iso-layout-collection', 'lofree-flow-2-68', 'lofree-flow-2-84', 'nuphy-air100-v3', 'nuphy-air65-v3', 'nuphy-air75-v3', 'nuphy-air75-v3-2']},
+ "products": ['keychron-k7-pro-ansi', 'keychron-k7-pro-iso-layout-collection', 'lofree-flow-2-68', 'lofree-flow-2-84', 'nuphy-air100-v3', 'nuphy-air65-v3', 'nuphy-air75-v3', 'nuphy-air75-v3-2', 'lofree-flow-lite84']},
 
 # ---------------- G423: best-tmr-keyboard-under-100 (research method ab-2026-11, 2026-11-26) ----------------
 {"slug": 'best-tmr-keyboard-under-100',
@@ -8898,7 +8898,7 @@ GAP_PAGES = [
  "checked": '2026-11-27',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['allpowers-volix-p300-256wh', 'bluetti-elite-10-mini', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-river-2', 'ecoflow-river-2-240', 'tenergy-t320-300wh-power-station']},
+ "products": ['allpowers-volix-p300-256wh', 'bluetti-elite-10-mini', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-river-2', 'ecoflow-river-2-240', 'tenergy-t320-300wh-power-station', 'ecoflow-river-3-245wh']},
 
 # ---------------- G426: best-power-station-under-300 (research method ab-2026-11, 2026-11-27) ----------------
 {"slug": 'best-power-station-under-300',
@@ -9037,7 +9037,7 @@ GAP_PAGES = [
  "checked": '2026-11-27',
  "updated": '2026-11-27',
  "all_links": True,
- "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-titan-5000', 'ecoflow-titan-5000-classic-amazon', 'ecoflow-titan-5000-plus', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'pecron-f5000lfp']},
+ "products": ['anker-solix-s5000', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-titan-5000', 'ecoflow-titan-5000-classic-amazon', 'ecoflow-titan-5000-plus', 'jackery-explorer-5000-plus', 'natures-generator-l6000-expandable-power-station', 'pecron-f5000lfp', 'anker-solix-f3800-plus', 'bluetti-apex-300-b300k-with-tt-30-30a-cable-amazon']},
 
 # ---------------- G434: best-3000wh-power-station (research method ab-2026-11, 2026-11-27) ----------------
 {"slug": 'best-3000wh-power-station',
@@ -9084,7 +9084,7 @@ GAP_PAGES = [
  "updated": '2026-11-27',
  "all_links": True,
  "keep_pick": True,
- "products": ['allpowers-p1800-1024wh', 'anker-solix-c1000-gen-2-2', 'bluetti-elite-100-mini', 'dji-power-1000', 'dji-power-1000-v2', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'jackery-explorer-1000-v2-2', 'oupes-mega-1', 'oupes-mega-1-lite']},
+ "products": ['allpowers-p1800-1024wh', 'anker-solix-c1000-gen-2-2', 'bluetti-elite-100-mini', 'dji-power-1000', 'dji-power-1000-v2', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'jackery-explorer-1000-v2-2', 'oupes-mega-1', 'oupes-mega-1-lite', 'anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-ankersolix', 'ecoflow-delta-3-classic-1-024-wh']},
 
 # ---------------- G436: best-power-station-under-500 (research method ab-2026-11, 2026-11-27) ----------------
 {"slug": 'best-power-station-under-500',
@@ -9132,7 +9132,7 @@ GAP_PAGES = [
  "checked": '2026-11-27',
  "updated": '2026-11-27',
  "all_links": True,
- "products": ['anker-charger-140w-4-port-a2697', 'anker-charger-140w-4-port-pd-3-1-a2697', 'anker-prime-160w-3-port-a2687', 'aohi-the-youth-140w-pd3-1-3-port-charger', 'ugreen-nexode-pro-160w-5-port']},
+ "products": ['anker-charger-140w-4-port-a2697', 'anker-charger-140w-4-port-pd-3-1-a2697', 'anker-prime-160w-3-port-a2687', 'aohi-the-youth-140w-pd3-1-3-port-charger', 'ugreen-nexode-pro-160w-5-port', 'ugreen-nexode-100w-4-port-gan-charger']},
 
 # ---------------- G438: best-usb-c-phone-charger-under-20 (research method ab-2026-11, 2026-11-27) ----------------
 {"slug": 'best-usb-c-phone-charger-under-20',
@@ -9180,7 +9180,7 @@ GAP_PAGES = [
  "checked": '2026-11-27',
  "updated": '2026-11-27',
  "all_links": True,
- "products": ['anker-prime-100w-3-port-a2688', 'baseus-picogo-pro-ah22-100w-3-port-display-charger', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-100w-retractable-cable-charger', 'ugreen-nexode-200w-4-port-charger']},
+ "products": ['anker-prime-100w-3-port-a2688', 'baseus-picogo-pro-ah22-100w-3-port-display-charger', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-100w-retractable-cable-charger', 'ugreen-nexode-200w-4-port-charger', 'ugreen-nexode-65w-3-port-charger']},
 
 # ---------------- G440: usb-c-wall-charger-retractable-cable-watts (research method ab-2026-11, 2026-11-27) ----------------
 {"slug": 'usb-c-wall-charger-retractable-cable-watts',
@@ -9252,7 +9252,7 @@ GAP_PAGES = [
  "checked": '2026-11-27',
  "updated": '2026-11-27',
  "all_links": True,
- "products": ['anker-charger-140w-4-port-a2697', 'anker-charger-140w-4-port-pd-3-1-a2697', 'anker-prime-160w-3-port-a2687', 'baseus-picogo-pro-ah22-100w-3-port-display-charger', 'ugreen-nexode-pro-160w-5-port']},
+ "products": ['anker-charger-140w-4-port-a2697', 'anker-charger-140w-4-port-pd-3-1-a2697', 'anker-prime-160w-3-port-a2687', 'baseus-picogo-pro-ah22-100w-3-port-display-charger', 'ugreen-nexode-pro-160w-5-port', 'satechi-chargeview-240w-desktop-charger-st-c6cv240c-us']},
 
 # ---------------- G443: usb-c-chargers-avs-iphone-18-pro-60w-fast-charge (research method ab-2026-11, 2026-11-27) ----------------
 {"slug": 'usb-c-chargers-avs-iphone-18-pro-60w-fast-charge',
@@ -9276,7 +9276,7 @@ GAP_PAGES = [
  "checked": '2026-11-27',
  "updated": '2026-11-27',
  "all_links": True,
- "products": ['baseus-picogo-pro-ah22-100w-3-port-display-charger', 'belkin-ultracharge-retractable-gan-wall-charger-67w-wch022', 'esr-xtend-45w-retractable-charger', 'ugreen-nexode-air-65w-gan-charger']},
+ "products": ['baseus-picogo-pro-ah22-100w-3-port-display-charger', 'belkin-ultracharge-retractable-gan-wall-charger-67w-wch022', 'esr-xtend-45w-retractable-charger', 'ugreen-nexode-air-65w-gan-charger', 'ugreen-nexode-pro-160w-5-port']},
 
 # ---------------- G444: best-small-solar-generator-kit-under-300-phones-laptops (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'best-small-solar-generator-kit-under-300-phones-laptops',
@@ -9324,7 +9324,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['bluetti-ac200l', 'bluetti-apex-200', 'bluetti-apex-200-200w-solar-kit', 'bluetti-apex-200-2x200w-solar-kit', 'bluetti-apex-200-b300k', 'bluetti-apex-200-b300k-2x200w-solar-kit', 'bluetti-apex-200-b500k', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-solar-generator', 'ecoflow-delta-3', 'jackery-homepower-1000-plus-v2', 'jackery-solar-generator-homepower-1000-plus-v2-200-w-panel', 'natures-generator-l3600-200w', 'natures-generator-l3600-expandable-power-station']},
+ "products": ['bluetti-ac200l', 'bluetti-apex-200', 'bluetti-apex-200-200w-solar-kit', 'bluetti-apex-200-2x200w-solar-kit', 'bluetti-apex-200-b300k', 'bluetti-apex-200-b300k-2x200w-solar-kit', 'bluetti-apex-200-b500k', 'bluetti-apex-300', 'bluetti-apex-300-portable-power-station-amazon', 'bluetti-b300k-amazon', 'bluetti-b300k-charger-2', 'bluetti-b300k-charger-2-dc-hub', 'bluetti-b300k-expansion-battery', 'bluetti-b500k-charger-2', 'bluetti-b500k-charger-2-dc-hub', 'bluetti-b500k-trolley-2', 'ecoflow-delta-2-max', 'ecoflow-delta-2-max-solar-generator', 'ecoflow-delta-3', 'jackery-homepower-1000-plus-v2', 'jackery-solar-generator-homepower-1000-plus-v2-200-w-panel', 'natures-generator-l3600-200w', 'natures-generator-l3600-expandable-power-station', 'ecoflow-delta-3-classic-1-024-wh', 'ecoflow-delta-3-plus-1024wh']},
 
 # ---------------- G446: which-dash-cam-records-at-60-fps-and-what-resolution (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'which-dash-cam-records-at-60-fps-and-what-resolution',
@@ -9373,7 +9373,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-elite-100-v2', 'dji-power-1000', 'dji-power-1000-v2', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'jackery-explorer-1000-plus', 'jackery-homepower-1000-plus-v2', 'oupes-mega-1', 'oupes-mega-1-lite']},
+ "products": ['anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-2', 'bluetti-elite-100-v2', 'dji-power-1000', 'dji-power-1000-v2', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'jackery-explorer-1000-plus', 'jackery-homepower-1000-plus-v2', 'oupes-mega-1', 'oupes-mega-1-lite', 'allpowers-p1800-1024wh', 'ecoflow-delta-3-plus-1024wh']},
 
 # ---------------- G448: best-front-only-dash-cam-1-channel (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'best-front-only-dash-cam-1-channel',
@@ -9397,7 +9397,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['70mai-m310-plus-4k', 'vantrue-element-1-pro-s', 'vantrue-s1-pro-max-1ch', 'viofo-a329s-1ch']},
+ "products": ['70mai-m310-plus-4k', 'vantrue-element-1-pro-s', 'vantrue-s1-pro-max-1ch', 'viofo-a329s-1ch', 'vantrue-element-1-lite']},
 
 # ---------------- G449: best-dash-cam-under-50 (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'best-dash-cam-under-50',
@@ -9493,7 +9493,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['anker-prime-power-bank-26k-300w', 'aohi-future-starship-240w-27600mah', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w', 'ugreen-200w-power-bank-25-000-mah-with-built-in-cables-nexode', 'ugreen-48000mah-300w-power-bank', 'ugreen-nexode-25000mah-200w-power-bank']},
+ "products": ['anker-prime-power-bank-26k-300w', 'aohi-future-starship-240w-27600mah', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w', 'ugreen-200w-power-bank-25-000-mah-with-built-in-cables-nexode', 'ugreen-48000mah-300w-power-bank', 'ugreen-nexode-25000mah-200w-power-bank', 'anker-prime-power-bank-26k-300w-a110a', 'aohi-black-warrior-25200mah-170w', 'ecoflow-rapid-pro-power-bank-27-650-mah-300w-140w-built-in-cable']},
 
 # ---------------- G453: best-16-inch-portable-monitor-2560x1600 (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'best-16-inch-portable-monitor-2560x1600',
@@ -9590,7 +9590,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['epomaker-g84-he', 'epomaker-he68-lite', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'keychron-k2-he', 'keychron-k3-he', 'yunzii-rt75-pro', 'yunzii-rt75-pro-2']},
+ "products": ['epomaker-g84-he', 'epomaker-he68-lite', 'gamakay-tk75-tmr', 'gamakay-tk75he-v2', 'keychron-k2-he', 'keychron-k3-he', 'yunzii-rt75-pro', 'yunzii-rt75-pro-2', 'aula-win68-he-series-standard-and-max']},
 
 # ---------------- G457: dash-cam-waterproof-rear-camera-pickup-semi-truck (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'dash-cam-waterproof-rear-camera-pickup-semi-truck',
@@ -9664,7 +9664,7 @@ GAP_PAGES = [
  "updated": '2026-11-29',
  "all_links": True,
  "keep_pick": True,
- "products": ['keychron-k17-max', 'keychron-k5-ultra-8k', 'lofree-flow-2-100', 'lofree-flow-lite-2-100', 'nuphy-air100-v3', 'nuphy-air96-v2']},
+ "products": ['keychron-k17-max', 'keychron-k5-ultra-8k', 'lofree-flow-2-100', 'lofree-flow-lite-2-100', 'nuphy-air100-v3', 'nuphy-air96-v2', 'lofree-flow-2-68', 'lofree-flow-2-84', 'lofree-flow-lite-2-84']},
 
 # ---------------- G460: hall-effect-keyboard-with-volume-knob (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'hall-effect-keyboard-with-volume-knob',
@@ -9688,7 +9688,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-11-29',
  "all_links": True,
- "products": ['epomaker-he75-v2', 'gamakay-ns75', 'gamakay-tk75he-v2', 'keychron-q1-he', 'keychron-q1-he-8k', 'lemokey-p1-he', 'mchose-ace-75', 'yunzii-rt75-pro', 'yunzii-rt75-pro-2']},
+ "products": ['epomaker-he75-v2', 'gamakay-ns75', 'gamakay-tk75he-v2', 'keychron-q1-he', 'keychron-q1-he-8k', 'lemokey-p1-he', 'mchose-ace-75', 'yunzii-rt75-pro', 'yunzii-rt75-pro-2', 'aula-win68-he-series-standard-and-max']},
 
 # ---------------- G461: which-tmr-keyboard-is-wireless (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'which-tmr-keyboard-is-wireless',
@@ -9712,7 +9712,7 @@ GAP_PAGES = [
  "checked": '2026-11-29',
  "updated": '2026-12-04',
  "all_links": True,
- "products": ['epomaker-he65-v2-tmr', 'epomaker-he75-v2', 'epomaker-he75-v2-tmr', 'gamakay-tk75-tmr', 'keychron-k2-he', 'monsgeek-fun60-ultra', 'monsgeek-m1-v5-tmr', 'womier-sk75-tmr']},
+ "products": ['epomaker-he65-v2-tmr', 'epomaker-he75-v2', 'epomaker-he75-v2-tmr', 'gamakay-tk75-tmr', 'keychron-k2-he', 'monsgeek-fun60-ultra', 'monsgeek-m1-v5-tmr', 'womier-sk75-tmr', 'monsgeek-fun60-ultra-tmr-tri-mode']},
 
 # ---------------- G462: portable-power-station-with-jump-starter-for-car (research method ab-2026-11, 2026-11-29) ----------------
 {"slug": 'portable-power-station-with-jump-starter-for-car',
@@ -9760,7 +9760,7 @@ GAP_PAGES = [
  "checked": '2026-12-01',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['allpowers-p1800-sf200-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-100-mini', 'bluetti-elite-100-mini-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-100w-solar-kit', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel']},
+ "products": ['allpowers-p1800-sf200-solar-kit', 'allpowers-p1800-sp037-solar-kit', 'allpowers-sp037-400w-solar-panel', 'bluetti-ac180', 'bluetti-ac180-2x200w-solar-kit', 'bluetti-elite-100-mini', 'bluetti-elite-100-mini-200w-solar-kit', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-100w-solar-kit', 'bluetti-elite-100-v2-200w-solar-kit', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-2x200w-solar-kit', 'bluetti-elite-30-mini', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel', 'allpowers-p1800-1024wh', 'ecoflow-delta-3-plus-1024wh']},
 
 # ---------------- G464: dash-cam-parking-mode-under-40-ma-battery-drain (research method ab-2026-11, 2026-12-01) ----------------
 {"slug": 'dash-cam-parking-mode-under-40-ma-battery-drain',
@@ -9808,7 +9808,7 @@ GAP_PAGES = [
  "checked": '2026-12-01',
  "updated": '2026-12-01',
  "all_links": True,
- "products": ['anker-charger-140w-4-port-a2697', 'anker-nano-charger-70w-a121a', 'aohi-the-youth-140w-pd3-1-3-port-charger', 'baseus-picogo-pro-ah22-100w-3-port-display-charger', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-200w-4-port-charger']},
+ "products": ['anker-charger-140w-4-port-a2697', 'anker-nano-charger-70w-a121a', 'aohi-the-youth-140w-pd3-1-3-port-charger', 'baseus-picogo-pro-ah22-100w-3-port-display-charger', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-200w-4-port-charger', 'anker-charger-140w-4-port-pd-3-1-a2697']},
 
 # ---------------- G466: hall-effect-keyboard-with-number-pad (research method ab-2026-11, 2026-12-01) ----------------
 {"slug": 'hall-effect-keyboard-with-number-pad',
@@ -9952,7 +9952,7 @@ GAP_PAGES = [
  "checked": '2026-12-06',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['bambu-lab-s1', 'creality-raptor-pro', 'creality-raptor-pro-max', 'einstar-2', 'einstar-rockit', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'revopoint-metroy-ultra-standard']},
+ "products": ['bambu-lab-s1', 'creality-raptor-pro', 'creality-raptor-pro-max', 'einstar-2', 'einstar-rockit', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'revopoint-metroy-ultra-standard', 'creality-cr-scan-raptor']},
 
 # ---------------- G488: best-3d-scanner-for-car-parts-over-1m (research method ab-2026-11, 2026-12-06) ----------------
 {"slug": 'best-3d-scanner-for-car-parts-over-1m',
@@ -9976,7 +9976,7 @@ GAP_PAGES = [
  "checked": '2026-12-06',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['creality-raptor-pro', 'creality-raptor-pro-max', 'einstar-2', 'einstar-rockit', 'einstar-vega', 'revopoint-inspire-2-3d-scanner', 'revopoint-metrox-3d-scanner', 'revopoint-metroy']},
+ "products": ['creality-raptor-pro', 'creality-raptor-pro-max', 'einstar-2', 'einstar-rockit', 'einstar-vega', 'revopoint-inspire-2-3d-scanner', 'revopoint-metrox-3d-scanner', 'revopoint-metroy', 'revopoint-metrox-pro-standard']},
 
 # ---------------- G489: 3d-scanner-that-scans-without-marker-dots (research method ab-2026-11, 2026-12-06) ----------------
 {"slug": '3d-scanner-that-scans-without-marker-dots',
@@ -10000,7 +10000,7 @@ GAP_PAGES = [
  "checked": '2026-12-06',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['creality-cr-scan-raptor', 'creality-pika-3d-scanner', 'creality-raptor-pro', 'creality-raptor-pro-max', 'einstar-2', 'einstar-ez-go', 'einstar-rockit', 'revopoint-metrox-3d-scanner', 'revopoint-trackit-sr-standard']},
+ "products": ['creality-cr-scan-raptor', 'creality-pika-3d-scanner', 'creality-raptor-pro', 'creality-raptor-pro-max', 'einstar-2', 'einstar-ez-go', 'einstar-rockit', 'revopoint-metrox-3d-scanner', 'revopoint-trackit-sr-standard', 'revopoint-metrox-pro-standard']},
 
 # ---------------- G490: 3d-scanner-that-works-without-a-computer (research method ab-2026-11, 2026-12-06) ----------------
 {"slug": '3d-scanner-that-works-without-a-computer',
@@ -10072,7 +10072,7 @@ GAP_PAGES = [
  "checked": '2026-12-06',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['3dmakerpro-moose-3d-scanner', 'creality-cr-scan-raptor', 'creality-pika-3d-scanner', 'creality-raptor-pro', 'einstar-2', 'einstar-ez-go', 'einstar-rockit', 'revopoint-inspire-2-3d-scanner', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'revopoint-mini-2-3d-scanner', 'revopoint-pop-3-plus', 'revopoint-pop-4-3d-scanner', 'revopoint-trackit-sr-standard']},
+ "products": ['3dmakerpro-moose-3d-scanner', 'creality-cr-scan-raptor', 'creality-pika-3d-scanner', 'creality-raptor-pro', 'einstar-2', 'einstar-ez-go', 'einstar-rockit', 'revopoint-inspire-2-3d-scanner', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'revopoint-mini-2-3d-scanner', 'revopoint-pop-3-plus', 'revopoint-pop-4-3d-scanner', 'revopoint-trackit-sr-standard', 'bambu-lab-s1', 'bambu-lab-s1-2', 'creality-raptor-pro-max']},
 
 # ---------------- G493: best-3d-scanner-under-500-error-at-part-length (research method ab-2026-11, 2026-12-06) ----------------
 {"slug": 'best-3d-scanner-under-500-error-at-part-length',
@@ -10169,7 +10169,7 @@ GAP_PAGES = [
  "checked": '2026-12-06',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['3dmakerpro-fox-3d-scanner', '3dmakerpro-mole-3d-scanner', '3dmakerpro-moose-3d-scanner', '3dmakerpro-seal-3d-scanner', '3dmakerpro-seal-lite-3d-scanner', 'creality-cr-scan-ferret-se']},
+ "products": ['3dmakerpro-fox-3d-scanner', '3dmakerpro-mole-3d-scanner', '3dmakerpro-moose-3d-scanner', '3dmakerpro-seal-3d-scanner', '3dmakerpro-seal-lite-3d-scanner', 'creality-cr-scan-ferret-se', '3dmakerpro-lynx-3d-scanner', '3dmakerpro-moose-lite-3d-scanner']},
 
 # ---------------- G497: best-3d-scanner-under-1500 (research method ab-2026-11, 2026-12-06) ----------------
 {"slug": 'best-3d-scanner-under-1500',
@@ -10217,7 +10217,7 @@ GAP_PAGES = [
  "checked": '2026-12-06',
  "updated": '2026-12-06',
  "all_links": True,
- "products": ['creality-raptor-pro', 'creality-raptor-pro-max', 'creality-sermoon-p1s', 'einstar-rockit', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'revopoint-metroy-ultra-standard']},
+ "products": ['creality-raptor-pro', 'creality-raptor-pro-max', 'creality-sermoon-p1s', 'einstar-rockit', 'revopoint-metrox-3d-scanner', 'revopoint-metrox-pro-standard', 'revopoint-metroy', 'revopoint-metroy-ultra-standard', 'einstar-einscan-rigil-lite', 'einstar-vega']},
 
 # ---------------- G499: best-3d-scanner-under-5000 (research method ab-2026-11, 2026-12-06) ----------------
 {"slug": 'best-3d-scanner-under-5000',
