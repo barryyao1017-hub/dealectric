@@ -64,8 +64,8 @@ def build(products, gap_pages, comparisons, kits, buybox, compare_path, program_
             page, lines = "/" + c["slug"], spans.get(c["slug"])   # published extensionless at the root
             text = json.dumps(c, ensure_ascii=False)
             for r in c.get("rows") or []:
-                if r.get("slug"):
-                    add(r["slug"], page, source, lines, ["row"])
+                if r.get("slug") or r.get("track"):   # "track": a rival record (DLC-429)
+                    add(r.get("slug") or r["track"], page, source, lines, ["row"])
                 elif r.get("kit"):
                     for it in (next((k for k in kits if k["slug"] == r["kit"]), {}) or {}).get("items", []):
                         add(it["slug"], page, source, lines, ["kit row"])
@@ -80,7 +80,8 @@ def build(products, gap_pages, comparisons, kits, buybox, compare_path, program_
                     add(s, page, source, lines, ["name"])
     pspans = _entry_lines("src/products.py")
     for p in products:
-        add(p["slug"], f"/{p['slug']}", "src/products.py", pspans.get(p["slug"]), ["record"])
+        if not p.get("track_only"):   # a rival record has no page of its own
+            add(p["slug"], f"/{p['slug']}", "src/products.py", pspans.get(p["slug"]), ["record"])
     for s in buybox or {}:
         add(s, f"/{s}", "src/focus.py", None, ["buybox"])
     return {"built": datetime.date.today().isoformat(), "products": idx, "unlisted": unlisted}

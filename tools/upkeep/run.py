@@ -47,7 +47,7 @@ def fresh_products():
     import importlib
     import products
     importlib.reload(products)
-    return [p for p in products.PRODUCTS if p["slug"] not in products.RETIRED]
+    return [p for p in getattr(products, "ALL_PRODUCTS", products.PRODUCTS) if p["slug"] not in products.RETIRED]   # rivals too (DLC-429)
 
 
 def verify_read(rec: dict) -> dict:

@@ -102,7 +102,7 @@ def known_prices(p: dict, B) -> set[float]:
 def lint(pages: list[str], days: int = 14) -> list[dict]:
     import build as B   # the generator's own view of every record: stock read, Amazon price, best offer
     today = dt.date.today()
-    prods = [p for p in B.PRODUCTS if p.get("slug")]
+    prods = [p for p in B.PRODUCTS + B.TRACKED if p.get("slug")]   # rival records too (DLC-429)
     pats = name_patterns(prods)
     amz = json.loads((ROOT / "src" / "amazon_prices.json").read_text())["asins"]
     out = []

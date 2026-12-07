@@ -242,7 +242,7 @@ def select(products, slugs=None, brands=None):
 
 
 if __name__ == "__main__":
-    from products import PRODUCTS, RETIRED
+    from products import ALL_PRODUCTS as PRODUCTS, RETIRED
     a = sys.argv[1:]
     opt = lambda k: a[a.index(k) + 1] if k in a else None
     ps = select([p for p in PRODUCTS if p["slug"] not in RETIRED],

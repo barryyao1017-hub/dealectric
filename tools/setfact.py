@@ -41,7 +41,7 @@ def opt(argv, name):
 
 def record(slug: str) -> dict:
     out = subprocess.run([sys.executable, "-c", f"import sys; sys.path.insert(0, 'src'); import products, json; "
-                          f"print(json.dumps([p for p in products.PRODUCTS if p['slug'] == {slug!r}], default=str))"],
+                          f"print(json.dumps([p for p in products.ALL_PRODUCTS if p['slug'] == {slug!r}], default=str))"],
                          cwd=ROOT, capture_output=True, text=True, check=True).stdout
     found = json.loads(out)
     if not found:

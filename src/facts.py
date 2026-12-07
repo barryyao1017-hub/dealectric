@@ -49,7 +49,7 @@ def current(products, best_offer, amz_price) -> dict:
              "list_price": p.get("list_price"),
              "in_stock": p.get("in_stock", True) is not False,
              "preorder": p.get("preorder") or None}
-        if not amazon and p.get("price") is not None:
+        if not amazon and p.get("price") is not None and not p.get("track_only"):   # rivals carry no code of ours
             c, s, after, _ = best_offer(p)
             f["code"] = [c["code"], round(float(s or 0), 2)] if c else None
         out[p["slug"]] = f
@@ -180,7 +180,7 @@ def mark(slugs: list[str]) -> list[str]:
     """The snapshot takes these products' current facts, so the next build does not queue their pages (the caller has
     already sent them to the page step)."""
     B = _build_module()
-    cur = current(B.PRODUCTS, B.best_offer, B.amz_price)
+    cur = current(B.ALL_PRODUCTS, B.best_offer, B.amz_price)
     snap = _load(SNAP, None)
     if snap is None:   # no snapshot yet: the next build starts it from the records, which already hold these changes
         return []
@@ -196,7 +196,7 @@ if __name__ == "__main__":
         print(f"facts: marked {len(mark(sys.argv[2:]))} products")
     elif len(sys.argv) >= 2 and sys.argv[1] == "diff":
         B = _build_module()
-        d = diff(current(B.PRODUCTS, B.best_offer, B.amz_price), _load(SNAP, {}), datetime.date.today().isoformat())
+        d = diff(current(B.ALL_PRODUCTS, B.best_offer, B.amz_price), _load(SNAP, {}), datetime.date.today().isoformat())
         for s, items in sorted(d.items()):
             print(f"{s}: " + "; ".join(items))
         print(f"{len(d)} products would be queued")

@@ -160,7 +160,7 @@ for _g in GAP_PAGES:
         if _sw and _r.get("cells", {}).get("price") == _sw["from"]:
             _r["cells"]["price"] = _sw["to"]
 from focus import BUYBOX, DEAL_ROW, BUY_FIRST
-from products import PRODUCTS, CATEGORIES, VERIFIED, RETIRED
+from products import PRODUCTS, CATEGORIES, VERIFIED, RETIRED, ALL_PRODUCTS, TRACKED
 from kits import KITS
 from urllib.parse import quote, unquote, urlsplit
 import html
@@ -1248,10 +1248,15 @@ def product_record(p):
     return rec
 
 
-_dups = sorted(s for s, n in __import__("collections").Counter(p["slug"] for p in PRODUCTS).items() if n > 1)
+_dups = sorted(s for s, n in __import__("collections").Counter(p["slug"] for p in ALL_PRODUCTS).items() if n > 1)
 if _dups:   # BY_SLUG would keep the last record while tools/upkeep and setfact edit the first (fixed 2026-12-03)
     raise SystemExit("duplicate product slugs in src/products.py (merge each into one record): " + ", ".join(_dups))
 BY_SLUG = {p["slug"]: p for p in PRODUCTS}
+TRACK_BY_SLUG = {p["slug"]: p for p in TRACKED}   # rival records (products.py, DLC-429): read daily, never linked
+_badtrack = sorted({f'{g["slug"]}: {r["track"]}' for g in GAP_PAGES + COMPARISONS for r in g.get("rows") or []
+                    if r.get("track") and r["track"] not in TRACK_BY_SLUG and r["track"] not in BY_SLUG})
+if _badtrack:
+    raise SystemExit("rows whose \"track\" names no record in src/products.py: " + ", ".join(_badtrack))
 
 
 def short_name(p):
@@ -3711,13 +3716,13 @@ def main():
     import dashmeta
     # growth/stock/README.md: where each product is written about, for the weekly upkeep's page rewrites
     import pageindex
-    pidx = pageindex.build(PRODUCTS, GAP_PAGES, COMPARISONS, KITS, BUYBOX, compare_path,
+    pidx = pageindex.build(ALL_PRODUCTS, GAP_PAGES, COMPARISONS, KITS, BUYBOX, compare_path,
                            {p["brand"] for p in PRODUCTS if not str(p.get("program", "")).startswith("amazon")})
     pageindex.write(pidx)
     # src/facts.py (Barry, 2026-12-03): a product whose price, stock, ship date or code moved since the last build,
     # whoever changed it, sends every page that names it to the page reread queue (growth/stock/pending-pages.json).
     import facts
-    facts.on_build(PRODUCTS, best_offer, amz_price, pidx)
+    facts.on_build(ALL_PRODUCTS, best_offer, amz_price, pidx)
     dashmeta.write(os.path.join(repo, "worker", "src", "dash-meta.json"), PRODUCTS, GAP_PAGES, COMPARISONS, KITS, LINKS,
                    codes_path, urls, lmap)
     sync_tree(out, final)

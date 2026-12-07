@@ -210,6 +210,7 @@ def write_proof(day_dir: Path, p: dict, s: dict, res: dict, verdict: str) -> Non
 
 def run(products: list[dict], statuses: dict, day_dir: Path, verify_read, max_research: int = 15, workers: int = 3) -> dict:
     """Apply the plan. verify_read(record) -> status dict for one product read live now (read.py + classify.py)."""
+    products = [p for p in products if not p.get("track_only")]   # a rival record neither gets nor is an alternative (DLC-429)
     today = dt.date.today().isoformat()
     by = {p["slug"]: p for p in products}
     steps = plan(products, statuses, today)

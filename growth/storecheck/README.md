@@ -182,6 +182,18 @@ scheduled task's SKILL.md) before the next run.**
 | 71 | Haiku readers took yearless dates already past for next year's ("ship around June 26" read in December became Jun 26, 2027; "late Nov" became Nov 2027), and pages then said the Redodo charger ships in June 2027 (12-06). | `agentread.to_status` turns a date over 180 days out whose year the store never printed into "date passed"; brief trap; the run agent checks every 2027 ship date whose store text gives no year. |
 | 67 | ALLPOWERS's product page, variant data and cart.js all accepted the P1800 + SP037 and + SF200 kits, while the auditor's checkout removed them as "SOLD OUT" (12-04). | Unconfirmed by the agent (we never open checkout); a kit that the auditor finds sold out only at checkout is reread the next day and, if repeated, the cart test gains a checkout-availability read. |
 
+## Rival records (`track_only`, DLC-429, since 2026-12-07)
+
+Every product named in a comparison table has a record in `src/products.py` (Barry, 12-07). Before, 832 table rows (797
+with a typed price, on 366 pages) named products no record held, so no daily read ever saw them (patterns 49, 54, 62).
+A record for a brand we have no program with (or none yet) carries `"track_only": True, "program": None`; the row points
+at it with `"track": <slug>` (a row's `"slug"` still means our buy link). `products.PRODUCTS` is what we sell and leaves
+them out, so no product page, /go/ link, offers.json entry, code or alternative is made for one; `products.ALL_PRODUCTS`
+(the store check's reads, `src/facts.py`, the page index, `setfact.py`, `claimlint`) includes them. Their changes queue
+page rereads like any record's; the page step edits the row's typed cells and every sentence quoting them. A STORE
+IDENTITY or moved-listing flag on a rival record is worked like any other: fix its url or mark it sold out. The backfill
+was `tools/trackbackfill.py` (690 records). Cost of reading them: DLC-428.
+
 ## Daily audit (`audit.py`, Barry, since 2026-12-04)
 
 The fact check of 12-03/12-04 ran seven rounds of blind auditors over the same 44 pages. Wrong claims fell from 21% (round 1) to 1–2% by round 3 and stayed there: each round fixed only the instances it was shown, so a known kind kept coming back (a row quoting one store and linking another was found again in round 7 on five rows), stores moved under the fixes (Jackery's ship date changed overnight), and each auditor caught old errors the others missed. So the audit now measures the routine itself, every day, after it publishes (SKILL step 9c):

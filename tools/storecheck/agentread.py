@@ -91,7 +91,7 @@ def store_products(slugs: set | None = None) -> list[dict]:
     import importlib
     import products
     importlib.reload(products)
-    return [p for p in products.PRODUCTS if p["slug"] not in products.RETIRED and not is_amazon(p) and p.get("url")
+    return [p for p in getattr(products, "ALL_PRODUCTS", products.PRODUCTS) if p["slug"] not in products.RETIRED and not is_amazon(p) and p.get("url")
             and (not slugs or p["slug"] in slugs)]
 
 
