@@ -7,7 +7,7 @@ the Claude scheduled task dealectric-daily-store-check: the scripts only read th
 answered; the agent that runs them decides what the answers mean, retries what failed, retires codes, has every
 affected page reread, and publishes once.
 
-    python3.12 tools/storecheck/run.py check    [--brands A,B] [--slugs a,b] [--skip reads,agents,read_audit,cart,code_audit,amazon,kits,links] [--tabs 3] [--agents 10]
+    python3.12 tools/storecheck/run.py check    [--brands A,B] [--slugs a,b] [--skip reads,agents,judge,read_audit,cart,code_audit,amazon,kits,links] [--tabs 3] [--agents 10]
         Read every product in Agent Chrome tabs (stock, ship date, price, where the link lands), then cart-test the
         codes in the order of tools/storecheck/plan.py, Amazon prices alongside, then the kit carts and the link
         check. Store products (not Amazon) are also read by Haiku agents (tools/storecheck/agentread.py, Barry 12-06),
@@ -54,6 +54,7 @@ import codesweep as C  # noqa: E402
 import plan as P  # noqa: E402
 import codes as KC  # noqa: E402
 import agentread as AR  # noqa: E402
+import judge as J  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("upkeep_run", ROOT / "tools" / "upkeep" / "run.py")
 U = importlib.util.module_from_spec(_spec)
@@ -333,12 +334,33 @@ def cmd_check(argv: list[str]) -> int:
         raud = subprocess.Popen(["sh", "-c", f"{ra} sample --day {d.day} && {ra} run --day {d.day} && {ra} compare --day {d.day}"],
                                 cwd=ROOT, stdout=(d.stock_dir / "readaudit.log").open("a"), stderr=subprocess.STDOUT, text=True)
         log("reader audit started (Fable re-reads a sample of Haiku's reads)")
+    judge = None
+    if agents is not None and "judge" not in skip and AR.load_status(d.day):
+        # Barry 12-07: every product where Haiku and the script reader disagree is judged by a Fable agent, whose read
+        # settle records; while Fable is paused, judge.py run skips and the disagreements go by Haiku.
+        jp = f"{sys.executable} tools/storecheck/judge.py"
+        judge = subprocess.Popen(["sh", "-c", f"{jp} diff --day {d.day} && {jp} run --day {d.day} && {jp} merge --day {d.day}"],
+                                 cwd=ROOT, stdout=(d.stock_dir / "judge.log").open("a"), stderr=subprocess.STDOUT, text=True)
+        log("judge started (agent vs script disagreements)")
     if "kits" not in skip and not d.state.get("selection"):
         do_kits(d)
     if "links" not in skip:
         do_links(d)
         if not d.state.get("selection"):
             do_rowlinks(d)
+    if judge is not None:
+        try:
+            judge.wait(timeout=3 * 3600)
+        except subprocess.TimeoutExpired:
+            judge.kill()
+        outp = (d.stock_dir / "judge.log").read_text() if (d.stock_dir / "judge.log").exists() else ""
+        lines = outp.splitlines()
+        d.state["steps"]["judge"] = {
+            "rc": judge.returncode,
+            "diff": next((l for l in lines if l.startswith("agent vs script reader")), "no diff line"),
+            "line": next((l for l in reversed(lines) if l.startswith("judge")), (lines or ["no output"])[-1])[:400]}
+        d.save()
+        log(f"{d.state['steps']['judge']['diff']}; {d.state['steps']['judge']['line']}")
     if raud is not None:
         try:
             raud.wait(timeout=90 * 60)
@@ -395,6 +417,10 @@ def status_text(d: Day) -> str:
         L.append("  CONTROL CODE ACCEPTED (this store's answers prove nothing today and are dropped): " + ", ".join(v["bad_stores"]))
     ag = st.get("agents")
     L.append(f"Agent reads (store products, Haiku): {ag.get('line')}" if ag else "Agent reads: not run.")
+    jd = st.get("judge")
+    if jd:
+        L.append(f"Agent vs script: {jd.get('diff')}")
+        L.append(f"Judge: {jd.get('line')}")
     ra = st.get("read_audit")
     if ra:
         L.append(f"Reader audit: {ra.get('line')}" if str(ra.get("line", "")).startswith("skipped") else f"Reader audit: {ra.get('line')} (findings: growth/stock/{d.day}/readaudit/findings.json; set each cause, then `readaudit.py close`)")
@@ -501,8 +527,9 @@ def cmd_settle(argv: list[str]) -> int:
     sel, reads = selection(d.state), d.reads()
     by = {p["slug"]: p for p in U.fresh_products()}
     before = KC.offers()
-    log("classifying the reads")
-    statuses = U.K.classify([reads[p["slug"]] for p in sel if p["slug"] in reads and "error" not in reads[p["slug"]]], by)
+    log("classifying the reads (reusing the check stage's status-script.json when it is newer than the reads)")
+    sel_s = {p["slug"] for p in sel}
+    statuses = {k: v for k, v in J.script_status(d.day).items() if k in sel_s}
     (d.stock_dir / "status.json").write_text(json.dumps(statuses, indent=1, ensure_ascii=False) + "\n")
     # Barry 12-06: store products are read by Haiku agents (agentread.py); their answer wins over the script reader's.
     # An agent that could not tell (blocked, unclear) leaves the script's answer; one that found another product on the
@@ -519,6 +546,12 @@ def cmd_settle(argv: list[str]) -> int:
         used += 1
     if ag:
         log(f"agent reads used for {used} of {len(ag)} store products")
+        jd = J.load(d.day)   # Barry 12-07: where Haiku and the script disagreed, the Fable judge's own read is the fact
+        for s_, x in jd.items():
+            if s_ in sel_slugs0 and s_ in by:
+                statuses[s_] = x
+        log(f"judge reads used for {sum(1 for s_ in jd if s_ in sel_slugs0)} disagreements" if jd else
+            "judge: no verdicts (skipped or none); disagreements went by Haiku")
         (d.stock_dir / "status-final.json").write_text(json.dumps(statuses, indent=1, ensure_ascii=False) + "\n")
     for p in sel:   # an alternative already chosen is a product too
         a = (p.get("alt") or {}).get("slug")

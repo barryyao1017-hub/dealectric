@@ -64,6 +64,18 @@ Amazon products on weekends.
 **Trial** until 2026-12-08: settle uses the agents' answers; `agentread.py diff` lists where they disagree with the
 script reader and the run's agent reads up to 10 of them itself and reports right / wrong / unclear.
 
+**Disagreement judge** (`tools/storecheck/judge.py`, brief `judge-brief.md`, Barry 12-07). Where the Haiku agent
+and the script reader disagree on stock, price or ship date (12-06: 65 of 659 products, 9.9%; 12-07: 176 of 1,333,
+13.2%), a Fable 5.2 agent gets the record's facts and both answers with their evidence, reads the store itself on the
+reader brief, says which reader was right (`haiku`, `script`, `both`, `neither`), and settle records the judge's own
+read for that product. Products where the readers agree go by Haiku. The script's statuses are classified once in the
+check stage (`status-script.json`, reused by settle while newer than `reads.jsonl`). Every run reports
+"agent vs script reader: N of M products disagree (X%)". While Fable is paused the judge is skipped and the
+disagreements go by Haiku, as before; there is no fallback model. Cost at list price about $0.5 per product, so about
+$95 a day at 12-07's volume. Test 12-07 (plumbing, on Sonnet while Fable was paused): the three Haiku misses the run
+agent found by hand (SORA 500 "1.20", the Elite 200 V2 kit's panel footnote, the ALLPOWERS R2500 V2 kit's pre-order)
+all came back "script right" with the store's own lines quoted.
+
 **Reader audit** (`tools/storecheck/readaudit.py`, Barry 12-06): are the Haiku readers right? Once the agents' reads
 are merged, a random sample of them (seeded by the day) is read again, blind, by Fable 5.2 agents on the same brief,
 each in its own browser context: 10 products whose Haiku answer would change the record (stock, price, ship date, list

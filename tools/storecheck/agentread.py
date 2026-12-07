@@ -131,14 +131,14 @@ def results(d: Path, slugs: set, sub: str = "agent") -> dict:
 
 # ---------------------------------------------------------------- run
 
-def run_batch(d: Path, name: str, items: list[dict], model: str, sub: str = "agent") -> dict:
+def run_batch(d: Path, name: str, items: list[dict], model: str, sub: str = "agent", brief: Path = BRIEF) -> dict:
     a = d / sub
     lst, out = a / f"{name}.json", a / f"{name}-results.md"
     lst.write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
     exe = E.claude_cli()
     ctx = C.new_context()
     t0 = time.time()
-    prompt = PROMPT.format(brief=BRIEF, root=ROOT, today=dt.date.today().isoformat(), items=lst, out=out)
+    prompt = PROMPT.format(brief=brief, root=ROOT, today=dt.date.today().isoformat(), items=lst, out=out)
     cmd = [exe, "-p", prompt, "--model", model, "--effort", EFFORT, "--output-format", "json",
            "--tools", "Bash,Read,Write", "--allowedTools", "Bash", "Read", "Write", "--add-dir", str(ROOT), *E.CLI_ISOLATION]
     info = {"batch": name, "n": len(items), "model": model}
@@ -298,11 +298,8 @@ def load_status(day: str) -> dict:
 
 # ---------------------------------------------------------------- diff (trial)
 
-def cmd_diff(argv: list[str]) -> int:
-    day = opt(argv, "--day") or dt.date.today().isoformat()
-    d = day_dir(day)
-    ag = load_status(day)
-    sc = json.loads((d / "status.json").read_text()) if (d / "status.json").exists() else {}
+def diff_rows(ag: dict, sc: dict) -> list[dict]:
+    """Products where the agent's status and the script reader's (classify) disagree on stock, price or ship date."""
     rows = []
     for s, a in sorted(ag.items()):
         b = sc.get(s)
@@ -317,12 +314,29 @@ def cmd_diff(argv: list[str]) -> int:
             diffs.append(f"ships agent {a.get('ships_text')} / script {b.get('ships_text')}")
         if diffs:
             rows.append({"slug": s, "diffs": diffs})
+    return rows
+
+
+def diff_line(n: int, m: int, rows: list) -> str:
+    """Barry 12-07: every run reports how often the agents and the script reader disagree."""
+    from collections import Counter
+    c = Counter(x.split(" ")[0] for r in rows for x in r["diffs"])
+    pct = f"{100 * n / m:.1f}%" if m else "n/a"
+    return f"agent vs script reader: {n} of {m} products disagree ({pct})" + (": " + ", ".join(f"{k} {v}" for k, v in c.most_common()) if c else "")
+
+
+def cmd_diff(argv: list[str]) -> int:
+    day = opt(argv, "--day") or dt.date.today().isoformat()
+    d = day_dir(day)
+    ag = load_status(day)
+    f = d / "status-script.json" if (d / "status-script.json").exists() else d / "status.json"
+    sc = json.loads(f.read_text()) if f.exists() else {}
+    rows = diff_rows(ag, sc)
     (d / "agent-diff.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
-    print(f"{len(rows)} products where the agent and the script reader disagree -> {d / 'agent-diff.json'}")
+    print(diff_line(len(rows), sum(1 for s in ag if s in sc), rows) + f" -> {d / 'agent-diff.json'}")
     for r in rows[:40]:
         print(f"  {r['slug']}: {'; '.join(r['diffs'])}")
     return 0
-
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in ("run", "merge", "diff"):
