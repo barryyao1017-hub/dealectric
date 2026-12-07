@@ -36,7 +36,7 @@ KIT = r"(?: on (?:this|these|the) kits?)?"
 # test phrases already written after a code; group "d" is the date
 PHRASES = [re.compile(p) for p in (
     rf"last passed(?: a cart test)?{KIT}(?: on)? (?P<d>{DATE})",
-    rf"(?:last )?(?:cart-)?tested{KIT}(?: on)? (?P<d>{DATE})",
+    rf"(?:last )?(?:cart-)?tested{KIT}(?: in [^;()<]{{1,40}}? cart)?(?: on)? (?P<d>{DATE})",
     rf"accepted(?: in [^;()<]{{1,40}}? cart| at checkout)?(?: on)? (?P<d>{DATE})",
     rf"cart accepted (?:it|them)(?: for both)? on (?P<d>{DATE})",
     rf"passed (?:in [^;()<]{{1,40}}? cart|a cart test{KIT}){KIT}(?: on)? (?P<d>{DATE})",
