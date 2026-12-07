@@ -1021,6 +1021,12 @@ def elsewhere(p, t):
 STALE_TEST_DAYS = 2
 
 
+def month_label():
+    """'December 2026': ChatGPT writes the month into every coupon search ("BLUETTI coupon code December 2026 promo code",
+    12-05 harvest), so code pages carry it in the title and opening (DLC-434)."""
+    return datetime.date.today().strftime("%B %Y")
+
+
 def tested_word(date, cap=False):
     """'tested daily' while the last pass is at most STALE_TEST_DAYS old, else plain 'tested' (DLC-63): when the daily
     store check misses days, the page must not keep claiming a daily test beside an old date."""
@@ -1784,7 +1790,7 @@ def brand_codes_page(brand):
     if live:
         listing = "; ".join(f'<strong>{html.escape(c["code"])}</strong> ({html.escape(c["terms"])}; last passed {last_test(c)["date"] if last_test(c) else "–"})' for c in live)
         how = "each one checked by hand in the store's own cart (its bot check stops our daily test)" if all(hand_checked(c) for c in live) else "each one tested daily in the store's own cart"
-        lead = (f"{len(live)} working code{'s' if len(live) > 1 else ''} for {b}'s official US store, {how}, most recently passing on {checked}: {listing}. "
+        lead = (f"{b} coupon code{'s' if len(live) > 1 else ''} for {month_label()}: {len(live)} working promo code{'s' if len(live) > 1 else ''} for {b}'s official US store, {how}, most recently passing on {checked}: {listing}. "
                 f"Below, what the best code saves on each {b} product we list, the price after the code and the buy link.")
     elif untested and prods and all(is_amazon(p) for p in prods):
         lead = (f"{SITE['brand']} has no {b} discount code to list: none was issued to us, and none has been tested. "
@@ -1829,7 +1835,7 @@ def brand_codes_page(brand):
                    f'<p class="small">Prices verified on {b}\'s US store on {verified_span(prods)}; the code column shows the code that saves most on that product and the date it last passed in {b}\'s cart. The buy link is {SITE["brand"]}\'s tracked link: it opens the product on {b}\'s official store at no cost to the shopper; {entry_text(prods)}.</p>')
     body = f"""
 <p class="small"><a href="/discount-codes/">Discount codes</a> › {b}</p>
-<h1>{b} discount codes{"" if untested else f", tested {'daily ' if live else ''}in {b}'s cart"}</h1>
+<h1>{f"{b} coupon codes for {month_label()}, tested daily in {b}'s cart" if live else f"{b} discount codes" + ("" if untested else f", tested in {b}'s cart")}</h1>
 <p class="lead">{lead}</p>
 {bf_brand_block(brand)}
 {table}
@@ -1853,7 +1859,7 @@ def brand_codes_page(brand):
     if live:
         c0, s0, after0, _ = coded[0][1:] if coded else (live[0], 0, None, None)
         byhand = all(hand_checked(c) for c in live)
-        title = f"{brand} discount codes {'checked' if byhand else tested_word(checked)} in {brand}'s cart, {checked}: {', '.join(c['code'] for c in live)}"
+        title = f"{brand} coupon code {month_label()}: {', '.join(c['code'] for c in live)}, promo code{'s' if len(live) > 1 else ''} {'checked' if byhand else tested_word(checked)} in {brand}'s cart, {checked}"
         desc = (f"{len(live)} working {brand} code{'s' if len(live) != 1 else ''} ({', '.join(c['code'] for c in live)}), each {'checked by hand' if byhand else tested_word(checked)} in {brand}'s own US store cart, "
                 f"last passing on {checked}, with the saving per product and the buy link.")
     elif untested:
@@ -1862,6 +1868,12 @@ def brand_codes_page(brand):
     else:
         title = f"{brand} discount codes, checked {checked}"
         desc = f"No working {brand} discount code as of {checked}; the codes coupon sites list were rejected at checkout."
+    # DLC-434: an Article about the codes, like the product pages (DLC-423): OpenAI refetched 28% of WebPage-typed pages
+    # after their first crawl and 90% of Article pages, and its copy of /bluetti-discount-codes dated from 10-29 (AFF5OFF).
+    about = {k: v for k, v in ld.items() if k not in ("@context", "@type", "name", "url", "dateModified")}
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+          "author": {"@type": "Organization", "name": SITE["brand"]}, "publisher": {"@type": "Organization", "name": SITE["brand"]},
+          "dateModified": checked, "url": ld["url"], **about}
     return title, html.escape(desc, quote=True), body, ld
 
 
@@ -3468,6 +3480,8 @@ def bf_brand_block(brand):
     """The Black Friday / Cyber Monday section on a brand's codes page."""
     if all(is_amazon(p) for p in PRODUCTS if p["brand"] == brand):
         return ""
+    if bf_over():   # DLC-434: after the sales this sat right under the code and read "Black Friday: Nothing announced"
+        return ""   # on BLUETTI's page; the deal hubs keep the sale dates
     b = html.escape(brand)
     return (f'<h2>{b} Black Friday and Cyber Monday 2026</h2><p><strong>Black Friday:</strong> {bf_sale_html(brand)} '
             f'<strong>Cyber Monday:</strong> {bf_cm_html(brand)}. '
@@ -3599,6 +3613,7 @@ def ships_this_month(p):
 
 
 def bfcm_brand_deal_page(spec):
+    spec = {k: v.replace("{month}", month_label()) if isinstance(v, str) else v for k, v in spec.items()}   # DLC-434
     rows = bfbp_rows(spec)
     rows.sort(key=lambda pr: (not in_stock(pr[0]), -(pr[1]["store"] - pr[1]["best"]["pay"]) / pr[1]["store"]))
     live = [pr for pr in rows if in_stock(pr[0])]
