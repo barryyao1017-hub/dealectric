@@ -8,7 +8,8 @@ Associates tag when Amazon sells it. This checks candidate listings and writes t
                                                                     # same item (model, size, pack, kit contents) or not
     python3.12 tools/rivalamazon.py apply OUT.json                   # "asin" on every record judged the same item
 
-CANDIDATES.json: [{"slug", "asin"}] (from a search, never trusted alone). Writes src/products.py: run apply under the
+CANDIDATES.json: [{"slug", "asin"}] (from a search, never trusted alone). apply links only a listing Amazon prices now,
+at no more than 15% over the seller's own price (and not under half of it). Writes src/products.py: run apply under the
 repo lock. Stops on Amazon's bot check and never clicks it.
 """
 from __future__ import annotations
@@ -108,18 +109,33 @@ def cmd_judge(argv) -> int:
     return 0
 
 
+def _money(x):
+    m = re.search(r"\d[\d,]*(?:\.\d+)?", str(x or ""))
+    return float(m.group(0).replace(",", "")) if m else None
+
+
 def cmd_apply(argv) -> int:
     data = json.loads(Path(argv[0]).read_text())
     rv = RC.rivals()
     best: dict[str, dict] = {}
+    skipped = []
     for v in data.values():
         if v.get("same") == "yes" and v["slug"] in rv and not rv[v["slug"]].get("no_store"):
+            # Amazon must sell it now (a price), at a fair price: a third-party markup over 15% above the seller's own
+            # price (or a price under half of it: a used or wrong unit) keeps the seller's link instead.
+            amz, own = _money(v.get("price")), rv[v["slug"]].get("price")
+            if amz is None or (own and not 0.5 <= amz / float(own) <= 1.15):
+                skipped.append(f"{v['slug']}: Amazon {v.get('price') or 'no price'} vs seller {own}")
+                continue
             asin = v.get("landed") or v["asin"]
             if v["slug"] not in best or (v.get("price") and not best[v["slug"]].get("price")):
                 best[v["slug"]] = {**v, "asin": asin}
     for s, v in sorted(best.items()):
         RC.write(s, asin=v["asin"])
-    print(f"asin written on {len(best)} rival records", flush=True)
+    print(f"asin written on {len(best)} rival records; {len(skipped)} same-item listings kept off (no price, or price out of "
+          f"line with the seller's)", flush=True)
+    for x in skipped:
+        print("  " + x)
     return 0
 
 
