@@ -10427,6 +10427,22 @@ PRODUCTS = [
  "fit": 'Yards where only the 5 GHz band reaches the feeder, or routers that broadcast one network name for both bands, on a budget.',
  "caveats": ['Like every Birdfy camera, it will not join a WPA3-only network. Set the router to WPA2 or WPA/WPA2 Mixed.', 'The listing does not give the video resolution as a number.']},
 
+{"slug": 'litime-group-24-27-31-marine-battery-box-voltmeter',
+ "brand": 'LiTime',
+ "program": 'awin:litime',
+ "category": 'battery-box',
+ "name": 'LiTime Group 24/27/31 Marine Battery Box with Built-in Voltmeter',
+ "model": 'Group 24/27/31 Marine Battery Box, Built-in Voltmeter',
+ "url": 'https://www.litime.com/products/litime-portable-battery-box-for-marine-rv-use-built-in-voltmeter-fits-group-24-27-size-batteries',
+ "price": 84.99,
+ "verified": '2026-12-08',
+ "specs": [('Inside size (L × W × H)', '14 × 8.11 × 8.66 in'), ('Outside size', '16.54 × 9.84 × 12.6 in'), ('Battery weight limit', '66 lb'), ('Box weight', '3.04 lb'), ('Breaker', '16 A (trips when DC current is over 16 A)'), ('Ports', '2 × 15 A 12 V sockets, QC 3.0, USB-C, voltmeter, external terminals'), ('Battery types', 'Lithium, gel, sealed and flooded lead-acid'), ('Included', '6 AWG silicone cable, M8 ring terminals')],
+ "warranty": "1 year from purchase under LiTime's warranty table ('Battery box … 1 year'), with proof of purchase, for boxes bought from litime.com or LiTime's Amazon store. The product page's service badge says 2 years.",
+ "returns": "30 days from delivery for boxes bought from litime.com or LiTime's Amazon store. Start a return request (RMA) before shipping it back. The box must be in original condition, or LiTime deducts a restocking fee. LiTime pays return shipping for defects. For no-longer-needed or wrong-size returns, the shipping cost comes out of the refund.",
+ "summary": 'Lithium-rated battery box with a voltmeter and accessory ports. At 8.66 in tall inside, it fits a 12V 100Ah Group 31 lithium battery (8.43 in) but not a Group 31 AGM or flooded battery.',
+ "fit": '12V Group 24 or Group 31 LiFePO4 trolling batteries up to about 8.6 in tall, when you add your own motor breaker',
+ "caveats": ["Its 8.66 in inside height is 0.72 in short for a 9.38 in Group 31 AGM (Optima D31M), so the lid won't close on one.", 'The only breaker LiTime lists is 16 A. The trolling-motor lead needs its own breaker sized for the motor.', "A 24V 100Ah 'Group 31' lithium battery (9.45 in tall) doesn't fit."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
