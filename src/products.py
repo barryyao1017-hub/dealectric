@@ -9841,6 +9841,23 @@ PRODUCTS = [
  "fit": 'For a 24/7 server that runs Docker or a couple of VMs and holds its own drives, if you can fit RAM and an SSD yourself.',
  "caveats": ['Barebone: RAM, SSD and operating system are extra.', 'Notebookcheck did not say whether drives were fitted for its power test.', 'The Amazon listing claims 15-25 W; Notebookcheck measured a median idle of 8.7 W.', "Amazon showed only 1 left in stock on 2026-12-08, with delivery on December 17. On the same day AOOSTAR's own store listed its US-warehouse barebone variant as unavailable."]},
 
+{"slug": 'asustor-flashstor-6-gen2-fs6806x-amazon',
+ "brand": 'Asustor',
+ "program": 'amazon:us',
+ "asin": 'B0DKJG5QXS',
+ "category": 'nas',
+ "name": 'Asustor Flashstor 6 Gen2 FS6806X 6-Bay All-NVMe NAS, AMD Ryzen V3C14, 8 GB DDR5, 10GbE (diskless)',
+ "model": 'FS6806X',
+ "url": 'https://www.amazon.com/dp/B0DKJG5QXS',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('CPU', 'AMD Ryzen V3C14, 4 cores, 2.3 GHz (3.8 GHz burst)'), ('Memory', '8 GB DDR5-4800 SO-DIMM, 2 slots, up to 64 GB, ECC supported'), ('M.2 slots', '6 × M.2 2280 NVMe: 1 × PCIe 4.0 x4, 3 × PCIe 4.0 x2, 2 × PCIe 4.0 x1'), ('Network', '1 × 10GbE (10G/2.5G/1G/100M)'), ('Rated power (Asustor)', '17.9 W in operation, 1.2 W in sleep, 90 W adapter'), ('Measured power (KitGuru)', '13.1 W idle, 27.2 W reading, 32.8 W writing')],
+ "warranty": '3 years (Asustor)',
+ "returns": "Amazon's return policy for this listing",
+ "summary": 'The all-SSD NAS with the lowest measured idle draw here: 13.1 W at the wall (KitGuru), which is 2.2 W per M.2 slot, and all six slots are PCIe 4.0.',
+ "fit": 'An always-on flash file server on 10GbE where the idle electricity bill matters',
+ "caveats": ["KitGuru tested with its own mix of disks and didn't list the drives, so this isn't a matched-drive comparison", 'The AMD 10GbE controller needed out-of-tree patches on stock Debian kernels (ComputingForGeeks)']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
