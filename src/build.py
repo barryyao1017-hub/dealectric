@@ -1875,7 +1875,7 @@ def brand_codes_page(brand):
 <p class="small"><a href="/discount-codes/">Discount codes</a> › {b}</p>
 <h1>{f"{b} coupon codes for {month_label()}, tested daily in {b}'s cart" if live else f"{b} discount codes" + ("" if untested else f", tested in {b}'s cart")}</h1>
 <p class="lead">{lead}</p>
-{bf_brand_block(brand)}
+{bf_brand_block(brand)}{model_coupon_links(brand)}
 {table}
 {test_log(brand, live, prods) if live else ''}
 <h2>{b} products on {SITE['brand']}: code, saving, price after the code, buy link</h2>
@@ -1912,6 +1912,114 @@ def brand_codes_page(brand):
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
           "author": {"@type": "Organization", "name": SITE["brand"]}, "publisher": {"@type": "Organization", "name": SITE["brand"]},
           "dateModified": checked, "url": ld["url"], **about}
+    return title, html.escape(desc, quote=True), body, ld
+
+
+# Model coupon pages (DLC-434, Barry 12-08): ChatGPT searches a brand's codes model by model ("BLUETTI Elite 100 V2
+# coupon code December 2026 promo code"), and the pages that won those searches were coupon-site pages about one model
+# (12-08 run, growth/evals/runs/2026-12-08-bluetti-code). One page per station: the code, the station's price after it,
+# every kit and bundle of that station with its own after-code price, all from the records, so the daily store check
+# keeps them true. A station with no code that applies gets no page.
+MODEL_COUPON_PAGES = {"BLUETTI": ["bluetti-ac180", "bluetti-elite-100-mini", "bluetti-elite-100-v2", "bluetti-elite-200-v2",
+                                  "bluetti-elite-30-v2", "bluetti-elite-300", "bluetti-elite-400", "bluetti-apex-200",
+                                  "bluetti-pioneer-na"]}
+
+
+def model_coupon_path(base):
+    return f"/{base}-coupon-code/"
+
+
+def model_members(base):
+    """The station and every kit or bundle of it we sell at the brand's store (not sold out), the station first."""
+    ms = [p for p in PRODUCTS if (p["slug"] == base or p["slug"].startswith(base + "-")) and not is_amazon(p)
+          and not p.get("track_only") and p["price"] is not None and in_stock(p) is not False]
+    return sorted(ms, key=lambda p: (p["slug"] != base, p["price"]))
+
+
+def model_coupon_bases(brand=None):
+    """[(brand, base slug)] of the model coupon pages that get built (a code applies to at least one member)."""
+    return [(b, s) for b, ss in MODEL_COUPON_PAGES.items() if brand in (None, b) for s in ss
+            if s in BY_SLUG and any(best_offer(p)[0] for p in model_members(s))]
+
+
+def model_coupon_links(brand):
+    """'<p>Coupon code by model: AC180, Elite 100 V2, ...</p>' for the brand's code and deal pages, or ''."""
+    bases = model_coupon_bases(brand)
+    if not bases:
+        return ""
+    links = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(brand)} {html.escape(BY_SLUG[s].get("model") or short_name(BY_SLUG[s]))} coupon code</a>'
+                      for _, s in bases)
+    return f"\n<p><strong>{html.escape(brand)} coupon code by model</strong> (each station with every kit and bundle, the price after the code and the buy link): {links}.</p>"
+
+
+def code_off(c):
+    return f"{c['value']:g}% off" if c["type"] == "percent" else f"{money(c['value'])} off"
+
+
+def model_coupon_page(brand, base):
+    st = BY_SLUG[base]
+    model = st.get("model") or short_name(st)
+    bm_ = f"{brand} {model}"
+    b, m = html.escape(brand), html.escape(bm_)
+    ms = model_members(base)
+    offers = [(p, *best_offer(p)) for p in ms]
+    head = next((o for o in offers if o[0]["slug"] == base and o[1]), None) or next(o for o in offers if o[1])
+    p0, c, s0, after0, date0 = head
+    month = month_label()
+    code = html.escape(c["code"])
+    what = f"{p0['model'] if p0.get('model') else short_name(p0)}"
+    opening = (f"{m} coupon code for {month}: <strong>{code}</strong> takes {code_off(c)} at {b}'s official US store. "
+               f"The {html.escape(what)} is {money(p0['price'])} at {b} and <strong>{money(after0)} after the code</strong>{html.escape(stock_note(p0))}; "
+               f"{html.escape(pass_clause(p0, c, date0))}.{html.escape(perks_text(p0, c))} "
+               f'Buy link: <a href="{go_link(p0)}" rel="sponsored nofollow noopener">{go_link(p0)}</a>.')
+    # The shopper's open question on a sale month: does the code come off the marked-down price?
+    t = last_test(c, p0)
+    sale = [ph for ph in bf_phases(brand) if bf_state(ph) == "on" and ph.get("start")]
+    concern = ""
+    if t and t["product"] == p0["slug"]:
+        concern = (f"Does it work on {b}'s current prices? Yes: on {t['date']} {b}'s cart took {money(t['discount'])} off the {html.escape(what)} at {money(t['subtotal'])}, "
+                   f"the price it charged that day" + (f", during {b}'s {html.escape(sale[0]['name'])} ({html.escape(bf_span(sale[0]))})" if sale else "") + ". ")
+    concern += (f"{b}'s cart takes one code per order, so {code} replaces any other code rather than adding to it. "
+                f"Its terms: {html.escape(c['terms'])}.")
+    coded = [o for o in offers if o[1]]
+    rows = ""
+    for p, cc, s, after, date in offers:
+        name = f'<a href="/products/{p["slug"]}/">{html.escape(short_name(p))}</a>'
+        if cc:
+            bt = borrowed_test(p, cc)
+            aft = f"<strong>{money(after)}</strong> with {html.escape(cc['code'])}" + ("<br><span class=\"small\">applied by the buy link</span>" if applied_by_link(p, cc) else "")
+            tested = f"not yet on this one (passed {html.escape(elsewhere(p, bt))})" if bt else date
+        else:
+            lt = latest_test_on(c, p)
+            aft = "no code: pay the store price"
+            tested = f"{code} refused {lt['date']}" if lt else "–"
+        rows += (f'<tr><td>{name}</td><td>{price_text(p)}{html.escape(stock_note(p))}</td><td>{aft}</td><td>{tested}</td>'
+                 f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+    kits = len(ms) - 1
+    others = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(BY_SLUG[s].get("model") or short_name(BY_SLUG[s]))}</a>'
+                       for _, s in model_coupon_bases(brand) if s != base)
+    refused = len(offers) - len(coded)
+    deal = next((sp['slug'] for sp in BF_BRANDPAGES['pages'] if sp['slug'].startswith(brand.lower() + '-')), None)
+    body = f"""
+<p class="small"><a href="/discount-codes/">Discount codes</a> › <a href="{codes_path(brand)}">{b}</a> › {html.escape(model)}</p>
+<h1>{m} coupon code for {month}</h1>
+<p class="lead">{opening}</p>
+<p>{concern}</p>
+<h2>{m} price after the code{f", station and {kits} kits and bundles" if kits else ""}</h2>
+<p class="small">Store prices read on {b}'s US store on {verified_span(ms)}, for one unit before tax and shipping. The buy link is {SITE["brand"]}'s tracked link: it opens the product on {b}'s official store at no cost to the shopper; {entry_text([o[0] for o in coded])}.{f" On {refused} of these {b}'s cart refused the code on its last test (the terms exclude flash-sale items), so the row gives the store price." if refused else ""}</p>
+<div class="scroll"><table><tr><th>Product</th><th>{b} price</th><th>After the code</th><th>Last cart test</th><th>Buy link</th></tr>{rows}</table></div>
+<p>Every {b} code and product: <a href="{codes_path(brand)}">{b} coupon codes</a>. {f'{b}\'s sales this month: <a href="/{deal}">{b} coupon code and sale prices</a>.' if deal else ''}{f" Other {b} models: {others}." if others else ""}</p>
+{HOW_WE_CHECK}
+{DISCLOSURE}
+"""
+    title = f"{bm_} Coupon Code {month}: {c['code']}, {code_off(c).title()} ({money(p0['price'])} → {money(after0)}), Tested in {brand}'s US Cart"
+    desc = (f"{bm_} promo code for {month}: {c['code']} takes {code_off(c)} at {brand}'s US store; the {what} is {money(p0['price'])}, {money(after0)} after the code"
+            + (f", with the after-code price of {kits} {model} kits and bundles" if kits else "") + f". Last passing cart test {date0}.")
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+          "author": {"@type": "Organization", "name": SITE["brand"]}, "publisher": {"@type": "Organization", "name": SITE["brand"]},
+          "dateModified": max(o[4] for o in coded), "url": SITE["url"] + model_coupon_path(base),
+          "about": {"@type": "Offer", "name": f"{c['code']}: {c['terms']}", "seller": {"@type": "Organization", "name": brand},
+                    "itemOffered": {"@type": "Product", "name": bm_}, "validThrough": c.get("expires")}}
     return title, html.escape(desc, quote=True), body, ld
 
 
@@ -3681,7 +3789,7 @@ def bfcm_brand_deal_page(spec):
 <h2>{html.escape(spec['table_head'])}</h2>
 <p class="small">Each price is what the cart charged for one unit on the test date, before tax and shipping. Where a code beat the store's own discount the row names the code; where it didn't, the row says to pay the store's price with no code, even though our code is listed elsewhere on this site.</p>
 {bfbp_table(rows, brand_col=len(brands) > 1)}
-{spec.get('sections_html', '')}
+{spec.get('sections_html', '')}{model_coupon_links(brands[0]) if len(brands) == 1 else ''}
 <h2>{"Sale dates" if bf_over() else "Black Friday and Cyber Monday 2026 dates"}</h2>
 {bf_calendar(brands)}
 {bf_how()}
@@ -3762,6 +3870,8 @@ def main():
             pages[compare_path(c)] = compare_page(c)
     for b in sorted({p["brand"] for p in PRODUCTS}):
         pages[codes_path(b)] = brand_codes_page(b)
+    for b, base in model_coupon_bases():   # DLC-434: one coupon page per station
+        pages[model_coupon_path(base)] = model_coupon_page(b, base)
     pages["/black-friday-deals/"] = bfcm_hub()
     pages["/cyber-monday-deals/"] = bfcm_hub(cyber=True)
     for g in BFCM["groups"]:
