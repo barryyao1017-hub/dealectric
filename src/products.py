@@ -9993,6 +9993,23 @@ PRODUCTS = [
  "fit": 'Two laptops at once, or one laptop that needs more than 67 W.',
  "caveats": ['No surge protection, per Anker.', 'Only 2 AC outlets.', 'Sold out on anker.com on 2026-12-08. In stock on Amazon, sold by AnkerDirect.']},
 
+{"slug": 'wyze-window-bird-cam-amazon',
+ "brand": 'Wyze',
+ "program": 'amazon:us',
+ "asin": 'B0HPP5SGTQ',
+ "category": 'bird-feeder-camera',
+ "name": 'Wyze Window Bird Cam (Amazon: WYZE Window Bird Feeder with Camera & Strong Suction Cups), 1080p, 4–8 in macro focus',
+ "model": 'Window Bird Cam',
+ "url": 'https://www.amazon.com/dp/B0HPP5SGTQ',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Near focus', '4–8 in (10–20 cm)'), ('Video', '1080p (1920 × 1080), up to 30 fps'), ('Field of view', '147° diagonal, 124° horizontal, 66.8° vertical'), ('Aperture', 'F1.6'), ('Local storage', 'Continuous recording to microSD up to 512 GB (card sold separately)'), ('Power', '5 V DC 1 A, 9.8 ft (3 m) USB-A to USB-C cable'), ('Mounting', 'Camera sticks to the inside of the window glass; feeder held outside by four twist-lock suction cups'), ('Wi-Fi', '2.4 GHz only')],
+ "warranty": "Wyze gives 1 year from purchase at an authorized retailer. Wyze's list authorizes Amazon.com orders sold by Wyze Labs, but this listing is sold by Amazon.com. Amazon says to request the manufacturer's warranty through its customer service.",
+ "returns": 'Amazon (seller): free refund or replacement until Jan 31, 2027 for orders placed Nov 1–Dec 31, 2026; otherwise 30 days after delivery. Wyze accepts returns only on Wyze Store orders.',
+ "summary": 'A Wyze camera made for a window feeder. Its lens is tuned to focus 4–8 inches away, so birds on the tray stay sharp, and it records to microSD with no plan.',
+ "fit": 'Best if you have a clear window near where birds feed and an outlet indoors, and you want sharp close-ups without adding a lens.',
+ "caveats": ['Indoor only: the camera mounts on the inside of a window pane, ideally one without a screen', 'Bird Watch species ID is a paid plan after the included 3-month trial; free bird alerts have a 5-minute cooldown', '2.4 GHz Wi-Fi only', 'microSD card sold separately']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
