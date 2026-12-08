@@ -10292,6 +10292,23 @@ PRODUCTS = [
  "fit": "For buyers who want the setup that the iPhone 17's 30-minute wireless figures come from.",
  "caveats": ['Reaching 25 W needs a 30 W or higher USB-C adapter, which is sold separately', 'No cooling fan', 'Only charges the phone (not a 3-in-1)']},
 
+{"slug": 'goal-zero-yeti-1500-lifepo4-amazon',
+ "brand": 'Goal Zero',
+ "program": 'amazon:us',
+ "asin": 'B0GMKKGQCY',
+ "category": 'power-station',
+ "name": 'Goal Zero Yeti 1500 Portable Power Station, 1,505 Wh LiFePO4, 2,000 W',
+ "model": 'Yeti 1500 (LiFePO4)',
+ "url": 'https://www.amazon.com/dp/B0GMKKGQCY',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Capacity', '1,505.28 Wh (51.2 V, 29.4 Ah)'), ('Battery', 'LiFePO4, 4,000 cycles to 80% at 25 °C'), ('AC output', '2,000 W continuous, 3,600 W surge'), ('Weight', '52.75 lb (23.93 kg)'), ('Measured usable AC energy', '1,320 Wh (OutdoorGearLab, 2026)')],
+ "warranty": 'Goal Zero manufacturer warranty (terms on goalzero.com)',
+ "returns": "Amazon's return policy for this listing",
+ "summary": 'The 1,500 Wh-class station with the highest named measurement on sale new: OutdoorGearLab measured 1,320 Wh of AC output from its 1,505 Wh battery.',
+ "fit": 'Shoppers who need the most usable AC energy from a single station of about 1,500 Wh, such as for a fridge and lights during an outage.',
+ "caveats": ['OutdoorGearLab does not state the load it used for the 1,320 Wh figure.', "At 52.75 lb it is heavier than ALLPOWERS's 1,500 Wh units.", 'This listing is the LiFePO4 Yeti 1500, not the older Yeti 1500X.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
