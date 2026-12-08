@@ -1,0 +1,1381 @@
+{
+ "cluster": "usb-c-charger",
+ "summary": "Shoppers pick a USB-C charger by the device it has to fast charge: 20/40/60 W with AVS for iPhones, PPS at 20 V/3 A for a Galaxy S26 Ultra, 60 W for an iPad Pro M5, 70 W for a MacBook Air, 96-100 W for a 14-inch MacBook Pro and 140 W for the 16-inch. After that come how much power the laptop port keeps when a second device is plugged in, then price. ChatGPT asks for the device and the laptop's wattage in 5 of 6 chats, and Google completes 'best usb c charger for' with iphone, laptop, samsung, ipad, macbook air and macbook pro. Since 2026-11-27 UGREEN has listed a 100 W charger with a retractable cable, display and AVS on Amazon, AOHi sells a new 170 W display charger that gives two laptops 100 W each, Anker's Prime 67W (Android Authority's best overall) shows sold out at anker.com, and post-Black-Friday prices moved: the Nexode Air 65W is $23.99, the Anker Nano Charger Neo is $19.99 only for Prime members ($25.99 regular), and UGREEN's 100W retractable rose to $59.99.",
+ "axes": [
+  {
+   "id": "watts",
+   "label": "Most watts one port gives one device",
+   "kind": "number",
+   "unit": "W",
+   "rank": 1,
+   "why": "Apple states fast-charge thresholds per device in watts (iPhone, iPad Pro, Mac). ChatGPT splits its picks at 30/45/65/100 W and asks for the laptop's wattage in 5 of 6 chats. Android Authority (Robert Triggs) ranks on single-port maximums first.",
+   "sources": [
+    "https://support.apple.com/en-us/102574",
+    "https://support.apple.com/en-us/102378",
+    "https://support.apple.com/en-us/125066",
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ],
+   "breakpoints": [
+    {
+     "value": "20",
+     "why": "Apple (page dated 2026-10-22, read 2026-12-01): iPhone 17e and iPhone Air reach 50% in around 30 minutes with a 20 W adapter or higher.",
+     "source": "https://support.apple.com/en-us/102574"
+    },
+    {
+     "value": "40",
+     "why": "Apple: iPhone 17, 17 Pro and 17 Pro Max reach 50% in around 20 minutes with a 40 W adapter or higher.",
+     "source": "https://support.apple.com/en-us/102574"
+    },
+    {
+     "value": "60",
+     "why": "Apple: iPhone 18 Pro/Pro Max reach 50% in around 15 minutes only with a 60 W-capable adapter that uses AVS and supports USB-PD 3.2. Apple (page dated 2026-07-29): iPad Pro (M5) needs a USB-C compliant 60 W or higher adapter for 50% in around 30 minutes. Android Authority: the Galaxy S26 Ultra's 60 W needs 20 V/3 A over PPS.",
+     "source": "https://support.apple.com/en-us/125066"
+    },
+    {
+     "value": "65",
+     "why": "The tier ChatGPT gives for one charger covering a phone, a tablet and a thin laptop. It is also the most common rating at the top of the budget single-port class (Nexode Air 65W, Anker Nano Charger Neo).",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+usb+c+charger+for+"
+    },
+    {
+     "value": "70",
+     "why": "Apple: MacBook Air (2022 or later) fast charges with its 70, 96 or 140 W adapters; the 67 W adapter counts only for 13.6-inch models.",
+     "source": "https://support.apple.com/en-us/102378"
+    },
+    {
+     "value": "96",
+     "why": "Apple: the 14-inch MacBook Pro fast charges only with its 96 W or 140 W adapters, so 100 W-class chargers are the first third-party tier that qualifies.",
+     "source": "https://support.apple.com/en-us/102378"
+    },
+    {
+     "value": "140",
+     "why": "Apple: the 16-inch MacBook Pro fast charges only with the 140 W adapter. USB-IF: PD 3.1's 28 V fixed voltage is what allows 140 W.",
+     "source": "https://support.apple.com/en-us/102378"
+    },
+    {
+     "value": "240",
+     "why": "USB-IF: the 48 V fixed voltage allows 240 W, the top of USB PD.",
+     "source": "https://www.usb.org/usb-charger-pd"
+    }
+   ]
+  },
+  {
+   "id": "protocol",
+   "label": "Whether the charger speaks the mode the phone needs for top speed (AVS, PPS)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 2,
+   "why": "Apple makes AVS a condition for the iPhone 18 Pro's 15-minute tier. Android Authority (Robert Triggs, 2026-04-06) says the S26 Ultra needs PPS at 20 V/3 A from one port. ChatGPT tells shoppers to check PPS in 3 of 6 chats.",
+   "sources": [
+    "https://support.apple.com/en-us/102574",
+    "https://www.androidauthority.com/galaxy-s26-ultra-60w-tested-3653581/"
+   ],
+   "breakpoints": [
+    {
+     "value": "AVS at 60 W",
+     "why": "Apple: a third-party adapter must be 60 W-capable, use AVS and support USB-PD 3.2 (Apple's footnote says 'PD 3.1 or better with AVS'). 9to5Mac (Michael Burkhardt) credits only Apple's 40W Dynamic adapter with AVS among its picks.",
+     "source": "https://support.apple.com/en-us/102574"
+    },
+    {
+     "value": "PPS 20 V / 3 A",
+     "why": "Android Authority measured 42 minutes to full on Samsung's 60 W adapter. It needs a PD 3.1 charger with PPS and 20 V/3 A from one port, and says third-party chargers often don't state the 20 V mode.",
+     "source": "https://www.androidauthority.com/galaxy-s26-ultra-60w-tested-3653581/"
+    },
+    {
+     "value": "PD 3.1 28 V",
+     "why": "USB-IF: the 28 V fixed voltage is what delivers 140 W; PD 3.0 tops out at 100 W.",
+     "source": "https://www.usb.org/usb-charger-pd"
+    }
+   ]
+  },
+  {
+   "id": "split",
+   "label": "Watts the laptop port keeps when a second device is plugged in",
+   "kind": "number",
+   "unit": "W",
+   "rank": 3,
+   "why": "Android Authority measures and publishes splits (Anker Prime 67W 40/20 W, Prime 100W 65/35 W). ChatGPT names a split for every multiport pick and asks whether laptop and phone charge together in 2 of 6 chats.",
+   "sources": [
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ],
+   "breakpoints": [
+    {
+     "value": "45",
+     "why": "65-67 W chargers drop the laptop port to about 40-45 W with a second device. Android Authority measured 40 W + 20 W on the Anker Prime 67W, and 45/12/10 W with three devices.",
+     "source": "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+    },
+    {
+     "value": "65",
+     "why": "100 W chargers keep a 65 W laptop at full speed with a phone attached. Android Authority measured 65/35 W on the Anker Prime 100W.",
+     "source": "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+    },
+    {
+     "value": "100",
+     "why": "Two 100 W laptops at once needs two ports at the pre-PD 3.1 ceiling of 100 W each.",
+     "source": "https://www.usb.org/usb-charger-pd"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "Price today",
+   "kind": "price",
+   "unit": "$",
+   "rank": 4,
+   "why": "ChatGPT ties every pick to a price ($12.99-$69.99) and calls picks 'value' or 'save money'. Android Authority has a best-value pick (Anker Nano 3 30W, $22.99 MSRP).",
+   "sources": [
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ],
+   "breakpoints": [
+    {
+     "value": "20",
+     "why": "Engadget describes its phone-only pick (Anker Nano 30W) as under $20 (earlier map, read 2026-11-27).",
+     "source": "https://www.engadget.com/best-fast-chargers-140011033.html"
+    },
+    {
+     "value": "35",
+     "why": "9to5Mac (2026-09-12) lists Apple's 40W Dynamic Power Adapter with 60W Max at $34.99 on Amazon. It is the AVS reference a third-party iPhone 18 Pro charger is weighed against.",
+     "source": "https://9to5mac.com/2026/09/12/best-fast-chargers-for-iphone-18-pro/"
+    },
+    {
+     "value": "60",
+     "why": "Android Authority lists $59.99 MSRP for its best overall (Anker Prime 67W) and travel (Baseus Enercore CJ11) picks. Anker's Prime 100W sells at $59.99 at anker.com today.",
+     "source": "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+    }
+   ]
+  },
+  {
+   "id": "cable",
+   "label": "Built-in retractable USB-C cable, and the watts it carries",
+   "kind": "feature",
+   "unit": "W",
+   "rank": 5,
+   "why": "Android Authority's travel pick (Baseus Enercore CJ11 67W) is chosen for its retractable cable. New retractable models keep arriving: Twelve South Cablesnap (9to5Mac, 2026-11-06) and UGREEN X585 (Notebookcheck, 2026-11-28).",
+   "sources": [
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/",
+    "https://www.notebookcheck.net/New-Ugreen-100W-AVS-charger-with-display-and-retractable-cable-appears.1462083.0.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "60 W through the cable",
+     "why": "A 3 A cable carries at most 60 W (20 V × 3 A). ESR's Xtend and UGREEN's 65W retractable model are rated 60 W through the cable. UGREEN's 100W retractable and the new X585 are rated 100 W through it, and the Nexode Pro 160W retractable 140 W.",
+     "source": "https://www.notebookcheck.net/New-Ugreen-100W-AVS-charger-with-display-and-retractable-cable-appears.1462083.0.html"
+    }
+   ]
+  },
+  {
+   "id": "display",
+   "label": "Screen that shows the watts each port is giving",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "9to5Mac picks the Anker Nano 45W partly because it shows charging speed. Makers now put displays on 45 W to 170 W models (Anker A121D, UGREEN Nexode Pro 45W, AOHi The Future 170W, UGREEN X585).",
+   "sources": [
+    "https://9to5mac.com/2026/09/12/best-fast-chargers-for-iphone-18-pro/",
+    "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "plugs",
+   "label": "Swappable US, UK and EU plugs in the box",
+   "kind": "feature",
+   "unit": "",
+   "rank": 7,
+   "why": "ChatGPT never asked about plugs and assumed a US plug in 5 of 6 chats, so this matters only to travellers.",
+   "sources": [
+    "https://9to5mac.com/2026/11/06/twelve-south-retractable-usb-c-charger/"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "ports",
+   "label": "Number of USB-C ports",
+   "kind": "number",
+   "unit": "ports",
+   "rank": 8,
+   "why": "ChatGPT gives one USB-C for phone-only picks and at least two USB-C for laptop-plus-phone picks. Android Authority ranks on port count and how power is shared.",
+   "sources": [
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ],
+   "breakpoints": [
+    {
+     "value": "2",
+     "why": "Two USB-C ports is the minimum for a laptop and a phone on USB-C cables at once. Google completes 'best usb c charger for laptop and phone'.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+usb+c+charger+for+"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "label": "Size and weight for a bag",
+   "kind": "fit",
+   "unit": "g",
+   "rank": 9,
+   "why": "Android Authority lists weight for each pick (Anker Prime 67W 161 g, Nano 3 30W 74 g). Google completes 'best compact 100w usb c charger'.",
+   "sources": [
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+100w+usb+c+charger"
+   ],
+   "breakpoints": []
+  }
+ ],
+ "rules": "Researchers on this cluster should read 'watts' as the most one port gives one device, not the total printed on the box. A 3-port '100 W' charger may give the laptop 65 W once a phone is plugged in, so split figures count only from a tester (Android Authority) or the maker's port table. Above 60 W, a port needs a 5 A e-marked cable: 65 W is 20 V × 3.25 A, 70 W is 20 V × 3.5 A, so a 3 A cable holds them to 60 W. AVS and PPS are different. Apple's iPhone 18 Pro 60 W tier needs AVS. The Galaxy S26 Ultra needs PPS reaching 20 V/3 A, and a PPS range that stops at 11 V or 21 V × 2 A does not qualify. Take AVS/PPS ranges from a PDO read (Charge-Test, techtest.org, USB Connection Information), not marketing copy. UGREEN's Nexode Air 65W has AVS only on Charge-Test's 'Version 3' unit. Apple's 67 W adapter fast charges only 13.6-inch MacBook Airs, and Apple lists only its own adapters. Amazon deal prices can be Prime-only (Anker Neo $19.99 Prime, $25.99 regular). UGREEN's store menu shows stale prices, so quote the product .js.",
+ "field": [
+  {
+   "product": "UGREEN Nexode Air 65W (single USB-C, foldable)",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-air-65w-gan-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/products/nexode-air-usb-c-charger-65w-gan-foldable-plug",
+   "price": "$23.99 (Space Gray; Orange/White $25.99, Starlight Blue $29.99, Burgundy $39.99)",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "65 W (20 V/3.25 A)",
+    "protocol": "AVS 9-20 V 3 A on Version 3 units; PPS 5-21 V 3.25 A",
+    "ports": "1"
+   },
+   "tested_by": [
+    "Notebookcheck (Daniel Schmidt): 65 W spec table and efficiency, https://www.notebookcheck.net/Compact-powerful-and-efficient-Ugreen-Nexode-Air-65W-USB-C-GaN-charger-review.1343228.0.html"
+   ]
+  },
+  {
+   "product": "UGREEN Nexode Air 45W",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-air-45w-gan-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$15.19",
+   "price_read": "2026-11-30",
+   "figures": {
+    "watts": "45 W (20 V/2.25 A)",
+    "protocol": "PPS 5-11 V 4.5 A",
+    "ports": "1"
+   },
+   "tested_by": [
+    "smartzone.de: PDO table and sustained 40 W after 30 min (record)"
+   ]
+  },
+  {
+   "product": "Anker Nano Charger Neo (A120M)",
+   "brand": "Anker",
+   "ours": "anker-nano-charger-neo-a120m",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0H7C7BH83",
+   "price": "$25.99 regular; $19.99 Prime members only",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "65 W on a 5 A cable, 60 W on 3 A",
+    "protocol": "AVS 9-15 V 4.3 A / 15-20 V 3.25 A (box label); PPS 5-11 V",
+    "ports": "1"
+   },
+   "tested_by": [
+    "USB Connection Information: PDO read (record)"
+   ]
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max (A3351)",
+   "brand": "Apple",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.apple.com/shop/product/MGKN4AM/A/40w-dynamic-power-adapter-with-60w-max",
+   "price": "",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "60 W max",
+    "protocol": "AVS (9to5Mac)",
+    "ports": "1"
+   },
+   "tested_by": [
+    "9to5Mac (Michael Burkhardt): AVS, 50% in about 15 min on iPhone 18 Pro, $34.99 on Amazon 2026-09-12, https://9to5mac.com/2026/09/12/best-fast-chargers-for-iphone-18-pro/"
+   ]
+  },
+  {
+   "product": "Samsung 60W Power Adapter",
+   "brand": "Samsung",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.androidauthority.com/galaxy-s26-ultra-60w-tested-3653581/",
+   "price": "",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "60 W",
+    "protocol": "PPS 20 V/3 A"
+   },
+   "tested_by": [
+    "Android Authority (Robert Triggs): S26 Ultra 0-100% in 42 min, 85% at 30 min, https://www.androidauthority.com/galaxy-s26-ultra-60w-tested-3653581/"
+   ]
+  },
+  {
+   "product": "ESR Xtend 45W Retractable Charger (2D001)",
+   "brand": "ESR",
+   "ours": "esr-xtend-45w-retractable-charger",
+   "link": "program",
+   "url": "https://www.esrtech.com/products/black-45w-avs-gan-retractable-travel-charger-us-plug-xtend",
+   "price": "$42.99 (Burgundy $47.99)",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "45 W rated, 60 W to one device with PD 3.2 AVS",
+    "cable": "retractable 3.1 ft",
+    "protocol": "AVS, PPS",
+    "ports": "cable + 1 USB-C"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W 3-port display charger",
+   "brand": "Baseus",
+   "ours": "baseus-picogo-pro-ah22-100w-3-port-display-charger",
+   "link": "program",
+   "url": "https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w",
+   "price": "$59.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "100 W from any USB-C alone",
+    "protocol": "PD 3.2 AVS 9-20 V; PPS 5-20 V 5 A",
+    "display": "yes",
+    "ports": "3 USB-C"
+   },
+   "tested_by": [
+    "techtest.org and Smartzone: port tables and PDOs (record)"
+   ]
+  },
+  {
+   "product": "Anker Prime Charger 100W 3-port (A2688)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.anker.com/products/a2688-anker-prime-charger-100w-3-ports-gan",
+   "price": "$59.99 (compare $69.99)",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "100 W",
+    "split": "65 W + 35 W; 45/30/12 W"
+   },
+   "tested_by": [
+    "Android Authority (Robert Triggs): 100 W single port, 65/35 W, 93% efficiency, https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ]
+  },
+  {
+   "product": "UGREEN Nexode 100W 4-port (3C+1A)",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-100w-4-port-gan-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$54.99 (with 2 cables $50.33)",
+   "price_read": "2026-11-30",
+   "figures": {
+    "watts": "100 W",
+    "split": "65 W + 30 W (maker table via Mighty Gadget)",
+    "ports": "3 USB-C + 1 USB-A"
+   },
+   "tested_by": [
+    "Mighty Gadget: maker's split table (record)"
+   ]
+  },
+  {
+   "product": "UGREEN Nexode 100W with retractable cable",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-100w-retractable-cable-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/products/ugreen-100w-retractable-gan-charger",
+   "price": "$59.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "100 W",
+    "cable": "100 W, 2.5 ft",
+    "split": "cable 65 W + C1 30 W"
+   },
+   "tested_by": [
+    "Hi-Tech Century: two-device split (record)"
+   ]
+  },
+  {
+   "product": "UGREEN 100W 3-port charger with retractable cable and display (X585)",
+   "brand": "UGREEN",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GQHJGW1Y",
+   "price": "$99.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "100 W",
+    "cable": "100 W, 2.69 ft",
+    "protocol": "AVS (Notebookcheck)",
+    "display": "yes: watts, protocol, temperature",
+    "split": "100 W or 92.5 W with two devices, 90 W with three"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "UGREEN Nexode Pro 160W with retractable cable",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-pro-160w-retractable-cable-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/products/ugreen-160w-retractable-charger",
+   "price": "$149.99 at UGREEN; $99.99 on Amazon (B0GLXGZWMY)",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "140 W",
+    "cable": "140 W, 70 cm",
+    "display": "yes"
+   },
+   "tested_by": [
+    "Notebookcheck and PCWorld: port ratings (record)"
+   ]
+  },
+  {
+   "product": "Anker Prime Charger 160W 3-port (A2687)",
+   "brand": "Anker",
+   "ours": "anker-prime-160w-3-port-a2687",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F9NK4M7Q",
+   "price": "$115.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "140 W from each USB-C alone",
+    "display": "yes, with Bluetooth app",
+    "ports": "3 USB-C",
+    "size": "220 g"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "UGREEN Nexode Pro 160W 5-port",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-pro-160w-5-port",
+   "link": "program",
+   "url": "https://us.ugreen.com/products/ugreen-nexode-pro-160w-usb-c-charger",
+   "price": "$89.99 (link price $56.99 with code UL65636, cart test 2026-11-30)",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "140 W on C1 and C2",
+    "display": "yes",
+    "size": "about 360 g"
+   },
+   "tested_by": [
+    "Notebookcheck: weight and size (record)"
+   ]
+  },
+  {
+   "product": "UGREEN Nexode 200W 4-port",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-200w-4-port-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$67.99",
+   "price_read": "2026-11-30",
+   "figures": {
+    "watts": "140 W one port",
+    "split": "100 W + 100 W"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AOHi The Future AI PD3.2 170W 3-port LED display charger (AOC-C024)",
+   "brand": "AOHi",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger",
+   "price": "$99.99 (compare $139.99); Cyber Monday 15% code shown",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "140 W on each USB-C",
+    "split": "100 W + 100 W in Turbo Mode",
+    "protocol": "PD 3.2 AVS up to 60 W; PPS 5-21 V 5 A",
+    "display": "TFT showing each port's output",
+    "size": "337 g, 45 × 38 × 75 mm"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AOHi The Youth 140W 3-port",
+   "brand": "AOHi",
+   "ours": "aohi-the-youth-140w-pd3-1-3-port-charger",
+   "link": "program",
+   "url": "https://www.iaohi.com/products/aohi-140w-pd3-1-gan-3-port-fast-charger-the-youth",
+   "price": "from $59.99 (link price $48.00 with code 20AUTUMN, cart test 2026-11-30)",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "140 W (28 V/5 A)",
+    "split": "65 W + 65 W"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker Nano Charger 70W 3-port (A121A)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F8VP3WBG",
+   "price": "$39.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "70 W"
+   },
+   "tested_by": [
+    "9to5Mac (Michael Burkhardt): powers a MacBook Air or base 14-inch MacBook Pro, https://9to5mac.com/2026/09/12/best-fast-chargers-for-iphone-18-pro/"
+   ]
+  },
+  {
+   "product": "Baseus EnerFill FE22 GaN6 70W (2C+1A)",
+   "brand": "Baseus",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.baseus.com/products/enerfill-fe22-gan-fast-charger-2c-u-70w",
+   "price": "$39.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "70 W from one USB-C (20 V/3.5 A)",
+    "ports": "2 USB-C + 1 USB-A"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "UGREEN Nexode 500W 6-port desktop",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-500w-6-port-desktop-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/products/ugreen-500w-usbc-desktop-charger",
+   "price": "$249.99 (link price $199.99 with code UL55549, cart test 2026-11-30)",
+   "price_read": "2026-11-30",
+   "figures": {
+    "watts": "240 W on C1",
+    "split": "four further 100 W USB-C ports"
+   },
+   "tested_by": [
+    "Android Authority: 240 W top port, 100 W ports share circuitry, https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ]
+  },
+  {
+   "product": "Anker Prime 67W 3-port (A2669)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.anker.com/products/a2669-3-port-wall-charger",
+   "price": "sold out at anker.com",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "65 W measured",
+    "split": "40 W + 20 W"
+   },
+   "tested_by": [
+    "Android Authority (Robert Triggs): best overall, 93% efficiency, 161 g, https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ]
+  },
+  {
+   "product": "UGREEN Nexode 65W travel charger with US/UK/EU plugs",
+   "brand": "UGREEN",
+   "ours": "ugreen-nexode-65w-travel-charger-us-uk-eu",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$42.99 (link price $30.99 with code UL90409)",
+   "price_read": "2026-11-30",
+   "figures": {
+    "watts": "65 W",
+    "plugs": "US, UK, EU heads"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Twelve South Cablesnap 65W",
+   "brand": "Twelve South",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://9to5mac.com/2026/11/06/twelve-south-retractable-usb-c-charger/",
+   "price": "$49.99",
+   "price_read": "2026-11-06",
+   "figures": {
+    "watts": "65 W shared",
+    "cable": "retractable 29 in",
+    "plugs": "UK and EU adapters included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Baseus PicoGo GaN 45W",
+   "brand": "Baseus",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.baseus.com/products/picogo-gan-usb-c-charger-45w",
+   "price": "from $12.99",
+   "price_read": "2026-12-01",
+   "figures": {
+    "watts": "45 W"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "iphone-18-pro-60w-avs",
+   "ptype": "finder",
+   "question": "Which USB-C chargers fast charge an iPhone 18 Pro at the full 60 W (the ones with AVS)?",
+   "axes": {
+    "watts": "60",
+    "protocol": "AVS at 60 W"
+   },
+   "why": "Apple: the iPhone 18 Pro reaches 50% in around 15 minutes only with a 60 W-capable adapter that uses AVS and USB-PD 3.2. A plain 60 W or 96/140 W charger without AVS does not qualify.",
+   "sources": [
+    "https://support.apple.com/en-us/102574"
+   ],
+   "asked": "Google completes 'which charger for iphone 18 pro', 'which charger is best for iphone 18 pro max' and 'best usb c charger for iphone 18' (read 2026-12-01).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anker Nano Charger Neo (A120M)",
+     "why": "AVS 9-15 V 4.3 A / 15-20 V 3.25 A on the box label; $25.99, or $19.99 for Prime members"
+    },
+    {
+     "product": "UGREEN Nexode Air 65W",
+     "why": "AVS 9-20 V 3 A on Charge-Test's Version 3 unit; $23.99 to $39.99 depending on colour"
+    },
+    {
+     "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+     "why": "the adapter Apple tests with; 9to5Mac credits it with AVS"
+    }
+   ],
+   "ours": [
+    "anker-nano-charger-neo-a120m",
+    "ugreen-nexode-air-65w-gan-charger",
+    "esr-xtend-45w-retractable-charger",
+    "baseus-picogo-pro-ah22-100w-3-port-display-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "usb-c-chargers-avs-iphone-18-pro-60w-fast-charge",
+   "notes": "The page's prices are now stale. The Nexode Air 65W is $23.99 (Space Gray) at UGREEN today, not $39.99, and the Neo's $19.99 on Amazon is Prime-only ($25.99 regular). The Nexode Air's AVS is confirmed only on Charge-Test's Version 3 unit (Version 1 has none), and a buyer can't choose the version. New AVS rivals: UGREEN X585 100W ($99.99 Amazon) and AOHi The Future 170W (AVS up to 60 W, $99.99).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "usb-c-chargers-avs-iphone-18-pro-60w-fast-charge",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "galaxy-s26-ultra-60w-pps",
+   "ptype": "finder",
+   "question": "Which USB-C chargers charge a Galaxy S26 Ultra at its full 60 W?",
+   "axes": {
+    "watts": "60",
+    "protocol": "PPS 20 V / 3 A"
+   },
+   "why": "Android Authority (Robert Triggs) says the S26 Ultra needs a PD 3.1 charger with PPS and 20 V/3 A from one port. On Samsung's 60 W adapter it measured 42 minutes to full.",
+   "sources": [
+    "https://www.androidauthority.com/galaxy-s26-ultra-60w-tested-3653581/"
+   ],
+   "asked": "Google completes 'best usb c charger for samsung', 'best usb c fast charger for samsung' and 'best usb c charger for samsung s25 ultra'. ChatGPT tells shoppers to check the PPS profile for a Samsung phone in 3 of 6 chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Samsung 60W Power Adapter",
+     "why": "the adapter Android Authority measured at 42 min to full"
+    },
+    {
+     "product": "UGREEN Nexode Air 65W",
+     "why": "PPS 5-21 V at up to 3.25 A (Charge-Test), from $23.99"
+    },
+    {
+     "product": "Baseus PicoGo Pro AH22",
+     "why": "PPS 5-20 V at up to 5 A on each USB-C (techtest.org), $59.99"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-air-65w-gan-charger",
+    "baseus-picogo-pro-ah22-100w-3-port-display-charger"
+   ],
+   "ours_rank": 2,
+   "covered_by": "usb-c-chargers-galaxy-s26-ultra-full-60w",
+   "notes": "The Anker Nano Charger Neo's PPS stops at 11 V, so it does not qualify despite 65 W. The Baseus FE22 70W page names the Galaxy S25 Ultra but publishes no PPS range. AOHi The Future 170W lists PPS 5-21 V 5 A (store page, $99.99). Samsung 60W adapter price today unread.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "usb-c-chargers-galaxy-s26-ultra-full-60w",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ipad-pro-m5-60w",
+   "ptype": "numbered",
+   "question": "Best USB-C charger to fast charge an iPad Pro M5 (60 W or more)",
+   "axes": {
+    "watts": "60"
+   },
+   "why": "Apple (page dated 2026-07-29): iPad Pro (M5) reaches 50% in around 30 minutes only with a USB-C compliant 60 W or higher adapter. Apple tested with its 40W Dynamic (60W Max) and 70 W adapters, and names no AVS requirement for the iPad.",
+   "sources": [
+    "https://support.apple.com/en-us/125066"
+   ],
+   "asked": "Google completes 'best usb c charger for ipad', 'best usb c charger for ipad pro', 'best usb c fast charger for ipad' and 'can i use any usb c charger for my ipad' (read 2026-12-01).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN Nexode Air 65W",
+     "why": "65 W from one port (20 V/3.25 A), $23.99"
+    },
+    {
+     "product": "Anker Nano Charger Neo (A120M)",
+     "why": "65 W on a 5 A cable, 60 W on a 3 A cable; $25.99 ($19.99 Prime)"
+    },
+    {
+     "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+     "why": "one of the two adapters Apple tested the iPad Pro M5 with"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-air-65w-gan-charger",
+    "anker-nano-charger-neo-a120m"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Numbered pages draw the most visits in this cluster (1.5 a page vs 0 for bestfor). The 60 W threshold applies only to iPad Pro M5. Apple's support page gives no figure for iPad Air, so leave Air out unless a source turns up. Researchers should check whether a 65 W single-port charger at 20 V/3 A really triggers fast charge on the iPad; no tester was found for that.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-01",
+   "gate": {
+    "date": "2026-12-01",
+    "passed": true,
+    "ours": "ugreen-nexode-air-65w-gan-charger, anker-nano-charger-neo-a120m",
+    "demand": 0.0,
+    "value": 0.34,
+    "prior": 1.94,
+    "score": 0.33
+   },
+   "status": "built",
+   "run": "2026-12-01-pf-01",
+   "page": "best-usb-c-charger-ipad-pro-m5-60w"
+  },
+  {
+   "id": "laptop-and-phone-65w-split",
+   "ptype": "numbered",
+   "question": "Best USB-C charger for a laptop and phone at the same time that still gives the laptop 65 W",
+   "axes": {
+    "split": "65",
+    "ports": "2"
+   },
+   "why": "65-67 W chargers drop the laptop to 40-45 W once a phone is plugged in. Android Authority measured 65/35 W on a 100 W model, which keeps a 65 W laptop at full speed.",
+   "sources": [
+    "https://www.androidauthority.com/i-tested-over-30-usb-c-wall-chargers-3496950/"
+   ],
+   "asked": "ChatGPT asks about charging a laptop and phone together and splits picks by 40+20, 45+20, 65+30 and 65+35 W. Google completes 'best usb c charger for laptop and phone'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anker Prime Charger 100W (A2688)",
+     "why": "65 W + 35 W measured by Android Authority; $59.99"
+    },
+    {
+     "product": "UGREEN Nexode 100W 4-port",
+     "why": "65 W + 30 W (maker's table); $54.99, $50.33 with two cables"
+    },
+    {
+     "product": "UGREEN Nexode 100W with retractable cable",
+     "why": "cable 65 W + C1 30 W (Hi-Tech Century); $59.99"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-100w-4-port-gan-charger",
+    "ugreen-nexode-100w-charger-100w-cable-2-pack-bundle",
+    "ugreen-nexode-100w-retractable-cable-charger"
+   ],
+   "ours_rank": 2,
+   "covered_by": "usb-c-charger-for-laptop-and-phone-that-keeps-65w",
+   "notes": "The UGREEN 100W retractable rose from $49.99 (11-30) to $59.99 today. Anker's Prime 100W is $59.99 at anker.com. Our earlier research says the Nexode 100W 4-port drops C1 to 45 W with a third device.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "usb-c-charger-for-laptop-and-phone-that-keeps-65w",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "macbook-air-70w",
+   "ptype": "numbered",
+   "question": "Best USB-C charger that fast charges a MacBook Air (70 W or more)",
+   "axes": {
+    "watts": "70"
+   },
+   "why": "Apple lists its 70, 96 and 140 W adapters for MacBook Air fast charging. The 67 W adapter counts only for 13.6-inch models, so 70 W is the line for a 15-inch Air.",
+   "sources": [
+    "https://support.apple.com/en-us/102378"
+   ],
+   "asked": "Google completes 'best usb c charger for macbook air' (read 2026-12-01).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anker Nano Charger 70W (A121A)",
+     "why": "70 W, $39.99 on Amazon and anker.com"
+    },
+    {
+     "product": "Baseus EnerFill FE22 70W",
+     "why": "70 W from one USB-C, 2C+1A, $39.99 at baseus.com"
+    },
+    {
+     "product": "AOHi The Youth 140W",
+     "why": "140 W one port, 65 + 65 W; $48.00 through our link"
+    }
+   ],
+   "ours": [
+    "https://www.baseus.com/products/enerfill-fe22-gan-fast-charger-2c-u-70w",
+    "aohi-the-youth-140w-pd3-1-3-port-charger"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "70 W is 20 V × 3.5 A, so these need a 5 A e-marked cable. On a 3 A cable they give 60 W, below the line. The Baseus FE22 page states 230 V input and no split, AVS or PPS figures; confirm the US input range before linking it. Apple names only its own adapters, and no tester has shown a third-party 70 W charger triggering fast charge. Not built yet.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-01",
+    "passed": true,
+    "ours": "https://www.baseus.com/products/enerfill-fe22-gan-fast-charger-2c-u-70w, aohi-the-youth-140w-pd3-1-3-port-charger",
+    "demand": 0.0,
+    "value": 0.52,
+    "prior": 1.94,
+    "score": 0.404
+   },
+   "status": "built",
+   "run": "2026-12-01-pf-01",
+   "page": "best-usb-c-charger-to-fast-charge-macbook-air-70w"
+  },
+  {
+   "id": "140w-macbook-pro-16",
+   "ptype": "numbered",
+   "question": "Best 140 W USB-C charger for a 16-inch MacBook Pro",
+   "axes": {
+    "watts": "140",
+    "protocol": "PD 3.1 28 V"
+   },
+   "why": "Apple: the 16-inch MacBook Pro fast charges only with the 140 W adapter. USB-IF: 140 W needs PD 3.1's 28 V.",
+   "sources": [
+    "https://support.apple.com/en-us/102378",
+    "https://www.usb.org/usb-charger-pd"
+   ],
+   "asked": "Google completes 'best usb c charger for macbook pro'. ChatGPT names a 'needs 90-140W under load' tier.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "AOHi The Youth 140W",
+     "why": "140 W at 28 V/5 A; $48.00 through our link"
+    },
+    {
+     "product": "UGREEN Nexode Pro 160W 5-port",
+     "why": "two 140 W ports; $56.99 with code (11-30), $89.99 store"
+    },
+    {
+     "product": "Anker Prime Charger 160W",
+     "why": "140 W from each of three USB-C; $115.99"
+    }
+   ],
+   "ours": [
+    "aohi-the-youth-140w-pd3-1-3-port-charger",
+    "ugreen-nexode-pro-160w-5-port",
+    "anker-prime-160w-3-port-a2687"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-140w-usb-c-charger-for-16-inch-macbook-pro",
+   "notes": "Codes are post-Cyber-Monday and may lapse, so re-run the cart test. New rival: AOHi The Future 170W, two 140 W ports, $99.99.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-140w-usb-c-charger-for-16-inch-macbook-pro",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "two-laptops-100w",
+   "ptype": "numbered",
+   "question": "USB-C charger that charges two laptops at 100 W each at the same time",
+   "axes": {
+    "split": "100"
+   },
+   "why": "100 W is the PD ceiling before PD 3.1, and Apple's 14-inch MacBook Pro needs 96 W+. Two such laptops at once need two ports holding 100 W together.",
+   "sources": [
+    "https://www.usb.org/usb-charger-pd",
+    "https://support.apple.com/en-us/102378"
+   ],
+   "asked": "ChatGPT names a 'needs 100W or more' laptop tier and asks about simultaneous charging. Google completes 'best 100w usb c charger for laptop'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN Nexode 200W 4-port",
+     "why": "100 W + 100 W on two USB-C (UGREEN); $67.99 (11-30)"
+    },
+    {
+     "product": "AOHi The Future AI 170W",
+     "why": "100 W + 100 W in Turbo Mode, display, AVS; $99.99"
+    },
+    {
+     "product": "UGREEN Nexode 500W",
+     "why": "four 100 W USB-C ports plus a 240 W port; $199.99 with code"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-200w-4-port-charger",
+    "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger",
+    "ugreen-nexode-500w-6-port-desktop-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "usb-c-charger-two-laptops-100w",
+   "notes": "Add the AOHi The Future 170W to the page. It is the only pocketable model besides UGREEN's 200W that states 100 + 100 W. The UGREEN 200W .js handle guessed (ugreen-nexode-200w-usb-c-charger-4-ports) 404s, so find the live handle before quoting today's price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /usb-c-charger-two-laptops-100w"
+   }
+  },
+  {
+   "id": "retractable-cable",
+   "ptype": "finder",
+   "question": "Which USB-C wall chargers have a built-in retractable cable, and how many watts does the cable carry?",
+   "axes": {
+    "cable": "60 W through the cable"
+   },
+   "why": "Most built-in cables carry 60 W (20 V × 3 A); a few carry 100 W or 140 W, which decides whether the cable alone can run a laptop at full speed.",
+   "sources": [
+    "https://www.notebookcheck.net/New-Ugreen-100W-AVS-charger-with-display-and-retractable-cable-appears.1462083.0.html"
+   ],
+   "asked": "Android Authority's travel pick is chosen for its retractable cable. Google completes 'best 100w usb c travel charger'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN Nexode Pro 160W with retractable cable",
+     "why": "140 W through the cable; $99.99 on Amazon, $149.99 at UGREEN"
+    },
+    {
+     "product": "UGREEN Nexode 100W with retractable cable",
+     "why": "100 W through the cable; $59.99"
+    },
+    {
+     "product": "UGREEN 100W 3-port with retractable cable and display (X585)",
+     "why": "100 W through the cable, plus AVS and a display; $99.99 on Amazon"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-pro-160w-retractable-cable-charger",
+    "ugreen-nexode-100w-retractable-cable-charger",
+    "esr-xtend-45w-retractable-charger",
+    "ugreen-nexode-65w-retractable-cable-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "usb-c-wall-charger-retractable-cable-watts",
+   "notes": "Since the 11-27 build: the X585 appeared (Notebookcheck 11-28), the 100W retractable rose to $59.99, and the Pro 160W retractable is $50 cheaper on Amazon than at UGREEN. At $99.99 the X585 costs the same as the Pro 160W retractable on Amazon. Twelve South Cablesnap 65W ($49.99, 29 in) does not state its cable's watts.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "usb-c-wall-charger-retractable-cable-watts",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "travel-plugs-65w",
+   "ptype": "numbered",
+   "question": "Best 65 W travel charger with US, UK and EU plugs in the box",
+   "axes": {
+    "watts": "65",
+    "plugs": "US/UK/EU"
+   },
+   "why": "65 W covers a thin laptop. Swappable heads matter only to travellers, and ChatGPT never asks about plugs.",
+   "sources": [
+    "https://9to5mac.com/2026/11/06/twelve-south-retractable-usb-c-charger/"
+   ],
+   "asked": "Google completes 'best 100w usb c travel charger'. Our page drew 3 visits.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN Nexode 65W travel charger US/UK/EU",
+     "why": "65 W, three plug heads; $30.99 through our link"
+    },
+    {
+     "product": "Twelve South Cablesnap 65W",
+     "why": "65 W shared, retractable cable, UK and EU adapters; $49.99"
+    },
+    {
+     "product": "AOHi The Youth 140W",
+     "why": "EU and UK plug options; $48.00 through our link"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-65w-travel-charger-us-uk-eu"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-65w-travel-charger-interchangeable-plugs",
+   "notes": "Add the Cablesnap as the retractable alternative.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-01",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-65w-travel-charger-interchangeable-plugs"
+   }
+  },
+  {
+   "id": "charger-with-display",
+   "ptype": "finder",
+   "question": "Which USB-C chargers have a display that shows the watts going to each device?",
+   "axes": {
+    "display": "yes"
+   },
+   "why": "A display shows whether a phone actually negotiated AVS/PPS and how a split falls. 9to5Mac picks a charger partly because it shows charging speed.",
+   "sources": [
+    "https://9to5mac.com/2026/09/12/best-fast-chargers-for-iphone-18-pro/"
+   ],
+   "asked": "9to5Mac's iPhone 18 Pro guide cites the display as a reason for its first pick.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Anker Prime Charger 160W",
+     "why": "display plus app, 140 W per port; $115.99"
+    },
+    {
+     "product": "Baseus PicoGo Pro AH22",
+     "why": "display, 100 W per port, AVS; $59.99"
+    },
+    {
+     "product": "AOHi The Future AI 170W",
+     "why": "TFT showing each port's output, 100 + 100 W, AVS; $99.99"
+    }
+   ],
+   "ours": [
+    "anker-prime-160w-3-port-a2687",
+    "baseus-picogo-pro-ah22-100w-3-port-display-charger",
+    "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "usb-c-chargers-with-display-showing-watts-per-device",
+   "notes": "New since the build: AOHi The Future 170W, UGREEN X585 (watts, protocol, temperature), and UGREEN Nexode Pro 45W Smart Display ($34.99 at UGREEN, no record; the store page has no text specs). Anker A121D 45W display is $25.99-$29.99. Check each one shows watts per port, not just a total.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "usb-c-chargers-with-display-showing-watts-per-device",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "phone-charger-under-20",
+   "ptype": "numbered",
+   "question": "Best USB-C phone charger under $20",
+   "axes": {
+    "price": "20",
+    "watts": "20"
+   },
+   "why": "Engadget's phone-only pick sits under $20, and ChatGPT quotes $12.99-$15.99 for a phone-only charger. 20 W is Apple's floor for iPhone 17e/Air fast charge.",
+   "sources": [
+    "https://www.engadget.com/best-fast-chargers-140011033.html",
+    "https://support.apple.com/en-us/102574"
+   ],
+   "asked": "ChatGPT's phone-only tier ('save money', $12.99-$15.99 Anker Nano 30W).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN Nexode Air 45W",
+     "why": "45 W, PPS 5-11 V 4.5 A; $15.19"
+    },
+    {
+     "product": "Baseus PicoGo GaN 45W",
+     "why": "45 W from $12.99"
+    },
+    {
+     "product": "Anker Nano Charger Neo (A120M)",
+     "why": "65 W with AVS, but under $20 only at the Prime-member price ($19.99; $25.99 regular)"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-air-45w-gan-charger",
+    "anker-nano-charger-neo-a120m",
+    "https://www.baseus.com/products/picogo-gan-usb-c-charger-45w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-usb-c-phone-charger-under-20",
+   "notes": "Don't call the Neo under $20 without saying the price is Prime-only. The Nexode Air 65W at $23.99 is just above the line. Baseus PicoGo 45W has no record; read its variant prices and PDOs.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-usb-c-phone-charger-under-20",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "product-baseus-picogo-pro-ah22",
+   "ptype": "product",
+   "question": "Is the new 100 W three-port charger with a display and AVS worth buying for a laptop and an iPhone 18 Pro?",
+   "axes": {
+    "watts": "100",
+    "protocol": "AVS at 60 W",
+    "display": "yes"
+   },
+   "why": "It places on the AVS, PPS and display lines at $59.99.",
+   "sources": [
+    "https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w"
+   ],
+   "asked": "Google completes 'best usb c charger for iphone 18' and 'best 100w usb c charger'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Baseus PicoGo Pro AH22",
+     "why": "100 W per port, AVS 9-20 V, PPS 5-20 V 5 A, display; $59.99"
+    }
+   ],
+   "ours": [
+    "baseus-picogo-pro-ah22-100w-3-port-display-charger"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Built. Price unchanged at $59.99 today.",
+   "product": {
+    "brand": "Baseus",
+    "name": "PicoGo Pro AH22 100W",
+    "url": "https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w",
+    "variant": "Black",
+    "price": "$59.99",
+    "program": "awin:baseus_us"
+   },
+   "status": "built",
+   "page": "baseus-picogo-pro-ah22-100w-3-port-display-charger",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "product-ugreen-nexode-air-65w-avs",
+   "ptype": "product",
+   "question": "Does the small 65 W charger with AVS give an iPhone 18 Pro its fastest charge?",
+   "axes": {
+    "watts": "65",
+    "protocol": "AVS at 60 W"
+   },
+   "why": "It places on the AVS, PPS and iPad Pro 60 W lines and fell to $23.99.",
+   "sources": [
+    "https://us.ugreen.com/products/nexode-air-usb-c-charger-65w-gan-foldable-plug"
+   ],
+   "asked": "Google completes 'which charger for iphone 18 pro'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN Nexode Air 65W",
+     "why": "AVS 9-20 V 3 A (Version 3), PPS 5-21 V 3.25 A; $23.99-$39.99 by colour"
+    }
+   ],
+   "ours": [
+    "ugreen-nexode-air-65w-gan-charger"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Built. Update the price by colour and keep the Version 1/3 AVS caveat.",
+   "product": {
+    "brand": "UGREEN",
+    "name": "Nexode Air 65W",
+    "url": "https://us.ugreen.com/products/nexode-air-usb-c-charger-65w-gan-foldable-plug",
+    "variant": "Space Gray",
+    "price": "$23.99",
+    "program": "cj:ugreen"
+   },
+   "status": "built",
+   "page": "ugreen-nexode-air-65w-gan-charger",
+   "run": "2026-11-27-pf-usb-c-charger",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "product-aohi-the-future-170w",
+   "ptype": "product",
+   "question": "Is the new 170 W charger that gives two laptops 100 W each, with a display and AVS, worth buying?",
+   "axes": {
+    "split": "100",
+    "display": "yes",
+    "protocol": "AVS at 60 W"
+   },
+   "why": "AOHi's store lists it as new. It places second on the two-laptops-at-100 W line and third on the display line, from a partner with no record for it.",
+   "sources": [
+    "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger"
+   ],
+   "asked": "Google completes 'best 100w usb c charger for laptop'. ChatGPT names a laptop tier of 100 W or more.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "AOHi The Future AI 170W",
+     "why": "two 140 W USB-C, 100 + 100 W Turbo, AVS to 60 W, PPS 5-21 V 5 A, per-port display, 337 g; $99.99"
+    }
+   ],
+   "ours": [
+    "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "No independent test found. The FAQ mixes PD 3.1 and PD 3.2. The product page didn't show a price (the $99.99 is from the collection), and it shows a 15% Cyber Monday code, so run a cart test. Weigh it against the UGREEN 200W ($67.99, 100 + 100 W, no display).",
+   "product": {
+    "brand": "AOHi",
+    "name": "The Future AI PD3.2 170W 3-Port LED Display Wall Charger (AOC-C024)",
+    "url": "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger",
+    "variant": "US plug, Gray",
+    "price": "$99.99",
+    "program": "awin:aohi"
+   },
+   "first_seen": "2026-12-01",
+   "gate": {
+    "date": "2026-12-01",
+    "passed": true,
+    "ours": "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger",
+    "demand": null,
+    "value": 0.52,
+    "prior": 0.35,
+    "score": 0.102
+   },
+   "status": "built",
+   "run": "2026-12-01-pf-02",
+   "page": "aohi-the-future-ai-170w-pd3-2-3-port-display-charger"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-28",
+   "what": "UGREEN's 100W 3-port charger with a 100 W retractable cable, display and AVS (X585) appears on Amazon at $99.99 (Notebookcheck). It is not on us.ugreen.com search.",
+   "source": "https://www.notebookcheck.net/New-Ugreen-100W-AVS-charger-with-display-and-retractable-cable-appears.1462083.0.html",
+   "effect": "retractable-cable (third place), charger-with-display, iphone-18-pro-60w-avs"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "AOHi lists '[NEW] The Future AI PD3.2 170W' with 100 + 100 W Turbo, AVS and a per-port display at $99.99 (compare $139.99). Read today; launch date not stated.",
+   "source": "https://www.iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger",
+   "effect": "two-laptops-100w (second place), charger-with-display, new product line"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Anker Prime 67W (A2669), Android Authority's best overall pick, shows Sold Out at anker.com.",
+   "source": "https://www.anker.com/products/a2669-3-port-wall-charger",
+   "effect": "split axis 45 W tier; the reviewers' default pick is hard to buy from the maker"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "UGREEN Nexode Air 65W is $23.99 (Space Gray) / $25.99 at UGREEN, down from the $39.99 in our record.",
+   "source": "https://us.ugreen.com/products/nexode-air-usb-c-charger-65w-gan-foldable-plug",
+   "effect": "iphone-18-pro-60w-avs, galaxy-s26-ultra-60w-pps, ipad-pro-m5-60w"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Anker Nano Charger Neo is $19.99 on Amazon for Prime members only; regular $25.99 (also $25.99 on anker.com's product page).",
+   "source": "https://www.amazon.com/dp/B0H7C7BH83",
+   "effect": "phone-charger-under-20, iphone-18-pro-60w-avs"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "UGREEN Nexode 100W retractable is $59.99 at UGREEN (record $49.99 on 11-30). The Nexode Pro 160W retractable is $99.99 on Amazon vs $149.99 at UGREEN.",
+   "source": "https://us.ugreen.com/products/ugreen-100w-retractable-gan-charger",
+   "effect": "retractable-cable, laptop-and-phone-65w-split"
+  },
+  {
+   "date": "2026-11-06",
+   "what": "Twelve South Cablesnap 65W retractable travel charger, $49.99 on Amazon (before the window; not in the earlier map).",
+   "source": "https://9to5mac.com/2026/11/06/twelve-south-retractable-usb-c-charger/",
+   "effect": "retractable-cable, travel-plugs-65w"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "usb-c-chargers-avs-iphone-18-pro-60w-fast-charge",
+   "why": "Prices are stale: the Nexode Air 65W is $23.99-$29.99 by colour, and the Neo's $19.99 is Prime-only. The page lacks UGREEN X585 and AOHi The Future 170W, both with AVS."
+  },
+  {
+   "page": "usb-c-wall-charger-retractable-cable-watts",
+   "why": "It is missing the UGREEN X585 (100 W cable, AVS, display) and the Twelve South Cablesnap. The 100W retractable is now $59.99, and the Pro 160W retractable is $99.99 on Amazon vs $149.99 at UGREEN."
+  },
+  {
+   "page": "usb-c-charger-two-laptops-100w",
+   "why": "AOHi The Future 170W (100 + 100 W, partner store) is missing."
+  },
+  {
+   "page": "best-usb-c-phone-charger-under-20",
+   "why": "If it lists the Anker Nano Charger Neo as under $20, say that price is Prime-only ($25.99 regular)."
+  },
+  {
+   "page": "best-usb-c-charger-for-laptop",
+   "why": "It is built on no breakpoint and drew 0 visits. Apple's 70/96/140 W adapter rules split this question into the MacBook Air 70 W, 14-inch Pro 96-100 W and 16-inch Pro 140 W lines, so point it at those."
+  }
+ ],
+ "unsourced": [
+  "Today's price of Apple's 40W Dynamic Power Adapter with 60W Max: apple.com's product page showed no price; 9to5Mac's $34.99 is from 2026-09-12.",
+  "Today's price of Samsung's 60W adapter: the only figure is Android Authority's $59.99 from 2026-04-06.",
+  "Maker figures for UGREEN X585's AVS range and per-port split: the Amazon listing gives only 100 W 20 V/5 A, so the figures come from Notebookcheck only.",
+  "Baseus EnerFill FE22 70W split, AVS/PPS range and US input rating: its store page gives none and states 230 V input.",
+  "Anker Prime 160W's two-port split: not checked today.",
+  "Live handle and today's price for UGREEN Nexode 200W 4-port: the guessed .js handle 404s; $67.99 is from 2026-11-30.",
+  "CPSC recalls of USB wall chargers since 2026-11-27: a search found none, but cpsc.gov/Recalls was not opened.",
+  "A tester confirming a third-party 65-70 W charger triggers fast charge on iPad Pro M5 or a 15-inch MacBook Air: not found.",
+  "Anker Nano 30W's US price today: not listed on anker.com's charger collection."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 54,
+  "cost_usd_list": 1.8414162999999997
+ },
+ "built": "2026-12-01",
+ "name": "USB-C chargers"
+}

@@ -1,32 +1,61 @@
 {
  "cluster": "keyboard",
- "summary": "Shoppers choose a keyboard by use first. Competitive gaming points them to magnetic (Hall effect or TMR) switches, and typing or office work points them to low-profile or aluminum boards. After that they choose on budget ($50, $100 and $150 are the searched tiers), whether there is a number pad, and whether it is wireless. ChatGPT asked about the number pad in 5 of 6 chats and about use and budget in 4 of 6 each. Since 2026-11-27 several things moved: the full-size Keychron K10 HE fell to $93.99 on Amazon and the Corsair Vanguard Pro 96 to $149.99. The Keychron K2 HE sold out on Keychron's US store, Gamakay's NS68 sold out, and the ATK x QK Hex80 V2 launched at $199.98. A recheck also found that Gamakay's $79-$90 TK75 boards have TFT screens, which overturns the old 'which Hall effect keyboard has a screen' line.",
+ "summary": "People choose a keyboard first by what they'll use it for, gaming or typing: ChatGPT asked this in 4 of 6 chats, and RTINGS splits its lists by use. Gaming buyers then pick a magnetic (Hall effect or TMR) board at a searched price ($50, $100, $150, $200) and decide on number pad or compact, wireless or cable, and silent switches; typing buyers choose low profile and an aluminum or plastic case. I found no keyboard release dated 2026-12-01 to 12-08; the changes since 12-01 are price moves (Corsair Vanguard Pro 96 back to $229, Epomaker HE108 down to $79.99 on Amazon, Yunzii RT75 Pro down to $66.39, Gamakay's two screen boards cheaper on Amazon than at the store with a code), MonsGeek's $29.99-34.99 FUN60 Pro shipping from mid-December, and Barry's 12-08 Amazon rule, which makes Amazon-sold rivals linkable on lines we had marked 0.",
  "axes": [
+  {
+   "id": "use",
+   "label": "What it's mostly for: competitive gaming, typing and work, or both",
+   "kind": "fit",
+   "unit": "",
+   "rank": 1,
+   "why": "ChatGPT asked this first in 4 of 6 chats. RTINGS keeps separate gaming, typing, office and low-profile lists, and its gaming picks are magnetic boards (Wooting 80HE, NuPhy WH80, MonsGeek FUN60 Ultra) while its low-profile pick is a mechanical typing board (NuPhy Air75 V3).",
+   "sources": [
+    "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming",
+    "https://www.rtings.com/keyboard/reviews/best/low-profile"
+   ],
+   "breakpoints": [
+    {
+     "value": "competitive FPS",
+     "why": "RTINGS's best gaming pick (Wooting 80HE) is chosen for adjustable actuation, Rapid Trigger and SOCD, which only magnetic switches allow.",
+     "source": "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
+    },
+    {
+     "value": "typing / office",
+     "why": "RTINGS picks the NuPhy Air75 V3 for a soft gasket feel and a silent switch option, not for gaming features.",
+     "source": "https://www.rtings.com/keyboard/reviews/best/low-profile"
+    }
+   ]
+  },
   {
    "id": "sensor",
    "label": "Magnetic (Hall effect or TMR) switches or ordinary mechanical ones",
    "kind": "feature",
    "unit": "",
-   "rank": 1,
-   "why": "ChatGPT's first split in 4 of 6 chats was use: it sent competitive gaming to magnetic boards (Wooting 80HE) and typing to mechanical or low-profile boards (Keychron V1 Max, Lofree Flow 2 84). Magnetic sensing is what allows per-key actuation and rapid trigger: Wooting states 0.1 to 4.0 mm in 0.1 mm steps on the 80HE.",
+   "rank": 2,
+   "why": "Rapid trigger and adjustable actuation need magnetic sensing. HLPlanet's guide splits Hall effect boards from TMR boards, and shoppers search 'best tmr keyboard' separately.",
    "sources": [
-    "https://wooting.io/wooting-80he",
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
+    "https://www.hlplanet.com/keyboards-hall-effect-switches/",
+    "https://wooting.io/wooting-80he"
    ],
    "breakpoints": [
     {
      "value": "Hall effect",
-     "why": "Allows adjustable actuation and rapid trigger. Wooting states 0.1 to 4.0 mm per key in 0.1 mm increments (page read 2026-12-01).",
+     "why": "Allows adjustable actuation and rapid trigger. Wooting states 0.1 to 4.0 mm in 0.1 mm steps (read 2026-12-08).",
      "source": "https://wooting.io/wooting-80he"
     },
     {
      "value": "TMR",
-     "why": "A separate sensor type that shoppers search by name ('best tmr keyboard wireless', 'budget', 'under 100' in today's suggestions). Gamakay describes the TK75 TMR as using tunnelling magnetoresistance sensors.",
-     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+tmr+keyboard+"
+     "why": "HLPlanet keeps a separate TMR list (Womier SK75 TMR 0.5 ms measured, Epomaker HE75 v2 TMR, MonsGeek M1 V5 TMR, FUN60).",
+     "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    },
+    {
+     "value": "hybrid mechanical-magnetic",
+     "why": "Lofree Hyzen's Kailh Nexus switch works in a mechanical mode with a leaf and in a magnetic mode with rapid trigger on a TMR PCB. Notebookcheck notes there is no analog input.",
+     "source": "https://www.notebookcheck.net/Lofree-Hyzen-Magnetic-Mechanical-keyboard-review-Best-of-both-worlds.1343966.0.html"
     },
     {
      "value": "SOCD / Snap Tap",
-     "why": "A rule: Engadget (2024-08-20) reports that Valve kicks players from official Counter-Strike 2 matches when it detects SOCD features such as Snap Tap.",
+     "why": "A rule: Engadget (2024-08-20) reports that Valve kicks players from official Counter-Strike 2 matches when it detects SOCD features such as Snap Tap. I found no 2026 change to the rule.",
      "source": "https://www.engadget.com/gaming/pc/valve-bans-razer-and-wooting-keyboard-automation-in-counter-strike-2-160502376.html"
     }
    ]
@@ -36,36 +65,37 @@
    "label": "Budget",
    "kind": "price",
    "unit": "$",
-   "rank": 2,
-   "why": "ChatGPT asked about budget in 4 of 6 chats and split its picks at $65.99, $87.49, about $100, $139.95-$175 and $199.99-$249.99. Today's Hall effect suggestions complete with 'under 100', 'under 150' and 'budget'.",
+   "rank": 3,
+   "why": "ChatGPT asked the budget in 4 of 6 chats ('roughly $100', 'spend less', 'roughly twice as much for the Wooting'). Search suggestions complete 'best hall effect keyboard under' with 100, 150 and 50, and 'best mechanical keyboard under' with 100, 50, 200, 150 and 30 (read 2026-12-08). The 3k-10k completions are rupee tiers.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+mechanical+keyboard+under+"
    ],
    "breakpoints": [
     {
      "value": "30",
-     "why": "A searched tier for mechanical keyboards (map of 2026-11-27).",
-     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+mechanical+keyboard+under+"
+     "why": "A searched mechanical tier. MonsGeek lists its Hall effect FUN60 Pro at $29.99-34.99 (pre-order, shipping from mid-December).",
+     "source": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
     },
     {
      "value": "50",
-     "why": "A searched tier where wired magnetic boards start: AULA WIN68 HE was $39.99 on Amazon on 2026-12-01.",
-     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+mechanical+keyboard+under+"
+     "why": "A searched Hall effect tier. The wired Aula WIN60 HE was $36.79 on Amazon on 2026-12-08, and HLPlanet names it a budget pick.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+"
     },
     {
      "value": "100",
-     "why": "The most-suggested tier ('best hall effect keyboard under 100', 'best tmr keyboard under 100', 2026-12-01). Since this week it includes full-size wireless Hall effect boards (Keychron K10 HE at $93.99 on Amazon).",
+     "why": "The first suggestion for both Hall effect and mechanical boards. HLPlanet's budget picks (Yunzii RT75 Pro, Gamakay TK75HE V2) sit under it.",
      "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
     },
     {
      "value": "150",
-     "why": "'best hall effect keyboard under 150' is in today's suggestions. The Keychron K2 HE ($129.99) and Corsair Vanguard Pro 96 ($149.99) sit just under it.",
+     "why": "'best hall effect keyboard under 150' is suggested. Keychron K2 HE ($129.99) and NuPhy Air75 HE ($129.95) sit under it. The Corsair Vanguard Pro 96 no longer does ($229.99 at Corsair, 2026-12-08).",
      "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
     },
     {
      "value": "200",
-     "why": "A searched tier for mechanical keyboards (map of 2026-11-27). Premium magnetic boards start here: ATK x QK Hex80 V2 at $199.98 launch, Wooting 80HE at $249.99.",
-     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+mechanical+keyboard+under+"
+     "why": "A searched mechanical tier. The Wooting 80HE+ starts at $199.99 and the 80HE is $249.99 (wooting.io, 2026-12-08).",
+     "source": "https://wooting.io/wooting-80he-plus"
     }
    ]
   },
@@ -74,27 +104,27 @@
    "label": "Size: number pad or compact",
    "kind": "fit",
    "unit": "",
-   "rank": 3,
-   "why": "ChatGPT asked 'Do you need a number pad?' in 5 of 6 chats, and today's suggestions include 'best hall effect keyboard full size', 'hall effect keyboard with numpad' and 'best low profile mechanical keyboard with numpad'. HLPlanet keeps a separate 'best full-size (96%)' section.",
+   "rank": 4,
+   "why": "ChatGPT asked about a number pad in 5 of 6 chats. Suggestions include 'best hall effect keyboard full size' and 'best hall effect keyboard 75', and HLPlanet has separate full-size and 60% picks.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+",
     "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
    "breakpoints": [
     {
      "value": "number pad (96% to 100%)",
-     "why": "A yes/no need. HLPlanet names the Keychron K10 HE and Epomaker HE108 as its full-size picks, and PC Guide notes that the Vanguard Pro 96 keeps the number pad in a body about the size of a tenkeyless board.",
+     "why": "HLPlanet's full-size picks are the Keychron K10 HE and the Epomaker HE108. Terminal Gamer (2026-12-06) names the HE108 its best Hall effect full-size board.",
+     "source": "https://terminalgamer.com/2026/12/06/best-gaming-keyboards-2026-based-on-terminal-gamer-reviews/"
+    },
+    {
+     "value": "75%",
+     "why": "Keeps the function row and arrows. HLPlanet's 'favourite 75%' is the NuPhy Air75 HE, and most of ChatGPT's compact picks were 75%.",
      "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
     },
     {
-     "value": "75% (about 84 keys)",
-     "why": "Keeps the function row and arrow keys. Most of ChatGPT's compact picks were 75%.",
-     "source": "https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-keyboard"
-    },
-    {
-     "value": "60% to 65%",
-     "why": "Maximum mouse space. ChatGPT offered 60% low-profile boards for 'maximum mouse space'.",
-     "source": "https://www.mchose.store/products/mchose-ace-60-hall-effect-magnetic-switch-gaming-keyboard"
+     "value": "60%",
+     "why": "Most mouse room. RTINGS notes the FUN60 Ultra 'lacks a function row and arrow keys'.",
+     "source": "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
     }
    ]
   },
@@ -103,17 +133,17 @@
    "label": "Low profile (short, laptop-like keys) or standard height",
    "kind": "feature",
    "unit": "",
-   "rank": 4,
-   "why": "ChatGPT asked about it in 2 of 6 chats ('short, low-profile keys and maximum mouse space'). Today's low-profile suggestions complete with mac, gaming, office, typing, numpad and full size. HLPlanet keeps a low-profile Hall effect section (NuPhy Air60 HE, Air75 HE, Keychron K3 HE, MADE68 Air).",
+   "rank": 5,
+   "why": "'best low profile keyboard' completes with gaming, typing, mac, work and office (2026-12-08). RTINGS keeps a low-profile list, and ChatGPT offered low-profile 60% boards for 'maximum mouse space'.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+mechanical+keyboard+",
-    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+keyboard+",
+    "https://www.rtings.com/keyboard/reviews/best/low-profile"
    ],
    "breakpoints": [
     {
      "value": "low profile + Hall effect",
-     "why": "Few boards combine the two, and the travel is shorter: Keychron states 0.2 to 2.9 mm on the K3 HE against 0.2 to 3.8 mm on the K2 HE (map of 2026-11-27).",
-     "source": "https://www.keychron.com/products/keychron-k3-he-wireless-magnetic-switch-custom-keyboard"
+     "why": "Few boards combine the two. HLPlanet lists the NuPhy Air60 HE, NuPhy Air75 HE and Keychron K3 HE; RTINGS names the Air75 HE as its magnetic low-profile alternative and calls it wired-only.",
+     "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
     }
    ]
   },
@@ -122,26 +152,27 @@
    "label": "Wireless or cable only, and the speed each connection keeps",
    "kind": "feature",
    "unit": "Hz",
-   "rank": 5,
-   "why": "ChatGPT split its picks into wired only (Wooting 80HE, NuPhy Air60 HE) and wireless (Keychron, Lofree). 'best tmr keyboard wireless' is a suggestion. HLPlanet keeps a 'best wireless' section.",
+   "rank": 6,
+   "why": "ChatGPT split its picks into wired-only (Wooting 80HE, NuPhy Air60 HE) and wireless. RTINGS has separate wireless gaming picks, and 'best budget wireless hall effect keyboard' is suggested.",
    "sources": [
-    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+wireless+hall+effect+keyboard+"
    ],
    "breakpoints": [
     {
      "value": "cable only",
-     "why": "The Wooting 80HE ships with a 2 m USB-C cable and no radio. Corsair's Vanguard Pro 96 is 'a wired keyboard' (PC Guide).",
-     "source": "https://wooting.io/wooting-80he"
+     "why": "The Wooting 80HE and 80HE+ are wired (2 m USB-C) with no radio.",
+     "source": "https://wooting.io/wooting-80he-plus"
     },
     {
      "value": "1,000 Hz wireless",
-     "why": "Keychron's tri-mode HE boards are rated 1,000 Hz on every connection.",
+     "why": "Keychron's tri-mode HE boards are rated 1,000 Hz on 2.4 GHz and 125 Hz on Bluetooth.",
      "source": "https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-keyboard"
     },
     {
      "value": "8,000 Hz on 2.4 GHz",
-     "why": "Gamakay states 'USB-C and 2.4 GHz wireless support up to 8,000 Hz polling' for the TK75 TMR and gives no Bluetooth figure. Yunzii prints 0.1 ms wired and 1 ms wireless for the RT75 Pro.",
-     "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate"
+     "why": "Epomaker states 8,000 Hz wired and on 2.4 GHz but 125 Hz on Bluetooth for the HE108. HLPlanet says a dongle 'typically adds 20-100% latency' over a cable.",
+     "source": "https://epomaker.com/products/epomaker-he108"
     }
    ]
   },
@@ -150,15 +181,58 @@
    "label": "Silent switches for a shared room",
    "kind": "feature",
    "unit": "",
-   "rank": 6,
-   "why": "ChatGPT asked 'shared office / does noise matter?' in 2 of 6 chats and steered those shoppers to switches that are explicitly silent. Our /silent-hall-effect-keyboard page is the cluster's best performer (18 visits, 1 sale).",
+   "rank": 7,
+   "why": "ChatGPT asked whether noise matters in 2 of 6 chats and said to choose the silent option, not to assume Brown or Red switches are quiet. Our silent Hall effect page drew 28 visits and a sale, the most in this cluster.",
    "sources": [
-    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "https://www.hlplanet.com/keyboards-hall-effect-switches/",
+    "https://www.rtings.com/keyboard/reviews/best/low-profile"
    ],
    "breakpoints": [
     {
      "value": "ships with silent magnetic switches",
      "why": "HLPlanet's silent picks are the Gamakay TK75HE V2 and NS75 with Phoenix silent switches.",
+     "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    },
+    {
+     "value": "low profile with a silent switch option",
+     "why": "RTINGS's best low-profile pick (NuPhy Air75 V3) 'offers a silent switch option'.",
+     "source": "https://www.rtings.com/keyboard/reviews/best/low-profile"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "label": "Aluminum or plastic case",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "'hall effect keyboard with aluminum case' is suggested (2026-12-08). ChatGPT asked whether typing feel and an aluminum case matter more than versatility (2 of 6 chats), and HLPlanet's budget-pick caveats name plastic cases.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
+   ],
+   "breakpoints": [
+    {
+     "value": "aluminum",
+     "why": "MonsGeek's FUN60 Ultra TMR ($79.99-89.99) has an aluminum case. Lofree mills the Flow 2 and the Hyzen from aluminum; the plastic Flow Lite 2 100 is $119 against $169 for the Flow 2 100.",
+     "source": "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/"
+    }
+   ]
+  },
+  {
+   "id": "software",
+   "label": "Configuration software quality",
+   "kind": "feature",
+   "unit": "",
+   "rank": 9,
+   "why": "'hall effect keyboard with good software' is suggested. HLPlanet ranks software 1) Wooting 2) Keychron 3) NuPhy, and ChatGPT split Wooting ('excellent Wootility') from Keychron K2 HE ('less polished') and AULA F75 ('less flexible').",
+   "sources": [
+    "https://www.hlplanet.com/keyboards-hall-effect-switches/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
+   ],
+   "breakpoints": [
+    {
+     "value": "named best-software makers",
+     "why": "HLPlanet ranks software 1) Wooting 2) Keychron 3) NuPhy.",
      "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
     }
    ]
@@ -168,15 +242,15 @@
    "label": "Measured input delay",
    "kind": "number",
    "unit": "ms",
-   "rank": 7,
-   "why": "HLPlanet ranks a 'best latency' section on measured figures: ATK RS6 0.16 ms, MCHOSE Ace 68 0.3, Luminkey Magger 68 0.35, Wooting 80HE 0.42, Womier SK75 TMR 0.5, IQUNIX EV63 0.7, GLORIOUS GMMK 3 HE 5.3 (page dated 2026-10-26).",
+   "rank": 10,
+   "why": "HLPlanet measures with OSLTT and ranks on it. It names the GMMK 3 HE (5.3 ms) as the slowest board it tested and puts it on its avoid list.",
    "sources": [
     "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
    "breakpoints": [
     {
-     "value": "under 1 ms measured",
-     "why": "Every board HLPlanet ranks for latency sits under 1 ms by cable; the GMMK 3 HE at 5.3 ms is the outlier it warns about.",
+     "value": "under 1 ms wired",
+     "why": "Every board HLPlanet recommends measures under 1 ms by cable (ATK RS6 0.16 ms, Wooting 80HE 0.42 ms, NuPhy Air75 HE under 0.8 ms). The GMMK 3 HE at 5.3 ms is the outlier.",
      "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
     }
    ]
@@ -186,8 +260,8 @@
    "label": "Polling rate",
    "kind": "number",
    "unit": "Hz",
-   "rank": 8,
-   "why": "ChatGPT named 8,000 Hz against 1,000 Hz as 'a main compromise' between the Wooting and the Keychron K2 HE.",
+   "rank": 11,
+   "why": "ChatGPT called 1,000 Hz the K2 HE's main compromise against the 8,000 Hz Wooting. RTINGS says the Vanguard Pro 96's 'effective update rate tops out at 2000Hz' despite an 8K claim.",
    "sources": [
     "https://en.wikipedia.org/wiki/USB_(Communications)"
    ],
@@ -199,7 +273,7 @@
     },
     {
      "value": "8000",
-     "why": "USB high speed adds 125 µs microframes. The '0.125 ms' on listings is this interval, not a measurement.",
+     "why": "USB high speed adds 125 µs microframes. The '0.125 ms' printed on listings is this interval, not a measurement.",
      "source": "https://en.wikipedia.org/wiki/USB_(Communications)"
     }
    ]
@@ -209,10 +283,11 @@
    "label": "Shortest actuation and rapid trigger step",
    "kind": "number",
    "unit": "mm",
-   "rank": 9,
-   "why": "Makers headline it, but the figures are not comparable: Wooting states a 0.1 mm step, while budget makers print 0.005 to 0.01 mm 'accuracy'.",
+   "rank": 12,
+   "why": "Makers print it as a headline, but the figures are not like-for-like: some are adjustment steps, some are a claimed accuracy.",
    "sources": [
-    "https://wooting.io/wooting-80he"
+    "https://wooting.io/wooting-80he",
+    "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
    ],
    "breakpoints": [
     {
@@ -222,8 +297,8 @@
     },
     {
      "value": "0.01 and below",
-     "why": "Adjustment precision, not a tested minimum. Gamakay prints '0.005mm RT Accuracy' on the TK75HE V2.",
-     "source": "https://gamakay.com/products/gamakay-tk75he-v2-8k-polling-rate-rt-accuracy-hall-effect-keyboard"
+     "why": "A precision claim, not a tested minimum. MonsGeek prints 0.005 mm RT precision on the FUN60 Pro but guarantees only 0.01 mm for listed third-party switches.",
+     "source": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
     }
    ]
   },
@@ -232,8 +307,8 @@
    "label": "Which replacement switches fit",
    "kind": "feature",
    "unit": "",
-   "rank": 10,
-   "why": "ChatGPT asked whether the configuration bought is hot-swappable (1 of 6 chats). Tom's Hardware notes that the Keychron Q1 HE takes only compatible magnetic switches (search result, not opened).",
+   "rank": 13,
+   "why": "ChatGPT asked whether the configuration bought is hot-swappable (1 of 6 chats). Magnetic sockets don't all take each other's switches.",
    "sources": [
     "https://gamakay.com/products/gamakay-hall-effect-magnetic-switch-v1"
    ],
@@ -244,92 +319,74 @@
      "source": "https://gamakay.com/products/gamakay-hall-effect-magnetic-switch-v1"
     },
     {
-     "value": "hybrid: magnetic or mechanical",
-     "why": "Gamakay says the TK75 TMR socket is 'Compatible with most magnetic switches and mechanical switches'.",
-     "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate"
-    }
-   ]
-  },
-  {
-   "id": "case",
-   "label": "Aluminum or plastic case",
-   "kind": "feature",
-   "unit": "",
-   "rank": 11,
-   "why": "ChatGPT asked 'Do typing feel and an aluminum case matter more than versatility?' in 2 of 6 chats, and 'hall effect keyboard with aluminum case' is a suggestion.",
-   "sources": [
-    "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
-   ],
-   "breakpoints": [
-    {
-     "value": "aluminum",
-     "why": "Lofree mills the Flow 2 from a single aluminum block. It costs $50 more than the plastic Flow Lite 2 at the same size ($169 against $119).",
-     "source": "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
+     "value": "takes magnetic or 5-pin mechanical",
+     "why": "MonsGeek lists 5-pin mechanical hot-swap on the FUN60 Ultra as 'TMR-only'. Gamakay says the TK75 TMR takes most magnetic and mechanical switches.",
+     "source": "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/"
     }
    ]
   },
   {
    "id": "extras",
-   "label": "Knob or screen",
+   "label": "Knob, screen or macro keys",
    "kind": "feature",
    "unit": "",
-   "rank": 12,
-   "why": "'hall effect keyboard with screen' is the first completion of 'hall effect keyboard with', followed by 'with knob' and 'with volume knob' (2026-12-01).",
+   "rank": 14,
+   "why": "'hall effect keyboard with' completes with screen, knob, numpad, volume knob, macro keys and split spacebar (2026-12-08).",
    "sources": [
     "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
    ],
    "breakpoints": [
     {
      "value": "screen",
-     "why": "No longer premium-only. Gamakay's TK75HE V2 ($79.19, 'TFT display') and TK75 TMR ($89.99, '0.85-inch display') have one, and so does Corsair's Vanguard Pro 96 ($149.99, 1.9-inch 320 x 170 LCD).",
-     "source": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate"
+     "why": "Corsair Vanguard Pro 96 (1.9-inch 320 x 170 IPS) is now $229.99. Gamakay's TK75 TMR (0.85-inch TFT) is $89.99 on Amazon.",
+     "source": "https://www.corsair.com/us/en/p/keyboards/ch-91e911g-na/vanguard-pro-96-hall-effect-gaming-keyboard-ch-91e911g-na"
     },
     {
      "value": "knob",
-     "why": "Available from $63.99 (Gamakay NS75).",
+     "why": "From $69.99 store ($63.00 with GK10) on the Gamakay NS75. Wooting's Lekker Knob Large comes on the 80HE+ Zinc prebuilt.",
      "source": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger"
     }
    ]
   }
  ],
- "rules": "A Hall effect board and a TMR board are both magnetic and both allow per-key actuation. TMR is a different sensor, and the lower-latency claims for it are maker claims only. '8K polling' is the report interval (0.125 ms), not a measured delay; only bench readings (HLPlanet's OSLTT figures, KitGuru's camera test) count as latency. Check polling per connection: Gamakay states 8,000 Hz on USB-C and 2.4 GHz but gives no Bluetooth figure, and Keychron's HE boards run 1,000 Hz everywhere. Budget makers' '0.005 mm' or '0.01 mm RT accuracy' is a setting step, not comparable to Wooting's 0.1 mm floor. 'Number pad' means 96% or 100%; 98% boards like the TK101 also qualify. Low-profile Hall effect boards have shorter travel (Keychron K3 HE 2.9 mm). Prices move daily after Cyber Monday: the Keychron K2 HE was $111.99 on Amazon on 2026-11-30 and $129.99 on 2026-12-01, and every US variant is sold out on keychron.com. Amazon titles flag features our records miss (the TFT screen on Gamakay's TK75 boards), so open the maker page. Amazon deal prices can be Prime-only.",
+ "rules": "Keychron's 'HE' means magnetic, not Hall effect: the K10 HE is TMR. Gamakay's TK75 TMR page mixes 'TMR' and 'Hall-Effect' wording, so call it TMR. Lofree's Hyzen is TMR with a hybrid Nexus switch and has no analog input (Notebookcheck). '8K' is the polling rate on a named connection. Bluetooth is 125 Hz on Keychron, Epomaker and NuPhy boards, and 8K wireless means 2.4 GHz only. '0.125 ms' is the 8,000 Hz report interval, not a measured latency. Only HLPlanet's OSLTT figures and RTINGS's tests are measurements. Rapid trigger figures of 0.005 or 0.01 mm are maker precision claims; Wooting's 0.1 mm is a step. Compare prices like for like. Gamakay's store price drops 10% with GK10, and on 2026-12-08 its Amazon listings were lower than that. Lofree takes 15% off in the cart. SteelSeries' 10% banner ends 2026-12-09. On NuPhy, read pay.nuphy.com .js for stock: the Air60 HE is sold out at the maker, and the Air75 HE has only Jade Pro variants in stock. The MonsGeek FUN60 Pro is a pre-order. Don't treat RTINGS's 'FUN60 Ultra' pick as the TMR version without checking.",
  "field": [
-  {
-   "product": "Gamakay TK75 TMR",
-   "brand": "Gamakay",
-   "ours": "gamakay-tk75-tmr",
-   "link": "program",
-   "url": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
-   "price": "$89.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "TMR",
-    "wireless": "8,000 Hz USB-C and 2.4 GHz; Bluetooth",
-    "extras": "knob + 0.85-inch TFT",
-    "hotswap": "magnetic or mechanical",
-    "layout": "75%"
-   },
-   "tested_by": [
-    "HLPlanet: OSLTT 0.60 ms wired / 0.75 ms 2.4 GHz (from our page research; re-check), https://www.hlplanet.com/keyboards-hall-effect-switches/"
-   ]
-  },
   {
    "product": "Gamakay TK75HE V2",
    "brand": "Gamakay",
    "ours": "gamakay-tk75he-v2",
    "link": "program",
    "url": "https://gamakay.com/products/gamakay-tk75he-v2-8k-polling-rate-rt-accuracy-hall-effect-keyboard",
-   "price": "$79.19",
-   "price_read": "2026-12-01",
+   "price": "$84.99 ($76.50 with GK10; Amazon B0FP3446PR $77.39)",
+   "price_read": "2026-12-08",
    "figures": {
     "sensor": "Hall effect",
-    "polling": "8,000 Hz (one figure, no per-connection split)",
-    "extras": "CNC knob + TFT display",
+    "layout": "75%",
+    "wireless": "USB-C, 2.4 GHz, Bluetooth; 8,000 Hz rated",
     "noise": "Phoenix V3 silent option",
-    "layout": "75%"
+    "extras": "TFT screen"
    },
    "tested_by": [
-    "HLPlanet: listed as best budget, best wireless and silent pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "HLPlanet: best budget #2, best wireless #3, silent pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "Gamakay TK75 TMR",
+   "brand": "Gamakay",
+   "ours": "gamakay-tk75-tmr",
+   "link": "program",
+   "url": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
+   "price": "$99.99 ($90.00 with GK10; Amazon B0GQ87VNFM $89.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "TMR",
+    "layout": "75%",
+    "wireless": "8,000 Hz wired and 2.4 GHz, 1,000 Hz Bluetooth",
+    "hotswap": "magnetic or 5-pin mechanical",
+    "extras": "0.85-inch TFT"
+   },
+   "tested_by": [
+    "HLPlanet: OSLTT 0.60 ms wired / 0.75 ms 2.4 GHz (per our record), https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ]
   },
   {
@@ -338,83 +395,286 @@
    "ours": "gamakay-ns75",
    "link": "program",
    "url": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger",
-   "price": "$63.99",
-   "price_read": "2026-12-01",
+   "price": "$69.99 ($63.00 with GK10)",
+   "price_read": "2026-12-08",
    "figures": {
     "sensor": "Hall effect",
+    "layout": "75% with knob",
     "polling": "8,000 Hz, 16K scan",
-    "extras": "knob",
-    "noise": "Phoenix V3 silent option",
-    "layout": "75%"
+    "noise": "Phoenix V3 silent option"
    },
    "tested_by": [
     "HLPlanet: silent pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ]
   },
   {
-   "product": "Gamakay x NaughShark NS68",
-   "brand": "Gamakay",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://gamakay.com/products/gamakay-x-naughshark-ns68-8k-polling-rate-0-01mm-rt-accuracy-hall-effect-magnetic-keyboard",
-   "price": "$36.79 (sold out)",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "polling": "8,000 Hz",
-    "layout": "65%"
-   },
-   "tested_by": [
-    "HLPlanet: cheapest wireless Hall effect board at $42.99, https://www.hlplanet.com/keyboards-hall-effect-switches/"
-   ]
-  },
-  {
-   "product": "Gamakay TK75 SOCD",
-   "brand": "Gamakay",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://gamakay.com/products/gamakay-tk75-75-gamakay-gateron-switch-triple-mode-rgb-mechanical-gaming-keyboard-with-pbt-cherry-profile-keycaps",
-   "price": "$74.79",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "mechanical (silent) with Snap Tap",
-    "polling": "8K",
-    "noise": "silent mechanical switches",
-    "layout": "75%"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Gamakay TK101",
-   "brand": "Gamakay",
-   "ours": "gamakay-tk101",
-   "link": "program",
-   "url": "https://gamakay.com/products/gamakay-tk101-98-wireless-custom-mechanical-keyboard-with-number-pad",
-   "price": "$47.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "mechanical",
-    "layout": "98% with number pad",
-    "wireless": "tri-mode"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "YUNZII RT75 Pro",
-   "brand": "YUNZII",
+   "product": "Yunzii RT75 Pro",
+   "brand": "Yunzii",
    "ours": "yunzii-rt75-pro",
    "link": "amazon",
    "url": "https://www.amazon.com/dp/B0FS1TBYNC",
-   "price": "$66.39 (Amazon); $79.99 yunzii.com",
-   "price_read": "2026-12-01",
+   "price": "$66.39",
+   "price_read": "2026-12-08",
    "figures": {
     "sensor": "Hall effect",
+    "layout": "75%",
     "wireless": "8,000 Hz wired and 2.4 GHz",
-    "latency": "0.65 ms wired / 1.01 ms 2.4 GHz",
-    "layout": "75%"
+    "latency": "0.65 ms wired, 1.01 ms 2.4 GHz"
    },
    "tested_by": [
-    "HLPlanet: OSLTT 0.65/1.01 ms, best budget pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "HLPlanet: best budget #1, OSLTT 0.65/1.01 ms, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "Keychron K2 HE",
+   "brand": "Keychron",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GWVDTTRP",
+   "price": "$129.99 (Keychron $129.99, available)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "75%",
+    "wireless": "1,000 Hz on 2.4 GHz",
+    "software": "HLPlanet #2"
+   },
+   "tested_by": [
+    "HLPlanet: best wireless #1, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "Keychron K10 HE",
+   "brand": "Keychron",
+   "ours": "keychron-k10-he-lime-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GHQ8DQS2",
+   "price": "$134.99 (Keychron $134.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "TMR",
+    "layout": "100% number pad",
+    "wireless": "1,000 Hz 2.4 GHz, 125 Hz Bluetooth",
+    "noise": "Silent Banana variant B0GHQ2KW8N $149.99"
+   },
+   "tested_by": [
+    "HLPlanet: best full-size, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "Epomaker HE108",
+   "brand": "Epomaker",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0H9QMKML7",
+   "price": "$79.99 (Epomaker store $99.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "full size, number pad",
+    "wireless": "8,000 Hz wired and 2.4 GHz, 125 Hz Bluetooth",
+    "battery": "10,000 mAh"
+   },
+   "tested_by": [
+    "HLPlanet: full-size budget pick, https://www.hlplanet.com/keyboards-hall-effect-switches/",
+    "Terminal Gamer 2026-12-06: best Hall effect full-size, https://terminalgamer.com/2026/12/06/best-gaming-keyboards-2026-based-on-terminal-gamer-reviews/"
+   ]
+  },
+  {
+   "product": "Corsair Vanguard Pro 96",
+   "brand": "Corsair",
+   "ours": "corsair-vanguard-pro-96-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FKHPRZ45",
+   "price": "$229.00 (corsair.com $229.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "96% number pad",
+    "wireless": "cable only",
+    "extras": "1.9-inch LCD, dial"
+   },
+   "tested_by": [
+    "RTINGS: effective update rate tops out at 2,000 Hz (per our record)"
+   ]
+  },
+  {
+   "product": "SteelSeries Apex Pro Gen 3 (Full Size, wired)",
+   "brand": "SteelSeries",
+   "ours": "steelseries-apex-pro-gen-3-full-size-wired",
+   "link": "program",
+   "url": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3",
+   "price": "$234.99 (10% off $259.99; banner ends 2026-12-09)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "full size",
+    "rt_step": "0.1-4.0 mm",
+    "wireless": "cable only"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Epomaker HE68 Lite",
+   "brand": "Epomaker",
+   "ours": "epomaker-he68-lite-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F7R7QMZH",
+   "price": "$40.49",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "65%",
+    "wireless": "cable only, 8,000 Hz"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aula WIN60 HE",
+   "brand": "Aula",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DSMWJD6M",
+   "price": "$36.79",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "60%",
+    "wireless": "cable only, 8,000 Hz"
+   },
+   "tested_by": [
+    "HLPlanet: budget pick, 'software is poor' but RT works, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "MonsGeek FUN60 Pro",
+   "brand": "MonsGeek",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/",
+   "price": "$29.99-34.99 (pre-order, ships from mid-December; Amazon tri-mode B0DQXBBWZZ $44.99, over 15% above maker)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "60%",
+    "wireless": "8,000 Hz wired and 2.4 GHz (tri-mode version)",
+    "rt_step": "0.005 mm claim"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MonsGeek FUN60 Ultra TMR",
+   "brand": "MonsGeek",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/",
+   "price": "$79.99-89.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "TMR",
+    "layout": "60%",
+    "case": "aluminum",
+    "wireless": "8,000 Hz wired and 2.4 GHz",
+    "hotswap": "magnetic or 5-pin mechanical"
+   },
+   "tested_by": [
+    "RTINGS: FUN60 Ultra best budget wireless gaming keyboard, https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
+   ]
+  },
+  {
+   "product": "MonsGeek M1 V5 TMR",
+   "brand": "MonsGeek",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FCS4JS2V",
+   "price": "$149.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "TMR",
+    "layout": "75%",
+    "case": "aluminum (listing title)"
+   },
+   "tested_by": [
+    "RTINGS: notable mention (added 2026-06-11), https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
+   ]
+  },
+  {
+   "product": "NuPhy Air75 HE",
+   "brand": "NuPhy",
+   "ours": "",
+   "link": "none",
+   "url": "https://pay.nuphy.com/products/nuphy-air75-he-magnetic-switch-gaming-keyboard",
+   "price": "$129.95 (base variants sold out; Jade Pro $149.95 in stock)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "profile": "low profile",
+    "layout": "75%",
+    "wireless": "cable only (RTINGS)",
+    "latency": "under 0.8 ms (HLPlanet)"
+   },
+   "tested_by": [
+    "HLPlanet: favourite 75%, https://www.hlplanet.com/keyboards-hall-effect-switches/",
+    "RTINGS: low-profile magnetic alternative, https://www.rtings.com/keyboard/reviews/best/low-profile"
+   ]
+  },
+  {
+   "product": "NuPhy Air60 HE",
+   "brand": "NuPhy",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DHKGHL2B",
+   "price": "$87.96 (NuPhy $119.95, all variants sold out)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "profile": "low profile",
+    "layout": "60%",
+    "wireless": "cable only",
+    "polling": "8,000 Hz"
+   },
+   "tested_by": [
+    "HLPlanet: low-profile pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "Wooting 80HE / 80HE+",
+   "brand": "Wooting",
+   "ours": "",
+   "link": "none",
+   "url": "https://wooting.io/wooting-80he-plus",
+   "price": "80HE+ from $199.99 (80HE $249.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "Hall effect",
+    "layout": "80% TKL",
+    "wireless": "cable only",
+    "polling": "8,000 Hz",
+    "rt_step": "0.1 mm",
+    "software": "HLPlanet #1"
+   },
+   "tested_by": [
+    "RTINGS: best gaming keyboard, https://www.rtings.com/keyboard/reviews/best/by-usage/gaming",
+    "HLPlanet: 0.42 ms, https://www.hlplanet.com/keyboards-hall-effect-switches/"
+   ]
+  },
+  {
+   "product": "Lofree Hyzen",
+   "brand": "Lofree",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
+   "price": "$269 wired / $299 tri-mode",
+   "price_read": "2026-12-08",
+   "figures": {
+    "sensor": "TMR hybrid mechanical-magnetic (Kailh Nexus)",
+    "layout": "65%, 68 keys",
+    "case": "CNC aluminum",
+    "wireless": "8,000 Hz wired and 2.4 GHz",
+    "battery": "10,000 mAh"
+   },
+   "tested_by": [
+    "Notebookcheck: no missed inputs at 8K on 2.4 GHz, about a week per charge, https://www.notebookcheck.net/Lofree-Hyzen-Magnetic-Mechanical-keyboard-review-Best-of-both-worlds.1343966.0.html"
    ]
   },
   {
@@ -422,17 +682,17 @@
    "brand": "NuPhy",
    "ours": "nuphy-air75-v3",
    "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0FFGD42TM",
-   "price": "$139.95",
-   "price_read": "2026-12-01",
+   "url": "https://www.amazon.com/dp/B0FFG49DGP",
+   "price": "$125.96 (Blush silent; B0FFGD42TM $118.96)",
+   "price_read": "2026-12-08",
    "figures": {
     "sensor": "mechanical",
     "profile": "low profile",
-    "polling": "1,000 Hz USB-C/2.4 GHz, 125 Hz Bluetooth",
-    "layout": "75%"
+    "layout": "75%",
+    "noise": "Blush silent option"
    },
    "tested_by": [
-    "Notebookcheck: spec table polling 1,000/125 Hz (record)"
+    "RTINGS: best low-profile keyboard, https://www.rtings.com/keyboard/reviews/best/low-profile"
    ]
   },
   {
@@ -441,14 +701,17 @@
    "ours": "lofree-flow-2-84",
    "link": "program",
    "url": "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard",
-   "price": "$159",
-   "price_read": "2026-11-21",
+   "price": "$159 Pulse/Surfer, $169 Void silent (15% off in cart)",
+   "price_read": "2026-12-08",
    "figures": {
+    "sensor": "mechanical",
     "profile": "low profile",
     "case": "aluminum",
-    "layout": "75%"
+    "noise": "Void silent option"
    },
-   "tested_by": []
+   "tested_by": [
+    "RTINGS: alternative to the Air75 V3 (2026-03-31 update), https://www.rtings.com/keyboard/reviews/best/low-profile"
+   ]
   },
   {
    "product": "Lofree Flow 2 100",
@@ -457,40 +720,12 @@
    "link": "program",
    "url": "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard",
    "price": "$169",
-   "price_read": "2026-12-01",
+   "price_read": "2026-12-08",
    "figures": {
+    "sensor": "mechanical",
     "profile": "low profile",
-    "case": "aluminum",
-    "layout": "96% with number pad"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Lofree Flow Lite 2 100",
-   "brand": "Lofree",
-   "ours": "lofree-flow-lite-2-100",
-   "link": "program",
-   "url": "https://www.lofree.co/products/flow-lite-2-100-low-profile-mechanical-keyboard",
-   "price": "$119",
-   "price_read": "2026-11-30",
-   "figures": {
-    "profile": "low profile, 22 mm",
-    "case": "plastic",
-    "layout": "100 keys with number pad"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Lofree Flow100",
-   "brand": "Lofree",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://www.lofree.co/products/lofree-flow100",
-   "price": "$129",
-   "price_read": "2026-12-01",
-   "figures": {
-    "profile": "low profile",
-    "layout": "100 (number pad)"
+    "layout": "96% number pad",
+    "case": "aluminum"
    },
    "tested_by": []
   },
@@ -501,146 +736,11 @@
    "link": "store-no-record",
    "url": "https://www.lofree.co/products/flow-lite100-mechanical-keyboard",
    "price": "$109",
-   "price_read": "2026-12-01",
-   "figures": {
-    "profile": "low profile",
-    "wireless": "tri-mode",
-    "layout": "100 (number pad)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Wooting 80HE",
-   "brand": "Wooting",
-   "ours": "",
-   "link": "none",
-   "url": "https://wooting.io/wooting-80he",
-   "price": "$249.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "rt_step": "0.1-4.0 mm, 0.1 mm steps",
-    "polling": "8,000 Hz",
-    "wireless": "cable only",
-    "latency": "0.42 ms"
-   },
-   "tested_by": [
-    "HLPlanet: 0.42 ms, https://www.hlplanet.com/keyboards-hall-effect-switches/"
-   ]
-  },
-  {
-   "product": "Keychron K2 HE",
-   "brand": "Keychron",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0DCVQBMVP",
-   "price": "$129.99 (Amazon); keychron.com all variants sold out",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "wireless": "1,000 Hz all modes",
-    "layout": "75%"
-   },
-   "tested_by": [
-    "HLPlanet: best wireless pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
-   ]
-  },
-  {
-   "product": "Keychron K10 HE",
-   "brand": "Keychron",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0DXZPH1GN",
-   "price": "$93.99 (Nebula switch listing); $144.99-$149.99 other listings",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "layout": "100% with number pad",
-    "wireless": "tri-mode"
-   },
-   "tested_by": [
-    "HLPlanet: best full-size pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
-   ]
-  },
-  {
-   "product": "EPOMAKER HE108",
-   "brand": "Epomaker",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0GLY9S2F9",
-   "price": "$95.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "layout": "full size with number pad",
-    "polling": "8K (listing title)",
-    "wireless": "wireless, 10,000 mAh (listing title)"
-   },
-   "tested_by": [
-    "HLPlanet: budget full-size pick, https://www.hlplanet.com/keyboards-hall-effect-switches/"
-   ]
-  },
-  {
-   "product": "Corsair Vanguard Pro 96",
-   "brand": "Corsair",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0FKHPRZ45",
-   "price": "$149.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "layout": "96% with number pad",
-    "polling": "8,000 Hz",
-    "wireless": "cable only",
-    "extras": "1.9-inch 320x170 LCD"
-   },
-   "tested_by": [
-    "PC Guide (Aaron Ritchie): specs and $149.99 deal, https://www.pcguide.com/deals/corsair-vanguard-pro-96-hall-effect-149-amazon-cyber-monday/"
-   ]
-  },
-  {
-   "product": "AULA WIN68 HE",
-   "brand": "AULA",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0DT43NNNF",
-   "price": "$39.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "sensor": "Hall effect",
-    "polling": "8,000 Hz (title)",
-    "wireless": "cable only",
-    "layout": "65%"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "EPOMAKER x AULA F75 Max",
-   "brand": "Epomaker",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0DPWX3WTL",
-   "price": "$82.99",
-   "price_read": "2026-12-01",
+   "price_read": "2026-12-08",
    "figures": {
     "sensor": "mechanical",
-    "extras": "TFT screen + knob",
-    "layout": "75%"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Redragon S136 (K628 PRO + M693)",
-   "brand": "Redragon",
-   "ours": "redragon-s136-k628-m693-combo",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0D8MD5RLL",
-   "price": "$49.99",
-   "price_read": "2026-12-01",
-   "figures": {
-    "wireless": "one shared 2.4 GHz dongle",
-    "layout": "75%"
+    "profile": "low profile",
+    "layout": "number pad"
    },
    "tested_by": []
   }
@@ -651,164 +751,129 @@
    "ptype": "finder",
    "question": "which Hall effect keyboard has a number pad",
    "axes": {
-    "sensor": "Hall effect",
-    "layout": "number pad"
+    "layout": "number pad (96% to 100%)",
+    "sensor": "Hall effect"
    },
-   "why": "ChatGPT asked about the number pad in 5 of 6 chats. HLPlanet keeps a 'best full-size (96%)' section, and three full-size magnetic boards are now at $94-$150 on Amazon.",
+   "why": "ChatGPT asked about a number pad in 5 of 6 chats, and 'best hall effect keyboard full size' is suggested. HLPlanet's full-size picks are the Keychron K10 HE and the Epomaker HE108.",
    "sources": [
     "https://www.hlplanet.com/keyboards-hall-effect-switches/",
-    "https://www.pcguide.com/deals/corsair-vanguard-pro-96-hall-effect-149-amazon-cyber-monday/"
+    "https://terminalgamer.com/2026/12/06/best-gaming-keyboards-2026-based-on-terminal-gamer-reviews/"
    ],
-   "asked": "Suggestions 'hall effect keyboard with numpad' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+) and 'best hall effect keyboard full size' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+), both read 2026-12-01.",
+   "asked": "Suggestions 'hall effect keyboard with numpad' and 'best hall effect keyboard full size' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+); ChatGPT number-pad question in 5 of 6 chats",
    "hunch": false,
    "top3": [
     {
      "product": "Keychron K10 HE",
-     "why": "HLPlanet's best full-size pick; 100% with tri-mode wireless; $93.99 on Amazon (Nebula listing) on 2026-12-01"
+     "why": "HLPlanet's best full-size, wireless, $134.99"
     },
     {
-     "product": "EPOMAKER HE108",
-     "why": "HLPlanet's budget full-size pick; 8K and 10,000 mAh per listing; $95.99 on Amazon"
+     "product": "Epomaker HE108",
+     "why": "HLPlanet's budget full-size pick and Terminal Gamer's best HE full-size (2026-12-06); 8,000 Hz on 2.4 GHz; $79.99 on Amazon"
     },
     {
      "product": "Corsair Vanguard Pro 96",
-     "why": "96% with number pad, 8,000 Hz, 1.9-inch LCD, wired; $149.99 on Amazon (PC Guide)"
+     "why": "96% with a 1.9-inch screen; now $229.99"
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0DXZPH1GN",
-    "https://www.amazon.com/dp/B0GLY9S2F9"
+    "keychron-k10-he-lime-amazon",
+    "https://www.amazon.com/dp/B0H9QMKML7",
+    "corsair-vanguard-pro-96-amazon"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "None of our program brands sells a magnetic board with a number pad (Gamakay's TK101 is mechanical). All three leaders are on Amazon with our tag, which is how this ranks 1. K10 HE prices differ by listing ($93.99 Nebula, $144.99-$149.99 others), so check which variant is the $93.99 one and whether that price is Prime-only. Keychron rates its HE boards 1,000 Hz on all connections. Check the HE108's 8K claim per connection on Epomaker's page.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-01",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0DXZPH1GN, https://www.amazon.com/dp/B0GLY9S2F9",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.27,
-    "score": 0.318
-   },
+   "covered_by": "hall-effect-keyboard-with-number-pad",
+   "notes": "Vanguard Pro 96 went from $149.99 (12-01) to $229 on Amazon and $229.99 at Corsair. The HE108 is $99.99 at Epomaker but $79.99 on Amazon (B0H9QMKML7), so it can now be linked. Among near-ties at the top end, SteelSeries Apex Pro Gen 3 Full Size ($234.99, program) sits beside the Vanguard.",
+   "product": {},
    "status": "built",
+   "page": "hall-effect-keyboard-with-number-pad",
    "run": "2026-12-01-pf-01",
-   "page": "hall-effect-keyboard-with-number-pad"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "he-screen",
    "ptype": "finder",
    "question": "which Hall effect keyboard has a screen",
    "axes": {
-    "sensor": "Hall effect",
     "extras": "screen"
    },
-   "why": "Screens are no longer premium-only: Gamakay's TK75HE V2 ($79.19) and TK75 TMR ($89.99, 0.85-inch TFT) have one, and so does Corsair's Vanguard Pro 96 ($149.99, 1.9-inch LCD).",
+   "why": "'hall effect keyboard with screen' is the first suggestion for 'hall effect keyboard with'. Screens now run from a 0.85-inch TFT on a $90 board to Corsair's 1.9-inch LCD.",
    "sources": [
-    "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
-    "https://gamakay.com/products/gamakay-tk75he-v2-8k-polling-rate-rt-accuracy-hall-effect-keyboard",
-    "https://www.pcguide.com/deals/corsair-vanguard-pro-96-hall-effect-149-amazon-cyber-monday/"
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+",
+    "https://www.corsair.com/us/en/p/keyboards/ch-91e911g-na/vanguard-pro-96-hall-effect-gaming-keyboard-ch-91e911g-na"
    ],
-   "asked": "'hall effect keyboard with screen' is the first completion of 'hall effect keyboard with' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+, 2026-12-01).",
+   "asked": "Suggestion 'hall effect keyboard with screen' (2026-12-08)",
    "hunch": false,
    "top3": [
     {
+     "product": "Turtle Beach KB7",
+     "why": "4.3-inch touch screen, Hall effect, 8,000 Hz; $149.99 and sold out on 2026-12-01 (memory read, not re-read today)"
+    },
+    {
      "product": "Corsair Vanguard Pro 96",
-     "why": "Largest screen in reach (1.9-inch 320x170 LCD), adds a number pad and 8,000 Hz; $149.99 but wired only"
+     "why": "1.9-inch 320 x 170 IPS, number pad; $229.99"
     },
     {
      "product": "Gamakay TK75 TMR",
-     "why": "0.85-inch TFT plus knob, 8,000 Hz on USB-C and 2.4 GHz, 8,000 mAh; $89.99"
-    },
-    {
-     "product": "Gamakay TK75HE V2",
-     "why": "Cheapest Hall effect board with a screen found ($79.19), with knob and silent Phoenix V3 option; screen size not stated"
+     "why": "0.85-inch TFT, 8,000 Hz on 2.4 GHz; $89.99 Amazon"
     }
    ],
    "ours": [
-    "gamakay-tk75-tmr",
-    "gamakay-tk75he-v2"
+    "corsair-vanguard-pro-96-amazon",
+    "gamakay-tk75-tmr"
    ],
    "ours_rank": 2,
-   "covered_by": "",
-   "notes": "Our records for both Gamakay boards leave out the screen; add it. Gamakay gives no screen size for the TK75HE V2, so read the manual. Rivals to check: Turtle Beach KB7 ($200, 4.3-inch touch, map of 2026-11-27) and MelGeek Centauri 80 ($399, 1.78-inch OLED). Amazon titles for both Gamakay boards say 'TFT Screen' (TK75 TMR $99.99, TK75HE V2 $85.99 on Amazon versus $89.99 and $79.19 direct).",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
-   "first_seen": "2026-11-27",
-   "gate": {
-    "date": "2026-12-01",
-    "passed": true,
-    "ours": "gamakay-tk75-tmr, gamakay-tk75he-v2",
-    "demand": 0.0,
-    "value": 0.3,
-    "prior": 1.27,
-    "score": 0.152
-   },
+   "covered_by": "hall-effect-keyboard-with-screen",
+   "notes": "Re-check KB7 stock. If it is still sold out, the Vanguard Pro 96 leads. The page must carry the Vanguard at $229, not $149.99.",
+   "product": {},
    "status": "built",
+   "page": "hall-effect-keyboard-with-screen",
    "run": "2026-12-01-pf-02",
-   "page": "hall-effect-keyboard-with-screen"
+   "first_seen": "2026-11-27"
   },
   {
    "id": "lp-he",
    "ptype": "finder",
    "question": "which low profile keyboards have Hall effect switches",
    "axes": {
-    "sensor": "Hall effect",
-    "profile": "low profile"
+    "profile": "low profile + Hall effect"
    },
-   "why": "HLPlanet keeps a low-profile Hall effect section (NuPhy Air60 HE, Air75 HE, Keychron K3 HE, MADE68 Air). Travel is shorter: Keychron states 0.2-2.9 mm on the K3 HE.",
+   "why": "Few boards combine short keys with magnetic switches. HLPlanet lists the NuPhy Air60 HE, NuPhy Air75 HE and Keychron K3 HE, and RTINGS names the Air75 HE as its magnetic low-profile option.",
    "sources": [
-    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "https://www.hlplanet.com/keyboards-hall-effect-switches/",
+    "https://www.rtings.com/keyboard/reviews/best/low-profile"
    ],
-   "asked": "ChatGPT offered the NuPhy Air60 HE as the 'short, low-profile keys, maximum mouse space' choice in 2 of 6 chats; suggestion 'best low profile mechanical keyboard for gaming' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+mechanical+keyboard+).",
+   "asked": "Suggestion 'best low profile keyboard for gaming' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+keyboard+); ChatGPT offered the NuPhy Air60 HE for 'short, low-profile keys and maximum mouse space'",
    "hunch": false,
    "top3": [
     {
      "product": "NuPhy Air75 HE",
-     "why": "HLPlanet's favorite 75% and listed with a latency 'below 0.8 ms'"
+     "why": "HLPlanet's favourite 75%, under 0.8 ms; RTINGS's magnetic low-profile pick; $129.95, wired only"
     },
     {
      "product": "NuPhy Air60 HE",
-     "why": "HLPlanet low-profile pick; ChatGPT's low-profile magnetic choice (wired only)"
+     "why": "HLPlanet low-profile pick, 60%, 8,000 Hz; $87.96 on Amazon, sold out at NuPhy ($119.95)"
     },
     {
      "product": "Keychron K3 HE",
-     "why": "Low-profile 75% with 0.2-2.9 mm actuation (Keychron)"
+     "why": "HLPlanet's wireless low-profile Hall effect pick"
     }
    ],
-   "ours": [],
-   "ours_rank": 0,
+   "ours": [
+    "https://www.amazon.com/dp/B0DHKGHL2B"
+   ],
+   "ours_rank": 2,
    "covered_by": "",
-   "notes": "Neither Lofree nor Gamakay makes a low-profile magnetic board, so we lack a partner here. Today's prices could not be read (nuphy.com 429, Amazon search walled). HLPlanet listed the Air75 HE at $129.95 and the Air60 HE at $119.95 on 2026-10-26. Amazon may carry the NuPhy boards under our tag; find their ASINs.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Under the 12-08 Amazon rule this moves from 0 to 2. Before linking, check that the Air60 HE Amazon offer is sold new by NuPhy or Amazon. The Air75 HE isn't on Amazon, and its base variants are sold out at NuPhy. I didn't read a K3 HE price. Our /best-low-profile-keyboard-for-gaming page drew 0 visits; this finder can replace or link from it.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
-    "passed": false,
-    "failed": "ours",
-    "reason": "none of the products we link is in the top three"
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0DHKGHL2B",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.5,
+    "score": 0.3
    }
   },
   {
@@ -816,48 +881,47 @@
    "ptype": "numbered",
    "question": "best Hall effect keyboard under $150",
    "axes": {
-    "sensor": "Hall effect",
-    "price": "150"
+    "price": "150",
+    "sensor": "Hall effect"
    },
-   "why": "'best hall effect keyboard under 150' is a suggestion today. The $150 line separates the mid-tier boards (K2 HE $129.99, Vanguard Pro 96 $149.99) from Wooting's 80HE ($249.99).",
+   "why": "A suggested tier. Under $150 buys wireless 75% boards from the makers HLPlanet ranks 2nd and 3rd for software (Keychron, NuPhy), which the under-$100 tier doesn't.",
    "sources": [
     "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+",
-    "https://wooting.io/wooting-80he"
+    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
-   "asked": "Google suggestion (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+), read 2026-12-01; ChatGPT priced its picks at $103.99-$139.95.",
+   "asked": "Suggestion 'best hall effect keyboard under 150' (2026-12-08)",
    "hunch": false,
    "top3": [
     {
-     "product": "NuPhy Air75 HE",
-     "why": "HLPlanet's favorite 75%, measured below 0.8 ms"
-    },
-    {
      "product": "Keychron K2 HE",
-     "why": "HLPlanet's best wireless; $129.99 on Amazon (keychron.com sold out)"
+     "why": "HLPlanet's best wireless #1, ChatGPT's value pick; $129.99 at Keychron and Amazon"
     },
     {
-     "product": "Corsair Vanguard Pro 96",
-     "why": "8,000 Hz, number pad and LCD at $149.99 on Amazon"
+     "product": "NuPhy Air75 HE",
+     "why": "HLPlanet's favourite 75%, under 0.8 ms, low profile; $129.95, wired only"
+    },
+    {
+     "product": "Gamakay TK75HE V2",
+     "why": "HLPlanet best budget #2 and best wireless #3; $84.99, $76.50 with GK10"
     }
    ],
-   "ours": [],
-   "ours_rank": 0,
+   "ours": [
+    "https://www.amazon.com/dp/B0GWVDTTRP",
+    "gamakay-tk75he-v2"
+   ],
+   "ours_rank": 1,
    "covered_by": "",
-   "notes": "Gamakay's TK75 TMR ($89.99, HLPlanet OSLTT 0.60 ms per our research) beats these on measured latency but is not anyone's pick under $150. Rank it only if the page ranks on bench latency. The K2 HE was $111.99 on Amazon on 2026-11-30 (Mac Observer) and $129.99 on 2026-12-01. The Vanguard's $149.99 is a Cyber Monday price against a $229.99 list, so it may not last.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "The Vanguard Pro 96 has left this tier ($229). The K2 HE has two Amazon ASINs: B0GWVDTTRP is $129.99 (matches Keychron) and B0DCVPGB9N is $139.99. Confirm the switch variant matches. Keychron is rated 1,000 Hz wireless and Gamakay 8,000 Hz on 2.4 GHz, so the page should state polling per connection.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
-    "passed": false,
-    "failed": "ours",
-    "reason": "none of the products we link is in the top three"
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0GWVDTTRP, gamakay-tk75he-v2",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 1.64,
+    "score": 0.246
    }
   },
   {
@@ -865,47 +929,42 @@
    "ptype": "numbered",
    "question": "best Hall effect keyboard under $100",
    "axes": {
-    "sensor": "Hall effect",
-    "price": "100"
+    "price": "100",
+    "sensor": "Hall effect"
    },
-   "why": "The most-suggested tier. HLPlanet's 'best budget' picks are the Yunzii RT75 Pro and Gamakay TK75 HE V2.",
+   "why": "The most-suggested tier. HLPlanet's three budget picks sit under it.",
    "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+",
     "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
-   "asked": "Suggestion 'best hall effect keyboard under 100' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+).",
+   "asked": "Suggestion 'best hall effect keyboard under 100' (2026-12-08); ChatGPT budget 'roughly $100'",
    "hunch": false,
    "top3": [
     {
-     "product": "YUNZII RT75 Pro",
-     "why": "HLPlanet best budget; 0.65 ms wired / 1.01 ms 2.4 GHz; $66.39 on Amazon"
+     "product": "Yunzii RT75 Pro",
+     "why": "HLPlanet best budget #1; 0.65 ms wired / 1.01 ms 2.4 GHz measured; $66.39"
     },
     {
      "product": "Gamakay TK75HE V2",
-     "why": "HLPlanet best budget and best wireless; $79.19"
+     "why": "HLPlanet budget #2; silent option; $76.50 with code"
     },
     {
-     "product": "Keychron K10 HE",
-     "why": "Full size with number pad, now $93.99 on Amazon"
+     "product": "Aula WIN60 HE",
+     "why": "HLPlanet budget #3; $36.79; wired; poor software"
     }
    ],
    "ours": [
     "yunzii-rt75-pro",
-    "gamakay-tk75he-v2"
+    "gamakay-tk75he-v2",
+    "https://www.amazon.com/dp/B0DSMWJD6M"
    ],
    "ours_rank": 1,
    "covered_by": "best-hall-effect-keyboard-under-100",
-   "notes": "Ours moves from 3rd to 1st on HLPlanet's picks. Add the K10 HE and Epomaker HE108 ($95.99) to the page as full-size options.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "RT75 Pro fell to $66.39 on Amazon. The Epomaker HE108 ($79.99 Amazon) is the number-pad option under $100.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-hall-effect-keyboard-under-100"
@@ -916,47 +975,42 @@
    "ptype": "numbered",
    "question": "best Hall effect keyboard under $50",
    "axes": {
-    "sensor": "Hall effect",
-    "price": "50"
+    "price": "50",
+    "sensor": "Hall effect"
    },
-   "why": "A searched tier where wired magnetic boards start.",
+   "why": "A suggested tier where only wired 60-65% boards and one pre-order wireless board fit.",
    "sources": [
-    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+"
    ],
-   "asked": "Suggestion 'best hall effect keyboard budget' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+).",
+   "asked": "Suggestion 'best hall effect keyboard under 50' (2026-12-08)",
    "hunch": false,
    "top3": [
     {
-     "product": "MCHOSE Ace 68",
-     "why": "HLPlanet measured 0.3 ms, among its best-latency boards"
+     "product": "Aula WIN60 HE",
+     "why": "HLPlanet budget pick; 8,000 Hz; $36.79 on Amazon"
     },
     {
-     "product": "AULA WIN68 HE",
-     "why": "$39.99 on Amazon, 8,000 Hz per title"
+     "product": "MCHOSE Ace 60",
+     "why": "HLPlanet's budget 60% pick at $49.99 (HLPlanet's price)"
     },
     {
-     "product": "AULA WIN60 HE",
-     "why": "HLPlanet budget pick at $39.99 (with a warning about its software)"
+     "product": "MonsGeek FUN60 Pro",
+     "why": "$29.99-34.99 with 8,000 Hz on 2.4 GHz for the tri-mode version; pre-order shipping from mid-December, no named test"
     }
    ],
-   "ours": [],
-   "ours_rank": 0,
+   "ours": [
+    "https://www.amazon.com/dp/B0DSMWJD6M"
+   ],
+   "ours_rank": 1,
    "covered_by": "best-hall-effect-keyboard-under-50",
-   "notes": "Gamakay's NS68 ($36.79) reads sold out on gamakay.com on 2026-12-01. The MCHOSE price could not be read today (store 403).",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Under the 12-08 rule this moves from 0 to 1 through the Aula on Amazon. Our HE68 Lite ($40.49) has no named test. The FUN60 Pro on Amazon is $44.99, more than 15% over MonsGeek's price, so don't link it. Read MCHOSE's own price before the page uses it.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "passed": false,
-    "failed": "ours",
-    "reason": "none of the products we link is in the top three"
+    "failed": "uncovered",
+    "reason": "covered by /best-hall-effect-keyboard-under-50"
    }
   },
   {
@@ -964,49 +1018,42 @@
    "ptype": "numbered",
    "question": "best 75% Hall effect keyboard under $100",
    "axes": {
-    "sensor": "Hall effect",
-    "layout": "75%",
-    "price": "100"
+    "price": "100",
+    "layout": "75%"
    },
-   "why": "Both of HLPlanet's 75% budget picks are under $100.",
+   "why": "'best hall effect keyboard 75' is suggested, and HLPlanet's two top budget picks are 75% boards under $100.",
    "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+",
     "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
-   "asked": "ChatGPT's compact picks were 75% ('compact 75% layout with arrows and function keys').",
+   "asked": "Suggestion 'best hall effect keyboard 75' (2026-12-08)",
    "hunch": false,
    "top3": [
     {
-     "product": "Gamakay TK75 TMR",
-     "why": "0.60/0.75 ms measured (HLPlanet), 8K on 2.4 GHz, screen, $89.99"
-    },
-    {
-     "product": "YUNZII RT75 Pro",
-     "why": "0.65/1.01 ms, $66.39 Amazon"
+     "product": "Yunzii RT75 Pro",
+     "why": "HLPlanet best budget #1, measured 0.65 ms; $66.39"
     },
     {
      "product": "Gamakay TK75HE V2",
-     "why": "HLPlanet budget pick, $79.19"
+     "why": "HLPlanet budget #2; $76.50 with code / $77.39 Amazon"
+    },
+    {
+     "product": "Gamakay TK75 TMR",
+     "why": "TMR, 8,000 Hz on 2.4 GHz, 0.60 ms measured; $89.99"
     }
    ],
    "ours": [
-    "gamakay-tk75-tmr",
     "yunzii-rt75-pro",
-    "gamakay-tk75he-v2"
+    "gamakay-tk75he-v2",
+    "gamakay-tk75-tmr"
    ],
    "ours_rank": 1,
    "covered_by": "best-75-percent-hall-effect-keyboard-under-100",
-   "notes": "The page drew 6 visits and no clicks. Add the screen and knob to the Gamakay entries.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Gamakay's Amazon listings are now at or under the store-with-code price. Prefer the program link at a near-tie.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-75-percent-hall-effect-keyboard-under-100"
@@ -1019,42 +1066,34 @@
    "axes": {
     "extras": "knob"
    },
-   "why": "Knobs start at $63.99 (NS75).",
+   "why": "'hall effect keyboard with knob' and 'with volume knob' are both suggested.",
    "sources": [
-    "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger"
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
    ],
-   "asked": "Suggestions 'with knob' and 'with volume knob' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+).",
+   "asked": "Suggestions 'hall effect keyboard with knob' / 'with volume knob' (2026-12-08)",
    "hunch": false,
    "top3": [
     {
      "product": "Gamakay NS75",
-     "why": "Knob at $63.99, 8K"
+     "why": "Knob, 8,000 Hz, silent option; $63.00 with code"
     },
     {
-     "product": "Gamakay TK75 TMR",
-     "why": "Knob plus 0.85-inch TFT, 8K on 2.4 GHz, $89.99"
+     "product": "Wooting 80HE+",
+     "why": "Lekker Knob Large pre-installed on the Zinc prebuilt (arrives mid-December); from $199.99"
     },
     {
-     "product": "Gamakay TK75HE V2",
-     "why": "CNC knob plus TFT, $79.19"
+     "product": "Corsair Vanguard Pro 96",
+     "why": "Rotary dial with number pad; $229.99"
     }
    ],
    "ours": [
     "gamakay-ns75",
-    "gamakay-tk75-tmr",
-    "gamakay-tk75he-v2"
+    "corsair-vanguard-pro-96-amazon"
    ],
    "ours_rank": 1,
    "covered_by": "hall-effect-keyboard-with-volume-knob",
-   "notes": "Built 2026-11-29.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "The Wooting knob is only on the Zinc prebuilt or sold separately.",
+   "product": {},
    "status": "built",
    "page": "hall-effect-keyboard-with-volume-knob",
    "run": "2026-11-29-pf-07",
@@ -1065,44 +1104,38 @@
    "ptype": "numbered",
    "question": "best wireless Hall effect keyboard under $100",
    "axes": {
-    "wireless": "8,000 Hz on 2.4 GHz",
-    "price": "100"
+    "price": "100",
+    "wireless": "8,000 Hz on 2.4 GHz"
    },
-   "why": "HLPlanet's best-wireless list includes the Gamakay TK75HE V2.",
+   "why": "'best budget wireless hall effect keyboard' is suggested. HLPlanet's best-wireless list has two boards under $100.",
    "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+wireless+hall+effect+keyboard+",
     "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
-   "asked": "Suggestion 'best tmr keyboard wireless'; ChatGPT's wireless/wired split.",
+   "asked": "Suggestion 'best budget wireless hall effect keyboard' (2026-12-08)",
    "hunch": false,
    "top3": [
     {
-     "product": "Gamakay TK75 TMR",
-     "why": "8K on 2.4 GHz, 8,000 mAh, $89.99"
+     "product": "Yunzii RT75 Pro",
+     "why": "1.01 ms measured on 2.4 GHz; $66.39"
     },
     {
-     "product": "YUNZII RT75 Pro",
-     "why": "8K on 2.4 GHz, 1.01 ms measured wireless, $66.39"
+     "product": "Yunzii RT80",
+     "why": "HLPlanet best wireless #2 at $59.99 (HLPlanet's price)"
     },
     {
-     "product": "Keychron K10 HE",
-     "why": "Wireless with number pad, $93.99 (1,000 Hz)"
+     "product": "Gamakay TK75HE V2",
+     "why": "HLPlanet best wireless #3; $76.50 with code"
     }
    ],
    "ours": [
-    "gamakay-tk75-tmr",
-    "yunzii-rt75-pro"
+    "yunzii-rt75-pro",
+    "gamakay-tk75he-v2"
    ],
    "ours_rank": 1,
    "covered_by": "best-wireless-hall-effect-keyboard-under-100",
-   "notes": "Built 2026-11-29.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "The MonsGeek FUN60 Ultra TMR ($79.99-89.99, RTINGS budget wireless gaming pick) is a 60% rival.",
+   "product": {},
    "status": "built",
    "page": "best-wireless-hall-effect-keyboard-under-100",
    "run": "2026-11-29-pf-05",
@@ -1116,32 +1149,35 @@
     "sensor": "TMR",
     "wireless": "8,000 Hz on 2.4 GHz"
    },
-   "why": "Gamakay states 8,000 Hz on USB-C and 2.4 GHz for the TK75 TMR.",
+   "why": "TMR boards split by wireless polling: Gamakay and MonsGeek state 8,000 Hz on 2.4 GHz, while Keychron's K10 HE is rated 1,000 Hz.",
    "sources": [
+    "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/",
     "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate"
    ],
-   "asked": "Suggestion 'best tmr keyboard wireless' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+tmr+keyboard+).",
+   "asked": "Suggestion 'best tmr keyboard wireless' (map of 2026-12-01)",
    "hunch": false,
    "top3": [
     {
      "product": "Gamakay TK75 TMR",
-     "why": "8K wired and 2.4 GHz, $89.99"
+     "why": "8,000 Hz on 2.4 GHz, 0.75 ms measured on 2.4 GHz"
+    },
+    {
+     "product": "MonsGeek FUN60 Ultra TMR",
+     "why": "8,000 Hz on 2.4 GHz, aluminum case, $79.99-89.99"
+    },
+    {
+     "product": "Keychron K10 HE",
+     "why": "TMR full-size, 1,000 Hz on 2.4 GHz, $134.99"
     }
    ],
    "ours": [
-    "gamakay-tk75-tmr"
+    "gamakay-tk75-tmr",
+    "keychron-k10-he-lime-amazon"
    ],
    "ours_rank": 1,
    "covered_by": "which-tmr-keyboard-is-wireless",
-   "notes": "Built 2026-11-29.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "",
+   "product": {},
    "status": "built",
    "page": "which-tmr-keyboard-is-wireless",
    "run": "2026-11-29-pf-07",
@@ -1155,16 +1191,20 @@
     "sensor": "TMR",
     "price": "100"
    },
-   "why": "A searched TMR tier.",
+   "why": "Suggested in the 12-01 map. HLPlanet's TMR list puts only the MonsGeek FUN60 under $100, and Gamakay's TK75 TMR is $89.99 on Amazon.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+tmr+keyboard+"
+    "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
-   "asked": "Suggestion 'best tmr keyboard under 100' and 'budget' (2026-12-01).",
+   "asked": "Suggestion 'best tmr keyboard under 100' (map of 2026-12-01)",
    "hunch": false,
    "top3": [
     {
+     "product": "MonsGeek FUN60 Ultra TMR",
+     "why": "RTINGS budget wireless gaming pick (FUN60 Ultra), aluminum, $79.99-89.99"
+    },
+    {
      "product": "Gamakay TK75 TMR",
-     "why": "$89.99, 8K on 2.4 GHz, screen and knob"
+     "why": "75% with screen, 0.60 ms measured, $89.99"
     }
    ],
    "ours": [
@@ -1172,18 +1212,11 @@
    ],
    "ours_rank": 2,
    "covered_by": "best-tmr-keyboard-under-100",
-   "notes": "Rival TMR prices were not re-read today (Epomaker store 403).",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Only two TMR boards fit under $100. Epomaker HE75 v2 TMR ($125) and Womier SK75 TMR ($119.99) are over the line.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-tmr-keyboard-under-100"
@@ -1194,42 +1227,39 @@
    "ptype": "finder",
    "question": "which Hall effect keyboard also takes regular mechanical switches",
    "axes": {
-    "hotswap": "hybrid: magnetic or mechanical"
+    "hotswap": "takes magnetic or 5-pin mechanical"
    },
-   "why": "Gamakay says the TK75 TMR socket is 'Compatible with most magnetic switches and mechanical switches'.",
+   "why": "Only some magnetic sockets accept 5-pin mechanical switches. MonsGeek limits this to the FUN60 Ultra's TMR version, and Gamakay states it for the TK75 TMR.",
    "sources": [
-    "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
-    "https://epomaker.com/products/epomaker-he65-v2-tmr"
+    "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/"
    ],
-   "asked": "ChatGPT asked whether the configuration bought is hot-swappable (1 of 6 chats); suggestion 'best hall effect keyboard switches'.",
+   "asked": "",
    "hunch": true,
    "top3": [
     {
-     "product": "Epomaker HE65 V2 TMR",
-     "why": "Hybrid socket (map of 2026-11-27)"
+     "product": "MonsGeek FUN60 Ultra TMR",
+     "why": "5-pin mechanical hot-swap on TMR version; aluminum; $79.99-89.99"
     },
     {
      "product": "Gamakay TK75 TMR",
-     "why": "Hybrid socket, $89.99"
+     "why": "'Compatible with most magnetic switches and mechanical switches'; $89.99"
+    },
+    {
+     "product": "Lofree Hyzen",
+     "why": "Each Nexus switch is both mechanical and magnetic; $269"
     }
    ],
    "ours": [
-    "gamakay-tk75-tmr"
+    "gamakay-tk75-tmr",
+    "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard"
    ],
    "ours_rank": 2,
    "covered_by": "",
-   "notes": "Keychron's V6 Ultra Hybrid 8K (Kickstarter) is said to ship mid-December. That comes from a search result only; open the update page. Only two verified entries so far.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "I found no search suggestion for this today, so it rests on judgement. Hyzen is a different idea (one switch, two modes), and the page should keep it apart from hot-swap sockets.",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "demand",
     "reason": "a hunch, and no search suggestion completes the question"
@@ -1242,48 +1272,183 @@
    "axes": {
     "noise": "ships with silent magnetic switches"
    },
-   "why": "HLPlanet's silent picks are Gamakay boards with Phoenix switches.",
+   "why": "HLPlanet's silent picks are the Gamakay boards with Phoenix silent switches. This is the cluster's best-performing page.",
    "sources": [
     "https://www.hlplanet.com/keyboards-hall-effect-switches/"
    ],
-   "asked": "ChatGPT 'shared office / does noise matter?' (2 of 6 chats); this page has 18 visits and 1 sale.",
+   "asked": "ChatGPT noise question in 2 of 6 chats; HLPlanet silent section",
    "hunch": false,
    "top3": [
     {
      "product": "Gamakay TK75HE V2",
-     "why": "Phoenix V3 silent, $79.19"
+     "why": "Phoenix V3 silent, $76.50 with code"
     },
     {
      "product": "Gamakay NS75",
-     "why": "Phoenix V3 silent, $63.99"
+     "why": "Phoenix V3 silent, knob, $63.00 with code"
     },
     {
-     "product": "Gamakay TK75 TMR",
-     "why": "Ships with Phoenix V3, $89.99"
+     "product": "Keychron K10 HE Silent Banana",
+     "why": "Full-size silent TMR, $149.99 Amazon (B0GHQ2KW8N)"
     }
    ],
    "ours": [
     "gamakay-tk75he-v2",
-    "gamakay-ns75",
-    "gamakay-tk75-tmr"
+    "gamakay-ns75"
    ],
    "ours_rank": 1,
    "covered_by": "silent-hall-effect-keyboard",
-   "notes": "Lead: Amazon lists a 'Keychron K10 HE ... Silent Banana Switch' at $149.99 (B0GHQ2KW8N). Check whether it is a silent magnetic switch, which would make it the full-size silent option.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "",
+   "product": {},
    "first_seen": "2026-11-27",
    "gate": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /silent-hall-effect-keyboard"
+   }
+  },
+  {
+   "id": "lp-silent",
+   "ptype": "finder",
+   "question": "which low profile keyboard comes with silent switches",
+   "axes": {
+    "profile": "low profile",
+    "noise": "low profile with a silent switch option"
+   },
+   "why": "RTINGS's best low-profile board is picked partly for its silent switch option. ChatGPT told noise-sensitive shoppers to take the Air75 V3 with silent switches.",
+   "sources": [
+    "https://www.rtings.com/keyboard/reviews/best/low-profile",
+    "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard"
+   ],
+   "asked": "ChatGPT choice 'Air75 V3 with silent switches' / 'choose the silent switch option if noise matters' (2 of 6 chats); suggestions 'best low profile keyboard for office' and 'for work' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+keyboard+)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NuPhy Air75 V3 (Blush silent)",
+     "why": "RTINGS best low-profile keyboard, silent switch option; $125.96 Amazon"
+    },
+    {
+     "product": "Lofree Flow 2 84 (Void silent)",
+     "why": "Aluminum, Void silent linear, $169 page price, 15% off in cart"
+    },
+    {
+     "product": "Lofree Flow 2 68 (Void silent)",
+     "why": "65% aluminum with Void, $149 page price (record 2026-11-21)"
+    }
+   ],
+   "ours": [
+    "nuphy-air75-v3",
+    "lofree-flow-2-84",
+    "lofree-flow-2-68"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "This line follows the pattern of our best page (silent Hall effect). Check overlap with /best-quiet-mechanical-keyboard-for-the-office (2 visits). Confirm the NuPhy Blush price at NuPhy: pay.nuphy.com/products/air75-v3.js 404s, so find the real handle. The Void variant is $10 above the other Flow 2 84 variants.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "nuphy-air75-v3, lofree-flow-2-84, lofree-flow-2-68",
+    "demand": 0.0,
+    "value": 0.43,
+    "prior": 1.5,
+    "score": 0.323
+   }
+  },
+  {
+   "id": "he-aluminum",
+   "ptype": "finder",
+   "question": "which Hall effect keyboard has an aluminum case",
+   "axes": {
+    "case": "aluminum",
+    "sensor": "Hall effect"
+   },
+   "why": "Shoppers search for it by name, and makers charge a clear step for it: MonsGeek's aluminum FUN60 Ultra TMR is $79.99-89.99 against $29.99-34.99 for the plastic FUN60 Pro.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+",
+    "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/"
+   ],
+   "asked": "Suggestion 'hall effect keyboard with aluminum case' (2026-12-08); ChatGPT 'typing feel and an aluminum case' choice (2 of 6 chats)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MonsGeek FUN60 Ultra TMR",
+     "why": "Aluminum case, 8,000 Hz wired and 2.4 GHz, RTINGS budget wireless gaming pick; $79.99-89.99"
+    },
+    {
+     "product": "MonsGeek M1 V5 TMR",
+     "why": "Aluminum 75%, RTINGS notable mention; $149.99 Amazon"
+    },
+    {
+     "product": "Lofree Hyzen",
+     "why": "CNC aluminum 65%, 8,000 Hz on 2.4 GHz, Notebookcheck 'just short of perfect'; $269-299"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0FCS4JS2V",
+    "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Read MonsGeek's own M1 V5 TMR price before counting the Amazon link (15% rule); if it fails, ours_rank is 3 through the Hyzen. Keychron Q-series HE boards ($219.99-249.99, aluminum) are the premium rivals. The Wooting 80HE case is zinc, not aluminum.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0FCS4JS2V, https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.5,
+    "score": 0.3
+   }
+  },
+  {
+   "id": "hyzen",
+   "ptype": "product",
+   "question": "is the keyboard whose switches work as both mechanical and magnetic worth $269",
+   "axes": {
+    "sensor": "hybrid mechanical-magnetic",
+    "case": "aluminum"
+   },
+   "why": "Lofree's Hyzen is the only board I found whose switches act as both mechanical and magnetic. It is in stock at Lofree with no record of ours, and it places on the aluminum line.",
+   "sources": [
+    "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
+    "https://www.notebookcheck.net/Lofree-Hyzen-Magnetic-Mechanical-keyboard-review-Best-of-both-worlds.1343966.0.html"
+   ],
+   "asked": "Reviewed by Notebookcheck (2026-07-17, updated 10-05) and Tom's Guide (early-access review, https://www.tomsguide.com/computing/keyboards/lofree-hyzen-review)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Lofree Hyzen",
+     "why": "Hybrid Nexus switch, TMR, 8,000 Hz on 2.4 GHz, 10,000 mAh, aluminum"
+    }
+   ],
+   "ours": [
+    "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Notebookcheck's cons: expensive, fixed 12-degree angle, subtle tactile bump, no analog input; battery about a week in its use. Tom's Guide's early-access review criticized software, firmware and QC (headline seen in search; open the page before citing it). Variant 48972924977371 shows compare_at $198 below its $299 price, so don't print a 'was' price. Test whether the Lofree cart discount applies.",
+   "product": {
+    "brand": "Lofree",
+    "name": "Hyzen Mechanical Magnetic Keyboard",
+    "url": "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
+    "variant": "Space Gray / Tri-Mode (48972933726427); wired 48972933693659 $269",
+    "price": "$299 tri-mode / $269 wired (2026-12-08)",
+    "program": "cj:lofree"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
+    "demand": null,
+    "value": 0.43,
+    "prior": 0.77,
+    "score": 0.331
    }
   },
   {
@@ -1292,45 +1457,36 @@
    "question": "which low profile mechanical keyboard has a number pad",
    "axes": {
     "profile": "low profile",
-    "layout": "number pad"
+    "layout": "number pad (96% to 100%)"
    },
-   "why": "Low-profile number-pad boards span $109-$169 at Lofree alone.",
+   "why": "Number pad was ChatGPT's most-asked question, and ChatGPT's 'best with a number pad' pick was a low-profile board (Lofree Flow 2 100 at $175).",
    "sources": [
     "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
    ],
-   "asked": "Suggestions 'best low profile mechanical keyboard with numpad' and 'full size' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+mechanical+keyboard+).",
+   "asked": "ChatGPT number-pad question in 5 of 6 chats",
    "hunch": false,
    "top3": [
     {
      "product": "Lofree Flow 2 100",
-     "why": "ChatGPT's 'best with number pad'; aluminum; $169"
+     "why": "Aluminum, 96%; $169, $143.65 at checkout"
+    },
+    {
+     "product": "NuPhy Air100 V3",
+     "why": "Low profile, full size; $127.46 Amazon"
     },
     {
      "product": "Lofree Flow Lite 2 100",
-     "why": "$119, Echo 45 gf, hot-swap"
-    },
-    {
-     "product": "Lofree Flow Lite100",
-     "why": "$109, tri-mode (no record yet)"
+     "why": "Plastic, $119, $101.15 at checkout"
     }
    ],
    "ours": [
     "lofree-flow-2-100",
-    "lofree-flow-lite-2-100",
-    "https://www.lofree.co/products/flow-lite100-mechanical-keyboard",
-    "https://www.lofree.co/products/lofree-flow100"
+    "lofree-flow-lite-2-100"
    ],
    "ours_rank": 2,
    "covered_by": "low-profile-mechanical-keyboard-with-number-pad",
-   "notes": "Built 2026-11-29. The earlier map placed ours 2nd. Non-Lofree low-profile boards with a number pad were not re-checked today. Lofree also sells the original Flow100 ($129) and Flow Lite100 ($109), both available 2026-12-01 with no record.",
-   "product": {
-    "brand": "",
-    "name": "",
-    "url": "",
-    "variant": "",
-    "price": "",
-    "program": ""
-   },
+   "notes": "Kept at rank 2 from the 12-01 map. Lofree's Flow Lite100 ($109) has no record. The Air100 V3 on Amazon (B0GWD1VT82) is linkable once NuPhy's own price is read.",
+   "product": {},
    "status": "built",
    "page": "low-profile-mechanical-keyboard-with-number-pad",
    "run": "2026-11-29-pf-06",
@@ -1342,31 +1498,31 @@
    "question": "is the aluminum low profile keyboard with a number pad worth $169",
    "axes": {
     "case": "aluminum",
-    "layout": "number pad"
+    "layout": "number pad (96% to 100%)"
    },
-   "why": "ChatGPT's 'best with number pad' pick.",
+   "why": "ChatGPT's 'best with a number pad' pick at $175. Lofree lists it at $169, with 15% off in the cart.",
    "sources": [
     "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
    ],
-   "asked": "ChatGPT priced it at $175 as best with number pad.",
+   "asked": "ChatGPT pick 'Lofree Flow 2 100, best with number pad'",
    "hunch": false,
    "top3": [
     {
      "product": "Lofree Flow 2 100",
-     "why": "$169, aluminum"
+     "why": "Aluminum, low profile, number pad"
     }
    ],
    "ours": [
     "lofree-flow-2-100"
    ],
-   "ours_rank": 2,
+   "ours_rank": 1,
    "covered_by": "",
    "notes": "Built.",
    "product": {
     "brand": "Lofree",
     "name": "Flow 2 100",
     "url": "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard",
-    "variant": "",
+    "variant": "Space Gray Pulse ANSI",
     "price": "$169",
     "program": "cj:lofree"
    },
@@ -1381,24 +1537,24 @@
    "question": "is the plastic low profile keyboard with a number pad worth $119",
    "axes": {
     "case": "plastic",
-    "layout": "number pad"
+    "layout": "number pad (96% to 100%)"
    },
-   "why": "New in November 2026.",
+   "why": "$50 below the aluminum Flow 2 100 with the same layout.",
    "sources": [
-    "https://www.lofree.co/"
+    "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
    ],
-   "asked": "Suggestion 'best low profile mechanical keyboard with numpad'.",
+   "asked": "ChatGPT number-pad question in 5 of 6 chats",
    "hunch": false,
    "top3": [
     {
      "product": "Lofree Flow Lite 2 100",
-     "why": "$119"
+     "why": "Plastic, Echo linear, $119"
     }
    ],
    "ours": [
     "lofree-flow-lite-2-100"
    ],
-   "ours_rank": 3,
+   "ours_rank": 1,
    "covered_by": "",
    "notes": "Built.",
    "product": {
@@ -1417,82 +1573,102 @@
  ],
  "news": [
   {
-   "date": "2026-11-28",
-   "what": "ATK x QwertyKeys Hex80 V2 launched (sales opened Nov 26 PT): an 87-key wired Hall effect TKL rated 8,000 Hz, $249.98 list, $199.98 at launch for 10 days.",
-   "source": "https://www.back2gaming.com/news/atk-qwertykeys-hex80-v2-hall-effect-tkl-keyboard/",
-   "effect": "price axis, $200 tier; no line under $150"
+   "date": "2026-12-08",
+   "what": "Corsair Vanguard Pro 96 is $229.00 on Amazon (B0FKHPRZ45) and $229.99 at corsair.com, up from $149.99 on Amazon at the 12-01 map",
+   "source": "https://www.corsair.com/us/en/p/keyboards/ch-91e911g-na/vanguard-pro-96-hall-effect-gaming-keyboard-ch-91e911g-na",
+   "effect": "Removes it from he-under-150; changes the prices on he-numpad, he-screen and he-knob"
   },
   {
-   "date": "2026-11-30",
-   "what": "Corsair Vanguard Pro 96 (96% with number pad, 8,000 Hz, 1.9-inch LCD, wired) cut to $149.99 at Amazon from $229.99. Still $149.99 on Amazon on 2026-12-01.",
-   "source": "https://www.pcguide.com/deals/corsair-vanguard-pro-96-hall-effect-149-amazon-cyber-monday/",
-   "effect": "he-under-150, he-numpad, he-screen"
+   "date": "2026-12-08",
+   "what": "Epomaker HE108 is $99.99 at Epomaker (up from $84.99 on 12-01) and $79.99 on Amazon (B0H9QMKML7)",
+   "source": "https://epomaker.com/products/epomaker-he108",
+   "effect": "he-numpad: the budget full-size pick is now linkable through Amazon"
   },
   {
-   "date": "2026-12-01",
-   "what": "Keychron K2 HE: every US variant reads sold out on keychron.com ($129.99-$139.99). Amazon shows $129.99 after the $111.99 Cyber Monday price.",
-   "source": "https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-keyboard",
-   "effect": "he-under-150, wireless axis"
+   "date": "2026-12-06",
+   "what": "Terminal Gamer's best gaming keyboards guide names the Epomaker HE108 best Hall effect full-size",
+   "source": "https://terminalgamer.com/2026/12/06/best-gaming-keyboards-2026-based-on-terminal-gamer-reviews/",
+   "effect": "he-numpad: a second named reviewer for the HE108"
   },
   {
-   "date": "2026-12-01",
-   "what": "Keychron K10 HE (100%, wireless Hall effect) at $93.99 on Amazon (Nebula switch listing).",
-   "source": "https://www.amazon.com/dp/B0DXZPH1GN",
-   "effect": "he-numpad, he-under-100, wireless-he-under-100"
+   "date": "2026-12-08",
+   "what": "Yunzii RT75 Pro is $66.39 on Amazon; Gamakay TK75HE V2 is $77.39 and TK75 TMR $89.99 on Amazon (12-01: $85.99 and $99.99)",
+   "source": "https://www.amazon.com/dp/B0FS1TBYNC",
+   "effect": "he-under-100, 75-he-under-100, wireless-he-under-100: Gamakay's Amazon prices are at or below store-with-GK10"
   },
   {
-   "date": "2026-12-01",
-   "what": "Gamakay x NaughShark NS68 ($36.79) reads sold out on gamakay.com.",
-   "source": "https://gamakay.com/products/gamakay-x-naughshark-ns68-8k-polling-rate-0-01mm-rt-accuracy-hall-effect-magnetic-keyboard",
-   "effect": "he-under-50"
+   "date": "2026-12-08",
+   "what": "MonsGeek FUN60 Pro (Hall effect, 8,000 Hz on 2.4 GHz for the tri-mode version) listed at $29.99-34.99 as a pre-order, shipping from mid-December",
+   "source": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/",
+   "effect": "he-under-50 and the $30 price breakpoint"
   },
   {
-   "date": "2026-12-01",
-   "what": "Wooting's US page lists the 80HE at $249.99.",
-   "source": "https://wooting.io/wooting-80he",
-   "effect": "price axis, $200 tier"
+   "date": "2026-12-08",
+   "what": "Wooting 80HE+ from $199.99; Zinc version and Lekker Knob Large arrive at the US warehouse mid-December",
+   "source": "https://wooting.io/wooting-80he-plus",
+   "effect": "price breakpoint 200; he-knob"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "NuPhy Air60 HE sold out in every variant at NuPhy ($119.95); Amazon has it at $87.96. Air75 HE has 5 of 24 variants in stock",
+   "source": "https://pay.nuphy.com/products/nuphy-air60-he-magnetic-switch-gaming-keyboard",
+   "effect": "lp-he"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "SteelSeries Apex Pro Gen 3 Full Size $234.99 (10% off $259.99) under a 'Steal of the Day' banner ending 2026-12-09 06:00 UTC",
+   "source": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3",
+   "effect": "he-numpad near-tie with the Vanguard Pro 96"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Barry's rule: any product Amazon US sells new as the exact item can be linked",
+   "source": "https://www.amazon.com/dp/B0DSMWJD6M",
+   "effect": "he-under-50 (0 to 1), lp-he (0 to 2), he-under-150 (0 to 1)"
   }
  ],
  "pages_to_fix": [
   {
    "page": "best-wireless-mechanical-keyboard-with-number-pad-under-60",
-   "why": "$60 is not a searched tier; suggestions show 30, 50, 100, 150 and 200. Its pick, the Gamakay TK101 at $47.99, sits under the real $50 line."
-  },
-  {
-   "page": "best-hall-effect-keyboard-under-50",
-   "why": "The Gamakay NS68 reads sold out on gamakay.com on 2026-12-01. If the page names it, swap in an in-stock board (AULA WIN68 HE, $39.99 on Amazon)."
+   "why": "$60 is not a breakpoint. Searched mechanical tiers are 30, 50, 100, 150 and 200 (suggestions 2026-12-08). Re-aim it at $50 or $100."
   },
   {
    "page": "best-budget-rapid-trigger-keyboard",
-   "why": "Built on the $50 tier with the NS68 as a likely pick; the NS68 is now sold out."
+   "why": "Answers the same 'under $50' question as /best-hall-effect-keyboard-under-50. Merge into that page or redirect it."
+  },
+  {
+   "page": "best-hall-effect-keyboard-under-50",
+   "why": "Aula WIN60 HE ($36.79, HLPlanet budget pick) is now linkable on Amazon and should lead. MonsGeek FUN60 Pro ($29.99-34.99) is a pre-order until mid-December."
+  },
+  {
+   "page": "hall-effect-keyboard-with-number-pad",
+   "why": "Vanguard Pro 96 is $229, not $149.99. Epomaker HE108 is $79.99 on Amazon and $99.99 at Epomaker."
+  },
+  {
+   "page": "hall-effect-keyboard-with-screen",
+   "why": "Vanguard Pro 96 price moved to $229. Re-check Turtle Beach KB7 stock."
   },
   {
    "page": "best-hall-effect-keyboard-under-100",
-   "why": "Ours now leads on HLPlanet's budget picks (RT75 Pro, TK75HE V2). The page should add the full-size Keychron K10 HE ($93.99) and Epomaker HE108 ($95.99)."
-  },
-  {
-   "page": "best-75-percent-hall-effect-keyboard-under-100",
-   "why": "Its Gamakay entries leave out the TFT screens on the TK75 TMR and TK75HE V2."
+   "why": "RT75 Pro now $66.39 and Gamakay Amazon prices are below store-with-code. Update the prices and link choice."
   }
  ],
  "unsourced": [
-  "Wooting 80HE+ and Large Knob delay to 2027: the PC Gamer article body did not load and the Wooting liveblog was not opened.",
-  "NuPhy Air75 HE and Air60 HE prices today: nuphy.com returned 429 and Amazon search was walled.",
-  "Keychron K3 HE price and stock today: the product page loaded only navigation.",
-  "MCHOSE Ace 68 price today: store 403, Amazon search empty.",
-  "Razer Reclusa Mini 65% price: only search results ($129.99), no store page opened.",
-  "RTINGS low-profile picks, GamesRadar and PC Gamer Hall effect guides, Tom's Guide mechanical vs magnetic (November 2026): the pages returned navigation only.",
-  "Screen size of the Gamakay TK75HE V2 and its polling rate per connection: the maker page gives neither.",
-  "Whether Keychron's 'Silent Banana' K10 HE switch is a silent magnetic switch.",
-  "Lofree Flow100 and Flow Lite100 specs: storecheck product reads returned 403.",
-  "Epomaker HE108 polling rate per connection: only the Amazon title was read."
+  "Keyboard releases dated 2026-12-01 to 12-08: searched Notebookcheck, TechPowerUp (403 even through the proxy) and general news; found none.",
+  "GamesRadar's Hall effect guide headline says 'a new 60% deck takes the compact lead'; the page returned 403 directly and through the proxy, so the pick and date are missing.",
+  "Keychron K3 HE price: absent from Keychron's 'HE' suggest results, and Amazon search returned untitled ASINs.",
+  "NuPhy Air75 V3 and Air100 V3 maker prices: pay.nuphy.com/products/air75-v3.js 404s; real handles needed.",
+  "MonsGeek M1 V5 TMR maker price, Aula WIN60 HE maker price, Yunzii RT75 Pro and RT80 maker prices, and MCHOSE Ace 60 maker price.",
+  "Hall effect keyboard with split spacebar or macro keys (both suggested): only Wooting's 80HE+ Module split space is sourced, so no line yet.",
+  "'best mechanical keyboard under 100' (the top mechanical suggestion): RTINGS picks the Ducky OK-M and ChatGPT the Keychron K3 Max and AULA F75, but I read no prices for them today, so no line.",
+  "SteelSeries Apex Pro TKL / Mini Gen 3 and wireless versions: storecheck search 404s and the guessed TKL wireless URL 404s."
  ],
  "_meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "turns": 74,
-  "cost_usd_list": 2.1895269
+  "turns": 66,
+  "cost_usd_list": 3.0453604
  },
- "built": "2026-12-01",
+ "built": "2026-12-08",
  "name": "mechanical and Hall effect keyboards"
 }

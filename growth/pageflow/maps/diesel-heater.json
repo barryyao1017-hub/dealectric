@@ -1,0 +1,1032 @@
+{
+ "cluster": "diesel-heater",
+ "summary": "Shoppers choose a diesel heater first by what they are heating, which sets the heat output (2 kW for an insulated van, about 5 kW for a garage or very cold weather). Next comes a price ceiling: Google suggests under $150, $200, $300 and $500, and ChatGPT asked about budget in 4 of 6 chats. Then they pick between a portable all-in-one and an installed split heater, and altitude decides it for mountain campers. In the last 60 days BougeRV launched a 5 kW portable on 2026-11-02 that is capped at 9,842 ft, and it now sells a PRO version rated to 18,000 ft. Hcalory has moved its line to '2027 Upgraded' models: TB MAX2 and TB3 at $299.99, and the TB MAX with its CO alarm is sold out. Webasto has stopped making the Air Top 2000 STC that older guides still pick.",
+ "axes": [
+  {
+   "id": "heat",
+   "label": "Heat output for the space (kW)",
+   "kind": "number",
+   "unit": "kW",
+   "rank": 1,
+   "why": "ChatGPT asked about size in 5 of 6 chats and matched picks to 2 kW, 4–5 kW and 5–8 kW by space. Everywhere With Claire (updated 2026-02-05) sizes vans at 2 kW versus 5 kW and calls 8 kW 'way too much heat' for a van. The Technology Man (2025-12-04) measured Hcalory 'rated as 8 kW' units at 0.50 L/h at full power, which works out to about 4.25 kW delivered.",
+   "sources": [
+    "https://everywherewithclaire.com/diesel-heaters/",
+    "https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s"
+   ],
+   "breakpoints": [
+    {
+     "value": "2",
+     "why": "Claire found her 5 kW too powerful for a Ford Transit and would now buy a 2 kW. ChatGPT gave 2 kW for insulated Sprinter, Transit and ProMaster vans and for rooftop tents.",
+     "source": "https://everywherewithclaire.com/diesel-heaters/"
+    },
+    {
+     "value": "5",
+     "why": "Claire keeps 5 kW for temperatures below 15°F or RVs over 30 ft. ChatGPT gave 5 kW for a small garage. Below about 5 kW of real output, a 2 kW-class unit is undersized for these spaces.",
+     "source": "https://everywherewithclaire.com/diesel-heaters/"
+    },
+    {
+     "value": "8",
+     "why": "'8 kW' is a maker rating, not a real step up. The Technology Man worked out about 4.25 kW delivered from an 8 kW-rated Hcalory, and ChatGPT told van buyers to 'generally avoid' 8 kW because cheap models overstate output.",
+     "source": "https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "Price ceiling",
+   "kind": "price",
+   "unit": "$",
+   "rank": 2,
+   "why": "Google completes 'best diesel heater under' with 200, 150, 300 and 500. ChatGPT asked about budget in 4 of 6 chats and split its picks into budget Chinese, midrange and premium European tiers. Claire lists 2 kW VEVOR at $115 against Autoterm at $950 and Webasto or Espar at $1,500.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under",
+    "https://everywherewithclaire.com/diesel-heaters/"
+   ],
+   "breakpoints": [
+    {
+     "value": "150",
+     "why": "Searched tier ('best diesel heater under 150'). VEVOR all-in-ones ($104.90–$115.52) and Hcalory TC2S ($135 through our link) fall under it.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under"
+    },
+    {
+     "value": "200",
+     "why": "Most-searched tier ('under 200'). It adds the BougeRV 5 kW ($199.50 through our link) and the Hcalory TB2 ($189.99).",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under"
+    },
+    {
+     "value": "300",
+     "why": "Searched tier. Hcalory's large-tank and thermostat models (TB MAX2, TB3) sit at exactly $299.99.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under"
+    },
+    {
+     "value": "900",
+     "why": "Where branded installed heaters start: Claire lists Autoterm Air 2D at $950 and Webasto or Espar 2 kW at $1,500. No portable we found costs between $500 and this.",
+     "source": "https://everywherewithclaire.com/diesel-heaters/"
+    }
+   ]
+  },
+  {
+   "id": "style",
+   "label": "Portable all-in-one or installed split heater",
+   "kind": "feature",
+   "unit": "",
+   "rank": 3,
+   "why": "Google suggests 'best diesel heater all in one'. ChatGPT asked about heater style and recommended split Autoterm, Espar or Webasto for permanent van installs and all-in-one Hcalory for tents and overlanding. Outside's Bryan Rogala chose an all-in-one he could leave outside the camper with only a hose running in.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under",
+    "https://www.outsideonline.com/outdoor-gear/cars-trucks/best-heaters-for-vans-and-truck-campers"
+   ],
+   "breakpoints": [
+    {
+     "value": "all-in-one",
+     "why": "Tank, pump and heater in one box: no install, can sit outside a tent or camper.",
+     "source": "https://www.outsideonline.com/outdoor-gear/cars-trucks/best-heaters-for-vans-and-truck-campers"
+    },
+    {
+     "value": "split",
+     "why": "Permanently installed through the floor with the exhaust outside. This is the van-build choice and every premium brand is split-only.",
+     "source": "https://everywherewithclaire.com/diesel-heaters/"
+    }
+   ]
+  },
+  {
+   "id": "altitude",
+   "label": "Highest elevation it runs at",
+   "kind": "number",
+   "unit": "ft",
+   "rank": 4,
+   "why": "Google suggests 'diesel heater high altitude', 'high altitude mode' and 'high altitude kit'. ChatGPT asked about maximum camping elevation (below 5,000 / 5,000–10,000 / above 10,000 ft) and ranked automatic altitude compensation first among features worth paying for. Claire lists each heater's ceiling and notes most 12 V heaters work well to about 8,000 ft.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=diesel%20heater%20high%20altitude",
+    "https://everywherewithclaire.com/diesel-heaters/"
+   ],
+   "breakpoints": [
+    {
+     "value": "7350",
+     "why": "Ceiling on VEVOR's $104.90 5–8 kW all-in-one page, which has no altitude mode.",
+     "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-8kw-lcd-remote-control-for-car-rv-indoors-p_010618007989"
+    },
+    {
+     "value": "8000",
+     "why": "Claire: most 12 V diesel heaters work well up to about 8,000 ft.",
+     "source": "https://everywherewithclaire.com/diesel-heaters/"
+    },
+    {
+     "value": "9842",
+     "why": "3,000 m cap on the BougeRV 5 kW and the VEVOR 2 kW, just under ChatGPT's 'above 10,000 ft' choice.",
+     "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater"
+    },
+    {
+     "value": "18000",
+     "why": "Automatic-adjust ceiling on the Hcalory TC2S and BougeRV PRO, which covers every US road pass.",
+     "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "label": "What it runs on: 12 V battery, wall outlet or power station, and how much it draws",
+   "kind": "fit",
+   "unit": "W",
+   "rank": 5,
+   "why": "ChatGPT asked about available power (12 V battery / 110–120 V outlet / power station). Google suggests 'for garage', 'for house' and 'for shop', all places where a wall outlet is the power source. The Technology Man measured 100–120 W at ignition and 14–41 W running.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=diesel%20heater%20for",
+    "https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s"
+   ],
+   "breakpoints": [
+    {
+     "value": "110 V adapter in box",
+     "why": "Lets the heater run from a wall outlet in a garage or house with no battery. Included with the TC2S and TB2 per their pages.",
+     "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control"
+    },
+    {
+     "value": "150",
+     "why": "Watts at start-up on the BougeRV spec table (12 A while igniting), against 10–60 W running. Start-up is the peak a power station or 12 V socket has to supply.",
+     "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater"
+    }
+   ]
+  },
+  {
+   "id": "thermostat",
+   "label": "Holds a set room temperature (thermostat, remote sensor)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "ChatGPT ranked thermostatic temperature control second among features worth paying extra for. When the heater sits outside a tent or van, only a remote that reads the room temperature can hold a set point.",
+   "sources": [
+    "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime"
+   ],
+   "breakpoints": [
+    {
+     "value": "remote reads room temperature",
+     "why": "TB MAX2's wireless remote 'acts as an indoor thermostat'. Most portables sense temperature at the heater body.",
+     "source": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime"
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "label": "Built-in tank and hours per fill",
+   "kind": "number",
+   "unit": "L",
+   "rank": 7,
+   "why": "Hcalory and BougeRV sell their portables by tank size and hours per fill. ChatGPT gave per-night fuel figures so shoppers could estimate a night's use. A 5 L tank at BougeRV's 0.53 L/h maximum lasts about 9 h, one night at full heat.",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/bougerv-launches-new-portable-diesel-outdoor-heater-for-faster-safer-cold-weather-camping-302926392.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "5",
+     "why": "9–27 h per fill (BougeRV launch release): one night at full heat.",
+     "source": "https://www.prnewswire.com/news-releases/bougerv-launches-new-portable-diesel-outdoor-heater-for-faster-safer-cold-weather-camping-302926392.html"
+    },
+    {
+     "value": "7.9",
+     "why": "Up to 65 h at the 0.12 L/h minimum (TB MAX2): a weekend on one fill.",
+     "source": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime"
+    }
+   ]
+  }
+ ],
+ "rules": "Heat output is the trap. Chinese all-in-ones are sold as '8 kW', but The Technology Man measured an 8 kW-rated Hcalory at 0.50 L/h at full power, which is about 4.25 kW delivered. Treat '8 kW' Hcalory and VEVOR units as 5 kW class and never rank an 8 kW rating above a 5 kW one. Branded installed heaters (Autoterm, Espar, Webasto) are rated honestly at 2–4 kW. For van sizing use Claire's lines: 2 kW for an insulated van, 5 kW below 15°F or for RVs over 30 ft. Altitude: cite the maker's stated ceiling and say whether adjustment is automatic or manual. BougeRV's base 5 kW stops at 9,842 ft and its PRO goes to 18,000 ft; VEVOR's $104.90 unit stops at 7,350 ft. etrailer's Autoterm page gives both 13,780 and 9,800 ft, so the Autoterm ceiling needs the manual. Prices: Hcalory's TC2S page text says '$129.99' but the US Black variant costs $149.99. Premium heaters sell through dealers as kits whose contents differ. Nobody has measured these portables at altitude, so do not write that one 'works' at 10,000 ft, only what its rated ceiling is.",
+ "field": [
+  {
+   "product": "Hcalory TC2S Toolbox Compact 2S",
+   "brand": "Hcalory",
+   "ours": "hcalory-tc2s",
+   "link": "program",
+   "url": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "price": "$149.99 (Black US; $135.00 through our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "8 kW rating",
+    "altitude": "auto to 18,000 ft",
+    "power": "12/24 V + AC/DC adapter included",
+    "tank": "5",
+    "style": "all-in-one",
+    "thermostat": "optional wireless remote with temperature control"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Hcalory TB MAX2",
+   "brand": "Hcalory",
+   "ours": "hcalory-tb-max2",
+   "link": "program",
+   "url": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+   "price": "$299.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "8 kW rating",
+    "altitude": "16,400 ft",
+    "tank": "7.9 (up to 65 h)",
+    "thermostat": "wireless remote reads room temperature, ±3.6°F",
+    "style": "all-in-one, IPX4"
+   },
+   "tested_by": [
+    "The Technology Man (predecessor TB MAX, permanent install): 8.3→15.2°C in 1 h, 48 dB at level 1 and 60 dB at max at 1 m; full-power burn 0.50 L/h, 14–41 W running (model not always named), https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s"
+   ]
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater 110V/12V (2026)",
+   "brand": "BougeRV",
+   "ours": "bougerv-diesel-heater-5kw",
+   "link": "program",
+   "url": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "price": "$209.99 ($199.50 through our link; Amazon B0HDSQ5FMS $199.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "5 kW",
+    "altitude": "9,842 ft (3,000 m)",
+    "power": "150 W start, 10–60 W running; 110V/12V",
+    "tank": "5",
+    "style": "all-in-one"
+   },
+   "tested_by": [
+    "Bob Vila, Glenda Taylor (2026-01-19, an earlier BougeRV portable): shop warmed 'roughly twice as fast as my propane heater', no figures in °F, https://www.bobvila.com/reviews/bougerv-diesel-heater-review/"
+   ]
+  },
+  {
+   "product": "BougeRV 5kW PRO Portable Diesel Heater",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "price": "$329.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "5 kW",
+    "altitude": "≤18,000 ft",
+    "thermostat": "Auto Temp ±3.6°F",
+    "power": "150 W start, 10–60 W running",
+    "style": "all-in-one"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV Portable Diesel Outdoor Heater 12V (2026)",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/portable-diesel-outdoor-heater",
+   "price": "$209.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "5 kW",
+    "power": "12 V",
+    "tank": "5",
+    "style": "all-in-one"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Hcalory TB3",
+   "brand": "Hcalory",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof",
+   "price": "$299.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "tank": "6 (17–50 h)",
+    "thermostat": "±3.6°F auto start/stop",
+    "altitude": "automatic (ceiling not stated in text read)",
+    "style": "all-in-one, IPX4"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Hcalory TB2 Toolbox2",
+   "brand": "Hcalory",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "price": "$189.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "8 kW rating",
+    "altitude": "plateau mode reference 20,000 ft",
+    "power": "12/24 V + AC-DC adapter in box",
+    "tank": "6",
+    "style": "all-in-one"
+   },
+   "tested_by": [
+    "The Technology Man (TB2S+ sibling, not TB2): diesel 'only performed a little better' than a 2 kW electric panel, https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s"
+   ]
+  },
+  {
+   "product": "Hcalory W1 Handy-SE",
+   "brand": "Hcalory",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.hcalory.com/products/w1-diesel-heater-handy-se-8kw-12v-all-in-one-bluetooth",
+   "price": "$139.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "8 kW rating",
+    "power": "12–24 V and 110/220 V",
+    "tank": "5",
+    "style": "all-in-one"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Hcalory UNIT 2 (split)",
+   "brand": "Hcalory",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.hcalory.com/products/unit-2-diesel-heater-8kw-12v-fast-heating-app-control-for-rv",
+   "price": "$179.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "8 kW rating",
+    "altitude": "automatic detection",
+    "thermostat": "±3.6°F",
+    "tank": "15 L external",
+    "style": "split"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Hcalory HBU1S (split)",
+   "brand": "Hcalory",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.hcalory.com/products/hbu1s-diesel-heater-unit-1s-12v-higher-fuel-efficient",
+   "price": "$109.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "altitude": "manual 8,202 / 16,400 ft modes",
+    "style": "split"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "VEVOR 2kW All in One Diesel Heater (app)",
+   "brand": "VEVOR",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-12v-24v-2kw-bluetooth-app-remote-control-for-outdoors-p_010820231193",
+   "price": "$115.52",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "2 kW",
+    "altitude": "9,842.5 ft",
+    "tank": "2 (5–9 L options)",
+    "power": "12/24 V; 110 V adapter per seller Q&A",
+    "style": "all-in-one"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "VEVOR 5-8KW All in One Diesel Heater",
+   "brand": "VEVOR",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-8kw-lcd-remote-control-for-car-rv-indoors-p_010618007989",
+   "price": "$104.90",
+   "price_read": "2026-12-08",
+   "figures": {
+    "heat": "5–8 kW rating",
+    "altitude": "7,350 ft, no altitude mode",
+    "tank": "5",
+    "power": "12 V or 110 V adapter",
+    "style": "all-in-one"
+   },
+   "tested_by": [
+    "Outside, Bryan Rogala (2024-11-25, VEVOR 12V 5KW integrated, a related SKU): held camper 40°F above ambient, about 1 gallon a night, https://www.outsideonline.com/outdoor-gear/cars-trucks/best-heaters-for-vans-and-truck-campers"
+   ]
+  },
+  {
+   "product": "Autoterm Air 2D",
+   "brand": "Autoterm",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.etrailer.com/HEAT/Autoterm/au56mr.html",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "heat": "0.8–2 kW (6,828 Btu/h max)",
+    "altitude": "13,780 ft in specs; 9,800 ft in page Q&A",
+    "power": "10–29 W",
+    "style": "split"
+   },
+   "tested_by": [
+    "Expedition Portal / Overland Journal (2022, Planar 2D-HA): 0.265 L/h at max over 5 h, 20 W / 1.56 A after start, https://expeditionportal.com/field-tested-planar-diesel-air-heater-2d-ha-pu5-tr-truck-kit/"
+   ]
+  },
+  {
+   "product": "Espar Airtronic S3 D2L",
+   "brand": "Eberspächer Espar",
+   "ours": "",
+   "link": "none",
+   "url": "https://everywherewithclaire.com/diesel-heaters/",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "heat": "2.2 kW",
+    "altitude": "13,100 ft, built-in sensor (Claire)",
+    "power": "6–27 W (Claire)",
+    "style": "split"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Webasto Air Top Pro 25",
+   "brand": "Webasto",
+   "ours": "",
+   "link": "none",
+   "url": "https://webasto.com/en-int/newsroom/press-releases/Air-Top-Pro-25.html",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "heat": "2.5 kW (8,500 Btu/h)",
+    "altitude": "automatic adjustment",
+    "style": "split"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "under-150",
+   "ptype": "numbered",
+   "question": "What's the best diesel heater under $150?",
+   "axes": {
+    "price": "150"
+   },
+   "why": "$150 is a searched price tier. The cheapest all-in-ones sit under it, and they differ on what decides the purchase next: altitude ceiling (7,350 ft to 18,000 ft) and whether a wall-outlet adapter is in the box.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under",
+    "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+    "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-12v-24v-2kw-bluetooth-app-remote-control-for-outdoors-p_010820231193"
+   ],
+   "asked": "Google suggestion 'best diesel heater under 150' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under); ChatGPT budget choice 'Under $150' (VEVOR)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TC2S",
+     "why": "$135 through our link; automatic altitude to 18,000 ft, AC/DC adapter included, Bluetooth app, 5 L tank"
+    },
+    {
+     "product": "VEVOR 2kW All in One (app)",
+     "why": "$115.52; an honest 2 kW, the size Claire recommends for vans; 9,842.5 ft ceiling"
+    },
+    {
+     "product": "VEVOR 5-8KW All in One",
+     "why": "$104.90, the cheapest; 5 L tank, 110 V adapter; no altitude mode, 7,350 ft"
+    }
+   ],
+   "ours": [
+    "hcalory-tc2s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "TC2S Black US costs $149.99 on the store, even though the page text says '$129.99 limited-time'. Check the cart before quoting. The Gray variant is $159.99. Neither VEVOR has an approved program, and the Amazon check was blocked. The Hcalory W1 Handy-SE ($139.99) is the backup partner pick. No reviewer has measured the TC2S.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "hcalory-tc2s",
+    "demand": 0.0,
+    "value": 1.0,
+    "prior": 2.02,
+    "score": 1.01
+   }
+  },
+  {
+   "id": "under-200",
+   "ptype": "numbered",
+   "question": "What's the best diesel heater under $200?",
+   "axes": {
+    "price": "200"
+   },
+   "why": "$200 is the most-searched price tier. It adds the first honestly rated 5 kW portable (BougeRV) and the first 6 L tank (Hcalory TB2) above the $150 field.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under",
+    "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+    "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater"
+   ],
+   "asked": "Google suggestion 'best diesel heater under 200' (first completion, https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under); ChatGPT budget choice 'Under $200'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TB2",
+     "why": "$189.99; 6 L tank, AC-DC adapter in box, altitude mode with a 20,000 ft reference"
+    },
+    {
+     "product": "Hcalory TC2S",
+     "why": "$135 through our link; automatic altitude to 18,000 ft, AC adapter, 5 L"
+    },
+    {
+     "product": "BougeRV 5kW 110V/12V",
+     "why": "$199.50 through our link; published 150 W start and 10–60 W running draw, <70 dB, 110V/12V; ceiling 9,842 ft"
+    }
+   ],
+   "ours": [
+    "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+    "hcalory-tc2s",
+    "bougerv-diesel-heater-5kw"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "All three are partner products. TB2 is listed on Hcalory with no record in our catalogue. BougeRV is also on Amazon as B0HDSQ5FMS at $199.99, sold by BougeRV and shipped by Amazon. Our program link ($199.50) is the better buy. Do not set TB2's '8 kW' against BougeRV's 5 kW (see rules).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control, hcalory-tc2s, bougerv-diesel-heater-5kw",
+    "demand": 0.0,
+    "value": 1.25,
+    "prior": 2.02,
+    "score": 1.262
+   }
+  },
+  {
+   "id": "under-300",
+   "ptype": "numbered",
+   "question": "What's the best diesel heater under $300 with a big tank and a real thermostat?",
+   "axes": {
+    "price": "300",
+    "tank": "6-7.9",
+    "thermostat": "yes"
+   },
+   "why": "$300 is a searched tier. Hcalory's thermostat and large-tank models sit at exactly $299.99, so this is the price where room-temperature control and 50–65 h tanks come in.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20diesel%20heater%20under",
+    "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+    "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof"
+   ],
+   "asked": "Google suggestion 'best diesel heater under 300'; ChatGPT picked Hcalory TB MAX2 for 'Under $400' and offered a '$200–$400' budget",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TB MAX2",
+     "why": "$299.99; remote reads room temperature (±3.6°F), 7.9 L / up to 65 h, IPX4, 16,400 ft"
+    },
+    {
+     "product": "Hcalory TB3",
+     "why": "$299.99; ±3.6°F auto start/stop, 6 L (17–50 h), IPX4, automatic altitude"
+    },
+    {
+     "product": "BougeRV 5kW 110V/12V",
+     "why": "$199.50 through our link; 5 kW, 110V/12V, but no stated thermostat and 9,842 ft ceiling"
+    }
+   ],
+   "ours": [
+    "hcalory-tb-max2",
+    "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof",
+    "bougerv-diesel-heater-5kw"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No code applies to TB MAX2 today. Confirm whether TB MAX2 includes an AC adapter (the US Plug variant suggests it does, but the text we read does not say). The TB MAX, which had a CO alarm, is sold out. BougeRV PRO ($329.99) is just over the line.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "hcalory-tb-max2, https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof, bougerv-diesel-heater-5kw",
+    "demand": 0.0,
+    "value": 1.25,
+    "prior": 2.02,
+    "score": 1.262
+   }
+  },
+  {
+   "id": "portable-above-10000ft",
+   "ptype": "numbered",
+   "question": "Which portable diesel heater works for camping above 10,000 feet?",
+   "axes": {
+    "altitude": "10000",
+    "style": "all-in-one"
+   },
+   "why": "Claire says most 12 V diesel heaters work well to about 8,000 ft. Several portables stop at 3,000 m (9,842 ft) or lower (VEVOR 5–8 kW at 7,350 ft), so 10,000 ft is where the field splits.",
+   "sources": [
+    "https://everywherewithclaire.com/diesel-heaters/",
+    "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+    "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-8kw-lcd-remote-control-for-car-rv-indoors-p_010618007989"
+   ],
+   "asked": "Google suggestions 'diesel heater high altitude', 'high altitude mode', 'high altitude kit' (https://suggestqueries.google.com/complete/search?client=firefox&q=diesel%20heater%20high%20altitude); ChatGPT asked 'Camping above 7,000 feet?' and offered 'Above 10,000 ft'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TC2S",
+     "why": "Automatic adjustment to 18,000 ft at $135 through our link"
+    },
+    {
+     "product": "BougeRV 5kW PRO",
+     "why": "≤18,000 ft plus ±3.6°F Auto Temp, 150 W start / 10–60 W running; $329.99"
+    },
+    {
+     "product": "Hcalory TB MAX2",
+     "why": "16,400 ft with room-reading remote and 7.9 L tank; $299.99"
+    }
+   ],
+   "ours": [
+    "hcalory-tc2s",
+    "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+    "hcalory-tb-max2"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "These are maker ceilings only. No reviewer we found has measured any of these portables above 10,000 ft. Do not confuse BougeRV's base 5 kW (our record, 9,842 ft) with the PRO (18,000 ft); the page must exclude the base model. TB2's '20,000 ft' is a 'plateau mode altitude reference', not an automatic ceiling. Hcalory HBU1S is split with manual 8,202/16,400 ft modes.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "hcalory-tc2s, https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater, hcalory-tb-max2",
+    "demand": 0.0,
+    "value": 1.0,
+    "prior": 2.02,
+    "score": 1.01
+   }
+  },
+  {
+   "id": "5kw-garage",
+   "ptype": "numbered",
+   "question": "What's the best 5 kW diesel heater for a garage that I can plug into the wall?",
+   "axes": {
+    "heat": "5",
+    "power": "110 V adapter in box"
+   },
+   "why": "ChatGPT gave 5 kW for a small garage. An '8 kW'-rated Chinese unit delivers about 4.25 kW by The Technology Man's measurement, so the 5 kW class is where garage heaters actually sit. A garage also needs wall power, not a battery.",
+   "sources": [
+    "https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s",
+    "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater"
+   ],
+   "asked": "Google suggestions 'best diesel heater for garage' and 'diesel heater for shop' (https://suggestqueries.google.com/complete/search?client=firefox&q=diesel%20heater%20for); ChatGPT '5kW (small garage / small insulated garage)' and power choice '110/120V wall outlet'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TB MAX2",
+     "why": "7.9 L / up to 65 h for a full shop day; 215–289 sq ft; $299.99"
+    },
+    {
+     "product": "BougeRV 5kW 110V/12V",
+     "why": "5 kW honest rating, runs on 110 V; $199.50 through our link"
+    },
+    {
+     "product": "Hcalory TB2",
+     "why": "AC-DC adapter in box, 6 L tank; $189.99"
+    }
+   ],
+   "ours": [
+    "hcalory-tb-max2",
+    "bougerv-diesel-heater-5kw",
+    "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The Technology Man measured an 8 kW-rated Hcalory against a 2 kW electric panel in a UK office: 5.9→12.2°C in 1 h, against the electric panel's 4.3→9°C. Bob Vila's Glenda Taylor heated a shop with an earlier BougeRV, 'roughly twice as fast' as propane. Confirm TB MAX2 wall-power support before ranking it first. The exhaust must vent outside, so the page needs a CO-monitor line.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "hcalory-tb-max2, bougerv-diesel-heater-5kw, https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+    "demand": 0.0,
+    "value": 1.25,
+    "prior": 2.02,
+    "score": 1.262
+   }
+  },
+  {
+   "id": "2kw-van-installed",
+   "ptype": "numbered",
+   "question": "What's the best 2 kW diesel heater to install in an insulated camper van?",
+   "axes": {
+    "heat": "2",
+    "style": "split"
+   },
+   "why": "Claire found 5 kW too much for a Ford Transit and would now buy 2 kW. ChatGPT gave 2 kW for most insulated Sprinters, Transits and ProMasters and steered permanent installs to split units.",
+   "sources": [
+    "https://everywherewithclaire.com/diesel-heaters/",
+    "https://www.etrailer.com/HEAT/Autoterm/au56mr.html"
+   ],
+   "asked": "Google suggestions 'best diesel heater for van' and 'diesel heater for camper'; ChatGPT asked heater size in 5 of 6 chats and which van ('Sprinter 144/170, Transit, ProMaster') in 2",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Autoterm Air 2D",
+     "why": "0.8–2 kW, 10–29 W; Expedition Portal measured the Planar 2D-HA at 0.265 L/h at max and 20 W running"
+    },
+    {
+     "product": "Espar Airtronic S3 D2L",
+     "why": "2.2 kW, 6–27 W, built-in altitude sensor to 13,100 ft (Claire)"
+    },
+    {
+     "product": "VEVOR 2kW",
+     "why": "$115.52 budget 2 kW, Claire's budget pick; 9,842.5 ft"
+    }
+   ],
+   "ours": [],
+   "ours_rank": 0,
+   "covered_by": "",
+   "notes": "None of the top three is on an approved program, and Amazon could not be checked (amzcheck blocked, search walled). A researcher should look for exact Amazon listings of Autoterm Air 2D or VEVOR 2 kW at no more than 15% over maker price before building. Webasto Air Top 2000 STC, still in Claire's list at $1,500, is out of production (successor Air Top Pro 25, no US price found). Hcalory's split UNIT 2 ($179.99) and HBU1S ($109.99) are 8 kW-rated or unrated and do not place on a 2 kW line.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "none of the top three can be linked, Amazon included"
+   }
+  },
+  {
+   "id": "remote-room-thermostat",
+   "ptype": "finder",
+   "question": "Which diesel heater has a remote that reads the temperature inside the tent or van, not at the heater?",
+   "axes": {
+    "thermostat": "remote reads room temperature",
+    "style": "all-in-one"
+   },
+   "why": "Portables are run outside the tent or camper (Outside's Rogala ran his VEVOR outside with only a hose coming in). A heater that senses temperature at its own body cannot hold the room's set point. Hcalory's TB MAX2 remote 'acts as an indoor thermostat'.",
+   "sources": [
+    "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+    "https://www.outsideonline.com/outdoor-gear/cars-trucks/best-heaters-for-vans-and-truck-campers"
+   ],
+   "asked": "ChatGPT listed 'thermostatic temperature control' second among features worth paying extra for. The remote-sensor angle is our judgement.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Hcalory TB MAX2",
+     "why": "Wireless remote reads room temperature, ±3.6°F; $299.99"
+    },
+    {
+     "product": "Hcalory TC2S",
+     "why": "Optional wireless remote with built-in smart temperature control; heater $135 through our link"
+    },
+    {
+     "product": "BougeRV 5kW PRO",
+     "why": "±3.6°F Auto Temp; sensor location not stated; $329.99"
+    }
+   ],
+   "ours": [
+    "hcalory-tb-max2",
+    "hcalory-tc2s",
+    "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Price the TC2S optional remote on hcalory.com, which we did not read. Check whether BougeRV PRO senses at the remote or at the heater. Autoterm's external temperature sensor is sold separately (etrailer).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  },
+  {
+   "id": "product-bougerv-5kw-pro",
+   "ptype": "product",
+   "question": "Is the 18,000 ft PRO version of the new 5 kW portable diesel heater worth $120 more than the base model?",
+   "axes": {
+    "altitude": "18000",
+    "thermostat": "±3.6°F"
+   },
+   "why": "It places second on the above-10,000 ft line. Over the base model it adds an 18,000 ft ceiling (base stops at 9,842 ft) and Auto Temp.",
+   "sources": [
+    "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+    "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater"
+   ],
+   "asked": "Google suggestion 'diesel heater high altitude mode'; ChatGPT elevation question",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BougeRV 5kW PRO",
+     "why": "≤18,000 ft, ±3.6°F, 10–60 W running"
+    }
+   ],
+   "ours": [
+    "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Heater-only variant 52870996558040 at $329.99. The Heater+266Wh Battery variant is $499.99. Check whether BV05 applies in the cart as it does on the base model.",
+   "product": {
+    "brand": "BougeRV",
+    "name": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater",
+    "url": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+    "variant": "Diesel Heater Only",
+    "price": "$329.99",
+    "program": "awin:bougerv"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+    "demand": null,
+    "value": 1.25,
+    "prior": 0.57,
+    "score": 0.712
+   }
+  },
+  {
+   "id": "product-hcalory-tb2",
+   "ptype": "product",
+   "question": "Is the 6-liter all-in-one diesel heater with a wall adapter the best pick under $200?",
+   "axes": {
+    "price": "200",
+    "tank": "6",
+    "power": "110 V adapter in box"
+   },
+   "why": "It places first on under-200 and third on the 5 kW garage line: 6 L tank and AC-DC adapter in the box for $189.99.",
+   "sources": [
+    "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control"
+   ],
+   "asked": "Google suggestion 'best diesel heater under 200'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TB2",
+     "why": "$189.99, 6 L, 12/24 V + 110/220 V, Bluetooth"
+    }
+   ],
+   "ours": [
+    "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only one variant: TB2 / Smart Control+US Plug. Test whether HCALORY-SAS2 applies in the cart.",
+   "product": {
+    "brand": "Hcalory",
+    "name": "Hcalory TB2 Diesel Heater Toolbox2, 6L",
+    "url": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+    "variant": "TB2 / Smart Control+US Plug",
+    "price": "$189.99",
+    "program": "awin:hcalory"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+    "demand": null,
+    "value": 1.0,
+    "prior": 0.57,
+    "score": 0.57
+   }
+  },
+  {
+   "id": "product-hcalory-tb3",
+   "ptype": "product",
+   "question": "Is the waterproof 6-liter diesel heater with ±3.6°F control worth $300?",
+   "axes": {
+    "price": "300",
+    "thermostat": "±3.6°F",
+    "tank": "6"
+   },
+   "why": "It places second on under-300: IPX4, ±3.6°F auto start/stop, automatic altitude and 17–50 h on 6 L, at $299.99.",
+   "sources": [
+    "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof"
+   ],
+   "asked": "Google suggestion 'best diesel heater under 300'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hcalory TB3",
+     "why": "6 L, 0.12–0.35 L/h, ±3.6°F, IPX4"
+    }
+   ],
+   "ours": [
+    "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Its altitude ceiling is not in the text we read, so open the spec block. US Plug variant 44525414875179. The researcher must explain why someone would pick it over TB MAX2 at the same price: TB3 has a smaller tank, and its remote thermostat is not stated.",
+   "product": {
+    "brand": "Hcalory",
+    "name": "Hcalory TB3 Diesel Heater, 6L",
+    "url": "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof",
+    "variant": "Upgraded Two-Way Valve Tank Cap / US Plug",
+    "price": "$299.99",
+    "program": "awin:hcalory"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.hcalory.com/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof",
+    "demand": null,
+    "value": 1.0,
+    "prior": 0.57,
+    "score": 0.57
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-02",
+   "what": "BougeRV launched its 5 kW all-in-one portable diesel heater: 5 L tank, 9–27 h per fill, 0.18–0.53 L/h, automatic altitude to 9,842 ft, MSRP $289.99. Today it is $209.99 on the store and $199.99 on Amazon (B0HDSQ5FMS).",
+   "source": "https://www.prnewswire.com/news-releases/bougerv-launches-new-portable-diesel-outdoor-heater-for-faster-safer-cold-weather-camping-302926392.html",
+   "effect": "Enters the under-200 and 5 kW garage lines. Its 9,842 ft cap keeps it off the above-10,000 ft line."
+  },
+  {
+   "date": "2026-12-08",
+   "what": "BougeRV now lists a 5 kW PRO at $329.99 with an 18,000 ft ceiling and ±3.6°F Auto Temp (launch date not found).",
+   "source": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "effect": "Places second on the above-10,000 ft and room-thermostat lines; a new product line."
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Hcalory's line is now '2027 Upgraded Version' (TB MAX2, TB3, HBS-3, HBH-3). The TB MAX, which had a CO alarm, is sold out.",
+   "source": "https://www.hcalory.com/products/tb-max-diesel-heater-toolbox-7-5l-co-alarm-last-up-to-62-5-hrs",
+   "effect": "TB MAX2 and TB3 take the under-300 line. No in-stock partner portable has a built-in CO alarm now."
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Webasto says Air Top 2000 STC production has stopped and the Air Top Pro 25 is the successor (2.5 kW, automatic altitude). Spare parts continue past 2026-12-31. The successor was announced 2025-03-04, outside this window, but guides still pick the STC.",
+   "source": "https://www.webasto.com/en-in/heating/air-heater/air-top-2000-stc.html",
+   "effect": "The 2 kW installed van line: drop the STC and check Air Top Pro 25 US availability."
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "bougerv-diesel-heater-5kw",
+   "why": "The record leaves out the altitude ceiling, and shoppers ask about altitude (ChatGPT asked about elevation, Google suggests 'high altitude'). BougeRV's spec table says 'Max: 3000M' / 9,842 ft. The page must say so and point high-altitude buyers to the PRO (18,000 ft)."
+  },
+  {
+   "page": "hcalory-tc2s",
+   "why": "'Rated heat: 8 kW' is not a breakpoint buyers can compare. The Technology Man measured an 8 kW-rated Hcalory at about 4.25 kW delivered, and ChatGPT tells van buyers to avoid '8 kW'. The page should present it as 5 kW class and lead with its 18,000 ft auto altitude and wall adapter. The page's '$129.99' banner does not match the $149.99 US Black variant."
+  },
+  {
+   "page": "hcalory-tb-max2",
+   "why": "Same 8 kW rating problem. Lead instead with its room-reading remote thermostat and 7.9 L / 65 h tank, which are what put it on the lines."
+  }
+ ],
+ "unsourced": [
+  "Amazon prices and exact listings for VEVOR, Autoterm, Espar, Webasto and the Hcalory twins: amzcheck.py returned blocked, and Amazon search through r.jina.ai hit the 'Continue shopping' wall. Only BougeRV B0HDSQ5FMS was read, through a slugged /dp/ URL.",
+  "Today's US price for the Autoterm Air 2D (the etrailer AU56MR page shows no price; nomadicsupply returned 403), the Espar Airtronic S3 D2L (dealer pages not opened) and the Webasto Air Top Pro 25 (no US price published).",
+  "A named, measured test of the Hcalory TC2S, TB MAX2, TB3, TB2, BougeRV 2026 5 kW or BougeRV PRO. Measured data exists only for the older Hcalory TB MAX/TB2S+ (The Technology Man) and the Planar 2D-HA (Expedition Portal).",
+  "Measured performance of any portable diesel heater above 10,000 ft. Only maker ceilings were found.",
+  "Hcalory TB3 altitude ceiling, and whether the TB MAX2 includes a 110 V adapter. The store text we read was cut off before the spec block.",
+  "The Autoterm Air 2D altitude ceiling: etrailer gives both 13,780 ft (specs) and 9,800 ft (expert answer). Autoterm's manual was not reached.",
+  "Any diesel heater recall in 2026. A CPSC search found only electric, pool and patio heater recalls.",
+  "Explorist.life's sizing advice: the page we opened was its Espar D2 review, which has no sizing figures."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 63,
+  "cost_usd_list": 2.4193114000000002
+ },
+ "built": "2026-12-08",
+ "name": "diesel heaters"
+}

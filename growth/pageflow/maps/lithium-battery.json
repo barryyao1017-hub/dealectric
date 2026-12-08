@@ -1,0 +1,1064 @@
+{
+ "cluster": "lithium-battery",
+ "summary": "Shoppers choose a LiFePO4 battery by budget first (ChatGPT asked it in 6 of 6 chats), then by use, capacity (100/200/300/400Ah, which are also the numbers Google completes 'best lifepo4 battery 12v' with), voltage, inverter size (1,000/2,000/3,000 W) and cold-weather handling (none, a 32°F charge cutoff, or self-heating). A battery's continuous BMS rating sets the inverter it can carry: makers state 100 A ≈ 1,280 W, 200 A ≈ 2,560 W, 250 A ≈ 3,200 W and 300 A ≈ 3,840 W. Our records and pages are almost all 100Ah, while the 314Ah 'Mini' class now costs about 10–15¢ per Wh (WattCycle 314Ah Mini $399.99, ECO-WORTHY 314Ah $520, Vatrer 300Ah $569.99), roughly the price of a 200Ah. In the last 60 days Redodo launched a 200Ah battery in a Group 31 case (2026-11-25), and Techtest's author published a 22-battery measured-capacity table (2026-10-19).",
+ "axes": [
+  {
+   "id": "price",
+   "label": "What the battery costs",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "ChatGPT asked for a budget in 6 of 6 chats and split its picks into $/$$/$$$/$$$$ tiers (Redodo budget, LiTime value, Epoch premium, Battle Born for warranty). Google completes 'best lifepo4 battery' with 'for the money'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "ChatGPT offered 'Under $200' and '$100–200'. No new 12V 100Ah at the partner stores read today is under $200; the closest are LiTime's open-box 100Ah at $201.99 and ECO-WORTHY's 100Ah Bluetooth at $219.",
+     "source": "https://www.litime.com/products/like-new-litime-12v-100ah-lifepo4-lithium-battery"
+    },
+    {
+     "value": "300",
+     "why": "ChatGPT offered 'Under $300'. Every Bluetooth or low-temp 12V 100Ah from Redodo, Vatrer, Power Queen and ECO-WORTHY is under $300. LiTime's Group 24 Bluetooth ($329.39) is over.",
+     "source": "https://ipowerqueen.com/products/12v-100ah-low-temp-smart-lifepo4-battery"
+    },
+    {
+     "value": "600",
+     "why": "ChatGPT offered '$300–$600'. Under $600 a shopper can buy a 300–314Ah battery (WattCycle $399.99, ECO-WORTHY $520, Vatrer $569.99), not just a 200Ah.",
+     "source": "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth"
+    }
+   ]
+  },
+  {
+   "id": "ah",
+   "label": "Capacity in amp-hours (12 V)",
+   "kind": "number",
+   "unit": "Ah",
+   "rank": 2,
+   "why": "Google completes 'best lifepo4 battery 12v' with 200ah, 100ah, 300ah and 400ah, in that order. ChatGPT asked about capacity in 3 of 6 chats and sized RVs at 100Ah (hookups), 200–300Ah (weekend boondocking), 300–400Ah (residential fridge plus inverter) and 400–600Ah (extended off-grid).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%2012v"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "1,280 Wh, the drop-in size for one Group 24/27/31 tray. It is the size of nearly every product we record.",
+     "source": "https://www.litime.com/products/litime-12v-100ah-lithium-lifepo4-battery"
+    },
+    {
+     "value": "200",
+     "why": "2,560 Wh. This is the class where makers move to a 200 A BMS (Redodo 200Ah Plus, Power Queen 200Ah PLUS). The top Google completion.",
+     "source": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+    },
+    {
+     "value": "300",
+     "why": "3,840–4,019 Wh. The 314Ah 'Mini' class (WattCycle, ECO-WORTHY, BLUETTI B1232) now costs less per Wh than any 100Ah or 200Ah battery read today.",
+     "source": "https://www.eco-worthy.com/products/eco-worthy-12v-314ah-lifepo4-lithium-battery-bluetooth-with-soc-leds-and-low-temp-protection"
+    },
+    {
+     "value": "400",
+     "why": "5.2–5.9 kWh in one 8D-size case (Redodo 410Ah, LiTime 460Ah, Vatrer 460Ah). Google completes 12v 400ah.",
+     "source": "https://www.redodopower.com/products/12v-400ah-lithium-battery"
+    }
+   ]
+  },
+  {
+   "id": "bms_a",
+   "label": "Continuous current the battery's BMS allows (sets the inverter size)",
+   "kind": "number",
+   "unit": "A",
+   "rank": 3,
+   "why": "ChatGPT asked about inverter size (none / 1,000 / 2,000 / 3,000 W+) in 2 of 6 chats and split picks by '100A BMS for a 1,000W inverter, ~200A for 2,000W'. Practical Sailor (Stephen Burnage, 2026-03-03) compares continuous and peak discharge as C-rates and warns that peak claims above 1C are marketing.",
+   "sources": [
+    "https://www.practical-sailor.com/systems-propulsion/off-grid-energy/a-lifepo4-buyers-guide/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "LiTime states 1,280 W max continuous output for its 100 A BMS 100Ah.",
+     "source": "https://www.litime.com/products/litime-12v-100ah-lithium-lifepo4-battery"
+    },
+    {
+     "value": "200",
+     "why": "LiTime states 2,560 W for its 200 A BMS 230Ah, and Vatrer says the same for its 300Ah. This covers a 2,000 W inverter.",
+     "source": "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery"
+    },
+    {
+     "value": "250",
+     "why": "Redodo rates its 410Ah's 250 A BMS at 3,200 W, right at the edge of a 3,000 W inverter once conversion losses are counted.",
+     "source": "https://www.redodopower.com/products/12v-400ah-lithium-battery"
+    },
+    {
+     "value": "300",
+     "why": "Vatrer states its 300 A BMS supports 'up to 3840W of load or inverter power', the first rating that clears a 3,000 W inverter with margin.",
+     "source": "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "label": "Cold-weather charging: none, low-temp cutoff, or self-heating",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "ChatGPT split its picks three ways (no cutoff for budget, 32°F cutoff for everyday use, self-heating for winter camping) and offered 'Winter camping' as a camping style. Google completes 'lifepo4 battery with' with 'heater' first.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=lifepo4%20battery%20with"
+   ],
+   "breakpoints": [
+    {
+     "value": "32°F charge cutoff",
+     "why": "LiTime: charging stops at 32°F and resumes at 41°F, and discharge stops at -4°F. The battery is protected but won't charge in a freezing van.",
+     "source": "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery"
+    },
+    {
+     "value": "self-heating",
+     "why": "Vatrer: with a charger connected at or below 32°F, the BMS sends charge current to the heater first, and charging resumes above 41°F. The heater needs a charging source.",
+     "source": "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power"
+    },
+    {
+     "value": "dual-mode self-heating",
+     "why": "LiTime LiHeat can also preheat from the battery's own charge before charging, so the heater doesn't depend on a charger.",
+     "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What it powers (RV, solar, trolling motor, golf cart, home backup, ham radio, car audio)",
+   "kind": "fit",
+   "unit": "",
+   "rank": 5,
+   "why": "ChatGPT asked about the use in 4 of 6 chats. Google completes 'best lifepo4 battery for' with rv, solar, the money, trolling motor, ham radio, golf cart, car audio and home backup.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%20for"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "volts",
+   "label": "System voltage",
+   "kind": "fit",
+   "unit": "V",
+   "rank": 6,
+   "why": "ChatGPT asked 12V / 24V / 48V in 2 of 6 chats. Charge-Test notes 24 V packs are not direct equivalents of 12 V packs.",
+   "sources": [
+    "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ],
+   "breakpoints": [
+    {
+     "value": "12/24/48",
+     "why": "Each needs its own charger and inverter. The same Ah holds 2× or 4× the Wh at 24 or 48 V.",
+     "source": "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "label": "Case size (BCI group) and weight",
+   "kind": "fit",
+   "unit": "in / lb",
+   "rank": 7,
+   "why": "ChatGPT split its picks by Group 24 (compact), 27 and 31 (standard), plus 'Xtra-Mini 19.13 lb best compact'. Makers now sell 200Ah in a Group 31 case and 314Ah in a case shorter than older 200Ah batteries.",
+   "sources": [
+    "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "Group 31 (13.11 × 6.93 × 9.45 in)",
+     "why": "LiTime and Redodo now fit 200Ah (2,560 Wh, 44.5 lb) into the Group 31 tray. Older 200Ah batteries such as Redodo's 200Ah Plus measure 20.95 in long.",
+     "source": "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery"
+    }
+   ]
+  },
+  {
+   "id": "usd_per_wh",
+   "label": "Price per watt-hour ('for the money')",
+   "kind": "number",
+   "unit": "$/Wh",
+   "rank": 8,
+   "why": "Google completes 'best lifepo4 battery for the money', and ChatGPT ranked picks by 'capacity per $100 spent'. Computed from today's store prices: WattCycle 314Ah Mini $0.0995/Wh, ECO-WORTHY 314Ah $0.129, Vatrer 300Ah $0.148, Redodo 200Ah Plus $0.176, LiTime 230Ah Plus $0.194.",
+   "sources": [
+    "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth",
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "measured_ah",
+   "label": "Capacity measured by a tester vs the rating",
+   "kind": "number",
+   "unit": "% of rated Ah",
+   "rank": 9,
+   "why": "ChatGPT cited a 2026 test of 22 batteries (LiTime 106.06 Ah, Power Queen 105.23, Vatrer 104.20, WattCycle Mini 103.10, ECO-WORTHY 101.82). That is Michael Barton's Charge-Test table, drawn from his Techtest.org measurements. He says a few percent difference is not decisive.",
+   "sources": [
+    "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100%",
+     "why": "19 of 22 tested batteries met or beat their rated Ah. The Shentec 200Ah measured 86.05%, the only large miss.",
+     "source": "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+    }
+   ]
+  },
+  {
+   "id": "warranty",
+   "label": "Warranty years",
+   "kind": "number",
+   "unit": "years",
+   "rank": 10,
+   "why": "ChatGPT preferred at least 5 years and named 5 (LiTime, Redodo, Power Queen), 7 (SOK, Renogy Pro), 10 (Battle Born) and 11 (Dakota Lithium).",
+   "sources": [
+    "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "5",
+     "why": "LiTime states a 5-year warranty, the floor ChatGPT used.",
+     "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+    }
+   ]
+  }
+ ],
+ "rules": "Capacity: makers quote Ah at 12.8 V nominal. Compare in Wh (Ah × 12.8), and never compare a 24 V or 48 V pack's Ah directly with a 12 V pack's. The BMS continuous rating decides inverter size. Use the maker's continuous figure, not peak or '1 s surge', and not a 'max load power' that is just BMS amps × 12.8. Practical Sailor warns that peak claims above 1C are marketing. 'Self-heating' differs by brand. Vatrer, Redodo and Sun Gold heat only from charger input. LiTime LiHeat can also preheat from the battery itself. State the trigger and stop temperatures from the maker page. Measured capacity counts only from a named tester (Techtest.org / Charge-Test, Michael Barton) and only for the exact model. Techtest's Redodo 200Ah test (2023) is the old 100 A-BMS model, not today's 200Ah Plus. Cycle claims (4,000 to 15,000) use different depths of discharge and are not comparable. Partner prices move daily, and Redodo's DLECT code (8% on the products we have tested) has not been cart-tested on the partner products we don't record yet. Amazon reads are walled through amzcheck; use r.jina.ai with a slugged /dp/ URL.",
+ "field": [
+  {
+   "product": "WattCycle 12V 314Ah Mini Bluetooth",
+   "brand": "WattCycle",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F9L1TVYG",
+   "price": "$399.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "314 (4,019 Wh)",
+    "bms_a": "200",
+    "usd_per_wh": "0.0995",
+    "cold": "low-temp cutoff",
+    "size": "15.12 × 7.64 × 9.76 in, 59.52 lb",
+    "price": "$399.99 store; Amazon $409.99 sold by WattCycle Direct"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Self-heating",
+   "brand": "WattCycle",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+   "price": "$419.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "314 (4,019 Wh)",
+    "bms_a": "200",
+    "cold": "self-heating",
+    "usd_per_wh": "0.1045"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra (300A BMS)",
+   "brand": "WattCycle",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery",
+   "price": "$599.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "314",
+    "bms_a": "300 (3,840 W continuous, maker)",
+    "usd_per_wh": "0.149"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ECO-WORTHY EnergyTrek 12V 314Ah",
+   "brand": "ECO-WORTHY",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.eco-worthy.com/products/eco-worthy-12v-314ah-lifepo4-lithium-battery-bluetooth-with-soc-leds-and-low-temp-protection",
+   "price": "$520",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "314 (4,019 Wh)",
+    "bms_a": "200",
+    "cold": "low-temp protection",
+    "usd_per_wh": "0.129"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 300Ah Dual Purpose (1500 CCA, Bluetooth, UL 1973)",
+   "brand": "Vatrer",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://vatrerpower.com/products/vatrer-12v-300ah-lifepo4-lithium-battery-built-in-200a-bms-low-temp-cutoff-3840wh-energy",
+   "price": "$569.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "300 (3,840 Wh)",
+    "bms_a": "200",
+    "cold": "32°F charge cutoff",
+    "size": "15.16 × 7.56 × 9.76 in, 55.23 lb",
+    "usd_per_wh": "0.148"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating (UL 1973)",
+   "brand": "Vatrer",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "price": "$629.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "300 (3,840 Wh)",
+    "bms_a": "200",
+    "cold": "self-heating from charger input, ≤32°F on, >41°F off",
+    "usd_per_wh": "0.164"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated, 300A BMS with cooling fan",
+   "brand": "Vatrer",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery",
+   "price": "$839.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "300",
+    "bms_a": "300",
+    "cold": "self-heating from charger input",
+    "usd_per_wh": "0.219"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "brand": "Vatrer",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery",
+   "price": "$1,049.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "460 (5,888 Wh)",
+    "bms_a": "300 (3,840 W, maker)",
+    "cold": "self-heating from charger input",
+    "usd_per_wh": "0.178"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 12V 320Ah Bluetooth",
+   "brand": "Power Queen",
+   "ours": "",
+   "link": "none",
+   "url": "https://ipowerqueen.com/products/power-queen-12v-320ah-bluetooth-deep-cycle-lithium-lifepo4-battery",
+   "price": "$615.81",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "320 (4,096 Wh)",
+    "bms_a": "200",
+    "cold": "low-temp cutoff",
+    "usd_per_wh": "0.150"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 320Ah Mini Bluetooth",
+   "brand": "Redodo",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.redodopower.com/products/redodo-12v-320ah-mini-bluetooth-lithium-battery",
+   "price": "$689.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "320 (4,096 Wh)",
+    "bms_a": "200 (2,560 W stated)",
+    "warranty": "5",
+    "usd_per_wh": "0.168"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime LiHeat 12V 320Ah Mini Dual-Mode Self Heating",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery",
+   "price": "$773.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "320 (4,096 Wh)",
+    "bms_a": "200",
+    "cold": "dual-mode self-heating (charger or battery-powered)",
+    "size": "14.49 × 7.44 × 10.04 in, 57.3 lb",
+    "warranty": "5",
+    "usd_per_wh": "0.189"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI B1232 12.8V 314Ah",
+   "brand": "BLUETTI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+   "price": "$799",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "314",
+    "usd_per_wh": "0.199"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 200Ah Plus",
+   "brand": "Redodo",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery",
+   "price": "$449.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "200 (2,560 Wh)",
+    "bms_a": "200",
+    "size": "20.95 × 8.15 × 8.5 in, 45.59 lb",
+    "usd_per_wh": "0.176"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 12V 200Ah PLUS",
+   "brand": "Power Queen",
+   "ours": "",
+   "link": "none",
+   "url": "https://ipowerqueen.com/products/power-queen-12v-200ah-plus-lifepo4-battery",
+   "price": "$459.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "200 (2,560 Wh)",
+    "bms_a": "200",
+    "usd_per_wh": "0.180"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime 12V 230Ah Plus",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery",
+   "price": "$569.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "230 (2,944 Wh)",
+    "bms_a": "200",
+    "cold": "32°F charge off / 41°F resume",
+    "size": "19 × 6.7 × 9.5 in",
+    "usd_per_wh": "0.194"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 200Ah Ultra Mini Group 31 Bluetooth",
+   "brand": "Redodo",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery",
+   "price": "$619.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "200 (2,560 Wh)",
+    "bms_a": "200",
+    "size": "Group 31, 13.11 × 6.93 × 9.45 in, 44.5 lb",
+    "cold": "low-temp charge and discharge protection",
+    "usd_per_wh": "0.242"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime 12V 200Ah Xtra Mini Group 31 Bluetooth",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery",
+   "price": "$679.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "200 (2,560 Wh)",
+    "bms_a": "200",
+    "size": "Group 31, 13.11 × 6.93 × 9.45 in, 44.5 lb",
+    "warranty": "5",
+    "usd_per_wh": "0.266"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Sun Gold Power 12V 200Ah Bluetooth Self-Heating",
+   "brand": "Sun Gold Power",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://sungoldpower.com/products/12v-200ah-lithium-iron-phosphate-battery-bluetooth-self-heating-ip65",
+   "price": "$589",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "200",
+    "bms_a": "200",
+    "cold": "self-heating on below 33.8°F, off at 42.8°F",
+    "warranty": "5",
+    "usd_per_wh": "0.230"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 410Ah Group 8D",
+   "brand": "Redodo",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.redodopower.com/products/12v-400ah-lithium-battery",
+   "price": "$929.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "410 (5,248 Wh)",
+    "bms_a": "250 (3,200 W stated)",
+    "size": "Group 8D, 82.67 lb",
+    "usd_per_wh": "0.177"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/12v-460ah-lithium-battery",
+   "price": "$1,079.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "460 (5,888 Wh)",
+    "bms_a": "250 (3,200 W stated)",
+    "usd_per_wh": "0.183"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 100Ah LiFePO4 (Group 31)",
+   "brand": "Redodo",
+   "ours": "redodo-12v-100ah-lifepo4",
+   "link": "program",
+   "url": "https://www.redodopower.com/products/12v-100ah-lithium-battery",
+   "price": "$242.99 ($223.56 with DLECT)",
+   "price_read": "2026-12-07",
+   "figures": {
+    "ah": "100 (1,280 Wh)",
+    "bms_a": "100",
+    "usd_per_wh": "0.175 after code"
+   },
+   "tested_by": [
+    "Techtest.org: 1,378 Wh / 107.7 Ah at 5, 10 and 15 A to 11 V (per our record)"
+   ]
+  },
+  {
+   "product": "LiTime 12V 100Ah Group 24 Bluetooth",
+   "brand": "LiTime",
+   "ours": "litime-12v-100ah-group-24-bluetooth",
+   "link": "program",
+   "url": "https://www.litime.com/products/12v-100ah-batteries",
+   "price": "$329.39",
+   "price_read": "2026-12-07",
+   "figures": {
+    "ah": "100",
+    "bms_a": "100",
+    "cold": "32°F charge cutoff",
+    "size": "Group 24, 21.87 lb"
+   },
+   "tested_by": [
+    "Charge-Test/Techtest (Michael Barton): LiTime Group24 100Ah 102.46 Ah, https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ]
+  },
+  {
+   "product": "ECO-WORTHY 12V 100Ah Bluetooth Low-Temp",
+   "brand": "ECO-WORTHY",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.eco-worthy.com/products/lifepo4-12v-100ah-lithium-iron-phosphate-battery-with-bluetooth-and-low-temperature-protection",
+   "price": "$219",
+   "price_read": "2026-12-08",
+   "figures": {
+    "ah": "100",
+    "bms_a": "100",
+    "cold": "charge 0–55°C"
+   },
+   "tested_by": [
+    "Charge-Test/Techtest (Michael Barton): ECO-Worthy 12V 100Ah 101.82 Ah, https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "12v-300ah",
+   "ptype": "numbered",
+   "question": "What's the best 12V 300Ah lithium battery for the money?",
+   "axes": {
+    "ah": "300–320",
+    "usd_per_wh": "lowest",
+    "bms_a": "≥200"
+   },
+   "why": "Google completes 'best lifepo4 battery 12v' with 300ah. ChatGPT sizes 200–300Ah for weekend boondocking and 300–400Ah for a residential fridge with an inverter. The 314Ah Mini class is now the cheapest LiFePO4 per Wh at any size: WattCycle $399.99 for 4,019 Wh, cheaper than most 200Ah batteries.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%2012v",
+    "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth"
+   ],
+   "asked": "Google suggestions 'best lifepo4 battery 12v 300ah' and 'best lifepo4 battery for the money'; ChatGPT capacity choices '200–300Ah' and '300Ah+' (3 of 6 chats) and its 'capacity per $100' figure",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini",
+     "why": "$399.99 store / $409.99 Amazon, 4,019 Wh = $0.0995/Wh, 200 A BMS, 15.12 in long"
+    },
+    {
+     "product": "ECO-WORTHY EnergyTrek 12V 314Ah",
+     "why": "$520, 4,019 Wh = $0.129/Wh, 200 A BMS, Bluetooth, low-temp protection"
+    },
+    {
+     "product": "Vatrer 12V 300Ah Dual Purpose",
+     "why": "$569.99, 3,840 Wh = $0.148/Wh, 200 A BMS, also 1,500 CCA so it can start an engine, UL 1973 on Vatrer's page"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0F9L1TVYG",
+    "https://vatrerpower.com/products/vatrer-12v-300ah-lifepo4-lithium-battery-built-in-200a-bms-low-temp-cutoff-3840wh-energy"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Next after the top three: Power Queen 320Ah $615.81 ($0.150/Wh), Redodo 320Ah Mini $689.99 (about $634.79 if DLECT applies; cart-test it), LiTime 320Ah Mini $829.99, BLUETTI B1232 $799 (partner, no record). The Amazon WattCycle listing B0F9L1TVYG ($409.99, ships from and sold by WattCycle Direct, read 2026-12-08) is the exact Mini 200A variant. Don't confuse it with the Mini Super ($419.99) or the Ultra (300 A, $599.99). Amazon search showed ECO-WORTHY B0DS3Y9TBQ at $519.99, but the product page wasn't opened. No named tester has measured any 300Ah-class battery; Charge-Test only covers WattCycle and ECO-WORTHY 100Ah models (103.10 and 101.82 Ah). Rank 1 goes through Amazon (lower commission). Vatrer is the best partner product at #3 and should be given the code-carrying link.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0F9L1TVYG, https://vatrerpower.com/products/vatrer-12v-300ah-lifepo4-lithium-battery-built-in-200a-bms-low-temp-cutoff-3840wh-energy",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.01,
+    "score": 0.253
+   }
+  },
+  {
+   "id": "12v-3000w-inverter",
+   "ptype": "numbered",
+   "question": "Which single 12V lithium battery can run a 3000W inverter on its own?",
+   "axes": {
+    "bms_a": "≥300",
+    "volts": "12"
+   },
+   "why": "A 200 A BMS tops out near 2,560 W (LiTime, Vatrer), and Redodo rates 250 A at 3,200 W, which leaves no margin for inverter losses. Vatrer states its 300 A BMS supports 3,840 W of inverter power, the first rating that clears a 3,000 W inverter.",
+   "sources": [
+    "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery",
+    "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery",
+    "https://www.redodopower.com/products/12v-400ah-lithium-battery"
+   ],
+   "asked": "ChatGPT inverter-size choice '3,000W or more' (2 of 6 chats) and its split '100A BMS → 1,000W, ~200A → 2,000W'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Ultra",
+     "why": "300 A BMS, 3,840 W continuous (maker), 314Ah, $599.99"
+    },
+    {
+     "product": "Vatrer 12V 300Ah Heated, 300A BMS + fan",
+     "why": "300 A BMS with active cooling for sustained high current, self-heating, $839.99"
+    },
+    {
+     "product": "Vatrer 12V 460Ah Self-Heating",
+     "why": "300 A BMS (3,840 W stated), 5,888 Wh, $1,049.99"
+    }
+   ],
+   "ours": [
+    "https://vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery",
+    "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Overlaps the general finder /lifepo4-battery-with-bms-amp-rating, but that page is built around the BMS → inverter rule, not the 3,000 W tier. Link this page to it. The page still needs a named inverter's full-load DC input current (3,000 W ÷ 12.8 V = 234 A before losses). Eaton/Tripp Lite, Renogy and Samlex pages would not open today, so get it from a manual PDF. Near misses at 250 A: Redodo 410Ah $929.99 (3,200 W stated) and LiTime 460Ah $1,079.99. The alternative is two 200 A batteries in parallel, e.g. 2× WattCycle Mini at $799.98. That is cheaper than one 300 A battery and the page should show it. The WattCycle Ultra's Amazon ASIN was not found, so it is unlinked today.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery, https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-l",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.01,
+    "score": 0.202
+   }
+  },
+  {
+   "id": "self-heating-300ah",
+   "ptype": "numbered",
+   "question": "What's the best self-heating 12V lithium battery around 300Ah for winter camping?",
+   "axes": {
+    "cold": "self-heating",
+    "ah": "300–320"
+   },
+   "why": "LiFePO4 won't take a charge below 32°F (LiTime cuts off at 32°F and resumes at 41°F). A self-heating battery sends charger current to a heater first (Vatrer), so a winter boondocker can recharge without moving the battery indoors.",
+   "sources": [
+    "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery",
+    "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power"
+   ],
+   "asked": "ChatGPT camping-style choice 'Winter camping' (2 of 6 chats) and its split 'built-in self-heating for winter camping'; Google suggestion 'lifepo4 battery with heater'; capacity suggestion '12v 300ah'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini Self-heating",
+     "why": "$419.99, 4,019 Wh = $0.105/Wh, 200 A BMS"
+    },
+    {
+     "product": "Vatrer 12V 300Ah Self-Heating",
+     "why": "$629.99, 3,840 Wh = $0.164/Wh, 200 A BMS, heats from charger input at ≤32°F and stops above 41°F, UL 1973 on page"
+    },
+    {
+     "product": "LiTime LiHeat 12V 320Ah Mini",
+     "why": "$773.99, 4,096 Wh = $0.189/Wh, dual-mode heating that can preheat from the battery itself, 57.3 lb"
+    }
+   ],
+   "ours": [
+    "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+    "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Check overlap with /best-self-heating-lithium-battery. If that page is 100Ah-only, this is a new line; /lifepo4-battery-with-heater-12v-100ah is 100Ah only. Amazon showed a WattCycle self-heating listing B0HQNVXV1G, but it wasn't opened, so confirm it is the 314Ah Mini Self-heating and its price before linking. Larger heated options: Vatrer 460Ah $1,049.99 ($0.178/Wh, 300 A) and Vatrer 300Ah 300 A heated $839.99. Sun Gold Power's 12V 200Ah self-heating ($589, partner, no record) is the 200Ah alternative. Trap: Vatrer and WattCycle heaters need a charger connected; LiTime's dual mode does not.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power, https://www.litime.com/products/1",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.01,
+    "score": 0.202
+   }
+  },
+  {
+   "id": "12v-200ah",
+   "ptype": "numbered",
+   "question": "What's the best 12V 200Ah lithium battery?",
+   "axes": {
+    "ah": "200–230",
+    "bms_a": "200"
+   },
+   "why": "200Ah (2,560 Wh) is the top Google completion for 'best lifepo4 battery 12v'. It is also where makers move to a 200 A BMS that carries a 2,000 W inverter (Redodo and Power Queen 'Plus' models).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%2012v",
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "asked": "Google suggestions 'best lifepo4 battery 12v 200ah' (first) and 'best 12v 200ah lithium battery'; ChatGPT capacity choice '200Ah' and '200–230Ah best all-around for most RV owners'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Plus",
+     "why": "$449.99 (about $413.99 if DLECT applies), 200 A BMS, 2,560 Wh = $0.176/Wh, 45.59 lb"
+    },
+    {
+     "product": "Power Queen 12V 200Ah PLUS",
+     "why": "$459.99, 200 A BMS, $0.180/Wh"
+    },
+    {
+     "product": "LiTime 12V 230Ah Plus",
+     "why": "$569.99, 2,944 Wh (15% more), 200 A BMS, 32°F charge cutoff, $0.194/Wh"
+    }
+   ],
+   "ours": [
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery",
+    "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The page must say plainly that a 314Ah Mini (WattCycle $399.99, 15.12 in long) costs less than any 200Ah battery here and is shorter than the 20.95 in Redodo 200Ah Plus. 200Ah wins only where a 300Ah won't fit or a shopper wants a lighter battery (45.6 vs 59.5 lb). Trap: Techtest's 2023 Redodo 200Ah measurement (201.2 Ah, 2,565.5 Wh at 20 A) is the old 100 A-BMS model, not the Plus. Power Queen's plain 200Ah ($419.99) has only a 100 A BMS. LiTime's page carries a 'Will Prowse Best Value' claim that hasn't been checked against Prowse's own site.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery, https://www.litime.com/products/12v-230ah-plus-lifepo4-battery",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.01,
+    "score": 0.253
+   }
+  },
+  {
+   "id": "200ah-group-31",
+   "ptype": "numbered",
+   "question": "What's the best 200Ah lithium battery that fits in a Group 31 battery box?",
+   "axes": {
+    "ah": "200",
+    "size": "Group 31"
+   },
+   "why": "Until this year, 200Ah meant a case about 21 in long (Redodo 200Ah Plus is 20.95 in). LiTime and now Redodo put 200Ah in a 13.11 × 6.93 × 9.45 in Group 31 case, doubling energy without moving the tray.",
+   "sources": [
+    "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery",
+    "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery"
+   ],
+   "asked": "ChatGPT split picks by physical size (Group 24 / 27 / 31, 'Xtra-Mini best compact option') and capacity '200Ah'; Google '12v 200ah'. The cross of the two is our own judgement",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Ultra Mini Group 31",
+     "why": "$619.99, 200 A BMS, 2,560 Wh, 44.5 lb, launched 2026-11-25"
+    },
+    {
+     "product": "LiTime 12V 200Ah Xtra Mini Group 31",
+     "why": "$679.99, same dimensions and weight, 200 A BMS, 5-year warranty, IP65"
+    }
+   ],
+   "ours": [
+    "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery",
+    "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only two products were found. Power Queen's store shows no Group 31 200Ah. Search WattCycle, ECO-WORTHY and Amazon for a third before publishing, or say two exist. The two share size, weight and BMS rating, so check whether they are the same hardware and compare warranty and app. LiTime sells the same battery as 'Marine' and 'Truck' listings at the same $679.99.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  },
+  {
+   "id": "product-redodo-200ah-ultra-mini",
+   "ptype": "product",
+   "question": "Is the new 200Ah Group 31 Bluetooth lithium battery worth it?",
+   "axes": {
+    "ah": "200",
+    "size": "Group 31"
+   },
+   "why": "New release (GlobeNewswire, 2026-11-25) from a partner brand with no record. It ranks #1 on the 200Ah-in-Group-31 line at $619.99, $60 under LiTime's same-size battery.",
+   "sources": [
+    "https://r.jina.ai/https://www.globenewswire.com/news-release/2026/11/25/3410330/0/en/redodo-launches-12v-200ah-ultra-mini-group-31-lithium-battery-for-2-5-days-of-off-grid-exploration.html",
+    "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery"
+   ],
+   "asked": "New release; Google '12v 200ah' suggestion",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Ultra Mini Group 31",
+     "why": "200 A BMS, 2,560 Wh, 13.11 × 6.93 × 9.45 in, 44.5 lb, $619.99"
+    }
+   ],
+   "ours": [
+    "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Cart-test DLECT on this handle. The press release states no price or warranty. Read both from the store page.",
+   "product": {
+    "brand": "Redodo",
+    "name": "Redodo 12V 200Ah Ultra Mini Group 31 Bluetooth Lithium Battery",
+    "url": "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery",
+    "variant": "1 pack",
+    "price": "$619.99",
+    "program": "awin:redodo"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery",
+    "demand": null,
+    "value": 1.23,
+    "prior": 0.42,
+    "score": 0.517
+   }
+  },
+  {
+   "id": "product-redodo-200ah-plus",
+   "ptype": "product",
+   "question": "Is a 200Ah lithium battery with a 200A BMS for about $450 a good buy?",
+   "axes": {
+    "ah": "200",
+    "bms_a": "200"
+   },
+   "why": "It ranks #1 on the 12V 200Ah line at $449.99 with a 200 A BMS, and our store has no record for it.",
+   "sources": [
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "asked": "Google 'best lifepo4 battery 12v 200ah'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Plus",
+     "why": "200 A BMS, 2,560 Wh, 45.59 lb, $449.99 (2-pack $445 each)"
+    }
+   ],
+   "ours": [
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Variant id 41540749525082 (1 pack). The page must not borrow Techtest's 2023 200Ah (100 A BMS) capacity result. Mention the cheaper 314Ah alternative.",
+   "product": {
+    "brand": "Redodo",
+    "name": "Redodo 12V 200Ah Plus LiFePO4 Deep Cycle Lithium Battery",
+    "url": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery",
+    "variant": "1 Pack",
+    "price": "$449.99",
+    "program": "awin:redodo"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery",
+    "demand": null,
+    "value": 1.23,
+    "prior": 0.42,
+    "score": 0.517
+   }
+  },
+  {
+   "id": "product-vatrer-300ah-self-heating",
+   "ptype": "product",
+   "question": "Is a 300Ah self-heating lithium battery for about $630 worth it for winter RV use?",
+   "axes": {
+    "ah": "300",
+    "cold": "self-heating"
+   },
+   "why": "It ranks #2 on the self-heating 300Ah line and is the best-placed partner product there. UL 1973 is on Vatrer's page, and it heats from charger input at ≤32°F.",
+   "sources": [
+    "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power"
+   ],
+   "asked": "ChatGPT 'Winter camping' choice; Google 'lifepo4 battery with heater'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vatrer 12V 300Ah Self-Heating",
+     "why": "3,840 Wh, 200 A BMS (2,560 W), heater on ≤32°F / off >41°F, $629.99"
+    }
+   ],
+   "ours": [
+    "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Variant id 43012993810590 (1 PACK). Check whether VIPD2026 or the $10 first-order auto discount applies in the cart.",
+   "product": {
+    "brand": "Vatrer",
+    "name": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating (UL 1973)",
+    "url": "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+    "variant": "1 PACK",
+    "price": "$629.99",
+    "program": "awin:vatrer"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+    "demand": null,
+    "value": 1.5,
+    "prior": 0.42,
+    "score": 0.63
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-25",
+   "what": "Redodo launched the 12V 200Ah Ultra Mini Group 31 Bluetooth battery (200 A BMS, 13.11 × 6.93 × 9.45 in, 44.5 lb). Store price $619.99 read 2026-12-08.",
+   "source": "https://r.jina.ai/https://www.globenewswire.com/news-release/2026/11/25/3410330/0/en/redodo-launches-12v-200ah-ultra-mini-group-31-lithium-battery-for-2-5-days-of-off-grid-exploration.html",
+   "effect": "200ah-group-31 (new #1, $60 under LiTime's same-size battery); product-redodo-200ah-ultra-mini"
+  },
+  {
+   "date": "2026-10-19",
+   "what": "Charge-Test (Michael Barton, from his Techtest.org measurements) published measured capacity for 22 LiFePO4 batteries: 19 of 22 met their rating, Shentec 200Ah measured 86.05%. ChatGPT now cites these figures.",
+   "source": "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/",
+   "effect": "measured_ah axis; any page that ranks 100Ah batteries"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Vatrer's 12V 100Ah Group 24 Heated is listed as a pre-order (our record: ships Dec 10, 2026).",
+   "source": "https://vatrerpower.com/products/12v-100ah-self-heating-lithium-battery",
+   "effect": "cold axis at 100Ah; /lifepo4-battery-with-heater-12v-100ah if it lists this battery"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-48v-lithium-golf-cart-battery-kit-with-charger-club-car",
+   "why": "$1,700 is not a price tier buyers use. ChatGPT's tiers stop at '$1,000+', and the cap looks like it was set just above the Vatrer kit ($1,659.99). Retitle around the OBC/ERIC fit question the page actually answers, or drop the cap."
+  },
+  {
+   "page": "lifepo4-battery-with-heater-12v-100ah",
+   "why": "If it lists the Vatrer 12V 100Ah Group 24 Heated, the page must say that battery is a pre-order (ships Dec 10, 2026, per our record) and not in stock."
+  },
+  {
+   "page": "best-12v-lifepo4-battery",
+   "why": "It ranks only 100Ah batteries, while the top Google completion is 12V 200Ah and the 314Ah class now costs $0.10–0.15/Wh against about $0.17+/Wh for 100Ah. Add a pointer to the 200Ah and 300Ah pages so the title doesn't present 100Ah as the whole category."
+  }
+ ],
+ "unsourced": [
+  "Full-load DC input current of a named 12V 3,000 W inverter, to set the 3000W line's amp breakpoint. Eaton/Tripp Lite returned 403, Renogy 429, Samlex 404, the LiTime inverter handle 404 and the Tripp Lite PDF timed out. Search snippets (282–286 A) were not used.",
+  "A named tester's measured capacity for any 300Ah-class or 200Ah 'Plus' battery (WattCycle 314Ah, ECO-WORTHY 314Ah, Vatrer 300Ah, Redodo 200Ah Plus). Techtest's Redodo 200Ah test is the 2023 100 A-BMS model.",
+  "Amazon product pages for the ECO-WORTHY 314Ah (B0DS3Y9TBQ seen only on a search page), the WattCycle 314Ah Ultra (no ASIN found) and the WattCycle self-heating 314Ah (B0HQNVXV1G not opened). amzcheck was blocked for all ASINs.",
+  "A third 200Ah battery in a Group 31 case beyond Redodo and LiTime. Only Power Queen's store was searched.",
+  "Will Prowse's own 'Best Value' ranking for the LiTime 230Ah. It appears only on LiTime's product page.",
+  "Warranty years for WattCycle, ECO-WORTHY 314Ah and Vatrer 300Ah. None of these were on the store text read today.",
+  "DLECT/DEALECTRIC/VIPD2026 cart results on partner products we don't record yet (Redodo 200Ah Plus, Ultra Mini and 320Ah; BLUETTI B1232; Vatrer 300Ah). None were cart-tested today.",
+  "Ham-radio line: a radio maker's transmit current draw and small (20–50Ah) battery BMS ratings were not read, so no line was drawn although Google suggests 'best lifepo4 battery for ham radio'."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 76,
+  "cost_usd_list": 2.9692515999999998
+ },
+ "built": "2026-12-08",
+ "name": "LiFePO4 batteries"
+}

@@ -1,0 +1,926 @@
+{
+ "cluster": "electric-cooler",
+ "summary": "Shoppers settle on a compressor cooler first (ChatGPT chose compressor in 6 of 6 chats, and OutdoorGearLab says all of its top performers are compressor units). After that they choose by budget tier, size (35–45 qt is called the sweet spot), whether it needs to run off its own battery or a power station, and then dual zone. In the last 60 days ICECO listed a new VL45 PLUS, BougeRV cut its battery-ready dual-zone CRD2 V2.0 43QT to $329.99 fridge-only, and the Anker EverFrost 2 40L went from $699.99 on Dec 3 (The Gadgeteer) back to $799.99 at Anker's store today. No named reviewer has published a new same-conditions test since Expedition Portal's July 2026 chamber test.",
+ "axes": [
+  {
+   "id": "cooling",
+   "label": "Compressor (fridge/freezer) or thermoelectric cooling",
+   "kind": "feature",
+   "unit": "",
+   "rank": 1,
+   "why": "This is the first choice in every ChatGPT chat (compressor picked in 6 of 6). OutdoorGearLab says thermoelectric models usually cool only 35–40 °F below ambient and that \"All of our top-performing models are compressor coolers.\"",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+   ],
+   "breakpoints": [
+    {
+     "value": "can freeze (reaches 0 °F)",
+     "why": "A thermoelectric unit cannot freeze and loses cooling as ambient rises. In OGL's 75 °F lab the Cooluli thermoelectric took 18.5 h to cool and drew 45.7 W steady, against 5.8–10.8 W for compressor units.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "Price of the fridge",
+   "kind": "price",
+   "unit": "$",
+   "rank": 2,
+   "why": "A budget question came up in 6 of 6 ChatGPT chats, and it named a pick per tier (under $250, under $350, under $600, no limit). OGL ranks BougeRV 23 Quart at $200 and Euhomy 59 at $320 as value awards against the $1,050 Dometic CFX5 45.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler",
+    "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "OGL's Best Value for a Small Powered Cooler (BougeRV 23 Quart) is listed at $200, and \"Under $200\" is one of the tiers ChatGPT offered.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+    },
+    {
+     "value": "350",
+     "why": "ChatGPT's dual-zone pick sat in an \"under $350\" tier. Today's cheapest battery-ready BougeRV dual zone (CRD2 V2.0 43QT, fridge only) is $329.99.",
+     "source": "https://www.bougerv.com/products/43qt-portable-fridge-for-car"
+    },
+    {
+     "value": "1000",
+     "why": "This is where the premium tier starts. Expedition Portal's Value Award Dometic CFX5 45L is $1,050 (about $1,000 from resellers), and its Editor's Choice ARB is $1,700.",
+     "source": "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+    }
+   ]
+  },
+  {
+   "id": "capacity",
+   "label": "Size in quarts (or liters)",
+   "kind": "number",
+   "unit": "qt",
+   "rank": 3,
+   "why": "ChatGPT called 35–45 qt the sweet spot in all six chats. Expedition Portal sizes by party: 25 L for one or two travelers, 40 L for two to four, 50 L for families or longer trips.",
+   "sources": [
+    "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+   ],
+   "breakpoints": [
+    {
+     "value": "25 L (about 26 qt)",
+     "why": "Expedition Portal: suits one or two travelers. OGL's 23 qt BougeRV weighs 19.8 lb and is easy to carry alone.",
+     "source": "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+    },
+    {
+     "value": "40 L (about 42 qt)",
+     "why": "Expedition Portal: suits two to four people. It falls in the 35–45 qt sweet spot ChatGPT gave in every chat.",
+     "source": "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+    },
+    {
+     "value": "50 L (about 53 qt)",
+     "why": "Expedition Portal: suits larger families or longer trips.",
+     "source": "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+    }
+   ]
+  },
+  {
+   "id": "battery_hours",
+   "label": "Hours it runs on its own battery, without the car",
+   "kind": "number",
+   "unit": "h",
+   "rank": 4,
+   "why": "Battery size or power source came up in 6 of 6 ChatGPT chats, and built-in versus separate battery in 2 of 6. Search suggestions include \"best electric cooler with built in battery\". OGL frames runtime as a weekend: the EverFrost 40 runs 48 h unplugged, while the BougeRV 23 needs 400 Wh for a weekend.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+electric+cooler+with+battery",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+   ],
+   "breakpoints": [
+    {
+     "value": "48",
+     "why": "A two-day weekend off-grid. OGL uses 48 h as its runtime yardstick. On one maker battery, only the EverFrost 2 40L clears it (Anker claims 52 h; The Gadgeteer measured just shy of 51 h). EcoFlow rates its Glacier Classic at 43 h (35L) and 39 h (45L/55L), and Anker rates the EverFrost 2 58L at 39 h.",
+     "source": "https://the-gadgeteer.com/2025/03/03/anker-solix-everfrost-2-electric-cooler-review-cooler-than-cool-on-the-go/"
+    }
+   ]
+  },
+  {
+   "id": "daily_energy",
+   "label": "Power it uses (watts, or Wh per day) — how big a battery or power station it needs",
+   "kind": "number",
+   "unit": "W",
+   "rank": 5,
+   "why": "Every ChatGPT chat ran a battery calculator on draw. Searches ask \"how long will a 12v fridge run on a 100ah battery\" and \"how many watts does a 12 volt cooler use\". OGL measured steady-state DC draw for 11 units. Outdoor Life tells buyers to plan about 500 Wh a day and start with a station of about 1,000 Wh.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=how+long+will+a+12v+fridge+run+on",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+12v+electric+cooler",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler",
+    "https://www.outdoorlife.com/gear/best-electric-coolers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "500 Wh/day",
+     "why": "Outdoor Life's planning figure for one cooler per day. It sets the 500 Wh / 1,000 Wh power-station choice ChatGPT offered.",
+     "source": "https://www.outdoorlife.com/gear/best-electric-coolers/"
+    },
+    {
+     "value": "1,280 Wh (100Ah 12 V LiFePO4)",
+     "why": "This is the battery size shoppers name in searches and that ChatGPT offered as a choice. How many days it lasts depends on the fridge's measured draw.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=how+long+will+a+12v+fridge+run+on"
+    }
+   ]
+  },
+  {
+   "id": "zones",
+   "label": "Dual zone: fridge and freezer at the same time",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "ChatGPT asked fridge-only or fridge-and-freezer in 3 of 6 chats. Searches complete to \"best budget dual zone 12v fridge\". OGL gave a Best Dual Zone award, and Expedition Portal values dual zone for making ice.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+dual+zone+12v+fridge",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+   ],
+   "breakpoints": [
+    {
+     "value": "two independently set compartments",
+     "why": "Raw meat or frozen food can be kept apart from drinks. OGL found its dual-zone Renogy 53 compartments swung within 5 °F.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+    }
+   ]
+  },
+  {
+   "id": "ice_maker",
+   "label": "Built-in ice maker",
+   "kind": "feature",
+   "unit": "",
+   "rank": 7,
+   "why": "Searches complete to \"car fridge with ice maker\" and \"camping fridge with ice maker\". Outdoor Life tested both units that have one (BLUETTI MultiCooler, EcoFlow Glacier).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=portable+fridge+with+ice+maker",
+    "https://www.outdoorlife.com/gear/best-electric-coolers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "makes ice from a water tank",
+     "why": "Few units have one. EcoFlow's Glacier Classic does not list an ice maker among its features, while the original Glacier claims 18 cubes in 12 minutes.",
+     "source": "https://www.ecoflow.com/us/glacier-portable-refrigerator"
+    }
+   ]
+  },
+  {
+   "id": "warranty",
+   "label": "Compressor warranty length",
+   "kind": "number",
+   "unit": "years",
+   "rank": 8,
+   "why": "ChatGPT split budget from premium on a SECOP compressor plus a five-year compressor warranty. OGL says the Dometic's 5-year warranty may justify its price, against BougeRV's 2 years and Euhomy's 1 year.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler",
+    "https://icecofreezer.com/products/vl45plus-olive-3-way-access-freezer"
+   ],
+   "breakpoints": [
+    {
+     "value": "5",
+     "why": "The longest compressor warranty OGL found (Dometic). ICECO also lists a 5-Year Compressor Warranty on the VL45PLUS.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+    }
+   ]
+  }
+ ],
+ "rules": "Capacity comes as quarts or liters and makers mix them: BougeRV's 23QT is 22 L and Anker's 40L is 42 qt, so state both and compare on liters. Runtime claims are not comparable. Anker's 52 h is an empty cooler in Eco mode at 39 °F inside and 77 °F outside; EcoFlow's 43/39 h is at 39 °F; BougeRV's two CRD2 V2.0 43QT listings claim 28 h and 20 h for the same 240 Wh battery. Only a named test counts as measured: The Gadgeteer's just-shy-of-51 h for the EverFrost 2 40L, and CleanTechnica's about 12 h on the BougeRV Rocky 41 at 110 °F. OGL's steady-state DC draw (75 °F lab) is the only same-conditions draw table, and most units in it are first generation. List prices often leave out the battery: the BLUETTI MultiCooler at $699 has no B70, and EcoFlow sells the Glacier Classic with or without its 298 Wh pack. BougeRV lists the same model under several URLs at different prices, and its compare-at prices are inflated. Sources disagree on whether the MultiCooler has one or two zones (Outdoor Life says one, RV.com says two).",
+ "field": [
+  {
+   "product": "BougeRV CR 23QT",
+   "brand": "BougeRV",
+   "ours": "bougerv-23qt-portable-fridge",
+   "link": "program",
+   "url": "https://www.bougerv.com/products/12v-23-quart-portable-refrigerator-for-travel",
+   "price": "$151.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "23 qt / 22 L",
+    "daily_energy": "8.3 W steady (OGL)",
+    "zones": "single",
+    "warranty": "2 (OGL)"
+   },
+   "tested_by": [
+    "OutdoorGearLab: 1.3 h to cool, 8.3 W steady-state DC, 400 Wh for a weekend, score 70, https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+   ]
+  },
+  {
+   "product": "BougeRV 12V 30QT (28L) car fridge",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/12v-car-fridge",
+   "price": "$199.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "30 qt / 28 L",
+    "zones": "single"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV CRX3 23QT (240 Wh battery-ready)",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/23qt-battery-powered-car-fridge-for-camp",
+   "price": "$199.99 fridge only / $359.99 with 240 Wh battery",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "23 qt",
+    "battery_hours": "up to 29 h claimed (BougeRV)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV CRX3 30QT with 240Wh battery",
+   "brand": "BougeRV",
+   "ours": "bougerv-crx3-30qt-240wh",
+   "link": "program",
+   "url": "https://www.bougerv.com/products/12v-portable-electric-cooler-with-240wh-battery",
+   "price": "$389.99 (fridge only $239.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "30 qt / 28 L",
+    "zones": "single"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV 12V 42QT (40L)",
+   "brand": "BougeRV",
+   "ours": "bougerv-12v-42-quart-40l-portable-fridge-freezer",
+   "link": "program",
+   "url": "https://www.bougerv.com/products/low-wattage-fridge",
+   "price": "$269.99 ($229.50 through our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "42 qt / 40 L",
+    "zones": "single"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV CRS 42QT wheelless",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/12v-fridge-for-rv-van",
+   "price": "$249.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "42 qt / 40 L",
+    "zones": "single"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV CRD2 V2.0 43QT dual zone",
+   "brand": "BougeRV",
+   "ours": "bougerv-crd2-v2-43qt-240wh",
+   "link": "program",
+   "url": "https://www.bougerv.com/products/43qt-portable-fridge-for-car",
+   "price": "$329.99 fridge only / $489.99 with battery (twin listing: $349.99 / $499.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "43 qt / 40 L",
+    "zones": "dual",
+    "battery_hours": "20 h or 28 h claimed (two BougeRV listings)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV CRD2 V2.0 52QT dual zone",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/12-volt-rv-refrigerator",
+   "price": "$379.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "52 qt",
+    "zones": "dual"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BougeRV Rocky V3.0 41QT dual zone",
+   "brand": "BougeRV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bougerv.com/products/rocky-12v-camp-fridge",
+   "price": "$409.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "41 qt",
+    "zones": "dual"
+   },
+   "tested_by": [
+    "CleanTechnica (Kyle Field): about 12 h on the 240 Wh battery at 110 °F ambient, https://cleantechnica.com/2026/08/19/bouge-rvs-battery-powered-portable-fridges-make-going-off-grid-easy-cleantechnica-tested/"
+   ]
+  },
+  {
+   "product": "BougeRV CRS 79QT dual zone",
+   "brand": "BougeRV",
+   "ours": "bougerv-crs-79qt-dual-zone",
+   "link": "program",
+   "url": "https://www.bougerv.com/products/79qt-dual-zone-rv-fridge",
+   "price": "$479.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "79 qt / 75 L",
+    "zones": "dual"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI MultiCooler",
+   "brand": "BLUETTI",
+   "ours": "bluetti-multicooler-42-qt",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/multicooler-portable-refrigerator",
+   "price": "$699 (no battery; $664.05 through our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "42 qt",
+    "ice_maker": "yes",
+    "battery_hours": "up to 3 days claimed on B70 716.8 Wh (sold separately)"
+   },
+   "tested_by": [
+    "Outdoor Life (Laura Lancaster): 0 °F in 50 min using 50 Wh, 120 Wh over 4 h, ice came out as sheets, https://www.outdoorlife.com/gear/best-electric-coolers/",
+    "RV.com (Kraig Becker): well over three days on one battery pack, ice in under 15 min, https://www.rv.com/gear-accessories/bluetti-ac180t-power-station-and-multicooler-review-modular-convenience"
+   ]
+  },
+  {
+   "product": "Anker SOLIX EverFrost 2 40L",
+   "brand": "Anker SOLIX",
+   "ours": "anker-solix-everfrost-2-40l",
+   "link": "program",
+   "url": "https://www.ankersolix.com/products/everfrost-2-40l-electric-cooler",
+   "price": "$799.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "42 qt / 40 L",
+    "battery_hours": "52 h claimed; just shy of 51 h measured",
+    "zones": "single"
+   },
+   "tested_by": [
+    "The Gadgeteer: just shy of 51 h on one battery, Eco, 39 °F setpoint, about 74 °F ambient, empty; 0 °F in 40 min, https://the-gadgeteer.com/2025/03/03/anker-solix-everfrost-2-electric-cooler-review-cooler-than-cool-on-the-go/"
+   ]
+  },
+  {
+   "product": "Anker SOLIX EverFrost 2 58L",
+   "brand": "Anker SOLIX",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.ankersolix.com/products/everfrost-2-58l-electric-cooler",
+   "price": "$999.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "61 qt / 58 L",
+    "zones": "dual",
+    "battery_hours": "39 h claimed on one 288 Wh battery"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EcoFlow GLACIER Classic 45L with Plug-in Battery",
+   "brand": "EcoFlow",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GLPBG1LP",
+   "price": "$849 Amazon ($749 EcoFlow store; $599 without battery)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "45 L",
+    "zones": "dual",
+    "battery_hours": "39 h claimed on 298 Wh"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EcoFlow GLACIER Classic 35L with Plug-in Battery",
+   "brand": "EcoFlow",
+   "ours": "",
+   "link": "none",
+   "url": "https://us.ecoflow.com/products/ecoflow-glacier-classic-portable-fridge-freezer",
+   "price": "$599 ($499 without battery)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "35 L",
+    "zones": "single",
+    "battery_hours": "43 h claimed on 298 Wh"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EcoFlow GLACIER (original, ice maker)",
+   "brand": "EcoFlow",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.ecoflow.com/us/glacier-portable-refrigerator",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "capacity": "38 L",
+    "ice_maker": "18 cubes in 12 min claimed",
+    "zones": "dual",
+    "daily_energy": "6.5 W steady (OGL)"
+   },
+   "tested_by": [
+    "OutdoorGearLab: 6.5 W steady-state, 312 Wh in 48 h, https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler",
+    "Outdoor Life: 0 °F in 43 min using 60 Wh, 150 Wh over 4 h, https://www.outdoorlife.com/gear/best-electric-coolers/"
+   ]
+  },
+  {
+   "product": "Dometic CFX5 45",
+   "brand": "Dometic",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.dometic.com/en-us/category/coolers/electric-coolers",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "capacity": "40 qt measured (OGL)",
+    "daily_energy": "6.8 W steady (OGL)",
+    "warranty": "5"
+   },
+   "tested_by": [
+    "OutdoorGearLab: Best Overall, score 86, 0.5 h to cool, 6.8 W steady, https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler",
+    "Expedition Portal: 3 h 50 min pull-down of 39 cans, 13.1 Ah, warm-up 4→10 °C in 12 h 30 min, Value Award, https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+   ]
+  },
+  {
+   "product": "ICECO VL45 ProS",
+   "brand": "ICECO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B08ZSSN6N1",
+   "price": "$749 (ICECO store $749)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "47.5 qt",
+    "zones": "single"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ICECO VL45 PLUS",
+   "brand": "ICECO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HB3CFN3H",
+   "price": "$799 (ICECO store $799)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "44.4 qt",
+    "zones": "single",
+    "warranty": "5 (compressor)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Euhomy Rover W4 (37/53 qt dual zone)",
+   "brand": "Euhomy",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.euhomy.com/products/euhomy-rover-w4-car-refrigerator",
+   "price": "$259.99 (37QT) / $289.99 (53QT)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "35 L / 50 L",
+    "zones": "dual"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Euhomy Rover H1 37QT",
+   "brand": "Euhomy",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.euhomy.com/products/euhomy-rover-h1-portable-car-refrigerator",
+   "price": "$199.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "37 qt"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ICECO APL35 dual zone",
+   "brand": "ICECO",
+   "ours": "",
+   "link": "none",
+   "url": "https://icecofreezer.com/products/apl35-aluminum-freezer",
+   "price": "$759",
+   "price_read": "2026-12-08",
+   "figures": {
+    "capacity": "37 qt",
+    "zones": "dual"
+   },
+   "tested_by": [
+    "Expedition Portal: 7 h 10 min pull-down, 3.30 A, 23.6 Ah, https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "compressor-under-200",
+   "ptype": "numbered",
+   "question": "What's the best 12V compressor fridge under $200?",
+   "axes": {
+    "price": "200",
+    "cooling": "compressor"
+   },
+   "why": "$200 is the price of OGL's Best Value small compressor cooler and a budget tier ChatGPT offered. Under it, the shopper still gets a cooler that freezes, unlike thermoelectric boxes at the same price.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+   ],
+   "asked": "ChatGPT offered \"Under $200\" as a budget choice (6 of 6 chats asked budget); OGL has a Best Value small award at $200.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BougeRV CR 23QT",
+     "why": "The only one tested: OGL 1.3 h to cool, 8.3 W steady, score 70. $151.99, or $140.87 through our link."
+    },
+    {
+     "product": "BougeRV 12V 30QT (28L)",
+     "why": "28 L for $199.99, the size ChatGPT named for one or two people. Not lab-tested."
+    },
+    {
+     "product": "Euhomy Rover H1 37QT",
+     "why": "Most capacity under the line (37 qt) at $199.99. Not lab-tested."
+    }
+   ],
+   "ours": [
+    "bougerv-23qt-portable-fridge",
+    "https://www.bougerv.com/products/12v-car-fridge"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The BougeRV CRX3 23QT fridge-only ($199.99) is the battery-ready option under $200; adding the 240 Wh battery takes it to $359.99. Euhomy has no program and its Amazon ASIN was not read.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "bougerv-23qt-portable-fridge, https://www.bougerv.com/products/12v-car-fridge",
+    "demand": 0.0,
+    "value": 1.25,
+    "prior": 2.02,
+    "score": 1.262
+   }
+  },
+  {
+   "id": "40qt-under-300",
+   "ptype": "numbered",
+   "question": "What's the best 40-quart 12V fridge under $300?",
+   "axes": {
+    "capacity": "35-45 qt",
+    "price": "300"
+   },
+   "why": "Expedition Portal sizes 40 L for two to four people, and ChatGPT called 35–45 qt the sweet spot in all six chats. $300 is the top of the \"$200–$300\" tier it offered, below which only value brands sell this size.",
+   "sources": [
+    "https://expeditionportal.com/we-tested-the-best-12-volt-fridge-freezers-heres-what-we-found/"
+   ],
+   "asked": "ChatGPT offered \"35–45L (Recommended starting size)\" and \"$200–$300\" tiers.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BougeRV 12V 42QT (40L)",
+     "why": "40 L at $229.50 through our link, the lowest price for this size."
+    },
+    {
+     "product": "BougeRV CRS 42QT wheelless",
+     "why": "40 L, app control, $249.99."
+    },
+    {
+     "product": "Euhomy Rover W4 37QT",
+     "why": "35 L with dual zone and wheels for $259.99."
+    }
+   ],
+   "ours": [
+    "bougerv-12v-42-quart-40l-portable-fridge-freezer",
+    "https://www.bougerv.com/products/12v-fridge-for-rv-van"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No named test exists for any of the three, so rank on price and features and say so. The CRS 42QT spec (single zone, draw) needs reading from its page.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "bougerv-12v-42-quart-40l-portable-fridge-freezer, https://www.bougerv.com/products/12v-fridge-for-rv-van",
+    "demand": 0.0,
+    "value": 1.25,
+    "prior": 2.02,
+    "score": 1.262
+   }
+  },
+  {
+   "id": "dual-zone-under-350",
+   "ptype": "numbered",
+   "question": "What's the best dual-zone 12V fridge freezer under $350?",
+   "axes": {
+    "zones": "dual",
+    "price": "350"
+   },
+   "why": "ChatGPT's budget dual-zone pick sat in an \"under $350\" tier, and searches complete to \"best budget dual zone 12v fridge\". Above $350 the dual-zone choice moves to $400+ units such as the Rocky and EcoFlow.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+dual+zone+12v+fridge",
+    "https://www.bougerv.com/products/43qt-portable-fridge-for-car"
+   ],
+   "asked": "Search suggestion \"best budget dual zone 12v fridge\"; ChatGPT asked fridge-only or fridge+freezer in 3 of 6 chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Euhomy Rover W4 53QT",
+     "why": "50 L dual zone with wheels for $289.99."
+    },
+    {
+     "product": "BougeRV CRD2 V2.0 43QT",
+     "why": "40 L dual zone, app, 240 Wh battery slot, $329.99 fridge only."
+    },
+    {
+     "product": "Euhomy Rover W4 37QT",
+     "why": "35 L dual zone with wheels for $259.99."
+    }
+   ],
+   "ours": [
+    "https://www.bougerv.com/products/43qt-portable-fridge-for-car"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "None are lab-tested; OGL found the dual-zone Renogy/BougeRV 53 held its zones only within 5 °F. Euhomy's 59QT Rover W3 is partition-free (single zone), unlike OGL's dual-zone Euhomy 59. The CRD2 43QT fridge-only is $329.99 on 43qt-portable-fridge-for-car and $349.99 on dual-zone-12v-portable-fridge-43qt.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.bougerv.com/products/43qt-portable-fridge-for-car",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.404
+   }
+  },
+  {
+   "id": "battery-48h",
+   "ptype": "numbered",
+   "question": "Which electric cooler runs 48 hours on its own battery?",
+   "axes": {
+    "battery_hours": "48"
+   },
+   "why": "48 hours is a weekend without the car, OGL's own runtime yardstick. Of the coolers with a maker battery, only the EverFrost 2 40L clears it on one pack in a named test.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler",
+    "https://the-gadgeteer.com/2025/03/03/anker-solix-everfrost-2-electric-cooler-review-cooler-than-cool-on-the-go/"
+   ],
+   "asked": "Search suggestion \"best electric cooler with built in battery\"; ChatGPT built-in vs power station (2 of 6 chats).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anker SOLIX EverFrost 2 40L",
+     "why": "Just shy of 51 h measured by The Gadgeteer on 288 Wh (52 h claimed)."
+    },
+    {
+     "product": "BLUETTI MultiCooler with B70",
+     "why": "RV.com measured well over three days on a 716 Wh pack. The battery is extra over $699."
+    },
+    {
+     "product": "EcoFlow GLACIER Classic 35L with battery",
+     "why": "43 h claimed on 298 Wh, short of 48 h. $599."
+    }
+   ],
+   "ours": [
+    "anker-solix-everfrost-2-40l",
+    "bluetti-multicooler-42-qt"
+   ],
+   "ours_rank": 1,
+   "covered_by": "electric-coolers-for-camping-battery-included",
+   "notes": "Our camping page answers which coolers run without the car; refresh it with the 48 h cut. The EverFrost 2 58L claims 39 h; BougeRV CRX3 23QT 29 h; CRD2 43QT 20 or 28 h depending on listing. CleanTechnica got about 12 h from the 240 Wh battery at 110 °F.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /electric-coolers-for-camping-battery-included"
+   }
+  },
+  {
+   "id": "ice-maker",
+   "ptype": "finder",
+   "question": "Which 12V car fridge has a built-in ice maker?",
+   "axes": {
+    "ice_maker": "yes"
+   },
+   "why": "Only a few portable fridges make ice, and EcoFlow's Glacier Classic replacement does not list an ice maker among its features. A shopper who wants ice is choosing between one or two products.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=portable+fridge+with+ice+maker",
+    "https://www.outdoorlife.com/gear/best-electric-coolers/"
+   ],
+   "asked": "Search suggestions \"car fridge with ice maker\", \"camping fridge with ice maker\".",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BLUETTI MultiCooler",
+     "why": "Ice maker in a 42 qt cooler. Outdoor Life tested it (cubes came out as sheets); RV.com timed ice in under 15 min. $699."
+    },
+    {
+     "product": "EcoFlow GLACIER (original)",
+     "why": "Claims 18 cubes in 12 min, 38 L. Not listed in EcoFlow's US store search today."
+    }
+   ],
+   "ours": [
+    "bluetti-multicooler-42-qt"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Confirm whether the original Glacier is still sold new, and on Amazon. GearJunkie's ice-maker timing could not be opened (403).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "bluetti-multicooler-42-qt",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 1.34,
+    "score": 2.01
+   }
+  },
+  {
+   "id": "lowest-draw-100ah",
+   "ptype": "numbered",
+   "question": "Which 12V fridge uses the least power, so it runs longest on a 100Ah lithium battery?",
+   "axes": {
+    "daily_energy": "1,280 Wh"
+   },
+   "why": "A 100Ah LiFePO4 holds 1,280 Wh. How many days it runs a fridge depends on measured draw, and OGL's same-lab steady-state figures span 5.8 to 9.2 W across compressor units.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=how+long+will+a+12v+fridge+run+on",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler"
+   ],
+   "asked": "Search suggestions \"how long will a 12v fridge run on a 100ah battery\" / \"100ah lithium battery\".",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anker EverFrost 40 (first generation)",
+     "why": "5.8 W steady state (OGL)."
+    },
+    {
+     "product": "EcoFlow GLACIER (original)",
+     "why": "6.5 W steady state (OGL)."
+    },
+    {
+     "product": "Costway 58 Quart",
+     "why": "6.7 W steady state (OGL); Dometic CFX5 45 next at 6.8 W."
+    }
+   ],
+   "ours": [],
+   "ours_rank": 0,
+   "covered_by": "",
+   "notes": "The top units in OGL's table are mostly superseded. The page cannot be built honestly until there is same-conditions draw data on current models. The EverFrost 2 40L's 51 h on 288 Wh implies about 5.6 W average, but that is a different method; don't mix it into OGL's table.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "none of the top three can be linked, Amazon included"
+   }
+  },
+  {
+   "id": "bougerv-30qt-product",
+   "ptype": "product",
+   "question": "Is the BougeRV 30-quart 12V fridge worth it at $200?",
+   "axes": {
+    "price": "200",
+    "capacity": "30 qt"
+   },
+   "why": "It places second on the under-$200 line. ChatGPT named a BougeRV 30QT as an under-$250 pick with a 2-year warranty.",
+   "sources": [
+    "https://www.bougerv.com/products/12v-car-fridge"
+   ],
+   "asked": "ChatGPT named BougeRV 30QT in its under-$250 pick.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BougeRV 12V 30QT (28L)",
+     "why": "28 L for $199.99."
+    }
+   ],
+   "ours": [
+    "https://www.bougerv.com/products/12v-car-fridge"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Product pages drew 0.2 visits a page in this cluster (site-wide 0.43), so build this only if the numbered line needs it. Black variant is $219.99.",
+   "product": {
+    "brand": "BougeRV",
+    "name": "BougeRV 12V 30 Quart (28L) Portable Car Fridge",
+    "url": "https://www.bougerv.com/products/12v-car-fridge",
+    "variant": "",
+    "price": "$199.99",
+    "program": "awin:bougerv"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.bougerv.com/products/12v-car-fridge",
+    "demand": null,
+    "value": 1.25,
+    "prior": 0.31,
+    "score": 0.388
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-04",
+   "what": "The Gadgeteer listed the EverFrost 2 40L at $699.99 (checked Dec 3); Anker's store shows $799.99 today",
+   "source": "https://the-gadgeteer.com/2026/12/04/anker-solix-everfrost-2-40l-c1000-c2000-gen-2-comparison/",
+   "effect": "battery-48h price"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "ICECO's new VL45PLUS Olive, $799, ships Dec 11, 5-year compressor warranty; magnetic battery combo $948",
+   "source": "https://icecofreezer.com/products/vl45plus-olive-3-way-access-freezer",
+   "effect": "warranty / premium tier"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "BougeRV CRD2 V2.0 43QT dual zone fridge-only at $329.99",
+   "source": "https://www.bougerv.com/products/43qt-portable-fridge-for-car",
+   "effect": "dual-zone-under-350"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "bougerv-crd2-v2-43qt-240wh",
+   "why": "The record shows $479.99, but today the with-battery variant is $499.99 on its listing and $489.99 on the twin listing. The two listings also claim 28 h and 20 h on the same 240 Wh battery."
+  },
+  {
+   "page": "electric-cooler-with-wheels-battery-runtime",
+   "why": "Zero visits, and wheels never came up in ChatGPT's choices. Check whether the EverFrost 2 40L ships with wheels: Anker sells Beach Wheels as a $69 add-on for the 58L."
+  }
+ ],
+ "unsourced": [
+  "GearJunkie's best electric coolers guide (403 direct and through the reader proxy)",
+  "Dometic CFX5 45 US price today: the Dometic US page did not render, and the Amazon CFX ASINs do not name the size",
+  "Amazon ASINs and prices for Euhomy Rover W4/H1, EcoFlow Glacier Classic 35L, and the original EcoFlow Glacier (amzcheck returned nothing after a few queries)",
+  "BLUETTI B70 battery price, and whether the MultiCooler has one or two zones (Outdoor Life and RV.com disagree)",
+  "VEVOR compressor car fridges: the store search redirected to the home page",
+  "A named measured test of BougeRV CRX3 or CRD2 V2.0 runtime on the 240 Wh battery",
+  "ICECO magnetic battery capacity in Wh"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 73,
+  "cost_usd_list": 2.2136158000000004
+ },
+ "built": "2026-12-08",
+ "name": "12V electric coolers"
+}

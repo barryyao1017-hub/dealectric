@@ -1,6 +1,6 @@
 {
  "cluster": "3d-scanner",
- "summary": "Shoppers buy 3D scanners by budget tier first, then by the size of what they scan, then by the computer they own: ChatGPT asked about budget in 4 of 6 chats and about object size and computer in 4 of 6, and the most common search completions are 'best 3D scanner under $200/300/500/1,000/1,500/2,000/3,000/5,000', 'for automotive parts', 'for reverse engineering', 'for Bambu Lab', 'without markers/dots' and 'without spray'. Each tier is now split by the per-metre accuracy term rather than the headline 0.02 mm, which nearly every blue-laser unit from $839 up prints. Three things changed today: the MetroX Pro is $967.20 on Amazon and the $839 POP 4 now carries a 0.03 + 0.05 mm/m formula, both under $1,000; the Bambu S1 pre-order now ships around Dec 21; and 3DMakerpro's sale ends Dec 14, which puts every pick under $200 and $300 at risk, while EINSTAR's EinScan Rigil Lite ($3,099) and Creality's Sermoon S1/X1 sit in partner stores with no record.",
+ "summary": "Shoppers buy 3D scanners by budget tier first: Google completes 'best 3d scanner under' with 1000, 500, 300, 2000, 1500, 3000 and 200, and ChatGPT asked about budget in 4 of 6 chats. They then decide by what they scan (object size, people versus mechanical parts, cars), what computer they have, and error over the length of the part. Since 2026-12-06 nothing new has shipped. The Bambu S1 is still a pre-order shipping around Dec 21, now with a published infrared spec. Amazon has moved prices on three lines: the INSPIRE 2 is $411.75 (now under $500), the MetroX Pro is $906.74 and the Seal Lite is $199 (now under $200). The 3DMakerpro sale prices that hold up the under-$200 and under-$300 lines end Dec 14.",
  "axes": [
   {
    "id": "price",
@@ -8,7 +8,7 @@
    "kind": "price",
    "unit": "$",
    "rank": 1,
-   "why": "ChatGPT asked for a budget in 4 of 6 chats and sorted by budget in the other two. Google completes 'best 3d scanner under' with 1000, 500, 300, 2000, 1500, 3000, 5000 and 200. 3DPrinting.com's guide is organised in tiers: under $500, $500-1,000, $1,000-3,000 and $3,000+.",
+   "why": "Price tiers are the top search completions for 'best 3d scanner under' (1000, 500, 300, 2000, 1500, 3000, 200, read 2026-12-08). ChatGPT asked about budget in 4 of 6 chats. 3DPrinting.com organises its guide into tiers: 'Under $500', '$500 to $1,000', '$1,000 to $3,000' and '$3,000 and above'.",
    "sources": [
     "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+under",
     "https://3dprinting.com/3d-scanners/"
@@ -16,23 +16,23 @@
    "breakpoints": [
     {
      "value": "200",
-     "why": "A searched tier. Only two near-infrared units sit under it: Mole $194 and Fox $199. Both prices are 3DMakerpro Black Friday prices ending Dec 14 10:00 UTC (Fox compare-at $249). The Seal Lite lands at exactly $200 with our code.",
-     "source": "https://store.3dmakerpro.com/products/moose"
+     "why": "A searched tier. Under it today: Mole $194 at the store ($179 through our link), Fox $199 ($184 through our link), and the Seal Lite at $199 on Amazon (store $215, $200 through our link). All three 3DMakerpro prices are sale prices that end Dec 14 10:00 UTC.",
+     "source": "https://store.3dmakerpro.com/products/mole"
     },
     {
      "value": "300",
-     "why": "A searched tier and ChatGPT's lowest budget option (chats 3, 4). Under it: Seal Lite $215 (blue light, regular $359), Lynx $230 (NIR 0.10 mm, regular $459), Moose Lite $239 (regular $399). No laser scanner sells under it.",
-     "source": "https://store.3dmakerpro.com/products/lynx"
+     "why": "A searched tier and ChatGPT's lowest budget option. Under it: Seal Lite $215, Lynx $230 and Moose Lite $239 (3DMakerpro sale), plus the Ferret SE at $299. No laser scanner sells under it.",
+     "source": "https://store.3dmakerpro.com/products/moose-lite"
     },
     {
      "value": "500",
-     "why": "A searched tier, ChatGPT's 'Under $500' and 3DPrinting.com's entry tier. The only laser scanner under it is the RANGE 3 Pro ($459 store, $413.10 on Amazon, infrared laser lines). The INSPIRE 2 at $549 is a pre-order and sits above the line.",
-     "source": "https://www.amazon.com/dp/B0HKJ3DWVR"
+     "why": "A searched tier, ChatGPT's 'Under $500' and 3DPrinting.com's entry tier. Laser lines now come under it twice: the RANGE 3 Pro ($459 at the store, $413.10 on Amazon) and the INSPIRE 2 on Amazon at $411.75. The INSPIRE 2 is $549 at the store as a pre-order shipping Jan 6.",
+     "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner"
     },
     {
      "value": "1000",
-     "why": "The top 'under' completion, the top of 3DPrinting.com's sweet-spot tier, and ChatGPT chat 3's ceiling for a first scanner. Cross-line blue laser with a published per-metre term starts here: POP 4 $839 (30 cross lines, 0.03 + 0.05 mm/m) and MetroX Pro $967.20 on Amazon (0.02 + 0.04 mm/m). Raptor $879, EINSTAR 2 $899 and EZ GO $899 also sit under it.",
-     "source": "https://www.amazon.com/dp/B0G4VB289R"
+     "why": "The top 'under' completion, the top of 3DPrinting.com's sweet-spot tier, and ChatGPT chat 3's ceiling for a first scanner. Under it: MetroX Pro $906.74 on Amazon (0.02 + 0.04 mm/m), POP 4 $839 (0.03 + 0.05 mm/m), Raptor $879, EINSTAR 2 $899 and EZ GO $899. The $999 MetroX (non-Pro) is listed as unavailable at Revopoint.",
+     "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox"
     },
     {
      "value": "1500",
@@ -41,62 +41,62 @@
     },
     {
      "value": "2000",
-     "why": "A searched tier and the ceiling ChatGPT chat 2 set for buyers who have not stated accuracy needs. Under it: Raptor Pro Max $1,619, Bambu S1 $1,699 (pre-order), ELEGOO M1 Ultra $1,699, MetroY Ultra $1,899 (best formula, 0.015 + 0.04 mm/m) and MIRACO Pro $1,999.",
+     "why": "A searched tier, and ChatGPT chat 2's ceiling for buyers without stated accuracy needs. Under it: Raptor Pro Max $1,619, Bambu S1 $1,699 (pre-order, ships around Dec 21), MetroY Ultra $1,899 (0.015 + 0.04 mm/m, the best formula here) and MIRACO Pro $1,999.",
      "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution"
     },
     {
      "value": "3000",
-     "why": "A searched tier and 3DPrinting.com's split between prosumer and pro. The standalone blue-laser Sermoon P1S ($2,069), the Sermoon S1 ($2,069) and the RaptorX ($2,629) sit under it. EINSTAR's EinScan Rigil Lite at $3,099 sits just over.",
-     "source": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
+     "why": "A searched tier and 3DPrinting.com's split between prosumer and pro. Under it: the standalone Sermoon P1S and the Sermoon S1 ($2,069 each). The EinScan Rigil Lite at $3,099 sits just over.",
+     "source": "https://www.einstar.com/products/einscan-rigil-lite"
     },
     {
      "value": "5000",
-     "why": "A searched tier. ChatGPT chats 5 and 6 put the EinScan Rigil in a $2,000-5,000 tier. Partner stores sell the Trackit SR at $3,699 and the Rigil at $4,699. The marker-free Sermoon X1 ($5,999) is over.",
+     "why": "ChatGPT's '$2,000-$5,000' tier (chats 1, 2, 5, 6). Under it: Trackit SR $3,699 and EinScan Rigil $4,699.",
      "source": "https://www.einstar.com/products/einscan-rigil"
     }
    ]
   },
   {
    "id": "object_size",
-   "label": "How big or small the thing you scan is",
+   "label": "How big or small the thing you scan is (from a coin to a car or a person)",
    "kind": "number",
    "unit": "mm",
    "rank": 2,
-   "why": "ChatGPT asked for object size in 4 of 6 chats, with options from under 2 cm to over 1 m and up to 2 m. 3DPrinting.com picks by bracket: small 10-300 mm, medium 100-1,500 mm, large 300 mm and beyond. Google completes 'best 3d scanner for' with automotive parts, small parts and miniatures.",
+   "why": "3DPrinting.com calls object size 'the single most useful filter' and sorts its guide into small (10-300 mm), medium (100-1,500 mm) and large brackets. ChatGPT asked about it in 4 of 6 chats, with options like 'Under 2 cm' and 'Larger than 1 meter'. Search completions include miniatures, small parts, car body panels, big objects and people.",
    "sources": [
     "https://3dprinting.com/3d-scanners/",
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+for"
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+for+c"
    ],
    "breakpoints": [
     {
-     "value": "5",
-     "why": "The smallest object blue-laser modes are rated for: Bambu S1 blue laser 5 × 5 × 5 mm (its IR mode needs 150 mm), and Sermoon P1S and Sermoon S1 at 5 mm.",
-     "source": "https://us.store.bambulab.com/products/s1"
+     "value": "10",
+     "why": "The smallest object the small-format units are rated for: Seal and Seal Lite are rated 10-300 mm, and MINI 2 down to 10 × 10 × 10 mm.",
+     "source": "https://store.3dmakerpro.com/products/seal"
     },
     {
      "value": "20",
-     "why": "ChatGPT's 'Under 2 cm' option. Infrared scanners stop here: Otter Lite is rated 20-2,000 mm, and the POP 4 laser mode reaches 10 mm.",
+     "why": "ChatGPT's 'Under 2 cm' option. Infrared-only units stop here: Otter Lite is rated 20-2,000 mm.",
      "source": "https://store.creality.com/products/otter-lite-3d-scanner"
     },
     {
      "value": "300",
-     "why": "Top of 3DPrinting.com's small-format bracket (10-300 mm) and of ChatGPT's 'hand-sized (5-30 cm)' option. The Seal and Seal Lite are rated for 10-300 mm objects.",
+     "why": "The top of 3DPrinting.com's small-format bracket and of ChatGPT's 'hand-sized (5-30 cm)' option. Seal and Seal Lite stop at 300 mm.",
      "source": "https://3dprinting.com/3d-scanners/"
     },
     {
      "value": "1000",
-     "why": "ChatGPT's 'Over 1 m' / 'Larger than 1 meter' option. At 1 m the per-metre term equals or exceeds the base figure on every formula read: 0.04-0.2 mm/m against 0.015-0.05 mm.",
+     "why": "ChatGPT's 'Over 1 m' option. At 1 m the per-metre term equals or exceeds the base figure on every formula read (0.04-1 mm/m against 0.015-0.05 mm).",
      "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
     },
     {
      "value": "2000",
-     "why": "The ceiling of ChatGPT's '50 cm-2 m' option and the maximum of the POP 4 (2 × 2 × 2 m), Otter Lite (20-2,000 mm) and Lynx (100-2,000 mm).",
-     "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+     "why": "The top of ChatGPT's '50 cm-2 m' option, and roughly a standing person. It is the maximum of the MetroY Ultra, POP 4 and INSPIRE 2 (2 × 2 × 2 m) and of the Otter (10-2,000 mm). RANGE 3 says it captures 'full-body and torso scans at up to 30 fps'.",
+     "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
     },
     {
      "value": "4000",
-     "why": "The car-size class: Sermoon P1S, Sermoon S1, Sermoon X1, RaptorX and Raptor Pro Max are rated to 4,000 mm, and the RANGE 3 Pro to 4 × 4 × 4 m.",
-     "source": "https://store.creality.com/products/creality-sermoon-s1-3d-scanner"
+     "why": "The car-size class: Raptor Pro Max (5-4,000 mm in blue laser), Sermoon P1S, and the RANGE 3 Pro (4 × 4 × 4 m).",
+     "source": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
     }
    ]
   },
@@ -106,31 +106,31 @@
    "kind": "fit",
    "unit": "",
    "rank": 3,
-   "why": "ChatGPT asked 'What computer will you use?' in 4 of 6 chats, offering Mac, Windows with NVIDIA, Windows without NVIDIA, phone and standalone. Google completes '3d scanner without' with pc and laptop, and 'best 3d scanner for' with iphone.",
+   "why": "ChatGPT asked 'What computer will you use?' in 4 of 6 chats, offering Apple Silicon Mac, Windows with or without NVIDIA, phone, and 'Prefer a standalone scanner'. The searches 'best 3d scanner for mac', '3d scanner without pc' and '3d scanner without laptop' all appear as completions.",
    "sources": [
     "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+without",
-    "https://us.store.bambulab.com/products/s1"
+    "https://metrology.news/bambu-lab-enters-3d-scanning-market-with-new-s1-handheld-scanner/"
    ],
    "breakpoints": [
     {
      "value": "Windows with NVIDIA",
-     "why": "Bambu S1: 'Support is not currently available for macOS computers, Windows PCs with ARM-based processors, or Windows PCs without an NVIDIA graphics card'. Minimum is an NVIDIA 2060 with 6 GB.",
-     "source": "https://us.store.bambulab.com/products/s1"
+     "why": "Bambu Scan for the S1 runs only on Windows, with macOS planned. Metrology News (2026-12-08) gives Bambu's recommended spec as an i7 13th gen or Ryzen 9, 32 GB of RAM and an RTX 3060 or better. The RANGE 3 minimum is an RTX 3060 with 8 GB, and colour tracking needs 'PC Only, Dedicated GPU Required'.",
+     "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
     },
     {
      "value": "macOS",
-     "why": "The RANGE 3 and POP 4 run on macOS 11+, but their minimum is an M1 Pro/Max/Ultra with 16 GB. 'macOS (x86_64) and Linux ... are not supported'.",
+     "why": "The POP 4 and RANGE 3 run on Apple silicon (minimum M1 Pro with 16 GB). The Bambu S1 does not run on a Mac yet.",
      "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
     },
     {
      "value": "phone",
-     "why": "The POP 4's 'Multi-line scanning mode does not support standalone mobile phone operation'. Laser on a phone is what separates the phone-ready units.",
+     "why": "The POP 4's 'Multi-line scanning mode does not support standalone mobile phone operation'. Whether the laser works on a phone is what separates the phone-ready units.",
      "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
     },
     {
      "value": "standalone",
-     "why": "A built-in computer. The Sermoon P1S ($2,069) is 'no laptop ... required', with blue laser at 60 fps standalone against 100 fps on a PC. The Rigil Lite ($3,099) has '24GB RAM for a full on-device workflow'.",
-     "source": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
+     "why": "A built-in computer: Sermoon P1S ($2,069), MIRACO Pro ($1,999) and Rigil Lite ($3,099, 'No PC required. 24GB RAM for a full on-device workflow').",
+     "source": "https://www.einstar.com/products/einscan-rigil-lite"
     }
    ]
   },
@@ -140,26 +140,26 @@
    "kind": "number",
    "unit": "mm",
    "rank": 4,
-   "why": "ChatGPT raised accuracy in 3 chats and said in chat 5 that volumetric accuracy matters more than single-frame accuracy for engineering. Google completes 'are 3d scanners accurate' and 'most accurate budget 3d scanner'. The HafenCity University Hamburg ISPRS 2026 test found the Revopoint POP 3 Plus and MetroX 'low' in accuracy with 'systematic deviations' against a ZEISS ATOS 5 reference, so maker formulas rank but do not prove.",
+   "why": "ChatGPT raised it in 3 of 6 chats. Chat 5 said volumetric accuracy matters more than single-frame accuracy for engineering, and chat 6 worked out the error at 300 mm and 1 m. 3DPrinting.com: 'volumetric accuracy matters more for large ones'. Kersten et al. (ISPRS 2026) measured the MetroX and POP 3 Plus as 'low' accuracy against a ZEISS ATOS 5 reference, and the Moose as the most accurate of the three (read 2026-12-06).",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=most+accurate+3d+scanner",
-    "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/"
+    "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/",
+    "https://3dprinting.com/3d-scanners/"
    ],
    "breakpoints": [
     {
      "value": "0.02",
-     "why": "The headline single-frame figure on the Raptor family, MetroX Pro, S1, Sermoon S1/X1 and RaptorX. It no longer separates them.",
-     "source": "https://us.store.bambulab.com/products/s1"
+     "why": "The headline single-frame figure on the Raptor family, MetroX Pro, S1 and Otter (store: 'Up to 0.02mm Accuracy'). It no longer separates them.",
+     "source": "https://store.creality.com/products/cr-scan-otter-3d-scanner"
     },
     {
      "value": "0.06 at 1 m",
-     "why": "0.02 + 0.04 mm/m (MetroX Pro, MetroY) gives 0.06 mm on a 1 m part. MetroY Ultra (0.015 + 0.04) gives 0.055 mm. It is the best formula under $2,000.",
+     "why": "0.02 + 0.04 mm/m (MetroX Pro, MetroY) gives 0.06 mm on a 1 m part. MetroY Ultra (0.015 + 0.04) gives 0.055 mm. The MetroX Pro is now $906.74 on Amazon.",
      "source": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution"
     },
     {
      "value": "0.08 at 1 m",
-     "why": "0.02 + 0.06 mm/m (Bambu S1 blue laser) and 0.03 + 0.05 mm/m (POP 4 laser) both give 0.08 mm at 1 m. The POP 4 brings it under $1,000.",
-     "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+     "why": "0.02 + 0.06 mm/m (Bambu S1 blue laser) and 0.03 + 0.05 mm/m (POP 4 laser) both give 0.08 mm at 1 m. The S1's infrared mode is 0.06 + 0.1 mm/m, or 0.16 mm at 1 m (Metrology News, 2026-12-08).",
+     "source": "https://metrology.news/bambu-lab-enters-3d-scanning-market-with-new-s1-handheld-scanner/"
     },
     {
      "value": "0.10 at 1 m",
@@ -170,28 +170,29 @@
   },
   {
    "id": "light",
-   "label": "Blue laser, infrared or both",
+   "label": "Blue laser, infrared laser lines, or eye-safe infrared light (the one to use on people)",
    "kind": "feature",
    "unit": "",
    "rank": 5,
-   "why": "ChatGPT chat 3 set out infrared, blue laser and hybrid before its shortlist and leaned toward a hybrid. Chat 1 preferred blue laser for mechanical parts. Google completes '3d scanner with blue laser'.",
+   "why": "ChatGPT chat 3 laid out three technologies before its shortlist (infrared structured light for figurines and bodies, blue laser for mechanical parts, hybrid for both). Searches for people, body parts and prosthetics need an eye-safe mode.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+with"
+    "https://www.einstar.com/products/einstar-2",
+    "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
    ],
    "breakpoints": [
     {
-     "value": "infrared only",
-     "why": "Rated 0.05-0.10 mm, for example Lynx 'Light source: NIR', 'Accuracy: 0.10mm', and Otter Lite 0.05 mm.",
-     "source": "https://store.3dmakerpro.com/products/lynx"
+     "value": "eye-safe infrared",
+     "why": "EINSTAR 2: 'Infrared light ensures eye-safe and pleasant experience', with 'Capture full body data in just 60s'. RANGE 3 and RANGE 3 Pro use a 'Class 1 laser projector'.",
+     "source": "https://www.einstar.com/products/einstar-2"
     },
     {
      "value": "infrared laser lines",
-     "why": "The cheapest laser: RANGE 3 Pro, $459 store and $413.10 on Amazon, rated 0.03 mm + 0.2 mm × L in laser mode.",
+     "why": "The cheapest laser: RANGE 3 Pro, $459 at the store and $413.10 on Amazon, rated 0.03 mm + 0.2 mm × L in laser mode. The INSPIRE 2's 11-line infrared laser is $411.75 on Amazon.",
      "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
     },
     {
      "value": "blue cross-line laser",
-     "why": "Starts at $839 with the POP 4 (30 blue cross lines). Cross-line arrays run up to 34 lines on the MetroY Ultra and the Sermoon S1/P1S.",
+     "why": "Starts at $839 with the POP 4 (30 blue cross lines) and runs up to 42 cross lines on the Raptor Pro Max.",
      "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
     }
    ]
@@ -202,21 +203,21 @@
    "kind": "feature",
    "unit": "",
    "rank": 6,
-   "why": "Google completes '3d scanner without' with markers, dots and stickers, and '3d scanner that' with 'doesn't need dots'. CG Magazine found the Raptor Pro's blue laser needs marker stickers, and 'placement and cleanup require time'.",
+   "why": "Shoppers search for it: '3d scanner without markers', 'without dots' and 'without stickers' are completions (2026-12-08). ChatGPT cited 'scanning without applying lots of stickers' for the Rockit. 3DPrinting.com's Pika review measured markerless scanning at about 30 fps against 118-119 fps with markers.",
    "sources": [
     "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+without",
-    "https://www.cgmagonline.com/review/hardware/creality-raptor-pro-3d-scanner"
+    "https://3dprinting.com/reviews/creality-pika-review/"
    ],
    "breakpoints": [
     {
      "value": "marker-free laser",
-     "why": "Now claimed from $459: 'RANGE 3 Pro enables markerless scanning in laser line mode'. The Sermoon P1S claim carries an asterisk, and the Rigil Lite uses 'natural geometric features as tracking references'. Each claim has a condition.",
+     "why": "Claimed from $459: 'RANGE 3 Pro enables markerless scanning in laser line mode'. Every claim comes with conditions, for example Creality's markerless mode needs a USB-wired PC.",
      "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
     },
     {
      "value": "optical tracking",
-     "why": "An external tracker drops markers by design: Trackit SR at $3,699 (record). The Sermoon X1 ($5,999) claims 'Marker-Free Scanning' with 0.02 + 0.04 mm/m.",
-     "source": "https://store.creality.com/products/creality-sermoon-x1-3d-scanner"
+     "why": "An external tracker drops the need for markers by design: Trackit SR at $3,699.",
+     "source": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr"
     }
    ]
   },
@@ -226,20 +227,15 @@
    "kind": "feature",
    "unit": "",
    "rank": 7,
-   "why": "Google completes '3d scanner without spray', 'best 3d scanner for black objects' and '3d scanning black plastic'. CG Magazine (Brendan Frye) found the Raptor Pro's blue laser 'reads dull metal and black plastic without spray', but on shiny metal 'the shinier sections posed challenges'.",
+   "why": "'3d scanner without spray' and 'best 3d scanner for black objects' are completions. 3DPrinting.com lists surface type as a decision factor: dark, shiny or metallic surfaces need a blue-laser or hybrid scanner, or a matte spray.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+for+black",
-    "https://www.cgmagonline.com/review/hardware/creality-raptor-pro-3d-scanner"
+    "https://3dprinting.com/3d-scanners/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+for+b"
    ],
    "breakpoints": [
     {
-     "value": "dull metal and black plastic",
-     "why": "What a blue laser handled without spray in a named review. In the same review, the 22-line mode on metallic parts 'can show reduced accuracy without the use of matting spray'.",
-     "source": "https://www.cgmagonline.com/review/hardware/creality-raptor-pro-3d-scanner"
-    },
-    {
      "value": "specular or transparent",
-     "why": "Still needs spray: Revopoint's RANGE 3 table says 'Please use scanning spray when scanning transparent or specular surfaces'.",
+     "why": "Still needs spray. Revopoint's RANGE 3 page: 'Please use scanning spray when scanning transparent or specular surfaces'.",
      "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
     }
    ]
@@ -250,26 +246,21 @@
    "kind": "feature",
    "unit": "",
    "rank": 8,
-   "why": "Google completes '3d scanner no subscription', '3d scanner that works with solidworks' and 'that works with fusion 360'.",
+   "why": "'3d scanner no subscription' and 'best 3d scanner for cad' are completions. The Bambu S1's editing tools are free once you own the scanner. Scan-to-CAD costs extra elsewhere: Creality sells QUICKSURFACE Lite at $486 for 1 year on the Raptor page (read 2026-12-08).",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+that",
-    "https://us.store.bambulab.com/products/s1"
+    "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+for"
    ],
    "breakpoints": [
     {
-     "value": "free full toolset",
-     "why": "Bambu S1: 'All tools are free to use after purchasing a Bambu Lab S1'.",
-     "source": "https://us.store.bambulab.com/products/s1"
-    },
-    {
      "value": "paid scan-to-CAD add-on",
-     "why": "QUICKSURFACE Lite costs $486 for 1 year at Creality. Revo Design adds $389 to the POP 4 Premium ($969 → $1,358, 1-year licence). Geomagic Wrap for 3DMakerpro Essential is $199 on sale (regular $399).",
-     "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+     "why": "QUICKSURFACE Lite costs $486 for 1 year at Creality. Revo Design adds $463 to the RANGE 3 Pro ($459 → $922, 1-year licence).",
+     "source": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner"
     }
    ]
   }
  ],
- "rules": "Accuracy has three meanings. Single-frame accuracy, single-frame precision (repeatability, which Revopoint prints larger) and volumetric accuracy (base + rate × part length) are not interchangeable. Rank on volumetric at the buyer's part length, and state the mode, because laser and infrared modes have separate formulas (RANGE 3 Pro laser 0.03 + 0.2 mm/m, VCSEL 0.05 + 1 mm/m). Several makers print no volumetric figure at all: Raptor, EZ GO, Rigil Lite and RaptorX. Leave those figures out rather than inventing them. Maker formulas are lab claims. The only named lab test read, Kersten et al. (ISPRS 2026), found the MetroX and POP 3 Plus 'low' with systematic deviations. Cite it wherever a Revopoint formula decides a pick. 'Marker-free' always carries a condition: wired PC only, suitable objects, or a specific mode. Quote the condition. Phone support is per mode (POP 4 laser is not supported on a phone). 3DMakerpro prices are Black Friday prices until Dec 14 10:00 UTC, so re-read after that. Creality's store is headless: read pages through r.jina.ai. The INSPIRE 2 is a pre-order (Jan 5, 2027) and the Bambu S1 ships around Dec 21.",
+ "rules": "Single-frame accuracy (0.01-0.05 mm on nearly every spec sheet) does not rank scanners. Compare the volumetric formula (base + rate × part length in m) worked out at the buyer's part length; makers that publish no formula (EINSTAR 2, EZ GO, Otter, Rigil Lite) cannot be ranked on error, so say so rather than inventing one. A per-mode figure belongs to that mode only: infrared modes are 2-10 times worse per metre than blue laser on the same scanner (S1 0.06 + 0.1 vs 0.02 + 0.06), and marker-free, phone and standalone claims usually exclude the laser or the fastest mode. The MINI 2's 0.02 mm is precision; its accuracy is 0.05 mm. Only named measurements count as judgement: Kersten et al. ISPRS 2026 (Moose, MetroX, POP 3 Plus), CNC Kitchen (Raptor ball bar), Notebookcheck (Ferret Pro, 0.335 mm on 150 mm) and 3DPrinting.com (Pika). The S1, Raptor Pro Max, EZ GO, RANGE 3 and Otter have no measured review yet. Prices move fast: 3DMakerpro sale prices end Dec 14, Amazon undercuts Revopoint's store on INSPIRE 2 and MetroX Pro, and store 'Sold out' or 'Pre-order' labels have disagreed with .js availability before.",
  "field": [
   {
    "product": "3DMakerpro Mole",
@@ -277,13 +268,13 @@
    "ours": "3dmakerpro-mole-3d-scanner",
    "link": "program",
    "url": "https://store.3dmakerpro.com/products/mole",
-   "price": "$194",
-   "price_read": "2026-12-06",
+   "price": "$194 ($179 through our link with MO15)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$194 store, $179 with our code; sale price until Dec 14",
-    "light": "near-infrared",
+    "price": "$194",
     "accuracy": "0.05 mm (maker)",
-    "object_size": "single capture 200 × 100 mm"
+    "light": "near-infrared",
+    "object_size": "200 × 100 mm single capture"
    },
    "tested_by": []
   },
@@ -293,12 +284,12 @@
    "ours": "3dmakerpro-seal-lite-3d-scanner",
    "link": "program",
    "url": "https://store.3dmakerpro.com/products/seal-lite",
-   "price": "$215",
-   "price_read": "2026-12-06",
+   "price": "$215 (store, compare-at $359); $199 on Amazon B0FJX8M5J3",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$215 (compare-at $359), $200 with our code",
-    "light": "blue structured light",
+    "price": "$215",
     "accuracy": "0.02 mm (maker)",
+    "light": "blue structured light",
     "object_size": "10-300 mm"
    },
    "tested_by": []
@@ -306,65 +297,49 @@
   {
    "product": "3DMakerpro Moose Lite",
    "brand": "3DMakerpro",
-   "ours": "",
-   "link": "store-no-record",
+   "ours": "3dmakerpro-moose-lite-3d-scanner",
+   "link": "program",
    "url": "https://store.3dmakerpro.com/products/moose-lite",
    "price": "$239",
-   "price_read": "2026-12-06",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$239 sale, regular $399 (Moose page), sale ends Dec 14"
+    "price": "$239",
+    "accuracy": "0.05 mm (maker)",
+    "light": "near-infrared",
+    "object_size": "15-1,500 mm"
    },
    "tested_by": []
   },
   {
-   "product": "3DMakerpro Lynx",
-   "brand": "3DMakerpro",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://store.3dmakerpro.com/products/lynx",
-   "price": "$230",
-   "price_read": "2026-12-06",
-   "figures": {
-    "price": "$230 sale, regular $459",
-    "light": "NIR",
-    "accuracy": "0.10 mm (maker)",
-    "object_size": "100-2,000 mm",
-    "computer": "Android 10+/iOS 15+ phone; PC minimum MX250 2 GB",
-    "markers": "visual tracking"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "3DMakerpro Moose",
-   "brand": "3DMakerpro",
-   "ours": "3dmakerpro-moose-3d-scanner",
+   "product": "Creality CR-Scan Ferret Pro",
+   "brand": "Creality",
+   "ours": "creality-cr-scan-ferret-pro",
    "link": "program",
-   "url": "https://store.3dmakerpro.com/products/moose",
-   "price": "$419",
-   "price_read": "2026-12-06",
+   "url": "https://store.creality.com/products/cr-scan-ferret-pro-3d-scanner",
+   "price": "$359 (store 2026-12-07; Amazon B0CSF9B1WG $359 on 2026-12-08)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$419 sale, regular $699, $404 with our code",
-    "accuracy": "0.03 mm (maker)",
-    "object_size": "15-1,500 mm",
-    "markers": "AI visual tracking, 'marker-free scanning'"
+    "price": "$359",
+    "accuracy": "0.1 mm (maker)",
+    "object_size": "150 mm-2 m"
    },
    "tested_by": [
-    "Kersten, Marsmann, Przybilla (HafenCity Univ. Hamburg, ISPRS 2026): vs ZEISS ATOS 5, Moose 'in some cases' close to high-end scanners, https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/"
+    "Notebookcheck (Silvio Werner): 149.67 mm on a 150.005 mm gauge, a 0.335 mm deviation, read 2026-12-06, https://www.notebookcheck.com/3D-Scanner-zum-kleinen-Preis-Was-der-Creality-Ferret-Pro-kann.1343967.0.html"
    ]
   },
   {
-   "product": "3DMakerpro Seal",
-   "brand": "3DMakerpro",
-   "ours": "3dmakerpro-seal-3d-scanner",
-   "link": "program",
-   "url": "https://store.3dmakerpro.com/products/seal",
-   "price": "$419",
-   "price_read": "2026-12-06",
+   "product": "Revopoint RANGE 3",
+   "brand": "Revopoint",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "price": "$369 (Amazon B0HKFN5LGG $332.10)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$419 (compare-at $699), $404 with our code",
-    "light": "blue structured light",
-    "accuracy": "0.01 mm (maker)",
-    "object_size": "10-300 mm"
+    "price": "$369",
+    "light": "near-infrared VCSEL, Class 1",
+    "accuracy": "0.05 + 1 mm/m",
+    "object_size": "687 × 672 mm frame at 1,000 mm; 'full-body and torso scans at up to 30 fps'"
    },
    "tested_by": []
   },
@@ -374,47 +349,67 @@
    "ours": "revopoint-range-3-pro-3d-scanner",
    "link": "program",
    "url": "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
-   "price": "$459",
-   "price_read": "2026-12-06",
+   "price": "$459 (Amazon B0HKJ3DWVR $413.10)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$459 store; $413.10 Amazon B0HKJ3DWVR",
-    "light": "11 infrared laser lines + NIR VCSEL",
-    "accuracy": "laser 0.03 + 0.2 mm × L (0.23 mm at 1 m)",
-    "object_size": "20 mm to 4 m",
-    "markers": "'markerless scanning in laser line mode'",
-    "computer": "Windows min RTX 3060 8 GB; macOS M1 Pro 16 GB"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Creality CR-Scan Otter",
-   "brand": "Creality",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://www.amazon.com/dp/B0FQ55TL4M",
-   "price": "$719",
-   "price_read": "2026-12-06",
-   "figures": {
-    "price": "$719 Amazon",
-    "accuracy": "0.02 mm (Amazon title)"
+    "price": "$459",
+    "light": "11 infrared laser lines + VCSEL",
+    "accuracy": "laser 0.03 + 0.2 mm/m (0.23 mm at 1 m)",
+    "markers": "markerless in laser line mode (maker)",
+    "object_size": "to 4 × 4 × 4 m"
    },
    "tested_by": []
   },
   {
    "product": "Revopoint INSPIRE 2",
    "brand": "Revopoint",
-   "ours": "revopoint-inspire-2-3d-scanner",
-   "link": "program",
-   "url": "https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2",
-   "price": "$549",
-   "price_read": "2026-12-06",
+   "ours": "revopoint-inspire-2-3d-scanner-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0G4LZY823",
+   "price": "$411.75 on Amazon; $549 at Revopoint (pre-order, ships Jan 6, 2027)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$549, pre-order ships Jan 5, 2027 (record)",
-    "light": "IR structured light + 11-line IR laser for black and matte metal",
-    "accuracy": "0.05 + 0.1 mm/m (0.15 mm at 1 m)",
-    "object_size": "20 mm to 2 m"
+    "price": "$411.75",
+    "accuracy": "0.05 + 0.1 mm/m with markers (0.15 mm at 1 m)",
+    "light": "infrared structured light + 11-line infrared laser",
+    "object_size": "20 mm-2 m"
    },
    "tested_by": []
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "brand": "3DMakerpro",
+   "ours": "3dmakerpro-seal-3d-scanner",
+   "link": "program",
+   "url": "https://store.3dmakerpro.com/products/seal",
+   "price": "$419 ($404 through our link with ECTRIC15)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$419",
+    "accuracy": "0.01 mm (maker)",
+    "object_size": "10-300 mm, 100 × 75 mm frame",
+    "light": "blue structured light"
+   },
+   "tested_by": [
+    "3D Printing Industry (Alex Tyrer-Jones), 2024: 15 × 20 × 25 mm cuboid measured within 0.02 mm on X/Z and -0.16 mm on Y, read 2026-12-06 (URL not re-read)"
+   ]
+  },
+  {
+   "product": "3DMakerpro Moose",
+   "brand": "3DMakerpro",
+   "ours": "3dmakerpro-moose-3d-scanner",
+   "link": "program",
+   "url": "https://store.3dmakerpro.com/products/moose",
+   "price": "$419 ($404 through our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$419",
+    "accuracy": "0.03 mm (maker)",
+    "object_size": "15-1,500 mm"
+   },
+   "tested_by": [
+    "Kersten et al., ISPRS Archives 2026: on a 160 mm bust against a ZEISS ATOS 5 reference, average 0.03 mm, standard deviation 0.13 mm; the most accurate of the three low-cost units, read 2026-12-06, https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/"
+   ]
   },
   {
    "product": "Creality Pika",
@@ -422,31 +417,47 @@
    "ours": "creality-pika-3d-scanner",
    "link": "program",
    "url": "https://store.creality.com/products/creality-pika-3d-scanner",
-   "price": "$629",
-   "price_read": "2026-12-06",
+   "price": "$629 (store 2026-12-07; Amazon B0H3VGTZG2 $629.10 on 2026-12-08)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$629 (record)",
+    "price": "$629",
     "light": "7 blue laser lines + NIR",
-    "accuracy": "0.03 mm blue laser (lab)",
+    "markers": "markerless about 30 fps, USB only (3DPrinting.com)",
+    "object_size": "10-2,000 mm; AI body completion"
+   },
+   "tested_by": [
+    "3DPrinting.com (Ronald van Leeuwen): 1-2-3 block within +0.044/+0.065/-0.191 mm; markerless 30 fps vs 119 fps with markers, read 2026-12-06, https://3dprinting.com/reviews/creality-pika-review/"
+   ]
+  },
+  {
+   "product": "Creality CR-Scan Otter",
+   "brand": "Creality",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://store.creality.com/products/cr-scan-otter-3d-scanner",
+   "price": "$719 (compare-at $899; Amazon B0DPNXFL9S $719)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$719",
+    "accuracy": "up to 0.02 mm (maker)",
     "object_size": "10-2,000 mm",
-    "computer": "phone: blue laser 40 fps on a phone"
+    "light": "4-lens stereo vision, 24-bit colour"
    },
    "tested_by": []
   },
   {
    "product": "Revopoint POP 4",
    "brand": "Revopoint",
-   "ours": "",
-   "link": "store-no-record",
+   "ours": "revopoint-pop-4-3d-scanner",
+   "link": "program",
    "url": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
    "price": "$839",
-   "price_read": "2026-12-06",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$839 Standard, $969 Premium",
-    "light": "30 blue cross lines + single line + NIR full-field + VCSEL",
-    "accuracy": "0.03 + 0.05 mm × L laser (0.08 mm at 1 m)",
-    "object_size": "10 mm to 2 m",
-    "computer": "macOS M1 Pro min; laser mode not on a phone; iOS coming soon"
+    "price": "$839",
+    "accuracy": "laser 0.03 + 0.05 mm/m (0.08 mm at 1 m)",
+    "light": "30 blue cross lines + NIR",
+    "object_size": "10 mm-2 m"
    },
    "tested_by": []
   },
@@ -456,12 +467,29 @@
    "ours": "creality-cr-scan-raptor",
    "link": "program",
    "url": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
-   "price": "$879",
-   "price_read": "2026-12-06",
+   "price": "$879 (compare-at $1,499; Amazon $879)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$879 store (record) and Amazon B0G51W55CD",
-    "light": "7 blue laser lines + NIR",
-    "accuracy": "0.02 mm blue laser (single-frame)"
+    "price": "$879",
+    "accuracy": "0.02 mm blue laser (maker)",
+    "light": "7 blue laser lines + NIR"
+   },
+   "tested_by": [
+    "CNC Kitchen (Stefan Hermann, Creality-sponsored): a 100.25 mm ball bar measured 100.22-100.25 mm in GOM Inspect, read 2026-12-06, https://www.cnckitchen.com/blog/3d-scanning-tips-creality-raptor"
+   ]
+  },
+  {
+   "product": "EINSTAR 2",
+   "brand": "EINSTAR",
+   "ours": "einstar-2",
+   "link": "program",
+   "url": "https://www.einstar.com/products/einstar-2",
+   "price": "$899 (regular $1,249; Amazon B0FX2MBFFH $899)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$899",
+    "light": "17 blue laser lines + eye-safe IR VCSEL",
+    "object_size": "IR field of view 1,170 × 1,385 mm; 'full body data in just 60s'"
    },
    "tested_by": []
   },
@@ -471,28 +499,13 @@
    "ours": "einstar-ez-go",
    "link": "program",
    "url": "https://www.einstar.com/products/ez-go",
-   "price": "$899",
-   "price_read": "2026-12-06",
+   "price": "$899 (compare-at $1,158; Amazon B0HRKR61LS $899)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$899 (compare-at $999); sale ends Dec 11",
+    "price": "$899",
     "light": "15 + 15 crossed blue laser + IR VCSEL",
-    "markers": "laser: marker/feature/hybrid/global",
-    "computer": "phone app or PC"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "EINSTAR 2",
-   "brand": "EINSTAR",
-   "ours": "einstar-2",
-   "link": "program",
-   "url": "https://www.einstar.com/products/einstar-2",
-   "price": "$899",
-   "price_read": "2026-12-06",
-   "figures": {
-    "price": "$899 (compare-at $1,249)",
-    "light": "17 blue laser lines + IR VCSEL",
-    "object_size": "laser FOV 490 × 580 mm; IR 1,170 × 1,385 mm"
+    "markers": "marker-free laser and IR (maker)",
+    "computer": "phone"
    },
    "tested_by": []
   },
@@ -501,17 +514,32 @@
    "brand": "Revopoint",
    "ours": "revopoint-metrox-pro-standard",
    "link": "program",
-   "url": "https://www.amazon.com/dp/B0G4VB289R",
-   "price": "$967.20",
-   "price_read": "2026-12-06",
+   "url": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "price": "$1,209 at Revopoint; $906.74 on Amazon B0G4VB289R",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$967.20 Amazon; $1,209 Revopoint store",
-    "light": "30 cross + 15 parallel blue lines + full-field structured light",
-    "accuracy": "0.02 + 0.04 mm/m (0.06 mm at 1 m)"
+    "price": "$906.74 Amazon",
+    "accuracy": "0.02 + 0.04 mm/m (0.06 mm at 1 m)",
+    "light": "blue cross + parallel laser + full-field structured light"
    },
    "tested_by": [
-    "Kersten et al. (ISPRS 2026): the MetroX (base model) showed 'low' accuracy and 'systematic deviations' vs ZEISS ATOS 5, https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/"
+    "Kersten et al., ISPRS 2026: the MetroX (non-Pro) had 'low' accuracy with systematic deviations, and on the granite plate averaged -0.40 mm, better than the Moose, read 2026-12-06, https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/"
    ]
+  },
+  {
+   "product": "Revopoint MetroY",
+   "brand": "Revopoint",
+   "ours": "revopoint-metroy",
+   "link": "program",
+   "url": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
+   "price": "$1,319",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$1,319",
+    "accuracy": "0.02 + 0.04 mm/m",
+    "markers": "markers and global markers only"
+   },
+   "tested_by": []
   },
   {
    "product": "Creality Raptor Pro",
@@ -519,30 +547,11 @@
    "ours": "creality-raptor-pro",
    "link": "program",
    "url": "https://store.creality.com/products/creality-raptor-pro-3d-scanner",
-   "price": "$1,349",
-   "price_read": "2026-12-06",
+   "price": "$1,349 (store 2026-12-07)",
+   "price_read": "2026-12-07",
    "figures": {
-    "price": "$1,349 (record)",
-    "accuracy": "0.02 + 0.08 mm/m (0.10 mm at 1 m)",
-    "surface": "dull metal and black plastic without spray (CG Magazine)",
-    "markers": "blue laser needs markers (CG Magazine)"
-   },
-   "tested_by": [
-    "CG Magazine, Brendan Frye, 2025-08-26: blue laser read dull metal and black plastic without spray; shiny can partly failed, https://www.cgmagonline.com/review/hardware/creality-raptor-pro-3d-scanner"
-   ]
-  },
-  {
-   "product": "EINSTAR Rockit",
-   "brand": "EINSTAR",
-   "ours": "einstar-rockit",
-   "link": "program",
-   "url": "https://www.einstar.com/products/einstar-rockit",
-   "price": "$1,519",
-   "price_read": "2026-12-06",
-   "figures": {
-    "price": "$1,519 (compare-at $1,899)",
-    "light": "19 + 19 crossed + 7 parallel blue lines + IR VCSEL",
-    "markers": "laser: markers or features"
+    "price": "$1,349",
+    "accuracy": "0.02 + 0.08 mm/m"
    },
    "tested_by": []
   },
@@ -552,13 +561,13 @@
    "ours": "creality-raptor-pro-max",
    "link": "program",
    "url": "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner",
-   "price": "$1,619",
-   "price_read": "2026-12-06",
+   "price": "$1,619 (store 2026-12-07; Amazon B0HQ4J9PSL $1,619 on 2026-12-08)",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$1,619 (record)",
-    "accuracy": "0.02 + 0.08 mm/m (0.10 mm at 1 m)",
-    "object_size": "5-4,000 mm",
-    "markers": "marker-free laser in wired PC mode only (record)"
+    "price": "$1,619",
+    "accuracy": "0.02 + 0.08 mm/m (0.18 mm at 2 m)",
+    "object_size": "5-4,000 mm blue laser",
+    "light": "42 cross + 7 parallel blue laser + NIR"
    },
    "tested_by": []
   },
@@ -568,14 +577,13 @@
    "ours": "",
    "link": "none",
    "url": "https://us.store.bambulab.com/products/s1",
-   "price": "$1,699",
-   "price_read": "2026-12-06",
+   "price": "$1,699 (pre-order, 'ETD: Ship around December 21, 2026')",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$1,699, pre-order, 'Ship around December 21, 2026'",
-    "accuracy": "blue laser 0.02 + 0.06 mm/m (0.08 mm at 1 m); IR 0.06 + 0.1 mm/m",
-    "object_size": "blue laser 5 mm min; IR 150 mm min",
-    "computer": "Windows + NVIDIA only (2060 6 GB min); macOS 'coming soon'",
-    "software": "'All tools are free'"
+    "price": "$1,699",
+    "accuracy": "blue laser 0.02 + 0.06 mm/m; IR 0.06 + 0.1 mm/m",
+    "computer": "Windows + NVIDIA only (recommended RTX 3060, 32 GB)",
+    "software": "all tools free"
    },
    "tested_by": []
   },
@@ -586,12 +594,11 @@
    "link": "program",
    "url": "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
    "price": "$1,899",
-   "price_read": "2026-12-06",
+   "price_read": "2026-12-08",
    "figures": {
     "price": "$1,899",
-    "accuracy": "0.015 + 0.04 mm/m (0.055 mm at 1 m)",
-    "object_size": "up to 2 × 2 × 2 m",
-    "light": "34 cross + 15 parallel + 1 blue line"
+    "accuracy": "0.015 + 0.04 mm/m (0.055 mm at 1 m, 0.095 mm at 2 m)",
+    "object_size": "to 2 × 2 × 2 m"
    },
    "tested_by": []
   },
@@ -601,46 +608,27 @@
    "ours": "revopoint-miraco-pro",
    "link": "program",
    "url": "https://www.revopoint3d.com/products/standalone-3d-scanner-miraco",
-   "price": "$1,999",
-   "price_read": "2026-12-06",
+   "price": "$1,999 (read 2026-12-07)",
+   "price_read": "2026-12-07",
    "figures": {
-    "price": "$1,999 (record)",
-    "computer": "standalone, 32 GB, export to a flash drive with no PC (record)",
-    "light": "Class 1 infrared"
+    "price": "$1,999",
+    "computer": "standalone, exports to a flash drive"
    },
    "tested_by": []
   },
   {
    "product": "Creality Sermoon P1S",
    "brand": "Creality",
-   "ours": "",
-   "link": "store-no-record",
+   "ours": "creality-sermoon-p1s",
+   "link": "program",
    "url": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
-   "price": "$2,069",
-   "price_read": "2026-12-06",
+   "price": "$2,069 (store 2026-12-07)",
+   "price_read": "2026-12-07",
    "figures": {
-    "price": "$2,069 (compare-at $2,299)",
-    "light": "1 + 7 + 34 blue laser lines + NIR",
+    "price": "$2,069",
+    "computer": "standalone (marker-free laser only on a USB-connected PC)",
     "accuracy": "0.02 + 0.08 mm/m",
-    "object_size": "5-4,000 mm",
-    "computer": "standalone, wired or wireless PC; blue laser 60 fps standalone vs 100 fps PC",
-    "markers": "'Marker-free laser scanning*' (footnote not shown)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "EINSTAR EinScan Rigil Lite",
-   "brand": "SHINING 3D / EINSTAR",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://www.einstar.com/products/einscan-rigil-lite",
-   "price": "$3,099",
-   "price_read": "2026-12-06",
-   "figures": {
-    "price": "$3,099 (compare-at $3,499)",
-    "light": "17 + 17 crossed laser + IR VCSEL",
-    "computer": "'No PC required. 24GB RAM'; 6.4-inch 2K touchscreen",
-    "markers": "'marker-free laser scanning with natural geometric features'"
+    "object_size": "5-4,000 mm"
    },
    "tested_by": []
   },
@@ -651,25 +639,26 @@
    "link": "program",
    "url": "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
    "price": "$3,699",
-   "price_read": "2026-12-06",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$3,699 (record)",
-    "accuracy": "0.025 + 0.04 mm/m (0.065 mm at 1 m)",
-    "markers": "external optical tracker, no markers on the part"
+    "price": "$3,699",
+    "accuracy": "0.025 + 0.04 mm/m",
+    "markers": "optical tracking, no markers on the part"
    },
    "tested_by": []
   },
   {
    "product": "EINSTAR EinScan Rigil",
-   "brand": "SHINING 3D / EINSTAR",
-   "ours": "",
-   "link": "store-no-record",
+   "brand": "EINSTAR",
+   "ours": "einstar-einscan-rigil-24gb",
+   "link": "program",
    "url": "https://www.einstar.com/products/einscan-rigil",
    "price": "$4,699",
-   "price_read": "2026-12-06",
+   "price_read": "2026-12-08",
    "figures": {
-    "price": "$4,699 (compare-at $4,999)",
-    "computer": "built-in computing, tri-mode, wireless"
+    "price": "$4,699",
+    "accuracy": "Laser HD 0.04 + 0.06 mm/m",
+    "computer": "standalone"
    },
    "tested_by": []
   }
@@ -682,29 +671,35 @@
    "axes": {
     "price": "200"
    },
-   "why": "Only two near-infrared scanners sit under $200 today, Mole $194 and Fox $199, and both are Black Friday prices that end Dec 14 10:00 UTC.",
+   "why": "Under $200 is a searched tier. Today it holds two near-infrared units at the 3DMakerpro store (Mole $194, Fox $199) and the blue-light Seal Lite at $199 on Amazon. All of these are sale prices.",
    "sources": [
-    "https://store.3dmakerpro.com/products/moose"
+    "https://store.3dmakerpro.com/products/mole",
+    "https://www.amazon.com/dp/B0FJX8M5J3"
    ],
-   "asked": "Google completes 'best 3d scanner under' with '200' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+under).",
+   "asked": "Google completion 'best 3d scanner under 200' (read 2026-12-08), https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+under",
    "hunch": false,
    "top3": [
     {
      "product": "3DMakerpro Mole",
-     "why": "$194 ($179 with our code), NIR 0.05 mm, 200 × 100 mm frame"
+     "why": "$179 through our link; 0.05 mm NIR; 200 × 100 mm frame for medium objects"
+    },
+    {
+     "product": "3DMakerpro Seal Lite",
+     "why": "$199 on Amazon; 0.02 mm blue light, but only for objects of 10-300 mm"
     },
     {
      "product": "3DMakerpro Fox",
-     "why": "$199 ($184 with our code), NIR 0.07 mm, 210 g"
+     "why": "$184 through our link; 0.07 mm NIR, 210 g"
     }
    ],
    "ours": [
     "3dmakerpro-mole-3d-scanner",
+    "https://www.amazon.com/dp/B0FJX8M5J3",
     "3dmakerpro-fox-3d-scanner"
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-under-200",
-   "notes": "Re-read both prices after Dec 14 10:00 UTC. Fox compare-at is $249, and the Mole's compare-at range starts at $649 (suggest.json). If they revert, nothing we link sits under $200. Only two products qualify, so do not pad the list.",
+   "notes": "The 3DMakerpro sale ends Dec 14 10:00 UTC; recheck that day. Fox's compare-at price is $249, which is what Amazon charges for it today (B0HMD15H5B). The Seal Lite through our code costs exactly $200, so it is not under $200; only the Amazon $199 listing is. Confirm the Amazon listing is the Standard (non-Premium) edition.",
    "product": {
     "brand": "",
     "name": "",
@@ -725,35 +720,34 @@
    "axes": {
     "price": "300"
    },
-   "why": "Under $300 is the lowest budget ChatGPT offered and a top completion. It is the only tier with a blue-light scanner and no laser: Seal Lite $215, Lynx $230, Moose Lite $239.",
+   "why": "Under $300 is a searched tier and ChatGPT's lowest budget option. No laser scanner sells under it.",
    "sources": [
-    "https://store.3dmakerpro.com/products/lynx",
-    "https://store.3dmakerpro.com/products/moose"
+    "https://store.3dmakerpro.com/products/moose-lite"
    ],
-   "asked": "ChatGPT budget option 'Under $300' (chats 3, 4); Google completes 'best 3d scanner under 300'.",
+   "asked": "Google completion 'best 3d scanner under 300'; ChatGPT option 'Under $300' (chats 3, 4)",
    "hunch": false,
    "top3": [
     {
-     "product": "3DMakerpro Seal Lite",
-     "why": "Blue structured light at 0.02 mm (maker) for 10-300 mm objects; $200 with our code"
+     "product": "3DMakerpro Moose Lite",
+     "why": "$224 through our link; 0.05 mm NIR, 15-1,500 mm"
     },
     {
-     "product": "3DMakerpro Moose Lite",
-     "why": "$239; the full Moose was close to high-end scanners in some cases in the ISPRS 2026 test (that test was not on the Lite)"
+     "product": "3DMakerpro Seal Lite",
+     "why": "$200 through our link; 0.02 mm blue light for small parts"
     },
     {
      "product": "3DMakerpro Lynx",
-     "why": "$230; NIR 0.10 mm for 100-2,000 mm objects with a 250 × 400 mm frame, phone-capable"
+     "why": "$215 through our link; 250 × 400 mm frame for objects up to 2 m, 0.10 mm"
     }
    ],
    "ours": [
+    "3dmakerpro-moose-lite-3d-scanner",
     "3dmakerpro-seal-lite-3d-scanner",
-    "https://store.3dmakerpro.com/products/moose-lite",
-    "https://store.3dmakerpro.com/products/lynx"
+    "3dmakerpro-lynx-3d-scanner"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Every pick here is a 3DMakerpro sale price that ends Dec 14 (regular prices: Seal Lite $359, Moose Lite $399, Lynx $459). Build only if the page can be re-priced after Dec 14. Moose Lite and Lynx have no record; add them. Moose Lite specs were not read today.",
+   "covered_by": "best-3d-scanner-under-300",
+   "notes": "All three rest on the Dec 14 sale (regular prices: Moose Lite $399, Seal Lite $359, Lynx $459). After Dec 14 the line may hold only the Ferret SE ($299) and the Amazon RANGE 3 ($332.10 is over).",
    "product": {
     "brand": "",
     "name": "",
@@ -762,19 +756,10 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "3dmakerpro-seal-lite-3d-scanner, https://store.3dmakerpro.com/products/moose-lite, https://store.3dmakerpro.com/products/lynx",
-    "demand": 0.0,
-    "value": 1.07,
-    "prior": 2.01,
-    "score": 1.075
-   },
    "status": "built",
+   "page": "best-3d-scanner-under-300",
    "run": "2026-12-06-pf-03",
-   "page": "best-3d-scanner-under-300"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "under-500",
@@ -784,35 +769,35 @@
     "price": "500",
     "accuracy": "error at part length"
    },
-   "why": "$500 is where laser starts. The RANGE 3 Pro ($459, $413.10 on Amazon) is the only laser scanner under it, and the INSPIRE 2 ($549, pre-order) has crossed above it.",
+   "why": "Under $500 is a searched tier. Two laser scanners now sit under it: the INSPIRE 2 at $411.75 on Amazon (0.05 + 0.1 mm/m, so 0.15 mm at 1 m) and the RANGE 3 Pro at $459 (0.03 + 0.2 mm/m, so 0.23 mm at 1 m).",
    "sources": [
-    "https://www.amazon.com/dp/B0HKJ3DWVR",
+    "https://www.amazon.com/dp/B0G4LZY823",
     "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
    ],
-   "asked": "ChatGPT 'Under $500' (chats 1, 2); Google completes 'best 3d scanner under 500'.",
+   "asked": "Google completion 'best 3d scanner under 500' (in the top 10 for 'best 3d scanner'); ChatGPT 'Under $500' (chats 1, 2)",
    "hunch": false,
    "top3": [
     {
+     "product": "Revopoint INSPIRE 2",
+     "why": "0.15 mm at 1 m with markers; $411.75 on Amazon, below the $549 store pre-order"
+    },
+    {
      "product": "Revopoint RANGE 3 Pro",
-     "why": "Infrared laser at 0.03 + 0.2 mm × L (0.07 mm on a 200 mm part), 20 mm to 4 m, markerless laser-line mode, mobile kit included"
+     "why": "0.23 mm at 1 m in laser mode, markerless laser, objects to 4 m; $459 ($413.10 on Amazon)"
     },
     {
      "product": "3DMakerpro Moose",
-     "why": "0.03 mm (maker), 15-1,500 mm, AI visual tracking; ISPRS 2026 found it close to high-end in some cases; $419 sale"
-    },
-    {
-     "product": "3DMakerpro Seal",
-     "why": "0.01 mm (maker) blue light for 10-300 mm objects; $419 sale"
+     "why": "Measured the most accurate of three low-cost scanners by Kersten et al. (bust SD 0.13 mm); $404 through our link"
     }
    ],
    "ours": [
+    "revopoint-inspire-2-3d-scanner-amazon",
     "revopoint-range-3-pro-3d-scanner",
-    "3dmakerpro-moose-3d-scanner",
-    "3dmakerpro-seal-3d-scanner"
+    "3dmakerpro-moose-3d-scanner"
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-under-500-error-at-part-length",
-   "notes": "The Moose and Seal are at $419 only until Dec 14 (Moose regular $699, Seal compare-at $699). After that only the RANGE 3 Pro and Otter Lite Basic ($459 wired, 0.05 mm, 20-2,000 mm, Creality, no record) remain. The RANGE 3 Pro's minimum PC is an RTX 3060 or an M1 Pro.",
+   "notes": "Amazon /dp/ pages returned 503 or an interstitial on 2026-12-08, so the INSPIRE 2's ship date and seller could not be read. A 2026-12-04 read showed a Dec 16-22 delivery lead; recheck before ranking it first. The Seal ($404 link, 0.01 mm) is for 10-300 mm objects only.",
    "product": {
     "brand": "",
     "name": "",
@@ -832,37 +817,37 @@
    "question": "best 3D scanner under $1,000",
    "axes": {
     "price": "1000",
-    "accuracy": "0.06-0.08 at 1 m"
+    "accuracy": "0.06 at 1 m"
    },
-   "why": "Under $1,000 is now where a published per-metre formula appears: MetroX Pro at $967.20 on Amazon (0.06 mm at 1 m) and POP 4 at $839 (0.08 mm at 1 m).",
+   "why": "This is the top 'under' search completion. Blue laser with a published per-metre term starts here: MetroX Pro 0.02 + 0.04 mm/m at $906.74 on Amazon, and POP 4 0.03 + 0.05 mm/m at $839.",
    "sources": [
     "https://www.amazon.com/dp/B0G4VB289R",
     "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
    ],
-   "asked": "Top 'under' completion (https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+under); ChatGPT '$500-$1,000' in chats 1-4; 3DPrinting.com '$500 to $1,000: Sweet-spot consumer'.",
+   "asked": "Google completion 'best 3d scanner under 1000' (first in the list); ChatGPT chat 3's $1,000 ceiling for a first scanner",
    "hunch": false,
    "top3": [
     {
      "product": "Revopoint MetroX Pro",
-     "why": "0.02 + 0.04 mm/m (0.06 mm at 1 m), 30 cross + 15 parallel blue lines, $967.20 on Amazon"
+     "why": "0.06 mm at 1 m; $906.74 on Amazon"
     },
     {
      "product": "Revopoint POP 4",
-     "why": "0.03 + 0.05 mm/m laser (0.08 mm at 1 m), 30 blue cross lines, 10 mm to 2 m, $839"
+     "why": "0.08 mm at 1 m; 30 blue cross lines; $839 at Revopoint"
     },
     {
-     "product": "Creality Pika",
-     "why": "7 blue laser lines at 0.03 mm plus NIR, runs laser from a phone at 40 fps, 10-2,000 mm, $629"
+     "product": "Creality CR-Scan Raptor",
+     "why": "0.02 mm blue laser; CNC Kitchen ball bar within 0.03 mm of 100.25 mm; $879"
     }
    ],
    "ours": [
     "https://www.amazon.com/dp/B0G4VB289R",
-    "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
-    "creality-pika-3d-scanner"
+    "revopoint-pop-4-3d-scanner",
+    "creality-cr-scan-raptor"
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-under-1000",
-   "notes": "The MetroX Pro is under $1,000 only on Amazon (our record is the $1,209 store listing). ISPRS 2026 found the base MetroX 'low' accuracy with systematic deviations, so say the formula is a maker claim. The POP 4 has no record. The Raptor ($879), EINSTAR 2 ($899) and EZ GO ($899, $999 after Dec 11) print no volumetric figure.",
+   "notes": "The MetroX Pro qualifies only through Amazon. The $999 MetroX (non-Pro) is listed available:false at Revopoint. Amazon's seller and stock were unreadable today. EINSTAR 2 and EZ GO ($899) publish no accuracy figure. EZ GO's sale was reported to end Dec 11.",
    "product": {
     "brand": "",
     "name": "",
@@ -882,27 +867,26 @@
    "question": "best 3D scanner under $1,500",
    "axes": {
     "price": "1500",
-    "accuracy": "0.06-0.10 at 1 m"
+    "accuracy": "0.06 at 1 m"
    },
-   "why": "Under $1,500 holds the cross-line blue lasers at the store price: MetroX Pro $1,209 and MetroY $1,319 (both 0.06 mm at 1 m) and Raptor Pro $1,349 (0.10 mm). The Rockit at $1,519 is just over.",
+   "why": "A searched tier. MetroX Pro ($1,209) and MetroY ($1,319) give 0.06 mm at 1 m. The Raptor Pro ($1,349) gives 0.10 mm.",
    "sources": [
-    "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy",
-    "https://www.einstar.com/products/einstar-rockit"
+    "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy"
    ],
-   "asked": "Google completes 'best 3d scanner under 1500'.",
+   "asked": "Google completion 'best 3d scanner under 1500'",
    "hunch": false,
    "top3": [
     {
      "product": "Revopoint MetroX Pro",
-     "why": "0.02 + 0.04 mm/m, $1,209 store / $967.20 Amazon"
+     "why": "0.06 mm at 1 m, $1,209 at the store ($906.74 Amazon)"
     },
     {
      "product": "Revopoint MetroY",
-     "why": "Same 0.02 + 0.04 mm/m, wireless handheld, $1,319; needs a PC"
+     "why": "0.06 mm at 1 m, wireless, $1,319; markers only"
     },
     {
      "product": "Creality Raptor Pro",
-     "why": "0.02 + 0.08 mm/m, 5-4,000 mm; CG Magazine: reads dull metal and black plastic without spray; $1,349"
+     "why": "0.10 mm at 1 m, 22 cross lines, $1,349"
     }
    ],
    "ours": [
@@ -911,8 +895,8 @@
     "creality-raptor-pro"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The earlier map listed this line as queued. The Toucan ($1,199, 3DMakerpro, no record) is the cheapest built-in computer but exports through JMStudio on a PC. VEGA refurbished is $999 at einstar.com. MIRACO 2 is on Kickstarter from $1,425 and not buyable through us.",
+   "covered_by": "best-3d-scanner-under-1500",
+   "notes": "Rockit is $1,519, just over the line.",
    "product": {
     "brand": "",
     "name": "",
@@ -922,18 +906,9 @@
     "program": ""
    },
    "status": "built",
+   "page": "best-3d-scanner-under-1500",
    "run": "2026-12-06-pf-03",
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "revopoint-metrox-pro-standard, revopoint-metroy, creality-raptor-pro",
-    "demand": 0.0,
-    "value": 3.0,
-    "prior": 2.01,
-    "score": 3.015
-   },
-   "page": "best-3d-scanner-under-1500"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "under-2000",
@@ -941,27 +916,26 @@
    "question": "best 3D scanner under $2,000",
    "axes": {
     "price": "2000",
-    "accuracy": "0.055-0.10 at 1 m"
+    "accuracy": "0.055 at 1 m"
    },
-   "why": "ChatGPT chat 2's ceiling for buyers without stated accuracy needs. The autumn launches sit under it: S1 $1,699, M1 Ultra $1,699, Raptor Pro Max $1,619, MetroY Ultra $1,899.",
+   "why": "A searched tier and ChatGPT chat 2's ceiling. The MetroY Ultra's 0.015 + 0.04 mm/m is the best formula under $2,000.",
    "sources": [
-    "https://us.store.bambulab.com/products/s1",
     "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution"
    ],
-   "asked": "Google completes 'best 3d scanner under 2000'; ChatGPT '$1,000-$2,000' in chats 1-4.",
+   "asked": "Google completion 'best 3d scanner under 2000'; ChatGPT '$1,000-$2,000' (chats 1-4)",
    "hunch": false,
    "top3": [
     {
      "product": "Revopoint MetroY Ultra",
-     "why": "0.015 + 0.04 mm/m (0.055 mm at 1 m), 2 × 2 × 2 m, $1,899"
+     "why": "0.055 mm at 1 m, $1,899"
     },
     {
      "product": "Revopoint MetroX Pro",
-     "why": "0.06 mm at 1 m for $1,209"
+     "why": "0.06 mm at 1 m, $1,209"
     },
     {
      "product": "Bambu Lab S1",
-     "why": "0.02 + 0.06 mm/m (0.08 mm at 1 m), 5 mm minimum, free tools; Windows + NVIDIA only; pre-order ships around Dec 21"
+     "why": "0.08 mm at 1 m blue laser, free tools, $1,699; pre-order shipping around Dec 21"
     }
    ],
    "ours": [
@@ -970,7 +944,7 @@
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-under-2000",
-   "notes": "S1: no link. ELEGOO M1 Ultra is $1,699, available (storecheck), not a partner. The Raptor Pro Max ($1,619) wins on size (4 m, 42 cross lines) but not on formula (0.10 mm at 1 m).",
+   "notes": "The S1 cannot be linked (no program, not found on Amazon). The Raptor Pro Max ($1,619, 0.10 mm at 1 m, to 4 m) is the pick for car-size parts.",
    "product": {
     "brand": "",
     "name": "",
@@ -989,37 +963,37 @@
    "ptype": "numbered",
    "question": "best 3D scanner under $3,000",
    "axes": {
-    "price": "3000"
+    "price": "3000",
+    "accuracy": "error at 1 m"
    },
-   "why": "3DPrinting.com splits prosumer from pro at $3,000. Standalone blue-laser units now sit under it (Sermoon P1S $2,069, built-in computer), while the Rigil Lite at $3,099 sits just over.",
+   "why": "A searched tier and 3DPrinting.com's split between prosumer and pro. Under it, the best formula is still the MetroY Ultra. Standalone units start at $1,999 (MIRACO Pro) and $2,069 (Sermoon P1S).",
    "sources": [
-    "https://3dprinting.com/3d-scanners/",
-    "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
+    "https://3dprinting.com/3d-scanners/"
    ],
-   "asked": "Google completes 'best 3d scanner under 3000'; ChatGPT '$1,000-$2,000' and '$2,000-$5,000' tiers.",
+   "asked": "Google completion 'best 3d scanner under 3000'",
    "hunch": false,
    "top3": [
     {
      "product": "Revopoint MetroY Ultra",
-     "why": "Best formula under $3,000: 0.055 mm at 1 m, $1,899"
+     "why": "0.055 mm at 1 m, $1,899"
     },
     {
      "product": "Revopoint MetroX Pro",
-     "why": "0.06 mm at 1 m, $1,209"
+     "why": "0.06 mm at 1 m"
     },
     {
      "product": "Creality Sermoon P1S",
-     "why": "Standalone 1 + 7 + 34 blue laser + NIR, 0.02 + 0.08 mm/m, 5-4,000 mm, $2,069"
+     "why": "Standalone blue laser, 0.10 mm at 1 m, 5-4,000 mm, $2,069"
     }
    ],
    "ours": [
     "revopoint-metroy-ultra-standard",
     "revopoint-metrox-pro-standard",
-    "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
+    "creality-sermoon-p1s"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Also under $3,000: Sermoon S1 $2,069 (compare $2,699, not standalone), MIRACO Plus $2,199, RaptorX $2,629 (no volumetric figure on page). None of the Creality units has a record.",
+   "covered_by": "best-3d-scanner-under-3000",
+   "notes": "The Sermoon S1 ($2,069 at the store and on Amazon B0FJ8PWR8W) has no record. The Rigil Lite at $3,099 is just over.",
    "product": {
     "brand": "",
     "name": "",
@@ -1028,57 +1002,47 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "revopoint-metroy-ultra-standard, revopoint-metrox-pro-standard, https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
-    "demand": 0.0,
-    "value": 3.0,
-    "prior": 2.01,
-    "score": 3.015
-   },
    "status": "built",
+   "page": "best-3d-scanner-under-3000",
    "run": "2026-12-06-pf-03",
-   "page": "best-3d-scanner-under-3000"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "under-5000",
    "ptype": "numbered",
    "question": "best 3D scanner under $5,000",
    "axes": {
-    "price": "5000",
-    "markers": "optical tracking"
+    "price": "5000"
    },
-   "why": "ChatGPT chats 5 and 6 put the pro picks in a $2,000-5,000 tier. Under $5,000 is where marker-free optical tracking (Trackit SR $3,699) and the Rigil standalone line ($3,099-4,699) sit.",
+   "why": "ChatGPT's '$2,000-$5,000' tier. Under it: optical tracking (Trackit SR $3,699, 0.025 + 0.04 mm/m) and the standalone Rigil ($4,699, 0.04 + 0.06 mm/m).",
    "sources": [
-    "https://www.einstar.com/products/einscan-rigil",
-    "https://www.einstar.com/products/einscan-rigil-lite"
+    "https://www.revopoint3d.com/products/wireless-tracking-3d-scanner-trackit-sr",
+    "https://www.einstar.com/products/einscan-rigil"
    ],
-   "asked": "Google completes 'best 3d scanner under 5000'; ChatGPT '$2,000-$5,000' (chats 1, 2, 5, 6).",
+   "asked": "ChatGPT tiers '$2,000-$5,000' (chats 1, 2) and the $2,000-$5,000 picks in chats 5 and 6. 'under 5000' is not in today's top 10 Google completions for 'best 3d scanner under'",
    "hunch": false,
    "top3": [
     {
      "product": "Revopoint Trackit SR",
-     "why": "Optical tracker, no markers on the part, 0.025 + 0.04 mm/m, $3,699"
+     "why": "No markers on the part, 0.065 mm at 1 m, $3,699"
     },
     {
-     "product": "EinScan Rigil",
-     "why": "Built-in computing, tri-mode, wireless, $4,699; ChatGPT's $2,000-5,000 pick in chats 5 and 6"
+     "product": "Revopoint MetroY Ultra",
+     "why": "0.055 mm at 1 m for $1,899, but markers needed"
     },
     {
-     "product": "EinScan Rigil Lite",
-     "why": "17 + 17 crossed laser + IR VCSEL, 24 GB on-device, feature-based marker-free laser, $3,099"
+     "product": "EINSTAR EinScan Rigil",
+     "why": "Standalone, 0.10 mm at 1 m, $4,699"
     }
    ],
    "ours": [
     "revopoint-trackit-sr-standard",
-    "https://www.einstar.com/products/einscan-rigil",
-    "https://www.einstar.com/products/einscan-rigil-lite"
+    "revopoint-metroy-ultra-standard",
+    "einstar-einscan-rigil-24gb"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Neither Rigil has a record. The Rigil pages read today print no accuracy figure. The Sermoon X1 ($5,999, 0.02 + 0.04 mm/m, marker-free) is over the line.",
+   "covered_by": "best-3d-scanner-under-5000",
+   "notes": "Weakest price tier on search evidence. Keep it, but don't extend it.",
    "product": {
     "brand": "",
     "name": "",
@@ -1087,19 +1051,67 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-06",
+   "status": "built",
+   "page": "best-3d-scanner-under-5000",
+   "run": "2026-12-06-pf-03",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "people-full-body-under-1000",
+   "ptype": "numbered",
+   "question": "best 3D scanner for scanning a whole person (about 2 m) safely, under $1,000",
+   "axes": {
+    "object_size": "2000",
+    "light": "eye-safe infrared",
+    "price": "1000"
+   },
+   "why": "A standing person is about 2 m, and the scan has to sweep the face, so it needs an eye-safe infrared mode with a large frame. EINSTAR 2's IR field is 1,170 × 1,385 mm and its page says 'Capture full body data in just 60s'. RANGE 3's Class 1 VCSEL covers 687 × 672 mm at 1 m with 'full-body and torso scans at up to 30 fps'.",
+   "sources": [
+    "https://www.einstar.com/products/einstar-2",
+    "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
+   ],
+   "asked": "Google completions 'best 3d scanner for people', 'for body parts', 'for prosthetics', 'for cosplay' (2026-12-08); ChatGPT options 'People and bodies' (chat 1), 'People and faces' (chat 2), 'People and sculptures' (chat 4); chat 6 picked a scanner for 'human body and face'. https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+for+p",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "EINSTAR 2",
+     "why": "Largest eye-safe frame read (IR 1,170 × 1,385 mm), 40 fps IR, full body in 60 s (maker); $899"
+    },
+    {
+     "product": "Revopoint RANGE 3",
+     "why": "Class 1 VCSEL, 687 × 672 mm at 1,000 mm, 20-30 fps, 0.05 + 1 mm/m (about 1.8 mm over 1.7 m); $369, or $332.10 on Amazon"
+    },
+    {
+     "product": "EINSTAR EZ GO",
+     "why": "IR 610 × 660 mm at 800 mm, 6.55 M points/s, runs from a phone; $899"
+    }
+   ],
+   "ours": [
+    "einstar-2",
+    "https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+    "einstar-ez-go"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "This is the first use-case line since the price pages. Use-case ('bestfor') pages drew 3.0 visits a page here, against 0 so far for the price pages published 12-06. The RANGE 3 Pro record ($459) carries the same VCSEL. Pika ($629) has AI body completion from a face scan and body photos, but its store page gives no NIR frame. ChatGPT's own pick, the Otter ($719), publishes no frame or fps. There is no named measured body-scan test; the only body claims are maker claims. Affiliate roundups found in search were not used.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "passed": true,
-    "ours": "revopoint-trackit-sr-standard, https://www.einstar.com/products/einscan-rigil, https://www.einstar.com/products/einscan-rigil-lite",
+    "ours": "einstar-2, https://www.revopoint3d.com/products/range3-wireless-handheld-3d-scanner, einstar-ez-go",
     "demand": 0.0,
     "value": 3.0,
-    "prior": 2.01,
-    "score": 3.015
-   },
-   "status": "built",
-   "run": "2026-12-06-pf-03",
-   "page": "best-3d-scanner-under-5000"
+    "prior": 2.02,
+    "score": 3.03
+   }
   },
   {
    "id": "car-parts-over-1m",
@@ -1107,36 +1119,37 @@
    "question": "best 3D scanner for car parts over 1 m",
    "axes": {
     "object_size": "1000",
-    "accuracy": "at 1-2 m"
+    "accuracy": "error at 2 m"
    },
-   "why": "ChatGPT offers 'Over 1 m' as a size option, and at 1 m the per-metre term dominates the error.",
+   "why": "Above 1 m the per-metre term decides. At 2 m, MetroY Ultra comes to 0.095 mm (2 m cap) and Raptor Pro Max to 0.18 mm (to 4 m).",
    "sources": [
-    "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+    "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
+    "https://store.creality.com/products/creality-raptor-pro-max-3d-scanner"
    ],
-   "asked": "Google completes 'best 3d scanner for automotive parts' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+scanner+for); ChatGPT 'Automotive and large objects'.",
+   "asked": "Google completions 'best 3d scanner for automotive parts' (top 10 for 'best 3d scanner'), 'for car parts', 'for car body panels'",
    "hunch": false,
    "top3": [
     {
      "product": "Creality Raptor Pro Max",
-     "why": "5-4,000 mm, 42 cross lines, 0.10 mm at 1 m"
+     "why": "Rated to 4,000 mm; 0.18 mm at 2 m; 42 cross lines; $1,619"
     },
     {
      "product": "Revopoint MetroY Ultra",
-     "why": "0.055 mm at 1 m, but 2 m maximum volume"
+     "why": "0.095 mm at 2 m, but capped at 2 × 2 × 2 m; $1,899"
     },
     {
-     "product": "Revopoint RANGE 3 Pro",
-     "why": "4 × 4 × 4 m, markerless laser-line mode, $459; 0.23 mm at 1 m"
+     "product": "EINSTAR 2",
+     "why": "IR field 1,170 × 1,385 mm for panels, $899; no accuracy figure published"
     }
    ],
    "ours": [
     "creality-raptor-pro-max",
     "revopoint-metroy-ultra-standard",
-    "revopoint-range-3-pro-3d-scanner"
+    "einstar-2"
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-for-car-parts-over-1m",
-   "notes": "Sermoon S1/P1S ($2,069) are also rated to 4,000 mm at 0.02 + 0.08 mm/m. ChatGPT picks EINSTAR 2/Rockit here.",
+   "notes": "No named measured review of the Raptor Pro Max yet (searched 2026-12-08). Its widest NIR frame cannot track markers (earlier research).",
    "product": {
     "brand": "",
     "name": "",
@@ -1157,13 +1170,13 @@
    "axes": {
     "accuracy": "0.10 at 1 m"
    },
-   "why": "0.10 mm at 1 m is where the Creality 0.02 + 0.08 mm/m family sits. Revopoint's Metro line (0.055-0.06 mm), the S1 and the POP 4 (0.08 mm) fall below it.",
+   "why": "At 0.02 + 0.08 mm/m the Raptor Pro family lands exactly at 0.10 mm. Only formulas at or below 0.04-0.06 mm/m stay under it: MetroY Ultra 0.055, MetroX Pro and MetroY 0.06, Trackit SR 0.065, S1 and POP 4 0.08.",
    "sources": [
     "https://www.revopoint3d.com/products/metroy-ultra-metrology-solution",
-    "https://us.store.bambulab.com/products/s1"
+    "https://metrology.news/bambu-lab-enters-3d-scanning-market-with-new-s1-handheld-scanner/"
    ],
-   "asked": "Google completes 'best 3d scanner for reverse engineering'; ChatGPT chat 6 worked out error at 300 mm and 1 m.",
-   "hunch": true,
+   "asked": "Google completions 'best 3d scanner for reverse engineering', 'for mechanical parts', 'for metrology'; ChatGPT chat 5: volumetric accuracy matters more for engineering",
+   "hunch": false,
    "top3": [
     {
      "product": "Revopoint MetroY Ultra",
@@ -1171,21 +1184,21 @@
     },
     {
      "product": "Revopoint MetroX Pro",
-     "why": "0.06 mm at 1 m"
+     "why": "0.06 mm at 1 m for $906.74 on Amazon"
     },
     {
-     "product": "Revopoint Trackit SR",
-     "why": "0.065 mm at 1 m, no markers"
+     "product": "Revopoint MetroY",
+     "why": "0.06 mm at 1 m, wireless"
     }
    ],
    "ours": [
     "revopoint-metroy-ultra-standard",
-    "revopoint-metrox-pro-standard",
-    "revopoint-trackit-sr-standard"
+    "https://www.amazon.com/dp/B0G4VB289R",
+    "revopoint-metroy"
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-for-reverse-engineering",
-   "notes": "The 0.1 mm cut is our choice (hunch). Cite ISPRS 2026's MetroX finding next to the Revopoint formulas.",
+   "notes": "Our best-visited page in this cluster (5 visits). Kersten et al. measured the MetroX (non-Pro) as 'low' accuracy, which researchers should state next to the maker formula.",
    "product": {
     "brand": "",
     "name": "",
@@ -1196,7 +1209,7 @@
    },
    "first_seen": "2026-12-06",
    "gate": {
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-3d-scanner-for-reverse-engineering"
@@ -1205,38 +1218,39 @@
   {
    "id": "objects-under-2cm",
    "ptype": "numbered",
-   "question": "best 3D scanner for objects under 2 cm",
+   "question": "best 3D scanner for objects under 2 cm, like miniatures",
    "axes": {
     "object_size": "20"
    },
-   "why": "ChatGPT's 'Under 2 cm' option. Blue-laser units reach 5 mm (S1, Sermoon P1S) and the POP 4 10 mm, while most infrared units stop at 20 mm.",
+   "why": "Infrared-only units stop at 20 mm (Otter Lite 20-2,000 mm). Small-format blue light reaches 10 mm: the Seal (0.01 mm, 100 × 75 mm frame) and the MINI 2 (10 × 10 × 10 mm).",
    "sources": [
-    "https://us.store.bambulab.com/products/s1"
+    "https://store.3dmakerpro.com/products/seal",
+    "https://store.creality.com/products/otter-lite-3d-scanner"
    ],
-   "asked": "Google completes 'best 3d scanner for small parts' and 'for miniatures'; ChatGPT chat 4 'Under 2 cm'.",
+   "asked": "Google completions 'best 3d scanner for miniatures', 'for small parts'; ChatGPT 'Under 2 cm' (chat 4), 'Smaller than a golf ball' (chat 3)",
    "hunch": false,
    "top3": [
     {
      "product": "3DMakerpro Seal",
-     "why": "0.01 mm (maker), 10-300 mm, $419"
-    },
-    {
-     "product": "3DMakerpro Seal Lite",
-     "why": "0.02 mm, 10-300 mm, $215"
+     "why": "0.01 mm, 10-300 mm; 3DPI measured a 15 × 20 × 25 mm cuboid within 0.02 mm on X/Z; $404 through our link"
     },
     {
      "product": "Revopoint MINI 2",
-     "why": "10 mm minimum, 0.05 mm single-frame accuracy, $829"
+     "why": "0.05 mm accuracy / 0.02 mm precision, down to 10 mm; $829"
+    },
+    {
+     "product": "3DMakerpro Seal Lite",
+     "why": "0.02 mm, 10-300 mm; $200 through our link"
     }
    ],
    "ours": [
     "3dmakerpro-seal-3d-scanner",
-    "3dmakerpro-seal-lite-3d-scanner",
-    "revopoint-mini-2-3d-scanner"
+    "revopoint-mini-2-3d-scanner",
+    "3dmakerpro-seal-lite-3d-scanner"
    ],
    "ours_rank": 1,
    "covered_by": "best-3d-scanner-for-small-objects",
-   "notes": "Seal prices are sale prices until Dec 14.",
+   "notes": "The small-objects page drew 4 visits. 'Miniatures' is a new completion and worth naming in its title. 3DPI's Seal test needed markers on symmetrical parts.",
    "product": {
     "brand": "",
     "name": "",
@@ -1247,7 +1261,7 @@
    },
    "first_seen": "2026-12-06",
    "gate": {
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-3d-scanner-for-small-objects"
@@ -1260,11 +1274,11 @@
    "axes": {
     "markers": "marker-free laser"
    },
-   "why": "Marker-free laser now starts at $459: 'RANGE 3 Pro enables markerless scanning in laser line mode'. Every claim carries a condition, and only optical tracking drops markers by design.",
+   "why": "Marker-free laser is claimed from $459 (RANGE 3 Pro), always with conditions. Optical tracking (Trackit SR) removes markers by design.",
    "sources": [
     "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
    ],
-   "asked": "Google completes '3d scanner without markers', 'without dots', 'without stickers' and 'doesn't need dots'.",
+   "asked": "Google completions '3d scanner without markers', 'without dots', 'without stickers'",
    "hunch": false,
    "top3": [
     {
@@ -1272,22 +1286,22 @@
      "why": "External tracker, no markers on the part, 0.065 mm at 1 m"
     },
     {
-     "product": "Revopoint RANGE 3 Pro",
-     "why": "Markerless laser-line mode with feature and color tracking, $459"
+     "product": "EINSTAR Rockit",
+     "why": "Feature-aligned laser; recommends 64 GB of RAM for markerless; $1,519"
     },
     {
-     "product": "EINSTAR EZ GO",
-     "why": "Feature/hybrid laser alignment on suitable objects, runs from a phone, $899"
+     "product": "Revopoint RANGE 3 Pro",
+     "why": "Markerless in laser line mode at $459"
     }
    ],
    "ours": [
     "revopoint-trackit-sr-standard",
-    "revopoint-range-3-pro-3d-scanner",
-    "einstar-ez-go"
+    "einstar-rockit",
+    "revopoint-range-3-pro-3d-scanner"
    ],
    "ours_rank": 1,
    "covered_by": "3d-scanner-that-scans-without-marker-dots",
-   "notes": "Check that the page carries the RANGE 3 Pro claim. Also new: Rigil Lite and Sermoon X1 claim marker-free laser, and the Sermoon S1 claims marker-free via 4-lens stereo.",
+   "notes": "Pika markerless measured at about 30 fps over USB only (3DPrinting.com).",
    "product": {
     "brand": "",
     "name": "",
@@ -1308,35 +1322,34 @@
    "axes": {
     "surface": "dull metal and black plastic"
    },
-   "why": "A named reviewer found a blue laser reads dull metal and black plastic without spray but struggles on shiny sections. Makers still ask for spray on specular surfaces.",
+   "why": "A blue laser handles dull metal and black plastic in named reviews, but specular surfaces still need spray ('Please use scanning spray when scanning transparent or specular surfaces').",
    "sources": [
-    "https://www.cgmagonline.com/review/hardware/creality-raptor-pro-3d-scanner",
     "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner"
    ],
-   "asked": "Google completes '3d scanner without spray', 'best 3d scanner for black objects' and '3d scanning black plastic' (https://suggestqueries.google.com/complete/search?client=firefox&q=3d+scanner+for+black).",
+   "asked": "Google completions '3d scanner without spray', 'best 3d scanner for black objects'",
    "hunch": false,
    "top3": [
     {
+     "product": "Creality CR-Scan Raptor",
+     "why": "CNC Kitchen scanned machined aluminium without spray"
+    },
+    {
      "product": "Creality Raptor Pro",
-     "why": "CG Magazine: 'reads dull metal and black plastic without spray'; 22-line mode loses accuracy on metallic parts unsprayed"
+     "why": "22 cross lines; CG Magazine notes reduced accuracy on metal without spray"
     },
     {
-     "product": "Revopoint INSPIRE 2",
-     "why": "Maker: an 11-line infrared laser mode for black and matte-metal parts, $549 (pre-order)"
-    },
-    {
-     "product": "Creality Sermoon S1",
-     "why": "Maker: Sermoon page 'Spray-free for Black or Metal Surfaces', 1 + 7 + 34 blue laser, $2,069"
+     "product": "Revopoint MetroX Pro",
+     "why": "Blue cross-line laser, 0.06 mm at 1 m"
     }
    ],
    "ours": [
+    "creality-cr-scan-raptor",
     "creality-raptor-pro",
-    "revopoint-inspire-2-3d-scanner",
-    "https://store.creality.com/products/creality-sermoon-s1-3d-scanner"
+    "revopoint-metrox-pro-standard"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Only the Raptor Pro has a named test. The spray-free quote was read on the Sermoon X1 page ($5,999), so check that the S1 page carries it. Look for named tests of the Ferret Pro (its store claims non-reflective black/metal) and the RANGE 3 Pro. Separate dull from shiny in the answer.",
+   "covered_by": "3d-scanner-black-shiny-metal-without-spray",
+   "notes": "The top three are carried over from the 12-06 research, not re-read today.",
    "product": {
     "brand": "",
     "name": "",
@@ -1345,19 +1358,10 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "creality-raptor-pro, revopoint-inspire-2-3d-scanner, https://store.creality.com/products/creality-sermoon-s1-3d-scanner",
-    "demand": 0.0,
-    "value": 3.0,
-    "prior": 1.49,
-    "score": 2.235
-   },
    "status": "built",
+   "page": "3d-scanner-black-shiny-metal-without-spray",
    "run": "2026-12-06-pf-03",
-   "page": "3d-scanner-black-shiny-metal-without-spray"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "no-pc",
@@ -1366,35 +1370,34 @@
    "axes": {
     "computer": "standalone"
    },
-   "why": "A built-in computer that scans, meshes and exports with no PC. Export is the trap: several units still need a PC to get the file off.",
+   "why": "A built-in computer that goes from scan to exported file: MIRACO Pro (flash-drive export), Sermoon P1S, Rigil Lite.",
    "sources": [
-    "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
     "https://www.einstar.com/products/einscan-rigil-lite"
    ],
-   "asked": "Google completes '3d scanner without pc' and 'without laptop'; ChatGPT 'Prefer a standalone scanner' (chats 1-3).",
+   "asked": "Google completions '3d scanner without pc', 'without laptop'; ChatGPT option 'Prefer a standalone scanner' (chats 1-3)",
    "hunch": false,
    "top3": [
     {
-     "product": "Revopoint MIRACO Pro",
-     "why": "32 GB, flash-drive export with no PC, $1,999"
-    },
-    {
      "product": "Creality Sermoon P1S",
-     "why": "Standalone blue laser at 60 fps, onboard processing, $2,069"
+     "why": "Standalone blue laser, $2,069"
     },
     {
-     "product": "EinScan Rigil Lite",
-     "why": "'No PC required. 24GB RAM for a full on-device workflow', $3,099"
+     "product": "Revopoint MIRACO Pro",
+     "why": "On-device fusion and flash-drive export, $1,999"
+    },
+    {
+     "product": "EINSTAR EinScan Rigil Lite",
+     "why": "24 GB on-device workflow with crossed blue laser, $3,099"
     }
    ],
    "ours": [
+    "creality-sermoon-p1s",
     "revopoint-miraco-pro",
-    "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
-    "https://www.einstar.com/products/einscan-rigil-lite"
+    "einstar-einscan-rigil-lite"
    ],
    "ours_rank": 1,
    "covered_by": "3d-scanner-that-works-without-a-computer",
-   "notes": "Check how the P1S and Rigil Lite export without a PC. VEGA refurbished is $999 at einstar.com, but VEGA exports through StarVision on a PC. The Toucan exports through JMStudio, so the product-toucan line was dropped. MIRACO 2 is on Kickstarter only.",
+   "notes": "The 3DMakerpro Toucan ($1,199, no record) says 'Scan, edit & export on one device', but on 12-06 its page said export goes 'to a computer via JMStudio' and showed Pre-order. Recheck before adding it.",
    "product": {
     "brand": "",
     "name": "",
@@ -1415,35 +1418,34 @@
    "axes": {
     "computer": "macOS"
    },
-   "why": "The newest $1,699 scanner, the S1, is Windows + NVIDIA only. Revopoint's 2026 units need an M1 Pro or better on macOS 11+.",
+   "why": "Apple silicon support splits the field: Revopoint and Creality run on M-series Macs, while the Bambu S1 is Windows-only for now.",
    "sources": [
-    "https://us.store.bambulab.com/products/s1",
-    "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+    "https://metrology.news/bambu-lab-enters-3d-scanning-market-with-new-s1-handheld-scanner/"
    ],
-   "asked": "ChatGPT 'What computer will you use?' with Mac / Apple Silicon Mac options (chats 1-4).",
+   "asked": "Google completion 'best 3d scanner for mac'; ChatGPT options for Apple Silicon and Intel Macs",
    "hunch": false,
    "top3": [
     {
-     "product": "Revopoint RANGE 3 Pro",
-     "why": "macOS 11+, Apple GPUs supported, M1 Pro 16 GB minimum, $459"
-    },
-    {
-     "product": "Creality CR-Scan Raptor",
-     "why": "Amazon listing 'for Windows macOS', $879"
+     "product": "Revopoint MetroX Pro",
+     "why": "Runs on Apple silicon (M2 Pro class), 0.06 mm at 1 m"
     },
     {
      "product": "Revopoint POP 4",
-     "why": "macOS 11+, M1 Pro minimum; Intel Macs unsupported, $839"
+     "why": "Runs on macOS 11+ (M1 Pro, 16 GB)"
+    },
+    {
+     "product": "Creality CR-Scan Raptor",
+     "why": "Runs on Apple M1/M2/M3 with 16 GB"
     }
    ],
    "ours": [
-    "revopoint-range-3-pro-3d-scanner",
-    "creality-cr-scan-raptor",
-    "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+    "revopoint-metrox-pro-standard",
+    "revopoint-pop-4-3d-scanner",
+    "creality-cr-scan-raptor"
    ],
    "ours_rank": 1,
    "covered_by": "which-3d-scanner-works-with-a-mac",
-   "notes": "The Sermoon S1 page says 'Windows & macOS support'.",
+   "notes": "Add the S1's 'macOS planned' status (Metrology News, 2026-12-08).",
    "product": {
     "brand": "",
     "name": "",
@@ -1464,34 +1466,34 @@
    "axes": {
     "computer": "phone"
    },
-   "why": "Phone support is per mode: 'Multi-line scanning mode does not support standalone mobile phone operation' on the POP 4. Laser on a phone separates the field.",
+   "why": "Phone support usually leaves out the laser mode (POP 4: multi-line 'does not support standalone mobile phone operation').",
    "sources": [
     "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
    ],
-   "asked": "Google completes 'best 3d scanner for iphone', '3d scanner with iphone' and '3d scanner with phone'.",
+   "asked": "Google completions 'best 3d scanner for iphone', 'for phone', '3d scanner for 3d printing with phone'",
    "hunch": false,
    "top3": [
     {
-     "product": "Creality Pika",
-     "why": "Blue laser at 40 fps on a phone with no bridge, $629"
-    },
-    {
      "product": "EINSTAR EZ GO",
-     "why": "Phone-run crossed blue laser, $899"
+     "why": "Built to run from a phone, crossed blue laser + IR, $899"
     },
     {
-     "product": "3DMakerpro Lynx",
-     "why": "NIR, Android 10+/iOS 15+, $230 sale"
+     "product": "Creality Pika",
+     "why": "Phone NIR at 8-15 fps measured by 3DPrinting.com; the laser needs markers on a phone; $629"
+    },
+    {
+     "product": "Creality CR-Scan Ferret Pro",
+     "why": "Phone-ready with the wireless bridge, $359"
     }
    ],
    "ours": [
-    "creality-pika-3d-scanner",
     "einstar-ez-go",
-    "https://store.3dmakerpro.com/products/lynx"
+    "creality-pika-3d-scanner",
+    "creality-cr-scan-ferret-pro"
    ],
    "ours_rank": 1,
    "covered_by": "3d-scanner-that-works-with-iphone-or-android-phone",
-   "notes": "The Otter ($719 Amazon), ChatGPT's beginner pick, needs a $279 bridge.",
+   "notes": "No named phone test with figures exists for the EZ GO.",
    "product": {
     "brand": "",
     "name": "",
@@ -1510,35 +1512,37 @@
    "ptype": "finder",
    "question": "which 3D scanner works with a Bambu Lab printer",
    "axes": {
-    "software": "one-click import"
+    "software": "one-click import",
+    "computer": "Windows with NVIDIA"
    },
-   "why": "The Bambu S1 imports into Bambu Studio but needs Windows + NVIDIA. Its pre-order now ships around Dec 21.",
+   "why": "Only the Bambu S1 imports into Bambu Studio in one click, and it is Windows + NVIDIA only (recommended RTX 3060, 32 GB) and a pre-order shipping around Dec 21. Other scanners need a closed STL/OBJ/3MF mesh.",
    "sources": [
-    "https://us.store.bambulab.com/products/s1"
+    "https://us.store.bambulab.com/products/s1",
+    "https://metrology.news/bambu-lab-enters-3d-scanning-market-with-new-s1-handheld-scanner/"
    ],
-   "asked": "Google completes 'best 3d scanner for bambu lab' and '3d scanner that works with bambu lab'.",
+   "asked": "Google completions 'best 3d scanner for bambu lab', '3d scanner for bambu 3d printer', 'best 3d scanner for bambu lab printer'",
    "hunch": false,
    "top3": [
     {
      "product": "Bambu Lab S1",
-     "why": "Native import, free tools, $1,699"
+     "why": "One-click Bambu Studio import, free tools, 0.02 + 0.06 mm/m; $1,699"
     },
     {
      "product": "Revopoint MetroX Pro",
-     "why": "0.06 mm at 1 m; closed mesh export"
+     "why": "0.030 mm on a 256 mm bed-size part, watertight export"
     },
     {
-     "product": "Creality CR-Scan Raptor",
-     "why": "Watertight mode, $879"
+     "product": "Creality Raptor Pro",
+     "why": "Watertight mode in Creality Scan, 0.040 mm at 256 mm"
     }
    ],
    "ours": [
     "revopoint-metrox-pro-standard",
-    "creality-cr-scan-raptor"
+    "creality-raptor-pro"
    ],
    "ours_rank": 2,
    "covered_by": "3d-scanner-for-bambu-lab-printer",
-   "notes": "Update the S1 ship date to Dec 21.",
+   "notes": "The S1 cannot be linked. Update the page with the recommended RTX 3060 / 32 GB (the 12-06 page used the 2060 minimum).",
    "product": {
     "brand": "",
     "name": "",
@@ -1559,25 +1563,24 @@
    "axes": {
     "software": "free full toolset"
    },
-   "why": "The S1's 'All tools are free'. Scan-to-CAD elsewhere is a 1-year licence: QUICKSURFACE Lite $486, Revo Design +$389 on the POP 4.",
+   "why": "The S1's tools are free after purchase. Elsewhere scan-to-CAD is a paid add-on (QUICKSURFACE Lite $486 for 1 year at Creality; Revo Design on a 1-year licence).",
    "sources": [
-    "https://us.store.bambulab.com/products/s1",
-    "https://store.creality.com/products/creality-sermoon-s1-3d-scanner"
+    "https://store.creality.com/products/cr-scan-raptor-3d-scanner"
    ],
-   "asked": "Google completes '3d scanner no subscription', '3d scanner that works with solidworks' and 'that works with fusion 360'.",
+   "asked": "Google completion '3d scanner no subscription'",
    "hunch": false,
    "top3": [
     {
      "product": "Bambu Lab S1",
-     "why": "Free tools"
+     "why": "All tools free"
     },
     {
      "product": "3DMakerpro Moose",
-     "why": "Geomagic Wrap Essential $199 sale/$399 (Moose page), sale ends Dec 14"
+     "why": "Free JMStudio, with a lifetime Geomagic Wrap for 3DMakerpro option"
     },
     {
      "product": "Creality CR-Scan Raptor",
-     "why": "Free scan software; QUICKSURFACE optional"
+     "why": "Free Creality Scan; CAD only as a 1-year add-on"
     }
    ],
    "ours": [
@@ -1586,7 +1589,7 @@
    ],
    "ours_rank": 2,
    "covered_by": "3d-scanner-no-software-subscription",
-   "notes": "Answer the SolidWorks/Fusion questions here. Check the Geomagic licence term.",
+   "notes": "The top three are carried over from 12-06; licence prices were not re-read today except QUICKSURFACE.",
    "product": {
     "brand": "",
     "name": "",
@@ -1601,6 +1604,51 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "product-otter",
+   "ptype": "product",
+   "question": "is a $719 four-lens infrared color scanner the right first 3D scanner",
+   "axes": {
+    "price": "1000",
+    "light": "eye-safe infrared"
+   },
+   "why": "ChatGPT picks this scanner for beginners, hobbyists, household objects and the human body in 5 of 6 chats, at $500-700. It is $719 at Creality's store today, compare-at $899, shipping Dec 8-10, and we have no record for it.",
+   "sources": [
+    "https://store.creality.com/products/cr-scan-otter-3d-scanner"
+   ],
+   "asked": "ChatGPT picks in chats 1, 3, 4, 5, 6 (casual hobby, figurines, household objects, human body); Google completion 'best 3d scanner for beginners'",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Creality CR-Scan Otter",
+     "why": "Up to 0.02 mm (maker), 10-2,000 mm, 24-bit colour, $719"
+    }
+   ],
+   "ours": [
+    "https://store.creality.com/products/cr-scan-otter-3d-scanner"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Hunch: there is no sourced figure that places it top three on one of our lines. Its store page lists no frame size, fps, light type or volumetric figure, so those need the Creality wiki. No named measured review was found. Product pages drew 0.47 visits a page here, so build it only if the spec can be sourced. Amazon sells it at the same $719 (B0DPNXFL9S).",
+   "product": {
+    "brand": "Creality",
+    "name": "CR-Scan Otter 3D Scanner",
+    "url": "https://store.creality.com/products/cr-scan-otter-3d-scanner",
+    "variant": "Otter",
+    "price": "$719",
+    "program": "cj:creality"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://store.creality.com/products/cr-scan-otter-3d-scanner",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.46,
+    "score": 0.966
+   }
+  },
+  {
    "id": "product-pop-4",
    "ptype": "product",
    "question": "is an $839 scanner with 30 blue laser lines accurate enough for reverse engineering",
@@ -1608,24 +1656,24 @@
     "price": "1000",
     "accuracy": "0.08 at 1 m"
    },
-   "why": "It places second under $1,000 with 0.03 + 0.05 mm/m (0.08 mm at 1 m) and 30 blue cross lines.",
+   "why": "It is the cheapest blue cross-line laser with a per-metre term (0.03 + 0.05 mm/m). It now places second under $1,000 behind the Amazon-priced MetroX Pro.",
    "sources": [
     "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
    ],
-   "asked": "Template 'best 3D scanners' pages pick the POP 4 repeatedly (search result summary); our under-$1,000 line ranks it.",
-   "hunch": true,
+   "asked": "Google completion 'best 3d scanner under 1000'; theprinterreview 'Best 3D Scanners Under $1,000 (2026): Raptor, POP 4, Einstar 2'",
+   "hunch": false,
    "top3": [
     {
      "product": "Revopoint POP 4",
-     "why": "0.08 mm at 1 m, 10 mm to 2 m, $839"
+     "why": "0.08 mm at 1 m, $839"
     }
    ],
    "ours": [
-    "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner"
+    "revopoint-pop-4-3d-scanner"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Laser mode not on phone; iOS coming soon; macOS M1 Pro minimum.",
+   "covered_by": "revopoint-pop-4-3d-scanner",
+   "notes": "Already built. Price unchanged at $839 today; compare-at max $1,518.",
    "product": {
     "brand": "Revopoint",
     "name": "POP 4",
@@ -1634,19 +1682,10 @@
     "price": "$839",
     "program": "awin:revopoint"
    },
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
-    "demand": null,
-    "value": 3.0,
-    "prior": 0.46,
-    "score": 0.966
-   },
    "status": "built",
+   "page": "revopoint-pop-4-3d-scanner",
    "run": "2026-12-06-pf-04",
-   "page": "revopoint-pop-4-3d-scanner"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "product-sermoon-p1s",
@@ -1656,93 +1695,36 @@
     "computer": "standalone",
     "price": "3000"
    },
-   "why": "The cheapest standalone blue laser read today: 0.02 + 0.08 mm/m, 5-4,000 mm, 60 fps standalone.",
+   "why": "It is the cheapest standalone blue cross-line laser. Marker-free laser works only on a USB-connected PC.",
    "sources": [
     "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
    ],
-   "asked": "Google '3d scanner without laptop'; ChatGPT standalone preference (chats 1-3).",
+   "asked": "ChatGPT chats 3, 6 name the Sermoon P1 as the standalone $2,000-5,000 pick; Google completion '3d scanner without laptop'",
    "hunch": false,
    "top3": [
     {
      "product": "Creality Sermoon P1S",
-     "why": "Places 2nd in no-pc and 3rd under $3,000"
+     "why": "Standalone, 0.02 + 0.08 mm/m, 5-4,000 mm"
     }
    ],
    "ours": [
-    "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner"
+    "creality-sermoon-p1s"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Marker-free asterisk; check export path.",
+   "covered_by": "creality-sermoon-p1s",
+   "notes": "Already built. Price $2,069 from the 12-07 read; Amazon has the older P1 at $2,804 (B0GHYPB5RD).",
    "product": {
     "brand": "Creality",
-    "name": "Sermoon P1S All-in-One 3D Scanner",
+    "name": "Sermoon P1S",
     "url": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
-    "variant": "Default",
+    "variant": "Standard",
     "price": "$2,069",
     "program": "cj:creality"
    },
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "https://store.creality.com/products/creality-sermoon-p1s-all-in-one-3d-scanner",
-    "demand": null,
-    "value": 3.0,
-    "prior": 0.46,
-    "score": 1.38
-   },
    "status": "built",
+   "page": "creality-sermoon-p1s",
    "run": "2026-12-06-pf-03",
-   "page": "creality-sermoon-p1s"
-  },
-  {
-   "id": "product-rigil-lite",
-   "ptype": "product",
-   "question": "is a $3,099 standalone laser scanner worth it over a $4,699 one",
-   "axes": {
-    "computer": "standalone",
-    "price": "5000"
-   },
-   "why": "It places 3rd under $5,000 and 3rd in no-pc: 17 + 17 crossed laser, 24 GB on-device, feature-based marker-free laser.",
-   "sources": [
-    "https://www.einstar.com/products/einscan-rigil-lite"
-   ],
-   "asked": "ChatGPT chats 5 and 6 name the Rigil in the $2,000-5,000 tier.",
-   "hunch": true,
-   "top3": [
-    {
-     "product": "EinScan Rigil Lite",
-     "why": "$3,099 vs Rigil $4,699"
-    }
-   ],
-   "ours": [
-    "https://www.einstar.com/products/einscan-rigil-lite"
-   ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "No accuracy figure on page.",
-   "product": {
-    "brand": "SHINING 3D / EINSTAR",
-    "name": "EinScan Rigil Lite",
-    "url": "https://www.einstar.com/products/einscan-rigil-lite",
-    "variant": "Default",
-    "price": "$3,099",
-    "program": "awin:einstar"
-   },
-   "first_seen": "2026-12-06",
-   "gate": {
-    "date": "2026-12-06",
-    "passed": true,
-    "ours": "https://www.einstar.com/products/einscan-rigil-lite",
-    "demand": null,
-    "value": 0.5,
-    "prior": 0.46,
-    "score": 0.161
-   },
-   "status": "failed:gates",
-   "run": "2026-12-06-pf-04",
-   "reason": "product einstar-einscan-rigil-lite already exists"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "mole-vs-revopoint",
@@ -1794,96 +1776,81 @@
  ],
  "news": [
   {
-   "date": "2026-12-06",
-   "what": "Bambu S1 US store: pre-order 'ETD: Ship around December 21, 2026' at $1,699",
+   "date": "2026-12-08",
+   "what": "Metrology News publishes Bambu S1 specs: infrared mode 0.06 mm single-frame and 0.06 + 0.1 mm/m volumetric; recommended PC is an i7 13th gen or Ryzen 9, 32 GB of RAM and an RTX 3060; Bambu Scan is Windows-only with macOS planned.",
+   "source": "https://metrology.news/bambu-lab-enters-3d-scanning-market-with-new-s1-handheld-scanner/",
+   "effect": "computer axis; for-bambu-printer and mac lines (recommended GPU is higher than the 2060 minimum the pages used)"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Bambu S1 still a pre-order at $1,699 on the US store, 'ETD: Ship around December 21, 2026'. Not found on Amazon.",
    "source": "https://us.store.bambulab.com/products/s1",
-   "effect": "under-2000, for-bambu-printer, no-subscription"
+   "effect": "under-2000 and for-bambu-printer lines: still not shippable or linkable"
   },
   {
-   "date": "2026-12-06",
-   "what": "MetroX Pro $967.20 on Amazon (store $1,209)",
-   "source": "https://www.amazon.com/dp/B0G4VB289R",
-   "effect": "under-1000: a 0.06 mm-at-1 m formula under $1,000"
+   "date": "2026-12-08",
+   "what": "Revopoint INSPIRE 2 is $411.75 on Amazon (B0G4LZY823), against $549 as a pre-order at Revopoint.",
+   "source": "https://www.amazon.com/dp/B0G4LZY823",
+   "effect": "under-500 line: INSPIRE 2 now under $500 and first on error at part length (0.15 mm at 1 m vs 0.23 for RANGE 3 Pro)"
   },
   {
-   "date": "2026-12-06",
-   "what": "ELEGOO M1 Ultra at $1,699, available (early bird $1,599 ended)",
-   "source": "https://us.elegoo.com/products/elegoo-m1-ultra-3d-scanner",
-   "effect": "under-2000 rival, no link"
+   "date": "2026-12-08",
+   "what": "Revopoint MetroX Pro is $906.74 on Amazon (B0G4VB289R), down from $967.20 on 2026-12-06. The $999 MetroX (non-Pro) is listed unavailable at Revopoint.",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "effect": "under-1000 and accuracy-at-1m lines: cheapest 0.06 mm-at-1 m scanner"
   },
   {
-   "date": "2026-12-06",
-   "what": "EinScan Rigil Lite $3,099 and Rigil $4,699 at einstar.com, no record",
-   "source": "https://www.einstar.com/products/einscan-rigil-lite",
-   "effect": "under-5000, no-pc"
+   "date": "2026-12-08",
+   "what": "3DMakerpro Seal Lite is $199 on Amazon (B0FJX8M5J3), against $215 at the store.",
+   "source": "https://www.amazon.com/dp/B0FJX8M5J3",
+   "effect": "under-200 line: the first blue-light scanner under $200"
   },
   {
-   "date": "2026-12-06",
-   "what": "Creality Sermoon S1 $2,069 (compare $2,699) and Sermoon X1 $5,999 (0.02 + 0.04 mm/m, marker-free), no records",
-   "source": "https://store.creality.com/products/creality-sermoon-x1-3d-scanner",
-   "effect": "no-spray, standalone-under-3000, no-markers"
-  },
-  {
-   "date": "2026-12-11",
-   "what": "EINSTAR EZ GO sale ends ('Ends Dec 11'); compare-at $999",
-   "source": "https://www.einstar.com/blogs/news",
-   "effect": "under-1000 (still under at $999)"
-  },
-  {
-   "date": "2026-12-14",
-   "what": "3DMakerpro Black Friday ends 10:00 UTC; Moose regular $699, Moose Lite $399",
-   "source": "https://store.3dmakerpro.com/products/moose",
-   "effect": "under-200, under-300, under-500"
-  },
-  {
-   "date": "2026-11-18",
-   "what": "Revopoint MIRACO 2 on Kickstarter from $1,425 super early bird (34 cross blue lines, standalone)",
-   "source": "https://www.revopoint3d.com/blogs/news/revopoint-launches-miraco-2-on-kickstarter-scan-in-one-create-with-agents",
-   "effect": "no-pc, under-1500 once retail"
+   "date": "2026-12-08",
+   "what": "Revopoint RANGE 3 (VCSEL only) is $369 at the store and $332.10 on Amazon (B0HKFN5LGG); its page claims 'full-body and torso scans at up to 30 fps' with a Class 1 projector.",
+   "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner",
+   "effect": "new people-full-body-under-1000 line"
   }
  ],
  "pages_to_fix": [
   {
-   "page": "best-3d-scanner-under-200",
-   "why": "Both picks are sale prices ending Dec 14; re-read then."
+   "page": "best-3d-scanner-under-500-error-at-part-length",
+   "why": "The 12-06 map put the INSPIRE 2 above $500 ($549 pre-order). On Amazon it is $411.75 today and beats the RANGE 3 Pro on error at 1 m (0.15 vs 0.23 mm). Re-rank once the Amazon ship date is confirmed (the listing was unreadable today)."
   },
   {
-   "page": "best-3d-scanner-under-500-error-at-part-length",
-   "why": "Moose/Seal $419 revert to $699 after Dec 14."
+   "page": "best-3d-scanner-under-200",
+   "why": "The Seal Lite is $199 on Amazon, so it now qualifies. Every pick rests on the 3DMakerpro sale ending Dec 14 10:00 UTC (Fox compare-at $249, the same as Amazon's price today); recheck that day."
+  },
+  {
+   "page": "best-3d-scanner-under-300",
+   "why": "Moose Lite $239, Lynx $230 and Seal Lite $215 are sale prices ending Dec 14 (regular $399, $459 and $359). After that the page may have no 3DMakerpro pick under $300."
   },
   {
    "page": "best-3d-scanner-under-1000",
-   "why": "Check it includes MetroX Pro at $967.20 (Amazon) and POP 4 ($839, 0.08 mm at 1 m)."
+   "why": "MetroX Pro Amazon price moved to $906.74 (from $967.20). The $999 MetroX (non-Pro) is unavailable at Revopoint, so it can't be listed as a store option."
   },
   {
-   "page": "best-3d-scanner-under-2000",
-   "why": "S1 now ships ~Dec 21; M1 Ultra $1,699 available."
-  },
-  {
-   "page": "3d-scanner-that-scans-without-marker-dots",
-   "why": "Add RANGE 3 Pro's markerless laser-line claim at $459."
-  },
-  {
-   "page": "fastest-3d-scanner-for-a-big-car-part",
-   "why": "Speed is not a figure any guide, suggestion or ChatGPT choice ranks on; automotive demand fits car-parts-over-1m."
+   "page": "3d-scanner-for-bambu-lab-printer",
+   "why": "Uses the S1's minimum RTX 2060 6 GB. Bambu's recommended PC (RTX 3060, 32 GB, i7 13th gen) is now published, and S1 infrared accuracy is 0.06 + 0.1 mm/m."
   }
  ],
  "unsourced": [
-  "Independent S1 measurements: 3druck.com roundup returned 403",
-  "Tom's Hardware and All3DP guides: 403 or truncated",
-  "MIRACO 2 MSRP and ship date from Revopoint",
-  "Rigil Lite/Rigil and RaptorX accuracy figures",
-  "Sermoon P1 price (page showed none)",
-  "Moose Lite specs",
-  "ELEGOO M1 Ultra volumetric figure from its own page",
-  "ISPRS 2026 numeric deviations (abstract only)"
+  "Amazon ship date, stock and seller for INSPIRE 2 (B0G4LZY823) and MetroX Pro (B0G4VB289R): the /dp/ pages returned 503 directly and an interstitial through r.jina.ai on 2026-12-08; amzcheck gives price only.",
+  "Creality Otter single-capture area, frame rate, light type and volumetric accuracy: the store page lists only 'Up to 0.02mm' and 10-2,000 mm. The Creality wiki was not read.",
+  "Creality Pika NIR field of view and today's store price: the store page via proxy showed neither (Amazon $629.10 read instead).",
+  "EINSTAR 2 accuracy figure: its product page gives none.",
+  "Named measured reviews of the Raptor Pro Max, EINSTAR EZ GO, Bambu S1, RANGE 3 and Otter: searched 2026-12-08 and found none. Makers101 and 3DPrinting.com say the EZ GO is untested.",
+  "Tom's Hardware and All3DP best-3D-scanner guides: both returned 403, directly and through r.jina.ai.",
+  "A named measured body-scanning test for any eye-safe scanner under $1,000: search returned only affiliate roundups.",
+  "Whether the 3DMakerpro Toucan ($1,199) ships now and whether it exports without a PC: its .js says available, while the 12-06 page read said Pre-order and export via JMStudio to a computer.",
+  "EinScan Rigil Lite accuracy figure and a measured review: none found, so its product line from 12-06 (failed gates) is left out."
  ],
  "_meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "turns": 63,
-  "cost_usd_list": 2.7878463000000004
+  "turns": 55,
+  "cost_usd_list": 2.453849300000001
  },
- "built": "2026-12-06",
+ "built": "2026-12-08",
  "name": "3D scanners"
 }

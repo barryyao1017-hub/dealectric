@@ -1,0 +1,1042 @@
+{
+ "cluster": "wireless-charger",
+ "summary": "Shoppers start with their phone, because the phone sets the wireless ceiling (15 W, 20 W, 22.5 W or 25 W). Next they choose the standard (Qi2 at 15 W or Qi2.2/MagSafe at 25 W), a budget tier, where the charger goes (pad, stand, travel, car) and how many devices it charges. Reviewers time 25 W chargers at about 28-33 min from 0 to 50% against about 45 min at 15 W, and searches now ask for chargers with cooling fans. In the last 60 days the iPhone Duo launched (Oct 23) as another 25 W phone, Anker released the MagStand 25 W 3-in-1, AAWireless released a $50 fan-cooled 25 W car charger, and our ESR 15 W pad went up to $24.99 at ESR's store.",
+ "axes": [
+  {
+   "id": "phone_watts",
+   "label": "How many watts my phone can take wirelessly",
+   "kind": "fit",
+   "unit": "W",
+   "rank": 1,
+   "why": "ChatGPT asked which phone the shopper has in 6 of 6 chats. Search suggestions are mostly phone names (iPhone 17, 18 Pro, 18 Pro Max, Duo, S26 Ultra, Pixel 11 Pro). Apple's support page sets a different ceiling for each model.",
+   "sources": [
+    "https://support.apple.com/en-us/105047",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+wireless+charger",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+magsafe+charger"
+   ],
+   "breakpoints": [
+    {
+     "value": "12",
+     "why": "iPhone 12 mini and 13 mini top out at 12 W (needs at least 9V/2.03A)",
+     "source": "https://support.apple.com/en-us/105047"
+    },
+    {
+     "value": "15",
+     "why": "iPhone 17e and iPhone 15 and earlier stop at 15 W (20 W adapter). The Galaxy S26 also stops at 15 W",
+     "source": "https://support.apple.com/en-us/105047"
+    },
+    {
+     "value": "20",
+     "why": "iPhone Air peaks at 20 W. Galaxy S26+ is rated 20 W",
+     "source": "https://9to5google.com/2026/02/25/samsung-galaxy-s26-charging-speeds-qi2/"
+    },
+    {
+     "value": "22.5",
+     "why": "iPhone 16 and 16 Pro peak at 22.5 W even on a 25 W charger",
+     "source": "https://support.apple.com/en-us/105047"
+    },
+    {
+     "value": "25",
+     "why": "Up to 25 W: iPhone 18 Pro/Pro Max, 17/17 Pro/Pro Max, 16 Plus and 16 Pro Max (Apple); iPhone Duo (MacRumors); Galaxy S26 Ultra, which needs a magnetic case (9to5Google); all Pixel 11 models (9to5Google)",
+     "source": "https://support.apple.com/en-us/105047"
+    }
+   ]
+  },
+  {
+   "id": "watts",
+   "label": "Charger standard and top wireless speed",
+   "kind": "number",
+   "unit": "W",
+   "rank": 2,
+   "why": "ChatGPT split its picks by 7.5 W, 15 W and 25 W in 6 of 6 chats. Macworld's guide sorts every pick into 25W/15W, 15W or 7.5W and says uncertified 'MagSafe-compatible' chargers usually run at 7.5 W.",
+   "sources": [
+    "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "7.5",
+     "why": "Uncertified magnetic 'MagSafe-compatible' chargers usually run at 7.5 W (Macworld)",
+     "source": "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+    },
+    {
+     "value": "15",
+     "why": "Qi2 and original MagSafe. Macworld says all 15 W chargers are 'evenly matched' at about 45-50 min from 0 to 50%",
+     "source": "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+    },
+    {
+     "value": "25",
+     "why": "Qi2.2 (Qi2 25W) or the new MagSafe Charger. It only matters for the phones listed at 25 W above",
+     "source": "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "What it costs",
+   "kind": "price",
+   "unit": "$",
+   "rank": 3,
+   "why": "ChatGPT asked for a budget in 5 of 6 chats (under $25, $30, $35, $50, $60, $100) and said it 'wouldn't spend $100 or more unless you need multi-device charging'. Engadget prices its 25 W 2-in-1 pick at $60 and its 3-in-1 pick at $140.",
+   "sources": [
+    "https://www.engadget.com/best-wireless-charger-140036359.html",
+    "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "35",
+     "why": "Lowest price where 25 W appears: Apple's MagSafe Charger 1 m is $30.99 on Amazon ($39 at Apple). Everything under it is 15 W or less",
+     "source": "https://www.amazon.com/dp/B0FQFKMMYB"
+    },
+    {
+     "value": "60",
+     "why": "Price of a 25 W 2-in-1 with a 45 W adapter included (Engadget's pick at $60; Belkin lists it at $59.99)",
+     "source": "https://www.engadget.com/best-wireless-charger-140036359.html"
+    },
+    {
+     "value": "100",
+     "why": "25 W 3-in-1 stations start just under $100 (ESR CryoBoost $99.99, Anker MagStand $95.79). ChatGPT's spending line is also $100",
+     "source": "https://www.esrgear.com/products/3-in-1-25w-qi2-2-wireless-charging-station-us-plug-black"
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "label": "Where it goes: pad, stand, travel fold or car mount",
+   "kind": "fit",
+   "unit": "",
+   "rank": 4,
+   "why": "ChatGPT asked 'Where will you use it?' (desk, bedside, travel, car) in 4 of 6 chats. Wirecutter publishes a separate guide for car mounts, and Macworld groups its picks by form.",
+   "sources": [
+    "https://www.macworld.com/article/668980/best-magsafe-chargers.html",
+    "https://www.nytimes.com/wirecutter/reviews/best-qi-wireless-charger-for-iphone-and-android-phones/"
+   ],
+   "breakpoints": [
+    {
+     "value": "car",
+     "why": "A car mount needs a 12 V adapter big enough for 25 W. Built-in USB ports often fall short (ESR includes a 58 W adapter with its OmniLock)",
+     "source": "https://www.esrgear.com/products/black-omnilock-magnetic-qi2-25w-air-vent-car-mount-charger"
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "label": "How many devices it charges at once (phone only, 2-in-1, 3-in-1)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 5,
+   "why": "ChatGPT asked about charging iPhone + AirPods + Watch in 3 of 6 chats. Wirecutter and Engadget give multi-device stations separate picks.",
+   "sources": [
+    "https://www.engadget.com/best-wireless-charger-140036359.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "3-in-1",
+     "why": "A 3-in-1 draws 25 + 5 + 5 W. Every 25 W station read today includes a 45-65 W adapter (Macworld: ESR 50 W, Anker Prime 65 W)",
+     "source": "https://www.macworld.com/article/2927742/esr-cryoboost-3-in-1-magnetic-25w-charging-station-qi2-2-review.html"
+    }
+   ]
+  },
+  {
+   "id": "cooling",
+   "label": "Has a cooling fan or thermoelectric cooler",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "Search suggestions include 'with cooling fan', 'with active cooling', 'with fan' and 'with cooling'. Macworld says heat 'can trigger the iPhone into dialling back the power'. 9to5Google (Schoon) found 25 W lasts only a few minutes before a warm phone drops to 15 W or less.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+wireless+charger+with",
+    "https://9to5google.com/2025/11/26/qi2-25w-wireless-chargers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "active",
+     "why": "Only fan or TEC models make makers' cooling claims (ESR Cyclone 11.7°F, ESR station 6.5°F). None of these figures was measured independently",
+     "source": "https://www.esrgear.com/products/silver-cyclone-wireless-25w-qi2-charging-pad-stand-cryoboost-cyclone"
+    }
+   ]
+  },
+  {
+   "id": "adapter",
+   "label": "Wall or car adapter needed for full speed, and whether it is in the box",
+   "kind": "number",
+   "unit": "W",
+   "rank": 7,
+   "why": "ChatGPT split picks by 'included 45W' versus 'sold separately'. Apple, ESR and UGREEN each set a different input minimum for 25 W.",
+   "sources": [
+    "https://support.apple.com/en-us/105047",
+    "https://r.jina.ai/https://www.apple.com/iphone/compare/?modelList=iphone-18-pro,iphone-17,iphone-17e"
+   ],
+   "breakpoints": [
+    {
+     "value": "20",
+     "why": "Minimum adapter for the 15 W tier on Apple's MagSafe Charger",
+     "source": "https://support.apple.com/en-us/105047"
+    },
+    {
+     "value": "30",
+     "why": "Minimum adapter for 25 W on Apple's MagSafe Charger (iPhone 17: 50% in 30 min with 30 W)",
+     "source": "https://support.apple.com/en-us/105047"
+    },
+    {
+     "value": "35",
+     "why": "Apple's 50% in 30 min claim for the iPhone 18 Pro needs a 35 W adapter. ESR Cyclone needs at least 35 W of input for 25 W",
+     "source": "https://r.jina.ai/https://www.apple.com/iphone/compare/?modelList=iphone-18-pro,iphone-17,iphone-17e"
+    },
+    {
+     "value": "45",
+     "why": "UGREEN MagFlow Pro pad and Samsung's Magnet Wireless Charger need 45 W for top speed",
+     "source": "https://www.notebookcheck.net/Official-Samsung-launches-new-25W-magnetic-charger-with-the-Galaxy-S26-series.1234771.0.html"
+    }
+   ]
+  },
+  {
+   "id": "charge_time",
+   "label": "Minutes from 0 to 50% (measured)",
+   "kind": "number",
+   "unit": "min",
+   "rank": 8,
+   "why": "ChatGPT quoted 0-50% times. Macworld times every charger it reviews on an iPhone 16 Pro.",
+   "sources": [
+    "https://www.macworld.com/article/2996349/anker-prime-3-in-1-maggo-25w-wireless-charging-station-review.html"
+   ],
+   "breakpoints": [
+    {
+     "value": "30",
+     "why": "Macworld's 25 W chargers average 30-33 min (Anker Prime dock 28). 15 W chargers take about 45 min",
+     "source": "https://www.macworld.com/article/2996349/anker-prime-3-in-1-maggo-25w-wireless-charging-station-review.html"
+    }
+   ]
+  }
+ ],
+ "rules": "Speed is set by the phone first. Apple lists 25 W only for the iPhone 18 Pro/Pro Max, 17/17 Pro/Pro Max, 16 Plus and 16 Pro Max. The iPhone 16 and 16 Pro peak at 22.5 W and the Air at 20 W. The 17e and iPhone 15 and earlier stay at 15 W. The Galaxy S26 is 15/20/25 W (base/Plus/Ultra) and only through a magnetic case. Use Apple's support page 105047 and the makers' per-phone tables, never a charger's '25W' headline. 'Qi2' alone means 15 W; 25 W needs Qi2.2 (Qi2 25W) or the new MagSafe Charger. Uncertified 'MagSafe-compatible' chargers usually run at 7.5 W. Adapter minimums differ by charger (Apple 30 W; ESR Cyclone 35 W; UGREEN MagFlow Pro and Samsung 45 W). Apple's 50%-in-30-min claim for the iPhone 18 Pro needs 35 W. Price a page with the adapter included. Makers' cooling figures cannot be compared: ESR gives an average drop that differs by colour (6.5 vs 7.2°F), its Cyclone gives 11.7°F, and Anker gives an absolute ceiling. Only Macworld's timed 0-50% runs on an iPhone 16 Pro count as measured speed. 9to5Google found 25 W fades within minutes when the phone is warm.",
+ "field": [
+  {
+   "product": "Apple MagSafe Charger (1 m, 25 W)",
+   "brand": "Apple",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FQFKMMYB",
+   "price": "$30.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "adapter": "30 W, not included",
+    "price": "$39 at apple.com (MGD74LL)",
+    "form": "puck"
+   },
+   "tested_by": [
+    "Macworld: iPhone 16 Pro 0-50% in just over 30 min, https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+   ]
+  },
+  {
+   "product": "Belkin UltraCharge Magnetic Charger Qi2 25W (WIA014)",
+   "brand": "Belkin",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GFWF75Y7",
+   "price": "$39.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "price": "$39.99 at belkin.com",
+    "form": "puck with kickstand"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Belkin UltraCharge 2-in-1 Foldable Qi2 25W (WIZ039)",
+   "brand": "Belkin",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FMBTB5Y7",
+   "price": "$44.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "2-in-1",
+    "adapter": "45 W included (Engadget)",
+    "price": "$59.99 at belkin.com"
+   },
+   "tested_by": [
+    "Macworld: UltraCharge 2-in-1 25W, 0-50% in 33 min, https://www.macworld.com/article/668980/best-magsafe-chargers.html",
+    "Engadget: best 2-in-1 pad, https://www.engadget.com/best-wireless-charger-140036359.html"
+   ]
+  },
+  {
+   "product": "ESR Cyclone 25W Magnetic Charging Pad with CryoBoost",
+   "brand": "ESR",
+   "ours": "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost",
+   "link": "program",
+   "url": "https://www.esrgear.com/products/silver-cyclone-wireless-25w-qi2-charging-pad-stand-cryoboost-cyclone",
+   "price": "$43.99 ($36.08 via our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "cooling": "fan, ESR claims 11.7°F",
+    "adapter": "35 W+, not included",
+    "form": "pad/stand 0-150°"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "UGREEN MagFlow Pro Qi2 25W Magnetic Charger with Cooling (pad)",
+   "brand": "UGREEN",
+   "ours": "ugreen-magflow-pro-qi2-25w-magnetic-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$49.99 ($34.99 with UL75247)",
+   "price_read": "2026-12-07",
+   "figures": {
+    "watts": "25",
+    "cooling": "TEC + fan",
+    "adapter": "45 W, not included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ESR Magnetic Charging Pad 15W",
+   "brand": "ESR",
+   "ours": "esr-qi2-mini-wireless-charger-15w",
+   "link": "program",
+   "url": "https://www.esrgear.com/products/qi2-mini-wireless-charger-black-1-set",
+   "price": "$24.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "15",
+    "form": "puck"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "UGREEN MagFlow 2-in-1 Magnetic Wireless Charger (Qi2 25W)",
+   "brand": "UGREEN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch",
+   "price": "$59.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "2-in-1"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker MagGo Wireless Charger (2-in-1, Stand) A2544",
+   "brand": "Anker",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.anker.com/products/a2544-maggo-qi2-wireless-charger-magsafe-compatible",
+   "price": "$45.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "15",
+    "devices": "2-in-1"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ESR CryoBoost 3-in-1 Magnetic Charging Station (25W, Qi2.2)",
+   "brand": "ESR",
+   "ours": "esr-cryoboost-3-in-1-qi2-2-25w-stand",
+   "link": "program",
+   "url": "https://www.esrgear.com/products/3-in-1-25w-qi2-2-wireless-charging-station-us-plug-black",
+   "price": "$99.99 ($82.00 via our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "cooling": "fan (ESR: 6.5°F avg black, 7.2°F white)",
+    "adapter": "50 W included"
+   },
+   "tested_by": [
+    "Macworld (Jary): iPhone 16 Pro 0-50% in just over 30 min, Editors' Choice, https://www.macworld.com/article/2927742/esr-cryoboost-3-in-1-magnetic-25w-charging-station-qi2-2-review.html"
+   ]
+  },
+  {
+   "product": "UGREEN MagFlow Qi2 25W 3-in-1 Foldable Station",
+   "brand": "UGREEN",
+   "ours": "ugreen-magflow-qi2-25w-3-in-1-foldable-station",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$79.99",
+   "price_read": "2026-12-07",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "adapter": "45 W included",
+    "form": "foldable"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker MagStand Charging Station A1504 (25W Qi2.2, 3-in-1)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HKRZ881X",
+   "price": "$95.79",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "price": "$95.79 at anker.com"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker Prime 3-in-1 Foldable A25N1 (25W)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FHWK3W1S",
+   "price": "$119.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "form": "foldable"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker Prime 3-in-1 Dock Stand A25X7 (25W, AirCool)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.anker.com/products/a25x7-anker-prime-qi2-wireless-charging-station-25w-3-in-1-stand",
+   "price": "$169.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "cooling": "TEC",
+    "adapter": "65 W included",
+    "charge_time": "28"
+   },
+   "tested_by": [
+    "Macworld (Jary): iPhone 16 Pro 50% in 28 min, fastest tested, https://www.macworld.com/article/2996349/anker-prime-3-in-1-maggo-25w-wireless-charging-station-review.html"
+   ]
+  },
+  {
+   "product": "UGREEN MagFlow 3-in-1 Magnetic Wireless Charger (Qi2 25W)",
+   "brand": "UGREEN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.ugreen.com/products/3-in-1-magnetic-charger-25w",
+   "price": "$139.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "adapter": "45 W included (Engadget)"
+   },
+   "tested_by": [
+    "Engadget: best 3-in-1 pad, https://www.engadget.com/best-wireless-charger-140036359.html"
+   ]
+  },
+  {
+   "product": "UGREEN MagFlow Pro Qi2 25W 3-in-1",
+   "brand": "UGREEN",
+   "ours": "ugreen-magflow-pro-qi2-25w-3-in-1-wireless-charger",
+   "link": "program",
+   "url": "https://us.ugreen.com/products/magflow-pro-qi2-25w-3-in-1-wireless-charger",
+   "price": "$125.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "devices": "3-in-1",
+    "cooling": "cooled (Macworld)",
+    "adapter": "45 W"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ESR OmniLock Magnetic Car Charger (25W, CryoBoost)",
+   "brand": "ESR",
+   "ours": "esr-omnilock-qi2-25w-cryoboost-car-charger",
+   "link": "program",
+   "url": "https://www.esrgear.com/products/black-omnilock-magnetic-qi2-25w-air-vent-car-mount-charger",
+   "price": "$62.99 ($51.66 via our link)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "form": "car vent",
+    "cooling": "fan",
+    "adapter": "58 W car adapter included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "UGREEN MagFlow Pro Qi2 25W Car Charger with Cooling",
+   "brand": "UGREEN",
+   "ours": "ugreen-magflow-pro-qi2-25w-car-charger-cooling",
+   "link": "program",
+   "url": "https://us.ugreen.com/",
+   "price": "$49.99",
+   "price_read": "2026-12-07",
+   "figures": {
+    "watts": "25",
+    "form": "car vent",
+    "cooling": "TEC",
+    "adapter": "12 V adapter, not stated as included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Anker Prime Wireless Car Charger A2933 (25W, AirCool)",
+   "brand": "Anker",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.anker.com/products/a2933-anker-prime-25w-qi2-wireless-car-charger",
+   "price": "$67.49",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "form": "car",
+    "cooling": "TEC",
+    "adapter": "45 W dual-port included (Macworld)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AAWireless Charge (Qi2 25W cooled car charger)",
+   "brand": "AAWireless",
+   "ours": "",
+   "link": "none",
+   "url": "https://9to5google.com/2026/11/05/aawireless-charge-qi2/",
+   "price": "$50",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "form": "car vent/dash",
+    "cooling": "fan",
+    "adapter": "12 V adapter included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Belkin UltraCharge Qi2.2 25W Car Vent Mount (WIC014)",
+   "brand": "Belkin",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HPS3YZC1",
+   "price": "$60.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25",
+    "form": "car vent"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Samsung Magnet Wireless Charger EP-P2900",
+   "brand": "Samsung",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.notebookcheck.net/Official-Samsung-launches-new-25W-magnetic-charger-with-the-Galaxy-S26-series.1234771.0.html",
+   "price": "$49.99 (launch price, Notebookcheck)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "watts": "25 on S26 Ultra, 20 S26+, 15 S26",
+    "adapter": "45 W for top speed"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "25w-full-speed",
+   "ptype": "numbered",
+   "question": "Which wireless charger gives my 25 W iPhone its full 25 W?",
+   "axes": {
+    "phone_watts": "25",
+    "watts": "25",
+    "adapter": "30-35"
+   },
+   "why": "Apple lists 25 W for the iPhone 18 Pro/Pro Max, 17/17 Pro/Pro Max, 16 Plus and 16 Pro Max; the 16/16 Pro peak at 22.5 W and the Air at 20 W. The iPhone 18 Pro needs a 35 W adapter for Apple's 50%-in-30-min claim.",
+   "sources": [
+    "https://support.apple.com/en-us/105047",
+    "https://r.jina.ai/https://www.apple.com/iphone/compare/?modelList=iphone-18-pro,iphone-17,iphone-17e"
+   ],
+   "asked": "Search suggestions 'best magsafe charger for iphone 18 pro / 18 pro max / 17 / duo' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+magsafe+charger). ChatGPT asked about Qi2 version and speed in 6 of 6 chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Apple MagSafe Charger 1 m",
+     "why": "25 W with a 30 W adapter; Macworld timed 0-50% in just over 30 min; $30.99 on Amazon, under Apple's $39"
+    },
+    {
+     "product": "ESR Cyclone 25W with CryoBoost",
+     "why": "Qi2-certified 25 W with a fan (ESR claims 11.7°F); needs 35 W input; $36.08 through our link"
+    },
+    {
+     "product": "Belkin UltraCharge Magnetic Charger Qi2 25W",
+     "why": "25 W with a kickstand; $39.99 at belkin.com and Amazon; no measured time read"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0FQFKMMYB",
+    "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost"
+   ],
+   "ours_rank": 1,
+   "covered_by": "iphone-17-25w-wireless-charger",
+   "notes": "The existing page is titled for the iPhone 17 only and had 0 visits. Searches now name the 18 Pro, 18 Pro Max and Duo. Apple's support page (2026-09-18) does not list the Duo; MacRumors says it gets 25 W. Include the adapter in the price (Apple 30 W, ESR 35 W, UGREEN 45 W). ESR's 'iPhone 17 Pro 0-60% in 30 min' is ESR's own claim.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /iphone-17-25w-wireless-charger"
+   }
+  },
+  {
+   "id": "25w-under-35",
+   "ptype": "numbered",
+   "question": "What is the best 25 W magnetic wireless charger under $35?",
+   "axes": {
+    "watts": "25",
+    "price": "35"
+   },
+   "why": "At $35, 25 W first becomes available. Apple's 25 W puck is $30.99 on Amazon; below that, magnetic chargers are 15 W (ESR 15 W pad $24.99).",
+   "sources": [
+    "https://www.amazon.com/dp/B0FQFKMMYB",
+    "https://www.esrgear.com/products/qi2-mini-wireless-charger-black-1-set"
+   ],
+   "asked": "ChatGPT's budget choices included 'Under $35 (Belkin Qi2 25W pad)' and 'Under $30'. Budget was asked in 5 of 6 chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Apple MagSafe Charger 1 m",
+     "why": "25 W, measured just over 30 min to 50% (Macworld), $30.99 Amazon; adapter extra"
+    },
+    {
+     "product": "UGREEN MagFlow Pro Qi2 25W pad with cooling",
+     "why": "25 W with TEC + fan at $34.99 with code UL75247 ($49.99 list); needs a 45 W adapter"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0FQFKMMYB",
+    "ugreen-magflow-pro-qi2-25w-magnetic-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only two 25 W chargers came in under $35 today. Belkin WIA014 is $39.99 and ESR Cyclone is $36.08 through our link. The UGREEN price depends on the code, so re-test the cart. Add the adapter: once a 30-45 W adapter is counted, the line may become 'under $50 with adapter'.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0FQFKMMYB, ugreen-magflow-pro-qi2-25w-magnetic-charger",
+    "demand": 0.0,
+    "value": 0.37,
+    "prior": 1.73,
+    "score": 0.32
+   }
+  },
+  {
+   "id": "2-in-1-25w-under-60",
+   "ptype": "numbered",
+   "question": "What is the best 2-in-1 wireless charger with 25 W phone charging under $60?",
+   "axes": {
+    "devices": "2-in-1",
+    "watts": "25",
+    "price": "60"
+   },
+   "why": "The 25 W 2-in-1 with an included 45 W adapter sells at $60 (Engadget's pick). ChatGPT put Belkin's 2-in-1 at 'under $60'.",
+   "sources": [
+    "https://www.engadget.com/best-wireless-charger-140036359.html",
+    "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+   ],
+   "asked": "ChatGPT choices 'iPhone + AirPods', 'iPhone + Apple Watch' and 'under $60 (Belkin 2-in-1 Foldable 25W)'. Engadget has a 'best 2-in-1' section.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Belkin UltraCharge 2-in-1 Foldable Qi2 25W",
+     "why": "25 W, 45 W adapter included, Macworld 0-50% in 33 min; $44.99 Amazon vs $59.99 Belkin"
+    },
+    {
+     "product": "UGREEN MagFlow 2-in-1 Magnetic Wireless Charger (Qi2 25W)",
+     "why": "25 W 2-in-1 at $59.99 on UGREEN's store; not tested"
+    },
+    {
+     "product": "Anker MagGo 2-in-1 Stand A2544",
+     "why": "Only 15 W, at $45.99"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0FMBTB5Y7",
+    "https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check that Amazon B0FMBTB5Y7 is WIZ039 (round, black) and sold new by Amazon. UGREEN has two 2-in-1 handles at $59.99 (ugreen-25w-magnetic-iphone-charger-apple-watch and magflow-2in1-magnetic-wireless-charger-25w-magsafe); confirm which has the Watch puck and which the earbud pad. Also check the UGREEN code price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0FMBTB5Y7, https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.73,
+    "score": 0.432
+   }
+  },
+  {
+   "id": "3-in-1-25w-under-100",
+   "ptype": "numbered",
+   "question": "What is the best 3-in-1 charging station with 25 W phone charging under $100?",
+   "axes": {
+    "devices": "3-in-1",
+    "watts": "25",
+    "price": "100"
+   },
+   "why": "ChatGPT draws its spending line at $100 for multi-device chargers. 25 W 3-in-1s now sit just under it (ESR $99.99, Anker MagStand $95.79, UGREEN foldable $79.99).",
+   "sources": [
+    "https://www.esrgear.com/products/3-in-1-25w-qi2-2-wireless-charging-station-us-plug-black",
+    "https://r.jina.ai/https://www.anker.com/collections/wireless"
+   ],
+   "asked": "ChatGPT: 'Under $100 (Belkin 3-in-1)' and 'wouldn't spend $100 or more unless you need multi-device charging'. Search suggestion 'best magsafe charger 3-in-1'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ESR CryoBoost 3-in-1 Qi2.2 25W",
+     "why": "Macworld Editors' Choice, just over 30 min to 50%, fan, 50 W adapter included; $82.00 through our link"
+    },
+    {
+     "product": "UGREEN MagFlow Qi2 25W 3-in-1 Foldable",
+     "why": "25 W, 45 W adapter included, folds for travel; $79.99"
+    },
+    {
+     "product": "Anker MagStand A1504",
+     "why": "New 25 W Qi2.2 3-in-1 at $95.79; no measured review read"
+    }
+   ],
+   "ours": [
+    "esr-cryoboost-3-in-1-qi2-2-25w-stand",
+    "ugreen-magflow-qi2-25w-3-in-1-foldable-station"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The existing 3-in-1 page answers 'keeps the phone cool', not price. Anker MagStand A1504 was $90 at its Cyber Monday deal and is $95.79 today. ESR's foldable 3-in-1 is $109.99 at the store, over the line. Prices are close to $100, so re-read them on publish day.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "esr-cryoboost-3-in-1-qi2-2-25w-stand, ugreen-magflow-qi2-25w-3-in-1-foldable-station",
+    "demand": 0.0,
+    "value": 0.37,
+    "prior": 1.73,
+    "score": 0.32
+   }
+  },
+  {
+   "id": "cooling-fan-single-phone",
+   "ptype": "finder",
+   "question": "Which single-phone magnetic wireless charger has a cooling fan?",
+   "axes": {
+    "cooling": "active",
+    "devices": "phone only",
+    "watts": "25"
+   },
+   "why": "Heat makes the phone cut 25 W within minutes (9to5Google). Only fan or TEC chargers try to hold it. Few single-phone pads have one.",
+   "sources": [
+    "https://9to5google.com/2025/11/26/qi2-25w-wireless-chargers/",
+    "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+   ],
+   "asked": "Search suggestions 'best wireless charger with cooling fan', 'with active cooling', 'with fan', 'with cooling' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+wireless+charger+with). Our cooling finder drew 4 visits, the best in this cluster.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ESR Cyclone 25W with CryoBoost",
+     "why": "Fan, ESR claims 11.7°F cooler, adjustable stand, $36.08 through our link"
+    },
+    {
+     "product": "UGREEN MagFlow Pro Qi2 25W pad",
+     "why": "TEC + silent fan, $34.99 with code; needs a 45 W adapter"
+    }
+   ],
+   "ours": [
+    "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost",
+    "ugreen-magflow-pro-qi2-25w-magnetic-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Our existing cooling pages cover car mounts and 3-in-1s, not single-phone pads. No third cooled single-phone charger was read today; Anker's lineup has none at that form. Neither cooling claim was measured independently. Our other Cyclone record says pre-order shipping Dec 21, but the store .js shows both colours available today; re-check.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost, ugreen-magflow-pro-qi2-25w-magnetic-charger",
+    "demand": 0.0,
+    "value": 0.37,
+    "prior": 2.01,
+    "score": 0.372
+   }
+  },
+  {
+   "id": "car-25w",
+   "ptype": "numbered",
+   "question": "Which magnetic car charger charges at the full 25 W?",
+   "axes": {
+    "form": "car",
+    "watts": "25",
+    "adapter": "35-58"
+   },
+   "why": "In a car, 25 W depends on a 12 V adapter big enough to supply it. ESR ships a 58 W adapter; Anker ships a 45 W charger.",
+   "sources": [
+    "https://www.esrgear.com/products/black-omnilock-magnetic-qi2-25w-air-vent-car-mount-charger",
+    "https://www.macworld.com/article/668980/best-magsafe-chargers.html"
+   ],
+   "asked": "ChatGPT offered 'car' and 'car charger / car mount charger'. Wirecutter has a separate car-mount guide.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ESR OmniLock 25W CryoBoost",
+     "why": "Qi2.2 certified, fan, 58 W adapter included; $51.66 through our link"
+    },
+    {
+     "product": "Anker Prime Wireless Car Charger A2933",
+     "why": "25 W, TEC, 45 W dual-port charger; $67.49"
+    },
+    {
+     "product": "UGREEN MagFlow Pro Car with Cooling",
+     "why": "Qi2.2 25 W, TEC; $49.99; 12 V adapter not stated as included"
+    }
+   ],
+   "ours": [
+    "esr-omnilock-qi2-25w-cryoboost-car-charger",
+    "ugreen-magflow-pro-qi2-25w-car-charger-cooling"
+   ],
+   "ours_rank": 1,
+   "covered_by": "qi2-car-charger-that-keeps-iphone-cool",
+   "notes": "New rival: AAWireless Charge, $50, fan, 12 V adapter in box (9to5Google 2026-11-05). Belkin UltraCharge 25W vent mount is $60 on Amazon. The MobileReviews Eh! watts-into-battery figures in our research were not re-opened today.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /qi2-car-charger-that-keeps-iphone-cool"
+   }
+  },
+  {
+   "id": "25w-android-magnetic-case",
+   "ptype": "numbered",
+   "question": "Which magnetic wireless charger gives a 25 W Android phone full speed through a magnetic case?",
+   "axes": {
+    "phone_watts": "25",
+    "watts": "25",
+    "adapter": "35-45"
+   },
+   "why": "The Galaxy S26 Ultra takes 25 W but has no built-in magnets, so it needs a magnetic case (9to5Google). All Pixel 11 models take 25 W (9to5Google).",
+   "sources": [
+    "https://9to5google.com/2026/02/25/samsung-galaxy-s26-charging-speeds-qi2/",
+    "https://9to5google.com/2026/08/12/pixel-11-qi2-25w-wireless-charging-upgrade/"
+   ],
+   "asked": "Search suggestions 'best wireless charger for s26 ultra', 'for samsung', 'for android', 'for pixel 11 pro' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+wireless+charger).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ESR Cyclone 25W with CryoBoost",
+     "why": "States up to 25 W on S26 Ultra and Pixel 10 Pro XL with at least 35 W input and a case of 2 mm or less; $36.08 through our link"
+    },
+    {
+     "product": "Samsung Magnet Wireless Charger EP-P2900",
+     "why": "Samsung's own: 25 W on S26 Ultra, needs a 45 W adapter, $49.99 launch price"
+    },
+    {
+     "product": "UGREEN MagFlow Pro Qi2 25W pad",
+     "why": "States 25 W on Pixel 10 Pro XL; no Samsung claim read"
+    }
+   ],
+   "ours": [
+    "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost",
+    "ugreen-magflow-pro-qi2-25w-magnetic-charger"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No maker states Pixel 11 compatibility yet; ESR lists only Pixel 10. 9to5Google reports Samsung's own charger is hit or miss at 25 W, and dbrand Ghost cases do not reach 25 W. Look for a WPC-certified case requirement. Samsung's current US price was not read.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost, ugreen-magflow-pro-qi2-25w-magnetic-charger",
+    "demand": 0.0,
+    "value": 0.37,
+    "prior": 1.73,
+    "score": 0.32
+   }
+  },
+  {
+   "id": "product-ugreen-magflow-2-in-1-25w",
+   "ptype": "product",
+   "question": "Is the 25 W magnetic 2-in-1 charger from this brand worth $60?",
+   "axes": {
+    "devices": "2-in-1",
+    "watts": "25",
+    "price": "60"
+   },
+   "why": "A UGREEN product with no record yet. It places second on the 2-in-1 25 W under-$60 line.",
+   "sources": [
+    "https://r.jina.ai/https://us.ugreen.com/search/suggest.json?q=magflow+magnetic+wireless+charger&resources[type]=product&resources[limit]=10"
+   ],
+   "asked": "ChatGPT's 'iPhone + AirPods / Apple Watch' and 'under $60' choices.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "UGREEN MagFlow 2-in-1 Magnetic Wireless Charger (Qi2 25W)",
+     "why": "25 W phone pad plus a second device; $59.99"
+    }
+   ],
+   "ours": [
+    "https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Read the product .js for the variant and whether an adapter is in the box (UGREEN's 2-in-1 foldable was reviewed without one; gstylemag 2026-09-15). Decide between the two 2-in-1 handles.",
+   "product": {
+    "brand": "UGREEN",
+    "name": "MagFlow 2-in-1 Magnetic Wireless Charger (Qi2 25W, MagSafe-Compatible)",
+    "url": "https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch",
+    "variant": "",
+    "price": "$59.99",
+    "program": "cj:ugreen"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch",
+    "demand": null,
+    "value": 0.37,
+    "prior": 0.3,
+    "score": 0.111
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-10-23",
+   "what": "iPhone Duo launched ($1,999) with 25 W MagSafe and Qi2 25W, per MacRumors. It is not yet on Apple's MagSafe support list",
+   "source": "https://macrumors.com/2026/09/09/iphone-duo-supports-magsafe-charging/",
+   "effect": "phone_watts axis; 25w-full-speed line; new search terms 'for iphone duo'"
+  },
+  {
+   "date": "2026-11-05",
+   "what": "AAWireless Charge: a $50 Qi2 25W car charger with a fan and a 12 V adapter, sold on Amazon US",
+   "source": "https://9to5google.com/2026/11/05/aawireless-charge-qi2/",
+   "effect": "car-25w line: a new rival under our ESR OmniLock link price"
+  },
+  {
+   "date": "2026-11-30",
+   "what": "Anker MagStand 25W Qi2.2 3-in-1 (A1504) launched as 'all-new' at $90; it reads $95.79 today on anker.com and Amazon",
+   "source": "https://9to5toys.com/2026/11/30/last-chance-to-score-anker-cyber-monday-deals",
+   "effect": "3-in-1-25w-under-100 line"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "ESR Magnetic Charging Pad 15W is $24.99 at esrgear.com (was $19.99 on our record)",
+   "source": "https://www.esrgear.com/products/qi2-mini-wireless-charger-black-1-set",
+   "effect": "price axis; 25w-under-35 line (15 W tier price)"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Belkin UltraCharge 2-in-1 25W is $44.99 on Amazon against $59.99 at belkin.com",
+   "source": "https://www.amazon.com/dp/B0FMBTB5Y7",
+   "effect": "2-in-1-25w-under-60 line"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "iphone-17-25w-wireless-charger",
+   "why": "Built for the iPhone 17 only, and it had 0 visits. Apple's 25 W list now includes the iPhone 18 Pro and Pro Max, and searches name the 18 Pro, 18 Pro Max and Duo. Apple's 50%-in-30-min claim for the iPhone 18 Pro needs a 35 W adapter, not 30 W. Widen it to 'which wireless charger gives a 25 W iPhone its full 25 W'."
+  },
+  {
+   "page": "apple-magsafe-charger-setup-home-and-car-kits",
+   "why": "Not a line type and had 0 visits. Its 30 W baseline is out of date for the iPhone 18 Pro (35 W for Apple's 50%-in-30-min). Fold it into the 25w-full-speed and car-25w pages."
+  },
+  {
+   "page": "qi2-vs-qi2-2-vs-magsafe-chargers",
+   "why": "0 visits. Check that it doesn't put the iPhone 16 and 16 Pro at 25 W (Apple: 22.5 W) or the Air at 25 W (20 W), and add the iPhone 18 Pro, Duo, S26 Ultra and Pixel 11."
+  },
+  {
+   "page": "esr-qi2-mini-wireless-charger-15w",
+   "why": "The record says $19.99 (link $16.40); ESR's store reads $24.99 today, so the link price is about $20.49 if the 18% code still applies."
+  }
+ ],
+ "unsourced": [
+  "MobileReviews Eh! car-charger bench (watts into battery, temperatures): not reopened today, so car figures stay maker claims",
+  "Any independent temperature measurement for ESR Cyclone, UGREEN MagFlow Pro pad or the 3-in-1 stations: Macworld reports none",
+  "Amazon ASINs for Anker Prime dock A25X7, Anker Prime car A2933 and AAWireless Charge: not read",
+  "Model number on Amazon B0GFWF75Y7 and B0FMBTB5Y7: titles match the Belkin 25W pad and 2-in-1, but WIA014 and WIZ039 are not shown",
+  "belkin.com price for the UltraCharge 25W car vent mount WIC014: category page shows no prices",
+  "Samsung Magnet Wireless Charger current US price on samsung.com: only Notebookcheck's launch price read",
+  "Which chargers state Pixel 11 or iPhone Duo compatibility or fit: no maker page read names either",
+  "Wirecutter's current single-pad picks: the article shows no update date, and its picks are 15 W models measured at 10.9 W or less",
+  "UGREEN MagFlow 25W pad ($25.99 on Macworld's chart): not found on us.ugreen.com and its Amazon price not read",
+  "Wireless charger recalls between 2026-10-09 and 2026-12-08: none found in a CPSC search"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 66,
+  "cost_usd_list": 2.4908913999999993
+ },
+ "built": "2026-12-08",
+ "name": "wireless chargers"
+}

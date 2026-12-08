@@ -1,0 +1,1310 @@
+{
+ "cluster": "flashlight",
+ "summary": "Flashlight shoppers pick a price tier first (under $25-30, under $50, under $100) and a use or size (pocket EDC, home emergencies, camping, maximum brightness). After that they choose on battery type (AA backup or a standard 18650/21700 cell versus a built-in one) and on a few rare extras: a laser, UV, red light. In the last 60 days Nitecore launched the UTL19 (Nov 9) and Olight announced the ArkTac Ultra for a Nov 27 launch, both with a UV light and a green laser. GearJunkie (Nov 24) and The Gadgeteer (Nov 11) updated their guides, and on Dec 8 the Wurkkos FC11C value pick costs $19.99 from Wurkkos but $35.99 on Amazon.",
+ "axes": [
+  {
+   "id": "price",
+   "label": "How much it costs",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "ChatGPT asked about budget in 4 of 6 chats (Under $25, $25-$50, $50-$100, $100+). GearJunkie sorts its guide into budget under $30, mid $30-$90 and premium over $90. Google suggestions for 'best flashlight under' start with 50, 100, 20, $30, 40 and 25.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20under",
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ],
+   "breakpoints": [
+    {
+     "value": "25",
+     "why": "ChatGPT offers 'Under $25' as a budget option; Google suggests 'best flashlight under 25'",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20under"
+    },
+    {
+     "value": "30",
+     "why": "GearJunkie's budget tier is under $30, and it calls the Acebeam TAC 2AA 'usually about $30'",
+     "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+    },
+    {
+     "value": "50",
+     "why": "The first suggestion after 'best flashlight under'; ChatGPT offers 'Under $50' and '$25-$50'",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20under"
+    },
+    {
+     "value": "90-100",
+     "why": "GearJunkie: premium starts over $90, and battery, LED and weatherproofing are 'generally superior' above about $70. 'Under 100' is the second suggestion.",
+     "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What it's for and how big it is (pocket EDC, home emergency, camping, max brightness)",
+   "kind": "fit",
+   "unit": "",
+   "rank": 2,
+   "why": "ChatGPT asked about use in 4 of 6 chats and size in 2. The Gadgeteer's Nov 2026 EDC guide sorts on carry style (flat vs tube), spread vs throw, and cell type. Wirecutter's small-light pick is compared to a Tic Tac box, its upgrade pick is 'about 4 inches'.",
+   "sources": [
+    "https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/",
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "flat vs tube",
+     "why": "The Gadgeteer names carry style (flat vs tube) as the first decision. ChatGPT splits a 'flat body / slim rectangular' group (Nitecore EDC23, Olight ArkPro Ultra).",
+     "source": "https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+    },
+    {
+     "value": "emergency kit",
+     "why": "Google suggests 'best flashlight for emergency kit'. Wirecutter's top pick is chosen because it also runs on standard batteries.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20"
+    }
+   ]
+  },
+  {
+   "id": "lumens30",
+   "label": "Brightness you actually keep (lumens 30 seconds after turn-on, not the peak)",
+   "kind": "number",
+   "unit": "lm",
+   "rank": 3,
+   "why": "Search suggestions finish 'best flashlight lumens' with 1000, 2000, 3000, 5000 and 10000. ANSI/PLATO FL 1 measures output 30 s after turn-on, and per Safariland the 2025 revision stops makers advertising peak outputs without saying how long they last. ZeroAir measured the IMALENT MS03 at 12,000 lm at turn-on but 3,835 lm at 30 s.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20lumens",
+    "https://inside.safariland.com/blog/ansi-plato-fl‑1-standard-guide-to-flashlight-performance/",
+    "https://r.jina.ai/https://www.pelican.com/us/en/support/flashlight-ansi-standards"
+   ],
+   "breakpoints": [
+    {
+     "value": "1000",
+     "why": "GearJunkie: for most campers anything over 1,000 lm is overkill, and 300-1,000 lm is the core range",
+     "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+    },
+    {
+     "value": "2000",
+     "why": "GearJunkie: 1,000-2,000 lm is plenty for EDC, and over 2,000 lm is for when you need it",
+     "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+    },
+    {
+     "value": "10000",
+     "why": "Google suggests 'best flashlight 10000 lumens'. At this level small lights only hold their peak for seconds: ZeroAir measured the X1 Pro at 6,461 lm at 30 s against a 12,300 lm claim.",
+     "source": "https://zeroair.org/2025/10/30/wuben-x1pro-flashlight-review/"
+    },
+    {
+     "value": "100000",
+     "why": "GearJunkie names the 200,000 lm IMALENT MS32 the 'brightest flashlight in the world'. Google suggests 'best flashlight in the world'.",
+     "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+    }
+   ]
+  },
+  {
+   "id": "battery",
+   "label": "What batteries it takes (AA backup, standard 18650/21700, or built-in)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "Wirecutter: 'Rechargeable flashlights that can also use traditional batteries are the most versatile', and it rejected lights that charge only by removing a cell that has no AA option. ChatGPT points AA lights at power outages and counts a proprietary or non-replaceable battery as a drawback.",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/",
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ],
+   "breakpoints": [
+    {
+     "value": "AA",
+     "why": "Runs on store-bought cells in an outage. This is Wirecutter's reason for its top pick (ThruNite Archer 2A Pro).",
+     "source": "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/"
+    },
+    {
+     "value": "18650/21700 standard cell",
+     "why": "GearJunkie: premium lights should use a CR123A, 18650 or other purpose-built cell; AA/AAA is 'OK for budget flashlights'",
+     "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+    }
+   ]
+  },
+  {
+   "id": "laser_uv",
+   "label": "Has a green laser and/or a UV light, and the laser's class",
+   "kind": "feature",
+   "unit": "",
+   "rank": 5,
+   "why": "Google suggests 'best flashlight with laser pointer', 'with laser', 'with uv and laser' and 'with uv', and EDC suggestions include laser and UV+laser. Our finder for this feature drew 5.0 visits against 1.61 site-wide.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with",
+    "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments"
+   ],
+   "breakpoints": [
+    {
+     "value": "Class 1 vs Class 3R",
+     "why": "FDA: Class 1 is 'considered non-hazardous'; Class IIIa/3R can be 'momentarily hazardous when directly viewed'. The same model name can ship in either class: Wuben X5 at 0.39 mW or 5 mW, Nitecore UTL19 Class 3R in the US and Class 1 elsewhere per Notebookcheck.",
+     "source": "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments"
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "label": "Has a red light",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "Google suggests 'best flashlight with red light' and 'with red light option', and EDC suggestions include red light. Nitecore's MT10C page sells red as preserving night vision for hunting.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with",
+    "https://nitecorestore.com/products/nitecore-mt10c-multitask-tactical-flashlight-with-red-light"
+   ],
+   "breakpoints": [
+    {
+     "value": "yes",
+     "why": "Red preserves night vision and doesn't spook game; buyers who need it filter on it",
+     "source": "https://nitecorestore.com/products/nitecore-mt10c-multitask-tactical-flashlight-with-red-light"
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "label": "How far the beam reaches (ANSI beam distance to 0.25 lux)",
+   "kind": "number",
+   "unit": "m",
+   "rank": 7,
+   "why": "Google suggests 'best flashlight for distance and brightness'. ANSI FL 1 defines beam distance as where the beam falls to 0.25 lux, so figures from different makers can be compared.",
+   "sources": [
+    "https://r.jina.ai/https://www.pelican.com/us/en/support/flashlight-ansi-standards",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "0.25 lux",
+     "why": "The FL 1 definition every claimed throw figure rests on",
+     "source": "https://r.jina.ai/https://www.pelican.com/us/en/support/flashlight-ansi-standards"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "label": "Water rating",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "ChatGPT prefers IPX7 or IPX8. GearJunkie sets no IPX cut-off and tested instead with an hour in a foot of water.",
+   "sources": [
+    "https://r.jina.ai/https://www.pelican.com/us/en/support/flashlight-ansi-standards",
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ],
+   "breakpoints": [
+    {
+     "value": "IPX7",
+     "why": "Pelican/FL 1: survives temporary immersion",
+     "source": "https://r.jina.ai/https://www.pelican.com/us/en/support/flashlight-ansi-standards"
+    },
+    {
+     "value": "IPX8",
+     "why": "Pelican/FL 1: submersible under the maker's stated conditions",
+     "source": "https://r.jina.ai/https://www.pelican.com/us/en/support/flashlight-ansi-standards"
+    }
+   ]
+  }
+ ],
+ "rules": "Compare lumens 30 seconds after turn-on (ANSI/PLATO FL 1), never turn-on peaks. Above about 5,000 lm the gap is large: ZeroAir measured the IMALENT MS03 at 3,835 lm at 30 s against a 13,000 lm claim, and the Wuben X1 Pro at 6,461 lm against 12,300. A claimed figure counts only from the maker's US page; measured figures only from a named tester (ZeroAir, 1Lumen, BudgetLightForum reviewers by name). The maker's own page can disagree with itself: ThruNite's Archer 2A Pro page lists both 1,020 lm and 600-700 lm. 'Takes AA' means it runs on standard AA cells, not that it uses a 14500 cell of AA size. Check the actual variant sold. Laser lights share one name across classes: Wuben X5 Class 1 (0.39 mW) vs 3R (5 mW), and the Nitecore UTL19 is 3R in the US and Class 1 elsewhere. The Wurkkos FC11C is not the older FC11, and the base kit includes an 18650. Wuben's store search shows the cheapest variant, often an accessory, so read the product's own variants. Price tiers follow GearJunkie: under $30, $30-90, over $90.",
+ "field": [
+  {
+   "product": "Wurkkos FC11C",
+   "brand": "Wurkkos",
+   "ours": "",
+   "link": "none",
+   "url": "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight",
+   "price": "$19.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$19.99 + $3.99 US shipping (Amazon B0D311QCJM $35.99)",
+    "lumens30": "697 lm (4000K version, ZeroAir); 1,200 claimed",
+    "battery": "18650 included",
+    "water": "IPX8",
+    "throw": "155 m claimed; 151.9 m calculated (ZeroAir)"
+   },
+   "tested_by": [
+    "ZeroAir: 727 lm at 0 s, 697 lm at 30 s, 5,768 cd on the 4000K Halloween edition, https://zeroair.org/2024/11/08/wurkkos-fc11c-halloween-flashlight-review/"
+   ]
+  },
+  {
+   "product": "ThruNite Archer 2A Pro",
+   "brand": "ThruNite",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B08H1P6L4T",
+   "price": "$39.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$39.95 (maker page and Amazon)",
+    "battery": "1,900 mAh rechargeable included, or 2 x AA",
+    "lumens30": "1,020 claimed (page also lists 600-700)"
+   },
+   "tested_by": [
+    "Wirecutter: top pick; lit trees at the end of a 500-ft field, https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/"
+   ]
+  },
+  {
+   "product": "Acebeam TAC 2AA",
+   "brand": "Acebeam",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.acebeam.com/tac-2aa",
+   "price": "$49.90",
+   "price_read": "2026-12-08",
+   "figures": {
+    "battery": "14100P USB-C cell included, or 2 x AA",
+    "lumens30": "1,600 claimed",
+    "water": "IP68"
+   },
+   "tested_by": [
+    "GearJunkie: budget pick, 7.7/10, https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ]
+  },
+  {
+   "product": "Wuben X2 Pro+",
+   "brand": "Wuben",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight",
+   "price": "$39.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "1,500 claimed",
+    "throw": "205 m claimed",
+    "battery": "two 920 mAh 14500 built in, AA compatible",
+    "red": "yes (Black variant 'Red and White light')"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Nitecore MT2A Pro",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/nitecore-mt2a-pro-led-edc-rechargeable-flashlight",
+   "price": "$44.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "1,000 claimed",
+    "throw": "279 yd claimed",
+    "battery": "NL1416R included, or 2 x AA",
+    "water": "IP68"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Olight Baton 4 Pro",
+   "brand": "Olight",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GJCRB43R",
+   "price": "$69.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "$69.99 at olight.com and Amazon (OD Green)",
+    "lumens30": "1,600 claimed"
+   },
+   "tested_by": [
+    "Wirecutter: upgrade pick, about 4 in long, https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/"
+   ]
+  },
+  {
+   "product": "Nitecore EDC23",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/nitecore-edc23-usb-c-rechargeable-ultra-slim-edc-flashlight",
+   "price": "$74.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "2,500 claimed",
+    "throw": "306 yd claimed",
+    "use": "flat, 4.05 in, 3.56 oz",
+    "water": "IP54"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Nitecore EDC27 UHi",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/nitecore-edc27-uhi-ultra-slim-flat-edc-flashlight",
+   "price": "$89.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "3,100 claimed",
+    "throw": "333 yd claimed",
+    "battery": "built-in 1,700 mAh"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Fenix PD36R ACE",
+   "brand": "Fenix",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FQLGPBRH",
+   "price": "$109.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "3,000 claimed",
+    "battery": "21700",
+    "water": "IP68"
+   },
+   "tested_by": [
+    "GearJunkie: best overall, 9.7/10, https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ]
+  },
+  {
+   "product": "Wuben X5 (Class 3R / Class 1)",
+   "brand": "Wuben",
+   "ours": "wuben-x5-3-in-1-class-3r",
+   "link": "program",
+   "url": "https://www.wubenlight.com/products/wuben-x5-compact-flashlight",
+   "price": "$63.99 ($57.60 with DEALECTRIC10)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "1,300 turbo, about 400 after a minute",
+    "laser_uv": "green 5 mW Class 3R or 0.39 mW Class 1; 365 nm 2 W UV",
+    "battery": "replaceable 1,200 mAh, 4 x AAA backup",
+    "throw": "118 m claimed"
+   },
+   "tested_by": [
+    "The Gadgeteer: on Nov 2026 EDC list at $79.99, https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+   ]
+  },
+  {
+   "product": "Nitecore EDC17",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+   "price": "$94.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "1,500 claimed",
+    "laser_uv": "Class 3R <5 mW 510-530 nm; UV 365-375 nm 220-1,350 mW",
+    "battery": "built-in 1,500 mAh",
+    "water": "IPX7"
+   },
+   "tested_by": [
+    "The Gadgeteer: on Nov 2026 EDC list, https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+   ]
+  },
+  {
+   "product": "Nitecore UTL19",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight",
+   "price": "$129.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "1,800 claimed (flood)",
+    "laser_uv": "green <5 mW (Class 3R US, Class 1 elsewhere per Notebookcheck); UV up to 1,350 mW",
+    "water": "IP67",
+    "use": "replaceable utility blade, glass breaker"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Wuben X1 Pro",
+   "brand": "Wuben",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.wubenlight.com/products/wuben-x1-pro",
+   "price": "$125.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "6,461 lm both beams (ZeroAir); 12,300 claimed",
+    "throw": "385.9 m calculated (ZeroAir)",
+    "battery": "2 x standard 21700, included",
+    "use": "383 g with cells, fan"
+   },
+   "tested_by": [
+    "ZeroAir: 8,226 lm at 0 s, 6,461 lm at 30 s, 37,236 cd, https://zeroair.org/2025/10/30/wuben-x1pro-flashlight-review/"
+   ]
+  },
+  {
+   "product": "IMALENT MS03",
+   "brand": "IMALENT",
+   "ours": "imalent-ms03",
+   "link": "program",
+   "url": "https://www.imalentstore.com/products/imalent-ms03-13000-lumen-flashlight",
+   "price": "$110.46 ($101.63 with DZYJ10YHM)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "3,835 lm (ZeroAir); 13,000 claimed",
+    "battery": "proprietary 21700 4,000 mAh",
+    "water": "IPX8",
+    "use": "110 mm long"
+   },
+   "tested_by": [
+    "ZeroAir: 3,835 lm at 30 s (per our record)",
+    "1Lumen: 12,000 lm at turn-on (per our record)"
+   ]
+  },
+  {
+   "product": "IMALENT MS32",
+   "brand": "IMALENT",
+   "ours": "imalent-ms32",
+   "link": "program",
+   "url": "https://www.imalentstore.com/products/imalent-ms32-200000-lumen-flashlight",
+   "price": "$637.46 ($586.47 with DZYJ10YHM)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "177,957 lm (1Lumen); 40,057 lm at 10 min",
+    "throw": "1,245 m measured (1Lumen)",
+    "battery": "12 x 21700 pack, 92.2 Wh"
+   },
+   "tested_by": [
+    "1Lumen: 191,388 lm at turn-on, 177,957 at 30 s (per our record)",
+    "GearJunkie: 'brightest flashlight in the world', 9.0/10, https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ]
+  },
+  {
+   "product": "IMALENT SR16",
+   "brand": "IMALENT",
+   "ours": "imalent-sr16",
+   "link": "program",
+   "url": "https://www.imalentstore.com/products/imalent-sr16-55000-lumen-flashlight",
+   "price": "$314.46 ($289.31 with DZYJ10YHM)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "43,115 lm (1Lumen)",
+    "throw": "1,375 m measured (1Lumen)",
+    "battery": "built-in 4 x 21700"
+   },
+   "tested_by": [
+    "1Lumen: 53,657 lm at turn-on, 43,115 at 30 s, 1,375 m (per our record)"
+   ]
+  },
+  {
+   "product": "IMALENT MS18",
+   "brand": "IMALENT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.imalentstore.com/products/imalent-ms18-100000-lumen-flashlight",
+   "price": "$669.95 (unavailable)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "100,000 claimed"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "IMALENT GR36",
+   "brand": "IMALENT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.imalentstore.com/products/imalent-gr36-new-peak-clip-flashlight",
+   "price": "$23.98",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "2,800 claimed",
+    "throw": "486 m claimed",
+    "use": "clip + magnetic base, USB-C"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "IMALENT LD35",
+   "brand": "IMALENT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.imalentstore.com/products/imalent-ld35-rechargeable-edc-flashlight",
+   "price": "$29.98",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "1,200 claimed",
+    "throw": "328 m claimed",
+    "battery": "wireless charging"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Nitecore MT10C",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/nitecore-mt10c-multitask-tactical-flashlight-with-red-light",
+   "price": "$39.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "920 claimed",
+    "red": "yes",
+    "battery": "battery and charger not included",
+    "throw": "207 yd claimed"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "IMALENT BL70",
+   "brand": "IMALENT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.imalentstore.com/products/imalent-bl70-powerful-edc-flashlight",
+   "price": "$67.96",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "6,000 claimed",
+    "red": "yes",
+    "battery": "3,000 mAh"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Nitecore EDC37",
+   "brand": "Nitecore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://nitecorestore.com/products/edc37-usbc-rechargeable-bright-flat-flashlight",
+   "price": "$139.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens30": "8,000 claimed",
+    "throw": "459 yd claimed",
+    "use": "flat, 4.25 in, 7.02 oz",
+    "water": "IP54"
+   },
+   "tested_by": [
+    "The Gadgeteer: #2 on Nov 2026 EDC list, https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "under-30",
+   "ptype": "numbered",
+   "question": "What's the best flashlight under $30?",
+   "axes": {
+    "price": "30"
+   },
+   "why": "GearJunkie's budget tier ends at $30, and ChatGPT names an 'Under $30' best-value pick. Below $30 the choice is between an 18650 light with a replaceable cell and keychain lights with built-in cells.",
+   "sources": [
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights",
+    "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight"
+   ],
+   "asked": "Google suggests 'best flashlight under $30', 'under 25' and 'under 20' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20under); ChatGPT offered 'Under $25' in 4 of 6 chats",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wurkkos FC11C",
+     "why": "$19.99 at Wurkkos with an 18650 included, IPX8, magnetic tail; ZeroAir measured 697 lm at 30 s (4000K)"
+    },
+    {
+     "product": "IMALENT GR36",
+     "why": "$23.98; 2,800 lm and 486 m claimed, clip + magnetic base, USB-C (no named test)"
+    },
+    {
+     "product": "IMALENT LD35",
+     "why": "$29.98; 1,200 lm and 328 m claimed, wireless charging (no named test)"
+    }
+   ],
+   "ours": [
+    "https://www.imalentstore.com/products/imalent-gr36-new-peak-clip-flashlight",
+    "https://www.imalentstore.com/products/imalent-ld35-rechargeable-edc-flashlight"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "The FC11C on Amazon (B0D311QCJM) is $35.99, 80% above Wurkkos's $19.99, so it can't be linked. Wurkkos adds $3.99 shipping, which still leaves Amazon well past +15%. Find a named measured test of GR36/LD35 before ranking them: 2,800 lm in a $24 clip light is a claim to check. Its battery type isn't on the store text. Wuben G5 ($19.98, 400 lm) is another partner option.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.imalentstore.com/products/imalent-gr36-new-peak-clip-flashlight, https://www.imalentstore.com/products/imalent-ld35-rechargeable-edc-flashlight",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.404
+   }
+  },
+  {
+   "id": "under-50",
+   "ptype": "numbered",
+   "question": "What's the best flashlight under $50?",
+   "axes": {
+    "price": "50"
+   },
+   "why": "$50 is the most-searched price line, and ChatGPT's '$25-$50' option and GearJunkie's $30-$90 mid tier both cross it. Under $50 buys a named reviewer pick that also runs on AA.",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/",
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights"
+   ],
+   "asked": "Top suggestion for 'best flashlight under' is 'under 50', and EDC suggestions include under $50 (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20under)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wurkkos FC11C",
+     "why": "ChatGPT's best overall value; 697 lm at 30 s (ZeroAir), 18650 included, $19.99"
+    },
+    {
+     "product": "ThruNite Archer 2A Pro",
+     "why": "Wirecutter top pick; included 1,900 mAh cell or 2 x AA; $39.95"
+    },
+    {
+     "product": "Acebeam TAC 2AA",
+     "why": "GearJunkie budget pick; 1,600 lm claimed, 14100P or 2 x AA, IP68; $49.90"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B08H1P6L4T",
+    "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Archer 2A Pro: Amazon $39.95 = ThruNite's own $39.95. ThruNite's page lists both 1,020 lm and 600-700 lm, so quote neither without a test. Wuben X2 Pro+ ($39.99, 1,500 lm, AA-compatible, magnetic, red) and Nitecore MT2A Pro ($44.95) are the partner contenders; neither has a named measurement yet.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B08H1P6L4T, https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.404
+   }
+  },
+  {
+   "id": "aa-backup",
+   "ptype": "numbered",
+   "question": "What's the best rechargeable flashlight that also runs on AA batteries for power outages?",
+   "axes": {
+    "battery": "AA",
+    "use": "emergency"
+   },
+   "why": "AA is the cell people already have in a drawer. Wirecutter picks lights that 'can also use traditional batteries' as 'the most versatile', and ChatGPT sends power-outage shoppers to AA lights.",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-flashlight/"
+   ],
+   "asked": "ChatGPT's 'Home and power outages' use choice with an AA pick (Archer 2A V3); Google suggests 'best flashlight for emergency kit' and 'best flashlight with batteries' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ThruNite Archer 2A Pro",
+     "why": "Wirecutter top pick; rechargeable cell included plus 2 x AA; 23.5 days on firefly claimed"
+    },
+    {
+     "product": "Acebeam TAC 2AA",
+     "why": "GearJunkie budget pick; 1,600 lm claimed on its 14100P, 2 x AA fallback, IP68"
+    },
+    {
+     "product": "Nitecore MT2A Pro",
+     "why": "1,000 lm claimed, NL1416R or 2 x AA, IP68, 3.45 oz; $44.95"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B08H1P6L4T",
+    "https://nitecorestore.com/products/nitecore-mt2a-pro-led-edc-rechargeable-flashlight"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Researchers: get each light's lumens ON AA (not the lithium-cell turbo). Our own X5 research found the Wuben X5 drops from 1,300 to 850 lm on its AAA backup, and the same trap applies here. The Wuben X2 Pro+ ($39.99) is AA-compatible and a partner product. An Acebeam TAC 2AA Amazon listing was not found by amzcheck.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B08H1P6L4T, https://nitecorestore.com/products/nitecore-mt2a-pro-led-edc-rechargeable-flashlight",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.505
+   }
+  },
+  {
+   "id": "edc-under-100",
+   "ptype": "numbered",
+   "question": "What's the best everyday carry flashlight under $100?",
+   "axes": {
+    "price": "100",
+    "use": "EDC"
+   },
+   "why": "ChatGPT tells shoppers there's no reason to spend over $100 unless they need something specialized. GearJunkie's premium tier starts at $90.",
+   "sources": [
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights",
+    "https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+   ],
+   "asked": "Google suggests 'best flashlight under 100' and EDC under $100 (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20edc%20flashlight%20); ChatGPT's 'Everyday pocket carry' choice",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Olight Baton 4 Pro",
+     "why": "Wirecutter upgrade pick and on The Gadgeteer's Nov 2026 list; 1,600 lm claimed; $69.99"
+    },
+    {
+     "product": "Nitecore EDC17",
+     "why": "The Gadgeteer Nov 2026 list; 1,500 lm plus UV and Class 3R laser; $94.95"
+    },
+    {
+     "product": "Wuben X5",
+     "why": "The Gadgeteer Nov 2026 list; 1,300 lm, UV + laser, replaceable cell with AAA backup; $57.60 via our code"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0GJCRB43R",
+    "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+    "wuben-x5-3-in-1-class-1",
+    "wuben-x5-3-in-1-class-3r"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Baton 4 Pro: Amazon $69.99 = olight.com $69.99. The battery type isn't stated on the olight.com page read; ChatGPT calls the Baton 4's proprietary battery its main drawback, so confirm it. The Nitecore EDC23 ($74.95, 2,500 lm, flat) is ChatGPT's flat-body pick and a fair alternative #3. No 30 s measurements were read for any of these: find ZeroAir/1Lumen numbers before ranking on output.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0GJCRB43R, https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer, wuben-x5-3-in-1-class-1, wuben-x5-3-in-1-class-3r",
+    "demand": 0.0,
+    "value": 0.32,
+    "prior": 2.02,
+    "score": 0.323
+   }
+  },
+  {
+   "id": "10000-lumens-small",
+   "ptype": "numbered",
+   "question": "What's the best small flashlight with over 10,000 lumens?",
+   "axes": {
+    "lumens30": "10000"
+   },
+   "why": "Shoppers search 10,000 lumens. At that level small lights hold their peak only for seconds, and FL 1-2025 asks makers to state how long boost lasts. The 30 s figure decides this line.",
+   "sources": [
+    "https://zeroair.org/2025/10/30/wuben-x1pro-flashlight-review/",
+    "https://inside.safariland.com/blog/ansi-plato-fl‑1-standard-guide-to-flashlight-performance/"
+   ],
+   "asked": "Google suggests 'best flashlight 10000 lumens' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20lumens)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wuben X1 Pro",
+     "why": "ZeroAir 6,461 lm at 30 s (12,300 claimed), 385.9 m, two standard 21700s with a fan; $125.99; #1 on The Gadgeteer's Nov 2026 list"
+    },
+    {
+     "product": "IMALENT MS03",
+     "why": "ZeroAir 3,835 lm at 30 s (13,000 claimed), 110 mm long, proprietary 21700; $101.63 via our code"
+    }
+   ],
+   "ours": [
+    "https://www.wubenlight.com/products/wuben-x1-pro",
+    "imalent-ms03"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only two lights in band have a 30 s measurement read today. Wuben X1 (non-Pro, 12,000 lm claimed, fan) is a candidate #3: its store search price ($24.99) is the cheapest variant, so read the product. Nitecore EDC37 claims 8,000, which is below the line. The X1 Pro store variant list includes $8.99-$17.99 accessories, so link the Black/White $125.99 variant.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.wubenlight.com/products/wuben-x1-pro, imalent-ms03",
+    "demand": 0.0,
+    "value": 1.57,
+    "prior": 2.02,
+    "score": 1.586
+   }
+  },
+  {
+   "id": "brightest-100k",
+   "ptype": "numbered",
+   "question": "What's the brightest flashlight you can buy, over 100,000 lumens?",
+   "axes": {
+    "lumens30": "100000"
+   },
+   "why": "GearJunkie names the 200,000 lm IMALENT MS32 the 'brightest flashlight in the world'. 1Lumen measured it at 177,957 lm at 30 s, against IMALENT's own 100,000 lm MS18.",
+   "sources": [
+    "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights",
+    "https://www.imalentstore.com/products/imalent-ms32-200000-lumen-flashlight"
+   ],
+   "asked": "Google suggests 'best flashlight in the world' and 'best flashlight for distance and brightness' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20); ChatGPT's 'Maximum brightness' use choice",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "IMALENT MS32",
+     "why": "1Lumen 191,388 lm at turn-on, 177,957 at 30 s, 40,057 at 10 min, 1,245 m"
+    },
+    {
+     "product": "IMALENT MS18",
+     "why": "100,000 lm claimed; store shows it unavailable at $669.95"
+    },
+    {
+     "product": "IMALENT SR16",
+     "why": "1Lumen 43,115 lm at 30 s, 1,375 m throw; $289.31 via our code"
+    }
+   ],
+   "ours": [
+    "imalent-ms32",
+    "imalent-sr16"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Rivals from other brands over 100,000 lm (e.g. Acebeam) were not read today. Check them before publishing, because an all-IMALENT top three may just mean the search wasn't wide enough. MS32 store $637.46 vs GearJunkie's $749 list price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "imalent-ms32, imalent-sr16",
+    "demand": 0.0,
+    "value": 1.57,
+    "prior": 2.02,
+    "score": 1.586
+   }
+  },
+  {
+   "id": "laser-pointer",
+   "ptype": "finder",
+   "question": "Which flashlight has a built-in laser pointer?",
+   "axes": {
+    "laser_uv": "laser"
+   },
+   "why": "A green laser is a yes/no feature few lights have; the class (1 vs 3R) under one name is the trap.",
+   "sources": [
+    "https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments"
+   ],
+   "asked": "Google suggests 'best flashlight with laser pointer' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wuben X5",
+     "why": "Class 1 (0.39 mW) or 3R (5 mW) green laser, 1,300 lm, UV, replaceable cell; $57.60 via our code"
+    },
+    {
+     "product": "Nitecore EDC17",
+     "why": "Class 3R <5 mW 510-530 nm, 1,500 lm, UV; $94.95"
+    },
+    {
+     "product": "Nitecore UTL19",
+     "why": "<5 mW green laser (3R US), 1,800 lm, UV, blade; $129.95"
+    }
+   ],
+   "ours": [
+    "wuben-x5-3-in-1-class-3r",
+    "wuben-x5-3-in-1-class-1",
+    "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-flashlight-with-laser-pointer",
+   "notes": "Already covered; see pages_to_fix for the new rivals. The order is on maker figures; no named test of laser output was read.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-flashlight-with-laser-pointer"
+   }
+  },
+  {
+   "id": "uv-and-laser",
+   "ptype": "finder",
+   "question": "Which flashlight has both a UV light and a green laser?",
+   "axes": {
+    "laser_uv": "UV + laser"
+   },
+   "why": "Few lights carry both. The UV wavelength (365 nm vs wider) and the laser class differ under one name. Our laser finder drew 3x the site-wide finder average, so finders work in this cluster.",
+   "sources": [
+    "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+    "https://www.notebookcheck.net/Nitecore-UTL19-Flashlight-with-an-integrated-retractable-cutter-blade.1443016.0.html"
+   ],
+   "asked": "Google suggests 'best flashlight with uv and laser', and EDC suggestions include laser and UV (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wuben X5",
+     "why": "365 nm 2 W UV, Class 1 or 3R laser that runs with white or UV, replaceable cell + AAA backup; $57.60 via our code"
+    },
+    {
+     "product": "Nitecore EDC17",
+     "why": "365-375 nm UV at 220-1,350 mW, Class 3R <5 mW laser, 1,500 lm, IPX7; $94.95"
+    },
+    {
+     "product": "Nitecore UTL19",
+     "why": "UV up to 1,350 mW, <5 mW laser usable with white or UV, 1,800 lm, knife, IP67; $129.95"
+    }
+   ],
+   "ours": [
+    "wuben-x5-3-in-1-class-3r",
+    "wuben-x5-3-in-1-class-1",
+    "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+    "https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Overlaps the laser finder. Decide between a separate page and a UV section on /best-flashlight-with-laser-pointer before building. Olight ArkPro Ultra and the new ArkTac Ultra ($159, Nov 27) also have UV + laser; read their US pages for wavelength and class. The X5's '2 W' may be LED input power, not UV output, so don't compare it head-on with Nitecore's mW.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "wuben-x5-3-in-1-class-3r, wuben-x5-3-in-1-class-1, https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer, https://nitecorestore.com/products/utl19-rechargeable-uv-laser-f",
+    "demand": 0.0,
+    "value": 0.32,
+    "prior": 2.17,
+    "score": 0.347
+   }
+  },
+  {
+   "id": "red-light",
+   "ptype": "finder",
+   "question": "Which flashlight has a red light mode?",
+   "axes": {
+    "red": "yes"
+   },
+   "why": "Red light preserves night vision for hunting and night walks (Nitecore MT10C page); only a minority of EDC lights carry a separate red LED.",
+   "sources": [
+    "https://nitecorestore.com/products/nitecore-mt10c-multitask-tactical-flashlight-with-red-light"
+   ],
+   "asked": "Google suggests 'best flashlight with red light' and 'with red light option' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with); 'best flashlight for hunting' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wuben X2 Pro+",
+     "why": "1,500 lm white + red, AA-compatible, magnetic tail; $39.99"
+    },
+    {
+     "product": "Nitecore MT10C",
+     "why": "920 lm + red, tactical tail switch; $39.95 but battery not included"
+    },
+    {
+     "product": "IMALENT BL70",
+     "why": "6,000 lm claimed + red, OLED display; $67.96"
+    }
+   ],
+   "ours": [
+    "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight",
+    "https://nitecorestore.com/products/nitecore-mt10c-multitask-tactical-flashlight-with-red-light"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Ranked on maker figures only; no named test read. Get red-light lumens/runtime for each. Wuben X3 Owl ($47.99 per The Gadgeteer, red light) was not read at the store. Our headlamps (NU20, NU25 MCT) have red but are headlamps, a different question.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight, https://nitecorestore.com/products/nitecore-mt10c-multitask-tactical-flashlight-with-red-light",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.17,
+    "score": 0.542
+   }
+  },
+  {
+   "id": "product-wuben-x1-pro",
+   "ptype": "product",
+   "question": "Is the 12,300-lumen Wuben X1 Pro as bright as it claims?",
+   "axes": {
+    "lumens30": "6461"
+   },
+   "why": "Wins the 10,000-lumen line on ZeroAir's 30 s figure, and is #1 on The Gadgeteer's Nov 2026 EDC list.",
+   "sources": [
+    "https://zeroair.org/2025/10/30/wuben-x1pro-flashlight-review/",
+    "https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+   ],
+   "asked": "Google suggests 'best flashlight 10000 lumens' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20lumens)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Wuben X1 Pro",
+     "why": "6,461 lm at 30 s, 385.9 m (ZeroAir)"
+    }
+   ],
+   "ours": [
+    "https://www.wubenlight.com/products/wuben-x1-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "ZeroAir's own big table repeats the 0 s figures as 30 s; quote the modes table. BudgetLightForum reviewers report a fast drop-off; name them on the page.",
+   "product": {
+    "brand": "Wuben",
+    "name": "X1 Pro 12,300 lm EDC flashlight",
+    "url": "https://www.wubenlight.com/products/wuben-x1-pro",
+    "variant": "Black or White (id 48026706084080 / 48026706051312)",
+    "price": "$125.99",
+    "program": "awin:wuben"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.wubenlight.com/products/wuben-x1-pro",
+    "demand": null,
+    "value": 0.32,
+    "prior": 0.37,
+    "score": 0.118
+   }
+  },
+  {
+   "id": "product-nitecore-utl19",
+   "ptype": "product",
+   "question": "Is the new flashlight with a utility knife, UV and laser worth it?",
+   "axes": {
+    "laser_uv": "UV + laser"
+   },
+   "why": "New release (Notebookcheck, Nov 9 2026) that places third on the UV-and-laser line.",
+   "sources": [
+    "https://www.notebookcheck.net/Nitecore-UTL19-Flashlight-with-an-integrated-retractable-cutter-blade.1443016.0.html",
+    "https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight"
+   ],
+   "asked": "Google suggests 'best flashlight with uv and laser' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Nitecore UTL19",
+     "why": "1,800 lm flood / 800 lm spot, UV up to 1,350 mW, <5 mW laser, replaceable blade"
+    }
+   ],
+   "ours": [
+    "https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "The blade ships uninstalled. The laser is Class 3R in the US and Class 1 elsewhere, so confirm the US unit. Nitecore spec pages give 220 m throw; the store says 240 yd.",
+   "product": {
+    "brand": "Nitecore",
+    "name": "UTL19 1800 lm 5-in-1 utility flashlight",
+    "url": "https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight",
+    "variant": "",
+    "price": "$129.95",
+    "program": "awin:nitecore"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight",
+    "demand": null,
+    "value": 0.3,
+    "prior": 0.37,
+    "score": 0.067
+   }
+  },
+  {
+   "id": "product-nitecore-edc17",
+   "ptype": "product",
+   "question": "Is the flat EDC flashlight with UV and a green laser any good?",
+   "axes": {
+    "laser_uv": "UV + laser",
+    "price": "100"
+   },
+   "why": "Places second on the UV-and-laser line and in the under-$100 EDC top three; on The Gadgeteer's Nov 2026 list.",
+   "sources": [
+    "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+    "https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/"
+   ],
+   "asked": "EDC suggestions include laser and UV (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20edc%20flashlight%20)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Nitecore EDC17",
+     "why": "1,500 lm, Class 3R <5 mW, 365-375 nm UV, 106 g, IPX7"
+    }
+   ],
+   "ours": [
+    "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "The battery is built in (1,500 mAh). That's the counterpoint to the Wuben X5's replaceable cell.",
+   "product": {
+    "brand": "Nitecore",
+    "name": "EDC17 1500 lm flat EDC flashlight with UV and green laser",
+    "url": "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+    "variant": "",
+    "price": "$94.95",
+    "program": "awin:nitecore"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer",
+    "demand": null,
+    "value": 0.3,
+    "prior": 0.37,
+    "score": 0.089
+   }
+  },
+  {
+   "id": "product-wuben-x2-pro-plus",
+   "ptype": "product",
+   "question": "Is the 1,500-lumen magnetic flashlight that takes AA batteries worth $40?",
+   "axes": {
+    "battery": "AA",
+    "red": "yes",
+    "price": "50"
+   },
+   "why": "Partner light with AA compatibility, red light and a magnetic tail under $50. It tops the red-light line and is the partner contender on the AA and under-$50 lines.",
+   "sources": [
+    "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight"
+   ],
+   "asked": "Google suggests 'best flashlight with red light' and 'with magnetic base' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20flashlight%20with)",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Wuben X2 Pro+",
+     "why": "1,500 lm, 205 m claimed, two 14500s or AA, red + white, magnetic"
+    }
+   ],
+   "ours": [
+    "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No named test read. Find one, and the output on AA, before building. The White variant ($45.99) is unavailable.",
+   "product": {
+    "brand": "Wuben",
+    "name": "X2 Pro+ 1500 lm magnetic EDC flashlight",
+    "url": "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight",
+    "variant": "Black (Red and White light), id 48631578001648",
+    "price": "$39.99",
+    "program": "awin:wuben"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight",
+    "demand": null,
+    "value": 0.32,
+    "prior": 0.37,
+    "score": 0.083
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-09",
+   "what": "Nitecore launches UTL19: 1,800 lm, UV, green laser (Class 3R US), utility blade, $129.95 US",
+   "source": "https://www.notebookcheck.net/Nitecore-UTL19-Flashlight-with-an-integrated-retractable-cutter-blade.1443016.0.html",
+   "effect": "uv-and-laser, laser-pointer (new rival); product-nitecore-utl19"
+  },
+  {
+   "date": "2026-11-11",
+   "what": "The Gadgeteer updates its 10 best EDC flashlights: Wuben X1 Pro #1, Nitecore EDC37 #2, EDC17 and Wuben X5 listed",
+   "source": "https://the-gadgeteer.com/2026/11/01/10-best-edc-flashlights-2026/",
+   "effect": "edc-under-100, 10000-lumens-small"
+  },
+  {
+   "date": "2026-11-15",
+   "what": "Olight ArkTac Ultra hands-on: 1,800 lm, green laser + UV, $159, Black Friday (Nov 27) launch",
+   "source": "https://www.gsmgotech.com/2026/11/olight-arktac-ultra-hands-on-reveals.html",
+   "effect": "laser-pointer, uv-and-laser (rival to check)"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Wuben G6 Spark keyring light on Kickstarter: 500 lm, red, blade, $33.99; ships Jan 2027",
+   "source": "https://newatlas.com/knives-multitools/wuben-g6-spark-flashlight-500lm-blade-keyring/",
+   "effect": "none until it reaches wubenlight.com; candidate product page in 2027"
+  },
+  {
+   "date": "2026-11-24",
+   "what": "GearJunkie update: Fenix PD36R ACE best overall, Acebeam TAC 2AA budget, IMALENT MS32 brightest",
+   "source": "https://r.jina.ai/https://gearjunkie.com/outdoor/hiking/best-flashlights",
+   "effect": "price tiers, aa-backup, brightest-100k"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Wurkkos FC11C is $19.99 at Wurkkos but $35.99 on Amazon",
+   "source": "https://wurkkos.com/products/wurkkos-fc11c-nichia-519a-buck-circuit-flashlight",
+   "effect": "under-30 / under-50: ChatGPT's value pick can't be linked"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Wuben X1 Pro at $125.99 vs $174.99 compare-at",
+   "source": "https://www.wubenlight.com/products/wuben-x1-pro",
+   "effect": "10000-lumens-small"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-flashlight-with-laser-pointer",
+   "why": "Since it was published on Nov 6, three rivals need placing: Nitecore UTL19 (launched Nov 9; Class 3R US / Class 1 elsewhere, the same class-split trap the page explains), Olight ArkTac Ultra ($159, Nov 27), and partner Nitecore EDC17 (Class 3R <5 mW). The page drew 5 visits but 0 buy-link clicks, so check that its links point at the right variant."
+  }
+ ],
+ "unsourced": [
+  "Measured 30 s lumens for Archer 2A Pro, Acebeam TAC 2AA, Nitecore MT2A Pro, Wuben X2 Pro+, Olight Baton 4 Pro, Nitecore EDC17/EDC23/UTL19 and IMALENT GR36/LD35. Looked for ZeroAir/1Lumen numbers for these but didn't read any.",
+  "The mW limits for laser Classes 1/2/3R in 21 CFR 1040.10: eCFR redirected to an unblock page, and the FDA page gives hazard descriptions only.",
+  "The publication date and exact boost-mode rule of ANSI/PLATO FL 1-2025: the ANSI store returned 403 (proxy gave cookie text). Safariland says it was published in 2026 but gives no date.",
+  "Fenix PD36R ACE price on fenixlighting/fenix store (only Amazon's $109.95 read), so the 15% check is open.",
+  "Battery type of the Olight Baton 4 Pro on olight.com (the page read shows price and lumens only).",
+  "An Amazon listing for the Acebeam TAC 2AA (amzcheck search returned nothing).",
+  "Non-IMALENT lights over 100,000 lm (e.g. Acebeam) for the brightest line.",
+  "A 2026 CPSC recall of a handheld flashlight: the CPSC search found lanterns, button-cell lights and bike lights, no flashlight.",
+  "Wuben G6 Spark on wubenlight.com: not found by store search (Kickstarter only).",
+  "Headlamp questions for our WUBEN E7 and Nitecore NU20/NU25 records: no headlamp guides or suggestions were read for this flashlight map."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 72,
+  "cost_usd_list": 2.3930376
+ },
+ "built": "2026-12-08",
+ "name": "flashlights"
+}

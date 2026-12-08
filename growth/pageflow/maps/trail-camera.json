@@ -1,0 +1,1039 @@
+{
+ "cluster": "trail-camera",
+ "summary": "Shoppers choose a trail camera mainly by how it gets photos to them: SD card only, Wi-Fi near the camera or at home, or cellular with a data plan. Next come what they use it for, a price tier (under $50, under $100, $100-200) and, for cellular cameras, the monthly plan and the signal at the site. In the last 60 days Field & Stream published its tested 2026 cellular guide (Nov 20) with the Moultrie Edge 4 Solar and Browning Defender Pro Scout MAX HD DV tied for best overall and the SPYPOINT FLEX-M2 as best value; SPYPOINT now sells the satellite-backup FLEX-RANGE at $149.99; and FLEX-M2 and Edge 4 Solar prices have dropped below $100, which changes who wins the cellular under-$100 line.",
+ "axes": [
+  {
+   "id": "connection",
+   "label": "How photos reach you: SD card only, Wi-Fi near the camera, home Wi-Fi or long-range hub, cellular, satellite",
+   "kind": "feature",
+   "unit": "",
+   "rank": 1,
+   "why": "In 3 of 6 chats ChatGPT made this the first choice ('There are three main types': SD card, Wi-Fi/Bluetooth, cellular). Google suggestions complete 'best trail camera with...' as sd card, wifi to phone, cellular, without wifi, without cellular, and 'best trail camera that connects to home wifi'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20with",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "home router",
+     "why": "GardePro's E8 2.0 Pro listing says 'Unable to connect to home router'. Only the 3.0 Pro models and the Link hub system join home internet.",
+     "source": "https://gardepro.com/products/e8-2-0-pro"
+    },
+    {
+     "value": "satellite",
+     "why": "SPYPOINT bills the FLEX-RANGE as 'the world's 1st satellite trail camera'. It sends up to 250 photos a month where there is no cell coverage.",
+     "source": "https://www.spypoint.com/us/en/products/flex-range/01825.html"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What it is for: backyard wildlife, hunting, property security, farm",
+   "kind": "fit",
+   "unit": "",
+   "rank": 2,
+   "why": "ChatGPT asked about use in 6 of 6 chats. Suggestions include 'best trail cameras for hunting', 'for security' and 'for deer hunting'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "price",
+   "label": "Price of the camera",
+   "kind": "price",
+   "unit": "$",
+   "rank": 3,
+   "why": "ChatGPT asked about budget in 4 of 6 chats (Under $50 / Under $100 / $100-200). Google suggests 'best trail camera under $100' and 'under $50'. Outdoor Life sets its budget cutoff at $150.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20under",
+    "https://www.outdoorlife.com/gear/best-budget-trail-cameras/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "Most searched price tier ('best trail camera under $100'). Cellular cameras now sell under it: FLEX-M2 $59.99, Edge 4 Solar $99.99 on Amazon.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20under"
+    },
+    {
+     "value": "150",
+     "why": "Outdoor Life's budget cutoff, '25 percent of the most expensive camera, $150'.",
+     "source": "https://www.outdoorlife.com/gear/best-budget-trail-cameras/"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "label": "Monthly cost of the cellular data plan",
+   "kind": "price",
+   "unit": "$/month",
+   "rank": 4,
+   "why": "Google suggests 'best trail camera without subscription', 'cellular ... with free plans' and 'with cheapest plan'. ChatGPT ran plan and 3-year ownership-cost calculators in 2 of 6 chats. Field & Stream would not give a cellular camera 'Best Overall' in its budget guide because of service fees.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera",
+    "https://trailcampro.com/pages/trail-camera-data-plans"
+   ],
+   "breakpoints": [
+    {
+     "value": "0 (100 photos/month)",
+     "why": "SPYPOINT's free plan covers '100 photos/month or less'. No other brand on Trailcampro's plan page offers a free tier.",
+     "source": "https://trailcampro.com/pages/trail-camera-data-plans"
+    },
+    {
+     "value": "5.60",
+     "why": "GardePro Basic: $67.20 a year for 500 photos a month on the first camera. Monthly billing is $7.",
+     "source": "https://r.jina.ai/https://gardepro.com/products/gardepro-x66-3-0-pro-cellular-trail-camera"
+    },
+    {
+     "value": "18.75-25",
+     "why": "FLEX-RANGE satellite plan: $225 a year or $25 a month, required before field setup.",
+     "source": "https://www.spypoint.com/us/en/products/flex-range/01825.html"
+    }
+   ]
+  },
+  {
+   "id": "signal",
+   "label": "Cell signal at the camera site",
+   "kind": "fit",
+   "unit": "",
+   "rank": 5,
+   "why": "ChatGPT asked about reception in 2 of 6 chats (Strong / Weak / No signal). Google suggests 'best cellular trail camera for low signal'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "no signal",
+     "why": "With no cell coverage the only remote options are satellite (FLEX-RANGE) or a long-range Wi-Fi hub on home internet (GardePro Link 1.0, 1,600 ft typical).",
+     "source": "https://www.spypoint.com/us/en/products/flex-range/01825.html"
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "label": "How far the camera sees at night, and whether the flash glows",
+   "kind": "number",
+   "unit": "ft",
+   "rank": 6,
+   "why": "Google suggests 'best trail camera with night vision'. Trailcampro runs a same-night flash-range shootout of 40 cameras, and ChatGPT split picks on no-glow vs low-glow.",
+   "sources": [
+    "https://www.trailcampro.com/pages/2026-trailcampro-shootout",
+    "https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "Field & Stream: 'Anything at over 100 feet is impressive' (walk test from 20 to 120 ft).",
+     "source": "https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+    }
+   ]
+  },
+  {
+   "id": "trigger",
+   "label": "Trigger and recovery time (photo vs video)",
+   "kind": "number",
+   "unit": "s",
+   "rank": 7,
+   "why": "ChatGPT used trigger speed to split picks. Trailcampro measures photo and video trigger and recovery separately, and the two differ widely.",
+   "sources": [
+    "https://www.trailcampro.com/products/spypoint-flex-m",
+    "https://www.trailcampro.com/products/browning-strike-force-pro-x-1080"
+   ],
+   "breakpoints": [
+    {
+     "value": "recovery under ~4 s vs ~60 s",
+     "why": "Trailcampro measured 65.7 s picture recovery on the FLEX-M against 3.6 s on the FLEX-DARK. With the slow camera a second animal goes by unrecorded.",
+     "source": "https://www.trailcampro.com/products/spypoint-flex-m"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "label": "Power: AA batteries, built-in lithium, built-in or add-on solar",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "Google suggests 'best trail camera with solar panel' and 'best cellular trail camera with solar panel'. ChatGPT offered 'Prefer solar' and a solar camera type.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "built-in solar",
+     "why": "Trailcampro measured 2.9 months of picture battery life on the FLEX-S Dark without its solar panel. Its non-cellular T5NG Pro lasts 29.8 months on AAs, so solar matters mainly on cellular cameras.",
+     "source": "https://www.trailcampro.com/products/spypoint-flex-s-dark-cellular"
+    }
+   ]
+  },
+  {
+   "id": "wifi-range",
+   "label": "Wi-Fi reach from camera to phone or router",
+   "kind": "number",
+   "unit": "ft",
+   "rank": 9,
+   "why": "Google suggests 'best trail camera with wifi to phone'. Trailcampro recommends GardePro's Wi-Fi hub system 'if you have WiFi within 700 yards'.",
+   "sources": [
+    "https://trailcampro.com/pages/trail-camera-data-plans",
+    "https://gardepro.com/products/gardepro-link-3000ft-long-range-wifi-trail-camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "165",
+     "why": "Direct-to-phone Wi-Fi limit on GardePro E8/E9 (maker, open ground).",
+     "source": "https://gardepro.com/products/e8-2-0-pro"
+    },
+    {
+     "value": "1600",
+     "why": "GardePro Link 1.0 typical camera-to-hub reach through obstructions (3,000 ft line-of-sight).",
+     "source": "https://gardepro.com/products/gardepro-link-3000ft-long-range-wifi-trail-camera"
+    }
+   ]
+  }
+ ],
+ "rules": "Connection type comes before everything else. 'Wi-Fi' on most trail cameras means a hotspot to a phone within about 165 ft, not joining a home router; only GardePro's 3.0 Pro models and the Link/T6LRW hub system reach home internet. Treat 'no subscription' as SPYPOINT's free 100-photo plan, which sends previews, not HD. GardePro's cellular plans start at $7/month after a one-month trial. For performance, only Trailcampro's lab figures (trigger and recovery in photo and video mode, battery months at 35 photos a day, detection range, flash shootout rank) and named field tests (Field & Stream 2026 cellular, Outdoor Life) count. Maker trigger claims (0.1 s) and megapixels are not comparable: Trailcampro notes that most cameras are 5 MP native or less and interpolate. Field & Stream's battery percentages depend on the pack used (Moultrie with an aftermarket Power Mag II). Prices: GardePro sells the E5S for $56.99 on its own store against $69.99 on Amazon, so link the store. Amazon lists many bundles; link only the exact single-camera ASIN. The T5NG Pro and T6LRW are sold at Trailcampro, not gardepro.com.",
+ "field": [
+  {
+   "product": "GardePro E5 2.0",
+   "brand": "GardePro",
+   "ours": "gardepro-e5-2-0-non-cellular",
+   "link": "program",
+   "url": "https://gardepro.com/",
+   "price": "$65.99",
+   "price_read": "2026-12-07",
+   "figures": {
+    "connection": "SD card only"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro E5S",
+   "brand": "GardePro",
+   "ours": "gardepro-e5s-non-cellular-trail-camera",
+   "link": "program",
+   "url": "https://gardepro.com/products/gardepro-trail-camera-e5s",
+   "price": "$56.99 (Amazon B09ZLLH64Q $69.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "SD card only",
+    "trigger": "0.1 s (maker)",
+    "price": "56.99"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro A3S",
+   "brand": "GardePro",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://gardepro.com/products/a3s",
+   "price": "$69.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "SD card only",
+    "night": "100 ft (maker)",
+    "trigger": "0.1 s (maker)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro A80 Pro",
+   "brand": "GardePro",
+   "ours": "gardepro-a80-pro",
+   "link": "program",
+   "url": "https://gardepro.com/",
+   "price": "$94.99",
+   "price_read": "2026-12-07",
+   "figures": {
+    "connection": "Wi-Fi direct to phone"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro E8 2.0 Pro",
+   "brand": "GardePro",
+   "ours": "gardepro-e8-2-0-pro",
+   "link": "program",
+   "url": "https://gardepro.com/products/e8-2-0-pro",
+   "price": "$95.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "Wi-Fi direct only, 'Unable to connect to home router'",
+    "wifi-range": "165 ft"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro E9 3.0 Pro Home WiFi",
+   "brand": "GardePro",
+   "ours": "gardepro-e9-3-0-pro-home-wifi",
+   "link": "program",
+   "url": "https://gardepro.com/products/gardepro-e9-3-0-pro-wi-fi-trail-camera",
+   "price": "$119.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "home 2.4 GHz Wi-Fi or direct",
+    "wifi-range": "165 ft direct",
+    "night": "30 m (98 ft) 940 nm"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro E8 3.0 Pro Home WiFi",
+   "brand": "GardePro",
+   "ours": "gardepro-e8-3-0-pro-home-wifi",
+   "link": "program",
+   "url": "https://gardepro.com/",
+   "price": "$119.99",
+   "price_read": "2026-12-07",
+   "figures": {
+    "connection": "home 2.4 GHz Wi-Fi or direct"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro Link 1.0 (Hub + R3 2.0 Pro)",
+   "brand": "GardePro",
+   "ours": "gardepro-link-1-0-hub-r3-2-0-pro",
+   "link": "program",
+   "url": "https://gardepro.com/products/gardepro-link-3000ft-long-range-wifi-trail-camera",
+   "price": "$249.99",
+   "price_read": "2026-12-07",
+   "figures": {
+    "connection": "long-range Wi-Fi to hub on router",
+    "wifi-range": "1,600 ft typical / 3,000 ft line of sight",
+    "plan": "$0"
+   },
+   "tested_by": [
+    "Trailcampro: same hub system sold as T6LRW took #1 overall in the 2026 flash-range shootout, https://www.trailcampro.com/pages/2026-trailcampro-shootout"
+   ]
+  },
+  {
+   "product": "GardePro X66 Pro Max",
+   "brand": "GardePro",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://gardepro.com/products/x66-pro-max-ai-trail-camera",
+   "price": "$85.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "cellular, live view",
+    "plan": "from $5.60/mo (Basic 500 photos, annual)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GardePro T5NG Pro",
+   "brand": "GardePro",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.trailcampro.com/products/gardepro-t5ng-pro-non-cellular",
+   "price": "$99.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "SD card only",
+    "trigger": "0.51 s photo / 0.88 s video; recovery 1.4 s",
+    "night": "flash #2 of 40, non-cellular winner",
+    "power": "29.8 months on 8 AA"
+   },
+   "tested_by": [
+    "Trailcampro: 91/100, 120 ft detection, https://www.trailcampro.com/products/gardepro-t5ng-pro-non-cellular"
+   ]
+  },
+  {
+   "product": "GardePro T6LRW starter package",
+   "brand": "GardePro",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.trailcampro.com/products/gardepro-t56lrw-wireless-starter-package-wifi",
+   "price": "$219.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "long-range Wi-Fi to hub",
+    "night": "flash #1 overall of 40",
+    "plan": "free, or $3/mo first camera"
+   },
+   "tested_by": [
+    "Trailcampro 2026 shootout flash overall winner, https://www.trailcampro.com/pages/2026-trailcampro-shootout"
+   ]
+  },
+  {
+   "product": "SPYPOINT FLEX-M2",
+   "brand": "SPYPOINT",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GXWRZK7N",
+   "price": "$59.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "cellular dual-SIM",
+    "plan": "free 100 photos/mo",
+    "trigger": "0.4 s (F&S)"
+   },
+   "tested_by": [
+    "Field & Stream 2026: Best Value, deer seen beyond 90 ft, https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ]
+  },
+  {
+   "product": "SPYPOINT FLEX-DARK",
+   "brand": "SPYPOINT",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DWHHHYJD",
+   "price": "$119.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "plan": "free 100 photos/mo",
+    "trigger": "0.37 s photo, recovery 3.6 s",
+    "night": "cellular flash winner, #5 of 40",
+    "power": "3.9 months"
+   },
+   "tested_by": [
+    "Trailcampro: 78/100, 110 ft, https://www.trailcampro.com/products/spypoint-flex-dark"
+   ]
+  },
+  {
+   "product": "SPYPOINT FLEX-S Dark",
+   "brand": "SPYPOINT",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HM7XF7JC",
+   "price": "$149.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "built-in solar; 2.9 months without it",
+    "trigger": "0.41 s photo, recovery 3.1 s",
+    "night": "#6 of 40",
+    "plan": "free 100 photos/mo"
+   },
+   "tested_by": [
+    "Trailcampro: 90/100, https://www.trailcampro.com/products/spypoint-flex-s-dark-cellular"
+   ]
+  },
+  {
+   "product": "SPYPOINT FLEX-RANGE",
+   "brand": "SPYPOINT",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HJ5MCSYN",
+   "price": "$149.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "cellular + satellite",
+    "plan": "$18.75-25/mo; 250 satellite photos/mo",
+    "trigger": "0.3 s (maker)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Moultrie Edge 4 Solar",
+   "brand": "Moultrie",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0H9V6SKRV",
+   "price": "$99.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "integrated solar",
+    "trigger": ".4-.5 s",
+    "night": "100 ft"
+   },
+   "tested_by": [
+    "Field & Stream 2026: Best Overall (tie), battery never under 80% with Power Mag II, https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ]
+  },
+  {
+   "product": "Moultrie Edge 3 Pro",
+   "brand": "Moultrie",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FK6Q55N2",
+   "price": "$107.98",
+   "price_read": "2026-12-08",
+   "figures": {
+    "trigger": "0.3 s (maker)"
+   },
+   "tested_by": [
+    "Trailcampro 2026 shootout: cellular detection winner, https://www.trailcampro.com/pages/2026-trailcampro-shootout"
+   ]
+  },
+  {
+   "product": "Tactacam REVEAL X 3.0",
+   "brand": "Tactacam",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0D7FQNM38",
+   "price": "$99.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "cellular"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Tactacam REVEAL Pro 4.0 Solar",
+   "brand": "Tactacam",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HGTR63QS",
+   "price": "$199.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "solar",
+    "trigger": ".35 s (Pro 4.0, F&S)",
+    "night": "80 ft no-glow"
+   },
+   "tested_by": [
+    "Field & Stream 2026: Pro 4.0 Stealthiest; 12 min to first photo, https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ]
+  },
+  {
+   "product": "Browning Defender Pro Scout MAX HD DV",
+   "brand": "Browning",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0H1T8PNNY",
+   "price": "$149.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "trigger": ".25 s",
+    "night": "seen 10-120 ft",
+    "power": "~90% after 60 days on 8 AA"
+   },
+   "tested_by": [
+    "Field & Stream 2026: Best Overall (tie), https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ]
+  },
+  {
+   "product": "Bushnell Core S-4K No Glow",
+   "brand": "Bushnell",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B096T1FZTW",
+   "price": "$116.96",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "SD card only",
+    "power": "21 months",
+    "night": "#23 of 40 (our page research)"
+   },
+   "tested_by": [
+    "Trailcampro: 81/100, trigger/detection 94/100, https://www.trailcampro.com/products/bushnell-s-4k-no-glow"
+   ]
+  },
+  {
+   "product": "Bushnell Core DS-4K No Glow",
+   "brand": "Bushnell",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B09DHL4S6J",
+   "price": "$179.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "connection": "SD card only",
+    "power": "25 months"
+   },
+   "tested_by": [
+    "Trailcampro: 93/100; 'limited flash range', https://www.trailcampro.com/products/bushnell-core-ds-4k-no-glow"
+   ]
+  },
+  {
+   "product": "Browning Strike Force Pro X 1080",
+   "brand": "Browning",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.trailcampro.com/products/browning-strike-force-pro-x-1080",
+   "price": "$139.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "trigger": "0.18 s photo, recovery 0.6 s; 0.29 s video",
+    "night": "#8 of 40",
+    "power": "22.5 months"
+   },
+   "tested_by": [
+    "Trailcampro: trigger/detection 95/100, 90 ft, https://www.trailcampro.com/products/browning-strike-force-pro-x-1080"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "cellular-under-100",
+   "ptype": "numbered",
+   "question": "what's the best cellular trail camera under $100",
+   "axes": {
+    "price": "100",
+    "connection": "cellular"
+   },
+   "why": "$100 is the most searched trail-camera price tier, and cellular cameras now sell under it: the FLEX-M2 at $59.99 and the Edge 4 Solar at $99.99 on Amazon, against $169.99 when Field & Stream tested it.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20under",
+    "https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ],
+   "asked": "Google suggests 'best trail camera under $100' and 'best cellular trail camera for the money'. ChatGPT offered 'Under $100' in 4 of 6 chats (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Moultrie Edge 4 Solar",
+     "why": "Field & Stream 2026 Best Overall (tie); integrated solar; 100 ft; $99.99 on Amazon"
+    },
+    {
+     "product": "SPYPOINT FLEX-M2",
+     "why": "Field & Stream 2026 Best Value; 0.4 s; free 100-photo plan; $59.99"
+    },
+    {
+     "product": "Tactacam REVEAL X 3.0",
+     "why": "$99.99 on Amazon. No 2026 named test was read; it holds third only because there is no tested rival under $100"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0H9V6SKRV",
+    "https://www.amazon.com/dp/B0GXWRZK7N"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check that the Edge 4 Solar Amazon $99.99 is the single camera and that it is not more than 15% above Moultrie's own price. GardePro X66 Pro Max $85.99 and X66 Pro $59.99 are partner cellular cameras with no named test, and their plans have no free tier. The X66 3.0 Pro shows every variant sold out (2026-12-08). Moultrie Edge 3 Pro, the Trailcampro cellular detection winner, is $107.98, just over the line.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0H9V6SKRV, https://www.amazon.com/dp/B0GXWRZK7N",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.505
+   }
+  },
+  {
+   "id": "no-signal-remote",
+   "ptype": "finder",
+   "question": "which trail camera can send me photos where there's no cell signal",
+   "axes": {
+    "signal": "no signal",
+    "connection": "satellite or long-range Wi-Fi"
+   },
+   "why": "With no cell coverage a cellular camera cannot send anything. Only satellite (FLEX-RANGE, 250 photos a month at $18.75-25/month) or a long-range Wi-Fi hub that reaches home internet (GardePro Link 1.0, 1,600 ft typical, no plan) can.",
+   "sources": [
+    "https://www.spypoint.com/us/en/products/flex-range/01825.html",
+    "https://gardepro.com/products/gardepro-link-3000ft-long-range-wifi-trail-camera"
+   ],
+   "asked": "Google suggests 'best cellular trail camera for low signal'. ChatGPT offered 'No cellular reception' in 2 of 6 chats (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "SPYPOINT FLEX-RANGE",
+     "why": "Satellite backup anywhere in North America, up to 6 syncs a day, 250 photos a month; $149.99 plus a $225/yr plan"
+    },
+    {
+     "product": "GardePro Link 1.0 (Hub + R3 2.0 Pro)",
+     "why": "No plan; 1,600 ft typical to a hub on your router; works only within that range of home internet"
+    },
+    {
+     "product": "GardePro T6LRW starter",
+     "why": "Same hub system at Trailcampro, #1 in its 2026 flash shootout; $219.95"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0HJ5MCSYN",
+    "gardepro-link-1-0-hub-r3-2-0-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The page has to split the two cases: remote land far from any building (satellite) and land within about 1,600 ft of a house with internet (Link). Our own research found the Link reached about 384 ft in GardePro's dense-forest test, so give the forest figure. The FLEX-RANGE page shows both 'In Stock' and an out-of-stock notice, so recheck before publishing.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0HJ5MCSYN, gardepro-link-1-0-hub-r3-2-0-pro",
+    "demand": 0.0,
+    "value": 0.48,
+    "prior": 1.26,
+    "score": 0.302
+   }
+  },
+  {
+   "id": "cellular-solar",
+   "ptype": "finder",
+   "question": "which cellular trail camera has a built-in solar panel",
+   "axes": {
+    "power": "built-in solar",
+    "connection": "cellular"
+   },
+   "why": "Cellular cameras drain batteries fast: Trailcampro measured 2.9 months on the FLEX-S Dark without its panel. A built-in panel means fewer trips to swap batteries.",
+   "sources": [
+    "https://www.trailcampro.com/products/spypoint-flex-s-dark-cellular",
+    "https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/"
+   ],
+   "asked": "Google suggests 'best cellular trail camera with solar panel' and 'best trail camera with solar panel'. ChatGPT offered 'Prefer solar' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Moultrie Edge 4 Solar",
+     "why": "Field & Stream 2026 Best Overall (tie); battery stayed above 80%; $99.99 Amazon"
+    },
+    {
+     "product": "SPYPOINT FLEX-S Dark",
+     "why": "Trailcampro 90/100; 0.41 s, 3.1 s recovery; flash #6 of 40; free 100-photo plan; $149.99"
+    },
+    {
+     "product": "Tactacam REVEAL Pro 4.0 Solar",
+     "why": "Field & Stream named the Pro 4.0 Stealthiest (.35 s, 80 ft no-glow); $199.99"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0H9V6SKRV",
+    "https://www.amazon.com/dp/B0HM7XF7JC"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Field & Stream ran the Edge 4 with an aftermarket $50 Power Mag II, so its battery result is not the stock pack. Also check the Browning Defender Pro Scout Max HD Solar (B0H6C7WSB9, $154.25). GardePro has no camera with a built-in panel, only the separate SP350/SP1000/SP1100 panels.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0H9V6SKRV, https://www.amazon.com/dp/B0HM7XF7JC",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.26,
+    "score": 0.315
+   }
+  },
+  {
+   "id": "sd-under-100",
+   "ptype": "numbered",
+   "question": "what's the best trail camera under $100 with no monthly fee",
+   "axes": {
+    "price": "100",
+    "connection": "SD card only"
+   },
+   "why": "$100 is the most searched price tier, and a camera that only records to an SD card has no plan to pay for. Trailcampro's 2026 non-cellular flash winner (T5NG Pro) sells at $99.95.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20under",
+    "https://www.trailcampro.com/products/gardepro-t5ng-pro-non-cellular"
+   ],
+   "asked": "Google suggests 'best trail camera under $100' and 'best trail camera with sd card'. ChatGPT offered 'SD card, no monthly fee' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20with).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GardePro T5NG Pro",
+     "why": "Trailcampro 91/100; 0.51 s trigger; flash #2 of 40; 29.8-month battery; $99.95"
+    },
+    {
+     "product": "GardePro A3S",
+     "why": "GardePro says Trailcampro recommends it; 0.1 s and 100 ft (maker); $69.99"
+    },
+    {
+     "product": "GardePro E5S",
+     "why": "$56.99 at GardePro; 3 PIR, 0.1 s (maker)"
+    }
+   ],
+   "ours": [
+    "https://gardepro.com/products/a3s",
+    "gardepro-e5s-non-cellular-trail-camera"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Ranks 2 and 3 rest on maker claims: before publishing, get Trailcampro figures for the A3S, E5S and E5 2.0 (Trailcampro returned 403 on 2026-12-08). The T5NG Pro is sold only at Trailcampro. The E5S costs $69.99 on Amazon, 23% above GardePro's $56.99, so link the store. Bushnell Core S-4K at $116.96 and Browning Strike Force Pro X 1080 at $139.95 sit above the line.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://gardepro.com/products/a3s, gardepro-e5s-non-cellular-trail-camera",
+    "demand": 0.0,
+    "value": 0.48,
+    "prior": 2.02,
+    "score": 0.388
+   }
+  },
+  {
+   "id": "product-a3s",
+   "ptype": "product",
+   "question": "is the $70 sd-card trail camera trailcampro recommends any good",
+   "axes": {
+    "price": "69.99"
+   },
+   "why": "A partner product with no record that places second on the SD-card under-$100 line. GardePro's listing headlines it 'Best Value Non-Cellular Trail Camera Under $100 - Recommended by TrailCamPro'.",
+   "sources": [
+    "https://gardepro.com/products/a3s"
+   ],
+   "asked": "ChatGPT named the GardePro A3S as a budget pick (~$45-75 tier) in the choices it offered shoppers.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GardePro T5NG Pro",
+     "why": "Trailcampro 91/100 at $99.95"
+    },
+    {
+     "product": "GardePro A3S",
+     "why": "$69.99, 0.1 s, 100 ft (maker)"
+    },
+    {
+     "product": "GardePro E5S",
+     "why": "$56.99"
+    }
+   ],
+   "ours": [
+    "https://gardepro.com/products/a3s"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Our page research found the A3S takes outside 12 V power only through a 4.0 x 1.7 mm plug and fits only the MB100 security box. Source Trailcampro's test figures before publishing.",
+   "product": {
+    "brand": "GardePro",
+    "name": "A3S Non-Cellular Trail Camera",
+    "url": "https://gardepro.com/products/a3s",
+    "variant": "single",
+    "price": "$69.99 (2026-12-08)",
+    "program": "awin:gardepro"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://gardepro.com/products/a3s",
+    "demand": null,
+    "value": 0.48,
+    "prior": 0.46,
+    "score": 0.177
+   }
+  },
+  {
+   "id": "home-wifi",
+   "ptype": "finder",
+   "question": "which trail camera connects to my home wifi",
+   "axes": {
+    "connection": "home router"
+   },
+   "why": "Most 'Wi-Fi' trail cameras only hotspot to a phone within about 165 ft. GardePro's E8 2.0 Pro listing says 'Unable to connect to home router'.",
+   "sources": [
+    "https://gardepro.com/products/e8-2-0-pro",
+    "https://gardepro.com/products/gardepro-e9-3-0-pro-wi-fi-trail-camera"
+   ],
+   "asked": "Google suggests 'best trail camera that connects to home wifi' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GardePro Link 1.0 (Hub + R3 2.0 Pro)",
+     "why": "1,600 ft typical; up to 16 cameras; T6LRW twin won Trailcampro's 2026 flash overall"
+    },
+    {
+     "product": "GardePro E9 3.0 Pro Home WiFi",
+     "why": "Joins 2.4 GHz home Wi-Fi directly; $119.99"
+    },
+    {
+     "product": "GardePro E8 3.0 Pro Home WiFi",
+     "why": "Joins 2.4 GHz home Wi-Fi; $119.99"
+    }
+   ],
+   "ours": [
+    "gardepro-link-1-0-hub-r3-2-0-pro",
+    "gardepro-e9-3-0-pro-home-wifi"
+   ],
+   "ours_rank": 1,
+   "covered_by": "trail-camera-that-connects-to-home-wifi",
+   "notes": "Already covered (2 visits). Keep its warning about the lookalike 2.0 models.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /trail-camera-that-connects-to-home-wifi"
+   }
+  },
+  {
+   "id": "free-plan-cellular",
+   "ptype": "finder",
+   "question": "which cellular trail camera works without a subscription",
+   "axes": {
+    "plan": "0 (100 photos/month)"
+   },
+   "why": "SPYPOINT is the only brand on Trailcampro's plan comparison with a free tier, 100 photos a month.",
+   "sources": [
+    "https://trailcampro.com/pages/trail-camera-data-plans"
+   ],
+   "asked": "Google suggests 'best trail camera without subscription' and 'cellular ... with free plans' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20cellular%20trail%20camera).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "SPYPOINT FLEX-DARK",
+     "why": "Cellular flash winner; 3.6 s recovery; $119.99"
+    },
+    {
+     "product": "SPYPOINT FLEX-S Dark",
+     "why": "Trailcampro 90/100, solar; $149.99"
+    },
+    {
+     "product": "SPYPOINT FLEX-M2",
+     "why": "Field & Stream Best Value; $59.99"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0DWHHHYJD"
+   ],
+   "ours_rank": 1,
+   "covered_by": "cellular-trail-camera-without-subscription",
+   "notes": "Covered. Add the FLEX-M2 now that it costs $59.99 and has Field & Stream's Best Value.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /cellular-trail-camera-without-subscription"
+   }
+  },
+  {
+   "id": "sd-night",
+   "ptype": "finder",
+   "question": "which trail camera without wifi sees farthest at night",
+   "axes": {
+    "night": "flash shootout rank",
+    "connection": "SD card only"
+   },
+   "why": "Trailcampro's 2026 same-night flash shootout of 40 cameras ranks non-cellular cameras directly.",
+   "sources": [
+    "https://www.trailcampro.com/pages/2026-trailcampro-shootout"
+   ],
+   "asked": "Google suggests 'best trail camera with night vision' and 'best trail camera without wifi' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20trail%20camera%20with).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GardePro T5NG Pro",
+     "why": "Non-cellular flash winner, #2 overall"
+    },
+    {
+     "product": "Alpha Cam Plus",
+     "why": "#3 of 40"
+    },
+    {
+     "product": "Alpha Cam Premium",
+     "why": "#4 of 40"
+    }
+   ],
+   "ours": [],
+   "ours_rank": 0,
+   "covered_by": "best-trail-camera-without-wifi-sd-card",
+   "notes": "None of the top three is on Amazon or gardepro.com. Spypoint Force 4K (#7) and Browning Strike Force Pro X 1080 (#8) are the nearest that might be linkable; check Amazon for exact single-unit listings.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "none of the top three can be linked, Amazon included"
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-20",
+   "what": "Field & Stream published 'The Best Cellular Trail Cameras of 2026, Tested': Moultrie Edge 4 Solar and Browning Defender Pro Scout MAX HD DV tie for Best Overall, SPYPOINT FLEX-M2 Best Value, Tactacam Reveal Pro 4.0 Stealthiest",
+   "source": "https://www.fieldandstream.com/outdoor-gear/best-cellular-trail-camera/",
+   "effect": "cellular-under-100, cellular-solar"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "SPYPOINT FLEX-M2 on sale at $59.99 (list $79.99) on spypoint.com; Amazon matches",
+   "source": "https://r.jina.ai/https://www.spypoint.com/us/en/cellular-trail-cameras",
+   "effect": "cellular-under-100; free-plan-cellular"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Moultrie Edge 4 Solar at $99.99 on Amazon, against $169.99 in Field & Stream's test",
+   "source": "https://www.amazon.com/dp/B0H9V6SKRV",
+   "effect": "puts it inside cellular-under-100; cellular-solar"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "SPYPOINT FLEX-RANGE satellite + cellular camera listed 'New / Now available' at $149.99 with a $225/yr satellite plan (launch date not stated)",
+   "source": "https://www.spypoint.com/us/en/products/flex-range/01825.html",
+   "effect": "opens no-signal-remote"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "GardePro X66 3.0 Pro shows every pack and bundle variant sold out",
+   "source": "https://r.jina.ai/https://gardepro.com/products/gardepro-x66-3-0-pro-cellular-trail-camera",
+   "effect": "removes GardePro's 4K cellular pick from cellular-under-100"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-motion-activated-trail-cameras",
+   "why": "'Motion-activated' describes every trail camera, so it is not a line a shopper decides on, and the page drew 0 visits. Recast it around measured trigger and recovery (photo vs video), using Trailcampro's 0.18 s Browning Strike Force Pro X 1080 and the 65.7 s FLEX-M recovery, or fold it into the SD-card lines."
+  },
+  {
+   "page": "best-trail-camera-without-wifi-sd-card",
+   "why": "If it links the GardePro E5S through Amazon ($69.99), switch to the GardePro store ($56.99, awin): Amazon is 23% above the maker price. None of its night-flash top three can be linked."
+  }
+ ],
+ "unsourced": [
+  "SPYPOINT paid plan prices and the free plan's preview-only terms: spypoint.com plans URLs returned 404/503 on 2026-12-08",
+  "Moultrie, Tactacam, Bushnell and Browning plan prices: shown only as images on Trailcampro's plan page",
+  "Trailcampro lab figures for GardePro A3S, E5S, E5 2.0, E9/E8 3.0 Pro and Moultrie Edge 4 Solar: Trailcampro returned 403 after several reads",
+  "Trailcampro 2026 detection and transmission shootout numbers: the results are shown only as images",
+  "Any named test of a camera under $50",
+  "FLEX-RANGE launch date",
+  "Moultrie's own US price for the Edge 4 Solar, needed for the 15% Amazon check",
+  "An exact single-camera Amazon listing for the Tactacam Reveal X 4.0 and Browning Strike Force Pro X 1080 (only bundles found)"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 58,
+  "cost_usd_list": 1.9277693
+ },
+ "built": "2026-12-08",
+ "name": "trail cameras"
+}

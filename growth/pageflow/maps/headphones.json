@@ -1,0 +1,894 @@
+{
+ "cluster": "headphones",
+ "summary": "Most shoppers pick by price tier first ($50, $100 and $200 are the tiers search suggestions complete and ChatGPT asks about). Next they choose a form (over-ear, sealed earbuds or open-ear), then one use that rules things out: noise cancelling for flights and offices, sleep, workouts, calls or a game console. Since early October, soundcore has pulled the Space Q45 (RTINGS' best under $200) from its US store, the AirPods 5 have become SoundGuys' only open-ear pick with true ANC (and cost $89 on Amazon against Apple's $129), and RTINGS' under-$100 gaming pick, the Turtle Beach Stealth 600 Gen 3, costs $138.99 on Amazon today, well over its tier.",
+ "axes": [
+  {
+   "id": "price",
+   "label": "Budget",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "ChatGPT asked about budget in 6 of 6 chats and split its picks into under $100, under $200 and under $400. Google completes 'best headphones under' with 100, 200, 500, 50 and 300, and 'best earbuds under' with 100, 50, 200 and 150. RTINGS and SoundGuys each publish one guide per price tier.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+headphones+under",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+earbuds+under",
+    "https://www.rtings.com/headphones/reviews/best/by-price/under-100"
+   ],
+   "breakpoints": [
+    {
+     "value": "50",
+     "why": "A searched tier ('best earbuds under 50', 'best earbuds under $50 with noise cancelling'). RTINGS keeps a separate under-$50 earbuds guide and notes that its top pick, the Space A40, sometimes goes over $50.",
+     "source": "https://www.rtings.com/headphones/reviews/best/earbuds-under-50"
+    },
+    {
+     "value": "100",
+     "why": "The tier searched most for both forms ('best headphones under $100 with noise cancelling', 'best earbuds under $100 with noise cancelling'). RTINGS and SoundGuys each run an under-$100 list.",
+     "source": "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/"
+    },
+    {
+     "value": "200",
+     "why": "Second on 'best headphones under', and the tier ChatGPT used for the Momentum 4 and JBL Tour One M3. RTINGS has an under-$200 guide.",
+     "source": "https://www.rtings.com/headphones/reviews/best/by-price/under-200"
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "label": "Over-ear, sealed earbuds or open-ear",
+   "kind": "fit",
+   "unit": "",
+   "rank": 2,
+   "why": "ChatGPT assumed over-ear or earbuds in 4 of 6 chats. Google suggestions split 'best headphones', 'best earbuds' and 'best open ear earbuds' into separate trees. SoundGuys says open-ear designs quiet surroundings but 'neither comes close to sealed noise canceling earbuds'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+open+ear+earbuds",
+    "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+   ],
+   "breakpoints": [
+    {
+     "value": "open-ear",
+     "why": "Open-ear means no seal. The best open-ear ANC SoundGuys measured (AirPods 5) cut 59%, against 76-84% for sealed earbuds under $100.",
+     "source": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+    }
+   ]
+  },
+  {
+   "id": "anc",
+   "label": "How much outside noise it removes (SoundGuys' average noise reduction)",
+   "kind": "number",
+   "unit": "%",
+   "rank": 3,
+   "why": "'Maximum noise cancellation' was a choice in ChatGPT's 'what matters most' question, and ChatGPT quoted SoundGuys' percentages to rank earbuds. 'With noise cancelling' completes both the under-$50 and under-$100 searches. RTINGS orders its tiers largely by ANC.",
+   "sources": [
+    "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/",
+    "https://www.rtings.com/headphones/reviews/best/headphones",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+noise+cancelling+headphones"
+   ],
+   "breakpoints": [
+    {
+     "value": "59",
+     "why": "AirPods 5, the best open-ear ANC SoundGuys measured. It is the ceiling for open-ear.",
+     "source": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+    },
+    {
+     "value": "84",
+     "why": "Soundcore Liberty 4 NC, the top measured ANC among SoundGuys' under-$100 earbuds (others 76-83%).",
+     "source": "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What they're for: sleep, workouts, calls, flights, gaming",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "ChatGPT asked about use in 3 of 6 chats (gym, travel, calls, gaming, studying). Google completes 'best headphones for' with working out, running, gaming, sleeping and ps5, and 'best earbuds for' with running, sleeping and phone calls.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+headphones",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+earbuds"
+   ],
+   "breakpoints": [
+    {
+     "value": "sleep",
+     "why": "Sleep earbuds are their own class: tiny buds, mostly without ANC. Of SoundGuys' sleep earbuds, only the Sleep A30 has active noise cancelling. The others (Ozlo Sleepbuds 2, Sleep A20) are passive.",
+     "source": "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "label": "Sweat and water rating",
+   "kind": "feature",
+   "unit": "IP",
+   "rank": 5,
+   "why": "Running and working out are the top use completions. SoundGuys gives the minimum rating for workouts.",
+   "sources": [
+    "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+   ],
+   "breakpoints": [
+    {
+     "value": "IPX4",
+     "why": "SoundGuys: 'look for at least an IPX4 rating' for workouts or rain.",
+     "source": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+    },
+    {
+     "value": "IP55/IP57",
+     "why": "SoundGuys: these add dust and stronger water protection, 'though that doesn't make them swim-proof'.",
+     "source": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+    }
+   ]
+  },
+  {
+   "id": "battery_anc",
+   "label": "Hours per charge with noise cancelling on",
+   "kind": "number",
+   "unit": "h",
+   "rank": 6,
+   "why": "'Battery life' was a choice in ChatGPT's 'what matters most' question. Google completes 'headphones with longest battery life' and 'earbuds with longest battery life without case'. RTINGS cites ANC-on hours for every pick.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=headphones+with+longest+battery",
+    "https://www.rtings.com/headphones/reviews/best/headphones"
+   ],
+   "breakpoints": [
+    {
+     "value": "8",
+     "why": "One night of sleep. SoundGuys reports the Ozlo Sleepbuds 2 had about 30% left after 8 h of streaming. Soundcore rates the Sleep A30 at about 6 h with ANC on all night at high volume, so ANC sleep buds may not last a full night with ANC on.",
+     "source": "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/"
+    }
+   ]
+  },
+  {
+   "id": "volume_limit",
+   "label": "Maximum volume for children's headphones",
+   "kind": "number",
+   "unit": "dBA",
+   "rank": 7,
+   "why": "Google completes 'best headphones for kids' with plane, school, noise cancelling and wireless. Wirecutter calls the 85 dBA cap a key safety feature, citing WHO guidance.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+headphones+for+kids",
+    "https://www.nytimes.com/wirecutter/reviews/best-kids-headphones/"
+   ],
+   "breakpoints": [
+    {
+     "value": "85",
+     "why": "Wirecutter found 'up to one-third' of kids' headphones went over 85 dB with pink noise and 'nearly half' with music. The PuroQuiet-Plus reached 92.3 dBA in wired ANC mode.",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-kids-headphones/"
+    }
+   ]
+  }
+ ],
+ "rules": "Noise reduction has to come from one lab: SoundGuys' 'average reduction in perceived outside noise' (%) or RTINGS' ratings, never maker claims like '98.5%' (Liberty 4 NC) or '98%' (Space A40), which have no common test. Open-ear 'noise reduction' (Shokz OpenFit Pro) is not sealed ANC. Battery figures must say ANC on or off, and with the LDAC codec where the page is about LDAC. Maker headlines are often ANC-off and case-included: SoundGuys measured the EarFun Air Pro 4+ at 6 h 17 min with ANC on. Price tiers use today's price at the maker's US store, or the price through our link with its code, and the date. RTINGS often places picks at a tier the product only reaches on sale (Space A40 'can exceed $50' and costs $99.99 at soundcore today; Stealth 600 Gen 3 is $138.99 on Amazon). Sleep A30 and Sleep A30 Special share one soundcore page; SoundGuys tested the Special. Check that Amazon ASINs are the exact item: 'Soundcore Q30 50H' listings differ from the Life Q30. Check every RTINGS pick against the store: the Space Q45 is gone from soundcore US.",
+ "field": [
+  {
+   "product": "Soundcore Liberty 4 NC",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.soundcore.com/products/liberty-4-nc-a3947z11",
+   "price": "$99.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "anc": "84%",
+    "battery_anc": "9 h 53 min (SoundGuys)",
+    "form": "earbuds"
+   },
+   "tested_by": [
+    "SoundGuys: 84% average noise reduction, 9 h 53 min with ANC on, https://www.soundguys.com/best-wireless-earbuds-under-100-20397/"
+   ]
+  },
+  {
+   "product": "CMF Buds 2 Plus",
+   "brand": "CMF by Nothing",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/",
+   "price": "$69 (SoundGuys MSRP; not read at store)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "anc": "83%",
+    "battery_anc": "10 h 22 min ANC off (SoundGuys)",
+    "form": "earbuds"
+   },
+   "tested_by": [
+    "SoundGuys: 83% noise reduction, https://www.soundguys.com/best-wireless-earbuds-under-100-20397/"
+   ]
+  },
+  {
+   "product": "SOUNDPEATS Air5 Pro",
+   "brand": "SOUNDPEATS",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/",
+   "price": "$79.99 (SoundGuys MSRP; not read at store)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "anc": "83%",
+    "battery_anc": "3 h 54 min (SoundGuys)",
+    "form": "earbuds"
+   },
+   "tested_by": [
+    "SoundGuys: 83% noise reduction, 3 h 54 min ANC on, https://www.soundguys.com/best-wireless-earbuds-under-100-20397/"
+   ]
+  },
+  {
+   "product": "EarFun Air Pro 4+",
+   "brand": "EarFun",
+   "ours": "earfun-air-pro-4-plus",
+   "link": "program",
+   "url": "https://www.myearfun.com/",
+   "price": "$99.99 store; $75.99 through our link",
+   "price_read": "2026-12-07",
+   "figures": {
+    "anc": "80%",
+    "battery_anc": "6 h 17 min (SoundGuys)",
+    "form": "earbuds"
+   },
+   "tested_by": [
+    "SoundGuys: 80% noise reduction, 6 h 17 min ANC on, https://www.soundguys.com/best-wireless-earbuds-under-100-20397/"
+   ]
+  },
+  {
+   "product": "EarFun Air Pro 4",
+   "brand": "EarFun",
+   "ours": "earfun-air-pro-4",
+   "link": "program",
+   "url": "https://www.myearfun.com/",
+   "price": "$79.99 store (compare-at $89.99); $53.16 through our link",
+   "price_read": "2026-12-08",
+   "figures": {
+    "form": "earbuds",
+    "battery_anc": "7.5 h (EarFun)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Soundcore Space A40",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.soundcore.com/products/space-a40-a3936011",
+   "price": "$99.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "battery_anc": "8 h (soundcore and RTINGS)",
+    "form": "earbuds"
+   },
+   "tested_by": [
+    "RTINGS: best earbuds under $50 overall, ANC strong against plane rumble and chatter, https://www.rtings.com/headphones/reviews/best/earbuds-under-50"
+   ]
+  },
+  {
+   "product": "Soundcore Life Q30",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B08Q89DN6V",
+   "price": "$69.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "battery_anc": "about 44 h (RTINGS)",
+    "form": "over-ear"
+   },
+   "tested_by": [
+    "RTINGS: top over-ear pick under $100, best ANC on the list, about 44 h, https://www.rtings.com/headphones/reviews/best/by-price/under-100"
+   ]
+  },
+  {
+   "product": "CMF Headphone Pro",
+   "brand": "CMF by Nothing",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.rtings.com/headphones/reviews/best/by-price/under-100",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "battery_anc": "37 h with LDAC, 46.1 h with AAC (RTINGS)",
+    "form": "over-ear"
+   },
+   "tested_by": [
+    "RTINGS: ANC 'excellent across the frequency spectrum', https://www.rtings.com/headphones/reviews/best/by-price/under-100"
+   ]
+  },
+  {
+   "product": "Soundcore Space One",
+   "brand": "soundcore",
+   "ours": "soundcore-space-one",
+   "link": "program",
+   "url": "https://www.soundcore.com/",
+   "price": "$99.99 store; $80.00 with AFSC20",
+   "price_read": "2026-12-07",
+   "figures": {
+    "battery_anc": "40 h (soundcore)",
+    "form": "over-ear"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Soundcore Space 2",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.soundcore.com/blogs/headphones/soundcore-space-q45-discontinued",
+   "price": "$129.99 (soundcore blog)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "form": "over-ear"
+   },
+   "tested_by": [
+    "RTINGS: notable mention under $200 for long battery and comfort, https://www.rtings.com/headphones/reviews/best/by-price/under-200"
+   ]
+  },
+  {
+   "product": "EarFun Wave Pro X",
+   "brand": "EarFun",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.myearfun.com/",
+   "price": "$129.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "form": "over-ear"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Soundcore Sleep A30 / A30 Special",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
+   "price": "$199.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "use": "sleep, ANC",
+    "battery_anc": "about 6 h all night with ANC on at high volume (soundcore); original A30 7 h 33 min (SoundGuys)"
+   },
+   "tested_by": [
+    "SoundGuys: best sleep earbuds overall, ANC works best at 20-200 Hz, https://www.soundguys.com/best-headphones-for-sleeping-2-164435/"
+   ]
+  },
+  {
+   "product": "Ozlo Sleepbuds 2",
+   "brand": "Ozlo",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/",
+   "price": "$279 (SoundGuys MSRP)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "use": "sleep, no ANC",
+    "battery_anc": "n/a (no ANC); about 30% left after 8 h streaming"
+   },
+   "tested_by": [
+    "SoundGuys: high-pitched sounds down 30 dB or more, low rumble only 5-10 dB, https://www.soundguys.com/best-headphones-for-sleeping-2-164435/"
+   ]
+  },
+  {
+   "product": "Apple AirPods 5",
+   "brand": "Apple",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HJB69GJL",
+   "price": "$89.00 Amazon; $129.00 Apple",
+   "price_read": "2026-12-08",
+   "figures": {
+    "anc": "59%",
+    "form": "open-ear",
+    "water": "IP57"
+   },
+   "tested_by": [
+    "SoundGuys: 59% average noise reduction, best for iPhone, https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+   ]
+  },
+  {
+   "product": "Shokz OpenFit Pro",
+   "brand": "Shokz",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FYCH5HZB",
+   "price": "$249.95",
+   "price_read": "2026-12-08",
+   "figures": {
+    "form": "open-ear",
+    "water": "IP55"
+   },
+   "tested_by": [
+    "SoundGuys: best open-ear noise reduction (open-ear, not sealed ANC), https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+   ]
+  },
+  {
+   "product": "Sony WH-1000XM6",
+   "brand": "Sony",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.rtings.com/headphones/reviews/best/headphones",
+   "price": "",
+   "price_read": "",
+   "figures": {
+    "battery_anc": "about 32 h (RTINGS)",
+    "form": "over-ear"
+   },
+   "tested_by": [
+    "RTINGS: best headphones overall, https://www.rtings.com/headphones/reviews/best/headphones"
+   ]
+  },
+  {
+   "product": "Bose QuietComfort Headphones (2nd Gen)",
+   "brand": "Bose",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.gearpatrol.com/audio/best-new-noise-canceling-headphones-2026-november-update/",
+   "price": "$359 (Gear Patrol listing)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "battery_anc": "just under 27 h (RTINGS)",
+    "form": "over-ear"
+   },
+   "tested_by": [
+    "RTINGS: best upper mid-range, added 2026-10-19, https://www.rtings.com/headphones/reviews/best/headphones"
+   ]
+  },
+  {
+   "product": "Marshall Milton A.N.C.",
+   "brand": "Marshall",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.marshall.com/us/en/product/milton-anc?pid=1008039",
+   "price": "$229.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "battery_anc": "50 h (80 h ANC off), Marshall",
+    "form": "on-ear"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Turtle Beach Stealth 600 Gen 3",
+   "brand": "Turtle Beach",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DP6NQGZN",
+   "price": "$138.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "use": "gaming, 2.4 GHz + Bluetooth, PC/PlayStation/Xbox"
+   },
+   "tested_by": [
+    "RTINGS: best gaming headset under $100, 85 h battery, https://www.rtings.com/headphones/reviews/best/gaming-headsets-under-100"
+   ]
+  },
+  {
+   "product": "SteelSeries Arctis Nova 5X",
+   "brand": "SteelSeries",
+   "ours": "steelseries-arctis-nova-5x",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0D2YC9GM9",
+   "price": "$129.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "use": "gaming, Xbox + PS5 + PC"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EarFun Clip 2",
+   "brand": "EarFun",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.myearfun.com/",
+   "price": "$79.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "form": "open-ear clip",
+    "water": "IP55"
+   },
+   "tested_by": [
+    "SoundGuys: open-ear honorable mention, https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "anc-earbuds-under-100",
+   "ptype": "numbered",
+   "question": "What are the best noise cancelling earbuds under $100?",
+   "axes": {
+    "price": "100",
+    "anc": "84"
+   },
+   "why": "$100 is the tier searched most for earbuds. Under it, SoundGuys measured noise reduction from 76% to 84%, so the spread is measurable and the top is clear.",
+   "sources": [
+    "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+earbuds+under"
+   ],
+   "asked": "Google suggests 'best earbuds under $100 with noise cancelling' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+earbuds+under). ChatGPT offered 'Under $100' as a budget choice.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Soundcore Liberty 4 NC",
+     "why": "84% average noise reduction and 9 h 53 min with ANC on (SoundGuys); $99.99 at soundcore 2026-12-08"
+    },
+    {
+     "product": "CMF Buds 2 Plus",
+     "why": "83% noise reduction (SoundGuys); $69 MSRP"
+    },
+    {
+     "product": "SOUNDPEATS Air5 Pro",
+     "why": "83% noise reduction but only 3 h 54 min with ANC on (SoundGuys); $79.99 MSRP"
+    }
+   ],
+   "ours": [
+    "https://www.soundcore.com/products/liberty-4-nc-a3947z11"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Liberty 4 NC is $99.99 at soundcore (read 2026-12-08). The page shows a '$20 OFF' code (WS7DV2JJ3ILKCOPY) beside an unexplained '20.01', so do a cart test with AFSC20 and with that code. Our EarFun Air Pro 4+ measured 80% and costs $75.99 through our link; it is the value runner-up, not top three on ANC. /best-ldac-earbuds-under-100 found that the Liberty 4 NC ships without LDAC (an app install) and drops multipoint with LDAC on; carry that over.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.soundcore.com/products/liberty-4-nc-a3947z11",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.64,
+    "score": 0.41
+   }
+  },
+  {
+   "id": "anc-headphones-under-100",
+   "ptype": "numbered",
+   "question": "What are the best noise cancelling over-ear headphones under $100?",
+   "axes": {
+    "price": "100",
+    "form": "over-ear"
+   },
+   "why": "$100 is the top completion of 'best headphones under', and RTINGS keeps a separate over-ear guide for it, ranked on ANC.",
+   "sources": [
+    "https://www.rtings.com/headphones/reviews/best/by-price/under-100",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+headphones+under"
+   ],
+   "asked": "Google suggests 'best headphones under $100 with noise cancelling' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+headphones+under). ChatGPT's budget question offered 'Under $100' and picked the Space One there.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Soundcore Life Q30",
+     "why": "RTINGS top pick under $100, best ANC on the list, about 44 h; $69.99 on Amazon"
+    },
+    {
+     "product": "CMF Headphone Pro",
+     "why": "RTINGS: ANC excellent across the spectrum, 37 h with LDAC"
+    },
+    {
+     "product": "JBL Tune 760NC",
+     "why": "RTINGS best for calls, over 40 h, weaker ANC than the Q30"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B08Q89DN6V"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Soundcore's US site seems to list only a renewed Life Q30, so there may be no new US maker price for the 15% check; confirm. Amazon B08Q89DN6V (Blue) is $69.99. B0FMQXL62S is a '50H' Life Q30 listing at $82.39 that may be a different revision, so don't mix them. Our Space One ($80 with AFSC20) and EarFun Wave Pro ($52.79) are not on the RTINGS list; read RTINGS' Space One review and our /best-over-ear-noise-cancelling-headphones lab data before placing them. Edifier W800BT Pro was added as an alternative 2026-11-09.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B08Q89DN6V",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.64,
+    "score": 0.41
+   }
+  },
+  {
+   "id": "sleep-earbuds-anc",
+   "ptype": "finder",
+   "question": "Which sleep earbuds have active noise cancelling?",
+   "axes": {
+    "use": "sleep",
+    "battery_anc": "8"
+   },
+   "why": "Most sleep earbuds are passive: of SoundGuys' sleep earbud picks, only the Sleep A30 has ANC, and SoundGuys says it works best at 20-200 Hz (snoring, traffic rumble). Passive buds like Ozlo cut only 5-10 dB of low rumble.",
+   "sources": [
+    "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/",
+    "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping"
+   ],
+   "asked": "Google suggests 'best sleep earbuds with active noise cancelling', 'best sleep earbuds noise cancelling' and 'best sleep earbuds to block snoring' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+sleep+earbuds).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Soundcore Sleep A30 / A30 Special",
+     "why": "The only ANC sleep earbud in SoundGuys' sleep guide (best overall); soundcore rates about 6 h with ANC on all night at high volume; $199.99"
+    }
+   ],
+   "ours": [
+    "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "One page covers both the A30 and the A30 Special; settle which variant the link lands on and its price. Cart-test AFSC20. The page says HSA/FSA eligible. The battery trap is the page's angle: 6 h with ANC on all night is short of an 8 h night. Compare the Ozlo Sleepbuds 2 ($279, no ANC, up to 14 h) as the passive side-sleeper option.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.6,
+    "score": 0.4
+   }
+  },
+  {
+   "id": "open-ear-anc",
+   "ptype": "finder",
+   "question": "Which open-ear earbuds have noise cancelling?",
+   "axes": {
+    "form": "open-ear",
+    "anc": "59"
+   },
+   "why": "Almost no open-ear earbud cancels noise. SoundGuys measured the AirPods 5 at 59% average noise reduction, the only true ANC on its open-ear list, and says no open-ear model comes close to sealed earbuds.",
+   "sources": [
+    "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/"
+   ],
+   "asked": "Google suggests 'best open ear earbuds with noise cancelling' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+open+ear+earbuds).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Apple AirPods 5",
+     "why": "ANC on every model, 59% average noise reduction, IP57 (SoundGuys); $129 Apple, $89 Amazon 2026-12-08"
+    },
+    {
+     "product": "Shokz OpenFit Pro",
+     "why": "SoundGuys' best noise reduction pick among open-ear models (open-ear noise reduction, not sealed ANC), IP55; $249.95 Amazon"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0HJB69GJL"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "None of our open-ear records (C50i, AeroFit 2, AeroClip 2, EarFun Clip/Clip 2) has ANC; they reduce noise for calls only, so say so plainly. AirPods 5 at $89 on Amazon is well under Apple's $129. The Wireless Charging Case model is $144.99 Amazon (B0HJB76H2V) vs $149 Apple. Read the AirPods 5 ANC-on hours on apple.com; the Amazon listing says up to 4 h. Read Shokz's own US price for the OpenFit Pro.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0HJB69GJL",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.6,
+    "score": 0.4
+   }
+  },
+  {
+   "id": "product-liberty-4-nc",
+   "ptype": "product",
+   "question": "Are the soundcore Liberty 4 NC still worth buying for noise cancelling under $100?",
+   "axes": {
+    "price": "100",
+    "anc": "84"
+   },
+   "why": "It wins anc-earbuds-under-100: 84% measured noise reduction is the highest SoundGuys recorded under $100.",
+   "sources": [
+    "https://www.soundguys.com/best-wireless-earbuds-under-100-20397/",
+    "https://www.soundcore.com/products/liberty-4-nc-a3947z11"
+   ],
+   "asked": "Same evidence as anc-earbuds-under-100. Google suggests 'best earbuds under $100 with noise cancelling'.",
+   "hunch": false,
+   "top3": [],
+   "ours": [
+    "https://www.soundcore.com/products/liberty-4-nc-a3947z11"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No record yet. Needs ANC-on hours with LDAC (soundcore rates 5 h with LDAC and ANC) and a cart test of the code.",
+   "product": {
+    "brand": "soundcore",
+    "name": "Liberty 4 NC",
+    "url": "https://www.soundcore.com/products/liberty-4-nc-a3947z11",
+    "variant": "default colour",
+    "price": "$99.99",
+    "program": "cj:soundcore"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.soundcore.com/products/liberty-4-nc-a3947z11",
+    "demand": null,
+    "value": 0.55,
+    "prior": 0.29,
+    "score": 0.16
+   }
+  },
+  {
+   "id": "product-sleep-a30",
+   "ptype": "product",
+   "question": "Do the soundcore Sleep A30 earbuds block snoring all night?",
+   "axes": {
+    "use": "sleep",
+    "battery_anc": "8"
+   },
+   "why": "It wins sleep-earbuds-anc and is SoundGuys' best sleep earbud overall.",
+   "sources": [
+    "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/",
+    "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping"
+   ],
+   "asked": "Google suggests 'best sleep earbuds to block snoring' and 'best sleep earbuds for snoring' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+sleep+earbuds).",
+   "hunch": false,
+   "top3": [],
+   "ours": [
+    "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The A30 and A30 Special share a page with different prices ($199.99 shown, variant data reportedly $169.99 for some solo colours: check). There is also a refurbished page.",
+   "product": {
+    "brand": "soundcore",
+    "name": "Sleep A30 (Special)",
+    "url": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
+    "variant": "solo, confirm colour",
+    "price": "$199.99",
+    "program": "cj:soundcore"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
+    "demand": null,
+    "value": 0.55,
+    "prior": 0.29,
+    "score": 0.16
+   }
+  },
+  {
+   "id": "product-earfun-wave-pro-x",
+   "ptype": "product",
+   "question": "Is the EarFun Wave Pro X worth $130 over the cheaper Wave Pro?",
+   "axes": {
+    "price": "200",
+    "form": "over-ear"
+   },
+   "why": "A new EarFun over-ear, labelled NEW in EarFun's store menu, at $129.99 against $79.99 for the Wave Pro we already list.",
+   "sources": [
+    "https://www.myearfun.com/"
+   ],
+   "asked": "No search suggestion found. Several outlets have reviewed it (Tom's Guide, What Hi-Fi, Notebookcheck per search results, not opened).",
+   "hunch": true,
+   "top3": [],
+   "ours": [
+    "https://www.myearfun.com/"
+   ],
+   "ours_rank": 0,
+   "covered_by": "",
+   "notes": "Find the product's own URL (the proxy read landed on a 404 page that lists featured products). Confirm ANC-on/off hours on EarFun's page (search snippets say 50/90 h) and open a measured review before claiming a placing. It does not yet place top three on any line in this map.",
+   "product": {
+    "brand": "EarFun",
+    "name": "Wave Pro X",
+    "url": "https://www.myearfun.com/",
+    "variant": "Black",
+    "price": "$129.99",
+    "program": "awin:earfun"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "none of the top three can be linked, Amazon included"
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-02",
+   "what": "soundcore discontinued the Space Q45 on soundcore.com US. It names the Space 2 ($129.99) as the direct successor.",
+   "source": "https://www.soundcore.com/blogs/headphones/soundcore-space-q45-discontinued",
+   "effect": "price 200: RTINGS' best under $200 (and best lower mid-range) can no longer be bought from the maker. Under-$200 over-ear line needs re-ranking."
+  },
+  {
+   "date": "2026-10-19",
+   "what": "RTINGS added the Bose QuietComfort Headphones (2nd Gen) as its upper mid-range pick.",
+   "source": "https://www.rtings.com/headphones/reviews/best/headphones",
+   "effect": "anc: flagship tier beneath the Sony WH-1000XM6"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "RTINGS under-$100 over-ear update: Edifier W800BT Pro added as an alternative, CMF Headphone Pro added.",
+   "source": "https://www.rtings.com/headphones/reviews/best/by-price/under-100",
+   "effect": "anc-headphones-under-100"
+  },
+  {
+   "date": "2026-11-25",
+   "what": "RTINGS added the Baseus Bass BP1 Pro to its under-$50 earbuds (blocks more noise than the Soundcore P31i).",
+   "source": "https://www.rtings.com/headphones/reviews/best/earbuds-under-50",
+   "effect": "price 50 / anc (under-$50 ANC earbuds)"
+  },
+  {
+   "date": "2026-11-26",
+   "what": "SoundGuys' open-ear guide now picks the AirPods 5 (59% noise reduction, ANC on every model) and dropped the AirPods 4. EarFun Clip 2 is an honorable mention.",
+   "source": "https://www.soundguys.com/best-open-ear-headphones-and-earbuds-115102/",
+   "effect": "open-ear-anc"
+  },
+  {
+   "date": "2026-11-02",
+   "what": "Bose Noise Cancelling Wired Earbuds ($99, USB-C, ANC) listed among new ANC releases.",
+   "source": "https://www.gearpatrol.com/audio/best-new-noise-canceling-headphones-2026-november-update/",
+   "effect": "anc-earbuds-under-100 (wired entrant; check whether it belongs)"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "AirPods 5 at $89 on Amazon vs $129 at Apple.",
+   "source": "https://www.amazon.com/dp/B0HJB69GJL",
+   "effect": "open-ear-anc price; also puts an ANC AirPods under $100"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Turtle Beach Stealth 600 Gen 3, RTINGS' best gaming headset under $100, is $138.99 on Amazon.",
+   "source": "https://www.amazon.com/dp/B0DP6NQGZN",
+   "effect": "price 100 for gaming headsets: RTINGS' pick no longer fits the tier at Amazon"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-swimming-headphones-with-mp3-storage-under-100",
+   "why": "Both new picks cost more than $100 through our link (MOJAWA Run Plus $108.00, Purra Swim $135.00, cart tests 2026-12-07). Only the refurbished Run Plus ($54.00) is under the line. No source shows $100 as a breakpoint for swim headphones. What decides the purchase is IP68 plus onboard storage, so retitle around that or say plainly that the only pick under $100 is refurbished."
+  },
+  {
+   "page": "best-over-ear-noise-cancelling-headphones",
+   "why": "Check whether it recommends the soundcore Space Q45. It left soundcore.com US on 2026-11-02, and its successor is the Space 2 ($129.99)."
+  }
+ ],
+ "unsourced": [
+  "Current US prices for the Sony WH-1000XM6, Bose QC Ultra (2nd Gen) and AirPods Pro 3: only search snippets (e.g. XM6 $341-348 on Amazon after Black Friday), no page opened.",
+  "Under-$200 over-ear line: with the Space Q45 gone, the Sennheiser ACCENTUM Plus, Nothing Headphone (a) and JBL Live 680NC prices and Amazon listings were not read, so the line was left out.",
+  "Under-$50 ANC earbuds line: Soundcore P31i and Baseus Bass BP1 Pro prices and soundcore's P31i page were not read. Space A40 is $99.99 at soundcore today. Our EarFun Air Pro 4 sits at $53.16, just above. Line left out.",
+  "Kids 85 dB line: Wirecutter's measurements were read (Altec Lansing MZX4500 83.2 dBA Bluetooth / 82.2 dBA cable; BuddyPhones Explore+ 84 dBA), but the page shows a 2016 publish date and no Amazon listing was checked. Line left out.",
+  "Gaming headsets under $100: Turtle Beach's own US price (guessed product URL returned 404), GLORIOUS GHS Eternal and HyperX Cloud III prices.",
+  "Maker statements on PS5 and Xbox compatibility for wireless headsets were not opened this session, so the platform axis has no breakpoint here (see /best-gaming-headset-for-xbox research).",
+  "No reviewer draws a line in hours for over-ear battery life. Only the 8 h sleep figure is sourced.",
+  "Shokz's own US price for the OpenFit Pro; CMF Buds 2 Plus and SOUNDPEATS Air5 Pro store prices (SoundGuys MSRPs used).",
+  "EarFun Wave Pro X and Clip 2 product-page URLs and specs, and a measured review of either.",
+  "Recalls: no CPSC headphone or earbud recall found for 2026-10 to 2026-12 (search only; the DEWALT earphone recall report was not opened)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 70,
+  "cost_usd_list": 2.404393399999999
+ },
+ "built": "2026-12-08",
+ "name": "headphones and earbuds"
+}

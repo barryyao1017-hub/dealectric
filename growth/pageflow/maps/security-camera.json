@@ -1,0 +1,909 @@
+{
+ "cluster": "security-camera",
+ "summary": "Shoppers pick the power source first (plug-in, battery or solar, or 4G with no Wi-Fi), then whether there is a monthly fee and a price per camera (under $50, under $100, about $200). Search suggestions add a few needs that decide the purchase on their own: no subscription, no Wi-Fi, a solar panel, cold weather, recording through a window, and 24/7 recording on battery. In the last 60 days eufy launched its $79.99 Window Camera E10 ($59.99 on Amazon today), which competes directly with our Botslab W101; Reolink's $89.99 Argus Eco Ultra and eufy's $139.99 S340 are now well below their usual prices on Amazon; and AnywhereCam's Trapper Edition page shows the Eagle 4G out of stock until about Feb 25.",
+ "axes": [
+  {
+   "id": "power",
+   "label": "How the camera is powered: plug-in, battery, solar or 4G",
+   "kind": "fit",
+   "unit": "",
+   "rank": 1,
+   "why": "ChatGPT asked about power in 3 of 6 chats ('Do you have power near the camera?') and split its picks by it. The power source also sets the recording mode: Reolink says its battery cameras 'typically do not support continuous recording due to power limitations'.",
+   "sources": [
+    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20battery%20security%20camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "battery",
+     "why": "Battery cameras record only on motion. Reolink names the exceptions: the Altas series, TrackMix LTE Plus, TrackMix LTE Plus 2 and Battery Video Doorbell (2nd Gen).",
+     "source": "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/"
+    },
+    {
+     "value": "solar below 32°F",
+     "why": "Reolink Solar Panel, Solar Panel 2 and Solar Panel 3 charge only from 32°F to 113°F; 'the camera won't be charged if the temperature drops below 0°C (32°F)'. Solar Panel 2S charges down to 14°F (-10°C).",
+     "source": "https://support.reolink.com/articles/900000593746-Understanding-and-Optimizing-Reolink-Solar-Panel-Efficiency/"
+    }
+   ]
+  },
+  {
+   "id": "fee",
+   "label": "Monthly fee needed to save video",
+   "kind": "price",
+   "unit": "$/month",
+   "rank": 2,
+   "why": "'without subscription' is the top completion for 'best security camera', 'best outdoor security camera' and 'best 4k security camera'. Consumer Reports keeps a list of cameras that 'store video locally on a microSD card or built-in memory—no subscription required' (updated 2026-10-06).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20security%20camera",
+    "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/",
+    "https://ring.com/protect-plans"
+   ],
+   "breakpoints": [
+    {
+     "value": "0",
+     "why": "Local microSD or built-in storage records with no plan. Consumer Reports no longer scores smart features that need a subscription.",
+     "source": "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/"
+    },
+    {
+     "value": "4.99",
+     "why": "Ring Solo costs $4.99 a month or $49.99 a year. On Ring, video event history comes only with a plan.",
+     "source": "https://ring.com/protect-plans"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "Price per camera",
+   "kind": "price",
+   "unit": "$",
+   "rank": 3,
+   "why": "ChatGPT asked about budget per camera in 5 of 6 chats (under $50, under $100, $100–$200, $200+). Google completes 'best outdoor security camera under' with '$100'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "50",
+     "why": "Lowest budget tier ChatGPT offered. Consumer Reports prices its Tapo C225 pick 'Under $50'.",
+     "source": "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/"
+    },
+    {
+     "value": "100",
+     "why": "The only price Google suggests ('best outdoor security camera under $100'). Consumer Reports notes 'many highly rated models from our tests costing $100 or less'.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20"
+    }
+   ]
+  },
+  {
+   "id": "no_wifi",
+   "label": "Works with no Wi-Fi (4G LTE SIM)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "Searchers type 'best security cameras without wifi', 'best outdoor security camera without wifi or internet' and 'best solar security camera without wifi'. Our 4G page is the only page in this cluster that has drawn visits (5).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20security%20camera%20without%20wifi"
+   ],
+   "breakpoints": [
+    {
+     "value": "4G LTE with SIM",
+     "why": "Without Wi-Fi a camera needs a cellular SIM to send alerts. Reolink's Go PT Ultra SIM switches between AT&T and T-Mobile; eufy's S330 SIM works on AT&T, T-Mobile and Verizon (Amazon listings).",
+     "source": "https://www.amazon.com/dp/B0CZ6KW4NP"
+    }
+   ]
+  },
+  {
+   "id": "res",
+   "label": "Video resolution",
+   "kind": "number",
+   "unit": "MP / K",
+   "rank": 5,
+   "why": "ChatGPT split its picks by 2K (budget), 3K and 4K (premium). Google completes 'best 4k security camera' with 'without subscription', 'outdoor' and 'wireless'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%204k%20security%20camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "4K",
+     "why": "The premium tier in searches. On dual-lens tracking models the headline resolution drops: eufy's S340 is 3K wide-angle but 2K on the telephoto lens.",
+     "source": "https://www.eufy.com/products/t81701w1"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "label": "Lowest rated operating temperature",
+   "kind": "number",
+   "unit": "°F",
+   "rank": 6,
+   "why": "Google completes 'best outdoor security camera for' with 'cold weather', 'cold weather canada' and 'canadian winters'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "32",
+     "why": "Reolink's standard solar panels stop charging below this, so the camera runs on battery alone.",
+     "source": "https://support.reolink.com/articles/900000593746-Understanding-and-Optimizing-Reolink-Solar-Panel-Efficiency/"
+    },
+    {
+     "value": "14",
+     "why": "Common battery-camera floor: Reolink Argus 4 Pro is rated '-10°C~55°C (14°F~131°F)'.",
+     "source": "https://reolink.com/us/product/argus-4-pro/"
+    },
+    {
+     "value": "-4",
+     "why": "Next tier: eufy S340 is rated '-4°F - 122°F'; Arenti's plug-in O3 is rated -4 to 122°F.",
+     "source": "https://www.eufy.com/products/t81701w1"
+    }
+   ]
+  },
+  {
+   "id": "window",
+   "label": "Records outdoors through window glass",
+   "kind": "fit",
+   "unit": "",
+   "rank": 7,
+   "why": "Google suggests 'security camera through window glare' and 'best security camera through window'. eufy's own FAQ: 'IR reflects off multi-pane glass, causing glare'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=security%20camera%20through%20window",
+    "https://www.eufy.com/products/t8404121"
+   ],
+   "breakpoints": [
+    {
+     "value": "no IR on the outward lens",
+     "why": "A camera that lights the scene with infrared reflects off the glass at night. Window cameras drop IR and rely on ambient light (eufy E10; Botslab W101's outward lens).",
+     "source": "https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/"
+    }
+   ]
+  },
+  {
+   "id": "rec247",
+   "label": "Records 24/7 instead of only on motion",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "ChatGPT asked about recording mode in 3 of 6 chats. Google completes 'battery security camera 24/7 recording' and suggests 'best home security camera for 24 hour recording'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=battery%20security%20camera%2024%2F7%20recording",
+    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/"
+   ],
+   "breakpoints": [
+    {
+     "value": "24/7 on battery",
+     "why": "Only a few battery models do it, all from Reolink's exception list. The Altas PT Ultra listing claims about 4 days of 24/7 recording per charge on a 20,000 mAh battery, versus 500 days on motion only.",
+     "source": "https://www.amazon.com/dp/B0D948YBFH"
+    }
+   ]
+  }
+ ],
+ "rules": "Battery-life claims are not comparable across makers. eufy rates the S340 at 3 months on 300 s of recording a day, TP-Link rates the C425 at 300 days on 230 s a day (180 days at 360 s), and Reolink uses 300 s a day for the Altas. Restate claims on one basis, or use a named reviewer's measurement. 'No subscription' means video saves locally (microSD, built-in storage or a hub) with no plan, which is Consumer Reports' working definition. Ring needs a plan ($4.99 a month and up) for saved video. 'Solar' does not mean it keeps charging in winter: Reolink's 3/6/12 W panels stop charging below 32°F, and the operating rating (14°F or -4°F) is a separate figure. Battery cameras record on motion only unless the maker names an exception. Many cameras are 2.4 GHz only (eufy S340, Arenti O3/GO2T); the Argus 4 Pro is dual-band. On Amazon, quote the regular price and check that the selected set is a single camera with its panel. Reolink's US pages showed no price, so use Amazon's 'typical price' as the reference.",
+ "field": [
+  {
+   "product": "Reolink Argus 4 Pro + 6 W solar panel",
+   "brand": "Reolink",
+   "ours": "reolink-argus-4-pro-with-6-w-solar-panel-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0D8HY411D",
+   "price": "$179.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "battery + 6 W solar",
+    "res": "4K 180° dual-lens",
+    "cold": "14°F",
+    "fee": "$0 (microSD up to 512 GB)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Reolink Argus Eco Ultra (1-Cam with solar panel)",
+   "brand": "Reolink",
+   "ours": "reolink-argus-eco-ultra",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CFL6Z141",
+   "price": "$89.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "battery 21.6 Wh + solar panel in box",
+    "res": "4K",
+    "price": "$89.99 (typical $129.99)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Reolink Altas PT Ultra",
+   "brand": "Reolink",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0D948YBFH",
+   "price": "$197.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "rec247": "yes on battery (Reolink exception list)",
+    "res": "4K",
+    "power": "battery (20,000 mAh per listing) + solar"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Reolink Go PT Ultra 4G (Updated Ver.)",
+   "brand": "Reolink",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0GGZMBSF2",
+   "price": "$157.49",
+   "price_read": "2026-12-08",
+   "figures": {
+    "no_wifi": "4G LTE, SIM included",
+    "res": "4K",
+    "power": "battery + 6 W solar"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "eufy 4G LTE Cam S330",
+   "brand": "eufy",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CZ6KW4NP",
+   "price": "$199.98",
+   "price_read": "2026-12-08",
+   "figures": {
+    "no_wifi": "4G LTE or Wi-Fi, SIM for AT&T/T-Mobile/Verizon",
+    "res": "4K"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Arenti GO3G 4G LTE",
+   "brand": "Arenti",
+   "ours": "arenti-go3g-4g-lte-camera",
+   "link": "program",
+   "url": "https://arenti.com/products/go3g-4g-lte-security-camera",
+   "price": "$39.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "no_wifi": "4G LTE only, SIM included",
+    "res": "2K 3 MP",
+    "price": "$36.00 with awin10 (cart test 2026-12-07)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AnywhereCam Eagle 4G Pro",
+   "brand": "AnywhereCam",
+   "ours": "anywherecam-eagle-4g-pro",
+   "link": "program",
+   "url": "https://anywhere.cam/products/eagle-4g-pro",
+   "price": "$299.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "no_wifi": "4G LTE",
+    "fee": "$18.67/month data plan",
+    "res": "1080p"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "AnywhereCam Eagle 4G Trapper Edition (Standard)",
+   "brand": "AnywhereCam",
+   "ours": "anywherecam-eagle-4g-trapper-edition",
+   "link": "program",
+   "url": "https://anywhere.cam/products/eagle-4g-trapper-edition",
+   "price": "$457.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "no_wifi": "4G LTE",
+    "fee": "$18.67/month"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Botslab W101 Window Camera",
+   "brand": "Botslab",
+   "ours": "botslab-w101-window-camera",
+   "link": "program",
+   "url": "https://www.botslab.com/products/botslab-w101-2-5k-dual-lens-window-security-camera",
+   "price": "$66.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "window": "outward lens color, no IR; inward IR lens",
+    "res": "2.5K x2",
+    "power": "plug-in USB-C"
+   },
+   "tested_by": [
+    "smartzone.de (Felix R., 2026-10-22): hands-on; anti-reflection held up on dirty or wet panes; outward color night view needs ambient light, https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/"
+   ]
+  },
+  {
+   "product": "eufy Window Camera E10",
+   "brand": "eufy",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HL942FSW",
+   "price": "$59.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "window": "no IR, anti-reflection stickers",
+    "res": "2.5K, 125° diagonal",
+    "rec247": "yes",
+    "power": "plug-in, 10 ft cable"
+   },
+   "tested_by": [
+    "Gizmodo (Wes Davis, 2026-11-08): 3.5/5; night 'a lot muddier'; reflections on dual-pane windows, https://gizmodo.com/anker-eufy-window-camera-e10-review-2000831179"
+   ]
+  },
+  {
+   "product": "eufy SoloCam S340",
+   "brand": "eufy",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CCYP6KFM",
+   "price": "$139.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "cold": "-4°F",
+    "power": "battery + 2.2 W solar",
+    "res": "3K wide / 2K tele",
+    "fee": "$0 (8 GB built-in)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Tapo C120",
+   "brand": "TP-Link Tapo",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CH45HPZT",
+   "price": "$44.37",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "plug-in",
+    "res": "2K",
+    "fee": "$0 (microSD)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Tapo C425 KIT (MagCam 2K+ with solar)",
+   "brand": "TP-Link Tapo",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FFLF89TY",
+   "price": "$72.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "battery + solar",
+    "res": "2K",
+    "fee": "$0 (microSD)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Tapo C660 KIT",
+   "brand": "TP-Link Tapo",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F5LPQZPT",
+   "price": "$169.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "battery + solar",
+    "res": "4K pan/tilt",
+    "fee": "$0 (microSD)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Arenti O3 Outdoor",
+   "brand": "Arenti",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://arenti.com/products/o3-outdoor-security-camera",
+   "price": "$35.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "plug-in",
+    "rec247": "yes",
+    "cold": "-4°F",
+    "res": "2K 4 MP"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Arenti GO2T Outdoor",
+   "brand": "Arenti",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://arenti.com/products/go2t-outdoor-security-camera",
+   "price": "$69.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "battery 5,200 mAh + solar panel in box",
+    "cold": "14°F",
+    "res": "2K 3 MP"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Botslab W311 Outdoor Pan-Tilt",
+   "brand": "Botslab",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+   "price": "$79.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "power": "plug-in or LAN",
+    "cold": "-40°F (store text: -40°C to 60°C)",
+    "res": "4 MP 360° PTZ"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "outdoor-no-fee-under-100",
+   "ptype": "numbered",
+   "question": "What's the best outdoor security camera under $100 with no monthly fee?",
+   "axes": {
+    "price": "≤100",
+    "fee": "0"
+   },
+   "why": "$100 is the only price Google suggests for outdoor cameras. Consumer Reports defines its no-subscription picks as cameras that save video locally with no plan.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20",
+    "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/"
+   ],
+   "asked": "Google suggestions 'best outdoor security camera under $100' and 'best outdoor security camera without subscription'; ChatGPT offered 'Under $100' and 'No monthly fees'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Reolink Argus Eco Ultra",
+     "why": "4K, solar panel in the box, 21.6 Wh battery, $89.99 on Amazon (typical $129.99)."
+    },
+    {
+     "product": "Tapo C425 KIT",
+     "why": "2K with solar panel, $72.99; TP-Link claims 300 days on 230 s a day."
+    },
+    {
+     "product": "Tapo C120",
+     "why": "2K wired, IP66, records to microSD, $44.37; needs an outlet."
+    }
+   ],
+   "ours": [
+    "reolink-argus-eco-ultra"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No reviewer tested these three side by side, so the order rests on spec and price. Split the page by power source, the first question ChatGPT asks. The Eco Ultra drops from about $130 to $90 here, so re-read Amazon before publishing. Arenti GO2T ($69.99, panel included, 14°F floor) is the partner alternative but has no named review.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "reolink-argus-eco-ultra",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 2.02,
+    "score": 0.303
+   }
+  },
+  {
+   "id": "4g-no-wifi",
+   "ptype": "finder",
+   "question": "Which outdoor security camera works with no Wi-Fi at all?",
+   "axes": {
+    "no_wifi": "4G LTE with SIM"
+   },
+   "why": "Without Wi-Fi a camera needs a cellular SIM to send alerts and live video. The makers' SIMs cover different carriers (Reolink: AT&T/T-Mobile; eufy S330: AT&T/T-Mobile/Verizon).",
+   "sources": [
+    "https://www.amazon.com/dp/B0GGZMBSF2",
+    "https://www.amazon.com/dp/B0CZ6KW4NP"
+   ],
+   "asked": "Google suggestions 'best security cameras without wifi' and 'best outdoor security camera without wifi or internet' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20security%20camera%20without%20wifi); our 4G page drew 5 visits.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Reolink Go PT Ultra 4G",
+     "why": "4K pan-tilt, SIM and 6 W panel included, $157.49."
+    },
+    {
+     "product": "eufy 4G LTE Cam S330",
+     "why": "4K, falls back from Wi-Fi to 4G, SIM for three US carriers, $199.98."
+    },
+    {
+     "product": "Arenti GO3G",
+     "why": "2K pan-tilt, SIM included, 10,400 mAh, $36 through our link."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0GGZMBSF2",
+    "arenti-go3g-4g-lte-camera"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-4g-lte-security-camera-no-wifi",
+   "notes": "Reolink's US store showed no price, so the 15% check for the Go PT Ultra rests on Amazon alone: confirm the maker price before linking. If it fails, Arenti GO3G at rank 3 is the linkable product. Amazon sells two 'Go PT Ultra' listings (B0GGZMBSF2 and B0HHMDVZV2, both $157.49). Botslab's store lists a W314 4G camera at $9.90 next to 'Sold Out - Notify me', so don't use it.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-4g-lte-security-camera-no-wifi"
+   }
+  },
+  {
+   "id": "battery-24-7",
+   "ptype": "finder",
+   "question": "Which battery-powered security camera can record 24/7?",
+   "axes": {
+    "rec247": "24/7 on battery",
+    "power": "battery"
+   },
+   "why": "Reolink says its battery cameras 'typically do not support continuous recording due to power limitations' and names only the Altas series, TrackMix LTE Plus and TrackMix LTE Plus 2 as exceptions.",
+   "sources": [
+    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/"
+   ],
+   "asked": "Google suggestions 'battery powered security camera 24 7 recording' and 'what security cameras record 24/7' (https://suggestqueries.google.com/complete/search?client=firefox&q=battery%20security%20camera%2024%2F7%20recording); ChatGPT offered '24/7 continuous recording' in 3 of 6 chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Reolink Altas PT Ultra",
+     "why": "On Reolink's 24/7 list; 4K pan-tilt; listing claims about 4 days of 24/7 per charge (20,000 mAh) or 500 days on motion; $197.99."
+    },
+    {
+     "product": "Reolink TrackMix LTE Plus",
+     "why": "On Reolink's 24/7 battery list; 4G."
+    },
+    {
+     "product": "Reolink TrackMix LTE Plus 2",
+     "why": "On Reolink's 24/7 battery list; 4G."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0D948YBFH"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only Reolink's list was read. Check eufy and Tapo for any battery model that records 24/7 before calling this Reolink-only. The Altas has four Amazon listings: B0D948YBFH, B0D9W5MVN1 and B0DWJVZ6SX at $197.99, and B0HMWCF4C4 at $219.99. Confirm which one includes the 6 W panel, and get the maker price for the 15% check. TrackMix LTE Plus prices were not read.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0D948YBFH",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.01,
+    "score": 0.253
+   }
+  },
+  {
+   "id": "solar-below-freezing",
+   "ptype": "numbered",
+   "question": "Which solar security camera keeps recording through winters below 32°F?",
+   "axes": {
+    "cold": "32",
+    "power": "battery + solar"
+   },
+   "why": "Reolink's 3/6/12 W panels stop charging below 32°F, so in a freeze the camera runs on its battery alone. The rated floors differ: 14°F for Argus 4 Pro, -4°F for eufy S340.",
+   "sources": [
+    "https://support.reolink.com/articles/900000593746-Understanding-and-Optimizing-Reolink-Solar-Panel-Efficiency/",
+    "https://www.eufy.com/products/t81701w1",
+    "https://reolink.com/us/product/argus-4-pro/"
+   ],
+   "asked": "Google suggestions 'best outdoor security camera for cold weather' and 'for canadian winters' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20); 'security camera with solar panel' (https://suggestqueries.google.com/complete/search?client=firefox&q=security%20camera%20with).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "eufy SoloCam S340",
+     "why": "Rated down to -4°F, the lowest of the solar kits read; 3 months on 300 s a day; $139.99 on Amazon versus $219.99 at eufy."
+    },
+    {
+     "product": "Reolink Argus Eco Ultra",
+     "why": "Largest battery here (21.6 Wh), panel in the box, $89.99."
+    },
+    {
+     "product": "Reolink Argus 4 Pro + 6 W panel",
+     "why": "Rated to 14°F; 4K 180°; $179.99."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0CCYP6KFM",
+    "reolink-argus-eco-ultra",
+    "reolink-argus-4-pro-with-6-w-solar-panel-amazon"
+   ],
+   "ours_rank": 1,
+   "covered_by": "security-camera-with-solar-panel",
+   "notes": "Our page already takes this angle. Its records cite techtest.org measuring about 1% a day of drain without sun for the Eco Ultra; re-open that before reuse. Re-check that the page's picks still hold now that the S340 is $139.99 on Amazon. Reolink Solar Panel 2S charges to 14°F and could close the gap.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /security-camera-with-solar-panel"
+   }
+  },
+  {
+   "id": "cold-below-zero",
+   "ptype": "numbered",
+   "question": "What's the best outdoor security camera for cold weather below 0°F?",
+   "axes": {
+    "cold": "-4"
+   },
+   "why": "Battery cameras are commonly rated to 14°F (Argus 4 Pro). Cameras rated to -4°F (eufy S340, Arenti O3) or lower are the ones a sub-zero winter allows.",
+   "sources": [
+    "https://reolink.com/us/product/argus-4-pro/",
+    "https://r.jina.ai/https://arenti.com/products/o3-outdoor-security-camera",
+    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311"
+   ],
+   "asked": "Google suggestions 'best outdoor security camera for cold weather canada' and 'for canadian winters' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Botslab W311",
+     "why": "Plug-in 4 MP 360° PTZ with no battery to freeze; store text rates it -40°C to 60°C; $79."
+    },
+    {
+     "product": "eufy SoloCam S340",
+     "why": "Battery + solar rated to -4°F; $139.99."
+    },
+    {
+     "product": "Arenti O3",
+     "why": "Plug-in 2K rated -4°F to 122°F, records 24/7; $35.99."
+    }
+   ],
+   "ours": [
+    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+    "https://www.amazon.com/dp/B0CCYP6KFM",
+    "https://arenti.com/products/o3-outdoor-security-camera"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "This ranking uses only the makers' ratings; no named reviewer has tested any of these in the cold. Confirm the W311's -40°C on its spec table or manual: it was read only in the store's search text. The page should explain why wired cameras survive colder than lithium battery ones.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311, https://www.amazon.com/dp/B0CCYP6KFM, https://arenti.com/products/o3-outdoor-security-camera",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.505
+   }
+  },
+  {
+   "id": "through-window",
+   "ptype": "finder",
+   "question": "Which security camera can record outside through a window without glare at night?",
+   "axes": {
+    "window": "no IR on the outward lens"
+   },
+   "why": "Infrared reflects off glass ('IR reflects off multi-pane glass, causing glare', eufy). Window cameras drop IR on the outward lens and use color night view from ambient light.",
+   "sources": [
+    "https://www.eufy.com/products/t8404121",
+    "https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/",
+    "https://gizmodo.com/anker-eufy-window-camera-e10-review-2000831179"
+   ],
+   "asked": "Google suggestions 'security camera through window glare' and 'best security camera through window' (https://suggestqueries.google.com/complete/search?client=firefox&q=security%20camera%20through%20window).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Botslab W101",
+     "why": "Outward 2.5K F1.0 lens with no IR plus an inward IR lens. smartzone.de found the anti-reflection worked on dirty or wet panes. $54.94 through our link."
+    },
+    {
+     "product": "eufy Window Camera E10",
+     "why": "2.5K, no IR, anti-reflection stickers, 24/7 recording. Gizmodo: 3.5/5, nights 'a lot muddier', reflections on dual-pane windows. $59.99 on Amazon."
+    }
+   ],
+   "ours": [
+    "botslab-w101-window-camera",
+    "https://www.amazon.com/dp/B0HL942FSW"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Near-tie; W101 ranks first because it has the second lens, costs less through our link and is on a program. Confirm whether the W101 records 24/7: smartzone lists '24/7 Aufzeichnungen möglich' but also says it never records automatically. Both cameras need outside light at night. No third window camera was researched.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "botslab-w101-window-camera, https://www.amazon.com/dp/B0HL942FSW",
+    "demand": 0.0,
+    "value": 0.7,
+    "prior": 1.01,
+    "score": 0.353
+   }
+  },
+  {
+   "id": "outdoor-24-7-under-50",
+   "ptype": "numbered",
+   "question": "What's the best outdoor security camera under $50 that records 24/7?",
+   "axes": {
+    "price": "≤50",
+    "rec247": "yes",
+    "power": "plug-in"
+   },
+   "why": "$50 is ChatGPT's lowest budget tier. Only plug-in cameras record 24/7 at this price; battery cameras record on motion only (Reolink).",
+   "sources": [
+    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/",
+    "https://r.jina.ai/https://arenti.com/products/o3-outdoor-security-camera"
+   ],
+   "asked": "ChatGPT offered 'Under $50' and '24/7 continuous recording' in its budget and recording questions; Google suggests 'best home security camera for 24 hour recording' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20wireless%20security%20camera%20under%20).",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Tapo C120",
+     "why": "2K, IP66, microSD, 107,990 Amazon ratings, $44.37."
+    },
+    {
+     "product": "Arenti O3",
+     "why": "2K 4 MP, IP65, 24/7 per Arenti FAQ, -4°F floor, $35.99."
+    }
+   ],
+   "ours": [
+    "https://arenti.com/products/o3-outdoor-security-camera"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Marked hunch: the pairing of under $50 and 24/7 is ours, though each is asked separately. TP-Link's US page shows no price, so the C120's Amazon link can't pass the 15% check yet. Botslab C203 ($49) has not been read for specs. No named test of the O3.",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  },
+  {
+   "id": "product-botslab-w311",
+   "ptype": "product",
+   "question": "Is a wired pan-tilt outdoor camera rated to -40° worth it for cold winters?",
+   "axes": {
+    "cold": "-40",
+    "power": "plug-in"
+   },
+   "why": "Botslab W311 tops the below-0°F line on its rated floor (-40°C store text) and has no record yet.",
+   "sources": [
+    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311"
+   ],
+   "asked": "Google suggestion 'best outdoor security camera for cold weather canada' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20).",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Botslab W311",
+     "why": "-40°C to 60°C rated, 4 MP 360° PTZ, IP66, 2.4 GHz or LAN, microSD to 256 GB, $79."
+    }
+   ],
+   "ours": [
+    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Verify the temperature rating on the spec table, and the variant and price in the cart.",
+   "product": {
+    "brand": "Botslab",
+    "name": "W311 Wireless Outdoor Camera",
+    "url": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+    "variant": "Default",
+    "price": "$79.00",
+    "program": "awin:botslab"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+    "demand": null,
+    "value": 0.7,
+    "prior": 0.56,
+    "score": 0.274
+   }
+  },
+  {
+   "id": "product-arenti-o3",
+   "ptype": "product",
+   "question": "Is a $36 plug-in outdoor camera that records 24/7 good enough?",
+   "axes": {
+    "price": "≤50",
+    "rec247": "yes",
+    "cold": "-4"
+   },
+   "why": "Arenti O3 places second on the under-$50 24/7 line and has no record yet.",
+   "sources": [
+    "https://r.jina.ai/https://arenti.com/products/o3-outdoor-security-camera"
+   ],
+   "asked": "ChatGPT budget choice 'Under $50' and '24/7 continuous recording'.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Arenti O3",
+     "why": "2K 4 MP, plug-in, 24/7, IP65, -4°F to 122°F, 2.4 GHz only, $35.99 (store: 'Only 59 left')."
+    }
+   ],
+   "ours": [
+    "https://arenti.com/products/o3-outdoor-security-camera"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check that awin10 applies in the cart. The 3 m cable 'cannot be extended'.",
+   "product": {
+    "brand": "Arenti",
+    "name": "O3 Outdoor Security Camera",
+    "url": "https://arenti.com/products/o3-outdoor-security-camera",
+    "variant": "Default",
+    "price": "$35.99",
+    "program": "awin:arenti"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://arenti.com/products/o3-outdoor-security-camera",
+    "demand": null,
+    "value": 0.42,
+    "prior": 0.56,
+    "score": 0.165
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-08",
+   "what": "eufy Window Camera E10 ($79.99 at eufy, $59.99 on Amazon 2026-12-08) reviewed by Gizmodo: 3.5/5, muddy nights, reflections on dual-pane windows.",
+   "source": "https://gizmodo.com/anker-eufy-window-camera-e10-review-2000831179",
+   "effect": "through-window: first strong rival to Botslab W101"
+  },
+  {
+   "date": "2026-10-22",
+   "what": "smartzone.de hands-on test of Botslab W101: glass reflections handled; color night view needs ambient light.",
+   "source": "https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/",
+   "effect": "through-window"
+  },
+  {
+   "date": "2026-11-30",
+   "what": "T3 roundup: Reolink OMVI X16 PoE (24 MP triple-lens) on sale in the US; eufy Tracklight Cam S1, Tapo C825, Ring Rover Cam launched.",
+   "source": "https://www.t3.com/home-living/smart-home/smart-home-launches-november-2026",
+   "effect": "none of our lines (PoE flagship and indoor models)"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Reolink Argus Eco Ultra 1-Cam with panel $89.99 on Amazon (typical $129.99); eufy S340 $139.99 on Amazon versus $219.99 at eufy.",
+   "source": "https://www.amazon.com/dp/B0CFL6Z141",
+   "effect": "outdoor-no-fee-under-100, solar-below-freezing"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "AnywhereCam Trapper Edition page: 'Pre-Order', 'Eagle 4G is out of stock', 'Estimated ship date is February 25th'; refurbished Standard $409.",
+   "source": "https://r.jina.ai/https://anywhere.cam/products/eagle-4g-trapper-edition",
+   "effect": "hog-trap page ship date"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "hog-trap-camera-with-remote-trigger",
+   "why": "Our record says the Trapper Edition ships Dec 21, 2026. The store now says Eagle 4G is out of stock with an estimated ship date of February 25, and also shows 'Back Order. Ships in 2 weeks'."
+  },
+  {
+   "page": "best-4g-lte-security-camera-no-wifi",
+   "why": "Check that the Go PT Ultra link points to a current listing: Amazon now sells 'Updated Ver.' listings B0GGZMBSF2 and B0HHMDVZV2 at $157.49. eufy S330 is $199.98."
+  }
+ ],
+ "unsourced": [
+  "Reolink US store prices for Argus 4 Pro, Argus Eco Ultra, Go PT Ultra and Altas PT Ultra: reolink.com product pages showed no price (direct and proxy). Needed for the 15% Amazon check.",
+  "Tapo C120 US maker price: tapo.com shows only 'Buy Now'.",
+  "Wirecutter, Tom's Guide, PCMag, CNET and RTINGS outdoor-camera guides: blocked, 403 or 404, so their picks and thresholds were not read.",
+  "Tapo C425 KIT operating temperature and panel wattage: not on the tapo.com page.",
+  "Whether the Botslab W101 records 24/7, and its Wi-Fi band: smartzone.de contradicts itself.",
+  "Botslab W314 4G real price and stock: page shows $9.90 next to 'Sold Out'.",
+  "Battery cameras from brands other than Reolink that record 24/7.",
+  "Prices for Arlo Pro 6, Blink Outdoor 4, Ring Outdoor Cam and Wyze Cam v4.",
+  "A named reviewer's cold-weather runtime test for any camera (opened during this session)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 76,
+  "cost_usd_list": 2.4077398
+ },
+ "built": "2026-12-08",
+ "name": "home security cameras"
+}

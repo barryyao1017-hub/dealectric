@@ -1,0 +1,1225 @@
+{
+ "cluster": "projector",
+ "summary": "Shoppers pick a projector by price tier first (Google completes 'best projector under' with 100/200/300/500/1000/2000, and ChatGPT asked about budget in 6 of 6 chats), then by how much light the room needs and how big the picture should be, then by where it can sit (short throw, ceiling, battery). Reviewers draw two hard lines: RTINGS says there is no 4K under $500, and Wirecutter only considers portables rated at 300+ lumens and big-screen models rated at 1,000+. In the last 60 days PCMag named the Nebula P1 its best room-to-room projector under $1,000 (2026-11-21), soundcore cut the P1 to $549 and the P1i to $299 in a sale whose banner says it ends Dec. 21, more projectors with Roku built in arrived (TCL C2R, 2026-11-10; Aurzen now sells four), and a run of 4K laser models started shipping (XGIMI HORIZON 30, Hisense C3, Yaber L3, XGIMI Aura 3).",
+ "axes": [
+  {
+   "id": "price",
+   "label": "Budget",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "Google completes 'best projector under' with ten price points (300, 500, 200, 1000, 100, 2000, 1500, 400, 150, 50). ChatGPT asked about budget in 6 of 6 chats. RTINGS and PCMag both organise their picks by price tier.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20under",
+    "https://www.rtings.com/projector/reviews/best",
+    "https://www.pcmag.com/picks/the-best-projectors"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "Wirecutter has an under-$200 section (Yaber L2 Plus). Projectors with Roku built in cluster at $120-$250.",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    },
+    {
+     "value": "500",
+     "why": "RTINGS: under $500 you give up 4K and must choose brightness or contrast, because no pick does both.",
+     "source": "https://www.rtings.com/projector/reviews/best/under-500"
+    },
+    {
+     "value": "1000",
+     "why": "RTINGS's best under $1,000 (JMGO N1S 4K) is the first pick with pixel-shift 4K and a laser. RTINGS says models in this range usually lack lens shift and zoom.",
+     "source": "https://www.rtings.com/projector/reviews/best/under-1000"
+    },
+    {
+     "value": "2000",
+     "why": "Wirecutter's budget 4K home-theater pick is set by 'If you want to keep the price under $2,000' (BenQ TK710).",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    }
+   ]
+  },
+  {
+   "id": "lumens",
+   "label": "How bright it really is (measured lumens)",
+   "kind": "number",
+   "unit": "lm",
+   "rank": 2,
+   "why": "Wirecutter sets its entry floors by claimed lumens and says stated specs 'don't correlate with real-world performance'. ProjectorCentral works out the lumens a given screen size needs in a dark room and in a lit room.",
+   "sources": [
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/",
+    "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+   ],
+   "breakpoints": [
+    {
+     "value": "300",
+     "why": "Wirecutter's minimum claimed lumens for a portable mini projector",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    },
+    {
+     "value": "475",
+     "why": "A 100-inch 16:9 screen (29.7 sq ft, gain 1.0) at SMPTE's 16 ft-L dark-room target. Formula: lumens = ft-L x sq ft / gain.",
+     "source": "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+    },
+    {
+     "value": "1000",
+     "why": "Wirecutter's minimum claimed lumens for a big-screen (100-inch+) projector",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    },
+    {
+     "value": "1500",
+     "why": "A 100-inch screen at the 50 ft-L family-room recommendation needs about 1,485 lumens (the author's own 60 ft-L gives about 1,782)",
+     "source": "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+    },
+    {
+     "value": "2100",
+     "why": "A 120-inch screen at 50 ft-L needs about 2,135 lumens (about 2,562 at 60 ft-L)",
+     "source": "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+    }
+   ]
+  },
+  {
+   "id": "room",
+   "label": "Room light: dark room, lit living room, outdoors after dark",
+   "kind": "fit",
+   "unit": "",
+   "rank": 3,
+   "why": "ChatGPT asked about room lighting in 4 of 6 chats. RTINGS splits its under-$500 picks into bright-room and dark-room choices. Google completes 'best projector for daytime viewing' and 'for bedroom'.",
+   "sources": [
+    "https://www.rtings.com/projector/reviews/best/under-500",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20for%20daytime"
+   ],
+   "breakpoints": [
+    {
+     "value": "16 ft-L dark room",
+     "why": "SMPTE target, allowed range 12-22 ft-L",
+     "source": "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+    },
+    {
+     "value": "50 ft-L lit family room",
+     "why": "The common recommendation for a room with lights on",
+     "source": "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+    }
+   ]
+  },
+  {
+   "id": "resolution",
+   "label": "Native resolution: 720p, 1080p, 4K by pixel shift, native 4K",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "Wirecutter only considers 1080p or 4K. PCMag lists which picks are native 1080p and which reach 4K by pixel shifting, and marks the Aurzen ZIP as 1280x720. RTINGS says 4K is out of reach under $500.",
+   "sources": [
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/",
+    "https://www.pcmag.com/picks/the-best-projectors",
+    "https://www.rtings.com/projector/reviews/best/under-500"
+   ],
+   "breakpoints": [
+    {
+     "value": "1080p native",
+     "why": "Wirecutter's minimum resolution. Sub-$200 models such as the VANKYO Leisure 3R Air (720p) fall below it.",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    },
+    {
+     "value": "4K (pixel shift)",
+     "why": "Not available under $500 (RTINGS). The first RTINGS pick with it costs under $1,000 (JMGO N1S 4K).",
+     "source": "https://www.rtings.com/projector/reviews/best/under-1000"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "label": "Picture size you want",
+   "kind": "number",
+   "unit": "in",
+   "rank": 5,
+   "why": "ChatGPT asked for the desired screen size in 3 of 6 chats (80-100, 100-120, 120-150+). The lumens a room needs rise with the area of the screen.",
+   "sources": [
+    "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "Wirecutter's big-screen category starts at 100 inches. That size needs about 475 lm in a dark room and about 1,485 lm in a lit one.",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    },
+    {
+     "value": "120",
+     "why": "Needs about 683 lm in a dark room and 2,135-2,562 lm in a lit room (ProjectorCentral's formula)",
+     "source": "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm"
+    }
+   ]
+  },
+  {
+   "id": "placement",
+   "label": "Where it sits: throw distance (ultra-short, short, standard), ceiling, stand",
+   "kind": "fit",
+   "unit": "",
+   "rank": 6,
+   "why": "ChatGPT asked the projector-to-wall distance in 3 of 6 chats and the install type in 2. Google completes 'best short throw projector' (under 1000, under $500, for golf simulator, for bright room) and 'projector for ceiling bedroom / above bed'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20short%20throw%20projector",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=projector%20for%20ceiling"
+   ],
+   "breakpoints": [
+    {
+     "value": "about 5 ft for 100 in",
+     "why": "Wirecutter's short-throw pick (BenQ X500i) makes a 100-inch picture from about 5 feet. A standard 1.23:1 lens such as the H500R's needs about 9 ft.",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    }
+   ]
+  },
+  {
+   "id": "streaming",
+   "label": "Built-in streaming: Roku TV, Google TV with licensed Netflix, or none",
+   "kind": "feature",
+   "unit": "",
+   "rank": 7,
+   "why": "Google completes 'best projector with roku built in', 'with google tv', 'with built in apps' and 'with wifi and bluetooth'. Wirecutter singles out the Aurzen Eazze D1R Air as the Roku-based option.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20with",
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ],
+   "breakpoints": [
+    {
+     "value": "Roku TV built in",
+     "why": "Only a few brands ship it in the US (Aurzen, VANKYO, TCL C2R). It takes no stick and gives the Roku interface.",
+     "source": "https://notebookcheck.net/TCL-Roku-TV-Full-HD-projector-debuts-with-Dolby-Audio-speaker-and-upgraded-feature.1446224.0.html"
+    }
+   ]
+  },
+  {
+   "id": "battery",
+   "label": "Runs on battery for a full movie",
+   "kind": "number",
+   "unit": "h",
+   "rank": 8,
+   "why": "ChatGPT split its portable picks by battery (none, up to 2.5 h, up to 5 h in eco). Wirecutter reports battery hours at 50% and 100% brightness.",
+   "sources": [
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ],
+   "breakpoints": [
+    {
+     "value": "2",
+     "why": "Wirecutter: the Mars 3 Air runs about 2.5 h at 50% brightness but only 1.5 h at 100%, so a 2-hour film needs the dimmed mode",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    }
+   ]
+  },
+  {
+   "id": "lag",
+   "label": "Input lag for gaming",
+   "kind": "number",
+   "unit": "ms",
+   "rank": 9,
+   "why": "ChatGPT offered gaming as a main use in 4 of 6 chats, and Google completes 'best projector for gaming'. Wirecutter and PCMag both quote measured lag.",
+   "sources": [
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/",
+    "https://www.pcmag.com/reviews/anker-soundcore-nebula-p1"
+   ],
+   "breakpoints": [
+    {
+     "value": "16.7",
+     "why": "One frame at 60 Hz. Wirecutter measured the TK710 at 16.7 ms and the GV32 at 45 ms. PCMag measured the Nebula P1 at 9.9 ms (1080p/60).",
+     "source": "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+    }
+   ]
+  }
+ ],
+ "rules": "Lumens are the trap in this cluster. 'ANSI lumens' and 'ISO lumens' (ISO 21118) are both maker ratings and are not directly interchangeable. Unlabelled 'lumens' on budget listings are not comparable at all. A rating describes the brightest mode, which Wirecutter notes is usually green-tinted. Use measured lumens from a named lab: ProjectorCentral, Wirecutter, or PCMag only where it states a reading. RTINGS keeps its numbers behind a membership wall, so quote only its picks and wording. For battery projectors, give runtime together with the brightness it holds at that setting: maker runtimes are Eco or 50% figures. Size a lumens line with ProjectorCentral's formula, lumens = ft-L x sq ft / gain: 16 ft-L for a dark room, 50 ft-L for a lit room, and 29.7 sq ft for 100 inches 16:9. Resolution means native panel resolution. '4K supported' means the projector accepts a 4K signal, not that it shows 4K detail. For soundcore prices, read the page itself: us.soundcore.com .js and search return list prices, and the page's sale price can belong to the bundle shown in the selector. 'Roku built in' means Roku TV OS. A bundled Roku Express stick does not count.",
+ "field": [
+  {
+   "product": "Aurzen EAZZE D1",
+   "brand": "Aurzen",
+   "ours": "aurzen-eazze-d1-smart-projector",
+   "link": "program",
+   "url": "https://aurzen.com/products/eazze-d1-projector",
+   "price": "$149.99 store; $111.00 through our link (record)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native",
+    "lumens": "200 ANSI (rated)",
+    "streaming": "licensed Netflix, Prime Video, YouTube"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aurzen EAZZE D1R air",
+   "brand": "Aurzen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+   "price": "$239.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native",
+    "lumens": "300 ANSI (rated)",
+    "streaming": "Roku TV built in",
+    "battery": "none; runs from USB-C power"
+   },
+   "tested_by": [
+    "Wirecutter: good measured contrast and black level; brightness and colour 'nowhere near' its picks; 'decent budget option when selling for around $150', https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ]
+  },
+  {
+   "product": "Aurzen EAZZE D1R",
+   "brand": "Aurzen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://aurzen.com/products/aurzen-eazze-d1r-roku-tv-smart-projector",
+   "price": "$199.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p",
+    "lumens": "280 ANSI (rated)",
+    "streaming": "Roku TV built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aurzen EAZZE D1R Cube",
+   "brand": "Aurzen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://aurzen.com/products/aurzen-eazze-d1r-cube-roku-smart-projector",
+   "price": "$249.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p",
+    "streaming": "Roku TV built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aurzen EAZZE E1R",
+   "brand": "Aurzen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://aurzen.com/products/aurzen-eazze-e1r-portable-roku-tv-smart-projector",
+   "price": "$139.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "streaming": "Roku TV built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "VANKYO Performance H500R",
+   "brand": "VANKYO",
+   "ours": "vankyo-performance-h500r-roku-tv",
+   "link": "program",
+   "url": "https://ivankyo.com/products/vankyo-performance-h500r-roku-tv-smart-projector",
+   "price": "$199.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native",
+    "lumens": "330 ANSI (VANKYO rating)",
+    "streaming": "Roku TV built in",
+    "placement": "1.23:1, about 9 ft for 100 in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "VANKYO Leisure 3R Air",
+   "brand": "VANKYO",
+   "ours": "vankyo-leisure-3r-air-roku-tv",
+   "link": "program",
+   "url": "https://ivankyo.com/products/vankyo-leisure-3r-air-smart-projector-with-built-in-roku-tv",
+   "price": "$119.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "720p native",
+    "lumens": "150 (unlabelled rating)",
+    "streaming": "Roku TV built in",
+    "placement": "180-degree flip stand, wall or ceiling"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "VANKYO Leisure 470R Viva",
+   "brand": "VANKYO",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://ivankyo.com/products/vankyo-leisure-470r-viva-projector",
+   "price": "$149.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "720p",
+    "streaming": "Roku TV built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "TCL C2R",
+   "brand": "TCL",
+   "ours": "",
+   "link": "none",
+   "url": "https://notebookcheck.net/TCL-Roku-TV-Full-HD-projector-debuts-with-Dolby-Audio-speaker-and-upgraded-feature.1446224.0.html",
+   "price": "",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p",
+    "lumens": "350 ISO (rated)",
+    "streaming": "Roku TV OS"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Xgody Gimbal N6 Pro",
+   "brand": "Xgody",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.pcmag.com/picks/the-best-projectors",
+   "price": "$149.99 (Amazon price shown on PCMag's pick page)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1920x1200 native per PCMag",
+    "lumens": "700 ANSI (spec)"
+   },
+   "tested_by": [
+    "PCMag: Best Projector for a Tight Budget, 4.0; 90-inch picture in a dark room, 85-inch in a lit family room, https://www.pcmag.com/picks/the-best-projectors"
+   ]
+  },
+  {
+   "product": "Yaber L2 Plus",
+   "brand": "Yaber",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.nytimes.com/wirecutter/reviews/best-projector/",
+   "price": "",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p"
+   },
+   "tested_by": [
+    "Wirecutter: 'best, brightest home theater projector I've tested for under $200'; 66% of HD colour gamut, https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ]
+  },
+  {
+   "product": "soundcore Nebula P1i",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.soundcore.com/products/d2200-nebula-p1i-smart-portable-projector-with-flippable-speakers",
+   "price": "$299.00 on the page (Grab & Go bundle selected; .js lists the bare unit at $399)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p",
+    "lumens": "380 ANSI (TUV-certified rating)",
+    "battery": "none",
+    "streaming": "Google TV"
+   },
+   "tested_by": [
+    "RTINGS: Best Gaming Projector Under $500, 'extremely low' input lag at 1080p/60, https://www.rtings.com/projector/reviews/best/under-500"
+   ]
+  },
+  {
+   "product": "soundcore Nebula P1",
+   "brand": "soundcore",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers",
+   "price": "$549.00 on the page, $799 struck through (.js base variant $799)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native",
+    "lumens": "650 ANSI rated; PCMag: looks like about 400",
+    "lag": "9.9 ms at 1080p/60 (PCMag)",
+    "battery": "none (speakers have 20 h)",
+    "placement": "130-degree gimbal, wall or ceiling"
+   },
+   "tested_by": [
+    "PCMag: 9.9 ms input lag, Editors' Choice 2026-10-04, Best Sub-$1,000 Room-to-Room 2026-11-21, https://www.pcmag.com/reviews/anker-soundcore-nebula-p1"
+   ]
+  },
+  {
+   "product": "soundcore Nebula Capsule 3",
+   "brand": "soundcore",
+   "ours": "nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv",
+   "link": "program",
+   "url": "https://us.soundcore.com/products/capsule-3-projectors-d2425",
+   "price": "$385.50 (Amazon B0CHW11C8H same; store record 2026-12-07)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native",
+    "lumens": "200 ANSI rated; 123 measured (RTINGS, record)",
+    "battery": "2.5 h Eco"
+   },
+   "tested_by": [
+    "RTINGS: 123 lm, 43.5 dBA (our record)"
+   ]
+  },
+  {
+   "product": "soundcore Nebula Mars 3 Air",
+   "brand": "soundcore",
+   "ours": "nebula-mars-3-air",
+   "link": "program",
+   "url": "https://us.soundcore.com/products/mars-3-air-projectors-d2325",
+   "price": "$479.99 ($599.99 list)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p",
+    "lumens": "400 ANSI rated; 372-399 measured, 145 on battery Eco (ProjectorCentral)",
+    "battery": "2.5 h at 50%, 1.5 h at 100% (Wirecutter)"
+   },
+   "tested_by": [
+    "Wirecutter: top portable mini pick, https://www.nytimes.com/wirecutter/reviews/best-projector/",
+    "ProjectorCentral: lumens by mode (our record)"
+   ]
+  },
+  {
+   "product": "XGIMI MoGo 4",
+   "brand": "XGIMI",
+   "ours": "xgimi-mogo-4",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F3CBV5HP",
+   "price": "$479.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p",
+    "lumens": "450 ISO rated; 151-154 in ECO (ProjectorCentral, our research)",
+    "placement": "360-degree stand"
+   },
+   "tested_by": [
+    "Wirecutter: portable alternative, battery over 2.5 h at 50%, https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ]
+  },
+  {
+   "product": "soundcore Nebula Mars 3",
+   "brand": "soundcore",
+   "ours": "nebula-mars-3",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0C1S95YZQ",
+   "price": "$849.99 (store $1,049.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "lumens": "1,000 ANSI rated; 959 Bright, 442 Eco (ProjectorCentral)",
+    "battery": "185 Wh; 4 h 45 min eco (Wirecutter)"
+   },
+   "tested_by": [
+    "Wirecutter: top outdoor pick, over 800 lm max, IPX3, https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ]
+  },
+  {
+   "product": "Aurzen EAZZE D1 MAX",
+   "brand": "Aurzen",
+   "ours": "aurzen-eazze-d1-max-google-tv-projector",
+   "link": "program",
+   "url": "https://aurzen.com/products/eazze-d1-max-google-tv-projector",
+   "price": "$349.99 (compare-at $499.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native LCD",
+    "lumens": "1,000 ANSI rated (SGS)",
+    "lag": "60 Hz only (RTINGS)"
+   },
+   "tested_by": [
+    "RTINGS: notable mention under $1,000; brighter than Vibe One but 'nothing special'; louder fan than XGIMI/Wanbo, https://www.rtings.com/projector/reviews/aurzen/eazze-d1-max"
+   ]
+  },
+  {
+   "product": "Aurzen BOOM mini",
+   "brand": "Aurzen",
+   "ours": "aurzen-boom-mini",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DR2L1L3G",
+   "price": "$249.98 (store $349.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p native LCD",
+    "lumens": "500 ANSI rated",
+    "placement": "110-degree stand"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Aurzen ZIP Tri-Fold",
+   "brand": "Aurzen",
+   "ours": "aurzen-zip-tri-fold-mini-projector",
+   "link": "program",
+   "url": "https://aurzen.com/products/aurzen-zip-tri-fold-portable-mini-projector-usa",
+   "price": "$259.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "720p",
+    "lumens": "100 ANSI",
+    "battery": "90 min rated (PCMag)"
+   },
+   "tested_by": [
+    "PCMag: Best Pocket/Pico Projector, Editors' Choice, https://www.pcmag.com/picks/the-best-projectors"
+   ]
+  },
+  {
+   "product": "soundcore Nebula Cosmos 4K SE",
+   "brand": "soundcore",
+   "ours": "nebula-cosmos-4k-se",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DBQ7XP2H",
+   "price": "$999.00 (store $999.99 with carry-case bundle, $1,299.99 list)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "4K pixel shift",
+    "lumens": "1,800 ANSI rated; 1,298 Movie, 1,426 Standard (ProjectorCentral)"
+   },
+   "tested_by": [
+    "PCMag: Best Budget 4K Room-to-Room; black level hurts dark-room contrast, https://www.pcmag.com/picks/the-best-projectors"
+   ]
+  },
+  {
+   "product": "soundcore Nebula X1",
+   "brand": "soundcore",
+   "ours": "nebula-x1",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DYV2CGTK",
+   "price": "$1,899.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "4K",
+    "lumens": "3,500 ANSI rated; 2,193 Movie, 2,588 Standard, 3,187 Conference (ProjectorCentral)"
+   },
+   "tested_by": [
+    "ProjectorCentral: lumens by mode (our record)",
+    "Wirecutter: living-room 'other' pick, https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ]
+  },
+  {
+   "product": "Epson EpiqVision Flex CO-FH02",
+   "brand": "Epson",
+   "ours": "",
+   "link": "none",
+   "url": "https://epson.com/p/V11HA85020",
+   "price": "",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p 3LCD"
+   },
+   "tested_by": [
+    "RTINGS: Best Projector Under $500, bright enough for living rooms, poor contrast, https://www.rtings.com/projector/reviews/best/under-500"
+   ]
+  },
+  {
+   "product": "NexiGo PJ40 Pro",
+   "brand": "NexiGo",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.rtings.com/projector/reviews/best/under-500",
+   "price": "",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "1080p"
+   },
+   "tested_by": [
+    "RTINGS: Best Dark Room Projector Under $500, much higher contrast than the Epson, https://www.rtings.com/projector/reviews/best/under-500"
+   ]
+  },
+  {
+   "product": "JMGO N1S 4K",
+   "brand": "JMGO",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.rtings.com/projector/reviews/best/under-1000",
+   "price": "",
+   "price_read": "2026-12-08",
+   "figures": {
+    "resolution": "4K pixel shift, laser"
+   },
+   "tested_by": [
+    "RTINGS: Best Projector Under $1,000 (since 2026-10-05), https://www.rtings.com/projector/reviews/best/under-1000"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "roku-built-in",
+   "ptype": "finder",
+   "question": "which projector has Roku TV built in so I don't need a streaming stick",
+   "axes": {
+    "streaming": "Roku TV built in"
+   },
+   "why": "Only a few projectors run Roku TV OS (Aurzen's EAZZE R line, VANKYO's R models, TCL's C2R). A bundled Roku Express stick does not count. For a shopper who already uses Roku, this decides the purchase.",
+   "sources": [
+    "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+    "https://ivankyo.com/products/vankyo-performance-h500r-roku-tv-smart-projector",
+    "https://notebookcheck.net/TCL-Roku-TV-Full-HD-projector-debuts-with-Dolby-Audio-speaker-and-upgraded-feature.1446224.0.html"
+   ],
+   "asked": "Google completes 'best projector with roku built in', 'best projector with roku' and 'projector with roku' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20with). Wirecutter reviews the Roku-based Aurzen D1R Air.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "VANKYO Performance H500R",
+     "why": "Native 1080p, the highest ANSI rating in the group (330), auto focus/keystone, $199.99"
+    },
+    {
+     "product": "Aurzen EAZZE D1R air",
+     "why": "Native 1080p, 300 ANSI rated, runs from USB-C power. The only Roku model a named reviewer tested: Wirecutter found good contrast and black level but low brightness. $239.99."
+    },
+    {
+     "product": "Aurzen EAZZE D1R",
+     "why": "Native 1080p, 280 ANSI rated, $199.99. Near-tie with the TCL C2R (350 ISO, a non-comparable unit), so the program product is preferred."
+    }
+   ],
+   "ours": [
+    "vankyo-performance-h500r-roku-tv",
+    "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+    "https://aurzen.com/products/aurzen-eazze-d1r-roku-tv-smart-projector"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Full Roku field today: VANKYO 3R Air $119.99 (720p, 150 lm), 470R Viva $149.99 (720p), H500R $199.99. Aurzen E1R $139.99, D1R $199.99, D1R air $239.99, D1R Cube $249.99 (no lumens figure on its store page). TCL C2R, 350 ISO, $239.99 per Notebookcheck (Amazon listing not verified). The VANKYO Leisure 470 ships with a Roku Express stick, which is not built in. Ranking rests on maker ratings: look for any measured lumens (Android Authority reviewed the D1R) before publishing. Wirecutter's 'around $150' for the D1R air is now $239.99 at Aurzen.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "vankyo-performance-h500r-roku-tv, https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector, https://aurzen.com/products/aurzen-eazze-d1r-roku-tv-smart-projector",
+    "demand": 0.0,
+    "value": 0.53,
+    "prior": 1.01,
+    "score": 0.268
+   }
+  },
+  {
+   "id": "under-200",
+   "ptype": "numbered",
+   "question": "best projector under $200",
+   "axes": {
+    "price": "200"
+   },
+   "why": "$200 is the second most common completion of 'best projector under', and Wirecutter has an under-$200 section. At this price, native 1080p and an honest lumens rating are what separate models.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20under",
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ],
+   "asked": "Google suggestion 'best projector under 200' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20under). ChatGPT offered 'Under $200' as a budget choice.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Xgody Gimbal N6 Pro",
+     "why": "PCMag's Best Projector for a Tight Budget: 700 ANSI spec, 90-inch picture in a dark room, $149.99 at Amazon per PCMag"
+    },
+    {
+     "product": "Yaber L2 Plus",
+     "why": "Wirecutter: 'best, brightest home theater projector I've tested for under $200'"
+    },
+    {
+     "product": "VANKYO Performance H500R",
+     "why": "Native 1080p, 330 ANSI rated, Roku built in, $199.99. Not tested by a named reviewer."
+    }
+   ],
+   "ours": [
+    "vankyo-performance-h500r-roku-tv"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "Aurzen EAZZE D1 costs $111 through our link ($149.99 store): native 1080p, 200 ANSI, licensed Netflix. It ties the H500R on paper, with no test of either. Check the Amazon ASINs and prices for the N6 Pro and L2 Plus (amzcheck search was walled; B0F9WWH64C came back blocked). The Yaber price was not read: Android Authority reported an Amazon deal at $149.99 against $259.99 at Yaber, so confirm it is under $200 today.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "vankyo-performance-h500r-roku-tv",
+    "demand": 0.109,
+    "value": 0.53,
+    "prior": 1.59,
+    "score": 0.308
+   }
+  },
+  {
+   "id": "under-500",
+   "ptype": "numbered",
+   "question": "best projector under $500",
+   "axes": {
+    "price": "500"
+   },
+   "why": "RTINGS: under $500 there is no 4K, and every model trades brightness against contrast, so the pick depends on room light. $500 is the second completion of 'best projector under'.",
+   "sources": [
+    "https://www.rtings.com/projector/reviews/best/under-500"
+   ],
+   "asked": "Google suggestion 'best projector under 500' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20under). ChatGPT used 'under $500' to split picks (MoGo 4, Mars 3 Air).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Epson EpiqVision Flex CO-FH02",
+     "why": "RTINGS's Best Under $500: the brightest pick, for living rooms"
+    },
+    {
+     "product": "NexiGo PJ40 Pro",
+     "why": "RTINGS's dark-room pick: much higher contrast than the Epson"
+    },
+    {
+     "product": "soundcore Nebula P1i",
+     "why": "RTINGS's gaming pick under $500 with extremely low 1080p/60 lag. 380 ANSI rated, $299 at soundcore today."
+    }
+   ],
+   "ours": [
+    "https://us.soundcore.com/products/d2200-nebula-p1i-smart-portable-projector-with-flippable-speakers"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "The page should split by room light, as RTINGS does. Ours also under $500: Mars 3 Air $479.99 (Wirecutter's top portable), D1 MAX $349.99 (1,000 ANSI rated; RTINGS calls its picture weak), BOOM mini $249.98 on Amazon. The P1i's $299 shows with the carry-case bundle selected; the bare unit is $399 in .js. Check the cart. New entrant: Yaber L3 began shipping in November at $450 (ProjectorCentral list). Not covered by /best-mini-projector-under-500-battery-brightness, which is battery-only.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "the products named as ours are sold out, unknown, or not on an approved program's store or amazon.com"
+   }
+  },
+  {
+   "id": "under-1000",
+   "ptype": "numbered",
+   "question": "best projector under $1,000",
+   "axes": {
+    "price": "1000"
+   },
+   "why": "$1,000 is where pixel-shift 4K laser models first appear (RTINGS's top pick, the JMGO N1S 4K). PCMag gives the tier its own pick.",
+   "sources": [
+    "https://www.rtings.com/projector/reviews/best/under-1000",
+    "https://www.pcmag.com/picks/the-best-projectors"
+   ],
+   "asked": "Google suggestion 'best projector under 1000' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20under). ChatGPT offered 'Under $1,000' and '$500-$1,000'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "JMGO N1S 4K",
+     "why": "RTINGS's Best Projector Under $1,000: pixel-shift 4K with a laser light source"
+    },
+    {
+     "product": "soundcore Nebula P1",
+     "why": "PCMag's Best Sub-$1,000 Room-to-Room (2026-11-21): 9.9 ms lag measured, 650 ANSI rated (looks like about 400 per PCMag), $549 at soundcore today"
+    },
+    {
+     "product": "XGIMI Elfin Flip Laser",
+     "why": "RTINGS's Best Budget Projector Under $1,000: 1080p laser"
+    }
+   ],
+   "ours": [
+    "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Ours inside $1,000: Cosmos 4K SE ($999 Amazon, PCMag's Best Budget 4K), D1 MAX $349.99 (RTINGS notable mention), Mars 3 $849.99 Amazon. Check whether the P1's $549 holds for the bare unit (.js shows $799; the banner says the sale ends Dec. 21). If the sale ends, the P1 still fits under $1,000 at $799. Prices for the N1S and Elfin Flip Laser were not read. /portable-projector-under-1000-battery-brightness answers a battery question, not this one.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "the products named as ours are sold out, unknown, or not on an approved program's store or amazon.com"
+   }
+  },
+  {
+   "id": "daytime-100in",
+   "ptype": "numbered",
+   "question": "how many lumens do I need for a 100-inch picture in a living room with the lights on, and which projector has 1,500",
+   "axes": {
+    "lumens": "1500",
+    "size": "100",
+    "room": "lit living room"
+   },
+   "why": "ProjectorCentral: a lit family room needs about 50 ft-L, which for a 100-inch 16:9 screen at gain 1.0 is about 1,485 measured lumens (2,135 for 120 inches). That is three times the dark-room figure.",
+   "sources": [
+    "https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm",
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ],
+   "asked": "Google completes 'best projector for daytime viewing inside' and 'good projector for daytime use' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20for%20daytime). ChatGPT offered 'Bright living room with windows' in its room-light question (4 of 6 chats).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Hisense C3 Ultra",
+     "why": "Wirecutter measured over 3,400 lumens (Theater Day, Brightness Enhancer high)"
+    },
+    {
+     "product": "soundcore Nebula X1",
+     "why": "ProjectorCentral measured 2,588 lm in Standard and 3,187 in Conference mode. $1,899 on Amazon."
+    },
+    {
+     "product": "Epson Home Cinema LS11000",
+     "why": "Wirecutter measured over 2,400 lm in Dynamic and over 1,800 in Natural"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0DYV2CGTK"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Use measured lumens in the mode people actually watch in. The X1's Movie mode is 2,193 lm, still above the 1,485 line. Cosmos 4K SE measures 1,298-1,426 lm, just under the line for 100 inches. Before using the Amazon link, check the X1's US maker price to confirm Amazon's $1,899 is within 15% (soundcore store search showed only the X1 Pro at $4,999). Hisense C3 models began shipping in October 2026 (ProjectorCentral list); its US Amazon price was not read.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0DYV2CGTK",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.59,
+    "score": 0.318
+   }
+  },
+  {
+   "id": "ceiling-bed",
+   "ptype": "finder",
+   "question": "which projector can point at the ceiling so I can watch lying in bed without a mount",
+   "axes": {
+    "placement": "tilts to the ceiling on its own stand"
+   },
+   "why": "Only projectors with a built-in gimbal or flip stand aim straight up without a mount or tripod, and they still need auto keystone and focus at that angle. For a bed-ceiling setup that decides the purchase.",
+   "sources": [
+    "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers",
+    "https://ivankyo.com/products/vankyo-leisure-3r-air-smart-projector-with-built-in-roku-tv",
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ],
+   "asked": "Google completes 'projector for ceiling bedroom', 'projector for ceiling above bed' and 'projector for ceiling viewing' (https://suggestqueries.google.com/complete/search?client=firefox&q=projector%20for%20ceiling). ChatGPT offered 'Bedroom / living room' for portables.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "soundcore Nebula P1",
+     "why": "130-degree dual-arm gimbal sold for 'bedroom ceilings'. 650 ANSI rated (looks like about 400 per PCMag). Auto keystone and obstacle avoidance."
+    },
+    {
+     "product": "XGIMI MoGo 4",
+     "why": "360-degree built-in stand, 450 ISO rated. Wirecutter notes it can project on wall or ceiling with its sunset filter."
+    },
+    {
+     "product": "Aurzen BOOM mini",
+     "why": "110-degree stand, 500 ANSI rated, real-time focus and keystone, $249.98 on Amazon"
+    }
+   ],
+   "ours": [
+    "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers",
+    "https://www.amazon.com/dp/B0F3CBV5HP",
+    "aurzen-boom-mini"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check that each stand reaches vertical: 110 and 130 degrees may be measured from different zero points. Check that keystone works when the projector points up, and the fan noise, since the projector sits near the head (ProjectorCentral measured the MoGo 4 at 48-52 dBA in Performance mode). Others: VANKYO Leisure 3R Air (180-degree flip stand, 720p, 150 lm, $119.99) and BenQ GV32 (Wirecutter: rotates to the ceiling). The Aurzen D1R air's 180-degree gimbal comes from a search snippet only; open its page.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0F3CBV5HP, aurzen-boom-mini",
+    "demand": 0.0,
+    "value": 1.25,
+    "prior": 1.01,
+    "score": 0.631
+   }
+  },
+  {
+   "id": "outdoor-battery",
+   "ptype": "numbered",
+   "question": "best projector for outdoor movies that runs on battery for a full 2-hour film",
+   "axes": {
+    "battery": "2",
+    "room": "outdoors after dark"
+   },
+   "why": "Wirecutter reports that portable runtimes hold only at 50% brightness (Mars 3 Air: 2.5 h at 50%, 1.5 h at 100%), so a 2-hour film on battery means the dimmed mode.",
+   "sources": [
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/"
+   ],
+   "asked": "Google suggestion 'best projector for outdoor movies' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20for). ChatGPT offered 'Outdoors' and 'Backyard movies'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "soundcore Nebula Mars 3",
+     "why": "Wirecutter's top outdoor pick: over 800 lm max, 4 h 45 min in eco, IPX3. ProjectorCentral measured 442 lm in Eco."
+    },
+    {
+     "product": "soundcore Nebula Mars 3 Air",
+     "why": "Wirecutter's top portable: 2.5 h at 50%. ProjectorCentral measured 145 lm on battery in Eco."
+    },
+    {
+     "product": "XGIMI MoGo 4",
+     "why": "Wirecutter alternative: over 2.5 h at 50%. ProjectorCentral measured 151-154 lm in ECO."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0C1S95YZQ",
+    "nebula-mars-3-air",
+    "https://www.amazon.com/dp/B0F3CBV5HP"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-smart-projector-for-outdoor-movies",
+   "notes": "Already covered. The Mars 3 is $849.99 on Amazon against $1,049.99 at soundcore, and a refurbished unit is $699.99 at soundcore.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-smart-projector-for-outdoor-movies"
+   }
+  },
+  {
+   "id": "p1-product",
+   "ptype": "product",
+   "question": "is a 650-lumen portable projector with detachable wireless speakers worth it for movie nights",
+   "axes": {
+    "price": "1000",
+    "lag": "9.9"
+   },
+   "why": "PCMag's Best Sub-$1,000 Room-to-Room pick since 2026-11-21. Places 2nd on under-1000 and 1st on ceiling-bed. Soundcore partner product with no record.",
+   "sources": [
+    "https://www.pcmag.com/reviews/anker-soundcore-nebula-p1",
+    "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers"
+   ],
+   "asked": "PCMag pick and review (https://www.pcmag.com/picks/the-best-projectors)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "soundcore Nebula P1",
+     "why": "9.9 ms lag (PCMag), 650 ANSI rated, 130-degree gimbal, Google TV with Netflix, $549 on sale"
+    }
+   ],
+   "ours": [
+    "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No built-in battery: it runs from AC or a DC source over USB-C. The speakers have 20 h. Bundles: C300 DC power station $1,048.99, carry case $878.99, 737 power bank $908.99 (.js list prices). Say what PCMag measured: it judged the picture 'close to about 400 lumens', which is not a meter reading.",
+   "product": {
+    "brand": "soundcore",
+    "name": "Nebula P1",
+    "url": "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers",
+    "variant": "Nebula P1 (id 45548847136958)",
+    "price": "$549.00 displayed ($799 list)",
+    "program": "cj:soundcore"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "the products named as ours are sold out, unknown, or not on an approved program's store or amazon.com"
+   }
+  },
+  {
+   "id": "p1i-product",
+   "ptype": "product",
+   "question": "is a $300 1080p projector with low input lag good for gaming",
+   "axes": {
+    "price": "500",
+    "lag": "16.7"
+   },
+   "why": "RTINGS's Best Gaming Projector Under $500: 'extremely low' 1080p/60 lag, rare at this price. Places 3rd on under-500. Soundcore partner product with no record.",
+   "sources": [
+    "https://www.rtings.com/projector/reviews/best/under-500",
+    "https://us.soundcore.com/products/d2200-nebula-p1i-smart-portable-projector-with-flippable-speakers"
+   ],
+   "asked": "RTINGS under-$500 gaming pick (https://www.rtings.com/projector/reviews/best/under-500). Google suggestion 'best projector for gaming'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "soundcore Nebula P1i",
+     "why": "Lowest lag in RTINGS's under-$500 list; 380 ANSI TUV-certified; $299"
+    }
+   ],
+   "ours": [
+    "https://us.soundcore.com/products/d2200-nebula-p1i-smart-portable-projector-with-flippable-speakers"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "RTINGS calls its brightness dim and its contrast weak. It has no battery: soundcore says a C300 runs it about 3.5-3.7 h. The $299 shows with the Grab & Go bundle selected; the bare unit is $399 in .js.",
+   "product": {
+    "brand": "soundcore",
+    "name": "Nebula P1i",
+    "url": "https://us.soundcore.com/products/d2200-nebula-p1i-smart-portable-projector-with-flippable-speakers",
+    "variant": "Nebula P1i (id 46385797464254); Grab & Go Bundle (id 46385797497022)",
+    "price": "$299.00 displayed (bundle), $399 list",
+    "program": "cj:soundcore"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "the products named as ours are sold out, unknown, or not on an approved program's store or amazon.com"
+   }
+  },
+  {
+   "id": "d1r-air-product",
+   "ptype": "product",
+   "question": "is there a portable projector with Roku built in that runs off a USB-C power bank",
+   "axes": {
+    "streaming": "Roku TV built in",
+    "battery": "USB-C power, no internal battery"
+   },
+   "why": "Places 2nd on roku-built-in, and it is the only Roku projector a named reviewer has tested (Wirecutter). Aurzen partner product with no record.",
+   "sources": [
+    "https://www.nytimes.com/wirecutter/reviews/best-projector/",
+    "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector"
+   ],
+   "asked": "Google suggestion 'best projector with roku built in' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20projector%20with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Aurzen EAZZE D1R air",
+     "why": "Native 1080p, 300 ANSI rated, Roku TV, USB-C powered, $239.99"
+    }
+   ],
+   "ours": [
+    "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Wirecutter: the supplied power cord didn't fit the port, so they used USB-C; the Roku remote lacks input-switch and auto-focus buttons. The PowerBase stand bundle ($369.98) is out of stock in the US. Find the minimum power-bank wattage before publishing (not read).",
+   "product": {
+    "brand": "Aurzen",
+    "name": "EAZZE D1R air",
+    "url": "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+    "variant": "EAZZE D1R air Only / United States (id 54059347083556)",
+    "price": "$239.99",
+    "program": "cj:aurzen"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://aurzen.com/products/eazze-d1r-air-portable-roku-tv-projector",
+    "demand": null,
+    "value": 1.25,
+    "prior": 0.35,
+    "score": 0.438
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-21",
+   "what": "PCMag update: the Nebula P1 replaces the Epson Lifestudio Flex Plus as Best Sub-$1,000 Room-to-Room projector ($549 at Amazon, $799 list)",
+   "source": "https://www.pcmag.com/picks/the-best-projectors",
+   "effect": "under-1000, p1-product"
+  },
+  {
+   "date": "2026-11-10",
+   "what": "TCL C2R announced: 1080p LED projector running Roku TV OS, 350 ISO lumens, $239.99",
+   "source": "https://notebookcheck.net/TCL-Roku-TV-Full-HD-projector-debuts-with-Dolby-Audio-speaker-and-upgraded-feature.1446224.0.html",
+   "effect": "roku-built-in: adds a rival with the highest rating"
+  },
+  {
+   "date": "2026-11-03",
+   "what": "RTINGS under-$500 update: Halo+ and MoGo 2 removed as no longer available; MoGo 4 and PJ40 (Gen 3) added as mentions",
+   "source": "https://www.rtings.com/projector/reviews/best/under-500",
+   "effect": "under-500"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "soundcore holiday prices read today: P1 $549 (list $799), P1i $299 with bundle (list $399), Mars 3 Air $479.99 (list $599.99), Cosmos 4K SE $999.99 (list $1,299.99); site banner 'Offers end Dec. 21'",
+   "source": "https://us.soundcore.com/products/d2431-nebula-p1-portable-projector-with-detachable-speakers",
+   "effect": "price: under-500 and under-1000 placements depend on the sale"
+  },
+  {
+   "date": "2026-12-07",
+   "what": "ProjectorCentral reviews the Epson LS7500 UST laser: 4/5, Highly Recommended, $2,699.99",
+   "source": "https://www.projectorcentral.com/projector-reviews.cfm",
+   "effect": "daytime-100in (UST living-room rival)"
+  },
+  {
+   "date": "2026-10-19",
+   "what": "ProjectorCentral reviews the Hisense PX4 Pro UST: 4.5/5, Highly Recommended",
+   "source": "https://www.projectorcentral.com/projector-reviews.cfm",
+   "effect": "daytime-100in (UST rival)"
+  },
+  {
+   "date": "2026-11-01",
+   "what": "ProjectorCentral lists first shipments in November 2026: Yaber L3 ($450) and AWOL Vision LuxVision ($5,999); XGIMI Aura 3 Pro/Max ($4,999 MSRP) listed for December 2026. Month-level dates only.",
+   "source": "https://www.projectorcentral.com/new-home-theater-projectors.htm",
+   "effect": "under-500 (Yaber L3 enters the tier); daytime-100in"
+  },
+  {
+   "date": "2026-10-01",
+   "what": "ProjectorCentral lists first shipments in October 2026: XGIMI HORIZON 30 Pro/Max/Ultra Max ($1,899-$2,999), Hisense C3 Pro/Ultra/Ultra Max, JMGO IRIS Ultra/Ultra Max, BenQ AK800ST/AK900ST. Month-level dates only.",
+   "source": "https://www.projectorcentral.com/new-home-theater-projectors.htm",
+   "effect": "daytime-100in (Hisense C3 Ultra is the top measured pick)"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "mini-projector-with-wifi-and-bluetooth",
+   "why": "Wi-Fi plus Bluetooth is on nearly every smart projector in the field (all the Aurzen, VANKYO and Nebula smart models), so it is not a few-products finder feature, and the page has had 0 visits. Re-aim it at Roku built in (see line roku-built-in) or at licensed Netflix, which only some models have."
+  },
+  {
+   "page": "best-portable-projector-with-screen",
+   "why": "VANKYO, a partner, sells two projector-plus-screen bundles with no record: Leisure 570B with a 100-inch screen, $239.99 (https://ivankyo.com/products/leisure-l570-projector-bundled-with-100-sceen), and Performance V700G Pro with a 120-inch screen, $429.99 (https://ivankyo.com/products/vankyo-performance-v700g-pro-google-tv-smart-projector). The page should weigh them."
+  },
+  {
+   "page": "best-mini-projector-under-500-battery-brightness",
+   "why": "Two of its soundcore picks are under $500 only on sale: the Mars 3 Air lists at $599.99 and is $479.99 today, and the Capsule 3 lists at $529.99 in the store .js. The banner says the sale ends Dec. 21. Re-check prices after that date. RTINGS (2026-11-03) dropped the MoGo 2 as no longer available, so check the MoGo 2 Pro the page mentions is still sold."
+  },
+  {
+   "page": "portable-projector-under-1000-battery-brightness",
+   "why": "The Mars 3 is $1,049.99 at soundcore and only $849.99 on Amazon, so its place under $1,000 depends on the Amazon price. State the source of that price."
+  },
+  {
+   "page": "best-mini-projector",
+   "why": "Aurzen BOOM mini is $249.98 on Amazon (B0DR2L1L3G) against $349.99 at aurzen.com. Any page quoting the store price overstates it."
+  }
+ ],
+ "unsourced": [
+  "Amazon ASINs and prices for the Xgody Gimbal N6 Pro, Yaber L2 Plus, TCL C2R, Epson CO-FH02, NexiGo PJ40 Pro, JMGO N1S 4K, XGIMI Elfin Flip Laser and Hisense C3 Ultra: amzcheck search returned empty output, B0F9WWH64C (N6 Pro guess) came back blocked, and web searches surfaced no amazon.com/dp pages. Their link value 'none' means not yet verified, not confirmed unavailable.",
+  "Today's prices for the Epson CO-FH02, NexiGo PJ40 Pro, JMGO N1S 4K, Elfin Flip Laser, Yaber L2 Plus and TCL C2R: only search snippets or article prices were seen, so left out.",
+  "RTINGS measured lumens, contrast, input lag and fan noise (D1 MAX, P1i, under-$500 picks): behind RTINGS's membership wall.",
+  "A measured lumens reading for the Nebula P1: PCMag gives only a visual estimate (about 400). No ProjectorCentral review was found in this session.",
+  "Measured brightness for any Roku-built-in projector other than Wirecutter's qualitative D1R air notes. Android Authority's D1R review (about 280 ANSI) was seen only as a search snippet.",
+  "A named source for throw-ratio class boundaries (ultra-short, short, standard). Only ChatGPT's calculator figures and Wirecutter's '100 inches from about 5 feet' were found, so no short-throw or golf-simulator line was built, although Google completes both ('best short throw projector under 1000', 'for golf simulator').",
+  "Gaming line at 4K/120 Hz: BenQ TK710 4.16 ms and Hisense C3 '1 ms' appeared only in search snippets. The pages were not opened and no line was built.",
+  "Aurzen EAZZE D1R Cube lumens: the store page text gives no figure (the 330-lumen figure came from a search snippet).",
+  "The Nebula X1's US maker price, needed for the 15% Amazon rule: the soundcore store search returned only the X1 Pro ($4,999)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 72,
+  "cost_usd_list": 2.7004761
+ },
+ "built": "2026-12-08",
+ "name": "home projectors"
+}
