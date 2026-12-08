@@ -10192,6 +10192,22 @@ PRODUCTS = [
  "fit": 'Bigger multicolor or ABS/ASA parts on a single-nozzle printer with a heated chamber.',
  "caveats": ['Single nozzle: every colour change is flushed, so waste per print depends on the number of changes and the colour order.']},
 
+{"slug": 'vatrer-48v-100ah-ul1973-wifi-server-rack',
+ "brand": 'Vatrer',
+ "program": 'awin:vatrer',
+ "category": 'lithium-battery',
+ "name": 'Vatrer 48V (51.2V) 100Ah UL 1973 Server Rack LiFePO4 Battery with WiFi OTA and Bluetooth',
+ "model": '48V 100Ah UL 1973 WiFi Server Rack',
+ "url": 'https://vatrerpower.com/products/vatrer-48v-100ah-wifi-bluetooth-server-rack-lithium-solar-battery',
+ "price": 915.99,
+ "verified": '2026-12-08',
+ "specs": [('Nominal voltage / capacity', '51.2 V, 100 Ah (5.12 kWh)'), ('Max continuous discharge current', '100 A'), ('Max load / inverter power', '5,120 W'), ('Max continuous charge current', '100 A (recommended 20 A, 0.2C)'), ('Charge temperature', '32–113 °F (0–45 °C)'), ('Discharge temperature', '−4–131 °F (−20–55 °C)'), ('Parallel', 'Up to 10 units'), ('Communication', 'CAN, RS485, RS232, Bluetooth, WiFi with OTA updates'), ('Listing', 'Compliant with UL 1973, Intertek cETLus listed'), ('Cycle life', '≥5,000 cycles (maker: 5,000+ at 100% DOD)')],
+ "warranty": '5 years (Vatrer warranty policy, 51.2V 100–200Ah server rack and wall-mount batteries). It covers the original buyer only and needs proof of purchase from an authorized seller. Register the battery before you put it into service. Commercial use and high-frequency cycling beyond the rated duty cycle are excluded.',
+ "returns": '30 days from delivery. The battery must be in good condition and in its original packaging, and a used or installed lithium battery may not qualify. On a return that is not for a defect, you may pay return shipping and a restocking fee. For a defective, damaged or wrong item, contact Vatrer within 48 hours of delivery.',
+ "summary": 'A 51.2 V 100 Ah server-rack battery. The maker rates it at 100 A continuous, which is 5,120 W of maximum load. It is listed to UL 1973, talks to inverters over CAN/RS485/RS232, and its US store showed it available to ship on 2026-12-08.',
+ "fit": 'Inverters up to about 5 kW on one pack. Two packs in parallel give 200 A, which covers a 6–8 kW 48 V inverter.',
+ "caveats": ['Stops charging below 32 °F (0 °C) and has no heater.', 'One pack cannot carry a 6 kW inverter at full load: 6,000 W ÷ 51.2 V = 117 A, more than the 100 A rating.', 'The listing gives no peak-current rating above 100 A.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
