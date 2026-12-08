@@ -14,8 +14,8 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
   14 days picks up new reviews and releases.
 - **Three page types, all drawn from lines**: numbered (a breakpoint on a number), finder (a yes/no feature few products
   have), product (a partner product with no record that places top three on a line, or a new release).
-- **Every idea passes the same gates** (`propose.py`): the line is real and sourced; one of ours is honestly top three and
-  buyable; no page of ours covers it; search demand, then openness read from ChatGPT's own results; value orders the
+- **Every idea passes the same gates** (`propose.py`): the line is real and sourced; a product we can link (a record, a
+  partner store product, or the exact item on amazon.com, Barry 12-08) is honestly top three and buyable; no page of ours covers it; search demand, then openness read from ChatGPT's own results; value orders the
   queue. A hunch is allowed but marked, and fails without demand. No quota: when nothing passes, nothing is built.
 - **Traffic steers it** (`ledger.py`): visits a page by cluster and page type is the prior in each line's score, so a page
   type that reads zero in a cluster sinks there by itself. Steer on the share of new pages visited within 14 days and on
@@ -56,5 +56,6 @@ Commands: `python3.12 tools/pageflow/run.py daily [--publish] [--model opus] [--
 `ledger.py`, `ask.py`, `maps.py`, `propose.py`, `driver.py`, `retire.py` are its steps. To add a cluster, add it to
 `growth/pageflow/clusters.json`; the next run builds its map.
 
-Honest picks stay the rule: a page leads with the product that wins the line even when it is not ours, and a line where
-none of ours is in the top three is not built (it is kept in the map as a note on which product or partner we lack).
+Honest picks stay the rule: a page leads with the product that wins the line even when it is not ours. Since 12-08
+(Barry) Amazon counts as a way we link, so a line is built when any of its top three is a product we list or the exact
+item on amazon.com; only a line none of whose top three can be bought through us is kept as a note.

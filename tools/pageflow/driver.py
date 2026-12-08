@@ -46,8 +46,8 @@ TYPE_RULES = {
   states it (say whose figure); name what was left out for being just short of it.
 - The ranking inside the line uses the next two figures that matter most to buyers of this category (the cluster rules
   list them), each with its source.
-- A product we link is featured only where it is an honest top pick on these terms. If none of ours places in the top
-  three, return status "skip" with the reason rather than bending the ranking.""",
+- Rank honestly on these terms; never bend the ranking toward a product we link. If none of the top three can be
+  linked (a product we list, or the exact item on amazon.com), return status "skip" with the reason.""",
     "finder": """## This is a feature-finder page
 - The question asks which {noun} has one feature: {why}
 - Open the after-section by saying what the feature is, who needs it and how a shopper can tell a product really has it
@@ -57,8 +57,8 @@ TYPE_RULES = {
   has it and does not is named once, with the source, so the page also answers "does <that one> have it".
 - Among the products that have it, rank on the next two figures that matter most to buyers of this category (the
   cluster rules list them), each with its source.
-- A product we link is featured only where it honestly has the feature and is a top pick among those that do. If none
-  of ours places in the top three, return status "skip" with the reason rather than bending the ranking.""",
+- Rank honestly among the products that have the feature; never bend the ranking toward a product we link. If none
+  of the top three can be linked (a product we list, or the exact item on amazon.com), return status "skip" with the reason.""",
 }
 
 PRICE_RULES = """## Prices on this page (read {today})
@@ -87,8 +87,9 @@ PAGE_RULES = """- Title and H1: the shopper's question in its own plain words, w
   and no brand of {noun}.
 - Pick honestly: the product that wins the question, even when it is not ours; our product then wins the segment it
   honestly wins (say which). Among near-ties prefer a product we can link: an approved program, then amazon.com.
-- The page needs at least one row from the {name} we link that belongs on the question's own terms. If none fits,
-  return status "skip" with the reason."""
+- The page needs at least one row we can link that belongs on the question's own terms: one of the {name} we list,
+  or a rival Amazon sells as the exact item (Barry 12-08: brands with no program earn through our Amazon tag). If none
+  fits, return status "skip" with the reason."""
 
 
 USAGE = re.compile(r"usage limit|limit reached|reached your \w+ limit|out of (extra )?usage|weekly limit|session limit|usage credits", re.I)

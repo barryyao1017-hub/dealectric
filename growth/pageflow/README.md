@@ -49,8 +49,11 @@ research leads from the map, so the same driver serves chargers, dash cams or wh
 In order; the first that fails is recorded on the line with its reason. A run in which nothing passes builds nothing.
 
 1. **real**: the breakpoint or feature is sourced, and there is evidence shoppers ask it (or it is marked a hunch).
-2. **ours**: a product we link is honestly in the line's top three, and it can be bought (a live record, or a product on
-   an approved program's store). Lines that fail here tell us which product or partner we lack.
+2. **ours**: a product we can link is honestly in the line's top three, and it can be bought: a live record, a product
+   on an approved program's store, or the exact item on amazon.com through our Associates tag (Barry 12-08: the brands
+   we cover are not a limit; brands with no program earn through Amazon). Among near-ties the map prefers a partner
+   product (code, higher commission). Product lines stay for partner brands. A line fails here only when none of its top
+   three can be linked at all.
 3. **uncovered**: no page of ours answers it already (the map's `covered_by`, and a title match against the ledger).
 4. **demand and openness**: search suggestions complete the question (keystroke depth, `growth/evals/gapmine.py`); then,
    in the build's `keep` step, ChatGPT's own results for the question are read, and a line they already answer exactly
@@ -174,6 +177,9 @@ keyboard lines, EcoFlow's new stations), 4 hunches without demand.
   from a background tab. The choices are read from plain chats instead, which give the questions it asks back and the
   figures it sorts by.
 - Clusters are added by hand (`clusters.json`): the routine deepens the clusters it knows and never adds one. 436 of 763
-  product records sat in 88 categories with no map on 2026-11-29. Barry (11-29): fine for now.
+  product records sat in 88 categories with no map on 2026-11-29. Barry (11-29): fine for now. On 12-08 (Barry: maps for
+  the new brands and codes) 13 clusters were added: LiFePO4 batteries, 3D printers, trail cameras, EV chargers, 12V
+  coolers, diesel heaters, wireless chargers, headphones, projectors, security cameras, flashlights, bird feeder cameras,
+  pet cameras.
 - The retired-page stub for comparison pages is in `src/build.py` (`retired_compare_page`, a `retired` flag on the
   record); no record carries the flag, and `RETIRE_ON` waits for the 28-day readings.

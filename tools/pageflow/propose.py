@@ -9,8 +9,9 @@ gate, so the flow never builds a page for the sake of a page. A run in which not
 The gates, in order (the first that fails is recorded with its reason, on the line and in the queue):
   1. real       the line's breakpoint or feature is sourced (a `why` and a source URL), and shoppers ask it (`asked`),
                 unless it is marked a hunch;
-  2. ours       a product we link is honestly in the line's top three (the map's ours_rank), and it exists: a record that
-                can be bought, or a product on an approved program's store;
+  2. ours       a product we can link is honestly in the line's top three (the map's ours_rank), and it exists: a record
+                that can be bought, a product on an approved program's store, or the exact item on amazon.com through
+                our Associates tag (Barry 12-08: Amazon counts, so the brands we cover do not limit the lines);
   3. uncovered  no page of ours answers the line already (the map's covered_by, and a title match against the ledger);
   4. demand     search suggestions complete the question (growth/evals/gapmine.py keystroke depth); a hunch needs
                 demand, a sourced line may pass without it at a lower score. Openness, the other half of Barry's
@@ -62,7 +63,7 @@ def ours_exist(line: dict, cid: str) -> tuple[bool, str]:
         elif o.startswith("http") and (_host(o) in stores or "amazon.com" in o):
             good.append(o)
     if not good:
-        return False, "the products named as ours are sold out, unknown, or not on an approved program's store"
+        return False, "the products named as ours are sold out, unknown, or not on an approved program's store or amazon.com"
     return True, ", ".join(good)[:200]
 
 
@@ -99,7 +100,7 @@ def gate_line(line: dict, cid: str, led: dict, with_demand: bool = True) -> dict
     if line["ptype"] not in C.PTYPES:
         return dict(g, passed=False, failed="real", reason=f"page type {line['ptype']!r} is not one the flow builds")
     if not 1 <= int(line.get("ours_rank") or 0) <= 3:
-        return dict(g, passed=False, failed="ours", reason="none of the products we link is in the top three")
+        return dict(g, passed=False, failed="ours", reason="none of the top three can be linked, Amazon included")
     ok, what = ours_exist(line, cid)
     if not ok:
         return dict(g, passed=False, failed="ours", reason=what)

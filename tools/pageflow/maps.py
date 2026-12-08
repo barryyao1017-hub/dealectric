@@ -41,7 +41,7 @@ SCHEMA = """{"cluster": "%(cid)s",
             "asked": "<the evidence shoppers ask this: a search suggestion, a choice ChatGPT offered, a reviewer's section, a forum thread, with its url>",
             "hunch": <true when it rests on your judgement and not on evidence that shoppers ask it>,
             "top3": [{"product": "<brand model>", "why": "<the figures that put it there>"}],
-            "ours": ["<our slug, or the store URL of a partner product with no record>"], "ours_rank": <1-3, or 0 when none of ours places>,
+            "ours": ["<our slug, the store URL of a partner product with no record, or https://www.amazon.com/dp/<ASIN> of a top-three product Amazon sells>"], "ours_rank": <1-3: the best place a product we can link holds (Amazon counts), or 0 when none of the top three can be linked>,
             "covered_by": "<slug of the page of ours that already answers this line, or ''>",
             "notes": "<leads for the page's researchers: ours and the rivals with prices read today, what to check, traps>",
             "product": {"brand": "", "name": "", "url": "", "variant": "", "price": "", "program": ""}}],
@@ -112,7 +112,9 @@ def prompt(cid: str) -> str:
         rules,
         f"""## Your job: the decision map for {c['name']}
 Dealectric (dealectric.com) is an affiliate site whose pages are read mostly through AI assistants. It adds a page only
-where the page helps a shopper decide and one of the products it links is an honest recommendation. Three page types:
+where the page helps a shopper decide and one of the products it links is an honest recommendation. A product "we can
+link" is one on an approved program (below) or any product Amazon US sells new as the exact item, through our Associates
+tag (Barry 12-08: market share we cover is not a limit; brands with no program earn through Amazon). Three page types:
 - numbered: "best <product> <number>", where the number is a real breakpoint on a figure buyers decide on (a device's
   limit, a standard, a rule, a price tier people search), alone or crossed with one more figure (2000 Wh under $600);
 - finder: "which <product> has <feature>", for a yes/no feature that few products have and that decides the purchase
@@ -133,8 +135,13 @@ The map is what those pages are drawn from. Build it in this order:
 5. The lines. A line is one question one page answers. For each: the top three on the line's own terms with the figures
    that put them there, and where ours place. Mark a line our existing page already answers with covered_by.
 Rules for lines:
-- Honest ranking first. ours_rank is 0 when no product we link is in the top three; list the line anyway when it is a
-  strong line (it tells us which partner or product we lack).
+- Honest ranking first: rank the top three on the line's own terms, then see which of them we can link. ours_rank is
+  the best place held by a product we can link: our records and partner products first, else the exact amazon.com
+  listing (same model and variant, sold new, at no more than 15% above the maker's own US price; put its
+  https://www.amazon.com/dp/<ASIN> URL in "ours"). ours_rank is 0 only when none of the top three can be linked at all.
+- Among near-ties, prefer a product on an approved program (it carries a code and a higher commission) over Amazon.
+- Product lines stay for partner brands: a product with no record on an approved program's store, never an
+  Amazon-only product.
 - No line to fill a count: a cluster may honestly have two open lines or none. A line needs evidence shoppers ask it
   ("asked"); a line that rests on your own judgement is allowed, marked "hunch": true, and needs the same sources.
 - A number that is not a breakpoint (a round figure nobody decides on) is not a line. Say so under pages_to_fix when one
@@ -145,7 +152,7 @@ Rules for lines:
         f"## Today\n{A.today()}",
         "## Products we link in this cluster (slug | name | program | store price | price through our link | specs)\n" + C.ours_table(cid),
         "## Partner stores to check for products with no record (approved programs)\n" + "\n".join(f"{k}: {v}" for k, v in progs.items())
-        + "\namazon.com: any product, through our Associates tag (lower commission, no code; a fair second choice)",
+        + "\namazon.com: any product Amazon US sells new as the exact item, through our Associates tag (lower commission, no code). It makes a line buildable when no partner product places (Barry 12-08)",
         "## Our pages in this cluster and what shoppers did with them (visits since 2026-10-28, from assistants' links)\n" + _pages_text(led, cid),
         "## Visits per page by page type in this cluster\n" + _scores_text(led, cid),
         "## Choices ChatGPT offered shoppers on broad questions about this category\n" + _options_text(cid),
@@ -210,7 +217,7 @@ def main() -> int:
             print("map failed:", m.get("reason"), (m.get("raw") or "")[:500])
             return 2
         print(f"map for {cid}: {len(m['axes'])} axes, {len(m['field'])} products, {len(m['lines'])} lines "
-              f"({sum(1 for l in m['lines'] if not l.get('covered_by') and l.get('ours_rank'))} open with ours in the top three)")
+              f"({sum(1 for l in m['lines'] if not l.get('covered_by') and l.get('ours_rank'))} open with a linkable product, Amazon included, in the top three)")
     elif cmd == "show":
         show(cid)
     return 0
