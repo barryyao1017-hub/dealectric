@@ -10208,6 +10208,23 @@ PRODUCTS = [
  "fit": 'Inverters up to about 5 kW on one pack. Two packs in parallel give 200 A, which covers a 6–8 kW 48 V inverter.',
  "caveats": ['Stops charging below 32 °F (0 °C) and has no heater.', 'One pack cannot carry a 6 kW inverter at full load: 6,000 W ÷ 51.2 V = 117 A, more than the 100 A rating.', 'The listing gives no peak-current rating above 100 A.']},
 
+{"slug": 'manfrotto-befree-advanced-as-carbon-amazon',
+ "brand": 'Manfrotto',
+ "program": 'amazon:us',
+ "asin": 'B0DBR2J85S',
+ "category": 'camera-accessory',
+ "name": 'Manfrotto Befree Advanced AS Carbon Travel Tripod Kit, Twist Lock, Arca-Swiss compatible ball head',
+ "model": 'Befree Advanced AS twist carbon (MKBFRTC4FB-BH)',
+ "url": 'https://www.amazon.com/dp/B0DBR2J85S',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Head', 'Advanced 494 ball head with built-in Arca-type plate holder'), ('Plates accepted', '200PL-PRO and other Arca-type plates; Manfrotto names L brackets, camera cages and telephoto lens collar mounts'), ('Plate type', '200PL-PRO'), ('Safety payload', '9 kg (19.84 lb), UNI/PdR 105:2021'), ('Weight', '1.27 kg (2.8 lb)'), ('Closed length', '41 cm (16.14 in)'), ('Max height', '150 cm (59.06 in); 127 cm (50 in) with centre column down'), ('Leg locks', 'Twist')],
+ "warranty": '6 months standard, extendable to 10 years with online registration (Manfrotto)',
+ "returns": 'Amazon return terms as shown on the listing',
+ "summary": "The Befree generation whose head takes any Arca-type plate, L-bracket or lens foot, not only Manfrotto's own plate.",
+ "fit": 'DSLR or mirrorless owners who already carry Arca plates, an L-bracket or a long lens with an Arca-type foot.',
+ "caveats": ["Buy the AS model: the older Befree Advanced kits use an RC2 head that Manfrotto doesn't document as taking third-party Arca plates.", 'On 2026-12-08 the Amazon listing showed delivery Dec 16-20, ships from and sold by Amazon.com, but no In Stock line for the tripod itself.', 'The Amazon bullets give 16.42 in closed; the spec table and Manfrotto give 41 cm (16.14 in).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
