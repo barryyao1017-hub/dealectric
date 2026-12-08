@@ -10360,6 +10360,23 @@ PRODUCTS = [
  "fit": 'Wired FPS players who want the lowest measured key-to-PC latency in a compact aluminum 65% board.',
  "caveats": ['HLPlanet measured the ATK RS6. This Amazon listing is the RS6 Ultra edition, which ATK sells on the same product page, and that page shows a single spec list.', 'Wired only: no 2.4 GHz or Bluetooth.', "ATK's 0.08 ms latency claim is shorter than one 8,000 Hz report interval (0.125 ms), so it cannot be key-to-PC time.", "The Amazon option is Rosy Fairy with Gateron Jade Gaming switches. ATK's own store also sells the same RS6 Ultra combination, and it was in stock there on 2026-12-08."]},
 
+{"slug": 'lenovo-idea-tab-pro-tb373fu-128gb-pen-folio-amazon',
+ "brand": 'Lenovo',
+ "program": 'amazon:us',
+ "asin": 'B0F1NGFSNY',
+ "category": 'tablets',
+ "name": 'Lenovo Idea Tab Pro 12.7-inch 3K Android Tablet, 8 GB + 128 GB, MediaTek Dimensity 8300, with Tab Plus Pen and Folio Case (TB373FU)',
+ "model": 'Idea Tab Pro (TB373FU), 8 GB + 128 GB, pen and folio',
+ "url": 'https://www.amazon.com/dp/B0F1NGFSNY',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Display', '12.7 inch 16:10, 2944 × 1840, 273 PPI (Notebookcheck)'), ('Chip', 'MediaTek Dimensity 8300'), ('USB-C', 'USB 3.1 Gen 1, 5 Gbit/s (Notebookcheck)'), ('External monitor', 'Wired output over USB-C using the DisplayPort standard (Notebookcheck)'), ('Keyboard connection', 'Keyboard dock attaches by pogo pins on the underside (Notebookcheck)'), ('Keyboard Pack', 'Lenovo 2-in-1 Keyboard Pack with built-in trackpad, sold separately (Lenovo)'), ('In the box', 'Tablet, Lenovo Tab Plus Pen, folio case, USB-C to USB-C cable (Amazon listing)'), ('Updates', 'New Android versions up to Android 17; security updates until September 2028 (Notebookcheck)')],
+ "warranty": '1-year limited mail-in warranty (Amazon listing)',
+ "returns": 'Amazon holiday returns: eligible items bought November 1 to December 31, 2026 can be returned until January 31, 2027',
+ "summary": "The cheapest tablet here that drives a monitor by cable. Notebookcheck confirms DisplayPort output over its USB 3.1 Gen 1 port, and the layout switches for mouse and keyboard once they're connected.",
+ "fit": 'Shoppers who want a large-screen Android tablet that also plugs into a desk monitor.',
+ "caveats": ['Notebookcheck notes that not all apps are optimized for the mouse-and-keyboard mode.', 'Notebookcheck lists throttling of the Dimensity 8300 under longer load as a con.', 'Shorter support than the Galaxy Tab S11: Notebookcheck says security updates end September 2028.', 'The 2-in-1 Keyboard Pack with trackpad is sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
