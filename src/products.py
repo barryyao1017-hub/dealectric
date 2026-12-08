@@ -10377,6 +10377,23 @@ PRODUCTS = [
  "fit": 'Shoppers who want a large-screen Android tablet that also plugs into a desk monitor.',
  "caveats": ['Notebookcheck notes that not all apps are optimized for the mouse-and-keyboard mode.', 'Notebookcheck lists throttling of the Dimensity 8300 under longer load as a con.', 'Shorter support than the Galaxy Tab S11: Notebookcheck says security updates end September 2028.', 'The 2-in-1 Keyboard Pack with trackpad is sold separately.']},
 
+{"slug": 'otterbox-defender-series-pro-magsafe-iphone-18-pro-17-pro-amazon',
+ "brand": 'OtterBox',
+ "program": 'amazon:us',
+ "asin": 'B0FSMKDGWX',
+ "category": 'phone-case',
+ "name": 'OtterBox Defender Series Pro Case with MagSafe for iPhone 18 Pro / iPhone 17 Pro, Black',
+ "model": 'Defender Series Pro (iPhone 18 Pro / 17 Pro)',
+ "url": 'https://www.amazon.com/dp/B0FSMKDGWX',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('MagSafe', "Built-in magnets (Amazon listing: 'Built-in MagSafe compatibility')"), ('Fits', 'iPhone 18 Pro and iPhone 17 Pro (one case; OtterBox and the Amazon listing both name the two phones)'), ('Drop claim', '7X tested to military drop standard (810G-516.6), per OtterBox'), ('Holster', 'Not included on this Amazon listing; it takes OtterBox holsters sold separately'), ('Other sizes on the listing', 'iPhone 17, iPhone 18 Pro Max / 17 Pro Max, iPhone Air (each a separate size choice)')],
+ "warranty": 'OtterBox limited warranty: an approved claim is replaced at no charge apart from shipping, handling and taxes. No registration needed.',
+ "returns": "Free returns through Amazon: the listing offers at least one free return option with no shipping charge, under Amazon's returns policy. Amazon gives 30 days from delivery for most items, and most items bought from November 1 to December 31, 2026 can be returned through January 31, 2027. OtterBox's own store does not take back cases bought from other retailers.",
+ "summary": 'A rugged OtterBox case with MagSafe magnets built in. OtterBox sells one case for both the iPhone 18 Pro and the iPhone 17 Pro.',
+ "fit": 'For an iPhone 18 Pro or 17 Pro owner who wants a heavy-duty case and still uses MagSafe chargers, wallets or mounts.',
+ "caveats": ['Fits only the 6.3-inch Pro pair. The base iPhone 17 and the Pro Max models need a different size.', 'This Amazon listing comes without a holster.', "OtterBox gives its drop claim as a multiple of the military standard, not in feet, so it can't be compared directly with the feet figures other makers give."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
