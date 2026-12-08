@@ -9690,6 +9690,23 @@ PRODUCTS = [
  "fit": "Mac and PC backups in a quiet room, for buyers who want Synology's DSM software.",
  "caveats": ['Synology measured the 14.6 dB(A) figure with SSDs installed. Hard drives will be louder.', 'Only one 1GbE port']},
 
+{"slug": 'dabbsson-dbs2100-pro-amazon',
+ "brand": 'Dabbsson',
+ "program": 'amazon:us',
+ "asin": 'B0DGFTVC4J',
+ "category": 'power-station',
+ "name": 'Dabbsson DBS2100 Pro Portable Power Station, 2,150 Wh LiFePO4, 2,400 W, expandable to 12.9 kWh, NEMA TT-30',
+ "model": 'DBS2100 Pro',
+ "url": 'https://www.amazon.com/dp/B0DGFTVC4J',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Capacity', '2,150 Wh'), ('Rated AC output', '2,400 W (3,600 W Power-Boost)'), ('Expansion', 'DBS2100B extra batteries, up to 12,900 Wh'), ('Solar input', '1,200 W'), ('RV outlet', 'NEMA TT-30'), ('Battery life', '4,500 cycles to over 80%'), ('Weight', '54 lb (Amazon listing)')],
+ "warranty": "3 years from Dabbsson, plus 2 more years if you register the unit (5 years in total). Amazon.com is on Dabbsson's list of authorized sellers.",
+ "returns": 'Bought on Amazon between Nov 1 and Dec 31, 2026, it can be returned until Jan 31, 2027. Return shipping is not free.',
+ "summary": "A 2 kWh station that takes Dabbsson's DBS2100B extra batteries and grows to 12.9 kWh, with a TT-30 RV outlet and 1,200 W of solar input.",
+ "fit": 'Home backup you plan to grow well past 4 kWh, and RVs on 30 A shore-power plugs.',
+ "caveats": ['The Amazon listing is sold and shipped by Dabbsson-US, not by Amazon.', "The extra battery is a separate purchase. Dabbsson's own store sells a station-plus-DBS2100B bundle.", 'At 54 lb it is heavier than the 41.7 lb Anker SOLIX C2000 Gen 2.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
