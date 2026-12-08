@@ -872,7 +872,20 @@ def stock_note(p):
     if lead(p):
         return f" ({lead(p)})"
     if preorder(p):
-        return f" (pre-order, ships {p['preorder'].rsplit(',', 1)[0]})"
+        # 12-08 fact check: the old rsplit(',') cut "Dec 11, 2026 (R2500 V2 station (...))" mid-bracket, printed
+        # "ships an unannounced date; ..." and kept dates that had passed ("ships Dec 7"). The date alone now.
+        when = p["preorder"]
+        m = re.match(r"([A-Z][a-z]{2} \d{1,2}), (\d{4})", when)
+        if "unannounced" in when:
+            return " (pre-order, no ship date announced)"
+        if m:
+            try:
+                if datetime.datetime.strptime(m.group(0), "%b %d, %Y").date() < datetime.date.today():
+                    return " (pre-order; the store's ship date has passed)"
+            except ValueError:
+                pass
+            return f" (pre-order, ships {m.group(0)})"
+        return f" (pre-order, ships {when.split(' (')[0].split(';')[0]})"
     return "" if in_stock(p) else " (sold out; last listed price)"   # audit 12-04 r5: the store may show no price while sold out
 
 
@@ -1156,8 +1169,11 @@ def entry_text(products, you=False):
 
 def site_note():
     n = sum(1 for p in PRODUCTS if daily_coded(p))
+    m = sum(1 for p in PRODUCTS if best_offer(p)[0])   # 12-08 fact check: "330 products a code applies to" beside a 340-row table
+    each = (f"each of the {m} products a code applies to" if m == n
+            else f"each of the {m} products a code applies to ({n} tested in the cart daily, the rest by hand)")
     return (f"Dealectric publishes discount codes for electronics that are tested daily in each brand's own US store cart (last check {latest_code_date()}), "
-            f"with the saving on each of the {n} products a code applies to, the price after the code and the brand's official buy link. "
+            f"with the saving on {each}, the price after the code and the brand's official buy link. "
             f"Each buy link opens the brand's official US store at no extra cost; {entry_text(PRODUCTS)}. The brand pays "
             f"Dealectric a commission on purchases through the link, which pays for the testing.")
 
