@@ -26,12 +26,24 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **No page cap** (Barry 11-29): a run builds every queued line, best score first, in batches of six that are each
   published before the next starts. It stops by itself when the queue is empty, research is out of usage, ChatGPT gives
   no full-model answer for a batch, `--until` passes or a push fails; unfinished lines go back to the queue.
-- **Rival products** (Barry 12-07, same rule as `growth/pages/CHECKLIST.md`): a rival worth showing links the exact same
-  item on Amazon US through our Associates tag (record `"asin"`, checked to be the same item) first; else the seller's own
-  US page, a plain link with its dated price (record `url`, `tools/rivalcheck.py check`); a product nobody sells new in the
-  US (`no_store`) is not on the page at all: no row, no pick. The build drops no_store rows and the page step rewrites
-  the text around them; a new page never adds one. A `not_retail` rival (a subscription, a dealer quote, used, a
-  factory option, separate parts) keeps an unlinked row and the text says how it is bought.
+- **Rival products** (a product we have no affiliate program for; Barry 12-07, confirmed 12-08). Every page
+  builder follows these, in this order:
+  1. **Amazon first, at a fair price.** If Amazon US sells the exact same item (model, variant, size, pack, kit; a
+     colour variant counts), the row links it through our Associates tag: the rival record (or row) carries the
+     listing's `"asin"`, confirmed as the same item by a same-item check, and the build writes
+     `https://www.amazon.com/dp/<ASIN>?tag=dealectric-20` and Amazon's dated price. Link Amazon only when it prices the item today at no more than 15% above the seller's own price and not under half of it (that means used, wrong or a bad listing); a third-party markup above that keeps the seller's link instead (`tools/rivalamazon.py apply` enforces this).
+  2. **Else the seller's own US page**, a plain link (no `/go/`, no sponsored tag: we earn nothing) with its price and
+     the date read: the record's `url`, confirmed buyable with `tools/rivalcheck.py check <slug>` (stamps `buy_ok`).
+  3. **Bought another way** (`rivalcheck.py notretail <slug> --why "<how it is bought>"`): a subscription, a dealer or
+     installer quote, the used market, a factory option, parts sold separately. The row stays, without a link, and the
+     text says how it is bought and gives no store price it does not have; it may still be the pick.
+  4. **Nobody sells it new in the US** (`rivalcheck.py nostore <slug> --why "..."`: discontinued, foreign-market only,
+     gone from every store): left off the page entirely, no row, no pick, no mention. A new page never adds one; the
+     build drops such rows on existing pages and the page step rewrites the text around them. It comes back if the
+     weekly read finds it on sale again.
+  The build refuses a rival record with none of `buy_ok`, `not_retail`, `no_store`.
+  In the page flow the writers get these in `tools/pageflow/driver.py` PRICE_RULES, and the links step
+  (`growth/focus/open-pages/openpage.py links`) finds and same-item-checks each rival row's Amazon listing.
 - **Publishing** needs `--publish` or `growth/pageflow/AUTOPUBLISH`; without it a run leaves drafts only.
 - **Scheduled** as its own Claude task `dealectric-page-flow` (nightly 23:00, `--publish --model opus --until 04:15`),
   kept apart from the cart sweep and the daily update. Barry improves this workflow himself: don't change gates, scores,

@@ -71,8 +71,13 @@ PRICE_RULES = """## Prices on this page (read {today})
   {{price:<slug>}} (store price) or {{after:<slug>}} (price through our link) instead of a dollar figure.
 - A partner store's product with no record yet may be added as a record only when it belongs in this page's table on the
   question's own terms; give the store's exact product URL, the variant, the price and the date read.
-- Rival rows: the maker's US store price read TODAY, else its amazon.com listing, each with the date read. Match the
-  exact model and variant, and read the page for pre-order, dispatch-date and sold-out notices before quoting a price.
+- Rival rows (a product we have no program for; Barry 12-07), in this order: (1) its amazon.com listing when Amazon sells
+  the exact item (model, variant, size, pack, kit) at no more than 15% above the maker's own US price: the links step
+  adds our tagged link; (2) else the maker's or seller's own US store page, with its price read TODAY and the date;
+  (3) a product bought another way (a subscription, a dealer or installer quote, used, a factory option, parts sold
+  separately) keeps its row with no link, and the text says how it is bought; (4) a product nobody sells new in the US
+  (discontinued, foreign-market only) is left off the page: no row, no pick. Match the exact model and variant, and
+  read the page for pre-order, dispatch-date and sold-out notices before quoting a price.
 - A product known only from its own listing does not win on that listing alone: prefer products a named reviewer tested,
   and say which figures are the maker's claims.
 - Never write "lowest price" or "cheapest anywhere": name only the sellers you read.

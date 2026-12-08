@@ -17,14 +17,23 @@ Steps for a new page:
    a cluster's decision map, which it usually does: prefer adding the line to the map).
 2. Records first. For each product: ours already? (`grep -n '<model>' src/products.py`). Ours, by a brand we have a
    program with: a full record. A rival: a `track_only` record (fields in the checklist) whose url sells it: run `tools/rivalcheck.py check <slug>`, or `nostore` / `notretail` (the build refuses a rival with none of the three).
-   Rival products (Barry 12-07; a rival is a product we have no affiliate program for), in this order: (a) if Amazon US
-   sells the exact same item (variant, pack, kit), the row links it through our Associates tag: give the rival record the
-   listing's `"asin"` after checking it is the same item; the build makes the row's `https://www.amazon.com/dp/<ASIN>?tag=dealectric-20`
-   link and shows Amazon's dated price, and the site footer carries the Amazon Associates line; (b) otherwise the row links
-   the seller's own US product page with a plain link (no /go/, no sponsored tag: we earn nothing) and shows its price and
-   read date: the record's `url`, confirmed with `tools/rivalcheck.py check`; (c) a product nobody sells new in the US (a
-   `no_store` record) is not listed at all: no table row, no pick, no mention; the build drops such rows. A rival bought another way, with no store page to link (a `not_retail` record: a subscription, a dealer or installer quote, the used market, a factory option, parts sold separately), keeps its row without a link, and the text says how it is bought; it may still be the pick. Amazon-only: an `asin` row or
-   an Amazon record.
+   **Rival products** (a product we have no affiliate program for; Barry 12-07, confirmed 12-08). Every page
+   builder follows these, in this order:
+   1. **Amazon first, at a fair price.** If Amazon US sells the exact same item (model, variant, size, pack, kit; a
+      colour variant counts), the row links it through our Associates tag: the rival record (or row) carries the
+      listing's `"asin"`, confirmed as the same item by a same-item check, and the build writes
+      `https://www.amazon.com/dp/<ASIN>?tag=dealectric-20` and Amazon's dated price. Link Amazon only when it prices the item today at no more than 15% above the seller's own price and not under half of it (that means used, wrong or a bad listing); a third-party markup above that keeps the seller's link instead (`tools/rivalamazon.py apply` enforces this).
+   2. **Else the seller's own US page**, a plain link (no `/go/`, no sponsored tag: we earn nothing) with its price and
+      the date read: the record's `url`, confirmed buyable with `tools/rivalcheck.py check <slug>` (stamps `buy_ok`).
+   3. **Bought another way** (`rivalcheck.py notretail <slug> --why "<how it is bought>"`): a subscription, a dealer or
+      installer quote, the used market, a factory option, parts sold separately. The row stays, without a link, and the
+      text says how it is bought and gives no store price it does not have; it may still be the pick.
+   4. **Nobody sells it new in the US** (`rivalcheck.py nostore <slug> --why "..."`: discontinued, foreign-market only,
+      gone from every store): left off the page entirely, no row, no pick, no mention. A new page never adds one; the
+      build drops such rows on existing pages and the page step rewrites the text around them. It comes back if the
+      weekly read finds it on sale again.
+   The build refuses a rival record with none of `buy_ok`, `not_retail`, `no_store`.
+   Amazon-only products: an `asin` row or an Amazon record.
 3. Write the entry: rows with `slug` / `track` / `kit` / `asin`; every price, code and stock note typed with its read
    date (a draft with `{buy:slug}`-style tokens: `python3.12 tools/detokenize.py <slug>` types them out as the build
    rendered them; the build refuses tokens); `ptype`, `flow.cluster`, `published`, `checked`.

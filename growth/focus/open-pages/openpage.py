@@ -236,6 +236,47 @@ def research(folder: str, force: bool) -> dict:
 
 # ---------------------------------------------------------------- links (every row links)
 
+def _usd(x) -> float | None:
+    m = re.search(r"\$\s?(\d[\d,]*(?:\.\d+)?)", str(x or ""))
+    return float(m.group(1).replace(",", "")) if m else None
+
+
+def fair_price(rows: list, hits: list) -> None:
+    """Barry 12-07/08: a rival row links Amazon only when Amazon prices the item today at no more than 15% above the
+    seller's own price (the row's price cell) and not under half of it; otherwise the row keeps the seller's link."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import amzprice as AP
+    import codesweep as CS
+    import time
+    if not hits:
+        return
+    tab = CS.Tab("about:blank")
+    blocked = False
+    try:
+        for f in hits:
+            r = {} if blocked else AP.read_one(tab, f["asin"])
+            if blocked or r.get("captcha"):
+                blocked = True   # never solve it: the rest go unlinked (seller's link) this run
+                f["price_check"] = "bot check: not linked"
+                amz = None
+            else:
+                amz = _usd(r.get("price"))
+            for row in rows:
+                if row.get("asin") != f["asin"] or row.get("slug"):
+                    continue
+                own = _usd((row.get("cells") or {}).get("price")) or _usd(row.get("price"))
+                ok = amz is not None and (own is None or 0.5 <= amz / own <= 1.15)
+                f["amazon_price"], f["seller_price"] = amz, own
+                if not ok:
+                    row.pop("asin")
+                    f["price_check"] = f.get("price_check") or f"Amazon {amz} vs seller {own}: seller's link kept"
+                    f["rejected"], f["asin"] = f["asin"], None
+            if not blocked:
+                time.sleep(AP.PAUSE_S)
+    finally:
+        tab.close()
+
+
 def links(folder: str) -> dict:
     """Rows with no product record get our tagged Amazon listing where one exists and the same-item check confirms it."""
     import combopage as C
@@ -274,6 +315,7 @@ def links(folder: str) -> dict:
                     if r.get("asin") == f["asin"] and not r.get("slug"):
                         r.pop("asin")
                 f["rejected"], f["asin"] = f["asin"], None
+        fair_price(rows, [f for f in found if f.get("asin")])
     draft["amazon_links"] = found
     draft["all_links"] = True
     first = rows[0] if rows else {}
