@@ -1,0 +1,148 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The two cited pages (Jackery FAQ, ryzzun) and the rest of the list cover grounding and Level 1 miles, but none says that a cold EV uses most of a slow plug-in charge to keep its own pack warm. InsideEVs measured just 7% stored at -15 °F. Higher voltage changes that share from about 31% (120 V, 12 A) to about 83% (240 V, 24 A), and this page turns those shares into kWh and miles per station.",
+ "slug": "cold-ev-range-from-portable-power-station-freezing-weather",
+ "must": [
+  "Jackery Explorer 5000 Plus",
+  "keeps about 83%"
+ ],
+ "products": [],
+ "page": {
+  "title": "How Much Range a Cold EV Gains From a Portable Power Station in Freezing Weather: 7% at 120 V vs 83% at 240 V",
+  "h1": "How much range does a cold EV gain from a portable power station in freezing weather? About 14 miles at 240 V, as little as 1 at 120 V",
+  "desc": "A cold EV uses about 1,000 W of a slow charge to warm its battery. We worked out how much range a 2 kWh or 5 kWh power station really adds at 120 V and at 240 V, and which setups the makers approve.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> How much range a cold EV gains from a portable power station in freezing weather depends on volts: the car spends about 1,000 W warming its battery (InsideEVs measured 7% stored at -15 °F). The Jackery Explorer 5000 Plus at 240 V keeps about 83%, roughly 14 miles.</p>",
+  "columns": [
+   [
+    "capacity",
+    "Capacity"
+   ],
+   [
+    "ev_setup",
+    "Maker-approved EV setup"
+   ],
+   [
+    "ev_rate",
+    "EV charging rate it allows"
+   ],
+   [
+    "cold_share",
+    "Share kept for range in deep cold (derived)"
+   ],
+   [
+    "miles",
+    "Range added in deep cold (derived, EPA Model 3 LR AWD)"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "jackery-explorer-5000-plus",
+    "model": "Jackery Explorer 5000 Plus",
+    "cells": {
+     "capacity": "5,040 Wh",
+     "ev_setup": "Jackery Grounding Adapter (firmware update first; no wall charging while connected)",
+     "ev_rate": "240 V via NEMA L14-30R or 14-50R, 30 A, 7,200 W max",
+     "cold_share": "About 83% at 240 V / 24 A; about 31% at 120 V / 12 A",
+     "miles": "About 14 mi at 240 V in about 45 min; about 5 mi at 120 V / 12 A"
+    }
+   },
+   {
+    "brand": "EcoFlow",
+    "model": "DELTA 3 Max",
+    "url": "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
+    "cells": {
+     "capacity": "2,048 Wh",
+     "ev_setup": "EcoFlow Portable Power Station Grounding Adapter, $49 (out of stock at EcoFlow on 2026-12-08)",
+     "ev_rate": "120 V only, 2,400 W total, 20 A per outlet",
+     "cold_share": "About 31% at 120 V / 12 A; about 7% at 9 A",
+     "miles": "About 2 mi at 12 A; about 0.5 mi at 9 A",
+     "price": "$899 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "ecoflow-delta-2-max",
+    "model": "EcoFlow DELTA 2 Max",
+    "cells": {
+     "capacity": "2,048 Wh",
+     "ev_setup": "EcoFlow Portable Power Station Grounding Adapter (out of stock at EcoFlow on 2026-12-08)",
+     "ev_rate": "Level 1 (120 V) cord, 2,400 W AC",
+     "cold_share": "About 31% at 120 V / 12 A; about 7% at 9 A",
+     "miles": "About 2 mi at 12 A; about 0.5 mi at 9 A"
+    }
+   },
+   {
+    "slug": "bluetti-elite-300",
+    "model": "BLUETTI Elite 300",
+    "cells": {
+     "capacity": "3,014 Wh",
+     "ev_setup": "None: BLUETTI's US store sells no EV grounding accessory (store search 2026-11-17)",
+     "ev_rate": "2,400 W AC; an EV charger can open its relay on a floating-ground station (Jackery FAQ)",
+     "cold_share": "Zero whenever the EV charger refuses to start",
+     "miles": "Zero whenever the EV charger refuses to start"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>The car's battery heater takes roughly the same wattage whatever the charge rate, so a faster charge leaves more energy for range. The heater figure comes from InsideEVs' -15 °F night with a Tesla Model 3: 9 A × 120 V ≈ 1,080 W from the outlet, of which 93% was not stored, so about 1,000 W went to keeping the pack warm. That is one car on one very cold night. Other cars, and milder cold, will differ.</p><ul><li><strong>120 V at 9 A:</strong> (1,080 − 1,000) ÷ 1,080 ≈ 7% stored, matching the 7% InsideEVs measured.</li><li><strong>120 V at 12 A:</strong> (1,440 − 1,000) ÷ 1,440 ≈ 31% stored.</li><li><strong>240 V at 24 A:</strong> (5,760 − 1,000) ÷ 5,760 ≈ 83% stored.</li><li><strong>Energy a station delivers:</strong> StorageReview measured 2.39 kWh from a 2,764.8 Wh BLUETTI Apex 300, 86% of its rating, and we apply the same 86% here. Jackery 5000 Plus: 5,040 Wh × 0.86 ≈ 4.33 kWh. DELTA 3 Max or DELTA 2 Max: 2,048 Wh × 0.86 ≈ 1.76 kWh.</li><li><strong>Into the car's pack:</strong> Jackery at 240 V: 4.33 × 0.83 ≈ 3.6 kWh, in about 45 minutes (4.33 kWh ÷ 5.76 kW). Jackery at 120 V / 12 A: 4.33 × 0.31 ≈ 1.3 kWh over about 3 hours. A 2 kWh EcoFlow at 120 V / 12 A: 1.76 × 0.31 ≈ 0.55 kWh. At 9 A: 1.76 × 0.07 ≈ 0.12 kWh.</li><li><strong>Miles:</strong> EPA rates the 2025 Model 3 Long Range AWD at 26 kWh per 100 mi, about 3.85 mi per kWh. So 3.6 kWh ≈ 14 mi, 1.3 kWh ≈ 5 mi, 0.55 kWh ≈ 2 mi and 0.12 kWh ≈ 0.5 mi. Driving in the cold takes more energy per mile than the EPA test, so treat these as the most you can expect.</li></ul><table><thead><tr><th>Your situation</th><th>What fits</th></tr></thead><tbody><tr><td>Deep cold, and you own a 240 V EV charging cord</td><td>Jackery Explorer 5000 Plus on its 240 V outlet with the Grounding Adapter</td></tr><tr><td>Mild cold, short distance, Level 1 cord only</td><td>A 2 kWh EcoFlow (DELTA 3 Max or DELTA 2 Max) with EcoFlow's adapter, once it is back in stock</td></tr><tr><td>You already own a BLUETTI or another station with no EV accessory</td><td>Use it to run cabin heat and charge phones, not to charge the car</td></tr></tbody></table><h2>Why a cold EV keeps so little of a slow charge</h2><p>Tesla's Model S owner's manual says to leave the car plugged in when it is parked, because that \"uses the charging system, rather than the Battery itself, to keep your Battery warm\". It also says a blue snowflake icon appears when some of the stored energy \"may not be available\" because the battery is cold. Plug a power station into a cold car, then, and the car spends that power on heat first and range second.</p><p>InsideEVs (Iulian Dnistran, 2025-02-08) left a Model 3 outside for 14 hours at -15 °F on a Level 1 charger that a thin extension cord held to 9 A. The battery went from 65% to 70%, a gain of 1.14 kWh, and \"only 7% of the power from the outlet actually made it into the battery\". Roughly 15 kWh went to keeping the battery warm. The article says the full 12 A \"would have made a difference\" and that a 240-volt outlet \"would have helped even more\". The arithmetic above puts numbers on that difference.</p><p>The station also has to get the EV charger to start. Jackery explains that power stations use a floating ground, which an EV charger reads as a ground fault, so it \"disengages its internal relay\". Jackery's $49 Grounding Adapter fixes this for the Explorer 5000 Plus after a firmware update. You then plug the EV cord into another 120 V or 240 V outlet on the station. While the adapter is connected, you can't charge the station from the wall and its parallel port is switched off. The 5000 Plus's 240 V outlets are rated 30 A, so set your EV cord to 24 A or less.</p><p>Watch the station's own temperature limits as well. Jackery rates the 5000 Plus to discharge from 5 to 113 °F (-15 to 45 °C), and EcoFlow rates the DELTA 3 Max from 14 to 113 °F (-10 to 45 °C). Jackery's 5-year warranty applies only to units bought directly from Jackery.com, where the base unit was sold out on 2026-12-08. The Amazon listing, sold by Jackery Inc, showed delivery for January 7–11: {buy:jackery-explorer-5000-plus}. The Anker SOLIX F3800 Plus also has an EV mode (double-press the AC button and set the charger below 25 A) and a 240 V L14-30 outlet, but every version was sold out at Anker on 2026-12-08.</p><h2>Not recommended</h2><p><strong>BLUETTI Elite 300 for EV charging.</strong> Of the stations here it has the most energy per dollar (3,014 Wh, 2,400 W). But BLUETTI's US store sells no EV grounding accessory, and Jackery's FAQ explains why an EV charger can refuse to start on a floating-ground station. If the charger trips, the range gained is zero, in any weather.</p>",
+  "sources": [
+   [
+    "Model 3 at -15 °F, 9 A Level 1 for 14 h: 1.14 kWh gained, 7% of outlet power stored, roughly 15 kWh used to keep the battery warm, 12 A and 240 V would have helped (read 2026-12-08)",
+    "https://insideevs.com/features/749828/tesla-model-3-freezing-night-level-1-charger/"
+   ],
+   [
+    "Tesla manual: a plugged-in car uses the charging system to keep the battery warm; snowflake icon means some energy is unavailable (read 2026-12-08)",
+    "https://www.manualslib.com/manual/2044361/Tesla-S.html?page=90"
+   ],
+   [
+    "EV chargers open their relay on floating-ground stations; the Grounding Adapter works with Explorer 5000 Plus after a firmware update; no AC mains charging and parallel port disabled while connected (read 2026-12-08)",
+    "https://faq.jackery.com/hc/en-us/articles/52357191592475-Can-a-power-station-charge-an-electric-vehicle-EV"
+   ],
+   [
+    "Jackery Grounding Adapter $49, in stock; EV cord goes to a 120 V or 240 V AC outlet (read 2026-12-08)",
+    "https://www.jackery.com/products/jackery-grounding-adapter"
+   ],
+   [
+    "Explorer 5000 Plus: 5,040 Wh, NEMA L14-30R and 14-50 at 30 A / 7,200 W, discharge 5 to 113 °F, 5-year warranty only via Jackery.com, base unit sold out (read 2026-12-08)",
+    "https://www.jackery.com/products/jackery-explorer-5000-plus"
+   ],
+   [
+    "Explorer 5000 Plus Amazon listing, sold by Jackery Inc, delivery January 7–11 (read 2026-12-08)",
+    "https://www.amazon.com/dp/B0DFGLG35L"
+   ],
+   [
+    "EcoFlow Portable Power Station Grounding Adapter $49, EV charging with DELTA 2 Max / DELTA 3 Max and others, unavailable (read 2026-12-08)",
+    "https://us.ecoflow.com/products/portable-power-station-grounding-adapter"
+   ],
+   [
+    "DELTA 3 Max $899, 2,048 Wh, 2,400 W at 120 V, discharge -10 to 45 °C (read 2026-12-08)",
+    "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh"
+   ],
+   [
+    "EcoFlow DELTA 2 Max Amazon listing, 2,048 Wh, 2,400 W (read 2026-12-08)",
+    "https://www.amazon.com/dp/B0C4DW17PD"
+   ],
+   [
+    "StorageReview measured 2.39 kWh from a 2,764.8 Wh Apex 300, 86% of rating (Kevin OBrien, 2026-11-09; read 2026-12-08)",
+    "https://www.storagereview.com/review/bluetti-apex-300-review-3840w-240v-grid-input-limit-ups"
+   ],
+   [
+    "EPA: 2025 Tesla Model 3 Long Range AWD, 26 kWh/100 mi (read 2026-12-08)",
+    "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Tesla&baseModel=Model%203&srchtyp=ymm"
+   ],
+   [
+    "BLUETTI Elite 300: 3,014 Wh, 2,400 W, in stock (read 2026-12-08)",
+    "https://www.bluettipower.com/products/elite-300-portable-power-station"
+   ],
+   [
+    "Anker SOLIX F3800 Plus: EV mode, charging rate below 25 A, L14-30 240 V outlet, all options sold out (read 2026-12-08)",
+    "https://www.ankersolix.com/products/f3800"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 22,
+  "cost_usd_list": 2.0078828
+ }
+}
