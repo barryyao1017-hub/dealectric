@@ -10259,6 +10259,22 @@ PRODUCTS = [
  "fit": 'Suits anyone who wants top-tier measured stiffness at the lowest carried weight and a shorter pack.',
  "caveats": ['On 2026-12-08 the listing showed several offers and our read did not capture a single buy box. Check the seller and condition before buying.', 'No head is included.']},
 
+{"slug": 'botslab-g980h-pro-4k-2k-hardwire-kit-bundle',
+ "brand": 'Botslab',
+ "program": 'awin:botslab',
+ "category": 'dash-cam',
+ "name": 'Botslab G980H Pro 4K Front + 2K Rear Dual Dash Cam + Type-C Hardwire Kit Bundle, 64 GB card included',
+ "model": 'G980H Pro + Type-C Hardwire Kit',
+ "url": 'https://www.botslab.com/products/botslab-dash-cam-g980h-pro-sentry-mode-parking-mode-required-bundle',
+ "price": 185.99,
+ "verified": '2026-12-08',
+ "specs": [('Cameras', '4K front + 2K rear (rear camera rotates 360° for positioning)'), ('Sensor', 'Sony IMX415'), ('Storage', '64 GB card included, up to 256 GB'), ('Power', 'Supercapacitor, -20 to 70 °C'), ('GPS', 'Built in'), ('Parking mode', 'Type-C hardwire kit included; records on impact or motion while parked'), ('Hardwire kit cut-off', 'Under-voltage protection, DC 12-30 V input, 5 V / 2.4 A output (Botslab kit page)')],
+ "warranty": '1-year limited warranty on new products, plus 6 more months if you register the product within the warranty period (Botslab refund policy, read 2026-12-08)',
+ "returns": '30 days from receipt, approved by Botslab support first. If Botslab supplies the return label, its cost comes out of the refund unless the item has a proven defect (Botslab refund policy, read 2026-12-08)',
+ "summary": 'Botslab sells the G980H Pro 4K + 2K dual dash cam with its Type-C hardwire kit and a 64 GB card for one price, so nothing else is needed to wire up parking mode.',
+ "fit": 'Drivers who want the lowest all-in price for 4K front + 2K rear recording with 24/7 parking mode.',
+ "caveats": ['Uses the older Sony IMX415 sensor, not STARVIS 2 like the DDPAI Z90 Pro, Vantrue S1 Pro Max and VIOFO A229 Pro.', 'Cards top out at 256 GB.', "The bundle page doesn't list fuse taps. Botslab's fuse-tap version of the kit is a separate item."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
