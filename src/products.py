@@ -10160,6 +10160,38 @@ PRODUCTS = [
  "fit": 'Weekend or airport parking with a VIOFO dash cam and a BP100 already installed.',
  "caveats": ['Needs a BP100. It cannot power a camera by itself.', 'VIOFO gives no refill time for BP100 + EP100 together, only that charging takes longer than the BP100 alone.']},
 
+{"slug": 'qidi-q2-combo',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Q2 Combo Enclosed CoreXY 3D Printer with QIDI Box (4 filaments), 65 °C active chamber heating, 270 × 270 × 256 mm',
+ "model": 'Q2 Combo',
+ "url": 'https://us.qidi3d.com/products/qidi-q2',
+ "price": 599,
+ "verified": '2026-12-08',
+ "specs": [('Build volume', '270 × 270 × 256 mm'), ('Chamber', '65 °C active heating (second generation)'), ('Nozzle', '1 nozzle, max 370 °C'), ('Multicolor', 'QIDI Box, 4 spools; up to 4 boxes for 16 colours or materials'), ('Filtration', '3-in-1 air filtration')],
+ "warranty": '1 year on the printer from the date of receipt; nozzles and hotend parts count as consumables and are not covered (QIDI Warranty Statement, https://us.qidi3d.com/pages/warranty-statement, read 2026-12-08)',
+ "returns": '30 days from delivery, no reason needed, if the printer is unused and in its original packaging; request the return before sending it back; you pay return shipping unless the item arrived damaged, faulty or wrong (QIDI US return policy, https://us.qidi3d.com/policies/refund-policy, read 2026-12-08)',
+ "summary": "The Q2 with a QIDI Box in one Combo, $599 on QIDI's US store on 2026-12-08 ($78 less than buying the $449 printer and the $228 Box separately). It is the cheapest enclosed 4-filament setup here with an actively heated chamber.",
+ "fit": 'Occasional 2–4 colour prints and ABS/ASA parts on a budget, where a few colour changes per print keep the purge small.',
+ "caveats": ["Single nozzle: every colour change flushes the old colour through the one nozzle, the setup that wasted 70 g on a 12 g Benchy in Notebookcheck's one-nozzle X2D run.", "QIDI's 0.19 g per change (150 mm³) is a planning example from its guide, not a measured figure."]},
+
+{"slug": 'qidi-plus5-combo',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Plus5 Combo Enclosed CoreXY 3D Printer with QIDI Box (4 filaments), 65 °C active chamber heating, 320 × 320 × 300 mm',
+ "model": 'Plus5 Combo',
+ "url": 'https://us.qidi3d.com/products/plus5',
+ "price": 849,
+ "verified": '2026-12-08',
+ "specs": [('Build volume', '320 × 320 × 300 mm'), ('Chamber', '65 °C active heating'), ('Nozzle', '1 nozzle, max 370 °C'), ('Bed', '120 °C'), ('Multicolor', 'QIDI Box, 4 spools')],
+ "warranty": '1 year on the printer from the date of receipt; nozzles and hotend parts count as consumables and are not covered (QIDI Warranty Statement, https://us.qidi3d.com/pages/warranty-statement, read 2026-12-08)',
+ "returns": '30 days from delivery, no reason needed, if the printer is unused and in its original packaging; request the return before sending it back; you pay return shipping unless the item arrived damaged, faulty or wrong (QIDI US return policy, https://us.qidi3d.com/policies/refund-policy, read 2026-12-08)',
+ "summary": "The larger Plus5 with a QIDI Box, $849 on QIDI's US store on 2026-12-08, $250 more than the Q2 Combo for a 320 × 320 × 300 mm build volume.",
+ "fit": 'Bigger multicolor or ABS/ASA parts on a single-nozzle printer with a heated chamber.',
+ "caveats": ['Single nozzle: every colour change is flushed, so waste per print depends on the number of changes and the colour order.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
