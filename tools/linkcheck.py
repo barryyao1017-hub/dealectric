@@ -124,7 +124,7 @@ NO_JSON = {"store.creality.com"}
 # CJ, Awin and Rakuten click hosts: never requested, never followed (a request there is a click on our account).
 AFFILIATE = re.compile(r"(^|\.)(tkqlhce|anrdoezrs|dpbolvw|jdoqocy|kqzyfj|qksrv|emjcd|awin1|awin|zenaps|linksynergy)\.(com|net)$", re.I)
 # The query parameter each network carries our sub-ID in, as worker/src/index.js sets it; any other network is Awin's.
-SUB_KEY = {"cj": "sid", "rakuten": "u1", "goaffpro": "sub_id"}
+SUB_KEY = {"cj": "sid", "rakuten": "u1", "goaffpro": "sub_id", "bixgrow": "utm_content"}
 LISTING = re.compile(r"^(/[a-z]{2}(-[a-z]{2})?)?(/(collections|collection|products|search|pages|shop|category|categories|catalog)(/.*)?)?$", re.I)
 NOT_FOUND_TITLE = re.compile(r"<title[^>]*>[^<]*(\b404\b|not found|page not found|no longer available)[^<]*</title>", re.I)
 AVAIL = re.compile(r"schema\.org/(InStock|OutOfStock|SoldOut|Discontinued|PreOrder|PreSale|BackOrder|LimitedAvailability|OnlineOnly|InStoreOnly)", re.I)

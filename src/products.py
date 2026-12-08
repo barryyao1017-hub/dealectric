@@ -7288,7 +7288,7 @@ PRODUCTS = [
 
 {"slug": 'lumary-rgbai-gimbal-pro-4-inch-4-pack', "deal": {'name': '18% off', 'auto_total': 123.0, 'seen': '2026-12-06'},
  "brand": 'Lumary',
- "program": 'cj:lumary',
+ "program": 'bixgrow:lumary',
  "category": 'recessed-light',
  "name": 'Lumary RGBAI Gimbal Smart Recessed Lighting 4 Inch Pro, 9 W 780 lm (4-pack)',
  "model": 'L-GL4E4',
@@ -7304,7 +7304,7 @@ PRODUCTS = [
 
 {"slug": 'lumary-rgb-gimbal-ultra-4-inch-4-pack', "deal": {'name': '30%off', 'auto_total': 119.0, 'seen': '2026-12-06'},
  "brand": 'Lumary',
- "program": 'cj:lumary',
+ "program": 'bixgrow:lumary',
  "category": 'recessed-light',
  "name": 'Lumary Smart RGB Gimbal Light Ultra 4 Inch, 9 W 600 lm, 2200 K night light (4-pack)',
  "model": 'L-GL4D4',
@@ -7320,7 +7320,7 @@ PRODUCTS = [
 
 {"slug": 'lumary-wifi-gimbal-4-inch-9w-4-pack',
  "brand": 'Lumary',
- "program": 'cj:lumary',
+ "program": 'bixgrow:lumary',
  "category": 'recessed-light',
  "name": 'Lumary Wi-Fi Smart Gimbal Recessed Light 4 inch 9W (4-pack)',
  "model": 'L-GL4C4',

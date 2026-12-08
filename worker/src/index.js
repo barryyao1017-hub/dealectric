@@ -316,8 +316,9 @@ async function handleGo(url, request, env, ctx) {
   // checkout, so a record whose normal link opens the checkout (cart: true) lands on its product page instead.
   const viaApp = url.searchParams.get("via") === "app";
   const dest = new URL(viaApp && entry.store_url ? entry.store_url : entry.url);
-  // Sub-ID parameter per network: CJ sid, Rakuten u1 (2026-11-06), GoAffPro sub_id (2026-12-04), Awin clickref.
-  const subKey = { cj: "sid", rakuten: "u1", goaffpro: "sub_id" }[entry.network] || "clickref";
+  // Sub-ID parameter per network: CJ sid, Rakuten u1 (2026-11-06), GoAffPro sub_id (2026-12-04), BixGrow utm_content
+  // (2026-12-08; BixGrow does not report it back), Awin clickref.
+  const subKey = { cj: "sid", rakuten: "u1", goaffpro: "sub_id", bixgrow: "utm_content" }[entry.network] || "clickref";
   dest.searchParams.set(subKey, `${slug}.${clickId}`);
 
   const cf = request.cf || {};
