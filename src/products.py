@@ -9943,6 +9943,22 @@ PRODUCTS = [
  "fit": 'PC players who want to charge a headset about once every couple of months at a few hours of play a day.',
  "caveats": ['HyperX lists it for PC. Xbox players should look at the Xbox version of the Turtle Beach Stealth 600 Gen 3.', 'The newer Cloud Alpha 2 Wireless is rated lower (250 h), and no outlet has published a measured hour count for it.']},
 
+{"slug": 'tesmart-hdc203-pm24',
+ "brand": 'TESmart',
+ "program": 'awin:tesmart',
+ "category": 'kvm-switch',
+ "name": 'TESmart HDC203-PM24 DisplayLink KVM Dock for 1 Laptop and 1 Desktop, 3 Monitors, 4K 60 Hz, 100 W PD',
+ "model": 'HDC203-PM24',
+ "url": 'https://www.tesmart.com/products/hdc203-pm24',
+ "price": 699.0,
+ "verified": '2026-12-08',
+ "specs": [('Laptop charging', 'Up to 100 W (20 V / 5 A) over the laptop USB-C port'), ('Laptop connection', 'One USB-C cable carrying DisplayLink video, USB data and power'), ('Outputs', '3 × HDMI 2.0, each up to 4K 60 Hz'), ('Desktop connection', 'KVM cable (HDMI + 2 × DP + USB-A to USB-B) plus two DP cables'), ('Power', 'DC 20 V adapter included'), ('Driver', 'DisplayLink driver required (free download)')],
+ "warranty": '1 year, extended to 5 years (1+4) if you register the product with TESmart',
+ "returns": '30 days from receipt, in original condition and packaging with all accessories; only for purchases from tesmart.com',
+ "summary": 'The one KVM dock in this group where a single USB-C plug carries video, data and 100 W of laptop charging, supplied by the dock.',
+ "fit": 'Windows or Mac laptops that charge over USB-C at 100 W or less, plus a desktop, on three monitors.',
+ "caveats": ["On macOS with the DisplayLink driver active, Netflix, Prime Video, Disney+ and other HDCP-protected video turns black (maker's note).", "Laptops that need more than 100 W should use their own charger (maker's note).", 'Needs the DisplayLink driver installed on the laptop.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
