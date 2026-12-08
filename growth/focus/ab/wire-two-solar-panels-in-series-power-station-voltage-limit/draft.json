@@ -1,0 +1,165 @@
+{
+ "status": "ok",
+ "angle": "C",
+ "why_angle": "The rival pages give only wattage caps, or do series arithmetic for Jackery panels alone. None adds up the open-circuit voltage of the panels sold inside a kit and compares it with that station's solar voltage and current limits. This page does that for each kit, using the store prices and ship dates read today. It shows that BLUETTI's 2× 350 W Elite 200 V2 kit reaches 66 V, which is over the 60 V limit, and that the ALLPOWERS 2× SP037 kit's 73 V string sits well inside its 150 V input.",
+ "slug": "wire-two-solar-panels-in-series-power-station-voltage-limit",
+ "must": [
+  "ALLPOWERS R2500 V2 + 2× SP037",
+  "2 × 36.5 V = 73 V"
+ ],
+ "products": [],
+ "page": {
+  "title": "Two solar panels in series into a power station: 5 kits checked against the voltage limit (2026)",
+  "h1": "Can you wire two solar panels in series into a power station? The voltage-limit check for 5 kits",
+  "desc": "Adding the panels' open-circuit voltages decides it. ALLPOWERS R2500 V2 + 2× SP037: 73 V on a 150 V input. BLUETTI 2× 350 W: 66 V on a 60 V input, too high.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, you can wire two solar panels in series into a power station if their open-circuit voltages added together stay under its voltage limit. The ALLPOWERS R2500 V2 + 2× SP037 kit fits: 2 × 36.5 V = 73 V against a 150 V limit. BLUETTI's 2× 350 W kit doesn't: 66 V over 60 V.</p>",
+  "columns": [
+   [
+    "panels",
+    "Panels in the kit"
+   ],
+   [
+    "voc",
+    "Voc per panel"
+   ],
+   [
+    "series_voc",
+    "Two in series (Voc)"
+   ],
+   [
+    "limit",
+    "Station solar input"
+   ],
+   [
+    "verdict",
+    "Series pair fits?"
+   ],
+   [
+    "ships",
+    "Ships (store, 2026-12-08)"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "allpowers-r2500-v2-2x-sp037-solar-kit",
+    "model": "ALLPOWERS R2500 V2 + 2× SP037 400 W",
+    "cells": {
+     "panels": "2 × SP037 400 W (800 W)",
+     "voc": "36.5 V (Isc 14.42 A)",
+     "series_voc": "73 V",
+     "limit": "12–150 V, 20 A, 1,000 W",
+     "verdict": "Yes: 77 V of headroom, and the 14.42 A string current is under 20 A",
+     "ships": "Pre-order, dispatch from Dec 11, 2026"
+    }
+   },
+   {
+    "slug": "allpowers-r2500-v2-sp037-solar-kit",
+    "model": "ALLPOWERS R2500 V2 + SP037 400 W",
+    "cells": {
+     "panels": "1 × SP037 400 W",
+     "voc": "36.5 V (Isc 14.42 A)",
+     "series_voc": "73 V once a second SP037 is added",
+     "limit": "12–150 V, 20 A, 1,000 W",
+     "verdict": "Yes, with a second SP037 ($379.05 on the ALLPOWERS store)",
+     "ships": "Pre-order, dispatch from Dec 11, 2026"
+    }
+   },
+   {
+    "slug": "bluetti-elite-200-v2-2x200w-solar-kit",
+    "model": "BLUETTI Elite 200 V2 + 2× 200 W",
+    "cells": {
+     "panels": "2 × SP200L 200 W (400 W)",
+     "voc": "24.6 V (Isc 10.8 A)",
+     "series_voc": "49.2 V",
+     "limit": "12–60 V, 20 A, 1,000 W",
+     "verdict": "Yes: 10.8 V of headroom",
+     "ships": "Station ships early January (orders from Nov 17)"
+    }
+   },
+   {
+    "slug": "bluetti-elite-200-v2-200w-solar-kit",
+    "model": "BLUETTI Elite 200 V2 + 200 W",
+    "cells": {
+     "panels": "1 × SP200L 200 W",
+     "voc": "24.6 V (Isc 10.8 A)",
+     "series_voc": "49.2 V once a second SP200L is added",
+     "limit": "12–60 V, 20 A, 1,000 W",
+     "verdict": "Yes, with a second SP200L ($399; ships Jan 19 for orders from Nov 26)",
+     "ships": "Station ships early January (orders from Nov 17)"
+    }
+   },
+   {
+    "slug": "bluetti-elite-200-v2-2x350w-solar-kit",
+    "model": "BLUETTI Elite 200 V2 + 2× 350 W",
+    "cells": {
+     "panels": "2 × 350 W (700 W)",
+     "voc": "33 V",
+     "series_voc": "66 V",
+     "limit": "12–60 V, 20 A, 1,000 W",
+     "verdict": "No: 6 V over the 60 V limit",
+     "ships": "Station early January; 350 W panels from Jan 20 (orders from Nov 26)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2>\n<ul>\n<li><strong>ALLPOWERS 2× SP037 in series:</strong> 36.5 V + 36.5 V = 73 V, which leaves 150 − 73 = 77 V of headroom. In series the current stays at one panel's 14.42 A Isc, under the 20 A input.</li>\n<li><strong>The same pair in parallel:</strong> 14.42 A × 2 = 28.84 A Isc, above the 20 A input. The kit's box list has one PV connection cable and no Y-branch cable, so series is the natural way to wire it. {buy:allpowers-r2500-v2-2x-sp037-solar-kit}</li>\n<li><strong>BLUETTI 2× SP200L in series:</strong> 24.6 V + 24.6 V = 49.2 V, which leaves 60 − 49.2 = 10.8 V of headroom. Wired in parallel, the pair would be 10.8 A × 2 = 21.6 A Isc, over the 20 A input, so series suits this pair too. {buy:bluetti-elite-200-v2-2x200w-solar-kit}</li>\n<li><strong>A third SP200L in series:</strong> 3 × 24.6 V = 73.8 V, which is over the Elite 200 V2's 60 V. Two in series is as far as the Elite 200 V2 goes.</li>\n<li><strong>BLUETTI 2× 350 W in series:</strong> 33 V + 33 V = 66 V, which is 66 − 60 = 6 V over the limit.</li>\n<li><strong>Panel watts per dollar:</strong> $1,417.10 / 800 W = $1.77 per panel watt for the ALLPOWERS pair, against $1,499 / 400 W = $3.75 for BLUETTI's 2× 200 W kit and $2,148 / 700 W = $3.07 for its 2× 350 W kit.</li>\n</ul>\n<table>\n<thead><tr><th>Use</th><th>Kit that fits</th></tr></thead>\n<tbody>\n<tr><td>Most panel watts on one series string, soonest dispatch</td><td>ALLPOWERS R2500 V2 + 2× SP037 (800 W, 73 V)</td></tr>\n<tr><td>Start with one panel and add a matching second later</td><td>ALLPOWERS R2500 V2 + SP037 {buy:allpowers-r2500-v2-sp037-solar-kit}, then a second SP037</td></tr>\n<tr><td>Want the Elite 200 V2 and a series pair inside its 60 V input</td><td>BLUETTI Elite 200 V2 + 2× 200 W (49.2 V)</td></tr>\n<tr><td>Want the Elite 200 V2 but buy panels one at a time</td><td>BLUETTI Elite 200 V2 + 200 W {buy:bluetti-elite-200-v2-200w-solar-kit}, then a second SP200L</td></tr>\n</tbody>\n</table>\n<h2>How to check a series string against the voltage limit</h2>\n<p>Wiring in series adds the panels' voltages and leaves the current at one panel's. Wiring in parallel adds the currents and leaves the voltage at one panel's. So the series check has two parts. First, add up the <em>open-circuit</em> voltage (Voc) of every panel in the string. Don't add the working voltage: the SP037 is rated at 36.5 V Voc but only 30.5 V Vmp, and Voc is what the input sees before charging starts. That total must be under the top of the station's solar voltage range. Second, one panel's short-circuit current must be within the input's current limit.</p>\n<p>The label Voc is measured at standard test conditions, and a cold, bright morning can push a string higher. A pair that lands well under the limit is the safer buy. 73 V on a 150 V input has plenty of margin. 49.2 V on a 60 V input has less, but it still fits.</p>\n<p>Use two identical panels. BLUETTI's SP200L FAQ says mixing different solar panels \"is not encouraged in general\". ALLPOWERS's S2000 Pro + SP037 kit listing says to check \"the power station's solar-input voltage and current limits before connecting multiple panels.\" BLUETTI's 350 W panel comes with one 20 A MC4-to-XT60 cable per panel. The Elite 200 V2 kit page does not name the station's solar connector.</p>\n<h2>Not recommended</h2>\n<p><strong>BLUETTI Elite 200 V2 + 2× 350 W ($2,148) if you plan to wire in series.</strong> Its two 33 V panels make 66 V in series, above the Elite 200 V2's 12–60 V solar input, so the pair can only go in parallel. BLUETTI's kit and panel pages list no parallel (Y) connector. The 350 W panels also ship from Jan 20 for orders placed on or after Nov 26. For a series pair on this station, the 2× 200 W kit costs $649 less and stays at 49.2 V.</p>",
+  "sources": [
+   [
+    "ALLPOWERS R2500 V2 + SP037 kit: $1,038.05 (1 panel) and $1,417.10 (2 panels), pre-order with dispatch from Dec 11, 2026, solar input 12–150 V 20 A 1,000 W, box list (one PV connection cable, no Y cable), read 2026-12-08",
+    "https://www.iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit"
+   ],
+   [
+    "ALLPOWERS R2500 V2 station spec: 'Solar Input 12~150V 20A, 1000W Max', read 2026-12-08",
+    "https://www.iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh"
+   ],
+   [
+    "ALLPOWERS SP037 V6.0 400 W panel (specs in the S2000 Pro + SP037 kit listing): Vmp 30.5 V, Voc 36.5 V, Imp 13.11 A, Isc 14.42 A, plus the note to check the station's limits before connecting multiple panels, read 2026-12-08",
+    "https://www.iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel"
+   ],
+   [
+    "ALLPOWERS SP037 400 W panel sold alone: $379.05, available, read 2026-12-08",
+    "https://www.iallpowers.com/products/allpowers-400w-portable-solar-panel"
+   ],
+   [
+    "BLUETTI Elite 200 V2 + 2× 200 W: $1,499; Elite 200 V2 PV input '12V-60V/20A, 1,000W max'; station ships early January for orders on or after Nov 17, read 2026-12-08",
+    "https://www.bluettipower.com/products/elite-200-v2-2-sp200l"
+   ],
+   [
+    "BLUETTI Elite 200 V2 + 200 W: $1,199, read 2026-12-08",
+    "https://www.bluettipower.com/products/elite-200-v2-sp200l"
+   ],
+   [
+    "BLUETTI Elite 200 V2 + 2× 350 W: $2,148, read 2026-12-08",
+    "https://www.bluettipower.com/products/elite-200-v2-2-pv350d"
+   ],
+   [
+    "BLUETTI SP200L 200 W panel: OCV 24.6 V, Isc 10.8 A, MC4, $399, ships Jan 19 for orders on or after Nov 26, FAQ on not mixing panels, read 2026-12-08",
+    "https://www.bluettipower.com/products/bluetti-sp200l-solar-panel-200w"
+   ],
+   [
+    "BLUETTI 350 W panel: 33 V Voc, MC4, one 20 A MC4-to-XT60 cable per panel, ships from Jan 20 for orders on or after Nov 26, read 2026-12-08",
+    "https://www.bluettipower.com/products/350w-solar-panel"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "Can I wire two solar panels in series into a power station without going over its voltage limit?",
+  "2026 best 2000Wh solar generator bundle solar panels EcoFlow Delta 2 Max Jackery 2000 v2 Bluetti AC200L Anker F2000 specifications price",
+  "best 2000Wh solar generator kits with solar panels 2026 EcoFlow Jackery Bluetti Anker specs prices",
+  "best 2000Wh solar generator kit panels EcoFlow Delta 2 Max Bluetti AC200L Jackery 2000 v2 Anker 2026 pricing"
+ ],
+ "query": "Can I wire two solar panels in series into a power station without going over its voltage limit?",
+ "oneoff": {
+  "from": "best-2000wh-solar-generator-kit-with-panels",
+  "angle": "C",
+  "sibling_question": "best 2000 wh solar generator kit with solar panels",
+  "date": "2026-12-08"
+ },
+ "verified_changes": 2,
+ "verified_removed": 0,
+ "gate": {
+  "date": "2026-12-08",
+  "pass": true,
+  "g": 512
+ }
+}
