@@ -361,9 +361,20 @@ def cart_answer(cart: dict, code: str, product: str, available) -> dict:
               "amount": (a.get("total_allocated_amount") or 0) / 100} for a in cart.get("cart_level_discount_applications", [])]
             + [{"title": (a.get("discount_application") or {}).get("title"), "amount": a["amount"] / 100, "line": True}
                for it in cart.get("items", []) for a in it.get("line_level_discount_allocations", [])])
+    total = cart["total_price"] / 100
+    if cart.get("addons_removed"):
+        # A cart-level percent code is also taken off the add-on line (Seel's Worry-Free Purchase), and Shopify reports
+        # one allocated amount for the whole cart: the 12-08 fact check found BVBF07 "saves $11.12" on a $151.99
+        # fridge, 7% of fridge + Seel. Keep only our item's share; a line-level or fixed-amount code is left as is.
+        base = cart["original_total_price"] / 100 - sum(a["amount"] for a in apps if a.get("line"))
+        for a in apps:
+            if not a.get("line") and a.get("value_type") == "percentage" and a.get("value") not in (None, ""):
+                own = math.floor(float(a["value"]) * base + 1e-6) / 100   # Shopify drops the part-cent (12-08: $79.99 at 15% = $11.99)
+                if own < a["amount"]:
+                    total, a["amount"] = round(total + a["amount"] - own, 2), own
     return {"product": product, "variant_available": available,
             "applicable": bool(dc and dc.get("applicable")),
-            "subtotal": cart["original_total_price"] / 100, "total": cart["total_price"] / 100, "discount": cart["total_discount"] / 100,
+            "subtotal": cart["original_total_price"] / 100, "total": total, "discount": cart["total_discount"] / 100,
             "code_amount": round(sum(a["amount"] for a in apps if (a.get("title") or "").upper() == code.upper()), 2),
             "applications": apps,
             # what else the cart held (12-06, Barry: a line other than our item calls the code auditor)
