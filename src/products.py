@@ -10309,6 +10309,23 @@ PRODUCTS = [
  "fit": 'Shoppers who need the most usable AC energy from a single station of about 1,500 Wh, such as for a fridge and lights during an outage.',
  "caveats": ['OutdoorGearLab does not state the load it used for the 1,320 Wh figure.', "At 52.75 lb it is heavier than ALLPOWERS's 1,500 Wh units.", 'This listing is the LiFePO4 Yeti 1500, not the older Yeti 1500X.']},
 
+{"slug": 'jackery-homepower-3000-500x-solar-kit-amazon',
+ "brand": 'Jackery',
+ "program": 'amazon:us',
+ "asin": 'B0GGM1GZR8',
+ "category": 'solar-kit',
+ "name": 'Jackery HomePower 3000 + SolarSaga 500X Solar Panel (3,072 Wh, 3,600 W)',
+ "model": 'HomePower 3000 + SolarSaga 500X',
+ "url": 'https://www.amazon.com/dp/B0GGM1GZR8',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Battery', '3,072 Wh LiFePO4, not expandable'), ('AC output', '3,600 W continuous on the 30 A outlet, 7,200 W surge; 2,400 W combined on the four 120 V outlets'), ('Idle draw, inverter on, no load', '8 W (The Solar Lab, measured)'), ('Panel in the box', 'SolarSaga 500X')],
+ "warranty": 'Jackery\'s spec table lists the HomePower 3000 warranty as 3+2 years. Its product page says the full 5 years applies only to units bought directly from Jackery.com, and this kit is sold on Amazon by Jackery Inc. The Amazon listing\'s description says "5-year warranty" without that condition.',
+ "returns": "Through Amazon: returnable until January 31, 2027 (Amazon's holiday window for eligible orders placed November 1 to December 31, 2026). The refund is usually issued within 24 hours. A return shipping fee may apply because the item is not eligible for free returns.",
+ "summary": 'The 3000W-class station with the lowest idle draw The Solar Lab has measured: 8 W with the inverter on and nothing plugged in, or about 192 Wh a day.',
+ "fit": 'Home outage backup where the inverter stays on for days, waiting for a fridge or sump pump to cycle.',
+ "caveats": ["On 2026-12-08 Jackery listed the station alone as sold out, and Amazon's station-only listing (B0FFSLG3WZ) showed no featured offer. This kit with the 500X panel was the new unit on sale, shipped and sold by Jackery Inc., with delivery quoted for January 28 to February 1.", 'The battery is not expandable, so 3,072 Wh is the most it will ever hold.', 'The Solar Lab published no AC efficiency figure for this model.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
