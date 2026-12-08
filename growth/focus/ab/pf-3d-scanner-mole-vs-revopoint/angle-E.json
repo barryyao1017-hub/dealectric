@@ -1,0 +1,76 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states a measured figure for the Mole itself: 3D Printing Industry (Timur Kuznetsov, 2023-08-08) scanned a shiny triple clamp with the Mole, printed the scan, and found the printed copy's 40-50 mm holes averaging +0.05 to +0.11 mm against the original.",
+ "standout": 2,
+ "standout_why": "I compared this against the pages ChatGPT cited. Kersten et al. (ISPRS 2026, abstract page and PDF) tested the POP 3 Plus, MetroX and Moose but not the Mole, and ChatGPT's own answer says 'The original Mole was not tested'. scannerfacts.com/tests/handheld has rows for the POP 3 Plus and the Moose only. theprinterreview.com/guides/3d-scanner-accuracy (2026-11-30) quotes only Revopoint's own specs and never mentions the Mole. Clever Creations' Mole review gives no dimensions and calls accuracy 'quite good'. Fabbaloo's three hands-on parts give no measurements. I could not check the cited Tom's Hardware Mole review (403 both directly and through r.jina.ai) or All3DP's budget-scanner list (403). The Kersten POP 3 Plus figures are already in ChatGPT's answer (0.66-1.26 mm SD), so they add nothing new.",
+ "decides": "The finding confirms the Mole's budget segment but does not decide the pick on its own. At {after:3dmakerpro-mole-3d-scanner} it is the only candidate with any published measurement of its own geometry, roughly +0.05 to +0.11 mm on 40-50 mm holes. That figure comes from scanning, then printing, then measuring with calipers. It is not a volumetric test, so it cannot be ranked against Kersten's POP 3 Plus numbers (standard deviation 0.66-1.26 mm from the ATOS 5 reference on figures up to bust size, and the worst flatness result, 1.68 mm average distance). The RANGE 3 Pro, INSPIRE 2 and POP 4 have only Revopoint's lab formulas (RANGE 3 Pro laser 0.03 + 0.2 mm/m, INSPIRE 2 0.05 + 0.1 mm/m, POP 4 laser 0.03 + 0.05 mm/m). None of the reviews I opened measured them, so a Revopoint pick has to rest on features (laser mode, markers, phone or wireless), not on proven accuracy. The page should say so, and should cite Kersten wherever a Revopoint formula is used to argue a pick.",
+ "candidates": [
+  "3DMakerpro Mole",
+  "Revopoint RANGE 3 Pro",
+  "Revopoint INSPIRE 2",
+  "Revopoint POP 3 Plus",
+  "Revopoint POP 4"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Hole diameters, original part vs 3D-printed copy of the Mole scan (5 readings each, averages)",
+   "value": "Large left 49.87 → 49.98 mm (+0.11); large right 49.92 → 49.97 mm (+0.05); medium 39.96 → 40.02 mm (+0.06)",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "source_title": "Review: 3DMakerPro Mole 3D Scanner, a Versatile and Affordable Gateway into 3D Scanning (3D Printing Industry, Timur Kuznetsov, 2023-08-08)",
+   "read": "2026-12-08",
+   "note": "Test object: a motorbike triple clamp with a very shiny metal surface, sprayed with scanning spray. Settings: brightness 2, sensitivity 6, Fine quality, Geometry mode, 3 scans merged. The holes were measured on a printed copy, so the error includes the printer's error. The article names neither the measuring tool nor the print settings. The deviations are my arithmetic from the article's averages; the article itself says only 'a good match, both visually and dimensionally'. This is local feature size, not volumetric accuracy over a part's length."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Spread of the five readings on the printed copy's holes (standard deviation)",
+   "value": "0.040, 0.062 and 0.052 mm (originals 0.027, 0.022 and 0.023 mm)",
+   "source": "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "source_title": "Review: 3DMakerPro Mole 3D Scanner (3D Printing Industry, 2023-08-08)",
+   "read": "2026-12-08",
+   "note": "Taken from the article's own table. The spread shows roundness and measuring repeatability on the printed copy, not the scanner's error."
+  },
+  {
+   "product": "Revopoint POP 3 Plus",
+   "label": "Standard deviation from a ZEISS ATOS 5 reference scan, four test objects",
+   "value": "0.66 mm (staircase), 1.06 mm (Testy figure), 1.19 mm (Moai), 1.26 mm (Einstein bust)",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten, Marsmann, Przybilla: Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (ISPRS Archives XLIX-B1-2026, published 2026-07-22)",
+   "read": "2026-12-08",
+   "note": "Tables 3-6. Scans were made January-March 2025. Maximum deviations reach ±7 mm on most objects and ±15.3 mm on Testy. The abstract says: 'The accuracy of both Revopoint scanners is low, and they exhibit systematic deviations.' ChatGPT's answer already carries the 0.66-1.26 mm range."
+  },
+  {
+   "product": "Revopoint POP 3 Plus",
+   "label": "Granite plate flatness (scan vs a plane fitted to it)",
+   "value": "1.68 mm average distance, 0.96 mm standard deviation, ±3.85 mm maximum",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Kersten et al., ISPRS Archives XLIX-B1-2026",
+   "read": "2026-12-08",
+   "note": "Table 2. The paper says 'the Pop 3 Plus produced the worst result' of the five scanners on the plate, and describes 'distinct rounding' and 'significant systematic effects' on the staircase model. The paper gives the POP 3 Plus spec as ±0.08 mm."
+  },
+  {
+   "product": "general",
+   "label": "Which candidates have a named measured test",
+   "value": "Mole: 3D Printing Industry scan-and-print check (2023). POP 3 Plus: Kersten et al. lab study (2026). RANGE 3 Pro, INSPIRE 2, POP 4: none in the reviews read",
+   "source": "https://scannerfacts.com/tests/handheld/",
+   "source_title": "Handheld 3D scanner accuracy tests: full result tables (scannerfacts.com)",
+   "read": "2026-12-08",
+   "note": "The scannerfacts tables list only the Kersten scanners (POP 3 Plus, MetroX, Moose, MARVELSCAN, Absolute Arm AS1). Reviews of the INSPIRE 2 (3DPrinting.com, Phillip Keane; basic-tutorials.com, Jens Scharfenberg, 2025-11-18) and the POP 4 (3dwithus.com, Max Funkner, 2026-05-28) repeat Revopoint's specs and report no measurements of their own."
+  }
+ ],
+ "unsourced": [
+  "Any measured test of the Revopoint RANGE 3 Pro: no independent hands-on review found. Revopoint's support page and Makers101's arithmetic from the spec (about 0.23 mm at 1 m in laser mode) are not measurements.",
+  "Any measured accuracy figure for the Revopoint INSPIRE 2: 3DPrinting.com (Phillip Keane) and basic-tutorials.com (2025-11-18) give no dimensions. Creative Bloq's 'I tested the INSPIRE 2 with the shiniest object' is qualitative and was not opened.",
+  "Any measured accuracy figure for the Revopoint POP 4: the 3dwithus.com review (2026-05-28) has no measurements of its own. The only number found is a recalibration remark in a Revopoint forum thread, which is not a test.",
+  "Any volumetric or reference-scanner test of the Mole that could be ranked against Kersten's POP 3 Plus figures: Kersten tested the Moose, not the Mole. Clever Creations and Fabbaloo (parts 1-3, 2023-03-16) give no dimensions.",
+  "Any measurements in Tom's Hardware's Mole review (2023-11-07) or its 'best 3D scanners ... we've benchmarked' list (2026-11-23): both returned 403 directly and through r.jina.ai.",
+  "All3DP's budget scanner list (2025-04-16), cited by ChatGPT: 403, so not checked for Mole or Revopoint measurements.",
+  "Creative Bloq's Mole review ('Great accuracy', 2024-01-25): not opened, because earlier runs got 403 from it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.5625636999999999
+ }
+}

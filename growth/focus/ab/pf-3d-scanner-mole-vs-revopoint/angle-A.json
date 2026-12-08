@@ -1,0 +1,117 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the Mole's 0.05 mm figure has no label on 3DMakerpro's page (it does not say single-frame or volumetric, gives no test length and no lab note). It also states nowhere that, of the Revopoint models a Mole shopper weighs, only the RANGE 3 Pro's laser mode prints a whole-part error formula that works without markers: 0.03 + 0.2 mm/m, about 0.09 mm on a 300 mm part. The INSPIRE 2 and POP 4 formulas hold only with marker dots, and the POP 3 Plus states only a single-frame 0.08 mm.",
+ "standout": 2,
+ "standout_why": "I compared against four pages ChatGPT cited and one it got without citing. The Printer Review accuracy guide (2026-11-30, cited) already labels the Revopoint rows: POP 3 Plus single-frame, INSPIRE 2 volumetric with marker tracking, POP 4 volumetric in laser mode, and the RANGE 3 Pro laser formula. It also works the POP 4 example at 300 mm. But it never mentions the Mole, and it does not set out which formulas need markers next to the Mole's markerless visual tracking. scannerfacts' claims article and its handheld test tables do not mention the Mole, the INSPIRE 2, the RANGE 3 Pro or the POP 4. The Clever Creations Mole review prints 0.05 mm with no label and no measurements. Revopoint's own comparison page has no POP 3 Plus or INSPIRE 2 rows, and it mislabels the RANGE 3 Pro formula as 'Single-frame Accuracy'. ChatGPT's two answers put 'Claimed accuracy 0.05 mm vs 0.08 mm' side by side as though the figures were alike. So the Revopoint half of the table already exists on a rival page. The Mole half and the marker conditions are new.",
+ "decides": "This confirms the split rather than flipping it. The Mole ({after:3dmakerpro-mole-3d-scanner}) stays the pick for budget, markerless hobby scanning. But its 0.05 mm is an unlabelled claim with no whole-part figure, and no lab study has measured the Mole by itself (Kersten tested the Moose). A shopper who needs a stated error over the whole part without sticking on markers should pay about $280 more for the RANGE 3 Pro ({after:revopoint-range-3-pro-3d-scanner}) and use its laser mode (0.09 mm at 300 mm, 0.23 mm at 1 m). Its VCSEL mode is far looser: 0.35 mm at 300 mm. The RANGE 3 Pro also needs a much stronger computer: an RTX 3060 or an M1 Pro, against the Mole's MX250. The INSPIRE 2 and POP 4 have tighter formulas (0.08 and 0.045 mm at 300 mm), but those apply only with markers on the part. The INSPIRE 2 is also a pre-order (the record says it ships Jan 6, 2027). The POP 3 Plus has no volumetric figure, and Kersten et al. measured standard deviations of 0.66 to 1.26 mm on it. At $619 it is the weakest Revopoint choice against the Mole.",
+ "candidates": [
+  "3DMakerpro Mole",
+  "Revopoint RANGE 3 Pro",
+  "Revopoint INSPIRE 2",
+  "Revopoint POP 4",
+  "Revopoint POP 3 Plus"
+ ],
+ "findings": [
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Accuracy as the maker states it",
+   "value": "0.05 mm, unlabelled",
+   "source": "https://store.3dmakerpro.com/products/mole",
+   "source_title": "3DMakerpro Mole 3D Scanner | 0.05mm High-Precision Portable 3D Scanner",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The page prints '0.05MM ACCURACY' and 'Accuracy:0.05mm' with no footnote, test length, lab condition, or single-frame or volumetric label. 'Resolution:0.1mm' is a separate line. There is no volumetric formula, so error over the whole part cannot be worked out from the maker's figures."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Tracking, object size, minimum PC",
+   "value": "Visual tracking, markerless; 15-1,500 mm objects; 200 × 100 mm single capture at 10 fps; i5 8th gen, 16 GB, MX250 2 GB",
+   "source": "https://store.3dmakerpro.com/products/mole",
+   "source_title": "3DMakerpro Mole 3D Scanner | 0.05mm High-Precision Portable 3D Scanner",
+   "read": "2026-12-08",
+   "note": "The page quotes 'Tracking mode:Visual tracking' and 'Mole enables markerless scanning' and names no marker mode. It lists Windows 10/11 and macOS 12/13. Price is $194 Standard and $224 Premium, with a $649 regular price. The FAQ still says 'MOLE pre-sale orders are estimated to ship within 15-30 days', next to US shipping in 1-3 business days."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Volumetric accuracy, per mode",
+   "value": "Laser 0.03 mm + 0.2 mm × L (m); VCSEL 0.05 mm + 1 mm × L (m)",
+   "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 / RANGE 3 Pro detail page",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The page says the figures were 'obtained using a standard test method in a controlled laboratory environment.' My arithmetic: on a 300 mm part, laser 0.03 + 0.06 = 0.09 mm and VCSEL 0.05 + 0.30 = 0.35 mm. At 1 m, laser 0.23 mm and VCSEL 1.05 mm. Markerless scanning is listed for the Pro in laser-line mode. Tracking modes are Feature, Color, Marker and Global Marker. Object size runs from 20 × 20 × 20 mm to 4 × 4 × 4 m."
+  },
+  {
+   "product": "Revopoint RANGE 3 Pro",
+   "label": "Minimum computer",
+   "value": "Windows: i7 13th gen or Ryzen 7 5800, 16 GB, RTX 3060 8 GB; Mac: M1 Pro/Max/Ultra, 16 GB",
+   "source": "https://www.revopoint3d.com/pages/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3 / RANGE 3 Pro detail page",
+   "read": "2026-12-08",
+   "note": "In laser mode the page gives 80-105 fps with an NVIDIA GPU and 40-60 fps on CPU only. The Mole's minimum is an MX250. Price: storecheck product .js read 2026-12-08 shows the RANGE 3 Pro variant 67754452910445 at $459, compare-at $459, available."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "Single-frame vs volumetric accuracy",
+   "value": "Single-frame accuracy up to 0.05 mm (precision 0.03 mm); volumetric 0.05 mm + 0.1 mm × L (m), with marker tracking",
+   "source": "https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2",
+   "source_title": "Revopoint INSPIRE 2 Portable Infrared Laser & Structured Light Affordable 3D Scanner",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai (cached copy behind a 403). The volumetric row carries '(Note: Using marker tracking mode)', and the FAQ says markers are required for laser scanning. My arithmetic: 0.08 mm at 300 mm and 0.15 mm at 1 m, with markers only. The 'Multi-line scanning mode does not support standalone mobile phone operation.' The page shows $549 Standard and no pre-order text; the Dealectric record says it ships Jan 6, 2027."
+  },
+  {
+   "product": "Revopoint POP 4",
+   "label": "Volumetric accuracy and its condition",
+   "value": "0.03 mm + 0.05 mm × L (m), multi-line laser mode only; markers required in laser mode",
+   "source": "https://www.revopoint3d.com/products/pop4-wireless-hybrid-3d-scanner",
+   "source_title": "Revopoint POP 4 Wireless Hybrid 3D Scanner",
+   "read": "2026-12-08",
+   "note": "The page quotes 'In laser line scanning mode, using markers is a must.' Single-frame figures are laser 0.03 mm, full-field 0.08 mm, and VCSEL 0.10 mm at 300-500 mm or 0.20 mm at 500-800 mm. My arithmetic: 0.045 mm at 300 mm with markers. Laser mode does not run on a phone. Price is $839 Standard."
+  },
+  {
+   "product": "Revopoint POP 3 Plus",
+   "label": "Accuracy as the maker states it",
+   "value": "Single-frame accuracy up to 0.08 mm; single-frame precision 0.04 mm; no volumetric figure",
+   "source": "https://www.revopoint3d.com/products/portable-3d-scanner-pop3",
+   "source_title": "Revopoint POP 3 Plus 3D Scanner",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The page has no footnote and no volumetric row. Tracking modes are Feature, Marker and Global Marker. Infrared structured light at 18 fps, objects 20 mm to 2 m. Price is $619 Standard."
+  },
+  {
+   "product": "Revopoint POP 3 Plus",
+   "label": "Measured deviation vs ZEISS ATOS 5 (Kersten et al.)",
+   "value": "SD 0.66-1.26 mm on four objects; 300 × 300 mm granite plate average 1.68 mm",
+   "source": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "source_title": "Geometrical Accuracy Investigations of Handheld 3D Scanners in Comparison: Low-Cost vs. High-End (Kersten, Marsmann, Przybilla, ISPRS 2026)",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. Turntable mode with markers placed near the objects. The authors write: 'The accuracy of both Revopoint scanners is low, and they exhibit systematic deviations.' The 3DMakerpro Moose (SD 0.10-0.19 mm) was tested. The Mole was not. ChatGPT already showed these POP 3 Plus numbers, so this row supports the table rather than adding new information."
+  },
+  {
+   "product": "general",
+   "label": "Revopoint's own labels contradict each other",
+   "value": "Comparison page labels the RANGE 3 Pro formula 'Single-frame Accuracy' and the POP 4 formula 'Photogrammetric Length Accuracy'",
+   "source": "https://store.revopoint3d.com/pages/3d-scanners-comparison",
+   "source_title": "Revopoint Handheld 3D Scanner Comparison",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The product pages read the same day call both formulas 'Volumetric Accuracy'. The comparison page has no POP 3 Plus or INSPIRE 2 rows. Each label here follows the product page."
+  },
+  {
+   "product": "general",
+   "label": "What the closest rival page already covers",
+   "value": "Labels the Revopoint rows and works the POP 4 example at 300 mm (0.045 mm); no Mole row",
+   "source": "https://theprinterreview.com/guides/3d-scanner-accuracy",
+   "source_title": "How Accurate Are 3D Scanners? Maker Specs and Real Error | The Printer Review",
+   "read": "2026-12-08",
+   "note": "Published 2026-11-30. It labels the 3DMakerpro Seal, Seal Lite and Fox rows 'Single-frame, lab conditions' but has no Mole. It gives the RANGE 3 Pro laser formula, but not the Pro's own VCSEL formula."
+  }
+ ],
+ "unsourced": [
+  "A maker-side label for the Mole's 0.05 mm figure: the store page gives none, and the manuals.plus Mole manual pages (B0C4Z2M346, B0FYD2GLGQ) returned a 403 bot check through r.jina.ai. A search snippet credits Creative Bloq (Paul Hatton, 2024-01-25) with 'Single-frame accuracy: Up to 0.05mm', but the article body is truncated when fetched, so it is left out.",
+  "A scan-only measured accuracy test of the Mole: Kersten et al. tested the Moose, not the Mole. Clever Creations gives no numbers. Tom's Hardware's Mole review was not opened this session; on 2026-12-06 it returned 403 through r.jina.ai, so it is left out.",
+  "Any named independent test of the RANGE 3 Pro, INSPIRE 2 or POP 4 volumetric formulas: none appears in scannerfacts' handheld tables or the Printer Review guide, and I found no other."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 20,
+  "cost_usd_list": 1.7856948000000001
+ }
+}
