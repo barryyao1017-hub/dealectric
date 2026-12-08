@@ -10394,6 +10394,23 @@ PRODUCTS = [
  "fit": 'For an iPhone 18 Pro or 17 Pro owner who wants a heavy-duty case and still uses MagSafe chargers, wallets or mounts.',
  "caveats": ['Fits only the 6.3-inch Pro pair. The base iPhone 17 and the Pro Max models need a different size.', 'This Amazon listing comes without a holster.', "OtterBox gives its drop claim as a multiple of the military standard, not in feet, so it can't be compared directly with the feet figures other makers give."]},
 
+{"slug": 'apple-watch-series-12-gps-42mm-amazon',
+ "brand": 'Apple',
+ "program": 'amazon:us',
+ "asin": 'B0HJBCX8VS',
+ "category": 'smartwatch',
+ "name": 'Apple Watch Series 12 GPS 42mm Smartwatch',
+ "model": 'Apple Watch Series 12 (GPS, 42 mm)',
+ "url": 'https://www.amazon.com/dp/B0HJBCX8VS',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Heart rate vs Polar H10 chest strap', '0.18% average gap over 7 runs (61 km); average peak difference 0.56% (Expert Reviews)'), ('Correlation with Polar H10', '1.0 indoor cycling, 0.98 running, 0.97 weightlifting (The Quantified Scientist via 9to5Mac)'), ('Battery (Apple claim)', 'up to 24 hours; up to 38 hours in Low Power Mode'), ('Sizes on Amazon', '42 mm and 46 mm, GPS or GPS + Cellular')],
+ "warranty": '1-year Apple limited warranty from the date of original retail purchase; AppleCare+ is an optional paid add-on',
+ "returns": 'Free refund or replacement until Jan 15, 2027 when sold by Amazon.com (holiday window for Apple products bought Nov 1 to Dec 31, 2026)',
+ "summary": "The current Apple Watch with the closest strap-referenced heart rate on record: in Expert Reviews' runs, no workout average was off a Polar H10 by more than 1 bpm.",
+ "fit": 'iPhone owners who train by heart-rate zones and want strap-grade readings without wearing a strap.',
+ "caveats": ['Works with an iPhone only.', 'Weightlifting correlation drops to 0.97, against 0.98 running and 1.0 cycling (The Quantified Scientist).', "In The Quantified Scientist's longer-term running data, the Series 11 did slightly better than the Series 12 (9to5Mac). The Series 11 now sells on Amazon only as Renewed.", 'Apple claims 24 hours of battery, so most people will charge it daily.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
