@@ -40,8 +40,13 @@ def current(products, best_offer, amz_price) -> dict:
     """{slug: facts} as the build shows them right now."""
     out = {}
     for p in products:
-        amazon = str(p.get("program", "")).startswith("amazon") or bool(p.get("track_only") and p.get("asin"))   # a rival shown at Amazon (Barry 12-07)
+        amazon = str(p.get("program", "")).startswith("amazon")
         price = p.get("price")
+        if p.get("track_only") and p.get("asin"):   # a rival is shown at Amazon only when Amazon is the cheapest (Barry 12-08)
+            import rivalrule
+            a = amz_price(p.get("asin"))
+            seller = None if "amazon.com/" in str(p.get("url") or "") else p.get("price")
+            amazon = bool(a and a[2] is not False and rivalrule.amazon_wins(a[0], seller))
         if amazon:
             a = amz_price(p.get("asin"))
             price = a[0] if a else None
@@ -94,9 +99,17 @@ def describe(old: dict, new: dict, today: str) -> list[str]:
                    "link; the text should say how it is bought (a subscription, a dealer quote, used) and give no store price "
                    "for it that it does not have")
     if new.get("amazon") and not old.get("amazon") and "no_store" in new:
-        out.append("where to buy: this rival is now linked at Amazon (the exact item, through our Associates tag), and the "
-                   "page shows Amazon's price; text that gives only another store's price for it, or says it is sold only "
-                   "elsewhere, is out of date")
+        out.append("where to buy: this rival is now linked at Amazon (the exact item, through our Associates tag), where it "
+                   "is the cheapest today, and the page shows Amazon's price; text that gives only another store's price for "
+                   "it, or says it is sold only elsewhere, is out of date")
+    if old.get("amazon") and not new.get("amazon") and "no_store" not in new:
+        out.append("where to buy: this product now links its brand's own store through our program (/go/ link), not Amazon "
+                   "(Barry 12-08: a brand we have a program with is never linked at Amazon); text that sends shoppers to "
+                   "Amazon for it or quotes Amazon's price as where to buy it is out of date")
+    if old.get("amazon") and not new.get("amazon") and "no_store" in new:
+        out.append("where to buy: this rival's row now links the seller's own page, which is cheaper than Amazon today (or "
+                   "Amazon no longer has it), and shows the seller's price; text that sends shoppers to Amazon for it or "
+                   "quotes Amazon's price as where to buy it is out of date")
     c0, c1 = old.get("code"), new.get("code")
     if c0 != c1 and ("code" in old or "code" in new):
         if c0 and not c1:

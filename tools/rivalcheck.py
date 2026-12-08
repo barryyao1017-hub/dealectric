@@ -8,6 +8,8 @@ Every track_only record carries one of two marks, and the build refuses one that
   "not_retail": "<date>: <how>" bought another way, with no store page to link: a subscription, a dealer or installer
                                 quote, the used market, a factory option, parts sold separately. Its rows stay, unlinked,
                                 and the page says how it is bought.
+A rival of a brand we have a program with is refused by the build (Barry 12-08: it is ours; tools/onboard.py), unless
+its record carries "program_uncredited": "<date>: <why>" (the program's store does not sell it).
 The daily store check leaves no_store and not_retail records out of its reads except once a week (agentread.due), and flags one that
 reads as buyable again.
 

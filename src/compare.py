@@ -131,7 +131,7 @@ COMPARISONS = [
    "cells": {"chem": "LiFePO4", "wh": "288", "ac": "600 W", "cycles": "3,000+", "kg": "4.3 kg", "whkg": "67", "warranty": "5 years"}},
   {"track": "ecoflow-river-3-plus-2", "brand": "EcoFlow", "model": "RIVER 3 Plus", "url": "https://us.ecoflow.com/products/ecoflow-river-3-plus-portable-power-station-flash-sale",
    "cells": {"chem": "LiFePO4", "wh": "286", "ac": "600 W", "cycles": "3,000 to 80%", "kg": "4.7 kg", "whkg": "61", "warranty": "5 years", "price": "$299"}},
-  {"track": "anker-solix-c300-dc-2", "brand": "Anker SOLIX", "model": "C300 DC", "url": "https://us.anker.com/products/c300-dc", "note": "DC only, no AC outlet; sold out on ankersolix.com",
+  {"slug": "anker-solix-c300-dc-2", "brand": "Anker SOLIX", "model": 'Anker SOLIX C300 DC', "url": "https://us.anker.com/products/c300-dc", "note": "DC only, no AC outlet; sold out on ankersolix.com",
    "cells": {"chem": "LiFePO4", "wh": "288", "ac": "none (300 W DC)", "cycles": "up to 3,000", "kg": "not published", "whkg": "—", "warranty": "3 years", "price": "$249.99"}},
   {"track": "jackery-explorer-300d", "brand": "Jackery", "model": "Explorer 300D", "url": "https://www.jackery.com/products/jackery-explorer-300d-portable-power-station", "note": "DC only (140 W USB-C); the Explorer 300 v2 (288 Wh, 300 W AC, 3.7 kg, $279) is sold out",
    "cells": {"chem": "LiFePO4", "wh": "288", "ac": "none", "cycles": "4,000+ to 70%", "kg": "2.5 kg", "whkg": "115", "warranty": "not stated", "price": "$249 (read 2026-12-07)"}},
@@ -149,7 +149,7 @@ COMPARISONS = [
    "cells": {"chem": "LiFePO4", "wh": "1,024", "ac": "1,800 W", "cycles": "4,000 to 80%+", "kg": "12.5 kg", "whkg": "82", "warranty": "5 years", "price": "$599 (read 2026-12-07)"}},
   {"track": "ecoflow-delta-3-plus-plus-400-w-portable-solar-panel", "brand": "EcoFlow", "model": "DELTA 3 Plus", "url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
    "cells": {"chem": "LiFePO4", "wh": "1,024", "ac": "1,800 W", "cycles": "4,000 to 80%+", "kg": "12.5 kg", "whkg": "82", "warranty": "5 years", "price": "$799 ($719)"}},
-  {"track": "anker-solix-c1000-gen-2-2", "brand": "Anker SOLIX", "model": "C1000 Gen 2", "url": "https://us.anker.com/products/c1000-gen2",
+  {"slug": "anker-solix-c1000-gen-2-ankersolix", "brand": "Anker SOLIX", "model": "Anker SOLIX C1000 Gen 2", "url": "https://us.anker.com/products/c1000-gen2",
    "cells": {"chem": "LiFePO4", "wh": "1,024", "ac": "2,000 W", "cycles": "4,000 to 80%", "kg": "11.3 kg", "whkg": "91", "warranty": "5 years", "price": "$699.99"}},
   {"track": "dji-power-1000", "brand": "DJI", "model": "Power 1000", "url": "https://www.dji.com/power-1000/specs", "note": "Out of stock on store.dji.com; the Power 1000 V2 is not sold in the US yet",
    "cells": {"chem": "LiFePO4", "wh": "1,024", "ac": "2,200 W", "cycles": "4,000 to 70%+", "kg": "13 kg", "whkg": "79", "warranty": "3 + 2 years", "price": "$999 ($699)"}},
@@ -165,7 +165,7 @@ COMPARISONS = [
    "cells": {"chem": "LiFePO4", "wh": "2,042", "ac": "2,200 W", "cycles": "4,000 to 70%+", "kg": "17.9 kg", "whkg": "114", "warranty": "3 + 2 years", "price": "$999 ($899)"}},
   {"slug": "bluetti-ac200l", "model": "BLUETTI AC200L",
    "cells": {"chem": "LiFePO4", "wh": "2,048 (expandable to 8,192)", "ac": "2,400 W", "cycles": "3,000+ to 80%", "kg": "28.3 kg", "whkg": "72", "warranty": "5 years"}},
-  {"track": "anker-solix-c2000-gen-2-2", "brand": "Anker SOLIX", "model": "C2000 Gen 2", "url": "https://us.anker.com/products/c2000-gen2",
+  {"slug": "anker-solix-c2000-gen-2", "brand": "Anker SOLIX", "model": "Anker SOLIX C2000 Gen 2", "url": "https://us.anker.com/products/c2000-gen2",
    "cells": {"chem": "LiFePO4", "wh": "2,048", "ac": "2,400 W", "cycles": "4,000 to 80%", "kg": "18.9 kg", "whkg": "108", "warranty": "5 years", "price": "$1,199.99 (read 2026-12-03; ships Mar 22, 2027)"}},
   {"slug": "bluetti-elite-200-v2", "model": "BLUETTI Elite 200 V2",
    "cells": {"chem": "LiFePO4", "wh": "2,074", "ac": "2,600 W", "cycles": "6,000+ to 80%", "kg": "24.2 kg", "whkg": "86", "warranty": "5 years"}},
@@ -190,7 +190,7 @@ COMPARISONS = [
   ("DJI Power 1000 specifications", "https://www.dji.com/power-1000/specs"),
  ],
  "published": "2026-10-23", "checked": "2026-10-23",
- "products": ['allpowers-p1800-1024wh', 'allpowers-r4000-3456wh', 'allpowers-r600-299wh', 'allpowers-s2000-pro-1451wh', 'anker-solix-c1000-gen-2-2', 'anker-solix-c2000-gen-2', 'anker-solix-c2000-gen-2-2', 'anker-solix-c300-dc', 'anker-solix-c300-dc-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bluetti-elite-300', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'goal-zero-yeti-1000x', 'goal-zero-yeti-1500x', 'goal-zero-yeti-pro-4000', 'jackery-explorer-1000-original', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-explorer-300d', 'tenergy-t320-300wh-power-station', 'dji-power-1000-v2', 'anker-solix-c300-station-only-panel-sold-separately']},
+ "products": ['allpowers-p1800-1024wh', 'allpowers-r4000-3456wh', 'allpowers-r600-299wh', 'allpowers-s2000-pro-1451wh', 'anker-solix-c2000-gen-2', 'anker-solix-c300-dc', 'anker-solix-c300-dc-2', 'bluetti-ac180', 'bluetti-ac200l', 'bluetti-elite-200-v2', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bluetti-elite-300', 'dji-power-1000', 'dji-power-1000-v2-2', 'ecoflow-delta-3', 'ecoflow-delta-3-plus-plus-400-w-portable-solar-panel', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'goal-zero-yeti-1000x', 'goal-zero-yeti-1500x', 'goal-zero-yeti-pro-4000', 'jackery-explorer-1000-original', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-explorer-2000-v2', 'jackery-explorer-2000-v2-2', 'jackery-explorer-300d', 'tenergy-t320-300wh-power-station', 'dji-power-1000-v2', 'anker-solix-c300-station-only-panel-sold-separately', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- Q21: solar watts to recharge 1,000 Wh ----------------
 # Agent queries seen: "how many watts solar panel to recharge 1000Wh portable power station solar charging losses peak sun
@@ -246,7 +246,7 @@ COMPARISONS = [
   ("Panel pages: EcoFlow 400W, NextGen 220W Bifacial and 160W; Jackery SolarSaga 200W and 100 Prime; Anker SOLIX PS200 and PS400 Bifacial; BLUETTI 350W and SP200L; Goal Zero Nomad 200 and Boulder 200; Renogy 200W suitcase; DJI Zignes 100W (US stores, 2026-10-23; the Anker SOLIX PS200 and PS400 Bifacial pages were 404s on 2026-12-07)", "https://us.ecoflow.com/products/400w-portable-solar-panel"),
  ],
  "published": "2026-10-23", "checked": "2026-10-23",
- "products": ['allpowers-p1800-1024wh', 'allpowers-r600-299wh', 'allpowers-sp037-400w-solar-panel', 'anker-solix-c1000-gen-2-2', 'anker-solix-ps200-bifacial', 'anker-solix-ps400-bifacial', 'bluetti-350w-solar-panel', 'bluetti-ac180', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bluetti-sp200l-200-w', 'dji-power-1000', 'dji-zignes-100w', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-nextgen-160w', 'ecoflow-nextgen-220w-bifacial', 'goal-zero-boulder-200-briefcase', 'goal-zero-nomad-200', 'goal-zero-yeti-1000x', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-solarsaga-100-prime', 'jackery-solarsaga-200w-bifacial', 'renogy-200-w-12-v-n-type-suitcase-kit', 'tenergy-t320-300wh-power-station', 'anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-ankersolix']},
+ "products": ['allpowers-p1800-1024wh', 'allpowers-r600-299wh', 'allpowers-sp037-400w-solar-panel', 'anker-solix-ps200-bifacial', 'anker-solix-ps400-bifacial', 'bluetti-350w-solar-panel', 'bluetti-ac180', 'bluetti-elite-30-v2', 'bluetti-elite-30-v2-amazon', 'bluetti-sp200l-200-w', 'dji-power-1000', 'dji-zignes-100w', 'ecoflow-400w-portable', 'ecoflow-delta-3', 'ecoflow-nextgen-160w', 'ecoflow-nextgen-220w-bifacial', 'goal-zero-boulder-200-briefcase', 'goal-zero-nomad-200', 'goal-zero-yeti-1000x', 'jackery-explorer-1000-v2', 'jackery-explorer-1000-v2-2', 'jackery-solarsaga-100-prime', 'jackery-solarsaga-200w-bifacial', 'renogy-200-w-12-v-n-type-suitcase-kit', 'tenergy-t320-300wh-power-station', 'anker-solix-c1000-gen-2', 'anker-solix-c1000-gen-2-ankersolix']},
 
 # ---------------- Q12 (Q04, Q05, Q09): Qi2 vs Qi2.2 vs MagSafe ----------------
 # DLC-24 topic 3. Shopper questions: "What's the difference between Qi2, Qi2.2 and MagSafe?" (Q12), "Which power banks

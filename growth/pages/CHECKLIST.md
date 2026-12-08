@@ -13,7 +13,32 @@ items marked **(build)**; the rest are rules the daily store check, its audit an
       store check reads it daily; it gets no page, /go/ link or buy line. A brand we do have a program with gets a full
       record (`tools/gappage.py` validates one).
       The rival record's `url` must be a page where that exact product can be bought (a buy box with a price: the maker's US store first, else a major retailer), never a spec page, help article, dealer locator or 404. Confirm it with `python3.12 tools/rivalcheck.py check <slug>` (stamps `buy_ok`), or, when nowhere sells it new in the US, `rivalcheck.py nostore <slug> --why "..."`, or, when it is bought another way with no store page (a subscription, a dealer quote, used, a factory option, separate parts), `rivalcheck.py notretail <slug> --why "<how it is bought>"`. **(build: refuses a rival record with none of `buy_ok`, `no_store`, `not_retail`; Barry 12-07.)**
-- [ ] Rival products (Barry 12-07; a rival is a product we have no affiliate program for), in this order: (a) if Amazon US sells the exact same item (variant, pack, kit), the row links it through our Associates tag: give the rival record the listing's `"asin"` after checking it is the same item, and only when Amazon prices it today at no more than 15% above the seller's own price (and not under half of it): a third-party markup keeps the seller's link (`tools/rivalamazon.py apply` enforces this); the build makes the row's `https://www.amazon.com/dp/<ASIN>?tag=dealectric-20` link and shows Amazon's dated price, and the site footer carries the Amazon Associates line; (b) otherwise the row links the seller's own US product page with a plain link (no /go/, no sponsored tag: we earn nothing) and shows its price and read date: the record's `url`, confirmed with `tools/rivalcheck.py check`; (c) a product nobody sells new in the US (a `no_store` record) is not listed at all: no table row, no pick, no mention; the build drops such rows. A rival bought another way, with no store page to link (a `not_retail` record: a subscription, a dealer or installer quote, the used market, a factory option, parts sold separately), keeps its row without a link, and the text says how it is bought; it may still be the pick.
+- [ ] **Check `src/links.json` for the brand before treating a product as a rival** (Barry 12-08). A brand we have a
+      (live) program with gets a record of ours under that program and our `/go/` link, never a rival record and never
+      Amazon, even when Amazon is cheaper: `python3.12 tools/onboard.py BRAND --program P` turns the brand's rival
+      records into ours, and a new product gets a record under the program (the page flow's links step makes one for a
+      row on the program's store). The one exception is a product the store our program credits does not sell (a
+      reseller-only item, or one only Amazon carries): its record or row says so in `"program_uncredited": "<date>:
+      <why>"`, and it is then shown as a rival is. An Amazon record of a program brand is allowed only as the
+      ships-now alternative of a sold-out record of ours (its `alt`). (12-08: the page flow gave Creality's Otter Lite
+      and RaptorX Amazon links although Creality is our CJ program.) **(build: refuses a rival record, an Amazon
+      record or a row with no record of a brand we have a program with, unless it carries `program_uncredited`;
+      `src/rivalrule.py`)**
+- [ ] Rival products (a product of a brand we have no program with; Barry 12-07, cheapest-wins 12-08), in this order:
+      (a) **the cheapest wins**: if Amazon US sells the exact same item (variant, pack, kit), give the rival record the
+      listing's `"asin"` after checking it is the same item (`tools/rivalamazon.py`); the row then links Amazon through
+      our Associates tag whenever Amazon's price today is below the seller's, the same, or within a small margin above
+      it (3% of the seller's price, at most $5; never under half of it, a used or wrong unit), and the seller's page
+      otherwise. The build decides this at every build from both prices (`src/rivalrule.py`, the one place the margin
+      lives), shows the dated price of the store it links, and the footer carries the Amazon Associates line;
+      (b) otherwise the row links the seller's own US product page with a plain link (no /go/, no sponsored tag: we
+      earn nothing) and shows its price and read date: the record's `url`, confirmed with `tools/rivalcheck.py check`;
+      (c) a product nobody sells new in the US (a `no_store` record) is not listed at all: no table row, no pick, no
+      mention; the build drops such rows. A rival bought another way, with no store page to link (a `not_retail`
+      record: a subscription, a dealer or installer quote, the used market, a factory option, parts sold separately),
+      keeps its row without a link, and the text says how it is bought; it may still be the pick. Write prose about
+      where to buy a rival without fixing the store ("$X at <seller>, $Y on Amazon, read <date>"): the linked store
+      can change as prices move.
 - [ ] No second record for a product we already list: search `src/products.py` for the brand and model first; the same
       store page means the same record. A second *listing* (Amazon vs the brand's store) may have its own record.
 - [ ] Product facts change only through `tools/setfact.py`, never by hand.

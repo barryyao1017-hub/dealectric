@@ -71,13 +71,19 @@ PRICE_RULES = """## Prices on this page (read {today})
   {{price:<slug>}} (store price) or {{after:<slug>}} (price through our link) instead of a dollar figure.
 - A partner store's product with no record yet may be added as a record only when it belongs in this page's table on the
   question's own terms; give the store's exact product URL, the variant, the price and the date read.
-- Rival rows (a product we have no program for; Barry 12-07), in this order: (1) its amazon.com listing when Amazon sells
-  the exact item (model, variant, size, pack, kit) at no more than 15% above the maker's own US price: the links step
-  adds our tagged link; (2) else the maker's or seller's own US store page, with its price read TODAY and the date;
-  (3) a product bought another way (a subscription, a dealer or installer quote, used, a factory option, parts sold
-  separately) keeps its row with no link, and the text says how it is bought; (4) a product nobody sells new in the US
-  (discontinued, foreign-market only) is left off the page: no row, no pick. Match the exact model and variant, and
-  read the page for pre-order, dispatch-date and sold-out notices before quoting a price.
+- A product of a brand we have a program with (the brands listed below; Barry 12-08) is never a rival row and never
+  an Amazon row, even when Amazon is cheaper: it is one of ours. Use its record's slug when it has one; else add it as a
+  record under that program (the partner-store rule above), from that program's store page.
+- Rival rows (a product of a brand we have no program with; Barry 12-07, cheapest-wins 12-08), in this order: (1) the
+  cheapest wins: give the row its amazon.com listing when Amazon sells the exact item (model, variant, size, pack, kit)
+  and also give the maker's or seller's own US store page with its price read TODAY; the links step links Amazon only
+  when Amazon is the cheaper of the two today, the same or within a small margin, and the build re-decides daily, so
+  write prose that gives both prices with the date rather than one store as the place to buy; (2) with no Amazon
+  listing, the maker's or seller's own US store page, with its price read TODAY and the date; (3) a product bought
+  another way (a subscription, a dealer or installer quote, used, a factory option, parts sold separately) keeps its
+  row with no link, and the text says how it is bought; (4) a product nobody sells new in the US (discontinued,
+  foreign-market only) is left off the page: no row, no pick. Match the exact model and variant, and read the page for
+  pre-order, dispatch-date and sold-out notices before quoting a price.
 - A product known only from its own listing does not win on that listing alone: prefer products a named reviewer tested,
   and say which figures are the maker's claims.
 - Never write "lowest price" or "cheapest anywhere": name only the sellers you read.
@@ -183,6 +189,21 @@ def register(run: str) -> list[str]:
     return folders
 
 
+def program_brands_line() -> str:
+    """Barry 12-08: every brand we have a live program with, so a writer never treats one as a rival or an Amazon row."""
+    sys.path.insert(0, str(ROOT / "src"))
+    import products as P
+    import rivalrule as RR
+    names: dict[str, str] = {}
+    for p in P.ALL_PRODUCTS:
+        k = RR.norm_brand(p.get("brand"))
+        if k:
+            names.setdefault(k, p["brand"])
+    pb = RR.program_brands(P.ALL_PRODUCTS)
+    return ("## Brands we have a program with (never a rival row, never an Amazon row: our record and link)\n"
+            + ", ".join(sorted((names.get(k, k) for k in pb), key=str.lower)))
+
+
 def _patch() -> None:
     orig = A._ours_list
     current = threading.local()   # research builds prompts for several folders at once
@@ -192,7 +213,7 @@ def _patch() -> None:
         if not cid:
             return orig()
         return (orig() + f"\n\n## {C.clusters()[cid]['name'].capitalize()} we link (slug | name | program | store price | link price | specs), "
-                f"read {A.today()}\n" + C.ours_table(cid))
+                f"read {A.today()}\n" + C.ours_table(cid) + "\n\n" + program_brands_line())
     A._ours_list = ours_list
     orig_angle = A.angle_prompt
 

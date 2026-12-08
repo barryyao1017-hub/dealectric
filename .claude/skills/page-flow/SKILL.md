@@ -26,12 +26,18 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **No page cap** (Barry 11-29): a run builds every queued line, best score first, in batches of six that are each
   published before the next starts. It stops by itself when the queue is empty, research is out of usage, ChatGPT gives
   no full-model answer for a batch, `--until` passes or a push fails; unfinished lines go back to the queue.
-- **Rival products** (a product we have no affiliate program for; Barry 12-07, confirmed 12-08). Every page
+- **Rival products** (a product of a brand we have no program with; Barry 12-07, cheapest-wins 12-08; details in `growth/pages/CHECKLIST.md`). Every page
   builder follows these, in this order:
-  1. **Amazon first, at a fair price.** If Amazon US sells the exact same item (model, variant, size, pack, kit; a
-     colour variant counts), the row links it through our Associates tag: the rival record (or row) carries the
-     listing's `"asin"`, confirmed as the same item by a same-item check, and the build writes
-     `https://www.amazon.com/dp/<ASIN>?tag=dealectric-20` and Amazon's dated price. Link Amazon only when it prices the item today at no more than 15% above the seller's own price and not under half of it (that means used, wrong or a bad listing); a third-party markup above that keeps the seller's link instead (`tools/rivalamazon.py apply` enforces this).
+  0. **Check `src/links.json` for the brand before treating a product as a rival** (Barry 12-08). A brand we
+     have a program with is never a rival: its product gets a record of ours under the program and our `/go/` link,
+     never Amazon, even when Amazon is cheaper (`tools/onboard.py BRAND --program P` makes its rival records ours).
+     Only a product the program's store does not sell carries `"program_uncredited": "<date>: <why>"` and is
+     shown as a rival. (12-08: Creality's Otter Lite and RaptorX got Amazon links though Creality is our CJ program.)
+  1. **The cheapest wins.** If Amazon US sells the exact same item (model, variant, size, pack, kit; a colour
+     variant counts), the rival record (or row) carries the listing's `"asin"`, confirmed by a same-item check
+     (`tools/rivalamazon.py`). The row links Amazon through our Associates tag when Amazon's price today is below the
+     seller's, the same, or within a small margin above it (3%, at most $5; never under half: used or wrong), and
+     the seller's page otherwise. The build re-decides this every day from both prices (`src/rivalrule.py`).
   2. **Else the seller's own US page**, a plain link (no `/go/`, no sponsored tag: we earn nothing) with its price and
      the date read: the record's `url`, confirmed buyable with `tools/rivalcheck.py check <slug>` (stamps `buy_ok`).
   3. **Bought another way** (`rivalcheck.py notretail <slug> --why "<how it is bought>"`): a subscription, a dealer or
@@ -41,9 +47,12 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
      gone from every store): left off the page entirely, no row, no pick, no mention. A new page never adds one; the
      build drops such rows on existing pages and the page step rewrites the text around them. It comes back if the
      weekly read finds it on sale again.
-  The build refuses a rival record with none of `buy_ok`, `not_retail`, `no_store`.
+  The build refuses a rival record with none of `buy_ok`, `not_retail`, `no_store`, and a rival record, Amazon record or
+  record-less row of a brand we have a program with (unless `program_uncredited`).
   In the page flow the writers get these in `tools/pageflow/driver.py` PRICE_RULES, and the links step
-  (`growth/focus/open-pages/openpage.py links`) finds and same-item-checks each rival row's Amazon listing.
+  (`growth/focus/open-pages/openpage.py links`) first makes a record of ours for any row of a program brand on the
+  program's store (never an Amazon link), then finds and same-item-checks each rival row's Amazon listing and keeps it
+  only when Amazon is the cheapest.
 - **Publishing** needs `--publish` or `growth/pageflow/AUTOPUBLISH`; without it a run leaves drafts only.
 - **Scheduled** as its own Claude task `dealectric-page-flow` (nightly 23:00, `--publish --model opus --until 04:15`),
   kept apart from the cart sweep and the daily update. Barry improves this workflow himself: don't change gates, scores,

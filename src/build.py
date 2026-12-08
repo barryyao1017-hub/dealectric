@@ -1281,7 +1281,19 @@ if _badtrack:
 # a subscription, a dealer or installer quote, the used market, a factory option, parts sold separately) keeps its row,
 # unlinked, and the page says how it is bought: dropping those would gut pages built around them (the golf-cart page's
 # Club Car, the cassette page's vintage decks, the iCloud page's iCloud).
+# Barry 12-08 (src/rivalrule.py): the cheapest wins. A rival's "asin" says only that Amazon sells the same item; the row
+# links Amazon when Amazon's price today (src/amazon_prices.json, refreshed daily) is at or under the seller's, or within
+# the small margin above it, and the seller's page otherwise, so the choice follows both prices every day.
+import rivalrule as RR  # noqa: E402
 RIVAL_DROPPED: dict[str, list[str]] = {}
+RIVAL_SELLER: list[str] = []   # rows of rivals Amazon sells, linked at the seller because Amazon is dearer today
+
+
+def _row_usd(r):
+    m = re.search(r"\$\s?(\d[\d,]*(?:\.\d+)?)", str((r.get("cells") or {}).get("price") or ""))
+    return float(m.group(1).replace(",", "")) if m else None
+
+
 for _g in GAP_PAGES + COMPARISONS:
     if not _g.get("rows"):
         continue
@@ -1296,8 +1308,45 @@ for _g in GAP_PAGES + COMPARISONS:
                 _r["asin"] = _rec["asin"]
             if _rec.get("buy_ok") and _rec.get("url") and "amazon.com/" not in _rec["url"]:
                 _r["url"] = _rec["url"]
+        if _r.get("asin") and not _r.get("slug"):
+            _a = amz_price(_r["asin"])
+            _seller = (_rec or {}).get("price") if _rec is not None and "amazon.com/" not in str(_rec.get("url") or "") else None
+            _seller = _seller or (_row_usd(_r) if "amazon.com/" not in str(_r.get("url") or "") else None)
+            if not (_a and _a[2] is not False and RR.amazon_wins(_a[0], _seller)):
+                RIVAL_SELLER.append(f'{_g["slug"]}: {_r.get("track") or _r.get("model")}')
+                _r.pop("asin")
         _keep.append(_r)
     _g["rows"] = _keep
+
+# Barry 12-08: a brand we have a program with is never a rival and never an Amazon row: its products get a record of
+# ours (tools/onboard.py BRAND --program P turns its rival records into ours) and the /go/ link, even when Amazon is
+# cheaper. The exception is a product the store our program credits does not sell (a reseller-only item, or one only
+# Amazon carries): its record says so in "program_uncredited": "<date>: <why>", and then it is shown as a rival is.
+PROGRAM_BRANDS = RR.program_brands(ALL_PRODUCTS, LINKS)
+_ALT_TARGETS = {(p.get("alt") or {}).get("slug") for p in PRODUCTS}
+_progerr = []
+for _p in TRACKED:
+    _pb = PROGRAM_BRANDS.get(RR.norm_brand(_p.get("brand")))
+    if _pb and not _p.get("program_uncredited") and not _p.get("no_store") and _p["slug"] not in RETIRED:
+        _progerr.append(f'rival record {_p["slug"]} ({_p.get("brand")}: {", ".join(_pb)})')
+for _p in PRODUCTS:
+    _pb = PROGRAM_BRANDS.get(RR.norm_brand(_p.get("brand")))
+    if (_pb and str(_p.get("program") or "").startswith("amazon:") and not _p.get("program_uncredited")
+            and _p["slug"] not in _ALT_TARGETS):   # an Amazon record that stands in for a sold-out one of ours is its alt
+        _progerr.append(f'Amazon record {_p["slug"]} ({_p.get("brand")}: {", ".join(_pb)})')
+for _g in GAP_PAGES + COMPARISONS:
+    for _r in _g.get("rows") or []:
+        if not _r.get("slug") and not _r.get("track") and not _r.get("kit") and not _r.get("program_uncredited"):
+            _pb = PROGRAM_BRANDS.get(RR.norm_brand(_r.get("brand")))
+            if _pb:
+                _progerr.append(f'{_g["slug"]}: row "{_r.get("brand")} {_r.get("model")}" has no record ({", ".join(_pb)})')
+if _progerr:
+    raise SystemExit(f"products of brands we have a program with, shown as rivals or at Amazon ({len(_progerr)}): "
+                     + "; ".join(_progerr[:25]) + ("…" if len(_progerr) > 25 else "")
+                     + "\nMake them ours: python3.12 tools/onboard.py BRAND --program P (its rival records on the store the "
+                     "program credits), or give the product a record of ours under the program; a row with no record gets "
+                     "one (tools/trackbackfill.py --apply, then onboard). Only if that store does not sell it, add "
+                     "\"program_uncredited\": \"<date>: <why>\" to its record.")
 _nobuy = sorted(s for s, p in TRACK_BY_SLUG.items() if not p.get("buy_ok") and not p.get("no_store") and not p.get("not_retail"))
 if _nobuy:
     raise SystemExit(f"rival records with no confirmed buy page ({len(_nobuy)}): " + ", ".join(_nobuy[:30])

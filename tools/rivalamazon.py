@@ -8,9 +8,11 @@ Associates tag when Amazon sells it. This checks candidate listings and writes t
                                                                     # same item (model, size, pack, kit contents) or not
     python3.12 tools/rivalamazon.py apply OUT.json                   # "asin" on every record judged the same item
 
-CANDIDATES.json: [{"slug", "asin"}] (from a search, never trusted alone). apply links only a listing Amazon prices now,
-at no more than 15% over the seller's own price (and not under half of it). Writes src/products.py: run apply under the
-repo lock. Stops on Amazon's bot check and never clicks it.
+CANDIDATES.json: [{"slug", "asin"}] (from a search, never trusted alone). apply writes the asin of every listing judged
+the same item; it says only that Amazon sells it. Which store the row links is decided at every build from both prices
+(src/rivalrule.py, Barry 12-08: the cheapest wins, Amazon within a small margin). A brand we have a program with is
+never a rival and gets no asin here. Writes src/products.py: run apply under the repo lock. Stops on Amazon's bot check
+and never clicks it.
 """
 from __future__ import annotations
 
@@ -117,24 +119,30 @@ def _money(x):
 def cmd_apply(argv) -> int:
     data = json.loads(Path(argv[0]).read_text())
     rv = RC.rivals()
+    sys.path.insert(0, str(ROOT / "src"))
+    import products as P
+    import rivalrule as RR
+    progb = RR.program_brands(P.ALL_PRODUCTS)
     best: dict[str, dict] = {}
-    skipped = []
+    skipped, dearer = [], []
     for v in data.values():
-        if v.get("same") == "yes" and v["slug"] in rv and not rv[v["slug"]].get("no_store"):
-            # Amazon must sell it now (a price), at a fair price: a third-party markup over 15% above the seller's own
-            # price (or a price under half of it: a used or wrong unit) keeps the seller's link instead.
-            amz, own = _money(v.get("price")), rv[v["slug"]].get("price")
-            if amz is None or (own and not 0.5 <= amz / float(own) <= 1.15):
-                skipped.append(f"{v['slug']}: Amazon {v.get('price') or 'no price'} vs seller {own}")
-                continue
-            asin = v.get("landed") or v["asin"]
-            if v["slug"] not in best or (v.get("price") and not best[v["slug"]].get("price")):
-                best[v["slug"]] = {**v, "asin": asin}
+        r = rv.get(v["slug"])
+        if v.get("same") != "yes" or not r or r.get("no_store"):
+            continue
+        if RR.norm_brand(r.get("brand")) in progb and not r.get("program_uncredited"):
+            skipped.append(f"{v['slug']}: {r.get('brand')} is a brand we have a program with (our record and /go/ link)")
+            continue
+        asin = v.get("landed") or v["asin"]
+        if v["slug"] not in best or (v.get("price") and not best[v["slug"]].get("price")):
+            best[v["slug"]] = {**v, "asin": asin}
     for s, v in sorted(best.items()):
         RC.write(s, asin=v["asin"])
-    print(f"asin written on {len(best)} rival records; {len(skipped)} same-item listings kept off (no price, or price out of "
-          f"line with the seller's)", flush=True)
-    for x in skipped:
+        amz, own = _money(v.get("price")), rv[s].get("price")
+        if not RR.amazon_wins(amz, own):
+            dearer.append(f"{s}: Amazon {v.get('price') or 'no price'} vs seller {own}")
+    print(f"asin written on {len(best)} rival records; {len(dearer)} of them link the seller while Amazon is dearer "
+          f"(the build re-decides daily); {len(skipped)} not written", flush=True)
+    for x in skipped + dearer:
         print("  " + x)
     return 0
 

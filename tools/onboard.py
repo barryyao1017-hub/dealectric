@@ -115,7 +115,8 @@ def main(argv: list[str]) -> int:
     store = host(e["home"])
     import products as P
     mine = [p for p in P.TRACKED if p["brand"].lower() == brand.lower()]
-    take = [p for p in mine if host(p.get("url")) == store or host(p.get("url")).endswith("." + store) or store.endswith("." + host(p.get("url")))]
+    import rivalrule as RR   # the store's host, a subdomain, or a host our records under the program already use (12-08)
+    take = [p for p in mine if RR.on_credited_store(p.get("url"), program, None, P.ALL_PRODUCTS) and not p.get("no_store")]
     leave = [p for p in mine if p not in take]
     print(f"{brand}: {len(mine)} rival records; {len(take)} on {store} become ours under {program}; {len(leave)} stay tracked"
           + (": " + ", ".join(f"{p['slug']} ({host(p.get('url')) or 'no url'})" for p in leave) if leave else ""))

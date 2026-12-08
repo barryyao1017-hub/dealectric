@@ -242,11 +242,14 @@ def _usd(x) -> float | None:
 
 
 def fair_price(rows: list, hits: list) -> None:
-    """Barry 12-07/08: a rival row links Amazon only when Amazon prices the item today at no more than 15% above the
-    seller's own price (the row's price cell) and not under half of it; otherwise the row keeps the seller's link."""
+    """Barry 12-08 (src/rivalrule.py): a rival row links Amazon only when Amazon is the cheapest today: at or under the
+    seller's own price (the row's price cell), or within the small margin above it, and not under half of it; otherwise
+    the row keeps the seller's link. The build re-decides this every day from both prices."""
     sys.path.insert(0, str(ROOT / "tools"))
+    sys.path.insert(0, str(ROOT / "src"))
     import amzprice as AP
     import codesweep as CS
+    import rivalrule as RR
     import time
     if not hits:
         return
@@ -265,16 +268,58 @@ def fair_price(rows: list, hits: list) -> None:
                 if row.get("asin") != f["asin"] or row.get("slug"):
                     continue
                 own = _usd((row.get("cells") or {}).get("price")) or _usd(row.get("price"))
-                ok = amz is not None and (own is None or 0.5 <= amz / own <= 1.15)
+                ok = RR.amazon_wins(amz, own)
                 f["amazon_price"], f["seller_price"] = amz, own
                 if not ok:
                     row.pop("asin")
-                    f["price_check"] = f.get("price_check") or f"Amazon {amz} vs seller {own}: seller's link kept"
+                    f["price_check"] = f.get("price_check") or f"Amazon {amz} vs seller {own}: the seller is cheaper, its link kept"
                     f["rejected"], f["asin"] = f["asin"], None
             if not blocked:
                 time.sleep(AP.PAUSE_S)
     finally:
         tab.close()
+
+
+def program_rows(draft: dict, known: set) -> list:
+    """Barry 12-08: a row of a brand we have a program with is never a rival and never gets an Amazon link. A row on the
+    store the program credits becomes a record of ours (minimal, as tools/onboard.py makes them; the store check reads it
+    next morning) and shows our /go/ link; a row citing another store stays unlinked, flagged for a record by hand."""
+    sys.path.insert(0, str(ROOT / "src"))
+    import products as P
+    import rivalrule as RR
+    progb = RR.program_brands(list(P.ALL_PRODUCTS) + list(draft.get("products") or []))
+    today = dt.date.today().isoformat()
+    out = []
+    for r in draft["page"]["rows"]:
+        if r.get("slug") or not r.get("brand"):
+            continue
+        progs = progb.get(RR.norm_brand(r["brand"]))
+        if not progs:
+            continue
+        r.pop("asin", None)
+        prog = next((p for p in progs if RR.on_credited_store(r.get("url"), p)), None)
+        if not prog:
+            r["program_uncredited"] = f"{today}: the page cites {RR.host(r.get('url')) or 'no store'}, not the store {', '.join(progs)} credits"
+            out.append({"row": f"{r['brand']} {r.get('model')}", "programs": progs, "made": None,
+                        "todo": "find it on the program's store and give it a record of ours, or confirm that store does not sell it"})
+            continue
+        slug = re.sub(r"[^a-z0-9]+", "-", f"{r['brand']} {r.get('model') or ''}".lower()).strip("-")
+        while slug in known:
+            slug += "-2"
+        bys = {p["slug"]: p for p in list(P.ALL_PRODUCTS) + list(draft.get("products") or [])}
+        cat = next((bys[x["slug"]].get("category") for x in draft["page"]["rows"] if x.get("slug") in bys and bys[x["slug"]].get("category")), "")
+        price = _usd((r.get("cells") or {}).get("price"))
+        rec = {"slug": slug, "brand": r["brand"], "program": prog, "category": cat, "name": f"{r['brand']} {r.get('model') or ''}".strip(),
+               "model": r.get("model") or "", "url": r["url"], "price": price, "specs": [("Specs", "see the maker's page")],
+               "warranty": "See the maker's warranty page", "returns": "See the store's return policy",
+               "summary": f"{r['brand']} {r.get('model') or ''}".strip(), "fit": "", "caveats": [], "verified": today}
+        draft.setdefault("products", []).append(rec)
+        known.add(slug)
+        for k in ("url", "brand", "program_uncredited"):
+            r.pop(k, None)
+        r["slug"] = slug
+        out.append({"row": rec["name"], "programs": progs, "made": slug})
+    return out
 
 
 def links(folder: str) -> dict:
@@ -290,9 +335,10 @@ def links(folder: str) -> dict:
         return {"folder": folder, "status": "no draft"}
     C.sanitize(draft)
     C.fill_policy(draft)
-    known = {p["slug"] for p in P.PRODUCTS} | {p["slug"] for p in draft.get("products") or []}
+    known = {p["slug"] for p in P.ALL_PRODUCTS} | {p["slug"] for p in draft.get("products") or []}
+    draft["program_rows"] = program_rows(draft, known)   # before the Amazon search: these never get an Amazon link
     rows = draft["page"]["rows"]
-    todo = [r for r in rows if not r.get("slug") and not r.get("asin") and r.get("brand") and not re.search(r"used|refurb", str(r.get("model")), re.I)]
+    todo = [r for r in rows if not r.get("slug") and not r.get("asin") and r.get("brand") and not r.get("program_uncredited") and not re.search(r"used|refurb", str(r.get("model")), re.I)]
     found = []
     if todo:
         tab = ui.Tab("about:blank")
