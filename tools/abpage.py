@@ -624,12 +624,13 @@ def apply(slug: str, local: bool) -> dict:
             j = g.rstrip().rfind("]")
             gp.write_text(g[:j] + text + "\n" + g[j:])
         import subprocess as _sp   # typed text, not tokens (DLC-429 step 3): a fresh process sees the entry just written
-        _sp.run([sys.executable, "tools/detokenize.py", slug], cwd=ROOT, check=True)
+        page = draft["slug"]   # the page's slug, not the research folder's name (page flow folders are pf-<cluster>-<line>; DLC-439)
+        _sp.run([sys.executable, "tools/detokenize.py", page], cwd=ROOT, check=True)
         import pagelist   # the page's products list, which the build requires (DLC-429); a rebuild keeps the old list's slugs
         old_list = (old or {}).get("products") if isinstance(old, dict) else None
         if old_list:
-            pagelist.write_lists({slug: list(old_list)})
-        pagelist.fill([slug])
+            pagelist.write_lists({page: list(old_list)})
+        pagelist.fill([page])
         gappage.end_edit()   # restore() puts back only what this run wrote (DLC-267)
         if draft.get("products"):
             sh("python3.12", "tools/images.py", *[p["slug"] for p in draft["products"]])
