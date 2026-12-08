@@ -10326,6 +10326,23 @@ PRODUCTS = [
  "fit": 'Home outage backup where the inverter stays on for days, waiting for a fridge or sump pump to cycle.',
  "caveats": ["On 2026-12-08 Jackery listed the station alone as sold out, and Amazon's station-only listing (B0FFSLG3WZ) showed no featured offer. This kit with the 500X panel was the new unit on sale, shipped and sold by Jackery Inc., with delivery quoted for January 28 to February 1.", 'The battery is not expandable, so 3,072 Wh is the most it will ever hold.', 'The Solar Lab published no AC efficiency figure for this model.']},
 
+{"slug": 'nuphy-air100-v3-amazon',
+ "brand": 'NuPhy',
+ "program": 'amazon:us',
+ "asin": 'B0GWD1VT82',
+ "category": 'keyboard',
+ "name": 'NuPhy Air100 V3 Low Profile Wireless Mechanical Keyboard with Knob, 100% (99 keys), 4,000 mAh',
+ "model": 'Air100 V3',
+ "url": 'https://www.amazon.com/dp/B0GWD1VT82',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Battery', '4,000 mAh (Amazon listing; HLPlanet)'), ('Rated battery life', 'Up to 1,000 h with RGB off, 24–73 h with RGB on (HLPlanet)'), ('Layout', 'ANSI 100%, 99 keys with number pad'), ('Connections', '2.4 GHz and cable at 1,000 Hz, Bluetooth at 125 Hz'), ('Size and weight', '380.6 × 133.6 × 13.2 mm, 950 g'), ('Measured latency', '3.5 ms (HLPlanet, OSLTT)')],
+ "warranty": '1-year warranty (NuPhy store page)',
+ "returns": "Amazon listing: sold by NuPhy-Store, ships from Amazon; Amazon's return terms apply",
+ "summary": 'A full-size low-profile board with a number pad and a 4,000 mAh battery. HLPlanet lists it at up to 1,000 hours with RGB off, the longest rating of the number-pad low-profile boards we read.',
+ "fit": 'For people who type with the backlight off and want to charge every few months, not every few weeks.',
+ "caveats": ['With RGB on, the rating falls to 24–73 hours (HLPlanet), about 3 to 9 workdays.', '99 keys against 108 on a traditional full-size board, so the clusters sit closer together.', 'Bluetooth polls at 125 Hz. Use the 2.4 GHz dongle or the cable for 1,000 Hz.', 'Amazon showed a lower price for Prime members than for everyone else on 2026-12-08.', 'At 950 g it is heavier than the Keychron K5 Ultra 8K (720 g).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
