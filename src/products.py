@@ -10343,6 +10343,23 @@ PRODUCTS = [
  "fit": 'For people who type with the backlight off and want to charge every few months, not every few weeks.',
  "caveats": ['With RGB on, the rating falls to 24–73 hours (HLPlanet), about 3 to 9 workdays.', '99 keys against 108 on a traditional full-size board, so the clusters sit closer together.', 'Bluetooth polls at 125 Hz. Use the 2.4 GHz dongle or the cable for 1,000 Hz.', 'Amazon showed a lower price for Prime members than for everyone else on 2026-12-08.', 'At 950 g it is heavier than the Keychron K5 Ultra 8K (720 g).']},
 
+{"slug": 'atk-rs6-ultra-hall-effect-keyboard-amazon',
+ "brand": 'ATK',
+ "program": 'amazon:us',
+ "asin": 'B0FH6V7JLL',
+ "category": 'keyboard',
+ "name": 'ATK RS6 Ultra Hall Effect Gaming Keyboard, 65%, wired, 8,000 Hz, aluminum case (Rosy Fairy, Gateron Jade Gaming)',
+ "model": 'RS6 Ultra',
+ "url": 'https://www.amazon.com/dp/B0FH6V7JLL',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Layout', '65% ANSI'), ('Connection', 'Wired, USB-C'), ('Polling rate', '8,000 Hz'), ('Scan rate', '32 kHz all keys / 256 kHz single key (ATK)'), ('Rapid trigger', '0.001 mm steps over 0.001-3.3 mm (ATK)'), ('Case', 'Aluminum'), ('Measured latency', '0.16 ms wired, ATK RS6 (HLPlanet)')],
+ "warranty": 'ATK support handles hardware faults (see the warranty page on atk.store)',
+ "returns": "Amazon's return policy applies to Amazon orders. ATK's own store offers 7-day no-questions returns.",
+ "summary": 'A 65% wired Hall effect keyboard. HLPlanet measured the ATK RS6 at 0.16 ms, the lowest 8,000 Hz result in its latency table.',
+ "fit": 'Wired FPS players who want the lowest measured key-to-PC latency in a compact aluminum 65% board.',
+ "caveats": ['HLPlanet measured the ATK RS6. This Amazon listing is the RS6 Ultra edition, which ATK sells on the same product page, and that page shows a single spec list.', 'Wired only: no 2.4 GHz or Bluetooth.', "ATK's 0.08 ms latency claim is shorter than one 8,000 Hz report interval (0.125 ms), so it cannot be key-to-PC time.", "The Amazon option is Rosy Fairy with Gateron Jade Gaming switches. ATK's own store also sells the same RS6 Ultra combination, and it was in stock there on 2026-12-08."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
