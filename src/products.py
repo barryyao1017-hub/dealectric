@@ -9756,6 +9756,23 @@ PRODUCTS = [
  "fit": 'Intel Macs and older PCs with a Thunderbolt 3 port, and anyone doing long copies who wants a fan.',
  "caveats": ["The 2,700 MB/s Thunderbolt figure is Sabrent's claim. No named reviewer has published a Thunderbolt 3 test.", 'Sabrent says NVMe SSDs with heatsinks are normally not designed for installation in enclosures.', 'Use the USB4 cable in the box. Older USB-C cables can limit the link.']},
 
+{"slug": 'eufy-4g-lte-cam-s330-amazon',
+ "brand": 'eufy',
+ "program": 'amazon:us',
+ "asin": 'B0CZ6KW4NP',
+ "category": 'security-camera',
+ "name": 'eufy Security 4G LTE Cam S330, 4K Cellular Solar Wireless Security Camera',
+ "model": '4G LTE Cam S330 (T86P2)',
+ "url": 'https://www.amazon.com/dp/B0CZ6KW4NP',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Video', '4K'), ("Maker's data estimate", 'About 700 MB a month at 10 live views of 10 s and 25 motion clips of 10 s a day'), ('SIM', 'EIOTCLUB nano SIM included, works on AT&T, T-Mobile and Verizon; 100 MB trial data for the first 7 days'), ('Connection', '4G and Wi-Fi hybrid'), ('Solar panel', '4.5 W; about 2 hours of direct sun a day keeps it charged (maker)'), ('Battery', '9,400 mAh; about 1 month per charge at 10 motion events and 5 live views a day (maker)'), ('Storage', '32 GB microSD included, up to 128 GB')],
+ "warranty": '12 months hardware warranty from purchase date (eufy warranty policy)',
+ "returns": "Returns go through Amazon: most items within 30 days of delivery, and most bought Nov 1-Dec 31, 2026 until Jan 31, 2027. eufy's 30-day money-back guarantee covers eufy.com orders only.",
+ "summary": 'The 4G camera whose maker publishes a monthly data figure: about 700 MB a month at 25 ten-second clips and 10 ten-second live views a day, under a 1 GB allowance.',
+ "fit": 'Remote sites where you mostly want motion alerts and short live checks, on any of the three big US networks.',
+ "caveats": ["The 700 MB figure assumes eufy's stated daily use; long live viewing raises it.", 'eufy sells data packages in its app, and their prices are shown only there.', 'The included SIM carries 100 MB of trial data for 7 days.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
