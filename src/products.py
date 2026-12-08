@@ -9807,6 +9807,23 @@ PRODUCTS = [
  "fit": 'One laptop alone, or a laptop plus a second USB-C device.',
  "caveats": ['The laptop port drops to 40 W with a USB-A device attached.', 'USB-C2 and USB-A get 12 W each when used together.', 'The listing names no charging protocols.']},
 
+{"slug": 'qnap-ts-832px-4g',
+ "brand": 'QNAP',
+ "program": 'amazon:us',
+ "asin": 'B0GN5MSRRT',
+ "category": 'nas',
+ "name": 'QNAP TS-832PX-4G 8-Bay NAS, ARM Alpine AL324, 4 GB DDR4, 2× 10GbE SFP+ + 2× 2.5GbE (diskless)',
+ "model": 'TS-832PX-4G',
+ "url": 'https://www.amazon.com/dp/B0GN5MSRRT',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('CPU', 'AnnapurnaLabs Alpine AL324 ARM Cortex-A57, 4-core, 1.7 GHz'), ('Memory', '4 GB DDR4 SODIMM, one slot, up to 16 GB'), ('Network', '2× 2.5GbE RJ-45 + 2× 10GbE SFP+'), ('Power, operating mode (typical)', '50.858 W, tested with drives fully populated (QNAP)'), ('Power, disk standby mode', '27.949 W (QNAP)'), ('Power supply', '250 W, 100-240 V AC')],
+ "warranty": '2-year QNAP standard warranty; bundled accessories are covered for 1 year. Longer cover can be bought as QNAP Extended Warranty Service (QEWS).',
+ "returns": "Amazon's return terms for the seller shown on the listing",
+ "summary": "In QNAP's own test with every bay filled, this ARM 8-bay draws the least power of the group while its drives are busy: 50.858 W.",
+ "fit": 'Best for NAS units whose drives stay busy more than about 12 hours a day, or that run with hibernation turned off. It also has 10GbE built in, through SFP+ ports.',
+ "caveats": ["The ARM CPU can't transcode in Plex. ComputingForGeeks rates it for file serving only.", 'It draws 27.949 W in disk standby, 9.6 W more than the Synology DS1825+ with its drives hibernated.', 'The 10GbE ports are SFP+, not RJ-45.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
