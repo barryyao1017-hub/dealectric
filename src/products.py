@@ -9824,6 +9824,23 @@ PRODUCTS = [
  "fit": 'Best for NAS units whose drives stay busy more than about 12 hours a day, or that run with hibernation turned off. It also has 10GbE built in, through SFP+ ports.',
  "caveats": ["The ARM CPU can't transcode in Plex. ComputingForGeeks rates it for file serving only.", 'It draws 27.949 W in disk standby, 9.6 W more than the Synology DS1825+ with its drives hibernated.', 'The 10GbE ports are SFP+, not RJ-45.']},
 
+{"slug": 'aoostar-wtr-pro-5825u-4-bay-nas-mini-pc-amazon',
+ "brand": 'AOOSTAR',
+ "program": 'amazon:us',
+ "asin": 'B0F9WKBFQR',
+ "category": 'nas',
+ "name": 'AOOSTAR WTR PRO 4-Bay NAS Mini PC, AMD Ryzen 7 5825U, barebone (no RAM, SSD or OS)',
+ "model": 'WTR PRO (Ryzen 7 5825U)',
+ "url": 'https://www.amazon.com/dp/B0F9WKBFQR',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Processor', 'AMD Ryzen 7 5825U, 8 cores / 16 threads, up to 4.5 GHz'), ('Memory', '2× DDR4-3200 SO-DIMM slots, up to 64 GB (none included)'), ('Storage', '4× 2.5/3.5-inch SATA bays + 2× M.2 2280 NVMe PCIe 3.0'), ('Measured idle', '5.5 / 8.7 / 13 W min / median / max (Notebookcheck)'), ('Measured load', '46.2 W median, 67.5 W max (Notebookcheck)'), ('Standby', '1.47 W (Notebookcheck)')],
+ "warranty": '12 months from AOOSTAR (AOOSTAR Return & Warranty Policy)',
+ "returns": 'Amazon returns policy (sold by AOOSTAR PC, ships from Amazon)',
+ "summary": 'An x86 4-bay NAS and mini PC in one box. Notebookcheck measured a median idle of 8.7 W, the lowest among the x86 boxes here that can run Docker and virtual machines with the hard drives inside.',
+ "fit": 'For a 24/7 server that runs Docker or a couple of VMs and holds its own drives, if you can fit RAM and an SSD yourself.',
+ "caveats": ['Barebone: RAM, SSD and operating system are extra.', 'Notebookcheck did not say whether drives were fitted for its power test.', 'The Amazon listing claims 15-25 W; Notebookcheck measured a median idle of 8.7 W.', "Amazon showed only 1 left in stock on 2026-12-08, with delivery on December 17. On the same day AOOSTAR's own store listed its US-warehouse barebone variant as unavailable."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
