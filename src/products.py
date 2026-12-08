@@ -9640,6 +9640,22 @@ PRODUCTS = [
  "fit": '24V lithium boats that want a faster on-board charge and have a separate way to charge the 12V cranking battery.',
  "caveats": ["Single output: it doesn't charge a 12V cranking battery."]},
 
+{"slug": 'vividstorm-s-white-cinema-floor-rising',
+ "brand": 'VIVIDSTORM',
+ "program": 'cj:vividstorm',
+ "category": 'projector',
+ "name": 'VIVIDSTORM S White Cinema Motorized Tension Floor Rising Projector Screen, 72 to 200 in',
+ "model": 'S White Cinema',
+ "url": 'https://vividstormscreen.com/products/vividstorm-s-white-cinema-motorized-tension-floor-rising-projector-screen',
+ "price": 1384,
+ "verified": '2026-12-08',
+ "specs": [('Sizes', '72, 84, 92, 100, 110, 120, 135, 150, 160, 170, 180, 200 in'), ('Gain', '1.1'), ('Viewing angle', '160°'), ('Projector type', 'Normal/standard/long throw and UST listed by the maker; no ambient light rejection'), ('Price, 120 in borderless', '$1,384 (2026-12-08)'), ('Price, 200 in borderless', '$3,842 (2026-12-08)'), ('Options', 'Black border or borderless; full-screen perforation +$30 up to 150 in'), ('Lead time', '2-14 working days; 130 in and larger 30-45 working days by boat')],
+ "warranty": "The store banner states a 2-5 year warranty. This model's page does not give its own term.",
+ "returns": 'Return within 7 days of delivery, in brand-new condition and original packaging. A 25% or 50% restocking fee applies if the item is sent back late or incomplete.',
+ "summary": "VIVIDSTORM's matte-white floor-rising tab-tension screen. It costs about $32.4 per sq ft of picture at 120 in and about the same at 200 in. The sizes in between cost up to $38.31 per sq ft (135 in).",
+ "fit": 'Dark rooms that want a picture larger than 130 in from a floor-rising screen. From 135 in to 200 in it is the lowest cost per sq ft of the floor-risers compared here.',
+ "caveats": ['No light rejection: the maker says it gives its best picture with the lights off.', 'Sizes of 130 in and larger ship by boat in 30-45 working days.', 'The return window is 7 days, with restocking fees for late returns.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
