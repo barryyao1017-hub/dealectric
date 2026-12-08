@@ -247,7 +247,11 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        # www.iaohi.com checked 2026-12-01 the same way (it redirects to iaohi.com, awc and the cookie kept)
                        "www.iaohi.com",
                        # checked 2026-12-04 the same way (inbox run): redodopower.com with AW8, store.3dmakerpro.com with ECTRIC15
-                       "www.redodopower.com", "store.3dmakerpro.com"}
+                       "www.redodopower.com", "store.3dmakerpro.com",
+                       # checked 2026-12-08 the same way (inbox run): www.gl-inet.com with DEALECTRIC10 (the redirect
+                       # lands on the product page with awc kept and the discount_code cookie set). gardepro.com passes
+                       # too but drops ?variant=, so its records use the cart_variant checkout landing instead.
+                       "www.gl-inet.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
@@ -899,7 +903,9 @@ def money(x):
 
 # Brands whose program terms forbid their name anywhere in our URLs get a path without it (TORRAS on CJ, read
 # 2026-11-25: "official, torras, torraslife" are prohibited website URL keywords).
-CODES_PATH_OVERRIDE = {"TORRAS": "ostand-case-and-coolify"}
+CODES_PATH_OVERRIDE = {"TORRAS": "ostand-case-and-coolify",
+                       # a dot in the path reads as a file extension on GitHub Pages (2026-12-08, GL.iNet's first code)
+                       "GL.iNet": "gl-inet"}
 
 
 def codes_path(brand):
