@@ -10411,6 +10411,22 @@ PRODUCTS = [
  "fit": 'iPhone owners who train by heart-rate zones and want strap-grade readings without wearing a strap.',
  "caveats": ['Works with an iPhone only.', 'Weightlifting correlation drops to 0.97, against 0.98 running and 1.0 cycling (The Quantified Scientist).', "In The Quantified Scientist's longer-term running data, the Series 11 did slightly better than the Series 12 (9to5Mac). The Series 11 now sells on Amazon only as Renewed.", 'Apple claims 24 hours of battery, so most people will charge it daily.']},
 
+{"slug": 'birdfy-feeder-metal-a',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Metal A Smart Metal Bird Feeder with Camera, dual-band Wi-Fi with external antenna, solar panel, 5,200 mAh',
+ "model": 'Feeder Metal A',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-metal-a',
+ "price": 109.99,
+ "verified": '2026-12-08',
+ "specs": [('Wi-Fi', 'Dual-band with external antenna (Birdfy store)'), ('Wi-Fi security', 'WPA2 or WPA/WPA2 Mixed; Birdfy cameras do not support WPA3-only (Birdfy FAQ)'), ('Power', 'Solar panel and 5,200 mAh rechargeable battery'), ('Build', 'Chew-proof full-metal body, IP66'), ('Feeding', 'Seed feeder plus side suet feeder')],
+ "warranty": '2 years from the date of purchase, original purchaser only (Birdfy product page and refund policy, read 2026-12-08)',
+ "returns": "60-day returns (Birdfy product page). Returns need Birdfy's approval first and must ship back within 10 days of getting return instructions, with all cords, accessories, documentation and the original packaging. The buyer pays return shipping unless the unit is defective (Birdfy refund policy, read 2026-12-08)",
+ "summary": 'The lowest-priced Birdfy feeder whose store listing says dual-band Wi-Fi. It has a chew-proof metal body, IP66 weather rating, a seed feeder plus a side suet feeder, a solar panel and a 5,200 mAh battery.',
+ "fit": 'Yards where only the 5 GHz band reaches the feeder, or routers that broadcast one network name for both bands, on a budget.',
+ "caveats": ['Like every Birdfy camera, it will not join a WPA3-only network. Set the router to WPA2 or WPA/WPA2 Mixed.', 'The listing does not give the video resolution as a number.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
