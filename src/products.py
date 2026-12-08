@@ -9707,6 +9707,38 @@ PRODUCTS = [
  "fit": 'Home backup you plan to grow well past 4 kWh, and RVs on 30 A shore-power plugs.',
  "caveats": ['The Amazon listing is sold and shipped by Dabbsson-US, not by Amazon.', "The extra battery is a separate purchase. Dabbsson's own store sells a station-plus-DBS2100B bundle.", 'At 54 lb it is heavier than the 41.7 lb Anker SOLIX C2000 Gen 2.']},
 
+{"slug": 'vantrue-nexus-5s-256gb-bundle',
+ "brand": 'Vantrue',
+ "program": 'awin:vantrue',
+ "category": 'dash-cam',
+ "name": 'Vantrue Nexus 5S (N5S) 4-Channel Dash Cam + 256 GB microSD Card Bundle',
+ "model": 'Bundle: N5S + 256GB',
+ "url": 'https://www.vantrue.com/products/bundle-n5s-256gb',
+ "price": 399.99,
+ "verified": '2026-12-08',
+ "specs": [('Cameras', 'Front, front cabin, rear cabin, rear (vantrue.com)'), ('Resolution', 'Up to 1944P + 1080P + 1080P + 1440P at 30 fps (vantrue.com)'), ('Video bitrate, all four channels', '48.2 Mbps: 14.3 + 9.8 + 9.8 + 14.3 (DashCamTalk)'), ('Card in bundle', '256 GB microSD'), ('Maximum card', '1 TB (vantrue.com)'), ('4-channel loop time', '5.9 h on 128 GB, 11.8 h on 256 GB, 46 h on 1 TB (worked out from DashCamTalk bitrates)')],
+ "warranty": '12 months, or 18 months if you register the camera on vantrue.com (Vantrue warranty page, 2026-12-08)',
+ "returns": "30 days from Vantrue's store. The item must be unused and in its original packaging, and you pay return shipping. A defective item can be returned for a full refund (Vantrue refund policy, 2026-12-08)",
+ "summary": "The N5S with a 256 GB card is $399.99 at Vantrue's store on 2026-12-08. The card holds about 11.8 hours of all four channels before loop recording overwrites the oldest footage.",
+ "fit": 'Rideshare and long-shift drivers who want a whole shift of four-camera footage on the card.',
+ "caveats": ['The two extra cameras face the cabin (front cabin, rear cabin), not out of the left and right sides.', "Hours are worked out from DashCamTalk's listed bitrates in decimal GB. A formatted card holds slightly less."]},
+
+{"slug": 'vantrue-nexus-5s-512gb-bundle',
+ "brand": 'Vantrue',
+ "program": 'awin:vantrue',
+ "category": 'dash-cam',
+ "name": 'Vantrue Nexus 5S (N5S) 4-Channel Dash Cam + 512 GB microSD Card Bundle',
+ "model": 'Bundle: N5S + 512GB',
+ "url": 'https://www.vantrue.com/products/bundle-n5s-512gb',
+ "price": 464.99,
+ "verified": '2026-12-08',
+ "specs": [('Cameras', 'Front, front cabin, rear cabin, rear (vantrue.com)'), ('Video bitrate, all four channels', '48.2 Mbps (DashCamTalk)'), ('Card in bundle', '512 GB microSD'), ('Maximum card', '1 TB (vantrue.com)'), ('4-channel loop time', '23.6 h on 512 GB (worked out from DashCamTalk bitrates)')],
+ "warranty": '12 months, or 18 months if you register the camera on vantrue.com (Vantrue warranty page, 2026-12-08)',
+ "returns": "30 days from Vantrue's store. The item must be unused and in its original packaging, and you pay return shipping. A defective item can be returned for a full refund (Vantrue refund policy, 2026-12-08)",
+ "summary": 'The N5S with a 512 GB card costs $464.99. The card holds about 23.6 hours of all four channels.',
+ "fit": 'Drivers who want two shifts or a long road-trip day on the card before footage is overwritten.',
+ "caveats": ['The side views come from cabin cameras, not exterior left/right cameras.', "Hours are worked out from listed bitrates, not measured on this bundle's card."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
