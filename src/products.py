@@ -10010,6 +10010,22 @@ PRODUCTS = [
  "fit": 'Best if you have a clear window near where birds feed and an outlet indoors, and you want sharp close-ups without adding a lens.',
  "caveats": ['Indoor only: the camera mounts on the inside of a window pane, ideally one without a screen', 'Bird Watch species ID is a paid plan after the included 3-month trial; free bird alerts have a 5-minute cooldown', '2.4 GHz Wi-Fi only', 'microSD card sold separately']},
 
+{"slug": 'vatrer-48v-72v-to-12v-25a-golf-cart-converter',
+ "brand": 'Vatrer',
+ "program": 'awin:vatrer',
+ "category": 'lithium-battery',
+ "name": 'Vatrer 48V/72V to 12V Golf Cart Power Converter, 25A/335W DC-DC Voltage Reducer',
+ "model": '48V/72V to 12V 25A/335W',
+ "url": 'https://vatrerpower.com/products/48v-72v-to-12v-golf-cart-power-converter-25a-335w-dc-to-dc-voltage-reducer',
+ "price": 79.99,
+ "verified": '2026-12-08',
+ "specs": [('Input range', '40-90 V DC'), ('Output', '13.5 V +0.5 V'), ('Output current', '0-25 A'), ('Continuous power', '335 W'), ('Efficiency (full load)', '≥90%'), ('Water rating', 'IP55'), ('Protection', 'Overcurrent, short circuit, self-recovery'), ('Size', '140 × 92 × 46 mm (needs 165 × 92 × 46 mm to mount)'), ('Battery nominal voltage', '72 V in the spec table; the title names 48V/72V')],
+ "warranty": 'Covered by a warranty. Damage from incorrect wiring or human-induced actions is excluded (maker page).',
+ "returns": '7-day free returns and a 30-day price guarantee (store banner)',
+ "summary": 'A 48V/72V-to-12V DC-DC reducer for lithium golf carts. Its 40-90 V input clears the 58.4 V that a 48V LiFePO4 charger reaches, by 31.6 V, and it supplies 25 A at 13.5 V for lights, horn, radio and USB.',
+ "fit": '48V or 72V lithium golf carts that need a 12V supply after the lead-acid series bank is replaced by one lithium pack.',
+ "caveats": ['For long heavy loads, mount it with the bottom flat against metal so it can shed heat (maker guidance).', 'Damage from incorrect wiring, such as reversed polarity, is not covered by the warranty.', 'IP55 is a lower water rating than the IP68 Amazon units, so mount it out of direct spray.', 'On 2026-12-08 the store estimated delivery between Dec 11 and Dec 16.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
