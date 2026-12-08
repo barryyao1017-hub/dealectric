@@ -10128,6 +10128,38 @@ PRODUCTS = [
  "fit": 'A garage that wants a heavier engine-start rating for trucks and SUVs.',
  "caveats": ['Charges at 6 A, so it is no faster than the SC1281 at refilling a battery.', '12 V only and needs AC power.']},
 
+{"slug": 'viofo-bp100-dash-cam-battery-pack',
+ "brand": 'VIOFO',
+ "program": 'awin:viofo',
+ "category": 'dash-cam',
+ "name": 'VIOFO BP100 Dash Cam Battery Pack, 98 Wh LiFePO4 (12.8 V, 7,650 mAh), Bluetooth',
+ "model": 'BP100',
+ "url": 'https://www.viofo.com/products/viofo-bp100-7650mah-high-capacity-dash-cam-battery-pack-for-parking-mode-protection',
+ "price": 299.99,
+ "verified": '2026-12-08',
+ "specs": [('Capacity', '98 Wh (12.8 V, 7,650 mAh), LiFePO4'), ('Hardwired refill', 'Within 70 minutes (input 11.8-28 V, 11 A max)'), ('Cigarette-socket refill', 'Around 100 minutes (input 11.8-28 V, 6 A max)'), ('Camera output', '11.8-14.2 V, 3 A; plus a USB-C 5 V 3 A port'), ('Charging temperature', '0-50 °C (32-122 °F)'), ('Operating temperature', '-20 to 70 °C'), ('Expansion', 'Up to two EP100 packs, 98 Wh each'), ('Size and weight', '171 × 171 × 35 mm, 1.22 kg')],
+ "warranty": "12 months for VIOFO accessories (VIOFO's warranty page does not list battery packs separately)",
+ "returns": '14 days from delivery, buyer pays shipping both ways unless VIOFO made the mistake',
+ "summary": "A 98 Wh LiFePO4 pack that charges while you drive and powers a VIOFO dash cam in parking mode, so the car's starter battery is never drained. In a DashCamTalk test it ran an A229 Pro 3CH for 15 h 26 min. On hardwired charging from empty its app showed full after about 63 minutes, and the input started to tail off near 70 minutes.",
+ "fit": 'VIOFO owners who park 12 to 20 hours at a time and drive at least 4 to 4.5 minutes for every hour parked. Add EP100 packs for weekend-length parks.',
+ "caveats": ["It will not charge below 0 °C (32 °F), so in freezing weather the pack can't recharge until the car warms up.", 'Bluetooth monitoring and automatic parking-mode switching work only with VIOFO dash cams.', "Ships from VIOFO's US warehouse in 5-8 business days."]},
+
+{"slug": 'viofo-ep100-expansion-battery',
+ "brand": 'VIOFO',
+ "program": 'awin:viofo',
+ "category": 'dash-cam',
+ "name": 'VIOFO EP100 Expansion Battery for BP100, 98 Wh (12.8 V, 7,650 mAh)',
+ "model": 'EP100',
+ "url": 'https://www.viofo.com/products/viofo-ep100-expansion-battery-for-bp100-battery-pack-easy-to-expand-capacity',
+ "price": 209.99,
+ "verified": '2026-12-08',
+ "specs": [('Capacity', '98 Wh (12.8 V, 7,650 mAh)'), ('Works with', 'VIOFO BP100 only; does not work on its own'), ('Maximum per BP100', 'Two EP100 packs'), ('VIOFO typical runtime added', 'About 32 hours added to a BP100 (VIOFO does not say at what load)')],
+ "warranty": '12 months for VIOFO accessories',
+ "returns": '14 days from delivery, buyer pays shipping both ways unless VIOFO made the mistake',
+ "summary": 'Adds another 98 Wh to a BP100. In a DashCamTalk test, one EP100 took an A229 Pro 3CH from 15 h 26 min to 30 h 55 min of parking recording.',
+ "fit": 'Weekend or airport parking with a VIOFO dash cam and a BP100 already installed.',
+ "caveats": ['Needs a BP100. It cannot power a camera by itself.', 'VIOFO gives no refill time for BP100 + EP100 together, only that charging takes longer than the BP100 alone.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
