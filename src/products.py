@@ -9926,6 +9926,23 @@ PRODUCTS = [
  "fit": 'Long walks, outages and jobs where you need several hundred lumens for an hour or more from a pocket light.',
  "caveats": ['Turbo above 1,000 lm lasts only about 2 minutes (1lumen).', 'Built-in battery, so you cannot swap in a spare.', 'The Amazon listing is sold by Olight Direct and shipped by Amazon. Delivery on 2026-12-08 showed December 16.']},
 
+{"slug": 'hyperx-cloud-alpha-wireless-amazon',
+ "brand": 'HyperX',
+ "program": 'amazon:us',
+ "asin": 'B09TRW57WB',
+ "category": 'headphones',
+ "name": 'HyperX Cloud Alpha Wireless Gaming Headset for PC, 300-hour rated battery',
+ "model": 'Cloud Alpha Wireless',
+ "url": 'https://www.amazon.com/dp/B09TRW57WB',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Measured battery life', '327 h 27 min on one charge (SoundGuys, music peaking at 75 dB SPL)'), ('Rated battery life', '300 h (HyperX)'), ('Platform', 'PC (HyperX and the Amazon title list it for PC)'), ('Amazon listing', 'In Stock, shipped and sold by Amazon.com (read 2026-12-08)')],
+ "warranty": "2 years from HyperX (HyperX product page warranty tab: '2 year'; Amazon lists '2 year manufacturer'; read 2026-12-08)",
+ "returns": 'Sold by Amazon.com: free refund or replacement until Jan 31, 2027 for purchases made Nov 1 to Dec 31, 2026 (Amazon listing, read 2026-12-08)',
+ "summary": "The wireless gaming headset with the longest measured battery life we could find: SoundGuys ran it for 327 h 27 min on one charge, more than HyperX's own 300-hour rating.",
+ "fit": 'PC players who want to charge a headset about once every couple of months at a few hours of play a day.',
+ "caveats": ['HyperX lists it for PC. Xbox players should look at the Xbox version of the Turtle Beach Stealth 600 Gen 3.', 'The newer Cloud Alpha 2 Wireless is rated lower (250 h), and no outlet has published a measured hour count for it.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
