@@ -10275,6 +10275,23 @@ PRODUCTS = [
  "fit": 'Drivers who want the lowest all-in price for 4K front + 2K rear recording with 24/7 parking mode.',
  "caveats": ['Uses the older Sony IMX415 sensor, not STARVIS 2 like the DDPAI Z90 Pro, Vantrue S1 Pro Max and VIOFO A229 Pro.', 'Cards top out at 256 GB.', "The bundle page doesn't list fuse taps. Botslab's fuse-tap version of the kit is a separate item."]},
 
+{"slug": 'apple-magsafe-charger-1m-25w-amazon',
+ "brand": 'Apple',
+ "program": 'amazon:us',
+ "asin": 'B0FQFKMMYB',
+ "category": 'wireless-charger',
+ "name": 'Apple MagSafe Charger (1 m), up to 25 W wireless for iPhone 17 with a 30 W adapter',
+ "model": 'MGD74LL/A',
+ "url": 'https://www.amazon.com/dp/B0FQFKMMYB',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Wireless output to iPhone 17', 'Up to 25 W with a 30 W or higher adapter'), ('Cable', '1 m USB-C, built in'), ('Model', 'MGD74LL/A'), ('In the box', 'MagSafe Charger with built-in USB-C cable; no power adapter')],
+ "warranty": 'Apple one-year limited warranty',
+ "returns": 'Amazon.com return policy (sold and shipped by Amazon.com)',
+ "summary": 'This is the charger Apple used for its claim of up to 50% in 30 minutes on the iPhone 17. Macworld timed this charger at 0–80% in about 1 h 15 min on an iPhone 17.',
+ "fit": "For buyers who want the setup that the iPhone 17's 30-minute wireless figures come from.",
+ "caveats": ['Reaching 25 W needs a 30 W or higher USB-C adapter, which is sold separately', 'No cooling fan', 'Only charges the phone (not a 3-in-1)']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
