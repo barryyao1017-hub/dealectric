@@ -9909,6 +9909,23 @@ PRODUCTS = [
  "fit": 'Lifters and tattooed wearers whose chest is free of ink and who will wear a chest strap for workouts.',
  "caveats": ['The chest strap is sold separately.', 'Without a strap it reads from the wrist like any other band: wear it above the wrist bone and keep it from shifting.']},
 
+{"slug": 'olight-arkpro-amazon',
+ "brand": 'Olight',
+ "program": 'amazon:us',
+ "asin": 'B0FGND9HR1',
+ "category": 'flashlight',
+ "name": 'OLIGHT ArkPro EDC Flat Flashlight, Rechargeable, 1,500 lm flood + 800 lm spot, UV and green laser, Black CW',
+ "model": 'ArkPro',
+ "url": 'https://www.amazon.com/dp/B0FGND9HR1',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Claimed flood output', '1,500 lm (Amazon listing)'), ('Claimed spot output', '800 lm, 205 m (Amazon listing)'), ('Battery', '2,000 mAh built-in (olight.com)'), ('Measured Flood Turbo', '1,402 lm at turn-on, 1,372 lm at 30 s, 453 lm at 10 min (1lumen)'), ('Measured Flood Turbo runtime', '2 h 26 min to ANSI end point, 2 h 41 min to shutoff (1lumen)'), ('Measured Spot Turbo runtime', '2 h 21 min (1lumen)')],
+ "warranty": 'Olight lifetime warranty on the flashlight and its built-in battery for purchases made after 2023. Battery wear from normal use and ageing is not covered. Olight asks buyers from third-party platforms to contact the seller first (Olight Direct on this listing). (olight.com, read 2026-12-08)',
+ "returns": 'Free refund or replacement until January 31, 2027 for orders placed November 1 to December 31, 2026 (Amazon listing, read 2026-12-08)',
+ "summary": "Flat 3-in-1 EDC light (flood/spot, UV, green laser). After turbo it holds about 450 lm for roughly two hours on 1lumen's bench, the longest of the flat lights measured.",
+ "fit": 'Long walks, outages and jobs where you need several hundred lumens for an hour or more from a pocket light.',
+ "caveats": ['Turbo above 1,000 lm lasts only about 2 minutes (1lumen).', 'Built-in battery, so you cannot swap in a spare.', 'The Amazon listing is sold by Olight Direct and shipped by Amazon. Delivery on 2026-12-08 showed December 16.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
