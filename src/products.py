@@ -9575,6 +9575,23 @@ PRODUCTS = [
  "fit": "It suits makers and hobbyists with an NVIDIA Windows PC or an M1 Pro-class Mac who want blue-laser detail on small-to-medium parts and infrared modes for people and larger objects, all for under $1,000. If you want to run a blue laser straight from a phone, the Creality Pika ($629) runs its blue laser on a phone at 40 fps. If you'd rather not stick markers on parts in laser mode, the EINSTAR EZ GO ($899) also offers feature alignment in laser mode.",
  "caveats": ["Laser mode, the one the 0.03 mm figures belong to, needs markers on the part. It can't run on a phone alone: it needs a PC over Wi-Fi, with the screen mirrored to the phone.", "Revopoint's supported-OS list shows iOS as 'Coming Soon', even though the page also lists iPhone requirements. Android can run the full-field and VCSEL infrared modes on its own.", "The laser reaches 105 fps only with an NVIDIA GPU and runs at 60 fps on the CPU. China-gadgets.de found Revo Scan 6 sluggish on a laptop with Intel Arc graphics, below Revopoint's minimum, and it crashed during point-cloud fusion.", 'Revopoint says transparent or specular surfaces need scanning spray. Its spray is sold separately for $35.99.', 'The scanner has no built-in battery, and the Standard Edition comes without the 5,500 mAh battery grip (about 4 hours), carrying case and outdoor blue filters. All three come with the $969 Premium Edition. The Standard box holds the scanner, a 2 m USB-C cable, a tripod, 200 markers, a mini turntable and a calibration board.', 'Without the outdoor filter, laser mode is rated for up to 50,000 lux (100,000 lux with the filter).', "China-gadgets.de found you can't switch tracking mode during a scan, phone storage fills quickly in mobile use, and the scanner's Wi-Fi had to be deleted and re-added on the phone each time.", '3DWithUs (Max Funkner) found the thin blade edges of a small propeller stayed rough, and the black part scanned less cleanly than a sprayed one.']},
 
+{"slug": 'rockford-fosgate-r2-750x1-amazon',
+ "brand": 'Rockford Fosgate',
+ "program": 'amazon:us',
+ "asin": 'B07XCYG2FX',
+ "category": 'amplifier',
+ "name": 'Rockford Fosgate Prime R2-750X1 750-Watt Mono Car Amplifier',
+ "model": 'R2-750X1',
+ "url": 'https://www.amazon.com/dp/B07XCYG2FX',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('RMS power (CTA-2006)', '250 W at 4 Ω, 500 W at 2 Ω, 750 W at 1 Ω'), ('Rated loads', '4 Ω, 2 Ω or 1 Ω mono'), ('Low-pass filter', '50–250 Hz, 12 dB/octave Butterworth'), ('Infrasonic filter', '15–40 Hz'), ('Inputs', '2 RCA (150 mV–4 V) and 4-pin Molex speaker-level (450 mV–12 V)'), ('Operating voltage', '9–16 VDC')],
+ "warranty": '1 year from Rockford Fosgate, plus 1 more year on the amp if you install it with a matching Rockford installation kit (RFK1D, RFK4, RFK4D, RFK4I or RFK4X). Claims need a receipt from an authorized Rockford Fosgate dealer that shows the dealer name, sale date and model number. Rockford says purchases from third-party sellers do not qualify, so check that the Amazon seller is an authorized dealer.',
+ "returns": "Under Amazon's return policy, most items can be returned for a refund or replacement within 30 days of delivery. Most items bought from November 1 to December 31, 2026 can be returned through January 31, 2027. Third-party sellers that ship their own stock handle their own returns.",
+ "summary": 'A 12 V mono car amplifier that Rockford Fosgate rates at 500 W RMS into 2 Ω under CTA-2006, with RCA and speaker-level inputs.',
+ "fit": 'A car subwoofer that is 2 Ω as wired, including a dual-voice-coil sub wired to 2 Ω.',
+ "caveats": ['Runs on a 9–16 VDC car system only; it does not plug into a wall outlet.', "Rockford Fosgate's own store showed it as currently unavailable on 2026-12-08; Amazon lists it."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
