@@ -9739,6 +9739,23 @@ PRODUCTS = [
  "fit": 'Drivers who want two shifts or a long road-trip day on the card before footage is overwritten.',
  "caveats": ['The side views come from cabin cameras, not exterior left/right cameras.', "Hours are worked out from listed bitrates, not measured on this bundle's card."]},
 
+{"slug": 'sabrent-ec-u4tn-usb4-nvme-enclosure-amazon',
+ "brand": 'Sabrent',
+ "program": 'amazon:us',
+ "asin": 'B0FVPMBYCS',
+ "category": 'ssd-enclosure',
+ "name": 'SABRENT USB4 NVMe SSD Enclosure, Tool-Free, 3900MB/s (EC-U4TN)',
+ "model": 'EC-U4TN',
+ "url": 'https://www.amazon.com/dp/B0FVPMBYCS',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Speed on Thunderbolt 3/4 (maker)', 'Up to 2,700 MB/s'), ('Speed on USB4 (maker)', 'Up to 3,900 MB/s'), ('Speed on USB 3.2 10/20Gbps (maker)', 'Up to about 1,000 MB/s'), ('Cooling', 'Aluminium case with integrated cooling fan'), ('SSD sizes', 'M.2 2230 / 2242 / 2260 / 2280 PCIe NVMe (M-key)'), ('Cable in the box', 'USB4 Type-C to Type-C, 0.3 m (12 in)')],
+ "warranty": 'Up to 2 years with registration at Sabrent.com/support within 90 days (Sabrent)',
+ "returns": 'Amazon.com return policy for this listing',
+ "summary": 'Fan-cooled 40Gbps USB4 enclosure. Its maker gives a Thunderbolt 3/4 speed: up to 2,700 MB/s, against 3,900 MB/s on USB4.',
+ "fit": 'Intel Macs and older PCs with a Thunderbolt 3 port, and anyone doing long copies who wants a fan.',
+ "caveats": ["The 2,700 MB/s Thunderbolt figure is Sabrent's claim. No named reviewer has published a Thunderbolt 3 test.", 'Sabrent says NVMe SSDs with heatsinks are normally not designed for installation in enclosures.', 'Use the USB4 cable in the box. Older USB-C cables can limit the link.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
