@@ -9892,6 +9892,23 @@ PRODUCTS = [
  "fit": 'Peloton, NordicTrack, Concept2 or Tonal users whose gym does not run Life Fitness or Technogym cardio',
  "caveats": ['Google lists Garmin, Life Fitness and Technogym as not compatible.', 'It connects to only one machine or app at a time.', 'Google warns that sharing heart rate shortens battery life.']},
 
+{"slug": 'garmin-vivoactive-6-amazon',
+ "brand": 'Garmin',
+ "program": 'amazon:us',
+ "asin": 'B0F38GK1QZ',
+ "category": 'smartwatch',
+ "name": 'Garmin vívoactive 6 Health & Fitness GPS Smartwatch, 42 mm, Slate',
+ "model": 'vívoactive 6',
+ "url": 'https://www.amazon.com/dp/B0F38GK1QZ',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Heart rate source', 'Wrist optical sensor; uses chest-strap heart rate instead when both are available at activity start (Garmin manual)'), ('Wear', 'Above the wrist bone, snug; the watch should not shift while exercising (Garmin manual)'), ('Battery', 'Up to 11 days (Garmin)'), ('Case', '42 mm')],
+ "warranty": '1-year Garmin limited warranty: non-aviation products are covered against defects in materials or workmanship for one year from the date of purchase (Garmin Consumer Limited Warranty, https://www.garmin.com/en-US/legal/consumer-limited-warranty/, read 2026-12-08)',
+ "returns": 'Sold and shipped by Amazon.com: free refund or replacement until Jan 31, 2027 for eligible items bought Nov 1 to Dec 31, 2026 (Amazon listing, https://www.amazon.com/dp/B0F38GK1QZ, read 2026-12-08)',
+ "summary": 'A fitness smartwatch that hands heart-rate duty to a chest strap whenever one is connected, so lifting sessions and tattooed wrists stop depending on the wrist sensor.',
+ "fit": 'Lifters and tattooed wearers whose chest is free of ink and who will wear a chest strap for workouts.',
+ "caveats": ['The chest strap is sold separately.', 'Without a strap it reads from the wrist like any other band: wear it above the wrist bone and keep it from shifting.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
