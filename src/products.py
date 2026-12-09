@@ -10579,6 +10579,23 @@ PRODUCTS = [
  "fit": 'Games, movies and music at a PC desk where a small subwoofer can sit on the floor.',
  "caveats": ["GadgetGuy (Ray Shaw, 2021-03-14) does not describe how it measured, so its plot can't be compared directly with a Klippel measurement.", "GadgetGuy says it 'can never offer room-shaking low-bass'.", "Logitech's US page doesn't label its 80 W figure as RMS or peak.", 'It uses micro USB rather than USB-C, and GadgetGuy lists Bluetooth 4.1 with SBC.']},
 
+{"slug": 'creality-k3',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality K3 Multi-Material & Multicolor 3D Printer, 4 KliTek nozzles with 5 s nozzle changes, 260 × 260 × 260 mm',
+ "model": 'K3',
+ "url": 'https://store.creality.com/products/k3-multi-material-multicolor-3d-printer',
+ "price": 849.0,
+ "list_price": None,
+ "verified": '2026-12-08',
+ "specs": [('Budget', "$849.00 at Creality's US store with no crossed-out price (2026-12-08). Orders ship in early January"), ('Print heads / nozzles', "Up to 4 KliTek nozzles (Creality: 'Max Nozzle Number ≤ 4'). Four 0.4 mm hot end kits come in the box, and 0.2, 0.6 and 0.8 mm nozzles also fit"), ('Nozzle and material change', 'Nozzle change in 5 s, material change in 15 s (Creality)'), ('Multicolor and filament waste', "4 filament slots. Creality claims 'up to 85% less filament' but does not say what that is compared with"), ('Build volume', '260 × 260 × 260 mm'), ('Enclosure and chamber heating', "No enclosure or chamber heater appears in Creality's specs. ABS, ASA, PC, PA and PP need the K3 Top Cover, which does not come in the box"), ('Materials without add-ons', 'PLA, PETG, PET, PCTG, PLA-CF/GF, PETG-CF/GF, TPU 95A. With the TPU Kit it adds PVA, BVOH, TPE and TPU 90A/85A'), ('Nozzle / bed temperature', '300 °C nozzle, 100 °C heatbed, PEI spring-steel plate'), ('Speed', 'Up to 500 mm/s, 20,000 mm/s² acceleration (Creality)'), ('Size and weight', '420 × 482 × 536 mm, 22 kg')],
+ "warranty": 'Up to 12 months under the Creality US store policy (read 2026-12-08). The machine has 12 months. FFF wear parts have 3 months, including hot end/nozzle kits, the print plate, belts and covers. Gifts and consumables are not covered',
+ "returns": "Creality US store (read 2026-12-08): returns within 14 calendar days from the day after delivery and exchanges within 30 days, with proof of purchase and no damage caused by the user. The buyer pays return shipping unless the fault is Creality's",
+ "summary": "Creality's K3 is a tool-changing printer with up to four KliTek nozzles. It swaps nozzles in 5 seconds and loads a new material in 15 seconds, so four colours or materials can go into one print on a 260 × 260 × 260 mm bed. It is $849 at Creality's US store and ships in early January. Creality says it uses up to 85% less filament on colour changes but gives no comparison basis, and no published hands-on measurement of its waste or swap time was available to cite.",
+ "fit": 'It suits someone who wants multicolour or mixed-material prints (figures, toys, PLA parts with TPU or PETG sections) with less purge waste than a single-nozzle printer with a filament changer, and who can wait until January. Anyone who mainly prints ABS, ASA or nylon should pick the Creality K2 Pro Combo instead. It is $749, fully enclosed, heats its chamber to 60 °C and comes with a 4-colour CFS.',
+ "caveats": ["It ships in early January, so a December order won't arrive before the holidays.", "It is not enclosed as sold. ABS, ASA, PC, PA and PP need the K3 Top Cover, and TPU softer than 95A, PVA and BVOH need the TPU Kit. Neither is in the box, and neither was listed for sale on Creality's US store on 2026-12-08.", 'No chamber heater is listed, and the heatbed tops out at 100 °C.', 'The box (Creality packing list) holds the printer, an automatic filament feeder/unloader, four spool holders, four 0.4 mm hot end kits, a print plate, a waste chute, 200 g of filament and tools. Other nozzle sizes are extra.', "The '85% less filament' and '80% less print time' figures are Creality's own claims with no stated baseline.", "3DPrinting.com (Dec 8, 2026) reports that December orders get a three-month replacement guarantee instead of the usual one month. Creality's own return-policy page did not show that offer on 2026-12-08."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
