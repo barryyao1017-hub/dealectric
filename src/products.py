@@ -10613,6 +10613,38 @@ PRODUCTS = [
  "fit": "It suits someone who wants very large one-piece prints, such as helmets, props or big functional parts, or flexible TPU, in PLA, PETG and TPU on a budget. Someone printing ABS or ASA, or who wants an enclosed printer, is better served by the QIDI Q2 ($449, 65 °C active chamber, 270 × 270 × 256 mm) or, for a big enclosed bed, the Creality K2 Plus ($899, 350 mm cube, 60 °C active chamber). Someone who doesn't need parts over 320 mm across can save with the LONGER LK10 Plus (320 × 320 × 400 mm, $399.99 through our link).",
  "caveats": ["It is an open-frame printer with a moving bed (Creality: the motion system 'moves the build plate at speeds up to 500 mm/s'). ABS and ASA need an enclosure, and Creality sells the insulation cover separately.", 'It is big: 590 × 588 mm footprint, about 70 cm tall (88 cm with the spool holder), and 21.2 kg.', 'No filament comes in the box (Creality wiki). Remote live view needs the separately sold Creality Nebula Camera.', 'The standalone printer prints one colour at a time. Four-colour printing needs the CFS nano, which is in the $619 Combo.', "TPU can't be fed through the CFS nano or the automatic refill module. It has to be fed directly from the spool.", 'Creality says that with height- and weight-based speed reduction on, Hyper PLA top layers slow to about 150 mm/s.', "Creality only accepts returns of printers that haven't been activated. For a change-of-mind return, the buyer pays return shipping (store policy, read 2026-12-08)."]},
 
+{"slug": 'creality-otter-lite-3d-scanner',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-scanner',
+ "name": 'Creality Otter Lite 3D Scanner with Lite Bridge battery handle, near-infrared, Class I, Wi-Fi 6',
+ "model": 'Otter Lite',
+ "url": 'https://store.creality.com/products/otter-lite-3d-scanner',
+ "price": 607.0,
+ "verified": '2026-12-08',
+ "specs": [('Variant', "'Otter Lite' at the Creality US store, $607.00 ('Save $152.00'); the 'Otter Lite Basic(Wired)' variant is $459.00. Estimated shipping Dec 8 - Dec 10 (read 2026-12-08)"), ('Light and safety', "Near-infrared structured light, 'Class I (eye safe)' (Creality)"), ('Single capture, long-range mode', '352 × 254 mm at 300 mm; 788 × 509 mm at 600 mm; 1,460 × 1,017 mm at 1,200 mm'), ('Single capture, close-range mode', '100 × 62 mm at 120 mm; 160 × 130 mm at 250 mm'), ('Frame rate', 'Up to 30 fps'), ('Working distance', '120-1,200 mm'), ('Object size', '20 × 20 × 20 mm to 2,000 × 2,000 × 2,000 mm'), ('Body scanning (maker claim)', "'A human body scan only needs about 1 minute'; face & body mode 'easily scans hair'"), ('Accuracy (maker, lab)', '0.05 mm at 100 mm on a 100 mm sphere pair'), ('Wireless', 'Lite Bridge handle with a 3,400 mAh battery and Wi-Fi 6 (5 GHz); scan data streams to a phone in real time'), ('What it needs to run', 'Phone: Snapdragon 888 or better on Android 10+, or iPhone 13 (A15) on iOS 15+, 6 GB RAM. PC: Windows 10/11, i5 8th gen and 8 GB RAM minimum (i7, Nvidia/AMD GPU and 16 GB recommended). Mac: i5 8th gen, 8 GB minimum; Apple M1-M3 with 16 GB recommended'), ('In the box', 'Scanner, Lite Bridge handle, 2 m USB 3.0 data cable, 1.5 m USB 2.0 power cable, two USB-C adapters, calibration board, turntable, test object, 20 markers, magnetic phone holder, case')],
+ "warranty": 'Up to 12 months (Creality US store)',
+ "returns": '14-day return and refund (Creality US store)',
+ "summary": "Creality's wireless Otter Lite pairs a Class I near-infrared scanner with a battery handle. Creality publishes a single frame of 1,460 × 1,017 mm at 1,200 mm and says a human body scan takes about 1 minute.",
+ "fit": 'Scanning a whole standing person from a phone or an ordinary PC, where a published eye-safety class matters.',
+ "caveats": ["All frame, frame-rate and body-time figures are Creality's own; no named reviewer has measured a body scan with it.", 'Creality publishes no volumetric accuracy formula, so its error over 2 m cannot be compared.', "Price is a 'Hot Sale' price with no end date shown (compare-at $759)."]},
+
+{"slug": 'revopoint-range-3-3d-scanner',
+ "brand": 'Revopoint',
+ "program": 'awin:revopoint',
+ "category": '3d-scanner',
+ "name": 'Revopoint RANGE 3 3D Scanner, near-infrared VCSEL, Class 1 (scanner only, Mobile Kit sold separately)',
+ "model": 'RANGE 3',
+ "url": 'https://store.revopoint3d.com/products/range3-wireless-handheld-3d-scanner?variant=68146226692331',
+ "price": 369.0,
+ "verified": '2026-12-08',
+ "specs": [('Variant', "RANGE 3 (variant 68146226692331), $369.00 at the Revopoint US store, available, no compare-at discount (read 2026-12-08). 'Usually, free shipping, 3-5 business days delivery'; no pre-order text"), ('Light and safety', "Near-infrared VCSEL structured light; 'Class 1 laser projector. Avoid looking directly at it at close range!'; FAQ: 'eye-safe light source' suited to capturing human silhouettes"), ('Single capture', '113 × 134 mm at 200 mm up to 687 × 672 mm at 1,000 mm'), ('Frame rate', 'VCSEL 20-30 fps'), ('Working distance', '200-1,000 mm'), ('Scan volume', '30 × 30 × 30 mm to 4 × 4 × 4 m'), ('Volumetric accuracy (maker, lab)', '0.05 mm + 1 mm × L (m), L the object length (2.05 mm at 2 m)'), ('Power', "'DC 5V, 2A; USB-powered via PC'; battery grip comes in the Mobile Kit (4th Gen), sold separately ($139, read 2026-12-08)"), ('In the box', 'Scanner, 2 m USB-C to USB-C cable, calibration board'), ('Tracking', "Feature, Color, Marker; colour tracking 'PC Only, Dedicated GPU Required'"), ('What it needs to run', 'Windows: i7 13th gen or Ryzen 7 5800, 16 GB RAM, RTX 3060 8 GB. Mac: M1 Pro/Max/Ultra, 16 GB. Android: Snapdragon 8 Gen 1 class, 12 GB RAM. iPhone after iPhone X on iOS 14+; iPad 10th gen or later')],
+ "warranty": 'Revopoint lists a 1-year warranty on its scanners; confirm on the product page before buying.',
+ "returns": 'Activated software non-refundable (Revopoint store page)',
+ "summary": "The base RANGE 3 shares the RANGE 3 Pro's Class 1 VCSEL frame of 687 × 672 mm at 1 m. It runs on USB power from a PC, and its battery grip is an extra purchase.",
+ "fit": 'Large-object and body scanning tethered to a capable PC on a small budget.',
+ "caveats": ['Walking around a person needs the $139 Mobile Kit, which brings the cost above the RANGE 3 Pro that includes a grip.', 'No named reviewer has published a hands-on test of the RANGE 3 yet.', 'Frame needs 3 passes to cover a 2 m person (2,000 ÷ 687 = 2.91).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
