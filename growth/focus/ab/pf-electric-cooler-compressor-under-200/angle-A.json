@@ -1,0 +1,101 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got says that a cooler's watt label means different things: the BougeRV 23QT is rated '45 W ECO / 60 W MAX', yet OutdoorGearLab measured 8.3 W once it was cold (about 199 Wh a day holding 35 °F in a 75 °F room), while the $177-$190 Igloo and Wagan coolers in the same test drew 48-62 W steady (about 1.15-1.48 kWh a day).",
+ "standout": 2,
+ "standout_why": "I compared against the pages ChatGPT got. bougerv.com (cited) gives only the rated 45/60 W and '3-Stage Battery Protection' with no volts. portablefridgeguide.com (cited) has OGL's 8.3 W and its own 190 Wh/day estimate, so part of this is already out there. It does not compare against the same-price non-compressor coolers in the same lab, and it writes 'not stated' for the cut-off volts. 12v-fridges.com (cited) repeats the rated ECO/MAX watts and gives no measured draw, Wh/day or cut-off volts. Neither ChatGPT answer turns rated watts into measured daily energy; both budget 200-400 Wh/day with no source.",
+ "decides": "This confirms the BougeRV CR 23QT as the pick. It is the only unit under $200 that a named lab tested. On OGL's measured 8.3 W it uses about 199 Wh a day at 75 °F, the bottom of ChatGPT's 200-400 Wh range, so one day needs only a ~256-300 Wh station. Its rated 45 W says nothing about that. The CR 30QT (28 L) has the same 45/60 W rating but no lab test, and its own FAQ contradicts its ECO figure, so it stays the 'more room' pick rather than the top pick. The same-lab figures also back the $200 line: a non-compressor box at the same price used 6-7× the energy at steady state.",
+ "candidates": [
+  "BougeRV CR 23QT (22 L)",
+  "BougeRV CR 30QT (28 L)",
+  "Alpicool C20 (20 L)",
+  "Euhomy Rover H1 37QT",
+  "Setpower RF25 27QT"
+ ],
+ "findings": [
+  {
+   "product": "BougeRV CR 23QT",
+   "label": "Rated power (maker)",
+   "value": "MAX mode 60 W, ECO mode 45 W",
+   "source": "https://www.bougerv.com/products/12v-23-quart-portable-fridge-black-for-travel",
+   "source_title": "BougeRV 12V 23 Quart Portable Fridge Black For Travel",
+   "read": "2026-12-09",
+   "note": "From BougeRV's spec table, read through r.jina.ai at offset 100000 (direct fetch returned 429). On this URL (CR 23QT Black, SKU E0401-02204) the sale price was $169.99 against a $199.99 compare-at, and $161.49 for signed-in members. Our record's URL lists $151.99. Capacity reads '23 QT=22 L= 0.78 cu. ft.' Warranty is 2 years."
+  },
+  {
+   "product": "BougeRV CR 23QT",
+   "label": "Measured steady-state DC draw (OutdoorGearLab)",
+   "value": "8.3 W at steady state; 48.9 W while pulling down to 35 °F",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/powered-cooler/bougerv-23-quart",
+   "source_title": "OutdoorGearLab: BougeRV 23 Quart review (Sam Schild, 2025-07-28)",
+   "read": "2026-12-09",
+   "note": "Started at 75 °F with a 35 °F set point. It reached under 40 °F in 80 min and 35 °F in 130 min (spec table: 1.3 h). OGL lists 'Manufacturer Wattage' as 45 W. My arithmetic: 8.3 W × 24 h = 199 Wh/day after pull-down, which is 18% of the rated 45 W. Score 70, ranked #7 of 11, award 'Best Value for a Small Powered Cooler'."
+  },
+  {
+   "product": "BougeRV CR 23QT",
+   "label": "Usable volume, measured (OutdoorGearLab)",
+   "value": "21.7 L / 22.9 qt (23 cans); measured weight 19.8 lb",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/powered-cooler/bougerv-23-quart",
+   "source_title": "OutdoorGearLab: BougeRV 23 Quart review",
+   "read": "2026-12-09",
+   "note": "BougeRV states 22 L. portablefridgeguide.com quotes 22.3 lb from the listing against OGL's measured 19.8 lb."
+  },
+  {
+   "product": "general",
+   "label": "Same-lab steady draw of the cheaper non-compressor coolers (OutdoorGearLab comparison table)",
+   "value": "Igloo Iceless Versatemp 35 Quart 61.7 W (list $190); Wagan 12V 24L 48.0 W (list $177); Cooluli Classic 4L 45.7 W (list $50); Euhomy 59 Quart 9.2 W (list $320)",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/powered-cooler/bougerv-23-quart",
+   "source_title": "OutdoorGearLab: BougeRV 23 Quart review, comparison table",
+   "read": "2026-12-09",
+   "note": "Same lab, same 'DC Power Draw (Steady State)' column. My arithmetic: Igloo 61.7 W × 24 = 1,481 Wh/day, Wagan 48.0 W × 24 = 1,152 Wh/day, against 199 Wh/day for the BougeRV, so 5.8-7.4× the energy at a similar price. List prices are OGL's, not read today. I did not read the cooling type of these rows on this page."
+  },
+  {
+   "product": "BougeRV CR 30QT (28 L)",
+   "label": "Rated ECO power, conflict on the maker's own page",
+   "value": "Spec table: ECO 45 W, MAX 60 W; FAQ on the same page: ECO 'less than 36W'",
+   "source": "https://www.bougerv.com/products/12v-car-fridge",
+   "source_title": "BougeRV 12V 30 Quart (28L) Portable Car Fridge",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai at offset 100000. Prices: CR 30QT White sale $199.99 (compare-at $269.99, members $189.99), CR 30QT Black $219.99, CRPRO 30QT Black $239.99. Only the White variant is under $200. Capacity '30 QT = 28L = 0.99 cu. ft.', temperature range -7 to 50 °F, 2-year warranty. No lab test found."
+  },
+  {
+   "product": "BougeRV CR 23QT",
+   "label": "Low temperature, conflict across BougeRV's own page",
+   "value": "Spec table -7 °F to 50 °F (-22 to 10 °C); BougeRV comparison table -8 °F to 50 °F",
+   "source": "https://www.bougerv.com/products/12v-23-quart-portable-fridge-black-for-travel",
+   "source_title": "BougeRV 12V 23 Quart Portable Fridge Black For Travel",
+   "read": "2026-12-09",
+   "note": "ChatGPT's second answer gave -4 °F to 68 °F for the CR22, which matches neither figure on BougeRV's page. The FAQ gives freezer mode -7 to 32 °F and fridge mode 32 to 50 °F."
+  },
+  {
+   "product": "BougeRV CR PRO 20/23/25/30",
+   "label": "Battery-protection cut-out / cut-in volts (maker manual)",
+   "value": "12 V: H 11.3/12.5 V, M 10.1/11.4 V, L 9.6/10.9 V; 24 V: H 24.6/26.0 V, M 22.3/23.7 V, L 21.3/22.7 V; factory default H; H advised on a car battery",
+   "source": "https://cdn.shopify.com/s/files/1/0715/2005/9668/files/CR_PRO_20_CR_PRO_23_CR_PRO_25_CR_PRO_30.pdf",
+   "source_title": "BougeRV CR PRO 20 / 23 / 25 / 30 user manual",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai. The PDF text came out scrambled, so which level each figure belongs to is inferred from the value order and the manual's rule that higher levels cut out higher. 'Factory default voltage protection level sets to H Mode' and 'set a HIGH level ... when connecting with a car battery' were read as sentences. This manual covers the CR PRO models. The non-PRO CR 23QT's own manual (CR_Fridge_User_Manual.pdf) was unreadable, so these volts are not confirmed for the CR 23QT. Use only with that caveat."
+  },
+  {
+   "product": "Alpicool C20",
+   "label": "Amazon listing and price",
+   "value": "$169.99, ASIN B075R1LH8D, 3,268 ratings (74% five-star)",
+   "source": "https://www.amazon.com/dp/B075R1LH8D",
+   "source_title": "Alpicool C20 portable compressor fridge freezer 21Quart(20Liter) for car and home - 12V/24V DC and 110V AC",
+   "read": "2026-12-09",
+   "note": "Read with amzcheck asin. Capacity: 21 qt / 20 L per the title. myalpicool.com is an affiliate site, not Alpicool's store; it lists $139.98. portablefridgeguide.com says Alpicool does not publish rated watts for the C20."
+  }
+ ],
+ "unsourced": [
+  "Cut-out volts for the non-PRO BougeRV CR 23QT and CR 30QT: the maker PDF CR_Fridge_User_Manual.pdf is compressed and unreadable through WebFetch and r.jina.ai. manuals.plus, manualshive.com and manuals.online returned 403 or a bot wall. Python extraction in Bash was denied.",
+  "Alpicool C20 rated watts and H/M/L cut-out volts from an Alpicool page or manual: the only C20 table appeared in a search snippet from manuals.plus, which returned 403 when opened.",
+  "Euhomy Rover H1 37QT and Setpower RF25: no maker page, Amazon ASIN or price read. amzcheck search returned ASINs with blank titles. Setpower's 28 W ECO / 40 W MAX appears only on 12v-fridges.com.",
+  "Measured draw or Wh/day from any named test for the BougeRV CR 30QT, Alpicool C20, Euhomy or Setpower: OutdoorGearLab tested only the BougeRV 23 Quart in this class.",
+  "Cooling type (thermoelectric or compressor) of the Igloo Iceless Versatemp 35 and Wagan 12V 24L, read on OGL's page."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 31,
+  "cost_usd_list": 2.1462355999999994
+ }
+}
