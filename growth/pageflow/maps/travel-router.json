@@ -1,0 +1,942 @@
+{
+ "cluster": "travel-router",
+ "summary": "Shoppers pick a travel router by price tier first (search suggestions complete 'best travel router under $50' and 'under $100'), then by what it has to do: VPN (WireGuard), hotel Wi-Fi login, a SIM slot or eSIM for cellular, and lately Tailscale. The two reviewers who rank the whole field, RTINGS (updated 2026-11-17) and Dong Knows (2026-06-16), put the Slate 7, ASUS RT-BE58 Go and Beryl AX near the top, and RTINGS added TP-Link's Roam 6 as its cheap pick on 2026-10-19. What changed: the FCC's March 2026 rule on foreign-made routers now keeps GL.iNet's new Mango 2 and Slate 7 Pro out of the US; GL.iNet's GoodCloud remote-management breach (2026-11-20) brought security firmware for every model we link; and Amazon sells the Beryl 7 at $110.49 against $129.99 through our program link.",
+ "axes": [
+  {
+   "id": "price",
+   "label": "Price",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "The price tiers shoppers search for are among the top completions of 'best travel router under'. RTINGS sorts its picks into Best, Mid-Range, Budget and Cheap.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under",
+    "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel"
+   ],
+   "breakpoints": [
+    {
+     "value": "50",
+     "why": "'best travel router under $50' is the first completion. At this price the field is Wi-Fi 5 or entry Wi-Fi 6 with slow VPN (Opal: WireGuard max 65 Mbps).",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under"
+    },
+    {
+     "value": "100",
+     "why": "'best travel router under $100' is the second completion. RTINGS' Budget and Cheap picks (Beryl AX $98.99, Roam 6 $55.97 at Amazon) sit under it, and every Wi-Fi 7 model is above it.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under"
+    }
+   ]
+  },
+  {
+   "id": "vpn",
+   "label": "VPN speed (WireGuard, client mode)",
+   "kind": "number",
+   "unit": "Mbps",
+   "rank": 2,
+   "why": "'best travel router with vpn', 'travel router with wireguard' and 'built in vpn' are all suggestions. RTINGS and Dong Knows both note VPN support for each pick (Dong Knows: the NETGEAR M7 has 'no support for VPN server or client').",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=travel+router+with",
+    "https://dongknows.com/best-travel-routers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "1000",
+     "why": "Gigabit. Beryl 7 is the only US-sold travel router rated over it (WireGuard max 1,100 Mbps, OpenVPN-DCO 1,000). Below a 1 Gbps line the router, not the link, sets VPN speed (Slate 7 490, Beryl AX 300).",
+     "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be"
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "label": "Logs into hotel Wi-Fi (captive portal) for all your devices",
+   "kind": "feature",
+   "unit": "",
+   "rank": 3,
+   "why": "'best travel router for hotel wifi' is the top use-case completion. It does not separate products: TP-Link (one-step captive portal login in the Tether app), ASUS (hotel captive portal on the Amazon listing) and GL.iNet all offer it.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/"
+   ],
+   "breakpoints": [
+    {
+     "value": "cruise ships",
+     "why": "Carnival lists 'routers and other internet related equipment' as prohibited, and Royal Caribbean lists 'routers, and other networking equipment'. A 'for cruise ship' page would be recommending something both lines ban.",
+     "source": "https://r.jina.ai/https://www.royalcaribbeanblog.com/2026/01/07/royal-caribbean-adds-cyber-threat-equipment-its-list-of-banned-items-cruise-ships"
+    }
+   ]
+  },
+  {
+   "id": "cellular",
+   "label": "Built-in SIM card slot or eSIM (works with no Wi-Fi to connect to)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "'travel router with sim card', 'with sim card slot', 'with esim' and 'with battery' are all suggestions. Dong Knows separates its picks on this: only the NETGEAR M7 has 'a built-in SIM slot' and 'comes with a battery'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=travel+router+with",
+    "https://dongknows.com/best-travel-routers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "eSIM + SIM",
+     "why": "With eSIM you can buy a local data plan with no physical card. The Mudi 7 has 2 nano SIM slots plus an onboard eSIM, and a 5,150 mAh battery rated up to 13.5 h.",
+     "source": "https://www.gl-inet.com/en-us/products/gl-e5800"
+    }
+   ]
+  },
+  {
+   "id": "wifi",
+   "label": "Wi-Fi generation and bands",
+   "kind": "feature",
+   "unit": "",
+   "rank": 5,
+   "why": "RTINGS lists the Wi-Fi standard and '6GHz' first in each pick's specs. Dong Knows calls the UniFi UTR's Wi-Fi 5 'dated'.",
+   "sources": [
+    "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel",
+    "https://dongknows.com/best-travel-routers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "Wi-Fi 7 without 6 GHz",
+     "why": "All US-sold Wi-Fi 7 travel routers except the Mudi 7 are dual-band BE3600 (688 + 2,882 Mbps) with no 6 GHz band, so they give no extra band over a good Wi-Fi 6 unit (RTINGS marks them 'no 6GHz').",
+     "source": "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel"
+    },
+    {
+     "value": "6 GHz tri-band",
+     "why": "Mudi 7 (5,764 Mbps on 6 GHz) is the only 6 GHz travel router GL.iNet sells in the US. Slate 7 Pro has 6 GHz but is 'unavailable in the U.S. due to recent FCC-related developments'.",
+     "source": "https://www.gl-inet.com/en-us/products/gl-be10000"
+    }
+   ]
+  },
+  {
+   "id": "ports",
+   "label": "Ethernet port speed",
+   "kind": "number",
+   "unit": "Gbps",
+   "rank": 6,
+   "why": "'travel router with ethernet port' is a suggestion. Dong Knows marks '2.5Gbps WAN port' as a plus and 'Only two Gigabit ports' as a minus.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=travel+router+with",
+    "https://dongknows.com/best-travel-routers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "2.5",
+     "why": "The WAN port caps wired hotel or apartment Ethernet at 1 Gbps or 2.5 Gbps. Beryl AX, Roam 6 AX3000, Roam 7 and RT-BE58 Go have 2.5G WAN with 1G LAN. Beryl 7 and Slate 7 have both ports at 2.5G.",
+     "source": "https://www.gl-inet.com/en-us/products/gl-mt3000"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "label": "What it needs to run (USB-C power)",
+   "kind": "fit",
+   "unit": "W",
+   "rank": 7,
+   "why": "'travel router with battery' is a suggestion. RTINGS notes that the Slate 7 runs from a USB-C PD battery bank and ships with a 30 W adapter, and that the UTR draws 5 W.",
+   "sources": [
+    "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel"
+   ],
+   "breakpoints": [
+    {
+     "value": "15",
+     "why": "At 5 V/3A (15 W) a router runs from any USB-C power bank or charger: Beryl AX, Opal, and Roam 7 ('accepts a 5V/3A PD/QC power bank'). ASUS RT-BE58 Go is rated 9 V/12 V at 2 A, and Slate 7 takes up to 12 V/2.5 A (<18 W), so both need a PD source.",
+     "source": "https://r.jina.ai/https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be58-go/techspec/"
+    }
+   ]
+  },
+  {
+   "id": "tailscale",
+   "label": "Tailscale built in",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "'travel router with tailscale' and 'best travel router for tailscale' are suggestions. GL.iNet firmware 4.2+ has it (beta). The TP-Link and ASUS spec pages read today do not mention it.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+for",
+    "https://r.jina.ai/https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/"
+   ],
+   "breakpoints": [
+    {
+     "value": "yes",
+     "why": "Supported on Beryl AX, Slate AX, Beryl 7, Slate 7, Mudi 7 and Slate Plus. Opal is listed as unsupported 'due to insufficient memory'.",
+     "source": "https://r.jina.ai/https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/"
+    }
+   ]
+  }
+ ],
+ "rules": "VPN figures are maker lab numbers in client mode over Ethernet on a local network (GL.iNet says server mode is slower). TP-Link's 'max' figures (Roam 7: WireGuard 450, OpenVPN 350) are not measured the same way, and ASUS gives none. No named reviewer published a measured VPN throughput, so pages must label these as maker figures. 'Wi-Fi 7' on a BE3600 travel router means dual-band with no 6 GHz. Do not set it against 6 GHz claims. RTINGS (updated 2026-11-17) and Dong Knows (2026-06-16) are the reviewers that rank the field. RTINGS' only number is the UTR's 286 Mbps peak. Traps: GL.iNet's Mango 2 and Slate 7 Pro have US product pages but are not sold in the US (FCC). NETGEAR M7 Pro Amazon listings are carrier-specific (B0DNLV5X2T is AT&T) and some are renewed. Since the GoodCloud incident, every GL.iNet pick needs its minimum security firmware stated (MT3000 4.11.2, MT3600BE 4.9.2, BE3600 4.10.3, E5800 4.10.4, SFT1200 4.8.5). Carnival and Royal Caribbean ban routers, so no page should recommend one for a cruise. Every router here handles hotel captive portals, so that alone picks no winner.",
+ "field": [
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "brand": "GL.iNet",
+   "ours": "glinet-beryl-ax-gl-mt3000",
+   "link": "program",
+   "url": "https://www.gl-inet.com/en-us/products/gl-mt3000",
+   "price": "$98.99 ($89.10 with DEALECTRIC10 via our link; Amazon B0BPSGJN7T $98.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "98.99",
+    "vpn": "WireGuard 300 / OpenVPN 150 Mbps",
+    "wifi": "Wi-Fi 6 AX3000 (574 + 2,402)",
+    "ports": "2.5G WAN, 1G LAN",
+    "power": "5V/3A",
+    "tailscale": "yes (beta)"
+   },
+   "tested_by": [
+    "RTINGS: Best Budget travel router, strong range for hotel rooms, https://www.rtings.com/router/reviews/best/travel"
+   ]
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "brand": "GL.iNet",
+   "ours": "gl-inet-slate-ax-gl-axt1800",
+   "link": "program",
+   "url": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "price": "$119.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "119.99",
+    "tailscale": "yes (beta)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "brand": "GL.iNet",
+   "ours": "glinet-beryl-7-gl-mt3600be",
+   "link": "program",
+   "url": "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+   "price": "$129.99 (Amazon B0GF1J99S4 $110.49)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "129.99",
+    "vpn": "WireGuard 1,100 / OpenVPN-DCO 1,000 Mbps",
+    "wifi": "Wi-Fi 7 BE3600, no 6 GHz",
+    "ports": "2x 2.5G",
+    "power": "PD 5/9/12 V, <12 W",
+    "tailscale": "yes (beta)"
+   },
+   "tested_by": [
+    "TechRadar: hands-on review, no benchmarks, https://techradar.com/pro/gl-inet-beryl-7-wi-fi-7-travel-router-review (search listing only, not opened)"
+   ]
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "brand": "GL.iNet",
+   "ours": "gl-inet-slate-7-gl-be3600",
+   "link": "program",
+   "url": "https://www.gl-inet.com/en-us/products/gl-be3600",
+   "price": "$159.99 (Amazon B0F2MR53D6 $159.99)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "159.99",
+    "vpn": "WireGuard 490 / OpenVPN-DCO 385 Mbps",
+    "wifi": "Wi-Fi 7 BE3600, no 6 GHz",
+    "ports": "2x 2.5G",
+    "power": "PD 5/9/12 V, <18 W, 295 g",
+    "tailscale": "yes (beta)"
+   },
+   "tested_by": [
+    "RTINGS: Best Travel Router overall, https://www.rtings.com/router/reviews/best/travel",
+    "Dong Knows: 8/10, Performance 8.5, https://dongknows.com/best-travel-routers/"
+   ]
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800) NA",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.gl-inet.com/en-us/products/gl-e5800",
+   "price": "$419.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "419.99",
+    "vpn": "WireGuard 600+ / OpenVPN-DCO 700+ Mbps",
+    "cellular": "5G Sub-6 (X72), 2x nano SIM + eSIM, 5,150 mAh, up to 13.5 h",
+    "wifi": "Wi-Fi 7 BE5800 tri-band incl. 6 GHz",
+    "ports": "1x 2.5G, USB-C 10 Gbps",
+    "power": "PD 5-12 V, 30 W max",
+    "tailscale": "yes (beta)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.gl-inet.com/en-us/products/gl-sft1200",
+   "price": "$39.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "39.99",
+    "vpn": "WireGuard 65 / OpenVPN 12 Mbps",
+    "wifi": "Wi-Fi 5 AC1200 (300 + 867)",
+    "ports": "3x 1G",
+    "power": "5V/3A, 145 g",
+    "tailscale": "no"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "price": "$29.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "29.99"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "price": "$69.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "69.99",
+    "tailscale": "yes (beta)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2) 4G LTE",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "price": "$139.99 ($139.99-$169.99 by variant)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "139.99",
+    "cellular": "4G LTE, SIM (collection tile)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Mango 2 (GL-MG1300)",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.gl-inet.com/en-us/products/gl-mg1300",
+   "price": "not sold in US",
+   "price_read": "2026-12-08",
+   "figures": {
+    "vpn": "WireGuard 184 / OpenVPN-DCO 95 Mbps",
+    "wifi": "Wi-Fi 5 (400 + 866)",
+    "ports": "2x 1G",
+    "power": "5V/2A"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "GL.iNet Slate 7 Pro (GL-BE10000)",
+   "brand": "GL.iNet",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.gl-inet.com/en-us/products/gl-be10000",
+   "price": "not sold in US",
+   "price_read": "2026-12-08",
+   "figures": {
+    "vpn": "WireGuard 1,100 / OpenVPN-DCO 1,000 Mbps",
+    "wifi": "Wi-Fi 7 tri-band incl. 6 GHz (5,764)",
+    "ports": "2.5G WAN + 2.5G LAN",
+    "power": "PD 5-12 V, <20 W, 328 g"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "brand": "TP-Link",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FHZGXZH7",
+   "price": "$119.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "119.99",
+    "vpn": "WireGuard 450 / OpenVPN 350 Mbps (max)",
+    "wifi": "Wi-Fi 7 BE3600, no 6 GHz",
+    "ports": "2.5G WAN, 1G LAN",
+    "power": "5V/3A"
+   },
+   "tested_by": [
+    "Dong Knows: 8/10, Performance 7, Value 8.5, https://dongknows.com/best-travel-routers/"
+   ]
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "brand": "TP-Link",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DY8K122V",
+   "price": "$55.97",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "55.97",
+    "wifi": "Wi-Fi 6 AX3000 (574 + 2,402)",
+    "ports": "2.5G WAN, 1G LAN",
+    "power": "5V/3A"
+   },
+   "tested_by": [
+    "RTINGS: Best Cheap, very fast up close, range drops sharply, https://www.rtings.com/router/reviews/best/travel"
+   ]
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "brand": "TP-Link",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0D41G5N95",
+   "price": "$49.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "49.99",
+    "wifi": "Wi-Fi 6 AX1500 (300 + 1,201, per Amazon listing)",
+    "ports": "2x 1G (per Amazon listing)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "brand": "ASUS",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FSPQSJGF",
+   "price": "$116.92",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "116.92",
+    "wifi": "Wi-Fi 7 BE3600, no 6 GHz",
+    "ports": "2.5G WAN, 1G LAN",
+    "power": "9 V/12 V 2 A, 232 g"
+   },
+   "tested_by": [
+    "Dong Knows: 8.5/10, top pick, https://dongknows.com/best-travel-routers/",
+    "RTINGS: Best Mid-Range, weaker range, https://www.rtings.com/router/reviews/best/travel"
+   ]
+  },
+  {
+   "product": "Ubiquiti UniFi Travel Router (UTR)",
+   "brand": "Ubiquiti",
+   "ours": "",
+   "link": "none",
+   "url": "https://store.ui.com/us/en/category/all-cloud-gateways/products/utr",
+   "price": "$79.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "79",
+    "wifi": "Wi-Fi 5",
+    "ports": "2x 1G",
+    "power": "5 W USB-C (RTINGS)"
+   },
+   "tested_by": [
+    "RTINGS: 286 Mbps peak, slows to a crawl at 50 ft, https://www.rtings.com/router/reviews/best/travel"
+   ]
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 Pro (MR7400) AT&T",
+   "brand": "NETGEAR",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DNLV5X2T",
+   "price": "$373.49",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "373.49",
+    "cellular": "5G incl. mmWave, removable 5,185 mAh, up to 13 h (listing)",
+    "wifi": "Wi-Fi 7 tri-band"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "NETGEAR Nighthawk 5G M7 (MH7150)",
+   "brand": "NETGEAR",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.netgear.com/home/mobile-wifi/hotspots/",
+   "price": "$499.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "price": "499.99",
+    "cellular": "5G, eSIM",
+    "vpn": "none (Dong Knows)"
+   },
+   "tested_by": [
+    "Dong Knows: 8/10, only pick with SIM + battery, no VPN client or server, https://dongknows.com/best-travel-routers/"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "under-100",
+   "ptype": "numbered",
+   "question": "What is the best travel router under $100?",
+   "axes": {
+    "price": "100"
+   },
+   "why": "$100 is the second completion of 'best travel router under', and every Wi-Fi 7 travel router costs more. Under it, RTINGS names a Budget pick and a Cheap pick.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under",
+    "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel"
+   ],
+   "asked": "Google suggestion 'best travel router under $100' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "RTINGS Best Budget (strong range for hotel rooms and rentals). Wi-Fi 6 AX3000, 2.5G WAN, WireGuard 300 Mbps, runs on 5V/3A. $98.99, or $89.10 with our code."
+    },
+    {
+     "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+     "why": "RTINGS Best Cheap ('very fast up close', range drops sharply). Same AX3000 radios and 2.5G WAN at $55.97 on Amazon."
+    },
+    {
+     "product": "Ubiquiti UniFi Travel Router (UTR)",
+     "why": "RTINGS Best Ultra-Compact: $79, 5 W. But Wi-Fi 5, 286 Mbps peak, 'slows to a crawl at 50 feet'."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "https://www.amazon.com/dp/B0DY8K122V"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Beryl AX costs $89.10 through our link versus $55.97 for the Roam 6 at Amazon. The page must say why the extra $33 buys range (RTINGS) and Tailscale. Slate Plus ($69.99, store-no-record) is under the line too, but no reviewer ranks it. TP-Link shows no US maker price, so check the 15% rule against TP-Link's MSRP. Beryl AX minimum security firmware is 4.11.2.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "glinet-beryl-ax-gl-mt3000, https://www.amazon.com/dp/B0DY8K122V",
+    "demand": 0.0,
+    "value": 0.62,
+    "prior": 2.02,
+    "score": 0.626
+   }
+  },
+  {
+   "id": "under-50",
+   "ptype": "numbered",
+   "question": "What is the best travel router under $50?",
+   "axes": {
+    "price": "50"
+   },
+   "why": "'best travel router under $50' is the first completion of 'best travel router under'. At this price buyers give up Wi-Fi 6 or VPN speed: Opal is Wi-Fi 5 with WireGuard max 65 Mbps.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under",
+    "https://www.gl-inet.com/en-us/products/gl-sft1200"
+   ],
+   "asked": "Google suggestion 'best travel router under $50' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GL.iNet Opal (GL-SFT1200)",
+     "why": "$39.99. Dual-band AC1200 (300 + 867 Mbps), three gigabit ports, WireGuard 65 Mbps published, 5V/3A, 145 g."
+    },
+    {
+     "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+     "why": "$49.99 at Amazon. Wi-Fi 6 AX1500 (300 + 1,201 Mbps per the listing), two gigabit ports. No published VPN speed."
+    },
+    {
+     "product": "GL.iNet Mango (GL-MT300N-V2)",
+     "why": "$29.99, the cheapest travel router on GL.iNet's US collection. Specs not read today."
+    }
+   ],
+   "ours": [
+    "https://www.gl-inet.com/en-us/products/gl-sft1200",
+    "https://www.amazon.com/dp/B0D41G5N95"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Opal and Roam 6 AX1500 are a near-tie: Opal is $10 less with an extra LAN port and a published VPN figure, and the TP-Link has Wi-Fi 6. Opal is placed first under the program-preference rule. No named reviewer has tested either, so the page has to rank on figures. The Amazon AX1500 listings disagree on power (5V/3A vs 9V/12V), so confirm on TP-Link's page. Opal has no Tailscale. Its minimum security firmware is 4.8.5.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.gl-inet.com/en-us/products/gl-sft1200, https://www.amazon.com/dp/B0D41G5N95",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.02,
+    "score": 0.505
+   }
+  },
+  {
+   "id": "vpn-gigabit",
+   "ptype": "numbered",
+   "question": "Which travel router can run a VPN at gigabit speed?",
+   "axes": {
+    "vpn": "1000"
+   },
+   "why": "Beryl 7 is the only US-sold travel router rated past 1 Gbps on WireGuard (1,100 Mbps, OpenVPN-DCO 1,000). The next-best are Mudi 7 at 600, Slate 7 at 490 and Roam 7 at 450.",
+   "sources": [
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+    "https://www.gl-inet.com/en-us/products/gl-e5800",
+    "https://www.gl-inet.com/en-us/products/gl-be3600",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/"
+   ],
+   "asked": "Google suggestions 'best travel router with vpn' and 'travel router with wireguard' (https://suggestqueries.google.com/complete/search?client=firefox&q=travel+router+with). The 1 Gbps cut is our own judgement.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "WireGuard 1,100 / OpenVPN-DCO 1,000 Mbps, two 2.5G ports, $129.99 (Amazon $110.49)."
+    },
+    {
+     "product": "GL.iNet Mudi 7 (GL-E5800)",
+     "why": "WireGuard 600+ / OpenVPN-DCO 700+ Mbps plus 5G, but $419.99."
+    },
+    {
+     "product": "GL.iNet Slate 7 (GL-BE3600)",
+     "why": "WireGuard 490 / OpenVPN-DCO 385 Mbps, two 2.5G ports, $159.99."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-7-gl-be3600",
+    "https://www.gl-inet.com/en-us/products/gl-e5800",
+    "https://www.amazon.com/dp/B0GF1J99S4"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "All figures are GL.iNet lab numbers (client mode, LAN test). No named reviewer has measured them; look for one before publishing. Amazon sells the Beryl 7 for $19.50 less than our program link with no code today. Slate 7 Pro matches the Beryl 7's 1,100 Mbps but is not sold in the US. ASUS publishes no VPN speed. Minimum security firmware: MT3600BE 4.9.2.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  },
+  {
+   "id": "sim-esim",
+   "ptype": "finder",
+   "question": "Which travel router has a SIM card slot or eSIM?",
+   "axes": {
+    "cellular": "SIM + eSIM"
+   },
+   "why": "A SIM slot lets the router get online with no hotel Wi-Fi at all. Dong Knows found only one of its six picks with a SIM slot and battery, and GL.iNet's Mudi 7 adds eSIM to two nano SIM slots.",
+   "sources": [
+    "https://dongknows.com/best-travel-routers/",
+    "https://www.gl-inet.com/en-us/products/gl-e5800"
+   ],
+   "asked": "Google suggestions 'travel router with sim card', 'with sim card slot', 'with esim' and 'best travel router with sim card slot' (https://suggestqueries.google.com/complete/search?client=firefox&q=travel+router+with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GL.iNet Mudi 7 (GL-E5800) NA",
+     "why": "5G Sub-6, 2 nano SIM + eSIM (dual standby), 13.5 h battery, Wi-Fi 7 with 6 GHz, VPN client 600-700 Mbps. $419.99."
+    },
+    {
+     "product": "NETGEAR Nighthawk M7 Pro (MR7400)",
+     "why": "5G with mmWave, removable 5,185 mAh battery rated 13 h, Wi-Fi 7 tri-band. $373.49 at Amazon, AT&T variant."
+    },
+    {
+     "product": "GL.iNet Mudi V2 (GL-E750V2)",
+     "why": "4G LTE with SIM, $139.99. The budget way to get a SIM slot."
+    }
+   ],
+   "ours": [
+    "https://www.gl-inet.com/en-us/products/gl-e5800",
+    "https://www.amazon.com/dp/B0DNLV5X2T",
+    "https://www.gl-inet.com/en-us/collections/travel-routers"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Mudi 7 is placed first because Dong Knows says the NETGEAR M7 has no VPN client or server and the Amazon M7 Pro listing is carrier-specific (AT&T). No reviewer has compared the two, so confirm whether that VPN note applies to the M7 Pro. Mudi V2's product page 404s at /products/gl-e750v2; find the real handle. Mudi 7 page advertises a '15% coupon', so test the cart. Mudi 7 minimum security firmware is 4.10.4.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.gl-inet.com/en-us/products/gl-e5800, https://www.amazon.com/dp/B0DNLV5X2T, https://www.gl-inet.com/en-us/collections/travel-routers",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.61,
+    "score": 0.403
+   }
+  },
+  {
+   "id": "tailscale",
+   "ptype": "finder",
+   "question": "Which travel router has Tailscale built in?",
+   "axes": {
+    "tailscale": "yes"
+   },
+   "why": "Tailscale is in GL.iNet firmware 4.2+ (beta) on the Beryl AX, Slate AX, Beryl 7, Slate 7 and Mudi 7, but not on the Opal. The TP-Link and ASUS spec pages read today do not mention it.",
+   "sources": [
+    "https://r.jina.ai/https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/",
+    "https://r.jina.ai/https://www.asus.com/us/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be58-go/techspec/"
+   ],
+   "asked": "Google suggestions 'travel router with tailscale' and 'best travel router for tailscale' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+for)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "Tailscale supported. Highest WireGuard rating of the group (1,100 Mbps; Tailscale runs on WireGuard). $129.99."
+    },
+    {
+     "product": "GL.iNet Slate 7 (GL-BE3600)",
+     "why": "Tailscale supported, WireGuard 490 Mbps, touchscreen, RTINGS' best overall. $159.99."
+    },
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "Tailscale supported, WireGuard 300 Mbps. $89.10 through our link."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-7-gl-be3600",
+    "glinet-beryl-ax-gl-mt3000"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The ranking uses WireGuard figures as a stand-in for Tailscale throughput; no reviewer has measured Tailscale on these routers. The feature is marked beta. Before calling it GL.iNet-only, confirm on ASUS and TP-Link support pages; 'not mentioned on a spec page' is not proof of absence. Given the GoodCloud breach, the page should tell readers to install the security firmware and not to bind the router to GoodCloud remote management just to get remote access.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "glinet-beryl-7-gl-mt3600be, gl-inet-slate-7-gl-be3600, glinet-beryl-ax-gl-mt3000",
+    "demand": 0.0,
+    "value": 0.62,
+    "prior": 1.61,
+    "score": 0.499
+   }
+  },
+  {
+   "id": "product-mudi-7",
+   "ptype": "product",
+   "question": "Is a 5G travel router with eSIM and Wi-Fi 7 worth about $420?",
+   "axes": {
+    "cellular": "SIM + eSIM",
+    "price": "419.99"
+   },
+   "why": "Ranks first on the SIM/eSIM line and second on the gigabit-VPN line. It is GL.iNet's only US-sold travel router with 5G, eSIM and 6 GHz Wi-Fi, and we have no record for it.",
+   "sources": [
+    "https://www.gl-inet.com/en-us/products/gl-e5800"
+   ],
+   "asked": "Google suggestions 'travel router with esim' and 'travel router with sim card slot' (https://suggestqueries.google.com/complete/search?client=firefox&q=travel+router+with)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GL.iNet Mudi 7 (GL-E5800) NA",
+     "why": "See sim-esim line."
+    }
+   ],
+   "ours": [
+    "https://www.gl-inet.com/en-us/products/gl-e5800"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use variant 'US warehouse - NA Version'; the EU version has different bands. Test whether DEALECTRIC10 or the advertised 15% coupon applies in the cart. Amazon lists a GL-E5800 NA too (price not read).",
+   "product": {
+    "brand": "GL.iNet",
+    "name": "Mudi 7 (GL-E5800) 5G NR Tri-band Wi-Fi 7 Travel Router",
+    "url": "https://www.gl-inet.com/en-us/products/gl-e5800",
+    "variant": "US warehouse - NA Version",
+    "price": "$419.99",
+    "program": "awin:glinet"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.gl-inet.com/en-us/products/gl-e5800",
+    "demand": null,
+    "value": 0.62,
+    "prior": 0.43,
+    "score": 0.267
+   }
+  },
+  {
+   "id": "product-opal",
+   "ptype": "product",
+   "question": "Is a $40 dual-band travel router good enough for hotel Wi-Fi?",
+   "axes": {
+    "price": "50"
+   },
+   "why": "Placed first on the under-$50 line (near-tie, program preference) and we have no record for it.",
+   "sources": [
+    "https://www.gl-inet.com/en-us/products/gl-sft1200"
+   ],
+   "asked": "Google suggestion 'best travel router under $50' (https://suggestqueries.google.com/complete/search?client=firefox&q=best+travel+router+under)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "GL.iNet Opal (GL-SFT1200)",
+     "why": "See under-50 line."
+    }
+   ],
+   "ours": [
+    "https://www.gl-inet.com/en-us/products/gl-sft1200"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The page must state the limits: WireGuard 65 Mbps, OpenVPN 12 Mbps, USB 2.0, no Tailscale. Minimum security firmware is 4.8.5.",
+   "product": {
+    "brand": "GL.iNet",
+    "name": "Opal (GL-SFT1200) Wireless Travel Router",
+    "url": "https://www.gl-inet.com/en-us/products/gl-sft1200",
+    "variant": "",
+    "price": "$39.99",
+    "program": "awin:glinet"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.gl-inet.com/en-us/products/gl-sft1200",
+    "demand": null,
+    "value": 0.62,
+    "prior": 0.43,
+    "score": 0.267
+   }
+  },
+  {
+   "id": "vpn-client-features",
+   "ptype": "finder",
+   "question": "Which travel routers have a VPN kill switch, VPN DNS, per-device routing and built-in provider server lists?",
+   "axes": {
+    "vpn": "features"
+   },
+   "why": "Hand-written spec page (DLC-438, 2026-12-08): the VPN client features around the tunnel, by router.",
+   "sources": [
+    "https://docs.gl-inet.com/router/en/4/interface_guide/vpn_dashboard/"
+   ],
+   "asked": "hand",
+   "hunch": false,
+   "top3": [],
+   "ours": [
+    "glinet-beryl-7-gl-mt3600be"
+   ],
+   "ours_rank": 1,
+   "covered_by": "travel-router-vpn-client-features-compared",
+   "status": "built",
+   "page": "travel-router-vpn-client-features-compared",
+   "first_seen": "2026-12-08",
+   "notes": "Built by hand outside the flow; keeps the flow from proposing it again."
+  },
+  {
+   "id": "home-vpn-server-pair",
+   "ptype": "finder",
+   "question": "Which home router should run the WireGuard server a travel router connects back to?",
+   "axes": {
+    "vpn": "server"
+   },
+   "why": "Hand-written spec page (DLC-438, 2026-12-08): home-end VPN server ratings and setup limits.",
+   "sources": [
+    "https://docs.gl-inet.com/router/en/4/tutorials/build_your_own_wireguard_home_server_with_two_glinet_routers/"
+   ],
+   "asked": "hand",
+   "hunch": false,
+   "top3": [],
+   "ours": [
+    "gl-inet-brume-3-gl-mt5000"
+   ],
+   "ours_rank": 1,
+   "covered_by": "travel-router-home-vpn-server-wireguard",
+   "status": "built",
+   "page": "travel-router-home-vpn-server-wireguard",
+   "first_seen": "2026-12-08",
+   "notes": "Built by hand outside the flow."
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-10-19",
+   "what": "RTINGS added the TP-Link Roam 6 (TL-WR3002X) to its best travel routers as Best Cheap. It was $55.97 at Amazon on 2026-12-08.",
+   "source": "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel",
+   "effect": "under-100: a Wi-Fi 6 AX3000 rival at about $33 under Beryl AX's link price"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "RTINGS rechecked its picks: Slate 7 is Best, ASUS RT-BE58 Go is Mid-Range, Beryl AX is Budget, UTR is Ultra-Compact.",
+   "source": "https://r.jina.ai/https://www.rtings.com/router/reviews/best/travel",
+   "effect": "under-100 ranking; Slate 7 standing on vpn-gigabit and tailscale"
+  },
+  {
+   "date": "2026-11-20",
+   "what": "GL.iNet GoodCloud remote-management breach: unauthorized commands reached some routers, and malware was found on some routers and KVMs. Security firmware followed on Nov 23/24 (18 router models) and Dec 1 (10 router models). Devices never connected to GoodCloud were not exposed through this path, but a separate AstroWarp flaw also affects listed routers.",
+   "source": "https://www.gl-inet.com/en-us/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04",
+   "effect": "Every GL.iNet pick on every line: pages must state the minimum firmware (MT3000 4.11.2, AXT1800 4.8.5, MT3600BE 4.9.2, BE3600 4.10.3, E5800 4.10.4, SFT1200 4.8.5 per https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20)"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Beryl 7 is $110.49 at Amazon versus $129.99 at GL.iNet's store, where no code applies through our link.",
+   "source": "https://www.amazon.com/dp/B0GF1J99S4",
+   "effect": "vpn-gigabit and tailscale: Amazon is the cheaper honest link for Beryl 7 today"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "GL.iNet's US product pages say Mango 2 and Slate 7 Pro are 'unavailable in the U.S. due to recent FCC-related developments'. This follows the FCC's 2026-03-23 Covered List rule barring new foreign-produced consumer router models.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be10000",
+   "effect": "wifi (6 GHz) and vpn-gigabit: the only other 1,100 Mbps / 6 GHz travel router can't be bought in the US"
+  }
+ ],
+ "pages_to_fix": [],
+ "unsourced": [
+  "Measured VPN (WireGuard/OpenVPN) throughput for any travel router by a named reviewer: searched TechRadar, NASCompares and ServeTheHome (page 2 has no VPN numbers), and RTINGS gives only the UTR's 286 Mbps Wi-Fi peak.",
+  "TP-Link US maker prices for Roam 7, Roam 6 AX3000 and Roam 6 AX1500: the product pages show no price, so the 15% Amazon rule couldn't be checked.",
+  "ASUS US store price for the RT-BE58 Go (only the tech-spec page was read).",
+  "Amazon listings and prices for the UniFi UTR, NETGEAR M7 (MH7150), GL.iNet Mudi 7 and Opal were not checked.",
+  "GL.iNet Mudi V2 (GL-E750V2) product page: /en-us/products/gl-e750v2 returned 404, so its specs come from the collection tile only.",
+  "Mango (GL-MT300N-V2) specs were not read.",
+  "Wirecutter and PCMag travel-router guides: both URLs returned 404.",
+  "Choices ChatGPT offers shoppers: not provided in the brief and not read.",
+  "A Sony statement on whether the PlayStation Portal can sign into hotel captive portals: only error-code pages and a T3 report were found, none opened, so the 'for ps portal' suggestion was not turned into a line.",
+  "Carnival's own prohibited-items page was not opened; its router ban is quoted from royalcaribbeanblog.com via the reader proxy."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 66,
+  "cost_usd_list": 2.2216134999999997
+ },
+ "built": "2026-12-08",
+ "name": "travel routers"
+}
