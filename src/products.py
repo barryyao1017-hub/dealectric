@@ -10743,6 +10743,22 @@ PRODUCTS = [
  "fit": 'Buyers who want an ice maker for less money and can wait for it to come back in stock.',
  "caveats": ['Out of stock at VEVOR US on 2026-12-08.', "VEVOR's page does not say whether the ice maker runs on 12 V car power. The Q&A answer on this links to an outside file.", 'The page title says single zone but the URL says dual zone.', "The ice figure is VEVOR's own claim. No named reviewer has tested it."]},
 
+{"slug": 'imalent-ms32w',
+ "brand": 'IMALENT',
+ "program": 'awin:imalent',
+ "category": 'flashlight',
+ "name": 'IMALENT MS32W Flashlight, warm white, 200,000 lumens claimed, 12 × 21700 pack, USB-C',
+ "model": 'MS32W',
+ "url": 'https://www.imalentstore.com/products/imalent-ms32-200000-lumen-flashlight?variant=40739652796498',
+ "price": 637.46,
+ "verified": '2026-12-08',
+ "specs": [('Claimed output', '200,000 lm Turbo, stepping down to 40,000 lm (45 s + 40 min) (IMALENT mode table, shared with the MS32)'), ('Tint', "Warm white; IMALENT: 'Perceived as slightly less bright than the cool white version of the same lumen output'"), ('Beam distance', '1,618 m claimed'), ('Battery', '12 × 21700 4,000 mAh pack; spare pack sold separately'), ('Charging', 'Type-C PD 100 W charger in the box, about 2 h (IMALENT)'), ('Weight', '3,096 g with battery (IMALENT)')],
+ "warranty": '2 years on the light, 1 year on the battery (IMALENT store page)',
+ "returns": 'Refund or exchange within 30 days of receiving the goods (IMALENT store refund policy)',
+ "summary": 'The warm-white version of the IMALENT MS32. Same price, same mode table and same stated lumen output as the cool-white MS32.',
+ "fit": 'For buyers who want the brightest light sold today but prefer a warmer beam.',
+ "caveats": ["1Lumen's measured figures come from its MS32 review. The page has no separate measured test of the warm tint.", 'High output may not turn on once the pack is below 14 V (IMALENT store page).', 'Weighs about 3.1 kg with the pack.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
