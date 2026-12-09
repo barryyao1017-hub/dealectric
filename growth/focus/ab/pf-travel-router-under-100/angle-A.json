@@ -1,0 +1,149 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got puts the under-$100 routers' VPN figures on one basis: GL.iNet gives client-mode, local-network numbers (Beryl AX WireGuard 300 Mbps, Slate Plus 170, Opal 65). Cudy gives the TR3000 both ways, and its server figure is the higher one (WireGuard client 230 Mbps download vs server 314). TP-Link gives no VPN figure for either Roam 6, and Ubiquiti gives none for the UTR. Only the GL.iNet models among them offer Tailscale on stock firmware.",
+ "standout": 2,
+ "standout_why": "Compared against smartgearpicks (12-02), theoryroad (11-17), jetandjot under-100 (11-22), stayingconnectedabroad (10-12), minmaxxer and RTINGS travel (11-17). Theoryroad and smartgearpicks quote GL.iNet's 300/150 Mbps and say they are maker lab figures (theoryroad adds client mode). Smartgearpicks notes there are no Roam 6 figures. None of them covers the Cudy TR3000's published client/server split, puts that 230 Mbps against GL.iNet's 300 on a matching client basis, or says the UTR has no VPN figure. Only smartgearpicks mentions Tailscale for the Beryl AX, and it does not say which GL.iNet models lack it (Opal) or that GL.iNet advises against running it alongside a WireGuard client. Jetandjot wrongly says GL.iNet publishes no VPN figure for the Beryl AX. Smartgearpicks lists the Roam 6 AX1500 as 5V/3A, but TP-Link specifies a 12V/1.5A adapter and a 9V/12V PD/QC power bank. No rival gives the post-GoodCloud fixed firmware (MT3000 V4.11.3).",
+ "decides": "This confirms the Beryl AX as the pick. Under $100 it has the highest published client-mode WireGuard figure (300 Mbps, GL.iNet) and Tailscale on stock firmware. The Roam 6 AX3000 costs $33.13 less ($55.97 Amazon vs $89.10 through our link, 2026-12-09) but has no published VPN figure at all, so the page cannot rank it on VPN speed, buyers' second criterion. The Cudy TR3000 ($69.99 Amazon) is the only rival with a comparable client figure (230 Mbps down). The page should flag that Cudy's higher 314 Mbps is a server figure. The Slate Plus ($69.99 GL.iNet store) is the cheaper way to get Tailscale and 170 Mbps WireGuard, but it is Wi-Fi 5.",
+ "candidates": [
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "Cudy TR3000",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "Ubiquiti UniFi Travel Router (UTR)",
+  "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+  "GL.iNet Opal (GL-SFT1200)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "VPN throughput (maker, client mode)",
+   "value": "WireGuard 300 Mbps, OpenVPN 150 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "GL.iNet Beryl AX (GL-MT3000) product page",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai (direct fetch returned 429). Footnotes: 'Tests conducted on a local network'; 'slower when running the device as a server. Results above are in client mode.' The comparison table labels them 'Via Ethernet'. The page also shows $98.99 and 5V/3A, under 8 W."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "VPN throughput (maker, client mode)",
+   "value": "WireGuard 170 Mbps, OpenVPN 28 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-a1300/",
+   "source_title": "GL.iNet Slate Plus (GL-A1300) product page",
+   "read": "2026-12-09",
+   "note": "Same local-network, client-mode footnote as the MT3000. Wi-Fi 5 (400 + 867 Mbps), 1 WAN + 2 LAN gigabit, 5V/3A, under 6.5 W."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "US store price, variant 'US warehouse - US plug'",
+   "value": "$69.99, available",
+   "source": "https://www.gl-inet.com/en-us/products/gl-a1300.js",
+   "source_title": "GL.iNet store product JSON, Slate Plus",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai (storecheck returned HTTP 429). There is no record yet; this is the store page and variant to use if the page adds it."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "VPN throughput (maker, client vs server)",
+   "value": "WireGuard client 224 up / 230 down Mbps; WireGuard server 360 / 314; OpenVPN client 90 / 120; OpenVPN server 180 / 160",
+   "source": "https://www.cudy.com/products/tr3000-1-0",
+   "source_title": "Cudy TR3000 product page",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. The page gives no test conditions. Unlike GL.iNet, Cudy's server figures are higher than its client figures, so the like-for-like number against GL.iNet's 300 Mbps is the 230 Mbps client download. Power 5V/3A or PD, 11.5 W max, 4.2 W idle."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Amazon price",
+   "value": "$69.99",
+   "source": "https://www.amazon.com/dp/B0BXNCRVRC",
+   "source_title": "Cudy AX3000 Wi-Fi 6 2.5G VPN Travel Router, TR3000 (Amazon)",
+   "read": "2026-12-09",
+   "note": "Read with amzcheck.py asin. 19,011 ratings."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "VPN throughput (maker)",
+   "value": "No figure published; the page lists OpenVPN, WireGuard, PPTP and L2TP support only",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/",
+   "source_title": "TP-Link TL-WR3002X product page",
+   "read": "2026-12-09",
+   "note": "Wi-Fi 2402 + 574 Mbps (IEEE physical rates per footnote), 2.5G WAN + 1G LAN, USB 3.0, 5V/3A Type-C. No US price or MSRP on the page; BUY NOW goes to an Amazon search."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Amazon price",
+   "value": "$55.97",
+   "source": "https://www.amazon.com/dp/B0DY8K122V",
+   "source_title": "TP-Link Roam 6 AX3000 Dual-Band Wi-Fi 6 Travel Router (TL-WR3002X) (Amazon)",
+   "read": "2026-12-09",
+   "note": "Read with amzcheck.py asin. The gap to the Beryl AX through our link: $89.10 - $55.97 = $33.13."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Power input / power-bank requirement",
+   "value": "12V/1.5A adapter; a power bank must support 9V/12V PD or QC",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "TP-Link TL-WR1502X product page",
+   "read": "2026-12-09",
+   "note": "This contradicts smartgearpicks' '5V/3A'. The Beryl AX and Roam 6 AX3000 run on a plain 5V/3A source. No VPN throughput figure. Wi-Fi 1201 + 300 Mbps, 1G WAN/LAN, USB 2.0."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Amazon price",
+   "value": "$39.98",
+   "source": "https://www.amazon.com/dp/B0HL23C6JW",
+   "source_title": "TP-Link Roam 6 AX1500 Portable Wi-Fi 6 Travel Router (TL-WR1502X) (Amazon)",
+   "read": "2026-12-09",
+   "note": "Read with amzcheck.py asin."
+  },
+  {
+   "product": "Ubiquiti UniFi Travel Router (UTR)",
+   "label": "Price and VPN spec (maker)",
+   "value": "$79.00; 'WireGuard VPN supported', no throughput figure; Dual-Radio Wi-Fi 5",
+   "source": "https://store.ui.com/us/en/category/all-cloud-gateways/products/utr",
+   "source_title": "UniFi Travel Router, Ubiquiti Store",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. Shows Add to Cart but no stock text. Power draw and port count not stated."
+  },
+  {
+   "product": "general",
+   "label": "RTINGS travel-router awards",
+   "value": "Beryl AX = Best Budget; Roam 6 (TL-WR3002X) = Best Cheap ('speeds drop sharply over longer distances'); UTR = Best Ultra-Compact ('tops out at just 286Mbps', 'slows to a crawl at 50 feet')",
+   "source": "https://www.rtings.com/router/reviews/best/travel",
+   "source_title": "RTINGS Best Travel Routers",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. Page updated Nov 17, 2026. RTINGS publishes no VPN throughput and no Tailscale mention."
+  },
+  {
+   "product": "general",
+   "label": "Tailscale on stock GL.iNet firmware",
+   "value": "Supported on GL-MT3000 Beryl AX, GL-A1300 Slate Plus, GL-AXT1800 and others from firmware v4.2 (beta); not supported on GL-SFT1200 Opal or GL-MT300N-V2 Mango",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "GL.iNet docs: Tailscale",
+   "read": "2026-12-09",
+   "note": "'Not recommended' to run at the same time as the OpenVPN or WireGuard client (routing conflicts); a recommendation, not a block. TP-Link (WR3002X, WR1502X), Cudy (TR3000) and Ubiquiti (UTR) product pages do not mention Tailscale."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Minimum security firmware after the GoodCloud incident",
+   "value": "Affected V4.11.0 and earlier; resolved in V4.11.3",
+   "source": "https://www.gl-inet.com/en-us/blogs/security-updates/security-advisories-vulnerabilities-and-cves-nov-24-2026",
+   "source_title": "GL.iNet Security Advisories (Vulnerabilities and CVEs) Nov 24 2026",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. This corrects the cluster map's 4.11.2, which the advisory lists for GL-MG1300. Slate Plus GL-A1300: affected V4.5.22 and earlier, resolved V4.5.25. Rows for SFT1200, AXT1800 and MT3600BE had blank version cells in the proxy text."
+  }
+ ],
+ "unsourced": [
+  "TP-Link Roam 6 AX3000 and AX1500 WireGuard/OpenVPN throughput: none on TP-Link's US product pages; no named reviewer figure found among the RTINGS and rival pages read.",
+  "Ubiquiti UTR VPN throughput and power draw: not on Ubiquiti's US store page.",
+  "Cudy TR3000 VPN test conditions (peer, link, client/server set-up): the page gives figures only.",
+  "TP-Link US MSRP for the TL-WR3002X (for the 15% rule): the US product page shows no price.",
+  "Minimum fixed firmware for GL-SFT1200 Opal: its row in GL.iNet's Nov 24 advisory had no version text in the proxy read.",
+  "A named reviewer's measured VPN throughput for any router under $100: none found."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.6994758000000005
+ }
+}

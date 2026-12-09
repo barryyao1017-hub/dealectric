@@ -1,0 +1,81 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that a budget diesel heater's glow plug pulls 12 A (150 W) while it ignites, so the 12 V socket must handle a peak of 15 A or more (BougeRV's own FAQ). That rules out the common 12 V / 10 A car outlet on power stations such as the BLUETTI AC180.",
+ "standout": 2,
+ "standout_why": "Compared against shopandspot.com/guides/best-diesel-heater (cited). It gives no watt or amp figures for any heater. It says only that a power station or house battery 'has to run the fan and glow plug', and it never mentions car-socket limits. shelterinsider.com/hcalory-vs-vevor-diesel-heater (not cited) comes closest. It quotes forum owners reporting 7 to 12 A at start-up and VEVOR's Q&A asking for a 15 A supply, but it gives no maker's start-up figure for any heater under $200 and does not link either figure to power-station car outlets. thebrickfantastic.com returned 403, so I could not compare it. ChatGPT's own answer said only 'budget for a suitable power supply if running from a wall outlet.'",
+ "decides": "This confirms the BougeRV 5 kW as the pick for anyone running off a battery or power station. It is the only candidate whose maker publishes both the start-up draw (150 W, 12 A) and the port it needs (15 A+ peak), so a buyer can check their power source before buying. Hcalory's TC2S and TB2 publish no start-up or running draw. Their AC-DC adapter in the box (no rating given) makes a wall outlet the safe way to run them. The page should warn that the 12 V / 10 A car outlet found on many power stations is below what BougeRV asks for. Power these heaters from the battery directly, a 15 A+ port or the adapter. Stock note for ranking: on 2026-12-09 the TB2 page showed 'Out of stock' with a Pre-order button, and the TC2S page's button also read 'Pre-order'.",
+ "candidates": [
+  "BougeRV 5kW Portable Diesel Heater (110V/12V, 2026)",
+  "Hcalory TC2S",
+  "Hcalory TB2 Toolbox2"
+ ],
+ "findings": [
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026)",
+   "label": "Draw while igniting",
+   "value": "150 W starting power; 12 A while igniting (5–6 A once running)",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 5kW Outdoor Portable Diesel Heater",
+   "read": "2026-12-09",
+   "note": "Spec table: 'Working Current 5-6A (12A when ignited)', 'Starting Power 150W'. Read through r.jina.ai at offset 100000 because bougerv.com returns 429."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026)",
+   "label": "12 V port it needs",
+   "value": "15 A+ peak on the power station's 12 V DC port",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 5kW Outdoor Portable Diesel Heater (FAQ)",
+   "read": "2026-12-09",
+   "note": "FAQ on the heater not igniting on a power station, for the cigarette-lighter-to-XT60 cable: 'ensure your power station's 12V DC port supports a 15A+ peak output'. It also says 'Make sure your battery or power station can provide sufficient startup power before connecting the heater.'"
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026)",
+   "label": "Running draw",
+   "value": "10–60 W",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 5kW Outdoor Portable Diesel Heater",
+   "read": "2026-12-09",
+   "note": "Spec table 'Operating Power 10-60W'. Store price $209.99 that day, with options for Heater+Carrying Bag, Heater+JuiceGo Power and Heater+266Wh Battery. The spec table lists working voltage as 12 V; the description says '110V/12V power options'."
+  },
+  {
+   "product": "BLUETTI AC180",
+   "label": "12 V car outlet rating (example power station)",
+   "value": "12 V / 10 A, regulated",
+   "source": "https://www.bluettipower.com/products/ac180",
+   "source_title": "BLUETTI AC180 Portable Power Station",
+   "read": "2026-12-09",
+   "note": "'1 ×12V/10A (Car outlet, regulated.)' 10 A is below the 15 A+ peak BougeRV asks for and below the 12 A the heater draws while igniting. Price $499.00."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Power input",
+   "value": "12V/24V DC and 110–120 V AC (US) through an AC-DC adapter in the box; adapter rating not given",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient",
+   "read": "2026-12-09",
+   "note": "Black / US Plug+Smart Control at $149.99 (page text also says '$129.99 limited-time', which conflicts). The button read 'Add to cart Pre-order'. Altitude reference 18,000 ft. No start-up or running watts on the page. The real handle is tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient; the short handle returns 404."
+  },
+  {
+   "product": "Hcalory TB2 Toolbox2",
+   "label": "Power input and stock",
+   "value": "12V/24V; 'AC-DC power apply*1' in the box (no rating); $189.99; Out of stock / Pre-order",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2, 6L All In One Bluetooth Control",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai because storecheck returned 429. Rated 8 kW (maker), 6 L tank, 0.036–0.1 gal/h, Plateau Mode reference 20,000 ft. No start-up or running draw stated."
+  }
+ ],
+ "unsourced": [
+  "Hcalory TC2S and TB2 start-up (glow plug) and running draw: neither product page states them. Hcalory's manual PDFs (TB2: cdn.shopify.com/.../SKUK63129-TB2-diesel-heater-user-manual-1.pdf; TC2S: .../hcalory-2025-tc2s-diesel-heater-user-manual.pdf) contain no extractable text through WebFetch or r.jina.ai. The manuals.plus copy (asin B0F845B3G3) returned 403 directly and through the proxy.",
+  "Rating of the AC-DC adapter Hcalory ships with the TC2S and TB2: not stated on either page.",
+  "Cooldown and purge cycle after switch-off, and any warning against cutting power during it: not stated on the BougeRV, Hcalory TC2S or TB2 pages, and the manuals were unreadable.",
+  "A second power-station car-outlet rating: the Jackery Explorer 1000 v2 page returned 403 through the proxy, the Anker C1000 Gen 2 URL returned 404, and the EcoFlow RIVER page lists no 12 V output rating.",
+  "A named reviewer's measured start-up draw for any heater under $200: not found within the call budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.8863816000000002
+ }
+}
