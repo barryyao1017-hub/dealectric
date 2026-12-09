@@ -540,7 +540,15 @@ def sweep(checks: list[dict], out: Path, control: "bool | set[str]" = True) -> l
             hold_tabs = any(queue[o] for o in plain) and time.monotonic() - m0 < PLAIN_HEAD_START
             for origin, items in queue.items():
                 st = state[origin]
-                if not items or time.time() < st["next"] or (hold_tabs and origin not in plain):
+                if not items:   # this store is done: close its tab now, not at the end of the sweep
+                    t = tabs.pop(origin, None)
+                    if t is not None:
+                        try:
+                            t.close()
+                        except Exception:  # noqa: BLE001
+                            pass
+                    continue
+                if time.time() < st["next"] or (hold_tabs and origin not in plain):
                     continue
                 progressed = True
                 if time.monotonic() - m0 > STORE_DEADLINE or time.time() - t0 > RUN_WALL_MAX:
