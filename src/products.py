@@ -10562,6 +10562,23 @@ PRODUCTS = [
  "fit": "Shoppers who expect more than the 250 photos a month that Spypoint's Basic plan allows, but no more than 500, or who run several cameras on one shared plan.",
  "caveats": ["No permanent free plan, only the account's first month free.", 'On 2026-12-08 the bare US 1-pack (59.99 USD) was unavailable. The buyable 1-pack includes the SP350 solar panel.', 'Unlimited photos cost 144 USD/yr, more than Spypoint or Tactacam.']},
 
+{"slug": 'logitech-z407-bluetooth-computer-speakers-amazon',
+ "brand": 'Logitech',
+ "program": 'amazon:us',
+ "asin": 'B0877BPCJM',
+ "category": 'speaker',
+ "name": 'Logitech Z407 Bluetooth Computer Speakers with Subwoofer and Wireless Control',
+ "model": 'Z407',
+ "url": 'https://www.amazon.com/dp/B0877BPCJM',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Layout', '2.1: two satellites and a ported, down-firing subwoofer'), ('Subwoofer', '5.25 in, 20 W RMS, 4 Ω (GadgetGuy)'), ('Satellites', '2.5 in, 10 W, 8 Ω (GadgetGuy)'), ('Power (Logitech)', '80 W total, 20 W bass'), ('Bass response (GadgetGuy plot)', 'climbs from 40 Hz to a peak at 64 Hz'), ('Max volume (GadgetGuy)', 'a little over 90 dB, more controlled at 85 dB'), ('Inputs (Logitech)', 'Bluetooth, micro USB, 3.5 mm; up to three sources')],
+ "warranty": '1-year limited hardware warranty (Logitech)',
+ "returns": 'Free refund or replacement on Amazon until Jan 31, 2027',
+ "summary": "The deepest-reaching small desktop set here with a published response: GadgetGuy's plot of its 5.25-inch subwoofer climbs from 40 Hz to a 64 Hz peak. On Amazon it ships from and is sold by Amazon.com, in stock on 2026-12-08.",
+ "fit": 'Games, movies and music at a PC desk where a small subwoofer can sit on the floor.',
+ "caveats": ["GadgetGuy (Ray Shaw, 2021-03-14) does not describe how it measured, so its plot can't be compared directly with a Klippel measurement.", "GadgetGuy says it 'can never offer room-shaking low-bass'.", "Logitech's US page doesn't label its 80 W figure as RMS or peak.", 'It uses micro USB rather than USB-C, and GadgetGuy lists Bluetooth 4.1 with SBC.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
