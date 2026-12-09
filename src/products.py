@@ -10726,6 +10726,23 @@ PRODUCTS = [
  "fit": 'It suits buyers who will carry the station to a van, RV or campsite and want 2 kWh at about 41 lb, or who back up a fridge, router and lights that together stay under 1,500 W. It also suits anyone who runs 12 V RV gear off the 30 A Anderson port. If you need to run a microwave, space heater or several big appliances at once, the BLUETTI Elite 200 V2 (2,600 W) is the better choice. At the same $799, the Growatt INFINITY 2000 PRO gives 2,048 Wh, 2,400 W and a TT-30 RV plug.',
  "caveats": ["Checked 2026-12-08 on BLUETTI's US store: in stock, ships within 3–5 business days, $799 (compare-at $899), with the launch price ending Dec 15. BLUETTI delivers each unit separately.", '1,500 W continuous is its weak point: the Elite 200 V2 gives 2,600 W and the Growatt INFINITY 2000 PRO gives 2,400 W in the same 2 kWh class.', 'BLUETTI rates standby draw at 15 W, which slowly drains the battery if it is left on with nothing plugged in.', "In the box (BLUETTI's store): the power station, AC charging cable, car charging cable, Anderson connector, 2 Anderson terminals and a quick start guide. There is no solar charging cable; Amazon sells a separate version that includes one (B0HRYXWVV9).", "BLUETTI's Amazon listing (sold by Bluetti) was $849 on 2026-12-08, $50 above the store, with delivery Dec 22."]},
 
+{"slug": 'vevor-ic36-38qt-ice-maker-car-refrigerator',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "asin": None,
+ "category": 'electric-cooler',
+ "name": 'VEVOR IC36 Portable Car Refrigerator with Ice Making Function, 38 QT (36 L), single zone',
+ "model": 'IC36 38QT',
+ "url": 'https://www.vevor.com/car-refrigerator-c_10723/vevor-portable-car-refrigerator-freezer-w-ice-making-function-38qt-dual-zone-p_010317717542',
+ "price": 305.0,
+ "verified": '2026-12-08',
+ "specs": [('Capacity', '38 qt / 36 L, single zone (VEVOR page title)'), ('Ice making', 'Up to 30 lb (13.6 kg) of ice per 24 h (VEVOR claim)'), ('Rated power', '90 W'), ('Power inputs', '12/24 V DC and 100-240 V AC'), ('Stock', '38QT option marked Out of Stock on 2026-12-08')],
+ "warranty": "1 year (VEVOR's answer on the product page); optional paid 1-, 2- or 3-year plans",
+ "returns": '30-day returns advertised; third-party guides say free return shipping covers only damaged, defective or wrong items',
+ "summary": "VEVOR's 38 qt compressor car fridge with an ice-making function, rated by VEVOR at up to 30 lb of ice a day.",
+ "fit": 'Buyers who want an ice maker for less money and can wait for it to come back in stock.',
+ "caveats": ['Out of stock at VEVOR US on 2026-12-08.', "VEVOR's page does not say whether the ice maker runs on 12 V car power. The Q&A answer on this links to an outside file.", 'The page title says single zone but the URL says dual zone.', "The ice figure is VEVOR's own claim. No named reviewer has tested it."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

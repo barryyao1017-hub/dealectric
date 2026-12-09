@@ -1,0 +1,147 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got turns Dometic's own 12 V figure for the CFX5 55IM (1.55 Ah/h with the ice maker on, 4 °C inside, 32 °C outside) into watts or Wh per day: 1.55 × 12 V = 18.6 W, or about 446 Wh a day, so a 1,280 Wh 12 V 100 Ah battery runs it about 69 h. The results also leave out EcoFlow's 27 Wh per ice session on the original GLACIER (298 Wh ÷ 27 ≈ 11 sessions, which EcoFlow rounds to 10) and the BLUETTI MultiCooler's 0.18 kWh a day in ECO (716.8 Wh B70 ÷ 180 ≈ 4 days, but the B70 is not included).",
+ "standout": 2,
+ "standout_why": "I compared against the pages ChatGPT got. Dometic's en-us CFX5 55IM page (cited) prints 1.55 Ah/h but gives no Wh per day and no battery hours. EcoFlow US FAQ page 4 says the GLACIER can't make ice on 12 V alone, but it has no energy per ice session. That 0.027 kWh figure is on EcoFlow's Philippines FAQ page 101, which was not in the results. The VEVOR page (cited) gives 90 W and 30 lb a day, but nothing per kg. Smart Home Explorer and Spaziou (cited) give no ice-making energy figure for any unit. ChatGPT's table also showed 'Not confirmed' as a value for VEVOR. The derived per-day and per-charge numbers are new, but the inputs are partly on cited pages.",
+ "decides": "The derived numbers back a 12 V pick of Dometic CFX5 55IM. It is the only ice-maker fridge whose maker publishes a 12 V DC draw with the ice maker running (18.6 W average). It is in stock: $920 on Amazon (sold by Amazon.com, only 3 left) and $959.99 at Dometic US (sale ends Dec 9). The original EcoFlow GLACIER, which ChatGPT picked, is a weak choice. It can't make ice on 12 V without its plug-in battery, and its only US listing is a refurbished unit marked Sold out/pre-order at $639. The current GLACIER Classic does not claim an ice maker. So under the page rules the GLACIER gets no row and is named once as the one shoppers assume. Our row that fits is the BLUETTI MultiCooler, at {price:bluetti-multicooler-42-qt}. It is the battery-run segment pick, about 4 days per B70 by BLUETTI's ECO figure and 70 h shown by GearJunkie's display. The B70 is not included, and I found no BLUETTI statement on ice-making on 12 V. VEVOR IC36 (our brand) is out of stock.",
+ "candidates": [
+  "Dometic CFX5 55IM",
+  "BLUETTI MultiCooler",
+  "EcoFlow GLACIER (original)",
+  "VEVOR IC36",
+  "STMHOM 40QT Car Refrigerator with Ice Maker"
+ ],
+ "findings": [
+  {
+   "product": "Dometic CFX5 55IM",
+   "label": "12 V average draw with ice maker on",
+   "value": "18.6 W (about 446 Wh/day)",
+   "source": "https://www.dometic.com/en-us/product/cfx5-55im-electric-cooler-97000050756",
+   "source_title": "CFX5 55IM Electric Cooler | Dometic",
+   "read": "2026-12-08",
+   "note": "Dometic spec: 1.55 Ah/h at 12 V DC, 4 °C inside, ice maker on in maintenance mode, 32 °C ambient. 1.55 × 12 = 18.6 W; 18.6 × 24 = 446 Wh/day."
+  },
+  {
+   "product": "Dometic CFX5 55IM",
+   "label": "Hours on a 12 V 100 Ah LiFePO4 battery, ice maker on",
+   "value": "about 69 h",
+   "source": "https://www.dometic.com/en-us/product/cfx5-55im-electric-cooler-97000050756",
+   "source_title": "CFX5 55IM Electric Cooler | Dometic",
+   "read": "2026-12-08",
+   "note": "12.8 V × 100 Ah = 1,280 Wh; 1,280 ÷ 18.6 W = 68.8 h, ignoring the low-voltage cutoff. Uses Dometic's 32 °C figure."
+  },
+  {
+   "product": "Dometic CFX5 55IM",
+   "label": "Price and stock, Dometic US",
+   "value": "$959.99 (sale from $1,199.99, ends Dec 9 11:59 PM); dispatched within 1-2 business days",
+   "source": "https://www.dometic.com/en-us/product/cfx5-55im-electric-cooler-97000050756",
+   "source_title": "CFX5 55IM Electric Cooler | Dometic",
+   "read": "2026-12-08",
+   "note": "55 L, 12/24 V DC + 100-240 V AC, 55 W rated AC input, 44.44 lb. The page says 'integrated ice maker' but doesn't say how it makes ice."
+  },
+  {
+   "product": "Dometic CFX5 55IM",
+   "label": "Price on Amazon",
+   "value": "$920.00 (list $1,200), sold and shipped by Amazon.com, only 3 left",
+   "source": "https://www.amazon.com/dp/B0DVLZL61N",
+   "source_title": "Dometic CFX Electric Cooler | CFX5 & CFX3 Series (variant CFX5-55L IM, model 97000050756)",
+   "read": "2026-12-08",
+   "note": "ASIN B0DVLZL61N with variant CFX5-55L IM selected. Free delivery Sun Dec 13."
+  },
+  {
+   "product": "BLUETTI MultiCooler",
+   "label": "Days on one B70 battery (ECO)",
+   "value": "about 4.0 days (96 h); BLUETTI claims 'up to 3 days'",
+   "source": "https://bluettipower.eu/products/multicooler-camping-fridge",
+   "source_title": "BLUETTI Multicooler Camping Fridge (EU store)",
+   "read": "2026-12-08",
+   "note": "FAQ: 0.18 kWh per day in ECO mode, conditions not stated. B70 = 716.8 Wh, 'not included in the MultiCooler'. 716.8 ÷ 180 = 3.98 days. The EU page says 'Multicooler is discontinued' (EU only; the US store lists it as available)."
+  },
+  {
+   "product": "BLUETTI MultiCooler",
+   "label": "Measured runtime and ice output (GearJunkie, Matt Bento, 2025-05-30)",
+   "value": "display estimated 70 h on a full battery; food kept 4 days at 70 °F room; about 9 small cubes in 25 min from up to 1 L of water",
+   "source": "https://gearjunkie.com/food-hydration/bluetti-multicooler-review",
+   "source_title": "BLUETTI MultiCooler Review | GearJunkie",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The review gives no Wh or % used by ice making, only that it drains the battery faster than fridge mode."
+  },
+  {
+   "product": "BLUETTI MultiCooler",
+   "label": "US store price and specs",
+   "value": "$699.00, available; 42 qt / 40 L fridge + 9.5 qt / 9 L ice compartment; 52.9 lb; AC 200 W max, solar 200 W max",
+   "source": "https://www.bluettipower.com/products/multicooler-portable-refrigerator",
+   "source_title": "MultiCooler Portable Fridge | BLUETTI",
+   "read": "2026-12-08",
+   "note": "US price and stock from storecheck search plus the .js via proxy (one variant, 69900 cents, available). Capacity, weight and inputs from the EU page. US copy: '3-in-1 design: fridge, freezer, and ice maker'."
+  },
+  {
+   "product": "EcoFlow GLACIER (original)",
+   "label": "Ice sessions per 298 Wh plug-in battery",
+   "value": "about 11 by arithmetic, 10 by EcoFlow's FAQ",
+   "source": "https://www.ecoflow.com/ph/support/faq?page=101",
+   "source_title": "Welcome to EcoFlow Support (GLACIER FAQ)",
+   "read": "2026-12-08",
+   "note": "EcoFlow: 0.027 kWh per ice session at 25 °C ambient, 15 °C water. 298 ÷ 27 = 11.0. Same FAQ: about 40 h refrigeration, 19 h freezer, 'ice can be made 10 times' per charge. 27 Wh ÷ 18 cubes = 1.5 Wh per cube."
+  },
+  {
+   "product": "EcoFlow GLACIER (original)",
+   "label": "Ice making on 12 V",
+   "value": "Not on a 12 V car charger alone; needs the plug-in battery (24 V or AC works without it)",
+   "source": "https://www.ecoflow.com/us/support/faq?category=glacier&page=4",
+   "source_title": "GLACIER | EcoFlow Product FAQs | EcoFlow US",
+   "read": "2026-12-08",
+   "note": "The same FAQ says the GLACIER puts ice-making power first and pauses zone cooling while it makes ice."
+  },
+  {
+   "product": "EcoFlow GLACIER (original)",
+   "label": "US availability",
+   "value": "Only a refurbished unit, $639, marked Sold out / pre-order",
+   "source": "https://us.ecoflow.com/products/glacier-portable-refrigerator-refurbished",
+   "source_title": "EcoFlow GLACIER Portable Refrigerator (Refurbished)",
+   "read": "2026-12-08",
+   "note": "The US product URL ChatGPT cited now opens the GLACIER Classic, which claims no ice maker; all variants there are Sold out/pre-order. Two Amazon searches returned only GLACIER Classic ASINs. Under the page rule (nobody sells it new in the US) it gets no row."
+  },
+  {
+   "product": "EcoFlow GLACIER Classic",
+   "label": "Ice maker",
+   "value": "No ice-maker claim; 298 Wh battery, 39-43 h at 39 °F",
+   "source": "https://us.ecoflow.com/products/glacier-portable-refrigerator",
+   "source_title": "EcoFlow GLACIER Classic Portable Fridge Freezer",
+   "read": "2026-12-08",
+   "note": "This is the 'assumed to have it' product to name once. Prices run from $499 (35 L, no battery) to $809, all Sold out/pre-order on 2026-12-08."
+  },
+  {
+   "product": "VEVOR IC36",
+   "label": "Upper-bound energy per kg of ice",
+   "value": "≤159 Wh per kg (≤2,160 Wh per 13.6 kg day)",
+   "source": "https://www.vevor.com/car-refrigerator-c_10723/vevor-portable-car-refrigerator-freezer-w-ice-making-function-38qt-dual-zone-p_010317717542",
+   "source_title": "VEVOR Portable Car Refrigerator with Ice Making Function (IC36)",
+   "read": "2026-12-08",
+   "note": "90 W rated × 24 h = 2,160 Wh; ÷ 13.6 kg = 159 Wh/kg. This is a ceiling from rated power, not a measured figure. $305 for 38 qt (36 L), marked Out of Stock. VEVOR is a program brand, so this is our row if it comes back."
+  },
+  {
+   "product": "STMHOM 40QT Car Refrigerator with Ice Maker",
+   "label": "Amazon listing",
+   "value": "$266.00, In Stock, sold by Shixin store; claims ice within 5 min, 16.5 lb/24 h; ice making and refrigeration can't run together",
+   "source": "https://www.amazon.com/dp/B0DD7865QZ",
+   "source_title": "STMHOM 40QT Car Refrigerator with Ice Maker 12V Electric Cooler",
+   "read": "2026-12-08",
+   "note": "Listing-only claims: no rated watts, and the listed '1.92 kWh annual energy' isn't usable. Battery is extra. 46% five-star on 2,572 ratings. No named review found, so it shouldn't win on this listing alone."
+  }
+ ],
+ "unsourced": [
+  "BLUETTI MultiCooler ice-making energy per batch or watts: not given on the US product page, its .js, the EU spec block or GearJunkie. The MacRumors and Fstoppers reviews were not opened.",
+  "Whether the BLUETTI MultiCooler can make ice on 12 V car power without the B70: the BLUETTI pages and GearJunkie don't say.",
+  "Dometic CFX5 55IM ice-making time and method (tray vs plate): the en-us product page doesn't say. The support article 'Using the ice maker (only CFX3 55IM)' covers the CFX3, and I didn't open the CFX5 manual.",
+  "VEVOR IC36 ice-making power and whether it makes ice on 12 V DC: the page gives only 90 W rated, and a Q&A answer links to an external file.",
+  "Mass of an EcoFlow GLACIER 18-cube batch, needed to compare Wh per kg with VEVOR: not on the FAQ pages I read.",
+  "STMHOM rated power in watts: the listing has only an implausible 1.92 kWh annual figure."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.8855203999999997
+ }
+}
