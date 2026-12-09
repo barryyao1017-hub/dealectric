@@ -10709,6 +10709,23 @@ PRODUCTS = [
  "fit": 'A car, home or camp kit where a 63 mm head and three cells are fine.',
  "caveats": ['$71.99 is a flash-sale price, limited to 10 per person. The page gives no end date.', 'The page estimates delivery for Dec 12-21.', 'Weighs 492 g before its three 21700 cells, so it is not a pocket light.']},
 
+{"slug": 'bluetti-elite-200-mini',
+ "brand": 'BLUETTI',
+ "program": 'awin:bluetti_us',
+ "category": 'power-station',
+ "name": 'BLUETTI Elite 200 mini Portable Power Station, 2,009.6 Wh LiFePO4, 1,500 W',
+ "model": 'Elite 200 mini (EL200M-US-GY-SPFUS-00)',
+ "url": 'https://www.bluettipower.com/products/elite-200-mini-portable-power-station',
+ "price": 799.0,
+ "list_price": 899.0,
+ "verified": '2026-12-08',
+ "specs": [('Battery size', '2,009.6 Wh LiFePO4; 6,000+ cycles to at least 80% capacity (BLUETTI)'), ('Continuous AC output', "1,500 W; 3,000 W surge (BLUETTI's Amazon listing)"), ('Price ceiling', "$799 at BLUETTI's US store (compare-at $899); BLUETTI says this price ends Dec 15"), ('Weight you can carry', "41.4 lb (BLUETTI's Amazon listing; its spec chart gives 40.4 lb); 22.9 L body; BLUETTI says it is 22% lighter and 19% smaller than the Elite 200 V2"), ('Outlet type', "4× 120 V AC outlets (BLUETTI's Amazon listing); 12 V/30 A Anderson port, up to 360 W, for RV DC loads; 12 V/10 A car socket"), ('Solar input', 'Up to 1,000 W; 80% in 107 min on solar (BLUETTI)'), ('AC charging', "80% in 77 min (BLUETTI); 1,500 W max AC input (BLUETTI's Amazon listing)"), ('UPS', '10 ms switchover (BLUETTI)'), ('Standby draw', '15 W (BLUETTI)'), ('Noise', '35 dB (BLUETTI)')],
+ "warranty": "3-year manufacturer warranty according to BLUETTI's Amazon listing (read 2026-12-08). BLUETTI's own warranty-period table (24 to 72 months, depending on the model) has no Elite 200 mini row yet. Claims need proof of purchase from a BLUETTI official store or an authorized seller, and the warranty covers only the country of purchase.",
+ "returns": "30 days from purchase if the item is complete, unused and in its original package; BLUETTI may refuse used products. Return shipping is deducted from the refund, and the refund is issued within 14 business days after the unit reaches BLUETTI's warehouse (BLUETTI refund policy, read 2026-12-08).",
+ "summary": "The Elite 200 mini is BLUETTI's compact 2 kWh station: 2,009.6 Wh of LiFePO4 rated for 6,000+ cycles, with 1,500 W of continuous AC (3,000 W surge) from four 120 V outlets and a 12 V/30 A Anderson port for RV DC loads. At $799 it costs $150 less than the Elite 200 V2's $949 store price and weighs about 41 lb, roughly 22% less, but its inverter delivers 1,100 W less.",
+ "fit": 'It suits buyers who will carry the station to a van, RV or campsite and want 2 kWh at about 41 lb, or who back up a fridge, router and lights that together stay under 1,500 W. It also suits anyone who runs 12 V RV gear off the 30 A Anderson port. If you need to run a microwave, space heater or several big appliances at once, the BLUETTI Elite 200 V2 (2,600 W) is the better choice. At the same $799, the Growatt INFINITY 2000 PRO gives 2,048 Wh, 2,400 W and a TT-30 RV plug.',
+ "caveats": ["Checked 2026-12-08 on BLUETTI's US store: in stock, ships within 3–5 business days, $799 (compare-at $899), with the launch price ending Dec 15. BLUETTI delivers each unit separately.", '1,500 W continuous is its weak point: the Elite 200 V2 gives 2,600 W and the Growatt INFINITY 2000 PRO gives 2,400 W in the same 2 kWh class.', 'BLUETTI rates standby draw at 15 W, which slowly drains the battery if it is left on with nothing plugged in.', "In the box (BLUETTI's store): the power station, AC charging cable, car charging cable, Anderson connector, 2 Anderson terminals and a quick start guide. There is no solar charging cable; Amazon sells a separate version that includes one (B0HRYXWVV9).", "BLUETTI's Amazon listing (sold by Bluetti) was $849 on 2026-12-08, $50 above the store, with delivery Dec 22."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
