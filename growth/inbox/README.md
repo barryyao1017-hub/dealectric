@@ -56,6 +56,14 @@ due.
    link; build, check the pages that gained a link, publish. Then its other products and pages (the brand onboarding
    recipe, as for Rexing on 2026-12-04) and a code ask. A large onboarding (more than ~8 records) may be started as its own Claude
    session; the report says which.
+   **impact.com approvals** (since 2026-12-08; ~48 brands pending from the 12-08 Marketplace sweep, DLC-424): the
+   entry goes under `impact` in `src/links.json`. Read it in the Agent Chrome at app.impact.com (Google sign-in as
+   barrryyao@gmail.com): Brands -> Active Contracts (`/secure/mediapartner/campaigns/mp-view-io-by-campaign-flow.ihtml`)
+   lists each joined brand with its Tracking Link (`https://<host>/c/7945788/<ad>/<campaign>` = `base`, `ad`,
+   `campaign`) and a Terms link (`...?c=<campaign>`: Online Sale rate = `rate`, Attribution Window = `cookie_days`).
+   Follow `<base>?subId1=test` with curl -L to read the store it lands on (= `home`; a click ID `im_ref`/`irclickid`
+   must be on the landing URL). Add `clusters`, then onboard as above. Code asks go to the brand's own sourced address
+   or Impact's in-app message to the brand.
 5. **Other program work the mail calls for**: accepting a network invitation to join a program; answering a
    network's or brand's questions about our site, traffic sources or promotion methods (truthfully, from the repo and
    D1); fixing a page or link a brand says is wrong (with `tools/setfact.py` for product facts); retiring a code a

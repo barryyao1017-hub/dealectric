@@ -123,8 +123,10 @@ SAME_HOST = [{"www.soundcore.com", "us.soundcore.com"}]
 NO_JSON = {"store.creality.com"}
 # CJ, Awin and Rakuten click hosts: never requested, never followed (a request there is a click on our account).
 AFFILIATE = re.compile(r"(^|\.)(tkqlhce|anrdoezrs|dpbolvw|jdoqocy|kqzyfj|qksrv|emjcd|awin1|awin|zenaps|linksynergy)\.(com|net)$", re.I)
+IMPACT_HOST = re.compile(r"(^|\.)(sjv\.io|pxf\.io|ojrq\.net|evyy\.net|7eer\.net|ihlx\.net)$", re.I)
+IMPACT_PATH = re.compile(r"^/c/7945788/\d+/\d+")
 # The query parameter each network carries our sub-ID in, as worker/src/index.js sets it; any other network is Awin's.
-SUB_KEY = {"cj": "sid", "rakuten": "u1", "goaffpro": "sub_id", "bixgrow": "utm_content"}
+SUB_KEY = {"cj": "sid", "rakuten": "u1", "goaffpro": "sub_id", "bixgrow": "utm_content", "impact": "subId1"}
 LISTING = re.compile(r"^(/[a-z]{2}(-[a-z]{2})?)?(/(collections|collection|products|search|pages|shop|category|categories|catalog)(/.*)?)?$", re.I)
 NOT_FOUND_TITLE = re.compile(r"<title[^>]*>[^<]*(\b404\b|not found|page not found|no longer available)[^<]*</title>", re.I)
 AVAIL = re.compile(r"schema\.org/(InStock|OutOfStock|SoldOut|Discontinued|PreOrder|PreSale|BackOrder|LimitedAvailability|OnlineOnly|InStoreOnly)", re.I)
@@ -138,7 +140,8 @@ class Refused(Exception):
 
 def guard(url: str) -> None:
     s = urlsplit(url)
-    if AFFILIATE.search(s.hostname or ""):
+    # impact.com tracking links: sjv.io / pxf.io / ojrq.net hosts or a brand's vanity host, always /c/<partner>/<ad>/<campaign>
+    if AFFILIATE.search(s.hostname or "") or IMPACT_HOST.search(s.hostname or "") or IMPACT_PATH.match(s.path):
         raise Refused(f"not followed: {s.hostname} is a CJ/Awin/Rakuten click host (a request there counts as a click)")
     if re.search(r"/cart(\.js|/|$)", s.path):
         raise Refused(f"not requested: {s.path} is a cart endpoint")

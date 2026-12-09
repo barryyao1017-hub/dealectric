@@ -6,7 +6,8 @@
   "awin_joined_unused": "Also joined on Awin 2026-11-03 but not linked yet: hansmaker (mid 118139; its store shows $8,999/$9,999 on machines resellers list at $2,199-2,999 and tags them Pre-Order, so no page until the prices make sense), Minoston (117721), OM Digital (129303). Awin's My Offers table never loaded in a background tab on 11-03; the brands' My Creative pages list no voucher creatives. 2026-11-06: hansmaker still parked (prices); Zendure marked unused (US store sold out, DLC-170). Yose Power (CJ) never linked (e-bike batteries, DLC-140). 2026-11-17: hansmaker still parked (store lists $9,999 on items with a $299 compare price); Engwe (65774) joined 11-13 but its Awin program tracks only the EU store engwe-bikes-eu.com, so it is left out as non-US. Also joined and not linked (2026-11-17 research): Coolzy (78638; US store coolzy.com/us had the Coolzy-Pro sold out with restock 'late 2026 or early 2027', only a bed tent and a hose in stock, and 74% 1-star on Trustpilot), NothingProjector (75408; the host Awin credits, nothingprojector.com, is the European store priced in euros, the US store is elsewhere).",
   "rakuten": "Rakuten Advertising (since 2026-11-06): link = https://click.linksynergy.com/deeplink?id=<publisher id>&mid=<advertiser mid>&murl=<urlencoded destination>&u1=<sub-ID>. Publisher id 5ip7Zy3Dkto (site 613226). Deep links made in Links -> Deep Links.",
   "goaffpro": "GoAffPro (since 2026-12-04, Attack Shark): one portal per store (<store>.goaffpro.com). Link = <store product URL>?ref=<referral code>&sub_id=<sub-ID>; tracking is the store's own JS (no redirect host), so a plain HTTP request records nothing. Worker writes the sub-ID into sub_id.",
-  "bixgrow": "BixGrow brand portal (Shopify app; 2026-12-08, Lumary at affiliate.lumarysmart.com). No click host: link = <any store URL>?bg_ref=<ref>; the store's BixGrow tracker sets bgaffilite_id=<ref> with a 30-day expiry and a bgclick_id. The Worker writes its sub-ID into utm_content (BixGrow does not report it back; it only keeps the slug/click visible in the store's analytics). Sales show in the portal only; nothing syncs them to D1."
+  "bixgrow": "BixGrow brand portal (Shopify app; 2026-12-08, Lumary at affiliate.lumarysmart.com). No click host: link = <any store URL>?bg_ref=<ref>; the store's BixGrow tracker sets bgaffilite_id=<ref> with a 30-day expiry and a bgclick_id. The Worker writes its sub-ID into utm_content (BixGrow does not report it back; it only keeps the slug/click visible in the store's analytics). Sales show in the portal only; nothing syncs them to D1.",
+  "impact": "impact.com (partner account 7945788 'Dealectric (Agentify LLC)', since 2026-12-08: the appeal, ticket #937555, opened the Marketplace and the pre-qualified brands joined at once, DLC-424). Each brand has its own tracking base https://<brand tracking host>/c/7945788/<ad id>/<campaign id> (shown in Brands -> Active Contracts, column Tracking Link; the host is sjv.io / pxf.io or the brand's own vanity domain). Deep link: append ?subId1=<sub-ID>&u=<urlencoded destination>; Impact 301s to the destination with im_ref / irclickid (checked 2026-12-08 for all 11 with curl; a first visit hops through ojrq.net for its cookie sync). A u= host the brand does not allow falls back to its default landing page without the click id (JMGO: us.jmgo.com), so destinations must be on 'home'. The Worker writes its sub-ID into subId1. Sales: Partner API GET /Mediapartners/<AccountSID>/Actions (Basic auth SID:token), polled by the Worker cron once Worker secrets IMPACT_SID and IMPACT_TOKEN exist (the account had no API token on 12-08; creating one is Barry's: Settings -> API -> Create Access Token). Terms per brand from its contract (Brands -> Active Contracts -> Terms)."
  },
  "cj": {
   "soundcore": {
@@ -1202,6 +1203,157 @@
    "rate": "12-18%",
    "cookie_days": 30,
    "note": "Joined 2026-12-08 (Barry: 'BixGrow', DLC-431; invited by Shelly, shelly@lumarysmart.com). Account in the name Jiayi Yao, login saved by agent-vault (account 105b2dfb-8676-4e0f-8ef8-b51a00b07c9d). Tiers by commissionable sales: 12% to $1,500, 15% to $5,000, 17% to $8,000, 18% above; 30-day cookie. Link checked 2026-12-08 in the Agent Chrome: ?bg_ref=sUCJhjBgsx sets bgaffilite_id and bgclick_id cookies (expiry 30 days). Affiliate coupon JIAYIBX (10% off entire order, credited to us) does not apply over Lumary's current sale prices. Payment details in the portal are Barry's (not set). Replaces cj:lumary for Lumary's records."
+  }
+ },
+ "impact": {
+  "jmgo": {
+   "name": "JMGO",
+   "campaign": "53581",
+   "ad": "3917815",
+   "base": "https://affiliate.jmgo.com/c/7945788/3917815/53581",
+   "home": "https://global.jmgo.com/",
+   "rate": "4-7%",
+   "cookie_days": 30,
+   "clusters": [
+    "projector"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store global.jmgo.com (Shopify, USD; Impact's default landing). Payout by SKU group: 6-7% on listed projector SKUs, 5% on accessories, 0% on four 2026 bundle SKUs, 4% on all other. No paid search on JMGO terms. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "fossibot": {
+   "name": "FOSSiBOT",
+   "campaign": "28655",
+   "ad": "2218290",
+   "base": "https://usfossibot.sjv.io/c/7945788/2218290/28655",
+   "home": "https://us.fossibot.com/",
+   "rate": "5%",
+   "cookie_days": 30,
+   "clusters": [
+    "power-station",
+    "solar-kit"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Impact name 'us.fossibot'. Store us.fossibot.com (Shopify, USD). 5% on online sales. No bidding on Fossibot terms or 'portable power station'/'solar generator'. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "lithink": {
+   "name": "LiThink",
+   "campaign": "59921",
+   "ad": "4110620",
+   "base": "https://lithinkus.pxf.io/c/7945788/4110620/59921",
+   "home": "https://lithink.com/",
+   "rate": "6%",
+   "cookie_days": 30,
+   "clusters": [
+    "lithium-battery"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Impact name 'LiThink US'. Store lithink.com (USD). 6% on online sales. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "satechi": {
+   "name": "Satechi",
+   "campaign": "50830",
+   "ad": "3845641",
+   "base": "https://satechi.pxf.io/c/7945788/3845641/50830",
+   "home": "https://satechi.com/",
+   "rate": "5%",
+   "cookie_days": 30,
+   "clusters": [
+    "usb-c-charger",
+    "wireless-charger",
+    "power-bank"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store satechi.com (USD). 5% on online sales. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "ravpower": {
+   "name": "RAVPower",
+   "campaign": "21526",
+   "ad": "1809767",
+   "base": "https://zebaoaffiliateprogram.pxf.io/c/7945788/1809767/21526",
+   "home": "https://www.ravpower.com/",
+   "rate": "3-8%",
+   "cookie_days": 30,
+   "clusters": [
+    "usb-c-charger",
+    "power-bank",
+    "wireless-charger"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store www.ravpower.com (Shopify, USD). 8% on items, 3% on the 'GG LINK' category, 0% on shipping protection and tips. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "uperfect": {
+   "name": "UPERFECT",
+   "campaign": "15155",
+   "ad": "1226533",
+   "base": "https://uperfect.sjv.io/c/7945788/1226533/15155",
+   "home": "https://uperfect.com/",
+   "rate": "10%",
+   "cookie_days": 30,
+   "clusters": [
+    "portable-monitor"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store uperfect.com (Shopify, USD; www.uperfect.com is the same store). 10% on online sales. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "tapo": {
+   "name": "TP-Link Tapo",
+   "campaign": "42255",
+   "ad": "3280858",
+   "base": "https://tplinksystemsinc.sjv.io/c/7945788/3280858/42255",
+   "home": "https://us.store.tapo.com/",
+   "rate": "10%",
+   "cookie_days": 30,
+   "clusters": [
+    "security-camera",
+    "pet-camera"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Impact name 'TP-Link Systems Inc'; the link lands on the Tapo US store us.store.tapo.com (USD), so it credits Tapo products only (TP-Link routers are not on it). 10% on online sales. Codes: any program-issued or public code may be used. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "anran": {
+   "name": "ANRAN",
+   "campaign": "56843",
+   "ad": "4004966",
+   "base": "https://anran.pxf.io/c/7945788/4004966/56843",
+   "home": "https://anran-cctv.com/",
+   "rate": "10%",
+   "cookie_days": 30,
+   "clusters": [
+    "security-camera"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store anran-cctv.com (USD). 10% on online sales. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "arcctv": {
+   "name": "ARCCTV",
+   "campaign": "56844",
+   "ad": "4004972",
+   "base": "https://arcctvlife.sjv.io/c/7945788/4004972/56844",
+   "home": "https://arcctvlife.com/",
+   "rate": "10%",
+   "cookie_days": 30,
+   "clusters": [
+    "security-camera"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store arcctvlife.com (USD). 10% on online sales. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "eviqo": {
+   "name": "EVIQO",
+   "campaign": "59724",
+   "ad": "4101416",
+   "base": "https://eviqo.pxf.io/c/7945788/4101416/59724",
+   "home": "https://eviqo.io/",
+   "rate": "12%",
+   "cookie_days": 30,
+   "clusters": [
+    "ev-charger"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store eviqo.io (USD). 12% on online sales. A second contract, 'EVIQO - Amazon Seller' (campaign 59889, eviqoamazonseller.sjv.io), also joined; not used (our Amazon links carry our own Associates tag). Contract: last click, 30-day attribution window, actions lock 45 days after month end."
+  },
+  "fenderaudio": {
+   "name": "Fender Audio",
+   "campaign": "57772",
+   "ad": "4035390",
+   "base": "https://fenderaudionorthamerica.sjv.io/c/7945788/4035390/57772",
+   "home": "https://fenderaudio.com/",
+   "rate": "10%",
+   "cookie_days": 30,
+   "clusters": [
+    "headphones"
+   ],
+   "note": "Joined 2026-12-08 on the impact.com Marketplace (pre-qualified, approved at once; DLC-424). Store fenderaudio.com (Shopify, USD). 10% on online sales. Contract: last click, 30-day attribution window, actions lock 45 days after month end."
   }
  }
 }

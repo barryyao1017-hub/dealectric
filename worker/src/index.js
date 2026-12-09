@@ -42,6 +42,7 @@ export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil(pollCj(env).catch((e) => console.error("cj poll failed", e)));
     ctx.waitUntil(pollRakuten(env).catch((e) => console.error("rakuten poll failed", e)));
+    ctx.waitUntil(pollImpact(env).catch((e) => console.error("impact poll failed", e)));
     ctx.waitUntil(syncMeta(env).catch((e) => console.error("dashboard meta sync failed", e)));
     ctx.waitUntil(refreshDashCache(env).catch((e) => console.error("dashboard cache refresh failed", e)));
   },
@@ -317,8 +318,8 @@ async function handleGo(url, request, env, ctx) {
   const viaApp = url.searchParams.get("via") === "app";
   const dest = new URL(viaApp && entry.store_url ? entry.store_url : entry.url);
   // Sub-ID parameter per network: CJ sid, Rakuten u1 (2026-11-06), GoAffPro sub_id (2026-12-04), BixGrow utm_content
-  // (2026-12-08; BixGrow does not report it back), Awin clickref.
-  const subKey = { cj: "sid", rakuten: "u1", goaffpro: "sub_id", bixgrow: "utm_content" }[entry.network] || "clickref";
+  // (2026-12-08; BixGrow does not report it back), impact.com subId1 (2026-12-08), Awin clickref.
+  const subKey = { cj: "sid", rakuten: "u1", goaffpro: "sub_id", bixgrow: "utm_content", impact: "subId1" }[entry.network] || "clickref";
   dest.searchParams.set(subKey, `${slug}.${clickId}`);
 
   const cf = request.cf || {};
@@ -643,6 +644,43 @@ async function pollRakuten(env) {
       });
     }
     if (rows.length < 1000) break;
+  }
+}
+
+// impact.com (2026-12-08, DLC-424): no postback either, so the cron reads the Partner API's Actions over the last 35 days
+// of action dates (the API allows 45), which also catches a reversal while the action is that young. Auth is Basic
+// <Account SID>:<access token> (Worker secrets IMPACT_SID and IMPACT_TOKEN; until they exist this does nothing). Each
+// action is one order; subId1 is our <slug>.<clickid>. A reversed action keeps its id and turns State REVERSED, so it is
+// stored as the original line plus a negative "<id>:REVERSED" line, like a CJ correction. Not yet run against the live
+// API (no token on 12-08): check the first poll's log once the secrets are set.
+async function pollImpact(env) {
+  if (!env.IMPACT_SID || !env.IMPACT_TOKEN) return;
+  const auth = `Basic ${btoa(`${env.IMPACT_SID}:${env.IMPACT_TOKEN}`)}`;
+  const iso = (d) => d.toISOString().slice(0, 19) + "Z";
+  const now = new Date();
+  let next = `/Mediapartners/${env.IMPACT_SID}/Actions?` + new URLSearchParams({
+    ActionDateStart: iso(new Date(now - 35 * 864e5)), ActionDateEnd: iso(now), PageSize: "1000" });
+  for (let page = 0; next && page < 10; page++) {
+    const r = await fetch(`https://api.impact.com${next}`, { headers: { authorization: auth, accept: "application/json" } });
+    if (!r.ok) throw new Error(`impact actions ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    const body = await r.json();
+    const rows = body.Actions;
+    if (!Array.isArray(rows)) throw new Error("impact actions: no Actions list");
+    for (const a of rows) {
+      const slug = String(a.SubId1 || "").split(".")[0];
+      const when = Date.parse(a.EventDate || "");
+      const base = {
+        network: "impact", advertiser: LINKS[slug]?.brand || a.CampaignName || `impact ${a.CampaignId}`,
+        currency: a.Currency || "USD", sub_id: clip(a.SubId1 || "", 200),
+        event_date: Number.isNaN(when) ? String(a.EventDate || "") : new Date(when).toISOString(), voucher: clip(a.PromoCode || "", 60),
+      };
+      const payout = num(a.IntendedPayout ?? a.Payout), amount = num(a.IntendedAmount ?? a.Amount);
+      await recordSale(env, { ...base, txn_id: clip(String(a.Id), 200), commission: payout, sale: amount });
+      if (a.State === "REVERSED" && payout) {
+        await recordSale(env, { ...base, txn_id: clip(`${a.Id}:REVERSED`, 200), commission: -payout, sale: amount == null ? null : -amount });
+      }
+    }
+    next = body["@nextpageuri"] || "";
   }
 }
 
