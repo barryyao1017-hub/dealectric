@@ -228,6 +228,9 @@ def tracked_link(p, dest=None):
     if net == "bixgrow":   # BixGrow brand portal (2026-12-08, Lumary): no click host; the store's BixGrow tracker reads bg_ref
         # (our referral id) and sets its 30-day cookie; utm_content is the slot the Worker writes its sub-ID into
         return (dest + ("&" if "?" in dest else "?") + f"bg_ref={prog['ref']}&utm_content={p['slug']}", "BixGrow", prog)
+    if net == "impact":   # impact.com (2026-12-08, DLC-424): each brand's own tracking base /c/<partner>/<ad>/<campaign>;
+        # u = the destination (must be on the brand's store, else Impact drops it), subId1 = the sub-ID (links.json _notes)
+        return (f"{prog['base']}?subId1={p['slug']}&u={quote(dest, safe='')}", "impact.com", prog)
     if net == "rakuten":   # Rakuten Advertising deep link (2026-11-06, Anker SOLIX); u1 carries the sub-ID like sid/clickref
         return (f"https://click.linksynergy.com/deeplink?id={prog['id']}&mid={prog['mid']}&murl={quote(dest, safe='')}&u1={p['slug']}", "Rakuten Advertising", prog)
     return (f"https://www.awin1.com/cread.php?awinmid={prog['mid']}&awinaffid={AWIN_AFFID}&clickref={p['slug']}&ued={quote(dest, safe='')}", "Awin", prog)
@@ -3096,13 +3099,14 @@ def and_list(xs):
 def networks_html():
     """DLC-79: the disclosure's network sentence, from the programs the live products use (products.py) and the
     approved programs in links.json, so it moves when a brand goes live instead of being retyped."""
-    names = {"cj": "CJ Affiliate", "awin": "Awin", "rakuten": "Rakuten Advertising", "goaffpro": "GoAffPro", "bixgrow": "BixGrow", "amazon": "Amazon Associates"}
+    names = {"cj": "CJ Affiliate", "awin": "Awin", "rakuten": "Rakuten Advertising", "goaffpro": "GoAffPro", "bixgrow": "BixGrow", "impact": "impact.com", "amazon": "Amazon Associates"}
     used = {}
     for p in PRODUCTS:
         used.setdefault(p["program"].split(":")[0], set()).add(p["brand"])
     nets = [n for n in names if n in used]
     count = {1: "one affiliate network", 2: "one of two affiliate networks", 3: "one of three affiliate networks",
-             4: "one of four affiliate networks", 5: "one of five affiliate networks", 6: "one of six affiliate networks"}[len(nets)]
+             4: "one of four affiliate networks", 5: "one of five affiliate networks", 6: "one of six affiliate networks",
+             7: "one of seven affiliate networks", 8: "one of eight affiliate networks"}[len(nets)]
     parts = and_list(f"<strong>{names[n]}</strong> ({', '.join(sorted(used[n], key=str.lower))})" for n in nets)
     live = {p["program"] for p in PRODUCTS}
     idle = {}

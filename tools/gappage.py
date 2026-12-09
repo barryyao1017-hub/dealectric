@@ -57,7 +57,7 @@ def programs() -> dict:
     out = {"amazon:us": "Amazon Associates (any product sold on amazon.com)"}
     # goaffpro / bixgrow: brand store portals (since 12-04 / 12-08). Left out until 12-08, so the page tools saw no
     # GoAffPro brand as a partner and refused its records ("program not approved").
-    for net in ("cj", "awin", "rakuten", "goaffpro", "bixgrow"):
+    for net in ("cj", "awin", "rakuten", "goaffpro", "bixgrow", "impact"):
         for k, v in links.get(net, {}).items():
             if v.get("unused") or v.get("live") is False:   # joined but deliberately not linked (e.g. Zendure: no US
                 continue                                    # product, DLC-170), or its link credits nothing

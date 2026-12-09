@@ -28,7 +28,8 @@ DRAFTS = ROOT / "growth/gapmine/drafts"
 COUPONS = ROOT / "src/coupons.json"
 CONTROL = "ZZNOTACODE7Q"
 SOURCE = {"awin": "{b}'s affiliate code (Awin)", "cj": "{b}'s affiliate code (CJ Affiliate)",
-          "rakuten": "{b}'s affiliate code (Rakuten Advertising)", "brand site": "printed on {b}'s own US site ({d})"}
+          "rakuten": "{b}'s affiliate code (Rakuten Advertising)", "impact": "{b}'s affiliate code (impact.com)",
+          "brand site": "printed on {b}'s own US site ({d})"}
 
 
 def kind_value(terms: str) -> tuple[str, float] | None:
