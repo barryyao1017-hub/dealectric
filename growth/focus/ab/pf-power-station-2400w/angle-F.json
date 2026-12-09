@@ -1,0 +1,175 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got states that on 2026-12-08 three of its five picks were sold out at their makers' stores (BLUETTI AC200L $899, EcoFlow DELTA 2 Max $1,049, DELTA 3 Max Plus $1,199) and a fourth (Elite 300) is a February 2027 pre-order. The stations rated 2,400 W continuous that can be ordered today run from $599 (Pecron F2000LFP, 1,920 Wh, store and Amazon) and $799 (Growatt INFINITY 2000 PRO, 2,048 Wh, in stock, but both its extra batteries are sold out) to $899 (EcoFlow DELTA 3 Max, ships by Dec 15).",
+ "standout": 3,
+ "standout_why": "Powerbencher (cited, 2026-11-23) gives no prices or dates, only 'check price' links. It also lists the Anker F2600 and DELTA 2 Max without stock status. EcoFlow's DELTA 2 Max page (cited) shows a price, but every variant is unavailable and ChatGPT did not say so. BLUETTI's AC200L page (cited) is out of stock at $899, and ChatGPT quoted 'around $899' as if it could be bought. VerifiedWatts and the BLUETTI manual carry no prices. ChatGPT quoted the DELTA 3 Max Plus at $1,449; EcoFlow's store lists it at $1,199, sold out. No result mentions the Pecron F2000LFP or the stock state of Growatt's extra batteries.",
+ "decides": "This confirms ChatGPT's under-$1,000 pick, the DELTA 3 Max at $899 (it ships by Dec 15), as the in-stock pick at that price. It knocks the AC200L, DELTA 2 Max and DELTA 3 Max Plus off the buy-now list. It also adds a cheaper in-stock tier: Pecron F2000LFP at $599, the lowest $/Wh of the stations I read ($0.31/Wh), though no named reviewer tested it and its spec is the maker's claim. Our in-stock linkable row is the Growatt INFINITY 2000 PRO at {after:growatt-infinity-2000-pro}. It has a TT-30, but the 'expandable to 6,144 Wh' claim does not hold today because both INFINITY 2000 extra batteries are sold out. BLUETTI Elite 200 V2 (2,600 W, 2,073.6 Wh) is the best of ours on watts, but it ships early January 2027. FOSSiBOT F2400 US is sold out at $669 and must not be shown as available.",
+ "candidates": [
+  "EcoFlow DELTA 3 Max",
+  "EcoFlow DELTA 2 Max",
+  "EcoFlow DELTA 3 Max Plus",
+  "BLUETTI AC200L",
+  "BLUETTI Elite 300",
+  "BLUETTI Elite 200 V2",
+  "Anker SOLIX C2000 Gen 2",
+  "Growatt INFINITY 2000 PRO",
+  "Pecron F2000LFP",
+  "FOSSiBOT F2400",
+  "Dabbsson DBS2100 Pro",
+  "ALLPOWERS S2000 Pro",
+  "Jackery Explorer 2000 v2 (left out: 2,200 W)",
+  "Dabbsson 2000L (left out: 2,200 W)",
+  "Anker SOLIX F2600"
+ ],
+ "findings": [
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Maker store price and ship notice",
+   "value": "$899.00 (compare-at $1,199); orders on or after Dec 3 ship by Dec 15",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Max Series Portable Power Station (2048Wh)",
+   "read": "2026-12-08",
+   "note": "Read from the variant JSON via the r.jina.ai proxy (storecheck got HTTP 429) and from the storecheck search text. The base variant shows available. Specs from the same page: 2,400 W continuous, 4,800 W surge, X-Boost 3,400 W (resistive only), 2,048 Wh, 20.3 kg. Detachable Wheels variant $1,299."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Amazon price",
+   "value": "$899.00; 1,471 ratings, 86% five-star",
+   "source": "https://www.amazon.com/dp/B0FQV6LMVX",
+   "source_title": "EF ECOFLOW DELTA 3 Max Portable Power Station, 2048Wh LFP Battery, 2400W",
+   "read": "2026-12-08",
+   "note": "Read with amzcheck asin. Same price as EcoFlow's store."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus",
+   "label": "Maker store price and stock",
+   "value": "$1,199.00 (compare-at $1,599), unavailable; every Max Plus variant unavailable",
+   "source": "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Max Series Portable Power Station (2048Wh)",
+   "read": "2026-12-08",
+   "note": "Variant JSON via proxy. The page text says remaining Max Plus orders ship mid-January. ChatGPT quoted $1,449. Spec: 3,000 W continuous, 6,000 W surge, 2,048 Wh."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Maker store price and stock",
+   "value": "$1,049.00 (compare-at $1,299), all 22 variants unavailable",
+   "source": "https://us.ecoflow.com/products/delta-2-max-portable-power-station",
+   "source_title": "EcoFlow DELTA 2 Max Portable Power Station",
+   "read": "2026-12-08",
+   "note": "Read from the variant JSON via r.jina.ai. ChatGPT cited this page and Off-Grid Source at $1,049 without saying it is sold out at EcoFlow."
+  },
+  {
+   "product": "BLUETTI AC200L",
+   "label": "Maker store price and stock",
+   "value": "$899.00, available: false",
+   "source": "https://www.bluettipower.com/products/ac200l-portable-power-station",
+   "source_title": "BLUETTI AC200L Portable Power Station | 2,400W,2,048Wh",
+   "read": "2026-12-08",
+   "note": "storecheck product: one variant, sold out."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Price through our link and ship date",
+   "value": "Store $1,299.00; $1,234.05 with code DEALECTRIC; PRE-ORDER, ships early February 2027",
+   "source": "https://www.bluettipower.com/products/elite-300-portable-power-station",
+   "source_title": "BLUETTI Elite 300 (Dealectric record bluetti-elite-300)",
+   "read": "2026-12-08",
+   "note": "Figures from our cart-tested record (cart test 2026-12-09), used as given. 2,400 W continuous, 3,014.4 Wh, TT-30. $/Wh at link price = 1,234.05 / 3,014.4 = $0.41."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Price through our link and ship date",
+   "value": "Store $949.00; $901.55 with code DEALECTRIC; PRE-ORDER, ships early January 2027",
+   "source": "https://www.bluettipower.com/products/elite-200-v2-portable-power-station",
+   "source_title": "BLUETTI Elite 200 V2 (Dealectric record bluetti-elite-200-v2)",
+   "read": "2026-12-08",
+   "note": "From our cart-tested record. 2,600 W continuous (3,900 W Power Lifting is resistive only), 2,073.6 Wh. $0.43/Wh."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "Store price and ship date",
+   "value": "$1,199.99; PRE-ORDER, ships Mar 23, 2027",
+   "source": "https://www.ankersolix.com/products/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2 (Dealectric record anker-solix-c2000-gen-2)",
+   "read": "2026-12-08",
+   "note": "From our record. My own storecheck read of /products/c2000-gen2 returned HTTP 404 today. ChatGPT cited Anker's '8-15 week' delay and a $999 Lowe's price for the C2000X Gen 2, which I did not open."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Maker store price and stock",
+   "value": "$799.00 (compare-at $1,349), available",
+   "source": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-08",
+   "note": "storecheck search. Page: 2,048 Wh, 2,400 W (3,400 W Watt+ is resistive only), TT-30 and 30 A Anderson, 1,800 W AC charging, 1,200 W solar, 4,000+ cycles. $0.39/Wh. No code applies (our record)."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Extra battery stock",
+   "value": "INFINITY 2000 Pro Extra Battery $749.00, available: false; INFINITY 2000 Extra Battery $499.00, available: false",
+   "source": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+   "source_title": "INFINITY 2000 Pro Extra Battery",
+   "read": "2026-12-08",
+   "note": "Same storecheck search. The 'expandable up to 6,144 Wh' claim cannot be bought from Growatt today."
+  },
+  {
+   "product": "Pecron F2000LFP",
+   "label": "Maker store price and stock",
+   "value": "$599.00 (compare-at $1,797), available",
+   "source": "https://www.pecron.com/products/pecron-f2000lfp-portable-power-station-2400w-1920wh",
+   "source_title": "PECRON F2000LFP Portable Power Station 2400W 1920Wh",
+   "read": "2026-12-08",
+   "note": "storecheck search. Maker claims: 2,400 W continuous, 3,000 W surge, 1,920 Wh LiFePO4, 3,500+ cycles to 80%, 1,800 W AC charging (0-80% in 55 min), 1,200 W solar. $/Wh = 599 / 1,920 = $0.31, lowest of the stations read. No named test found."
+  },
+  {
+   "product": "Pecron F2000LFP",
+   "label": "Amazon price",
+   "value": "$599.00; 719 ratings",
+   "source": "https://www.amazon.com/dp/B0HTQB4NN1",
+   "source_title": "PECRON Portable Power Station F2000 LFP, 1920Wh LFP Battery, 2400W AC",
+   "read": "2026-12-08",
+   "note": "amzcheck asin. Same price as Pecron's store. Non-program brand, so this is a rival row with an Amazon link."
+  },
+  {
+   "product": "FOSSiBOT F2400",
+   "label": "Maker store price and stock by variant",
+   "value": "US Version (Green/Black) $669.00, available: false; EU Version $899.00 shows 'Pre order / Coming soon'",
+   "source": "https://www.fossibot.com/products/fossibot-f2400",
+   "source_title": "FOSSiBOT F2400 Portable Power Station | 2,400W 2,048Wh",
+   "read": "2026-12-08",
+   "note": "Variant JSON via r.jina.ai (storecheck product got HTTP 429). storecheck search showed $669 'available', which was misleading: that flag comes from the EU variant. Page: 2,400 W continuous, 4,800 W surge, 48.5 lb, not expandable, DC 12 V 25 A RV port only (no TT-30), 500 W solar, 1,100 W AC charging; cycle rating given as both 4,000+ and 3,500+ on the same page."
+  },
+  {
+   "product": "Dabbsson DBS2100 Pro",
+   "label": "Amazon price",
+   "value": "$799.00; 285 ratings, 83% five-star",
+   "source": "https://www.amazon.com/dp/B0DGFTVC4J",
+   "source_title": "Dabbsson 2150Wh Portable Power Station 2400W, Expandable to ... 12.9kWh, NEMA TT-30 Port ... DBS 2100Pro",
+   "read": "2026-12-08",
+   "note": "amzcheck asin. 2,150 Wh, 2,400 W, TT-30 per the listing title. $0.37/Wh."
+  },
+  {
+   "product": "general",
+   "label": "Rival page coverage",
+   "value": "Powerbencher's 2,400 W list gives no prices and no stock status; no unit tested (usable Wh assumed at 85%)",
+   "source": "https://powerbencher.com/stories/by-size/best-2400w-portable-power-stations/",
+   "source_title": "Best 2400W Portable Power Stations (2026)",
+   "read": "2026-12-08",
+   "note": "It lists the Jackery Explorer 2000 v2 at 2,200 W, which is under the line. It does not tie 2,400 W to the 20 A outlet."
+  }
+ ],
+ "unsourced": [
+  "A named reviewer's usable-Wh or output test of the Pecron F2000LFP or FOSSiBOT F2400 (not searched within the call budget; both rest on maker claims)",
+  "The Anker SOLIX C2000 Gen 2 continuous AC figure from Anker's own page today (my read of /products/c2000-gen2 returned 404; ChatGPT's result title says 2,400 W)",
+  "Lowe's price for the Anker C2000X Gen 2 ($999 in ChatGPT's answer): not opened",
+  "Anker SOLIX F2600 current US price and stock: not read",
+  "DJI Power 2000 US price: the Amazon search returned no matching DJI Power 2000 listing, and DJI's store was not read",
+  "ALLPOWERS R2500 V2 / S2000 Pro stock today: taken from our records only (S2000 Pro is NMC and derates to 2,000 W below about 60%)"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.8660757000000003
+ }
+}

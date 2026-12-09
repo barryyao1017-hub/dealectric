@@ -1,0 +1,103 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got works the frame size and frame rate out for a 2 m standing person. EINSTAR 2's infrared frame covers the body in 2 bands at about 65 m² of frame per second. RANGE 3 and RANGE 3 Pro need 3 bands at about 14 m²/s, EZ GO needs 4 bands, and the $230 Lynx needs 5 bands at 1 m²/s. RANGE 3's own formula puts its infrared error at 2.05 mm over 2 m.",
+ "standout": 2,
+ "standout_why": "I compared against The Printer Review's 'Best 3D Scanners for People and Faces' and 'How to 3D Scan a Person' (both cited, dated 2026-11-30) and ChatGPT's two answers. They list the raw inputs: EINSTAR 2 1,170 × 1,385 mm at 40 fps, RANGE 3 687 × 672 mm at 30 fps, and RANGE 3's formula 0.05 mm + 1 mm/m. They give pass counts only for the Otter (3, from Creality). None of them turns frame size into bands around a 2 m person, frame size times fps into coverage per second, or the formula into an error at 2 m. None mentions the Lynx, which 3DMakerpro lists for 'human bodies'.",
+ "decides": "It confirms EINSTAR 2 as the pick for a person, who cannot hold still for long. Its infrared frame is the only one tall enough to cover 2 m in 2 bands, and it sweeps about 4.7 times the frame area per second of RANGE 3. RANGE 3 stays the value pick at {price:revopoint-range-3} (record still to be added; $369 store, read 2026-12-08). It needs one extra band, and its maker formula gives about 2 mm of error at 2 m. The Lynx's maker range of 100-2,000 mm reaches 2 m and it costs less. But it needs 5 bands at about 1/65 of EINSTAR 2's coverage rate, so it is not a pick for whole people.",
+ "candidates": [
+  "EINSTAR 2",
+  "Revopoint RANGE 3",
+  "Revopoint RANGE 3 Pro",
+  "EINSTAR EZ GO",
+  "3DMakerpro Lynx",
+  "Creality CR-Scan Otter",
+  "Creality CR-Scan Ferret Pro"
+ ],
+ "findings": [
+  {
+   "product": "EINSTAR 2",
+   "label": "Bands to cover a 2 m standing person (infrared)",
+   "value": "2 bands",
+   "source": "https://www.einstar.com/pages/einstar-2-specs",
+   "source_title": "EINSTAR 2 Specs | Official EINSTAR Website",
+   "read": "2026-12-08",
+   "note": "2,000 / 1,385 mm = 1.44, rounded up to 2. Using the 1,170 mm side gives 1.71, still 2. The spec page gives IR Rapid max FOV 1,170 × 1,385 mm but no distance for it (IR working distance 160-1,400 mm). The same page lists one 'Laser Class: Class 2' and no infrared class."
+  },
+  {
+   "product": "EINSTAR 2",
+   "label": "Frame area swept per second (infrared)",
+   "value": "64.8 m²/s",
+   "source": "https://www.einstar.com/products/einstar-2",
+   "source_title": "EINSTAR 2: Easy Wireless Handheld 3D Scanner",
+   "read": "2026-12-08",
+   "note": "1.170 m × 1.385 m = 1.620 m², × 40 fps (product page: IR VCSEL up to 40 fps) = 64.8 m²/s. The product page also says full-body capture takes about 60 s and calls the infrared light eye-safe. Price $899, regular $1,249, read 2026-12-08. This is a maker-figure ceiling, not a measured rate."
+  },
+  {
+   "product": "Revopoint RANGE 3",
+   "label": "Bands to cover a 2 m standing person (VCSEL)",
+   "value": "3 bands",
+   "source": "https://store.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3: AI-Powered Wide-Area 3D Scanner",
+   "read": "2026-12-08",
+   "note": "2,000 / 687 mm = 2.91, rounded up to 3, at the furthest distance (687 × 672 mm at 1,000 mm). The near frame is 113 × 134 mm at 200 mm. Class 1. Store price $369 (Pro $459), no pre-order text, 'free shipping, 3-5 business days delivery'."
+  },
+  {
+   "product": "Revopoint RANGE 3",
+   "label": "Frame area swept per second (VCSEL)",
+   "value": "9.2-13.9 m²/s",
+   "source": "https://store.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3: AI-Powered Wide-Area 3D Scanner",
+   "read": "2026-12-08",
+   "note": "0.687 m × 0.672 m = 0.462 m², × 20-30 fps (maker VCSEL range) = 9.2-13.9 m²/s. That is about 1/4.7 of EINSTAR 2 at the top of the range. RANGE 3 Pro's VCSEL mode is identical."
+  },
+  {
+   "product": "Revopoint RANGE 3",
+   "label": "Maker volumetric error over a 2.0 m person (VCSEL)",
+   "value": "2.05 mm",
+   "source": "https://store.revopoint3d.com/products/range3-wireless-handheld-3d-scanner",
+   "source_title": "Revopoint RANGE 3: AI-Powered Wide-Area 3D Scanner",
+   "read": "2026-12-08",
+   "note": "0.05 mm + 1 mm × 2.0 m = 2.05 mm. The page calls this a lab figure ('Actual results may vary'). RANGE 3 Pro VCSEL is the same 2.05 mm. The Pro's laser mode gives 0.03 + 0.2 × 2.0 = 0.43 mm but works only at 200-600 mm."
+  },
+  {
+   "product": "EINSTAR EZ GO",
+   "label": "Bands to cover a 2 m standing person (infrared)",
+   "value": "4 bands",
+   "source": "https://www.einstar.com/products/ez-go",
+   "source_title": "EINSTAR EZ GO: AI-Powered Wireless 3D Scanner for Phones",
+   "read": "2026-12-08",
+   "note": "2,000 / 660 mm = 3.03, rounded up to 4 (IR Rapid 610 × 660 mm at 800 mm). The page gives no fps, so I could not work out m²/s. It lists 6,550,000 points/s and Class 1 for both modes. $899, regular $999, 'In stock, ready to ship'. No full-body wording."
+  },
+  {
+   "product": "3DMakerpro Lynx",
+   "label": "Bands to cover a 2 m standing person and frame area per second",
+   "value": "5 bands; 1.0 m²/s",
+   "source": "https://store.3dmakerpro.com/products/lynx",
+   "source_title": "Lynx 3D Scanner – 3DMakerpro",
+   "read": "2026-12-08",
+   "note": "2,000 / 400 mm = 5 bands (single capture 250 × 400 mm, working distance 400-900 mm). 0.25 × 0.40 = 0.10 m², × 10 fps = 1.0 m²/s, about 1/65 of EINSTAR 2. The maker lists 'human bodies' and objects of 100-2,000 mm, light source NIR, but gives no eye-safety class. Standard $230 (regular $459), US/CA only. Minimum PC: i5 8th gen, 16 GB RAM, MX250 2 GB."
+  },
+  {
+   "product": "Creality CR-Scan Otter",
+   "label": "Passes for a full body (maker method, as reported)",
+   "value": "3 passes in about 90 s",
+   "source": "https://theprinterreview.com/guides/3d-scan-a-person",
+   "source_title": "How to 3D Scan a Person: Modes, Hold Times, Eye Safety | The Printer Review",
+   "read": "2026-12-08",
+   "note": "The Printer Review reports Creality's turntable method: head to chest, chest to knees, knees to feet, 'Do not repeat the scan'. Creality's store page (read 2026-12-08, $719, compare-at $899) gives no frame, fps or eye-safety class, so I could not derive bands or m²/s."
+  }
+ ],
+ "unsourced": [
+  "EINSTAR 2 infrared FOV distance: the specs page gives 1,170 × 1,385 mm with no distance, so the band count assumes this is the frame at the far end of its 160-1,400 mm range.",
+  "Creality CR-Scan Ferret Pro frame, working distance and fps: creality.com puts them in a spec image only, and the wiki manual has no spec table. 560 × 820 mm and 30 fps appear only in retailer listings (PB Tech, Geekbuying), so I did not use them.",
+  "Creality CR-Scan Otter and Pika NIR frame sizes: neither store page states one, so I could not work out bands or m²/s.",
+  "Volumetric error formulas for EINSTAR 2, EZ GO and Lynx: none published on the maker pages I read, so error at 2 m cannot be compared for them.",
+  "Any named, measured full-body scan test (time, bands or error on a real person) for any candidate: none found. All body times are maker claims."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 20,
+  "cost_usd_list": 1.8008063999999997
+ }
+}

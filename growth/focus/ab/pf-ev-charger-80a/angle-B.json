@@ -1,0 +1,120 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got works out what 80 A saves on a car you can buy today. Ford's FAQ caps every 2024–2025 F-150 Lightning at 48 A (11.3 kW), so 80 A gives it nothing. A 2027 Cadillac Escalade IQ's 205 kWh pack goes from 20% to 80% in about 6.4 h at 19.2 kW, against about 10.7 h at 11.5 kW. That puts the charge inside one night only with 80 A.",
+ "standout": 2,
+ "standout_why": "I compared against Plug & Range (best-80-amp, updated 2026-11-21), Plug & Pylon (best-80-amp, 2026-10-01) and EV Charger Lab (best-80-amp, 2026-10-30). Plug & Range and Plug & Pylon already give cost per kW ($31.25/kW for the Grizzl-E). Plug & Range names only the 2022–2023 Lightning Extended Range as an 80 A car and lists no others. Plug & Pylon names no car. EV Charger Lab lists 'F-150 Lightning Extended Range: 19.2 kW standard' with no years, which Ford's FAQ contradicts for 2024–2025. It also lists the GM Ultium option but gives no battery sizes. None of the three gives charge hours for a named car at 80 A versus 48 A, and none mentions the 2027 Escalade IQ making 19.2 kW standard.",
+ "decides": "This sets the opening line on whether to buy 80 A at all, not which charger wins. It holds only for cars whose maker states 80 A / 19.2 kW: 2022–23 Lightning ER, the 5WT and 8WT Silverado EV WT trims (GM spec guide), the Lucid Air Pure, and the 2027 Escalade IQ. Every 2024–25 Lightning is out. Within the line, Grizzl-E Ultimate 80A stays the pick on price per kW ($599.99, $31.25/kW). Our Autel 80A wins the segment of more amp settings plus a store discount: $969 through our link is $50.47/kW, $369.01 more than the Grizzl-E. The Enphase IQ EV Charger 2 is $3,120.06 and out of stock at Platt, so it should not be ranked.",
+ "candidates": [
+  "Grizzl-E Ultimate 80A",
+  "Autel MaxiCharger 80A 19.2kW",
+  "FLO Home X8",
+  "Enphase IQ EV Charger 2 (80 A)"
+ ],
+ "findings": [
+  {
+   "product": "Ford F-150 Lightning",
+   "label": "Onboard AC charger limit by model year",
+   "value": "2022–2023 Extended Range 80 A (19.2 kW); 2022–2023 Standard Range and all 2024–2025 48 A (11.3 kW)",
+   "source": "https://www.ford.com/support/how-tos/electric-vehicles/f-150-lightning/f-150-lightning-charging-frequently-asked-questions",
+   "source_title": "F-150 Lightning Charging Frequently Asked Questions | Ford",
+   "read": "2026-12-08",
+   "note": "Ford's wording: 'The F-150 Lightning cannot charge faster than the capability of its onboard charger.' The table only shows when read through the r.jina.ai proxy. An 80 A charger adds nothing over 48 A for any 2024–2025 Lightning."
+  },
+  {
+   "product": "Cadillac Escalade IQ / IQL (2027)",
+   "label": "Battery and stated Level 2 rate at 19.2 kW",
+   "value": "205 kWh; 'charge up to 36 miles in about an hour with 19.2 kW'",
+   "source": "https://www.cadillac.com/electric/escalade-iq/specs",
+   "source_title": "2027 Escalade IQ specs | Cadillac",
+   "read": "2026-12-08",
+   "note": "Direct fetch returned 403; read through r.jina.ai. The page does not give the onboard module by trim. InsideEVs (Iulian Dnistran) says a 19.2 kW onboard charger is standard on all 2027 trims, while 2026 Luxury and Sport had 11.5 kW: https://insideevs.com/news/810603/2027-cadillac-escalade-nacs-home-charging-upgrade/"
+  },
+  {
+   "product": "Cadillac Escalade IQ (2027)",
+   "label": "Hours from 20% to 80%, 80 A vs 48 A (derived)",
+   "value": "6.4 h at 19.2 kW vs 10.7 h at 11.5 kW",
+   "source": "https://www.cadillac.com/electric/escalade-iq/specs",
+   "source_title": "2027 Escalade IQ specs | Cadillac",
+   "read": "2026-12-08",
+   "note": "205 kWh × 0.60 = 123 kWh. 123 ÷ 19.2 = 6.4 h; 123 ÷ 11.5 = 10.7 h. Gross energy, no charging losses."
+  },
+  {
+   "product": "Cadillac Escalade IQ (2027)",
+   "label": "Miles added in an 8-hour night (derived)",
+   "value": "about 288 mi at 80 A vs about 173 mi at 48 A",
+   "source": "https://www.cadillac.com/electric/escalade-iq/specs",
+   "source_title": "2027 Escalade IQ specs | Cadillac",
+   "read": "2026-12-08",
+   "note": "36 mi/h × 8 = 288. The 48 A figure assumes miles scale with power: 36 × 11.5 ÷ 19.2 = 21.6 mi/h × 8 = 173."
+  },
+  {
+   "product": "Chevrolet Silverado EV WT (2026)",
+   "label": "Onboard charging module by trim",
+   "value": "19.2 kW on 5WT (Extended Range) and 8WT (Max Range); 11.5 kW on 4WT (Standard Range)",
+   "source": "https://www.gmupfitter.com/wp-content/uploads/2026/07/2026-Silverado-EV-Specification-Guide-072726.pdf",
+   "source_title": "2026 Silverado EV Specification Guide | GM Upfitter",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The guide also lists '(K2O) 19.2 kW high voltage Charging Module. Not available on 4WT.' It has a row reading 41 mi/hour at 19.2 kW, but the extracted table does not show which trim each row belongs to, so that figure is left out of the derivation. The guide gives no battery kWh."
+  },
+  {
+   "product": "Lucid Air Pure",
+   "label": "Range added per hour at 80 A (maker)",
+   "value": "up to 80 mi per hour at 80 A / 19.2 kW",
+   "source": "https://lucidmotors.com/knowledge/ownership/charging/home-charging",
+   "source_title": "Home Charging | Lucid Motors",
+   "read": "2026-12-08",
+   "note": "Footnote: 'only achievable with Lucid Air Pure when connected to an 80-amp (19.2kW) AC home charging station.' Scaled to 48 A: 80 × 48 ÷ 80 = about 48 mi/h, assuming miles scale with power."
+  },
+  {
+   "product": "Grizzl-E Ultimate 80A",
+   "label": "Price and cost per kW",
+   "value": "$599.99; $31.25 per kW",
+   "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate",
+   "source_title": "Grizzl-E Ultimate 80A | United Chargers",
+   "read": "2026-12-08",
+   "note": "$599.99 ÷ 19.2 kW = $31.25. The page shows no was-price and no sale end date. Adjustable 16–80 A; J1772 or NACS; 25 ft cable; 3- or 5-year warranty; ships after 2–4 days of processing plus 3–5 days of delivery."
+  },
+  {
+   "product": "Autel MaxiCharger 80A 19.2kW",
+   "label": "Price and cost per kW",
+   "value": "store $1,029.00 = $53.59/kW; through our link $969.00 = $50.47/kW",
+   "source": "https://store.autelenergy.com/products/autel-maxicharger-ac-home-80a-19-2kw-ev-charger",
+   "source_title": "MaxiCharger 80A 19.2kW Residential EV Charger | Autel Energy",
+   "read": "2026-12-08",
+   "note": "Product .js read through r.jina.ai: $1,029.00, compare-at $1,299.00, available. The $969 link price comes from the record's cart test. $1,029 ÷ 19.2 = $53.59; $969 ÷ 19.2 = $50.47. That is $369.01 more than the Grizzl-E through our link ($969 − $599.99), or $429.01 at store price."
+  },
+  {
+   "product": "Enphase IQ EV Charger 2 (IQ-EVSE-NA-1100-0100-1420, 6–80 A)",
+   "label": "Price, cost per kW and stock",
+   "value": "$3,120.06; $162.50 per kW; 0 in stock",
+   "source": "https://www.platt.com/p/2243508/enphase/iq-ev-charger-2-na-single-phase-capable-up-to-80a-type-1-tethered-hardwired-cellular/ephiqevsena1100010",
+   "source_title": "Enphase IQ EV Charger 2, NA, 6-80A | Platt Electric Supply",
+   "read": "2026-12-08",
+   "note": "$3,120.06 ÷ 19.2 = $162.50. Platt shows '0 in stock' company-wide. The listing also claims 22.1 kW on NACS, which I did not check."
+  },
+  {
+   "product": "FLO Home X8",
+   "label": "Store price (currency not stated)",
+   "value": "1,499.00 on store.flo.com, a Canadian store",
+   "source": "https://store.flo.com/en/products/flo-home-x8",
+   "source_title": "FLO Home X8 - Smart Level 2 EV Charger | FLO Store",
+   "read": "2026-12-08",
+   "note": "The en-us URL redirects to /en. The page mentions Québec rebates and free shipping across Canada and says nothing about US shipping. This is not a US price, so no cost per kW is given."
+  }
+ ],
+ "unsourced": [
+  "FLO Home X8 US retail price. FLO's store redirects to a Canadian page with no currency shown.",
+  "Leviton EV800 price and spec. I did not get to its page within the call budget.",
+  "Silverado EV battery kWh from GM. The 2026 upfitter spec guide lists no kWh, so no Silverado hours were derived.",
+  "Silverado EV miles per hour at 19.2 kW for a named trim. The GM guide's 41 mi/h row could not be tied to a trim.",
+  "Onboard charger on the 2026 GMC Sierra EV and Hummer EV. Search found only a California DriveClean listing and GMC copy about the external PowerShift charger, not a maker spec for the onboard module.",
+  "Price of the Cadillac Lyriq 19.2 kW onboard option on cadillac.com. EV Charger Lab says +$1,480, but I did not open the configurator.",
+  "Breaker size on the Grizzl-E Ultimate product page. It does not state one; the 100 A figure comes from the cluster rules, not from this read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 2.0338278000000005
+ }
+}

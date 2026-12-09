@@ -1,0 +1,95 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that Ford's own FAQ rates 2024–2025 F-150 Lightnings, both Standard and Extended Range, at 48 A (11.3 kW), with 80 A only on 2022–2023 Extended Range trucks. None names the GM truck trims that do take 19.2 kW (2026 Silverado EV WT 5WT/8WT, not 4WT). None says Enphase's 80 A unit ships with a J1772 connector only, its NACS connector sold separately, and its 22.1 kW NACS figure applies only at 277 V.",
+ "standout": 2,
+ "standout_why": "Plug & Range (cited in chat 2) says most EVs stop at 48 A and names only the 2022–2023 F-150 Lightning Extended Range as an exception. It does not say Ford cut 2024–2025 Extended Range trucks to 48 A, names no GM trim, and leaves out Enphase and FLO. The Charge Curve HCS-80 review says the HCS-80 gives 64 A but does not cover the IQ EV Charger 2. Pages cited in chat 1: the Enphase data sheet does list the J1772-only 80 A SKU, but ChatGPT's table still gave Enphase a 'native NACS option'. The Grizzl-E, Autel and FLO pages say nothing about which cars can use 80 A. ChatGPT's own answer said only 'Many EVs max out at 48 amps', with no models named.",
+ "decides": "This sets the after-section's opening line. 80 A pays off only for a short list of cars: a 2022–2023 Lightning Extended Range, a Silverado EV WT 5WT/8WT, or a Lucid with a 19.2 kW onboard charger (not confirmed from Lucid's own page). A 2024–2025 Lightning owner gains nothing over 48 A. On the makers' own figures, the four true 80 A units (Grizzl-E Ultimate, Autel MaxiCharger 80A, FLO Home X8, Enphase IQ EV Charger 2 1100 SKU) all give 19.2 kW at 240 V, so power doesn't separate them. The ranking falls to the next buyer figures. Connector: none of the four is confirmed to deliver 80 A through a NACS plug, because Grizzl-E's NACS variant has no stated rating, Enphase's NACS connector is sold separately and Autel needs an adapter. Then price: Grizzl-E $599.99 against Autel's store price of $1,029.00. That confirms Grizzl-E first and Autel second on smart features (Wi-Fi, Bluetooth, Ethernet, ALM/DLB). The Enphase HCS-80 is left off the page because it gives 64 A.",
+ "candidates": [
+  "Grizzl-E Ultimate 80A",
+  "Autel MaxiCharger 80A 19.2kW",
+  "FLO Home X8",
+  "Enphase IQ EV Charger 2 (IQ-EVSE-NA-1100-0100-1420, 6-80 A)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "F-150 Lightning onboard charger by model year",
+   "value": "2022–2023 Extended Range: 80 A (19.2 kW); 2022–2023 Standard Range: 48 A (11.3 kW); 2024–2025 Extended and Standard Range: 48 A (11.3 kW)",
+   "source": "https://www.ford.com/support/how-tos/electric-vehicles/f-150-lightning/f-150-lightning-charging-frequently-asked-questions",
+   "source_title": "F-150 Lightning Charging Frequently Asked Questions | Ford",
+   "read": "2026-12-08",
+   "note": "Ford's wording. The page says the truck cannot charge faster than its onboard charger allows. Read through r.jina.ai because a direct fetch truncated the page before this block. No 2026 line on the page."
+  },
+  {
+   "product": "general",
+   "label": "2026 Silverado EV WT onboard charging module",
+   "value": "19.2 kW module on 5WT and 8WT; 11.5 kW on 4WT (the 19.2 kW K2O module is 'Not available on 4WT')",
+   "source": "https://www.gmupfitter.com/wp-content/uploads/2026/07/2026-Silverado-EV-Specification-Guide-072726.pdf",
+   "source_title": "2026 Silverado EV Specification Guide (GM Upfitter, 07/27/26)",
+   "read": "2026-12-08",
+   "note": "Guide covers the WT only. GM's own PowerShift home charger is listed as 'up to 19.2kW of charging, 80-amp, requiring a hardwired connection'. LT/RST/Trail Boss not covered."
+  },
+  {
+   "product": "Enphase IQ EV Charger 2",
+   "label": "80 A SKU, connector and power by voltage",
+   "value": "IQ-EVSE-NA-1100-0100-1420 (cellular): 6–80 A; J1772 factory-installed, NACS sold separately; J1772 up to 19.2 kW, NACS up to 22.1 kW",
+   "source": "https://enphase.com/download/iq-ev-charger-2-data-sheet",
+   "source_title": "IQ EV Charger 2 data sheet (DSH-00847-5.0-EN-2026-06-30)",
+   "read": "2026-12-08",
+   "note": "Footnote: 277 V charging is not supported with J1772, so the 22.1 kW NACS figure is a 277 V (commercial) number. At a 240 V home, 80 A = 19.2 kW. Other figures: NEMA 4, −40 to 131 °F, 25 ft, 5-year limited warranty, UL 2594 listed. No breaker size stated. Read through r.jina.ai."
+  },
+  {
+   "product": "Enphase HCS-80",
+   "label": "Actual output vs model number",
+   "value": "64 A",
+   "source": "https://thechargecurve.com/home-ev-chargers/enphase-hcs-80-review",
+   "source_title": "Enphase HCS-80 Review: 64 Amps on an 80-Amp Circuit | The Charge Curve",
+   "read": "2026-12-08",
+   "note": "The '80' in the name is the circuit size. Left off the page as just short of the 80 A line."
+  },
+  {
+   "product": "FLO Home X8",
+   "label": "Output, power by voltage, enclosure, listing",
+   "value": "80 A (6–80 A); 19.2 kW @ 240 VAC, 16.6 kW @ 208 VAC; Type 4X; −40 to 122 °F; UL listed to UL2594 (E522576); J1772 only; 25 ft; 5 years residential",
+   "source": "https://www.flo.com/wp-content/uploads/2025/09/flo-home-x8-specsheet-en-d-2025-08-09.pdf",
+   "source_title": "FLO Home X8 spec sheet (2025-08-09)",
+   "read": "2026-12-08",
+   "note": "NACS not listed. Read through r.jina.ai."
+  },
+  {
+   "product": "Grizzl-E Ultimate 80A",
+   "label": "Output, listing, enclosure, price",
+   "value": "80 A / 19.2 kW (steps 80/64/56/48/40/32/24/16 A); UL E510712, Energy Star; UL Type 4; −22 to 122 °F; 25 ft; $599.99",
+   "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate",
+   "source_title": "Grizzl-E Ultimate 80A | United Chargers",
+   "read": "2026-12-08",
+   "note": "Page shows Total $599.99 with Add to cart, no stock notice and no sale end date. The NACS option is in the selector, but the spec table lists only Type 1 (SAE J1772), hardwire only. The FAQ (https://grizzl-e.com/us/faq) says '80A for a 100A breaker' and '3-year or 5-year replacement warranty'."
+  },
+  {
+   "product": "Autel MaxiCharger 80A 19.2kW",
+   "label": "Output, enclosure, store price",
+   "value": "80 A / 19.2 kW at 240 V; steps 16/24/32/40/48/50/64/72/80 A; 100 A circuit, hardwired; IP65 / NEMA 4X; J1772 only (NACS adapter not included); 5-year replacement warranty; store $1,029.00 (regular $1,299.00)",
+   "source": "https://store.autelenergy.com/products/autel-maxicharger-ac-home-80a-19-2kw-ev-charger",
+   "source_title": "MaxiCharger 80A 19.2kW Residential EV Charger | AutelEnergy",
+   "read": "2026-12-08",
+   "note": "storecheck returned HTTP 429, so read through r.jina.ai. The page gives the adjustable range as both 16–80 A and 6–80 A. ALM 'requires compatible additional hardware'; DLB works between chargers with no extra hardware. No UL/ETL listing or operating temperature on the page. Our record's price through the link is $969.00."
+  }
+ ],
+ "unsourced": [
+  "Lucid Air onboard AC charger rating from Lucid's own page: the media-room page redirected, and the 'Better Charging at Home' story (2024-02-15) gives only the 80 A / 19.2 kW home charger, not the car's onboard figure.",
+  "2026 F-150 Lightning onboard charger amps: Ford's FAQ stops at 2025, and the 2025 technical-spec PDF on californiahvip.org returned 404.",
+  "Silverado EV LT/RST/Trail Boss and other GM Ultium trucks/SUVs (Hummer EV, Sierra EV, Escalade IQ) onboard kW: chevrolet.com gave 403 directly, the proxy read gave only charger products, and the spec guide covers the WT only.",
+  "Whether Grizzl-E's NACS-connector Ultimate is rated 80 A: neither the product page nor the FAQ states it.",
+  "Grizzl-E price difference between the 3-year and 5-year warranty options: not shown on the page.",
+  "Autel MaxiCharger 80A UL/ETL listing number and operating temperature: not on the maker's store page.",
+  "FLO Home X8 US price: store.flo.com returned HTTP 429.",
+  "Enphase IQ EV Charger 2 80 A SKU retail price: not read.",
+  "Breaker size on the Enphase and FLO spec sheets: neither states one."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.8173318
+ }
+}

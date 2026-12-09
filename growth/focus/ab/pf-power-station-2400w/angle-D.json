@@ -1,0 +1,103 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that a 2,400 W station at 120 V is a 20 A source: Anker rates the C2000 Gen 2's TT-30R RV outlet at '120V~ 20A Max, 2400W Max', so a station's '30 A RV' socket does not give 30 A (3,600 W) shore power. The NEC's 80% rule (210.23(A)(1)) also limits any one plug-in appliance to 16 A (1,920 W) on a 20 A circuit, so the full 2,400 W only gets used when two loads run at once, each on an outlet rated 20 A per port.",
+ "standout": 2,
+ "standout_why": "I compared against powerbencher.com (cited, 2026-11-23), verifiedwatts.com (cited) and EcoFlow's DELTA 2 Max page (cited). Powerbencher covers part of it: it says 2,400 W lets 'a 1000W microwave and a fridge run together', and its only amp talk is about the AC200L's charging input ('needs a 20A or dedicated line'). None of the three gives per-outlet amp ratings or names NEMA 5-20 outlets. None says the TT-30 outlet on these stations is limited to 20 A. None explains why no single plug-in appliance uses all 2,400 W. EcoFlow's DELTA 2 Max page gives only '6 outlets, 2400W total' with no per-port rating. I could not read the BLUETTI AC200L manual: it is over 10 MB and the proxy returned it empty.",
+ "decides": "This confirms that the 2,400 W line is about running two appliances at once, for example a 1,500 W heater with a fridge or microwave. It does not mean one bigger appliance, because 2,400 W = 20 A × 120 V and a single cord-connected appliance stays at or under 16 A under the 80% rule. Inside the line, it rules out the TT-30 outlet as a tiebreaker. On a 2,400 W station the RV socket gives the same 20 A as the household outlets: Anker states this for the C2000 Gen 2, and Growatt's 'TOTAL 2400W' spec row works out to 20 A for every outlet including its TT-30. So an RV owner expecting 30 A shore power should look above this band. Among the candidates, the DELTA 3 Max (20 A per port, stated by the maker) and the Elite 200 V2 (four NEMA 5-20 outlets, 21.6 A combined, StorageReview) let one 20 A-plug load take the station's full rating from a single outlet. The ranking stays on capacity and price. One flag for the Growatt INFINITY 2000 PRO row: Growatt's own site gives 2,200 W in two places (the menu and a Home Backup section) against 2,400 W in its spec table. Quote the spec table and name it.",
+ "candidates": [
+  "BLUETTI Elite 200 V2",
+  "Growatt INFINITY 2000 PRO",
+  "Pecron F2000LFP",
+  "EcoFlow DELTA 3 Max",
+  "Anker SOLIX C2000 Gen 2",
+  "BLUETTI Elite 300",
+  "BLUETTI AC200L",
+  "EcoFlow DELTA 2 Max"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "TT-30R RV outlet rating",
+   "value": "120 V, 20 A max, 2,400 W max (not 30 A)",
+   "source": "https://www.ankersolix.com/products/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2 Portable Power Station - 2,048Wh | 2,400W - Anker SOLIX US",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. Spec rows: 'NEMA 5-20R: 120V~ 20A Max, 60Hz, 2400W Max' and 'TT-30R: 120V~ 20A Max, 60Hz, 2400W Max'. A TT-30 socket is built for 30 A (3,600 W at 120 V), so this one gives two-thirds of shore power."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "Household outlets, rated output, price, lead time",
+   "value": "5× NEMA 5-20R at 20 A / 2,400 W max; 2,400 W rated, 4,000 W surge; 2,048 Wh; $1,199.99; ships in 8–15 weeks",
+   "source": "https://www.ankersolix.com/products/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2 Portable Power Station - 2,048Wh | 2,400W - Anker SOLIX US",
+   "read": "2026-12-08",
+   "note": "Page text: 'all C2000 Gen 2 orders placed on or after December 1st will ship within 8–15 weeks.' Net weight 18.9 kg in the spec table, 41 lb in the key-features table."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Per-port AC limit",
+   "value": "4 outlets, 20 A max per port, 2,400 W total; 4,800 W surge; X-Boost 3,400 W",
+   "source": "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station (2048Wh) | EcoFlow US",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. Spec row: '120V 60Hz 2400W total, 20A (x4) Max per port'. The page does not name the receptacle type. Price $899.00 (regular $1,199.00). The page shows 'Sold out' and 'This is a pre order item', with 'DELTA 3 Max Ships by Dec 15.' Net weight 20.3+0.4 kg. X-Boost is resistive-only and must not be used to rank."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Outlet type and combined current",
+   "value": "4× NEMA 5-20 (20 A keyed plugs), 2,600 W combined at 120 V / 21.6 A",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "Portable Power Meets Lab-Grade Reliability: BLUETTI Elite 200 V2 Review (StorageReview, Dylan Dougherty, 2025-04-25)",
+   "read": "2026-12-08",
+   "note": "Quote: 'four NEMA 5-20 outlets, each capable of supporting 20-amp keyed plugs ... delivering a combined 2,600W at 120V/21.6A.' StorageReview did not test a sustained load near the rating (its test load was 986 W to 1.1 kW). It measured 1.91 kWh discharged and 2.44 kWh to recharge. BLUETTI's own page gives 2,600 W continuous and 3,900 W Power Lifting for 'pure resistive loads' only. BLUETTI store price $949.00, ships early January for orders on or after Nov. 17."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "AC output spec row and rating conflict on the same site",
+   "value": "4 AC outlets + 1 TT-30; '120V~, 2400W MAX, TOTAL 2400W (PEAK 4800W)'; Watt+ 3,400 W",
+   "source": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The page does not say whether the outlets are 5-15R or 5-20R and gives no amps per outlet. 2,400 W total at 120 V = 20 A, so the TT-30 shares the same 20 A ceiling (my arithmetic). Conflict: the same page's Home Backup section says 'a power output of 2200W', and the site menu lists 'INFINITY 2000 PRO 2200W | 2048Wh'. Discharge range -20 to 45 °C. Storecheck on 2026-12-08: $799.00 (compare-at $1,349.00), available."
+  },
+  {
+   "product": "Pecron F2000LFP",
+   "label": "Rated output, capacity, price",
+   "value": "2,400 W pure sine; 1,920 Wh LiFePO4, 3,500+ cycles to 80%; $599.00",
+   "source": "https://www.pecron.com/products/pecron-f2000lfp-portable-power-station-2400w-1920wh",
+   "source_title": "PECRON F2000LFP Portable Power Station 2400W 1920Wh",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai; storecheck returned 403. The page gives no outlet types, amps per outlet, surge or weight, only '16 Versatile Output'. It shows both 'Add to cart' and 'Notify Me When Available', so stock is unclear. The suggest.json read through the proxy shows the variant available at $599.00. The page lists USB-C at both 140 W and 100 W."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "AC output as stated on the cited page",
+   "value": "6 outlets, 2,400 W total (surge 4,800 W); X-Boost 3,400 W; no per-port amp rating stated",
+   "source": "https://us.ecoflow.com/products/delta-2-max-portable-power-station",
+   "source_title": "DELTA 2 Max Portable Power Station Ideal for Travel | EcoFlow US",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai; direct fetch returned 429. Sale price $1,049.00 (regular $1,299.00), shown 'Sold out'."
+  },
+  {
+   "product": "general",
+   "label": "Single plug-in appliance limit (NEC 210.23(A)(1))",
+   "value": "One cord-and-plug appliance not fastened in place must not exceed 80% of the branch-circuit rating: 16 A (1,920 W) on 20 A, 12 A (1,440 W) on 15 A; UL lists some portable equipment, such as hair dryers, up to 100%",
+   "source": "https://www.ecmweb.com/national-electrical-code/qa/article/20896734/code-qa-cord-and-plug-connected-equipment",
+   "source_title": "Code Q&A: Cord- and Plug-Connected Equipment (EC&M, Mike Holt, 2012-09-06)",
+   "read": "2026-12-08",
+   "note": "Quote: 'must not have an ampere rating more than 80% of the branch circuit rating'; 'UL and other testing laboratories list portable equipment (such as hair dryers) up to 100% of the circuit rating.' The 16 A / 12 A and watt figures are my arithmetic at 120 V. Even at 100% of a 15 A plug, one appliance draws 1,800 W, so the last 600 W of a 2,400 W station is headroom for a second load. EC&M is a trade magazine quoting the code, not the NFPA 70 text itself."
+  }
+ ],
+ "unsourced": [
+  "BLUETTI Elite 300 and AC200L TT-30R amp/watt rating: BLUETTI's Elite 300 page has an empty Tech Specs block when read through the proxy, the AC200L page came back as an ad-tracker snapshot, and the AC200L manual PDF ChatGPT cited is over 10 MB and the proxy returned it empty.",
+  "Pecron F2000LFP outlet types (5-15R vs 5-20R), per-outlet amps, surge and weight: the maker page lists none of them, and I found no manual or named review for the F2000LFP (search returned only the E2000LFP and E2400LFP).",
+  "Growatt INFINITY 2000 PRO receptacle type and per-outlet amps: not on the product page, and I did not reach a manual within the call budget.",
+  "Sustained full-load (2,400 W) tests or thermal/low-charge derating for any candidate: StorageReview's Elite 200 V2 test ran at about 1.1 kW, and none of the maker pages I read states output derating."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 2.0263198999999994
+ }
+}

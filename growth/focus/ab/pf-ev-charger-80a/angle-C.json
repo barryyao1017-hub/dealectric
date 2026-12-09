@@ -1,0 +1,83 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Ford's own FAQ cuts the 2024-2025 F-150 Lightning, both Standard and Extended Range, to 48 A (11.3 kW), so only the 2022-2023 Extended Range truck takes 80 A. It also misses that the 2027 Escalade IQ/IQL has a native NACS (J3400) port and charges at 19.2 kW. A J1772-only 80 A charger such as the Autel therefore needs an adapter on 2027 GM cars, and GM's own J1772 AC to NACS adapter (86286534, $99 MSRP) is rated 80 A / 19.2 kW, while GM says non-GM-approved adapters are not covered by its warranty.",
+ "standout": 3,
+ "standout_why": "I compared against plugandrange.com/home-chargers/best-80-amp (cited), plugandpylon.com/level-2-chargers/best-80-amp-ev-charger (cited), the Grizzl-E Ultimate page and the Grizzl-E FAQ. Plug & Range names only '2022-2023 F-150 Lightning Extended Range'. It does not say that 2024-2025 Lightnings dropped to 48 A, names no GM or NACS-port 19.2 kW car, and does not mention adapters. Plug & Pylon names no cars at all. It lists the Autel 80A as 'SAE J1772 or NACS', but Autel's US store lists only a J1772 variant today. Neither page names an 80 A-rated adapter or GM's warranty exclusion. ChatGPT's answers asked the shopper for their car but never gave a list of which cars take 80 A.",
+ "decides": "This confirms Grizzl-E Ultimate 80A as the top pick and decides the connector. It is the only one of the three sold with a NACS cable (the Grizzl-E FAQ says chargers come with 'J1772 or NACS'), so it plugs straight into a 2027 NACS-port 19.2 kW GM car like the Escalade IQ. The Autel MaxiCharger 80A is J1772 only. On a 2027 NACS GM car it needs an adapter, and the GM J1772 AC Adapter ($99, 80 A) is the one GM's warranty covers. Our Lectron J1772-to-NACS 80 A (UL 2252) carries the same current but is not GM-approved, so the page should not pair it with GM cars. Because Ford's FAQ caps the 2024-2025 Lightning at 48 A, the page has to tell those owners that 80 A buys them nothing and a 48 A charger is enough. That narrows the 80 A line to a short list of named cars.",
+ "candidates": [
+  "Grizzl-E Ultimate 80A",
+  "Autel MaxiCharger 80A 19.2kW (J1772)",
+  "Lectron J1772 to NACS 80A adapter (UL 2252)",
+  "GM J1772 AC Adapter 86286534"
+ ],
+ "findings": [
+  {
+   "product": "Ford F-150 Lightning",
+   "label": "Onboard AC charger by model year",
+   "value": "2022-2023 Extended Range: 80 A (19.2 kW); 2022-2023 Standard Range: 48 A (11.3 kW); 2024-2025 Extended and Standard Range: 48 A (11.3 kW)",
+   "source": "https://www.ford.com/support/how-tos/electric-vehicles/f-150-lightning/f-150-lightning-charging-frequently-asked-questions",
+   "source_title": "F-150 Lightning Charging Frequently Asked Questions | Ford",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai because the direct fetch was truncated. Ford: 'The F-150 Lightning cannot charge faster than the capability of its onboard charger.' The page lists no 2026 rating and does not mention the Charge Station Pro; its only Ford home unit is the Connected Charge Station, 48 A (11.5 kW)."
+  },
+  {
+   "product": "Cadillac Escalade IQ / IQL (2027)",
+   "label": "Charge port and Level 2 rate",
+   "value": "J3400 (NACS) port; Level 2 'with 19.2 kW'; non-NACS home chargers need 'a GM-approved adapter'",
+   "source": "https://www.cadillac.com/electric/escalade-iq/specs",
+   "source_title": "2027 Escalade IQ and IQL Specifications | Cadillac",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai because the direct fetch returned 403. The spec page gives kW, not amps, and does not split IQ from IQL. InsideEVs (Iulian Dnistran, Oct 3) says the 19.2 kW onboard charger is standard on all 2027 trims and enables 'a 240-volt, 80-ampere connection'; for 2026, only Premium Luxury and Premium Sport had 19.2 kW (https://insideevs.com/news/810603/2027-cadillac-escalade-nacs-home-charging-upgrade/)."
+  },
+  {
+   "product": "GM J1772 AC Adapter (86286534)",
+   "label": "Rating, fit and exclusions",
+   "value": "$99.00 MSRP; J1772 AC to NACS; 80 A continuous, 19.2 kW max, up to 277 V AC; fits 2027 Blazer EV, Bolt, Equinox EV and Silverado EV; 'not compatible with the GM Energy PowerShift Charger'",
+   "source": "https://accessories.chevrolet.com/product/gm-j1772-ac-adapter-86286534",
+   "source_title": "GM J1772 AC Adapter | Chevrolet Accessories",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai because the direct fetch returned 403. GM's wording on certification is 'Certified to the intent of UL2252', not a UL listing. Not designed for outdoor storage. Of the listed cars, only the Silverado EV offers a 19.2 kW module, so 80 A through this adapter matters only there."
+  },
+  {
+   "product": "GM PowerShift AC Charging Adapter (86309009)",
+   "label": "Rating, fit and warranty exclusion",
+   "value": "$116.00 MSRP; CCS1/J1772 AC to NACS; 80 A, 19.2 kW, 240 V; 'designed exclusively' for the GM Energy PowerShift Charger; fits 2027 Hummer EV Pickup, Hummer EV SUV and Sierra EV; 'Non-GM-approved adapters are not covered and can damage the charging system.'",
+   "source": "https://accessories.gmc.com/product/gm-powershift-ac-charging-adapter-86309009",
+   "source_title": "GM PowerShift AC Charging Adapter | GMC Accessories",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai because the direct fetch returned 403. This is the exclusion that rules out pairing third-party adapters, including our Lectron, with GM cars on the page."
+  },
+  {
+   "product": "Autel MaxiCharger 80A 19.2kW",
+   "label": "Connector and adapter",
+   "value": "SAE J1772 only, with one variant ('Charger') at $1,029.00 (was $1,299.00); NACS cars need 'a compatible J1772-to-NACS AC adapter (not included)'; 100 A circuit for full 80 A; amp settings 16/24/32/40/48/50/64/72/80 A",
+   "source": "https://store.autelenergy.com/products/autel-maxicharger-ac-home-80a-19-2kw-ev-charger",
+   "source_title": "MaxiCharger 80A 19.2kW Residential EV Charger | Autel Energy store",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai; Add to cart shown. This contradicts Plug & Pylon's 'SAE J1772 or NACS'. The store page names no UL or ETL listing (IP65 / NEMA 4X, 20 mA CCID only). The description says '6A to 80A' while the specs say 16-80 A."
+  },
+  {
+   "product": "Grizzl-E Ultimate 80A",
+   "label": "Connector, circuit and install",
+   "value": "$599.99; J1772 or NACS selectable; 80/64/56/48/40/32/24/16 A; 25 ft cable; UL E510712 and ENERGY STAR; '80A for a 100A breaker'; hardwire only (kit included)",
+   "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate",
+   "source_title": "Grizzl-E Ultimate 80A | United Chargers",
+   "read": "2026-12-08",
+   "note": "The breaker and hardwire-only figures come from the Grizzl-E FAQ (https://grizzl-e.com/us/faq, read 2026-12-08 via r.jina.ai). The product page's spec table lists only 'Type 1 (SAE J1772)' and gives one 80 A rating with no per-connector split."
+  }
+ ],
+ "unsourced": [
+  "Which 2026/2027 Silverado EV trims carry the 19.2 kW module: chevrolet.com/electric/silverado-ev (2027) lists no charger kW and /specs returned 404. Search results point to RPO K2O as optional with 11.5 kW standard, but I did not open a GM page stating this.",
+  "Lucid Air onboard charger rating: lucidmotors.com/air/specifications returned 404, and Lucid's 'Better Charging at Home' (2024-02-15) rates only its own 80 A / 19.2 kW home charger, not the car.",
+  "Hummer EV and Sierra EV 19.2 kW onboard rating on a GMC spec page: not opened. The only GM source is the PowerShift adapter's fit list.",
+  "A separate amp rating for the Grizzl-E Ultimate's NACS-cable variant: neither the product page nor the FAQ splits amps by connector.",
+  "An amps figure on Cadillac's own 2027 Escalade IQ spec page: it gives 19.2 kW only, and the 80 A figure is from InsideEVs.",
+  "The F-150 Lightning 2026 model-year onboard charger rating: Ford's FAQ lists only 2022-2025."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.7565697999999998
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Bambu's own slicer guide sets a 60 °C chamber by default for PC, PA and PA-CF, and suggests 60 °C for large or dense ABS/ASA parts, while Bambu says the $449 P2S has no active chamber heating, so nothing in it can drive the chamber to that figure; the $449 QIDI Q2 is rated to heat its chamber actively to 65 °C.",
+ "standout": 2,
+ "standout_why": "Compared against all cited rival pages. desktop3dprinters.us says only the Q2 has an actively heated chamber and gives the P2S a 50 °C chamber figure with no heater. 3dprintgearlab.com says passive enclosures are enough for ABS/ASA, says active heating is what PC and nylon need, and warns about PLA heat creep on the P1S. theprinterreview.com says passive enclosures are enough for ABS/ASA and that the P2S has no chamber heater. 1c3d.com says nothing about the chamber. None of them gives a maker's own target chamber temperature for each material. None notes that Bambu's P2S spec page lists PA and PC as supported filaments while Bambu's own slicer guide defaults those materials to a 60 °C chamber. And none quotes QIDI's heat-creep rule (keep the chamber at least 10 °C below the filament's glass transition temperature) as a reason to print PLA with the door open.",
+ "decides": "This backs the QIDI Q2 as the pick for functional parts in PA, PC or PA-CF and for large ABS/ASA parts: it is the only printer at the $449 price point with a heater rated above Bambu's own 60 °C target. The P2S stays the pick for PLA/PETG and small ABS/ASA parts, because Bambu leaves the chamber setting off for ABS/ASA by default and only suggests 60 °C for large or dense prints. The Elegoo Centauri Carbon 2 is in the same passive class as the P2S. Its maker states no chamber heater and no chamber temperature, so it should not be ranked for nylon or PC. All three are enclosed, so for PLA the enclosure is something to open (door open, top off), not an advantage.",
+ "candidates": [
+  "QIDI Q2",
+  "Bambu Lab P2S",
+  "Elegoo Centauri Carbon 2",
+  "Bambu Lab P1S",
+  "Creality K1C"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Bambu's default chamber temperature by filament",
+   "value": "PC, PA, PA-CF, PAHT-CF, PA6-CF, PET-CF, PPA-CF, PPS: default on at 60 °C. ABS/ASA: default off, with 60 °C suggested for large or densely infilled parts prone to warping. PLA/PETG/TPU/PVA: off (0 °C), and Bambu strongly advises keeping it off to prevent clogging.",
+   "source": "https://wiki.bambulab.com/en/software/bambu-studio/chamber-temperature",
+   "source_title": "Bambu Studio chamber temperature setting (Bambu Lab Wiki)",
+   "read": "2026-12-08",
+   "note": "Read through the r.jina.ai reader; a direct request returned HTTP 402. The page names only the X1E as having chamber heating control (max 60 °C) and says nothing about the P1S or P2S."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber heating",
+   "value": "None (passive). Bambu: 'The P2S does not have an active chamber temperature function'; the chamber is regulated only by a closed chassis plus automatic switching between internal and external air circulation.",
+   "source": "https://wiki.bambulab.com/en/p2s/manual/p2s-faq",
+   "source_title": "P2S FAQ (Bambu Lab Wiki)",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai (direct request returned 402). No maximum chamber temperature is stated. The FAQ says PLA/PETG can print without opening the cover when the room is below 30 °C, and gives an ambient range of 10-30 °C. The store page FAQ says the same: 'does not have an active chamber heating function'."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Filaments listed as supported",
+   "value": "PLA, PETG, ABS, ASA, TPU, PET, PA, PC, PVA plus PLA-CF, PETG-CF, ABS-GF, ASA-CF, PA6-CF, PA6-GF, PAHT-CF, PPA-CF, PET-CF; max nozzle 300 °C, max bed 110 °C",
+   "source": "https://bambulab.com/en-us/p2s/specs",
+   "source_title": "Bambu Lab P2S Specs",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The list does not mark any filament as ideal or limited. Set it beside the chamber-temperature wiki entry: PA and PC appear here as supported, yet Bambu's slicer defaults them to a 60 °C chamber that this printer cannot actively heat to."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "US store price (printer only)",
+   "value": "$449.00 (Typical Price $549.00); ships from US warehouse in 1-3 business days",
+   "source": "https://us.store.bambulab.com/products/p2s",
+   "source_title": "Bambu Lab P2S (Bambu Lab US store)",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai. The page shows no end date for the P2S sale; 'Extend Black Friday Price' appears only next to the Combo."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heating",
+   "value": "Active PTC chamber heater, up to 65 °C (TechRadar). Our record gives a 280 W heater.",
+   "source": "https://www.techradar.com/pro/qidi-q2-3d-printer-review",
+   "source_title": "Qidi Q2 3D printer review (TechRadar, Alastair Jennings, 28 Sep 2026)",
+   "read": "2026-12-08",
+   "note": "The text I could read was cut off before the Performance section, so I got no measured heat-up time or measured chamber temperature from this review. 65 °C is the rated figure, 5 °C above Bambu's own 60 °C target for PA/PC."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "US store price, Standard / In Stock variant",
+   "value": "$449.00 (compare-at $499.00), available",
+   "source": "https://us.qidi3d.com/products/qidi-q2.js",
+   "source_title": "QIDI Q2 product JSON (QIDI US store)",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai; storecheck returned HTTP 403. The Pre-Sale variant is also $449. Q2 Combo In Stock is $599. Our record gives $426.55 with DEALCTRIC5 (cart-tested 2026-12-09)."
+  },
+  {
+   "product": "general",
+   "label": "QIDI's heat-creep rule for enclosed printers",
+   "value": "Keep the enclosure at least 10 °C below the filament's glass transition temperature. Print PLA/PLA-CF/TPU with the front door open and the top cover off. Print ABS/ASA/PA12-CF/PAHT-CF/PET-CF/PC-ABS with the door closed and the cover on (chamber heating). The exception is a very cold room of about 5-10 °C.",
+   "source": "https://wiki.qidi3d.com/en/software/qidi-studio/expand/print-with-door-open",
+   "source_title": "Print with door open (QIDI Wiki)",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai; a direct fetch returned no body text. The page sits in the QIDI Studio section and does not name the Q2 specifically. It gives PLA as most prone to heat creep because of its low glass transition temperature."
+  },
+  {
+   "product": "Elegoo Centauri Carbon 2",
+   "label": "Chamber and US store price",
+   "value": "'Enclosed Chamber with Smart Grille' (auto-controlled exhaust grille); no chamber heater and no chamber °C figure listed; 110 °C bed. Printer-only price $329.00 (crossed-out $359.00).",
+   "source": "https://us.elegoo.com/products/centauri-carbon-2",
+   "source_title": "Centauri Carbon 2 (ELEGOO US store)",
+   "read": "2026-12-08",
+   "note": "Read through r.jina.ai at offset 100000. I did not read the Combo price or stock in the part of the page I covered, and I did not read the last 38,858 characters."
+  }
+ ],
+ "unsourced": [
+  "A measured door-closed chamber temperature for the P2S from a named reviewer. 3DTested's review is reported to say the chamber 'hovered around 33C', but the page returned HTTP 525 directly and 422 through the proxy. A Bambu forum owner report (peak 46 °C in a 25 °C room) is not a named reviewer and I did not open it.",
+  "A measured chamber temperature for the Elegoo Centauri Carbon 2. The only figure I found (31 °C average, lid off, door closed, 20 °C room) is reported to be Tom's Hardware's test of the original Centauri Carbon. I did not open that review, and it is a different model.",
+  "A measured heat-up time and peak chamber temperature for the QIDI Q2's heater. TechRadar's Performance section was cut off in the text I could read, and I did not open Tom's Hardware's Q2 Combo review (my notes say tomshardware.com returns 403 even through the proxy).",
+  "The P2S '50 °C' chamber figure cited by desktop3dprinters.us. Neither Bambu's P2S FAQ nor its spec page, as read, states a maximum chamber temperature.",
+  "The Elegoo Centauri Carbon 2 Combo store price and stock, which were not in the parts of the store page I read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.7598895999999997
+ }
+}
