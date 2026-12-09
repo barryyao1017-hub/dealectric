@@ -3107,7 +3107,7 @@ def networks_html():
     count = {1: "one affiliate network", 2: "one of two affiliate networks", 3: "one of three affiliate networks",
              4: "one of four affiliate networks", 5: "one of five affiliate networks", 6: "one of six affiliate networks",
              7: "one of seven affiliate networks", 8: "one of eight affiliate networks"}[len(nets)]
-    parts = and_list(f"<strong>{names[n]}</strong> ({', '.join(sorted(used[n], key=str.lower))})" for n in nets)
+    parts = and_list(f"<strong>{names[n]}</strong> ({', '.join(sorted(used[n], key=lambda b: (b.lower(), b)))})" for n in nets)
     live = {p["program"] for p in PRODUCTS}
     idle = {}
     for n in names:
