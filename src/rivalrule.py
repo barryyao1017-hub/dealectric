@@ -17,9 +17,8 @@ import os
 import re
 import urllib.parse
 
-# Amazon may be dearer than the seller by at most the smaller of these (3% of the seller's price, capped at $5).
-AMAZON_MARGIN_PCT = 0.03
-AMAZON_MARGIN_USD = 5.00
+# Amazon may be dearer than the seller by at most this share of the seller's price (Barry 2026-12-08: 5%).
+AMAZON_MARGIN_PCT = 0.05
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -33,7 +32,7 @@ def amazon_wins(amazon_price, seller_price) -> bool:
     if not seller_price:
         return True
     s = float(seller_price)
-    return 0.5 * s <= a <= s + min(AMAZON_MARGIN_USD, AMAZON_MARGIN_PCT * s)
+    return 0.5 * s <= a <= s * (1 + AMAZON_MARGIN_PCT)
 
 
 def norm_brand(b) -> str:

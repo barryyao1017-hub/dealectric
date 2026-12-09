@@ -28,7 +28,7 @@ items marked **(build)**; the rest are rules the daily store check, its audit an
       (a) **the cheapest wins**: if Amazon US sells the exact same item (variant, pack, kit), give the rival record the
       listing's `"asin"` after checking it is the same item (`tools/rivalamazon.py`); the row then links Amazon through
       our Associates tag whenever Amazon's price today is below the seller's, the same, or within a small margin above
-      it (3% of the seller's price, at most $5; never under half of it, a used or wrong unit), and the seller's page
+      it (5% of the seller's price; never under half of it, a used or wrong unit), and the seller's page
       otherwise. The build decides this at every build from both prices (`src/rivalrule.py`, the one place the margin
       lives), shows the dated price of the store it links, and the footer carries the Amazon Associates line;
       (b) otherwise the row links the seller's own US product page with a plain link (no /go/, no sponsored tag: we
