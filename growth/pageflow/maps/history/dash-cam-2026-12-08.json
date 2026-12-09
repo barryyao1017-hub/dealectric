@@ -1,0 +1,1964 @@
+{
+ "cluster": "dash-cam",
+ "summary": "Shoppers pick a dash cam first by how many cameras they need (front only, front and rear, plus cabin, four), then by price tier (Google completes 'best dash cam under' with $100, $50, $200, $150, $300 and $75), then by whether it can guard the parked car, and only after that by 4K front, 60 fps and the sensor. ChatGPT asked about parking in 6 of 6 chats and about 4K in 4 of 6. In its December update Vortex Radar names the Vantrue E1 Pro S its best 4K front-only camera. Since 2026-12-01: DDPAI's US store now sells the Z100 Pro ($249, 4K front and rear plus a 2K telephoto), the Z100 Master ($349) and the 360° MINI Vision ($249); Miofive launched the S1 Ultra II (dual IMX678, $259.99); the 70mai A900 4K+4K fell to $129.97 on Amazon; and the Vantrue S1 Pro Max 4K+4K rose to $249.99, so the 4K front-and-rear lines change.",
+ "axes": [
+  {
+   "id": "channels",
+   "label": "how many cameras record at once (front only, front and rear, plus cabin, four)",
+   "kind": "number",
+   "unit": "cameras",
+   "rank": 1,
+   "why": "DashCamTalk groups every pick by channel count (1-, 2-, 3- and 4-channel, each split into Value and Premium). Vortex Radar's December 2026 list does the same. Google completes 'best dash cam front and rear', 'with rear camera' and 'with interior camera'. ChatGPT asked 'front-only, or front and rear?' in 3 of 6 chats.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/",
+    "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "1",
+     "why": "Front only, with no rear-window cable. DashCamTalk: 1-Channel Premium (VIOFO A119 Mini 2, A119M Pro) and 1-Channel Value (70mai M310 Plus 4K). Vortex Radar: A119 Mini 2 is its best affordable front-only, E1 Pro S its best 4K front-only.",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
+    },
+    {
+     "value": "2",
+     "why": "Front and rear is the default kit. It is Google's top completion ('best dash cam front and rear', 'best dash cam 2026 front and rear') and the setup ChatGPT defaults to.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20"
+    },
+    {
+     "value": "3",
+     "why": "Adds a cabin camera. Google completes 'best dash cam for uber drivers' and 'with interior camera'. DashCamTalk keeps separate 3-Channel Value (70mai T800) and Premium (VIOFO A329S, Vueroid S1 4K Infinite) picks.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20for%20"
+    },
+    {
+     "value": "4",
+     "why": "DashCamTalk's only 4-Channel pick is the Vantrue N5S (two cabin cameras). Botslab and Rexing sell four cameras with left and right views (G980H 4-camera: front 3K plus rear, left and right at 1080p).",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "price of the kit",
+   "kind": "price",
+   "unit": "$",
+   "rank": 2,
+   "why": "Google completes 'best dash cam under' with $100, $50, 200, 150, $300 and $75. ChatGPT asked for a budget and split its picks by price gaps ('get the A329S if it is on sale within about $50 of the Pro').",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "50",
+     "why": "Second completion. DDPAI holds the tier on its own: MINI Pro 2K $39, MINI Pro 3K $49, MINI2X $49, MINI2X 2026 $49 (ddpai.com, 2026-12-08).",
+     "source": "https://www.ddpai.com/en-us/products/mini-pro-3k"
+    },
+    {
+     "value": "75",
+     "why": "Seventh completion. 4K front-only kits: DDPAI MINI Pro 4K $59 ($69 with hardwire kit), 70mai M310 Plus 4K $69.99 on Amazon (DashCamTalk's 1-Channel Value pick).",
+     "source": "https://www.ddpai.com/en-us/products/mini-pro-4k"
+    },
+    {
+     "value": "100",
+     "why": "First completion. Vantrue Element 1 Lite $89.99, Rexing V1-4K $99.99, Rexing M1 Pro mirror $99.99.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20"
+    },
+    {
+     "value": "150",
+     "why": "Fourth completion. 4K now lands here front and rear as well: 70mai A900 4K+4K $129.97 on Amazon, Vantrue E1 Pro S $136.99, S1 Pro Max 1CH $135.99, VIOFO A119M Pro $139.99 on Amazon ($209.99 at viofo.com).",
+     "source": "https://www.amazon.com/dp/B0HF3H4W82"
+    },
+    {
+     "value": "200",
+     "why": "Third completion. VIOFO A229 Plus $167.99 on Amazon, DDPAI Z100 $169, DDPAI Z90 Pro $199, Vantrue S1 Pro Max 4K+2.5K $199.99.",
+     "source": "https://www.ddpai.com/en-us/products/z100"
+    },
+    {
+     "value": "300",
+     "why": "Sixth completion. Ceiling for dual-4K and 3-channel kits outside VIOFO's own store: VIOFO A229 Pro $230.99 on Amazon (Wirecutter's top pick), DDPAI Z100 Pro $249, Vantrue S1 Pro Max 4K+4K $249.99, Miofive S1 Ultra II $259.99, Vantrue N4 Pro S $294.99.",
+     "source": "https://www.vantrue.com/products/s1-pro-max-4k-4k"
+    }
+   ]
+  },
+  {
+   "id": "parking",
+   "label": "recording while the car is parked: what it needs and how much battery it draws",
+   "kind": "feature",
+   "unit": "mA",
+   "rank": 3,
+   "why": "ChatGPT raised parking in 6 of 6 chats. Wirecutter 'required each model to be capable of recording impacts or movement around the car'. 'Best dash cam with parking mode' is the top 'with' completion. Vortex Radar ranks its parking picks by draw.",
+   "sources": [
+    "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/",
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+   ],
+   "breakpoints": [
+    {
+     "value": "hardwire kit",
+     "why": "Parking mode needs constant power, and the kit usually costs extra. The Element 1 Lite page says 'Hardwire kit sold separately'. Rexing R4 Pro: 'Parking Mode (Requires Hardwire Kit)'. DDPAI charges $10 more for hardwire-kit variants (MINI Pro 4K $59 vs $69).",
+     "source": "https://www.vantrue.com/products/vantrue-e1-lite"
+    },
+    {
+     "value": "300-600 mA",
+     "why": "Vortex Radar: 'traditional dashcam parking modes draw 300 to 600mA'.",
+     "source": "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+    },
+    {
+     "value": "40 mA",
+     "why": "VIOFO's claim for the A329S low-power impact detection: under 40 mA at 12.6 V. Vortex Radar says that gives 'over a week' of parking.",
+     "source": "https://viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor"
+    },
+    {
+     "value": "1 mA",
+     "why": "Vortex Radar: the Vueroid S1 and BlackVue Elite 9 draw under 1 mA; the Vueroid can record 'over a year' on a battery pack.",
+     "source": "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+    },
+    {
+     "value": "radar",
+     "why": "DashCamTalk lists the Thinkware U3000 Pro's parking as 'Buffered, Radar'; Vortex Radar says it 'supports up to 40 days'. DDPAI sells a $80 radar accessory for the N5 Pro and N5 Dual and says it allows 'up to 15 days' of monitoring.",
+     "source": "https://www.ddpai.com/en-us/products/radar-accessory-for-n5-pro-n5-dual-dash-cam"
+    }
+   ]
+  },
+  {
+   "id": "front_res",
+   "label": "front camera resolution with all cameras recording",
+   "kind": "number",
+   "unit": "p",
+   "rank": 4,
+   "why": "Wirecutter: 'We required a 4K front camera'. ChatGPT asked whether plate detail is worth paying for 4K in 4 of 6 chats. DashCamTalk: 'A good 2K camera can be the value pick, while 4K is worth paying for when front detail and plate capture matter.'",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/",
+    "https://dashcamtalk.com/best-dash-cams/"
+   ],
+   "breakpoints": [
+    {
+     "value": "1080",
+     "why": "Entry level: Vantrue Element 1 Lite, 1920 × 1080 at 30 fps ($89.99).",
+     "source": "https://www.vantrue.com/products/vantrue-e1-lite"
+    },
+    {
+     "value": "1440",
+     "why": "2K: DashCamTalk's top-scored pick (VIOFO A119 Mini 2, IMX675, 8.0) and ChatGPT's default (A229 Plus).",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
+    },
+    {
+     "value": "2160",
+     "why": "4K: Wirecutter's requirement. Every DashCamTalk premium pick uses the IMX678; its value 4K picks use the GalaxyCore GC8613.",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
+    }
+   ]
+  },
+  {
+   "id": "rear_res",
+   "label": "rear camera resolution",
+   "kind": "number",
+   "unit": "p",
+   "rank": 5,
+   "why": "ChatGPT told shoppers 'the rear remains 2K' on all of its two-camera picks. Google completes 'best 4k dash cam front and rear' as the top 4K query.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%204k%20dash%20cam"
+   ],
+   "breakpoints": [
+    {
+     "value": "1080",
+     "why": "Budget rear: Vantrue S1 Pro 2CH (2.5K + 1080p), 70mai A810 Lite (4K + 1080p), DDPAI Z50 Pro (1920 × 1080 at 25 fps).",
+     "source": "https://www.vantrue.com/products/sonnet-1-pro"
+    },
+    {
+     "value": "1440",
+     "why": "The rear on every ChatGPT two-camera pick (VIOFO A229 Plus/Pro, A329S).",
+     "source": "https://viofo.com/products/viofo-a229-plus-2ch-front-and-rear-2k2k-hdr-5ghz-wi-fi-gps-voice-control-dual-dash-camera-with-sony-starvis-2-sensor"
+    },
+    {
+     "value": "2160",
+     "why": "4K rear now from $129.97: 70mai A900 (dual GC8613, Notebookcheck). IMX678 front and rear: Vantrue S1 Pro Max 4K+4K $249.99, DDPAI Z100 Pro $249, Miofive S1 Ultra II $259.99.",
+     "source": "https://www.notebookcheck.net/70mai-launches-two-new-4K-dash-cams-with-built-in-screens-ADAS-and-WiFi-6.1404405.0.html"
+    }
+   ]
+  },
+  {
+   "id": "fps",
+   "label": "frame rate at the top resolution",
+   "kind": "number",
+   "unit": "fps",
+   "rank": 6,
+   "why": "ChatGPT offered '4K/60fps for smoother daytime video (disables HDR)' against '4K/30fps with HDR' in 3 of 6 chats.",
+   "sources": [
+    "https://viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor"
+   ],
+   "breakpoints": [
+    {
+     "value": "60",
+     "why": "The A329S records 4K 60 with one or two cameras and drops to 4K 30 with three (its 3CH listing reads '4K 30FPS Front'). The A119 Mini 2 records 2K 60.",
+     "source": "https://viofo.com/products/viofo-a329s-3ch-first-4k-front-2k-wide-210-fov-fisheye-cabin-2k-rear-dash-cam-with-starvis-2-sensor"
+    },
+    {
+     "value": "25",
+     "why": "Several 'true 4K' kits record below 30: DDPAI Z50 Pro 3840 × 2160 at 25 fps front and rear. The original Miofive S1 Ultra's rear records at 25 fps (Wirecutter).",
+     "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam"
+    }
+   ]
+  },
+  {
+   "id": "lte",
+   "label": "4G remote viewing and parked-car alerts (cloud)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 7,
+   "why": "ChatGPT listed 'remote surveillance / cloud alerts' and 'no subscription' as purposes in 6 of 6 chats. Google completes 'best dash cam with cloud storage' and 'with no subscription'. Vortex Radar keeps a 'best cloud dash cam' slot (BlackVue Elite 9).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "4G module + hardwire kit",
+     "why": "None of the mid-price 4G kits has the radio built into the camera. DDPAI's Z50 Pro Dual 4G ($159) ships a 4G module and SIM, but 'Full 4G functionality requires... the 4G Module and Intelligent Hardwire Kit'. The SIM carries 10 GB for 30 days, then an app subscription. 70mai's A810 Lite needs the UP05 kit and the A900 the UP12 (Amazon bundle $240.88).",
+     "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam"
+    },
+    {
+     "value": "add-on module",
+     "why": "Vantrue's 4G LTE module is $149.99 and fits the S1 Pro, E360, S1 Pro Max, N4S, N5S and N4 Pro S.",
+     "source": "https://www.vantrue.com/products/4g-lte-module-with-sim-card"
+    }
+   ]
+  },
+  {
+   "id": "sensor",
+   "label": "image sensor behind the resolution label",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "DashCamTalk: 'Prioritize recent Sony STARVIS 2 sensors and proper HDR if night readability is important.' It prints the sensor beside every pick.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/"
+   ],
+   "breakpoints": [
+    {
+     "value": "IMX678",
+     "why": "Sony STARVIS 2, 8 MP: the 4K sensor in every DashCamTalk premium pick.",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
+    },
+    {
+     "value": "IMX675",
+     "why": "Sony STARVIS 2, 5 MP: the 2K sensor (A119 Mini 2, Vantrue N5S).",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
+    },
+    {
+     "value": "GC8613",
+     "why": "GalaxyCore 4K sensor in the cheapest 4K kits: 70mai M310 Plus 4K (DashCamTalk 6.8), A810 Lite (7.5), and both cameras of the A900 (Notebookcheck).",
+     "source": "https://www.notebookcheck.net/70mai-launches-two-new-4K-dash-cams-with-built-in-screens-ADAS-and-WiFi-6.1404405.0.html"
+    }
+   ]
+  },
+  {
+   "id": "telephoto",
+   "label": "a second, zoomed lens that reads plates far ahead",
+   "kind": "feature",
+   "unit": "",
+   "rank": 9,
+   "why": "DashCamTalk has a 'Best License Plate Capture' category (VIOFO A329T). ChatGPT: 'if plate capture is your main goal, the premium camera improves your odds'.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/"
+   ],
+   "breakpoints": [
+    {
+     "value": "4x optical, 2K",
+     "why": "VIOFO A229 Pro Tele 3CH $419.99 (2K telephoto, 4x optical). DDPAI Z100 Pro ($249) and Z100 Master ($349) carry a 2K 86 mm-equivalent telephoto with '4X+ optical zoom'. DDPAI claims plates are readable at up to 60 m.",
+     "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/z100-pro"
+    },
+    {
+     "value": "1080p telephoto",
+     "why": "The base DDPAI Z100 ($169) pairs its 4K wide lens with a 1080p telephoto (our record, DDPAI manual).",
+     "source": "https://www.ddpai.com/en-us/products/z100"
+    }
+   ]
+  },
+  {
+   "id": "coverage_360",
+   "label": "records all the way around the car (360°)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 10,
+   "why": "Google completes 'best 360 dash cam', 'with parking mode', 'for pickup truck' and '24 7 recording'. DDPAI and Vantrue each sell a single-unit fisheye 360° camera.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20360%20dash%20cam"
+   ],
+   "breakpoints": [
+    {
+     "value": "stitched fisheye",
+     "why": "Vantrue E360: two 210° fisheye lenses stitched to 5184 × 1944 (Notebookcheck). DDPAI MINI Vision: one fisheye lens, 3088 × 3088 at 30 fps, '360° Horizontal, 240° Vertical'.",
+     "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/mini-vision"
+    },
+    {
+     "value": "four separate cameras",
+     "why": "Botslab G980H 4-camera: front 3K plus rear, left and right at 1080p. Botslab calls it 'True 360° Recording'.",
+     "source": "https://www.botslab.com/products/g980h-4-channel-dash-cam"
+    }
+   ]
+  },
+  {
+   "id": "storage",
+   "label": "largest card it takes, and built-in storage",
+   "kind": "number",
+   "unit": "GB",
+   "rank": 11,
+   "why": "ChatGPT split the A329S from the A229 line on 'optional external SSD support'. Vantrue prints its card ceiling on every listing.",
+   "sources": [
+    "https://www.vantrue.com/products/n4-pro-s"
+   ],
+   "breakpoints": [
+    {
+     "value": "256",
+     "why": "Ceiling on the Botslab G980H dual, the Rexing R4 and the Rexing M1 Pro.",
+     "source": "https://www.botslab.com/products/dash-cam-g980h"
+    },
+    {
+     "value": "512",
+     "why": "The common ceiling: Vantrue S1 Pro, DDPAI Z50 Pro, 70mai A900, Botslab G980H 4-camera.",
+     "source": "https://www.vantrue.com/products/sonnet-1-pro"
+    },
+    {
+     "value": "1000",
+     "why": "1 TB cards: Vantrue N4 Pro S, N4S and N5S ('Up to 1TB microSD').",
+     "source": "https://www.vantrue.com/products/n4-pro-s"
+    },
+    {
+     "value": "64 (built-in eMMC)",
+     "why": "DDPAI Z90 Pro: '64GB eMMC + 512GB MicroSD Expandable'.",
+     "source": "https://www.ddpai.com/en-us/products/z90-pro"
+    }
+   ]
+  },
+  {
+   "id": "rear_waterproof",
+   "label": "rear camera that can be mounted outside a truck or trailer",
+   "kind": "fit",
+   "unit": "",
+   "rank": 12,
+   "why": "Google completes 'best dash cam for semi trucks', 'for pickup trucks' and 'for trucks'. VIOFO sells '-W' waterproof-rear versions of three models.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20for%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "waterproof rear",
+     "why": "VIOFO A229 Plus-W $289.99, A229 Pro-W $389.99, A329SW 3CH $529.99. Vantrue N4 Pro S's 2.5K rear is waterproof ($294.99).",
+     "source": "https://viofo.com/products/viofo-a229-pro-w-2ch-4k-front-2k-waterproof-rear-camera-with-dual-sony-starvis-2-sensors"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "label": "rear-view-mirror screen with a backup camera",
+   "kind": "fit",
+   "unit": "",
+   "rank": 13,
+   "why": "Google completes 'dash cam with backup camera' first among 'dash cam with' queries, plus 'with wireless rear camera'. Mirror units replace the rear-view mirror with a 10-12 inch screen.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=dash%20cam%20with%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "10-12 inch mirror screen",
+     "why": "Rexing M1 Pro: 10-inch touch screen, waterproof backup camera, 1440p + 1080p, $99.99. WOLFBOX G840S: 12-inch 4K mirror with backup camera, $129.98 on Amazon.",
+     "source": "https://rexing.com/products/rexing-m1-pro-2k-dual-channel-mirror-dash-cam"
+    }
+   ]
+  },
+  {
+   "id": "power_backup",
+   "label": "supercapacitor instead of a battery",
+   "kind": "feature",
+   "unit": "",
+   "rank": 14,
+   "why": "Wirecutter: 'a capacitor-based power supply can provide extra peace of mind in very hot climates'. DashCamTalk says the same. Google completes 'best dash cam with super capacitor'.",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+   ],
+   "breakpoints": [
+    {
+     "value": "supercapacitor",
+     "why": "Wirecutter lists the 70mai A810's lithium-ion battery as its difference from the capacitor picks. Botslab rates the G980H's capacitor for -20 to 70 °C.",
+     "source": "https://www.botslab.com/products/g980h-4-channel-dash-cam"
+    }
+   ]
+  },
+  {
+   "id": "cabin_ir",
+   "label": "infrared cabin camera that records passengers at night",
+   "kind": "feature",
+   "unit": "",
+   "rank": 15,
+   "why": "Wirecutter considered only models with night vision because 'most interior cameras use IR emitters'. ChatGPT offered rideshare/cabin recording as a purpose.",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+   ],
+   "breakpoints": [
+    {
+     "value": "IR LEDs",
+     "why": "Vantrue N4 Pro S cabin camera: IMX662 with 4 IR LEDs. Rexing R4 side cameras: 4 IR lights each.",
+     "source": "https://www.vantrue.com/products/n4-pro-s"
+    }
+   ]
+  },
+  {
+   "id": "mount_size",
+   "label": "where on the windshield the law lets it sit",
+   "kind": "fit",
+   "unit": "in",
+   "rank": 16,
+   "why": "California limits where a windshield device may sit; this decides between a cube camera and a large-screen unit for California buyers.",
+   "sources": [
+    "https://california.public.law/codes/vehicle_code_section_26708"
+   ],
+   "breakpoints": [
+    {
+     "value": "5",
+     "why": "California: a 5-inch square in the lower corner nearest the driver, or at the center top.",
+     "source": "https://california.public.law/codes/vehicle_code_section_26708"
+    },
+    {
+     "value": "7",
+     "why": "California: a 7-inch square in the lower corner farthest from the driver.",
+     "source": "https://california.public.law/codes/vehicle_code_section_26708"
+    }
+   ]
+  }
+ ],
+ "rules": "Channels means cameras recording at the same moment. Count a cabin camera and a side camera separately: on budget 4-camera kits the side lenses are the cabin lenses turned outward. Read 4K as the pixel count with every camera running. VIOFO's A329S falls from 4K 60 to 4K 30 when a third camera is added, and several 'true 4K' rears record at 25 fps (DDPAI Z50 Pro, original Miofive S1 Ultra). Sensor decides night quality: DashCamTalk treats the IMX678 as premium and the GC8613 (70mai A900, A810 Lite, M310 Plus) as value. Parking draw counts only as a named measurement at 12 V on the battery side (rcg530, SafeDriveSolutions). Maker '15 days' or '40 days' claims, and readings taken on the 5 V USB side, are not comparable. '4G' never means built in at these prices: DDPAI, 70mai and Vantrue all need a module or hardwire kit plus a paid data plan after a trial, so price the whole kit. Traps: DashCamTalk's table shows the 70mai A810 Lite at $89.99, but Amazon sells it at $145.99 without the 4G kit. Amazon ASIN B0HRML7PDF is titled Miofive S1 Ultra but is priced at $269.99, while miofive.com sells that model at $134.99. DDPAI's N5 Dual 2026 page still says 'back in stock by the end of September'.",
+ "field": [
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "brand": "Vantrue",
+   "ours": "vantrue-element-1-pro-s",
+   "link": "program",
+   "url": "https://www.vantrue.com/products/element-1-pro-s-4k-dashcam",
+   "price": "$136.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "1",
+    "front_res": "2160 (IMX678)",
+    "parking": "7 mA low-power collision (rcg530, per our record)",
+    "fps": "30, no 60 fps mode (DashCamGuys, per our record)"
+   },
+   "tested_by": [
+    "Vortex Radar: named Best 4K front-only, 'right around $150', https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ]
+  },
+  {
+   "product": "VIOFO A119M Pro",
+   "brand": "VIOFO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FY1PQ1GR",
+   "price": "$139.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "1",
+    "front_res": "2160 (IMX678)",
+    "price": "$209.99 at viofo.com"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 1-Channel Premium, score 7.8, https://dashcamtalk.com/best-dash-cams/"
+   ]
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "brand": "VIOFO",
+   "ours": "",
+   "link": "none",
+   "url": "https://viofo.com/products/viofo-a119-mini-2-voice-control-2k-60fps-5ghz-wifi-dash-camera-with-sony-starvis-2-image-sensor-hdr-super-night-sensibility",
+   "price": "$159.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "1",
+    "front_res": "1440 (IMX675)",
+    "fps": "60"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 1-Channel Premium, score 8.0, https://dashcamtalk.com/best-dash-cams/",
+    "Vortex Radar: Best affordable front-only, https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ]
+  },
+  {
+   "product": "70mai M310 Plus 4K",
+   "brand": "70mai",
+   "ours": "70mai-m310-plus-4k",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B07F245PS1",
+   "price": "$69.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "1",
+    "front_res": "2160 (GC8613)",
+    "power_backup": "battery"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 1-Channel Value, score 6.8, https://dashcamtalk.com/best-dash-cams/"
+   ]
+  },
+  {
+   "product": "DDPAI MINI Pro 4K",
+   "brand": "DDPAI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.ddpai.com/en-us/products/mini-pro-4k",
+   "price": "$59.00 ($69.00 with hardwire kit)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "1",
+    "front_res": "4K (DDPAI label; no pixel count or sensor on the page)",
+    "power_backup": "supercapacitor"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "70mai A900 (4K + 4K)",
+   "brand": "70mai",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HF3H4W82",
+   "price": "$129.97",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160 (GC8613)",
+    "rear_res": "2160 (GC8613)",
+    "fps": "30 front and rear (70mai)",
+    "lte": "needs UP12 kit",
+    "price": "$159.00 at 70mai.store"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "VIOFO A229 Plus 2CH",
+   "brand": "VIOFO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CKX14L34",
+   "price": "$167.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "1440",
+    "rear_res": "1440",
+    "price": "$229.99 at viofo.com"
+   },
+   "tested_by": [
+    "Vortex Radar: Best affordable front and rear, https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ]
+  },
+  {
+   "product": "VIOFO A229 Pro 2CH",
+   "brand": "VIOFO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0CKYFSKNN",
+   "price": "$230.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160",
+    "rear_res": "1440",
+    "price": "$349.99 at viofo.com"
+   },
+   "tested_by": [
+    "Wirecutter: top pick, https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+   ]
+  },
+  {
+   "product": "VIOFO A329S 2CH",
+   "brand": "VIOFO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FFT3YBH7",
+   "price": "$373.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2 (3CH version $519.99 at viofo.com)",
+    "front_res": "2160 (IMX678)",
+    "fps": "60 with 1-2 cameras",
+    "parking": "under 40 mA claim",
+    "price": "$459.99 at viofo.com"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 3-Channel Premium, 7.5, https://dashcamtalk.com/best-dash-cams/",
+    "Vortex Radar: Best all-around, https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ]
+  },
+  {
+   "product": "Vantrue S1 Pro Max 4K + 4K",
+   "brand": "Vantrue",
+   "ours": "vantrue-s1-pro-max-4k-4k",
+   "link": "program",
+   "url": "https://www.vantrue.com/products/s1-pro-max-4k-4k",
+   "price": "$249.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160 (IMX678)",
+    "rear_res": "2160 (IMX678)",
+    "fps": "30 on each camera (EricSan, per our record)"
+   },
+   "tested_by": [
+    "EricSan and TonyM (DashCamTalk): 30 fps each, 23.8 Mb/s each with both recording (per our record)"
+   ]
+  },
+  {
+   "product": "DDPAI Z100 Pro",
+   "brand": "DDPAI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.ddpai.com/en-us/products/z100-pro",
+   "price": "$249.00 ($269.00 with hardwire kit)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2 (3 video channels)",
+    "front_res": "2160 wide (IMX678) + 2K telephoto 86 mm",
+    "rear_res": "2160 (IMX678)",
+    "telephoto": "2K, 4X+ optical",
+    "lte": "needs 4G GPS Dock Pro",
+    "power_backup": "supercapacitor"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Miofive S1 Ultra II",
+   "brand": "Miofive",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.miofive.com/products/miofive-s1-ultra-ii-us",
+   "price": "$259.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160 (IMX678)",
+    "rear_res": "2160 (IMX678)",
+    "fps": "30 both (AndroidGuys)",
+    "storage": "128 GB card included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "DDPAI Z100 Front & Rear",
+   "brand": "DDPAI",
+   "ours": "ddpai-z100-front-rear",
+   "link": "program",
+   "url": "https://www.ddpai.com/en-us/products/z100",
+   "price": "$169.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2 (3 video channels)",
+    "front_res": "2160 wide + 1080p telephoto",
+    "rear_res": "1080"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "DDPAI Z100 Master",
+   "brand": "DDPAI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.ddpai.com/en-us/products/z100-master",
+   "price": "$349.00 (Front & Rear); $419.00 with cabin",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2 or 3",
+    "front_res": "2160 wide (IMX678, F1.0-F2.0) + 2K telephoto 86 mm",
+    "rear_res": "2160 (IMX678)",
+    "telephoto": "2K, 4X+ optical"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Thinkware U3000 Pro 2CH",
+   "brand": "Thinkware",
+   "ours": "thinkware-u3000-pro-2ch",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FP137YT4",
+   "price": "$549.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160 (IMX678), 1440 at 60 fps",
+    "parking": "radar, 7 mA (SafeDriveSolutions, per our record)"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 2-Channel Premium, 6.7, https://dashcamtalk.com/best-dash-cams/"
+   ]
+  },
+  {
+   "product": "Vueroid S1 4K Infinite 2CH",
+   "brand": "Vueroid",
+   "ours": "vueroid-s1-4k-infinite-2ch-amazon",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0DXF8CYNY",
+   "price": "$429.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2 (3CH version exists)",
+    "front_res": "2160 (IMX678), 60 fps per listing title",
+    "parking": "1 mA (rcg530, per our record)"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 3-Channel Premium, 7.3, https://dashcamtalk.com/best-dash-cams/"
+   ]
+  },
+  {
+   "product": "Vantrue Nexus 4 Pro S",
+   "brand": "Vantrue",
+   "ours": "vantrue-nexus-4-pro-s",
+   "link": "program",
+   "url": "https://www.vantrue.com/products/n4-pro-s",
+   "price": "$294.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "3",
+    "front_res": "2160 (IMX678)",
+    "rear_res": "1440 waterproof",
+    "cabin_ir": "4 IR LEDs",
+    "storage": "1 TB"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vantrue Nexus 5S",
+   "brand": "Vantrue",
+   "ours": "vantrue-nexus-5s",
+   "link": "program",
+   "url": "https://www.vantrue.com/products/n5s",
+   "price": "$459.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "4",
+    "front_res": "1944 (IMX675)",
+    "storage": "1 TB"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 4-Channel Premium, 7.0, https://dashcamtalk.com/best-dash-cams/"
+   ]
+  },
+  {
+   "product": "Botslab G980H 4-Camera",
+   "brand": "Botslab",
+   "ours": "botslab-g980h-4-camera-dash-cam",
+   "link": "program",
+   "url": "https://www.botslab.com/products/g980h-4-channel-dash-cam",
+   "price": "$239.99 ($196.80 with AA18, cart test 2026-12-07)",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "4",
+    "front_res": "1620 (3K)",
+    "coverage_360": "4 separate cameras",
+    "storage": "128 GB included, up to 512 GB"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Botslab G980H 3-Channel",
+   "brand": "Botslab",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.botslab.com/products/botslab-dash-cam-g980h-multi-channel-3-cameras",
+   "price": "$223.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "3",
+    "front_res": "2160",
+    "rear_res": "1080",
+    "storage": "128 GB included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vantrue E360",
+   "brand": "Vantrue",
+   "ours": "vantrue-e360",
+   "link": "program",
+   "url": "https://www.vantrue.com/products/e360",
+   "price": "$134.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "coverage_360": "two 210° fisheyes, 5184 × 1944 stitched (Notebookcheck, per our record)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "DDPAI MINI Vision",
+   "brand": "DDPAI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.ddpai.com/en-us/products/mini-vision",
+   "price": "$249.00",
+   "price_read": "2026-12-08",
+   "figures": {
+    "coverage_360": "single fisheye, 3088 × 3088 at 30 fps, 360° × 240°",
+    "storage": "512 GB",
+    "power_backup": "supercapacitor"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "DDPAI Z50 Pro Dual 4G",
+   "brand": "DDPAI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam",
+   "price": "$159.00 (Dual 4G variant); $129.00 front only",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160 at 25 fps",
+    "rear_res": "1080 at 25 fps",
+    "lte": "4G module + SIM in box; needs Intelligent Hardwire Kit; 10 GB for 30 days, then app subscription"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "70mai A810 Lite",
+   "brand": "70mai",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0HL3B6BYP",
+   "price": "$145.99",
+   "price_read": "2026-12-08",
+   "figures": {
+    "channels": "2",
+    "front_res": "2160 (GC8613)",
+    "rear_res": "1080",
+    "lte": "needs UP05 kit (not in box)"
+   },
+   "tested_by": [
+    "DashCamTalk: Best 2-Channel Value, 7.5 (table shows $89.99), https://dashcamtalk.com/best-dash-cams/"
+   ]
+  },
+  {
+   "product": "WOLFBOX G840S mirror dash cam",
+   "brand": "WOLFBOX",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0811Q28N6",
+   "price": "$129.98",
+   "price_read": "2026-12-08",
+   "figures": {
+    "mirror": "12-inch 4K mirror with backup camera, GPS, 32 GB card"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "low-power-parking",
+   "ptype": "numbered",
+   "question": "which dash cam has a parking mode that draws under 40 mA so it won't drain the car battery",
+   "axes": {
+    "parking": "40 mA"
+   },
+   "why": "Vortex Radar puts traditional parking modes at 300-600 mA. VIOFO claims under 40 mA for its low-power mode; the Vueroid S1 and BlackVue Elite 9 draw under 1 mA.",
+   "sources": [
+    "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ],
+   "asked": "ChatGPT raised parking power in 6 of 6 chats; 'best dash cam with parking mode' is the top 'with' completion (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vueroid S1 4K Infinite",
+     "why": "1 mA at 12.6 V (rcg530); Vortex Radar's longest-term parking pick"
+    },
+    {
+     "product": "BlackVue Elite 9",
+     "why": "1 mA (rcg530); Vortex Radar under 1 mA"
+    },
+    {
+     "product": "Thinkware U3000 Pro",
+     "why": "radar parking, 7 mA (SafeDriveSolutions, per our record)"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0DXF8CYNY",
+    "https://www.amazon.com/dp/B0FP137YT4",
+    "vantrue-element-1-pro-s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "dash-cam-parking-mode-under-40-ma-battery-drain",
+   "notes": "Built 2026-12-01. Amazon's Vueroid price is back up to $429.99 (it was $339.99 on 2026-12-01); update the page. The Vantrue E1 Pro S (7 mA, $136.99) is the cheapest camera under 40 mA. Vueroid's maker store could not be read; DashCamTalk lists the Vueroid at $499.99, so Amazon is not above it.",
+   "product": {},
+   "status": "built",
+   "page": "dash-cam-parking-mode-under-40-ma-battery-drain",
+   "run": "2026-12-01-pf-01",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "4k-front-4k-rear",
+   "ptype": "numbered",
+   "question": "best dash cam with 4K front and 4K rear",
+   "axes": {
+    "rear_res": "2160",
+    "sensor": "IMX678"
+   },
+   "why": "A 4K rear is the step above the 2K rear on every ChatGPT pick. Three IMX678-on-both-ends kits now sit between $249 and $260, and a GC8613 pair costs $129.97.",
+   "sources": [
+    "https://www.vantrue.com/products/s1-pro-max-4k-4k",
+    "https://www.ddpai.com/en-us/products/z100-pro",
+    "https://www.miofive.com/products/miofive-s1-ultra-ii-us"
+   ],
+   "asked": "'best 4k dash cam front and rear' is the top 'best 4k dash cam' completion (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%204k%20dash%20cam)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vantrue S1 Pro Max 4K + 4K",
+     "why": "IMX678 front and rear, 30 fps on each with both recording (EricSan), $249.99"
+    },
+    {
+     "product": "DDPAI Z100 Pro",
+     "why": "IMX678 front and rear plus a 2K 86 mm telephoto, $249; no fps or bitrate measured yet"
+    },
+    {
+     "product": "Miofive S1 Ultra II",
+     "why": "IMX678 front and rear, 30 fps claimed, 128 GB card, $259.99 at miofive.com; no program"
+    }
+   ],
+   "ours": [
+    "vantrue-s1-pro-max-4k-4k",
+    "https://www.ddpai.com/en-us/products/z100-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-dash-cam-4k-front-and-4k-rear",
+   "notes": "The 70mai A900 (GC8613 both ends, $129.97 Amazon, $159 at 70mai.store) is the price floor but uses value sensors. Wirecutter's budget pick, the original Miofive S1 Ultra ($134.99 at miofive.com), records its rear at 25 fps. Its Amazon ASIN B0HRML7PDF shows $269.99, so don't link it.",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-dash-cam-4k-front-and-4k-rear"
+   }
+  },
+  {
+   "id": "under-150",
+   "ptype": "numbered",
+   "question": "best dash cam under $150",
+   "axes": {
+    "price": "150"
+   },
+   "why": "$150 is a Google 'under' completion, and Vortex Radar places its best 4K front-only pick 'right around $150'. Below it a buyer now gets either a premium 4K front-only camera or a value-sensor 4K + 4K pair.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20",
+    "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ],
+   "asked": "'best dash cam under 150' completion (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vantrue Element 1 Pro S",
+     "why": "Vortex Radar's best 4K front-only; IMX678; 7 mA parking; $136.99"
+    },
+    {
+     "product": "VIOFO A119M Pro",
+     "why": "DashCamTalk 1-Channel Premium 7.8; IMX678; $139.99 on Amazon"
+    },
+    {
+     "product": "70mai A900",
+     "why": "4K front + 4K rear for $129.97; GC8613 sensors"
+    }
+   ],
+   "ours": [
+    "vantrue-element-1-pro-s",
+    "https://www.amazon.com/dp/B0FY1PQ1GR",
+    "https://www.amazon.com/dp/B0HF3H4W82"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The existing front-and-rear-under-150 page covers only 2-channel kits. Also in range: Vantrue S1 Pro Max 1CH $135.99 and Botslab G980H 4K+2K $114.80 with AA18. Price in the hardwire kit, since none of the top three includes one.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "vantrue-element-1-pro-s, https://www.amazon.com/dp/B0FY1PQ1GR, https://www.amazon.com/dp/B0HF3H4W82",
+    "demand": 0.129,
+    "value": 0.56,
+    "prior": 2.62,
+    "score": 0.923
+   }
+  },
+  {
+   "id": "under-75",
+   "ptype": "numbered",
+   "question": "best 4K dash cam under $75",
+   "axes": {
+    "price": "75",
+    "front_res": "2160"
+   },
+   "why": "$75 is a Google completion. It is the tier where 4K front-only cameras start: DDPAI MINI Pro 4K $59 and 70mai M310 Plus 4K $69.99.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20"
+   ],
+   "asked": "'best dash cam under $75' completion (same URL)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "70mai M310 Plus 4K",
+     "why": "DashCamTalk 1-Channel Value pick (6.8), GC8613, $69.99"
+    },
+    {
+     "product": "DDPAI MINI Pro 4K",
+     "why": "4K front, supercapacitor, $59 ($69 with hardwire kit)"
+    },
+    {
+     "product": "DDPAI MINI2X 2K",
+     "why": "2K, rotatable lens, supercapacitor, $49"
+    }
+   ],
+   "ours": [
+    "70mai-m310-plus-4k",
+    "https://www.ddpai.com/en-us/products/mini-pro-4k",
+    "ddpai-mini2x-2k"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "DDPAI's MINI Pro 4K page gives no sensor, pixel count or fps; look for them in its manual. The M310 Plus uses a battery, not a capacitor, and needs a hardwire kit for parking. The MINI Pro 4K's $69 variant includes one, so on parking-ready price it may beat the M310 Plus.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "70mai-m310-plus-4k, https://www.ddpai.com/en-us/products/mini-pro-4k, ddpai-mini2x-2k",
+    "demand": 0.0,
+    "value": 0.56,
+    "prior": 2.62,
+    "score": 0.734
+   }
+  },
+  {
+   "id": "telephoto",
+   "ptype": "finder",
+   "question": "which dash cam has a telephoto lens to read license plates far ahead",
+   "axes": {
+    "telephoto": "4x optical, 2K"
+   },
+   "why": "A second, zoomed front lens is the only hardware aimed at plate capture. DashCamTalk keeps a License Plate Capture category; DDPAI claims plates are readable at up to 60 m with its 86 mm lens.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/",
+    "https://r.jina.ai/https://www.ddpai.com/en-us/products/z100-master"
+   ],
+   "asked": "ChatGPT: 'if plate capture is your main goal, the premium camera improves your odds' (4 of 6 chats asked about plate detail); DashCamTalk's 'Best License Plate Capture' section",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "VIOFO A329T",
+     "why": "DashCamTalk's Best License Plate Capture, 7.5, $469.99"
+    },
+    {
+     "product": "DDPAI Z100 Master",
+     "why": "2K 86 mm telephoto, F1.0-F2.0 IMX678 wide lens, 4K rear, $349"
+    },
+    {
+     "product": "DDPAI Z100 Pro",
+     "why": "2K 86 mm telephoto, IMX678 4K front and rear, $249"
+    }
+   ],
+   "ours": [
+    "https://www.ddpai.com/en-us/products/z100-master",
+    "https://www.ddpai.com/en-us/products/z100-pro",
+    "ddpai-z100-front-rear"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "The base Z100 ($169, our record) has a 1080p telephoto, so it falls behind the 2K-telephoto Pro and Master. VIOFO A229 Pro Tele 3CH is $419.99 at viofo.com. No named test of any DDPAI telephoto's plate range yet; look for one before ranking the Master over the Pro.",
+   "product": {},
+   "status": "skipped:open",
+   "run": "2026-11-29-pf-06",
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.ddpai.com/en-us/products/z100-master, https://www.ddpai.com/en-us/products/z100-pro, ddpai-z100-front-rear",
+    "demand": 0.0,
+    "value": 0.56,
+    "prior": 1.43,
+    "score": 0.32
+   }
+  },
+  {
+   "id": "product-z100",
+   "ptype": "product",
+   "question": "cheapest dash cam with a telephoto lens, front and rear, launched November 2026",
+   "axes": {
+    "telephoto": "1080p telephoto"
+   },
+   "why": "Lowest-priced telephoto kit at $169.",
+   "sources": [
+    "https://www.ddpai.com/en-us/products/z100"
+   ],
+   "asked": "carried from the 2026-12-01 map",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DDPAI Z100",
+     "why": "telephoto front from $169"
+    }
+   ],
+   "ours": [
+    "ddpai-z100-front-rear"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Built. Its page should now point up to the Z100 Pro ($249, 2K telephoto, 4K rear).",
+   "product": {
+    "brand": "DDPAI",
+    "name": "Z100",
+    "url": "https://www.ddpai.com/en-us/products/z100",
+    "variant": "Z100 Front & Rear",
+    "price": "$169.00",
+    "program": "awin:ddpai"
+   },
+   "status": "built",
+   "page": "ddpai-z100-front-rear",
+   "run": "2026-12-01-pf-02",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "product-z100-pro",
+   "ptype": "product",
+   "question": "dash cam with 4K front and rear plus a telephoto lens under $250",
+   "axes": {
+    "rear_res": "2160",
+    "telephoto": "4x optical, 2K"
+   },
+   "why": "It places second on the 4K-front-and-rear line and third on the telephoto line, and DDPAI showed it at SEMA (newsroom post 2026-12-04).",
+   "sources": [
+    "https://r.jina.ai/https://www.ddpai.com/en-us/products/z100-pro",
+    "https://www.ddpai.com/en-us/blogs/newsroom/ddpai-showcases-its-latest-dash-cam-innovations-at-sema-2026"
+   ],
+   "asked": "'best 4k dash cam front and rear' completion; ChatGPT's 4K/plate question (4 of 6 chats)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DDPAI Z100 Pro",
+     "why": "IMX678 wide + 2K 86 mm telephoto + IMX678 4K rear, supercapacitor, 3-inch screen, $249"
+    }
+   ],
+   "ours": [
+    "https://www.ddpai.com/en-us/products/z100-pro"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The page gives no frame rates, bitrate or card ceiling; check the manual. Parking needs the Intelligent or OBD hardwire kit; the bundle with it is $269. 4G needs the 4G GPS Dock Pro, sold separately.",
+   "product": {
+    "brand": "DDPAI",
+    "name": "Z100 Pro",
+    "url": "https://www.ddpai.com/en-us/products/z100-pro",
+    "variant": "Z100 Pro Front & Rear",
+    "price": "$249.00",
+    "program": "awin:ddpai"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.ddpai.com/en-us/products/z100-pro",
+    "demand": null,
+    "value": 0.56,
+    "prior": 0.52,
+    "score": 0.291
+   }
+  },
+  {
+   "id": "product-z100-master",
+   "ptype": "product",
+   "question": "dash cam with a telephoto lens and variable aperture, front, rear and cabin",
+   "axes": {
+    "telephoto": "4x optical, 2K"
+   },
+   "why": "It places second on the telephoto line. It is DDPAI's flagship from SEMA; Digital Camera World said on 2026-11-02 it was sold only in Saudi Arabia, and it is now on the US store.",
+   "sources": [
+    "https://r.jina.ai/https://www.ddpai.com/en-us/products/z100-master",
+    "https://www.digitalcameraworld.com/cameras/dash-cams/this-new-dash-cam-is-refreshingly-innovative-i-want-one"
+   ],
+   "asked": "new release; DashCamTalk's plate-capture category",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DDPAI Z100 Master",
+     "why": "F1.0-F2.0 IMX678 4K wide + 2K 86 mm telephoto + 4K IMX678 rear; $349, $419 with cabin camera"
+    }
+   ],
+   "ours": [
+    "https://www.ddpai.com/en-us/products/z100-master"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Variants: $349 / $359 (+hardwire) / $419 (+cabin) / $429. Its hardwire kit is a 20 W version; DDPAI's generic kit page says 'Excluding Z100 Master'. The page gives no fps.",
+   "product": {
+    "brand": "DDPAI",
+    "name": "Z100 Master",
+    "url": "https://www.ddpai.com/en-us/products/z100-master",
+    "variant": "Z100 Master Front & Rear",
+    "price": "$349.00",
+    "program": "awin:ddpai"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.ddpai.com/en-us/products/z100-master",
+    "demand": null,
+    "value": 0.56,
+    "prior": 0.52,
+    "score": 0.291
+   }
+  },
+  {
+   "id": "360-dash-cam",
+   "ptype": "numbered",
+   "question": "best 360 degree dash cam",
+   "axes": {
+    "coverage_360": "stitched fisheye"
+   },
+   "why": "Two kinds of 360° camera now compete: one-unit fisheye cameras (Vantrue E360 at 5184 × 1944 stitched, DDPAI MINI Vision at 3088 × 3088) and four separate cameras (Botslab G980H).",
+   "sources": [
+    "https://r.jina.ai/https://www.ddpai.com/en-us/products/mini-vision",
+    "https://www.vantrue.com/products/e360"
+   ],
+   "asked": "'best 360 dash cam' completions, incl. 'with parking mode' and 'for pickup truck' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20360%20dash%20cam)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vantrue E360",
+     "why": "two 210° STARVIS 2 fisheyes stitched to 5184 × 1944, 8 IR lights, $134.99"
+    },
+    {
+     "product": "DDPAI MINI Vision",
+     "why": "one fisheye, 3088 × 3088 at 30 fps, 360° × 240°, supercapacitor, $249"
+    },
+    {
+     "product": "Botslab G980H 4-Camera",
+     "why": "3K front + three 1080p cameras, $196.80 with AA18"
+    }
+   ],
+   "ours": [
+    "vantrue-e360",
+    "https://www.ddpai.com/en-us/products/mini-vision",
+    "botslab-g980h-4-camera-dash-cam"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-360-degree-dash-cam-under-250",
+   "notes": "MINI Vision: the spec sheet ticks '4G' but the page says it 'does not support a direct 4G connection'; AI features need pairing with a Z100 Master or Z90 Master. Vantrue E360 ACE ($209.99) adds a 2.7K rear camera. No named test compares stitched E360 and MINI Vision footage.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-360-degree-dash-cam-under-250"
+   }
+  },
+  {
+   "id": "product-mini-vision",
+   "ptype": "product",
+   "question": "single-lens 360 degree dash cam that sees the cabin and side windows",
+   "axes": {
+    "coverage_360": "single fisheye"
+   },
+   "why": "DDPAI's first 360° camera, shown at SEMA (newsroom 2026-12-04). It places second on the 360° line.",
+   "sources": [
+    "https://r.jina.ai/https://www.ddpai.com/en-us/products/mini-vision",
+    "https://www.ddpai.com/en-us/blogs/newsroom/ddpai-showcases-its-latest-dash-cam-innovations-at-sema-2026"
+   ],
+   "asked": "'best 360 dash cam' completions",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DDPAI MINI Vision",
+     "why": "3088 × 3088 at 30 fps, 1/2-inch sensor, F2.0, 360° × 240°, up to 512 GB, $249"
+    }
+   ],
+   "ours": [
+    "https://www.ddpai.com/en-us/products/mini-vision"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Parking: time-lapse and collision wake-up. Child and pet presence detection needs the paired Z100/Z90 Master setup. No sensor model named.",
+   "product": {
+    "brand": "DDPAI",
+    "name": "MINI Vision",
+    "url": "https://www.ddpai.com/en-us/products/mini-vision",
+    "variant": "Default",
+    "price": "$249.00",
+    "program": "awin:ddpai"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.ddpai.com/en-us/products/mini-vision",
+    "demand": null,
+    "value": 0.56,
+    "prior": 0.52,
+    "score": 0.291
+   }
+  },
+  {
+   "id": "product-mini-pro-4k",
+   "ptype": "product",
+   "question": "cheapest 4K front dash cam with a supercapacitor and hardwire kit",
+   "axes": {
+    "price": "75",
+    "front_res": "2160"
+   },
+   "why": "It places second on the under-$75 line, at $59, or $69 with the hardwire kit in the box.",
+   "sources": [
+    "https://www.ddpai.com/en-us/products/mini-pro-4k"
+   ],
+   "asked": "'best dash cam under $75' completion",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DDPAI MINI Pro 4K",
+     "why": "4K label, supercapacitor, $69 with hardwire kit"
+    }
+   ],
+   "ours": [
+    "https://www.ddpai.com/en-us/products/mini-pro-4k"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Thin page: no sensor, pixel count, fps, FOV or card ceiling. Build only if the manual gives them.",
+   "product": {
+    "brand": "DDPAI",
+    "name": "MINI Pro 4K",
+    "url": "https://www.ddpai.com/en-us/products/mini-pro-4k",
+    "variant": "MINI PRO 4K + Hardwire Kit",
+    "price": "$69.00",
+    "program": "awin:ddpai"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.ddpai.com/en-us/products/mini-pro-4k",
+    "demand": null,
+    "value": 0.56,
+    "prior": 0.52,
+    "score": 0.291
+   }
+  },
+  {
+   "id": "4g-remote-kit",
+   "ptype": "numbered",
+   "question": "cheapest dash cam with 4G remote viewing, counting the 4G kit and data plan",
+   "axes": {
+    "lte": "4G module + hardwire kit"
+   },
+   "why": "No mid-price camera has 4G built in. DDPAI, 70mai and Vantrue all need a module or kit plus a data plan after a trial, so the real price is the whole kit.",
+   "sources": [
+    "https://r.jina.ai/https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0HL3B6BYP?th=1&psc=1",
+    "https://www.vantrue.com/products/4g-lte-module-with-sim-card"
+   ],
+   "asked": "ChatGPT listed remote surveillance / cloud alerts / no subscription as purposes in 6 of 6 chats; 'best dash cam with cloud storage' and 'with no subscription' completions",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DDPAI Z50 Pro Dual 4G",
+     "why": "$159 with 4G module and SIM (10 GB for 30 days); 4K 25 fps + 1080p"
+    },
+    {
+     "product": "70mai A810 Lite",
+     "why": "$145.99 + UP05 4G kit (price unread); 4K GC8613 + 1080p"
+    },
+    {
+     "product": "70mai A900 + UP12 bundle",
+     "why": "$240.88 on Amazon; 4K + 4K GC8613"
+    }
+   ],
+   "ours": [
+    "https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Replaces the 2026-12-01 'built-in-4g' line: DDPAI's 4G turns out to be a separate module plus the Intelligent Hardwire Kit, not built in. The ranking is close; price the DDPAI Intelligent Hardwire Kit and 70mai's UP05, plus each monthly plan, before ordering. Vantrue's module is $149.99 on top of the camera.",
+   "product": {
+    "brand": "DDPAI",
+    "name": "Z50 Pro",
+    "url": "https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam",
+    "variant": "Z50 Pro Dual 4G GPS",
+    "price": "$159.00",
+    "program": "awin:ddpai"
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam",
+    "demand": 0.0,
+    "value": 0.56,
+    "prior": 2.62,
+    "score": 0.734
+   }
+  },
+  {
+   "id": "front-only",
+   "ptype": "numbered",
+   "question": "best front only dash cam (1 channel)",
+   "axes": {
+    "channels": "1"
+   },
+   "why": "Front-only is a choice ChatGPT offers ('budget / simpler installation, no rear-window cable'). DashCamTalk and Vortex Radar each keep front-only slots.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/",
+    "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ],
+   "asked": "ChatGPT front-only vs front-and-rear choice (3 of 6 chats); 'best dash cam front' completion",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vantrue Element 1 Pro S",
+     "why": "Vortex Radar Best 4K front-only (Dec 2026); IMX678; 7 mA parking; $136.99"
+    },
+    {
+     "product": "VIOFO A119M Pro",
+     "why": "DashCamTalk 1-Channel Premium 7.8; IMX678; $139.99 Amazon"
+    },
+    {
+     "product": "VIOFO A119 Mini 2",
+     "why": "DashCamTalk 8.0 and Vortex best affordable front-only; 2K 60 fps; $159.99"
+    }
+   ],
+   "ours": [
+    "vantrue-element-1-pro-s",
+    "https://www.amazon.com/dp/B0FY1PQ1GR"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-front-only-dash-cam-1-channel",
+   "notes": "The Vortex Radar December update is new support for the E1 Pro S; cite it on the page.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-front-only-dash-cam-1-channel"
+   }
+  },
+  {
+   "id": "2-channel",
+   "ptype": "numbered",
+   "question": "best 2 channel dash cam (front and rear)",
+   "axes": {
+    "channels": "2"
+   },
+   "why": "Front and rear is the default kit. Wirecutter's top pick and both Vortex front-and-rear picks are VIOFO A229 or A329S models.",
+   "sources": [
+    "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/",
+    "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+   ],
+   "asked": "'best dash cam front and rear' completion",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "VIOFO A229 Pro 2CH",
+     "why": "Wirecutter top pick; 4K + 1440p; $230.99 Amazon"
+    },
+    {
+     "product": "VIOFO A229 Plus 2CH",
+     "why": "Vortex best affordable front and rear; 2K + 2K; $167.99 Amazon"
+    },
+    {
+     "product": "VIOFO A329S 2CH",
+     "why": "Vortex best all-around; 4K 60; $373.99 Amazon"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0CKYFSKNN",
+    "https://www.amazon.com/dp/B0CKX14L34",
+    "https://www.amazon.com/dp/B0FFT3YBH7"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-2-channel-dash-cam",
+   "notes": "Was ours_rank 0 on 2026-12-01; the Amazon rule (Barry 12-08) makes all three linkable, and Amazon is below viofo.com on each ($349.99, $229.99, $459.99).",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-2-channel-dash-cam"
+   }
+  },
+  {
+   "id": "3-channel",
+   "ptype": "numbered",
+   "question": "best 3 channel dash cam (front, cabin and rear)",
+   "axes": {
+    "channels": "3"
+   },
+   "why": "DashCamTalk keeps 3-Channel Value and Premium picks. On VIOFO's A329S, the front drops to 30 fps with three cameras.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/"
+   ],
+   "asked": "'best dash cam with interior camera' and 'for uber drivers' completions",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "VIOFO A329S 3CH",
+     "why": "DashCamTalk 3-Channel Premium 7.5; $519.99 viofo.com"
+    },
+    {
+     "product": "Vueroid S1 4K Infinite 3CH",
+     "why": "DashCamTalk 3-Channel Premium 7.3; 1 mA parking"
+    },
+    {
+     "product": "70mai T800",
+     "why": "DashCamTalk 3-Channel Value 7.3; $409.99"
+    }
+   ],
+   "ours": [],
+   "ours_rank": 0,
+   "covered_by": "best-3-channel-dash-cam",
+   "notes": "Amazon ASINs for the A329S 3CH and Vueroid 3CH were not read this run. If Amazon sells either new at no more than 15% over the maker, ours_rank becomes 1 or 2. Vantrue N4 Pro S ($294.99, 4K IMX678 front) is the nearest partner product outside the three.",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "ours",
+    "reason": "none of the top three can be linked, Amazon included"
+   }
+  },
+  {
+   "id": "3-channel-under-200",
+   "ptype": "numbered",
+   "question": "best 3 channel dash cam under $200",
+   "axes": {
+    "channels": "3",
+    "price": "200"
+   },
+   "why": "$200 is a Google completion. Three-camera kits under it use 1080p rear and cabin cameras.",
+   "sources": [
+    "https://www.botslab.com/products/botslab-dash-cam-g980h-multi-channel-3-cameras"
+   ],
+   "asked": "'best dash cam under 200' completion",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "70mai T800E",
+     "why": "3-channel 4K, $139.99 on 2026-12-01 (not re-read)"
+    },
+    {
+     "product": "Botslab G980H 3-Channel",
+     "why": "4K front + 1080p rear and cabin, 128 GB card, $223.99 list"
+    },
+    {
+     "product": "DDPAI Z90 Pro (3-channel bundle)",
+     "why": "4K + 2K + 3K IR cabin, 64 GB eMMC; bundle price unread"
+    }
+   ],
+   "ours": [
+    "https://www.botslab.com/products/botslab-dash-cam-g980h-multi-channel-3-cameras"
+   ],
+   "ours_rank": 2,
+   "covered_by": "best-3-channel-dash-cam-under-200",
+   "notes": "The G980H 3-Channel is under $200 only if code AA18 applies to it, which would make about $183.67; run a cart test. Re-read the T800E and the Z90 Pro 3-channel prices.",
+   "product": {},
+   "first_seen": "2026-12-01",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-3-channel-dash-cam-under-200"
+   }
+  },
+  {
+   "id": "4-channel",
+   "ptype": "numbered",
+   "question": "best 4 channel dash cam",
+   "axes": {
+    "channels": "4"
+   },
+   "why": "DashCamTalk's only 4-channel pick is the Vantrue N5S (front, two cabin cameras, rear).",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/"
+   ],
+   "asked": "our /best-4-channel-dash-cam drew 18 visits, the most in the cluster",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vantrue Nexus 5S",
+     "why": "DashCamTalk Best 4-Channel Premium 7.0; four STARVIS 2; 1 TB; $459.99"
+    },
+    {
+     "product": "70mai F800",
+     "why": "two side cameras rotate 180°; $299.99 on 2026-12-01"
+    },
+    {
+     "product": "Botslab G980H 4-Camera",
+     "why": "3K front + three 1080p, $196.80 with AA18"
+    }
+   ],
+   "ours": [
+    "vantrue-nexus-5s",
+    "botslab-g980h-4-camera-dash-cam"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-4-channel-dash-cam",
+   "notes": "Raised from 2 to 1 because DashCamTalk's table, read today, names the N5S as its only 4-channel pick.",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-4-channel-dash-cam"
+   }
+  },
+  {
+   "id": "side-cameras",
+   "ptype": "finder",
+   "question": "which dash cam has side cameras that record the left and right",
+   "axes": {
+    "channels": "4"
+   },
+   "why": "Only a few 4-camera kits aim lenses at the side windows. Our page drew 9 buy-link clicks, the most in the cluster.",
+   "sources": [
+    "https://www.botslab.com/products/g980h-4-channel-dash-cam",
+    "https://rexing.com/products/rexing-r4-pro-2k-front-1080p-3-4ch-dash-cam"
+   ],
+   "asked": "/best-dash-cam-with-side-cameras: 16 visits, 9 buy-link clicks",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "70mai F800",
+     "why": "two 1080p side cameras rotate 180°"
+    },
+    {
+     "product": "Botslab G980H 4-Camera",
+     "why": "3K front; side cameras swivel 90°; $196.80 with AA18"
+    },
+    {
+     "product": "Rexing R4 Pro",
+     "why": "2K STARVIS 2 front + three 1080p; $204 after auto $20 off"
+    }
+   ],
+   "ours": [
+    "botslab-g980h-4-camera-dash-cam",
+    "rexing-r4-pro"
+   ],
+   "ours_rank": 2,
+   "covered_by": "best-dash-cam-with-side-cameras",
+   "notes": "Unchanged since 2026-12-01.",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-dash-cam-with-side-cameras"
+   }
+  },
+  {
+   "id": "radar-parking",
+   "ptype": "finder",
+   "question": "which dash cam has radar parking mode",
+   "axes": {
+    "parking": "radar"
+   },
+   "why": "Radar wakes the camera only when something approaches. DashCamTalk lists the U3000 Pro as 'Buffered, Radar'; DDPAI sells an $80 radar add-on.",
+   "sources": [
+    "https://dashcamtalk.com/best-dash-cams/",
+    "https://www.ddpai.com/en-us/products/radar-accessory-for-n5-pro-n5-dual-dash-cam"
+   ],
+   "asked": "/best-dash-cam-with-radar-parking-mode: 2 buy-link clicks from 1 visit",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Thinkware U3000 Pro",
+     "why": "built-in radar, 7 mA (SafeDriveSolutions), Vortex 'up to 40 days'; $549.99 Amazon"
+    },
+    {
+     "product": "DDPAI N5 Pro + radar accessory",
+     "why": "4K + 2K, 64 GB eMMC; $259 + $80 radar"
+    },
+    {
+     "product": "DDPAI N5 Dual 2026 radar kit",
+     "why": "4K + 1080p with radar, OBD and hardwire kit; $242.10 after VIP"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0FP137YT4",
+    "ddpai-n5-pro",
+    "ddpai-n5-dual-2026-radar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-dash-cam-with-radar-parking-mode",
+   "notes": "Thinkware's own store price could not be read (403), so the 15% rule rests on DashCamTalk's $549.99 listing. If Amazon cannot be linked, ours_rank is 2 via DDPAI. The N5 Dual 2026 page still carries an out-of-date 'end of September' stock note.",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-dash-cam-with-radar-parking-mode"
+   }
+  },
+  {
+   "id": "60fps",
+   "ptype": "numbered",
+   "question": "which dash cam records 4K at 60 fps, and with how many cameras",
+   "axes": {
+    "fps": "60"
+   },
+   "why": "ChatGPT offered 4K 60 fps (smoother, HDR off) against 4K 30 fps (HDR on) in 3 of 6 chats. The A329S keeps 60 only with one or two cameras.",
+   "sources": [
+    "https://viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor"
+   ],
+   "asked": "ChatGPT frame-rate vs HDR choice, 3 of 6 chats",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "VIOFO A329S 2CH",
+     "why": "4K 60 with front + rear; $373.99 Amazon"
+    },
+    {
+     "product": "Vueroid S1 4K Infinite",
+     "why": "4K 60 per Amazon listing title; $429.99"
+    },
+    {
+     "product": "Thinkware U3000 Pro",
+     "why": "1440p 60 fps mode (per our record); $549.99"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0FFT3YBH7",
+    "vueroid-s1-4k-infinite-2ch-amazon",
+    "thinkware-u3000-pro-2ch"
+   ],
+   "ours_rank": 1,
+   "covered_by": "which-dash-cam-records-at-60-fps-and-what-resolution",
+   "notes": "Vantrue S1 Pro has 1440p 60 as a menu mode (BlackboxMyCar, per our record).",
+   "product": {},
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "waterproof-rear",
+   "ptype": "finder",
+   "question": "which dash cam has a waterproof rear camera for a pickup or semi truck",
+   "axes": {
+    "rear_waterproof": "waterproof rear"
+   },
+   "why": "A waterproof rear can sit outside the cab, on a tailgate, box or trailer, where a glass-mounted rear cannot.",
+   "sources": [
+    "https://viofo.com/products/viofo-a229-pro-w-2ch-4k-front-2k-waterproof-rear-camera-with-dual-sony-starvis-2-sensors",
+    "https://www.vantrue.com/products/n4-pro-s"
+   ],
+   "asked": "'best dash cam for semi trucks', 'for pickup trucks' completions (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20for%20)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vantrue Nexus 4 Pro S",
+     "why": "4K IMX678 front + IR cabin + waterproof 2.5K rear, $294.99"
+    },
+    {
+     "product": "VIOFO A229 Pro-W",
+     "why": "4K front + 2K waterproof rear, $389.99"
+    },
+    {
+     "product": "VIOFO A229 Plus-W",
+     "why": "2K + 2K waterproof rear, $289.99"
+    }
+   ],
+   "ours": [
+    "vantrue-nexus-4-pro-s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "dash-cam-waterproof-rear-camera-pickup-semi-truck",
+   "notes": "The page has 0 visits. Re-title it toward 'semi truck' and 'pickup', which are Google completions. Vantrue's 29.5 ft rear cable ($15.99) matters for long vehicles.",
+   "product": {},
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "mirror-backup",
+   "ptype": "finder",
+   "question": "which mirror dash cam doubles as a backup camera",
+   "axes": {
+    "mirror": "10-12 inch mirror screen"
+   },
+   "why": "A mirror unit replaces the rear-view mirror with a screen that streams the rear camera and switches to a reversing view.",
+   "sources": [
+    "https://www.amazon.com/dp/B0811Q28N6",
+    "https://rexing.com/products/rexing-m1-pro-2k-dual-channel-mirror-dash-cam"
+   ],
+   "asked": "'dash cam with backup camera' is the first 'dash cam with' completion (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=dash%20cam%20with%20)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WOLFBOX G840S",
+     "why": "12-inch 4K mirror with backup camera and GPS, $129.98 Amazon, 68% five-star of 548"
+    },
+    {
+     "product": "WOLFBOX G900 TriPro",
+     "why": "3-channel 4K IMX678 mirror, $389.98; IronSerif's DashCamTalk review (2026-08-19) calls it 'a great dash camera'"
+    },
+    {
+     "product": "Pelsee S12",
+     "why": "4K + 2.5K mirror, 64 GB card, $125.99, 76% five-star of 277"
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0811Q28N6"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Weakest evidence in the map: no named measurement. TechRadar's G900 Pro review is blocked (403), and the Car and Driver 'Best Overall backup camera' claim for the G840S appears only on WOLFBOX's own blog. The partner Rexing M1 Pro ($99.99, 10-inch, waterproof backup camera) has 32% five-star of 831 Amazon ratings, so it is not a top-three pick. Check WOLFBOX's US store price for the 15% rule.",
+   "product": {},
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0811Q28N6",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 1.43,
+    "score": 0.357
+   }
+  },
+  {
+   "id": "1tb-card",
+   "ptype": "numbered",
+   "question": "which dash cam supports a 1TB SD card",
+   "axes": {
+    "storage": "1000"
+   },
+   "why": "1 TB is the highest card any maker lists. Only Vantrue's N4 Pro S, N4S, N5S and S1 Pro Max list it.",
+   "sources": [
+    "https://www.vantrue.com/products/n4-pro-s",
+    "https://www.vantrue.com/products/n5s"
+   ],
+   "asked": "no search completion or ChatGPT choice found; ChatGPT split on 'storage options' (SSD on the A329S)",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Vantrue Nexus 4 Pro S",
+     "why": "1 TB, 3-channel 4K front"
+    },
+    {
+     "product": "Vantrue S1 Pro Max",
+     "why": "32 GB to 1 TB"
+    },
+    {
+     "product": "Vantrue Nexus 5S",
+     "why": "1 TB, 4-channel"
+    }
+   ],
+   "ours": [
+    "vantrue-nexus-4-pro-s",
+    "vantrue-s1-pro-max-1ch",
+    "vantrue-nexus-5s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Marked hunch: no evidence shoppers ask it. Build after the asked lines.",
+   "product": {},
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-08",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-04",
+   "what": "Miofive S1 Ultra II launched in the US: dual IMX678 4K at 30 fps, 140°, 128 GB card, $269.99 (miofive.com shows $259.99 on 2026-12-08).",
+   "source": "https://androidguys.com/news/miofive-s1-ultra-ii-brings-dual-4k-dash-cam-recording-to-us-and-uk-drivers/",
+   "effect": "4k-front-4k-rear (third place)"
+  },
+  {
+   "date": "2026-12-04",
+   "what": "DDPAI newsroom post on its SEMA lineup: Z100 Master, Z100 Pro, MINI Vision (first 360°) and N5 Pro with radar and 4G. The US store now lists the Z100 Master at $349, the Z100 Pro at $249 and the MINI Vision at $249.",
+   "source": "https://www.ddpai.com/en-us/blogs/newsroom/ddpai-showcases-its-latest-dash-cam-innovations-at-sema-2026",
+   "effect": "telephoto, 4k-front-4k-rear, 360-dash-cam; new product lines"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Vortex Radar's best-dashcams page, stamped 'Last Updated: December 2026', names the Vantrue E1 Pro S its best 4K front-only camera, 'right around $150'.",
+   "source": "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/",
+   "effect": "front-only, under-150"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "70mai A900 4K+4K costs $129.97 on Amazon (list $199.99, not Prime-only); 70mai.store has it at $159.",
+   "source": "https://www.amazon.com/dp/B0HF3H4W82",
+   "effect": "under-150, 4k-front-4k-rear (price floor), best-front-and-rear-dash-cam-under-150"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Vantrue S1 Pro Max 4K + 4K rose from $239.99 (2026-12-07) to $249.99.",
+   "source": "https://www.vantrue.com/products/s1-pro-max-4k-4k",
+   "effect": "4k-front-4k-rear; best-4k-front-and-rear-dash-cam-under-250 now one cent inside its limit"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Vueroid S1 4K Infinite on Amazon went back to $429.99, from $339.99 on 2026-12-01.",
+   "source": "https://www.amazon.com/dp/B0DXF8CYNY",
+   "effect": "low-power-parking, 60fps"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-dash-cam-4k-front-and-4k-rear",
+   "why": "The S1 Pro Max 4K + 4K is now $249.99. The DDPAI Z100 Pro ($249) and Miofive S1 Ultra II ($259.99) are new IMX678-on-both-ends rivals, and the 70mai A900 is $129.97."
+  },
+  {
+   "page": "best-4k-front-and-rear-dash-cam-under-250",
+   "why": "$250 is not a searched tier; Google's 'under' completions are 50, 75, 100, 150, 200 and 300. Re-base it on $300. Prices also moved: S1 Pro Max 4K + 4K $249.99, Z100 Pro $249 is new, and Amazon ASIN B0HRML7PDF (Miofive S1 Ultra) shows $269.99 against $134.99 at miofive.com."
+  },
+  {
+   "page": "best-360-degree-dash-cam-under-250",
+   "why": "$250 is not a searched tier, and the page misses the DDPAI MINI Vision ($249, single fisheye, 3088 × 3088). Re-base it on 'best 360 dash cam', which Google completes."
+  },
+  {
+   "page": "best-front-and-rear-dash-cam-under-150",
+   "why": "The 70mai A900 4K + 4K at $129.97 on Amazon is now inside the tier and needs placing against the Botslab G980H ($114.80)."
+  },
+  {
+   "page": "dash-cam-parking-mode-under-40-ma-battery-drain",
+   "why": "The Vueroid S1 4K Infinite price on the page is stale: Amazon shows $429.99, not $339.99."
+  },
+  {
+   "page": "best-2-channel-dash-cam",
+   "why": "It was built with ours_rank 0. The VIOFO A229 Pro, A229 Plus and A329S are now linkable on Amazon below VIOFO's own prices; link them."
+  },
+  {
+   "page": "best-3-channel-dash-cam-under-100",
+   "why": "Vantrue's store now lists only a 'Refurbished OnDash N4' at $129.99. Check that a new 3-channel kit still exists under $100, or retire the page."
+  },
+  {
+   "page": "best-dash-cam-with-radar-parking-mode",
+   "why": "DDPAI's N5 Dual 2026 listing still says it is 'expected to be back in stock by the end of September'. Re-check stock before keeping the radar kit as a pick."
+  }
+ ],
+ "unsourced": [
+  "70mai A900 measured frame rate, bitrate and parking draw: only 70mai's claim of 30 fps front and rear; no DashCamTalk or Notebookcheck test found.",
+  "DDPAI Z100 Pro and Z100 Master frame rates, bitrate and card ceiling: product pages (via r.jina.ai) give none; manuals not opened.",
+  "DDPAI MINI Pro 4K sensor, pixel count, fps and FOV: product page lists none.",
+  "Thinkware U3000 Pro price on thinkwarestore.com: 403 direct and through r.jina.ai.",
+  "70mai's own US store: us.70mai.com returned no response to storecheck; whether 70mai.store is 70mai's official store was not confirmed.",
+  "WOLFBOX US store price for the G840S, TechRadar's G900 Pro review (403 direct and via proxy), and the Car and Driver backup-camera ranking WOLFBOX cites.",
+  "Amazon ASINs for the VIOFO A119 Mini 2, VIOFO A329S 3CH, Vueroid S1 4K Infinite 3CH and Miofive S1 Ultra II.",
+  "Prices of the 70mai UP05 4G kit and DDPAI's Intelligent Hardwire Kit, and the monthly data cost after each 4G trial.",
+  "Wireless rear camera dash cams ('dash cam with wireless rear camera' completion): not researched this run.",
+  "Uniden Dash View 4G (Appliance Retailer, 2026-12-08): an Australian launch with no US listing found, so it was left out of the field."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 60,
+  "cost_usd_list": 3.1267483999999994
+ },
+ "built": "2026-12-08",
+ "name": "dash cams"
+}
