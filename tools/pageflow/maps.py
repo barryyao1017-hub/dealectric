@@ -180,6 +180,7 @@ def build(cid: str, force: bool = False) -> dict:
         l.setdefault("first_seen", C.today())
     out["built"] = C.today()
     out["name"] = C.clusters()[cid]["name"]
+    out["programs"] = sorted(C.cluster_programs(cid))   # run.due_clusters refreshes the map when a partner joins later
     if prev:
         hist = C.MAPS / "history" / f"{cid}-{prev['built']}.json"
         if not hist.exists():

@@ -10,7 +10,8 @@ due, gates their lines, and builds every line in the queue, best score first. No
     python3.12 tools/pageflow/run.py report [<run>]
 
   sense    1. ledger: every page's cluster, type, line and shopper traffic (what worked, what did not);
-           2. for each cluster that is due (no map, or a map older than maps.REFRESH_DAYS; at most --clusters a run,
+           2. for each cluster that is due (no map, a map older than maps.REFRESH_DAYS, or a partner program approved
+              for the cluster since its map was built (src/links.json "clusters"); at most --clusters a run,
               proven clusters first): the choices ChatGPT offers shoppers (ask.py, when older than ASK_DAYS), then the
               decision map (maps.py: reviews, releases, breakpoints, the field, our products' honest places);
            3. gates (propose.py): real, ours in the top three, uncovered, demand; scored by prior x demand x value;
@@ -78,6 +79,14 @@ def step(name: str, *args, timeout: int | None = None) -> tuple[int, str]:
     return r.returncode, tail
 
 
+def new_partners(cid: str, m: dict) -> list[str]:
+    """Programs approved for this cluster since its map was built (2026-12-08): the map never checked their stores, so
+    no line can place their products until it is rebuilt. A map built before maps saved "programs" counts the programs
+    with a record in the cluster as known (that was all the map prompt listed then)."""
+    known = set(m["programs"]) if "programs" in m else {p["program"] for p in C.records(cid) if p.get("program")}
+    return sorted(set(C.cluster_programs(cid)) - known)
+
+
 def due_clusters(limit: int, only: str | None) -> list[str]:
     if only:
         return [only]
@@ -85,7 +94,7 @@ def due_clusters(limit: int, only: str | None) -> list[str]:
     for cid, c in C.clusters().items():
         m = C.jload(C.MAPS / f"{cid}.json")
         age = C.days_between(m["built"], C.today()) if m else 10 ** 6
-        if age >= M.REFRESH_DAYS:
+        if age >= M.REFRESH_DAYS or (m and new_partners(cid, m)):
             due.append((TIER_ORDER.get(c.get("tier"), 3), -age, cid))
     return [cid for *_x, cid in sorted(due)][:limit]
 

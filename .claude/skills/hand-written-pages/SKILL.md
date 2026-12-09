@@ -27,7 +27,7 @@ Steps for a new page:
    1. **The cheapest wins.** If Amazon US sells the exact same item (model, variant, size, pack, kit; a colour
       variant counts), the rival record (or row) carries the listing's `"asin"`, confirmed by a same-item check
       (`tools/rivalamazon.py`). The row links Amazon through our Associates tag when Amazon's price today is below the
-      seller's, the same, or within a small margin above it (3%, at most $5; never under half: used or wrong), and
+      seller's, the same, or within a small margin above it (5%; never under half: used or wrong), and
       the seller's page otherwise. The build re-decides this every day from both prices (`src/rivalrule.py`).
    2. **Else the seller's own US page**, a plain link (no `/go/`, no sponsored tag: we earn nothing) with its price and
       the date read: the record's `url`, confirmed buyable with `tools/rivalcheck.py check <slug>` (stamps `buy_ok`).

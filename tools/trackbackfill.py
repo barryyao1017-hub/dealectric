@@ -11,6 +11,7 @@ The first store check then reads every one; any difference from the typed figure
 
     python3.12 tools/trackbackfill.py            # dry run: what it would add
     python3.12 tools/trackbackfill.py --apply    # write src/products.py, src/gaps.py, src/compare.py
+    python3.12 tools/trackbackfill.py --apply --brand Keychron [--brand ...]   # only those brands' rows (onboarding)
 """
 from __future__ import annotations
 
@@ -70,7 +71,7 @@ def offset(lines_b: list[bytes], lineno: int, col: int) -> int:
     return before + len(lines_b[lineno - 1][:col].decode())
 
 
-def main(apply: bool) -> int:
+def main(apply: bool, brands: set | None = None) -> int:
     import products as P
     import gaps
     import compare
@@ -87,12 +88,19 @@ def main(apply: bool) -> int:
             keys = [k.value for k in e.keys]
             rows_node = e.values[keys.index("rows")]
             for r, rn in zip(g.get("rows") or [], rows_node.elts):
-                if r.get("slug") or r.get("kit") or r.get("asin") or r.get("track"):
+                if r.get("slug") or r.get("kit") or r.get("track") or (r.get("asin") and not brands):
+                    continue
+                # --brand (onboarding a program brand): its rows, Amazon (asin) rows included, since the build refuses a
+                # program brand's row with no record of ours; the row's asin stays and is ignored once onboard gives it "slug"
+                if brands and str(r.get("brand") or "").lower() not in brands:
                     continue
                 key = norm_url(r["url"]) if r.get("url") else f'{r.get("brand", "")}|{r.get("model", "")}'.lower()
                 groups.setdefault(key, []).append((src, slug, r, rn))
     records, inserts = [], collections.defaultdict(list)
     ours_url = {norm_url(p["url"]): p["slug"] for p in P.PRODUCTS if p.get("url")}
+    for p in P.PRODUCTS:   # a row with no variant in its url names the product our record (with one) already is
+        if p.get("url") and "?" in norm_url(p["url"]):
+            ours_url.setdefault(norm_url(p["url"]).split("?")[0], p["slug"])
     for key, items in groups.items():
         if key in ours_url:   # a row linking the store page of a record we have: point it there (12-07: 15 such rows)
             for src, pg, _, rn in items:
@@ -149,4 +157,5 @@ def main(apply: bool) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main("--apply" in sys.argv[1:]))
+    a = sys.argv[1:]
+    sys.exit(main("--apply" in a, {x.lower() for i, x in enumerate(a) if i and a[i - 1] == "--brand"} or None))
