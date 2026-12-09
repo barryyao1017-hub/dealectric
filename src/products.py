@@ -10645,6 +10645,22 @@ PRODUCTS = [
  "fit": 'Large-object and body scanning tethered to a capable PC on a small budget.',
  "caveats": ['Walking around a person needs the $139 Mobile Kit, which brings the cost above the RANGE 3 Pro that includes a grip.', 'No named reviewer has published a hands-on test of the RANGE 3 yet.', 'Frame needs 3 passes to cover a 2 m person (2,000 ÷ 687 = 2.91).']},
 
+{"slug": 'creality-k2-combo',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality K2 Combo Enclosed CoreXY 3D Printer with one CFS (4 colours, expandable to 16), 300 °C nozzle, 260 × 260 × 260 mm',
+ "model": 'K2 Combo',
+ "url": 'https://store.creality.com/products/k2-combo-3d-printer',
+ "price": 479.0,
+ "verified": '2026-12-08',
+ "specs": [('Build volume', '260 × 260 × 260 mm (17.6 L)'), ('Chamber heating', "None. Creality lists the K2's max chamber temperature as '-'"), ('Max nozzle temperature', '300 °C'), ('Max bed temperature', '100 °C'), ('Multicolour', 'One CFS included (4 colours); up to 4 CFS for 16 colours, extra units sold separately'), ('Shipping', 'Estimated Dec 8-10 (Creality store, read 2026-12-08)')],
+ "warranty": 'Up to 12 months (Creality US store)',
+ "returns": '14-day return and refund (Creality US store)',
+ "summary": "Creality's enclosed CoreXY printer with a 4-spool CFS in the box, $479 at Creality's US store on 2026-12-08 (page says 'Save $220.00', no end date given).",
+ "fit": 'Four-colour printing under $500 from a printer that ships now. Use it for PLA, PETG and small ABS/ASA parts.',
+ "caveats": ["No chamber heater: Creality lists the K2's max chamber temperature as '-'", "The $479 is a sale price. The page says 'Save $220.00', which puts the regular price over $500, and it states no end date", '300 °C nozzle, against 370 °C on the QIDI Q2']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
