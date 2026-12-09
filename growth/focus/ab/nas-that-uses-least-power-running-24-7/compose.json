@@ -1,0 +1,175 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "None of the cited pages (QNAP and UGREEN passthrough FAQs, Synology VMM specs, the UGREEN VM guides) puts measured wall-socket watts for several NAS side by side. This page lists lab-measured idle and load watts for seven current NAS, names the tester and drives for each, and gives a yearly kWh figure. It shows that the ARM-based DH2300 idles at about half the draw of the x86 2-bays.",
+ "slug": "nas-that-uses-least-power-running-24-7",
+ "must": [
+  "UGREEN NASync DH2300",
+  "about 9.5 W with two drives"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which NAS uses the least power running 24/7? Measured idle watts from 9.5 W (2026) · Dealectric",
+  "h1": "Which NAS uses the least power running 24/7? The UGREEN DH2300 idles at about 9.5 W",
+  "desc": "Measured idle watts for seven NAS running 24/7: UGREEN DH2300 9.5 W, DXP2800 18.6 W, DH4300 Plus 18.8 W, QNAP TS-264 26.5 W, Synology DS925+ 28 W, with kWh a year.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Of the NAS boxes measured, the one that uses the least power running 24/7 is the UGREEN NASync DH2300. Its ARM chip idled at about 9.5 W with two drives in NASCompares' test, or about 83 kWh a year. That's about half the 18.6 W of the Intel N100 DXP2800.</p>",
+  "columns": [
+   [
+    "bays",
+    "Bays / chip"
+   ],
+   [
+    "idle",
+    "Measured idle, drives spinning"
+   ],
+   [
+    "load",
+    "Measured under load"
+   ],
+   [
+    "tested",
+    "Tester and drives"
+   ],
+   [
+    "kwh",
+    "kWh a year at idle (24/7)"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "ugreen-nasync-dh2300",
+    "model": "UGREEN NASync DH2300",
+    "cells": {
+     "bays": "2 / ARM Rockchip RK3576, 4 GB soldered",
+     "idle": "9.5 W (NASCompares); 9–11 W (OC Inside)",
+     "load": "13 W sustained read/write (NASCompares)",
+     "tested": "NASCompares, 2× 4 TB Seagate IronWolf",
+     "kwh": "83 kWh"
+    }
+   },
+   {
+    "slug": "ugreen-nasync-dh4300-plus",
+    "model": "UGREEN NASync DH4300 Plus",
+    "cells": {
+     "bays": "4 / ARM Rockchip RK3588C, 8 GB soldered",
+     "idle": "18.8 W (Macworld)",
+     "load": "26 W during transfers",
+     "tested": "Macworld, 4× 4 TB Seagate IronWolf",
+     "kwh": "165 kWh"
+    }
+   },
+   {
+    "slug": "ugreen-nasync-dxp2800",
+    "model": "UGREEN NASync DXP2800",
+    "cells": {
+     "bays": "2 / Intel N100",
+     "idle": "18.6 W; 7.3 W with drives asleep (ComputerBase)",
+     "load": "27.7 W writing",
+     "tested": "ComputerBase, two 20 TB HDDs",
+     "kwh": "163 kWh"
+    }
+   },
+   {
+    "slug": "synology-ds225-plus",
+    "model": "Synology DS225+ (measured as its predecessor, the DS224+)",
+    "cells": {
+     "bays": "2 / Intel Celeron J4125",
+     "idle": "18.6 W for the DS224+; 3.5 W with drives asleep (ComputerBase)",
+     "load": "25.3 W writing (DS224+)",
+     "tested": "ComputerBase, DS224+ on the same J4125 chip",
+     "kwh": "163 kWh"
+    }
+   },
+   {
+    "slug": "ugreen-nasync-dxp4800-plus",
+    "model": "UGREEN NASync DXP4800 Plus",
+    "cells": {
+     "bays": "4 / Intel Pentium Gold 8505",
+     "idle": "24.25 W on 2.5GbE, 30.45 W on 10GbE (KitGuru)",
+     "load": "61.35 W peak writes (2.5GbE)",
+     "tested": "KitGuru, WD Red 6 TB (WD60EFRX)",
+     "kwh": "212 kWh"
+    }
+   },
+   {
+    "slug": "qnap-ts-264-8g",
+    "model": "QNAP TS-264-8G",
+    "cells": {
+     "bays": "2 / Intel Celeron N5095",
+     "idle": "26.5 W; 16.8 W in sleep (PCWorld)",
+     "load": "33.7 W",
+     "tested": "PCWorld, 2× Seagate IronWolf ST4000NE001 4 TB, RAID 1",
+     "kwh": "232 kWh"
+    }
+   },
+   {
+    "slug": "synology-ds925-plus",
+    "model": "Synology DiskStation DS925+",
+    "cells": {
+     "bays": "4 / AMD Ryzen V1500B",
+     "idle": "about 28 W (NASCompares)",
+     "load": "62–64 W peak, all four bays filled plus SSDs",
+     "tested": "NASCompares, base apps installed, no access at idle",
+     "kwh": "245 kWh"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2>\n<p>Every watt a NAS draws around the clock adds up to 8.76 kWh a year (1 W × 8,760 h). At the September 2026 US residential average of 18.17 ¢/kWh (EIA), that is about $1.59 a year per watt.</p>\n<ul>\n<li><strong>DH2300 vs DXP2800:</strong> 18.6 − 9.5 = 9.1 W. Multiplied by 8.76, that is about 80 kWh a year, or about $14.50 at 18.17 ¢.</li>\n<li><strong>DH2300 vs QNAP TS-264:</strong> 26.5 − 9.5 = 17 W. Multiplied by 8.76, that is about 149 kWh a year.</li>\n<li><strong>Per drive bay:</strong> the DH4300 Plus drew 18.8 W ÷ 4 drives = 4.7 W per filled bay, against 18.6 W ÷ 2 = 9.3 W for the DXP2800. If you need four drives, the DH4300 Plus is the frugal box.</li>\n<li><strong>Up front:</strong> on nas.ugreen.com on 2026-12-08 the DH2300 cost $209.99 and the DXP2800 $379.99. The DH2300 costs $170 less to buy and uses about 80 kWh a year less to run.</li>\n</ul>\n<table>\n<thead><tr><th>Your 24/7 use</th><th>Lowest-draw fit</th><th>Why</th></tr></thead>\n<tbody>\n<tr><td>File, photo and phone backup on one or two drives</td><td>UGREEN DH2300 {buy:ugreen-nasync-dh2300}</td><td>About 9.5 W idle. It has no virtual machines, 4 GB of soldered RAM and a single 1GbE port (NASCompares).</td></tr>\n<tr><td>Four drives at the lowest draw per bay</td><td>UGREEN DH4300 Plus {buy:ugreen-nasync-dh4300-plus}</td><td>18.8 W idle with four drives. Macworld sends anyone who needs VMs or x86 Docker to the DXP models.</td></tr>\n<tr><td>Docker, a Home Assistant OS VM or Plex on x86</td><td>UGREEN DXP2800 {buy:ugreen-nasync-dxp2800}</td><td>18.6 W idle, falling to 7.3 W with the drives asleep (ComputerBase)</td></tr>\n<tr><td>Synology DSM on two bays</td><td>Synology DS225+</td><td>Its predecessor, the DS224+, measured the same 18.6 W idle in the same ComputerBase test</td></tr>\n<tr><td>Four bays, VMs and 10GbE</td><td>UGREEN DXP4800 Plus</td><td>24.25 W idle on 2.5GbE, rising to 30.45 W on 10GbE (KitGuru)</td></tr>\n</tbody>\n</table>\n<h2>Measured idle watts: the drives matter as much as the box</h2>\n<p>These figures come from different labs with different drives, so they show the size of the gaps, not exact differences. The drives can swing the figure as much as the NAS itself. ComputerBase measured the DXP4800 Plus at 51.6 W idle with its own test drives, while KitGuru measured the same model at 24.25 W with 6 TB WD Reds. The fairest pair is from one lab with the same disks: ComputerBase measured the DXP2800 and the DS224+ at 18.6 W idle each. With the drives asleep, the DS224+ dropped to 3.5 W and the DXP2800 to 7.3 W.</p>\n<p>The DH2300's figure has a second source. OC Inside measured 9–11 W idle and 12–13 W while copying, using a Shelly Plug S. Both tests put it well under every x86 NAS here. The low draw comes with limits: NASCompares lists a Rockchip RK3576, 4 GB of RAM that can't be upgraded, one 1GbE port and no virtual machine support.</p>\n<p>Letting drives sleep cuts the 24/7 figure further. PCWorld measured the TS-264 at 16.8 W in sleep against 26.5 W idle. If you plan to run Home Assistant in a VM, raspberry.tips measured that a running HAOS VM adds only about 1–2 W on a DXP2800: 15–17 W with the VM running, 14–15 W with it stopped. For which NAS can run Home Assistant OS with a Zigbee stick, see <a href=\"/nas-that-runs-home-assistant-os-vm-zigbee\">our Home Assistant NAS guide</a>.</p>\n<p>If you only need one drive, ComputerBase measured Synology's single-drive BeeStation at 5.0 W idle. It has no second bay for a mirror, so it isn't ranked against the 2-bay and 4-bay NAS above.</p>",
+  "sources": [
+   [
+    "UGREEN DH2300: 9.5 W idle and 13 W read/write with 2× 4 TB IronWolf; RK3576, 4 GB soldered, 1GbE, no VMs (NASCompares, Rob Andrews, 2025-10-12; read 2026-12-08)",
+    "https://nascompares.com/review/ugreen-dh2300-nas-review/"
+   ],
+   [
+    "UGREEN DH2300: 9–11 W idle, 12–13 W copying, measured with a Shelly Plug S (OC Inside; read 2026-12-08)",
+    "https://www.ocinside.de/review/ugreen_dh2300/5/"
+   ],
+   [
+    "UGREEN DH4300 Plus: 18.8 W idle and 26 W in transfer with 4× 4 TB IronWolf; RK3588C, 8 GB soldered (Macworld, 2025-11-26; read 2026-12-08)",
+    "https://www.macworld.com/article/2982465/ugreen-dh4300-review-nas.html"
+   ],
+   [
+    "DXP2800 7.3/18.6/27.7 W, DS224+ 3.5/18.6/25.3 W, DXP4800 Plus 51.6 W idle, BeeStation 5.0 W idle (ComputerBase, Frank Hüber, 2024-07-01; read 2026-12-08)",
+    "https://www.computerbase.de/artikel/storage/ugreen-dxp2800-nas-test.88683/seite-3"
+   ],
+   [
+    "QNAP TS-264: 26.5 W idle, 16.8 W sleep, 33.7 W load with 2× ST4000NE001 (PCWorld, 2025-12-23; read 2026-11-08)",
+    "https://www.pcworld.com/article/3014710/qnap-turbostation-ts-264-8g-review.html"
+   ],
+   [
+    "UGREEN DXP4800 Plus: 24.25 W idle on 2.5GbE, 30.45 W on 10GbE, 61.35 W peak writes with WD60EFRX (KitGuru, 2024-05-28; read 2026-11-08)",
+    "https://www.kitguru.net/professional/networking/simon-crisp/ugreen-nasync-dxp4800plus-4-bay-nas-review/14/"
+   ],
+   [
+    "Synology DS925+: about 28 W idle, 62–64 W peak (NASCompares, Rob Andrews, 2025-05-02; read 2026-11-08)",
+    "https://nascompares.com/review/synology-ds925-nas-review/"
+   ],
+   [
+    "A HAOS VM adds about 1–2 W on a DXP2800: 15–17 W running vs 14–15 W stopped (raspberry.tips, 2026-10-21; read 2026-11-08)",
+    "https://raspberry.tips/en/smart-home/home-assistant-ugreen-nas-setup"
+   ],
+   [
+    "US residential electricity averaged 18.17 ¢/kWh in September 2026 (EIA Electric Power Monthly Table 5.6.A; read 2026-12-08)",
+    "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a"
+   ],
+   [
+    "UGREEN DH2300 $209.99, in stock (nas.ugreen.com; read 2026-12-08)",
+    "https://nas.ugreen.com/products/ugreen-nasync-dh2300-nas-storage"
+   ],
+   [
+    "UGREEN DXP2800 $379.99, in stock (nas.ugreen.com; read 2026-12-08)",
+    "https://nas.ugreen.com/products/ugreen-nasync-dxp2800-nas-storage"
+   ],
+   [
+    "UGREEN DH4300 Plus $373.99 and DXP4800 Plus $619.99, in stock (nas.ugreen.com; read 2026-12-08)",
+    "https://nas.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 15,
+  "cost_usd_list": 1.8409459
+ }
+}
