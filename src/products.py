@@ -10511,6 +10511,23 @@ PRODUCTS = [
  "fit": 'Reaching a recessed port when your main cable is 6 ft or shorter.',
  "caveats": ["The listing doesn't claim Ultra High Speed certification.", 'The listing gives two different 4K refresh rates (240 Hz in the title, 120 Hz in the comparison table).', "A 10 ft cable plus this extension adds up to 13.3 ft, which is past the 10 ft line in Linus Tech Tips' test."]},
 
+{"slug": 'snapmaker-u1-amazon',
+ "brand": 'Snapmaker',
+ "program": 'amazon:us',
+ "asin": 'B0GYP89RTN',
+ "category": '3d-printer',
+ "name": 'Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing',
+ "model": 'U1',
+ "url": 'https://www.amazon.com/dp/B0GYP89RTN',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Toolheads', '4 complete toolheads, one filament each'), ('Tool swap', 'About 5 s (Snapmaker Lab)'), ('Build volume', '270 × 270 × 270 mm'), ('Prime tower', 'Yes, a prime/wiping tower at each colour change'), ('Enclosure', 'Open frame; optional Top Cover sold separately')],
+ "warranty": '1 year in the US for defects in materials and workmanship. Extruder assemblies are covered for 3 months. Hot ends, extruder gears, the PEI sheet, nozzle parking pads and other consumables have no warranty period (Snapmaker U1 Warranty Policy).',
+ "returns": 'Sold by Snapmaker US on Amazon. Orders placed from Nov 1 to Dec 31, 2026 can be returned until Jan 31, 2027. Return shipping may be charged (Amazon listing, 2026-12-08).',
+ "summary": 'A four-toolhead changer that swaps complete preheated heads in about 5 seconds. It skips the purge of shared-nozzle printers but still builds a prime/wiping tower at each colour change.',
+ "fit": 'Four-colour PLA and PETG jobs on a budget, where a large open-frame build volume matters more than saving every gram.',
+ "caveats": ['Still prints a prime/wiping tower, so it wastes more than a printer that needs no tower.', 'Holds at most four filaments per job.', 'Open frame by default; high-temperature materials need the optional Top Cover.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
