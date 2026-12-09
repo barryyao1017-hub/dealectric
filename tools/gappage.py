@@ -55,10 +55,12 @@ def save_queue(q: list[dict]) -> None:
 def programs() -> dict:
     links = json.loads((ROOT / "src/links.json").read_text())
     out = {"amazon:us": "Amazon Associates (any product sold on amazon.com)"}
-    for net in ("cj", "awin", "rakuten"):
+    # goaffpro / bixgrow: brand store portals (since 12-04 / 12-08). Left out until 12-08, so the page tools saw no
+    # GoAffPro brand as a partner and refused its records ("program not approved").
+    for net in ("cj", "awin", "rakuten", "goaffpro", "bixgrow"):
         for k, v in links.get(net, {}).items():
-            if v.get("unused"):   # joined but deliberately not linked (e.g. Zendure: no US product, DLC-170)
-                continue
+            if v.get("unused") or v.get("live") is False:   # joined but deliberately not linked (e.g. Zendure: no US
+                continue                                    # product, DLC-170), or its link credits nothing
             out[f"{net}:{k}"] = f"{v.get('name') or k} — store {v.get('home')}"
     return out
 

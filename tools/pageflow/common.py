@@ -90,7 +90,14 @@ def ours_table(cluster: str) -> str:
 
 
 def cluster_programs(cluster: str) -> dict:
-    """Approved programs whose brands have a record in the cluster: {program: 'Brand — store <home>'}."""
+    """Approved programs whose brands have a record in the cluster, or whose src/links.json entry names the cluster in
+    "clusters" (a brand approved before it has any record, 2026-12-08): {program: 'Brand — store <home>'}."""
     import gappage
     progs = gappage.programs()
-    return {p["program"]: progs[p["program"]] for p in records(cluster) if p.get("program") in progs and p["program"] != "amazon:us"}
+    out = {p["program"]: progs[p["program"]] for p in records(cluster) if p.get("program") in progs and p["program"] != "amazon:us"}
+    links = json.loads((ROOT / "src" / "links.json").read_text())
+    for net, entries in links.items():
+        for k, v in (entries.items() if isinstance(entries, dict) else []):
+            if isinstance(v, dict) and cluster in (v.get("clusters") or []) and f"{net}:{k}" in progs:
+                out.setdefault(f"{net}:{k}", progs[f"{net}:{k}"])
+    return out
