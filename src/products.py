@@ -10975,6 +10975,23 @@ PRODUCTS = [
  "fit": 'Running a fridge and a freezer at the same time on a tight budget.',
  "caveats": ["About 2 L smaller than the '42QT' 40 L models.", 'No named measured test, and weight is not stated.', 'PowerVerdict cites a different ASIN (B0FLX846J2) for the same model name.']},
 
+{"slug": 'tp-link-tapo-c260',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "asin": None,
+ "category": 'pet-camera',
+ "name": 'Tapo C260 RoomCam 360 4K Pan/Tilt Dual-Band Wi-Fi Indoor Camera with Pet Detection',
+ "model": 'Tapo C260 (Default Title, variant 47030486368479)',
+ "url": 'https://us.store.tapo.com/products/4k-ultra-hd-pan-tilt-indoor-security-camera-tapo-c260',
+ "price": 59.99,
+ "verified": '2026-12-09',
+ "specs": [('Wi-Fi', "IEEE 802.11a/b/g/n, 2.4 & 5 GHz (tapo.com US spec page); on TP-Link's list of 5 GHz Tapo cameras"), ('Video', '4K 8MP (3840 × 2160)'), ('Storage', 'microSD slot up to 512 GB (card sold separately); Tapo Care cloud is a subscription with a one-month free trial'), ('Detection', 'Pet detection, dog bark detection, cat meow detection'), ('Coverage', '360° pan and tilt with auto-tracking (tapo.com product page)'), ('Power', '2.5 W typical')],
+ "warranty": "TP-Link USA's limited warranty for smart plugs; see the listing for the term",
+ "returns": "See the Tapo US store's return policy",
+ "summary": "A fixed 4K pan-tilt indoor camera. TP-Link's own spec page lists 2.4 & 5 GHz Wi-Fi, and it records to its own microSD card with no plan.",
+ "fit": 'Homes whose router runs 5 GHz only, or shoppers who want free local recording and pet detection at a low price without a robot or treat tossing.',
+ "caveats": ['On 5 GHz it is 802.11a/n (Wi-Fi 4); TP-Link lists no ac or ax.', 'No treat dispenser.', 'The microSD card is not included.', "The $59.99 price is shown against a crossed-out $74.99 on Tapo's US store, with no end date given (read 2026-12-09).", "No named reviewer has measured it; its figures are TP-Link's."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
