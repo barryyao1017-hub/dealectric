@@ -38,7 +38,7 @@ due.
    deal site (a recommendation site built for AI assistants; new surfaces for the brand on the spec and scenario
    questions shoppers ask; the code is for attribution, not discounting; name their products on our pages as
    evidence); answering questions about the site, our pages and how we feature products (facts from the repo only);
-   asking a brand to match a better public code; asking for a replacement when our code stops working; follow-ups on
+   asking a brand to match or beat its best current offer (the best-offer rule below); asking for a replacement when our code stops working; follow-ups on
    unanswered asks (round 4: 12-05 and 12-12, then 30 days with new evidence).
 2. **Addresses**: only ones read character for character from the thread, a network profile, a welcome mail or the
    brand's own page, recorded in `contacts_other.json` with the source when new. Never built from a pattern. After
@@ -50,6 +50,15 @@ due.
    `growth/codes/README.md`. A code that fails the cart test is recorded `publish: false` and the brand is told what
    the cart answered. A store whose cart cannot be tested unattended (bot check) leaves the code unpublished and goes
    to "Held for Barry".
+   **Best-code check (best-offer rule, Barry 2026-12-08):** a Dealectric code must at least match the best offer a
+   shopper can get today: the best working code anyone can use from any source (published or not: the brand's banner,
+   first-order or newsletter code, the affiliate code, coupon sites; `best_offer_to_match` in
+   `growth/outreach/2026-11-28-code-asks/facts.py`), and, where the store check found one, another seller's lower price
+   for the same item (Amazon in `src/amazon_prices.json`, `beaten` in `src/bestoffer.json`; `cheaper_elsewhere`).
+   Every code ask states this floor and names the offer (`pitch.md`, "The code to ask for"). A code that arrives below
+   the floor is still onboarded, and the thank-you asks, the same run, for a level that at least matches, naming the
+   offer. Each run also runs `python3.12 tools/codefloor.py`, which lists every Dealectric code a public store-wide code
+   now beats, and sends each listed brand a match request (skip a brand whose thread shows one in the last 14 days).
 4. **Approvals**: a new approval gets `src/links.json` (ids, home, rate, cookie_days), then
    `python3.12 tools/onboard.py <Brand> --program <network:key>` (DLC-429, since 2026-12-07), which turns the brand's
    rival records (the `track_only` products our comparison tables already name) into ours and gives their rows our buy
