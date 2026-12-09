@@ -11042,6 +11042,23 @@ PRODUCTS = [
  "fit": 'Hikers who still charge a USB-A headlamp or cable and want IPX7 for less than the Gen4.',
  "caveats": ["On 2026-12-09 nitecorestore.com marked it 'backordered and will ship as soon as it is back in stock'.", "Its 5 V rating at 3 A (5,600 mAh, 28.0 Wh) is 6 Wh below the Gen4's, for 12 g more weight."]},
 
+{"slug": 'redodo-12v-200ah-ultra-mini-group-31-bluetooth',
+ "brand": 'Redodo',
+ "program": 'awin:redodo',
+ "category": 'lithium-battery',
+ "name": 'Redodo 12V 200Ah Ultra Mini Group 31 Bluetooth LiFePO4 Battery, 200A BMS, low-temp charge cutoff',
+ "model": '12V 200Ah Ultra Mini',
+ "url": 'https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery',
+ "price": 619.99,
+ "list_price": 1199.99,
+ "verified": '2026-12-09',
+ "specs": [('Price', '$619.99 for one battery (compare-at $1,199.99), Redodo store, 2026-12-09'), ('Capacity', '200 Ah at 12.8 V (2,560 Wh)'), ('BMS current', '200 A continuous charge and discharge (2,560 W continuous output); 1,000 A surge for 1 second'), ('Cold-weather charging', 'Low-temperature cutoff with no heater: charging stops below 32°F and resumes at 41°F battery temperature; discharge works from -4°F to 140°F'), ('What it powers (Redodo)', 'RVs, campers, boats, cabin solar and off-grid systems, farm use and backup power; not a starter battery'), ('System voltage', '12 V; up to 4 in series (48 V) and 4 in parallel, 4P4S, 40.96 kWh'), ('Size / weight', '13.11 × 6.93 × 9.45 in; about 44.5 lb; fits BCI Group 31 trays, not standard Group 31 battery boxes'), ('Charging', '14.4 V ± 0.2 V; 40 A (0.2C) recommended, about 5 hours to full'), ('Cycle life', '6,000+ cycles at 100% depth of discharge, about 10 years (maker rating)'), ('Bluetooth', 'App shows state of charge, voltage, cycle count and more; under 0.5 mA standby draw; Bluetooth can be switched off in the app'), ('Case / terminals', 'IP65; M8 terminals')],
+ "warranty": '5 years (Redodo warranty policy for new 12 V batteries of 20 Ah and above; Redodo repairs a defective unit or replaces it if it cannot be repaired), read 2026-12-09',
+ "returns": '30-day return window. Redodo pays return shipping only if the item is defective, ships late or arrives damaged; for any other reason the return shipping cost comes out of the refund. Read 2026-12-09',
+ "summary": 'A 200 Ah, 2,560 Wh 12 V LiFePO4 battery in a Group 31-sized case (13.11 × 6.93 × 9.45 in, 44.5 lb), released by Redodo in late November 2026. Its 200 A BMS lets one battery run about a 2,000 W inverter, the Bluetooth app shows charge and voltage, and charging stops below 32°F. At $619.99 it holds twice the capacity of the Group 31 100 Ah packs in the same footprint. No named reviewer has published a test of this model yet.',
+ "fit": 'Suits RV, van, boat-house and cabin-solar owners who want 2.5 kWh and a 2,000 W-class inverter from a single battery in a Group 31 tray, and who can keep it above freezing while it charges. Shoppers who need to charge below 32°F should pick the Vatrer 12V 300Ah Self-Heating (200 A BMS, $629.99), which warms itself from the charger. Anyone who has to fit a standard Group 31 battery box, or lift the battery in and out of a boat, is better served by the Redodo 12V 100Ah Trolling Motor Battery with Low-Temp Charge Cutoff, at about half the weight.',
+ "caveats": ['Redodo says it fits BCI Group 31 trays only, not standard Group 31 battery boxes.', 'No heater: charging is blocked below 32°F until the battery warms to 41°F, so solar cannot refill it on freezing mornings in an unheated bay.', 'Not a starter battery.', 'No charger in the 1 Pack. Redodo sells a 1 Pack + 40A Charger bundle for $790.98, and recommends a 14.4-14.6 V LiFePO4 charger at 40 A.', 'Redodo says to connect only batteries of the same model, capacity and age in series or parallel, up to 4 each way.', 'At 44.5 lb it weighs nearly twice as much as a 100 Ah Group 31 pack.', 'The 5-year warranty does not cover damage from not following the operating manual, or abuse; returns made for reasons other than a defect lose the return shipping cost from the refund (policy read 2026-12-09).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
