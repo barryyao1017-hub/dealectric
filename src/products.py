@@ -10992,6 +10992,22 @@ PRODUCTS = [
  "fit": 'Homes whose router runs 5 GHz only, or shoppers who want free local recording and pet detection at a low price without a robot or treat tossing.',
  "caveats": ['On 5 GHz it is 802.11a/n (Wi-Fi 4); TP-Link lists no ac or ax.', 'No treat dispenser.', 'The microSD card is not included.', "The $59.99 price is shown against a crossed-out $74.99 on Tapo's US store, with no end date given (read 2026-12-09).", "No named reviewer has measured it; its figures are TP-Link's."]},
 
+{"slug": 'aohi-black-warrior-10000mah-65w',
+ "brand": 'AOHi',
+ "program": 'awin:aohi',
+ "category": 'power-bank',
+ "name": 'AOHi The BLACK WARRIOR Power Bank, 10,000 mAh (37 Wh), 65 W, two 65 W USB-C ports, with 240 W USB-C cable',
+ "model": 'The BLACK WARRIOR 10K 65W (variant: with C-C Cable)',
+ "url": 'https://www.iaohi.com/products/aohi-the-black-warrior-10-000mah-65w-pd3-0-led-display-power-bank-with-240w-c-c-cable',
+ "price": 59.99,
+ "verified": '2026-12-09',
+ "specs": [('Capacity', '10,000 mAh, 37 Wh rated (AOHi)'), ('USB-C1 and USB-C2 output', 'Each 5 V/9 V/12 V/15 V ⎓ 3 A and 20 V ⎓ 3.25 A, PPS 5–21 V ⎓ 3 A, 65 W max (AOHi)'), ('Two devices at once', 'AOHi gives 65 W max per port and does not state the split when both ports are in use'), ('Recharge', '65 W in and out; full in about 70 minutes (AOHi figure)'), ('Cable in the box', "3.3 ft 240 W USB-C to USB-C (AOHi, 'with C-C Cable' variant)"), ('Weight and size', 'About 350 g; 13.2 × 4.56 × 4.56 cm (AOHi)'), ('Pass-through charging', 'Yes (AOHi)')],
+ "warranty": '18-month limited warranty (AOHi manual and store listing)',
+ "returns": '30 days from delivery; unused, in original packaging, with proof of purchase; request by email before shipping back (iaohi.com refund policy, read 2026-11-06)',
+ "summary": 'A small 65 W bank where both USB-C ports carry the full 20 V ⎓ 3.25 A laptop profile and a 240 W cable is in the box. It refills at 65 W, but it holds 37 Wh, about half of a 20,000 mAh bank.',
+ "fit": 'For a laptop that only needs topping up, from either port, when the bank has to refill fast between uses. Not for a full laptop charge.',
+ "caveats": ['37 Wh is about half the 72–73 Wh of the 20,000 mAh 65 W banks.', '$59.99 on iaohi.com on 2026-12-09, which is over $50. DEALECTRIC20 has not been cart-tested on this product.', 'AOHi does not state the output split with both USB-C ports in use.', 'The other variants ($79.99 with a 4 ft LED cable, $89.99 with an ADONIS cable) differ only in the cable.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
