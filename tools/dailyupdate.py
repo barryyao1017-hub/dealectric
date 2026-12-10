@@ -16,6 +16,8 @@ Sources:
   matched to that brand's /go/ clicks.
 - Awin: the Worker's D1 `sales` rows (network='awin', written by Awin's Transaction Notifications callback, with the
   voucher code since 2026-11-08). Awin has no cheap read API for us; the callback is the record.
+- Rakuten and impact.com: D1 `sales` rows the Worker cron polls from their APIs (Rakuten Events API since 2026-11-13,
+  impact.com Actions API since 2026-12-10, keychain impact-sid / impact-token = Worker secrets IMPACT_SID / IMPACT_TOKEN).
 - Amazon Associates (since 2026-11-26; stored in D1 `amazon_daily` for the sales dashboard since 11-30): tools/amzsales.py reads Associates Central's own summary JSON in a background
   tab of the Agent Chrome (no reporting API exists). Shown beside the North Star, not counted in it: Amazon gives
   totals per day, not orders, and lumps the test tracking ID in with dealectric-20.
@@ -155,6 +157,27 @@ def awin_sales(now: datetime) -> tuple[list[dict], str | None]:
     return out, err
 
 
+def polled_sales(now: datetime) -> tuple[list[dict], str | None]:
+    """Rakuten and impact.com orders the Worker cron polls into D1 `sales` (Rakuten since 2026-11-13, impact.com since
+    2026-12-10). A Rakuten correction is its own negative row; an impact.com reversal is a negative `<id>:REVERSED` row,
+    and the order it reverses is marked declined so it leaves the credited count."""
+    since = (now - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%S")
+    rows, err = E.d1_query("SELECT ts, network, txn_id, advertiser, commission, sale, sub_id, event_date, voucher FROM sales "
+                           f"WHERE network IN ('rakuten','impact') AND ts >= '{since}' ORDER BY ts")
+    reversed_ = {str(r["txn_id"])[:-len(":REVERSED")] for r in rows if str(r["txn_id"]).endswith(":REVERSED")}
+    label = {"rakuten": "Rakuten", "impact": "Impact"}
+    out = []
+    for r in rows:
+        tid = str(r["txn_id"])
+        status = ("reversal" if tid.endswith(":REVERSED") or money(r.get("commission")) < 0
+                  else "reversed by the brand" if tid in reversed_ else "recorded (pending the brand's lock)")
+        out.append({"network": label.get(r["network"], r["network"]), "id": tid, "advertiser": r.get("advertiser") or "?",
+                    "sale": r.get("sale"), "commission": r.get("commission"), "status": status,
+                    "declined": tid in reversed_, "posted": r["ts"], "event": r.get("event_date") or "", "locks": "",
+                    "coupon": r.get("voucher") or "", "sub_id": r.get("sub_id") or ""})
+    return out, err
+
+
 def awin_code_credit(r: dict) -> str:
     """Awin can't name the code on an order, but a sale credited by a code assigned to us (BLUETTI's DEALECTRIC)
     comes with no clickRef and a click time equal to the order time (DLC-209; click_time since 2026-11-13)."""
@@ -245,15 +268,16 @@ def main() -> int:
 
     cj, cj_err = ([], "skipped") if args.no_cj else cj_sales(now)
     awin, awin_err = awin_sales(now)
-    sales = cj + awin
+    polled, polled_err = polled_sales(now)
+    sales = cj + awin + polled
     # corrections (negative rows) don't count, nor an order the network declined
     credited = [s for s in sales if money(s["commission"]) > 0 and not s.get("declined")]
     new = [s for s in sales if (t := when(s["posted"])) and now - t <= timedelta(hours=26)]
     brand_of = {p["slug"]: p["brand"].lower() for p in PRODUCTS}
     amz, amz_err = (None, "skipped") if args.no_amazon else amazon_read()
 
-    missing = [n for n, e in (("CJ", cj_err), ("Awin", awin_err)) if e]
-    parts = [f"North Star {len(credited)}/{GOAL} (30d, CJ+Awin)" if not missing
+    missing = [n for n, e in (("CJ", cj_err), ("Awin", awin_err), ("Rakuten/Impact", polled_err)) if e]
+    parts = [f"North Star {len(credited)}/{GOAL} (30d, CJ+Awin+Rakuten+Impact)" if not missing
              else f"North Star {len(credited)}+?/{GOAL} ({' and '.join(missing)} not read)",
              f"ChatGPT clicks yday {len(y)} ({len(shoppers_y)} shoppers), 7d {len(w)} ({len(shoppers_w)})"
              if not d1_err else "ChatGPT clicks ? (D1 error)"]
@@ -270,12 +294,14 @@ def main() -> int:
     parts.append(sweep_health(today))
     print(" · ".join(parts))
 
-    print(f"\nNorth Star: {len(credited)} of {GOAL} credited sales in the last 30 days (CJ {len(cj)}, Awin {len(awin)})"
+    print(f"\nNorth Star: {len(credited)} of {GOAL} credited sales in the last 30 days (CJ {len(cj)}, Awin {len(awin)}, Rakuten+Impact {len(polled)})"
           + (f", ${sum(money(s['commission']) for s in sales):.2f} commission." if sales else "."))
     if cj_err:
         print(f"  CJ: {cj_err}")
     if awin_err:
         print(f"  Awin (D1): {awin_err}")
+    if polled_err:
+        print(f"  Rakuten/Impact (D1): {polled_err}")
     for s in sales:
         print(f"  {'NEW ' if s in new else ''}{s['network']} {s['advertiser']}: sale ${money(s['sale']):.2f}, "
               f"commission ${money(s['commission']):.2f}, {s['status']}, order {pt(s['event'])} PT, "
