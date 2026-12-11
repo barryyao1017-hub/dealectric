@@ -11244,6 +11244,23 @@ PRODUCTS = [
  "fit": 'Long exposures and stills where you want the least color correction. Buy the size that matches your lens thread.',
  "caveats": ["Bell didn't name the K&F series he tested. The Nano-X (KF01.1552) is the fixed 6-stop ND64 that K&F sells today.", "It's a fixed 6-stop filter. For video in changing light you need a variable ND or several fixed strengths."]},
 
+{"slug": 'tessan-universal-travel-adapter-pd-45w',
+ "brand": 'TESSAN',
+ "program": 'awin:tessan',
+ "category": 'travel-adapter',
+ "name": 'TESSAN Universal Travel Adapter, PD 45W version',
+ "model": 'PD 45W, White (SKU GM-NT010-US-GR)',
+ "url": 'https://tessan.com/products/tessan-universal-travel-adapter-pd-45w?variant=51907237478712',
+ "price": 34.99,
+ "list_price": None,
+ "verified": '2026-12-11',
+ "specs": [('USB-C', "2 ports, up to 45 W PD; TESSAN says power is 'intelligently distributed' when several ports are used"), ('USB-A', '2 ports'), ('AC outlet', '1, up to 2,500 W'), ('Plugs', 'Type A, C, G and I, 150+ countries'), ('Voltage conversion', 'None listed: TESSAN does not list a converter or an input-voltage range on the product page')],
+ "warranty": "12–24 months depending on the product; TESSAN says the exact length is in the product's manual and that the warranty is void if the product is taken outside the country of purchase (TESSAN Warranty Info page)",
+ "returns": '30 days from receipt, unused, in original packaging (TESSAN Return and Refund Policy)',
+ "summary": 'A slim TESSAN universal adapter with 45 W USB-C PD, two USB-A ports and one AC outlet, for a phone, tablet or small USB-C laptop.',
+ "fit": 'Travellers whose laptop came with a charger of 45 W or less, or who mainly charge phones and tablets.',
+ "caveats": ['45 W is below what a laptop with a 65 W charger expects, so that laptop will charge more slowly.', 'TESSAN does not publish the per-port split when several ports are in use.', 'The same product page also sells PD 20W, PD 70W and PD 70W Ultra Thin versions, so pick the PD 45W option.', "TESSAN's warranty page says the warranty is void if the product is taken outside the country where it was bought."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
