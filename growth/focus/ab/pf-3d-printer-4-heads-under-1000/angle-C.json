@@ -1,0 +1,108 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states what a Snapmaker U1 needs before it can print carbon- or glass-fibre filament. Its stock hotends are stainless steel, so it needs a $149 Top Cover that only holds heat passively, up to 50 °C, plus a $49 set of four hardened-steel hotends of one size, since sizes can't be mixed in a print. That comes to $897 on 2026-12-11. The Flashforge Creator 5 Pro at $649 comes with hardened-steel nozzles and an active chamber heater rated to 65 °C.",
+ "standout": 2,
+ "standout_why": "I compared against these pages: snapmaker.com/en/snapmaker-u1/specs (cited), the us.snapmaker.com U1 page (cited), the Flashforge Creator 5 and 5 Pro pages (cited), theprinterreview.com tool-changer guide (cited, prices dated 2026-12-09) and nozzlenotes.com (cited, 2026-11-22). The Snapmaker specs page has a materials table that puts CF/GF under 'top cover + hardened steel nozzle', but it gives no prices and no chamber temperature. The Printer Review and Nozzle Notes give the $149 Top Cover price for ABS/ASA/nylon/PC. Neither mentions the hardened-hotend purchase, the passive 50 °C limit, the rule against mixing hotend sizes, the U1's ≥90A TPU limit, or that its toolhead 1 is a different part from toolheads 2-4. The Printer Review says the Creator 5 can't be upgraded to a Pro. No cited page puts the full cost of each printer's upgrade path side by side.",
+ "decides": "This backs the Creator 5 Pro for anyone who wants engineering or carbon-fibre filament under $1,000. It already has hardened nozzles and a 65 °C active chamber at $649. A U1 equipped for the same materials costs $897 and still only holds heat passively up to 50 °C. Flashforge also says a Creator 5 can't have active chamber heating added later, so buyers must choose Pro or non-Pro at purchase. The U1 stays the pick for PLA/PETG/TPU multicolour at $699: its four complete toolheads swap in 5 s, and nothing extra is needed for those materials. Creality's K3 needs both its top cover and a separate TPU kit to cover the same range. It is $849, and the record says it is on pre-order.",
+ "candidates": [
+  "Snapmaker U1",
+  "Flashforge Creator 5 Pro",
+  "Flashforge Creator 5",
+  "Creality K3"
+ ],
+ "findings": [
+  {
+   "product": "Snapmaker U1",
+   "label": "Stock hotends and what CF/GF needs",
+   "value": "Ships with 4 × 0.4 mm stainless-steel hotends (plus one spare). Carbon-fibre and glass-fibre filaments are listed only 'With Top Cover & Hardened Steel Hotends'.",
+   "source": "https://wiki.snapmaker.com/en/FAQ/u1",
+   "source_title": "U1 | Snapmaker Wiki",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The specs page shows the same three material tiers: basic PLA/PETG/TPU/PVA/PCTG; with top cover adds PET/ABS/ASA/PA/PC; with top cover + hardened nozzle adds CF/GF (snapmaker.com/en/snapmaker-u1/specs, read 2026-12-11)."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Hardened-steel hotend bundle price",
+   "value": "$49.00 for a set of four, in 0.2, 0.4, 0.6 or 0.8 mm. A single 0.4 mm stainless hotend is $15.99.",
+   "source": "https://us.snapmaker.com/products/hot-end-for-snapmaker-u1",
+   "source_title": "Hot End for Snapmaker U1 – Snapmaker US",
+   "read": "2026-12-11",
+   "note": "Read from the product's .js through r.jina.ai: all variants in stock, both hotend types rated to 300 °C. The page says: 'Currently, Snapmaker U1 does not support using the different size of hot ends for a single print.'"
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Top Cover price and chamber limit",
+   "value": "$149.00 ($249.00 crossed out), in stock. 'Passive heat retention up to 50°C'. Fits only the U1.",
+   "source": "https://us.snapmaker.com/products/top-cover-for-snapmaker-u1",
+   "source_title": "Top Cover for Snapmaker U1 – Snapmaker US",
+   "read": "2026-12-11",
+   "note": "Read from the .js through r.jina.ai. It has three-stage filtration. Newer batches ship the connector set loose, and early-batch buyers can claim the set free. There is no active heater, so by the cluster rule this is not a heated chamber."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Cost of a U1 set up for CF/GF",
+   "value": "$897",
+   "source": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer",
+   "source_title": "Snapmaker U1 Toolchanger 3D Printer – Snapmaker US",
+   "read": "2026-12-11",
+   "note": "$699.00 printer (.js: 69900, $999 crossed out, available: true) + $149 Top Cover + $49 hardened bundle = $897. Store prices from 2026-12-11, before tax and shipping."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "TPU hardness, slicer and firmware",
+   "value": "Supports TPU ≥ 90A Shore (softer grades are still being tested). Use Snapmaker Orca or OrcaSlicer; not compatible with Luban. Firmware is built on Klipper/Moonraker/Fluidd. Runs on 100–240 V (400 W max at 100–120 V).",
+   "source": "https://wiki.snapmaker.com/en/FAQ/u1",
+   "source_title": "U1 | Snapmaker Wiki",
+   "read": "2026-12-11",
+   "note": "Third-party 1.75 mm filament works, but RFID won't recognise it. Up to 4 physical colours per print; the 'Full Spectrum' beta blends virtual colours from those 4."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Toolheads are slot-specific",
+   "value": "Toolhead 1 fits the left slot; toolheads 2-4 fit the right slots. Each spare is $64.99 stainless / $67.99 hardened (the hardened 0.4 mm toolhead 1 is out of stock).",
+   "source": "https://us.snapmaker.com/products/toolhead-1-left-slot-for-snapmaker-u1",
+   "source_title": "Toolhead 1 Left Slot for Snapmaker U1 – Snapmaker US",
+   "read": "2026-12-11",
+   "note": "The page says to 'confirm the slot position before ordering a replacement.' Snapmaker sells 'Toolhead 2/3/4 Right Slot' as a separate product."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Chamber heating, nozzles and materials",
+   "value": "Active chamber heating to 65 °C. Hardened-steel nozzles to 320 °C, in 0.25/0.4/0.6/0.8 mm. Recommended filaments include PLA-CF, PETG-CF, PA-CF, PET-CF, PAHT-CF, PPA-CF, PPS-CF, ABS, ASA and ABS/ASA-GF. HEPA13 + activated-carbon filtration.",
+   "source": "https://www.flashforge.com/products/flashforge-creator-5-pro",
+   "source_title": "Flashforge Creator 5 Pro | Enclosed Multi-Color 3D Printer",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. Price from .js: $649.00 ($949.00 crossed out), available. Slicer is Orca-Flashforge or OrcaSlicer. TPU-90A only with the top external spool mount. Draws 1,200 W. The standard kit has no automatic multi-spool feeder."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Upgrade limit and materials",
+   "value": "Open frame, no active chamber heating. Flashforge's FAQ says active chamber heating 'isn't something that can simply be added to a Creator 5 later'. ABS/ASA/PA-CF/PPS-CF are listed only 'with enclosure'. Base list includes PLA-CF/PETG-CF, TPU-90A (top external mount), TPU-95A and TPU-64D.",
+   "source": "https://www.flashforge.com/products/flashforge-creator-5",
+   "source_title": "Flashforge Creator 5 4-Toolhead Multi-Color 3D Printer",
+   "read": "2026-12-11",
+   "note": "Price from .js: $499.00 ($799.00 crossed out), available. 320 °C hardened nozzles. TPU softer than 90A is 'not currently included in the official compatibility list'. 100-120/200-240 V, 700 W. The 'can't be added later' line is from the FAQ on the Creator 5 Pro page (same read date)."
+  },
+  {
+   "product": "Creality K3",
+   "label": "Nozzles, materials and accessories needed",
+   "value": "'Max Nozzle Number ≤ 4', in 0.2/0.4/0.6/0.8 mm, 5 s nozzle change. Base materials are PLA, PETG, PET, PLA/PETG-CF/GF, PCTG and TPU 95A. ABS/ASA/PC/nylon need the top cover. PVA, BVOH, TPE and TPU 90A/85A need the TPU kit. Requires Creality Print 7.0 or newer.",
+   "source": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
+   "source_title": "K3 Multi-Material & Multicolor 3D Printer – Creality Store",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The product page shows no price. The 3D printers collection page lists it at $849.00 with no crossed-out price (read 2026-12-11). The page doesn't say whether each nozzle is a full toolhead. No chamber heater is listed (100 °C bed, 300 °C nozzle)."
+  }
+ ],
+ "unsourced": [
+  "Prices for the Creality K3 top cover and TPU kit: searching store.creality.com for 'K3' returned only the printer ($849) and a two-printer bundle ($1,698), with no accessory listings. The K3 product page gives no prices for either.",
+  "Whether the Creator 5 and Creator 5 Pro use interchangeable toolheads or hotends. Flashforge's pages list a 'Nozzle Assembly for Creator 5 Series' but never say outright that the parts swap between the two models.",
+  "Amazon price for the Snapmaker U1 (ASIN B0GYP89RTN): amzcheck found the listing (593 ratings) but returned no price. I didn't check Amazon for the Creator 5 or 5 Pro because Flashforge is not a program brand; that is left to the prices angle.",
+  "Co Print Quadro: crowdfunding only, with no US retail listing found, so it gets no row under the page rules. I did not look for a compatibility document for it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.6853494000000002
+ }
+}

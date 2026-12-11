@@ -1,0 +1,108 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states how much filament a four-head printer wastes per tool change. Notebookcheck's measured four-colour Benchy on the Flashforge Creator 5 Pro works out to at most 51 mg per change at factory settings (36 g over more than 700 changes) and at most 11 mg after tuning (8 g). The model itself weighed 16 g, so the factory-setting waste was 2.25 times the model's weight.",
+ "standout": 2,
+ "standout_why": "I compared against The Printer Review's tool-changer guide (cited, dated 2026-12-09) and the maker pages ChatGPT cited (us.snapmaker.com U1, the snapmaker.com specs page, flashforge.com Creator 5 / 5 Pro). The Printer Review already gives cost per head ($175 U1, $162 Creator 5 Pro, $212 K3) and litres (19.7 / 16.8 / 17.6 L), and lists per-tool-change waste as not given. The maker pages offer only claims: Flashforge says 'Zero Purge Waste', Snapmaker says up to 85% less waste, and Creality says 'Waste-Free'. No cited page has a measured gram figure for any of the four-head printers, and none prices them per litre. I did not open Nozzle Notes or First Layer Lab.",
+ "decides": "It confirms the pick but does not decide it. A measured per-change waste exists only for the Creator 5 Pro. The U1's matching figure (Tom's Hardware: a 4 g prime tower over 90 swaps, about 44 mg per swap) was in a search snippet only, and the page returned 403, so the two can't be put side by side on sourced numbers. On price per litre, the Creator 5 ($29.74/L) beats the U1 ($35.52/L), the Creator 5 Pro ($38.68/L) and the K3 ($48.29/L). Of those, only the Creator 5 Pro adds an active heated chamber (maker: up to 65 °C). The U1 stays the best-reviewed all-rounder (PCMag 4.5, Editors' Choice), and its Amazon row is the one we can link.",
+ "candidates": [
+  "Snapmaker U1",
+  "Flashforge Creator 5",
+  "Flashforge Creator 5 Pro",
+  "Creality K3"
+ ],
+ "findings": [
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Measured waste per tool change, factory settings",
+   "value": "≤51 mg per change (36 g total for a 16 g model)",
+   "source": "https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html",
+   "source_title": "Four print heads, less waste: Creator 5 Pro tested (Notebookcheck, Silvio Werner, updated 2026-10-05)",
+   "read": "2026-12-11",
+   "note": "Four-colour Benchy, 'more than 700 tool changes'. 36 g ÷ 700 = 51 mg, an upper bound because the count is 700+. Waste vs model: 36 ÷ 16 = 2.25×."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Measured waste per tool change, tuned settings",
+   "value": "≤11 mg per change (8 g total)",
+   "source": "https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html",
+   "source_title": "Four print heads, less waste: Creator 5 Pro tested (Notebookcheck)",
+   "read": "2026-12-11",
+   "note": "Notebookcheck cut waste 'first to 15 grams and then to just 8 grams'. 8 g ÷ 700 = 11 mg. Waste vs model: 8 ÷ 16 = 0.5×. Same print took 3 h 41 min tuned; Bambu Lab's estimate for a single nozzle was more than 18 h."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Measured preparation time before printing",
+   "value": "28 min first run with four filaments; about 10 min later with leveling and flow calibration off",
+   "source": "https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html",
+   "source_title": "Four print heads, less waste: Creator 5 Pro tested (Notebookcheck)",
+   "read": "2026-12-11",
+   "note": "Measured by Notebookcheck. No arithmetic."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Active chamber heating (maker)",
+   "value": "Up to 65 °C",
+   "source": "https://r.jina.ai/https://www.flashforge.com/products/flashforge-creator-5-pro",
+   "source_title": "Flashforge Creator 5 Pro | Enclosed Multi-Color 3D Printer (flashforge.com)",
+   "read": "2026-12-11",
+   "note": "Maker page: 'Active Chamber Heating Supported (Max 65 °C)'. This settles the research note that the figure came only from an Amazon title. Notebookcheck's spec table lists 60 °C, unmeasured."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Price per litre of build volume",
+   "value": "$38.68/L ($649, 16.78 L)",
+   "source": "https://r.jina.ai/https://www.flashforge.com/products/flashforge-creator-5-pro.js",
+   "source_title": "Flashforge Creator 5 Pro 3D Printer (.js variant data, flashforge.com)",
+   "read": "2026-12-11",
+   "note": "Price $649.00, compare-at $949.00, available. 256 × 256 × 256 mm = 16.78 L (maker page). 649 ÷ 16.78 = 38.68. Per head: 649 ÷ 4 = $162.25."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Price per litre of build volume",
+   "value": "$29.74/L ($499, 16.78 L)",
+   "source": "https://r.jina.ai/https://www.flashforge.com/products/flashforge-creator-5.js",
+   "source_title": "Flashforge Creator 5 3D Printer (.js variant data, flashforge.com)",
+   "read": "2026-12-11",
+   "note": "Price $499.00, compare-at $799.00, available; the maker page says 'In Stock'. 256 mm cube = 16.78 L, open frame, no chamber heating. 499 ÷ 16.78 = 29.74. Per head: 499 ÷ 4 = $124.75. ChatGPT showed this printer at $599 and $699."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Price per litre of build volume",
+   "value": "$35.52/L ($699, 19.68 L)",
+   "source": "https://r.jina.ai/https://us.snapmaker.com/products/snapmaker-u1-3d-printer.js",
+   "source_title": "Snapmaker U1 3D Printer (.js variant data, us.snapmaker.com)",
+   "read": "2026-12-11",
+   "note": "Price $699.00, compare-at $999.00, available: true. ChatGPT's 'currently marked unavailable' does not match this read. 270 × 270 × 270 mm = 19.68 L (snapmaker.com specs). 699 ÷ 19.68 = 35.52. Per head: $174.75."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Tool swap time measured by a reviewer, and swap time over a 700-change print",
+   "value": "5-10 s per swap (PCMag), so 58-117 min of swapping across 700 changes",
+   "source": "https://r.jina.ai/https://www.pcmag.com/reviews/snapmaker-u1",
+   "source_title": "Snapmaker U1 review (PCMag, Michael Lydick, 2026-06-10)",
+   "read": "2026-12-11",
+   "note": "PCMag: 'between 5 and 10 seconds' for mid-print swaps with the heads hot. 700 × 5 s = 58 min; 700 × 10 s = 117 min. The 700-change count is Notebookcheck's Benchy, used only as a fixed workload. VoxelMatters (Davide Sher, 2026-06-03) put swaps at 'approximately five seconds' and counted 'five microscopic purge curls' on its first multicolour print, with no gram figure."
+  },
+  {
+   "product": "Creality K3",
+   "label": "Price per litre of build volume",
+   "value": "$48.29/L ($849, 17.58 L)",
+   "source": "https://r.jina.ai/https://store.creality.com/collections/3d-printers",
+   "source_title": "3D Printers collection (store.creality.com)",
+   "read": "2026-12-11",
+   "note": "Collection card: $849.00, no crossed-out price, no ship text. The product page (store.creality.com/products/k3-multi-material-multicolor-3d-printer) shows no price; it gives 260 × 260 × 260 mm, 'Max Nozzle Number ≤ 4', 5 s nozzle change and 15 s material change. 260³ mm = 17.58 L; 849 ÷ 17.58 = 48.29. Per nozzle: $212.25. Our record carries a pre-order flag (ships early January 2027); today's card did not show it."
+  }
+ ],
+ "unsourced": [
+  "Measured U1 waste per tool change. The Tom's Hardware U1 review (4 g prime tower over 90 swaps in a search snippet, about 44 mg per swap) returned 403 directly, via r.jina.ai, and on its UK URL. All3DP, 3Dnatives and PCMag (first 100k characters) give no gram figure.",
+  "Creator 5 (open frame) and Creator 5 Pro swap time. The Flashforge product pages give no seconds. The 7 s maker claim and Anton Mansson's 10-12 s appeared only in search snippets, and the Tom's Hardware Creator 5 review returned 403.",
+  "Creality K3 measured waste or swap time. The only figures are Creality's own (5 s nozzle change, 125 g vs 1,608 g 'Creality Lab', per The Printer Review). The Tom's Hardware K3 review was not opened.",
+  "Co Print Quadro specs and delivery date. The Tom's Hardware article body returned 403; only the headline ($899 MSRP, crowdfunding) was readable, so it is left out as not sold new in the US."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 1.7702495
+ }
+}
