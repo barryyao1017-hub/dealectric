@@ -11666,6 +11666,23 @@ PRODUCTS = [
  "fit": 'Shoppers who want a four-colour Creality printer at about $320 and less purge than an A1 Combo, printing mostly PLA and PETG.',
  "caveats": ["Still purges at every colour change: 128 g on Planet 3DP's dragon, against 76 g for the Anycubic Kobra X.", 'Only TPU of 64D or harder can feed through the CFS Lite.', "Creality's '50% less' claim names no baseline. Planet 3DP measured 44% less than the A1."]},
 
+{"slug": 'redodo-12v-200ah-plus-lifepo4',
+ "brand": 'Redodo',
+ "program": 'awin:redodo',
+ "category": 'lithium-battery',
+ "name": 'Redodo 12V 200Ah Plus LiFePO4 Deep Cycle Lithium Battery, 200A BMS, 2,560 Wh',
+ "model": '12V 200Ah Plus (FE-A28528N-11)',
+ "url": 'https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery',
+ "price": 449.99,
+ "list_price": 769.99,
+ "verified": '2026-12-11',
+ "specs": [('Price', '$449.99 for one battery (compare-at $769.99), Redodo store, 2026-12-11'), ('Capacity', '200 Ah at 12.8 V nominal (2,560 Wh)'), ('BMS current', '200 A continuous charge and discharge (2,560 W continuous output); 600 A surge'), ('Cold-weather charging', 'No heater. Redodo gives a charge range of 32°F to 122°F and lists no low-temperature charge cutoff. Discharge works from -4°F to 140°F'), ('Charging', '14.4 V ± 0.2 V CC/CV; 40 A recommended (about 5 h); up to 200 A (about 1 h)'), ('What it powers (Redodo)', 'RVs, marine, UPS, solar systems, trolling motors and electric outboards; not starter, golf cart, water pump, electric jack, lift, pool vacuum or mower use'), ('System voltage', '12 V; up to 4 in parallel and 4 in series (4P4S, 16 batteries, 40.96 kWh)'), ('Size / weight', '20.95 × 8.15 × 8.5 in; 45.59 lb'), ('Cycle life (Redodo rating)', '4,000+ cycles at 100% depth of discharge; up to 15,000 at 60%'), ('Bluetooth', 'No, and Redodo says its Bluetooth module is not compatible'), ('Protection / terminals', 'IP65 ABS case; M8 terminals')],
+ "warranty": '5 years (Redodo warranty policy V4.0, covers 12 V batteries of 20 Ah and up; read 2026-12-11)',
+ "returns": '30-day return window. Redodo pays return shipping only for defective, delayed or damaged orders. For any other reason the return shipping cost comes out of the refund (Redodo warranty and return policy V4.0, read 2026-12-11)',
+ "summary": "This is Redodo's long-case 12 V 200 Ah LiFePO4 battery (2,560 Wh). Its 200 A BMS allows 200 A continuous charge and discharge and a 600 A surge, so it can feed an inverter of about 2,500 W from a single battery. Redodo's page shows it at $449.99 on 2026-12-11. No named reviewer has published measured capacity for this 200 A version.",
+ "fit": "It suits RV, van, boat and off-grid solar owners who want 2.5 kWh and a 2,500 W-class inverter from one 12 V battery that will charge somewhere above freezing. Buyers who charge in unheated bays below 32°F should look at the Vatrer 12V 300Ah Self-Heating (200 A BMS). Buyers who need a Group 31 footprint, a phone app or a low-temperature charge cutoff should look at the Redodo 12V 200Ah Ultra Mini Group 31 Bluetooth. If the goal is the most amp-hours per dollar, WattCycle's 12V 314Ah Mini Standard was $399.99 on its own store on 2026-12-11. That is $50 less for 314 Ah, also with a 200 A BMS, but it weighs 59.52 lb and is not a store we link.",
+ "caveats": ["Do not charge it below 32°F. Redodo's charge range starts at 32°F, and the page lists no heater and no low-temperature charge cutoff.", 'No Bluetooth, and Redodo says its Bluetooth module will not pair with it. Watching state of charge needs a separate shunt monitor.', 'It is not a starter or golf-cart battery. Redodo also rules out water pumps, electric jacks, elevator lifts, pool vacuums and mowers.', 'At 20.95 × 8.15 × 8.5 in and 45.59 lb it is a long case, not a Group 31 drop-in.', "Redodo's page lists no charger and no box contents for the 1 Pack, so plan on a 14.4 V LiFePO4 charger (40 A recommended).", "Cycle-life figures are Redodo's own: 4,000+ at 100% depth of discharge, and the 15,000 figure assumes 60% depth of discharge.", 'Warranty and returns (Redodo policy V4.0, read 2026-12-11): 5 years. Returns within 30 days, and on non-defect returns the shipping cost is taken out of the refund.', "Redodo's page showed 15 left in stock and free shipping with delivery Dec 13–17 on 2026-12-11."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
