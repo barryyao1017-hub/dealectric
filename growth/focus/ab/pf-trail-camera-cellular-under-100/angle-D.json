@@ -1,0 +1,90 @@
+{
+ "angle": "D",
+ "gap": "None of the results ChatGPT got says that a cellular trail camera can only connect through the carriers it is built for. Moultrie says in its own words that a phone can have good signal in rural areas through roaming agreements that do not cover trail cameras. The rival pages also don't say which carriers the under-$100 cameras actually join: the SPYPOINT FLEX-M2 picks between AT&T and Verizon, while GardePro names Verizon, AT&T and T-Mobile for the X50S.",
+ "standout": 2,
+ "standout_why": "I compared HuntingTested, which only says 'Cellular, dual SIM' and 'multi-carrier SIM'. Cam & Canopy's under-$100 page lists 'All 4 major networks' for Moultrie and says the Flex-M2 'picks the stronger carrier automatically', with a general 'signal where you park is not signal where the camera hangs'. Field & Stream 2026 (read through the r.jina.ai proxy) has every maker's 'connects to the strongest network' spec line and names AT&T as its test carrier. Outdoor Life says 'connects to multiple networks' and that it tested in 'areas that had reasonable cell service'. Trailcam Specs' gifts page says 'check the camera's LTE bands against their carrier'. None of them gives the roaming exclusion, and none names the carriers the FLEX-M2 or X50S can use. That leaves T-Mobile-only sites unaddressed.",
+ "decides": "This confirms the FLEX-M2 as the pick wherever AT&T or Verizon has its own towers at the camera site. It also gives GardePro's X50S an honest segment: it is the only camera under $100 that I could find named for T-Mobile by its maker. The roaming caveat tells shoppers to check their carrier's own native coverage map at the stand, not their phone's bars, before buying any of these cameras. Separately from my angle: Moultrie's own page lists the Edge 4 Solar at $169.99 today, so the map's $99.99 Amazon price needs re-checking against the 15% rule before it goes on an under-$100 page.",
+ "candidates": [
+  "SPYPOINT FLEX-M2",
+  "GardePro X50S",
+  "Moultrie Edge 4 Solar",
+  "Tactacam REVEAL X 3.0"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Roaming coverage does not extend to trail cameras (maker's words)",
+   "value": "\"some roaming agreements allow carriers to use towers they don't own to provide coverage in rural areas. In these cases, connected devices like cellular trail cameras are not covered. This is why your phone may have a good signal in some rural areas, but your cellular camera may not.\"",
+   "source": "https://support.moultriemobile.com/hc/en-us/articles/41240153615383-Edge-4-Solar-Setup-Use",
+   "source_title": "Edge 4 Solar - Setup & Use (Moultrie Mobile support)",
+   "read": "2026-12-11",
+   "note": "Direct fetch returned 403, so I read it through r.jina.ai. The article is Moultrie's own, about the Edge 4 Solar. The mechanism comes from how carriers' roaming deals work, not from Moultrie's hardware, so it applies to any cellular camera."
+  },
+  {
+   "product": "Moultrie Edge 4 Solar",
+   "label": "Marginal-signal behaviour (maker)",
+   "value": "\"a spot showing '2 bars' in testing may drop below connectable levels during actual use\"; \"A weak battery reduces the camera's transmit power — compounding an already marginal signal situation.\"",
+   "source": "https://support.moultriemobile.com/hc/en-us/articles/41175937968535-EDGE-4-Troubleshooting-Weak-Signal",
+   "source_title": "EDGE 4: Troubleshooting Weak Signal (Moultrie Mobile support)",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai after a 403. The article says it applies to the EDGE 4 NW and EDGE 4 First Lite and gives no numeric minimum signal level."
+  },
+  {
+   "product": "Moultrie Edge 4 Solar",
+   "label": "Networks and maker price",
+   "value": "\"Major US Networks\" (Auto Connect), no carrier named; $169.99 regular price; built-in solar panel, rechargeable lithium pack, 100 ft detection and flash range",
+   "source": "https://www.moultrie.com/edge-4-solar-cellular-trail-camera",
+   "source_title": "EDGE 4 SOLAR CELLULAR TRAIL CAMERA (MMC-14269) | Moultrie",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The page shows Add to Cart with no stock notice. Its $169.99 maker price matters for whether the $99.99 Amazon listing passes the under-$100 and 15% checks."
+  },
+  {
+   "product": "SPYPOINT FLEX-M2",
+   "label": "Carriers its dual SIM can use (named reviewer)",
+   "value": "AT&T or Verizon: \"dual-SIM architecture to automatically select the strongest local network (AT&T or Verizon)\"",
+   "source": "https://www.digitalcameraworld.com/cameras/trail-cameras/spypoint-flex-m2-trail-camera-review-great-budget-cellular-value-if-you-follow-the-rules",
+   "source_title": "Spypoint FLEX-M2 trail camera review: Great budget cellular value, if you follow the rules (Lauren Scott, Digital Camera World, 2026-09-21)",
+   "read": "2026-12-11",
+   "note": "SPYPOINT's own page says only 'automatically connects you to all major carriers' and names none. The same review reports going through 'three sets of batteries in a month'."
+  },
+  {
+   "product": "SPYPOINT FLEX-M2",
+   "label": "Maker price and network wording",
+   "value": "$59.99 (was $79.99); Dual-SIM \"automatically connects you to all major carriers and the strongest signal in the area\"; Free plan 100 SD photos/month, HD only on the Standard ($10/mo) or Premium ($15/mo) plan",
+   "source": "https://www.spypoint.com/us/en/products/trail-camera/cellular-trail-cameras/flex-m2/01822.html",
+   "source_title": "FLEX-M2 Cellular Trail Camera, 32MP | SPYPOINT",
+   "read": "2026-12-11",
+   "note": "The page names no carriers and gives no LTE category or minimum signal."
+  },
+  {
+   "product": "GardePro X50S",
+   "label": "Carriers named by maker",
+   "value": "\"Triple Network ... Works with Verizon/AT&T/T-Mobile. Auto-strongest signal.\" Bare camera $59.99, available",
+   "source": "https://gardepro.com/products/gardepro-x50s-cellular-trail-camera",
+   "source_title": "GardePro X50S Cellular Trail Camera",
+   "read": "2026-12-11",
+   "note": "Read with storecheck.py search. The /products/x50s-cellular-trail-camera handle returns a 404. Our record, gardepro-x50s-cellular-trail-camera, is the version bundled with the SP350 panel at $79.99 (read 2026-12-10)."
+  },
+  {
+   "product": "Tactacam REVEAL X 3.0",
+   "label": "Networks and power (maker)",
+   "value": "\"Integrated SIM card with auto carrier selection\"; carrier listed as \"Major Cellular Networks\", LTE; 12 AA batteries (not included); plans from $5/month",
+   "source": "https://www.tactacam.com/reveal-x-3",
+   "source_title": "REVEAL X 3.0 | Tactacam",
+   "read": "2026-12-11",
+   "note": "The maker page shows no camera price and names no carriers."
+  }
+ ],
+ "unsourced": [
+  "The carriers the Tactacam REVEAL X 3.0 can join, from Tactacam itself. Retailer titles say AT&T/Verizon. Tactacam's only network-selection support article covers the X-Pro, not the X 3.0.",
+  "The carriers the Moultrie Edge 4 Solar can join. Moultrie's page and support say only 'Major US Networks'. Tractor Supply's listing says AT&T and Verizon, but that is a retailer, not the maker.",
+  "Whether the SPYPOINT FLEX-M2 can use T-Mobile. I looked on SPYPOINT's product page and in search for SPYPOINT support articles, and found no carrier list. Digital Camera World names only AT&T and Verizon.",
+  "LTE bands or a minimum signal threshold (dBm or bars) for any of the four cameras. I found none on the maker pages, in support articles or in the named reviews."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.8517606000000006
+ }
+}

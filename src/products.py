@@ -11717,6 +11717,23 @@ PRODUCTS = [
  "fit": 'Tall single-piece prints up to 500 mm, with the option of four-colour printing later.',
  "caveats": ['Bed-slinger: the 420 mm bed travels front to back, so the desk needs clear space beyond the stated 706 × 640 mm footprint.', 'The V2 printhead assembly does not fit the earlier Kobra 3 Max (Anycubic).', 'The listing is the printer only. The ACE 2 Pro multicolour unit comes with the Combo.']},
 
+{"slug": 'gardepro-x66-pro-cellular-trail-camera',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "asin": None,
+ "category": 'trail-camera',
+ "name": 'GardePro X66 Pro Cellular Trail Camera (United States / Canada, 1-pack, no accessory)',
+ "model": 'X66 Pro',
+ "url": 'https://gardepro.com/products/gardepro-x66-pro-cellular-trail-cameras?variant=51321376342305',
+ "price": 59.99,
+ "verified": '2026-12-11',
+ "specs": [('Network', '4G LTE SIM, AT&T, Verizon and T-Mobile, auto-selects the strongest (maker)'), ('Power', 'Built-in 7,800 mAh rechargeable battery (maker)'), ('Night vision', '36 IR LEDs, up to 100 ft (maker)'), ('Live view', 'Remote live video in the GardePro app (maker)'), ('GPS', 'Built in, syncs camera location to the app (maker)'), ('Data plan', 'No free tier; Basic 500 photos a month at $7/month or $67.20/year after a one-month trial (GardePro)')],
+ "warranty": '2 years when bought from the GardePro store',
+ "returns": '30 days from delivery, unused and in original packaging; buyer prepays return shipping unless the item is faulty or GardePro made an error',
+ "summary": "GardePro's cheapest single cellular camera with a built-in rechargeable battery. GardePro names AT&T, Verizon and T-Mobile as its carriers.",
+ "fit": 'Camera sites where T-Mobile has towers but AT&T or Verizon may not, for buyers who would rather pay a small plan than replace AAs.',
+ "caveats": ["No named field or lab test was read; trigger, night range and battery figures are GardePro's own.", "No free plan: GardePro's cheapest plan is $7 a month, or $67.20 a year, for 500 photos.", "GardePro's page does not give the resolution of photos sent to the phone."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
