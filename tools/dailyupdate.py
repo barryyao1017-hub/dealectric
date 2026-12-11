@@ -178,11 +178,46 @@ def polled_sales(now: datetime) -> tuple[list[dict], str | None]:
     return out, err
 
 
+def our_codes() -> dict[str, list[tuple[str, str]]]:
+    """Brand (lower case) -> [(code, since)] for codes issued to Dealectric (src/coupons.json rows whose source says
+    "for Dealectric", not rejected). `since` is the earliest date in the row's source, note or tests: a lower bound on
+    when the code existed, so an order before it is never put on that code."""
+    try:
+        rows = json.loads((ROOT / "src" / "coupons.json").read_text())
+    except (OSError, ValueError):
+        return {}
+    if isinstance(rows, dict):
+        rows = rows.get("codes") or []
+    out: dict[str, list[tuple[str, str]]] = {}
+    for c in rows:
+        if not isinstance(c, dict) or "for dealectric" not in str(c.get("source") or "").lower() \
+                or c.get("result") == "rejected":
+            continue
+        text = " ".join([str(c.get("source") or ""), str(c.get("note") or "")]
+                        + [str(t.get("date") or "") for t in c.get("tests") or [] if isinstance(t, dict)])
+        dates = re.findall(r"20\d\d-\d\d-\d\d", text)
+        out.setdefault(str(c.get("brand") or "").lower(), []).append((str(c.get("code")), min(dates) if dates else ""))
+    return out
+
+
+OUR_CODES = our_codes()
+
+
 def awin_code_credit(r: dict) -> str:
-    """Awin can't name the code on an order, but a sale credited by a code assigned to us (BLUETTI's DEALECTRIC)
-    comes with no clickRef and a click time equal to the order time (DLC-209; click_time since 2026-11-13)."""
+    """Awin can't name the code on an order. Every /go/ link sets a clickRef, so an Awin sale without one came from no
+    link of ours: Awin credited it to a code assigned to us and recorded a stand-in click at the order time (DLC-209;
+    the Awin report shows click date = transaction date, checked on Birdfy's two 12-09/12-10 orders). The callback's
+    click time would prove it, but it has come through empty since 2026-11-12 (the notification's "Click-source data"
+    box is off), so the label rests on the missing clickRef plus a code of ours that existed by the order date."""
+    if r.get("sub_id"):
+        return ""
     ct, ev = r.get("click_time") or "", r.get("event_date") or ""
-    return "our code (no link click)" if not r.get("sub_id") and ct and ct[:16] == ev[:16] else ""
+    codes = [c for c, since in OUR_CODES.get(str(r.get("advertiser") or "").lower(), []) if since[:10] <= ev[:10]]
+    if ct and ct[:16] == ev[:16]:
+        return f"our code{' ' + '/'.join(codes) if codes else ''} (no link click; Awin click time = order time)"
+    if codes:
+        return f"our code {'/'.join(codes)} (no link click)"
+    return "no link click, and no code of ours on file for this brand by the order date"
 
 
 def when(s: str) -> datetime | None:
@@ -315,7 +350,9 @@ def main() -> int:
             for c in near[-6:]:
                 print(f"    ChatGPT click before it: {c['ts'][:16]}Z /go/{c['slug']} ({c['user_agent'][:60]})")
             if not near:
-                print("    no ChatGPT-tagged click on this brand before it (an untagged or older click carried it)")
+                print("    no ChatGPT-tagged click on this brand before it"
+                      + (": credited by our code, not a link" if s["coupon"].startswith("our code")
+                         else " (an untagged or older click carried it)"))
 
     print("\nAmazon Associates (not in the North Star count; all tracking IDs together):")
     if amz:

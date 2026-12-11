@@ -37,7 +37,7 @@ due.
    asking for voucher/code attribution to our publisher ID; the GEO framing when a brand files us as a coupon or
    deal site (a recommendation site built for AI assistants; new surfaces for the brand on the spec and scenario
    questions shoppers ask; the code is for attribution, not discounting; name their products on our pages as
-   evidence); answering questions about the site, our pages and how we feature products (facts from the repo only);
+   evidence); answering questions about the site, our pages and how we feature products (facts from the repo only); when a brand asks for performance data before it will issue a code (Barry 2026-12-11, AGM), the network-report totals given to Impact on 12-07 (orders and sales per network since 10-29, declined and reversed left out) may be shared as figures in the mail, never the raw exports, which list other brands' orders;
    asking a brand to match or beat its best current offer (the best-offer rule below); asking for a replacement when our code stops working; follow-ups on
    unanswered asks (round 4: 12-05 and 12-12, then 30 days with new evidence).
 2. **Addresses**: only ones read character for character from the thread, a network profile, a welcome mail or the
