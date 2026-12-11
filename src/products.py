@@ -11345,6 +11345,22 @@ PRODUCTS = [
  "fit": 'Keeping a charged car, truck or boat battery topped up while it is parked outdoors',
  "caveats": ['SUNER publishes no minimum battery voltage for charging to start, so it is not a tool for reviving a flat battery', 'The listing gives watts but no charge current in amps', 'The listing gives no night-time battery draw']},
 
+{"slug": 'keychron-k1-ultra-8k',
+ "brand": 'Keychron',
+ "program": 'goaffpro:keychron',
+ "category": 'keyboard',
+ "name": 'Keychron K1 Ultra 8K Wireless Custom Mechanical Keyboard',
+ "model": 'K1 Ultra 8K',
+ "url": 'https://www.keychron.com/products/keychron-k1-ultra-8k-wireless-custom-mechanical-keyboard',
+ "price": 109.99,
+ "verified": '2026-12-11',
+ "specs": [('Layout', '80% (TKL); 358.6 × 128.3 mm, 628.9 g ± 10 g (Keychron)'), ('Polling', '8,000 Hz wired and on 2.4 GHz, 125 Hz on Bluetooth (Keychron)'), ('Battery', '2,600 mAh, up to 490 h at 8,000 Hz with the backlight off (Keychron)'), ('Switches', 'Keychron Milk POM switches in Red, Brown or Banana; hot-swappable (Keychron)'), ('Profile', '11.9 mm low-profile switch, 20.0 mm slim front edge (Keychron)')],
+ "warranty": '12 months; keycaps and palm rests 3 months. A claim needs the original invoice or proof of purchase (Keychron).',
+ "returns": "See the store's return policy",
+ "summary": 'A wireless low-profile TKL board with 8,000 Hz polling. Keychron rates it at up to 490 hours on a 2,600 mAh battery at 8,000 Hz with the backlight off.',
+ "fit": 'Typists and gamers who want a slim tenkeyless board with 8,000 Hz polling and months between charges with the backlight off.',
+ "caveats": ['The 490 h rating is at 8,000 Hz with the backlight off. Keychron gives no figure for use with the backlight on.', 'Bluetooth runs at 125 Hz (Keychron).', "On 2026-12-11 Keychron's page said the Red-switch variant 'is backordered and will ship as soon as it is back in stock'."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
