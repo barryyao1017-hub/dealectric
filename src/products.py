@@ -11311,6 +11311,23 @@ PRODUCTS = [
  "fit": "Small items such as tags, coasters and phone-sized pieces, made with Creality's own app rather than LightBurn.",
  "caveats": ["LightBurn developer Jeremy Lee wrote on 2026-09-30 that 'we haven't updated the driver to support the A1C fully yet' (LightBurn forum). One user's framing test failed over Wi-Fi.", "The Creality store lists it as a 15% off 'live exclusive', so this price may change."]},
 
+{"slug": 'iniu-carry-slim-10k-45w-p55-e2-amazon',
+ "brand": 'INIU',
+ "program": 'amazon:us',
+ "asin": 'B0DC9PV394',
+ "category": 'power-bank',
+ "name": 'INIU Carry Power Bank Slim, 10,000 mAh, 45 W, detachable USB-C cord (P55-E2)',
+ "model": 'P55-E2',
+ "url": 'https://www.amazon.com/dp/B0DC9PV394',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Capacity', '10,000 mAh'), ('Weight', '6.5 oz (185.4 g)'), ('USB-C output', '45 W max on each of two ports'), ('USB-A output', '22.5 W max'), ('Input', '27 W max over USB-C'), ('Size', '4.4 × 2.7 × 0.7 in'), ('Cable', '0.4 ft detachable braided USB-C cord (lanyard)')],
+ "warranty": '3 years (INIU)',
+ "returns": "Shipped and sold by Amazon.com, so Amazon's return policy applies",
+ "summary": 'A wired 10,000 mAh bank with two 45 W USB-C ports. At 6.5 oz it is the lightest wired 10K in this comparison. Like any 10K bank it gives about 1.6 charges to an iPhone 17 over a cable.',
+ "fit": 'Best for most mAh per ounce when you charge over a cable.',
+ "caveats": ['The Amazon listing gives model P55-E2 and also manufacturer part number P61-E1.', 'The included cord is only 0.4 ft long, so the phone sits next to the bank while it charges.', 'With two or three ports in use, total output drops to 15 W.', 'INIU publishes no watt-hour rating.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
