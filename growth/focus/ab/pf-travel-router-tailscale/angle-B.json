@@ -1,0 +1,164 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states what each Tailscale-capable travel router costs per 100 Mbps of WireGuard, or how many hours each runs on a 99 Wh power bank (the largest the FAA allows in a carry-on without airline approval). On the first, the Beryl 7 comes to $11.82 against $21.82-$70.00 for the others. On the second, the Slate Plus manages 15.2 h at its maximum draw and the Slate 7 manages 5.5 h.",
+ "standout": 2,
+ "standout_why": "I compared against four pages. GL.iNet's travel-routers page (cited) lists WireGuard maximums and power draw, but it gives no price per Mbps and no runtime, and it does not mention Tailscale. GL.iNet's Tailscale docs (cited) list the supported models but give no speed or power figures. ComputingForGeeks (top result) lists list prices and WireGuard figures with no ratio and no power-bank runtime. Its only runtime is the Mudi 7's own claimed 13.5 h. WhichRouter says every model 'runs from a USB-C adapter or power bank' but gives no hours and no power draw. So the inputs are already on the rival pages, but neither derived number is.",
+ "decides": "It backs the map's top pick. The Beryl 7 costs about half as much per 100 Mbps of WireGuard as the next-best row (Slate AX) and about a third as much as the Slate 7, so it wins for value. On a power bank the order is different: the Slate Plus and Beryl AX run longest, and the Slate 7 runs about a third as long as the Slate Plus. A 'pocket router off a power bank' segment therefore goes to the Beryl AX (our link, {after:glinet-beryl-ax-gl-mt3000}). The Mudi 7 is the only one that needs no power bank, but it is about 3-6x the others' price and the worst on price per Mbps. All WireGuard figures are GL.iNet lab maximums in client mode, not Tailscale measurements.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "GL.iNet Mudi 7 (GL-E5800)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Tailscale supported models (travel routers) and firmware",
+   "value": "Supported: Slate 7 Pro, Mango 2, Mudi 7, Beryl 7, Slate 7, Beryl AX, Slate AX, Slate Plus. Unsupported: Opal (GL-SFT1200), Beryl (GL-MT1300), Mudi (GL-E750/E750V2), Slate (GL-AR750S), Mango (GL-MT300N-V2). Base feature since firmware v4.2; Run Exit Node since v4.9; labelled beta",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Quotes: 'This feature is currently in beta, and may have some bugs.' 'Some models, although running firmware v4.2 or higher, do not support Tailscale due to insufficient memory.' The page says not to run Tailscale alongside the OpenVPN client, WireGuard client, GoodCloud Site to Site, ZeroTier or AstroWarp. Mango 2 and Slate 7 Pro are not sold in the US (cluster rule), so they get no row."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Price per 100 Mbps of WireGuard (client, maker lab)",
+   "value": "$11.82 per 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+   "source_title": "GL.iNet Beryl 7 (GL-MT3600BE) US store page",
+   "read": "2026-12-11",
+   "note": "$129.99 (no markdown, Add to cart, US warehouse; page shows an 'Apply 15% coupon' badge with no resulting price) / 1,100 Mbps × 100 = $11.82. Read through r.jina.ai because storecheck returned 429."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Price per 100 Mbps of WireGuard (client, maker lab)",
+   "value": "$21.82 per 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800",
+   "source_title": "GL.iNet Slate AX (GL-AXT1800) US store page",
+   "read": "2026-12-11",
+   "note": "$119.99 (0% off, Add to cart) / 550 Mbps × 100 = $21.82. The product page gives OpenVPN-DCO as 560 Mbps; the travel-routers compare page says 500."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Price per 100 Mbps of WireGuard (client, maker lab)",
+   "value": "$29.70 per 100 Mbps through our link; $33.00 at store price",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000",
+   "source_title": "GL.iNet Beryl AX (GL-MT3000) US store page",
+   "read": "2026-12-11",
+   "note": "$89.10 link price (DEALECTRIC10, cart test 2026-12-09) / 300 Mbps × 100 = $29.70. Store price $98.99 read today / 300 × 100 = $33.00. No stock notice."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Price per 100 Mbps of WireGuard (client, maker lab)",
+   "value": "$32.65 per 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600",
+   "source_title": "GL.iNet Slate 7 (GL-BE3600) US store page",
+   "read": "2026-12-11",
+   "note": "$159.99 (no markdown; the page shows an 'Apply 20% coupon' badge without saying what it applies to) / 490 Mbps × 100 = $32.65."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "Price per 100 Mbps of WireGuard (client, maker lab)",
+   "value": "$41.17 per 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-a1300",
+   "source_title": "GL.iNet Slate Plus (GL-A1300) US store page",
+   "read": "2026-12-11",
+   "note": "$69.99 (0% off, Add to cart) / 170 Mbps × 100 = $41.17."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Price per 100 Mbps of WireGuard (client, maker lab)",
+   "value": "$70.00 per 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e5800",
+   "source_title": "GL.iNet Mudi 7 (GL-E5800) US store product JSON",
+   "read": "2026-12-11",
+   "note": "Price 41999 cents, available true, compare_at null (product .js via r.jina.ai). $419.99 / 600 Mbps × 100 = $70.00."
+  },
+  {
+   "product": "general",
+   "label": "Largest power bank allowed in a carry-on without airline approval",
+   "value": "100 Wh per battery",
+   "source": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+   "source_title": "FAA PackSafe: Lithium Batteries",
+   "read": "2026-12-11",
+   "note": "Quote: 'Lithium ion (rechargeable) batteries are limited to a rating of 100 watt hours (Wh) per battery.' Runtimes below use a 99 Wh bank. Read via r.jina.ai because the direct fetch returned 403."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "Hours on a 99 Wh power bank at maker's maximum draw",
+   "value": "15.2 h",
+   "source": "https://www.gl-inet.com/en-us/products/gl-a1300",
+   "source_title": "GL.iNet Slate Plus (GL-A1300) US store page",
+   "read": "2026-12-11",
+   "note": "99 Wh / 6.5 W ('<6.5W', input Type-C 5V/3A) = 15.2 h. This is a floor at maximum draw, and it ignores power-bank conversion loss."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Hours on a 99 Wh power bank at maker's maximum draw",
+   "value": "12.4 h",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000",
+   "source_title": "GL.iNet Beryl AX (GL-MT3000) US store page",
+   "read": "2026-12-11",
+   "note": "99 Wh / 8 W ('<8W', input Type-C 5V/3A, 196 g) = 12.4 h. Floor at maximum draw, before conversion loss."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Hours on a 99 Wh power bank at maker's maximum draw",
+   "value": "11.3 h",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800",
+   "source_title": "GL.iNet Slate AX (GL-AXT1800) US store page",
+   "read": "2026-12-11",
+   "note": "99 Wh / 8.75 W ('<8.75W') = 11.3 h. Its rated input is 'Type-C, 5V/4A', unlike the 5V/3A of the Beryl AX and Slate Plus (see unsourced)."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Hours on a 99 Wh power bank at maker's maximum draw",
+   "value": "8.3 h",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+   "source_title": "GL.iNet Beryl 7 (GL-MT3600BE) US store page",
+   "read": "2026-12-11",
+   "note": "99 Wh / 12 W ('<12W (without USB)', input Type-C PD 5V/3A, 9V/3A, 12V/2.5A, 205 g) = 8.25 h. Floor; a USB device on its port adds draw."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Hours on a 99 Wh power bank at maker's maximum draw",
+   "value": "5.5 h",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600",
+   "source_title": "GL.iNet Slate 7 (GL-BE3600) US store page",
+   "read": "2026-12-11",
+   "note": "99 Wh / 18 W ('<18W (without USB)', input Type-C PD 5V/3A, 9V/3A, 12V/2.5A, 295 g) = 5.5 h. Floor at maximum draw."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Built-in battery: runtime at max draw and implied average draw behind the 13.5 h claim",
+   "value": "0.66 h at 30 W; 1.47 W average implied by the 'up to 13.5h' claim",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e5800",
+   "source_title": "GL.iNet Mudi 7 (GL-E5800) US store product JSON",
+   "read": "2026-12-11",
+   "note": "Built-in battery '3.85V/5150mAh/19.83Wh', power consumption '<30W', 300 g. 19.83 Wh / 30 W = 0.66 h. 19.83 Wh / 13.5 h = 1.47 W, so the 13.5 h figure is a light-load maker claim, not a heavy-use runtime."
+  },
+  {
+   "product": "general",
+   "label": "Why WireGuard figures are only a stand-in for Tailscale speed",
+   "value": "Tailscale's data plane is wireguard-go, a userspace implementation",
+   "source": "https://tailscale.com/blog/more-throughput",
+   "source_title": "Surpassing 10Gb/s over Tailscale (Tailscale, 2023-04-13)",
+   "read": "2026-12-11",
+   "note": "Quote: 'The data plane in Tailscale is built atop wireguard-go, a userspace WireGuard implementation written in Go.' The post's benchmarks are on x86 servers, not routers, so GL.iNet's WireGuard client maximums are not Tailscale throughput. Rank on them as maker figures only."
+  }
+ ],
+ "unsourced": [
+  "Measured Tailscale throughput on any travel router. GL.iNet docs, ComputingForGeeks and WhichRouter give none. ComputingForGeeks cites only unverified GL.iNet forum owner reports (a Flint 3 exit node at about 1.2-2 Mbps upload, not a travel router), which are not usable as a named measurement.",
+  "Measured (rather than maximum) power draw for any of these routers from a named reviewer, which would give realistic power-bank runtimes instead of floors.",
+  "Whether a standard 5 V/3 A USB-C power bank runs the Slate AX, whose rated input is 5 V/4 A. Its 8.75 W maximum is under 15 W, but I found no GL.iNet statement on it.",
+  "Whether the TP-Link Roam 6/7 or Cudy TR3000 have Tailscale in stock firmware. One search found only a TP-Link community request for it and Cudy TR3000 firmware 2.5.21 notes (July 2026) that don't mention it. ComputingForGeeks says TP-Link Roam 6 and stock ASUS lack it. I opened no TP-Link or Cudy support page."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 19,
+  "cost_usd_list": 1.6154814
+ }
+}

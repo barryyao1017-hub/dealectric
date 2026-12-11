@@ -1,0 +1,165 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got states today's US prices for the routers with Tailscale built in: it starts at $69.99 on the Slate Plus, the only cellular model with it is the $419.99 Mudi 7, and the $139.99 Mudi V2 4G that GL.iNet sells next to it is on GL.iNet's unsupported list.",
+ "standout": 2,
+ "standout_why": "I compared against the pages ChatGPT cited: GL.iNet's Tailscale docs (EN and JA), the travel-routers comparison page and the product catalog PDF. The docs list supported and unsupported models (including E750V2) but give no prices. The comparison page gives WireGuard figures but no prices and no Tailscale column. Both ChatGPT answers say outright that prices were not checked. ComputingForGeeks (result 12, not cited, updated 2026-12-07) has list prices for most models as of 2026-10-30 and says TP-Link and ASUS stock firmware lack Tailscale. It leaves out the Slate Plus (the cheapest supported model) and the Mudi V2 trap, and has no Amazon prices for the TP-Link or Cudy look-alikes.",
+ "decides": "This confirms the map's top three and their order. The Beryl 7 at $129.99 gives the most WireGuard per dollar of any travel router with Tailscale ($0.12 per Mbps, against $0.22 for the Slate AX, $0.30 for the Beryl AX through our link, $0.33 for the Slate 7, $0.41 for the Slate Plus and $0.70 for the Mudi 7). The Beryl AX wins the under-$100 segment at {after:glinet-beryl-ax-gl-mt3000}. The Slate Plus at {price:gl-inet-slate-plus-gl-a1300} is the lowest price for the feature. The Mudi 7 is the only pick for SIM or eSIM use, because the cheaper Mudi V2 does not run Tailscale. The cheaper TP-Link Roam 6 AX3000 ($55.97) and Cudy TR3000 ($69.99) on Amazon do not have Tailscale in stock firmware, so they are named once as 'does not have it' and get no row.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "GL.iNet Mudi 7 (GL-E5800)",
+  "GL.iNet Mudi V2 (GL-E750V2)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "GL.iNet Mango (GL-MT300N-V2)",
+  "GL.iNet Slate 7 Pro (GL-BE10000)",
+  "GL.iNet Mango 2 (GL-MG1300)",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "Cudy TR3000",
+  "ASUS RT-BE58 Go"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "GL.iNet travel routers with Tailscale on stock firmware",
+   "value": "Beryl AX (MT3000), Slate AX (AXT1800), Slate Plus (A1300), Beryl 7 (MT3600BE), Slate 7 (BE3600), Mudi 7 (E5800), Slate 7 Pro (BE10000), Mango 2 (MG1300); firmware v4.2+, labelled beta; Run Exit Node needs v4.9",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Quoted from the page: 'This feature is currently in beta, and may have some bugs.' Slate 7 Pro and Mango 2 are not sold in the US (cluster FCC trap). The US collection shows Mango 2 'Out of stock' and gives the Slate 7 Pro no price."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet travel routers on the unsupported list",
+   "value": "Opal (SFT1200), Mudi / Mudi V2 (E750/E750V2), Mango (MT300N-V2), original Beryl (MT1300), Slate (AR750S), Spitz (X750), Puli (XE300), Shadow (AR300M)",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "The docs give the reason as 'insufficient memory'."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "US store price",
+   "value": "$69.99, in stock",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai because storecheck got HTTP 429. Lowest-priced model with Tailscale. WireGuard 170 Mbps (GL.iNet lab, comparison page); Wi-Fi 5."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "US store price",
+   "value": "$98.99, in stock ($89.10 through our link with DEALECTRIC10, cart test 2026-12-09)",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "Compare-at price shows as $0.00 (display glitch). WireGuard 300 Mbps (GL.iNet lab). $89.10/300 = $0.30 per WireGuard Mbps."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "US store price",
+   "value": "$119.99, in stock",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "WireGuard 550 Mbps (GL.iNet lab). $0.22 per Mbps."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Tailscale exit-node caveat",
+   "value": "No Run Exit Node on stable firmware",
+   "source": "https://computingforgeeks.com/best-travel-router-wireguard-tailscale/",
+   "source_title": "Best Travel Router with Tailscale and WireGuard Support (2026) | ComputingForGeeks",
+   "read": "2026-12-11",
+   "note": "This is ComputingForGeeks' statement (updated 2026-12-07). GL.iNet docs say Run Exit Node arrived in v4.9."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "US store price",
+   "value": "$129.99, in stock",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "The 'Save 15%' badge shows, but the price equals the compare-at price, so there is no live sale. WireGuard 1,100 Mbps (GL.iNet lab). $129.99/1,100 = $0.12 per Mbps, the best in the field."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "US store price",
+   "value": "$159.99, in stock",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "The 'Save 20%' badge shows, but the price equals the compare-at price. WireGuard 490 Mbps (GL.iNet lab). $0.33 per Mbps."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "US store price",
+   "value": "$419.99, in stock",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "The only GL.iNet cellular (5G) travel router on the Tailscale supported list. WireGuard 600 Mbps (GL.iNet lab). $0.70 per Mbps."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "US store price, no Tailscale",
+   "value": "$139.99-$169.99 by variant, in stock; on GL.iNet's Tailscale unsupported list",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "Trap: a 4G router that costs $280 less than the Mudi 7 but lacks the feature (unsupported per docs.gl-inet.com Tailscale page, read 2026-12-11)."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "US store price, no Tailscale",
+   "value": "$39.99, in stock; unsupported",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "The Mango (MT300N-V2) at $29.99 is also unsupported."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Amazon price, no Tailscale",
+   "value": "$55.97 (list $79.99), sold and shipped by Amazon.com, in stock",
+   "source": "https://www.amazon.com/TP-Link-AX3000-Dual-Band-Travel-TL-WR3002X/dp/B0DY8K122V",
+   "source_title": "TP-Link Roam 6 AX3000 Dual-Band Wi-Fi 6 Travel Router (TL-WR3002X)",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. ComputingForGeeks says TP-Link Roam has OpenVPN and WireGuard only, no Tailscale. Our record lists VPN as OpenVPN/WireGuard/PPTP/L2TP."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Amazon price, no Tailscale",
+   "value": "$119.99 (list $139.99), sold and shipped by Amazon.com, in stock",
+   "source": "https://www.amazon.com/TP-Link-BE3600-Portable-Travel-Router/dp/B0FHZGXZH7",
+   "source_title": "Roam 7 BE3600 Wi-Fi 7 Portable Travel Router",
+   "read": "2026-12-11",
+   "note": "TP-Link US product page (https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/, read 2026-12-11) names OpenVPN, WireGuard, PPTP and L2TP only; the word Tailscale does not appear."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Amazon price, no Tailscale in stock firmware",
+   "value": "$69.99, sold by Cudy, fulfilled by Amazon, in stock",
+   "source": "https://www.amazon.com/dp/B0BXNCRVRC",
+   "source_title": "Cudy AX3000 Wi-Fi 6 2.5G VPN Travel Router, 6-in-1 Modes, OpenWRT, TR3000",
+   "read": "2026-12-11",
+   "note": "Cudy's US product page (https://www.cudy.com/en-us/products/tr3000-1-0, read through r.jina.ai 2026-12-11) lists 'WireGuard, OpenVPN, IPsec, Zerotier, PPTP, L2TP'. It names ZeroTier, not Tailscale. 'OpenWRT' in the Amazon title means the router can be reflashed, not that Tailscale is built in."
+  }
+ ],
+ "unsourced": [
+  "Cudy staff saying Tailscale needs an OpenWrt reflash: a search summary pointed to Cudy's OpenWrt FAQ comments, but pages 102 and 118 of that 323-page comment thread did not contain it.",
+  "ASUS RT-BE58 Go: did not open ASUS's own spec or support page and read no US price. Only ComputingForGeeks' statement that stock Asuswrt has no Tailscale is sourced.",
+  "TP-Link Roam 6 AX1500 (TL-WR1502X) price today: not read.",
+  "Measured Tailscale throughput on any travel router: no named reviewer found. WireGuard maker figures stand in for it.",
+  "Whether the Slate AX's current stable firmware is below v4.9 (exit node): only ComputingForGeeks' statement; GL.iNet's download center was not opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.9593974
+ }
+}

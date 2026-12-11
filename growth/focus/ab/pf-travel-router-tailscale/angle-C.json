@@ -1,0 +1,155 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the Slate Plus (newest stable firmware 4.5.25) and the Slate AX (4.8.5) can't reach v4.9. GL.iNet requires v4.9 for the router to run as a Tailscale exit node and for IP masquerading. The Beryl AX (4.11.4), Beryl 7 (4.9.2), Slate 7 (4.10.3) and Mudi 7 (4.10.4) are all past it.",
+ "standout": 1,
+ "standout_why": "I compared against the cited pages: GL.iNet's Tailscale docs, the GitHub docs4.x copy, the Japanese docs, GL.iNet's travel-routers page and the 2025 catalog, plus the uncited ComputingForGeeks result. The docs give the v4.9 rule for exit nodes and list unsupported models, including the Mudi E750/E750V2, but never say which models' firmware has reached v4.9. ChatGPT's second chat repeats the v4.9 rule with no models named. The travel-routers page doesn't mention Tailscale at all. ComputingForGeeks already has a per-model exit-node table that marks the Slate AX 'No', but it quotes an older 4.8.3 build and leaves out the Slate Plus. Nothing ChatGPT got covers the Cudy TR3000: Tailscale only arrives by flashing OpenWrt, and units with serial 2544 or later won't boot on older OpenWrt images.",
+ "decides": "This confirms the map's top three: the Beryl 7, Slate 7 and Beryl AX all have Tailscale and are on firmware past v4.9. It demotes the Slate AX and Slate Plus for anyone who wants the router to run as an exit node or to use IP masquerading, because neither has a v4.9 stable build. It gives the page its 'does it have it' answers: the Opal, Mango and Mudi V2 are on GL.iNet's unsupported list, which cites insufficient memory. TP-Link Roam 7 firmware notes and the ASUS RT-BE58 Go spec page don't mention Tailscale. The Cudy TR3000 gets it only by replacing the stock firmware with OpenWrt. For a SIM-slot buyer, the Mudi 7 at $419.99 is the only GL.iNet cellular router on the US store with Tailscale. The $139.99 Mudi V2 doesn't have it.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Mudi 7 (GL-E5800)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate Plus (GL-A1300)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "GL.iNet Tailscale minimum firmware and feature versions",
+   "value": "Tailscale since v4.2 (beta). 'Run Exit Node' and 'IP Masquerading' since v4.9. No version given for Custom Exit Nodes. Subnet routes take effect only after approval in the Tailscale Admin Console.",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Page dated November 30, 2026. Quotes: 'This feature is currently in beta, and may have some bugs.' 'This feature was introduced in firmware v4.9.' (Run Exit Node, IP Masquerading)"
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet Tailscale supported travel models",
+   "value": "Supported: GL-MT3000 Beryl AX, GL-AXT1800 Slate AX, GL-A1300 Slate Plus, GL-MT3600BE Beryl 7, GL-BE3600 Slate 7, GL-E5800 Mudi 7, plus GL-BE10000 and GL-MG1300, which aren't sold in the US",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Maker's 'Supported Models' list. Under the cluster's FCC rule, the Slate 7 Pro and Mango 2 stay off the page."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet models without Tailscale (exclusion)",
+   "value": "Unsupported: GL-SFT1200 Opal, GL-MT300N-V2 Mango, GL-E750/E750V2 Mudi (V2), GL-MT1300 Beryl, GL-AR750S Slate, GL-AR300M Shadow and others. Reason given: 'insufficient memory'",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "The doc gives one reason for every unsupported model, not one per model."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "US store price for a GL.iNet LTE router without Tailscale",
+   "value": "$139.99 (variants $139.99–$169.99), in stock",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers",
+   "source_title": "GL.iNet US travel routers collection",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai proxy. Product URL is https://www.gl-inet.com/en-us/products/gl-e750. It appears on the docs' unsupported list, so it's the 'does this one have it' row for SIM buyers. The Mudi 7 is $419.99 on the same page."
+  },
+  {
+   "product": "general",
+   "label": "Conflict exclusion",
+   "value": "GL.iNet advises against running Tailscale at the same time as OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier or AstroWarp, because they can cause routing conflicts",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Also warns that running an exit node can drop internet if the router's DNS server is a private IP; the doc suggests a public DNS such as 8.8.8.8."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "Newest stable firmware",
+   "value": "4.5.25 (2026-12-03), below v4.9, so no Run Exit Node or IP Masquerading",
+   "source": "https://dl.gl-inet.com/router/a1300/stable",
+   "source_title": "GL.iNet download center, GL-A1300 stable",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The full stable list runs from 4.0.0 to 4.5.25, and nothing is at 4.9 or above."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Newest stable firmware",
+   "value": "4.8.5 (2026-11-25), below v4.9, so no Run Exit Node or IP Masquerading",
+   "source": "https://dl.gl-inet.com/router/axt1800/stable",
+   "source_title": "GL.iNet download center, GL-AXT1800 stable",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. 4.8.5 is also the security minimum in GL.iNet's 2026-11-20 notice."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Newest stable firmware",
+   "value": "4.11.4 (2026-12-10), past v4.9",
+   "source": "https://dl.gl-inet.com/router/mt3000/stable",
+   "source_title": "GL.iNet download center, GL-MT3000 stable",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. Security minimum is 4.11.2."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Newest stable firmware",
+   "value": "4.9.2 (2026-11-25), past v4.9",
+   "source": "https://dl.gl-inet.com/router/mt3600be/stable",
+   "source_title": "GL.iNet download center, GL-MT3600BE stable",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. 4.9.0 came out on 2026-07-07. The newest stable build is also the security minimum."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Newest stable firmware",
+   "value": "4.10.3 (2026-11-25), past v4.9",
+   "source": "https://dl.gl-inet.com/router/be3600/stable",
+   "source_title": "GL.iNet download center, GL-BE3600 stable",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Newest stable firmware",
+   "value": "4.10.4 (2026-11-25), past v4.9",
+   "source": "https://dl.gl-inet.com/router/e5800/stable",
+   "source_title": "GL.iNet download center, GL-E5800 stable",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Tailscale path and hardware-revision exclusion",
+   "value": "Newest stock firmware is 2.5.21 (10-Jul-2026). Its notes list AdGuard DNS, Surfshark VPN and other changes, with no Tailscale. Units made from November 2025 on (SN code 2544 or later) have a new flash chip, F50L1G41LC: 'Upgrading to older versions of OpenWrt intermediate firmware or OpenWrt firmware will prevent booting.'",
+   "source": "https://www.cudy.com/en-us/pages/download-center/tr3000-1-0",
+   "source_title": "Cudy Downloads for TR3000 1.0",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai at offset 100000. The flash-chip text is in the 2.4.22 notes. Cudy says it has released new intermediate firmware and is waiting on new OpenWrt firmware for the new flash. On this page, Tailscale is possible only by replacing stock firmware with OpenWrt."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Firmware notes on VPN",
+   "value": "Newest firmware 1.3.16 Build 20261117 (published 2026-11-20). Release notes mention OpenVPN and WireGuard client fixes and a VPN Kill Switch, but never Tailscale or ZeroTier.",
+   "source": "https://www.tp-link.com/us/support/download/tl-wr3602be/v1",
+   "source_title": "Download for TL-WR3602BE",
+   "read": "2026-12-11",
+   "note": "The notes don't mention it, which isn't proof it's absent. Word the page as 'TP-Link's firmware notes do not list it'."
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "VPN feature list",
+   "value": "Instant Guard. VPN clients: L2TP, OpenVPN, PPTP, WireGuard. VPN servers: IPSec, OpenVPN, PPTP, WireGuard. VPN Fusion. Supports Surfshark and NordVPN. No mention of Tailscale or ZeroTier.",
+   "source": "https://www.asus.com/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/",
+   "source_title": "RT-BE58 Go tech spec",
+   "read": "2026-12-11",
+   "note": "The maker's spec page doesn't list it. ComputingForGeeks (a rank-12 result) says stock Asuswrt has none, and it takes Asuswrt-Merlin plus Entware."
+  }
+ ],
+ "unsourced": [
+  "The firmware version that added 'Custom Exit Nodes', the feature that routes travel traffic through a home exit node. GL.iNet's Tailscale doc gives no version, and I didn't open any other GL.iNet release note that names it.",
+  "A measured Tailscale throughput on any travel router. No named reviewer's figure turned up, so the WireGuard numbers stay as GL.iNet's lab figures, used as a proxy.",
+  "An official ASUS or TP-Link support article that says Tailscale is or isn't supported. I only read spec and firmware pages, which don't mention it.",
+  "Which OpenWrt release supports the new-flash Cudy TR3000, and whether a Tailscale package for it exists in that release's feed. The Cudy page names no OpenWrt version."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.955999000000001
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "angle": "D",
+ "gap": "No cited result ChatGPT got states, in Tailscale's own words, that Tailscale 'currently uses the userspace WireGuard implementation, which has more overhead' than the Linux kernel module, and that relayed (DERP) traffic is 'unavoidably slower'. So GL.iNet's WireGuard lab figures (Beryl 7 1,100 Mbps, Beryl AX 300 Mbps) are an upper limit for Tailscale, not a Tailscale speed.",
+ "standout": 1,
+ "standout_why": "Pages compared: the GL.iNet docs ChatGPT cited (EN tutorial, which redirects to interface_guide/tailscale; JA interface guide; GitHub docs4.x), the GL.iNet travel-routers page and the 2025-09 catalog. Between them they give the supported-model list, the beta label, the 'insufficient memory' reason for unsupported models, VPN-client conflicts and route approval, but no word on Tailscale's userspace data path or on relayed speed. ComputingForGeeks ('Updated Dec 7, 2026') was in ChatGPT's results at rank 12 but not cited. It already says the client 'uses wireguard-go, the userspace implementation', that GL.iNet's WireGuard number 'is the ceiling', and that DERP relays are throttled, citing GL.iNet. A result ChatGPT got therefore carries part of this; what is new is Tailscale's own wording and the peer-relay version requirement.",
+ "decides": "This confirms the pick and does not reorder it. Built-in Tailscale is a GL.iNet stock-firmware feature on firmware v4.2+ (beta), and GL.iNet says some models lack it 'due to insufficient memory'. That rules out the Opal ({price:gl-inet-opal-gl-sft1200}) and the 4G Mudi V2 (GL-E750V2), both listed as unsupported. Because Tailscale runs WireGuard in userspace, the CPU headroom shown by the WireGuard lab figure is what limits Tailscale speed. That backs ranking the Beryl 7 (1,100 Mbps WireGuard, maker figure) above the Slate 7 and Beryl AX (300 Mbps WireGuard, maker figure). The page should still label these as upper limits: one forum user measured about 150 Mbps through a Beryl AX to an exit node, against 800 Mbps from a PC running Tailscale directly. On hotel Wi-Fi where both ends sit behind hard NAT, traffic falls back to DERP relays and is slower on any router.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "GL.iNet Mudi 7 (GL-E5800)",
+  "GL.iNet Opal (GL-SFT1200) — named once as not supported",
+  "GL.iNet Mudi V2 (GL-E750V2) — named once as not supported"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Tailscale's WireGuard data path",
+   "value": "Userspace WireGuard, more overhead than the Linux kernel module",
+   "source": "https://tailscale.com/kb/1086/tailscale-vs-wireguard",
+   "source_title": "WireGuard® vs. Tailscale | Tailscale Docs",
+   "read": "2026-12-11",
+   "note": "Verbatim: 'The most significant performance difference is on Linux. On Linux, WireGuard is available as a kernel module. Tailscale currently uses the userspace WireGuard implementation, which has more overhead.' Also: 'Using WireGuard directly offers better performance than using Tailscale.' GL.iNet routers run OpenWrt-based Linux, so GL.iNet's WireGuard client figures are an upper limit for Tailscale. GL.iNet itself does not say its WireGuard client uses the kernel module; ComputingForGeeks says so."
+  },
+  {
+   "product": "general",
+   "label": "Relayed traffic speed",
+   "value": "Relayed traffic is 'unavoidably slower'",
+   "source": "https://tailscale.com/kb/1086/tailscale-vs-wireguard",
+   "source_title": "WireGuard® vs. Tailscale | Tailscale Docs",
+   "read": "2026-12-11",
+   "note": "Verbatim: 'The most common scenario in which Tailscale users notice bandwidth or latency issues is when Tailscale is relaying network traffic… unavoidably slower.'"
+  },
+  {
+   "product": "general",
+   "label": "When Tailscale must relay (DERP)",
+   "value": "No direct connection if both devices are behind a hard NAT, or if UDP is blocked; DERP is 'generally slower' with 'lower maximum throughput'",
+   "source": "https://tailscale.com/kb/1257/connection-types",
+   "source_title": "Connection types | Tailscale Docs (last validated Jun 1, 2026)",
+   "read": "2026-12-11",
+   "note": "Verbatim: 'Tailscale can't establish a direct connection if both devices are behind a hard NAT.' 'To establish a direct connection, a device must be able to send and receive UDP packets.' 'DERP servers… are generally slower than direct connections and may offer lower maximum throughput.' Check with `tailscale status`: if the output includes 'relay', the connection is relayed. The page does not name hotel Wi-Fi or CGNAT."
+  },
+  {
+   "product": "general",
+   "label": "Peer relays (the faster fallback than DERP)",
+   "value": "Tailscale 1.86 or later needed on both the relay device and the client devices",
+   "source": "https://tailscale.com/kb/1591/peer-relays",
+   "source_title": "Tailscale Peer Relays | Tailscale Docs (last validated Feb 4, 2026)",
+   "read": "2026-12-11",
+   "note": "Relay device: 'Tailscale version 1.86 or later'; clients: 'Tailscale version 1.86 or later'. Relay can be any OS except iOS, Apple TV or Android. 'Peer relays are not intended to replace DERP servers.'"
+  },
+  {
+   "product": "GL.iNet (Beryl 7, Slate 7, Beryl AX, Slate AX, Slate Plus, Mudi 7)",
+   "label": "Built-in Tailscale on stock firmware",
+   "value": "Supported since firmware v4.2, labelled beta",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4 (page date Nov 30, 2026)",
+   "read": "2026-12-11",
+   "note": "The supported list includes GL-MT3600BE (Beryl 7), GL-BE3600 (Slate 7), GL-MT3000 (Beryl AX), GL-AXT1800 (Slate AX), GL-A1300 (Slate Plus) and GL-E5800 (Mudi 7). Also listed: GL-BE10000 Slate 7 Pro and GL-MG1300 Mango 2, which per the cluster rules are not sold in the US. Verbatim: 'This feature is currently in beta, and may have some bugs.'"
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200), Mudi V2 (GL-E750/E750V2), Mango (GL-MT300N-V2), Beryl (GL-MT1300)",
+   "label": "Built-in Tailscale",
+   "value": "Not supported; GL.iNet's stated reason is insufficient memory",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "All four appear under 'Unsupported Models'. Verbatim: 'Some models, although running firmware v4.2 or higher, do not support Tailscale due to insufficient memory.' The page does not tie each model to memory individually. The Mudi V2 is the trap: shoppers may expect GL.iNet's 4G travel router to have it."
+  },
+  {
+   "product": "GL.iNet (all supported models)",
+   "label": "Exit node, route approval and VPN conflicts",
+   "value": "Run Exit Node and IP Masquerading arrived in firmware v4.9; routes work only after approval in the Tailscale Admin Console; not recommended alongside the OpenVPN/WireGuard client, ZeroTier, GoodCloud Site to Site or AstroWarp",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Verbatim: 'Routes take effect only after approval in the Tailscale Admin Console.' 'We recommend disabling key expiry for the exit node to prevent connectivity interruptions.' The LAN/WAN options were renamed Advertise LAN/WAN Subnets in v4.9."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Tailscale through the router to a home exit node (forum user's report, not a reviewer)",
+   "value": "About 150 Mbps up/down, against about 800 Mbps with Tailscale on the PC itself and 950 Mbps with no tunnel",
+   "source": "https://forum.gl-inet.com/t/max-speed-using-beryl-ax-gl-mt3000-with-tailscale/42826",
+   "source_title": "Max speed using Beryl AX (GL-MT3000) with Tailscale - GL.iNet forum",
+   "read": "2026-12-11",
+   "note": "Posted by forum user sraaronrock on May 27, 2024. Setup: 1 Gbps LAN, Tailscale 1.66.4, direct connection (no DERP), speedtest-cli. Firmware at the time, not current. GL.iNet's lab WireGuard figure for this router is 300 Mbps. A single user's measurement: use only as an illustration, labelled as such."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "Bundled Tailscale version (forum user's report)",
+   "value": "1.58.2, as reported in April 2025",
+   "source": "https://forum.gl-inet.com/t/gl-a1300-tailscale-updated-is-required/56770",
+   "source_title": "GL-A1300 tailscale updated is required - GL.iNet forum",
+   "read": "2026-12-11",
+   "note": "User vin321, April 6, 2025. Reply from 'bruce' (no staff badge visible on the page) on April 7, 2025: 'R&D team has this update plan… our firmware testing department has not tested this Tailscale version.' If the bundled version is still below 1.86, peer relays would not run on the router; the current bundled version was not confirmed."
+  }
+ ],
+ "unsourced": [
+  "Which Tailscale version ships in current GL.iNet firmware (MT3000 4.11.x, MT3600BE 4.9.2+, BE3600 4.10.3+, E5800 4.10.4+). The GL.iNet docs page does not state it; the only figures are 2024-25 forum posts (1.58.2).",
+  "A named reviewer's measured Tailscale throughput on any travel router. RTINGS, Dong Knows and ComputingForGeeks do not publish one; only GL.iNet forum users do.",
+  "A GL.iNet statement that its WireGuard lab figures use the kernel WireGuard module. Only ComputingForGeeks says so.",
+  "A TP-Link or ASUS support page saying whether Roam 6/Roam 7 or the RT-AX57 Go have Tailscale. Searches of tp-link.com and asus.com found no mention either way; ComputingForGeeks says no stock Tailscale on TP-Link or ASUS (Asuswrt-Merlin + Entware only).",
+  "Cudy's statement that the TR3000 needs OpenWrt for Tailscale. A search summary attributed this to Cudy's OpenWrt download FAQ, but the page I opened (pl-pl, page=19) had no Tailscale comment."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 20,
+  "cost_usd_list": 1.8932893000000002
+ }
+}

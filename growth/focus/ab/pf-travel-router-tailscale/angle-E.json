@@ -1,0 +1,129 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states a measured Tailscale speed for any of these routers. The only measurements are forum reports: Tailscale through a Beryl AX topped out at about 150 Mbps, half GL.iNet's 300 Mbps WireGuard rating, and on firmware 4.8.1 the Slate 7 used as an exit node fell to 1-2 Mbps upload, a fault GL.iNet staff reproduced.",
+ "standout": 2,
+ "standout_why": "I opened three of the five cited pages. The GitHub tailscale.md lists supported models, firmware v4.2+, the beta label and VPN-conflict caveats, but gives no speed. The docs.gl-inet.com tutorial URL is only a redirect to that same guide. The gl-inet.com travel-routers page gives only maker 'max' WireGuard/OpenVPN figures and does not mention Tailscale. I did not open the Japanese doc (cited) or the 2025-09 catalog PDF (cited). Among uncited top results, RTINGS keeps its VPN results behind a paywall, and the Tailscale blog repeats the 300 Mbps maker rating. None of these pages has a measured Tailscale figure or the Slate 7 exit-node fault. The figures I found come from named forum users and GL.iNet staff, not from a lab, so this is new and useful but too weak to decide the pick alone.",
+ "decides": "This confirms that no reviewer or lab has measured Tailscale on any candidate, so the ranking must keep GL.iNet's WireGuard figures labelled as maker ceilings, not Tailscale speed. The Beryl AX forum result (about 150 vs 300 Mbps) shows real Tailscale speed can land well below the rating. Slate 7 needs a firmware caveat: the 4.8.1 exit-node fault, and a 4.10.0 Network Acceleration fault that forced Tailscale onto relays, which staff say 4.10.1 improves. Its 4.10.3 security minimum is past both versions. Beryl 7 keeps the top spot on its 1,100 Mbps WireGuard rating, but it has no Tailscale measurement at all, and one open report on 4.9.0 says Tailscale drops off the tailnet every few days. The page should say plainly that no tested Tailscale figure exists for the Beryl 7.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "GL.iNet Mudi 7 (GL-E5800)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Tailscale throughput through the router to an exit node (forum user measurement)",
+   "value": "at most 150 Mbps up/down, vs about 800 Mbps from the same PC to the same exit node without the Beryl AX in the path",
+   "source": "https://forum.gl-inet.com/t/max-speed-using-beryl-ax-gl-mt3000-with-tailscale/42826",
+   "source_title": "Max speed using Beryl AX (GL-MT3000) with Tailscale",
+   "read": "2026-12-11",
+   "note": "Posted by forum user sraaronrock on 2024-05-27. Not a reviewer or lab, and not GL.iNet staff. Setup: Tailscale 1.66.4 on all devices, CHUWI LarkBox X exit node, speedtest-cli, direct connection with no DERP relay, firmware not stated. The 950 Mbps no-tunnel baseline is not a Tailscale figure. Result is about half GL.iNet's 300 Mbps WireGuard 'max' rating."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Tailscale exit-node throughput, firmware 4.8.1 (forum user measurement)",
+   "value": "Slate 7: about 150 Mbps down / 1-2 Mbps up; Beryl AX in the same setup: about 150 down / 50 up",
+   "source": "https://forum.gl-inet.com/t/extremely-slow-speed-on-slate-7/65627.md",
+   "source_title": "Extremely Slow Speed on Slate 7",
+   "read": "2026-12-11",
+   "note": "Posted by forum user @Scalabis on 2025-11-19. Firmware 4.8.1, both routers wired to WAN with Wi-Fi off, tested from a phone on 5G. Both routers did about 930/420 Mbps with no tunnel. GL.iNet staff (@will.qiu) reproduced the fault, and on 2025-12-23 named a TSO offload cause and gave an ethtool workaround. User @vsuperkei confirmed 'ethtool -K eth0 tso off' fixed it on 2026-01-12. The thread does not name an official firmware fix."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Tailscale exit-node throughput after the temporary fix (forum user) and GL.iNet staff's own test",
+   "value": "User: about 13 Mbps down / 13 Mbps up on the Slate 7 vs 120 down / 60 up on a Beryl in the same setup. Staff: 'up to 170 Mbps DL / 100 Mbps UL'.",
+   "source": "https://forum.gl-inet.com/t/extremely-slow-speed-on-slate-7/65627.md?page=2",
+   "source_title": "Extremely Slow Speed on Slate 7 (page 2)",
+   "read": "2026-12-11",
+   "note": "The user figure is from @Scalabis on 2025-12-31, with a confirmed direct (non-DERP) connection. The 170/100 Mbps figure is GL.iNet staff (@will.qiu) on 2026-01-04, so it is a maker test, not an independent one. The thread closed 2026-04-13 with @Scalabis still unresolved."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Firmware 4.10.0 Network Acceleration breaks WireGuard forwarding and forces Tailscale onto DERP relays",
+   "value": "With acceleration off: about 250 Mbps down / 86 Mbps up on the VPN path. Staff: 'v4.10.1 includes an improvement for the Network Acceleration + VPN issue'.",
+   "source": "https://forum.gl-inet.com/t/network-acceleration-on-gl-be3600-slate-7-breaks-wireguard-client-forwarding-and-tailscale-direct-connections-forces-derp/71411.md",
+   "source_title": "Network Acceleration on GL-BE3600 (Slate 7) breaks WireGuard client forwarding and Tailscale direct connections (forces DERP)",
+   "read": "2026-12-11",
+   "note": "Posted by forum user @felipe710 on 2026-09-19. Staff (@charles2) said they reproduced it on the BE3600 and BE9300. The poster has not confirmed the 4.10.1 fix in the thread. The cluster's BE3600 security minimum (4.10.3) is later than 4.10.1."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Tailscale stability on firmware 4.9.0 (forum report, no speed figure)",
+   "value": "Tailscale stops connecting to the tailnet 'every few days' while the router stays up. Bundled Tailscale is 1.92.5. No fixing firmware named.",
+   "source": "https://forum.gl-inet.com/t/beryl-7-gl-mt3600be-tailscale-hangs-every-few-days-on-4-9-0-tailscale-1-92-5/72304",
+   "source_title": "Beryl 7 (GL-MT3600BE) Tailscale hangs every few days on 4.9.0 / Tailscale 1.92.5",
+   "read": "2026-12-11",
+   "note": "Posted by forum user uptospeed on 2026-10-24, follow-up 2026-11-06 (memory at 90.9%). Staff (charles2) asked for diagnostics on 2026-11-03 and 2026-11-09. No cause or fix is stated. This is one user's report, not a measurement."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Power draw and wired throughput (ServeTheHome)",
+   "value": "2.6 W idle with no clients; 3.3 W with one 2.5GbE port linked; about 2 Gbps bidirectional WAN-LAN (1 Gbps each way)",
+   "source": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/3/",
+   "source_title": "GL.iNet Beryl AX (GL-MT3000) Travel Router Review (page 3), ServeTheHome",
+   "read": "2026-12-11",
+   "note": "Rohit Kumar, ServeTheHome, published 2026-01-09. Wired throughput measured with Keysight CyPerf. No WireGuard, VPN or Tailscale throughput was measured."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Power draw and wired throughput (ServeTheHome)",
+   "value": "7.5-9 W depending on workload, including 2.5 Gbps of wired traffic; about 4.4 Gbps L2/L3 and 4.2 Gbps L4/7 simple HTTP; about 200K packets per second",
+   "source": "https://www.servethehome.com/gl-inet-gl-be3600-slate-7-mini-wifi-7-router-openwrt-review/3/",
+   "source_title": "GL.iNet GL-BE3600 Slate 7 Mini WiFi 7 Router Review (page 3), ServeTheHome",
+   "read": "2026-12-11",
+   "note": "Rohit Kumar, ServeTheHome, published 2025-10-21. Tested with VPN features off. No idle power figure, and no VPN or Tailscale throughput."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wi-Fi 6 iperf3 throughput and power draw (CNX Software)",
+   "value": "iperf3 download 911 Mbps (repeat run; first run 342 Mbps), upload 732 Mbps; power 3.5 W idle, 8.0 W under Wi-Fi 6 iperf3",
+   "source": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/",
+   "source_title": "GL.iNet Beryl AX review with OpenWrt – WiFi 6 performance, repeater, NAS, and 4G hotspot modes",
+   "read": "2026-12-11",
+   "note": "Jean-Luc Aufranc, CNX Software, 2023-01-29. 60 s iperf3 runs from a laptop. Firmware predates Tailscale support (v4.2+). No VPN throughput measured."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Internet speed test on 10 Gbps fiber (Dong Knows Tech)",
+   "value": "around 2 Gbps download and upload; 'over 2Gbps' wired at close range",
+   "source": "https://dongknows.com/gl-inet-gl-be3600-slate-7-review/",
+   "source_title": "GL.iNet GL-BE3600 Slate 7 review, Dong Knows Tech",
+   "read": "2026-12-11",
+   "note": "Published 2025-11-13, updated 2025-12-17, firmware 4.8.1 at review. Read through the r.jina.ai proxy. Wi-Fi charts are images with no readable Mbps. No VPN or Tailscale figure."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "RTINGS: Tailscale noted as pre-installed; VPN results paywalled",
+   "value": "VPN Client and VPN Server results 'Locked'; Test Bench 0.10 update 2026-09-11",
+   "source": "https://www.rtings.com/router/reviews/gl-inet/beryl-ax-gl-mt3000",
+   "source_title": "GL.iNet Beryl AX (GL-MT3000) Router Review - RTINGS.com",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai proxy. The review says the router ships with Tailscale, ZeroTier, OpenVPN and WireGuard pre-installed. Every numeric result is locked. The RTINGS Slate 7 page and the Beryl AX vs Slate 7 compare page returned only navigation through WebFetch, and the proxy timed out on the Slate 7."
+  },
+  {
+   "product": "general",
+   "label": "Tailscale's own article on the Beryl AX",
+   "value": "No measured figure; repeats GL.iNet's 300 Mbps WireGuard maximum and says the integration is GL.iNet's (beta), not built or maintained by Tailscale",
+   "source": "https://tailscale.com/blog/tailscale-glinet-travel-router-mt3000-beryl-ax",
+   "source_title": "Tailscale blog: GL.iNet travel router (MT3000 Beryl AX)",
+   "read": "2026-12-11",
+   "note": "Kevin Purdy, 2025-09-22."
+  }
+ ],
+ "unsourced": [
+  "A reviewer- or lab-measured Tailscale throughput for any candidate. I looked at RTINGS (VPN results locked), ServeTheHome (Beryl AX and Slate 7: VPN not tested), CNX Software (Beryl AX: VPN not tested), Dong Knows Tech (Slate 7: VPN not tested) and the Tailscale blog (maker figure only). Searches found no Notebookcheck, CNX or Dong Knows review of the Beryl 7.",
+  "A reviewer-measured WireGuard throughput for the Beryl 7, Slate 7, Slate AX, Slate Plus or Mudi 7. TechRadar's Slate 7 review (Mark Pickavance, 2026-02-25) came back truncated with no VPN numbers. A search snippet credited it with about 540 Mbps WireGuard, but I could not see that on the page, so I left it out. NAS Compares repeats the maker's 1,100 Mbps for the Beryl 7.",
+  "Any Tailscale measurement or forum speed figure for the Beryl 7, Slate AX, Slate Plus or Mudi 7.",
+  "An official GL.iNet release note confirming a firmware fix for the Slate 7 TSO exit-node fault or the Beryl 7 4.9.0 Tailscale hang. Searches turned up only forum threads.",
+  "Cited rival pages I did not open: the Japanese Tailscale doc and the 2025-09-09 product catalog PDF. Uncited top results I did not open: ComputingForGeeks 'Best Travel Router with Tailscale' (2026-10-30) and WhichRouter."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.8605666
+ }
+}
