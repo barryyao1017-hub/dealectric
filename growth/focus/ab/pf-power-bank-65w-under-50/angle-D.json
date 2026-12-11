@@ -1,0 +1,109 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got explains why a '65W' bank can deliver only 60 W. The 65 W is 20 V × 3.25 A, and the extra 0.25 A over 3 A needs an e-marked 5 A cable. A plain 3 A/60 W cable therefore caps the laptop at 20 V × 3 A = 60 W. On the pick, the INIU Cougar P62-E1, the second USB-C port has no 20 V profile at all (5/9/12 V at 3 A, 36 W max), so the laptop has to go in USB-C1.",
+ "standout": 2,
+ "standout_why": "I compared five pages. Macworld's INIU P62-E1 review (cited) gives '65W USB-C, another USB-C at 35W' and the 45 W + 20 W split, but no voltages, no cable rating and no cable requirement. Macworld's best laptop power banks list (cited) gives per-bank watts only, plus a cable mention for the Anker Prime; that comes from the first 100,000 of about 117,000 characters, and the rest was not read. powerbankprices.net (cited) says the CUKTECH 15 SE ships with a 240 W cable but gives no per-port voltages and no 3 A rule. WiseBuyAI (cited) gives a 63 W MacBook Air measurement for the Baseus but no cable or voltage detail. Our own 20000mAh-under-$50 page gives the INIU split but not the reason for it, and no cable rule. ChatGPT's answer says 'use a 100W-rated cable' without the reason; none of the results it got states it. This is new to the results and useful, but it does not on its own change which bank wins.",
+ "decides": "It confirms the INIU Cougar P62-E1 ($42.29, US/Black, iniushop.com, 2026-12-09) as the pick, with two conditions the page should state. First, the laptop goes in USB-C1, through the included 100 W GoCord (about 12 cm) or another 100 W/5 A cable. Second, USB-C2 tops out at 12 V, and putting a phone on it drops the laptop port to 45 W. The AOHi Black Warrior 10K has 20 V/3.25 A on both USB-C ports and ships a 240 W cable, so either port works for a laptop. But it stores only 37 Wh and is $59.99 before any code. The Baseus Adaman 65W 20000mAh drops out: its included cable is rated 60 W, so it can't pass 3.25 A, and baseus.com shows $79.99 with both colours unavailable.",
+ "candidates": [
+  "INIU Cougar P62-E1 20000mAh 65W",
+  "CUKTECH 15 SE 20000mAh 65W",
+  "AOHi The BLACK WARRIOR 10,000mAh 65W",
+  "Baseus Adaman Power Bank 65W 20000mAh"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Cable current rule: over 3 A needs an e-marked 5 A cable",
+   "value": "If the output current is above 3 A, 'a 5A wire with an E-Mark chip will be required'. Cables at or below 3 A need no e-marker, and 'many USB-PD charging cables sold individually in the market do not reach more than 60W'.",
+   "source": "https://satechi.com/blogs/news/identifying-usb-c-e-mark-cables",
+   "source_title": "Identifying USB-C E-Mark Cables (Satechi blog, 2024-07-12)",
+   "read": "2026-12-09",
+   "note": "This is a cable maker's own wording; I could not fetch the USB Type-C spec itself. Arithmetic: 65 W = 20 V × 3.25 A, which is over 3 A. On a 3 A cable the most a 20 V laptop gets is 20 V × 3 A = 60 W."
+  },
+  {
+   "product": "INIU Cougar P62-E1",
+   "label": "USB-C1 output profiles",
+   "value": "5 V/3 A, 9 V/3 A, 12 V/3 A, 15 V/3 A, 20 V/3.25 A; 65 W max",
+   "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+   "source_title": "INIU Cougar Smallest Power Bank 20000mAh 65W (Tech Specs table)",
+   "read": "2026-12-09",
+   "note": "Read through the r.jina.ai proxy (first 100,000 of about 106,000 characters). The full 65 W needs 3.25 A, so it needs a 5 A cable."
+  },
+  {
+   "product": "INIU Cougar P62-E1",
+   "label": "USB-C2 output profiles",
+   "value": "5 V/3 A, 9 V/3 A, 12 V/3 A; 36 W max; no 20 V or 15 V profile",
+   "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+   "source_title": "INIU Cougar Smallest Power Bank 20000mAh 65W (Tech Specs table)",
+   "read": "2026-12-09",
+   "note": "Macworld's review calls this port 35 W. A laptop that negotiates 20 V cannot get its full profile from this port, so it is a phone port."
+  },
+  {
+   "product": "INIU Cougar P62-E1",
+   "label": "Split with two devices",
+   "value": "USB-C1 + USB-C2: 45 W + 20 W; USB-C1 + USB-A: 45 W + 18 W; USB-C2 + USB-A: 15 W; all three: 45 W + 15 W (the spec table caps all three at 60 W)",
+   "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+   "source_title": "INIU Cougar Smallest Power Bank 20000mAh 65W (Power Distribution section)",
+   "read": "2026-12-09",
+   "note": "Macworld's review gives the same 45 W + 20 W figure. Plugging a phone into the second port takes the laptop from 65 W to 45 W."
+  },
+  {
+   "product": "INIU Cougar P62-E1",
+   "label": "Included cable",
+   "value": "100W Detachable USB-C GoCord Cable, about 12 cm (0.4 ft)",
+   "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+   "source_title": "INIU Cougar Smallest Power Bank 20000mAh 65W (Tech Specs table)",
+   "read": "2026-12-09",
+   "note": "A 100 W rating means 5 A at 20 V, enough for the 3.25 A profile. INIU does not state the amps or an e-marker."
+  },
+  {
+   "product": "INIU Cougar P62-E1",
+   "label": "Maker store price, US variants",
+   "value": "US / Black $42.29 (compare-at $46.99), available; US / Metallic Silver, Coffee and Black $49.99 each (compare-at $50.99), available",
+   "source": "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w",
+   "source_title": "INIU Cougar Smallest Power Bank 20000mAh 65W",
+   "read": "2026-12-09",
+   "note": "Read from the Shopify product JSON with storecheck.py. The UK & EU variants are unavailable. The maker also states input up to 45 W (20 V/2.25 A) and PD 3.0, PPS, QC, AFC and FCP."
+  },
+  {
+   "product": "AOHi The BLACK WARRIOR 10,000mAh 65W",
+   "label": "Per-port profiles and cable",
+   "value": "USB-C1 and USB-C2 each: 5/9/12/15 V at 3 A, 20 V at 3.25 A, PPS 5-21 V 3 A, 65 W max, input and output; ships with a 3.3 ft 240 W USB-C cable; battery rated 37 Wh",
+   "source": "https://www.iaohi.com/products/aohi-the-black-warrior-10-000mah-65w-pd3-0-led-display-power-bank-with-240w-c-c-cable",
+   "source_title": "AOHi The BLACK WARRIOR 10,000mAh 65W PD3.0 LED Display Power Bank with 240W C-C Cable",
+   "read": "2026-12-09",
+   "note": "Read through the r.jina.ai proxy because direct storecheck returned 429. The page shows 'Sale price $59.99, Regular price $109.00' with Add to cart. DEALECTRIC20 was not cart-tested. AOHi does not state the split with both ports in use."
+  },
+  {
+   "product": "Baseus Adaman Power Bank 65W 20000mAh",
+   "label": "Type-C profiles, included cable and store status",
+   "value": "Type-C: 20 V/3.25 A, 15 V/3 A, 12 V/3 A, 9 V/3 A, 5 V/3 A, 65 W from one port; the bank is recharged with 'the Included 60W USB C to C Cable'; Blue and Black both $79.99, both unavailable",
+   "source": "https://www.baseus.com/products/adaman-power-bank-65w-20000mah",
+   "source_title": "Baseus Adaman Power Bank 65W 20000mAh",
+   "read": "2026-12-09",
+   "note": "Read from the .js product JSON through the r.jina.ai proxy because direct storecheck returned 429. A 60 W cable cannot carry 3.25 A, so with it the laptop gets at most 60 W. It is over $50 and not in stock on baseus.com."
+  },
+  {
+   "product": "CUKTECH 15 SE 20000mAh 65W",
+   "label": "Included cable",
+   "value": "3.3 ft 240 W-rated cable",
+   "source": "https://powerbankprices.net/blog/best-20000mah-power-bank-2026",
+   "source_title": "Best 20,000mAh Power Banks 2026: 8 Verified Picks (powerbankprices.net)",
+   "read": "2026-12-09",
+   "note": "This is a rival page's statement; I did not reach CUKTECH's own US page. A 240 W cable carries 5 A, so the cable does not cap the 65 W port."
+  }
+ ],
+ "unsourced": [
+  "The USB Type-C Cable and Connector Specification's own sentence that cables over 3 A must be electronically marked. The usb.org R2.0 PDF was over the 10 MB fetch limit and came back empty through the proxy, the TI explainer PDF (ssztbj8) returned no readable text, and the permission to extract it locally was not granted. The Satechi maker blog stands in.",
+  "Whether INIU's 100 W GoCord is e-marked, and its rated amps: INIU gives only '100W'.",
+  "CUKTECH's own US page with per-port voltage profiles for the 15 SE (65 W, PB200). Search found only retailers, Neowin and smartzone.de.",
+  "A laptop maker's statement on whether its laptops charge at all from a port that tops out at 12 V, such as INIU's USB-C2.",
+  "How AOHi splits the Black Warrior 10K's output with both USB-C ports in use: the maker page lists only 65 W max per port."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 2.0364602
+ }
+}

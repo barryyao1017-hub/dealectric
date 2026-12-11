@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got names a car that takes the full 80 A from the carmaker's own page. Lucid says the Air charges at up to 19.2 kW AC. Lucid says the Gravity can charge at 80 A through a native NACS port, using either a NACS charger or a J1772-to-NACS adapter rated up to 80 A. Cadillac lists 19.2 kW Level 2 charging for the Escalade IQ, which has a J3400 (NACS) port. A J1772-only 80 A charger therefore reaches full speed on these NACS cars only through an adapter rated for 80 A.",
+ "standout": 2,
+ "standout_why": "I compared plugandrange.com/home-chargers/best-80-amp (cited) and plugandpylon.com/level-2-chargers/best-80-amp-ev-charger (cited). Both say the car's onboard charger sets the limit and most EVs stop at 48 A or 11.5 kW. Both refer to a 'short list' of trucks and large SUVs that can take more, but neither page names one, except plugandrange's mention of the 2022-23 F-150 Lightning Extended Range, which is no longer built. Neither page covers NACS-port cars that take 80 A, or the 80 A adapter rating those cars need with a J1772 charger. The Grizzl-E Ultimate page (cited) offers a NACS cable but does not give a current rating for the NACS version. Since the car's limit is already stated, the new part is the named cars and the adapter requirement, not the mechanism itself.",
+ "decides": "This confirms the page's line: 80 A only pays off for a short list of cars the carmakers name. Lucid Air (J1772) and Lucid Gravity and Escalade IQ (NACS) are confirmed. The Silverado EV is not confirmed from a carmaker page. It also decides the connector advice. For a Gravity or an Escalade IQ, the Autel MaxiCharger 80A (J1772 only, per our record) needs a J1772-to-NACS adapter rated for 80 A. Our Lectron UL 2252 80 A adapter is $45.99 at the store, but Lucid only says 'Lucid-approved' and does not name Lectron. A charger with a native NACS cable avoids the adapter, which may favour Grizzl-E's NACS version for those owners, but Grizzl-E publishes no current rating for its NACS build. It does not change the order between Grizzl-E and Autel for J1772 cars like the Lucid Air.",
+ "candidates": [
+  "Grizzl-E Ultimate 80A",
+  "Autel MaxiCharger 80A 19.2kW",
+  "FLO Home X8",
+  "Enphase IQ EV Charger 2 (80A)",
+  "Lectron J1772 to Tesla (NACS) Adapter 80A UL 2252"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What sets the AC charging speed (rival wording, for comparison)",
+   "value": "The car's onboard charger. Mainstream EVs top out around 11 kW (48 A).",
+   "source": "https://plugandrange.com/home-chargers/best-80-amp",
+   "source_title": "Best 80-Amp EV Chargers (2026): One Real Option, and the Honest Verdict | Plug & Range",
+   "read": "2026-12-08",
+   "note": "Quote: 'The charger does not set the AC charging speed; the vehicle's onboard charger does.' The page names no 80 A-capable car currently sold. The only one it names is the F-150 Lightning Extended Range (2022-2023)."
+  },
+  {
+   "product": "Lucid Air",
+   "label": "Maximum AC charging power and charge port",
+   "value": "19.2 kW AC; J1772 port for Level 1 and Level 2 (combined J1772-CCS1 port)",
+   "source": "https://lucidmotors.com/en-ca/knowledge/charging-your-lucid-air",
+   "source_title": "Charging your Lucid Air | Lucid Motors",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai. Quote: 'Sur la Lucid Air, la recharge en CA se fait à un maximum de 19,2 kW' (AC charging maxes out at 19.2 kW). This is the Canadian page. It gives no split by trim or model year."
+  },
+  {
+   "product": "Lucid Gravity",
+   "label": "Maximum AC current, port, and adapter rating",
+   "value": "80 A / 19.2 kW; native NACS port; J1772-to-NACS adapter rated 'up to 80A' (AC only)",
+   "source": "https://lucidmotors.com/knowledge/vehicles/gravity/lucid-gravity-in-depth/charging-your-lucid-gravity",
+   "source_title": "Charging your Lucid Gravity | Lucid Motors",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai. Quotes: 'Lucid Gravity can charge at up to 19.2 kW', 'Your vehicle is capable of charging at 80 amperes', 'native North American Charging System (NACS) charge port'. The adapter is 'rated exclusively for 120/240 V AC and up to 80A'. Lucid's home-charging page says a J1772 cable works through a 'Lucid-approved AC adapter'."
+  },
+  {
+   "product": "Lucid Air / Gravity",
+   "label": "Charger Lucid recommends for each car",
+   "value": "Air: J1772 Connected Home Charging Station. Gravity: NACS Connected Home Charging Station (80 A / 19.2 kW).",
+   "source": "https://lucidmotors.com/knowledge/ownership/charging/home-charging",
+   "source_title": "Home Charging | Lucid Motors",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai. The page does not state a breaker size."
+  },
+  {
+   "product": "Cadillac Escalade IQ",
+   "label": "Level 2 rate and charge port",
+   "value": "19.2 kW Level 2; J3400 (NACS) port",
+   "source": "https://www.cadillac.com/electric/escalade-iq/specs",
+   "source_title": "Cadillac Escalade IQ Specs",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai. Quote: 'CHARGE UP TO 36 MILES in about an hour(13) with 19.2 kW' and 'a J3400 North American Charging System (NACS) port'. The page has no split by trim, and the footnote text was not captured."
+  },
+  {
+   "product": "Cadillac Escalade IQ",
+   "label": "Onboard charger by trim",
+   "value": "2026 Luxury and Sport: 11.5 kW. 2026 Premium Luxury and Premium Sport: 19.2 kW. 2027 (all IQ and IQL): 19.2 kW standard.",
+   "source": "https://gmauthority.com/blog/2026/10/2027-cadillac-escalade-iq-gets-upgraded-home-charging-equipment/",
+   "source_title": "2027 Cadillac Escalade IQ Gets Upgraded Home Charging Equipment | GM Authority",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai (403 when fetched directly). This is GM Authority's report, not a Cadillac statement. Used cars from 2026 need the Premium trims to take 80 A."
+  },
+  {
+   "product": "Lectron J1772 to Tesla (NACS) Adapter 80A UL 2252",
+   "label": "Rating, listing, price",
+   "value": "80 A at 240 V AC, UL 2252, $45.99 (was $59.99), ships in 1-2 working days",
+   "source": "https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp",
+   "source_title": "Lectron J1772 to Tesla (NACS) EV Adapter | 240V | 80 Amp | UL 2252 Certified",
+   "read": "2026-12-08",
+   "note": "Read with storecheck search. The listing names Lucid Gravity (2025) among compatible NACS cars and does not name the Escalade IQ. Lucid's page says 'Lucid-approved' adapter and does not name Lectron. A cheaper Lectron 80 A version ($36.99) is listed under UL 2251 only, so it does not meet the UL 2252 rule."
+  },
+  {
+   "product": "Grizzl-E Ultimate 80A",
+   "label": "Connector and certification as listed",
+   "value": "J1772 or NACS option; 'UL E510712, Energy Star'; $599.99; no current rating given for the NACS version",
+   "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate",
+   "source_title": "Grizzl-E Ultimate 80A | United Chargers",
+   "read": "2026-12-08",
+   "note": "The spec block lists the connector as Type 1 (SAE J1772) even though NACS is offered as an option."
+  }
+ ],
+ "unsourced": [
+  "Chevrolet Silverado EV onboard charger by trim (11.5 kW standard, 19.2 kW option K2O). chevrolet.com returned 403. The proxied charging and overview pages give no onboard kW, and /trucks/silverado/ev/specs is a 404. The Washington DES vehicle spec page (id=3013) loops on redirects, and the proxy returned only a logo.",
+  "GMC Sierra EV and Hummer EV onboard charger ratings: no maker page opened.",
+  "Ford F-150 Lightning Extended Range 19.2 kW dual onboard charger: not opened on ford.com. No new units are built, so it was left out.",
+  "Current rating of the Grizzl-E Ultimate's NACS cable: not stated on the product page. The installation manual was not opened.",
+  "Whether Lucid or Cadillac approve any third-party J1772-to-NACS adapter (Lectron) for 80 A AC charging: neither carmaker page names one."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.9386532000000003
+ }
+}

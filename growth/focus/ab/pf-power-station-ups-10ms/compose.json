@@ -1,0 +1,172 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "Every page in the results (dengen-lab, juden-spec, denchi-monosashi, the jp.ecoflow.com pages) lists only the makers' own switchover ratings, and dengen-lab and denchi-monosashi say outright that they did not test any units. None of them has a timed switchover. None compares the times against the 11–12 ms an ATX power supply rides through, and none reports that the Apex 300, which BLUETTI advertises at 0 ms, measured 16 ms in 120 V mode. This page has StorageReview's Quarch-analyser times: Elite 300 8 ms, DELTA 3 Plus just over 8 ms, Elite 400 6 ms at about 740 W. It also does the margin arithmetic against Intel's ATX v3 hold-up figures.",
+ "slug": "portable-power-station-ups-10ms-switchover",
+ "must": [
+  "BLUETTI Elite 300 works as a UPS",
+  "StorageReview measured 8 ms"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which portable power station works as a UPS and switches over in 10 ms or less",
+  "h1": "Which portable power station works as a UPS and switches over in 10 ms or less?",
+  "desc": "Portable power stations rated at 10 ms or less in UPS mode, which ones a named lab has timed (8 ms and 6 ms), the load each can carry through an outage, and the 120 V unit that measured 16 ms.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The BLUETTI Elite 300 works as a UPS and switches over in 10 ms or less: StorageReview measured 8 ms, with 3,014 Wh and 2,400 W behind it. The EcoFlow DELTA 3 Plus is the 1,024 Wh portable power station timed just over 8 ms.</p>",
+  "columns": [
+   [
+    "ups_rated",
+    "Maker's switchover rating"
+   ],
+   [
+    "ups_measured",
+    "Timed switchover (StorageReview)"
+   ],
+   [
+    "capacity",
+    "Battery"
+   ],
+   [
+    "ac",
+    "Continuous AC output"
+   ],
+   [
+    "ups_how",
+    "How its UPS works / load limit"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "bluetti-elite-300",
+    "model": "BLUETTI Elite 300",
+    "cells": {
+     "ups_rated": "≤10 ms (BLUETTI spec table)",
+     "ups_measured": "8 ms grid to battery; 8.25 ms back to grid (workstation on a Quarch analyser)",
+     "capacity": "3,014.4 Wh LiFePO4 (2.67 kWh delivered, StorageReview)",
+     "ac": "2,400 W, 4× 120 V + TT-30",
+     "ups_how": "Grid bypass up to 1,800 W at 120 V (BLUETTI spec quoted by StorageReview); pre-order, ships early February 2027"
+    }
+   },
+   {
+    "slug": "ecoflow-delta-3-plus-1024wh",
+    "model": "EcoFlow DELTA 3 Plus",
+    "cells": {
+     "ups_rated": "<10 ms (EcoFlow, from its internal testing)",
+     "ups_measured": "Just over 8 ms (workstation on a Quarch analyser)",
+     "capacity": "1,024 Wh LiFePO4 (910 Wh delivered, StorageReview)",
+     "ac": "1,800 W, 6× 120 V",
+     "ups_how": "Grid bypass, can be switched off in the app; NAS shutdown signal over USB HID via EcoFlow PowerManager + NUT, which EcoFlow says launches later in December"
+    }
+   },
+   {
+    "slug": "bluetti-elite-400",
+    "model": "BLUETTI Elite 400",
+    "cells": {
+     "ups_rated": "15 ms (BLUETTI figure in StorageReview's spec table)",
+     "ups_measured": "6 ms grid to battery at about 740 W; 14.8 ms back to grid",
+     "capacity": "3,840 Wh (3.07 kWh delivered, StorageReview)",
+     "ac": "2,600 W, 4× 120 V 20 A",
+     "ups_how": "Dell workstation under benchmark load was unaffected through two cuts (StorageReview); pre-order, ships early March 2027"
+    }
+   },
+   {
+    "slug": "bluetti-elite-100-v2",
+    "model": "BLUETTI Elite 100 V2",
+    "cells": {
+     "ups_rated": "≤10 ms (BLUETTI spec table); 'within 10 ms' (manual)",
+     "ups_measured": "Maker's figure only",
+     "capacity": "1,024 Wh LiFePO4",
+     "ac": "1,800 W, 2 outlets",
+     "ups_how": "UPS modes set in the BLUETTI app; charging and bypass share 1,800 W (manual V5.1); pre-order, ships late December"
+    }
+   },
+   {
+    "slug": "anker-solix-c1000-gen-2-ankersolix",
+    "model": "Anker SOLIX C1000 Gen 2",
+    "cells": {
+     "ups_rated": "10 ms; 'under 10 ms UPS switchover' (Anker)",
+     "ups_measured": "Maker's figure only",
+     "capacity": "1,024 Wh LiFePO4",
+     "ac": "2,000 W, 120 V",
+     "ups_how": "AC bypass 1,800 W max, so 1,800 W is its UPS ceiling (Anker spec table); Anker says orders ship within 3–7 weeks"
+    }
+   },
+   {
+    "slug": "bluetti-elite-30-v2",
+    "model": "BLUETTI Elite 30 V2",
+    "cells": {
+     "ups_rated": "≤10 ms (BLUETTI)",
+     "ups_measured": "Maker's figure only",
+     "capacity": "288 Wh LiFePO4",
+     "ac": "600 W, 2 outlets",
+     "ups_how": "980 W bypass on grid power but 600 W rated on battery: a load above 600 W drops when the grid fails"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2>\n<p>In UPS mode a power station passes wall power straight to its outlets and switches to its own inverter when the grid drops. The switchover time is the gap in between. It matters for anything that reboots on a blink: desktop PCs, NAS boxes, routers, CPAP machines. You can tell a station really has it from the maker's spec-table figure, and more surely from a named lab that timed the cutover with a mains analyser. StorageReview does that with a Quarch module. Dealectric does not test units. The times below are BLUETTI's, EcoFlow's and Anker's own ratings, or StorageReview's measurements, and each one is labelled with its source.</p>\n<ul>\n<li><strong>Margin against a PC power supply.</strong> Intel's ATX v3 design guide (rev 2.1a) requires 12 ms of output hold-up at full load and more than 11 ms from AC loss to the PWR_OK signal dropping. At full load, 12 − 8 ms measured (Elite 300, DELTA 3 Plus) = 4 ms to spare. 12 − 10 ms (a rating nobody has timed) = 2 ms. 12 − 16 ms (Apex 300 in 120 V mode) = 4 ms short. At lighter loads a supply holds up longer.</li>\n<li><strong>Hours at a 150 W PC or NAS.</strong> Elite 300: 2,670 Wh delivered (StorageReview) ÷ 150 W = 17.8 h. Elite 400: 3,070 ÷ 150 = 20.5 h. DELTA 3 Plus: 910 ÷ 150 = 6.1 h. Elite 100 V2 and C1000 Gen 2 (not measured): 1,024 × 0.85 = 870 Wh ÷ 150 = 5.8 h. Elite 30 V2: 288 × 0.85 = 245 Wh ÷ 150 = 1.6 h.</li>\n<li><strong>Largest load that survives the switchover.</strong> This is the lower of the bypass and inverter ratings. Elite 30 V2: min(980 W, 600 W) = 600 W. C1000 Gen 2: min(1,800 W, 2,000 W) = 1,800 W. Elite 100 V2: wall charging and bypass share 1,800 W, so a recharging battery takes some of that.</li>\n<li><strong>Cost per rated Wh through our link on 2026-12-09.</strong> Elite 300: {after:bluetti-elite-300} ÷ 3,014.4 Wh ≈ $0.41. Elite 100 V2: {after:bluetti-elite-100-v2} ÷ 1,024 Wh ≈ $0.51.</li>\n</ul>\n<table>\n<tr><th>Use</th><th>Fits</th></tr>\n<tr><td>Desktop PC or NAS, longest runtime, timed switchover</td><td>BLUETTI Elite 300 {buy:bluetti-elite-300}</td></tr>\n<tr><td>1 kWh for a PC or NAS, timed switchover, planned NAS shutdown signal</td><td>EcoFlow DELTA 3 Plus {buy:ecoflow-delta-3-plus-1024wh}</td></tr>\n<tr><td>Workstation drawing 700–800 W</td><td>BLUETTI Elite 400 (timed at 6 ms under about 740 W, though rated 15 ms)</td></tr>\n<tr><td>1 kWh at a lower price, maker's rating only</td><td>BLUETTI Elite 100 V2 or Anker SOLIX C1000 Gen 2</td></tr>\n<tr><td>Router, modem or mini PC under 600 W</td><td>BLUETTI Elite 30 V2</td></tr>\n</table>\n<h2>Timed switchovers, and why ratings alone are not enough</h2>\n<p>StorageReview put each station between the wall and a workstation, fed through its Quarch analyser, then cut the incoming power. The Elite 300 switched in 8 ms and returned to grid in 8.25 ms (Dylan Bryan, 2026-08-27). The DELTA 3 Plus took just over 8 ms (Dylan Dougherty, 2025-01-02). The Elite 400 switched in 6 ms with a Dell workstation running a benchmark at about 740 W, and the machine was unaffected (2026-11-02). BLUETTI rates the Elite 400 at 15 ms, so on paper it misses the 10 ms line and qualifies here only on that measurement. StorageReview also timed the EcoFlow RIVER 3 Plus at 9 ms. On 2026-12-09 EcoFlow's US RIVER page did not list it, and an Amazon search turned up only its extra battery, so it has no row.</p>\n<p>Ratings can miss. In StorageReview's 2023 roundup (Kevin OBrien) the Jackery Explorer 2000 Plus timed 8.7 ms. The EcoFlow DELTA 2 took about 38.5 ms against its <30 ms rating, and the Anker SOLIX F2000 about 27.4 ms against 20 ms. Nobody has published a timed test of the Elite 100 V2, Elite 30 V2 or C1000 Gen 2, so their 10 ms is the maker's figure.</p>\n<p>Two popular units are outside the line. Jackery's US page rates the Explorer 1000 v2 at \"under 20 milliseconds\"; the 10 ms Jackery 1000 New V3 is a Japan-market model. BLUETTI's own comparison row gives the AC180 20 ms.</p>\n<p>Read the fine print as well. BLUETTI's Elite 100 V2 manual says the UPS feature is \"not for devices like data servers or workstations that require high-performance UPS\", and StorageReview quotes the same warning from the Elite 300 manual. EcoFlow lists its PowerManager shutdown software as \"Coming soon\" on its US download page. For equipment that cannot take any gap at all, a 0 ms online double-conversion UPS is still the tool.</p>\n<h2>Not recommended</h2>\n<p><strong>BLUETTI Apex 300 for a 120 V PC.</strong> BLUETTI advertises \"0ms or 20ms\" depending on voltage mode and outlet. The 0 ms path is two front outlets in 240 V mode. StorageReview measured 16 ms in 120 V mode with the workstation at about 100 W, and the same 16 ms at about 700 W. That is above the 12 ms ATX v3 hold-up minimum, so a busy PC on its 120 V outlets may drop out.</p>",
+  "sources": [
+   [
+    "Elite 300 timed at 8 ms to battery and 8.25 ms back; 1,800 W bypass; 3,014.4 Wh, 2,400 W; manual warning on servers/workstations (StorageReview, 2026-08-27; read 2026-12-09)",
+    "https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box"
+   ],
+   [
+    "Elite 300 UPS switching time ≤10 ms (BLUETTI US; read 2026-12-09)",
+    "https://www.bluettipower.com/products/elite-300-portable-power-station"
+   ],
+   [
+    "DELTA 3 Plus timed just over 8 ms; 910 Wh delivered (StorageReview, 2025-01-02; read 2026-12-09)",
+    "https://www.storagereview.com/review/ecoflow-delta-3-plus-review"
+   ],
+   [
+    "DELTA 3 Plus UPS <10 ms from EcoFlow internal testing; 1,024 Wh, 1,800 W (EcoFlow US; read 2026-12-09)",
+    "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
+   ],
+   [
+    "DELTA 3 Plus NAS/HID shutdown via PowerManager + NUT, launch later in December (EcoFlow US; read 2026-12-09)",
+    "https://www.ecoflow.com/us/delta-3-series-portable-power-station"
+   ],
+   [
+    "Elite 400 timed at 6 ms at about 740 W, 14.8 ms back; BLUETTI rating 15 ms; 3.07 kWh delivered (StorageReview, 2026-11-02; read 2026-12-09)",
+    "https://www.storagereview.com/review/bluetti-elite-400-review-3840wh-2600w-6ms-ups-switchover-on-wheels"
+   ],
+   [
+    "Apex 300 timed at 16 ms in 120 V mode at about 100 W and 700 W; BLUETTI advertises 0 ms or 20 ms (StorageReview, 2026-11-09; read 2026-12-09)",
+    "https://www.storagereview.com/review/bluetti-apex-300-review-3840w-240v-grid-input-limit-ups"
+   ],
+   [
+    "Roundup: Jackery 2000 Plus 8.7 ms, DELTA 2 about 38.5 ms, Anker F2000 about 27.4 ms (StorageReview, 2023-10-27; read 2026-12-09)",
+    "https://www.storagereview.com/review/portable-power-stations-actually-work-pretty-well-as-a-ups"
+   ],
+   [
+    "RIVER 3 Plus timed at 9 ms (StorageReview, 2025-02-12; read 2026-12-09)",
+    "https://www.storagereview.com/review/ecoflow-river-3-plus-review-compa"
+   ],
+   [
+    "ATX v3 hold-up: 12 ms at full load; more than 11 ms AC loss to PWR_OK (Intel 336521 rev 2.1a; read 2026-12-09)",
+    "https://cdrdv2-public.intel.com/336521/336521_Rev2p1a.pdf"
+   ],
+   [
+    "Elite 100 V2 switches 'within 10 ms'; 1,800 W shared charging + bypass; not for data servers or workstations (BLUETTI manual V5.1; read 2026-12-09)",
+    "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/4bacc59f-3d8b-44be-9627-159956a5b92f.pdf"
+   ],
+   [
+    "Elite 30 V2 ≤10 ms with 980 W bypass; 600 W rated (BLUETTI US; read 2026-12-09)",
+    "https://www.bluettipower.com/products/elite-30-v2-portable-power-station"
+   ],
+   [
+    "C1000 Gen 2 under 10 ms UPS; AC bypass 1,800 W; 2,000 W rated; ships within 3–7 weeks (Anker SOLIX US; read 2026-12-09)",
+    "https://www.ankersolix.com/products/c1000-gen2"
+   ],
+   [
+    "Jackery Explorer 1000 v2 switches 'in under 20 milliseconds' (Jackery US; read 2026-12-09)",
+    "https://www.jackery.com/products/jackery-explorer-1000-v2"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 9,
+  "cost_usd_list": 2.0570322
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that every 420 mm-class printer under $600 is a bed-slinger, meaning the helmet rides on a bed that moves front to back, or how the makers handle a tall, heavy print on that moving bed. Creality rates the Ender-3 V3 Mega's platform at 6 kg and slows the top layers of tall, heavy prints to about 150 mm/s (300 mm/s typical). Anycubic gives neither figure for the Kobra 3 Max V2 and relies on dual Y motors against layer shift.",
+ "standout": 2,
+ "standout_why": "I compared three pages. 3dprinterlab.org/best/for-cosplay (cited) covers bed-slinger depth and splitting helmets, but says nothing on bed load or tall-print speed. desktop3dprinters.us large-under-1000 and large-format (both cited) list the Kobra 3 Max V2 and Ender-3 V3 Mega as 'Bedslinger', but neither page covers wobble on tall prints, bed load limits or power draw. None of the three gives the 6 kg platform rating, the height- and weight-based speed reduction, or a named one-piece helmet print on the Ender-3 V3 Mega.",
+ "decides": "It confirms the plan works rather than changing the pick. A full helmet is far below the Ender-3 V3 Mega's 6 kg platform rating. Phil Macey printed a Mandalorian helmet in one piece in about 36 h with zero issues. The cost of the moving bed is time, because the firmware slows tall layers. The Kobra 3 Max V2 is bigger (420 × 420 × 500 mm) and cheaper at the maker's store today ($459, ships in 24 h). Its maker gives no bed-load or tall-print figure, and I found no named helmet test for it. The page should present it as the largest under $600, on maker figures only, and the Ender-3 V3 Mega (ours) as the 420 mm printer whose maker documents tall, heavy prints and a reviewer printed a helmet in one piece. The Tronxy X5SA Pro is the one CoreXY in budget: its bed moves only in Z, so tall prints don't get thrown around, but it is a DIY kit with a smaller volume.",
+ "candidates": [
+  "Anycubic Kobra 3 Max V2",
+  "Creality Ender-3 V3 Mega",
+  "Elegoo Neptune 4 Max",
+  "Tronxy X5SA Pro",
+  "LONGER LK10 Plus"
+ ],
+ "findings": [
+  {
+   "product": "Creality Ender-3 V3 Mega",
+   "label": "Platform load capacity",
+   "value": "6 kg",
+   "source": "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+   "source_title": "Ender-3 V3 Mega FAQ – Creality Wiki",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai. Quote: 'The standard platform load capacity is 6 kg.'"
+  },
+  {
+   "product": "Creality Ender-3 V3 Mega",
+   "label": "Top-layer speed with height- and weight-based speed reduction on",
+   "value": "about 150 mm/s (typical 300 mm/s, max 500 mm/s, 8,000 mm/s² max acceleration)",
+   "source": "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+   "source_title": "Ender-3 V3 Mega FAQ – Creality Wiki",
+   "read": "2026-12-08",
+   "note": "Quote: 'after enabling height-based speed reduction and weight-based speed reduction, the top layer speed is approximately 150mm/s.' This is the firmware's answer to a tall print on a moving bed: the top of a helmet prints at about half the typical speed."
+  },
+  {
+   "product": "Creality Ender-3 V3 Mega",
+   "label": "Recommended filaments and enclosure note",
+   "value": "PLA, PETG, 95A/90A/85A TPU; ABS and ASA need an enclosure (bed 90 °C)",
+   "source": "https://wiki.creality.com/en/ender-series/ender-3-v3-mega/FAQ",
+   "source_title": "Ender-3 V3 Mega FAQ – Creality Wiki",
+   "read": "2026-12-08",
+   "note": "Open frame, so PLA or PETG are the helmet materials without an add-on enclosure."
+  },
+  {
+   "product": "Creality Ender-3 V3 Mega",
+   "label": "One-piece helmet print (named reviewer)",
+   "value": "Tribal Mandalorian helmet in one piece, about 36 h, 'zero issues'; Daredevil mask about 36 h at 0.24 mm layers",
+   "source": "https://3dwithus.com/?p=40020",
+   "source_title": "3DWithUs – Creality Ender-3 V3 Mega review (Phil Macey, 2026-11-24, updated 2026-11-26)",
+   "read": "2026-12-08",
+   "note": "Hands-on review. 'Bed slinger' is in its cons list but not measured. No wobble or ringing figures."
+  },
+  {
+   "product": "Creality Ender-3 V3 Mega",
+   "label": "Store price and dispatch",
+   "value": "$519.00 (crossed-out $599.00); Estimated Shipping Date Dec 8 - Dec 10; 420 × 420 × 420 mm",
+   "source": "https://store.creality.com/products/ender-3-v3-mega-3d-printer",
+   "source_title": "Ender-3 V3 Mega 3D Printer – Creality Store",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai. No sale end date stated. The store page gives no motion-system, bed-load or bed-power text; those are only in the wiki."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "Store price, dispatch, build volume",
+   "value": "$459.00 (crossed-out $599.00); 'Ships in 24 hours'; 420 × 420 × 500 mm",
+   "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+   "source_title": "Anycubic Kobra 3 Max V2 – Anycubic US",
+   "read": "2026-12-08",
+   "note": "storecheck search returned $459, available. The product page, read via r.jina.ai at offset 100000, shows $459 vs $599. The Combo is $619. The old /products/kobra-3-max page is 'sold out' at $699. ChatGPT's $599 is out of date."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "Motion and bed",
+   "value": "Y axis: dual shaft core + SG15 bearings + dual motor; Z: dual motor, dual screw; bed 800 W AC, max 90 °C; recommended 300 mm/s, max 600 mm/s",
+   "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+   "source_title": "Anycubic Kobra 3 Max V2 – Anycubic US",
+   "read": "2026-12-08",
+   "note": "This is a bed-slinger (the bed moves on the Y axis). The page says the dual Y motors cut step loss and layer misalignment. It states no bed-load rating and no height- or weight-based speed reduction."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "Build plate weight",
+   "value": "970 g (430 × 429 mm spring-steel plate, shared with Kobra 3 Max and V2 Combo)",
+   "source": "https://us.anycubic3d.com/products/magnetic-platform",
+   "source_title": "Spring Steel Magnetic Platform – Anycubic US",
+   "read": "2026-12-08",
+   "note": "From the storecheck search text. This is the steel sheet alone, not the whole moving bed."
+  },
+  {
+   "product": "Elegoo Neptune 4 Max",
+   "label": "Store price, build volume, Y design, bed max",
+   "value": "$359.00 (crossed-out $559.99); 420 × 420 × 480 mm; double Y-axis profile on 3+3 V-wheels; dual Z lead screws; bed max 85 °C; default 250 mm/s, max 500 mm/s",
+   "source": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+   "source_title": "ELEGOO Neptune 4 Max FDM 3D Printer – ELEGOO US",
+   "read": "2026-12-08",
+   "note": "Read via r.jina.ai at offset 100000. The page states in-stock domestic delivery in 3-7 business days. It gives no bed-load, bed-zone or tall-print speed text."
+  },
+  {
+   "product": "Tronxy X5SA Pro",
+   "label": "Motion system and kit status",
+   "value": "CoreXY, full belt drive, dual Z lead screws; 330 × 330 × 400 mm; DIY kit 'quite challenging for novices'; $357.12 (was $496.00); bed ≤100 °C",
+   "source": "https://www.tronxy3d.com/products/new-version-x5sa-pro-lattice-glass-plate",
+   "source_title": "New Version X5SA PRO – Tronxy",
+   "read": "2026-12-08",
+   "note": "On CoreXY the bed moves only in Z, so a tall helmet is never thrown front to back. It is the only CoreXY among these candidates, but it is a kit and smaller than the 420 mm class. Tronxy is a program brand."
+  }
+ ],
+ "unsourced": [
+  "A bed-load rating or tall/heavy-print speed reduction for the Kobra 3 Max V2: the Anycubic US product page states neither. I did not read the V2 manual. The 'K3 Max' manual PDF ChatGPT got returned empty through r.jina.ai.",
+  "A named reviewer's one-piece helmet print or tall-print wobble/ringing measurement for the Kobra 3 Max V2 or Neptune 4 Max: not searched within the call budget.",
+  "Elegoo Neptune 4 Max heated-bed zones and bed power: not in any of the three parts of the us.elegoo.com page I read.",
+  "LONGER LK10 Plus spec page: https://www.longer3d.com/products/lk10-plus returns 404, so its motion system and tall-print guidance are unread (the stored record's $419.99/$399.99 is from another read).",
+  "Ender-3 V3 Mega heated-bed power and the height at which its speed reduction starts: the Creality wiki FAQ does not give either."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.8189543999999995
+ }
+}

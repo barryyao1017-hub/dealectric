@@ -1,0 +1,103 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got says that BougeRV's two 40 L / 42 qt fridges differ in how they can be powered: the CRS 42QT lists a direct solar input ('Solar(12~50V)'), while the 12V 42 Quart (40L) Fridge/Freezer (E Series, SKU A3001-00701) 'can't be used directly with solar panels' and needs a battery or power station between the panel and the fridge.",
+ "standout": 2,
+ "standout_why": "I compared against these pages: bougerv.com fridge-compare (cited), whose table is only an image and carries no solar or cut-off rows; the cited low-wattage-fridge page, where the solar 'no' is buried in FAQ Q5 and ChatGPT did not repeat it; gearspecoutpost.com 12v-fridges-under-300 (cited), which says nothing about solar or cut-off for any model; exploringoffgrid.com best-12v-refrigerators (cited), which says only 'cut-off voltages differ by brand, check the manual' and sends solar through a charge controller; gearranking.com bougerv-crs-42 (cited), which never mentions solar; and power-verdict.com Feelfunn 40QT (cited), which says '3-level' protection with no voltages and no solar. ChatGPT's own CRS table says 'Power supply 12V/24V DC, AC' and leaves out solar. Its second chat treats the two BougeRV 42QT models as the same choice.",
+ "decides": "This confirms the pick for a shopper who runs from the car socket or a power station. Both BougeRV 40 L units run on 12/24 V DC with H/M/L low-voltage protection, factory set to H. For that shopper the 42 Quart (40L), at {after:bougerv-12v-42-quart-40l-portable-fridge-freezer} through our link, stays the value pick in this size. For a shopper who plans to wire a panel straight to the fridge, the pick changes to the CRS 42QT at $249.99 (bougerv.com, 2026-12-09), because the 42 Quart (40L) cannot take solar directly. The Renogy 42QT dual zone, the Feelfunn 40QT and the Alpicool C40 list no solar input on the pages read. The page should say that BougeRV's own CRS comparison table leaves solar out and that BougeRV gives no solar wattage limit.",
+ "candidates": [
+  "BougeRV 12V 42 Quart (40L) Portable Fridge/Freezer (E Series 42QT)",
+  "BougeRV CRS 42QT wheelless",
+  "BougeRV CRS 42QT with wheels",
+  "Renogy 42 Quart (40L) Portable Refrigerator (dual zone)",
+  "Feelfunn 40QT Dual Zone",
+  "Alpicool C40",
+  "EUHOMY Rover W4 37QT"
+ ],
+ "findings": [
+  {
+   "product": "BougeRV 12V 42 Quart (40L) Portable Fridge/Freezer (E Series 42QT, SKU A3001-00701)",
+   "label": "Direct solar input",
+   "value": "None: 'It can't be used directly with solar panels.'",
+   "source": "https://www.bougerv.com/products/low-wattage-fridge",
+   "source_title": "42 Quart Low Wattage Fridge – BougeRV",
+   "read": "2026-12-09",
+   "note": "This is FAQ Q5 on the product page, read through r.jina.ai at offset 100000 because bougerv.com returns 429 to a direct fetch. On the same page: 'Input 12/24 V DC OR 110～240 V AC'; MAX 60 W / ECO 45 W; 42 qt = 40 L = 1.41 cu ft."
+  },
+  {
+   "product": "BougeRV 12V 42 Quart (40L) Portable Fridge/Freezer (E Series 42QT, SKU A3001-00701)",
+   "label": "Store price, Fridge Only variant",
+   "value": "$269.99, available (compare-at $319.99); Fridge+Battery $399.99, unavailable",
+   "source": "https://www.bougerv.com/products/low-wattage-fridge.js",
+   "source_title": "BougeRV 12V 42 Quart (40L) Portable Fridge/Freezer (Shopify product JSON)",
+   "read": "2026-12-09",
+   "note": "Variant id 44563061932248. Our record bougerv-12v-42-quart-40l-portable-fridge-freezer carries a cart-tested $229.50 with BV15; the renderer prints it."
+  },
+  {
+   "product": "BougeRV 12V 42 Quart (40L) Portable Fridge/Freezer (E Series 42QT, SKU A3001-00701)",
+   "label": "Battery protection (low-voltage cut-out / restart, 12 V)",
+   "value": "Three levels, factory set to H; H 11.3 V / 12.5 V, M 10.1 V / 11.4 V, L 9.6 V / 10.9 V. Restarts 2 minutes after the cut-in voltage is reached.",
+   "source": "https://cdn.shopify.com/s/files/1/2672/9544/files/A3001-00701-User-Manual.pdf?v=1658713296",
+   "source_title": "BougeRV 53/42/31 Quart portable car refrigerator user manual (A3001-00701)",
+   "read": "2026-12-09",
+   "note": "The manual says 'The higher the setting the higher the cut-off voltage will be' and '(Factory setting is H)'. The voltage table came through the proxy as scrambled text in this order: 11.3 10.1 9.6 12.5 11.4 10.9. The pairing into cut-out/cut-in per level is my inference. The 24 V figures read as H 24.6/26.0, M 22.3/23.7, L 21.3/22.7 V. Error E1 = 'Input voltage too low'."
+  },
+  {
+   "product": "BougeRV CRS 42QT (wheelless and with wheels)",
+   "label": "Direct solar input",
+   "value": "Rated Voltage 'DC12V/24V,AC100~240V(using the adapter),Solar(12~50V)'; no solar wattage or current limit stated",
+   "source": "https://www.bougerv.com/products/12-volt-camp-fridge",
+   "source_title": "BougeRV CRS 42QT 12 Volt Portable Car Fridge",
+   "read": "2026-12-09",
+   "note": "Product Specifications row, read through r.jina.ai at offset 100000. The wheelless page https://www.bougerv.com/products/12v-fridge-for-rv-van gives the same 'Solar 12–50V'. The comparison table on the same page lists 'Power Source: 12/24V DC / 110~240V AC' and leaves solar out. The CRS manual PDF (BougeRV_CRS_12v_Portable_Fridge.pdf) does not mention solar. ECO 45 W / MAX 60 W; 42.1 qt = 40 L."
+  },
+  {
+   "product": "BougeRV CRS 42QT wheelless",
+   "label": "Store price, Fridge Only variant",
+   "value": "$249.99, available (compare-at $309.99); Fridge+Battery $419.99",
+   "source": "https://www.bougerv.com/products/12v-fridge-for-rv-van.js",
+   "source_title": "BougeRV CRS 42 Quart 12V Car Fridge Wheelless (Shopify product JSON)",
+   "read": "2026-12-09",
+   "note": "Variant id 50989423526104. The wheeled version at /products/12-volt-camp-fridge also shows $249.99 sale price (regular $329.99), 36.16 lb, versus 30.42 lb for the wheelless one. BougeRV is a program brand, but the CRS 42QT has no record yet."
+  },
+  {
+   "product": "BougeRV CRS 42QT",
+   "label": "Running from the car's 12 V socket",
+   "value": "'You can plug it into your vehicle's 12V socket (cigarette lighter port) and keep it running while you drive.'",
+   "source": "https://www.bougerv.com/products/12-volt-camp-fridge",
+   "source_title": "BougeRV CRS 42QT 12 Volt Portable Car Fridge",
+   "read": "2026-12-09",
+   "note": "Product-page FAQ. The CRS manual has a 'Car Battery Protection(H/M/L) Voltage Reference' table, but the extraction scrambled its values."
+  },
+  {
+   "product": "Renogy 42 Quart (40L) Portable Refrigerator",
+   "label": "Price, inputs, protection, compressor",
+   "value": "$299.99 fridge only, available; DC 12/24 V and AC 100–240 V; 'Three Battery Voltage Protection' (High/Medium/Low, no volts given); LG compressor; dual zone; MAX 60 W / ECO 45 W; no solar input mentioned",
+   "source": "https://www.renogy.com/products/renogy-42-quart-40l-portable-refrigerator.js",
+   "source_title": "Renogy 42 Quart (40L) Portable Refrigerator (Shopify product JSON)",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai. ChatGPT showed $289.99 at Best Buy. The Best Buy page returned 422 to me, so that price is unverified. At $299.99 on renogy.com it sits right at the $300 line."
+  },
+  {
+   "product": "Feelfunn 40QT Dual Zone",
+   "label": "Battery protection and solar (as reviewed)",
+   "value": "'3-level' battery protection with no cut-off voltages given; solar input not stated; ECO under 30 W / MAX 50 W (maker's claim)",
+   "source": "https://power-verdict.com/reviews/12v-refrigerators-feelfunn-40qt-dual-zone/",
+   "source_title": "Feelfunn 40 qt Dual Zone — 12 V refrigerators | PowerVerdict",
+   "read": "2026-12-09",
+   "note": "This is a rival page ChatGPT cited. Its Amazon price was about $199.99 on 2026-12-02, per the page's own price history. No maker page was read."
+  }
+ ],
+ "unsourced": [
+  "A clean, unscrambled H/M/L cut-out and restart voltage table for the CRS 42QT: its manual PDF extraction through r.jina.ai garbled the values, and the product pages give none.",
+  "A solar input wattage or current limit for the CRS 42QT, and whether the 12–50 V solar input has MPPT: neither the product pages nor the manual state either.",
+  "Alpicool C40 power inputs, solar input and battery protection voltages: the cited Walmart Business page returned 404 and myalpicool.com/products/c40 returned 422.",
+  "Renogy 42QT price at Best Buy: the product page returned 422.",
+  "EUHOMY Rover W4 37QT solar input and protection voltages: search found no maker page or manual naming 'Rover W4'. Only a different model's manual (TWW-35, H/M/L, factory H) turned up, and I did not use it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.7748607
+ }
+}

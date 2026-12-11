@@ -1,0 +1,130 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the 'AVS' on the AOHi The Future Starship 240W is EPR AVS at 15-28 V (ChargerLAB's PDO read). That is the kind Charge-Test found gives the iPhone no AVS benefit. AOHi's own US page today lists no AVS at all, only PD 3.1, PPS 5-21 V⎓5 A and a fixed 15 V⎓3 A. So this bank charges an iPhone 18 Pro only at the fixed 15 V⎓3 A fallback, which LTT Labs puts at about 40 W.",
+ "standout": 2,
+ "standout_why": "I compared against Charge-Test's iPhone 18 Pro Max charging test (cited), Charge-Test's and ChargerLAB's HyperTower 170 pages (cited), LTT Labs (cited) and ChargerLAB's iPhone 18 Pro review (cited). Charge-Test does separate SPR AVS from EPR AVS, but only for chargers and for Belkin, AMEGAT, Edge X100 and SHARGE. None of these pages names AOHi or Anker, and none notes that AOHi's spec sheet advertises AVS that the iPhone cannot use. None gives US prices read today for the one confirmed bank. So rivals have the idea (EPR doesn't count) but not this product's classification.",
+ "decides": "It removes the cluster map's top pick (AOHi Future Starship) from the AVS line. Its AVS is EPR, so on the page's own terms it belongs with the fixed-PD 15 V⎓3 A banks just short of the line. The SHARGE HyperTower 170 stays the only bank with a named reviewer's AVS confirmation on an iPhone 18 Pro Max: Charge-Test (SPR 9-20 V up to 5 A, side cable, current revision) and ChargerLAB (18 V/3 A, about 52 W). SHARGE's own store page never says AVS. Our linkable rows (AOHi Future Starship, and Anker A1638 via Amazon) honestly win only the 'about 40-45 W without AVS' segment. On the smaller iPhone 18 Pro, LTT measured that segment at only a minute or two slower than Apple's AVS charger. The footnote for the table: a power bank's 'AVS' counts only if it is SPR AVS (9-20 V). Even then Belkin's 22K (3.25 A) and Pro 27K (5 A) were not reliably accepted.",
+ "candidates": [
+  "SHARGE HyperTower 170",
+  "AOHi The Future Starship 240W",
+  "Anker Nano Power Bank 10K 45W (A1638)",
+  "Belkin UltraCharge Pro 27K 140W",
+  "Belkin UltraCharge 22K",
+  "CUKTECH 10 Fusion"
+ ],
+ "findings": [
+  {
+   "product": "AOHi The Future Starship 240W (AOC-P011)",
+   "label": "AVS profile type",
+   "value": "EPR AVS, 15-28 V, 140 W (no SPR AVS listed)",
+   "source": "https://chargerlab.com/review-of-aohi-starship-240w-pd3-1-27600mah-power-bank-aoc-p011",
+   "source_title": "Review of AOHi Starship 240W PD3.1 27600mAh Power Bank - ChargerLAB",
+   "read": "2026-12-09",
+   "note": "ChargerLAB POWER-Z PDO read, review dated 2025-04-28: fixed 5V3A, 9V3A, 12V3A, 15V3A, 20V5A; PPS 3.3-11V/5A and 3.3-21V/5A; 'a set of AVS, which is 15-28V 140W'. 15-28 V is the EPR range. The iPhone 18 asks for about 17-18 V AVS, which is inside SPR's 9-20 V."
+  },
+  {
+   "product": "AOHi The Future Starship 240W",
+   "label": "Maker's US page: protocols and USB-C output",
+   "value": "PD3.1 / PPS / QC / AFC / FCP; USB-C1 and C2 each 5V⎓3A, 9V⎓3A, 12V⎓3A, 15V⎓3A, 20V⎓5A, 28V⎓5A, PPS 5-21V⎓5A, UFCS; 140 W per port, 240 W total. No mention of AVS. Lists iPhone 18 Pro as compatible.",
+   "source": "https://www.iaohi.com/products/aohi-the-future-starship-240w-27-600mah-led-display-power-bank",
+   "source_title": "AOHI The Future Starship 240W 27,600mAh LED Display Power Bank with 240W C-C Cable",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai (storecheck got HTTP 403). The page shows sale price $119.00 (regular $169.00). Title tag says '[Discounted Price: $99]', which is not the page price. Our record's spec line saying 'AVS' should be corrected to 'EPR AVS (15-28 V) per ChargerLAB; not the iPhone's SPR AVS'. The 15V⎓3A PDO gives the iPhone's fixed-PD fallback."
+  },
+  {
+   "product": "general (iPhone 18 Pro Max)",
+   "label": "Which power-bank AVS the iPhone accepted (Charge-Test)",
+   "value": "SHARGE HyperTower 170, SPR 9-20 V up to 5 A: yes. Belkin UltraCharge Pro 27K, SPR 9-20 V up to 5 A: unreliable ('AVS sometimes worked; sometimes charging failed entirely'). Belkin UltraCharge 22K, SPR 9-20 V up to 3.25 A: no, about 45 W fixed PD. AMEGAT 140W 27600mAh and Edge X100, EPR 15-28 V: no AVS benefit.",
+   "source": "https://charge-test.com/iphone-18-pro-max-charging-test-do-you-really-need-a-usb-pd-3-2-avs-charger/",
+   "source_title": "iPhone 18 Pro Max Charging Test: Do You Really Need a USB PD 3.2 AVS Charger? - Charge-Test",
+   "read": "2026-12-09",
+   "note": "Same table for chargers: several listing SPR AVS 9-20 V (3 A or 5 A) still fell back to about 45 W fixed PD, so an SPR AVS listing is necessary but not sufficient."
+  },
+  {
+   "product": "general (iPhone 18 Pro Max)",
+   "label": "What the phone draws with and without AVS (Charge-Test)",
+   "value": "AVS: requests about 17.4 V at 3 A, about 52 W (51.8 W peak on a 140 W SPR-AVS charger). Fixed PD: 15 V at up to 3 A, about 43-45 W (43.1 W on a 45 W charger without AVS).",
+   "source": "https://charge-test.com/iphone-18-pro-max-charging-test-do-you-really-need-a-usb-pd-3-2-avs-charger/",
+   "source_title": "iPhone 18 Pro Max Charging Test: Do You Really Need a USB PD 3.2 AVS Charger? - Charge-Test",
+   "read": "2026-12-09",
+   "note": "Measured by Charge-Test on the Pro Max, not the Pro."
+  },
+  {
+   "product": "general (iPhone 18 Pro)",
+   "label": "AVS vs fixed 15 V on the smaller Pro (LTT Labs)",
+   "value": "AVS: 17.0-17.5 V at just under 2.5 A peak (my arithmetic: about 42 W). Fixed 15 V⎓3 A: about 40 W. Times to 10/50/90% 'incredibly similar'; Apple's AVS charger was 'only by a minute or two' faster.",
+   "source": "https://www.lttlabs.com/articles/2026/10/05/iphone-18-pro-charging",
+   "source_title": "Your iPhone 18 Pro Doesn't Need a New Charger | LTT Labs",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai (direct gave 403). Chargers were Apple 40W (60W) Dynamic (SPR AVS) vs UGREEN Nexode 140W (PD 3.1, PPS, no SPR AVS). LTT says 15 V⎓3 A is a USB PD 2.0 mode any charger of 45 W or more should have, so for a power bank the line that matters is a 15V⎓3A PDO."
+  },
+  {
+   "product": "general (iPhone 18 Pro)",
+   "label": "AVS mode and peak (ChargerLAB)",
+   "value": "18 V/3 A AVS mode; peak around 40 W; battery 4,056 mAh",
+   "source": "https://www.chargerlab.com/charging-review-of-iphone-18-pro/",
+   "source_title": "Charging Review of iPhone 18 Pro - ChargerLAB",
+   "read": "2026-12-09",
+   "note": "Text excerpt only; the full curves are in the video. No power bank tested."
+  },
+  {
+   "product": "SHARGE HyperTower 170",
+   "label": "AVS on iPhone 18 Pro Max (Charge-Test)",
+   "value": "SPR AVS 9-20 V up to 5 A on the short side-mounted USB-C cable (about 25 cm); iPhone accepted it and charged at its full AVS rate",
+   "source": "https://charge-test.com/sharge-hypertower-170-review-usb-pd-3-2-avs-power-bank-for-iphone-18-pro-max/",
+   "source_title": "SHARGE HyperTower 170 Review: USB PD 3.2 AVS Power Bank for iPhone 18 Pro Max - Charge-Test",
+   "read": "2026-12-09",
+   "note": "Applies to 'the current revision tested here' (no revision ID). Charge-Test says not to assume the retractable top cable (about 65 cm) or the USB-C socket gives AVS. Smaller iPhone 18 Pro not tested."
+  },
+  {
+   "product": "SHARGE HyperTower 170",
+   "label": "Measured AVS charging on iPhone 18 Pro Max (ChargerLAB)",
+   "value": "18 V/3 A AVS triggered; around 52 W",
+   "source": "https://www.chargerlab.com/iphone-18-pro-max-avs-compatibility-test-sharge-hypertower-170w-power-bank/",
+   "source_title": "iPhone 18 Pro Max AVS Compatibility Test: SHARGE HyperTower 170W Power Bank - ChargerLAB",
+   "read": "2026-12-09",
+   "note": "Via the bank's built-in cable. 18 V × 3 A = 54 W ceiling."
+  },
+  {
+   "product": "SHARGE HyperTower 170",
+   "label": "Maker's US store price and stock",
+   "value": "$79.90 Black and White, both available (compare-at $109.90). Product text does not mention AVS, PD 3.2 or 9-20 V.",
+   "source": "https://sharge.com/products/hypertower-170w-power-bank",
+   "source_title": "SHARGE HyperTower 170 Power Bank(4-in-1, 170W, 25K)",
+   "read": "2026-12-09",
+   "note": "Read from the store's .js through r.jina.ai (storecheck gave HTTP 429). The AVS claim rests on Charge-Test and ChargerLAB, not on the maker's page. Rival brand (no program), so it gets a rival row."
+  },
+  {
+   "product": "CUKTECH 10 Fusion",
+   "label": "AVS on iPhone 18 Pro Max (ChargerLAB)",
+   "value": "18 V/3 A AVS triggered; 51 W peak",
+   "source": "https://www.chargerlab.com/iphone-18-pro-max-avs-compatibility-test-cuktech-10-fusion/",
+   "source_title": "iPhone 18 Pro Max AVS Compatibility Test: CUKTECH 10 Fusion - ChargerLAB",
+   "read": "2026-12-09",
+   "note": "Dated 2026-10-20. ChargerLAB doesn't say whether it was in battery mode or plugged into the wall, and gives no capacity, so it is not yet a confirmed power-bank result."
+  },
+  {
+   "product": "Anker Nano Power Bank 10K 45W (A1638)",
+   "label": "Price and iPhone 18 claim",
+   "value": "$52.99 on anker.com's iPhone 18 power-bank collection and $52.99 on Amazon (B0FKN5RCV7). Anker's collection page makes no AVS or iPhone 18 wattage claim for it.",
+   "source": "https://www.anker.com/collections/power-banks-for-iphone-18-series",
+   "source_title": "Power Banks for iPhone 18 Pro - Anker US",
+   "read": "2026-12-09",
+   "note": "Amazon price from amzcheck asin B0FKN5RCV7 (https://www.amazon.com/dp/B0FKN5RCV7) on 2026-12-09. The only wired statement on Anker's collection page: 'Wired charging delivers top speed through the iPhone 18 Pro's USB-C port via USB-C PD.' No Anker bank on that page claims AVS."
+  }
+ ],
+ "unsourced": [
+  "Anker A1638 output list (whether 15V⎓3A is present) re-read today: anker.com/products/a1638 returns 404, and amzcheck gives only title and price. Our record's 15V⎓3A line is from an earlier read.",
+  "Whether the Anker Prime Power Bank 26K 300W (A110A) has SPR AVS: anker.com/products/a110a is 404, and search results and Anker's iPhone 18 collection don't mention AVS.",
+  "SHARGE HyperTower 170 Amazon price: amzcheck read ASIN B0HNN3YQ21 at $36.41, which is implausible against the $79.90 store price. The listing returned 403 through the proxy (plain and slugged URLs), so I couldn't check seller, condition or variant. Unbranded 'Laptop Power Bank 170W 25000mAh' ASINs B0GGPH728T ($79.89) and B0GGRX64LK ($109.00) were not confirmed as SHARGE.",
+  "Which HyperTower 170 hardware revision ships in the US, and how to tell it apart: neither Charge-Test nor SHARGE gives a revision ID.",
+  "Any published power-bank measurement on the smaller iPhone 18 Pro (not Pro Max) in AVS mode: none found. All power-bank AVS tests are on the Pro Max.",
+  "CUKTECH 10 Fusion capacity, battery-mode output and US availability: the manuals.plus pages returned 403, and ChargerLAB's page doesn't say."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 2.0464871
+ }
+}

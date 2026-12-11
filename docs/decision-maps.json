@@ -9,7 +9,7 @@
     "3d-printer"
    ],
    "built": "2026-12-08",
-   "summary": "Shoppers buy 3D printers by budget tier first. ChatGPT asked for budget in all 6 chats, and Google completes 'best 3d printer under' with 500, 1000, 300, 400 and 200. Next come what they want to print and whether they want multicolor; enclosure, build size, and filament versus resin follow from the use. Since October the multicolor tier has moved to multi-head and tool-changer printers under $1,000: Snapmaker U1 at $699, Flashforge Creator 5 at $499 and Creality K3 at $849, plus QIDI's dual-nozzle Q3D on pre-order, and Bambu added the P3C ($1,149) and H3C ($2,499). Holiday prices also moved: Bambu P1S $349, P2S $449, X2D $599 (backordered), A1 $259, and Elegoo's Centauri Carbon 2 Combo at $399.",
+   "summary": "Shoppers pick a 3D printer by budget tier first ($200, $300, $400, $500, $600 and $1,000 are all top search completions, and ChatGPT asked about budget in 6 of 6 chats), then by what they print, then by whether they want multicolor. Multicolor is now split three ways: one nozzle fed by a 4-spool box, two nozzles, or 4 or more toolheads, and the main difference between them is how much filament is wasted. Since the 2026-12-08 map, Creality's Christmas sale has started (3DPrinting.com lists the K2 Plus at $854 and the K2 Plus + CFS at $1,044; the K3 is $849 and ships early January), and Amazon now sells the Elegoo Centauri Carbon 2 Combo for $369, below Elegoo's own $399. That makes the multicolor-under-$400 line buildable through Amazon at second place.",
    "axes": [
     {
      "id": "price",
@@ -17,36 +17,41 @@
      "kind": "price",
      "unit": "$",
      "rank": 1,
-     "why": "ChatGPT asked for budget in 6 of 6 chats and split its picks at under $250/$300 (A1 Mini/A1), under $400 (A1 Combo), under $500 (P2S), under $800 (P2S Combo) and under $900 (X2D Combo). Google completes 'best 3d printer under' with 500, 1000, 300, 400, 200, 600, 2000 and 800. 3DPrinting.com's guide (reviewed 2026-11-03) caps its budget tier at $399.",
+     "why": "ChatGPT asked budget in 6 of 6 chats and split its picks at $250/$300/$400/$500/$700/$800/$1,000. The 'best 3d printer under' completions are 500, 1000, 300, 400, 200, 600, 2000, 800 in that order. 3DPrinting.com draws its budget bracket from $169 to a '$399 ceiling'.",
      "sources": [
       "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under",
-      "https://3dprinting.com/3dprinters/best-3d-printers"
+      "https://3dprinting.com/3dprinters/best-3d-printers/"
      ],
      "breakpoints": [
       {
        "value": "200",
-       "why": "The Bambu A1 mini sits at $199 on Bambu's store (2026-12-08). 'under 200' is a top-5 search completion.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under"
+       "why": "Bambu A1 mini is $199.00 on Bambu's US store (read 2026-12-08, 'Extend Black Friday Price'). The small-printer class enters here. 'under 200' is the #5 completion.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini"
       },
       {
        "value": "300",
-       "why": "The full-size 256 mm Bambu A1 ($259) and the native 4-colour Anycubic Kobra X ($299) both fit under $300. It is the #3 search completion.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under"
+       "why": "The full 256 mm Bambu A1 ($259.00) and the native 4-colour Anycubic Kobra X ($299) both fit under $300. 'under 300' is the #3 completion.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1"
       },
       {
        "value": "400",
-       "why": "3DPrinting.com's budget tier tops out at $399. Four-colour combos land just under it: A1 Combo $359, Centauri Carbon 2 Combo $399.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
+       "why": "3DPrinting.com's budget bracket ends at a '$399 ceiling'. Four-colour combos sit just under it: A1 Combo $359.00 and Elegoo Centauri Carbon 2 Combo $399 at Elegoo ($369 on Amazon).",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "500",
-       "why": "The most-searched tier. Enclosed CoreXY printers start here (P2S $449, QIDI Q2 $449), and so does the first 4-toolhead printer (Flashforge Creator 5 $499).",
+       "why": "The #1 completion. Enclosed CoreXY starts here (Bambu P2S $449.00, QIDI Q2 $449), and so does the first 4-toolhead printer (Flashforge Creator 5, $499 on Amazon).",
        "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under"
       },
       {
+       "value": "600",
+       "why": "The #6 completion. Dual nozzles with a 65 °C chamber arrive at $599 (Bambu X2D), as does QIDI's 70 °C Q3D reservation price ($599).",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
+      },
+      {
        "value": "1000",
-       "why": "The #2 search completion. Every consumer tool-changer except Bambu's P3C ($1,149) and H3C ($2,499) is below it: U1 $699, K3 $849, X2D Combo $799.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under"
+       "why": "The #2 completion. Every consumer tool-changer is under it (Creator 5 Pro $649, Snapmaker U1 $699, Creality K3 $849) except Bambu's P3C, which starts at $1,149.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c"
       }
      ]
     },
@@ -56,20 +61,20 @@
      "kind": "fit",
      "unit": "",
      "rank": 2,
-     "why": "ChatGPT asked 'What do you want to print?' in 6 of 6 chats. The answer decides the other axes: engineering parts point to an enclosure and heated chamber, cosplay to a large build, detailed miniatures to resin. 3DPrinting.com splits its picks along the same lines.",
+     "why": "ChatGPT asked 'What do you want to print?' in 6 of 6 chats. 'best 3d printer for kids', 'for miniatures' and 'for small business' are top completions.",
      "sources": [
-      "https://3dprinting.com/3dprinters/best-3d-printers"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
      ],
      "breakpoints": [
       {
        "value": "engineering materials (ABS/ASA/nylon)",
-       "why": "3DPrinting.com recommends an enclosure for ABS and ASA and says to budget for 55 °C+ chamber heating for engineering materials.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
+       "why": "3DPrinting.com says a heated chamber 'matters when printing engineering-grade materials that warp when they cool too quickly'. ChatGPT marked ABS/ASA 'not ideal' on the open A1 mini and A1 Combo.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "miniatures",
-       "why": "3DPrinting.com gives resin its own category (Elegoo Saturn 4 Ultra 16K). ChatGPT sends 'highly detailed miniatures' to resin.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
+       "why": "3DPrinting.com gives resin its own pick (Saturn 4 Ultra 16K), and ChatGPT sends 'highly detailed miniatures' to resin. 'best 3d printer for miniatures' is a top-10 completion.",
+       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
       }
      ]
     },
@@ -79,21 +84,26 @@
      "kind": "feature",
      "unit": "",
      "rank": 3,
-     "why": "ChatGPT asked about multicolor in 4 of 6 chats. Google completes '3d printer with' with 'multiple colors' and 'ams'. Single-nozzle 4-spool systems purge filament on every colour change, and Notebookcheck measured how much.",
+     "why": "ChatGPT asked about multicolor in 4 of 6 chats and told shoppers that multicolor means 'more waste and longer print times'. 'best multicolor 3d printer' completes with 'under $500', 'under $1000', 'under 400' and 'with minimal waste'.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with+",
-      "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+multicolor+3d+printer",
+      "https://3dprinting.com/3dprinters/best-3d-printers/"
      ],
      "breakpoints": [
       {
-       "value": "4 colours from one nozzle (AMS-style box)",
-       "why": "This is the standard combo, e.g. the A1 Combo ($359) and Centauri Carbon 2 Combo ($399). 3DPrinting.com estimates single-nozzle purge at 30–100 g per print.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
+       "value": "4 colours from one nozzle (4-spool box)",
+       "why": "Standard combos (A1 Combo, CC2 Combo, Kobra X). For these systems 3DPrinting.com says to 'Expect 30 to 100g per print'.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "2 nozzles",
-       "why": "On a 12 g multicolour Benchy, Notebookcheck measured about 70 g of waste on one X2D nozzle against about 20 g on two. Print time also fell from 5.8 to 2.7 h.",
+       "why": "Notebookcheck measured about 70 g of waste on one X2D nozzle against 20 g on two, for a 12 g multicolour Benchy (5.8 h vs 2.7 h).",
        "source": "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
+      },
+      {
+       "value": "one toolhead per colour",
+       "why": "3DPrinting.com: independent testing measured 'the H2C generating no purge waste versus roughly 279g on the H2D for the same print'.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       }
      ]
     },
@@ -103,20 +113,25 @@
      "kind": "number",
      "unit": "heads",
      "rank": 4,
-     "why": "Google completes '3d printer with' with 'multiple print heads', '4 print heads', '4 heads' and 'multiple extruders'. ChatGPT used dual nozzles (X2D) and four independent toolheads (Snapmaker U1: 'fast multicolor, less filament waste') to split picks.",
+     "why": "'3d printer with multiple print heads', 'with tool changer' and 'with 4 print heads' are top completions of '3d printer with'. ChatGPT split picks on dual nozzles (X2D) versus four toolheads (U1).",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with+"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with"
      ],
      "breakpoints": [
       {
        "value": "2",
-       "why": "Dual-nozzle printers: Bambu X2D ($599, from 256 × 256 × 260 mm) and the QIDI Q3D pre-order. Notebookcheck's 70 g vs 20 g measurement applies here.",
-       "source": "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
+       "why": "Bambu X2D, $599 (Combo $799, backorder, ETD around Dec 28). Notebookcheck's 70 g vs 20 g waste measurement applies here.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
       },
       {
        "value": "4",
-       "why": "Four toolheads, one per colour. Flashforge Creator 5 is $499, Snapmaker U1 $699 (5 s swaps) and Creality K3 $849 (≤4 nozzles, 5 s change).",
-       "source": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer"
+       "why": "The 4-toolhead class: Flashforge Creator 5 ($499 Amazon, 7 s changer), Snapmaker U1 ($699, 5 s) and Creality K3 ($849, '≤ 4' nozzles, 5 s nozzle change).",
+       "source": "https://r.jina.ai/https://store.creality.com/products/k3-multi-material-multicolor-3d-printer"
+      },
+      {
+       "value": "5-7",
+       "why": "Bambu P3C: 5 PrintTools at $1,149, 7 at $1,299. It is the first tool-changer above $1,000.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c"
       }
      ]
     },
@@ -126,35 +141,30 @@
      "kind": "number",
      "unit": "mm",
      "rank": 5,
-     "why": "ChatGPT split picks by size: 180 mm (A1 Mini) for 'figurines, fidget toys, keychains', 256 mm for most picks, and 350 × 350 × 350 mm (K2 Plus Combo) for 'cosplay and large functional parts'. Google completes '3d printer with large print bed'. 3DPrinting.com says most everyday prints fit 220 × 220 × 220 mm.",
+     "why": "ChatGPT split on 180 / 220 / 256 / 270 / 350 mm and sent 'cosplay and large objects' to 350 mm. '3d printer with large print bed' is a top completion.",
      "sources": [
-      "https://3dprinting.com/3dprinters/best-3d-printers",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with+"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with",
+      "https://3dprinting.com/3dprinters/best-3d-printers/"
      ],
      "breakpoints": [
       {
        "value": "180",
-       "why": "A1 mini: 180 × 180 × 180 mm, the small-printer class.",
+       "why": "A1 mini, 180 mm cube: the small-printer class ChatGPT tied to figurines, fidgets and keychains.",
        "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini"
       },
       {
-       "value": "220",
-       "why": "3DPrinting.com: 'Most everyday prints fit in a 220 × 220 × 220 mm build volume.'",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
-      },
-      {
        "value": "256",
-       "why": "The common mid class: A1 and P2S are 256 × 256 × 256 mm.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1"
+       "why": "3DPrinting.com: 'A 256 mm plate, standard on the Bambu P2S, A1, and Elegoo Centauri Carbon'. Bambu's tool-changers are 256 × 256 × 260 mm too.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
-       "value": "300",
-       "why": "3DPrinting.com's large-format pick, the Prusa CORE One L, is 300 × 300 × 330 mm.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
+       "value": "350",
+       "why": "ChatGPT's cosplay/large-parts pick (K2 Plus) is 350 × 350 × 350 mm.",
+       "source": "https://r.jina.ai/https://store.creality.com/products/creality-k2-plus-3d-printer"
       },
       {
        "value": "420",
-       "why": "Creality Ender-3 V3 Mega: 420 × 420 × 420 mm for $519, the largest cube found under $600.",
+       "why": "Creality Ender-3 V3 Mega: 420 × 420 × 420 mm for $519 (74 L). It is the largest cube found under $600.",
        "source": "https://r.jina.ai/https://store.creality.com/products/ender-3-v3-mega-3d-printer"
       }
      ]
@@ -165,20 +175,20 @@
      "kind": "number",
      "unit": "°C",
      "rank": 6,
-     "why": "ChatGPT tagged each pick 'enclosed: Yes/No' and said the enclosed ones 'support more advanced materials' (ABS/ASA). 3DPrinting.com tells engineering-material buyers to budget for 55 °C+ chamber heating.",
+     "why": "ChatGPT split picks on enclosed yes/no ('supports more advanced materials'). 3DPrinting.com ties heated chambers to engineering materials and names the X2D's 65 °C 'the cheapest option'.",
      "sources": [
-      "https://3dprinting.com/3dprinters/best-3d-printers"
+      "https://3dprinting.com/3dprinters/best-3d-printers/"
      ],
      "breakpoints": [
       {
        "value": "enclosed (passive)",
-       "why": "An enclosure is enough for ABS/ASA per 3DPrinting.com. The P2S is enclosed but 'does not have an active chamber heating function'.",
+       "why": "P2S ($449) is enclosed but has no active chamber heating, and neither do the K1C or K1 Max.",
        "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p2s"
       },
       {
-       "value": "55",
-       "why": "3DPrinting.com's floor for engineering materials: '55°C+ chamber heating'.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers"
+       "value": "60",
+       "why": "Creality K2 series: active 60 °C (K2 Plus $899 store).",
+       "source": "https://r.jina.ai/https://store.creality.com/products/creality-k2-plus-3d-printer"
       },
       {
        "value": "65",
@@ -187,72 +197,63 @@
       },
       {
        "value": "70",
-       "why": "QIDI Q3D: '70°C Gen-4 Heated Chamber', the highest listed at under $600 (pre-order).",
-       "source": "https://us.qidi3d.com/products/q3d"
+       "why": "QIDI Q3D: 70 °C Gen-4 heated chamber at $599. So far it is only a $30 reservation; the price variants show available: false.",
+       "source": "https://r.jina.ai/https://us.qidi3d.com/products/q3d.js"
       }
      ]
     },
     {
      "id": "tech",
-     "label": "Filament (FDM) or resin",
+     "label": "Filament (FDM) or resin, and resin detail",
      "kind": "feature",
      "unit": "",
      "rank": 7,
-     "why": "ChatGPT raised FDM vs resin in 4 of 6 chats, recommending 'resin printer, if primarily interested in highly detailed miniatures' (Elegoo Mars 5 Ultra). 3DPrinting.com keeps resin as a separate category.",
+     "why": "ChatGPT implied the FDM/resin split in 4 of 6 chats and sent miniatures to resin (Elegoo Mars 5 Ultra).",
      "sources": [
-      "https://3dprinting.com/3dprinters/best-3d-printers"
+      "https://3dprinting.com/3dprinters/best-3d-printers/"
      ],
-     "breakpoints": []
+     "breakpoints": [
+      {
+       "value": "16K (14-18 µm XY)",
+       "why": "3DPrinting.com: 'The 16K LCD panel delivers 14-18 micron XY resolution' (Saturn 4 Ultra 16K). That is finer than the 8K class, such as the Phrozen Sonic Mini 8K S at 22 µm.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+      }
+     ]
     },
     {
      "id": "ease",
      "label": "Beginner-friendly vs tinkering",
-     "kind": "fit",
+     "kind": "feature",
      "unit": "",
      "rank": 8,
-     "why": "ChatGPT asked about experience in 3 of 6 chats and rated ease of use. Google completes 'best 3d printer for beginners' and 'for kids'. The search suggestions show no numeric breakpoint.",
+     "why": "ChatGPT asked about experience in 3 of 6 chats and scored ease 8-10/10. 'best 3d printer for beginners' is the #2 'for' completion. No figure decides it.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
      ],
      "breakpoints": []
     }
    ],
-   "rules": "Enclosed does not mean heated. The Bambu P2S is enclosed, and Bambu states it has no active chamber heating. Count a chamber as heated only when the maker lists an active heater and a °C figure. Creality's K3 page lists no chamber heating at all. Multicolor comes two ways. A 4-spool box on one nozzle purges filament at every change: 3DPrinting.com estimates 30–100 g per print, and Notebookcheck measured about 70 g vs 20 g on one vs two X2D nozzles. Multiple toolheads (U1, Creator 5, K3) purge less, but the 85% (Creality) and 17–47% (Snapmaker) figures are the makers' own, not independent tests. Compare printer-only prices with printer-only prices and combos with combos. Bambu shows 'Typical Price' beside its sale price. The QIDI Q3D pre-sale costs a $30 deposit plus a balance ($529 total). Amazon's Bambu '+ LED Lamp Kit' rows are bundles, not the exact item. Stock: the X2D is on backorder (ETD Dec 28) and the K3 ships in early January. For size, give litres and say which axis limits the part.",
+   "rules": "Prices are the maker's US store on the day read. Bambu and Creality show sale prices with a 'Typical Price' or a crossed-out figure. Creality's Christmas prices in 3DPrinting.com's Dec 8 article ($854 K2 Plus, $549 K2 Pro) did not show on the store page when read. Quote the store, and treat article prices as leads until the store shows them. 'Heated chamber' means an active heater with a °C rating. An enclosure alone (P2S, K1C, K1 Max) does not count. Creality rates its chambers at 60 °C, and QIDI and Bambu at 65 °C, but heater watts per litre differ widely, so do not treat equal °C ratings as equal. Multicolor waste is a measured figure. Use Notebookcheck's 70 g vs 20 g X2D figure; 3DPrinting.com's 30-100 g range is an estimate. Maker 'up to 80%' waste-reduction claims are not measurements. Toolhead counts: the K3 says '≤ 4' nozzles, and the P3C sells 5 or 7 PrintTools depending on the bundle. QIDI 'Pre-Sale' variants and the Q3D are reservations, not orders. QIDI Max4's 'Polar Cooler' delay is gift-only. Resin XY µm is only comparable at the same screen size.",
    "news": [
     {
-     "date": "2026-11-17",
-     "what": "QIDI Q3D opens for pre-order: 2 nozzles, 70 °C chamber, 260 mm cube, $529 total ($599 regular)",
-     "source": "https://3dprinting.com/news/qidi-launches-q3d-dual-nozzle-filament-3d-printer-with-a-70c-heated-chamber-at-formnext-2026/"
+     "date": "2026-12-08",
+     "what": "Creality Christmas sale (3DPrinting.com): K2 Plus $854 to Dec 31, K2 Plus Combo $1,044, K2 Pro $549 and K2 Pro Combo $749 to Dec 25, K3 $849 shipping early January, K1 Max $549 Dec 26-31. The store page read the same day still showed K2 Plus at $899, and showed K2 Plus + CFS×1 as a $1,044 option on the K2 Plus page.",
+     "source": "https://3dprinting.com/news/creality-christmas-deals-2026/"
     },
     {
      "date": "2026-12-08",
-     "what": "Creality K3 (≤4 nozzles) is listed at $849 on Creality US, shipping early January",
-     "source": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer"
+     "what": "Amazon sells the Elegoo Centauri Carbon 2 Combo at $369 (B0G4TPZPZM), below Elegoo's $399.",
+     "source": "https://www.amazon.com/dp/B0G4TPZPZM"
     },
     {
      "date": "2026-12-08",
-     "what": "Bambu's store lists the new P3C (from $1,149) and H3C (from $2,499) tool-changers",
-     "source": "https://r.jina.ai/https://us.store.bambulab.com/collections/3d-printer"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Bambu holiday prices: A1 $259, A1 mini $199, P1S $349, P2S $449, P2S Combo $649, X2D $599 / Combo $799 (X2D on backorder, ETD Dec 28)",
+     "what": "Bambu X2D AMS Combo on backorder, ETD around Dec 28. A new P2S Combo Christmas Bundle is $689.",
      "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
     },
     {
      "date": "2026-12-08",
-     "what": "Flashforge Creator 5 with 4 independent toolheads at $499 (store and Amazon)",
-     "source": "https://www.flashforge.com/products/flashforge-creator-5"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Elegoo Centauri Carbon 2 Combo at $399 (was $449)",
-     "source": "https://us.elegoo.com/products/centauri-carbon-2-combo"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Creality Ender-3 V3 Mega (420 mm cube) on sale at $519, Combo $619, shipping Dec 8-10",
-     "source": "https://r.jina.ai/https://store.creality.com/products/ender-3-v3-mega-3d-printer"
+     "what": "SnowX SnowPod desktop metal printer goes to Kickstarter from $5,299.",
+     "source": "https://3dprinting.com/news/snowx-launches-a-desktop-metal-3d-printer-on-kickstarter/"
     }
    ],
    "field": [
@@ -263,29 +264,28 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/a1-mini",
      "price": 199.0,
-     "price_note": "$199",
+     "price_note": "$199.00",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$199 (typical $219); Combo $299",
+      "price": "199",
       "build": "180 × 180 × 180 mm",
-      "multicolor": "Combo adds AMS lite (4)",
-      "toolheads": "1"
+      "multicolor": "optional (Combo $299)",
+      "chamber": "open"
      }
     },
     {
      "product": "Bambu Lab A1",
      "brand": "Bambu Lab",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0D17TMWFB",
+     "link_kind": "none",
+     "url": "https://us.store.bambulab.com/products/a1",
      "price": 259.0,
-     "price_note": "$259",
+     "price_note": "$259.00",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$259 store and Amazon (typical $299)",
-      "build": "256 × 256 × 256 mm",
-      "chamber": "open frame",
-      "toolheads": "1"
+      "price": "259",
+      "build": "256 mm class",
+      "chamber": "open"
      }
     },
     {
@@ -295,112 +295,12 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/a1",
      "price": 359.0,
-     "price_note": "$359",
+     "price_note": "$359.00",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$359 (typical $399)",
-      "multicolor": "AMS lite, 4 spools, one nozzle",
-      "build": "256 × 256 × 256 mm"
-     }
-    },
-    {
-     "product": "Bambu Lab P1S",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0CHDM8VVZ",
-     "price": 349.0,
-     "price_note": "$349",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$349 store and Amazon (typical $399)",
-      "chamber": "enclosed"
-     }
-    },
-    {
-     "product": "Bambu Lab P2S Combo",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FT818HCH",
-     "price": 649.0,
-     "price_note": "$649",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "P2S $449 (typical $549); Combo $649 store, $679 Amazon",
-      "build": "256 × 256 × 256 mm",
-      "chamber": "enclosed, no active heating; 300 °C nozzle",
-      "multicolor": "AMS 2 Pro (4)"
-     }
-    },
-    {
-     "product": "Bambu Lab X2D",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/x2d",
-     "price": 599.0,
-     "price_note": "$599",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$599; AMS Combo $799 (backorder, ETD Dec 28)",
-      "toolheads": "2",
-      "chamber": "active 65 °C",
-      "build": "256 × 256 × 260 mm"
-     }
-    },
-    {
-     "product": "Bambu Lab A2L",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/collections/3d-printer",
-     "price": 439.0,
-     "price_note": "$439",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "from $439 (typical $469)"
-     }
-    },
-    {
-     "product": "Bambu Lab P3C",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/collections/3d-printer",
-     "price": 1149.0,
-     "price_note": "$1,149",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "from $1,149 ('New')"
-     }
-    },
-    {
-     "product": "Bambu Lab H3C",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/collections/3d-printer",
-     "price": 2499.0,
-     "price_note": "$2,499",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "from $2,499 ('New')"
-     }
-    },
-    {
-     "product": "Elegoo Centauri Carbon 2 Combo",
-     "brand": "Elegoo",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.elegoo.com/products/centauri-carbon-2-combo",
-     "price": 399.0,
-     "price_note": "$399",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$399 (compare $449); printer only $349",
-      "multicolor": "CANVAS 4-colour, one nozzle",
-      "chamber": "enclosed CoreXY; 350 °C nozzle"
+      "price": "359",
+      "multicolor": "4 colours, one nozzle",
+      "chamber": "open"
      }
     },
     {
@@ -408,105 +308,43 @@
      "brand": "Anycubic",
      "id": null,
      "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GQGM85LR",
+     "url": "https://www.amazon.com/dp/B0GQGN9J44",
      "price": 299.0,
-     "price_note": "$299",
+     "price_note": "$299 (Anycubic store); $299.98 Amazon",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$299 store; $299.98 Amazon",
-      "multicolor": "native 4-colour"
+      "price": "299",
+      "multicolor": "native 4 colours (store variant 'Kobra X (4 Colors)')"
      }
     },
     {
-     "product": "Anycubic Kobra S1 ACE 2 Pro Combo",
-     "brand": "Anycubic",
+     "product": "Elegoo Centauri Carbon 2 Combo",
+     "brand": "Elegoo",
      "id": null,
      "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GWDCMGZZ",
-     "price": 499.0,
-     "price_note": "$499",
+     "url": "https://www.amazon.com/dp/B0G4TPZPZM",
+     "price": 399.0,
+     "price_note": "$399 (Elegoo store, compare-at $449); $369 Amazon",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$499 store; $459.99 Amazon",
-      "multicolor": "ACE 2 Pro 4-colour",
+      "price": "399",
+      "multicolor": "4 colours, one nozzle",
       "chamber": "enclosed"
      }
     },
     {
-     "product": "Snapmaker U1",
-     "brand": "Snapmaker",
+     "product": "Bambu Lab P2S",
+     "brand": "Bambu Lab",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GYP89RTN",
-     "price": 699.0,
-     "price_note": "$699",
+     "link_kind": "none",
+     "url": "https://us.store.bambulab.com/products/p2s",
+     "price": 449.0,
+     "price_note": "$449.00 (Combo $649.00)",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$699 store and Amazon (compare $999)",
-      "toolheads": "4, 5 s swaps",
-      "build": "270 mm cube",
-      "chamber": "open; optional top cover"
-     }
-    },
-    {
-     "product": "Flashforge Creator 5",
-     "brand": "Flashforge",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H93V44YM",
-     "price": 499.0,
-     "price_note": "$499",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$499 store and Amazon (compare $799)",
-      "toolheads": "4 independent"
-     }
-    },
-    {
-     "product": "Flashforge Creator 5 Pro",
-     "brand": "Flashforge",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H94B4DG4",
-     "price": 649.0,
-     "price_note": "$649",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$649 store and Amazon",
-      "toolheads": "4",
-      "chamber": "enclosed; Amazon title says 65 °C active heating (not yet read on maker page)"
-     }
-    },
-    {
-     "product": "Creality K3",
-     "brand": "Creality",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
-     "price": 849.0,
-     "price_note": "$849",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$849, ships early January; Amazon 'with CFS Nano' $998.99",
-      "toolheads": "≤4 nozzles, 5 s change",
-      "build": "260 × 260 × 260 mm",
-      "chamber": "none listed; 300 °C nozzle, 100 °C bed"
-     }
-    },
-    {
-     "product": "QIDI Q3D",
-     "brand": "QIDI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://us.qidi3d.com/products/q3d",
-     "price": 529.0,
-     "price_note": "$529",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "pre-order: $30 deposit + $499 = $529 (regular $599); Combo $679",
-      "toolheads": "2",
-      "chamber": "active 70 °C; 350 °C nozzle",
-      "build": "260 × 260 × 260 mm"
+      "price": "449",
+      "build": "256 mm class",
+      "chamber": "enclosed, no active heating"
      }
     },
     {
@@ -516,12 +354,91 @@
      "link_kind": "program",
      "url": "https://us.qidi3d.com/products/qidi-q2",
      "price": 449.0,
-     "price_note": "$449",
+     "price_note": "$449.00 ($426.55 with DEALCTRIC5)",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$449; $426.55 with DEALCTRIC5",
-      "chamber": "active 65 °C; 370 °C nozzle",
+      "price": "449",
+      "chamber": "65 °C active",
       "build": "270 × 270 × 256 mm"
+     }
+    },
+    {
+     "product": "Flashforge Creator 5",
+     "brand": "Flashforge",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0H4L74XZT",
+     "price": 499.0,
+     "price_note": "$499 Amazon",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "499",
+      "toolheads": "4 (7 s changer)",
+      "build": "256 × 256 × 256 mm",
+      "chamber": "open frame"
+     }
+    },
+    {
+     "product": "Bambu Lab X2D",
+     "brand": "Bambu Lab",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://us.store.bambulab.com/products/x2d",
+     "price": 599.0,
+     "price_note": "$599.00 (AMS Combo $799.00, backorder, ETD around Dec 28)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "599",
+      "toolheads": "2",
+      "chamber": "65 °C active",
+      "build": "256 × 256 × 260 mm"
+     }
+    },
+    {
+     "product": "QIDI Q3D",
+     "brand": "QIDI",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://us.qidi3d.com/products/q3d",
+     "price": 599.0,
+     "price_note": "$599 (only a $30 refundable reservation can be bought)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "599",
+      "toolheads": "2",
+      "chamber": "70 °C active",
+      "build": "260 × 260 × 260 mm"
+     }
+    },
+    {
+     "product": "Flashforge Creator 5 Pro",
+     "brand": "Flashforge",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0H6ZKGMXM",
+     "price": 649.0,
+     "price_note": "$649 Amazon",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "649",
+      "toolheads": "4",
+      "chamber": "enclosed, active chamber heating (Flashforge Creator 5 page)"
+     }
+    },
+    {
+     "product": "Snapmaker U1",
+     "brand": "Snapmaker",
+     "id": "snapmaker-u1-amazon",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0GYP89RTN",
+     "price": 699.0,
+     "price_note": "$699 (Snapmaker store, cached copy); $699 Amazon",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "699",
+      "toolheads": "4 (about 5 s swap)",
+      "build": "270 × 270 × 270 mm",
+      "chamber": "open frame"
      }
     },
     {
@@ -531,11 +448,88 @@
      "link_kind": "store-no-record",
      "url": "https://store.creality.com/products/ender-3-v3-mega-3d-printer",
      "price": 519.0,
-     "price_note": "$519",
+     "price_note": "$519.00 (Combo $619.00)",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$519 (compare $599); Combo with CFS nano $619; ships Dec 8-10",
-      "build": "420 × 420 × 420 mm (74.1 L)"
+      "price": "519",
+      "build": "420 × 420 × 420 mm (74 L)"
+     }
+    },
+    {
+     "product": "Creality K3",
+     "brand": "Creality",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
+     "price": 849.0,
+     "price_note": "$849 (3DPrinting.com, Dec 8; no price in the store page text)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "849",
+      "toolheads": "≤ 4 nozzles, 5 s change",
+      "build": "260 × 260 × 260 mm",
+      "chamber": "Top Cover needed for ABS/PA"
+     }
+    },
+    {
+     "product": "Creality K2 Pro Combo",
+     "brand": "Creality",
+     "id": "creality-k2-pro-combo",
+     "link_kind": "program",
+     "url": "https://store.creality.com/",
+     "price": 749.0,
+     "price_note": "$749.00",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "749",
+      "chamber": "60 °C active",
+      "build": "300 × 300 × 300 mm",
+      "multicolor": "CFS 4 colours"
+     }
+    },
+    {
+     "product": "QIDI Plus5",
+     "brand": "QIDI",
+     "id": "qidi-plus5",
+     "link_kind": "program",
+     "url": "https://us.qidi3d.com/products/plus5",
+     "price": 699.0,
+     "price_note": "$699.00 ($664.05 with DEALCTRIC5)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "699",
+      "chamber": "65 °C active",
+      "build": "320 × 320 × 300 mm"
+     }
+    },
+    {
+     "product": "Creality K2 Plus",
+     "brand": "Creality",
+     "id": "creality-k2-plus",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/creality-k2-plus-3d-printer",
+     "price": 899.0,
+     "price_note": "$899.00 (store page); $854 in 3DPrinting.com's Dec 8 sale article",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "899",
+      "chamber": "60 °C active",
+      "build": "350 × 350 × 350 mm"
+     }
+    },
+    {
+     "product": "Bambu Lab P3C",
+     "brand": "Bambu Lab",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://us.store.bambulab.com/products/p3c",
+     "price": 1149.0,
+     "price_note": "$1,149.00 (5 PrintTools); $1,299.00 (7)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "1149",
+      "toolheads": "5-7",
+      "build": "256 × 256 × 260 mm"
      }
     },
     {
@@ -545,69 +539,39 @@
      "link_kind": "program",
      "url": "https://www.longer.net/products/lk10-plus-fdm-3d-printer",
      "price": 419.99,
-     "price_note": "$419.99",
+     "price_note": "$419.99 ($399.99 in cart)",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$419.99; $399.99 in cart",
-      "build": "320 × 320 × 400 mm (41.0 L)"
+      "price": "419.99",
+      "build": "320 × 320 × 400 mm (41 L)"
      }
     },
     {
-     "product": "Creality K2 Plus Combo",
-     "brand": "Creality",
-     "id": "creality-k2-plus-combo",
-     "link_kind": "program",
-     "url": "https://store.creality.com/products/creality-k2-plus-combo-3d-printer",
-     "price": 1099.0,
-     "price_note": "$1,099",
-     "price_read": "2026-12-07",
-     "figures": {
-      "build": "350 × 350 × 350 mm",
-      "chamber": "active 60 °C",
-      "multicolor": "CFS 4 (to 16)"
-     }
-    },
-    {
-     "product": "FLASHFORGE Adventurer 5M Pro",
-     "brand": "Flashforge",
-     "id": "flashforge-adventurer-5m-pro",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0CFD49V4S",
-     "price": 339.0,
-     "price_note": "$339",
+     "product": "Tronxy X5SA Pro",
+     "brand": "Tronxy",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.tronxy3d.com/products/new-version-x5sa-pro-lattice-glass-plate",
+     "price": 357.12,
+     "price_note": "$357.12",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$339 Amazon",
-      "build": "220 × 220 × 220 mm",
-      "chamber": "enclosed"
+      "price": "357.12",
+      "build": "330 × 330 × 400 mm (43.6 L), DIY kit"
      }
     },
     {
      "product": "Elegoo Mars 5 Ultra",
      "brand": "Elegoo",
      "id": null,
-     "link_kind": "none",
-     "url": "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0D3TMS8DF",
      "price": 284.0,
-     "price_note": "$284",
+     "price_note": "$284.00 (Elegoo store); $284.99 Amazon",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$284 (compare $338)",
-      "tech": "resin, 9K 7-inch"
-     }
-    },
-    {
-     "product": "Anycubic Photon Mono 4 Ultra",
-     "brand": "Anycubic",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://store.anycubic.com/products/photon-mono-4-ultra",
-     "price": 299.0,
-     "price_note": "$299",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "$299 (compare $533)",
-      "tech": "resin"
+      "price": "284",
+      "tech": "resin, 7-inch 9K (store handle)"
      }
     },
     {
@@ -617,11 +581,54 @@
      "link_kind": "program",
      "url": "https://us.phrozen3d.com/products/sonic-mini-8k-s",
      "price": 270.0,
-     "price_note": "$270",
+     "price_note": "$270.00",
      "price_read": "2026-12-08",
      "figures": {
-      "price": "$270 (pre-order, no ship date in record)",
-      "tech": "resin, 7.1-inch 8K, 22 µm"
+      "price": "270",
+      "tech": "resin, 7.1-inch 8K, 22 µm XY"
+     }
+    },
+    {
+     "product": "Anycubic Photon Mono 4 Ultra",
+     "brand": "Anycubic",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://store.anycubic.com/products/photon-mono-4-ultra",
+     "price": 299.0,
+     "price_note": "$299.00",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "299",
+      "tech": "resin"
+     }
+    },
+    {
+     "product": "Elegoo Saturn 4 Ultra 16K",
+     "brand": "Elegoo",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0DT8PV51T",
+     "price": 649.99,
+     "price_note": "$649.99 (Elegoo store); $468.99 Amazon",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "649.99",
+      "tech": "resin, 16K, 14-18 µm XY (3DPrinting.com)"
+     }
+    },
+    {
+     "product": "Flashforge Adventurer 5M Pro",
+     "brand": "Flashforge",
+     "id": "flashforge-adventurer-5m-pro",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0CFD49V4S",
+     "price": 339.0,
+     "price_note": "$339 Amazon",
+     "price_read": "2026-12-08",
+     "figures": {
+      "price": "339",
+      "build": "220 × 220 × 220 mm",
+      "chamber": "enclosed, passive"
      }
     }
    ],
@@ -633,19 +640,19 @@
       "price": "300",
       "ease": "beginner"
      },
-     "why": "$300 is the #3 search completion. Under it a full-size 256 mm printer (A1, $259) and a native 4-colour printer (Kobra X, $299) both fit, while 4-colour combos with a box start above it.",
+     "why": "$300 is the #3 'best 3d printer under' completion. A full 256 mm printer (A1, $259) and native 4-colour printing (Kobra X, $299) both fit under it.",
      "top3": [
       {
        "product": "Bambu Lab A1",
-       "why": "$259, 256 × 256 × 256 mm, 500 mm/s; ChatGPT's $300 pick"
+       "why": "$259.00, 256 mm class, ChatGPT's $300 pick rated 'Excellent' for ease"
       },
       {
        "product": "Anycubic Kobra X",
-       "why": "$299 with native 4-colour, the only multicolor printer at this price"
+       "why": "$299, native 4 colours with no add-on box"
       },
       {
        "product": "Bambu Lab A1 mini",
-       "why": "$199, but 180 mm build"
+       "why": "$199.00, 180 mm cube, ChatGPT 10/10 ease"
       }
      ],
      "page": null
@@ -657,19 +664,19 @@
       "price": "400",
       "multicolor": "4 colours"
      },
-     "why": "3DPrinting.com caps its budget tier at $399, and ChatGPT put its A1 Combo pick at 'under $400'. The 4-spool combos sit right at this line: A1 Combo $359, Centauri Carbon 2 Combo $399.",
+     "why": "3DPrinting.com's budget bracket ends at $399, and the three native 4-colour packages all land under it: A1 Combo $359, CC2 Combo $399 ($369 Amazon) and Kobra X $299.",
      "top3": [
       {
        "product": "Bambu Lab A1 Combo",
-       "why": "$359; AMS lite 4-colour on a 256 mm open frame; ChatGPT's under-$400 pick"
+       "why": "$359.00, 4 colours, 256 mm class, ChatGPT's under-$400 pick"
       },
       {
        "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$399 (was $449); enclosed CoreXY with CANVAS 4-colour and a 350 °C nozzle"
+       "why": "$399 store / $369 Amazon, 4 colours and the only enclosed printer in the tier"
       },
       {
        "product": "Anycubic Kobra X",
-       "why": "$299 native 4-colour, $60 less than the A1 Combo"
+       "why": "$299, native 4 colours, $60 less than the A1 Combo"
       }
      ],
      "page": null
@@ -681,19 +688,43 @@
       "price": "500",
       "chamber": "enclosed"
      },
-     "why": "$500 is the top search completion. It is also where enclosed CoreXY printers that handle ABS/ASA cluster, and 3DPrinting.com's 'most users' pick (P2S) sits under it.",
+     "why": "$500 is the #1 completion and the point where enclosed CoreXY starts (P2S $449, QIDI Q2 $449 with an active 65 °C chamber).",
      "top3": [
       {
        "product": "Bambu Lab P2S",
-       "why": "$449 (typical $549); 3DPrinting.com mid-range pick; enclosed, 256 mm, but no active chamber heating"
+       "why": "$449.00, enclosed, 3DPrinting.com's mid-range pick, but no active chamber heating"
       },
       {
        "product": "QIDI Q2",
-       "why": "$426.55 with code; the only printer under $500 found with an active 65 °C chamber heater; 370 °C nozzle; 270 × 270 × 256 mm"
+       "why": "$449, active 65 °C chamber, 370 °C nozzle"
       },
       {
        "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$399; enclosed with 4-colour included"
+       "why": "$399 store / $369 Amazon, enclosed with 4 colours included"
+      }
+     ],
+     "page": "https://dealectric.com/best-enclosed-3d-printer-under-500"
+    },
+    {
+     "id": "multicolor-under-500",
+     "question": "What's the best multicolor 3D printer under $500 that doesn't waste filament?",
+     "axes": {
+      "price": "500",
+      "multicolor": "one toolhead per colour"
+     },
+     "why": "$499 is where a toolhead-per-colour printer first appears (Creator 5). 3DPrinting.com reports no purge waste from a tool-changer against 30-100 g per print on single-nozzle boxes.",
+     "top3": [
+      {
+       "product": "Flashforge Creator 5",
+       "why": "$499 Amazon, 4 independent toolheads, 7 s changer, 256 mm cube, open frame"
+      },
+      {
+       "product": "Elegoo Centauri Carbon 2 Combo",
+       "why": "$369-$399, enclosed, 4 colours through one nozzle"
+      },
+      {
+       "product": "Bambu Lab A1 Combo",
+       "why": "$359.00, 4 colours through one nozzle"
       }
      ],
      "page": null
@@ -705,19 +736,19 @@
       "toolheads": "4",
       "price": "1000"
      },
-     "why": "A printer with a head per colour skips most of the purge. Notebookcheck measured about 70 g of waste for a 12 g Benchy on one X2D nozzle vs about 20 g on two. Four-head printers now start at $499.",
+     "why": "Four toolheads, one per colour, now sell from $499 to $849. Bambu's tool-changer starts at $1,149.",
      "top3": [
       {
        "product": "Snapmaker U1",
-       "why": "$699; 4 toolheads with 5 s swaps; 270 mm cube; 3Dnatives scored it 9/10 but noted 'No enclosure'"
+       "why": "$699, 4 toolheads, about 5 s swap, 270 mm cube, ships from US warehouse"
+      },
+      {
+       "product": "Flashforge Creator 5 Pro",
+       "why": "$649 Amazon, 4 toolheads, enclosed with built-in active chamber heating"
       },
       {
        "product": "Flashforge Creator 5",
-       "why": "$499 with 4 independent toolheads, the cheapest 4-head printer found; no named review opened"
-      },
-      {
-       "product": "Creality K3",
-       "why": "$849 with ≤4 nozzles, 5 s change, 260 mm cube; ships early January"
+       "why": "$499 Amazon, 4 toolheads, open frame, the cheapest way in"
       }
      ],
      "page": null
@@ -726,22 +757,22 @@
      "id": "heated-chamber-under-600",
      "question": "Which 3D printer under $600 has an actively heated chamber for ABS and nylon?",
      "axes": {
-      "chamber": "55",
+      "chamber": "active",
       "price": "600"
      },
-     "why": "3DPrinting.com says engineering materials need 55 °C+ chamber heating, and an enclosure alone doesn't provide it (P2S: no active heating). Under $600 three printers have a heater: Q2 (65 °C), Q3D (70 °C) and X2D (65 °C).",
+     "why": "3DPrinting.com ties heated chambers to engineering materials and names the X2D's 65 °C 'the cheapest option'. The QIDI Q2 has the same 65 °C for $449.",
      "top3": [
       {
        "product": "QIDI Q2",
-       "why": "$426.55 with code; active 65 °C (280 W); 370 °C nozzle"
-      },
-      {
-       "product": "QIDI Q3D",
-       "why": "$529 pre-order total; active 70 °C; dual nozzles; 350 °C"
+       "why": "$449, 65 °C active, 370 °C nozzle"
       },
       {
        "product": "Bambu Lab X2D",
-       "why": "$599; active 65 °C; 2 nozzles; on backorder (ETD Dec 28)"
+       "why": "$599, 65 °C active, plus a second nozzle"
+      },
+      {
+       "product": "QIDI Q3D",
+       "why": "$599, 70 °C, dual nozzle, but only a $30 reservation today"
       }
      ],
      "page": null
@@ -752,19 +783,19 @@
      "axes": {
       "price": "1000"
      },
-     "why": "$1,000 is the #2 search completion. Below it you can now get dual nozzles with a heated chamber (X2D Combo $799) or four toolheads (U1 $699); above it start the P3C ($1,149) and H2S ($1,099).",
+     "why": "$1,000 is the #2 completion, and every consumer tool-changer except Bambu's P3C sits under it.",
      "top3": [
       {
        "product": "Bambu Lab X2D AMS Combo",
-       "why": "$799; 2 nozzles cut Notebookcheck's Benchy waste from ~70 g to ~20 g; active 65 °C chamber; backordered"
+       "why": "$799.00, two nozzles, 65 °C chamber, Notebookcheck 20 g vs 70 g waste"
       },
       {
        "product": "Snapmaker U1",
-       "why": "$699; 4 toolheads; open frame"
+       "why": "$699, 4 toolheads, 5 s swaps"
       },
       {
        "product": "Bambu Lab P2S Combo",
-       "why": "$649 store / $679 Amazon; enclosed, AMS 2 Pro 4-colour"
+       "why": "$649.00, enclosed, 4 colours, ChatGPT's $600-$700 pick"
       }
      ],
      "page": null
@@ -773,25 +804,25 @@
      "id": "largest-under-600",
      "question": "What's the biggest 3D printer I can get under $600 for cosplay helmets?",
      "axes": {
-      "build": "350+",
+      "build": "420",
       "price": "600"
      },
-     "why": "ChatGPT used 350 × 350 × 350 mm as its 'cosplay and large functional parts' size. Under $600 only one printer found clears it: the 420 mm Ender-3 V3 Mega at $519.",
+     "why": "ChatGPT sends cosplay and large objects to a 350 mm printer. The Ender-3 V3 Mega gives 420 mm (74 L) for $519.",
      "top3": [
       {
        "product": "Creality Ender-3 V3 Mega",
-       "why": "$519; 420 × 420 × 420 mm = 74.1 L"
+       "why": "420 × 420 × 420 mm = 74 L, $519"
+      },
+      {
+       "product": "Tronxy X5SA Pro",
+       "why": "330 × 330 × 400 mm = 43.6 L, $357.12 (DIY kit)"
       },
       {
        "product": "LONGER LK10 Plus",
-       "why": "$399.99 in cart; 320 × 320 × 400 mm = 41.0 L"
-      },
-      {
-       "product": "Bambu Lab A2L",
-       "why": "$439; 330 × 320 × 325 mm = 34.3 L (size per launch coverage, check Bambu page)"
+       "why": "320 × 320 × 400 mm = 41 L, $399.99 in cart"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/biggest-3d-printer-under-600-for-cosplay-helmets"
     },
     {
      "id": "resin-minis-under-300",
@@ -800,19 +831,19 @@
       "tech": "resin",
       "price": "300"
      },
-     "why": "ChatGPT sends 'highly detailed miniatures' buyers to resin, and the 7-inch class (Mars 5 Ultra $284, Photon Mono 4 Ultra $299, Sonic Mini 8K S $270) all sit just under $300.",
+     "why": "ChatGPT sends detailed miniatures to resin, and the 7-inch 8K-9K class sits just under $300: Phrozen $270, Elegoo $284, Anycubic $299.",
      "top3": [
       {
        "product": "Elegoo Mars 5 Ultra",
-       "why": "$284; ChatGPT's named resin pick; 150 mm/h, AI camera, auto leveling (Elegoo)"
+       "why": "$284, 7-inch 9K, 150 mm/h, ChatGPT's resin pick"
+      },
+      {
+       "product": "Phrozen Sonic Mini 8K S",
+       "why": "$270, 22 µm XY"
       },
       {
        "product": "Anycubic Photon Mono 4 Ultra",
        "why": "$299"
-      },
-      {
-       "product": "Phrozen Sonic Mini 8K S",
-       "why": "$270; 22 µm XY; pre-order with no ship date"
       }
      ],
      "page": null
@@ -822,29 +853,29 @@
      "question": "Is the new 4-nozzle printer worth $849, and when does it ship?",
      "axes": {
       "toolheads": "4",
-      "price": "849"
+      "price": "1000"
      },
-     "why": "New since November and places #3 on the 4-heads-under-$1,000 line: ≤4 nozzles with 5 s changes, 260 mm cube, $849.",
+     "why": "A new 4-nozzle tool-changer from a partner brand with no record. It ships early January per 3DPrinting.com (Dec 8).",
      "top3": [
       {
        "product": "Creality K3",
-       "why": "≤4 nozzles, 5 s change, 260 × 260 × 260 mm, 300 °C, $849"
+       "why": "≤4 nozzles, 5 s nozzle change, 260 mm cube, $849"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/creality-k3"
     },
     {
      "id": "product-qidi-q3d",
-     "question": "Is the new dual-nozzle printer with a 70 °C chamber worth pre-ordering?",
+     "question": "Is the new dual-nozzle printer with a 70 °C chamber worth reserving?",
      "axes": {
       "toolheads": "2",
       "chamber": "70"
      },
-     "why": "Launched for pre-order at Formnext on 2026-11-17. It places #2 on the heated-chamber-under-$600 line with the highest chamber rating found (70 °C) and dual nozzles at $529.",
+     "why": "QIDI's first dual-nozzle printer and the highest chamber rating at $599. Today it can only be reserved for $30.",
      "top3": [
       {
        "product": "QIDI Q3D",
-       "why": "2 nozzles, active 70 °C chamber, 350 °C, 260 mm cube, $529 pre-order"
+       "why": "2 nozzles, 70 °C chamber, 260 mm cube, $599 / Combo $749"
       }
      ],
      "page": null
@@ -854,16 +885,16 @@
      "question": "Is the 420 mm printer for $519 good for cosplay helmets?",
      "axes": {
       "build": "420",
-      "price": "519"
+      "price": "600"
      },
-     "why": "New since October, and it wins the largest-under-$600 line at 74.1 L for $519.",
+     "why": "It is the largest build volume under $600 and leads the largest-under-600 line. It is a partner product with no record.",
      "top3": [
       {
        "product": "Creality Ender-3 V3 Mega",
-       "why": "420 × 420 × 420 mm, $519; Combo with CFS nano $619"
+       "why": "420 × 420 × 420 mm, $519, ships Dec 8-10"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/creality-ender-3-v3-mega"
     }
    ]
   },
@@ -1770,7 +1801,7 @@
        "why": "IR 610 × 660 mm at 800 mm, 6.55 M points/s, runs from a phone; $899"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/best-3d-scanner-for-full-body-person-scan-under-1000"
     },
     {
      "id": "car-parts-over-1m",
@@ -2018,7 +2049,7 @@
        "why": "Up to 0.02 mm (maker), 10-2,000 mm, 24-bit colour, $719"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/creality-cr-scan-otter"
     },
     {
      "id": "product-pop-4",
@@ -2896,7 +2927,7 @@
     "dash-cam"
    ],
    "built": "2026-12-08",
-   "summary": "Shoppers pick a dash cam first by how many cameras they need (front only, front and rear, plus cabin, four), then by price tier (Google completes 'best dash cam under' with $100, $50, $200, $150, $300 and $75), then by whether it can guard the parked car, and only after that by 4K front, 60 fps and the sensor. ChatGPT asked about parking in 6 of 6 chats and about 4K in 4 of 6. In its December update Vortex Radar names the Vantrue E1 Pro S its best 4K front-only camera. Since 2026-12-01: DDPAI's US store now sells the Z100 Pro ($249, 4K front and rear plus a 2K telephoto), the Z100 Master ($349) and the 360° MINI Vision ($249); Miofive launched the S1 Ultra II (dual IMX678, $259.99); the 70mai A900 4K+4K fell to $129.97 on Amazon; and the Vantrue S1 Pro Max 4K+4K rose to $249.99, so the 4K front-and-rear lines change.",
+   "summary": "Dash cams are bought first by how many cameras record (front only, front and rear, plus a cabin camera, four) and then by price tier. Within a tier the deciding figures are 4K against 2K on the front camera, the sensor behind the label, and whether the camera can watch a parked car without draining the battery. Since the morning map, VIOFO's Black Friday prices have ended (A229 Pro back to $349.99 at viofo.com, $230.99 on Amazon), DashCamTalk has added a 'License Plate Capture' pick (the VIOFO A329T telephoto), Vantrue has listed the N4S with the RC18 rear camera at $249.99, and the S1 Pro Max 4K+4K has gone up to $249.99.",
    "axes": [
     {
      "id": "channels",
@@ -2904,31 +2935,30 @@
      "kind": "number",
      "unit": "cameras",
      "rank": 1,
-     "why": "DashCamTalk groups every pick by channel count (1-, 2-, 3- and 4-channel, each split into Value and Premium). Vortex Radar's December 2026 list does the same. Google completes 'best dash cam front and rear', 'with rear camera' and 'with interior camera'. ChatGPT asked 'front-only, or front and rear?' in 3 of 6 chats.",
+     "why": "DashCamTalk sorts its whole best-of page by channel count (1-, 2-, 3- and 4-Channel Value/Premium). ChatGPT asked 'front-only, or front and rear?' in 3 of 6 chats. Google completes 'best dash cam front and rear' second and 'for uber drivers' / 'with interior camera' for 3-channel.",
      "sources": [
       "https://dashcamtalk.com/best-dash-cams/",
-      "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20"
      ],
      "breakpoints": [
       {
        "value": "1",
-       "why": "Front only, with no rear-window cable. DashCamTalk: 1-Channel Premium (VIOFO A119 Mini 2, A119M Pro) and 1-Channel Value (70mai M310 Plus 4K). Vortex Radar: A119 Mini 2 is its best affordable front-only, E1 Pro S its best 4K front-only.",
+       "why": "Front only, with no rear cable. DashCamTalk 1-Channel Premium: VIOFO A119 Mini 2 (8.0, $119.98) and A119M Pro (7.8, $139.99). 1-Channel Value: 70mai M310 Plus 4K (6.8, $69.99).",
        "source": "https://dashcamtalk.com/best-dash-cams/"
       },
       {
        "value": "2",
-       "why": "Front and rear is the default kit. It is Google's top completion ('best dash cam front and rear', 'best dash cam 2026 front and rear') and the setup ChatGPT defaults to.",
+       "why": "Front and rear is the default kit: Google's second completion and ChatGPT's default pick (A229 Plus).",
        "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20"
       },
       {
        "value": "3",
-       "why": "Adds a cabin camera. Google completes 'best dash cam for uber drivers' and 'with interior camera'. DashCamTalk keeps separate 3-Channel Value (70mai T800) and Premium (VIOFO A329S, Vueroid S1 4K Infinite) picks.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20for%20"
+       "why": "Adds a cabin camera. DashCamTalk 3-Channel Value: 70mai T800. 3-Channel Premium: VIOFO A329S and Vueroid S1 4K Infinite. Google completes 'best dash cam for uber drivers'.",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
       },
       {
        "value": "4",
-       "why": "DashCamTalk's only 4-Channel pick is the Vantrue N5S (two cabin cameras). Botslab and Rexing sell four cameras with left and right views (G980H 4-camera: front 3K plus rear, left and right at 1080p).",
+       "why": "DashCamTalk's only 4-Channel pick is the Vantrue N5S (7.0, $309.99), which has two cabin cameras. Botslab and Rexing sell four-camera kits with left and right views.",
        "source": "https://dashcamtalk.com/best-dash-cams/"
       }
      ]
@@ -2939,40 +2969,41 @@
      "kind": "price",
      "unit": "$",
      "rank": 2,
-     "why": "Google completes 'best dash cam under' with $100, $50, 200, 150, $300 and $75. ChatGPT asked for a budget and split its picks by price gaps ('get the A329S if it is on sale within about $50 of the Pro').",
+     "why": "Google completes 'best dash cam under' with $100, $50, 200, 150, $300 and $75, in that order. ChatGPT's picks are split by price ($119.99 / $229.99 / $329.99 / $399.99). Vortex Radar's FAQ answers 'best dash cam under $150'.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20",
+      "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
      ],
      "breakpoints": [
       {
        "value": "50",
-       "why": "Second completion. DDPAI holds the tier on its own: MINI Pro 2K $39, MINI Pro 3K $49, MINI2X $49, MINI2X 2026 $49 (ddpai.com, 2026-12-08).",
-       "source": "https://www.ddpai.com/en-us/products/mini-pro-3k"
+       "why": "Second completion. Only DDPAI sells here: MINI Pro 3K $49, MINI2X $49, MINI2X 2026 $49 (ddpai.com, 2026-12-08).",
+       "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products.json?limit=60"
       },
       {
        "value": "75",
-       "why": "Seventh completion. 4K front-only kits: DDPAI MINI Pro 4K $59 ($69 with hardwire kit), 70mai M310 Plus 4K $69.99 on Amazon (DashCamTalk's 1-Channel Value pick).",
-       "source": "https://www.ddpai.com/en-us/products/mini-pro-4k"
+       "why": "Seventh completion. 4K front-only kits: DDPAI MINI Pro 4K $59 ($69 with hardwire kit); 70mai M310 Plus 4K $69.99 on Amazon (DashCamTalk 1-Channel Value).",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
       },
       {
        "value": "100",
-       "why": "First completion. Vantrue Element 1 Lite $89.99, Rexing V1-4K $99.99, Rexing M1 Pro mirror $99.99.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20"
+       "why": "First completion. 4K front and rear now reaches this tier: 70mai A810 Lite $89.99 on Amazon (DashCamTalk 2-Channel Value, 7.5). Botslab G300H Pro (3K + 1080p) is $89.99.",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
       },
       {
        "value": "150",
-       "why": "Fourth completion. 4K now lands here front and rear as well: 70mai A900 4K+4K $129.97 on Amazon, Vantrue E1 Pro S $136.99, S1 Pro Max 1CH $135.99, VIOFO A119M Pro $139.99 on Amazon ($209.99 at viofo.com).",
-       "source": "https://www.amazon.com/dp/B0HF3H4W82"
+       "why": "Fourth completion; Vortex Radar answers 'best dash cam under $150' with the A119 Mini 2 and puts the E1 Pro S 'right around $150'.",
+       "source": "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
       },
       {
        "value": "200",
-       "why": "Third completion. VIOFO A229 Plus $167.99 on Amazon, DDPAI Z100 $169, DDPAI Z90 Pro $199, Vantrue S1 Pro Max 4K+2.5K $199.99.",
-       "source": "https://www.ddpai.com/en-us/products/z100"
+       "why": "Third completion. VIOFO A229 Plus is $167.99 on Amazon but $229.99 at viofo.com. Vantrue S1 Pro Max 4K+2.5K is $199.99.",
+       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20under%20"
       },
       {
        "value": "300",
-       "why": "Sixth completion. Ceiling for dual-4K and 3-channel kits outside VIOFO's own store: VIOFO A229 Pro $230.99 on Amazon (Wirecutter's top pick), DDPAI Z100 Pro $249, Vantrue S1 Pro Max 4K+4K $249.99, Miofive S1 Ultra II $259.99, Vantrue N4 Pro S $294.99.",
-       "source": "https://www.vantrue.com/products/s1-pro-max-4k-4k"
+       "why": "Sixth completion. Wirecutter's top pick, the A229 Pro 2CH, is $230.99 on Amazon ($349.99 at viofo.com after Black Friday). S1 Pro Max 4K+4K $249.99.",
+       "source": "https://www.amazon.com/dp/B0CKYFSKNN"
       }
      ]
     },
@@ -2982,16 +3013,16 @@
      "kind": "feature",
      "unit": "mA",
      "rank": 3,
-     "why": "ChatGPT raised parking in 6 of 6 chats. Wirecutter 'required each model to be capable of recording impacts or movement around the car'. 'Best dash cam with parking mode' is the top 'with' completion. Vortex Radar ranks its parking picks by draw.",
+     "why": "ChatGPT asked about parked recording in 6 of 6 chats. Wirecutter requires 24-hour parking monitoring. 'best dash cam with parking mode' is the first 'with' completion, and DashCamTalk names parking as a buying factor.",
      "sources": [
-      "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20",
       "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
      ],
      "breakpoints": [
       {
        "value": "hardwire kit",
-       "why": "Parking mode needs constant power, and the kit usually costs extra. The Element 1 Lite page says 'Hardwire kit sold separately'. Rexing R4 Pro: 'Parking Mode (Requires Hardwire Kit)'. DDPAI charges $10 more for hardwire-kit variants (MINI Pro 4K $59 vs $69).",
-       "source": "https://www.vantrue.com/products/vantrue-e1-lite"
+       "why": "Parking mode needs constant power, usually from a separately sold kit. Rexing C2 Pro: Smart Hardwire Kit 'sold separately'. AZDOME PG17 Max: 'A separately sold 3-lead Type-C hardwire kit… is required'.",
+       "source": "https://www.azdomevip.com/products/azdome-pg17-max-4k-mirror-dash-cam"
       },
       {
        "value": "300-600 mA",
@@ -3000,18 +3031,18 @@
       },
       {
        "value": "40 mA",
-       "why": "VIOFO's claim for the A329S low-power impact detection: under 40 mA at 12.6 V. Vortex Radar says that gives 'over a week' of parking.",
+       "why": "VIOFO's claim for the A329S low-power impact detection (under 40 mA at 12.6 V), which Vortex Radar says gives 'over a week' of parking.",
        "source": "https://viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor"
       },
       {
        "value": "1 mA",
-       "why": "Vortex Radar: the Vueroid S1 and BlackVue Elite 9 draw under 1 mA; the Vueroid can record 'over a year' on a battery pack.",
+       "why": "Vortex Radar: the Vueroid S1 4K Infinite 'draws under 1mA' and wakes 'within about 1 second'; the BlackVue Elite 9 does the same with cloud off.",
        "source": "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
       },
       {
        "value": "radar",
-       "why": "DashCamTalk lists the Thinkware U3000 Pro's parking as 'Buffered, Radar'; Vortex Radar says it 'supports up to 40 days'. DDPAI sells a $80 radar accessory for the N5 Pro and N5 Dual and says it allows 'up to 15 days' of monitoring.",
-       "source": "https://www.ddpai.com/en-us/products/radar-accessory-for-n5-pro-n5-dual-dash-cam"
+       "why": "DashCamTalk lists the Thinkware U3000 Pro's parking as 'Buffered, Radar'; Vortex Radar says 'up to 40 days'. DDPAI's $80 radar accessory claims 'up to 15 days' on the N5 Pro / N5 Dual.",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
       }
      ]
     },
@@ -3021,25 +3052,54 @@
      "kind": "number",
      "unit": "p",
      "rank": 4,
-     "why": "Wirecutter: 'We required a 4K front camera'. ChatGPT asked whether plate detail is worth paying for 4K in 4 of 6 chats. DashCamTalk: 'A good 2K camera can be the value pick, while 4K is worth paying for when front detail and plate capture matter.'",
+     "why": "ChatGPT asked 'does license-plate or forward detail matter enough to pay for 4K?' in 4 of 6 chats. Wirecutter 'required a 4K front camera'. Vortex Radar warns of 'fake 4K' upscaled from 2K sensors.",
      "sources": [
       "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/",
-      "https://dashcamtalk.com/best-dash-cams/"
+      "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
      ],
      "breakpoints": [
       {
        "value": "1080",
-       "why": "Entry level: Vantrue Element 1 Lite, 1920 × 1080 at 30 fps ($89.99).",
-       "source": "https://www.vantrue.com/products/vantrue-e1-lite"
+       "why": "Entry level: Vantrue Element 1 Lite, 1920 × 1080 at 30 fps ($89.99). Wirecutter rules 1080p out.",
+       "source": "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
       },
       {
        "value": "1440",
-       "why": "2K: DashCamTalk's top-scored pick (VIOFO A119 Mini 2, IMX675, 8.0) and ChatGPT's default (A229 Plus).",
+       "why": "2K: DashCamTalk's top score (A119 Mini 2, 8.0) and ChatGPT's default (A229 Plus).",
        "source": "https://dashcamtalk.com/best-dash-cams/"
       },
       {
        "value": "2160",
-       "why": "4K: Wirecutter's requirement. Every DashCamTalk premium pick uses the IMX678; its value 4K picks use the GalaxyCore GC8613.",
+       "why": "4K: Wirecutter's requirement. Every DashCamTalk premium 4K pick uses the IMX678.",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
+      }
+     ]
+    },
+    {
+     "id": "sensor",
+     "label": "image sensor behind the resolution label (night video)",
+     "kind": "feature",
+     "unit": "",
+     "rank": 5,
+     "why": "DashCamTalk prints the sensor for every pick and names 'night readability, through sensor choice (STARVIS 2)' as a buying factor. Google completes 'best 4k dash cam with night vision'.",
+     "sources": [
+      "https://dashcamtalk.com/best-dash-cams/",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%204k%20dash%20cam%20"
+     ],
+     "breakpoints": [
+      {
+       "value": "IMX678",
+       "why": "Sony STARVIS 2, 8 MP, 1/1.8-inch: the 4K sensor in every DashCamTalk premium 4K pick (A119M Pro, A810S, A329S, U3000 Pro, Elite 9).",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
+      },
+      {
+       "value": "IMX675",
+       "why": "Sony STARVIS 2, 5 MP: the 2K sensor (A119 Mini 2, Vantrue N5S, A329T telephoto).",
+       "source": "https://dashcamtalk.com/best-dash-cams/"
+      },
+      {
+       "value": "GC8613",
+       "why": "GalaxyCore 4K sensor in the cheapest 4K kits: M310 Plus 4K (6.8) and A810 Lite (7.5).",
        "source": "https://dashcamtalk.com/best-dash-cams/"
       }
      ]
@@ -3049,26 +3109,49 @@
      "label": "rear camera resolution",
      "kind": "number",
      "unit": "p",
-     "rank": 5,
-     "why": "ChatGPT told shoppers 'the rear remains 2K' on all of its two-camera picks. Google completes 'best 4k dash cam front and rear' as the top 4K query.",
+     "rank": 6,
+     "why": "ChatGPT split its two-camera picks with 'the rear remains 2K'. Google completes 'best 4k dash cam front and rear' first.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%204k%20dash%20cam"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%204k%20dash%20cam%20"
      ],
      "breakpoints": [
       {
        "value": "1080",
-       "why": "Budget rear: Vantrue S1 Pro 2CH (2.5K + 1080p), 70mai A810 Lite (4K + 1080p), DDPAI Z50 Pro (1920 × 1080 at 25 fps).",
-       "source": "https://www.vantrue.com/products/sonnet-1-pro"
+       "why": "Budget rear: Vantrue S1 Pro 2CH, Botslab G300H Pro (3K + 1080p, $89.99), 70mai A810S (4K + 1080p on Amazon).",
+       "source": "https://www.botslab.com/products/g300h-pro-dash-cam"
       },
       {
        "value": "1440",
-       "why": "The rear on every ChatGPT two-camera pick (VIOFO A229 Plus/Pro, A329S).",
+       "why": "The rear on every ChatGPT two-camera pick (A229 Plus/Pro, A329S).",
        "source": "https://viofo.com/products/viofo-a229-plus-2ch-front-and-rear-2k2k-hdr-5ghz-wi-fi-gps-voice-control-dual-dash-camera-with-sony-starvis-2-sensor"
       },
       {
        "value": "2160",
-       "why": "4K rear now from $129.97: 70mai A900 (dual GC8613, Notebookcheck). IMX678 front and rear: Vantrue S1 Pro Max 4K+4K $249.99, DDPAI Z100 Pro $249, Miofive S1 Ultra II $259.99.",
-       "source": "https://www.notebookcheck.net/70mai-launches-two-new-4K-dash-cams-with-built-in-screens-ADAS-and-WiFi-6.1404405.0.html"
+       "why": "4K rear: Vantrue S1 Pro Max 4K+4K (IMX678 both, $249.99), 70mai A900 Ultra (dual IMX678, $399.99 Amazon bundle), 70mai A900 (dual GC8613, $129.97), Rexing C2 Pro ($199.99, sensor not stated).",
+       "source": "https://70mai.store/products/70mai-dash-cam-4k-a900-ultra"
+      }
+     ]
+    },
+    {
+     "id": "telephoto",
+     "label": "a second, zoomed lens that reads plates far ahead",
+     "kind": "feature",
+     "unit": "",
+     "rank": 7,
+     "why": "DashCamTalk now keeps a 'License Plate Capture' category (VIOFO A329T, 7.5, $469.99). ChatGPT: 'if plate capture is your main goal, the premium camera improves your odds'.",
+     "sources": [
+      "https://dashcamtalk.com/best-dash-cams/"
+     ],
+     "breakpoints": [
+      {
+       "value": "2K telephoto, 4x optical",
+       "why": "VIOFO A329T: IMX675 2K telephoto, F2.0, 35° FOV, '4x optical zoom', 2CH $449.99. DDPAI Z100 Pro ($249) and Z100 Master ($349) carry a 2K telephoto claimed '4X+ optical zoom'.",
+       "source": "https://www.viofo.com/products/viofo-a329t-2ch-4k-60fps-2k-telephoto-dashcam"
+      },
+      {
+       "value": "1080p telephoto",
+       "why": "The base DDPAI Z100 ($169) pairs its 4K wide lens with a 1080p telephoto.",
+       "source": "https://www.ddpai.com/en-us/products/z100"
       }
      ]
     },
@@ -3077,39 +3160,59 @@
      "label": "frame rate at the top resolution",
      "kind": "number",
      "unit": "fps",
-     "rank": 6,
-     "why": "ChatGPT offered '4K/60fps for smoother daytime video (disables HDR)' against '4K/30fps with HDR' in 3 of 6 chats.",
+     "rank": 8,
+     "why": "ChatGPT offered '4K/30fps with HDR vs 4K/60fps (disables HDR)' on the A329S in 3 of 6 chats. Vortex Radar notes the Vueroid drops the rear and interior cameras to 15 fps when the front runs at 60.",
      "sources": [
-      "https://viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor"
+      "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
      ],
      "breakpoints": [
       {
        "value": "60",
-       "why": "The A329S records 4K 60 with one or two cameras and drops to 4K 30 with three (its 3CH listing reads '4K 30FPS Front'). The A119 Mini 2 records 2K 60.",
-       "source": "https://viofo.com/products/viofo-a329s-3ch-first-4k-front-2k-wide-210-fov-fisheye-cabin-2k-rear-dash-cam-with-starvis-2-sensor"
+       "why": "A329S and A329T 2CH record 4K 60 (A329T spec: '4K P60 + 2K P30'). The 3-channel versions drop to 4K 30.",
+       "source": "https://www.viofo.com/products/viofo-a329t-2ch-4k-60fps-2k-telephoto-dashcam"
       },
       {
        "value": "25",
-       "why": "Several 'true 4K' kits record below 30: DDPAI Z50 Pro 3840 × 2160 at 25 fps front and rear. The original Miofive S1 Ultra's rear records at 25 fps (Wirecutter).",
+       "why": "Some '4K' kits record below 30 fps (DDPAI Z50 Pro at 25 fps front and rear).",
        "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam"
       }
      ]
     },
     {
-     "id": "lte",
-     "label": "4G remote viewing and parked-car alerts (cloud)",
+     "id": "power_backup",
+     "label": "supercapacitor instead of a battery",
      "kind": "feature",
      "unit": "",
-     "rank": 7,
-     "why": "ChatGPT listed 'remote surveillance / cloud alerts' and 'no subscription' as purposes in 6 of 6 chats. Google completes 'best dash cam with cloud storage' and 'with no subscription'. Vortex Radar keeps a 'best cloud dash cam' slot (BlackVue Elite 9).",
+     "rank": 9,
+     "why": "DashCamTalk buying factor 'capacitor vs. battery, for hot parked cars'. Wirecutter marks the 70mai A810's lithium-ion battery as its drawback. Google completes 'best dash cam with super capacitor'.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20"
+      "https://dashcamtalk.com/best-dash-cams/",
+      "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+     ],
+     "breakpoints": [
+      {
+       "value": "supercapacitor",
+       "why": "Wirecutter: some cams 'forgo a lithium-ion battery and instead use a capacitor', which handles heat better.",
+       "source": "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+      }
+     ]
+    },
+    {
+     "id": "lte",
+     "label": "4G remote viewing, cloud alerts and subscriptions",
+     "kind": "feature",
+     "unit": "",
+     "rank": 10,
+     "why": "ChatGPT listed 'remote surveillance / cloud alerts' and 'no subscription' as purposes in 6 of 6 chats. Google completes 'with cloud storage' and 'with no subscription'. Vortex Radar names Elite 9 best cloud.",
+     "sources": [
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20",
+      "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
      ],
      "breakpoints": [
       {
        "value": "4G module + hardwire kit",
-       "why": "None of the mid-price 4G kits has the radio built into the camera. DDPAI's Z50 Pro Dual 4G ($159) ships a 4G module and SIM, but 'Full 4G functionality requires... the 4G Module and Intelligent Hardwire Kit'. The SIM carries 10 GB for 30 days, then an app subscription. 70mai's A810 Lite needs the UP05 kit and the A900 the UP12 (Amazon bundle $240.88).",
-       "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam"
+       "why": "Mid-price 4G kits add a module: DDPAI Z90 Pro 2CH 4G $249 vs $199 without. Vantrue sells 4G LTE bundles (N5S+VP03+LTE $448.99).",
+       "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products.json?limit=60"
       },
       {
        "value": "add-on module",
@@ -3119,76 +3222,43 @@
      ]
     },
     {
-     "id": "sensor",
-     "label": "image sensor behind the resolution label",
-     "kind": "feature",
-     "unit": "",
-     "rank": 8,
-     "why": "DashCamTalk: 'Prioritize recent Sony STARVIS 2 sensors and proper HDR if night readability is important.' It prints the sensor beside every pick.",
-     "sources": [
-      "https://dashcamtalk.com/best-dash-cams/"
-     ],
-     "breakpoints": [
-      {
-       "value": "IMX678",
-       "why": "Sony STARVIS 2, 8 MP: the 4K sensor in every DashCamTalk premium pick.",
-       "source": "https://dashcamtalk.com/best-dash-cams/"
-      },
-      {
-       "value": "IMX675",
-       "why": "Sony STARVIS 2, 5 MP: the 2K sensor (A119 Mini 2, Vantrue N5S).",
-       "source": "https://dashcamtalk.com/best-dash-cams/"
-      },
-      {
-       "value": "GC8613",
-       "why": "GalaxyCore 4K sensor in the cheapest 4K kits: 70mai M310 Plus 4K (DashCamTalk 6.8), A810 Lite (7.5), and both cameras of the A900 (Notebookcheck).",
-       "source": "https://www.notebookcheck.net/70mai-launches-two-new-4K-dash-cams-with-built-in-screens-ADAS-and-WiFi-6.1404405.0.html"
-      }
-     ]
-    },
-    {
-     "id": "telephoto",
-     "label": "a second, zoomed lens that reads plates far ahead",
-     "kind": "feature",
-     "unit": "",
-     "rank": 9,
-     "why": "DashCamTalk has a 'Best License Plate Capture' category (VIOFO A329T). ChatGPT: 'if plate capture is your main goal, the premium camera improves your odds'.",
-     "sources": [
-      "https://dashcamtalk.com/best-dash-cams/"
-     ],
-     "breakpoints": [
-      {
-       "value": "4x optical, 2K",
-       "why": "VIOFO A229 Pro Tele 3CH $419.99 (2K telephoto, 4x optical). DDPAI Z100 Pro ($249) and Z100 Master ($349) carry a 2K 86 mm-equivalent telephoto with '4X+ optical zoom'. DDPAI claims plates are readable at up to 60 m.",
-       "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/z100-pro"
-      },
-      {
-       "value": "1080p telephoto",
-       "why": "The base DDPAI Z100 ($169) pairs its 4K wide lens with a 1080p telephoto (our record, DDPAI manual).",
-       "source": "https://www.ddpai.com/en-us/products/z100"
-      }
-     ]
-    },
-    {
      "id": "coverage_360",
-     "label": "records all the way around the car (360°)",
+     "label": "records all the way around the car, including side cameras",
      "kind": "feature",
      "unit": "",
-     "rank": 10,
-     "why": "Google completes 'best 360 dash cam', 'with parking mode', 'for pickup truck' and '24 7 recording'. DDPAI and Vantrue each sell a single-unit fisheye 360° camera.",
+     "rank": 11,
+     "why": "Our side-camera page drew 17 visits and 9 buy-link clicks, the most clicks in the cluster. Our 4-channel page drew 18 visits.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20360%20dash%20cam"
+      "https://www.botslab.com/products/g980h-4-channel-dash-cam"
      ],
      "breakpoints": [
-      {
-       "value": "stitched fisheye",
-       "why": "Vantrue E360: two 210° fisheye lenses stitched to 5184 × 1944 (Notebookcheck). DDPAI MINI Vision: one fisheye lens, 3088 × 3088 at 30 fps, '360° Horizontal, 240° Vertical'.",
-       "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/mini-vision"
-      },
       {
        "value": "four separate cameras",
-       "why": "Botslab G980H 4-camera: front 3K plus rear, left and right at 1080p. Botslab calls it 'True 360° Recording'.",
+       "why": "Botslab G980H 4-camera: front 3K plus rear, left and right at 1080p, side cameras magnetic and detachable.",
        "source": "https://www.botslab.com/products/g980h-4-channel-dash-cam"
+      },
+      {
+       "value": "stitched fisheye",
+       "why": "Vantrue E360: two 210° fisheye lenses stitched to 5184 × 1944. DDPAI MINI Vision: one fisheye, '360° Horizontal, 240° Vertical', $249.",
+       "source": "https://r.jina.ai/https://www.ddpai.com/en-us/products/mini-vision"
+      }
+     ]
+    },
+    {
+     "id": "rear_waterproof",
+     "label": "rear camera that can be mounted outside a truck or trailer",
+     "kind": "feature",
+     "unit": "",
+     "rank": 12,
+     "why": "Google completes 'best dash cam for semi trucks', 'for pickup trucks' and 'for trucks'.",
+     "sources": [
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20for%20"
+     ],
+     "breakpoints": [
+      {
+       "value": "waterproof rear",
+       "why": "VIOFO A229 Pro-W, A329SW 3CH, and on Amazon A329WW (4K front + dual 2K waterproof rears 'for heavy-duty trucks'). Vantrue N4 Pro S with the RC09 waterproof rear, $294.99.",
+       "source": "https://viofo.com/products/viofo-a229-pro-w-2ch-4k-front-2k-waterproof-rear-camera-with-dual-sony-starvis-2-sensors"
       }
      ]
     },
@@ -3197,25 +3267,25 @@
      "label": "largest card it takes, and built-in storage",
      "kind": "number",
      "unit": "GB",
-     "rank": 11,
-     "why": "ChatGPT split the A329S from the A229 line on 'optional external SSD support'. Vantrue prints its card ceiling on every listing.",
+     "rank": 13,
+     "why": "ChatGPT split the A329S from the A229s by 'optional external SSD support'. Card-hour questions are one of our page sets.",
      "sources": [
-      "https://www.vantrue.com/products/n4-pro-s"
+      "https://viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor"
      ],
      "breakpoints": [
       {
        "value": "256",
-       "why": "Ceiling on the Botslab G980H dual, the Rexing R4 and the Rexing M1 Pro.",
+       "why": "Ceiling on the Botslab G980H dual and the Rexing R4.",
        "source": "https://www.botslab.com/products/dash-cam-g980h"
       },
       {
        "value": "512",
-       "why": "The common ceiling: Vantrue S1 Pro, DDPAI Z50 Pro, 70mai A900, Botslab G980H 4-camera.",
-       "source": "https://www.vantrue.com/products/sonnet-1-pro"
+       "why": "The common ceiling: Vantrue S1 Pro, Botslab G980H 4-camera, DDPAI Z90 Pro.",
+       "source": "https://www.ddpai.com/en-us/products/z90-pro"
       },
       {
        "value": "1000",
-       "why": "1 TB cards: Vantrue N4 Pro S, N4S and N5S ('Up to 1TB microSD').",
+       "why": "1 TB microSD: Vantrue N4 Pro S, N4S, N5S, S1 Pro Max.",
        "source": "https://www.vantrue.com/products/n4-pro-s"
       },
       {
@@ -3226,56 +3296,20 @@
      ]
     },
     {
-     "id": "rear_waterproof",
-     "label": "rear camera that can be mounted outside a truck or trailer",
-     "kind": "fit",
-     "unit": "",
-     "rank": 12,
-     "why": "Google completes 'best dash cam for semi trucks', 'for pickup trucks' and 'for trucks'. VIOFO sells '-W' waterproof-rear versions of three models.",
-     "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20for%20"
-     ],
-     "breakpoints": [
-      {
-       "value": "waterproof rear",
-       "why": "VIOFO A229 Plus-W $289.99, A229 Pro-W $389.99, A329SW 3CH $529.99. Vantrue N4 Pro S's 2.5K rear is waterproof ($294.99).",
-       "source": "https://viofo.com/products/viofo-a229-pro-w-2ch-4k-front-2k-waterproof-rear-camera-with-dual-sony-starvis-2-sensors"
-      }
-     ]
-    },
-    {
      "id": "mirror",
      "label": "rear-view-mirror screen with a backup camera",
-     "kind": "fit",
-     "unit": "",
-     "rank": 13,
-     "why": "Google completes 'dash cam with backup camera' first among 'dash cam with' queries, plus 'with wireless rear camera'. Mirror units replace the rear-view mirror with a 10-12 inch screen.",
-     "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=dash%20cam%20with%20"
-     ],
-     "breakpoints": [
-      {
-       "value": "10-12 inch mirror screen",
-       "why": "Rexing M1 Pro: 10-inch touch screen, waterproof backup camera, 1440p + 1080p, $99.99. WOLFBOX G840S: 12-inch 4K mirror with backup camera, $129.98 on Amazon.",
-       "source": "https://rexing.com/products/rexing-m1-pro-2k-dual-channel-mirror-dash-cam"
-      }
-     ]
-    },
-    {
-     "id": "power_backup",
-     "label": "supercapacitor instead of a battery",
      "kind": "feature",
-     "unit": "",
+     "unit": "in",
      "rank": 14,
-     "why": "Wirecutter: 'a capacitor-based power supply can provide extra peace of mind in very hot climates'. DashCamTalk says the same. Google completes 'best dash cam with super capacitor'.",
+     "why": "Google completes 'best mirror dash cam', 'best mirror dash cam front and rear' and 'are mirror dashcams any good'. No named hands-on ranking of mirror cams was read (see unsourced).",
      "sources": [
-      "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20mirror%20dash%20cam"
      ],
      "breakpoints": [
       {
-       "value": "supercapacitor",
-       "why": "Wirecutter lists the 70mai A810's lithium-ion battery as its difference from the capacitor picks. Botslab rates the G980H's capacitor for -20 to 70 °C.",
-       "source": "https://www.botslab.com/products/g980h-4-channel-dash-cam"
+       "value": "12-inch mirror",
+       "why": "AZDOME PG17 Max (new 2026-12-04): 12-inch touchscreen mirror, 4K front + 2.5K 'IP68 Waterproof Backup Rear Camera', $159.99. PG17 Pro (IMX678) $249.99.",
+       "source": "https://www.azdomevip.com/products/azdome-pg17-max-4k-mirror-dash-cam"
       }
      ]
     },
@@ -3285,26 +3319,27 @@
      "kind": "feature",
      "unit": "",
      "rank": 15,
-     "why": "Wirecutter considered only models with night vision because 'most interior cameras use IR emitters'. ChatGPT offered rideshare/cabin recording as a purpose.",
+     "why": "ChatGPT listed 'rideshare recording / cabin recording' as a purpose. Google completes 'best dash cam for uber drivers' and 'with interior camera'.",
      "sources": [
-      "https://r.jina.ai/https://www.nytimes.com/wirecutter/reviews/best-dash-cam/"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20dash%20cam%20with%20"
      ],
      "breakpoints": [
       {
        "value": "IR LEDs",
-       "why": "Vantrue N4 Pro S cabin camera: IMX662 with 4 IR LEDs. Rexing R4 side cameras: 4 IR lights each.",
+       "why": "Vantrue N4 Pro S cabin: IMX662 with 4 IR LEDs. VIOFO A329S 3CH: 2K 210° fisheye cabin.",
        "source": "https://www.vantrue.com/products/n4-pro-s"
       }
      ]
     },
     {
-     "id": "mount_size",
-     "label": "where on the windshield the law lets it sit",
+     "id": "mount_fit",
+     "label": "where on the windshield it may sit (state law, and cars with windshield driver-assist cameras)",
      "kind": "fit",
      "unit": "in",
      "rank": 16,
-     "why": "California limits where a windshield device may sit; this decides between a cube camera and a large-screen unit for California buyers.",
+     "why": "Google completes 'best dash cam for subaru with eyesight'. BlackboxMyCar says there is 'no universal approved spot behind the mirror' and that the car's EyeSight manual governs. California law sets the size limits.",
      "sources": [
+      "https://r.jina.ai/https://www.blackboxmycar.com/pages/installing-a-dash-camera-in-a-subaru-around-eyesight-systems",
       "https://california.public.law/codes/vehicle_code_section_26708"
      ],
      "breakpoints": [
@@ -3321,40 +3356,148 @@
      ]
     }
    ],
-   "rules": "Channels means cameras recording at the same moment. Count a cabin camera and a side camera separately: on budget 4-camera kits the side lenses are the cabin lenses turned outward. Read 4K as the pixel count with every camera running. VIOFO's A329S falls from 4K 60 to 4K 30 when a third camera is added, and several 'true 4K' rears record at 25 fps (DDPAI Z50 Pro, original Miofive S1 Ultra). Sensor decides night quality: DashCamTalk treats the IMX678 as premium and the GC8613 (70mai A900, A810 Lite, M310 Plus) as value. Parking draw counts only as a named measurement at 12 V on the battery side (rcg530, SafeDriveSolutions). Maker '15 days' or '40 days' claims, and readings taken on the 5 V USB side, are not comparable. '4G' never means built in at these prices: DDPAI, 70mai and Vantrue all need a module or hardwire kit plus a paid data plan after a trial, so price the whole kit. Traps: DashCamTalk's table shows the 70mai A810 Lite at $89.99, but Amazon sells it at $145.99 without the 4G kit. Amazon ASIN B0HRML7PDF is titled Miofive S1 Ultra but is priced at $269.99, while miofive.com sells that model at $134.99. DDPAI's N5 Dual 2026 page still says 'back in stock by the end of September'.",
+   "rules": "Channels means cameras recording at the same time. Vantrue N5S's four are front, two cabin and rear, not left/right sides, while Botslab G980H and Rexing R4 have true side views. A329T 2CH is front plus telephoto, with no rear camera unless the 6 m cable is used. Resolution labels are not comparable: '4K' can be an IMX678, an IMX415 or a GalaxyCore GC8613. Cite DashCamTalk's spec line or the maker's sensor name. Front resolution counts only with all cameras recording; 3-channel kits drop 4K60 to 4K30. Parking draw counts only as a named measurement with voltage (rcg530, SafeDriveSolutions on DashCamTalk). Maker 'under 1 mA' or '40 mA' figures are claims; say so. Price traps: VIOFO's own store is $60-120 above Amazon after Black Friday (A229 Pro $349.99 vs $230.99). 70mai's A810S Amazon listing is more than 15% over 70mai.store. Vantrue's S1 Pro Max proxy page says 'sold out' while .js says available. Vantrue sells N4S and N4 Pro S in RC09 and RC18 rear-camera listings at different prices; whether RC18 is waterproof is unverified. Price parking-ready totals with the kit, because most cams need one sold separately.",
    "news": [
     {
-     "date": "2026-12-04",
-     "what": "Miofive S1 Ultra II launched in the US: dual IMX678 4K at 30 fps, 140°, 128 GB card, $269.99 (miofive.com shows $259.99 on 2026-12-08).",
-     "source": "https://androidguys.com/news/miofive-s1-ultra-ii-brings-dual-4k-dash-cam-recording-to-us-and-uk-drivers/"
-    },
-    {
-     "date": "2026-12-04",
-     "what": "DDPAI newsroom post on its SEMA lineup: Z100 Master, Z100 Pro, MINI Vision (first 360°) and N5 Pro with radar and 4G. The US store now lists the Z100 Master at $349, the Z100 Pro at $249 and the MINI Vision at $249.",
-     "source": "https://www.ddpai.com/en-us/blogs/newsroom/ddpai-showcases-its-latest-dash-cam-innovations-at-sema-2026"
+     "date": "2026-12-08",
+     "what": "Thinkware U.S. holiday sale: U3000 PRO $549.99 (MSRP $579.99) Dec 7-20 on its store; U3000 $479.99 Dec 14-27",
+     "source": "https://menafn.com/1112078678/THE-DASH-CAM-THINKWARE-Announces-Holiday-Sale-Offers-In-The-US-And-Canada"
     },
     {
      "date": "2026-12-08",
-     "what": "Vortex Radar's best-dashcams page, stamped 'Last Updated: December 2026', names the Vantrue E1 Pro S its best 4K front-only camera, 'right around $150'.",
-     "source": "https://r.jina.ai/https://www.vortexradar.com/best-dashcams/"
+     "what": "DashCamTalk's best-of page now has a 'License Plate Capture' category, picking the VIOFO A329T (7.5, $469.99)",
+     "source": "https://dashcamtalk.com/best-dash-cams/"
     },
     {
      "date": "2026-12-08",
-     "what": "70mai A900 4K+4K costs $129.97 on Amazon (list $199.99, not Prime-only); 70mai.store has it at $159.",
-     "source": "https://www.amazon.com/dp/B0HF3H4W82"
+     "what": "VIOFO store prices after Black Friday (ended Nov 30): A229 Pro 2CH $349.99 (BF $239.99), A229 Plus 2CH $229.99, A119 Mini 2 $159.99; Amazon well below (A229 Pro $230.99, A229 Plus $167.99, Mini 2 $119.98)",
+     "source": "https://www.amazon.com/dp/B0CKYFSKNN"
     },
     {
      "date": "2026-12-08",
-     "what": "Vantrue S1 Pro Max 4K + 4K rose from $239.99 (2026-12-07) to $249.99.",
+     "what": "Vantrue S1 Pro Max 4K + 4K now $249.99 (record $239.99)",
      "source": "https://www.vantrue.com/products/s1-pro-max-4k-4k"
     },
     {
+     "date": "2026-12-04",
+     "what": "AZDOME lists the PG17 Max 12-inch mirror dash cam, 4K front + 2.5K IP68 backup camera, $159.99",
+     "source": "https://www.azdomevip.com/products/azdome-pg17-max-4k-mirror-dash-cam"
+    },
+    {
+     "date": "2026-11-30",
+     "what": "Vantrue lists Nexus 4S (RC18) at $249.99 and Nexus 4 Pro S (RC18) at $339.99",
+     "source": "https://www.vantrue.com/products/n4s-rc18"
+    },
+    {
+     "date": "2026-11-24",
+     "what": "Botslab lists the G300H Pro, 3K front + 1080p rear, $89.99",
+     "source": "https://www.botslab.com/products/g300h-pro-dash-cam"
+    },
+    {
      "date": "2026-12-08",
-     "what": "Vueroid S1 4K Infinite on Amazon went back to $429.99, from $339.99 on 2026-12-01.",
-     "source": "https://www.amazon.com/dp/B0DXF8CYNY"
+     "what": "70mai A900 Ultra (dual IMX678) sells on Amazon as a bundle with 128 GB card, CPL and UP12 kit for $399.99; 70mai.store's bundle is $499.99 on pre-order",
+     "source": "https://www.amazon.com/dp/B0HKVK9T9L"
     }
    ],
    "field": [
+    {
+     "product": "VIOFO A229 Plus 2CH",
+     "brand": "VIOFO",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.viofo.com/products/viofo-a229-plus-2ch-front-and-rear-2k2k-hdr-5ghz-wi-fi-gps-voice-control-dual-dash-camera-with-sony-starvis-2-sensor",
+     "price": 229.99,
+     "price_note": "$229.99 (viofo.com); $167.99 Amazon B0CKX14L34",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "1440",
+      "rear_res": "1440",
+      "sensor": "IMX675 x2",
+      "power_backup": "supercapacitor"
+     }
+    },
+    {
+     "product": "VIOFO A229 Pro 2CH",
+     "brand": "VIOFO",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.viofo.com/products/viofo-a229-pro-2ch-front-and-rear-4k-2k-hdr-dual-dash-cam-with-sony-starvis-2-sensors",
+     "price": 349.99,
+     "price_note": "$349.99 (viofo.com); $230.99 Amazon B0CKYFSKNN",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "2160",
+      "rear_res": "1440",
+      "sensor": "IMX678 front",
+      "power_backup": "supercapacitor"
+     }
+    },
+    {
+     "product": "VIOFO A329S 2CH",
+     "brand": "VIOFO",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.viofo.com/products/viofo-a329s-2ch-4k-60fps-2k-hdr-dash-cam-with-sony-starvis-2-sensor",
+     "price": 459.99,
+     "price_note": "$459.99 (viofo.com); $373.99 Amazon B0FFT3YBH7; 3CH $519.99",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2 (3CH version)",
+      "front_res": "2160",
+      "fps": "60 (30 with 3CH)",
+      "parking": "LPID under 40 mA claimed; SafeDrive 39 mA 2CH",
+      "storage": "SSD support"
+     }
+    },
+    {
+     "product": "VIOFO A329T 2CH (front + telephoto)",
+     "brand": "VIOFO",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.viofo.com/products/viofo-a329t-2ch-4k-60fps-2k-telephoto-dashcam",
+     "price": 449.99,
+     "price_note": "$449.99 (viofo.com); 3CH $519.99; Amazon 3CH B0GXVK4KRM $469.99",
+     "price_read": "2026-12-08",
+     "figures": {
+      "telephoto": "2K IMX675, 35° FOV, 4x optical",
+      "front_res": "2160 (IMX678, 60 fps)",
+      "channels": "2: front + telephoto"
+     }
+    },
+    {
+     "product": "VIOFO A119 Mini 2",
+     "brand": "VIOFO",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.viofo.com/products/viofo-a119-mini-2-voice-control-2k-60fps-5ghz-wifi-dash-camera-with-sony-starvis-2-image-sensor-hdr-super-night-sensibility",
+     "price": 159.99,
+     "price_note": "$159.99 (viofo.com); $119.98 Amazon B0C5MVB7NX",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "1",
+      "front_res": "1440",
+      "fps": "60",
+      "sensor": "IMX675",
+      "parking": "buffered; no low-power mode"
+     }
+    },
+    {
+     "product": "VIOFO A119M Pro",
+     "brand": "VIOFO",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.amazon.com/dp/B0FY1PQ1GR",
+     "price": 139.99,
+     "price_note": "$139.99 Amazon (viofo.com $209.99)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "1",
+      "front_res": "2160",
+      "sensor": "IMX678"
+     }
+    },
     {
      "product": "Vantrue Element 1 Pro S",
      "brand": "Vantrue",
@@ -3366,136 +3509,9 @@
      "price_read": "2026-12-08",
      "figures": {
       "channels": "1",
-      "front_res": "2160 (IMX678)",
-      "parking": "7 mA low-power collision (rcg530, per our record)",
-      "fps": "30, no 60 fps mode (DashCamGuys, per our record)"
-     }
-    },
-    {
-     "product": "VIOFO A119M Pro",
-     "brand": "VIOFO",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FY1PQ1GR",
-     "price": 139.99,
-     "price_note": "$139.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "1",
-      "front_res": "2160 (IMX678)",
-      "price": "$209.99 at viofo.com"
-     }
-    },
-    {
-     "product": "VIOFO A119 Mini 2",
-     "brand": "VIOFO",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://viofo.com/products/viofo-a119-mini-2-voice-control-2k-60fps-5ghz-wifi-dash-camera-with-sony-starvis-2-image-sensor-hdr-super-night-sensibility",
-     "price": 159.99,
-     "price_note": "$159.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "1",
-      "front_res": "1440 (IMX675)",
-      "fps": "60"
-     }
-    },
-    {
-     "product": "70mai M310 Plus 4K",
-     "brand": "70mai",
-     "id": "70mai-m310-plus-4k",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B07F245PS1",
-     "price": 69.99,
-     "price_note": "$69.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "1",
-      "front_res": "2160 (GC8613)",
-      "power_backup": "battery"
-     }
-    },
-    {
-     "product": "DDPAI MINI Pro 4K",
-     "brand": "DDPAI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.ddpai.com/en-us/products/mini-pro-4k",
-     "price": 59.0,
-     "price_note": "$59.00 ($69.00 with hardwire kit)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "1",
-      "front_res": "4K (DDPAI label; no pixel count or sensor on the page)",
-      "power_backup": "supercapacitor"
-     }
-    },
-    {
-     "product": "70mai A900 (4K + 4K)",
-     "brand": "70mai",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0HF3H4W82",
-     "price": 129.97,
-     "price_note": "$129.97",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2",
-      "front_res": "2160 (GC8613)",
-      "rear_res": "2160 (GC8613)",
-      "fps": "30 front and rear (70mai)",
-      "lte": "needs UP12 kit",
-      "price": "$159.00 at 70mai.store"
-     }
-    },
-    {
-     "product": "VIOFO A229 Plus 2CH",
-     "brand": "VIOFO",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0CKX14L34",
-     "price": 167.99,
-     "price_note": "$167.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2",
-      "front_res": "1440",
-      "rear_res": "1440",
-      "price": "$229.99 at viofo.com"
-     }
-    },
-    {
-     "product": "VIOFO A229 Pro 2CH",
-     "brand": "VIOFO",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0CKYFSKNN",
-     "price": 230.99,
-     "price_note": "$230.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2",
       "front_res": "2160",
-      "rear_res": "1440",
-      "price": "$349.99 at viofo.com"
-     }
-    },
-    {
-     "product": "VIOFO A329S 2CH",
-     "brand": "VIOFO",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FFT3YBH7",
-     "price": 373.99,
-     "price_note": "$373.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2 (3CH version $519.99 at viofo.com)",
-      "front_res": "2160 (IMX678)",
-      "fps": "60 with 1-2 cameras",
-      "parking": "under 40 mA claim",
-      "price": "$459.99 at viofo.com"
+      "sensor": "IMX678",
+      "parking": "7 mA at 12.6 V (rcg530)"
      }
     },
     {
@@ -3509,105 +3525,57 @@
      "price_read": "2026-12-08",
      "figures": {
       "channels": "2",
-      "front_res": "2160 (IMX678)",
-      "rear_res": "2160 (IMX678)",
-      "fps": "30 on each camera (EricSan, per our record)"
+      "front_res": "2160",
+      "rear_res": "2160",
+      "sensor": "IMX678 x2",
+      "fps": "30 each (EricSan)"
      }
     },
     {
-     "product": "DDPAI Z100 Pro",
-     "brand": "DDPAI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.ddpai.com/en-us/products/z100-pro",
-     "price": 249.0,
-     "price_note": "$249.00 ($269.00 with hardwire kit)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2 (3 video channels)",
-      "front_res": "2160 wide (IMX678) + 2K telephoto 86 mm",
-      "rear_res": "2160 (IMX678)",
-      "telephoto": "2K, 4X+ optical",
-      "lte": "needs 4G GPS Dock Pro",
-      "power_backup": "supercapacitor"
-     }
-    },
-    {
-     "product": "Miofive S1 Ultra II",
-     "brand": "Miofive",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://www.miofive.com/products/miofive-s1-ultra-ii-us",
-     "price": 259.99,
-     "price_note": "$259.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2",
-      "front_res": "2160 (IMX678)",
-      "rear_res": "2160 (IMX678)",
-      "fps": "30 both (AndroidGuys)",
-      "storage": "128 GB card included"
-     }
-    },
-    {
-     "product": "DDPAI Z100 Front & Rear",
-     "brand": "DDPAI",
-     "id": "ddpai-z100-front-rear",
+     "product": "Vantrue S1 Pro Max 4K + 2.5K",
+     "brand": "Vantrue",
+     "id": "vantrue-s1-pro-max-4k-2-5k",
      "link_kind": "program",
-     "url": "https://www.ddpai.com/en-us/products/z100",
-     "price": 169.0,
-     "price_note": "$169.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2 (3 video channels)",
-      "front_res": "2160 wide + 1080p telephoto",
-      "rear_res": "1080"
-     }
-    },
-    {
-     "product": "DDPAI Z100 Master",
-     "brand": "DDPAI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.ddpai.com/en-us/products/z100-master",
-     "price": 349.0,
-     "price_note": "$349.00 (Front & Rear); $419.00 with cabin",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2 or 3",
-      "front_res": "2160 wide (IMX678, F1.0-F2.0) + 2K telephoto 86 mm",
-      "rear_res": "2160 (IMX678)",
-      "telephoto": "2K, 4X+ optical"
-     }
-    },
-    {
-     "product": "Thinkware U3000 Pro 2CH",
-     "brand": "Thinkware",
-     "id": "thinkware-u3000-pro-2ch",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FP137YT4",
-     "price": 549.99,
-     "price_note": "$549.99",
+     "url": "https://www.vantrue.com/products/s1-pro-max-4k-4k",
+     "price": 199.99,
+     "price_note": "$199.99",
      "price_read": "2026-12-08",
      "figures": {
       "channels": "2",
-      "front_res": "2160 (IMX678), 1440 at 60 fps",
-      "parking": "radar, 7 mA (SafeDriveSolutions, per our record)"
+      "front_res": "2160",
+      "rear_res": "1440",
+      "sensor": "IMX678 front"
      }
     },
     {
-     "product": "Vueroid S1 4K Infinite 2CH",
-     "brand": "Vueroid",
-     "id": "vueroid-s1-4k-infinite-2ch-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0DXF8CYNY",
-     "price": 429.99,
-     "price_note": "$429.99",
+     "product": "Vantrue Nexus 5S (N5S)",
+     "brand": "Vantrue",
+     "id": "vantrue-nexus-5s-256gb-bundle",
+     "link_kind": "program",
+     "url": "https://www.vantrue.com/products/bundle-n5s-256gb",
+     "price": 399.99,
+     "price_note": "$399.99 with 256 GB (bare $459.99); Amazon B0F8BWJHW4 $309.99",
      "price_read": "2026-12-08",
      "figures": {
-      "channels": "2 (3CH version exists)",
-      "front_res": "2160 (IMX678), 60 fps per listing title",
-      "parking": "1 mA (rcg530, per our record)"
+      "channels": "4 (front, 2 cabin, rear)",
+      "front_res": "1944",
+      "sensor": "IMX675/IMX662",
+      "storage": "1000"
+     }
+    },
+    {
+     "product": "Vantrue Nexus 4S (RC18 listing)",
+     "brand": "Vantrue",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.vantrue.com/products/n4s-rc18",
+     "price": 249.99,
+     "price_note": "$249.99",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "3",
+      "sensor": "triple IMX675",
+      "parking": "10 s buffered motion detection"
      }
     },
     {
@@ -3621,25 +3589,178 @@
      "price_read": "2026-12-08",
      "figures": {
       "channels": "3",
-      "front_res": "2160 (IMX678)",
-      "rear_res": "1440 waterproof",
-      "cabin_ir": "4 IR LEDs",
-      "storage": "1 TB"
+      "front_res": "2160",
+      "rear_res": "1440 waterproof (RC09)",
+      "cabin_ir": "IMX662, 4 IR LEDs",
+      "storage": "1000"
      }
     },
     {
-     "product": "Vantrue Nexus 5S",
-     "brand": "Vantrue",
-     "id": "vantrue-nexus-5s",
-     "link_kind": "program",
-     "url": "https://www.vantrue.com/products/n5s",
-     "price": 459.99,
-     "price_note": "$459.99",
+     "product": "70mai A810 Lite",
+     "brand": "70mai",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0GTTTW5XH",
+     "price": 89.99,
+     "price_note": "$89.99 Amazon (70mai.store $149.99)",
      "price_read": "2026-12-08",
      "figures": {
-      "channels": "4",
-      "front_res": "1944 (IMX675)",
-      "storage": "1 TB"
+      "channels": "2",
+      "front_res": "2160",
+      "sensor": "GC8613"
+     }
+    },
+    {
+     "product": "70mai A810S",
+     "brand": "70mai",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://70mai.store/products/4k-a810s",
+     "price": 139.99,
+     "price_note": "$139.99 front (70mai.store); Amazon F+R B0C9TBZF8X $209.99 is >15% over store",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "2160",
+      "sensor": "IMX678",
+      "power_backup": "supercapacitor"
+     }
+    },
+    {
+     "product": "70mai A900",
+     "brand": "70mai",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0HF3H4W82",
+     "price": 129.97,
+     "price_note": "$129.97",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "2160",
+      "rear_res": "2160",
+      "sensor": "GC8613 x2 (Notebookcheck)"
+     }
+    },
+    {
+     "product": "70mai A900 Ultra (bundle with 128 GB, CPL, UP12 kit)",
+     "brand": "70mai",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0HKVK9T9L",
+     "price": 399.99,
+     "price_note": "$399.99 Amazon (70mai.store bundle $499.99, pre-order)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "2160",
+      "rear_res": "2160",
+      "sensor": "IMX678 x2"
+     }
+    },
+    {
+     "product": "70mai M310 Plus 4K",
+     "brand": "70mai",
+     "id": "70mai-m310-plus-4k",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B07F245PS1",
+     "price": 69.99,
+     "price_note": "$69.99",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "1",
+      "front_res": "2160",
+      "sensor": "GC8613",
+      "power_backup": "battery"
+     }
+    },
+    {
+     "product": "Thinkware U3000 Pro 2CH",
+     "brand": "Thinkware",
+     "id": "thinkware-u3000-pro-2ch",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0FP137YT4",
+     "price": 549.99,
+     "price_note": "$549.99",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "2160",
+      "rear_res": "1440",
+      "parking": "radar"
+     }
+    },
+    {
+     "product": "Vueroid S1 4K Infinite 2CH",
+     "brand": "Vueroid",
+     "id": "vueroid-s1-4k-infinite-2ch-amazon",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0DXF8CYNY",
+     "price": 429.99,
+     "price_note": "$429.99",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "2",
+      "front_res": "2160",
+      "parking": "1 mA at 12.6 V (rcg530)"
+     }
+    },
+    {
+     "product": "DDPAI Z100 Pro Front & Rear",
+     "brand": "DDPAI",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.ddpai.com/en-us/products/z100-pro",
+     "price": 249.0,
+     "price_note": "$249 ($269 with hardwire kit)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "telephoto": "2K, '4X+ optical zoom' (DDPAI)",
+      "front_res": "2160"
+     }
+    },
+    {
+     "product": "DDPAI Z100 Front & Rear",
+     "brand": "DDPAI",
+     "id": "ddpai-z100-front-rear",
+     "link_kind": "program",
+     "url": "https://www.ddpai.com/en-us/products/z100",
+     "price": 169.0,
+     "price_note": "$169",
+     "price_read": "2026-12-08",
+     "figures": {
+      "telephoto": "1080p",
+      "front_res": "2160"
+     }
+    },
+    {
+     "product": "DDPAI Z90 Pro 3CH",
+     "brand": "DDPAI",
+     "id": "ddpai-z90-pro",
+     "link_kind": "program",
+     "url": "https://www.ddpai.com/en-us/products/z90-pro",
+     "price": 229.0,
+     "price_note": "$229 (2CH $199)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "3",
+      "front_res": "2160",
+      "sensor": "IMX678 front",
+      "storage": "64 eMMC + 512"
+     }
+    },
+    {
+     "product": "DDPAI MINI Pro 4K",
+     "brand": "DDPAI",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.ddpai.com/en-us/products/mini-pro-4k",
+     "price": 59.0,
+     "price_note": "$59 ($69 with hardwire kit)",
+     "price_read": "2026-12-08",
+     "figures": {
+      "channels": "1",
+      "front_res": "2160 (DDPAI label; no pixel count on page)"
      }
     },
     {
@@ -3649,149 +3770,50 @@
      "link_kind": "program",
      "url": "https://www.botslab.com/products/g980h-4-channel-dash-cam",
      "price": 239.99,
-     "price_note": "$239.99 ($196.80 with AA18, cart test 2026-12-07)",
+     "price_note": "$239.99 ($196.80 with AA18)",
      "price_read": "2026-12-08",
      "figures": {
-      "channels": "4",
+      "channels": "4 (front, rear, left, right)",
       "front_res": "1620 (3K)",
-      "coverage_360": "4 separate cameras",
-      "storage": "128 GB included, up to 512 GB"
+      "coverage_360": "four separate cameras"
      }
     },
     {
-     "product": "Botslab G980H 3-Channel",
-     "brand": "Botslab",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.botslab.com/products/botslab-dash-cam-g980h-multi-channel-3-cameras",
-     "price": 223.99,
-     "price_note": "$223.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "3",
-      "front_res": "2160",
-      "rear_res": "1080",
-      "storage": "128 GB included"
-     }
-    },
-    {
-     "product": "Vantrue E360",
-     "brand": "Vantrue",
-     "id": "vantrue-e360",
+     "product": "Rexing R4-RD",
+     "brand": "Rexing",
+     "id": "rexing-r4-rd",
      "link_kind": "program",
-     "url": "https://www.vantrue.com/products/e360",
-     "price": 134.99,
-     "price_note": "$134.99",
+     "url": "https://rexing.com/",
+     "price": 279.99,
+     "price_note": "$279.99 ($259.99 at checkout)",
      "price_read": "2026-12-08",
      "figures": {
-      "coverage_360": "two 210° fisheyes, 5184 × 1944 stitched (Notebookcheck, per our record)"
-     }
-    },
-    {
-     "product": "DDPAI MINI Vision",
-     "brand": "DDPAI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.ddpai.com/en-us/products/mini-vision",
-     "price": 249.0,
-     "price_note": "$249.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "coverage_360": "single fisheye, 3088 × 3088 at 30 fps, 360° × 240°",
-      "storage": "512 GB",
-      "power_backup": "supercapacitor"
-     }
-    },
-    {
-     "product": "DDPAI Z50 Pro Dual 4G",
-     "brand": "DDPAI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.ddpai.com/en-us/products/z50-pro-4k-dash-cam",
-     "price": 159.0,
-     "price_note": "$159.00 (Dual 4G variant); $129.00 front only",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2",
-      "front_res": "2160 at 25 fps",
-      "rear_res": "1080 at 25 fps",
-      "lte": "4G module + SIM in box; needs Intelligent Hardwire Kit; 10 GB for 30 days, then app subscription"
-     }
-    },
-    {
-     "product": "70mai A810 Lite",
-     "brand": "70mai",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0HL3B6BYP",
-     "price": 145.99,
-     "price_note": "$145.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "channels": "2",
-      "front_res": "2160 (GC8613)",
-      "rear_res": "1080",
-      "lte": "needs UP05 kit (not in box)"
-     }
-    },
-    {
-     "product": "WOLFBOX G840S mirror dash cam",
-     "brand": "WOLFBOX",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0811Q28N6",
-     "price": 129.98,
-     "price_note": "$129.98",
-     "price_read": "2026-12-08",
-     "figures": {
-      "mirror": "12-inch 4K mirror with backup camera, GPS, 32 GB card"
+      "channels": "4 (front, rear, left, right)",
+      "front_res": "1080",
+      "parking": "360° motion monitor, hardwire kit in box"
      }
     }
    ],
    "questions": [
     {
-     "id": "low-power-parking",
-     "question": "which dash cam has a parking mode that draws under 40 mA so it won't drain the car battery",
+     "id": "under-100",
+     "question": "best dash cam under $100",
      "axes": {
-      "parking": "40 mA"
+      "price": "100"
      },
-     "why": "Vortex Radar puts traditional parking modes at 300-600 mA. VIOFO claims under 40 mA for its low-power mode; the Vueroid S1 and BlackVue Elite 9 draw under 1 mA.",
+     "why": "First Google completion. 4K front and rear now lands under $100 on Amazon (DashCamTalk's 2-Channel Value pick at $89.99).",
      "top3": [
       {
-       "product": "Vueroid S1 4K Infinite",
-       "why": "1 mA at 12.6 V (rcg530); Vortex Radar's longest-term parking pick"
+       "product": "70mai A810 Lite",
+       "why": "4K front and rear for $89.99; DashCamTalk 2-Channel Value 7.5"
       },
       {
-       "product": "BlackVue Elite 9",
-       "why": "1 mA (rcg530); Vortex Radar under 1 mA"
+       "product": "70mai M310 Plus 4K",
+       "why": "4K front-only for $69.99; DashCamTalk 1-Channel Value 6.8"
       },
       {
-       "product": "Thinkware U3000 Pro",
-       "why": "radar parking, 7 mA (SafeDriveSolutions, per our record)"
-      }
-     ],
-     "page": "https://dealectric.com/dash-cam-parking-mode-under-40-ma-battery-drain"
-    },
-    {
-     "id": "4k-front-4k-rear",
-     "question": "best dash cam with 4K front and 4K rear",
-     "axes": {
-      "rear_res": "2160",
-      "sensor": "IMX678"
-     },
-     "why": "A 4K rear is the step above the 2K rear on every ChatGPT pick. Three IMX678-on-both-ends kits now sit between $249 and $260, and a GC8613 pair costs $129.97.",
-     "top3": [
-      {
-       "product": "Vantrue S1 Pro Max 4K + 4K",
-       "why": "IMX678 front and rear, 30 fps on each with both recording (EricSan), $249.99"
-      },
-      {
-       "product": "DDPAI Z100 Pro",
-       "why": "IMX678 front and rear plus a 2K 86 mm telephoto, $249; no fps or bitrate measured yet"
-      },
-      {
-       "product": "Miofive S1 Ultra II",
-       "why": "IMX678 front and rear, 30 fps claimed, 128 GB card, $259.99 at miofive.com; no program"
+       "product": "DDPAI MINI Pro 4K",
+       "why": "4K-labelled front-only, $59 ($69 with hardwire kit); no reviewer score"
       }
      ],
      "page": null
@@ -3802,282 +3824,136 @@
      "axes": {
       "price": "150"
      },
-     "why": "$150 is a Google 'under' completion, and Vortex Radar places its best 4K front-only pick 'right around $150'. Below it a buyer now gets either a premium 4K front-only camera or a value-sensor 4K + 4K pair.",
+     "why": "Fourth completion. Vortex Radar's FAQ answers this exact question with the A119 Mini 2.",
      "top3": [
       {
-       "product": "Vantrue Element 1 Pro S",
-       "why": "Vortex Radar's best 4K front-only; IMX678; 7 mA parking; $136.99"
+       "product": "VIOFO A119 Mini 2",
+       "why": "DashCamTalk's highest score (8.0), 2K 60 IMX675, $119.98 on Amazon"
       },
       {
        "product": "VIOFO A119M Pro",
-       "why": "DashCamTalk 1-Channel Premium 7.8; IMX678; $139.99 on Amazon"
+       "why": "4K IMX678, DashCamTalk 7.8, $139.99 on Amazon"
+      },
+      {
+       "product": "Vantrue Element 1 Pro S",
+       "why": "4K IMX678, Vortex Radar best 4K front-only, 7 mA parking (rcg530), $136.99"
+      }
+     ],
+     "page": "https://dealectric.com/best-dash-cam-under-150"
+    },
+    {
+     "id": "under-200-front-rear",
+     "question": "best front and rear dash cam under $200",
+     "axes": {
+      "price": "200",
+      "channels": "2"
+     },
+     "why": "'best dash cam under 200' is the third completion and front and rear is the default kit. ChatGPT's default A229 Plus fits only at Amazon's $167.99.",
+     "top3": [
+      {
+       "product": "VIOFO A229 Plus 2CH",
+       "why": "Dual IMX675 2K, supercapacitor; Vortex Radar best affordable front and rear; $167.99 Amazon"
+      },
+      {
+       "product": "Vantrue S1 Pro Max 4K + 2.5K",
+       "why": "IMX678 4K front, 1440p rear, $199.99"
       },
       {
        "product": "70mai A900",
-       "why": "4K front + 4K rear for $129.97; GC8613 sensors"
+       "why": "4K front and rear (dual GC8613) for $129.97"
       }
      ],
      "page": null
     },
     {
-     "id": "under-75",
-     "question": "best 4K dash cam under $75",
+     "id": "under-300",
+     "question": "best dash cam under $300",
      "axes": {
-      "price": "75",
-      "front_res": "2160"
+      "price": "300"
      },
-     "why": "$75 is a Google completion. It is the tier where 4K front-only cameras start: DDPAI MINI Pro 4K $59 and 70mai M310 Plus 4K $69.99.",
-     "top3": [
-      {
-       "product": "70mai M310 Plus 4K",
-       "why": "DashCamTalk 1-Channel Value pick (6.8), GC8613, $69.99"
-      },
-      {
-       "product": "DDPAI MINI Pro 4K",
-       "why": "4K front, supercapacitor, $59 ($69 with hardwire kit)"
-      },
-      {
-       "product": "DDPAI MINI2X 2K",
-       "why": "2K, rotatable lens, supercapacitor, $49"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "telephoto",
-     "question": "which dash cam has a telephoto lens to read license plates far ahead",
-     "axes": {
-      "telephoto": "4x optical, 2K"
-     },
-     "why": "A second, zoomed front lens is the only hardware aimed at plate capture. DashCamTalk keeps a License Plate Capture category; DDPAI claims plates are readable at up to 60 m with its 86 mm lens.",
-     "top3": [
-      {
-       "product": "VIOFO A329T",
-       "why": "DashCamTalk's Best License Plate Capture, 7.5, $469.99"
-      },
-      {
-       "product": "DDPAI Z100 Master",
-       "why": "2K 86 mm telephoto, F1.0-F2.0 IMX678 wide lens, 4K rear, $349"
-      },
-      {
-       "product": "DDPAI Z100 Pro",
-       "why": "2K 86 mm telephoto, IMX678 4K front and rear, $249"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "product-z100",
-     "question": "cheapest dash cam with a telephoto lens, front and rear, launched November 2026",
-     "axes": {
-      "telephoto": "1080p telephoto"
-     },
-     "why": "Lowest-priced telephoto kit at $169.",
-     "top3": [
-      {
-       "product": "DDPAI Z100",
-       "why": "telephoto front from $169"
-      }
-     ],
-     "page": "https://dealectric.com/ddpai-z100-front-rear"
-    },
-    {
-     "id": "product-z100-pro",
-     "question": "dash cam with 4K front and rear plus a telephoto lens under $250",
-     "axes": {
-      "rear_res": "2160",
-      "telephoto": "4x optical, 2K"
-     },
-     "why": "It places second on the 4K-front-and-rear line and third on the telephoto line, and DDPAI showed it at SEMA (newsroom post 2026-12-04).",
-     "top3": [
-      {
-       "product": "DDPAI Z100 Pro",
-       "why": "IMX678 wide + 2K 86 mm telephoto + IMX678 4K rear, supercapacitor, 3-inch screen, $249"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "product-z100-master",
-     "question": "dash cam with a telephoto lens and variable aperture, front, rear and cabin",
-     "axes": {
-      "telephoto": "4x optical, 2K"
-     },
-     "why": "It places second on the telephoto line. It is DDPAI's flagship from SEMA; Digital Camera World said on 2026-11-02 it was sold only in Saudi Arabia, and it is now on the US store.",
-     "top3": [
-      {
-       "product": "DDPAI Z100 Master",
-       "why": "F1.0-F2.0 IMX678 4K wide + 2K 86 mm telephoto + 4K IMX678 rear; $349, $419 with cabin camera"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "360-dash-cam",
-     "question": "best 360 degree dash cam",
-     "axes": {
-      "coverage_360": "stitched fisheye"
-     },
-     "why": "Two kinds of 360° camera now compete: one-unit fisheye cameras (Vantrue E360 at 5184 × 1944 stitched, DDPAI MINI Vision at 3088 × 3088) and four separate cameras (Botslab G980H).",
-     "top3": [
-      {
-       "product": "Vantrue E360",
-       "why": "two 210° STARVIS 2 fisheyes stitched to 5184 × 1944, 8 IR lights, $134.99"
-      },
-      {
-       "product": "DDPAI MINI Vision",
-       "why": "one fisheye, 3088 × 3088 at 30 fps, 360° × 240°, supercapacitor, $249"
-      },
-      {
-       "product": "Botslab G980H 4-Camera",
-       "why": "3K front + three 1080p cameras, $196.80 with AA18"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "product-mini-vision",
-     "question": "single-lens 360 degree dash cam that sees the cabin and side windows",
-     "axes": {
-      "coverage_360": "single fisheye"
-     },
-     "why": "DDPAI's first 360° camera, shown at SEMA (newsroom 2026-12-04). It places second on the 360° line.",
-     "top3": [
-      {
-       "product": "DDPAI MINI Vision",
-       "why": "3088 × 3088 at 30 fps, 1/2-inch sensor, F2.0, 360° × 240°, up to 512 GB, $249"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "product-mini-pro-4k",
-     "question": "cheapest 4K front dash cam with a supercapacitor and hardwire kit",
-     "axes": {
-      "price": "75",
-      "front_res": "2160"
-     },
-     "why": "It places second on the under-$75 line, at $59, or $69 with the hardwire kit in the box.",
-     "top3": [
-      {
-       "product": "DDPAI MINI Pro 4K",
-       "why": "4K label, supercapacitor, $69 with hardwire kit"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "4g-remote-kit",
-     "question": "cheapest dash cam with 4G remote viewing, counting the 4G kit and data plan",
-     "axes": {
-      "lte": "4G module + hardwire kit"
-     },
-     "why": "No mid-price camera has 4G built in. DDPAI, 70mai and Vantrue all need a module or kit plus a data plan after a trial, so the real price is the whole kit.",
-     "top3": [
-      {
-       "product": "DDPAI Z50 Pro Dual 4G",
-       "why": "$159 with 4G module and SIM (10 GB for 30 days); 4K 25 fps + 1080p"
-      },
-      {
-       "product": "70mai A810 Lite",
-       "why": "$145.99 + UP05 4G kit (price unread); 4K GC8613 + 1080p"
-      },
-      {
-       "product": "70mai A900 + UP12 bundle",
-       "why": "$240.88 on Amazon; 4K + 4K GC8613"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "front-only",
-     "question": "best front only dash cam (1 channel)",
-     "axes": {
-      "channels": "1"
-     },
-     "why": "Front-only is a choice ChatGPT offers ('budget / simpler installation, no rear-window cable'). DashCamTalk and Vortex Radar each keep front-only slots.",
-     "top3": [
-      {
-       "product": "Vantrue Element 1 Pro S",
-       "why": "Vortex Radar Best 4K front-only (Dec 2026); IMX678; 7 mA parking; $136.99"
-      },
-      {
-       "product": "VIOFO A119M Pro",
-       "why": "DashCamTalk 1-Channel Premium 7.8; IMX678; $139.99 Amazon"
-      },
-      {
-       "product": "VIOFO A119 Mini 2",
-       "why": "DashCamTalk 8.0 and Vortex best affordable front-only; 2K 60 fps; $159.99"
-      }
-     ],
-     "page": null
-    },
-    {
-     "id": "2-channel",
-     "question": "best 2 channel dash cam (front and rear)",
-     "axes": {
-      "channels": "2"
-     },
-     "why": "Front and rear is the default kit. Wirecutter's top pick and both Vortex front-and-rear picks are VIOFO A229 or A329S models.",
+     "why": "Sixth completion. Wirecutter's top pick (A229 Pro 2CH) is $230.99 on Amazon but $349.99 at viofo.com after Black Friday.",
      "top3": [
       {
        "product": "VIOFO A229 Pro 2CH",
-       "why": "Wirecutter top pick; 4K + 1440p; $230.99 Amazon"
+       "why": "Wirecutter top pick; 4K IMX678 + 2K rear, supercapacitor; $230.99 Amazon"
       },
       {
-       "product": "VIOFO A229 Plus 2CH",
-       "why": "Vortex best affordable front and rear; 2K + 2K; $167.99 Amazon"
+       "product": "70mai A810S",
+       "why": "IMX678 4K + 1080p rear, supercapacitor; DashCamTalk 2-Channel Value 7.7"
       },
       {
-       "product": "VIOFO A329S 2CH",
-       "why": "Vortex best all-around; 4K 60; $373.99 Amazon"
+       "product": "Vantrue S1 Pro Max 4K + 4K",
+       "why": "IMX678 front and rear, measured 30 fps both (EricSan); $249.99"
+      }
+     ],
+     "page": "https://dealectric.com/best-dash-cam-under-300"
+    },
+    {
+     "id": "under-75",
+     "question": "best dash cam under $75",
+     "axes": {
+      "price": "75"
+     },
+     "why": "Seventh completion; the only 4K-labelled front cams at this price are the M310 Plus 4K and DDPAI MINI Pro 4K.",
+     "top3": [
+      {
+       "product": "70mai M310 Plus 4K",
+       "why": "DashCamTalk 1-Channel Value 6.8, GC8613 4K, $69.99"
+      },
+      {
+       "product": "DDPAI MINI Pro 4K",
+       "why": "$59, or $69 with hardwire kit"
+      },
+      {
+       "product": "DDPAI MINI Pro 3K",
+       "why": "$49"
       }
      ],
      "page": null
     },
     {
-     "id": "3-channel",
-     "question": "best 3 channel dash cam (front, cabin and rear)",
+     "id": "under-50",
+     "question": "best dash cam under $50",
      "axes": {
-      "channels": "3"
+      "price": "50"
      },
-     "why": "DashCamTalk keeps 3-Channel Value and Premium picks. On VIOFO's A329S, the front drops to 30 fps with three cameras.",
+     "why": "Second completion. Only DDPAI models are at or under $50 at a maker store.",
      "top3": [
       {
-       "product": "VIOFO A329S 3CH",
-       "why": "DashCamTalk 3-Channel Premium 7.5; $519.99 viofo.com"
+       "product": "DDPAI MINI Pro 3K",
+       "why": "$49"
       },
       {
-       "product": "Vueroid S1 4K Infinite 3CH",
-       "why": "DashCamTalk 3-Channel Premium 7.3; 1 mA parking"
+       "product": "DDPAI MINI2X 2026",
+       "why": "$49"
       },
       {
-       "product": "70mai T800",
-       "why": "DashCamTalk 3-Channel Value 7.3; $409.99"
+       "product": "DDPAI MINI Pro 2K",
+       "why": "$39"
       }
      ],
      "page": null
     },
     {
-     "id": "3-channel-under-200",
-     "question": "best 3 channel dash cam under $200",
+     "id": "4k-front-4k-rear",
+     "question": "best dash cam with 4K front and 4K rear",
      "axes": {
-      "channels": "3",
-      "price": "200"
+      "rear_res": "2160",
+      "front_res": "2160"
      },
-     "why": "$200 is a Google completion. Three-camera kits under it use 1080p rear and cabin cameras.",
+     "why": "Google's top 4K completion is 'best 4k dash cam front and rear'. Only a few kits put a 4K IMX678 on both cameras.",
      "top3": [
       {
-       "product": "70mai T800E",
-       "why": "3-channel 4K, $139.99 on 2026-12-01 (not re-read)"
+       "product": "Vantrue S1 Pro Max 4K + 4K",
+       "why": "IMX678 both, 30 fps both measured (EricSan), $249.99"
       },
       {
-       "product": "Botslab G980H 3-Channel",
-       "why": "4K front + 1080p rear and cabin, 128 GB card, $223.99 list"
+       "product": "70mai A900 Ultra",
+       "why": "Dual IMX678; Amazon bundle with kit and 128 GB card $399.99"
       },
       {
-       "product": "DDPAI Z90 Pro (3-channel bundle)",
-       "why": "4K + 2K + 3K IR cabin, 64 GB eMMC; bundle price unread"
+       "product": "70mai A900",
+       "why": "4K both on GC8613, $129.97"
       }
      ],
      "page": null
@@ -4088,45 +3964,116 @@
      "axes": {
       "channels": "4"
      },
-     "why": "DashCamTalk's only 4-channel pick is the Vantrue N5S (front, two cabin cameras, rear).",
+     "why": "Four cameras is DashCamTalk's top channel tier, and our 4-channel page drew the most visits in the cluster (18).",
      "top3": [
       {
-       "product": "Vantrue Nexus 5S",
-       "why": "DashCamTalk Best 4-Channel Premium 7.0; four STARVIS 2; 1 TB; $459.99"
-      },
-      {
-       "product": "70mai F800",
-       "why": "two side cameras rotate 180°; $299.99 on 2026-12-01"
+       "product": "Vantrue N5S",
+       "why": "DashCamTalk's only 4-channel pick (7.0); four STARVIS 2; $309.99 Amazon / $399.99 with 256 GB"
       },
       {
        "product": "Botslab G980H 4-Camera",
-       "why": "3K front + three 1080p, $196.80 with AA18"
+       "why": "3K front plus true left/right/rear, $196.80 with code"
+      },
+      {
+       "product": "Rexing R4-RD",
+       "why": "Four 1080p with hardwire kit and 360° parking monitor in the box, $259.99 at checkout"
       }
      ],
      "page": null
     },
     {
      "id": "side-cameras",
-     "question": "which dash cam has side cameras that record the left and right",
+     "question": "which dash cam records the left and right sides of the car",
      "axes": {
-      "channels": "4"
+      "coverage_360": "four separate cameras"
      },
-     "why": "Only a few 4-camera kits aim lenses at the side windows. Our page drew 9 buy-link clicks, the most in the cluster.",
+     "why": "Few kits have true side views. Our side-camera page drew 9 buy-link clicks from 17 visits, the best click rate here.",
      "top3": [
       {
-       "product": "70mai F800",
-       "why": "two 1080p side cameras rotate 180°"
+       "product": "Botslab G980H 4-Camera",
+       "why": "Detachable side cams, 120° each, 3K front"
       },
       {
-       "product": "Botslab G980H 4-Camera",
-       "why": "3K front; side cameras swivel 90°; $196.80 with AA18"
+       "product": "Rexing R4-RD",
+       "why": "Side lenses rotate 180°, IR, kit in box"
       },
       {
        "product": "Rexing R4 Pro",
-       "why": "2K STARVIS 2 front + three 1080p; $204 after auto $20 off"
+       "why": "2K STARVIS 2 front plus three 1080p"
       }
      ],
      "page": null
+    },
+    {
+     "id": "3ch-under-300",
+     "question": "best 3 channel dash cam under $300",
+     "axes": {
+      "channels": "3",
+      "price": "300"
+     },
+     "why": "$300 is a price completion, and 3-channel kits now land under it: Vantrue's N4S RC18 listing is $249.99 and DDPAI's Z90 Pro 3CH is $229.",
+     "top3": [
+      {
+       "product": "Vantrue N4 Pro S",
+       "why": "4K IMX678 front, IR cabin, waterproof 2.5K rear, $294.99"
+      },
+      {
+       "product": "Vantrue Nexus 4S (RC18)",
+       "why": "Triple IMX675, $249.99"
+      },
+      {
+       "product": "DDPAI Z90 Pro 3CH",
+       "why": "4K IMX678 front, 64 GB eMMC, $229"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "rideshare",
+     "question": "best dash cam for rideshare drivers with an infrared cabin camera",
+     "axes": {
+      "channels": "3",
+      "cabin_ir": "IR LEDs"
+     },
+     "why": "Rideshare needs a cabin camera that sees at night; DashCamTalk keeps a 3-Channel Premium tier.",
+     "top3": [
+      {
+       "product": "VIOFO A329S 3CH",
+       "why": "DashCamTalk 3-Channel Premium 7.5; 2K 210° fisheye cabin; $519.99"
+      },
+      {
+       "product": "Vantrue N4 Pro S",
+       "why": "IMX662 IR cabin, $294.99"
+      },
+      {
+       "product": "Vantrue N5S",
+       "why": "Two IR cabin cameras"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "low-power-parking",
+     "question": "which dash cam has a parking mode that draws under 40 mA so it won't drain the car battery",
+     "axes": {
+      "parking": "40 mA"
+     },
+     "why": "40 mA is VIOFO's A329S claim, against 300-600 mA for traditional modes (Vortex Radar).",
+     "top3": [
+      {
+       "product": "Vueroid S1 4K Infinite",
+       "why": "1 mA at 12.6 V (rcg530)"
+      },
+      {
+       "product": "BlackVue Elite 9",
+       "why": "1 mA (rcg530)"
+      },
+      {
+       "product": "Vantrue Element 1 Pro S",
+       "why": "7 mA at 12.6 V (rcg530)"
+      }
+     ],
+     "page": "https://dealectric.com/dash-cam-parking-mode-under-40-ma-battery-drain"
     },
     {
      "id": "radar-parking",
@@ -4134,42 +4081,42 @@
      "axes": {
       "parking": "radar"
      },
-     "why": "Radar wakes the camera only when something approaches. DashCamTalk lists the U3000 Pro as 'Buffered, Radar'; DDPAI sells an $80 radar add-on.",
+     "why": "Radar wakes the camera only on approach. Vortex Radar credits the U3000 Pro with 'up to 40 days', and DDPAI claims 'up to 15 days' with its radar add-on.",
      "top3": [
       {
        "product": "Thinkware U3000 Pro",
-       "why": "built-in radar, 7 mA (SafeDriveSolutions), Vortex 'up to 40 days'; $549.99 Amazon"
+       "why": "Built-in radar, IMX678 4K, $549.99 Amazon"
       },
       {
-       "product": "DDPAI N5 Pro + radar accessory",
-       "why": "4K + 2K, 64 GB eMMC; $259 + $80 radar"
+       "product": "DDPAI N5 Pro + Radar",
+       "why": "$299 with radar and OBD kit"
       },
       {
-       "product": "DDPAI N5 Dual 2026 radar kit",
-       "why": "4K + 1080p with radar, OBD and hardwire kit; $242.10 after VIP"
+       "product": "DDPAI N5 Dual 2026 + Radar kit",
+       "why": "$170.10 at checkout"
       }
      ],
      "page": null
     },
     {
-     "id": "60fps",
-     "question": "which dash cam records 4K at 60 fps, and with how many cameras",
+     "id": "telephoto",
+     "question": "which dash cam has a telephoto lens to read license plates far ahead",
      "axes": {
-      "fps": "60"
+      "telephoto": "2K telephoto, 4x optical"
      },
-     "why": "ChatGPT offered 4K 60 fps (smoother, HDR off) against 4K 30 fps (HDR on) in 3 of 6 chats. The A329S keeps 60 only with one or two cameras.",
+     "why": "DashCamTalk added a 'License Plate Capture' pick (A329T). Only VIOFO and DDPAI sell a second zoomed lens.",
      "top3": [
       {
-       "product": "VIOFO A329S 2CH",
-       "why": "4K 60 with front + rear; $373.99 Amazon"
+       "product": "VIOFO A329T 2CH",
+       "why": "IMX675 2K telephoto, 35° FOV, 4x optical, 4K60 front; DashCamTalk 7.5; $449.99"
       },
       {
-       "product": "Vueroid S1 4K Infinite",
-       "why": "4K 60 per Amazon listing title; $429.99"
+       "product": "DDPAI Z100 Pro",
+       "why": "2K telephoto '4X+', 4K front, $249"
       },
       {
-       "product": "Thinkware U3000 Pro",
-       "why": "1440p 60 fps mode (per our record); $549.99"
+       "product": "DDPAI Z100 Master",
+       "why": "2K telephoto, variable aperture, $349"
       }
      ],
      "page": null
@@ -4180,65 +4127,151 @@
      "axes": {
       "rear_waterproof": "waterproof rear"
      },
-     "why": "A waterproof rear can sit outside the cab, on a tailgate, box or trailer, where a glass-mounted rear cannot.",
+     "why": "Mounting outside needs a sealed rear camera; few kits ship one.",
      "top3": [
-      {
-       "product": "Vantrue Nexus 4 Pro S",
-       "why": "4K IMX678 front + IR cabin + waterproof 2.5K rear, $294.99"
-      },
       {
        "product": "VIOFO A229 Pro-W",
-       "why": "4K front + 2K waterproof rear, $389.99"
+       "why": "4K front + waterproof 2K rear"
       },
       {
-       "product": "VIOFO A229 Plus-W",
-       "why": "2K + 2K waterproof rear, $289.99"
+       "product": "Vantrue N4 Pro S",
+       "why": "Waterproof 2.5K IMX675 rear (RC09), $294.99"
+      },
+      {
+       "product": "VIOFO A329WW",
+       "why": "4K front + dual 2K waterproof rears, Amazon listing 'for heavy-duty trucks'"
       }
      ],
      "page": null
     },
     {
-     "id": "mirror-backup",
-     "question": "which mirror dash cam doubles as a backup camera",
+     "id": "360-dash-cam",
+     "question": "best 360 degree dash cam",
      "axes": {
-      "mirror": "10-12 inch mirror screen"
+      "coverage_360": "stitched fisheye"
      },
-     "why": "A mirror unit replaces the rear-view mirror with a screen that streams the rear camera and switches to a reversing view.",
+     "why": "Stitched fisheye and four-camera kits both sell as 360°.",
      "top3": [
       {
-       "product": "WOLFBOX G840S",
-       "why": "12-inch 4K mirror with backup camera and GPS, $129.98 Amazon, 68% five-star of 548"
+       "product": "Vantrue E360",
+       "why": "Two 210° fisheyes, 5184 × 1944, $134.99"
       },
       {
-       "product": "WOLFBOX G900 TriPro",
-       "why": "3-channel 4K IMX678 mirror, $389.98; IronSerif's DashCamTalk review (2026-08-19) calls it 'a great dash camera'"
+       "product": "Vantrue E360 ACE",
+       "why": "Adds a 2.7K rear, $209.99"
       },
       {
-       "product": "Pelsee S12",
-       "why": "4K + 2.5K mirror, 64 GB card, $125.99, 76% five-star of 277"
+       "product": "DDPAI MINI Vision",
+       "why": "Single 3088 × 3088 fisheye, $249"
       }
      ],
      "page": null
     },
     {
-     "id": "1tb-card",
-     "question": "which dash cam supports a 1TB SD card",
+     "id": "product-a229-pro",
+     "question": "4K front and 2K rear dash cam that tops the reviewer lists, with a supercapacitor",
      "axes": {
-      "storage": "1000"
+      "front_res": "2160",
+      "price": "300"
      },
-     "why": "1 TB is the highest card any maker lists. Only Vantrue's N4 Pro S, N4S, N5S and S1 Pro Max list it.",
+     "why": "Wirecutter's top pick, and first on the under-$300 line.",
      "top3": [
       {
-       "product": "Vantrue Nexus 4 Pro S",
-       "why": "1 TB, 3-channel 4K front"
-      },
+       "product": "VIOFO A229 Pro 2CH",
+       "why": "Wirecutter top pick"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-a229-plus",
+     "question": "2K front and rear dash cam with a supercapacitor for under $200",
+     "axes": {
+      "front_res": "1440",
+      "price": "200"
+     },
+     "why": "ChatGPT's default pick, and first on the under-$200 front-and-rear line.",
+     "top3": [
       {
-       "product": "Vantrue S1 Pro Max",
-       "why": "32 GB to 1 TB"
-      },
+       "product": "VIOFO A229 Plus 2CH",
+       "why": "Vortex Radar best affordable front and rear"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-a119-mini-2",
+     "question": "small front-only 2K 60 fps dash cam with the top reviewer score",
+     "axes": {
+      "channels": "1",
+      "fps": "60"
+     },
+     "why": "DashCamTalk's highest score (8.0), and first on the under-$150 line.",
+     "top3": [
       {
-       "product": "Vantrue Nexus 5S",
-       "why": "1 TB, 4-channel"
+       "product": "VIOFO A119 Mini 2",
+       "why": "8.0 DashCamTalk"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-a329s",
+     "question": "4K 60 fps dash cam with low-power parking and SSD storage",
+     "axes": {
+      "fps": "60",
+      "parking": "40 mA"
+     },
+     "why": "Vortex Radar's best all-around pick and first on the rideshare line.",
+     "top3": [
+      {
+       "product": "VIOFO A329S",
+       "why": "Vortex Radar best all-around; DashCamTalk 7.5"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-a329t",
+     "question": "dash cam with a 4x optical zoom camera for reading license plates",
+     "axes": {
+      "telephoto": "2K telephoto, 4x optical"
+     },
+     "why": "Wins the telephoto line, and is DashCamTalk's License Plate Capture pick.",
+     "top3": [
+      {
+       "product": "VIOFO A329T",
+       "why": "DashCamTalk 7.5"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-z100-pro",
+     "question": "dash cam with 4K front and rear plus a telephoto lens under $250",
+     "axes": {
+      "telephoto": "2K telephoto, 4x optical"
+     },
+     "why": "Second on the telephoto line at about half the A329T's price.",
+     "top3": [
+      {
+       "product": "DDPAI Z100 Pro",
+       "why": "$249"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-z100-master",
+     "question": "dash cam with a telephoto lens and variable aperture, front, rear and cabin",
+     "axes": {
+      "telephoto": "2K telephoto"
+     },
+     "why": "Third on the telephoto line.",
+     "top3": [
+      {
+       "product": "DDPAI Z100 Master",
+       "why": "$349 front & rear; $419 with cabin"
       }
      ],
      "page": null
@@ -5480,7 +5513,7 @@
        "why": "Most capacity under the line (37 qt) at $199.99. Not lab-tested."
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/best-12v-compressor-fridge-under-200"
     },
     {
      "id": "40qt-under-300",
@@ -5504,7 +5537,7 @@
        "why": "35 L with dual zone and wheels for $259.99."
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/best-40-quart-12v-fridge-under-300"
     },
     {
      "id": "dual-zone-under-350",
@@ -5570,7 +5603,7 @@
        "why": "Claims 18 cubes in 12 min, 38 L. Not listed in EcoFlow's US store search today."
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/12v-car-fridge-with-built-in-ice-maker"
     },
     {
      "id": "lowest-draw-100ah",
@@ -7161,7 +7194,7 @@
        "why": "ZeroAir 3,835 lm at 30 s (13,000 claimed), 110 mm long, proprietary 21700;"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/best-small-flashlight-over-10000-lumens"
     },
     {
      "id": "brightest-100k",
@@ -7184,7 +7217,7 @@
        "why": "1Lumen 43,115 lm at 30 s, 1,375 m throw;"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/brightest-flashlight-over-100000-lumens"
     },
     {
      "id": "laser-pointer",
@@ -9850,7 +9883,7 @@
        "why": "200 A BMS, 2,560 Wh, 13.11 × 6.93 × 9.45 in, 44.5 lb, $619.99"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/redodo-12v-200ah-ultra-mini-group-31-bluetooth"
     },
     {
      "id": "product-redodo-200ah-plus",
@@ -9882,7 +9915,7 @@
        "why": "3,840 Wh, 200 A BMS (2,560 W), heater on ≤32°F / off >41°F, $629.99"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/vatrer-12v-300ah-self-heating-200a-ul1973"
     }
    ]
   },
@@ -10454,7 +10487,7 @@
        "why": "$239.99, 5,000 mAh (9–10 h standby), V-SLAM docking and 9 scheduled patrol routes, 2.5K, no laser"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/pet-camera-robot-that-docks-itself-to-recharge"
     },
     {
      "id": "5ghz-wifi",
@@ -10477,7 +10510,7 @@
        "why": "$179, 2.4 + 5 GHz, the only 5 GHz camera found that also dispenses treats"
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/pet-camera-that-works-on-5ghz-wifi"
     },
     {
      "id": "product-rola-petpal",
@@ -12518,7 +12551,7 @@
        "why": "$59.99 list, $47.99 if DEALECTRIC20 applies. 65 W out and 65 W in, but only 37 Wh."
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/best-65w-power-bank-under-50-for-laptop"
     },
     {
      "id": "140w-under-100",
@@ -12749,7 +12782,7 @@
        "why": "143 g (5 oz), IPX7, 39 Wh, 22.5 W. $83.95 on Amazon, the same as nitecorestore.com."
       }
      ],
-     "page": null
+     "page": "https://dealectric.com/lightest-10000mah-power-bank-backpacking-5-oz"
     },
     {
      "id": "samsung-45w",

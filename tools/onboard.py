@@ -130,7 +130,7 @@ def main(argv: list[str]) -> int:
         want = {p["slug"]: promote(p, program, today) for p in take}
         done = set()
         for i, l in enumerate(lines):
-            m = re.match(r'\{"slug": "([^"]+)"', l)
+            m = re.match(r'''\{"slug": ["']([^"']+)["']''', l)
             if m and m.group(1) in want and l.rstrip().endswith(","):
                 lines[i] = record_line(want[m.group(1)])
                 done.add(m.group(1))

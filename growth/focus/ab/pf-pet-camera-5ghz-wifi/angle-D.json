@@ -1,0 +1,133 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Enabot's dual-band robots have US FCC grants for 5 GHz only at 5180–5320 MHz (channels 36–64), so a router whose 5 GHz radio is on channels 149–165 (5745–5825 MHz) is a band these robots are not certified to transmit on.",
+ "standout": 2,
+ "standout_why": "I compared against Petcube's 'I don't see my home Wi-Fi network' page (ChatGPT got it in chat 2, rank 1), Furbo's 'Can't find my Wi-Fi network in the App' page (chat 2, rank 10), Wired's best-pet-cameras gallery (cited) and the Aqara G3 spec pages (cited). The Petcube and Furbo pages only say which models are 2.4 GHz only, and that a dual-band router also gives a 2.4 GHz network. Neither says anything about which 5 GHz channels a camera can use. Enabot's own store and support pages say only 'Wi-Fi 6, Support 2.4G and 5GHz' (SE 2), with no channel range. The channel limit appears only in the FCC grants and in the compliance page of the EBO Air 2 manual.",
+ "decides": "It confirms that the Enabot robots are the 5 GHz picks, but adds a condition for a shopper with a 5 GHz-only network: the router's 5 GHz channel must be set to 36–64. Every Enabot grant I read has the same 5180–5320 MHz ranges (Air 2, the EBOSE2 filing, Air 2 Plus, Air 2S, and the ROLA robot that is probably the PetPal). So the finding does not rank one Enabot above another. It adds a row note and a 'check your router channel' line. Furbo 360° and Petcube Bites 2 Lite / Cam 360 stay in the 'does not have it' line, with their makers' own words.",
+ "candidates": [
+  "Enabot EBO Air 2",
+  "Enabot EBO SE 2",
+  "Enabot ROLA PetPal",
+  "Enabot EBO Air 2S",
+  "Enabot EBO Air 2 Plus",
+  "Petcube Bites 2 (non-Lite)",
+  "Furbo 360° Dog Camera",
+  "Petcube Bites 2 Lite",
+  "Petcube Cam 360"
+ ],
+ "findings": [
+  {
+   "product": "Enabot EBO Air 2",
+   "label": "FCC-granted Wi-Fi frequency ranges (FCC ID 2AUR8-EBOAIR2, model EBOAIR2, granted 2025-12-22)",
+   "value": "2412–2462 MHz (15C); 5180–5240 MHz and 5260–5320 MHz (15E); no range at 5745–5825 MHz",
+   "source": "https://fccid.io/2AUR8-EBOAIR2",
+   "source_title": "FCC ID 2AUR8-EBOAIR2 EBO Air 2 Companion Robot",
+   "read": "2026-12-09",
+   "note": "fccid.io mirror of the FCC grant. Channel n sits at 5000 + 5n MHz (TP-Link table: ch36 = 5180, ch165 = 5825), so 5180–5320 MHz covers channels 36–64 and leaves out 100–144 and 149–165."
+  },
+  {
+   "product": "Enabot EBO SE 2",
+   "label": "FCC-granted Wi-Fi frequency ranges (FCC ID 2AUR8-EBOSE2, model code EBOSE2, granted 2025-04-02)",
+   "value": "2412–2462 MHz; 5180–5240 MHz; 5260–5320 MHz; none at 5745–5825 MHz",
+   "source": "https://fccid.io/2AUR8-EBOSE2",
+   "source_title": "FCC ID 2AUR8-EBOSE2 EBO Air 2 Companion Robot",
+   "read": "2026-12-09",
+   "note": "The grant's product description says 'EBO Air 2 Companion Robot', but the model and product code are EBOSE2. My attribution to the SE 2 rests on the model code. Either way, the ranges match the Air 2 grant."
+  },
+  {
+   "product": "Enabot EBO SE 2",
+   "label": "Maker's Wi-Fi statement",
+   "value": "\"Wi-Fi 6, Support 2.4G and 5GHz\"; \"Dual-Band 2.4G/5G\"; store price $159.99 (was $179.99)",
+   "source": "https://store.enabot.com/products/ebo-se-2-familybot",
+   "source_title": "EBO SE 2 FamilyBot – Enabot store",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai. The page gives no 5 GHz channel or frequency range."
+  },
+  {
+   "product": "Enabot ROLA PetPal",
+   "label": "FCC-granted Wi-Fi frequency ranges (FCC ID 2AUR8-EBOROLA 'ROLA Pet Companion Robot', granted 2024-05-09)",
+   "value": "2412–2462 MHz; 5180–5240 MHz; 5260–5320 MHz; none at 5745–5825 MHz",
+   "source": "https://fccid.io/2AUR8-EBOROLA",
+   "source_title": "FCC ID 2AUR8-EBOROLA ROLA Pet Companion Robot",
+   "read": "2026-12-09",
+   "note": "The grant does not name 'PetPal'. Enabot's grantee list has only this ROLA robot ID besides ROLA Mini (2AUR8-ROLAMINI) and PetTracker, so this ID is probably the PetPal but is unconfirmed. Its 'Operating Frequencies' table shows only 2412–2462 and 5180–5240 MHz."
+  },
+  {
+   "product": "Enabot EBO Air 2S",
+   "label": "FCC-granted Wi-Fi frequency ranges (FCC ID 2AUR8-EBOAIR2S, granted 2025-11-19, a change in identification of 2AUR8-AIR2PLUS)",
+   "value": "2412–2462 MHz; 5180–5240 MHz; 5260–5320 MHz; none at 5745–5825 MHz",
+   "source": "https://fccid.io/2AUR8-EBOAIR2S",
+   "source_title": "FCC ID 2AUR8-EBOAIR2S EBO Air 2S FamilyBot",
+   "read": "2026-12-09",
+   "note": "The Air 2S was filed as a re-identification of the Air 2 Plus grant, so the two share the same radio."
+  },
+  {
+   "product": "Enabot EBO Air 2 Plus",
+   "label": "FCC-granted Wi-Fi frequency ranges (FCC ID 2AUR8-AIR2PLUS, granted 2025-06-10)",
+   "value": "2412–2462 MHz; 5180–5240 MHz; 5260–5320 MHz; none at 5745–5825 MHz",
+   "source": "https://fccid.io/2AUR8-AIR2PLUS",
+   "source_title": "FCC ID 2AUR8-AIR2PLUS EBO Air 2 Plus Companion Robot",
+   "read": "2026-12-09",
+   "note": ""
+  },
+  {
+   "product": "Enabot EBO Air 2",
+   "label": "Manual compliance page, frequency range",
+   "value": "\"Frequency Range: 2412MHz to 2472MHz;5180MHz to 5240MHz;5260MHz to 5320MHz\"",
+   "source": "https://www.bhphotovideo.com/lit_files/1210274.pdf",
+   "source_title": "EBO Air 2 Companion Robot multilingual user manual (55.1504.0000141, v4.0)",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai because a direct fetch returned 403. The 2472 MHz top edge points to a non-US (EU) declaration. The FCC grant above is the US source. The manual's network section asks only for 'a stable Wi-Fi signal' and does not name a band."
+  },
+  {
+   "product": "general",
+   "label": "5 GHz channel-to-frequency map",
+   "value": "Channel 36 = 5180 MHz; channel 165 = 5825 MHz; channels 20 MHz apart; U-NII-2A/2C channels typically require DFS",
+   "source": "https://www.tp-link.com/us/support/faq/4309/",
+   "source_title": "Brief introduction of Wireless Channel, Channel Width and DFS | TP-Link",
+   "read": "2026-12-09",
+   "note": "Arithmetic f = 5000 + 5n MHz: 5240 = ch48, 5260 = ch52, 5320 = ch64, 5745 = ch149."
+  },
+  {
+   "product": "Furbo 360° Dog Camera",
+   "label": "Maker's band statement",
+   "value": "\"Furbo cannot connect to 5GHz WiFi frequency routers; it only works with 2.4GHz frequency routers.\" It also says to turn off the 5 GHz signal temporarily during setup if needed.",
+   "source": "https://help.furbo.com/hc/en-us/articles/17465472455961-Can-t-find-my-Wi-Fi-network-in-the-App",
+   "source_title": "Can't find my Wi-Fi network in the App – Furbo Help Center",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai because the en-sg URL returned 403 to a direct fetch. ChatGPT got the en-sg copy of this page (uncited)."
+  },
+  {
+   "product": "Petcube Bites 2 Lite / Cam / Bites / Play / original Petcube",
+   "label": "Maker's band statement",
+   "value": "These models \"don't work with 5GHz networks\"; connect to the router's 2.4 GHz band",
+   "source": "https://petcube.com/support/article/i-dont-see-my-home-wi-fi/",
+   "source_title": "I don't see my home Wi-Fi network – Petcube",
+   "read": "2026-12-09",
+   "note": "ChatGPT got this page as rank 1 in chat 2 but did not cite it. The page does not cover shared SSIDs, band steering or channels."
+  },
+  {
+   "product": "Petcube Bites 2 (non-Lite)",
+   "label": "Maker's Wi-Fi requirement",
+   "value": "\"Wi-Fi 802.11b/g/n, 2.4Ghz or 5GHz, password protected\"; min 1 Mbps upload (2 Mbps recommended)",
+   "source": "https://petcube.com/support/article/bites2-specs/",
+   "source_title": "Petcube Bites 2 specifications and system requirements",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai. Petcube's support device menu no longer lists Bites 2, and I did not confirm whether it is still sold, so treat it as unconfirmed for a row."
+  }
+ ],
+ "unsourced": [
+  "An Enabot statement in English on which 5 GHz channels, or whether DFS channels 52–64, its robots join. The support pages for EBO Air 2 and ROLA PetPal and the SE 2 store page have no band detail, and Enabot's Polish support pages now return 404.",
+  "A maker or standards source on how often US routers put 5 GHz on channels 149–165 by default. Without it, the page can only tell shoppers to check their router's channel, not say how common the problem is.",
+  "Direct confirmation that FCC ID 2AUR8-EBOROLA is the ROLA PetPal. The grant says only 'ROLA Pet Companion Robot'.",
+  "A named reviewer's test of an Enabot robot on a 5 GHz-only network, or on a router set to channel 149+.",
+  "Google Nest Cam (indoor, wired) band support: Google support answer 9259202 returned 404.",
+  "The meaning of the 'ND' grant note on the 5260–5320 MHz rows, which I did not source, so I left it out."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 2.0264752
+ }
+}

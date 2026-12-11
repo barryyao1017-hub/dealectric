@@ -1,0 +1,121 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got gives hotend flow, the figure that actually limits speed: Bambu rates the P2S at 40 mm³/s and states its test (Bambu ABS, 280 °C, 250 mm single-wall model). Elegoo rates the Centauri Carbon 2 at 32 mm³/s and states no test, and lists its 500 mm/s top speed next to a 'Recommended 250 mm/s'. QIDI publishes no flow figure for the Q2. So the 500 vs 600 mm/s 'max speed' row ChatGPT showed cannot rank these printers.",
+ "standout": 2,
+ "standout_why": "I compared against theprinterreview.com (best enclosed, 2026-11-25), 3dprintgearlab.com (2026-11-04), desktop3dprinters.us (enclosed under $600, 2026-10-02) and TechRadar's Q2 review. None of them gives a volumetric flow figure for any printer. 3dprintgearlab and TechRadar repeat the makers' 500/600 mm/s and 20,000 mm/s² numbers. desktop3dprinters already says the P2S's 50 °C is 'with no heater', and 3dprintgearlab already says the Q2 has 65 °C active heating. So the chamber half of this normalisation is mostly on the rival pages already. What they lack is the Q2's 280 W heater figure and Bambu's own FAQ wording that the P2S has no active chamber temperature function.",
+ "decides": "This confirms the split rather than changing it. The chamber row is what separates these printers for ABS/ASA: the Q2 has a 280 W heater rated to 65 °C. The P2S's '50 °C Chamber' is a passive claim with no stated conditions, and Bambu's FAQ says it has no active chamber temperature function. The Centauri Carbon 2 states no chamber figure. On throughput, the P2S's 40 mm³/s with a stated test beats the CC2's 32 mm³/s with no test. The Q2 cannot be ranked on flow at all. That backs the P2S for general and fast PLA/PETG work and the Q2 for engineering materials, and it argues for dropping the 'max speed' column as a basis for ranking.",
+ "candidates": [
+  "Bambu Lab P2S",
+  "QIDI Q2",
+  "Elegoo Centauri Carbon 2 Combo",
+  "Elegoo Centauri Carbon 2",
+  "Bambu Lab P1S",
+  "Flashforge Adventurer 5M Pro",
+  "Creality K1C"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Max hotend flow (maker)",
+   "value": "40 mm³/s",
+   "source": "https://bambulab.com/en-us/p2s/specs",
+   "source_title": "Bambu Lab P2S Specs",
+   "read": "2026-12-08",
+   "note": "Bambu's footnote: 'Test parameters: 250 mm round model with a single outer wall; Bambu Lab ABS; 280 ℃ printing temperature'. Read through r.jina.ai because the direct fetch returned 403."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Max toolhead speed / acceleration (maker)",
+   "value": "600 mm/s; 20,000 mm/s²",
+   "source": "https://bambulab.com/en-us/p2s/specs",
+   "source_title": "Bambu Lab P2S Specs",
+   "read": "2026-12-08",
+   "note": "Same spec page. Also states 300 °C max nozzle, 110 °C bed, 256 × 256 × 256 mm build volume and an activated carbon filter."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber claim on product page",
+   "value": "'50°C Chamber Ready For Engineering-Grade Filaments' (no heater, no test conditions given)",
+   "source": "https://bambulab.com/en-us/p2s",
+   "source_title": "Bambu Lab P2S",
+   "read": "2026-12-08",
+   "note": "The page says the airflow system 'efficiently seals heat within the chamber'. It states no ambient temperature, bed temperature or time for the 50 °C figure."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Active chamber heating (maker FAQ)",
+   "value": "None: 'The P2S does not have an active chamber temperature function.'",
+   "source": "https://wiki.bambulab.com/en/p2s/manual/p2s-faq",
+   "source_title": "Bambu Lab Wiki: P2S FAQ",
+   "read": "2026-12-08",
+   "note": "Chamber temperature is managed passively by the closed chassis plus switching between internal and external air circulation. There is a chamber temperature sensor. The FAQ gives no 50 °C figure. Read via r.jina.ai."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Chamber heating (maker)",
+   "value": "Active, up to 65 °C; chamber heater 280 W",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer – QIDI US store",
+   "read": "2026-12-08",
+   "note": "Wording: '2nd Gen Up to 65° C Independent Chamber Heating'; 'Rated Power 350W+280W(Chamber Heating)'. No heat-up time is stated. Read via r.jina.ai past offset 100000."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Max toolhead speed / acceleration / nozzle (maker)",
+   "value": "600 mm/s; ≤20,000 mm/s²; ≤370 °C",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer – QIDI US store",
+   "read": "2026-12-08",
+   "note": "The product page states no volumetric flow figure. Filter: G3 pre-filter + H12 HEPA + coconut-shell activated carbon. Build volume 270 × 270 × 256 mm."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Price, QIDI US store",
+   "value": "$449.00 (compare-at $499.00), In Stock option",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer – QIDI US store",
+   "read": "2026-12-08",
+   "note": "The page has In Stock and Pre-Sale options. In Stock orders ship 'from the US warehouse within 10 days once it is processed'. The Polar Cooler gift ships separately within one month. The $426.55 price through our link is from the record's cart test."
+  },
+  {
+   "product": "Elegoo Centauri Carbon 2",
+   "label": "Max hotend flow (maker)",
+   "value": "32 mm³/s, no test conditions stated",
+   "source": "https://us.elegoo.com/products/centauri-carbon-2",
+   "source_title": "Centauri Carbon 2 – ELEGOO US store",
+   "read": "2026-12-08",
+   "note": "Listed as '32 mm³/s Flow Rate' next to the 350 °C hardened steel nozzle. The spec table has no flow row. Read via r.jina.ai at offset 100000."
+  },
+  {
+   "product": "Elegoo Centauri Carbon 2",
+   "label": "Speed / acceleration (maker spec table)",
+   "value": "≤500 mm/s (Recommended 250 mm/s); default 10,000 mm/s², max 20,000 mm/s²",
+   "source": "https://us.elegoo.com/products/centauri-carbon-2",
+   "source_title": "Centauri Carbon 2 – ELEGOO US store",
+   "read": "2026-12-08",
+   "note": "Elegoo is the only maker here that prints a recommended speed and a default acceleration next to the maximums. Filter: HEPA + coconut-shell activated carbon. No chamber temperature row. Spec table read via r.jina.ai at offset 200000."
+  },
+  {
+   "product": "Elegoo Centauri Carbon 2 Combo",
+   "label": "Price, Elegoo US store",
+   "value": "$399.00 (compare-at $449.00); printer alone $349.00 (compare-at $359.00)",
+   "source": "https://us.elegoo.com/products/centauri-carbon-2-combo",
+   "source_title": "Centauri Carbon 2 Combo – ELEGOO US store (search suggest data)",
+   "read": "2026-12-08",
+   "note": "Prices come from the store's suggest.json via r.jina.ai, and both show as available. The CC2 product page also shows 'Pre-order Shipping Notice: December 20, 2026', and its listings carry PRE-ORDER labels at other prices ($329 CC2). Re-check the variant before quoting."
+  }
+ ],
+ "unsourced": [
+  "QIDI Q2 volumetric flow: the US product page gives none, the qidi-q2-techspecs page returned 403 through the proxy, and the product-comparison page section I read covers only the X-series (35/30 mm³/s, PLA Matte at 240 °C).",
+  "Measured P2S chamber temperature: a search lead says Tom's Hardware saw about 33 °C, but tomshardware.com returned 403 directly and through r.jina.ai, and the 3dtested.com mirror returned 525. TechRadar's P2S review (Alastair Jennings, 14 Oct 2025) only says 'No active heated chamber'.",
+  "Measured Q2 chamber heat-up time to 65 °C: TechRadar's Q2 review gives 65 °C with no time, and I did not open Tom's Hardware's Q2 Combo review.",
+  "Bambu P2S price today on Bambu's US store: storecheck returned 404 for us.store.bambulab.com, and the bambulab.com product page text has no price.",
+  "Flow figures for the Bambu P1S, Flashforge Adventurer 5M Pro and Creality K1C: I did not read them this session."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 34,
+  "cost_usd_list": 1.9788605999999997
+ }
+}

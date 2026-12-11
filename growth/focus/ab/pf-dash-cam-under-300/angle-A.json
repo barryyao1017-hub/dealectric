@@ -1,0 +1,151 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got says that every parking mode on the VIOFO A229 Pro and A229 Plus keeps the camera fully awake: rcg530 measured 4.50 W in the A229 Pro's lowest mode, about 357 mA or 108 Wh a day, while the Vantrue low-power collision modes idle at 15 mA (N4 Pro S) or 0.21 W (S1 Pro 2CH) but take 8-12 s to start recording.",
+ "standout": 2,
+ "standout_why": "I compared four pages. Pacific Parts Dept (cited, updated 2026-12-08) lists the A229 Pro and Plus parking modes as 'Buffered event detection, time-lapse, low bitrate', the same as other cams, with no watts or mA. DashCamTalk Best Dash Cams (cited) gives modes only and states 'Not stated' for draw and bitrate on every row. Vortex Radar (cited, December 2026) gives only maker 'under 1mA' claims for the $500 BlackVue and Vueroid and a generic '300 to 600mA' for traditional modes, with no figure for any cam under $300. The-ranks and dashcamlens were cited but not opened, which is a gap in this check. None of the pages I read gives a per-channel bitrate in Mb/s.",
+ "decides": "This confirms the A229 Pro as the pick for footage while driving. DashCamTalk's spec line gives its IMX678 front 57 Mb/s, against about 24 Mb/s on the Vantrue S1 Pro Max 4K+4K's IMX678 and 29 Mb/s measured on the 70mai A810S, so the same '4K IMX678' label does not mean the same detail. It does not win parked coverage. Its cheapest parking mode draws about 24 times what the N4 Pro S's Power Savings collision mode draws (15 mA, voltage not stated), so a shopper who parks for days needs a battery pack (VIOFO BP100 $299.99, over the line) or a low-power cam. The low-power cams under $300 trade that for an 8-12 s wake, so the first seconds of a hit go unrecorded. The parking row should therefore split the pick into low draw (Vantrue N4 Pro S or S1 Pro, ours) and fully awake, buffered recording (A229 Pro/Plus), not rank them on the same 'parking mode' label.",
+ "candidates": [
+  "VIOFO A229 Pro 2CH",
+  "VIOFO A229 Plus 2CH",
+  "Vantrue S1 Pro Max 4K+4K",
+  "Vantrue Nexus 4 Pro S",
+  "Vantrue S1 Pro 2CH",
+  "70mai A810S",
+  "DDPAI N5 Dual 2026 + Radar kit",
+  "Thinkware Q200 2CH"
+ ],
+ "findings": [
+  {
+   "product": "VIOFO A229 Pro 2CH",
+   "label": "Parking draw, front+rear, each mode",
+   "value": "Time-Lapse 10 fps 4.50 W; Auto Event Detection waiting 4.84 W, recording 4.98 W; Low Bitrate 4.98 W",
+   "source": "https://dashcamtalk.com/forum/threads/48676/page-2",
+   "source_title": "DashCamTalk: Dashcam with low power consumption in parking mode / timelapse? (rcg530, post #22, 2024-03-05)",
+   "read": "2026-12-09",
+   "note": "Firmware v1.0_230901; the test voltage is not stated. 4.50 W / 12.6 V = 357 mA if measured at 12.6 V; 4.50 W x 24 h = 108 Wh a day. The lowest mode is time-lapse, not a sleep mode."
+  },
+  {
+   "product": "VIOFO A229 Plus 2CH",
+   "label": "Parking draw, front+rear, each mode",
+   "value": "Time-Lapse 10 fps 3.87 W; Low Bitrate 4.07 W; Auto Event waiting 4.23 W, recording 4.41 W",
+   "source": "https://dashcamtalk.com/forum/threads/48676/page-2",
+   "source_title": "DashCamTalk: Dashcam with low power consumption in parking mode / timelapse? (rcg530, post #22, 2024-03-05)",
+   "read": "2026-12-09",
+   "note": "Firmware v1.0_231117; voltage not stated. 3.87 W x 24 h = 93 Wh a day."
+  },
+  {
+   "product": "VIOFO A229 Pro 2CH",
+   "label": "Parking modes on VIOFO's page today",
+   "value": "Buffered Auto Event Detection (15 s before impact, needs hardwire kit), Time-Lapse, Low Bit Rate; no low-power or LPID mode; HK4 named, sold separately; no cut-off voltage stated",
+   "source": "https://www.viofo.com/products/viofo-a229-pro-2ch-front-and-rear-4k-2k-hdr-dual-dash-cam-with-sony-starvis-2-sensors",
+   "source_title": "VIOFO A229 Pro 2CH 4K+2K HDR Dual Dash Cam (product .js read through r.jina.ai)",
+   "read": "2026-12-09",
+   "note": "This shows that rcg530's 2023-firmware table still covers every mode sold today: no low-power mode has been added since."
+  },
+  {
+   "product": "VIOFO A229 Pro 2CH",
+   "label": "Price",
+   "value": "$230.99 Amazon (B0CKYFSKNN); $349.99 viofo.com",
+   "source": "https://www.amazon.com/dp/B0CKYFSKNN",
+   "source_title": "VIOFO A229 Pro 4K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors (Amazon, via amzcheck)",
+   "read": "2026-12-09",
+   "note": "viofo.com .js gave price 34999 (cents) for its only variant, available, also read 2026-12-09. I did not re-check the Amazon seller today; the 2026-12-08 note says it is sold by VIOFO LTD with no card or HK4 in the box."
+  },
+  {
+   "product": "VIOFO A229 Plus 2CH",
+   "label": "Price",
+   "value": "$167.99 Amazon (B0CKX14L34)",
+   "source": "https://www.amazon.com/dp/B0CKX14L34",
+   "source_title": "VIOFO A229 Plus Dash Cam Front and Rear, 2K Dual STARVIS 2 Sensors & HDR (Amazon, via amzcheck)",
+   "read": "2026-12-09",
+   "note": "amzcheck asin read; I did not open the viofo.com price for the Plus today."
+  },
+  {
+   "product": "VIOFO A229 Pro 2CH",
+   "label": "Bitrate per camera (DashCamTalk spec line)",
+   "value": "Front 3840 x 2160 at 30 fps, IMX678, 57.0 Mb/s; rear 2560 x 1440 at 30 fps, IMX675, 25.0 Mb/s; capacitor; parking listed as 'Buffered' only; DCT score 7.5/10",
+   "source": "https://dashcamtalk.com/dash-cam/viofo-a229-pro/",
+   "source_title": "DashCamTalk: VIOFO A229 Pro",
+   "read": "2026-12-09",
+   "note": "This is a spec-sheet figure, not a measurement with both cameras recording."
+  },
+  {
+   "product": "70mai A810S",
+   "label": "Bitrate measured, 2-channel normal recording",
+   "value": "Front 29.3 Mb/s, rear 9.8 Mb/s (3.66 MB/s + 1.22 MB/s; plus a 0.26 MB/s front sub-stream)",
+   "source": "https://dashcamtalk.com/forum/posts/668121/",
+   "source_title": "DashCamTalk: 70mai 4K A810S - Testing/Review - RCG",
+   "read": "2026-12-09",
+   "note": "rcg530, 2026-04-13. MB/s x 8 = Mb/s: 3.66 x 8 = 29.3 and 1.22 x 8 = 9.8. Firmware 1.5.40ww is mentioned near the post but not tied to the figure. The A810S power and parking-time table in the same thread (2025-12-20, fw 1.1.26ww, UP03 kit) is image-only."
+  },
+  {
+   "product": "Vantrue S1 Pro Max 4K+4K",
+   "label": "Bitrate and draw while driving, both cameras",
+   "value": "24 + 24 Mb/s; 8.7 W driving with both cameras; rear camera alone 3.8 W",
+   "source": "https://dashcamtalk.com/forum/threads/reviewing-and-testing-the-vantrue-s1-pro-max.53368/page-2",
+   "source_title": "DashCamTalk: Reviewing and Testing the Vantrue S1 Pro Max (TonyM #21, EricSan #23/#24, 2025-06-24)",
+   "read": "2026-12-09",
+   "note": "TonyM: 'pair of 4K IMX678's is rather power-hungry at 8.7W when driving, despite the 24+24Mbps data rate'. Voltage not stated."
+  },
+  {
+   "product": "Vantrue S1 Pro Max 4K+4K",
+   "label": "Parking: Low Bitrate draw and collision wake times",
+   "value": "Low Bit Rate parking (1080p 15 fps, screen off) 4.1-4.2 W; Quick Start Collision Detection starts recording about 2.3 s after impact; Power Saving Collision Detection about 10 s; both record 30 s then sleep",
+   "source": "https://dashcamtalk.com/forum/threads/reviewing-and-testing-the-vantrue-s1-pro-max.53368/",
+   "source_title": "DashCamTalk: Reviewing and Testing the Vantrue S1 Pro Max (EricSan #15 and #19, 2025-06-23)",
+   "read": "2026-12-09",
+   "note": "These figures include the hardwire kit, whose output was 5.12 V with no load and 5.05-5.08 V under load, so the watts are on the camera side of the kit and not converted to 12 V mA. The per-mode table in #19 is an image."
+  },
+  {
+   "product": "Vantrue Nexus 4 Pro S",
+   "label": "Parking: Power Savings collision draw and wake",
+   "value": "15 mA in Collision Detection with Power Savings; 7-8 s to wake",
+   "source": "https://dashcamtalk.com/forum/threads/55778/",
+   "source_title": "DashCamTalk: Testing Low Power Parking Modes (jsmith #12 and #18, 2025-09-29)",
+   "read": "2026-12-09",
+   "note": "Voltage not stated. At 12.6 V, 15 mA = 0.19 W = 4.5 Wh a day, against 108 Wh a day for the A229 Pro's lowest mode (about 24x). jsmith: '8 seconds to wake up could result in missing the event.'"
+  },
+  {
+   "product": "Vantrue Nexus 4 Pro S",
+   "label": "Price and listing",
+   "value": "$294.99 (compare $469.99), one variant VT-F010049, available; page says only '24/7 Parking Mode' and '3-Channel 4K+1080P+2.5K Recording' with no fps",
+   "source": "https://www.vantrue.com/products/n4-pro-s",
+   "source_title": "Vantrue Nexus 4 Pro S (product .js read through r.jina.ai)",
+   "read": "2026-12-09",
+   "note": "The .js carries no pre-order text. Our record (2026-12-08) says PRE-ORDER, ships Dec 20; check the rendered page before writing that."
+  },
+  {
+   "product": "Vantrue S1 Pro 2CH",
+   "label": "Parking draw by mode",
+   "value": "Collision Detection 0.21 W, 12 s to start recording; Collision Quick Start 1.41 W, 3 s; Motion Detection 4.33 W idle, 4.46 W recording (15 s before / 30 s after); Low Bitrate 3.88 W",
+   "source": "https://dashcamtalk.com/forum/threads/48676/page-2",
+   "source_title": "DashCamTalk: Dashcam with low power consumption in parking mode / timelapse? (rcg530, post #22, 2024-03-05)",
+   "read": "2026-12-09",
+   "note": "Firmware and voltage not stated. Shows the same trade: low draw costs a 12 s blind spot after impact."
+  },
+  {
+   "product": "DDPAI N5 Dual 2026 + Radar",
+   "label": "Store prices and radar claim",
+   "value": "N5 Dual 2026 $189 (compare $329); Radar Accessory for N5 Pro / N5 Dual $80; the radar page states no draw, wake time or range",
+   "source": "https://www.ddpai.com/en-us/products/radar-accessory-for-n5-pro-n5-dual-dash-cam",
+   "source_title": "DDPAI Radar Accessory for N5 Pro / N5 Dual Dash Cam (storecheck search + r.jina.ai page)",
+   "read": "2026-12-09",
+   "note": "The N5 Dual search text still carries 'temporarily unavailable ... back in stock by the end of September'; listing flagged available. Our record's radar-kit variant is at $170.10 through the link (cart-tested)."
+  }
+ ],
+ "unsourced": [
+  "Thinkware Q200 Energy Saving parking draw: searched DashCamTalk, BlackboxMyCar and the B&H/PCWorld results. Only a whole-unit 3.3 W / 3.8 W rating (B&H, not a parking figure) and an 8 mA claim for Energy Saving 2.0 on other Thinkware models turned up; no Q200 measurement.",
+  "70mai A810S parking-mode watts: rcg530's 2025-12-20 table in thread posts/668121 is an image; no text figure.",
+  "Vantrue S1 Pro Max Power Saving Collision Detection draw: EricSan #19's table is an image. A search summary said about 0.1 W, but I could not open a text post stating it.",
+  "Test voltage for rcg530's post #22 watt figures and for jsmith's 15 mA: not stated, so the mA and Wh-a-day conversions assume 12.6 V.",
+  "DDPAI N5 radar draw, wake time and range: DDPAI's radar accessory page states none, and I found no named measurement.",
+  "VIOFO HK4 price: not re-read today (2026-12-08 note: $17.99 without fuse taps, $22.99 with); read it again before pricing the parking-ready total.",
+  "The-ranks.com and dashcamlens.com (cited by ChatGPT): not opened in this pass."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 22,
+  "cost_usd_list": 1.8669376
+ }
+}

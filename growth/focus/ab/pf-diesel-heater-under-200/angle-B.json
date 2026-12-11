@@ -1,0 +1,190 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the maximum fuel rate Hcalory publishes for its under-$200 '8 kW' TC2S and TB2 (0.1 gal/h) holds only about 4.0 kW of diesel energy, while BougeRV's published 0.53 L/h maximum holds 5.6 kW and fits its 5 kW rating; none gives hours per tank, fuel dollars per night or battery Ah per night for these three.",
+ "standout": 2,
+ "standout_why": "Shop & Spot (the cited rival) lists fuel ranges for the TB2S (0.12–0.36 L/h), HBS-3 and HBU-3 and runtime only for HBS-3/HBU-3/TB MAX2. It gives no electrical draw, no cost per night and no check of the 8 kW claim against fuel use, and it lists BougeRV's 5 kW with no fuel or draw figures. Shelter Insider's VEVOR review computes runtime per tank (about 8 h to 30+ h) and 24 Ah per 8-hour night, but only for VEVOR's 8 kW all-in-one, with no dollar figure. ChatGPT's answer says 'Don't fall for the 8kW marketing' but gives no number. The Brick Fantastic returned 403 and was not read. The cluster rule already counts Hcalory as 5 kW class, so this finding sharpens the heat-output call without overturning it.",
+ "decides": "Confirms the rule against ranking Hcalory's '8 kW' above BougeRV's 5 kW. On maker specs, the BougeRV 5kW ({after:bougerv-diesel-heater-5kw}) is the only row under $200 whose fuel ceiling supports a 5 kW rating, so it takes the 'most heat' segment. The Hcalory TC2S ({after:hcalory-tc2s}) wins on run time per tank (36.7 h vs 27.8 h at the lowest setting), fuel cost per night at the lowest setting ($1.27 vs $2.01 for 8 h) and altitude (18,000 ft automatic vs 9,842 ft). The TB2 has the longest run time per tank (44.2 h at the lowest setting) but Hcalory states no draw for it. Caveat for the prose: The Technology Man measured Hcalory's TB2S+/TB Max at 0.50 L/h at full power, above Hcalory's own 0.36 L/h figure, so Hcalory's fuel spec understates real burn. The measured heat of about 4.25 kW stays in the same 5 kW class as BougeRV. Write that BougeRV's figures agree with each other, not that it heats much more.",
+ "candidates": [
+  "Hcalory TC2S",
+  "Hcalory TB2 Toolbox2",
+  "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+  "VEVOR 8KW 12V/24V All in One"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Diesel heat content (EIA)",
+   "value": "137,381 Btu per gallon; 1 kWh = 3,412 Btu, so 40.26 kWh/gal or 10.64 kWh/L",
+   "source": "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
+   "source_title": "EIA – British thermal units (Btu), sample conversion factors",
+   "read": "2026-12-09",
+   "note": "137,381 ÷ 3,412 = 40.26 kWh/gal; ÷ 3.785 L/gal = 10.64 kWh/L. The Technology Man uses a rounded 10 kWh/L."
+  },
+  {
+   "product": "general",
+   "label": "US average on-highway diesel price (EIA weekly)",
+   "value": "$5.286/gal for the week of 2026-12-07 (released 2026-12-08); $1.397/L",
+   "source": "https://www.eia.gov/petroleum/gasdiesel/",
+   "source_title": "EIA – Gasoline and Diesel Fuel Update",
+   "read": "2026-12-09",
+   "note": "5.286 ÷ 3.785 = $1.397/L. Every cost per night below uses this price."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Maker specs used",
+   "value": "5 L / 1.1 gal tank; 0.03–0.1 gal/h (0.12–0.36 L/h); 12/24 V DC and 110–120 V AC; altitude reference 18,000 ft; 65 dB at 1 m (lab); rated 8 kW; no electrical draw stated",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient – Hcalory",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. Handle has changed: the old .../tc2s-...-all-in-one-app-control URL now returns 404. .js: Black/US Plug variant 42120326610987 is $149.99, available=true; Gray/US is $159.99. The page text still says 'Black Version: $129.99' (trap) and carries generic 'Pre-order / 15-30 Business Days' text."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Fuel-implied maximum heat input",
+   "value": "4.03 kW (13,738 Btu/h)",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S – Hcalory (with EIA 137,381 Btu/gal)",
+   "read": "2026-12-09",
+   "note": "0.1 gal/h × 137,381 Btu/gal = 13,738 Btu/h ÷ 3,412 = 4.03 kW of fuel energy, the most heat the maker's own maximum fuel rate allows, half the '8 kW' rating."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Hours per tank",
+   "value": "11.0 h at maximum, 36.7 h at minimum",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S – Hcalory",
+   "read": "2026-12-09",
+   "note": "1.1 gal ÷ 0.1 gal/h = 11.0 h; 1.1 ÷ 0.03 = 36.7 h. Uses the full tank and the maker's fuel figures."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Fuel cost per 8-hour night",
+   "value": "$1.27 at minimum, $4.23 at maximum",
+   "source": "https://www.eia.gov/petroleum/gasdiesel/",
+   "source_title": "EIA weekly diesel price with Hcalory TC2S fuel spec",
+   "read": "2026-12-09",
+   "note": "0.03 gal/h × 8 h × $5.286 = $1.27; 0.1 × 8 × 5.286 = $4.23."
+  },
+  {
+   "product": "Hcalory TB2 Toolbox2",
+   "label": "Maker specs used",
+   "value": "6 L / 1.59 gal tank; 0.036–0.1 gal/h; 12/24 V plus 110/220 V AC via included AC-DC adapter (no rating stated); plateau mode altitude reference 20,000 ft; rated 8 kW; 'up to 50 hours'; no draw or noise stated",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2, 6L All In One Bluetooth Control – Hcalory",
+   "read": "2026-12-09",
+   "note": "storecheck returned HTTP 429, so read via r.jina.ai. Single variant 41182324162603 at $189.99 (compare-at $259.99). .js and suggest.json say available=true, but the rendered button says 'Out of stock' with 'Pre-order / 15-30 Business Days' text. Stock status is unclear, so re-check before publishing."
+  },
+  {
+   "product": "Hcalory TB2 Toolbox2",
+   "label": "Fuel-implied maximum heat input",
+   "value": "4.03 kW",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2 – Hcalory (with EIA 137,381 Btu/gal)",
+   "read": "2026-12-09",
+   "note": "0.1 gal/h × 137,381 = 13,738 Btu/h ÷ 3,412 = 4.03 kW."
+  },
+  {
+   "product": "Hcalory TB2 Toolbox2",
+   "label": "Hours per tank",
+   "value": "15.9 h at maximum, 44.2 h at minimum (page claims 'up to 50 hours')",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2 – Hcalory",
+   "read": "2026-12-09",
+   "note": "1.59 ÷ 0.1 = 15.9 h; 1.59 ÷ 0.036 = 44.2 h. The page's 50 h claim cannot be reached from its own figures."
+  },
+  {
+   "product": "Hcalory TB2 Toolbox2",
+   "label": "Fuel cost per 8-hour night",
+   "value": "$1.52 at minimum, $4.23 at maximum",
+   "source": "https://www.eia.gov/petroleum/gasdiesel/",
+   "source_title": "EIA weekly diesel price with Hcalory TB2 fuel spec",
+   "read": "2026-12-09",
+   "note": "0.036 × 8 × 5.286 = $1.52; 0.1 × 8 × 5.286 = $4.23."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Maker specs used",
+   "value": "5 L tank; 0.18–0.53 L/h; working voltage 12 V (title says 110V/12V); starting power 150 W; operating power 10–60 W; working current 5–6 A (12 A when ignited); max altitude 3,000 m / 9,842 ft; <70 dB",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai at offset 100000. $209.99 (regular $289.99), Add to cart, no stock notice. The page also shows a sign-in 'member price' of $193.19."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Fuel-implied maximum heat input",
+   "value": "5.64 kW (19,236 Btu/h); about 4.8 kW delivered at The Technology Man's 85% assumption",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 5kW Portable Diesel Heater (with EIA 137,381 Btu/gal)",
+   "read": "2026-12-09",
+   "note": "0.53 L/h ÷ 3.785 = 0.140 gal/h × 137,381 = 19,236 Btu/h ÷ 3,412 = 5.64 kW, which fits the 5 kW rating. 5.64 × 0.85 = 4.79 kW is my arithmetic, not a measurement."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Hours per tank",
+   "value": "9.4 h at maximum, 27.8 h at minimum",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-09",
+   "note": "5 L ÷ 0.53 = 9.4 h; 5 ÷ 0.18 = 27.8 h. Its lowest setting burns 0.18 L/h against Hcalory's 0.11–0.14 L/h, so a tank runs out sooner."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Fuel cost per 8-hour night",
+   "value": "$2.01 at minimum, $5.92 at maximum",
+   "source": "https://www.eia.gov/petroleum/gasdiesel/",
+   "source_title": "EIA weekly diesel price with BougeRV fuel spec",
+   "read": "2026-12-09",
+   "note": "0.18 × 8 = 1.44 L × $1.397 = $2.01; 0.53 × 8 = 4.24 L × 1.397 = $5.92."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "12 V battery use per 8-hour night",
+   "value": "6.7–40 Ah from the 10–60 W figure, or 40–48 Ah from the 5–6 A working-current figure, plus ignition at 150 W / 12 A",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-09",
+   "note": "10 W × 8 h = 80 Wh ÷ 12 V = 6.7 Ah; 60 × 8 = 480 Wh ÷ 12 = 40 Ah; 5–6 A × 8 h = 40–48 Ah. BougeRV's two draw figures disagree (5–6 A at 12 V is 60–72 W), so size a battery on the higher one."
+  },
+  {
+   "product": "Hcalory TB2S+ / TB Max (measured sibling of TC2S/TB2)",
+   "label": "Measured fuel and electrical draw (The Technology Man)",
+   "value": "0.50 L/h at full power, 0.10 L/h at level 1, 0.14 L/h at level 3; 14 W at level 1, 41 W at max; 100–120 W at ignition and shutdown; about 4.25 kW delivered",
+   "source": "https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s",
+   "source_title": "Half the Cost of Electric Heating? Diesel Heaters Put to the Test | Hcalory TB Max vs TB2S+ (The Technology Man, Gidon, 4 Dec 2025, updated 10 Dec 2025)",
+   "read": "2026-12-09",
+   "note": "Fuel was weighed before and after 3 h 50 min at full power. Readings are not split by model (TB2S+ first, TB Max installed later). The measured 0.50 L/h exceeds Hcalory's own 0.36 L/h maximum for the TB2S/TC2S. Battery per 8-hour night from these readings: 14–41 W × 8 h = 112–328 Wh = 9.3–27.3 Ah at 12 V (my arithmetic)."
+  },
+  {
+   "product": "Hcalory TB2S+",
+   "label": "Store price and availability",
+   "value": "$199.99 (compare-at $331.99), unavailable; TB2S $189.99, unavailable",
+   "source": "https://www.hcalory.com/products/tb2s-diesel-heater-toolbox-2s-plus-6l-wireless-remote-upgraded",
+   "source_title": "TB2S+ Diesel Heater Toolbox 2s Plus – Hcalory (via search/suggest.json)",
+   "read": "2026-12-09",
+   "note": "From Hcalory suggest.json read via r.jina.ai. These are the models The Technology Man tested, and both are unavailable today, so they cannot be rows."
+  },
+  {
+   "product": "VEVOR 8KW 12V/24V All in One",
+   "label": "Price, stock and altitude on VEVOR US",
+   "value": "$114.67 (15% off $134.90), In Stock, delivery as soon as Dec 13; automatic altitude control up to 18,045 ft / 5,500 m; no fuel rate, tank or draw on the page",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/p_010618007989",
+   "source_title": "VEVOR Diesel Heater listing (VEVOR US)",
+   "read": "2026-12-09",
+   "note": "The proxy returned a category listing, not a single product page; these figures are for the first item shown. This conflicts with the map's 7,350 ft ceiling for p_010618007989, so re-check the exact product page before using it."
+  }
+ ],
+ "unsourced": [
+  "Electrical draw for Hcalory TC2S and TB2: neither maker page states start-up or running W/A; the only figures are The Technology Man's measurements on the TB2S+/TB Max sibling.",
+  "Wattage rating of the AC-DC adapter included with Hcalory TC2S and TB2: the box lists say 'AC-DC Power Apply' with no rating.",
+  "Fuel rate, tank size and draw for the VEVOR 8KW all-in-one from VEVOR's own product page: the proxy returned a category listing. Shelter Insider quotes 0.16–0.62 L/h and 3 A, but that is a third-party read, not the maker page.",
+  "Any measured heat output, fuel burn or draw for the BougeRV 5kW (2026) or the Hcalory TC2S/TB2 themselves: their figures above are maker claims.",
+  "The Brick Fantastic's under-$200 list (rank 1 result): it returned HTTP 403 and was not compared."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.7809763000000003
+ }
+}

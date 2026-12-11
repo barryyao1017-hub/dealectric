@@ -1,0 +1,83 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got gives BougeRV's own battery-protection rule (H, the factory default, on car power; M or L on a portable power station or backup battery). The one cited page that names cutoff voltages contradicts itself: 11.8 V in one place and 12.0 V for High in another, with neither figure sourced.",
+ "standout": 1,
+ "standout_why": "I compared against bougerv.com's CR 23QT page (cited), portablefridgeguide.com BougeRV 23 Quart vs Alpicool C20 (cited) and countdown2savings.com under-$220 (cited in chat 2). BougeRV's page says only '3-Stage Battery Protection'. Portablefridgeguide says to use the high cutoff on a starter battery and gives no voltages. Countdown2savings already says to use High/Medium on a car battery and Low on an auxiliary or solar battery, and gives cutoffs of 11.8 V, 12.0 V (High) and 10.1 V (Low) that disagree with each other and have no source. The level guidance is mostly covered already. What's new is the maker's wording, and I could not open a maker voltage table to correct the rival's numbers.",
+ "decides": "This confirms the pick and does not change it. Every BougeRV row under $200 (CR 23QT, CRX3 23QT fridge-only, CR 30QT) uses the same 3-level cutoff, so the mechanism does not separate them. It only tells the shopper to leave the fridge on H when it runs from the car's starter battery, and to switch to M or L on a power station so the fridge doesn't shut off while the station still has charge. Rank on price and liters as the cluster rules say.",
+ "candidates": [
+  "BougeRV CR 23QT",
+  "BougeRV CRX3 23QT (fridge only)",
+  "BougeRV CR 30QT (28 L)",
+  "Alpicool C20",
+  "Euhomy Rover H1 37QT"
+ ],
+ "findings": [
+  {
+   "product": "general (BougeRV compressor fridges)",
+   "label": "Battery-protection level by power source, maker's wording",
+   "value": "\"H should be set when the product is connected to car power, and M or L should be set when it is connected to a portable power station or other backup battery.\" Factory setting is H.",
+   "source": "https://pdf.lowes.com/productdocuments/983534a9-7c6c-442f-9e62-710a36b77ed3/66547415.pdf",
+   "source_title": "BougeRV Dual Door Series (35/45/55 L) user manual, Lowe's copy",
+   "read": "2026-12-09",
+   "note": "This manual covers the 35/45/55 L dual-door models (CR03512/CR04513 etc.), not the 23QT. Its 'Voltage Reference' section has a heading but the table is missing from the text. Best Buy's copy (files.bbystatic.com) is the same document and also lacks the table."
+  },
+  {
+   "product": "general (BougeRV compressor fridges)",
+   "label": "Tilt limit while running",
+   "value": "under 5° for long running, under 45° for short running",
+   "source": "https://pdf.lowes.com/productdocuments/983534a9-7c6c-442f-9e62-710a36b77ed3/66547415.pdf",
+   "source_title": "BougeRV Dual Door Series (35/45/55 L) user manual, Lowe's copy",
+   "read": "2026-12-09",
+   "note": "Dual-door series manual. I could not open a 23QT-specific manual to check that it carries the same limit."
+  },
+  {
+   "product": "BougeRV CR 23QT (Black)",
+   "label": "Battery protection as stated on the product page",
+   "value": "3-Stage Battery Protection, no voltages given. FAQ: runs in a car 'as long as the car's battery is sufficiently charged'",
+   "source": "https://www.bougerv.com/products/12v-23-quart-portable-fridge-black-for-travel",
+   "source_title": "BougeRV 12V 23 Quart Portable Fridge Black For Travel",
+   "read": "2026-12-09",
+   "note": "Read through the r.jina.ai proxy (direct fetch returned 429). The page links the manual at cdn.shopify.com/.../CR_Fridge_User_Manual.pdf, but that PDF is image-only and no text came out of it."
+  },
+  {
+   "product": "BougeRV CR 23QT (Black)",
+   "label": "Store price",
+   "value": "$169.99 (compare-at $199.99, Cyber Monday Encore 15% off; member price $161.49 after sign-in)",
+   "source": "https://www.bougerv.com/products/12v-23-quart-portable-fridge-black-for-travel",
+   "source_title": "BougeRV 12V 23 Quart Portable Fridge Black For Travel",
+   "read": "2026-12-09",
+   "note": "The sale has no end date beyond 'Ends Soon'. The page shows Add to cart and no stock notice. This is the black URL; our record bougerv-23qt-portable-fridge uses a different URL at $151.99 (read 2026-12-08). Amazon B0BPM6XDH2 (BougeRV 23 Quart, Black) read $156.98 today via amzcheck. BougeRV is a program brand, so that is not an Amazon row."
+  },
+  {
+   "product": "BougeRV CRX3 23QT (fridge only)",
+   "label": "Store price and stock",
+   "value": "$199.99 Fridge Only (compare-at $249.99), available. $359.99 with battery",
+   "source": "https://www.bougerv.com/products/23qt-portable-car-fridge-freezer",
+   "source_title": "BougeRV CRX3 23QT product .js variant data",
+   "read": "2026-12-09",
+   "note": "Read from the .js JSON through the r.jina.ai proxy (storecheck returned HTTP 429). The description says only 'smart 3-level battery protection', with no voltages."
+  },
+  {
+   "product": "general (rival page)",
+   "label": "Cutoff voltages on cited rival countdown2savings",
+   "value": "BougeRV 'below 11.8V'. High mode 'below 12.0V'. Low mode '10.1V cutoff'. No cut-in voltages",
+   "source": "https://countdown2savings.com/best-12v-portable-compressor-car-refrigerators-under-220",
+   "source_title": "Best 12V Portable Compressor Car Cooler Refrigerators Under $220",
+   "read": "2026-12-09",
+   "note": "The page contradicts itself (11.8 V vs 12.0 V for High) and cites no source. It shows no product prices, only 'Check Live Price'."
+  }
+ ],
+ "unsourced": [
+  "BougeRV CR 23QT (CR22) cut-out/cut-in voltage table. A search summary gave High 11.3/12.5 V, Medium 10.1/11.4 V, Low 9.6/10.9 V and a 2-minute restart, but every page carrying it failed to open: BougeRV's CR_Fridge_User_Manual.pdf is image-only by direct fetch and by proxy, manuals.plus and manuals.online returned 403/404, manualshive was bot-blocked, and local pdftotext was not approved. Those figures are left out.",
+  "CR PRO 20/23/25/30 manual voltage table (cdn.shopify.com/s/files/1/0715/2005/9668/...): the PDF text did not extract.",
+  "Compressor maker for the BougeRV CR 23QT, CRX3 23QT and CR 30QT: BougeRV's pages say only 'advanced compressor technology'.",
+  "Alpicool C20 and Euhomy Rover H1 battery-protection voltages from the maker: not read within the call budget.",
+  "Amazon listing text for B0BPM6XDH2: the proxy returned 403, so only the amzcheck price was read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 1.9972233999999993
+ }
+}
