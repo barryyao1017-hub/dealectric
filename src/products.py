@@ -11142,6 +11142,22 @@ PRODUCTS = [
  "fit": 'Homestead or whole-home backup buyers who need 240 V and want the most wind charging per day, and who can take a 434 lb curbside freight delivery.',
  "caveats": ["Checked 2026-12-08 on Nature's Generator's US store: the page says orders ship around mid-December 2026, and delivery is curbside freight only.", "The maker's spec sheet lists the battery as AGM sealed lead acid, not LiFePO4 like the L3600 and L6000.", 'The 350 W wind turbine ($999.99) is sold separately.', 'It weighs 434 lb, so plan where it will sit before the truck arrives.', 'Warranty is 1 year.']},
 
+{"slug": 'ugreen-nexode-45w-2-port-retractable-cable-charger',
+ "brand": 'UGREEN',
+ "program": 'cj:ugreen',
+ "category": 'usb-c-charger',
+ "name": 'UGREEN Nexode 45W 2-Port Charger with Retractable Cable',
+ "model": 'Nexode 45W 2-Port Retractable (SKU 65786)',
+ "url": 'https://us.ugreen.com/products/ugreen-retractable-cable-gan-charger-45w',
+ "price": 29.91,
+ "verified": '2026-12-08',
+ "specs": [('Total output', '45 W max'), ('Built-in cable', '5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/2.25A (45 W max); PPS 5–11 V/2.75 A'), ('USB-C1 / USB-C2', '5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/2.25A; PPS 5–11 V/4.5 A'), ('Protocols', 'PD 3.0/2.0, PPS, UFCS (33 W), QC 3.0/2.0, SCP, FCP, AFC, Apple 2.4A, Samsung 5V/2A, BC1.2'), ('Cable length', '0.7 m'), ('Input', '100–240 Vac, 50 Hz, 1.2 A max'), ('Size and weight', '53 x 53 x 50.4 mm, 185 g'), ('Protection', 'Over-current, over-voltage, short circuit, over-temperature'), ('In the box', 'One 45W charger')],
+ "warranty": 'At least 2 years for manufacturing defects and workmanship under normal use (UGREEN)',
+ "returns": '30 days from delivery, if the item is unused and in its original packaging',
+ "summary": "A small 45 W GaN charger with a retractable 0.7 m USB-C cable and two more USB-C ports. The built-in cable's PPS stops at 5–11 V/2.75 A, so the cable alone can't carry Samsung's 45W mode.",
+ "fit": 'People who want a cheap charger with a built-in cable for an iPhone or a 25W Galaxy, and who will use their own 5A cable on a USB-C port for a 45W Galaxy.',
+ "caveats": ["The built-in cable's PPS is 5–11 V at 2.75 A (about 30 W), so a 45W Samsung phone won't get Super Fast Charging 2.0 through it.", "The 45 W is the whole charger's total, shared across the cable and both ports.", "UGREEN's box list is 'One 45W charger'; no extra USB-C cable for the 4.5 A PPS ports.", "UGREEN's US page gives no Samsung compatibility list."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
