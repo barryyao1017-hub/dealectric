@@ -1,0 +1,130 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got gives parking-mode current draw for any front-only dash cam. Measured at the same 12.6 V, the Vantrue Element 1 Pro S's low-power collision standby drew 7 mA (rcg530, pre-production unit). VIOFO states under 40 mA for the A329S 1CH's Low Power Impact Detection. The A119 Mini 2 has no impact-only standby, and its lowest parking mode measured 171 mA (Chuck McCoy). That is about 0.17 Ah, 0.96 Ah and 4.1 Ah drawn from the car battery per parked day.",
+ "standout": 2,
+ "standout_why": "I opened three pages: thecargearguide.com/best-front-only-dash-cams (cited), dashcamtalk.com/best-dash-cams (cited) and dashcamtalk.com/dash-cam/viofo-a119m-pro (cited). None gives a parking current or wattage for any camera. Thecargearguide names only buffered parking. DashCamTalk lists the mode names (Buffered, Timelapse, Low Bitrate) with no draw. ChatGPT's answer says only 'hardwire kit with low-voltage protection'. I could not open vortexradar.com (HTTP 403) or caranddriver.com (fetch refused), so I can't rule those two out. The figures here come from DashCamTalk forum threads and VIOFO's own A329S listing, and none of those pages was in ChatGPT's results.",
+ "decides": "This keeps the image-quality pick as it is but changes the pick for anyone who parks with the camera wired in, which is buyers' third decision. Both 4K IMX678 front cams under $140 (A119M Pro and Element 1 Pro S) are close on sensor and resolution. Only the Element 1 Pro S has a measured impact-only standby mode, at 7 mA. The same tester measured it in plain Low Bitrate mode at 161 mA, close to the A119 Mini 2's 171 mA. So the gap comes from the mode, not from the camera being more efficient in general. The only VIOFO front-only camera with a comparable mode is the A329S 1CH at $379.99, with a figure that is VIOFO's own claim. That makes the Element 1 Pro S ($129.99 at Vantrue, a partner store with no record yet) the honest pick for parked coverage. The catch, to print: the 7 mA came from a pre-production unit on firmware EFI242, and DashCamGuys says it has not repeated the test. The A119 Mini 2 stays the budget and 60 fps choice, and the A119M Pro stays the 4K choice for driving footage. I found no published parking figure for the A119M Pro.",
+ "candidates": [
+  "VIOFO A119 Mini 2",
+  "VIOFO A119M Pro",
+  "Vantrue Element 1 Pro S",
+  "Vantrue S1 Pro Max 1CH",
+  "VIOFO A329S 1CH"
+ ],
+ "findings": [
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Parking current, Low-Power Collision Detection (monitoring)",
+   "value": "7 mA at 12.6 V (0.09 W)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-4k-uhd-1-channel-testing-review-rcg.61842/",
+   "source_title": "VANTRUE E1 Pro S - 4K UHD 1-Channel - Testing/Review - RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "rcg530, post of 2026-10-16, pre-production unit on firmware EFI242. While recording the 30 s event clip it drew 246 mA (3.10 W). Recording starts 1.37 to 1.42 s after the impact. The clip is 2160p at 30 fps, 20.56 Mb/s. Per parked day: 7 mA × 24 h = 0.168 Ah."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Parking current, other modes (same tester, same voltage)",
+   "value": "AOV time-lapse 1 SPF 73 mA; AOV 2 SPF 43 mA; AOV collision 69 mA; Low Bitrate 161 mA; Motion Detection 226 mA; Low Frame Rate 5 fps 137 mA (all at 12.6 V)",
+   "source": "https://dashcamtalk.com/forum/threads/vantrue-e1-pro-s-4k-uhd-1-channel-testing-review-rcg.61842/",
+   "source_title": "VANTRUE E1 Pro S - 4K UHD 1-Channel - Testing/Review - RCG (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "rcg530, 2026-10-16, pre-production unit. Footnote for the table: Vantrue's 'Low Bitrate' parking records 1080p at 15 fps, 4.91 Mb/s. Its other parking modes record 2160p."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Hardwire requirement and test status",
+   "value": "All parking modes need a hardwire kit or a dash-cam battery pack (Vantrue VP01 or VP03 named). DashCamGuys says the mA figures came from pre-production units and it has not reproduced them.",
+   "source": "https://dashcamguys.com.au/blogs/reviews/vantrue-e1-pro-s-review",
+   "source_title": "Vantrue E1 Pro S Review, AOV Parking and Summer Heat (DashCamGuys)",
+   "read": "2026-11-29",
+   "note": "Page says 'Last reviewed: 22 October 2026'. All resolutions run at 30 fps; there is no 60 fps mode. Vantrue staff quoted a variable bitrate of 35 to 60 Mb/s, which is the maker's figure."
+  },
+  {
+   "product": "Vantrue Element 1 Pro S",
+   "label": "Price, vantrue.com",
+   "value": "$129.99 (compare-at $199.99), single variant, in stock",
+   "source": "https://www.vantrue.com/products/element-1-pro-s-4k-dashcam",
+   "source_title": "Element 1 Pro S (Vantrue US store)",
+   "read": "2026-11-29",
+   "note": "Read through storecheck.py (Shopify product JSON). Listing text: 'Ultra-Low-Power 24/7 Parking Mode', 'SONY STARVIS 2 IMX678', 'Wi-Fi 6 (5GHz)', '1-Second Turbo Boot'. The rendered page returned HTTP 429, so I could not read its box contents."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Parking current, Low Bitrate Parking Mode (its lowest-draw mode; no impact-only standby)",
+   "value": "171 mA at 12.60 V (2.15 W)",
+   "source": "https://dashcamtalk.com/forum/goto/post?id=585676",
+   "source_title": "DashCamTalk forum, Chuck McCoy post #73 (PC8 runtime test)",
+   "read": "2026-11-29",
+   "note": "Chuck McCoy, 2023-07-17, public firmware 0605, Fluke 115. It ran 1 h 51 min on a BlackboxMyCar PC8 pack. Per parked day: 171 mA × 24 h = 4.10 Ah, about 24 times the E1 Pro S standby figure. rcg530 wrote in the same review series (2023-07-11) that its parking modes 'consume nearly as much power as it uses while in normal recording mode'."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Parking power, second tester",
+   "value": "1.8 W Low-Bitrate Parking vs 2.1 W time-lapse recording (GPS off)",
+   "source": "https://dashcamtalk.com/forum/threads/parking-mode-bug-and-improvement-suggestion.50191/post-626551",
+   "source_title": "Parking mode bug and improvement suggestion (DashCamTalk forum)",
+   "read": "2026-11-29",
+   "note": "MOSDEF, 2024-10-10. Gives watts only; at 12.6 V, 1.8 W is about 143 mA. Firmware not stated."
+  },
+  {
+   "product": "VIOFO A119 Mini 2",
+   "label": "Frame rate with HDR, and price",
+   "value": "2560 × 1440 at 60 fps; 30 fps with HDR. $159.99 on viofo.com (the page text says $119.99). Parking needs the HK4 hardwire kit, $17.99 on viofo.com.",
+   "source": "https://www.viofo.com/products/viofo-a119-mini-2-voice-control-2k-60fps-5ghz-wifi-dash-camera-with-sony-starvis-2-image-sensor-hdr-super-night-sensibility",
+   "source_title": "VIOFO A119 MINI 2 Voice Control 2K 60fps 5GHz WiFi Dash Camera (VIOFO US store)",
+   "read": "2026-11-29",
+   "note": "Read through storecheck.py. Shopify price field $159.99 conflicts with the page text's $119.99; DashCamTalk lists $95.98 (Amazon). HK4 price from storecheck: $17.99, compare-at $25.99. Footnote: the '60 fps' only holds with HDR off."
+  },
+  {
+   "product": "VIOFO A119M Pro",
+   "label": "Bitrate and codec, and prices",
+   "value": "62.0 Mb/s, H.264, MP4, 3840 × 2160 at 30 fps; Amazon $132.99, VIOFO $209.99",
+   "source": "https://dashcamtalk.com/dash-cam/viofo-a119m-pro/",
+   "source_title": "VIOFO A119M Pro Review | DashCamTalk",
+   "read": "2026-11-29",
+   "note": "DashCamTalk's spec table; not a measured figure. Parking modes listed: Buffered, Timelapse, Low Bitrate; no draw figure. Scores: 7.8 overall, day 9, night 8, value 6. Codec footnote: the Vantrue S1 Pro Max's 32 Mb/s is H.265 (DashCamTalk, already on our record). The two bitrates can't be compared directly, since H.265 needs roughly half the bitrate of H.264 for similar quality (rule of thumb, not measured here)."
+  },
+  {
+   "product": "VIOFO A119M Pro",
+   "label": "Price, viofo.com",
+   "value": "$209.99",
+   "source": "https://www.viofo.com/products/viofo-a119m-pro-4k-hdr-voice-control-dash-camera-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A119M Pro 4K HDR Mini Dash Camera (VIOFO US store)",
+   "read": "2026-11-29",
+   "note": "Read through storecheck.py. IMX678 1/1.8 in, 140° lens, Wi-Fi 6, CPL filter in the box, microSD up to 512 GB."
+  },
+  {
+   "product": "VIOFO A329S 1CH",
+   "label": "Parking current, Low Power Impact Detection (maker claim)",
+   "value": "under 40 mA at 12.6 V; wakes in under 2 s; $379.99",
+   "source": "https://www.viofo.com/products/viofo-a329s-1ch-4k-60fps-wi-fi-6-front-hdr-dash-cam-with-sony-starvis-2-sensor",
+   "source_title": "VIOFO A329S 1CH 4K 60FPS Wi-Fi 6 HDR Dash Cam (VIOFO US store)",
+   "read": "2026-11-29",
+   "note": "VIOFO's own figure, not measured by a named tester. Per parked day: at most 40 mA × 24 h = 0.96 Ah. It is the only VIOFO front-only camera whose listing names an impact-only standby mode. 4K 60 fps, or 30 fps with HDR (thecargearguide quoting VIOFO). Expandable to more channels."
+  },
+  {
+   "product": "general",
+   "label": "What rivals state about parking",
+   "value": "Only parking mode names; no mA or W figures",
+   "source": "https://thecargearguide.com/best-front-only-dash-cams/",
+   "source_title": "Best Front-Only Dash Cams of 2026: 3 Single-Camera Picks (The Car Gear Guide)",
+   "read": "2026-11-29",
+   "note": "Names buffered parking with the HK4 or HK6 kit only. Says A119M Pro 'Parking recording is limited to 1440p', citing DashCamTalk forum testing; I did not verify this. DashCamTalk's best-of page (read the same day) lists mode names and no draw."
+  }
+ ],
+ "unsourced": [
+  "VIOFO A119M Pro parking current in any mode: searched DashCamTalk forum and VIOFO pages and found no measured or stated mA/W figure.",
+  "Vantrue S1 Pro Max 1CH parking current: no measured figure found; its product page returned HTTP 429 twice.",
+  "Production-unit (not pre-production) measurement of the Element 1 Pro S 7 mA low-power collision mode: DashCamGuys says no one has repeated it yet.",
+  "A119 Mini 2 '189 mA / 256 mA at 12.60 V' figures from a search snippet: I could not open the page they came from, so I left them out and used Chuck McCoy's 171 mA, which I did open.",
+  "Price of Vantrue's VP03 hardwire kit and whether one comes in the Element 1 Pro S box: the Vantrue product page returned HTTP 429.",
+  "Amazon prices: amzcheck.py not run; DashCamTalk's Amazon figures ($95.98 A119 Mini 2, $132.99 A119M Pro) are its listings, not read by me on amazon.com.",
+  "Vortex Radar (HTTP 403) and Car and Driver (fetch refused) could not be opened to confirm they have no parking-draw figures."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.5778503000000001
+ }
+}
