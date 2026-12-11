@@ -1,0 +1,101 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the US variant of Tronxy's X5SA-500 Pro (its 'Largest found' pick at $816.35) can't be bought today: the 'United State(To US Only)' variant is marked unavailable, and the listing is a pre-order with no ship date. The same goes for Sovol's $69 SV08 Max chamber heater, which needs the SV08 Max's glass enclosure (Sovol's $1,248 with-enclosure variant), so a heated SV08 Max costs more than $1,000 and is 450 mm tall, not 500.",
+ "standout": 3,
+ "standout_why": "Checked against The Printer Review's Best Large 3D Printers (cited; dated 2026-12-09). It already says the SV08 Max enclosure 'shrinks the height to 450 mm' and that the $69 heater is optional. It doesn't say the heater needs the enclosure, and it doesn't cover the Tronxy X5SA-500 Pro or the Comgrow T500. It also says nothing about region, voltage or ACE compatibility. ChatGPT's own answer showed the Tronxy as the largest printer you can buy at $816.35, and listed the Comgrow T500 as $399 and Australian-shipping-only. The cited Tronxy and Sovol/Comgrow pages show something else in their variant data: the Tronxy US variant is unavailable and pre-order only, and comgrow3d.com has a US-in-stock T500 at $799.",
+ "decides": "The Tronxy X5SA-500 Pro drops out as the 'biggest under $1,000' for a US buyer because its US variant is a pre-order with no date. That leaves two printers in the 500 mm cube class (125 L). One is the Comgrow T500: $799 at comgrow3d.com, US-In Stock variant available in the store's product data. The other is the Sovol SV08 Max: $1,049 shipped from the US (just over $1,000), or $999 only with the Canada ship-from option. So Comgrow's T500 is the only 125 L printer under $1,000 that ships from the US today, and the SV08 Max is the one to wait for. The SV08 Max's heated-chamber setup (enclosure plus heater) is outside this budget, so the page should not count heated-chamber use as within $1,000. Among 420 mm printers, the Kobra 3 Max V2's multicolor ACE 2 Pro won't take TPU 95A, while the Neptune 4 Max lists TPU but has no Elegoo enclosure listed for it.",
+ "candidates": [
+  "Sovol SV08 Max",
+  "Comgrow T500",
+  "Tronxy X5SA-500 Pro",
+  "Anycubic Kobra 3 Max V2",
+  "Elegoo Neptune 4 Max"
+ ],
+ "findings": [
+  {
+   "product": "Tronxy X5SA-500 Pro",
+   "label": "US variant availability",
+   "value": "'United State(To US Only)' variant (SKU TR-X5SA-500PRO-US) at $816.35 is available: false; Russia is the only region variant available",
+   "source": "https://www.tronxy3d.com/products/x5sa-500-pro-large-3d-printer.js",
+   "source_title": "Tronxy X5SA-500 Pro Large 3d printer 500*500*600mm – Tronxy 3D Printers Official Store (product JSON)",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai proxy. The UK, AU, EU, China and Canada variants are also available: false. Each variant is limited to its own region ('To US Only' and so on). Tronxy is a brand we have a program with."
+  },
+  {
+   "product": "Tronxy X5SA-500 Pro",
+   "label": "Purchase terms on the product page",
+   "value": "Buy options are 'Add to Cart' and 'Pre-order', with the note 'We will fulfill the item as soon as it becomes available'; no ship date given",
+   "source": "https://www.tronxy3d.com/products/x5sa-500-pro-large-3d-printer",
+   "source_title": "Tronxy X5SA-500 Pro Large 3d printer 500*500*600mm – Tronxy 3D Printers Official Store",
+   "read": "2026-12-11",
+   "note": "The HTML page doesn't mark any Ships From region as sold out. Only the product JSON shows the US variant as unavailable. The page lists $816.35 with $859.32 crossed out. Tronxy's other store (store.tronxy.com/product-49.html) opened a shipping policy page instead: 'printers ship from China', and free shipping 'usual take 25-50 business days'."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Build volume with the enclosure kit",
+   "value": "500 × 500 × 500 mm open frame (125 L); 500 × 500 × 450 mm with the enclosure kit (112.5 L)",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer.js",
+   "source_title": "Sovol SV08 Max 3D Printer (product JSON)",
+   "read": "2026-12-11",
+   "note": "Quote from the description: '500×500×500 mm³ (500*500*450 mm³ with enclosure kit)'. Litres are 0.5 × 0.5 × 0.45 m. The Printer Review already gives the 450 mm figure."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Price by ship-from region and enclosure option",
+   "value": "US / SV08 Max $1,049.00; US / SV08 Max with Enclosure $1,248.00; CA / SV08 Max $999.00; CA with Enclosure $1,198.00; AU with Enclosure unavailable",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer.js",
+   "source_title": "Sovol SV08 Max 3D Printer (product JSON)",
+   "read": "2026-12-11",
+   "note": "The only sub-$1,000 price on the listing is the Canada ship-from option. Every US-shipped option is over $1,000."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Chamber Heating Module needs the enclosure",
+   "value": "$69.00. Sovol says to 'close the machine's glass door and top glass cover' when using it for high-temperature materials, so it is meant to be used inside the enclosure",
+   "source": "https://www.sovol3d.com/products/chamber-heating-module-for-sv08-max",
+   "source_title": "Chamber Heating Module for SV08 MAX – Sovol",
+   "read": "2026-12-11",
+   "note": "The page doesn't give a maximum chamber °C, a wattage or a firmware version. The standalone SV08 Max Enclosure Kit is $219.99 ($299.00 crossed out; https://www.sovol3d.com/products/sv08-max-glass-open-enclosure). The cheapest heated setup shipped from the US is $1,248 (with-enclosure variant) + $69 = $1,317, over the $1,000 line."
+  },
+  {
+   "product": "Comgrow T500",
+   "label": "US ship-from variant and price",
+   "value": "US-In Stock / T500 3D Printer: $799.00 ($949.00 crossed out), available: true; 500 × 500 × 500 mm (125 L)",
+   "source": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500.js",
+   "source_title": "Comgrow T500 – Comgrow Official Store (product JSON)",
+   "read": "2026-12-11",
+   "note": "The HTML page (https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500) shows 'Sold out' on every variant, but it also lists ship-from 'US-In Stock', 'UK-In Stock', 'EU-In Stock' and 'CA-From China'. The JSON marks 19 of 24 variants available. That contradicts ChatGPT's 'Australian warehouse shipping only'. Someone should do a cart test before quoting it. Comgrow isn't on our program list, so it's a rival row."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "Multicolor unit and filament exclusion",
+   "value": "Multicolor needs the ACE 2 Pro (Combo, 4 colours, up to 8). Anycubic says 'TPU 95A is not compatible with the ACE 2 Pro'",
+   "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+   "source_title": "Anycubic Kobra 3 Max V2: 88L Giant Volume & Full-Metal Hotend",
+   "read": "2026-12-11",
+   "note": "Read through the proxy at offset 100000. US prices: $459.00 without ACE 2 Pro ($599.00 crossed out), $619.00 Combo, 'Ships in 24 hours'. Build volume is 420 × 420 × 500 mm (88.2 L). Footnote: the Kobra 3 Max V2 printhead assembly 'is not compatible with the Kobra 3 Max'. The page gives two different maximum nozzle temperatures: 300 °C in the spec table, 350 °C in the FAQ."
+  },
+  {
+   "product": "Elegoo Neptune 4 Max",
+   "label": "Voltage, filaments, enclosure, version",
+   "value": "Input 100-120 V / 220-240 V; filaments PLA/TPU/PETG/ABS/ASA/Nylon; 300 °C nozzle; bed max 85 °C; 'Type-C version with OTA updates'; no multicolor unit or enclosure listed for the 4 Max",
+   "source": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+   "source_title": "ELEGOO Neptune 4 Max FDM 3D Printer",
+   "read": "2026-12-11",
+   "note": "The page shows $359.00 ($559.99 crossed out), while search/suggest.json gives $394.00. That matches the cluster note that Elegoo pages show sale prices below the product data. 'In-Stock 3-7 business days'. No shipping to Alaska, US territories or P.O. boxes. Elegoo's $39.99 enclosure (/products/3d-printer-enclosure) is listed for 'Neptune 2/2D/2S/3/3 Pro/4/4 Pro', not the 4 Max."
+  }
+ ],
+ "unsourced": [
+  "Input voltage and bed-heater type (AC or DC) for the Sovol SV08 Max and the Comgrow T500: neither store page gives them, and the Sovol wiki path /en/SV08-MAX/chamber-heating-module returned 404.",
+  "Maximum chamber temperature and wattage of Sovol's SV08 Max Chamber Heating Module: the product page gives neither, and no wiki page opened.",
+  "Tronxy X5SA-500 Pro voltage, firmware and assembly details: the tronxy3d.com page doesn't give them, and store.tronxy.com/product-49.html opened a shipping policy page.",
+  "A US ship date for the Tronxy US variant: the page says only that it will be fulfilled 'as soon as it becomes available'.",
+  "Comgrow T500 actual cart availability: the product JSON says the US variant is available but the HTML label says Sold out. No cart test was run."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.9818281
+ }
+}

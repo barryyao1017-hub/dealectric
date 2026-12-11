@@ -1,0 +1,163 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got says that, as read on 2026-12-11, the US variant of ChatGPT's 'largest found' printer (Tronxy X5SA-500 Pro, 150 L) is unavailable; that Sovol's SV08 Max costs $1,049 when shipped from the US (the $999 price is the Canada ship-from option); or that the Comgrow T500 (500 × 500 × 500 mm, 125 L) is listed at $799 from US stock, not '$399, Australia only', which would make it the biggest printer you can actually buy in the US under $1,000.",
+ "standout": 2,
+ "standout_why": "The Printer Review (cited, updated 2026-12-09) names the Kobra 3 Max V2 (88.2 L, $459) as the biggest under $1,000. It puts the SV08 Max at $1,049, just over the line, and never mentions Tronxy, the Comgrow T500 or the OrangeStorm Giga. Desktop3dprinters' 'under $1,000' list (2026-10-30) also ranks the Kobra 3 Max V2 first, uses launch prices, leaves out the SV08 Max at $1,299 and has no Tronxy or T500. ChatGPT's own answer leads with the Tronxy at $816.35 but never says its US variant can't be bought, and it gets the T500's price and region wrong. No page has today's ship-from-US check. I didn't score this a 3 because the T500's US stock is unclear: the .js data says the US variant is available, but the rendered page says it is sold out.",
+ "decides": "If the T500's US-stock variant really ships, the honest answer is the Comgrow T500: 125 L for $799, about 42% more space than the Kobra 3 Max V2's 88.2 L. Neither Tronxy's 150 L kit nor the SV08 Max can be had from a US warehouse under $1,000 today. If the T500 turns out to be sold out, the pick reverts to the Kobra 3 Max V2 (88.2 L, $459), with the Neptune 4 Max (84.7 L) the cheapest per litre. The page's breakpoint premise also needs fixing: the brief's 'SV08 Max 500 mm cube for $999' is the Canada ship-from price, and from the US it is $1,049, which is over the line. Neither the SV08 Max (over budget from the US) nor the Tronxy X5SA-500 Pro (US variant unavailable) can be a row under $1,000. Our best in-line row is the Creality Ender-3 V3 Mega (74.1 L). The Kobra 3 Max V2 can be linked through Amazon (exact 'Printer Only' ASINs exist). The T500 has no Amazon listing and no program.",
+ "candidates": [
+  "Comgrow T500",
+  "Anycubic Kobra 3 Max V2",
+  "Anycubic Kobra 3 Max V2 Combo",
+  "Elegoo Neptune 4 Max",
+  "Creality Ender-3 V3 Mega",
+  "Tronxy X5SA-500 Pro",
+  "Tronxy X5SA-500-2E",
+  "Sovol SV08 Max",
+  "QIDI Max4",
+  "Creality K2 Plus",
+  "Elegoo OrangeStorm Giga",
+  "Tronxy VEHO 500 PRO"
+ ],
+ "findings": [
+  {
+   "product": "Tronxy X5SA-500 Pro",
+   "label": "US variant price and availability",
+   "value": "$816.35 ($859.32 crossed out); the 'United State(To US Only)' variant (SKU TR-X5SA-500PRO-US) shows available: false",
+   "source": "https://www.tronxy3d.com/products/x5sa-500-pro-large-3d-printer",
+   "source_title": "Tronxy X5SA-500 Pro Large 3d printer 500*500*600mm – Tronxy 3D Printers Official Store",
+   "read": "2026-12-11",
+   "note": "Read from the store's .js product JSON via r.jina.ai (storecheck got HTTP 429). Only the Russia variant is available. Build size is 500 × 500 × 600 mm = 150 L. The description calls it a 'High-Precision DIY 3D Printer'. Tronxy is a program brand, so it can't be a rival row either way."
+  },
+  {
+   "product": "Tronxy X5SA-500-2E",
+   "label": "US variant price and availability",
+   "value": "$917.70, US variant available: false; the Canada-only variant is $617.70 and available",
+   "source": "https://www.tronxy3d.com/products/tronxy-x5sa-500-2e-2-in-1-out-large-size-dual-extruder-3d-printer",
+   "source_title": "Tronxy X5SA-500-2E 2-In-1-Out Large Size Dual Extruder 3D Printer",
+   "read": "2026-12-11",
+   "note": ".js via r.jina.ai. Described as a 'Diy Kit'. The page states no build volume. The store search listed it at $617.70, but that is the Canada-only price."
+  },
+  {
+   "product": "Tronxy VEHO 500 PRO / VEHO 500A",
+   "label": "Price (500 mm class Klipper models)",
+   "value": "$1,799.99 (VEHO 500 PRO, $2,289.99 crossed out); $1,799.00 (VEHO 500A enclosed)",
+   "source": "https://www.tronxy3d.com/search/suggest.json?q=500&resources[type]=product",
+   "source_title": "Tronxy store search suggest",
+   "read": "2026-12-11",
+   "note": "Both are over $1,000, so both are out of band."
+  },
+  {
+   "product": "Comgrow T500",
+   "label": "US-stock price",
+   "value": "$799.00 ($949.00 crossed out), variant 'US-In Stock / T500 3D Printer', SKU 3DP-T500MG",
+   "source": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500",
+   "source_title": "Comgrow T500 – Comgrow Official Store",
+   "read": "2026-12-11",
+   "note": "The .js product JSON marks this variant available: true. The rendered page read via r.jina.ai says 'sold out or unavailable', and the cart was not tested, so US stock is unconfirmed. Ship-from options: US-In Stock, UK-In Stock, EU-In Stock, CA-From China. That contradicts ChatGPT's '$399, Australian warehouse only'."
+  },
+  {
+   "product": "Comgrow T500",
+   "label": "Build volume",
+   "value": "500 × 500 × 500 mm (125 L)",
+   "source": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500",
+   "source_title": "Comgrow T500 Large 3d Printer 7\" Klipper Direct Drive Xyz Linear Rails 500*500*500mm",
+   "read": "2026-12-11",
+   "note": "Maker's figure. 0.5³ m³ = 125 L, which is 42% more than the Kobra 3 Max V2's 88.2 L. Klipper and XYZ linear rails come from the title. Frame type, max speed and nozzle temperature are not stated on the page."
+  },
+  {
+   "product": "Comgrow T500",
+   "label": "Sold new by Sovol?",
+   "value": "No new T500 listing on sovol3d.com; the old sovol3d T500 URL returns 404, and search finds only T500 nozzles and Sovol used/refurbished listings",
+   "source": "https://www.sovol3d.com/search/suggest.json?q=t500&resources[type]=product",
+   "source_title": "Sovol store search suggest",
+   "read": "2026-12-11",
+   "note": "So the T500 cannot go under our Sovol program. Comgrow is not a program brand, which makes it a rival row on the maker's store."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Price by ship-from region",
+   "value": "US ship-from $1,049.00 ($1,299.00 crossed out); CA ship-from $999.00; US with Enclosure $1,248.00 ($1,498.00 crossed out)",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+   "source_title": "Sovol SV08 Max 3D Printer – Ultra-Fast, Large-Format CoreXY Printer",
+   "read": "2026-12-11",
+   "note": ".js via r.jina.ai. Description: 'Build Volume: 500×500×500 mm³ (500*500*450 mm³ with enclosure kit)', with an 'Optional chamber heating module'. Shipped from the US it is over $1,000."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "US store price and stock",
+   "value": "$459.00 printer only ($599.00 crossed out); Combo (4 colours) $619.00; 'Ships in 24 hours'",
+   "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+   "source_title": "Anycubic Kobra 3 Max V2: 88L Giant Volume & Full-Metal Hotend",
+   "read": "2026-12-11",
+   "note": "r.jina.ai read at offset 100000. A 'Limited-Time Offer' countdown read 03d:19h with no end date stated. store.anycubic.com .js gives the same $459 (K3M2BK0A-M) and $619 (K3M2DS2HZ-M)."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "Build volume",
+   "value": "420 × 420 × 500 mm (88.2 L)",
+   "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+   "source_title": "Anycubic Kobra 3 Max V2: 88L Giant Volume & Full-Metal Hotend",
+   "read": "2026-12-11",
+   "note": "Spec table: '420*420*500 mm³'. 0.42 × 0.42 × 0.5 = 0.0882 m³."
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "label": "Amazon listings (exact printer-only item)",
+   "value": "ASINs B0H715R6HV ('Kobra 3 Max V2 3D Printer Only, 420×420×500mm³') and B0H6ZWK4SQ; price not returned",
+   "source": "https://www.amazon.com/dp/B0H715R6HV",
+   "source_title": "Anycubic Kobra 3 Max V2 3D Printer Only, 420×420×500mm³ Large Print Volume",
+   "read": "2026-12-11",
+   "note": "amzcheck asin found the titles but returned price null. Amazon price is unread."
+  },
+  {
+   "product": "Elegoo Neptune 4 Max",
+   "label": "US store price",
+   "value": "$359.00 shown on the page ($559.99 crossed out); $394.00 in store search/.js data",
+   "source": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+   "source_title": "Neptune 4 Max – ELEGOO US",
+   "read": "2026-12-11",
+   "note": "The page's sale countdown read 'Ends in Days 0:0:0'. Elegoo's page shows a lower price than its .js data (cluster rule). No discontinued notice was seen."
+  },
+  {
+   "product": "Elegoo Neptune 4 Max",
+   "label": "Build volume",
+   "value": "420 × 420 × 480 mm (84.7 L)",
+   "source": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+   "source_title": "Neptune 4 Max – ELEGOO US",
+   "read": "2026-12-11",
+   "note": "Maker spec '420 × 420 × 480 mm Build Volume'; 0.42² × 0.48 = 0.0847 m³."
+  },
+  {
+   "product": "Elegoo OrangeStorm Giga",
+   "label": "Price (out of band)",
+   "value": "$2,499.00 ($3,125.00 crossed out), 800 × 800 × 1000 mm",
+   "source": "https://us.elegoo.com/products/orangestorm-giga",
+   "source_title": "OrangeStorm Giga – ELEGOO US",
+   "read": "2026-12-11",
+   "note": ".js via r.jina.ai. It appeared in ChatGPT's results but is far over $1,000."
+  },
+  {
+   "product": "general",
+   "label": "Cited rival's 'biggest under $1,000' pick",
+   "value": "Kobra 3 Max V2, 420 × 420 × 500 mm for $459 ($619 Combo); SV08 Max $1,049 'just over the line'",
+   "source": "https://theprinterreview.com/buying-guides/best-large-3d-printers",
+   "source_title": "Best Large 3D Printers (2026), With Price per Liter | The Printer Review",
+   "read": "2026-12-11",
+   "note": "Updated Dec 9, 2026. It doesn't mention Tronxy, Comgrow T500 or OrangeStorm Giga."
+  }
+ ],
+ "unsourced": [
+  "Comgrow T500 US stock: the .js says available, the rendered page says sold out. The cart was not tested, and the West3D ($799.99) page was blocked by a bot wall, so no second US seller was read.",
+  "Comgrow T500 hands-on measured review: search found only sponsored All3DP posts, Sovol blog posts and a 3DTechValley piece that I did not open. There is no named reviewer figure.",
+  "Comgrow T500 on amazon.com: amzcheck search returned only accessories (screen protectors, styluses), no printer listing.",
+  "Amazon price for Kobra 3 Max V2 ASINs B0H715R6HV / B0H6ZWK4SQ: amzcheck returned price null.",
+  "Whether the SV08 Max's $999 'CA ship-from' variant can be ordered for US delivery: the store data doesn't say.",
+  "Comgrow T500 frame type, max speed, nozzle and bed temperature: not on the maker page I read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 31,
+  "cost_usd_list": 2.0783390999999996
+ }
+}

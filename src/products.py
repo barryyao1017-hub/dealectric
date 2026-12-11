@@ -11700,6 +11700,23 @@ PRODUCTS = [
  "fit": 'The most heat from a wall socket in a garage below 5,000 ft, where you are happy to set the heat level yourself.',
  "caveats": ["No thermostat and no timer, per the listing's own comparison table", 'Rated to 5,000 ft only', 'Amp rating of the included 110 V transformer is not printed on the listing', 'Non-returnable on Amazon', 'The exhaust must be vented outdoors; fit a CO alarm']},
 
+{"slug": 'anycubic-kobra-3-max-v2-amazon',
+ "brand": 'Anycubic',
+ "program": 'amazon:us',
+ "asin": 'B0H715R6HV',
+ "category": '3d-printer',
+ "name": 'Anycubic Kobra 3 Max V2 3D Printer Only, 420 × 420 × 500 mm, open frame',
+ "model": 'Kobra 3 Max V2 (printer only)',
+ "url": 'https://www.amazon.com/dp/B0H715R6HV',
+ "price": None,
+ "verified": '2026-12-11',
+ "specs": [('Build volume', '420 × 420 × 500 mm (88.2 L) (Anycubic)'), ('Motion', 'Gantry; the bed moves front to back on Y, driven by two Y motors (Anycubic)'), ('Heated bed', "800 W AC, up to 90 °C; 25 to 60 °C in 125 s (Anycubic's claim)"), ('Machine size and weight', '706 × 640 × 753 mm, about 18 kg (Anycubic)'), ('Multicolour', 'Optional ACE 2 Pro unit, sold as the Combo; Anycubic says TPU 95A is not compatible with the ACE 2 Pro')],
+ "warranty": '1 year on the complete machine from Anycubic, for printers bought from Anycubic or an authorised dealer; the print head (including hot end) is covered for 3 months and the heated bed for 6 months (Anycubic warranty policy, read 2026-12-11)',
+ "returns": "Free refund or replacement on Amazon until Jan 31, 2027 under Amazon's holiday return window for orders placed Nov 1 to Dec 31, 2026; sold by ANYCUBIC Official Store and shipped by Amazon (Amazon listing, read 2026-12-11)",
+ "summary": 'The biggest 420 mm-class printer we found: 88.2 L, with a 500 mm Z that matches the 500 mm cube printers for height.',
+ "fit": 'Tall single-piece prints up to 500 mm, with the option of four-colour printing later.',
+ "caveats": ['Bed-slinger: the 420 mm bed travels front to back, so the desk needs clear space beyond the stated 706 × 640 mm footprint.', 'The V2 printhead assembly does not fit the earlier Kobra 3 Max (Anycubic).', 'The listing is the printer only. The ACE 2 Pro multicolour unit comes with the Combo.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
