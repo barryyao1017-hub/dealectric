@@ -1,0 +1,137 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Bambu Studio has turned colour-textured scans into multicolour painted models since version 2.7.1 (public release 1 June; Texture-to-Color Painting, which takes OBJ, glTF and GLB), so a colour scan keeps its colours only when exported as a textured OBJ or glTF/GLB, not STL. It also doesn't state the limits that decide which scanner can feed it: Creality Scan exports texture only in OBJ/PLY, Revopoint MetroX/MetroX Pro scan colour only in Auto Turntable mode, and Bambu's own S1 sends scans to Bambu Studio in one click but runs only on a Windows PC with an NVIDIA GPU, with no Mac and no ARM Windows.",
+ "standout": 2,
+ "standout_why": "I compared against the two cited rival pages. ScannerFacts (3d-scanner-for-bambu-lab, updated 2026-11-28) lists the formats Bambu Studio opens and each scanner's export list. It says itself that it does not cover the Bambu S1, colour OBJ import, or OS/GPU needs. The Printer Review (3d-scan-to-stl, 2026-11-30) lists software export formats and covers Arc Fitting, repair and decimation in Bambu Studio. It says nothing about the S1 or about Bambu Studio's texture-to-colour import. The Bambu manual PDFs ChatGPT cited (X2D, H2D) give only the import formats. None of these pages says that a textured OBJ/glTF/GLB becomes a multicolour painted model, that the MetroX colour exclusion exists, or that the S1 has a Windows+NVIDIA-only requirement and a one-click path into Bambu Studio.",
+ "decides": "This confirms ChatGPT's 'any scanner that exports a mesh works' for single-colour prints. It changes the pick for a Bambu owner with an AMS who wants colour copies. The pick should be a scanner with a colour camera that exports textured OBJ in handheld use: Creality CR-Scan Raptor ({after:creality-cr-scan-raptor}, 24-bit colour, OBJ package with a PNG texture) or 3DMakerpro Seal ({after:3dmakerpro-seal-3d-scanner}, 24-bit colour, OBJ). It should not be the MetroX Pro, which scans colour only on its auto turntable. The Bambu S1 ($1,699, pre-order, ships around Dec 21, 2026) is the only scanner with a one-click send into Bambu Studio. It is ruled out for Mac and ARM-Windows owners and for PCs without NVIDIA RTX 2060-class (6 GB) graphics or better.",
+ "candidates": [
+  "Bambu Lab S1",
+  "Creality CR-Scan Raptor",
+  "Revopoint MetroX Pro",
+  "3DMakerpro Seal",
+  "Revopoint INSPIRE 2"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Bambu Studio texture-to-colour import (version and formats)",
+   "value": "Texture-to-Color Painting, 'Convert textured models directly into multicolor painting on the model surface'. Inputs: OBJ, glTF and GLB textured models. Appeared in 2.7.0 Public Beta; listed as a new feature of 2.7.1 Public Release (01 Jun). Current release: 2.9.2 (24 Nov)",
+   "source": "https://github.com/bambulab/BambuStudio/releases",
+   "source_title": "Releases · bambulab/BambuStudio (GitHub)",
+   "read": "2026-12-06",
+   "note": "The release list shows dates without a year. 2.9.2 (24 Nov) is marked Latest, so 01 Jun is read as 2026. The 2.9.1 notes (03 Nov) add 'Smoother texture model import: the import page is now a two-step flow'."
+  },
+  {
+   "product": "general",
+   "label": "Bambu Studio texture import exclusions (as of 2.7.0 beta)",
+   "value": "Single-texture models recommended; several textured models cannot be loaded for conversion at once; Draco-compressed glTF/GLB not supported; import errors possible on macOS and Linux (third-party library). FBX is not listed",
+   "source": "https://github.com/bambulab/BambuStudio/releases/tag/v02.07.00.55",
+   "source_title": "BambuStudio v02.07.00.55 — 2.7.0 Public Beta (GitHub)",
+   "read": "2026-12-06",
+   "note": "These limits are as stated for the beta. I did not find a later note saying they were lifted. Scanner software that bakes colour into several texture images may convert less cleanly."
+  },
+  {
+   "product": "general",
+   "label": "Bambu Studio OBJ colour before texture support",
+   "value": "1.9.1 added colour from OBJ vertex colours and from .mtl files. In that release Bambu said 'The PNG color function is currently under development'. The imported OBJ must have no non-manifold edges",
+   "source": "https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-1-9-1",
+   "source_title": "Bambu Studio release note 1.9.1 (Bambu Lab Wiki)",
+   "read": "2026-12-06",
+   "note": "Explains why older guides and forum posts say a scan's texture imports as one colour: image textures were not read before 2.7.1."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Path into Bambu Studio",
+   "value": "'Once you have finished adjusting your model in Bambu Scan, a single click imports it into Bambu Studio for printing'. 'A built-in high-precision RGB Camera faithfully reproduces real-world colors'",
+   "source": "https://bambulab.com/en-us/s1",
+   "source_title": "Bambu Lab S1 3D Scanner (Bambu Lab)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The page does not say whether the one-click import carries colour."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Computer requirement and exclusions",
+   "value": "Windows PC required. Not supported: macOS ('coming soon'), Windows on ARM, and PCs without an NVIDIA graphics card. Minimum: Intel i7 7th gen or Ryzen 7, 64-bit Windows 10/11, 16 GB RAM, NVIDIA 2060 or better with 6 GB+ VRAM. Recommended: i7 13th gen or Ryzen 9, 32 GB RAM, NVIDIA 3060 or better with more than 8 GB VRAM. Wi-Fi 6 use needs a Wi-Fi 6 PC or Bambu's adapter, sold separately",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "New Bambu Lab S1 3D Scanner (Bambu Lab US store)",
+   "read": "2026-12-06",
+   "note": "Same minimum and recommended figures on https://bambulab.com/en-us/s1/specs. The specs page also says marker-based alignment is not available in IR structured-light mode."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "US price and dispatch",
+   "value": "$1,699.00, Pre-order, 'ETD: Ship around December 21, 2026'",
+   "source": "https://us.store.bambulab.com/products/s1",
+   "source_title": "New Bambu Lab S1 3D Scanner (Bambu Lab US store)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. One variant. In the box: calibration plate, 6 mm and 3 mm markers, Type-C cable, fast charger, lanyard, carry bag."
+  },
+  {
+   "product": "Bambu Lab S1",
+   "label": "Volumetric accuracy (maker, lab)",
+   "value": "Blue laser 0.02 mm + 0.06 mm/m; IR structured light 0.06 mm + 0.1 mm/m",
+   "source": "https://bambulab.com/en-us/s1/specs",
+   "source_title": "Bambu Lab S1 Specs (Bambu Lab)",
+   "read": "2026-12-06",
+   "note": "Maker's lab figures, footnoted as possibly different in real use. Works out to 0.08 mm at 1 m (blue laser)."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Colour export format (Creality Scan)",
+   "value": "Textured exports only as .ply or a .obj package (.obj + material file + .png). Untextured meshes also export as .asc and .stl",
+   "source": "https://wiki.creality.com/en/3d-scanner/cr-scan-raptor/software-manual",
+   "source_title": "CR-Scan Raptor software manual (Creality Wiki)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The wiki spells the material file '.mth', likely a typo for .mtl. For Bambu colour, use the OBJ package; PLY is not one of Bambu's texture-to-colour inputs."
+  },
+  {
+   "product": "Creality CR-Scan Raptor",
+   "label": "Colour capture and US price",
+   "value": "'24-Bit Full-Color Scanning'; $879.00; 'Estimated Shipping Date: Dec 6 - Dec 8'",
+   "source": "https://store.creality.com/products/cr-scan-raptor-3d-scanner",
+   "source_title": "Creality CR-Scan Raptor (Creality US store)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The store page lists no computer requirements."
+  },
+  {
+   "product": "Revopoint MetroX Pro",
+   "label": "Colour scanning exclusion",
+   "value": "'Color Scanning Only in Auto Turntable Mode' (MetroX and MetroX Pro); 2 MP RGB camera. Texture exports: PLY, OBJ, FBX, GLTF. Mesh exports: PLY, OBJ, STL, FBX, GLTF, 3MF",
+   "source": "https://www.revopoint3d.com/products/3d-laser-scanner-metrox",
+   "source_title": "Revopoint MetroX & MetroX Pro (Revopoint US store)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. Handheld laser scans give geometry without colour, so they print single-colour unless painted in Bambu Studio. The old handle /products/metrox-pro-3d-scanner returns 404."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "Software, OS and colour texture",
+   "value": "Revo Scan 6 exports .OBJ, .STL, .PLY, .3MF, .ASC, GLTF, FBX, Splat. The 'Texture Capture' mode (higher-resolution texture images) is for POP 4 and INSPIRE 2 only. Windows build is x86_64 only, macOS build is ARM64 only; Android and iOS builds also listed",
+   "source": "https://www.revopoint3d.com/pages/revo-scan-6",
+   "source_title": "Revo Scan 6 (Revopoint)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. The page does not say whether GLTF export uses Draco compression, which Bambu Studio's texture import did not accept as of 2.7.0."
+  },
+  {
+   "product": "3DMakerpro Seal",
+   "label": "Colour capture, export and OS",
+   "value": "24-bit colour scan (texture camera, 16,777,216 colours). Output: OBJ/STL/PLY/ASC. JMStudio on Windows 10/11 64-bit and macOS 12/13; phone via Smart Grip: Android 10+, iOS 15+. Store price $419.00; Smart Grip 'Sold out'; ships from US warehouse in 1-3 business days",
+   "source": "https://store.3dmakerpro.com/products/seal",
+   "source_title": "3DMakerpro Seal (3DMakerpro store)",
+   "read": "2026-12-06",
+   "note": "Read through the r.jina.ai reader. Seal Lite is mono (per our record), so it has no colour to carry into Bambu Studio."
+  }
+ ],
+ "unsourced": [
+  "Bambu S1 / Bambu Scan export file formats: the S1 specs page and the store page list none (checked bambulab.com/en-us/s1, /s1/specs, us.store.bambulab.com/products/s1).",
+  "Whether the S1's one-click import into Bambu Studio carries the RGB colour as painted facets: neither Bambu page says.",
+  "Whether Bambu Studio 2.8/2.9 lifted the 2.7.0-beta limits (Draco glTF/GLB, multi-texture, macOS/Linux import errors): the visible 2.8–2.9 release notes mention only a reworked import flow and facet-colour rendering.",
+  "Whether 3DMakerpro JMStudio's OBJ export includes the texture image (.mtl + image): the Seal page lists OBJ output and colour capture but not the OBJ package contents.",
+  "A named reviewer's hands-on test of a scanner's colour OBJ going through Bambu Studio's Texture-to-Color Painting: I found only Fabbaloo/PrismNews news items on the beta and forum anecdotes, no measured test."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.6823845999999993
+ }
+}
