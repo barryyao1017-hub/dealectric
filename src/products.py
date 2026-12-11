@@ -11075,6 +11075,23 @@ PRODUCTS = [
  "fit": "Drivers who want front and rear video with a backup copy in built-in memory and who don't need a 4K rear camera.",
  "caveats": ["The rear camera records 1080p. Some headings on DDPAI's page say 4K+2K+1080P, but its spec table lists 1920×1080 for the rear.", "DDPAI's US page doesn't give the eMMC size. DashCamTalk lists 32 GB, half the Z90 Pro's 64 GB.", '4G features need a 4G bundle ($229 for 2CH) and a SIM.', 'Make sure the bundle you choose says Dual-Channel (front + rear) before you check out. The $189 price is for the set without the hardwire kit.']},
 
+{"slug": 'antlion-modmic-uni-2-plus-amazon',
+ "brand": 'Antlion Audio',
+ "program": 'amazon:us',
+ "asin": 'B0FJZQJFLZ',
+ "category": 'microphone',
+ "name": 'Antlion ModMic Uni 2+ Attachable 3.5 mm Headset Microphone',
+ "model": 'ModMic Uni 2+',
+ "url": 'https://www.amazon.com/dp/B0FJZQJFLZ',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Connection', '3.5 mm (aux) plug'), ('Capsule', 'Uni-directional, noise-cancelling'), ('Controls', 'Mute switch within reach'), ('Mounting', 'Adhesive base clasp attaches to your own headphones'), ('Xbox route', "Controller's 3.5 mm jack through Antlion's Y adapter (sold separately)")],
+ "warranty": 'Two years from Antlion, which says you get "a full, two-year warranty on any ModMic". The Amazon listing also gives the warranty as "2 Year Manufacturer".',
+ "returns": "On this Amazon listing (ships from Amazon, sold by AntlionAudio), returns and refunds or replacements are free. Orders placed from November 1 to December 31, 2026 can be returned until January 31, 2027. Bought from Antlion's own store, it can be returned within 30 days.",
+ "summary": 'Clip-on 3.5 mm microphone that turns the headphones you already own into an Xbox chat headset.',
+ "fit": 'Xbox players who already own good wired headphones and want a better mic than a budget headset has.',
+ "caveats": ["On a controller it needs Antlion's Y adapter, which merges the headphone and mic plugs into the controller's single jack. The adapter is sold separately.", 'Your headphones must have a 3.5 mm plug.', 'The ModMic Wireless and the USB versions are different products. Antlion says the ModMic Wireless will not work with the Xbox One.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
