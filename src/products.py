@@ -11125,6 +11125,23 @@ PRODUCTS = [
  "fit": "People who use a magnetic car mount and don't need a tracker.",
  "caveats": ['No holding-force figure is published.', "The page doesn't mention Find My."]},
 
+{"slug": 'natures-generator-powerhouse-gen-2',
+ "brand": "Nature's Generator",
+ "program": 'awin:naturesgenerator',
+ "category": 'power-station',
+ "name": "Nature's Generator Powerhouse Gen 2 Whole Home Generator, 4,800 Wh, 7,200 W 120/240 V, 1,000 W wind input",
+ "model": 'Powerhouse Gen 2',
+ "url": 'https://www.naturesgenerator.com/products/powerhouse-whole-home-generator',
+ "price": 3199.99,
+ "list_price": 3999.99,
+ "verified": '2026-12-08',
+ "specs": [('Battery', "4,800 Wh (48 V 100 Ah), AGM sealed lead acid per the maker's spec sheet; expandable to 28.8 kWh with 5 Power Pods"), ('AC output', '7,200 W pure sine wave, 240 V split phase or 120 V single phase'), ('Solar input', 'Up to 2,000 W, 100 V max'), ('Wind input', "Up to 1,000 W (10 A, 100 V max); fits Nature's Generator 350 W turbine, sold separately"), ('AC charging', '1,300 W, 120 V AC'), ('UPS switchover', '10 ms'), ('Expansion', 'Power Pods; combine up to three units for up to 21,600 W'), ('Weight', '434 lb (Power Pod 295 lb)')],
+ "warranty": '1-year limited warranty.',
+ "returns": '30 days on direct store orders; RMA number required; 15% restocking fee if not in original condition; return shipping and handling deducted unless the product is defective, delayed or arrived damaged.',
+ "summary": "The Powerhouse Gen 2 is Nature's Generator's whole-home unit. It has a 4,800 Wh battery, a 7,200 W 120/240 V inverter and a 1,000 W wind port, the largest wind input in this table. With the maker's 350 W turbine it collects about 2.3 times the daily wind energy of the 150 W turbine that the L3600 and L6000 use.",
+ "fit": 'Homestead or whole-home backup buyers who need 240 V and want the most wind charging per day, and who can take a 434 lb curbside freight delivery.',
+ "caveats": ["Checked 2026-12-08 on Nature's Generator's US store: the page says orders ship around mid-December 2026, and delivery is curbside freight only.", "The maker's spec sheet lists the battery as AGM sealed lead acid, not LiFePO4 like the L3600 and L6000.", 'The 350 W wind turbine ($999.99) is sold separately.', 'It weighs 434 lb, so plan where it will sit before the truck arrives.', 'Warranty is 1 year.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
