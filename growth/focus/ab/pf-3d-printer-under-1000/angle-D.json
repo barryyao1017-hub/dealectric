@@ -1,0 +1,91 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states the mechanism behind multicolor waste in the makers' own words, with grams. A single-nozzle printer like the P2S Combo has to flush the old filament out of its one nozzle at every colour change: Bambu's own wiki records 83 g wasted over 153 changes on its test cube. Toolchangers and dual-nozzle printers avoid most of that flush. The Snapmaker U1 gives each filament its own nozzle, and Notebookcheck measured the X2D at about 20 g of waste against 70 g for single-nozzle printing of the same 12 g Benchy.",
+ "standout": 2,
+ "standout_why": "Popular Mechanics (cited, read via r.jina.ai) says only in general terms that single-head printers put 'far more filament' in the trash and that P2S multicolor prints are 'slow and inefficient'. It gives no gram figure and no mechanism. goodprints3d (cited) mentions 'purge and feeder complexity' and purge structures but has no grams. ChatGPT's own answer lists 'filament waste during color changes' as a P2S drawback without a figure. I could not read The Verge or Tom's Hardware best-picks (both returned 403 directly and via proxy), so I can't rule out a figure there. None of the pages I read quotes Bambu's flush-and-purge explanation, its 153 changes = 83 g cube figure, Snapmaker's 'dedicated nozzle per filament' wording, or Notebookcheck's measured 70 g vs 20 g.",
+ "decides": "It confirms the P2S Combo as the best overall pick for shoppers who print mostly in one or two colours. For frequent 4-colour printing, the U1 and X2D Combo come out ahead. Every colour change on the P2S costs a flush whose size depends on the colour pair (dark to light needs the most), so waste grows with the number of changes. The U1 avoids that flush with one nozzle per filament, though it still prints a prime tower. The X2D's second nozzle cuts the flush for two-colour work, but it is backordered to about Dec 31. The P2S also has no chamber heater (Bambu's own FAQ), so it is not the pick for ABS/ASA/PA. The X2D (65 °C active) or our QIDI rows are.",
+ "candidates": [
+  "Bambu Lab P2S Combo",
+  "Snapmaker U1",
+  "Bambu Lab X2D AMS Combo",
+  "QIDI Q2 Combo",
+  "QIDI Plus5",
+  "Creality K2 Pro Combo",
+  "Creality K3"
+ ],
+ "findings": [
+  {
+   "product": "general (single-nozzle AMS-type multicolor)",
+   "label": "Why a colour change wastes filament",
+   "value": "At each change, 'a small amount of filament is left in the extruder and nozzle'; 'the extruder pushes or \"Flushes\" the old filament through the nozzle'. Waste = what is extruded during the flushing and purging steps of each filament change. 'Darker colors need a higher volume flush to switch to lighter colors'",
+   "source": "https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change",
+   "source_title": "Bambu Lab Wiki: Reduce wasting during filament change",
+   "read": "2026-12-11",
+   "note": "Maker's own words. Direct fetch returned 402; read via r.jina.ai. The page shows no last-updated date."
+  },
+  {
+   "product": "general (Bambu single-nozzle multicolor)",
+   "label": "Waste per number of filament changes (Bambu's example)",
+   "value": "Bambu Cube: 153 filament changes = 83 g wasted at 0.2 mm layers; 111 changes = 61 g at 0.28 mm",
+   "source": "https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change",
+   "source_title": "Bambu Lab Wiki: Reduce wasting during filament change",
+   "read": "2026-12-11",
+   "note": "Bambu's worked example, not an independent test. 83 g / 153 ≈ 0.54 g per change. The same page puts a prime tower at 9.05–14.76 g depending on where the changes fall."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Measured multicolor waste, single nozzle vs dual nozzle",
+   "value": "12 g Multicolor 3D Benchy: about 70 g of waste with a single nozzle (52 g of it flushing) vs about 20 g with dual nozzles (almost all purge tower); print time 5.8 h vs 2.7 h",
+   "source": "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html",
+   "source_title": "Notebookcheck: Bambu Lab X2D in detail – Dual nozzle halves printing time and drastically reduces waste (Silvio Werner)",
+   "read": "2026-12-11",
+   "note": "Standard settings. Notebookcheck says the X2D does not reach zero waste and that results depend heavily on the model. The article does not give the colour count or number of changes."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Why the toolchanger avoids flushing",
+   "value": "'It uses a toolchanger system, assigning each filament its own dedicated nozzle.' A prime tower is still printed because it 'clears minor amounts of degraded filament that may sit in a heated nozzle during standby'. Up to 4 colours per print",
+   "source": "https://wiki.snapmaker.com/en/FAQ/u1",
+   "source_title": "Snapmaker Wiki: U1 FAQ",
+   "read": "2026-12-11",
+   "note": "Maker's words, read via r.jina.ai (the page is JS-only). Snapmaker's '5X less filament' is its own test claim; the FAQ gives no gram figure."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Enclosure / chamber",
+   "value": "Not fully enclosed by default. The Top Cover is sold separately; with it, the chamber 'passively heats … up to 50 °C'",
+   "source": "https://wiki.snapmaker.com/en/FAQ/u1",
+   "source_title": "Snapmaker Wiki: U1 FAQ",
+   "read": "2026-12-11",
+   "note": "Passive heating only. This is below the 55 °C floor the cluster rules set for engineering materials."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Chamber heating",
+   "value": "'The P2S does not have an active chamber heating function'. Temperature is regulated by the enclosure and an airflow flap; the marketing heading reads '50°C Chamber Ready For Engineering-Grade Filaments'",
+   "source": "https://us.store.bambulab.com/products/p2s?skr=yes",
+   "source_title": "Bambu Lab US Store: P2S",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai. The page also lists P2S at $449 ($549 typical) and the P2S Combo at $649 ($749 typical), shipping from the US warehouse in 1-3 business days, with no backorder flag."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Chamber heating, price and stock",
+   "value": "'65 °C Active Chamber Heating'. X2D $599 ($649 typical); X2D AMS Combo $799 ($899 typical). The purchase block shows 'ETD: Ship around December 31, 2026' and 'BACKORDER'",
+   "source": "https://us.store.bambulab.com/products/x2d?skr=yes",
+   "source_title": "Bambu Lab US Store: X2D",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai. The page does not say which variant the ETD applies to. Bambu's waste claim ('far less waste') has no figure on the page."
+  }
+ ],
+ "unsourced": [
+  "A measured gram-for-gram waste figure for the P2S Combo or the Snapmaker U1 on a named reviewer's test model. I could not open Tom's Hardware's U1 review (search snippet only: '4-gram prime tower' over 90 swaps) or The Verge's P2S review (403 directly and via r.jina.ai).",
+  "Maker wording on whether the X2D still flushes when more than two colours are fed from the AMS. Only a Bambu forum user says it does; Bambu's X2D page gives no conditions for 'far less waste'."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 18,
+  "cost_usd_list": 1.5256
+ }
+}
