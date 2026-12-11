@@ -1,5 +1,100 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "E",
+ "gap": "No result ChatGPT got states a measured figure for any pick under $100. ServeTheHome measured the Beryl AX at 2.6 W idle and 3.3 W with its 2.5GbE port linked, with about 1 Gbps each way wired. CNX Software measured 910 Mbps over 5 GHz Wi-Fi 6. Dong Knows measured the Roam 6 at about 600 Mbps farther from the router, drawing about 140 Wh a day.",
+ "standout": 2,
+ "standout_why": "I opened four of the cited pages. Jet & Jot says 'We don't run a testing lab' and gives only listing specs. Staying Connected Abroad gives only GL.iNet's 300 Mbps WireGuard figure, with no source named. Bitdoze labels every speed as a vendor or claimed figure and gives no power or range measurement. knowledgelib.io gives ~5 W for the Beryl AX with no source and says its VPN figures are maker maximums. None of the four gives a reviewer-measured Wi-Fi speed, power draw or public-Wi-Fi result for the Beryl AX, Roam 6 or Opal. I did not open the TechRadar page ChatGPT cited because it reviews the Beryl 7, which is over $100. The measured figures I found are new, but they come from different labs using different methods, so they can't rank the two routers directly.",
+ "decides": "This confirms the Beryl AX pick but does not change it. Two named labs measured it near gigabit over Wi-Fi 6 (CNX 910 Mbps at 5 GHz) and at about 1 Gbps each way wired (ServeTheHome). They also measured low idle draw: 2.6 W (ServeTheHome) and 3.5 W (CNX). That supports running it from a power bank. The Roam 6 measured fast too: 'consistently sustained Gig+' up close and about 600 Mbps farther out (Dong Knows). How-To Geek's public-library test (25 Mbps direct, over 80 Mbps through the Roam 6) shows what these routers do on hotel-style Wi-Fi. No named reviewer measured VPN throughput for either router, so the VPN ranking still rests on maker figures, labeled as such.",
+ "candidates": [
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "TP-Link Roam 6 (TL-WR3002X)",
+  "Ubiquiti UniFi Travel Router (UTR)",
+  "GL.iNet Opal (GL-SFT1200)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Idle power draw (ServeTheHome)",
+   "value": "2.6 W",
+   "source": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/3/",
+   "source_title": "GL.iNet Beryl AX GL-MT3000 Travel Router Review (ServeTheHome, Rohit Kumar, 2026-01-09)",
+   "read": "2026-12-11",
+   "note": "No clients connected. Powered from the 5 V/3 A adapter."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Power draw with 2.5GbE port linked (ServeTheHome)",
+   "value": "3.3 W",
+   "source": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/3/",
+   "source_title": "GL.iNet Beryl AX GL-MT3000 Travel Router Review (ServeTheHome, 2026-01-09)",
+   "read": "2026-12-11",
+   "note": "One 2.5GbE port linked at 2.5GbE. The reviewer notes the 8 W maximum rating was not approached."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wired WAN-LAN throughput, bidirectional (ServeTheHome)",
+   "value": "about 2 Gbps total (about 1 Gbps each way)",
+   "source": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/3/",
+   "source_title": "GL.iNet Beryl AX GL-MT3000 Travel Router Review (ServeTheHome, 2026-01-09)",
+   "read": "2026-12-11",
+   "note": "Keysight CyPerf bidirectional test. The LAN port is 1 Gbps, which caps each direction. In an 11-application mix test, connections dropped at just over 230 simulated users, against a claimed limit of 70. No VPN test; firmware not stated."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wi-Fi 6 iperf3 throughput, 5 GHz (CNX Software)",
+   "value": "910 Mbps download (repeat run); 732 Mbps upload; first download run 341 Mbps",
+   "source": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/",
+   "source_title": "GL.iNet Beryl AX review with OpenWrt (CNX Software, Jean-Luc Aufranc, 2023-01-29, updated 2024-01-14)",
+   "read": "2026-12-11",
+   "note": "60-second iperf3 runs on channel 149 with a Rock 5B (Realtek 8852BE) client. Distance not stated. The first download run was poor and improved on an immediate re-run; the author gives no cause. 2023 firmware (version not stated)."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Power draw idle / Wi-Fi 6 load (CNX Software)",
+   "value": "3.5 W idle; 8.0 W under Wi-Fi 6 iperf3 load",
+   "source": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/",
+   "source_title": "GL.iNet Beryl AX review with OpenWrt (CNX Software, 2023-01-29)",
+   "read": "2026-12-11",
+   "note": "LAN connected, Wi-Fi active. The fan was barely audible after more than 400 s of iperf3 at about 24 °C room temperature. USB 3.0 Samba copy measured about 46 MB/s (1.8 GB file)."
+  },
+  {
+   "product": "TP-Link Roam 6 (TL-WR3002X)",
+   "label": "Wi-Fi throughput at distance (Dong Knows)",
+   "value": "about 600 Mbps farther out; 'consistently sustained Gig+ speeds' closer in",
+   "source": "https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/",
+   "source_title": "TP-Link Roam 6 (TL-WR3002X) Review: A Solid Travel Router (Dong Ngo, 2025-04-05)",
+   "read": "2026-12-11",
+   "note": "No distance is given for either reading. Dong says 20 ft (6 m) or closer is what most travelers need and puts coverage at about 1,000 sq ft. The exact numbers are in chart images only. Firmware 1.0.3 Build 20250221. No VPN throughput measured."
+  },
+  {
+   "product": "TP-Link Roam 6 (TL-WR3002X)",
+   "label": "Energy use per 24 hours (Dong Knows)",
+   "value": "≈140 Wh per 24 h (about 5.8 W average)",
+   "source": "https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/",
+   "source_title": "TP-Link Roam 6 (TL-WR3002X) Review (Dong Knows, 2025-04-05)",
+   "read": "2026-12-11",
+   "note": "My arithmetic: 140 Wh ÷ 24 h ≈ 5.8 W. Dong's figure for the TL-WR1502X is ≈105 Wh (≈4.4 W). Load conditions are not stated, so this can't be compared directly with ServeTheHome's idle figure for the Beryl AX. Dong lists the power input as 'USB-PD via USB-C (9V minimum)', but TP-Link's US page says '5V/3A' with an adapter included. Use the maker's rating."
+  },
+  {
+   "product": "TP-Link Roam 6 (TL-WR3002X)",
+   "label": "Public-Wi-Fi speed, direct vs through the router (How-To Geek)",
+   "value": "about 25 Mbps direct; over 80 Mbps through the router",
+   "source": "https://www.howtogeek.com/tp-link-tl-wr3002x-ax3000-wi-fi-6-travel-router-review/",
+   "source_title": "This Tiny TP-Link Travel Router May Be Faster Than the One You Have at Home (How-To Geek, Bertel King, 2025-10-06)",
+   "read": "2026-12-11",
+   "note": "Speedtest.net on a public-library network, one session. Distance not given. A 10,000 mAh battery at 58% estimated over four hours of runtime (the battery's own readout, not a measurement)."
+  }
+ ],
+ "unsourced": [
+  "RTINGS measured Mbps and range figures for the Beryl AX, Roam 6 (TL-WR3002X) and UTR, including the 286 Mbps peak, plus the Best Budget/Best Cheap award wording and the page's update date. rtings.com review, compare and best-of pages returned only navigation through direct WebFetch, and the r.jina.ai proxy returned HTTP 500 on every attempt. Bash curl needed approval I didn't have.",
+  "UTR measured throughput (104.5/57 Mbps at about 8 m in repeater mode) and power draw (about 5.19 W) from NAS Compares. I saw these only in a search snippet: the page returned 403 directly and 500 through the proxy.",
+  "Any named reviewer's measured WireGuard/OpenVPN throughput for the Beryl AX, Roam 6, Opal or UTR. ServeTheHome, CNX, Dong Knows and How-To Geek did not measure VPN speed. Bitdoze's Tailscale figure of ~80-130 Mbps for the Beryl AX names no source or method.",
+  "A measured figure for the GL.iNet Opal (GL-SFT1200) from a named reviewer. I didn't find one within the budget.",
+  "A Dong Knows review of the Beryl AX: the guessed URL dongknows.com/gl-inet-beryl-ax-gl-mt3000-review/ returned 404."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 1.8406255
+ }
 }

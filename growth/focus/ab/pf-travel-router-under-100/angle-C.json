@@ -1,5 +1,93 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "C",
+ "gap": "No result ChatGPT got states that GL.iNet's own Tailscale guide tells Beryl AX owners not to run Tailscale and the WireGuard or OpenVPN client at the same time because of routing conflicts. It also lists the Opal and Mango as unsupported, and a Beryl AX bought today should be on security firmware 4.11.2 or later under GL.iNet's GoodCloud notice.",
+ "standout": 2,
+ "standout_why": "I compared against jetandjot.com, stayingconnectedabroad.com, bitdoze.com and knowledgelib.io, all read 2026-12-11. Bitdoze has the most: Tailscale yes or no per model, Beryl AX on USB-C 5V/3A, and the UTR's Teleport link. Jetandjot, bitdoze and knowledgelib all say the Beryl AX USB port does phone tethering. No rival states the Tailscale-plus-VPN-client conflict or any minimum security firmware. Staying Connected Abroad mentions the FCC situation but gives no firmware versions. No rival notes that TP-Link does not guarantee USB modem compatibility, or that the UTR works without a UniFi account and tethers iOS and Android phones at 5V/2A.",
+ "decides": "It confirms the Beryl AX as the pick but narrows why it is worth the extra over the Roam 6. Tailscale (GL.iNet lists it as beta) is a real reason, since TP-Link's Roam 6 page lists no Tailscale. But GL.iNet says not to run it alongside the router's commercial-VPN client. Buyers who want a WireGuard VPN service and Tailscale at the same time should know that. On tethering, power and VPN client protocols, Beryl AX, Roam 6 and UTR are close to even on their makers' pages. The UTR stays Wi-Fi 5 and runs on a lower 5V/2A supply.",
+ "candidates": [
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "Ubiquiti UniFi Travel Router (UTR)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "Cudy TR3000"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Tailscale support and stated conflicts",
+   "value": "Supported (GL-MT3000 is on the supported list, firmware v4.2+, feature in beta). GL.iNet advises against running Tailscale together with the OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier or AstroWarp because 'this may cause routing conflicts'",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Maker document. Exit-node and IP-masquerading options arrived in v4.9. Subnet routes work only after approval in the Tailscale Admin Console."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Tailscale support",
+   "value": "Not supported (on GL.iNet's 'Unsupported Models' list, as are the Mango GL-MT300N-V2 and Mudi GL-E750/E750V2)",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "The same list includes the Slate Plus (GL-A1300), so the $69.99 Slate Plus is the cheapest GL.iNet router on GL.iNet's Tailscale list. Its price is from the 12-08 map and was not re-read today."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Security firmware after the GoodCloud incident",
+   "value": "4.11.2 (row 'GL-MG1300, GL-MT3000, GL-MT6000')",
+   "source": "https://forum.gl-inet.com/t/security-notice-goodcloud-remote-management-incident/73056.md",
+   "source_title": "Security Notice: GoodCloud Remote Management Incident (GL.iNet, issued 2026-11-20, updated 2026-11-23)",
+   "read": "2026-12-11",
+   "note": "The table's version column is labelled both 'Minimum security version' and 'Latest stable security version', and the notice says to install the latest stable release for your exact model. A web-search summary gave 4.11.1, but the notice itself reads 4.11.2. Other rows: GL-SFT1200 Opal 4.8.5, GL-A1300 Slate Plus 4.5.24, GL-MT300N-V2 Mango 4.3.31, GL-MT3600BE 4.9.2. The notice does not say GoodCloud must be switched off."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Phone USB tethering",
+   "value": "iPhone and Android both covered. iPhone: tap 'Trust', then turn on Personal Hotspot 'Allow Others to Join'. Android: turn on USB Tethering. Then on the router: INTERNET -> Tethering -> Connect",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/",
+   "source_title": "Tethering - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "Firmware v4 guide covering all models. It names no phone models or OS versions and gives no firmware minimum. It warns that some carriers limit tethering or charge extra for it. USB dongles in modem mode use the Cellular page instead."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "USB tethering / modem compatibility and power",
+   "value": "Seven modes including USB Tethering and 3G/4G USB Modem. Footnote: USB sharing 'depends on the compatibility of the 3G/4G USB Modem or mobile device' and 'is not guaranteed to be compatible with all devices'. Power: 5V/3A over USB-C, can run from a 5V/3A power bank. VPN: OpenVPN, WireGuard, PPTP and L2TP, both client and server",
+   "source": "https://www.tp-link.com/en/products/details/TL-WR3002X.html",
+   "source_title": "Roam 6 AX3000 Travel Router TL-WR3002X | TP-Link (global page)",
+   "read": "2026-12-11",
+   "note": "The US page (tp-link.com/us/...) timed out, so this is TP-Link's global page. It names no phone OS for tethering, gives no VPN throughput and lists no Tailscale. TP-Link recommends using the supplied adapter."
+  },
+  {
+   "product": "Ubiquiti UniFi Travel Router (UTR)",
+   "label": "Power, tethering and VPN",
+   "value": "USB-C 5V/2A (adapter not included). USB tethering iOS/Android. WireGuard and OpenVPN client. Wi-Fi 5 2x2. Two gigabit RJ45 ports",
+   "source": "https://techspecs.ui.com/unifi/cloud-gateways/utr",
+   "source_title": "UniFi Travel Router - Tech Specs (Ubiquiti)",
+   "read": "2026-12-11",
+   "note": "Maker spec sheet. It does not mention Teleport or say a UniFi gateway is required."
+  },
+  {
+   "product": "Ubiquiti UniFi Travel Router (UTR)",
+   "label": "Account requirement and US price",
+   "value": "'No UniFi Account required. Works in stand-alone device mode.' $79.00, Add to Cart (Standard and Long-Range variants at the same price)",
+   "source": "https://store.ui.com/us/en/category/cloud-gateways-compact/products/utr",
+   "source_title": "UniFi Travel Router - Ubiquiti Store (US)",
+   "read": "2026-12-11",
+   "note": "Ubiquiti is not a program brand, so this would be a rival row. Amazon was not checked for this item in this angle."
+  }
+ ],
+ "unsourced": [
+  "TP-Link's phone OS list for Roam 6 USB tethering: the US product page timed out (504), the global page names no OS, and the US datasheet PDF was compressed and unreadable (converting it to text through Bash needed approval).",
+  "GL.iNet's USB 4G/5G modem compatibility list for the GL-MT3000: not opened.",
+  "The Beryl AX US product page was not re-read today (HTTP 429 direct, 500 through r.jina.ai), so its 5V/3A power and USB-port wording comes from the record, not today's page.",
+  "Whether the UTR's Teleport VPN needs a UniFi gateway: neither the store page nor the tech specs say so. Ubiquiti's Teleport help article was not opened.",
+  "Cudy TR3000 tethering and power compatibility: Cudy's product page was not opened within the tool budget."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.8483377
+ }
 }

@@ -1,5 +1,87 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "B",
+ "gap": "No result ChatGPT got works out cost per maker-rated WireGuard Mbps or runtime per 10 Wh of power bank. Through our link the Beryl AX costs about $0.30 per WireGuard Mbps against $0.62 for the Opal. The Roam 6 AX3000 has no maker WireGuard figure to divide by, and the UniFi Travel Router's 5 W maximum draw gives about 2 hours per 10 Wh of bank output.",
+ "standout": 1,
+ "standout_why": "I compared jetandjot.com (2026-11-22), bitdoze.com (2026-10-30), knowledgelib.io (2026-05-09) and stayingconnectedabroad.com (2026-10-12). Bitdoze, knowledgelib and Staying Connected Abroad give the inputs: price and WireGuard ~300 Mbps for the Beryl AX, and bitdoze also has ~65 for the Opal and ~300 for the TL-WR3002X. A reader can therefore divide, but none of the four states a cost per Mbps or a runtime. Jetandjot gives no VPN figure at all. Bitdoze's ~300 Mbps for the Roam 6 TL-WR3002X does not appear on TP-Link's own US page, which only says 'Client or Server OpenVPN & WireGuard'. No rival gives the UTR's 5 W maximum draw.",
+ "decides": "This confirms the Beryl AX as the VPN pick under $100: at the link price it is the only candidate whose WireGuard speed is a maker figure and whose cost per Mbps is low (about $0.30). The Roam 6 AX3000's VPN speed should be labelled 'not published by TP-Link', so it wins on price and Wi-Fi but not on VPN value. The UTR's 5 W draw makes it the longest-running router on a power bank among those with a stated draw, but it has no VPN figure. The finding does not change the order of the top three.",
+ "candidates": [
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "Ubiquiti UniFi Travel Router (UTR)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "Cudy TR3000",
+  "GL.iNet Slate Plus (GL-A1300)"
+ ],
+ "findings": [
+  {
+   "product": "Ubiquiti UniFi Travel Router (UTR)",
+   "label": "Max power consumption",
+   "value": "5 W (USB-C 5V/2A input, adapter not included)",
+   "source": "https://techspecs.ui.com/unifi/wifi/utr",
+   "source_title": "UniFi Travel Router tech specs — Ubiquiti",
+   "read": "2026-12-11",
+   "note": "Maker spec sheet. The same page lists the weight as 89 g (3.1 oz) and Wi-Fi 5. It names OpenVPN and WireGuard clients but gives no throughput figure."
+  },
+  {
+   "product": "Ubiquiti UniFi Travel Router (UTR)",
+   "label": "Power-bank runtime per 10 Wh of bank output, at maximum draw",
+   "value": "2.0 h per 10 Wh",
+   "source": "https://techspecs.ui.com/unifi/wifi/utr",
+   "source_title": "UniFi Travel Router tech specs — Ubiquiti",
+   "read": "2026-12-11",
+   "note": "10 Wh ÷ 5 W max = 2.0 h. This is at maximum rated draw and ignores power-bank conversion losses, so it is a planning figure, not a measured runtime."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Power-bank runtime per 10 Wh of bank output, at maximum draw",
+   "value": "1.25 h per 10 Wh",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000",
+   "source_title": "Beryl AX (GL-MT3000) — GL.iNet",
+   "read": "2026-12-11",
+   "note": "10 Wh ÷ 8 W = 1.25 h. The 'under 8 W' figure (USB-C 5 V/3 A) comes from our product record, read 2026-12-11. When I opened the maker URL today it returned HTTP 429, so I could not reread the figure on the page."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Cost per maker-rated WireGuard Mbps (client mode, GL.iNet lab)",
+   "value": "$0.30 per Mbps through our link; $0.33 at the $98.99 store price",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000",
+   "source_title": "Beryl AX (GL-MT3000) — GL.iNet",
+   "read": "2026-12-11",
+   "note": "$89.10 ÷ 300 Mbps = $0.297. $98.99 ÷ 300 = $0.330. The 300 Mbps, the $98.99 store price and the cart-tested $89.10 (DEALECTRIC10, 2026-12-09) all come from our record. The maker page returned 429 when I opened it today."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Cost per maker-rated WireGuard Mbps (client mode, GL.iNet lab)",
+   "value": "$0.62 per Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200",
+   "source_title": "Opal (GL-SFT1200) — GL.iNet",
+   "read": "2026-12-11",
+   "note": "$39.99 ÷ 65 Mbps = $0.615. The price and WireGuard figure come from our record (store price read 2026-12-10). The maker page returned 429 when I opened it today. Minimum security firmware is 4.8.5."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Maker VPN throughput figure",
+   "value": "None published: the page lists 'Client or Server OpenVPN & WireGuard' with no speed",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/",
+   "source_title": "TL-WR3002X — TP-Link United States",
+   "read": "2026-12-11",
+   "note": "Without a maker figure, cost per WireGuard Mbps cannot be worked out on the same basis as GL.iNet. The ~300 Mbps on bitdoze.com has no TP-Link source. The page gives only a 5V/3A input, which is a supply rating, not a draw, so no runtime can be derived either. Size is 105 × 91.3 × 30 mm. The page shows no price and links to Amazon and the TP-Link shop."
+  }
+ ],
+ "unsourced": [
+  "Today's Amazon price for the TP-Link Roam 6 AX3000 B0DY8K122V: amzcheck returned price null, a direct amazon.com fetch returned 503, and r.jina.ai returned 500. The $55.97 in the cluster map is from 2026-12-08 and was not reread.",
+  "TP-Link TL-WR3002X weight and power consumption: neither is on TP-Link's US product page.",
+  "Cudy TR3000 price and power draw. A storecheck search on cudy.com returned a price field of 9999.0 in an unclear currency, so I did not use it. The product page and storecheck product read returned 429. amzcheck gave price null for B0BXNCRVRC.",
+  "GL.iNet Slate Plus (GL-A1300) WireGuard figure, power draw and today's price: gl-inet.com returned 429 to WebFetch and storecheck, and the r.jina.ai proxy returned 500.",
+  "GL.iNet Opal power consumption, needed for its runtime: the maker page returned 429.",
+  "A rereading of the Beryl AX's 300 Mbps WireGuard and 8 W figures on the maker page today: it returned 429 three times, so these figures rest on our 2026-12-11 record.",
+  "Ubiquiti UTR US store price today: I did not open store.ui.com within the call budget.",
+  "Any named reviewer's measured idle or load power draw for these routers, to replace the maximum-rating runtime math: I did not find one."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.7463936000000004
+ }
 }
