@@ -1,0 +1,1 @@
+(async()=>{const h=location.pathname.match(/products\/([^\/?]+)/)[1];const d=await (await fetch("/products/"+h+".js")).json();return JSON.stringify({cur:(window.Shopify||{}).currency,country:(window.Shopify||{}).country,title:d.title,avail:d.available,variants:d.variants.map(v=>[v.id,v.title,v.price/100,(v.compare_at_price||0)/100,v.available,v.sku])})})()

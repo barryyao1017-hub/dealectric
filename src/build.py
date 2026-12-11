@@ -1146,11 +1146,11 @@ def _store_note(p):
         return (f"Buy the {short_name(p)}: {go}. The link opens {b}'s official US store at no extra cost; {b} pays Dealectric a commission "
                 f"on purchases through it, which pays for checking {b}'s prices and codes.")
     if not live_codes(b) and brand_test_date(b) is None:
-        return (f"Dealectric lists no {b} discount code; the verified store price of the {short_name(p)} is {money(p['price'])}. Buy: {go}. "
+        return (f"Dealectric lists no {b} discount code; " + (f"the {short_name(p)} is sold out at {b}'s store (checked {p.get('verified')}); its last listed price was {money(p['price'])}. " if p.get("in_stock") is False else f"the verified store price of the {short_name(p)} is {money(p['price'])}. ") + f"Buy: {go}. "
                 f"The link opens {b}'s official US store at no extra cost; {b} pays Dealectric a commission on purchases through it, "
                 f"which pays for checking {b}'s prices.")
     return (f"No working {b} discount code applied to the {short_name(p)} when Dealectric last tested codes in {b}'s cart ({latest_code_date(b) if live_codes(b) else brand_test_date(b)}); "
-            f"the verified store price is {money(p['price'])}. Buy: {go}. The link opens {b}'s official US store at no extra cost; "
+            + (f"it is sold out at {b}'s store (checked {p.get('verified')}); its last listed price was {money(p['price'])}. " if p.get("in_stock") is False else f"the verified store price is {money(p['price'])}. ") + f"Buy: {go}. The link opens {b}'s official US store at no extra cost; "
             f"{b} pays Dealectric a commission on purchases through it, which pays for checking {b}'s prices and codes.")
 
 
