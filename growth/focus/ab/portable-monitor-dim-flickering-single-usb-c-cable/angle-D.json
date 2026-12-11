@@ -1,0 +1,122 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states how much power a 16-inch 2560×1600 screen pulls through the single USB-C cable at full brightness. ServeTheHome measured the Arzopa Z1RC at 3.5 W at 0% brightness (66.1 nits) and 11.0 W at 100% (415.7 nits), and ViewSonic lists the TD1656-2K at up to 11.8. Arzopa's own fix when a screen won't reach full brightness or flickers is a 15 W or larger power supply in the monitor's second port, so one cable from the laptop gives full brightness only if the laptop's port can supply that much.",
+ "standout": 2,
+ "standout_why": "I compared against thisUSB's guide, which ChatGPT cited in both chats. It gives only the ASUS MB16NCG's maker figure (6.79 W or less) and says 'a laptop can usually supply that'. It gives no full-brightness draw for any other 2560×1600 pick and no 15 W rule. Colour My Tech (six 16-inch 2.5K screens) has nothing on power, DP Alt Mode or HDMI power. ServeTheHome's Z1RC review states no brightness cap on laptop power. I could not read the Tom's Hardware TD1656-2K review (the page came back without its body). Both ChatGPT answers already say you need DP Alt Mode or Thunderbolt for one cable, so that part is not new.",
+ "decides": "This backs the Arzopa Z1RC as the low-price entry at {price:...}-free $117.79 on arzopa.com, with one caveat the page must carry. Its measured 11.0 W at full brightness is above the ASUS MB16NCG's 6.79 W maker figure and close to the TD1656-2K's listed 11.8 maximum. A buyer planning on one cable should expect a dimmer screen or flicker unless they plug a 15 W+ charger into the second USB-C port. HDMI always needs that separate power (Arzopa: at least 5V/2.5A). The finding does not change the top three. It adds a per-row 'power over one cable' line. On a Mac, the TD1656-2K's touch needs ViewSonic's vTouch driver, and the TD1656-2K has no HDMI fallback.",
+ "candidates": [
+  "Arzopa Z1RC",
+  "Mobile Pixels Duex Float 2 Pro",
+  "ViewSonic TD1656-2K",
+  "ASUS ZenScreen MB16NCG",
+  "Mobile Pixels Fold 16 QHD",
+  "UPERFECT GR16DQ",
+  "LG gram +view 16MR70",
+  "ViewSonic VG1656-2K"
+ ],
+ "findings": [
+  {
+   "product": "Arzopa Z1RC",
+   "label": "Measured power draw on the USB-C power input, lowest to highest brightness",
+   "value": "3.5 W at 0% (66.1 nits); 11.0 W at 100% (415.7 nits)",
+   "source": "https://www.servethehome.com/arzopa-z1rc-16-qhd-portable-monitor-review/2/",
+   "source_title": "Arzopa Z1RC 16in QHD Portable Monitor Review (page 2), ServeTheHome, Sam Sabinash",
+   "read": "2026-11-29",
+   "note": "ServeTheHome measured on the 'Type-C power input at different brightness levels' and does not name the meter. It calls the draw 'acceptable but not ultra-low if you are planning to run the monitor off of a laptop battery.' It also lists a 60 Hz maximum."
+  },
+  {
+   "product": "general (Arzopa portable monitors)",
+   "label": "Maker's fix when brightness won't reach maximum or the screen flickers",
+   "value": "Plug the monitor into a power supply of 15 W or more",
+   "source": "https://arzopa.com/community/faq",
+   "source_title": "Arzopa Frequently Asked Questions",
+   "read": "2026-11-29",
+   "note": "Arzopa's words: 'Try plugging the monitor into a 15W or higher power supply to see if that solves the problem.' On flicker: 'Insufficient power supply to the monitor. Please plug the monitor into an additional power supply.' The answers are not tied to a model. 15 W is above the 11.0 W ServeTheHome measured on the Z1RC at 100%."
+  },
+  {
+   "product": "general (Arzopa portable monitors)",
+   "label": "Power needed when connected over HDMI",
+   "value": "At least 5V/2.5A (12.5 W) from the device or a USB-C power adapter; HDMI carries no power",
+   "source": "https://arzopa.com/community/faq",
+   "source_title": "Arzopa Frequently Asked Questions",
+   "read": "2026-11-29",
+   "note": "Arzopa's words: 'Make sure that the connected device or the power adapter can supply a minimum power of 5V/2.5A' and 'use a power adapter with a USB C port to power the monitor.' 5 V × 2.5 A = 12.5 W."
+  },
+  {
+   "product": "general (Arzopa portable monitors)",
+   "label": "Condition for one-cable video",
+   "value": "The device's USB-C port must support the DisplayPort protocol",
+   "source": "https://arzopa.com/community/faq",
+   "source_title": "Arzopa Frequently Asked Questions",
+   "read": "2026-11-29",
+   "note": "Arzopa's words: 'When your device has a USB C port and it supports the DisplayPort transfer protocol, you can connect the monitor and the device directly.' The FAQ also says the monitor has no internal battery, so it needs external power."
+  },
+  {
+   "product": "Arzopa Z1RC",
+   "label": "Price, maker's US store",
+   "value": "$117.79 (Z1RC and Z1RC + 16.1\" bag variants both $117.79, in stock)",
+   "source": "https://www.arzopa.com/products/z1rc-2k-portable-monitor",
+   "source_title": "Arzopa Z1RC 16\" 2.5K 16:10 Portable Monitor 123%sRGB",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product. Compare-at prices are $199.99 (monitor) and $229.98 (bundle). The listing gives 2560x1600 and 1.7 lbs."
+  },
+  {
+   "product": "ViewSonic TD1656-2K",
+   "label": "Power consumption, maker's US spec",
+   "value": "8.8 typical, 11.8 maximum, 0.5 standby (ViewSonic prints no unit)",
+   "source": "https://www.viewsonic.com/us/products/monitors/touch-screen-monitors/td1656-2k.html",
+   "source_title": "ViewSonic TD1656-2K (ViewSonic US)",
+   "read": "2026-11-29",
+   "note": "The spec table lists two USB-C ports 'with 65W Power Delivery' and no HDMI input. Other spec rows: 60 Hz, 330 cd/m2, 1.8 lb without stand and 2.8 lb with it. The page shows $379.99 crossed out and $323.99."
+  },
+  {
+   "product": "ViewSonic TD1656-2K",
+   "label": "Touch on a Mac",
+   "value": "Needs ViewSonic's vTouch driver; touch is not available for iPhone and iPad",
+   "source": "https://www.viewsonic.com/us/products/monitors/touch-screen-monitors/td1656-2k.html",
+   "source_title": "ViewSonic TD1656-2K (ViewSonic US)",
+   "read": "2026-11-29",
+   "note": "The maker's product page says touch and gesture control on macOS need the vTouch driver. The picture works over USB-C without it."
+  },
+  {
+   "product": "ASUS ZenScreen MB16NCG",
+   "label": "Power consumption (maker figure, as quoted by the cited rival)",
+   "value": "6.79 W or less",
+   "source": "https://thisusb.com/guides/best-portable-monitors",
+   "source_title": "Best Portable Monitors in 2026, thisUSB",
+   "read": "2026-11-29",
+   "note": "ChatGPT already cited this page, so it is not new. It also says 155 Hz needs USB-C and mini HDMI tops out at 120 Hz. Use it only as the comparison point against the Z1RC's measured 11.0 W."
+  },
+  {
+   "product": "Mobile Pixels Duex Float (original 15.6-inch, not the 2 Pro)",
+   "label": "Maker's brightness on computer power versus external power",
+   "value": "250 nits on computer power; up to 300 nits with proper external power; draws up to 7 W",
+   "source": "https://www.mobilepixels.us/pages/faqs-duex-float",
+   "source_title": "Mobile Pixels FAQs, Duex Float",
+   "read": "2026-11-29",
+   "note": "Mobile Pixels' words: 'set at 250 nits when is directly powered of a computer... if a proper external power is supplied... can go up to 300 nits.' The FAQ names only the 'Duex Float', not the Float 2 Pro. Use it only as an example of a maker capping brightness on laptop power, not as a Float 2 Pro spec."
+  },
+  {
+   "product": "Mobile Pixels Duex Float 2 Pro",
+   "label": "Price, maker's US store",
+   "value": "$247.99 (in stock)",
+   "source": "https://www.mobilepixels.us/products/duex-float",
+   "source_title": "Duex Float 2 Pro, Mobile Pixels",
+   "read": "2026-11-29",
+   "note": "Read with storecheck.py product. Compare-at price is $389.99."
+  }
+ ],
+ "unsourced": [
+  "Duex Float 2 Pro: charger wattage needed for full brightness and no flicker, and whether brightness is capped on laptop power. Search snippets cite a Float 2 / 2 Pro manual saying 15 W and a Float 2 Pro manual saying 65 W, but both PDFs came back as binary with no readable text, and mobilepixels.us returned HTTP 429. I did not use the figures.",
+  "Duex Float 2 Pro: whether 120 Hz works over mini HDMI or only over USB-C. The maker page returned HTTP 429 and the manual text could not be read.",
+  "Arzopa Z1RC: a maker-stated power consumption figure, and Arzopa's model-specific statement that brightness is limited on mobile-device power. The product page (HTTP 429) and the Arzopa blog 'Why No Battery is Actually a Good Thing' (body truncated) could not be read. The Z1RC manual mirror on manuals.plus returned HTTP 403.",
+  "How much power a laptop's video USB-C port supplies (the USB Type-C 1.5 A / 3.0 A current levels, and per-model laptop figures such as MacBook ports). I did not open the USB-IF spec or any laptop maker's page, so the page should not state that a given laptop supplies 7.5 W or 15 W.",
+  "Tom's Hardware's TD1656-2K review: its power and bandwidth content. The page came back without its body."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 31,
+  "cost_usd_list": 1.6486380999999992
+ }
+}
