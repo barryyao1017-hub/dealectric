@@ -1,0 +1,21 @@
+(()=>{const q=s=>{const e=document.querySelector(s);return e?e.innerText.replace(/\s+/g,' ').trim():null};
+const o={};
+o.asin=(document.querySelector('#ASIN')||{}).value||null;
+o.canon=(document.querySelector('link[rel=canonical]')||{}).href;
+o.title=q('#productTitle');
+o.deliver=q('#glow-ingress-block')||q('#nav-global-location-popover-link');
+o.corePrice=q('#corePrice_feature_div')||q('#corePriceDisplay_desktop_feature_div');
+o.priceToPay=q('.priceToPay')||q('#corePrice_feature_div .a-offscreen');
+o.apex=q('#apex_desktop');
+o.basis=q('.basisPrice');
+o.avail=q('#availability');
+o.merchant=q('#merchantInfoFeature_feature_div')||q('#merchant-info');
+o.offerDisplay=q('#offer-display-features');
+o.buybox=(q('#buybox')||'').slice(0,900);
+o.noFeatured=/No featured offers available/i.test(document.body.innerText);
+o.olp=q('#olpLinkWidget_feature_div')||q('#dynamic-aod-ingress-box');
+o.twister=(q('#twister_feature_div')||q('#twister-plus-inline-twister-card')||'').slice(0,700);
+o.coupon=q('#promoPriceBlockMessage_feature_div')||q('.promoPriceBlockMessage');
+o.dealBadge=q('#dealBadge_feature_div');
+o.captcha=/Enter the characters you see below|not a robot/i.test(document.body.innerText);
+return JSON.stringify(o,null,1)})()
