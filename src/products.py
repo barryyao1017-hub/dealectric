@@ -11158,6 +11158,38 @@ PRODUCTS = [
  "fit": 'People who want a cheap charger with a built-in cable for an iPhone or a 25W Galaxy, and who will use their own 5A cable on a USB-C port for a 45W Galaxy.',
  "caveats": ["The built-in cable's PPS is 5–11 V at 2.75 A (about 30 W), so a 45W Samsung phone won't get Super Fast Charging 2.0 through it.", "The 45 W is the whole charger's total, shared across the cable and both ports.", "UGREEN's box list is 'One 45W charger'; no extra USB-C cable for the 4.5 A PPS ports.", "UGREEN's US page gives no Samsung compatibility list."]},
 
+{"slug": 'bluetti-200w-portable-solar-panel',
+ "brand": 'BLUETTI',
+ "program": 'awin:bluetti_us',
+ "category": 'solar-panel',
+ "name": 'BLUETTI 200W Portable Solar Panel',
+ "model": 'PV200',
+ "url": 'https://www.bluettipower.com/products/200w-portable-solar-panel',
+ "price": 399.0,
+ "verified": '2026-12-08',
+ "specs": [('Rated power', '200 W'), ('Cells', 'Monocrystalline, up to 23.4% efficiency, ETFE coating'), ('Open-circuit voltage (Voc)', '24.6 V'), ('Short-circuit current (Isc)', '10.8 A'), ('Connector', 'MC4'), ('Water resistance', "IP67 (not for prolonged exposure, per BLUETTI's FAQ)"), ('Unfolded size', '608 × 2,105 mm (23.9 × 82.8 in)'), ('Folded size', '585 × 608 × 45 mm (23 × 23.9 × 1.7 in)'), ('Weight', '8.14 kg (17.15 lb)'), ('Operating temperature', '-25 to 65 °C (-13 to 149 °F)')],
+ "warranty": '12 months',
+ "returns": '30 days for unused items, complete and in the original package; buyer pays shipping both ways',
+ "summary": "BLUETTI's foldable 200 W MC4 panel. In OutdoorGearLab's 12-panel sun test it made 150 W, 75% of its rating and the lowest share among the big-brand 200 W panels.",
+ "fit": 'Pairing with a BLUETTI station when you want same-brand support and accept less measured output per dollar.',
+ "caveats": ["Checked 2026-12-08 on BLUETTI's US store: pre-order; the page says orders placed on or after Nov. 26 ship Jan. 19.", "The same page still shows an older 'expected to ship in late July' notice. The dated Jan. 19 line is the current one.", 'OutdoorGearLab measured 150 W from this 200 W panel, 32 W below the $149 JJN Bifacial 200W in the same test.']},
+
+{"slug": 'renogy-e-flex-200w-n-type-portable-solar-panel',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "category": 'solar-panel',
+ "name": 'Renogy E.Flex 200W N-Type Portable Solar Panel',
+ "model": 'E.Flex 200W (RPP200EF-SE-G2-US)',
+ "url": 'https://www.renogy.com/products/renogy-e-flex-200w-portable-solar-panel?variant=43178649354355',
+ "price": 219.99,
+ "verified": '2026-12-11',
+ "specs": [('Rated power', '200 W (STC)'), ('Cells', 'N-type, Grade A, 25% efficiency'), ('Open-circuit voltage (Voc)', '21.6 V'), ('Short-circuit current (Isc)', '11.3 A'), ('Max-power voltage (Vmp)', '18.8 V'), ('Max-power current (Imp)', '10.6 A'), ('Water resistance', 'IP65 (splash-proof and dust-resistant)'), ('Unfolded size', '2,230 × 584 × 3 mm (87.8 × 22.99 × 0.12 in)'), ('Folded size', '602.5 × 584 × 50 mm (23.72 × 22.99 × 1.97 in)'), ('Weight', '6.7 kg (14.77 lb)'), ('Operating temperature', '-10 to 65 °C (14 to 149 °F)')],
+ "warranty": "2 years (the '2-Year Warranty' badge on Renogy's product page)",
+ "returns": '30 days; items must be unused in the original packaging with an RMA number; 10% restocking fee on change-of-mind returns',
+ "summary": "Renogy's foldable 200 W N-type panel. In OutdoorGearLab's 12-panel sun test it made 177 W, 88% of its rating, for $219.99.",
+ "fit": 'A fold-up 200 W panel carried to camp when you want most of the measured output for less than the EcoFlow, Jackery or BLUETTI panels.',
+ "caveats": ["Checked 2026-12-11 on Renogy's US store: backordered. The 200W option reads 'Ships by Jan. 4', but the same page also shows 'Sold out' and a back-in-stock sign-up.", "OutdoorGearLab tested it as the 'Renogy 200W Portable'.", 'At 14.77 lb it is lighter than the BLUETTI (17.15 lb), but it is rated IP65 (splash-proof), not IP67.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
