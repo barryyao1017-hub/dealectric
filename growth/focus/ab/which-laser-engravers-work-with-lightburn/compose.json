@@ -1,0 +1,161 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited rival pages (maker-wise, Tom's Hardware, xTool's beginner guide) put the xTool M2 first and call the Falcon A1 LightBurn-compatible. None of them says that xTool's own M2 FAQ states it is not compatible with LightBurn, that LightBurn's developer says Falcon A1C support is incomplete, or that June 29, 2026 xTool firmware removed LightBurn support from the F1/P2S/P3/F2 lines. This page states all three from the primary sources and checks how each machine connects.",
+ "slug": "which-laser-engravers-work-with-lightburn",
+ "must": [
+  "the LONGER Ray7 20W lists it and has limit switches for homing",
+  "xTool says its M2 is not compatible with LightBurn"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which Laser Engravers Work With LightBurn? 6 Machines Checked (2026)",
+  "h1": "Which laser engravers work with LightBurn? 6 machines checked, including 2 that don't fully",
+  "desc": "LightBurn status for 6 diode laser engravers, checked against maker and LightBurn sources: LONGER Ray7 and Ray5, WeCreat Vista, Creality Falcon A1 and A1C, xTool M2.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Most GRBL-based diode laser engravers work with LightBurn; the LONGER Ray7 20W lists it and has limit switches for homing. Not all brands do: xTool says its M2 is not compatible with LightBurn, and LightBurn's developer says Falcon A1C support isn't complete yet.</p>",
+  "columns": [
+   [
+    "lightburn",
+    "LightBurn status"
+   ],
+   [
+    "setup",
+    "How it connects"
+   ],
+   [
+    "placement",
+    "Homing / positioning"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "longer-ray7-20w",
+    "model": "LONGER Ray7 20W",
+    "cells": {
+     "lightburn": "Yes: LONGER's spec table lists LightBurn (and Longer Studio)",
+     "setup": "Open frame, Class 4; Wi-Fi and offline engraving listed",
+     "placement": "Limit switches on every power version; auto homing after alarm",
+     "price": "$429.99 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "longer-ray5-10w",
+    "model": "LONGER Ray5 10W Basic Set",
+    "cells": {
+     "lightburn": "Yes: LONGER lists LightBurn, LaserGRBL and LaserBurn",
+     "setup": "400 × 400 mm bed; LONGER's FAQ covers connecting it to LightBurn",
+     "placement": "No limit switches on 5W/10W versions; LONGER sells them for $15.99",
+     "price": "$239.99 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "wecreat-vista-10w",
+    "model": "WeCreat Vista 10W Basic Pack",
+    "cells": {
+     "lightburn": "Yes, through WeCreat's LightBurn configuration file (WeCreat support)",
+     "setup": "USB only; LightBurn 1.6.00 or newer; FDA Class 1 enclosure",
+     "placement": "TopView camera; LightBurn camera use needs 1.7.00 or newer",
+     "price": "$490 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "brand": "Creality",
+    "model": "Falcon A1 10W",
+    "url": "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
+    "cells": {
+     "lightburn": "Yes: LightBurn's 'Creality Falcon' device type (LightBurn forum)",
+     "setup": "Wi-Fi (HTTP); console G-code and user macros don't work over HTTP on any Falcon (LightBurn developer); Class 1 enclosure",
+     "placement": "Built-in HD camera with auto-positioning",
+     "price": "$439 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "brand": "Creality",
+    "model": "Falcon A1C with AI Camera",
+    "url": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver-with-ai-camera",
+    "cells": {
+     "lightburn": "Partly: 'we haven't updated the driver to support the A1C fully yet' (LightBurn developer, 2026-09-30)",
+     "setup": "Framing failed over Wi-Fi in a user test; LightBurn staff suggest the GRBL device type over USB as a workaround",
+     "placement": "Built-in HD camera; 150 × 150 mm working area",
+     "price": "$269 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "brand": "xTool",
+    "model": "M2 10W Standalone",
+    "url": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+    "cells": {
+     "lightburn": "No: 'xTool M2 is not compatible with LightBurn or XCS' (xTool FAQ)",
+     "setup": "xTool Studio only, over USB or Wi-Fi",
+     "placement": "Offline, it runs only the last task sent from xTool Studio",
+     "price": "$499 (maker, 2026-12-08)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><ul><li><strong>Ray5 10W with homing added:</strong> $239.99 + $15.99 for limit switches = $255.98. That is $174.01 less than the Ray7 20W ($429.99 − $255.98).</li><li><strong>Bed size, Ray7 20W vs Falcon A1:</strong> 405 × 405 mm = 164,025 mm² against 381 × 305 mm = 116,205 mm². The Ray7 bed is 1.41 times larger (164,025 ÷ 116,205).</li><li><strong>Falcon A1C bed:</strong> 150 × 150 mm = 22,500 mm², about one-seventh of the Ray7's (22,500 ÷ 164,025 = 0.137).</li><li><strong>Enclosed and ready for LightBurn:</strong> the WeCreat Vista 10W costs $51 more than the Falcon A1 10W ($490 − $439). The Vista connects to LightBurn over USB only; LightBurn reaches the Falcon A1 over Wi-Fi.</li><li><strong>xTool M2 vs Ray7 20W:</strong> the M2 costs $69.01 more ($499 − $429.99), and xTool says LightBurn can't drive it.</li></ul><table><thead><tr><th>Your plan</th><th>Fits</th></tr></thead><tbody><tr><td>LightBurn from day one, repeatable job placement</td><td>LONGER Ray7 20W, open frame and Class 4 {buy:longer-ray7-20w}</td></tr><tr><td>Cheapest machine that runs LightBurn</td><td>LONGER Ray5 10W plus the $15.99 limit switches {buy:longer-ray5-10w}</td></tr><tr><td>Enclosed Class 1 with a camera LightBurn can use</td><td>WeCreat Vista 10W, cabled to the PC by USB {buy:wecreat-vista-10w}</td></tr><tr><td>Enclosed, with LightBurn over Wi-Fi</td><td>Creality Falcon A1 10W</td></tr><tr><td>Staying in the maker's own app</td><td>xTool M2</td></tr></tbody></table><h2>Why some engravers work with LightBurn and others don't</h2><p>LightBurn drives a laser's controller, not its brand. LightBurn's documentation lists three controller families: G-code (GRBL, Smoothieware, Marlin, FluidNC, grblHAL, xTool), DSP (Ruida, Trocen, TopWisdom) and galvo (EZCAD2, EZCAD2 Lite, EZCAD3, BSL). LightBurn Core covers G-code boards, which are found on most open-frame diode lasers. LightBurn Pro adds DSP and galvo controllers.</p><p>A brand on that list doesn't guarantee every model works. xTool appears there as a G-code controller, yet xTool's own M2 FAQ (updated Dec 7, 2026) says the M2 is not compatible with LightBurn and lists xTool Studio as its software. LightBurn's device notes add that, as of June 29, 2026, firmware updates removed LightBurn support from the xTool P2S, P3, F1, F1 Ultra, F1 Lite, F2, F2 Ultra and F2 Ultra UV. LightBurn tells owners to hold off updating or to go back to the previous firmware.</p><p>Enclosed machines that come with their own app connect to LightBurn through a vendor profile. For the Vista, WeCreat says to import its LightBurn configuration file. The connection is USB only, and you need LightBurn 1.6.00 or newer, or 1.7.00 or newer to use the camera. For its Vision line, WeCreat says to buy LightBurn with a G-code licence key. Creality's Falcons use LightBurn's Falcon device type over Wi-Fi (HTTP). On 2026-09-30 LightBurn developer Jeremy Lee wrote that console G-code and user macros won't work over HTTP on any Falcon, and that the A1C driver isn't fully updated yet. In one user's test, framing failed over Wi-Fi. Up to the last post on 2026-10-12, LightBurn staff still pointed A1C owners to the GRBL device type as the workaround.</p><p>For job placement, LightBurn's documentation calls homing switches 'critical for accurate job-placement and replicability'. LONGER fits limit switches to every Ray7 power version, but the Ray5 5W and 10W ship without them.</p><h2>Not recommended</h2><p><strong>xTool M2 if LightBurn is why you're buying.</strong> xTool states it is not compatible with LightBurn, so it stays tied to xTool Studio. <strong>Updating firmware on an xTool F1, F2, P2S or P3</strong> removes LightBurn support, according to LightBurn's own notes. <strong>Falcon A1C if you need LightBurn over Wi-Fi now:</strong> LightBurn's developer says its driver isn't finished.</p>",
+  "sources": [
+   [
+    "LONGER Ray7: software Longer Studio and LightBurn, limit switches, auto homing, Class 4, 405 × 405 mm (20W), Wi-Fi and offline engraving; 20W $429.99, read 2026-12-08",
+    "https://www.longer.net/products/longer-ray7-series-laser-engraver"
+   ],
+   [
+    "LONGER Ray5: compatible with LightBurn, LaserGRBL and LaserBurn; no limit switches on 5W/10W; 400 × 400 mm; 10W Basic Set $239.99, read 2026-12-08",
+    "https://www.longer.net/products/longer-ray5-laser-engraver-5w-10w-20w"
+   ],
+   [
+    "LONGER Ray5 limit switches $15.99, read 2026-12-08",
+    "https://www.longer.net/products/limit-switches-for-longer-ray5"
+   ],
+   [
+    "WeCreat: direct LightBurn connection for Vista-10w, Vision and Vision Pro; import config file, USB only, LightBurn 1.6.00+ (camera 1.7.00+); G-code key for Vision, read 2026-12-08",
+    "https://support.wecreat.com/hc/en-us/articles/9633347845519"
+   ],
+   [
+    "WeCreat Vista 10W Basic Pack $490, FDA Class 1, TopView camera, read 2026-12-08",
+    "https://wecreat.com/products/wecreat-vista-the-better-crafter-laser"
+   ],
+   [
+    "LightBurn supported controller types (G-code, DSP, galvo) and homing switches 'critical for accurate job-placement', read 2026-12-08",
+    "https://docs.lightburnsoftware.com/2.1/Explainers/LaserTypes/"
+   ],
+   [
+    "LightBurn: June 29, 2026 firmware removed LightBurn support from xTool P2S, P3, F1, F1 Ultra, F1 Lite, F2, F2 Ultra, F2 Ultra UV; WeCreat Vision as Custom GCode device, read 2026-12-08",
+    "https://docs.lightburnsoftware.com/2.1/Troubleshooting/DeviceSpecificTroubleshooting/"
+   ],
+   [
+    "LightBurn Core (G-code) vs Pro (DSP and galvo) licence coverage, read 2026-12-08",
+    "https://lightburnsoftware.com/pages/which-version-do-i-need"
+   ],
+   [
+    "xTool M2 FAQ: 'not compatible with LightBurn or XCS', xTool Studio, USB/Wi-Fi, offline runs last task only (updated Dec 7, 2026), read 2026-12-08",
+    "https://support.xtool.com/article/3324"
+   ],
+   [
+    "xTool M2 10W Standalone $499, read 2026-12-08",
+    "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
+   ],
+   [
+    "LightBurn forum: A1C driver not fully updated, no console G-code or macros over HTTP on Falcons, framing failed over Wi-Fi, GRBL workaround (posts 2026-09-30 to 2026-10-12), read 2026-12-08",
+    "https://forum.lightburnsoftware.com/t/creality-falcon-a1c-support/192852"
+   ],
+   [
+    "Creality Falcon A1 10W $439, Class 1 enclosure, built-in HD camera, read 2026-12-08",
+    "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter"
+   ],
+   [
+    "Creality Falcon A1C with AI Camera $269, built-in HD camera, read 2026-12-08; 150 × 150 mm working area from Creality's cutting plate listing",
+    "https://www.crealityfalcon.com/products/cutting-plate-for-creality-falcon-a1c-laser-engraver"
+   ],
+   [
+    "Falcon A1 engraving area 305 × 381 mm (engraverpicker), read 2026-11-10",
+    "https://engraverpicker.com/guides/best-laser-engraver-for-beginners/"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 27,
+  "cost_usd_list": 2.1686763000000004
+ }
+}
