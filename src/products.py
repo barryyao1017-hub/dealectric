@@ -11785,6 +11785,23 @@ PRODUCTS = [
  "fit": 'It suits J1772 EV owners whose panel has little spare capacity and who want load management in the box rather than as an add-on. Tesla owners can buy the NACS listing or use an adapter such as the Lectron J1772 to Tesla (NACS) 80 A. Renters, or anyone with a dryer outlet who would rather not hardwire, should look at the EVDANCE Level 2 NEMA 14-30 24A portable charger. Owners of cars with a 19.2 kW onboard charger and room for a 100 A circuit should look at the Autel MaxiCharger 80A.',
  "caveats": ["Checked 2026-12-11 on Autel Energy's US store: Add to cart, with no pre-order label or ship date. A free gift on the page ships separately, within 30 days.", "Hardwired only. Autel's manual says a licensed electrician must install it, and installation is not included.", 'Full 50 A needs a 70 A breaker. Most EVs charge at 48 A or less, which needs a 60 A breaker.', 'J1772 plug only; Tesla (NACS) cars need the NACS listing or an adapter.', "The manual's box list covers the charger, wiring box, mounting screws and anchors, a T25 Torx driver and sealing plugs. RFID cards are sold separately.", "The store's 'Save $60 at $1,000+' offer does not reach a single charger at $569.", "The product page's 5-year warranty differs from the 36 months on the store's Warranty Policy page, and the CT sensors carry their own 3-year term."]},
 
+{"slug": 'nitecore-mt2a-pro',
+ "brand": 'Nitecore',
+ "program": 'awin:nitecore',
+ "asin": None,
+ "category": 'flashlight',
+ "name": 'Nitecore MT2A Pro 1000 Lumen USB-C Rechargeable Flashlight, NL1416R included, runs on 2 × AA',
+ "model": 'MT2A Pro',
+ "url": 'https://nitecorestore.com/products/nitecore-mt2a-pro-led-edc-rechargeable-flashlight',
+ "price": 44.95,
+ "verified": '2026-12-11',
+ "specs": [('Output on 2 × AA', '500 lm for 2 h and 60 lm for 11 h on alkaline (Nitecore manual); 538 lm at 30 s, 1 h 48 min on Eneloop Ni-MH (1Lumen)'), ('Output on the NL1416R', '1,000 lm for 1 h 30 min, 300 lm for 2 h 45 min, 50 lm for 20 h (Nitecore manual); 892 lm at 30 s measured (1Lumen)'), ('Batteries', 'NL1416R 1,600 mAh Li-ion with its own USB-C port, included; or 2 × AA lithium, alkaline or Ni-MH; 14500 cells must not be used (Nitecore manual)'), ('AA limits', 'HIGH (1,000 lm) cannot be used on AA (Nitecore manual); 1Lumen found two modes on AA, Low and High'), ('Beam and build', '255 m, 16,500 cd; IP68 to 2 m; 1 m impact resistance; 142.8 mm long (Nitecore)')],
+ "warranty": 'Nitecore covers lighting products with a built-in battery for 24 months, then offers limited lifetime support that covers labor only.',
+ "returns": 'Nitecore Store: ask for a return authorization within 15 days of delivery, then ship the item back within the next 15 days. Non-defective returns carry a 15% restocking fee unless an agent waives it. If the order shipped free, the original shipping cost comes out of the refund.',
+ "summary": 'Two-AA dual-fuel flashlight that keeps about 500 lm on ordinary AA cells: 538 lm at 30 s measured on Eneloops by 1Lumen, 500 lm claimed on alkaline by Nitecore.',
+ "fit": 'Home emergency kits that rely on drawer AAs (alkaline, lithium or Ni-MH) once the included rechargeable cell runs flat.',
+ "caveats": ['The 1,000 lm HIGH mode works only on the included NL1416R, not on AA.', "Nitecore's manual says 14500 Li-ion cells can damage the light, so 'takes AA' means 1.2-1.5 V AA cells only.", 'Only the NL1416R cell charges, through its own USB-C port; the light has no charging port (1Lumen).', "Nitecore's product page gives two weights (40 g in the spec table, 87.6 g with battery in the FAQ)."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
