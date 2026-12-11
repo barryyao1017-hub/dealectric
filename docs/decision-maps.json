@@ -8,8 +8,8 @@
    "categories": [
     "3d-printer"
    ],
-   "built": "2026-12-08",
-   "summary": "Shoppers pick a 3D printer by budget tier first ($200, $300, $400, $500, $600 and $1,000 are all top search completions, and ChatGPT asked about budget in 6 of 6 chats), then by what they print, then by whether they want multicolor. Multicolor is now split three ways: one nozzle fed by a 4-spool box, two nozzles, or 4 or more toolheads, and the main difference between them is how much filament is wasted. Since the 2026-12-08 map, Creality's Christmas sale has started (3DPrinting.com lists the K2 Plus at $854 and the K2 Plus + CFS at $1,044; the K3 is $849 and ships early January), and Amazon now sells the Elegoo Centauri Carbon 2 Combo for $369, below Elegoo's own $399. That makes the multicolor-under-$400 line buildable through Amazon at second place.",
+   "built": "2026-12-11",
+   "summary": "Shoppers pick 3D printers by budget first and by what they want to print second: \"best 3d printer under\" completes with 500, 1000, 300, 400, 200 and 600, and ChatGPT asked about budget and use in all six chats. Next come multicolor (and how much filament it wastes), number of print heads, build size and a heated chamber; PCMag now names the QIDI Q2 its Best Budget Filament printer and the Snapmaker U1 its Best Mainstream Multicolor printer. Since 12-08, Creality has cut the K2 Pro (no CFS) to $549 and pushed K3 orders to mid-January, its kids' mBox has launched at $329, the A1 mini and X2D Combo have gone on backorder, the Neptune 4 Max has risen to $394, and partner Sovol's 500 mm SV08 Max at $999 has turned up with no record.",
    "axes": [
     {
      "id": "price",
@@ -17,7 +17,7 @@
      "kind": "price",
      "unit": "$",
      "rank": 1,
-     "why": "ChatGPT asked budget in 6 of 6 chats and split its picks at $250/$300/$400/$500/$700/$800/$1,000. The 'best 3d printer under' completions are 500, 1000, 300, 400, 200, 600, 2000, 800 in that order. 3DPrinting.com draws its budget bracket from $169 to a '$399 ceiling'.",
+     "why": "Google completes 'best 3d printer under' with 500, 1000, 300, 400, 200 and 600, in that order. ChatGPT asked for a budget in 6 of 6 chats. 3DPrinting.com splits its guide into budget (top picks under $350, full bracket up to a $399 ceiling) and mid-range ($350-$1,300).",
      "sources": [
       "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under",
       "https://3dprinting.com/3dprinters/best-3d-printers/"
@@ -25,56 +25,62 @@
      "breakpoints": [
       {
        "value": "200",
-       "why": "Bambu A1 mini is $199.00 on Bambu's US store (read 2026-12-08, 'Extend Black Friday Price'). The small-printer class enters here. 'under 200' is the #5 completion.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini"
+       "why": "'under 200' is the #5 completion. Bambu A1 mini is $199 (typical $219) but backordered, ETD Jan 8, 2027. Creality Ender-3 V3 SE is $169 and ships Dec 11-13 (both read 2026-12-11).",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
       },
       {
        "value": "300",
-       "why": "The full 256 mm Bambu A1 ($259.00) and the native 4-colour Anycubic Kobra X ($299) both fit under $300. 'under 300' is the #3 completion.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1"
+       "why": "'under 300' is the #3 completion. The full-size Bambu A1 ($259, Buy Now) and native 4-colour printers (Anycubic Kobra X $299, Kobra 4 Combo $299) fit under it.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes"
       },
       {
        "value": "400",
-       "why": "3DPrinting.com's budget bracket ends at a '$399 ceiling'. Four-colour combos sit just under it: A1 Combo $359.00 and Elegoo Centauri Carbon 2 Combo $399 at Elegoo ($369 on Amazon).",
+       "why": "'under 400' is the #4 completion and 3DPrinting.com's budget ceiling ('from $169 to the $399 ceiling'). Four-colour combos sit just under it: A1 Combo $359, Elegoo Centauri Carbon 2 Combo $399 ($369 on Amazon).",
        "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "500",
-       "why": "The #1 completion. Enclosed CoreXY starts here (Bambu P2S $449.00, QIDI Q2 $449), and so does the first 4-toolhead printer (Flashforge Creator 5, $499 on Amazon).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under"
+       "why": "The #1 completion. Enclosed CoreXY starts here (Bambu P2S $449, QIDI Q2 $449), and so does the 4-toolhead class (Flashforge Creator 5, $499 on Amazon).",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p2s?skr=yes"
       },
       {
        "value": "600",
-       "why": "The #6 completion. Dual nozzles with a 65 °C chamber arrive at $599 (Bambu X2D), as does QIDI's 70 °C Q3D reservation price ($599).",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
+       "why": "The #8 completion. Dual nozzles with a 65 °C active chamber arrive at $599 (Bambu X2D), and Creality's K2 Pro brings 60 °C over 300 mm³ at $549.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
       },
       {
        "value": "1000",
-       "why": "The #2 completion. Every consumer tool-changer is under it (Creator 5 Pro $649, Snapmaker U1 $699, Creality K3 $849) except Bambu's P3C, which starts at $1,149.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c"
+       "why": "The #2 completion. The consumer tool-changers U1 ($699), Creator 5 Pro ($649) and K3 ($849) are under it, and so is the 500 mm Sovol SV08 Max ($999). Bambu P3C starts at $1,149.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes"
       }
      ]
     },
     {
      "id": "use",
-     "label": "What you want to print (toys and figures, functional parts, cosplay, miniatures)",
+     "label": "What you want to print (toys and figures, functional parts, cosplay, miniatures, kids)",
      "kind": "fit",
      "unit": "",
      "rank": 2,
-     "why": "ChatGPT asked 'What do you want to print?' in 6 of 6 chats. 'best 3d printer for kids', 'for miniatures' and 'for small business' are top completions.",
+     "why": "ChatGPT asked 'What do you want to print?' in 6 of 6 chats. 'for beginners', 'for kids', 'for 10 year old' and 'for miniatures' are top completions. PCMag (Lydick) says filament suits larger functional parts and resin suits fine detail.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for",
+      "https://r.jina.ai/https://www.pcmag.com/picks/the-best-3d-printers"
      ],
      "breakpoints": [
       {
-       "value": "engineering materials (ABS/ASA/nylon)",
-       "why": "3DPrinting.com says a heated chamber 'matters when printing engineering-grade materials that warp when they cool too quickly'. ChatGPT marked ABS/ASA 'not ideal' on the open A1 mini and A1 Combo.",
+       "value": "engineering materials (ABS/ASA/nylon/PC)",
+       "why": "PCMag: an enclosure matters once you move to ASA, nylon, polycarbonate or PA6 composites. 3DPrinting.com: 'budget for 55°C+ chamber heating'.",
        "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "miniatures",
-       "why": "3DPrinting.com gives resin its own pick (Saturn 4 Ultra 16K), and ChatGPT sends 'highly detailed miniatures' to resin. 'best 3d printer for miniatures' is a top-10 completion.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
+       "why": "ChatGPT sends 'highly detailed miniatures' to resin. 3DPrinting.com: resin gives 'sub-20 micron XY resolution against roughly 200 microns for the best FDM machines'.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+      },
+      {
+       "value": "kids",
+       "why": "'best 3d printer for kids' is the #2 completion. Creality launched the mBox for ages 6-16 at $329 (3DPrinting.com, 2026-12-10).",
+       "source": "https://3dprinting.com/news/creality-christmas-gift-guide-2026/"
       }
      ]
     },
@@ -84,7 +90,7 @@
      "kind": "feature",
      "unit": "",
      "rank": 3,
-     "why": "ChatGPT asked about multicolor in 4 of 6 chats and told shoppers that multicolor means 'more waste and longer print times'. 'best multicolor 3d printer' completes with 'under $500', 'under $1000', 'under 400' and 'with minimal waste'.",
+     "why": "ChatGPT asked about multicolor in 4 of 6 chats. Completions include 'best multicolor 3d printer under $500' and 'with minimal waste'. 3DPrinting.com: 'Plan for 30-100g of purge waste per print on single-nozzle systems'; with a tool-changer it 'drops to near-zero'.",
      "sources": [
       "https://suggestqueries.google.com/complete/search?client=firefox&q=best+multicolor+3d+printer",
       "https://3dprinting.com/3dprinters/best-3d-printers/"
@@ -92,18 +98,18 @@
      "breakpoints": [
       {
        "value": "4 colours from one nozzle (4-spool box)",
-       "why": "Standard combos (A1 Combo, CC2 Combo, Kobra X). For these systems 3DPrinting.com says to 'Expect 30 to 100g per print'.",
+       "why": "A1 Combo, CC2 Combo, Kobra X, SPARKX i7 Color Combo. 3DPrinting.com: 30-100 g purge per print.",
        "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "2 nozzles",
-       "why": "Notebookcheck measured about 70 g of waste on one X2D nozzle against 20 g on two, for a 12 g multicolour Benchy (5.8 h vs 2.7 h).",
+       "why": "Notebookcheck measured 70 g of waste on one X2D nozzle against 20 g on two, for a 12 g multicolour Benchy.",
        "source": "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
       },
       {
        "value": "one toolhead per colour",
-       "why": "3DPrinting.com: independent testing measured 'the H2C generating no purge waste versus roughly 279g on the H2D for the same print'.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+       "why": "CNC Kitchen (Stefan Hermann, 2026-11-24): each P3C tool change primes 'about 15 mm or 50 mg', so 1,000 changes come to about 50 g.",
+       "source": "https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
       }
      ]
     },
@@ -113,25 +119,25 @@
      "kind": "number",
      "unit": "heads",
      "rank": 4,
-     "why": "'3d printer with multiple print heads', 'with tool changer' and 'with 4 print heads' are top completions of '3d printer with'. ChatGPT split picks on dual nozzles (X2D) versus four toolheads (U1).",
+     "why": "Completions: 'best 3d printer with multiple heads', 'with tool changer', 'with multiple nozzles'. ChatGPT split picks by dual nozzles (X2D) against four independent toolheads (U1).",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with"
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+with"
      ],
      "breakpoints": [
       {
        "value": "2",
-       "why": "Bambu X2D, $599 (Combo $799, backorder, ETD around Dec 28). Notebookcheck's 70 g vs 20 g waste measurement applies here.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
+       "why": "Bambu X2D $599. The AMS Combo is $799, backordered with ETD Dec 31, 2026 (read 2026-12-11).",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
       },
       {
        "value": "4",
-       "why": "The 4-toolhead class: Flashforge Creator 5 ($499 Amazon, 7 s changer), Snapmaker U1 ($699, 5 s) and Creality K3 ($849, '≤ 4' nozzles, 5 s nozzle change).",
-       "source": "https://r.jina.ai/https://store.creality.com/products/k3-multi-material-multicolor-3d-printer"
+       "why": "Flashforge Creator 5 $499 and Creator 5 Pro $649 (Amazon), Snapmaker U1 $699 (5 s swaps), Creality K3 $849 (ships mid-January for orders after Dec 10).",
+       "source": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer"
       },
       {
        "value": "5-7",
-       "why": "Bambu P3C: 5 PrintTools at $1,149, 7 at $1,299. It is the first tool-changer above $1,000.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c"
+       "why": "Bambu P3C: 5 PrintTools at $1,149, 7 at $1,299, ships in 1-3 business days. CNC Kitchen timed 6-7 s per change.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes"
       }
      ]
     },
@@ -141,31 +147,36 @@
      "kind": "number",
      "unit": "mm",
      "rank": 5,
-     "why": "ChatGPT split on 180 / 220 / 256 / 270 / 350 mm and sent 'cosplay and large objects' to 350 mm. '3d printer with large print bed' is a top completion.",
+     "why": "ChatGPT asked how much print size matters and gave 180 mm (A1 mini) against 350 mm (K2 Plus, cosplay). 'with large build volume' is a completion. 3DPrinting.com: 'Most everyday prints fit in a 220 × 220 × 220 mm build volume', and 300 or 350 mm when you 'regularly hit the edges'.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=3d+printer+with",
-      "https://3dprinting.com/3dprinters/best-3d-printers/"
+      "https://3dprinting.com/3dprinters/best-3d-printers/",
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+with"
      ],
      "breakpoints": [
       {
        "value": "180",
-       "why": "A1 mini, 180 mm cube: the small-printer class ChatGPT tied to figurines, fidgets and keychains.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini"
+       "why": "A1 mini, 180 × 180 × 180 mm: the small class ChatGPT tied to figurines, fidgets and keychains.",
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
       },
       {
        "value": "256",
-       "why": "3DPrinting.com: 'A 256 mm plate, standard on the Bambu P2S, A1, and Elegoo Centauri Carbon'. Bambu's tool-changers are 256 × 256 × 260 mm too.",
+       "why": "3DPrinting.com: a 256 mm plate handles 'the vast majority of hobby and prosumer use cases' (A1, P2S, X2D, P3C).",
        "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "350",
-       "why": "ChatGPT's cosplay/large-parts pick (K2 Plus) is 350 × 350 × 350 mm.",
+       "why": "ChatGPT's cosplay and large-parts pick (K2 Plus Combo) is 350 × 350 × 350 mm.",
        "source": "https://r.jina.ai/https://store.creality.com/products/creality-k2-plus-3d-printer"
       },
       {
        "value": "420",
-       "why": "Creality Ender-3 V3 Mega: 420 × 420 × 420 mm for $519 (74 L). It is the largest cube found under $600.",
-       "source": "https://r.jina.ai/https://store.creality.com/products/ender-3-v3-mega-3d-printer"
+       "why": "The 420 mm bed class under $600: Ender-3 V3 Mega 420³ ($469 after cart discount), Kobra 3 Max V2 420 × 420 × 500 ($459), Neptune 4 Max 420 × 420 × 480 ($394).",
+       "source": "https://r.jina.ai/https://store.anycubic.com/products/kobra-3-max-v2-3d-printer.js"
+      },
+      {
+       "value": "500",
+       "why": "Sovol SV08 Max: 500 × 500 × 500 mm (500 × 500 × 450 with the enclosure kit) for $999, the largest cube found under $1,000.",
+       "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer"
       }
      ]
     },
@@ -175,48 +186,55 @@
      "kind": "number",
      "unit": "°C",
      "rank": 6,
-     "why": "ChatGPT split picks on enclosed yes/no ('supports more advanced materials'). 3DPrinting.com ties heated chambers to engineering materials and names the X2D's 65 °C 'the cheapest option'.",
+     "why": "'best 3d printer with heated chamber' and 'with enclosure' are completions. ChatGPT split by enclosed yes/no. 3DPrinting.com: 'budget for 55°C+ chamber heating' for engineering materials.",
      "sources": [
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+with",
       "https://3dprinting.com/3dprinters/best-3d-printers/"
      ],
      "breakpoints": [
       {
        "value": "enclosed (passive)",
-       "why": "P2S ($449) is enclosed but has no active chamber heating, and neither do the K1C or K1 Max.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p2s"
+       "why": "P2S, K1C and K1 Max have no active heater. CNC Kitchen measured the passive P3C chamber at 45-50 °C after an hour of ASA, below the 55 °C line.",
+       "source": "https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
+      },
+      {
+       "value": "55",
+       "why": "3DPrinting.com's stated floor for engineering materials.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "60",
-       "why": "Creality K2 series: active 60 °C (K2 Plus $899 store).",
-       "source": "https://r.jina.ai/https://store.creality.com/products/creality-k2-plus-3d-printer"
+       "why": "Creality K2 Pro (≤60 °C, $549 without CFS) and K2 Plus.",
+       "source": "https://r.jina.ai/https://store.creality.com/products/k2-pro-combo-3d-printer"
       },
       {
        "value": "65",
        "why": "Active 65 °C on the QIDI Q2 ($449) and Bambu X2D ($599).",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
+       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
       },
       {
        "value": "70",
-       "why": "QIDI Q3D: 70 °C Gen-4 heated chamber at $599. So far it is only a $30 reservation; the price variants show available: false.",
-       "source": "https://r.jina.ai/https://us.qidi3d.com/products/q3d.js"
+       "why": "QIDI Q3D: 70 °C, but only a $30 reservation; the $599/$749 price variants still show available: false (read 2026-12-11).",
+       "source": "https://r.jina.ai/https://us.qidi3d.com/products/q3d.js?geo_hide_market=true"
       }
      ]
     },
     {
      "id": "tech",
-     "label": "Filament (FDM) or resin, and resin detail",
-     "kind": "feature",
-     "unit": "",
+     "label": "Filament (FDM) or resin, and resin detail (XY µm)",
+     "kind": "number",
+     "unit": "µm",
      "rank": 7,
-     "why": "ChatGPT implied the FDM/resin split in 4 of 6 chats and sent miniatures to resin (Elegoo Mars 5 Ultra).",
+     "why": "ChatGPT offered resin 'if primarily interested in highly detailed miniatures' in 4 of 6 chats. 'for miniatures' is a top-10 completion. PCMag says consumer resin printers typically use 12K or 16K panels.",
      "sources": [
-      "https://3dprinting.com/3dprinters/best-3d-printers/"
+      "https://r.jina.ai/https://www.pcmag.com/picks/the-best-3d-printers",
+      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
      ],
      "breakpoints": [
       {
-       "value": "16K (14-18 µm XY)",
-       "why": "3DPrinting.com: 'The 16K LCD panel delivers 14-18 micron XY resolution' (Saturn 4 Ultra 16K). That is finer than the 8K class, such as the Phrozen Sonic Mini 8K S at 22 µm.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+       "value": "20",
+       "why": "3DPrinting.com's 'sub-20 micron' resin line. Mars 5 Ultra is 18 µm ($259 on Elegoo's page). Phrozen Sonic Mini 8K S is 22 µm, just above it.",
+       "source": "https://r.jina.ai/https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
       }
      ]
     },
@@ -226,34 +244,44 @@
      "kind": "feature",
      "unit": "",
      "rank": 8,
-     "why": "ChatGPT asked about experience in 3 of 6 chats and scored ease 8-10/10. 'best 3d printer for beginners' is the #2 'for' completion. No figure decides it.",
+     "why": "ChatGPT asked about experience in 3 of 6 chats and 'how hands-on' in 1, rating ease on a 10-point scale. 'for beginners' is the #1 'for' completion. No measurable breakpoint was found.",
      "sources": [
       "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
      ],
      "breakpoints": []
     }
    ],
-   "rules": "Prices are the maker's US store on the day read. Bambu and Creality show sale prices with a 'Typical Price' or a crossed-out figure. Creality's Christmas prices in 3DPrinting.com's Dec 8 article ($854 K2 Plus, $549 K2 Pro) did not show on the store page when read. Quote the store, and treat article prices as leads until the store shows them. 'Heated chamber' means an active heater with a °C rating. An enclosure alone (P2S, K1C, K1 Max) does not count. Creality rates its chambers at 60 °C, and QIDI and Bambu at 65 °C, but heater watts per litre differ widely, so do not treat equal °C ratings as equal. Multicolor waste is a measured figure. Use Notebookcheck's 70 g vs 20 g X2D figure; 3DPrinting.com's 30-100 g range is an estimate. Maker 'up to 80%' waste-reduction claims are not measurements. Toolhead counts: the K3 says '≤ 4' nozzles, and the P3C sells 5 or 7 PrintTools depending on the bundle. QIDI 'Pre-Sale' variants and the Q3D are reservations, not orders. QIDI Max4's 'Polar Cooler' delay is gift-only. Resin XY µm is only comparable at the same screen size.",
+   "rules": "Researchers on this cluster should use maker-store prices read that day. Bambu's store needs r.jina.ai and ?skr=yes, and its stock state sits in the sticky bar (ETD/BACKORDER). Creality's product pages often hide prices, so read the collection page and confirm on the product page. Elegoo pages show sale prices below their .js prices. 'Heated chamber' means an active heater with a stated °C. Passive enclosures reach about 45-50 °C (CNC Kitchen, P3C), and 3DPrinting.com sets 55 °C as the floor for engineering materials. Anycubic's 65 °C on the Kobra S1 combo is filament drying, not the chamber. Build volume is litres from the maker's X × Y × Z. Cube size alone misranks the 420 mm class (the Kobra 3 Max V2 is 500 mm tall). Multicolor waste is grams per print and only measured figures count: Notebookcheck's 70 g vs 20 g (X2D) and CNC Kitchen's ~50 mg per tool change (P3C). Makers' 'near zero waste' and '5× less waste' are claims. Resin detail is XY µm, not the 'K' label. Amazon prices count only for the exact variant at no more than 15% above the maker's US price, and many /dp/ reads hit a checkpoint.",
    "news": [
     {
-     "date": "2026-12-08",
-     "what": "Creality Christmas sale (3DPrinting.com): K2 Plus $854 to Dec 31, K2 Plus Combo $1,044, K2 Pro $549 and K2 Pro Combo $749 to Dec 25, K3 $849 shipping early January, K1 Max $549 Dec 26-31. The store page read the same day still showed K2 Plus at $899, and showed K2 Plus + CFS×1 as a $1,044 option on the K2 Plus page.",
-     "source": "https://3dprinting.com/news/creality-christmas-deals-2026/"
+     "date": "2026-12-10",
+     "what": "3DPrinting.com: Creality K3 US orders placed after Dec 10 ship mid-January; K2 Pro $549 and K2 Pro Combo $749 until Dec 25; Ender-3 V3 SE $169 and SPARKX i7 Color Combo $319 until Dec 31.",
+     "source": "https://3dprinting.com/news/creality-christmas-gift-guide-2026/"
     },
     {
-     "date": "2026-12-08",
-     "what": "Amazon sells the Elegoo Centauri Carbon 2 Combo at $369 (B0G4TPZPZM), below Elegoo's $399.",
-     "source": "https://www.amazon.com/dp/B0G4TPZPZM"
+     "date": "2026-12-10",
+     "what": "Creality mBox, an enclosed printer for ages 6-16, launched at $329. It was a TikTok Shop exclusive Nov 9-Dec 10, and the Creality US store page returns 404 (2026-12-11).",
+     "source": "https://3dprinting.com/news/creality-christmas-gift-guide-2026/"
     },
     {
-     "date": "2026-12-08",
-     "what": "Bambu X2D AMS Combo on backorder, ETD around Dec 28. A new P2S Combo Christmas Bundle is $689.",
-     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d"
+     "date": "2026-12-11",
+     "what": "Bambu A1 mini backordered, ETD Jan 8, 2027 ($199 / Combo $299).",
+     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
     },
     {
-     "date": "2026-12-08",
-     "what": "SnowX SnowPod desktop metal printer goes to Kickstarter from $5,299.",
-     "source": "https://3dprinting.com/news/snowx-launches-a-desktop-metal-3d-printer-on-kickstarter/"
+     "date": "2026-12-11",
+     "what": "Bambu X2D AMS Combo backordered, ETD Dec 31, 2026 ($799). P2S and P2S Combo show Buy Now with no ETD.",
+     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
+    },
+    {
+     "date": "2026-12-11",
+     "what": "Elegoo Neptune 4 Max is $394, up from the $359 read on 2026-12-08.",
+     "source": "https://r.jina.ai/https://us.elegoo.com/search/suggest.json?q=neptune&resources[type]=product&resources[limit]=10"
+    },
+    {
+     "date": "2026-12-11",
+     "what": "Sovol SV08 Max (500 mm cube) is $999 on Sovol's store, under the $1,000 tier, and has no record with us.",
+     "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer"
     }
    ],
    "field": [
@@ -264,13 +292,11 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/a1-mini",
      "price": 199.0,
-     "price_note": "$199.00",
-     "price_read": "2026-12-08",
+     "price_note": "$199",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "199",
-      "build": "180 × 180 × 180 mm",
-      "multicolor": "optional (Combo $299)",
-      "chamber": "open"
+      "price": "$199 (typical $219); backorder, ETD Jan 8, 2027",
+      "build": "180 × 180 × 180 mm"
      }
     },
     {
@@ -280,12 +306,11 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/a1",
      "price": 259.0,
-     "price_note": "$259.00",
-     "price_read": "2026-12-08",
+     "price_note": "$259",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "259",
-      "build": "256 mm class",
-      "chamber": "open"
+      "price": "$259 (typical $299), Buy Now",
+      "build": "256 mm class (3DPrinting.com)"
      }
     },
     {
@@ -295,41 +320,11 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/a1",
      "price": 359.0,
-     "price_note": "$359.00",
-     "price_read": "2026-12-08",
+     "price_note": "$359",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "359",
-      "multicolor": "4 colours, one nozzle",
-      "chamber": "open"
-     }
-    },
-    {
-     "product": "Anycubic Kobra X",
-     "brand": "Anycubic",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GQGN9J44",
-     "price": 299.0,
-     "price_note": "$299 (Anycubic store); $299.98 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "299",
-      "multicolor": "native 4 colours (store variant 'Kobra X (4 Colors)')"
-     }
-    },
-    {
-     "product": "Elegoo Centauri Carbon 2 Combo",
-     "brand": "Elegoo",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0G4TPZPZM",
-     "price": 399.0,
-     "price_note": "$399 (Elegoo store, compare-at $449); $369 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "399",
-      "multicolor": "4 colours, one nozzle",
-      "chamber": "enclosed"
+      "multicolor": "4 colours, AMS lite, one nozzle",
+      "chamber": "open frame"
      }
     },
     {
@@ -339,182 +334,26 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/p2s",
      "price": 449.0,
-     "price_note": "$449.00 (Combo $649.00)",
-     "price_read": "2026-12-08",
+     "price_note": "$449",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "449",
-      "build": "256 mm class",
-      "chamber": "enclosed, no active heating"
+      "chamber": "enclosed, no active heating",
+      "price": "$449; Combo $649; Buy Now, no ETD shown"
      }
     },
     {
-     "product": "QIDI Q2",
-     "brand": "QIDI",
-     "id": "qidi-q2",
-     "link_kind": "program",
-     "url": "https://us.qidi3d.com/products/qidi-q2",
-     "price": 449.0,
-     "price_note": "$449.00 ($426.55 with DEALCTRIC5)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "449",
-      "chamber": "65 °C active",
-      "build": "270 × 270 × 256 mm"
-     }
-    },
-    {
-     "product": "Flashforge Creator 5",
-     "brand": "Flashforge",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H4L74XZT",
-     "price": 499.0,
-     "price_note": "$499 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "499",
-      "toolheads": "4 (7 s changer)",
-      "build": "256 × 256 × 256 mm",
-      "chamber": "open frame"
-     }
-    },
-    {
-     "product": "Bambu Lab X2D",
+     "product": "Bambu Lab X2D / X2D AMS Combo",
      "brand": "Bambu Lab",
      "id": null,
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/x2d",
      "price": 599.0,
-     "price_note": "$599.00 (AMS Combo $799.00, backorder, ETD around Dec 28)",
-     "price_read": "2026-12-08",
+     "price_note": "$599 / $799",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "599",
       "toolheads": "2",
       "chamber": "65 °C active",
-      "build": "256 × 256 × 260 mm"
-     }
-    },
-    {
-     "product": "QIDI Q3D",
-     "brand": "QIDI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://us.qidi3d.com/products/q3d",
-     "price": 599.0,
-     "price_note": "$599 (only a $30 refundable reservation can be bought)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "599",
-      "toolheads": "2",
-      "chamber": "70 °C active",
-      "build": "260 × 260 × 260 mm"
-     }
-    },
-    {
-     "product": "Flashforge Creator 5 Pro",
-     "brand": "Flashforge",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H6ZKGMXM",
-     "price": 649.0,
-     "price_note": "$649 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "649",
-      "toolheads": "4",
-      "chamber": "enclosed, active chamber heating (Flashforge Creator 5 page)"
-     }
-    },
-    {
-     "product": "Snapmaker U1",
-     "brand": "Snapmaker",
-     "id": "snapmaker-u1-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GYP89RTN",
-     "price": 699.0,
-     "price_note": "$699 (Snapmaker store, cached copy); $699 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "699",
-      "toolheads": "4 (about 5 s swap)",
-      "build": "270 × 270 × 270 mm",
-      "chamber": "open frame"
-     }
-    },
-    {
-     "product": "Creality Ender-3 V3 Mega",
-     "brand": "Creality",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.creality.com/products/ender-3-v3-mega-3d-printer",
-     "price": 519.0,
-     "price_note": "$519.00 (Combo $619.00)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "519",
-      "build": "420 × 420 × 420 mm (74 L)"
-     }
-    },
-    {
-     "product": "Creality K3",
-     "brand": "Creality",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
-     "price": 849.0,
-     "price_note": "$849 (3DPrinting.com, Dec 8; no price in the store page text)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "849",
-      "toolheads": "≤ 4 nozzles, 5 s change",
-      "build": "260 × 260 × 260 mm",
-      "chamber": "Top Cover needed for ABS/PA"
-     }
-    },
-    {
-     "product": "Creality K2 Pro Combo",
-     "brand": "Creality",
-     "id": "creality-k2-pro-combo",
-     "link_kind": "program",
-     "url": "https://store.creality.com/",
-     "price": 749.0,
-     "price_note": "$749.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "749",
-      "chamber": "60 °C active",
-      "build": "300 × 300 × 300 mm",
-      "multicolor": "CFS 4 colours"
-     }
-    },
-    {
-     "product": "QIDI Plus5",
-     "brand": "QIDI",
-     "id": "qidi-plus5",
-     "link_kind": "program",
-     "url": "https://us.qidi3d.com/products/plus5",
-     "price": 699.0,
-     "price_note": "$699.00 ($664.05 with DEALCTRIC5)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "699",
-      "chamber": "65 °C active",
-      "build": "320 × 320 × 300 mm"
-     }
-    },
-    {
-     "product": "Creality K2 Plus",
-     "brand": "Creality",
-     "id": "creality-k2-plus",
-     "link_kind": "program",
-     "url": "https://store.creality.com/products/creality-k2-plus-3d-printer",
-     "price": 899.0,
-     "price_note": "$899.00 (store page); $854 in 3DPrinting.com's Dec 8 sale article",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "899",
-      "chamber": "60 °C active",
-      "build": "350 × 350 × 350 mm"
+      "multicolor": "Combo backordered, ETD Dec 31, 2026"
      }
     },
     {
@@ -524,40 +363,224 @@
      "link_kind": "none",
      "url": "https://us.store.bambulab.com/products/p3c",
      "price": 1149.0,
-     "price_note": "$1,149.00 (5 PrintTools); $1,299.00 (7)",
-     "price_read": "2026-12-08",
+     "price_note": "$1,149",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "1149",
-      "toolheads": "5-7",
-      "build": "256 × 256 × 260 mm"
+      "toolheads": "5 (up to 7; $1,299 Multi-Colorist)",
+      "build": "256 × 256 × 260 mm",
+      "chamber": "passive"
      }
     },
     {
-     "product": "LONGER LK10 Plus",
-     "brand": "LONGER",
-     "id": "longer-lk10-plus",
+     "product": "QIDI Q2",
+     "brand": "QIDI",
+     "id": "qidi-q2",
      "link_kind": "program",
-     "url": "https://www.longer.net/products/lk10-plus-fdm-3d-printer",
-     "price": 419.99,
-     "price_note": "$419.99 ($399.99 in cart)",
-     "price_read": "2026-12-08",
+     "url": "https://us.qidi3d.com/products/qidi-q2",
+     "price": 449.0,
+     "price_note": "$449 ($426.55 with DEALCTRIC5)",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "419.99",
-      "build": "320 × 320 × 400 mm (41 L)"
+      "chamber": "65 °C active, 280 W",
+      "build": "270 × 270 × 256 mm",
+      "multicolor": "QIDI Box add-on $228"
      }
     },
     {
-     "product": "Tronxy X5SA Pro",
-     "brand": "Tronxy",
+     "product": "Creality K2 Pro (printer only, no CFS)",
+     "brand": "Creality",
      "id": null,
      "link_kind": "store-no-record",
-     "url": "https://www.tronxy3d.com/products/new-version-x5sa-pro-lattice-glass-plate",
-     "price": 357.12,
-     "price_note": "$357.12",
-     "price_read": "2026-12-08",
+     "url": "https://store.creality.com/products/k2-pro-combo-3d-printer",
+     "price": 549.0,
+     "price_note": "$549",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "357.12",
-      "build": "330 × 330 × 400 mm (43.6 L), DIY kit"
+      "chamber": "≤60 °C active",
+      "build": "300 × 300 × 300 mm",
+      "price": "$549 (save $300), ships Dec 11-13"
+     }
+    },
+    {
+     "product": "Creality K2 Combo",
+     "brand": "Creality",
+     "id": "creality-k2-combo",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/k2-combo-3d-printer",
+     "price": 479.0,
+     "price_note": "$479",
+     "price_read": "2026-12-10",
+     "figures": {
+      "multicolor": "CFS, 4 colours (to 16)",
+      "chamber": "none",
+      "build": "260 × 260 × 260 mm"
+     }
+    },
+    {
+     "product": "Creality Ender-3 V3 Mega",
+     "brand": "Creality",
+     "id": "creality-ender-3-v3-mega",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/ender-3-v3-mega-3d-printer",
+     "price": 519.0,
+     "price_note": "$519 ($469 after automatic cart discount)",
+     "price_read": "2026-12-10",
+     "figures": {
+      "build": "420 × 420 × 420 mm (74.1 L)"
+     }
+    },
+    {
+     "product": "Creality Ender-3 V3 SE",
+     "brand": "Creality",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://store.creality.com/products/ender-3-v3-se-3d-printer",
+     "price": 169.0,
+     "price_note": "$169",
+     "price_read": "2026-12-11",
+     "figures": {
+      "price": "$169, ships Dec 11-13",
+      "ease": "CR Touch + strain-sensor auto leveling; 250 mm/s max"
+     }
+    },
+    {
+     "product": "Creality SPARKX i7 Color Combo",
+     "brand": "Creality",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://store.creality.com/products/sparkx-i7-3d-printer",
+     "price": 319.0,
+     "price_note": "$319",
+     "price_read": "2026-12-11",
+     "figures": {
+      "multicolor": "CFS Lite, 4 slots (Nano Combo $269)",
+      "build": "260 × 260 × 255 mm"
+     }
+    },
+    {
+     "product": "Creality K3",
+     "brand": "Creality",
+     "id": "creality-k3",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
+     "price": 849.0,
+     "price_note": "$849",
+     "price_read": "2026-12-11",
+     "figures": {
+      "toolheads": "≤4, 5 s nozzle change",
+      "build": "260 × 260 × 260 mm",
+      "price": "orders after Dec 10 ship mid-January (3DPrinting.com)"
+     }
+    },
+    {
+     "product": "Snapmaker U1",
+     "brand": "Snapmaker",
+     "id": "snapmaker-u1-amazon",
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0GYP89RTN",
+     "price": 699.0,
+     "price_note": "$699",
+     "price_read": "2026-12-11",
+     "figures": {
+      "toolheads": "4, 5 s swaps",
+      "build": "270 × 270 × 270 mm",
+      "price": "$699 on both Amazon (sold by Snapmaker US, in stock) and us.snapmaker.com"
+     }
+    },
+    {
+     "product": "Flashforge Creator 5",
+     "brand": "Flashforge",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0H4L74XZT",
+     "price": 499.0,
+     "price_note": "$499",
+     "price_read": "2026-12-11",
+     "figures": {
+      "toolheads": "4, 7 s changer (listing title)"
+     }
+    },
+    {
+     "product": "Flashforge Creator 5 Pro",
+     "brand": "Flashforge",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0H6ZKGMXM",
+     "price": 649.0,
+     "price_note": "$649",
+     "price_read": "2026-12-11",
+     "figures": {
+      "toolheads": "4",
+      "chamber": "enclosed; one Amazon listing title says 65 °C heated chamber (unverified)"
+     }
+    },
+    {
+     "product": "Elegoo Centauri Carbon 2 Combo",
+     "brand": "Elegoo",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0G4TPZPZM",
+     "price": 369.0,
+     "price_note": "$369 Amazon ($399 Elegoo)",
+     "price_read": "2026-12-11",
+     "figures": {
+      "multicolor": "4 colours, one nozzle",
+      "chamber": "enclosed, passive",
+      "price": "Amazon delivery Dec 18-22"
+     }
+    },
+    {
+     "product": "Anycubic Kobra X",
+     "brand": "Anycubic",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.amazon.com/dp/B0GQGN9J44",
+     "price": 299.98,
+     "price_note": "$299.98 Amazon ($299 Anycubic)",
+     "price_read": "2026-12-11",
+     "figures": {
+      "multicolor": "native 4 colours (7-colour Combo $569)"
+     }
+    },
+    {
+     "product": "Anycubic Kobra 3 Max V2",
+     "brand": "Anycubic",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+     "price": 459.0,
+     "price_note": "$459",
+     "price_read": "2026-12-11",
+     "figures": {
+      "build": "420 × 420 × 500 mm (88.2 L; spec read 2026-12-08)"
+     }
+    },
+    {
+     "product": "Elegoo Neptune 4 Max",
+     "brand": "Elegoo",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+     "price": 394.0,
+     "price_note": "$394",
+     "price_read": "2026-12-11",
+     "figures": {
+      "build": "420 × 420 × 480 mm (84.7 L; spec read 2026-12-08)"
+     }
+    },
+    {
+     "product": "Sovol SV08 Max",
+     "brand": "Sovol",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+     "price": 999.0,
+     "price_note": "$999",
+     "price_read": "2026-12-11",
+     "figures": {
+      "build": "500 × 500 × 500 mm (125 L); 500 × 500 × 450 with enclosure kit",
+      "chamber": "open frame; optional chamber heating module",
+      "toolheads": "1, ≤300 °C"
      }
     },
     {
@@ -566,12 +589,11 @@
      "id": null,
      "link_kind": "amazon",
      "url": "https://www.amazon.com/dp/B0D3TMS8DF",
-     "price": 284.0,
-     "price_note": "$284.00 (Elegoo store); $284.99 Amazon",
-     "price_read": "2026-12-08",
+     "price": 259.0,
+     "price_note": "$259 (Elegoo page; $284 in Elegoo's suggest.json)",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "284",
-      "tech": "resin, 7-inch 9K (store handle)"
+      "tech": "18 µm XY, 7-inch 9K, tilt release, AI camera"
      }
     },
     {
@@ -581,11 +603,10 @@
      "link_kind": "program",
      "url": "https://us.phrozen3d.com/products/sonic-mini-8k-s",
      "price": 270.0,
-     "price_note": "$270.00",
-     "price_read": "2026-12-08",
+     "price_note": "$270",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "270",
-      "tech": "resin, 7.1-inch 8K, 22 µm XY"
+      "tech": "22 µm XY, 7.1-inch 8K; pre-order, ships mid-December"
      }
     },
     {
@@ -595,44 +616,33 @@
      "link_kind": "none",
      "url": "https://store.anycubic.com/products/photon-mono-4-ultra",
      "price": 299.0,
-     "price_note": "$299.00",
-     "price_read": "2026-12-08",
+     "price_note": "$299",
+     "price_read": "2026-12-11",
      "figures": {
-      "price": "299",
-      "tech": "resin"
-     }
-    },
-    {
-     "product": "Elegoo Saturn 4 Ultra 16K",
-     "brand": "Elegoo",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0DT8PV51T",
-     "price": 649.99,
-     "price_note": "$649.99 (Elegoo store); $468.99 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "649.99",
-      "tech": "resin, 16K, 14-18 µm XY (3DPrinting.com)"
-     }
-    },
-    {
-     "product": "Flashforge Adventurer 5M Pro",
-     "brand": "Flashforge",
-     "id": "flashforge-adventurer-5m-pro",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0CFD49V4S",
-     "price": 339.0,
-     "price_note": "$339 Amazon",
-     "price_read": "2026-12-08",
-     "figures": {
-      "price": "339",
-      "build": "220 × 220 × 220 mm",
-      "chamber": "enclosed, passive"
+      "tech": "XY resolution not read"
      }
     }
    ],
    "questions": [
+    {
+     "id": "under-200",
+     "question": "What's the best 3D printer under $200?",
+     "axes": {
+      "price": "200"
+     },
+     "why": "Under $200 there are two real options. The 180 mm Bambu A1 mini at $199 is backordered to Jan 8, 2027. The 220 mm-class Ender-3 V3 SE at $169 ships Dec 11-13.",
+     "top3": [
+      {
+       "product": "Bambu Lab A1 mini",
+       "why": "$199; 180 mm cube; ChatGPT rated it 10/10 for ease; backordered, ETD Jan 8, 2027"
+      },
+      {
+       "product": "Creality Ender-3 V3 SE",
+       "why": "$169; auto leveling with CR Touch and strain sensors; 250 mm/s; ships Dec 11-13"
+      }
+     ],
+     "page": null
+    },
     {
      "id": "under-300",
      "question": "What's the best 3D printer under $300 for a beginner?",
@@ -640,19 +650,19 @@
       "price": "300",
       "ease": "beginner"
      },
-     "why": "$300 is the #3 'best 3d printer under' completion. A full 256 mm printer (A1, $259) and native 4-colour printing (Kobra X, $299) both fit under it.",
+     "why": "$300 buys a full 256 mm printer (Bambu A1, $259) or native 4-colour printing (Anycubic Kobra X, $299).",
      "top3": [
       {
        "product": "Bambu Lab A1",
-       "why": "$259.00, 256 mm class, ChatGPT's $300 pick rated 'Excellent' for ease"
+       "why": "$259, 256 mm class, Buy Now; ChatGPT's $300 pick"
       },
       {
        "product": "Anycubic Kobra X",
-       "why": "$299, native 4 colours with no add-on box"
+       "why": "$299 with native 4 colours; Amazon $299.98 sold by Anycubic, delivery Dec 16"
       },
       {
-       "product": "Bambu Lab A1 mini",
-       "why": "$199.00, 180 mm cube, ChatGPT 10/10 ease"
+       "product": "Creality SPARKX i7 Nano Combo",
+       "why": "$269, 260 × 260 × 255 mm, ≤500 mm/s, ships Dec 11-13"
       }
      ],
      "page": null
@@ -662,21 +672,21 @@
      "question": "What's the best multicolor 3D printer under $400?",
      "axes": {
       "price": "400",
-      "multicolor": "4 colours"
+      "multicolor": "4 colours from one nozzle"
      },
-     "why": "3DPrinting.com's budget bracket ends at $399, and the three native 4-colour packages all land under it: A1 Combo $359, CC2 Combo $399 ($369 Amazon) and Kobra X $299.",
+     "why": "3DPrinting.com's budget bracket ends at a '$399 ceiling', and the 4-colour combos cluster just under it: A1 Combo $359, CC2 Combo $399 ($369 Amazon), SPARKX i7 Color Combo $319, Kobra X $299.",
      "top3": [
       {
        "product": "Bambu Lab A1 Combo",
-       "why": "$359.00, 4 colours, 256 mm class, ChatGPT's under-$400 pick"
+       "why": "$359, 4 colours, ChatGPT's under-$400 pick; open frame"
       },
       {
        "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$399 store / $369 Amazon, 4 colours and the only enclosed printer in the tier"
+       "why": "$369 on Amazon ($399 Elegoo); enclosed CoreXY, 350 °C nozzle, 4 colours"
       },
       {
        "product": "Anycubic Kobra X",
-       "why": "$299, native 4 colours, $60 less than the A1 Combo"
+       "why": "$299 native 4 colours, the cheapest of the three"
       }
      ],
      "page": null
@@ -688,19 +698,19 @@
       "price": "500",
       "chamber": "enclosed"
      },
-     "why": "$500 is the #1 completion and the point where enclosed CoreXY starts (P2S $449, QIDI Q2 $449 with an active 65 °C chamber).",
+     "why": "$500 is the #1 completion and where enclosed CoreXY starts: P2S $449 (passive) and QIDI Q2 $449 (65 °C active).",
      "top3": [
       {
        "product": "Bambu Lab P2S",
-       "why": "$449.00, enclosed, 3DPrinting.com's mid-range pick, but no active chamber heating"
+       "why": "$449; PCMag Best Overall 5.0; 48 dB average (PCMag)"
       },
       {
        "product": "QIDI Q2",
-       "why": "$449, active 65 °C chamber, 370 °C nozzle"
+       "why": "65 °C active chamber; PCMag Best Budget Filament 4.0"
       },
       {
-       "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$399 store / $369 Amazon, enclosed with 4 colours included"
+       "product": "Elegoo Centauri Carbon 2",
+       "why": "$349 enclosed CoreXY; 44-47 dB (Notebookcheck)"
       }
      ],
      "page": "https://dealectric.com/best-enclosed-3d-printer-under-500"
@@ -712,19 +722,19 @@
       "price": "500",
       "multicolor": "one toolhead per colour"
      },
-     "why": "$499 is where a toolhead-per-colour printer first appears (Creator 5). 3DPrinting.com reports no purge waste from a tool-changer against 30-100 g per print on single-nozzle boxes.",
+     "why": "Single-nozzle systems purge 30-100 g a print (3DPrinting.com). A tool-changer primes about 50 mg a change (CNC Kitchen, P3C). The only tool-changer under $500 is the $499 Creator 5.",
      "top3": [
       {
        "product": "Flashforge Creator 5",
-       "why": "$499 Amazon, 4 independent toolheads, 7 s changer, 256 mm cube, open frame"
+       "why": "4 toolheads, 7 s changer, $499 on Amazon"
       },
       {
        "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$369-$399, enclosed, 4 colours through one nozzle"
+       "why": "$369 Amazon, single nozzle, 1 min 10 s per colour change (Notebookcheck)"
       },
       {
        "product": "Bambu Lab A1 Combo",
-       "why": "$359.00, 4 colours through one nozzle"
+       "why": "$359, single nozzle with AMS lite"
       }
      ],
      "page": null
@@ -736,19 +746,19 @@
       "toolheads": "4",
       "price": "1000"
      },
-     "why": "Four toolheads, one per colour, now sell from $499 to $849. Bambu's tool-changer starts at $1,149.",
+     "why": "Four-toolhead printers now span $499 to $849 (Creator 5, Creator 5 Pro, U1, K3). Bambu's P3C starts at $1,149.",
      "top3": [
       {
        "product": "Snapmaker U1",
-       "why": "$699, 4 toolheads, about 5 s swap, 270 mm cube, ships from US warehouse"
+       "why": "4 heads, 5 s swaps, 270 mm cube, $699; PCMag Best Mainstream Multicolor 4.5; ships tomorrow from Amazon"
       },
       {
        "product": "Flashforge Creator 5 Pro",
-       "why": "$649 Amazon, 4 toolheads, enclosed with built-in active chamber heating"
+       "why": "4 heads, enclosed, $649 on Amazon"
       },
       {
        "product": "Flashforge Creator 5",
-       "why": "$499 Amazon, 4 toolheads, open frame, the cheapest way in"
+       "why": "4 heads, 7 s changer, $499 on Amazon"
       }
      ],
      "page": null
@@ -757,22 +767,22 @@
      "id": "heated-chamber-under-600",
      "question": "Which 3D printer under $600 has an actively heated chamber for ABS and nylon?",
      "axes": {
-      "chamber": "active",
+      "chamber": "55",
       "price": "600"
      },
-     "why": "3DPrinting.com ties heated chambers to engineering materials and names the X2D's 65 °C 'the cheapest option'. The QIDI Q2 has the same 65 °C for $449.",
+     "why": "3DPrinting.com says to budget for 55 °C+ chamber heating for engineering materials. Passive chambers reach about 45-50 °C (CNC Kitchen, P3C). Under $600 only the Q2 (65 °C), X2D (65 °C) and K2 Pro (60 °C) heat actively.",
      "top3": [
       {
        "product": "QIDI Q2",
-       "why": "$449, 65 °C active, 370 °C nozzle"
+       "why": ""
       },
       {
        "product": "Bambu Lab X2D",
-       "why": "$599, 65 °C active, plus a second nozzle"
+       "why": "65 °C active plus dual nozzles, $599"
       },
       {
-       "product": "QIDI Q3D",
-       "why": "$599, 70 °C, dual nozzle, but only a $30 reservation today"
+       "product": "Creality K2 Pro",
+       "why": "≤60 °C active, largest of the three at 300 mm cube, $549 without CFS"
       }
      ],
      "page": null
@@ -783,19 +793,19 @@
      "axes": {
       "price": "1000"
      },
-     "why": "$1,000 is the #2 completion, and every consumer tool-changer except Bambu's P3C sits under it.",
+     "why": "$1,000 is the #2 completion. Under it sit PCMag's Best Overall (P2S Combo $649) and both 4.5-rated multicolor picks (X2D $599/$799, U1 $699).",
      "top3": [
       {
-       "product": "Bambu Lab X2D AMS Combo",
-       "why": "$799.00, two nozzles, 65 °C chamber, Notebookcheck 20 g vs 70 g waste"
+       "product": "Bambu Lab P2S Combo",
+       "why": "$649, PCMag 5.0 Best Overall, in stock"
       },
       {
        "product": "Snapmaker U1",
-       "why": "$699, 4 toolheads, 5 s swaps"
+       "why": "$699, 4 toolheads, PCMag 4.5, ships tomorrow"
       },
       {
-       "product": "Bambu Lab P2S Combo",
-       "why": "$649.00, enclosed, 4 colours, ChatGPT's $600-$700 pick"
+       "product": "Bambu Lab X2D AMS Combo",
+       "why": "$799, dual nozzle + 65 °C chamber, PCMag 4.5; backordered to Dec 31"
       }
      ],
      "page": null
@@ -807,43 +817,67 @@
       "build": "420",
       "price": "600"
      },
-     "why": "ChatGPT sends cosplay and large objects to a 350 mm printer. The Ender-3 V3 Mega gives 420 mm (74 L) for $519.",
+     "why": "Three 420 mm-bed printers sit under $600. By litres the Kobra 3 Max V2 (420 × 420 × 500, 88.2 L, $459) beats the Neptune 4 Max (84.7 L, $394) and the Ender-3 V3 Mega (74.1 L, $469).",
      "top3": [
       {
+       "product": "Anycubic Kobra 3 Max V2",
+       "why": "420 × 420 × 500 mm, 88.2 L, $459"
+      },
+      {
+       "product": "Elegoo Neptune 4 Max",
+       "why": "420 × 420 × 480 mm, 84.7 L, $394"
+      },
+      {
        "product": "Creality Ender-3 V3 Mega",
-       "why": "420 × 420 × 420 mm = 74 L, $519"
-      },
-      {
-       "product": "Tronxy X5SA Pro",
-       "why": "330 × 330 × 400 mm = 43.6 L, $357.12 (DIY kit)"
-      },
-      {
-       "product": "LONGER LK10 Plus",
-       "why": "320 × 320 × 400 mm = 41 L, $399.99 in cart"
+       "why": "420 × 420 × 420 mm, 74.1 L, $469 after cart discount; 3DWithUs printed a full helmet in one piece in ~36 h"
       }
      ],
      "page": "https://dealectric.com/biggest-3d-printer-under-600-for-cosplay-helmets"
     },
     {
+     "id": "biggest-under-1000",
+     "question": "What's the biggest 3D printer I can buy for under $1,000?",
+     "axes": {
+      "build": "500",
+      "price": "1000"
+     },
+     "why": "Sovol's SV08 Max gives a 500 mm cube (125 L) for $999, about 40% more space than the 420 mm class. Nothing larger was found under $1,000.",
+     "top3": [
+      {
+       "product": "Sovol SV08 Max",
+       "why": "500 × 500 × 500 mm, 125 L, $999, CoreXY, optional chamber heating module"
+      },
+      {
+       "product": "Anycubic Kobra 3 Max V2",
+       "why": "88.2 L, $459 ($619 with 4-colour combo)"
+      },
+      {
+       "product": "Elegoo Neptune 4 Max",
+       "why": "84.7 L, $394"
+      }
+     ],
+     "page": null
+    },
+    {
      "id": "resin-minis-under-300",
      "question": "What's the best resin 3D printer for miniatures under $300?",
      "axes": {
-      "tech": "resin",
+      "tech": "20",
       "price": "300"
      },
-     "why": "ChatGPT sends detailed miniatures to resin, and the 7-inch 8K-9K class sits just under $300: Phrozen $270, Elegoo $284, Anycubic $299.",
+     "why": "Under $300 the 7-inch resin class splits at 3DPrinting.com's sub-20 µm line: Mars 5 Ultra 18 µm, Sonic Mini 8K S 22 µm.",
      "top3": [
       {
        "product": "Elegoo Mars 5 Ultra",
-       "why": "$284, 7-inch 9K, 150 mm/h, ChatGPT's resin pick"
+       "why": "18 µm XY, tilt release, AI camera, $259 on Elegoo's page; 3DPrinting.com resin pick"
       },
       {
        "product": "Phrozen Sonic Mini 8K S",
-       "why": "$270, 22 µm XY"
+       "why": "22 µm XY, $270; pre-order shipping mid-December"
       },
       {
        "product": "Anycubic Photon Mono 4 Ultra",
-       "why": "$299"
+       "why": "$299, in stock"
       }
      ],
      "page": null
@@ -855,11 +889,11 @@
       "toolheads": "4",
       "price": "1000"
      },
-     "why": "A new 4-nozzle tool-changer from a partner brand with no record. It ships early January per 3DPrinting.com (Dec 8).",
+     "why": "The K3 is Creality's 4-nozzle tool-changer at $849. Orders placed after Dec 10 ship mid-January (3DPrinting.com, 2026-12-10).",
      "top3": [
       {
        "product": "Creality K3",
-       "why": "≤4 nozzles, 5 s nozzle change, 260 mm cube, $849"
+       "why": "≤4 nozzles, 5 s change, $849"
       }
      ],
      "page": "https://dealectric.com/creality-k3"
@@ -868,14 +902,14 @@
      "id": "product-qidi-q3d",
      "question": "Is the new dual-nozzle printer with a 70 °C chamber worth reserving?",
      "axes": {
-      "toolheads": "2",
-      "chamber": "70"
+      "chamber": "70",
+      "toolheads": "2"
      },
-     "why": "QIDI's first dual-nozzle printer and the highest chamber rating at $599. Today it can only be reserved for $30.",
+     "why": "QIDI's Q3D is still only a $30 reservation. The $599 and $749 price variants show available: false.",
      "top3": [
       {
        "product": "QIDI Q3D",
-       "why": "2 nozzles, 70 °C chamber, 260 mm cube, $599 / Combo $749"
+       "why": "70 °C chamber, dual nozzle, $599 planned"
       }
      ],
      "page": null
@@ -887,14 +921,47 @@
       "build": "420",
       "price": "600"
      },
-     "why": "It is the largest build volume under $600 and leads the largest-under-600 line. It is a partner product with no record.",
+     "why": "420 mm cube at $469 after Creality's automatic cart discount. 3DWithUs printed a full helmet in one piece.",
      "top3": [
       {
        "product": "Creality Ender-3 V3 Mega",
-       "why": "420 × 420 × 420 mm, $519, ships Dec 8-10"
+       "why": "420 mm cube, $469 after cart discount"
       }
      ],
      "page": "https://dealectric.com/creality-ender-3-v3-mega"
+    },
+    {
+     "id": "product-sovol-sv08-max",
+     "question": "Is a 500 mm 3D printer for under $1,000 worth it?",
+     "axes": {
+      "build": "500",
+      "price": "1000"
+     },
+     "why": "It wins biggest-under-1000: a 500 × 500 × 500 mm CoreXY for $999 (save $499), with no record on our site.",
+     "top3": [
+      {
+       "product": "Sovol SV08 Max",
+       "why": "125 L for $999; ≤300 °C nozzle, ≤100 °C bed, eddy-current scanning"
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-creality-k2-pro",
+     "question": "Is the 300 mm printer with a 60 °C heated chamber worth $549 without the color box?",
+     "axes": {
+      "chamber": "60",
+      "price": "600",
+      "build": "300"
+     },
+     "why": "Without the CFS the K2 Pro is $549 (ships Dec 11-13). That places it third on heated-chamber-under-600 with the largest heated build of the three (300 mm cube).",
+     "top3": [
+      {
+       "product": "Creality K2 Pro",
+       "why": "≤60 °C active chamber, 300 × 300 × 300 mm, $549"
+      }
+     ],
+     "page": null
     }
    ]
   },
