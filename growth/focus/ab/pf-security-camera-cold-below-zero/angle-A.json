@@ -1,0 +1,121 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that a SanDisk High Endurance microSD card, a common card for local recording, is rated to run only down to -13°F (-25°C). That is warmer than the -22°F to -40°F ratings on the cameras' own pages. The cold rating covers the camera body only: TP-Link's setup guide says the C560WS's plug-in adapter must stay indoors, and Arenti's FAQ says the O3's adapter is not waterproof. So the coldest the whole recording setup is rated for is set by the card and the adapter, not by the camera's headline figure.",
+ "standout": 2,
+ "standout_why": "Pages compared: Roof & Router (the cited page), Reolink's working-environment article, Lorex's E842CA and E863SD pages, the AXIS P1468-LE datasheet and the Tapo C560WS pages. Roof & Router already separates operating temperature from charging temperature for battery cameras: Ring, eufy and Reolink batteries stop charging below 32°F. It also says it gives no storage or start-up temperatures, and it says nothing about the microSD card or the power adapter. Reolink's article lists operating ranges only. Lorex lists an operating range only, with no start-up or storage figure. Of the cameras checked, only Axis states a start-up temperature (-40°C). ChatGPT's answer tells shoppers to keep the power supply indoors and to check the restart temperature, but no result gives the card's -13°F rating. ChatGPT did get a Canadian C560WS quick-install guide among its results; it may carry the same indoor-adapter line, so the adapter half of this finding may only be partly new. The microSD -13°F rating is the new part.",
+ "decides": "This confirms that the winners for below-0°F use are plug-in or PoE cameras, and it adds a condition to every row. A camera rated to -40°F (Lorex E842CA, AXIS P1468-LE, and Botslab W311 by its marketing text) records to its microSD slot only as cold as the card is rated. A standard high-endurance card is rated to -13°F, so below that, record to an indoor NVR, an indoor hub or the cloud. The plug-in adapter goes indoors with the cable run out to the camera. The Botslab W311's -40°C figure appears only under the store's 'Key Features', and its manual could not be read. It should not rank above makers that print the figure in a spec table (Lorex, Axis, the Tapo C560WS at -22°F) until the manual confirms it. The eufy S340 and Arenti O3 are rated to -4°F, and the eufy can't recharge from solar below 32°F, per Roof & Router quoting eufy. Both are fine for a few degrees below zero but are the first to drop out.",
+ "candidates": [
+  "Botslab W311",
+  "TP-Link Tapo C560WS",
+  "Arenti O3",
+  "eufy SoloCam S340",
+  "Lorex E842CA",
+  "AXIS P1468-LE",
+  "Reolink Argus 4 Pro (left out: 14°F class)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Operating temperature of SanDisk High Endurance microSD card",
+   "value": "-13°F to 185°F operating; -40°F to 185°F non-operating",
+   "source": "https://www.westerndigital.com/products/memory-cards/sandisk-high-endurance-uhs-i-microsd",
+   "source_title": "SanDisk High Endurance UHS-I microSD | Western Digital",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai reader. -13°F = -25°C. The 'non-operating' figure is the card's storage rating, not a recording rating. The 256 GB card is model SDSQQNR-256G-GN6IA; the page showed no price for it."
+  },
+  {
+   "product": "TP-Link Tapo C560WS",
+   "label": "Operating temperature (camera)",
+   "value": "-22°F to 140°F (-30°C to 60°C)",
+   "source": "https://www.tapo.com/us/product/tapo-c560ws-security-camera/specs",
+   "source_title": "Tapo C560WS specs | Tapo US",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The same spec table gives storage temperature as -40°F to 140°F, the adapter as 12 V 1 A DC, IP66, microSD up to 512 GB, and 2.4/5 GHz Wi-Fi. tp-link.com/us redirects (301) to this tapo.com URL."
+  },
+  {
+   "product": "TP-Link Tapo C560WS",
+   "label": "Power adapter location and ambient limit",
+   "value": "Indoors only, ambient temperature 40°C (104°F) or lower",
+   "source": "https://static.tp-link.com/upload/manual/2026/202601/20260126/Setup%20Guide.pdf",
+   "source_title": "Tapo C560WS/TC46 Outdoor Pan/Tilt Security Wi-Fi Camera Setup Guide",
+   "read": "2026-12-11",
+   "note": "Exact wording: 'Adapter should be used indoors where the ambient temperature is lower than or equal to 40 ºC.' The guide repeats the camera's operating range as -30 ºC to 60 ºC (-22 °F to 140 °F). The -22°F applies to the camera head only."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Operating temperature as the maker states it",
+   "value": "-40°C to 60°C (-40°F to 140°F); appears only in the store's Key Features text, with no spec-table line",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+   "source_title": "Botslab Outdoor Pan Tilt Camera W311",
+   "read": "2026-12-11",
+   "note": "storecheck returned HTTP 429, so read through r.jina.ai. Wording: 'Built for extreme environments from -40°C to 60°C'. The Quick Specs table gives 4 MP, 360° pan-tilt, 2.4 GHz Wi-Fi + LAN and IP66, but no temperature. The FAQ says it runs from a plug-in power adapter, but gives no voltage or outdoor rating. microSD up to 256 GB, card not included. Price $79.00 (regular $106.47). The page showed both 'Sold Out - Notify me' and 'Add to cart', so check stock in a browser."
+  },
+  {
+   "product": "Arenti O3",
+   "label": "Operating temperature and adapter weatherproofing",
+   "value": "-4°F to 122°F (-20°C to 50°C); the camera's Micro USB connector has a waterproof silicone cover, but the adapter is not waterproof",
+   "source": "https://arenti.com/products/o3-outdoor-security-camera",
+   "source_title": "Arenti O3 Outdoor Security Camera",
+   "read": "2026-12-11",
+   "note": "storecheck returned HTTP 429, so read through r.jina.ai. The FAQ advises a waterproof cover if the adapter is plugged in outdoors. $35.99 single camera (regular $57.00), $59.99 two-pack; page showed 'Only 55 left in stock'. 2K 4 MP, 2.4 GHz only, 24/7 recording to an SD card (up to 256 GB)."
+  },
+  {
+   "product": "eufy SoloCam S340",
+   "label": "Operating temperature and solar panel",
+   "value": "-4°F to 122°F (-20°C to 50°C); 2.2 W solar panel; 10,000 mAh; built-in 8 GB eMMC; 2.4 GHz only",
+   "source": "https://www.eufy.com/products/t81701w1",
+   "source_title": "eufy SoloCam S340 (T81701W1)",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The page gives no charging temperature. Roof & Router quotes eufy saying its devices 'will fail to recharge' at 32°F, so the panel adds nothing below freezing. Price $219.99 with 'Save $80.00' code WS24T81701W1SP, which gives $139.99 if the code applies (not cart-tested)."
+  },
+  {
+   "product": "Lorex E842CA",
+   "label": "Operating temperature and power",
+   "value": "-40°F to 140°F (-40°C to 60°C); PoE 802.3af or 12 V DC, 5.4 W max; IP67",
+   "source": "https://www.lorex.com/products/e842ca-4k-ip-wired-bullet-camera",
+   "source_title": "Lorex 4K IP Wired Bullet Security Camera",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. No storage or start-up temperature listed, no heater mentioned, no price or stock shown on the page read. A footnote says the microSD card is for independent recording only and does not upload to the NVR or app."
+  },
+  {
+   "product": "AXIS P1468-LE",
+   "label": "Operating, start-up and storage temperatures",
+   "value": "Operating -40°F to 140°F; start-up -40°C (-40°F); storage -40°F to 149°F; PoE Class 3, typical 7.7 W, max 12.95 W",
+   "source": "https://www.axis.com/dam/public/84/34/47/datasheet-axis-p1468-le-bullet-camera-en-US-463500.pdf",
+   "source_title": "Datasheet AXIS P1468-LE Bullet Camera",
+   "read": "2026-12-11",
+   "note": "Direct WebFetch returned unreadable PDF data; r.jina.ai worked. Of the cameras checked, only Axis states a separate start-up (cold-boot) temperature. The datasheet sends SD card choices to axis.com and names no card."
+  },
+  {
+   "product": "general",
+   "label": "Reolink operating ranges by series",
+   "value": "RP Series -22°F to 131°F; Altas, Argus PT, Argus 3 Pro and others -4°F to 131°F; 'other cameras' 14°F to 131°F; NVRs and Home Hubs 14°F to 113°F",
+   "source": "https://support.reolink.com/articles/900000517406-Introduction-to-the-Working-Environment-of-Reolink-Devices/",
+   "source_title": "Introduction to the Working Environment of Reolink Devices",
+   "read": "2026-12-11",
+   "note": "This page gives no charging temperature. Our Argus Eco Ultra record has 14°F operating and 32°F to 113°F solar charging, so the Reolink battery cameras we link are left out at this line."
+  },
+  {
+   "product": "general",
+   "label": "Unit conversions used to normalise the ratings",
+   "value": "-40°C = -40°F; -30°C = -22°F; -25°C = -13°F; -20°C = -4°F; -10°C = 14°F; 0°C = 32°F",
+   "source": "https://roofandrouter.com/guides/do-security-cameras-work-in-cold-weather",
+   "source_title": "Do security cameras work in cold weather? | Roof & Router",
+   "read": "2026-12-11",
+   "note": "Calculated as °F = °C × 1.8 + 32. The page cited here is the rival this was checked against: it gives operating vs charging ranges for Ring, Nest, Arlo, Blink, eufy, Wyze and Reolink, and no storage, start-up, card or adapter figures."
+  }
+ ],
+ "unsourced": [
+  "Botslab W311 temperature in a spec table or manual: the manual at h5.botslab.com/cms/manual.html?pk=cc5330eade63 only loads in a browser (the reader proxy returned just the language list and curl was not allowed). The W311 page's Quick Specs and FAQ have no temperature. A search showed a W312 Pro manual on manuals.plus listing -20°C, but that is a different model and I did not open it.",
+  "Power adapter specs for the Botslab W311 (voltage, outdoor rating, ambient limit): not on the product page or its help view.",
+  "Temperature rating of Botslab's own 256 GB memory card sold with the W311, and of the eufy S340's built-in 8 GB eMMC: not stated on either page.",
+  "Start-up (cold-boot) temperature for Lorex E842CA, Tapo C560WS, Arenti O3 and eufy S340: none of their pages lists one; only Axis does.",
+  "A named reviewer's cold-chamber or below-0°F field test of any of these cameras: none was found in this pass, so every temperature here is the maker's rating."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 1.8396131000000002
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got says that the microSD card is often the coldest-limited part of a wired camera that records locally. SanDisk rates its High Endurance card, which it sells for home monitoring, at -13°F, while the Botslab W311 store text rates the camera to -40°C (-40°F). Between -13°F and -40°F, the camera needs an industrial card rated to -40°C (Kingston Industrial tops out at 128 GB) or must record to an NVR kept indoors.",
+ "standout": 2,
+ "standout_why": "Compared with the cited roofandrouter.com cold-weather guide, ChatGPT's two answers, and the Tapo C560WS US page (tapo.com). Roofandrouter covers battery charging cutoffs at 32°F, solar panel limits, and eufy HomeBase's 32°F floor, but it says nothing about microSD cards or power adapters. ChatGPT's answers only say to 'keep your NVR and power supply indoors' and 'use outdoor-rated cables and waterproof connectors', which covers part of the Arenti adapter point and none of the card point. No page I read compares a card's temperature rating with the camera's rating. I did not open alarmsec.ca, mayfairfarms.com, safewise.com or tomsguide.com.",
+ "decides": "It doesn't change the pick, but it qualifies it. A plug-in camera rated to -40°F (Botslab W311, by store text) is still the right type below 0°F. Below -13°F, it should record to an industrial microSD card rated to -40°C (Kingston Industrial: 8-128 GB, under the W311's 256 GB limit) or to an indoor NVR, not to a typical surveillance card such as SanDisk High Endurance (-13°F). Botslab's own add-on card lists no temperature rating. The Arenti O3 is rated to -4°F, which is inside SanDisk's -13°F card rating, so card choice doesn't limit it. Its limit is power: the adapter is not waterproof and its 3 m cable can't be extended, so it needs a covered outdoor outlet or an indoor outlet within about 9.8 ft. The eufy S340's -4°F rating is for operation only; roofandrouter cites eufy saying its battery cameras won't recharge at 32°F.",
+ "candidates": [
+  "Botslab W311",
+  "Arenti O3",
+  "eufy SoloCam S340",
+  "Lorex E842CA",
+  "Lorex E863SD",
+  "TP-Link Tapo C560WS"
+ ],
+ "findings": [
+  {
+   "product": "Botslab W311",
+   "label": "Operating temperature (store description)",
+   "value": "-40°C to 60°C (-40°F to 140°F)",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+   "source_title": "botslab outdoor pan tilt camera w311",
+   "read": "2026-12-11",
+   "note": "Wording in the product .js description: 'operating reliably from -40°C to 60°C in rain, snow, or heat.' The figure appears only in store text. The linked manual (h5.botslab.com) renders by JavaScript and couldn't be read, so this is still the maker's store claim, not a spec-sheet or manual figure."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Price and stock",
+   "value": "$79.00 (compare-at $106.47); .js variant available: true",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311.js",
+   "source_title": "Botslab W311 product JSON",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai because storecheck returned HTTP 429. The rendered page shows both 'Sold Out - Notify me when it's available' and an Add to cart button, so stock needs a cart test before we quote it."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Power and storage pairing",
+   "value": "Plug-in power adapter to an outlet; 2.4 GHz Wi-Fi or LAN; microSD up to 256 GB (not included); NVR via ONVIF",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311?view=help",
+   "source_title": "botslab outdoor pan tilt camera w311 (help/FAQ)",
+   "read": "2026-12-11",
+   "note": "FAQ: 'powered through a power adapter that needs to be connected to a power outlet'; 'local micro SD card of up to 256 GB (not included), NVR (Onvif/RSTP) or Botslab Cloud'. The page gives no adapter voltage, PoE support or adapter weather rating."
+  },
+  {
+   "product": "Botslab Flash Memory Card",
+   "label": "Temperature rating of Botslab's add-on card",
+   "value": "No temperature rating given; 32/64/128/256 GB at $29/$39/$49/$69",
+   "source": "https://www.botslab.com/products/botslab-flash-memory-card.js",
+   "source_title": "Botslab Flash Memory Card product JSON",
+   "read": "2026-12-11",
+   "note": "The description says only 'Reliable, high-speed performance for security cameras, dash cams...', with no operating temperature. That's why the industrial card below is the one to pair for sub-zero use."
+  },
+  {
+   "product": "general (SanDisk High Endurance microSD)",
+   "label": "Card operating temperature",
+   "value": "-13°F to 185°F operating; -40°F to 185°F non-operating",
+   "source": "https://www.westerndigital.com/products/memory-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-128G-GN6IA",
+   "source_title": "SanDisk High Endurance UHS-I microSD",
+   "read": "2026-12-11",
+   "note": "Marketed as 'Perfect for your dash cam or home monitoring system'. 128 GB listed at $38.99. -13°F = -25°C, which is 27°F short of the W311's -40°F store rating. The -40°F figure applies only while the card is idle (non-operating)."
+  },
+  {
+   "product": "general (Kingston Industrial microSD)",
+   "label": "Card operating temperature and capacities",
+   "value": "-40°C to 85°C operating and storage; 8, 16, 32, 64, 128 GB; Class 10 U3 V30 A1",
+   "source": "https://www.kingston.com/en/memory-cards/industrial-grade-microsd-uhs-i-u3",
+   "source_title": "Kingston Industrial microSD Memory Card",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai after a direct 403. Its 128 GB maximum is under the W311's 256 GB limit, so it's a valid pairing. Price not read."
+  },
+  {
+   "product": "Arenti O3",
+   "label": "Operating temperature",
+   "value": "-4°F to 122°F (-20°C to 50°C)",
+   "source": "https://arenti.com/products/o3-outdoor-security-camera",
+   "source_title": "Arenti O3 Outdoor Security Camera",
+   "read": "2026-12-11",
+   "note": "Spec table on the store page. $35.99 single (compare-at $57.00), 2-pack $59.99. Add to cart shown, delivery Dec 15-17. Stock text is contradictory ('Only 55 left' and 'Only 0 left')."
+  },
+  {
+   "product": "Arenti O3",
+   "label": "Power adapter and cable limits",
+   "value": "Adapter not waterproof; power cable 3 m (about 9.84 ft) and 'cannot be extended'; 2.4 GHz Wi-Fi only; microSD up to 256 GB; 24/7 recording supported",
+   "source": "https://arenti.com/products/o3-outdoor-security-camera",
+   "source_title": "Arenti O3 Outdoor Security Camera",
+   "read": "2026-12-11",
+   "note": "From the page FAQ. The micro-USB plug has a silicone cover, but the adapter 'is not' waterproof, and the FAQ advises a waterproof cover when plugging in outdoors. Box: camera, power adaptor, power cable, screws, silicone cover, quick guide."
+  },
+  {
+   "product": "eufy SoloCam S340",
+   "label": "Operating temperature (US page)",
+   "value": "-4°F to 140°F (-20°C to 60°C)",
+   "source": "https://www.eufy.com/us/solocam-s340",
+   "source_title": "Why Choose SoloCam S340?",
+   "read": "2026-12-11",
+   "note": "The page gives no charging-temperature figure, no solar wattage and no price in the content read. It lists 8 GB on-device storage, and its cross-camera tracking needs HomeBase S380. Roofandrouter (cited) quotes eufy saying its battery devices 'will fail to recharge' at 32°F and that HomeBase is rated 32°F to 122°F."
+  }
+ ],
+ "unsourced": [
+  "Botslab W311 -40°C rating on a spec table or manual: the manual at h5.botslab.com/cms/manual.html?pk=cc5330eade63 renders by JavaScript and returned only a language list through the proxy, and searches turned up no PDF.",
+  "Botslab W311 power adapter voltage, outdoor rating of the adapter, PoE support and box contents: the store page, FAQ and .js don't state them.",
+  "Botslab Flash Memory Card operating temperature: not on its product page.",
+  "Tapo C560WS operating temperature, adapter rating and microSD limit: tapo.com/us has no spec table, and the datasheet PDF needed local text extraction that wasn't approved.",
+  "eufy S340 battery charging temperature on eufy's own S340 page: not stated (the 32°F recharge limit is sourced only through roofandrouter's quote of eufy). A search snippet showed a -4°F to 122°F table on a eufy bundle page that conflicts with the US page's 140°F high; I didn't open it.",
+  "Kingston Industrial microSD US price and Amazon listing: not read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 2.0745576
+ }
+}

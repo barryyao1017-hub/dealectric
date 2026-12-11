@@ -1,0 +1,143 @@
+{
+ "angle": "F",
+ "gap": "No result ChatGPT got gives a price for any camera, or says that its best-overall pick, the Lorex E842CA ($119.99), shows as unavailable in both colours at lorex.com today, while the -40°F-rated Lorex E863SB/E863SD (Black) is in stock at $139.99 and a plug-in 2K camera rated to -4°F (Arenti O3) is $35.99.",
+ "standout": 3,
+ "standout_why": "Compared against roofandrouter.com (the cited rival page, which lists ratings for Ring, Nest, Arlo, Blink, eufy, Wyze and Reolink but no prices and no camera rated to -40°F), the Lorex spec PDFs and product pages ChatGPT cited (no prices) and the TP-Link C560WS pages (no US price; Buy Now goes to an Amazon search). ChatGPT itself said 'Current retail prices and stock weren't verified'. None of these pages gives prices or stock, and none notes that the cited Reolink RLC-810A is rated only to 14°F.",
+ "decides": "It changes the pick. ChatGPT's best-overall E842CA can't be bought at lorex.com today (both variants unavailable), so the -40°F Lorex pick becomes the E863SB (both colours available, $139.99) or the E863SD in Black. The Reolink RLC-810A drops out because it is rated only to 14°F. Among our rows: the Tapo C560WS has the best sourced spec (datasheet says -22°F, dual-band, 4K) but no US price could be sourced. The Botslab W311 ($79) gives -40°C only in marketing text, not its spec table, so it should not top the ranking on that figure alone. The Arenti O3 ($35.99, -4°F in its spec table, records 24/7) wins the budget segment. The eufy S340 meets -4°F but costs $219.99, or $139.99 with an $80 code, and is battery/solar.",
+ "candidates": [
+  "Lorex E842CA",
+  "Lorex E863SD",
+  "Lorex E863SB",
+  "Lorex E893AB",
+  "TP-Link Tapo C560WS",
+  "AXIS P1468-LE",
+  "Reolink RLC-810A",
+  "Botslab W311",
+  "Arenti O3",
+  "eufy SoloCam S340"
+ ],
+ "findings": [
+  {
+   "product": "Lorex E842CA",
+   "label": "Store price and stock",
+   "value": "$119.99; New/White (E842CA) and New/Black (E842CAB) both available:false",
+   "source": "https://www.lorex.com/products/e842ca-4k-ip-wired-bullet-camera.js",
+   "source_title": "Lorex A14 4K IP Wired Bullet Security Camera (product JSON)",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai proxy because storecheck returned HTTP 429. The product HTML page shows no price and no sold-out text, so the stock status comes from the variant JSON alone."
+  },
+  {
+   "product": "Lorex E842CA",
+   "label": "Operating temperature",
+   "value": "-40°F to 140°F (-40°C to 60°C); PoE 802.3af or 12 V DC; IP67",
+   "source": "https://www.lorex.com/products/e842ca-4k-ip-wired-bullet-camera",
+   "source_title": "Lorex 4K IP Wired Bullet Security Camera",
+   "read": "2026-12-11",
+   "note": "Maker's spec section, quoted."
+  },
+  {
+   "product": "Lorex E863SD",
+   "label": "Store price and stock",
+   "value": "$139.99; Black (E863SDB) available, White (E863SD) unavailable",
+   "source": "https://www.lorex.com/products/e863sd-4k-ip-dome-camera.js",
+   "source_title": "Lorex H12 4K IP Wired Turret Security Camera (product JSON)",
+   "read": "2026-12-11",
+   "note": "Variant JSON read through the proxy."
+  },
+  {
+   "product": "Lorex E863SD",
+   "label": "Operating temperature and power",
+   "value": "-40°F to 140°F; PoE 802.3af / 12 V DC; max 11 W on PoE, 9.6 W on 12 V; IP67; no heater mentioned",
+   "source": "https://www.lorextechnology.com/downloads/ip-cameras/E863/E863SD_Specifications_R1.pdf",
+   "source_title": "E863SD_Specs_R1",
+   "read": "2026-12-11",
+   "note": "Maker's spec sheet."
+  },
+  {
+   "product": "Lorex E863SB",
+   "label": "Store price and stock",
+   "value": "$139.99; White and Black both available",
+   "source": "https://www.lorex.com/products/e863sb-4k-bullet-poe-ip-camera.js",
+   "source_title": "Lorex H12 4K IP Wired Bullet Security Camera (product JSON)",
+   "read": "2026-12-11",
+   "note": "Variant JSON read through the proxy. Cold rating not read for this exact model; ChatGPT's answer cites -40°F from Lorex."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Store price",
+   "value": "$79.00 (compare-at $106.47); JSON available:true",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311.js",
+   "source_title": "W311 Wireless Outdoor Camera (product JSON)",
+   "read": "2026-12-11",
+   "note": "The product HTML has a 'Sold Out - Notify me' label just after the memory-card accessory block. It is unclear whether it applies to the camera, so check before quoting stock."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Operating temperature (marketing text only)",
+   "value": "-40°C to 60°C (-40°F to 140°F)",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+   "source_title": "Botslab W311 Outdoor Pan-Tilt Camera",
+   "read": "2026-12-11",
+   "note": "Appears only in Key Features ('Built for extreme environments from -40°C to 60°C'), not in the Quick Specs table (4MP, 2.4 GHz Wi-Fi + LAN, IP66). The FAQ says it is powered by an outlet adapter. microSD up to 256 GB plus NVR."
+  },
+  {
+   "product": "Arenti O3",
+   "label": "Store price and operating temperature",
+   "value": "$35.99 (regular $57.00); -4°F to 122°F in spec table; 2K 4MP; 2.4 GHz only; records 24/7",
+   "source": "https://arenti.com/products/o3-outdoor-security-camera",
+   "source_title": "O3 Outdoor Security Camera",
+   "read": "2026-12-11",
+   "note": "Price also in the .js. The FAQ says the power adapter is not waterproof and the 3 m cable cannot be extended. The page shows conflicting stock notices ('Only 55 left' vs 'Only 0 left'), but the .js says available:true."
+  },
+  {
+   "product": "TP-Link Tapo C560WS",
+   "label": "Operating temperature and specs",
+   "value": "-22°F to 140°F (-30°C to 60°C); 4K 8MP; 2.4/5 GHz Wi-Fi 6; 12 V 1 A adapter; IP66; microSD up to 512 GB",
+   "source": "https://static.tp-link.com/upload/product-overview/2025/202506/20250606/Tapo%20C560WS%201.0%261.6%261.8_Datasheet.pdf",
+   "source_title": "Tapo C560WS Datasheet",
+   "read": "2026-12-11",
+   "note": "Maker's datasheet. No US price on tp-link.com/us or tapo.com/us; Buy Now goes to an Amazon search."
+  },
+  {
+   "product": "Reolink RLC-810A",
+   "label": "Operating temperature and store price",
+   "value": "14°F to 131°F (-10°C to 55°C); 1-camera 4.0 mm White US $99.99",
+   "source": "https://reolink.com/us/product/rlc-810a/",
+   "source_title": "Reolink RLC-810A | 4K PoE IP Camera with Smart Detection",
+   "read": "2026-12-11",
+   "note": "Fails the sub-0°F line even though ChatGPT cited this page. Amazon ASIN B07K74GWX5 (single camera): amzcheck returned no price, and the /dp/ page via proxy hit a checkpoint."
+  },
+  {
+   "product": "eufy SoloCam S340",
+   "label": "Store price and operating temperature",
+   "value": "$219.99; 'Save $80.00' with code; -4°F to 122°F; 8 GB eMMC; no monthly fee",
+   "source": "https://www.eufy.com/products/t81701w1",
+   "source_title": "eufy SoloCam S340",
+   "read": "2026-12-11",
+   "note": "$219.99 - $80 code = $139.99 if the code applies (not cart-tested). Battery + solar, so the cold-charging limit is a separate question; the page gives no charging temperature."
+  },
+  {
+   "product": "general",
+   "label": "Rival page coverage",
+   "value": "Lowest camera rating listed is -4°F; no prices stated",
+   "source": "https://roofandrouter.com/guides/do-security-cameras-work-in-cold-weather",
+   "source_title": "Do security cameras work in cold weather? | Roof & Router",
+   "read": "2026-12-11",
+   "note": "Its only -40°F figure is for the Energizer L91 AA battery, not a camera."
+  }
+ ],
+ "unsourced": [
+  "US price for the Tapo C560WS: tp-link.com/us and tapo.com/us show none (Buy Now goes to an Amazon search), and store.tapo.com/products/tapo-c560ws.js returned HTTP 422.",
+  "AXIS P1468-LE price: the Newegg page via proxy returned a CAPTCHA; the only figures seen were search-snippet prices of about $1,109-$1,584 from resellers, which were not opened.",
+  "Lorex E893AB price and stock at lorex.com: not read within the tool budget.",
+  "Amazon prices for the Reolink RLC-810A (B07K74GWX5) and eufy S340: amzcheck returned price null, and the /dp/ page hit a checkpoint.",
+  "Botslab W311 operating temperature in a spec table or manual: the product page has it only in Key Features marketing text; no manual was opened.",
+  "A named reviewer's cold-chamber or winter test of any candidate: not searched under this angle."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 28,
+  "cost_usd_list": 1.7756186
+ }
+}

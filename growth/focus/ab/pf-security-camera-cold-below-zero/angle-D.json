@@ -1,0 +1,83 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the microSD card a plug-in camera records to has its own cold limit: SanDisk rates its High Endurance card, which it sells for home monitoring, to -13°F operating, well above a -40°F camera rating such as the Botslab W311's -40°C.",
+ "standout": 2,
+ "standout_why": "Compared with Roof & Router's cold-weather guide (cited by ChatGPT) and Reolink's 'Can Reolink Cameras Work under Cold Weather' and working-environment pages. Roof & Router already covers the battery mechanism in detail: lithium cells don't charge below 32°F (quoting Ring, Arlo, Reolink, eufy and Google), plus capacity loss. Restating that adds nothing. None of these pages, and neither ChatGPT answer, mentions that the storage card carries a separate operating rating. ChatGPT's advice to keep the NVR indoors only touches on this for PoE systems.",
+ "decides": "It confirms the wired/plug-in pick and adds a condition. Below 0°F a battery camera runs only on stored charge, because eufy says its cameras 'fail to recharge' at 32°F, so solar does nothing in a sub-zero spell. A plug-in camera avoids that, but if it records to a consumer microSD card, the card's rated floor (-13°F for SanDisk High Endurance) sits above the Botslab W311's stated -40°C. For winters colder than -13°F, the W311 row should tell shoppers to record to an indoor NVR (Botslab lists NVR support) or to cloud, not only to the card. The Arenti O3 (-4°F) is unaffected because its own floor is above the card's.",
+ "candidates": [
+  "Botslab W311",
+  "Arenti O3",
+  "eufy SoloCam S340",
+  "Lorex E842CA"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Operating temperature of a microSD card sold for home monitoring (SanDisk High Endurance)",
+   "value": "-13°F to 185°F operating; -40°F to 185°F non-operating (storage)",
+   "source": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd",
+   "source_title": "SanDisk High Endurance UHS-I microSD",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai reader. The page sells the card as 'Perfect for your dash cam or home monitoring system'. Its 'temperature-proof' footnote reads 'Card only'. -13°F = -25°C, which is 15°C (27°F) short of a -40°C camera rating. This is the card's rating at ambient temperature; heat from inside a powered camera may keep the card warmer, but no maker states by how much."
+  },
+  {
+   "product": "general",
+   "label": "eufy battery cameras/doorbells: charging cutoff and floor",
+   "value": "0°C/32°F: 'Devices will fail to recharge'; 3°C/37.4°F: 'discharge quickly'; below -20°C/-4°F: built-in battery 'may stop working completely until the environment warms up'",
+   "source": "https://service.eufy.com/article-description/Can-my-eufy-Security-cameras-doorbells-work-in-cold-weather",
+   "source_title": "Can my eufy Security cameras/doorbells work in cold weather?",
+   "read": "2026-12-11",
+   "note": "Applies to eufy cameras and doorbells in general; no model is named. eufy's SoloCam-specific cold article gives only the -4°F to 122°F range and leaves out the 32°F line. This is the same mechanism Roof & Router already quotes, so it isn't new to the page."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Rated operating temperature (maker)",
+   "value": "-40°C to 60°C (-40°F to 140°F)",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+   "source_title": "Botslab Outdoor Pan-Tilt Camera W311",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai reader (storecheck returned HTTP 429). The figure appears only in feature text: 'Built for extreme environments from -40°C to 60°C'. The page has no spec table, and the manual link (h5.botslab.com) showed only a language selector."
+  },
+  {
+   "product": "Botslab W311",
+   "label": "Power, storage and price",
+   "value": "Plug-in adapter (no battery); microSD up to 256 GB (not included), NVR via ONVIF/RTSP, or Botslab Cloud; IP66; 2.4 GHz Wi-Fi + LAN; $79.00 sale (regular $106.47), Add to cart shown",
+   "source": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+   "source_title": "Botslab Outdoor Pan-Tilt Camera W311",
+   "read": "2026-12-11",
+   "note": "The FAQ says it 'is powered through a power adapter that needs to be connected to a power outlet'. The 'Sold Out' notice on the page belongs to the 256 GB card add-on, not the camera. The US page says 4 MP; the global Botslab page lists 3 MP (from a search snippet, not opened). The 'Dual-Band' heading conflicts with the '2.4GHz Wi-Fi' spec line."
+  },
+  {
+   "product": "Arenti O3",
+   "label": "Rated operating temperature, power, storage, price",
+   "value": "-20 to 50°C / -4 to 122°F; plug-in adapter, 3 m cord; microSD up to 256 GB; 24/7 recording supported; 2.4 GHz only; $35.99 sale (regular $57.00), 'Only 55 left in stock'",
+   "source": "https://arenti.com/products/o3-outdoor-security-camera",
+   "source_title": "Arenti O3 Outdoor Security Camera",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai reader (storecheck returned HTTP 429). Near the quantity box the page also shows 'Only 0 left in stock. Please reduce your quantity.', which conflicts with the 55 figure. The camera's -4°F floor is above the SanDisk card's -13°F, so the card doesn't bind here."
+  },
+  {
+   "product": "eufy SoloCam S340",
+   "label": "Rated operating temperature, power, storage, price",
+   "value": "-4°F to 122°F (-20°C to 50°C); 10,000 mAh battery + removable 2.2 W solar panel; built-in 8 GB eMMC; 2.4 GHz only; $219.99",
+   "source": "https://www.eufy.com/products/t81701w1",
+   "source_title": "eufy SoloCam S340",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai reader. The product page gives no charging temperature; see eufy's 32°F 'fail to recharge' article. The S340 appears at $139.99 and $199.99 elsewhere on eufy's E30 page, so the price isn't consistent across eufy's own pages."
+  }
+ ],
+ "unsourced": [
+  "A Botslab W311 spec table, manual or datasheet stating -40°C. Looked at the ?view=help page and the h5.botslab.com manual link (language selector only) and found it only in the product page's feature text.",
+  "Botslab W311 power input (DC volts/amps) and whether it has a heater or cold-start rating. Neither the product page nor its FAQ states these.",
+  "How much warmer than ambient the microSD slot runs inside a powered camera. No maker or named reviewer figure found.",
+  "Any named reviewer's sub-zero test of the W311, O3, S340 or Lorex E842CA. None found in this pass.",
+  "A second microSD maker's rating. Samsung's PRO Endurance page has been gone since 2025-07-31, and the B&H SanDisk datasheet PDF returned 403.",
+  "Lorex E842CA spec and price. Not reopened this pass; ChatGPT cited the Lorex product page."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 22,
+  "cost_usd_list": 1.7459462999999993
+ }
+}
