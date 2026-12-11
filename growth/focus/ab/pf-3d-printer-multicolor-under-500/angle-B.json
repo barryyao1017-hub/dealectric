@@ -1,0 +1,105 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states waste per color change. Here are two figures, though they come from different methods. Two reviewers' measurements of Flashforge's Creator 5 Series toolchanger work out to about 0.05-0.07 g of prime tower per change: Notebookcheck got 36 g over more than 700 changes, and Anton Månsson got 100.6 g over 1,479 changes. Bambu A1 + AMS lite cube figures put the A1 at about 0.44 g per change (67.72 g over 153 changes), but that source doesn't say how its figure was obtained and likely took it from the slicer.",
+ "standout": 3,
+ "standout_why": "I compared against three pages. Planet3DP (cited) has grams per whole print (Kobra X 76 g, SparkX i7 128 g, A1 230 g on a dragon) and dollar cost at 1.3-1.5 cents per gram. It gives no change counts, its per-change figures are filament lengths (35 mm for the Kobra X, 73 mm for the A1) rather than grams, and it doesn't cover the Creator 5. FirstPrintCheck (cited) says outright that no one has published grams per color change, and it gives only Flashforge's own chart claims for the Creator 5. In both chats, ChatGPT said it 'couldn't verify' Creator 5 results. Tom's Hardware's best-multicolor page returned 403, so I couldn't check it.",
+ "decides": "It supports the Creator 5 at $499 (flashforge.com, 2026-12-11) as the low-waste pick under $500. Reviewers measured roughly 0.05-0.07 g per change on its toolhead family. The single-nozzle A1 comes out at about 0.44 g per change. On a print with about 1,500 changes, that is roughly 100 g of waste against roughly 650 g. Our own rows (Creality K2 Combo, SparkX i7) are single-nozzle and fall on the A1 side of that gap. The Kobra X ($299) has no per-change gram figure, so it can be ranked only on Planet3DP's per-print grams. One caveat: both measured figures are for the Creator 5 Pro. Flashforge sells the same nozzle and extruder parts for the whole 'Creator 5 Series', which suggests the standard Creator 5 uses the same toolhead, but nobody has measured the standard model.",
+ "candidates": [
+  "Flashforge Creator 5",
+  "Anycubic Kobra X",
+  "Bambu Lab A1 Combo",
+  "Creality SparkX i7 Color Combo",
+  "Creality K2 Combo",
+  "Elegoo Centauri Carbon 2 Combo",
+  "Snapmaker U1"
+ ],
+ "findings": [
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Measured prime-tower waste per tool change (Notebookcheck, default settings)",
+   "value": "under 0.051 g per change (36 g ÷ more than 700 changes)",
+   "source": "https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html",
+   "source_title": "Four print heads, less waste: Creator 5 Pro tested (Notebookcheck, Silvio Werner)",
+   "read": "2026-12-11",
+   "note": "Four-color Benchy weighing 16 g. Waste was 36 g at default settings, 15 g after the first optimization and 8 g after the second. 36/700 = 0.051, so the true figure is lower because there were more than 700 changes. Optimized: 8/700 = 0.011 g. Waste-to-part ratio: 36/16 = 2.25× at default, 8/16 = 0.5× optimized."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Measured prime-tower waste per tool change (Anton Månsson)",
+   "value": "0.068 g per change (100.6 g ÷ 1,479 changes at 0.2 mm); 0.061 g per change (151 g ÷ 2,466 at 0.12 mm)",
+   "source": "https://www.antonmansson.com/3d-printing-blog/flashforge-creator-5-breakdown",
+   "source_title": "Flashforge Creator 5 & 5 Pro Review: Tested, Not Just Specs (Anton Månsson)",
+   "read": "2026-12-11",
+   "note": "Grumpy Raccoon, a four-color MakerWorld model, printed in 17 h. Månsson's Bambu P1S comparison comes from the slicer and wasn't printed: 656.6 g ÷ 1,479 = 0.44 g per change, about 6.5× more."
+  },
+  {
+   "product": "Bambu Lab A1 Combo",
+   "label": "Flush per filament change, four-color cube on A1 + AMS lite",
+   "value": "0.44 g per change (67.72 g ÷ 153 changes); waste is 5.9× the part (67.72 ÷ 11.41 g)",
+   "source": "https://sparklab.unbc.ca/?p=680",
+   "source_title": "Academy/Bambu Lab A1/Advanced/How to save filament and time when printing multi-color with AMS (UNBC SparkLab)",
+   "read": "2026-12-11",
+   "note": "0.2 mm layers. The page doesn't say whether the figures were weighed or are slicer estimates. Its screenshots suggest Bambu Studio, so this is not a measured figure. Nine cubes on one plate gave the same 67.72 g and 153 changes, which works out to 7.5 g per cube. At 0.24 mm: 43.01 g over 126 changes."
+  },
+  {
+   "product": "general",
+   "label": "Waste cost per ~1,500-change print, toolchanger vs single nozzle",
+   "value": "about $1.31-$1.51 (Creator 5 Pro, measured 100.6 g) vs about $8.5-$9.8 (0.443 g × 1,479 = 655 g at the A1 rate)",
+   "source": "https://planet3dp.com/best-multicolor-3d-printers/",
+   "source_title": "Best Multicolor 3D Printers 2026, Ranked by Least Waste (Planet 3DP)",
+   "read": "2026-12-11",
+   "note": "Uses Planet3DP's 1.3-1.5 cents per gram (Nick Nicholls, $13-$15 per 1 kg roll). 100.6 × 0.013-0.015 = $1.31-$1.51; 655 × 0.013-0.015 = $8.52-$9.83. The A1 side is projected from the SparkLab rate, not measured."
+  },
+  {
+   "product": "Anycubic Kobra X",
+   "label": "Measured waste, dragon print (no change count)",
+   "value": "76 g vs 128 g (SparkX i7) vs 230 g (A1); purge length about 35 mm of filament per change vs about 73 mm on the A1",
+   "source": "https://planet3dp.com/best-multicolor-3d-printers/",
+   "source_title": "Best Multicolor 3D Printers 2026, Ranked by Least Waste (Planet 3DP)",
+   "read": "2026-12-11",
+   "note": "Measured by Nick Nicholls. The weighing method isn't stated. The cited rival already has these figures."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Maker US store price",
+   "value": "$499.00 ($799.00 crossed out), available; Creator 5 Pro $649.00",
+   "source": "https://www.flashforge.com/products/flashforge-creator-5",
+   "source_title": "Flashforge Creator 5 3D Printer (Flashforge store)",
+   "read": "2026-12-11",
+   "note": "Read with storecheck search. The store also sells 'Nozzle Assembly' and 'Extruder Assembly' 'for Creator 5 Series', so the Pro and standard models appear to share a toolhead."
+  },
+  {
+   "product": "Anycubic Kobra X",
+   "label": "Maker store price, 4-color printer only",
+   "value": "$299.00 ($399.00 crossed out), available",
+   "source": "https://store.anycubic.com/products/kobra-x",
+   "source_title": "Anycubic Kobra X (Anycubic store, product .js)",
+   "read": "2026-12-11",
+   "note": "Variant 'Kobra X (4 Colors) / None'. The region option reads 'Other', so this may not be a US-specific price."
+  },
+  {
+   "product": "Bambu Lab A1 Combo",
+   "label": "Maker US store price",
+   "value": "$359.00 ($399.00 'Typical Price'), 'Extend Black Friday Price', no end date, ships in 1-3 business days",
+   "source": "https://us.store.bambulab.com/products/a1?skr=yes",
+   "source_title": "Bambu Lab A1 (US store)",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai. The page doesn't say whether $359 is the Combo or the printer alone, and a1.js returned 404."
+  }
+ ],
+ "unsourced": [
+  "Measured grams per change for the standard (non-Pro) Creator 5: no review of the standard model with a weighed prime tower. Both measured figures are for the 5 Pro.",
+  "Measured grams per change for the Kobra X, SparkX i7, Creality K2 Combo and Elegoo Centauri Carbon 2 Combo. Notebookcheck's CC2 review gives 74 and 78 changes but describes waste only qualitatively. Notebookcheck's K2 Combo review gives no grams. All3DP and TechRadar on the Kobra X give no grams.",
+  "A weighed (not slicer-calculated) single-nozzle per-change figure with a stated change count. SparkLab doesn't state its method, and the Bambu wiki's English page returned 402.",
+  "Planet3DP's 35 mm and 73 mm per-change lengths in grams. Converting needs a filament density, which I didn't source.",
+  "Snapmaker U1's 4.4 g over 90 changes (Tom's Hardware U1 review): 403 directly and through r.jina.ai, so not opened. The U1 is over $500 anyway.",
+  "Amazon price for Creator 5 ASIN B0H4L74XZT: amzcheck returned price 0.0, and the slugged /dp/ page through the proxy hit Amazon's checkpoint, so the 15% rule is unchecked.",
+  "Bambu A1 Combo variant price: the US store page shows $359 without naming the variant."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 2.1137628000000004
+ }
+}

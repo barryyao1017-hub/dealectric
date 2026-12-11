@@ -1,0 +1,85 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got says that the Creator 5 still has to print a prime tower. Flashforge's own Creator 5 FAQ says the tower 'cleans the nozzle before each filament switch and at the start of printing', because 'minor filament oozing may still occur', and that 'disabling the prime tower is not recommended'. So a $500 tool-changer cuts colour-change waste a lot but does not get it to zero.",
+ "standout": 2,
+ "standout_why": "I compared four rival pages. firstprintcheck.com (cited) quotes Flashforge's 'Zero Purge Waste During Material Switching' and says the Creator 5 pages do not mention a prime tower. It only says the Snapmaker U1 needs one. planet3dp.com (cited) does not cover the Creator 5 at all, and gives no mechanism beyond 'every switch … is a full purge'. ChatGPT's answer calls the Creator 5 'virtually no color-change purge waste'. Tom's Hardware's list and Creator 5 review returned 403 or were cut off, so I could not compare against them. None of the pages I could read carries Flashforge's own prime-tower instruction or a measured tower weight in grams.",
+ "decides": "It confirms the Creator 5 as the low-waste pick under $500 but changes how the page should describe it. The only measured figures are for the Creator 5 Pro, which uses the same four-toolhead system in an enclosed frame. How-To Geek measured its tower at 62 g where a Bambu P1S purged 128 g on the same four-colour model. That is about half the waste, not zero. Anton Månsson measured 100.6 g over about 1,479 tool changes, roughly 0.07 g per change. On that print Bambu Studio estimated 656.6 g for an AMS printer, but that figure is a slicer estimate, not a weighed print. The page should say the tower stays on by Flashforge's advice and that its size depends on the model. It should not repeat 'zero waste'. Single-nozzle picks (Kobra X, Bambu A1 Combo) still purge on every switch, so the toolchanger ranking holds.",
+ "candidates": [
+  "Flashforge Creator 5",
+  "Anycubic Kobra X",
+  "Bambu Lab A1 Combo",
+  "Creality SparkX i7 Color Combo",
+  "Creality K2 Combo",
+  "Snapmaker U1"
+ ],
+ "findings": [
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Prime tower still required (maker's FAQ)",
+   "value": "Disabling the prime tower is not recommended. The tower cleans the nozzle before each filament switch and at the start of printing, because minor oozing may still occur.",
+   "source": "https://wiki.flashforge.com/en/creator-series/creator-5-series/faq_c5",
+   "source_title": "FAQ FOR Creator 5 | Flashforge Wiki",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai because the page renders empty when fetched directly. Exact words: 'While the Creator 5 eliminates \"purging\" during filament switches, minor filament oozing may still occur. The prime tower cleans the nozzle before each filament switch and at the start of printing, ensuring the nozzle remains clean.'"
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Maker's waste claim on product page",
+   "value": "'Zero Purge Waste During Material Switching' and 'Near-Zero Waste', with no figure; the page does not mention a prime tower",
+   "source": "https://www.flashforge.com/products/creator-5-multi-color-3d-printer",
+   "source_title": "Flashforge Creator 5",
+   "read": "2026-12-11",
+   "note": "This is a maker's claim, not a measurement. Read through r.jina.ai. The page shows 'In Stock' and no price."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Maker store price (flashforge.com)",
+   "value": "$479.00 (compare-at $799.00), available",
+   "source": "https://www.flashforge.com/products/creator-5-multi-color-3d-printer.js",
+   "source_title": "Creator 5 (Shopify product JSON)",
+   "read": "2026-12-11",
+   "note": "Read from the .js product data through r.jina.ai; storecheck returned HTTP 429. The JSON shows no currency and I could not confirm this is the US store, because us.flashforge.com was unreadable in earlier research. amzcheck found ASIN B0H4L74XZT, 'FLASHFORGE Creator 5 Multi Color 3D Printer, 4-Toolheads 7s Toolchanger', but it returned no price."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro (same toolhead system)",
+   "label": "Measured prime tower vs single-nozzle purge",
+   "value": "62 g prime tower (Creator 5 Pro) vs 128 g total purge including the prime tower (Bambu P1S + AMS), same four-colour model",
+   "source": "https://www.howtogeek.com/flashforge-creator-5-pro-review/",
+   "source_title": "The Flashforge Creator 5 Pro uses 98% less waste than my other printer for complex 4-color models (How-To Geek, Patrick Campanale, 2026-07-27)",
+   "read": "2026-12-11",
+   "note": "The model was a four-colour highland cow planter. The reviewer says the tower is 'not really required … just recommended' and estimates about 2 g of waste if purging went into infill instead. He also says each print purges around 0.5 g per colour. Tool changes take under 10 s, typically about 7 s. This is the Pro, not the base Creator 5."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro (same toolhead system)",
+   "label": "Measured prime tower over many tool changes; why it exists",
+   "value": "100.6 g prime tower over about 1,479 toolhead changes (about 0.07 g per change) at 0.2 mm; 151 g at 0.12 mm",
+   "source": "https://www.antonmansson.com/3d-printing-blog/flashforge-creator-5-breakdown",
+   "source_title": "Flashforge Creator 5 Pro Review: Measured Waste, Real Problems, and Who Should Buy It (Anton Månsson, updated 2026-11-27)",
+   "read": "2026-12-11",
+   "note": "100.6 g ÷ 1,479 ≈ 0.068 g per change. The model was Grumpy Raccoon by Kaeck-Kreativ, four colours. Månsson says the printer 'will still have to prime tool heads between color changes'. Parked toolheads cool to about 100–120 °C, and a drip protector catches ooze while they are parked. His 656.6 g comparison figure for a Bambu P1S + AMS is a Bambu Studio slicer estimate, not a weighed print."
+  },
+  {
+   "product": "Anycubic Kobra X",
+   "label": "Maker store price and waste claim",
+   "value": "Kobra X 4-colour $299.00; Kobra X Combo 7-colour $529.00 (regular $599.00); 'ships in 24 hours'. Claim: ACE Gen 2 'reduces multicolor filament change length by a massive 81.25%'",
+   "source": "https://store.anycubic.com/products/kobra-x",
+   "source_title": "Anycubic Kobra X",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The 81.25% figure is a maker's claim with no stated baseline. The page gives no cutter distance and no purge grams. The Combo price was read from https://store.anycubic.com/products/kobra-x-combo-3d-printer the same day."
+  }
+ ],
+ "unsourced": [
+  "A measured prime-tower or waste figure for the base Creator 5 (open frame). All the measured figures I found are for the Creator 5 Pro. Tom's Hardware's Creator 5 review returned 403 both directly and through r.jina.ai (US and /uk/ URLs).",
+  "The Kobra X's filament-cutter distance from the nozzle. Search snippets attribute '10 mm' to Tom's Hardware's Kobra X review, but that page was not readable. Anycubic's product page does not state it.",
+  "The Creator 5's idle or standby nozzle temperature as Flashforge states it. Neither the FAQ nor the product page gives it. Only Månsson reports about 100–120 °C while parked.",
+  "Whether the Creator 5's flush volumes fall back to single-nozzle values with third-party filament. printer-hub.com claims a 33 g model produced a 44 g tower, but it names no tester and attributes the numbers only to 'reviews'.",
+  "An Amazon price for Creator 5 ASIN B0H4L74XZT: amzcheck returned the title with price 0.0.",
+  "Whether flashforge.com's $479 is the US store price: the .js data shows no currency."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.8855221999999998
+ }
+}

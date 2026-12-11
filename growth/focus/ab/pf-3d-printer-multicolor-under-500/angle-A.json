@@ -1,0 +1,150 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that Flashforge's own '84%' for the Creator 5 is a cut in waste on one Rubik's-cube model (47.5 g vs 290 g), relabelled on the same Amazon listing as 'nearly 84% material efficiency'. The one measured test of this toolchanger (Notebookcheck, Creator 5 Pro) got 36 g of waste on a 16 g four-colour Benchy at factory settings, so 31% of the filament ended up in the model, and 67% after tuning. On a small print, the 'near-zero waste' printer can therefore waste more than it prints unless the prime tower is tuned.",
+ "standout": 2,
+ "standout_why": "I compared against Planet3DP (cited both times), The Printer Review (cited), FirstPrintCheck (cited) and Tom's Hardware's best-multicolor page (cited; it returned 403 even through the proxy, so I could not check it). Planet3DP measured grams for the Kobra X, SparkX i7 and A1 but never mentions the Creator 5. The Printer Review does not mention the Creator 5. FirstPrintCheck repeats Flashforge's 47.5 g vs 290 g chart as a maker claim, with no measured figure. None of them puts the makers' percentages (Flashforge 84%, Anycubic 81.25%, Creality ~50%, Snapmaker 85%/80%) on one basis or sets them against measured results. ChatGPT's answer says the Creator 5 has 'virtually no color-change purge waste', which Notebookcheck's factory-settings result contradicts.",
+ "decides": "The Creator 5 stays the pick under $500 for low waste, but on narrower terms. Its toolchanger cuts waste per colour change, yet every print carries a fixed priming overhead, so its lead grows with the number of colour changes and can reverse on small prints with few changes unless the prime tower is cut down (Notebookcheck went from 36 g to 8 g with no visible loss of quality). Measured per change, the Kobra X's purge is about 0.10 g against the A1's 0.22 g. That is 52% shorter, not the 81.25% Anycubic claims. The Kobra X therefore stays the honest budget pick for shoppers who print many small multicolour models and won't tune settings. The SparkX i7 (Creality, ours, $319) measured 44% less than the A1 against Creality's claimed ~50%, so it holds the middle slot.",
+ "candidates": [
+  "Flashforge Creator 5",
+  "Anycubic Kobra X",
+  "Creality SparkX i7 Color Combo",
+  "Bambu Lab A1 Combo",
+  "Elegoo Centauri Carbon 2 Combo",
+  "Creality K2 Combo",
+  "Snapmaker U1 (out of band at $699)"
+ ],
+ "findings": [
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Maker waste claim, as worded on Amazon",
+   "value": "'up to 84% less filament waste' ('using just 47.5g of filament instead of 290g', Rubik's Cube vs an unnamed single-nozzle system) and, on the same listing, 'nearly 84% material efficiency'",
+   "source": "https://www.amazon.com/dp/B0H4L74XZT",
+   "source_title": "FLASHFORGE Creator 5 Multi Color 3D Printer, 4-Toolheads 7s Toolchanger ... Near-Zero Waste Minimal Purge (Amazon)",
+   "read": "2026-12-11",
+   "note": "1 − 47.5/290 = 0.836, so the 84% is a cut in waste on one model against an unnamed rival. Read as 'material efficiency', it would mean waste is 16% of filament used, which is a different metric. Both are maker claims. Read through r.jina.ai; the waste text sits past offset 100000."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Price and seller on Amazon",
+   "value": "$499.00 (list $699.00), sold by FilaBeesFLASHFORGE, ships from Amazon, In Stock, free delivery Dec 16",
+   "source": "https://www.amazon.com/dp/B0H4L74XZT",
+   "source_title": "FLASHFORGE Creator 5 Multi Color 3D Printer (Amazon)",
+   "read": "2026-12-11",
+   "note": "Flashforge's own US price is still unread: flashforge.com/products/flashforge-creator-5 says 'In Stock' with no price, so the 15% rule is unchecked."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Maker waste claim on its own site",
+   "value": "'Zero Purge Waste During Material Switching'; 4 toolheads, 256 × 256 × 256 mm",
+   "source": "https://www.flashforge.com/products/flashforge-creator-5",
+   "source_title": "Flashforge Creator 5 product page",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai. The comparison charts are images, so no text figures were available."
+  },
+  {
+   "product": "Flashforge Creator 5 (measured on the Creator 5 Pro)",
+   "label": "Measured waste, four-colour Benchy",
+   "value": "36 g waste on a 16 g model at factory settings; 15 g, then 8 g after two optimisation steps",
+   "source": "https://www.notebookcheck.net/Four-print-heads-less-waste-Creator-5-Pro-tested.1364964.0.html",
+   "source_title": "Notebookcheck: Four print heads, less waste: Creator 5 Pro tested (Silvio Werner, 2026-08-10, updated 2026-10-05)",
+   "read": "2026-12-11",
+   "note": "Share of filament in the model: 16/(16+36) = 31% at defaults, 16/(16+15) = 52% after the first step, 16/(16+8) = 67% tuned. Notebookcheck: 'the priming tower is very large with the default settings'. It does not say which settings were changed. The tested unit is the enclosed Creator 5 Pro, not the open-frame Creator 5, which uses the same four-toolhead changer as far as I can tell."
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "label": "Named reviewer on waste, standard model",
+   "value": "'The machine does still use a prime tower ... this is not zero-waste in an absolute sense'; dumps filament 'before prints' into the chassis, and there is no waste chute",
+   "source": "https://www.fauxhammer.com/reviews/flashforge-creator-5-review-features-vs-ecosystem-and-why-that-actually-matters/",
+   "source_title": "Fauxhammer: FlashForge Creator 5 Review – Features vs Ecosystem (updated 2026-09-23)",
+   "read": "2026-12-11",
+   "note": "This review tested the plain Creator 5 but gives no gram figure."
+  },
+  {
+   "product": "Anycubic Kobra X",
+   "label": "Maker waste claim",
+   "value": "'reduces multicolor filament change length by a massive 81.25%'; '2X the Material Savings'",
+   "source": "https://store.anycubic.com/products/kobra-x",
+   "source_title": "Anycubic Kobra X (Anycubic US store)",
+   "read": "2026-12-11",
+   "note": "The page gives no baseline for the 81.25%. The footnote says only 'minimizing material waste'. One nozzle (0.4 mm hardened steel). Read via r.jina.ai past offset 100000."
+  },
+  {
+   "product": "Anycubic Kobra X",
+   "label": "Price at Anycubic US store",
+   "value": "$299.00 (regular $399.00), 'Ships in 24 hours'",
+   "source": "https://store.anycubic.com/products/kobra-x",
+   "source_title": "Anycubic Kobra X (Anycubic US store)",
+   "read": "2026-12-11",
+   "note": "Not checked on Amazon in this pass. The Printer Review gives $329.99 on Amazon as of 2026-12-09."
+  },
+  {
+   "product": "Anycubic Kobra X vs Bambu Lab A1",
+   "label": "Measured purge per colour change, converted to grams",
+   "value": "Kobra X ~35 mm of filament ≈ 0.10 g; A1 ~73 mm ≈ 0.22 g (52% shorter, against Anycubic's 81.25%)",
+   "source": "https://planet3dp.com/best-multicolor-3d-printers/",
+   "source_title": "Planet 3DP: Best Multicolor 3D Printers 2026, Ranked by Least Waste (Nick Nicholls, 2026-10-27, updated 2026-12-01)",
+   "read": "2026-12-11",
+   "note": "Planet 3DP gives mm of filament length on the same dragon print. Conversion assumes 1.75 mm PLA at 1.24 g/cm³: π × 0.875² = 2.405 mm² × 1.24 mg/mm³ = 2.98 mg per mm, so 35 mm = 0.104 g and 73 mm = 0.218 g. 1 − 35/73 = 0.52."
+  },
+  {
+   "product": "Anycubic Kobra X / Creality SparkX i7 / Bambu Lab A1",
+   "label": "Measured total waste, same dragon model",
+   "value": "Kobra X 76 g; SparkX i7 128 g; A1 230 g",
+   "source": "https://planet3dp.com/best-multicolor-3d-printers/",
+   "source_title": "Planet 3DP: Best Multicolor 3D Printers 2026, Ranked by Least Waste",
+   "read": "2026-12-11",
+   "note": "Against the A1: Kobra X 1 − 76/230 = 67% less; SparkX i7 1 − 128/230 = 44% less. Planet 3DP does not give the model weight, colour-change count or flush settings."
+  },
+  {
+   "product": "Creality SparkX i7 Color Combo",
+   "label": "Maker waste claim and price",
+   "value": "'roughly 50% less compared to other designs' (retracts ~28 mm, then cuts); $319.00 with $399.00 crossed out, estimated shipping Dec 11 - Dec 13; Nano Combo $269.00",
+   "source": "https://store.creality.com/products/sparkx-i7-3d-printer",
+   "source_title": "Creality SPARKX i7 (Creality US store)",
+   "read": "2026-12-11",
+   "note": "Creality is our program and there is no record yet, so this would be added from this store page, i7 Color Combo variant. The claim gives no named baseline. Planet 3DP measured 44% less than the A1. Build volume 260 × 260 × 255 mm."
+  },
+  {
+   "product": "Bambu Lab A1 Combo",
+   "label": "Price at Bambu US store",
+   "value": "$359.00 (typical $399.00), ships from the US warehouse in 1-3 business days, no sale end date",
+   "source": "https://us.store.bambulab.com/products/a1?skr=yes",
+   "source_title": "Bambu Lab A1 (Bambu US store)",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai. The text shows only one $359 price and does not separate the Combo from the bare A1; The Printer Review (2026-12-09) gives $359 for the A1 Combo. The sticky bar showed no ETD or BACKORDER."
+  },
+  {
+   "product": "Snapmaker U1",
+   "label": "Maker waste claim basis and price",
+   "value": "'up to 85% less filament' (another spot on the same page says 80%), where U1 'Total Waste' includes supports, prime tower, pre-print nozzle clearing and flow calibration; $699.00 ($999.00 crossed out)",
+   "source": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer",
+   "source_title": "Snapmaker U1 Toolchanger 3D Printer (Snapmaker US)",
+   "read": "2026-12-11",
+   "note": "Over the $500 line, so it can't be a row; it is the 'just short' mention. The comparison printers are unnamed (shared-nozzle 'Other')."
+  },
+  {
+   "product": "general",
+   "label": "Single-nozzle waste per change in the cited rival",
+   "value": "'wasted 169 g, about 0.45 g each' (single-nozzle Bambu example, 375 changes); Snapmaker's calculator assumes 0.3-0.9 g per change",
+   "source": "https://theprinterreview.com/buying-guides/best-multicolor-3d-printers",
+   "source_title": "The Printer Review: Best Multicolor 3D Printers (2026)",
+   "read": "2026-12-11",
+   "note": "The source of the example isn't named, so it is context only, not a pick-deciding figure."
+  }
+ ],
+ "unsourced": [
+  "Measured waste on the plain, open-frame Creator 5: the Tom's Hardware Creator 5 review (reported second-hand as a 44 g purge block on a 33 g part) returned 403 directly and through r.jina.ai.",
+  "A per-colour-change gram figure for the Creator 5 or Creator 5 Pro: Notebookcheck gives only per-print totals and no change count.",
+  "The Planet 3DP dragon's model weight and colour-change count: the page doesn't state them, so waste as a share of the model can't be worked out for the Kobra X, i7 or A1.",
+  "Gram figures for Elegoo Centauri Carbon 2 Combo purge: Notebookcheck's review gives 74 and 78 colour changes and '1 minute and 10 seconds' per change but no grams.",
+  "Measured waste for the Creality K2 Combo (ours, $479) on any named reviewer's test.",
+  "Flashforge's own US store price for the Creator 5: flashforge.com shows no price, so the Amazon 15% rule is still unchecked.",
+  "Tom's Hardware best-multicolor page (cited by ChatGPT): 403 even through r.jina.ai, so its claimed 27% figure and the U1 4.4 g / 90-change figure were not read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.9932498000000003
+ }
+}
