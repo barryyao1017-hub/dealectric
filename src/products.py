@@ -11328,6 +11328,23 @@ PRODUCTS = [
  "fit": 'Best for most mAh per ounce when you charge over a cable.',
  "caveats": ['The Amazon listing gives model P55-E2 and also manufacturer part number P61-E1.', 'The included cord is only 0.4 ft long, so the phone sits next to the bank while it charges.', 'With two or three ports in use, total output drops to 15 W.', 'INIU publishes no watt-hour rating.']},
 
+{"slug": 'suner-power-20w-solar-battery-maintainer-ultra-amazon',
+ "brand": 'SUNER POWER',
+ "program": 'amazon:us',
+ "asin": 'B0DHD52WDM',
+ "category": 'battery-charger',
+ "name": 'SUNER POWER 20W 12V Solar Panel Battery Trickle Charger Maintainer Ultra',
+ "model": '20W Ultra',
+ "url": 'https://www.amazon.com/dp/B0DHD52WDM',
+ "price": None,
+ "verified": '2026-12-08',
+ "specs": [('Panel', '20 W, 12 V DC output'), ('Charging modes', '12V, 12V AGM and 12V Lithium, switchable'), ('Battery types listed', 'Flooded, gel, AGM, SLA, VRLA, maintenance-free and LiFePO4'), ('Start behaviour', "Maker says it 'starts charging immediately when it detects a battery'; no start voltage published"), ('Seller', 'Sold by SUNER POWER, shipped by Amazon')],
+ "warranty": 'SUNER POWER warranty terms are linked from the Amazon listing',
+ "returns": '30-day Amazon return',
+ "summary": 'A 20 W solar maintainer with a lithium mode, sold by SUNER POWER and shipped by Amazon. It keeps a healthy 12 V battery topped up while the vehicle is parked. SUNER publishes no start voltage, so check that the battery still has charge before relying on it.',
+ "fit": 'Keeping a charged car, truck or boat battery topped up while it is parked outdoors',
+ "caveats": ['SUNER publishes no minimum battery voltage for charging to start, so it is not a tool for reviving a flat battery', 'The listing gives watts but no charge current in amps', 'The listing gives no night-time battery draw']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
