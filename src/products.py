@@ -11768,6 +11768,23 @@ PRODUCTS = [
  "fit": 'Winters that bottom out near -4°F, with an indoor or covered outlet within 9.8 ft of the camera.',
  "caveats": ["Rated only 4°F below zero, so it isn't suited to colder winters.", 'The adapter is not waterproof, and Arenti advises a waterproof cover if it is plugged in outdoors.', "On 2026-12-11 the page showed both 'Only 55 left in stock' and 'Only 0 left'. The store's product data reads available."]},
 
+{"slug": 'autel-ac-single-loadaware-50a-dual-ct-j1772',
+ "brand": 'Autel Energy',
+ "program": 'awin:autelenergy',
+ "category": 'ev-charger',
+ "name": 'Autel AC Single LoadAware 50A 12kW Home EV Charger with Dual CT, J1772, 25 ft cable',
+ "model": 'AC Single LoadAware 50A (UW12-J0700C0B002)',
+ "url": 'https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct',
+ "price": 569.0,
+ "list_price": 825.0,
+ "verified": '2026-12-11',
+ "specs": [('Charging current', 'Up to 50 A (12 kW at 240 V). The hardware limit is set to 16, 24, 32, 40, 48 or 50 A, and the app can set 6-50 A within that limit'), ('Circuit', '70 A breaker for the full 50 A; 60 A breaker for 48 A'), ('Plug on the cable', 'SAE J1772 (NACS is sold as a separate listing)'), ('Installation', 'Hardwired and wall-mounted, with a separate wiring box (no plug-in version)'), ('Load management', 'Two 100 A CT sensors included; the charger slows itself when the house draws more power, and once set up it does this over the wired CTs without Wi-Fi'), ('CT signal cables', '16.4 ft (5 m) included; third-party cable can extend the run to 98 ft (30 m)'), ('Price of the charger alone', "$569 on Autel Energy's US store (compare-at $825), 2026-12-11"), ('App', 'Autel Charge app over Wi-Fi and Bluetooth: off-peak scheduling, energy tracking and a solar-surplus (PV) mode'), ('Cable', '25 ft (7.5 m)'), ('Enclosure', 'NEMA 4X / IP54, IK10; indoor or outdoor; -40 to 131 °F, with output reduced above 113 °F'), ('Safety listings', 'UL 2594 and UL 2231, ENERGY STAR (manual); 20 mA CCID ground-fault detection'), ('Size and weight', '12.4 × 6.7 × 4.6 in; about 12.6 lb with cable')],
+ "warranty": "The product page lists a 5-year replacement warranty on the charger and a separate 3-year warranty on the CT sensors. Autel's store Warranty Policy page lists 36 months for home EV chargers and 12 months for accessories (both read 2026-12-11). Confirm the term at checkout.",
+ "returns": 'Returns accepted within 30 days of delivery. Change-of-mind returns must be unused, uninstalled and unactivated, with all accessories and the original packaging. The buyer pays return shipping, and there is no restocking fee (store refund policy, read 2026-12-11).',
+ "summary": "A hardwired 50 A (12 kW) Level 2 home charger with a 25 ft J1772 cable, sold with two 100 A CT sensors that clamp in the panel. The charger slows itself when the rest of the house draws more power, so a nearly full panel may not need an upgrade. It costs $569 on Autel's store (compare-at $825), and no named reviewer has published a test of this model.",
+ "fit": 'It suits J1772 EV owners whose panel has little spare capacity and who want load management in the box rather than as an add-on. Tesla owners can buy the NACS listing or use an adapter such as the Lectron J1772 to Tesla (NACS) 80 A. Renters, or anyone with a dryer outlet who would rather not hardwire, should look at the EVDANCE Level 2 NEMA 14-30 24A portable charger. Owners of cars with a 19.2 kW onboard charger and room for a 100 A circuit should look at the Autel MaxiCharger 80A.',
+ "caveats": ["Checked 2026-12-11 on Autel Energy's US store: Add to cart, with no pre-order label or ship date. A free gift on the page ships separately, within 30 days.", "Hardwired only. Autel's manual says a licensed electrician must install it, and installation is not included.", 'Full 50 A needs a 70 A breaker. Most EVs charge at 48 A or less, which needs a 60 A breaker.', 'J1772 plug only; Tesla (NACS) cars need the NACS listing or an adapter.', "The manual's box list covers the charger, wiring box, mounting screws and anchors, a T25 Torx driver and sealing plugs. RFID cards are sold separately.", "The store's 'Save $60 at $1,000+' offer does not reach a single charger at $569.", "The product page's 5-year warranty differs from the 36 months on the store's Warranty Policy page, and the CT sensors carry their own 3-year term."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
