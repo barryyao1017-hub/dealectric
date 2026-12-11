@@ -1,5 +1,77 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "B",
+ "gap": "No result ChatGPT got works out pixel density across the under-$300 candidates. On the makers' own figures, the HP Series 5 Pro 514pn puts 2560×1600 on a 14.36-inch panel, about 210 ppi. The ASUS ZenScreen OLED MQ16FC puts 1920×1200 on 16 inches (ASUS states a 0.179 mm pixel pitch), about 142 ppi. So the $279 OLED draws text with about a third fewer pixels per inch and has 44% fewer pixels in total (2.30 MP vs 4.10 MP).",
+ "standout": 2,
+ "standout_why": "Neither ChatGPT answer gives ppi: the cards list only resolution, refresh rate and price. Its comparison tables also leave out the HP 514pn, which is PCMag's Best Overall in this band. The cited Tom's Hardware MQ16FC review came back without its spec table, so I could not rule out a density row for that one monitor. The Tom's Hardware best-picks page returned 403 in an earlier session (memory note of 2026-12-08), and the HP 514pn review was not in ChatGPT's results. At most, then, a rival page carries one model's density. None sets densities side by side across the candidates.",
+ "decides": "Text sharpness (resolution) is buyers' second deciding factor after one-cable USB-C video, and on it the HP 514pn leads the reviewer-tested trio by a wide margin (210 vs 142 ppi). That backs the HP as the overall pick for laptop work. The MQ16FC wins on contrast (OLED) but is the least sharp of the three, so it belongs in the 'best picture/media' segment rather than 'best for text'. ChatGPT's Arzopa Z3FC pick (2560×1440 on 16.1 in) would sit between the two at roughly 182 ppi, but I could not open Arzopa's page today to confirm its inputs.",
+ "candidates": [
+  "HP Series 5 Pro 514pn",
+  "Lenovo ThinkVision M14t Gen2",
+  "ASUS ZenScreen OLED MQ16FC",
+  "Arzopa Z3FC",
+  "Mobile Pixels Duex Float 2 Pro",
+  "Mobile Pixels Fold 16 QHD",
+  "Dell Pro 14 Plus P1425"
+ ],
+ "findings": [
+  {
+   "product": "HP Series 5 Pro 514pn",
+   "label": "Diagonal and resolution (maker)",
+   "value": "14.36 in (36.5 cm), 2560 × 1600, 16:10, 400 nits typical",
+   "source": "https://www.hp.com/sa-en/products/monitors/product-details/2102965436",
+   "source_title": "HP Series 5 Pro 14 inch WQXGA Portable Monitor - 514pn (B88JWAA)",
+   "read": "2026-12-11",
+   "note": "This is HP's own product page (Saudi Arabia English site); the US shop page timed out. Same model number B88JWAA. The page gives no weight and no pixel pitch."
+  },
+  {
+   "product": "HP Series 5 Pro 514pn",
+   "label": "Pixel density (derived)",
+   "value": "210 ppi",
+   "source": "https://www.hp.com/sa-en/products/monitors/product-details/2102965436",
+   "source_title": "HP Series 5 Pro 14 inch WQXGA Portable Monitor - 514pn (B88JWAA)",
+   "read": "2026-12-11",
+   "note": "√(2560² + 1600²) = 3,018.8 px ÷ 14.36 in = 210.2 ppi; 2560 × 1600 = 4.10 MP."
+  },
+  {
+   "product": "ASUS ZenScreen OLED MQ16FC",
+   "label": "Panel, resolution, pixel pitch, weight (maker)",
+   "value": "16 in, 1920 × 1200, 0.179 mm pitch, 300 cd/m² typical, 0.68 kg (1.50 lb) net",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-oled-mq16fc/techspec/",
+   "source_title": "ZenScreen OLED MQ16FC - Tech Specs | ASUS USA",
+   "read": "2026-12-11",
+   "note": "The page also lists USB-C × 2 with DP Alt Mode, 65 W max pass-through, and ΔE < 2."
+  },
+  {
+   "product": "ASUS ZenScreen OLED MQ16FC",
+   "label": "Pixel density (derived)",
+   "value": "142 ppi",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-oled-mq16fc/techspec/",
+   "source_title": "ZenScreen OLED MQ16FC - Tech Specs | ASUS USA",
+   "read": "2026-12-11",
+   "note": "25.4 mm ÷ 0.179 mm pitch = 141.9 ppi, which matches √(1920² + 1200²) = 2,264.1 px ÷ 16 in = 141.5 ppi; 1920 × 1200 = 2.30 MP."
+  },
+  {
+   "product": "general",
+   "label": "HP 514pn vs ASUS MQ16FC sharpness gap (derived)",
+   "value": "MQ16FC has 33% lower linear density and 44% fewer pixels than the 514pn",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-oled-mq16fc/techspec/",
+   "source_title": "ZenScreen OLED MQ16FC - Tech Specs | ASUS USA (with the HP page above)",
+   "read": "2026-12-11",
+   "note": "141.9 ÷ 210.2 = 0.675; 2.30 MP ÷ 4.10 MP = 0.56. Inputs from the two maker pages above."
+  }
+ ],
+ "unsourced": [
+  "Lenovo ThinkVision M14t Gen2 diagonal and resolution for its ppi (about 189 ppi if 14 in, 2240×1400): lenovo.com returned 403; PSREF Product and Detail pages rendered only their titles; the PSREF spec PDF is compressed and WebFetch could not read it.",
+  "Arzopa Z3FC size, resolution and today's price for ppi and $/MP: arzopa.com returned 429 to both storecheck and direct WebFetch three times, and r.jina.ai returned 500.",
+  "Mobile Pixels Duex Float 2 Pro and Fold 16 QHD specs, which would give 2560×1600 on 16 in ≈ 189 ppi: mobilepixels.us returned 429. Our records carry the inputs, but I did not open the source pages today.",
+  "Dell Pro 14 Plus P1425 resolution and price: the dell.com URL I tried served an accessories hub with no product data.",
+  "Today's prices for the HP 514pn, M14t Gen2, MQ16FC and P1425, needed for a cost-per-megapixel figure: amzcheck returned titles but price null for B0GS7QLWJC, B0D58LQ7X4, B0G31WC68M and B0F32VXMW9; Amazon via r.jina.ai returned 500; the HP US shop page timed out; B&H returned 403. Amazon prices were skipped as the rules allow.",
+  "HP 514pn weight (for size and bag weight) from an HP page: the sa-en product page lists none, and the HP datasheet PDF on Etilize could not be read."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 32,
+  "cost_usd_list": 1.9607098
+ }
 }

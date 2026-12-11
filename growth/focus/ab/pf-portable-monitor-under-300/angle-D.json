@@ -1,5 +1,83 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "D",
+ "gap": "No result ChatGPT got states how many watts each pick draws from the laptop on one cable (ASUS MQ16FC 4.7 W; HP 514pn 7 W operating, 13 W maximum), nor ASUS's own description of what happens when the laptop's USB-C port can't supply that: the screen keeps restarting or blinking at high brightness, and brightness has to be capped.",
+ "standout": 1,
+ "standout_why": "Both ChatGPT answers already tell shoppers to check for DisplayPort Alt Mode or Thunderbolt and say 'most portable monitors draw power from your laptop'. The DP Alt Mode part of this angle is therefore already covered. The new part is the power figures and ASUS's weak-port symptom and fix. I could not read the bodies of the cited Tom's Hardware reviews (Z3FC, 514pn: only menus rendered). RTINGS returned no article text directly, and the proxy returned HTTP 500 on every URL. So I cannot confirm those pages lack the power figures. I also could not source how much power a laptop's USB-C port supplies, which is needed to show that any pick fails on one cable. That is why this scores 1 and not 2.",
+ "decides": "This confirms the pick rather than changing it. The MQ16FC lists the lowest draw I could source (4.7 W), so it is the safest single-cable choice for a laptop with a weak USB-C port. The HP 514pn's 13 W maximum (with USB downstream loads, per HP's datasheet footnote as reported by search) is the one most likely to hit ASUS's 'restarts at high brightness' failure on a weak port. Both have a second USB-C port that passes up to 65 W, so plugging in the charger fixes it. The page should add one line under the existing DP Alt Mode advice: if the screen blinks or restarts, plug in the charger or lower brightness.",
+ "candidates": [
+  "HP Series 5 Pro 514pn",
+  "Lenovo ThinkVision M14t Gen 2",
+  "ASUS ZenScreen OLED MQ16FC",
+  "Arzopa Z3FC",
+  "Mobile Pixels Duex Float 2 Pro"
+ ],
+ "findings": [
+  {
+   "product": "ASUS ZenScreen OLED MQ16FC",
+   "label": "Power consumption",
+   "value": "4.7 W (power saving <0.5 W, off <0.3 W)",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-oled-mq16fc/techspec/",
+   "source_title": "ZenScreen OLED MQ16FC Tech Specs | ASUS USA",
+   "read": "2026-12-11",
+   "note": "Maker's figure. The page gives no condition (brightness or load) for it and no note about brightness limits when powered by the laptop."
+  },
+  {
+   "product": "ASUS ZenScreen OLED MQ16FC",
+   "label": "Inputs and power pass-through",
+   "value": "2× USB-C (DP Alt Mode), 1× Mini HDMI; pass-through max. 65 W",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-oled-mq16fc/techspec/",
+   "source_title": "ZenScreen OLED MQ16FC Tech Specs | ASUS USA",
+   "read": "2026-12-11",
+   "note": "With the second USB-C port, a charger can power both the screen and the laptop, so the screen no longer depends on the laptop port's power."
+  },
+  {
+   "product": "HP Series 5 Pro 514pn",
+   "label": "Power consumption",
+   "value": "7 W operating, 13 W maximum",
+   "source": "https://www.pcnation.com/hp-b88jwaa-aba-pna105hyd?view=specs",
+   "source_title": "HP B88JWAA#ABA Series 5 Pro 514pn specs | PCNation",
+   "read": "2026-12-11",
+   "note": "Retailer spec listing (HP part B88JWAA#ABA), not HP's own page. A search summary says HP's datasheet footnote defines maximum as full brightness and contrast with full load on the USB downstream ports, and typical as factory brightness with 25% load. I did not open that datasheet (content.etilize.com PDF), so the footnote is not quoted here."
+  },
+  {
+   "product": "HP Series 5 Pro 514pn",
+   "label": "Connection and power delivery",
+   "value": "Connects to the notebook 'via a single USB-C cable delivering up to 65W* of power'; 75 Hz",
+   "source": "https://www.hp.com/sa-en/products/monitors/product-details/2102965436",
+   "source_title": "HP Series 5 Pro 14 inch WQXGA Portable Monitor - 514pn (B88JWAA) | HP Saudi Arabia",
+   "read": "2026-12-11",
+   "note": "HP's Saudi page (memory: the US store product page timed out). The footnote behind the asterisk was not on the page. HP does not say DP Alt Mode on this page."
+  },
+  {
+   "product": "general (ASUS ZenScreen)",
+   "label": "What happens when the laptop's USB-C port is too weak",
+   "value": "Power LED keeps blinking or the ASUS logo repeats. ASUS's fix: hold a button while plugging in the cable to enter safe mode, raise brightness on a white screen until the monitor restarts, then set brightness to the last stable value.",
+   "source": "https://www.manualslib.com/manual/3176613/Asus-Mb16qhg.html?page=26",
+   "source_title": "Asus MB16QHG User Manual, page 26 | ManualsLib",
+   "read": "2026-12-11",
+   "note": "ASUS's own manual text (MB16QHG), hosted on ManualsLib. The cause it gives: 'Insufficient power supply from source USB Type-C devices.' It says white draws more power, so it is the worst case for the test. This is for a sibling ZenScreen, not the MQ16FC itself."
+  },
+  {
+   "product": "general (ASUS)",
+   "label": "USB-C video: DP Alt Mode vs DisplayLink",
+   "value": "DP Alt Mode: no driver, video only over the cable. A USB 3.0 port without DP Alt Mode needs a DisplayLink driver. ASUS: 'It is recommended that the portable monitor be connected to the power source.'",
+   "source": "https://www.asus.com/us/support/faq/1048768/",
+   "source_title": "[LCD Monitor] How do I identify if my USB-C supports display on portable Monitor? | ASUS US",
+   "read": "2026-12-11",
+   "note": "Maker FAQ. It does not mention Thunderbolt and gives no watt figures."
+  }
+ ],
+ "unsourced": [
+  "Lenovo ThinkVision M14t Gen 2 power consumption and its footnote about power output dropping with downstream USB devices or higher brightness. A search summary quoted a PSREF figure of 8 W typical / 9.5 W maximum, but lenovo.com returned 403, the guessed PSREF Gen 2 spec URL was 404, and the Lenovo and Etilize datasheet PDFs are compressed and unreadable with WebFetch (pdftotext needs approval).",
+  "Arzopa Z3FC power draw, whether it needs the charger for full brightness or 180 Hz, and which input gives 180 Hz: arzopa.com returned 429 directly and through storecheck, r.jina.ai returned HTTP 500, and Tom's Hardware's Z3FC review rendered menus only.",
+  "How much power a laptop's USB-C port supplies to a monitor (the USB Type-C 5 V levels: default, 1.5 A, 3 A), in a laptop maker's or Microsoft's words: Dell KB 000224141 is behind a sign-in wall and the Microsoft Learn URL I tried was 404. Only chip-vendor and Wikipedia pages showed up in search.",
+  "HP's own footnote text for the 514pn's 13 W maximum and its 65 W claim: the Etilize datasheet was not opened, and SHI returned 403.",
+  "Whether RTINGS, PCWorld or Wired mention per-model power draw: no article text could be read from them today."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 34,
+  "cost_usd_list": 2.2515883
+ }
 }
