@@ -11683,6 +11683,23 @@ PRODUCTS = [
  "fit": "It suits RV, van, boat and off-grid solar owners who want 2.5 kWh and a 2,500 W-class inverter from one 12 V battery that will charge somewhere above freezing. Buyers who charge in unheated bays below 32°F should look at the Vatrer 12V 300Ah Self-Heating (200 A BMS). Buyers who need a Group 31 footprint, a phone app or a low-temperature charge cutoff should look at the Redodo 12V 200Ah Ultra Mini Group 31 Bluetooth. If the goal is the most amp-hours per dollar, WattCycle's 12V 314Ah Mini Standard was $399.99 on its own store on 2026-12-11. That is $50 less for 314 Ah, also with a 200 A BMS, but it weighs 59.52 lb and is not a store we link.",
  "caveats": ["Do not charge it below 32°F. Redodo's charge range starts at 32°F, and the page lists no heater and no low-temperature charge cutoff.", 'No Bluetooth, and Redodo says its Bluetooth module will not pair with it. Watching state of charge needs a separate shunt monitor.', 'It is not a starter or golf-cart battery. Redodo also rules out water pumps, electric jacks, elevator lifts, pool vacuums and mowers.', 'At 20.95 × 8.15 × 8.5 in and 45.59 lb it is a long case, not a Group 31 drop-in.', "Redodo's page lists no charger and no box contents for the 1 Pack, so plan on a 14.4 V LiFePO4 charger (40 A recommended).", "Cycle-life figures are Redodo's own: 4,000+ at 100% depth of discharge, and the 15,000 figure assumes 60% depth of discharge.", 'Warranty and returns (Redodo policy V4.0, read 2026-12-11): 5 years. Returns within 30 days, and on non-defect returns the shipping cost is taken out of the refund.', "Redodo's page showed 15 left in stock and free shipping with delivery Dec 13–17 on 2026-12-11."]},
 
+{"slug": 'lf-bros-5kw-diesel-heater-n2-amazon',
+ "brand": 'LF Bros',
+ "program": 'amazon:us',
+ "asin": 'B0CBTN3HC1',
+ "category": 'diesel-heater',
+ "name": 'LF Bros 5KW Diesel Heater N2, 12V/24V/110V all-in-one, 5 L tank, 110 V transformer included',
+ "model": 'N2',
+ "url": 'https://www.amazon.com/dp/B0CBTN3HC1',
+ "price": None,
+ "verified": '2026-12-11',
+ "specs": [('Rated heat', '5 kW; 4,770–17,000 BTU (listing comparison table)'), ('Fuel use', '0.18–0.53 L/h (listing)'), ('Fuel tank', '5 L, built in'), ('Power', '12 V / 24 V DC; 110 V transformer included in the kit; 15 A at 12 V (listing)'), ('Altitude', '5,000 ft (listing comparison table; the N2 Pro, N3 and N2-T are rated 17,000 ft)'), ('Thermostat', 'None, and no timer (listing comparison table)'), ('Measured', 'Full 5 L tank lasted 9 h 16 min on high; 116 W warm-up peak, 54 W high, 13.6 W low (Zelpio shop test, 2026-10-02)')],
+ "warranty": '1 year (Amazon listing, item details)',
+ "returns": 'Non-returnable on Amazon (hazardous-materials shipping). Damaged or defective units can be refunded or replaced through Your Orders with photos.',
+ "summary": "A 5 kW all-in-one diesel air heater that plugs into a 110 V wall socket through the transformer in its kit. Its stated 0.53 L/h top burn works out to about 4.5 kW of heat, and Zelpio's tank-runtime test matches that burn.",
+ "fit": 'The most heat from a wall socket in a garage below 5,000 ft, where you are happy to set the heat level yourself.',
+ "caveats": ["No thermostat and no timer, per the listing's own comparison table", 'Rated to 5,000 ft only', 'Amp rating of the included 110 V transformer is not printed on the listing', 'Non-returnable on Amazon', 'The exhaust must be vented outdoors; fit a CO alarm']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

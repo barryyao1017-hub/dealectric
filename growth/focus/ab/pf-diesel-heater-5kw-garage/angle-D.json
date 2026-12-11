@@ -1,0 +1,101 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that a wall-plugged 12 V diesel heater's AC adapter must supply at least 15 A, because Hcalory says the glow plug draws up to 12 A for 3–5 minutes at start-up, or that the power must never be cut to shut it down, because the fan needs 3–5 minutes to cool the heater.",
+ "standout": 2,
+ "standout_why": "Pages compared: hometosight.com 'best diesel heater for shop' (cited), VEVOR's 5 kW $89.99 page (cited), wearesalt.org (cited, returned 403 so I could not read it), and the Wayfair Hcalory HAOO1003 page (cited; the proxy returned only a tracking pixel). Hometosight only says which units come with an adapter. It gives no glow-plug draw and no adapter amp rating, and it does not cover power cuts. The VEVOR page covers part of it: a Q&A answer on that page says its own 12 V unit needs a '110 volts to 12 volts 20 amps' converter, and none is in the box. No page we could read ties the adapter rating to the glow plug's start-up current or warns about losing power during the cool-down, which matters for a garage that runs on wall power only. ChatGPT's answer did say 'never unplug it while running', but none of the pages it got gives the reason or the figures.",
+ "decides": "It confirms the map's #1. The Hcalory TB MAX2 can plug into the wall: the maker lists 110–120 V AC support for the US and an adapter in the box. TB2 and TC2S also ship with an adapter. The BougeRV 5 kW 110V/12V has a weaker claim. Its title says 110V, but its spec table says 12 V, 150 W at start and 12 A while igniting, and the page lists no AC adapter or package contents. Don't call it 'plug straight into the wall' until the box contents are confirmed. The split units (HBU-3, UNIT 2) are 12 V only. Hcalory's wall adapter for split heaters lists 240 V input and is out of stock, so they don't fit 'plug into the wall' in the US and should be named as left out. ChatGPT's budget VEVOR 5 kW at $89.99 needs a separate 20 A converter, per a Q&A answer on VEVOR's own page.",
+ "candidates": [
+  "Hcalory TB MAX2",
+  "BougeRV 5kW Portable Diesel Heater 110V/12V",
+  "Hcalory TB2",
+  "Hcalory TC2S",
+  "Hcalory HBH-3S",
+  "VEVOR 5KW Diesel Air Heater All in One 12V"
+ ],
+ "findings": [
+  {
+   "product": "Hcalory TB MAX2",
+   "label": "Minimum power source current for start-up",
+   "value": "at least 15 A; glow plug draws up to 12 A for 3–5 min",
+   "source": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+   "source_title": "TB MAX2 Diesel Heater, 7.9L App Carbon Clean 65H Runtime | Hcalory",
+   "read": "2026-12-11",
+   "note": "Maker's wording, read through r.jina.ai: 'The power source must output at least 15A, as the glow plug draws up to 12A during the 3-5 minute startup sequence.' At 12 V that is about 144 W while starting (12 A × 12 V, my arithmetic)."
+  },
+  {
+   "product": "Hcalory TB MAX2",
+   "label": "Wall power support and adapter in the box",
+   "value": "US version: 12/24 V DC and 110–120 V AC; 'Adapter *1' in the package list",
+   "source": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+   "source_title": "TB MAX2 Diesel Heater, 7.9L App Carbon Clean 65H Runtime | Hcalory",
+   "read": "2026-12-11",
+   "note": "'Support(US): 12V/24V DC & 110V-120V AC'; 'Requires a 12V or 24V DC power supply (or an AC/DC power adapter for home use).' Stock flags disagree: storecheck search shows $289.99 and available, while the proxy page shows $299.99 with 'Out of stock' and 'Pre-order'. Read the price again before quoting it."
+  },
+  {
+   "product": "Hcalory TB MAX2",
+   "label": "Shutdown rule (what a power cut interrupts)",
+   "value": "never unplug to shut down; fan needs 3–5 min to cool the heater",
+   "source": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+   "source_title": "TB MAX2 Diesel Heater, 7.9L App Carbon Clean 65H Runtime | Hcalory",
+   "read": "2026-12-11",
+   "note": "'Never unplug the power directly to shut down.' 'The internal fan needs 3-5 minutes to cool down the machine and prevent heat damage.' On wall power only, a power outage cuts this cool-down, and the heater has no battery to keep the fan running."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater 110V/12V",
+   "label": "Electrical draw and power input as stated",
+   "value": "Working voltage 12 V; 150 W starting power; 5–6 A running (12 A when ignited); 10–60 W operating",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai at offset 100000. The FAQ says to 'ensure your power station's 12V DC port supports a 15A+ peak output'. The title and description say 'dual 110V/12V power options', but the page has no package list and no AC adapter or wall-outlet wording (offsets 0, 100000 and 130000 checked). Page price $199.99 'Limited Time Deal', regular $289.99."
+  },
+  {
+   "product": "Hcalory TB2",
+   "label": "AC adapter in the box",
+   "value": "'AC-DC power apply*1' in the package list; supports 12/24 V DC and 110/220 V AC",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2, 6L All In One bluetooth Control | Hcalory",
+   "read": "2026-12-11",
+   "note": "No current rating or glow-plug figure on this page. The proxy shows 'Out of stock / Pre-order' with the template text 'Will not ship until [19041994]', while storecheck search shows it available at $189.99."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "AC adapter in the box",
+   "value": "'Included AC/DC adapter lets you power the heater from standard household outlets'",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient | Hcalory",
+   "read": "2026-12-11",
+   "note": "From storecheck search text. $149.99 per the store's JSON. The page text still says 'Black Version: $129.99' (known trap)."
+  },
+  {
+   "product": "Hcalory split heaters (HBU-3, UNIT 2)",
+   "label": "Hcalory's wall adapter for split heaters",
+   "value": "Input 240 V 50–60 Hz; 13 V output; 10 A nominal, 20 A peak; out of stock",
+   "source": "https://www.hcalory.com/products/ac-to-dc-power-adapter-12v-24v-for-2-8kw-split-diesel-heaters",
+   "source_title": "AC to DC Power Adapter, 12V/24V for 2-8kW Split Diesel Heaters | Hcalory",
+   "read": "2026-12-11",
+   "note": "$39.99, 'Out of stock'. It offers a 'US Plug' variant, yet the spec line says 'Input Voltage: 240V, 50-60Hz'. As listed, the maker gives no 120 V wall path for its 12 V split units."
+  },
+  {
+   "product": "VEVOR 5KW Diesel Air Heater All in One 12V",
+   "label": "Wall power needs a separate converter",
+   "value": "Rated 12 V; Q&A answer: needs a 110 V to 12 V 20 A converter; none in the package list",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/diesel-air-heater-5kw-12v-lcd-display-all-in-one-for-truck-rvs-car-motorhomes-p_010633661202",
+   "source_title": "VEVOR 5KW Diesel Air Heater All in One 12V Diesel Parking Heater | VEVOR US",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. $89.99. A second Q&A answer on the page says '220V to 12V 20A converter', which contradicts the first. This is ChatGPT's 'budget' pick, and it is a rival page that already carries part of the gap."
+  }
+ ],
+ "unsourced": [
+  "Whether BougeRV's 5 kW 110V/12V box includes a 110 V AC adapter, and its amp rating. BougeRV's product page has no package list; the manuals.plus mirror (B0F93Z998L) returned 403 even through the proxy; Amazon B0HDSQ5FMS hit the 'Continue shopping' wall; Notebookcheck (Abhinav Fating, 2025-10-29) says only 'standard wall outlet' and covers the $279.99 earlier model.",
+  "Amp ratings of the AC adapters that come with the TB MAX2, TB2, TC2S and HBH-3S. The product pages name the adapter but give no rating, and I couldn't open the manuals.plus Hcalory manual (B0DN6CLLKN), which returned 403.",
+  "What any of these heaters does after a mains power cut mid-burn (restart behaviour or a fault code). No maker page or manual I could open describes it.",
+  "The We Are Salt garage guide (cited by ChatGPT) returned 403, so I couldn't check whether it gives adapter amp ratings."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 2.0252722000000003
+ }
+}
