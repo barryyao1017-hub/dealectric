@@ -11261,6 +11261,22 @@ PRODUCTS = [
  "fit": 'Travellers whose laptop came with a charger of 45 W or less, or who mainly charge phones and tablets.',
  "caveats": ['45 W is below what a laptop with a 65 W charger expects, so that laptop will charge more slowly.', 'TESSAN does not publish the per-port split when several ports are in use.', 'The same product page also sells PD 20W, PD 70W and PD 70W Ultra Thin versions, so pick the PD 45W option.', "TESSAN's warranty page says the warranty is void if the product is taken outside the country where it was bought."]},
 
+{"slug": 'tesmart-tks202-x4',
+ "brand": 'TESmart',
+ "program": 'awin:tesmart',
+ "category": 'kvm-switch',
+ "name": 'TESmart TKS202-X4 2×2 KVM for Apple Studio Displays, Up to 5K 120 Hz / Dual 6K 60 Hz, Thunderbolt 4 Compatible',
+ "model": 'TKS202-X4',
+ "url": 'https://www.tesmart.com/products/tks202-x4',
+ "price": 799.0,
+ "verified": '2026-12-08',
+ "specs": [('Computers / monitors', '2 computers, 2 displays (both displays on one computer, or one computer on each display)'), ('Computer connections', '2 × 40 Gb/s host ports with display output, USB sharing, Gigabit Ethernet and charging'), ('Display connections', '2 × 40 Gb/s display outputs for Apple Studio Display and other supported Thunderbolt displays'), ('Video', 'Up to 5K at 120 Hz, or two 6K screens at 60 Hz'), ('Thunderbolt', 'Thunderbolt 4 compatible, dual Intel JHL8440 controllers; Intel certification in progress'), ('Charging', 'Up to 60 W to each compatible computer'), ('USB sharing', 'Up to 10 Gb/s (front) or 5 Gb/s (rear), depending on the port'), ('Audio / network', 'L/R audio out, 3.5 mm mic in, Gigabit Ethernet'), ('Switching', 'Front-panel controls, IR remote, keyboard hotkeys, mouse-wheel switching'), ('In the box', 'KVM, 2 × 40 Gb/s USB-C cables, DC 20 V power adapter, IR remote, user manual')],
+ "warranty": '1-year warranty from TESmart. Registering the product adds up to four more years, for 5 years in total.',
+ "returns": '30-day returns on tesmart.com; free US shipping (3 to 5 business days).',
+ "summary": 'A 2×2 Thunderbolt KVM for two Apple Studio Displays: two 40 Gb/s display outputs (up to 5K 120 Hz or two 6K 60 Hz screens), and 60 W charging to each of two computers.',
+ "fit": 'A desk with two Thunderbolt Macs (or Thunderbolt 4/USB4 PCs) sharing one or two Apple Studio Displays or other Thunderbolt monitors.',
+ "caveats": ['TESmart says the switch is not yet Intel-certified for Thunderbolt and that certification is in progress.', "The display outputs are Thunderbolt. HDMI or DisplayPort monitors need USB-C adapters, and TESmart says stability 'can vary depending on the adapter, display and source computer'.", 'Hotkeys need a wired USB keyboard in the dedicated port. Mouse-wheel switching has to be turned on first.', 'TESmart lists compatible Apple M-series Pro, Max, Ultra and M4 hosts, and asks you to check that your computer supports two external displays before you buy.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
