@@ -1,0 +1,107 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got sets the three under-$50 routers' power needs side by side: TP-Link's own page says the Roam 6 AX1500 (TL-WR1502X) needs its 12 V/1.5 A adapter or a 9 V/12 V PD/QC power bank. The Opal takes plain 5 V/3 A USB-C (under 6 W) and the Mango takes 5 V/2 A micro-USB. So 'USB-C power: Yes / Yes' in ChatGPT's table hides that a basic 5 V power bank or laptop port will run the Opal but not the TP-Link.",
+ "standout": 1,
+ "standout_why": "wifi.deals (cited) and handgetestet (cited) both give the TP-Link's 12 V adapter / 9-12 V PD/QC requirement, and handgetestet says a simple 5 V power bank is not enough. But neither covers the Opal or the Mango, so neither sets the TP-Link against a 5 V router. techfuelhq (cited) gets it wrong: it lists the TL-WR1502X as 'USB-C (5V/3A)'. routerprices (cited) says a phone charger or power bank works. The cited Amazon listing contradicts itself: one bullet says 5V/3A and its comparison table says 9V/12V. ChatGPT's answer marked both routers 'USB-C power: Yes'. The other normalised figures are already on cited pages: VPN speed is published only by GL.iNet (Opal 65 Mbps WireGuard, lab client mode). Ports are 1 WAN + 2 LAN on the Opal against 1 WAN + 1 LAN on the TP-Link. Only the TP-Link's 5 GHz band is Wi-Fi 6; its 2.4 GHz band is 802.11n, the same 300 Mbps as the Opal's.",
+ "decides": "This settles the near-tie for the Opal, for travellers who power the router from a laptop USB-C port, a plain 5 V power bank or a phone charger. The TP-Link keeps the speed segment, but only on 5 GHz with Wi-Fi 6 devices, and only on its own adapter or a PD/QC bank. The price gap has gone today: Amazon has the TL-WR1502X new at $39.98 against the Opal's $39.99 at GL.iNet, so the TP-Link's $10 price lead from the map no longer holds. Neither has a measured VPN figure, so the Opal's 65 Mbps WireGuard must be labelled as GL.iNet's lab figure. The Mango is the 5 V/2 A micro-USB pick, but it has 2.4 GHz only and 10/100 ports.",
+ "candidates": [
+  "GL.iNet Opal (GL-SFT1200)",
+  "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+  "GL.iNet Mango (GL-MT300N-V2)"
+ ],
+ "findings": [
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Power input (maker)",
+   "value": "12 V/1.5 A external DC adapter; Type-C port works with 9 V/12 V PD/QC power banks; no built-in battery",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam 6 AX1500 Wi-Fi 6 | TL-WR1502X",
+   "read": "2026-12-11",
+   "note": "Footnote: 'The power bank needs to support the PD/QC protocol'; 'It is recommended to use the supplied power adapter'; other adapters risk 'damaging the device'. The US page lists no 5 V input. The V2 page (tp-link.com/products/details/?model=TL-WR1502X_V2, Japanese, read 2026-12-11) gives the same 12V/1.5A and PD/QC requirement."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Wi-Fi rates per band (maker, physical rates)",
+   "value": "5 GHz 1,201 Mbps (802.11ax) + 2.4 GHz 300 Mbps (802.11n)",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam 6 AX1500 Wi-Fi 6 | TL-WR1502X",
+   "read": "2026-12-11",
+   "note": "TP-Link footnote: rates are 'physical rates derived from IEEE Standard 802.11'; Wi-Fi 6 needs Wi-Fi 6 clients. Only the 5 GHz band is Wi-Fi 6; the 2.4 GHz band is 802.11n, the same 300 Mbps as the Opal's."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Ethernet ports (maker)",
+   "value": "1× gigabit WAN + 1× gigabit LAN",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam 6 AX1500 Wi-Fi 6 | TL-WR1502X",
+   "read": "2026-12-11",
+   "note": "Lists WireGuard, OpenVPN, PPTP and L2TP as client and server, but gives no VPN throughput figure."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Amazon price and power wording",
+   "value": "$39.98 new (list $59.99), In Stock, free delivery Thursday, December 17",
+   "source": "https://www.amazon.com/dp/B0D41G5N95",
+   "source_title": "TP-Link Roam 6 AX1500 Portable Wi-Fi 6 Travel Router (TL-WR1502X)",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. Used Like New $33.72 (Amazon Resale). The listing contradicts itself on power: one bullet says 'any 5V/3A PD power source', while its comparison table says '9V/12V PD/QC power bank or the included AC adapter' and its legal note says 9V/12V PD/QC. Our record's ASIN B0HL23C6JW opened only an Amazon checkpoint page, and amzcheck returned no price for either ASIN."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Power input and draw (maker)",
+   "value": "USB Type-C 5 V/3 A; under 6 W",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200/",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai (direct fetch returned 429). 118 × 85 × 30 mm, 145 g. Price $39.99, Add to cart, no sold-out notice."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "VPN throughput (GL.iNet lab, client mode)",
+   "value": "WireGuard 65 Mbps max; OpenVPN 12 Mbps max",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200/",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Footnotes: 'Tests conducted on a local network'; 'speeds will be slower when running the device as a server. Results above are in client mode.' Maker figure, not measured by a reviewer."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Wi-Fi and ports (maker)",
+   "value": "300 Mbps (2.4 GHz) + 867 Mbps (5 GHz); 1× WAN + 2× LAN, 10/100/1000 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200/",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router — GL.iNet",
+   "read": "2026-12-11",
+   "note": "ChatGPT's 'three gigabit ports' counts the WAN port: that makes 2 LAN against the TP-Link's 1 LAN."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "Power, Wi-Fi, ports, VPN (maker)",
+   "value": "Micro-USB 5 V/2 A, under 2.75 W; 2.4 GHz only, 300 Mbps 802.11n; 1× WAN + 1× LAN at 10/100 Mbps; WireGuard 45 Mbps / OpenVPN 11 Mbps (client mode)",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt300n-v2/",
+   "source_title": "Mango (GL-MT300N-V2) — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. Price $29.99, US warehouse, Add to cart. The VPN figures have the same lab footnotes as the Opal's. The page gives two weights: 40 g in the spec table and 39 g elsewhere."
+  },
+  {
+   "product": "general",
+   "label": "Cited rival that gets TL-WR1502X power wrong",
+   "value": "Lists TL-WR1502X as 'USB-C (5V/3A)'; VPN 'Unpublished'; $49.99 (Dec 9 direct)",
+   "source": "https://techfuelhq.com/networking/best-travel-router-wireguard-tailscale-2026/",
+   "source_title": "Best Travel Router 2026: GL.iNet WireGuard & Tailscale Picks",
+   "read": "2026-12-11",
+   "note": "This conflicts with TP-Link's own page (12 V/1.5 A; 9/12 V PD/QC). wifi.deals/devices/tp-link-tl-wr1502x (read 2026-12-11) and handgetestet.de/en/travel-router-guide/ (updated 2026-12-05, read 2026-12-11) get it right but don't cover the Opal."
+  }
+ ],
+ "unsourced": [
+  "Measured VPN throughput for the TL-WR1502X, Opal or Mango from a named reviewer: TechRadar's review (Collin Probst, 2024-12-30) has no throughput numbers, and the search found only one anonymous TP-Link community post (about 33 Mbps with NordVPN WireGuard). That is not a named reviewer, so it was left out.",
+  "TL-WR1502X power draw in watts: TP-Link gives only the 12 V/1.5 A adapter rating, not consumption.",
+  "TL-WR1502X price on TP-Link's US store: the product page shows no price.",
+  "TL-WR1502X price on our record's ASIN B0HL23C6JW: the proxy returned an Amazon checkpoint page and amzcheck returned price null."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.7253139000000002
+ }
+}

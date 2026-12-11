@@ -1,0 +1,154 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that GL.iNet's own docs list both of its travel routers under $50, the Opal (GL-SFT1200) and the Mango (GL-MT300N-V2), as unsupported for AdGuard Home, or that they need security firmware 4.8.5 (Opal) and 4.3.31 (Mango) after the GoodCloud incident. The cheapest GL.iNet travel router these docs list as supporting both AdGuard Home and Tailscale is the Slate Plus (GL-A1300), which is over the $50 line.",
+ "standout": 2,
+ "standout_why": "I read the cited rivals I could open. techfuelhq.com already says the Opal is 'Unsupported (RAM/flash cap)' for Tailscale, so that part is covered. It does not mention AdGuard Home, the Mango or any security firmware, and it wrongly gives the TL-WR1502X as 'USB-C (5V/3A)'. wifi.deals and handgetestet.de both already state that the TL-WR1502X needs 9 V/12 V PD/QC power ('a simple 5-volt power bank is therefore not enough'), so that power fact is not new. Neither of those pages mentions Tailscale, AdGuard Home or the GL.iNet firmware notice. GL.iNet's Opal page says nothing about AdGuard Home, Tailscale or a firmware version. TechRadar returned 403 through the proxy and Newegg was not opened, so I could not check what they say.",
+ "decides": "This confirms the near-tie rather than flipping it. ChatGPT picked the Opal for 'VPNs and advanced networking' and 'more control', but GL.iNet itself excludes both of its sub-$50 routers from AdGuard Home and Tailscale. Under $50, the Opal's real edge is limited to its published WireGuard 65 Mbps figure, its third gigabit port and 5 V/3 A USB-C power. The TP-Link needs a 9 V/12 V PD/QC source; rivals already say this. The page should name the Slate Plus (GL-A1300, over the line) as the cheapest GL.iNet with both features, and should state each GL.iNet row's minimum security firmware: Opal 4.8.5, Mango 4.3.31. It is a fair choice to leave the Mango as a third row only for the lowest price: it is 2.4 GHz only with 10/100 ports, and it lacks both AdGuard Home and Tailscale.",
+ "candidates": [
+  "GL.iNet Opal (GL-SFT1200)",
+  "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+  "GL.iNet Mango (GL-MT300N-V2)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "AdGuard Home support",
+   "value": "Not supported (listed under 'Unsupported Models' as 'GL-SFT1200 (Opal)')",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/adguardhome/",
+   "source_title": "AdGuard Home - GL.iNet Router Docs 4.x",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai proxy. The page gives no reason for the exclusion. The same Unsupported list includes GL-MT300N-V2 (Mango) and GL-MG1300 (Mango 2). The Supported list includes GL-A1300 (Slate Plus) and GL-MT3000 (Beryl AX)."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "AdGuard Home support",
+   "value": "Not supported (listed as 'GL-MT300N-V2 (Mango)' under Unsupported Models)",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/adguardhome/",
+   "source_title": "AdGuard Home - GL.iNet Router Docs 4.x",
+   "read": "2026-12-11",
+   "note": "Read through the r.jina.ai proxy."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Tailscale support",
+   "value": "Not supported (listed as 'GL-SFT1200 (Opal)' under Unsupported Models)",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4.x",
+   "read": "2026-12-11",
+   "note": "The docs say the feature is 'available since firmware v4.2' and that 'Some models, although running firmware v4.2 or higher, do not support Tailscale due to insufficient memory.' The rival techfuelhq.com already states this for the Opal."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "Tailscale support",
+   "value": "Not supported (listed as 'GL-MT300N-V2 (Mango)' under Unsupported Models)",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4.x",
+   "read": "2026-12-11",
+   "note": "The Supported list on the same page includes GL-A1300 (Slate Plus)."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "AdGuard Home and Tailscale",
+   "value": "Both supported (listed under Supported Models on both docs pages)",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/adguardhome/",
+   "source_title": "AdGuard Home - GL.iNet Router Docs 4.x",
+   "read": "2026-12-11",
+   "note": "Tailscale support is from https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/, read the same day. This is the router left out for being just over the line. Its price is in our record (slug gl-inet-slate-plus-gl-a1300); I did not re-read the price for this angle."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Minimum security firmware (GoodCloud notice)",
+   "value": "4.8.5",
+   "source": "https://www.gl-inet.com/blogs/blog/glinet-security-notice-2026-11-20",
+   "source_title": "GL.iNet Security Notice 2026-11-20",
+   "read": "2026-12-11",
+   "note": "Read through the proxy. The notice was issued 2026-11-20 and last updated 2026-11-26 (UTC). It says 'The table is an update list, not a determination of which individual devices were affected' and 'Devices that never connected to GoodCloud were not exposed through this incident's attack path.'"
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Current stable firmware",
+   "value": "4.8.5, released 2026-11-25 (previous: 4.8.4 on 2026-11-23, 4.8.3 on 2026-07-03, 4.3.25 on 2025-03-07)",
+   "source": "https://dl.gl-inet.com/router/sft1200/stable",
+   "source_title": "GL.iNet Download Center - SFT1200 stable",
+   "read": "2026-12-11",
+   "note": "Read through the proxy. The release-note text was not included in the page content."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "Minimum security firmware (GoodCloud notice)",
+   "value": "4.3.31",
+   "source": "https://www.gl-inet.com/blogs/blog/glinet-security-notice-2026-11-20",
+   "source_title": "GL.iNet Security Notice 2026-11-20",
+   "read": "2026-12-11",
+   "note": "dl.gl-inet.com/router/mt300n-v2/stable lists 4.3.31 as released 2026-11-24 and shows no end-of-life notice."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "Minimum security firmware (GoodCloud notice)",
+   "value": "4.5.24",
+   "source": "https://www.gl-inet.com/blogs/blog/glinet-security-notice-2026-11-20",
+   "source_title": "GL.iNet Security Notice 2026-11-20",
+   "read": "2026-12-11",
+   "note": "The notice gives this version in the same row as GL-X300B."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Power input",
+   "value": "USB-C 5 V/3 A, under 6 W",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200/",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router — GL.iNet",
+   "read": "2026-12-11",
+   "note": "The direct fetch returned 429, so this was read through r.jina.ai. The same read gave: price $39.99 (US warehouse, US plug); 128 MB DDR3 RAM and 128 MB SPI NAND flash; 1 WAN + 2 LAN gigabit ports; 1 USB 2.0 port; WireGuard max 65 Mbps and OpenVPN max 12 Mbps in client mode on a local network (server mode is slower); 145 g."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "Power input and limits",
+   "value": "Micro-USB 5 V/2 A (adapter sold separately; a laptop or power bank also works), under 2.75 W. 2.4 GHz only (300 Mbps), WAN and LAN both 10/100 Mbps, 16 MB NOR flash, WireGuard max 45 Mbps / OpenVPN max 11 Mbps (maker figures, client mode)",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt300n-v2/",
+   "source_title": "Mango (GL-MT300N-V2) — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Read through the proxy. Price $29.99, US warehouse option. The page showed an add-to-cart button and no sold-out text."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Power input",
+   "value": "Bundled 12 V/1.5 A adapter. The USB-C port takes 9 V/12 V PD/QC power banks and chargers. The page never mentions 5 V.",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam™ 6 AX1500 Wi-Fi 6 | TL-WR1502X | TP-Link",
+   "read": "2026-12-11",
+   "note": "Footnotes, verbatim: 'The power bank needs to support the PD/QC protocol.' 'It is recommended to use the supplied power adapter. If you use other power adapters, there is a risk of damaging the device.' wifi.deals and handgetestet.de already state the 9/12 V requirement."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Hardware versions and current US firmware",
+   "value": "Hardware versions V1, V1.60 and V2.60. The US firmware is 'TL-WR1502X(US)_V2.6' 1.3.2 Build 20261116, published 2026-11-20 ('Enhanced device security and stability')",
+   "source": "https://www.tp-link.com/us/support/download/tl-wr1502x/",
+   "source_title": "Download for TL-WR1502X | TP-Link",
+   "read": "2026-12-11",
+   "note": "Read through the proxy. The page says 'Model and hardware version availability varies by region.' The notes for 1.3.0 and 1.2.0 say 'This firmware can not be degraded to the previous version.' The 1.2.0 notes (2026-07-14) say it added the hotspot auto-reconnect switch and optimized VPN, USB tethering and dial-up performance."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "USB port modes",
+   "value": "One USB 2.0 port: file sharing, USB tethering mode and 3G/4G USB modem mode. No phone or modem compatibility list is published.",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam™ 6 AX1500 Wi-Fi 6 | TL-WR1502X | TP-Link",
+   "read": "2026-12-11",
+   "note": "The page also notes: 'Use of 802.11ax (Wi-Fi 6) and its features require clients to also support corresponding features.'"
+  }
+ ],
+ "unsourced": [
+  "The Amazon price, stock line and listed power spec for the TL-WR1502X (ASIN B0HL23C6JW): amzcheck found the listing but returned no price, and the r.jina.ai proxy hit Amazon's 'Continue shopping' checkpoint on both the bare /dp/ URL and the slugged URL.",
+  "Whether any TL-WR1502X hardware version (V1, V1.60, V2.60) runs from 5 V. The research notes say Amazon listings disagree, but TP-Link's US page, its datasheet (document 114059) and a search turned up no 5 V figure from TP-Link.",
+  "Which TL-WR1502X hardware version Amazon US ships. The support page only implies V2.60 through its '(US)_V2.6' firmware label.",
+  "A published list of phones or 3G/4G modems supported for USB tethering on the Opal, Mango or TL-WR1502X: none of the three makers' pages gives one.",
+  "The release-note text for Opal 4.8.5 and Mango 4.3.31: the download pages show only versions and dates.",
+  "What TechRadar's TL-WR1502X review says about power or compatibility: it returned 403 through the proxy. Newegg was not opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 1.9487368999999997
+ }
+}
