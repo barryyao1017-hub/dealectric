@@ -1,0 +1,100 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Switch 2 draws its charge-while-playing power at the 15 V USB PD step: Techtest measured a peak of about 25 W at 15 V while playing, and saw the console fall back to 12 V or 9 V on a 20 W charger and charge more slowly. ChargerLAB measured currents of only about 2 A at every step, so a bank without 15 V tops out near 18 W (9 V) or 24 W (12 V). That is below the play peak whatever wattage is printed on the bank.",
+ "standout": 1,
+ "standout_why": "Compared against the three cited rival pages (mobile-battery.net, dekoelectronics.com, switch2.jp), Anker's buying guide at app.anker.com (cited in chat 1), and ChargerLAB's Switch 2 test (cited in chat 2). Anker already says 'Look for a 15V output profile' and '15V/3A provides up to 45W', but gives no measurement showing why. Deko repeats Techtest's 25 W peak but names no voltage step. ChargerLAB lists the 9/12/15 V steps and currents of about 2 A but does not say the console was playing. None of them ties the 25 W play peak to the 15 V step or does the 2 A arithmetic. None mentions Nintendo's 'Stop battery charging at approximately 90%' setting, which stops the battery rising during play-and-charge. Partly covered already, so 1.",
+ "decides": "This confirms the 30 W line and sharpens it. A row qualifies only if its maker or a named reviewer lists 15 V at about 2 A or more (15 V/2 A = 30 W) on the port or cable that feeds the console, not just a 30 W or 45 W total. The INIU Carry 20K meets it (Techtest: 15V/3A on both the cable and the port). Anker's 45 W Nano 10K, at 15V⎓3A in our record, would also qualify, but I could not re-read that profile today. The Baseus EnerFill FC11 20K's maker page publishes no voltage steps, so its fitness for this question rests on the 45 W label alone until a profile is sourced. Techtest saw the INIU throttle from about 40 W to 17 W, then settle near 27 W under a laptop load. 27 W is still just above the Switch 2's measured 25 W peak, so the throttling only matters if it falls back to 17 W while playing.",
+ "candidates": [
+  "INIU Carry 20K 45W (P51L-E2)",
+  "Baseus EnerFill FC11 20,000 mAh 45W",
+  "Anker Nano Power Bank 10K 45W (A1638)",
+  "UGREEN Nexode Power Bank 20,000 mAh 130W"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Switch 2 voltage step and peak draw while playing handheld",
+   "value": "about 25 W peak at the 15 V step (Pokémon, battery near 50%); about 11 W once full; 11-12 W charging in standby",
+   "source": "https://techtest.org/wie-schnell-laedt-die-nintendo-switch-2-welcher-ladestandard-wird-genutzt-und-was-gibt-es-zu-beachten/",
+   "source_title": "Wie schnell lädt die Nintendo Switch 2? Welcher Ladestandard wird genutzt und was gibt es zu beachten? (techtest.org, Michael Barton, 2025-06-06)",
+   "read": "2026-12-11",
+   "note": "Measured with a USB meter on the official 60 W NGN-01 adapter (5/9/15/20 V at 3 A, no PPS). Docked play drew 20-22 W on the 20 V step; Techtest: 'Im Docking-Modus wird zwingend ein Netzteil mit 20 V Stufe benötigt.'"
+  },
+  {
+   "product": "general",
+   "label": "Switch 2 on a 20 W charger",
+   "value": "falls back to 12 V or 9 V; charges more slowly while playing, but still charges",
+   "source": "https://techtest.org/wie-schnell-laedt-die-nintendo-switch-2-welcher-ladestandard-wird-genutzt-und-was-gibt-es-zu-beachten/",
+   "source_title": "Wie schnell lädt die Nintendo Switch 2? (techtest.org)",
+   "read": "2026-12-11",
+   "note": "Techtest recommends 30 W (15 V/2 A) or more in handheld: 'Darunter könnte es sein, dass die Konsole bei gleichzeitiger Nutzung sehr langsam oder gar nicht lädt' (below that, the console may charge very slowly or not at all while in use)."
+  },
+  {
+   "product": "general",
+   "label": "Voltage steps and current the Switch 2 took from about 100 chargers and power banks",
+   "value": "chargers: 9 V, 12 V and 15 V; power banks: 5 V, 9 V and 15 V; currents up to about 2 A; most sessions near 16 W",
+   "source": "https://www.chargerlab.com/compatibility-test-of-nintendo-switch-2",
+   "source_title": "Compatibility Test of Nintendo Switch 2 (Handheld Mode) - ChargerLAB",
+   "read": "2026-12-11",
+   "note": "POWER-Z KM003C. The official adapter gave 15.14 V × 1.07 A = 16.14 W; CUKTECH NO.15 Ultra bank gave 14.70 V × 1.11 A = 16.35 W. Whether the console was playing is not stated. Arithmetic (mine): at about 2 A, 9 V ≈ 18 W and 12 V ≈ 24 W, both under Techtest's 25 W play peak; 15 V × 2 A = 30 W clears it."
+  },
+  {
+   "product": "general",
+   "label": "Nintendo charge-limit setting",
+   "value": "'If you have the \"Stop battery charging at approximately 90%\" setting turned on, your console won't charge past that point.'",
+   "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68464",
+   "source_title": "Nintendo Switch 2 will not charge | Nintendo Support",
+   "read": "2026-12-11",
+   "note": "The same page says unlicensed adapters 'may have compatibility problems' and gives 54 W or more as the requirement for the dock."
+  },
+  {
+   "product": "INIU Carry 20K 45W (P51L-E2)",
+   "label": "USB PD steps on the built-in cable and USB-C port",
+   "value": "5V/3A, 9V/3A, 10V/2.25A, 12V/3A, 15V/3A (no 20 V step); PPS 5-11 V at 3 A on the cable, 4.5 A on the port",
+   "source": "https://techtest.org/iniu-p51l-e2-45w",
+   "source_title": "INIU P51L-E2 (45W, 20.000 mAh) im Test: Kompakt, stark, aber Temperatur gedrosselt? (techtest.org, 2025-04-20)",
+   "read": "2026-12-11",
+   "note": "15V/3A = 45 W, which clears the Switch 2's 15 V play draw. No 20 V step, so it cannot run the dock (Techtest: the dock needs 20 V)."
+  },
+  {
+   "product": "INIU Carry 20K 45W (P51L-E2)",
+   "label": "Sustained output under load",
+   "value": "about 40 W, cut to 17 W after about 30 min, settling near 27 W because of heat",
+   "source": "https://techtest.org/iniu-p51l-e2-45w",
+   "source_title": "INIU P51L-E2 im Test (techtest.org)",
+   "read": "2026-12-11",
+   "note": "Load was a Framework 16 laptop, not a Switch 2; load voltage not stated. 27 W is just above the Switch 2's 25 W play peak. Measured capacity 18,518-19,660 mAh (93-98% of rated)."
+  },
+  {
+   "product": "Baseus EnerFill FC11 20,000 mAh 45W",
+   "label": "Voltage steps on the maker's US page",
+   "value": "none published (spec table lists only 'Voltage: 5 Volts'); FAQ: 'adjusts power output to prevent overheating'; 'Charging may slow when powering multiple devices, as output is shared'",
+   "source": "https://www.baseus.com/products/enerfill-fc11-power-bank-with-dual-built-in-usb-c-cables-20000mah-45w",
+   "source_title": "Baseus EnerFill FC11 Power Bank with Cables 20000mAh 45W",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai; the storecheck search showed $39.99, available. ChargerLAB's teardown of a 'Baseus EnerFill 20000mAh 45W' lists 15V/3A, but that unit is model E00370 with a Lightning cable, not the FC11 (SKU E0031100), so it is not used here."
+  },
+  {
+   "product": "Anker Nano Power Bank 10K 45W (A1638)",
+   "label": "Amazon listing",
+   "value": "$52.99 (list $59.99), In Stock; listing states '45W max single-port USB-C output' but no voltage steps",
+   "source": "https://www.amazon.com/dp/B0FKN5RCV7",
+   "source_title": "Anker Nano Power Bank, 45W 10,000mAh Portable Charger",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. Our record's 15V⎓3A profile (Anker) could not be re-read today: anker.com/products/a1638… returned a 404."
+  }
+ ],
+ "unsourced": [
+  "The Baseus EnerFill FC11 20K's USB PD voltage steps (is 15 V offered on the built-in cables?): not on the Baseus US page; Notebookcheck news items give only '45 W per cable'; manuals.plus (B0G4MNXP2L) blocked with a 403 even through the proxy.",
+  "Anker A1638's 15V⎓3A profile from Anker's own page: the anker.com product URL I tried returned a 404 and the Amazon listing gives no voltage steps.",
+  "Any named measurement of a power bank holding or raising a Switch 2's charge during sustained handheld play at a stated voltage (no ChargerLAB, Techtest or Notebookcheck bank-on-Switch-2 play test found).",
+  "Nintendo's own statement of the Switch 2's handheld input profile or maximum input current; Nintendo's support page gives only the 54 W dock requirement and the 90% setting.",
+  "Whether the Switch 2 uses PPS: neither ChargerLAB nor Techtest says."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 26,
+  "cost_usd_list": 2.1336154999999994
+ }
+}

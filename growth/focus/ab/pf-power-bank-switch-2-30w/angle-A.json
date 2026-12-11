@@ -1,0 +1,103 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that a power bank's '45 W' rating stops being 45 W once a second device is plugged in: Anker's own listing for the Nano Power Bank 10K 45W (A1638) caps each port at 15 W with two ports in use, which is under the 16 W ChargerLAB measured for a Switch 2 charging and well under the 25 W techtest measured while playing and charging.",
+ "standout": 2,
+ "standout_why": "I opened two of the cited pages. The ChargerLAB Switch 2 compatibility test gives only about 16 W charging figures and has no per-bank split. Dekoelectronics says a bank's output 'is split between both devices' with no numbers and never says which voltage step the console uses. I did not open mobile-battery.net, switch2.jp or app.anker.com, so I can't say whether they mention the split. None of the pages I read gives a per-model two-device split, a sustained-output figure against the 25 W draw, or the rule that the console takes the highest PD step up to 15 V. ChatGPT's second answer recommended the Anker Nano 10K 45W as its 'best compact option' without this caveat.",
+ "decides": "It supports a 20,000 mAh bank that keeps 15 V at up to 3 A on its main port as the pick (the INIU Carry 20K has that profile, and techtest's hot-running figure of about 27 W stays above the console's 25 W peak). It also adds a footnote to the Anker Nano 10K and to any bank whose split isn't published (the Baseus FC11 and UGREEN Nexode Pro 10K): play with only the Switch 2 plugged in, or it may only slow the battery drain. The top pick does not change.",
+ "candidates": [
+  "INIU Carry 20K 45W (P51L-E2)",
+  "Baseus EnerFill FC11 20,000 mAh 45W",
+  "Anker Nano Power Bank 10K 45W (A1638)",
+  "UGREEN Nexode Pro Power Bank 10,000 mAh 45W with Built-in Cable",
+  "UGREEN Nexode Power Bank 20,000 mAh 130W"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Switch 2 handheld: PD voltage steps it accepts",
+   "value": "5 V, 9 V, 12 V and 15 V; it takes the highest step offered (15 V on the 60 W original charger). The dock needs a 20 V step",
+   "source": "https://techtest.org/wie-schnell-laedt-die-nintendo-switch-2-welcher-ladestandard-wird-genutzt-und-was-gibt-es-zu-beachten/",
+   "source_title": "Wie schnell lädt die Nintendo Switch 2? Welcher Ladestandard wird genutzt und was gibt es zu beachten? (techtest.org)",
+   "read": "2026-12-11",
+   "note": "Quote: 'Die Switch 2 kann die 5V, 9V, 12V und 15V Spannungsstufe akzeptieren'. Techtest recommends 30 W (15 V/2 A) or more for handheld use; with 20 W and 18 W PD chargers (12 V or 9 V) it charged more slowly during play."
+  },
+  {
+   "product": "general",
+   "label": "Switch 2 handheld draw, playing and charging",
+   "value": "About 25 W peak (Pokémon, battery around 50%); about 11-12 W in standby or with a full battery; 5-100% charge in about 2 h 50 min with the console not in use",
+   "source": "https://techtest.org/wie-schnell-laedt-die-nintendo-switch-2-welcher-ladestandard-wird-genutzt-und-was-gibt-es-zu-beachten/",
+   "source_title": "Wie schnell lädt die Nintendo Switch 2? (techtest.org)",
+   "read": "2026-12-11",
+   "note": "Techtest measurement. Docked play drew about 20-22 W."
+  },
+  {
+   "product": "general",
+   "label": "Switch 2 charging from third-party power banks (ChargerLAB)",
+   "value": "Power banks triggered 5 V, 9 V and 15 V at up to about 2 A, with most sessions around 16 W; the CUKTECH No.15 Ultra measured 14.70 V × 1.11 A = 16.35 W",
+   "source": "https://www.chargerlab.com/compatibility-test-of-nintendo-switch-2",
+   "source_title": "Compatibility Test of Nintendo Switch 2 (Handheld Mode) - ChargerLAB",
+   "read": "2026-12-11",
+   "note": "ChargerLAB does not say whether the console was playing or idle, so this is the charging figure, not the play-and-charge peak."
+  },
+  {
+   "product": "Anker Nano Power Bank 10K 45W (A1638)",
+   "label": "Output per port with two devices plugged in",
+   "value": "15 W max per port with two ports in use; 7.5 W per port with three (45 W from one port used alone)",
+   "source": "https://www.amazon.com/dp/B0FKN5RCV7",
+   "source_title": "Anker Nano Power Bank, 45W 10,000mAh Portable Charger (Amazon, sold by AnkerDirect)",
+   "read": "2026-12-11",
+   "note": "From the FAQ on the listing. 15 W is under ChargerLAB's 16 W charging figure and techtest's 25 W play peak, so with a phone also plugged in the bank would at best slow the drain while playing (my arithmetic against those two measurements, not a test). Amazon price $52.99 (list $59.99), in stock, delivery Wednesday Dec 16. Anker's US product page /products/a1638 returned 404."
+  },
+  {
+   "product": "INIU Carry 20K 45W (P51L-E2)",
+   "label": "PD steps on the USB-C port and built-in cable",
+   "value": "5 V/3 A, 9 V/3 A, 10 V/2.25 A, 12 V/3 A, 15 V/3 A (45 W); no 20 V step; PPS 5-11 V",
+   "source": "https://techtest.org/iniu-p51l-e2-45w",
+   "source_title": "INIU P51L-E2 (45W, 20.000 mAh) im Test: Kompakt, stark, aber Temperatur gedrosselt? (techtest.org)",
+   "read": "2026-12-11",
+   "note": "15 V/3 A covers the console's 15 V step at up to 45 W. Because there is no 20 V step it cannot power the Switch 2 dock (techtest says the dock needs 20 V)."
+  },
+  {
+   "product": "INIU Carry 20K 45W (P51L-E2)",
+   "label": "Sustained output when hot",
+   "value": "Throttles to about 27 W; on a Framework 16 laptop it fell from about 40 W to 17 W after about 30 min, then climbed back to 40 W and fell again",
+   "source": "https://techtest.org/iniu-p51l-e2-45w",
+   "source_title": "INIU P51L-E2 (45W, 20.000 mAh) im Test (techtest.org)",
+   "read": "2026-12-11",
+   "note": "Measured on a laptop load, not a Switch 2. The 27 W sustained level is above the console's 25 W peak, so the throttling probably matters less here than for laptops. That is my inference; techtest did not test it on a Switch 2. Measured capacity was 18,518-19,660 mAh (93-98% of rated). A full recharge took about 4 h at up to 27 W input."
+  },
+  {
+   "product": "Baseus EnerFill FC11 20,000 mAh 45W",
+   "label": "What the maker states about the split and voltages",
+   "value": "No per-port voltage/current list and no two-device split on the US page; the FAQ says only that output is shared and multiple devices may charge slower; 4 ports; about 362 g",
+   "source": "https://www.baseus.com/products/enerfill-fc11-power-bank-with-dual-built-in-usb-c-cables-20000mah-45w",
+   "source_title": "Baseus EnerFill FC11 Power Bank with Cables 20000mAh 45W (Baseus US, via r.jina.ai)",
+   "read": "2026-12-11",
+   "note": "Page price $39.99 (SKU E0031100). Our record shows $31.99 at checkout through our link, with BF8 coming off in the cart. The FAQ says the printed '10000mAh' is per cell (two cells, 20,000 mAh total). The page does not mention the Switch."
+  },
+  {
+   "product": "UGREEN Nexode Pro Power Bank 10,000 mAh 45W with Built-in Cable",
+   "label": "What the maker states about the split and voltages",
+   "value": "45 W; charges three devices at once, but the page gives no wattage split and no per-port voltage list",
+   "source": "https://us.ugreen.com/products/nexode-pro-power-bank-10000mah-45w-built-in-cable",
+   "source_title": "UGREEN Nexode Pro Power Bank 10000mAh 45W with Built-in Cable (UGREEN US, via r.jina.ai)",
+   "read": "2026-12-11",
+   "note": "Sale price $37.99 (regular $49.99), Add to Cart shown, 'Expected to be delivered within 5 days'. The page does not mention the Switch."
+  }
+ ],
+ "unsourced": [
+  "Baseus EnerFill FC11 20K: the per-port PD voltage list (whether its 45 W includes 15 V/3 A) and the split with two or more devices. The US product page doesn't list them, and I found no Notebookcheck review page with a measured split (only news items, which I didn't open).",
+  "UGREEN Nexode Pro 10K 45W: the PD voltage list and the multi-device split. Neither part of the US product page lists them.",
+  "Anker Nano 10K A1638: the per-port voltage list from Anker itself. Anker's US product page and suggest.json both returned 404, and the Amazon listing gives no per-port voltage list.",
+  "UGREEN Nexode 20K 130W: I did not re-read the USB-C2 PD steps or the two-device split today. us.ugreen.com storecheck returned 403 and I ran out of call budget before reaching it through the proxy.",
+  "Any named measurement of a specific power bank charging a Switch 2 while a game runs, giving watts in and battery % over time. Techtest's power-bank article lists bank capacities and charge times but no per-bank play test, and ChargerLAB's figures don't say whether the console was playing.",
+  "Anker Zolo 20K 45W (ChatGPT's top pick): its two-device split and its sustained output. I did not open a source for either.",
+  "I opened two of the cited results (ChargerLAB and dekoelectronics). I did not open mobile-battery.net, switch2.jp, app.anker.com or note.com, so I can't rule out that they mention the two-device split."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 23,
+  "cost_usd_list": 1.9890604
+ }
+}
