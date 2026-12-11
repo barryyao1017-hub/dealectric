@@ -11226,6 +11226,24 @@ PRODUCTS = [
  "fit": 'M5 Pro / M5 Max MacBook Pros (Thunderbolt 5, native DisplayPort 2.1) and M6 MacBook Pros, which Apple rates for 4K above 60 Hz over Thunderbolt.',
  "caveats": ["The listing doesn't name 4K@144Hz; it names 4K@240Hz and 8K@120Hz.", 'On M2 Pro to M4 Max MacBook Pros, Apple rates Thunderbolt at 6K 60 Hz only, so this cable gives no Apple-rated 4K mode above 60 Hz there.']},
 
+{"slug": 'kf-concept-nd64-nano-x-67mm',
+ "brand": 'K&F Concept',
+ "program": 'awin:kfconcept',
+ "category": 'lens-filter',
+ "name": 'K&F Concept ND64 Fixed Neutral Density Filter, 67 mm, Nano-X (6 stops)',
+ "model": 'KF01.1552',
+ "url": 'https://www.kentfaith.com/KF01.1552_kf-concept-67mm-nd64-lens-filter',
+ "official_page": 'https://www.kfconcept.com/KF01.1552_nd64-67mm-fixed-neutral-density-filters-nano-xcel',
+ "price": 39.99,
+ "list_price": 49.99,
+ "verified": '2026-12-08',
+ "specs": [('Strength', 'ND64, 6 stops (optical density 1.8), fixed'), ('Thread size', '67 mm'), ('Series', 'Nano-X (the page title says Nano-Xcel)'), ('Glass', 'Japanese AGC glass'), ('Coating', '28 layers, waterproof and scratch-resistant'), ('Reflectivity', "0.2% (maker's figure)")],
+ "warranty": '24 months on lens filters; registering the product adds 12 months, for 36 months in total',
+ "returns": "30-day no-reason return; buyer pays return shipping unless the fault is K&F's, and original shipping is not refunded",
+ "summary": "A fixed 6-stop ND. In Ewen Bell's January 2023 ColorChecker test, a K&F ND64 needed at most +3% blue to match the unfiltered frame, with 0 on yellow and red.",
+ "fit": 'Long exposures and stills where you want the least color correction. Buy the size that matches your lens thread.',
+ "caveats": ["Bell didn't name the K&F series he tested. The Nano-X (KF01.1552) is the fixed 6-stop ND64 that K&F sells today.", "It's a fixed 6-stop filter. For video in changing light you need a variable ND or several fixed strengths."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
