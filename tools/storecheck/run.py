@@ -55,6 +55,7 @@ import plan as P  # noqa: E402
 import codes as KC  # noqa: E402
 import agentread as AR  # noqa: E402
 import judge as J  # noqa: E402
+import nonus as NU  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("upkeep_run", ROOT / "tools" / "upkeep" / "run.py")
 U = importlib.util.module_from_spec(_spec)
@@ -531,6 +532,14 @@ def cmd_settle(argv: list[str]) -> int:
     log("classifying the reads (reusing the check stage's status-script.json when it is newer than the reads)")
     sel_s = {p["slug"] for p in sel}
     statuses = {k: v for k, v in J.script_status(d.day).items() if k in sel_s}
+    # 12-11 (Mac in Tokyo): a read that landed on a non-US store, or priced in another currency, records nothing; the
+    # cart answers of a store that sent us to its non-US shop count as unanswered (tools/storecheck/nonus.py).
+    nonus_q, nonus_hosts = NU.quarantine(reads, by, AR.load_status(d.day))
+    for s_ in nonus_q:
+        if s_ in statuses:
+            statuses[s_] = {"status": "unknown", "evidence": "non-US read: " + nonus_q[s_], "how": "nonus"}
+    if nonus_q:
+        log(f"non-US: {len(nonus_q)} reads dropped; cart answers dropped for {', '.join(sorted(h for h in nonus_hosts if h)) or 'none'}")
     (d.stock_dir / "status.json").write_text(json.dumps(statuses, indent=1, ensure_ascii=False) + "\n")
     # Barry 12-06: store products are read by Haiku agents (agentread.py); their answer wins over the script reader's.
     # An agent that could not tell (blocked, unclear) leaves the script's answer; one that found another product on the
@@ -560,7 +569,12 @@ def cmd_settle(argv: list[str]) -> int:
             statuses[a] = U.verify_read(by[a])
     changes = U.A.apply(sel, statuses, reads, d.day)
     log(f"{len(changes)} record changes")
-    cres = KC.settle(d.rows(), d.codes_day)
+    by_url = {p_.get("url"): p_ for p_ in by.values()}
+    rows = d.rows()
+    kept = [r_ for r_ in rows if not NU.row_non_us(r_, nonus_hosts, by_url)]
+    if len(kept) < len(rows):
+        log(f"non-US: {len(rows) - len(kept)} cart answers left out (treated as unanswered)")
+    cres = KC.settle(kept, d.codes_day)
     log(f"codes: {cres['accepted']} accepted, {cres['refused']} refused, {cres['unanswered']} unanswered, {len(cres['candidates'])} strike candidates")
     code_ch = KC.offer_changes(before, KC.offers(), d.codes_day)
     products = U.fresh_products()

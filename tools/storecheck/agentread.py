@@ -249,6 +249,8 @@ def to_status(r: dict) -> dict:
         return {"status": "unknown", "evidence": ev or why, "how": "haiku-agent", "store_identity": why[:300]}
     st = STATUS.get(r.get("availability"), "unknown")
     usd = r.get("usd_us_store") is not False
+    if not usd:   # 12-11 (Mac in Tokyo): a non-US store's stock and price are not US facts; settle drops it (nonus.py)
+        return {"status": "unknown", "evidence": ev, "how": "haiku-agent", "non_us": True}
     price = money(r.get("price")) if usd else None
     x = {"status": st, "price": price, "evidence": ev, "how": "haiku-agent"}
     if st == "pre":
