@@ -11361,6 +11361,24 @@ PRODUCTS = [
  "fit": 'Typists and gamers who want a slim tenkeyless board with 8,000 Hz polling and months between charges with the backlight off.',
  "caveats": ['The 490 h rating is at 8,000 Hz with the backlight off. Keychron gives no figure for use with the backlight on.', 'Bluetooth runs at 125 Hz (Keychron).', "On 2026-12-11 Keychron's page said the Red-switch variant 'is backordered and will ship as soon as it is back in stock'."]},
 
+{"slug": 'anker-solix-c2000-gen-2-ps200-bifacial-kit-amazon',
+ "brand": 'Anker SOLIX',
+ "program": 'amazon:us',
+ "asin": 'B0GYNV5T38',
+ "category": 'solar-kit',
+ "name": 'Anker SOLIX C2000 Gen 2 + PS200 Bifacial 200 W Solar Panel Kit (2,048 Wh, 2,400 W) (Amazon)',
+ "model": 'C2000 Gen 2 + PS200 Bifacial 200 W',
+ "url": 'https://www.amazon.com/dp/B0GYNV5T38',
+ "price": None,
+ "verified": '2026-12-08',
+ "program_uncredited": "2026-12-08: Anker SOLIX's US store does not sell this kit. The store's C2000 Gen 2 page (ankersolix.com/products/c2000-gen2) offers only the station alone at $1,199.99. The kit URLs ankersolix.com/products/c2000-gen2-with-200w-bifacial-solar-panel (us.ankersolix.com redirects there) and /products/c2000-gen2-200w-bifacial-solar-panel-2 return the store's 404 page. The power-stations, solar-generators and solar-panels collections list no C2000 Gen 2 + PS200 bundle.",
+ "specs": [('Battery', '2,048 Wh LFP'), ('AC output', '2,400 W (4,000 W peak), per the Amazon listing title'), ('Station weight', '41.7 lb (Anker SOLIX product page)'), ('Panel in the box', 'PS200 Bifacial, 200 W, 10.6 lb, folds to 27.0 × 31.2 × 1.8 in'), ('Kit weight', '52.3 lb (station + panel)'), ('Battery per pound', '39.2 Wh/lb'), ('Solar input', '800 W max, 11-60 V, 17 A')],
+ "warranty": "5 years on the C2000 Gen 2 station, per Anker SOLIX's US product page (read 2026-12-11)",
+ "returns": "Ships from and sold by AnkerDirect on Amazon; Amazon's return terms for the listing apply",
+ "summary": 'A 2,048 Wh station and a 200 W bifacial folding panel that weigh 52.3 lb together. That is the most battery per pound of any kit with a folding ground panel that we checked.',
+ "fit": 'Buyers who carry the whole kit (camping, tailgating, moving it between rooms in an outage) and want 2 kWh without a 70 lb load.',
+ "caveats": ["Amazon showed delivery on January 21 when read on 2026-12-08 ('Arrives after Christmas'). Anker's own store says C2000 Gen 2 orders placed on or after December 1 ship within 8–15 weeks.", 'One 200 W panel refills 2,048 Wh in about 10.2 hours of full rated sun before losses, so expect more than one day.', 'Same Amazon listing also offers 2× 200 W and 400 W panel sets; pick the 200 W set for the lightest kit.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
