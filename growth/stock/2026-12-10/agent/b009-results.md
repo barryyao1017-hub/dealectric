@@ -1,0 +1,402 @@
+```json
+{
+ "items": [
+  {
+   "slug": "aosu-video-doorbell-pro",
+   "page_product": "Video Doorbell Pro, 2K battery doorbell with aosuBase Mini (Default Title, the only variant)",
+   "identity": "match",
+   "identity_note": "single default variant on the page; opens on it",
+   "price": 95.99,
+   "list_price": 139.99,
+   "cart_total": 95.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Fast Free Shipping"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price USD $95.99 / Regular price USD $139.99'; .js price 9599 compare_at 13999 available true; cart add 200, cart.js total_price 9599 total_discount 0 (cart removed after)",
+   "read_at": "2026-12-10T22:53:57Z"
+  },
+  {
+   "slug": "aosu-video-doorbell-r1-ultra",
+   "page_product": "Video Doorbell R1 Ultra, 5MP with aosuBase mini (Default Title, the only variant)",
+   "identity": "match",
+   "identity_note": "single default variant; opens on it",
+   "price": 135.99,
+   "list_price": 199.99,
+   "cart_total": 135.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Fast Free Shipping"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price USD $135.99 / Regular price USD $199.99'; .js price 13599 available; cart add 200, cart.js total_price 13599 total_discount 0 (cart removed after)",
+   "read_at": "2026-12-10T22:53:57Z"
+  },
+  {
+   "slug": "ugreen-145w-25000mah-3-port-power-bank",
+   "page_product": "ugreen.jp home page (Japanese, ugreen.jp)",
+   "identity": "not_a_product_page",
+   "identity_note": "us.ugreen.com product URL and us.ugreen.com root both redirect the agent's browser to ugreen.jp; no US view reachable; curl us.ugreen.com got 429",
+   "price": null,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unclear",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": false,
+   "evidence": "tab location https://ugreen.jp/ title 'UGREEN（ユーグリーン・ジャパン）公式サイト'; curl us.ugreen.com 429 local_rate_limited",
+   "read_at": "2026-12-10T22:53:57Z"
+  },
+  {
+   "slug": "easysmx-x05-pro",
+   "page_product": "EasySMX X05 Pro Multiplatform Wireless Controller, Black / Without (first available colour, opens on Black)",
+   "identity": "match",
+   "identity_note": "opens on Black / Without; colour and dock picker",
+   "price": 35.99,
+   "list_price": null,
+   "cart_total": 35.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page (US view, Currency United States USD): '$35.99'; cart.js total_price 3599 total_discount 0 (cart removed after); first run redirected to /en-jp/ JPY view, not used",
+   "read_at": "2026-12-10T22:56:29Z"
+  },
+  {
+   "slug": "easysmx-x05",
+   "page_product": "EasySMX X05 Multiplatform Gaming Controller with Hall Effect Joysticks, Oyster White (first available colour)",
+   "identity": "match",
+   "identity_note": "opens on Oyster White; Lime and Black also listed",
+   "price": 29.99,
+   "list_price": null,
+   "cart_total": 29.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$29.99' under title; cart.js total_price 2999 total_discount 0 (cart removed after); Buy 2 5% / Buy 3 10% are quantity tiers only",
+   "read_at": "2026-12-10T22:56:29Z"
+  },
+  {
+   "slug": "eksa-fenrir-s",
+   "page_product": "EKSA Fenrir S Xbox Gaming Headset (single variant)",
+   "identity": "match",
+   "identity_note": "single variant; opens on it",
+   "price": 36.99,
+   "list_price": null,
+   "cart_total": 36.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "✨FREE SHIPPING on Orders Over $45"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$36.99 USD'; 'Availability : In Stock'; cart.js total_price 3699 total_discount 0 (cart removed after); banner 'Holiday Sale ... up to 20% off selected headsets' not applied in cart",
+   "read_at": "2026-12-10T22:56:29Z"
+  },
+  {
+   "slug": "revopoint-metrox-standard",
+   "page_product": "Revopoint MetroX Standard Edition (variant 51666981060973)",
+   "identity": "match",
+   "identity_note": "page opens on the variant named by the URL (MetroX Standard Edition); other variants listed in .js",
+   "price": 999.0,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price $999.00' then 'Sold out'; .js MetroX Standard Edition 99900 available false; cart add 422 'already sold out' (not carted)",
+   "read_at": "2026-12-10T22:56:29Z"
+  },
+  {
+   "slug": "revopoint-metroy",
+   "page_product": "Revopoint MetroY (variant 52142806040941, MetroY)",
+   "identity": "match",
+   "identity_note": "page opens on the variant named by the URL (MetroY)",
+   "price": 1319.0,
+   "list_price": null,
+   "cart_total": 1319.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt. Software is non-refundable, fast digital delivery via email."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price $1,319.00', 'Add to cart' button; cart add 200 variant MetroY, cart.js total_price 131900 total_discount 0 (cart removed after)",
+   "read_at": "2026-12-10T22:56:29Z"
+  },
+  {
+   "slug": "revopoint-metrox-pro-standard",
+   "page_product": "Revopoint MetroX Pro Standard Edition (variant 52816658137453)",
+   "identity": "match",
+   "identity_note": "page opens on MetroX Pro Standard Edition (the URL variant) in the SET picker",
+   "price": 1209.0,
+   "list_price": null,
+   "cart_total": 1209.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price $1,209.00', 'Add to cart'; .js 120900 available true; cart add 200, cart.js total_price 120900 total_discount 0 (cart removed after)",
+   "read_at": "2026-12-10T22:57:46Z"
+  },
+  {
+   "slug": "oscal-powermax-6000-3600wh-240v",
+   "page_product": "OSCAL PowerMax 6000 Portable Power Station, US Standard (variant 50116542038236)",
+   "identity": "match",
+   "identity_note": "page opens on the URL variant (PowerMax 6000 Portable Power Station); page region was Japan (JPY), so price is the store .js USD figure",
+   "price": 1659.99,
+   "list_price": 2249.0,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "Estimated delivery: Dec 16 - Dec 20",
+    "Delivered in 3 to 10 days"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": false,
+   "evidence": "page (en-jp, JPY): 'Sold Out'; .js variant 'US Standard / PowerMax 6000 Portable Power Station' 165999 compare 224900 available false; cart add 422 'already sold out'",
+   "read_at": "2026-12-10T22:57:46Z"
+  },
+  {
+   "slug": "oscal-powermax-3600-se-3600wh",
+   "page_product": "OSCAL PowerMax 3600 SE Portable Power Station 3600Wh 3600W AC Output (PowerMax 3600 SE)",
+   "identity": "match",
+   "identity_note": "single option PowerMax 3600 SE; opens on it",
+   "price": 1199.0,
+   "list_price": 1998.98,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "Estimated delivery: Dec 16 - Dec 20",
+    "Delivered in 3 to 10 days"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page (US view): 'Sale price $1,199.00 / Regular price $1,998.98', 'Sold Out'; cart add 422 'already sold out'",
+   "read_at": "2026-12-10T22:57:46Z"
+  },
+  {
+   "slug": "oscal-powermax-1800-se-1024wh",
+   "page_product": "OSCAL PowerMax 1800 SE Portable Power Station 1024Wh 1800W AC, base unit (PowerMax 1800 SE)",
+   "identity": "match",
+   "identity_note": "opens on PowerMax 1800 SE base; add-on solar bundles listed as sold out",
+   "price": 439.98,
+   "list_price": 799.98,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "Estimated delivery: Dec 16 - Dec 20",
+    "Delivered in 3 to 10 days"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page (US view): 'Sale price $439.98 / Regular price $799.98', 'Sold out'; cart add 422 'already sold out'",
+   "read_at": "2026-12-10T22:57:46Z"
+  },
+  {
+   "slug": "kf-concept-nd2-32-true-color-vnd-67mm",
+   "page_product": "K&F Concept 67mm True Color Variable ND2-32 (1-5 Stops), Nano-Xcel (KF01.2158), ND2-32 (True Color) selected",
+   "identity": "match",
+   "identity_note": "opens on the ND2-32 (True Color) option at size 67mm",
+   "price": 106.99,
+   "list_price": 118.99,
+   "cart_total": 106.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Tax Free | No any surcharges or tax fee"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'In Stock', '$106.99' with '$118.99' struck through, '10% OFF Holiday Sale'; cart line '$118.99 $106.99', Sub-Total/Total $106.99; line removed, cart shows empty",
+   "read_at": "2026-12-10T23:00:40Z"
+  },
+  {
+   "slug": "kf-concept-nd2-32-true-color-vnd-77mm",
+   "page_product": "K&F Concept 77mm True Color Variable ND2-32 (1-5 Stops), Nano-Xcel (KF01.2160), ND2-32 (True Color) selected",
+   "identity": "match",
+   "identity_note": "opens on ND2-32 (True Color) at size 77mm",
+   "price": 121.99,
+   "list_price": 137.99,
+   "cart_total": 121.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Tax Free | No any surcharges or tax fee"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'In Stock', '$121.99' with '$137.99' struck through; cart line '$137.99 $121.99', Total $121.99; line removed, cart shows empty",
+   "read_at": "2026-12-10T23:00:40Z"
+  },
+  {
+   "slug": "meike-85mm-f1-8-se-mark-ii-sony-e",
+   "page_product": "Meike 85mm F1.8 SE Mark II AF STM lens, Sony E mount (US Warehouse selected)",
+   "identity": "match",
+   "identity_note": "single variant; warehouse picker opens on The US Warehouse",
+   "price": 199.99,
+   "list_price": null,
+   "cart_total": 199.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "The US warehouse is now online, but only supports certain products and US addresses. No customs duty and delivery fees."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Regular price $199.99 USD', 'Warehouse: The US Warehouse', 'Apply $30.00 coupon' (Redeem now, shopper click); cart.js title '... - The US Warehouse' total_price 19999 total_discount 0; region picker reads 'Japan (USD $)' (USD prices), cart removed",
+   "read_at": "2026-12-10T23:00:40Z"
+  },
+  {
+   "slug": "meike-85mm-f1-8-se-mark-ii-nikon-z",
+   "page_product": "Meike 85mm F1.8 SE Mark II AF STM lens, Nikon Z mount (US Warehouse selected)",
+   "identity": "match",
+   "identity_note": "single variant; warehouse picker opens on The US Warehouse",
+   "price": 199.99,
+   "list_price": null,
+   "cart_total": 199.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "The US warehouse is now online, but only supports certain products and US addresses. No customs duty and delivery fees."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Regular price $199.99 USD', 'Warehouse: The US Warehouse', coupon 'Apply $30.00 coupon' is Redeem-now; cart.js variant 'The US Warehouse' total_price 19999 total_discount 0; cart removed",
+   "read_at": "2026-12-10T23:00:40Z"
+  },
+  {
+   "slug": "meike-85mm-f1-8-pro-sony-e",
+   "page_product": "Meike 85mm f1.8 Pro Full Frame AF STM lens, E mount (US Warehouse selected)",
+   "identity": "match",
+   "identity_note": "opens on the URL variant (The US Warehouse)",
+   "price": 279.99,
+   "list_price": null,
+   "cart_total": 279.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "The US warehouse is now online, but only supports certain products and US addresses. No customs duty and delivery fees."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Regular price $279.99 USD', 'Warehouse: The US Warehouse'; cart.js total_price 27999 total_discount 0; cart removed",
+   "read_at": "2026-12-10T23:00:40Z"
+  },
+  {
+   "slug": "arenti-go3g-4g-lte-camera",
+   "page_product": "Arenti GO3G 4G LTE Security Camera, 4G LTE 1-pack (variant 62817539424415)",
+   "identity": "match",
+   "identity_note": "page opens on the URL variant (single GO3G camera); the SOLD OUT label belongs to the '4G LTE open box' bundle card, not this item",
+   "price": 39.99,
+   "list_price": 129.0,
+   "cart_total": 39.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Swift delivery, get it by December 14 and December 16. Order within ."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$129.00 USD $39.99 USD', 'Add to cart', 'Only 202 left in stock'; .js 3999 available; cart add 200 title 'GO3G 4G LTE Security Camera' total_price 3999 total_discount 0; cart removed after",
+   "read_at": "2026-12-10T23:02:39Z"
+  },
+  {
+   "slug": "arenti-ainanny-b2-baby-monitor-2-cam",
+   "page_product": "Arenti AInanny B2 Baby Monitor, 2 cameras and 1 screen (variant 62578846892191)",
+   "identity": "match",
+   "identity_note": "opens on the URL variant (AInanny B2 Baby Monitor 2 cameras & 1 screen); kit options listed separately",
+   "price": 129.99,
+   "list_price": 200.0,
+   "cart_total": 129.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Swift delivery, get it by December 14 and December 16. Order within 21 hours 0 minute."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$200.00 USD $129.99 USD', 'Add to cart', delivery line; .js/cart add title 'AInanny B2 Baby Monitor (2 cameras& 1 screen)' total_price 12999 total_discount 0; cart removed after",
+   "read_at": "2026-12-10T23:02:39Z"
+  },
+  {
+   "slug": "birdfy-feeder-metal-2-4k",
+   "page_product": "Birdfy Feeder Metal 2 4K smart bird feeder with camera (Gift Set option, feeder alone in cart)",
+   "identity": "match",
+   "identity_note": "buy box opens on the Gift Set ($199.99, free gift bag & gift card); the cart line is the feeder alone at 19999, no gift line added; Metal 2 4K + membership and Gift Box bundles are other choices",
+   "price": 199.99,
+   "list_price": 279.99,
+   "cart_total": 199.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Delivery Before Christmas",
+    "Free US Shipping"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page (United States USD): '$199.99 $279.99 Save $80.00', 'Delivery Before Christmas', 'Free US Shipping', 'Add to cart'; cart.js total_price 19999 total_discount 0 with item_count 1; cart removed after",
+   "read_at": "2026-12-10T23:02:39Z"
+  }
+ ]
+}
+```

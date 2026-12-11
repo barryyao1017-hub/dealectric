@@ -1,0 +1,122 @@
+```json
+{"items": [
+ {
+  "slug": "xgimi-mogo-4-laser",
+  "page_product": "XGIMI MoGo 4 Laser (Portable Triple Laser Projector 1080p, 550 ISO Lumens), option \"MoGo 4 Laser\" selected",
+  "identity": "match",
+  "identity_note": "Page opens on variant 41975695409200 \"MoGo 4 Laser\"; the picker also offers \"MoGo 4 Laser Outdoor Collection\" and \"MoGo 4 Laser Holiday Collection\".",
+  "price": 669.00,
+  "list_price": 799.00,
+  "cart_total": 669.00,
+  "auto_discounts": [],
+  "availability": "in_stock",
+  "ship_words": ["Shipping Tip Shipping begins within 1–3 days.", "Fast, Free Shipping"],
+  "ships_text": null,
+  "ships_date": null,
+  "waiting_item": null,
+  "usd_us_store": true,
+  "evidence": "page (us.xgimi.com, Shopify country US, USD): \"16% off\", \"$669.00 $799.00\", \"Shipping Tip Shipping begins within 1–3 days.\", \"Add to Cart\"; .js: variant 41975695409200 \"MoGo 4 Laser\" price 66900 compare_at 79900 available true; cart: /cart/add.js 200, /cart.js one line \"MoGo 4 Laser - MoGo 4 Laser\" total_price 66900, total_discount 0, no discount applications; cart cleared (item_count 0).",
+  "winner": "haiku",
+  "wrong": {"haiku": [], "script": ["status"]},
+  "why": "The page shows \"$669.00 $799.00\", \"Shipping begins within 1–3 days.\" and Add to Cart, .js says available true and the cart took one unit at $669.00, so it ships now as Haiku said. The script never read the store: its page load failed (ERR_INTERNET_DISCONNECTED).",
+  "read_at": "2026-12-11T07:33:30Z"
+ },
+ {
+  "slug": "yunzii-rt75-pro-2",
+  "page_product": "YUNZII RT75 PRO Dual-8K Rapid Trigger Wireless Gaming Magnetic Keyboard, Black / Outemu Magnetic Red Switch selected",
+  "identity": "match",
+  "identity_note": "Page opens on variant 48044292899058 \"Black / Outemu Magnetic Red Switch\"; White, Pink and Gradient Black are the other colours, all $79.99.",
+  "price": 79.99,
+  "list_price": 94.99,
+  "cart_total": 76.00,
+  "auto_discounts": [
+   {"label": "5% OFF ON ALL", "amount": 3.99, "applies_in_cart": true, "first_order": false},
+   {"label": "Member Exclusive Deal $5 (Join us now)", "amount": 5.00, "applies_in_cart": false, "first_order": false}
+  ],
+  "availability": "in_stock",
+  "ship_words": ["Experience Quick Delivery with Our 2 Business Day Shipping.", "Spend $45 or more to enjoy free shipping to most destinations worldwide."],
+  "ships_text": null,
+  "ships_date": null,
+  "waiting_item": null,
+  "usd_us_store": true,
+  "evidence": "The store opened as \"Japan (USD $)\"; I switched the Country/Region form to United States (Shopify country US, USD) and price, stock and cart were the same in both views. page: \"16% off\", \"Sale price $79.99 USD Regular price $94.99 USD\", \"Add to cart\" enabled, top bar \"Discounts will automatically appear in your cart and at checkout\" and \"Experience Quick Delivery with Our 2 Business Day Shipping.\"; \"PRE-ORDER\" appears only as a header menu link; .js: variant 48044292899058 price 7999 compare_at 9499 available true; cart: /cart.js total_price 7600, original 7999, total_discount 399, discount \"5% OFF ON ALL\" (5.0 percentage); cart cleared (item_count 0). \"Member Exclusive Deal $5 Join us now\" is shown on the page but needs a member sign-in, which I did not do, and it was not taken in the cart.",
+  "winner": "haiku",
+  "wrong": {"haiku": [], "script": ["status"]},
+  "why": "The page shows \"Add to cart\" at $79.99, .js says available true and the cart took one unit ($76.00 after the automatic \"5% OFF ON ALL\"), with no pre-order or ship-later line on the item, so it ships now as Haiku said. The script's \"PRE-ORDER\" is a header menu link and \"2 Business Day Shipping\" is the site-wide banner; neither is a notice about this keyboard.",
+  "read_at": "2026-12-11T07:35:02Z"
+ },
+ {
+  "slug": "zero-breeze-mark-3-ac-2-batteries",
+  "page_product": "ZERO BREEZE Mark 3 (AC + 2 Batteries), single variant",
+  "identity": "match",
+  "identity_note": "In a fresh context the store detects Japan (JPY) and this URL lands on the home page (the product .js answers 404 there); after switching Currency/Country to United States the same URL opens the product page with one variant (Default Title, 42792072904806).",
+  "price": 2499.99,
+  "list_price": 3099.00,
+  "cart_total": 2499.99,
+  "auto_discounts": [
+   {"label": "Sign Up & Save $50", "amount": 50.00, "applies_in_cart": false, "first_order": true}
+  ],
+  "availability": "in_stock",
+  "ship_words": [
+   "Shipping Time: The window / tent kit accessory is shipped separately. It will be shipped within one week. The estimated delivery time is 12–15 business days. We kindly ask for your patience.",
+   "Shipping Note: The air conditioner ships free, while standard shipping rates apply to the Venting Kit.",
+   "Separate Package Notice: This window / tent kit accessory is packed and shipped separately from the Zero Breeze air conditioner unit and battery. If you purchase the unit/battery and this accessory in the same order, they will arrive in different packages. Typically, the accessory package may arrive slightly later than the unit package."
+  ],
+  "ships_text": null,
+  "ships_date": null,
+  "waiting_item": null,
+  "usd_us_store": true,
+  "evidence": "page (www.zerobreeze.com, after switching to United States: Shopify country US, USD): \"ZERO BREEZE Mark 3 (AC + 2 Batteries)\", \"Regular price $3,099.00 Sale price $2,499.99 Save $599.01\", \"Add to cart\" enabled; the \"Shipping Time\" line is about \"The window / tent kit accessory\", which is a separate $49.00 product and is not in the \"In the box\" list; .js: Default Title 42792072904806 price 249999 compare_at 309900 available true; cart: /cart.js one line \"ZERO BREEZE Mark 3 (AC + 2 Batteries)\" total_price 249999, total_discount 0, no discount applications; cart cleared (item_count 0). \"Sign Up & Save $50\" is a header sign-up offer that needs an email; I did not sign up and nothing was taken in the cart.",
+  "winner": "script",
+  "wrong": {"haiku": ["status"], "script": []},
+  "why": "In the US view the product page shows \"Sale price $2,499.99\" with Add to cart, .js says available true and the cart took one unit at $2,499.99; the only ship notice is for the separately sold window / tent kit accessory, so it ships now as the script said. Haiku's 404 came from the store serving its browser the Japan (JPY) market, where this handle is not offered; it did not switch to United States.",
+  "read_at": "2026-12-11T07:36:32Z"
+ },
+ {
+  "slug": "zero-breeze-mark-3-basic-ac-only",
+  "page_product": "ZERO BREEZE Mark 3 Basic (AC Only), single variant",
+  "identity": "match",
+  "identity_note": "Read after switching the store from Japan (JPY) to United States, as for the other ZERO BREEZE item; one variant (Default Title, 45542212173926).",
+  "price": 1299.00,
+  "list_price": 1399.00,
+  "cart_total": 1299.00,
+  "auto_discounts": [],
+  "availability": "in_stock",
+  "ship_words": [
+   "Shipping Time: The window / tent kit accessory is shipped separately. It will be shipped within one week. The estimated delivery time is 12–15 business days. We kindly ask for your patience.",
+   "Shipping Note: The air conditioner ships free, while standard shipping rates apply to the Venting Kit.",
+   "Separate Package Notice: This window / tent kit accessory is packed and shipped separately from the Zero Breeze air conditioner unit and battery. If you purchase the unit/battery and this accessory in the same order, they will arrive in different packages. Typically, the accessory package may arrive slightly later than the unit package."
+  ],
+  "ships_text": null,
+  "ships_date": null,
+  "waiting_item": null,
+  "usd_us_store": true,
+  "evidence": "page (www.zerobreeze.com, United States view: Shopify country US, USD): \"ZERO BREEZE Mark 3 Basic (AC Only)\", \"Regular price $1,399.00 Sale price $1,299.00 Save $100\", \"Add to cart\" enabled; the \"Shipping Time\" line is about \"The window / tent kit accessory\", a separate product not in the \"In the box\" list; .js: Default Title 45542212173926 price 129900 compare_at 139900 available true; cart: /cart.js one line \"ZERO BREEZE Mark 3 Basic (AC Only)\" total_price 129900, total_discount 0, no discount applications; cart cleared (item_count 0). The \"Sign Up & Save $50\" header offer seen on the store's other product page did not show on this page load.",
+  "winner": "script",
+  "wrong": {"haiku": ["status"], "script": []},
+  "why": "In the US view the product page shows \"Sale price $1,299.00\" with Add to cart, .js says available true and the cart took one unit at $1,299.00; the 12–15 business day note is for the separately sold window / tent kit accessory, so it ships now as the script said. Haiku's 404 came from the store serving its browser the Japan (JPY) market, where this handle is not offered; it did not switch to United States.",
+  "read_at": "2026-12-11T07:38:01Z"
+ },
+ {
+  "slug": "zosi-zr08vma-8-channel-1080p-dvr",
+  "page_product": "ZOSI 8 Channel 1080P HD Digital Video Recorder DVR (ZR08VMA/ZR08VNA), Hard Drive: No Hard Drive selected",
+  "identity": "match",
+  "identity_note": "Page opens on variant 43109724094706 \"No Hard Drive\"; the picker also offers 2TB ($189.99), 1TB ($139.99) and 500GB ($92.29) hard drive versions.",
+  "price": 56.29,
+  "list_price": 89.99,
+  "cart_total": 56.29,
+  "auto_discounts": [],
+  "availability": "in_stock",
+  "ship_words": ["Free & Fast Delivery"],
+  "ships_text": null,
+  "ships_date": null,
+  "waiting_item": null,
+  "usd_us_store": true,
+  "evidence": "page (www.zositech.com, Shopify country US, USD): \"-37%\", \"$89.99 $56.29 SAVE $33.70\", \"HARD DRIVE: NO HARD DRIVE\", \"ADD TO CART\" visible and enabled, \"Free & Fast Delivery\"; the \"Sold out\" badge, \"Notify Me When Available\" button and \"Will not ship until 19041994\" strings are hidden template elements, not shown to the shopper; .js: \"No Hard Drive\" 43109724094706 price 5629 compare_at 8999 available true; cart: /cart.js one line \"8 Channel 1080P HD Digital Video Recorder DVR (ZR08VMA/ZR08VNA) - No Hard Drive\" total_price 5629, total_discount 0, no discount applications; cart cleared (item_count 0). The page also shows a \"10% OFF Limited Time Deal\" coupon with a Copy Code button; it needs a code, I did not use it and nothing was taken in the cart.",
+  "winner": "haiku",
+  "wrong": {"haiku": [], "script": ["status"]},
+  "why": "The page shows \"$89.99 $56.29\" with ADD TO CART for No Hard Drive, .js says available true and the cart took one unit at $56.29, with no ship-later notice shown, so it ships now as Haiku said. The script never read the store: its page load failed (ERR_INTERNET_DISCONNECTED).",
+  "read_at": "2026-12-11T07:38:52Z"
+ }
+]}
+```
