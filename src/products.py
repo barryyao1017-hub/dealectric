@@ -11059,6 +11059,22 @@ PRODUCTS = [
  "fit": 'Suits RV, van, boat-house and cabin-solar owners who want 2.5 kWh and a 2,000 W-class inverter from a single battery in a Group 31 tray, and who can keep it above freezing while it charges. Shoppers who need to charge below 32°F should pick the Vatrer 12V 300Ah Self-Heating (200 A BMS, $629.99), which warms itself from the charger. Anyone who has to fit a standard Group 31 battery box, or lift the battery in and out of a boat, is better served by the Redodo 12V 100Ah Trolling Motor Battery with Low-Temp Charge Cutoff, at about half the weight.',
  "caveats": ['Redodo says it fits BCI Group 31 trays only, not standard Group 31 battery boxes.', 'No heater: charging is blocked below 32°F until the battery warms to 41°F, so solar cannot refill it on freezing mornings in an unheated bay.', 'Not a starter battery.', 'No charger in the 1 Pack. Redodo sells a 1 Pack + 40A Charger bundle for $790.98, and recommends a 14.4-14.6 V LiFePO4 charger at 40 A.', 'Redodo says to connect only batteries of the same model, capacity and age in series or parallel, up to 4 each way.', 'At 44.5 lb it weighs nearly twice as much as a 100 Ah Group 31 pack.', 'The 5-year warranty does not cover damage from not following the operating manual, or abuse; returns made for reasons other than a defect lose the return shipping cost from the refund (policy read 2026-12-09).']},
 
+{"slug": 'ddpai-z60-pro',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z60 Pro 4K Dash Cam, Dual-Channel Set (front + rear), built-in eMMC + microSD',
+ "model": 'Z60 Pro (Dual-Channel Set)',
+ "url": 'https://www.ddpai.com/en-us/products/z60-pro-4k-dash-cam?variant=50616198529311',
+ "price": 189.0,
+ "verified": '2026-12-08',
+ "specs": [('Cameras', '4K front (3840×2160) + 1080p rear (1920×1080); Three-Channel Set adds a MINI2X camera'), ('Built-in memory', '32 GB eMMC (DashCamTalk)'), ('Card slot', 'microSD (TF) up to 512 GB'), ('Storage design', 'D²save 2.0 dual storage (built-in memory + card)'), ('Screen', '3-inch, 640×360'), ('Wi-Fi', 'Wi-Fi 6, 5 GHz; Bluetooth'), ('Operating temperature', '-4 to 158 °F (-20 to 70 °C)'), ('4G (optional bundle)', '2CH 4G set $229, 3CH 4G set $259')],
+ "warranty": '1-year limited warranty on dash cams bought from the DDPAI store; accessories 3 months.',
+ "returns": "The Z60 Pro page promises a 30-day money-back guarantee, but DDPAI's refund policy allows refunds or exchanges only within 14 days of delivery. Email ecommerce@ddpai.com to set up a return before you ship anything.",
+ "summary": "DDPAI's lowest-priced front and rear dash cam with both built-in memory and a card slot. It records 4K front and 1080p rear video and takes a microSD card of up to 512 GB.",
+ "fit": "Drivers who want front and rear video with a backup copy in built-in memory and who don't need a 4K rear camera.",
+ "caveats": ["The rear camera records 1080p. Some headings on DDPAI's page say 4K+2K+1080P, but its spec table lists 1920×1080 for the rear.", "DDPAI's US page doesn't give the eMMC size. DashCamTalk lists 32 GB, half the Z90 Pro's 64 GB.", '4G features need a 4G bundle ($229 for 2CH) and a SIM.', 'Make sure the bundle you choose says Dual-Channel (front + rear) before you check out. The $189 price is for the set without the hardwire kit.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
