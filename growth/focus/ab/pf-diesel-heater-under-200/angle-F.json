@@ -1,5 +1,168 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "F",
+ "gap": "No result ChatGPT got states that, by the makers' own maximum fuel burn, every under-$200 '8 kW' Hcalory and VEVOR portable burns at most about 0.1 gal/h (0.38–0.4 L/h), which is about 3.8–4.0 kW of diesel energy going in. The BougeRV 5 kW burns 0.53 L/h, about 5.3 kW, which makes it the only portable inside $200 whose fuel burn backs a 5 kW rating. It also doesn't state that ChatGPT's 'best overall' Hcalory TB2S is sold out and that the LF Bros N2 costs $219.99 on Amazon today.",
+ "standout": 3,
+ "standout_why": "Compared against shopandspot (cited; lists TB2S $179.99, HBU-3, HBS-3, BougeRV $199.99, all at maker ratings, and says 'We haven't tested them'), shelterinsider VEVOR review (cited; calls 8 kW 'a heating-power label, not a measured output' but gives no number), gearranking HBU1S vs LF Bros N2-T (cited; turns fuel burn into kW only for the N2-T, 1.9 kW, priced $359.99) and 4wdtalk (cited; says 8 kW badges are 'closer to 5kW' with no figure per model). None turns the under-$200 models' published fuel burn into kW. None notes that TB2S is sold out or that the N2 is over $200. minormania returned 403 directly and served a bot check through the proxy.",
+ "decides": "The pick changes. ChatGPT's best overall (TB2S) can't be bought today, and its 'frequent use' pick (LF Bros N2) is $219.99, over the line. Ranked on heat output first (by fuel burn), the BougeRV 5 kW ({price:bougerv-diesel-heater-5kw} store, heater-only variant $199.99 on 2026-12-11, so inside $200 by one cent at the store) is the only under-$200 portable whose rated output its fuel burn supports. It wins the question below 9,842 ft. Ranked on price and altitude, the Hcalory TC2S ({after:hcalory-tc2s}) wins the high-altitude and lowest-price segment: automatic adjustment to 18,000 ft, AC/DC adapter in the box, but at most about 3.8 kW of fuel energy in. The Hcalory TB2 ($189.99, 6 L) adds tank size, but its altitude mode is set by hand in the app and it burns no more fuel than the TC2S. VEVOR's $114.67 to $129.95 all-in-ones are the budget fallback, and the one I opened is capped at 9,842 ft.",
+ "candidates": [
+  "BougeRV 5kW Portable Diesel Heater (110V/12V, 2026)",
+  "Hcalory TC2S",
+  "Hcalory TB2",
+  "Hcalory TB2S",
+  "Hcalory TB2S+",
+  "Hcalory HBU-3 (split)",
+  "Hcalory HBH-3",
+  "Hcalory HBS-3",
+  "Hcalory HBH-3S",
+  "Hcalory HBU1S (split)",
+  "Hcalory UNIT 2 (split)",
+  "VEVOR 8KW all-in-one Bluetooth CO alarm (Horizontal)",
+  "VEVOR Portable Diesel Air Heater 8KW 5L (p_010821829789)",
+  "LF Bros N2",
+  "BougeRV 5kW PRO",
+  "Hcalory TB MAX2",
+  "Hcalory TB3"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Diesel lower heating value",
+   "value": "128,488 Btu/gal = 37.66 kWh/gal = 9.95 kWh/L",
+   "source": "https://afdc.energy.gov/fuels/properties",
+   "source_title": "Alternative Fuels Data Center: Fuel Properties Comparison",
+   "read": "2026-12-11",
+   "note": "Conventional (low sulfur) diesel LHV. 128,488 / 3,412.14 Btu per kWh = 37.66 kWh/gal; / 3.785 L = 9.95 kWh/L. Used below to turn each maker's maximum fuel burn into fuel energy input, which caps the heat delivered (combustion efficiency is below 100%)."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (110V/12V, 2026)",
+   "label": "Store price, heater-only variant",
+   "value": "$199.99 (compare-at $289.99), available; +Carrying Bag $269.99, +JuiceGo $359.99, +266Wh Battery $399.99",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "Read from the product .js through r.jina.ai (the HTML page returned 500 through the proxy) and from storecheck search. Our record shows $209.99 store price read 12-10, so the store price has dropped $10 and the $199.50 link price was cart-tested against the old price. Needs a new cart test. The .js has no sale tags and the page gave no sale end date."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (110V/12V, 2026)",
+   "label": "Fuel energy at maximum burn",
+   "value": "about 5.3 kW (0.53 L/h × 9.95 kWh/L)",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "0.18–0.53 L/h is BougeRV's figure (also in our record). Fuel energy input is the most heat it can give out, so a 5 kW rating is consistent with it. Maker's claim; no named reviewer has measured it."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Store price and stock, Black US",
+   "value": "$149.99 (compare-at $229.99), available=true",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient",
+   "read": "2026-12-11",
+   "note": "The page text also says 'Ultra Low Price of Black Version: $129.99', but the buy box shows $149.99. The page shows 'Add to cart Pre-order', '15-30 Business Days for All Pre-Orders' and 'Will not ship until [19041994]', but the same text appears on every Hcalory product page, while storecheck/.js report available=true. Page: AC-DC adapter in the box, 'auto-adjusts to elevations up to 18000 ft'."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Fuel energy at maximum burn",
+   "value": "about 3.8 kW (0.1 gal/h × 37.66 kWh/gal)",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient",
+   "read": "2026-12-11",
+   "note": "0.03–0.1 gal/h is Hcalory's figure (our record). Rated '8 kW' by the maker, yet at full burn the fuel holds less than half that, so it is 5 kW class or below. This matches the rule's Technology Man figure of about 4.25 kW for an 8 kW-rated Hcalory."
+  },
+  {
+   "product": "Hcalory TB2",
+   "label": "Store price, stock, altitude, fuel energy",
+   "value": "$189.99 (compare-at $259.99), available=true; 6 L; altitude mode turned on in the app, 'Plateau Mode Altitude Reference: 20000ft'; 0.036–0.1 gal/h = about 3.8 kW fuel energy at max",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2, 6L All In One bluetooth Control",
+   "read": "2026-12-11",
+   "note": "Same template pre-order text as TC2S. Package list includes 'AC-DC power apply*1'. The page never says auto start-stop for TB2 (only for TB2S). Not in our catalogue; it would be a new record under awin:hcalory."
+  },
+  {
+   "product": "Hcalory TB2S",
+   "label": "Stock",
+   "value": "Sold out at $189.99 (Notify me form), available=false",
+   "source": "https://www.hcalory.com/products/tb2s-diesel-heater-toolbox-2s-6l-app-control-upgraded",
+   "source_title": "TB2S Diesel Heater Toolbox 2s, 6L APP Control Upgraded",
+   "read": "2026-12-11",
+   "note": "ChatGPT's 'Best overall' at $179.99, taken from shopandspot's 2026-11-18 price. It is sold out today and its price is now $189.99. TB2S+ ($199.99) is also available=false (storecheck search). Automatic altitude to 18,000 ft on the TB2S page."
+  },
+  {
+   "product": "Hcalory HBU-3 (split)",
+   "label": "Store price",
+   "value": "$149.99 (compare-at $199.99), available (10 L option)",
+   "source": "https://www.hcalory.com/products/hbu-3-diesel-heater-8kw-12v-fuel-efficient-for-camper-van",
+   "source_title": "HBU-3 Diesel Heater, 8KW 12V Fuel Efficient for Camper Van",
+   "read": "2026-12-11",
+   "note": "ChatGPT's 'permanent installation' card at $149.99 matches. It is a split heater that needs installing, 12 V only (shopandspot), so it loses for anyone who wants a portable."
+  },
+  {
+   "product": "Hcalory HBH-3 / HBS-3 / HBH-3S / HBU1S / UNIT 2",
+   "label": "Store prices",
+   "value": "HBH-3 $149.99; HBS-3 $159.99; HBH-3S $169.99 (0.1–0.36 L/h = 3.6 kW fuel energy max; auto altitude 3,280–16,404 ft); HBU1S split $109.99 (manual 8,202/16,400 ft modes); UNIT 2 split $179.99 (15 L external tank)",
+   "source": "https://www.hcalory.com/products/hbh-3s-diesel-heater-all-in-one-8kw-12v-24v-for-rv",
+   "source_title": "HBH-3S Diesel Heater, All-in-One 8KW 12V/24V for RV",
+   "read": "2026-12-11",
+   "note": "All available per storecheck search of hcalory.com. All are rated '8 kW', so 5 kW class per the rules. HBU1S and UNIT 2 are split install heaters."
+  },
+  {
+   "product": "VEVOR Portable Diesel Air Heater 8KW 5L (p_010821829789)",
+   "label": "Price, altitude, draw, fuel energy",
+   "value": "$129.95 (struck $169.90, deal ends Dec 30); in stock; below 9,842 ft (page doesn't say auto or manual); 200 W start / 40 W rated (VEVOR Q&A); 0.16–0.4 L/h = about 4.0 kW fuel energy max; AC adapter included per description",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-heater-portable-diesel-air-heater-8kw-dc-12v-24v-all-in-one-1-1-gal-p_010821829789",
+   "source_title": "VEVOR Portable Diesel Air Heater - 8KW, 12V, 5L, 1.1 Gal",
+   "read": "2026-12-11",
+   "note": "It was among ChatGPT's results (ranks 4 and 8). Tank size conflicts on the page (1.1 gal/4 L in specs vs 5 L in title). VEVOR is a program brand, so no Amazon row."
+  },
+  {
+   "product": "VEVOR 8KW all-in-one Bluetooth CO alarm (Horizontal)",
+   "label": "Price",
+   "value": "$114.67 (struck $134.90)",
+   "source": "https://www.vevor.com/s/lf-bros-diesel-heater",
+   "source_title": "VEVOR LF Bros Diesel Heater - Efficient Heating Solutions",
+   "read": "2026-12-11",
+   "note": "ChatGPT's 'best bang for your buck' card. The search page (which ChatGPT cited) has no LF Bros product, only VEVOR units, and gives no product URL for this item, so I couldn't open its spec page. The Vertical twin is $105.18 on the same page."
+  },
+  {
+   "product": "LF Bros N2",
+   "label": "Amazon price",
+   "value": "$219.99 (list $249.99), in stock, sold by LF Bros Official Store, ships from Amazon; delivery Dec 16",
+   "source": "https://www.amazon.com/dp/B0CBTN3HC1",
+   "source_title": "LF Bros 5KW Diesel Heater, 12V/24V/110V Diesel Parking Air Heater",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai (amzcheck returned price null). Model N2, 5 L, 0.18–0.53 L/h (= 5.3 kW fuel energy, same as BougeRV), 110 V transformer included, non-returnable (hazmat). $19.99 over the line, so it is left out as just short. B0DK78NFVR is a two-heater bundle at $639, not the N2. I couldn't read LF Bros's own store."
+  },
+  {
+   "product": "BougeRV 5kW PRO",
+   "label": "Store price",
+   "value": "$329.99 (compare-at $599.99), available",
+   "source": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "From storecheck search. Over $200; the step up for altitude (18,000 ft per the 12-08 map)."
+  },
+  {
+   "product": "Hcalory TB MAX2 / TB3",
+   "label": "Store price",
+   "value": "$289.99 each (compare-at $399.99)",
+   "source": "https://www.hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+   "source_title": "TB MAX2 Diesel Heater, 7.9L App Carbon Clean 65H Runtime",
+   "read": "2026-12-11",
+   "note": "Out of band. Our tb-max2 record shows $299.99 read 12-10, so the store price has dropped to $289.99."
+  }
+ ],
+ "unsourced": [
+  "Altitude ceiling and spec page for the VEVOR $114.67 Horizontal CO-alarm unit: the cited VEVOR search page carries no product URL for it.",
+  "LF Bros N2 price on LF Bros's own US store: storecheck failed on lfbros.com and web search showed no official-store page. Only Amazon was read.",
+  "LF Bros N2 altitude ceiling: the Amazon summary gave '5,000 ft', but I didn't confirm it in the spec text, so it is left out.",
+  "Measured heat output (kW) for any under-$200 model: no named reviewer has measured BougeRV, TC2S, TB2 or VEVOR. The kW figures above are fuel energy input calculated from the makers' fuel rates, not measured heat.",
+  "A sale end date for BougeRV's $199.99 price: the .js has no sale tags and the HTML page returned 500 through the proxy.",
+  "TC2S and TB2 electrical draw in watts or amps: neither Hcalory page states it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 33,
+  "cost_usd_list": 2.446275400000001
+ }
 }

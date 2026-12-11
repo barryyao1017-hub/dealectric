@@ -1,5 +1,117 @@
 {
- "status": "error",
- "reason": "You've hit your weekly limit · resets 4pm (America/Los_Angeles)",
- "model": "claude-opus-5-5"
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the BougeRV 5 kW '110V/12V' heater really runs on 12 V only, with no AC adapter named on its maker page, and that it needs a 12 V port that can deliver at least 15 A at peak (so a 10 A car outlet like the BLUETTI AC180's is below BougeRV's stated minimum). The Hcalory TC2S and TB2 both list an AC-DC adapter in the box for wall-outlet use.",
+ "standout": 2,
+ "standout_why": "I compared against shopandspot.com (cited; it says only the TB2S comes with an AC-DC supply and gives no amp figure for any 12 V port), shelterinsider.com VEVOR review (cited; it gives a 15 A minimum for VEVOR units only, not for BougeRV or Hcalory), gearranking.com HBU1S vs N2-T (cited; it covers only price, ratings and tank, with no power-input pairing) and 4wdtalk.com (cited; it gives about 100 W startup with no port amps and no adapter contents). minormania.com returned 403. None of them covers BougeRV, BougeRV's 15 A port rule, which power-station outlets fall short of it, or which Hcalory remote works with which model.",
+ "decides": "It splits the pick by power source instead of reversing it. A shopper who wants to plug in at a garage or house outlet should take the Hcalory TC2S or TB2, because the adapter is in the box. A shopper running from a battery or power station can take the BougeRV only if its 12 V port is rated 15 A or more at peak; a 10 A car outlet (AC180) is below that. On holding a set temperature (buyer criterion 6), Hcalory's CO/temperature-sensing remote is listed for the TC2S but not for the TB2, which strengthens the TC2S at $135 through our link.",
+ "candidates": [
+  "Hcalory TC2S",
+  "Hcalory TB2",
+  "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)"
+ ],
+ "findings": [
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Working voltage and current (maker spec table)",
+   "value": "12 V; 5–6 A running, 12 A when igniting; 150 W start, 10–60 W running",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai at offset 100000, where the spec table sits. The spec table lists only 12 V even though the title and description say 'dual 110V/12V power options'."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Power-station 12 V port requirement (maker FAQ)",
+   "value": "12 V DC port with 15 A or more peak output when using the cigarette-lighter-to-XT60 cable (BougeRV 266Wh Battery named as an example)",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "FAQ quote: 'When using the Cigarette Lighter to XT60 cable, ensure your power station's 12V DC port supports a 15A+ peak output'. Amazon B0HDSQ5FMS says the same: 'XT60 adapter requires 12V 15A+'."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "AC adapter in box",
+   "value": "None listed. The four store variants are Diesel Heater $199.99, +Carrying Bag $269.99, +JuiceGo Power $359.99 and +266Wh Battery $399.99, and none includes an AC adapter. The words 'adapter', 'inverter' and 'package' do not appear in the product content.",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater.js",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater (variant JSON)",
+   "read": "2026-12-11",
+   "note": "The only items the page says are excluded is the exhaust extension ('not included'). The store price for the bare heater variant is now $199.99, down from $209.99 on 12-10. Our $199.50 link figure was cart-tested at the old price, so the cart test needs redoing."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Altitude ceiling",
+   "value": "3,000 m / 9,842 ft maximum (no automatic or manual mode stated)",
+   "source": "https://www.bougerv.com/products/5kw-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-11",
+   "note": "The spec row says 'Altitude | Max:3000M' and a slideshow caption says 'Max Altitude: 9842ft'."
+  },
+  {
+   "product": "general (BLUETTI AC180 as a power source)",
+   "label": "12 V car outlet rating",
+   "value": "1 × 12 V / 10 A car outlet (regulated); 4 × 120 V AC, 1,800 W total",
+   "source": "https://www.bluettipower.com/products/ac180",
+   "source_title": "BLUETTI AC180 Portable Power Station",
+   "read": "2026-12-11",
+   "note": "10 A is below BougeRV's stated 15 A+ peak, so by BougeRV's own rule the AC180's car outlet is not a supported 12 V source for this heater. The AC180's AC outlets are a separate path, and BougeRV gives no AC adapter to use them. The page showed US$499.00."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Power input and AC adapter (US variant)",
+   "value": "12 V/24 V DC and 110–120 V AC; package list includes 'AC-DC Power Apply' and a controller extension cord",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient",
+   "read": "2026-12-11",
+   "note": "Description quote: 'Included AC/DC adapter lets you power the heater from standard household outlets or RV power sources.' The EU variant is 220–240 V AC. Variant JSON: Black/US Plug $149.99 available; Gray/US $159.99 available; EU and UK variants unavailable. The page shows a 'Pre-order' button with the placeholder 'Will not ship until [19041994]', while the variant JSON shows available=true. The page text still says '$129.99' for Black, which is a known trap."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Altitude",
+   "value": "Automatic adjustment up to 18,000 ft (5,000 m)",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "TC2S Diesel Heater Toolbox Compact 2S, 5L Higher Fuel Efficient",
+   "read": "2026-12-11",
+   "note": "FAQ 2 quote: 'auto-adjusting altitude mode that works reliably up to 18,000 ft (5,000 m)'. The spec row says 'Altitude Reference: 18000ft / 5.0KM'."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Wireless temperature-sensing remote with CO alarm: which models it fits",
+   "value": "Fits TB MAX, TB2S, TB2S+ and TC2S. Not applicable to TB MAX2, TB3, HBS-3S, HBH-3S, HBS-3 or HBH-3. $35.99 (was $39.99), out of stock and on pre-order, 15–30 business days",
+   "source": "https://www.hcalory.com/products/remote-control-wireless-temp-sensing-with-co-alarm",
+   "source_title": "Remote Control, Wireless Temp Sensing with CO Alarm",
+   "read": "2026-12-11",
+   "note": "The TC2S page FAQ 10 confirms it fits TC2S, TB2S, TB2S+ and TB MAX, and FAQ 8 says it is 'sold separately'. The TC2S package list also includes a 'Remote control *1', which is the basic remote. TB2 appears in neither the compatible nor the not-applicable list. TB MAX2, which we list, is named as not applicable."
+  },
+  {
+   "product": "Hcalory TB2",
+   "label": "Power input, AC adapter and altitude mode",
+   "value": "12 V/24 V DC plus 110/220 V AC; package includes 'AC-DC power apply*1', remote control and LCD switch. Altitude mode is switched on from the app, with a 'Plateau Mode Altitude Reference' of 20,000 ft.",
+   "source": "https://www.hcalory.com/products/tb2-diesel-heater-toolbox2-6l-all-in-one-bluetooth-control",
+   "source_title": "TB2 Diesel Heater Toolbox2, 6L All In One bluetooth Control",
+   "read": "2026-12-11",
+   "note": "The only variant is 'TB2 / Smart Control+US Plug' at $189.99 (compare-at $259.99), and the variant JSON shows available=true. The page shows a 'Pre-order' button and an 'Out of stock' link with the same '[19041994]' placeholder, so stock is ambiguous; the 12-09 read showed 15–30 business days for pre-orders. The page does not say whether the altitude mode is automatic; the FAQ says to 'activate altitude mode directly from your smartphone'. TB2 has no record in our catalogue yet. Rated power '8KW', so treat it as 5 kW class per the cluster rules."
+  },
+  {
+   "product": "BougeRV 5kW Portable Diesel Heater (2026, 110V/12V)",
+   "label": "Amazon listing (for reference only; BougeRV is a program brand, so no Amazon row)",
+   "value": "$189.99 (list $289.99), sold by BougeRV, ships from Amazon, delivery Thursday Dec 17, non-returnable (hazmat)",
+   "source": "https://www.amazon.com/BougeRV-Portable-Parking-Control-Outdoor/dp/B0HDSQ5FMS",
+   "source_title": "BougeRV 5KW Diesel Heater, 5L Portable Air Diesel Parking Heater, 2026",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. Amazon is now below the $199.50 link figure from the 12-11 cart test. The store's own price fell to $199.99 today, so our link price needs a fresh cart test (5% BV05 on $199.99 would come to about $189.99, which is untested)."
+  }
+ ],
+ "unsourced": [
+  "Hcalory TC2S and TB2 start-up and running electrical draw and any power-station 12 V port amp requirement: neither product page, FAQ nor package list states them, and a web search found no hcalory.com power-station guidance. I did not try the manuals (manuals.plus returned 403 on 12-09).",
+  "AC adapter output rating (V/A) for the adapters in the Hcalory TC2S and TB2 boxes: not on either product page.",
+  "What BougeRV means by '110V' on the 5 kW: the spec table, FAQ and variant list name no AC adapter or AC input, and the manual PDF is image-only (12-09 read).",
+  "Whether the Hcalory TB2 accepts the wireless temperature-sensing CO remote: the remote's page names neither TB2 nor W1 as compatible or not applicable.",
+  "Anker SOLIX C1000 Gen 2 and BLUETTI Elite 30 V2 12 V car-outlet amp ratings: both maker URLs I tried returned 404 through the proxy."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 24,
+  "cost_usd_list": 1.8809954
+ }
 }
