@@ -1,0 +1,154 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The rival pages say a battery's 1-second surge rating covers 'inverter start' or motor inrush. None of them explains that a 24V inverter's DC capacitors pull a spike of several hundred to over 1,000 A at the moment of connection, that the BMS reads this as a short circuit, or that a 47 Ω pre-charge resistor fixes it. The only inverter point they cover is the 100 A to 2,560 W running limit, and this page separates that from the hook-up spike.",
+ "slug": "why-battery-shuts-off-when-connecting-24v-inverter",
+ "must": [
+  "Redodo 24V 200Ah",
+  "47 Ω resistor"
+ ],
+ "products": [],
+ "page": {
+  "title": "Why Your Battery Shuts Off When You Connect a 24V Inverter (the 1,000 A Hook-Up Spike)",
+  "h1": "Why does my battery shut off when I connect a 24V inverter? The 1,000 A spike and the 47 Ω fix",
+  "desc": "A 24V inverter's capacitors can pull over 1,000 A at hook-up, which trips the battery's BMS. Here is how to pre-charge with a 47 Ω resistor, and which 24V batteries can run a 3,000 W inverter.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Your battery shuts off because the 24V inverter's capacitors pull a spike of several hundred to over 1,000 A when you connect it, and the BMS reads it as a short circuit. Pre-charge via a 47 Ω resistor for 5-10 s. If it trips under load, use a 200 A BMS like the Redodo 24V 200Ah.</p>",
+  "columns": [
+   [
+    "bms",
+    "BMS current: continuous (1-second surge)"
+   ],
+   [
+    "inverter",
+    "AC load at full BMS current (24 V, 90% inverter efficiency)"
+   ],
+   [
+    "energy",
+    "Energy"
+   ],
+   [
+    "cold",
+    "Cold charging"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "redodo-redodo-24v-200ah",
+    "model": "Redodo 24V 200Ah LiFePO4",
+    "cells": {
+     "bms": "200 A (800 A for 1 s)",
+     "inverter": "About 4,320 W (maker rates 5,120 W)",
+     "energy": "5,120 Wh",
+     "cold": "Charges at 32-122 °F; no heater",
+     "price": "$889.99 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "vatrer-vatrer-24v-200ah-heated",
+    "model": "Vatrer 24V 200Ah Heated",
+    "cells": {
+     "bms": "200 A continuous",
+     "inverter": "About 4,320 W (maker rates 5,120 W)",
+     "energy": "5,120 Wh",
+     "cold": "Heats itself from a charger over 5 A at 32 °F or below; charging starts above 41 °F",
+     "price": "$899.99 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "litime-liheat-24v-230ah-self-heating",
+    "model": "LiTime LiHeat 24V 230Ah Dual-Mode Self-Heating",
+    "cells": {
+     "bms": "200 A (1,000 A for 1 s)",
+     "inverter": "About 4,320 W (maker rates 5,120 W)",
+     "energy": "5,888 Wh",
+     "cold": "Dual-mode self-heating (from the charger or from the battery itself)",
+     "price": "$1,119.99 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "litime-24v-100ah-bluetooth-low-temp-cut-off",
+    "model": "LiTime 24V 100Ah Bluetooth (low-temp cut-off)",
+    "cells": {
+     "bms": "100 A (500 A for 1 s)",
+     "inverter": "About 2,160 W (maker rates 2,560 W)",
+     "energy": "2,560 Wh",
+     "cold": "Stops charging below 32 °F; starts again at 41 °F",
+     "price": "$539.99 (maker, 2026-12-08)"
+    }
+   },
+   {
+    "slug": "redodo-24v-100ah-lifepo4-battery",
+    "model": "Redodo 24V 100Ah LiFePO4",
+    "cells": {
+     "bms": "100 A (400 A for 1 s)",
+     "inverter": "About 2,160 W (maker rates 2,560 W)",
+     "energy": "2,560 Wh",
+     "cold": "Charges at 32-122 °F; no heater",
+     "price": "$469.99 (maker, 2026-12-08)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>A battery that shuts off the instant you connect the cables is tripping on the hook-up spike (next section). A battery that powers the inverter and then cuts out when a big load starts is hitting its BMS current limit. The table covers the second case. Here is the arithmetic behind it.</p><ul><li><strong>Running current:</strong> 3,000 W ÷ (24 V × 0.9) ≈ 139 A, which is more than any 100 A BMS. 2,000 W ÷ (24 V × 0.9) ≈ 93 A, which fits. Ryzzun's LiTime 24V 100Ah review works the 2,000 W case the same way and gets about 93 A.</li><li><strong>Full BMS current as AC watts:</strong> 100 A × 24 V × 0.9 ≈ 2,160 W, and 200 A × 24 V × 0.9 ≈ 4,320 W. The makers' 2,560 W and 5,120 W ratings use 25.6 V and leave out inverter losses.</li><li><strong>Pre-charge current:</strong> 25.6 V ÷ 47 Ω ≈ 0.54 A at first, and 25.6² ÷ 47 ≈ 14 W of heat in the resistor at the start. Epoch asks for a 50 W resistor at minimum (100 W recommended).</li><li><strong>Cost per kWh:</strong> Redodo 24V 200Ah $889.99 ÷ 5.12 ≈ $174. Vatrer 24V 200Ah Heated $899.99 ÷ 5.12 ≈ $176. Redodo 24V 100Ah $469.99 ÷ 2.56 ≈ $184. LiTime LiHeat 24V 230Ah $1,119.99 ÷ 5.888 ≈ $190. LiTime 24V 100Ah Bluetooth $539.99 ÷ 2.56 ≈ $211.</li></ul><table><thead><tr><th>Your setup</th><th>Fits</th></tr></thead><tbody><tr><td>24V inverter up to about 2,000 W, mild climate</td><td>Redodo 24V 100Ah</td></tr><tr><td>Up to about 2,000 W, freezing nights, app monitoring</td><td>LiTime 24V 100Ah Bluetooth</td></tr><tr><td>3,000 W-class inverter, cheapest per kWh</td><td>Redodo 24V 200Ah {buy:redodo-redodo-24v-200ah}</td></tr><tr><td>3,000 W-class inverter, charging below freezing</td><td>Vatrer 24V 200Ah Heated {buy:vatrer-vatrer-24v-200ah-heated}</td></tr></tbody></table><h2>Why the battery trips at hook-up, and the pre-charge fix</h2><p>A 24V inverter has large capacitors across its DC input. When you close the battery switch they are empty, and for a moment they draw as much current as the cables, the connections and the battery's own internal resistance allow. Epoch Batteries' technical guide puts it plainly: \"Large inverter DC bus capacitors can look like a short circuit at the exact moment of connection.\" A LiFePO4 BMS sees that spike as a severe overcurrent and shuts the battery off to protect the cells. Epoch says the shutdown is the BMS doing its job, not a sign that the battery is faulty, and that the BMS responds within milliseconds.</p><p>Epoch's 24V example is two of its 230Ah batteries in parallel feeding a Victron MultiPlus-II 24/3000. Epoch says that setup could produce a spike of \"several hundred to over a thousand amps\", which is enough to trigger the BMS's overcurrent protection. Since even a 460 Ah bank is at risk, a bigger battery alone does not cure the hook-up spike. The 1-second surge ratings in the table (400 A to 1,000 A) describe how long a battery tolerates a heavy load. They do not promise that the short-circuit protection will ignore a capacitor spike. Turning the inverter's ON/OFF switch to off does not help either: Epoch notes that the switch does not isolate the DC input capacitors from the battery.</p><p>The fix is to fill the capacitors slowly before the main connection closes. Epoch's 24V values are a 47 Ω resistor rated 50 W minimum (100 W recommended), wired with a momentary push button (not a latching switch) across the main positive disconnect:</p><ol><li>Leave the main battery disconnect open and switch the battery on.</li><li>Press and hold the pre-charge button for 5 to 10 seconds.</li><li>While still holding the button, close the main disconnect.</li><li>Release the button.</li></ol><p>Epoch calls these values application-specific examples, not universal rules. Check them against your own battery, inverter, cable run and the applicable standards (Epoch cites ABYC E-11 and NFPA 1192) before you wire anything.</p><h2>Not recommended</h2><p>A single 24V 100Ah battery with a 100 A BMS running a 3,000 W inverter. Pre-charging gets the inverter started, but at full load the inverter pulls about 139 A, so the BMS will cut out again as soon as a big load starts. Redodo's own 24V 100Ah listing says it is not for high-power uses such as water pumps or electric jacks. Either keep the inverter around 2,000 W or move to one of the 200 A packs above.</p>",
+  "sources": [
+   [
+    "Capacitor-inrush mechanism, 24V spike of several hundred to over 1,000 A, 47 Ω / 50-100 W / 5-10 s pre-charge steps, ON/OFF switch does not isolate the capacitors (Epoch Batteries, read 2026-12-08)",
+    "https://www.epochbatteries.com/pages/why-your-lithium-battery-shuts-down-when-connected-to-an-inverter"
+   ],
+   [
+    "Redodo 24V 200Ah: $889.99, 200 A continuous, 800 A for 1 s, 5,120 Wh, charges at 32-122 °F (maker, read 2026-12-08)",
+    "https://www.redodopower.com/products/redodo-24v-200ah-lifepo4-battery-5-12kwh-5-12kw"
+   ],
+   [
+    "Redodo 24V 100Ah: $469.99, 100 A continuous, 400 A for 1 s, 2,560 Wh, not for high-power uses (maker, read 2026-12-08)",
+    "https://www.redodopower.com/products/24v-100ah-lifepo4-battery"
+   ],
+   [
+    "Vatrer 24V 200Ah Heated: $899.99, 200 A continuous, 5,120 W, self-heating at 32 °F or below, charging above 41 °F (maker, read 2026-12-08)",
+    "https://www.vatrerpower.com/products/vatrer-24v-200ah-lithium-battery-built-in-200a-bms-5000-cycles-low-temp-cutoff-lifepo4-batteries"
+   ],
+   [
+    "LiTime 24V 100Ah Bluetooth: $539.99, 100 A continuous, 500 A for 1 s, 2,560 W, charge stops below 32 °F and starts again at 41 °F (maker, read 2026-12-08)",
+    "https://www.litime.com/products/litime-24v-100ah-lifepo4-rv-marine-battery-with-bluetooth"
+   ],
+   [
+    "LiTime LiHeat 24V 230Ah: $1,119.99, 200 A continuous, 1,000 A for 1 s, 5,888 Wh, dual-mode self-heating (maker, read 2026-12-08)",
+    "https://www.litime.com/products/24v-230ah-smart-self-heating-lithium-battery"
+   ],
+   [
+    "2,000 W inverter draws about 93 A at 24 V (2,000 ÷ 24 ÷ 0.9) (Ryzzun review, read 2026-12-08)",
+    "https://ryzzun.com/litime-24v-100ah-battery-review/"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "Why does my battery shut off when I connect a 24V inverter?",
+  "best 24V 100Ah LiFePO4 battery comparison Victron Epoch LiTime 2026",
+  "best 24V 100Ah LiFePO4 batteries comparison specs warranty low temperature protection 2026"
+ ],
+ "query": "Why does my battery shut off when I connect a 24V inverter?",
+ "oneoff": {
+  "from": "c1113-24v-lifepo4",
+  "angle": "D",
+  "sibling_question": "best 24v lifepo4 battery",
+  "date": "2026-12-08"
+ },
+ "verified_changes": 6,
+ "verified_removed": 0,
+ "progbrand_fix": {
+  "errors": [
+   "PROGRAM_BRAND: row \"LiTime LiHeat 24V 230Ah Dual-Mode Self-Heating\" has no record, but LiTime is a brand we have a program with (awin:litime; the store it credits: litime.com). Barry 12-08: such a product is never a rival row and never an Amazon row: it gets a record of ours under the program and our /go/ link, even when Amazon is cheaper. Fix: if one of our existing records is this exact item, use its slug (in the row's slug, and drop any duplicate product from the draft); ours of this brand: litime-12v-14-6v-20a-lifepo4-charger (12V (14.6V) 20A LiFePO4 Charger); litime-12v-14-6v-40a-mountable-charger (12V (14.6V) 40A Mountable Charger); litime-group-24-27-31-marine-battery-box-with-voltmeter (Group 24/27/31 Marine Battery Box with Voltmeter); litime-12v-100ah-tm-group-31-ip65 (12V 100Ah TM (Group 31, IP65)); litime-liheat-24v-230ah-self-heating (LiHeat 24V 230Ah Self-Heating); litime-liheat-12v-320ah-mini-dual-mode-self-heating (LiHeat 12V 320Ah Mini Dual-Mode Self Heating); litime-12v-230ah-bluetooth-lithium-rv-battery (12V 230Ah Bluetooth Lithium RV Battery); litime-48-58-4-v-30a-lifepo4-charger (48(58.4) V 30A LiFePO4 Charger); litime-500a-battery-monitor-with-shunt (500A Battery Monitor With Shunt); litime-500a-smart-battery-shunt-with-bluetooth (500A Smart Battery Shunt with Bluetooth); litime-12v-100ah-xtra-mini (L12V100-100-XTRA-MINI-BT-4-A55); litime-12v-100ah-group-24-bluetooth (L12V100-100-GROUP24-BT-4-A70); litime-12v-100ah-group-31 (L12V100-100-Basic-4-A100); litime-liheat-12v-100ah-group-24 (L12V100-100-GROUP24-HBT-4-A70); litime-48v-100ah-golf-cart-bluetooth (L51.2V100-200-GC-BT1-16-A250); litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58 (48V 100Ah Bluetooth Golf Cart Battery (2C) + LiTime 58.4V 18A charger); litime-like-new-12v-100ah-group-24-bluetooth-open-box ([Like New] 12V 100Ah Group 24 Bluetooth (open-box)); litime-48v-100ah-conversion-kit-58-4-v-18-a-charger-monitor (48V 100Ah Conversion Kit (58.4 V 18 A charger, monitor, hold-down)); litime-12v-100ah-tm-with-bluetooth (12V 100Ah TM with Bluetooth); litime-48v-51-2v-150ah-lithium-golf-cart-and-utv-battery (48V (51.2V) 150Ah Lithium Golf Cart and UTV Battery); litime-24v-100ah-bluetooth-low-temp-cut-off (24V 100Ah Bluetooth (low-temp cut-off)); litime-liheat-12v-165ah-dual-mode-self-heating (LiHeat 12V 165Ah Dual-Mode Self Heating); litime-48-58-4-v-18a-lifepo4-charger-ip65 (48(58.4) V 18A LiFePO4 Charger, IP65); litime-lithium-golf-cart-battery-rs485-monitoring-display (Lithium Golf Cart Battery RS485 Monitoring Display). Otherwise make it a product in the draft's products under program awin:litime with the credited store's US page for the exact item and today's price, stock and warranty read from that page (same shape as the example record below), and point the row at its slug. Only if the credited store does not sell this exact item (say what you read), keep it as it is and add \"program_uncredited\": \"2026-12-08: <why>\" to the row (or the product). Never drop the product just to avoid the work: it is in the honest ranking.",
+   "Example record of ours for LiTime (shape and program): {\"slug\": \"litime-12v-14-6v-20a-lifepo4-charger\", \"brand\": \"LiTime\", \"program\": \"awin:litime\", \"category\": \"battery-charger\", \"name\": \"LiTime 12V (14.6V) 20A LiFePO4 Charger\", \"model\": \"12V (14.6V) 20A LiFePO4 Charger\", \"url\": \"https://www.litime.com/products/12v-20a-lifepo4-battery-charger\", \"price\": 102.99, \"verified\": \"2026-12-08\", \"specs\": [[\"Specs\", \"see the maker's page\"]], \"warranty\": \"See the maker's warranty page\", \"returns\": \"See the store's return policy\", \"summary\": \"LiTime 12V (14.6V) 20A LiFePO4 Charger\", \"fit\": \"\", \"caveats\": []}"
+  ],
+  "log": [
+   "PROGRAM_BRAND: matched the 'LiHeat 24V 230Ah Dual-Mode Self-Heating' row to our existing awin:litime record litime-liheat-24v-230ah-self-heating. On 2026-12-08 I searched litime.com through the r.jina.ai proxy (https://www.litime.com/search/suggest.json?q=24V%20230Ah). It lists only one 24V 230Ah LiHeat product: handle 24v-230ah-smart-self-heating-lithium-battery, 'LiTime LiHeat® 24V 230Ah Dual-Mode Self Heating Lithium Battery'. The other 24V 230Ah listings are the non-heated Group 8D RV and Truck batteries. So our record and the row are the same item. storecheck.py search/product returned HTTP 403, so I read the store through the proxy instead.",
+   "I put slug 'litime-liheat-24v-230ah-self-heating' on the row and removed its 'brand' and 'url' fields. The row now has the same shape as the other rows, and its link resolves to our /go/ link. I set the model to 'LiTime LiHeat 24V 230Ah Dual-Mode Self-Heating'. The draft's products list was empty, so there was no duplicate to remove.",
+   "Checked the row's price against https://www.litime.com/products/24v-230ah-smart-self-heating-lithium-battery.js (through the proxy, read 2026-12-08): the '1 Pack' variant is $1,119.99 and available, which matches the existing cell and source entry. No other cells, text or sources changed."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-11",
+  "pass": true,
+  "g": 633
+ }
+}
