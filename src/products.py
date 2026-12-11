@@ -10131,7 +10131,7 @@ PRODUCTS = [
 
 {"slug": 'viofo-bp100-dash-cam-battery-pack',
  "brand": 'VIOFO',
- "program": 'awin:viofo',
+ "program": 'impact:viofo',
  "category": 'dash-cam',
  "name": 'VIOFO BP100 Dash Cam Battery Pack, 98 Wh LiFePO4 (12.8 V, 7,650 mAh), Bluetooth',
  "model": 'BP100',
@@ -10147,7 +10147,7 @@ PRODUCTS = [
 
 {"slug": 'viofo-ep100-expansion-battery',
  "brand": 'VIOFO',
- "program": 'awin:viofo',
+ "program": 'impact:viofo',
  "category": 'dash-cam',
  "name": 'VIOFO EP100 Expansion Battery for BP100, 98 Wh (12.8 V, 7,650 mAh)',
  "model": 'EP100',
