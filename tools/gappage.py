@@ -202,7 +202,7 @@ def _lit(v) -> str:
 
 def product_text(p: dict) -> str:
     order = ["slug", "brand", "program", "asin", "category", "name", "model", "url", "official_page", "price", "list_price",
-             "verified", "codes_excluded", "specs", "warranty", "returns", "summary", "fit", "caveats"]
+             "verified", "codes_excluded", "program_uncredited", "specs", "warranty", "returns", "summary", "fit", "caveats"]
     p = dict(p)
     if p.get("specs"):
         p["specs"] = [tuple(x) for x in p["specs"]]
