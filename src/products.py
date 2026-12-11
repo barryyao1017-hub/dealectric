@@ -11851,6 +11851,22 @@ PRODUCTS = [
  "fit": 'It suits drivers whose main goal is a readable plate on the car ahead: rideshare and taxi drivers, fleet vans, and anyone who has lost a hit-and-run plate to wide-angle blur. Drivers who want the road behind them covered for about the same money should pick the VIOFO A329S 2CH, which uses the same platform with a 2K rear camera instead of the telephoto.',
  "caveats": ['This kit has no rear camera. Rear coverage needs the RC420 ($89.99), or the A329T 3CH at $519.99, which records the front camera at 4K 30 fps.', 'The telephoto camera points rearward only with the 6 m cable variant. VIOFO says it is mainly for front recording.', 'HDR is off at 4K 60 fps. VIOFO says to switch to 4K 30 fps for HDR.', "Every parking mode needs a hardwire kit, which is not in the box. Only the HK6 ($25.99) supports Hybrid mode and cut-off voltage. VIOFO's A329T page gives no current-draw figure for Low Power Impact Detection.", 'Not in the box: microSD card, hardwire kit, external SSD and USB 3.0 cable. A CPL filter and a car charger are included.', "DashCamTalk notes that it can't record to an SSD and a microSD card at the same time, that some owners had problems with SSDs VIOFO doesn't recommend, and that the cameras can't swivel to record the side windows.", 'At $449.99 it costs more than most two-channel dash cams. DashCamTalk lists the high price as a con.']},
 
+{"slug": 'vevor-2kw-all-in-one-diesel-heater-zm2003',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "category": 'diesel-heater',
+ "name": 'VEVOR 2KW Diesel Heater ZM2003, 12V/24V all-in-one, Bluetooth app, CO alarm, 2 L tank',
+ "model": 'ZM2003',
+ "url": 'https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-12v-24v-2kw-bluetooth-app-remote-control-for-outdoors-p_010820231193',
+ "price": 108.08,
+ "verified": '2026-12-12',
+ "specs": [('Rated heat', '2 kW (maker rating); combustion efficiency ≥90% (maker)'), ('Fuel use', '0.18–0.35 L/h (0.04–0.1 gal/h), maker'), ('Fuel tank', '2 L default variant; 5, 7, 7.5 and 9 L options offered'), ('Altitude', 'Below 9,842.5 ft (3,000 m); the page gives the ceiling only, not whether adjustment is automatic'), ('Power', 'DC 12–24 V; adapter for 110 V included (VEVOR Q&A, 2024-12-04)'), ('CO alarm', 'Alert at 300 ppm, automatic shutdown at 500 ppm')],
+ "warranty": 'The product page states no maker warranty length; it offers an optional paid Xcotton protection plan for 1–3 years',
+ "returns": "The product page says FREE Returns and links to VEVOR's Return & Refund Policy; the page itself gives no return window",
+ "summary": "VEVOR's all-in-one sold as a 2 kW heater. Its maker top burn of 0.35 L/h (0.1 gal/h) holds about 3.5 kW of diesel energy, about the same as heaters sold as 8 kW. It comes with a 110 V adapter. On 2026-12-12 it was $108.08 (list $135.90, deal ends Dec 30), In Stock.",
+ "fit": 'Short heating sessions in a small space from a wall outlet or a 12–24 V battery, below 9,842 ft, at the smallest spend.',
+ "caveats": ["The default 2 L tank lasts about 5.7 h at top burn (2 ÷ 0.35); VEVOR's Q&A says about 7 h per full tank", 'The $108.08 price is a sale that ends Dec 30; list price is $135.90, which is still under $150', 'The page states no start-up or running electrical draw', 'No named reviewer has measured this model']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

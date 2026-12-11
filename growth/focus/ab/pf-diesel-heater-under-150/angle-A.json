@@ -1,0 +1,130 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that, by the makers' own top fuel-burn figures, the VEVOR rated '5 kW' (XMZ-D1, 0.52 L/h) has about 37% more fuel behind it than the Hcalory TC2S rated '8 kW' (0.1 gal/h = 0.38 L/h). It also does not state that VEVOR's '2 kW' ZM2003 lists the same 0.1 gal/h top burn as the TC2S. So under $150 the kW on the box runs in the opposite order to the heat the fuel can supply.",
+ "standout": 2,
+ "standout_why": "gearranking.com/diesel-heaters/under-150 (updated 2026-12-07) gives unexplained '~kW' estimates per model. It lists the VEVOR ZM2003 as an honest 2 kW and the Toolbox Compact 2S at ~2.9 kW, and gives no altitude figures and no fuel-burn method. dealectric.com/best-diesel-heater-under-200 converts burn to kW (AFDC 9.95 kWh/L) for the TC2S, TB2, HBH-3S, VEVOR 8KW and BougeRV, but not for the VEVOR 5 kW XMZ-D1 or the 2 kW ZM2003, which are 2 of ChatGPT's 3 cards. ChatGPT's own table printed the raw L/h figures but still listed the TC2S as '8kW' against the VEVOR's '5kW'. Shelterinsider, shopandspot and 4wdtalk do not convert burn to kW (per our 2026-12-11 reads). None of them pairs the fuel ceiling with what each unit runs on (12 V only versus an AC adapter in the box).",
+ "decides": "It confirms ChatGPT's pick for the most heat under $150: on fuel the VEVOR 5 kW XMZ-D1 is the only one above ~4 kW (5.2 kW fuel input, about 4.4 kW at the 85% efficiency The Technology Man's measurement implies). It also has the highest stated ceiling, 18,045 ft with automatic adjustment. The footnote is the catch: it is 12 V only, and VEVOR's Q&A says it has no wall adapter and draws 10-13 A at start. A shopper heating a garage or tent from a wall outlet should instead take the Hcalory TC2S ({after:hcalory-tc2s} through our link): AC/DC adapter in the box, automatic altitude to 18,000 ft, about 3.8 kW fuel input. The VEVOR '2 kW' ZM2003 ($108.08, adapter included) is not a smaller heater than the TC2S. Its top fuel figure matches the TC2S, but its ceiling stops at 9,842.5 ft. VEVOR is a program brand (awin:vevor), so both VEVOR pages would be added as records under that program. This contradicts the research note that VEVOR has no approved program.",
+ "candidates": [
+  "VEVOR 5kW XMZ-D1 Bluetooth all-in-one (5 L)",
+  "Hcalory TC2S Toolbox Compact 2S",
+  "VEVOR 2kW ZM2003 all-in-one",
+  "VEVOR Portable Diesel Air Heater 8KW 5L",
+  "VEVOR 5kW XMZ-D2 split (10 L)",
+  "Hcalory HBU-3"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Diesel energy content (lower heating value)",
+   "value": "128,488 Btu/gal = 37.66 kWh/gal = 9.95 kWh/L",
+   "source": "https://afdc.energy.gov/fuels/properties",
+   "source_title": "Alternative Fuels Data Center: Fuel Properties Comparison (US DOE)",
+   "read": "2026-12-11",
+   "note": "Low Sulfur Diesel column, LHV 128,488 Btu/gal (HHV 138,490). 128,488 ÷ 3,412 Btu/kWh = 37.66 kWh/gal; ÷ 3.785 L/gal = 9.95 kWh/L. Fuel-limited kW = top burn (L/h) × 9.95 is the most heat the fuel can supply. Delivered heat is lower (×0.85, per The Technology Man's measured 0.50 L/h ≈ 4.25 kW on an 8 kW-rated Hcalory, from the cluster map read 2026-12-08)."
+  },
+  {
+   "product": "VEVOR 5kW XMZ-D1 Bluetooth all-in-one",
+   "label": "Top fuel burn → fuel-limited heat",
+   "value": "0.52 L/h → 5.17 kW fuel input (≈4.4 kW delivered at 85%)",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-5kw-bluetooth-app-lcd-for-car-rv-indoors-p_010516094308",
+   "source_title": "VEVOR 5 KW Diesel Air Heater, Bluetooth App Control All-on-one Diesel Heater with Automatic Altitude Adjustment",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai, because vevor.com redirects this connection to vevor.jp. The spec table gives 'Fuel Consumption 0.16-0.52 L/H', 'Heating Power 5 KW', 'Fuel Tank Volume 5 L/1.3 Gal' and model XMZ-D1. The page description elsewhere says '0.16-0.99 liters per hour', which conflicts, so the spec-table figure is used. 0.52 × 9.95 = 5.17 kW."
+  },
+  {
+   "product": "VEVOR 5kW XMZ-D1 Bluetooth all-in-one",
+   "label": "Altitude ceiling",
+   "value": "Below 5,500 m / 18,045 ft, automatic adjustment",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-5kw-bluetooth-app-lcd-for-car-rv-indoors-p_010516094308",
+   "source_title": "VEVOR 5 KW Diesel Air Heater, Bluetooth App Control All-on-one Diesel Heater with Automatic Altitude Adjustment",
+   "read": "2026-12-11",
+   "note": "'Applicable Altitude: Below 5500 m/18045 ft'. The page says it 'adjusts its operation based on the altitude, so you don't have to manually control it.' This is the maker's rating; nobody has measured it at altitude."
+  },
+  {
+   "product": "VEVOR 5kW XMZ-D1 Bluetooth all-in-one",
+   "label": "Power input / wall use",
+   "value": "12 V only; no AC adapter per VEVOR Q&A; 12 V/3 A running, 10-13 A at start (Q&A recommends ~15 A supply)",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-5kw-bluetooth-app-lcd-for-car-rv-indoors-p_010516094308",
+   "source_title": "VEVOR 5 KW Diesel Air Heater, Bluetooth App Control All-on-one Diesel Heater with Automatic Altitude Adjustment",
+   "read": "2026-12-11",
+   "note": "'Rated Voltage: 12 V', 'Operating Consumption 12V/3A'. The Q&A says it 'can only be connected to a 12V power supply'. The page shows no package list."
+  },
+  {
+   "product": "VEVOR 5kW XMZ-D1 Bluetooth all-in-one",
+   "label": "Price",
+   "value": "$114.90 (struck $114-list shown; new-user $5 off not applied)",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-all-in-one-12v-5kw-bluetooth-app-lcd-for-car-rv-indoors-p_010516094308",
+   "source_title": "VEVOR 5 KW Diesel Air Heater, Bluetooth App Control All-on-one Diesel Heater with Automatic Altitude Adjustment",
+   "read": "2026-12-11",
+   "note": "The proxy drops the decimal point from prices. On the sister page it rendered '$ 120 90' for $120.90, and the summariser read this one as '$90 / $114', so $114.90 is the likely price; ChatGPT's card said $114.90. Re-read the price on the US page before publishing. The word 'Discontinue' appears near the price block and its meaning is unclear, so check whether the item is discontinued. No sale end date shown."
+  },
+  {
+   "product": "VEVOR 5kW XMZ-D2 split (10 L)",
+   "label": "Top fuel burn, ceiling, price",
+   "value": "0.16-0.52 L/h → 5.17 kW fuel input; below 18,045 ft automatic; 10 L tank; 12 V; $120.90",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-bluetooth-app-control-diesel-air-heater-12v-5kw-diesel-heater-with-automatic-altitude-adjustment-remote-control-and-lcd-diesel-parking-heater-for-rv-trailer-camper-van-boat-and-indoors-p_010898790212",
+   "source_title": "VEVOR Diesel Heater 5KW, Diesel Air Heater with Bluetooth App Control, Automatic Altitude Adjustment",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai; the price was rendered '$ 120 90'. Model XMZ-D2, separate 10 L tank, so an installed split heater, not an all-in-one. 'Operating Consumption 12V/3A'. No adapter or package list stated. Same 'Discontinue' word near the price."
+  },
+  {
+   "product": "VEVOR 2kW ZM2003 all-in-one",
+   "label": "Top fuel burn → fuel-limited heat",
+   "value": "0.35 L/h (page also says 0.04-0.1 gal/h) → 3.48-3.77 kW fuel input (≈3.0-3.2 kW delivered)",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-12v-24v-2kw-bluetooth-app-remote-control-for-outdoors-p_010820231193",
+   "source_title": "VEVOR 2kW Diesel Heater, 12V/24V All in One Diesel Air Heater, with Bluetooth APP Control, Remote Control and Display Screen, CO Alarm",
+   "read": "2026-12-11",
+   "note": "Read via r.jina.ai. The page says '2kW 0.18-0.35L/h Consumption' and, in its Why Choose section, 'about 0.04-0.1 gal/h', the same top figure as the TC2S's 0.03-0.1 gal/h. It also states 'Combustion Efficiency: ≥90%'. 0.35 × 9.95 = 3.48 kW, and 0.1 gal/h × 37.66 = 3.77 kW. By VEVOR's own burn figure the '2 kW' is a ~3 kW heater, not smaller than the '8 kW' TC2S."
+  },
+  {
+   "product": "VEVOR 2kW ZM2003 all-in-one",
+   "label": "Price, ceiling, power, stock",
+   "value": "$108.08 (list $135.90, 'Deal ends Dec. 30'); 9,842.5 ft / 3,000 m; DC 12-24 V with an adapter for 110 V included (VEVOR Q&A); 2 L tank base variant; In Stock; CO alarm cut-off at 500 ppm",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-air-heater-12v-24v-2kw-bluetooth-app-remote-control-for-outdoors-p_010820231193",
+   "source_title": "VEVOR 2kW Diesel Heater, 12V/24V All in One Diesel Air Heater, with Bluetooth APP Control, Remote Control and Display Screen, CO Alarm",
+   "read": "2026-12-11",
+   "note": "The page does not say whether altitude adjustment is automatic or manual. Tank selector offers 2/5/7/7.5/9 L, and $108.08 is the price shown for the default variant. The page gives no start or running watt draw. Model ZM2003. The price is below $150 only at the sale price; at the $135.90 list it is still under $150."
+  },
+  {
+   "product": "Hcalory TC2S Toolbox Compact 2S",
+   "label": "Top fuel burn → fuel-limited heat, ceiling, power, price",
+   "value": "0.03-0.1 gal/h → 3.77 kW fuel input (≈3.2 kW delivered) against an '8 kW' rating; automatic to 18,000 ft; 12/24 V DC and 110-120 V AC with AC/DC adapter included; Black US $149.99 available, Gray US $159.99",
+   "source": "https://www.hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "Hcalory TC2S Diesel Heater Toolbox Compact 2S 5L",
+   "read": "2026-12-11",
+   "note": "Read from the product .js via r.jina.ai. The EU spec gives 0.12-0.36 L/h (3.58 kW). 0.1 × 37.66 = 3.77 kW. Price through our link is {after:hcalory-tc2s} with HCALORY-SAS2 (cart-tested 2026-12-11 per the record). Only Black US is under $150; Gray US is $159.99. The page gives no electrical draw."
+  },
+  {
+   "product": "VEVOR Portable Diesel Air Heater 8KW 5L",
+   "label": "Top fuel burn → fuel-limited heat",
+   "value": "0.4 L/h → 3.98 kW fuel input (≈3.4 kW delivered) against an '8 kW' rating; 9,842 ft; adapter included; $129.95 (deal ends Dec 30)",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/p_010821829789",
+   "source_title": "VEVOR Portable Diesel Air Heater, 8KW, 12V/24V, all-in-one, 5 L, CO alarm",
+   "read": "2026-12-11",
+   "note": "These figures come from our record vevor-portable-diesel-heater-8kw-5l, read earlier on 2026-12-11; this pass did not re-open the page. 0.4 × 9.95 = 3.98 kW. VEVOR Q&A: 200 W start, 40 W rated."
+  },
+  {
+   "product": "Hcalory HBU-3",
+   "label": "Top fuel burn → fuel-limited heat",
+   "value": "0.36 L/h → 3.58 kW fuel input against an '8 kW' rating; automatic 3,280-16,404 ft; $149.99; split, 12 V, no sourced 120 V wall path",
+   "source": "https://www.hcalory.com/products/hbu-3",
+   "source_title": "Hcalory HBU-3 Diesel Heater (record hcalory-hbu-3)",
+   "read": "2026-12-11",
+   "note": "Figures come from our record and from Hcalory storecheck search text read earlier on 2026-12-11. hcalory storecheck returned 403 on this pass, so the product page URL here is the record's and was not re-opened."
+  }
+ ],
+ "unsourced": [
+  "A calibration figure for an honestly rated branded 2 kW heater (an Espar Airtronic D2 burns 0.28 L/h at 2.2 kW). I found it only in search snippets. The bergstrominc.com Airtronic D2-D4 manual PDF was compressed and unreadable, extracting it with pdftotext needed approval, and reimo.com's D2 page returned 404.",
+  "Whether the 'Discontinue' word near the price on both VEVOR XMZ-D1/XMZ-D2 pages (read via r.jina.ai) means the item is discontinued, and the exact XMZ-D1 price. The proxy drops the decimal point, and vevor.com loops between .com and .jp on a direct read.",
+  "Whether the VEVOR 2kW ZM2003's 9,842.5 ft ceiling is automatic or manual adjustment: the page states only the figure.",
+  "Electrical draw (start and running watts) for the Hcalory TC2S and VEVOR ZM2003: neither page states it.",
+  "A measured heat output or fuel burn for any of the under-$150 units (XMZ-D1, ZM2003, TC2S). No named reviewer was found with a number. The only measurement is The Technology Man's 0.50 L/h on an 8 kW-rated Hcalory (TB Max or TB2S+).",
+  "The VEVOR 5-8KW all-in-one at $104.90 (p_010618007989, 7,350 ft per the cluster map) and the Hcalory HBU1S at $109.99. I did not re-read either today, so their top fuel burn is not in this table."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 29,
+  "cost_usd_list": 2.2669697999999987
+ }
+}
