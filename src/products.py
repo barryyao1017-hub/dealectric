@@ -11802,6 +11802,38 @@ PRODUCTS = [
  "fit": 'Home emergency kits that rely on drawer AAs (alkaline, lithium or Ni-MH) once the included rechargeable cell runs flat.',
  "caveats": ['The 1,000 lm HIGH mode works only on the included NL1416R, not on AA.', "Nitecore's manual says 14500 Li-ion cells can damage the light, so 'takes AA' means 1.2-1.5 V AA cells only.", 'Only the NL1416R cell charges, through its own USB-C port; the light has no charging port (1Lumen).', "Nitecore's product page gives two weights (40 g in the spec table, 87.6 g with battery in the FAQ)."]},
 
+{"slug": 'ddpai-mini-pro-4k-hardwire-kit',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI MINI Pro 4K Dash Cam + Hardwire Kit, 1-channel, supercapacitor',
+ "model": 'MINI PRO 4K + Hardwire Kit',
+ "url": 'https://www.ddpai.com/en-us/products/mini-pro-4k?variant=52734572396831',
+ "price": 69.0,
+ "verified": '2026-12-11',
+ "specs": [('Channels', '1: front only'), ('Resolution', '3840 × 2160, F1.8, 138° (DDPAI MINIPro manual)'), ('Power backup', 'Supercapacitor (DDPAI product page)'), ('Operating temperature', '-20 to 70 °C (-4 to 158 °F) (DDPAI MINIPro manual)'), ('Wi-Fi', '5.8 GHz (DDPAI MINIPro manual)'), ('Storage', 'microSD up to 256 GB; U3 or faster recommended (DDPAI MINIPro manual)'), ('Power input', 'USB Type-C, 5 V 2 A (DDPAI MINIPro manual)'), ('Parking', "Hardwire kit in the box with this variant; DDPAI's manual says parking mode needs the hardwire kit"), ('Camera alone', 'MINI PRO 4K without the kit: $59.00 (ddpai.com, 2026-12-11)')],
+ "warranty": '1-year limited warranty on dash cams bought from the DDPAI store; accessories 3 months.',
+ "returns": 'Returns are set up by email with DDPAI (ecommerce@ddpai.com) before you ship anything. Ask for the return address first.',
+ "summary": "DDPAI's 4K front-only MINI Pro sold with its hardwire kit. DDPAI says it has a supercapacitor and rates it from -20 to 70 °C, and the box has everything parking mode needs.",
+ "fit": 'Cars parked in the sun, and buyers who want parking recording without buying a separate kit.',
+ "caveats": ['DDPAI names no image sensor, frame rate or bitrate for the MINI Pro 4K, and we know of no independent test.', "DDPAI's standalone Type-C IPS hardwire kit does not list the MINI Pro. Buying this bundle avoids the $29.99 fuse-tap kit later.", 'The bundle page does not say which hardwire kit model is in the box.']},
+
+{"slug": 'ddpai-mini-pro-3k-hardwire-kit',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI MINI Pro 3K Dash Cam + Hardwire Kit, 1-channel, supercapacitor',
+ "model": 'MINI PRO 3K + Hardwire Kit',
+ "url": 'https://www.ddpai.com/en-us/products/mini-pro-3k?variant=52734564925727',
+ "price": 59.0,
+ "verified": '2026-12-11',
+ "specs": [('Channels', '1: front only'), ('Resolution', '2880 × 1620, F1.55, 143° (DDPAI MINIPro manual)'), ('Power backup', 'Supercapacitor (DDPAI product page)'), ('Operating temperature', '-20 to 70 °C (-4 to 158 °F) (DDPAI MINIPro manual)'), ('Wi-Fi', '2.4 GHz (DDPAI MINIPro manual)'), ('Storage', 'microSD up to 256 GB (DDPAI MINIPro manual)'), ('Parking', 'Hardwire kit in the box with this variant'), ('Camera alone', 'MINI PRO 3K without the kit: $49.00 (ddpai.com, 2026-12-11)')],
+ "warranty": '1-year limited warranty on dash cams bought from the DDPAI store; accessories 3 months.',
+ "returns": 'Returns are set up by email with DDPAI (ecommerce@ddpai.com) before you ship anything. Ask for the return address first.',
+ "summary": 'The middle MINI Pro: a 2880 × 1620 front camera with a supercapacitor, sold with its hardwire kit.',
+ "fit": "Buyers who want the MINI Pro's heat rating and parking kit for less than the 4K costs.",
+ "caveats": ['DDPAI names no image sensor or bitrate, and we know of no independent test.', 'Uses 2.4 GHz Wi-Fi, where the 4K uses 5.8 GHz.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
