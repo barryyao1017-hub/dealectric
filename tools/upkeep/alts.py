@@ -136,7 +136,7 @@ def research(p: dict, s: dict, products: list[dict], statuses: dict, today: str)
                            "status_today": K.ship_line(s) or s["status"], "url": p["url"], "specs": p["specs"]}, ensure_ascii=False)
     t = str(ROOT / "tools")
     return llm.ask(PROMPT.format(rules=RULES, today=today, original=original, pool=_pool(p, products, statuses)),
-                   models=llm.DEEP, schema=SCHEMA, tools=["WebSearch", "WebFetch", "Bash"],
+                   models=llm.DEEP, schema=SCHEMA, tools=["WebSearch", "WebFetch", "Bash"], tier="research", label=f"alt-{p['slug']}"[:60],
                    allowed=["WebSearch", "WebFetch", f"Bash(python3.12 {t}/storecheck.py:*)", f"Bash(python3.12 {t}/amzcheck.py:*)"])
 
 

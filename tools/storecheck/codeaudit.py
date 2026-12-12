@@ -197,14 +197,16 @@ def run_batch(d: Path, name: str, items: list[dict], model: str) -> dict:
            "--allowedTools", "Bash", "Read", "Write", "--add-dir", str(ROOT), *E.CLI_ISOLATION]
     info = {"batch": name, "n": len(items), "model": model}
     try:
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=AR.AGENT_TIMEOUT, cwd=E.cli_cwd(),
-                           env={**os.environ, "DLC_BROWSER_CONTEXT": ctx})
+        p = AR.W.run(cmd, tier="judge", outputs={str(out): str(out)}, label=f"codeaudit-{name}",   # 12-12: worker Astra, then Claude
+                     capture_output=True, text=True, timeout=AR.AGENT_TIMEOUT, cwd=E.cli_cwd(),
+                     env={**os.environ, "DLC_BROWSER_CONTEXT": ctx, "PYTHONDONTWRITEBYTECODE": "1"})
         try:
             j = json.loads(p.stdout)
         except ValueError:
             j = {"is_error": True, "result": (p.stderr or p.stdout)[-600:]}
         info.update(rc=p.returncode, is_error=bool(j.get("is_error")), result=str(j.get("result") or "")[-400:],
-                    usage=j.get("usage") or {}, cost_usd_list=j.get("total_cost_usd"))
+                    usage=j.get("usage") or {}, cost_usd_list=j.get("total_cost_usd"), engine=j.get("_engine", "claude"),
+                    worker_model=j.get("_model", model))
     except subprocess.TimeoutExpired:
         info.update(rc=124, is_error=True, result="timed out")
     finally:
@@ -217,7 +219,7 @@ def run_batch(d: Path, name: str, items: list[dict], model: str) -> dict:
 
 
 def cmd_run(argv: list[str]) -> int:
-    if AR.fable_paused() and not opt(argv, "--model"):
+    if AR.fable_paused() and not opt(argv, "--model") and not AR.W.on():
         print(f"{'code' if 'code' in __file__ else 'reader'} audit: {AR.fable_paused()}", flush=True)
         return 0
     day = opt(argv, "--day") or dt.datetime.now(dt.timezone.utc).date().isoformat()

@@ -172,20 +172,24 @@ def harvest(slug: str, runs: list[str]) -> dict:
 
 # ---------------------------------------------------------------- claude -p
 
-def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threading.Semaphore | None = None) -> dict:
+def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threading.Semaphore | None = None,
+           tier: str = "research", engine: str = "auto", label: str = "") -> dict:
     """One agent call on each model in MODELS in turn (Opus 5.5 high only since 11-10); a usage-limit reply moves to the next, if any."""
     import evallib as E
     t = str(ROOT / "tools")
     allowed = ["WebSearch", "WebFetch", f"Bash(python3.12 {t}/storecheck.py:*)", f"Bash(python3.12 {t}/amzcheck.py:*)"]
     last = None
-    for model, effort in models():
-        if model.startswith("claude-fable") and _fable_out.is_set():
+    sys.path.insert(0, str(ROOT / "tools" / "workerjobs"))
+    import worker as W   # Barry 12-12: with DLX_WORKER=1 the call runs on the worker (Codex, then Claude) by its tier
+    for model, effort in (models()[:1] if W.on() else models()):
+        if model.startswith("claude-fable") and _fable_out.is_set() and not W.on():
             continue
         cmd = [E.claude_cli(), "-p", prompt, "--model", model, "--effort", effort, "--output-format", "json"]
         cmd += (["--tools", "WebSearch,WebFetch,Bash", "--allowedTools", *allowed] if tools else ["--tools", ""])
         for attempt in range(4):   # transient 429 / overloaded: wait and retry the same model
             with (slots or SLOTS):
-                p = subprocess.run(cmd + list(E.CLI_ISOLATION), capture_output=True, text=True, timeout=timeout, cwd=E.cli_cwd())
+                p = W.run(cmd + list(E.CLI_ISOLATION), tier=tier, engine=engine, label=label or tier, capture_output=True, text=True,
+                          timeout=timeout, cwd=E.cli_cwd(), env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"})
             try:
                 d = json.loads(p.stdout)
             except ValueError:
@@ -216,7 +220,8 @@ def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threadin
                 break
         if out is None:
             out = {"status": "error", "reason": "no parsable JSON in the reply", "raw": msg[-2000:]}
-        out["_meta"] = {"model": model, "effort": effort, "turns": d.get("num_turns"), "cost_usd_list": d.get("total_cost_usd")}
+        out["_meta"] = {"model": d.get("_model") or model, "engine": d.get("_engine", "claude"), "effort": effort,
+                        "turns": d.get("num_turns"), "cost_usd_list": d.get("total_cost_usd")}
         return out
     if last:
         _mark_usage(last)
@@ -425,20 +430,21 @@ def _research(slug: str, new_page: bool, force: bool, d: Path) -> dict:
                 keep.mkdir(parents=True, exist_ok=True)
                 (keep / f.name).write_text(f.read_text())
     with cf.ThreadPoolExecutor(max_workers=len(ANGLES)) as ex:
-        for x, out in zip(todo, ex.map(lambda x: claude(angle_prompt(slug, x, h, q)), todo)):
+        for x, out in zip(todo, ex.map(lambda x: claude(angle_prompt(slug, x, h, q), label=f"angle-{x}-{slug}"[:60]), todo)):
             jsave(d / f"angle-{x}.json", out)
     angles = {x: {k: v for k, v in jload(d / f"angle-{x}.json", {}).items() if k != "_meta"} for x in ANGLES}
     if sum(1 for a in angles.values() if a.get("findings")) < 3:
         return {"slug": slug, "status": "error", "reason": "fewer than 3 angle reports came back"}
     comp = jload(d / "compose.json")
     if force or not comp or comp.get("status") not in ("ok", "skip"):
-        comp = claude(compose_prompt(slug, h, q, angles, new_page), slots=WRITE_SLOTS)
+        comp = claude(compose_prompt(slug, h, q, angles, new_page), slots=WRITE_SLOTS, label=f"compose-{slug}"[:60])
         jsave(d / "compose.json", comp)
     if comp.get("status") != "ok":
         return {"slug": slug, "status": comp.get("status"), "reason": comp.get("reason")}
     ver = jload(d / "verify.json")
     if force or not ver or not ver.get("draft"):
-        ver = claude(verify_prompt({k: v for k, v in comp.items() if k != "_meta"}), slots=WRITE_SLOTS)
+        ver = claude(verify_prompt({k: v for k, v in comp.items() if k != "_meta"}), slots=WRITE_SLOTS,
+                     tier="judge", engine="claude", label=f"verify-{slug}"[:60])   # the master's check stays on Claude (Barry 12-12)
         jsave(d / "verify.json", ver)
     if not ver.get("draft"):
         return {"slug": slug, "status": "error", "reason": "verifier returned no draft: " + str(ver.get("reason"))[:200]}
@@ -510,7 +516,7 @@ def pick_check(draft: dict) -> list[str]:
               "\n\nIts comparison table's rows, in order:\n" + "\n".join(f"{i + 1}. {n}" for i, n in enumerate(names)) +
               '\n\nWhich product does the answer recommend overall? Is it row 1? Reply with ONE JSON object: '
               '{"pick": "<product the answer recommends>", "is_row_1": true|false}')
-    r = claude(prompt, tools=False, timeout=600)
+    r = claude(prompt, tools=False, timeout=600, tier="gather", label="pick-check")
     if r.get("status") == "error" or "is_row_1" not in r:
         return []   # the check couldn't run; don't block on it
     return [] if r["is_row_1"] else [f"the answer recommends {r.get('pick')!r} but the table's first row is {names[0] if names else '-'!r}: "
@@ -594,7 +600,7 @@ def apply(slug: str, local: bool) -> dict:
         return {"slug": draft.get("slug"), "status": "skipped: no product we list"}
     errs += pick_check(draft)
     if errs and not draft.get("fix_pass"):   # one sourced fix pass, then re-check
-        fx = claude(fix_prompt(draft, errs), slots=WRITE_SLOTS)
+        fx = claude(fix_prompt(draft, errs), slots=WRITE_SLOTS, tier="judge", label="fix")
         if fx.get("draft"):
             keep = {k: draft[k] for k in ("new_page", "searched_as", "angle", "why_angle", "query", "slug") if k in draft}
             draft = {**fx["draft"], **keep, "status": "ok", "fix_pass": {"errors": errs, "log": fx.get("log")}}

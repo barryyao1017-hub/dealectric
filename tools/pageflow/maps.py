@@ -169,7 +169,7 @@ def build(cid: str, force: bool = False) -> dict:
     prev = C.jload(path)
     if prev and not force and C.days_between(prev["built"], C.today()) < REFRESH_DAYS:
         return prev
-    out = A.claude(prompt(cid), timeout=5400)
+    out = A.claude(prompt(cid), timeout=5400, label=f"map-{cid}"[:60])
     if out.get("status") == "error" or not out.get("lines"):
         return {"status": "error", "reason": out.get("reason") or "no lines in the reply", "raw": out.get("raw")}
     old = {l["id"]: l for l in (prev or {}).get("lines", [])}

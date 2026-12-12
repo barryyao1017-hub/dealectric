@@ -339,7 +339,7 @@ def keep(run: str) -> dict:
                   "feature in the title (a general 'best X' roundup is not dedicated; a page for another number or feature is not).\n"
                   "ours = true when a dealectric.com result answers this same question.\n\n" + json.dumps(todo, ensure_ascii=False)
                   + '\n\nYour whole reply is ONE JSON object: {"<folder>": {"coverage": 0.0-1.0, "dedicated": ["<domain: title>"], "ours": false, "why": "<one sentence>"}}')
-        out = A.claude(prompt, tools=False, timeout=900)
+        out = A.claude(prompt, tools=False, timeout=900, tier="gather", label="openness")
         for f in todo:
             v = out.get(f) if isinstance(out.get(f), dict) else None
             if v is None:
@@ -414,7 +414,7 @@ def products(run: str) -> list[dict]:
             out.append({"folder": q["slug"], "status": "done earlier", "gate": draft["gate"]})
             continue
         if not draft:
-            draft = A.claude(product_prompt(q), timeout=2400)
+            draft = A.claude(product_prompt(q), timeout=2400, label="product-record")
             draft.pop("_meta", None)
             if draft.get("status") == "error" and USAGE.search(str(draft.get("reason"))):   # out of usage: the line stays open for the next run
                 out.append({"folder": q["slug"], "status": "usage", "reason": str(draft.get("reason"))[:200]})

@@ -195,7 +195,7 @@ def _ask(key, chmap, today) -> tuple:
         src = "\n".join(lines[sp[0]:sp[1]])
     ch = "\n".join(describe(s, chmap[s]) for s in sorted(chmap))
     res = llm.ask(PROMPT.format(today=today, changes=ch, source=source, entry=entry, src=src[:60000], page=page_text(page)),
-                  models=llm.DEEP, schema=SCHEMA)
+                  models=llm.DEEP, schema=SCHEMA, tier="research", label=f"page-{key}"[:60])   # 12-12: rereads on Sol (Barry)
     return key, res
 
 

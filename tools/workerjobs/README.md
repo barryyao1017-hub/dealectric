@@ -1,0 +1,70 @@
+# The worker (Codex on ChatGPT Pro, with Claude as fallback)
+
+Barry, 2026-12-12: the store check and the page flow ran out of Claude usage (Fable hit its weekly limit on 12-12;
+the Haiku reads alone took 591M tokens that day). The ChatGPT Pro plan on barrryyao@gmail.com is the **worker**; the
+Claude scheduled tasks are the **master**.
+
+- **Worker:** runs one model job and returns its answer: a store read, a judge read, a code audit, alternatives
+  research, a page reread, page-flow research. It has no memory and no project context. It writes only to its job
+  folder, and it never commits, builds or publishes.
+- **Master:** the scheduled task and its scripts. It decides, edits records and pages, builds, commits and publishes.
+  It also runs its own checks of the worker on Claude: the reader audit, research verify, the blind page audit and a
+  20-page sample of the page rereads.
+
+## Tiers
+
+Barry 12-12: cheap models gather, mid models research and draft, the top model settles mistakes and disputes. The
+latest version of each family is used.
+
+| Tier | First | Fallback | Jobs |
+|---|---|---|---|
+| gather | Codex GPT-*-Terra | Claude Haiku | store reads; openness check; pick check |
+| research | Codex GPT-*-Sol | Claude Opus | alternatives; page rereads; product records; shopper choices; decision maps; research angles and compose |
+| judge | Codex GPT-*-Astra | Claude Fable (Opus while Fable is out) | disagreement judge; code audit; fixes after a failed validation |
+| master's checks | Claude Fable (Opus while out) | none | reader audit; research verify; 9c blind audit |
+
+## How a job runs
+
+`worker.run(cmd, tier=...)` takes the `claude -p` command a script already builds:
+
+1. **Codex:** `codex exec` with the ChatGPT sign-in in `~/.codex`. It does not load Barry's `config.toml`, MCP servers,
+   memories, plugins or rules (`--ignore-user-config --ignore-rules --ephemeral`).
+   - The sandbox lets it write only in `~/.config/dealectric-worker/jobs/<day>/<job>/`.
+   - The network is on, for the Agent Chrome on localhost:9222, the stores and web search.
+   - The repo is read-only (checked 12-12: a write to the repo was refused).
+2. **Claude:** if Codex answers with a usage limit, the same job package (preamble, prompt and output path) runs on
+   Claude.
+   - It uses evallib's isolation: no CLAUDE.md, memory, settings, MCP servers or saved session.
+   - Its working folder is the job folder.
+   - Claude has no write sandbox here: its Bash can write where the user can, as before.
+3. **Answers come back:** files the job writes are copied back by the script. The script receives the same JSON shape
+   `claude -p` prints, plus `_engine` and `_model`.
+
+## Switches
+
+- **Worker on:** set `DLX_WORKER=1`, or put a `.dlx-worker` file (git-ignored) at the checkout's root. The worker
+  routines create that file in their worktree. Without either, every call is the old `claude -p`.
+- **Codex out of usage:** after a usage-limit reply from Codex, `~/.config/dealectric-worker/codex-out.json` makes jobs
+  skip Codex for 1 hour. Delete the file to retry sooner.
+- **Claude held back:**
+  - The master runs `worker.py hold-claude` when its weekly usage is at 75% or more. Claude then takes no worker jobs,
+    so the master keeps its reserve.
+  - `release-claude` undoes it.
+- **Job log:** every job is a line in `~/.config/dealectric-worker/jobs.jsonl`.
+  - `python3.12 tools/workerjobs/worker.py summary [DAY]` gives the per-day line for the reports.
+  - `python3.12 tools/workerjobs/worker.py status` shows the models per tier and the switches.
+
+## Routines
+
+- **`dealectric-daily-store-check-w`** (05:00) and **`dealectric-page-flow-w`** (23:00). Their `SKILL.md` files follow
+  the paused routines step by step and list only the changes:
+  - the `.dlx-worker` switch;
+  - the Claude reserve;
+  - one background wait instead of 9-minute polling;
+  - no page-reread cap;
+  - rival row links weekly (Mondays);
+  - the 20-page sample;
+  - Opus standing in while Fable is out.
+- **Trial:** from 2026-12-12 for a few days, then Barry compares. Going back means resuming the paused tasks
+  (`dealectric-daily-store-check`, `dealectric-page-flow`) and pausing these two. Without `.dlx-worker` the scripts
+  behave as before.

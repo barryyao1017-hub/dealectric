@@ -79,7 +79,7 @@ Your whole reply is ONE JSON object:
  "split_by": ["<figure: value (what for), value (what for)>"],
  "picks": [{{"product": "", "for": ""}}],
  "searched": [""]}}"""
-    out = A.claude(prompt, tools=False, timeout=900)
+    out = A.claude(prompt, tools=False, timeout=900, label="ask")
     if out.get("status") == "error" or "choices" not in out:
         return {"status": "error", "reason": out.get("reason") or "no choices in the reply"}
     out.pop("_meta", None)

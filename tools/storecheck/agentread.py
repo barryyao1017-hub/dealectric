@@ -39,6 +39,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "growth" / "evals"))
 import codesweep as C  # noqa: E402
 import evallib as E  # noqa: E402
+sys.path.insert(0, str(ROOT / "tools" / "workerjobs"))
+import worker as W  # noqa: E402   Barry 12-12: with DLX_WORKER=1 the reads run on the worker (Codex Terra, then Claude Haiku)
 
 BRIEF = ROOT / "growth" / "storecheck" / "reader-brief.md"
 MODEL = "claude-haiku-5-5"          # Barry 12-06: the store check reader is Haiku 5.5 agents
@@ -144,7 +146,8 @@ def results(d: Path, slugs: set, sub: str = "agent") -> dict:
 
 # ---------------------------------------------------------------- run
 
-def run_batch(d: Path, name: str, items: list[dict], model: str, sub: str = "agent", brief: Path = BRIEF) -> dict:
+def run_batch(d: Path, name: str, items: list[dict], model: str, sub: str = "agent", brief: Path = BRIEF,
+              tier: str | None = None, engine: str = "auto") -> dict:
     a = d / sub
     lst, out = a / f"{name}.json", a / f"{name}-results.md"
     lst.write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n")
@@ -156,14 +159,16 @@ def run_batch(d: Path, name: str, items: list[dict], model: str, sub: str = "age
            "--tools", "Bash,Read,Write", "--allowedTools", "Bash", "Read", "Write", "--add-dir", str(ROOT), *E.CLI_ISOLATION]
     info = {"batch": name, "n": len(items), "model": model}
     try:
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=AGENT_TIMEOUT, cwd=E.cli_cwd(),
-                           env={**os.environ, "DLC_BROWSER_CONTEXT": ctx})
+        p = W.run(cmd, tier=tier or W.tier_for(model), engine=engine, outputs={str(out): str(out)}, label=f"{sub}-{name}",
+                  capture_output=True, text=True, timeout=AGENT_TIMEOUT, cwd=E.cli_cwd(),
+                  env={**os.environ, "DLC_BROWSER_CONTEXT": ctx, "PYTHONDONTWRITEBYTECODE": "1"})
         try:
             j = json.loads(p.stdout)
         except ValueError:
             j = {"is_error": True, "result": (p.stderr or p.stdout)[-600:]}
         info.update(rc=p.returncode, is_error=bool(j.get("is_error")), result=str(j.get("result") or "")[-600:],
-                    usage=j.get("usage") or {}, cost_usd_list=j.get("total_cost_usd"), turns=j.get("num_turns"))
+                    usage=j.get("usage") or {}, cost_usd_list=j.get("total_cost_usd"), turns=j.get("num_turns"),
+                    engine=j.get("_engine", "claude"), worker_model=j.get("_model", model))
     except subprocess.TimeoutExpired:
         info.update(rc=124, is_error=True, result=f"timed out after {AGENT_TIMEOUT} s")
     finally:

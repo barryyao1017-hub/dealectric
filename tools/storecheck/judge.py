@@ -106,7 +106,7 @@ def cmd_diff(argv) -> int:
 def cmd_run(argv) -> int:
     day = day_of(argv)
     model = opt(argv, "--model") or MODEL   # --model only for testing the plumbing; production has no fallback (Barry 12-07)
-    if AR.fable_paused() and model == MODEL:
+    if AR.fable_paused() and model == MODEL and not AR.W.on():   # 12-12: with the worker on, the judge is Astra (then Claude)
         print(f"judge: {AR.fable_paused()}; the disagreements go by Haiku's answer", flush=True)
         return 0
     if not AR.C.browser_ok():
@@ -123,7 +123,7 @@ def cmd_run(argv) -> int:
     with ThreadPoolExecutor(max_workers=n_agents) as pool:
         futs = []
         for name, its in batches:
-            futs.append(pool.submit(AR.run_batch, AR.day_dir(day), name, its, model, SUB, BRIEF))
+            futs.append(pool.submit(AR.run_batch, AR.day_dir(day), name, its, model, SUB, BRIEF, "judge"))
             time.sleep(3)
         for f in futs:
             info = f.result()
@@ -143,7 +143,7 @@ def cmd_merge(argv) -> int:
     day = day_of(argv)
     sd = AR.day_dir(day)
     d = sd / SUB
-    if AR.fable_paused() and not list(d.glob("b*-results.md")) and "--model" not in argv:
+    if AR.fable_paused() and not list(d.glob("b*-results.md")) and "--model" not in argv and not AR.W.on():
         print(f"judge: {AR.fable_paused()}; the disagreements went by Haiku's answer", flush=True)
         return 0
     items = json.loads((d / "disagree.json").read_text()) if (d / "disagree.json").exists() else []

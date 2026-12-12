@@ -131,6 +131,8 @@ def collect() -> tuple[dict, dict]:
 def judge(e: dict, r: dict) -> tuple[str, str]:
     if r.get("error"):
         return "unanswered", r["error"]
+    if (r.get("href") or "").startswith("chrome-error:"):   # 12-12: a network or proxy failure, not the store delisting it
+        return "unanswered", f"the browser could not load it ({r.get('href')})"
     text = " ".join(str(r.get(k) or "") for k in ("title", "h1", "body"))
     if CHALLENGE.search(r.get("title") or "") or (not r.get("h1") and CHALLENGE.search(text)):
         return "unanswered", f"bot wall ({(r.get('title') or '')[:60]})"

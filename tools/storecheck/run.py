@@ -326,7 +326,7 @@ def cmd_check(argv: list[str]) -> int:
         d.save()
         log(f"agent reads: {d.state['steps']['agents']['line']}")
     raud = None
-    if agents is not None and "read_audit" not in skip and AR.fable_paused():
+    if agents is not None and "read_audit" not in skip and AR.fable_paused() and not AR.W.on():
         d.state["steps"]["read_audit"] = {"line": AR.fable_paused()}
         d.save()
         log(f"reader audit: {AR.fable_paused()}")
@@ -348,8 +348,11 @@ def cmd_check(argv: list[str]) -> int:
         do_kits(d)
     if "links" not in skip:
         do_links(d)
-        if not d.state.get("selection"):
-            do_rowlinks(d)
+        if not d.state.get("selection") and (not AR.W.on() or dt.date.fromisoformat(d.day[:10]).weekday() == 0 or "--rowlinks" in argv):
+            do_rowlinks(d)   # Barry 12-12: rival row links (not our buy links) are checked on Mondays in the worker routine
+        elif not d.state.get("selection"):
+            d.state["steps"]["rowlinks"] = {"line": "row links: weekly, next on Monday (worker routine)"}
+            d.save()
     if judge is not None:
         try:
             judge.wait(timeout=3 * 3600)
@@ -678,7 +681,9 @@ def cmd_pages(argv: list[str]) -> int:
     if E.claude_cli_login():
         # Barry 12-07 (DLC-429): every move is reread and usage is no concern, so the cap only bounds a run's length:
         # about 2 minutes a page per worker (12-06: 48 pages in 33 min on 3 workers)
-        pg = U.G.run(changed, index, carry=carry, max_pages=int(opt(argv, "--max-pages") or 600), workers=int(opt(argv, "--workers") or 10))
+        # Barry 12-12: with the worker on (DLX_WORKER=1, rereads on Codex Sol) there is no cap.
+        cap = int(opt(argv, "--max-pages") or (100000 if AR.W.on() else 600))
+        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10))
     else:
         pg = U.G.run(changed, index, carry=carry, max_pages=0)
         pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})

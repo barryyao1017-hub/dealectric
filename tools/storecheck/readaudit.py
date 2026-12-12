@@ -127,7 +127,7 @@ def cmd_sample(argv) -> int:
 
 
 def cmd_run(argv) -> int:
-    if AR.fable_paused() and not opt(argv, "--model"):
+    if AR.fable_paused() and not opt(argv, "--model") and not AR.W.on():
         print(f"{'code' if 'code' in __file__ else 'reader'} audit: {AR.fable_paused()}", flush=True)
         return 0
     day = day_of(argv)
@@ -144,7 +144,7 @@ def cmd_run(argv) -> int:
     with ThreadPoolExecutor(max_workers=n_agents) as pool:
         futs = []
         for name, its in batches:
-            futs.append(pool.submit(AR.run_batch, AR.day_dir(day), name, its, MODEL, SUB))
+            futs.append(pool.submit(AR.run_batch, AR.day_dir(day), name, its, MODEL, SUB, AR.BRIEF, "judge", "claude"))   # 12-12: the master's own check of the worker stays on Claude (Fable; Opus while Fable is out)
             time.sleep(3)
         for f in futs:
             f.result()
