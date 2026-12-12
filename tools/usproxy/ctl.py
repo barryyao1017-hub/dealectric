@@ -85,13 +85,13 @@ def busy() -> list[str]:
     return [b for b in BUSY if b in ps]
 
 
-def restart():
-    """Quit Agent Chrome gracefully and relaunch it so it picks up the flag. Refuses while a routine runs."""
+def restart(force: bool = False):
+    """Quit Agent Chrome gracefully and relaunch it so it picks up the flag. Refuses while a routine runs, unless forced."""
     import json, time, urllib.request
     import websocket
     b = busy()
-    if b:
-        sys.exit(f"not restarting: running now: {', '.join(b)}")
+    if b and not force:
+        sys.exit(f"not restarting: running now: {', '.join(b)} (pass --force to restart anyway)")
     try:
         v = json.load(urllib.request.urlopen("http://localhost:9222/json/version", timeout=5))
         ws = websocket.create_connection(v["webSocketDebuggerUrl"], timeout=10, suppress_origin=True)
@@ -110,8 +110,23 @@ def restart():
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "restart":
-        restart()
+        restart(force="--force" in sys.argv)
         status()
+        return
+    if cmd == "uninstall":
+        # Back in the US: switch off, remove the relay job and the proxy login, relaunch Agent Chrome direct.
+        print("flag removed" if set_flag(False) else "flag already absent")
+        if PLIST.exists():
+            launchctl("unload", "-w", str(PLIST))
+            PLIST.unlink()
+            print("relay job removed")
+        r = subprocess.run(["security", "delete-generic-password", "-a", "dealectric", "-s", "iproyal-isp-proxy"], capture_output=True)
+        print("keychain item removed" if r.returncode == 0 else "keychain item already absent")
+        restart(force="--force" in sys.argv)
+        status()
+        print("\nNext: delete tools/usproxy/, the two `usproxy` lines in tools/codesweep.py and the 'US exit' "
+              "section of growth/storecheck/README.md; commit. Memory: delete us-exit-proxy.md and mac-in-japan.md "
+              "(and their MEMORY.md lines). Close DLC-447.")
         return
     if cmd == "on":
         LOG.parent.mkdir(parents=True, exist_ok=True)

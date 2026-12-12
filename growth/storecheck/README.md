@@ -34,7 +34,10 @@ Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), c
 record and page detail `growth/stock/<day>/CHANGES.md` (the upkeep's format). The daily update reads the start and end
 lines in `~/Library/Logs/claude-automations/dealectric-storecheck.log`.
 
-## US exit while the Mac is abroad (`tools/usproxy`, Barry, since 2026-12-12)
+## US exit while the Mac is abroad (`tools/usproxy`, Barry, since 2026-12-12; TEMPORARY, remove on return 12-31, DLC-447)
+
+Removal on return: `python3.12 tools/usproxy/ctl.py uninstall`, then delete `tools/usproxy/`, the two `usproxy` lines in
+`tools/codesweep.py` and this section (DLC-447 has the full checklist).
 
 From 12-10 the Mac was in Tokyo and ugreen, torras, esr, wuben, blackview, bambulab and others sent Agent Chrome to
 their JP shops (JPY prices, JP carts; `nonus.py` quarantines those reads). Since 12-12 the stores are read from a US
@@ -49,6 +52,8 @@ JST; keychain item `iproyal-isp-proxy`, account barrryyao@gmail.com via Google s
 - `python3.12 tools/usproxy/ctl.py status|on|off|restart`. `restart` relaunches Agent Chrome and refuses while a
   routine script runs. Switch **off** when the Mac is back in the US or the order expires (a lapsed proxy fails every
   read), then restart Agent Chrome.
+- Switching on also needed the profile to forget Japan: the redirecting stores' cookies expired and the HTTP cache
+  cleared (a cached redirect kept us.ugreen.com on ugreen.jp).
 - Checked 12-12: the same five product pages landed on JP shops in JPY direct and on the US stores in USD through the
   relay. The IP is registered to a hosting network (ip-api `hosting: true`, Scamalytics fraud score 0), so watch for
   more bot challenges than from a home line.
