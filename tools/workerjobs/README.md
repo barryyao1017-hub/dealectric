@@ -44,6 +44,10 @@ latest version of each family is used.
 
 - **Worker on:** set `DLX_WORKER=1`, or put a `.dlx-worker` file (git-ignored) at the checkout's root. The worker
   routines create that file in their worktree. Without either, every call is the old `claude -p`.
+- **Codex cutoff and capacity retry (Barry 12-13):** a Codex job is cut at 45 minutes. After OpenAI's "Selected model
+  is at capacity" or a 429, it is retried once on Codex 2 minutes later. Only a real Codex limit reply is called a usage
+  limit; any other failure says "error or timeout", so the page flow fails that one job and keeps going. (12-12: 7 of 91
+  Sol jobs hung on capacity errors until the old 1-hour cutoff, and their mislabel stopped the run.)
 - **Codex out of usage:** after a usage-limit reply from Codex, `~/.config/dealectric-worker/codex-out.json` makes jobs
   skip Codex for 1 hour. Delete the file to retry sooner.
 - **Claude held back:**

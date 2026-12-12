@@ -58,6 +58,10 @@ CODEX_FAMILY = {"gather": "terra", "research": "sol", "judge": "astra"}
 CLAUDE_ALIAS = {"gather": "haiku", "research": "opus", "judge": "fable"}
 TIER_OF_MODEL = [("haiku", "gather"), ("sonnet", "gather"), ("opus", "research"), ("fable", "judge")]
 
+CODEX_CAP_S = 2700   # Barry 12-13: a Codex job is cut at 45 min (12-12: good research jobs took 6 min median, 40 max)
+CAPACITY = re.compile(r"at capacity|too many requests|\b429\b|exceeded retry limit|overloaded|stream disconnected", re.I)
+CAPACITY_WAIT_S = 120   # one retry on Codex after a capacity or 429 error, this long after it
+
 LIMIT = re.compile(r"usage limit|limit reached|reached your \w+ limit|out of (extra )?usage|weekly limit|session limit|"
                    r"usage credits|usage_limit|rate_limits?_exceeded|quota|hit your (usage )?limit", re.I)
 
@@ -285,8 +289,13 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
     tried = []
     r = None
     if engine == "auto" and not codex_out():
-        r = _codex(job, prompt, o, tier, timeout, env)
-        tried.append(f"codex {r['model']}: {'ok' if not r['is_error'] else ('limit' if r['limit'] else 'error')}")
+        for attempt in (1, 2):   # Barry 12-13: one retry after OpenAI's "model at capacity" or a 429 (12-12: 7 jobs hung on it)
+            r = _codex(job, prompt, o, tier, min(timeout, CODEX_CAP_S), env)
+            tried.append(f"codex {r['model']}: {'ok' if not r['is_error'] else ('limit' if r['limit'] else 'error')}")
+            if attempt == 2 or not r["is_error"] or r["limit"] or not CAPACITY.search(str(r["result"])):
+                break
+            tried[-1] += " (capacity, retried)"
+            time.sleep(CAPACITY_WAIT_S)
         if r["limit"]:
             CODEX_OUT.parent.mkdir(parents=True, exist_ok=True)
             CODEX_OUT.write_text(json.dumps({"why": r["result"][:300], "since": dt.datetime.now(dt.timezone.utc).isoformat(),
