@@ -207,8 +207,11 @@ class Tab:
 
     def __init__(self, url: str, context: str | None = None):
         ctx = context or os.environ.get("DLC_BROWSER_CONTEXT")
+        # 12-12 (Barry: the agents kept taking the screen): a tab in its own browser context gets a new window whenever
+        # that context has none (each reader closes its tab after every product), and a new Chrome window comes to the
+        # front on macOS even with background=true. Created minimized it does not (tested: Agent Chrome never frontmost).
         self.target_id = browser_call("Target.createTarget", url=url, background=True,
-                                      **({"browserContextId": ctx} if ctx else {}))["targetId"]
+                                      **({"browserContextId": ctx, "windowState": "minimized"} if ctx else {}))["targetId"]
         self.info = None
         end = time.monotonic() + 15
         while not self.info and time.monotonic() < end:
