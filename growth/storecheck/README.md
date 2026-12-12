@@ -45,8 +45,9 @@ address: one dedicated IPRoyal ISP proxy (Phoenix, AZ; order #91379995, auto-ren
 JST; keychain item `iproyal-isp-proxy`, account barrryyao@gmail.com via Google sign-in).
 
 - `relay.py` (launchd `com.jiayiyao.dealectric.usproxy`, log `dealectric-usproxy.log`) listens on 127.0.0.1:8899 and
-  sends everything through the proxy except Google, YouTube and Anthropic hosts, which go direct so Barry's Google
-  account keeps one country. It fails closed: with the proxy down, a read fails instead of landing on a JP shop.
+  sends everything through the proxy, Google, YouTube and Claude included (Barry 12-12: Agent Chrome is fully US when
+  he uses it too); only loopback is direct. It fails closed: with the proxy down, a read fails instead of landing on a
+  JP shop.
 - Agent Chrome uses it through `--proxy-server` in agent-vault's `chrome_args`, so every launch picks it up; the
   plain-HTTP cart checks (`codecheck.py`, `shopperread.py`) pick it up through `usproxy.apply()` in `codesweep.py`.
 - `python3.12 tools/usproxy/ctl.py status|on|off|restart`. `restart` relaunches Agent Chrome and refuses while a

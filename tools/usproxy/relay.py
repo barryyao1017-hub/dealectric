@@ -3,8 +3,7 @@
 
 Listens on 127.0.0.1:8899 as a plain HTTP proxy (CONNECT for https). Every request goes out
 through the IPRoyal US ISP proxy (keychain item `iproyal-isp-proxy`, "host:port:user:pass"),
-except the hosts in DIRECT, which go straight out (Google sign-in, Gmail and YouTube stay on the
-Mac's real location so Barry's Google account never flips country).
+Google, YouTube and Claude included (Barry wants Agent Chrome to be fully US); only loopback is direct.
 
 Fails closed: if the upstream proxy is down or the order has expired, a request fails rather
 than leaking out from the Mac's own (non-US) address. Turn the whole thing off with
@@ -17,12 +16,8 @@ import subprocess
 import sys
 
 LISTEN = ("127.0.0.1", 8899)
-DIRECT = (
-    "google.com", "gstatic.com", "googleapis.com", "googleusercontent.com", "gmail.com",
-    "youtube.com", "ytimg.com", "youtube-nocookie.com", "ggpht.com",
-    "claude.ai", "claude.com", "anthropic.com",
-    "localhost", "127.0.0.1",
-)
+# Barry 12-12: "the full US experience" - every site, Google included, goes out through the US proxy.
+DIRECT = ("localhost", "127.0.0.1")
 
 log = logging.getLogger("usproxy")
 
