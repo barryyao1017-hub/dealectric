@@ -257,7 +257,10 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        # checked 2026-12-08 the same way (inbox run): www.gl-inet.com with DEALECTRIC10 (the redirect
                        # lands on the product page with awc kept and the discount_code cookie set). gardepro.com passes
                        # too but drops ?variant=, so its records use the cart_variant checkout landing instead.
-                       "www.gl-inet.com"}
+                       "www.gl-inet.com",
+                       # checked 2026-12-12 the same way (inbox run): www.meikeglobal.com with G8SR (redirects to
+                       # meikeglobal.com product page, awc kept, discount_code cookie set)
+                       "www.meikeglobal.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
