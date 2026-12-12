@@ -51,10 +51,11 @@ DEFAULT_RUNS = ["2026-11-07-liveplain", "2026-11-07-liveplain-rest"]
 MODELS = [("claude-fable-5-2", "high"), ("claude-opus-5-5", "high")]   # Barry 11-17: "research using fable"; Opus 5.5 high only when Fable is out of usage (Opus only 11-13..11-17)
 METHOD = "ab-2026-11"
 _fable_out = threading.Event()   # set once Fable reports a usage limit; every later call goes straight to Opus
-SLOTS = threading.Semaphore(6)   # claude -p processes at once, across pages
+_WORKER_ON = os.environ.get("DLX_WORKER", "").lower() in ("1", "true", "yes", "on") or (ROOT / ".dlx-worker").exists()
+SLOTS = threading.Semaphore(12 if _WORKER_ON else 6)   # model calls at once, across pages (12 on the Codex worker, Barry 12-12)
 # Compose, verify and fix calls get their own slots (DLC-314, 2026-11-18): they used to queue behind later pages' angle
 # agents, so a page with all six reports waited 25 minutes for a slot (under-1500 and under-2000 in the kits-1117 run).
-WRITE_SLOTS = threading.Semaphore(3)
+WRITE_SLOTS = threading.Semaphore(6 if _WORKER_ON else 3)
 
 ANGLES = {
     "A": ("Normalise", "Specs the makers state differently, made comparable: cycle life to 80% vs 70%, surge vs continuous, "

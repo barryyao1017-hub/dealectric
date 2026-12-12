@@ -187,7 +187,9 @@ def build(run: str, pages: int, cluster: str | None, publish: bool) -> dict:
             pass
         step("harvest", run)
         step("keep", run, timeout=1800)
-        step("research", run, "--workers", "3", timeout=8 * 3600)
+        # Barry 12-12: on the Codex worker, six pages research at once (was three) to work the queue down faster
+        wk = "6" if (os.environ.get("DLX_WORKER") or (ROOT / ".dlx-worker").exists()) else "3"
+        step("research", run, "--workers", wk, timeout=8 * 3600)
         step("links", run, timeout=2 * 3600)
     if publish:
         if compare:
