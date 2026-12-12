@@ -70,7 +70,12 @@ AFTER the current month in the calendar's next turn is a coming date: BLUETTI wr
 date (SORA 500, 12-07). A kit's part notice sits in the bundle picker under the kit's own card ("*200W panel ships from
 1.19" under "Elite 200 V2 + 200W Solar"), not in the station's banner: open the kit's variant and read its card; the kit
 ships with its latest part (Elite 200 V2 kits, 12-07). A "PRE-ORDER" badge or "Estimated dispatch" line on the selected
-kit's own option is this item's, even when the banner names only the station (ALLPOWERS R2500 V2 + 2×SP037, 12-07).
+kit's own option is this item's, even when the banner names only the station (ALLPOWERS R2500 V2 + 2×SP037, 12-07). A
+shipping notice that names a year already gone or another product ("We are so sorry that B300 will be postponed to 2022
+... The Rest Orders: Will ship by February 19th", a 2021 banner still on BLUETTI's Apex 300 Home Integration Kit and
+MC4 cable pages) is a leftover, not this item's ship date: ignore it and go by the buy box and cart (12-12). A plug picker (US / CA / EU / UK Plug) is a region choice: read
+and cart the US Plug variant only; when the US Plug is sold out (.js available false), the item is sold out for a US
+shopper even if the CA Plug is in stock at another price (TESmart HKS801-L23 and DKS202-M24, 12-12).
 
 ## Reading rules on this Mac
 - The repo checkout is the path your instructions give as <repo>. Read nothing in it except

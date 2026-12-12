@@ -1,0 +1,46 @@
+{
+ "batch": "b035",
+ "n": 20,
+ "model": "claude-haiku-5-5",
+ "rc": 0,
+ "is_error": false,
+ "result": "- **Volume-tier and sale announcements** (BLUETTI quantity tiers, ALLPOWERS SUMMER SALE) are recorded in `auto_discounts` with `applies_in_cart: false`, since they don't apply to one unit.\n- **OSCAL needed a US view.** The first load redirected to the Japan locale. Visiting `/en-us/` first, then the `/products/` path, gave the USD view. The `/en-us/` product path returns 404.\n- **`read_at`** is one timestamp (2026-12-11T21:26:53Z, the UTC time I wrote the file), not the time of each read.\n\nOne read needed a retry: the first `.js` fetch for the 2× 350 W kit failed and the second attempt worked.",
+ "usage": {
+  "input_tokens": 72,
+  "cache_creation_input_tokens": 117428,
+  "cache_read_input_tokens": 2320248,
+  "output_tokens": 59055,
+  "output_tokens_details": {
+   "thinking_tokens": 34950
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 117428,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1410,
+    "cache_read_input_tokens": 121457,
+    "cache_creation_input_tokens": 1475,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1475
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd_list": 0.14517846,
+ "turns": 37,
+ "secs": 797,
+ "answered": 20
+}

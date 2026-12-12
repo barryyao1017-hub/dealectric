@@ -1,0 +1,46 @@
+{
+ "batch": "b029",
+ "n": 20,
+ "model": "claude-haiku-5-5",
+ "rc": 0,
+ "is_error": false,
+ "result": "corded in `auto_discounts` with a label saying so.\n\n**Region handling:**\n- Enabot's first load opened in JPY. The re-read in the US view shows USD.\n- DDPAI's non-`/en-us/` URL redirected to the JP market. I read the `/en-us/` URL, which shows USA (EN).\n\n**Environment notes:**\n- Local curl was rate-limited (`local_rate_limited`) for the whole run, so every read went through the agent's Chrome tabs.\n- I ran `pip install --user websocket-client` so the tab helper would import.\n- I closed three tabs my own run had left open (ugreen.jp, iaohi.com, bougerv.com) and touched nothing in other contexts.",
+ "usage": {
+  "input_tokens": 146,
+  "cache_creation_input_tokens": 153226,
+  "cache_read_input_tokens": 6516985,
+  "output_tokens": 79802,
+  "output_tokens_details": {
+   "thinking_tokens": 33193
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 153226,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 1384,
+    "cache_read_input_tokens": 157179,
+    "cache_creation_input_tokens": 1551,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1551
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd_list": 0.42957361000000005,
+ "turns": 74,
+ "secs": 1334,
+ "answered": 20
+}

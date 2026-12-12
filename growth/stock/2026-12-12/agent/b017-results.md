@@ -1,0 +1,413 @@
+```json
+{
+ "items": [
+  {
+   "slug": "alorair-sentinel-hd35p-wifi",
+   "page_product": "AlorAir WiFi 70 PPD Crawl Space Dehumidifier | Sentinel HD35P WIFI | Size for 1000 Sq. Ft (Default Title)",
+   "identity": "match",
+   "identity_note": "Single-variant page; the 35 pint AHAM HD35P WIFI is the only option.",
+   "price": 548.66,
+   "list_price": null,
+   "cart_total": 548.66,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Local delivery in the US"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "price: 'Regular price $548.66' (page) and .js variant price 54866; cart: 'Total' line 54866, discounts []; 'Save 20% on orders over $8000' banner not applied to one unit",
+   "read_at": "2026-12-11T20:28:30Z"
+  },
+  {
+   "slug": "alorair-galaxy-85p",
+   "page_product": "AlorAir 180 PPD Crawlspace Dehumidifiers Size for 2,300 Sq.Ft, with Pump and Drain Hose | Galaxy 85P (Default Title)",
+   "identity": "match",
+   "identity_note": "Single-variant page; Galaxy 85P is the item. 'Frequently Purchased Together' add-ons (controller, filter) were not carted.",
+   "price": 899.11,
+   "list_price": null,
+   "cart_total": 899.11,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Local delivery in the US"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "price: 'Regular price $899.11' (page), .js 89911; cart: line 89911, discounts [], total 89911; 'Save 22% on orders over $12000' banner not applied",
+   "read_at": "2026-12-11T20:29:40Z"
+  },
+  {
+   "slug": "anthbot-n8",
+   "page_product": "ANTHBOT N8 (variant N8)",
+   "identity": "match",
+   "identity_note": "Package switcher offers N8 and N8 + Garage M; the page opens on N8 and this item is N8 (variant 68074702405934).",
+   "price": 1359.0,
+   "list_price": 1699.0,
+   "cart_total": 1359.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Free Shipping On Orders Over $99",
+    "Tax excluded. Shipping calculated at checkout"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price $1,359.00' 'Regular price $1,699.00'; .js N8 135900 compare 169900 available true; cart: 'ANTHBOT N8 - N8' 135900, discounts [], total 135900",
+   "read_at": "2026-12-11T20:30:20Z"
+  },
+  {
+   "slug": "anthbot-m5-lidar",
+   "page_product": "ANTHBOT M5 LiDAR (variant M5 LiDAR)",
+   "identity": "match",
+   "identity_note": "Package switcher offers M5 LiDAR and M5 LiDAR + Garage; the page opens on M5 LiDAR (variant 52670595465518), which is this item.",
+   "price": 759.0,
+   "list_price": 949.0,
+   "cart_total": 759.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Free Shipping On Orders Over $99",
+    "Tax excluded. Shipping calculated at checkout"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Sale price $759.00' 'Regular price $949.00'; .js M5 LiDAR 75900 compare 94900 available true; cart: 'ANTHBOT M5 LiDAR - M5 LiDAR' 75900, discounts [], total 75900",
+   "read_at": "2026-12-11T20:31:05Z"
+  },
+  {
+   "slug": "tesmart-dks202-m24",
+   "page_product": "DKS202-M24 2×2 DP 1.4 KVM for 2 PCs | Dual 8K60/4K144, EDID & G-Sync (For 2PCs+2Monitors(2*DP) / CA Plug selected)",
+   "identity": "match",
+   "identity_note": "Page opens on Connection 'For 2PCs+2Monitors(2*DP)' and Plug Type 'CA Plug' (in stock). The US Plug option is Sold Out (.js US variant 45366082830548 available false), so a US shopper cannot order the US plug. Not carted: the US plug the shopper needs is sold out.",
+   "price": 329.9,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "Free Shipping · US 3~5 / UK 8~10 Business Days",
+    "Sold Out - Notify me when it's available (US Plug button)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Plug Type: CA Plug / US Plug - Sold Out / UK Plug / AU Plug'; .js US Plug 'available: false' 32990; '$329.90 USD' price on the page; footer 'United States (USD $)'; 'It seems you're in Japan' JP prompt dismissed by not clicking; no cart (US variant sold out)",
+   "read_at": "2026-12-11T20:33:00Z"
+  },
+  {
+   "slug": "avaccess-8ksw21dp-dm",
+   "page_product": "8K DisplayPort KVM Switch for Two Computers, Supports Dual Monitors & 144hz/165hz/240hz High Refresh Rate Gaming (SKU 8KSW21DP-DM)",
+   "identity": "match",
+   "identity_note": "Single product page (no variant picker); 2 PCs, dual DP monitors, 6 DP cables included per the 'Important Notes' block.",
+   "price": 151.99,
+   "list_price": 159.99,
+   "cart_total": 151.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "*Free Shipping",
+    "*3-Day Delivery from Local Warehouse (US/CA)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Original price was: $159.99.' 'Current price is: $151.99. US$'; cart: 'Subtotal $151.99', 'Tax $0.00', 'Total $151.99'; 'Shipment: Enter your address to view shipping options'; cart emptied",
+   "read_at": "2026-12-11T20:34:30Z"
+  },
+  {
+   "slug": "sungoldpower-sgm-5k5e-off-grid-solar-kit",
+   "page_product": "Off-Grid Solar Kit 5000W 48VDC 120V 5.12KWH Battery 6 X 200 Watts Solar Panels SGM-5K5E (Default Title)",
+   "identity": "match",
+   "identity_note": "Single-variant kit: 1x 5000 W 48 V/120 V inverter, 6x 200 W panels, 1x 100 Ah battery, 50 ft cable, 6 bracket sets, 160 A DC and 25 A PV breakers, 4 AWG cable. 'Frequently Bought Together' add-ons were not carted.",
+   "price": 3145.0,
+   "list_price": 4193.0,
+   "cart_total": 3145.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$3,145.00 $4,193.00 SAVE $1,048.00' and banner '🎄 CHRISTMAS GIFT SALE - UP TO 25% OFF | GET $50 OFF YOUR FIRST ORDER | FREE SHIPPING'; .js 314500 compare 419300 available true; cart: line 314500, discounts [], total 314500 (the header's 'GET $50 OFF YOUR FIRST ORDER' needs an email sign-up, so it is not listed as automatic)",
+   "read_at": "2026-12-11T20:35:50Z"
+  },
+  {
+   "slug": "sungoldpower-sg48100p-48v-100ah",
+   "page_product": "48V 100AH Server Rack LiFePO4 Lithium Battery SG48100P UL1973 UL9540A (variant '1 unit')",
+   "identity": "match",
+   "identity_note": "Variant picker 1 unit / 2 units / 4 units; page opens on '1 unit' (variant 41974919987337), which is this item.",
+   "price": 1090.0,
+   "list_price": 1363.0,
+   "cart_total": 1090.0,
+   "auto_discounts": [],
+   "availability": "preorder",
+   "ship_words": [
+    "🚚 PRE-SALE",
+    "Estimated to ship around End of December 2026"
+   ],
+   "ships_text": "late December",
+   "ships_date": "2026-12-25",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$1,090.00 $1,363.00 SAVE $273.00' ; '🚚 PRE-SALE Estimated to ship around End of December 2026'; .js 1 unit 109000 compare 136300 available true; cart: '1 unit' line 109000, discounts [], total 109000; cart removed",
+   "read_at": "2026-12-11T20:36:20Z"
+  },
+  {
+   "slug": "sungoldpower-sg48100p-2-pack",
+   "page_product": "2 X 48V 100AH Server Rack LiFePO4 Lithium Battery SG48100P UL1973 UL9540A (Default Title, SKU SG48100PX2)",
+   "identity": "match",
+   "identity_note": "Separate single-variant product page for the 2-battery set (10.24 kWh); 'This item' in the Frequently Bought Together block is this pack.",
+   "price": 2170.0,
+   "list_price": 2713.0,
+   "cart_total": 2170.0,
+   "auto_discounts": [],
+   "availability": "preorder",
+   "ship_words": [
+    "🚚 PRE-SALE",
+    "Estimated to ship around End of December 2026"
+   ],
+   "ships_text": "late December",
+   "ships_date": "2026-12-25",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$2,170.00 $2,713.00 SAVE $543.00'; '🚚 PRE-SALE Estimated to ship around End of December 2026'; .js 217000 compare 271300 available true; cart: '2 X 48V 100AH...' line 217000, discounts [], total 217000; cart removed",
+   "read_at": "2026-12-11T20:36:40Z"
+  },
+  {
+   "slug": "sungoldpower-sg48100p-4-pack",
+   "page_product": "4 X 48V 100AH Server Rack LiFePO4 Lithium Battery SG48100P UL1973 UL9540A (Default Title, SKU SG48100PX4)",
+   "identity": "match",
+   "identity_note": "Separate single-variant product page for the 4-battery set (20.48 kWh); 'This item' in the Frequently Bought Together block is the 4-pack.",
+   "price": 4320.0,
+   "list_price": 5400.0,
+   "cart_total": 4320.0,
+   "auto_discounts": [],
+   "availability": "preorder",
+   "ship_words": [
+    "🚚 PRE-SALE",
+    "Estimated to ship around End of December 2026"
+   ],
+   "ships_text": "late December",
+   "ships_date": "2026-12-25",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$4,320.00 $5,400.00 SAVE $1,080.00'; '🚚 PRE-SALE Estimated to ship around End of December 2026'; .js 432000 compare 540000 available true; cart: '4 X 48V 100AH...' line 432000, discounts [], total 432000; cart removed",
+   "read_at": "2026-12-11T20:37:00Z"
+  },
+  {
+   "slug": "sungoldpower-160a-dc-breaker",
+   "page_product": "160 Amp DC Breaker (Default Title, SKU SG-C160A)",
+   "identity": "match",
+   "identity_note": "Single-variant product page; the 160 A DC breaker is the item.",
+   "price": 89.0,
+   "list_price": null,
+   "cart_total": 89.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$89.00' with no crossed-out figure; .js 8900 available true; cart: '160 Amp DC Breaker' line 8900, discounts [], total 8900; cart removed. Header 'GET $50 OFF YOUR FIRST ORDER' and the 'WELCOME... Get $50 off' pop-up need an email sign-up, not listed as automatic",
+   "read_at": "2026-12-11T20:37:40Z"
+  },
+  {
+   "slug": "sungoldpower-250a-bus-bar",
+   "page_product": "250A Bus Bar with Cover 60VDC | 1 Pair (Default Title, SKU Bus-Bar-250A)",
+   "identity": "match",
+   "identity_note": "Single-variant product page; 1 pair is the item.",
+   "price": 89.0,
+   "list_price": null,
+   "cart_total": 89.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$89.00' with no crossed-out figure; .js 8900 available true; cart: '250A Bus Bar with Cover 60VDC| 1 Pair' line 8900, discounts [], total 8900; cart removed. Header '$50 off first order' needs sign-up, not listed",
+   "read_at": "2026-12-11T20:38:20Z"
+  },
+  {
+   "slug": "sirui-traveler-5c-carbon-travel-tripod",
+   "page_product": "SIRUI Lightweight Carbon Fiber Camera Tripod Traveler 5C (variant 'Traveler Tripod', SKU Traveler 5C)",
+   "identity": "match",
+   "identity_note": "Single variant 'Traveler Tripod' on the 5C page. The page never says 'ball head' for the 5C (the 'with B-00K Ball Head' wording sits on the AM-223/225 cards), so that part of the name is unconfirmed. Store URL /products/sirui-traveler-5a-5c first landed on /en-jp/ (JPY); the non-prefixed URL opened 'US (USD)' and was read there.",
+   "price": 109.9,
+   "list_price": null,
+   "cart_total": 109.9,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Shipping calculated at checkout."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page (US view): '$109.90 Shipping calculated at checkout.'; .js 10990 compare null available true; cart: 'Traveler Tripod' line 10990, discounts [], total 10990; cart removed",
+   "read_at": "2026-12-11T20:39:40Z"
+  },
+  {
+   "slug": "sungoldpower-sgr-10k20e-off-grid-solar-kit",
+   "page_product": "Off-Grid Solar Kit 10KW 48VDC 120V/240V LifePo4 20.48KWH Lithium Battery 12 X 450 Watts Solar Panels SGR-10K20E (Default Title)",
+   "identity": "match",
+   "identity_note": "Single-variant kit: 10 kW 120/240 V inverter, 12x 450 W panels, 4x 100 Ah SG48100P batteries (20.48 kWh), cabinet, 300 A DC and 25 A PV breakers. 'Frequently Bought Together' add-ons were not carted.",
+   "price": 8390.0,
+   "list_price": 11187.0,
+   "cart_total": 8390.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$8,390.00 $11,187.00 SAVE $2,797.00'; .js 839000 compare 1118700 available true; cart: line 839000, discounts [], total 839000; cart removed. Header '$50 off first order' needs sign-up, not listed",
+   "read_at": "2026-12-11T20:40:30Z"
+  },
+  {
+   "slug": "sungoldpower-sg48100p-51-2v-100ah-server-rack-battery",
+   "page_product": "48V 100AH Server Rack LiFePO4 Lithium Battery SG48100P UL1973 UL9540A (variant '1 unit'; 51.2 V 100 Ah, 5.12 kWh)",
+   "identity": "match",
+   "identity_note": "Same page and same '1 unit' variant (41974919987337) as sungoldpower-sg48100p-48v-100ah; the 5.12 kWh single battery is this item.",
+   "price": 1090.0,
+   "list_price": 1363.0,
+   "cart_total": 1090.0,
+   "auto_discounts": [],
+   "availability": "preorder",
+   "ship_words": [
+    "🚚 PRE-SALE",
+    "Estimated to ship around End of December 2026"
+   ],
+   "ships_text": "late December",
+   "ships_date": "2026-12-25",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '🚚 PRE-SALE Estimated to ship around End of December 2026'; .js 1 unit 109000 available true; cart: '1 unit' line 109000, discounts [], total 109000 (same URL and variant as sungoldpower-sg48100p-48v-100ah; re-read 12-11 20:40 and carted again)",
+   "read_at": "2026-12-11T20:40:31Z"
+  },
+  {
+   "slug": "bluetti-apex-300-b300k",
+   "page_product": "Apex 300 + B300K (variant 'Apex 300+B300K', SKU APEX300-2-21-SPFUS-00); page opens on the Apex 300 station alone",
+   "identity": "match",
+   "identity_note": "Bundle is one of the picker options on /products/apex-300-b300k (the page opens on 'Apex 300' at US$1,699.00). The Apex 300 + B300K card is selectable but 'Out of Stock'; the .js variant reports available false.",
+   "price": 2799.0,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "TEMPORARILY OUT OF STOCK",
+    "Apex 300 is currently sold out. Looking for a great alternative? Check out the Apex 200>>"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'Apex 300 + B300K ... US$2,799.00 ... Out of Stock'; 'TEMPORARILY OUT OF STOCK' 'Notify Me'; .js 'Apex 300+B300K' 279900 compare 279900 available false; not carted (sold out)",
+   "read_at": "2026-12-11T20:41:30Z"
+  },
+  {
+   "slug": "bluetti-solar-extension-cable-mc4",
+   "page_product": "BLUETTI Solar Extension Cable, MC4, 16.4 ft (5 m) (variant '16.4 ft (5M) MC4')",
+   "identity": "match",
+   "identity_note": "Two sizes on this page (5 m and 10 m); the page opens on 5 m, and the 5 m variant was carted. The 10 m variant (SKU MC4-NO-UN-L10M-P090D-SPFUS-00, $79.00) reads available false in .js. Price and availability below are the 5 m variant.",
+   "price": 59.0,
+   "list_price": null,
+   "cart_total": 59.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "We are so sorry that B300 will be postponed to 2022... check the latest estimated shipping date below: 1. Order Number before BLUETTI-US12163: Shipped. 2. Order Number BLUETTI-US12164 to BLUETTI-US15294: Will ship by February 12th. 5. The Rest Orders: Will ship by February 19th."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: 'US$59.00 16.4 ft (5M) MC4' 'Add to cart'; .js 5900 compare 5900 available true; cart: '16.4 ft (5M) MC4' line 5900, discounts [], total 5900; cart removed. The shipping banner is a 2022 B300 postponement notice tied to old order numbers (stale), so no ship date is given here",
+   "read_at": "2026-12-11T20:42:10Z"
+  },
+  {
+   "slug": "redodo-36v-50ah-trolling-low-temp",
+   "page_product": "Redodo 36V 50Ah Lithium Trolling Motor Battery with Low-Temp Charge Cutoff (variant '1 Pack', SKU R36V50-50-TM-12-A100; page style label '36V 50Ah (No Bluetooth)')",
+   "identity": "match",
+   "identity_note": "Variant picker: 1 Pack (opened, id 42205264969818), 1 Pack + 36V 25A charger, 2 Pack, 3 Pack. The item is the 1 Pack battery alone.",
+   "price": 359.99,
+   "list_price": 499.99,
+   "cart_total": 359.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Only 26 item(s) left in stock!",
+    "Free shipping, expected to be delivered on Dec 14 - Dec 18"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$359.99 $499.99 28%'; 'Only 26 item(s) left in stock!' 'Free shipping, expected to be delivered on Dec 14 - Dec 18'; .js 1 Pack 35999 compare 49999 available true; cart: '1 Pack' line 35999, discounts [], total 35999; cart removed. 'Get Extra 7% Off ... Subscribe' and 'Military Discount' need sign-up or ID, not listed",
+   "read_at": "2026-12-11T20:43:20Z"
+  },
+  {
+   "slug": "anker-solix-e10-power-module-2-battery",
+   "page_product": "Anker SOLIX E10 + Battery (1× Power Module + 2× Battery), option 'E10 (Power Module + 2× Battery)' $6,499.00 (page URL varId 61010423873866)",
+   "identity": "match",
+   "identity_note": "'Choose your E10 System' lists E10 (Power Module + Battery) $4,299.00 and E10 (Power Module + 2× Battery) $6,499.00 (the item; cart line reads '1× Power Module + 2× Battery'). Two free gift lines (120/240V Power Strip, AC Generator Adapter) are added automatically and are not the item.",
+   "price": 6499.0,
+   "list_price": null,
+   "cart_total": 6499.0,
+   "auto_discounts": [
+    {
+     "label": "Free Gift lines (AC Generator Adapter $69, 120/240V Power Strip $149) shown as 'Discount Applied'",
+     "amount": 218.0,
+     "applies_in_cart": true,
+     "first_order": false
+    }
+   ],
+   "availability": "ships_later",
+   "ship_words": [
+    "Shipping Update: E10 system (No Power Dock): in stock in CA only; other states ship mid-Jan."
+   ],
+   "ships_text": "mid-January",
+   "ships_date": "2027-01-15",
+   "waiting_item": "E10 system (Power Module + 2× B6000 battery), outside CA",
+   "usd_us_store": true,
+   "evidence": "page: 'Shipping Update E10 system (No Power Dock): in stock in CA only; other states ship mid-Jan.' 'E10 (Power Module + 2× Battery) $6,499.00' 'Total Price $6,499.00'; cart: 'Anker SOLIX E10 + Battery (1× Power Module + 2× Battery) $6,499.00', 'Subtotal $6,717.00', 'Discount Applied: -$218.00', 'Total: $6,499.00'. Banner 'Get an Extra 5% Off... First Purchase' needs sign-up, not listed. Cart removal attempted (drawer icon, no effect); test lines remain in this agent's isolated browser context only, not checked out",
+   "read_at": "2026-12-11T20:45:30Z"
+  },
+  {
+   "slug": "sungoldpower-sgh48100t-48v-100ah-self-heating",
+   "page_product": "SGH48100T Server Rack 48V 100AH Lithium Battery Self-Heating (variant '1 unit', SKU SGH48100T)",
+   "identity": "match",
+   "identity_note": "Variant picker 1 unit / 2 units / 4 units; the URL opens '1 unit' (variant 42139895333001), which is this item.",
+   "price": 1150.0,
+   "list_price": 1438.0,
+   "cart_total": 1150.0,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "evidence": "page: '$1,150.00 $1,438.00 SAVE $288.00' 'ADD TO CART' with no pre-sale or ship notice; .js 1 unit 115000 compare 143800 available true; cart: '1 unit' line 115000, discounts [], total 115000; cart removed",
+   "read_at": "2026-12-11T20:47:40Z"
+  }
+ ]
+}
+```

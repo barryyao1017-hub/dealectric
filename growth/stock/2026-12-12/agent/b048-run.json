@@ -1,0 +1,46 @@
+{
+ "batch": "b048",
+ "n": 20,
+ "model": "claude-haiku-5-5",
+ "rc": 0,
+ "is_error": false,
+ "result": ", cart $1,818.98) and Anker Prime (auto-applied code WS24YIZW1Q, cart $43.49, marked preorder for Dec 23–30).\n- **Judgement calls to check:**\n  - Bose lists \"Save $100 by Dec 26\" as an auto discount, but the $349 price already reflects it. Remove it from `auto_discounts` if that double-counts in your pipeline.\n  - Bixpower's cart showed two units, so its one-unit cart total ($169.95) comes from the per-unit price.\n  - Prusa's cart shows no total before a ZIP, so cart_total is the line price.\n  - Anker Prime `ships_date` is the 25th as the \"late December\" rule, from the store's Dec 23–30 range.",
+ "usage": {
+  "input_tokens": 366,
+  "cache_creation_input_tokens": 269471,
+  "cache_read_input_tokens": 27127196,
+  "output_tokens": 164825,
+  "output_tokens_details": {
+   "thinking_tokens": 59122
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 269471,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 2219,
+    "cache_read_input_tokens": 271914,
+    "cache_creation_input_tokens": 3061,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 3061
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd_list": 1.7360778600000004,
+ "turns": 184,
+ "secs": 4489,
+ "answered": 20
+}
