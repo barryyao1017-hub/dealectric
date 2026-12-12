@@ -38,9 +38,30 @@ def is_direct(host: str) -> bool:
     return any(host == d or host.endswith("." + d) for d in DIRECT)
 
 
-async def pipe(r, w):
+# 12-12: with ten agent browser contexts, the row-link pass and the cart tabs at once, the relay held 250+ tunnels to
+# IPRoyal (pixels, websockets and keep-alive sockets of background tabs among them) and IPRoyal stopped answering new
+# ones ("upstream ... failed" by the thousand, ERR_CONNECTION_RESET in Agent Chrome). So a tunnel with no traffic either
+# way for IDLE seconds is closed (Chrome reopens it when needed), and at most MAX_UP upstream tunnels are open at once;
+# a request over the cap waits up to SLOT_WAIT seconds for a slot instead of piling onto the proxy.
+IDLE = 90
+MAX_UP = 150
+SLOT_WAIT = 60
+_slots: asyncio.Semaphore | None = None
+
+
+async def pipe(r, w, last):
+    loop = asyncio.get_running_loop()
     try:
-        while data := await r.read(65536):
+        while True:
+            try:
+                data = await asyncio.wait_for(r.read(65536), 15)
+            except asyncio.TimeoutError:
+                if loop.time() - last[0] > IDLE:
+                    break
+                continue
+            if not data:
+                break
+            last[0] = loop.time()
             w.write(data)
             await w.drain()
     except (ConnectionError, asyncio.CancelledError):
@@ -74,6 +95,7 @@ async def handle(cr, cw):
         host, _, port = hostport.partition(":")
         port = int(port or 80)
     direct = is_direct(host)
+    held = False
     if method != "CONNECT":
         # Plain http: one request per connection, so a reused client connection never carries
         # a request for another host down the wrong route.
@@ -88,6 +110,8 @@ async def handle(cr, cw):
                 hdrs = [h for h in lines[1:] if h and not h.lower().startswith(("proxy-connection:", "proxy-authorization:"))]
                 uw.write(("\r\n".join([f"{method} {path} {version}"] + hdrs) + "\r\n\r\n").encode("latin-1"))
         else:
+            await asyncio.wait_for(_slots.acquire(), SLOT_WAIT)
+            held = True
             ur, uw = await asyncio.wait_for(asyncio.open_connection(UP_HOST, UP_PORT), 20)
             hdrs = [h for h in lines[1:] if h and not h.lower().startswith("proxy-authorization:")]
             uw.write(("\r\n".join([lines[0]] + hdrs + [f"Proxy-Authorization: {UP_AUTH}"]) + "\r\n\r\n").encode("latin-1"))
@@ -100,6 +124,7 @@ async def handle(cr, cw):
                     await cw.drain()
                     cw.close()
                     uw.close()
+                    _slots.release()
                     return
         await cw.drain()
         await uw.drain()
@@ -111,11 +136,20 @@ async def handle(cr, cw):
         except Exception:
             pass
         cw.close()
+        if held:
+            _slots.release()
         return
-    await asyncio.gather(pipe(cr, uw), pipe(ur, cw))
+    last = [asyncio.get_running_loop().time()]
+    try:
+        await asyncio.gather(pipe(cr, uw, last), pipe(ur, cw, last))
+    finally:
+        if held:
+            _slots.release()
 
 
 async def main():
+    global _slots
+    _slots = asyncio.Semaphore(MAX_UP)
     server = await asyncio.start_server(handle, *LISTEN, limit=1 << 20)
     log.info("listening on %s:%d, upstream %s:%d", *LISTEN, UP_HOST, UP_PORT)
     async with server:
