@@ -264,16 +264,17 @@ def fair_price(rows: list, hits: list) -> None:
                 amz = None
             else:
                 amz = _usd(r.get("price"))
+            asin = f["asin"]   # fixed before the loop: a rejection sets f["asin"] to None mid-loop
             for row in rows:
-                if row.get("asin") != f["asin"] or row.get("slug"):
+                if not asin or row.get("asin") != asin or row.get("slug"):
                     continue
                 own = _usd((row.get("cells") or {}).get("price")) or _usd(row.get("price"))
                 ok = RR.amazon_wins(amz, own)
                 f["amazon_price"], f["seller_price"] = amz, own
                 if not ok:
-                    row.pop("asin")
+                    row.pop("asin", None)
                     f["price_check"] = f.get("price_check") or f"Amazon {amz} vs seller {own}: the seller is cheaper, its link kept"
-                    f["rejected"], f["asin"] = f["asin"], None
+                    f["rejected"], f["asin"] = asin, None
             if not blocked:
                 time.sleep(AP.PAUSE_S)
     finally:
