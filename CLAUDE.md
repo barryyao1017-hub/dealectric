@@ -49,7 +49,7 @@ Use these names in chat, notes and briefs; never a bare "Chrome" or "the browser
 - Agent is the only agent Chrome on this Mac. Every script (`ui.py`, `ctxprobe.py`, `fastloop.py`, `codesweep.py`, `dailyupdate.py`, `reddit_daily.py`) and every manual step uses it. Don't use or start a second CDP Chrome (the old port 9223 / `chrome-profile-2`). Run ChatGPT chats one at a time and switch accounts inside 9222's profile when a quota runs out.
 
 ## Logins
-- **Google account barrryyao@gmail.com: sign in without asking** (Barry, 2026-11-01). When a site in the Agent Chrome needs a login that "Continue with Google" or Google's account chooser offers as barrryyao@gmail.com, pick it and continue; if Google itself asks for a password, use agent-vault's google.com login. Never type credentials. This covers ChatGPT (the vault has no chatgpt.com login; the account is Plus since 11-01).
+- **Google account barrryyao@gmail.com: sign in without asking** (Barry, 2026-11-01). When a site in the Agent Chrome needs a login that "Continue with Google" or Google's account chooser offers as barrryyao@gmail.com, pick it and continue; if Google itself asks for a password, use agent-vault's google.com login. Never type credentials. This covers ChatGPT (the vault has no chatgpt.com login; the account is Plus since 11-01, Pro since 12-12; its default chat model is still gpt-6-2, which the scans score).
 - **When ChatGPT shows signed out** (session `/api/auth/session` returns `{}`): open `https://chatgpt.com/auth/login`, Continue with Google, choose barrryyao@gmail.com, then confirm the session shows that email.
 
 ## Conventions

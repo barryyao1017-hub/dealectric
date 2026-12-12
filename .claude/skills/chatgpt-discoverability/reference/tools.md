@@ -29,7 +29,7 @@ The app is the default engine for every step; the API below is the fallback (Bar
 | `growth/evals/cardprobe.py app\|parse\|report` | Rebuilds the answer from the stream: queries, results, catalog products, links by kind (card, button, cite, text), model. |
 | `growth/evals/w3score.py <run> [--crawl]` | W3 readings, with crawl gating. |
 
-## The OpenAI API: fallback only (key: keychain item `openai-api-key`; `evallib.env_key("OPENAI_API_KEY")` reads it; expires 2026-11-29)
+## The OpenAI API: fallback only (key: keychain item `openai-api-key`; `evallib.env_key("OPENAI_API_KEY")` reads it; since 2026-12-12 the barrryyao@gmail.com org funded by the ChatGPT Pro API credits, $200 a month, no card, never expires)
 
 | Tool | What it does |
 |---|---|
