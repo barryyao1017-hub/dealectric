@@ -11884,6 +11884,38 @@ PRODUCTS = [
  "fit": 'It suits winter campers and RV or van travelers who want thermostatically controlled heat at high elevations and have a well-ventilated outdoor spot for the heater. Shoppers who camp below the standard model’s roughly 9,842 ft ceiling and are happy to set the heat output manually can spend less on the standard BougeRV 5kW Portable Diesel Heater, listed at $199.99 on 2026-12-12.',
  "caveats": ['BougeRV’s standard setup puts the heater and combustion exhaust in a well-ventilated outdoor area, with only the warm-air duct entering the shelter. The exhaust can reach 482°F. The exhaust extension is sold separately.', 'The box includes the heater, a 1.5 m warm-air duct with vent, a duct adapter and clamp, a muffler, an exhaust plug, the remote, an AC adapter, an XT60 car cable, a battery ring-terminal cable and the manual.', 'The 266 Wh battery comes with the separate $499.99 bundle. The heater-only kit requires an outlet or a compatible power source supplied by the buyer.', 'The storefront lists 12 A at ignition, while BougeRV’s manual lists 15 A and specifies a 15 A minimum supply. A typical 12 V, 10 A power-station socket falls short of the startup requirement.']},
 
+{"slug": 'bougerv-5kw-pro-portable-diesel-heater',
+ "brand": 'BougeRV',
+ "program": 'awin:bougerv',
+ "category": 'diesel-heater',
+ "name": 'BougeRV 5kW PRO Portable Diesel Heater, 110V/12V, Heater Only',
+ "model": 'DHG201, SKU GG001-TIUSCH, Diesel Heater Only, US variant 52870996558040',
+ "url": 'https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater?variant=52870996558040',
+ "price": 329.99,
+ "verified": '2026-12-12',
+ "specs": [('Operating altitude', 'Up to 18,000 ft, BougeRV US rating'), ('Heat output', '1.4–5.0 kW, maker rating'), ('Power input', '12 V DC or 110 V AC'), ('Electrical draw', '150 W startup, 10–60 W running, maker figures'), ('Thermostat', 'Auto Temp with ±3.6°F control, maker figure')],
+ "warranty": '2 years, BougeRV US product page, read 2026-12-12.',
+ "returns": '30 days from receipt for new, undamaged, unmodified items. Buyer pays shipping on a change-of-mind return. BougeRV policy read 2026-12-12 (https://www.bougerv.com/policies/refund-policy).',
+ "summary": 'All-in-one portable diesel heater with a manufacturer-rated 18,000 ft ceiling in the US heater-only configuration.',
+ "fit": 'Camping above the TC2S’s conservative ceiling and within BougeRV’s stated limit.',
+ "caveats": ['The US manual calls for at least 15 A peak output at 12 V when using the cigarette-lighter-to-XT60 cable.', 'The heater-only variant requires external power. The quoted Christmas Sale price runs through December 25, 2026, Pacific time.']},
+
+{"slug": 'vevor-klc-fj-y-5-a1-dual-motor-diesel-heater',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "category": 'diesel-heater',
+ "name": 'VEVOR 3.16 kW Dual-Motor Portable Diesel Heater, 6 L, Black',
+ "model": 'KLC-FJ-Y/5-A1, Black, Brushless Dual-Motor, 6 L',
+ "url": 'https://www.vevor.com/diesel-heater-c_44649/vevor-diesel-heater-dual-motor-1-6-gal-6-l-fuel-tank-diesel-air-heater-for-various-vehicles-and-camping-tents-fast-heating-with-remote-control-and-lcd-panel-max-16404-ft-low-noise-operation-p_010175818481',
+ "price": 189.9,
+ "verified": '2026-12-12',
+ "specs": [('Operating altitude', 'Up to 16,404 ft (5,000 m), VEVOR rating'), ('Heat output', '3.16 kW, maker rating'), ('Fuel tank', '6 L, integrated'), ('Power input', '12–24 V DC, per the specification table')],
+ "warranty": '12 months. VEVOR US policy read 2026-12-12 (https://www.vevor.com/pages/return-policy).',
+ "returns": 'Most items in original condition qualify for return or exchange within 30 days of delivery. VEVOR US policy read 2026-12-12 (https://www.vevor.com/pages/return-policy).',
+ "summary": 'Brushless dual-motor suitcase heater with a listed 3.16 kW output and an integrated 6 L tank.',
+ "fit": 'Shoppers who want a lower maker-rated heat output and already have a DC supply.',
+ "caveats": ['The kit requires external DC power. VEVOR’s product Q&A says the heater kit does not include an AC wall adapter.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

@@ -1,0 +1,205 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the BougeRV 5kW PRO’s optional 266 Wh battery gives it at most about 4.4 hours of continuous running at the maker’s 60 W upper running draw, even before startup, shutdown and electrical losses.",
+ "standout": 2,
+ "standout_why": "The Planar 2D/4D flyer lists running watts and fuel use, Hcalory’s TB3 page gives tank runtime by heat level, and Nomad Gear Finder compares tank runtime, startup watts and running watts. None gives the battery runtime of the BougeRV PRO bundle. The etrailer Travelbox listing reproduces the cited high-altitude answer in its Q&A, but its own altitude figures conflict and it covers a different heater. Pages read 2026-12-12: https://planarheaters.com/wp-content/uploads/2018/06/Portable-heater-Planar-2D-4D-flyer-rev.4.pdf, https://hcalory.com/collections/heater/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof, https://nomadgearfinder.com/diesel-heaters/high-altitude-diesel-heaters, https://www.etrailer.com/Vehicle-Heaters/Autoterm/AU36MR.html.",
+ "decides": "The Hcalory TC2S is the budget pick for a shopper who already has a suitable power source and is camping below the lower of Hcalory’s two published altitude figures, about 16,404 ft. The BougeRV 5kW PRO has a stated 18,000 ft ceiling, but its optional battery is undersized for eight hours at 60 W. For two eight-hour nights between fuel fills below the TB MAX2’s 16,400 ft ceiling, the published fuel rates favor the TB MAX2 over the TC2S and BougeRV PRO. These are spec-based comparisons. Dealectric did not test the heaters.",
+ "candidates": [
+  "Hcalory TC2S",
+  "BougeRV 5kW PRO",
+  "Hcalory TB MAX2",
+  "Hcalory TB3",
+  "Hcalory TB2S",
+  "Hcalory HBH-3S",
+  "Planar 2D-12-HA Portable",
+  "Planar 4D-12-HA Portable",
+  "LF Bros N2-T Plateau Edition"
+ ],
+ "findings": [
+  {
+   "product": "BougeRV 5kW PRO",
+   "label": "Ideal bundled battery runtime at continuous 60 W",
+   "value": "4.4 h maximum",
+   "source": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-12",
+   "note": "266 Wh ÷ 60 W = 4.43 h, before startup, shutdown, cold-weather capacity loss or conversion losses. Both inputs came from the US product via storecheck. Eight hours at 60 W would require 480 Wh of usable electricity before those allowances."
+  },
+  {
+   "product": "BougeRV 5kW PRO",
+   "label": "Ideal bundled battery runtime at 50% duty cycle",
+   "value": "8.9 h maximum",
+   "source": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-12",
+   "note": "266 Wh ÷ (0.50 × 60 W + 0.50 × 0 W) = 8.87 h. The 50% duty cycle and zero draw when off are modeling assumptions. Ignition, cooldown, standby and losses would reduce runtime."
+  },
+  {
+   "product": "BougeRV 5kW PRO",
+   "label": "US heater and battery bundle",
+   "value": "$499.99 USD",
+   "source": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-12",
+   "note": "Storecheck showed the Heater+266Wh Battery variant 52870996590808 in stock. The maker gives an 18,000 ft ceiling."
+  },
+  {
+   "product": "BougeRV 5kW PRO",
+   "label": "US heater-only price",
+   "value": "$329.99 USD",
+   "source": "https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater",
+   "read": "2026-12-12",
+   "note": "Storecheck showed the Diesel Heater Only variant 52870996558040 in stock."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "US Black variant store price",
+   "value": "$149.99 USD",
+   "source": "https://hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "Hcalory TC2S Diesel Heater Toolbox Compact 2S",
+   "read": "2026-12-12",
+   "note": "Storecheck showed Black / US Plug+Smart Control variant 42120326610987 in stock. The variant price differs from the promotional price in the description."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Conservative altitude ceiling",
+   "value": "16,404 ft",
+   "source": "https://hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "Hcalory TC2S Diesel Heater Toolbox Compact 2S",
+   "read": "2026-12-12",
+   "note": "Hcalory says adjustment is automatic and lists 18,000 ft alongside 5,000 m. Use the lower figure: 5,000 m ÷ 0.3048 m/ft ≈ 16,404 ft."
+  },
+  {
+   "product": "Hcalory TC2S",
+   "label": "Full-tank runtime at highest published fuel rate",
+   "value": "13.9 h",
+   "source": "https://hcalory.com/products/tc2s-diesel-heater-toolbox-compact-2s-5l-higher-fuel-efficient",
+   "source_title": "Hcalory TC2S Diesel Heater Toolbox Compact 2S",
+   "read": "2026-12-12",
+   "note": "5 L ÷ 0.36 L/h = 13.9 h at 100% duty, using the maker’s liter figures consistently. This is a nominal fuel budget without an altitude correction."
+  },
+  {
+   "product": "BougeRV 5kW PRO",
+   "label": "Full-tank runtime at highest published fuel rate",
+   "value": "9.4 h",
+   "source": "https://jp.bougerv.com/products/upgraded-outdoor-portable-diesel-heater",
+   "source_title": "BougeRV Portable Diesel Heater Pro DHG203",
+   "read": "2026-12-12",
+   "note": "5 L ÷ 0.53 L/h = 9.4 h at 100% duty, using BougeRV Japan’s PRO tank and burn rate. The US bundle would reach its modeled electrical limit first at a sustained 60 W."
+  },
+  {
+   "product": "Hcalory TB MAX2",
+   "label": "Full-tank runtime at highest published fuel rate",
+   "value": "22.6 h",
+   "source": "https://hcalory.com/products/tb-max2-diesel-heater-7-9l-app-carbon-clean-65h-runtime",
+   "source_title": "Hcalory TB MAX2 Diesel Heater",
+   "read": "2026-12-12",
+   "note": "7.9 L ÷ 0.35 L/h = 22.6 h at 100% duty. Hcalory states automatic altitude adjustment to 16,400 ft. This is a nominal fuel budget without an altitude correction."
+  },
+  {
+   "product": "Hcalory TB3",
+   "label": "Full-tank runtime at highest published fuel rate",
+   "value": "17.1 h",
+   "source": "https://hcalory.com/collections/heater/products/tb3-diesel-heater-6l-anti-leak-with-high-altitude-waterproof",
+   "source_title": "Hcalory TB3 Diesel Heater Toolbox 3",
+   "read": "2026-12-12",
+   "note": "6 L ÷ 0.35 L/h = 17.1 h at Level 10 and 100% duty, essentially the 17 h Hcalory already publishes. The maker states automatic adjustment to 16,404 ft."
+  },
+  {
+   "product": "Hcalory TB2S",
+   "label": "Full-tank runtime at highest published fuel rate",
+   "value": "16.7 h",
+   "source": "https://hcalory.com/products/tb2s-diesel-heater-toolbox-2s-6l-app-control-upgraded?variant=42025966075947",
+   "source_title": "Hcalory TB2S Diesel Heater Toolbox 2S",
+   "read": "2026-12-12",
+   "note": "6 L ÷ 0.36 L/h = 16.7 h at 100% duty. Applies to the cited TB2S listing. Hcalory states automatic adjustment to 18,000 ft."
+  },
+  {
+   "product": "Hcalory HBH-3S",
+   "label": "Full-tank runtime at highest published fuel rate",
+   "value": "13.9 h",
+   "source": "https://hcalory.com/collections/heater/products/hbh-3s-diesel-heater-all-in-one-8kw-12v-24v-for-rv",
+   "source_title": "Hcalory HBH-3S All-in-One Diesel Heater",
+   "read": "2026-12-12",
+   "note": "5 L ÷ 0.36 L/h = 13.9 h at 100% duty. Hcalory states automatic adjustment to 16,404 ft."
+  },
+  {
+   "product": "Planar 2D-12-HA Portable",
+   "label": "Fuel needed for eight hours at the flyer’s highest rate",
+   "value": "1.92 L",
+   "source": "https://planarheaters.com/wp-content/uploads/2018/06/Portable-heater-Planar-2D-4D-flyer-rev.4.pdf",
+   "source_title": "Planar Distribution Portable Forced Air Diesel Heater 2D/4D HA Flyer",
+   "read": "2026-12-12",
+   "note": "8 h × 0.24 L/h = 1.92 L for the exact HA kit in the distributor’s 13,700 ft flyer. Expedition Upfitter’s US storefront lists its own 2D kit at 8,500 ft, so that listing falls below the cutoff. Dealer page read 2026-12-12: https://expeditionupfitter.com/products/portable-diesel-heater-high-altitude."
+  },
+  {
+   "product": "Planar 4D-12-HA Portable",
+   "label": "Fuel needed for eight hours at the flyer’s highest rate",
+   "value": "4.00 L",
+   "source": "https://planarheaters.com/wp-content/uploads/2018/06/Portable-heater-Planar-2D-4D-flyer-rev.4.pdf",
+   "source_title": "Planar Distribution Portable Forced Air Diesel Heater 2D/4D HA Flyer",
+   "read": "2026-12-12",
+   "note": "8 h × 0.50 L/h = 4.00 L for the exact HA kit in the distributor’s 13,700 ft flyer. Expedition Upfitter’s US storefront lists its own 4D kit at 8,200 ft. Dealer page read 2026-12-12: https://expeditionupfitter.com/collections/portable-heaters/products/high-output-portable-diesel-heater-4kw."
+  },
+  {
+   "product": "LF Bros N2-T Plateau Edition",
+   "label": "Full-tank runtime using Igor Os’s upper published fuel rate",
+   "value": "9.4 h",
+   "source": "https://fieldexposure.com/blog/lf-bros-n2-t-diesel-heater",
+   "source_title": "Igor Os, LF Bros N2-T Diesel Heater: Field Notes from a Cold Tent",
+   "read": "2026-12-12",
+   "note": "5 L ÷ 0.53 L/h = 9.4 h at 100% duty. The exact-model manual supplies the tank size and describes 17,000 ft as a claimed test elevation. Manual read 2026-12-12: https://manuals.plus/asin/B0D66FZQ94.pdf."
+  },
+  {
+   "product": "Autoterm Travel Box 2.0",
+   "label": "Manual ceiling, below the cutoff",
+   "value": "9,843 ft",
+   "source": "https://cdn.autoterm.com/Manuals/Travel%20Box%202.0/travel-box-20-v012025-euus.pdf#page=1",
+   "source_title": "Autoterm Travel Box 2.0 EU/US User Manual",
+   "read": "2026-12-12",
+   "note": "3,000 m ÷ 0.3048 m/ft ≈ 9,843 ft. The manual resolves etrailer’s conflicting figures."
+  },
+  {
+   "product": "Planar Arctic 4D-12",
+   "label": "Distributor ceiling, below the cutoff",
+   "value": "9,800 ft",
+   "source": "https://planarheaters.com/wp-content/uploads/2024/08/Portable-diesel-air-heater-Planar-ARCTIC-4D-flyer-rev.2.pdf",
+   "source_title": "Planar Distribution Arctic 4D Flyer",
+   "read": "2026-12-12",
+   "note": "The Arctic flyer gives 3,000 m and rounds that to 9,800 ft."
+  },
+  {
+   "product": "BougeRV 5kW base model",
+   "label": "Maker ceiling, below the cutoff",
+   "value": "9,843 ft",
+   "source": "https://www.bougerv.com/products/portable-diesel-outdoor-heater",
+   "source_title": "BougeRV Portable Diesel Outdoor Heater",
+   "read": "2026-12-12",
+   "note": "3,000 m ÷ 0.3048 m/ft ≈ 9,843 ft. This US listing is for the base model."
+  },
+  {
+   "product": "VEVOR XMZ-TB20 Pro",
+   "label": "Maker ceiling, below the cutoff",
+   "value": "Below 9,842 ft",
+   "source": "https://www.vevor.com/diesel-heater-c_10321/vevor-diesel-heater-portable-diesel-air-heater-8kw-dc-12v-24v-bluetooth-1-3-gal-p_010925969281",
+   "source_title": "VEVOR Portable Diesel Air Heater 8KW, 12V/24V, Bluetooth",
+   "read": "2026-12-12",
+   "note": "VEVOR’s spec table gives below 3,000 m for this exact model."
+  }
+ ],
+ "unsourced": [
+  "Measured usable watt-hours and cold-weather runtime for the exact BougeRV PRO battery bundle. The US listing gives nominal capacity and running draw. BougeRV’s separate 266 Wh battery page gives standalone specs, and the named review I found covers the base heater. I left out cost per usable Wh and the bundle battery’s Wh/lb. Pages read 2026-12-12: https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater, https://www.bougerv.com/products/220wh-portable-power-station-for-refrigerator, https://www.campingsolar.us/bougerv-5kw-portable-diesel-heater-review/.",
+  "Solar refill time from the PRO kit’s own panel. The US store lists heater-only and heater-plus-battery variants, neither with a panel. Read 2026-12-12: https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater.",
+  "Full-tank runtime for the exact Planar 2D/4D HA kits. The HA flyer gives burn rates without tank capacities, and the Expedition Upfitter listings describe kits with lower ceilings. Pages read 2026-12-12: https://planarheaters.com/wp-content/uploads/2018/06/Portable-heater-Planar-2D-4D-flyer-rev.4.pdf, https://expeditionupfitter.com/products/portable-diesel-heater-high-altitude, https://expeditionupfitter.com/collections/portable-heaters/products/high-output-portable-diesel-heater-4kw.",
+  "Current LF Bros N2-T price. The Amazon checker opened exact ASIN B0D66FZQ94 without a price, and the saved chat’s CarStyleZone seller was inaccessible. Checked 2026-12-12: https://www.amazon.com/dp/B0D66FZQ94 and https://carstylezone.com.",
+  "Operating evidence above 10,000 ft that quantifies overnight fuel use or battery draw. The exact-model sources give ratings or nominal inputs. Igor Os’s field notes provide no test elevation, and The Technology Man’s measured electrical draw was for the earlier Hcalory TB Max or TB2S+ in a cabin. Read 2026-12-12: https://fieldexposure.com/blog/lf-bros-n2-t-diesel-heater and https://thetechnologyman.com/half-the-cost-of-electric-heating-diesel-heaters-put-to-the-test-hcalory-tb-max-vs-tb2s/."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
