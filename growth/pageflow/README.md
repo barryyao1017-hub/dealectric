@@ -77,6 +77,12 @@ store check refreshed that morning, so the flow no longer re-reads our products 
              -> Amazon links -> apply (validation, pick check, fastloop check, build, local commit) -> close (results
              back to the queue and the map) -> publish (merge main, rebuild, push, Worker deploy when the link map
              changed, IndexNow) -> next batch
+             Pipeline (Barry 12-12; on whenever the worker is on, or DLX_PF_PIPELINE=1): no batches. Each line is its own
+             run <date>-pf-NN and moves through three lanes that run at once: a chats lane (plan one line, its chats,
+             harvest, openness gate; the only ChatGPT user), a research pool (DLX_PF_RESEARCH lines at once, default 8;
+             products' records are researched here and inserted at publish), and a publisher (every DLX_PF_PUBLISH_MIN
+             minutes, default 60, or DLX_PF_PUBLISH_N researched lines, default 15: apply, close, one merge/build/push,
+             IndexNow for the previous turn's pages). Research depth is unchanged. Queue writes hold growth/pageflow/queue.lock.
     retire   advance the retire states (below)
 
 **No page cap** (Barry, 2026-11-29: "as many as possible as long as we are handling the retiring process correctly").

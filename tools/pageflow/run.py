@@ -36,6 +36,7 @@ from __future__ import annotations
 
 import datetime as _dt
 import fcntl
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import shutil
@@ -349,6 +350,222 @@ def store_check_published(date: str) -> str | None:
     return f"no \"store check: daily run {date}\" commit on main (it failed, is still running, or did not run)"
 
 
+# ---------------------------------------------------------------- pipeline (Barry 12-12)
+
+def pipeline_on() -> bool:
+    """The continuous pipeline replaces the batches of six whenever the worker is on (tools/workerjobs/worker.py) or
+    DLX_PF_PIPELINE=1; research depth is unchanged (six angles, compose, verify per page)."""
+    return bool(os.environ.get("DLX_PF_PIPELINE") or os.environ.get("DLX_WORKER") or (ROOT / ".dlx-worker").exists())
+
+
+def chat_part(run: str) -> dict:
+    """A run's plain ChatGPT chats, their count and the harvest (Agent Chrome work only; no src/, no queue writes)."""
+    out: dict = {"starved": set()}
+    wait_for_sweep()
+    rc_chats, _ = step("chats", run, timeout=3 * 3600)
+    rc, tail = step("chatcount", run)
+    try:
+        cc = json.loads([l for l in tail.splitlines() if l.strip().startswith("{")][-1])
+        out["starved"] = set(cc["need"]) - set(cc["have"])
+        if cc["need"] and not cc["have"]:
+            out["stop"] = ("chatgpt: signed out in the Agent Chrome" if rc_chats == 4 else
+                           "chatgpt: no answer from the full model for any question of the batch (the chat quota is used up, or ChatGPT is down)")
+    except (IndexError, ValueError, KeyError):
+        pass
+    step("harvest", run)
+    return out
+
+
+def publish_group(runs: list[str], publish: bool, live_pending: list[str]) -> dict:
+    """The publisher's turn: apply, close and settle each researched line, then ONE merge/build/push for all of them.
+    IndexNow goes for the previous turn's pages (live by now); this turn's wait for the next turn or the run's end."""
+    out = {"runs": runs, "built": [], "skipped": [], "unfinished": [], "new_records": []}
+    if not publish:
+        for r in runs:
+            out["unfinished"] += settle(r, False, set(), False)
+        return out
+    for r in runs:
+        qs = (C.jload(C.RUNS / r / "questions.json") or {"questions": []})["questions"]
+        if any(q["ptype"] == "product" for q in qs):
+            step("products", r, timeout=3600)
+        if any(q["ptype"] != "product" for q in qs):
+            step("apply", r, timeout=3600)
+        step("close", r)
+        out["unfinished"] += settle(r, bool(usage_out()), set(), True)
+        res = (C.jload(C.RUNS / r / "results.json") or {"results": []})["results"]
+        out["built"] += [p for x in res for p in x["pages"]]
+        out["new_records"] += [p for x in res for p in x.get("new_records") or []]
+        out["skipped"] += [{"question": x["question"], "why": x["why"]} for x in res if x["state"] in ("skipped", "failed")]
+        write_report(r)
+    L.build()
+    R.step()
+    commit_data(runs[-1])
+    for r in runs[:-1]:
+        for d in ROOT.glob(f"growth/evals/runs/{r}-harvest"):
+            sh("git", "add", "--", str(d))
+    if sh("git", "diff", "--cached", "--quiet").returncode:
+        sh("git", "commit", "-q", "-m", f"pageflow: runs {runs[0]}..{runs[-1]} (chats)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+    if not out["built"] and sh("git", "status", "-sb").stdout.splitlines()[0].count("ahead") == 0:
+        return out
+    before = sh("git", "rev-parse", "origin/main:worker/src/links-map.json").stdout.strip()
+    r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
+    print((r.stdout or "")[-600:], (r.stderr or "")[-300:], flush=True)
+    out["pushed"] = r.returncode == 0
+    if r.returncode:
+        out["error"] = f"publish exit {r.returncode}"
+        return out
+    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before:
+        d = sh("bash", "worker/deploy.sh", timeout=900)
+        out["worker"] = "deployed" if d.returncode == 0 else "deploy failed: " + (d.stderr or d.stdout)[-200:]
+    if live_pending:
+        i = sh("python3.12", "tools/indexnow.py", *live_pending)
+        out["indexnow"] = (i.stdout or i.stderr).strip()[-120:]
+        live_pending.clear()
+    live_pending += [f"https://dealectric.com/{p}" for p in dict.fromkeys(out["built"] + out["new_records"])]
+    return out
+
+
+def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, entry: dict) -> str:
+    """Three lanes at once, joined by the queue statuses (Barry 12-12: "a more efficient pipeline that creates pages very
+    fast ... we don't want to skimp on research depth"). Each line is its own run <date>-pf-NN.
+      chats lane (this thread's helper, the only ChatGPT user): plan one line, its 2 plain chats, chatcount, harvest,
+          openness gate -> ready (product lines skip the chats);
+      research pool (DLX_PF_RESEARCH lines at once, default 8 on the worker): the full research, unchanged -> researched;
+      publisher (the main thread): every PUBLISH_MIN minutes or PUBLISH_N researched lines, apply them all and publish once.
+    Returns the stop reason."""
+    import queue as _q
+    import threading
+    n_research = int(os.environ.get("DLX_PF_RESEARCH") or 8)
+    publish_n, publish_s = int(os.environ.get("DLX_PF_PUBLISH_N") or 15), 60 * int(os.environ.get("DLX_PF_PUBLISH_MIN") or 60)
+    ready: _q.Queue = _q.Queue()
+    researched: list[str] = []
+    lock = threading.Lock()
+    state = {"chats_stop": None, "chats_done": False, "planned": 0, "in_research": 0, "stop": None}
+    t = {"chat_s": [], "research_s": [], "publish_s": []}
+    pool = ThreadPoolExecutor(max_workers=n_research)
+
+    def research_one(run: str, product: bool) -> None:
+        t0 = time.time()
+        try:
+            if usage_out() or state["stop"]:
+                return
+            if product:
+                step("productdraft", run, timeout=3600)
+            else:
+                step("research", run, "--workers", "1", timeout=3 * 3600)
+                step("links", run, timeout=3600)
+            with lock:
+                researched.append(run)
+        finally:
+            t["research_s"].append(time.time() - t0)
+            with lock:
+                state["in_research"] -= 1
+
+    def chats_lane() -> None:
+        try:
+            _chats_lane()
+        except Exception as e:  # noqa: BLE001
+            state["chats_stop"] = f"chats lane crashed: {type(e).__name__}: {e}"
+            say(state["chats_stop"])
+        finally:
+            state["chats_done"] = True
+
+    def _chats_lane() -> None:
+        import driver as D
+        while not state["stop"]:
+            if usage_out():
+                state["chats_stop"] = "usage: " + usage_out()[:200]
+                break
+            if stop_at and _dt.datetime.now() >= stop_at:
+                state["chats_stop"] = f"clock: no line starts after {stop_at:%H:%M}"
+                break
+            if cap and state["planned"] >= cap:
+                state["chats_stop"] = f"cap: --pages {cap}"
+                break
+            with lock:
+                waiting = state["in_research"] + len(researched)
+            if waiting >= 2 * n_research + publish_n:   # don't spend chats far ahead of research and publishing
+                time.sleep(30)
+                continue
+            run = next_run(date)
+            t0 = time.time()
+            step("plan", run, "--n", "1", *(["--cluster", cluster] if cluster else []))
+            qs = (C.jload(C.RUNS / run / "questions.json") or {"questions": []})["questions"]
+            if not qs:
+                shutil.rmtree(C.RUNS / run, ignore_errors=True)
+                state["chats_stop"] = "queue empty"
+                break
+            state["planned"] += 1
+            entry["runs"].append(run)
+            product = all(q["ptype"] == "product" for q in qs)
+            if not product:
+                cp = chat_part(run)
+                if cp.get("stop"):
+                    state["chats_stop"] = cp["stop"]
+                    settle(run, False, cp["starved"], publish)   # this line goes back to the queue
+                    break
+                step("keep", run, timeout=1800)
+                if not (C.RUNS / run).exists() or not D.kept(run):
+                    t["chat_s"].append(time.time() - t0)
+                    continue   # closed by the openness gate (skipped:open, as before)
+            t["chat_s"].append(time.time() - t0)
+            with lock:
+                state["in_research"] += 1
+            pool.submit(research_one, run, product)
+
+    lane = threading.Thread(target=chats_lane, name="chats", daemon=True)
+    lane.start()
+    live_pending: list[str] = []
+    last = time.time()
+    while True:
+        time.sleep(20)
+        with lock:
+            n_ready, busy = len(researched), state["in_research"]
+        drained = state["chats_done"] and busy == 0
+        if n_ready and (n_ready >= publish_n or time.time() - last >= publish_s or drained):
+            with lock:
+                group, researched[:] = list(researched), []
+            say(f"publishing {len(group)} researched lines: {', '.join(group)}")
+            t0 = time.time()
+            b = publish_group(group, publish, live_pending)
+            t["publish_s"].append(time.time() - t0)
+            last = time.time()
+            entry["batches"].append(b)
+            say(f"published: {len(b['built'])} pages, {len(b['skipped'])} skipped, {len(b['unfinished'])} unfinished"
+                + (f"; {b['error']}" if b.get("error") else ""))
+            if publish and b.get("pushed") is False:
+                state["stop"] = "publish: " + str(b.get("error"))
+                break
+            continue
+        if drained:
+            break
+    lane.join(timeout=5)
+    pool.shutdown(wait=True)
+    if live_pending and publish:   # the last turn's pages: one liveness check, then IndexNow
+        for _ in range(40):
+            c = sh("curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "-A", "dealectric-linkcheck-bot", live_pending[-1])
+            if c.stdout.strip() == "200":
+                break
+            time.sleep(30)
+        i = sh("python3.12", "tools/indexnow.py", *live_pending)
+        say("indexnow:", (i.stdout or i.stderr).strip()[-120:])
+    built = sum(len(b.get("built") or []) for b in entry["batches"])
+    hours = max((time.time() - entry["_t0"]) / 3600, 0.01)
+    avg = lambda xs: round(sum(xs) / len(xs) / 60, 1) if xs else 0   # noqa: E731
+    entry["pipeline"] = {"research_lanes": n_research, "pages_per_hour": round(built / hours, 1),
+                         "chat_min_per_line": avg(t["chat_s"]), "research_min_per_line": avg(t["research_s"]),
+                         "publish_min_per_turn": avg(t["publish_s"])}
+    try:
+        sys.path.insert(0, str(ROOT / "tools" / "workerjobs"))
+        import worker as W
+        entry["pipeline"]["worker"] = W.summary(date)
+    except Exception:  # noqa: BLE001
+        pass
+    say(f"pipeline: {built} pages in {hours:.1f} h ({entry['pipeline']['pages_per_hour']}/h); chats {avg(t['chat_s'])} min/line, "
+        f"research {avg(t['research_s'])} min/line, publish {avg(t['publish_s'])} min/turn")
+    return state["stop"] or state["chats_stop"] or "queue empty"
+
+
 def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batch: int, cap: int, until: str | None, model: str | None) -> int:
     why = store_check_published(C.today())
     if why:
@@ -376,7 +593,14 @@ def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batc
         entry["covered"] = P.recheck_covered(C.jload(C.LEDGER) or L.build())
         if entry["covered"]:
             say(f"{len(entry['covered'])} queued lines are covered by pages published since they were gated")
-        while True:
+        if pipeline_on():
+            say("pipeline: chats lane, research pool and publisher run at once (Barry 12-12)")
+            entry["_t0"] = time.time()
+            stop = pipeline(date, cluster, publish, cap, stop_at, entry)
+            entry.pop("_t0", None)
+            planned = len(entry["runs"])
+            run = None
+        while not pipeline_on():
             if usage_out():
                 stop = "usage: " + usage_out()[:200]
                 break

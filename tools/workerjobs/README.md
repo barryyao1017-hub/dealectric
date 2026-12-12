@@ -20,8 +20,8 @@ latest version of each family is used.
 |---|---|---|---|
 | gather | Codex GPT-*-Terra | Claude Haiku | store reads; openness check; pick check |
 | research | Codex GPT-*-Sol | Claude Opus | alternatives; page rereads; product records; shopper choices; decision maps; research angles and compose |
-| judge | Codex GPT-*-Astra | Claude Fable (Opus while Fable is out) | disagreement judge; code audit; fixes after a failed validation |
-| master's checks | Claude Fable (Opus while out) | none | reader audit; research verify; 9c blind audit |
+| judge | Codex GPT-*-Astra | Claude Fable (Opus while Fable is out) | disagreement judge; code audit; fixes after a failed validation; research verify until 2026-12-17 (Barry 12-12: Claude's week nearly used up) |
+| master's checks | Claude Fable (Opus while out) | none | reader audit; 9c blind audit; research verify again from 2026-12-17 |
 
 ## How a job runs
 

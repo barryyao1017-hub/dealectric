@@ -24,6 +24,8 @@ Score = prior x demand x value x rank, where prior is the ledger's shopper visit
 """
 from __future__ import annotations
 
+import contextlib
+import fcntl
 import re
 import sys
 from pathlib import Path
@@ -185,7 +187,7 @@ def recheck_covered(led: dict) -> list[str]:
     return [iid for iid, _ in hit]
 
 
-def release(pattern: str = r"-pf-\d\d$") -> list[str]:
+def release(pattern: str = r"-pf-\d{2,}$") -> list[str]:
     """Lines a run set aside ("held") or left mid-build ("building", for the routine's own batch ids only, which never run
     two at a time) go back to "queued". Called at the start and the end of every routine run."""
     q = C.jload(C.QUEUE) or {"items": []}
@@ -195,7 +197,25 @@ def release(pattern: str = r"-pf-\d\d$") -> list[str]:
     return back
 
 
+@contextlib.contextmanager
+def queue_lock():
+    """Barry 12-12 (pipeline): the chats lane, the research pool and the publisher write the queue and the maps from
+    separate processes, so every read-modify-write of them holds this lock."""
+    C.QUEUE.parent.mkdir(parents=True, exist_ok=True)
+    with open(C.QUEUE.with_suffix(".lock"), "a+") as fh:
+        fcntl.flock(fh, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(fh, fcntl.LOCK_UN)
+
+
 def set_status(iid: str, status: str, **extra) -> None:
+    with queue_lock():
+        _set_status(iid, status, **extra)
+
+
+def _set_status(iid: str, status: str, **extra) -> None:
     q = C.jload(C.QUEUE) or {"items": []}
     for i in q["items"]:
         if i["id"] == iid:

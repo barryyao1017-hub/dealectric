@@ -400,6 +400,27 @@ opened", an HTTP code): what you could not read goes in "unread", and the flow r
     ])
 
 
+def product_drafts(run: str) -> list[dict]:
+    """Pipeline (Barry 12-12): only the research half of products() for each product-type line, so the research pool can
+    run it alongside other work; products() later finds draft.json and only checks and inserts it, in the publisher's turn."""
+    out = []
+    for q in questions(run):
+        if q["ptype"] != "product":
+            continue
+        d = rdir(run) / "products" / q["slug"]
+        if C.jload(d / "draft.json"):
+            out.append({"folder": q["slug"], "status": "draft exists"})
+            continue
+        draft = A.claude(product_prompt(q), timeout=2400, label="product-record")
+        draft.pop("_meta", None)
+        if draft.get("status") == "error" and USAGE.search(str(draft.get("reason"))):
+            out.append({"folder": q["slug"], "status": "usage", "reason": str(draft.get("reason"))[:200]})
+            continue
+        C.jsave(d / "draft.json", draft)
+        out.append({"folder": q["slug"], "status": draft.get("status")})
+    return out
+
+
 def products(run: str) -> list[dict]:
     """Research, check and insert one record per product-type line; build and commit each locally (as abpage.apply does)."""
     import gappage
@@ -532,6 +553,10 @@ def main() -> int:
         k = keep(run)
         for f, v in k["folders"].items():
             print(f"{'open  ' if v['open'] else 'closed'} {float(v.get('coverage') or 0):.2f} | {f} | {v.get('why', '')}")
+        return 0
+    if cmd == "productdraft":
+        for r in product_drafts(run):
+            print(json.dumps(r, ensure_ascii=False)[:600], flush=True)
         return 0
     if cmd == "products":
         for r in products(run):
