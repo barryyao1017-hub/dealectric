@@ -17576,7 +17576,7 @@ PRODUCTS = [
 # product with a replacement, a /go/ link that opens the replacement.  old slug -> (old name, replacement slug or None, note)
 RETIRED = {
     'bougerv-5kw-pro-portable-diesel-heater': ('BougeRV 5kW PRO Portable Diesel Heater, 110V/12V, Heater Only', 'bougerv-pro-5kw-portable-diesel-heater',
-                                      "A second record for the same BougeRV listing (variant 52870996558040), added by a page researched alongside the product record on 2026-12-12; the page now names the one record."),
+                                      "This is the same BougeRV PRO heater (heater only, 110V/12V, US) that we list on one product page; its current price, code and specs are there."),
     "teac-ad-850-se-cassette-deck-and-cd-player-amazon": ("TEAC AD-850-SE Cassette Deck and CD Player with USB Recording, Black (Amazon)", "teac-ad-850-se-cassette-deck-cd-player",
                                       "This Amazon listing (B0BT5574V8, black) sold out on 2026-12-12; the alternative under TEAC's own store record is now the silver AD-850-SE on Amazon, and TEAC has a program with us, so a TEAC Amazon record is kept only as that alternative (Barry 2026-12-08)."),
     'bluetti-apex-300-portable-power-station-amazon': ('BLUETTI Apex 300 Portable Power Station (Amazon)', 'bluetti-apex-300',
