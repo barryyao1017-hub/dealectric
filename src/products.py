@@ -11867,6 +11867,23 @@ PRODUCTS = [
  "fit": 'Short heating sessions in a small space from a wall outlet or a 12–24 V battery, below 9,842 ft, at the smallest spend.',
  "caveats": ["The default 2 L tank lasts about 5.7 h at top burn (2 ÷ 0.35); VEVOR's Q&A says about 7 h per full tank", 'The $108.08 price is a sale that ends Dec 30; list price is $135.90, which is still under $150', 'The page states no start-up or running electrical draw', 'No named reviewer has measured this model']},
 
+{"slug": 'bougerv-pro-5kw-portable-diesel-heater',
+ "brand": 'BougeRV',
+ "program": 'awin:bougerv',
+ "category": 'diesel-heater',
+ "name": 'BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater',
+ "model": 'GG001-TIUSCH',
+ "url": 'https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater?variant=52870996558040',
+ "price": 329.99,
+ "list_price": 399.99,
+ "verified": '2026-12-12',
+ "specs": [('Heat output', '1.4–5.0 kW adjustable, rated by BougeRV'), ('Heater-only price', '$329.99 at BougeRV, or $313.50 before tax and shipping with BV05 applied automatically in the cart on 2026-12-12'), ('Setup', 'Portable all-in-one with a built-in fuel tank and a duct that carries heated air into the shelter'), ('Maximum elevation', '18,000 ft (5,500 m), with automatic altitude adjustment'), ('Power sources', '12 V DC battery or compatible power station, or a 110 V wall outlet using the supplied AC adapter'), ('Electrical draw', '150 W at startup and 10–60 W running. The manual calls for a 12 V power-station outlet with at least 15 A peak output when using the supplied XT60 car cable.'), ('Room-temperature control', 'Auto Temp cycles the heater around a 50–95°F setpoint. BougeRV advertises ±3.6°F control. The included remote displays room temperature and must be powered on and paired for this mode.'), ('Diesel use', '0.18–0.53 L/h'), ('Fuel tank and runtime', '5 L built in, rated for 9–27 hours per fill depending on fuel consumption'), ('Size and weight', '15.3 × 9.7 × 12.4 in, 22 lb')],
+ "warranty": 'BougeRV lists a two-year limited warranty from purchase for the original buyer on its U.S. store. Proof of purchase is required. BougeRV prioritizes repairs, and the buyer pays to ship the heater back for warranty service. Policy read 2026-12-12.',
+ "returns": 'BougeRV accepts returns within 30 days of receipt for items that are new, undamaged and unmodified. The buyer contacts BougeRV first and pays return shipping. BougeRV covers return shipping if the item arrives defective or incorrect. Policy read 2026-12-12.',
+ "summary": 'The BougeRV PRO is a portable all-in-one diesel heater that delivers a rated 1.4–5.0 kW of ducted heat and automatically adjusts for elevations up to 18,000 ft. Its Auto Temp mode cycles around a set room temperature with the included remote powered on and paired.',
+ "fit": 'It suits winter campers and RV or van travelers who want thermostatically controlled heat at high elevations and have a well-ventilated outdoor spot for the heater. Shoppers who camp below the standard model’s roughly 9,842 ft ceiling and are happy to set the heat output manually can spend less on the standard BougeRV 5kW Portable Diesel Heater, listed at $199.99 on 2026-12-12.',
+ "caveats": ['BougeRV’s standard setup puts the heater and combustion exhaust in a well-ventilated outdoor area, with only the warm-air duct entering the shelter. The exhaust can reach 482°F. The exhaust extension is sold separately.', 'The box includes the heater, a 1.5 m warm-air duct with vent, a duct adapter and clamp, a muffler, an exhaust plug, the remote, an AC adapter, an XT60 car cable, a battery ring-terminal cable and the manual.', 'The 266 Wh battery comes with the separate $499.99 bundle. The heater-only kit requires an outlet or a compatible power source supplied by the buyer.', 'The storefront lists 12 A at ignition, while BougeRV’s manual lists 15 A and specifies a 15 A minimum supply. A typical 12 V, 10 A power-station socket falls short of the startup requirement.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
