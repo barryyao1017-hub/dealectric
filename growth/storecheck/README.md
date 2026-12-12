@@ -34,6 +34,25 @@ Files: reads `growth/stock/<day>/reads.jsonl` (the link check reads them too), c
 record and page detail `growth/stock/<day>/CHANGES.md` (the upkeep's format). The daily update reads the start and end
 lines in `~/Library/Logs/claude-automations/dealectric-storecheck.log`.
 
+## US exit while the Mac is abroad (`tools/usproxy`, Barry, since 2026-12-12)
+
+From 12-10 the Mac was in Tokyo and ugreen, torras, esr, wuben, blackview, bambulab and others sent Agent Chrome to
+their JP shops (JPY prices, JP carts; `nonus.py` quarantines those reads). Since 12-12 the stores are read from a US
+address: one dedicated IPRoyal ISP proxy (Phoenix, AZ; order #91379995, auto-renew **off**, expires 2027-01-11 10:05
+JST; keychain item `iproyal-isp-proxy`, account barrryyao@gmail.com via Google sign-in).
+
+- `relay.py` (launchd `com.jiayiyao.dealectric.usproxy`, log `dealectric-usproxy.log`) listens on 127.0.0.1:8899 and
+  sends everything through the proxy except Google, YouTube and Anthropic hosts, which go direct so Barry's Google
+  account keeps one country. It fails closed: with the proxy down, a read fails instead of landing on a JP shop.
+- Agent Chrome uses it through `--proxy-server` in agent-vault's `chrome_args`, so every launch picks it up; the
+  plain-HTTP cart checks (`codecheck.py`, `shopperread.py`) pick it up through `usproxy.apply()` in `codesweep.py`.
+- `python3.12 tools/usproxy/ctl.py status|on|off|restart`. `restart` relaunches Agent Chrome and refuses while a
+  routine script runs. Switch **off** when the Mac is back in the US or the order expires (a lapsed proxy fails every
+  read), then restart Agent Chrome.
+- Checked 12-12: the same five product pages landed on JP shops in JPY direct and on the US stores in USD through the
+  relay. The IP is registered to a hosting network (ip-api `hosting: true`, Scamalytics fraud score 0), so watch for
+  more bot challenges than from a home line.
+
 ## Agent reads and code audit (Barry, 2026-12-06)
 
 **Why.** The script reader parses each store its own way, and its misses were one-offs that kept coming back: an

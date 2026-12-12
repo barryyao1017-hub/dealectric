@@ -47,6 +47,8 @@ from urllib.parse import unquote, urlsplit
 import websocket  # websocket-client (python3.12 -m pip install --user websocket-client)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import usproxy  # noqa: E402  (US exit while the Mac is abroad: plain-HTTP store calls go through the relay when it is on)
+usproxy.apply()
 import codecheck  # noqa: E402  (plain-HTTP cart check, the fallback when a store's tab leaves its cart origin)
 
 ROOT = Path(__file__).resolve().parent.parent
