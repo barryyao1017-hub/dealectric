@@ -43,8 +43,10 @@ def is_direct(host: str) -> bool:
 # ones ("upstream ... failed" by the thousand, ERR_CONNECTION_RESET in Agent Chrome). So a tunnel with no traffic either
 # way for IDLE seconds is closed (Chrome reopens it when needed), and at most MAX_UP upstream tunnels are open at once;
 # a request over the cap waits up to SLOT_WAIT seconds for a slot instead of piling onto the proxy.
-IDLE = 90
-MAX_UP = 150
+# Tuned the same afternoon: at 90 s / 150 the cap stayed full of Chrome's idle keep-alive sockets and requests timed
+# out waiting for a slot while IPRoyal answered direct requests in 1.5 s; 30 s / 220 frees slots as fast as they idle.
+IDLE = 30
+MAX_UP = 220
 SLOT_WAIT = 60
 _slots: asyncio.Semaphore | None = None
 
