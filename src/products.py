@@ -12126,6 +12126,38 @@ PRODUCTS = [
  "fit": 'Drivers who want the full 40 A on one outlet and prefer a model Lectron identifies as ETL certified.',
  "caveats": ['The Plug & Play variant uses onboard indicators. App controls come with the separate Wi-Fi variant.', 'This is the 240 V Level 2 model. Lectron’s current J1772 Explorer is a separate 12/24 A model.']},
 
+{"slug": 'creality-sparkx-i7-nano-combo',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality SPARKX i7 Nano Combo 3D Printer with CFS Nano',
+ "model": 'SPARKX i7 Nano Combo',
+ "url": 'https://store.creality.com/products/sparkx-i7-nano-3d-printer',
+ "price": 269,
+ "verified": '2026-12-12',
+ "specs": [('Build volume', '260 × 260 × 255 mm (17.24 L)'), ('Included color feeder', 'Gantry-mounted CFS Nano with four spool slots and automatic loading and unloading'), ('Feeder materials', 'PLA, PETG and PLA-CF, per Creality'), ('Bed leveling', 'Automatic, per Creality')],
+ "warranty": 'Up to 12 months through Creality US.',
+ "returns": '14-day return request window, subject to Creality’s store policy.',
+ "summary": 'Full-size filament printer with an included gantry-mounted feeder that automatically switches among four spools.',
+ "fit": 'Beginners who want to print multicolor PLA figures or signs on a full-size bed.',
+ "caveats": ['The CFS Nano keeps its spools on an open rack. Creality lists TPU for the printer’s direct spool path and lists PLA, PETG and PLA-CF for the Nano feeder.']},
+
+{"slug": 'creality-ender-3-v3-se',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality Ender-3 V3 SE 3D Printer',
+ "model": 'Ender-3 V3 SE',
+ "url": 'https://store.creality.com/products/ender-3-v3-se-3d-printer',
+ "price": 169,
+ "verified": '2026-12-12',
+ "specs": [('Build volume', '220 × 220 × 250 mm (12.10 L)'), ('Included filament feed', 'Single-spool direct-drive extruder'), ('Bed leveling', 'Automatic bed leveling and automatic Z offset, per Creality'), ('Maximum print speed', '250 mm/s, per Creality')],
+ "warranty": 'Up to 12 months through Creality US.',
+ "returns": '14-day return request window, subject to Creality’s store policy.',
+ "summary": 'Single-color filament printer with automatic bed leveling and a 220 × 220 mm bed.',
+ "fit": 'Beginners who want to spend less on a printer for single-color parts.',
+ "caveats": ['The standalone printer comes with a single-spool feed.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
