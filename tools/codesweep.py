@@ -201,17 +201,19 @@ def dispose_context(ctx: str) -> None:
 
 
 class Tab:
-    """A tab opened in the background (Target.createTarget background=true, closed with Target.closeTarget), so the
-    sweep never brings Chrome's window to the front; /json/new and /json/close would. In the browser context named by
+    """A tab opened in its own minimized window (Target.createTarget newWindow, windowState minimized; closed with
+    Target.closeTarget), so the sweep never brings Chrome to the front or switches Spaces; /json/new and /json/close would. In the browser context named by
     `context` or $DLC_BROWSER_CONTEXT (a reader agent's own context, new_context), else the default one."""
 
     def __init__(self, url: str, context: str | None = None):
         ctx = context or os.environ.get("DLC_BROWSER_CONTEXT")
-        # 12-12 (Barry: the agents kept taking the screen): a tab in its own browser context gets a new window whenever
-        # that context has none (each reader closes its tab after every product), and a new Chrome window comes to the
-        # front on macOS even with background=true. Created minimized it does not (tested: Agent Chrome never frontmost).
-        self.target_id = browser_call("Target.createTarget", url=url, background=True,
-                                      **({"browserContextId": ctx, "windowState": "minimized"} if ctx else {}))["targetId"]
+        # 12-12 (Barry: Chrome kept taking the screen): every tab opens in its own new MINIMIZED window. A tab added to
+        # an existing window switched macOS to that window's Space when the window was fullscreen (the Agent Chrome's
+        # main window was), and a new window that is not minimized comes to the front even with background=true (each
+        # reader agent's context gets one whenever it has none). Minimized new windows never became the frontmost app in
+        # tests; the window closes with its tab. Nothing is ever added to a window someone is looking at.
+        self.target_id = browser_call("Target.createTarget", url=url, background=True, newWindow=True, windowState="minimized",
+                                      **({"browserContextId": ctx} if ctx else {}))["targetId"]
         self.info = None
         end = time.monotonic() + 15
         while not self.info and time.monotonic() < end:
