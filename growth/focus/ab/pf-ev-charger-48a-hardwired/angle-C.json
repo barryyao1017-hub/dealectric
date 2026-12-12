@@ -1,0 +1,200 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the Autel AC Single LoadAware 50A keeps dynamically adjusting to household demand without Wi-Fi after setup using its included wired current sensors, while the Emporia Pro drops to its configured Guaranteed Charge Rate when PowerSmart is unavailable.",
+ "standout": 2,
+ "standout_why": "Car and Driver and HearSmart describe the benefit of Emporia load management. Emporia's cited product page identifies the Vue 3 and cloud connection, and its cited store page explains the bundle. EV & Charger's comparison describes how the paired monitor follows household demand. The pages leave out the fallback rate and the Autel wired-sensor alternative. Pages read 2026-12-12: https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/ , https://hearsmart.org/best/best-ev-home-chargers , https://www.emporiaenergy.com/pro-ev-charger/ , https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46762104914175 , https://evandcharger.com/chargers/best-level-2-ev-chargers",
+ "decides": "For a single EV on a tight panel with unreliable garage Wi-Fi, favor the Autel LoadAware in the car's connector type when the included sensors can be wired to the panel. Its 48 A setting uses a 60 A breaker. The Emporia Pro remains a fit where the Vue and charger can reliably reach Emporia's cloud. For one charging station shared by cars with different inlets, the Tesla Universal supplies both connectors and can also manage household load with a separately purchased approved meter. Sources read 2026-12-12: https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct , https://cdn.emporiaenergy.com/products/c2/Emporia-Pro-Charger-Install-Guide-English-091125.pdf#page=50 , https://shop.tesla.com/product/universal-wall-connector , https://www.tesla.com/support/charging/wall-connector/power-management",
+ "candidates": [
+  "Emporia Classic 48A",
+  "Grizzl-E Ultimate 48A",
+  "Tesla Universal Wall Connector",
+  "Emporia Pro 48A",
+  "ChargePoint Home Flex Hardwired",
+  "Autel AC Single LoadAware 50A with Dual CT"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Continuous output at 240 V",
+   "value": "60 A breaker → 48 A / 11.5 kW; 50 A → 40 A / 9.6 kW; 40 A → 32 A / 7.7 kW; 30 A → 24 A / 5.8 kW",
+   "source": "https://www.tesla.com/support/charging/wall-connector",
+   "source_title": "Wall Connector | Tesla Support",
+   "read": "2026-12-12",
+   "note": "Tesla's US breaker table. The vehicle's onboard AC charging limit can reduce the current it draws."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A with Dual CT",
+   "label": "J1772 variant and wired load management",
+   "value": "25 ft J1772 cable; two included wired current sensors; 48 A on a 60 A breaker or 50 A on a 70 A breaker",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-12",
+   "note": "The sensors monitor L1 and L2 directly. Once configured, load balancing runs without Wi-Fi or a separate smart meter. Included signal leads are 16.4 ft (5 m), with up to 98 ft (30 m) total using compatible cable sold separately. Dealectric slug autel-ac-single-loadaware-50a-dual-ct-j1772."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A with Dual CT",
+   "label": "Native NACS variant",
+   "value": "25 ft NACS cable; 48 A on a 60 A breaker; $579.00 USD",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct?variant=68269839548736",
+   "source_title": "AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT",
+   "read": "2026-12-12",
+   "note": "Separate hardwired US SKU with the same wired load balancing after setup. Storecheck showed variant 68269839548736 available at the sale price."
+  },
+  {
+   "product": "Emporia Pro 48A",
+   "label": "PowerSmart monitor and fallback",
+   "value": "Included Vue 3 energy monitor; installer-set Guaranteed Charge Rate in A",
+   "source": "https://cdn.emporiaenergy.com/products/c2/Emporia-Pro-Charger-Install-Guide-English-091125.pdf#page=50",
+   "source_title": "Emporia Pro Charger Installation Guide",
+   "read": "2026-12-12",
+   "note": "The charger uses Wi-Fi and the Vue can reach the network by Ethernet or Wi-Fi. If PowerSmart becomes unavailable, charging falls back to the rate an electrician determined from the panel's available capacity. The manual's illustrated rate is an example, not a universal setting."
+  },
+  {
+   "product": "Emporia Pro 48A",
+   "label": "Black J1772 hardwired variant",
+   "value": "48 A hardwired; $599.00 USD",
+   "source": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46762104946943",
+   "source_title": "Pro Level 2 EV Charger | Emporia Energy",
+   "read": "2026-12-12",
+   "note": "US store showed the hardwired J1772 variant in stock. The NEMA 14-50 version is limited to 40 A."
+  },
+  {
+   "product": "Emporia Pro 48A",
+   "label": "Black NACS hardwired variant",
+   "value": "48 A hardwired; $599.00 USD",
+   "source": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=47014921994495",
+   "source_title": "Pro Level 2 EV Charger | Emporia Energy",
+   "read": "2026-12-12",
+   "note": "US store showed the separate hardwired NACS variant in stock."
+  },
+  {
+   "product": "Emporia Classic 48A",
+   "label": "Black J1772 hardwired variant",
+   "value": "48 A hardwired; $449.00 USD",
+   "source": "https://shop.emporiaenergy.com/products/emporia-ev-charger?country=US&currency=USD&variant=44861001990399",
+   "source_title": "Classic Level 2 EV Charger | Emporia Energy",
+   "read": "2026-12-12",
+   "note": "Storecheck showed the hardwired variant available. The same-name NEMA 14-50 version tops out at 40 A."
+  },
+  {
+   "product": "Emporia Classic 48A",
+   "label": "Black NACS hardwired variant",
+   "value": "48 A hardwired; $479.00 USD",
+   "source": "https://shop.emporiaenergy.com/products/emporia-ev-charger?variant=44861002055935",
+   "source_title": "Classic Level 2 EV Charger | Emporia Energy",
+   "read": "2026-12-12",
+   "note": "US store showed the separate hardwired NACS variant in stock."
+  },
+  {
+   "product": "Emporia Classic 48A",
+   "label": "Classic and Pro in one load-sharing group",
+   "value": "Classic and Pro can share one dedicated EV subpanel; 6 A per charger in offline Load Sharing mode",
+   "source": "https://help.emporiaenergy.com/en/articles/12150226-intelligent-load-sharing",
+   "source_title": "Intelligent Load Sharing | Emporia Help Center",
+   "read": "2026-12-12",
+   "note": "To combine subpanel Load Sharing with main-panel PowerSmart, enable PowerSmart on every charger in the group. Emporia includes it with the Pro and sells it as an upgrade for the Classic. The 6 A Load Sharing default is separate from the site-specific PowerSmart fallback."
+  },
+  {
+   "product": "Grizzl-E Ultimate 48A",
+   "label": "Connector and supply options",
+   "value": "48 A / 11.5 kW, hardwire only; J1772 or NACS; $349.99 USD for the displayed NACS SKU",
+   "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate-48",
+   "source_title": "Grizzl-E Ultimate 48A | United Chargers",
+   "read": "2026-12-12",
+   "note": "The US product page offers a choice of one connector and displayed SKU GRS-HW-25NACS48-B. The price is for that displayed configuration."
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "Vehicle inlet pairing",
+   "value": "48 A maximum AC; native NACS plus docked J1772 adapter",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Universal/Universal_Wall_Connector_Datasheet.pdf",
+   "source_title": "Tesla Universal Wall Connector Datasheet",
+   "read": "2026-12-12",
+   "note": "One unit supports both inlets. Tesla lists a 24 ft cable for part family 1734412-02-X and a 13.1 ft cable for 1734412-03-X."
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "Dynamic Power Management accessory",
+   "value": "1 Gen 3 Wall Connector with a separately sold Tesla-approved power meter",
+   "source": "https://www.tesla.com/support/charging/wall-connector/power-management",
+   "source_title": "Wall Connector Power Management | Tesla Support",
+   "read": "2026-12-12",
+   "note": "Dynamic Power Management can operate without internet. Tesla limits it to a single Wall Connector installation and excludes Gen 1, Gen 2, and Mobile Connector."
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "Group Power Management firmware",
+   "value": "Up to 6 Gen 3 Wall Connectors on firmware 21.18.0 or later in the Universal installation guide",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-51DFD0A0-E3EE-412B-8121-BA5C4C8D826E.html",
+   "source_title": "Setting Up Group Power Management | Tesla Universal Wall Connector Manual",
+   "read": "2026-12-12",
+   "note": "One leader allocates a configured current limit among the group. This is the guide's residential grouping limit and is separate from single-unit Dynamic Power Management."
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "US 24 ft retailer listing",
+   "value": "$720.00 USD",
+   "source": "https://www.bestbuy.com/product/tesla-universal-wall-connector-level-2-hardwired-electric-vehicle-ev-charger-up-to-48a-24-white/J3Q5RV9CP5",
+   "source_title": "Tesla Universal Wall Connector 48A, 24 ft | Best Buy",
+   "read": "2026-12-12",
+   "note": "Best Buy listing for model 1734412-02-D/1734411-02-E showed stock for the displayed location."
+  },
+  {
+   "product": "ChargePoint Home Flex Hardwired",
+   "label": "Circuit and inlet options",
+   "value": "48 A on a 60 A circuit; 50 A on a 70 A circuit; 23 ft J1772 or NACS cable",
+   "source": "https://www.chargepoint.com/home-charging/home-flex-hardwired",
+   "source_title": "Home Flex Hardwired | ChargePoint",
+   "read": "2026-12-12",
+   "note": "The hardwired version uses a dedicated circuit. The plug-in versions top out at 40 A."
+  },
+  {
+   "product": "ChargePoint Home Flex Hardwired",
+   "label": "NACS cable conversion and generation exclusion",
+   "value": "23 ft NACS conversion kit fits Home Flex CPH50; Home 32A CPH25 and CPH12 use different cables",
+   "source": "https://www.chargepoint.com/home-charging/accessories",
+   "source_title": "NACS Conversion Kit and Cables for Home Flex | ChargePoint",
+   "read": "2026-12-12",
+   "note": "The kit replaces the J1772 cable and includes a holster insert. ChargePoint names the CPH50 hardwired, NEMA 6-50, and NEMA 14-50 variants as eligible."
+  },
+  {
+   "product": "ChargePoint Home Flex Hardwired",
+   "label": "Hardwired retailer listing",
+   "value": "$549.00 USD displayed",
+   "source": "https://www.homedepot.com/p/336490756?MERCH=REC-_-pip_alternatives-_-334427144-_-12-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa-_-n%2Fa",
+   "source_title": "ChargePoint 240V Smart Flex Hardwire Charge Station CPH50-HARDWIRE-L23-K | The Home Depot",
+   "read": "2026-12-12",
+   "note": "The accessible listing showed the price before any store-card offer. The retrieved copy was cached, so use it as an observed listing price."
+  },
+  {
+   "product": "general",
+   "label": "Lectron NACS charger to J1772 car adapter",
+   "value": "80 A at 240 V AC, UL 2252; Tesla Wall Connector, Destination Charger, or Mobile Connector to a J1772 vehicle",
+   "source": "https://ev-lectron.com/products/lectron-tesla-to-j1772-ev-adapter-250v-80-amp?_fid=106bc0a5e&_pos=3&_ss=c",
+   "source_title": "Lectron Tesla (NACS) to J1772 EV Adapter, 240 V, 80 A, UL 2252 Certified",
+   "read": "2026-12-12",
+   "note": "Lectron excludes Tesla Superchargers. The adapter's 80 A rating does not raise a 48 A Wall Connector's output. Dealectric slug lectron-nacs-to-j1772-80a-ul2252."
+  },
+  {
+   "product": "general",
+   "label": "Lectron J1772 charger to NACS car adapter",
+   "value": "80 A at 240 V AC, UL 2252; J1772 AC charging station to a NACS vehicle",
+   "source": "https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp?_fid=4b53154ff&_pos=4&_ss=c",
+   "source_title": "Lectron J1772 to Tesla (NACS) EV Adapter, 240 V, 80 A, UL 2252 Certified",
+   "read": "2026-12-12",
+   "note": "Lectron lists Tesla Model S, 3, X, and Y and selected other native NACS vehicles. Check approval for the specific vehicle. Dealectric slug lectron-j1772-to-nacs-80a-ul2252."
+  }
+ ],
+ "unsourced": [
+  "Independent verification of offline load balancing for the exact Autel AC Single LoadAware Dual CT. Autel's US listing states the behavior, its linked installation PDF could not be retrieved, and the reviewer search did not surface a named test of this variant.",
+  "A current US price for the ChargePoint NACS conversion kit. ChargePoint's accessory guide and datasheet identify the kit, but the opened US store page returned no readable price.",
+  "A live ChargePoint Home Flex Hardwired store price and stock check. ChargePoint's store page returned no readable listing details, and the exact Home Depot page was accessible as a cached copy."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

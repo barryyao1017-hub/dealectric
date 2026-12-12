@@ -1,0 +1,108 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Autel AC Single LoadAware can keep adjusting its 48 A charging ceiling to available household capacity during a Wi-Fi outage because its two included current transformers wire directly to the charger.",
+ "standout": 2,
+ "standout_why": "Car and Driver, HearSmart and EV & Charger explain how the Emporia Pro adjusts to household demand. Emporia’s cited product page identifies the cloud connection, and EV Charger Lab discusses a different Autel model, the MaxiCharger AC Elite. The saved results omit the LoadAware’s direct sensor connection and the resulting difference during a home internet outage. That difference can decide the pick for a panel that needs load management. [Car and Driver](https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/) · [HearSmart](https://hearsmart.org/best/best-ev-home-chargers) · [EV & Charger](https://evandcharger.com/chargers/best-level-2-ev-chargers) · [Emporia Pro](https://www.emporiaenergy.com/pro-ev-charger/) · [EV Charger Lab](https://www.evchargerlab.com/best/best-48-amp-ev-charger/) · [Autel US store](https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct). Read 2026-12-12.",
+ "decides": "For a J1772 car, a panel that needs dynamic load management and unreliable home internet, favor the Autel LoadAware if the installer can run the sensor leads. The Tesla Universal Wall Connector also provides internet-independent load management with a separately purchased wired meter. When the panel can already support sustained 48 A charging, Dave VanderWerp of Car and Driver recommends the Emporia Classic for buyers who can skip load balancing. [Autel](https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct) · [Tesla](https://www.tesla.com/support/charging/wall-connector/power-management) · [Car and Driver](https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/). Read 2026-12-12.",
+ "candidates": [
+  "Autel AC Single LoadAware 50A Dual CT (J1772)",
+  "Emporia Pro 48A",
+  "Emporia Classic 48A",
+  "Tesla Universal Wall Connector",
+  "ChargePoint Home Flex Hardwired",
+  "Grizzl-E Ultimate 48A"
+ ],
+ "findings": [
+  {
+   "product": "Autel AC Single LoadAware 50A Dual CT (J1772)",
+   "label": "Whole-home load management during a Wi-Fi outage",
+   "value": "2 included current transformers wired directly to the charger",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-12",
+   "note": "Autel says the sensors read both incoming supply legs and load balancing keeps working without Wi-Fi after app setup. The included signal leads are 16.4 ft (5 m). Autel specifies compatible extensions up to 98 ft (30 m) total."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A Dual CT (J1772)",
+   "label": "Hardwired charging ceiling",
+   "value": "48 A on a 60 A breaker, or 50 A on a 70 A breaker",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-12",
+   "note": "The configured ceiling is available when household demand leaves enough capacity. At 240 V, 48 A is 11.52 kW before charging losses."
+  },
+  {
+   "product": "Emporia Pro 48A",
+   "label": "PowerSmart behavior during an internet outage",
+   "value": "Falls back to the configured Minimum Guaranteed Charge Rate",
+   "source": "https://www.emporiaenergy.com/home-energy-management/powersmart/",
+   "source_title": "PowerSmart Load Management | Emporia Energy",
+   "read": "2026-12-12",
+   "note": "Emporia says losing the internet connection causes the charger to revert to its configured safe charging rate."
+  },
+  {
+   "product": "Emporia Pro 48A",
+   "label": "Minimum configurable PowerSmart fallback",
+   "value": "6 A for one charger",
+   "source": "https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration",
+   "source_title": "PowerSmart Settings and Configuration",
+   "read": "2026-12-12",
+   "note": "Six amps is the software’s minimum setting. Emporia says to use the rate the electrician determines the panel can spare at peak household load. A 6 A fallback would supply about 1.44 kW at 240 V."
+  },
+  {
+   "product": "Emporia Classic 48A",
+   "label": "Whole-home load management hardware",
+   "value": "PowerSmart add-on and a compatible Vue panel monitor",
+   "source": "https://help.emporiaenergy.com/en/articles/14832214-powersmart",
+   "source_title": "PowerSmart | Emporia Help Center",
+   "read": "2026-12-12",
+   "note": "The Classic can use the same PowerSmart fallback mechanism when equipped with the add-on."
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "Internet-independent dynamic load management",
+   "value": "1 separately purchased Tesla-approved wired power meter for a single Wall Connector",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Universal/Manual/en-us/GUID-8CA5F00C-6BEC-4F80-BAA3-A4559C9E047F.html",
+   "source_title": "Dynamic Power Management | Universal Wall Connector Installation Manual",
+   "read": "2026-12-12",
+   "note": "The meter measures household draw and sends readings to the Wall Connector over a dedicated communication wire. Tesla confirms that internet service is unnecessary in its Power Management FAQ, read 2026-12-12. https://www.tesla.com/support/charging/wall-connector/power-management"
+  },
+  {
+   "product": "ChargePoint Home Flex Hardwired",
+   "label": "Panel load sensing",
+   "value": "48 A is a configured output setting. ChargePoint lists no CT-coil active load management.",
+   "source": "https://www.chargepoint.com/ev-chargers",
+   "source_title": "EV Chargers | ChargePoint",
+   "read": "2026-12-12",
+   "note": "The Home Flex installation guide pairs the 48 A setting with a hardwired 60 A circuit, read 2026-12-12. https://docs.chargepoint.com/cpdocs-sec/content/1-home/cph50/ig/01-introduction.htm"
+  },
+  {
+   "product": "Grizzl-E Ultimate 48A",
+   "label": "Hardwired charging ceiling",
+   "value": "48 A, approximately 11.5 kW",
+   "source": "https://grizzl-e.com/us/products/grizzl-e-ultimate-48",
+   "source_title": "Grizzl-E Ultimate 48A | United Chargers",
+   "read": "2026-12-12",
+   "note": "The operation manual documents an installer-set maximum controlled by DIP switches, read 2026-12-12. https://ecommerce-space-prod-v2.nyc3.digitaloceanspaces.com/Operation_Manual_V5_0_400cb8ab5f.pdf"
+  },
+  {
+   "product": "general",
+   "label": "48 A branch-circuit breakpoint",
+   "value": "60 A hardwired circuit for 48 A continuous output. A 50 A NEMA 14-50 circuit tops out at 40 A continuous output.",
+   "source": "https://docs.chargepoint.com/cpdocs-sec/content/1-home/cph50/ig/01-introduction.htm",
+   "source_title": "ChargePoint Home Flex Installation Guide | Introduction",
+   "read": "2026-12-12",
+   "note": "The installation table makes the branch-circuit requirement explicit. Whole-home load management can reduce the charging current as household demand changes."
+  }
+ ],
+ "unsourced": [
+  "An independent Wi-Fi outage test of the exact Autel AC Single LoadAware 50A Dual CT J1772 model. Checked Autel’s product page and house review, Reinette LeJeune’s 9to5Toys coverage and Tom Moloughney’s Autel review, which tested the MaxiCharger Lite. The product page’s linked Installation & Operation Manual was inaccessible through the browser tool."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

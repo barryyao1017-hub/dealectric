@@ -12030,6 +12030,38 @@ PRODUCTS = [
  "fit": 'A folding alternative for buyers who prefer the gray stand and already own a compatible adapter or can use the advertised store code.',
  "caveats": ['With a separately purchased wall adapter, the under-$60 subtotal depends on store code UL55963.', 'UGREEN specifies a replacement USB-C cable rated for at least 60 W.']},
 
+{"slug": 'autel-ac-single-loadaware-50a-dual-ct-nacs',
+ "brand": 'Autel Energy',
+ "program": 'awin:autelenergy',
+ "category": 'ev-charger',
+ "name": 'Autel AC Single LoadAware 50A Home EV Charger with Dual CT, NACS',
+ "model": 'AC Single LoadAware 50A Dual CT NACS, variant 68269839548736',
+ "url": 'https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct?variant=68269839548736',
+ "price": 579,
+ "verified": '2026-12-12',
+ "specs": [('Continuous output', '48 A on a 60 A breaker or 50 A on a 70 A breaker'), ('Installation', 'Hardwired'), ('Connector and cable', 'NACS, 25 ft'), ('Load management', 'Two included wired current sensors. Autel says they keep adjusting charging to household demand without Wi-Fi after setup.'), ('Sensor leads', '16.4 ft included. Autel allows compatible extensions up to 98 ft total.')],
+ "warranty": "The listing states five years for charger replacement and three years for the sensors. Autel's general home-charger policy lists 36 months. Read 2026-12-12 at https://store.autelenergy.com/pages/warranty-policy",
+ "returns": 'Autel specifies returns within 30 days of receipt, subject to its policy. Read 2026-12-12 at https://store.autelenergy.com/policies/refund-policy',
+ "summary": 'A hardwired NACS charger with wired household load sensors included.',
+ "fit": 'A NACS car in a home that needs dynamic panel load management, including during internet interruptions.',
+ "caveats": ['The installer needs a route from the panel to the charger for the sensor leads.', 'Autel lists reduced output above 113°F.', 'The advertised US sale ends December 18, 2026 at 4 a.m. Eastern time. Read 2026-12-12 at https://store.autelenergy.com/pages/autelenergy-christmas-sales?view=christmas']},
+
+{"slug": 'eviqo-evipower-gen-2-j1772-48a',
+ "brand": 'EVIQO',
+ "program": 'impact:eviqo',
+ "category": 'ev-charger',
+ "name": 'EVIQO EVIPOWER Gen 2 Level 2 EV Charger, J1772',
+ "model": 'EVIPOWER Gen 2 J1772, standard three-year variant 48026376339769',
+ "url": 'https://eviqo.io/products/eviqo_level2_ev_charger?variant=48026376339769',
+ "price": 299,
+ "verified": '2026-12-12',
+ "specs": [('Continuous output', '48 A hardwired or 40 A on a NEMA 14-50 outlet'), ('Connector and cable', 'J1772, 25 ft'), ('Enclosure', 'IP66 / NEMA 4'), ('App', 'Wi-Fi scheduling and energy tracking')],
+ "warranty": 'Three years on this standard variant, per the product listing.',
+ "returns": 'EVIQO says its 30-day policy starts on the purchase date but also allows return requests within 30 days of delivery for unused products in their original packaging. Read 2026-12-12 at https://eviqo.io/policies/refund-policy',
+ "summary": 'A J1772 charger that ships with a NEMA 14-50 lead and supports 48 A when professionally hardwired.',
+ "fit": 'A J1772 car and a panel with capacity for sustained 48 A charging.',
+ "caveats": ['The included plug-in setup tops out at 40 A.', 'Dave VanderWerp found that overnight schedules spanning midnight took two rules in the tested plug-in setup. Read 2026-12-12 at https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
