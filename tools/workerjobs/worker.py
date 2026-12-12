@@ -299,8 +299,11 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
             tried.append(f"claude: held for the master ({held})")
             r = r if r and not r.get("limit") else {"engine": "none", "model": "", "is_error": True, "limit": True, "secs": 0,
                  "result": "worker: Codex is out of usage limit and Claude is held for the master; carry the job over"}
-            if r.get("engine") == "codex":
-                r["result"] = "worker: Codex usage limit reached and Claude is held for the master; carry the job over. " + r["result"]
+            if r.get("engine") == "codex":   # 12-12: only a real limit reply may say "usage limit" (callers stop the run on it)
+                r["result"] = ("worker: Codex usage limit reached and Claude is held for the master; carry the job over. "
+                               if r.get("limit") else
+                               "worker: Codex job failed (an error or a timeout, not a Codex limit reply) and Claude is held for the master. "
+                               ) + r["result"]
         else:
             r = _claude(job, cmd, prompt, tier, timeout, env)
             tried.append(f"claude {r['model']}: {'ok' if not r['is_error'] else ('limit' if r['limit'] else 'error')}")
