@@ -12,6 +12,7 @@ than leaking out from the Mac's own (non-US) address. Turn the whole thing off w
 import asyncio
 import base64
 import logging
+import resource
 import subprocess
 import sys
 
@@ -121,6 +122,17 @@ async def main():
         await server.serve_forever()
 
 
+def raise_fd_limit(want: int = 16384) -> None:
+    """launchd starts jobs with a soft limit of 256 open files. Each tunnel holds two (Chrome's side and the
+    upstream's), and ten browser contexts' keep-alive pools filled that on 12-12 ("Too many open files"), after
+    which every request was refused (ERR_CONNECTION_RESET in Agent Chrome) until the relay restarted."""
+    soft, hard = resource.getrlimit(resource.RLIMIT_NOFILE)
+    target = want if hard == resource.RLIM_INFINITY else min(want, hard)
+    if soft < target:
+        resource.setrlimit(resource.RLIMIT_NOFILE, (target, hard))
+
+
 if __name__ == "__main__":
+    raise_fd_limit()
     logging.basicConfig(level=logging.INFO, stream=sys.stderr, format="%(asctime)s %(levelname)s %(message)s")
     asyncio.run(main())
