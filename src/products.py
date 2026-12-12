@@ -4815,7 +4815,7 @@ PRODUCTS = [
  "returns": '30-day returns on tesmart.com; free US shipping.',
  "summary": 'The low-cost way to put 8 machines behind one keyboard, mouse and HDMI monitor, with serial and network control that PiKVM can drive.',
  "fit": 'A homelab rack of servers or mini PCs used at 1080p or 1440p, especially with a PiKVM in front for remote access.',
- "caveats": ["Checked 2026-12-12 on TESmart's US store: ships now (no pre-order label or ship date on the page).", "TESmart's title rates it at 4K 30 Hz. Buy the HKS801-P23 if you need 4K 60 Hz.", 'Behind a PiKVM, 3 of 3 owners in one Techno Tim thread hit EDID or black-screen problems. They fixed them with an EDID adapter, an HDMI splitter, or by removing the 4K emulators.', "The default IP is 192.168.1.10 with no DHCP. You change it with TESmart's Windows utility, and the change takes effect only after a power cycle (PiKVM docs).", 'USB 2.0 only. Fine for keyboards and mice, slow for drives.', "No sale is running: TESmart sells it at $239.99 with no struck-through list price beside it (read 2026-12-07), up from the earlier sale price."]},
+ "caveats": ["Checked 2026-12-12 on TESmart's US store: the US-plug version is sold out; only the Canadian-plug version is in stock.", "TESmart's title rates it at 4K 30 Hz. Buy the HKS801-P23 if you need 4K 60 Hz.", 'Behind a PiKVM, 3 of 3 owners in one Techno Tim thread hit EDID or black-screen problems. They fixed them with an EDID adapter, an HDMI splitter, or by removing the 4K emulators.', "The default IP is 192.168.1.10 with no DHCP. You change it with TESmart's Windows utility, and the change takes effect only after a power cycle (PiKVM docs).", 'USB 2.0 only. Fine for keyboards and mice, slow for drives.']},
 
 {"slug": 'tesmart-hks801-m24',
  "brand": 'TESmart',
@@ -6595,7 +6595,7 @@ PRODUCTS = [
  "returns": '30-day money-back for unused items in the original package; buyer pays return shipping',
  "summary": "Connects a single Apex 300 to the home's main panel through a 50 A sub panel and inlet.",
  "fit": 'Apex 300 buyers who want selected house circuits on backup instead of extension cords.',
- "caveats": ["Checked 2026-12-12 on BLUETTI's US store: pre-order; the page says ships Feb 19.", 'The kit page connects it to the home main panel; plan on an electrician for that connection']},
+ "caveats": ["Checked 2026-12-12 on BLUETTI's US store: in stock (Add to cart). An old 2021 notice about B300 shipping dates still sits on the page; it is not about this item.", 'The kit page connects it to the home main panel; plan on an electrician for that connection']},
 
 {"slug": 'redodo-48v-100ah-golf-cart-bluetooth-battery', "in_stock": True, "deal": {'name': "AUTO 6% OFF-Applied (cart); page banner 'Extra 6% Off Auto-applied in Cart — No Code Needed!'", 'auto_total': 786.78, 'seen': '2026-12-10'},
  "brand": 'Redodo',
@@ -6647,7 +6647,7 @@ PRODUCTS = [
  "returns": '30-day money-back for unused items in the original package; buyer pays return shipping',
  "summary": 'MC4 extension set for running solar panels farther from the power station or controller.',
  "fit": 'BLUETTI specifies one set for a single-panel setup and one set per panel for parallel setups; a single series string into a SolarX 4K has two free ends, so one set covers it.',
- "caveats": ["Checked 2026-12-12 on BLUETTI's US store: pre-order; the page says ships Feb 19.", "MC4 at both ends: the Apex 300's built-in XT60 ports need the separate MC4-to-XT60 cable."]},
+ "caveats": ["Checked 2026-12-12 on BLUETTI's US store: in stock (Add to cart). An old 2021 notice about B300 shipping dates still sits on the page; it is not about this item.", "MC4 at both ends: the Apex 300's built-in XT60 ports need the separate MC4-to-XT60 cable."]},
 
 {"slug": 'gardepro-e5s-non-cellular-trail-camera',
  "brand": 'GardePro',
