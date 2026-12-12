@@ -11884,22 +11884,6 @@ PRODUCTS = [
  "fit": 'It suits winter campers and RV or van travelers who want thermostatically controlled heat at high elevations and have a well-ventilated outdoor spot for the heater. Shoppers who camp below the standard model’s roughly 9,842 ft ceiling and are happy to set the heat output manually can spend less on the standard BougeRV 5kW Portable Diesel Heater, listed at $199.99 on 2026-12-12.',
  "caveats": ['BougeRV’s standard setup puts the heater and combustion exhaust in a well-ventilated outdoor area, with only the warm-air duct entering the shelter. The exhaust can reach 482°F. The exhaust extension is sold separately.', 'The box includes the heater, a 1.5 m warm-air duct with vent, a duct adapter and clamp, a muffler, an exhaust plug, the remote, an AC adapter, an XT60 car cable, a battery ring-terminal cable and the manual.', 'The 266 Wh battery comes with the separate $499.99 bundle. The heater-only kit requires an outlet or a compatible power source supplied by the buyer.', 'The storefront lists 12 A at ignition, while BougeRV’s manual lists 15 A and specifies a 15 A minimum supply. A typical 12 V, 10 A power-station socket falls short of the startup requirement.']},
 
-{"slug": 'bougerv-5kw-pro-portable-diesel-heater',
- "brand": 'BougeRV',
- "program": 'awin:bougerv',
- "category": 'diesel-heater',
- "name": 'BougeRV 5kW PRO Portable Diesel Heater, 110V/12V, Heater Only',
- "model": 'DHG201, SKU GG001-TIUSCH, Diesel Heater Only, US variant 52870996558040',
- "url": 'https://www.bougerv.com/products/upgraded-outdoor-portable-diesel-heater?variant=52870996558040',
- "price": 329.99,
- "verified": '2026-12-12',
- "specs": [('Operating altitude', 'Up to 18,000 ft, BougeRV US rating'), ('Heat output', '1.4–5.0 kW, maker rating'), ('Power input', '12 V DC or 110 V AC'), ('Electrical draw', '150 W startup, 10–60 W running, maker figures'), ('Thermostat', 'Auto Temp with ±3.6°F control, maker figure')],
- "warranty": '2 years, BougeRV US product page, read 2026-12-12.',
- "returns": '30 days from receipt for new, undamaged, unmodified items. Buyer pays shipping on a change-of-mind return. BougeRV policy read 2026-12-12 (https://www.bougerv.com/policies/refund-policy).',
- "summary": 'All-in-one portable diesel heater with a manufacturer-rated 18,000 ft ceiling in the US heater-only configuration.',
- "fit": 'Camping above the TC2S’s conservative ceiling and within BougeRV’s stated limit.',
- "caveats": ['The US manual calls for at least 15 A peak output at 12 V when using the cigarette-lighter-to-XT60 cable.', 'The heater-only variant requires external power. The quoted Christmas Sale price runs through December 25, 2026, Pacific time.']},
-
 {"slug": 'vevor-klc-fj-y-5-a1-dual-motor-diesel-heater',
  "brand": 'VEVOR',
  "program": 'awin:vevor',
@@ -17591,6 +17575,8 @@ PRODUCTS = [
 # Products we used to list. Their old pages and /go/ links stay up: a page saying what happened, and for a
 # product with a replacement, a /go/ link that opens the replacement.  old slug -> (old name, replacement slug or None, note)
 RETIRED = {
+    'bougerv-5kw-pro-portable-diesel-heater': ('BougeRV 5kW PRO Portable Diesel Heater, 110V/12V, Heater Only', 'bougerv-pro-5kw-portable-diesel-heater',
+                                      "A second record for the same BougeRV listing (variant 52870996558040), added by a page researched alongside the product record on 2026-12-12; the page now names the one record."),
     "teac-ad-850-se-cassette-deck-and-cd-player-amazon": ("TEAC AD-850-SE Cassette Deck and CD Player with USB Recording, Black (Amazon)", "teac-ad-850-se-cassette-deck-cd-player",
                                       "This Amazon listing (B0BT5574V8, black) sold out on 2026-12-12; the alternative under TEAC's own store record is now the silver AD-850-SE on Amazon, and TEAC has a program with us, so a TEAC Amazon record is kept only as that alternative (Barry 2026-12-08)."),
     'bluetti-apex-300-portable-power-station-amazon': ('BLUETTI Apex 300 Portable Power Station (Amazon)', 'bluetti-apex-300',

@@ -116,6 +116,16 @@ def research(item: dict) -> dict:
 
 # ---------------------------------------------------------------- validation and insertion
 
+def _url_key(u) -> str:
+    """A store url without scheme, www, tracking parameters or a trailing slash; the variant parameter is kept."""
+    from urllib.parse import urlsplit, parse_qsl
+    if not u:
+        return ""
+    x = urlsplit(str(u).strip().lower())
+    q = "&".join(f"{k}={v}" for k, v in sorted(parse_qsl(x.query)) if k in ("variant", "sku", "id", "pid", "th", "psc") or k.startswith("variant"))
+    return x.netloc.removeprefix("www.") + x.path.rstrip("/") + ("?" + q if q else "")
+
+
 def validate(draft: dict) -> list[str]:
     import amzcheck
     import gaps
@@ -137,10 +147,20 @@ def validate(draft: dict) -> list[str]:
         errs.append(f"slug {slug} already exists")
     progs = programs()
     new = {}
+    # Same store url = same product under another slug (2026-12-12: a page and a product line researched at once by the
+    # page flow pipeline each added a BougeRV PRO record). The draft must name the existing record instead.
+    by_url = {_url_key(p.get("url")): p for p in P.PRODUCTS if p.get("url")}
+    norm = lambda m: re.sub(r"[^a-z0-9]", "", str(m or "").lower())   # noqa: E731
     for p in prods:
         s = p.get("slug", "")
         if s in have or s in new:
             errs.append(f"product {s} already exists"); continue
+        key = _url_key(p.get("url"))
+        twin = by_url.get(key) if p.get("url") else None
+        # one store page can sell several variants under one bare url: a twin is the same variant url or the same model
+        if twin and ("?" in key or (norm(twin.get("model")) and norm(twin.get("model")) == norm(p.get("model")))):
+            errs.append(f"product {s} already exists as {twin['slug']} (same store url): name {twin['slug']} instead of adding a record"); continue
+        by_url[key] = p
         new[s] = p
         if p.get("program") not in progs:
             errs.append(f"{s}: program {p.get('program')!r} not approved")
