@@ -11900,6 +11900,23 @@ PRODUCTS = [
  "fit": 'Shoppers who want a lower maker-rated heat output and already have a DC supply.',
  "caveats": ['The kit requires external DC power. VEVOR’s product Q&A says the heater kit does not include an AC wall adapter.']},
 
+{"slug": 'viofo-t340-4ch',
+ "brand": 'VIOFO',
+ "program": 'impact:viofo',
+ "category": 'dash-cam',
+ "name": 'VIOFO T340 4CH 4K Dash Cam with IR Cabin, 4× Telephoto and 2K Rear',
+ "model": 'T340 4CH',
+ "url": 'https://www.viofo.com/products/viofo-t340-4ch-4k-hdr-dash-cam-with-built-in-ir-cabin-and-telephoto-camera',
+ "price": 599.99,
+ "list_price": None,
+ "verified": '2026-12-12',
+ "specs": [('U.S. kit price', '$599.99 with a 1 m telephoto cable and 6 m rear cable'), ('Simultaneous recording', 'Four views at 30 fps each: wide front, forward telephoto, infrared cabin and rear road'), ('Front camera', '3840 × 2160 at 30 fps with all four views recording, Sony STARVIS 2 IMX678, 140° field of view'), ('Telephoto camera', '2560 × 1440 at 30 fps, 4× optical zoom, Sony STARVIS 2 IMX675, 35° field of view for distant plates'), ('Rear camera', '2560 × 1440 at 30 fps while the front and telephoto cameras also record, Sony STARVIS 2 IMX675, 160° field of view'), ('Cabin camera', '2560 × 1440 at 30 fps, OmniVision OS04J10, 210° infrared fisheye built into the front unit'), ('HDR for plates', 'Multi-exposure HDR can run on the front camera and one other view at a time. The second HDR channel can be the telephoto, rear or cabin camera.'), ('Parking recording', 'Buffered events save footage around motion or impacts. Other modes include silent time-lapse, continuous low-bitrate video and impact-only standby. Hybrid mode switches from regular parking recording to impact standby at a set cutoff.'), ('Parking power', 'The HK6-F hardwire kit draws from the vehicle fuse box with a low-voltage cutoff. It costs $29.99 with one fuse type or $32.99 with the full fuse set. A separately sold BP60 or BP100 battery pack can also power parking mode.'), ('Required storage', 'microSD up to 512 GB, sold separately. VIOFO’s 64 GB high-endurance card is $46.99.')],
+ "warranty": 'VIOFO’s Warranty & Return page gives the camera 18 months from purchase, extendable to 24 months with registration. Accessories have 12 months of coverage. Read 2026-12-12.',
+ "returns": 'VIOFO’s Warranty & Return page allows 14 days from delivery for a refund or exchange, with the item in its original condition and packaging. The buyer pays shipping both ways unless VIOFO made the mistake. Read 2026-12-12.',
+ "summary": 'The $599.99 VIOFO T340 4CH records a 4K wide front view and three 2K views at 30 fps, adding 4× optical reach for distant plates while keeping the infrared cabin and rear-road views. In bench testing, Vortex Radar measured a 2-second wake-up after an impact in low-power parking mode.',
+ "fit": 'The T340 suits rideshare and fleet drivers who want cabin and rear evidence alongside a closer view of plates ahead. Drivers who need front, cabin and rear coverage can save $100 at VIOFO’s listed prices with the T330 3CH, which supports HDR on all three views.',
+ "caveats": ['The box includes the front unit with built-in IR cabin camera, separate telephoto and rear cameras, their 1 m and 6 m cables, a 3.5 m car charger, a 0.5 m USB-C data cable and a magnetic CPL-700 front filter. It also includes a cabin lens cover, a tamper-resistant cover with four screws and a hex key, a trim tool, spare adhesive pads, three windshield static stickers, a warning sticker, a manual, a quick-start guide and a service card.', 'The memory card, parking hardwire kit or battery pack, CPL-600 filters for the telephoto and rear cameras, and Bluetooth remote are sold separately.', 'The camera has no built-in screen. The front camera tops out at 30 fps with all four views recording, and enabling telephoto HDR uses the second HDR channel.', 'VIOFO lists normal dispatch within two business days.', 'VIOFO’s separate Shopify Refund policy lists a three-day change-of-mind window and a 12-month base camera warranty. The product listing and the store’s Warranty & Return page advertise 14 days and 18 months.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
