@@ -260,7 +260,10 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        "www.gl-inet.com",
                        # checked 2026-12-12 the same way (inbox run): www.meikeglobal.com with G8SR (redirects to
                        # meikeglobal.com product page, awc kept, discount_code cookie set)
-                       "www.meikeglobal.com"}
+                       "www.meikeglobal.com",
+                       # checked 2026-12-13 the same way (inbox run): us.growattstore.com with INVBAT10OFF (Growatt's
+                       # new US store; lands on the product page, awc kept, discount_code cookie set)
+                       "us.growattstore.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
