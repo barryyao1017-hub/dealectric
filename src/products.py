@@ -12320,6 +12320,38 @@ PRODUCTS = [
  "fit": 'Camping fridge and other 12V house loads, with an external charging source available for cold-weather recharge.',
  "caveats": ['Select Bluetooth + Self-Heating in the variant menu.', 'WattCycle’s dedicated US listing calls this a clearance price while supplies last. Read 2026-12-13 at https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery?variant=51251060113704.']},
 
+{"slug": 'wattcycle-12v-200ah-plus-lifepo4',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 200Ah Plus LiFePO4 Deep Cycle Battery',
+ "model": '12V 200Ah Plus',
+ "url": 'https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery',
+ "price": 369.99,
+ "verified": '2026-12-13',
+ "specs": [('US single-pack variant', '48978685886760'), ('Rated capacity', '12.8 V nominal, 200 Ah, 2,560 Wh'), ('Maximum continuous discharge', '200 A'), ('Cold-charge protection', '32°F cutoff, 41°F automatic restart')],
+ "warranty": '5 years of defect coverage with free replacement for qualifying defects, extendable to 7 years total with registration within 3 months.',
+ "returns": 'WattCycle accepts eligible unused, uninstalled returns within 30 days of receipt. The buyer pays return shipping for change-of-mind returns. A restocking fee may apply.',
+ "summary": 'The lowest US maker-store single-pack price among the batteries in this comparison, with 2,560 Wh and 200 A continuous discharge on WattCycle’s spec sheet.',
+ "fit": 'A single 12 V battery for an inverter whose continuous DC draw stays within the pack’s rating.',
+ "caveats": ['At 2,000 W AC, runtime depends on the inverter’s efficiency, its low-voltage cutoff and the voltage at its DC input under load.']},
+
+{"slug": 'power-queen-12v-200ah-plus-lifepo4',
+ "brand": 'Power Queen',
+ "program": 'impact:powerqueen',
+ "category": 'lithium-battery',
+ "name": 'Power Queen 12V 200Ah PLUS LiFePO4 Deep Cycle Battery',
+ "model": 'EF-528A28N-11',
+ "url": 'https://ipowerqueen.com/products/power-queen-12v-200ah-plus-lifepo4-battery',
+ "price": 459.99,
+ "verified": '2026-12-13',
+ "specs": [('US 1-Pack variant', '42909595533357'), ('Rated capacity', '12.8 V nominal, 200 Ah, 2,560 Wh'), ('Maximum continuous discharge', '200 A'), ('Five-second discharge', '400 A'), ('Charging temperature range', '32°F to 122°F')],
+ "warranty": '5 years of defect coverage. Power Queen lists free new replacement in the first 12 months and priority like-new replacement after that. A refund after 12 months is prorated.',
+ "returns": 'Request an eligible return within 30 days of receipt. The buyer pays shipping for customer-caused returns.',
+ "summary": 'Tueftler ran a 2,000W-rated fan heater for 69 minutes on a Power Queen PLUS sample before the inverter shut down on low voltage.',
+ "fit": 'A 12 V single-pack option for shoppers who want a published heavy-load run and have checked their inverter’s continuous DC requirements.',
+ "caveats": ['The 69-minute result comes from a test published in 2022. Runtime in your setup depends on the actual heater draw and inverter cutoff.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
