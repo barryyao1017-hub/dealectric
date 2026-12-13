@@ -12849,6 +12849,23 @@ PRODUCTS = [
  "fit": 'A laptop with HDMI and USB 3.0 Type-A, permission to install the display driver and access to external power.',
  "caveats": ['Install the display driver before selecting Extension mode.', 'The HDMI and USB-A setup uses a separate power lead.']},
 
+{"slug": 'aohi-the-future-ai-170w-3-port-car-charger',
+ "brand": 'AOHi',
+ "program": 'awin:aohi',
+ "category": 'usb-c-charger',
+ "name": 'AOHi The Future AI PD GaN+ 170W 3-Port LED Display Fast Car Charger (charger only)',
+ "model": 'AOC-S009',
+ "url": 'https://www.iaohi.com/products/aohi-the-future-ai-pd-gan-170w-3-port-fast-car-charger',
+ "price": 49.99,
+ "list_price": 79.99,
+ "verified": '2026-12-13',
+ "specs": [('Most watts to one device', '140 W from USB-C1 alone over USB PD 3.1 (28 V / 5 A)'), ('Laptop port with a second device', 'USB-C1 keeps up to 100 W with up to 70 W on USB-C2. AOHi’s packaging rates USB-C1 at 100 W with up to 36 W on USB-A.'), ('Phone fast-charge modes', 'USB-C1 offers fixed 15 V / 3 A and PPS from 5–21 V at up to 5 A (100 W max). ChargerLAB detected EPR AVS on USB-C1.'), ('Price today', '$49.99 at AOHi U.S., with a $79.99 compare-at price. The charger-only cart showed $40.00 before shipping with DEALECTRIC20 on 2026-12-13.'), ('Ports', '2 × USB-C and 1 × USB-A'), ('Vehicle plug', 'Fixed 12–24 V DC accessory-socket plug'), ('Total output', '170 W max with both USB-C ports in use. With all three ports in use, USB-C1 gets up to 100 W and USB-C2 and USB-A share up to 25 W.'), ('Display', 'LED readout for charging power, temperature, and charging status')],
+ "warranty": 'At least 18 months from delivery under AOHi’s store warranty, read 2026-12-13.',
+ "returns": 'AOHi allows 30 days from delivery to request an eligible return and requires unused items in their original packaging. Its refund policy excludes sale items, and its return page assigns return shipping for non-defective items to the buyer. Policies read 2026-12-13.',
+ "summary": 'AOHi’s three-port GaN car charger plugs into a 12–24 V vehicle socket and delivers up to 140 W from USB-C1 alone, or a rated 100 W plus 70 W across both USB-C ports. ChargerLAB’s review team held USB-C1 at 140 W for one hour in a 25 °C test chamber.',
+ "fit": 'It suits drivers who need to charge a 140 W USB-C laptop on the road and want spare ports for a phone or other device. Drivers who want a built-in cable and can charge their laptop at 100 W or less may prefer the UGREEN Nexode 145W Car Charger with Retractable USB-C Cable.',
+ "caveats": ['The charger-only box contains the charger and manual. A charging cable is sold separately or in AOHi’s bundle with a 240 W Adonis USB-C cable.', 'Full 140 W charging requires a compatible PD 3.1 device and a cable rated for at least 140 W. AOHi says actual power also depends on the vehicle’s power system and charging conditions.', 'ChargerLAB read USB-C2’s advertised fixed-PD ceiling at 36 W with 12 V input and 70 W with 24 V input.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
