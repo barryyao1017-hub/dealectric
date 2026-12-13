@@ -617,7 +617,7 @@ def apply(slug: str, local: bool) -> dict:
     # From the first edit of src/ to the commit or the undo, nothing else may build or commit here (DLC-267).
     with repolock.hold("abpage"):
         dirty = [l for l in sh("git", "status", "--porcelain", "src", "docs").stdout.splitlines()
-                 if not l.endswith(("docs/offers.json", "docs/price-history.json"))]
+                 if not l.endswith(("docs/offers.json", "docs/price-history.json", "docs/decision-maps.json"))]   # generated from data, not src/
         if dirty:   # dirtied while this run checked the draft or waited for the lock
             return {"slug": slug, "status": "skipped", "reason": "src/ or docs/ has uncommitted changes"}
         before = set((ROOT / "src/img").glob("*.png")) | set((ROOT / "docs").rglob("*")) | set((ROOT / "src/dist").rglob("*"))
