@@ -13109,6 +13109,38 @@ PRODUCTS = [
  "fit": 'Checking a dark stretch ahead when you have a regular place to keep the charging case.',
  "caveats": ['The light recharges through the included LD00 case.', 'The listed sale brings the kit under $30.']},
 
+{"slug": 'birdfy-feeder-metal-gift-set',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Metal Smart Bird Feeder with Camera, 1080p, Christmas Limited Gift Set',
+ "model": 'Feeder Metal (1080p Christmas Limited Gift Set, variant 52098436890904)',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-metal-gift-set',
+ "price": 159.99,
+ "verified": '2026-12-13',
+ "specs": [('Construction', 'Iron and stainless-steel body with ABS components'), ('Seed capacity', '2.5 L'), ('Video', '1080p'), ('Power', 'Built-in 2 W solar panel and 9,000 mAh battery'), ('Automatic species ID', 'Included for life'), ('Kit', 'Feeder, gift bag and greeting card')],
+ "warranty": '2 years from delivery for the feeder',
+ "returns": '30 days from receipt, extended to 60 days for orders placed December through February',
+ "summary": 'The original 1080p Birdfy Feeder Metal in a gift set has a 2.5 L seed bin and built-in solar.',
+ "fit": 'Shoppers who want a metal body, a larger seed bin and automatic species ID included.',
+ "caveats": ['Birdfy identifies the camera shell as plastic. https://www.birdfy.com/blogs/blogs/squirrel-proof-bird-feeders (read 2026-12-13).', 'Warranty and return terms come from Birdfy’s policy. https://www.birdfy.com/pages/warranty-policy (read 2026-12-13).']},
+
+{"slug": 'birdfy-feeder-metal-2-2k',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Metal 2 2K Smart Bird Feeder with Camera',
+ "model": 'Feeder Metal 2 2K (feeder-only offer, variant 53118773395736)',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-metal-2-2k',
+ "price": 179.99,
+ "verified": '2026-12-13',
+ "specs": [('Construction', 'Metal body and wooden perch'), ('Seed capacity', '1.8 L'), ('Video', '2304 × 1296'), ('Power', 'Built-in 2 W solar panel and 5,200 mAh battery'), ('Automatic species ID', 'Included for life')],
+ "warranty": '2 years from delivery',
+ "returns": '30 days from receipt, extended to 60 days for orders placed December through February',
+ "summary": 'The 2K Metal 2 has a metal body, a wooden perch and a built-in solar panel.',
+ "fit": 'Shoppers who want the Metal 2 body design and included species ID at a lower upfront price than the 4K version.',
+ "caveats": ['The 2K version is rated at 5,200 mAh versus 9,000 mAh for the 4K version. https://www.birdfy.com/products/birdfy-feeder-metal-4k (read 2026-12-13).', 'Warranty and return terms come from Birdfy’s policy. https://www.birdfy.com/pages/warranty-policy (read 2026-12-13).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
