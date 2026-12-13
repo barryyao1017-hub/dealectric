@@ -12512,6 +12512,38 @@ PRODUCTS = [
  "fit": 'Basic phone sharing where a 2.4 GHz network and Fast Ethernet suffice.',
  "caveats": ['2.4 GHz only', '100 Mbps Ethernet ports']},
 
+{"slug": 'uperfect-gr14bu-14-inch-oled-touch',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT GR14BU 14-inch 120 Hz OLED Touchscreen Portable Monitor',
+ "model": 'GR14BU, monitor-only variant 41247047286856',
+ "url": 'https://uperfect.com/products/14-inch-3k-120hz-oled-touchscreen?variant=41247047286856',
+ "price": 399.99,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '14-inch OLED, 2880 × 1800'), ('Maximum display refresh', '120 Hz over USB-C and 100 Hz over mini-HDMI, per UPERFECT'), ('Touch', '10-point touch on supported hosts. Try Some Tech used it on Windows.'), ('Connections', 'Full-featured USB-C with DisplayPort Alt Mode for video and touch. With mini-HDMI video, a separate USB connection carries touch data.')],
+ "warranty": 'UPERFECT support lists 1 year for standard customers and 2 years for UClub members. The product page advertises 2 years.',
+ "returns": '60 days from receipt for eligible returns, per UPERFECT',
+ "summary": 'The GR14BU is a 14-inch OLED Windows touchscreen with 2880 × 1800 resolution and up to 120 Hz over USB-C.',
+ "fit": 'Windows buyers who want a compact, high-refresh OLED touchscreen and have video-capable USB-C.',
+ "caveats": ['UPERFECT excludes Mac touch.', 'Mini-HDMI tops out at 100 Hz and requires a separate USB data cable for touch.']},
+
+{"slug": 'uperfect-be157bu-15-7-inch-4k-touch',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT BE157BU 15.7-inch 4K Touchscreen Portable Monitor',
+ "model": 'BE157BU, formerly UColor J01, variant 41087350276168',
+ "url": 'https://uperfect.com/products/15-7-inch-4k-touch-screen',
+ "price": 299.99,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '15.7-inch, 3840 × 2160'), ('Maximum display refresh', '60 Hz, per UPERFECT'), ('Touch', '10-point PC touchscreen, per UPERFECT'), ('Inputs', 'Two full-featured USB-C ports and mini-HDMI')],
+ "warranty": 'UPERFECT support lists 1 year for standard customers and 2 years for UClub members.',
+ "returns": '60 days from receipt for eligible returns, per UPERFECT',
+ "summary": 'The BE157BU pairs a 15.7-inch 4K 60 Hz screen with 10-point PC touch.',
+ "fit": 'PC buyers who prioritize 4K detail and finger input.',
+ "caveats": ['Match the 15.7-inch BE157BU model when comparing similarly named UPERFECT 4K touchscreen listings.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
