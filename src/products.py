@@ -13045,6 +13045,22 @@ PRODUCTS = [
  "fit": 'Close-up chores when you want to switch between a cap brim and a headband.',
  "caveats": ['The battery is built in.', 'The motion sensor switches the beam on and off. Use the buttons to change modes.']},
 
+{"slug": 'sofirn-sc13-mini-sst40',
+ "brand": 'Sofirn',
+ "program": 'goaffpro:sofirn',
+ "category": 'flashlight',
+ "name": 'Sofirn SC13 Mini USB-C Flashlight (Black, SST40, 6000 K)',
+ "model": 'SC13',
+ "url": 'https://us.sofirnlight.com/products/sofirn-sc13-mini-usb-c-rechargeable-flashlight?variant=43324217884762',
+ "price": 18.99,
+ "verified": '2026-12-13',
+ "specs": [('Length', '64.6 mm (Sofirn)'), ('Battery', 'Replaceable 1,100 mAh 18350 included (Sofirn)'), ('Charging', 'Onboard USB-C. ZeroAir tested USB-C to USB-C and USB-A to USB-C.'), ('Turbo at 30 seconds', '1,002 lm (ZeroAir, SST40 sample)')],
+ "warranty": '1 year for the flashlight and 6 months for the battery (Sofirn warranty, 2026-12-13, https://www.sofirnlight.com/en/pages/warranty).',
+ "returns": '30 days from delivery (Sofirn US return policy, 2026-12-13, https://us.sofirnlight.com/policies/refund-policy).',
+ "summary": 'A short, straight-beam pocket flashlight with USB-C charging and an included replaceable battery.',
+ "fit": 'Pocket carry with a straight-ahead beam and a USB-C phone charger.',
+ "caveats": ['The 6000 K SST40 version has a cool-white beam. Sofirn also sells a separate Nichia 519A version.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
