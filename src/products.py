@@ -12866,6 +12866,23 @@ PRODUCTS = [
  "fit": 'It suits drivers who need to charge a 140 W USB-C laptop on the road and want spare ports for a phone or other device. Drivers who want a built-in cable and can charge their laptop at 100 W or less may prefer the UGREEN Nexode 145W Car Charger with Retractable USB-C Cable.',
  "caveats": ['The charger-only box contains the charger and manual. A charging cable is sold separately or in AOHi’s bundle with a 240 W Adonis USB-C cable.', 'Full 140 W charging requires a compatible PD 3.1 device and a cable rated for at least 140 W. AOHi says actual power also depends on the vehicle’s power system and charging conditions.', 'ChargerLAB read USB-C2’s advertised fixed-PD ceiling at 36 W with 12 V input and 70 W with 24 V input.']},
 
+{"slug": 'dell-pro-14-plus-p1425-amazon',
+ "brand": 'Dell',
+ "program": 'amazon:us',
+ "asin": 'B0CPGQR617',
+ "category": 'portable-monitor',
+ "name": 'Dell Pro 14 Plus Portable Monitor P1425',
+ "model": 'P1425',
+ "url": 'https://www.amazon.com/dp/B0CPGQR617',
+ "price": None,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '14-inch 1920 × 1200 IPS, anti-glare (Dell)'), ('Brightness', '400 nits (Dell rating)'), ('Video input', 'Two USB-C ports with DisplayPort 1.2 Alt Mode (Dell)'), ('Weight with stand', '1.37 lb (Dell)'), ('On Mode power', '5.24 W (ENERGY STAR)')],
+ "warranty": 'Dell lists a three-year limited hardware warranty for the US 6TYGG configuration. Check coverage with the seller.',
+ "returns": 'See the seller’s return terms on Amazon.',
+ "summary": 'A freestanding 14-inch travel monitor with a matte 16:10 screen and a tilt stand.',
+ "fit": 'For laptop work on the road when your USB-C port can send video and supply power.',
+ "caveats": ['Video inputs are USB-C only.', 'RTINGS found reflections distracting in front of a sunny window.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
