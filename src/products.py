@@ -13334,6 +13334,38 @@ PRODUCTS = [
  "fit": 'Choose it if you want replaceable AAs or already own an SP350 or SP1100.',
  "caveats": ['Use the SP350 or SP1100 for solar power.', 'The camera-only pack requires batteries and an SD card.', 'Phone access uses the camera’s own Wi-Fi hotspot.']},
 
+{"slug": 'gardepro-e6-plus',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro E6+ Wi-Fi Trail Camera (1-Pack / None)',
+ "model": 'E6+',
+ "url": 'https://gardepro.com/products/gardepro-e6-plus-wifi-trail-camera?variant=52035712155937',
+ "price": 59.99,
+ "verified": '2026-12-13',
+ "specs": [('Bluetooth pairing', 'Up to 165 ft in the open, rated by GardePro'), ('Direct Wi-Fi', 'Up to 165 ft in the open, rated by GardePro'), ('Video', '1296p with sound'), ('Storage', 'Full-size SD card up to 512 GB'), ('Power', '8 × 1.5 V AA batteries')],
+ "warranty": 'Two years on direct GardePro Shop purchases.',
+ "returns": 'Request within 30 days of delivery. Item must be unused, in its original packaging, with proof of purchase.',
+ "summary": 'The GardePro app uses Bluetooth to start a direct Wi-Fi connection for viewing and downloading pictures from the SD card.',
+ "fit": 'Checking stored pictures from a nearby outdoor spot with a clear path to the camera.',
+ "caveats": ['The camera-only variant excludes the SD card and AA batteries.', 'Walls, glass and trees can reduce phone connection range.']},
+
+{"slug": 'gardepro-e6-2-0-pro',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro E6 2.0 Pro Wi-Fi Trail Camera (1-Pack / None)',
+ "model": 'E6 2.0 Pro',
+ "url": 'https://gardepro.com/products/gardepro-e6-2-0-pro-wifi-trail-camera?variant=52030904926497',
+ "price": 79.99,
+ "verified": '2026-12-13',
+ "specs": [('Bluetooth pairing', 'Up to 165 ft in the open, rated by GardePro'), ('Direct Wi-Fi', 'Up to 165 ft in the open, rated by GardePro'), ('Video', '4K with sound'), ('Power', 'Built-in 7,800 mAh rechargeable lithium battery')],
+ "warranty": 'Two years on direct GardePro Shop purchases.',
+ "returns": 'Request within 30 days of delivery. Item must be unused, in its original packaging, with proof of purchase.',
+ "summary": 'A rechargeable 4K trail camera with the same rated direct phone range as the AA-powered E6 2.0.',
+ "fit": 'Local photo checks and 4K recording with a built-in rechargeable battery.',
+ "caveats": ['The camera-only variant excludes the SD card.', 'Walls, glass and trees can reduce phone connection range.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
