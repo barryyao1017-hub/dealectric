@@ -12672,6 +12672,22 @@ PRODUCTS = [
  "fit": 'For shoppers who want a lower-priced refurbished option with fit-based ANC setup.',
  "caveats": ['Soundcore advertises $31.99 with WS24A3955F0 against a $79.99 product-page price. Apply the code at checkout.']},
 
+{"slug": 'earfun-tune-pro',
+ "brand": 'EarFun',
+ "program": 'awin:earfun',
+ "category": 'headphones',
+ "name": 'EarFun Tune Pro Wireless Noise Cancelling Headphones, Black',
+ "model": 'HP220B',
+ "url": 'https://www.myearfun.com/headphones/earfun-tune-pro-hi-res-wireless-headphone-black',
+ "price": 69.99,
+ "verified": '2026-12-13',
+ "specs": [('Battery with ANC on', 'Up to 80 h (EarFun)'), ('Battery with ANC off', 'Up to 120 h (EarFun)'), ('Bluetooth', '5.4, with multipoint (EarFun)'), ('Full charge', '3 h (EarFun)')],
+ "warranty": '18 months for quality-related defects on purchases direct from EarFun.',
+ "returns": '30-day return window for purchases direct from EarFun, subject to its return policy.',
+ "summary": 'Wireless over-ear headphones with the longest manufacturer-rated battery life in this comparison.',
+ "fit": 'For shoppers who want the most rated listening time per charge in this shortlist.',
+ "caveats": ['EarFun says battery life varies with volume and audio content.', 'Erin Bashford at Tom’s Guide found Bluetooth playback weak on bass and percussion.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
