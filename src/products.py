@@ -13366,6 +13366,22 @@ PRODUCTS = [
  "fit": 'Local photo checks and 4K recording with a built-in rechargeable battery.',
  "caveats": ['The camera-only variant excludes the SD card.', 'Walls, glass and trees can reduce phone connection range.']},
 
+{"slug": 'gardepro-e6-original-wifi',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro E6 Wi-Fi Trail Camera (Original, 1-Pack / None)',
+ "model": 'E6',
+ "url": 'https://gardepro.com/products/gardepro-wifi-trail-camera-e6?variant=51213397754145',
+ "price": 59.99,
+ "verified": '2026-12-13',
+ "specs": [('Connection', 'Nearby phone access through the camera’s own Wi-Fi'), ('Motion capture during an app session', 'Paused while connected. Disconnect in the app to resume, or allow up to 90 seconds after closing or backgrounding it.'), ('Storage', 'Full-size SDHC or SDXC card up to 512 GB, sold separately'), ('Power', 'Eight 1.5 V AA alkaline or lithium batteries, sold separately')],
+ "warranty": 'Two years through the GardePro Shop for defects in materials or workmanship under normal use.',
+ "returns": 'Request a return within 30 days of receipt. The store requires an unused item in its original packaging and proof of purchase.',
+ "summary": 'The original E6 records to an SD card and lets you download deer footage to a nearby phone over its own Wi-Fi hotspot.',
+ "fit": 'For quick checks and downloads at the camera when you can disconnect before reviewing your saved copies.',
+ "caveats": ['Automatic motion capture pauses for the whole Wi-Fi session, including when you browse the camera’s gallery.', 'Closing or backgrounding the app can extend the pause by up to 90 seconds.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
