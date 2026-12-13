@@ -1,0 +1,192 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that UGREEN kept the PB205 model number and 145 W total rating when it upgraded USB-C1 from 20 V × 5 A (100 W) to USB PD 3.1 Extended Power Range at 28 V × 5 A (140 W).",
+ "standout": 2,
+ "standout_why": "SpecSource already identifies 90597A as the 140 W version. Dupple and SetupRanked give the current bank’s single-port rating, PowerBankPrices explains 28 V/5 A negotiation, Macworld describes the MacBook charging paths, and the cited TechRadar review tests the Anker 737. The 11 external results leave out the original PB205’s 100 W ceiling under the same model number and headline rating. The current UGREEN US page itself still says 100 W in one sales bullet and 140 W for USB-C1 in the SKU-specific table. Compared on 2026-12-13: https://specsource.org/rules/power-bank-140w-carry-on-stated-wh, https://dupple.com/blog/best-power-bank-2026, https://www.setupranked.com/reviews/best-usb-c-power-banks-remote-work-2026/, https://powerbankprices.net/blog/best-laptop-power-bank-2026, https://www.macworld.com/article/2395511/best-laptop-power-banks-for-apple-macbook.html, https://www.techradar.com/phones/phone-accessories/anker-737-power-bank-review, https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop?variant=40361061679166.",
+ "decides": "Keep UGREEN’s US SKU 90597A as the value pick for one compatible laptop. Connect it to USB-C1 with the included 240 W cable and leave the other outputs free. If buying from another listing, check for 28 V/5 A on the unit’s USB-C1 output label. The original PB205 tops out at 100 W even with an EPR cable. For a 16-inch MacBook Pro introduced before November 2023, Apple documents the fast-charge path through USB-C to MagSafe 3. Sources read 2026-12-13: https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop?variant=40361061679166, https://www.lemona.lt/Files/Instrukcijos/TI/En/Pdf/PB205-%2090597A.pdf, https://www.chongdiantou.com/archives/184138.html, https://support.apple.com/en-ie/102378.",
+ "candidates": [
+  "UGREEN 145W 25,000mAh 3-Port Power Bank (90597A)",
+  "Baseus EnerFill FC41 25,000mAh 145W",
+  "UGREEN Nexode 25,000mAh 200W with Smart Digital Display",
+  "Anker 737 Power Bank (PowerCore 24K)",
+  "INIU Cougar 25,000mAh 140W (P64-E1)",
+  "CUKTECH 20 25,000mAh 210W (P23)",
+  "AOHi Future Starship 240W 27,600mAh",
+  "AOHi Future Starship Pro 210W 10,000mAh"
+ ],
+ "findings": [
+  {
+   "product": "UGREEN 145W 25,000mAh 3-Port Power Bank (original PB205)",
+   "label": "Original USB-C1 ceiling",
+   "value": "100 W at 20 V/5 A",
+   "source": "https://www.chongdiantou.com/archives/184138.html",
+   "source_title": "充电头网 teardown of the original UGREEN PB205",
+   "read": "2026-12-13",
+   "note": "The reviewer photographed the unit’s printed output profiles and identified a Chipsea CS32G020K8U6 USB PD 3.0 controller. The 145 W rating came from the 100 W + 45 W dual-port split."
+  },
+  {
+   "product": "UGREEN 145W 25,000mAh 3-Port Power Bank (revised PB205)",
+   "label": "USB-C1 controller and output after revision",
+   "value": "140 W at 28 V/5 A, USB PD 3.1 EPR",
+   "source": "https://www.chongdiantou.com/archives/289920.html",
+   "source_title": "充电头网 teardown of the updated UGREEN PB205",
+   "read": "2026-12-13",
+   "note": "The reviewer identified a UM3506-BPQH controller with EPR support on USB-C1 and documented the change from 100 W to 140 W under the same PB205 model and 145 W total rating."
+  },
+  {
+   "product": "UGREEN 145W 25,000mAh 3-Port Power Bank (90597A)",
+   "label": "USB-C1 power with one or two devices",
+   "value": "140 W at 28 V/5 A alone, 100 W on USB-C1 with either other output in use",
+   "source": "https://www.lemona.lt/Files/Instrukcijos/TI/En/Pdf/PB205-%2090597A.pdf",
+   "source_title": "UGREEN PB205-90597A specification sheet",
+   "read": "2026-12-13",
+   "note": "UGREEN specifies 100 W + 45 W with USB-C2 and 100 W + 22.5 W with USB-A."
+  },
+  {
+   "product": "UGREEN 145W 25,000mAh 3-Port Power Bank (90597A)",
+   "label": "Current US variant, battery and box cable",
+   "value": "$63.99 USD sale, 90 Wh, 0.5 m 240 W USB-C cable",
+   "source": "https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop?variant=40361061679166",
+   "source_title": "UGREEN 145W 25000mAh 3-Port Power Bank",
+   "read": "2026-12-13",
+   "note": "The standalone US variant was available. The SKU table lists 140 W USB-C1 output and the box list specifies a 240 W cable. A separate sales bullet says 100 W."
+  },
+  {
+   "product": "UGREEN 145W 25,000mAh 3-Port Power Bank (revised PB205)",
+   "label": "Delivered energy in a 140 W discharge test",
+   "value": "68 Wh at a 140 W test setting (28 V/5 A)",
+   "source": "https://www.techradar.com/au/news/top-portable-chargers",
+   "source_title": "Best power banks in Australia 2026",
+   "read": "2026-12-13",
+   "note": "Lindsay Handmer measured 76% of rated energy and reported that sustained high output can drop as the pack heats. The result gives delivered energy for the test setting."
+  },
+  {
+   "product": "general",
+   "label": "USB Power Delivery cable requirement",
+   "value": "140 W uses 28 V/5 A EPR. A cable without EPR support limits the source to SPR, up to 100 W.",
+   "source": "https://www.usb.org/sites/default/files/USB-C%20Source%20Power%20Test%20Specification%20V1.2%202026%2011%2004.pdf",
+   "source_title": "USB-IF USB-C Source Power Test Specification v1.2",
+   "read": "2026-12-13",
+   "note": "Sections 3.2.3 and 3.2.5.3 require the source to stay in Standard Power Range when the attached cable lacks EPR capability."
+  },
+  {
+   "product": "general",
+   "label": "Apple’s 16-inch MacBook Pro fast-charge path",
+   "value": "140 W via USB-C to MagSafe 3, or via a 240 W USB-C charge cable on November 2023 and later models",
+   "source": "https://support.apple.com/en-ie/102378",
+   "source_title": "Fast-charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-13",
+   "note": "Apple lists its 140 W adapter with these cable combinations. Match the cable to the receiving MacBook’s model year."
+  },
+  {
+   "product": "Baseus EnerFill FC41 25,000mAh 145W",
+   "label": "Maker rating and US offer",
+   "value": "140 W USB-C1, 91.25 Wh, $79.99 USD sale",
+   "source": "https://www.baseus.com/products/enerfill-fc41-power-bank-with-cables-25000mah-145w?variant=43152057729101",
+   "source_title": "Baseus EnerFill FC41 Power Bank with Cables 25000mAh 145W",
+   "read": "2026-12-13",
+   "note": "US SKU E0028H03 was in stock."
+  },
+  {
+   "product": "Baseus EnerFill FC41 25,000mAh 145W",
+   "label": "Which connection supplies 140 W",
+   "value": "140 W at 28 V/5 A on built-in USB-C1. The second built-in cable and separate USB-C socket each top out at 100 W.",
+   "source": "https://www.chargerlab.com/teardown-of-baseus-145w-25000mah-power-bank-e0028h/",
+   "source_title": "Teardown of Baseus 145W 25000mAh Power Bank (E0028H)",
+   "read": "2026-12-13",
+   "note": "ChargerLAB photographed the output label and checked the USB-C1 cable’s USB PD 3.1 profiles with a POWER-Z KM003C."
+  },
+  {
+   "product": "UGREEN Nexode 25,000mAh 200W with Smart Digital Display",
+   "label": "Single-port output, battery and US offer",
+   "value": "140 W at 28 V/5 A on USB-C1, 100 W at 20 V/5 A on USB-C2, 90 Wh, $84.99 USD sale",
+   "source": "https://us.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w-with-smart-digital-display?variant=41209535758398",
+   "source_title": "UGREEN Nexode Power Bank 25000mAh 200W with Smart Digital Display",
+   "read": "2026-12-13",
+   "note": "UGREEN lists SKU 35525 and describes PD 3.1 in the product features. This exact US variant was available."
+  },
+  {
+   "product": "Anker 737 Power Bank (PowerCore 24K)",
+   "label": "Maker-rated output and US availability",
+   "value": "140 W at 28 V/5 A on either USB-C port used alone. Anker US sold out.",
+   "source": "https://www.anker.com/products/a1289?variant=41974285041814",
+   "source_title": "Anker 737 Power Bank (PowerCore 24K)",
+   "read": "2026-12-13",
+   "note": "The maker’s current specification table lists 28 V/5 A for both USB-C ports and 140 W maximum total output."
+  },
+  {
+   "product": "Anker 737 Power Bank (PowerCore 24K)",
+   "label": "Best Buy clearance price",
+   "value": "$98.99 USD",
+   "source": "https://www.bestbuy.com/product/anker-power-bank-24000mah-140w-3-port-black/6553403",
+   "source_title": "Anker Power Bank (24000mAh, 140W, 3-Port) Black",
+   "read": "2026-12-13",
+   "note": "Best Buy advertised its own offer on model A1289011, SKU 6553403. The comparable value shown was $109.99."
+  },
+  {
+   "product": "Anker 737 Power Bank (PowerCore 24K)",
+   "label": "Delivered energy in a 140 W discharge test",
+   "value": "73.1 Wh at 140 W (28 V/5 A)",
+   "source": "https://www.techradar.com/phones/phone-accessories/anker-737-power-bank-review",
+   "source_title": "Anker 737 power bank review",
+   "read": "2026-12-13",
+   "note": "Lindsay Handmer tested a Gen 1 unit and reported steady voltage under sustained 140 W output and 85% of rated energy delivered."
+  },
+  {
+   "product": "INIU Cougar 25,000mAh 140W (P64-E1)",
+   "label": "Single-port profile and US availability",
+   "value": "140 W at 28 V/5 A on USB-C1. US Black Standard variant sold out at its displayed $89.99 USD.",
+   "source": "https://iniushop.com/products/iniu-p64-e1-power-bank-fastest-140w-compact-25000mah",
+   "source_title": "INIU Cougar Laptop Power Bank 25000mAh 140W, Fast Charging",
+   "read": "2026-12-13",
+   "note": "INIU lists the 240 W cable in the box and claims up to 15 minutes at 140 W."
+  },
+  {
+   "product": "CUKTECH 20 25,000mAh 210W (P23)",
+   "label": "Single-port profile",
+   "value": "140 W at 28 V/5 A on USB-C1, 60 W maximum on USB-C2",
+   "source": "https://cuktech.com/products/p23-cuktech-p-series-25000mah-210w-power-bank",
+   "source_title": "CUKTECH 20 Power Bank 25000mAh 210W",
+   "read": "2026-12-13",
+   "note": "CUKTECH’s specification table identifies model P23 and the maker directs US shoppers to Amazon."
+  },
+  {
+   "product": "AOHi Future Starship 240W 27,600mAh",
+   "label": "Single-port profile, battery and US offer",
+   "value": "140 W at 28 V/5 A on either USB-C port alone, 99.36 Wh, $119.00 USD before the advertised $20 code",
+   "source": "https://iaohi.com/products/aohi-the-future-starship-240w-27-600mah-led-display-power-bank",
+   "source_title": "AOHi The Future Starship 240W 27,600mAh Power Bank with 240W C-C Cable",
+   "read": "2026-12-13",
+   "note": "The standard C-C Cable variant was available. The advertised code brings the maker’s price to $99.00 by arithmetic."
+  },
+  {
+   "product": "AOHi Future Starship Pro 210W 10,000mAh",
+   "label": "Smaller pack with the same 140 W profile",
+   "value": "140 W at 28 V/5 A on either USB-C port alone, 36 Wh, $79.99 USD before the advertised $10 code",
+   "source": "https://iaohi.com/products/the-future-starship-pro-pd-3-1-210w-10000mah-power-bank-with-140w-usb-c-to-usb-c-cable",
+   "source_title": "AOHi The Future Starship Pro PD 3.1 210W 10,000mAh Power Bank",
+   "read": "2026-12-13",
+   "note": "The 10K Power Bank variant 46551969562814 was available. The product page names a 240 W cable in the box."
+  },
+  {
+   "product": "SHARGE HyperTower 170",
+   "label": "Single-port USB PD ceiling, excluded",
+   "value": "100 W at 20 V/5 A",
+   "source": "https://sharge.com/products/hypertower-170w-power-bank?variant=48263807074555",
+   "source_title": "SHARGE HyperTower 170 Power Bank (4-in-1, 170W, 25K)",
+   "read": "2026-12-13",
+   "note": "SHARGE lists 20 V/5 A as the top USB PD profile on both attached cables and the separate USB-C port."
+  }
+ ],
+ "unsourced": [
+  "Current new US offer price for CUKTECH 20 P23. The maker’s page points to Amazon US, and amzcheck read the exact listing B0DNQVVVJT without a price on 2026-12-13. https://cuktech.com/products/p23-cuktech-p-series-25000mah-210w-power-bank, https://www.amazon.com/dp/B0DNQVVVJT",
+  "Elapsed time at a steady 140 W before the revised UGREEN PB205 steps down. The US listing and SKU sheet give output ratings, and Lindsay Handmer’s bench test gives delivered energy and describes throttling without supplying a time to the first drop. https://us.ugreen.com/products/ugreen-145w-power-bank-for-laptop?variant=40361061679166, https://www.lemona.lt/Files/Instrukcijos/TI/En/Pdf/PB205-%2090597A.pdf, https://www.techradar.com/au/news/top-portable-chargers. Read 2026-12-13."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

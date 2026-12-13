@@ -1,0 +1,79 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states the full power comparison: the TP-Link Roam 6 AX1500 is rated 12 V/1.5 A and needs a 9 V/12 V PD/QC adapter or power bank, while both GL.iNet routers under $50 run on plain 5 V. The Opal takes 5 V/3 A over USB-C. The Mango takes 5 V/2 A over micro-USB, and GL.iNet says it can run from a laptop.",
+ "standout": 1,
+ "standout_why": "I compared the cited pages. TP-Link's own page, wifi.deals and handgetestet.de already cover the TP-Link side: handgetestet says 'a simple 5-volt power bank is therefore not enough', and wifi.deals gives 9 V/12 V PD/QC. None of them sets this against the Opal or the Mango, and handgetestet doesn't mention either GL.iNet model. techfuelhq (also cited) wrongly lists the TL-WR1502X at 5 V/3 A. ChatGPT's answer printed 'USB-C power: Yes' for both routers as if they were the same. The new part is therefore the side-by-side, not the TP-Link figure itself.",
+ "decides": "This confirms the price-led order (Opal first, Roam 6 second) and does not overturn it. It adds a condition for buyers who power the router from a laptop USB port, a phone charger or a basic 5 V power bank: on those sources the Opal and Mango run and the Roam 6 does not. For anyone using Tailscale, it also rules out both GL.iNet routers under $50. GL.iNet's docs list the Opal and Mango as unsupported for Tailscale because of 'insufficient memory'. The Mango's 10/100 ports and 2.4 GHz-only Wi-Fi keep it third.",
+ "candidates": [
+  "GL.iNet Opal (GL-SFT1200)",
+  "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+  "GL.iNet Mango (GL-MT300N-V2)"
+ ],
+ "findings": [
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Power input (rated)",
+   "value": "12 V/1.5 A external DC power adapter; no built-in battery",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam 6 AX1500 Wi-Fi 6 | TL-WR1502X",
+   "read": "2026-12-11",
+   "note": "Spec table wording: '12V/1.5A, External DC power adapter'. The footnote says 'The power bank needs to support the PD/QC protocol' and 'It is recommended to use the supplied power adapter.' 12 V × 1.5 A = 18 W."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Power bank requirement",
+   "value": "9 V/12 V PD/QC power bank on the Type-C port",
+   "source": "https://www.tp-link.com/us/products/details/tl-wr1502x.html",
+   "source_title": "TL-WR1502X | TP-Link US",
+   "read": "2026-12-11",
+   "note": "Wording: 'Type-C port that works with 9V/12V PD/QC power banks'. The page warns: 'If you use other power adapters, there is a risk of damaging the device.' The same page also says it 'powers up effortlessly with a power bank or any standard charger', which contradicts the footnote. Neither TP-Link page mentions 5 V operation."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Power input",
+   "value": "USB Type-C, 5 V/3 A; under 6 W",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200/",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai (the direct fetch rendered empty). The page also lists CPU SF19A28 dual-core 1 GHz, 128 MB DDR3, WireGuard max 65 Mbps / OpenVPN max 12 Mbps in client mode on a local network, and a price of $39.99. 5 V × 3 A = 15 W is the supply rating; the page gives draw as under 6 W."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "Power input",
+   "value": "Micro-USB, 5 V/2 A; under 2.75 W; GL.iNet says it can run from a laptop or power bank",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt300n-v2/",
+   "source_title": "Mango (GL-MT300N-V2) — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Read through r.jina.ai. The page also lists 2.4 GHz-only 802.11n at 300 Mbps, 10/100 WAN + LAN, MT7628NN at 580 MHz, WireGuard up to 45 Mbps / OpenVPN up to 11 Mbps in client mode on a local network, and a price of $29.99 (US warehouse, Add to cart)."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200) and Mango (GL-MT300N-V2)",
+   "label": "Tailscale on stock firmware",
+   "value": "Both are listed under 'Unsupported Models'",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "source_title": "Tailscale - GL.iNet Router Docs 4",
+   "read": "2026-12-11",
+   "note": "GL.iNet's stated reason: 'Some models, although running firmware v4.2 or higher, do not support Tailscale due to insufficient memory.' techfuelhq (cited) already says the Opal is unsupported."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200) and Mango (GL-MT300N-V2)",
+   "label": "Minimum security firmware after the GoodCloud incident",
+   "value": "SFT1200: 4.8.5; MT300N-V2: 4.3.31",
+   "source": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+   "source_title": "Security Notice: GoodCloud Remote Management Incident — GL.iNet",
+   "read": "2026-12-11",
+   "note": "Notice marked 'Updated November 26, 2026 (UTC)'; read through r.jina.ai. Third-party summaries (privacygear.nl, Rescana) still give 4.8.4 for the SFT1200, which is out of date."
+  }
+ ],
+ "unsourced": [
+  "Whether the TL-WR1502X boots or runs at reduced function on a 5 V/3 A source: TP-Link's US pages don't say, and I found no named reviewer who tested it.",
+  "Amazon price, seller and power wording for B0HL23C6JW: amzcheck found the listing (title matches TL-WR1502X, 442 ratings) but returned no price, and the r.jina.ai /dp/ read hit Amazon's checkpoint page. So I could not resolve the 5V/3A vs 9V/12V disagreement between the Amazon listings.",
+  "Measured power draw or VPN throughput for any of the three from a named reviewer: TechRadar's review (the visible part) mentions only 'a USB-C power port' and gives no figures, and the r.jina.ai read of it returned 403."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 21,
+  "cost_usd_list": 1.6702574
+ }
+}

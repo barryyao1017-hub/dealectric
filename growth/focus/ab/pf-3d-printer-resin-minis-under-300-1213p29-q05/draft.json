@@ -1,0 +1,246 @@
+{
+ "status": "ok",
+ "angle": "C",
+ "why_angle": "The cited Phrozen pages give the .CTB and .PRZ split and the shared 22 µm pitch. They don’t quantify the 36-column difference in Phrozen’s slicer profiles or explain how to use that difference to check a converted file.",
+ "slug": "reuse-old-8k-resin-print-files-on-a-cheaper-printer",
+ "must": [
+  "Phrozen Sonic Mini 8K S",
+  "36 extra pixel columns"
+ ],
+ "products": [],
+ "page": {
+  "title": "Can I reuse old 8K resin print files or do I have to slice again?",
+  "h1": "Can I reuse my old 8K resin print files on a cheaper printer?",
+  "desc": "See when old .CTB print files need a new .PRZ, what the 36-pixel difference means for conversion, and when to keep using the original printer.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Old Sonic Mini 8K .CTB print files need a new .PRZ for the Phrozen Sonic Mini 8K S. Pick the 8K S if you can reslice for its 36 extra pixel columns. If you only have .CTB, keep printing those files on the original or test a conversion.</p>",
+  "columns": [
+   [
+    "format",
+    "Sliced file in CHITUBOX"
+   ],
+   [
+    "xy",
+    "XY pixel pitch"
+   ],
+   [
+    "build",
+    "Build dimensions (X × Y × Z)"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "phrozen-sonic-mini-8k-s",
+    "model": "Sonic Mini 8K S",
+    "cells": {
+     "format": ".PRZ",
+     "xy": "22 µm",
+     "build": "165.792 × 71.280 × 170 mm (Phrozen slicer profile)"
+    }
+   },
+   {
+    "slug": "creality-halot-x1-neo",
+    "model": "HALOT-X1 Neo",
+    "cells": {
+     "format": ".CXDLPV4",
+     "xy": "18 µm",
+     "build": "153.36 × 77.76 × 160 mm"
+    }
+   },
+   {
+    "brand": "Anycubic",
+    "model": "Photon Mono 4",
+    "url": "https://us.anycubic3d.com/products/photon-mono-4",
+    "cells": {
+     "format": ".PM4N",
+     "xy": "17 µm",
+     "build": "153.4 × 87 × 165 mm",
+     "price": "$209 (maker, 2026-12-13)"
+    },
+    "asin": "B0B8HPL3Q6"
+   },
+   {
+    "brand": "Elegoo",
+    "model": "Mars 5 Ultra",
+    "url": "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
+    "cells": {
+     "format": ".CTB or .GOO, sliced for the Mars 5 Ultra",
+     "xy": "18 µm",
+     "build": "153.36 × 77.76 × 165 mm",
+     "price": "$284 (maker, 2026-12-13)"
+    },
+    "asin": "B0D3TMS8DF"
+   },
+   {
+    "brand": "Elegoo",
+    "model": "Mars 4 Ultra",
+    "url": "https://us.elegoo.com/products/elegoo-mars-4-ultra-msla-resin-3d-printer-with-9k-mono-lcd",
+    "cells": {
+     "format": ".CTB or .GOO, sliced for the Mars 4 Ultra",
+     "xy": "18 µm",
+     "build": "153.36 × 77.76 × 165 mm",
+     "price": "$209 (maker, 2026-12-13)"
+    }
+   },
+   {
+    "brand": "Elegoo",
+    "model": "Mars 5",
+    "url": "https://us.elegoo.com/products/mars-5-4k-6-6inch-monochrome-lcd-resin-3d-printer",
+    "cells": {
+     "format": ".GOO",
+     "xy": "35 µm",
+     "build": "143.43 × 89.6 × 150 mm",
+     "price": "$184 (maker, 2026-12-13)"
+    },
+    "asin": "B0D3TSB2GW"
+   },
+   {
+    "brand": "Anycubic",
+    "model": "Photon Mono 4 Ultra",
+    "url": "https://us.anycubic3d.com/products/photon-mono-4-ultra",
+    "cells": {
+     "format": ".PM4U",
+     "xy": "17 µm",
+     "build": "153.4 × 87 × 165 mm",
+     "price": "$299 (maker, 2026-12-13)"
+    },
+    "asin": "B0DB88XY7X"
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>A $300 US budget covers several compact resin printers, including models rated at 17–22 µm XY pitch. If that budget also covers a wash-and-cure station, Anycubic lists the Photon Mono 4 with Wash &amp; Cure 3 at $298 before resin, tax and any shipping.</p><p>Phrozen rates both Sonic Minis at 22 µm, but its slicer profiles specify 7,500 × 3,240 pixels for the original and 7,536 × 3,240 for the 8K S. Use the exact profile dimensions to check a saved plate, especially if the job reaches the edges.</p><ul><li>7,536 − 7,500 = 36 extra pixel columns on the 8K S.</li><li>36 × 0.022 mm = 0.792 mm of extra printable width. Both profiles list 71.280 mm of depth.</li><li>180 − 170 = 10 mm less vertical room on the 8K S. Measure the job with its supports and raft.</li></ul><table><thead><tr><th>What you have</th><th>Which workflow fits</th></tr></thead><tbody><tr><td>A saved slicer project</td><td>Pick the 8K S if the plate fits. Reopen the project, switch printer profiles and check the existing supports before slicing.</td></tr><tr><td>A pre-supported STL</td><td>Import it with its supports and slice it under the 8K S profile. A bare STL still needs support preparation wherever the model requires it.</td></tr><tr><td>Only old .CTB files</td><td>Keep a working original Sonic Mini 8K for direct reuse. Try a conversion on one file before relying on the 8K S for the whole archive.</td></tr><tr><td>Editable files and a printer needed soon</td><td>Consider the HALOT-X1 Neo at {after:creality-halot-x1-neo} if your layout fits its 153.36 mm width. Slice again for that printer’s .CXDLPV4 profile.</td></tr></tbody></table><p>Denise Bertacchi at Tom’s Hardware saw clear buckles and folds of cloth on tabletop minis printed with the 8K S. It’s the pick for replacing the original when you can make fresh .PRZ files and wait for stock. On December 13, Phrozen US displayed “Unavailable” and a mid-December estimate, while the store’s variant data showed availability. Dealectric does not test units.</p><p>Elegoo’s December 13 product pages displayed $259 for the Mars 5 Ultra and $179 for the Mars 5. The table uses their selected printer-only variant prices of $284 and $184. The Mars 4 Ultra qualifies at Elegoo’s advertised $209 with code <code>XMASDGM4U</code>. Its base variant is $309.99, and Elegoo’s main Christmas sale ends December 25 at 3 a.m. EST or when supplies run out. Anycubic’s Photon Mono 4 Ultra still displayed its December 1–10 dispatch window on December 13.</p><h2>How to make an 8K S .PRZ</h2><p>Open the editable project or model in your slicer. Select the Sonic Mini 8K S profile, check the layout and resin settings, then slice and export a .PRZ. Keep separate exports for each printer if you use both.</p><p>If the .CTB is all you have, UVtools lists both formats and can convert sliced files. Start with a copy. Compare the converted file against a fresh 8K S export and check that the canvas is 7,536 × 3,240, the model is the right size and orientation, and the supports and resin settings look correct. Try one small job before converting the rest.</p><p>Phrozen’s firmware notes also document .PRZ support on the original Mini 8K with V466 for its old mainboard or V465 for its new mainboard. If you use that feature, export for the original printer’s own 7,500-column profile and keep the 8K S export separately.</p><h2>Not recommended</h2><p>Skip the 8K S if your requirement is to run the original .CTB library unchanged. Renaming a .CTB to .PRZ leaves the file contents intact. The Mars 4 Ultra and Mars 5 Ultra can also receive .CTB exports from CHITUBOX, but both use an 8,520 × 4,320 pixel grid and need files prepared for their own profiles.</p>",
+  "sources": [
+   [
+    "Phrozen US lists the 8K S price and stock message, the .PRZ and .CTB split, and 22 µm pitch on both models. Read 2026-12-13.",
+    "https://us.phrozen3d.com/products/sonic-mini-8k-s"
+   ],
+   [
+    "Phrozen’s manual slicer setup chart gives the exact pixel grids and XYZ dimensions used in the calculations. Read 2026-12-13.",
+    "https://helpcenter.phrozen3d.com/hc/en-us/articles/6316129319705-How-to-Manually-Add-Your-3D-Printer-to-Slicer-Software"
+   ],
+   [
+    "Phrozen’s firmware notes document original Mini 8K .PRZ support in V466 and V465 by mainboard revision. Read 2026-12-13.",
+    "https://helpcenter.phrozen3d.com/hc/en-us/articles/6369983852569-Firmware-downloads-and-release-notes"
+   ],
+   [
+    "CHITUBOX documents editable project files, printer profiles and sliced file extensions for the table. Read 2026-12-13.",
+    "https://docs.chitubox.com/en-US/chitubox/latest/introduction"
+   ],
+   [
+    "UVtools documents layer previews, print parameters, format conversion and .CTB and .PRZ support. Read 2026-12-13.",
+    "https://github.com/sn4k3/UVtools"
+   ],
+   [
+    "Denise Bertacchi’s tabletop miniature print test on the Sonic Mini 8K S. Read 2026-12-13.",
+    "https://www.tomshardware.com/reviews/phrozen-sonic-mini-8k-s"
+   ],
+   [
+    "Creality US lists the HALOT-X1 Neo printer-only price and dispatch estimate. Read 2026-12-13.",
+    "https://store.creality.com/products/halot-x1-neo-resin-3d-printer"
+   ],
+   [
+    "Creality’s HALOT-X1 Neo specifications give the XY pitch and build dimensions. Read 2026-12-13.",
+    "https://www.creality.com/products/halot-x1-neo"
+   ],
+   [
+    "Anycubic US lists the Photon Mono 4 printer and Wash & Cure 3 prices, XY pitch and build dimensions. Read 2026-12-13.",
+    "https://us.anycubic3d.com/products/photon-mono-4"
+   ],
+   [
+    "Anycubic US lists the Photon Mono 4 Ultra printer price, dispatch estimate, XY pitch and build dimensions. Read 2026-12-13.",
+    "https://us.anycubic3d.com/products/photon-mono-4-ultra"
+   ],
+   [
+    "Elegoo US lists both Mars 5 Ultra price readings, the XY pitch, LCD pixel grid and build dimensions. Read 2026-12-13.",
+    "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+   ],
+   [
+    "Elegoo US lists the Mars 4 Ultra coupon and base prices, the XY pitch, LCD pixel grid and build dimensions. Read 2026-12-13.",
+    "https://us.elegoo.com/products/elegoo-mars-4-ultra-msla-resin-3d-printer-with-9k-mono-lcd"
+   ],
+   [
+    "Elegoo US lists both Mars 5 price readings, the XY pitch and build dimensions. Read 2026-12-13.",
+    "https://us.elegoo.com/products/mars-5-4k-6-6inch-monochrome-lcd-resin-3d-printer"
+   ],
+   [
+    "Elegoo’s US Christmas sale lists the Mars 4 Ultra code and the main sale’s end date and stock terms. Read 2026-12-13.",
+    "https://us.elegoo.com/pages/elegoo-christmas-sales"
+   ]
+  ]
+ },
+ "unsourced": [
+  "A confirmed US dispatch date for the Sonic Mini 8K S. On 2026-12-13 the product page showed both an Unavailable label and a mid-December estimate, while Phrozen’s store variant reported availability. https://us.phrozen3d.com/products/sonic-mini-8k-s",
+  "A current new US price for the original Sonic Mini 8K. The original US product endpoint returned HTTP 404 and the US Sonic Mini collection showed only the 8K S on 2026-12-13. https://us.phrozen3d.com/products/sonic-mini-8k and https://us.phrozen3d.com/collections/sonic-mini-series",
+  "A measured success rate for converting original Sonic Mini 8K .CTB jobs to 8K S .PRZ. On 2026-12-13 Phrozen’s comparison documented the format change and UVtools documented conversion, but neither gave a print test of that migration. https://info.phrozen3d.com/blogs/guides/a-complete-overview-of-sonic-mini-8k-s-vs-sonic-mini-8k and https://github.com/sn4k3/UVtools",
+  "Current Amazon US offer prices. On 2026-12-13 the checker returned exact Mars 5 Ultra, Mars 5, Photon Mono 4 Ultra and Photon Mono 4 titles without offer prices. https://www.amazon.com/dp/B0D3TMS8DF, https://www.amazon.com/dp/B0D3TSB2GW, https://www.amazon.com/dp/B0DB88XY7X and https://www.amazon.com/dp/B0DB887MCD",
+  "Elegoo checkout totals. On 2026-12-13 the Mars 5 and Mars 5 Ultra headlines differed from their selected variants, and the Mars 4 Ultra offer depended on a code advertised by Elegoo. https://us.elegoo.com/products/mars-5-4k-6-6inch-monochrome-lcd-resin-3d-printer, https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer and https://us.elegoo.com/products/elegoo-mars-4-ultra-msla-resin-3d-printer-with-9k-mono-lcd"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "Phrozen Sonic Mini 8K vs 8K S sliced file compatibility CTB PRZ same files"
+ ],
+ "query": "Can I use my old Sonic Mini 8K print files on the cheaper 8K S, or do I have to slice them again?",
+ "verified_changes": 0,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [
+  {
+   "row": "Anycubic Photon Mono 4",
+   "brand": "Anycubic",
+   "model": "Photon Mono 4",
+   "asin": "B0B8HPL3Q6",
+   "title": "ANYCUBIC Photon Mono 4 10K Resin 3D Printer, 7'' HD Mono LCD Screen Power Off Resume, Upgraded Light Source, Print Volume 6.04'' x 3.43'' x 6.49''",
+   "verified": true,
+   "why": "Title names the exact Photon Mono 4 printer.",
+   "amazon_price": 178.49,
+   "seller_price": 209.0
+  },
+  {
+   "row": "Elegoo Mars 5 Ultra",
+   "brand": "Elegoo",
+   "model": "Mars 5 Ultra",
+   "asin": "B0D3TMS8DF",
+   "title": "ELEGOO Mars 5 Ultra Resin 3D Printer",
+   "verified": true,
+   "why": "Title names the exact Mars 5 Ultra printer.",
+   "amazon_price": 284.99,
+   "seller_price": 284.0
+  },
+  {
+   "row": "Elegoo Mars 4 Ultra",
+   "brand": "Elegoo",
+   "model": "Mars 4 Ultra",
+   "asin": null,
+   "title": "ELEGOO Mars 4 Ultra MSLA Desktop Resin 3D Printer",
+   "verified": true,
+   "why": "Title names the exact Mars 4 Ultra printer.",
+   "amazon_price": 239.99,
+   "seller_price": 209.0,
+   "price_check": "Amazon 239.99 vs seller 209.0: the seller is cheaper, its link kept",
+   "rejected": "B0C5JLSZ3M"
+  },
+  {
+   "row": "Elegoo Mars 5",
+   "brand": "Elegoo",
+   "model": "Mars 5",
+   "asin": "B0D3TSB2GW",
+   "title": "ELEGOO Mars 5 Resin 3D Printer 4K Mono LCD, Automatic Leveling, Desktop 3D Printer with Printing Size of 5.65 × 3.53 × 5.91 inches",
+   "verified": true,
+   "why": "Title names the exact Mars 5 printer.",
+   "amazon_price": 189.99,
+   "seller_price": 184.0
+  },
+  {
+   "row": "Anycubic Photon Mono 4 Ultra",
+   "brand": "Anycubic",
+   "model": "Photon Mono 4 Ultra",
+   "asin": "B0DB88XY7X",
+   "title": "ANYCUBIC Photon Mono 4 Ultra 10K Resin 3D Printer, 7'' HD Mono Screen COB Light Source, 120mm/h Fast Printing, Intelligent Detection, 6.04''x3.42''x 6.49'' Printing Size",
+   "verified": true,
+   "why": "Title names the exact Photon Mono 4 Ultra printer.",
+   "amazon_price": 279.98,
+   "seller_price": 299.0
+  }
+ ],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 6
+}
