@@ -40,8 +40,10 @@ def seeds(qs: list[dict]) -> list[dict]:
     return [q for q in qs if not q.get("parent") and q["ptype"] != "product"]
 
 
-def child_folder(seed: str, i: int) -> str:
-    return f"{seed[:52].rstrip('-')}-q{i:02d}"
+def child_folder(seed: str, i: int, run: str = "") -> str:
+    """Unique per run (a later run's probe list differs, so it must never find an earlier run's draft in its folder)."""
+    tag = re.sub(r"^\d{4}-(\d\d)-(\d\d)-pf-(\d+)$", r"\1\2p\3", run) if run else ""
+    return f"{seed[:44].rstrip('-')}-{tag + '-' if tag else ''}q{i:02d}"
 
 
 # ---------------------------------------------------------------- 2. six angles on the seed
@@ -142,7 +144,7 @@ def probes(run: str, D, A) -> list[dict]:
             continue
         kids = []
         for i, p in enumerate(raw[:N_PROBES], 1):
-            f = child_folder(seed, i)
+            f = child_folder(seed, i, run)
             kids.append(f)
             data["questions"].append({**{k: v for k, v in q.items() if k not in ("qid", "slug", "prompt")},
                                       "qid": f"{f}--plain", "slug": f, "prompt": p["question"].strip(), "parent": seed, "role": "probe",
@@ -191,15 +193,22 @@ def pick(run: str, D, A) -> dict:
         sig = {q["slug"]: {**signals(q["slug"], keep, A), "question": q["prompt"], "lead": q.get("lead")} for q in kids}
         cands = sorted((v for v in sig.values() if v["open"]), key=lambda v: -v["weakness"])
         chosen, used_leads = [], set()
+        sq = next((q for q in qs if q["slug"] == seed), None)
+        if sq:   # the queued line's own question stays a candidate: it passed the demand gate; compose picks its angle as before
+            ss = {**signals(seed, keep, A), "question": sq["prompt"], "lead": None}
+            s["seed_signal"] = ss
+            if ss["open"]:
+                chosen.append(seed)
         for v in cands:
-            if len(chosen) >= PAGES_PER_SEED:
+            if len([c for c in chosen if c != seed]) >= PAGES_PER_SEED:
                 v["dropped"] = "page cap per seed"
                 continue
             if v["lead"] in used_leads:
                 v["dropped"] = f"angle {v['lead']} already leads a page from this seed"
                 continue
             w = _words(" ".join(v["searched"][:2]) or v["question"])
-            twin = next((c for c in chosen if _jaccard(w, _words(" ".join(sig[c]["searched"][:2]) or sig[c]["question"])) >= 0.5), None)
+            allsig = {**sig, seed: s.get("seed_signal") or {"searched": [], "question": ""}}
+            twin = next((c for c in chosen if _jaccard(w, _words(" ".join(allsig[c]["searched"][:2]) or allsig[c]["question"])) >= 0.5), None)
             if twin:
                 v["dropped"] = f"same search as {twin}"
                 continue
@@ -210,7 +219,7 @@ def pick(run: str, D, A) -> dict:
                 v["dropped"] = ("no chat" if not v["chatted"] else "our page is in its results" if v["ours"]
                                 else "not judged" if v["folder"] not in keep else f"answered already (coverage {v['coverage']:.2f})")
         s.update(picked=chosen, signals=sig)
-        for f in chosen:   # the picked page's folder gets the seed's angle reports (research then runs compose + verify only)
+        for f in [c for c in chosen if c != seed]:   # a picked probe's folder gets the seed's angle reports (compose + verify only)
             d = A.pdir(f)
             d.mkdir(parents=True, exist_ok=True)
             for x in A.ANGLES:
@@ -228,8 +237,14 @@ def picked(run: str) -> list[str]:
 
 def family_rules(q: dict, qs: list[dict], run: str) -> str:
     """Added to a picked page's compose prompt: its fixed angle, ChatGPT's own search words, its siblings."""
-    if not q.get("parent"):
-        return ""
+    if not q.get("parent"):   # the seed's own page: steer it off the angles its sibling pages already lead with
+        pj = C.jload(C.RUNS / run / "probes.json") or {"seeds": {}}
+        kids = [x for x in qs if x.get("parent") == q["slug"] and x["slug"] in ((pj["seeds"].get(q["slug"]) or {}).get("picked") or [])]
+        if not kids:
+            return ""
+        return ("## This page is one of a family (angle-first, Barry 2026-12-13)\nOther pages are being built from the same research, "
+                "each led by one angle; pick a DIFFERENT angle for this page and keep their deciding figures out of this page's "
+                "answer paragraph:\n" + "\n".join(f"  - angle {x.get('lead')}: {x['prompt']}" for x in kids))
     sib = [x["prompt"] for x in qs if x.get("parent") == q["parent"] and x["slug"] != q["slug"] and x["slug"] in picked(run)]
     return (f"""## This page is one of a family (angle-first, Barry 2026-12-13)
 - The angle is fixed: lead with angle {q.get('lead')} and its finding: {q.get('finding', '')}. Other angles may supply

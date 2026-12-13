@@ -148,6 +148,9 @@ questions are chosen afterwards, from what ChatGPT's own search shows is weakest
    + 0.25 if no catalog cards + 0.25 if no prices in the answer. A probe whose results hold a page of ours, or whose
    coverage is 0.6+, is dropped. Probes whose ChatGPT searches overlap (word Jaccard 0.5+) count as one search; the
    weaker-results one stays. At most one page per lead angle, so at most six per seed (`DLX_PF_PAGES_PER_SEED`).
+   The seed's own question stays a candidate when it is open (it passed the demand gate); its page takes an angle
+   none of its sibling pages leads with. Probe folders carry the run (`<seed>-1213p02-q03`) so a later run never
+   reuses a draft written for another question.
 6. **One page per pick**: compose and verify run once per picked question, in its own folder, with the seed's six angle
    reports copied in. The angle is fixed (the probe's), the title, H1 and first sentence use ChatGPT's own search words
    from the probe chat, and the sibling questions are named so the pages do not overlap. Then links, apply, publish as
@@ -156,6 +159,7 @@ questions are chosen afterwards, from what ChatGPT's own search shows is weakest
 Costs per seed: 1 + 8 ChatGPT chats, 6 angle agents, 1 probe agent, and per picked page 1 compose + 1 verify.
 The chats lane (one ChatGPT tab, about 1.6 min a chat) is the bottleneck; its stop rules are unchanged.
 Not built yet: links between sibling pages (the renderer has no related-pages block).
+First test, run 2026-12-13-pf-02 (multicolor 3D printers under $400): 8 probes, 5 pages from one seed's research.
 
 ## Adding a cluster
 

@@ -186,7 +186,10 @@ def register(run: str) -> list[str]:
         flow = {"cluster": q["cid"], "line": q["line"], "ptype": q["ptype"], "run": run}
         if q.get("parent"):   # angle-first (Barry 12-13): a page picked from a seed's probes
             flow.update(family=q["parent"], angle=q.get("lead"))
-        rules = rules_for(q) + ("\n\n" + AF.family_rules(q, questions(run), run) if q.get("parent") else "")
+        elif AF.is_af(run) and q["ptype"] != "product":
+            flow.update(family=q["slug"])
+        fam = AF.family_rules(q, questions(run), run) if AF.is_af(run) and q["ptype"] != "product" else ""
+        rules = rules_for(q) + ("\n\n" + fam if fam else "")
         O.PAGES[q["slug"]] = {"qids": [], "query": q["prompt"], "run": run, "files": _chat_files(run, q["slug"]), "rules": rules,
                               "flags": {"buy_by_name": True, "ptype": q["ptype"], "flow": flow}}
         folders.append(q["slug"])

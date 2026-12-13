@@ -532,11 +532,13 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
             if usage_out():
                 state["chats_stop"] = "usage: " + usage_out()[:200]
                 break
-            if stop_at and _dt.datetime.now() >= stop_at:
-                state["chats_stop"] = f"clock: no line starts after {stop_at:%H:%M}"
-                break
-            if cap and state["planned"] >= cap:
-                state["chats_stop"] = f"cap: --pages {cap}"
+            seed_stop = (f"clock: no line starts after {stop_at:%H:%M}" if stop_at and _dt.datetime.now() >= stop_at else
+                         f"cap: --pages {cap}" if cap and state["planned"] >= cap else None)
+            if seed_stop:
+                if AF.on():   # angle-first: no new seed, but the seeds in research still get their probe chats
+                    state["no_seeds"], state["seed_stop"] = True, seed_stop
+                    continue
+                state["chats_stop"] = seed_stop
                 break
             with lock:
                 waiting = state["in_research"] + len(researched) + probe_q.qsize()
@@ -625,7 +627,7 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
     while not probe_q.empty():   # probe questions the chats lane never reached: their lines go back to the queue
         r = probe_q.get()
         settle(r, False, set(), publish)
-    return state["stop"] or state["chats_stop"] or "queue empty"
+    return state["stop"] or state["chats_stop"] or state.get("seed_stop") or "queue empty"
 
 
 def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batch: int, cap: int, until: str | None, model: str | None) -> int:
