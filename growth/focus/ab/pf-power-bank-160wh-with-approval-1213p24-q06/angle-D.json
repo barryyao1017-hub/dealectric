@@ -1,0 +1,169 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the UGREEN PB770’s 48,000 mAh figure adds up eight 3.2 V LiFePO4 cells whose series pack is rated at 153.6 Wh, while applying the saved answer’s 3.7 V assumption would incorrectly put it over the 160 Wh ceiling at 177.6 Wh.",
+ "standout": 3,
+ "standout_why": "The FAA pages explain the Wh formula, and the IATA operator PDF, UK CAA, Airline Ratings and 49 CFR § 175.10 cover carriage rules. The IATA travel page gives general size bands. None of the eight applies the formula to the PB770’s actual pack, which changes which of the three candidates has the most rated energy within the approval band. Compared on 2026-12-13. [FAA battery FAQ](https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries), [FAA printable chart](https://www.faa.gov/hazmat/packsafe/resources/airline-passengers-batteries), [FAA passenger resources](https://www.faa.gov/hazmat/packsafe/resources), [IATA travel page](https://www.iata.org/batteries), [IATA operator PDF](https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf), [UK CAA](https://www.caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks/), [Airline Ratings](https://www.airlineratings.com/articles/new-airline-power-bank-rules-what-passengers-need-to-know-), [49 CFR § 175.10](https://www.law.cornell.edu/cfr/text/49/175.10).",
+ "decides": "The UGREEN PB770 is the highest-energy candidate in the approval band and ties the AOHi for rated single-port USB-C output. It is a conditional carry-on pick for a flight whose operating airline expressly approves that power bank. Lufthansa publishes an approval route as of the read date. Delta caps each power bank at 100 Wh, and IATA Edition 68 bars passenger power banks above 100 Wh from January 1, 2027 under that edition. All three candidates exceed 100 Wh. The 99.75 Wh Anker A110A falls below the approval band and stays out of this ranking. Sources and read dates are recorded below.",
+ "candidates": [
+  "UGREEN 300W 48,000 mAh Power Bank (PB770 / 25286)",
+  "AOHi Starship 40,000 mAh 140W (AOC-P010)",
+  "Omnicharge Omni 40+ (OP4AAB01)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Electrical quantity used for the capacity limit",
+   "value": "Wh = rated pack capacity in Ah × nominal pack voltage in V",
+   "source": "https://www.law.cornell.edu/cfr/text/49/171.8",
+   "source_title": "49 CFR § 171.8 — Definitions and abbreviations",
+   "read": "2026-12-13",
+   "note": "Use the Wh marking on the exact unit when available. For a calculation, use the corresponding rated capacity and nominal voltage of the same battery."
+  },
+  {
+   "product": "general",
+   "label": "LiFePO4 transport classification",
+   "value": "Lithium-ion",
+   "source": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf?dm_t=0%2C0%2C0%2C0%2C0&m=#page=18",
+   "source_title": "IATA Battery Guidance Document",
+   "read": "2026-12-13",
+   "note": "IATA lists lithium iron phosphate among lithium-ion chemistries in A.01 and explains in A.03 that series wiring raises voltage while amp-hour capacity stays the same."
+  },
+  {
+   "product": "UGREEN 300W 48,000 mAh Power Bank (PB770 / 25286)",
+   "label": "Rated capacity and single-port output",
+   "value": "153.6 Wh and 140 W USB-C1",
+   "source": "https://us.ugreen.com/products/ugreen-300w-48000mah-portable-charger-power-bank?variant=41047674323006",
+   "source_title": "UGREEN Portable Power Station 48000mAh 300W with Smart Digital Display",
+   "read": "2026-12-13",
+   "note": "UGREEN’s US specifications list 153.6 Wh, LiFePO4 cells and a 28 V × 5 A USB-C1 maximum."
+  },
+  {
+   "product": "UGREEN 300W 48,000 mAh Power Bank (PB770 / 25286)",
+   "label": "Series pack behind the 48,000 mAh claim",
+   "value": "8 × 3.2 V, 6 Ah cells in series = 25.6 V × 6 Ah = 153.6 Wh",
+   "source": "https://www.wizard.cz/images/Bezpecnostni/UGREEN/MSDS_25286%20-%20PB770.pdf#page=2",
+   "source_title": "UGREEN PB770 UN 38.3 test report",
+   "read": "2026-12-13",
+   "note": "Each cell contributes 19.2 Wh. Adding the eight cell capacities yields the advertised 48 Ah figure at the cell voltage. At the pack voltage the capacity is 6 Ah. The pack rating is 6.4 Wh below the 160 Wh ceiling."
+  },
+  {
+   "product": "AOHi Starship 40,000 mAh 140W (AOC-P010)",
+   "label": "US listing capacity and single-port output",
+   "value": "144 Wh and 140 W USB-C",
+   "source": "https://iaohi.com/products/starship-140w-40-000mah-power-bank",
+   "source_title": "AOHi Starship 40000mAh 140W Power Bank",
+   "read": "2026-12-13",
+   "note": "The US FAQ gives 144 Wh and incorrectly describes it as below 100 Wh. AOHi rates either output USB-C port at up to 28 V × 5 A when used with compatible equipment."
+  },
+  {
+   "product": "AOHi Starship 40,000 mAh 140W (AOC-P010)",
+   "label": "Battery marking on ChargerLAB’s sample",
+   "value": "146 Wh",
+   "source": "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2",
+   "source_title": "Review of AOHi Starship 40000mAh 140W Power Bank",
+   "read": "2026-12-13",
+   "note": "ChargerLAB documents the pack marking as 29.2 V × 5 Ah and lists a separate 24 Ah output rating at 5 V and 3 A. Both the sample’s 146 Wh marking and the US store’s 144 Wh figure fall in the same approval band. Use the marking on the unit being carried."
+  },
+  {
+   "product": "Omnicharge Omni 40+ (OP4AAB01)",
+   "label": "Rated capacity and single-port output",
+   "value": "142 Wh and 100 W USB-C",
+   "source": "https://www.omnicharge.co/collections/pro-series-120v/products/omni-40",
+   "source_title": "Omni 40+",
+   "read": "2026-12-13",
+   "note": "Omnicharge’s US retail model lists 6.4 Ah at 22.2 V, which rounds to 142 Wh. The main USB-C port is rated at 20 V × 5 A."
+  },
+  {
+   "product": "general",
+   "label": "US approval band",
+   "value": "Greater than 100 Wh through 160 Wh inclusive",
+   "source": "https://www.law.cornell.edu/cfr/text/49/175.10",
+   "source_title": "49 CFR § 175.10 — Exceptions for passengers, crewmembers, and air operators",
+   "read": "2026-12-13",
+   "note": "Section 175.10(a)(18) allows up to two individually protected spare lithium-ion batteries in this band in carry-on with operator approval. The FAA’s Airline Passengers and Batteries FAQ includes power banks in its spare-battery guidance."
+  },
+  {
+   "product": "general",
+   "label": "2026 ICAO power-bank approval band",
+   "value": "Greater than 100 Wh through 160 Wh inclusive",
+   "source": "https://www.icao.int/filebrowser/download/92841?fid=92841#page=1",
+   "source_title": "ICAO Information Related to Addendum No. 1 to the 2025–2026 Edition of the Technical Instructions",
+   "read": "2026-12-13",
+   "note": "ICAO’s own table shows that an operator can approve power banks in this band. The saved answer’s IATA prohibition reflects the IATA guidance table, while the operator PDF’s main text also acknowledges the ICAO approval provision."
+  },
+  {
+   "product": "general",
+   "label": "Example of an operating carrier with an approval route",
+   "value": "Lufthansa accepts approval requests for power banks over 100 Wh through 160 Wh",
+   "source": "https://www.lufthansa.com/us/en/prepare-for-your-trip/baggage/electronic-devices-and-batteries",
+   "source_title": "Electronic devices and batteries | Lufthansa",
+   "read": "2026-12-13",
+   "note": "Its policy directs passengers to register power banks requiring approval via the Lufthansa Help Center when booking."
+  },
+  {
+   "product": "general",
+   "label": "Example of a stricter carrier limit",
+   "value": "100 Wh per power bank on Delta",
+   "source": "https://www.delta.com/global/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered",
+   "source_title": "Battery or Fuel-Powered Items | Delta Air Lines",
+   "read": "2026-12-13",
+   "note": "Delta gives the 100 Wh power-bank cap with no exceptions. The same page gives a separate allowance for larger spare batteries."
+  },
+  {
+   "product": "general",
+   "label": "IATA Edition 68 power-bank ceiling",
+   "value": "100 Wh from 2027-01-01",
+   "source": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf",
+   "source_title": "Significant Changes and Amendments in the 68th Edition (2027)",
+   "read": "2026-12-13",
+   "note": "Section 2.3.1.4 forbids carriage by passengers or crew of lithium-ion power banks exceeding 100 Wh under this edition."
+  },
+  {
+   "product": "Anker Prime Power Bank 26K 300W (A110A)",
+   "label": "Model just below the approval band",
+   "value": "99.75 Wh",
+   "source": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank?Sort_by=Recommended&collections_100w-power-bank=&variant=46383111110806",
+   "source_title": "Anker Prime Power Bank (26K, 300W) | Anker US",
+   "read": "2026-12-13",
+   "note": "Anker’s rated energy is 0.25 Wh below the 100 Wh breakpoint."
+  },
+  {
+   "product": "UGREEN 300W 48,000 mAh Power Bank (PB770 / 25286)",
+   "label": "US maker store price before tax and shipping",
+   "value": "129.99 USD",
+   "source": "https://us.ugreen.com/products/ugreen-300w-48000mah-portable-charger-power-bank?variant=41047674323006",
+   "source_title": "UGREEN Portable Power Station 48000mAh 300W with Smart Digital Display",
+   "read": "2026-12-13",
+   "note": "Available Shopify variant 41047674323006. Dealectric record ugreen-48000mah-300w-power-bank."
+  },
+  {
+   "product": "AOHi Starship 40,000 mAh 140W (AOC-P010)",
+   "label": "US maker store price before tax and shipping",
+   "value": "179.00 USD",
+   "source": "https://iaohi.com/products/starship-140w-40-000mah-power-bank",
+   "source_title": "AOHi Starship 40000mAh 140W Power Bank",
+   "read": "2026-12-13",
+   "note": "Available Shopify variant 48784572022974. This is the base variant price. Dealectric record aohi-starship-40000mah-140w."
+  },
+  {
+   "product": "Omnicharge Omni 40+ (OP4AAB01)",
+   "label": "US maker store price before tax and shipping",
+   "value": "399.00 USD",
+   "source": "https://www.omnicharge.co/collections/pro-series-120v/products/omni-40",
+   "source_title": "Omni 40+",
+   "read": "2026-12-13",
+   "note": "Available Shopify variant 40200484421712, the standalone US 120 V retail model."
+  }
+ ],
+ "unsourced": [
+  "An exact new Amazon US offer and price for Omnicharge OP4AAB01. Searches by SKU and model returned the Omni Ultimate+ and other products.",
+  "The battery marking on a current US retail unit of AOHi variant 48784572022974. The US store gives 144 Wh and ChargerLAB documents 146 Wh on its AOC-P010 sample."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

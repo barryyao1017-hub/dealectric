@@ -1,0 +1,275 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that, with a 20% reserve, a battery-powered LiTime warm-up using more than 61.4 Wh would erase its entire modeled runtime lead over the heated WattCycle with its heater idle.",
+ "standout": 2,
+ "standout_why": "The LiTime listing gives warm-up times and the app's starting charge requirement. RV Gear Lab compares heater triggers, Stuff VS Things compares capacity and weight, and 12V LiFePO4 Battery ranks nominal dollars per Wh. Dealectric's RV guide explains why battery-powered preheating matters. None of those pages gives the LiTime–WattCycle break-even. The saved answer's 200 Wh heating allowance was an adjustable input. The 61.4 Wh figure identifies how little energy one warm-up would need to use to change the runtime order. Pages read 2026-12-13: https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404, https://www.rvgearlab.com/power-electrical/best-lithium-rv-battery-with-low-temperature-cutoff/, https://stuffvsthings.com/best/lifepo4-batteries/, https://12vlifepo4battery.com/heated-batteries/, https://dealectric.com/best-lifepo4-battery-for-rv.",
+ "decides": "Pick LiTime when a frozen battery bay and unavailable charging power make app-started preheating worth paying for. Pick the heated WattCycle for value when the charging setup can reliably start its heater. It is $440 less and gives up about two hours in the modeled fridge-only run before either pack heats. Epoch has the clearest documented case for very weak charging sources, with a 0.5 A heater activation threshold. Vatrer is the already-listed lower-priced option for a rig with reliable charging input. The underlying prices, operating conditions and calculations are dated below.",
+ "candidates": [
+  "WattCycle 12V 314Ah Mini Self-Heating Smart",
+  "LiThink 12V 334Ah Mini Pro Heated",
+  "Vatrer 12V 300Ah Self-Heating 200A",
+  "LiTime LiHeat 12V 320Ah Mini Dual-Mode",
+  "Epoch 12V 300Ah Essential Heated 12300A-H"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "300 Ah breakpoint",
+   "value": "3,840 Wh nominal",
+   "source": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery/",
+   "source_title": "Epoch 12V 300Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "300 Ah × 12.8 V = 3,840 Wh. This is the roughly 4 kWh single-battery class."
+  },
+  {
+   "product": "general",
+   "label": "Fridge-only comparison load",
+   "value": "30 W average",
+   "source": "https://www.bougerv.com/products/crpro30-mini-fridge-for-car?variant=44556174098648",
+   "source_title": "BougeRV CRPRO30 30 Quart 12V Portable Car Fridge Freezer",
+   "read": "2026-12-13",
+   "note": "60 W rated in MAX mode × assumed 50% duty cycle = 30 W average. Runtime estimates use a 20% reserve and exclude inverter losses, cold-capacity loss, battery heating and other loads. The duty cycle is an example."
+  },
+  {
+   "product": "general",
+   "label": "LiTime–WattCycle break-even for battery-powered preheat",
+   "value": "61.4 Wh",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "0.80 × (4,096 Wh − 4,019.2 Wh) = 61.44 Wh. WattCycle input is 314 Ah × 12.8 V from its heated-variant US page, https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery, read 2026-12-13. Equal reserve, same load and idle WattCycle heater. This is a break-even threshold."
+  },
+  {
+   "product": "general",
+   "label": "LiTime–WattCycle runtime difference before heating",
+   "value": "2.05 h",
+   "source": "https://www.bougerv.com/products/crpro30-mini-fridge-for-car?variant=44556174098648",
+   "source_title": "BougeRV CRPRO30 30 Quart 12V Portable Car Fridge Freezer",
+   "read": "2026-12-13",
+   "note": "61.44 Wh ÷ (60 W × 50% duty) = 2.05 h. The battery inputs are in the break-even finding."
+  },
+  {
+   "product": "general",
+   "label": "LiTime single-pack price premium over heated WattCycle",
+   "value": "$440.00",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "$859.99 − $419.99 = $440.00 before taxes, shipping and discounts. Exact heated WattCycle one-pack price read 2026-12-13 at https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Self-Heating Smart",
+   "label": "Rated energy per pound",
+   "value": "67.5 Wh/lb",
+   "source": "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+   "source_title": "WattCycle 12V 314Ah Mini Self-Heating Smart LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "(12.8 V × 314 Ah) ÷ 59.52 lb = 67.5 Wh/lb using the US listing weight. The mirrored series manual prints 61.62 lb for the heated Mini Smart, which gives 65.2 Wh/lb, and lists different case dimensions. Manual read 2026-12-13 at https://device.report/m/41b7263b322634a4c09104dc673f0df593f0c85c950bf36ba5db0d6a0e7660cd_optim.pdf#page=12."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Self-Heating Smart",
+   "label": "Modeled fridge runtime",
+   "value": "107.2 h",
+   "source": "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+   "source_title": "WattCycle 12V 314Ah Mini Self-Heating Smart LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "4,019.2 Wh × 0.80 ÷ 30 W = 107.2 h."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Self-Heating Smart",
+   "label": "Price per modeled usable Wh",
+   "value": "$0.131/Wh",
+   "source": "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+   "source_title": "WattCycle 12V 314Ah Mini Self-Heating Smart LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "$419.99 ÷ (4,019.2 Wh × 0.80) = $0.131/Wh. WattCycle-US variant 51251060113704 is the heated one-pack. The store marks the price as a clearance flash sale while supplies last."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Rated energy per pound",
+   "value": "71.6 Wh/lb",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "(12.8 V × 334 Ah) ÷ 59.7 lb = 71.6 Wh/lb using the maker's physical specifications table."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Modeled fridge runtime",
+   "value": "114.0 h",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "4,275.2 Wh × 0.80 ÷ 30 W = 114.0 h."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Price per modeled usable Wh",
+   "value": "$0.196/Wh",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "$669.99 ÷ (4,275.2 Wh × 0.80) = $0.196/Wh. Single-battery variant 43769776111682 showed available in storecheck."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Built-in reheats from one charge with no charger connected",
+   "value": "0 reheats",
+   "source": "https://cdn.shopify.com/s/files/1/0672/3665/9266/files/12V_334Ah_mini_pro_manual.pdf.pdf?v=1779935391",
+   "source_title": "LiThink 12.8V 334Ah Mini Pro User Manual",
+   "read": "2026-12-13",
+   "note": "The documented heating sequence begins with charger connection. Below 32°F it heats first, allows simultaneous heating and charging at 41°F, and stops heating at 50°F per the manual. The manual specifies a 10 A minimum but times warm-ups at 8 A, so those timings do not resolve weak-source performance."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Refill with the optional bundle's 20 A AC charger",
+   "value": "13.36 h ideal",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "(334 Ah × 0.80) ÷ 20 A = 13.36 h at full charger current from 20% to 100%, before heating and taper."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating 200A",
+   "label": "Rated energy per pound",
+   "value": "68.6 Wh/lb",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "source_title": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-13",
+   "note": "(12.8 V × 300 Ah) ÷ 56 lb = 68.6 Wh/lb using the current US tech-spec table. The gallery drawing on that page says 54.67 lb."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating 200A",
+   "label": "Modeled fridge runtime",
+   "value": "102.4 h",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "source_title": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-13",
+   "note": "3,840 Wh × 0.80 ÷ 30 W = 102.4 h."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating 200A",
+   "label": "Price per modeled usable Wh",
+   "value": "$0.205/Wh",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "source_title": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-13",
+   "note": "$629.99 ÷ (3,840 Wh × 0.80) = $0.205/Wh. In-stock one-pack SKU D-300AH-HEI-JR-DJ. Dealectric slug vatrer-12v-300ah-self-heating-200a-ul1973."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating 200A",
+   "label": "Built-in reheats from one charge with no charger connected",
+   "value": "0 reheats",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "source_title": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-13",
+   "note": "The BMS redirects incoming charging power to heat at or below 32°F and starts charging above 41°F. Two FAQ answers give different activation thresholds, more than 5 A and more than 10 A."
+  },
+  {
+   "product": "LiTime LiHeat 12V 320Ah Mini Dual-Mode",
+   "label": "Rated energy per pound",
+   "value": "71.5 Wh/lb",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "(12.8 V × 320 Ah) ÷ 57.3 lb = 71.5 Wh/lb."
+  },
+  {
+   "product": "LiTime LiHeat 12V 320Ah Mini Dual-Mode",
+   "label": "Modeled fridge runtime",
+   "value": "109.2 h",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "4,096 Wh × 0.80 ÷ 30 W = 109.2 h before any preheat."
+  },
+  {
+   "product": "LiTime LiHeat 12V 320Ah Mini Dual-Mode",
+   "label": "Price per modeled usable Wh",
+   "value": "$0.262/Wh",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "$859.99 ÷ (4,096 Wh × 0.80) = $0.262/Wh. In-stock one-pack variant 47394940125404. Dealectric slug litime-liheat-12v-320ah-mini-dual-mode-self-heating."
+  },
+  {
+   "product": "LiTime LiHeat 12V 320Ah Mini Dual-Mode",
+   "label": "Equivalent nominal energy at the app preheat starting threshold",
+   "value": "Above 819.2 Wh equivalent",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "4,096 Wh × 20% = 819.2 Wh equivalent. LiTime requires above 20% state of charge to start battery-powered preheating. Its charge cutoff is 32°F and recovery is 41°F. The threshold is for starting the mode."
+  },
+  {
+   "product": "LiTime LiHeat 12V 320Ah Mini Dual-Mode",
+   "label": "Refill with the optional bundle's 60 A AC charger",
+   "value": "4.27 h ideal",
+   "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery?variant=47394940125404",
+   "source_title": "LiTime LiHeat 12V 320Ah Mini Self-Heating LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "(320 Ah × 0.80) ÷ 60 A = 4.27 h at full charger current from 20% to 100%, before heating and taper."
+  },
+  {
+   "product": "Epoch 12V 300Ah Essential Heated 12300A-H",
+   "label": "Rated energy per pound",
+   "value": "66.2 Wh/lb",
+   "source": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12300A-H_User_Manual_Letter-3-1.pdf?v=1790661960",
+   "source_title": "Epoch 12300A-H User Manual, revision V02",
+   "read": "2026-12-13",
+   "note": "(12.8 V × 300 Ah) ÷ 58 lb = 66.2 Wh/lb."
+  },
+  {
+   "product": "Epoch 12V 300Ah Essential Heated 12300A-H",
+   "label": "Modeled fridge runtime",
+   "value": "102.4 h",
+   "source": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery/",
+   "source_title": "Epoch 12V 300Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "3,840 Wh × 0.80 ÷ 30 W = 102.4 h."
+  },
+  {
+   "product": "Epoch 12V 300Ah Essential Heated 12300A-H",
+   "label": "Price per modeled usable Wh",
+   "value": "$0.407/Wh",
+   "source": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery/",
+   "source_title": "Epoch 12V 300Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "$1,249 ÷ (3,840 Wh × 0.80) = $0.407/Wh. Epoch lists the Group 31 single pack in stock. The retailer shown in the saved answer listed the same price when read on 2026-12-13 at https://renewableoutdoors.com/products/epoch-batteries-12v-300ah-heated-bluetooth-lifepo4-battery-epoch-essentials."
+  },
+  {
+   "product": "Epoch 12V 300Ah Essential Heated 12300A-H",
+   "label": "Built-in reheats from one charge with no charger connected",
+   "value": "0 reheats",
+   "source": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_12300A-H_User_Manual_Letter-3-1.pdf?v=1790661960",
+   "source_title": "Epoch 12300A-H User Manual, revision V02",
+   "read": "2026-12-13",
+   "note": "Incoming charge current powers the pads. The manual specifies a minimum of 0.5 A, charge cutoff at 32°F and restart at 41°F. The activation current establishes the trigger only."
+  },
+  {
+   "product": "general",
+   "label": "Heated model just short of the comparison line",
+   "value": "280 Ah",
+   "source": "https://www.westmarine.com/inverters-r-us-sok-12v--280ah-lifepo4-heated-battery-metal-case-with-bluetooth-24104739.html",
+   "source_title": "West Marine SOK SK12V280H Heated LiFePO4 Battery",
+   "read": "2026-12-13",
+   "note": "300 Ah − 280 Ah = 20 Ah short of the comparison line. The SOK US product page was inaccessible, so the exact model and capacity were read at West Marine."
+  }
+ ],
+ "unsourced": [
+  "LiTime LiHeat 320Ah battery-powered Wh per complete warm-up and full reheats per charge at 14°F or −4°F. I checked the US listing, both LiTime manual PDFs and the exact-model Charged Reviews record on 2026-12-13. The listing gives time and a starting SOC threshold. I could not read a mode-specific wattage or a measured energy trace from those sources.",
+  "WattCycle US heated variant 51251060113704 minimum heater input, exact cut-in and restart points, and standalone reheats per charge. I checked the US SKU page, the linked December manual, a readable series-manual mirror, WattCycle Europe and reviewer leads on 2026-12-13. The US-linked PDF was inaccessible. The similarly named European model describes charger-powered heating below 32°F and charging at 41°F, but its listed case dimensions and weight differ from the US listing.",
+  "Vatrer D-300AH-HEI-JR-DJ exact heater activation current. I checked both answers on the US product page, the November Vatrer manual, the safety report and Stuff VS Things on 2026-12-13. The current FAQ gives both more than 5 A and more than 10 A. The reviewer cites more than 10 A from an earlier manual for a different-sized case. The current manual PDF had no extractable text.",
+  "LiThink 334Ah Mini Pro repeatable cold-start duration at its published 10 A minimum. I checked the product page, maker manual and named video leads on 2026-12-13. The 8 A timing example conflicts with the stated startup minimum, and the product FAQ and manual give different durations and stop temperatures.",
+  "Refill hours from each shortlisted product's included solar panel. I checked the five exact product listings, package or variant details, and searches for matching solar bundles on 2026-12-13. I could source battery-only packs and AC-charger bundles. I could not source a matching kit with an included panel.",
+  "Comparable bench-measured usable Wh and cold heater draw with exact variant, test current and cutoff. I checked the maker specs and manuals, Charged Reviews, Stuff VS Things, and named reviewer leads including vuaeco on 2026-12-13. I could not read a complete set of exact-variant results with the required conditions, so the comparison uses rated energy throughout.",
+  "Immediate US single-pack availability for the cited Renogy Core 300Ah Heated and Temgo 300Ah Heated alternatives. The product pages showed a Renogy backorder and a Temgo unavailable/preorder message, while their Shopify feeds marked variants available. I excluded both from the price ranking. Pages read 2026-12-13 at https://www.renogy.com/products/12v-300ah-core-series-deep-cycle-lithium-iron-phosphate-battery-w-self-heating?searchid=4503407 and https://www.temgot.com/collections/most-popular-lithium-battery/products/12v-300ah-self-heating-lithium-battery."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
