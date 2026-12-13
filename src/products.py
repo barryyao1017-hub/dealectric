@@ -12432,6 +12432,38 @@ PRODUCTS = [
  "fit": 'For a secured tray on a compatible 12 V trolling motor setup.',
  "caveats": ['Allow space above the 10.04 in terminal height for installed cable lugs and insulating covers.']},
 
+{"slug": 'renogy-core-mini-12v-200ah-low-temperature',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "category": 'lithium-battery',
+ "name": 'Renogy Core Mini 12.8V 200Ah LiFePO4 Battery with Low-Temperature Protection',
+ "model": 'RBT12200LFP-M-US',
+ "url": 'https://www.renogy.com/products/core-mini-12-8v-200ah-lifepo4-battery-w-low-temperature-protection?variant=43178668621939',
+ "price": 653.99,
+ "verified": '2026-12-13',
+ "specs": [('U.S. store variant', 'Single battery, 43178668621939'), ('Rated capacity', '200 Ah at 12.8 V nominal, 2,560 Wh'), ('Continuous discharge', '200 A'), ('Low-temperature charging', 'Cuts off at or below 32°F and recovers at or above 41°F (Renogy manual)'), ('Listed size', '15.12 × 7.64 × 9.96 in'), ('Self-heating', 'None')],
+ "warranty": '5-year prorated material and workmanship warranty',
+ "returns": '7-day unconditional return window, subject to Renogy’s return policy',
+ "summary": 'A 200 Ah RV house battery with a documented 41°F automatic restart and a wider case than the Group 31 minis.',
+ "fit": 'Allow for the 15.12 × 7.64 in footprint and clearance for terminals, cables and the hold-down.',
+ "caveats": ['Renogy’s U.S. page displayed a backorder notice for the single pack on 2026-12-13.']},
+
+{"slug": 'renogy-reserve-mini-smart-12v-200ah-self-heating',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "category": 'lithium-battery',
+ "name": 'Renogy Reserve Mini Smart 12V 200Ah Self-Heating LiFePO4 Battery',
+ "model": 'RBT-L12200-C1-US',
+ "url": 'https://www.renogy.com/products/reserve-mini-smart-12v-200ah-300ah-lifepo4-battery?variant=45494887055475',
+ "price": 749.99,
+ "verified": '2026-12-13',
+ "specs": [('U.S. store variant', '200Ah / 1 Pack, 45494887055475'), ('Rated capacity', '200 Ah at 12.8 V nominal, 2,560 Wh'), ('Continuous discharge', '205 A (Renogy manual)'), ('Low-temperature charging', 'BMS cutoff at or below 32°F and recovery at or above 37.4°F (Renogy manual)'), ('Self-heating', '80 W from the charger. Requires a stable input of at least 15 A and charger voltage at least 0.8 V above battery voltage.'), ('Listed size', '15.1 × 8.0 × 9.6 in (U.S. store)')],
+ "warranty": '5 years as listed by Renogy',
+ "returns": 'Renogy’s U.S. lithium-battery policy lists a 7-day return or exchange window.',
+ "summary": 'A wider 200 Ah RV battery that can use incoming charger power to warm its cells.',
+ "fit": 'Leave room for terminals and cables. The manual’s dimension drawing shows 9.72 in overall height.',
+ "caveats": ['Renogy’s U.S. page describes charge recovery above 32°F. Use the manual’s specific BMS recovery threshold of 37.4°F or warmer.', 'Renogy’s U.S. page displayed a backorder notice for the 200 Ah single pack on 2026-12-13.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
