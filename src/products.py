@@ -12883,6 +12883,22 @@ PRODUCTS = [
  "fit": 'For laptop work on the road when your USB-C port can send video and supply power.',
  "caveats": ['Video inputs are USB-C only.', 'RTINGS found reflections distracting in front of a sunny window.']},
 
+{"slug": 'uperfect-be14bq-14-inch-3-2-portable-monitor',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT BE14BQ 14-inch 3:2 Portable Monitor (J314)',
+ "model": 'BE14BQ (standalone J314)',
+ "url": 'https://uperfect.com/products/3-2-monitor-1440p-monitors?variant=41063163068488',
+ "price": 319.99,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '14-inch IPS, 2160 × 1440, 3:2'), ('Inputs', 'Mini HDMI and two USB-C ports'), ('In the box', 'Mini HDMI-to-HDMI cable, USB-C cables, power adapter and smart cover')],
+ "warranty": '1 year standard or 2 years for UClub members (read 2026-12-13 at https://uperfect.com/pages/refund-return-policy).',
+ "returns": '30 days for non-members or up to 60 days for members (read 2026-12-13 at https://uperfect.com/pages/contact-uperfect).',
+ "summary": 'Freestanding 14-inch monitor with a folding cover stand and an included power adapter for HDMI use.',
+ "fit": 'For sharper text over HDMI while the laptop keeps its own charger.',
+ "caveats": ['HDMI use requires a separate USB-C power connection.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
