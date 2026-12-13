@@ -685,9 +685,9 @@ def cmd_pages(argv: list[str]) -> int:
         # about 2 minutes a page per worker (12-06: 48 pages in 33 min on 3 workers)
         # Barry 12-12: with the worker on (DLX_WORKER=1, rereads on Codex Sol) there is no cap.
         cap = int(opt(argv, "--max-pages") or (100000 if AR.W.on() else 600))
-        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10))
+        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10), today=d.day)
     else:
-        pg = U.G.run(changed, index, carry=carry, max_pages=0)
+        pg = U.G.run(changed, index, carry=carry, max_pages=0, today=d.day)
         pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})
     carry_f.write_text(json.dumps(pg["carry"], indent=1, ensure_ascii=False) + "\n")
     d.state["pages"] = pg
