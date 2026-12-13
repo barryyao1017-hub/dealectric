@@ -12464,6 +12464,22 @@ PRODUCTS = [
  "fit": 'Leave room for terminals and cables. The manual’s dimension drawing shows 9.72 in overall height.',
  "caveats": ['Renogy’s U.S. page describes charge recovery above 32°F. Use the manual’s specific BMS recovery threshold of 37.4°F or warmer.', 'Renogy’s U.S. page displayed a backorder notice for the 200 Ah single pack on 2026-12-13.']},
 
+{"slug": 'sharge-shargeek-170-24000mah-power-bank',
+ "brand": 'SHARGE',
+ "program": 'impact:sharge',
+ "category": 'power-bank',
+ "name": 'SHARGE Shargeek 170 Power Bank, 24,000 mAh (Gray)',
+ "model": 'SP170',
+ "url": 'https://sharge.com/products/shargeek-170?variant=45341044637947',
+ "price": 99.9,
+ "verified": '2026-12-13',
+ "specs": [('Battery capacity', '24,000 mAh / 86.4 Wh (SHARGE)'), ('Single-port USB-C output', '140 W at 28 V/5 A or 100 W at 20 V/5 A on either USB-C port (SHARGE)'), ('Maximum combined output', '170 W (SHARGE)'), ('Maximum recharge input', '140 W USB-C (SHARGE)'), ('Measured USB output energy', '73.23 Wh at 20 V/5 A (Jan, Smartzone)'), ('Weight', '680 g (SHARGE)')],
+ "warranty": '12-month limited warranty from SHARGE.',
+ "returns": 'SHARGE lists 30 days from delivery for eligible returns. The product-page terms list discounted products among the exclusions.',
+ "summary": 'A 24,000 mAh power bank with two USB-C ports that can each deliver up to 140 W when used alone.',
+ "fit": 'For shoppers who regularly refill the bank and have a compatible 140 W USB-C charger.',
+ "caveats": ['The December 13 price is the US sale price for the Gray variant.', 'The measured 73.23 Wh came from Smartzone’s review sample.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
