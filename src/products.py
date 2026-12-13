@@ -13013,6 +13013,38 @@ PRODUCTS = [
  "fit": 'A lower-priced rechargeable pocket light for shorter jobs.',
  "caveats": ['The magnetic tailcap is an optional accessory.', 'The checked sale is what puts this kit under $30.']},
 
+{"slug": 'sofirn-hs10-5000k',
+ "brand": 'Sofirn',
+ "program": 'goaffpro:sofirn',
+ "category": 'flashlight',
+ "name": 'Sofirn HS10 Mini USB-C Rechargeable Headlamp, Black 5000 K',
+ "model": 'HS10 (Black / 5000K)',
+ "url": 'https://us.sofirnlight.com/products/sofirn-hs10-mini-rechargeable-headlamp-with-magnet-tail?variant=43058022547546',
+ "price": 19.99,
+ "verified": '2026-12-13',
+ "specs": [('Headband', 'Adjustable headband included'), ('Charging', 'Onboard USB-C, cable included'), ('Battery', 'Replaceable 800 mAh 16340 included'), ('Mounting', 'Headband, magnetic tail and pocket clip'), ('Weight', '37 g without battery or headband')],
+ "warranty": 'One year on the flashlight through Sofirn.',
+ "returns": 'Request an eligible return within 30 days of delivery. For a change of mind, the item must be unused with its original packaging and accessories, and the buyer pays return shipping.',
+ "summary": 'A right-angle headlamp with an included adjustable band and a magnetic tail for hands-free work off the headband.',
+ "fit": 'Close-up repairs and shoppers who want a replaceable battery.',
+ "caveats": ['The listed 37 g excludes the battery and headband.', 'Qualifies at the checked sale price.']},
+
+{"slug": 'nitecore-nu11',
+ "brand": 'Nitecore',
+ "program": 'awin:nitecore',
+ "category": 'flashlight',
+ "name": 'Nitecore NU11 USB-C Rechargeable Motion Sensor Clip-On Cap Light',
+ "model": 'NU11',
+ "url": 'https://nitecorestore.com/products/nitecore-nu11-motion-sensor-clip-on-cap-light',
+ "price": 19.95,
+ "verified": '2026-12-13',
+ "specs": [('Headband', 'Included, with a clip that also fits a cap brim'), ('Charging', 'Onboard USB-C, cable included'), ('Battery', 'Built-in 600 mAh Li-ion'), ('Controls', 'Optional motion-sensor on/off, plus manual controls'), ('Light modes', 'White high and low, steady red and flashing red')],
+ "warranty": 'The NU11 manual specifies free repair for eligible defects within 24 months of purchase.',
+ "returns": 'Request a return authorization within 15 days of delivery and send the item back within the next 15 days.',
+ "summary": 'A compact cap light that can also be worn on its included headband.',
+ "fit": 'Close-up chores when you want to switch between a cap brim and a headband.',
+ "caveats": ['The battery is built in.', 'The motion sensor switches the beam on and off. Use the buttons to change modes.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
