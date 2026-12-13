@@ -12207,6 +12207,23 @@ PRODUCTS = [
  "fit": 'It suits tabletop players and miniature painters who want fine detail on small models and have room to wash and UV-cure their prints. Shoppers mainly making larger terrain pieces or organizers are better served by the Creality Ender-3 V3 SE, a filament printer with a 220 × 220 × 250 mm build volume.',
  "caveats": ['The printer comes with a build platform, resin vat, cover, USB drive, power adapter, plastic and metal scrapers, hex keys, and four resin filters. The printer-only package excludes resin, washing liquid, and wash-and-cure hardware.', 'The build area is 77.76 mm deep. Wide pieces may need to be angled or split, and supports also take up space.', 'The printer has no heated vat or quick-release build plate. The Nebula camera is an optional add-on.']},
 
+{"slug": 'creality-mbox',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality mBox AI 3D Printer for Kids',
+ "model": 'mBox',
+ "url": 'https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids',
+ "price": 329.0,
+ "list_price": None,
+ "verified": '2026-12-13',
+ "specs": [('Price and availability', '$329.00 at Creality’s US store on 2026-12-13. Available to pre-order with estimated dispatch on Dec 21, 2026. The package includes starter filament for the first print.'), ('Build volume', '153 × 153 × 153 mm for a single part.'), ('Supported filament', 'Creality lists 1.75 mm Hyper PLA and CR-Silk PLA for projects such as small toys, figures and nameplates.'), ('Included filament', 'The standard packing list includes one 250 g rainbow PLA spool. The US store’s holiday offer adds one free 1 kg spool of red PLA.'), ('Color changes and purge', 'One spool feeds at a time, with manual spool changes. Creality’s CFS automatic feeder is incompatible. Creality says each loading cycle extrudes about 55 mm of filament, and clearing the previous color can take several cycles.'), ('Printhead and nozzle', 'One printhead with a 0.4 mm nozzle rated up to 250 °C on the US listing. Creality documents hotend replacement as a maintenance procedure.'), ('Enclosure and bed', 'Fully enclosed with passive chamber heating only and an unheated epoxy-resin build plate.'), ('Door-open behavior', 'Defaults to an alarm while printing continues. Settings also allow no action or an alarm with a print pause and an app notification.'), ('First print', 'Creality’s quick-start guide estimates about 12 minutes for the initial self-check. Bed leveling is automatic. Models can be started from the 3.97-inch touchscreen, and USB printing works offline.'), ('Low-noise mode', '46 dB or less, according to Creality.')],
+ "warranty": 'Creality’s US store covers the printer for 12 months and lists 3 months for FFF wear parts such as the hotend, nozzle and build plate. Policy read 2026-12-13.',
+ "returns": 'Creality’s US store accepts eligible return requests within 14 calendar days starting the day after receipt. The buyer contacts customer service before shipping and pays return shipping for a change of mind. Creality arranges return shipping for accepted quality issues. Policy read 2026-12-13.',
+ "summary": 'The Creality mBox is a $329 enclosed CoreXY printer for small PLA projects, with a 153 mm cube build volume and an unheated bed. Creality pairs touchscreen model selection with automatic leveling and a door-open pause that a parent can enable in settings.',
+ "fit": 'It suits a family looking for an adult-guided first printer for small PLA toys, figures and nameplates. Buyers who want automatic four-color printing or larger parts should choose the Creality SPARKX i7 Color Combo, which includes CFS Lite and has a 260 × 260 × 255 mm build volume.',
+ "caveats": ['Creality recommends adult supervision for children under 10 and reserves filament removal and nozzle cleanup for adults. Its quick-start guide calls for a ventilated location.', 'The standard box includes the printer, build plate, spool holder and compartment, power adapter and cord, H2 hex key, desiccant, quick-start guide and starter spool. A USB drive for offline printing, spare hotend and scissors or cutters for trimming replacement filament are separate.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
