@@ -12190,6 +12190,23 @@ PRODUCTS = [
  "fit": 'Small figures, toys and nameplates that fit a 180 mm build plate.',
  "caveats": ['Bambu Lab listed the Combo on backorder with estimated dispatch around January 8, 2027, when read on December 12, 2026.']},
 
+{"slug": 'creality-halot-x1-neo',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "category": '3d-printer',
+ "name": 'Creality HALOT-X1 Neo 9K Resin 3D Printer (Printer Only)',
+ "model": 'HALOT-X1 Neo',
+ "url": 'https://store.creality.com/products/halot-x1-neo-resin-3d-printer',
+ "price": 239.0,
+ "list_price": None,
+ "verified": '2026-12-13',
+ "specs": [('Printer price and dispatch', '$239.00 at Creality’s US store. The printer-only option was orderable, with an estimated Dec 11–13 shipping window on 2026-12-13.'), ('Resin and post-processing budget', 'Creality lists its gray High Precision UV Resin at $19.99 and the optional UW-03 wash-and-cure station at $143.00 as an add-on. The separate printer-and-UW-03 bundle is $353.00. Prices read 2026-12-13.'), ('What it prints', 'Small, detailed resin models such as tabletop miniatures and figurines.'), ('Colors and print heads', 'One liquid-resin vat and one LCD exposure screen. Resin is purchased separately. The printer has zero extrusion nozzles and uses no filament or filament purge.'), ('Build volume', '153.36 × 77.76 × 160 mm'), ('Print screen and pixel pitch', '6.8-inch 9K LCD, 8520 × 4320 pixels, with 18 × 18 µm nominal XY pixel pitch'), ('Layer thickness and rated speed', '0.01–0.20 mm layers. Creality rates the printer at up to 60 mm/h with 0.20 mm layers.'), ('Build plate leveling', 'Factory pre-leveled. Re-leveling is manual.'), ('Enclosure', 'UV-blocking cover with no active chamber heating or built-in air purification.'), ('File transfer', 'USB drive, 2.4 GHz Wi-Fi or Creality Cloud')],
+ "warranty": 'Creality US advertises up to 12 months on the printer. Its after-sales table lists six months for the optical engine, print screen, LEDs, build platform, tray and cover. Its refund-policy table lists three months for the LCD print screen. Release film is excluded. Both policies were read 2026-12-13.',
+ "returns": 'Creality US accepts eligible return requests within 14 calendar days of receipt. The buyer contacts customer service before shipping anything back and pays shipping and associated charges for a change-of-mind return. The refund policy requires an unused printer with its original packaging and complete contents for a change-of-mind return. Policy read 2026-12-13.',
+ "summary": 'The $239 Creality HALOT-X1 Neo is a compact resin printer with a 153.36 × 77.76 × 160 mm build volume and the same nominal 18 µm XY pixel pitch as the $259 Elegoo Mars 5 Ultra. Gidon at The Technology Man reported that the included test model took just over 5 hours 35 minutes to print and found fine detail on the tabletop miniatures he printed.',
+ "fit": 'It suits tabletop players and miniature painters who want fine detail on small models and have room to wash and UV-cure their prints. Shoppers mainly making larger terrain pieces or organizers are better served by the Creality Ender-3 V3 SE, a filament printer with a 220 × 220 × 250 mm build volume.',
+ "caveats": ['The printer comes with a build platform, resin vat, cover, USB drive, power adapter, plastic and metal scrapers, hex keys, and four resin filters. The printer-only package excludes resin, washing liquid, and wash-and-cure hardware.', 'The build area is 77.76 mm deep. Wide pieces may need to be angled or split, and supports also take up space.', 'The printer has no heated vat or quick-release build plate. The Nebula camera is an optional add-on.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
