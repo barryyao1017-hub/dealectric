@@ -12480,6 +12480,38 @@ PRODUCTS = [
  "fit": 'For shoppers who regularly refill the bank and have a compatible 140 W USB-C charger.',
  "caveats": ['The December 13 price is the US sale price for the Gray variant.', 'The measured 73.23 Wh came from Smartzone’s review sample.']},
 
+{"slug": 'gl-inet-mango-gl-mt300n-v2',
+ "brand": 'GL.iNet',
+ "program": 'awin:glinet',
+ "category": 'travel-router',
+ "name": 'GL.iNet Mango (GL-MT300N-V2) Wireless Mini Router',
+ "model": 'GL-MT300N-V2',
+ "url": 'https://www.gl-inet.com/en-us/products/gl-mt300n-v2/',
+ "price": 29.99,
+ "verified": '2026-12-13',
+ "specs": [('Variant', 'US warehouse'), ('Phone tethering', 'USB 2.0'), ('Wi-Fi link rate', '300 Mbps on 2.4 GHz'), ('Ethernet', '1× 10/100 Mbps WAN and 1× 10/100 Mbps LAN'), ('Power input', 'Micro-USB, 5 V/2 A'), ('Minimum security firmware', '4.3.31')],
+ "warranty": '2 years',
+ "returns": '30-day money-back policy',
+ "summary": 'A compact 2.4 GHz router with USB phone tethering.',
+ "fit": 'Budget phone sharing with a 5 V/2 A supply.',
+ "caveats": ['2.4 GHz only', '100 Mbps Ethernet ports', 'Power adapter sold separately']},
+
+{"slug": 'gl-inet-shadow-gl-ar300m16',
+ "brand": 'GL.iNet',
+ "program": 'awin:glinet',
+ "category": 'travel-router',
+ "name": 'GL.iNet Shadow (GL-AR300M16) Wireless Mini Router, Gray, Internal Antenna',
+ "model": 'GL-AR300M16',
+ "url": 'https://www.gl-inet.com/en-us/products/gl-ar300m/?variant=45270845194423',
+ "price": 36.99,
+ "verified": '2026-12-13',
+ "specs": [('Variant', 'Internal antenna, gray case, US warehouse'), ('Phone tethering', 'USB 2.0'), ('Wi-Fi link rate', '300 Mbps on 2.4 GHz'), ('Ethernet', '1× 10/100 Mbps WAN and 1× 10/100 Mbps LAN'), ('Power input', 'Micro-USB, 5 V/2 A'), ('Minimum security firmware', '4.3.31')],
+ "warranty": '2 years',
+ "returns": '30-day money-back policy',
+ "summary": 'A 2.4 GHz mini travel router with USB phone tethering and a built-in antenna.',
+ "fit": 'Basic phone sharing where a 2.4 GHz network and Fast Ethernet suffice.',
+ "caveats": ['2.4 GHz only', '100 Mbps Ethernet ports']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
