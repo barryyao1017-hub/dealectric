@@ -12624,6 +12624,22 @@ PRODUCTS = [
  "fit": 'A stemless option for commutes when you want strong noise reduction and a compact fit.',
  "caveats": ['Soundcore rates playback at 5 h per charge with both ANC and LDAC enabled.', 'Enabling LDAC disables two-device multipoint.']},
 
+{"slug": 'soundcore-p40i',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore P40i Noise Cancelling Earbuds (Oat White)',
+ "model": 'P40i (A3955, Oat White)',
+ "url": 'https://us.soundcore.com/products/p40i-a3955011?variant=43608682299582',
+ "price": 79.99,
+ "verified": '2026-12-13',
+ "specs": [('Tested battery with ANC on', '9 h 18 min per charge (Adam Birney, SoundGuys)'), ('Average perceived noise reduction', 'About 75%, converted from SoundGuys’ 7.5/10 lab score'), ('Rated battery with ANC on', 'Up to 10 h per charge (Soundcore)'), ('Earbud water resistance', 'IPX5 (Soundcore)')],
+ "warranty": '18-month limited Soundcore warranty.',
+ "returns": 'Soundcore US accepts eligible undamaged returns within 30 days. For direct orders placed November 9 through December 31, 2026, the holiday window runs through January 31, 2027, or 30 days after receipt, whichever is later.',
+ "summary": 'Adam Birney measured 9 h 18 min of continuous playback with ANC enabled for SoundGuys.',
+ "fit": 'A nine-hour listening session with a small battery margin.',
+ "caveats": ['The SoundGuys run cleared nine hours by 18 minutes.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
