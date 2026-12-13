@@ -12704,6 +12704,22 @@ PRODUCTS = [
  "fit": 'Bluetooth listening with separate ANC presets for travel, outdoors and indoors.',
  "caveats": ['The current 50-hour listing explicitly excludes ANC over AUX, including Transport mode.']},
 
+{"slug": 'sofirn-sc31-pro-6500k',
+ "brand": 'Sofirn',
+ "program": 'goaffpro:sofirn',
+ "category": 'flashlight',
+ "name": 'Sofirn SC31 Pro USB-C EDC Flashlight, 6500 K, Andúril 2.0 kit',
+ "model": 'SC31 PRO Kit, SST40 6500 K',
+ "url": 'https://www.sofirnlight.com/products/sofirn-sc31pro-edc-flashlight-2000-lumens',
+ "price": 27.99,
+ "verified": '2026-12-13',
+ "specs": [('Battery', 'One included button-top 18650 Li-ion cell'), ('Charging', 'In-body USB-C'), ('Size', '117.5 mm long, 25.4 mm head diameter'), ('Output at 30 seconds', "1,867 lm on Turbo in Gidon's 6500 K Andúril 2 test at a 45 °C thermal limit"), ('Water resistance', 'IPX8, per Sofirn')],
+ "warranty": 'One year for the flashlight and six months for the battery. Sofirn warranty, read 2026-12-13. https://www.sofirnlight.com/pages/warranty',
+ "returns": "Sofirn's detailed policy allows 28 calendar days after delivery to return unwanted items for exchange in unopened, unused condition. The buyer covers return shipping for change-of-mind returns. Read 2026-12-13. https://www.sofirnlight.com/pages/return-refund-policy",
+ "summary": 'A 6500 K pocket flashlight with USB-C charging and customizable Andúril 2.0 brightness controls.',
+ "fit": 'Pocket carry when you want a brighter short burst and adjustable controls.',
+ "caveats": ['Gidon at The Technology Man measured about 650 lm at five minutes after starting on Turbo.', 'The 2 A USB power adapter is sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
