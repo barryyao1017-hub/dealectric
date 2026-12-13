@@ -12916,6 +12916,23 @@ PRODUCTS = [
  "fit": 'Travelers who want sharp text on a 14-inch screen and can choose a shaded café table.',
  "caveats": ['USB-C video requires DisplayPort Alt Mode or a compatible Thunderbolt port.', 'The 300-nit typical and 375-nit peak figures are Lenovo ratings.']},
 
+{"slug": 'bougerv-cr28-30-quart-white',
+ "brand": 'BougeRV',
+ "program": 'awin:bougerv',
+ "category": 'electric-cooler',
+ "name": 'BougeRV 12V 30 Quart (28L) Portable Car Fridge, White',
+ "model": 'CR28 (A3001-02803)',
+ "url": 'https://www.bougerv.com/products/12v-car-fridge?variant=44563059769560',
+ "price": 219.99,
+ "list_price": 269.99,
+ "verified": '2026-12-13',
+ "specs": [('Cooling', 'Compressor fridge/freezer'), ('US store price', '$219.99 for the white Fridge Only variant on 2026-12-13'), ('Capacity', '30 qt (28 L)'), ('Temperature range', '−7 to 50 °F on the product listing'), ('Temperature zones', 'One temperature zone for either refrigeration or freezing'), ('Rated power', '45 W ECO or 60 W MAX on the product listing'), ('Power inputs', '12/24 V DC or 110–240 V AC per the spec table'), ('Battery operation', 'Requires an external power source. The fridge has no battery slot.'), ('Exterior dimensions', '22.68 × 12.60 × 15.55 in'), ('Weight', '22.8 lb')],
+ "warranty": 'BougeRV provides a two-year limited warranty from purchase for the original US store buyer with proof of purchase. Repair comes first, the buyer pays warranty return shipping, and replacement may carry a charge after the first year. Policy read 2026-12-13.',
+ "returns": 'The US store’s linked refund policy gives buyers 30 days from receipt to return a new, undamaged, unmodified unit. Buyers contact BougeRV before sending it back and pay shipping for change-of-mind returns. BougeRV covers return shipping for a defective or incorrect item. Policy read 2026-12-13.',
+ "summary": 'The $219.99 white BougeRV CR28 is a 30-quart plug-in compressor cooler with one compartment that can refrigerate or freeze from −7 to 50 °F. In an indoor test, Footprint Hero’s Alex Beale observed up to 50 W during cooling cycles and measured 102 hours 35 minutes on a separate 12 V 100 Ah LiFePO4 battery with the fridge set to its lowest voltage cutoff.',
+ "fit": 'It suits road-trippers and car campers with a vehicle outlet or portable power station who need one temperature setting. Shoppers with a firm $200 budget can choose the smaller BougeRV CR 23QT at $169.99. Shoppers who need to keep groceries chilled and frozen food frozen at the same time can choose the BougeRV CRD2 V2.0 43QT Dual Zone with 240Wh Battery.',
+ "caveats": ['The Fridge Only box lists the white fridge, AC adapter, 12/24 V vehicle cord and CR Series manual. The battery and insulated cover are sold separately.', 'Solar operation requires an external battery or power station between the panel and fridge. BougeRV says warm surroundings and loading the fridge without precooling increase power use.', 'BougeRV’s CR28 support page gives lower power ratings of 36 W ECO and 45 W MAX. The exact store listing and an A3001-02803 manual give 45 W ECO and 60 W MAX.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
