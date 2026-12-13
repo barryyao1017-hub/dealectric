@@ -12560,6 +12560,38 @@ PRODUCTS = [
  "fit": 'For an HDMI and USB-A laptop when you plan to mirror the laptop’s display.',
  "caveats": ['UPERFECT’s Walmart listing specifies Duplicate mode for touch on this model.']},
 
+{"slug": 'uperfect-be133bu',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT BE133BU 13.3-inch 4K OLED Portable Monitor',
+ "model": 'BE133BU',
+ "url": 'https://uperfect.com/products/macbook-mini-monitor?variant=41255513587784',
+ "price": 279.99,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '13.3-inch OLED, 3840 × 2160 at 60 Hz (UPERFECT)'), ('Pixel density', '331.3 ppi, calculated from native resolution and diagonal'), ('Video inputs', 'Two video-capable USB-C inputs and one mini-HDMI input (UPERFECT)'), ('Variant', 'Standalone BE133BU, variant 41255513587784')],
+ "warranty": 'UPERFECT’s help center lists one year of standard defect coverage and two years for UClub members.',
+ "returns": 'UPERFECT lists a 60-day return window for eligible undamaged products with their original packaging and accessories.',
+ "summary": 'The BE133BU is a compact 4K OLED portable monitor with USB-C and mini-HDMI video inputs.',
+ "fit": 'A small travel setup where native UHD resolution and fine detail matter.',
+ "caveats": ['The screen is 13.3 inches. Increase display scaling if menus and text look too small.', 'The monitor requires external power when mini-HDMI carries video.']},
+
+{"slug": 'uperfect-gr16hq',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT GR16HQ 16-inch 3K OLED Portable Gaming Monitor',
+ "model": 'GR16HQ',
+ "url": 'https://uperfect.com/products/16-inch-3k-oled-120hz-monitor?variant=40788868366408',
+ "price": 499.99,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '16-inch OLED, 2880 × 1800 (UPERFECT)'), ('Native refresh rate', 'Up to 120 Hz over USB-C or 75 Hz over mini-HDMI (UPERFECT)'), ('Video inputs', 'Two video-capable USB-C inputs and one mini-HDMI input (UPERFECT)'), ('Variant', 'Standalone 16 Inch GR16HQ, variant 40788868366408')],
+ "warranty": 'UPERFECT’s help center lists one year of standard defect coverage and two years for UClub members.',
+ "returns": 'UPERFECT lists a 60-day return window for eligible undamaged products with their original packaging and accessories.',
+ "summary": 'The GR16HQ is a 16-inch OLED portable gaming monitor with native 120 Hz available over compatible USB-C.',
+ "fit": 'Gaming from a laptop or handheld that can output its native high-refresh mode over USB-C.',
+ "caveats": ['The shared product page also sells the 14-inch GR14CU.', 'Mini-HDMI reaches 120 Hz at a lower resolution.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
