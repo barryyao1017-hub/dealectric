@@ -13157,6 +13157,23 @@ PRODUCTS = [
  "fit": 'A metal feeder with built-in solar and a 2.5 L seed bin.',
  "caveats": ['Store offer is for the Christmas Gift Set.']},
 
+{"slug": 'technaxx-birdcam-tx-165-amazon',
+ "brand": 'Technaxx',
+ "program": 'amazon:us',
+ "asin": 'B09KYCFGTB',
+ "category": 'bird-feeder-camera',
+ "name": 'Technaxx Full HD Birdcam TX-165, Green',
+ "model": 'TX-165',
+ "url": 'https://www.amazon.com/dp/B09KYCFGTB',
+ "price": None,
+ "verified": '2026-12-13',
+ "specs": [('Setup and capture', 'On-camera menu and motion-triggered recording without Wi-Fi or an app'), ('Factory capture settings', 'Photo mode with a 20-minute Shot Lag'), ('Adjustable Shot Lag', '5 seconds to 60 minutes'), ('Video', '1080p at 25 fps (Digital Camera World)'), ('Fixed focus', '6–15 cm'), ('Storage', 'Class 10 microSD up to 512 GB'), ('Power', '4 AA batteries')],
+ "warranty": 'The Technaxx manual lists a one-year limited warranty for purchases made directly from Technaxx.',
+ "returns": 'For an eligible Amazon return, select the TX-165 in Your Orders and follow the instructions. Technaxx directs warranty claims to the store where you bought the camera.',
+ "summary": 'An integrated seed feeder and motion camera with physical controls, a built-in screen and removable microSD storage.',
+ "fit": 'A yard without Wi-Fi where you want an all-in-one seed feeder that records video to a card.',
+ "caveats": ['The microSD card is sold separately.', 'Select Video in the TEST menu before arming the camera for unattended clips.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
