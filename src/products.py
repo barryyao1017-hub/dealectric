@@ -13286,6 +13286,38 @@ PRODUCTS = [
  "fit": 'A compatible iPhone with a 15 W ceiling, such as an iPhone 15.',
  "caveats": ['The pad’s wireless output tops out at 15 W.']},
 
+{"slug": 'tp-link-tapo-c220',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'pet-camera',
+ "name": 'Tapo C220 2K QHD Indoor Pan/Tilt Security Camera',
+ "model": 'C220',
+ "url": 'https://us.store.tapo.com/products/tapo-c220-camera?variant=46638890189023',
+ "price": 29.99,
+ "verified": '2026-12-13',
+ "specs": [('US store variant', '46638890189023, single camera'), ('Barking alerts', 'Dog bark detection with standard Tapo app notifications without a subscription'), ('Local recording', 'microSD up to 512 GB, card sold separately'), ('Video', '2K QHD (2560 × 1440)'), ('Coverage', 'Indoor motorized pan and tilt, 360° horizontal coverage'), ('Wi-Fi', '2.4 GHz')],
+ "warranty": '2-year limited US warranty',
+ "returns": '30 days from delivery for eligible direct orders in the contiguous US. Buyer pays return shipping.',
+ "summary": 'An indoor pan-and-tilt camera with subscription-free barking alerts and optional local recording.',
+ "fit": 'For checking on a dog indoors and turning the camera to see more of the room.',
+ "caveats": ['TP-Link labels dog bark detection beta.', 'Tapo Care is required for cloud video storage.']},
+
+{"slug": 'tp-link-tapo-c120',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'pet-camera',
+ "name": 'Tapo C120 2K QHD Indoor/Outdoor Wired Security Camera',
+ "model": 'C120',
+ "url": 'https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera?variant=44533654126815',
+ "price": 34.99,
+ "verified": '2026-12-13',
+ "specs": [('US store variant', '44533654126815, single camera'), ('Barking alerts', 'Dog bark detection with standard Tapo app notifications without a subscription'), ('Local recording', 'microSD up to 512 GB, card sold separately'), ('Video', '2K QHD (2560 × 1440)'), ('Coverage', 'Fixed view, IP66 indoor/outdoor housing'), ('Wi-Fi', '2.4 GHz')],
+ "warranty": '2-year limited US warranty',
+ "returns": '30 days from delivery for eligible direct orders in the contiguous US. Buyer pays return shipping.',
+ "summary": 'A compact fixed camera that sends free bark alerts indoors or outdoors and can save video to a microSD card.',
+ "fit": 'For a fixed view of a crate, doorway or outdoor area.',
+ "caveats": ['Requires plug-in power.', 'Tapo Care is required for cloud video storage.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
