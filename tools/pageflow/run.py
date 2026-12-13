@@ -406,6 +406,13 @@ def publish_group(runs: list[str], publish: bool, live_pending: list[str]) -> di
             sh("git", "add", "--", str(d))
     if sh("git", "diff", "--cached", "--quiet").returncode:
         sh("git", "commit", "-q", "-m", f"pageflow: runs {runs[0]}..{runs[-1]} (chats)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+    # 12-13: a close after the turn's last build marks the map line's page, so docs/decision-maps.json (and the facts
+    # snapshot) can be left behind; src/ is clean here, so a rebuild from the committed records lands docs/ with its src/
+    if sh("git", "status", "--porcelain", "--", "src").stdout.strip() == "" and sh("git", "status", "--porcelain", "--", "docs", "growth/stock").stdout.strip():
+        sh("python3.12", "tools/repolock.py", "run", "pageflow", "--", "python3.12", "src/build.py", timeout=1800)
+        sh("git", "add", "--", "docs", "growth/stock", "worker/src")
+        if sh("git", "diff", "--cached", "--quiet").returncode:
+            sh("git", "commit", "-q", "-m", "pageflow: docs rebuilt after the turn's closes (map pages, facts snapshot)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
     if not out["built"] and sh("git", "status", "-sb").stdout.splitlines()[0].count("ahead") == 0:
         return out
     before = sh("git", "rev-parse", "origin/main:worker/src/links-map.json").stdout.strip()

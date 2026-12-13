@@ -59,7 +59,8 @@ CLAUDE_ALIAS = {"gather": "haiku", "research": "opus", "judge": "fable"}
 TIER_OF_MODEL = [("haiku", "gather"), ("sonnet", "gather"), ("opus", "research"), ("fable", "judge")]
 
 CODEX_CAP_S = 2700   # Barry 12-13: a Codex job is cut at 45 min (12-12: good research jobs took 6 min median, 40 max)
-CAPACITY = re.compile(r"at capacity|too many requests|\b429\b|exceeded retry limit|overloaded|stream disconnected", re.I)
+CAPACITY = re.compile(r"at capacity|too many requests|\b429\b|exceeded retry limit|overloaded|stream disconnected|"
+                      r"routing discovery failed|reconnecting\.\.\.", re.I)   # 12-13: "workspace routing discovery failed" too
 CAPACITY_WAIT_S = 120   # one retry on Codex after a capacity or 429 error, this long after it
 
 LIMIT = re.compile(r"usage limit|limit reached|reached your \w+ limit|out of (extra )?usage|weekly limit|session limit|"
