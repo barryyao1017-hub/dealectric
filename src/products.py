@@ -12640,6 +12640,38 @@ PRODUCTS = [
  "fit": 'A nine-hour listening session with a small battery margin.',
  "caveats": ['The SoundGuys run cleared nine hours by 18 minutes.']},
 
+{"slug": 'soundcore-liberty-4-nc-refurbished',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore Liberty 4 NC Certified Refurbished, Velvet Black',
+ "model": 'Liberty 4 NC (Refurbished), Velvet Black',
+ "url": 'https://www.soundcore.com/products/a3947z11-f0?variant=44387026567358',
+ "price": 49.99,
+ "verified": '2026-12-13',
+ "specs": [('Fit-adaptive noise cancelling', 'Adaptive ANC 2.0 adjusts to the ear and surroundings in real time'), ('Battery per charge', 'About 8 h with ANC on at 50% volume (Soundcore)'), ('Earbud protection', 'IPX4')],
+ "warranty": '3 months through Soundcore US',
+ "returns": '30 days through Soundcore US',
+ "summary": 'Certified refurbished sealed earbuds with real-time adaptive ANC and an ear tip Fit Test in the soundcore app.',
+ "fit": 'For shoppers who want the Liberty 4 NC’s fit-adaptive ANC and are comfortable buying refurbished.',
+ "caveats": ['Soundcore advertises $49.99 with WS24A3947F0 against a $99.99 product-page price. Apply the code at checkout.', 'SoundGuys’ noise reduction figure applies to the Liberty 4 NC model it reviewed.']},
+
+{"slug": 'soundcore-p40i-refurbished',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore P40i Certified Refurbished, Navy Blue',
+ "model": 'P40i (Refurbished), Navy Blue',
+ "url": 'https://www.soundcore.com/products/soundcore-p40i-refurbished?variant=46379175149758',
+ "price": 31.99,
+ "verified": '2026-12-13',
+ "specs": [('Fit-adaptive noise cancelling', 'Soundcore says selecting Adaptive Noise Cancelling on first use sets parameters for your ear canals'), ('Battery per charge', 'About 10 h with ANC on at 50% volume (Soundcore)'), ('Earbud protection', 'IPX5')],
+ "warranty": '3 months through Soundcore US',
+ "returns": '30 days through Soundcore US',
+ "summary": 'Certified refurbished sealed earbuds with an ear-canal setup step and an ear tip Fit Test in the soundcore app.',
+ "fit": 'For shoppers who want a lower-priced refurbished option with fit-based ANC setup.',
+ "caveats": ['Soundcore advertises $31.99 with WS24A3955F0 against a $79.99 product-page price. Apply the code at checkout.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
