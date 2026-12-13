@@ -1,0 +1,233 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the GL.iNet Mudi 7 can automatically switch from the nano-SIM in slot 1 to its built-in eSIM when the router's configured data cap is exceeded.",
+ "standout": 2,
+ "standout_why": "The GL.iNet cellular overview and Mudi 7 US listing advertise dual standby. The Mudi 7 manual mirrored by Device.Report already explains that the built-in eSIM takes over slot 2 and mentions automatic switching, so neither point alone is new. GL.iNet's cited eSIM collection and management guide, plus Roamix's guide, explain eSIM compatibility and setup. NETGEAR's saved M7 product page and quick-start guide explain how to use either SIM type. The missing detail is that GL.iNet's stock firmware can use a router-set data cap to trigger the switch. Compared on 2026-12-13 against https://www.gl-inet.com/en-us/pages/cellular-routers, https://www.gl-inet.com/en-us/products/gl-e5800?country=US, https://device.report/m/6a116eebd45c43910e37babe3fdcaae364582173d1c8ac94fe2fb66cae43dfef.pdf, https://www.gl-inet.com/en-us/collections/esim-adapted-devices, https://docs.gl-inet.com/router/en/4/interface_guide/esim_management/, https://roamix.app/compatible-devices/routers/gl-inet-esim-routers, https://www.netgear.com/mobile-wifi/hotspots/mh7150/, and https://kb.netgear.com/000070348/Nighthawk-5G-M7-Quick-Start-Guide-MH7150.",
+ "decides": "Pick the Mudi 7 NA if you want a built-in travel eSIM that automatically takes over when your physical SIM crosses a data limit you set. Keep the physical card in slot 1 and assign the eSIM to slot 2. The unlocked Nighthawk M7 is an option for either SIM format with manual switching in its app. For a shopper who just needs a physical SIM slot, the 4G Puli is the lowest-priced candidate checked here. Sources read 2026-12-13: https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular_v4.10/#sim-failover, https://docs.gl-inet.com/router/en/4/user_guide/gl-e5800/#4-internet-setup, https://www.downloads.netgear.com/files/GDC/MH7110/MH7110_MH7150_UM_EN.pdf, and https://www.gl-inet.com/en-us/products/gl-xe300.",
+ "candidates": [
+  "GL.iNet Mudi 7 (GL-E5800 NA)",
+  "GL.iNet Puli (GL-XE300)",
+  "GL.iNet Mudi V2 (GL-E750V2)",
+  "GL.iNet Spitz Plus (GL-X2000)",
+  "GL.iNet Spitz AX (GL-X3000)",
+  "TP-Link M8550 (US)",
+  "GL.iNet Puli AX (GL-XE3000)",
+  "NETGEAR Nighthawk M7 Pro (MR7400, AT&T)",
+  "NETGEAR Nighthawk M7 (MH7150-100PAS)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800 NA)",
+   "label": "Automatic SIM switching after a data cap",
+   "value": "Stock firmware switches from SIM 1 to the configured SIM 2 when SIM 1 exceeds the router-set data cap",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular_v4.10/#sim-failover",
+   "source_title": "Connect to the Internet via cellular (v4.10) — GL.iNet Router Docs 4",
+   "read": "2026-12-13",
+   "note": "Set a cap for SIM 1 and enable Auto Switch in SIM Failover. The firmware guide uses Mudi 7 as its example. The Mudi 7 setup guide identifies the built-in eSIM as a SIM 2 setting. Dealectric did no hands-on testing."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800 NA)",
+   "label": "Physical slots and standby pairs",
+   "value": "2 × nano-SIM slots plus built-in eSIM. The standby pair is nano-SIM 1 plus either nano-SIM 2 or the built-in eSIM.",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-e5800/#4-internet-setup",
+   "source_title": "GL-E5800 (Mudi 7) User Guide — GL.iNet Router Docs 4",
+   "read": "2026-12-13",
+   "note": "Enable eSIM under SIM 2 Type. That setting disables use of the physical card in slot 2."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800 NA)",
+   "label": "WireGuard client and US store price",
+   "value": "Up to 600 Mbps WireGuard. {price:gl-inet-mudi-7-gl-e5800}",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e5800",
+   "source_title": "Mudi 7 (GL-E5800) | 5G Wi-Fi 7 with Battery — GL.iNet",
+   "read": "2026-12-13",
+   "note": "Maker lab VPN figure in client mode over local Ethernet. Shopify listed the US warehouse NA variant as available. Use the existing record for the through-link price."
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 (MH7150-100PAS)",
+   "label": "Physical SIM, built-in eSIM and switching",
+   "value": "1 × nano-SIM plus built-in eSIM. Choose the active plan in the NETGEAR app.",
+   "source": "https://www.downloads.netgear.com/files/GDC/MH7110/MH7110_MH7150_UM_EN.pdf",
+   "source_title": "Nighthawk 5G M7 User Manual — NETGEAR",
+   "read": "2026-12-13",
+   "note": "The app's SIM manager lets the user select a physical SIM, a NETGEAR eSIM or a compatible third-party eSIM. The selected plan becomes the active data source."
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 (MH7150-100PAS)",
+   "label": "Router-side VPN",
+   "value": "VPN passthrough",
+   "source": "https://dongknows.com/netgear-mh7150-nighthawk-5g-m7-hotspot-esim-review/",
+   "source_title": "NETGEAR MH7150 Nighthawk 5G M7 Review — Dong Knows Tech",
+   "read": "2026-12-13",
+   "note": "Dong Ngo found that VPN runs on the connected device. NETGEAR's user manual also specifies passthrough and explicitly rules out a built-in VPN client."
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 (MH7150-100PAS)",
+   "label": "Manufacturer US store price",
+   "value": "$499.99 USD",
+   "source": "https://www.netgear.com/mobile-wifi/hotspots/mh7150/",
+   "source_title": "Nighthawk 5G M7 Mobile WiFi 7 Hotspot with Global eSIM Connectivity — NETGEAR",
+   "read": "2026-12-13",
+   "note": "Unlocked M7 with Add to Cart shown."
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 (MH7150-100PAS)",
+   "label": "B&H price",
+   "value": "$499.99 USD",
+   "source": "https://www.bhphotovideo.com/c/product/1944581-REG/netgear_mh7150_100pas_nighthawk_m7_5g_mobile.html",
+   "source_title": "NETGEAR Nighthawk M7 5G Mobile Hotspot MH7150-100PAS — B&H",
+   "read": "2026-12-13",
+   "note": "Exact unlocked US SKU marked in stock."
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 Pro (MR7400, AT&T)",
+   "label": "Physical SIM and documented VPN mode",
+   "value": "1 × nano-SIM slot and VPN passthrough",
+   "source": "https://www.downloads.netgear.com/files/GDC/MR7400/MR7400_7450_UM_EN.pdf",
+   "source_title": "Nighthawk M7 Pro, M7 Ultra User Manual — NETGEAR",
+   "read": "2026-12-13",
+   "note": "The MR7400 manual requires an activated physical SIM and documents the passthrough setting separately from the unlocked MH7150's features."
+  },
+  {
+   "product": "NETGEAR Nighthawk M7 Pro (MR7400, AT&T)",
+   "label": "AT&T full retail device price",
+   "value": "$449.99 USD",
+   "source": "https://www.att.com/buy/connected-devices-and-more/netgear-nighthawk-m7-pro.html?msockid=185ea135fa836a03111bb795fbd96b95",
+   "source_title": "Netgear Nighthawk M7 Pro — AT&T",
+   "read": "2026-12-13",
+   "note": "AT&T listed the full retail price separately from installment pricing and service."
+  },
+  {
+   "product": "TP-Link M8550 (US)",
+   "label": "Documented SIM hardware and WireGuard",
+   "value": "1 × nano-SIM slot and built-in WireGuard VPN",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/m8550/",
+   "source_title": "M8550 | 5G Mobile Wi-Fi — TP-Link US",
+   "read": "2026-12-13",
+   "note": "TP-Link's US specifications document a physical SIM for 5G/LTE. Alastair Jennings used the router's WireGuard client in TechRadar's M8550 review, read 2026-12-13 at https://www.techradar.com/computing/tp-link-m8550-5g-mobile-hotspot-review."
+  },
+  {
+   "product": "TP-Link M8550 (US)",
+   "label": "B&H price",
+   "value": "$399.99 USD",
+   "source": "https://www.bhphotovideo.com/c/product/1971957-REG/tp_link_m8550_5g_mobile_hotspot.html",
+   "source_title": "TP-Link M8550 5G Mobile Hotspot Router — B&H",
+   "read": "2026-12-13",
+   "note": "In stock. B&H showed $100 in holiday savings."
+  },
+  {
+   "product": "GL.iNet Puli (GL-XE300)",
+   "label": "Physical SIM, WireGuard client and US store price",
+   "value": "1 × nano-SIM slot. Up to 38 Mbps WireGuard. $118.90 USD for EC25-AF US or $125.99 USD for EG25-G Global.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-xe300",
+   "source_title": "Puli (GL-XE300) | 4G LTE Wireless Router — GL.iNet",
+   "read": "2026-12-13",
+   "note": "Both modem variants were available from the US warehouse in Shopify. Speed is GL.iNet's local-network client lab figure. This is the 4G Puli."
+  },
+  {
+   "product": "GL.iNet Puli (GL-XE300)",
+   "label": "Removable eSIM firmware condition",
+   "value": "EC25-AF and EG25-G require GL.iNet's eSIM-capable firmware plus a physical eSIM card",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/how_to_use_esim_physical_card_with_glinet_routers/",
+   "source_title": "Use eSIM Physical Card with GL.iNet routers — GL.iNet Router Docs 4",
+   "read": "2026-12-13",
+   "note": "GL.iNet directs owners of these modem variants to its support team for firmware instructions. The card takes the router's sole SIM slot."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "Physical SIM, WireGuard client and buyable US variant",
+   "value": "1 × nano-SIM slot. Up to 40 Mbps WireGuard. $169.99 USD for EM060K-G Global.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e750",
+   "source_title": "Mudi V2 (GL-E750V2) | Portable 4G LTE Router — GL.iNet",
+   "read": "2026-12-13",
+   "note": "The EM060K-G US warehouse variant was available. Shopify showed the $139.99 EM05-G variant as unavailable. Speed is GL.iNet's local-network client lab figure."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "Physical SIM, WireGuard client and US store price",
+   "value": "2 × nano-SIM slots sharing 1 LTE modem. Up to 190 Mbps WireGuard. $175.99 USD.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000",
+   "source_title": "Spitz Plus (GL-X2000) | 4G LTE Wi-Fi 6 Router — GL.iNet",
+   "read": "2026-12-13",
+   "note": "Available US warehouse EG120K-NA variant with US plug. VPN figure is GL.iNet's client-mode lab result over local Ethernet."
+  },
+  {
+   "product": "GL.iNet Spitz AX (GL-X3000)",
+   "label": "Retail SIM paths, WireGuard client and US store price",
+   "value": "2 × nano-SIM slots sharing 1 modem. Removable eSIM with compatible firmware. Up to 300 Mbps WireGuard. $379.99 USD.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x3000",
+   "source_title": "Spitz AX (GL-X3000) | Wi-Fi 6 Dual-SIM 4G/5G Cellular Gateway — GL.iNet",
+   "read": "2026-12-13",
+   "note": "Available US warehouse plug-bundle variant. The maker reserves the integrated eSIM chip for bulk orders. VPN figure is the maker's client-mode local Ethernet result."
+  },
+  {
+   "product": "GL.iNet Puli AX (GL-XE3000)",
+   "label": "Retail SIM paths, WireGuard client and US store price",
+   "value": "2 × nano-SIM slots sharing 1 modem. Removable eSIM with compatible firmware. Up to 300 Mbps WireGuard. $409.99 USD.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-xe3000",
+   "source_title": "Puli AX (GL-XE3000) | Wi-Fi 6 5G Cellular Router with Battery — GL.iNet",
+   "read": "2026-12-13",
+   "note": "Available US warehouse plug-bundle variant. The maker reserves the integrated eSIM chip for bulk orders. VPN figure is the maker's client-mode local Ethernet result."
+  },
+  {
+   "product": "general",
+   "label": "What a removable eSIM uses",
+   "value": "1 physical nano-SIM slot per removable eSIM card, with 1 active profile per card at a time",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/how_to_use_esim_physical_card_with_glinet_routers/",
+   "source_title": "Use eSIM Physical Card with GL.iNet routers — GL.iNet Router Docs 4",
+   "read": "2026-12-13",
+   "note": "GL.iNet lists Mudi V2, Spitz Plus, Spitz AX and Puli AX as compatible. The separate Mudi V2 vSIM edition lacks physical eSIM card support."
+  },
+  {
+   "product": "general",
+   "label": "US price of the removable eSIM card",
+   "value": "$19.90 USD",
+   "source": "https://www.gl-inet.com/en-us/products/simpoyo-esim-physical-card",
+   "source_title": "SIMPoYo eSIM Physical Card | Data Only — GL.iNet",
+   "read": "2026-12-13",
+   "note": "Available US warehouse variant. Adding the card to the verified router prices puts Mudi V2 at $189.89, Spitz Plus at $195.89, Spitz AX at $399.89 and Puli AX at $429.89 before any separate data plan or tax."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet minimum security firmware",
+   "value": "Mudi 7 4.10.4, Spitz AX and Puli AX 4.8.5, Spitz Plus 4.7.15, Mudi V2 and Puli 4.3.31",
+   "source": "https://forum.gl-inet.com/t/security-notice-goodcloud-remote-management-incident/73056",
+   "source_title": "Security Notice: GoodCloud Remote Management Incident — GL.iNet",
+   "read": "2026-12-13",
+   "note": "These are the minimum security versions in the maker's notice. Removable eSIM support has its own firmware requirements."
+  },
+  {
+   "product": "general",
+   "label": "Common look-alike excluded from the comparison",
+   "value": "TP-Link Roam 7 (TL-WR3602BE) requires an external USB modem or a tethered phone for cellular internet",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/",
+   "source_title": "Wi-Fi 7 Travel Router | Roam 7 BE3600 | TL-WR3602BE — TP-Link US",
+   "read": "2026-12-13",
+   "note": "TP-Link answers the SIM-slot question directly in its US product FAQ."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800 NA)",
+   "label": "Dated US 15% promotion",
+   "value": "November 19–30, 2026",
+   "source": "https://www.gl-inet.com/en-us/pages/gl-e5800_crosstalksolutions_261118",
+   "source_title": "Mudi 7 (GL-E5800) | Crosstalk Solutions promotion — GL.iNet",
+   "read": "2026-12-13",
+   "note": "These were the displayed dates for the US GL.iNet store offer. The current US holiday page listed the regular price."
+  }
+ ],
+ "unsourced": [
+  "Mudi 7 cart subtotal or any live coupon. The browser could not open the storefront cart permalink at https://www.gl-inet.com/en-us/cart/46828181782711:1?storefront=true on 2026-12-13. The identified 15% promotion had already ended.",
+  "Amazon US prices and exact new-listing verification for the M7, M7 Pro and M8550. The direct check of https://www.amazon.com/dp/B0DNLV5X2T was blocked, and the Amazon helper produced no usable results for the exact M7 and M8550 searches on 2026-12-13.",
+  "A stock automatic SIM-to-eSIM switch on the MH7150. Checked NETGEAR's US listing and full user manual and Dong Ngo's review. The documented switch is user-selected in the app.",
+  "Shipping firmware that enables eSIM on the AT&T MR7400. Checked NETGEAR's current travel guide, NETGEAR's MR7400 user manual and AT&T's MR7400 specifications. They document the physical nano-SIM.",
+  "Maximum M8550 WireGuard client throughput. Checked TP-Link's US product page, its US datasheet and installation guide, and Alastair Jennings's TechRadar review. The available throughput figures describe other tests.",
+  "B&H's M8550 holiday offer end date. The opened product page showed an offer countdown label without a readable date."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

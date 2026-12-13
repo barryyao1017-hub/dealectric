@@ -1,5 +1,118 @@
 {
- "status": "error",
- "reason": "worker: Codex job failed (an error or a timeout, not a Codex limit reply) and Claude is held for the master. {\"type\": \"error\", \"message\": \"Reconnecting... 2/5 (workspace routing discovery failed)\"} | {\"type\": \"error\", \"message\": \"Reconnecting... 3/5 (workspace routing discovery failed)\"} | {\"type\": \"error\", \"message\": \"Reconnecting... 4/5 (workspace routing discovery failed)\"} | {\"type\": \"error\", ",
- "model": "claude-opus-5-5"
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Arzopa E1 requires its USB Display driver and macOS Screen Recording permission to use both panels as independently extended displays.",
+ "standout": 3,
+ "standout_why": "The saved answer gives a general Mac MST warning. The JSAUX listing documents DisplayLink for its FlipGo Pro, the cited ASUS MB14FCD page describes its own USB-C Extend mode, and WIRED and Tom’s Hardware describe the ASUS OLED’s display modes. None identifies the E1’s driver or permission requirement. An additional comparison covers the E1 but leaves its Mac display transport unspecified. The Best Buy result opened to a country selector. Read 2026-12-13. [JSAUX](https://jsaux.com/products/flipgo-portable-dual-monitor?variant=44711962738908) [ASUS MB14FCD](https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-duo-mb14fcd/) [WIRED](https://www.wired.com/story/best-portable-monitors/) [Tom’s Hardware buying guide](https://www.tomshardware.com/best-picks/best-portable-monitors) [Tom’s Hardware ASUS OLED review](https://www.tomshardware.com/monitors/portable-monitors/asus-zenscreen-duo-oled-mq149cd-review) [Portable Monitor Gear HQ](https://portablemonitorgearhq.com/blog/best-dual-portable-monitor-setups-for-laptops-2026) [Best Buy](https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=dual+screen+portable+computer+monitors)",
+ "decides": "Rule out the E1 for two extended panels on a Mac that blocks driver installation or Screen Recording permission. If that Mac can drive two external displays natively and the shopper can use two video cables plus power, UPERFECT documents a driver-free path for the BE156MF. For one-cable use on a compatible Windows laptop, the ASUS MQ149CD and ViewSonic VG1457 both offer dual-panel Extend. On a Mac, their one-cable Extend modes activate only the lower panel.",
+ "candidates": [
+  "Arzopa E1 15.6-inch",
+  "UPERFECT BE156MF Delta 15.6-inch",
+  "ASUS ZenScreen Duo OLED MQ149CD",
+  "ASUS ZenScreen Duo MB14FCD",
+  "ViewSonic VG1457",
+  "JSAUX FlipGo 16-inch Pro",
+  "JSAUX FlipGo 16-inch Touch"
+ ],
+ "findings": [
+  {
+   "product": "Arzopa E1 15.6-inch",
+   "label": "Driver for dual-screen operation",
+   "value": "USB Display desktop driver",
+   "source": "https://www.arzopa.com/pages/support-center",
+   "source_title": "Support Center – Arzopa",
+   "read": "2026-12-13",
+   "note": "Arzopa names USB Display and lists the E1 and E1S as supported products under the Mac desktop download."
+  },
+  {
+   "product": "Arzopa E1 15.6-inch",
+   "label": "Mac Extend requirements",
+   "value": "2 independently extended panels via USB Display with macOS Screen Recording permission",
+   "source": "https://manuals.plus/m/63b7d84fe8cf69ef0f3bfe812e8a94672a14b2cdfd110a2dff6c4b20c17ff158",
+   "source_title": "ARZOPA E1 15.6 Dual Screen Portable Monitor User Manual",
+   "read": "2026-12-13",
+   "note": "The manual says macOS lacks MST for this setup and shows the RacerUSB installer and the UsbDisplay privacy setting. For HDMI input, it calls for an additional USB-C–to–USB-A or USB-C–to–USB-C connection to the host to use Extend. Arzopa’s direct PDF did not open, so the setup details come from this mirrored copy."
+  },
+  {
+   "product": "Arzopa E1 15.6-inch",
+   "label": "US product page driver requirement",
+   "value": "2 × 15.6-inch panels; driver installation required per Arzopa",
+   "source": "https://www.arzopa.com/products/arzopa-e1-foldable-dual-screen-portable-monitor",
+   "source_title": "Arzopa E1 15.6-inch Portable Dual-Screen Monitor",
+   "read": "2026-12-13",
+   "note": "The FAQ links drivers for Windows, Android and Mac and says some setups require extra cables or power."
+  },
+  {
+   "product": "UPERFECT BE156MF Delta 15.6-inch",
+   "label": "Driver-free Mac ABC wiring",
+   "value": "2 video cables plus 1 power cable",
+   "source": "https://uperfect.com/products/folding-monitor",
+   "source_title": "BE156MF | Folding Business Monitor Dual Portable Display Bult-in Stand",
+   "read": "2026-12-13",
+   "note": "UPERFECT lists the BE156MF as driver-free and says to connect power first, then USB-C video to the upper screen and HDMI video to the lower screen for Mac ABC mode. The Mac needs to be able to supply both video feeds."
+  },
+  {
+   "product": "ASUS ZenScreen Duo OLED MQ149CD",
+   "label": "External displays in one-cable Extend mode",
+   "value": "2 independent panels on compatible Windows hardware via USB-C2; 1 active lower panel on macOS",
+   "source": "https://www.asus.com/us/support/faq/1054657/",
+   "source_title": "[OLED Monitor] ZenScreen DUO OLED Multiple Display Settings and Connection Methods Introduction",
+   "read": "2026-12-13",
+   "note": "ASUS limits Extend to USB-C2. Split mode can use USB-C2 or HDMI and combines both physical panels into one logical display."
+  },
+  {
+   "product": "ASUS ZenScreen Duo MB14FCD",
+   "label": "Extend input and documented Mac limit",
+   "value": "1 USB-C2 video connection; 1 external display in Extend on the AMD-graphics MacBook configuration ASUS specifies",
+   "source": "https://www.asus.com/us/displays-desktops/monitors/zenscreen/zenscreen-duo-mb14fcd/",
+   "source_title": "ASUS ZenScreen Duo MB14FCD",
+   "read": "2026-12-13",
+   "note": "ASUS directs users to USB-C2 for Extend and describes Split as a single continuous workspace across both panels."
+  },
+  {
+   "product": "ViewSonic VG1457",
+   "label": "MST Extend behavior on macOS",
+   "value": "1 active lower panel from a single USB-C video connection in macOS Extend mode",
+   "source": "https://www.viewsonic.com/us/vg1457.html",
+   "source_title": "ViewSonic 14-inch WUXGA Dual Screen Portable Monitor with USB-C and Protective Case | VG1457",
+   "read": "2026-12-13",
+   "note": "ViewSonic attributes the lower-panel-only behavior to MST limitations. Its Full-Screen mode combines the panels into a single viewing area."
+  },
+  {
+   "product": "JSAUX FlipGo 16-inch Pro",
+   "label": "Mac connection for independent panels",
+   "value": "2 independent displays over 1 USB-C cable using DisplayLink through port C2",
+   "source": "https://jsaux.com/products/flipgo-portable-dual-monitor?variant=44711962738908",
+   "source_title": "FlipGo Portable Dual Monitor for Laptop Productivity & Multitasking",
+   "read": "2026-12-13",
+   "note": "JSAUX specifies DisplayLink for the 16-inch Pro. With the Pro’s native DisplayPort UltraView mode, the two physical panels appear to the computer as one display."
+  },
+  {
+   "product": "JSAUX FlipGo 16-inch Touch",
+   "label": "One-cable independent-display transport",
+   "value": "2 independent displays over 1 USB-C cable on a DisplayPort MST host",
+   "source": "https://jsaux.com/products/flipgo-portable-dual-monitor?variant=44711962738908",
+   "source_title": "FlipGo Portable Dual Monitor for Laptop Productivity & Multitasking",
+   "read": "2026-12-13",
+   "note": "JSAUX lists MST across the FlipGo range and assigns DisplayLink to the Pro. This distinction matters because Tom’s Hardware reviewed the Touch configuration."
+  },
+  {
+   "product": "general",
+   "label": "What DisplayPort MST carries",
+   "value": "Multiple independent display streams over 1 compatible DisplayPort output",
+   "source": "https://www.displayport.org/cables/driving-multiple-displays-from-a-single-displayport-output/",
+   "source_title": "Driving Multiple Displays from a Single DisplayPort Output",
+   "read": "2026-12-13",
+   "note": "VESA describes independent video streams from one output. A mode that spans a single stream across two panels still presents one logical display to the host."
+  }
+ ],
+ "unsourced": [
+  "Which current macOS releases and Apple silicon models support the E1’s present USB Display download. I checked Arzopa’s US product page and support center, the mirrored E1 manual and published comparisons on 2026-12-13. The sources did not provide a model-by-release compatibility table or a named test covering that range."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
 }
