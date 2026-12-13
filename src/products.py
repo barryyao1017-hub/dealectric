@@ -12608,6 +12608,22 @@ PRODUCTS = [
  "fit": 'Daytime desk work near a sunny window with access to an outlet.',
  "caveats": ['Use the included adapter on the second USB-C port for higher brightness.', 'Select the Flat Stand variant for the BE16CU covered here.']},
 
+{"slug": 'soundcore-space-a40',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore Space A40 Adaptive Noise Cancelling Earbuds, Black',
+ "model": 'A3936011, Black, variant 41956103487678',
+ "url": 'https://www.soundcore.com/products/space-a40-a3936011?variant=41956103487678',
+ "price": 99.99,
+ "verified": '2026-12-13',
+ "specs": [('Noise reduction with ANC on (SoundGuys)', 'Approximately 85%, converted from an 8.5/10 lab score'), ('Playback per charge with ANC on (SoundGuys)', '7 h 55 min'), ('Rated playback per charge with ANC on (Soundcore)', 'Up to 8 h with LDAC off and 5 h with LDAC on'), ('Weight (Soundcore)', '4.9 g per earbud'), ('Charging case (Soundcore)', 'USB-C or wireless charging')],
+ "warranty": '18 months for quality-related defects under the Soundcore U.S. policy, read 2026-12-13 at https://www.soundcore.com/policies/refund-policy.',
+ "returns": 'Standard 30-day return window for eligible undamaged orders bought directly from Soundcore. Policy read 2026-12-13 at https://www.soundcore.com/policies/refund-policy.',
+ "summary": 'Compact sealed wireless earbuds with adaptive ANC. SoundGuys measured 7 h 55 min of playback with ANC enabled.',
+ "fit": 'A stemless option for commutes when you want strong noise reduction and a compact fit.',
+ "caveats": ['Soundcore rates playback at 5 h per charge with both ANC and LDAC enabled.', 'Enabling LDAC disables two-device multipoint.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
