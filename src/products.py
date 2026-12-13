@@ -12158,6 +12158,38 @@ PRODUCTS = [
  "fit": 'Beginners who want to spend less on a printer for single-color parts.',
  "caveats": ['The standalone printer comes with a single-spool feed.']},
 
+{"slug": 'bambu-lab-a1-combo',
+ "brand": 'Bambu Lab',
+ "program": 'awin:bambulab',
+ "category": '3d-printer',
+ "name": 'Bambu Lab A1 Combo 3D Printer with AMS lite',
+ "model": 'A1 Combo',
+ "url": 'https://us.store.bambulab.com/products/a1?skr=yes',
+ "price": 359,
+ "verified": '2026-12-12',
+ "specs": [('US store variant', 'A1 Combo with AMS lite'), ('Automatic colors', '4 with included AMS lite'), ('Build volume', '256 × 256 × 256 mm (16.8 L)'), ('Calibration', 'Automatic'), ('Frame', 'Open')],
+ "warranty": '2 years through the official store',
+ "returns": '30 days through the official store',
+ "summary": 'Full-size open-frame filament printer with automatic calibration and the AMS lite four-spool feeder included.',
+ "fit": 'A first multicolor printer for shoppers who want automatic setup and a full-size build plate.',
+ "caveats": ['The included AMS lite uses exposed spools.', 'Nick Nicholls measured 230 g of filament waste on his Avatar Ikran dragon.']},
+
+{"slug": 'bambu-lab-a1-mini-combo',
+ "brand": 'Bambu Lab',
+ "program": 'awin:bambulab',
+ "category": '3d-printer',
+ "name": 'Bambu Lab A1 mini Combo 3D Printer with AMS lite',
+ "model": 'A1 mini Combo',
+ "url": 'https://us.store.bambulab.com/products/a1-mini?skr=yes',
+ "price": 299,
+ "verified": '2026-12-12',
+ "specs": [('US store variant', 'A1 mini Combo with AMS lite'), ('Automatic colors', '4 with included AMS lite'), ('Build volume', '180 × 180 × 180 mm (5.8 L)'), ('Calibration', 'Automatic'), ('Frame', 'Open')],
+ "warranty": '2 years through the official store',
+ "returns": '30 days through the official store',
+ "summary": 'Compact open-frame filament printer with automatic calibration and the AMS lite four-spool feeder included.',
+ "fit": 'Small figures, toys and nameplates that fit a 180 mm build plate.',
+ "caveats": ['Bambu Lab listed the Combo on backorder with estimated dispatch around January 8, 2027, when read on December 12, 2026.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

@@ -8,367 +8,440 @@
    "categories": [
     "3d-printer"
    ],
-   "built": "2026-12-11",
-   "summary": "Shoppers pick 3D printers by budget first and by what they want to print second: \"best 3d printer under\" completes with 500, 1000, 300, 400, 200 and 600, and ChatGPT asked about budget and use in all six chats. Next come multicolor (and how much filament it wastes), number of print heads, build size and a heated chamber; PCMag now names the QIDI Q2 its Best Budget Filament printer and the Snapmaker U1 its Best Mainstream Multicolor printer. Since 12-08, Creality has cut the K2 Pro (no CFS) to $549 and pushed K3 orders to mid-January, its kids' mBox has launched at $329, the A1 mini and X2D Combo have gone on backorder, the Neptune 4 Max has risen to $394, and partner Sovol's 500 mm SV08 Max at $999 has turned up with no record.",
+   "built": "2026-12-13",
+   "summary": "Buyers start with budget and what they want to print, then choose how much setup, build space, and multicolor capability they need. Denise Bertacchi and Anj Bryant’s guide shows why those choices produce different winners, from a beginner printer to a cosplay machine or a resin printer for miniatures (https://www.tomshardware.com/best-picks/best-3d-printers). The December 13 check found a $449 Creality K2 Combo and a $359 Elegoo Neptune 4 Max, while the 500 mm Sovol SV08 Max still costs $1,049 for the US variant (https://store.creality.com/products/creality-k2-combo-3d-printer, https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer, https://www.sovol3d.com/products/sovol-sv08-max-3d-printer).",
    "axes": [
     {
      "id": "price",
-     "label": "Budget (price tier)",
+     "label": "How much the printer and required accessories cost",
      "kind": "price",
      "unit": "$",
      "rank": 1,
-     "why": "Google completes 'best 3d printer under' with 500, 1000, 300, 400, 200 and 600, in that order. ChatGPT asked for a budget in 6 of 6 chats. 3DPrinting.com splits its guide into budget (top picks under $350, full bracket up to a $399 ceiling) and mid-range ($350-$1,300).",
+     "why": "Budget came up in all six chats in the brief. The US Google autocomplete check led with under $500, $1,000, $300, $400, $200, and $600 in that order. Bertacchi and Bryant also distinguish budget, beginner, and practical upgrade picks.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+under",
-      "https://3dprinting.com/3dprinters/best-3d-printers/"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20",
+      "https://www.tomshardware.com/best-picks/best-3d-printers"
      ],
      "breakpoints": [
       {
        "value": "200",
-       "why": "'under 200' is the #5 completion. Bambu A1 mini is $199 (typical $219) but backordered, ETD Jan 8, 2027. Creality Ender-3 V3 SE is $169 and ships Dec 11-13 (both read 2026-12-11).",
+       "why": "Automatic leveling fits at $169 on the Ender-3 V3 SE, and a compact first printer at $199 on the A1 mini.",
        "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
       },
       {
        "value": "300",
-       "why": "'under 300' is the #3 completion. The full-size Bambu A1 ($259, Buy Now) and native 4-colour printers (Anycubic Kobra X $299, Kobra 4 Combo $299) fit under it.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes"
+       "why": "A beginner can get a full-size $259 A1 or four included spool positions on the $269 SPARKX i7 Nano Combo.",
+       "source": "https://store.creality.com/products/sparkx-i7-3d-printer"
       },
       {
        "value": "400",
-       "why": "'under 400' is the #4 completion and 3DPrinting.com's budget ceiling ('from $169 to the $399 ceiling'). Four-colour combos sit just under it: A1 Combo $359, Elegoo Centauri Carbon 2 Combo $399 ($369 on Amazon).",
+       "why": "This is 3DPrinting.com's budget-guide ceiling and buys four-color packages such as the $359 A1 Combo.",
        "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "500",
-       "why": "The #1 completion. Enclosed CoreXY starts here (Bambu P2S $449, QIDI Q2 $449), and so does the 4-toolhead class (Flashforge Creator 5, $499 on Amazon).",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p2s?skr=yes"
+       "why": "Enclosed CoreXY with active heat is available for $449 on the Q2, and four independent heads enter at $499 on the Creator 5.",
+       "source": "https://www.flashforge.com/products/flashforge-creator-5"
       },
       {
        "value": "600",
-       "why": "The #8 completion. Dual nozzles with a 65 °C active chamber arrive at $599 (Bambu X2D), and Creality's K2 Pro brings 60 °C over 300 mm³ at $549.",
+       "why": "The $599 X2D adds a second nozzle and a 65 °C heater. The same budget also buys several 420 mm open-frame machines for props.",
        "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
       },
       {
        "value": "1000",
-       "why": "The #2 completion. The consumer tool-changers U1 ($699), Creator 5 Pro ($649) and K3 ($849) are under it, and so is the 500 mm Sovol SV08 Max ($999). Bambu P3C starts at $1,149.",
+       "why": "This budget buys four independent heads with active chamber heating on the $649 Creator 5 Pro. Bambu's five-tool P3C starts above it at $1,149.",
        "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes"
       }
      ]
     },
     {
      "id": "use",
-     "label": "What you want to print (toys and figures, functional parts, cosplay, miniatures, kids)",
+     "label": "What you want to print",
      "kind": "fit",
      "unit": "",
      "rank": 2,
-     "why": "ChatGPT asked 'What do you want to print?' in 6 of 6 chats. 'for beginners', 'for kids', 'for 10 year old' and 'for miniatures' are top completions. PCMag (Lydick) says filament suits larger functional parts and resin suits fine detail.",
+     "why": "All six chats in the brief asked about intended prints. Bertacchi and Bryant give separate recommendations for first prints, cosplay, multicolor models, and high-detail resin work. Broad US autocomplete puts kids and beginners first.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for",
-      "https://r.jina.ai/https://www.pcmag.com/picks/the-best-3d-printers"
+      "https://www.tomshardware.com/best-picks/best-3d-printers",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20",
+      "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
      ],
      "breakpoints": [
       {
-       "value": "engineering materials (ABS/ASA/nylon/PC)",
-       "why": "PCMag: an enclosure matters once you move to ASA, nylon, polycarbonate or PA6 composites. 3DPrinting.com: 'budget for 55°C+ chamber heating'.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+       "value": "Kids and first projects",
+       "why": "The beginner guide ranks ease of setup and use. The mBox adds a door-open pause option and an unheated plate for its stated 6–16 age range.",
+       "source": "https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html"
       },
       {
-       "value": "miniatures",
-       "why": "ChatGPT sends 'highly detailed miniatures' to resin. 3DPrinting.com: resin gives 'sub-20 micron XY resolution against roughly 200 microns for the best FDM machines'.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+       "value": "Functional parts in ABS, ASA, or nylon",
+       "why": "Large parts in materials prone to warping make enclosure and chamber control buying criteria.",
+       "source": "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
       },
       {
-       "value": "kids",
-       "why": "'best 3d printer for kids' is the #2 completion. Creality launched the mBox for ages 6-16 at $329 (3DPrinting.com, 2026-12-10).",
-       "source": "https://3dprinting.com/news/creality-christmas-gift-guide-2026/"
+       "value": "One-piece helmets and props",
+       "why": "The large-format guide identifies roughly 300–350 mm for one-piece props and helmets, and 400–500 mm for larger armor pieces.",
+       "source": "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
+      },
+      {
+       "value": "Fine tabletop miniatures",
+       "why": "The resin guide gives small, fine-detail printers their own recommendations and considers the wash-and-cure workflow.",
+       "source": "https://3dprinting.com/3dprinters/best-resin-3d-printers/"
       }
      ]
     },
     {
      "id": "multicolor",
-     "label": "Multicolor printing, and how much filament it wastes",
+     "label": "Included colors and filament wasted during changes",
      "kind": "feature",
      "unit": "",
      "rank": 3,
-     "why": "ChatGPT asked about multicolor in 4 of 6 chats. Completions include 'best multicolor 3d printer under $500' and 'with minimal waste'. 3DPrinting.com: 'Plan for 30-100g of purge waste per print on single-nozzle systems'; with a tool-changer it 'drops to near-zero'.",
+     "why": "Four chats asked about color. Denise Bertacchi measured both time and waste on the same four-color print, showing a meaningful difference even between two single-nozzle systems.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+multicolor+3d+printer",
-      "https://3dprinting.com/3dprinters/best-3d-printers/"
+      "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review",
+      "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html",
+      "https://www.tomshardware.com/3d-printing/flashforge-creator-5-review"
      ],
      "breakpoints": [
       {
-       "value": "4 colours from one nozzle (4-spool box)",
-       "why": "A1 Combo, CC2 Combo, Kobra X, SPARKX i7 Color Combo. 3DPrinting.com: 30-100 g purge per print.",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+       "value": "4 colors through one nozzle",
+       "why": "Bertacchi measured 192 g total purge and tower on the Kobra X and 263 g on the A1 for the same 31.74 g castle at default settings.",
+       "source": "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review"
       },
       {
-       "value": "2 nozzles",
-       "why": "Notebookcheck measured 70 g of waste on one X2D nozzle against 20 g on two, for a 12 g multicolour Benchy.",
+       "value": "2 materials on separate nozzles",
+       "why": "Silvio Werner measured about 20 g of waste with both X2D nozzles and about 70 g with one, on the same 12 g multicolor Benchy.",
        "source": "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
       },
       {
-       "value": "one toolhead per colour",
-       "why": "CNC Kitchen (Stefan Hermann, 2026-11-24): each P3C tool change primes 'about 15 mm or 50 mg', so 1,000 changes come to about 50 g.",
-       "source": "https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
+       "value": "Dedicated tools",
+       "why": "Stefan Hermann measured roughly 50 mg of tower priming per P3C tool change. Dedicated tools reduce material flushing, and priming still contributes to total waste.",
+       "source": "https://r.jina.ai/https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
       }
      ]
     },
     {
      "id": "toolheads",
-     "label": "Number of print heads / nozzles",
+     "label": "How many independent heads or swappable nozzles it has",
      "kind": "number",
-     "unit": "heads",
+     "unit": "heads or nozzles",
      "rank": 4,
-     "why": "Completions: 'best 3d printer with multiple heads', 'with tool changer', 'with multiple nozzles'. ChatGPT split picks by dual nozzles (X2D) against four independent toolheads (U1).",
+     "why": "A December 12 shopper explicitly compared one, two, and four-nozzle options around $1,000. Tom's Hardware has separate picks for budget tool changing and general-purpose dual-nozzle printing.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+with"
+      "https://www.reddit.com/r/3dprinter/comments/1yit7zq/help_me_choose/",
+      "https://www.tomshardware.com/best-picks/best-3d-printers"
      ],
      "breakpoints": [
       {
        "value": "2",
-       "why": "Bambu X2D $599. The AMS Combo is $799, backordered with ETD Dec 31, 2026 (read 2026-12-11).",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
+       "why": "The X2D can dedicate a nozzle to a second material, with a distinct dual-nozzle build envelope.",
+       "source": "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf"
       },
       {
        "value": "4",
-       "why": "Flashforge Creator 5 $499 and Creator 5 Pro $649 (Amazon), Snapmaker U1 $699 (5 s swaps), Creality K3 $849 (ships mid-January for orders after Dec 10).",
-       "source": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer"
+       "why": "The Creator 5 has four complete independent toolheads at $499. The K3 uses four swappable nozzles, and Creality quotes separate timings for nozzle and material changes.",
+       "source": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer"
       },
       {
-       "value": "5-7",
-       "why": "Bambu P3C: 5 PrintTools at $1,149, 7 at $1,299, ships in 1-3 business days. CNC Kitchen timed 6-7 s per change.",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes"
+       "value": "5 included, 7 supported",
+       "why": "The P3C ships with five PrintTools and has two further tool positions. Its seven-spool AMS 3P and seven tool positions are separate specifications.",
+       "source": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/"
       }
      ]
     },
     {
      "id": "build",
-     "label": "Build volume (how big a part fits)",
+     "label": "How large a single part fits",
      "kind": "number",
      "unit": "mm",
      "rank": 5,
-     "why": "ChatGPT asked how much print size matters and gave 180 mm (A1 mini) against 350 mm (K2 Plus, cosplay). 'with large build volume' is a completion. 3DPrinting.com: 'Most everyday prints fit in a 220 × 220 × 220 mm build volume', and 300 or 350 mm when you 'regularly hit the edges'.",
+     "why": "The chats used size to distinguish desk projects from large parts. The large-format guide distinguishes bed width, printable height, and space needed by a moving bed. The X2D manual illustrates why the printing mode matters.",
      "sources": [
-      "https://3dprinting.com/3dprinters/best-3d-printers/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+with"
+      "https://3dprinting.com/3dprinters/best-large-format-3d-printers/",
+      "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf"
      ],
      "breakpoints": [
       {
        "value": "180",
-       "why": "A1 mini, 180 × 180 × 180 mm: the small class ChatGPT tied to figurines, fidgets and keychains.",
+       "why": "The A1 mini's 180 mm cube is the compact class used for small toys and desk projects in the supplied chats.",
        "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
       },
       {
-       "value": "256",
-       "why": "3DPrinting.com: a 256 mm plate handles 'the vast majority of hobby and prosumer use cases' (A1, P2S, X2D, P3C).",
-       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+       "value": "220–225",
+       "why": "Budget machines can take a larger footprint without reaching the full-size 256 mm class. The Ender-3 V3 SE is 220 × 220 mm and the Neptune 3 Pro is 225 × 225 mm.",
+       "source": "https://us.elegoo.com/products/elegoo-neptune-3-pro-fdm-3d-printer-225x225x280mm"
       },
       {
-       "value": "350",
-       "why": "ChatGPT's cosplay and large-parts pick (K2 Plus Combo) is 350 × 350 × 350 mm.",
-       "source": "https://r.jina.ai/https://store.creality.com/products/creality-k2-plus-3d-printer"
+       "value": "256",
+       "why": "A common full-size desktop bed. The A1 and P2S offer a 256 mm cube, while the X2D's two-nozzle workspace is 235.5 × 256 × 256 mm.",
+       "source": "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf"
+      },
+      {
+       "value": "300–350",
+       "why": "The large-format guide identifies this as a practical class for one-piece props, helmets, and larger functional parts. Fit depends on the mesh and its orientation.",
+       "source": "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
       },
       {
        "value": "420",
-       "why": "The 420 mm bed class under $600: Ender-3 V3 Mega 420³ ($469 after cart discount), Kobra 3 Max V2 420 × 420 × 500 ($459), Neptune 4 Max 420 × 420 × 480 ($394).",
-       "source": "https://r.jina.ai/https://store.anycubic.com/products/kobra-3-max-v2-3d-printer.js"
+       "why": "Three sub-$600 open-frame options share a 420 mm square bed but offer 420, 480, or 500 mm of Z travel.",
+       "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer"
       },
       {
        "value": "500",
-       "why": "Sovol SV08 Max: 500 × 500 × 500 mm (500 × 500 × 450 with the enclosure kit) for $999, the largest cube found under $1,000.",
-       "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer"
+       "why": "A 500 mm cube increases bed area as well as height. Comgrow's US T500 variant is $799 and Sovol's US SV08 Max is $1,049 with the open frame.",
+       "source": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500?variant=40780438241323"
       }
      ]
     },
     {
      "id": "chamber",
-     "label": "Enclosure and actively heated chamber",
+     "label": "Whether the enclosure actively heats and how hot it gets",
      "kind": "number",
      "unit": "°C",
      "rank": 6,
-     "why": "'best 3d printer with heated chamber' and 'with enclosure' are completions. ChatGPT split by enclosed yes/no. 3DPrinting.com: 'budget for 55°C+ chamber heating' for engineering materials.",
+     "why": "The large-format guide distinguishes props in PLA or PETG from warp-prone engineering parts. Alistair Jennings tested the actively heated X2D, and the Q2 spec sheet gives a distinct chamber rating and heater power.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+with",
-      "https://3dprinting.com/3dprinters/best-3d-printers/"
+      "https://3dprinting.com/3dprinters/best-3d-printers/",
+      "https://www.techradar.com/pro/bambu-lab-x2d-3d-printer-review",
+      "https://us.qidi3d.com/products/qidi-q2"
      ],
      "breakpoints": [
       {
-       "value": "enclosed (passive)",
-       "why": "P2S, K1C and K1 Max have no active heater. CNC Kitchen measured the passive P3C chamber at 45-50 °C after an hour of ASA, below the 55 °C line.",
-       "source": "https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
+       "value": "Passive enclosure",
+       "why": "The P3C is enclosed with a 110 °C bed and uses passive chamber heat, as described by Bertacchi.",
+       "source": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review"
       },
       {
        "value": "55",
-       "why": "3DPrinting.com's stated floor for engineering materials.",
+       "why": "3DPrinting.com uses 55 °C and above as a shopping threshold for regular engineering-material work. The filament's specified conditions still govern.",
        "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
       },
       {
        "value": "60",
-       "why": "Creality K2 Pro (≤60 °C, $549 without CFS) and K2 Plus.",
-       "source": "https://r.jina.ai/https://store.creality.com/products/k2-pro-combo-3d-printer"
+       "why": "The $549 K2 Pro actively heats a 300 mm cube to a rated 60 °C.",
+       "source": "https://store.creality.com/products/k2-pro-combo-3d-printer"
       },
       {
        "value": "65",
-       "why": "Active 65 °C on the QIDI Q2 ($449) and Bambu X2D ($599).",
-       "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
+       "why": "The Q2, X2D, and Creator 5 Pro offer rated active heating at 65 °C at different prices and with different tool arrangements.",
+       "source": "https://www.flashforge.com/products/flashforge-creator-5-pro"
       },
       {
        "value": "70",
-       "why": "QIDI Q3D: 70 °C, but only a $30 reservation; the $599/$749 price variants still show available: false (read 2026-12-11).",
-       "source": "https://r.jina.ai/https://us.qidi3d.com/products/q3d.js?geo_hide_market=true"
+       "why": "QIDI rates the Q3D at 70 °C. The US offer is a $30 refundable reservation and a separate $499 balance for the $529 standard package.",
+       "source": "https://us.qidi3d.com/products/q3d"
       }
      ]
     },
     {
      "id": "tech",
-     "label": "Filament (FDM) or resin, and resin detail (XY µm)",
-     "kind": "number",
-     "unit": "µm",
+     "label": "Filament or resin",
+     "kind": "fit",
+     "unit": "",
      "rank": 7,
-     "why": "ChatGPT offered resin 'if primarily interested in highly detailed miniatures' in 4 of 6 chats. 'for miniatures' is a top-10 completion. PCMag says consumer resin printers typically use 12K or 16K panels.",
+     "why": "Four supplied chats implied this split. Bertacchi and Bryant direct tabletop gamers to resin and compare general-purpose and multicolor machines in filament.",
      "sources": [
-      "https://r.jina.ai/https://www.pcmag.com/picks/the-best-3d-printers",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
+      "https://www.tomshardware.com/best-picks/best-3d-printers",
+      "https://3dprinting.com/3dprinters/best-resin-3d-printers/"
      ],
      "breakpoints": [
       {
-       "value": "20",
-       "why": "3DPrinting.com's 'sub-20 micron' resin line. Mars 5 Ultra is 18 µm ($259 on Elegoo's page). Phrozen Sonic Mini 8K S is 22 µm, just above it.",
-       "source": "https://r.jina.ai/https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+       "value": "FDM",
+       "why": "General household parts, larger props, and filament multicolor pick from the FDM field.",
+       "source": "https://www.tomshardware.com/best-picks/best-3d-printers"
+      },
+      {
+       "value": "MSLA resin",
+       "why": "Detail-first miniatures favor fine XY pitch and bring a wash-and-cure step.",
+       "source": "https://3dprinting.com/3dprinters/best-resin-3d-printers/"
       }
      ]
     },
     {
      "id": "ease",
-     "label": "Beginner-friendly vs tinkering",
-     "kind": "feature",
+     "label": "First-print setup and upkeep",
+     "kind": "fit",
      "unit": "",
      "rank": 8,
-     "why": "ChatGPT asked about experience in 3 of 6 chats and 'how hands-on' in 1, rating ease on a 10-point scale. 'for beginners' is the #1 'for' completion. No measurable breakpoint was found.",
+     "why": "Three chats asked about prior printer ownership. Bertacchi's beginner guide uses assembly and calibration burden to distinguish first-printer picks.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+3d+printer+for"
+      "https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens",
+      "https://www.tomshardware.com/reviews/creality-ender-3-v3-se"
      ],
-     "breakpoints": []
+     "breakpoints": [
+      {
+       "value": "Automatic first-layer setup",
+       "why": "Automatic leveling and Z offset make the $169 Ender-3 V3 SE a credible entry point even on a strict budget.",
+       "source": "https://www.tomshardware.com/reviews/creality-ender-3-v3-se"
+      },
+      {
+       "value": "Minimal assembly and guided operation",
+       "why": "Bertacchi's beginner picks distinguish the full-size SPARKX i7 from the compact A1 mini using setup, intended user, and usable space.",
+       "source": "https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens"
+      }
+     ]
+    },
+    {
+     "id": "xy",
+     "label": "Resin screen pixel size across the print",
+     "kind": "number",
+     "unit": "µm",
+     "rank": 9,
+     "why": "It matters primarily after a buyer has chosen resin for fine detail. The resin guide compares pixel pitch alongside plate size and release systems.",
+     "sources": [
+      "https://3dprinting.com/3dprinters/best-resin-3d-printers/",
+      "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+     ],
+     "breakpoints": [
+      {
+       "value": "20",
+       "why": "Sub-20 µm is a useful detail-first shortlist within the $300 tier. The Mono 4 Ultra is rated 17 × 17 µm, the Mars 5 Ultra and HALOT-X1 Neo 18 µm, and the Sonic Mini 8K S 22 µm.",
+       "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+      }
+     ]
     }
    ],
-   "rules": "Researchers on this cluster should use maker-store prices read that day. Bambu's store needs r.jina.ai and ?skr=yes, and its stock state sits in the sticky bar (ETD/BACKORDER). Creality's product pages often hide prices, so read the collection page and confirm on the product page. Elegoo pages show sale prices below their .js prices. 'Heated chamber' means an active heater with a stated °C. Passive enclosures reach about 45-50 °C (CNC Kitchen, P3C), and 3DPrinting.com sets 55 °C as the floor for engineering materials. Anycubic's 65 °C on the Kobra S1 combo is filament drying, not the chamber. Build volume is litres from the maker's X × Y × Z. Cube size alone misranks the 420 mm class (the Kobra 3 Max V2 is 500 mm tall). Multicolor waste is grams per print and only measured figures count: Notebookcheck's 70 g vs 20 g (X2D) and CNC Kitchen's ~50 mg per tool change (P3C). Makers' 'near zero waste' and '5× less waste' are claims. Resin detail is XY µm, not the 'K' label. Amazon prices count only for the exact variant at no more than 15% above the maker's US price, and many /dp/ reads hit a checkpoint.",
+   "rules": "All cited URLs were read on 2026-12-13. Traffic, chat counts, record coverage, and historical link prices come from the supplied job brief. Researchers should begin with the object, material, usable dimensions, and total price of the required configuration. They should verify the US variant, stock or dispatch estimate, and price before ranking. Where a storefront advertises a promotion above higher variant data, they should record the displayed price and verify it before publication. They should count spools, independent heads, and swappable nozzles separately. A waste comparison should weigh flushed filament and the prime tower for the same model, colors, profiles, and number of changes. Chamber ratings describe manufacturer limits. Rankings for heat-up, noise, or speed require named tests with comparable starting conditions, distances, and settings. Resin comparisons should use XY pixel pitch and printable area, with wash and cure budgeted separately. The brief's stronger traffic for use-case pages supports use-specific questions. Finder traffic is weaker, so a new finder needs a feature that changes the purchase. Manufacturer specifications govern fit. Independent print tests govern performance claims.",
    "news": [
     {
-     "date": "2026-12-10",
-     "what": "3DPrinting.com: Creality K3 US orders placed after Dec 10 ship mid-January; K2 Pro $549 and K2 Pro Combo $749 until Dec 25; Ender-3 V3 SE $169 and SPARKX i7 Color Combo $319 until Dec 31.",
-     "source": "https://3dprinting.com/news/creality-christmas-gift-guide-2026/"
+     "date": "2026-12-13",
+     "what": "Creality's US K2 Combo page displayed $449, down from the $479 December 12 snapshot in the brief.",
+     "source": "https://store.creality.com/products/creality-k2-combo-3d-printer"
     },
     {
-     "date": "2026-12-10",
-     "what": "Creality mBox, an enclosed printer for ages 6-16, launched at $329. It was a TikTok Shop exclusive Nov 9-Dec 10, and the Creality US store page returns 404 (2026-12-11).",
-     "source": "https://3dprinting.com/news/creality-christmas-gift-guide-2026/"
+     "date": "2026-12-12",
+     "what": "3DPrinting.com's December 12 sale update lists the Neptune 4 Max at $359. Elegoo's US storefront displayed that price on December 13, with $394 still in the Type-C variant data.",
+     "source": "https://3dprinting.com/deals/"
     },
     {
-     "date": "2026-12-11",
-     "what": "Bambu A1 mini backordered, ETD Jan 8, 2027 ($199 / Combo $299).",
-     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
-    },
-    {
-     "date": "2026-12-11",
-     "what": "Bambu X2D AMS Combo backordered, ETD Dec 31, 2026 ($799). P2S and P2S Combo show Buy Now with no ETD.",
-     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
+     "date": "2026-12-12",
+     "what": "The same holiday update lists the Centauri Carbon 2 Combo at $375. The US storefront displayed $375 and January 15 dispatch on December 13.",
+     "source": "https://3dprinting.com/deals/"
     },
     {
      "date": "2026-12-11",
-     "what": "Elegoo Neptune 4 Max is $394, up from the $359 read on 2026-12-08.",
-     "source": "https://r.jina.ai/https://us.elegoo.com/search/suggest.json?q=neptune&resources[type]=product&resources[limit]=10"
-    },
-    {
-     "date": "2026-12-11",
-     "what": "Sovol SV08 Max (500 mm cube) is $999 on Sovol's store, under the $1,000 tier, and has no record with us.",
-     "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer"
+     "what": "Creality's December 11 US announcement details the mBox's $329 package, configurable door-open pause, and unheated bed. The announcement dates US availability to December 10.",
+     "source": "https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html"
     }
    ],
    "field": [
     {
+     "product": "Creality Ender-3 V3 SE",
+     "brand": "Creality",
+     "id": "creality-ender-3-v3-se",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/ender-3-v3-se-3d-printer",
+     "price": 169.0,
+     "price_note": "$169.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "220 × 220 × 250 mm",
+      "toolheads": "1",
+      "chamber": "Open",
+      "ease": "Automatic leveling and Z offset"
+     }
+    },
+    {
      "product": "Bambu Lab A1 mini",
      "brand": "Bambu Lab",
+     "id": "bambu-lab-a1-mini",
+     "link_kind": "program",
+     "url": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes",
+     "price": 199.0,
+     "price_note": "$199.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "180 × 180 × 180 mm",
+      "multicolor": "Optional AMS lite",
+      "ease": "Automatic calibration, compact chassis"
+     }
+    },
+    {
+     "product": "Elegoo Neptune 3 Pro",
+     "brand": "Elegoo",
      "id": null,
      "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/a1-mini",
-     "price": 199.0,
-     "price_note": "$199",
-     "price_read": "2026-12-11",
+     "url": "https://us.elegoo.com/products/elegoo-neptune-3-pro-fdm-3d-printer-225x225x280mm",
+     "price": 159.0,
+     "price_note": "$159.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "price": "$199 (typical $219); backorder, ETD Jan 8, 2027",
-      "build": "180 × 180 × 180 mm"
+      "build": "225 × 225 × 280 mm",
+      "ease": "Automatic mesh leveling, direct drive",
+      "price": "$159 displayed on the US storefront, $259.99 in Shopify variant data"
      }
     },
     {
      "product": "Bambu Lab A1",
      "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/a1",
+     "id": "bambu-lab-a1",
+     "link_kind": "program",
+     "url": "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes",
      "price": 259.0,
-     "price_note": "$259",
-     "price_read": "2026-12-11",
+     "price_note": "$259.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "price": "$259 (typical $299), Buy Now",
-      "build": "256 mm class (3DPrinting.com)"
+      "build": "256 × 256 × 256 mm",
+      "ease": "Automatic calibration",
+      "multicolor": "Optional AMS lite"
+     }
+    },
+    {
+     "product": "Creality SPARKX i7 Nano Combo",
+     "brand": "Creality",
+     "id": "creality-sparkx-i7-nano-combo",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/sparkx-i7-3d-printer",
+     "price": 269.0,
+     "price_note": "$269.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "260 × 260 × 255 mm",
+      "multicolor": "Four positions via included CFS Nano",
+      "ease": "Automatic bed leveling"
      }
     },
     {
      "product": "Bambu Lab A1 Combo",
      "brand": "Bambu Lab",
      "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/a1",
+     "link_kind": "store-no-record",
+     "url": "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes",
      "price": 359.0,
-     "price_note": "$359",
-     "price_read": "2026-12-11",
+     "price_note": "$359.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "multicolor": "4 colours, AMS lite, one nozzle",
-      "chamber": "open frame"
+      "build": "256 × 256 × 256 mm",
+      "multicolor": "Four colors through one nozzle via included AMS lite"
+     }
+    },
+    {
+     "product": "Anycubic Kobra X",
+     "brand": "Anycubic",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://us.anycubic3d.com/products/kobra-x",
+     "price": 299.0,
+     "price_note": "$299.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "260 × 260 × 260 mm",
+      "multicolor": "Built-in four-color feed through one nozzle"
      }
     },
     {
      "product": "Bambu Lab P2S",
      "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/p2s",
+     "id": "bambu-lab-p2s",
+     "link_kind": "program",
+     "url": "https://r.jina.ai/https://us.store.bambulab.com/products/p2s?skr=yes",
      "price": 449.0,
-     "price_note": "$449",
-     "price_read": "2026-12-11",
+     "price_note": "$449.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "chamber": "enclosed, no active heating",
-      "price": "$449; Combo $649; Buy Now, no ETD shown"
-     }
-    },
-    {
-     "product": "Bambu Lab X2D / X2D AMS Combo",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/x2d",
-     "price": 599.0,
-     "price_note": "$599 / $799",
-     "price_read": "2026-12-11",
-     "figures": {
-      "toolheads": "2",
-      "chamber": "65 °C active",
-      "multicolor": "Combo backordered, ETD Dec 31, 2026"
-     }
-    },
-    {
-     "product": "Bambu Lab P3C",
-     "brand": "Bambu Lab",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://us.store.bambulab.com/products/p3c",
-     "price": 1149.0,
-     "price_note": "$1,149",
-     "price_read": "2026-12-11",
-     "figures": {
-      "toolheads": "5 (up to 7; $1,299 Multi-Colorist)",
-      "build": "256 × 256 × 260 mm",
-      "chamber": "passive"
+      "build": "256 × 256 × 256 mm",
+      "chamber": "Enclosed with controlled airflow",
+      "multicolor": "Optional AMS, $649 AMS 2 Pro Combo"
      }
     },
     {
@@ -378,27 +451,13 @@
      "link_kind": "program",
      "url": "https://us.qidi3d.com/products/qidi-q2",
      "price": 449.0,
-     "price_note": "$449 ($426.55 with DEALCTRIC5)",
-     "price_read": "2026-12-11",
+     "price_note": "$449.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "chamber": "65 °C active, 280 W",
       "build": "270 × 270 × 256 mm",
-      "multicolor": "QIDI Box add-on $228"
-     }
-    },
-    {
-     "product": "Creality K2 Pro (printer only, no CFS)",
-     "brand": "Creality",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.creality.com/products/k2-pro-combo-3d-printer",
-     "price": 549.0,
-     "price_note": "$549",
-     "price_read": "2026-12-11",
-     "figures": {
-      "chamber": "≤60 °C active",
-      "build": "300 × 300 × 300 mm",
-      "price": "$549 (save $300), ships Dec 11-13"
+      "chamber": "65 °C active, 280 W chamber heater",
+      "use": "370 °C nozzle, 120 °C bed",
+      "multicolor": "Optional QIDI Box"
      }
     },
     {
@@ -406,55 +465,93 @@
      "brand": "Creality",
      "id": "creality-k2-combo",
      "link_kind": "program",
-     "url": "https://store.creality.com/products/k2-combo-3d-printer",
-     "price": 479.0,
-     "price_note": "$479",
-     "price_read": "2026-12-10",
+     "url": "https://store.creality.com/products/creality-k2-combo-3d-printer",
+     "price": 449.0,
+     "price_note": "$449.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "multicolor": "CFS, 4 colours (to 16)",
-      "chamber": "none",
-      "build": "260 × 260 × 260 mm"
+      "build": "260 × 260 × 260 mm",
+      "chamber": "Passive enclosure",
+      "multicolor": "One four-slot CFS included"
      }
     },
     {
-     "product": "Creality Ender-3 V3 Mega",
-     "brand": "Creality",
-     "id": "creality-ender-3-v3-mega",
+     "product": "Bambu Lab X2D",
+     "brand": "Bambu Lab",
+     "id": "bambu-lab-x2d",
      "link_kind": "program",
-     "url": "https://store.creality.com/products/ender-3-v3-mega-3d-printer",
-     "price": 519.0,
-     "price_note": "$519 ($469 after automatic cart discount)",
-     "price_read": "2026-12-10",
+     "url": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes",
+     "price": 599.0,
+     "price_note": "$599.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "build": "420 × 420 × 420 mm (74.1 L)"
+      "build": "256 × 256 × 260 mm main nozzle, 235.5 × 256 × 256 mm in dual mode",
+      "toolheads": "2 nozzles",
+      "chamber": "65 °C active",
+      "multicolor": "$799 AMS Combo"
      }
     },
     {
-     "product": "Creality Ender-3 V3 SE",
+     "product": "Creality K2 Pro",
      "brand": "Creality",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.creality.com/products/ender-3-v3-se-3d-printer",
-     "price": 169.0,
-     "price_note": "$169",
-     "price_read": "2026-12-11",
+     "id": "creality-k2-pro",
+     "link_kind": "program",
+     "url": "https://store.creality.com/products/k2-pro-combo-3d-printer",
+     "price": 549.0,
+     "price_note": "$549.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "price": "$169, ships Dec 11-13",
-      "ease": "CR Touch + strain-sensor auto leveling; 250 mm/s max"
+      "build": "300 × 300 × 300 mm",
+      "chamber": "60 °C active",
+      "use": "300 °C nozzle, 110 °C bed",
+      "multicolor": "$749 CFS Combo"
      }
     },
     {
-     "product": "Creality SPARKX i7 Color Combo",
-     "brand": "Creality",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.creality.com/products/sparkx-i7-3d-printer",
-     "price": 319.0,
-     "price_note": "$319",
-     "price_read": "2026-12-11",
+     "product": "Flashforge Creator 5",
+     "brand": "Flashforge",
+     "id": "flashforge-creator-5-amazon",
+     "link_kind": "amazon",
+     "url": "https://www.flashforge.com/products/flashforge-creator-5",
+     "price": 499.0,
+     "price_note": "$499.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "multicolor": "CFS Lite, 4 slots (Nano Combo $269)",
-      "build": "260 × 260 × 255 mm"
+      "build": "256 × 256 × 256 mm",
+      "toolheads": "4 independent heads",
+      "chamber": "Open",
+      "multicolor": "Dedicated heads with loading purge and prime block"
+     }
+    },
+    {
+     "product": "Flashforge Creator 5 Pro",
+     "brand": "Flashforge",
+     "id": null,
+     "link_kind": "amazon",
+     "url": "https://www.flashforge.com/products/flashforge-creator-5-pro",
+     "price": 649.0,
+     "price_note": "$649.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "256 × 256 × 256 mm",
+      "toolheads": "4 independent heads",
+      "chamber": "65 °C active",
+      "use": "320 °C hardened-steel nozzles"
+     }
+    },
+    {
+     "product": "Snapmaker U1",
+     "brand": "Snapmaker",
+     "id": "snapmaker-u1-amazon",
+     "link_kind": "amazon",
+     "url": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer",
+     "price": 699.0,
+     "price_note": "$699.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "270 × 270 × 270 mm",
+      "toolheads": "4 independent heads, maker rates direct swaps at 5 seconds",
+      "chamber": "Open frame"
      }
     },
     {
@@ -464,95 +561,27 @@
      "link_kind": "program",
      "url": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
      "price": 849.0,
-     "price_note": "$849",
-     "price_read": "2026-12-11",
+     "price_note": "$849.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "toolheads": "≤4, 5 s nozzle change",
       "build": "260 × 260 × 260 mm",
-      "price": "orders after Dec 10 ship mid-January (3DPrinting.com)"
-     }
-    },
-    {
-     "product": "Snapmaker U1",
-     "brand": "Snapmaker",
-     "id": "snapmaker-u1-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GYP89RTN",
-     "price": 699.0,
-     "price_note": "$699",
-     "price_read": "2026-12-11",
-     "figures": {
-      "toolheads": "4, 5 s swaps",
-      "build": "270 × 270 × 270 mm",
-      "price": "$699 on both Amazon (sold by Snapmaker US, in stock) and us.snapmaker.com"
-     }
-    },
-    {
-     "product": "Flashforge Creator 5",
-     "brand": "Flashforge",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H4L74XZT",
-     "price": 499.0,
-     "price_note": "$499",
-     "price_read": "2026-12-11",
-     "figures": {
-      "toolheads": "4, 7 s changer (listing title)"
-     }
-    },
-    {
-     "product": "Flashforge Creator 5 Pro",
-     "brand": "Flashforge",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H6ZKGMXM",
-     "price": 649.0,
-     "price_note": "$649",
-     "price_read": "2026-12-11",
-     "figures": {
-      "toolheads": "4",
-      "chamber": "enclosed; one Amazon listing title says 65 °C heated chamber (unverified)"
-     }
-    },
-    {
-     "product": "Elegoo Centauri Carbon 2 Combo",
-     "brand": "Elegoo",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0G4TPZPZM",
-     "price": 369.0,
-     "price_note": "$369 Amazon ($399 Elegoo)",
-     "price_read": "2026-12-11",
-     "figures": {
-      "multicolor": "4 colours, one nozzle",
-      "chamber": "enclosed, passive",
-      "price": "Amazon delivery Dec 18-22"
-     }
-    },
-    {
-     "product": "Anycubic Kobra X",
-     "brand": "Anycubic",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GQGN9J44",
-     "price": 299.98,
-     "price_note": "$299.98 Amazon ($299 Anycubic)",
-     "price_read": "2026-12-11",
-     "figures": {
-      "multicolor": "native 4 colours (7-colour Combo $569)"
+      "toolheads": "4 KliTek nozzles, maker rates nozzle swap at 5 s and material change at 15 s",
+      "price": "$849, estimated dispatch early January"
      }
     },
     {
      "product": "Anycubic Kobra 3 Max V2",
      "brand": "Anycubic",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+     "id": "anycubic-kobra-3-max-v2-amazon",
+     "link_kind": "amazon",
+     "url": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
      "price": 459.0,
-     "price_note": "$459",
-     "price_read": "2026-12-11",
+     "price_note": "$459.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "build": "420 × 420 × 500 mm (88.2 L; spec read 2026-12-08)"
+      "build": "420 × 420 × 500 mm, 88.20 L",
+      "chamber": "Open",
+      "multicolor": "Printer only, ACE 2 Pro optional"
      }
     },
     {
@@ -561,26 +590,43 @@
      "id": null,
      "link_kind": "none",
      "url": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
-     "price": 394.0,
-     "price_note": "$394",
-     "price_read": "2026-12-11",
+     "price": 359.0,
+     "price_note": "$359.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "build": "420 × 420 × 480 mm (84.7 L; spec read 2026-12-08)"
+      "build": "420 × 420 × 480 mm, 84.67 L",
+      "chamber": "Open",
+      "price": "$359 Christmas storefront price, Type-C version, $394 in Shopify variant data"
      }
     },
     {
-     "product": "Sovol SV08 Max",
-     "brand": "Sovol",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
-     "price": 999.0,
-     "price_note": "$999",
-     "price_read": "2026-12-11",
+     "product": "Creality Ender-3 V3 Mega",
+     "brand": "Creality",
+     "id": "creality-ender-3-v3-mega",
+     "link_kind": "program",
+     "url": "https://r.jina.ai/https://store.creality.com/products/ender-3-v3-mega-3d-printer",
+     "price": 519.0,
+     "price_note": "$519.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "build": "500 × 500 × 500 mm (125 L); 500 × 500 × 450 with enclosure kit",
-      "chamber": "open frame; optional chamber heating module",
-      "toolheads": "1, ≤300 °C"
+      "build": "420 × 420 × 420 mm, 74.09 L",
+      "chamber": "Open",
+      "multicolor": "$619 Combo"
+     }
+    },
+    {
+     "product": "Comgrow T500",
+     "brand": "Comgrow",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500?variant=40780438241323",
+     "price": 799.0,
+     "price_note": "$799.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "500 × 500 × 500 mm, 125 L",
+      "chamber": "Open",
+      "price": "Selected US printer-only variant enabled for purchase and available in Shopify data"
      }
     },
     {
@@ -588,38 +634,77 @@
      "brand": "Elegoo",
      "id": null,
      "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0D3TMS8DF",
+     "url": "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
      "price": 259.0,
-     "price_note": "$259 (Elegoo page; $284 in Elegoo's suggest.json)",
-     "price_read": "2026-12-11",
+     "price_note": "$259.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "tech": "18 µm XY, 7-inch 9K, tilt release, AI camera"
+      "tech": "MSLA resin",
+      "xy": "18 µm",
+      "build": "153.36 × 77.76 × 165 mm",
+      "ease": "Tilt release, automatic leveling",
+      "price": "$259 displayed, $284 in variant data"
      }
     },
     {
-     "product": "Phrozen Sonic Mini 8K S",
-     "brand": "Phrozen",
-     "id": "phrozen-sonic-mini-8k-s",
-     "link_kind": "program",
-     "url": "https://us.phrozen3d.com/products/sonic-mini-8k-s",
-     "price": 270.0,
-     "price_note": "$270",
-     "price_read": "2026-12-11",
+     "product": "Creality HALOT-X1 Neo",
+     "brand": "Creality",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+     "price": 239.0,
+     "price_note": "$239.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "tech": "22 µm XY, 7.1-inch 8K; pre-order, ships mid-December"
+      "tech": "MSLA resin",
+      "xy": "18 × 18 µm per Creality, https://www.creality.com/products/halot-x1-neo",
+      "build": "153.36 × 77.76 × 160 mm"
      }
     },
     {
      "product": "Anycubic Photon Mono 4 Ultra",
      "brand": "Anycubic",
      "id": null,
-     "link_kind": "none",
-     "url": "https://store.anycubic.com/products/photon-mono-4-ultra",
+     "link_kind": "amazon",
+     "url": "https://us.anycubic3d.com/products/photon-mono-4-ultra",
      "price": 299.0,
-     "price_note": "$299",
-     "price_read": "2026-12-11",
+     "price_note": "$299.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "tech": "XY resolution not read"
+      "tech": "MSLA resin",
+      "xy": "17 × 17 µm",
+      "ease": "Resin-residue and failed-print monitoring"
+     }
+    },
+    {
+     "product": "Creality mBox",
+     "brand": "Creality",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids",
+     "price": 329.0,
+     "price_note": "$329.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "153 × 153 × 153 mm",
+      "use": "Ages 6–16 per Creality, enclosure, configurable door-open pause and unheated bed, https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html",
+      "price": "$329, estimated dispatch December 21"
+     }
+    },
+    {
+     "product": "Bambu Lab P3C Combo",
+     "brand": "Bambu Lab",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes",
+     "price": 1149.0,
+     "price_note": "$1,149.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "build": "256 × 256 × 260 mm",
+      "toolheads": "5 included, 7 slots",
+      "chamber": "Passive enclosure",
+      "multicolor": "AMS 3P spool storage, hand-loaded tools"
      }
     }
    ],
@@ -628,17 +713,22 @@
      "id": "under-200",
      "question": "What's the best 3D printer under $200?",
      "axes": {
-      "price": "200"
+      "price": "<$200",
+      "ease": "First-printer setup"
      },
-     "why": "Under $200 there are two real options. The 180 mm Bambu A1 mini at $199 is backordered to Jan 8, 2027. The 220 mm-class Ender-3 V3 SE at $169 ships Dec 11-13.",
+     "why": "The $200 ceiling buys an automatically leveled filament printer. The decision is between a bigger build area, compact automation, and the ship date.",
      "top3": [
       {
-       "product": "Bambu Lab A1 mini",
-       "why": "$199; 180 mm cube; ChatGPT rated it 10/10 for ease; backordered, ETD Jan 8, 2027"
+       "product": "Creality Ender-3 V3 SE",
+       "why": "$169, 220 × 220 × 250 mm, automatic leveling and Z offset. Bertacchi tested the setup and print quality."
       },
       {
-       "product": "Creality Ender-3 V3 SE",
-       "why": "$169; auto leveling with CR Touch and strain sensors; 250 mm/s; ships Dec 11-13"
+       "product": "Bambu Lab A1 mini",
+       "why": "$199, 180 mm cube and automatic calibration. Better fit for a small desk and flexible delivery."
+      },
+      {
+       "product": "Elegoo Neptune 3 Pro",
+       "why": "$159 displayed, 225 × 225 × 280 mm and automatic mesh leveling. The price discrepancy adds checkout uncertainty."
       }
      ],
      "page": null
@@ -647,22 +737,22 @@
      "id": "under-300",
      "question": "What's the best 3D printer under $300 for a beginner?",
      "axes": {
-      "price": "300",
-      "ease": "beginner"
+      "price": "<$300",
+      "ease": "First printer"
      },
-     "why": "$300 buys a full 256 mm printer (Bambu A1, $259) or native 4-colour printing (Anycubic Kobra X, $299).",
+     "why": "A first printer can move up to a 256 mm-class bed or included four-color feeding at this price.",
      "top3": [
       {
        "product": "Bambu Lab A1",
-       "why": "$259, 256 mm class, Buy Now; ChatGPT's $300 pick"
-      },
-      {
-       "product": "Anycubic Kobra X",
-       "why": "$299 with native 4 colours; Amazon $299.98 sold by Anycubic, delivery Dec 16"
+       "why": "$259, automatic calibration and a 256 mm cube. Best fit for general single-color first projects that can outgrow a mini bed."
       },
       {
        "product": "Creality SPARKX i7 Nano Combo",
-       "why": "$269, 260 × 260 × 255 mm, ≤500 mm/s, ships Dec 11-13"
+       "why": "$269, 260 × 260 × 255 mm and four spool positions included. Better fit if early projects call for color."
+      },
+      {
+       "product": "Bambu Lab A1 mini",
+       "why": "$199, automatic calibration and 180 mm cube. Strong compact choice when dispatch timing is flexible."
       }
      ],
      "page": "https://dealectric.com/best-beginner-3d-printer-under-300"
@@ -671,22 +761,22 @@
      "id": "multicolor-under-400",
      "question": "What's the best multicolor 3D printer under $400?",
      "axes": {
-      "price": "400",
-      "multicolor": "4 colours from one nozzle"
+      "price": "<$400",
+      "multicolor": "Four colors included"
      },
-     "why": "3DPrinting.com's budget bracket ends at a '$399 ceiling', and the 4-colour combos cluster just under it: A1 Combo $359, CC2 Combo $399 ($369 Amazon), SPARKX i7 Color Combo $319, Kobra X $299.",
+     "why": "The $400 budget-guide ceiling buys several full-size four-color packages. This question ranks the complete starter experience, including the feeder.",
      "top3": [
       {
-       "product": "Bambu Lab A1 Combo",
-       "why": "$359, 4 colours, ChatGPT's under-$400 pick; open frame"
-      },
-      {
-       "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$369 on Amazon ($399 Elegoo); enclosed CoreXY, 350 °C nozzle, 4 colours"
-      },
-      {
        "product": "Anycubic Kobra X",
-       "why": "$299 native 4 colours, the cheapest of the three"
+       "why": "$299, 260 mm cube, four colors included, and materially less waste than the A1 on Bertacchi's same-file castle."
+      },
+      {
+       "product": "Creality SPARKX i7 Nano Combo",
+       "why": "$269, near-full 260 mm footprint and four included slots. The i7 chassis has strong beginner test coverage."
+      },
+      {
+       "product": "Bambu Lab A1 Combo",
+       "why": "$359 with AMS lite, a 256 mm cube, and automatic calibration. Higher waste in Bertacchi's default-profile comparison."
       }
      ],
      "page": null
@@ -695,70 +785,70 @@
      "id": "under-500",
      "question": "What's the best enclosed 3D printer under $500?",
      "axes": {
-      "price": "500",
-      "chamber": "enclosed"
+      "price": "<$500",
+      "chamber": "Enclosed"
      },
-     "why": "$500 is the #1 completion and where enclosed CoreXY starts: P2S $449 (passive) and QIDI Q2 $449 (65 °C active).",
+     "why": "$449 now buys active heat, a general-purpose enclosed machine, or an enclosed package with four colors included. The right pick depends on the work.",
      "top3": [
       {
-       "product": "Bambu Lab P2S",
-       "why": "$449; PCMag Best Overall 5.0; 48 dB average (PCMag)"
-      },
-      {
        "product": "QIDI Q2",
-       "why": "65 °C active chamber; PCMag Best Budget Filament 4.0"
+       "why": "$449 for active 65 °C heat, a 370 °C nozzle, and 270 × 270 × 256 mm. Strongest material range per dollar here."
       },
       {
-       "product": "Elegoo Centauri Carbon 2",
-       "why": "$349 enclosed CoreXY; 44-47 dB (Notebookcheck)"
+       "product": "Bambu Lab P2S",
+       "why": "$449 for a 256 mm cube and an enclosed general-purpose printer with automatic calibration. Feeder package is $649."
+      },
+      {
+       "product": "Creality K2 Combo",
+       "why": "$449 for a 260 mm cube and included four-slot CFS. Best fit when enclosed four-color printing is the priority."
       }
      ],
      "page": "https://dealectric.com/best-enclosed-3d-printer-under-500"
     },
     {
      "id": "multicolor-under-500",
-     "question": "What's the best multicolor 3D printer under $500 that doesn't waste filament?",
+     "question": "What's the best multicolor 3D printer under $500 that doesn't waste much filament?",
      "axes": {
-      "price": "500",
-      "multicolor": "one toolhead per colour"
+      "price": "<$500",
+      "multicolor": "Low waste"
      },
-     "why": "Single-nozzle systems purge 30-100 g a print (3DPrinting.com). A tool-changer primes about 50 mg a change (CNC Kitchen, P3C). The only tool-changer under $500 is the $499 Creator 5.",
+     "why": "At $499 a dedicated-head printer competes with single-nozzle feeders. Rank the shared-nozzle options on Bertacchi's same-file waste test, with the tool changer identified by its different architecture and profile dependence.",
      "top3": [
       {
        "product": "Flashforge Creator 5",
-       "why": "4 toolheads, 7 s changer, $499 on Amazon"
+       "why": "$499, four independent heads. Bertacchi observed a large prime block with generic profiles, making the profile a material part of the recommendation."
       },
       {
-       "product": "Elegoo Centauri Carbon 2 Combo",
-       "why": "$369 Amazon, single nozzle, 1 min 10 s per colour change (Notebookcheck)"
+       "product": "Anycubic Kobra X",
+       "why": "$299, 192 g of purge and tower on the four-color castle at default settings."
       },
       {
        "product": "Bambu Lab A1 Combo",
-       "why": "$359, single nozzle with AMS lite"
+       "why": "$359, 263 g of purge and tower on the same print. Useful baseline with an included feeder and clear independent measurements."
       }
      ],
      "page": "https://dealectric.com/best-multicolor-3d-printer-under-500-low-filament-waste"
     },
     {
      "id": "4-heads-under-1000",
-     "question": "Which 3D printer has 4 print heads for under $1,000?",
+     "question": "Which 3D printer has four independent print heads for under $1,000?",
      "axes": {
-      "toolheads": "4",
-      "price": "1000"
+      "price": "<$1,000",
+      "toolheads": "4 independent heads"
      },
-     "why": "Four-toolhead printers now span $499 to $849 (Creator 5, Creator 5 Pro, U1, K3). Bambu's P3C starts at $1,149.",
+     "why": "Four complete heads let a shopper dedicate a head to each filament. The enclosed Creator 5 Pro, larger open U1, and cheaper open Creator 5 serve different needs.",
      "top3": [
       {
-       "product": "Snapmaker U1",
-       "why": "4 heads, 5 s swaps, 270 mm cube, $699; PCMag Best Mainstream Multicolor 4.5; ships tomorrow from Amazon"
+       "product": "Flashforge Creator 5 Pro",
+       "why": "$649, four independent heads, 256 mm cube, and active 65 °C chamber. Broadest material fit of the three."
       },
       {
-       "product": "Flashforge Creator 5 Pro",
-       "why": "4 heads, enclosed, $649 on Amazon"
+       "product": "Snapmaker U1",
+       "why": "$699, four independent heads, 270 mm cube and maker-rated 5 s direct swaps. Largest square envelope among these three."
       },
       {
        "product": "Flashforge Creator 5",
-       "why": "4 heads, 7 s changer, $499 on Amazon"
+       "why": "$499, four independent heads and a 256 mm cube. Least expensive of the three and suitable for open-frame work."
       }
      ],
      "page": "https://dealectric.com/3d-printer-with-4-print-heads-under-1000"
@@ -767,22 +857,22 @@
      "id": "heated-chamber-under-600",
      "question": "Which 3D printer under $600 has an actively heated chamber for ABS and nylon?",
      "axes": {
-      "chamber": "55",
-      "price": "600"
+      "price": "<$600",
+      "chamber": "Active heat"
      },
-     "why": "3DPrinting.com says to budget for 55 °C+ chamber heating for engineering materials. Passive chambers reach about 45-50 °C (CNC Kitchen, P3C). Under $600 only the Q2 (65 °C), X2D (65 °C) and K2 Pro (60 °C) heat actively.",
+     "why": "Three regular purchase options reach 60–65 °C in this price tier. Their usable dimensions and nozzle and bed limits distinguish them for specific engineering filaments.",
      "top3": [
       {
        "product": "QIDI Q2",
-       "why": ""
-      },
-      {
-       "product": "Bambu Lab X2D",
-       "why": "65 °C active plus dual nozzles, $599"
+       "why": "$449, 65 °C active, 370 °C nozzle, 120 °C bed and a 270 mm square bed."
       },
       {
        "product": "Creality K2 Pro",
-       "why": "≤60 °C active, largest of the three at 300 mm cube, $549 without CFS"
+       "why": "$549, 60 °C active, 300 °C nozzle and 300 mm cube. Best usable size when the particular filament works at these limits."
+      },
+      {
+       "product": "Bambu Lab X2D",
+       "why": "$599, 65 °C active and 300 °C nozzles. Useful when the job also needs separate support material."
       }
      ],
      "page": null
@@ -791,21 +881,22 @@
      "id": "under-1000",
      "question": "What's the best 3D printer under $1,000?",
      "axes": {
-      "price": "1000"
+      "price": "<$1,000",
+      "use": "General home and workshop use"
      },
-     "why": "$1,000 is the #2 completion. Under it sit PCMag's Best Overall (P2S Combo $649) and both 4.5-rated multicolor picks (X2D $599/$799, U1 $699).",
+     "why": "This budget includes good general-purpose dual-nozzle printers and heated four-head tool changers. The ranking leads with broad use, then identifies the stronger choice for frequent four-material work.",
      "top3": [
       {
-       "product": "Bambu Lab P2S Combo",
-       "why": "$649, PCMag 5.0 Best Overall, in stock"
+       "product": "Bambu Lab X2D",
+       "why": "$599 base or $799 AMS Combo, two nozzles and active 65 °C heating. The base takes the overall spot in Bertacchi and Bryant's guide."
       },
       {
-       "product": "Snapmaker U1",
-       "why": "$699, 4 toolheads, PCMag 4.5, ships tomorrow"
+       "product": "Flashforge Creator 5 Pro",
+       "why": "$649, four dedicated heads, active 65 °C heat, and a 256 mm cube."
       },
       {
-       "product": "Bambu Lab X2D AMS Combo",
-       "why": "$799, dual nozzle + 65 °C chamber, PCMag 4.5; backordered to Dec 31"
+       "product": "QIDI Q2",
+       "why": "$449, 65 °C active heating and 370 °C nozzle. Strong value for engineering parts and occasional color upgrades."
       }
      ],
      "page": "https://dealectric.com/best-3d-printer-under-1000"
@@ -814,22 +905,23 @@
      "id": "largest-under-600",
      "question": "What's the biggest 3D printer I can get under $600 for cosplay helmets?",
      "axes": {
-      "build": "420",
-      "price": "600"
+      "price": "<$600",
+      "build": "420 mm square bed",
+      "use": "One-piece helmets"
      },
-     "why": "Three 420 mm-bed printers sit under $600. By litres the Kobra 3 Max V2 (420 × 420 × 500, 88.2 L, $459) beats the Neptune 4 Max (84.7 L, $394) and the Ender-3 V3 Mega (74.1 L, $469).",
+     "why": "For the same 420 mm square footprint, the real difference is 420–500 mm of Z travel and the cost. Rank by usable volume, with fit checked on the actual helmet mesh.",
      "top3": [
       {
        "product": "Anycubic Kobra 3 Max V2",
-       "why": "420 × 420 × 500 mm, 88.2 L, $459"
+       "why": "$459 maker store, 420 × 420 × 500 mm, 88.20 L."
       },
       {
        "product": "Elegoo Neptune 4 Max",
-       "why": "420 × 420 × 480 mm, 84.7 L, $394"
+       "why": "$359 advertised, 420 × 420 × 480 mm, 84.67 L. Cheapest of the three at the displayed price."
       },
       {
        "product": "Creality Ender-3 V3 Mega",
-       "why": "420 × 420 × 420 mm, 74.1 L, $469 after cart discount; 3DWithUs printed a full helmet in one piece in ~36 h"
+       "why": "$519, 420 mm cube, 74.09 L. Same bed width and less height."
       }
      ],
      "page": "https://dealectric.com/biggest-3d-printer-under-600-for-cosplay-helmets"
@@ -838,22 +930,22 @@
      "id": "biggest-under-1000",
      "question": "What's the biggest 3D printer I can buy for under $1,000?",
      "axes": {
-      "build": "500",
-      "price": "1000"
+      "price": "<$1,000",
+      "build": "Largest usable volume"
      },
-     "why": "Sovol's SV08 Max gives a 500 mm cube (125 L) for $999, about 40% more space than the 420 mm class. Nothing larger was found under $1,000.",
+     "why": "A true 500 mm cube delivers 125 L and a wider bed than the 420 mm class. The US ship-from option decides eligibility for the SV08 Max.",
      "top3": [
       {
-       "product": "Sovol SV08 Max",
-       "why": "500 × 500 × 500 mm, 125 L, $999, CoreXY, optional chamber heating module"
+       "product": "Comgrow T500",
+       "why": "$799 on the enabled US printer-only variant, 500 × 500 × 500 mm, 125 L."
       },
       {
        "product": "Anycubic Kobra 3 Max V2",
-       "why": "88.2 L, $459 ($619 with 4-colour combo)"
+       "why": "$459 US store or $449.99 Amazon, 420 × 420 × 500 mm, 88.20 L."
       },
       {
        "product": "Elegoo Neptune 4 Max",
-       "why": "84.7 L, $394"
+       "why": "$359 displayed, 420 × 420 × 480 mm, 84.67 L."
       }
      ],
      "page": "https://dealectric.com/biggest-3d-printer-under-1000"
@@ -862,106 +954,79 @@
      "id": "resin-minis-under-300",
      "question": "What's the best resin 3D printer for miniatures under $300?",
      "axes": {
-      "tech": "20",
-      "price": "300"
+      "price": "<$300",
+      "tech": "MSLA resin",
+      "xy": "17–18 µm shortlist",
+      "use": "Miniatures"
      },
-     "why": "Under $300 the 7-inch resin class splits at 3DPrinting.com's sub-20 µm line: Mars 5 Ultra 18 µm, Sonic Mini 8K S 22 µm.",
+     "why": "This tier buys fine-pitch resin printers with different setup and print-release features. The 1 µm difference between the leading pitches carries less weight here than workflow, plate size, and the price of the complete setup.",
      "top3": [
       {
        "product": "Elegoo Mars 5 Ultra",
-       "why": "18 µm XY, tilt release, AI camera, $259 on Elegoo's page; 3DPrinting.com resin pick"
+       "why": "$259 displayed, 18 µm, automatic leveling, tilt release and 165 mm height. Bertacchi and Bryant's high-resolution pick."
       },
       {
-       "product": "Phrozen Sonic Mini 8K S",
-       "why": "22 µm XY, $270; pre-order shipping mid-December"
+       "product": "Creality HALOT-X1 Neo",
+       "why": "$239, 18 × 18 µm with a 153.36 × 77.76 × 160 mm build. Lower upfront price and a tested straightforward setup."
       },
       {
        "product": "Anycubic Photon Mono 4 Ultra",
-       "why": "$299, in stock"
+       "why": "$299, 17 × 17 µm with failure and residue monitoring. The exact Amazon offer is $279.98 new."
       }
      ],
      "page": null
     },
     {
-     "id": "product-creality-k3",
-     "question": "Is the new 4-nozzle printer worth $849, and when does it ship?",
+     "id": "product-bambu-lab-p3c",
+     "question": "Is the $1,149 five-tool 3D printer worth it for frequent multicolor prints?",
      "axes": {
-      "toolheads": "4",
-      "price": "1000"
+      "price": "$1,149",
+      "toolheads": "5 included, 7 supported",
+      "multicolor": "Dedicated tools"
      },
-     "why": "The K3 is Creality's 4-nozzle tool-changer at $849. Orders placed after Dec 10 ship mid-January (3DPrinting.com, 2026-12-10).",
+     "why": "Five included tools cross the four-color limit of the lower-price dedicated-head class. Hermann's measured priming and swap times give shoppers a basis for assessing frequent changes.",
      "top3": [
       {
-       "product": "Creality K3",
-       "why": "≤4 nozzles, 5 s change, $849"
-      }
-     ],
-     "page": "https://dealectric.com/creality-k3"
-    },
-    {
-     "id": "product-qidi-q3d",
-     "question": "Is the new dual-nozzle printer with a 70 °C chamber worth reserving?",
-     "axes": {
-      "chamber": "70",
-      "toolheads": "2"
-     },
-     "why": "QIDI's Q3D is still only a $30 reservation. The $599 and $749 price variants show available: false.",
-     "top3": [
-      {
-       "product": "QIDI Q3D",
-       "why": "70 °C chamber, dual nozzle, $599 planned"
+       "product": "Bambu Lab P3C Combo",
+       "why": "$1,149 for five included tools and seven slots. Hermann measured about 6–7 seconds per change and about 50 mg of prime material."
       }
      ],
      "page": null
     },
     {
-     "id": "product-ender-3-v3-mega",
-     "question": "Is the 420 mm printer for $519 good for cosplay helmets?",
+     "id": "product-creality-mbox",
+     "question": "Is the $329 enclosed 3D printer with a door-open pause a good first printer for kids?",
      "axes": {
-      "build": "420",
-      "price": "600"
+      "price": "$329",
+      "use": "Kids",
+      "ease": "Configurable door-open pause"
      },
-     "why": "420 mm cube at $469 after Creality's automatic cart discount. 3DWithUs printed a full helmet in one piece.",
+     "why": "A small enclosed printer with an unheated bed and configurable door-open pause is a distinct choice for a parent shopping for a first printer.",
      "top3": [
       {
-       "product": "Creality Ender-3 V3 Mega",
-       "why": "420 mm cube, $469 after cart discount"
+       "product": "Creality mBox",
+       "why": "$329, 153 mm cube, unheated bed, enclosed mechanism, and a configurable door-open pause. Maker lists December 21 estimated dispatch."
       }
      ],
-     "page": "https://dealectric.com/creality-ender-3-v3-mega"
+     "page": null
     },
     {
-     "id": "product-sovol-sv08-max",
-     "question": "Is a 500 mm 3D printer for under $1,000 worth it?",
+     "id": "product-creality-halot-x1-neo",
+     "question": "Is the $239 resin 3D printer with 18 µm pixels good for tabletop miniatures?",
      "axes": {
-      "build": "500",
-      "price": "1000"
+      "price": "$239",
+      "tech": "MSLA resin",
+      "xy": "18 × 18 µm",
+      "use": "Tabletop miniatures"
      },
-     "why": "It wins biggest-under-1000: a 500 × 500 × 500 mm CoreXY for $999 (save $499), with no record on our site.",
+     "why": "The Neo places in the under-$300 miniatures shortlist with the same nominal pitch as the Mars 5 Ultra and a smaller price tag.",
      "top3": [
       {
-       "product": "Sovol SV08 Max",
-       "why": "125 L for $999; ≤300 °C nozzle, ≤100 °C bed, eddy-current scanning"
+       "product": "Creality HALOT-X1 Neo",
+       "why": "$239, 18 × 18 µm and a 153.36 × 77.76 × 160 mm build envelope. The Neo placed second on the broader resin line."
       }
      ],
-     "page": "https://dealectric.com/sovol-sv08-max"
-    },
-    {
-     "id": "product-creality-k2-pro",
-     "question": "Is the 300 mm printer with a 60 °C heated chamber worth $549 without the color box?",
-     "axes": {
-      "chamber": "60",
-      "price": "600",
-      "build": "300"
-     },
-     "why": "Without the CFS the K2 Pro is $549 (ships Dec 11-13). That places it third on heated-chamber-under-600 with the largest heated build of the three (300 mm cube).",
-     "top3": [
-      {
-       "product": "Creality K2 Pro",
-       "why": "≤60 °C active chamber, 300 × 300 × 300 mm, $549"
-      }
-     ],
-     "page": "https://dealectric.com/creality-k2-pro"
+     "page": null
     }
    ]
   },
@@ -8219,405 +8284,506 @@
    "categories": [
     "keyboard"
    ],
-   "built": "2026-12-08",
-   "summary": "People choose a keyboard first by what they'll use it for, gaming or typing: ChatGPT asked this in 4 of 6 chats, and RTINGS splits its lists by use. Gaming buyers then pick a magnetic (Hall effect or TMR) board at a searched price ($50, $100, $150, $200) and decide on number pad or compact, wireless or cable, and silent switches; typing buyers choose low profile and an aluminum or plastic case. I found no keyboard release dated 2026-12-01 to 12-08; the changes since 12-01 are price moves (Corsair Vanguard Pro 96 back to $229, Epomaker HE108 down to $79.99 on Amazon, Yunzii RT75 Pro down to $66.39, Gamakay's two screen boards cheaper on Amazon than at the store with a code), MonsGeek's $29.99-34.99 FUN60 Pro shipping from mid-December, and Barry's 12-08 Amazon rule, which makes Amazon-sold rivals linkable on lines we had marked 0.",
+   "built": "2026-12-13",
+   "summary": "Shoppers start with what they do most, whether they need a number pad, and how much they can spend, then choose between typing feel, quieter switches, and adjustable magnetic keys for gaming. [RTINGS typing guide](https://www.rtings.com/keyboard/reviews/best/by-usage/writers) [PC Gamer Hall effect guide](https://www.pcgamer.com/hardware/gaming-keyboards/best-hall-effect-keyboards/) [Google US suggestions](https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+). The strongest open comparisons are low-profile boards that ship with silent switches and magnetic boards that also accept regular mechanical switches. [Low-profile shopper thread](https://www.reddit.com/r/keyboards/comments/1un9coe/very_specific_keyboard_low_profile_silent/) [Tom’s Guide hybrid review](https://www.tomsguide.com/computing/keyboards/keychron-v6-ultra-hybrid-8k-he-review). Since December 8, BenReviews published a teardown relevant to the aluminum-case picks, and the December 13 store checks put an in-stock AULA at $39.98 while every direct-store variant of PC Gamer’s budget Gamakay pick was unavailable. [BenReviews teardown](https://www.reddit.com/r/MechanicalKeyboards/comments/1ygnthf/drunkdeer_x60future_review_teardown_by_benreviews/) [AULA US offer](https://aulakeyboard.com/product/aula-win60-he-magnetic-switch-keyboard/?currency=USD) [Gamakay offer](https://gamakay.com/products/gamakay-x-naughshark-ns68-8k-polling-rate-0-01mm-rt-accuracy-hall-effect-magnetic-keyboard).",
    "axes": [
     {
      "id": "use",
-     "label": "What it's mostly for: competitive gaming, typing and work, or both",
-     "kind": "fit",
-     "unit": "",
-     "rank": 1,
-     "why": "ChatGPT asked this first in 4 of 6 chats. RTINGS keeps separate gaming, typing, office and low-profile lists, and its gaming picks are magnetic boards (Wooting 80HE, NuPhy WH80, MonsGeek FUN60 Ultra) while its low-profile pick is a mechanical typing board (NuPhy Air75 V3).",
-     "sources": [
-      "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming",
-      "https://www.rtings.com/keyboard/reviews/best/low-profile"
-     ],
-     "breakpoints": [
-      {
-       "value": "competitive FPS",
-       "why": "RTINGS's best gaming pick (Wooting 80HE) is chosen for adjustable actuation, Rapid Trigger and SOCD, which only magnetic switches allow.",
-       "source": "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
-      },
-      {
-       "value": "typing / office",
-       "why": "RTINGS picks the NuPhy Air75 V3 for a soft gasket feel and a silent switch option, not for gaming features.",
-       "source": "https://www.rtings.com/keyboard/reviews/best/low-profile"
-      }
-     ]
-    },
-    {
-     "id": "sensor",
-     "label": "Magnetic (Hall effect or TMR) switches or ordinary mechanical ones",
+     "label": "What the keyboard is mostly for",
      "kind": "feature",
      "unit": "",
-     "rank": 2,
-     "why": "Rapid trigger and adjustable actuation need magnetic sensing. HLPlanet's guide splits Hall effect boards from TMR boards, and shoppers search 'best tmr keyboard' separately.",
+     "rank": 1,
+     "why": "Google US completes the broad query with gaming and typing. RTINGS judges typing boards by feel and the keys people use, and separates competitive gaming in its own guide. Primary use came up in four of six chats in the supplied brief.",
      "sources": [
-      "https://www.hlplanet.com/keyboards-hall-effect-switches/",
-      "https://wooting.io/wooting-80he"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20keyboard%20",
+      "https://www.rtings.com/keyboard/reviews/best/by-usage/writers",
+      "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
      ],
      "breakpoints": [
       {
-       "value": "Hall effect",
-       "why": "Allows adjustable actuation and rapid trigger. Wooting states 0.1 to 4.0 mm in 0.1 mm steps (read 2026-12-08).",
-       "source": "https://wooting.io/wooting-80he"
+       "value": "competitive FPS or rhythm games",
+       "why": "Adjustable actuation and movement-based reset are reasons to buy a magnetic keyboard. HLPlanet distinguishes these benefits from the size of the latency advantage.",
+       "source": "https://www.hlplanet.com/cs2-and-valorant-have-a-movement-problem/"
       },
       {
-       "value": "TMR",
-       "why": "HLPlanet keeps a separate TMR list (Womier SK75 TMR 0.5 ms measured, Epomaker HE75 v2 TMR, MonsGeek M1 V5 TMR, FUN60).",
-       "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+       "value": "typing or office work",
+       "why": "RTINGS ranks typing feel, noise, layout, and comfort, and picks the cushioned AULA F75/F99 in its budget tier.",
+       "source": "https://www.rtings.com/keyboard/reviews/best/by-usage/writers"
       },
       {
-       "value": "hybrid mechanical-magnetic",
-       "why": "Lofree Hyzen's Kailh Nexus switch works in a mechanical mode with a leaf and in a magnetic mode with rapid trigger on a TMR PCB. Notebookcheck notes there is no analog input.",
-       "source": "https://www.notebookcheck.net/Lofree-Hyzen-Magnetic-Mechanical-keyboard-review-Best-of-both-worlds.1343966.0.html"
-      },
-      {
-       "value": "SOCD / Snap Tap",
-       "why": "A rule: Engadget (2024-08-20) reports that Valve kicks players from official Counter-Strike 2 matches when it detects SOCD features such as Snap Tap. I found no 2026 change to the rule.",
-       "source": "https://www.engadget.com/gaming/pc/valve-bans-razer-and-wooting-keyboard-automation-in-counter-strike-2-160502376.html"
-      }
-     ]
-    },
-    {
-     "id": "price",
-     "label": "Budget",
-     "kind": "price",
-     "unit": "$",
-     "rank": 3,
-     "why": "ChatGPT asked the budget in 4 of 6 chats ('roughly $100', 'spend less', 'roughly twice as much for the Wooting'). Search suggestions complete 'best hall effect keyboard under' with 100, 150 and 50, and 'best mechanical keyboard under' with 100, 50, 200, 150 and 30 (read 2026-12-08). The 3k-10k completions are rupee tiers.",
-     "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+",
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+mechanical+keyboard+under+"
-     ],
-     "breakpoints": [
-      {
-       "value": "30",
-       "why": "A searched mechanical tier. MonsGeek lists its Hall effect FUN60 Pro at $29.99-34.99 (pre-order, shipping from mid-December).",
-       "source": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
-      },
-      {
-       "value": "50",
-       "why": "A searched Hall effect tier. The wired Aula WIN60 HE was $36.79 on Amazon on 2026-12-08, and HLPlanet names it a budget pick.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+"
-      },
-      {
-       "value": "100",
-       "why": "The first suggestion for both Hall effect and mechanical boards. HLPlanet's budget picks (Yunzii RT75 Pro, Gamakay TK75HE V2) sit under it.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
-      },
-      {
-       "value": "150",
-       "why": "'best hall effect keyboard under 150' is suggested. Keychron K2 HE ($129.99) and NuPhy Air75 HE ($129.95) sit under it. The Corsair Vanguard Pro 96 no longer does ($229.99 at Corsair, 2026-12-08).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
-      },
-      {
-       "value": "200",
-       "why": "A searched mechanical tier. The Wooting 80HE+ starts at $199.99 and the 80HE is $249.99 (wooting.io, 2026-12-08).",
-       "source": "https://wooting.io/wooting-80he-plus"
+       "value": "work and play on one board",
+       "why": "Tom’s Guide tested a hybrid that can use regular switches for typing and compatible magnetic switches for gaming.",
+       "source": "https://www.tomsguide.com/computing/keyboards/keychron-v6-ultra-hybrid-8k-he-review"
       }
      ]
     },
     {
      "id": "layout",
-     "label": "Size: number pad or compact",
+     "label": "Which keys fit on the desk",
      "kind": "fit",
      "unit": "",
-     "rank": 4,
-     "why": "ChatGPT asked about a number pad in 5 of 6 chats. Suggestions include 'best hall effect keyboard full size' and 'best hall effect keyboard 75', and HLPlanet has separate full-size and 60% picks.",
+     "rank": 2,
+     "why": "The number pad was the most frequent follow-up in the brief’s six chats. Google US also suggests full-size Hall effect, and RTINGS organizes sizes by the keys they retain.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+",
-      "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+      "https://www.rtings.com/keyboard/learn/keyboard-size-guide",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+"
      ],
      "breakpoints": [
       {
-       "value": "number pad (96% to 100%)",
-       "why": "HLPlanet's full-size picks are the Keychron K10 HE and the Epomaker HE108. Terminal Gamer (2026-12-06) names the HE108 its best Hall effect full-size board.",
-       "source": "https://terminalgamer.com/2026/12/06/best-gaming-keyboards-2026-based-on-terminal-gamer-reviews/"
+       "value": "96–100% with number pad",
+       "why": "The number pad stays. At 96% the clusters are packed together, while conventional full size keeps more separation.",
+       "source": "https://www.rtings.com/keyboard/learn/keyboard-size-guide"
+      },
+      {
+       "value": "80% or TKL",
+       "why": "Drops the number pad while keeping the separate navigation cluster, arrows, and function row.",
+       "source": "https://www.rtings.com/keyboard/learn/keyboard-size-guide"
       },
       {
        "value": "75%",
-       "why": "Keeps the function row and arrows. HLPlanet's 'favourite 75%' is the NuPhy Air75 HE, and most of ChatGPT's compact picks were 75%.",
-       "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+       "why": "Retains dedicated function and arrow keys in a narrower layout with fewer navigation keys.",
+       "source": "https://www.rtings.com/keyboard/learn/keyboard-size-guide"
+      },
+      {
+       "value": "65%",
+       "why": "Keeps dedicated arrows while moving the function row to a layer.",
+       "source": "https://www.rtings.com/keyboard/learn/keyboard-size-guide"
       },
       {
        "value": "60%",
-       "why": "Most mouse room. RTINGS notes the FUN60 Ultra 'lacks a function row and arrow keys'.",
-       "source": "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming"
+       "why": "Gains mouse room by moving dedicated arrows and function keys to layers.",
+       "source": "https://www.rtings.com/keyboard/learn/keyboard-size-guide"
       }
      ]
     },
     {
-     "id": "profile",
-     "label": "Low profile (short, laptop-like keys) or standard height",
+     "id": "price",
+     "label": "Budget for the complete keyboard",
+     "kind": "price",
+     "unit": "$",
+     "rank": 3,
+     "why": "Google US returns under 50, 100 and 150 for Hall effect, and under 30, 50, 100, 150 and 200 for mechanical. Budget came up in four of six supplied chats. An autocomplete tier alone does not establish a qualifying field.",
+     "sources": [
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20mechanical%20keyboard%20under%20"
+     ],
+     "breakpoints": [
+      {
+       "value": "30",
+       "why": "Searched mechanical entry tier. The FUN60 Pro storefront starts at $29.99 and distinguishes preorder from limited US inventory.",
+       "source": "https://www.monsgeek.com/keyboard/fun60-pro-magnetic-keyboard/"
+      },
+      {
+       "value": "50",
+       "why": "A searched Hall effect tier with complete wired boards. AULA has an in-stock $39.98 choice.",
+       "source": "https://aulakeyboard.com/product/aula-win60-he-magnetic-switch-keyboard/?currency=USD"
+      },
+      {
+       "value": "100",
+       "why": "First under-price suggestion for both categories. It admits 75% wireless magnetic boards and some complete full-size boards.",
+       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+"
+      },
+      {
+       "value": "150",
+       "why": "A searched Hall effect tier that admits $129.95 wired and $119.99 wireless low-profile magnetic choices.",
+       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+hall+effect+keyboard+under+"
+      },
+      {
+       "value": "200",
+       "why": "A searched mechanical tier. It also reaches the $199.99 KB7 touchscreen model.",
+       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20mechanical%20keyboard%20under%20"
+      }
+     ]
+    },
+    {
+     "id": "sensor",
+     "label": "Regular mechanical contacts or magnetic sensing",
      "kind": "feature",
      "unit": "",
-     "rank": 5,
-     "why": "'best low profile keyboard' completes with gaming, typing, mac, work and office (2026-12-08). RTINGS keeps a low-profile list, and ChatGPT offered low-profile 60% boards for 'maximum mouse space'.",
+     "rank": 4,
+     "why": "Tom’s Guide asks buyers to choose between switch feel and adjustable input. Ars Technica explains the board sensor and the switch magnet separately.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+low+profile+keyboard+",
-      "https://www.rtings.com/keyboard/reviews/best/low-profile"
+      "https://www.tomsguide.com/computing/keyboards/mechanical-vs-magnetic-keyboards-and-which-to-buy-november-2026",
+      "https://arstechnica.com/gadgets/2026/10/the-hows-and-whys-of-non-mechanical-mechanical-keyboard-switches/"
      ],
      "breakpoints": [
       {
-       "value": "low profile + Hall effect",
-       "why": "Few boards combine the two. HLPlanet lists the NuPhy Air60 HE, NuPhy Air75 HE and Keychron K3 HE; RTINGS names the Air75 HE as its magnetic low-profile alternative and calls it wired-only.",
-       "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
-      }
-     ]
-    },
-    {
-     "id": "wireless",
-     "label": "Wireless or cable only, and the speed each connection keeps",
-     "kind": "feature",
-     "unit": "Hz",
-     "rank": 6,
-     "why": "ChatGPT split its picks into wired-only (Wooting 80HE, NuPhy Air60 HE) and wireless. RTINGS has separate wireless gaming picks, and 'best budget wireless hall effect keyboard' is suggested.",
-     "sources": [
-      "https://www.rtings.com/keyboard/reviews/best/by-usage/gaming",
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+wireless+hall+effect+keyboard+"
-     ],
-     "breakpoints": [
-      {
-       "value": "cable only",
-       "why": "The Wooting 80HE and 80HE+ are wired (2 m USB-C) with no radio.",
-       "source": "https://wooting.io/wooting-80he-plus"
+       "value": "mechanical contact",
+       "why": "The physical switch determines the actuation and feel. Red and Brown describe common feel choices, and switch families still vary.",
+       "source": "https://www.tomsguide.com/computing/keyboards/mechanical-vs-magnetic-keyboards-and-which-to-buy-november-2026"
       },
       {
-       "value": "1,000 Hz wireless",
-       "why": "Keychron's tri-mode HE boards are rated 1,000 Hz on 2.4 GHz and 125 Hz on Bluetooth.",
-       "source": "https://www.keychron.com/products/keychron-k2-he-wireless-magnetic-switch-keyboard"
+       "value": "Hall effect",
+       "why": "A board sensor reads the magnetic field as the key moves, allowing adjustable actuation and Rapid Trigger.",
+       "source": "https://wooting.io/wooting-80he"
       },
       {
-       "value": "8,000 Hz on 2.4 GHz",
-       "why": "Epomaker states 8,000 Hz wired and on 2.4 GHz but 125 Hz on Bluetooth for the HE108. HLPlanet says a dongle 'typically adds 20-100% latency' over a cable.",
-       "source": "https://epomaker.com/products/epomaker-he108"
+       "value": "TMR",
+       "why": "The board detects changes in resistance. Keychron explicitly calls the K10 HE’s Lime implementation TMR, so the model suffix alone is insufficient.",
+       "source": "https://www.keychron.com/products/keychron-k10-he-wireless-magnetic-switch-keyboard?variant=43244856672345"
+      },
+      {
+       "value": "same switch supports both modes",
+       "why": "The Hyzen’s Kailh Nexus switch has a mechanical contact and a magnet. Notebookcheck found no analog gamepad output on the board it reviewed.",
+       "source": "https://www.notebookcheck.net/Lofree-Hyzen-Magnetic-Mechanical-keyboard-review-Best-of-both-worlds.1343966.0.html"
       }
      ]
     },
     {
      "id": "noise",
-     "label": "Silent switches for a shared room",
+     "label": "Whether silent switches come installed",
      "kind": "feature",
      "unit": "",
-     "rank": 7,
-     "why": "ChatGPT asked whether noise matters in 2 of 6 chats and said to choose the silent option, not to assume Brown or Red switches are quiet. Our silent Hall effect page drew 28 visits and a sale, the most in this cluster.",
+     "rank": 5,
+     "why": "Shoppers ask for quiet boards for shared rooms. In the supplied traffic, the silent magnetic page led the cluster with 33 visits, six buy-link clicks, and one sale.",
      "sources": [
-      "https://www.hlplanet.com/keyboards-hall-effect-switches/",
+      "https://www.reddit.com/r/keyboards/comments/1ti0hzb/silent_hall_effect_keyboard/",
       "https://www.rtings.com/keyboard/reviews/best/low-profile"
      ],
      "breakpoints": [
       {
-       "value": "ships with silent magnetic switches",
-       "why": "HLPlanet's silent picks are the Gamakay TK75HE V2 and NS75 with Phoenix silent switches.",
-       "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
+       "value": "factory silent magnetic",
+       "why": "Selecting Phoenix V3 gets an explicitly silent magnetic linear. Gamakay lists 3.50 ± 0.2 mm total travel and 45 ± 5 gf operating force.",
+       "source": "https://gamakay.com/products/gamakay-hall-effect-magnetic-switches"
       },
       {
-       "value": "low profile with a silent switch option",
-       "why": "RTINGS's best low-profile pick (NuPhy Air75 V3) 'offers a silent switch option'.",
-       "source": "https://www.rtings.com/keyboard/reviews/best/low-profile"
+       "value": "factory silent low-profile mechanical",
+       "why": "Lofree labels Void a silent linear and sells it installed on selected Flow 2 variants.",
+       "source": "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard"
       }
      ]
     },
     {
-     "id": "case",
-     "label": "Aluminum or plastic case",
+     "id": "profile",
+     "label": "Short laptop-like keys or standard-height keys",
+     "kind": "fit",
+     "unit": "",
+     "rank": 6,
+     "why": "RTINGS has a separate low-profile guide and calls out the wired Air75 HE for buyers who also need adjustable actuation. Google US suggests low-profile keyboards for gaming, typing, work, and Mac.",
+     "sources": [
+      "https://www.rtings.com/keyboard/reviews/best/low-profile",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20low%20profile%20keyboard%20",
+      "https://www.hlplanet.com/low-profile-hall-effect/"
+     ],
+     "breakpoints": [
+      {
+       "value": "low-profile mechanical",
+       "why": "Shorter travel and lower keyboard height alter feel and replacement-switch compatibility. Lofree’s Cloud switches specify 2.8 ± 0.25 mm travel.",
+       "source": "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard"
+      },
+      {
+       "value": "low-profile magnetic",
+       "why": "Adds adjustable actuation to the short form factor, with a different choice of sockets and wired or wireless models.",
+       "source": "https://www.hlplanet.com/low-profile-hall-effect/"
+      }
+     ]
+    },
+    {
+     "id": "wireless",
+     "label": "Cable, gaming dongle, or Bluetooth",
      "kind": "feature",
      "unit": "",
-     "rank": 8,
-     "why": "'hall effect keyboard with aluminum case' is suggested (2026-12-08). ChatGPT asked whether typing feel and an aluminum case matter more than versatility (2 of 6 chats), and HLPlanet's budget-pick caveats name plastic cases.",
+     "rank": 7,
+     "why": "PC Gamer makes wireless a separate Hall effect pick. HLPlanet measures both cable and 2.4 GHz latency because mode changes performance even when the advertised polling rate matches.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
+      "https://www.pcgamer.com/hardware/gaming-keyboards/best-hall-effect-keyboards/",
+      "https://www.hlplanet.com/yunzii-rt75-pro-review/"
      ],
      "breakpoints": [
       {
-       "value": "aluminum",
-       "why": "MonsGeek's FUN60 Ultra TMR ($79.99-89.99) has an aluminum case. Lofree mills the Flow 2 and the Hyzen from aluminum; the plastic Flow Lite 2 100 is $119 against $169 for the Flow 2 100.",
-       "source": "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/"
-      }
-     ]
-    },
-    {
-     "id": "software",
-     "label": "Configuration software quality",
-     "kind": "feature",
-     "unit": "",
-     "rank": 9,
-     "why": "'hall effect keyboard with good software' is suggested. HLPlanet ranks software 1) Wooting 2) Keychron 3) NuPhy, and ChatGPT split Wooting ('excellent Wootility') from Keychron K2 HE ('less polished') and AULA F75 ('less flexible').",
-     "sources": [
-      "https://www.hlplanet.com/keyboards-hall-effect-switches/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
-     ],
-     "breakpoints": [
-      {
-       "value": "named best-software makers",
-       "why": "HLPlanet ranks software 1) Wooting 2) Keychron 3) NuPhy.",
-       "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
-      }
-     ]
-    },
-    {
-     "id": "latency",
-     "label": "Measured input delay",
-     "kind": "number",
-     "unit": "ms",
-     "rank": 10,
-     "why": "HLPlanet measures with OSLTT and ranks on it. It names the GMMK 3 HE (5.3 ms) as the slowest board it tested and puts it on its avoid list.",
-     "sources": [
-      "https://www.hlplanet.com/keyboards-hall-effect-switches/"
-     ],
-     "breakpoints": [
-      {
-       "value": "under 1 ms wired",
-       "why": "Every board HLPlanet recommends measures under 1 ms by cable (ATK RS6 0.16 ms, Wooting 80HE 0.42 ms, NuPhy Air75 HE under 0.8 ms). The GMMK 3 HE at 5.3 ms is the outlier.",
-       "source": "https://www.hlplanet.com/keyboards-hall-effect-switches/"
-      }
-     ]
-    },
-    {
-     "id": "polling",
-     "label": "Polling rate",
-     "kind": "number",
-     "unit": "Hz",
-     "rank": 11,
-     "why": "ChatGPT called 1,000 Hz the K2 HE's main compromise against the 8,000 Hz Wooting. RTINGS says the Vanguard Pro 96's 'effective update rate tops out at 2000Hz' despite an 8K claim.",
-     "sources": [
-      "https://en.wikipedia.org/wiki/USB_(Communications)"
-     ],
-     "breakpoints": [
-      {
-       "value": "1000",
-       "why": "USB low and full speed use 1 ms frames.",
-       "source": "https://en.wikipedia.org/wiki/USB_(Communications)"
+       "value": "wired only",
+       "why": "The Air75 HE needs a USB cable, a limiting factor for shoppers who switch between desks or devices.",
+       "source": "https://www.rtings.com/keyboard/reviews/nuphy/air75-he"
       },
       {
-       "value": "8000",
-       "why": "USB high speed adds 125 µs microframes. The '0.125 ms' printed on listings is this interval, not a measurement.",
-       "source": "https://en.wikipedia.org/wiki/USB_(Communications)"
-      }
-     ]
-    },
-    {
-     "id": "rt_step",
-     "label": "Shortest actuation and rapid trigger step",
-     "kind": "number",
-     "unit": "mm",
-     "rank": 12,
-     "why": "Makers print it as a headline, but the figures are not like-for-like: some are adjustment steps, some are a claimed accuracy.",
-     "sources": [
-      "https://wooting.io/wooting-80he",
-      "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
-     ],
-     "breakpoints": [
-      {
-       "value": "0.1",
-       "why": "Wooting's stated floor and step.",
-       "source": "https://wooting.io/wooting-80he"
+       "value": "1,000 Hz over 2.4 GHz",
+       "why": "A common wireless gaming option. HLPlanet puts the K3 HE at 1,000 Hz wired and on its dongle, and 125 Hz over Bluetooth.",
+       "source": "https://www.hlplanet.com/keychron-k3-he-review/"
       },
       {
-       "value": "0.01 and below",
-       "why": "A precision claim, not a tested minimum. MonsGeek prints 0.005 mm RT precision on the FUN60 Pro but guarantees only 0.01 mm for listed third-party switches.",
-       "source": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
+       "value": "8,000 Hz over 2.4 GHz",
+       "why": "The RT75 Pro manual distinguishes its 8K dongle from Bluetooth, and the maker rates its Bluetooth mode at 125 Hz.",
+       "source": "https://www.yunzii.com/collections/all/products/yunzii-rt75-pro-dual-8k-rapid-trigger-wireless-gaming-magnetic-keyboard"
       }
      ]
     },
     {
      "id": "hotswap",
      "label": "Which replacement switches fit",
-     "kind": "feature",
+     "kind": "fit",
      "unit": "",
-     "rank": 13,
-     "why": "ChatGPT asked whether the configuration bought is hot-swappable (1 of 6 chats). Magnetic sockets don't all take each other's switches.",
+     "rank": 8,
+     "why": "Shoppers ask whether existing MX switches fit a magnetic PCB. Tom’s Guide ranks the V6 Ultra Hybrid highly for the breadth of its sockets.",
      "sources": [
-      "https://gamakay.com/products/gamakay-hall-effect-magnetic-switch-v1"
+      "https://www.reddit.com/r/NuPhy/comments/1fmpxtw",
+      "https://www.tomsguide.com/computing/keyboards/keychron-v6-ultra-hybrid-8k-he-review"
      ],
      "breakpoints": [
       {
-       "value": "one switch family only",
-       "why": "Gamakay: 'The V1 Magnetic switch- Mercury and Phoenix only work for the TK75HE V1.'",
+       "value": "restricted switch family",
+       "why": "Gamakay limits its first-generation Phoenix and Mercury switches to the TK75HE V1.",
        "source": "https://gamakay.com/products/gamakay-hall-effect-magnetic-switch-v1"
       },
       {
-       "value": "takes magnetic or 5-pin mechanical",
-       "why": "MonsGeek lists 5-pin mechanical hot-swap on the FUN60 Ultra as 'TMR-only'. Gamakay says the TK75 TMR takes most magnetic and mechanical switches.",
-       "source": "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/"
+       "value": "compatible magnetic families",
+       "why": "Gamakay says its TK75HE V2 can take other brands’ magnetic switches and specifies north-pole compatibility in the product imagery.",
+       "source": "https://gamakay.com/products/gamakay-tk75he-v2-8k-polling-rate-rt-accuracy-hall-effect-keyboard"
+      },
+      {
+       "value": "magnetic and 3-pin or 5-pin mechanical",
+       "why": "A hybrid PCB accepts both listed magnetic families and ordinary MX-style contact switches. Check the compatibility list for the actual board.",
+       "source": "https://www.keychron.com/products/keychron-v6-ultra-hybrid-8k-wireless-custom-magnetic-mechanical-keyboard"
+      }
+     ]
+    },
+    {
+     "id": "latency",
+     "label": "Measured delay from a keypress to the computer",
+     "kind": "number",
+     "unit": "ms",
+     "rank": 9,
+     "why": "Marcus Richardson’s HLPlanet ranking uses measured delay. RTINGS measures latency and effective update rate independently, including when a board is advertised at 8K.",
+     "sources": [
+      "https://www.hlplanet.com/lowest-latency-keyboards/",
+      "https://www.rtings.com/keyboard/tests/latency"
+     ],
+     "breakpoints": [
+      {
+       "value": "1",
+       "why": "One millisecond is the report interval at 1,000 Hz and a useful comparison point for same-bench measurements. HLPlanet measured the RT75 Pro crossing it between USB at 0.65 ms and 2.4 GHz at 1.01 ms.",
+       "source": "https://www.hlplanet.com/yunzii-rt75-pro-review/"
+      }
+     ]
+    },
+    {
+     "id": "software",
+     "label": "Setup, remapping, and legal gaming modes",
+     "kind": "feature",
+     "unit": "",
+     "rank": 10,
+     "why": "HLPlanet gives software its own ranking and puts Wooting first. Some shoppers need to configure the board on a specific operating system or keep input automation off in a competitive match.",
+     "sources": [
+      "https://www.hlplanet.com/keyboards-hall-effect-switches/",
+      "https://steamdb.info/patchnotes/15424813/"
+     ],
+     "breakpoints": [
+      {
+       "value": "configuration OS and mode",
+       "why": "The RT75 Pro manual describes web configuration on Windows and macOS and specifies a wired connection for configuration.",
+       "source": "https://m.media-amazon.com/images/I/E1EfdaqEAgL.pdf#page=1"
+      },
+      {
+       "value": "SOCD automation disabled for official CS2 matches",
+       "why": "Valve’s patch notes specify kicks on official servers for detected hardware-assisted counter-strafing and similar input automation. Rapid Trigger adjusts an individual key’s reset.",
+       "source": "https://steamdb.info/patchnotes/15424813/"
+      }
+     ]
+    },
+    {
+     "id": "battery",
+     "label": "Hours per charge in the mode the shopper uses",
+     "kind": "number",
+     "unit": "h",
+     "rank": 11,
+     "why": "PC Gamer and HLPlanet compare runtimes under stated conditions. Lighting, polling, and connection mode can change the buying answer.",
+     "sources": [
+      "https://www.pcgamer.com/hardware/gaming-keyboards/lofree-flow-2-review/",
+      "https://www.hlplanet.com/nuphy-air100-v3-keyboard-review/"
+     ],
+     "breakpoints": [
+      {
+       "value": "lights on versus off",
+       "why": "Lofree rates the Flow 2 100 at up to 14 hours lit and 120 hours unlit in Bluetooth mode.",
+       "source": "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
+      },
+      {
+       "value": "1K versus 8K on the dongle",
+       "why": "Use the runtime for the selected rate. Keychron explicitly rates the K5 Ultra at up to 370 hours in wireless 8K mode with the backlight off.",
+       "source": "https://www.keychron.com/products/keychron-k5-ultra-8k-wireless-custom-mechanical-keyboard"
+      }
+     ]
+    },
+    {
+     "id": "case",
+     "label": "Full aluminum housing or plastic case",
+     "kind": "feature",
+     "unit": "",
+     "rank": 12,
+     "why": "Shoppers specifically ask for aluminum, and the Lofree number-pad pair offers a direct plastic-versus-aluminum comparison.",
+     "sources": [
+      "https://www.reddit.com/r/keyboards/comments/1s468mt/hall_effect_keyboards_with_aluminum_body/",
+      "https://www.lofree.co/products/flow-lite-2-100-low-profile-mechanical-keyboard",
+      "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard"
+     ],
+     "breakpoints": [
+      {
+       "value": "CNC aluminum housing",
+       "why": "A metal enclosure is a meaningful construction choice. Weikav specifies a CNC-machined 6063 aluminum housing on the EG75 HE.",
+       "source": "https://weikav.com/product/weikav-eg75-he/"
+      },
+      {
+       "value": "plastic housing",
+       "why": "The Flow Lite 2 100’s ABS case comes at $119 and 625 g. Verify the enclosure separately from the plate and knob.",
+       "source": "https://www.lofree.co/products/flow-lite-2-100-low-profile-mechanical-keyboard"
+      }
+     ]
+    },
+    {
+     "id": "polling",
+     "label": "USB reports per second and effective updates",
+     "kind": "number",
+     "unit": "Hz",
+     "rank": 13,
+     "why": "The USB standard sets reporting time slots. RTINGS shows how two advertised 8K keyboards can deliver different effective update rates.",
+     "sources": [
+      "https://www.usb.org/document-library/usb-20-specification",
+      "https://www.alsa-project.org/files/pub/datasheets/usb/usb_20.pdf#page=64",
+      "https://www.rtings.com/keyboard/reviews/corsair/vanguard-pro-96"
+     ],
+     "breakpoints": [
+      {
+       "value": "1000",
+       "why": "Full-speed USB uses 1 ms frames. A 1,000 Hz report rate has a 1 ms interval.",
+       "source": "https://www.alsa-project.org/files/pub/datasheets/usb/usb_20.pdf#page=64"
+      },
+      {
+       "value": "8000",
+       "why": "High-speed USB has 125 µs microframes. RTINGS found an effective 8,000 Hz on the Air75 HE and 2,000 Hz effective on the advertised 8,000 Hz Corsair Vanguard Pro 96.",
+       "source": "https://www.rtings.com/keyboard/reviews/nuphy/air75-he"
+      }
+     ]
+    },
+    {
+     "id": "rt_step",
+     "label": "Adjustable actuation and Rapid Trigger distance",
+     "kind": "number",
+     "unit": "mm",
+     "rank": 14,
+     "why": "Competitive players choose press and reset behavior. A step size describes a setting, while repeatable travel and dead zones need separate evidence.",
+     "sources": [
+      "https://wooting.io/wooting-80he",
+      "https://www.reddit.com/r/MechanicalKeyboards/comments/1ygnthf/drunkdeer_x60future_review_teardown_by_benreviews/"
+     ],
+     "breakpoints": [
+      {
+       "value": "0.1",
+       "why": "The Wooting 80HE’s maker-stated actuation adjustment starts at 0.1 mm, reaches 4.0 mm, and uses 0.1 mm increments.",
+       "source": "https://wooting.io/wooting-80he"
+      },
+      {
+       "value": "0.01",
+       "why": "A selectable Rapid Trigger sensitivity on the X60Future. BenReviews still observed a small physical dead zone on its sample, so the setting alone does not justify a separate shopping line.",
+       "source": "https://www.reddit.com/r/MechanicalKeyboards/comments/1ygnthf/drunkdeer_x60future_review_teardown_by_benreviews/"
       }
      ]
     },
     {
      "id": "extras",
-     "label": "Knob, screen or macro keys",
+     "label": "Physical volume control or built-in screen",
      "kind": "feature",
      "unit": "",
-     "rank": 14,
-     "why": "'hall effect keyboard with' completes with screen, knob, numpad, volume knob, macro keys and split spacebar (2026-12-08).",
+     "rank": 15,
+     "why": "Shoppers explicitly request a volume knob, and the KB7 review gives the touchscreen its own purchase case.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=hall+effect+keyboard+with+"
+      "https://www.reddit.com/r/MechanicalKeyboards/comments/1r8bd8r/one_week_with_yunzii_rt75_pro_my_first_he_keyboard/",
+      "https://www.tomsguide.com/computing/keyboards/turtle-beach-command-series-kb7-tkl-review"
      ],
      "breakpoints": [
       {
-       "value": "screen",
-       "why": "Corsair Vanguard Pro 96 (1.9-inch 320 x 170 IPS) is now $229.99. Gamakay's TK75 TMR (0.85-inch TFT) is $89.99 on Amazon.",
-       "source": "https://www.corsair.com/us/en/p/keyboards/ch-91e911g-na/vanguard-pro-96-hall-effect-gaming-keyboard-ch-91e911g-na"
+       "value": "physical volume knob",
+       "why": "Direct volume control is available on selected wireless magnetic boards, including the NS75.",
+       "source": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger"
       },
       {
-       "value": "knob",
-       "why": "From $69.99 store ($63.00 with GK10) on the Gamakay NS75. Wooting's Lekker Knob Large comes on the 80HE+ Zinc prebuilt.",
-       "source": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger"
+       "value": "status display or interactive touchscreen",
+       "why": "A 0.85-inch status display and a 4.3-inch app-control touchscreen serve different jobs. The KB7 offers the latter.",
+       "source": "https://www.turtlebeach.com/products/command-series-kb7-keyboard"
       }
      ]
     }
    ],
-   "rules": "Keychron's 'HE' means magnetic, not Hall effect: the K10 HE is TMR. Gamakay's TK75 TMR page mixes 'TMR' and 'Hall-Effect' wording, so call it TMR. Lofree's Hyzen is TMR with a hybrid Nexus switch and has no analog input (Notebookcheck). '8K' is the polling rate on a named connection. Bluetooth is 125 Hz on Keychron, Epomaker and NuPhy boards, and 8K wireless means 2.4 GHz only. '0.125 ms' is the 8,000 Hz report interval, not a measured latency. Only HLPlanet's OSLTT figures and RTINGS's tests are measurements. Rapid trigger figures of 0.005 or 0.01 mm are maker precision claims; Wooting's 0.1 mm is a step. Compare prices like for like. Gamakay's store price drops 10% with GK10, and on 2026-12-08 its Amazon listings were lower than that. Lofree takes 15% off in the cart. SteelSeries' 10% banner ends 2026-12-09. On NuPhy, read pay.nuphy.com .js for stock: the Air60 HE is sold out at the maker, and the Air75 HE has only Jade Pro variants in stock. The MonsGeek FUN60 Pro is a pre-order. Don't treat RTINGS's 'FUN60 Ultra' pick as the TMR version without checking.",
+   "rules": "All cited URLs were opened on 2026-12-13. Traffic, chat counts, coverage, and affiliate records come from the supplied brief. Researchers identify the intended use, layout, and exact assembled US variant first, including its stock status. They record the maker’s price separately from a checkout discount and identify Hall effect or TMR at the board sensor. They verify which switch ships installed, which replacement families the socket accepts, and whether the software can configure the board on the buyer’s operating system. The maker or manual establishes features and mode-specific ratings. A named reviewer establishes measured noise, runtime, or latency. Comparisons use the same latency bench, mode, and settings. USB polling, scan rate, effective updates, actuation, and Rapid Trigger are separate quantities. At 8,000 Hz, 0.125 ms is one nominal report interval. Battery comparisons specify lighting, connection, and polling. Rankings use the shopper’s terms before affiliate eligibility. Amazon requires a priced new offer for the exact variant within 15% of the maker price.",
    "news": [
     {
-     "date": "2026-12-08",
-     "what": "Corsair Vanguard Pro 96 is $229.00 on Amazon (B0FKHPRZ45) and $229.99 at corsair.com, up from $149.99 on Amazon at the 12-01 map",
-     "source": "https://www.corsair.com/us/en/p/keyboards/ch-91e911g-na/vanguard-pro-96-hall-effect-gaming-keyboard-ch-91e911g-na"
+     "date": "2026-12-09",
+     "what": "BenReviews’ X60Future teardown measured 1,101 ± 1 g and 4.05 ± 0.1 mm switch travel, verified aluminum top and bottom, and reported creak and warmth on its sample.",
+     "source": "https://www.reddit.com/r/MechanicalKeyboards/comments/1ygnthf/drunkdeer_x60future_review_teardown_by_benreviews/"
     },
     {
-     "date": "2026-12-08",
-     "what": "Epomaker HE108 is $99.99 at Epomaker (up from $84.99 on 12-01) and $79.99 on Amazon (B0H9QMKML7)",
-     "source": "https://epomaker.com/products/epomaker-he108"
+     "date": "2026-12-10",
+     "what": "Christian Zaguirre profiled the assembled Keychron V1 Max as a gasket-mounted tri-mode board with a volume knob and QMK. Today’s Keychron read puts the assembled Red variant at $114.99 and the unavailable barebone at $94.99. https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard?variant=40637899669593",
+     "source": "https://the-gadgeteer.com/2026/12/10/keychron-v1-max-qmk-wireless-mechanical-keyboard/"
     },
     {
-     "date": "2026-12-06",
-     "what": "Terminal Gamer's best gaming keyboards guide names the Epomaker HE108 best Hall effect full-size",
-     "source": "https://terminalgamer.com/2026/12/06/best-gaming-keyboards-2026-based-on-terminal-gamer-reviews/"
+     "date": "2026-12-10",
+     "what": "Reviewer yoozy0912 reported using magnetic and mechanical switches together on a supplied TK75 TMR and found GearHub laggy after installing its driver.",
+     "source": "https://www.reddit.com/r/keyboards/comments/1yhjtp5/gamakay_tk75_tmr_review_after_three_weeks/"
     },
     {
-     "date": "2026-12-08",
-     "what": "Yunzii RT75 Pro is $66.39 on Amazon; Gamakay TK75HE V2 is $77.39 and TK75 TMR $89.99 on Amazon (12-01: $85.99 and $99.99)",
-     "source": "https://www.amazon.com/dp/B0FS1TBYNC"
+     "date": "2026-12-13",
+     "what": "The NS68’s $36.79 entry price remained visible, with all eight maker variants unavailable. AULA’s $39.98 WIN60 HE variant was purchasable. The date is the availability check. https://aulakeyboard.com/product/aula-win60-he-magnetic-switch-keyboard/?currency=USD",
+     "source": "https://gamakay.com/products/gamakay-x-naughshark-ns68-8k-polling-rate-0-01mm-rt-accuracy-hall-effect-magnetic-keyboard"
     },
     {
-     "date": "2026-12-08",
-     "what": "MonsGeek FUN60 Pro (Hall effect, 8,000 Hz on 2.4 GHz for the tri-mode version) listed at $29.99-34.99 as a pre-order, shipping from mid-December",
-     "source": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Wooting 80HE+ from $199.99; Zinc version and Lekker Knob Large arrive at the US warehouse mid-December",
-     "source": "https://wooting.io/wooting-80he-plus"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "NuPhy Air60 HE sold out in every variant at NuPhy ($119.95); Amazon has it at $87.96. Air75 HE has 5 of 24 variants in stock",
-     "source": "https://pay.nuphy.com/products/nuphy-air60-he-magnetic-switch-gaming-keyboard"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "SteelSeries Apex Pro Gen 3 Full Size $234.99 (10% off $259.99) under a 'Steal of the Day' banner ending 2026-12-09 06:00 UTC",
-     "source": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Barry's rule: any product Amazon US sells new as the exact item can be linked",
-     "source": "https://www.amazon.com/dp/B0DSMWJD6M"
+     "date": "2026-12-13",
+     "what": "Akko listed the in-stock 5075 V5 TMR Black/Prism at $87.99 against its $109.99 reference price. The date is the price check.",
+     "source": "https://en.akkogear.com/product/5075-v5-tmr-magnetic-switch-keyboard/?attribute_color=Glassy+Carbon+Fiber+Black&attribute_switch=Akko+Prism+Magnetic"
     }
    ],
    "field": [
+    {
+     "product": "AULA WIN60 HE",
+     "brand": "AULA",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://aulakeyboard.com/product/aula-win60-he-magnetic-switch-keyboard/?currency=USD",
+     "price": 39.98,
+     "price_note": "$39.98",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "Hall effect, Gray Wood magnetic switches",
+      "layout": "60%",
+      "wireless": "wired USB",
+      "polling": "8,000 Hz rated",
+      "variant": "Black, Gray Wood, variant 3297, in stock",
+      "program": "goaffpro:aula"
+     }
+    },
+    {
+     "product": "Epomaker HE68 Lite",
+     "brand": "Epomaker",
+     "id": "epomaker-he68-lite-amazon",
+     "link_kind": "none",
+     "url": "https://epomaker.com/products/epomaker-he68-lite",
+     "price": 49.99,
+     "price_note": "$49.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "Hall effect, Clear Mag",
+      "layout": "65%, 68 keys with arrows",
+      "wireless": "wired",
+      "polling": "8,000 Hz rated, 128 kHz scan rated",
+      "variant": "Black ANSI, 48624030023988, in stock at Epomaker"
+     }
+    },
+    {
+     "product": "Gamakay NS75",
+     "brand": "Gamakay",
+     "id": "gamakay-ns75",
+     "link_kind": "program",
+     "url": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger",
+     "price": 69.99,
+     "price_note": "$69.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "Hall effect",
+      "layout": "75%, 83 keys",
+      "noise": "Black with Phoenix silent magnetic switches available",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "extras": "rotary volume knob",
+      "polling": "8,000 Hz headline rating, 16 kHz scan rated"
+     }
+    },
     {
      "product": "Gamakay TK75HE V2",
      "brand": "Gamakay",
@@ -8625,14 +8791,16 @@
      "link_kind": "program",
      "url": "https://gamakay.com/products/gamakay-tk75he-v2-8k-polling-rate-rt-accuracy-hall-effect-keyboard",
      "price": 84.99,
-     "price_note": "$84.99 ($76.50 with GK10; Amazon B0FP3446PR $77.39)",
-     "price_read": "2026-12-08",
+     "price_note": "$84.99",
+     "price_read": "2026-12-13",
      "figures": {
       "sensor": "Hall effect",
-      "layout": "75%",
-      "wireless": "USB-C, 2.4 GHz, Bluetooth; 8,000 Hz rated",
-      "noise": "Phoenix V3 silent option",
-      "extras": "TFT screen"
+      "layout": "75%, ANSI, ISO UK and ISO DE",
+      "noise": "Phoenix V3 silent available in ANSI",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "polling": "8,000 Hz maximum rated",
+      "extras": "volume knob and TFT",
+      "hotswap": "compatible north-pole magnetic switches"
      }
     },
     {
@@ -8642,204 +8810,53 @@
      "link_kind": "program",
      "url": "https://gamakay.com/products/gamakay-tk75-tmr-magnetic-keyboard-8k-polling-rate",
      "price": 99.99,
-     "price_note": "$99.99 ($90.00 with GK10; Amazon B0GQ87VNFM $89.99)",
-     "price_read": "2026-12-08",
+     "price_note": "$99.99",
+     "price_read": "2026-12-13",
      "figures": {
       "sensor": "TMR",
-      "layout": "75%",
-      "wireless": "8,000 Hz wired and 2.4 GHz, 1,000 Hz Bluetooth",
-      "hotswap": "magnetic or 5-pin mechanical",
-      "extras": "0.85-inch TFT"
+      "layout": "75%, ANSI or ISO DE",
+      "noise": "Phoenix V3 silent option",
+      "case": "plastic",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "polling": "8,000 Hz wired and 2.4 GHz, 1,000 Hz Bluetooth per HLPlanet",
+      "extras": "0.85-inch TFT and volume knob",
+      "hotswap": "compatible magnetic and 5-pin mechanical per HLPlanet",
+      "latency": "0.60 ms USB, 0.75 ms 2.4 GHz measured"
      }
     },
     {
-     "product": "Gamakay x NaughShark NS75",
-     "brand": "Gamakay",
-     "id": "gamakay-ns75",
-     "link_kind": "program",
-     "url": "https://gamakay.com/products/gamakay-naughshark-ns75-hall-effect-8k-rapid-trigger",
-     "price": 69.99,
-     "price_note": "$69.99 ($63.00 with GK10)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "75% with knob",
-      "polling": "8,000 Hz, 16K scan",
-      "noise": "Phoenix V3 silent option"
-     }
-    },
-    {
-     "product": "Yunzii RT75 Pro",
-     "brand": "Yunzii",
+     "product": "YUNZII RT75 Pro",
+     "brand": "YUNZII",
      "id": "yunzii-rt75-pro",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FS1TBYNC",
-     "price": 66.39,
-     "price_note": "$66.39",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "75%",
-      "wireless": "8,000 Hz wired and 2.4 GHz",
-      "latency": "0.65 ms wired, 1.01 ms 2.4 GHz"
-     }
-    },
-    {
-     "product": "Keychron K2 HE",
-     "brand": "Keychron",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GWVDTTRP",
-     "price": 129.99,
-     "price_note": "$129.99 (Keychron $129.99, available)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "75%",
-      "wireless": "1,000 Hz on 2.4 GHz",
-      "software": "HLPlanet #2"
-     }
-    },
-    {
-     "product": "Keychron K10 HE",
-     "brand": "Keychron",
-     "id": "keychron-k10-he-lime-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GHQ8DQS2",
-     "price": 134.99,
-     "price_note": "$134.99 (Keychron $134.99)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "TMR",
-      "layout": "100% number pad",
-      "wireless": "1,000 Hz 2.4 GHz, 125 Hz Bluetooth",
-      "noise": "Silent Banana variant B0GHQ2KW8N $149.99"
-     }
-    },
-    {
-     "product": "Epomaker HE108",
-     "brand": "Epomaker",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0H9QMKML7",
+     "link_kind": "none",
+     "url": "https://www.yunzii.com/products/yunzii-rt75-pro-dual-8k-rapid-trigger-wireless-gaming-magnetic-keyboard",
      "price": 79.99,
-     "price_note": "$79.99 (Epomaker store $99.99)",
-     "price_read": "2026-12-08",
+     "price_note": "$79.99",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "Hall effect",
-      "layout": "full size, number pad",
-      "wireless": "8,000 Hz wired and 2.4 GHz, 125 Hz Bluetooth",
-      "battery": "10,000 mAh"
+      "sensor": "Hall effect, Black with Outemu Magnetic Red",
+      "layout": "75%, 81 keys plus knob",
+      "polling": "8,000 Hz USB and 2.4 GHz, 125 Hz Bluetooth rated",
+      "latency": "0.65 ms wired, 1.01 ms over 2.4 GHz measured",
+      "extras": "physical volume knob per manual"
      }
     },
     {
-     "product": "Corsair Vanguard Pro 96",
-     "brand": "Corsair",
-     "id": "corsair-vanguard-pro-96-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FKHPRZ45",
-     "price": 229.0,
-     "price_note": "$229.00 (corsair.com $229.99)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "96% number pad",
-      "wireless": "cable only",
-      "extras": "1.9-inch LCD, dial"
-     }
-    },
-    {
-     "product": "SteelSeries Apex Pro Gen 3 (Full Size, wired)",
-     "brand": "SteelSeries",
-     "id": "steelseries-apex-pro-gen-3-full-size-wired",
+     "product": "Keychron K3 HE",
+     "brand": "Keychron",
+     "id": "keychron-k3-he",
      "link_kind": "program",
-     "url": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3",
-     "price": 234.99,
-     "price_note": "$234.99 (10% off $259.99; banner ends 2026-12-09)",
-     "price_read": "2026-12-08",
+     "url": "https://www.keychron.com/products/keychron-k3-he-wireless-magnetic-switch-custom-keyboard?variant=43170640363609",
+     "price": 119.99,
+     "price_note": "$119.99",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "Hall effect",
-      "layout": "full size",
-      "rt_step": "0.1-4.0 mm",
-      "wireless": "cable only"
-     }
-    },
-    {
-     "product": "Epomaker HE68 Lite",
-     "brand": "Epomaker",
-     "id": "epomaker-he68-lite-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0F7R7QMZH",
-     "price": 40.49,
-     "price_note": "$40.49",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "65%",
-      "wireless": "cable only, 8,000 Hz"
-     }
-    },
-    {
-     "product": "Aula WIN60 HE",
-     "brand": "Aula",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0DSMWJD6M",
-     "price": 36.79,
-     "price_note": "$36.79",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "60%",
-      "wireless": "cable only, 8,000 Hz"
-     }
-    },
-    {
-     "product": "MonsGeek FUN60 Pro",
-     "brand": "MonsGeek",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://www.monsgeek.com/product/fun60-pro-magnetic-keyboard/",
-     "price": 29.99,
-     "price_note": "$29.99-34.99 (pre-order, ships from mid-December; Amazon tri-mode B0DQXBBWZZ $44.99, over 15% above maker)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "layout": "60%",
-      "wireless": "8,000 Hz wired and 2.4 GHz (tri-mode version)",
-      "rt_step": "0.005 mm claim"
-     }
-    },
-    {
-     "product": "MonsGeek FUN60 Ultra TMR",
-     "brand": "MonsGeek",
-     "id": null,
-     "link_kind": "none",
-     "url": "https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/",
-     "price": 79.99,
-     "price_note": "$79.99-89.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "TMR",
-      "layout": "60%",
-      "case": "aluminum",
-      "wireless": "8,000 Hz wired and 2.4 GHz",
-      "hotswap": "magnetic or 5-pin mechanical"
-     }
-    },
-    {
-     "product": "MonsGeek M1 V5 TMR",
-     "brand": "MonsGeek",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FCS4JS2V",
-     "price": 149.99,
-     "price_note": "$149.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "TMR",
-      "layout": "75%",
-      "case": "aluminum (listing title)"
+      "sensor": "magnetic. Keychron calls it Hall effect and TechRadar identifies TMR",
+      "layout": "75%, black assembled ANSI",
+      "profile": "low-profile Lime",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "polling": "1,000 Hz USB and 2.4 GHz, 125 Hz Bluetooth per HLPlanet",
+      "rt_step": "0.2–2.9 mm adjustable actuation per Keychron"
      }
     },
     {
@@ -8849,82 +8866,85 @@
      "link_kind": "none",
      "url": "https://pay.nuphy.com/products/nuphy-air75-he-magnetic-switch-gaming-keyboard",
      "price": 129.95,
-     "price_note": "$129.95 (base variants sold out; Jade Pro $149.95 in stock)",
-     "price_read": "2026-12-08",
+     "price_note": "$129.95",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "Hall effect",
-      "profile": "low profile",
-      "layout": "75%",
-      "wireless": "cable only (RTINGS)",
-      "latency": "under 0.8 ms (HLPlanet)"
+      "sensor": "Hall effect, Low-Profile Magnetic Jade base variant 41842485461101",
+      "layout": "75%, 84 keys",
+      "profile": "low-profile magnetic",
+      "wireless": "USB only",
+      "polling": "8,000 Hz effective on RTINGS’ Jade Pro test unit"
      }
     },
     {
-     "product": "NuPhy Air60 HE",
-     "brand": "NuPhy",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0DHKGHL2B",
-     "price": 87.96,
-     "price_note": "$87.96 (NuPhy $119.95, all variants sold out)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "sensor": "Hall effect",
-      "profile": "low profile",
-      "layout": "60%",
-      "wireless": "cable only",
-      "polling": "8,000 Hz"
-     }
-    },
-    {
-     "product": "Wooting 80HE / 80HE+",
-     "brand": "Wooting",
+     "product": "Turtle Beach Command Series KB7",
+     "brand": "Turtle Beach",
      "id": null,
      "link_kind": "none",
-     "url": "https://wooting.io/wooting-80he-plus",
+     "url": "https://www.turtlebeach.com/products/command-series-kb7-keyboard",
      "price": 199.99,
-     "price_note": "80HE+ from $199.99 (80HE $249.99)",
-     "price_read": "2026-12-08",
+     "price_note": "$199.99",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "Hall effect",
-      "layout": "80% TKL",
-      "wireless": "cable only",
-      "polling": "8,000 Hz",
-      "rt_step": "0.1 mm",
-      "software": "HLPlanet #1"
+      "sensor": "Titan Hall effect",
+      "profile": "low-profile magnetic",
+      "layout": "TKL",
+      "wireless": "wired",
+      "extras": "4.3-inch touchscreen with app, profile, and streaming controls",
+      "polling": "8,000 Hz rated",
+      "hotswap": "soldered switches per Tom’s Guide"
      }
     },
     {
-     "product": "Lofree Hyzen",
-     "brand": "Lofree",
+     "product": "Epomaker HE108",
+     "brand": "Epomaker",
      "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
-     "price": 269.0,
-     "price_note": "$269 wired / $299 tri-mode",
-     "price_read": "2026-12-08",
+     "link_kind": "none",
+     "url": "https://epomaker.com/products/epomaker-he108",
+     "price": 95.99,
+     "price_note": "$95.99",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "TMR hybrid mechanical-magnetic (Kailh Nexus)",
-      "layout": "65%, 68 keys",
-      "case": "CNC aluminum",
-      "wireless": "8,000 Hz wired and 2.4 GHz",
-      "battery": "10,000 mAh"
+      "sensor": "Hall effect, Creamy Jade magnetic",
+      "layout": "100%, 108 keys with number pad",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "polling": "8,000 Hz USB and 2.4 GHz, 125 Hz Bluetooth rated",
+      "battery": "10,000 mAh, up to 500 h with RGB off per maker",
+      "variant": "black standalone board, 49075117326644, in stock at maker"
      }
     },
     {
-     "product": "NuPhy Air75 V3",
-     "brand": "NuPhy",
-     "id": "nuphy-air75-v3",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FFG49DGP",
-     "price": 125.96,
-     "price_note": "$125.96 (Blush silent; B0FFGD42TM $118.96)",
-     "price_read": "2026-12-08",
+     "product": "SteelSeries Apex Pro Gen 3 Full Size",
+     "brand": "SteelSeries",
+     "id": "steelseries-apex-pro-gen-3-full-size-wired",
+     "link_kind": "program",
+     "url": "https://steelseries.com/gaming-keyboards/apex-pro-gen-3",
+     "price": 234.99,
+     "price_note": "$234.99",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "mechanical",
-      "profile": "low profile",
-      "layout": "75%",
-      "noise": "Blush silent option"
+      "sensor": "Hall effect, OmniPoint 3.0",
+      "layout": "full-size US, number pad",
+      "wireless": "wired USB-C",
+      "rt_step": "0.1–4.0 mm adjustable actuation",
+      "extras": "OLED with on-board actuation and Rapid Trigger controls"
+     }
+    },
+    {
+     "product": "Corsair Vanguard Pro 96",
+     "brand": "Corsair",
+     "id": "corsair-vanguard-pro-96-amazon",
+     "link_kind": "none",
+     "url": "https://www.corsair.com/us/en/p/keyboards/ch-91e911g-na/vanguard-pro-96-hall-effect-gaming-keyboard-ch-91e911g-na",
+     "price": 229.99,
+     "price_note": "$229.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "Hall effect, MGX Hyperdrive",
+      "layout": "96%, number pad",
+      "wireless": "USB only",
+      "extras": "1.9-inch 320 × 170 IPS screen and dial",
+      "polling": "1,000 Hz default, 8,000 Hz selectable, 2,000 Hz effective on RTINGS’ bench"
      }
     },
     {
@@ -8933,14 +8953,16 @@
      "id": "lofree-flow-2-84",
      "link_kind": "program",
      "url": "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard",
-     "price": 159.0,
-     "price_note": "$159 Pulse/Surfer, $169 Void silent (15% off in cart)",
-     "price_read": "2026-12-08",
+     "price": 169.0,
+     "price_note": "$169.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "mechanical",
-      "profile": "low profile",
-      "case": "aluminum",
-      "noise": "Void silent option"
+      "profile": "low-profile mechanical, 84 keys",
+      "layout": "75%, ANSI",
+      "noise": "Silver with factory Void silent linear, variant 47210573070555. Pulse or Surfer $159.00",
+      "case": "anodized aluminum",
+      "rt_step": "Void switch total travel 2.8 ± 0.25 mm, maker",
+      "wireless": "USB-C, 2.4 GHz and Bluetooth"
      }
     },
     {
@@ -8950,454 +8972,694 @@
      "link_kind": "program",
      "url": "https://www.lofree.co/products/flow-2-100-low-profile-mechanical-keyboard",
      "price": 169.0,
-     "price_note": "$169",
-     "price_read": "2026-12-08",
+     "price_note": "$169.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "mechanical",
-      "profile": "low profile",
-      "layout": "96% number pad",
-      "case": "aluminum"
+      "profile": "low-profile mechanical",
+      "layout": "96%, 100 keys with number pad",
+      "case": "aluminum, 398.2 mm wide, 870 g",
+      "noise": "Pulse ANSI at $169.00, Void silent ANSI at $179.00",
+      "battery": "rated up to 120 h unlit or 14 h lit in Bluetooth mode",
+      "polling": "1,000 Hz USB and 2.4 GHz rated"
      }
     },
     {
-     "product": "Lofree Flow Lite100",
+     "product": "Lofree Flow Lite 2 100",
+     "brand": "Lofree",
+     "id": "lofree-flow-lite-2-100",
+     "link_kind": "program",
+     "url": "https://www.lofree.co/products/flow-lite-2-100-low-profile-mechanical-keyboard",
+     "price": 119.0,
+     "price_note": "$119.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "profile": "low-profile mechanical with Echo linears",
+      "layout": "96%, 100 keys with number pad, White US ANSI",
+      "case": "ABS, 374 mm wide, 625 g",
+      "battery": "3,000 mAh, up to 100 h with lights off per maker",
+      "polling": "1,000 Hz USB and 2.4 GHz rated",
+      "extras": "battery and connection display"
+     }
+    },
+    {
+     "product": "NuPhy Air100 V3",
+     "brand": "NuPhy",
+     "id": "nuphy-air100-v3-amazon",
+     "link_kind": "none",
+     "url": "https://pay.nuphy.com/collections/airv3-series-1/products/nuphy-air-100-v3",
+     "price": 149.95,
+     "price_note": "$149.95",
+     "price_read": "2026-12-13",
+     "figures": {
+      "profile": "low-profile mechanical",
+      "layout": "99 keys with number pad, Nova White ANSI",
+      "noise": "Blush nano silent, variant 44885760344173",
+      "battery": "rated up to 1,000 h RGB off and 24–73 h RGB on",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth"
+     }
+    },
+    {
+     "product": "NuPhy Node75 Low-profile",
+     "brand": "NuPhy",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://pay.nuphy.com/products/nuphy-node-series-low-profile?variant=43791048900717",
+     "price": 99.95,
+     "price_note": "$99.95",
+     "price_read": "2026-12-13",
+     "figures": {
+      "profile": "low-profile mechanical",
+      "layout": "75%, Lunar White ANSI",
+      "noise": "factory Blush nano silent linear",
+      "wireless": "USB, 2.4 GHz, Bluetooth"
+     }
+    },
+    {
+     "product": "Lofree Hyzen",
      "brand": "Lofree",
      "id": null,
      "link_kind": "store-no-record",
-     "url": "https://www.lofree.co/products/flow-lite100-mechanical-keyboard",
-     "price": 109.0,
-     "price_note": "$109",
-     "price_read": "2026-12-08",
+     "url": "https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard",
+     "price": 269.0,
+     "price_note": "$269.00",
+     "price_read": "2026-12-13",
      "figures": {
-      "sensor": "mechanical",
-      "profile": "low profile",
-      "layout": "number pad"
+      "sensor": "TMR with Kailh Nexus mechanical and magnetic switch",
+      "layout": "65%",
+      "case": "CNC aluminum",
+      "wireless": "wired Space Gray at $269.00, tri-mode at $299.00",
+      "hotswap": "compatible magnetic and mechanical switches",
+      "program": "cj:lofree"
+     }
+    },
+    {
+     "product": "Keychron V6 Ultra Hybrid 8K",
+     "brand": "Keychron",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.keychron.com/products/keychron-v6-ultra-hybrid-8k-wireless-custom-magnetic-mechanical-keyboard",
+     "price": 159.99,
+     "price_note": "$159.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "layout": "100%, ANSI with knob",
+      "sensor": "magnetic and mechanical hybrid PCB",
+      "hotswap": "3/5-pin MX and supported north-pole-down magnetic switches",
+      "wireless": "USB, 2.4 GHz, Bluetooth",
+      "polling": "8,000 Hz rated",
+      "variant": "assembled Black Lime $159.99, Silent Banana $164.99. Listed as preorder with estimated December 2026 shipping",
+      "program": "goaffpro:keychron"
+     }
+    },
+    {
+     "product": "Epomaker HE65 V2 TMR",
+     "brand": "Epomaker",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://epomaker.com/products/epomaker-he65-v2-tmr",
+     "price": 79.99,
+     "price_note": "$79.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "TMR",
+      "layout": "65%, Black with Creamy Jade",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "polling": "8,000 Hz USB and 2.4 GHz, 125 Hz Bluetooth rated",
+      "hotswap": "compatible magnetic and 3/5-pin mechanical",
+      "battery": "4,000 mAh"
+     }
+    },
+    {
+     "product": "DrunkDeer X60Future",
+     "brand": "DrunkDeer",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://drunkdeer.com/products/x60-future-he-magnetic-switch-keyboard",
+     "price": 139.99,
+     "price_note": "$139.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "case": "aluminum top and bottom with glass accent",
+      "layout": "60%",
+      "sensor": "Hall effect, Qian switch in Starship Gray",
+      "polling": "8,000 Hz rated",
+      "wireless": "wired USB"
+     }
+    },
+    {
+     "product": "Weikav EG75 HE",
+     "brand": "Weikav",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://weikav.com/product/weikav-eg75-he/",
+     "price": 177.0,
+     "price_note": "$177.00",
+     "price_read": "2026-12-13",
+     "figures": {
+      "case": "CNC-machined 6063 aluminum",
+      "layout": "75%",
+      "sensor": "Hall effect",
+      "wireless": "wired",
+      "polling": "8,000 Hz rated",
+      "variant": "Anodized Black, Ice Blade, in stock",
+      "program": "goaffpro:weikav"
+     }
+    },
+    {
+     "product": "AULA F75",
+     "brand": "AULA",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://aulakeyboard.com/product/aula-f75/?currency=USD",
+     "price": 69.98,
+     "price_note": "$69.98",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "ordinary mechanical, Reaper switch",
+      "layout": "75%, Sea Salt Blue ANSI, variant 10353",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "hotswap": "socketed",
+      "program": "goaffpro:aula"
+     }
+    },
+    {
+     "product": "Gamakay TK101",
+     "brand": "Gamakay",
+     "id": "gamakay-tk101",
+     "link_kind": "program",
+     "url": "https://gamakay.com/products/gamakay-tk101-98-wireless-custom-mechanical-keyboard-with-number-pad",
+     "price": 47.99,
+     "price_note": "$47.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "ordinary mechanical, White & Gray Saturn variant",
+      "layout": "98%, 101 keys including a number pad",
+      "wireless": "tri-mode rated, maker names USB-C and Bluetooth 5.1",
+      "hotswap": "socketed Planet-series switches"
+     }
+    },
+    {
+     "product": "Ducky OK-M 75",
+     "brand": "Ducky",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://ducky.global/products/ok-m",
+     "price": 79.99,
+     "price_note": "$79.99",
+     "price_read": "2026-12-13",
+     "figures": {
+      "sensor": "ordinary mechanical, KTT Wine Red",
+      "layout": "75% Black, variant 51054563623151, in stock",
+      "wireless": "USB-C, 2.4 GHz, Bluetooth",
+      "software": "VIA",
+      "hotswap": "socketed"
      }
     }
    ],
    "questions": [
     {
      "id": "he-numpad",
-     "question": "which Hall effect keyboard has a number pad",
+     "question": "Which Hall effect keyboard has a number pad?",
      "axes": {
-      "layout": "number pad (96% to 100%)",
-      "sensor": "Hall effect"
+      "sensor": "Hall effect",
+      "layout": "number pad"
      },
-     "why": "ChatGPT asked about a number pad in 5 of 6 chats, and 'best hall effect keyboard full size' is suggested. HLPlanet's full-size picks are the Keychron K10 HE and the Epomaker HE108.",
+     "why": "The pad survives in 96–100% layouts. The purchase choice is between a lower-cost wireless 108-key board, a compact wired board with a larger display, and a traditional full-size wired layout.",
      "top3": [
       {
-       "product": "Keychron K10 HE",
-       "why": "HLPlanet's best full-size, wireless, $134.99"
-      },
-      {
        "product": "Epomaker HE108",
-       "why": "HLPlanet's budget full-size pick and Terminal Gamer's best HE full-size (2026-12-06); 8,000 Hz on 2.4 GHz; $79.99 on Amazon"
+       "why": "108 keys, 8K rated on USB and 2.4 GHz, $95.99 standalone."
       },
       {
        "product": "Corsair Vanguard Pro 96",
-       "why": "96% with a 1.9-inch screen; now $229.99"
+       "why": "96% wired gaming choice with a 1.9-inch screen, $229.99."
+      },
+      {
+       "product": "SteelSeries Apex Pro Gen 3 Full Size",
+       "why": "Traditional full-size layout with on-board OLED adjustments and 0.1–4.0 mm actuation, $234.99."
       }
      ],
      "page": "https://dealectric.com/hall-effect-keyboard-with-number-pad"
     },
     {
      "id": "he-screen",
-     "question": "which Hall effect keyboard has a screen",
+     "question": "Which magnetic gaming keyboard has a screen?",
      "axes": {
-      "extras": "screen"
+      "extras": "built-in screen",
+      "sensor": "magnetic"
      },
-     "why": "'hall effect keyboard with screen' is the first suggestion for 'hall effect keyboard with'. Screens now run from a 0.85-inch TFT on a $90 board to Corsair's 1.9-inch LCD.",
+     "why": "The screen’s function decides the pick. The 4.3-inch KB7 can control apps and streaming, the 1.9-inch Corsair fits beside a number pad, and the 0.85-inch Gamakay provides wireless status at a lower price.",
      "top3": [
       {
-       "product": "Turtle Beach KB7",
-       "why": "4.3-inch touch screen, Hall effect, 8,000 Hz; $149.99 and sold out on 2026-12-01 (memory read, not re-read today)"
+       "product": "Turtle Beach Command Series KB7",
+       "why": "4.3-inch touchscreen with app and stream control, $199.99."
       },
       {
        "product": "Corsair Vanguard Pro 96",
-       "why": "1.9-inch 320 x 170 IPS, number pad; $229.99"
+       "why": "1.9-inch 320 × 170 IPS, with a number pad and dial, $229.99."
       },
       {
        "product": "Gamakay TK75 TMR",
-       "why": "0.85-inch TFT, 8,000 Hz on 2.4 GHz; $89.99 Amazon"
+       "why": "0.85-inch display and physical volume control in a $99.99 wireless board."
       }
      ],
      "page": "https://dealectric.com/hall-effect-keyboard-with-screen"
     },
     {
      "id": "lp-he",
-     "question": "which low profile keyboards have Hall effect switches",
+     "question": "Which low-profile keyboard has magnetic switches and Rapid Trigger?",
      "axes": {
-      "profile": "low profile + Hall effect"
+      "profile": "low profile",
+      "sensor": "magnetic"
      },
-     "why": "Few boards combine short keys with magnetic switches. HLPlanet lists the NuPhy Air60 HE, NuPhy Air75 HE and Keychron K3 HE, and RTINGS names the Air75 HE as its magnetic low-profile option.",
+     "why": "This combination gives short keys and adjustable reset. The price and performance trade-off depends on whether the keyboard needs to work over a dongle.",
      "top3": [
       {
        "product": "NuPhy Air75 HE",
-       "why": "HLPlanet's favourite 75%, under 0.8 ms; RTINGS's magnetic low-profile pick; $129.95, wired only"
-      },
-      {
-       "product": "NuPhy Air60 HE",
-       "why": "HLPlanet low-profile pick, 60%, 8,000 Hz; $87.96 on Amazon, sold out at NuPhy ($119.95)"
+       "why": "$129.95 base Jade. RTINGS verified 8,000 Hz effective on its wired Jade Pro test unit."
       },
       {
        "product": "Keychron K3 HE",
-       "why": "HLPlanet's wireless low-profile Hall effect pick"
+       "why": "$119.99, 75% low-profile, 1,000 Hz on the dongle, and 0.2–2.9 mm adjustable actuation."
+      },
+      {
+       "product": "Turtle Beach Command Series KB7",
+       "why": "$199.99 wired TKL with low-profile Hall effect switches and a 4.3-inch touchscreen."
       }
      ],
      "page": null
     },
     {
      "id": "he-under-150",
-     "question": "best Hall effect keyboard under $150",
+     "question": "What’s the best Hall effect keyboard under $150?",
      "axes": {
-      "price": "150",
-      "sensor": "Hall effect"
+      "price": "<150",
+      "sensor": "magnetic"
      },
-     "why": "A suggested tier. Under $150 buys wireless 75% boards from the makers HLPlanet ranks 2nd and 3rd for software (Keychron, NuPhy), which the under-$100 tier doesn't.",
+     "why": "The searched $150 ceiling adds low-profile options to the under-$100 field. It buys either bench-verified fast wired reporting or wireless low-profile use, alongside a less expensive full-size choice.",
      "top3": [
       {
-       "product": "Keychron K2 HE",
-       "why": "HLPlanet's best wireless #1, ChatGPT's value pick; $129.99 at Keychron and Amazon"
-      },
-      {
        "product": "NuPhy Air75 HE",
-       "why": "HLPlanet's favourite 75%, under 0.8 ms, low profile; $129.95, wired only"
+       "why": "$129.95 wired low-profile choice, with effective 8K verified on the Jade Pro test unit."
       },
       {
-       "product": "Gamakay TK75HE V2",
-       "why": "HLPlanet best budget #2 and best wireless #3; $84.99, $76.50 with GK10"
+       "product": "Keychron K3 HE",
+       "why": "$119.99 for low-profile magnetic keys with 2.4 GHz and Bluetooth."
+      },
+      {
+       "product": "Epomaker HE108",
+       "why": "$95.99 for the number-pad choice with maker-rated dual 8K."
       }
      ],
      "page": null
     },
     {
      "id": "he-under-100",
-     "question": "best Hall effect keyboard under $100",
+     "question": "What’s the best Hall effect keyboard under $100?",
      "axes": {
-      "price": "100",
+      "price": "<100",
       "sensor": "Hall effect"
      },
-     "why": "The most-suggested tier. HLPlanet's three budget picks sit under it.",
+     "why": "This is the first US budget suggestion and includes complete tri-mode Hall effect boards. Same-bench latency, factory silence, and a number pad give the three picks distinct uses.",
      "top3": [
       {
-       "product": "Yunzii RT75 Pro",
-       "why": "HLPlanet best budget #1; 0.65 ms wired / 1.01 ms 2.4 GHz measured; $66.39"
+       "product": "YUNZII RT75 Pro",
+       "why": "$79.99 and a measured 0.65 ms wired / 1.01 ms dongle pair on HLPlanet’s bench."
       },
       {
        "product": "Gamakay TK75HE V2",
-       "why": "HLPlanet budget #2; silent option; $76.50 with code"
+       "why": "$84.99 with a factory Phoenix V3 silent choice and ANSI or supported ISO layouts."
       },
       {
-       "product": "Aula WIN60 HE",
-       "why": "HLPlanet budget #3; $36.79; wired; poor software"
+       "product": "Epomaker HE108",
+       "why": "$95.99 adds a 108-key layout and maker-rated 8,000 Hz on the dongle."
       }
      ],
      "page": null
     },
     {
      "id": "he-under-50",
-     "question": "best Hall effect keyboard under $50",
+     "question": "What’s the best Hall effect keyboard under $50?",
      "axes": {
-      "price": "50",
+      "price": "<50",
       "sensor": "Hall effect"
      },
-     "why": "A suggested tier where only wired 60-65% boards and one pre-order wireless board fit.",
+     "why": "The $50 tier buys a complete board. The main fit decision is whether a compact 60% layout is acceptable or dedicated arrows are needed.",
      "top3": [
       {
-       "product": "Aula WIN60 HE",
-       "why": "HLPlanet budget pick; 8,000 Hz; $36.79 on Amazon"
+       "product": "AULA WIN60 HE",
+       "why": "$39.98 in-stock Gray Wood variant, 60%, rated 8K. HLPlanet names the model a budget pick."
       },
       {
-       "product": "MCHOSE Ace 60",
-       "why": "HLPlanet's budget 60% pick at $49.99 (HLPlanet's price)"
+       "product": "Epomaker HE68 Lite",
+       "why": "$49.99 keeps dedicated arrows in a wired 65% layout with rated 8K."
       },
       {
-       "product": "MonsGeek FUN60 Pro",
-       "why": "$29.99-34.99 with 8,000 Hz on 2.4 GHz for the tri-mode version; pre-order shipping from mid-December, no named test"
+       "product": "MCHOSE Ace 60 Pro",
+       "why": "$44.10 for in-stock US ANSI Black/KTEK, wired 60% with rated 8K."
       }
      ],
      "page": null
     },
     {
      "id": "75-he-under-100",
-     "question": "best 75% Hall effect keyboard under $100",
+     "question": "What’s the best 75% Hall effect keyboard under $100?",
      "axes": {
-      "price": "100",
-      "layout": "75%"
+      "layout": "75%",
+      "price": "<100",
+      "sensor": "Hall effect"
      },
-     "why": "'best hall effect keyboard 75' is suggested, and HLPlanet's two top budget picks are 75% boards under $100.",
+     "why": "A 75% board keeps arrows and a dedicated function row. Under $100 the useful tests are connection-specific latency, factory silence, and layout availability.",
      "top3": [
       {
-       "product": "Yunzii RT75 Pro",
-       "why": "HLPlanet best budget #1, measured 0.65 ms; $66.39"
+       "product": "YUNZII RT75 Pro",
+       "why": "$79.99, bench-tested wired and wireless latency, rated dual 8K."
       },
       {
        "product": "Gamakay TK75HE V2",
-       "why": "HLPlanet budget #2; $76.50 with code / $77.39 Amazon"
+       "why": "$84.99 with Phoenix V3 and ANSI, ISO UK or ISO DE choices."
       },
       {
-       "product": "Gamakay TK75 TMR",
-       "why": "TMR, 8,000 Hz on 2.4 GHz, 0.60 ms measured; $89.99"
+       "product": "Gamakay NS75",
+       "why": "$69.99, 83 keys, physical knob, and factory Phoenix choice."
       }
      ],
      "page": null
     },
     {
      "id": "he-knob",
-     "question": "which Hall effect keyboard has a volume knob",
+     "question": "Which Hall effect keyboard has a volume knob?",
      "axes": {
-      "extras": "knob"
+      "sensor": "Hall effect",
+      "extras": "dedicated volume knob"
      },
-     "why": "'hall effect keyboard with knob' and 'with volume knob' are both suggested.",
+     "why": "A physical dial removes the need to use key combinations for volume. Only claim wireless 8K where the maker assigns the rate to the 2.4 GHz mode.",
      "top3": [
       {
+       "product": "YUNZII RT75 Pro",
+       "why": "$79.99, manual documents the knob, maker rates 8K on 2.4 GHz, and HLPlanet measured 1.01 ms on that connection."
+      },
+      {
        "product": "Gamakay NS75",
-       "why": "Knob, 8,000 Hz, silent option; $63.00 with code"
+       "why": "$69.99, physical rotary volume knob and tri-mode connectivity."
       },
       {
-       "product": "Wooting 80HE+",
-       "why": "Lekker Knob Large pre-installed on the Zinc prebuilt (arrives mid-December); from $199.99"
-      },
-      {
-       "product": "Corsair Vanguard Pro 96",
-       "why": "Rotary dial with number pad; $229.99"
+       "product": "Gamakay TK75HE V2",
+       "why": "$84.99, TechRadar used its volume wheel and TFT, and Phoenix V3 is available."
       }
      ],
      "page": "https://dealectric.com/hall-effect-keyboard-with-volume-knob"
     },
     {
      "id": "wireless-he-under-100",
-     "question": "best wireless Hall effect keyboard under $100",
+     "question": "What’s the best wireless Hall effect keyboard under $100?",
      "axes": {
-      "price": "100",
-      "wireless": "8,000 Hz on 2.4 GHz"
+      "price": "<100",
+      "wireless": "2.4 GHz plus Bluetooth",
+      "sensor": "Hall effect"
      },
-     "why": "'best budget wireless hall effect keyboard' is suggested. HLPlanet's best-wireless list has two boards under $100.",
+     "why": "The 2.4 GHz mode is the one to compare for gaming. Under $100 it can be paired with an 81-key body, a full number pad, or silent magnetic switches installed.",
      "top3": [
       {
-       "product": "Yunzii RT75 Pro",
-       "why": "1.01 ms measured on 2.4 GHz; $66.39"
+       "product": "YUNZII RT75 Pro",
+       "why": "$79.99 and a measured 1.01 ms on 2.4 GHz."
       },
       {
-       "product": "Yunzii RT80",
-       "why": "HLPlanet best wireless #2 at $59.99 (HLPlanet's price)"
+       "product": "Epomaker HE108",
+       "why": "$95.99, 108 keys and maker-rated 8K on its dongle."
       },
       {
        "product": "Gamakay TK75HE V2",
-       "why": "HLPlanet best wireless #3; $76.50 with code"
+       "why": "$84.99, tri-mode with factory Phoenix V3 available."
       }
      ],
      "page": "https://dealectric.com/best-wireless-hall-effect-keyboard-under-100"
     },
     {
      "id": "tmr-wireless",
-     "question": "which TMR keyboard is wireless",
+     "question": "Which TMR keyboards are wireless?",
      "axes": {
       "sensor": "TMR",
-      "wireless": "8,000 Hz on 2.4 GHz"
+      "wireless": "2.4 GHz and Bluetooth"
      },
-     "why": "TMR boards split by wireless polling: Gamakay and MonsGeek state 8,000 Hz on 2.4 GHz, while Keychron's K10 HE is rated 1,000 Hz.",
+     "why": "Wireless TMR includes both 8K dongle boards and a 1K full-size board. The buyer’s decision is retention of the function row or number pad, plus the performance of the connection they will use.",
      "top3": [
       {
        "product": "Gamakay TK75 TMR",
-       "why": "8,000 Hz on 2.4 GHz, 0.75 ms measured on 2.4 GHz"
+       "why": "$99.99, keeps a function row, rates 8K on the dongle, and HLPlanet measured 0.75 ms over 2.4 GHz."
       },
       {
-       "product": "MonsGeek FUN60 Ultra TMR",
-       "why": "8,000 Hz on 2.4 GHz, aluminum case, $79.99-89.99"
+       "product": "Epomaker HE65 V2 TMR",
+       "why": "$79.99 compact 65% option, 8K USB and dongle rated."
       },
       {
        "product": "Keychron K10 HE",
-       "why": "TMR full-size, 1,000 Hz on 2.4 GHz, $134.99"
+       "why": "$134.99 for in-stock Standard Black Lime, full-size with 1,000 Hz wireless and explicit TMR labeling."
       }
      ],
      "page": "https://dealectric.com/which-tmr-keyboard-is-wireless"
     },
     {
      "id": "tmr-under-100",
-     "question": "best TMR keyboard under $100",
+     "question": "What’s the best TMR keyboard under $100?",
      "axes": {
       "sensor": "TMR",
-      "price": "100"
+      "price": "<100"
      },
-     "why": "Suggested in the 12-01 map. HLPlanet's TMR list puts only the MonsGeek FUN60 under $100, and Gamakay's TK75 TMR is $89.99 on Amazon.",
+     "why": "The $100 line now has multiple in-stock, fully assembled choices. Rank useful layouts and available evidence on battery and latency ahead of the finest advertised step setting.",
      "top3": [
       {
-       "product": "MonsGeek FUN60 Ultra TMR",
-       "why": "RTINGS budget wireless gaming pick (FUN60 Ultra), aluminum, $79.99-89.99"
+       "product": "Gamakay TK75 TMR",
+       "why": "$99.99, 75% with 8K dongle support, a tested 0.75 ms on 2.4 GHz, and an available silent configuration."
       },
       {
-       "product": "Gamakay TK75 TMR",
-       "why": "75% with screen, 0.60 ms measured, $89.99"
+       "product": "Epomaker HE65 V2 TMR",
+       "why": "$79.99, hybrid sockets and 8K rated on 2.4 GHz in a 65% body."
+      },
+      {
+       "product": "Akko 5075 V5 TMR",
+       "why": "$87.99 in-stock Black/Prism, a 75% TMR option retaining the function row."
       }
      ],
      "page": null
     },
     {
      "id": "he-takes-mechanical",
-     "question": "which Hall effect keyboard also takes regular mechanical switches",
+     "question": "Which magnetic gaming keyboard also takes regular mechanical switches?",
      "axes": {
-      "hotswap": "takes magnetic or 5-pin mechanical"
+      "hotswap": "magnetic and mechanical",
+      "sensor": "magnetic"
      },
-     "why": "Only some magnetic sockets accept 5-pin mechanical switches. MonsGeek limits this to the FUN60 Ultra's TMR version, and Gamakay states it for the TK75 TMR.",
+     "why": "A dual-compatible PCB lets buyers keep existing mechanical switches and use magnetic inputs where they want adjustable reset. Confirm support by the pin pattern and the maker’s magnetic compatibility list.",
      "top3": [
       {
-       "product": "MonsGeek FUN60 Ultra TMR",
-       "why": "5-pin mechanical hot-swap on TMR version; aluminum; $79.99-89.99"
+       "product": "Keychron V6 Ultra Hybrid 8K",
+       "why": "$159.99 preorder, broad north-pole-down magnetic support and standard 3/5-pin MX. First choice for breadth and a number pad."
       },
       {
        "product": "Gamakay TK75 TMR",
-       "why": "'Compatible with most magnetic switches and mechanical switches'; $89.99"
+       "why": "$99.99, ships with a function row and accepts compatible magnetic and 5-pin mechanical switches."
       },
       {
-       "product": "Lofree Hyzen",
-       "why": "Each Nexus switch is both mechanical and magnetic; $269"
+       "product": "Epomaker HE65 V2 TMR",
+       "why": "$79.99 with 3/5-pin mechanical support and compatible magnetic switches for buyers who want 65%."
       }
      ],
      "page": null
     },
     {
      "id": "silent-he",
-     "question": "which Hall effect keyboard comes with silent switches",
+     "question": "Which Hall effect keyboard comes with silent magnetic switches?",
      "axes": {
-      "noise": "ships with silent magnetic switches"
+      "noise": "factory silent magnetic",
+      "sensor": "magnetic"
      },
-     "why": "HLPlanet's silent picks are the Gamakay boards with Phoenix silent switches. This is the cluster's best-performing page.",
+     "why": "The switch selected at checkout decides this. Gamakay’s Phoenix V3 has a dedicated silent linear design, 3.50 ± 0.2 mm travel, and a maker-rated 45 ± 5 gf operating force.",
      "top3": [
       {
        "product": "Gamakay TK75HE V2",
-       "why": "Phoenix V3 silent, $76.50 with code"
+       "why": "$84.99 with factory Phoenix V3, ANSI and supported ISO options, and documented third-party magnetic compatibility."
       },
       {
        "product": "Gamakay NS75",
-       "why": "Phoenix V3 silent, knob, $63.00 with code"
+       "why": "$69.99 for the Black Phoenix option, at the lowest verified price in this comparison."
       },
       {
-       "product": "Keychron K10 HE Silent Banana",
-       "why": "Full-size silent TMR, $149.99 Amazon (B0GHQ2KW8N)"
+       "product": "Gamakay TK75 TMR",
+       "why": "$99.99 with Phoenix V3 for buyers who accept TMR and also want hybrid sockets and 8K on the dongle."
       }
      ],
      "page": null
     },
     {
      "id": "lp-silent",
-     "question": "which low profile keyboard comes with silent switches",
+     "question": "Which low-profile mechanical keyboard comes with silent switches?",
      "axes": {
       "profile": "low profile",
-      "noise": "low profile with a silent switch option"
+      "noise": "factory silent"
      },
-     "why": "RTINGS's best low-profile board is picked partly for its silent switch option. ChatGPT told noise-sensitive shoppers to take the Air75 V3 with silent switches.",
+     "why": "A factory silent option avoids a separate switch purchase on boards with different low-profile sockets. This comparison can answer the same kind of noise-first question that drew the most visits in the supplied cluster data.",
      "top3": [
       {
-       "product": "NuPhy Air75 V3 (Blush silent)",
-       "why": "RTINGS best low-profile keyboard, silent switch option; $125.96 Amazon"
+       "product": "NuPhy Node75 Low-profile",
+       "why": "$99.95 with factory Blush nano, the lowest verified price of these three."
       },
       {
-       "product": "Lofree Flow 2 84 (Void silent)",
-       "why": "Aluminum, Void silent linear, $169 page price, 15% off in cart"
+       "product": "Lofree Flow 2 84",
+       "why": "$169.00 for the Void silent ANSI option with an aluminum enclosure and 2.8 mm nominal switch travel."
       },
       {
-       "product": "Lofree Flow 2 68 (Void silent)",
-       "why": "65% aluminum with Void, $149 page price (record 2026-11-21)"
+       "product": "NuPhy Air100 V3",
+       "why": "$149.95 with Blush nano and a number pad, for shoppers who need all three features."
       }
      ],
      "page": null
     },
     {
      "id": "he-aluminum",
-     "question": "which Hall effect keyboard has an aluminum case",
+     "question": "Which magnetic gaming keyboard has a full aluminum case?",
      "axes": {
-      "case": "aluminum",
-      "sensor": "Hall effect"
+      "case": "full aluminum",
+      "sensor": "magnetic"
      },
-     "why": "Shoppers search for it by name, and makers charge a clear step for it: MonsGeek's aluminum FUN60 Ultra TMR is $79.99-89.99 against $29.99-34.99 for the plastic FUN60 Pro.",
+     "why": "Aluminum in the enclosure answers a different buying question from an aluminum plate. Compare the lower-cost compact wired build, a 75% case, and a hybrid option.",
      "top3": [
       {
-       "product": "MonsGeek FUN60 Ultra TMR",
-       "why": "Aluminum case, 8,000 Hz wired and 2.4 GHz, RTINGS budget wireless gaming pick; $79.99-89.99"
+       "product": "DrunkDeer X60Future",
+       "why": "$139.99 with aluminum top and bottom, 60% wired, and a teardown that identifies both construction and sample issues."
       },
       {
-       "product": "MonsGeek M1 V5 TMR",
-       "why": "Aluminum 75%, RTINGS notable mention; $149.99 Amazon"
+       "product": "Weikav EG75 HE",
+       "why": "$177.00 for a CNC 6063 enclosure with a dedicated function row and arrows."
       },
       {
        "product": "Lofree Hyzen",
-       "why": "CNC aluminum 65%, 8,000 Hz on 2.4 GHz, Notebookcheck 'just short of perfect'; $269-299"
+       "why": "$269.00 wired for a 65% CNC aluminum housing and hybrid Nexus switches."
       }
      ],
      "page": null
     },
     {
      "id": "hyzen",
-     "question": "is the keyboard whose switches work as both mechanical and magnetic worth $269",
+     "question": "Is a $269 keyboard worth it if the same switch works in mechanical and magnetic modes?",
      "axes": {
-      "sensor": "hybrid mechanical-magnetic",
-      "case": "aluminum"
+      "sensor": "same switch supports both modes",
+      "price": "269"
      },
-     "why": "Lofree's Hyzen is the only board I found whose switches act as both mechanical and magnetic. It is in stock at Lofree with no record of ours, and it places on the aluminum line.",
+     "why": "The Nexus switch combines the magnet and a mechanical contact in one switch. The purchase case is keeping that switch installed for both modes, with the reviewed limitation on analog gamepad output.",
      "top3": [
       {
        "product": "Lofree Hyzen",
-       "why": "Hybrid Nexus switch, TMR, 8,000 Hz on 2.4 GHz, 10,000 mAh, aluminum"
+       "why": "$269 wired, CNC aluminum, and the stock Nexus switch provides both mechanisms."
+      },
+      {
+       "product": "Keychron V6 Ultra Hybrid 8K",
+       "why": "$159.99 preorder, a full-size alternative with separate mechanical and magnetic switch choices or a supplied tactile magnetic option."
+      },
+      {
+       "product": "Gamakay TK75 TMR",
+       "why": "$99.99 alternative for mixing compatible mechanical and magnetic switches on a 75% board."
       }
      ],
      "page": null
     },
     {
      "id": "lp-numpad",
-     "question": "which low profile mechanical keyboard has a number pad",
+     "question": "Which low-profile mechanical keyboard has a number pad?",
      "axes": {
       "profile": "low profile",
-      "layout": "number pad (96% to 100%)"
+      "layout": "number pad"
      },
-     "why": "Number pad was ChatGPT's most-asked question, and ChatGPT's 'best with a number pad' pick was a low-profile board (Lofree Flow 2 100 at $175).",
+     "why": "Low-profile number-pad boards span a more portable ABS model, a higher-rated runtime option, and an aluminum model. Width and number-pad placement matter alongside the printed layout percentage.",
      "top3": [
       {
-       "product": "Lofree Flow 2 100",
-       "why": "Aluminum, 96%; $169, $143.65 at checkout"
+       "product": "Lofree Flow Lite 2 100",
+       "why": "$119.00, 374 mm wide and 625 g, with 100 keys and the lowest price in this comparison."
       },
       {
        "product": "NuPhy Air100 V3",
-       "why": "Low profile, full size; $127.46 Amazon"
+       "why": "$149.95, 99 keys, factory silent option and up to 1,000 h unlit by its rating."
       },
       {
-       "product": "Lofree Flow Lite 2 100",
-       "why": "Plastic, $119, $101.15 at checkout"
+       "product": "Lofree Flow 2 100",
+       "why": "$169.00 with Pulse, aluminum enclosure, 100 keys, 398.2 mm wide."
       }
      ],
      "page": "https://dealectric.com/low-profile-mechanical-keyboard-with-number-pad"
     },
     {
-     "id": "flow-2-100",
-     "question": "is the aluminum low profile keyboard with a number pad worth $169",
+     "id": "mechanical-under-100",
+     "question": "What’s the best mechanical keyboard under $100?",
      "axes": {
-      "case": "aluminum",
-      "layout": "number pad (96% to 100%)"
+      "price": "<100",
+      "sensor": "ordinary mechanical"
      },
-     "why": "ChatGPT's 'best with a number pad' pick at $175. Lofree lists it at $169, with 15% off in the cart.",
+     "why": "This widely searched tier buys a complete wireless mechanical keyboard with switch replacement, with different choices for remapping, soft typing feel, or a number pad.",
      "top3": [
       {
-       "product": "Lofree Flow 2 100",
-       "why": "Aluminum, low profile, number pad"
+       "product": "Ducky OK-M 75",
+       "why": "$79.99 in-stock complete Black/Wine Red, with VIA, tri-mode, and hot-swap. RTINGS’ current mechanical budget pick."
+      },
+      {
+       "product": "AULA F75",
+       "why": "$69.98 in-stock ANSI Reaper, with the softer gasket feel RTINGS recommends for budget typing."
+      },
+      {
+       "product": "Gamakay TK101",
+       "why": "$47.99 in-stock White & Gray Saturn, with 101 keys and a number pad."
       }
      ],
-     "page": "https://dealectric.com/lofree-flow-2-100"
+     "page": null
     },
     {
-     "id": "flow-lite-2-100",
-     "question": "is the plastic low profile keyboard with a number pad worth $119",
+     "id": "win60-he",
+     "question": "Is a $40 wired Hall effect keyboard worth buying if I can give up dedicated arrow keys?",
      "axes": {
-      "case": "plastic",
-      "layout": "number pad (96% to 100%)"
+      "price": "39.98",
+      "layout": "60%",
+      "sensor": "Hall effect"
      },
-     "why": "$50 below the aluminum Flow 2 100 with the same layout.",
+     "why": "This assembled option adds Rapid Trigger and rated 8K at the low end of the searched budget tier. The 60% layout is the purchase trade-off.",
      "top3": [
       {
-       "product": "Lofree Flow Lite 2 100",
-       "why": "Plastic, Echo linear, $119"
+       "product": "AULA WIN60 HE",
+       "why": "$39.98 with Gray Wood switches, the lowest verified ready-to-buy 60% option in this comparison."
+      },
+      {
+       "product": "MCHOSE Ace 60 Pro",
+       "why": "$44.10 for US ANSI KTEK, also 60% and rated 8K."
+      },
+      {
+       "product": "Epomaker HE68 Lite",
+       "why": "$49.99 if dedicated arrows are worth the extra $10.01."
       }
      ],
-     "page": "https://dealectric.com/lofree-flow-lite-2-100"
+     "page": null
+    },
+    {
+     "id": "v6-ultra-hybrid",
+     "question": "Is a full-size wireless keyboard that takes both magnetic and regular mechanical switches worth $160?",
+     "axes": {
+      "layout": "100%",
+      "hotswap": "magnetic and 3/5-pin mechanical",
+      "price": "159.99"
+     },
+     "why": "This full-size kit ships assembled and can use standard MX switches or listed north-pole-down magnetic switches. It is the full-size pick in the hybrid-socket comparison, with preorder timing material to the decision.",
+     "top3": [
+      {
+       "product": "Keychron V6 Ultra Hybrid 8K",
+       "why": "$159.99 preorder for the full-size ANSI Lime configuration with 3/5-pin and listed magnetic compatibility."
+      },
+      {
+       "product": "Gamakay TK75 TMR",
+       "why": "$99.99 with hybrid sockets and a function row for buyers who can give up the pad."
+      },
+      {
+       "product": "Epomaker HE65 V2 TMR",
+       "why": "$79.99 for the compact hybrid option with 3/5-pin mechanical support."
+      }
+     ],
+     "page": null
     }
    ]
   },
