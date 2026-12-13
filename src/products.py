@@ -12544,6 +12544,22 @@ PRODUCTS = [
  "fit": 'PC buyers who prioritize 4K detail and finger input.',
  "caveats": ['Match the 15.7-inch BE157BU model when comparing similarly named UPERFECT 4K touchscreen listings.']},
 
+{"slug": 'uperfect-be156pf',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT BE156PF 15.6-inch Full HD Portable Touchscreen',
+ "model": 'BE156PF (Touch variant, 41063082852424)',
+ "url": 'https://uperfect.com/products/touch-screen-monitor?variant=41063082852424',
+ "price": 219.99,
+ "verified": '2026-12-13',
+ "specs": [('Screen', '15.6-inch IPS, 1920 × 1080 at 60 Hz (UPERFECT)'), ('Touch', '10-point touchscreen (UPERFECT)'), ('HDMI setup', 'Mini-HDMI for video and USB-A to USB-C for touch, per UPERFECT’s Walmart listing for this model')],
+ "warranty": '1 year standard or 2 years for UClub members under UPERFECT’s direct-store policy.',
+ "returns": 'UPERFECT publishes a direct-store return process and a 60-day replacement window. The buyer pays return shipping for reasons unrelated to product quality.',
+ "summary": 'A freestanding 1080p touchscreen with a smart cover and separate HDMI video and USB touch connections.',
+ "fit": 'For an HDMI and USB-A laptop when you plan to mirror the laptop’s display.',
+ "caveats": ['UPERFECT’s Walmart listing specifies Duplicate mode for touch on this model.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
