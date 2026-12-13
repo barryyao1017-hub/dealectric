@@ -268,7 +268,7 @@ COMMON_RULES = """Rules for every agent on this project (Dealectric, dealectric.
   `python3.12 TOOLS/storecheck.py search <store home> "<words>"` / `product <url>`. Amazon: `TOOLS/amzcheck.py`
   (Amazon may wall it; then skip Amazon prices).
 - Judgement is allowed only with a name on it ("Notebookcheck measured 14.8 W idle"), never "reviewers say".
-- Spend about 25 tool calls at most. Your final message is ONE JSON object, nothing else."""
+- No tool-call budget (Barry 12-13): research until each finding is sourced. Your final message is ONE JSON object, nothing else."""
 
 
 def angle_prompt(slug: str, letter: str, h: dict, query: str) -> str:

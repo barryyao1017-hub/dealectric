@@ -107,7 +107,7 @@ def prompt(cid: str) -> str:
     prev = C.jload(C.MAPS / f"{cid}.json")
     since = (prev or {}).get("built") or "the last 60 days"
     progs = C.cluster_programs(cid)
-    rules = A.COMMON_RULES.replace("TOOLS", str(C.ROOT / "tools")).replace("about 25 tool calls", "about 70 tool calls")
+    rules = A.COMMON_RULES.replace("TOOLS", str(C.ROOT / "tools"))
     return "\n\n".join(x for x in [
         rules,
         f"""## Your job: the decision map for {c['name']}
