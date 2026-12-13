@@ -12272,6 +12272,38 @@ PRODUCTS = [
  "fit": 'Buy it if the original cable is missing.',
  "caveats": ['The A1 mini still requires the A1 Series AMS Hub.']},
 
+{"slug": 'wattcycle-12v-314ah-mini-smart-self-heating',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 314Ah Mini Smart Self-Heating LiFePO4 Battery',
+ "model": 'WT12V314AH200MINIBTH',
+ "url": 'https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery?variant=51251060113704',
+ "price": 419.99,
+ "verified": '2026-12-13',
+ "specs": [('US variant', '51251060113704, 1 Pack'), ('Rated capacity', '314 Ah at 12.8 V nominal, 4,019.2 Wh calculated'), ('Continuous discharge', '200 A'), ('Cold charging', 'For this SKU, WattCycle Europe describes heating below 32°F with a charger connected and cell charging at 41°F')],
+ "warranty": '5 years of coverage for qualifying defects, extendable to 7 years with registration within 3 months of purchase.',
+ "returns": 'The storefront allows eligible unused returns within 30 days and excludes sale items under its refund policy.',
+ "summary": 'A heated 314 Ah house battery with Bluetooth. The US single-pack offer was a December clearance price while supplies lasted.',
+ "fit": '12V RV house systems with a charging source that can activate the heater.',
+ "caveats": ['The maker gives 62.8 A as standard charging current. Use it as a charging recommendation.', 'Check the minimum heater input for the US pack before pairing it with a 10 A charger.']},
+
+{"slug": 'lithink-12v-334ah-mini-pro-heated',
+ "brand": 'LiThink',
+ "program": 'impact:lithink',
+ "category": 'lithium-battery',
+ "name": 'LiThink 12V 334Ah Mini Pro Heated LiFePO4 Battery',
+ "model": 'LT-12-334-300-BT-LTP2-H-GEN',
+ "url": 'https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery?variant=43769776111682',
+ "price": 669.99,
+ "verified": '2026-12-13',
+ "specs": [('US variant', '43769776111682, 1× Battery'), ('Rated capacity', '334 Ah at 12.8 V nominal, 4,275.2 Wh'), ('Continuous discharge', '200 A long-term, 300 A for up to 5 minutes'), ('Minimum heater input', '10 A from a connected charger'), ('Cold charging', 'Heating takes priority below 32°F. Cell charging resumes at 41°F and heating stops at 50°F per the manual.'), ('Charging profile', '14.6 V CC/CV')],
+ "warranty": '10-year limited warranty. The published exchange schedule lists a free new replacement through month 12 and a free refurbished replacement in months 13–24 for eligible defects.',
+ "returns": '30 days from delivery for eligible items in resale condition with original packaging, manuals and accessories. LiThink covers return shipping under those conditions.',
+ "summary": 'A heated 334 Ah house battery whose published heater minimum is 10 A.',
+ "fit": '12V RV house systems with a compatible charger that delivers at least 10 A to the battery during heater startup.',
+ "caveats": ['A charger delivering exactly 10 A has zero headroom above the heater minimum.', "The manual's warm-up examples use 8 A, while the specification gives a 10 A heater minimum. Use the 10 A specification for charger selection."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
