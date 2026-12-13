@@ -13174,6 +13174,38 @@ PRODUCTS = [
  "fit": 'A yard without Wi-Fi where you want an all-in-one seed feeder that records video to a card.',
  "caveats": ['The microSD card is sold separately.', 'Select Video in the TEST menu before arming the camera for unattended clips.']},
 
+{"slug": 'soundcore-sleep-a30-special',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore Sleep A30 Special Sleep Earbuds (Mist Lilac Special, Solo)',
+ "model": 'D1301, Mist Lilac Special / Solo, variant 45742504116414',
+ "url": 'https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping?variant=45742504116414',
+ "price": 199.99,
+ "verified": '2026-12-13',
+ "specs": [('Noise control', 'Active noise cancellation, passive isolation and adaptive snore masking (Soundcore)'), ('Battery with ANC on', '7 h with Bluetooth audio or 9 h with stored audio at 50% volume (Soundcore)'), ('10-hour battery test', '90 min of Bluetooth audio with ANC on, then 8 h 30 min of stored audio with ANC off at 50% volume (Soundcore)'), ('Case charging', 'USB-C (Soundcore)')],
+ "warranty": '18-month Soundcore limited warranty for new headphones bought direct.',
+ "returns": '30-day direct-store return policy. Holiday orders placed November 9 to December 31, 2026 can be returned through January 31, 2027 or within 30 days of receipt, whichever is later.',
+ "summary": 'Low-profile sleep earbuds with active noise cancellation, Bluetooth streaming and stored sleep sounds.',
+ "fit": 'Best for a shopper who wants ANC with stored sleep sounds for an eight-hour night.',
+ "caveats": ['Soundcore rates continuous Bluetooth audio with ANC at 7 h at 50% volume.', 'The 10-hour test switches ANC off after 90 minutes.']},
+
+{"slug": 'soundcore-sleep-earbuds-4',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore Sleep Earbuds 4 (Moonlit White)',
+ "model": 'D1303, Moonlit White, variant 48817476010174',
+ "url": 'https://www.soundcore.com/products/d1303-sleep-earbuds-4-noise-cancelling-earbuds-for-sleeping?variant=48817476010174',
+ "price": 229.99,
+ "verified": '2026-12-13',
+ "specs": [('Noise control', 'Active noise cancellation, called Noise Reduction in the app, plus passive isolation and adaptive snore masking (Soundcore)'), ('Battery with ANC on', 'About 8 h with Bluetooth audio or 9.5 h with stored white noise at 50% volume (Soundcore)'), ('Auto Switch battery profile', '10–11 h with ANC switching off when sleep is detected (Soundcore)'), ('Case charging', 'USB-C or Qi wireless charging (Soundcore)')],
+ "warranty": '18-month Soundcore limited warranty for new headphones bought direct.',
+ "returns": '30-day direct-store return policy. Holiday orders placed November 9 to December 31, 2026 can be returned through January 31, 2027 or within 30 days of receipt, whichever is later.',
+ "summary": 'Sleep earbuds with ANC in Bluetooth and Local modes and a wireless-charging case.',
+ "fit": 'Best of these four for streaming over Bluetooth with ANC on for a rated eight hours.',
+ "caveats": ['The 10–11 h Auto Switch rating includes playback after ANC switches off.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
