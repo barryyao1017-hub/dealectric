@@ -15554,7 +15554,7 @@ PRODUCTS = [
  "returns": '30-day money-back for unused items in the original package; buyer pays return shipping',
  "summary": 'The BLUETTI Apex 300 with a B500K expansion battery in one BLUETTI listing, sold out on 2026-11-26: 7,884.8 Wh in all.',
  "fit": 'Home backup that includes a 240 V load (well pump, dryer) through an electrician-installed transfer switch.',
- "caveats": ["Checked 2026-12-13 on BLUETTI's US store: sold out.", "Bought separately at BLUETTI's US store on 2026-11-18, the Apex 300 ($1,499) and the B500K ($1,599) came to $3,098, $201 less than this bundle.", 'No solar panel in the box.', 'No USB or 12 V ports on the Apex 300 without the $299 Hub D1; at 84 lb it lives in one place.']},
+ "caveats": ["Checked 2026-12-13 on BLUETTI's US store: sold out.", "Bought separately at BLUETTI's US store, the Apex 300 ($1,699, also sold out) and the B500K ($1,999) come to $3,698 (read 2026-12-13), $1 less than this bundle.", 'No solar panel in the box.', 'No USB or 12 V ports on the Apex 300 without the $299 Hub D1; at 84 lb it lives in one place.']},
 
 {"slug": 'bluetti-apex-300-b500k-home-backup-kit', "alt": {'slug': 'natures-generator-l6000-power-pod', 'checked': '2026-12-13', 'status': 'sold out', 'reason': '7,680 Wh LiFePO4 and 6,000 W at 120/240 V; no transfer kit', 'note': '$3,749.99 vs $4,099 (-9%).'},
  "brand": 'BLUETTI',
