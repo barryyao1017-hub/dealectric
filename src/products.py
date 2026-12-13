@@ -12720,6 +12720,38 @@ PRODUCTS = [
  "fit": 'Pocket carry when you want a brighter short burst and adjustable controls.',
  "caveats": ['Gidon at The Technology Man measured about 650 lm at five minutes after starting on Turbo.', 'The 2 A USB power adapter is sold separately.']},
 
+{"slug": 'birdfy-feeder-wood-gift-set',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Wood Christmas Gift Set',
+ "model": 'Feeder Wood Christmas Gift Set',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-wood-gift-set',
+ "price": 99.99,
+ "verified": '2026-12-13',
+ "specs": [('Solar', 'Adjustable 2 W panel integrated into the roof'), ('Video', '1080p at 30 fps in standard mode'), ('Battery', '5,200 mAh'), ('Seed bin', '1.3 L'), ('Wi-Fi', '2.4 GHz'), ('Bird ID', 'Automatic species ID included for the life of the linked device'), ('Gift packaging', 'Bird-themed gift bag and greeting card')],
+ "warranty": '2 years',
+ "returns": 'Birdfy’s product listing advertises 60-day returns. Its Help Center lists a 30-day return window from receipt.',
+ "summary": 'Natural fir feeder with a roof-integrated solar panel, camera, gift bag and greeting card.',
+ "fit": 'A gift for someone who wants a wooden feeder camera with one outdoor mounting location.',
+ "caveats": ['Fully charge the camera over USB-C before connecting it to the roof panel.']},
+
+{"slug": 'birdfy-feeder-ebony',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Ebony Wooden Smart Bird Feeder',
+ "model": 'Feeder Ebony (1080p)',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-ebony',
+ "price": 109.99,
+ "verified": '2026-12-13',
+ "specs": [('Solar', 'Built-in 2 W panel on the roof'), ('Video', '1080p at 20 fps'), ('Seed bin', '2.5 L'), ('Wi-Fi', '2.4 GHz'), ('Bird ID', 'Automatic species ID included for the life of the linked device')],
+ "warranty": '2 years',
+ "returns": '30 days from receipt under Birdfy’s Help Center policy',
+ "summary": 'Wooden seed feeder with a dark sloped roof, integrated solar charging and a 1080p camera.',
+ "fit": 'A larger seed bin for shoppers who want to refill less often.',
+ "caveats": ['The camera records at 20 fps.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
