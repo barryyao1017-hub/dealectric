@@ -12352,6 +12352,22 @@ PRODUCTS = [
  "fit": 'A 12 V single-pack option for shoppers who want a published heavy-load run and have checked their inverter’s continuous DC requirements.',
  "caveats": ['The 69-minute result comes from a test published in 2022. Runtime in your setup depends on the actual heater draw and inverter cutoff.']},
 
+{"slug": 'wattcycle-12v-314ah-ultra-bluetooth',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 314Ah Ultra Bluetooth LiFePO4 Battery',
+ "model": '12V 314Ah Ultra Bluetooth',
+ "url": 'https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272',
+ "price": 599.99,
+ "verified": '2026-12-13',
+ "specs": [('US variant', '1 Pack, 50327743103272'), ('Continuous discharge', '300 A (WattCycle specification)'), ('Nominal capacity', '12.8 V, 314 Ah, 4,019 Wh'), ('Case and weight', '20.63 × 9.65 × 8.66 in, 61.72 lb')],
+ "warranty": '5 years of limited warranty coverage, extendable to 7 by registration. WattCycle lists free replacement for approved defects within coverage.',
+ "returns": 'Eligible change-of-mind returns within 30 days of receipt. The buyer pays return shipping and a restocking fee applies.',
+ "summary": 'A single 12 V-class pack with a published 300 A continuous discharge rating.',
+ "fit": 'For a properly sized Samlex PST-2000-12 installation that needs all 2,000 W and has room for the larger battery.',
+ "caveats": ['Check the appliance’s startup demand and follow Samlex’s DC cable and fuse requirements.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
