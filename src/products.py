@@ -12416,6 +12416,22 @@ PRODUCTS = [
  "fit": 'Candidate for a deeper Group 31 enclosure such as Quick Cable’s 120173. Check lid, cable and hold-down clearance in the installed position.',
  "caveats": ['The terminals bring the listed height to 10.04 in before checking the installed cables and covers.', 'LiTime excludes engine starting and golf-cart use.']},
 
+{"slug": 'litime-12v-200ah-xtra-mini-marine',
+ "brand": 'LiTime',
+ "program": 'awin:litime',
+ "category": 'lithium-battery',
+ "name": 'LiTime 12V 200Ah Xtra Mini Group 31 Marine Bluetooth LiFePO4 Battery',
+ "model": 'L12V200-200-BT-8-A105',
+ "url": 'https://www.litime.com/products/12v-200ah-xtra-mini-marine-lithium-battery?variant=47636673691868',
+ "price": 679.99,
+ "verified": '2026-12-13',
+ "specs": [('Nominal voltage and capacity', '12.8 V, 200 Ah, 2,560 Wh'), ('Continuous discharge', '200 A'), ('Dimensions', '13.11 × 6.93 × 9.45 in case, 10.04 in tall including terminals'), ('Trolling motor use', 'LiTime specifies 30–70 lb thrust')],
+ "warranty": '5 years of limited defect coverage with repair or replacement for covered claims.',
+ "returns": '30 days from delivery on direct US purchases, subject to LiTime’s return terms.',
+ "summary": 'Single-pack Marine variant of LiTime’s compact Group 31 200 Ah battery. LiTime lists the same battery SKU on its RV and Marine single-pack pages.',
+ "fit": 'For a secured tray on a compatible 12 V trolling motor setup.',
+ "caveats": ['Allow space above the 10.04 in terminal height for installed cable lugs and insulating covers.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
