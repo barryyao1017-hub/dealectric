@@ -12933,6 +12933,38 @@ PRODUCTS = [
  "fit": 'It suits road-trippers and car campers with a vehicle outlet or portable power station who need one temperature setting. Shoppers with a firm $200 budget can choose the smaller BougeRV CR 23QT at $169.99. Shoppers who need to keep groceries chilled and frozen food frozen at the same time can choose the BougeRV CRD2 V2.0 43QT Dual Zone with 240Wh Battery.',
  "caveats": ['The Fridge Only box lists the white fridge, AC adapter, 12/24 V vehicle cord and CR Series manual. The battery and insulated cover are sold separately.', 'Solar operation requires an external battery or power station between the panel and fridge. BougeRV says warm surroundings and loading the fridge without precooling increase power use.', 'BougeRV’s CR28 support page gives lower power ratings of 36 W ECO and 45 W MAX. The exact store listing and an A3001-02803 manual give 45 W ECO and 60 W MAX.']},
 
+{"slug": 'vevor-t53-12v-car-refrigerator-53-qt-dual-zone',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "category": 'electric-cooler',
+ "name": 'VEVOR T53 12V Car Refrigerator, 53 qt dual zone',
+ "model": 'T53 (SKU FTBZPE50L110VGII6V1)',
+ "url": 'https://www.vevor.com/car-refrigerator-c_10723/vevor-12-volt-car-refrigerator-portable-freezer-53qt-dual-zone-with-app-control-p_010364867204',
+ "price": 255.99,
+ "verified": '2026-12-13',
+ "specs": [('Capacity', '53 qt (50 L)'), ('Cooling', 'Dual-zone compressor fridge freezer'), ('Rated input', '80 W'), ('Power supply', '12/24 V DC or 100–240 V AC adapter'), ('Temperature setting range', '−4 to 68°F')],
+ "warranty": '12-month standard US warranty',
+ "returns": '30 days from delivery for eligible items in original condition',
+ "summary": 'A 50 L compressor cooler with separately adjustable compartments and included vehicle and wall power leads.',
+ "fit": 'For campers who have an external power supply and want 50 L under the $350 cap.',
+ "caveats": ['VEVOR’s product instructions and its product Q&A disagree on whether the freezer and fridge sides can be swapped.', 'VEVOR lists 200 Wh per 24 hours without specifying the operating conditions.']},
+
+{"slug": 'bougerv-crd2-v2-43qt-fridge-only',
+ "brand": 'BougeRV',
+ "program": 'awin:bougerv',
+ "category": 'electric-cooler',
+ "name": 'BougeRV CRD2 V2.0 43QT Dual-Zone 12V Fridge Freezer, Fridge Only',
+ "model": 'CRD2 V2.0 43QT, Fridge Only (variant SKU RB031-CRD243, specification SKU RB031-BKUSCE, variant 51601855152344)',
+ "url": 'https://www.bougerv.com/products/43qt-portable-fridge-for-car?variant=51601855152344',
+ "price": 349.99,
+ "verified": '2026-12-13',
+ "specs": [('Capacity', '43 qt (40 L)'), ('Cooling', 'Dual-zone compressor fridge freezer with separate doors'), ('Rated input', '60 W'), ('Power supply', '12/24 V DC or 100–240 V AC adapter'), ('Optional battery', '240 Wh detachable battery'), ('Temperature setting range', '−4 to 68°F')],
+ "warranty": '2 years, per the maker’s product specifications',
+ "returns": '30 days from purchase for eligible unused items in original packaging',
+ "summary": 'A 40 L compressor cooler with separate lids and a bay for an optional battery.',
+ "fit": 'For campers who already have a power supply and may add a detachable battery later.',
+ "caveats": ['The detachable battery is sold separately.', 'The fridge-only variant clears $350 at BougeRV’s Christmas Sale price. The product listing gives no sale end date.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
