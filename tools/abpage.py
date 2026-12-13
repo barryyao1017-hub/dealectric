@@ -588,7 +588,7 @@ def apply(slug: str, local: bool) -> dict:
         return {"slug": slug, "status": "no draft"}
     new_page = bool(draft.get("new_page"))
     dirty = [l for l in sh("git", "status", "--porcelain", "src", "docs").stdout.splitlines()
-             if not l.endswith(("docs/offers.json", "docs/price-history.json"))]   # rewritten with today's date on every build
+             if not l.endswith(("docs/offers.json", "docs/price-history.json", "docs/decision-maps.json"))]   # rewritten on every build / from the maps
     if dirty:
         return {"slug": slug, "status": "skipped", "reason": "src/ or docs/ has uncommitted changes"}
     h = jload(d / "harvest.json")
