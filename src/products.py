@@ -12304,6 +12304,22 @@ PRODUCTS = [
  "fit": '12V RV house systems with a compatible charger that delivers at least 10 A to the battery during heater startup.',
  "caveats": ['A charger delivering exactly 10 A has zero headroom above the heater minimum.', "The manual's warm-up examples use 8 A, while the specification gives a 10 A heater minimum. Use the 10 A specification for charger selection."]},
 
+{"slug": 'wattcycle-12v-314ah-mini-bluetooth-self-heating',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 314Ah Mini Bluetooth + Self-Heating',
+ "model": 'WT12V314AH200MINIBTH',
+ "url": 'https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth?variant=50086149488936',
+ "price": 419.99,
+ "verified": '2026-12-13',
+ "specs": [('US variant', '50086149488936, Bluetooth + Self-Heating, one battery'), ('Rated capacity', '314 Ah at 12.8 V nominal, or 4,019.2 Wh by calculation'), ('Continuous discharge', '200 A maximum per WattCycle’s spec table'), ('Cold charging', 'WattCycle Europe describes charger-connected heating below 32°F and cell charging at 41°F')],
+ "warranty": 'WattCycle lists 5 years with an extension to 7 years through warranty registration. Read 2026-12-13 at https://www.wattcycle.com/pages/warranty-registration.',
+ "returns": 'The US refund policy allows 30 days to request an eligible unused return in its original packaging and excludes sale items. Read 2026-12-13 at https://www.wattcycle.com/policies/refund-policy.',
+ "summary": 'A 12V-class heated house battery with Bluetooth and roughly 4 kWh of rated storage. The exact US variant has the lowest single-pack price of the five compared here.',
+ "fit": 'Camping fridge and other 12V house loads, with an external charging source available for cold-weather recharge.',
+ "caveats": ['Select Bluetooth + Self-Heating in the variant menu.', 'WattCycle’s dedicated US listing calls this a clearance price while supplies last. Read 2026-12-13 at https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery?variant=51251060113704.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
