@@ -13141,6 +13141,22 @@ PRODUCTS = [
  "fit": 'Shoppers who want the Metal 2 body design and included species ID at a lower upfront price than the 4K version.',
  "caveats": ['The 2K version is rated at 5,200 mAh versus 9,000 mAh for the 4K version. https://www.birdfy.com/products/birdfy-feeder-metal-4k (read 2026-12-13).', 'Warranty and return terms come from Birdfy’s policy. https://www.birdfy.com/pages/warranty-policy (read 2026-12-13).']},
 
+{"slug": 'birdfy-feeder-metal-1080p-christmas-gift-set',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Metal 1080p Christmas Gift Set',
+ "model": 'Feeder Metal (1080p Christmas Gift Set)',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-metal-gift-set',
+ "price": 159.99,
+ "verified": '2026-12-13',
+ "specs": [('Feeder body', 'Rust-resistant metal housing'), ('Automatic bird ID', 'Included for the life of the device'), ('Camera', '1080p'), ('Power', 'Built-in 2 W solar panel and 9,000 mAh battery'), ('Seed capacity', '2.5 L')],
+ "warranty": '2 years',
+ "returns": '30 days from receipt under Birdfy’s standard return policy',
+ "summary": 'The original 1080p metal feeder with a built-in solar panel, a gift bag and a greeting card.',
+ "fit": 'A metal feeder with built-in solar and a 2.5 L seed bin.',
+ "caveats": ['Store offer is for the Christmas Gift Set.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
