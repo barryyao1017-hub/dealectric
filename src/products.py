@@ -13318,6 +13318,22 @@ PRODUCTS = [
  "fit": 'For a fixed view of a crate, doorway or outdoor area.',
  "caveats": ['Requires plug-in power.', 'Tapo Care is required for cloud video storage.']},
 
+{"slug": 'gardepro-e8-2-0',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro E8 2.0 Wi-Fi Trail Camera (1-Pack / None)',
+ "model": 'E8 2.0',
+ "url": 'https://gardepro.com/products/e8-2-0?variant=52957959455009',
+ "price": 69.99,
+ "verified": '2026-12-13',
+ "specs": [('Phone access', 'Direct Wi-Fi up to 165 ft in the open, according to GardePro'), ('Battery', '8 × 1.5 V AA alkaline or lithium'), ('Supported GardePro solar panels', 'SP350 and SP1100'), ('DC input', '12 V / 1 A, 5.5 × 2.1 mm'), ('Storage', 'Full-size SDHC or SDXC up to 512 GB')],
+ "warranty": '2 years when purchased from the GardePro shop',
+ "returns": '30 days from delivery to request a return. Item must be unused and in its original packaging, with proof of purchase.',
+ "summary": 'AA-powered trail camera with local SD recording and direct Wi-Fi for nearby phone downloads.',
+ "fit": 'Choose it if you want replaceable AAs or already own an SP350 or SP1100.',
+ "caveats": ['Use the SP350 or SP1100 for solar power.', 'The camera-only pack requires batteries and an SD card.', 'Phone access uses the camera’s own Wi-Fi hotspot.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
