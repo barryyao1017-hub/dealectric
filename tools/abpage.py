@@ -639,6 +639,7 @@ def apply(slug: str, local: bool) -> dict:
         print(dtk.stdout.strip()[-400:], flush=True)
         if dtk.returncode:   # 12-13: a refused page (e.g. a program brand's product as a rival row) fails alone; undo only its edit
             errs = ["detokenize: " + (dtk.stdout + dtk.stderr).strip()[-500:]]
+            gappage.end_edit()   # the page record above was written after insert(): snapshot it so restore() undoes it
             gappage.restore(sorted((set((ROOT / "src/img").glob("*.png")) | set((ROOT / "docs").rglob("*")) | set((ROOT / "src/dist").rglob("*"))) - before))
             draft["gate"] = {"date": today(), "pass": False, "errors": errs}
             jsave(d / "draft.json", draft)
