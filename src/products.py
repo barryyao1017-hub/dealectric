@@ -12832,6 +12832,23 @@ PRODUCTS = [
  "fit": 'A movable 5G setup with a physical backup SIM.',
  "caveats": ['Retail eSIM setup requires a removable card and compatible firmware.', 'GL.iNet lists 4.8.5 as the minimum security firmware.']},
 
+{"slug": 'innoview-invpm009-02b-dual-portable-monitor-amazon',
+ "brand": 'InnoView',
+ "program": 'amazon:us',
+ "asin": 'B0CPXCHZC8',
+ "category": 'portable-monitor',
+ "name": 'InnoView 15.6-inch Dual Stacked Portable Monitor, Black',
+ "model": 'INVPM009-02B',
+ "url": 'https://www.amazon.com/dp/B0CPXCHZC8',
+ "price": None,
+ "verified": '2026-12-13',
+ "specs": [('External panels', '2 × 15.6-inch IPS, 1920 × 1080 each'), ('HDMI and USB-A setup', 'Mini-HDMI video, USB 3.0 Type-A to USB-C data and separate power'), ('Software', 'InnoView display driver for Extension mode'), ('External power', '30 W or higher recommended in the model manual')],
+ "warranty": '18 months per the model manual',
+ "returns": '30 days from purchase per the model manual',
+ "summary": 'Two stacked Full HD panels fold into one portable unit. The model manual documents an HDMI and USB-A route for a laptop without video-capable USB-C.',
+ "fit": 'A laptop with HDMI and USB 3.0 Type-A, permission to install the display driver and access to external power.',
+ "caveats": ['Install the display driver before selecting Extension mode.', 'The HDMI and USB-A setup uses a separate power lead.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
