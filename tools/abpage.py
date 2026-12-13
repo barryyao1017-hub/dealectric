@@ -635,7 +635,14 @@ def apply(slug: str, local: bool) -> dict:
             gp.write_text(g[:j] + text + "\n" + g[j:])
         import subprocess as _sp   # typed text, not tokens (DLC-429 step 3): a fresh process sees the entry just written
         page = draft["slug"]   # the page's slug, not the research folder's name (page flow folders are pf-<cluster>-<line>; DLC-439)
-        _sp.run([sys.executable, "tools/detokenize.py", page], cwd=ROOT, check=True)
+        dtk = _sp.run([sys.executable, "tools/detokenize.py", page], cwd=ROOT, capture_output=True, text=True)
+        print(dtk.stdout.strip()[-400:], flush=True)
+        if dtk.returncode:   # 12-13: a refused page (e.g. a program brand's product as a rival row) fails alone; undo only its edit
+            errs = ["detokenize: " + (dtk.stdout + dtk.stderr).strip()[-500:]]
+            gappage.restore(sorted((set((ROOT / "src/img").glob("*.png")) | set((ROOT / "docs").rglob("*")) | set((ROOT / "src/dist").rglob("*"))) - before))
+            draft["gate"] = {"date": today(), "pass": False, "errors": errs}
+            jsave(d / "draft.json", draft)
+            return {"slug": draft["slug"], "status": "failed", "errors": errs}
         import pagelist   # the page's products list, which the build requires (DLC-429); a rebuild keeps the old list's slugs
         old_list = (old or {}).get("products") if isinstance(old, dict) else None
         if old_list:
