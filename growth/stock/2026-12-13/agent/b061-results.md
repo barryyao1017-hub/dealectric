@@ -1,0 +1,420 @@
+```json
+{
+  "items": [
+    {
+      "slug": "jackery-dc-extension-cable-for-solar-panel-5-m",
+      "page_product": "Jackery DC Extension Cable for Solar Panel, 16.4 ft, black",
+      "identity": "match",
+      "identity_note": "Default variant.",
+      "price": 39.0,
+      "list_price": null,
+      "cart_total": 39.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Shipping For All Orders"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “16.4-feet”, “$39.00”, “Free Shipping For All Orders”; .js: “Default Title”, available true, compare_at_price null; cart: one cable, total $39.00, USD.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "jackery-dc-extension-cable-plus-10-m",
+      "page_product": "Jackery 10m DC Extension Cable Plus",
+      "identity": "match",
+      "identity_note": "Default variant.",
+      "price": 59.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "Free Shipping | 2–5 Business Days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “Jackery 10m DC Extension Cable Plus”, “$59.00”, “Notify Me When Available for Pre-order”; .js: “Default Title”, available false, compare_at_price null.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "litime-lithium-golf-cart-battery-rs485-monitoring-display",
+      "page_product": "LiTime Lithium Golf Cart Battery RS485 Monitoring Display, 1 Pack",
+      "identity": "match",
+      "identity_note": "Page opens on 1 Pack.",
+      "price": 61.99,
+      "list_price": null,
+      "cart_total": 57.04,
+      "auto_discounts": [
+        {
+          "label": "Christmas Power Sale – 8%OFF",
+          "amount": 4.95,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "FREE delivery Tue, Dec 15 - Fri, Dec 18",
+        "Order today, ships in 1 business day."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “1 Pack”, “$61.99”, “Hurry—Only 75 Left in Stock!”, “Add to cart to see your final price with savings applied automatically”; cart: “Christmas Power Sale – 8%OFF” $4.95 off, total $57.04 USD. .js compare-at $109.99 was not shown in the buy box.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "gooloo-a3-3000a-not-the-a3-pro",
+      "page_product": "GOOLOO A3 3000A Supersafe Jump Starter with Air Compressor — A3 Red",
+      "identity": "match",
+      "identity_note": "URL selects A3 Red; other A3 colours and bundles also offered.",
+      "price": 99.99,
+      "list_price": 125.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": ".js: “GOOLOO A3 3000A Supersafe Jump Starter with Air Compressor”, “A3 Red”, price 9999, compare_at_price 12599, available false. Page rendering incomplete; cart skipped.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "wolfbox-megavolt-24air",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "evidence": "Page: “The proxy server couldn’t establish a secure connection”, ERR_TUNNEL_CONNECTION_FAILED; product and cart blocked.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "anycubic-kobra-s1-max",
+      "page_product": "Anycubic Kobra S1 Max — Kobra S1 Max / None",
+      "identity": "match",
+      "identity_note": "Page opens on Kobra S1 Max with no filament.",
+      "price": 649.0,
+      "list_price": 899.0,
+      "cart_total": 649.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Ships in 24 hours",
+        "Free Express Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “Kobra S1 Max”, “None”, “Sale price $649.00”, “Regular price $899.00”, “Ships in 24 hours”; .js available true; cart: one Kobra S1 Max / None, total $649.00 USD.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "prusa-core-one-l-plus",
+      "page_product": "Prusa CORE One L+",
+      "identity": "match",
+      "identity_note": "Page opens with Power Cable (US), Handbook (EN), no additional options.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [
+        {
+          "label": "Gifts up to $375",
+          "amount": null,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "ships_later",
+      "ship_words": [
+        "High Demand - Estimated leadtime 5–6 weeks",
+        "Note that other items in the order may affect the total leadtime."
+      ],
+      "ships_text": "5–6 weeks",
+      "ships_date": "2027-01-24",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “Prusa CORE One L+”, “United States · USD”, “Add to cart”, “High Demand - Estimated leadtime 5–6 weeks”, “Gifts up to $375”; cart: printer plus five gifts, prices and total did not render; item removed. Longest lead time is 42 days after Dec 13.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "gardepro-t5ng-pro-non-cellular",
+      "page_product": "Gardepro T5NG Pro (Non-Cellular)",
+      "identity": "match",
+      "identity_note": "Default variant.",
+      "price": 99.95,
+      "list_price": 159.95,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "IN STOCK, READY TO SHIP!",
+        "ORDERS PLACED BEFORE 3PM CST SHIP SAME DAY!",
+        "Free 3-4 Day Shipping Orders $99+ U.S."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “Sale price $99.95”, “Regular price $159.95”, “IN STOCK, READY TO SHIP!”; .js: default available true; cart add/read failed with “TypeError: Failed to fetch”; cart subsequently cleared.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "browning-strike-force-pro-x-1080",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "evidence": "Page: “The proxy server couldn’t establish a secure connection” or “A network change was detected”; page and cart could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "bushnell-core-ds-4k-no-glow-119987c",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "evidence": "Page: “The proxy server couldn’t establish a secure connection” or “A network change was detected”; page and cart could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "gardepro-e5-2-0-non-cellular",
+      "page_product": "GardePro E5 2.0 Non-Cellular Trail Camera — United States/Canada / 1-Pack / None",
+      "identity": "match",
+      "identity_note": "URL selects United States/Canada / 1-Pack / None.",
+      "price": 65.99,
+      "list_price": 99.99,
+      "cart_total": 65.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": ".js: “United States/Canada / 1-Pack / None”, price 6599, compare_at_price 9999, available true; cart: one matching camera, total $65.99 USD, no discounts. Rendered page was blank, so shipping wording could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "bluetti-multicooler-42-qt",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "evidence": "Page: “The proxy server couldn’t establish a secure connection” or “A network change was detected”; page and cart could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "vevor-t60-12v-car-refrigerator-63-qt-dual-zone",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "evidence": "Page: “The proxy server couldn’t establish a secure connection” or “A network change was detected”; page and cart could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "koolatron-w65-kargo-wheeler-31l-33-qt-cooler-warmer",
+      "page_product": "Koolatron 12V Wheeled Cooler/Warmer, 31L/33 qt, Thermoelectric — W65",
+      "identity": "match",
+      "identity_note": "Default variant.",
+      "price": 239.88,
+      "list_price": null,
+      "cart_total": 239.88,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “KOOLATRON SKU: W65”, “31L/33 qt”, “Sale price $239.88”, “Add to cart”; .js default available true, compare-at null; cart: one W65, total $239.88 USD.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "spypoint-flex-dark",
+      "page_product": "SPYPOINT FLEX-DARK — Single Pack",
+      "identity": "match",
+      "identity_note": "Single Pack selected.",
+      "price": 119.99,
+      "list_price": null,
+      "cart_total": 119.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "SHIPPING FREE"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “FLEX-DARK”, “Single Pack selected”, “In Stock”, “$119.99”, “SHIPPING FREE”; cart: one FLEX-DARK Single Pack, estimated total $119.99.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "spypoint-flex-m",
+      "page_product": "SPYPOINT FLEX-M — Single Pack",
+      "identity": "match",
+      "identity_note": "Single Pack selected.",
+      "price": 59.99,
+      "list_price": 79.99,
+      "cart_total": 59.99,
+      "auto_discounts": [
+        {
+          "label": "FLEX-M (Product)",
+          "amount": 20.0,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "SHIPPING FREE"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “FLEX-M”, “Single Pack selected”, “In Stock”, “PRICE REDUCED FROM $79.99 TO $59.99”, “SHIPPING FREE”; cart: “FLEX-M (Product)” −$20.00, estimated total $59.99.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "wiim-amp",
+      "page_product": "WiiM Amp — Space Gray",
+      "identity": "match",
+      "identity_note": "URL selects WiiM Amp / Space Gray.",
+      "price": 329.0,
+      "list_price": null,
+      "cart_total": 329.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": ".js: “WiiM Amp / Space Gray”, price 32900, available true, compare_at_price null; cart: one matching unit, total $329.00 USD, no discounts. Rendered page was blank, so shipping wording could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "epson-epiqvision-flex-co-w01",
+      "page_product": "EpiqVision® Flex CO-W01 Portable Projector",
+      "identity": "match",
+      "identity_note": "Product heading loaded but body did not render.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "evidence": "Page heading: “EpiqVision® Flex CO-W01 Portable Projector”; body remained blank, so price, availability and cart could not be read.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "xgimi-mogo-4-laser-2",
+      "page_product": "MoGo 4 Laser",
+      "identity": "match",
+      "identity_note": "Page opens on MoGo 4 Laser, without the Outdoor or Holiday collections.",
+      "price": 669.0,
+      "list_price": 799.0,
+      "cart_total": 669.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Shipping begins within 1–3 days.",
+        "Fast, Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “MoGo 4 Laser”, “$669.00 $799.00”, “Shipping begins within 1–3 days.”; .js selected variant available true; cart: one MoGo 4 Laser, total $669.00 USD.",
+      "read_at": "2026-12-13T04:44:59Z"
+    },
+    {
+      "slug": "nebula-capsule-3-laser",
+      "page_product": "soundcore Nebula Capsule 3 Laser | Laser-Powered Mini Projector",
+      "identity": "match",
+      "identity_note": "Nebula Capsule 3 Laser selected.",
+      "price": 599.99,
+      "list_price": 749.99,
+      "cart_total": 599.99,
+      "auto_discounts": [
+        {
+          "label": "Discount:(WSTD2426US)",
+          "amount": 150.0,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Fast, Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "evidence": "Page: “Nebula Capsule 3 Laser”, “$599.99”, “$749.99”, “Add to Cart”, “Fast, Free Shipping”; cart automatically applied “Discount:(WSTD2426US)”, “You save:$150.00”, total $599.99. Cart line removed; cart confirmed empty.",
+      "read_at": "2026-12-13T04:44:59Z"
+    }
+  ]
+}
+```
