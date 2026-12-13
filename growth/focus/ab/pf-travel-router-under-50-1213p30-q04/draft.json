@@ -1,0 +1,208 @@
+{
+ "status": "ok",
+ "angle": "C",
+ "why_angle": "The cited coverage already gives the Opal’s 4.8.5 minimum and explains who was exposed. The added buying distinction comes from GL.iNet’s compatibility lists: updating the Opal, Mango or Shadow still leaves them without built-in Tailscale or AdGuard Home, while the Slate Plus supports both.",
+ "slug": "travel-router-after-goodcloud-security-incident",
+ "must": [
+  "GL.iNet Opal (GL-SFT1200) is still worth buying for local use",
+  "4.8.5 or later"
+ ],
+ "products": [],
+ "page": {
+  "title": "Is a $40 travel router worth buying after the GoodCloud security incident?",
+  "h1": "Is a $40 travel router still worth buying after the GoodCloud security incident, and what firmware does it need?",
+  "desc": "The Opal is still a budget pick for local use. See which stable firmware to install, what to do if your router used GoodCloud, and when to buy a different model.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The GL.iNet Opal (GL-SFT1200) is still worth buying for local use after the GoodCloud security incident. Install the latest stable firmware, 4.8.5 or later. GL.iNet says units that never connected to GoodCloud were outside this incident’s exposure path.</p>",
+  "columns": [
+   [
+    "firmware",
+    "GoodCloud security firmware minimum"
+   ],
+   [
+    "wireguard",
+    "WireGuard client"
+   ],
+   [
+    "wifi",
+    "Wi-Fi"
+   ],
+   [
+    "ethernet",
+    "Ethernet"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "gl-inet-opal-gl-sft1200",
+    "model": "GL.iNet Opal (GL-SFT1200)",
+    "cells": {
+     "firmware": "4.8.5",
+     "wireguard": "Up to 65 Mbps (GL.iNet lab)",
+     "wifi": "Wi-Fi 5, 2.4 and 5 GHz",
+     "ethernet": "1 gigabit WAN + 2 gigabit LAN"
+    }
+   },
+   {
+    "slug": "gl-inet-mango-gl-mt300n-v2",
+    "model": "GL.iNet Mango (GL-MT300N-V2)",
+    "cells": {
+     "firmware": "4.3.31",
+     "wireguard": "Up to 45 Mbps (GL.iNet lab)",
+     "wifi": "Wi-Fi 4, 2.4 GHz only",
+     "ethernet": "1 WAN + 1 LAN, both 10/100 Mbps"
+    }
+   },
+   {
+    "slug": "gl-inet-shadow-gl-ar300m16",
+    "model": "GL.iNet Shadow (GL-AR300M16)",
+    "cells": {
+     "firmware": "4.3.31",
+     "wireguard": "Up to 50 Mbps (GL.iNet lab)",
+     "wifi": "Wi-Fi 4, 2.4 GHz only",
+     "ethernet": "1 WAN + 1 LAN, both 10/100 Mbps"
+    }
+   },
+   {
+    "slug": "tp-link-roam-6-ax1500-tl-wr1502x",
+    "model": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+    "cells": {
+     "firmware": "Outside GL.iNet’s advisory",
+     "wireguard": "Built-in client",
+     "wifi": "Wi-Fi 6 on 5 GHz, Wi-Fi 4 on 2.4 GHz",
+     "ethernet": "1 gigabit WAN + 1 gigabit LAN"
+    }
+   },
+   {
+    "brand": "TP-Link",
+    "model": "TL-WR902AC",
+    "url": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr902ac/",
+    "cells": {
+     "firmware": "Outside GL.iNet’s advisory",
+     "wireguard": "No built-in client",
+     "wifi": "Wi-Fi 5, 2.4 and 5 GHz",
+     "ethernet": "1 shared WAN/LAN port, 10/100 Mbps",
+     "price": "$39.99 (B&H, 2026-12-13)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>Under $50, the Opal at {after:gl-inet-opal-gl-sft1200} gives you dual-band Wi-Fi and two gigabit LAN ports, while GL.iNet’s lower-priced Mango and Shadow stay on 2.4 GHz with 100 Mbps ports. The Roam 6 TL-WR1502X adds Wi-Fi 6 on 5 GHz and qualifies at Newegg’s December 13 sale price of 49.99 USD, down from 59.99 USD.</p><ul><li>The Opal’s rated LAN links are 10 times as fast as the Mango’s or Shadow’s (1,000 ÷ 100 = 10). These are Ethernet link rates.</li><li>The Opal’s published WireGuard maximum is 30% higher than the Shadow’s ((65 − 50) ÷ 50 = 30%). GL.iNet measured maxima over Ethernet on a local network in client mode and says server mode is slower.</li></ul><p>Dealectric does not test units.</p><table><thead><tr><th>If you want</th><th>Choose</th></tr></thead><tbody><tr><td>Hotel Wi-Fi and a router-level VPN under $50</td><td>Opal. Use Repeater for the hotel connection and manage the router locally.</td></tr><tr><td>The smallest spend among these picks</td><td>Mango, if 2.4 GHz and one 100 Mbps LAN port fit.</td></tr><tr><td>Wi-Fi 6 for your 5 GHz devices</td><td>Roam 6 TL-WR1502X. Check the current sale price.</td></tr><tr><td>Built-in Tailscale and AdGuard Home</td><td>Slate Plus at {after:gl-inet-slate-plus-gl-a1300}, above the cap. Its GoodCloud security minimum is 4.5.24.</td></tr></tbody></table><h2>What firmware the Opal needs after GoodCloud</h2><p>GL.iNet lists 4.8.5 as the Opal’s minimum in its November 20 advisory, and the model’s Download Center lists 4.8.5 as a stable release dated November 25. The general firmware chart still shows 4.8.3. Use the latest stable release from the model-specific Download Center. For a manual install from the local admin panel, use <strong>System → Upgrade → Local Upgrade</strong>.</p><ul><li><strong>Never connected to GoodCloud.</strong> GL.iNet puts the router outside this incident’s exposure path. Update as routine maintenance. For a new Opal you plan to manage locally, leave GoodCloud off.</li><li><strong>Previously connected to GoodCloud.</strong> Update, then change the administrator password and replace any VPN keys, SSH keys or other credentials stored on or accessible from the router, as GL.iNet advises.</li><li><strong>Unauthorized access is known or suspected.</strong> If access appears to be ongoing, disconnect the router from the internet if safe, and contact GL.iNet Support from another device. If disconnecting would cut off your only remote access, contact Support to plan recovery. Reinstall official firmware with <strong>Keep Settings</strong> off, then rebuild the configuration by hand with fresh credentials.</li></ul><p>GL.iNet’s stock firmware excludes the Opal, Mango and Shadow from built-in Tailscale and AdGuard Home. If either feature is part of how you plan to manage your network, the Slate Plus supports both.</p><h2>Not recommended</h2><p>Skip the TL-WR902AC if you want a VPN client on the router. TP-Link’s guide lists it without a built-in VPN client and with one 100 Mbps port shared between WAN and LAN. At B&amp;H’s December 13 price, it costs the same as the Opal.</p>",
+  "sources": [
+   [
+    "GL.iNet advisory gives model-specific firmware minimums, GoodCloud exposure criteria, credential rotation and recovery steps (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
+   ],
+   [
+    "GL.iNet’s model-specific stable downloads list Opal 4.8.5 dated 2026-11-25 (read 2026-12-11)",
+    "https://dl.gl-inet.com/router/sft1200/stable"
+   ],
+   [
+    "GL.iNet’s general firmware chart still lists the Opal at 4.8.3 (read 2026-12-13)",
+    "https://www.gl-inet.com/pages/firmware-versions"
+   ],
+   [
+    "GL.iNet’s Opal guide covers local administration, Repeater and firmware upgrades (read 2026-12-13)",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-sft1200/"
+   ],
+   [
+    "Opal US price and variant, Ethernet, dual-band Wi-Fi and 65 Mbps WireGuard client lab maximum (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/products/gl-sft1200/"
+   ],
+   [
+    "Mango US price and variant, 2.4 GHz Wi-Fi, 100 Mbps Ethernet, power and VPN client lab figures (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/products/gl-mt300n-v2/"
+   ],
+   [
+    "Shadow GL-AR300M16 internal-antenna US warehouse variant, price, Ethernet, 2.4 GHz Wi-Fi, power and VPN client lab figures (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/products/gl-ar300m?variant=45270845194423"
+   ],
+   [
+    "TP-Link’s travel-router guide compares the TL-WR1502X and TL-WR902AC Wi-Fi bands, Ethernet and built-in VPN modes (read 2026-12-13)",
+    "https://static.tp-link.com/upload/soho/2026/202609/20260907/SOHO%20Product%20Guide%202026.pdf#page=31"
+   ],
+   [
+    "Newegg’s new TL-WR1502X sale and list prices, sold and shipped by Newegg, with no sale end date shown (read 2026-12-13)",
+    "https://www.newegg.com/p/N82E16833704741?Item=N82E16833704741"
+   ],
+   [
+    "B&H’s in-stock price for the new TL-WR902AC (read 2026-12-13)",
+    "https://www.bhphotovideo.com/c/product/1322916-REG/tp_link_tl_wr902ac_ac750_wireless_travel_router.html"
+   ],
+   [
+    "Slate Plus US price and variant (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/products/gl-a1300/"
+   ],
+   [
+    "GL.iNet’s stock AdGuard Home compatibility lists for Opal, Mango, Shadow and Slate Plus (read 2026-12-13)",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/adguardhome/"
+   ],
+   [
+    "GL.iNet’s stock Tailscale compatibility lists for Opal, Mango, Shadow and Slate Plus (read 2026-12-13)",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/"
+   ],
+   [
+    "GL.iNet US router warranty and return terms (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/policies/refund-policy"
+   ],
+   [
+    "GL.iNet’s comparison chart identifies Ethernet as the connection used for published VPN speed figures (read 2026-12-13)",
+    "https://www.gl-inet.com/en-us/pages/compare"
+   ],
+   [
+    "GL.iNet’s upgrade guide gives the local upgrade menu path and Keep Settings option (read 2026-12-13)",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/upgrade/"
+   ],
+   [
+    "TP-Link’s US TL-WR1502X specifications give the Wi-Fi standard on each band, gigabit ports and WireGuard client support (read 2026-12-13)",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/"
+   ],
+   [
+    "TP-Link’s US TL-WR902AC specifications give the Wi-Fi bands and shared 10/100 Mbps WAN/LAN port (read 2026-12-13)",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr902ac/"
+   ],
+   [
+    "RemoteToHome Consulting’s firmware index lists Opal 4.8.5 as stable and dates the release 2026-11-25 (read 2026-12-13)",
+    "https://gl-fw.remotetohome.io/index.html"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Same-day Amazon prices were unavailable for the TL-WR1502X, TL-WR1512X and TL-WR902AC when checked with amzcheck and the corresponding listing pages on 2026-12-13. The TL-WR1512X was left out because the offer read at B&H on 2026-12-13 was above the cap. https://www.amazon.com/dp/B0HL23C6JW https://www.amazon.com/dp/B0GLP6QL6R https://www.amazon.com/dp/B01N5RCZQH https://www.bhphotovideo.com/c/product/1971969-REG/tp_link_tl_wr1512x_roam_6_ax1500.html",
+  "The TL-WR1502X’s WireGuard client throughput is omitted. TP-Link’s US product page and product guide list protocol support, and Dong Ngo’s review does not supply a measured WireGuard rate (read 2026-12-13). https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/ https://static.tp-link.com/upload/soho/2026/202609/20260907/SOHO%20Product%20Guide%202026.pdf#page=31 https://dongknows.com/tp-link-tl-wr1502x-travel-router-review/",
+  "The Download Center returned a JavaScript-only shell in the 2026-12-13 direct read. The stable-release date uses the research agent’s rendered 2026-12-11 read and was cross-checked against RemoteToHome Consulting’s firmware index on 2026-12-13. https://dl.gl-inet.com/router/sft1200/stable https://gl-fw.remotetohome.io/index.html"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "GL.iNet Opal SFT1200 GoodCloud security incident firmware fixed 2026"
+ ],
+ "query": "Is the GL.iNet Opal still worth buying after the GoodCloud security incident, and what firmware does it need?",
+ "verified_changes": 5,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [
+  {
+   "row": "TP-Link TL-WR902AC",
+   "brand": "TP-Link",
+   "model": "TL-WR902AC",
+   "asin": null
+  }
+ ],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "product gl-inet-mango-gl-mt300n-v2 already exists",
+   "product gl-inet-shadow-gl-ar300m16 already exists"
+  ],
+  "log": [
+   "Removed the duplicate gl-inet-mango-gl-mt300n-v2 product record based on the supplied 2026-12-13 validation error. Retained its comparison row referencing the existing product.",
+   "Removed the duplicate gl-inet-shadow-gl-ar300m16 product record based on the supplied 2026-12-13 validation error. Retained its comparison row referencing the existing product.",
+   "All other draft fields and sources remain unchanged."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-13",
+  "pass": true,
+  "g": 728
+ }
+}
