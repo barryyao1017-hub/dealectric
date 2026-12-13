@@ -12368,6 +12368,38 @@ PRODUCTS = [
  "fit": 'For a properly sized Samlex PST-2000-12 installation that needs all 2,000 W and has room for the larger battery.',
  "caveats": ['Check the appliance’s startup demand and follow Samlex’s DC cable and fuse requirements.']},
 
+{"slug": 'wattcycle-12v-200ah-plus',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 200Ah Plus LiFePO4 Deep Cycle Battery',
+ "model": '12V 200Ah Plus',
+ "url": 'https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery?variant=48978685886760',
+ "price": 369.99,
+ "verified": '2026-12-13',
+ "specs": [('US store variant', 'Single battery, variant 48978685886760'), ('Rated energy', '2,560 Wh at 12.8 V nominal and 200 Ah'), ('Continuous discharge', '200 A'), ('Case dimensions', '19.0 × 6.6 × 9.4 in'), ('Cold-charge protection', '32°F cutoff and 41°F automatic restart')],
+ "warranty": '5 years for qualifying defects, extendable to 7 years total with registration within 3 months of purchase. WattCycle lists free replacement for confirmed defects within the warranty term.',
+ "returns": '30 days from receipt for unused, uninstalled items in original condition. The buyer pays return shipping for a change of mind, and the return policy’s fee table specifies a restocking fee.',
+ "summary": 'A 2,560 Wh deep-cycle pack with the lowest checked US single-pack store price among the models compared.',
+ "fit": 'For a dedicated 12 V fridge circuit on a three-day trip without charging.',
+ "caveats": ['Measure the mounting space with cable lugs and the hold-down in place.', 'The fridge runtime is calculated from maker-rated capacity and an assumed load.']},
+
+{"slug": 'power-queen-12v-200ah-plus',
+ "brand": 'Power Queen',
+ "program": 'impact:powerqueen',
+ "category": 'lithium-battery',
+ "name": 'Power Queen 12V 200Ah PLUS LiFePO4 Lithium Battery',
+ "model": 'EF-528A28N-11',
+ "url": 'https://ipowerqueen.com/products/power-queen-12v-200ah-plus-lifepo4-battery?variant=42909595533357',
+ "price": 459.99,
+ "verified": '2026-12-13',
+ "specs": [('US store variant', '1-Pack, variant 42909595533357'), ('Rated energy', '2,560 Wh at 12.8 V nominal and 200 Ah'), ('Continuous discharge', '200 A'), ('Case dimensions', '20.95 × 8.15 × 8.5 in'), ('Charging temperature', '32–122°F')],
+ "warranty": '5 years for qualifying defects. The policy specifies a free new replacement in the first 12 months and prioritizes a like-new replacement thereafter.',
+ "returns": '30 days from receipt to request a return. The buyer pays return shipping for a change of mind.',
+ "summary": 'A 2,560 Wh deep-cycle pack with a 200 A continuous discharge rating and the same modeled fridge runtime as the other 200 Ah packs in the comparison.',
+ "fit": 'For a 12 V house-battery installation with space for the 20.95 in case, terminals, and hold-down.',
+ "caveats": ['Power Queen specifies charging at 32°F or warmer.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
