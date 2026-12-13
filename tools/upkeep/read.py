@@ -224,7 +224,7 @@ def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:
 def read_all(products: list[dict], out_path: Path, tabs: int = 3) -> None:
     done = set()
     if out_path.exists():
-        done = {json.loads(l)["slug"] for l in out_path.open() if l.strip() and "error" not in json.loads(l)}
+        done = {json.loads(l)["slug"] for l in out_path.open() if l.strip() and "error" not in json.loads(l) and "chrome-error://" not in l}
     q: queue.Queue = queue.Queue()
     for p in products:
         if p["slug"] not in done and (p.get("url") or p.get("asin")):
