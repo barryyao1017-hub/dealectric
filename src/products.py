@@ -12592,6 +12592,22 @@ PRODUCTS = [
  "fit": 'Gaming from a laptop or handheld that can output its native high-refresh mode over USB-C.',
  "caveats": ['The shared product page also sells the 14-inch GR14CU.', 'Mini-HDMI reaches 120 Hz at a lower resolution.']},
 
+{"slug": 'uperfect-be16cu-16-inch-matte-portable-monitor',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT BE16CU 16-inch Matte 4K Portable Monitor, Flat Stand',
+ "model": 'BE16CU (Flat Stand)',
+ "url": 'https://uperfect.com/products/16-inch-4k-sunlight-readable-monitor?variant=57612651495496',
+ "price": 279.99,
+ "verified": '2026-12-13',
+ "specs": [('Display', '16-inch matte IPS, 3840 × 2400, 60 Hz'), ('Brightness rating', '1,200 nits peak (UPERFECT)'), ('Inputs', '2 × video-capable USB-C, 1 × mini-HDMI'), ('Power', 'USB-C power adapter included')],
+ "warranty": '2 years',
+ "returns": '60-day return window',
+ "summary": 'The UPERFECT BE16CU pairs a matte 16-inch 3840 × 2400 display with an included wall adapter for higher brightness.',
+ "fit": 'Daytime desk work near a sunny window with access to an outlet.',
+ "caveats": ['Use the included adapter on the second USB-C port for higher brightness.', 'Select the Flat Stand variant for the BE16CU covered here.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
