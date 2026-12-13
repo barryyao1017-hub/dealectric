@@ -13206,6 +13206,38 @@ PRODUCTS = [
  "fit": 'Best of these four for streaming over Bluetooth with ANC on for a rated eight hours.',
  "caveats": ['The 10–11 h Auto Switch rating includes playback after ANC switches off.']},
 
+{"slug": 'baseus-bowie-mc2-nc',
+ "brand": 'Baseus',
+ "program": 'awin:baseus_us',
+ "category": 'earbuds',
+ "name": 'Baseus Bowie MC2 NC Open-Ear True Wireless Earbuds, Black',
+ "model": 'Bowie MC2 NC (A0102C03)',
+ "url": 'https://www.baseus.com/products/bowie-mc2-nc-open-ear-true-wireless-earbuds?variant=67878820282445',
+ "price": 129.99,
+ "verified": '2026-12-13',
+ "specs": [('Listening noise cancellation', 'Adaptive open-ear ANC (Baseus). Barely perceptible in CHIP’s test.'), ('Call noise reduction', 'Six microphones with AI environmental noise cancellation (Baseus)'), ('Fit', 'Clip-on C-ring with CloudComfort 2.0 cushions (Baseus)')],
+ "warranty": '18–24 months under the Baseus US warranty policy',
+ "returns": '7 business days from receipt in new condition or 30 business days for a manufacturing defect, per Baseus US',
+ "summary": 'The Bowie MC2 NC adds adaptive listening ANC and separate call noise reduction to a cushioned open-ear clip-on.',
+ "fit": 'Shoppers who want a clip-on that leaves the ear canal open and can soften some background noise.',
+ "caveats": ['Saskia Schubert reported that CHIP’s test found only slight dampening of steady background noise.']},
+
+{"slug": 'soundcore-aerofit-2-pro',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'earbuds',
+ "name": 'Soundcore AeroFit 2 Pro Open-Ear Earbuds, Matte Black',
+ "model": 'A3875',
+ "url": 'https://www.soundcore.com/products/a3875-aerofit-2-pro-open-ear-earbuds-with-anc?variant=45742788477118',
+ "price": 179.99,
+ "verified": '2026-12-13',
+ "specs": [('Listening noise cancellation', 'Adaptive ANC in semi-in-ear form (Soundcore)'), ('Call noise reduction', 'Four microphones with AI call processing (Soundcore)'), ('Fit', 'Adjustable ear hooks switch between open-ear and semi-in-ear forms (Soundcore)')],
+ "warranty": '18 months for quality or manufacturing issues under Soundcore’s warranty policy',
+ "returns": '30 days from purchase for undamaged items. For direct Soundcore orders placed November 9–December 31, 2026, returns are extended until January 31, 2027, or 30 days after receipt, whichever is later.',
+ "summary": 'Adjustable hooks let the AeroFit 2 Pro switch between open-ear listening and semi-in-ear listening with ANC.',
+ "fit": 'Shoppers who want ear hooks and are comfortable repositioning both buds to use ANC.',
+ "caveats": ['Soundcore’s open-ear form keeps ANC off. Set both hooks to level 4 or 5 for ANC form.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
