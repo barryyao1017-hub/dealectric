@@ -207,6 +207,8 @@ def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:
                     pass
                 t = C.Tab("about:blank")
                 t.call("Page.enable")
+            if "error" not in row and "chrome-error://" in json.dumps(row):   # 12-13: a proxy or network failure (354 reads), not a delisting
+                row["error"] = "network: the browser could not load the page (chrome-error)"
             with lock:
                 with out_path.open("a") as f:
                     f.write(json.dumps(row, ensure_ascii=False) + "\n")

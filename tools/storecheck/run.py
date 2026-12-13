@@ -120,6 +120,8 @@ class Day:
             for line in self.reads_f.open():
                 if line.strip():
                     r = json.loads(line)
+                    if "error" not in r and "chrome-error://" in line:   # 12-13: a proxy failure read before upkeep/read.py marked it
+                        r["error"] = "network: the browser could not load the page (chrome-error)"
                     if "error" not in r or r["slug"] not in out:
                         out[r["slug"]] = r
         return out
