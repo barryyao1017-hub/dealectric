@@ -52,6 +52,7 @@ import ledger as L  # noqa: E402
 import maps as M  # noqa: E402
 import propose as P  # noqa: E402
 import retire as R  # noqa: E402
+import angles as AF  # noqa: E402  (angle-first pages, Barry 12-13)
 
 ROOT = C.ROOT
 ASK_DAYS = 30
@@ -358,11 +359,11 @@ def pipeline_on() -> bool:
     return bool(os.environ.get("DLX_PF_PIPELINE") or os.environ.get("DLX_WORKER") or (ROOT / ".dlx-worker").exists())
 
 
-def chat_part(run: str) -> dict:
+def chat_part(run: str, n: int = 2) -> dict:
     """A run's plain ChatGPT chats, their count and the harvest (Agent Chrome work only; no src/, no queue writes)."""
     out: dict = {"starved": set()}
     wait_for_sweep()
-    rc_chats, _ = step("chats", run, timeout=3 * 3600)
+    rc_chats, _ = step("chats", run, "--n", str(n), timeout=3 * 3600)
     rc, tail = step("chatcount", run)
     try:
         cc = json.loads([l for l in tail.splitlines() if l.strip().startswith("{")][-1])
@@ -438,6 +439,7 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
     n_research = int(os.environ.get("DLX_PF_RESEARCH") or 8)
     publish_n, publish_s = int(os.environ.get("DLX_PF_PUBLISH_N") or 15), 60 * int(os.environ.get("DLX_PF_PUBLISH_MIN") or 60)
     ready: _q.Queue = _q.Queue()
+    probe_q: _q.Queue = _q.Queue()   # angle-first runs whose probe questions wait for the chats lane
     researched: list[str] = []
     lock = threading.Lock()
     state = {"chats_stop": None, "chats_done": False, "planned": 0, "in_research": 0, "stop": None}
@@ -451,6 +453,12 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
                 return
             if product:
                 step("productdraft", run, timeout=3600)
+            elif AF.on():   # angle-first (Barry 12-13): six angles, then the probe list; the probe chats go back to the chats lane
+                step("angles", run, timeout=3 * 3600)
+                step("probes", run, timeout=3600)
+                if AF.is_af(run) and (C.jload(C.RUNS / run / "probes.json") or {}).get("seeds"):
+                    probe_q.put(run)
+                    return
             else:
                 step("research", run, "--workers", "1", timeout=3 * 3600)
                 step("links", run, timeout=3600)
@@ -460,6 +468,40 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
             t["research_s"].append(time.time() - t0)
             with lock:
                 state["in_research"] -= 1
+
+    def compose_one(run: str) -> None:
+        """Angle-first: compose and verify every picked question of the run (the angles are copied in), then links."""
+        t0 = time.time()
+        try:
+            if usage_out() or state["stop"]:
+                return
+            step("research", run, "--workers", "2", timeout=4 * 3600)
+            step("links", run, timeout=3600)
+            with lock:
+                researched.append(run)
+        finally:
+            t["research_s"].append(time.time() - t0)
+            with lock:
+                state["in_research"] -= 1
+
+    def probe_part(run: str) -> None:
+        """The chats lane's turn for a seed's probe questions: one plain chat each, harvest, openness judge, pick."""
+        import driver as D
+        t0 = time.time()
+        chat_part(run, n=1)
+        step("keep", run, timeout=1800)
+        step("pick", run, timeout=600)
+        kids = [q for q in D.questions(run) if q.get("parent")]
+        if kids and not any(D._chat_files(run, q["slug"]) for q in kids):   # no probe got a full-model answer: the quota is gone
+            state["chats_stop"] = "chatgpt: no answer from the full model for any probe question (the chat quota is used up, or ChatGPT is down)"
+        t["chat_s"].append(time.time() - t0)
+        if AF.picked(run) and not state["chats_stop"]:
+            with lock:
+                state["in_research"] += 1
+            pool.submit(compose_one, run)
+        else:
+            with lock:
+                researched.append(run)   # nothing picked (or no chats): the publisher closes it
 
     def chats_lane() -> None:
         try:
@@ -473,6 +515,20 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
     def _chats_lane() -> None:
         import driver as D
         while not state["stop"]:
+            if state["chats_stop"]:
+                break
+            if not probe_q.empty():   # angle-first: a seed's probe chats come before any new seed
+                if state["chats_stop"]:
+                    break
+                probe_part(probe_q.get())
+                continue
+            if state.get("no_seeds"):   # the queue is empty: serve probes until research is done
+                with lock:
+                    busy = state["in_research"]
+                if busy == 0 and probe_q.empty():
+                    break
+                time.sleep(20)
+                continue
             if usage_out():
                 state["chats_stop"] = "usage: " + usage_out()[:200]
                 break
@@ -483,7 +539,7 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
                 state["chats_stop"] = f"cap: --pages {cap}"
                 break
             with lock:
-                waiting = state["in_research"] + len(researched)
+                waiting = state["in_research"] + len(researched) + probe_q.qsize()
             if waiting >= 2 * n_research + publish_n:   # don't spend chats far ahead of research and publishing
                 time.sleep(30)
                 continue
@@ -493,19 +549,22 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
             qs = (C.jload(C.RUNS / run / "questions.json") or {"questions": []})["questions"]
             if not qs:
                 shutil.rmtree(C.RUNS / run, ignore_errors=True)
+                if AF.on():
+                    state["no_seeds"] = True
+                    continue
                 state["chats_stop"] = "queue empty"
                 break
             state["planned"] += 1
             entry["runs"].append(run)
             product = all(q["ptype"] == "product" for q in qs)
             if not product:
-                cp = chat_part(run)
+                cp = chat_part(run, n=1 if AF.on() else 2)
                 if cp.get("stop"):
                     state["chats_stop"] = cp["stop"]
                     settle(run, False, cp["starved"], publish)   # this line goes back to the queue
                     break
                 step("keep", run, timeout=1800)
-                if not (C.RUNS / run).exists() or not D.kept(run):
+                if not AF.on() and (not (C.RUNS / run).exists() or not D.kept(run)):
                     t["chat_s"].append(time.time() - t0)
                     continue   # closed by the openness gate (skipped:open, as before)
             t["chat_s"].append(time.time() - t0)
@@ -563,11 +622,17 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
         pass
     say(f"pipeline: {built} pages in {hours:.1f} h ({entry['pipeline']['pages_per_hour']}/h); chats {avg(t['chat_s'])} min/line, "
         f"research {avg(t['research_s'])} min/line, publish {avg(t['publish_s'])} min/turn")
+    while not probe_q.empty():   # probe questions the chats lane never reached: their lines go back to the queue
+        r = probe_q.get()
+        settle(r, False, set(), publish)
     return state["stop"] or state["chats_stop"] or "queue empty"
 
 
 def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batch: int, cap: int, until: str | None, model: str | None) -> int:
     why = store_check_published(C.today())
+    if why and os.environ.get("DLX_PF_SKIP_GATE_ONCE") == C.today():   # Barry's one-day exception, named by date so it never carries over
+        say(f"store check gate skipped for {C.today()} (DLX_PF_SKIP_GATE_ONCE, Barry): {why}")
+        why = None
     if why:
         say(f"page flow not run: {why}. Pages are built from the records the store check refreshes; nothing started.")
         return 4

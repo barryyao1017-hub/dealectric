@@ -31,6 +31,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C  # noqa: E402
 import propose as P  # noqa: E402
+import angles as AF  # noqa: E402  (angle-first pages, Barry 12-13)
 
 ROOT = C.ROOT
 import openpage as O  # noqa: E402  (patches abpage for per-folder rules, queries and record flags)
@@ -182,9 +183,12 @@ def register(run: str) -> list[str]:
         if q["ptype"] not in TYPE_RULES:
             continue
         _REG[q["slug"]] = q
-        O.PAGES[q["slug"]] = {"qids": [], "query": q["prompt"], "run": run, "files": _chat_files(run, q["slug"]), "rules": rules_for(q),
-                              "flags": {"buy_by_name": True, "ptype": q["ptype"],
-                                        "flow": {"cluster": q["cid"], "line": q["line"], "ptype": q["ptype"], "run": run}}}
+        flow = {"cluster": q["cid"], "line": q["line"], "ptype": q["ptype"], "run": run}
+        if q.get("parent"):   # angle-first (Barry 12-13): a page picked from a seed's probes
+            flow.update(family=q["parent"], angle=q.get("lead"))
+        rules = rules_for(q) + ("\n\n" + AF.family_rules(q, questions(run), run) if q.get("parent") else "")
+        O.PAGES[q["slug"]] = {"qids": [], "query": q["prompt"], "run": run, "files": _chat_files(run, q["slug"]), "rules": rules,
+                              "flags": {"buy_by_name": True, "ptype": q["ptype"], "flow": flow}}
         folders.append(q["slug"])
     return folders
 
@@ -350,6 +354,8 @@ def keep(run: str) -> dict:
     C.jsave(kf, old)
     for q in questions(run):
         v = old["folders"].get(q["slug"])
+        if AF.on() and q["ptype"] != "product":   # angle-first: a closed seed or probe only informs the pick (angles.pick)
+            continue
         if v and not v["open"]:
             P.set_status(q["item"], "skipped:open", reason=("our page is already in ChatGPT's results: " if v.get("ours") else
                                                              "ChatGPT's results already answer this line: ") + str(v.get("why", ""))[:200])
@@ -357,6 +363,8 @@ def keep(run: str) -> dict:
 
 
 def kept(run: str) -> list[str]:
+    if AF.is_af(run):
+        return AF.picked(run)
     k = C.jload(rdir(run) / "keep.json")
     fs = [q["slug"] for q in questions(run) if q["ptype"] in TYPE_RULES]
     return [f for f in fs if f in k["keep"]] if k else fs
@@ -515,11 +523,43 @@ def results(run: str) -> list[dict]:
     return out
 
 
+def results_af(run: str) -> list[dict]:
+    """Angle-first: one row per queue item, carrying every page built from its picked questions."""
+    pj = C.jload(rdir(run) / "probes.json") or {"seeds": {}}
+    out = []
+    for q in AF.seeds(questions(run)):
+        s = pj["seeds"].get(q["slug"]) or {}
+        rows = []
+        for f in s.get("picked") or []:
+            dr = C.jload(A.pdir(f) / "draft.json") or {}
+            g = dr.get("gate") or {}
+            st = ("skipped" if dr.get("status") == "skip" else "built" if g.get("pass") else
+                  ("skipped" if g.get("skipped") else "failed") if g else "pending")
+            rows.append({"folder": f, "state": st, "page": dr.get("slug") if st == "built" else None,
+                         "why": (str(dr.get("reason"))[:200] if dr.get("status") == "skip" else "; ".join(g.get("errors") or [])[:200]),
+                         "records": [p["slug"] for p in dr.get("products") or []] if st == "built" else []})
+        built = [r for r in rows if r["state"] == "built"]
+        if built:
+            state, why = "built", "; ".join(f"{r['folder']}: {r['state']} {r['why']}" for r in rows if r["state"] != "built")[:300]
+        elif any(r["state"] == "pending" for r in rows):
+            state, why = "pending", ""
+        elif rows:
+            state, why = "failed", "; ".join(f"{r['folder']}: {r['why']}" for r in rows)[:300]
+        elif s:
+            state, why = "skipped", f"not open: none of {len(s.get('probes') or [])} probe questions had weak, distinct ChatGPT results"
+        else:
+            state, why = "pending", ""
+        out.append({"item": q["item"], "folder": q["slug"], "ptype": q["ptype"], "question": q["prompt"], "state": state, "why": why,
+                    "pages": [r["page"] for r in built], "new_records": [x for r in built for x in r["records"]],
+                    "family": rows})
+    return out
+
+
 def close(run: str) -> list[dict]:
-    res = results(run)
+    res = results_af(run) if AF.is_af(run) else results(run)
     for r in res:
         if r["state"] == "built":
-            P.set_status(r["item"], "built", page=r["pages"][0], run=run)
+            P.set_status(r["item"], "built", page=r["pages"][0], pages=r["pages"], run=run)
         elif r["state"] == "skipped":
             P.set_status(r["item"], "skipped:" + ("open" if r["why"].startswith("not open") else "research"), reason=r["why"], run=run)
         elif r["state"] == "failed":
@@ -542,7 +582,11 @@ def main() -> int:
         return 0
     folders = register(run)
     if cmd == "chats":
-        return chats(run)
+        return chats(run, int(rest[rest.index("--n") + 1]) if "--n" in rest else 2)
+    if cmd in ("angles", "probes", "pick"):
+        r = {"angles": AF.angles, "probes": AF.probes, "pick": AF.pick}[cmd](run, sys.modules[__name__], A)
+        print(json.dumps(r, ensure_ascii=False)[:3000], flush=True)
+        return 0
     if cmd == "fresh":
         return fresh(run)
     if cmd == "chatcount":   # read by run.py: a batch whose questions got no answer from the full model stops the run

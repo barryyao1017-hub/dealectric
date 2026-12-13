@@ -128,6 +128,35 @@ plan's usage are shared with the other tools, which is why the run stops itself 
 supply is the limit: lines only appear when a map refresh (every 14 days a cluster, one map a run) finds something new,
 or a cluster, product or partner is added.
 
+## Angle-first pages (Barry 2026-12-13; `angles.py`, on by default, `DLX_PF_ANGLE_FIRST=0` switches back)
+
+The old flow was one question, six angles, one page: five researched angles were thrown away (in 81 of 99 researched
+pages, five or six angles scored standout 2-3). Now a queued line is a **seed topic**. The research comes first and the
+questions are chosen afterwards, from what ChatGPT's own search shows is weakest:
+
+1. **Seed chat**: one plain ChatGPT chat on the line's question. Its cited rival pages are what the angles compare against.
+   The openness gate does not drop a seed: an answered seed can still have open side questions.
+2. **Six angles** (`angles <run>`): the same six angle agents (Codex Sol), unchanged.
+3. **Probe list** (`probes <run>`, Codex Astra): from the six reports, the seed chat and our pages in the cluster, a list
+   of `DLX_PF_PROBES` (default 8) shopper questions, each answered by one angle's sourced finding (standout 2+), each
+   one a different search ChatGPT would run, none answered by a page of ours, and each with a product we link as an
+   honest pick.
+4. **Probe chats**: one plain ChatGPT chat per probe (the Pro plan's quota is used here). From each the harvest keeps
+   what ChatGPT actually searched (the words its index is queried with), the pages it got and cited, its catalog
+   cards and whether it quoted prices.
+5. **Pick** (`pick <run>`): each probe gets a weakness score from its chat: 0.5 x (1 - coverage by dedicated cited pages)
+   + 0.25 if no catalog cards + 0.25 if no prices in the answer. A probe whose results hold a page of ours, or whose
+   coverage is 0.6+, is dropped. Probes whose ChatGPT searches overlap (word Jaccard 0.5+) count as one search; the
+   weaker-results one stays. At most one page per lead angle, so at most six per seed (`DLX_PF_PAGES_PER_SEED`).
+6. **One page per pick**: compose and verify run once per picked question, in its own folder, with the seed's six angle
+   reports copied in. The angle is fixed (the probe's), the title, H1 and first sentence use ChatGPT's own search words
+   from the probe chat, and the sibling questions are named so the pages do not overlap. Then links, apply, publish as
+   before. The gap record's `flow` carries `family` (the seed folder) so the ledger can compare angle types.
+
+Costs per seed: 1 + 8 ChatGPT chats, 6 angle agents, 1 probe agent, and per picked page 1 compose + 1 verify.
+The chats lane (one ChatGPT tab, about 1.6 min a chat) is the bottleneck; its stop rules are unchanged.
+Not built yet: links between sibling pages (the renderer has no related-pages block).
+
 ## Adding a cluster
 
 Add it to `clusters.json` (name, noun, the categories of `src/products.py`, tier, three broad shopper prompts). The next
