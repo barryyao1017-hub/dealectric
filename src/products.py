@@ -12688,6 +12688,22 @@ PRODUCTS = [
  "fit": 'For shoppers who want the most rated listening time per charge in this shortlist.',
  "caveats": ['EarFun says battery life varies with volume and audio content.', 'Erin Bashford at Tom’s Guide found Bluetooth playback weak on bass and percussion.']},
 
+{"slug": 'soundcore-q30-50h',
+ "brand": 'Soundcore',
+ "program": 'cj:soundcore',
+ "category": 'headphones',
+ "name": 'Soundcore Q30 Wireless ANC Headphones, Black (50-hour listing)',
+ "model": 'A3028, Black variant 37652049756350',
+ "url": 'https://www.soundcore.com/products/a3028011?variant=37652049756350',
+ "price": 79.99,
+ "verified": '2026-12-13',
+ "specs": [('Wired input', '3.5 mm AUX playback'), ('Wired ANC', 'ANC unavailable over AUX on this U.S. listing'), ('Wireless ANC modes', 'Transport, Outdoor and Indoor')],
+ "warranty": '18 months for quality-related defects on new headphones',
+ "returns": '30 days from purchase for undamaged direct purchases with all accessories and original packaging. Direct orders placed November 9–December 31, 2026 qualify for returns until January 31, 2027 or 30 days after receipt, whichever is later.',
+ "summary": 'The current black Q30 listing supports AUX playback and offers three ANC presets for wireless listening.',
+ "fit": 'Bluetooth listening with separate ANC presets for travel, outdoors and indoors.',
+ "caveats": ['The current 50-hour listing explicitly excludes ANC over AUX, including Transport mode.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
