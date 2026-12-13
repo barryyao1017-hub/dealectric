@@ -210,7 +210,7 @@ def do_code_audit(d: Day) -> None:
     """Barry 12-06: cart answers that show a sign of doubt go to auditor agents (tools/storecheck/codeaudit.py), whose
     answer becomes the pair's newest row; the agent reviews every answer the auditor overturned."""
     step = {"at": time.strftime("%H:%M")}
-    if AR.fable_paused():
+    if AR.fable_paused() and not AR.W.on():  # the worker's judge tier (Codex Astra) runs it while Fable is paused
         d.state["steps"]["code_audit"] = {**step, "skipped": AR.fable_paused()}
         d.save()
         log(f"code audit: {AR.fable_paused()}")
