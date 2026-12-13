@@ -12400,6 +12400,22 @@ PRODUCTS = [
  "fit": 'For a 12 V house-battery installation with space for the 20.95 in case, terminals, and hold-down.',
  "caveats": ['Power Queen specifies charging at 32°F or warmer.']},
 
+{"slug": 'litime-12v-200ah-xtra-mini-group-31-rv-bluetooth',
+ "brand": 'LiTime',
+ "program": 'awin:litime',
+ "category": 'lithium-battery',
+ "name": 'LiTime 12V 200Ah Xtra Mini Group 31 RV Bluetooth LiFePO4 Battery',
+ "model": 'L12V200-200-BT-8-A105',
+ "url": 'https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery?variant=47608591417564',
+ "price": 679.99,
+ "verified": '2026-12-13',
+ "specs": [('US variant', '1 Pack, variant 47608591417564'), ('Rated energy', '12.8 V nominal × 200 Ah = 2,560 Wh'), ('Case dimensions', '13.11 × 6.93 × 9.45 in (L × W × H)'), ('Dimensions with terminals', '13.11 × 6.93 × 10.04 in (L × W × H)'), ('Maximum continuous discharge', '200 A'), ('Monitoring', 'Bluetooth')],
+ "warranty": '5-year limited warranty with repair at LiTime’s expense or free replacement for covered defects that cannot be repaired.',
+ "returns": '30-day return policy.',
+ "summary": 'A compact 12 V-class deep-cycle battery rated for 200 Ah and 200 A continuous discharge.',
+ "fit": 'Candidate for a deeper Group 31 enclosure such as Quick Cable’s 120173. Check lid, cable and hold-down clearance in the installed position.',
+ "caveats": ['The terminals bring the listed height to 10.04 in before checking the installed cables and covers.', 'LiTime excludes engine starting and golf-cart use.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
