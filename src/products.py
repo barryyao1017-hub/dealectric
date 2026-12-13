@@ -12899,6 +12899,23 @@ PRODUCTS = [
  "fit": 'For sharper text over HDMI while the laptop keeps its own charger.',
  "caveats": ['HDMI use requires a separate USB-C power connection.']},
 
+{"slug": 'lenovo-thinkvision-m14d-amazon',
+ "brand": 'Lenovo',
+ "program": 'amazon:us',
+ "asin": 'B0BWFDV6R6',
+ "category": 'portable-monitor',
+ "name": 'Lenovo ThinkVision M14d 14-inch Portable Monitor, Raven Black',
+ "model": 'M14d',
+ "url": 'https://www.amazon.com/dp/B0BWFDV6R6',
+ "price": None,
+ "verified": '2026-12-13',
+ "specs": [('Display', '14-inch matte IPS, 2240 × 1400, 16:10'), ('Brightness', '300 nits typical, 375 nits peak (Lenovo)'), ('Color gamut', '100% sRGB coverage (Lenovo)'), ('Video inputs', '2 × USB-C with DisplayPort 1.2 Alt Mode')],
+ "warranty": 'Lenovo specifies three years of courier or carry-in service.',
+ "returns": 'See the Amazon offer for the seller’s return terms.',
+ "summary": 'A freestanding matte display with the same native resolution as the ThinkVision M14t Gen 2.',
+ "fit": 'Travelers who want sharp text on a 14-inch screen and can choose a shaded café table.',
+ "caveats": ['USB-C video requires DisplayPort Alt Mode or a compatible Thunderbolt port.', 'The 300-nit typical and 375-nit peak figures are Lenovo ratings.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
