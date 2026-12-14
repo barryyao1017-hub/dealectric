@@ -13863,6 +13863,22 @@ PRODUCTS = [
  "fit": 'Two indoor rooms. Reuse your Samsung PRO Endurance 64GB in one camera and install a separate card in the second.',
  "caveats": ['MicroSD cards are sold separately.', 'Tapo Care is optional and adds cloud storage and notifications with snapshots or clips.']},
 
+{"slug": 'tp-link-tapo-c216',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'pet-camera',
+ "name": 'Tapo C216 HybridCam 360 2K Indoor/Outdoor Pan/Tilt Security Camera',
+ "model": 'Tapo C216',
+ "url": 'https://us.store.tapo.com/products/tapo-c216?variant=47030490595551',
+ "price": 31.99,
+ "verified": '2026-12-14',
+ "specs": [('US store variant', '47030490595551, single camera, in stock when read'), ('Video', '2304 × 1296'), ('Night vision', 'Color with built-in spotlights or black-and-white infrared'), ('Coverage', '360° horizontal coverage, motorized tilt, IP65 housing'), ('Local recording', 'microSD up to 512 GB, card sold separately'), ('Included alerts', 'Motion, person and baby-cry detection')],
+ "warranty": '2-year limited US warranty for wired cameras (read 2026-12-14). https://www.tp-link.com/us/support/replacement-warranty/',
+ "returns": '30 days from delivery on direct orders to the contiguous US, with return shipping paid by the buyer (read 2026-12-14). https://us.store.tapo.com/pages/return-policy',
+ "summary": 'A wired pan-and-tilt camera with built-in white spotlights and subscription-free microSD recording.',
+ "fit": 'A dog that moves between different spots in a dark room.',
+ "caveats": ['Tapo’s US store rates infrared at 40 feet. TP-Link’s US specifications rate both color and infrared night vision at 49 feet.', 'TP-Link lists motion, person and baby-cry alerts for this model.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
