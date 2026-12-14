@@ -1,0 +1,110 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Square D Schneider Charge SmartAmp can be set to stop charging at 0 A if its wired panel sensors return missing or invalid readings.",
+ "standout": 3,
+ "standout_why": "The cited Emporia PowerSmart overview describes a configurable fallback, and its settings guide gives the 6 A minimum for one charger. Tesla’s support page explains operation without internet, and Wallbox’s FAQ describes dynamic panel management. The Charge Curve, Plug & Range, Plug & Pylon, and Eastside Electrical cover metering and charging adjustments. None of those pages documents Schneider’s selectable 0 A sensor-fault response. All were read 2026-12-14. [Emporia overview](https://help.emporiaenergy.com/en/articles/14832214-powersmart), [Emporia settings](https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration), [Tesla](https://www.tesla.com/support/charging/wall-connector/power-management), [Wallbox](https://shop.wallbox.com/pages/faqs), [The Charge Curve](https://thechargecurve.com/home-ev-chargers/best-load-balancing), [Plug & Range](https://plugandrange.com/home-chargers/best-load-management), [Plug & Pylon](https://plugandpylon.com/installation/best-ev-charger-with-load-management), [Eastside Electrical](https://eastsideelectricalwa.com/blog/load-management-devices-and-smart-panels).",
+ "decides": "If the electrician’s load assessment leaves less than 6 A that can always be reserved for the EV, Emporia’s documented fallback floor exceeds that allowance. Schneider Charge is the pick for that case if the electrician and local authority approve the installation with a 0 A fallback. When the problem is unreliable garage Wi-Fi, Autel’s included wired sensors keep adjusting charging after setup as long as the sensor readings remain available. Sources read 2026-12-14. [Emporia settings](https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration), [Schneider commissioning guide](https://images.thdstatic.com/catalog/pdfImages/fc/fc5ed0c7-1704-4a42-9101-997e71528892.pdf#page=69), [Schneider listing and approval conditions](https://blog.se.com/homes/2026/12/07/not-all-load-management-is-listed-the-same-way-ul-3141-and-ul-916-for-ev-charger-installations/), [Autel J1772 product page](https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct).",
+ "candidates": [
+  "Square D Schneider Charge SmartAmp 48 A (J1772 or NACS)",
+  "Autel AC Single LoadAware 50 A Dual CT (J1772 or NACS)",
+  "Emporia Pro 48 A PowerSmart",
+  "Tesla Universal Wall Connector with Tesla Remote Meter",
+  "Wallbox Pulsar Plus 48 A with Wallbox Power Meter"
+ ],
+ "findings": [
+  {
+   "product": "Square D Schneider Charge SmartAmp 48 A",
+   "label": "Selectable fallback on missing or invalid sensor readings",
+   "value": "0 A",
+   "source": "https://images.thdstatic.com/catalog/pdfImages/fc/fc5ed0c7-1704-4a42-9101-997e71528892.pdf#page=69",
+   "source_title": "Schneider Charge Installation and Operation Guide, TME42385A",
+   "read": "2026-12-14",
+   "note": "The installer selects the fallback in eSetup. The guide covers J1772 model EVRBA48ANAMJ1772 and NACS model EVRBA48ANAMJ3400. Schneider says, “If 0 amps is selected, the charging station will stop charging.”"
+  },
+  {
+   "product": "Square D Schneider Charge SmartAmp 48 A",
+   "label": "Sensor path during a Wi-Fi outage",
+   "value": "2 included wired current transformers",
+   "source": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-unveils-schneider-charge-a-smart-simple-residential-ev-charger-built-for-today%E2%80%99s-home-energy-needs-6a8327c79bd33c03b2093f8b/",
+   "source_title": "Schneider Electric unveils Schneider Charge",
+   "read": "2026-12-14",
+   "note": "SmartAmp continues adjusting current from the wired sensor readings when Wi-Fi is unavailable."
+  },
+  {
+   "product": "Emporia Pro 48 A PowerSmart",
+   "label": "Lowest accepted fallback setting",
+   "value": "6 A for one charger",
+   "source": "https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration",
+   "source_title": "PowerSmart Settings and Configuration",
+   "read": "2026-12-14",
+   "note": "The included Vue supplies live household readings. When PowerSmart becomes unavailable, the charger uses the configured Minimum Guaranteed Charge Rate. The electrician determines how much the panel can always spare, and the app rejects a setting below 6 A for one charger."
+  },
+  {
+   "product": "Emporia Pro 48 A PowerSmart",
+   "label": "Behavior when internet access is lost",
+   "value": "Configured Minimum Guaranteed Charge Rate, in A",
+   "source": "https://www.emporiaenergy.com/home-energy-management/powersmart/",
+   "source_title": "PowerSmart Load Management",
+   "read": "2026-12-14",
+   "note": "Emporia explicitly names loss of internet access as a trigger for the fallback."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50 A Dual CT (J1772)",
+   "label": "Sensor path during a Wi-Fi outage",
+   "value": "2 included current transformers wired directly to the charger",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "The sensors measure L1 and L2. After commissioning, load balancing continues without Wi-Fi. Autel specifies a 60 A breaker for 48 A output or a 70 A breaker for 50 A output."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50 A Dual CT (NACS)",
+   "label": "Sensor path during a Wi-Fi outage",
+   "value": "2 included current transformers wired directly to the charger",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "Autel documents continued load balancing without Wi-Fi after setup for this variant as well."
+  },
+  {
+   "product": "Tesla Universal Wall Connector with Tesla Remote Meter",
+   "label": "Dynamic Power Management hardware",
+   "value": "1 separately sold Tesla-approved power meter for a single Wall Connector",
+   "source": "https://www.tesla.com/support/charging/wall-connector/power-management",
+   "source_title": "Wall Connector Power Management",
+   "read": "2026-12-14",
+   "note": "Tesla says Dynamic Power Management works without internet and allows one Wall Connector in this configuration."
+  },
+  {
+   "product": "Wallbox Pulsar Plus 48 A with Wallbox Power Meter",
+   "label": "Single-charger Dynamic Load Management hardware",
+   "value": "1 separately sold wired Wallbox energy meter",
+   "source": "https://support.wallbox.com/na/knowledge-base/how-to-activate-power-boost/",
+   "source_title": "Dynamic Load Management in Single-charger Installations – Activation and User Guide",
+   "read": "2026-12-14",
+   "note": "The meter sends readings over a cable. The installer configures the feature in the app within Bluetooth range."
+  },
+  {
+   "product": "ChargePoint Home Flex",
+   "label": "Whole-home sensing",
+   "value": "Fixed installer-configured current limit",
+   "source": "https://www.chargepoint.com/ev-chargers",
+   "source_title": "EV Chargers – ChargePoint",
+   "read": "2026-12-14",
+   "note": "ChargePoint says Home Flex lacks active current-transformer load management. It is excluded from the candidate list."
+  }
+ ],
+ "unsourced": [
+  "The 0 A setting is documented in Schneider’s TME42385A guide. Schneider’s [download page](https://www.se.com/us/en/download/document/TME42385/) listed TME42385B on 2026-12-14, but the newer PDF could not be opened to check the same setting.",
+  "Searched for the exact charging current after loss of the sensor or meter signal on Autel LoadAware, Tesla Universal Wall Connector, and the North American Wallbox Pulsar Plus. The product pages, installation or setup documents, and named coverage checked on 2026-12-14 did not provide a usable exact-model figure for those conditions.",
+  "Autel’s included sensor rating was omitted. The US product specification tables and the [9to5Toys report](https://9to5toys.com/2026/12/10/autel-ac-loadaware-50a-home-ev-charger-with-dual-ct-sensors/?extended-comments=1) gave different ratings when read on 2026-12-14.",
+  "Two lower-ranked saved URLs could not be opened on 2026-12-14. I checked [Wallbox’s Quasar 2 announcement](https://wallbox.com/en/newsroom/wallbox-quasar2-ces-2022) and the [J-GLOBAL record for the ScienceDirect study](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602211547343432) in their place."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
