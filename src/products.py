@@ -13574,6 +13574,38 @@ PRODUCTS = [
  "fit": 'Travelers who want a complete kit with an explicit combined output rating for all three pads.',
  "caveats": ['The kit qualifies for the under-$100 budget at the sale price. The U.S. store lists $139.99 as the regular price.', 'The 25 W phone figure and 35 W combined figure are UGREEN’s ratings.']},
 
+{"slug": 'gku-c600-4g-lte',
+ "brand": 'GKU',
+ "program": 'impact:gkutech',
+ "category": 'dash-cam',
+ "name": 'GKU C600 4G LTE Front and Rear Dash Cam with 64 GB Card and Hardwire Kit',
+ "model": 'C600 U.S. kit, variant 49524518748387',
+ "url": 'https://www.gkutech.com/products/gku-c600-4g-lte-dual-dash-cam?variant=49524518748387',
+ "price": 165.99,
+ "verified": '2026-12-14',
+ "specs": [('Simultaneous recording', '2.5K front road and 1080p rear road'), ('Remote live view', 'Built-in U.S. 4G LTE through GKU LINK'), ('Parking power', 'ACC Multi-Size Hardwire Kit included'), ('Storage', '64 GB microSD included'), ('Data and cloud trial', '7 days')],
+ "warranty": '1-year limited warranty for eligible dash cams. GKU offers an additional year with eligible registration.',
+ "returns": 'Eligible returns within 30 days of delivery under GKU’s return policy.',
+ "summary": 'A two-camera dash cam with built-in U.S. LTE and the card and hardwire lead included.',
+ "fit": 'For front and rear recording and occasional live checks from your phone while the car is parked.',
+ "caveats": ['GKU publishes two recurring rates for U.S. data and cloud service.', 'Remote Live View requires parking power, active service and LTE reception.']},
+
+{"slug": 'ddpai-z90-pro-2ch-4g',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z90 Pro 2CH 4G Front and Rear Dash Cam',
+ "model": 'Z90 Pro 2CH 4G, variant 51360070140191',
+ "url": 'https://www.ddpai.com/en-us/products/z90-pro?variant=51360070140191',
+ "price": 249,
+ "verified": '2026-12-14',
+ "specs": [('Simultaneous recording', '4K front road and 2K rear road'), ('Remote live view', 'DDPAI app through the 4G Cloud Box'), ('Parking power', 'Intelligent Hardwire Kit required for ignition-off viewing'), ('Storage', '64 GB built-in eMMC')],
+ "warranty": 'DDPAI’s online-store policy lists a 1-year limited dash cam warranty and 3 months for accessories.',
+ "returns": 'DDPAI’s online-store policy allows eligible refund or exchange requests within 14 days of delivery.',
+ "summary": 'The front-and-rear 4G variant of the Z90 Pro, with built-in recording storage.',
+ "fit": 'For shoppers who want 4K front-road recording and remote checks through the DDPAI app.',
+ "caveats": ['DDPAI lists SIM availability by region. Its Cloud Box manual directs shoppers to the app for data purchases.', 'Check the U.S. kit’s hardwire lead and SIM contents before ordering.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
