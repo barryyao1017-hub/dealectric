@@ -13831,6 +13831,22 @@ PRODUCTS = [
  "fit": 'A quieter spot where motion clips are enough and the camera is easy to reach for charging.',
  "caveats": ['Solar panel and microSD card sold separately.', 'The camera falls below $100 at the checked sale price.']},
 
+{"slug": 'allwei-pps300-4-100w-solar-kit',
+ "brand": 'ALLWEI',
+ "program": 'goaffpro:allwei',
+ "category": 'solar-kit',
+ "name": 'ALLWEI PPS300-4 + 100 W Solar Panel Kit',
+ "model": 'PPS300-4 + 100 W Solar Panel',
+ "url": 'https://www.allweipower.com/products/allwei-300w-256wh-power-station?variant=51667899777318',
+ "price": 289,
+ "verified": '2026-12-14',
+ "specs": [('US variant', '51667899777318'), ('Rated battery', '256 Wh'), ('AC inverter', '300 W continuous, 600 W peak, one US outlet'), ('Included solar', 'One 100 W panel'), ('Availability', 'Orderable from ALLWEI US on 2026-12-14')],
+ "warranty": 'ALLWEI’s PPS300 warranty policy lists two years, plus one year with registration that its table labels as paid. The PPS300-4 manual lists five years, while the product page advertises 3+3 years. Read 2026-12-14.',
+ "returns": 'ALLWEI’s policy allows returns of unused items in original packaging within 30 days of receipt and lists a separate 90-day exchange policy for the PPS300. Read 2026-12-14.',
+ "summary": 'A 256 Wh portable power station bundled with one 100 W solar panel.',
+ "fit": 'Small plug-in loads within the 300 W continuous AC rating.',
+ "caveats": ['A microwave rated at 1,500 W input exceeds the inverter’s continuous rating by 1,200 W.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
