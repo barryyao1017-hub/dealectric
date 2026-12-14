@@ -13783,6 +13783,22 @@ PRODUCTS = [
  "fit": 'A sunny location where 1080p is sufficient.',
  "caveats": ['The microSD card is sold separately.', 'TP-Link’s 45-minute daily sunlight figure is an upkeep rating under its lab conditions.']},
 
+{"slug": 'arenti-go2t-kit1',
+ "brand": 'Arenti',
+ "program": 'awin:arenti',
+ "category": 'security-camera',
+ "name": 'Arenti GO2T Outdoor Security Camera with Solar Panel',
+ "model": 'GO2T Kit1, 1 camera + solar panel',
+ "url": 'https://arenti.com/products/go2t-outdoor-security-camera?variant=62817538998431',
+ "price": 69.99,
+ "verified": '2026-12-14',
+ "specs": [('Recording', 'Motion-triggered clips up to 30 seconds'), ('Power', 'Rechargeable battery with included solar panel'), ('Local storage', 'Up to 256 GB microSD, sold separately'), ('Video', '2K, 3 MP'), ('Connection', '2.4 GHz Wi-Fi')],
+ "warranty": '1-year limited warranty. Arenti warranty policy, read 2026-12-14. https://arenti.com/pages/warranty-policy',
+ "returns": '30-day direct-store returns. Arenti refund policy, read 2026-12-14. https://arenti.com/policies/refund-policy',
+ "summary": 'One outdoor battery pan-and-tilt camera with a solar panel and subscription-free local event recording.',
+ "fit": 'A location without an outlet where you want pan and tilt and already have a compatible microSD card.',
+ "caveats": ['The current sale brings the kit below the strict $100 cap.', 'Local event clips run up to 30 seconds.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
