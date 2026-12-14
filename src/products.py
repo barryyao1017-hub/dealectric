@@ -13654,6 +13654,22 @@ PRODUCTS = [
  "fit": 'A single-camera option with live view when the cable can take a direct route.',
  "caveats": ['Kentfaith lists the extension as both 10 ft and 3 m. Measure the cable and the full route before fixing the mounts at an exact 10-foot separation.', 'Remote cloud gallery access requires a subscription.']},
 
+{"slug": 'jmgo-n1s-ultimate-100-inch-screen-bundle',
+ "brand": 'JMGO',
+ "program": 'impact:jmgo',
+ "category": 'projector',
+ "name": 'JMGO N1S Ultimate 4K Triple Laser Projector with 100-inch Screen',
+ "model": 'N1S Ultimate + 100-inch screen, US SKU 2026111904-US',
+ "url": 'https://global.jmgo.com/products/jmgo-n1s-ultimate?variant=68318771871898',
+ "price": 1199,
+ "verified": '2026-12-14',
+ "specs": [('Rated brightness', '3,300 ISO lumens (JMGO)'), ('Measured brightness', '2,608 lumens in SDR Movie and 2,573 lumens in HDR Movie (Sammie Prescott Jr., ProjectorCentral)'), ('Resolution', 'Native 1080p DLP chip with four-phase pixel shifting for 4K UHD'), ('Light source', 'Triple laser'), ('Included screen', '100-inch screen, US variant 68318771871898')],
+ "warranty": '1 year in the US',
+ "returns": '30 days from delivery, subject to JMGO’s return policy',
+ "summary": 'Triple-laser projector bundled with a 100-inch screen.',
+ "fit": 'A step up in measured Movie-mode brightness for a living room with the lights on.',
+ "caveats": ['Sammie Prescott Jr. saw rainbow artifacts in some content during ProjectorCentral’s review.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
