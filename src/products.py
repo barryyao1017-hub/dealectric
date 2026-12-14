@@ -13815,6 +13815,22 @@ PRODUCTS = [
  "fit": 'A longer walkway with power nearby and a route for Ethernet or reliable Wi-Fi.',
  "caveats": ['Requires outlet power even when Ethernet is connected.', 'microSD card sold separately.']},
 
+{"slug": 'tp-link-tapo-c425',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'security-camera',
+ "name": 'Tapo C425 MagCam 2K Battery Powered Camera',
+ "model": 'Tapo C425, MagCam 2K one-pack, camera only',
+ "url": 'https://us.store.tapo.com/products/tapo-wire-free-magcam',
+ "price": 54.99,
+ "verified": '2026-12-14',
+ "specs": [('Power', '10,000 mAh rechargeable battery'), ('Video', '2560 × 1440, 4 MP'), ('Local storage', 'Motion clips on microSD up to 512 GB'), ('Battery rating', 'TP-Link rates 300 days at 230 seconds of daily use and 180 days at 360 seconds')],
+ "warranty": '1-year TP-Link limited warranty for battery cameras',
+ "returns": '30 days from delivery through Tapo US',
+ "summary": 'A battery-powered outdoor camera for mounting away from an outlet.',
+ "fit": 'A quieter spot where motion clips are enough and the camera is easy to reach for charging.',
+ "caveats": ['Solar panel and microSD card sold separately.', 'The camera falls below $100 at the checked sale price.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
