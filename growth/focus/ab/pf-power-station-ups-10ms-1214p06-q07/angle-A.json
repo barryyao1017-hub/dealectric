@@ -1,0 +1,102 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that a station's UPS watt limit while it runs from the wall (bypass) is a different number from its battery (inverter) rating: BLUETTI's US store gives the Elite 30 V2 980 W of bypass but only 600 W rated output, so a 600–980 W load runs fine on the wall and then overloads the moment the power cuts out. Anker's US page gives the C1000 Gen 2 1,800 W bypass against a 2,000 W inverter, so the lower of the two numbers is the real UPS load ceiling.",
+ "standout": 2,
+ "standout_why": "I compared against the cited dengen-lab.github.io UPS comparison, juden-spec.com/power/ups (58 models) and denchi-monosashi.com/articles/ups-passthrough. juden-spec lists switchover times only and gives no bypass watts or conditions. dengen-lab and denchi-monosashi give a 1,500 W UPS-mode cap for two Japanese Jackery units (2000 New V2, 5000 Plus) and 800 W for SlimPower H1, but every figure is for 100 V Japan. None of them covers a US 120 V unit, none flags a case where bypass watts are higher than the inverter rating (the Elite 30 V2 trap), and none notes that the US Jackery Explorer 1000 v2 is rated under 20 ms even though the Japanese 1000 New V3 is rated 10 ms. ChatGPT's answer is also entirely Japan-market (100 V, yen), so every row has to be re-sourced for US models anyway.",
+ "decides": "This keeps the pick: BLUETTI Elite 100 V2 (10 ms, 1,800 W rated) and Anker C1000 Gen 2 (10 ms, 1,800 W bypass) both cover a desktop PC or NAS load well past 600 W. It also adds a sizing rule to the after-section: the UPS load must stay under the lower of bypass W and inverter W. That rules the Elite 30 V2 out for loads over 600 W even though it passes 980 W on the wall, and keeps it only for routers, modems and small NAS boxes. It also answers 'does the Jackery Explorer 1000 v2 have it': no, Jackery's US page says under 20 ms, and Growatt's INFINITY 2000 PRO is '<15ms EPS'. Every switchover figure is the maker's own claim. EcoFlow's footnote calls its figure internal testing, and no named reviewer has timed a switchover.",
+ "candidates": [
+  "BLUETTI Elite 100 V2",
+  "BLUETTI Elite 30 V2",
+  "Anker SOLIX C1000 Gen 2",
+  "EcoFlow DELTA 3 Plus",
+  "BLUETTI FridgePower",
+  "Jackery Explorer 1000 v2 (does not qualify)",
+  "Growatt INFINITY 2000 PRO (does not qualify)",
+  "BLUETTI AC180 (does not qualify)"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "UPS switchover and bypass watts vs rated AC output",
+   "value": "≤10 ms; 980 W bypass; 600 W rated (1,500 W Lifting, resistive only)",
+   "source": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station",
+   "source_title": "BLUETTI Elite 30 V2 Portable Power Station | 600W 288Wh",
+   "read": "2026-12-09",
+   "note": "BLUETTI US store product text via storecheck: '≤10ms Pro-Grade UPS Backup: Seamless switch with 980W bypass power' and '600W Rated Power, 1500W Lifting Power'. Bypass is 380 W more than the inverter can carry, so for UPS use the load ceiling is 600 W, not 980 W. Store price $299.99, available, read 2026-12-09. The same text also says 4.5 W standby."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "UPS switchover",
+   "value": "10 ms in the feature text; ≤10 ms in the comparison spec row (AC180 shown as 20 ms in the same row)",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station",
+   "source_title": "BLUETTI Elite 100 V2 Portable Power Station | 1,800W 1,024Wh",
+   "read": "2026-12-09",
+   "note": "Product text: '10ms UPS Backup: Switches to battery power in just 10 ms … for medical devices, servers'. The spec table row 'UPS Switching Time' reads Elite 100 V2 ≤10 ms vs AC180 20 ms. 1,800 W continuous, 2,700 W Lifting. Store $549.00. Page: 'expected to begin shipping in late December for orders placed on or after Nov. 19 (PST)'."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "UPS FAQ and rated output",
+   "value": "10 ms switching; 1,800 W continuous; AC input 1,200 W max (no bypass watt figure given)",
+   "source": "https://www.bluettipower.com/pages/elite-100-v2-launch",
+   "source_title": "BLUETTI Elite 100 V2 launch page",
+   "read": "2026-12-09",
+   "note": "FAQ Q8: 'With 10ms switching time, it instantly kicks in during power outages.' FAQ Q4: 1,800 W continuous. The only input figure is 'TurboBoost AC Input — 1,200W Max', which is charging, not bypass."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "UPS switchover and AC bypass vs rated AC output",
+   "value": "10 ms (also 'under 10 ms'); AC (Bypass) 1,800 W max; 2,000 W rated, 3,000 W surge",
+   "source": "https://www.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. Specs INPUT row 'AC (Bypass): 1,800W Max'. OUTPUT row 'AC Power 120V~ … 2,000W Max'. Feature text: 'under 10 ms UPS switchover'. Comparison row: C1000 Gen 2 10 ms, original C1000 20 ms. The bypass limit is 200 W under the inverter rating, so the UPS ceiling while on the grid is 1,800 W. $699.99; 'all C1000 Gen 2 orders will ship within 3–7 weeks'."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "UPS switchover",
+   "value": "<10 ms (spec row); 1,800 W AC output, 3,600 W surge; AC charging 1,500 W",
+   "source": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Plus (US)",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. Spec row 'UPS: <10ms'. The claim carries footnote 6: 'based on our internal testing, subject to different conditions'. No bypass watt figure on the page. USD $719.00 (was $799); 'Pre-order: Estimated to ship by the end of December.'"
+  },
+  {
+   "product": "Jackery Explorer 1000 v2",
+   "label": "Switchover (does not meet 10 ms) and bypass watts",
+   "value": "under 20 ms; bypass mode AC input/output 1,500 W",
+   "source": "https://www.jackery.com/products/jackery-explorer-1000-v2",
+   "source_title": "Jackery Explorer 1000 v2 (US)",
+   "read": "2026-12-09",
+   "note": "Read via r.jina.ai. 'Switch power in under 20 milliseconds'. Spec row 'Bypass Mode AC Input/Output 100-120V~ 60Hz, 1500W'. ChatGPT's Japanese '1000 New V3' is rated 10 ms (denchi-monosashi), but the US 1000 v2 is not. $559.00, 'Pre-order · Order ships by Dec. 22'."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Switchover (does not meet 10 ms; labelled EPS, not UPS)",
+   "value": "<15 ms EPS",
+   "source": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-09",
+   "note": "Store text via storecheck: '<15ms EPS with AC/DC Auto-Turn-On Function'. $799.00, available. HELIOS 3600 on the same store: '15ms EPS'."
+  },
+  {
+   "product": "general",
+   "label": "Rival coverage of UPS-mode watt caps",
+   "value": "Japan-only 100 V caps: Jackery 2000 New V2 and 5000 Plus 1,500 W, SlimPower H1 800 W; no US 120 V model and no bypass-above-inverter case",
+   "source": "https://denchi-monosashi.com/articles/ups-passthrough/",
+   "source_title": "ポータブル電源はUPS代わりになる？切替時間とパススルーの注意 | でんちのものさし",
+   "read": "2026-12-09",
+   "note": "Cited by ChatGPT. It also quotes EcoFlow RIVER 2 Pro's 'not a UPS' disclaimer and BLUETTI AC60P's 'simple UPS mode, not for precision/medical'. juden-spec.com/power/ups lists times only, with no bypass or conditions."
+  }
+ ],
+ "unsourced": [
+  "Elite 100 V2 bypass watts at 120 V: the US product page and launch page give none. The 2,300 W 'Charging+Bypass' figure is from BLUETTI's EU 230 V listing, and the manuals.plus manual mirror returned 403.",
+  "DELTA 3 Plus bypass watt limit: the US product page doesn't give one. Search found only EcoFlow's FAQ saying bypass is on by default, plus a 'Disable Grid Bypass' app setting, with no watt figure.",
+  "A timed switchover measurement by a named reviewer for any of these units: none found, so every ms figure is the maker's claim."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 25,
+  "cost_usd_list": 2.1295249
+ }
+}
