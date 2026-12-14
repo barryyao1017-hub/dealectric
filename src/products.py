@@ -13976,6 +13976,22 @@ PRODUCTS = [
  "fit": 'For shoppers who want a basic fridge with a separate area for organizing smaller items.',
  "caveats": ['The Fridge Only variant was under $300 at its public Christmas Sale price.', 'Simultaneous refrigeration and freezing calls for a model with two adjustable setpoints.']},
 
+{"slug": 'vevor-c50-50l-car-refrigerator',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "category": 'electric-cooler',
+ "name": 'VEVOR C50 53-Quart Portable Car Refrigerator',
+ "model": 'C50',
+ "url": 'https://www.vevor.com/car-refrigerator-c_10723/vevor-53qt-50l-car-refrigerator-portable-fridge-freezer-12v-cooler-truck-camping-p_010206723295',
+ "price": 209.99,
+ "verified": '2026-12-14',
+ "specs": [('Capacity', '50 L (53 qt)'), ('Temperature control', 'One setpoint, −4 to 68 °F'), ('Rated input', '60 W'), ('Published energy use', '200 Wh per 24 hours'), ('Power', '12/24 V DC or 110–240 V AC through the adapter')],
+ "warranty": '12-month standard VEVOR warranty',
+ "returns": 'Most items in original condition may be returned within 30 days of delivery under VEVOR’s US policy.',
+ "summary": 'A 50 L compressor fridge with app control and one temperature setting.',
+ "fit": 'Shoppers who want one setpoint and can obtain delivery.',
+ "caveats": ['The US page displayed a delivery restriction alongside purchase controls on 2026-12-14.', 'VEVOR leaves the test conditions for its daily energy figure unspecified.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
