@@ -13542,6 +13542,22 @@ PRODUCTS = [
  "fit": 'The longer-running choice of the two featured flashlights on one charge at the 225-lumen floor.',
  "caveats": ['Built-in battery.', 'Nitecore Store displayed a backorder notice alongside its order button on 2026-12-14.']},
 
+{"slug": 'birdfy-8w-usb-c-solar-panel-regular',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'solar-panel',
+ "name": 'Birdfy Solar Panel (Type C), 8 W with Regular Cable',
+ "model": 'Regular / 8W (50013470589208)',
+ "url": 'https://www.birdfy.com/products/birdfy-solar-panel-type-c?variant=50013470589208',
+ "price": 39.99,
+ "verified": '2026-12-14',
+ "specs": [('Rated power', '8 W'), ('Charging connector', 'USB-C'), ('Cable variant', 'Regular'), ('Compatibility', 'Birdfy feeders with USB-C solar charging, including the Hum Feeder Duo')],
+ "warranty": '2 years from delivery under Birdfy’s add-on warranty policy',
+ "returns": '30 days from receipt under the standard policy, extended to 60 days for December through February orders',
+ "summary": 'Separate solar panel that tops up a compatible Birdfy camera battery.',
+ "fit": 'A busy Hum Feeder Duo with a mounting spot that gets direct sun.',
+ "caveats": ['Panel only. The feeder is sold separately.', 'Fully charge the camera battery by USB-C before connecting solar.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
