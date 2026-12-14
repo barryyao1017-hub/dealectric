@@ -13638,6 +13638,22 @@ PRODUCTS = [
  "fit": 'Card-free recording and parked 4G checks when 1440p rear is enough.',
  "caveats": ['Add the standalone 4G Cloud Box and compatible cellular service for off-site live view.']},
 
+{"slug": 'kf-concept-4g-trail-camera-3w-solar-gw35-0003uss1',
+ "brand": 'Kentfaith',
+ "program": 'awin:kfconcept',
+ "category": 'trail-camera',
+ "name": 'Kentfaith 4G Trail Camera with Live Feed and 3 W Solar Panel (U.S., 1-pack)',
+ "model": 'GW35.0003USS1',
+ "url": 'https://www.kentfaith.com/GW35.0003USS1_4g-celluar-trail-camera-with-live-feed-1080p-videos-36mp-photos-3w-solar-panel-0-3s-fast-trigger',
+ "price": 119.99,
+ "verified": '2026-12-14',
+ "specs": [('Panel cable', 'Listed by Kentfaith as 10 ft / 3 m'), ('Solar panel', 'Separate 3 W panel included'), ('Power', '5,200 mAh rechargeable camera battery'), ('Connection', '4G cellular with live view in Trail Cam Go'), ('Storage', '32 GB card included')],
+ "warranty": '12 months under Kentfaith’s trail camera warranty',
+ "returns": '30-day refund or replacement through Kentfaith',
+ "summary": 'Single 4G trail camera kit with a separate solar panel and remote live viewing.',
+ "fit": 'A single-camera option with live view when the cable can take a direct route.',
+ "caveats": ['Kentfaith lists the extension as both 10 ft and 3 m. Measure the cable and the full route before fixing the mounts at an exact 10-foot separation.', 'Remote cloud gallery access requires a subscription.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
