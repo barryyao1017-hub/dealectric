@@ -13670,6 +13670,23 @@ PRODUCTS = [
  "fit": 'A step up in measured Movie-mode brightness for a living room with the lights on.',
  "caveats": ['Sammie Prescott Jr. saw rainbow artifacts in some content during ProjectorCentral’s review.']},
 
+{"slug": 'ecoflow-delta-3800-gen4-400w-solar-kit',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'solar-kit',
+ "name": 'EcoFlow DELTA 3800 Gen4 + 400 W Solar Panel',
+ "model": 'DELTA 3800 Gen4 + 400 W Solar Panel',
+ "url": 'https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator?variant=67651083567177',
+ "price": 2499.0,
+ "list_price": 2899.0,
+ "verified": '2026-12-14',
+ "specs": [('US kit price', '$2,499 for the station and one panel, with a $2,899 comparison price'), ('Rated battery capacity', '3,763 Wh LiFePO₄'), ('Refrigerator runtime', 'Up to 70 hours in EcoFlow’s test with an empty Samsung 654 L refrigerator'), ('Included solar', '1 × 400 W portable solar panel'), ('Solar recharge with included panel', 'About 11.7 hours, per EcoFlow'), ('AC output', '3,600 W continuous at 120 V, 60 Hz, with 7,200 W surge'), ('AC outlets', 'One native TT-30R RV outlet rated for 30 A and four outlets rated for up to 20 A each. All outlets share the 3,600 W continuous limit.'), ('Maximum solar input', '2,000 W total across two LP60 inputs, each rated for 1,000 W, 11–60 V DC and up to 20 A'), ('Battery expansion', 'Up to 12 kWh with separately sold DELTA Pro 3 or DELTA 3 Max Plus Smart Extra Batteries. Two extra batteries require the EcoFlow Smart Extra Battery Expansion Adapter.'), ('Station weight', 'About 67.5 lb')],
+ "warranty": 'EcoFlow’s US policy gives the station a 3-year limited warranty plus 2 additional years with EcoFlow app registration. Policy checked 2026-12-14.',
+ "returns": 'EcoFlow’s US policy allows returns within 30 days of receipt with all components in the original packaging. For change-of-mind returns, EcoFlow charges return shipping and lists transaction fees of 2.6% for credit cards and 3.6% for PayPal. For quality issues reported within 30 days of receipt, it offers a full refund or one free replacement. Policy checked 2026-12-14.',
+ "summary": 'This kit pairs a 3,763 Wh LiFePO₄ station with one 400 W portable panel and delivers up to 3,600 W continuously at 120 V through a native 30 A RV outlet. The included panel is rated at one-fifth of the station’s 2,000 W solar input ceiling, leaving room to add panels across two inputs. Ben Zientara of pv magazine USA measured 3.37 kWh of usable AC energy in a full-discharge test.',
+ "fit": 'It suits 30 A RV owners and households backing up 120 V appliances who want to start with one panel and expand across two solar inputs. The $1,628 FOSSiBOT F3600 Pro + 400 W kit is the lower-cost option for buyers who can handle a 92.6 lb station. It also has a native 30 A outlet, 3,600 W continuous output and a 2,000 W solar ceiling, with one solar input. Buyers who need 240 V should choose the Nature’s Generator L6000 + two 200 W folding panels.',
+ "caveats": ['Preorder. EcoFlow says DELTA 3800 Gen4 orders placed on or after November 30 ship in late February 2027.', 'The kit includes the station and one 400 W panel. The station box lists an AC charging cable, two XT60i-to-LP60 solar charging cables, an AC cable retention kit, and printed guides and warranty paperwork.', 'Additional panels, extra batteries, the two-battery expansion adapter and the folding transport cart are separate purchases.', 'EcoFlow’s 70-hour refrigerator figure comes from a test with an empty fridge. Actual runtime varies with the fridge, room temperature, contents and door openings. EcoFlow specifies Fridge Runtime Boost for one compressor-based cooling appliance at a time.', 'The US model supplies 120 V AC only. X-Boost can run compatible heating loads rated up to 4,600 W, and it is unavailable while the station is charging from AC.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
