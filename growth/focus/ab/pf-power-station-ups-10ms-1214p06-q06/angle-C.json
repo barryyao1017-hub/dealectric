@@ -1,0 +1,104 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the US BLUETTI Elite 100 V2 manual rules out \"data servers or workstations that require high-performance UPS\", even though BLUETTI's product page names servers and CPAP machines. None states that EcoFlow's NAS/PC shutdown link (USB HID through the Power Manager app plus NUT) is still listed as \"Coming soon\" on EcoFlow's US download page and as launching \"later in December\" on the DELTA 3 Plus page, so no US station we read can yet promise an automatic NAS shutdown.",
+ "standout": 2,
+ "standout_why": "I compared against dengen-lab.github.io (cited), juden-spec.com/power/ups (cited) and denchi-monosashi.com/articles/ups-passthrough (cited in the second chat). All three cover Japanese 100 V models only. None says which outputs or ports carry the UPS function. They give bypass caps only for Jackery models (1,500 W and 800 W). None covers the shutdown-signal software or its launch status. ChatGPT's own answer says DELTA 3 Plus and RIVER 3 Plus have 'USB communication for compatible NAS' but does not say it needs EcoFlow's Power Manager app, which is still unreleased, plus NUT on the NAS. The rivals report Jackery's and EcoFlow DELTA 3 Max Plus's 'not for servers' notes from Japanese pages. None reports the US Elite 100 V2 manual exclusion, or that it contradicts BLUETTI's own product page.",
+ "decides": "This confirms the map's top three all meet the 10 ms test on paper: Elite 100 V2 ≤10 ms, Elite 30 V2 ≤10 ms, and RIVER 520 Gen4 <10 ms. It splits them by use. For a PC or NAS that must shut itself down cleanly, only EcoFlow designs a USB HID link (RIVER 520 Gen4's USB-C1 port is marked HID; DELTA 3 Plus is described with HID/NUT), but the software is not out yet and RIVER 520 Gen4 ships mid-January 2027. The page should say so and not sell automatic shutdown as working today. The Elite 100 V2 stays the best-value 1 kWh 10 ms pick for routers, modems, desktops and TVs. Its manual's server/workstation exclusion and the app-set UPS modes go in the notes. The Elite 30 V2's 980 W bypass cap is above its 600 W battery rating, so on grid it can carry more than it can on battery. The row should note that a load over 600 W will not stay up when the grid fails.",
+ "candidates": [
+  "BLUETTI Elite 100 V2",
+  "BLUETTI Elite 30 V2",
+  "EcoFlow RIVER 520 Gen4",
+  "EcoFlow DELTA 3 Plus",
+  "Anker SOLIX C1000 Gen 2",
+  "BLUETTI FridgePower",
+  "BLUETTI AC180 (20 ms, the well-known one that misses)"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Maker exclusion in the manual",
+   "value": "\"Not for devices like data servers or workstations that require high-performance UPS\"; BLUETTI assumes no liability if this is ignored",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/81a69e72-f8b6-41e9-a057-24a767ff28a5.pdf",
+   "source_title": "Elite 100 V2 Portable Power Station User Manual V3.1 (P/N 17.0303.0880-03A3)",
+   "read": "2026-12-09",
+   "note": "Read as text through the r.jina.ai proxy. UPS Feature section 7: 'swiftly switches to battery power within 10 ms'; specifications give ≤10 ms. The manual does not say which outputs (AC/DC/USB) are covered."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "UPS setup and bypass figure",
+   "value": "UPS modes are set in the BLUETTI app; AC input 2,300 W max (charging + bypass); AC output 1,800 W max",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/05/81a69e72-f8b6-41e9-a057-24a767ff28a5.pdf",
+   "source_title": "Elite 100 V2 Portable Power Station User Manual V3.1",
+   "read": "2026-12-09",
+   "note": "The manual gives no separate bypass-only limit. It recommends Grid Self-Adaption mode in the app for unstable grid or generator power."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Product-page UPS claim (conflicts with the manual)",
+   "value": "\"Switches to battery power in just 10 ms\"; spec ≤10 ms vs AC180 20 ms; the 'Instant Backup' section names medical equipment, servers and payment terminals; FAQ names CPAP machines",
+   "source": "https://www.bluettipower.com/products/elite-100-v2",
+   "source_title": "BLUETTI Elite 100 V2 product page (US)",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai. Store price US$549.00. 'Expected to begin shipping in late December for orders placed on or after Nov. 19 (PST).' The page lists AC Input (Charging + Bypass) as 1,800 W max, which differs from the manual's 2,300 W."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "UPS switchover and bypass cap",
+   "value": "≤10 ms; 980 W bypass power; 600 W rated on battery (1,500 W Lifting is for resistive loads only)",
+   "source": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station",
+   "source_title": "BLUETTI Elite 30 V2 Portable Power Station | 600W 288Wh",
+   "read": "2026-12-09",
+   "note": "Read with the storecheck search tool. Text: '≤10ms Pro-Grade UPS Backup: Seamless switch with 980W bypass power'; 4.5 W standby. Store price $299.99, available=true. Our record says pre-order early January 2027, so the next step should re-check this. A load between 600 W and 980 W runs on bypass but goes above the battery rating once the grid fails."
+  },
+  {
+   "product": "EcoFlow RIVER 520 Gen4",
+   "label": "UPS terms, HID port and exclusions",
+   "value": "<10 ms (EcoFlow internal lab test); USB-C1 spec '65W Max, HID'; not for medical or life-support devices; 'does not support 0 ms professional UPS applications; please test device compatibility before use'",
+   "source": "https://us.ecoflow.com/products/river-520-gen-4",
+   "source_title": "EcoFlow RIVER 520 Gen4 Portable Power Station",
+   "read": "2026-12-09",
+   "note": "Read through r.jina.ai. 512 Wh, 500 W AC on 2 outlets. USD $309 (was $569), Super Early Bird pre-order, 'Expected to ship mid-January 2027'. The page shows a 'Sold out' image beside the add-to-cart controls, which conflicts with the pre-order text."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "NAS shutdown support and its status",
+   "value": "<10 ms UPS; 'supports NAS servers and HID communication'; needs the EcoFlow PowerManager app on the computer plus NUT Server on the NAS with HID support enabled; 'The formal launch version will come later in December'",
+   "source": "https://www.ecoflow.com/us/delta-3-series-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Series (US)",
+   "read": "2026-12-09",
+   "note": "The page says the unit 'sends a signal before the battery is fully depleted to prompt the server to save data and then shut down.' It does not say which outputs are covered or give a bypass limit. us.ecoflow.com DELTA 3 Plus store page: USD $719 (was $799), 'This is a pre order item.'"
+  },
+  {
+   "product": "general (EcoFlow)",
+   "label": "Power Manager software status",
+   "value": "Listed as 'Coming soon'; supported devices shown: RIVER 3 Plus, RIVER 260 Gen4, RIVER 520 Gen4, … (list cut off)",
+   "source": "https://www.ecoflow.com/us/support/download/index",
+   "source_title": "EcoFlow App, Manuals & Downloads (US)",
+   "read": "2026-12-09",
+   "note": "No OS requirements, version or port details are given for Power Manager. Together with the DELTA 3 Plus footnote, EcoFlow's PC/NAS shutdown link was not yet released on the read date."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "UPS switchover and bypass (US page)",
+   "value": "10 ms UPS (C1000 first gen and 'Other Brand' given as 20 ms); AC (Bypass) 1,800 W max",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen2 (Anker SOLIX US)",
+   "read": "2026-12-09",
+   "note": "The footer reads United States / English. No ports, exclusions or shutdown-signal support are stated. No price is shown on this page; use our record."
+  }
+ ],
+ "unsourced": [
+  "Which outputs (AC only vs USB/DC) carry the 10 ms UPS on Elite 100 V2, Elite 30 V2, RIVER 520 Gen4, DELTA 3 Plus and C1000 Gen 2: not stated on any US product page or the Elite 100 V2 manual I read. Only a third-party guide says 'all AC ports' for the C1000 Gen 2, so I left it out.",
+  "Full EcoFlow Power Manager supported-device list and OS/NAS compatibility (Synology/QNAP/UGREEN): the download page truncates the list, and I could not find a Power Manager manual.",
+  "RIVER 3 Plus US page and manual (USB-B communication port wording): us.ecoflow.com redirected and manuals.plus returned 403 even through the proxy.",
+  "Jackery Explorer 1000 v2 US UPS switchover (to check whether the US model matches the Japanese 1000 New V3's 10 ms): jackery.com returned 403 through the proxy.",
+  "Whether BLUETTI Elite 100 V2 or Anker C1000 Gen 2 offer any USB HID/NUT shutdown signal: neither the US pages nor the Elite 100 V2 manual mention one, but neither says they lack it either.",
+  "Any named reviewer's timed switchover measurement for these models: none found (TechRadar's Elite 100 V2 review covers UPS mode but the excerpt gives no time)."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 30,
+  "cost_usd_list": 2.4025261
+ }
+}

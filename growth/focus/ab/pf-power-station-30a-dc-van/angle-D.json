@@ -1,0 +1,161 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Growatt INFINITY 2000 PRO’s 30 A Anderson outlet for a nominal 12 V van panel is rated at 13.2 V DC and 396 W.",
+ "standout": 2,
+ "standout_why": "BLUETTI’s AC200MAX page and Pecron’s E1500LFP V3 page give their own 12 V/30 A ratings, and the cited E3600LFP manual identifies its 360 W XT60 output. The EcoFlow DELTA Pro 3 result also covers a 30 A Anderson outlet on its own model. Growatt’s rating adds a voltage compatibility check for a model missing from the saved results. Comparison sources read 2026-12-14: https://www.bluettipower.com/products/ac200max-power-station, https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh, https://manuals.plus/m/27e98ab1255112914460e80fcb2e18e3f6a039b61eb65ac36788259b47a1bbaa.pdf, https://us.ecoflow.com/collections/delta-pro-series/products/delta-pro-3-portable-power-station.",
+ "decides": "Pick the Growatt if the van’s loads accept 13.2 V and the panel lead mates with its Anderson port. Growatt showed the standalone unit as orderable, while Pecron’s $549 E1500LFP V3 showed a stock notification. The Apex 200 is a preorder alternative with an Anderson output labeled 12 V/30 A. The Elite 300 is a higher-capacity preorder with an XT90 outlet. If the panel needs the full 30 A from either BLUETTI, leave its car socket unused because both sockets share that limit. The ratings, availability and test evidence are sourced below.",
+ "candidates": [
+  "Growatt INFINITY 2000 PRO",
+  "BLUETTI Apex 200",
+  "BLUETTI Elite 300"
+ ],
+ "findings": [
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Anderson DC output",
+   "value": "13.2 V DC, 30 A max, 396 W max",
+   "source": "https://cdn.shopify.com/s/files/1/0687/8144/1332/files/INFINITY_2000_PRO_User_Manual_-_US_-_20240717.pdf?v=1737535188",
+   "source_title": "Growatt INFINITY 2000 PRO US User Manual",
+   "read": "2026-12-14",
+   "note": "Growatt’s specification reads “13.2V⎓, 30A MAX.” The DC operating instructions give the Anderson outlet its 396 W ceiling and specify 132 W combined for the car socket and DC5521 outputs."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "DC standby shutoff",
+   "value": "Output shuts off after its set standby interval if the station detects no output",
+   "source": "https://cdn.shopify.com/s/files/1/0687/8144/1332/files/INFINITY_2000_PRO_User_Manual_-_US_-_20240717.pdf?v=1737535188",
+   "source_title": "Growatt INFINITY 2000 PRO US User Manual",
+   "read": "2026-12-14",
+   "note": "Growatt says the app can change port standby time and whole-station standby time. A van panel that sits idle can lose its DC feed before the next load switches on."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "US standalone offer",
+   "value": "$799.00 USD, Add to cart",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station?variant=46404481188027",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station | 2400W 2048Wh",
+   "read": "2026-12-14",
+   "note": "Growatt lists 2,048 Wh and 2,400 W AC for the standalone US variant. The maker page and its variant data supplied the offer after storecheck returned HTTP 403."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Anderson DC output and shared current",
+   "value": "12 V DC, 30 A and 360 W max, 30 A combined with the car socket",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf#page=28",
+   "source_title": "BLUETTI Apex 200 User Manual",
+   "read": "2026-12-14",
+   "note": "BLUETTI says the sockets are connected in parallel. A 10 A load on the car socket leaves 20 A of the rated budget for the Anderson port."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "US standalone preorder",
+   "value": "$1,399.00 USD, ships starting mid-February 2027",
+   "source": "https://www.bluettipower.com/products/apex-200-expandable-power-station",
+   "source_title": "BLUETTI Apex 200 Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "BLUETTI lists 2,560 Wh and 3,200 W continuous AC on the station alone. The shipping notice applies to orders placed on or after Nov. 24 PST."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "High-current DC output and shared current",
+   "value": "12 V DC, 30 A max, 30 A combined with the car socket",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual",
+   "read": "2026-12-14",
+   "note": "The US manual specifies a parallel connection between the two sockets. A 10 A car-socket load leaves 20 A of the rated budget for the high-current outlet."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "XT90 load test",
+   "value": "31.1 A before overload and 2,866.2 Wh delivered at a 20 A load",
+   "source": "https://thetechnologyman.com/bluetti-elite-300-review-3kwh-capacity-but-there-are-compromises/",
+   "source_title": "Bluetti Elite 300 Review – 3kWh Capacity – But There Are Compromises",
+   "read": "2026-12-14",
+   "note": "Gidon at The Technology Man identifies the connector as XT90 and reports both results from DC tests. BLUETTI’s published output limit remains 30 A."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "US standalone preorder",
+   "value": "$1,299.00 USD, ships starting early February 2027",
+   "source": "https://www.bluettipower.com/products/elite-300-portable-power-station?variant=48309260058843",
+   "source_title": "BLUETTI Elite 300 Portable Power Station",
+   "read": "2026-12-14",
+   "note": "BLUETTI lists 3,014.4 Wh and 2,400 W AC. The shipping notice applies to orders placed on or after Nov. 30 PST."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Anderson outlet and US availability",
+   "value": "12 V DC, 30 A, up to 360 W. Standalone unit out of stock",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 200 mini Portable Power Station",
+   "read": "2026-12-14",
+   "note": "The US product page gives the DC rating and labels the standalone option Out of Stock. Storecheck also marked it unavailable."
+  },
+  {
+   "product": "Pecron E1500LFP V3",
+   "label": "XT60-F output",
+   "value": "12 V DC, 30 A, 360 W max",
+   "source": "https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E1500LFP_100_120V_V3_20260.pdf?v=1778228699",
+   "source_title": "Pecron E1500LFP V3 US User Manual",
+   "read": "2026-12-14",
+   "note": "The exact V3 manual identifies one XT60-F output and diagrams it separately from the XT60 charging input."
+  },
+  {
+   "product": "Pecron E1500LFP V3",
+   "label": "US standalone listing status",
+   "value": "$549.00 USD displayed with Notify Me When Available",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh?variant=42739059327164",
+   "source_title": "PECRON E1500LFP Expandable Portable Power Station V3",
+   "read": "2026-12-14",
+   "note": "The exact standalone V3 selection had a stock notification in its purchase section. Storecheck returned HTTP 403, so the status comes from the product page."
+  },
+  {
+   "product": "Pecron E3600LFP",
+   "label": "XT60-F output",
+   "value": "12 V DC, 30 A, 360 W max",
+   "source": "https://manuals.plus/m/27e98ab1255112914460e80fcb2e18e3f6a039b61eb65ac36788259b47a1bbaa.pdf",
+   "source_title": "PECRON E3600LFP US User Manual, 2025-10-16",
+   "read": "2026-12-14",
+   "note": "The cited manual already specifies the XT60-F DC outlet and independently labels the AC TT-30R."
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "RV DC output and aggregate current",
+   "value": "12 V DC, 30 A max across the 12 V outputs",
+   "source": "https://manuals.plus/m/8229a55a1f9223f2c68901289f2b6c94aeb2dd9a2daf49e2ba681e835676cca1_optim.pdf",
+   "source_title": "BLUETTI AC200MAX Portable Power Station User Manual",
+   "read": "2026-12-14",
+   "note": "The manual already covers the shared-current mechanism. It also lists an aviation-to-XT60 lead in the optional output bundle."
+  },
+  {
+   "product": "BLUETTI AC200P",
+   "label": "RV DC outlet",
+   "value": "12 V DC, 25 A",
+   "source": "https://www.bluettipower.com/products/bluetti-ac200p-2000wh-2000w-portable-power-station",
+   "source_title": "BLUETTI AC200P Portable Power Station",
+   "read": "2026-12-14",
+   "note": "BLUETTI lists 25 A for the AC200P’s RV DC port. The AC200MAX is the similarly named model rated for 30 A."
+  },
+  {
+   "product": "EcoFlow DELTA Pro 3",
+   "label": "12 V-class DC output",
+   "value": "12.6 V DC, 30 A max at the Anderson port, 378 W total",
+   "source": "https://www.webstaurantstore.com/documents/pdf/delta_pro_3_manual.pdf#page=40",
+   "source_title": "EcoFlow DELTA Pro 3 Portable Power Station User Manual",
+   "read": "2026-12-14",
+   "note": "EcoFlow’s manual supplies the voltage and combined wattage. The US store’s spec table displays 2.6 V beside 378 W, so use the manual for this number."
+  }
+ ],
+ "unsourced": [
+  "Growatt Anderson output voltage tolerance under load and measured usable DC energy at a stated Anderson load. Checked the US product page, the US manual and the Best Batteries review at https://us.best-batteries.com/reviews/growatt-infinity-2000-pro/ on 2026-12-14. They give the rating without a bench result for those figures.",
+  "Growatt’s default Anderson idle timeout, the load threshold that resets the timer and whether the DC output wakes automatically after an idle shutoff. Checked the same US product page, manual and review on 2026-12-14. The manual describes the configurable timer without those Anderson-specific details.",
+  "The cited BLUETTI-hosted AC200MAX PDF at https://bluetti.com/wp-content/uploads/2024/07/AC200MAX-User-Manual-EN-V1.0.pdf did not open on 2026-12-14. The accessible BLUETTI manual copy linked in the findings supplied the relevant specification."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

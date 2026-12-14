@@ -1,0 +1,243 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that a BLUETTI AC200L feeding a camper van’s DC panel through the D40 is limited to 12 V / 20 A in Load Mode, or 240 W.",
+ "standout": 3,
+ "standout_why": "The saved BLUETTI AC200P L page mentions the D40 for charging a house battery, but gives no direct-load current limit. The cited BLUETTI AC200MAX and PECRON pages describe their own high-current outlets. The D40’s US product page advertises a 30 A maximum in its headline and specifies 20 A from a BLUETTI station in its detailed table. The D40 manual explicitly applies 20 A to an AC200L powering a 12 V DC panel. Read 2026-12-14. [Saved AC200P L page](https://www.bluettipower.com/products/ac200p-l) · [Cited AC200MAX page](https://www.bluettipower.com/products/ac200max-power-station) · [Cited PECRON E3600LFP page](https://www.pecron.com/products/pecron-e3600lfp-solar-generator-kit-3600w-3072wh) · [D40 US product page](https://www.bluettipower.com/products/bluetti-d40-dc-dc-battery-charger) · [D40 manual](https://s4.bluettipower.com/bluetti_lgf/support/2025/08/98d08acf-88aa-4e20-8449-99c9eea267a2.pdf#page=19)",
+ "decides": "For a panel that requires the full 30 A at a published 12 V, choose the BLUETTI Elite 300 if an XT90 connection fits and early-February shipping works, or the Apex 200 if the panel has the matching Anderson connection and mid-February shipping works. Both reserve the full 30 A for the panel only while the car socket is unused. The Growatt INFINITY 2000 PRO is an orderable Anderson option for equipment rated to accept 13.2 V. The AC200L with D40 tops out at 20 A in direct-load service. The saved recommendation, PECRON E1500LFP V3, matches the electrical requirement, but the maker page showed a stock notification for the standalone offer.",
+ "candidates": [
+  "BLUETTI Elite 300",
+  "BLUETTI Apex 200",
+  "Growatt INFINITY 2000 PRO",
+  "PECRON E1500LFP V3",
+  "PECRON E3600LFP",
+  "PECRON E3800LFP",
+  "BLUETTI Elite 200 mini",
+  "BLUETTI AC200MAX",
+  "BLUETTI AC200L + D40",
+  "EcoFlow DELTA Pro 3",
+  "EcoFlow DELTA Pro",
+  "Goal Zero Yeti 1500 LiFePO4"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI AC200L + D40",
+   "label": "Direct van-panel output in Load Mode",
+   "value": "12 V DC / 20 A, or 240 W",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2025/08/98d08acf-88aa-4e20-8449-99c9eea267a2.pdf#page=19",
+   "source_title": "BLUETTI D40 User Manual, sections 6.5 and 7",
+   "read": "2026-12-14",
+   "note": "The AC200L feeds the D40 through its 48 V port and the D40 feeds the panel in Load Mode. The manual says the PV/ENGINE input is unavailable in this mode. Power is calculated as 12 V × 20 A."
+  },
+  {
+   "product": "BLUETTI AC200L + D40",
+   "label": "D40 current by charging source",
+   "value": "30 A max with solar input, 20 A max with AC200L input",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2025/05/77f34332-e072-4c32-bd92-7cbc3b69b1fb.pdf#page=19",
+   "source_title": "BLUETTI D40 User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "This edition spells out the source conditions on the two current ratings. The separate house-battery charge profiles specify maxima from 14.4 V to 15.4 V depending on chemistry."
+  },
+  {
+   "product": "BLUETTI AC200L",
+   "label": "Built-in DC outlets",
+   "value": "12 V / 10 A car socket and 44.8–57.6 V / 8 A accessory output",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2025/05/cca63f10-4c44-4b89-9e33-d235f2c19f93.pdf#page=19",
+   "source_title": "BLUETTI AC200L User Manual, AC and DC Discharging",
+   "read": "2026-12-14",
+   "note": "The 48 V-class output is the D40 connection. The station’s 30 A TT-30 receptacle is AC."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "High-current outlet and shared load limit",
+   "value": "12 V / 30 A DC, 30 A combined with the 12 V / 10 A car socket",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2026/03/c75fd42c-c6d1-4f8d-ac60-cabb578210d4.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 User Manual V2.0, Specifications",
+   "read": "2026-12-14",
+   "note": "Both outlets share the same 30 A budget. A 10 A load on the car socket leaves at most 20 A for the panel. Maker ratings are 3,014.4 Wh and 2,400 W AC for the US model."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Connector and measured DC delivery",
+   "value": "XT90, 2,866.2 Wh delivered at a 20 A DC load",
+   "source": "https://thetechnologyman.com/bluetti-elite-300-review-3kwh-capacity-but-there-are-compromises/",
+   "source_title": "The Technology Man, Bluetti Elite 300 Review",
+   "read": "2026-12-14",
+   "note": "Gidon identifies the XT90 outlet and measured usable energy through it. Dealectric did not test the unit."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "US preorder and box contents",
+   "value": "Standalone preorder, shipping starts in early February 2027",
+   "source": "https://www.bluettipower.com/products/elite-300-portable-power-station?country=US&currency=USD",
+   "source_title": "BLUETTI US Elite 300 Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Dealectric record bluetti-elite-300. The US box list shows the station, AC charging cable, grounding screw and manual. Budget for a mating XT90 output lead."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Anderson limit and cable direction",
+   "value": "12 V / 30 A Anderson, 360 W max with 30 A shared across Anderson and the car socket",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/e3a67d1b-5699-4265-8bc7-6378153b7474.pdf#page=13",
+   "source_title": "BLUETTI Apex 200 User Manual, packing list and specifications",
+   "read": "2026-12-14",
+   "note": "The car socket has its own 10 A cap within the shared budget. The manual lists the optional XT60-F-to-Anderson cable under solar charging accessories. The standard packing list omits a van-panel lead."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "US port pairing and preorder",
+   "value": "12 V / 30 A Anderson DC, standalone preorder shipping starts in mid-February 2027",
+   "source": "https://www.bluettipower.com/products/apex-200-expandable-power-station",
+   "source_title": "BLUETTI US Apex 200 Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "Dealectric record bluetti-apex-200. The US page identifies separate Anderson DC and TT-30R AC outlets."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Published Anderson voltage and supplied cables",
+   "value": "13.2 V DC / 30 A max, 396 W max",
+   "source": "https://cdn.shopify.com/s/files/1/0687/8144/1332/files/INFINITY_2000_PRO_User_Manual_-_US_-_20240717.pdf?v=1737535188",
+   "source_title": "Growatt INFINITY 2000 PRO US User Manual",
+   "read": "2026-12-14",
+   "note": "The DC button enables the Anderson output. The included DC5521 cable serves the barrel output, and the supplied MC4-to-XT60 lead serves the charging input. The packing list omits an Anderson load lead. The manual separately specifies a 132 W combined limit for the car and DC5521 outlets."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "US standalone availability",
+   "value": "Available for online order, variant 46404481188027",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station?variant=46404481188027",
+   "source_title": "Growatt US INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Dealectric record growatt-infinity-2000-pro. The page showed Add to Cart and marked this standalone variant available. Its specifications list 2,048 Wh, 2,400 W AC and a 13.2 V Anderson output."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "US V3 output and mating plug",
+   "value": "12 V / 30 A DC, 360 W max through XT60-F",
+   "source": "https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E1500LFP_100_120V_V3_20260.pdf?v=1778228699",
+   "source_title": "PECRON E1500LFP US 100–120 V User Manual V3",
+   "read": "2026-12-14",
+   "note": "The female output mates with an XT60 male load lead. Use the socket labeled DC OUTPUT. The unit also has a separately labeled XT60 solar input, and the packing list identifies the supplied lead as a solar charging cable."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "US standalone offer",
+   "value": "$549 displayed, Notify Me When Available",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh?variant=42739059327164",
+   "source_title": "PECRON US E1500LFP Expandable Portable Power Station",
+   "read": "2026-12-14",
+   "note": "The maker’s V3 page displayed a stock notification in the purchase area."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "US outlet and supplied cables",
+   "value": "12 V / 30 A DC, 360 W max through XT60-F",
+   "source": "https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E3600LFP_user_manual_100V_120V_-20251016.pdf?v=1765511954",
+   "source_title": "PECRON E3600LFP US 100–120 V User Manual, October 2025",
+   "read": "2026-12-14",
+   "note": "Match the XT60-F output with an XT60 male load lead. The listed XT60-to-MC4 leads are for solar charging. The face also has a 100–120 V TT-30R AC outlet."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "US standalone offer without trolley",
+   "value": "$999 displayed, Notify Me When Available",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON US E3600LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "The maker’s page displayed a stock notification. Its advertised 30 A charging cable is an AC input accessory."
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "US high-current output",
+   "value": "12 V / 30 A DC, 360 W max through XT60-F",
+   "source": "https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E3800LFP_user_manual_100V_120V_-20251201.pdf?v=1769744832",
+   "source_title": "PECRON E3800LFP US 100–120 V User Manual, December 2025",
+   "read": "2026-12-14",
+   "note": "The XT60-F output mates with an XT60 male load lead. The manual separately identifies two XT60-M solar inputs."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Anderson output and included mating parts",
+   "value": "12 V / 30 A Anderson, 360 W, one connector housing and two terminals included",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "BLUETTI US Elite 200 mini Portable Power Station",
+   "read": "2026-12-14",
+   "note": "The maker lists the connector and terminals as separate pieces. The standalone station showed Out of Stock. Dealectric record bluetti-elite-200-mini."
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "Aviation-port accessory and DC limit",
+   "value": "12 V / 30 A, 30 A combined across the DC outputs",
+   "source": "https://manuals.plus/m/f6503348819b6bea308ede7ba61e7af7a1f27738709d119917840d93f52ecdf1_optim.pdf",
+   "source_title": "BLUETTI AC200MAX Expandable Portable Power Station User Manual",
+   "read": "2026-12-14",
+   "note": "The maker’s manual lists the output bundle as optional and specifies Aviation-to-XT60 plus XT60-to-SPC45. The manual warns that excessive combined load can shut the DC outlets off."
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "RV output cable variants",
+   "value": "Two 12 V / 30 A RV cable options labeled new and old",
+   "source": "https://www.bluettipower.com/products/12v-25a-aviation-plug",
+   "source_title": "BLUETTI US 12V RV Cable",
+   "read": "2026-12-14",
+   "note": "BLUETTI lists both options for the AC200P/AC200MAX family. The cable’s 30 A rating does not change the AC200P’s own 25 A outlet rating."
+  },
+  {
+   "product": "BLUETTI AC200P",
+   "label": "Similar model’s native RV outlet",
+   "value": "12 V / 25 A regulated DC",
+   "source": "https://www.bluettipower.com/products/bluetti-ac200p-2000wh-2000w-portable-power-station",
+   "source_title": "BLUETTI US AC200P Portable Power Station",
+   "read": "2026-12-14",
+   "note": "The original AC200P has its own 25 A limit even though BLUETTI groups it with the AC200MAX on the accessory page."
+  },
+  {
+   "product": "BLUETTI AC200P L",
+   "label": "Native output and D40 pairing",
+   "value": "12 V / 10 A regulated car socket and 48 V / 8 A RV DC outlet",
+   "source": "https://www.bluettipower.com/products/ac200p-l",
+   "source_title": "BLUETTI US AC200P L Portable Power Station",
+   "read": "2026-12-14",
+   "note": "BLUETTI pairs this model with the separately sold D40 for house-battery charging. The built-in TT-30 is a 120 V AC outlet."
+  },
+  {
+   "product": "EcoFlow DELTA Pro 3",
+   "label": "Anderson outlet and shared DC allowance",
+   "value": "12.6 V DC / 30 A, 378 W total across Anderson and DC5521",
+   "source": "https://manuals.plus/m/51b44fa48cfb68f2da761ad6bd36d5b70cd69be685078194d8ae66389637a2d3.pdf#page=39",
+   "source_title": "EcoFlow DELTA Pro 3 Portable Power Station User Manual",
+   "read": "2026-12-14",
+   "note": "The Anderson port is capped at 30 A and the DC5521 at 5 A. The manual gives the combined 378 W limit and identifies the button that enables the 12 V outputs."
+  },
+  {
+   "product": "EcoFlow DELTA Pro",
+   "label": "Original generation Anderson output",
+   "value": "12.6 V DC / 30 A",
+   "source": "https://us.ecoflow.com/products/delta-pro-portable-power-station-refurbished",
+   "source_title": "EcoFlow US DELTA Pro Portable Power Station, Refurbished",
+   "read": "2026-12-14",
+   "note": "This is the original DELTA Pro specification. The cited offer is refurbished."
+  },
+  {
+   "product": "Goal Zero Yeti 1500 LiFePO4",
+   "label": "High Power Port continuous and surge limits",
+   "value": "13.5 V DC / 30 A continuous, 44 A for 100 ms, 405 W combined across the 12 V-class outputs",
+   "source": "https://goalzero.com/products/yeti-1500-portable-power-station-lifepo4-battery",
+   "source_title": "Goal Zero Yeti 1500 Portable Power Station, 1,505 Wh LiFePO4",
+   "read": "2026-12-14",
+   "note": "The 30 A rating applies to the High Power Port on the 1,505 Wh LiFePO4 model. Goal Zero markets it as a 12 V port and specifies 13.5 V in the output table."
+  }
+ ],
+ "unsourced": [
+  "BLUETTI’s serial-number cutoff or port identifier for choosing the new versus old AC200P/AC200MAX RV cable. The US accessory page names both options and the AC200MAX manual describes the adapter ends.",
+  "The exact Anderson housing series and a maker-approved finished 30 A van-panel lead for Growatt INFINITY 2000 PRO and BLUETTI Apex 200. The US product pages and manuals identify Anderson, and the named Growatt review identifies the supplied cables without specifying a mating housing.",
+  "Checkout availability for the PECRON standalone offers. Storecheck returned HTTP 403 for both PECRON listings and Growatt. The opened maker pages supplied the displayed prices and purchase controls.",
+  "Some saved URLs could not be read directly, including the rank-1 BLUETTI PDF, the tracked AC200MAX duplicate at rank 5 and the original DELTA Pro US collection link. The accessible AC200MAX manual copies, canonical US listing and EcoFlow US refurbished listing supplied comparison coverage."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

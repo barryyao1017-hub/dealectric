@@ -1,0 +1,154 @@
+{
+ "status": "ok",
+ "angle": "C",
+ "why_angle": "The cited comparison gives the array totals and station limits. It leaves out the label check for a matching pair—7.5 A Isc per panel on Anker and 10 A per panel when applying BLUETTI’s published current limit—and the option to put each 9 A panel on its own solar input.",
+ "slug": "two-200w-solar-panels-parallel-solar-input-limits",
+ "must": [
+  "BLUETTI Elite 100 V2",
+  "18 A short-circuit current"
+ ],
+ "products": [],
+ "page": {
+  "title": "Can I connect two 200 W solar panels in parallel to a power station?",
+  "h1": "Can I connect two 200 W solar panels in parallel to a power station?",
+  "desc": "Two matching 200 W panels rated 25 V open circuit and 9 A short circuit each make a 25 V, 18 A parallel array. Check which solar inputs can take it.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Two matching 200 W solar panels rated 25 V open circuit and 9 A short circuit each total 25 V open circuit and 18 A short-circuit current in parallel. Pick the BLUETTI Elite 100 V2, which allows matching panels within its 20 A solar input limit. The Anker SOLIX C1000 Gen 2 caps array short-circuit current at 15 A.</p>",
+  "columns": [
+   [
+    "current",
+    "Published solar current limit"
+   ],
+   [
+    "parallel",
+    "Can both panels share one input?"
+   ],
+   [
+    "solar",
+    "Solar input range and power cap"
+   ],
+   [
+    "battery",
+    "Rated battery"
+   ],
+   [
+    "ac",
+    "Rated AC output"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "bluetti-elite-100-v2",
+    "model": "BLUETTI Elite 100 V2",
+    "cells": {
+     "current": "20 A max solar input current",
+     "parallel": "Yes on the stated ratings. 18 A across the pair.",
+     "solar": "12–60 V Voc, 1,000 W max",
+     "battery": "1,024 Wh",
+     "ac": "1,800 W"
+    }
+   },
+   {
+    "slug": "ecoflow-delta-3-plus-1024wh",
+    "model": "EcoFlow DELTA 3 Plus",
+    "cells": {
+     "current": "15 A Isc per input",
+     "parallel": "No. Use one 9 A panel per input.",
+     "solar": "11–60 V, 500 W per input, 1,000 W total",
+     "battery": "1,024 Wh",
+     "ac": "1,800 W"
+    }
+   },
+   {
+    "slug": "anker-solix-c1000-gen-2-ankersolix",
+    "model": "Anker SOLIX C1000 Gen 2",
+    "cells": {
+     "current": "15 A total array Isc",
+     "parallel": "No. The pair exceeds the limit by 3 A.",
+     "solar": "11–60 V, 600 W max",
+     "battery": "1,024 Wh",
+     "ac": "2,000 W"
+    }
+   },
+   {
+    "slug": "ecoflow-delta-3-1024wh",
+    "model": "EcoFlow DELTA 3",
+    "cells": {
+     "current": "15 A total array Isc",
+     "parallel": "No. The pair exceeds the limit by 3 A.",
+     "solar": "11–60 V, 500 W max",
+     "battery": "1,024 Wh",
+     "ac": "1,800 W"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>Your pair sets the breakpoint at 18 A of short-circuit current on one solar input. The Anker C1000 Gen 2 and the standard EcoFlow DELTA 3 each cap array Isc at 15 A, so both fall 3 A short for this parallel connection.</p><ul><li>Parallel open-circuit voltage (Voc) stays at 25 V, the rating of either matching panel.</li><li>Parallel short-circuit current (Isc) is 9 A + 9 A = 18 A.</li><li>Combined nameplate power is 200 W + 200 W = 400 W. Actual charging power varies with the panels’ operating voltage, current and sunlight.</li><li>The BLUETTI has 20 A − 18 A = 2 A of margin against its published solar current limit at the stated panel ratings.</li></ul><table><thead><tr><th>What you want to do</th><th>What fits</th></tr></thead><tbody><tr><td>Run both panels in parallel into one solar input</td><td>BLUETTI Elite 100 V2. BLUETTI lists late-December dispatch for new orders.</td></tr><tr><td>Run a separate cable from each panel</td><td>EcoFlow DELTA 3 Plus. Each solar input sees 9 A Isc against its own 15 A limit. EcoFlow sells the solar charging cables separately.</td></tr><tr><td>Keep the Anker you already own</td><td>Use one panel. Its 9 A Isc is within the 15 A array limit. The Anker draws up to 8.2 A in its 11–28 V operating range.</td></tr></tbody></table><p>For battery sizing, Scott Caine at Solar Power Auditor measured 892 Wh from the BLUETTI’s AC outlets at a steady 300 W load. Dealectric does not test units.</p><h2>Check each panel label and the parallel cable</h2><p>For two matching panels, divide the current limit by two. Anker’s 15 A array Isc limit gives 15 A ÷ 2 = 7.5 A Isc per panel. Applying BLUETTI’s published 20 A solar current limit to the pair gives 20 A ÷ 2 = 10 A Isc per panel. BLUETTI labels 20 A as maximum solar current. Compare the combined Isc against that figure as a conservative check, and verify that the panels stay within the voltage and current limits under your conditions.</p><p>For this pair, connect one matching panel to each of the two MC4 branches feeding the BLUETTI’s XT60 solar input. Check your cable for both branches before buying an adapter. The US manual lists the MC4-to-XT60 solar cable as an optional accessory, and the current US store’s box list omits that cable.</p><h2>Not recommended</h2><p>Keep the 18 A parallel pair off the Anker and the standard EcoFlow DELTA 3. Anker’s 8.2 A operating limit leaves its separate 15 A array Isc limit in force. The A1763 guide also specifies parallel wiring for multiple panels, so keep this pair off the Anker in series as well. On the standard DELTA 3, series gives 25 V + 25 V = 50 V nominal Voc and 9 A Isc. Use that configuration only if the panel maker permits series wiring and the cold-adjusted Voc stays within EcoFlow’s 60 V ceiling.</p>",
+  "sources": [
+   [
+    "Renogy wiring guide for adding current in parallel and voltage in series, used with the shopper’s panel ratings. Read 2026-12-14.",
+    "https://www.renogy.com/blogs/learn-center/learn-series-and-parallel"
+   ],
+   [
+    "BLUETTI Elite 100 V2 US manual, page 12. Matching parallel panels, two MC4 branches, 12–60 V Voc, 20 A maximum solar current and 1,000 W maximum. Read 2026-12-14.",
+    "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/05/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-compressed-1778644662971-cfcb.pdf#page=12"
+   ],
+   [
+    "BLUETTI Elite 100 V2 US manual, page 8. The MC4-to-XT60 solar charging cable is an optional accessory excluded from the box. Read 2026-12-14.",
+    "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/05/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-compressed-1778644662971-cfcb.pdf#page=8"
+   ],
+   [
+    "BLUETTI US station-only offer, rated capacity and AC output, late-December dispatch notice and online box contents. Read 2026-12-14.",
+    "https://www.bluettipower.com/products/elite-100-v2-portable-power-station?country=US&currency=USD&variant=47048282177755"
+   ],
+   [
+    "Anker’s A1763 manual. The 15 A array Isc limit, parallel-only instruction for multiple panels, XT60i, operating-current tiers and 600 W ceiling. Read 2026-12-14.",
+    "https://device.report/m/dffcd8b4d09f7e4e9ad02154b557567e2a76a386f90368dcb8f0b242f9d271d0"
+   ],
+   [
+    "Anker SOLIX US station listing and manufacturer battery and AC ratings. Read 2026-12-14.",
+    "https://www.ankersolix.com/products/c1000-gen2"
+   ],
+   [
+    "EcoFlow DELTA 3 Plus manual. Two solar inputs with per-port limits, 60 V Voc and 15 A Isc checks, separately sold solar cables and total solar ceiling. Read 2026-12-14.",
+    "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1777530776809/EcoFlow%20DELTA%203%20Plus_User%20Manual.pdf"
+   ],
+   [
+    "EcoFlow DELTA 3 Plus US Basic station offer, rated battery capacity and AC output. Read 2026-12-14.",
+    "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
+   ],
+   [
+    "EcoFlow DELTA 3 manual. Single solar input, 15 A array Isc limit, 60 V Voc ceiling and panel-maker instructions for series or parallel. Read 2026-12-14.",
+    "https://images.thdstatic.com/catalog/pdfImages/1b/1bd2c0d0-480d-40d0-8153-9646389263eb.pdf"
+   ],
+   [
+    "EcoFlow DELTA 3 US Basic station offer, rated battery capacity and AC output. Read 2026-12-14.",
+    "https://us.ecoflow.com/products/delta-3-portable-power-station"
+   ],
+   [
+    "Renogy guidance on checking series-array open-circuit voltage in cold weather. Read 2026-12-14.",
+    "https://www.renogy.com/blogs/learn-center/video-rvr-60a-video"
+   ],
+   [
+    "Solar Power Auditor’s Scott Caine measured 892 Wh at the Elite 100 V2’s AC outlets using a constant 300 W load. Read 2026-12-14.",
+    "https://solarpowerauditor.com/power-stations/bluetti-elite-100-v2-review/"
+   ]
+  ]
+ },
+ "unsourced": [
+  "A separately specified BLUETTI array Isc ceiling. The US product page and manual give 20 A as maximum solar input current. TechRadar also reports 20 A as an input rating. The page uses the published figure for a conservative label check. Read 2026-12-14. https://www.bluettipower.com/products/elite-100-v2-portable-power-station?country=US&currency=USD&variant=47048282177755 https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/05/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-compressed-1778644662971-cfcb.pdf#page=12 https://www.techradar.com/pro/bluetti-elite-100-v2-portable-power-station-review",
+  "The panels’ maximum-power voltage and current, temperature coefficient and connector type. The shopper supplied nameplate wattage, Voc and Isc without a panel model, so exact charging watts and cold-adjusted voltage are omitted.",
+  "The supplied angle reports end partway through C, before the Angle F rows and prices. The comparison uses existing station-only records for the shopper’s two models and the two EcoFlow input configurations."
+ ],
+ "new_page": true,
+ "searched_as": [
+  "Anker C1000 Gen 2 solar input 11 28 15A short circuit current parallel panels official",
+  "Bluetti Elite 100 V2 solar input 20A short circuit current parallel official manual"
+ ],
+ "query": "Can I connect two matching 200W solar panels in parallel to an Anker C1000 Gen 2 or a BLUETTI Elite 100 V2 if each panel is rated at 25 volts open circuit and 9 amps short circuit?",
+ "verified_changes": 5,
+ "verified_removed": 2,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 4
+}

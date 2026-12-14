@@ -1,0 +1,86 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that, in rcg530’s Thinkware U3000 PRO test with the LTE module attached, Radar Parking Mode averaged 260 mA for the first 10 minutes, then dropped to 11 mA and the app blocked on-demand Live View.",
+ "standout": 2,
+ "standout_why": "Carcody flags a live-view restriction in Energy Saving Mode 2.0. Product Bible and Dash Cam Gear HQ discuss Thinkware’s low-power radar and the Basic plan’s 10 minutes of viewing per month. The measured 10-minute transition after parking adds a separate limit that applies even with the LTE module attached. Compared on 2026-12-14 against https://carcody.com/top-5-remote-view-dash-cams-for-2026-what-to-buy-and-what-to-check/, https://productbible.com/blog/best-lte-dash-cams and https://dashcamgearhq.com/blog/best-cloud-connected-dash-cams-live-view-remote-monitoring-2026.",
+ "decides": "For a shopper who wants to check the car hours after parking, assess the U3000 PRO in a parking mode that keeps LTE powered. Its 11 mA Radar standby figure cannot support a live-view runtime estimate. The Nextbase iQ 2K is the better-supported pick here for quick front and cabin checks, with a measured stream start just under 4 seconds. The Garmin Dash Cam Live matched its roughly 3-second video delay once streaming and covers the front only. Sources read 2026-12-14: https://dashcamtalk.com/forum/threads/thinkware-connected-lte-module.61310/ and https://www.thesmarthomehookup.com/cloud-connected-lte-dash-cams/.",
+ "candidates": [
+  "BlackVue ELITE 9-2CH + CM100GLTE NA",
+  "BlackVue DR970X-2CH LTE Plus II",
+  "GKU C600",
+  "DDPAI Z90 Pro Front & Rear with 4G Cloud Box",
+  "Nextbase iQ 2K",
+  "Nextbase iQ 4K",
+  "Garmin Dash Cam Live",
+  "THINKWARE U3000 PRO + LTE Module"
+ ],
+ "findings": [
+  {
+   "product": "THINKWARE U3000 PRO + LTE Module",
+   "label": "Current draw before and after Radar Parking Mode enters standby",
+   "value": "260 mA average for the first 10 min, then 11 mA in standby",
+   "source": "https://dashcamtalk.com/forum/threads/real-time-push-notifications-in-radar-mode-via-lte-module.60945/post-667643",
+   "source_title": "Real-time push notifications in RADAR mode via LTE module",
+   "read": "2026-12-14",
+   "note": "rcg530 posted the test on 2026-04-01. The LTE module was attached. Tapping Live after the transition produced an energy-saving restriction. In a follow-up, rcg530 documented that the LTE module powers down during standby and powers up again for qualifying impacts. Follow-up source read 2026-12-14: https://dashcamtalk.com/forum/threads/thinkware-connected-lte-module.61310/."
+  },
+  {
+   "product": "Nextbase iQ 2K",
+   "label": "Time from tapping Live View to seeing video",
+   "value": "Just under 4 s",
+   "source": "https://www.thesmarthomehookup.com/cloud-connected-lte-dash-cams/",
+   "source_title": "Cloud Connected LTE Dash Cams",
+   "read": "2026-12-14",
+   "note": "The Hook Up published this side-by-side test on 2024-02-29. The reviewer used the 2K model with the paid LTE plan and timed the app opening the stream separately from the video delay."
+  },
+  {
+   "product": "Nextbase iQ 2K",
+   "label": "Video delay once Live View is running",
+   "value": "About 3 s",
+   "source": "https://www.thesmarthomehookup.com/cloud-connected-lte-dash-cams/",
+   "source_title": "Cloud Connected LTE Dash Cams",
+   "read": "2026-12-14",
+   "note": "The Hook Up measured the lag in the running feed in its 2024-02-29 comparison. The test used the 2K variant."
+  },
+  {
+   "product": "Garmin Dash Cam Live",
+   "label": "Video delay once Live View is running",
+   "value": "About 3 s",
+   "source": "https://www.thesmarthomehookup.com/cloud-connected-lte-dash-cams/",
+   "source_title": "Cloud Connected LTE Dash Cams",
+   "read": "2026-12-14",
+   "note": "The Hook Up measured the lag in the single front-facing feed using the same comparison as the iQ 2K, published 2024-02-29."
+  },
+  {
+   "product": "Nextbase iQ 4K",
+   "label": "Parking proximity alert and clip delivery",
+   "value": "Within 7 s",
+   "source": "https://www.tomsguide.com/reviews/nextbase-iq-dash-cam-review",
+   "source_title": "Nextbase iQ dash cam review",
+   "read": "2026-12-14",
+   "note": "Matt Ng of Tom’s Guide triggered the radar by standing in front of his parked car and timed receipt of the phone notification and clip. Published 2023-12-11. This measures alert delivery."
+  },
+  {
+   "product": "BlackVue ELITE 9-2CH + CM100GLTE NA",
+   "label": "Impact to local recording from Power Saving standby",
+   "value": "Within 1 s when triggered, with a 60 s unbuffered clip",
+   "source": "https://dashcamtalk.com/forum/threads/blackvue-elite-9-testing-review-rcg.59275/",
+   "source_title": "BlackVue Elite 9 - Testing/Review - RCG",
+   "read": "2026-12-14",
+   "note": "rcg530 reported this on 2025-12-14 with firmware v1.002, the North American LTE module attached, and a free Cloud account enabled. Bench voltage ranged from 12.55 to 12.72 V. The same early-firmware test reported missed triggers, so the timing applies to successful wakes. Dash Cam Gear HQ says the cloud connection is disabled during this standby state, read 2026-12-14 at https://dashcamgearhq.com/blog/best-cloud-connected-dash-cams-live-view-remote-monitoring-2026."
+  }
+ ],
+ "unsourced": [
+  "GKU C600 and the exact US DDPAI Z90 Pro Front & Rear 4G kit: looked for independently timed LTE stream startup, video delay and connected parking draw. GKU’s US product listing and manual index establish the setup. DDPAI’s US listing and Z90 manual establish the kit, and HDmotori’s hands-on review used a three-camera configuration and gave no timing or current measurements for the US two-camera kit. Sources read 2026-12-14: https://www.gkutech.com/products/gku-c600-4g-lte-dual-dash-cam?variant=49524518748387, https://www.gkutech.com/pages/help-manual, https://www.ddpai.com/en-us/products/z90-pro, https://www.ddpai.com/pages/z90-series-user-manual and https://www.hdmotori.it/recensione-ddpai-z90-pro-sicurezza-a-360-con-3-camere-e-monitoraggio-remoto/.",
+  "BlackVue: looked for named LTE stream timing on the ELITE 9 and exact DR970X-2CH LTE Plus II. The Hook Up’s timing applies to the earlier LTE Plus. The exact-model Plus II field-test video did not load. Sources checked 2026-12-14: https://blackvue.com/products/elite-9-2ch, https://manual.blackvue.com/docs/dr970x-2ch-lte-plus-ii/technical-specifications/product-specification-2/, https://www.thesmarthomehookup.com/cloud-connected-lte-dash-cams/ and https://www.youtube.com/watch?v=O6MvSKaKQhQ.",
+  "Thinkware: looked for bench voltage and camera count in rcg530’s April LTE test, plus a measured connected standby draw in Motion Detection or Time Lapse. The April post leaves out the voltage and camera count. Safe Drive Solutions gives voltage and channel count for its own parking test, but leaves out the LTE module state. Sources read 2026-12-14: https://dashcamtalk.com/forum/threads/real-time-push-notifications-in-radar-mode-via-lte-module/post-667643 and https://safedrivesolutions.com/blogs/resources/thinkware-u3000-pro-vs-vueroid-s1-4k-comparison.",
+  "The three saved Nextbase Global URLs did not load on 2026-12-14. The US equivalent and the iQ manual were readable that day at https://nextbase.com/smart-dash-cams/iq-smart-dash-cam/ and https://cdn.nextbase.co.uk/manuals/4D8182EA-CC29-4CF9-A922-5098D15120B0/User%20Manual%20%28English%20R7%29.pdf#page=22. The findings use the actual read date, 2026-12-14. The cluster brief’s 2026-12-12 date refers to its earlier research."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

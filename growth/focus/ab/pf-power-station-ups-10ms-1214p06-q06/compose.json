@@ -1,0 +1,158 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "The cited Schneider Electric, Eaton and CyberPower documentation explains zero-transfer operation in dedicated online UPS units. StorageReview measured both directions on portable stations and found that the Elite 300 returned to utility power in 8.25 ms while the Elite 400 took 14.8 ms, reversing their order when the outage ended.",
+ "slug": "battery-backup-return-to-wall-power-under-10ms",
+ "must": [
+  "BLUETTI Elite 300",
+  "8.25 ms"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which battery backup switches back to wall power in under 10 ms?",
+  "h1": "Which battery backup switches back to wall power in under 10 ms when the outage ends?",
+  "desc": "Compare a measured 8.25 ms return to wall power with portable battery backups that offer 0 ms online UPS outlets.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> In StorageReview’s AC UPS test, the BLUETTI Elite 300 switched back to wall power in 8.25 ms when utility power returned. The Elite 400 took 14.8 ms on return, even though it switched to battery in 6 ms.</p>",
+  "columns": [
+   [
+    "return",
+    "When wall power returns"
+   ],
+   [
+    "mode",
+    "Tested mode or rated outlets"
+   ],
+   [
+    "capacity",
+    "Rated battery capacity"
+   ],
+   [
+    "output",
+    "Continuous AC output"
+   ],
+   [
+    "availability",
+    "US availability"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "bluetti-elite-300",
+    "model": "BLUETTI Elite 300",
+    "cells": {
+     "return": "8.25 ms transfer (StorageReview)",
+     "mode": "AC UPS, workstation connected to AC output",
+     "capacity": "3,014.4 Wh",
+     "output": "2,400 W at 120 V",
+     "availability": "Preorder, shipping starts in early February 2027"
+    }
+   },
+   {
+    "slug": "bluetti-apex-300",
+    "model": "BLUETTI Apex 300",
+    "cells": {
+     "return": "No output dropout observed at about 100 W and 700 W (StorageReview)",
+     "mode": "AC outlets with the station set to 120 V",
+     "capacity": "2,764.8 Wh",
+     "output": "3,840 W total at 120/240 V",
+     "availability": "Sold out at BLUETTI. Energy Systems Central lists it in stock."
+    }
+   },
+   {
+    "slug": "ecoflow-delta-pro-ultra",
+    "model": "EcoFlow DELTA Pro Ultra (1 inverter + 1 battery)",
+    "cells": {
+     "return": "0 ms output interruption in online UPS mode (EcoFlow rating)",
+     "mode": "Labeled 120 V online UPS outlets, two 20 A and one 30 A",
+     "capacity": "6,144 Wh",
+     "output": "7,200 W total at 120/240 V",
+     "availability": "EcoFlow posts a mid-December shipping estimate and shows conflicting stock indicators"
+    }
+   },
+   {
+    "brand": "Pecron",
+    "model": "F5000LFP (station only)",
+    "url": "https://www.pecron.com/products/pecron-f5000lfp-portable-power-station?variant=46039615865020",
+    "cells": {
+     "return": "0 ms output interruption in online UPS mode (Pecron rating)",
+     "mode": "Labeled 120 V online UPS outlets, including the 30 A TT-30",
+     "capacity": "5,120 Wh",
+     "output": "7,200 W total at 240 V",
+     "availability": "Pecron expects direct sales to resume in late December 2026",
+     "price": "$2,399 (maker, 2026-12-14)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>Battery-to-utility transfer is the handoff back to wall power while the backup is still running your gear. It matters if your desktop or network equipment needs to stay up when an outage ends. Look for a named test that restores AC input and records the output, or a maker specification for continuous online UPS operation on the exact outlets you’ll use.</p><ul><li>10 ms − 8.25 ms = 1.75 ms under your cutoff for the Elite 300 in StorageReview’s test.</li><li>14.8 ms − 8.25 ms = 6.55 ms longer to return to wall power on the Elite 400 in StorageReview’s tests.</li></ul><table><thead><tr><th scope=\"col\">What you need</th><th scope=\"col\">Which fits</th></tr></thead><tbody><tr><td>A timed transfer under 10 ms in both directions</td><td>BLUETTI Elite 300. StorageReview measured 8 ms to battery and 8.25 ms back to wall power.</td></tr><tr><td>Evidence that AC output stayed on when wall power returned</td><td>StorageReview saw no dropout on the BLUETTI Apex 300 at about 100 W and 700 W in 120 V mode. The same setup took 16 ms to switch to battery.</td></tr><tr><td>Outlets rated for a 0 ms interruption</td><td>Use the labeled online UPS outlets on the EcoFlow DELTA Pro Ultra or Pecron F5000LFP. The EcoFlow has the larger rated battery of the two.</td></tr></tbody></table><h2>How the UPS handles the return to wall power</h2><p>Dylan Bryan at StorageReview used a Quarch power analyzer to record what happened at the Elite 300’s AC output as he cut and restored utility power with a workstation attached. A double-conversion UPS keeps the inverter feeding the outlets as utility power resumes supplying its internal power circuit. For the two stations with a maker-rated 0 ms online mode, plug your gear directly into the outlets labeled Online UPS.</p><p>BLUETTI’s Elite 300 manual excludes data servers and workstations that require a high-performance UPS. Dealectric does not test units.</p><h2>Not recommended</h2><p>Pass on the Elite 400 if your cutoff is strictly under 10 ms when wall power returns. It transferred to battery in 6 ms and back to wall power in 14.8 ms with a workstation drawing about 740 W. The workstation stayed up through both test cycles.</p>",
+  "sources": [
+   [
+    "StorageReview’s Dylan Bryan measured the Elite 300 on a Quarch analyzer with a workstation attached, including the 8 ms transfer to battery and 8.25 ms return (read 2026-12-14)",
+    "https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box"
+   ],
+   [
+    "StorageReview’s Elite 400 test measured both directions with a roughly 740 W workstation and reported its behavior through two outage cycles (read 2026-12-14)",
+    "https://www.storagereview.com/review/bluetti-elite-400-review-3840wh-2600w-6ms-ups-switchover-on-wheels"
+   ],
+   [
+    "BLUETTI US Elite 300 standalone price, capacity, power and preorder shipping schedule (read 2026-12-14)",
+    "https://www.bluettipower.com/products/elite-300-500w/"
+   ],
+   [
+    "Elite 300 US manual covers AC UPS operation, rated battery capacity and the restriction on high-performance UPS loads (read 2026-12-14)",
+    "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=17"
+   ],
+   [
+    "StorageReview’s Kevin OBrien recorded the Apex 300’s 120 V transfers at about 100 W and 700 W, including continuous output on the return to utility (read 2026-12-14)",
+    "https://www.storagereview.com/review/bluetti-apex-300-review-3840w-240v-grid-input-limit-ups"
+   ],
+   [
+    "BLUETTI US Apex 300 standalone price, battery capacity, AC output and sold-out status (read 2026-12-14)",
+    "https://www.bluettipower.com/products/apex-300-home-battery-backup"
+   ],
+   [
+    "Energy Systems Central’s US listing for the standalone Apex 300 shows it in stock (read 2026-12-14)",
+    "https://energysystemscentral.com/products/bluetti-apex-300-portable-power-station-2764-8wh-3840w-2400w-solar-input"
+   ],
+   [
+    "EcoFlow US price, shipping estimate, capacity, continuous AC output and 0 ms online UPS specification for the DELTA Pro Ultra with one battery (read 2026-12-14)",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=40758830071881"
+   ],
+   [
+    "EcoFlow’s quick-start guide identifies the outlet group rated for 0 ms online UPS operation (read 2026-12-14)",
+    "https://websiteoss.ecoflow.com/cms/upload/2024/1/10/EcoFlow%20DELTA%20Pro%20Ultra-Quick%20Start%20Guide%20V1.0%20%28Multilingual%29_1704874546212.pdf#page=2"
+   ],
+   [
+    "Pecron US F5000LFP station-only price, sales status, capacity, output and online UPS rating (read 2026-12-14)",
+    "https://www.pecron.com/products/pecron-f5000lfp-portable-power-station?variant=46039615865020"
+   ],
+   [
+    "Pecron’s 100–120 V F5000LFP manual identifies the online UPS outlet group and the 30 A TT-30 (read 2026-12-14)",
+    "https://www.pecron.cn/web/userfiles/productfile/PECRONF5000LFPusermanual-28100V-7E120V-29-20260310.pdf#page=3"
+   ],
+   [
+    "Eaton’s 9170+ guide describes continuous inverter output as AC input drops and returns in double-conversion mode (read 2026-12-14)",
+    "https://www.manualzz.com/doc/14077720/powerware-9170--user-manual"
+   ],
+   [
+    "Schneider Electric explains APC Smart-UPS line-interactive transfer ranges and zero transfer time in its SRT online double-conversion series (read 2026-12-14)",
+    "https://www.se.com/us/en/faqs/FAQ000268416/"
+   ],
+   [
+    "CyberPower’s OL2200RTXL2UN datasheet gives the dedicated online UPS topology and zero transfer time (read 2026-12-14)",
+    "https://dl4jz3rbrsfum.cloudfront.net/documents/CyberPower_DS_OL2200RTXL2UN.pdf#page=1"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Battery-to-wall transfer below 10 ms for the EcoFlow DELTA 3 Plus. The US store lists a UPS figure and Dylan Dougherty’s test times wall-to-battery only. The station was left out of the table. Read 2026-12-14 at https://us.ecoflow.com/products/delta-3-plus-portable-power-station and https://www.storagereview.com/review/ecoflow-delta-3-plus-review.",
+  "A timed battery-to-wall transfer for the FOSSiBOT F1800 or the US EcoFlow RIVER 260 Gen4. The maker listings give general UPS ratings, and Tobias Rieder’s Hartware test exercised grid loss on the European RIVER 260 Gen4 without timing the transfer. Both stations were left out of the table. Read 2026-12-14 at https://us.fossibot.com/products/fossibot-f1800?variant=52274071929154, https://us.ecoflow.com/products/river-260-gen-4 and https://www.hartware.de/2026/12/10/ecoflow-river-260-gen4-powerstation-im-test/3/.",
+  "Workstation load in watts for the Elite 300 transfer captures. The review describes the workstation and analyzer without specifying the wattage. Read 2026-12-14 at https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

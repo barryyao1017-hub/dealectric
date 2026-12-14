@@ -1,0 +1,492 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that a 10 A load on the BLUETTI Elite 300’s car socket leaves 20 A for its XT90 van feed, while the same two loads fit within the BLUETTI Apex 200’s published limits at 30 A on Anderson and 10 A on the car socket.",
+ "standout": 3,
+ "standout_why": "The BLUETTI AC200MAX US page and manual copies, PECRON E1500LFP V3 page, PECRON E3600LFP kit and manual, and the EcoFlow DELTA Pro results give outlet ratings for their own models. The BLUETTI manuals establish a different buying decision for a shopper who needs 30 A at the van panel while using the station’s car socket. Compared 2026-12-14. https://www.bluettipower.com/products/ac200max-power-station | https://manuals.plus/m/8229a55a1f9223f2c68901289f2b6c94aeb2dd9a2daf49e2ba681e835676cca1_optim.pdf | https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh | https://www.pecron.com/products/pecron-e3600lfp-solar-generator-kit-3600w-3072wh | https://manuals.plus/m/27e98ab1255112914460e80fcb2e18e3f6a039b61eb65ac36788259b47a1bbaa.pdf | https://websiteoss.ecoflow.com/website/upload/2022/2/22/DELTA_Pro-User_manual_20220118_1645511320592.pdf#page=4 | https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21 | https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf#page=28",
+ "decides": "Choose the Apex 200 preorder if the van panel needs the full 30 A while a separate 10 A accessory uses the station’s car socket. The Elite 300 is the larger-battery BLUETTI pick for a single XT90 feed. For a purchase now, Growatt’s US store showed the INFINITY 2000 PRO orderable, and its Anderson outlet is specified at 13.2 V. Use it where that voltage suits the van equipment. Read 2026-12-14. https://www.bluettipower.com/products/apex-200-expandable-power-station | https://www.bluettipower.com/products/elite-300-portable-power-station?variant=48309260058843 | https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+ "candidates": [
+  "BLUETTI Apex 200",
+  "BLUETTI Elite 300",
+  "Growatt INFINITY 2000 PRO",
+  "BLUETTI Elite 200 mini",
+  "BLUETTI AC200MAX",
+  "PECRON E1500LFP V3",
+  "PECRON E2400LFP",
+  "PECRON E3600LFP",
+  "PECRON E3800LFP"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Anderson feed with the car socket fully loaded",
+   "value": "30 A at 12 V within published limits",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf#page=28",
+   "source_title": "BLUETTI Apex 200 User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "360 W Anderson + 120 W car socket = 480 W against the 500 W DC limit, with USB unloaded and both outlets within their individual ratings. Calculated from the manual."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "XT90 feed with the car socket fully loaded",
+   "value": "20 A at 12 V (240 W)",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "30 A shared − 10 A at the car socket = 20 A at the high-current port. Dylan Bryan identifies that port as XT90. https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box"
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Maximum Anderson outlet power at its specified voltage",
+   "value": "396 W",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-14",
+   "note": "13.2 V × 30 A = 396 W. The same product page lists a separate TT-30 AC outlet. The standalone US offer showed $799 and Add to cart."
+  },
+  {
+   "product": "general",
+   "label": "Energy per modeled DC meal reheat",
+   "value": "30 Wh per session",
+   "source": "https://hotlogic.com/products/hotlogic-mini-12v",
+   "source_title": "HOTLOGIC Mini, 12V Vehicle Version",
+   "read": "2026-12-14",
+   "note": "45 W × 40/60 h = 30 Wh, using HOTLOGIC’s draw and suggested lead time. Reheat counts below are whole-session nameplate ceilings for one warmer. Runtime ceilings use an assumed 300 W DC load on for half of each hour, or 150 W average, with zero off-cycle draw. Both calculations exclude station losses and overhead. Solar hours are ideal 0–100% energy-balance floors. Dealectric did not test the units."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Rated energy per pound",
+   "value": "43.2 Wh/lb",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf#page=28",
+   "source_title": "BLUETTI Apex 200 User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "2,560 Wh ÷ 59.3 lb = 43.2 Wh/lb."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "17.07 h",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf#page=28",
+   "source_title": "BLUETTI Apex 200 User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "2,560 Wh ÷ (300 W × 0.50) = 17.07 h."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "DC reheats per charge ceiling",
+   "value": "85 reheats",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf#page=28",
+   "source_title": "BLUETTI Apex 200 User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "Floor(2,560 Wh ÷ 30 Wh) = 85."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Ideal refill with the kit’s one 200 W panel",
+   "value": "12.80 h",
+   "source": "https://www.bluettipower.com/products/apex-200-200w?country=US&currency=USD&variant=51037246816475",
+   "source_title": "BLUETTI Apex 200 + 200W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "2,560 Wh ÷ 200 W = 12.80 h at panel nameplate. The manual gives the low-voltage input 12–60 V open circuit and a 25 A cap. The kit labels the panel by wattage."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Price per rated Wh, a floor for cost per usable Wh",
+   "value": "$0.546/Wh",
+   "source": "https://www.bluettipower.com/products/apex-200-expandable-power-station",
+   "source_title": "BLUETTI Apex 200 Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "$1,399 ÷ 2,560 Wh = $0.546/Wh at the public station-only price. The store says orders placed on or after Nov. 24 ship starting mid-February."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Rated energy per pound",
+   "value": "52.0 Wh/lb",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "3,014.4 Wh ÷ 57.98 lb = 52.0 Wh/lb."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Weight saved versus PECRON E3600LFP",
+   "value": "About 21.0 lb",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "79 lb − 57.98 lb = 21.02 lb. The nominal capacity difference is 3,072 Wh − 3,014.4 Wh = 57.6 Wh. PECRON US specs https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh"
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "20.10 h",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "3,014.4 Wh ÷ (300 W × 0.50) = 20.10 h."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "DC reheats per charge ceiling",
+   "value": "100 reheats",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual, Specifications",
+   "read": "2026-12-14",
+   "note": "Floor(3,014.4 Wh ÷ 30 Wh) = 100."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Ideal refill with the kit’s one 350 W panel",
+   "value": "8.61 h",
+   "source": "https://www.bluettipower.com/products/elite-300-350w?variant=48309261664475",
+   "source_title": "BLUETTI Elite 300 + 350W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "3,014.4 Wh ÷ 350 W = 8.61 h. The US 350 W panel page gives 33 V open circuit. The station’s manual caps solar at 12–60 V and 22 A. https://www.bluettipower.com/products/350w-solar-panel"
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Public price per usable Wh in a 1 kW AC heater test",
+   "value": "$0.461/Wh",
+   "source": "https://thetechnologyman.com/bluetti-elite-300-review-3kwh-capacity-but-there-are-compromises/",
+   "source_title": "The Technology Man, Bluetti Elite 300 Review",
+   "read": "2026-12-14",
+   "note": "$1,299 ÷ 2,819 Wh = $0.461/Wh. Gidon measured the energy with a 1 kW resistive AC heater. The US station-only preorder ships starting early February. https://www.bluettipower.com/products/elite-300-portable-power-station?variant=48309260058843"
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Rated energy per pound",
+   "value": "40.2 Wh/lb",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ approximately 51 lb = 40.2 Wh/lb."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "13.65 h",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ (300 W × 0.50) = 13.65 h for voltage-compatible equipment."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "DC reheats per charge ceiling",
+   "value": "68 reheats",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Floor(2,048 Wh ÷ 30 Wh) = 68 standardized sessions. The actual warmer draw at Growatt’s 13.2 V was outside the model."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Ideal refill with the kit’s one 200 W panel",
+   "value": "10.24 h",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station?variant=46404481253563",
+   "source_title": "Growatt INFINITY 2000 PRO + 1 × 200W Solar Panel",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ 200 W = 10.24 h. Growatt’s 200 W panel lists 22.8 V operating, 24 V open circuit and 9.93 A operating, below the 20 A cap in the solar guide. https://us.growattstore.com/products/growatt-200w-solar-panel | https://www.notice-facile.com/en/manual/3262679/growatt%2Binfinity-2000-pro"
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Price per rated Wh, a floor for cost per usable Wh",
+   "value": "$0.390/Wh",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-14",
+   "note": "$799 ÷ 2,048 Wh = $0.390/Wh at the public station-only price."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Rated energy per pound",
+   "value": "48.5 Wh/lb",
+   "source": "https://www.bluettipower.com/pages/bluetti-coming-soon",
+   "source_title": "BLUETTI Elite 200 mini, Compact 2kWh Power",
+   "read": "2026-12-14",
+   "note": "2,009.6 Wh ÷ 41.4 lb = 48.5 Wh/lb. The US product page identifies a built-in 12 V / 30 A Anderson outlet. https://www.bluettipower.com/products/elite-200-mini-portable-power-station"
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "13.40 h",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 200 mini Portable Power Station",
+   "read": "2026-12-14",
+   "note": "2,009.6 Wh ÷ (300 W × 0.50) = 13.40 h."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "DC reheats per charge ceiling",
+   "value": "66 reheats",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 200 mini Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Floor(2,009.6 Wh ÷ 30 Wh) = 66."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Ideal refill with the kit’s one 350 W panel",
+   "value": "5.74 h",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-350w?variant=51406434926811",
+   "source_title": "BLUETTI Elite 200 mini + 350W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "2,009.6 Wh ÷ 350 W = 5.74 h. BLUETTI gives 33 V open circuit on its US 350 W panel page. https://www.bluettipower.com/products/350w-solar-panel"
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Displayed price per rated Wh, a floor for cost per usable Wh at that price",
+   "value": "$0.398/Wh",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 200 mini Portable Power Station",
+   "read": "2026-12-14",
+   "note": "$799 ÷ 2,009.6 Wh = $0.398/Wh. BLUETTI marked the standalone offer out of stock. Its kit page gives Dec. 15 at 11:59 p.m. Pacific as the launch-price deadline. https://www.bluettipower.com/products/elite-200-mini-350w?variant=51406434926811"
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "Rated energy per pound",
+   "value": "33.1 Wh/lb",
+   "source": "https://www.bluettipower.com/products/ac200max-power-station",
+   "source_title": "BLUETTI AC200MAX Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ 61.9 lb = 33.1 Wh/lb. The US page gives a regulated 12 V / 30 A DC outlet. The manual identifies an aviation connector on the station side of its output adapter. https://manuals.plus/m/8229a55a1f9223f2c68901289f2b6c94aeb2dd9a2daf49e2ba681e835676cca1_optim.pdf"
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "13.65 h",
+   "source": "https://www.bluettipower.com/products/ac200max-power-station",
+   "source_title": "BLUETTI AC200MAX Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ (300 W × 0.50) = 13.65 h."
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "DC reheats per charge ceiling",
+   "value": "68 reheats",
+   "source": "https://www.bluettipower.com/products/ac200max-power-station",
+   "source_title": "BLUETTI AC200MAX Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "Floor(2,048 Wh ÷ 30 Wh) = 68."
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "Ideal refill with the kit’s one PV200D panel",
+   "value": "10.24 h",
+   "source": "https://www.bluettipower.com/products/ac200max-power-station",
+   "source_title": "BLUETTI AC200MAX Expandable Power Station, PV200D kit option",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ 200 W = 10.24 h. PV200D manual gives 20.4 V operating, 24.6 V open circuit and 9.7 A operating. BLUETTI lists a 10–145 V open-circuit window and 15 A cap for the station. https://haneco.com.au/import/downloads/PV200D_PV200D%20User%20Manual.pdf#page=1"
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "Displayed price per rated Wh, a floor for cost per usable Wh at that price",
+   "value": "$0.585/Wh",
+   "source": "https://www.bluettipower.com/products/ac200max-power-station",
+   "source_title": "BLUETTI AC200MAX Expandable Power Station",
+   "read": "2026-12-14",
+   "note": "$1,199 ÷ 2,048 Wh = $0.585/Wh. Shopify marked the standalone station and PV200D kit unavailable."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "Rated energy per pound",
+   "value": "40.0 Wh/lb",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "source_title": "PECRON E1500LFP Expandable Portable Power Station, V3",
+   "read": "2026-12-14",
+   "note": "1,536 Wh ÷ 38.4 lb = 40.0 Wh/lb. The US listing gives 12 V / 30 A on XT60."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "10.24 h",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "source_title": "PECRON E1500LFP Expandable Portable Power Station, V3",
+   "read": "2026-12-14",
+   "note": "1,536 Wh ÷ (300 W × 0.50) = 10.24 h."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "DC reheats per charge ceiling",
+   "value": "51 reheats",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "source_title": "PECRON E1500LFP Expandable Portable Power Station, V3",
+   "read": "2026-12-14",
+   "note": "Floor(1,536 Wh ÷ 30 Wh) = 51."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "Ideal refill with the kit’s one 300 W panel",
+   "value": "5.12 h",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "source_title": "PECRON E1500LFP V3, 300W Solar Kit option",
+   "read": "2026-12-14",
+   "note": "1,536 Wh ÷ 300 W = 5.12 h. PECRON’s PV300 is 36 V operating, 41.4 V open circuit and 8.3 A operating. V3 input is 11–60 V and 20 A max. https://www.pecron.com/products/pecron-330w-portable-solar-panel"
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "Displayed price per Wh in PECRON’s usable-energy estimate",
+   "value": "$0.420/Wh",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "source_title": "PECRON E1500LFP Expandable Portable Power Station, V3",
+   "read": "2026-12-14",
+   "note": "$549 ÷ (1,536 Wh × 0.85) = $0.420/Wh. The store showed a stock alert. The V3 manual supplies the 85% depth-of-discharge factor. https://device.report/m/7309c21bb7e9a864e2e596ecfe615f8d0f8ce94b294388ea1bb62e54bd8ef8b7.pdf#page=3"
+  },
+  {
+   "product": "PECRON E2400LFP",
+   "label": "Rated energy per pound, US 45 lb revision",
+   "value": "45.5 Wh/lb",
+   "source": "https://www.pecron.com/products/pecron-e2400lfp-portable-power-station-2400w-2048wh",
+   "source_title": "PECRON E2400LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ 45 lb = 45.5 Wh/lb. The US listing names the 12 V / 30 A XT60 output. The figures use the 45 lb GX16MF-input revision specified on that page."
+  },
+  {
+   "product": "PECRON E2400LFP",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "13.65 h",
+   "source": "https://www.pecron.com/products/pecron-e2400lfp-portable-power-station-2400w-2048wh",
+   "source_title": "PECRON E2400LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ (300 W × 0.50) = 13.65 h."
+  },
+  {
+   "product": "PECRON E2400LFP",
+   "label": "DC reheats per charge ceiling",
+   "value": "68 reheats",
+   "source": "https://www.pecron.com/products/pecron-e2400lfp-portable-power-station-2400w-2048wh",
+   "source_title": "PECRON E2400LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Floor(2,048 Wh ÷ 30 Wh) = 68."
+  },
+  {
+   "product": "PECRON E2400LFP",
+   "label": "Ideal refill with the kit’s one 300 W panel",
+   "value": "6.83 h",
+   "source": "https://www.pecron.com/products/pecron-e2400lfp-portable-power-station-2400w-2048wh",
+   "source_title": "PECRON E2400LFP, 300W Solar Panel option",
+   "read": "2026-12-14",
+   "note": "2,048 Wh ÷ 300 W = 6.83 h. PECRON’s PV300 is 36 V operating, 41.4 V open circuit and 8.3 A operating. The listed 45 lb revision has a 32–95 V, 15 A GX16MF input. https://www.pecron.com/products/pecron-330w-portable-solar-panel"
+  },
+  {
+   "product": "PECRON E2400LFP",
+   "label": "Displayed price per Wh in PECRON’s usable-energy estimate",
+   "value": "$0.373/Wh",
+   "source": "https://www.pecron.com/products/pecron-e2400lfp-portable-power-station-2400w-2048wh",
+   "source_title": "PECRON E2400LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "$649 ÷ (2,048 Wh × 0.85) = $0.373/Wh. The page showed a stock alert. The matched US manual supplies the 85% depth-of-discharge factor. https://device.report/m/02ae523da0bdb72858b729567d3b840ef302020958595475d0cef2cdfa013449"
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "Rated energy per pound",
+   "value": "38.9 Wh/lb",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "3,072 Wh ÷ approximately 79 lb = 38.9 Wh/lb. The US listing gives 12 V / 30 A on XT60."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "20.48 h",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "3,072 Wh ÷ (300 W × 0.50) = 20.48 h."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "DC reheats per charge ceiling",
+   "value": "102 reheats",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Floor(3,072 Wh ÷ 30 Wh) = 102."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "Ideal refill with the kit’s one PV300 panel",
+   "value": "10.24 h",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-solar-generator-kit-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Solar Generator Kit, single PV300 option",
+   "read": "2026-12-14",
+   "note": "3,072 Wh ÷ 300 W = 10.24 h. PV300 is 36 V operating, 41.4 V open circuit and 8.3 A operating. The station’s high-voltage input is specified at 32–150 V and 20 A per port. https://www.pecron.com/products/pecron-330w-portable-solar-panel | https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh"
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "Displayed price per Wh in PECRON’s usable-energy estimate",
+   "value": "$0.383/Wh",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "$999 ÷ (3,072 Wh × 0.85) = $0.383/Wh. The standalone variant showed a stock alert. PECRON’s US manual supplies the 85% depth-of-discharge factor. https://manuals.plus/m/c2878dbe6708d1b4cbcd67e403f21e869a470126d0307fc7fe343514d68bdefa"
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "Rated energy per pound",
+   "value": "44.0 Wh/lb",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "3,840 Wh ÷ 87.3 lb = 44.0 Wh/lb. The US listing gives 12 V / 30 A on XT60."
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "Runtime ceiling at 50% duty",
+   "value": "25.60 h",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "3,840 Wh ÷ (300 W × 0.50) = 25.60 h."
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "DC reheats per charge ceiling",
+   "value": "128 reheats",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "Floor(3,840 Wh ÷ 30 Wh) = 128."
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "Ideal refill with the kit’s one PV300 panel",
+   "value": "12.80 h",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-solar-generator-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Solar Generator, single PV300 option",
+   "read": "2026-12-14",
+   "note": "3,840 Wh ÷ 300 W = 12.80 h. PV300 is 36 V operating, 41.4 V open circuit and 8.3 A operating. The station’s high-voltage input is 32–150 V, 20 A max. https://www.pecron.com/products/pecron-330w-portable-solar-panel | https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh"
+  },
+  {
+   "product": "PECRON E3800LFP",
+   "label": "Displayed price per modeled usable AC Wh before idle draw",
+   "value": "$0.412/Wh",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station",
+   "read": "2026-12-14",
+   "note": "$1,399 ÷ (3,840 Wh × 0.95 × 0.93) = $0.412/Wh. The store lists early January shipping and showed a stock-alert button. The manual supplies the DoD and inverter factors for its AC example. https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E3800LFP_user_manual_100V_120V_-20251201.pdf?v=1769744832"
+  },
+  {
+   "product": "BLUETTI AC200P",
+   "label": "Similar model’s regulated DC RV outlet",
+   "value": "12 V / 25 A (300 W)",
+   "source": "https://www.bluettipower.com/products/bluetti-ac200p-2000wh-2000w-portable-power-station",
+   "source_title": "BLUETTI AC200P Portable Power Station",
+   "read": "2026-12-14",
+   "note": "12 V × 25 A = 300 W. The AC200P falls short of the requested 30 A."
+  }
+ ],
+ "unsourced": [
+  "Comparable delivered Wh from the high-current DC outlet at a stated load and measured simultaneous car-socket plus high-current output for the shortlist. I checked the US product pages, manuals and named reviewers. The Apex 200 and E3800LFP Solar Lab reviews report efficiency percentages without stating the discharge load, and the Elite 300 heater test measures AC. https://www.thesolarlab.com/review/bluetti-apex-200 | https://www.thesolarlab.com/review/pecron-e3800 | https://thetechnologyman.com/bluetti-elite-300-review-3kwh-capacity-but-there-are-compromises/",
+  "Exact panel model and operating voltage for the Apex 200 + 200 W kit, and operating voltage for the 350 W panel supplied with the Elite kits. The maker kit pages, product specifications and panel material supported the wattage floors. https://www.bluettipower.com/products/apex-200-200w?country=US&currency=USD&variant=51037246816475 | https://www.bluettipower.com/products/350w-solar-panel",
+  "Live new Amazon offers within the page’s price window for the PECRON models. The E2400LFP and E3600LFP listing checks exposed model titles without an offer price, the E1500LFP search gave no exact V3 listing, and the E3800LFP helper returned an ambiguous price field while the listing page was inaccessible. PECRON’s Shopify product endpoint also returned HTTP 403. https://www.amazon.com/dp/B0HLYX5VC8 | https://www.amazon.com/dp/B0D83QYRDS | https://www.amazon.com/dp/B0GFNB199Y",
+  "The rank-one BLUETTI AC200MAX PDF URL failed to open. The US product page and readable manual copies supplied the outlet evidence. https://bluetti.com/wp-content/uploads/2024/07/AC200MAX-User-Manual-EN-V1.0.pdf | https://manuals.plus/m/8229a55a1f9223f2c68901289f2b6c94aeb2dd9a2daf49e2ba681e835676cca1_optim.pdf"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
