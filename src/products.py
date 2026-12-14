@@ -13992,6 +13992,38 @@ PRODUCTS = [
  "fit": 'Shoppers who want one setpoint and can obtain delivery.',
  "caveats": ['The US page displayed a delivery restriction alongside purchase controls on 2026-12-14.', 'VEVOR leaves the test conditions for its daily energy figure unspecified.']},
 
+{"slug": 'vevor-cx50-50l-car-fridge',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "category": 'electric-cooler',
+ "name": 'VEVOR CX50 50 L Single-Zone Car Fridge with Wheels',
+ "model": 'CX50',
+ "url": 'https://www.vevor.com/compressor-car-refrigerator-c_45058/vevor-portable-car-refrigerator-freezer-compressor-50-l-single-zone-for-car-home-p_010625314790',
+ "price": 198.99,
+ "verified": '2026-12-15',
+ "specs": [('Capacity', '50 L (52.8 qt) per VEVOR'), ('Temperature control', 'One setpoint in one compartment'), ('Setpoint range', '−4 to 68°F per VEVOR'), ('Power inputs', '12/24 V DC and 100–240 V AC per VEVOR')],
+ "warranty": '12-month standard VEVOR warranty',
+ "returns": '30 days from delivery for qualifying returns under VEVOR’s US policy',
+ "summary": 'A single-zone compressor fridge with wheels and a telescoping handle.',
+ "fit": 'One-temperature camping refrigeration if the 50 L option is available.',
+ "caveats": ['The 50 L selector displayed Out of Stock alongside active purchase controls on 2026-12-15.']},
+
+{"slug": 'bougerv-crs-53qt-wheelless-fridge-only',
+ "brand": 'BougeRV',
+ "program": 'awin:bougerv',
+ "category": 'electric-cooler',
+ "name": 'BougeRV CRS 53QT Wheelless 12V Car Fridge, Fridge Only',
+ "model": 'CRS 53QT Compact, Fridge Only (RB020-CRS50)',
+ "url": 'https://www.bougerv.com/products/12v-fridge-low-noise',
+ "price": 279.99,
+ "verified": '2026-12-15',
+ "specs": [('Variant', 'Fridge Only, Shopify variant 50989560070360'), ('Capacity', '50 L per BougeRV'), ('Temperature control', 'One zone and one setpoint'), ('Setpoint range', '−4 to 68°F per BougeRV'), ('Power inputs', '12/24 V DC, 100–240 V AC via adapter, and 12–50 V solar input')],
+ "warranty": '2 years per BougeRV',
+ "returns": '30 days from receipt in new, undamaged, unmodified condition. Buyer pays return shipping for a change of mind.',
+ "summary": 'A wheelless 50 L compressor fridge with a documented solar input.',
+ "fit": 'A fixed camp setup that uses one refrigeration temperature and needs a specified solar input.',
+ "caveats": ['The Fridge Only variant requires an external power source.', 'The public Christmas Sale price puts this variant under $300.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
