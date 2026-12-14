@@ -13510,6 +13510,22 @@ PRODUCTS = [
  "fit": 'A fixed setup where two rigid panels can stay in place.',
  "caveats": ['Check whether this exact bundle supplies the Solar to XT60i cable. EcoFlow’s separately listed 2.5 m cable was sold out on December 14, 2026.']},
 
+{"slug": 'nitecore-edc23',
+ "brand": 'Nitecore',
+ "program": 'awin:nitecore',
+ "category": 'flashlight',
+ "name": 'Nitecore EDC23 2500 Lumen USB-C Rechargeable Ultra-Slim EDC Flashlight',
+ "model": 'EDC23',
+ "url": 'https://nitecorestore.com/products/nitecore-edc23-usb-c-rechargeable-ultra-slim-edc-flashlight?variant=46995687342322',
+ "price": 74.95,
+ "verified": '2026-12-14',
+ "specs": [('Carry', 'Flat body, 4.05 in long, 3.56 oz (Nitecore Store)'), ('Battery and charging', 'Built-in 1,500 mAh battery with onboard USB-C'), ('White output', '1,149 lm at 30 s after starting in Turbo and 372 lm at 10 min in a separate High run (Rob at 1Lumen)')],
+ "warranty": '24 months for lighting products with built-in batteries under Nitecore’s warranty',
+ "returns": 'Request authorization within 15 days of delivery and return the item within the following 15 days. Nitecore Store lists a 15% restocking fee for nondefective returns unless waived.',
+ "summary": 'Flat rechargeable pocket light with a sliding lock and an OLED display.',
+ "fit": 'For a shopper who values a flat body and physical lockout and can wait for stock.',
+ "caveats": ['Nitecore Store showed the kit on backorder without a dispatch date on 2026-12-14.', 'Turbo stepped down to High after 10 seconds in Rob’s 1Lumen test.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
