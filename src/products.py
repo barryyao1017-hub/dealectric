@@ -13719,6 +13719,38 @@ PRODUCTS = [
  "fit": 'Built-in Roku at a lower VANKYO store price than the H500R.',
  "caveats": ['VANKYO’s 180-lumen listing gives no test standard for comparison with ANSI ratings.']},
 
+{"slug": 'tp-link-tapo-c425-kit-v2',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'security-camera',
+ "name": 'Tapo C425 Kit V2 MagCam 2K Solar Outdoor Security Camera',
+ "model": 'Tapo C425 Kit V2, one camera and one A201 panel',
+ "url": 'https://us.store.tapo.com/products/tapo-c425kit',
+ "price": 64.99,
+ "verified": '2026-12-14',
+ "specs": [('Power', 'Rechargeable battery with included A201 solar panel, rated up to 2.5 W'), ('Video', '2K QHD, 4 MP'), ('Local storage', 'Motion clips on microSD up to 512 GB. Card sold separately'), ('Connection', '2.4 GHz Wi-Fi'), ('Battery charging temperature', '32°F to 113°F')],
+ "warranty": '1 year for the camera and solar panel under the TP-Link U.S. warranty policy, read 2026-12-14 (https://www.tp-link.com/us/support/replacement-warranty/).',
+ "returns": '30 days from delivery for direct Tapo U.S. Store orders with proof of purchase. Customer pays return shipping under the store policy read 2026-12-14 (https://us.store.tapo.com/pages/return-policy).',
+ "summary": 'One outdoor battery camera and a separate solar panel. It saves motion clips to a microSD card without a subscription.',
+ "fit": 'A mount without an outlet where motion clips are enough and the panel can get sun.',
+ "caveats": ['The microSD card is sold separately.', 'The kit falls under the page’s budget at the sale price.', 'The 221-day estimate uses TP-Link’s lab figures and assumes five minutes of daily use with zero solar input.']},
+
+{"slug": 'arenti-go2t-kit1-128gb',
+ "brand": 'Arenti',
+ "program": 'awin:arenti',
+ "category": 'security-camera',
+ "name": 'Arenti GO2T Outdoor Security Camera with Solar Panel and 128 GB Card',
+ "model": 'GO2T Kit1+128GB, one camera',
+ "url": 'https://arenti.com/products/bundle-go2t-oudoor-security-camera-128gb-sd-card',
+ "price": 85.99,
+ "verified": '2026-12-14',
+ "specs": [('Power', '5,200 mAh rechargeable battery and included solar panel'), ('Video', '2K, 3 MP'), ('Local storage', '128 GB card included. Camera supports microSD up to 256 GB'), ('Recording', 'Motion clips up to 30 seconds'), ('Operating temperature', '14°F to 122°F on Arenti’s U.S. bundle page')],
+ "warranty": '1-year limited warranty with a further 1-year extension described in Arenti’s policy, read 2026-12-14 (https://arenti.com/pages/warranty-policy).',
+ "returns": '30-day direct-store return window. Original packaging and accessories are required, and return shipping is deducted for returns unrelated to malfunction. Policy read 2026-12-14 (https://arenti.com/policies/refund-policy).',
+ "summary": 'A solar pan-and-tilt camera with a 128 GB card in the same box for subscription-free event playback.',
+ "fit": 'A spot without an outlet where one purchase needs to cover the camera, solar panel and local storage.',
+ "caveats": ['The kit falls under the page’s budget at the sale price.', 'The camera saves motion clips up to 30 seconds.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
