@@ -13399,6 +13399,23 @@ PRODUCTS = [
  "fit": 'Suited to day trips and light camping with phones, cameras, a USB-C laptop or small 120 V loads. For appliances that need more than 300 W continuously, the BLUETTI Elite 30 V2 delivers 600 W of continuous AC and retains a 140 W USB-C port.',
  "caveats": ['EcoFlow’s US launch page lists the standalone unit as a preorder shipping in mid-December 2026.', 'The standalone box includes the station, AC charging cable, quick-start and safety instructions, and warranty information. EcoFlow lists the USB-C to 12 V car outlet adapter as a launch gift.', 'The solar panel and XT60 to Type-C charging cable are sold separately. A compatible XT60 panel needs that cable, which EcoFlow separately lists at $19.90 for members with estimated mid-December dispatch. Solar charging and 126 W output through the car outlet adapter both use USB-C3.', 'The two smaller USB-C ports and USB-A share 25 W when at least two of those three ports are in use.', 'X-Boost adjusts output voltage and is unsuitable for voltage-sensitive equipment. EcoFlow recommends an AC refrigerator rated at 80 W or less because of compressor startup draw.', 'Keep the station dry. EcoFlow specifies 32–113°F for charging and 14–113°F for discharge.']},
 
+{"slug": 'fossibot-f1800-1024wh',
+ "brand": 'FOSSiBOT',
+ "program": 'impact:fossibot',
+ "category": 'power-station',
+ "name": 'FOSSiBOT F1800 Portable Power Station, 1,024 Wh LiFePO4, 1,800 W',
+ "model": 'F1800',
+ "url": 'https://us.fossibot.com/products/fossibot-f1800?variant=52274071929154',
+ "price": 409.0,
+ "list_price": 899.0,
+ "verified": '2026-12-14',
+ "specs": [('Battery', '1,024 Wh LiFePO4, rated for 4,000 cycles to at least 80% capacity'), ('Runtime at 100 W', 'About 8–9 hours, according to FOSSiBOT. Actual runtime depends on the load and conditions.'), ('Continuous AC output', '1,800 W total across three pure sine wave US household outlets, 110–120 V, 50/60 Hz'), ('Startup headroom', '3,600 W surge in the spec table. FOSSiBOT’s FAQ gives 2,700 W for up to 0.4 seconds.'), ('Unit-only price', '$409 at FOSSiBOT US, with a $899 compare-at price, on December 14, 2026'), ('Battery expansion', 'App-enabled support for external 12 V, 24 V or 48 V lead-acid or lithium batteries, up to 15 A'), ('Weight and size', '24.8 lb (11.25 kg), 371 × 206 × 258 mm'), ('UPS switchover', '10 ms or less, as rated by FOSSiBOT'), ('Wall charging', 'About 68 minutes from empty to full at 1,200 W'), ('Solar input', 'Up to 500 W through XT60, 12–60 V, 15 A max'), ('USB and DC outputs', 'Two USB-C ports rated at up to 140 W each when used alone, one 18 W USB-A port and a 12 V/10 A car outlet')],
+ "warranty": 'FOSSiBOT US lists a two-year limited warranty plus a three-year extension for the original purchaser buying direct. Coverage starts at purchase and requires proof of purchase (read 2026-12-14).',
+ "returns": 'FOSSiBOT US advertises 30 days for direct purchases. Its dedicated refund page counts from purchase, its warranty page from shipment and its Shopify policy from receipt. The dedicated refund page requires authorization and a complete, unused item in its original packaging. Buyers cover round-trip shipping for change-of-mind returns (read 2026-12-14).',
+ "summary": 'The FOSSiBOT F1800 is a 24.8 lb portable power station with a 1,024 Wh LiFePO4 battery and 1,800 W of continuous AC output. FOSSiBOT rates its backup transfer at 10 ms or less and lists about 68 minutes for a full wall recharge. Palenza and Stuff VS Things report that ReeWray Outdoors measured 960 Wh delivered through the AC outlets in a discharge test.',
+ "fit": 'It suits shoppers who can lift 24.8 lb and want short-outage backup for household gear or enough power for brief use of a kitchen appliance. The EcoFlow DELTA 3 better suits shoppers who want a matching add-on battery system that can grow to 5 kWh.',
+ "caveats": ['FOSSiBOT labels this version a pre-order, expects to restock on December 25, 2026, and says orders ship in the order received.', 'The box includes the station, AC, solar and car charging cables, an accessory bag and the manual. A solar panel, external battery and expansion cable are separate purchases.', 'Restarting the station disables battery expansion mode. The two USB-C ports share a 30 W limit when used together.', 'FOSSiBOT’s FAQ caps combined wall and solar charging at 1,200 W, while the spec table lists 1,700 W.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
