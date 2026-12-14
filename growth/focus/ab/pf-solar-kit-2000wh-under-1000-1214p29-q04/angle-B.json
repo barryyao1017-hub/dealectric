@@ -1,0 +1,306 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that, in a December Phoenix model, the ALLPOWERS R2500 V2 needs 3.54 peak-sun hours with its 400 W panel to replace one day of a documented GE refrigerator’s energy use, versus 7.08 hours with 200 W and 8.85 hours with 160 W.",
+ "standout": 2,
+ "standout_why": "Prepared States already names the R2500 V2 + 200 W as its 2 kWh pick and says the panel is small for the battery. It gives no refrigerator break-even calculation. Lowe’s gives an Anker refrigerator runtime claim and the 200 W bundle spec without a daily solar budget. Dealectric’s under-$1,000 guide uses a national November solar average for smaller kits, its 2,000 Wh kit guide compares price per rated Wh, and its solar-input guide uses the stations’ maximum input. SolarGen Advisor gives generic refrigerator and recharge estimates, Home Backup Watts models runtime using a common efficiency assumption, WattStation HQ compares bare stations, and powerstations.reviews sizes a day’s loads. The findings include the nine opened result URLs and their read date.",
+ "decides": "The 400 W SP037 is the R2500 V2 kit to pick for repeated refrigerator backup if its delivery timing works. At the public prices read, the $129.45 upgrade from SE200 buys about 708 Wh more modeled AC energy per December day in Phoenix. The two kits use the same battery and inverter, so the upgrade buys solar recovery rather than more first-night runtime. The 400 W result depends on panel placement. The Phoenix horizontal-panel case falls short of the same refrigerator’s daily draw. The SolarPlay Q2402M remains a price-and-capacity contender at a displayed $951.72 with shipping, and CTOLITY lists a $889.99 AP2000 kit. The available measurements and CTOLITY’s published voltage figures leave the overall ranking conditional.",
+ "candidates": [
+  "ALLPOWERS R2500 V2 + SP037 400 W",
+  "ALLPOWERS R2500 V2 + SE200 200 W",
+  "ALLPOWERS R2500 V2 + SE160 160 W",
+  "ALLPOWERS R2500 V2 + SE100 100 W",
+  "ALLPOWERS R2500 V2 + 2 × SE100 100 W",
+  "SolarPlay Q2402M + 400 W",
+  "SolarPlay Q2501 + 2 × 200 W",
+  "SolarPlay Q2501 + 200 W",
+  "Anker SOLIX S2000 + PS200 Bifacial 200 W",
+  "CTOLITY AP2000 + 400 W",
+  "CTOLITY XP2000 + SP400 400 W"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Refrigerator load",
+   "value": "984 Wh/day",
+   "source": "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2344549/export/pdf/download",
+   "source_title": "ENERGY STAR certified refrigerator listing for GE GTE18GTN",
+   "read": "2026-12-14",
+   "note": "359,000 Wh/year ÷ 365 = 983.56 Wh/day. For the runtime estimates, a one-third duty-cycle scenario implies 123 W while running, or 41.0 W averaged across the day. One-third is a DOE planning rule, not a measured duty cycle for this GE. DOE guide read 2026-12-14 at https://bpi.org/__cms/docs/Estimating-Appliance-and-Home-Electronic-Energy-Use-_-Department-of-Energy.pdf#page=7."
+  },
+  {
+   "product": "general",
+   "label": "Five-minute microwave reheat",
+   "value": "74 Wh/reheat",
+   "source": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNSN65_SN66_SN67_F0003CA10AP_ENG.pdf#page=27",
+   "source_title": "Panasonic NN-SN65, NN-SN66 and NN-SN67 operating manual",
+   "read": "2026-12-14",
+   "note": "1,480 W input × 5/60 hour = 123.33 Wh/reheat. The 1,200 W figure in the manual is cooking output."
+  },
+  {
+   "product": "general",
+   "label": "December solar resource and model",
+   "value": "5.10 peak-sun hours/day at south-facing latitude tilt, 3.06 peak-sun hours/day horizontal",
+   "source": "https://liventolife.com/solar/arizona/phoenix/",
+   "source_title": "Peak sun hours in Phoenix, Arizona",
+   "read": "2026-12-14",
+   "note": "The page uses NSRDB typical-year data. Refill assumes an unloaded battery and an average net charging rate of 75% of included panel nameplate as a planning assumption. The R2500 daily AC calculation then applies 1,778 ÷ 1,920 as a discharge proxy from Best Batteries. That test used a steady 300 W load. Cycling and long idle periods can change the result. The SP037 manual reports 260–320 W in normal conditions, read 2026-12-14 at https://manualsfile.com/product/k5p98o6rvuk.html."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Rated station energy per pound",
+   "value": "35.5 Wh/lb",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-se160-160w-solar-panel-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + SE160 Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "1,920 Wh ÷ (24.5 kg × 2.20462) = 35.5 Wh/lb, station only. The V2 manual and Best Batteries also give 24.5 kg. The SP037 and SE200 store tables give 63.93 lb, which implies 30.0 Wh/lb. The storefront weight discrepancy matters if carrying the station is a deciding factor."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Independent AC discharge",
+   "value": "1,778 Wh at 300 W and 1,873 Wh near 1,900 W",
+   "source": "https://en.best-batteries.com/reviews/allpowers-r2500-v2/",
+   "source_title": "Allpowers R2500 V2 Review: Efficiency and Limits",
+   "read": "2026-12-14",
+   "note": "Christophe Delpuech reports these for the 1,920 Wh V2. The review leaves test voltage unspecified. All five ALLPOWERS panel configurations share this station. Dealectric does not test units."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Modeled refrigerator runtime",
+   "value": "43.4 hours",
+   "source": "https://en.best-batteries.com/reviews/allpowers-r2500-v2/",
+   "source_title": "Allpowers R2500 V2 Review: Efficiency and Limits",
+   "read": "2026-12-14",
+   "note": "1,778 Wh ÷ (359,000 Wh ÷ 365 ÷ 24) = 43.4 hours at the GE refrigerator’s label-average draw, modeled at one-third duty. This transfers a steady-load discharge result to a cycling appliance."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Modeled five-minute reheats per charge",
+   "value": "15 reheats",
+   "source": "https://en.best-batteries.com/reviews/allpowers-r2500-v2/",
+   "source_title": "Allpowers R2500 V2 Review: Efficiency and Limits",
+   "read": "2026-12-14",
+   "note": "Floor of 1,873 Wh ÷ (1,480 W × 5/60 hour) = 15. Assumes the microwave starts and the inverter is off between reheats. The discharge test was near 1,900 W."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP037 400 W",
+   "label": "US sale price and kit contents",
+   "value": "$968.00",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit?variant=67800818614425",
+   "source_title": "ALLPOWERS R2500 V2 + SP037 400W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "Variant 67800818614425 had Add to Cart and an available Shopify flag. Includes one SP037, AC charging cable and solar PV connection cable. The standalone SP037 showed estimated dispatch from 2026-12-29 at https://iallpowers.com/products/allpowers-400w-portable-solar-panel, read 2026-12-14. The exact kit dispatch date was not stated. The $1,799 compare-at price is above the cap."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP037 400 W",
+   "label": "Modeled panel-only refill and price per usable AC energy",
+   "value": "6.4 peak-sun hours and $0.544/usable Wh",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit?variant=67800818614425",
+   "source_title": "ALLPOWERS R2500 V2 + SP037 400W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "1,920 Wh ÷ (400 W × 0.75) = 6.4 h, or 1.25 modeled Phoenix December days at latitude tilt. $968 ÷ 1,778 Wh = $0.544/usable Wh at the Best Batteries 300 W reference load. SP037 manual values are 37.4 Vmp, 45.3 Voc and 10.69 A at maximum power. The US kit page gives 12–150 V, 20 A and 1,000 W on XT60."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SE200 200 W",
+   "label": "US sale price, refill and price per usable AC energy",
+   "value": "$838.55, 12.8 peak-sun hours and $0.472/usable Wh",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-200w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 200W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "Variant 48908282298521, one SE200 with AC and solar cables, showed Add to Cart and an available Shopify flag. 1,920 Wh ÷ (200 W × 0.75) = 12.8 h. $838.55 ÷ 1,778 Wh = $0.472/usable Wh. The maker’s SE200 page gives 41.6 Vmp, 48.96 Voc and 4.8 A at maximum power, read 2026-12-14 at https://iallpowers.com/products/allpowers-solax-se200-solar-panel?variant=45917741449369."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SE160 160 W",
+   "label": "US price, refill and price per usable AC energy",
+   "value": "$799.00, 16.0 peak-sun hours and $0.449/usable Wh",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh?variant=49035472273561",
+   "source_title": "ALLPOWERS R2500 V2 with SE160 selected",
+   "read": "2026-12-14",
+   "note": "Variant 49035472273561 was available in Shopify. The dedicated bundle page also shows variant 48262935150745 at $799. 1,920 Wh ÷ (160 W × 0.75) = 16.0 h. $799 ÷ 1,778 Wh = $0.449/usable Wh. The dedicated listing specifies XT60 and the included SE160."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SE100 100 W",
+   "label": "US sale price, refill and price per usable AC energy",
+   "value": "$743.55, 25.6 peak-sun hours and $0.418/usable Wh",
+   "source": "https://iallpowers.com/products/allpower-r2500-plus-100w-solar-panel-2500w-solar-generator-kit-%E5%89%AF%E6%9C%AC",
+   "source_title": "ALLPOWERS R2500 V2 + 100W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "The store data identifies variant 48908029821081 as R2500 V2 + one SE100 and marks it available. 1,920 Wh ÷ (100 W × 0.75) = 25.6 h. $743.55 ÷ 1,778 Wh = $0.418/usable Wh."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + 2 × SE100 100 W",
+   "label": "US sale price, refill and price per usable AC energy",
+   "value": "$828.10, 12.8 peak-sun hours and $0.466/usable Wh",
+   "source": "https://iallpowers.com/products/allpower-r2500-plus-100w-solar-panel-2500w-solar-generator-kit-%E5%89%AF%E6%9C%AC",
+   "source_title": "ALLPOWERS R2500 V2 + 100W Solar Generator Kit",
+   "read": "2026-12-14",
+   "note": "The store data identifies variant 48908029853849 as R2500 V2 + two SE100s and marks it available. 1,920 Wh ÷ (2 × 100 W × 0.75) = 12.8 h if both panels feed the station at the modeled rate. $828.10 ÷ 1,778 Wh = $0.466/usable Wh."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "December Phoenix refrigerator break-even",
+   "value": "3.54, 7.08 and 8.85 peak-sun hours/day for 400 W, 200 W and 160 W",
+   "source": "https://liventolife.com/solar/arizona/phoenix/",
+   "source_title": "Peak sun hours in Phoenix, Arizona",
+   "read": "2026-12-14",
+   "note": "983.56 Wh/day ÷ ([400, 200, 160] W × 0.75 × 1,778/1,920) = [3.54, 7.08, 8.85] h/day. At 5.10 h/day, modeled AC replacement is [1,417, 708, 567] Wh/day. With the 400 W panel horizontal, 400 × 0.75 × 3.06 × 1,778/1,920 = 850 Wh/day. The GE energy label, Best Batteries test and maker kit sources appear above."
+  },
+  {
+   "product": "SolarPlay Q2402M + 400 W",
+   "label": "Delivered price of the saved Walmart offer before tax",
+   "value": "$993.99",
+   "source": "https://www.walmart.com/ip/16965400651",
+   "source_title": "SolarPlay Q2402M with 400W solar panel at Walmart",
+   "read": "2026-12-14",
+   "note": "$858.99 advertised sale + $135.00 displayed shipping = $993.99. The SOLARPLAY offer showed Dec 28–Jan 5 delivery. That leaves $6.01 before tax."
+  },
+  {
+   "product": "SolarPlay Q2402M + 400 W",
+   "label": "Alternate delivered offer and modeled refill",
+   "value": "$951.72 before tax and 7.68 peak-sun hours",
+   "source": "https://www.walmart.com/ip/16164064791",
+   "source_title": "SolarPlay Q2402M 2304Wh with 400W solar panel at Walmart",
+   "read": "2026-12-14",
+   "note": "$811.72 sale + $140.00 displayed shipping = $951.72. The listing identifies one 400 W panel and charging cables, and shows Dec 29–Jan 6 delivery. 2,304 Wh ÷ (400 W × 0.75) = 7.68 h, conditional on the panel delivering the modeled charging rate. The retailer page was cached, so the displayed offer and window need a live recheck before publication."
+  },
+  {
+   "product": "SolarPlay Q2402M",
+   "label": "Rated station energy per pound and appliance ceilings",
+   "value": "48.2 Wh/lb, at most 56.2 refrigerator hours and at most 18 reheats from rated energy",
+   "source": "https://solarplay.net/collections/solarplay-portable-power-station/products/solarplay-q2501-portable-power-station-2400w-2160wh",
+   "source_title": "SolarPlay maker comparison table for Q2501 and Q2402M",
+   "read": "2026-12-14",
+   "note": "2,304 Wh ÷ (21.7 kg × 2.20462) = 48.2 Wh/lb. 2,304 Wh ÷ 40.98 W = 56.2 h. Floor of 2,304 Wh ÷ 123.33 Wh = 18. The last two are lossless ceilings, so usable-energy runtime and price per usable Wh are omitted."
+  },
+  {
+   "product": "SolarPlay Q2501 + 2 × 200 W",
+   "label": "Delivered price, refill and price per usable AC energy",
+   "value": "$1,063.99 before tax, 7.2 peak-sun hours and $0.629/usable Wh",
+   "source": "https://www.walmart.com/ip/16094868627",
+   "source_title": "SolarPlay Q2501 with two 200W panels at Walmart",
+   "read": "2026-12-14",
+   "note": "$913.99 sale + $150.00 shipping = $1,063.99. The SOLARPLAY listing includes two 200 W panels and an MC4-to-XT90 cable, says the panels and station ship separately, and shows Dec 30–Jan 7 delivery. 2,160 Wh ÷ (400 W × 0.75) = 7.2 h if both panels deliver the modeled rate. $1,063.99 ÷ 1,692 Wh = $0.629/usable Wh using Wattmoves’ 230 V test as a reference. The displayed offer fails the delivered budget before tax."
+  },
+  {
+   "product": "SolarPlay Q2501 + 200 W",
+   "label": "Delivered price, refill and price per usable AC energy",
+   "value": "$798.93 before tax, 14.4 peak-sun hours and $0.472/usable Wh",
+   "source": "https://www.walmart.com/ip/16069673659",
+   "source_title": "SolarPlay Q2501 with one 200W solar panel at Walmart",
+   "read": "2026-12-14",
+   "note": "$648.93 sale + $150.00 shipping = $798.93. The SOLARPLAY offer showed Dec 30–Jan 9 delivery. 2,160 Wh ÷ (200 W × 0.75) = 14.4 h. $798.93 ÷ 1,692 Wh = $0.472/usable Wh using Wattmoves’ 230 V test as a reference."
+  },
+  {
+   "product": "SolarPlay Q2501",
+   "label": "Rated station energy per pound",
+   "value": "45.6 Wh/lb",
+   "source": "https://solarplay.net/collections/solarplay-portable-power-station/products/solarplay-q2501-portable-power-station-2400w-2160wh",
+   "source_title": "SolarPlay Q2501 maker specifications",
+   "read": "2026-12-14",
+   "note": "2,160 Wh ÷ (21.5 kg × 2.20462) = 45.6 Wh/lb, station only."
+  },
+  {
+   "product": "SolarPlay Q2501",
+   "label": "Independent AC energy and modeled appliance use",
+   "value": "1,692–1,936 Wh at 230 V, 41.3 refrigerator hours and 15 reheats",
+   "source": "https://wattmoves.de/solarplay-q2501-kompakte-leistungsfaehige-powerstation-mit-2160-wh-im-test/223426/",
+   "source_title": "Wattmoves hands-on test of the SolarPlay Q2501",
+   "read": "2026-12-14",
+   "note": "Simon at Wattmoves reports 1,692 Wh at 150 W and 1,936 Wh at 600 W. Refrigerator model: 1,692 Wh ÷ 40.98 W = 41.3 h at the stated duty cycle. Microwave projection: floor of 1,936 Wh ÷ 123.33 Wh = 15, extrapolated from the 600 W test."
+  },
+  {
+   "product": "Anker SOLIX S2000 + PS200 Bifacial 200 W",
+   "label": "US kit price, refill and price per usable AC energy",
+   "value": "$999.99, 13.4 peak-sun hours and $0.562/usable Wh",
+   "source": "https://www.lowes.com/pd/Anker-SOLIX-S2000-2-010Wh-Solar-Generator-w-200W-Bifacial-Solar-Panel-1500-Watts-Portable-Power-Station-1-Solar-Panel-Included/5021303047",
+   "source_title": "Lowe’s Anker SOLIX S2000 with 200W bifacial panel",
+   "read": "2026-12-14",
+   "note": "Lowe’s item 5021303047, model SOLIX-S2 & AS320, was out of stock. The public $999.99 sale ends Dec 25. The listing includes the PS200 and PV-to-XT60i cable. 2,010 Wh ÷ (200 W × 0.75) = 13.4 h with no rear-side gain credited. $999.99 ÷ 1,778 Wh = $0.562/usable Wh using Charge-Test’s 230 V result as a reference."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Rated station energy per pound",
+   "value": "56.3 Wh/lb",
+   "source": "https://www.ankersolix.com/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 US product page",
+   "read": "2026-12-14",
+   "note": "2,010 Wh ÷ 35.7 lb = 56.3 Wh/lb, station only."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Independent AC energy and modeled appliance use",
+   "value": "1,778 Wh at 100 W, 43.4 refrigerator hours and 14 reheats",
+   "source": "https://charge-test.com/anker-solix-s2000-review-efficient-backup-power-for-a-nas-and-home-network/",
+   "source_title": "Charge-Test hands-on review of the Anker SOLIX S2000",
+   "read": "2026-12-14",
+   "note": "Michael Barton tested a European 230 V unit. 1,778 Wh ÷ 40.98 W = 43.4 modeled GE refrigerator hours. Floor of 1,840 Wh at 1,300 W ÷ 123.33 Wh = 14 estimated reheats, conditional on startup and with the microwave alone. The US station’s continuous rating is 1,500 W. Popular Mechanics separately observed just over 24 hours on its own refrigerator, read 2026-12-14 at https://www.popularmechanics.com/home/tools/a73533691/anker-solix-s2000-portable-power-station-review/."
+  },
+  {
+   "product": "CTOLITY AP2000 + 400 W",
+   "label": "US kit price, rated energy per pound and conditional refill",
+   "value": "$889.99, 40.4 Wh/lb and 6.83 peak-sun hours",
+   "source": "https://ctolitypower.com/products/ctolity-ap2000?variant=43724430245974",
+   "source_title": "CTOLITY AP2000 with 400W solar panel selected",
+   "read": "2026-12-14",
+   "note": "Variant 43724430245974 was available in Shopify and the maker displayed 3–6 business days delivery. 2,048 Wh ÷ 50.7 lb = 40.4 Wh/lb. 2,048 Wh ÷ (400 W × 0.75) = 6.83 h if the listed panel works within the station’s input limits. The maker states 12–48 V solar input, while its SP400 specifies 41 Vmp and 48.4 Voc. The 0.4 V difference at the rated condition matters if 48 V is the absolute open-circuit limit. The SP400 page and AP2000+SP400 documentation were read 2026-12-14 at https://ctolitypower.com/products/ctolity-sp400-400w-foldable-solar-panel and https://manuals.plus/asin/B0DZXP6R42."
+  },
+  {
+   "product": "CTOLITY XP2000 + SP400 400 W",
+   "label": "US kit price, rated energy per pound and conditional refill",
+   "value": "$941.25 before any tax, 40.4 Wh/lb and 6.83 peak-sun hours",
+   "source": "https://www.walmart.com/ip/21132006734",
+   "source_title": "CTOLITY XP2000 with 400W solar panel at Walmart",
+   "read": "2026-12-14",
+   "note": "The opened offer showed Add to Cart and free shipping. 2,048 Wh ÷ (23 kg × 2.20462) = 40.4 Wh/lb. 2,048 Wh ÷ (400 W × 0.75) = 6.83 h if the array delivers the modeled rate. The XP2000 manual gives 800 W max solar input and the 23 kg station weight, read 2026-12-14 at https://manuals.plus/ae/1005012474602094."
+  },
+  {
+   "product": "CTOLITY AP2000 and XP2000",
+   "label": "Lossless appliance-use ceilings",
+   "value": "At most 50.0 refrigerator hours and at most 16 reheats from rated energy",
+   "source": "https://ctolitypower.com/products/ctolity-ap2000?variant=43724430245974",
+   "source_title": "CTOLITY AP2000 rated capacity",
+   "read": "2026-12-14",
+   "note": "Both stations list 2,048 Wh. 2,048 Wh ÷ 40.98 W = 50.0 h. Floor of 2,048 Wh ÷ 123.33 Wh = 16. These are nameplate ceilings. Usable-energy runtime and $/usable Wh are omitted."
+  },
+  {
+   "product": "general",
+   "label": "Budget and stock checks",
+   "value": "$868 FOSSiBOT and $828/$918 PECRON variants unavailable",
+   "source": "https://us.fossibot.com/products/fossibot-f2400-solar-generator?variant=46195213238594",
+   "source_title": "FOSSiBOT F2400 solar generator kits",
+   "read": "2026-12-14",
+   "note": "US Shopify marked the F2400 + 200 W at $868 unavailable. PECRON marked the E2400LFP + 200 W at $828 and + 300 W at $918 unavailable, read 2026-12-14 at https://www.pecron.com/products/pecron-e2400lfp-solar-generator-kit. The Dabbsson 2000L + 210 W was orderable at $1,149, read 2026-12-14 at https://www.dabbsson.com/products/dabbsson-2000l-portable-solar-generator."
+  },
+  {
+   "product": "general",
+   "label": "Cited result comparison",
+   "value": "2 cited results reviewed",
+   "source": "https://www.preparedstates.com/kit/solar-generators",
+   "source_title": "Prepared States home-backup solar-generator guide",
+   "read": "2026-12-14",
+   "note": "Prepared States covers the 200 W R2500 V2 kit. Lowe’s covers its own Anker bundle and gives a maker refrigerator runtime claim. Lowe’s result read 2026-12-14 at https://www.lowes.com/pd/Anker-SOLIX-S2000-2-010Wh-Solar-Generator-w-200W-Bifacial-Solar-Panel-1500-Watts-Portable-Power-Station-1-Solar-Panel-Included/5021303047."
+  },
+  {
+   "product": "general",
+   "label": "Other saved search result comparison",
+   "value": "7 other results reviewed",
+   "source": "https://dealectric.com/best-solar-generator-kit-under-1000-for-home-backup",
+   "source_title": "Dealectric’s under-$1,000 home-backup comparison",
+   "read": "2026-12-14",
+   "note": "Also opened 2026-12-14: https://dealectric.com/best-2000wh-solar-generator-kit-with-panels, https://dealectric.com/max-solar-input-2000wh-power-station, https://www.solargenadvisor.com/best-solar-generator-2000wh/, https://homebackupwatts.com/2000wh-power-station-comparison/, https://wattstationhq.com/comparisons/best-power-station-under-1000 and https://powerstations.reviews/for/home-backup."
+  }
+ ],
+ "unsourced": [
+  "Independent 120 V AC discharge in Wh at a stated load for the Q2402M and both CTOLITY stations. Checked their maker pages, manuals and named coverage from Grün Strom, Mystères et Sciences and SolarGen Advisor. Wattmoves and Charge-Test provide 230 V data for the Q2501 and S2000 respectively. Best Batteries gives load and delivered energy for the R2500 V2 but leaves test voltage unspecified.",
+  "The GE GTE18GTN compressor startup draw for the exact fridge used in the model. Checked GE’s appliance listing, the ENERGY STAR record and available manual references. The daily-energy model therefore does not establish motor-start compatibility.",
+  "Exact kit dispatch dates by component for the ALLPOWERS variants. Checked their US variant pages and Shopify availability. The standalone SP037 has a dated dispatch notice. The exact kit, SE200, SE160 and SE100 listings did not yield component-specific delivery dates.",
+  "The exact operating and cold-weather open-circuit limits for the bundled SE160 and SolarPlay panels, and an explicit cold-weather clearance for CTOLITY’s SP400 paired with either station. Checked the maker listings and available manuals. CTOLITY’s 48 V AP2000 spec does not identify whether the ceiling is for operation or open circuit. The solar-refill figures for those kits are conditional.",
+  "A fresh exact Amazon US price for the single-400 W SolarPlay Q2402M kit or CTOLITY AP2000 bundle. The checked SolarPlay ASIN was the two-200 W configuration with no readable price. The exact CTOLITY AP2000 + SP400 ASIN was blocked. Walmart prices and delivery windows came from the opened retailer pages, some of which were cached, and were not verified in checkout."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
