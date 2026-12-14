@@ -1,0 +1,174 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the US Schneider Charge SmartAmp can be set to stop charging at 0 A if its wired current sensors stop supplying valid readings.",
+ "standout": 3,
+ "standout_why": "The saved answer names Schneider SmartAmp without explaining its sensor-loss behavior. Eastside Electrical discusses fallback generally, and Emporia’s settings guide specifies a 6 A minimum per charger. The Tesla and Wallbox pages cover their own meter pairings. The Charge Curve, Plug & Range and Plug & Pylon omit Schneider’s selectable 0 A fallback. Compared on 2026-12-14: https://eastsideelectricalwa.com/blog/load-management-devices-and-smart-panels · https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration · https://www.tesla.com/support/charging/wall-connector/power-management · https://shop.wallbox.com/pages/faqs · https://thechargecurve.com/home-ev-chargers/best-load-balancing · https://plugandrange.com/home-chargers/best-load-management · https://plugandpylon.com/installation/best-ev-charger-with-load-management.",
+ "decides": "If the electrician determines the panel cannot reserve even 6 A for charging when live readings are unavailable, the published Emporia PowerSmart minimum rules it out for that installation. The Schneider Charge in the vehicle’s native connector is the stronger candidate when the panel and sensor run fit its limits and the electrician can get the installation approved. If the electrician can reserve 6 A or more, Emporia remains eligible. Autel LoadAware is a candidate for buyers who want included wired sensing that keeps adjusting through a Wi-Fi outage, provided the installer verifies the service and sensor fit.",
+ "candidates": [
+  "Schneider Electric Schneider Charge 48 A SmartAmp J1772 and NACS",
+  "Autel Energy AC Single LoadAware 50 A Dual CT J1772 and NACS",
+  "Emporia Pro 48 A with PowerSmart",
+  "Tesla Universal Wall Connector with Tesla Remote Meter",
+  "Wallbox Pulsar Plus 48 A with Wallbox Power Meter"
+ ],
+ "findings": [
+  {
+   "product": "Schneider Electric Schneider Charge 48 A SmartAmp J1772 and NACS",
+   "label": "Selectable fallback on loss of current-sensor readings",
+   "value": "0 A stop-charging option on EVRBA48ANAMJ1772 and EVRBA48ANAMJ3400",
+   "source": "https://manuals.plus/m/490f379b6bc16a4b99377c12882f68a66d9668405bfa48b249725624d23918eb",
+   "source_title": "Schneider Charge Installation and Operation Guide, TME42385A",
+   "read": "2026-12-14",
+   "note": "Schneider’s guide, page 68, says the installer selects the fallback current in eSetup. SmartAmp applies that setting when current-transformer data is missing or invalid. Selecting 0 A stops charging."
+  },
+  {
+   "product": "Schneider Electric Schneider Charge 48 A SmartAmp J1772 and NACS",
+   "label": "Required sensors, panel limit and cable reach",
+   "value": "Two included JPT45792A current transformers only. 200 A maximum service-panel rating. 13 ft supplied leads, extendable to 150 ft total.",
+   "source": "https://manuals.plus/m/490f379b6bc16a4b99377c12882f68a66d9668405bfa48b249725624d23918eb",
+   "source_title": "Schneider Charge Installation and Operation Guide, TME42385A",
+   "read": "2026-12-14",
+   "note": "Pages 51–56 specify eSetup commissioning and the approved extension wire. Schneider directs installers to put the sensors in the main service panel when the goal is to protect the main breaker."
+  },
+  {
+   "product": "Schneider Electric Schneider Charge 48 A SmartAmp J1772 and NACS",
+   "label": "Whole-home management during a Wi-Fi outage",
+   "value": "SmartAmp continues adjusting charging current with the included wired sensors when home Wi-Fi is unavailable",
+   "source": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-unveils-schneider-charge-a-smart-simple-residential-ev-charger-built-for-today%E2%80%99s-home-energy-needs-6a8327c79bd33c03b2093f8b/",
+   "source_title": "Schneider Electric unveils Schneider Charge",
+   "read": "2026-12-14",
+   "note": "Schneider describes this behavior for both hardwired 48 A connector variants. This is a different failure condition from losing the sensor readings."
+  },
+  {
+   "product": "Schneider Electric Schneider Charge 48 A SmartAmp NACS",
+   "label": "US NACS model and price",
+   "value": "EVRBA48ANAMJ3400, SAE J3400, 48 A hardwired. $695.00 US MSRP and $696.20 at The Home Depot.",
+   "source": "https://www.se.com/us/en/home/product/home/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/",
+   "source_title": "Schneider Charge 48 A hardwired NACS with load management",
+   "read": "2026-12-14",
+   "note": "Schneider identifies the load management as UL 3141 certified and subjects its use for load calculations to local acceptance. The exact Home Depot listing was opened on 2026-12-14. https://www.homedepot.com/p/344158050"
+  },
+  {
+   "product": "Autel Energy AC Single LoadAware 50 A Dual CT J1772",
+   "label": "Included wired sensing and charging circuit",
+   "value": "SAE J1772, 50 A on a 70 A breaker or 48 A on a 60 A breaker. Two directly wired current transformers, 16.4 ft leads supplied, 98 ft total with compatible extension.",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct?variant=68269914587456",
+   "source_title": "AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "Autel says the wired sensors sustain dynamic operation without Wi-Fi after setup. The specifications list two 100 A sensors, while the URL contains “200a.” The URL does not establish a service-panel rating. Shopify showed the exact variant available. Dealectric record autel-ac-single-loadaware-50a-dual-ct-j1772."
+  },
+  {
+   "product": "Autel Energy AC Single LoadAware 50 A Dual CT NACS",
+   "label": "Included wired sensing and native NACS",
+   "value": "Native NACS, 50 A on a 70 A breaker or 48 A on a 60 A breaker. Two directly wired current transformers, 16.4 ft leads supplied, 98 ft total with compatible extension.",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "Autel documents operation without Wi-Fi after setup and lists the extension as a separate purchase. The specifications again list two 100 A sensors. Shopify showed variant 68269839548736 available. Dealectric record autel-ac-single-loadaware-50a-dual-ct-nacs."
+  },
+  {
+   "product": "Emporia Pro 48 A with PowerSmart",
+   "label": "Monitor pairing and retrofit exclusion",
+   "value": "Included Emporia Vue 3 EMV3A, two 200 A current transformers and PowerSmart software",
+   "source": "https://help.emporiaenergy.com/en/articles/14832214-powersmart",
+   "source_title": "PowerSmart",
+   "read": "2026-12-14",
+   "note": "Emporia limits PowerSmart to its own chargers. The Pro includes the kit. The Classic requires the paid upgrade, and all devices in a setup must be assigned to the same Home or all left unassigned."
+  },
+  {
+   "product": "Emporia Pro 48 A with PowerSmart",
+   "label": "Minimum fallback when live monitoring is unavailable",
+   "value": "6 A minimum for one charger and 6 A per charger for a shared PowerSmart setup",
+   "source": "https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration",
+   "source_title": "PowerSmart Settings and Configuration",
+   "read": "2026-12-14",
+   "note": "The installer sets the Minimum Guaranteed Charge Rate based on the capacity the panel can spare at maximum household use. The charger uses that rate if PowerSmart loses live monitoring."
+  },
+  {
+   "product": "Emporia Pro 48 A with PowerSmart",
+   "label": "US connector and installation options",
+   "value": "J1772 or NACS. Up to 48 A hardwired or 40 A on NEMA 14-50. $599.00 each for the checked hardwired variants.",
+   "source": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46812078899455",
+   "source_title": "Emporia Pro Level 2 EV Charger",
+   "read": "2026-12-14",
+   "note": "Shopify showed the white J1772 hardwired and black NACS hardwired variants available. The exact NACS variant was also opened on 2026-12-14. https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=47014921994495"
+  },
+  {
+   "product": "Tesla Universal Wall Connector with Tesla Remote Meter",
+   "label": "Approved meters and sensor interchange",
+   "value": "Tesla Remote Meter kit 2045796-00-x with two 200 A sensors, or Tesla-supplied Neurio kit 1938241-00-A",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-1DFDCC5C-E5D5-4CFB-AD80-CEE26E822604.html",
+   "source_title": "Universal Wall Connector Installation Manual, Required Equipment",
+   "read": "2026-12-14",
+   "note": "Tesla requires its own firmware on the Neurio kit and explicitly excludes Neurio current transformers from the Tesla Remote Meter. Both meters are separate from the charger."
+  },
+  {
+   "product": "Tesla Universal Wall Connector with Tesla Remote Meter",
+   "label": "US firmware and meter wiring",
+   "value": "Wall Connector firmware 25.42.1 or later. Wired RS-485 run up to 400 ft from meter to charger.",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-CF1E8E28-3D7E-46EB-8F2E-460BDD112C4B.html",
+   "source_title": "Universal Wall Connector Installation Manual, Commission the System",
+   "read": "2026-12-14",
+   "note": "Tesla documents an offline firmware update option. Its wiring chapter gives the 400 ft limit for the wired meter-to-charger connection and specifies 16 AWG shielded twisted pair for extending the harness. Opened 2026-12-14. https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-196E2A74-2F73-4B18-BDD9-935323B3D82C.html"
+  },
+  {
+   "product": "Tesla Universal Wall Connector with Tesla Remote Meter",
+   "label": "Supported topology and charger generations",
+   "value": "One Wall Connector on split-phase for the US Universal manual’s Dynamic Power Management setup. Gen 1, Gen 2 and Mobile Connector are excluded.",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-B31FDCE3-2A80-45FB-8A22-DB93790DADAB.html",
+   "source_title": "Universal Wall Connector Installation Manual, Dynamic Power Management Overview",
+   "read": "2026-12-14",
+   "note": "Tesla Support confirms the generation exclusions, single-charger limit and operation without internet. Group Power Management is a separate feature. Opened 2026-12-14. https://www.tesla.com/support/charging/wall-connector/power-management"
+  },
+  {
+   "product": "Tesla Universal Wall Connector with Tesla Remote Meter",
+   "label": "US equipment prices",
+   "value": "$720 charger plus $210 meter, totaling $930 before installation",
+   "source": "https://shop.tesla.com/product/universal-wall-connector",
+   "source_title": "Universal Wall Connector | Tesla Shop",
+   "read": "2026-12-14",
+   "note": "The charger has native NACS and an integrated J1772 adapter. Tesla Shop lists the meter separately at $210. Best Buy also displayed $720 and $210 on the exact listings. These are displayed equipment prices. Opened 2026-12-14. https://shop.tesla.com/product/tesla-remote-meter · https://www.bestbuy.com/product/tesla-universal-wall-connector-level-2-hardwired-electric-vehicle-ev-charger-up-to-48a-24-white/6557478 · https://www.bestbuy.com/product/tesla-remote-meter-enables-dynamic-power-management-in-wall-connecto-black/J3Q5RV9C9P"
+  },
+  {
+   "product": "Wallbox Pulsar Plus 48 A with Wallbox Power Meter",
+   "label": "North American meter pairing",
+   "value": "Separate Wallbox 250 A Power Meter with two clamps, model MTR-2P-250A-CLP-UL",
+   "source": "https://shop.wallbox.com/products/power-meter",
+   "source_title": "Power Meter | Wallbox Shop",
+   "read": "2026-12-14",
+   "note": "Wallbox’s US store identifies the meter and its Pulsar Plus compatibility. Wallbox’s activation guide specifies a Wallbox-sold meter and Cat5e for the charger-to-meter link. Abt identifies the exact US meter part number. Opened 2026-12-14. https://support.wallbox.com/na/knowledge-base/how-to-activate-power-boost/ · https://www.abt.com/Wallbox-Power-Meter-for-Pulsar-Plus-with-Energy-Management-MTR2P250ACLPUL/p/223957.html"
+  },
+  {
+   "product": "Wallbox Pulsar Plus 48 A with Wallbox Power Meter",
+   "label": "Connector, installation and US price for the saved answer’s variant",
+   "value": "PUP2-U-1-6-C-002 is the hardwired 48 A J1772 charger. Abt displayed $699 for the charger and $299 for the meter, totaling $998 before installation.",
+   "source": "https://www.abt.com/Wallbox-Pulsar-Plus-48A-25Ft-Electric-Vehicle-Smart-Charger-PUP2U16C002/p/228019.html",
+   "source_title": "Wallbox Pulsar Plus 48A 25 Ft Electric Vehicle Smart Charger | Abt",
+   "read": "2026-12-14",
+   "note": "Wallbox’s North American datasheet lists J1772 and NACS variants and specifies hardwire for the 48 A model. The maker store displayed $699.99 for the exact 48 A J1772 option, which Shopify marked unavailable, and $299.99 for the meter. Opened 2026-12-14. https://support.wallbox.com/wp-content/uploads/ht_kb/2025/10/Wallbox_Datasheet_PulsarPlus_NA_NACS_EN_b.pdf · https://shop.wallbox.com/products/pulsar-plus?variant=44196925571222 · https://shop.wallbox.com/products/power-meter · https://www.abt.com/Wallbox-Power-Meter-for-Pulsar-Plus-with-Energy-Management-MTR2P250ACLPUL/p/223957.html"
+  },
+  {
+   "product": "ChargePoint Home Flex",
+   "label": "Excluded from whole-home dynamic load-management picks",
+   "value": "Installer-set charging ceiling. No documented Home Flex pairing with ChargePoint Power Management.",
+   "source": "https://www.chargepoint.com/home-charging/home-flex/installation/flex",
+   "source_title": "ChargePoint Home Flex Installation FAQ",
+   "read": "2026-12-14",
+   "note": "ChargePoint’s Power Management FAQ names CT4000 and CPF50 with the appropriate cloud plan. Opened 2026-12-14. https://www.chargepoint.com/software-solutions/power-management/faq"
+  }
+ ],
+ "unsourced": [
+  "Autel’s maximum supported whole-home service rating, exact compliant third-party extension specification and fallback current after loss of CT data. I checked both exact US product pages, the linked installation manual and CT guide, and 9to5Toys’ LoadAware coverage. The manufacturer’s sensor specification, product URL and 9to5Toys’ description do not establish the same rating.",
+  "Whether a router-only outage and an internet-only outage trigger identical PowerSmart fallback behavior. Emporia’s US product page and both PowerSmart help articles document the fallback on loss of live monitoring, but do not specify those two cases separately.",
+  "Wallbox’s exact charging behavior after loss of meter communication. I checked the US charger and meter pages, Wallbox’s activation and troubleshooting guide, and the North American meter datasheet.",
+  "Schneider’s official TME42385B download could not be read. The 0 A value and sensor limits are sourced to the readable Schneider-authored TME42385A guide.",
+  "The ScienceDirect article and four Tesla PDF URLs in the saved search did not open in the web reader. I used Tesla’s accessible US HTML manuals for the reported Tesla specifications. The novelty comparison is limited to the saved answer and results whose text I could read."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

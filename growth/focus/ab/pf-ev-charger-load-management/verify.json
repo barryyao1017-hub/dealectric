@@ -1,0 +1,214 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "C",
+  "why_angle": "The cited Tesla, Emporia and Wallbox pages explain whole-home load adjustment or fallback, and none gives Schneider SmartAmp’s selectable 0 A response to missing sensor readings. Schneider’s guide documents the setting, which can decide the purchase when an electrician finds the panel cannot always spare the 6 A that Emporia requires for one charger. Compared 2026-12-15 using https://www.tesla.com/support/charging/wall-connector/power-management, https://help.emporiaenergy.com/en/articles/14832214-powersmart and https://shop.wallbox.com/pages/faqs.",
+  "slug": "home-ev-chargers-that-adjust-to-household-load",
+  "must": [
+   "Schneider Charge SmartAmp",
+   "0 A fallback"
+  ],
+  "products": [],
+  "page": {
+   "title": "Which home EV chargers adjust to household load so I can keep my electrical panel?",
+   "h1": "Which home EV chargers adjust to the rest of the house so I can keep my electrical panel?",
+   "desc": "Compare home EV chargers with dynamic load management, the sensors each requires, and what happens when live panel readings stop.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> A home EV charger with dynamic load management adjusts to the rest of the house so you may be able to keep your electrical panel. Pick Schneider Charge SmartAmp if your electrician needs a 0 A fallback when panel sensors stop reporting.</p>",
+   "columns": [
+    [
+     "panel",
+     "How it reads the panel and handles interruptions"
+    ],
+    [
+     "current",
+     "Maximum charging current"
+    ],
+    [
+     "connector",
+     "Vehicle AC connector"
+    ],
+    [
+     "installation",
+     "Installation compared"
+    ]
+   ],
+   "rows": [
+    {
+     "brand": "Schneider Electric",
+     "model": "Schneider Charge SmartAmp 48 A",
+     "url": "https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-j1772-with-load-management-EVRBA48ANAMJ1772/",
+     "cells": {
+      "panel": "SmartAmp with 2 included wired sensors. Installer can set 0 A if readings are missing or invalid.",
+      "current": "48 A on a 60 A breaker",
+      "connector": "J1772 or NACS, separate models",
+      "installation": "Hardwired",
+      "price": "$695.00 (Schneider Electric MSRP for either connector, 2026-12-15)"
+     }
+    },
+    {
+     "slug": "autel-ac-single-loadaware-50a-dual-ct-j1772",
+     "model": "Autel AC Single LoadAware 50 A Dual CT, J1772",
+     "cells": {
+      "panel": "LoadAware with 2 included wired sensors. Autel says live adjustment continues without Wi-Fi after setup.",
+      "current": "50 A on a 70 A breaker or 48 A on a 60 A breaker",
+      "connector": "J1772",
+      "installation": "Hardwired"
+     }
+    },
+    {
+     "slug": "autel-ac-single-loadaware-50a-dual-ct-nacs",
+     "model": "Autel AC Single LoadAware 50 A Dual CT, NACS",
+     "cells": {
+      "panel": "LoadAware with 2 included wired sensors. Autel says live adjustment continues without Wi-Fi after setup.",
+      "current": "50 A on a 70 A breaker or 48 A on a 60 A breaker",
+      "connector": "NACS",
+      "installation": "Hardwired"
+     }
+    },
+    {
+     "brand": "Emporia",
+     "model": "Pro 48 A PowerSmart, white J1772",
+     "url": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46812078899455",
+     "cells": {
+      "panel": "PowerSmart with included Vue 3 and 2 sensors. If live monitoring drops, it uses the configured rate, with a 6 A minimum for one charger.",
+      "current": "48 A on a 60 A breaker",
+      "connector": "J1772",
+      "installation": "Hardwired",
+      "price": "$599.00 (Emporia US, 2026-12-15)"
+     }
+    },
+    {
+     "brand": "Tesla",
+     "model": "Universal Wall Connector with Tesla Remote Meter",
+     "url": "https://shop.tesla.com/product/universal-wall-connector",
+     "cells": {
+      "panel": "Dynamic Power Management with a separately sold Tesla Remote Meter. Tesla says live adjustment works without internet.",
+      "current": "48 A",
+      "connector": "NACS with integrated J1772 adapter",
+      "installation": "Hardwired",
+      "price": "$930.00 (Best Buy, charger and meter sold separately, 2026-12-15)"
+     }
+    },
+    {
+     "brand": "Wallbox",
+     "model": "Pulsar Plus 48 A J1772 with Wallbox Power Meter",
+     "url": "https://shop.wallbox.com/products/pulsar-plus?variant=44196925571222",
+     "cells": {
+      "panel": "Dynamic Load Management with a separately sold Wallbox Power Meter wired to the charger.",
+      "current": "48 A",
+      "connector": "J1772",
+      "installation": "Hardwired",
+      "price": "$998.00 (Abt, charger and meter sold separately, 2026-12-15)"
+     }
+    }
+   ],
+   "after": "<p>Dynamic load management measures what the rest of the house is drawing, then slows EV charging as appliances come on and speeds it up as capacity returns. It’s useful when your electrician finds the existing panel has room to charge at some times and too little at others. Look for a maker’s installation guide that names the required whole-home meter or sensors and describes how their readings control charging.</p><h2>What the differences mean</h2><p>Start with your car’s AC inlet and onboard charging limit. Then have your electrician check the panel’s condition, the load calculation, and the outlet or dedicated hardwired circuit they can approve. At 240 V, the fallback settings and full charging rate work out to:</p><ul><li>Schneider set to stop on sensor loss: 240 V × 0 A = 0 W of EV charging.</li><li>Emporia at its minimum fallback for one charger: 240 V × 6 A = 1.44 kW of AC charging.</li><li>Schneider at full output with live readings and enough available capacity: 240 V × 48 A = 11.52 kW of AC charging.</li></ul><p>Best Buy lists the Tesla charger and meter separately at $720 + $210 = $930. Abt lists the Wallbox charger and meter separately at $699 + $299 = $998. These are US equipment prices before installation, read 2026-12-15.</p><table><thead><tr><th scope=\"col\">Your situation</th><th scope=\"col\">Charger that fits</th></tr></thead><tbody><tr><td>The panel can’t always spare 6 A for charging</td><td>Schneider Charge SmartAmp, if your electrician can get the installation approved with the 0 A fallback.</td></tr><tr><td>Garage Wi-Fi is unreliable and the electrician approves wired sensing</td><td>Autel LoadAware is the lower-cost hardwired pick here. Choose the version that matches your car’s inlet. Autel lists its sale through 4 a.m. ET on December 18, 2026.</td></tr><tr><td>You want to use a NEMA 14-50 outlet the electrician approves</td><td>Emporia Pro in the plug-in configuration, up to 40 A on a 50 A circuit, if the panel can spare the configured fallback current.</td></tr><tr><td>One charger needs to serve both NACS and J1772 cars</td><td>Tesla Universal Wall Connector with its built-in adapter and separate Remote Meter.</td></tr></tbody></table><h2>What happens when the charger loses its panel readings?</h2><p>Schneider’s wired SmartAmp sensors keep sending readings during a Wi-Fi outage. If the sensor readings themselves become missing or invalid, the charger switches to the fallback current the electrician set in eSetup. Set to 0 A, it stops charging. Emporia PowerSmart switches to its configured fallback when live monitoring is unavailable, and its settings accept a minimum of 6 A for one charger.</p><p>Ask your electrician what charging current the panel can spare at peak household demand and what fallback they can approve. Schneider lists SmartAmp as UL 3141 certified, subject to local acceptance, and its installation guide specifies a 200 A maximum service-panel rating and a 150 ft maximum sensor run. Qmerit, a Schneider-owned installer, reports that Tom Moloughney sustained 48 A in a heat test. The sensor-loss setting comes from Schneider’s guide. Dealectric does not test units.</p><h2>Not recommended</h2><p>ChargePoint Home Flex uses a fixed installer-set charging ceiling. If you need charging to slow automatically when the dryer and AC come on, choose a model with whole-home sensing from the table.</p>",
+   "sources": [
+    [
+     "Schneider TME42385A installation guide for both US variants, including the 0 A sensor-loss setting, breaker table, 200 A panel limit and sensor-run limits. Read 2026-12-15.",
+     "https://manuals.plus/m/490f379b6bc16a4b99377c12882f68a66d9668405bfa48b249725624d23918eb"
+    ],
+    [
+     "Schneider’s explanation of the installer-selected fallback when current-sensor data is missing or invalid. Read 2026-12-15.",
+     "https://blog.se.com/homes/2026/12/07/not-all-load-management-is-listed-the-same-way-ul-3141-and-ul-916-for-ev-charger-installations/"
+    ],
+    [
+     "Schneider EVRBA48ANAMJ1772 US MSRP, hardwired 48 A output and UL 3141 certification subject to local acceptance. Read 2026-12-15.",
+     "https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-j1772-with-load-management-EVRBA48ANAMJ1772/"
+    ],
+    [
+     "Schneider EVRBA48ANAMJ3400 US MSRP and native NACS configuration. Read 2026-12-15.",
+     "https://www.se.com/us/en/home/product/home/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/"
+    ],
+    [
+     "Qmerit’s account of Tom Moloughney’s 48 A heat test, SmartAmp’s wired operation and its comparison with ChargePoint Home Flex. Read 2026-12-15.",
+     "https://qmerit.com/blog/schneider-charge-ev-charger-review/"
+    ],
+    [
+     "Autel J1772 variant 68269914587456, wired sensors, Wi-Fi-independent load adjustment, breaker settings and US sale price. Read 2026-12-15.",
+     "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct?variant=68269914587456"
+    ],
+    [
+     "Autel NACS variant 68269839548736, wired sensors, Wi-Fi-independent load adjustment, breaker settings and US sale price. Read 2026-12-15.",
+     "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct?variant=68269839548736"
+    ],
+    [
+     "Autel US promotion and its December 18 end time. Read 2026-12-15.",
+     "https://store.autelenergy.com/pages/autelenergy-christmas-sales?view=christmas"
+    ],
+    [
+     "Emporia white J1772 hardwired variant price, included Vue 3 and sensors, and hardwired and plug-in current ratings. Read 2026-12-15.",
+     "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46812078899455"
+    ],
+    [
+     "Emporia PowerSmart’s behavior when live monitoring is unavailable and the 6 A minimum for one charger. Read 2026-12-15.",
+     "https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration"
+    ],
+    [
+     "Tesla Dynamic Power Management meter requirement and operation without internet. Read 2026-12-15.",
+     "https://www.tesla.com/support/charging/wall-connector/power-management"
+    ],
+    [
+     "Best Buy’s Tesla Universal Wall Connector listing, connector support and prices for the charger and separately sold Remote Meter. Read 2026-12-15.",
+     "https://www.bestbuy.com/product/tesla-universal-wall-connector-level-2-hardwired-electric-vehicle-ev-charger-up-to-48a-24-white/6557478"
+    ],
+    [
+     "Wallbox’s single-charger Dynamic Load Management guide and wired meter requirement. Read 2026-12-15.",
+     "https://support.wallbox.com/na/knowledge-base/how-to-activate-power-boost/"
+    ],
+    [
+     "Abt’s exact Wallbox 48 A hardwired J1772 model PUP2-U-1-6-C-002 and prices for it and the separate MTR-2P-250A-CLP-UL meter. Read 2026-12-15.",
+     "https://www.abt.com/Wallbox-Pulsar-Plus-48A-25Ft-Electric-Vehicle-Smart-Charger-PUP2U16C002/p/228019.html"
+    ],
+    [
+     "Emporia’s installation requirements for 48 A hardwired charging on a 60 A breaker and 40 A NEMA 14-50 charging on a 50 A breaker. Read 2026-12-15.",
+     "https://help.emporiaenergy.com/en/articles/13930366-ev-charger-installation"
+    ],
+    [
+     "ChargePoint’s installation FAQ explains the electrician-selected Home Flex amperage limit and manual charging-rate adjustment. Read 2026-12-15.",
+     "https://www.chargepoint.com/home-charging/home-flex/resource/installation-faq"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Exact fallback amperage and timing after sensor or meter signal loss for the Autel LoadAware, Tesla Universal Wall Connector and North American Wallbox Pulsar Plus were omitted after checking the US listings, installation documentation and named coverage. Read 2026-12-15. https://cdn.shopify.com/s/files/1/0770/0706/1312/files/MaxiCharger_Single_Charger_Installation_and_Operation_Manual_UL_V2.2_20260312.pdf?v=1787933685 https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/ApplicationNote/DynamicPowerManagement/smart-current-limits-app-note.pdf https://support.wallbox.com/na/knowledge-base/how-to-activate-power-boost/ https://anvilfield.com/field-guides/electrical/ev-charging-load-management-failure-tests/",
+   "Schneider’s US download page listed revision TME42385B on 2026-12-15, but its PDF could not be read. The table uses the accessible TME42385A guide and Schneider’s December 7 explanation for the 0 A setting. https://www.se.com/us/en/download/document/TME42385/",
+   "No Amazon price is quoted. Searches on 2026-12-15 did not establish a readable new US offer for an exact rival configuration with the required sensing hardware. https://www.amazon.com/s?k=Emporia+Pro+Vue+3+PowerSmart https://www.amazon.com/s?k=Tesla+Remote+Meter+2045796 https://www.amazon.com/s?k=Wallbox+MTR-2P-250A-CLP-UL https://www.amazon.com/s?k=Schneider+Charge+EVRBA48ANAMJ1772"
+  ]
+ },
+ "checked": 46,
+ "changed": [
+  {
+   "where": "page.rows[3].cells.panel",
+   "was": "installer-set rate",
+   "now": "configured rate",
+   "why": "Emporia says a licensed electrician determines the available amperage and the user enters the value in the app. The 6 A minimum and fallback behavior are supported. Read 2026-12-15. https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration"
+  },
+  {
+   "where": "page.sources[14]",
+   "was": "Emporia breaker ratings supported only indirectly by the listed product page.",
+   "now": "Added Emporia’s installation documentation.",
+   "why": "The maker explicitly pairs 48 A with a 60 A breaker and 40 A with a 50 A breaker. Read 2026-12-15. https://help.emporiaenergy.com/en/articles/13930366-ev-charger-installation"
+  },
+  {
+   "where": "page.sources[15]",
+   "was": "Qmerit comparison alone for ChargePoint Home Flex.",
+   "now": "Added ChargePoint’s installation FAQ.",
+   "why": "ChargePoint explicitly describes its electrician-selected amperage limit and manual adjustment. Read 2026-12-15. https://www.chargepoint.com/home-charging/home-flex/resource/installation-faq"
+  },
+  {
+   "where": "unsourced[1]",
+   "was": "TME42385B PDF could not be read.",
+   "now": "Retained the existing disclosure and TME42385A evidence.",
+   "why": "not re-read: Schneider’s direct PDF download remained inaccessible. The revision listing, earlier guide and manufacturer explanation were readable on 2026-12-15. https://www.se.com/us/en/download/document/TME42385/ https://manuals.plus/m/490f379b6bc16a4b99377c12882f68a66d9668405bfa48b249725624d23918eb https://blog.se.com/homes/2026/12/07/not-all-load-management-is-listed-the-same-way-ul-3141-and-ul-916-for-ev-charger-installations/"
+  }
+ ],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "B",
+  "why_angle": "The cited Tesla, Wallbox and Emporia pages explain meter wiring or fallback behavior individually. This page applies the same eight-hour household-load profile to Autel’s wired load balancing and Emporia’s electrician-approved 6 A fallback, showing a modeled 57.60 kWh AC difference by morning.",
+  "slug": "ev-chargers-50-kwh-overnight-without-wifi",
+  "must": [
+   "Autel AC Single LoadAware",
+   "69.12 kWh AC overnight"
+  ],
+  "products": [],
+  "page": {
+   "title": "Which EV chargers can give me 50 kWh overnight without Wi-Fi?",
+   "h1": "Which EV chargers can give me 50 kWh overnight if garage Wi-Fi goes down and the house is using a lot of power?",
+   "desc": "Compare EV chargers with wired dynamic load management and see which can reach 50 kWh in eight hours when garage Wi-Fi drops and household demand changes.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Pick the Autel AC Single LoadAware for wired dynamic load management when garage Wi-Fi goes down. At 240 V, four hours each with 24 A and 48 A available yield a modeled 69.12 kWh AC overnight. An Emporia Pro on an electrician-approved 6 A fallback yields 11.52 kWh AC.</p>",
+   "columns": [
+    [
+     "outage_energy",
+     "8 hours without Wi-Fi (modeled AC)"
+    ],
+    [
+     "output",
+     "Continuous charging current"
+    ],
+    [
+     "connector",
+     "Vehicle connector"
+    ],
+    [
+     "management",
+     "Whole-home load management"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "autel-ac-single-loadaware-50a-dual-ct-j1772",
+     "model": "Autel AC Single LoadAware Dual CT (J1772)",
+     "cells": {
+      "outage_energy": "69.12 kWh",
+      "output": "48 A on a 60 A breaker or 50 A on a 70 A breaker, hardwired",
+      "connector": "J1772",
+      "management": "Autel LoadAware uses two included wired current sensors and keeps adjusting after Wi-Fi drops"
+     }
+    },
+    {
+     "slug": "autel-ac-single-loadaware-50a-dual-ct-nacs",
+     "model": "Autel AC Single LoadAware Dual CT (NACS)",
+     "cells": {
+      "outage_energy": "69.12 kWh",
+      "output": "48 A on a 60 A breaker or 50 A on a 70 A breaker, hardwired",
+      "connector": "NACS",
+      "management": "Autel LoadAware uses two included wired current sensors and keeps adjusting after Wi-Fi drops"
+     }
+    },
+    {
+     "brand": "Schneider Electric",
+     "model": "Schneider Charge SmartAmp (J1772)",
+     "url": "https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-j1772-with-load-management-EVRBA48ANAMJ1772/",
+     "cells": {
+      "outage_energy": "69.12 kWh",
+      "output": "48 A hardwired",
+      "connector": "J1772",
+      "management": "Schneider SmartAmp keeps adjusting from the included wired sensors without Wi-Fi",
+      "price": "$695.00 (Schneider MSRP, 2026-12-15)"
+     }
+    },
+    {
+     "brand": "Schneider Electric",
+     "model": "Schneider Charge SmartAmp (NACS)",
+     "url": "https://www.se.com/us/en/home/product/home/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/",
+     "cells": {
+      "outage_energy": "69.12 kWh",
+      "output": "48 A hardwired",
+      "connector": "NACS",
+      "management": "Schneider SmartAmp keeps adjusting from the included wired sensors without Wi-Fi",
+      "price": "$695.00 (Schneider MSRP, 2026-12-15)"
+     }
+    },
+    {
+     "brand": "Tesla",
+     "model": "Universal Wall Connector + Remote Meter",
+     "url": "https://shop.tesla.com/product/universal-wall-connector",
+     "cells": {
+      "outage_energy": "69.12 kWh",
+      "output": "48 A hardwired",
+      "connector": "NACS with built-in J1772 adapter",
+      "management": "Tesla Dynamic Power Management runs offline with the separately sold wired Remote Meter",
+      "price": "$930.00 (Best Buy, both parts, 2026-12-15)"
+     }
+    },
+    {
+     "brand": "Wallbox",
+     "model": "Pulsar Plus 48 A (J1772) + Power Meter",
+     "url": "https://shop.wallbox.com/products/pulsar-plus-48amp-with-j1772-connector-and-power-meter?variant=46320399679638",
+     "cells": {
+      "outage_energy": "69.12 kWh with the wired meter active",
+      "output": "48 A hardwired",
+      "connector": "J1772",
+      "management": "Wallbox Dynamic Load Management uses a separately sold wired Power Meter",
+      "price": "$998.00 (Abt, both parts, 2026-12-15)"
+     }
+    },
+    {
+     "brand": "Emporia",
+     "model": "Pro with PowerSmart (J1772 Hardwire)",
+     "url": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46762104946943",
+     "cells": {
+      "outage_energy": "11.52 kWh at 6 A if PowerSmart loses live monitoring",
+      "output": "48 A hardwired",
+      "connector": "J1772",
+      "management": "Emporia PowerSmart uses the included Vue 3 and switches to an electrician-set fixed rate if live monitoring drops",
+      "price": "$599.00 (Emporia, 2026-12-15)"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>Dynamic load management measures how much power your house is using and adjusts EV charging current as capacity opens up. It helps when the charger and major appliances need to share limited panel capacity. Check the maker’s documentation for the required panel sensors or meter and what happens to live load balancing when Wi-Fi drops.</p><p>The model assumes eight hours at 240 V, four hours with 24 A of spare charging capacity and four with 48 A. The car can accept 48 A, the installation is approved for that output, and mains power and wired sensors stay operational. The figures are AC energy at the car’s inlet. Dealectric does not test units.</p><ul><li>Wired load balancing: 240 × (24 × 4 + 48 × 4) ÷ 1,000 = <strong>69.12 kWh AC</strong>.</li><li>Emporia at an electrician-approved 6 A fallback for all eight hours: 240 × 6 × 8 ÷ 1,000 = <strong>11.52 kWh AC</strong>.</li><li>Difference during that outage: 69.12 − 11.52 = <strong>57.60 kWh AC</strong>.</li><li>If the house leaves only 24 A all night: 240 × 24 × 8 ÷ 1,000 = <strong>46.08 kWh AC</strong>.</li><li>For 50 kWh in the battery at an assumed 90% charging efficiency: 50,000 ÷ (240 × 8 × 0.90) ≈ <strong>28.94 A on average</strong>.</li></ul><table><thead><tr><th scope=\"col\">Your setup</th><th scope=\"col\">Best fit</th></tr></thead><tbody><tr><td>One inlet type, unreliable garage Wi-Fi, approved hardwiring</td><td>Autel LoadAware in your car’s connector. The two sensors come with the charger.</td></tr><tr><td>Installer wants a documented UL 3141 load-management system</td><td>Schneider Charge SmartAmp in your car’s connector, subject to local approval.</td></tr><tr><td>One charger serves cars with both inlet types</td><td>Tesla Universal Wall Connector with the wired Remote Meter.</td></tr><tr><td>Existing compatible Wallbox Power Meter</td><td>Wallbox Pulsar Plus with single-charger Dynamic Load Management enabled.</td></tr></tbody></table><h2>What keeps load balancing working without Wi-Fi?</h2><p>Check your car’s AC inlet and onboard charging limit first. Have your electrician check the outlet or hardwired circuit, breaker, sensor route and spare current under heavy household loads. Whether you can keep your existing service depends on that assessment and local approval.</p><p>Autel and Schneider use included wired current sensors. Tesla uses a separate wired Remote Meter and explicitly supports Dynamic Power Management without internet. Wallbox documents the cable between the Pulsar Plus and its Power Meter, and Autel’s technical comparison describes that setup as continuing to balance without Wi-Fi. Abt lists the Wallbox charger and meter separately. <a href=\"https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-196E2A74-2F73-4B18-BDD9-935323B3D82C.html\">Tesla meter installation, read 2026-12-15</a>. <a href=\"https://store.autelenergy.com/blogs/blog/autel-single-loadaware-vs-emporia-vs-wallbox-best-dynamic-load-management-ev-charger\">Autel’s Wallbox comparison, read 2026-12-15</a>.</p><p>With Emporia’s live monitoring working, the same load profile also allows 69.12 kWh AC. During a monitoring outage, the overnight total depends on the fixed current your electrician determines the panel can always spare. Ask your installer to verify that the charger slows when household demand rises and speeds back up with the garage Wi-Fi off.</p><p>State of Charge tested SmartAmp load management during a Schneider installation. Autel’s sale on both LoadAware variants is listed through December 18, 2026, at 4 a.m. ET. <a href=\"https://evsoup.com/high-powered-home-ev-charging-without-a-service-upgrade-yes-with-schneider-charge-smartamp/\">State of Charge’s demonstration, read 2026-12-15</a>. <a href=\"https://store.autelenergy.com/pages/autelenergy-christmas-sales?view=christmas\">Autel sale terms, read 2026-12-15</a>.</p><h2>Not recommended</h2><p>Skip the ChargePoint Home Flex if you need the charger to slow down when the house draws more power and speed up when it draws less. ChargePoint specifies a fixed, installer-set current ceiling for Home Flex.</p>",
+   "sources": [
+    [
+     "Autel J1772 LoadAware, included wired sensors, offline balancing and US store listing. Read 2026-12-15.",
+     "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct"
+    ],
+    [
+     "Autel NACS LoadAware, included wired sensors, offline balancing and US store listing. Read 2026-12-15.",
+     "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct"
+    ],
+    [
+     "Autel installation manual, 48 A on a 60 A breaker and 50 A on a 70 A breaker. Read 2026-12-15.",
+     "https://cdn.shopify.com/s/files/1/0770/0706/1312/files/MaxiCharger_Single_Charger_Installation_and_Operation_Manual_UL_V2.2_20260312.pdf?v=1787933685"
+    ],
+    [
+     "Schneider Charge SmartAmp J1772, exact US model, 48 A hardwired output, UL 3141 and MSRP. Read 2026-12-15.",
+     "https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-j1772-with-load-management-EVRBA48ANAMJ1772/"
+    ],
+    [
+     "Schneider Charge SmartAmp NACS, exact US model, 48 A hardwired output, UL 3141 and MSRP. Read 2026-12-15.",
+     "https://www.se.com/us/en/home/product/home/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/"
+    ],
+    [
+     "Schneider on the included SmartAmp sensors, continued adjustment without Wi-Fi and local acceptance for managed installations. Read 2026-12-15.",
+     "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-unveils-schneider-charge-a-smart-simple-residential-ev-charger-built-for-today%E2%80%99s-home-energy-needs-6a8327c79bd33c03b2093f8b/"
+    ],
+    [
+     "Schneider on included current transformers and their wiring for both exact SmartAmp models. Read 2026-12-15.",
+     "https://www.se.com/nl/en/faqs/FAQ000284221/"
+    ],
+    [
+     "Tesla Dynamic Power Management, required meter and operation without internet. Read 2026-12-15.",
+     "https://www.tesla.com/support/charging/wall-connector/power-management"
+    ],
+    [
+     "Best Buy's 48 A Tesla Universal Wall Connector with integrated J1772 adapter and separate Remote Meter, $720 plus $210. Read 2026-12-15.",
+     "https://www.bestbuy.com/product/tesla-universal-wall-connector-level-2-hardwired-electric-vehicle-ev-charger-up-to-48a-24-white/6557478"
+    ],
+    [
+     "Wallbox single-charger Dynamic Load Management, compatible energy meter and wired meter-to-charger link. Read 2026-12-15.",
+     "https://support.wallbox.com/na/knowledge-base/how-to-activate-power-boost/"
+    ],
+    [
+     "Abt's exact Wallbox Pulsar Plus 48 A hardwired J1772 charger, $699. Read 2026-12-15.",
+     "https://www.abt.com/Wallbox-Pulsar-Plus-48A-25Ft-Electric-Vehicle-Smart-Charger-PUP2U16C002/p/228019.html"
+    ],
+    [
+     "Abt's Pulsar Plus Power Meter with two clamps, $299. Read 2026-12-15.",
+     "https://www.abt.com/Wallbox-Power-Meter-for-Pulsar-Plus-with-Energy-Management-MTR2P250ACLPUL/p/223957.html"
+    ],
+    [
+     "Emporia Pro 48 A hardwired J1772 kit with Vue 3 and US store price. Read 2026-12-15.",
+     "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46762104946943"
+    ],
+    [
+     "Emporia PowerSmart's electrician-set fallback when live monitoring is lost and the configurable 6 A minimum for one charger. Read 2026-12-15.",
+     "https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration"
+    ],
+    [
+     "ChargePoint Home Flex installation guide, electrician-set maximum current on page 23. Read 2026-12-15.",
+     "https://docs.chargepoint.com/ref-docs-sec/content/pdfs/home/cph50/cph50-ig.pdf"
+    ],
+    [
+     "Patrick Anderson’s ChargePoint Home Flex review documents the absence of current-sensor inputs and dynamic panel load management on the US model. Read 2026-12-15.",
+     "https://theelectricduo.com/chargepoint-home-flex-review/"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Independent measured overnight kWh across the exact configurations using the same load profile and Wi-Fi outage. Checked the makers’ product pages and installation documentation, State of Charge’s Schneider demonstration listing (https://evsoup.com/high-powered-home-ev-charging-without-a-service-upgrade-yes-with-schneider-charge-smartamp/) and Scooter Doll’s Emporia review (https://electrek.co/2025/06/10/tested-emporia-pro-level-2-ev-charger-optimize-charge-speeds-home/) on 2026-12-15. The page reports modeled energy.",
+   "Schneider US checkout prices. The maker displayed MSRP, and its US Marketplace page did not expose a checkout price on 2026-12-15 (https://shop.se.com/pro/us/en/product/level-2-ac-ev-charger-schneider-charge-hardwired-11-5kw-48a-nacs-with-load-management/).",
+   "Comparable Amazon offers for the exact table configurations. On 2026-12-15 Emporia’s linked Amazon listing described the plug-in variant (https://www.amazon.com/dp/B0D9MQNWQ4), and the Wallbox listing was for the charger alone and exposed no price to the checker (https://www.amazon.com/dp/B0DJHDY4JY). The Tesla Universal charger with its separate Remote Meter and the exact Schneider kits did not yield comparable new offers in the Amazon checks."
+  ]
+ },
+ "checked": 49,
+ "changed": [
+  {
+   "where": "page.sources — Schneider SmartAmp sensor wiring",
+   "was": "Schneider US product pages and announcement only",
+   "now": "Added Schneider’s model-specific current-transformer wiring FAQ.",
+   "why": "The FAQ explicitly identifies both US model numbers, included sensors and CT wiring. https://www.se.com/nl/en/faqs/FAQ000284221/ read 2026-12-15."
+  },
+  {
+   "where": "page.after and unsourced[0] — Schneider demonstration",
+   "was": "Tom Moloughney demonstrated SmartAmp responding to household load in his Schneider installation.",
+   "now": "State of Charge tested SmartAmp load management during a Schneider installation.",
+   "why": "The accessible listing credits State of Charge, identifies the installation location as Mike’s house and lists the SmartAmp test at 10:12. https://evsoup.com/high-powered-home-ev-charging-without-a-service-upgrade-yes-with-schneider-charge-smartamp/ read 2026-12-15. Video footage not re-read: the embedded player required JavaScript and the direct YouTube page was inaccessible on 2026-12-15 (https://www.youtube.com/watch?v=ZGchV5kUoxE)."
+  },
+  {
+   "where": "page.sources — ChargePoint Home Flex",
+   "was": "One general ChargePoint charger comparison page for the installer-set ceiling and absence of active load management.",
+   "now": "ChargePoint’s CPH50 installation manual and Patrick Anderson’s US Home Flex review.",
+   "why": "The manual explicitly assigns maximum-current configuration to the electrician, and Anderson identifies the missing CT inputs and dynamic panel management. https://docs.chargepoint.com/ref-docs-sec/content/pdfs/home/cph50/cph50-ig.pdf and https://theelectricduo.com/chargepoint-home-flex-review/ read 2026-12-15."
+  }
+ ],
+ "removed": [
+  {
+   "where": "page.sources — https://www.chargepoint.com/ev-chargers/",
+   "why": "The accessible Home Flex comparison table listed adjustable output and marked dynamic power sharing as unspecified. It did not substantiate both claims in the original source label. Replaced with the manual and named review on 2026-12-15."
+  },
+  {
+   "where": "unsourced[3]",
+   "why": "The prior PDF access limitation was resolved. Tesla’s Dynamic Power Management application note and Wallbox’s North American Power Boost installation guide both opened and documented wired meter communication. https://digitalassets.tesla.com/tesla-contents/image/upload/NA_Wall_Connector_Smart_Current_Limits_App_Note_EN.pdf and https://support.wallbox.com/wp-content/uploads/2022/10/EMS_Installation_Guide_V2_Multilingual.pdf read 2026-12-15."
+  }
+ ],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that Michael Friis reported zero main-breaker trips on his existing 100 A service after installing a Tesla Wall Connector with a Neurio W2 meter.",
+ "standout": 2,
+ "standout_why": "Tesla’s [Power Management support page](https://www.tesla.com/support/charging/wall-connector/power-management), Emporia’s [PowerSmart documentation](https://help.emporiaenergy.com/en/articles/14832214-powersmart), and Wallbox’s [FAQ](https://shop.wallbox.com/pages/faqs) describe the feature. [Eastside Electrical](https://eastsideelectricalwa.com/blog/load-management-devices-and-smart-panels), [The Charge Curve](https://thechargecurve.com/home-ev-chargers/best-load-balancing), [Plug & Range](https://plugandrange.com/home-chargers/best-load-management), and [Plug & Pylon](https://plugandpylon.com/installation/best-ev-charger-with-load-management) cover equipment or panel sizing. The pages I could read on 2026-12-14 did not give Friis’s household outcome. His report is useful evidence from one installation, with limited detail on timing and loads.",
+ "decides": "Friis’s experience supports keeping a metered Tesla Wall Connector on the shortlist when an electrician finds that the existing service can support managed charging. His setup used the Neurio W2. The named tests did not establish a response-speed or outage-performance winner among the current US kits.",
+ "candidates": [
+  "Tesla Wall Connector with Neurio W2",
+  "Tesla Universal Wall Connector with Tesla Remote Meter",
+  "Emporia Pro with Vue 3",
+  "Wallbox Pulsar Plus with Wallbox Power Meter",
+  "Schneider Charge with SmartAmp",
+  "Autel AC Single LoadAware 50 A with Dual CT"
+ ],
+ "findings": [
+  {
+   "product": "Tesla Wall Connector with Neurio W2",
+   "label": "Main-breaker trips in one home with dynamic management",
+   "value": "0 trips on a 100 A service",
+   "source": "https://www.friism.com/diy-tesla-wall-connector-with-load-management/",
+   "source_title": "DIY Tesla Wall Connector with Load Management",
+   "read": "2026-12-14",
+   "note": "Michael Friis reported the count in an undated follow-up to his 2024-01-28 post. It was an owner observation after he began charging at home. The follow-up gives no metered load profile or defined observation period."
+  },
+  {
+   "product": "Emporia Pro with Vue 3",
+   "label": "Average charging power in a plug-in road-test setup",
+   "value": "9.4 kW",
+   "source": "https://electrek.co/2025/06/10/tested-emporia-pro-level-2-ev-charger-optimize-charge-speeds-home/",
+   "source_title": "Tested: The Emporia Pro Level 2 EV Charger helped optimize my charge speeds at home",
+   "read": "2026-12-14",
+   "note": "Electrek’s Scooter Doll reported this average for his Rivian R1S on a 240 V outlet in his 2025-06-10 review. He measured charging output and subsequently installed the Vue. The review gives no timed PowerSmart response to a household-load change."
+  },
+  {
+   "product": "Wallbox Pulsar Plus with Wallbox Power Meter",
+   "label": "Average charging power in a 40 A Pulsar Plus session",
+   "value": "8.71 kW",
+   "source": "https://www.evpulse.com/reviews/wallbox-pulsar-plus-review",
+   "source_title": "Wallbox Pulsar Plus home EV charger hands-on review",
+   "read": "2026-12-14",
+   "note": "EV Pulse’s Jason Siu recorded 31.21 kWh over 3 hours 35 minutes while charging a Polestar 2 from 53% to 90%. Dividing energy by elapsed time gives 8.71 kW. The review was published 2023-02-14 and does not report using the power meter during this session. The car and test conditions differ from Electrek’s Emporia test."
+  },
+  {
+   "product": "general",
+   "label": "Measured delay before five solar-charging systems began changing the EV current limit",
+   "value": "3.0–65.4 seconds across system and phase configurations",
+   "source": "https://www.mdpi.com/2032-6653/17/6/312",
+   "source_title": "Wallbox Inspection—Evaluating Solar Controlled Charging of EV Charging Equipment",
+   "read": "2026-12-14",
+   "note": "Fraunhofer ISE’s Digital Grid Lab emulated household-load steps and measured time to the first change in the charger’s control-pilot signal. The paper was published 2026-06-18. It reports results under device numbers and tests solar-surplus control, so the figures cannot be assigned to the US candidates or used as panel-overload response times."
+  }
+ ],
+ "unsourced": [
+  "Comparable before-and-after charging current, response time, recovery time, and measured charging current during internet or meter loss for the exact US Tesla Remote Meter, Emporia PowerSmart, Wallbox Power Meter, Schneider SmartAmp, and Autel Dual CT configurations. I checked the makers’ product and installation material and the named field, review, and lab sources above.",
+  "Schneider SmartAmp’s before-and-after current in Tom Moloughney’s field demonstration. The [EVsoup page](https://evsoup.com/high-powered-home-ev-charging-without-a-service-upgrade-yes-with-schneider-charge-smartamp/), read 2026-12-14, identifies the test chapter. The video and accompanying State of Charge article did not open with usable test readings.",
+  "Full text for saved result ranks 5–8, 18, and 19. The browser could not retrieve those exact pages on 2026-12-14. I used the accessible Tesla online manual and support pages for the overlap check."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

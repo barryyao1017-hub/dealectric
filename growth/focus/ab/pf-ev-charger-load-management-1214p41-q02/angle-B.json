@@ -1,0 +1,172 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that, over an eight-hour network outage with four hours of 24 A charging headroom and four hours of 48 A, the Autel LoadAware can deliver 69.12 kWh AC, six times the Emporia Pro’s 11.52 kWh AC at an electrician-approved 6 A fallback.",
+ "standout": 2,
+ "standout_why": "Tesla explains network-independent load management, Emporia documents its configurable fallback, and Wallbox explains local app access. Plug & Range estimates overnight range at a fixed 24 A, Eastside Electrical explains the fallback and compares fixed rates, and The Charge Curve and Plug & Pylon compare hardware. The accessible results did not quantify the overnight energy lost to fallback under a shared household-load profile. Sources read 2026-12-14: https://www.tesla.com/support/charging/wall-connector/power-management, https://help.emporiaenergy.com/en/articles/14832214-powersmart, https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration, https://shop.wallbox.com/pages/wallbox-app, https://plugandrange.com/home-chargers/best-load-management, https://eastsideelectricalwa.com/blog/load-management-devices-and-smart-panels, https://thechargecurve.com/home-ev-chargers/best-load-balancing, https://plugandpylon.com/installation/best-ev-charger-with-load-management.",
+ "decides": "For a shopper who needs more than 11.52 kWh AC by morning and whose electrician approves only a 6 A fallback, the modeled outage favors the Autel LoadAware with the matching vehicle connector over the saved answer’s Emporia Pro pick. Schneider SmartAmp delivers the same modeled energy and is the alternative if the local authority requires its documented UL 3141 load-management certification. With connectivity working, all candidates tie in this scenario. The electrician’s load assessment, approved branch circuit and local approval determine whether the existing panel can stay. Sources read 2026-12-14: https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct, https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration, https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-j1772-with-load-management-EVRBA48ANAMJ1772/, https://eastsideelectricalwa.com/blog/load-management-devices-and-smart-panels.",
+ "candidates": [
+  "Autel AC Single LoadAware 50 A Dual CT J1772",
+  "Autel AC Single LoadAware 50 A Dual CT NACS",
+  "Schneider Charge 48 A SmartAmp J1772 or NACS",
+  "Emporia Pro 48 A Hardwired J1772 or NACS",
+  "Tesla Universal Wall Connector 48 A with Tesla Remote Meter",
+  "Wallbox Pulsar Plus 48 A J1772 with Power Meter"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Shared overnight charging scenario",
+   "value": "8 h at 240 V AC",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4516-A156-A5B21EB81C88.html",
+   "source_title": "Tesla Universal Wall Connector Installation Manual — Circuit Breaker Rating / Maximum Output",
+   "read": "2026-12-14",
+   "note": "The modeled house has 24 A of available EV charging headroom for 4 h and 48 A for 4 h. Assume an approved 48 A configuration, a compatible vehicle that can accept 48 A throughout, and no charging schedule or taper. The outage affects connectivity while mains power and any wired meter or sensors remain operational. Figures are calculated AC energy at the vehicle inlet. Dealectric did not test the units."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50 A Dual CT J1772",
+   "label": "Overnight energy with or without Wi-Fi",
+   "value": "69.12 kWh AC",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "Autel AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "240 × (24 × 4 + 48 × 4) ÷ 1,000 = 69.12 kWh. The two included wired CTs keep load balancing active after setup without Wi-Fi. The linked installation manual specifies a 60 A breaker for 48 A and a 70 A breaker for the full 50 A."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50 A Dual CT NACS",
+   "label": "Overnight energy with or without Wi-Fi",
+   "value": "69.12 kWh AC",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "Autel AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "240 × (24 × 4 + 48 × 4) ÷ 1,000 = 69.12 kWh. This native NACS version also includes two wired CTs and continues dynamic balancing without Wi-Fi after setup."
+  },
+  {
+   "product": "Schneider Charge 48 A SmartAmp J1772 or NACS",
+   "label": "Overnight energy with or without Wi-Fi",
+   "value": "69.12 kWh AC",
+   "source": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-unveils-schneider-charge-a-smart-simple-residential-ev-charger-built-for-today%E2%80%99s-home-energy-needs-6a8327c79bd33c03b2093f8b/",
+   "source_title": "Schneider Electric unveils Schneider Charge",
+   "read": "2026-12-14",
+   "note": "240 × (24 × 4 + 48 × 4) ÷ 1,000 = 69.12 kWh. Schneider says both connector options use included current transformers and SmartAmp continues adjusting to household demand when Wi-Fi is unavailable."
+  },
+  {
+   "product": "Emporia Pro 48 A Hardwired J1772 or NACS",
+   "label": "Overnight energy with PowerSmart active",
+   "value": "69.12 kWh AC",
+   "source": "https://www.emporiaenergy.com/pro-ev-charger/",
+   "source_title": "Emporia Pro EV Charger",
+   "read": "2026-12-14",
+   "note": "240 × (24 × 4 + 48 × 4) ÷ 1,000 = 69.12 kWh. Emporia specifies 48 A hardwired on a 60 A circuit and says the included Vue 3 sends household load readings to its cloud."
+  },
+  {
+   "product": "Emporia Pro 48 A Hardwired J1772 or NACS",
+   "label": "Overnight energy while PowerSmart is unavailable",
+   "value": "11.52 kWh AC at 6 A",
+   "source": "https://help.emporiaenergy.com/en/articles/13704626-powersmart-settings-and-configuration",
+   "source_title": "Emporia PowerSmart Settings and Configuration",
+   "read": "2026-12-14",
+   "note": "240 × 6 × 8 ÷ 1,000 = 11.52 kWh. Six amps is the lowest configurable rate for one charger. The electrician determines the allowable setting. The installation guide documents the switch to that configured rate when PowerSmart is unavailable. https://cdn.emporiaenergy.com/products/c2/620-00001-2_Emporia_Pro_Charger_Install_Guide_web_optimized.pdf"
+  },
+  {
+   "product": "Tesla Universal Wall Connector 48 A with Tesla Remote Meter",
+   "label": "Overnight energy with or without internet",
+   "value": "69.12 kWh AC",
+   "source": "https://www.tesla.com/support/charging/wall-connector/power-management",
+   "source_title": "Tesla Wall Connector Power Management",
+   "read": "2026-12-14",
+   "note": "240 × (24 × 4 + 48 × 4) ÷ 1,000 = 69.12 kWh. Tesla says Dynamic Power Management runs without internet. The Universal model’s manual documents the wired connection to the separately sold meter. https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Universal/Manual/en-us/GUID-8CA5F00C-6BEC-4F80-BAA3-A4559C9E047F.html"
+  },
+  {
+   "product": "Wallbox Pulsar Plus 48 A J1772 with Power Meter",
+   "label": "Overnight energy with or without Wi-Fi",
+   "value": "69.12 kWh AC",
+   "source": "https://support.wallbox.com/wp-content/uploads/ht_kb/2024/09/EN_EMS_Installation-Guide.pdf",
+   "source_title": "Wallbox Energy Management Solutions for AC Chargers Installation Guide",
+   "read": "2026-12-14",
+   "note": "240 × (24 × 4 + 48 × 4) ÷ 1,000 = 69.12 kWh. Wallbox documents the local wired meter connection, and Autel’s comparison explicitly describes Wallbox balancing continuing without Wi-Fi. The US installation guide identifies the 48 A hardwired J1772 version. https://store.autelenergy.com/blogs/blog/autel-single-loadaware-vs-emporia-vs-wallbox-best-dynamic-load-management-ev-charger and https://support.wallbox.com/na/knowledge-base/pulsar-plus-na-ig/"
+  },
+  {
+   "product": "general",
+   "label": "Overnight energy difference in the modeled outage",
+   "value": "57.60 kWh AC",
+   "source": "https://help.emporiaenergy.com/en/articles/14832214-powersmart",
+   "source_title": "Emporia PowerSmart",
+   "read": "2026-12-14",
+   "note": "69.12 kWh with wired balancing − 11.52 kWh at the modeled 6 A fallback = 57.60 kWh. Each candidate’s source and calculation appear above."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50 A Dual CT J1772",
+   "label": "Load-management hardware sale price",
+   "value": "$569.00 USD",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "Autel AC Single LoadAware 50A 12kW Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "US store variant 68269914587456, available, with both CTs included. Dealectric slug autel-ac-single-loadaware-50a-dual-ct-j1772. Autel’s US promotion lists an end of 2026-12-18 at 04:00 ET. https://store.autelenergy.com/pages/autelenergy-christmas-sales?view=christmas"
+  },
+  {
+   "product": "Autel AC Single LoadAware 50 A Dual CT NACS",
+   "label": "Load-management hardware sale price",
+   "value": "$579.00 USD",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "Autel AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT",
+   "read": "2026-12-14",
+   "note": "US store variant 68269839548736, available, with both CTs included. Dealectric slug autel-ac-single-loadaware-50a-dual-ct-nacs. Autel’s US promotion lists an end of 2026-12-18 at 04:00 ET. https://store.autelenergy.com/pages/autelenergy-christmas-sales?view=christmas"
+  },
+  {
+   "product": "Schneider Charge 48 A SmartAmp J1772 or NACS",
+   "label": "Load-management hardware price",
+   "value": "$695.00 USD MSRP for either connector",
+   "source": "https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-j1772-with-load-management-EVRBA48ANAMJ1772/",
+   "source_title": "Schneider Charge 48 A J1772 with Load Management",
+   "read": "2026-12-14",
+   "note": "SmartAmp sensors are included. The Home Depot showed $696.20 for EVRBA48ANAMJ1772. Schneider lists the same MSRP and UL 3141 claim on EVRBA48ANAMJ3400. https://www.homedepot.com/p/344158061 and https://www.se.com/us/en/home/product/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/"
+  },
+  {
+   "product": "Emporia Pro 48 A Hardwired J1772 or NACS",
+   "label": "Load-management hardware price",
+   "value": "$599.00 USD for either connector",
+   "source": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46762104946943",
+   "source_title": "Emporia Pro Level 2 EV Charger",
+   "read": "2026-12-14",
+   "note": "The US store showed the black hardwired J1772 and NACS variants available at the same price with Vue 3 included. https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=47014921994495"
+  },
+  {
+   "product": "Tesla Universal Wall Connector 48 A with Tesla Remote Meter",
+   "label": "Load-management hardware list total",
+   "value": "$930.00 USD",
+   "source": "https://shop.tesla.com/product/tesla-remote-meter",
+   "source_title": "Tesla Remote Meter",
+   "read": "2026-12-14",
+   "note": "$720.00 Universal Wall Connector + $210.00 Remote Meter = $930.00 before installation. Tesla’s meter page displayed an out-of-stock notice. Tesla also directs shoppers to certified installers for the meter. https://shop.tesla.com/product/universal-wall-connector and https://www.tesla.com/support/charging/wall-connector/power-management"
+  },
+  {
+   "product": "Wallbox Pulsar Plus 48 A J1772 with Power Meter",
+   "label": "Load-management hardware total",
+   "value": "$998.99 USD",
+   "source": "https://www.abt.com/Wallbox-Pulsar-Plus-48A-25Ft-Electric-Vehicle-Smart-Charger-PUP2U16C002/p/228019.html",
+   "source_title": "Abt Wallbox Pulsar Plus 48A 25 Ft Electric Vehicle Smart Charger",
+   "read": "2026-12-14",
+   "note": "$699.00 Abt J1772 charger PUP2-U-1-6-C-002 + $299.99 Wallbox US Power Meter = $998.99 before installation. Wallbox’s direct 48 A J1772 bundle was unavailable when checked. https://shop.wallbox.com/products/power-meter and https://shop.wallbox.com/products/pulsar-plus-48amp-with-j1772-connector-and-power-meter"
+  },
+  {
+   "product": "Tesla Mobile Connector",
+   "label": "Feature check",
+   "value": "Dynamic Power Management unavailable",
+   "source": "https://www.tesla.com/support/charging/wall-connector/power-management",
+   "source_title": "Tesla Wall Connector Power Management",
+   "read": "2026-12-14",
+   "note": "Tesla explicitly excludes the Mobile Connector from Dynamic Power Management."
+  }
+ ],
+ "unsourced": [
+  "I looked for an independent, same-profile outage test reporting measured AC energy across these exact kits. The maker product pages and manuals support the modeled inputs. Tom Moloughney’s InsideEVs Wallbox test covers other performance measures. https://insideevs.com/news/547551/wallbox-pulsar-plus-48-revew/ (read 2026-12-14).",
+  "The web tool could not open four saved Tesla PDFs, the Wallbox Canada Quasar 2 page, or the ScienceDirect article. I used Tesla’s linked HTML manual and application note and opened the article’s J-GLOBAL record. The gap assessment covers the accessible results. https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/ApplicationNote/DynamicPowerManagement/en-us/index.html and https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602211547343432 (read 2026-12-14)."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
