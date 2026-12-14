@@ -13494,6 +13494,22 @@ PRODUCTS = [
  "fit": 'For buyers who expect to add battery capacity later.',
  "caveats": ['The exact 220 W variant was sold out on December 14. EcoFlow also displayed an estimated end-of-January 2027 shipping notice.']},
 
+{"slug": 'ecoflow-delta-3-classic-2x100w-rigid-solar-kit',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'solar-kit',
+ "name": 'EcoFlow DELTA 3 Classic + 2 × 100 W Rigid Solar Panels',
+ "model": 'DELTA 3 Classic with 2 × 100 W Rigid Solar Panel, US variant 54691871293513',
+ "url": 'https://us.ecoflow.com/products/delta-3-classic-portable-power-station?variant=54691871293513',
+ "price": 659,
+ "verified": '2026-12-14',
+ "specs": [('Rated battery', '1,024 Wh LiFePO4'), ('Continuous AC output', '1,800 W total at 120 V'), ('Included solar', 'Two 100 W rigid panels, 200 W total'), ('Solar input ceiling', '500 W')],
+ "warranty": 'Station has a 3-year standard warranty, with a 2-year extension available through EcoFlow’s app registration.',
+ "returns": 'EcoFlow US accepts complete returns in original packaging within 30 days of receipt. Its policy also states a 30-day cutoff from purchase. Shipping and transaction fees may apply.',
+ "summary": 'A 1 kWh-class station bundle with two rigid panels. EcoFlow’s exact U.S. variant was available at $659 on December 14, 2026.',
+ "fit": 'A fixed setup where two rigid panels can stay in place.',
+ "caveats": ['Check whether this exact bundle supplies the Solar to XT60i cable. EcoFlow’s separately listed 2.5 m cable was sold out on December 14, 2026.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
