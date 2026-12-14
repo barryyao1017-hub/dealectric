@@ -13879,6 +13879,22 @@ PRODUCTS = [
  "fit": 'A dog that moves between different spots in a dark room.',
  "caveats": ['Tapo’s US store rates infrared at 40 feet. TP-Link’s US specifications rate both color and infrared night vision at 49 feet.', 'TP-Link lists motion, person and baby-cry alerts for this model.']},
 
+{"slug": 'gardepro-link-1-0-hub-r3-pro',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro Link 1.0 Long-Range Wi-Fi Trail Camera Kit (Hub + R3 Pro)',
+ "model": 'Original R3 Pro, US/CA / 1 Hub + 1 Camera / None, variant 54353527865633',
+ "url": 'https://gardepro.com/products/gardepro-link-3000ft-long-range-wifi-trail-camera?variant=54353527865633',
+ "price": 202.99,
+ "verified": '2026-12-14',
+ "specs": [('Connection', 'Camera radio to Link hub, then wired Ethernet to an internet router or Starlink router'), ('Camera-to-hub reach', '1,600 ft typical, up to 3,000 ft in clear line of sight (GardePro rating)'), ('Hub capacity', 'Up to 16 compatible cameras'), ('Camera service', 'GardePro Link Plus included'), ('Storage', '64 GB SD card included')],
+ "warranty": 'Two years on the camera when purchased from the GardePro shop',
+ "returns": 'Request within 30 days of receipt. GardePro requires the item to be unused and in its original packaging, with proof of purchase.',
+ "summary": 'The original R3 Pro kit sends photos through a powered Link hub wired to an internet router. GardePro supports Starlink as the hub’s internet connection.',
+ "fit": 'A property with power and internet at the hub, where each camera can reach the hub by radio.',
+ "caveats": ['Starlink hardware and active service are separate.', 'Trees and terrain can shorten the camera-to-hub link. GardePro measured 384 ft in thick brush with the original R3 Pro and G100 hub.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
