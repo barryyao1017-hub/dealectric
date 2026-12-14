@@ -146,6 +146,8 @@ def _chat_files(run: str, folder: str) -> list[str]:
     for f in sorted((A.RUNS / harvest_run(run) / "chatgpt").glob("*.json")):
         c = C.jload(f)
         m = (c or {}).get("answer_model") or ""
+        if c and not m and not c.get("downgraded") and (c.get("text") or "").strip():   # 12-14: the capture sometimes leaves answer_model empty
+            m = ((c.get("models") or [""])[-1]) or ""
         if c and c.get("slug") == folder and m.startswith("gpt-") and not m.endswith("mini"):
             out.append(str(f))
     return out
