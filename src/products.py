@@ -13703,6 +13703,22 @@ PRODUCTS = [
  "fit": 'Built-in Roku for a smaller dark-room picture with independently measured brightness.',
  "caveats": ['At 100 inches on a 1.0-gain screen, the measured output works out to 6.3 ft-L.']},
 
+{"slug": 'vankyo-leisure-470r-viva-roku-tv',
+ "brand": 'VANKYO',
+ "program": 'awin:vankyo',
+ "category": 'projector',
+ "name": 'VANKYO Leisure 470R Viva Smart Projector with Built-in Roku TV',
+ "model": 'Leisure 470R Viva',
+ "url": 'https://ivankyo.com/products/vankyo-leisure-470r-viva-projector',
+ "price": 149.99,
+ "verified": '2026-12-14',
+ "specs": [('US variant', 'Standalone projector, variant 52149650161960'), ('Streaming', 'Roku TV built in'), ('Native resolution', '1280 × 720'), ('Rated brightness', '180 lumens, VANKYO specification without a named test standard'), ('Setup', 'Adjustable focus and auto vertical keystone, per VANKYO')],
+ "warranty": 'One-year limited warranty.',
+ "returns": 'Request eligible direct-store returns within 30 calendar days of delivery. [VANKYO return policy, read 2026-12-14](https://ivankyo.com/pages/refund-policy)',
+ "summary": 'A 720p VANKYO projector with Roku TV and automatic vertical keystone.',
+ "fit": 'Built-in Roku at a lower VANKYO store price than the H500R.',
+ "caveats": ['VANKYO’s 180-lumen listing gives no test standard for comparison with ANSI ratings.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
