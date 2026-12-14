@@ -13847,6 +13847,22 @@ PRODUCTS = [
  "fit": 'Small plug-in loads within the 300 W continuous AC rating.',
  "caveats": ['A microwave rated at 1,500 W input exceeds the inverter’s continuous rating by 1,200 W.']},
 
+{"slug": 'tp-link-tapo-c210p2',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'pet-camera',
+ "name": 'Tapo C210P2 2K Indoor Pan/Tilt Security Camera (2-Pack)',
+ "model": 'C210P2',
+ "url": 'https://us.store.tapo.com/products/tp-link-tapo-2k-pan-tilt-home-security-wi-fi-camera?variant=44206929543391',
+ "price": 44.99,
+ "verified": '2026-12-14',
+ "specs": [('US store variant', '44206929543391, two cameras'), ('Resolution', '2304 × 1296 per camera'), ('Coverage', 'Indoor pan and tilt'), ('Recording', '24/7 local microSD recording without Tapo Care'), ('Alerts', 'Standard motion and person notifications')],
+ "warranty": '2-year limited warranty for AC-powered wired cameras. TP-Link US policy read 2026-12-14 at https://www.tp-link.com/us/support/replacement-warranty/',
+ "returns": "30 days from delivery on direct orders shipped within the contiguous US. Return shipping is the customer's responsibility. Tapo Store policy read 2026-12-14 at https://us.store.tapo.com/pages/return-policy",
+ "summary": 'Two plug-in indoor pan-and-tilt cameras with 3MP video and continuous local microSD recording.',
+ "fit": 'Two indoor rooms. Reuse your Samsung PRO Endurance 64GB in one camera and install a separate card in the second.',
+ "caveats": ['MicroSD cards are sold separately.', 'Tapo Care is optional and adds cloud storage and notifications with snapshots or clips.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
