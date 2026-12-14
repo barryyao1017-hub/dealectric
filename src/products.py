@@ -13751,6 +13751,38 @@ PRODUCTS = [
  "fit": 'A spot without an outlet where one purchase needs to cover the camera, solar panel and local storage.',
  "caveats": ['The kit falls under the page’s budget at the sale price.', 'The camera saves motion clips up to 30 seconds.']},
 
+{"slug": 'arenti-go2t-kit-128gb',
+ "brand": 'Arenti',
+ "program": 'awin:arenti',
+ "category": 'security-camera',
+ "name": 'Arenti GO2T Outdoor Security Camera with Solar Panel and 128 GB microSD',
+ "model": 'GO2T Kit1+128GB, one camera',
+ "url": 'https://arenti.com/products/bundle-go2t-oudoor-security-camera-128gb-sd-card?variant=62891897127071',
+ "price": 85.99,
+ "verified": '2026-12-14',
+ "specs": [('Video', '2K, 3 MP'), ('Power', '5,200 mAh rechargeable battery with included solar panel'), ('Local recording', '128 GB microSD card included'), ('Maximum event clip', '30 seconds')],
+ "warranty": 'Arenti lists a two-year warranty for this bundle.',
+ "returns": '30 days from delivery for direct Arenti purchases. Return shipping is deducted from refunds for returns unrelated to a malfunction.',
+ "summary": 'One solar camera with the panel and 128 GB card in the same purchase.',
+ "fit": 'A location without an outlet where the buyer needs both solar charging and 128 GB of local storage within a $100 budget.',
+ "caveats": ['The sale brings the bundle under $100.', 'Local video is recorded as event clips.']},
+
+{"slug": 'tp-link-tapo-c402-kit',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'security-camera',
+ "name": 'Tapo SolarCam 1080p Outdoor Security Camera, C402 Kit',
+ "model": 'Tapo C402 Kit, one white camera and one A201 solar panel',
+ "url": 'https://us.store.tapo.com/products/tapo-solarcam?variant=46445980877023',
+ "price": 41.99,
+ "verified": '2026-12-14',
+ "specs": [('Video', '1080p at up to 15 fps'), ('Power', 'Rechargeable battery with included A201 solar panel, rated at 2.5 W maximum'), ('Charging temperature', '32–113°F'), ('Local recording', 'Motion clips to microSD up to 512 GB, card sold separately')],
+ "warranty": 'One-year limited warranty on the camera and panel from TP-Link US.',
+ "returns": '30 days from delivery for direct Tapo Store purchases. Return shipping is the buyer’s responsibility.',
+ "summary": 'A one-camera solar kit with 1080p video and local person-detection clips.',
+ "fit": 'A sunny location where 1080p is sufficient.',
+ "caveats": ['The microSD card is sold separately.', 'TP-Link’s 45-minute daily sunlight figure is an upkeep rating under its lab conditions.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
