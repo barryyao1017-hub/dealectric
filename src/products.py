@@ -13526,6 +13526,22 @@ PRODUCTS = [
  "fit": 'For a shopper who values a flat body and physical lockout and can wait for stock.',
  "caveats": ['Nitecore Store showed the kit on backorder without a dispatch date on 2026-12-14.', 'Turbo stepped down to High after 10 seconds in Rob’s 1Lumen test.']},
 
+{"slug": 'nitecore-edc17',
+ "brand": 'Nitecore',
+ "program": 'awin:nitecore',
+ "category": 'flashlight',
+ "name": 'Nitecore EDC17 1500 Lumen Rechargeable EDC Flat Flashlight with White LED, UV, and Green Laser',
+ "model": 'EDC17',
+ "url": 'https://nitecorestore.com/products/edc17-flashlight-with-uv-light-and-laser-pointer',
+ "price": 94.95,
+ "verified": '2026-12-14',
+ "specs": [('US variant', 'Standard kit, SKU FL-NITE-EDC17, with Class 3R green laser'), ('White light at 30 seconds', '1,154 lm on High and 256 lm on Medium, measured by Andru at 1Lumen'), ('White-light runtime at or above 225 lm', 'About 2 h 45 min on Medium, estimated from Andru’s 1Lumen curve'), ('Power', 'Built-in 1,500 mAh Li-ion battery with onboard USB-C charging'), ('Carry size', '123 mm long, 16 mm thick without the clip (20 mm with it) and 106 g, per Nitecore')],
+ "warranty": 'Nitecore offers 24 months of free repair for covered defects, followed by limited labor and maintenance coverage.',
+ "returns": 'Request authorization within 15 days of delivery and return the item within the following 15 days. A 15% restocking fee can apply to nondefective returns.',
+ "summary": 'Flat pocket flashlight with white light, UV and a Class 3R green laser.',
+ "fit": 'The longer-running choice of the two featured flashlights on one charge at the 225-lumen floor.',
+ "caveats": ['Built-in battery.', 'Nitecore Store displayed a backorder notice alongside its order button on 2026-12-14.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
