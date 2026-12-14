@@ -13558,6 +13558,22 @@ PRODUCTS = [
  "fit": 'A busy Hum Feeder Duo with a mounting spot that gets direct sun.',
  "caveats": ['Panel only. The feeder is sold separately.', 'Fully charge the camera battery by USB-C before connecting solar.']},
 
+{"slug": 'ugreen-magflow-qi2-25w-3-in-1-foldable-55964',
+ "brand": 'UGREEN',
+ "program": 'cj:ugreen',
+ "category": 'wireless-charger',
+ "name": 'UGREEN MagFlow 3-in-1 Foldable Magnetic Wireless Charger, Qi2 25 W',
+ "model": '55964',
+ "url": 'https://us.ugreen.com/products/ugreen-25w-3-in-1-iphone-charger-stand?variant=41913948438590',
+ "price": 89.99,
+ "verified": '2026-12-14',
+ "specs": [('Phone charging', 'Qi2 25 W peak on an eligible phone'), ('Apple Watch and earbuds', 'Up to 5 W each'), ('Total wireless output', '35 W maximum, rated by UGREEN'), ('In the box', '45 W USB-C wall adapter and 1 m USB-C cable'), ('Design', 'Foldable stand with ThermalGuard')],
+ "warranty": '2-year product warranty',
+ "returns": '30-day returns',
+ "summary": 'A folding station with dedicated wireless charging positions for a phone, Apple Watch and earbuds.',
+ "fit": 'Travelers who want a complete kit with an explicit combined output rating for all three pads.',
+ "caveats": ['The kit qualifies for the under-$100 budget at the sale price. The U.S. store lists $139.99 as the regular price.', 'The 25 W phone figure and 35 W combined figure are UGREEN’s ratings.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
