@@ -13791,383 +13791,410 @@
    "categories": [
     "power-station"
    ],
-   "built": "2026-12-08",
-   "summary": "Shoppers pick a portable power station by battery size first: about 300 Wh for phones and laptops, about 1 kWh as the default, and about 2 kWh or more for a refrigerator or home backup. After that they look at continuous AC watts, a price tier, whether a battery can be added later, and weight. Search suggestions and ChatGPT's follow-up questions are built around those same figures and around uses (home backup, refrigerator, camping, CPAP, RV). Since 2026-12-01 several cheap stations have arrived: EcoFlow's RIVER 260/520 Gen4 ($229/$309, shipping Dec 10), Pecron's F2000LFP (1,920 Wh, 2,400 W, $599) and BLUETTI's Elite 200 mini ($849, sold out at BLUETTI). Several prices have also moved: the Anker C1000 Gen 2 is $579.99 on Amazon, the RIVER 2 is $229, the Elite 400 is $1,499 at BLUETTI and the AC180 has no Amazon stock.",
+   "built": "2026-12-14",
+   "summary": "Shoppers size a station by the load and runtime they need, then narrow by continuous watts, purchase price, carry weight, and whether they can add a battery later. (OutdoorGearLab, GearJunkie, and Google US suggestions, read 2026-12-14: https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station, https://gearjunkie.com/technology/best-portable-power-stations, https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+.) BLUETTI launched the 2,009.6 Wh Elite 200 mini with a dedicated 30 A DC output on December 10, and its US store showed the $799 standalone unit sold out on December 14. (https://www.prnewswire.com/news-releases/bluetti-debuts-the-elite-200-mini-portable-power-station-now-available-in-the-us-302963097.html, https://www.bluettipower.com/products/elite-200-mini-portable-power-station.) EcoFlow retired the DELTA 2 Max from US restocks, while current Dabbsson offers raise the capacity available at $299 and $399 and give the existing under-$500 solar-kit page a stronger second pick. (Read 2026-12-14: https://us.ecoflow.com/products/delta-2-max-portable-power-station, https://www.dabbsson.com/products/600l-portable-power-station, https://www.dabbsson.com/products/1000l-portable-power-station.)",
    "axes": [
     {
      "id": "capacity",
-     "label": "Battery size in watt-hours: how long it runs your things",
+     "label": "Battery size and how long it runs your gear",
      "kind": "number",
      "unit": "Wh",
      "rank": 1,
-     "why": "ChatGPT asked 'what do you want to power, and for how long / is 1 kWh enough' in all 6 chats and split its picks at about 290 Wh, 1 kWh and 2 kWh. OutdoorGearLab gives awards by size class and warns that 'a 2,000 watt-hour power station will not provide you with 2,000 watt-hours of usable AC power'. Google suggests 'best portable power station 2000wh' (read 2026-12-08).",
+     "why": "RJ Spurrier at OutdoorGearLab sizes by the load and time, then measures what comes out. The supplied ChatGPT sample put runtime or battery sizing in all six chats and used roughly 300 Wh, 1 kWh, and 2 kWh to split picks. Google independently suggests 1,000 Wh, 2,000 Wh, 3,000 Wh, and refrigerator use. External sources read 2026-12-14.",
      "sources": [
       "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+2"
+      "https://www.bobvila.com/reviews/best-portable-power-stations/",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+1"
      ],
      "breakpoints": [
       {
+       "value": "100",
+       "why": "Standard FAA rechargeable-lithium limit and the ceiling in IATA's passenger power-bank table. Read 2026-12-14.",
+       "source": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf"
+      },
+      {
        "value": "160",
-       "why": "TSA: with airline approval a passenger may carry up to two spare lithium batteries of 101-160 Wh. A station above 160 Wh cannot fly (read 2026-11-27).",
-       "source": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-more-100-watt-hours"
+       "why": "Upper end of the FAA's carrier-approval exception for larger spare lithium batteries. IATA expressly excludes power banks above 100 Wh. Read 2026-12-14.",
+       "source": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
       },
       {
-       "value": "300",
-       "why": "The phones-and-laptop class. OutdoorGearLab measured 260 Wh from the Jackery Explorer 300 (its Best Buy for Phones and Laptops, 7.1 lb). ChatGPT kept stations of about 290 Wh to small electronics and lights (read 2026-12-08).",
+       "value": "300-class",
+       "why": "OutdoorGearLab puts its Explorer 300 pick with phones and laptops and measured 260 Wh from the original model. Read 2026-12-14.",
        "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
       },
       {
-       "value": "1024",
-       "why": "The default class. OutdoorGearLab measured 890 Wh from the 1,024 Wh Anker C1000 Gen 2 (Best Value for Most People). ChatGPT counted about 800-890 Wh usable for its 1 kWh picks (read 2026-12-08).",
+       "value": "500-class",
+       "why": "Google completes 500 Wh, and this tier gives buyers a capacity step above the one-hand 256–288 Wh models. EcoFlow's 512 Wh US unit pairs that step with a 500 W inverter. Read 2026-12-14.",
+       "source": "https://us.ecoflow.com/products/river-520-gen-4"
+      },
+      {
+       "value": "1000-class",
+       "why": "OutdoorGearLab measured 890 Wh from its 1,024 Wh value pick, or about 8.9 hours at a steady 100 W from the measured energy. Read 2026-12-14.",
        "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
       },
       {
-       "value": "2000",
-       "why": "The refrigerator-outage class. Bob Vila's Best Overall (BLUETTI Elite 200 V2) ran a full-size refrigerator for over 30 hours, and its Best for Camping (Dabbsson 2000L) ran a fridge and freezer for 24 hours. OutdoorGearLab measured 1,710 Wh from the 2,042 Wh Jackery 2000 v2 (read 2026-12-08). Google suggests 'best portable power station 2000wh'.",
+       "value": "2000-class",
+       "why": "A useful starting class for a full day of refrigerator backup. Bob Vila ran a full-size refrigerator and freezer for 24 hours in its Dabbsson 2000L test. Read 2026-12-14.",
        "source": "https://www.bobvila.com/reviews/best-portable-power-stations/"
       },
       {
-       "value": "3072",
-       "why": "The home-backup class: the EcoFlow DELTA 3000 Gen4, Dabbsson 3000L, Nature's Generator L3600 and Pecron F3000LFP are all 3,072 Wh. Google suggests 'best portable power station 3000wh' (read 2026-12-01).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+3"
-      },
-      {
-       "value": "5000",
-       "why": "Where a single unit carries 240 V: the Jackery Explorer 5000 Plus (5,040 Wh, 7,200 W at 240 V) and the EcoFlow TITAN 5000 Plus (5,017.6 Wh, 120/240 V) (Amazon, read 2026-12-08).",
-       "source": "https://www.amazon.com/dp/B0DFGLG35L"
+       "value": "3000-class",
+       "why": "A searched home-backup size. Ian Bell tested the 3,072 Wh DELTA 3000 Gen4 as a movable 120 V backup unit with a 3,600 W inverter. Read 2026-12-14.",
+       "source": "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/"
       }
      ]
     },
     {
      "id": "watts",
-     "label": "Continuous AC output: the biggest appliance it can run",
+     "label": "Continuous AC watts and appliance startup headroom",
      "kind": "number",
      "unit": "W",
      "rank": 2,
-     "why": "ChatGPT split its picks at 300, 600, 1,500, 1,800, 2,000, 2,400 and 2,600 W. Google suggests 'best portable power station 2000w', '2000 watts' and '2400w' (read 2026-12-08). Bob Vila's sizing rule is that the appliance's wattage must not exceed the station's running wattage.",
+     "why": "GearJunkie's Karuna Eberl and Nick Belcaster weight power output most heavily and run appliances to the point where the inverter trips. Google suggests 1,500 W, 1,800 W, 2,000 W, and 2,400 W. Read 2026-12-14.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+2",
-      "https://www.bobvila.com/reviews/best-portable-power-stations/"
+      "https://gearjunkie.com/technology/best-portable-power-stations/",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+1",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+2"
      ],
      "breakpoints": [
       {
        "value": "300",
-       "why": "Electronics only. ChatGPT kept 300 W stations to small electronics and lights, not a kettle. OutdoorGearLab says the Jackery 300 'won't be a great value if your goal is to power higher-wattage devices' (read 2026-12-08).",
+       "why": "A small-electronics inverter tier. Tobias Rieder ran a laptop, cooler, and TV on a 300 W unit in Hartware's European-model test. Read 2026-12-14.",
+       "source": "https://www.hartware.de/2026/12/10/ecoflow-river-260-gen4-powerstation-im-test/3/"
+      },
+      {
+       "value": "1500",
+       "why": "A real appliance load used in OutdoorGearLab's sizing table, including a space heater. Read 2026-12-14.",
        "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
       },
       {
        "value": "1800",
-       "why": "A standard US NEMA 5-15 outlet is 15 A, which is 1,800 W at 120 V: the ceiling for plug-in household appliances (read 2026-11-27).",
-       "source": "https://en.wikipedia.org/wiki/NEMA_connector"
+       "why": "120 V × 15 A is the nominal apparent-power ceiling of a 15 A connection. The load, receptacle, inverter and applicable continuous-load limits all matter. Read 2026-12-14.",
+       "source": "https://www.eaton.com/content/dam/eaton/products/wiring-devices-and-connectivity/wiring-devices/switches/standard-grade-switches/rbg-b-sec.pdf#page=45"
       },
       {
        "value": "2000",
-       "why": "A searched figure ('best portable power station 2000w', read 2026-12-08). ChatGPT's default 1 kWh pick 'can run a 2,000W appliance'.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+2"
+       "why": "An explicit Google completion and a real inverter step in the 1 kWh class. Anker specifies 2,000 W continuous for its C1000 Gen 2. Read 2026-12-14.",
+       "source": "https://www.ankersolix.com/products/c1000-gen2"
       },
       {
        "value": "2400",
-       "why": "NEMA 5-20 is the 20 A household outlet: 2,400 W at 120 V. Google suggests 'best portable power station 2400w' (read 2026-12-08), and ChatGPT used 2,400 W as its 'step up for outages'.",
-       "source": "https://en.wikipedia.org/wiki/NEMA_connector"
+       "why": "120 V × 20 A is the nominal ceiling at the 5-20 connection, subject to the station's per-outlet rating and load. Google independently suggests 2,400 W. Read 2026-12-14.",
+       "source": "https://www.eaton.com/content/dam/eaton/products/wiring-devices-and-connectivity/wiring-devices/nema-straightblade/power-devices/fmr-nema-tt30-spec-sheet-td620071en.pdf"
       },
       {
        "value": "3600",
-       "why": "TT-30 is the 120 V 30 A RV standard: 3,600 W, so a station must deliver 3,600 W to supply full 30 A service (read 2026-11-27).",
-       "source": "https://en.wikipedia.org/wiki/NEMA_connector"
+       "why": "Full nominal 120 V, 30 A RV output takes 3,600 W at the RV receptacle. The station must support that current on the individual port. Read 2026-12-14.",
+       "source": "https://store.leviton.com/products/30-amp-125-volt-nema-tt-30r-2p-3w-flush-mtg-receptacle-straight-blade-industrial-grade-7313-s00"
       }
      ]
     },
     {
      "id": "price",
-     "label": "Price ceiling",
+     "label": "What the exact station or kit costs",
      "kind": "price",
      "unit": "$",
      "rank": 3,
-     "why": "Google's completions for 'best portable power station under' are $500, 300, 200, 100, 1000, 400 and 150, in that order (read 2026-12-08). ChatGPT weighed a $71 saving against weight and output.",
+     "why": "Google's US price completions include $500, $100, $300, $200, $1,000, $400 and $150 in that order. GearJunkie's buying guide weighs price alongside capacity, ports and recharge rate. Read 2026-12-14.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+",
+      "https://gearjunkie.com/technology/best-portable-power-stations/"
      ],
      "breakpoints": [
       {
        "value": "100",
-       "why": "A searched tier. No AC-outlet station from a known brand could be sourced at $100 or less on 2026-12-08.",
+       "why": "Explicit search tier. Treat it as a price filter with an AC-outlet requirement stated up front. Read 2026-12-14.",
        "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
       },
       {
        "value": "150",
-       "why": "A searched tier, and the first one with LiFePO4 and an AC outlet: ALLPOWERS VOLIX P300 at $139 and BLUETTI Elite 10 Mini at $129.99 (stores, read 2026-12-08).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+       "why": "Gets a 128 Wh LFP station with AC output or buys a preorder for the 256 Wh VOLIX. Read 2026-12-14.",
+       "source": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station"
       },
       {
        "value": "200",
-       "why": "A searched tier. The EcoFlow RIVER 2 has left it ($229 on Amazon, read 2026-12-08). The 256 Wh VOLIX P300 and the DC-only EcoFlow TRAIL 300 DC ($149) remain.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+       "why": "Gets an orderable 256 Wh, 300 W AC station at $159 from ALLWEI. Read 2026-12-14.",
+       "source": "https://www.allweipower.com/products/allwei-300w-256wh-power-station"
       },
       {
        "value": "300",
-       "why": "A searched tier covering the 256-293 Wh LFP class: RIVER 260 Gen4 $229, Jackery Explorer 300 $289, Elite 30 V2 $289.99-$299.99. The 512 Wh RIVER 520 Gen4 misses it at $309 (read 2026-12-08).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+       "why": "The Dabbsson 600L puts 768 Wh and 600 W of AC output at $299, well above the battery size of the small carry picks at similar prices. Read 2026-12-14.",
+       "source": "https://www.dabbsson.com/products/600l-portable-power-station"
       },
       {
        "value": "400",
-       "why": "A searched tier. A full 1 kWh fits under it only through codes or small brands: ALLPOWERS P1800 at $395.10 with DEALECTRIC10 ($439 store), BLUETTI Elite 100 mini at $379.05, Pecron F1000LFP (960 Wh) at $369 on Amazon.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+       "why": "The 1,008 Wh Dabbsson 1000L and BLUETTI's 1 kWh-class Elite 100 mini both list at $399. Read 2026-12-14.",
+       "source": "https://www.dabbsson.com/products/1000l-portable-power-station"
       },
       {
        "value": "500",
-       "why": "The top searched tier. On 2026-12-08 it holds the 1 kWh stations with 1,800-2,000 W (DELTA 3 Classic $479, OUPES Mega 1 Lite $489, AC180 $499 on pre-order) and the 1,536 Wh DYNESS at $499.99. The Anker C1000 Gen 2 is outside it ($579.99 on Amazon).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+       "why": "Gets a 1,024 Wh station with a 1,800 W inverter and a real 100 W solar panel in the $478 ALLPOWERS kit. Read 2026-12-14.",
+       "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-100w-solar-panel"
       },
       {
        "value": "1000",
-       "why": "A searched tier: 2 kWh stations with 2,200-2,600 W (Pecron F2000LFP $599, Dabbsson 2000L $659, Growatt 2000 PRO $799, Elite 200 mini $849, DELTA 3 Max $899, Elite 200 V2 $949) (read 2026-12-08).",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+under+"
+       "why": "Gets 2 kWh and 2,400 W with an expansion path, or a 2 kWh kit with an included panel. Read 2026-12-14.",
+       "source": "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w"
       }
      ]
     },
     {
      "id": "expandable",
-     "label": "Takes an extra battery later",
+     "label": "Whether you can add a battery later",
      "kind": "feature",
      "unit": "",
      "rank": 4,
-     "why": "ChatGPT asked 'Do you want to add battery capacity later?' in all 6 chats. It sent buyers who might expand to the EcoFlow DELTA 3 Plus (expandable to about 5 kWh) and named 'no expansion battery' as the main drawback of its Anker default.",
+     "why": "The supplied ChatGPT sample used future expansion in all six chats. TechRadar treats it as a reason to pick the DELTA 3 Plus. EcoFlow's own listings distinguish it from the Classic. Read 2026-12-14.",
      "sources": [
-      "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
+      "https://www.techradar.com/best/portable-power-stations",
+      "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
+      "https://us.ecoflow.com/products/delta-3-classic-portable-power-station"
      ],
      "breakpoints": [
       {
-       "value": "yes",
-       "why": "The DELTA 3 and DELTA 3 Plus take extra batteries to about 5 kWh. The Anker C1000 Gen 2, Jackery 1000 v2 and DELTA 3 Classic do not (EcoFlow store, read 2026-12-01). The Growatt INFINITY 2000 PRO expands to 6,144 Wh (Growatt store, read 2026-12-08).",
-       "source": "https://www.growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"
+       "value": "accepts a compatible extra battery",
+       "why": "Buying a 1 kWh DELTA 3 Plus preserves a path to about 5 kWh with compatible batteries. The exact battery determines the expansion ceiling and cost. Read 2026-12-14.",
+       "source": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
       }
      ]
     },
     {
      "id": "weight",
-     "label": "Weight you can carry",
+     "label": "What you can comfortably lift and carry",
      "kind": "number",
      "unit": "lb",
      "rank": 5,
-     "why": "ChatGPT asked whether weight matters more than output in 4 of 6 chats (8 lb, 23.8 lb, about 25 lb, 44.7 lb). OutdoorGearLab calls the 25.2 lb Anker 'perfect for carrying into a campsite' and lists 39 lb as a con for the Jackery 2000 v2 (read 2026-12-08).",
+     "why": "OutdoorGearLab weighs each station and rates portability. A travel-trailer shopper independently set a 60 lb lifting ceiling. Read 2026-12-14.",
      "sources": [
-      "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+      "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+      "https://www.reddit.com/r/Ecoflow_community/comments/1y9k10i/is_the_ecoflow_delta_gen_4_3000_right_for_us/"
      ],
      "breakpoints": [
       {
-       "value": "8",
-       "why": "One-hand class: OutdoorGearLab weighed the Jackery Explorer 300 at 7.1 lb. The RIVER 260 Gen4 is about 6.6 lb (Notebookcheck, 2026-12-03).",
+       "value": "8-class",
+       "why": "The one-hand class, exemplified by the 7.1 lb original Explorer 300 in OutdoorGearLab's measurements. Read 2026-12-14.",
        "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
       },
       {
-       "value": "25",
-       "why": "The 1 kWh class one person carries: OutdoorGearLab weighed the Anker C1000 Gen 2 at 25.2 lb (read 2026-12-08). BLUETTI gives 25 lb for the Elite 100 V2.",
+       "value": "25-class",
+       "why": "A practical comparison for 1 kWh cooling and camping loads. OutdoorGearLab measured 24.4 lb, 25.0 lb and 25.2 lb for the Jackery 1000 v2, BLUETTI Elite 100 V2 and Anker C1000 Gen 2. Read 2026-12-14.",
        "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
       },
       {
-       "value": "40",
-       "why": "2 kWh stations: OutdoorGearLab lists 39 lb (Jackery 2000 v2) as 'somewhat heavy'. Bob Vila weighed the Dabbsson 2000L at 41 lb (read 2026-12-08).",
-       "source": "https://www.bobvila.com/reviews/best-portable-power-stations/"
-      },
-      {
-       "value": "57",
-       "why": "3 kWh with handles: Digital Trends gives 57.3 lb for the DELTA 3000 Gen4 (read 2026-12-01). OutdoorGearLab calls the 114.1 lb DELTA Pro 3 'better suited to a semi-permanent location' (read 2026-12-08).",
+       "value": "60",
+       "why": "A shopper's stated lifting ceiling. The 57.3 lb DELTA 3000 Gen4 fits it, and Ian Bell found moving the 67.5 lb DELTA 3800 Gen4 more cumbersome. Read 2026-12-14.",
        "source": "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/"
       }
      ]
     },
     {
      "id": "outlet",
-     "label": "Outlet type: 30 A RV plug or 240 V",
-     "kind": "feature",
+     "label": "The plug and voltage your equipment takes",
+     "kind": "fit",
      "unit": "",
      "rank": 6,
-     "why": "Google suggests 'best portable power station with 30 amp plug', 'for rv' and '240v' (read 2026-12-08).",
+     "why": "Google completes both 30 amp RV plug and 240 V. GearJunkie's guide distinguishes high-current DC for vans from RV AC, and Digital Trends flags 240 V loads as the reason to step up from a 120 V model. Read 2026-12-14.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+with+"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+3",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+2",
+      "https://gearjunkie.com/technology/best-portable-power-stations/"
      ],
      "breakpoints": [
       {
-       "value": "TT-30",
-       "why": "The 120 V 30 A RV standard; full service needs 3,600 W behind it (read 2026-11-27).",
-       "source": "https://en.wikipedia.org/wiki/NEMA_connector"
+       "value": "TT-30R",
+       "why": "The North American 30 A travel-trailer receptacle is on the 120 V side. A TT-30-shaped outlet can still have a lower inverter or receptacle limit. Read 2026-12-14.",
+       "source": "https://store.leviton.com/products/30-amp-125-volt-nema-tt-30r-2p-3w-flush-mtg-receptacle-straight-blade-industrial-grade-7313-s00"
       },
       {
-       "value": "240 V",
-       "why": "NEMA 14-30, L14-30 and 14-50 are 250 V connectors for dryers, generator inlets and 50 A RV service, and a 120 V-only station cannot feed them. Digital Trends tells well-pump and central-air buyers to skip the 120 V DELTA Gen4 (read 2026-12-01).",
+       "value": "240 V from one unit",
+       "why": "Required where the appliance nameplate calls for 240 V. The 120 V-only DELTA Gen4 models illustrate why aggregate inverter watts cannot decide this fit. Read 2026-12-14.",
        "source": "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/"
+      },
+      {
+       "value": "12 V / 30 A DC",
+       "why": "A dedicated high-current DC outlet can supply compatible RV distribution loads. Growatt provides a 30 A Anderson output alongside its separate TT-30 AC receptacle. Read 2026-12-14.",
+       "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station"
+      },
+      {
+       "value": "100 W USB-C PD at 20 V / 5 A",
+       "why": "Starlink specifies this profile for the original Mini with its USB-C-to-barrel cable. The USB-C power-source rating determines compatibility. Read 2026-12-14.",
+       "source": "https://starlink.com/public-files/specification_sheet_mini.pdf#page=3"
       }
      ]
     },
     {
      "id": "solar",
-     "label": "Solar: kit included and how much solar it takes in",
-     "kind": "number",
-     "unit": "W",
+     "label": "Panels included and how much solar the station accepts",
+     "kind": "fit",
+     "unit": "",
      "rank": 7,
-     "why": "'best portable power station with solar panel' is the first 'with' suggestion and appears in the bare-stem list (read 2026-12-08). ChatGPT asked how buyers will recharge in 3 of 6 chats and picked the Elite 100 V2 for its 1,000 W solar input. Our under-$500 kit page drew 31 visits and 17 clicks, the most in this cluster.",
+     "why": "Google completes with solar panel on the broad query. GearJunkie separates the panel rating from the station's actual MPPT limits. Read 2026-12-14.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+with+"
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+with+",
+      "https://gearjunkie.com/technology/best-portable-power-stations/"
      ],
      "breakpoints": [
       {
-       "value": "1000",
-       "why": "BLUETTI: the Elite 100 V2's 1,000 W solar input gives a 'full charge in 70 mins' on a 1 kWh battery (store, read 2026-12-08).",
-       "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station"
-      }
-     ]
-    },
-    {
-     "id": "ups",
-     "label": "Switchover time when the grid drops (UPS)",
-     "kind": "number",
-     "unit": "ms",
-     "rank": 8,
-     "why": "Google suggests 'best portable power station with ups' (read 2026-12-08). Makers now print switchover times on budget units: the RIVER 260/520 Gen4 claim under 10 ms (Notebookcheck 2026-12-03).",
-     "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+portable+power+station+with+"
-     ],
-     "breakpoints": [
-      {
-       "value": "10",
-       "why": "The figure makers give for computers and medical devices: BLUETTI Elite 100 V2 '10ms UPS Backup ... for medical devices, servers', Elite 30 V2 '≤10ms' (store, read 2026-12-08). Growatt gives <15 ms and ALLPOWERS 15 ms, so they miss it.",
-       "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station"
-      }
-     ]
-    },
-    {
-     "id": "recharge",
-     "label": "Recharge time from a wall outlet",
-     "kind": "number",
-     "unit": "h",
-     "rank": 9,
-     "why": "ChatGPT quoted the Anker's claimed 49 min and measured 56 min as part of its default pick. OutdoorGearLab tabulates AC recharge hours for every pick (read 2026-12-08).",
-     "sources": [
-      "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
-     ],
-     "breakpoints": [
-      {
-       "value": "1",
-       "why": "Under an hour separates the fast 1 kWh stations. OutdoorGearLab timed the Anker C1000 Gen 2 at 0.8 h, the DELTA 3 and DJI 1000 V2 at 0.9 h, and the Elite 100 V2 at 1.8 h (read 2026-12-01; Anker 0.8 h re-read 2026-12-08).",
-       "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+       "value": "panel included",
+       "why": "The exact kit supplies a panel and the matching cable. The $478 P1800 kit includes the SE100 and PV connection cable. Read 2026-12-14.",
+       "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-100w-solar-panel"
       },
       {
-       "value": "2",
-       "why": "A 15 A outlet gives at most 1,800 W, so a 3 kWh station needs about two hours. Digital Trends measured 1.89 h for the DELTA 3000 Gen4 (read 2026-12-01).",
-       "source": "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/"
+       "value": "1000 W input",
+       "why": "For a roughly 1 kWh battery, this moves ideal solar refill toward an hour. The Elite 100 V2 requires a suitable array on one input to reach its rating. Read 2026-12-14.",
+       "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station"
       }
      ]
     },
     {
      "id": "usable",
-     "label": "Energy that actually comes out",
+     "label": "Energy actually delivered at the outlet",
      "kind": "number",
-     "unit": "%",
-     "rank": 10,
-     "why": "OutdoorGearLab: 'None of the products we tested actually delivers usable AC power output that matches their claimed capacity' (read 2026-12-08). ChatGPT sized runtimes on 85% or on measured 890 Wh.",
+     "unit": "Wh",
+     "rank": 8,
+     "why": "OutdoorGearLab measures outlet energy and Hartware shows why AC and USB-C figures from the same pack differ. Use the buyer's runtime requirement as the cutoff. Read 2026-12-14.",
      "sources": [
-      "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+      "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+      "https://www.hartware.de/2026/12/10/ecoflow-river-260-gen4-powerstation-im-test/3/"
      ],
      "breakpoints": [
       {
-       "value": "87",
-       "why": "OutdoorGearLab measured 890 Wh from the 1,024 Wh Anker C1000 Gen 2 (87%) and 1,710 Wh from the 2,042 Wh Jackery 2000 v2 (84%) (read 2026-12-08).",
+       "value": "800",
+       "why": "A steady 100 W load for eight hours needs 800 Wh delivered. OutdoorGearLab measured 870–910 Wh across several named 1 kWh-class stations at its test load. Read 2026-12-14.",
        "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
       }
      ]
     },
     {
-     "id": "cycles",
-     "label": "Battery chemistry and cycle life",
+     "id": "recharge",
+     "label": "Time from empty to full on wall power",
      "kind": "number",
-     "unit": "cycles",
-     "rank": 11,
-     "why": "ChatGPT told first-time buyers to look for an LFP battery. GearJunkie gives an LFP floor (read 2026-11-27).",
+     "unit": "h",
+     "rank": 9,
+     "why": "OutdoorGearLab times 0–100% wall recharge and treats it as a practical difference for short charging windows. Read 2026-12-14.",
      "sources": [
-      "https://gearjunkie.com/technology/best-portable-power-stations"
+      "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+      "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/"
      ],
      "breakpoints": [
       {
-       "value": "3000",
-       "why": "The LFP floor GearJunkie gives (read 2026-11-27). NMC stations such as the ALLPOWERS S2000 Pro (2,500+) and the Jackery Explorer 300 fall below it.",
-       "source": "https://gearjunkie.com/technology/best-portable-power-stations"
+       "value": "1",
+       "why": "OutdoorGearLab timed the Anker C1000 Gen 2 at 0.8 h and the EcoFlow DELTA 3 and DJI Power 1000 V2 at 0.9 h. Read 2026-12-14.",
+       "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+      },
+      {
+       "value": "2",
+       "why": "A two-hour charging window can nearly or fully refill some 3 kWh stations. Ian Bell timed the DELTA 3000 Gen4 at 1.89 hours to full. Read 2026-12-14.",
+       "source": "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/"
+      }
+     ]
+    },
+    {
+     "id": "ups",
+     "label": "How fast backup power takes over",
+     "kind": "number",
+     "unit": "ms",
+     "rank": 10,
+     "why": "Schneider's line-interactive Smart-UPS transfer times run up to 10 ms depending on settings. Hartware tested whether connected equipment stayed on during grid loss. These sources support a comparison threshold and a separate device-level test. Read 2026-12-14.",
+     "sources": [
+      "https://www.se.com/ie/en/faqs/FAQ000268416/",
+      "https://www.hartware.de/2026/12/10/ecoflow-river-260-gen4-powerstation-im-test/3/"
+     ],
+     "breakpoints": [
+      {
+       "value": "10",
+       "why": "A reasonable screening cutoff for a fast transfer. The device's ride-through and any USB shutdown protocol require their own checks. Read 2026-12-14.",
+       "source": "https://www.se.com/ie/en/faqs/FAQ000268416/"
+      }
+     ]
+    },
+    {
+     "id": "cold_charge",
+     "label": "Whether it can recharge when the battery is below freezing",
+     "kind": "feature",
+     "unit": "",
+     "rank": 11,
+     "why": "Outdoor charging can stop while discharge remains supported. The Pioneer Na maker page specifies separate limits. Read 2026-12-14.",
+     "sources": [
+      "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na"
+     ],
+     "breakpoints": [
+      {
+       "value": "below 0°C",
+       "why": "The thermal cutoff is a buy-or-pass feature when the station must refill outdoors in winter. BLUETTI specifies charging down to −15°C and discharging down to −25°C for Pioneer Na. Read 2026-12-14.",
+       "source": "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na"
+      }
+     ]
+    },
+    {
+     "id": "cycles",
+     "label": "Battery chemistry and capacity retained after cycling",
+     "kind": "fit",
+     "unit": "",
+     "rank": 12,
+     "why": "GearJunkie compares battery chemistry for buyers who expect repeated use. The remaining-capacity endpoint controls whether cycle figures are comparable. Read 2026-12-14.",
+     "sources": [
+      "https://gearjunkie.com/technology/best-portable-power-stations/",
+      "https://www.ankersolix.com/products/c1000-gen2",
+      "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w"
+     ],
+     "breakpoints": [
+      {
+       "value": "80% retained",
+       "why": "A usable comparison endpoint. Anker's C1000 Gen 2 rating uses 80%, while ALLWEI publishes its PPS2400 rating at 70%+. Read 2026-12-14.",
+       "source": "https://www.ankersolix.com/products/c1000-gen2"
       }
      ]
     },
     {
      "id": "jump",
-     "label": "Can jump-start a car",
+     "label": "Whether it has a dedicated vehicle battery connection",
      "kind": "feature",
      "unit": "",
-     "rank": 12,
-     "why": "A niche yes/no feature that settles the purchase for drivers who need it.",
+     "rank": 13,
+     "why": "The VTOMAN review includes a vehicle-starting connection as a distinct feature. The maker specifies supported engines and the cable for the FlashSpeed 2400. Read 2026-12-14.",
      "sources": [
-      "https://www.vtoman.com/products/vtoman-jumper-cable-for-vtoman-power-station"
+      "https://www.phonearena.com/reviews/vtoman-flashspeed-1500-review_id7282",
+      "https://vtoman.com/products/flashspeed-2400-portable-power-station?variant=46927880618153"
      ],
      "breakpoints": [
       {
-       "value": "yes",
-       "why": "A 12 V jump-start port plus VTOMAN's jumper cable starts a 12 V vehicle (VTOMAN US store, read 2026-11-27).",
-       "source": "https://www.vtoman.com/products/vtoman-jumper-cable-for-vtoman-power-station"
+       "value": "12 V vehicle jump support",
+       "why": "Buyers need the correct clamps and a maker-supported starting procedure. VTOMAN rates the FlashSpeed 2400 for up to 8 L gas or 6 L diesel. Read 2026-12-14.",
+       "source": "https://vtoman.com/products/flashspeed-2400-portable-power-station?variant=46927880618153"
       }
      ]
     }
    ],
-   "rules": "Rated Wh is not usable Wh. OutdoorGearLab measured 84-87% at the outlet, and ChatGPT sizes runtimes on about 85%, so runtime claims should be built on a named test or on 85% of rated capacity, stated as such. Continuous watts decide what an appliance can run. BLUETTI 'Power Lifting', EcoFlow 'X-Boost' and Growatt 'Watt+' run resistive loads only and must never rank a station on watts. Surge figures differ between a maker's own pages (ALLPOWERS R2500 V2 gives 4,000 and 5,000 W; Dabbsson 3000L gives 6,000 and 5,000 W), so quote the spec table and name it. A TT-30 outlet does not mean 30 A service unless 3,600 W stands behind it. '240 V' must be a single-unit outlet, not two units on a hub. Cycle ratings use different end points (70%, 80%, Anker's 60%), so only compare like with like. Price tiers are the maker's store price or the code price through our link, read the same day. Many partner stations are pre-orders, and the ship date belongs in the notes. Amazon BLUETTI and DJI listings change variant: check the title (our DJI 1000 V2 ASIN now resolves to a car cable).",
+   "rules": "Researchers start with the buyer's devices, average watts, startup demand and required runtime. They use measured outlet energy at a stated load and keep AC, USB-C and regulated DC tests separate. Continuous inverter watts, individual receptacle limits, startup surge duration and resistive boost are separate specs. A TT-30 connection needs its published amperage, and a single-unit 240 V recommendation needs the exact outlet and voltage mode. Solar comparisons use the included panel variant, its operating voltage, open-circuit voltage and the controller's current cap. Wall charging uses the same start and finish percentages. UPS transfer, bypass capacity and USB shutdown signaling each require separate evidence. Cycle counts need a retained-capacity endpoint. Researchers use the US maker offer for the exact variant and distinguish orderable preorders, sellouts, member pricing and public prices. Amazon requires a live new offer within 15% of the maker price. External evidence in this map was read on 2026-12-14. Traffic, chat frequencies and record slugs come from the supplied Dealectric brief.",
    "news": [
     {
-     "date": "2026-12-01",
-     "what": "EcoFlow RIVER 260 Gen4 (256 Wh, 300 W) and RIVER 520 Gen4 (512 Wh, 500 W) go on pre-order at $229 and $309 (lists $399/$569), shipping Dec 10; LFP, 6,000 cycles, <10 ms UPS (Notebookcheck 12-03). Amazon matches: B0HNSDT43F $229, B0HNSNM6DP $309 (read 12-08).",
-     "source": "https://electrek.co/2026/12/01/ecoflow-river-260-river-520-gen4-power-stations-greenworks-snow-shovel-blowers-more"
+     "date": "2026-12-09",
+     "what": "Willrun reports seeing EcoFlow's US no-restock notice on December 9, effective December 8. On December 14 all checked DELTA 2 Max variants were unavailable, and the 2,048 Wh, 2,400 W DELTA 3 Max was orderable at $899. https://willitrunpower.com/guides/ecoflow-vs-jackery-vs-bluetti/, https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
+     "source": "https://us.ecoflow.com/products/delta-2-max-portable-power-station"
     },
     {
-     "date": "2026-12-03",
-     "what": "BLUETTI Elite 200 mini (2,009.6 Wh, 1,500 W) due in the US Dec 8. The BLUETTI store lists it at $849, not available, and Amazon sells it at $849.",
-     "source": "https://stationarena.com/new-releases"
+     "date": "2026-12-10",
+     "what": "BLUETTI announced the US Elite 200 mini at $799 launch pricing, with 2,009.6 Wh, 1,500 W and 12 V / 30 A Anderson. The US standalone variant was sold out at the December 14 read. https://www.bluettipower.com/products/elite-200-mini-portable-power-station?variant=51070774477019",
+     "source": "https://www.prnewswire.com/news-releases/bluetti-debuts-the-elite-200-mini-portable-power-station-now-available-in-the-us-302963097.html"
     },
     {
-     "date": "2026-12-04",
-     "what": "Pecron F2000LFP (1,920 Wh, 2,400 W, 1,800 W charging, 1,200 W solar) listed at $599 at Pecron and on Amazon (B0HTQB4NN1).",
-     "source": "https://www.pecron.com/products/pecron-f2000lfp-portable-power-station-2400w-1920wh"
+     "date": "2026-12-10",
+     "what": "Hartware's Tobias Rieder measured 210 Wh AC at about 145 W and 235 Wh USB-C at about 90 W from a European RIVER 260 Gen4. His network rack stayed online during transfer tests. US listing and review read December 14. https://us.ecoflow.com/products/river-260-gen-4",
+     "source": "https://www.hartware.de/2026/12/10/ecoflow-river-260-gen4-powerstation-im-test/3/"
     },
     {
-     "date": "2026-12-08",
-     "what": "BLUETTI Elite 400 store price is $1,499 (our record read $1,399 on 12-07).",
-     "source": "https://www.bluettipower.com/products/elite-400-portable-power-station"
+     "date": "2026-12-14",
+     "what": "The DELTA 3 Classic base unit was $529 at the maker at this read. The orderable $499 offer was the charger bundle, while the $499 gray standalone was unavailable. The December 8 map carried a $479 price.",
+     "source": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station"
     },
     {
-     "date": "2026-12-08",
-     "what": "BLUETTI AC180 on Amazon shows $549 with a delivery date only (no stock), while bluettipower.com is $499 on pre-order to Dec 24.",
-     "source": "https://computingforgeeks.com/power-station-prices/"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Amazon price moves since the 12-01 map: Anker C1000 Gen 2 $579.99 (was $549.99), EcoFlow RIVER 2 $229 (was $179.99), DELTA 3 Ultra $1,499 (was $1,369 on 12-03).",
-     "source": "https://www.amazon.com/dp/B0FN7MSY4L"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "DJI Power 1000 V2 is sold out at DJI ($699). On Amazon it appears only as a $539.99 car-charging combo (B0HQNKT1R7), and our record's ASIN B0H2MFBDZL is a car cable.",
-     "source": "https://store.dji.com/product/dji-power-1000-v2"
+     "date": "2026-12-14",
+     "what": "The DELTA 3000 Gen4 base unit was $1,499 after the $1,299 early-bird window Ian Bell dated through December 7. Its maker page showed two February shipping estimates at the December 14 read. https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/",
+     "source": "https://us.ecoflow.com/products/delta-3000-gen4"
     }
    ],
    "field": [
-    {
-     "product": "ALLPOWERS VOLIX P300",
-     "brand": "ALLPOWERS",
-     "id": "allpowers-volix-p300-256wh",
-     "link_kind": "program",
-     "url": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
-     "price": 139.0,
-     "price_note": "$139.00 ($125.10 with DEALECTRIC10, cart test 2026-12-07)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "256 Wh LiFePO4",
-      "watts": "300 W (600 W surge)",
-      "price": "$125.10 via code",
-      "cycles": "4,000+"
-     }
-    },
     {
      "product": "BLUETTI Elite 10 Mini",
      "brand": "BLUETTI",
@@ -14175,60 +14202,61 @@
      "link_kind": "program",
      "url": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station",
      "price": 129.99,
-     "price_note": "$129.99 ($123.50 with DEALECTRIC)",
-     "price_read": "2026-12-08",
+     "price_note": "$129.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "128 Wh LiFePO4",
-      "watts": "200 W",
-      "ups": "10 ms (BLUETTI)",
+      "capacity": "128",
+      "watts": "200",
+      "ups": "10",
       "cycles": "3,000+ to 80%"
      }
     },
     {
-     "product": "EcoFlow TRAIL 300 DC",
-     "brand": "EcoFlow",
-     "id": "ecoflow-trail-300-dc",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FDQGHXP8",
-     "price": 149.0,
-     "price_note": "$149.00",
-     "price_read": "2026-12-08",
+     "product": "ALLPOWERS VOLIX P300",
+     "brand": "ALLPOWERS",
+     "id": "allpowers-volix-p300-256wh",
+     "link_kind": "program",
+     "url": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
+     "price": 139.0,
+     "price_note": "$139.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "288 Wh",
-      "watts": "no AC outlet (DC only, 300 W)"
+      "capacity": "256",
+      "watts": "300",
+      "availability": "Preorder, dispatch from 2027-01-15"
+     }
+    },
+    {
+     "product": "ALLWEI PPS300-4",
+     "brand": "ALLWEI",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.allweipower.com/products/allwei-300w-256wh-power-station",
+     "price": 159.0,
+     "price_note": "$159.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "256",
+      "watts": "300",
+      "solar": "100 W kit $289"
      }
     },
     {
      "product": "EcoFlow RIVER 260 Gen4",
      "brand": "EcoFlow",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0HNSDT43F",
+     "link_kind": "store-no-record",
+     "url": "https://us.ecoflow.com/products/river-260-gen-4",
      "price": 229.0,
      "price_note": "$229.00",
-     "price_read": "2026-12-08",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "256 Wh LiFePO4",
-      "watts": "300 W (600 W surge)",
-      "weight": "about 6.6 lb",
-      "ups": "<10 ms (EcoFlow via Notebookcheck)",
-      "cycles": "6,000"
-     }
-    },
-    {
-     "product": "Jackery Explorer 300",
-     "brand": "Jackery",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B082TMBYR6",
-     "price": 289.0,
-     "price_note": "$289.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "292 Wh",
-      "watts": "300 W",
-      "weight": "7.1 lb (OutdoorGearLab)",
-      "usable": "260 Wh measured"
+      "capacity": "256",
+      "watts": "300",
+      "weight": "6.6",
+      "outlet": "Dedicated USB-C 140 W, including 20 V / 5 A",
+      "ups": "<10 claimed",
+      "solar": "110 W with optional XT60-to-USB-C cable"
      }
     },
     {
@@ -14237,31 +14265,46 @@
      "id": "bluetti-elite-30-v2",
      "link_kind": "program",
      "url": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station",
-     "price": 299.99,
-     "price_note": "$299.99 grey / $289.99 other colours ($285.00 with DEALECTRIC on grey)",
-     "price_read": "2026-12-08",
+     "price": 289.99,
+     "price_note": "$289.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "288 Wh LiFePO4",
-      "watts": "600 W (1,500 W lifting)",
-      "ups": "≤10 ms, 980 W bypass",
-      "cycles": "3,000+"
+      "capacity": "288",
+      "watts": "600",
+      "outlet": "USB-C 140 W and 100 W",
+      "ups": "≤10 claimed"
      }
     },
     {
-     "product": "EcoFlow RIVER 520 Gen4",
-     "brand": "EcoFlow",
+     "product": "Dabbsson 600L",
+     "brand": "Dabbsson",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0HNSNM6DP",
-     "price": 309.0,
-     "price_note": "$309.00",
-     "price_read": "2026-12-08",
+     "link_kind": "none",
+     "url": "https://www.dabbsson.com/products/600l-portable-power-station",
+     "price": 299.0,
+     "price_note": "$299.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "512 Wh LiFePO4",
-      "watts": "500 W (1,000 W surge)",
-      "weight": "about 10.1 lb",
-      "ups": "<10 ms (EcoFlow via Notebookcheck)",
-      "cycles": "6,000"
+      "capacity": "768",
+      "watts": "600",
+      "weight": "17.6",
+      "solar": "120 W kit $459"
+     }
+    },
+    {
+     "product": "Dabbsson 1000L",
+     "brand": "Dabbsson",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://www.dabbsson.com/products/1000l-portable-power-station",
+     "price": 399.0,
+     "price_note": "$399.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "1008",
+      "watts": "1200",
+      "weight": "24",
+      "solar": "120 W kit $546"
      }
     },
     {
@@ -14271,12 +14314,12 @@
      "link_kind": "program",
      "url": "https://www.bluettipower.com/products/elite-100-mini-portable-power-station",
      "price": 399.0,
-     "price_note": "$399.00 ($379.05 with DEALECTRIC)",
-     "price_read": "2026-12-08",
+     "price_note": "$399.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "1,004.8 Wh LFP",
-      "watts": "700 W",
-      "cycles": "6,000+"
+      "capacity": "1004.8",
+      "watts": "700",
+      "outlet": "Three AC outlets"
      }
     },
     {
@@ -14286,13 +14329,31 @@
      "link_kind": "program",
      "url": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
      "price": 439.0,
-     "price_note": "$439.00 ($395.10 with DEALECTRIC10, cart test 2026-12-06)",
-     "price_read": "2026-12-08",
+     "price_note": "$439.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "1,024 Wh LiFePO4",
-      "watts": "1,800 W (3,600 W peak)",
-      "solar": "650 W",
-      "cycles": "3,000+ to 70%"
+      "capacity": "1024",
+      "watts": "1800",
+      "solar": "650 W input, separate $478 100 W and $698 400 W kits"
+     }
+    },
+    {
+     "product": "FOSSiBOT F1800",
+     "brand": "FOSSiBOT",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://us.fossibot.com/products/fossibot-f1800?variant=52274071929154",
+     "price": 409.0,
+     "price_note": "$409.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "1024",
+      "watts": "1800",
+      "weight": "24.8",
+      "ups": "<10 claimed",
+      "solar": "500 W input",
+      "recharge": "68 min to full claimed",
+      "availability": "Preorder, expected restock 2026-12-25"
      }
     },
     {
@@ -14300,46 +14361,14 @@
      "brand": "BLUETTI",
      "id": "bluetti-ac180",
      "link_kind": "program",
-     "url": "https://www.bluettipower.com/products/ac180",
+     "url": "https://www.bluettipower.com/products/ac180?variant=44099774480603",
      "price": 499.0,
-     "price_note": "$499.00 (pre-order, ships Dec 24)",
-     "price_read": "2026-12-08",
+     "price_note": "$499.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "1,152 Wh LiFePO4",
-      "watts": "1,800 W (2,700 W lifting, resistive only)",
-      "ups": "20 ms",
-      "recharge": "80% in 45 min at 1,440 W"
-     }
-    },
-    {
-     "product": "EcoFlow DELTA 3 Classic",
-     "brand": "EcoFlow",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0FQVC4RF5",
-     "price": 479.0,
-     "price_note": "$479.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "1,024 Wh LFP",
-      "watts": "1,800 W",
-      "expandable": "no"
-     }
-    },
-    {
-     "product": "OUPES Mega 1 Lite",
-     "brand": "OUPES",
-     "id": "oupes-mega-1-lite",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GTQ7BHVL",
-     "price": 489.0,
-     "price_note": "$489.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "1,024 Wh LiFePO4",
-      "watts": "2,000 W (4,500 W surge)",
-      "recharge": "100% in 46 min at 1,400 W (OUPES)",
-      "solar": "800 W"
+      "capacity": "1152",
+      "watts": "1800",
+      "solar": "500 W input"
      }
     },
     {
@@ -14347,82 +14376,97 @@
      "brand": "Anker SOLIX",
      "id": "anker-solix-c1000-gen-2-ankersolix",
      "link_kind": "program",
-     "url": "https://www.ankersolix.com/products/c1000-gen2",
-     "price": 699.99,
-     "price_note": "$699.99 at Anker; $579.99 on Amazon (B0FN7MSY4L, record anker-solix-c1000-gen-2)",
-     "price_read": "2026-12-08",
+     "url": "https://www.ankersolix.com/products/c1000-gen2?variant=52743678394698",
+     "price": 579.99,
+     "price_note": "$579.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "1,024 Wh LiFePO4",
-      "watts": "2,000 W",
-      "weight": "25.2 lb (OutdoorGearLab)",
-      "recharge": "0.8 h (OutdoorGearLab)",
-      "usable": "890 Wh measured",
+      "capacity": "1024",
+      "watts": "2000",
+      "weight": "24.9 maker",
+      "ups": "10 claimed",
+      "expandable": "no",
+      "availability": "Preorder in US product offer data"
+     }
+    },
+    {
+     "product": "EcoFlow DELTA 3 Classic",
+     "brand": "EcoFlow",
+     "id": "ecoflow-delta-3-classic-1-024-wh",
+     "link_kind": "program",
+     "url": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station?variant=54691871227977",
+     "price": 529.0,
+     "price_note": "$529.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "1024",
+      "watts": "1800",
+      "expandable": "no",
+      "variant": "Orderable $499 charger bundle is a separate SKU"
+     }
+    },
+    {
+     "product": "EcoFlow DELTA 3 Plus",
+     "brand": "EcoFlow",
+     "id": "ecoflow-delta-3-plus-1024wh",
+     "link_kind": "program",
+     "url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station?variant=41826182496329",
+     "price": 719.0,
+     "price_note": "$719.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "1024",
+      "watts": "1800",
+      "expandable": "Up to about 5 kWh",
+      "solar": "2 × 500 W input",
+      "ups": "<10 claimed"
+     }
+    },
+    {
+     "product": "OUPES Mega 1 Lite",
+     "brand": "OUPES",
+     "id": "oupes-mega-1-lite",
+     "link_kind": "none",
+     "url": "https://oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh",
+     "price": 489.0,
+     "price_note": "$489.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "1024",
+      "watts": "2000",
+      "solar": "800 W input",
+      "recharge": "46 min to full claimed",
       "expandable": "no"
      }
     },
     {
-     "product": "BLUETTI Elite 100 V2",
-     "brand": "BLUETTI",
-     "id": "bluetti-elite-100-v2",
-     "link_kind": "program",
-     "url": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station",
-     "price": 549.0,
-     "price_note": "$549.00 ($521.55 with DEALECTRIC; pre-order late December)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "1,024 Wh LiFePO4",
-      "watts": "1,800 W",
-      "solar": "1,000 W (one 12-60 V, 20 A input)",
-      "ups": "10 ms",
-      "weight": "25 lb (BLUETTI)",
-      "recharge": "1.8 h (OutdoorGearLab)"
-     }
-    },
-    {
-     "product": "EcoFlow DELTA 3 / DELTA 3 Plus",
-     "brand": "EcoFlow",
-     "id": "ecoflow-delta-3-1024wh",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0DCBYMC9D",
-     "price": 599.0,
-     "price_note": "$599.00 (DELTA 3); $719.00 (DELTA 3 Plus, B0DCC2BVFW)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "1,024 Wh LiFePO4",
-      "watts": "1,800 W",
-      "expandable": "yes, to about 5 kWh"
-     }
-    },
-    {
-     "product": "Pecron F2000LFP",
-     "brand": "Pecron",
+     "product": "GEYOTO N1000 with Jumper Cable",
+     "brand": "GEYOTO",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0HTQB4NN1",
-     "price": 599.0,
-     "price_note": "$599.00 (Pecron store also $599)",
-     "price_read": "2026-12-08",
+     "link_kind": "store-no-record",
+     "url": "https://www.geyoto.com/products/n1000-portable-power-station-with-jumper-cable",
+     "price": 449.99,
+     "price_note": "$449.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "1,920 Wh LiFePO4",
-      "watts": "2,400 W",
-      "recharge": "80% in about 55 min at 1,800 W",
-      "solar": "1,200 W",
-      "cycles": "3,500+ to 80%"
+      "capacity": "1024",
+      "watts": "1800",
+      "jump": "Included clamps, 12.6 V / 30 A vehicle battery assist"
      }
     },
     {
      "product": "Dabbsson 2000L",
      "brand": "Dabbsson",
      "id": "dabbsson-2000l",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0DTTVWHBG",
-     "price": 659.0,
-     "price_note": "$659.00",
-     "price_read": "2026-12-08",
+     "link_kind": "none",
+     "url": "https://www.dabbsson.com/products/2000l-portable-power-station",
+     "price": 679.0,
+     "price_note": "$679.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "2,048 Wh",
-      "watts": "2,200 W",
-      "weight": "41 lb (Bob Vila)"
+      "capacity": "2048",
+      "watts": "2200",
+      "solar": "800 W input, 210 W kit $949"
      }
     },
     {
@@ -14430,30 +14474,52 @@
      "brand": "Growatt",
      "id": "growatt-infinity-2000-pro",
      "link_kind": "program",
-     "url": "https://www.growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+     "url": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
      "price": 799.0,
-     "price_note": "$799.00 (available)",
-     "price_read": "2026-12-08",
+     "price_note": "$799.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "2,048 Wh LiFePO4",
-      "watts": "2,400 W (3,400 W Watt+ resistive)",
-      "outlet": "TT-30 + 30 A Anderson",
-      "expandable": "yes, to 6,144 Wh",
-      "ups": "<15 ms"
+      "capacity": "2048",
+      "watts": "2400",
+      "outlet": "TT-30 AC and separate 12 V / 30 A Anderson DC",
+      "solar": "1200 W input",
+      "expandable": "6144 Wh maximum, extra battery sold out"
+     }
+    },
+    {
+     "product": "ALLWEI PPS2400",
+     "brand": "ALLWEI",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+     "price": 879.0,
+     "price_note": "$879.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "2048",
+      "watts": "2400",
+      "expandable": "10,240 Wh with four B200 PRO batteries",
+      "solar": "1200 W input",
+      "ups": "10 claimed",
+      "cycles": "3500 to 70%+"
      }
     },
     {
      "product": "BLUETTI Elite 200 mini",
      "brand": "BLUETTI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
-     "price": 849.0,
-     "price_note": "$849.00 (store: not available; Amazon B0HRYFFJ2R $849.00)",
-     "price_read": "2026-12-08",
+     "id": "bluetti-elite-200-mini",
+     "link_kind": "none",
+     "url": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station?variant=51070774477019",
+     "price": 799.0,
+     "price_note": "$799.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "2,009.6 Wh",
-      "watts": "1,500 W"
+      "capacity": "2009.6",
+      "watts": "1500",
+      "outlet": "12 V / 30 A Anderson DC",
+      "solar": "1000 W input",
+      "ups": "10 claimed",
+      "availability": "Standalone sold out at maker"
      }
     },
     {
@@ -14463,478 +14529,599 @@
      "link_kind": "program",
      "url": "https://www.bluettipower.com/products/elite-200-v2-portable-power-station",
      "price": 949.0,
-     "price_note": "$949.00 ($901.55 with DEALECTRIC; pre-order early January; Amazon B0DCJV9LTB $949)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "2,073.6 Wh LiFePO4",
-      "watts": "2,600 W",
-      "cycles": "6,000+ to 80%"
-     }
-    },
-    {
-     "product": "BLUETTI FridgePower",
-     "brand": "BLUETTI",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://www.bluettipower.com/products/fridgepower-battery-backup",
-     "price": 949.0,
      "price_note": "$949.00",
-     "price_read": "2026-12-08",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "2,016 Wh LiFePO4, expandable to about 8 kWh with BC200",
-      "watts": "1,800 W (3,600 W peak)",
-      "ups": "10 ms"
+      "capacity": "2073.6 in product-page heading",
+      "watts": "2600",
+      "expandable": "no",
+      "solar": "1000 W input"
      }
     },
     {
-     "product": "ALLPOWERS R3500",
-     "brand": "ALLPOWERS",
-     "id": "allpowers-r3500-3168wh",
+     "product": "FOSSiBOT F3600 Pro",
+     "brand": "FOSSiBOT",
+     "id": "fossibot-f3600-pro",
      "link_kind": "program",
-     "url": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
-     "price": 1199.0,
-     "price_note": "$1,199.00 ($1,055.12 with APBF12)",
-     "price_read": "2026-12-08",
+     "url": "https://us.fossibot.com/products/fossibot-f3600-pro?variant=49767445823810",
+     "price": 1179.0,
+     "price_note": "$1,179.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "3,168 Wh LiFePO4",
-      "watts": "3,200 W (7,000 W peak)",
-      "solar": "2,000 W",
-      "ups": "15 ms",
-      "expandable": "yes, B3000"
+      "capacity": "3840",
+      "watts": "3600",
+      "outlet": "120 V TT-30, separate 12 V / 25 A XT60 DC",
+      "availability": "Preorder, expected restock 2026-12-18"
      }
     },
     {
-     "product": "Dabbsson 3000L",
-     "brand": "Dabbsson",
-     "id": "dabbsson-3000l-portable-power-station-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0F2TKY83D",
-     "price": 1069.0,
-     "price_note": "$1,069.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "3,072 Wh LiFePO4",
-      "watts": "3,000 W",
-      "outlet": "TT-30 (25 A)",
-      "expandable": "no"
-     }
-    },
-    {
-     "product": "BLUETTI Apex 300",
-     "brand": "BLUETTI",
-     "id": "bluetti-apex-300-portable-power-station-amazon",
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0F42JY551",
-     "price": 1699.0,
-     "price_note": "$1,699.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "capacity": "2,764.8 Wh LiFePO4",
-      "watts": "3,840 W",
-      "outlet": "TT-30R + NEMA 14-50R, 120/240 V",
-      "expandable": "yes, B300K/B500K"
-     }
-    },
-    {
-     "product": "Nature's Generator L6000",
-     "brand": "Nature's Generator",
-     "id": "natures-generator-l6000-expandable-power-station",
+     "product": "EcoFlow DELTA 3000 Gen4",
+     "brand": "EcoFlow",
+     "id": "ecoflow-delta-3000-gen4",
      "link_kind": "program",
-     "url": "https://www.naturesgenerator.com/",
-     "price": 2399.99,
-     "price_note": "$2,399.99 ($2,280.00 with DEALECTRIC5, cart test 2026-12-07)",
-     "price_read": "2026-12-07",
+     "url": "https://us.ecoflow.com/products/delta-3000-gen4?variant=67651080061001",
+     "price": 1499.0,
+     "price_note": "$1,499.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "capacity": "3,840 Wh LiFePO4",
-      "watts": "6,000 W",
-      "outlet": "120/240 V split phase",
-      "expandable": "yes, up to five Power Pods"
+      "capacity": "3072",
+      "watts": "3600",
+      "outlet": "120 V / 30 A RV outlet",
+      "weight": "57.3",
+      "expandable": "no",
+      "ups": "<10 claimed",
+      "availability": "Preorder, page shows early-February and late-February wording"
+     }
+    },
+    {
+     "product": "OUPES Guardian 6000 V2",
+     "brand": "OUPES",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station",
+     "price": 2699.0,
+     "price_note": "$2,699.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "4608",
+      "watts": "6000 at 240 V, 3600 at 120 V",
+      "outlet": "120/240 V output modes",
+      "expandable": "41.4 kWh maximum"
+     }
+    },
+    {
+     "product": "EcoFlow TITAN 5000 Plus",
+     "brand": "EcoFlow",
+     "id": "ecoflow-titan-5000-plus",
+     "link_kind": "program",
+     "url": "https://us.ecoflow.com/products/ecoflow-titan-5000-plus?variant=55912999944265",
+     "price": 3699.0,
+     "price_note": "$3,699.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "capacity": "5017.6",
+      "watts": "7200 rated",
+      "outlet": "120/240 V",
+      "expandable": "30 kWh class",
+      "availability": "Preorder, late January"
      }
     }
    ],
    "questions": [
     {
      "id": "under-150",
-     "question": "best portable power station under $150",
+     "question": "What is the best portable power station under $150?",
      "axes": {
-      "price": "150"
+      "price": "<150",
+      "outlet": "AC"
      },
-     "why": "$150 is a searched tier and the first one with LiFePO4 and an AC outlet.",
+     "why": "Google suggests $150, and this tier buys an AC inverter with a small battery. Orderable-now value leads, with the higher-capacity preorder shown separately. Read 2026-12-14.",
      "top3": [
       {
-       "product": "ALLPOWERS VOLIX P300",
-       "why": ""
-      },
-      {
        "product": "BLUETTI Elite 10 Mini",
-       "why": "the one that can fly"
+       "why": "$129.99, 128 Wh and 200 W AC."
       },
       {
-       "product": "EcoFlow TRAIL 300 DC",
-       "why": "288 Wh for $149, but no AC outlet"
+       "product": "ALLPOWERS VOLIX P300",
+       "why": "$139, 256 Wh and 300 W AC if the buyer can wait for dispatch from January 15."
+      },
+      {
+       "product": "MARBERO 155Wh 100W",
+       "why": "$109.99, 155 Wh and 100 W AC for smaller loads."
       }
      ],
      "page": "https://dealectric.com/best-portable-power-station-under-150"
     },
     {
      "id": "under-200",
-     "question": "best portable power station under $200",
+     "question": "What is the best portable power station under $200?",
      "axes": {
-      "price": "200"
+      "price": "<200",
+      "outlet": "AC"
      },
-     "why": "$200 is a searched tier. Since 2026-12-01 the EcoFlow RIVER 2 has moved above it to $229.",
+     "why": "The searched $200 ceiling makes an orderable 256 Wh, 300 W AC model available at $159. Read 2026-12-14.",
      "top3": [
       {
-       "product": "ALLPOWERS VOLIX P300",
-       "why": "256 Wh LiFePO4, 300 W AC, $125.10"
+       "product": "ALLWEI PPS300-4",
+       "why": "$159, 256 Wh and 300 W AC on the orderable standalone variant."
       },
       {
-       "product": "EcoFlow TRAIL 300 DC",
-       "why": "288 Wh, 2× 140 W USB-C, $149, DC only"
+       "product": "ALLPOWERS VOLIX P300",
+       "why": "$139 for the same headline capacity and output, with January 15 dispatch."
       },
       {
        "product": "BLUETTI Elite 10 Mini",
-       "why": "128 Wh, 200 W, $123.50"
+       "why": "$129.99, 128 Wh and 200 W AC for a smaller carry."
       }
      ],
      "page": null
     },
     {
      "id": "under-300",
-     "question": "best portable power station under $300",
+     "question": "What is the best portable power station under $300?",
      "axes": {
-      "price": "300",
-      "capacity": "300"
+      "price": "<300",
+      "outlet": "AC"
      },
-     "why": "$300 is the second most suggested price tier, and it is where the phones-and-laptop class (256-293 Wh) sits.",
+     "why": "The searched $300 tier now spans a 768 Wh runtime pick and small stations that are easier to carry. Read 2026-12-14.",
      "top3": [
       {
+       "product": "Dabbsson 600L",
+       "why": "$299 for 768 Wh and 600 W AC at 17.6 lb. Highest rated energy of these picks."
+      },
+      {
        "product": "BLUETTI Elite 30 V2",
-       "why": "288 Wh LFP, 600 W (twice the class)"
+       "why": "$289.99, 288 Wh and 600 W AC for buyers carrying it farther."
       },
       {
        "product": "EcoFlow RIVER 260 Gen4",
-       "why": "256 Wh LFP, 300 W, 6,000 cycles, about 6.6 lb, $229 (ships Dec 10)"
-      },
-      {
-       "product": "Jackery Explorer 300",
-       "why": "OutdoorGearLab Best Buy for phones and laptops: 260 Wh measured, 7.1 lb, $289"
+       "why": "$229, 256 Wh, 300 W AC and about 6.6 lb."
       }
      ],
      "page": null
     },
     {
      "id": "under-400",
-     "question": "best portable power station under $400",
+     "question": "What is the best portable power station under $400?",
      "axes": {
-      "price": "400",
-      "capacity": "1024"
+      "price": "<400",
+      "capacity": "1000-class"
      },
-     "why": "$400 is a searched tier. A full 1 kWh fits under it only through a code or a small brand.",
+     "why": "At this searched price, compare the 1 kWh-class models by usable power and delivery timing. Two exact US base variants reach $399. Read 2026-12-14.",
      "top3": [
       {
-       "product": "ALLPOWERS P1800",
-       "why": "($439 without; Amazon $419)"
-      },
-      {
-       "product": "Pecron F1000LFP",
-       "why": "960 Wh, 1,500 W, $369 on Amazon (B0GJ92B5SQ)"
+       "product": "Dabbsson 1000L",
+       "why": "$399, 1,008 Wh and 1,200 W AC. Stronger inverter than the other verified option over 1,000 Wh at this price."
       },
       {
        "product": "BLUETTI Elite 100 mini",
-       "why": ""
+       "why": "$399, 1,004.8 Wh and 700 W AC. The battery size suits buyers with modest loads."
+      },
+      {
+       "product": "Pecron F1000LFP",
+       "why": "$369 and 1,500 W AC, with 960 Wh. Fits the price line and falls below a strict 1,000 Wh cutoff."
       }
      ],
      "page": null
     },
     {
      "id": "under-500",
-     "question": "best portable power station under $500",
+     "question": "What is the best portable power station under $500?",
      "axes": {
-      "price": "500",
-      "capacity": "1024"
+      "price": "<500",
+      "outlet": "AC"
      },
-     "why": "$500 is the top suggested price tier. On 2026-12-08 it holds the 1 kWh stations with 1,800-2,000 W, and the ChatGPT default (Anker C1000 Gen 2, $579.99) sits outside it.",
+     "why": "Google's leading US price completion reaches 1 kWh and an appliance-capable inverter. Rank on verified public price, battery size and continuous watts. Read 2026-12-14.",
      "top3": [
       {
-       "product": "DYNESS 1536Wh",
-       "why": "1,536 Wh LiFePO4, 1,800 W, $499.99 on Amazon: 50% more energy than any rival in the tier, but no named test"
+       "product": "ALLPOWERS P1800",
+       "why": "$439, 1,024 Wh, 1,800 W and an orderable base unit."
       },
       {
        "product": "BLUETTI AC180",
-       "why": "1,152 Wh, 1,800 W, $499 at BLUETTI (pre-order Dec 24; no Amazon stock)"
+       "why": "$499, 1,152 Wh and 1,800 W. The largest labeled battery of these three."
       },
       {
        "product": "OUPES Mega 1 Lite",
-       "why": "1,024 Wh, 2,000 W, 4,500 W surge, $489 on Amazon"
+       "why": "$489, 1,024 Wh and 2,000 W. Best fit here for a genuine 2,000 W load with a suitable outlet."
       }
      ],
      "page": null
     },
     {
      "id": "1000wh-2000w",
-     "question": "best 1000Wh power station with 2000W output",
+     "question": "What is the best 1,000 Wh power station with at least 2,000 W of continuous output?",
      "axes": {
-      "capacity": "1024",
-      "watts": "2000"
+      "capacity": "1000-class",
+      "watts": ">=2000"
      },
-     "why": "2,000 W is a suggested output figure, and ChatGPT's default 1 kWh pick 'can run a 2,000W appliance'.",
+     "why": "Google independently suggests 1,000 Wh and 2,000 W. Combining them asks whether a carryable battery can run a larger load for a short interval. Read 2026-12-14.",
      "top3": [
       {
        "product": "Anker SOLIX C1000 Gen 2",
-       "why": "2,000 W, 890 Wh measured, 0.8 h recharge, 25.2 lb (OutdoorGearLab); $579.99 on Amazon"
+       "why": "$579.99 preorder, 1,024 Wh, 2,000 W, and 890 Wh measured by OutdoorGearLab."
       },
       {
        "product": "OUPES Mega 1 Lite",
-       "why": "2,000 W, 4,500 W surge, $489"
+       "why": "$489, 1,024 Wh and 2,000 W. Lower maker price and orderable standalone."
       },
       {
-       "product": "DJI Power 1000 V2",
-       "why": "2,600 W and 0.9 h recharge (OutdoorGearLab), but sold out at DJI ($699); Amazon sells it only as a $539.99 combo"
+       "product": "OUPES Mega 1 with B2",
+       "why": "$1,379 for the remaining orderable bundle. Its 1,024 Wh base inverter supplies 2,000 W and the B2 adds 2,048 Wh."
       }
      ],
      "page": "https://dealectric.com/best-1000wh-power-station-2000w-output"
     },
     {
      "id": "2000wh",
-     "question": "best 2000Wh power station to run a refrigerator in an outage",
+     "question": "What is the best 2,000 Wh power station to keep a refrigerator running in an outage?",
      "axes": {
-      "capacity": "2000"
+      "capacity": "2000-class",
+      "usable": "24-hour refrigerator target"
      },
-     "why": "2 kWh is the size at which named testers ran a full-size refrigerator for a day or more (Bob Vila). ChatGPT moves refrigerator buyers to 2 kWh.",
+     "why": "Bob Vila's 24-hour Dabbsson refrigerator/freezer result and OutdoorGearLab's 1,710 Wh result from a 2,042 Wh unit give this capacity class a practical use. Actual daily fridge draw and compressor startup still decide fit. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Elite 200 V2",
-       "why": "Bob Vila Best Overall: full-size refrigerator over 30 h;"
-      },
-      {
        "product": "Dabbsson 2000L",
-       "why": "Bob Vila Best for Camping: fridge and freezer 24 h; 2,048 Wh, $659"
+       "why": "$679, 2,048 Wh, 2,200 W and Bob Vila's 24-hour refrigerator/freezer observation."
       },
       {
-       "product": "EcoFlow DELTA 2 Max",
-       "why": "Bob Vila: refrigerator up to 14 h; 2,048 Wh, $699.98"
+       "product": "BLUETTI Elite 200 V2",
+       "why": "$949, 2,073.6 Wh and 2,600 W from the maker for more simultaneous appliance headroom."
+      },
+      {
+       "product": "Jackery Explorer 2000 v2",
+       "why": "$999, 2,042 Wh and 2,200 W with 1,710 Wh independently delivered in OutdoorGearLab's test."
       }
      ],
      "page": null
     },
     {
      "id": "2400w",
-     "question": "best portable power station with 2400W output",
+     "question": "What is the best portable power station that can supply at least 2,400 W continuously?",
      "axes": {
-      "watts": "2400"
+      "watts": ">=2400"
      },
-     "why": "2,400 W is what a 20 A household outlet (NEMA 5-20) delivers at 120 V. ChatGPT used it as its 'step up for outages'.",
+     "why": "2,400 W is both a US search completion and the nominal 120 V × 20 A connection threshold. Give preference to stations that can hold the required load and that have a verified output path. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Elite 200 V2",
-       "why": "2,600 W continuous, 2,073.6 Wh, $901.55"
-      },
-      {
        "product": "Growatt INFINITY 2000 PRO",
-       "why": "2,400 W, TT-30, expandable to 6,144 Wh, $799 in stock"
+       "why": "$799, 2,400 W continuous and 2,048 Wh, with a dedicated RV receptacle and 1,200 W solar input."
       },
       {
-       "product": "Pecron F2000LFP",
-       "why": "2,400 W and 1,920 Wh for $599, new Dec 4"
+       "product": "ALLWEI PPS2400",
+       "why": "$879, 2,400 W continuous and 2,048 Wh, with the larger expansion ceiling."
+      },
+      {
+       "product": "ALLPOWERS R2500 V2",
+       "why": "$649, 2,500 W and 1,920 Wh, with dispatch from December 22. Strong price if the buyer can wait."
       }
      ],
      "page": null
     },
     {
      "id": "under-1000",
-     "question": "best portable power station under $1000",
+     "question": "What is the best portable power station under $1,000?",
      "axes": {
-      "price": "1000",
-      "capacity": "2000"
+      "price": "<1000",
+      "capacity": "2000-class"
      },
-     "why": "$1,000 is a suggested tier. It is where the 2 kWh, 2,200-2,600 W stations sit.",
+     "why": "The searched $1,000 tier offers appliance-capable 2 kWh stations. In this price band the meaningful choice is the lowest verified purchase price versus an RV outlet or expansion. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Elite 200 V2",
-       "why": "Bob Vila Best Overall, 30+ h fridge, 2,600 W, $901.55"
+       "product": "Dabbsson 2000L",
+       "why": "$679, 2,048 Wh and 2,200 W with independent outage-use evidence."
       },
       {
        "product": "Growatt INFINITY 2000 PRO",
-       "why": "2,048 Wh, 2,400 W, TT-30, expandable, $799 in stock"
+       "why": "$799, 2,048 Wh and 2,400 W with RV AC and high-current DC ports."
       },
       {
-       "product": "Dabbsson 2000L",
-       "why": "Bob Vila Best for Camping, 24 h fridge+freezer, $659"
+       "product": "ALLWEI PPS2400",
+       "why": "$879, 2,048 Wh and 2,400 W with capacity expandable to 10,240 Wh."
       }
      ],
      "page": null
     },
     {
      "id": "3000wh",
-     "question": "best 3000Wh portable power station",
+     "question": "What is the best 3,000 Wh portable power station for home backup?",
      "axes": {
-      "capacity": "3072"
+      "capacity": "3000-class",
+      "outlet": "120 V"
      },
-     "why": "Around 3 kWh is the home-backup class, and four makers build at 3,072 Wh.",
+     "why": "Google suggests 3,000 Wh, and this group brings high-output 120 V backup into units a shopper may still move between locations. Read 2026-12-14.",
      "top3": [
       {
-       "product": "ALLPOWERS R3500",
-       "why": ""
+       "product": "Dabbsson 3000L",
+       "why": "$1,069, 3,072 Wh, 3,000 W and 56.8 lb with the lowest maker price of the three."
       },
       {
-       "product": "Dabbsson 3000L",
-       "why": "3,072 Wh, 3,000 W, TT-30, $1,069 on Amazon"
+       "product": "BLUETTI Elite 300",
+       "why": "$1,299, 3,014.4 Wh and 2,400 W. The lower-priced partner pick if its lower simultaneous AC ceiling fits."
       },
       {
        "product": "EcoFlow DELTA 3000 Gen4",
-       "why": "3,072 Wh, 3,600 W, Digital Trends measured 1.89 h recharge; $1,499 on Amazon"
+       "why": "$1,499 preorder, 3,072 Wh, 3,600 W and 57.3 lb. Best AC output here, with later delivery."
       }
      ],
      "page": null
     },
     {
      "id": "expandable-1kwh",
-     "question": "which 1000Wh power station can add an extra battery later",
+     "question": "Which 1,000 Wh power station can I add another battery to later?",
      "axes": {
-      "expandable": "yes",
-      "capacity": "1024"
+      "capacity": "1000-class",
+      "expandable": "yes"
      },
-     "why": "ChatGPT asked about expansion in all 6 chats, and the popular 1 kWh units (Anker C1000 Gen 2, Jackery 1000 v2, DELTA 3 Classic) cannot expand.",
+     "why": "A compatible expansion port lets a buyer start around 1 kWh and buy runtime later. The compatible pack list and total price decide value. Read 2026-12-14.",
      "top3": [
       {
        "product": "EcoFlow DELTA 3",
-       "why": "1,024 Wh, expands to about 5 kWh via XT150, $599 on Amazon"
+       "why": "$629 for 1,024 Wh with a path to about 5 kWh. Lowest verified standalone entry price here."
       },
       {
        "product": "EcoFlow DELTA 3 Plus",
-       "why": "same expansion, ChatGPT's 'best expandable', $719 on Amazon"
+       "why": "$719 for 1,024 Wh and the same approximate ceiling, with two 500 W solar inputs."
+      },
+      {
+       "product": "OUPES Mega 1 with B2",
+       "why": "$1,379 orderable bundle. The 1,024 Wh base supports up to 5,120 Wh with two B2 packs."
       }
      ],
      "page": null
     },
     {
      "id": "30-amp-outlet",
-     "question": "which portable power station has a 30 amp RV outlet",
+     "question": "Which portable power station has a 30 amp RV outlet, and how much can I actually draw from it?",
      "axes": {
-      "outlet": "TT-30",
-      "watts": "3600"
+      "outlet": "TT-30R",
+      "watts": "3600 for full service"
      },
-     "why": "TT-30 is the 30 A RV plug. Full 30 A service needs 3,600 W behind it, which few TT-30 stations have.",
+     "why": "Google suggests the 30 amp RV plug. A 120 V TT-30R is the physical fit, and delivering full nominal service requires 3,600 W at that receptacle. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Apex 300",
-       "why": "TT-30R with 3,840 W behind it, $1,699 sold by Amazon"
+       "product": "FOSSiBOT F3600 Pro",
+       "why": "$1,179 preorder, 3,840 Wh and a dedicated 120 V 30 A RV outlet behind a 3,600 W inverter."
       },
       {
-       "product": "BLUETTI Apex 200",
-       "why": "TT-30R, 3,200 W (3,600 W with expansion/input)"
+       "product": "EcoFlow DELTA 3000 Gen4",
+       "why": "$1,499 preorder, 3,072 Wh and a specified 30 A, 120 V outlet within the 3,600 W total rating."
       },
       {
        "product": "Dabbsson 3000L",
-       "why": "TT-30 rated 25 A / 3,000 W, $1,069"
+       "why": "$1,069, 3,072 Wh and TT-30 fit with a 25 A / 3,000 W maximum."
       }
      ],
      "page": null
     },
     {
      "id": "240v-one-unit",
-     "question": "which portable power station has a 240V outlet",
+     "question": "Which portable power station has a 240 V outlet on one unit?",
      "axes": {
-      "outlet": "240 V"
+      "outlet": "240 V from one unit"
      },
-     "why": "Well pumps, dryers and 50 A RV inlets need 240 V, which only a few single units supply.",
+     "why": "A 240 V load needs the voltage and connector to match. The inverter's continuous rating and the outlet's limit still determine whether the load fits. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Apex 300",
-       "why": "120/240 V at once, 3,840 W, NEMA 14-50R, $1,699 on Amazon"
+       "product": "OUPES Guardian 6000 V2",
+       "why": "$2,699 orderable at maker, 4,608 Wh and 6,000 W at 240 V. Strongest verified orderable price for this output among these three."
       },
       {
-       "product": "Nature's Generator L6000",
-       "why": ""
+       "product": "EcoFlow TITAN 5000 Plus",
+       "why": "$3,699 preorder, about 5 kWh and 7,200 W rated with 120/240 V output."
       },
       {
-       "product": "Jackery Explorer 5000 Plus",
-       "why": "7,200 W at 240 V, L14-30R/L14-50R, $3,499 on Amazon"
+       "product": "Anker SOLIX S5000",
+       "why": "$3,599.99 preorder, 5,024 Wh and 4,500 W from its 240 V L14-30R. Anker specifies separate voltage modes."
       }
      ],
      "page": null
     },
     {
      "id": "ups-10ms",
-     "question": "which portable power station works as a UPS and switches over in 10 ms or less",
+     "question": "Which portable power station can switch to battery in 10 ms or less?",
      "axes": {
-      "ups": "10"
+      "ups": "<=10"
      },
-     "why": "Makers give 10 ms as the figure for computers and medical devices. Several popular units are rated 15-20 ms (AC180 20 ms, Growatt <15 ms, ALLPOWERS 15 ms).",
+     "why": "Ten milliseconds is a useful screening threshold in Schneider's published line-interactive UPS ranges. Hartware independently exercised a network rack through grid loss with a station in this tier. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Elite 100 V2",
-       "why": "10 ms, 1,024 Wh, 1,800 W, $521.55"
+       "product": "EcoFlow DELTA 3 Plus",
+       "why": "$719, maker-rated <10 ms, 1,024 Wh and 1,800 W AC with an expansion path."
       },
       {
-       "product": "BLUETTI Elite 30 V2",
-       "why": "≤10 ms with 980 W bypass, 288 Wh, $285"
+       "product": "FOSSiBOT F1800",
+       "why": "$409 preorder, maker-rated <10 ms, 1,024 Wh and 1,800 W AC."
       },
       {
-       "product": "EcoFlow RIVER 520 Gen4",
-       "why": "<10 ms (EcoFlow), 512 Wh, $309"
+       "product": "EcoFlow RIVER 260 Gen4",
+       "why": "$229, maker-rated <10 ms and 300 W AC. Hartware's European test kept its small network rack online."
       }
      ],
      "page": null
     },
     {
      "id": "kit-under-1000",
-     "question": "best portable power station with solar panel under $1000",
+     "question": "What is the best portable power station with a solar panel included for under $1,000?",
      "axes": {
-      "solar": "kit",
-      "price": "1000"
+      "price": "<1000",
+      "solar": "panel included"
      },
-     "why": "'With solar panel' is the leading 'with' suggestion and $1,000 is a suggested price tier. Our under-$500 kit page is the cluster's best performer (31 visits, 17 clicks).",
+     "why": "This searched kit budget buys either a 1 kWh system with a substantial panel or a larger battery with a smaller panel. Rank by the balance of daytime refill, nighttime storage and public kit price. Read 2026-12-14.",
      "top3": [
       {
-       "product": "Pecron F2000LFP + PV300",
-       "why": "1,920 Wh, 2,400 W, 300 W panel, $868 at Pecron"
+       "product": "ALLPOWERS P1800 + SP037 400 W",
+       "why": "$698, 1,024 Wh, 1,800 W AC and 400 W of supplied panel for a refill-focused buyer."
       },
       {
-       "product": "ALLPOWERS S2000 Pro + 200W",
-       "why": "1,451 Wh, 2,400 W, 200 W panel, $709 at ALLPOWERS (NMC)"
+       "product": "Dabbsson 2000L + 210 W",
+       "why": "$949, 2,048 Wh and 2,200 W AC with a 210 W panel for longer overnight use."
       },
       {
-       "product": "ALLPOWERS P1800 + 200W",
-       "why": "1,024 Wh, 1,800 W, 200 W panel, $618.55 at ALLPOWERS"
+       "product": "ALLPOWERS R2500 V2 + SE160",
+       "why": "$799, 1,920 Wh, 2,500 W and a 160 W panel. Lower purchase price for a larger pack, with less supplied solar."
       }
      ],
      "page": null
     },
     {
      "id": "flight-160wh",
-     "question": "which portable power station can I take on a plane (160 Wh or less)",
+     "question": "Can I take a portable power station of 160 Wh or less on a plane?",
      "axes": {
-      "capacity": "160"
+      "capacity": "100 standard, 160 conditional"
      },
-     "why": "TSA caps spare lithium batteries at 160 Wh with airline approval.",
+     "why": "FAA guidance allows larger spares up to 160 Wh with carrier approval. IATA's passenger table treats power banks above 100 Wh as forbidden. Classify the unit and check the operating carrier before offering a travel pick. Read 2026-12-14.",
      "top3": [
       {
-       "product": "BLUETTI Elite 10 Mini",
-       "why": "128 Wh with a 200 W AC outlet, $123.50"
+       "product": "MARBERO 88Wh M82",
+       "why": "$119.99 and 88 Wh, within the 100 Wh threshold. Verify carrier rules for the exact AC-equipped unit."
       },
       {
-       "product": "Jackery Explorer 100D",
-       "why": "96 Wh, under the 100 Wh no-approval line, $119 (Station Arena catalogue; not opened at Jackery)"
+       "product": "BLUETTI Elite 10 Mini",
+       "why": "$129.99 and 128 Wh. A US domestic candidate only if the operating carrier explicitly accepts and approves this model."
+      },
+      {
+       "product": "MARBERO 155Wh 100W",
+       "why": "$109.99 and 155 Wh, likewise conditional on specific carrier approval."
       }
      ],
      "page": "https://dealectric.com/portable-power-station-you-can-take-on-a-plane-160wh"
     },
     {
      "id": "jump-starter",
-     "question": "which portable power station has a jump starter for a car",
+     "question": "Which portable power station can help jump-start a car with a 12 V battery?",
      "axes": {
-      "jump": "yes"
+      "jump": "12 V connection with supported clamps"
      },
-     "why": "A 12 V jump-start port settles the purchase for drivers who need it.",
+     "why": "The deciding hardware is a dedicated vehicle battery connection with the manufacturer's supported clamps and procedure. Read 2026-12-14.",
      "top3": [
       {
-       "product": "VTOMAN FlashSpeed 2400",
-       "why": "12 V jump port for engines up to 8 L gas, 1,408 Wh, 2,400 W, $679.99 on Amazon"
+       "product": "VTOMAN FlashSpeed 2400 with Jumper Cable",
+       "why": "$659 at VTOMAN, with included 12 V clamps and a maker rating up to 8 L gas or 6 L diesel."
+      },
+      {
+       "product": "GEYOTO N1000 with Jumper Cable",
+       "why": "$449.99 with clamps. Maker specifies 12.6 V / 30 A battery assist. Give it credit for that documented application."
       }
      ],
      "page": "https://dealectric.com/portable-power-station-with-jump-starter-for-car"
+    },
+    {
+     "id": "kit-under-500",
+     "question": "What is the best portable power station with a solar panel included for under $500?",
+     "axes": {
+      "price": "<500",
+      "solar": "panel included"
+     },
+     "why": "This budget buys a real station-and-panel kit, with a 100 W panel supplied alongside more than 1 kWh of capacity on the price leader. Read 2026-12-14.",
+     "top3": [
+      {
+       "product": "ALLPOWERS P1800 + SE100",
+       "why": "$478, 1,024 Wh, 1,800 W AC and 100 W of panel."
+      },
+      {
+       "product": "Dabbsson 600L + 120 W",
+       "why": "$459, 768 Wh, 600 W AC and a 120 W panel. A lower-priced, lighter kit for small loads."
+      },
+      {
+       "product": "ALLWEI PPS300-4 + 100 W",
+       "why": "$289, 256 Wh, 300 W AC and a 100 W panel. Budget pick with the smallest battery."
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "30a-dc-van",
+     "question": "Which portable power station has a 12 V, 30 A DC outlet for a camper van?",
+     "axes": {
+      "outlet": "12 V / 30 A DC"
+     },
+     "why": "The van power panel needs a dedicated high-current DC output. A 30 A Anderson connector and a same-current XT90 connector need different mating cables. Read 2026-12-14.",
+     "top3": [
+      {
+       "product": "Growatt INFINITY 2000 PRO",
+       "why": "$799, 2,048 Wh and a dedicated 12 V / 30 A Anderson output. Lowest verified orderable entry here."
+      },
+      {
+       "product": "BLUETTI Apex 200",
+       "why": "$1,399 standalone preorder, 2,560 Wh, 12 V / 30 A Anderson and a large expansion path."
+      },
+      {
+       "product": "BLUETTI Elite 300",
+       "why": "$1,299, 3,014.4 Wh and a 12 V / 30 A XT90 output. Strong capacity if XT90 fits the installation."
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-river-260-gen4",
+     "question": "Which small 300 W power station under 7 pounds can charge a laptop over 140 W USB-C?",
+     "axes": {
+      "watts": "300",
+      "weight": "<7",
+      "outlet": "140 W USB-C"
+     },
+     "why": "A new approved-store model puts a dedicated 140 W USB-C channel and a 300 W inverter in the single-hand class. The December 10 review gives a usable-energy comparison with conditions. Read 2026-12-14.",
+     "top3": [
+      {
+       "product": "EcoFlow RIVER 260 Gen4",
+       "why": "$229, 256 Wh, 300 W AC, about 6.6 lb and a dedicated 140 W USB-C port."
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-fossibot-f1800",
+     "question": "Which 1,024 Wh power station has 1,800 W output and a backup switch rated under 10 ms for about $410?",
+     "axes": {
+      "capacity": "1024",
+      "watts": "1800",
+      "ups": "<10",
+      "price": "409"
+     },
+     "why": "The F1800 reaches a documented 1 kWh appliance tier and adds a maker-rated sub-10 ms transfer below $500. Read 2026-12-14.",
+     "top3": [
+      {
+       "product": "FOSSiBOT F1800",
+       "why": "$409 preorder, 1,024 Wh, 1,800 W, 24.8 lb and a maker-rated sub-10 ms transfer."
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-allwei-pps2400",
+     "question": "Which 2 kWh power station under $1,000 can expand to about 10 kWh?",
+     "axes": {
+      "capacity": "2048",
+      "price": "<1000",
+      "expandable": "10240 Wh"
+     },
+     "why": "The $879 base gives a studied 2 kWh starting size and a distinct 10,240 Wh expansion path with four batteries. Read 2026-12-14.",
+     "top3": [
+      {
+       "product": "ALLWEI PPS2400",
+       "why": "$879 for 2,048 Wh, 2,400 W and a published 10,240 Wh ceiling."
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "product-geyoto-n1000-jumper",
+     "question": "Which 1,000 Wh portable power station around $450 comes with car-battery clamps?",
+     "axes": {
+      "capacity": "1024",
+      "jump": "clamps included",
+      "price": "449.99"
+     },
+     "why": "The exact GEYOTO variant includes the cable and publishes its voltage and current. The kit places on an existing feature line. Read 2026-12-14.",
+     "top3": [
+      {
+       "product": "GEYOTO N1000 with Jumper Cable",
+       "why": "$449.99, 1,024 Wh, 1,800 W AC, included clamps and a maker-rated 12.6 V / 30 A battery-assist output."
+      }
+     ],
+     "page": null
     }
    ]
   },

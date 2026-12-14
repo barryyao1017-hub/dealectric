@@ -13382,6 +13382,23 @@ PRODUCTS = [
  "fit": 'For quick checks and downloads at the camera when you can disconnect before reviewing your saved copies.',
  "caveats": ['Automatic motion capture pauses for the whole Wi-Fi session, including when you browse the camera’s gallery.', 'Closing or backgrounding the app can extend the pause by up to 90 seconds.']},
 
+{"slug": 'ecoflow-river-260-gen4',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'power-station',
+ "name": 'EcoFlow RIVER 260 Gen4 Portable Power Station',
+ "model": 'RIVER 260 Gen4 (EF-RV-260-G4)',
+ "url": 'https://us.ecoflow.com/products/river-260-gen-4?variant=67639187865673',
+ "price": 229.0,
+ "list_price": 399.0,
+ "verified": '2026-12-14',
+ "specs": [('Battery', '256 Wh LiFePO₄'), ('Runtime examples', 'EcoFlow estimates 3.6 charges for a 60 Wh laptop or 20 hours for a 5 W Wi-Fi router, one device at a time'), ('Continuous AC and startup surge', '300 W total continuous, 600 W surge, and up to 600 W X-Boost for compatible appliances'), ('US AC outlets', 'Two 120 V, 60 Hz outlets, one three-prong and one two-prong'), ('Standalone US price', '$229 member price, compared with $399, on 2026-12-14'), ('Battery expansion', 'Fixed 256 Wh capacity'), ('Carry weight and size', 'About 6.6 lb and 5.47 × 6.97 × 6.89 in.'), ('USB output', 'Dedicated 140 W bidirectional USB-C3, two USB-C ports rated up to 65 W each, and one USB-A port rated up to 36 W'), ('Wall charging', 'Up to 330 W, with about 42 minutes from 0% to 80%'), ('Solar charging', 'Up to 110 W through USB-C3, 11–28 V and up to 5 A. The panel’s open-circuit voltage must stay at or below 28 V.'), ('12 V accessory output', 'Up to 126 W at 12.6 V and 10 A through EcoFlow’s USB-C to 12 V car outlet adapter')],
+ "warranty": 'EcoFlow’s US warranty policy lists 24 months from delivery. The product page offers one additional year through registration in the EcoFlow app or on its website. Both pages were read 2026-12-14.',
+ "returns": 'EcoFlow’s US policy offers an exchange or refund for complete items in their original packaging within 30 days of receipt, with prior return authorization. The policy lists $23 in return shipping and handling for this model and a transaction fee of 2.6% for credit cards or 3.6% for PayPal. For quality issues reported within 30 days of receipt, EcoFlow offers a full refund or one free replacement. Policy read 2026-12-14.',
+ "summary": 'The 6.6 lb RIVER 260 Gen4 pairs a 256 Wh LiFePO₄ battery with 300 W of continuous AC and a dedicated 140 W USB-C port. Starting from a full charge on the European unit, Hartware’s Tobias Rieder measured 235 Wh delivered over USB-C at about 90 W and 210 Wh delivered over 230 V AC at about 145 W.',
+ "fit": 'Suited to day trips and light camping with phones, cameras, a USB-C laptop or small 120 V loads. For appliances that need more than 300 W continuously, the BLUETTI Elite 30 V2 delivers 600 W of continuous AC and retains a 140 W USB-C port.',
+ "caveats": ['EcoFlow’s US launch page lists the standalone unit as a preorder shipping in mid-December 2026.', 'The standalone box includes the station, AC charging cable, quick-start and safety instructions, and warranty information. EcoFlow lists the USB-C to 12 V car outlet adapter as a launch gift.', 'The solar panel and XT60 to Type-C charging cable are sold separately. A compatible XT60 panel needs that cable, which EcoFlow separately lists at $19.90 for members with estimated mid-December dispatch. Solar charging and 126 W output through the car outlet adapter both use USB-C3.', 'The two smaller USB-C ports and USB-A share 25 W when at least two of those three ports are in use.', 'X-Boost adjusts output voltage and is unsuitable for voltage-sensitive equipment. EcoFlow recommends an AC refrigerator rated at 80 W or less because of compressor startup draw.', 'Keep the station dry. EcoFlow specifies 32–113°F for charging and 14–113°F for discharge.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
