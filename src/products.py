@@ -13895,6 +13895,23 @@ PRODUCTS = [
  "fit": 'A property with power and internet at the hub, where each camera can reach the hub by radio.',
  "caveats": ['Starlink hardware and active service are separate.', 'Trees and terrain can shorten the camera-to-hub link. GardePro measured 384 ft in thick brush with the original R3 Pro and G100 hub.']},
 
+{"slug": 'ecoflow-glacier-classic-35l-battery',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'electric-cooler',
+ "name": 'EcoFlow GLACIER Classic 35 L Portable Fridge Freezer with Plug-in Battery',
+ "model": 'GLACIER Classic 35L (EF-GC-H-35)',
+ "url": 'https://us.ecoflow.com/products/ecoflow-glacier-classic-portable-fridge-freezer?variant=54590690623561',
+ "price": 599.0,
+ "list_price": 899.0,
+ "verified": '2026-12-14',
+ "specs": [('Cooling', 'Single-zone compressor fridge or freezer, adjustable from −4 °F to 68 °F'), ('Fridge-only price', '$499 at EcoFlow US on 2026-12-14'), ('Price with plug-in battery', '$599 total at EcoFlow US on 2026-12-14'), ('Capacity', '35 L usable volume, up to 58 cans of 330 mL each'), ('Runtime on one battery', 'Up to 43 hours at 39 °F in Eco mode at 77 °F ambient'), ('Energy use per day', '165 Wh at 39 °F for refrigeration or 520 Wh at −0.4 °F for freezing, both in Eco mode at 77 °F ambient'), ('Plug-in battery', 'One removable 298 Wh NCM lithium-ion battery included, 9.7 × 3.6 × 2.7 in'), ('Power inputs', '100–240 V AC with a 95 W adapter, 12/24 V vehicle DC up to 100 W, or 11–30 V solar up to 110 W with the plug-in battery fitted'), ('Fridge dimensions and weight', '27.8 × 15.8 × 15.9 in, 45 lb net')],
+ "warranty": 'EcoFlow’s US limited warranty covers the GLACIER Classic and its plug-in battery for 24 months from delivery to the original purchaser. Proof of purchase or delivery is required. Policy read 2026-12-14.',
+ "returns": 'EcoFlow US accepts returns of complete items in their original packaging within 30 days of delivery. Change-of-mind returns incur a transaction fee and shipping charges. The store lists $24 return shipping for the 35 L fridge. For quality issues within 30 days of delivery, EcoFlow offers a full refund or a one-time free replacement. Policy read 2026-12-14.',
+ "summary": 'This 35 L compressor cooler refrigerates or freezes a single compartment and comes with a removable 298 Wh battery for $599. EcoFlow rates the battery for up to 43 hours at 39 °F in Eco mode at 77 °F ambient. T3’s Derek Adams kept the 35 L unit running for about 45 hours in Eco mode in the shade before ending his test.',
+ "fit": 'The bundle suits car campers who want to keep food and drinks refrigerated overnight and into a second day without a separate power station. Buyers who already have a power station can choose the $499 fridge-only version. Shoppers who need to refrigerate drinks and keep food frozen at the same time should pick the BougeRV CRD2 V2.0 43QT Dual-Zone Fridge Freezer with 240 Wh Battery.',
+ "caveats": ['The 43-hour rating is for refrigeration. EcoFlow’s daily energy figure rises from 165 Wh at 39 °F to 520 Wh at −0.4 °F under the same test conditions.', 'The bundle includes the fridge, one plug-in battery, a basket, an AC adapter, a vehicle charging cable, and product documents. The temperature-zone divider comes with the 45 L and 55 L models.', 'Direct solar power requires the plug-in battery to stay installed. The solar panel and Solar to XT60i charging cable are sold separately.', 'EcoFlow specifies an ambient operating range of 14 °F to 122 °F and an IPX4 splash-resistance rating.', 'EcoFlow warns that high holiday order volume may delay shipping.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
