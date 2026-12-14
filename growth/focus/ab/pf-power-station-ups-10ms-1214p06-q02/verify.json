@@ -1,0 +1,145 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "A",
+  "why_angle": "OffGrid Current already gives both models’ bypass and battery ratings and the rule to size for the lower one (https://www.offgridcurrent.com/portable-power-station-as-ups/, read 2026-12-14). The added finding is specific to 800 W: the Elite 30 V2 has 180 W of room on the wall and a 200 W shortfall on battery, while the comparison gives shoppers four US stations with documented limits in both modes.",
+  "slug": "portable-power-station-for-800w-load-during-outage",
+  "must": [
+   "Anker SOLIX C1000 Gen 2",
+   "1,800 W in AC bypass mode, 2,000 W on battery"
+  ],
+  "products": [],
+  "unsourced": [
+   "A US switchover test at a stated 800 W for the recommended stations. Scott Caine and StorageReview report transfer times for attached computers without giving their wattage during the switch. Read 2026-12-14 at https://solarpowerauditor.com/power-stations/anker-solix-c1000-gen-2-review/ and https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box.",
+   "A separate US bypass-output rating for EcoFlow DELTA 3, DELTA 3 Plus, BLUETTI Elite 100 V2 and FOSSiBOT F1800. The maker pages and manuals describe bypass operation. The US Elite 100 V2 manual gives a combined charging-and-bypass input limit. StorageReview timed the DELTA 3 Plus transfer without stating the test load. Read 2026-12-14 at https://www.ecoflow.com/us/support/faq?category=ecoflow-delta-3-plus&page=2, https://www.storagereview.com/review/ecoflow-delta-3-plus-review, https://s4.bluettipower.com/bluetti_lgf/support/2026/05/4bacc59f-3d8b-44be-9627-159956a5b92f.pdf, https://us.fossibot.com/products/fossibot-f1800?variant=52274071929154 and https://manuals.plus/m/03d2c4966ae4f4bfe63143ed79c05bcd0a8adcd28e55cdc5e2b7fa2b2e5b9f8c_optim.pdf.",
+   "The opened Anker US product pages exposed specifications and dispatch notices for the C1000 Gen 2 and C2000 Gen 2 on 2026-12-14. The live price fields did not render in the opened views, and the store-check endpoints returned 404. The table uses the supplied price records with their existing read dates. https://www.ankersolix.com/products/c1000-gen2 and https://www.ankersolix.com/products/c2000-gen2?variant=61931100799306."
+  ],
+  "page": {
+   "title": "Which portable power station can handle 800 W while plugged in and during an outage?",
+   "h1": "Which portable power station can handle an 800 W load both while plugged in and when the power goes out?",
+   "desc": "Compare 120 V AC bypass limits, battery output and UPS transfer times for an 800 W load. See how long four portable power stations could last in an outage.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> The Anker SOLIX C1000 Gen 2 handles a steady 800 W load at 120 V with 1,800 W in AC bypass mode, 2,000 W on battery and a 10 ms UPS transfer. The BLUETTI Elite 30 V2 passes 980 W on wall power, then tops out at 600 W on battery.</p>",
+   "columns": [
+    [
+     "bypass",
+     "AC bypass while plugged in"
+    ],
+    [
+     "battery_ac",
+     "Continuous AC on battery"
+    ],
+    [
+     "capacity",
+     "Battery capacity"
+    ],
+    [
+     "transfer",
+     "AC UPS transfer to battery"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "anker-solix-c1000-gen-2-ankersolix",
+     "model": "Anker SOLIX C1000 Gen 2",
+     "cells": {
+      "bypass": "1,800 W max at 120 V",
+      "battery_ac": "2,000 W",
+      "capacity": "1,024 Wh",
+      "transfer": "10 ms (Anker)"
+     }
+    },
+    {
+     "slug": "bluetti-elite-300",
+     "model": "BLUETTI Elite 300",
+     "cells": {
+      "bypass": "1,800 W max at 120 V",
+      "battery_ac": "2,400 W",
+      "capacity": "3,014.4 Wh",
+      "transfer": "10 ms (BLUETTI), 8 ms (StorageReview)"
+     }
+    },
+    {
+     "slug": "anker-solix-c2000-gen-2",
+     "model": "Anker SOLIX C2000 Gen 2",
+     "cells": {
+      "bypass": "1,800 W max at 120 V, under 3 hours above 12 A",
+      "battery_ac": "2,400 W",
+      "capacity": "2,048 Wh",
+      "transfer": "10 ms (Anker)"
+     }
+    },
+    {
+     "slug": "anker-solix-s2000",
+     "model": "Anker SOLIX S2000",
+     "cells": {
+      "bypass": "1,800 W max at 120 V",
+      "battery_ac": "1,500 W",
+      "capacity": "2,009.6 Wh",
+      "transfer": "10 ms (Anker)"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>AC UPS mode is for equipment you want to keep running when wall power fails. The station passes wall power to its AC outlets in bypass mode, then switches those outlets to its battery inverter during an outage. Check the maker’s US ratings for both modes and use a named transfer test to see how a station behaved with equipment attached.</p><p>The lower of the two AC ratings sets the ceiling for a load that has to run in both modes. On the C1000 Gen 2, 1,800 W − 800 W = 1,000 W of room in bypass, and 2,000 W − 800 W = 1,200 W on battery. For the C2000 Gen 2, Anker limits bypass loads above 12 A to under three hours. An 800 W load at 120 V and unity power factor draws 800 W ÷ 120 V ≈ 6.7 A.</p><p>The table estimates runtime at a steady 800 W from a full battery, assuming 85% of rated energy reaches the AC outlets. Scott Caine measured 884 Wh from the C1000 Gen 2 at 300 W. The 800 W figures below are planning estimates.</p><table><thead><tr><th>What you need</th><th>Station</th><th>Estimated runtime at 800 W</th></tr></thead><tbody><tr><td>About an hour</td><td>Anker SOLIX C1000 Gen 2</td><td>1,024 Wh × 0.85 ÷ 800 W ≈ 1 h 5 min</td></tr><tr><td>About three hours on the built-in battery</td><td>BLUETTI Elite 300</td><td>3,014.4 Wh × 0.85 ÷ 800 W ≈ 3 h 12 min</td></tr><tr><td>About two hours with the option to add a battery</td><td>Anker SOLIX C2000 Gen 2</td><td>2,048 Wh × 0.85 ÷ 800 W ≈ 2 h 11 min</td></tr><tr><td>About two hours for a steady load</td><td>Anker SOLIX S2000</td><td>2,009.6 Wh × 0.85 ÷ 800 W ≈ 2 h 8 min</td></tr></tbody></table><h2>What happens when wall power drops</h2><p>On the C1000 Gen 2, plug the supplied AC cable into the wall, turn the station’s AC output on and connect your equipment to its AC outlets. Schneider Electric lists 8–10 ms at the low-sensitivity setting on some APC line-interactive UPS units, which makes 10 ms a useful screening threshold. Check whether your own equipment can ride through that brief interruption.</p><p>Scott Caine reported a 10 ms transfer that kept his desktop PC running on the C1000 Gen 2. StorageReview measured 8 ms from wall power to battery on the Elite 300 with a workstation connected. BLUETTI’s manual excludes servers and workstations that require a high-performance UPS. Dealectric does not test units.</p><h2>Not recommended</h2><p>Skip the BLUETTI Elite 30 V2 for an 800 W load. In bypass, 980 W − 800 W = 180 W of room. When the power goes out, 800 W − 600 W = 200 W beyond its battery rating. The US Jackery Explorer 1000 v2 has 1,500 W in bypass and on battery, so it covers 800 W on both ratings. Jackery quotes a transfer under 20 ms, which puts its published rating outside this 10 ms comparison.</p>",
+   "sources": [
+    [
+     "Anker SOLIX C1000 Gen 2 US specifications for bypass, battery AC, capacity and transfer, plus the dispatch notice. Read 2026-12-14.",
+     "https://www.ankersolix.com/products/c1000-gen2"
+    ],
+    [
+     "Anker C1000 Gen 2 manual for wall-to-station-to-load setup and AC UPS operation. Read 2026-12-14.",
+     "https://device.report/m/d396788e8110fe06c63e20c5018c94966a8a56827b03cba845af1e40de066232_optim.pdf"
+    ],
+    [
+     "Scott Caine’s C1000 Gen 2 desktop transfer test and AC energy measurement at 300 W. Read 2026-12-14.",
+     "https://solarpowerauditor.com/power-stations/anker-solix-c1000-gen-2-review/"
+    ],
+    [
+     "BLUETTI Elite 300 US station-only offer, battery size, rated battery output and UPS claim. Read 2026-12-14.",
+     "https://www.bluettipower.com/products/elite-300-portable-power-station?variant=48309260058843"
+    ],
+    [
+     "StorageReview’s Elite 300 bypass specification, timed transfer and quotation of the manual’s high-performance UPS exclusion. Read 2026-12-14.",
+     "https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box"
+    ],
+    [
+     "Anker SOLIX C2000 Gen 2 US product page for capacity, battery output, expansion and rated UPS transfer. Read 2026-12-14.",
+     "https://www.ankersolix.com/products/c2000-gen2"
+    ],
+    [
+     "Anker C2000 Gen 2 US manual for the 120 V bypass limit and the time restriction above 12 A. Read 2026-12-14.",
+     "https://www.manualslib.com/guide/4237082/anker-solix-c2000-gen-2-portable-power-station-user-manual.html"
+    ],
+    [
+     "Anker SOLIX S2000 US station-only offer and dispatch notice. Read 2026-12-14.",
+     "https://www.ankersolix.com/products/s2000-portable-power-station"
+    ],
+    [
+     "Anker S2000 datasheet for exact capacity, bypass, continuous AC output and UPS transfer rating. Read 2026-12-14.",
+     "https://salesforce-knowledge-download.s3.us-west-2.amazonaws.com/000036440/en_US/000036440.pdf#page=2"
+    ],
+    [
+     "BLUETTI Elite 30 V2 US maker specifications for 980 W of bypass and 600 W of rated battery output. Read 2026-12-14.",
+     "https://www.bluettipower.com/products/elite-30-v2-portable-power-station"
+    ],
+    [
+     "Jackery Explorer 1000 v2 US specifications for bypass, battery output and transfer time. Read 2026-12-14.",
+     "https://www.jackery.com/products/jackery-explorer-1000-v2"
+    ],
+    [
+     "Schneider Electric’s published transfer ranges for APC line-interactive UPS units. Read 2026-12-14.",
+     "https://www.se.com/us/en/faqs/FAQ000268416/"
+    ]
+   ]
+  }
+ },
+ "checked": 42,
+ "changed": [],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
