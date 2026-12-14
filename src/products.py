@@ -13687,6 +13687,22 @@ PRODUCTS = [
  "fit": 'It suits 30 A RV owners and households backing up 120 V appliances who want to start with one panel and expand across two solar inputs. The $1,628 FOSSiBOT F3600 Pro + 400 W kit is the lower-cost option for buyers who can handle a 92.6 lb station. It also has a native 30 A outlet, 3,600 W continuous output and a 2,000 W solar ceiling, with one solar input. Buyers who need 240 V should choose the Nature’s Generator L6000 + two 200 W folding panels.',
  "caveats": ['Preorder. EcoFlow says DELTA 3800 Gen4 orders placed on or after November 30 ship in late February 2027.', 'The kit includes the station and one 400 W panel. The station box lists an AC charging cable, two XT60i-to-LP60 solar charging cables, an AC cable retention kit, and printed guides and warranty paperwork.', 'Additional panels, extra batteries, the two-battery expansion adapter and the folding transport cart are separate purchases.', 'EcoFlow’s 70-hour refrigerator figure comes from a test with an empty fridge. Actual runtime varies with the fridge, room temperature, contents and door openings. EcoFlow specifies Fridge Runtime Boost for one compressor-based cooling appliance at a time.', 'The US model supplies 120 V AC only. X-Boost can run compatible heating loads rated up to 4,600 W, and it is unavailable while the station is charging from AC.']},
 
+{"slug": 'aurzen-eazze-d1r-roku-tv',
+ "brand": 'Aurzen',
+ "program": 'cj:aurzen',
+ "category": 'projector',
+ "name": 'Aurzen EAZZE D1R Roku TV Smart Projector, US projector-only version',
+ "model": 'EAZZE D1R Only / United States',
+ "url": 'https://aurzen.com/products/aurzen-eazze-d1r-roku-tv-smart-projector?variant=51255111549220',
+ "price": 199.99,
+ "verified": '2026-12-14',
+ "specs": [('Native resolution', '1920 × 1080'), ('Streaming', 'Roku TV built in'), ('Rated brightness', '280 ANSI lumens (Aurzen)'), ('Measured brightness', '188 lumens in the brightest modes (Nikki Kahl, ProjectorCentral)')],
+ "warranty": 'One year, with an additional year after registration.',
+ "returns": '30 days from purchase for undamaged direct-store orders with all accessories. Buyer pays return shipping for reasons unrelated to product quality.',
+ "summary": 'A native 1080p Roku projector for a room you can darken.',
+ "fit": 'Built-in Roku for a smaller dark-room picture with independently measured brightness.',
+ "caveats": ['At 100 inches on a 1.0-gain screen, the measured output works out to 6.3 ft-L.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
