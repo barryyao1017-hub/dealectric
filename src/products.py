@@ -13799,6 +13799,22 @@ PRODUCTS = [
  "fit": 'A location without an outlet where you want pan and tilt and already have a compatible microSD card.',
  "caveats": ['The current sale brings the kit below the strict $100 cap.', 'Local event clips run up to 30 seconds.']},
 
+{"slug": 'tp-link-tapo-c320ws',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'security-camera',
+ "name": 'Tapo C320WS 2K QHD Outdoor Security Camera',
+ "model": 'Tapo C320WS, one camera',
+ "url": 'https://us.store.tapo.com/products/tp-link-tapo-2k-qhd-security-camera-outdoor-wired-with-starlight-sensor-tapo-c320ws',
+ "price": 36.99,
+ "verified": '2026-12-14',
+ "specs": [('Video', '2560 × 1440'), ('Power', 'Included 9 V DC plug-in adapter'), ('Network', '2.4 GHz Wi-Fi or Ethernet'), ('Recording', 'Continuous local video on a separately purchased microSD card'), ('Infrared night vision', 'Up to 98 ft, rated by TP-Link')],
+ "warranty": '2-year limited warranty',
+ "returns": '30 days from delivery through the Tapo Store',
+ "summary": 'A fixed-view outdoor camera with continuous recording and an Ethernet option for data.',
+ "fit": 'A longer walkway with power nearby and a route for Ethernet or reliable Wi-Fi.',
+ "caveats": ['Requires outlet power even when Ethernet is connected.', 'microSD card sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
