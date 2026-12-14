@@ -1,0 +1,120 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states the largest load each US ≤10 ms station can actually carry through a switchover, which is the lower of its UPS bypass limit and its battery inverter rating. The BLUETTI Elite 30 V2 passes 980 W in bypass but can only hold 600 W on battery, so a 700–980 W PC runs fine on grid power and drops at the outage. The Anker SOLIX C1000 Gen 2 is 1,800 W either way. No result gives US cost per usable Wh either: the Elite 100 V2 works out to about $0.60, against $0.80 for the C1000 Gen 2 and $0.83 for the EcoFlow DELTA 3 Plus.",
+ "standout": 2,
+ "standout_why": "dengen-lab.github.io (cited in both chats) already works out yen per Wh and runtime at 330 W and 34 W (capacity × 0.8), but only for Japanese-market models at yen prices. Its only UPS-mode output figure is 1,500 W for two Jackery units, and it lists none for Anker, EcoFlow or BLUETTI. juden-spec.com lists 29 models at ≤10 ms with no prices, runtime or bypass figures. denchi-monosashi and portable-power-station.com (cited) give switchover times and JP prices. None of these pages has US dollar prices, the bypass ceilings for Elite 30 V2 or C1000 Gen 2, the gap between bypass and inverter ratings, or the cost of standby power in UPS mode.",
+ "decides": "This backs the Elite 100 V2 as the value pick among US 120 V stations rated ≤10 ms. It has the lowest cost per usable Wh of the units read today ({after:bluetti-elite-100-v2}) and gives 5.8 h at 150 W, though it is a pre-order shipping late December. The C1000 Gen 2 is the pick for a large PC because Anker states a 1,800 W bypass that its 2,000 W inverter covers. The Elite 30 V2 and Elite 30 mini fit a router, NAS or mini PC only: the 30 V2's UPS-safe load is 600 W, not the 980 W bypass. The EcoFlow RIVER 520 Gen4 costs less per Wh than the small BLUETTIs ($0.71 vs $1.16) but is a pre-order shipping mid-January 2027.",
+ "candidates": [
+  "BLUETTI Elite 100 V2",
+  "Anker SOLIX C1000 Gen 2",
+  "EcoFlow DELTA 3 Plus",
+  "EcoFlow RIVER 520 Gen4",
+  "BLUETTI Elite 30 V2",
+  "BLUETTI Elite 30 mini"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "UPS switchover (maker)",
+   "value": "10 ms",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station.js",
+   "source_title": "BLUETTI Elite 100 V2 Portable Power Station | 1,800W 1,024Wh (product JSON)",
+   "read": "2026-12-09",
+   "note": "Description bullet: '10ms UPS Backup: Switches to battery power in just 10 ms'. Read through the r.jina.ai proxy. Store price $549.00, variant available. TechRadar (Jack Laurent, 9 Sep 2025) also lists 'Fast 10ms response UPS with different modes of UPS' but gives no timed test."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Hours at a 150 W NAS/PC load, 85% of rated",
+   "value": "5.8 h",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station.js",
+   "source_title": "BLUETTI Elite 100 V2 product JSON",
+   "read": "2026-12-09",
+   "note": "1,024 Wh × 0.85 = 870.4 Wh; 870.4 ÷ 150 W = 5.80 h. The 85% factor is the cluster's rule of thumb, not a measured test of this unit."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Cost per usable Wh through our link",
+   "value": "$0.60 per Wh",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station.js",
+   "source_title": "BLUETTI Elite 100 V2 product JSON",
+   "read": "2026-12-09",
+   "note": "$521.55 link price (cart-tested 2026-12-09, from our record) ÷ 870.4 Wh = $0.599. At the $549 store price it is $0.631. Our record lists it as a pre-order shipping late December 2026."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "UPS switchover and bypass limit (maker)",
+   "value": "under 10 ms; AC (Bypass) 1,800 W max",
+   "source": "https://www.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2 (ankersolix.com US)",
+   "read": "2026-12-09",
+   "note": "Page text: 'Keep vital equipment like CPAP machines and laptops running with under 10 ms UPS switchover.' Spec table: 'AC (Bypass) 1,800W Max'. UPS-safe load = min(1,800 W bypass, 2,000 W inverter) = 1,800 W. Weight 24.9 lb. Price $699.99 station alone. Page says 'all C1000 Gen 2 orders will ship within 3–7 weeks'."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Cost per usable Wh; hours at 150 W",
+   "value": "$0.80 per Wh; 5.8 h",
+   "source": "https://www.ankersolix.com/products/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2 (ankersolix.com US)",
+   "read": "2026-12-09",
+   "note": "1,024 × 0.85 = 870.4 Wh; $699.99 ÷ 870.4 = $0.804; 870.4 ÷ 150 = 5.80 h."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "UPS switchover, bypass limit, standby (maker)",
+   "value": "≤10 ms; 980 W bypass; 4.5 W standby",
+   "source": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station.js",
+   "source_title": "BLUETTI Elite 30 V2 product JSON",
+   "read": "2026-12-09",
+   "note": "Description: '≤10ms Pro-Grade UPS Backup', 'Seamless switch with 980W bypass power', 'only 4.5W standby'. UPS-safe load = min(980 W bypass, 600 W inverter continuous) = 600 W, so loads of 601–980 W pass on grid power and drop at the outage. Standby: 4.5 W × 24 h × 365 = 39.4 kWh a year. Store price $299.99, variant available."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Cost per usable Wh; hours at 150 W; minutes at the 600 W ceiling",
+   "value": "$1.16 per Wh; 1.6 h; 24 min",
+   "source": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station.js",
+   "source_title": "BLUETTI Elite 30 V2 product JSON",
+   "read": "2026-12-09",
+   "note": "288 × 0.85 = 244.8 Wh; $285.00 link price (cart-tested 2026-12-09, from our record) ÷ 244.8 = $1.164; 244.8 ÷ 150 = 1.63 h; 244.8 ÷ 600 = 0.41 h ≈ 24 min."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "UPS switchover (maker), price, cost per usable Wh",
+   "value": "<10 ms; $719; $0.83 per Wh",
+   "source": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
+   "source_title": "EcoFlow DELTA 3 Plus (us.ecoflow.com)",
+   "read": "2026-12-09",
+   "note": "Spec table 'UPS <10ms'. Page shows 'USD $719 (was $799)' and 'This is a pre order item'. No UPS or bypass watt limit stated, only 1,800 W AC. $719 ÷ 870.4 Wh = $0.826; 5.8 h at 150 W. Amazon B0DCC2BVFW (title 'EF ECOFLOW Portable Power Station DELTA 3 Plus 1024Wh, 1800W, LFP Battery') reads $719.00 by amzcheck the same day."
+  },
+  {
+   "product": "EcoFlow RIVER 520 Gen4",
+   "label": "UPS switchover (maker), price, cost per usable Wh, hours at 150 W",
+   "value": "<10 ms; $309; $0.71 per Wh; 2.9 h",
+   "source": "https://us.ecoflow.com/products/river-520-gen-4",
+   "source_title": "EcoFlow RIVER 520 Gen4 (us.ecoflow.com)",
+   "read": "2026-12-09",
+   "note": "Page: 'The 10 ms UPS switchover time is based on EcoFlow internal laboratory testing' and 'It does not support 0 ms professional UPS applications'. AC: '500W Total (surge 1000W, X-Boost 1000W)'; no bypass figure. Price $309 Super Early Bird (list $569). 'Pre-order · Expected to ship mid-January 2027'. 512 × 0.85 = 435.2 Wh; $309 ÷ 435.2 = $0.710; 435.2 ÷ 150 = 2.90 h. EcoFlow quotes about 1 W with outputs off; that is not a UPS-mode figure. Amazon listing not checked."
+  },
+  {
+   "product": "BLUETTI Elite 30 mini",
+   "label": "Cost per usable Wh; hours at 150 W",
+   "value": "$0.97 per Wh; 1.6 h",
+   "source": "https://www.bluettipower.com/search/suggest.json?q=elite",
+   "source_title": "BLUETTI store search (product list)",
+   "read": "2026-12-09",
+   "note": "Figures come from our record: 288 Wh, 300 W AC, 'UPS: Under 10 ms; 5 W standby', link price $237.50 (cart-tested 2026-12-09), pre-order shipping early January 2027. I did not open its product page today. 244.8 Wh: $237.50 ÷ 244.8 = $0.970; 244.8 ÷ 150 = 1.63 h. Its 300 W inverter caps the UPS-safe load at 300 W."
+  }
+ ],
+ "unsourced": [
+  "Elite 100 V2 UPS bypass watt limit and standby draw: the .js description, TechRadar's review (Jack Laurent) and the s4.bluettipower.com manual PDF (compressed, text not readable here) gave none; manuals.plus returned 403.",
+  "EcoFlow DELTA 3 Plus and RIVER 520 Gen4 UPS-mode bypass limits: neither us.ecoflow.com page states one.",
+  "BLUETTI Elite 200 mini and FridgePower UPS switchover: their product .js descriptions are empty and the bluettipower HTML page returns only a tracker stub through the proxy, so I did not confirm a ms figure today.",
+  "A named reviewer's measured switchover time or measured usable Wh for any of these candidates: none found. TechRadar's Elite 100 V2 review mentions 10 ms only as a spec.",
+  "Amazon price for the exact Anker C1000 Gen 2 station alone: amzcheck shows B0FN7MSY4L at $579.99, but the title now reads 'Solar Powered Generator' and the page returned 403 through the proxy, so the variant is unconfirmed."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "turns": 29,
+  "cost_usd_list": 2.2683731999999996
+ }
+}
