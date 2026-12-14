@@ -499,8 +499,9 @@ def pipeline(date: str, cluster: str | None, publish: bool, cap: int, stop_at, e
         step("keep", run, timeout=1800)
         step("pick", run, timeout=600)
         kids = [q for q in D.questions(run) if q.get("parent")]
-        if kids and not any(D._chat_files(run, q["slug"]) for q in kids):   # no probe got a full-model answer: the quota is gone
-            state["chats_stop"] = "chatgpt: no answer from the full model for any probe question (the chat quota is used up, or ChatGPT is down)"
+        if kids and not any(D._chat_files(run, q["slug"]) for q in kids):   # no probe got a full-model answer
+            state["chats_stop"] = ("chatgpt: signed out in the Agent Chrome" if D.chatgpt_signed_in() is False else
+                                   "chatgpt: no answer from the full model for any probe question (the chat quota is used up, or ChatGPT is down)")
         t["chat_s"].append(time.time() - t0)
         if AF.picked(run) and not state["chats_stop"]:
             with lock:

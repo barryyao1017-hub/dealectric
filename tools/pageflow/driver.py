@@ -321,14 +321,51 @@ def chatgpt_signed_in() -> bool | None:
         return None
 
 
+def chatgpt_sign_in() -> bool:
+    """CLAUDE.md "Logins" (Barry 11-01): sign ChatGPT in with the Dealectric Google account without asking, in a background
+    Agent Chrome tab (the page's own element.click(); the chooser entry by data-identifier, never the personal account)."""
+    import time
+    sys.path.insert(0, str(ROOT / "growth" / "evals"))
+    try:
+        import ui
+        t = ui.Tab("https://chatgpt.com/auth/login")
+        try:
+            ev = t.eval
+            for _ in range(30):
+                time.sleep(1)
+                if ev("document.readyState") == "complete":
+                    break
+            time.sleep(3)
+            ev("(() => { const b=[...document.querySelectorAll('button,a')].find(e=>/continue with google/i.test(e.textContent||'')); if(b) b.click(); })()")
+            for _ in range(40):
+                time.sleep(1)
+                if "accounts.google.com" in str(ev("location.host")):
+                    break
+            time.sleep(3)
+            ev("(() => { const e=document.querySelector('[data-identifier=\"barrryyao@gmail.com\"]'); if(e) e.click(); })()")
+            for _ in range(60):
+                time.sleep(1)
+                if str(ev("location.host")) == "chatgpt.com" and ev("document.readyState") == "complete":
+                    break
+            time.sleep(4)
+        finally:
+            t.close()
+    except Exception as e:  # noqa: BLE001
+        print(f"ChatGPT sign-in failed: {type(e).__name__}: {e}", flush=True)
+    return chatgpt_signed_in() is True
+
+
 def chats(run: str, n: int = 2) -> int:
     qf = rdir(run) / "questions.json"
     only = ",".join(q["slug"] for q in questions(run) if q["ptype"] in TYPE_RULES and not _chat_files(run, q["slug"]))
     if not only:
         return 0
     if chatgpt_signed_in() is False:
-        print("ChatGPT is signed out in the Agent Chrome: no chat is run (sign in with Google as CLAUDE.md says, then run again)", flush=True)
-        return 4
+        print("ChatGPT is signed out in the Agent Chrome: signing in with the Dealectric Google account (CLAUDE.md Logins)", flush=True)
+        if not chatgpt_sign_in():
+            print("ChatGPT is signed out in the Agent Chrome and the sign-in did not hold: no chat is run", flush=True)
+            return 4
+        print("ChatGPT signed in again", flush=True)
     r = subprocess.run(["python3.12", str(ROOT / "growth/evals/visibility_scan.py"), "--questions", str(qf), "--run-id", harvest_run(run),
                         "--n", str(n), "--only", only], cwd=ROOT)
     return r.returncode
