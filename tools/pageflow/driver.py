@@ -117,9 +117,21 @@ def folder_for(cid: str, line_id: str) -> str:
 def plan(run: str, n: int, cluster: str | None) -> list[dict]:
     have = {q["item"] for q in questions(run)}
     qs = questions(run)
-    for it in P.pick(n, cluster):
-        if it["id"] in have:
-            continue
+    added = 0
+    while added < n:   # 12-14: a picked line gone from its rebuilt map no longer ends the plan ("queue empty" with 45 queued)
+        picks = [it for it in P.pick(n - added, cluster) if it["id"] not in have]
+        if not picks:
+            break
+        added += _plan_items(picks, have, qs, run)
+    C.jsave(rdir(run) / "questions.json", {"version": 1, "note": f"page flow run {run}: lines picked from the queue (growth/pageflow/README.md). "
+                                           "Two plain chats each for numbered and finder lines.", "questions": qs})
+    return qs
+
+
+def _plan_items(picks: list[dict], have: set, qs: list[dict], run: str) -> int:
+    added = 0
+    for it in picks:
+        have.add(it["id"])
         m = C.jload(C.MAPS / f"{it['cluster']}.json")
         line = next((l for l in m["lines"] if l["id"] == it["line"]), None)
         if line is None:   # the map was rebuilt since the line was gated and no longer has it (12-06: its product got a record)
@@ -132,9 +144,8 @@ def plan(run: str, n: int, cluster: str | None) -> list[dict]:
                    "why": line.get("why", ""), "notes": line.get("notes", ""), "top3": line.get("top3", []), "ours": line.get("ours", []),
                    "product": line.get("product") or {}, "score": it["score"]})
         P.set_status(it["id"], "building", run=run)
-    C.jsave(rdir(run) / "questions.json", {"version": 1, "note": f"page flow run {run}: lines picked from the queue (growth/pageflow/README.md). "
-                                           "Two plain chats each for numbered and finder lines.", "questions": qs})
-    return qs
+        added += 1
+    return added
 
 
 def harvest_run(run: str) -> str:
