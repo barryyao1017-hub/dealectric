@@ -13432,6 +13432,38 @@ PRODUCTS = [
  "fit": 'For buying a 2 kWh station now with a separately sold battery that takes it to 4,096 Wh.',
  "caveats": ['The US manual describes a 1,800 W circuit-protector trip and lists a 1,800 W limit in UPS bypass mode. Use the store’s 2,400 W figure as its total inverter rating.']},
 
+{"slug": 'keychron-q1-he-8k-jis',
+ "brand": 'Keychron',
+ "program": 'goaffpro:keychron',
+ "category": 'keyboard',
+ "name": 'Keychron Q1 HE 8K Magnetic Switch Custom Keyboard (Japan JIS Layout)',
+ "model": 'Q1 HE 8K JIS',
+ "url": 'https://www.keychron.com/collections/all-keyboards/products/keychron-q1-he-8k-magnetic-switch-custom-keyboard-japan-jis-layout',
+ "price": 229.99,
+ "verified": '2026-12-14',
+ "specs": [('Variant', 'Q1HW-M1-JIS, fully assembled Black, Keychron Ultra-fast Lime magnetic switches'), ('Layout and case', '75% Japanese JIS, aluminum case'), ('Firmware', 'Keychron Q1 HE 8K JIS v1.0.0 in the official download index'), ('Connection', 'USB-C wired, up to 8,000 Hz rated by Keychron'), ('Configuration', 'Keychron Launcher in Chrome, Edge or Opera on Windows, macOS or Linux'), ('US store status', 'Keychron lists this variant as backordered and gives no dispatch date')],
+ "warranty": '12 months under Keychron’s standard warranty terms.',
+ "returns": 'Request a change-of-mind return within 7 days of delivery. The buyer pays return shipping.',
+ "summary": 'Factory Japanese JIS magnetic keyboard with a dedicated 8K-series JIS firmware download.',
+ "fit": 'Japanese JIS typing and wired gaming on a compact board with a function row.',
+ "caveats": ['Keychron lists the black assembled variant as backordered.']},
+
+{"slug": 'keychron-q1-he-jis',
+ "brand": 'Keychron',
+ "program": 'goaffpro:keychron',
+ "category": 'keyboard',
+ "name": 'Keychron Q1 HE QMK Wireless Custom Keyboard (Japan JIS Layout)',
+ "model": 'Q1 HE Wireless JIS',
+ "url": 'https://www.keychron.com/products/keychron-q1-he-qmk-wireless-custom-keyboard-japan-jis-layout',
+ "price": 239.99,
+ "verified": '2026-12-14',
+ "specs": [('Variant', 'Q1H-M1-JIS, fully assembled Carbon Black with knob and Gateron Double-Rail Magnetic Nebula switches'), ('Layout and case', '75% Japanese JIS, aluminum case'), ('Firmware', 'Keychron Q1 HE JIS v1.2.1 in the official download index'), ('Connection', 'USB-C, 2.4 GHz or Bluetooth. Keychron rates USB-C and 2.4 GHz at 1,000 Hz.'), ('Replacement switches', 'Gateron Double-Rail Magnetic switches'), ('Configuration', 'Keychron Launcher over USB in Chrome, Edge or Opera on Windows, macOS or Linux'), ('US store status', 'Keychron lists this variant as backordered and gives no dispatch date')],
+ "warranty": '12 months under Keychron’s standard warranty terms.',
+ "returns": 'Request a change-of-mind return within 7 days of delivery. The buyer pays return shipping.',
+ "summary": 'Factory Japanese JIS keyboard with Bluetooth, 2.4 GHz and its own official JIS firmware.',
+ "fit": 'Japanese JIS typing with a wireless connection.',
+ "caveats": ['Keychron lists the Carbon Black assembled variant as backordered.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
