@@ -6262,351 +6262,579 @@
    "categories": [
     "ev-charger"
    ],
-   "built": "2026-12-08",
-   "summary": "Shoppers start with their car's plug (NACS or J1772) and their wiring: what circuit or outlet they have decides the amps, so the real choices are 24 A on a dryer outlet, 40 A on a NEMA 14-50, 48 A hardwired on a 60 A breaker, or load management when the panel is full. Reviewers draw the same lines: Wirecutter's minimum is 32 A, its 14-50 limit is 40 A and its shortest cord is 16 ft, and Tom Moloughney treats 48 A as the standard. In the last 60 days, Tesla raised the Universal Wall Connector to $720 (Nov 12), and on 2026-12-08 Grizzl-E's Ultimate 48A ($349.99) and Ultimate 80A ($599.99) were on sale at about a third off, which undercuts most 48 A rivals and our $977.55 Autel 80A.",
+   "built": "2026-12-14",
+   "summary": "Home EV charger shoppers start with the car’s AC connector, the available circuit and whether they can hardwire, then compare price, cord reach and the features their installation needs (https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/; https://www.motortrend.com/gear-reviews/best-home-ev-chargers). The December 10 portable and AC adapter guides sharpened two choices: automatic outlet-adapter recognition for travel and a certified AC adapter for an accessible destination charger (https://thiswatt.com/guides/best-portable-ev-chargers; https://thiswatt.com/guides/best-tesla-to-j1772-adapters). On December 14, the $599.99 Grizzl-E leads for an actual 80 A installation, and the $119.99 LENZ leads on price among the ranked UL 2252 DC adapters, with an affiliate option in both top threes (https://grizzl-e.com/us/store; https://store.autelenergy.com/products/autel-maxicharger-ac-home-80a-19-2kw-ev-charger; https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations; https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers).",
    "axes": [
     {
      "id": "amps",
-     "label": "Charging current (amps), set by the breaker the charger is wired to",
+     "label": "How many amps the car can actually use",
      "kind": "number",
      "unit": "A",
      "rank": 1,
-     "why": "ChatGPT asked 'how much charging speed do you need / do you really need 48 amps' in 6 of 6 chats and offered 16/24/32/40/48/50 A. Wirecutter only tested chargers 'rated at 32 A or higher'. Tom Moloughney (InsideEVs) calls 48-50 A 'the standard for most electric vehicles'. Searches include 'best 48 amp ev charger for home' and 'best 80 amp ev charger'.",
+     "why": "Dave VanderWerp tests charging on different vehicles, and Google autocomplete returns a specific 48 amp home charger query. The supplied shopper chats raised charging speed in all six sessions.",
      "sources": [
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/",
-      "https://insideevs.com/news/778363/best-ev-charger-2025/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+ev+charger+48"
+      "https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+48+amp+ev+charger"
      ],
      "breakpoints": [
       {
+       "value": "12",
+       "why": "The continuous charging tier on an ordinary 120 V, 15 A circuit, about 1.44 kW.",
+       "source": "https://thiswatt.com/guides/best-portable-ev-chargers"
+      },
+      {
+       "value": "16",
+       "why": "A 20 A circuit permits 16 A continuous, including 3.84 kW with the 240 V NEMA 6-20 configuration.",
+       "source": "https://www.tesla.com/support/charging/mobile-connector/"
+      },
+      {
        "value": "24",
-       "why": "The top setting on a 30 A breaker (5.7 kW). This is what a NEMA 14-30 or 10-30 dryer outlet can supply.",
-       "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html"
+       "why": "A suitable 30 A circuit permits 24 A continuous, or 5.76 kW at 240 V.",
+       "source": "https://www.tesla.com/support/charging/mobile-connector/"
       },
       {
        "value": "32",
-       "why": "Wirecutter's minimum for its tests. 32 A on a 40 A breaker gives 7.6 kW. Wirecutter says Tesla's Mobile Connector tops out at 32 A.",
-       "source": "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+       "why": "The 40 A breaker tier gives about 7.68 kW at 240 V. The Tesla Mobile Connector also tops out at 32 A on a 50 A receptacle.",
+       "source": "https://www.tesla.com/support/charging/mobile-connector/"
       },
       {
        "value": "40",
-       "why": "The most a 50 A breaker or NEMA 14-50 plug allows (9.6 kW). Wirecutter: a 14-50 plug handles a maximum of 50 A, and the Emporia drops to 40 A when plugged in.",
-       "source": "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+       "why": "The continuous limit on a 50 A circuit is 40 A, or 9.6 kW at 240 V. A NEMA 14-50 receptacle does not establish the breaker size on its own.",
+       "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html"
       },
       {
        "value": "48",
-       "why": "Needs a 60 A breaker (11.5 kW) and is Tesla's Wall Connector maximum. Above 40 A the charger has to be hardwired.",
+       "why": "A 60 A circuit supports 48 A hardwired, about 11.5 kW at 240 V. This is the Gen 3 Wall Connector ceiling.",
        "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html"
       },
       {
        "value": "50",
-       "why": "Autel: 'Full 50A output requires a properly sized 70A circuit' (12 kW).",
+       "why": "Autel specifies a 70 A circuit for the LoadAware’s full 50 A, or 12 kW at 240 V. Use the exact model’s installation instructions.",
        "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct"
       },
       {
        "value": "80",
-       "why": "19.2 kW. Autel's 80 A unit needs a dedicated 100 A hardwired circuit (from our record of the Autel MaxiCharger).",
+       "why": "A dedicated 100 A circuit supports 19.2 kW at 240 V on the Autel 80 A unit. The car must also accept 80 A AC.",
        "source": "https://store.autelenergy.com/products/autel-maxicharger-ac-home-80a-19-2kw-ev-charger"
       }
      ]
     },
     {
      "id": "connector",
-     "label": "Plug on the cable: Tesla (NACS), J1772, or both",
+     "label": "Which car or charging station it fits",
      "kind": "fit",
      "unit": "",
      "rank": 2,
-     "why": "ChatGPT asked 'What EV do you own?' in 6 of 6 chats (Tesla / non-Tesla with NACS / J1772 / multiple EVs). Wirecutter requires J1772 and/or NACS and picks separate J1772 and NACS versions. Searches include 'best level 2 ev charger nacs'.",
+     "why": "Eric Tingwall makes separate picks for NACS and mixed NACS/J1772 households. Vehicle fit was raised in all six supplied chats.",
      "sources": [
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+level+2+ev+charger"
+      "https://www.motortrend.com/gear-reviews/best-home-ev-chargers",
+      "https://driveelectric.gov/adapter-compatibility"
      ],
      "breakpoints": [
       {
-       "value": "NACS",
-       "why": "Wirecutter: nearly half of US EVs sold are Teslas, which use NACS. NACS-version chargers are sold as separate SKUs.",
-       "source": "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+       "value": "Native J1772 or NACS/J3400",
+       "why": "The car’s AC inlet determines the direct-fit charger variant. Verify make, model and year, and check AC capability where the car has separate AC and DC inlets.",
+       "source": "https://thiswatt.com/guides/best-portable-ev-chargers"
       },
       {
-       "value": "both built in",
-       "why": "In the field read today, only Tesla's Universal Wall Connector has both plugs built in. Every other charger needs an adapter for the second car.",
-       "source": "https://www.amazon.com/dp/B0HJFFRSV1"
+       "value": "Both AC connectors on one station",
+       "why": "A captive adapter can serve either inlet on one cable. A dual-cable station can serve both cars at once and may divide its available current.",
+       "source": "https://grizzl-e.com/us/products/grizzl-e-duo-connect-40"
+      },
+      {
+       "value": "NACS AC to J1772 AC versus NACS DC to CCS1 DC",
+       "why": "The same NACS shape appears on equipment serving different charge modes. Match the station, the vehicle inlet and the adapter direction.",
+       "source": "https://driveelectric.gov/adapter-compatibility"
       }
      ]
     },
     {
      "id": "install",
-     "label": "Plug-in (which outlet) or hardwired",
+     "label": "Existing outlet or hardwired installation",
      "kind": "fit",
      "unit": "",
      "rank": 3,
-     "why": "ChatGPT asked about hardwired vs a NEMA 14-50 plug in 6 of 6 chats and about an existing 240 V outlet in 3 of 6. Wirecutter prefers chargers that can be hardwired because hardwiring goes up to 80 A. Searches include 'best ev charger for dryer outlet'.",
+     "why": "MotorTrend starts from the intended installation and The Charge Curve has a dedicated four-prong dryer-outlet comparison. Installation type came up in all six supplied chats.",
      "sources": [
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=ev+charger+for+dryer+outlet"
+      "https://www.motortrend.com/gear-reviews/best-home-ev-chargers",
+      "https://thechargecurve.com/home-ev-chargers/best-nema-14-30",
+      "https://www.ecmweb.com/national-electrical-code/code-basics/article/21276414/nec-requirements-for-ev-equipment"
      ],
      "breakpoints": [
       {
-       "value": "NEMA 14-30 / 10-30",
-       "why": "Dryer outlets are on a 30 A circuit, so the charger is capped at 24 A.",
-       "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html"
-      },
-      {
-       "value": "NEMA 14-50",
-       "why": "A 50 A outlet, so the charger is capped at 40 A (Wirecutter). Mike Holt (EC&M): 'All receptacles installed to connect EV supply equipment must be GFCI protected' (NEC 625.54).",
+       "value": "NEMA 14-30",
+       "why": "The grounded four-prong dryer configuration is the 24 A plug-in line on a suitable 30 A circuit. NEC 625.54 addresses GFCI protection for receptacles installed for EV charging.",
        "source": "https://www.ecmweb.com/national-electrical-code/code-basics/article/21276414/nec-requirements-for-ev-equipment"
       },
       {
-       "value": "hardwired",
-       "why": "Needed for 48 A and up. Tesla's Universal Wall Connector is hardwire-only (Wirecutter).",
-       "source": "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+       "value": "Legacy NEMA 10-30",
+       "why": "The three-prong configuration raises an equipment-grounding issue. The existing-circuit exception in NEC 250.140 is scoped to the listed cooking appliances and dryers. Have an electrician check the actual wiring and local requirements.",
+       "source": "https://www.mikeholt.com/files/PDF/23_BG_250.140.pdf#page=2"
+      },
+      {
+       "value": "NEMA 14-50 on a 50 A circuit",
+       "why": "Permits up to 40 A continuous. EVIQO specifies a dedicated 50 A circuit for its Gen 3 40 A plug-in variants.",
+       "source": "https://eviqo.io/products/eviqo-gen-3-level-2-ev-charger-40a-nema-14-50-plug-in-j1772"
+      },
+      {
+       "value": "Hardwired",
+       "why": "This is the installation path for the 48 A and higher comparisons. A product such as the Tesla Universal may require hardwiring at lower settings too.",
+       "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html"
       }
      ]
     },
     {
      "id": "load_mgmt",
-     "label": "Load management: the charger slows itself when the house draws more power, so a full panel may not need an upgrade",
+     "label": "Lets the charger use spare panel capacity",
      "kind": "feature",
      "unit": "",
      "rank": 4,
-     "why": "ChatGPT asked about panel capacity (100/125/200 A) in 5 of 6 chats and suggested an electrician's load calculation in 4 of 6. Google suggests 'best ev charger with load management'. InsideEVs: Schneider Charge includes the CT clamps, while Tesla needs a $210 Remote Meter.",
+     "why": "MotorTrend makes dynamic load management the reason to buy the Emporia Pro. Google autocomplete returns both load management and dynamic load management. Panel capacity came up in five of six supplied chats.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+ev+charger+with+load",
+      "https://www.motortrend.com/gear-reviews/best-home-ev-chargers",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+EV+charger+with",
       "https://insideevs.com/news/806855/schneider-charge-home-ev-charger-load-balancing/"
      ],
      "breakpoints": [
       {
-       "value": "CT sensors included",
-       "why": "Schneider Charge ($695) and Autel AC Single LoadAware ($659) include the CT sensors in the box. Tesla's Wall Connector needs a separate $210 meter ($745 total per InsideEVs at older prices). Emporia Pro needs its Vue monitor.",
+       "value": "Static limit or dynamic whole-home management",
+       "why": "Dynamic management measures household demand and changes the charging limit as headroom changes. An electrician determines whether the installation and local rules allow the proposed configuration.",
+       "source": "https://www.se.com/us/en/home/product/home/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/"
+      },
+      {
+       "value": "Sensors included or sold separately",
+       "why": "Autel includes two wired current transformers. Tesla uses a separately purchased Remote Meter for its dynamic system.",
        "source": "https://insideevs.com/news/806855/schneider-charge-home-ev-charger-load-balancing/"
+      },
+      {
+       "value": "Local control or fixed fallback",
+       "why": "Autel says its wired sensors continue dynamically adjusting after setup without Wi-Fi. Emporia documents a configured minimum guaranteed charge rate when PowerSmart is unavailable.",
+       "source": "https://help.emporiaenergy.com/en/articles/14832214-powersmart"
+      },
+      {
+       "value": "Solar surplus",
+       "why": "Autel advertises surplus-solar charging on LoadAware. Check the metering and operating mode separately from panel protection.",
+       "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct"
       }
      ]
     },
     {
      "id": "price",
-     "label": "Price of the charger alone",
+     "label": "Charger price before installation",
      "kind": "price",
-     "unit": "$",
+     "unit": "USD",
      "rank": 5,
-     "why": "ChatGPT offered budget tiers 'Under $350 / Under $400 / $350–$600' in 3 of 6 chats. Google suggests 'best ev charger under 500'. Wirecutter's budget pick is the $300 Grizzl-E Classic.",
+     "why": "MotorTrend distinguishes its budget picks by actual street price, and Plug & Range maintains an under-$500 portable guide. Include sensing hardware and outlet adapters whenever they are necessary for the stated use.",
      "sources": [
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+ev+charger+under",
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+      "https://www.motortrend.com/gear-reviews/best-home-ev-chargers",
+      "https://plugandrange.com/portable-chargers",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+ev+charger+under"
      ],
      "breakpoints": [
       {
        "value": "300",
-       "why": "Grizzl-E Classic 40A at $299.99 is the floor for a UL-certified wall unit (read 2026-12-08).",
-       "source": "https://grizzl-e.com/us/products/grizzl-e-classic"
+       "why": "MotorTrend identifies the roughly $300 basic wall-charger tier. United Chargers lists the Grizzl-E Classic at $299.99.",
+       "source": "https://grizzl-e.com/us/store"
       },
       {
        "value": "500",
-       "why": "A searched price tier. The 48 A leaders sit at $349.99-$449.",
-       "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best+ev+charger+under"
+       "why": "The U.S. Plug & Range portable guide uses this actual price filter. Apply it to the complete outlet configuration the shopper needs.",
+       "source": "https://plugandrange.com/portable-chargers"
       }
      ]
     },
     {
-     "id": "wifi",
-     "label": "Wi-Fi app for scheduling off-peak charging",
-     "kind": "feature",
+     "id": "rebate",
+     "label": "Whether the exact charger qualifies for the local incentive",
+     "kind": "fit",
      "unit": "",
      "rank": 6,
-     "why": "ChatGPT used app/scheduling to split its picks and put the Grizzl-E Classic as the 'no Wi-Fi' budget pick. Wirecutter notes the ChargePoint Home Flex is stuck at 16 A without its app. J.D. Power 2026: 69% of owners know about smart-charging programs but only 12% are enrolled.",
+     "why": "Utility incentives came up in five of six supplied chats. PG&E and Silicon Valley Clean Energy publish eligibility conditions that can change the net price for a particular household.",
      "sources": [
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/",
-      "https://www.jdpower.com/business/press-releases/2026-us-electric-vehicle-experience-evx-home-charging-study"
-     ],
-     "breakpoints": []
-    },
-    {
-     "id": "cable",
-     "label": "Cable length",
-     "kind": "number",
-     "unit": "ft",
-     "rank": 7,
-     "why": "Wirecutter requires at least 16 ft because a single-car garage can be up to 16 ft wide. ChatGPT recommended 23-25 ft.",
-     "sources": [
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+      "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html?cid=qr_res_qrcd_eng_rcs-valleycan_20240501",
+      "https://svcleanenergy.org/wp-content/uploads/gridshift-equipment-specifications.pdf#page=1"
      ],
      "breakpoints": [
       {
-       "value": "16",
-       "why": "Wirecutter's minimum. It turned down the Lectron V-Box Pro 48A for its 16 ft cord.",
-       "source": "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+       "value": "Exact equipment on the local eligibility list",
+       "why": "PG&E restricts the residential equipment rebate to its eligible list. Verify the current list and the claimant’s program conditions before ranking on net price.",
+       "source": "https://www.pge.com/en/clean-energy/electric-vehicles/getting-started-with-electric-vehicles/residential-electric-vehicle-charging-rebate.html?cid=qr_res_qrcd_eng_rcs-valleycan_20240501"
       }
      ]
     },
     {
      "id": "portable",
-     "label": "Portable (comes with wall plugs, travels in the car)",
+     "label": "Which outlets the travel charger can use",
      "kind": "feature",
      "unit": "",
-     "rank": 8,
-     "why": "Wirecutter has separate picks for the best portable J1772 and NACS chargers (Lectron Portable Level 1 & 2). Searches include 'best portable ev charger level 2' and 'level 1 and 2'.",
+     "rank": 7,
+     "why": "The December 10 thisWATT guide ranks travel chargers by outlet coverage and whether the charger recognizes its interchangeable plug. Autocomplete also returns a 40 amp portable query.",
      "sources": [
-      "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+portable+ev+charger"
+      "https://thiswatt.com/guides/best-portable-ev-chargers",
+      "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best+40+amp+ev+charger"
      ],
      "breakpoints": [
       {
-       "value": "40",
-       "why": "Wirecutter's portable picks reach 40 A on a 14-50 plug. Tesla's Mobile Connector stops at 32 A.",
-       "source": "https://www.nytimes.com/wirecutter/reviews/best-electric-vehicle-chargers-for-home/"
+       "value": "Dedicated 14-50 or interchangeable 120 V and 240 V plugs",
+       "why": "A fixed 14-50 cord is useful when that outlet is already available. Interchangeable plugs change which stops the charger can cover.",
+       "source": "https://thiswatt.com/guides/best-portable-ev-chargers"
+      },
+      {
+       "value": "TT-30 at 120 V and 24 A",
+       "why": "A compatible charger and its specified TT-30 adapter can supply 2.88 kW at an RV receptacle. Match the exact model, manual and operating mode.",
+       "source": "https://jplusbooster.com/products/j-booster-2-nema-tt-30-adapter"
       }
      ]
     },
     {
      "id": "adapter_cert",
-     "label": "Adapter safety approval (UL 2252, plus the carmaker's and the charging network's approval)",
+     "label": "Adapter certification and permission to charge",
      "kind": "feature",
      "unit": "",
-     "rank": 9,
-     "why": "Plug In America: 'Only use an adapter that has been approved by your vehicle's manufacturer, is approved for use by the charging network and is UL 2252 certified.' Car and Driver says Rivian authorizes only its own adapter on Superchargers and won't cover damage from third-party units. Searches include 'best nacs adapter for ioniq 5 / mach e / rivian / ev6 / lyriq'.",
+     "rank": 8,
+     "why": "Plug In America treats certification and access as separate checks. thisWATT uses the certification of the finished adapter to distinguish AC picks.",
      "sources": [
       "https://pluginamerica.org/charging-on-the-tesla-supercharging-network-with-an-adapter/",
-      "https://www.aol.com/tested-best-nacs-ccs-adapters-191100562.html",
-      "https://suggestqueries.google.com/complete/search?client=firefox&q=best+nacs+adapter"
+      "https://thiswatt.com/guides/best-tesla-to-j1772-adapters",
+      "https://www.shopulstandards.com/ProductDetail.aspx?ShowFreeviewModal=1&UniqueKey=48054"
      ],
      "breakpoints": [
       {
-       "value": "UL 2252",
-       "why": "The adapter safety standard Plug In America names.",
-       "source": "https://pluginamerica.org/charging-on-the-tesla-supercharging-network-with-an-adapter/"
+       "value": "UL 2252 certification for the exact adapter",
+       "why": "Verify the certification claim for the finished SKU and use the stated AC or DC direction.",
+       "source": "https://www.shopulstandards.com/ProductDetail.aspx?ShowFreeviewModal=1&UniqueKey=48054"
       },
       {
-       "value": "48 A",
-       "why": "Tesla Wall Connectors cap at 48 A, so a Tesla-to-J1772 adapter rated above 48 A delivers no more power at one.",
-       "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html"
+       "value": "Site and vehicle allow access",
+       "why": "AC destination hardware can restrict access through its settings. DC fast charging requires the car and chosen site to have network access, subject to the vehicle maker’s and network’s adapter instructions.",
+       "source": "https://pluginamerica.org/charging-on-the-tesla-supercharging-network-with-an-adapter/"
+      }
+     ]
+    },
+    {
+     "id": "wifi",
+     "label": "Scheduling and energy tracking",
+     "kind": "feature",
+     "unit": "",
+     "rank": 9,
+     "why": "VanderWerp evaluates charger apps and Tingwall calls out the Autel app. Basic charging, app scheduling and protection during a network outage need separate checks.",
+     "sources": [
+      "https://www.caranddriver.com/shopping-advice/a39917614/best-home-ev-chargers-tested/",
+      "https://www.motortrend.com/gear-reviews/best-home-ev-chargers"
+     ],
+     "breakpoints": [
+      {
+       "value": "Plug-and-charge or app scheduling",
+       "why": "Some product pages offer both versions under one title. Lectron prices its 40 A J1772 plug-and-play and Wi-Fi variants separately.",
+       "source": "https://ev-lectron.com/products/lectron-nema-14-50-level-2-ev-charger-240v-40-amp-j1772-charger-for-j1772-evs"
+      }
+     ]
+    },
+    {
+     "id": "cable",
+     "label": "Reach from the charger to the car’s inlet",
+     "kind": "number",
+     "unit": "ft",
+     "rank": 10,
+     "why": "Tingwall weighs cable handling as well as reach. Plug & Range distinguishes a compact travel cord from longer cords for difficult parking layouts.",
+     "sources": [
+      "https://www.motortrend.com/gear-reviews/best-home-ev-chargers",
+      "https://plugandrange.com/portable-chargers/best-level-2",
+      "https://www.ecmweb.com/national-electrical-code/article/21277122/the-apprentices-guide-to-article-625"
+     ],
+     "breakpoints": [
+      {
+       "value": "25",
+       "why": "EC&M cites NEC 625.17(C)’s 25 ft overall usable-length limit for the ordinary case, with an exception for cable management that is part of the listed EVSE. Compare usable reach to the actual parking layout.",
+       "source": "https://www.ecmweb.com/national-electrical-code/article/21277122/the-apprentices-guide-to-article-625"
+      }
+     ]
+    },
+    {
+     "id": "plug_temp",
+     "label": "Monitors heat at the wall plug",
+     "kind": "feature",
+     "unit": "",
+     "rank": 11,
+     "why": "A driver on r/TeslaModelY reports charge-rate reductions from a wall-plug heat warning. EVIQO documents the distinct behavior of the wall sensor and the internal charger sensor.",
+     "sources": [
+      "https://www.reddit.com/r/TeslaModelY/comments/1ly5odu",
+      "https://resources.eviqo.io/article/6660610342815-gen-3-charger-what-the-lights-and-codes-mean"
+     ],
+     "breakpoints": [
+      {
+       "value": "10 A slowdown at a selected 140–176°F threshold, 185°F cutoff",
+       "why": "EVIQO Gen 3 measures at the NEMA 14-50 plug, reduces current at the enabled threshold and stops at 185°F. Its recovery rule requires five minutes below the applicable threshold.",
+       "source": "https://resources.eviqo.io/article/6660610342815-gen-3-charger-what-the-lights-and-codes-mean"
       }
      ]
     }
    ],
-   "rules": "Amps are the charger's continuous output, not the breaker size. Tesla's table (60 A breaker → 48 A, 50 → 40, 40 → 32, 30 → 24) is the reference, so a '50A' charger needs a 70 A circuit (Autel) and an '80A' charger needs a 100 A hardwired circuit. A charger plugged into a NEMA 14-50 is limited to 40 A even when the box says 48 A (Wirecutter on Emporia). Several makers sell a '48A' unit whose plug-in version is 40 A, so read each variant. Lectron's Explorer J1772 listing is now 12/24 A, while Wirecutter's portable pick is described at 40 A; only the NACS 12-40A variant matches. For adapters, an '80A' rating changes nothing at a Tesla Wall Connector, which caps at 48 A. What decides an adapter is UL 2252 plus the carmaker's and the network's approval (Plug In America). 'Safety certified' in maker copy is not the same as UL or ETL listed, so name the listing. The federal 30C credit (30% up to $1,000) covers only property placed in service by June 30, 2026 (IRS), so do not cite it as current. Use J.D. Power 2026 scores (Tesla 771, Emporia 761, ClipperCreek 760) for owner satisfaction, not reliability.",
+   "rules": "All linked sources were read on 2026-12-14. Earlier observations are dated where used. Start with the vehicle’s AC inlet and onboard limit, the outlet and breaker, and the installation the electrician can approve. Use the exact US variant and installation manual for continuous current. Calculate AC power at the stated voltage and compare miles added only with the same efficiency assumption. A 30 A circuit is a 24 A charging tier. The legacy three-prong dryer configuration needs an electrician to verify grounding and applicable code. Compare dynamic panel management with its required sensors and documented behavior during a network outage. Separate a wall-plug temperature sensor from the charger’s internal sensor. For adapters, verify direction, AC or DC, exact-model listing, vehicle and network permission, and whether current is continuous or a timed maximum. Rank eligible equipment before checking affiliate availability. Use the US store’s current variant price and date any earlier cart observation. An Amazon title alone cannot establish a qualifying new offer.",
    "news": [
     {
-     "date": "2026-11-12",
-     "what": "Tesla raised the Wall Connector to $635 (from $585) and the Universal Wall Connector to $720 (from $660). It is the fourth 2026 rise for the Wall Connector, which started the year at $450.",
-     "source": "https://www.notateslaapp.com/news/4997/tesla-raises-wall-connector-price-again-now-635"
+     "date": "2026-12-10",
+     "what": "thisWATT updated its home-and-travel comparison, choosing the 40 A J+ for J1772 with automatic outlet-adapter recognition and the Grizzl-E Mini Connect for native NACS. Its outlet table documents the separate 120 V TT-30 use case.",
+     "source": "https://thiswatt.com/guides/best-portable-ev-chargers"
     },
     {
-     "date": "2026-11-25",
-     "what": "Hyundai Motor Group unveiled one AC home charger for Hyundai, Kia and Genesis: 7/11 kW in Korea in 2027, with US and other markets to follow and V2H planned. No US price or date.",
-     "source": "https://www.evinfrastructurenews.com/ev-technology/hyundai-motor-group-unveils-single-slow-charger-design-for-global-markets"
-    },
-    {
-     "date": "2026-12-08",
-     "what": "Read today: Grizzl-E on sale. Ultimate 80A $599.99 (was $899.99), Ultimate 48A $349.99 (was $479.99), Duo Connect $599.99 (was $899.99). Amazon matches.",
-     "source": "https://grizzl-e.com/"
+     "date": "2026-12-10",
+     "what": "thisWATT updated its AC adapter guide and picked the Lectron NACS-to-J1772 80 A UL 2252 model for destination or home AC charging.",
+     "source": "https://thiswatt.com/guides/best-tesla-to-j1772-adapters"
     }
    ],
    "field": [
     {
-     "product": "Emporia Classic Level 2 48A J1772 (hardwired)",
-     "brand": "Emporia",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0CKKW6GNF",
-     "price": 449.0,
-     "price_note": "$449",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "48 (40 on 14-50)",
-      "connector": "J1772 (NACS version sold separately)",
-      "install": "hardwired or NEMA 14-50",
-      "cable": "25 ft",
-      "wifi": "yes"
-     }
-    },
-    {
-     "product": "Emporia Pro Level 2",
+     "product": "Emporia Classic 48 A J1772 Hardwired",
      "brand": "Emporia",
      "id": null,
      "link_kind": "none",
-     "url": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger",
-     "price": 599.0,
-     "price_note": "$599",
-     "price_read": "2026-12-08",
+     "url": "https://shop.emporiaenergy.com/products/emporia-ev-charger?variant=44861001990399",
+     "price": 449.0,
+     "price_note": "$449.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "48",
-      "connector": "J1772 or NACS",
-      "load_mgmt": "with Vue energy monitor"
-     }
-    },
-    {
-     "product": "Grizzl-E Classic 40A",
-     "brand": "United Chargers",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B08Q22651D",
-     "price": 299.99,
-     "price_note": "$299.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "40",
+      "amps": "48 A hardwired",
       "connector": "J1772",
-      "install": "NEMA 14-50, 6-50 or hardwired",
-      "cable": "25 ft (Wirecutter); Amazon title says 24 ft",
-      "wifi": "no"
+      "cable": "25 ft",
+      "wifi": "App scheduling and energy tracking"
      }
     },
     {
-     "product": "Grizzl-E Ultimate 48A",
+     "product": "EVIQO EVIPOWER Gen 2 J1772",
+     "brand": "EVIQO",
+     "id": "eviqo-evipower-gen-2-j1772-48a",
+     "link_kind": "program",
+     "url": "https://eviqo.io/products/eviqo_level2_ev_charger",
+     "price": 299.0,
+     "price_note": "$299.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "48 A hardwired or 40 A plug-in",
+      "connector": "J1772",
+      "install": "Hardwire or NEMA 14-50",
+      "cable": "25 ft",
+      "wifi": "2.4 GHz app scheduling and energy tracking"
+     }
+    },
+    {
+     "product": "Grizzl-E Ultimate 48 A",
      "brand": "United Chargers",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0GSCTLF1J",
+     "link_kind": "none",
+     "url": "https://grizzl-e.com/us/products/grizzl-e-ultimate-48",
      "price": 349.99,
      "price_note": "$349.99",
-     "price_read": "2026-12-08",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "48",
-      "connector": "J1772 or NACS",
-      "install": "hardwired"
+      "amps": "48 A",
+      "connector": "Separate J1772 and NACS variants",
+      "install": "Hardwired",
+      "cable": "25 ft",
+      "price": "https://grizzl-e.com/us/store"
      }
     },
     {
-     "product": "Grizzl-E Ultimate 80A",
-     "brand": "United Chargers",
+     "product": "EVIQO EVIPOWER Gen 3 40 A Plug-In",
+     "brand": "EVIQO",
+     "id": "eviqo-evipower-gen-3-40a-nema-14-50-j1772",
+     "link_kind": "program",
+     "url": "https://eviqo.io/products/eviqo-gen-3-level-2-ev-charger-40a-nema-14-50-plug-in-j1772",
+     "price": 460.99,
+     "price_note": "$460.99",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "40 A",
+      "install": "NEMA 14-50 on a dedicated 50 A circuit",
+      "connector": "J1772 or the separately listed NACS variant at the same price. https://eviqo.io/products/eviqo-gen-3-nacs-level-2-ev-charger-40a-nema-14-50-plug-in-tesla",
+      "cable": "25 ft",
+      "plug_temp": "10 A above the enabled 140–176°F limit, shutdown at 185°F. https://resources.eviqo.io/article/6660610342815-gen-3-charger-what-the-lights-and-codes-mean"
+     }
+    },
+    {
+     "product": "Autel AC Lite Home 40 A J1772",
+     "brand": "Autel",
      "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0D2JGVW4B",
-     "price": 599.99,
-     "price_note": "$599.99",
-     "price_read": "2026-12-08",
+     "link_kind": "store-no-record",
+     "url": "https://store.autelenergy.com/products/ac-lite-home-40a-ev-charger",
+     "price": 375.0,
+     "price_note": "$375.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "80",
-      "connector": "J1772 or NACS",
-      "install": "hardwired"
+      "amps": "40 A / 9.6 kW",
+      "connector": "J1772",
+      "install": "NEMA 14-50",
+      "cable": "25 ft",
+      "wifi": "App and Bluetooth"
      }
     },
     {
-     "product": "Grizzl-E Mini Connect 40A (portable)",
+     "product": "Lectron Portable Level 2 J1772 40 A Plug & Play",
+     "brand": "Lectron",
+     "id": "lectron-portable-level-2-40a-j1772-plug-and-play",
+     "link_kind": "program",
+     "url": "https://ev-lectron.com/products/lectron-nema-14-50-level-2-ev-charger-240v-40-amp-j1772-charger-for-j1772-evs?variant=41237047377966",
+     "price": 249.99,
+     "price_note": "$249.99",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "40 A / 9.6 kW",
+      "connector": "J1772",
+      "install": "NEMA 14-50",
+      "portable": "Fixed outlet plug and carrying case",
+      "wifi": "Plug & Play variant"
+     }
+    },
+    {
+     "product": "EVDANCE 14-30 24 A J1772 Plug & Play",
+     "brand": "EVDANCE",
+     "id": "evdance-level-2-nema-14-30-24a-j1772",
+     "link_kind": "program",
+     "url": "https://evdances.com/products/evdance-level-2-nema-14-30-24a-j1772-portable-ev-charger?variant=51597869482306",
+     "price": 229.95,
+     "price_note": "$229.95",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "10/16/20/24 A, up to 5.76 kW at 240 V",
+      "connector": "J1772",
+      "install": "Native NEMA 14-30",
+      "cable": "25 ft"
+     }
+    },
+    {
+     "product": "EVDANCE 14-30 24 A NACS Wi-Fi",
+     "brand": "EVDANCE",
+     "id": "evdance-level-2-nema-14-30-24a-nacs",
+     "link_kind": "program",
+     "url": "https://evdances.com/products/evdance-level-2-nema-14-30-24a-tesla-portable-ev-charger?variant=51350701506882",
+     "price": 239.95,
+     "price_note": "$239.95",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "10/16/20/24 A",
+      "connector": "NACS",
+      "install": "Native NEMA 14-30",
+      "cable": "25 ft",
+      "price": "The separate Plug & Play sibling is $229.95. https://evdances.com/products/evdance-level-2-nema-14-30-24a-tesla-portable-ev-charger?variant=50913494663490"
+     }
+    },
+    {
+     "product": "Grizzl-E Mini Connect 40 A",
      "brand": "United Chargers",
      "id": null,
      "link_kind": "none",
      "url": "https://grizzl-e.com/us/products/grizzl-e-mini",
      "price": 349.99,
      "price_note": "$349.99",
-     "price_read": "2026-12-08",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "40",
-      "connector": "J1772 or NACS",
-      "portable": "yes"
+      "amps": "40 A on a 50 A circuit, 24 A on a suitable 30 A dryer circuit with the proper configuration",
+      "connector": "J1772 or NACS variant",
+      "cable": "25 ft",
+      "portable": "Four supplied outlet adapters, including 14-30 and TT-30. https://thiswatt.com/guides/best-portable-ev-chargers",
+      "price": "https://grizzl-e.com/us/store"
      }
     },
     {
-     "product": "Grizzl-E Duo Connect 40A (two cables)",
-     "brand": "United Chargers",
+     "product": "J+ BOOSTER 2 Dual Traveler 25 ft",
+     "brand": "J+ Americas",
      "id": null,
      "link_kind": "none",
-     "url": "https://grizzl-e.com/us/products/grizzl-e-duo-connect-40",
-     "price": 599.99,
-     "price_note": "$599.99",
-     "price_read": "2026-12-08",
+     "url": "https://jplusbooster.com/products/j-booster-2-level-2-ev-charger-portable-25ft",
+     "price": 749.0,
+     "price_note": "$749.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "40 shared (20 each with two cars)",
-      "connector": "J1772 / NACS options"
+      "amps": "40 A on 14-50, 24 A at 120 V with the specified TT-30 adapter",
+      "connector": "J1772",
+      "cable": "25 ft",
+      "portable": "Automatic adapter recognition. https://thiswatt.com/guides/best-portable-ev-chargers",
+      "price": "Separately listed TT-30 adapter $119.00. https://jplusbooster.com/products/j-booster-2-nema-tt-30-adapter"
+     }
+    },
+    {
+     "product": "EVDANCE Flux Portable 40 A NACS",
+     "brand": "EVDANCE",
+     "id": "evdance-flux-portable-40a-nacs",
+     "link_kind": "program",
+     "url": "https://evdances.com/products/evdance-flux-level-2-nema-14-50-40a-tesla-portable-ev-charger-wifi-enabled",
+     "price": 229.95,
+     "price_note": "$229.95",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "40 A / 9.6 kW maker-rated maximum",
+      "connector": "NACS",
+      "install": "NEMA 14-50",
+      "cable": "25 ft",
+      "wifi": "App scheduling and usage tracking"
+     }
+    },
+    {
+     "product": "Lectron Portable Level 2 NACS 40 A Plug & Play",
+     "brand": "Lectron",
+     "id": null,
+     "link_kind": "store-no-record",
+     "url": "https://ev-lectron.com/products/lectron-level-2-tesla-charger-240v-40-amp-nema-14-50-plug-16-ft-extension-cord-portable-electric-car-charger-for-tesla-compatible-with-all-tesla-models-x-y-3-s?variant=41237056651310",
+     "price": 259.99,
+     "price_note": "$259.99",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "40 A / 9.6 kW",
+      "connector": "NACS",
+      "install": "NEMA 14-50",
+      "portable": "Fixed 14-50 plug",
+      "wifi": "Plug & Play variant"
+     }
+    },
+    {
+     "product": "Autel AC Single LoadAware 50 A J1772 with Dual CT",
+     "brand": "Autel",
+     "id": "autel-ac-single-loadaware-50a-dual-ct-j1772",
+     "link_kind": "program",
+     "url": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+     "price": 569.0,
+     "price_note": "$569.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "Up to 50 A, maker requires 70 A for full output",
+      "connector": "J1772",
+      "install": "Hardwired",
+      "cable": "25 ft",
+      "load_mgmt": "Two wired CTs included, dynamic adjustment continues without Wi-Fi after setup"
+     }
+    },
+    {
+     "product": "Emporia Pro 48 A J1772 Hardwired",
+     "brand": "Emporia",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://shop.emporiaenergy.com/products/emporia-pro-ev-charger?variant=46762104946943",
+     "price": 599.0,
+     "price_note": "$599.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "48 A hardwired",
+      "connector": "J1772",
+      "cable": "25 ft",
+      "load_mgmt": "PowerSmart with Vue, falls back to the configured minimum guaranteed rate when PowerSmart is unavailable. https://help.emporiaenergy.com/en/articles/14832214-powersmart"
+     }
+    },
+    {
+     "product": "Schneider Charge 48 A SmartAmp NACS",
+     "brand": "Schneider Electric",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://www.se.com/us/en/home/product/home/ev-charging/level-2-ac-ev-charger-schneider-charge-hardwired-115kw48a-nacs-with-load-management-EVRBA48ANAMJ3400/",
+     "price": 695.0,
+     "price_note": "$695.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "price": "Manufacturer US MSRP",
+      "amps": "48 A / 11.5 kW",
+      "connector": "NACS",
+      "install": "Hardwired",
+      "cable": "25 ft",
+      "load_mgmt": "Included wired CTs and UL 3141 load management. https://insideevs.com/news/806855/schneider-charge-home-ev-charger-load-balancing/"
      }
     },
     {
@@ -6616,250 +6844,157 @@
      "link_kind": "none",
      "url": "https://shop.tesla.com/product/universal-wall-connector",
      "price": 720.0,
-     "price_note": "$720",
-     "price_read": "2026-12-08",
+     "price_note": "$720.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "48",
-      "connector": "NACS + built-in J1772",
-      "install": "hardwired only",
+      "amps": "48 A",
+      "connector": "One NACS cable with captive J1772 adapter",
+      "install": "Hardwired",
       "cable": "24 ft",
-      "load_mgmt": "needs $210 Remote Meter"
+      "load_mgmt": "Optional $210 Remote Meter. https://shop.tesla.com/product/tesla-remote-meter"
      }
     },
     {
-     "product": "EVIQO Level 2 Gen 2 48A J1772 (hardwired)",
-     "brand": "EVIQO",
-     "id": null,
-     "link_kind": "amazon",
-     "url": "https://www.amazon.com/dp/B0D1XLRC5D",
-     "price": 449.98,
-     "price_note": "$449.98",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "48 hardwired / 40 on 14-50",
-      "connector": "J1772 or NACS"
-     }
-    },
-    {
-     "product": "Schneider Charge (SmartAmp)",
-     "brand": "Schneider Electric",
+     "product": "Grizzl-E Duo Connect 40 A J1772 + NACS",
+     "brand": "United Chargers",
      "id": null,
      "link_kind": "none",
-     "url": "https://www.se.com/us/charge",
-     "price": 695.0,
-     "price_note": "$695",
-     "price_read": "2026-12-08",
+     "url": "https://grizzl-e.com/us/products/grizzl-e-duo-connect-40",
+     "price": 599.99,
+     "price_note": "$599.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "48",
-      "connector": "NACS or J1772",
-      "load_mgmt": "CT clamps included",
-      "install": "hardwired"
+      "amps": "40 A total, 20 A each when both charge",
+      "connector": "Two configurable cables, select one J1772 and one NACS",
+      "install": "NEMA 14-50",
+      "cable": "25 ft per cable"
      }
     },
     {
-     "product": "Autel AC Single LoadAware 50A Dual CT (J1772)",
-     "brand": "Autel Energy",
+     "product": "Grizzl-E Ultimate 80 A",
+     "brand": "United Chargers",
      "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
-     "price": 659.0,
-     "price_note": "$659.00",
-     "price_read": "2026-12-08",
+     "link_kind": "none",
+     "url": "https://grizzl-e.com/us/products/grizzl-e-ultimate",
+     "price": 599.99,
+     "price_note": "$599.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "50 (needs 70 A circuit)",
-      "connector": "J1772 (NACS version $669)",
-      "load_mgmt": "dual CT included, works without Wi-Fi",
-      "cable": "25 ft"
+      "amps": "80 A / 19.2 kW",
+      "connector": "Separate J1772 and NACS variants",
+      "install": "Hardwired",
+      "cable": "25 ft",
+      "price": "https://grizzl-e.com/us/store"
      }
     },
     {
-     "product": "Autel AC Lite Home 50A (J1772)",
-     "brand": "Autel Energy",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger",
-     "price": 459.0,
-     "price_note": "$459.00",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "50"
-     }
-    },
-    {
-     "product": "Autel MaxiCharger 80A 19.2 kW",
-     "brand": "Autel Energy",
+     "product": "Autel MaxiCharger 80 A Residential J1772",
+     "brand": "Autel",
      "id": "autel-maxicharger-80a-19-2kw",
      "link_kind": "program",
      "url": "https://store.autelenergy.com/products/autel-maxicharger-ac-home-80a-19-2kw-ev-charger",
-     "price": 977.55,
-     "price_note": "$977.55 with BACK5 ($1,029 list)",
-     "price_read": "2026-12-07",
+     "price": 909.0,
+     "price_note": "$909.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "80 (100 A circuit)",
+      "amps": "80 A / 19.2 kW",
       "connector": "J1772",
-      "install": "hardwired",
+      "install": "Hardwired, 100 A circuit for full output",
       "cable": "25 ft"
      }
     },
     {
-     "product": "Lectron NEXUS Level 2 NACS 48A (hardwired)",
-     "brand": "Lectron",
+     "product": "Lucid Connected Home Charging Station J1772",
+     "brand": "Lucid",
      "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://ev-lectron.com/products/lectron-nexus-level-2-nacs-tesla-ev-charging-station-23ft-cable-j-hook-plug-holster-240v-40-amp-hardwire",
-     "price": 419.99,
-     "price_note": "$419.99",
-     "price_read": "2026-12-08",
+     "link_kind": "none",
+     "url": "https://store.lucidmotors.com/lucid-connected-home-charging-station/",
+     "price": 1200.0,
+     "price_note": "$1,200.00",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "48",
-      "connector": "NACS",
-      "cable": "23 ft"
-     }
-    },
-    {
-     "product": "Lectron Explorer Portable Level 1 & 2 NACS 12-40A",
-     "brand": "Lectron",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://ev-lectron.com/products/lectron-explorer-portable-level-1-2-tesla-nacs-ev-charger-120v-240v-adjustable-current-nema-5-15-14-50",
-     "price": 319.99,
-     "price_note": "$319.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "40",
-      "connector": "NACS",
-      "portable": "yes, NEMA 5-15 + 14-50"
-     }
-    },
-    {
-     "product": "Lectron NEXUS Mini Portable 40A NACS (Wi-Fi, NEMA 14-50)",
-     "brand": "Lectron",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://ev-lectron.com/products/lectron-nexus-mini-portable-level-2-nacs-tesla-ev-charger-wifi-with-app-control",
-     "price": 279.99,
-     "price_note": "$279.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "40",
-      "connector": "NACS",
-      "portable": "yes",
-      "wifi": "yes"
-     }
-    },
-    {
-     "product": "EVDANCE Level 1-2 J1772 Portable 40A (14-50) Pro",
-     "brand": "EVDANCE",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://evdances.com/products/evdance-level-1-2-j1772-portable-ev-charger-16a-40a",
-     "price": 229.95,
-     "price_note": "$229.95 (Plug & Play) / $239.95 (Wi-Fi)",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "40",
+      "amps": "80 A at 240 V",
       "connector": "J1772",
-      "portable": "yes"
+      "install": "Hardwired",
+      "cable": "24 ft",
+      "price": "Displayed price before any checkout code"
      }
     },
     {
-     "product": "EVDANCE Home Level 2 J1772 50A (hardwired)",
-     "brand": "EVDANCE",
-     "id": null,
-     "link_kind": "store-no-record",
-     "url": "https://evdances.com/products/evdance-home-level-2-ev-charger-j1772-wall-mounted-hardwired-in-50a",
-     "price": 389.95,
-     "price_note": "$389.95",
-     "price_read": "2026-12-08",
-     "figures": {
-      "amps": "50",
-      "connector": "J1772"
-     }
-    },
-    {
-     "product": "EVDANCE Level 2 NEMA 14-30 24A J1772 Portable",
-     "brand": "EVDANCE",
-     "id": "evdance-level-2-nema-14-30-24a-j1772",
-     "link_kind": "program",
-     "url": "https://evdances.com/",
-     "price": 172.47,
-     "price_note": "$172.47 with EVUS25",
-     "price_read": "2026-12-07",
-     "figures": {
-      "amps": "24",
-      "install": "NEMA 14-30",
-      "cable": "25 ft"
-     }
-    },
-    {
-     "product": "EVDANCE Level 2 NEMA 10-30 24A NACS Portable",
-     "brand": "EVDANCE",
-     "id": "evdance-level-2-nema-10-30-24a-nacs",
-     "link_kind": "program",
-     "url": "https://evdances.com/products/evdance-level-2-nema-10-30-24a-tesla-portable-ev-charger",
-     "price": 179.97,
-     "price_note": "$179.97 with EVUS25",
-     "price_read": "2026-12-07",
-     "figures": {
-      "amps": "24",
-      "install": "NEMA 10-30 (3-prong)",
-      "connector": "NACS"
-     }
-    },
-    {
-     "product": "Lectron NACS to J1772 80A UL 2252",
+     "product": "Lectron NACS to J1772 80 A UL 2252 AC Adapter",
      "brand": "Lectron",
      "id": "lectron-nacs-to-j1772-80a-ul2252",
      "link_kind": "program",
      "url": "https://ev-lectron.com/products/lectron-tesla-to-j1772-ev-adapter-250v-80-amp",
      "price": 149.99,
      "price_note": "$149.99",
-     "price_read": "2026-12-08",
+     "price_read": "2026-12-14",
      "figures": {
+      "amps": "80 A at 240 V AC",
+      "connector": "NACS AC station to J1772 car",
+      "adapter_cert": "UL 2252, built-in temperature sensing"
+     }
+    },
+    {
+     "product": "A2Z Stellar 80 A UL 2252 AC Adapter",
+     "brand": "A2Z EV",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://a2zev.com/products/nacs-j1772-stellar",
+     "price": 129.0,
+     "price_note": "$129.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "80 A AC",
+      "connector": "NACS AC station to J1772 car",
       "adapter_cert": "UL 2252",
-      "amps": "80"
+      "price": "A2Z EV’s US Shopify Shop storefront. https://shop.com/m/a2zev/collections/601549177032/charging-adapters"
      }
     },
     {
-     "product": "Lectron NACS to J1772 48A",
-     "brand": "Lectron",
-     "id": "lectron-tesla-nacs-to-j1772-48a-older-model",
-     "link_kind": "program",
-     "url": "https://ev-lectron.com/products/lectron-tesla-to-j1772-adapter-max-48a-250v-for-tesla-high-powered-connectors-destination-chargers-and-mobile-connectors-black",
-     "price": 112.99,
-     "price_note": "$112.99",
-     "price_read": "2026-12-08",
+     "product": "LENZ NACS to CCS1 DC Adapter",
+     "brand": "LENZ",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations",
+     "price": 119.99,
+     "price_note": "$119.99",
+     "price_read": "2026-12-14",
      "figures": {
-      "amps": "48",
-      "adapter_cert": "no UL 2252 in title"
+      "amps": "Up to 500 A, 1,000 V DC",
+      "connector": "NACS DC station to eligible CCS1 car",
+      "adapter_cert": "SGS listed to UL 2252"
      }
     },
     {
-     "product": "Lectron J1772 to NACS 80A UL 2252",
-     "brand": "Lectron",
-     "id": "lectron-j1772-to-nacs-80a-ul2252",
-     "link_kind": "program",
-     "url": "https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp",
-     "price": 45.99,
-     "price_note": "$45.99",
-     "price_read": "2026-12-08",
-     "figures": {
-      "adapter_cert": "UL 2252",
-      "amps": "80"
-     }
-    },
-    {
-     "product": "Lectron Vortex Plus NACS to CCS (interlock)",
+     "product": "Lectron Vortex Plus NACS to CCS1",
      "brand": "Lectron",
      "id": "lectron-vortex-plus-nacs-to-ccs-500a",
      "link_kind": "program",
      "url": "https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers",
      "price": 184.99,
      "price_note": "$184.99",
-     "price_read": "2026-12-08",
+     "price_read": "2026-12-14",
      "figures": {
-      "adapter_cert": "UL 2252",
-      "amps": "500 A / 1,000 V DC"
+      "amps": "Maker rating 500 A, 1,000 V DC",
+      "connector": "NACS DC station to eligible CCS1 car",
+      "adapter_cert": "UL 2252 with built-in interlock"
+     }
+    },
+    {
+     "product": "A2Z Typhoon Pro UL 2252",
+     "brand": "A2Z EV",
+     "id": null,
+     "link_kind": "none",
+     "url": "https://a2zev.com/products/nacs-ccs1",
+     "price": 169.0,
+     "price_note": "$169.00",
+     "price_read": "2026-12-14",
+     "figures": {
+      "amps": "300 A continuous, 500 A stated maximum, 1,000 V DC",
+      "connector": "NACS DC station to eligible CCS1 car",
+      "adapter_cert": "UL 2252 with interlock and two thermal switches",
+      "price": "A2Z EV’s US Shopify Shop storefront. https://shop.com/m/a2zev/collections/601549177032/charging-adapters"
      }
     }
    ],
@@ -6868,132 +7003,116 @@
      "id": "48a-hardwired",
      "question": "What is the best 48 amp home EV charger?",
      "axes": {
-      "amps": "48",
-      "install": "hardwired"
+      "amps": "48 A",
+      "install": "Hardwired on a 60 A circuit"
      },
-     "why": "48 A is the top setting on a 60 A breaker (11.5 kW) and the Tesla Wall Connector's maximum. Above 40 A the charger must be hardwired, because a 14-50 plug stops at 40 A.",
+     "why": "48 A is the 60 A breaker tier and provides about 11.5 kW at 240 V. Choose it when the car can accept that current and the installation supports it.",
      "top3": [
       {
-       "product": "Emporia Classic 48A",
-       "why": "Wirecutter's top pick, 48 A, Wi-Fi, 25 ft, $449. Emporia is second in J.D. Power 2026 (761)."
+       "product": "Emporia Classic 48 A J1772 Hardwired",
+       "why": "$449, 25 ft, 48 A and a joint overall pick in VanderWerp’s daily-use testing."
       },
       {
-       "product": "Grizzl-E Ultimate 48A",
-       "why": "Tom Moloughney pick. 48 A, IP67, $349.99 on sale, the cheapest of the reviewed 48 A units."
+       "product": "EVIQO EVIPOWER Gen 2 J1772",
+       "why": "$299 with a 25 ft cable, app features and the same 48 A ceiling when hardwired. Best price of the three."
       },
       {
-       "product": "Tesla Universal Wall Connector",
-       "why": "48 A with both plugs built in. Tesla is first in J.D. Power 2026 (771), but it now costs $720."
+       "product": "Grizzl-E Ultimate 48 A",
+       "why": "$349.99 with a 25 ft cord and a choice of native connectors. Moloughney and Qmerit scored it 88/100."
       }
      ],
      "page": "https://dealectric.com/best-48-amp-home-ev-charger"
     },
     {
      "id": "40a-14-50",
-     "question": "What is the best EV charger for a NEMA 14-50 outlet (40 amps)?",
+     "question": "What is the best 40 amp EV charger for a NEMA 14-50 outlet?",
      "axes": {
-      "amps": "40",
-      "install": "NEMA 14-50"
+      "amps": "40 A",
+      "install": "NEMA 14-50 on a 50 A circuit"
      },
-     "why": "A 14-50 outlet is on a 50 A breaker, so a plugged-in charger is limited to 40 A (9.6 kW), even when the box says 48 A. Wirecutter: a 14-50 plug handles a maximum of 50 A.",
+     "why": "A 50 A circuit supports 40 A continuous, or 9.6 kW at 240 V. Verify the breaker, receptacle and EV charging installation before using the full setting.",
      "top3": [
       {
-       "product": "Grizzl-E Classic 40A",
-       "why": "Wirecutter budget pick: 40 A, UL, IP67, 25 ft, $299.99."
+       "product": "EVIQO EVIPOWER Gen 2 J1772",
+       "why": "$299 for a 40 A plug-in, 25 ft cable and app scheduling, with a hardwire option if the installation changes."
       },
       {
-       "product": "Emporia Classic (14-50 version)",
-       "why": "Wirecutter top pick. It runs at 40 A when plugged in, and adds Wi-Fi scheduling."
+       "product": "Autel AC Lite Home 40 A J1772",
+       "why": "$375, native 14-50, 25 ft and a named hands-on review that praised the handle and app."
       },
       {
-       "product": "EVIQO Gen 2 40A NEMA 14-50",
-       "why": "Tom Moloughney pick, 9.6 kW on 14-50, $449.98 on Amazon."
+       "product": "EVIQO EVIPOWER Gen 3 40 A Plug-In",
+       "why": "$460.99 with a wall-plug sensor and documented 10 A slowdown and 185°F cutoff. First choice in this group for the shopper specifically buying that sensor."
       }
      ],
      "page": "https://dealectric.com/best-40-amp-ev-charger-nema-14-50"
     },
     {
      "id": "24a-dryer",
-     "question": "What is the best EV charger for a dryer outlet (24 amps)?",
+     "question": "What is the best 24 amp EV charger for a four-prong dryer outlet?",
      "axes": {
-      "amps": "24",
-      "install": "NEMA 14-30 / 10-30"
+      "amps": "24 A",
+      "install": "NEMA 14-30"
      },
-     "why": "Dryer outlets are on a 30 A breaker, so the charger can draw at most 24 A (5.7 kW).",
+     "why": "A suitable four-prong 30 A dryer circuit supports 24 A continuous, or 5.76 kW at 240 V. The legacy three-prong configuration requires a separate grounding assessment.",
      "top3": [
       {
-       "product": "EVDANCE Level 2 NEMA 14-30 24A (J1772 or NACS)",
-       "why": "Plugs straight into a 4-prong outlet, 10/16/20/24 A settings, 25 ft, $172.47 with EVUS25 (J1772)."
+       "product": "EVDANCE 14-30 24 A J1772 Plug & Play",
+       "why": "$229.95 with a native 14-30 plug, 24 A ceiling and 25 ft cable. First choice for J1772."
       },
       {
-       "product": "EVDANCE Level 2 NEMA 10-30 24A (J1772 or NACS)",
-       "why": "The only 3-prong plug in the field, 24 A, $179.97 with EVUS25."
+       "product": "EVDANCE 14-30 24 A NACS Wi-Fi",
+       "why": "$239.95 for native NACS, 24 A and 25 ft. First choice for NACS if Wi-Fi is wanted. The simpler sibling is $229.95."
       },
       {
-       "product": "Tesla Mobile Connector with NEMA 14-30 adapter",
-       "why": "Tesla's own route to 24 A on a dryer outlet. Price not read today."
+       "product": "Grizzl-E Mini Connect 40 A",
+       "why": "$349.99 with the 14-30 adapter included. It covers 24 A here with the proper current configuration and 40 A on an appropriate 50 A circuit."
       }
      ],
      "page": null
     },
     {
      "id": "load-management",
-     "question": "Which EV chargers have built-in load management so I can skip a panel upgrade?",
+     "question": "Which home EV chargers adjust to the rest of the house so I may be able to keep my electrical panel?",
      "axes": {
-      "load_mgmt": "CT sensors included"
+      "load_mgmt": "Dynamic whole-home load management with the required hardware"
      },
-     "why": "Load management lets a charger share a full 100-125 A panel by slowing down when the house draws more. Only a few chargers include the sensors in the box: Tesla needs a $210 meter, Emporia Pro needs its Vue monitor. InsideEVs compares Schneider Charge's included CTs with Tesla's add-on.",
+     "why": "These systems use measured house demand to raise or lower charging current as capacity changes. The electrician’s load assessment and local approval determine whether the setup can avoid an upgrade.",
      "top3": [
       {
-       "product": "Emporia Pro",
-       "why": "48 A, $599, load management with the bundled Vue monitor. Tom Moloughney pick, and Emporia is second in J.D. Power 2026."
+       "product": "Autel AC Single LoadAware 50 A J1772 with Dual CT",
+       "why": "$569 includes two directly wired CTs. Autel explicitly documents continued dynamic operation without Wi-Fi after setup. The corresponding NACS SKU is $579."
       },
       {
-       "product": "Schneider Charge",
-       "why": "48 A, $695, CT clamps included, load balancing works without Wi-Fi."
+       "product": "Schneider Charge 48 A SmartAmp NACS",
+       "why": "$695 US MSRP, included wired CTs, 48 A and a published UL 3141 load-management listing."
       },
       {
-       "product": "Autel AC Single LoadAware 50A Dual CT",
-       "why": "50 A, $659 (J1772) / $669 (NACS), dual CT in the box, works without Wi-Fi, 5-year warranty."
+       "product": "Emporia Pro 48 A J1772 Hardwired",
+       "why": "$599 with the Vue-based PowerSmart system and a configurable minimum guaranteed charge rate if PowerSmart becomes unavailable."
       }
      ],
      "page": null
     },
     {
-     "id": "autel-loadaware",
-     "question": "Is the Autel 50 amp charger with load-sensing clamps worth it?",
-     "axes": {
-      "amps": "50",
-      "load_mgmt": "dual CT included"
-     },
-     "why": "It places third on the load-management line and has no record yet. It is one of two chargers in the field that include their load sensors.",
-     "top3": [
-      {
-       "product": "Autel AC Single LoadAware 50A Dual CT",
-       "why": "50 A on a 70 A circuit, CTs included, $659."
-      }
-     ],
-     "page": "https://dealectric.com/autel-ac-single-loadaware-50a-dual-ct-j1772"
-    },
-    {
      "id": "both-plugs",
-     "question": "Which home EV charger works for both a Tesla and a non-Tesla (NACS and J1772)?",
+     "question": "Which home EV charger works with both a NACS car and a J1772 car?",
      "axes": {
-      "connector": "both"
+      "connector": "NACS and J1772 in the same home"
      },
-     "why": "Only one charger in the field has both plugs built in. Every other setup needs one charger plus an adapter for the second car, or two cables.",
+     "why": "A captive adapter can serve either inlet one car at a time. A two-cable charger can serve both at once by sharing the circuit’s available current.",
      "top3": [
       {
        "product": "Tesla Universal Wall Connector",
-       "why": "NACS with a built-in J1772, 48 A, $720."
+       "why": "$720, up to 48 A, with a captive J1772 adapter on the native NACS handle. Best for alternating cars on one cable."
       },
       {
-       "product": "Emporia Classic J1772 + Lectron J1772-to-NACS UL 2252 adapter",
-       "why": "48 A J1772 charger plus a UL 2252 adapter for the Tesla: $449 + $45.99 = $494.99, $225 under the Universal."
+       "product": "Grizzl-E Duo Connect 40 A J1772 + NACS",
+       "why": "$599.99 for two selectable cables. This configuration supports simultaneous charging at 20 A per car or up to 40 A for one."
       },
       {
-       "product": "Grizzl-E Duo Connect 40A",
-       "why": "Two cables on one circuit, Wirecutter's best for two EVs, $599.99. Each car gets 20 A when both charge."
+       "product": "EVIQO EVIPOWER Gen 2 J1772",
+       "why": "$299 plus a $45.99 Lectron J1772-to-NACS adapter, $344.99 total. EVIQO explicitly supports the separately purchased adapter route. Best budget option for one car at a time."
       }
      ],
      "page": null
@@ -7002,102 +7121,146 @@
      "id": "portable-40a",
      "question": "What is the best portable Level 2 EV charger with 40 amps?",
      "axes": {
-      "portable": "yes",
-      "amps": "40"
+      "amps": "40 A",
+      "portable": "Travel charger",
+      "install": "NEMA 14-50 on a 50 A circuit at full output"
      },
-     "why": "40 A is the most a 14-50 plug allows, and Wirecutter says Tesla's Mobile Connector stops at 32 A. Wirecutter's portable picks reach 40 A.",
+     "why": "The products reach 40 A on a suitable 50 A circuit. For travel, the decision changes with included outlet adapters and whether the owner must configure the current limit.",
      "top3": [
       {
-       "product": "Lectron Explorer Portable Level 1 & 2 (NACS 12-40A)",
-       "why": "Wirecutter's portable pick (NACS and J1772): 40 A, NEMA 5-15 + 14-50, ETL, $319.99."
+       "product": "Grizzl-E Mini Connect 40 A",
+       "why": "$349.99, 25 ft, four outlet adapters and a choice of vehicle connectors. Broadest useful outlet coverage for the price in this comparison."
       },
       {
-       "product": "Grizzl-E Mini Connect 40A",
-       "why": "40 A, J1772 or NACS, $349.99 on sale."
+       "product": "J+ BOOSTER 2 Dual Traveler 25 ft",
+       "why": "$749, 40 A J1772 and automatic recognition of the maker’s interchangeable plugs. Best for the buyer who changes outlets frequently and values automatic current selection."
       },
       {
-       "product": "EVDANCE Level 1-2 J1772 Portable 40A (14-50) Pro",
-       "why": "40 A, $229.95-$239.95, the cheapest 40 A portable in the field. No named test."
+       "product": "Lectron Portable Level 2 J1772 40 A Plug & Play",
+       "why": "$249.99 for the ETL-listed 40 A charger with a fixed 14-50 plug and carrying case. Best fit for a known 14-50 outlet and a lower budget."
       }
      ],
      "page": "https://dealectric.com/best-portable-level-2-ev-charger-40-amps"
     },
     {
-     "id": "lectron-explorer-40a",
-     "question": "Is the Wirecutter-picked portable Level 1 and 2 charger (40 amp, Tesla plug) worth it?",
+     "id": "portable-40a-nacs",
+     "question": "What is the best 40 amp portable EV charger with a native NACS plug?",
      "axes": {
-      "portable": "yes",
-      "amps": "40",
-      "connector": "NACS"
+      "amps": "40 A",
+      "portable": "Portable Level 2",
+      "connector": "Native NACS"
      },
-     "why": "It places first on the portable 40 A line and has no record yet.",
+     "why": "The native NACS plug removes the need for a vehicle-side adapter, and the 40 A comparison applies on a suitable 50 A circuit. Fixed and swappable wall plugs lead to different travel picks.",
      "top3": [
       {
-       "product": "Lectron Explorer Portable Level 1 & 2 NACS 12-40A",
-       "why": "40 A, 5-15 and 14-50 plugs, $319.99."
+       "product": "EVDANCE Flux Portable 40 A NACS",
+       "why": "$229.95 for an ETL-listed, native NACS 14-50 charger with a 25 ft cable and scheduling. Best value for a known outlet."
+      },
+      {
+       "product": "Grizzl-E Mini Connect 40 A NACS",
+       "why": "$349.99 with a 25 ft cable and four outlet adapters. Moves to first for a buyer who needs its additional outlets."
+      },
+      {
+       "product": "Lectron Portable Level 2 NACS 40 A Plug & Play",
+       "why": "$259.99 for a fixed 14-50 plug, native NACS and a carrying case. A straightforward choice for a buyer who wants plug-and-play operation."
       }
      ],
      "page": null
     },
     {
      "id": "80a",
-     "question": "What is the best 80 amp home EV charger?",
+     "question": "What is the best 80 amp home EV charger for a car that can use 80 amps?",
      "axes": {
-      "amps": "80",
-      "install": "hardwired"
+      "amps": "80 A",
+      "install": "Hardwired on a dedicated 100 A circuit"
      },
-     "why": "80 A (19.2 kW) needs a dedicated 100 A hardwired circuit. It pays off only for cars that accept more than 48 A on AC.",
+     "why": "80 A is the 19.2 kW tier at 240 V. It changes charging speed for an 80 A-capable vehicle when the home can provide the required circuit.",
      "top3": [
       {
-       "product": "Grizzl-E Ultimate 80A",
-       "why": "80 A, J1772 or NACS, $599.99. Tom Moloughney: lowest-priced safety-certified charger."
+       "product": "Grizzl-E Ultimate 80 A",
+       "why": "$599.99 for 19.2 kW and a choice of factory J1772 or NACS variants. Lowest displayed equipment price of the three."
       },
       {
-       "product": "Autel MaxiCharger 80A",
-       "why": "80 A, 9 amp settings, 25 ft, $977.55 with BACK5."
+       "product": "Autel MaxiCharger 80 A Residential J1772",
+       "why": "$909 for 19.2 kW, a 25 ft J1772 cable and a maker-documented dedicated 100 A circuit requirement."
+      },
+      {
+       "product": "Lucid Connected Home Charging Station J1772",
+       "why": "$1,200 displayed, 80 A at 240 V and a 24 ft J1772 cable. Lucid documents the matching 19.2 kW AC capability for Air."
       }
      ],
      "page": null
     },
     {
      "id": "tesla-to-j1772-48a",
-     "question": "What is the best Tesla to J1772 adapter for a 48 amp Tesla Wall Connector?",
+     "question": "What is the best adapter for charging a J1772 car from a 48 amp NACS wall charger?",
      "axes": {
-      "adapter_cert": "UL 2252",
-      "amps": "48"
+      "amps": "48 A source ceiling",
+      "connector": "NACS AC to J1772",
+      "adapter_cert": "Exact adapter certification and site access"
      },
-     "why": "Tesla Wall Connectors cap at 48 A, so the adapter's rating above 48 A doesn't change the speed. A UL 2252 listing and the adapter's margin over 48 A do.",
+     "why": "A Gen 3 wall unit caps at 48 A. An adapter rated for more current provides no extra speed at that source, and the wall unit’s access setting determines whether the car can start a session.",
      "top3": [
       {
-       "product": "Lectron NACS to J1772 80A UL 2252",
-       "why": "UL 2252, 80 A rating gives margin at 48 A, $149.99."
+       "product": "Lectron NACS to J1772 80 A UL 2252 AC Adapter",
+       "why": "$149.99, certified for the exact variant, with built-in temperature sensing. thisWATT’s AC pick."
       },
       {
-       "product": "Lectron NACS to J1772 48A",
-       "why": "$112.99 ($119.99 on Amazon B09DCTJCTV), but it runs at 100% of its rating on a Wall Connector and has no UL 2252 in its title."
+       "product": "A2Z Stellar 80 A UL 2252 AC Adapter",
+       "why": "$129 from A2Z’s US Shopify Shop storefront, with 80 A and UL 2252 for the exact Stellar version."
+      },
+      {
+       "product": "TeslaTap MINI 60 A",
+       "why": "$194.96, compact, and rated 60 A continuous by its maker. It can carry the 48 A source ceiling."
       }
      ],
      "page": null
     },
     {
      "id": "nacs-to-ccs-ul2252",
-     "question": "Which NACS to CCS adapter is UL 2252 certified for Tesla Superchargers?",
+     "question": "Which NACS to CCS1 adapters are UL 2252 certified for fast charging my car?",
      "axes": {
-      "adapter_cert": "UL 2252"
+      "connector": "NACS DC to CCS1 DC",
+      "adapter_cert": "UL 2252 and vehicle and network permission"
      },
-     "why": "Plug In America: use only an adapter that is approved by your carmaker, approved by the network and UL 2252 certified. Rivian authorizes only its own adapter (Car and Driver).",
+     "why": "UL 2252 certification applies to the exact adapter. Vehicle permission and access at the selected fast charger are separate requirements that can decide the purchase before amperage does.",
      "top3": [
       {
-       "product": "Carmaker-supplied NACS adapter",
-       "why": "Car and Driver's overall preference. Rivian allows only its own on Superchargers."
+       "product": "LENZ NACS to CCS1 DC Adapter",
+       "why": "$119.99, SGS listed to UL 2252, and rated up to 500 A and 1,000 V. Lowest verified US equipment price in this top three."
       },
       {
-       "product": "Lectron Vortex Plus (interlock)",
-       "why": "UL 2252, 500 A / 1,000 V, interlock, $184.99. Car and Driver's best third-party adapter (Vortex Plug, 2024)."
+       "product": "A2Z Typhoon Pro UL 2252",
+       "why": "$169 from A2Z’s US Shopify Shop storefront, with an interlock, separately documented derating and stop sensors, and 300 A continuous."
       },
       {
-       "product": "A2Z Typhoon",
-       "why": "Car and Driver: most compact, charged as reliably as the Lectron. Price not read today."
+       "product": "Lectron Vortex Plus NACS to CCS1",
+       "why": "$184.99 with UL 2252, a built-in interlock and maker-stated V3/V4 compatibility for eligible vehicles. The supplied December 13 cart observation was $164.99."
+      }
+     ],
+     "page": null
+    },
+    {
+     "id": "autel-ac-lite-40a-j1772",
+     "question": "Is this 40 amp J1772 wall charger worth buying for a NEMA 14-50 outlet?",
+     "axes": {
+      "amps": "40 A",
+      "install": "NEMA 14-50",
+      "connector": "J1772"
+     },
+     "why": "40 A is the full continuous output on a suitable 50 A circuit. This model combines a 25 ft cord and app features with a named hands-on recommendation at an earlier sale price.",
+     "top3": [
+      {
+       "product": "EVIQO EVIPOWER Gen 2 J1772",
+       "why": "$299 for 40 A plug-in, 25 ft and scheduling, with a later hardwire option."
+      },
+      {
+       "product": "Autel AC Lite Home 40 A J1772",
+       "why": "$375 for the exact 14-50 plug-in model, with a 25 ft cable and a hands-on review of the connector and app."
+      },
+      {
+       "product": "EVIQO EVIPOWER Gen 3 40 A Plug-In",
+       "why": "$460.99 for documented sensing at the 14-50 wall plug, including a 185°F cutoff."
       }
      ],
      "page": null
