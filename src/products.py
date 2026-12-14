@@ -13462,6 +13462,38 @@ PRODUCTS = [
  "fit": 'Japanese JIS typing with a wireless connection.',
  "caveats": ['Keychron lists the Carbon Black assembled variant as backordered.']},
 
+{"slug": 'allpowers-r2500-v2-se160-solar-kit',
+ "brand": 'ALLPOWERS',
+ "program": 'cj:allpowers',
+ "category": 'solar-kit',
+ "name": 'ALLPOWERS R2500 V2 + SE160 160 W Solar Generator Kit',
+ "model": 'R2500 V2 + SE160',
+ "url": 'https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh?variant=49035472273561',
+ "price": 799,
+ "verified": '2026-12-14',
+ "specs": [('Rated storage', '1,920 Wh LiFePO₄'), ('Continuous AC output', '2,500 W rated'), ('Included solar', '1 × SE160 160 W panel'), ('US store variant', '49035472273561')],
+ "warranty": '5 years listed on the US product page.',
+ "returns": '30-day money-back policy listed on the US product page.',
+ "summary": 'A 1,920 Wh power station bundled with one 160 W panel.',
+ "fit": 'For buyers who prioritize stored energy and have another way to recharge between long outages.',
+ "caveats": ['The selected variant shows a sold-out badge alongside an add-to-cart control. The US store feed marks it available. The dated dispatch notice applies to the station-only selection.', 'The displayed sale price puts the kit below the budget cap.']},
+
+{"slug": 'ecoflow-delta-3-plus-220w-solar-kit',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'solar-kit',
+ "name": 'EcoFlow DELTA 3 Solar Generator with 220 W Solar Panel',
+ "model": 'DELTA 3 + 220 W Solar Panel',
+ "url": 'https://us.ecoflow.com/products/ecoflow-delta-3-solar-generator?variant=55488102400073',
+ "price": 869,
+ "verified": '2026-12-14',
+ "specs": [('Rated storage', '1,024 Wh LiFePO₄'), ('Continuous AC output', '1,800 W total'), ('Included solar', '1 × 220 W panel'), ('Maximum solar input', '500 W'), ('Battery expansion', 'Up to 5 kWh with a compatible extra battery'), ('US store variant', '55488102400073')],
+ "warranty": '5 years listed for the DELTA 3.',
+ "returns": 'US returns within 30 days of receipt in original packaging. Return shipping and transaction fees may apply.',
+ "summary": 'A 1,024 Wh DELTA 3 with one 220 W panel and support for a separate expansion battery.',
+ "fit": 'For buyers who expect to add battery capacity later.',
+ "caveats": ['The exact 220 W variant was sold out on December 14. EcoFlow also displayed an estimated end-of-January 2027 shipping notice.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
