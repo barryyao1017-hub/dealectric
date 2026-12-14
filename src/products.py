@@ -13606,6 +13606,38 @@ PRODUCTS = [
  "fit": 'For shoppers who want 4K front-road recording and remote checks through the DDPAI app.',
  "caveats": ['DDPAI lists SIM availability by region. Its Cloud Box manual directs shoppers to the app for data purchases.', 'Check the U.S. kit’s hardwire lead and SIM contents before ordering.']},
 
+{"slug": 'ddpai-z90-master-2ch-4g',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z90 Master 2CH 4G Dash Cam',
+ "model": 'Z90 Master 2CH 4G',
+ "url": 'https://www.ddpai.com/en-us/products/z90-master?variant=51360024396063',
+ "price": 439,
+ "verified": '2026-12-14',
+ "specs": [('Recording', '4K front road and 4K rear road simultaneously'), ('Recording storage', '64 GB built-in eMMC, expandable with up to 512 GB microSD'), ('Remote live view', 'DDPAI app over the included 4G module with active cellular data'), ('Parking power', 'IPS Hardwire Kit included')],
+ "warranty": '1-year limited camera warranty (DDPAI written policy, read 2026-12-14, https://www.ddpai.com/en-us/policies/refund-policy)',
+ "returns": '14 days from delivery for eligible unused items under DDPAI’s written policy (read 2026-12-14, https://www.ddpai.com/en-us/policies/refund-policy)',
+ "summary": 'The U.S. two-camera 4G kit includes both road cameras, the cellular module and the parking power lead.',
+ "fit": '4K recordings in both road directions and off-site parking checks without buying a microSD card.',
+ "caveats": ['Parked live view requires constant power and active cellular data.', 'Autoevolution’s Cristian Curmei reported that his review unit warned it could not save recordings after he removed the SD card. Check playback from both cameras during setup.']},
+
+{"slug": 'ddpai-z90-pro-2ch-hardwire-kit',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z90 Pro 2CH Dash Cam + Hardwire Kit',
+ "model": 'Z90 Pro 2CH + Hardwire Kit',
+ "url": 'https://www.ddpai.com/en-us/products/z90-pro?variant=51360070172959',
+ "price": 209,
+ "verified": '2026-12-14',
+ "specs": [('Recording', '4K front road and 1440p rear road'), ('Recording storage', '64 GB built-in eMMC, expandable with up to 512 GB microSD'), ('Remote live view', 'DDPAI app via a separately sold 4G Cloud Box and active cellular data'), ('Parking power', 'Hardwire Kit included in this variant')],
+ "warranty": '1-year limited camera warranty (DDPAI written policy, read 2026-12-14, https://www.ddpai.com/en-us/policies/refund-policy)',
+ "returns": '14 days from delivery for eligible unused items under DDPAI’s written policy (read 2026-12-14, https://www.ddpai.com/en-us/policies/refund-policy)',
+ "summary": 'The hardwired front-and-rear kit pairs with DDPAI’s separately sold 4G Cloud Box for parked live view.',
+ "fit": 'Card-free recording and parked 4G checks when 1440p rear is enough.',
+ "caveats": ['Add the standalone 4G Cloud Box and compatible cellular service for off-site live view.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
