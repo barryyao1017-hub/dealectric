@@ -13416,6 +13416,22 @@ PRODUCTS = [
  "fit": 'It suits shoppers who can lift 24.8 lb and want short-outage backup for household gear or enough power for brief use of a kitchen appliance. The EcoFlow DELTA 3 better suits shoppers who want a matching add-on battery system that can grow to 5 kWh.',
  "caveats": ['FOSSiBOT labels this version a pre-order, expects to restock on December 25, 2026, and says orders ship in the order received.', 'The box includes the station, AC, solar and car charging cables, an accessory bag and the manual. A solar panel, external battery and expansion cable are separate purchases.', 'Restarting the station disables battery expansion mode. The two USB-C ports share a 30 W limit when used together.', 'FOSSiBOT’s FAQ caps combined wall and solar charging at 1,200 W, while the spec table lists 1,700 W.']},
 
+{"slug": 'allwei-pps2400',
+ "brand": 'ALLWEI',
+ "program": 'goaffpro:allwei',
+ "category": 'power-station',
+ "name": 'ALLWEI PPS2400 Portable Power Station, 2,048 Wh, 2,400 W',
+ "model": 'PPS2400-3 (station only)',
+ "url": 'https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w',
+ "price": 879,
+ "verified": '2026-12-14',
+ "specs": [('Base battery', '2,048 Wh LiFePO4'), ('Continuous AC output', '2,400 W total at 120 V (ALLWEI rating)'), ('Surge', '4,800 W for 0.2 seconds (ALLWEI rating)'), ('With one extra battery', '4,096 Wh with one B200 PRO'), ('Expansion limit', '10,240 Wh with four B200 PRO batteries'), ('Expansion connector', '2+7-pin connecting cable')],
+ "warranty": '36 months standard. ALLWEI lists a paid 36-month extension.',
+ "returns": 'Contact ALLWEI for authorization before returning the unit. Eligible returns are accepted within 30 days of receipt.',
+ "summary": 'The station and its matching 2,048 Wh B200 PRO battery were both in stock at ALLWEI’s US store on December 14, 2026.',
+ "fit": 'For buying a 2 kWh station now with a separately sold battery that takes it to 4,096 Wh.',
+ "caveats": ['The US manual describes a 1,800 W circuit-protector trip and lists a 1,800 W limit in UPS bypass mode. Use the store’s 2,400 W figure as its total inverter rating.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
