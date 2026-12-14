@@ -120,6 +120,8 @@ class Day:
             for line in self.reads_f.open():
                 if line.strip():
                     r = json.loads(line)
+                    if "error" not in r and "chrome-error://" in line:   # 12-13: a proxy failure read before upkeep/read.py marked it
+                        r["error"] = "network: the browser could not load the page (chrome-error)"
                     if "error" not in r or r["slug"] not in out:
                         out[r["slug"]] = r
         return out
@@ -210,7 +212,7 @@ def do_code_audit(d: Day) -> None:
     """Barry 12-06: cart answers that show a sign of doubt go to auditor agents (tools/storecheck/codeaudit.py), whose
     answer becomes the pair's newest row; the agent reviews every answer the auditor overturned."""
     step = {"at": time.strftime("%H:%M")}
-    if AR.fable_paused():
+    if AR.fable_paused() and not AR.W.on():  # the worker's judge tier (Codex Astra) runs it while Fable is paused
         d.state["steps"]["code_audit"] = {**step, "skipped": AR.fable_paused()}
         d.save()
         log(f"code audit: {AR.fable_paused()}")
@@ -683,9 +685,9 @@ def cmd_pages(argv: list[str]) -> int:
         # about 2 minutes a page per worker (12-06: 48 pages in 33 min on 3 workers)
         # Barry 12-12: with the worker on (DLX_WORKER=1, rereads on Codex Sol) there is no cap.
         cap = int(opt(argv, "--max-pages") or (100000 if AR.W.on() else 600))
-        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10))
+        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10), today=d.day)
     else:
-        pg = U.G.run(changed, index, carry=carry, max_pages=0)
+        pg = U.G.run(changed, index, carry=carry, max_pages=0, today=d.day)
         pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})
     carry_f.write_text(json.dumps(pg["carry"], indent=1, ensure_ascii=False) + "\n")
     d.state["pages"] = pg

@@ -207,12 +207,13 @@ def _urgent(chmap: dict) -> bool:
     return any(not c.startswith("price:") for items in chmap.values() for c in items)
 
 
-def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None, max_pages: int | None = None) -> dict:
+def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None, max_pages: int | None = None,
+        today: str | None = None) -> dict:
     """changed: {slug: ["stock: in stock → sold out", "price: 549 → 499", "alternative line added: ...", ...]}.
     carry: pages earlier runs left undone ({"source", "entry", "page", "changes": {slug: [...]}, "since", "tries"}), merged
     with today's. Pages over max_pages, or whose edits failed, come back in report["carry"] for the next run: the record
     is already updated, so a page edit not made today would otherwise never be made."""
-    today = dt.date.today().isoformat()
+    today = today or dt.date.today().isoformat()   # the store check passes its run day: a run past midnight stamped 12-13 reads "12-14"
     work: dict = {}   # (source, entry, page) -> {"changes": {slug: [...]}, "since", "tries"}
     for c in carry or []:
         k = (c["source"], c["entry"], c["page"])

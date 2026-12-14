@@ -1,0 +1,191 @@
+{
+ "day": "2026-12-13",
+ "products": [
+  {
+   "slug": "asus-rt-be55",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "baseus-enerfill-fc41-20000mah-100w",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "betta-se-plus",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "birdfy-feeder-metal-a",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "blackview-active-8-pro",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bluetti-apex-300-b500k-500w-solar-kit",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "coolify-air",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "crst-10-outlet-heavy-duty-metal-surge-protector-2800j",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "ecoflow-delta-3-solar-kit-plus-2-110-w",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "enabot-ebo-air-2-plus",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "enabot-ebo-air-2s",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "gardepro-t5ng-pro-non-cellular",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "growatt-infinity-2000-pro-1-200-w-solar-panel",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "hauppauge-hd-pvr-pro-60",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "maono-pd200x-usb-xlr-dynamic-microphone",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "prusa-core-one-l-plus",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "sungoldpower-sg48100p-51-2v-100ah-server-rack-battery",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "syncwire-3-5mm-audio-y-splitter",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "terramaster-f2-425-plus-intel-n150",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "wybot-s2-cordless-robotic-pool-cleaner",
+   "stratum": "unchanged",
+   "checked": 5
+  }
+ ],
+ "findings": [
+  {
+   "slug": "asus-rt-be55",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page request timed out; browser opened about:blank. Cart could not be read.",
+   "fable_evidence": "page buy box: \"$99.99\" (special-price) and \"$129.99\" (old-price, Regular Price) \"SAVE $30.00\", \"Add to Cart\" enabled; cart (page's own Add to Cart, then /us/checkout/cart/): \"RT-BE55 1 $99.99 $129.99 SAVE $30.00\", \"Subtotal $99.99 Shipping $--.-- Tax $--.-- Total $99.99\", cart section cartRules [] (the $30 is the page's own sale, not a cart discount); item removed (cart count 0). ID.me discount ne",
+   "url": "https://eshop.asus.com/us/90ig0a80-ma1c0v-rt-be55.html",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  },
+  {
+   "slug": "birdfy-feeder-metal-a",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Browser: page did not render; price, availability and cart could not be read.",
+   "fable_evidence": "page: '$109.99 $245.99 Save $136.00', 'Feeder only Save $136.00 ... $109.99 $245.99' (is-selected), 'Add to cart', 'United States (USD $)'. .js: price 10999, compare_at 24599, available true. cart: line 10999, total 10999, no discounts.",
+   "url": "https://www.birdfy.com/products/birdfy-feeder-metal-a",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  },
+  {
+   "slug": "blackview-active-8-pro",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Browser returned a blank page or a network/proxy connection error; product and cart could not be read.",
+   "fable_evidence": "page (/en-us/): 'Sold out', 'Sale price $349.99 USD Regular price $519.99 USD', 'Out of stock', 'Variant sold out or unavailable', button 'Sold Out', footer 'United States (USD $)'; /en-us/products/active-8-pro.js: Orange/USA Plug 34999 cmp 51999 available false, Black/USA Plug 34999 cmp 51999 available false; Shopify.currency USD, country US. The unlocalized /products/active-8-pro.js lists only E",
+   "url": "https://store.blackview.hk/products/active-8-pro",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  },
+  {
+   "slug": "crst-10-outlet-heavy-duty-metal-surge-protector-2800j",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: blank, incomplete, or failed to load; product and cart details could not be read.",
+   "fable_evidence": "page: '$29.99 $34.99 SAVE $5.00 −14%', 'Cord length 15 Feet $29.99 / 6 Feet $26.99', 'Add to Cart · $29.99'. .js: 15 Feet price 2999, compare_at 3499, available true. cart: '... - 15 Feet' 2999, total 2999, no discounts. The volume tiers need 5+ units, so a single unit doesn't get them. 'HOLIDAY10' is a code ('10% off with code HOLIDAY10 at checkout'), so it isn't counted as automatic. Shopify.cur",
+   "url": "https://www.crsttech.com/products/10-outlets-heavy-duty-surge-protector-power-strip",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  },
+  {
+   "slug": "enabot-ebo-air-2s",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Browser: product content did not load; price, availability, region and cart could not be read.",
+   "fable_evidence": "page: '20% OFF $239.99 $299.00', 'Plug Type US Plug', 'Buy Now'; sticky bar 'US Plug - $239.99 Add to Cart'. An 'Out of stock' string also appears in the sticky bar's text, but .js says available true and the cart took the item, so it is in stock. .js: US Plug 23999, compare_at 29900, available true; Shopify.currency USD, country US; cart: 1 x 'EBO Air 2S FamilyBot - US Plug' 23999, total 23999, n",
+   "url": "https://store.enabot.com/products/ebo-air-2s-familybot",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  },
+  {
+   "slug": "syncwire-3-5mm-audio-y-splitter",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page and product data: connection timed out or proxy returned CONNECT 502; cart could not be read.",
+   "fable_evidence": "price/list: page '$12.99 $11.99 Save 8%'; .js Silver price 1199 compare_at 1299 available true. cart: /cart.js line 'Nylon-Braided 3.5mm Audio Cable Y Splitter - Silver' final 1199, total 1199, no discounts. Region: footer 'United States (USD $)', cart currency USD. Ship: page 'Shipping calculated at checkout.' / 'Free Shipping All Orders'. Cart cleared after. (Plain curl of the page HTML got 429;",
+   "url": "https://www.syncwire.com/products/nylon-braided-3-5mm-audio-cable-y-splitter-silver",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  },
+  {
+   "slug": "terramaster-f2-425-plus-intel-n150",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Browser: page did not render; cart and US currency could not be read.",
+   "fable_evidence": "page: '$499.99' then 'ADD TO CART' / 'Buy it now'; .js: N150 price 49999, compare_at 49999, available true. The buy box's line-through compare price element is hidden (display none), so there is no list price. cart: 'F2-425 Plus - N150' 49999, total 49999, no discount applications. The banner '10% Off NAS & DAS' links to /pages/deal, which lists the F2-425 Plus at '$499.99 | $499.99' (not discount",
+   "url": "https://www.terra-master.com/products/f2-425-plus",
+   "cause": "haiku",
+   "note": "gather reader (Codex Terra) could not load the page (proxy ERR_TUNNEL / timeout) and returned identity blocked instead of leaving it unanswered; master's own read 12-13 ~21:50 JST matches the auditor's"
+  }
+ ]
+}

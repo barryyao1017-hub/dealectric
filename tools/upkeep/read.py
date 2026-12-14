@@ -207,6 +207,8 @@ def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:
                     pass
                 t = C.Tab("about:blank")
                 t.call("Page.enable")
+            if "error" not in row and "chrome-error://" in json.dumps(row):   # 12-13: a proxy or network failure (354 reads), not a delisting
+                row["error"] = "network: the browser could not load the page (chrome-error)"
             with lock:
                 with out_path.open("a") as f:
                     f.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -222,7 +224,7 @@ def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:
 def read_all(products: list[dict], out_path: Path, tabs: int = 3) -> None:
     done = set()
     if out_path.exists():
-        done = {json.loads(l)["slug"] for l in out_path.open() if l.strip() and "error" not in json.loads(l)}
+        done = {json.loads(l)["slug"] for l in out_path.open() if l.strip() and "error" not in json.loads(l) and "chrome-error://" not in l}
     q: queue.Queue = queue.Queue()
     for p in products:
         if p["slug"] not in done and (p.get("url") or p.get("asin")):
