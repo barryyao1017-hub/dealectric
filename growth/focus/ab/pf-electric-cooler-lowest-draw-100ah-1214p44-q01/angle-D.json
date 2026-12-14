@@ -1,0 +1,82 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Costway 58 Quart can require up to 13.0 V at its compressor input to restart after a low-voltage shutoff in High battery-protection mode.",
+ "standout": 2,
+ "standout_why": "VoltPlan explains how wiring voltage drop can trip a fridge's cutoff. OutageMath and Van Build Gear Review give Dometic CFX3 restart voltages, and VanLifeKitchens gives figures for the Dometic CFX2 and BougeRV CR series. HearSmart and GearSpec Outpost describe three-level protection. These pages cover the mechanism, but none gives the Costway's 12.7 ± 0.3 V High restart threshold. Juice My Junk's cited article did not render readable text on direct open, so the gap is verified against the readable results. [VoltPlan](https://voltplan.app/blog/12v-compressor-fridge-power-consumption), [OutageMath](https://www.outagemath.com/appliances/12v-fridge/), [Van Build Gear Review](https://vanbuildgearreview.com/articles/12v-fridge-power-consumption), [VanLifeKitchens](https://vanlifekitchens.com/guides/12v-fridges-complete-guide), [HearSmart](https://hearsmart.org/best/best-12v-portable-fridges), [GearSpec Outpost](https://www.gearspecoutpost.com/guide-12v-fridges), and [Juice My Junk](https://juicemyjunk.com/guide/12v-fridge-power-consumption-48-hours), checked 2026-12-14.",
+ "decides": "OutdoorGearLab measured a practical tie between the Costway and Dometic at 6.7 and 6.8 W. If the voltage at each fridge's sensing point recovers to 12.8 V after a shutoff, the Dometic and BougeRV clear their published High restart thresholds, while a Costway at the upper end of its tolerance can stay off. The Costway's Mid setting lowers its specified restart threshold to 11.7 ± 0.3 V. The shopper's battery and wiring determine whether this difference affects runtime.",
+ "candidates": [
+  "Costway 58 Quart Portable Electric Camping Car Cooler (EP24448US)",
+  "Dometic CFX5 45",
+  "BougeRV CR22 23QT",
+  "Alpicool C20"
+ ],
+ "findings": [
+  {
+   "product": "Costway 58 Quart Portable Electric Camping Car Cooler (EP24448US)",
+   "label": "12 V battery-protection shutoff and restart",
+   "value": "High 11.7 ± 0.3 V off / 12.7 ± 0.3 V on, Mid 10.7 ± 0.3 V off / 11.7 ± 0.3 V on, Low 10.2 ± 0.3 V off / 11.2 ± 0.3 V on",
+   "source": "https://files.bbystatic.com/05ILwYt%2FZgqSElS6nbExWA%3D%3D/User%2BManual#page=3",
+   "source_title": "Costway EP24448US User's Manual",
+   "read": "2026-12-14",
+   "note": "Costway specifies the sensing point as the \"input terminal of the compressor\". The upper end of the High restart tolerance is 12.7 + 0.3 = 13.0 V."
+  },
+  {
+   "product": "Dometic CFX5 45",
+   "label": "12 V battery-protection shutoff and restart",
+   "value": "High 11.8 V off / 12.6 V on, Medium 11.2 V off / 12.2 V on, Low 10.1 V off / 11.4 V on",
+   "source": "https://media.dometic.com/externalassets/07-0703-070328-070328006_97000050757_141782.pdf#page=16",
+   "source_title": "Dometic CFX5 Operating Manual AMER3",
+   "read": "2026-12-14",
+   "note": "Dometic recommends Low on a separate accessory battery and High or Medium on a starter battery. [Dometic CFX5 support](https://support.dometic.com/en/cfx5-coolers/What-are-the-reccommended-settings-for-the-battery-protection-system-508f), read 2026-12-14."
+  },
+  {
+   "product": "BougeRV CR22 23QT",
+   "label": "12 V battery-protection shutoff and restart",
+   "value": "High 11.3 V off / 12.5 V on, Medium 10.1 V off / 11.4 V on",
+   "source": "https://pdf.lowes.com/productdocuments/f831b42f-d38f-4f5b-a5ff-9784f9216cc2/66441127.pdf#page=7",
+   "source_title": "BougeRV CR22 and CR28 User Manual",
+   "read": "2026-12-14",
+   "note": "The High and Medium figures agree with the newer manual copy. The two copies give different Low thresholds and factory defaults. [Newer CR22 and CR28 manual copy](https://manuals.plus/m/ce5e413566a346ee8adb230f30ffe189654bfb70bf43205eb5ec2564b1234dcf), read 2026-12-14."
+  },
+  {
+   "product": "Alpicool C20",
+   "label": "12 V battery-protection shutoff and restart",
+   "value": "H3 11.1 V off / 12.4 V on, H2 10.1 V off / 11.4 V on, H1 9.6 V off / 10.9 V on",
+   "source": "https://hagensieker.com/wp-content/uploads/2020/01/maualforsettings.pdf#page=1",
+   "source_title": "Electric Control Instruction for Alpicool Car Fridges",
+   "read": "2026-12-14",
+   "note": "These values apply to the H1/H2/H3 controller documented in the control sheet hosted by C20 reviewer John Hagensieker. The exact-ASIN manual reproduces the three shutoff values. [Alpicool C20 manual for B075R1LH8D](https://manuals.plus/asin/B075R1LH8D.pdf#page=5), read 2026-12-14."
+  },
+  {
+   "product": "general",
+   "label": "Nominal energy of a 100 Ah LiFePO4 battery",
+   "value": "1,280 Wh at 12.8 V nominal",
+   "source": "https://www.litime.com/products/12v-100ah-group-24-smart-bluetooth?variant=46830932984028",
+   "source_title": "LiTime 12V 100Ah Group 24 Bluetooth Battery",
+   "read": "2026-12-14",
+   "note": "LiTime's listed nominal energy is 12.8 V × 100 Ah. The restart comparison uses actual voltage at the fridge's sensing point."
+  },
+  {
+   "product": "general",
+   "label": "Shared steady-state DC draw test",
+   "value": "Costway 58 Quart 6.7 W, Dometic CFX5 45 6.8 W, BougeRV 23 Quart 8.3 W",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler?sort_field=2&specs=n",
+   "source_title": "OutdoorGearLab, The Best Electric Coolers",
+   "read": "2026-12-14",
+   "note": "OutdoorGearLab used energy meters and identical batteries over six hours. Its steady-state procedure starts after the cooler reaches 35°F. [OutdoorGearLab test method](https://www.outdoorgearlab.com/topics/camping-and-hiking/best-powered-cooler/how-we-test), read 2026-12-14."
+  }
+ ],
+ "unsourced": [
+  "Remaining usable watt-hours when each fridge trips on the shopper's battery. The manuals give voltage thresholds, and OutdoorGearLab's shared test does not report a run to cutoff on a 100 Ah pack. The shopper's battery model and voltage at the fridge are unspecified.",
+  "Alpicool C20 daily energy under OutdoorGearLab's shared procedure. Alpicool publishes rated input, Hagensieker used a different setup, and the cited Juice My Junk article did not render readable text on direct open. Checked 2026-12-14. https://www.alpicool.com/product-160.html | https://hagensieker.com/2020/01/16/alpicool-c20-portable-refrigerator/ | https://juicemyjunk.com/guide/12v-fridge-power-consumption-48-hours",
+  "The Costway's current US maker-store price and exact Amazon offer. Both product pages blocked direct reading on 2026-12-14. https://www.costway.com/58-quart-portable-electric-camping-car-cooler.html | https://www.amazon.com/dp/B083QZ5J2C?psc=1",
+  "Three lower-ranked saved results blocked direct reading on 2026-12-14. https://www.sciencedirect.com/science/article/abs/pii/S0921452618304265 | https://www.sciencedirect.com/science/article/abs/pii/S0960148117304615 | https://s3.amazonaws.com/cd-content.fr-1.prod.tweddle.com/e1cbacb1-df90-4a50-803d-a6aae977e628/pdf/3a506ee4_6d38_4744_8897_9a8abe1e7ab7.pdf"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
