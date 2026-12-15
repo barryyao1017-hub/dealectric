@@ -14058,6 +14058,23 @@ PRODUCTS = [
  "fit": 'It suits a 65–70 W USB-C laptop on USB-C1 and a phone on USB-C2. Shoppers who need to charge two laptops at up to 100 W each at the same time should choose the UGREEN Nexode 200W 4-Port Charger.',
  "caveats": ['Adding a third device drops the USB-C1 laptop port to 45 W.', 'The phone draws power according to its negotiated charging mode. With both USB-C ports in use, Smartzone measured USB-C2 offering PPS at 5–11 V and up to 3 A.', 'The box contains the charger, one 100 W USB-C cable, and a user manual. A second device needs its own cable, and using the USB-A port requires a separate USB-A cable.', 'INIU generally estimates 2–8 business days for delivery, including about one business day for order processing.']},
 
+{"slug": 'satechi-onthego-45w-charger-with-60w-max',
+ "brand": 'Satechi',
+ "program": 'impact:satechi',
+ "category": 'usb-c-charger',
+ "name": 'Satechi OntheGo 45W Charger with 60W Max (US, Silver)',
+ "model": 'ST-COTG45S-US',
+ "url": 'https://satechi.com/products/onthego-45w-charger-with-60w-max',
+ "price": 29.99,
+ "list_price": None,
+ "verified": '2026-12-15',
+ "specs": [('US price (Silver)', '$29.99 at Satechi on 2026-12-15'), ('Peak power to one device', 'Up to 60 W briefly at 20 V / 3 A'), ('Sustained power to one device', '45 W at 20 V / 2.25 A'), ('USB-C ports', '1 USB-C Power Delivery port'), ('Simultaneous charging', 'One device at a time'), ('Fixed USB Power Delivery', '5 V, 9 V, 12 V and 15 V at up to 3 A, plus 20 V at up to 3 A during the boost'), ('USB PD 3.2 AVS', '9–15 V at up to 3 A and 15–20 V at up to 2.25 A, rising to 3 A in the upper range during the boost'), ('USB PD 3.1 PPS', '5–21 V at up to 3 A, capped at 60 W'), ('Plug and charger type', 'Wall charger with foldable US Type A prongs'), ('AC input', '100–240 V AC, 50/60 Hz, 1.5 A max')],
+ "warranty": 'Satechi provides a two-year limited warranty from purchase for defects in materials or workmanship under normal use. After 30 days, eligible defects are handled by replacement. Policy read 2026-12-15.',
+ "returns": 'Satechi offers a full refund within 30 days of purchase. It asks for the original packaging and all included items in new or like-new condition and provides a prepaid label for returns sent from within the US. Policy read 2026-12-15.',
+ "summary": 'Satechi’s $29.99 foldable USB-C wall charger delivers 45 W sustained and can briefly reach 60 W from its single port. It supports AVS and PPS and costs less than Apple’s $39 40W Dynamic Power Adapter with 60W Max. Satechi reports reaching up to 50% charge in about 15 minutes in its own iPhone 18 Pro Max test.',
+ "fit": 'It suits shoppers who charge a MacBook Neo, a USB-C iPad, or an AVS- or PPS-compatible phone one at a time. For a laptop and phone that need to charge together, the Anker Nano Charger (70W, 3 Ports, A121A) can split 45 W and 22.5 W across its two USB-C ports.',
+ "caveats": ['The box includes the charger and user manual. A USB-C cable is sold separately. Satechi calls for a certified USB-C Power Delivery cable for full speed.', 'The charger drops from its 60 W peak to 45 W based on internal temperature or time in use. Actual draw depends on the device. Satechi says a laptop that needs more than 60 W may charge slowly or lose battery charge under heavy use.', 'Outlets that do not accept US Type A prongs require a plug adapter. Satechi lists an ambient operating temperature of 25°C and an altitude limit of 2,000 m.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
