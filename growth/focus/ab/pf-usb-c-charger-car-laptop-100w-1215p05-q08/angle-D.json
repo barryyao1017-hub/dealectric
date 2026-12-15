@@ -1,0 +1,146 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the UGREEN 130W CD293 dropped from 100 W to about 45 W after five minutes in Michael Barton's bench test, while the larger UGREEN 150W EC706 ran at 140 W for about an hour before dropping to 65 W.",
+ "standout": 3,
+ "standout_why": "The cited UGREEN 130W, UGREEN 145W and Baseus 160W pages give port ratings, and Dash & Drive compares those ratings without timing sustained loads. Analog Devices explains thermal shutdown in automotive USB converters but gives no results for these chargers. The new comparison shows when the saved answer's budget pick falls below the shopper's threshold. All comparison sources were read 2026-12-15. [UGREEN 130W](https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger) [UGREEN 145W](https://us.ugreen.com/products/ugreen-145w-car-charger-retractable-cable) [Baseus 160W](https://www.baseus.com/products/usb-c-car-charger-160w) [Dash & Drive](https://dashanddrive.com/charging/best-usb-c-car-chargers) [Analog Devices](https://www.analog.com/en/resources/technical-articles/understanding-challenges-in-usb-charger-design-for-automotive-applications.html)",
+ "decides": "Pick the UGREEN 150W EC706 for a laptop that needs high power through a drive, provided the vehicle outlet meets UGREEN's requirements. Its USB-C2 port has the strongest timed result among the candidates checked. Barton also reported that roughly 100 W appeared sustainable, without publishing a duration for that load. The UGREEN 130W remains the budget option for short bursts at 100 W.",
+ "candidates": [
+  "UGREEN 150W USB-C Car Charger (EC706)",
+  "AOHi The Future AI 170W Car Charger (AOC-S009)",
+  "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+  "UGREEN 130W USB-C Car Charger (CD293, item 90889)",
+  "Anker Nano Car Charger 167.5W (A2737)",
+  "Baseus USB-C Car Charger 160W (TZCCZM-0G)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "100 W USB Power Delivery breakpoint",
+   "value": "20 V × 5 A = 100 W",
+   "source": "https://usb.org/usb-charger-pd",
+   "source_title": "USB Charger (USB Power Delivery) | USB-IF",
+   "read": "2026-12-15",
+   "note": "The fixed-voltage 100 W tier requires a USB-C cable rated for 5 A. The 140 W tier uses 28 V under USB PD 3.1."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706)",
+   "label": "Over-temperature protection and port allocation",
+   "value": "USB-C2 alone 140 W at 28 V / 5 A. USB-C2 + USB-C3 100 W + 30 W. USB-C2 + USB-A 100 W + 22.5 W. Total rating 150 W.",
+   "source": "https://manuals.plus/m/4992d5c1d1be3926126b531ee790b46160d46ea2b44187740620925c76b72348",
+   "source_title": "UGREEN 150W 4-Port GaN Fast Car Charger (Model EC706) User Manual",
+   "read": "2026-12-15",
+   "note": "The manual describes over-temperature protection in UGREEN's words. At a preset internal temperature, “the output power will be automatically reduced.” The port figures are rated allocations."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706)",
+   "label": "Timed single-port load and heat dissipation",
+   "value": "140 W for about 1 hour, then 65 W",
+   "source": "https://techtest.org/ugreen-ec706-150w-kfz-ladegeraet-test-kfz-ladegeraet-mit-140-w-usb-c-port/",
+   "source_title": "UGREEN EC706 150W KFZ Ladegerät Test, KFZ Ladegerät mit 140 W USB C Port!",
+   "read": "2026-12-15",
+   "note": "Michael Barton of Techtest measured the drop. He identifies the separate, cable-connected charging housing as giving the charger more surface area to dissipate heat. He also reports full power on a 12 V vehicle supply and says roughly 100 W appeared sustainable, with no timed result given for that lower load."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706)",
+   "label": "Vehicle circuit requirement for full rated output",
+   "value": "20 A accessory-circuit fuse for 150 W total",
+   "source": "https://us.ugreen.com/products/35027",
+   "source_title": "UGREEN 150W USB C Car Charger | UGREEN US",
+   "read": "2026-12-15",
+   "note": "UGREEN specifies the 20 A fuse for the full 150 W rating and cautions that lower-rated fuses may blow. The listing gives no separate minimum fuse rating for the 100 W single-port load."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293, item 90889)",
+   "label": "Timed single-port load before thermal throttling",
+   "value": "100 W for about 5 minutes, then about 45 W",
+   "source": "https://techtest.org/das-ugreen-cd293-130-w-kfz-ladegeraet-im-test/",
+   "source_title": "Das UGREEN CD293 130 W KFZ-Ladegerät im Test",
+   "read": "2026-12-15",
+   "note": "Michael Barton of Techtest identifies the drop under a 100 W load as thermal throttling."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293, item 90889)",
+   "label": "Rated laptop port and simultaneous output",
+   "value": "USB-C2 100 W at 20 V / 5 A. USB-C2 + USB-C1 100 W + 30 W. All three 100 W + 24 W shared.",
+   "source": "https://www.dot-media.gr/Attachment/DownloadFile?downloadGuid=15d91f5c-ae4f-4232-8dae-aa953d51d928#page=2",
+   "source_title": "UGREEN 130W Car Charger Specifications and EU Declaration of Conformity",
+   "read": "2026-12-15",
+   "note": "UGREEN lists CD293 and EC705 in the declaration that covers US store item 90889. The shared 24 W is 5 V × 4.8 A across USB-C1 and USB-A."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293, item 90889)",
+   "label": "Exact US storefront variant",
+   "value": "$22.42 USD",
+   "source": "https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger?variant=39964081029182",
+   "source_title": "UGREEN 130W USB-C Car Charger | UGREEN US",
+   "read": "2026-12-15",
+   "note": "Storecheck returned the in-stock variant named “Only Charger.” UGREEN's product description and box contents list a 3.3 ft 100 W USB-C cable for this listing."
+  },
+  {
+   "product": "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+   "label": "Rated laptop port and retractable cable",
+   "value": "USB-C2 alone 100 W at 20 V / 5 A. Reel alone 60 W at 20 V / 3 A. USB-C2 + reel 100 W + 45 W. All four outputs 65 W + 45 W + 7.5 W + 7.5 W.",
+   "source": "https://us.ugreen.com/products/ugreen-145w-car-charger-retractable-cable?variant=41861453021246",
+   "source_title": "UGREEN Nexode Car Charger 145W with Retractable USB-C Cable | UGREEN US",
+   "read": "2026-12-15",
+   "note": "The US listing identifies USB-C2 as the laptop port. With all four connections active, that port's rated allocation falls to 65 W."
+  },
+  {
+   "product": "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+   "label": "Timed USB-C2 load",
+   "value": "100 W for about 1 minute before interruption at 22–23 °C ambient",
+   "source": "https://www.tinkervault.com/usb-power-sources/car-pd-chargers",
+   "source_title": "Best USB-C PD/PPS Car Chargers: Review and Tests | TinkerVault",
+   "read": "2026-12-15",
+   "note": "TinkerVault applied a 20 V / 5 A load and recorded about 50 °C when power was interrupted. The test did not establish overheating as the cause."
+  },
+  {
+   "product": "Anker Nano Car Charger 167.5W (A2737)",
+   "label": "Measured laptop draw before thermal interruption",
+   "value": "About 90 W for 6 minutes 38 seconds",
+   "source": "https://techtest.org/anker-vs-ugreen-und-baseus-der-anker-a2737-nano-car-charger-1675-w-im-test/",
+   "source_title": "Anker vs. UGREEN und Baseus: der Anker A2737 Nano Car Charger 167,5 W im Test",
+   "read": "2026-12-15",
+   "note": "Michael Barton's test chart used a Framework 16. The charger shut off, cooled and resumed in cycles. The port is rated at 100 W, while this timed laptop run drew about 90 W."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Rated laptop-port output and temperature protection",
+   "value": "USB-C1 140 W at 28 V / 5 A, or 100 W at 20 V / 5 A. Total rating 170 W.",
+   "source": "https://iaohi.com/products/aohi-the-future-ai-pd-gan-170w-3-port-fast-car-charger",
+   "source_title": "AOHI The Future AI PD GaN+ 170W 3-Port LED Display Fast Car Charger",
+   "read": "2026-12-15",
+   "note": "AOHi describes real-time temperature control and overheating protection. Its listing gives peak port ratings."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Rated two-port split and measured PD profiles",
+   "value": "USB-C1 + USB-C2 rated 100 W + 70 W. USB-C1 + USB-A rated 100 W + 36 W.",
+   "source": "https://www.chargerlab.com/teardown-of-aohi-the-future-ai-pd-gan-170w-3-port-led-display-fast-car-charger-aoc-s009",
+   "source_title": "Teardown of AOHi The Future AI PD GaN+ 170W 3-Port LED Display Fast Car Charger | ChargerLAB",
+   "read": "2026-12-15",
+   "note": "ChargerLAB read the splits from AOHi's packaging. Its protocol analyzer saw the 20 V / 5 A and 28 V / 5 A profiles on USB-C1 at both 14 V and 24 V input. USB-C2 advertised 12 V / 3 A as its highest fixed profile at 14 V input and 20 V / 3.5 A at 24 V input."
+  },
+  {
+   "product": "Baseus USB-C Car Charger 160W (TZCCZM-0G)",
+   "label": "Rated output and US availability",
+   "value": "USB-C1 100 W at 20 V / 5 A. Rated three-port split 100 W + 30 W + 30 W. Sold out at Baseus US.",
+   "source": "https://www.baseus.com/products/usb-c-car-charger-160w",
+   "source_title": "Baseus USB-C Car Charger 160W | Baseus US",
+   "read": "2026-12-15",
+   "note": "Baseus says the buck-boost USB-C1 port supports 100 W at 12 V input and identifies over-temperature protection. Its 15 V and 20 V USB-C2 profiles require 24 V input."
+  }
+ ],
+ "unsourced": [
+  "An exact timed 100 W endurance run and the internal temperature that triggers derating on the UGREEN EC706. Checked UGREEN's US listing, its manual and Techtest's load review.",
+  "Comparable timed 100 W endurance runs for the exact AOHi AOC-S009 and Baseus TZCCZM-0G. Checked both makers' pages, manual material and ChargerLAB teardowns. Techtest's timed Baseus result used the different BSCC-ZX-CCL.",
+  "The saved UGREEN 145W BF listing and UGREEN Lab 130W listing did not load. I used the accessible UGREEN US product listings for comparison. Eaton's saved US SKU page also did not load, so I read Eaton's product PDF and its alternate regional SKU page."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

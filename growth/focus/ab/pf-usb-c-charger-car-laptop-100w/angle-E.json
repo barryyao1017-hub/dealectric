@@ -1,0 +1,157 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that Techtest’s Michael Barton measured about an hour at 140 W before the UGREEN 150W EC706 dropped to 65 W, while the UGREEN 130W CD293 dropped from 100 W to about 45 W after five minutes.",
+ "standout": 3,
+ "standout_why": "The cited Baseus 160W and UGREEN 130W and 145W listings give port ratings, power splits or charge-time claims. Dash & Drive explicitly compiled manufacturer specs. Eaton’s datasheet gives rated output by port and split. None gives the timed output comparison that changes the laptop pick. Sources read 2026-12-15: https://www.baseus.com/products/usb-c-car-charger-160w, https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger, https://us.ugreen.com/products/ugreen-145w-car-charger-retractable-cable?variant=41861453021246, https://dashanddrive.com/charging/best-usb-c-car-chargers, https://assets.tripplite.com/product-pdfs/en/u280c02100w.pdf#page=1.",
+ "decides": "The UGREEN 150W EC706 is the pick for a laptop that needs at least 100 W for more than a few minutes, provided the vehicle outlet supports the load. Use USB-C2. Barton’s result gives it the longest measured run above 100 W in this comparison. A laptop limited to 100 W uses the 20 V / 5 A tier. Barton described operation at around 100 W as apparently steady but gave no timed run at that exact load. The AOHi AOC-S009 has the clearest direct laptop measurement, supplying a 16-inch M4 Pro MacBook Pro above 100 W for about 29 minutes in ChargerLAB’s charge trace. Dealectric did not test these units.",
+ "candidates": [
+  "UGREEN 150W USB-C Car Charger (EC706 / 35027)",
+  "AOHi The Future AI 170W Car Charger (AOC-S009)",
+  "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+  "UGREEN 130W USB-C Car Charger (CD293 / 90889)",
+  "Anker Nano Car Charger 167.5W (A2737)",
+  "Baseus USB-C Car Charger 160W (TZCCZM-0G, 2C1A)"
+ ],
+ "findings": [
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706 / 35027)",
+   "label": "Timed single-port output",
+   "value": "140 W for about 60 min, then 65 W",
+   "source": "https://techtest.org/ugreen-ec706-150w-kfz-ladegeraet-test-kfz-ladegeraet-mit-140-w-usb-c-port/",
+   "source_title": "UGREEN EC706 150W KFZ Ladegerät Test, KFZ Ladegerät mit 140 W USB C Port!",
+   "read": "2026-12-15",
+   "note": "Michael Barton, Techtest, published 2024-11-03. The drop was on USB-C2. Barton separately reports full power capability on a 12 V vehicle supply. The timed section gives no exact input voltage or ambient temperature."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706 / 35027)",
+   "label": "Maker’s input and output ratings",
+   "value": "140 W on USB-C2 alone, 150 W total, 20 A vehicle fuse for full 150 W output",
+   "source": "https://us.ugreen.com/products/35027",
+   "source_title": "UGREEN 150W USB C Car Charger",
+   "read": "2026-12-15",
+   "note": "UGREEN’s US listing specifies 18 A input and calls for a 20 A fuse for the full 150 W aggregate output."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706 / 35027)",
+   "label": "Rated laptop and second USB-C device allocation",
+   "value": "100 W on USB-C2 + 30 W on USB-C3",
+   "source": "https://manuals.plus/asin/B0CPF4RDFQ.pdf#page=8",
+   "source_title": "UGREEN 150W USB C Car Charger Instruction Manual",
+   "read": "2026-12-15",
+   "note": "Two-port allocation shown in the manual’s chart. The timed 140 W result used the high-power port at its single-port tier."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Measured USB-C1 laptop charging trace",
+   "value": "133 W through minute 21, then 112 W through minute 29, then 78.5 W",
+   "source": "https://www.chongdiantou.com/archives/1767169493984.html",
+   "source_title": "AI 屏显革新车载快充！安心高效看得见，奥海170W Ai动画屏智能车充评测",
+   "read": "2026-12-15",
+   "note": "ChargerLAB, published 2025-12-31. A 16-inch M4 Pro MacBook Pro negotiated 28 V and reached 50% in 25 minutes. The laptop was tested without an active workload. The trace reflects the laptop’s changing demand."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Measured draw with two laptops connected",
+   "value": "86.91 W on USB-C1 + 67.36 W on USB-C2",
+   "source": "https://www.chongdiantou.com/archives/1767169493984.html",
+   "source_title": "AI 屏显革新车载快充！安心高效看得见，奥海170W Ai动画屏智能车充评测",
+   "read": "2026-12-15",
+   "note": "ChargerLAB, published 2025-12-31. The devices drew 154.27 W in total. In separate protocol tests, the lab read a 36 W USB-C2 PD ceiling at 12 V input and 70 W at 24 V."
+  },
+  {
+   "product": "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+   "label": "Measured USB-C2 and retractable cable output",
+   "value": "95.5–106 W on USB-C2 and 57–62 W on the reel",
+   "source": "https://macsources.com/ugreen-nexode-retractable-series-review-powerful-charging-with-tidy-cable-management/",
+   "source_title": "UGREEN Nexode Retractable Series REVIEW Powerful Charging with Tidy Cable Management",
+   "read": "2026-12-15",
+   "note": "Nicholas Calderone, MacSources, published 2025-07-07. These are separate spot readings that varied by instrument. Calderone used a power bank as the load because his laptop and other devices were already mostly charged."
+  },
+  {
+   "product": "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+   "label": "Timed USB-C2 load test",
+   "value": "100 W for 1 min and 90 W for 17 min before interruption, 80 W for the full 30 min",
+   "source": "https://www.tinkervault.com/usb-power-sources/car-pd-chargers",
+   "source_title": "Best USB-C PD/PPS car chargers: review and tests",
+   "read": "2026-12-15",
+   "note": "Tinker Vault ran separate fixed 20 V loads at 22–23 °C. The test entry gives no publication date."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293 / 90889)",
+   "label": "Timed USB-C2 output",
+   "value": "100 W for 5 min, then about 45 W",
+   "source": "https://techtest.org/das-ugreen-cd293-130-w-kfz-ladegeraet-im-test/",
+   "source_title": "Das UGREEN CD293 130 W KFZ-Ladegerät im Test",
+   "read": "2026-12-15",
+   "note": "Michael Barton, Techtest, published 2025-08-17. Barton attributed the reduction to heat."
+  },
+  {
+   "product": "Anker Nano Car Charger 167.5W (A2737)",
+   "label": "Measured laptop draw before shutdown",
+   "value": "About 90 W for 6 min 38 s",
+   "source": "https://techtest.org/anker-vs-ugreen-und-baseus-der-anker-a2737-nano-car-charger-1675-w-im-test/",
+   "source_title": "Anker vs. UGREEN und Baseus: der Anker A2737 Nano Car Charger 167,5 W im Test",
+   "read": "2026-12-15",
+   "note": "Michael Barton, Techtest, published 2025-08-26. A Framework 16 drew about 90 W before the output shut off. The charger resumed after cooling and repeated the cycle."
+  },
+  {
+   "product": "Anker Nano Car Charger 167.5W (A2737)",
+   "label": "Timed single-port bench output",
+   "value": "100 W for 10 min before throttling, 80 W for the full 30 min",
+   "source": "https://www.tinkervault.com/usb-power-sources/car-pd-chargers",
+   "source_title": "Best USB-C PD/PPS car chargers: review and tests",
+   "read": "2026-12-15",
+   "note": "Tinker Vault ran separate fixed 20 V loads at 21–23 °C. The test entry gives no publication date."
+  },
+  {
+   "product": "Baseus USB-C Car Charger 160W (TZCCZM-0G, 2C1A)",
+   "label": "Measured draw on a 16-inch MacBook Pro",
+   "value": "83 W",
+   "source": "https://mobileai.net/2021/11/01/baseus-car-charger-160w/",
+   "source_title": "『開箱實測』Baseus 倍思2C+1A 三孔160W車充能不能對 MacBook Pro 16 吋充電？",
+   "read": "2026-12-15",
+   "note": "Leo, MobileAI, published 2021-11-01. In-car spot reading on the 160 W QC5 three-port model after discharging the laptop to 10%. The review gives no regional SKU or hold time."
+  },
+  {
+   "product": "Baseus USB-C Car Charger 160W (TZCCZM-0G, 2C1A)",
+   "label": "Timed single-port bench output",
+   "value": "100 W for 27 min before shutdown, 80 W for the full 30 min",
+   "source": "https://www.tinkervault.com/usb-power-sources/car-pd-chargers",
+   "source_title": "Best USB-C PD/PPS car chargers: review and tests",
+   "read": "2026-12-15",
+   "note": "Tinker Vault tested the 160 W QC5 three-port version at 21–23 °C. The test entry gives no regional SKU or publication date."
+  },
+  {
+   "product": "Baseus USB-C Car Charger 160W (TZCCZM-0G, 2C1A)",
+   "label": "Exact US store listing",
+   "value": "$29.99 USD, sold out",
+   "source": "https://www.baseus.com/products/usb-c-car-charger-160w",
+   "source_title": "Baseus USB-C Car Charger 160W",
+   "read": "2026-12-15",
+   "note": "Baseus US identifies SKU TZCCZM-0G and shows it as sold out. The price was displayed for an unavailable item."
+  },
+  {
+   "product": "general",
+   "label": "USB Power Delivery breakpoint",
+   "value": "100 W at 20 V / 5 A",
+   "source": "https://www.usb.org/sites/default/files/2021-05/USB%20PG%20USB%20PD%203.1%20DevUpdate%20Announcement_FINAL.pdf#page=1",
+   "source_title": "USB Power Delivery Specification Revision 3.1 Developer Update",
+   "read": "2026-12-15",
+   "note": "The USB Promoter Group identifies 20 V with a 5 A USB-C cable as the 100 W tier. It adds 28 V for power above 100 W."
+  }
+ ],
+ "unsourced": [
+  "A documented hold time at exactly 100 W on the UGREEN EC706, including with a phone on USB-C3. The US listing and manual give ratings and Techtest gives a timed 140 W run.",
+  "An exact DC input voltage for ChargerLAB’s full AOHi AOC-S009 laptop charge trace. The separately labeled compatibility test specifies 24 V.",
+  "A regional SKU in the named Baseus 160W load tests. The US store and manual identify the retail product. The two testers identify the 160 W three-port version by its design and specs.",
+  "A named sustained-output test for Eaton U280-C02-100W. Eaton’s saved US URL did not open. The manufacturer datasheet and UK listing opened and give rated output.",
+  "Two saved UGREEN Black Friday URLs and the UGREEN Lab 130W URL did not open. The canonical UGREEN US pages and the cited 145W variant opened. The two FDA PDFs in the saved search also did not open."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

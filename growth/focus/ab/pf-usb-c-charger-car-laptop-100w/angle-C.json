@@ -1,0 +1,239 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that ChargerLAB measured 129.15 W from the AOHi AOC-S009’s USB-C1 into a 16-inch MacBook Pro with M4 Pro on a 24 V supply.",
+ "standout": 3,
+ "standout_why": "The cited Baseus 160W and UGREEN 130W and 145W listings give charger-side ratings. Dash & Drive gives the Anker’s 100 W port rating and repeats a MacBook charge-time claim. Eaton’s datasheet gives port ratings. None of those sources identifies the AOHi pairing or measures that MacBook above the shopper’s 100 W threshold. Compared on 2026-12-15: https://www.baseus.com/products/usb-c-car-charger-160w, https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger, https://us.ugreen.com/products/ugreen-145w-car-charger-retractable-cable?variant=41861453021246, https://dashanddrive.com/charging/best-usb-c-car-chargers, https://assets.tripplite.com/product-pdfs/en/u280c02100w.pdf.",
+ "decides": "Pick the AOHi AOC-S009 for the tested 16-inch M4 Pro MacBook on a suitable 24 V supply. For a 12 V vehicle that meets UGREEN’s outlet guidance, the EC706 is the better-documented 140 W alternative, with a 100 W laptop allocation when exactly one other port is used. For a lower-cost 100 W rating, the UGREEN CD293 includes the right cable, but Michael Barton’s sample dropped to about 45 W after five minutes at 100 W. Read 2026-12-15: https://www.chongdiantou.com/archives/1767169493984.html, https://us.ugreen.com/products/35027, https://manuals.plus/asin/B0CPF4RDFQ.pdf#page=8, https://techtest.org/ugreen-ec706-150w-kfz-ladegeraet-test-kfz-ladegeraet-mit-140-w-usb-c-port/, https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger, https://techtest.org/das-ugreen-cd293-130-w-kfz-ladegeraet-im-test/.",
+ "candidates": [
+  "AOHi The Future AI 170W Car Charger (AOC-S009)",
+  "UGREEN 150W USB-C Car Charger (EC706, US item 35027)",
+  "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+  "UGREEN 130W USB-C Car Charger (CD293)",
+  "Anker Nano Car Charger 167.5W (A2737)",
+  "Eaton Tripp Lite U280-C02-100W",
+  "Baseus USB-C Car Charger 160W (TZCCZM-0G)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "100 W USB Power Delivery breakpoint",
+   "value": "20 V × 5 A = 100 W",
+   "source": "https://www.usb.org/sites/default/files/USB%20Active%20Cable%20Thermal%20Compliance%20Test%20Specification%20v0.92%20May%2015th.pdf#page=9",
+   "source_title": "USB-IF USB Active Cable Thermal Compliance Test Specification, draft 0.92",
+   "read": "2026-12-15",
+   "note": "This is the 100 W fixed-voltage tier. A 3 A cable at the same voltage carries 60 W."
+  },
+  {
+   "product": "general",
+   "label": "Apple’s 140 W cable paths by MacBook generation",
+   "value": "16-inch MacBook Pro, 2021 or later: 140 W adapter plus USB-C to MagSafe 3. November 2023 or later: Apple also lists a 140 W adapter plus a 240 W USB-C to USB-C cable.",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-15",
+   "note": "Apple documents the laptop-side fast-charge path using its adapter. Car-charger output and measured laptop draw are documented separately."
+  },
+  {
+   "product": "general",
+   "label": "Example vehicle outlet limit",
+   "value": "2012 Toyota RAV4: 12 V DC, 120 W maximum, equivalent to 10 A at 12 V",
+   "source": "https://assets.sia.toyota.com/publications/en/om-s/OM12V1QRG/pdf/2012%20RAV4.pdf#page=24",
+   "source_title": "Toyota 2012 RAV4 Quick Reference Guide",
+   "read": "2026-12-15",
+   "note": "The outlet cap gives the rating. A charger drawing power from this outlet cannot deliver 140 W."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Measured laptop pairing",
+   "value": "129.15 W into a 16-inch MacBook Pro with M4 Pro via USB-C1, on a 24 V supply",
+   "source": "https://www.chongdiantou.com/archives/1767169493984.html",
+   "source_title": "ChargerLAB review of the AOHi 170W AI display car charger",
+   "read": "2026-12-15",
+   "note": "ChargerLAB reports 27.22 V and 4.75 A on a POWER-Z KM003C after a PD 3.1 handshake. This is the reported meter reading for the tested pairing."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Laptop port, input and included accessories",
+   "value": "USB-C1 alone: 100 W at 20 V/5 A or 140 W at 28 V/5 A. Input: 12–24 V DC. Total rating: 170 W.",
+   "source": "https://iaohi.com/products/aohi-the-future-ai-pd-gan-170w-3-port-fast-car-charger",
+   "source_title": "AOHi The Future AI PD GaN+ 170W 3-Port LED Display Fast Car Charger",
+   "read": "2026-12-15",
+   "note": "The US 170W variant lists the charger and manual in the box. Supply the appropriate 5 A cable for 100 W or the laptop’s 140 W cable path for Extended Power Range."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Advertised power profiles at 12 V and 24 V",
+   "value": "C1 advertises 20 V/5 A and 28 V/5 A at both inputs. C2 tops out at 12 V/3 A fixed and 3.3–11 V/3 A PPS on 12 V input, versus 20 V/3.5 A fixed and 3.3–11 V/5 A PPS on 24 V input.",
+   "source": "https://www.chongdiantou.com/archives/1767169493984.html",
+   "source_title": "ChargerLAB review of the AOHi 170W AI display car charger",
+   "read": "2026-12-15",
+   "note": "ChargerLAB read the port profiles. C2’s fixed-voltage ceiling therefore changes from 36 W to 70 W. These are protocol readings, separate from device draw."
+  },
+  {
+   "product": "AOHi The Future AI 170W Car Charger (AOC-S009)",
+   "label": "Simultaneous output on AOHi’s packaging",
+   "value": "C1 + C2: 100 W + 70 W. C1 + USB-A: 100 W + 36 W. All three: C1 100 W and C2 + USB-A share 25 W.",
+   "source": "https://www.chargerlab.com/teardown-of-aohi-the-future-ai-pd-gan-170w-3-port-led-display-fast-car-charger-aoc-s009",
+   "source_title": "ChargerLAB teardown of the AOHi AOC-S009",
+   "read": "2026-12-15",
+   "note": "These are packaging ratings transcribed by ChargerLAB. Its profile tests show the 70 W C2 profile at 24 V input and lower C2 profiles at 14 V."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706, US item 35027)",
+   "label": "Laptop port and vehicle exclusion",
+   "value": "USB-C2 alone: up to 140 W USB PD 3.1. Input: 12–24 V. UGREEN calls for a 20 A vehicle fuse for the full 150 W total.",
+   "source": "https://us.ugreen.com/products/35027",
+   "source_title": "UGREEN 150W USB C Car Charger",
+   "read": "2026-12-15",
+   "note": "UGREEN warns that a lower-rated fuse may blow. The 20 A guidance is tied to the full charger rating. Dealectric slug ugreen-150w-usb-c-car-charger-4-port."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706, US item 35027)",
+   "label": "Laptop port profiles and MacBook cable path",
+   "value": "USB-C2: 100 W at 20 V/5 A or 140 W at 28 V/5 A. UGREEN specifies the original USB-C to MagSafe cable for its 16-inch MacBook Pro 140 W example.",
+   "source": "https://www.hellasdigital.gr/index.php?attachment_id=4191&dispatch=attachments.getfile#page=1",
+   "source_title": "UGREEN EC706 150W 4-Port GaN Fast Car Charger specification sheet",
+   "read": "2026-12-15",
+   "note": "The maker’s EC706 sheet is hosted by a distributor. Apple’s generation-specific documentation covers the additional 240 W USB-C cable route on eligible models."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706, US item 35027)",
+   "label": "Laptop port with a second or third device",
+   "value": "C2 100 W with C1 or C3 at 30 W, or with USB-A at 22.5 W. C2 drops to 90 W in the published three- and four-output combinations that use it.",
+   "source": "https://manuals.plus/asin/B0CPF4RDFQ.pdf#page=8",
+   "source_title": "UGREEN 150W USB C Car Charger Instruction Manual, charging-allocation diagram",
+   "read": "2026-12-15",
+   "note": "The diagram shows 130 W total with a second USB-C device and 122.5 W total with USB-A. UGREEN’s separate maximum total rating is 150 W."
+  },
+  {
+   "product": "UGREEN 150W USB-C Car Charger (EC706, US item 35027)",
+   "label": "12 V capability and sustained load",
+   "value": "Full power is available at 12 V input in Techtest’s check. In its sustained 140 W test, USB-C2 dropped to 65 W after about one hour.",
+   "source": "https://techtest.org/ugreen-ec706-150w-kfz-ladegeraet-test-kfz-ladegeraet-mit-140-w-usb-c-port/",
+   "source_title": "Techtest’s UGREEN EC706 150W car charger test",
+   "read": "2026-12-15",
+   "note": "Michael Barton also reports that a load around 100 W appeared sustainable. The review gives no timed endurance figure at 100 W."
+  },
+  {
+   "product": "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+   "label": "US variant’s laptop socket and reel limits",
+   "value": "USB-C2 alone: 100 W at 20 V/5 A. Built-in reel alone: 60 W at 20 V/3 A. Vehicle input: 12–24 V DC.",
+   "source": "https://us.ugreen.com/products/ugreen-145w-car-charger-retractable-cable?variant=41861453021246",
+   "source_title": "UGREEN Nexode Car Charger 145W with Retractable USB-C Cable",
+   "read": "2026-12-15",
+   "note": "Use a separate 5 A cable on the US model’s C2 socket for 100 W. Dealectric slug ugreen-nexode-145w-retractable-car-charger."
+  },
+  {
+   "product": "UGREEN Nexode 145W Retractable Car Charger (EC604)",
+   "label": "Laptop and phone via the built-in reel",
+   "value": "C2 + reel: 100 W + 45 W, 145 W total. All four outputs: C2 65 W, reel 45 W, C1 7.5 W, USB-A 7.5 W.",
+   "source": "https://us.ugreen.com/products/ugreen-145w-car-charger-retractable-cable",
+   "source_title": "UGREEN Nexode Car Charger 145W with Retractable USB-C Cable",
+   "read": "2026-12-15",
+   "note": "The US product listing gives both combinations explicitly. The four-device configuration falls below the laptop threshold."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293)",
+   "label": "Laptop port and simultaneous device limits",
+   "value": "C2 alone: 100 W at 20 V/5 A. C2 + C1: 100 W + 30 W. C2 + USB-A: 100 W + up to 22.5 W with SCP. All three: C2 100 W, C1 12 W, USB-A 12 W.",
+   "source": "https://m.media-amazon.com/images/I/91NFTnE6lVL.pdf#page=1",
+   "source_title": "UGREEN CD293 Fast Car Charger Set User Manual",
+   "read": "2026-12-15",
+   "note": "UGREEN rates input at 12–24 V DC, 14.6 A maximum, and total output at 130 W. The same manual says full-load overheating reduces the total budget to about 95 W until the unit cools."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293)",
+   "label": "Exact US variant and supplied cable",
+   "value": "$22.42 USD, in stock, variant 39964081029182, with a 3.3 ft 100 W USB-C cable",
+   "source": "https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger",
+   "source_title": "UGREEN 130W USB-C Car Charger",
+   "read": "2026-12-15",
+   "note": "UGREEN US and the Shopify product check agree on the displayed price. Shopify calls the variant Only Charger. UGREEN’s itemized box contents explicitly include the cable. Partner program cj:ugreen."
+  },
+  {
+   "product": "UGREEN 130W USB-C Car Charger (CD293)",
+   "label": "Measured sustained output",
+   "value": "100 W for about 5 minutes, then approximately 45 W",
+   "source": "https://techtest.org/das-ugreen-cd293-130-w-kfz-ladegeraet-im-test/",
+   "source_title": "Techtest’s UGREEN CD293 130W car charger test",
+   "read": "2026-12-15",
+   "note": "Michael Barton’s load test on the CD293. The result limits what the advertised laptop port rating establishes about sustained charging."
+  },
+  {
+   "product": "Anker Nano Car Charger 167.5W (A2737)",
+   "label": "Laptop port and exact 2021 MacBook pairing",
+   "value": "USB-C1: 100 W at 20 V/5 A. Anker specifies USB-C to MagSafe 3 for the 2021 16-inch MacBook Pro to reach that port maximum.",
+   "source": "https://device.report/m/8705ca2ee1a998adac2d1867275ab0ca41e001fb4a48e35204b98bb0788c2c0b",
+   "source_title": "Anker A2737 Nano Car Charger User Guide",
+   "read": "2026-12-15",
+   "note": "Anker’s manual also lists 12 V/18.2 A or 24 V/9.2 A input, 145 W maximum across two ports, and 167.5 W maximum across three."
+  },
+  {
+   "product": "Anker Nano Car Charger 167.5W (A2737)",
+   "label": "Measured Framework Laptop 16 pairing",
+   "value": "Approximately 90 W for 6 minutes 38 seconds before output cut out",
+   "source": "https://techtest.org/anker-vs-ugreen-und-baseus-der-anker-a2737-nano-car-charger-1675-w-im-test/",
+   "source_title": "Techtest’s Anker A2737 Nano Car Charger test",
+   "read": "2026-12-15",
+   "note": "Michael Barton tested a Framework Laptop 16. The reading describes that pairing and test run."
+  },
+  {
+   "product": "Anker Nano Car Charger 167.5W (A2737)",
+   "label": "US listing price",
+   "value": "$53.99 USD displayed and in stock",
+   "source": "https://www.anker.com/products/a2737",
+   "source_title": "Anker Nano Car Charger (167.5W, 3 Ports)",
+   "read": "2026-12-15",
+   "note": "Anker’s page separately advertises an auto-applied $19 offer. The price here is the displayed product price."
+  },
+  {
+   "product": "Eaton Tripp Lite U280-C02-100W",
+   "label": "Interchangeable laptop ports when used alone",
+   "value": "Either USB-C port alone: 100 W at 20 V/5 A. Both ports: 50 W + 50 W or 65 W + 35 W. Input: 12 V DC.",
+   "source": "https://assets.tripplite.com/product-pdfs/en/u280c02100w.pdf",
+   "source_title": "Eaton Tripp Lite U280-C02-100W product datasheet",
+   "read": "2026-12-15",
+   "note": "The package lists the charger and requires separately supplied USB-C cables. Plugging in a second device takes the laptop below 100 W."
+  },
+  {
+   "product": "Eaton Tripp Lite U280-C02-100W",
+   "label": "US seller terms",
+   "value": "$34.06 USD per unit, with a $100 minimum Eaton order",
+   "source": "https://selectumllc.com/i/eaton-u280-c02-100w",
+   "source_title": "Selectum Eaton U280-C02-100W product listing",
+   "read": "2026-12-15",
+   "note": "Selectum lists the exact Eaton part number. Its inventory date predates this research."
+  },
+  {
+   "product": "Baseus USB-C Car Charger 160W (TZCCZM-0G)",
+   "label": "Input-specific port limits and US stock",
+   "value": "C1: 100 W at 20 V/5 A, including on 12 V vehicle input. C2’s 15 V and 20 V modes require 24 V input. Rated three-port split: 100 W + 30 W + 30 W. US store sold out.",
+   "source": "https://www.baseus.com/products/usb-c-car-charger-160w",
+   "source_title": "Baseus USB-C Car Charger 160W",
+   "read": "2026-12-15",
+   "note": "Baseus supplies a 100 W USB-C cable. Its table lists PD 3.0 on C1, while a separate note attributes the 100 W claim to QC5. The US store’s unavailable SKU is a comparison item."
+  },
+  {
+   "product": "UGREEN 69W USB-C Car Charger",
+   "label": "Excluded for falling below the threshold",
+   "value": "65 W maximum USB-C PD output to one device",
+   "source": "https://us.ugreen.com/products/ugreen-69w-usb-c-car-charger",
+   "source_title": "UGREEN 69W USB C Car Charger",
+   "read": "2026-12-15",
+   "note": "UGREEN also lists a 20 W PD port. Neither USB-C port reaches the shopper’s 100 W threshold."
+  }
+ ],
+ "unsourced": [
+  "I looked for a clean 12 V device-draw measurement for the exact AOHi and M4 Pro pairing. ChargerLAB’s text explicitly identifies 24 V for the 129.15 W result and gives another, inconsistent figure in the same section. I used the explicitly described meter reading and left the ambiguous figure out.",
+  "I looked for the AOHi AOC-S009’s minimum vehicle outlet current for 100 W and 140 W in its US listing, manual and ChargerLAB reports. The published input-voltage range and port profiles do not establish those minimum current figures.",
+  "I checked the UGREEN EC706 US listing, the maker’s specification sheet and Techtest for an explicit EPR rating for the included 3.3 ft charging cable. I used UGREEN’s documented MagSafe cable path for the 140 W pairing and left the bundled cable’s power rating out.",
+  "The Amazon listing for the Anker at https://www.amazon.com/dp/B0CZ7BL16W was inaccessible in the browser on 2026-12-15. The Amazon checker retrieved the exact product title and returned no price, so there is no Amazon price or price comparison.",
+  "Two saved UGREEN 145W Black Friday URLs returned access errors, and the named Shopify checker returned HTTP 404 for the variant URL. The current US 145W product and cited variant pages were readable. The saved UGREEN Lab and Eaton US result URLs were also inaccessible. Eaton’s maker datasheet was readable and used for the Eaton findings."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the iPhone 17 Pro Max falls back to 9 V when the charger lacks a 15 V profile, or shows ChargerLAB’s measured consequence: 38 minutes to half charge on its 9 V run versus 20 minutes on its 15 V runs.",
+ "standout": 2,
+ "standout_why": "Apple’s store gives the 20-minute result and its safety guide lists the adapter’s outputs. TechRadar attributes the speed to SPR AVS, WIRED gives wattage guidance, and The Apple Charging Situation discusses 15 V for the iPhone Duo. The Reddit comparison gives battery percentages for the base iPhone 17, and SFGATE reports an Anker charging time. None of those pages connects the iPhone 17 Pro Max’s 9 V fallback to the measured time penalty. Compared on 2026-12-15. [Apple store](https://www.apple.com/shop/product/mgkn4am/a/40w-dynamic-power-adapter-with-60w-max) [Apple safety guide](https://support.apple.com/guide/iphone/important-safety-information-iph301fc905/ios) [TechRadar](https://www.techradar.com/phones/iphone/youre-going-to-need-a-new-charger-to-get-the-fastest-possible-iphone-17-pro-charging-speeds) [WIRED](https://www.wired.com/story/best-iphone-charger/) [The Apple Charging Situation](https://randsinrepose.com/guides/apple-charging-guide.pdf) [Reddit comparison](https://www.reddit.com/r/iPhoneWale/comments/1r4eewl/compared_25w_45w_charging/) [SFGATE](https://www.sfgate.com/shopping/article/anker-nano-45w-smart-charger-deal-21339601.php)",
+ "decides": "Keep Apple’s 40 W Dynamic Power Adapter as the timed pick for the iPhone 17 family. For an alternative, check whether the USB-C port the phone will actually use offers a fixed 15 V profile with enough current. Satechi specifies 15 V at 3 A on its single port, and INIU specifies it on either USB-C port used alone. When both INIU USB-C ports are occupied, only C1’s power allocation clears Apple’s 40 W threshold. These are profile matches pending timed head-to-head testing. [Apple fast-charge requirements](https://support.apple.com/en-us/102574) [ChargerLAB test](https://www.chargerlab.com/charging-review-of-iphone-17-pro-max) [Satechi manual](https://support.satechi.com/hc/en-us/articles/54443765647259-User-Manual-OntheGo-45W-Charger-with-60W-Max-ST-COTG45S-ST-COTG45B-ST-COTG45P-ST-COTG45Y) [INIU specifications](https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c). All read 2026-12-15.",
+ "candidates": [
+  "Apple 40W Dynamic Power Adapter with 60W Max",
+  "Satechi OntheGo 45W Charger with 60W Max",
+  "INIU Cougar A11-E1 100W",
+  "UGREEN Nexode Air 45W USB-C Charger"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "iPhone 17 family wired fast-charge requirement",
+   "value": "Up to 50% in around 20 min with a 40 W or higher adapter",
+   "source": "https://support.apple.com/en-us/102574",
+   "source_title": "Fast charge your iPhone",
+   "read": "2026-12-15",
+   "note": "Apple specifies the target for iPhone 17, 17 Pro and 17 Pro Max. Apple’s July 2025 test used drained preproduction phones, a USB-C Charge Cable and the 40 W Dynamic Power Adapter A3351. Apple gives separate 60 W-capable USB-PD 3.2 AVS guidance for comparable third-party adapters for the iPhone 18 Pro models and iPhone Duo."
+  },
+  {
+   "product": "general",
+   "label": "iPhone 17 Pro Max voltage fallback and measured time to half charge",
+   "value": "About 15 V and 20 min versus about 9 V and 38 min",
+   "source": "https://www.chargerlab.com/charging-review-of-iphone-17-pro-max",
+   "source_title": "Charging Review of iPhone 17 Pro Max",
+   "read": "2026-12-15",
+   "note": "ChargerLAB reports that the phone defaults to 9 V without a 15 V adapter profile. The lab’s Apple 40 W Dynamic, 70 W and 140 W runs started near 15 V, reached about 37 W early and hit 50% at 20 minutes. The Apple 20 W run started near 9 V, drew about 17 W early and hit 50% at 38 minutes. ChargerLAB used a 25 °C chamber for the Dynamic adapter run."
+  },
+  {
+   "product": "general",
+   "label": "Base iPhone 17 using standard USB-C PD",
+   "value": "50% in 19 min with the tested Apple 70 W adapter at 15 V",
+   "source": "https://www.notebookcheck.net/iPhone-17-charging-test-shows-negligible-improvement-with-Apple-s-new-40-W-charger.1158762.0.html",
+   "source_title": "iPhone 17 charging test shows negligible improvement with Apple’s new 40 W charger",
+   "read": "2026-12-15",
+   "note": "Notebookcheck reports ChargerLAB’s base-model test. The 70 W adapter reached a 36.7 W peak and matched the 19-minute result of the 40 W Dynamic adapter. Notebookcheck reports that the base model used standard USB-C PD in this test."
+  },
+  {
+   "product": "general",
+   "label": "Fixed PD and SPR AVS are separate advertised capabilities",
+   "value": "Fixed 15 V profile and separate 15 V and 20 V SPR AVS current fields",
+   "source": "https://www.usb.org/sites/default/files/USB-C%20Source%20Power%20Test%20Specification%20V1.2%202026%2011%2004.pdf#page=28",
+   "source_title": "USB-IF USB-C Source Power Test Specification v1.2",
+   "read": "2026-12-15",
+   "note": "USB-IF’s sample source capabilities list the fixed 15 V profile separately from SPR AVS. The SPR AVS maximum operating current comes from the corresponding fields in the source capabilities message."
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "label": "Apple-rated single-port output",
+   "value": "40 W sustained, 60 W maximum",
+   "source": "https://support.apple.com/guide/iphone/important-safety-information-iph301fc905/ios",
+   "source_title": "Important safety information for iPhone",
+   "read": "2026-12-15",
+   "note": "Apple lists one USB-C port with AVS at 9–15 V / 2.67 A or 15–20 V / 2 A, with 3 A Dynamic Power in each band. It also lists fixed 9 V / 3 A and 5 V / 3 A."
+  },
+  {
+   "product": "Apple 40W Dynamic Power Adapter with 60W Max",
+   "label": "US store price",
+   "value": "$39.00 USD",
+   "source": "https://www.apple.com/shop/product/mgkn4am/a/40w-dynamic-power-adapter-with-60w-max",
+   "source_title": "40W Dynamic Power Adapter with 60W Max",
+   "read": "2026-12-15",
+   "note": "US listing MGKN4AM/A. The adapter is sold separately from the USB-C cable."
+  },
+  {
+   "product": "Satechi OntheGo 45W Charger with 60W Max",
+   "label": "Fixed PD profile on the US model’s single USB-C port",
+   "value": "15 V / 3 A = 45 W",
+   "source": "https://support.satechi.com/hc/en-us/articles/54443765647259-User-Manual-OntheGo-45W-Charger-with-60W-Max-ST-COTG45S-ST-COTG45B-ST-COTG45P-ST-COTG45Y",
+   "source_title": "User Manual – OntheGo 45W Charger with 60W Max",
+   "read": "2026-12-15",
+   "note": "Satechi rates the port at 45 W sustained, with a 60 W burst at 20 V / 3 A. The manual separately lists PD 3.2 AVS at 9–15 V / 3 A and 15–20 V / 2.25 A with 3 A Dynamic Power, plus PPS at 5–21 V / 3 A. The shopper supplies a USB-C cable."
+  },
+  {
+   "product": "Satechi OntheGo 45W Charger with 60W Max",
+   "label": "US store price",
+   "value": "$29.99 USD",
+   "source": "https://satechi.com/products/onthego-45w-charger-with-60w-max",
+   "source_title": "OntheGo 45W Charger with 60W Max",
+   "read": "2026-12-15",
+   "note": "US / Citrus, ST-COTG45Y-US. The Shopify variant was available at the listed price. The page labels the price early access."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Fixed PD profile and two-USB-C power split",
+   "value": "Either USB-C port alone: 15 V / 3 A = 45 W, up to 100 W at 20 V / 5 A. C1 + C2: 70 W + 30 W, 100 W total.",
+   "source": "https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c",
+   "source_title": "A11-E1 GaN Charger 100W 3-Port",
+   "read": "2026-12-15",
+   "note": "INIU publishes the solo profiles and simultaneous allocation separately. INIU lists PD 2.0, PD 3.0 and PPS, and specifies an included 100 W USB-C to USB-C cable."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "US store price",
+   "value": "$29.69 USD",
+   "source": "https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c?variant=44722936086706",
+   "source_title": "INIU Cougar A11 100W GaN Charger",
+   "read": "2026-12-15",
+   "note": "Shopify showed the US / Black / 1 Pack variant available at $29.69, reduced from $32.99."
+  },
+  {
+   "product": "UGREEN Nexode Air 45W USB-C Charger",
+   "label": "Independent profile and sustained-load test",
+   "value": "Fixed 15 V / 3 A. Output fell from 45 W to 40 W after 30 min.",
+   "source": "https://www.smartzone.de/ugreen-nexode-air-ultra-test/",
+   "source_title": "Ugreen Nexode Air – ultra kompakte 1-Port Ladegeräte mit 45W & 65W im Test",
+   "read": "2026-12-15",
+   "note": "Smartzone reviewer Jan measured the reduction at 22 °C under a sustained power-station load on the European sample. He lists PPS at 5–11 V / 4.5 A and reports SPR AVS support on that sample. The load test supplies no iPhone charging time."
+  },
+  {
+   "product": "UGREEN Nexode Air 45W USB-C Charger",
+   "label": "US store price and rated output",
+   "value": "$24.99 USD, 45 W",
+   "source": "https://us.ugreen.com/products/nexode-air-usb-c-charger-45w-gan-foldable-plug",
+   "source_title": "UGREEN Nexode Air USB-C Charger (45W, GaN, Foldable Plug)",
+   "read": "2026-12-15",
+   "note": "Space Gray US foldable-plug variant, Shopify ID 42776608079934, was available."
+  },
+  {
+   "product": "Belkin BoostCharge Dual USB-C PD Wall Charger 40W",
+   "label": "Excluded by the per-port cutoff",
+   "value": "20 W per USB-C port, 40 W total",
+   "source": "https://www.belkin.com/p/dual-usb-c-pd-wall-charger-40w/WCB006dqWH.html",
+   "source_title": "BoostCharge 40W Dual USB-C PD Wall Charger",
+   "read": "2026-12-15",
+   "note": "Belkin’s WCB006dqWH gives one phone a maximum of 20 W, below Apple’s 40 W adapter threshold for the iPhone 17 family’s 20-minute target."
+  }
+ ],
+ "unsourced": [
+  "I looked for a timed iPhone 17-family comparison using the exact US Satechi, INIU and UGREEN models in their US listings, documentation and named reviews. The sources yielded output profiles and load measurements, so the three remain profile matches.",
+  "I looked for the exact fixed 15 V current advertised by INIU C1 with C2 occupied. INIU publishes the 70 W + 30 W split and the separate solo profiles. The simultaneous 15 V current is omitted.",
+  "I looked for a protocol capture from the exact US UGREEN Space Gray variant. UGREEN’s US listing gives its rated wattage and the Smartzone protocol capture is from a European sample.",
+  "The Hitfar sell sheet and the Petersun video were inaccessible on 2026-12-15. YouTube exposed no transcript for the ChargerLAB teardown, so I read its companion article. These limits apply to the comparison of the saved results. https://hitfarcdn.azureedge.net/sales-assets/15-13718-sellsheet.pdf https://www.youtube.com/watch?v=0fvV46KyOxs https://www.youtube.com/watch?v=0o8Izjbzx7g https://www.chargerlab.com/teardown-of-apple-40w-dynamic-power-adapter-with-60w-max-video/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
