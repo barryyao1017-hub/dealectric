@@ -14041,6 +14041,23 @@ PRODUCTS = [
  "fit": 'It suits J1772 drivers who already have a suitable NEMA 14-50 outlet and want app scheduling and enough cable to reach across a garage or driveway. A household that needs charging to adjust automatically as appliances draw power should choose the hardwired Autel AC Single LoadAware 50A with Dual CT in J1772, which includes two sensors that track household demand.',
  "caveats": ['Autel’s US store showed the Dark Gray charger in stock for regular orders on 2026-12-15. Autel generally processes orders in 1–2 business days.', 'The box includes the charger with its NEMA 14-50 plug and J1772 cable, a wall dock, mounting hardware, a quick reference guide, and amperage labels. The wall receptacle, NACS adapter, and optional floor pedestal are separate.', 'RFID cards are separate from the standard box. On 2026-12-15, Autel advertised a free two-pack as a separate promotional gift with a ship window of up to 30 days.']},
 
+{"slug": 'iniu-a11-e1-cougar-100w-gan-charger',
+ "brand": 'INIU',
+ "program": 'awin:iniu',
+ "category": 'usb-c-charger',
+ "name": 'INIU Cougar A11 100W GaN Wall Charger (A11-E1)',
+ "model": 'A11-E1',
+ "url": 'https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c?variant=44722936086706',
+ "price": 29.69,
+ "list_price": 32.99,
+ "verified": '2026-12-15',
+ "specs": [('US price, Black one-pack', '$29.69 in stock ($32.99 compare-at)'), ('One USB-C device', 'Up to 100 W (20 V at 5 A) from either USB-C port used alone'), ('Two USB-C devices', 'Up to 70 W on USB-C1 and 30 W on USB-C2'), ('One USB-C device plus USB-A', 'Up to 70 W on the USB-C port in use and 22.5 W on USB-A'), ('All three ports in use', 'Up to 45 W on USB-C1, 30 W on USB-C2, and 22.5 W on USB-A'), ('USB-C charging modes', 'USB PD 2.0/3.0 and PPS. Fixed profiles on either USB-C port are 5, 9, 12, and 15 V at 3 A, and 20 V at 5 A.'), ('Ports', '2× USB-C and 1× USB-A, usable together'), ('Plug and input', 'Foldable US wall plug, 100–240 V AC, 50/60 Hz, 1.8 A max'), ('Included cable', 'One 100 W USB-C to USB-C cable with an e-marker')],
+ "warranty": 'INIU Care covers eligible quality issues and manufacturing defects for 3 years from purchase, with proof of purchase and lifetime technical support. Policy checked 2026-12-15.',
+ "returns": 'INIU accepts eligible undamaged items for a full refund within 30 days of purchase, with original packaging, all accessories, and proof of purchase. Buyers pay return shipping for change-of-mind returns. INIU covers shipping for quality issues and offers a refund or replacement for those issues within 30 days of receipt. Policy checked 2026-12-15.',
+ "summary": 'The INIU Cougar A11 is a foldable US wall charger rated for 100 W from either USB-C port alone. With both USB-C ports in use, INIU rates USB-C1 at 70 W and USB-C2 at 30 W. Smartzone reviewer Jan measured a drop from 100 W to 90 W after an average of 35 minutes under a constant load.',
+ "fit": 'It suits a 65–70 W USB-C laptop on USB-C1 and a phone on USB-C2. Shoppers who need to charge two laptops at up to 100 W each at the same time should choose the UGREEN Nexode 200W 4-Port Charger.',
+ "caveats": ['Adding a third device drops the USB-C1 laptop port to 45 W.', 'The phone draws power according to its negotiated charging mode. With both USB-C ports in use, Smartzone measured USB-C2 offering PPS at 5–11 V and up to 3 A.', 'The box contains the charger, one 100 W USB-C cable, and a user manual. A second device needs its own cable, and using the USB-A port requires a separate USB-A cable.', 'INIU generally estimates 2–8 business days for delivery, including about one business day for order processing.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
