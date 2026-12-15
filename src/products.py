@@ -14024,6 +14024,23 @@ PRODUCTS = [
  "fit": 'A fixed camp setup that uses one refrigeration temperature and needs a specified solar input.',
  "caveats": ['The Fridge Only variant requires an external power source.', 'The public Christmas Sale price puts this variant under $300.']},
 
+{"slug": 'autel-ac-lite-home-40a-j1772',
+ "brand": 'Autel Energy',
+ "program": 'awin:autelenergy',
+ "category": 'ev-charger',
+ "name": 'Autel AC Lite Home 40A EV Charger, J1772, NEMA 14-50, Dark Gray',
+ "model": 'MAXI US AC LW10-N14',
+ "url": 'https://store.autelenergy.com/products/ac-lite-home-40a-ev-charger?variant=47829030469952',
+ "price": 375.0,
+ "list_price": 598.0,
+ "verified": '2026-12-15',
+ "specs": [('Continuous output', 'Up to 40 A, or 9.6 kW at 240 V. The vehicle’s onboard AC charger may draw less.'), ('Adjustable current', '6–40 A in the Autel Charge app'), ('Vehicle connector', 'SAE J1772 for compatible EVs and plug-in hybrids. NACS vehicles require a compatible AC adapter.'), ('Outlet and circuit', 'NEMA 14-50 plug-in, 208/240 V AC. Full 40 A output requires a dedicated 50 A circuit.'), ('Charging cable', '25 ft'), ('Panel load management', 'Autel’s FAQ rules out whole-home automatic load management. Autel gives conflicting guidance on power sharing between chargers.'), ('Charger price before installation', '$375 at Autel’s US store on 2026-12-15, with a $598 compare-at price'), ('Local incentives', 'ENERGY STAR certified as MAXI US AC LW10-N14. Eligibility depends on whether the local program accepts this exact model.'), ('App and connectivity', 'Wi-Fi and Bluetooth. The Autel Charge app schedules charging, adjusts current, sends notifications, and shows charging history.'), ('Indoor or outdoor use', 'IP65 / NEMA 4X enclosure, rated for −40 to 131 °F')],
+ "warranty": 'Autel’s US warranty policy gives the original purchaser 3 years from purchase for defects in materials or workmanship, with proof of purchase required. Autel may repair or replace the charger. Policy checked 2026-12-15.',
+ "returns": 'Autel requires advance authorization and a return request within 30 calendar days of delivery. For a change-of-mind return, the charger must be unused, uninstalled, and unactivated, with its original packaging and contents. The buyer pays return shipping and must return any promotional gift included with the purchase. Autel may provide a prepaid label for a verified defect, shipping damage, or an incorrect item. Policy checked 2026-12-15.',
+ "summary": 'At $375, the Autel AC Lite is a plug-in Level 2 charger with a 25 ft J1772 cable, app scheduling, and up to 40 A (9.6 kW at 240 V) on a suitable 50 A circuit. MotorTrend’s Eric Tingwall liked the grip of the rubber-coated handle and found the thicker cable could be cumbersome. He measured it at 24 ft 7 in long and 0.7 in across, and named the charger his budget pick for J1772 EVs at a historical test price of $319.',
+ "fit": 'It suits J1772 drivers who already have a suitable NEMA 14-50 outlet and want app scheduling and enough cable to reach across a garage or driveway. A household that needs charging to adjust automatically as appliances draw power should choose the hardwired Autel AC Single LoadAware 50A with Dual CT in J1772, which includes two sensors that track household demand.',
+ "caveats": ['Autel’s US store showed the Dark Gray charger in stock for regular orders on 2026-12-15. Autel generally processes orders in 1–2 business days.', 'The box includes the charger with its NEMA 14-50 plug and J1772 cable, a wall dock, mounting hardware, a quick reference guide, and amperage labels. The wall receptacle, NACS adapter, and optional floor pedestal are separate.', 'RFID cards are separate from the standard box. On 2026-12-15, Autel advertised a free two-pack as a separate promotional gift with a ship window of up to 30 days.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
