@@ -14108,6 +14108,22 @@ PRODUCTS = [
  "fit": 'A native-NACS EV and a verified 50 A NEMA 14-50 circuit where simple plug-in operation is the priority.',
  "caveats": ['Only NEMA 14-50 listed', '16 ft output cable', 'Select Plug & Play to get this variant']},
 
+{"slug": 'lectron-portable-level-2-40a-nacs-wifi',
+ "brand": 'Lectron',
+ "program": 'awin:lectron',
+ "category": 'ev-charger',
+ "name": 'Lectron Portable Level 2 NACS EV Charger, 40 A, Wi-Fi',
+ "model": 'LECHG14-50-40ATSLBLKUS-APP, WiFi-Enabled variant 41237056684078',
+ "url": 'https://ev-lectron.com/products/lectron-level-2-tesla-charger-240v-40-amp-nema-14-50-plug-16-ft-extension-cord-portable-electric-car-charger-for-tesla-compatible-with-all-tesla-models-x-y-3-s?variant=41237056684078',
+ "price": 279.99,
+ "verified": '2026-12-15',
+ "specs": [('Vehicle connector', 'Native NACS'), ('Wall plug', 'NEMA 14-50'), ('Maximum at 240 V', '40 A / 9.60 kW'), ('Cable', '16 ft'), ('Controls', 'Lectron app scheduling over Wi-Fi')],
+ "warranty": '2-year limited warranty under Lectron’s standard product policy.',
+ "returns": '30 days through Lectron. The buyer pays return shipping.',
+ "summary": 'The Wi-Fi version of Lectron’s 40 A portable charger adds scheduling through the Lectron app.',
+ "fit": 'A Model 3 owner who wants Lectron app scheduling and has an electrician-approved 50 A NEMA 14-50 circuit.',
+ "caveats": ['The fixed wall plug fits NEMA 14-50.', 'Check that the 16 ft cable reaches the charge port from the outlet.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
