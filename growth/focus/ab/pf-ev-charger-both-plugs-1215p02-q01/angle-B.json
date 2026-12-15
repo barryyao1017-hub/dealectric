@@ -1,0 +1,128 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that on one 240 V, 50 A circuit, the mixed-connector Grizzl-E Duo Connect can supply 38.4 kWh of AC energy to each car in the same eight-hour window, matching the combined energy a 40 A single-cable charger can supply with a cable swap halfway through.",
+ "standout": 3,
+ "standout_why": "Tesla’s [home-charging article](https://www.tesla.com/learn/universal-wall-connector-charges-any-ev?poe=vehicle-to-home-learn), [Mister Safety’s comparison](https://mistersafetyservices.com/services/ev-charger-installation/compare-home-chargers), [MotorTrend’s tests](https://www.motortrend.com/gear-reviews/best-home-ev-chargers) and [PlugRanked’s comparison](https://www.plugranked.com/charging/chargepoint-home-flex-vs-tesla-universal-wall-connector) cover connector fit and single-car output. [Watson’s](https://www.watsonschargingstations.com/blog/tesla-wall-connector-vs-chargepoint-vs-emporia-which-should-you-buy/) covers sharing across multiple Tesla Wall Connectors. [ChargePoint](https://www.chargepoint.com/home-charging) and [Emporia](https://shop.emporiaenergy.com/products/emporia-ev-charger?country=US&currency=USD&variant=44861001990399) give single-unit ratings. None of those pages calculates what each car can receive overnight on the same circuit. A separate [Plug & Pylon guide](https://plugandpylon.com/level-2-chargers/best-ev-charger-for-mixed-connectors), outside the saved results, gives the 20 A split and identifies the benefit of avoiding a cable swap. The eight-hour comparison quantifies when that benefit changes the pick. Sources read 2026-12-14.",
+ "decides": "Pick the Tesla Universal Wall Connector when the cars can take turns and the household wants a captive adapter. Pick the mixed-cable Grizzl-E Duo Connect when both cars need to stay plugged in and 38.4 kWh of AC energy per car covers the overnight target. If a cable swap and a separate AC adapter are acceptable, the EVIQO and Lectron pairing matches Tesla’s output on a 50 A circuit at a lower equipment price. The calculation assumes both cars can sustain the allocated current and have enough room in their batteries.",
+ "candidates": [
+  "Tesla Universal Wall Connector",
+  "Grizzl-E Duo Connect 40A (J1772 + NACS)",
+  "EVIQO EVIPOWER Gen 2 J1772 (EVIPOWER248J) + Lectron 80 A J1772-to-NACS AC adapter",
+  "ChargePoint Home Flex J1772 + compatible J1772-to-NACS AC adapter",
+  "Emporia Classic J1772 + compatible J1772-to-NACS AC adapter"
+ ],
+ "findings": [
+  {
+   "product": "Grizzl-E Duo Connect 40A (J1772 + NACS)",
+   "label": "Eight-hour energy per car with both connected",
+   "value": "38.4 kWh AC per car",
+   "source": "https://ecommerce-space.nyc3.digitaloceanspaces.com/Grrizzl_E_Duo_Connect_40_A_Technical_Brochure_2026_63e2495a61.pdf#page=1",
+   "source_title": "United Chargers Grizzl-E Duo Connect 40A Technical Brochure",
+   "read": "2026-12-14",
+   "note": "240 V × (40 A ÷ 2) × 8 h ÷ 1,000 = 38.4 kWh per car. Select one J1772 cable and one NACS cable. The maker specifies this automatic split on a 50 A circuit. The figure is AC energy at the vehicles’ inputs, before onboard charging losses."
+  },
+  {
+   "product": "Grizzl-E Duo Connect 40A (J1772 + NACS)",
+   "label": "Eight-hour energy on a 30 A circuit with both connected",
+   "value": "23.04 kWh AC per car",
+   "source": "https://ecommerce-space-prod-v2.nyc3.digitaloceanspaces.com/User_Guide_V1_2_3db4775f24.pdf#page=11",
+   "source_title": "Grizzl-E Duo Connect 40A User Guide",
+   "read": "2026-12-14",
+   "note": "240 V × (24 A ÷ 2) × 8 h ÷ 1,000 = 23.04 kWh per car. The installation manual specifies 24 A total on a dedicated 30 A circuit. Use only an installation the electrician approves. https://ecommerce-space-prod-v2.nyc3.digitaloceanspaces.com/Installation_Manual_V1_3_fff79d4ba2.pdf#page=9"
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "Eight-hour energy per car on a 50 A circuit, with one cable swap",
+   "value": "38.4 kWh AC per car",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html",
+   "source_title": "Tesla Universal Wall Connector Installation Manual — Circuit Breaker Rating / Maximum Output",
+   "read": "2026-12-14",
+   "note": "240 V × 40 A × 4 h ÷ 1,000 = 38.4 kWh per car. Hardwire the unit and give each car four hours. The single NACS handle docks with a captive J1772 adapter. https://www.tesla.com/learn/universal-wall-connector-charges-any-ev?poe=vehicle-to-home-learn"
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "Time to deliver the same total on a 60 A circuit",
+   "value": "6 h 40 min for both cars",
+   "source": "https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html",
+   "source_title": "Tesla Universal Wall Connector Installation Manual — Circuit Breaker Rating / Maximum Output",
+   "read": "2026-12-14",
+   "note": "76.8 kWh ÷ (240 V × 48 A ÷ 1,000) = 6 h 40 min. Assumes both cars can sustain 48 A and the cable is swapped after the first 38.4 kWh."
+  },
+  {
+   "product": "EVIQO EVIPOWER Gen 2 J1772 (EVIPOWER248J) + Lectron 80 A J1772-to-NACS AC adapter",
+   "label": "Eight-hour energy per car on a 50 A circuit, with one cable swap",
+   "value": "38.4 kWh AC per car",
+   "source": "https://m.media-amazon.com/images/I/C1xT-hResIL.pdf",
+   "source_title": "EVIQO EVIPOWER Gen 2 Installation Guide",
+   "read": "2026-12-14",
+   "note": "240 V × 40 A × 4 h ÷ 1,000 = 38.4 kWh per car. The exact 48 A-capable model is capped at 40 A when plugged into a NEMA 14-50 outlet. Use native J1772 for one car and a vehicle-approved J1772-to-NACS AC adapter for the other. EVIQO lists that adapter route, and Lectron rates this adapter up to 80 A AC. https://eviqo.io/products/eviqo_level2_ev_charger?variant=48026376339769 and https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp"
+  },
+  {
+   "product": "ChargePoint Home Flex J1772 + compatible J1772-to-NACS AC adapter",
+   "label": "Eight-hour energy per car on a 50 A circuit, with one cable swap",
+   "value": "38.4 kWh AC per car",
+   "source": "https://www.chargepoint.com/home-charging/home-flex",
+   "source_title": "ChargePoint Home Flex — Hardwired or Plug-In",
+   "read": "2026-12-14",
+   "note": "240 V × 40 A × 4 h ÷ 1,000 = 38.4 kWh per car. ChargePoint specifies 40 A on a 50 A circuit and a dedicated 70 A circuit for its full 50 A setting. Home Flex comes with a choice of one vehicle connector. ChargePoint lists Omni Port on its commercial CP6000. https://www.chargepoint.com/support/faqs"
+  },
+  {
+   "product": "Emporia Classic J1772 + compatible J1772-to-NACS AC adapter",
+   "label": "Eight-hour energy per car on a 50 A circuit, with one cable swap",
+   "value": "38.4 kWh AC per car",
+   "source": "https://cdn.emporiaenergy.com/products/c1/Classic-EV-Charger-Install-Guide-English-051226.pdf#page=13",
+   "source_title": "Emporia Classic EV Charger Installation Guide",
+   "read": "2026-12-14",
+   "note": "240 V × 40 A × 4 h ÷ 1,000 = 38.4 kWh per car. The manual specifies 40 A on a 50 A circuit. Emporia’s checklist permits a matching Level 2 AC adapter subject to vehicle compatibility. https://help.emporiaenergy.com/en/articles/13892787-pre-purchase-checklist"
+  },
+  {
+   "product": "EVIQO EVIPOWER Gen 2 J1772 (EVIPOWER248J) + Lectron 80 A J1772-to-NACS AC adapter",
+   "label": "Equipment total before installation and tax",
+   "value": "$344.99 USD",
+   "source": "https://eviqo.io/products/eviqo_level2_ev_charger?variant=48026376339769",
+   "source_title": "EVIQO US Store — J1772 EVIPOWER, Standard Warranty",
+   "read": "2026-12-14",
+   "note": "$299.00 for the standard-warranty EVIPOWER + $45.99 for the Lectron AC adapter = $344.99. Both variants were available in the makers’ stores. Records are eviqo-evipower-gen-2-j1772-48a and lectron-j1772-to-nacs-80a-ul2252. https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp"
+  },
+  {
+   "product": "Tesla Universal Wall Connector",
+   "label": "US maker-listed equipment price before installation and tax",
+   "value": "$720 USD",
+   "source": "https://shop.tesla.com/product/universal-wall-connector",
+   "source_title": "Tesla Shop — Universal Wall Connector",
+   "read": "2026-12-14",
+   "note": "Tesla Shop displayed an out-of-stock message. Best Buy displayed $720 for the exact Universal model with a purchase option. Lowe’s requested a location before showing price or availability. https://www.bestbuy.com/product/tesla-universal-wall-connector-level-2-hardwired-electric-vehicle-ev-charger-up-to-48a-24-white/6557478 and https://www.lowes.com/pd/Tesla-The-Tesla-Universal-Wall-Connector-is-the-most-convinient-home-charging-solution-for-all-major-EVs-with-a-built-in-J1772-adapter/5015062481"
+  },
+  {
+   "product": "ChargePoint Home Flex J1772 + compatible J1772-to-NACS AC adapter",
+   "label": "Charger-only price at Best Buy",
+   "value": "$599 USD",
+   "source": "https://www.bestbuy.com/product/charge-point-home-flex-level-2-wifi-nema-14-50-plug-electric-vehicle-ev-charger-gray/J3GTVLLF36/sku/10938581",
+   "source_title": "Best Buy — ChargePoint Home Flex NEMA 14-50, CPH50-NEMA14-50-L23",
+   "read": "2026-12-14",
+   "note": "Price for the J1772 plug-in model before an adapter, tax or installation."
+  },
+  {
+   "product": "Emporia Classic J1772 + compatible J1772-to-NACS AC adapter",
+   "label": "Charger-only price at Emporia",
+   "value": "$449 USD",
+   "source": "https://shop.emporiaenergy.com/products/emporia-ev-charger?country=US&currency=USD&variant=44861001990399",
+   "source_title": "Emporia US Store — Classic Level 2 EV Charger",
+   "read": "2026-12-14",
+   "note": "The selected black hardwired J1772 variant was in stock. Price excludes the adapter, tax and installation."
+  }
+ ],
+ "unsourced": [
+  "Exact mixed-cable Grizzl-E maker-store price and stock. The US configurator showed $599.99 with a dual-J1772 model number in the readable selection. The maker’s brochure identifies the J1772/NACS variants, and Abunda showed the exact white mixed unit as new and available, but the maker-store total for that selection could not be read. Checked 2026-12-14. https://grizzl-e.com/us/products/grizzl-e-duo-connect-40 and https://ecommerce-space.nyc3.digitaloceanspaces.com/Grrizzl_E_Duo_Connect_40_A_Technical_Brochure_2026_63e2495a61.pdf#page=2 and https://www.shopabunda.com/products/grizzl-e-duo-connect-40a-9-6-kw-level-2-ev-charger-ul-tested-and-certified-metal-case-indoor-outdoor-electric-car-smart-wall-charging-station-nema-14-50-j1772-nacs-white",
+  "Current Amazon US offer prices for Tesla Universal B0HJFFRSV1 and white Grizzl-E Duo Connect J1772/NACS B0GNMZ7Y9G. The Amazon checker returned matching product titles without a readable offer price on 2026-12-14. https://www.amazon.com/dp/B0HJFFRSV1 and https://www.amazon.com/dp/B0GNMZ7Y9G",
+  "Battery-side kWh and miles added. The shopper provided neither vehicle model, so the comparison uses AC energy at the vehicle input. Tesla’s installation manual and the US DOT charging guide describe the vehicle-dependent limits. Read 2026-12-14. https://energylibrary.tesla.com/docs/Public/Charging/WallConnector/Gen3/Install/UniversalWC/en-us/GUID-5CC6694C-47C9-4515-A156-A5B21EB81C88.html and https://www.transportation.gov/rural/ev/toolkit/ev-basics/charging-speeds",
+  "The saved Emporia V2X specification PDF could not be opened on 2026-12-14. The maker’s bidirectional product overview was accessible. https://www.emporiaenergy.com/V2X%20Charger%20Technical%20Specs.pdf and https://www.emporiaenergy.com/how-the-emporia-v2x-charger-works/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
