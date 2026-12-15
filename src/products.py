@@ -14092,6 +14092,22 @@ PRODUCTS = [
  "fit": 'It suits shoppers who use a number pad for work and want adjustable magnetic switches on gaming keys, with the option to install mechanical switches elsewhere. Shoppers who want more mouse room and factory-installed silent magnetic switches should consider the 75% GamaKay TK75 TMR with Phoenix V3 switches.',
  "caveats": ['Keychron’s US store marked Lime as backordered and orderable by preorder on 2026-12-15. Late December 2026 is the estimated shipping window.', 'Keychron lists compatible north-pole-down magnetic switches, including Wooting switches, Gateron KS-20 series and Gateron Double-Rail Magnetic Nebula V2. Adjustable actuation and Rapid Trigger apply only to magnetic keys.', 'The box includes the assembled keyboard with Lime switches and keycaps, alternate Windows keycaps, a USB-C cable, a USB-A to USB-C adapter, a USB-A 2.4 GHz receiver with an extension adapter, a keycap and switch puller, a screwdriver and a hex key. A palm rest, coiled cable and a second full switch set are separate purchases.', 'V6 Ultra HE was the prelaunch name for the Hybrid. The separately listed V6 Ultra 8K ships with Silk POM mechanical switches and uses standard MX mechanical sockets.']},
 
+{"slug": 'lectron-portable-level-2-40a-nacs-plug-and-play',
+ "brand": 'Lectron',
+ "program": 'awin:lectron',
+ "category": 'ev-charger',
+ "name": 'Lectron Portable Level 2 NACS EV Charger, 40 A, Plug & Play',
+ "model": 'LECHG14-50-40ATSLBLKUS',
+ "url": 'https://ev-lectron.com/products/lectron-level-2-tesla-charger-240v-40-amp-nema-14-50-plug-16-ft-extension-cord-portable-electric-car-charger-for-tesla-compatible-with-all-tesla-models-x-y-3-s?variant=41237056651310',
+ "price": 259.99,
+ "verified": '2026-12-15',
+ "specs": [('US store variant', 'Plug & Play, 41237056651310'), ('Vehicle connector', 'Native NACS'), ('Wall plug', 'NEMA 14-50 only'), ('Maximum AC output', '40 A / 9.6 kW at 240 V'), ('Output cable', '16 ft'), ('Safety listing', 'ETL-certified charger, per Lectron')],
+ "warranty": '2-year limited warranty for standard products bought directly from Lectron, per its US policy.',
+ "returns": '30 days under Lectron’s return policy. The buyer pays return shipping on discretionary returns.',
+ "summary": 'Portable 40 A NACS cord with onboard status LEDs and a carrying case.',
+ "fit": 'A native-NACS EV and a verified 50 A NEMA 14-50 circuit where simple plug-in operation is the priority.',
+ "caveats": ['Only NEMA 14-50 listed', '16 ft output cable', 'Select Plug & Play to get this variant']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
