@@ -263,7 +263,11 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        "www.meikeglobal.com",
                        # checked 2026-12-13 the same way (inbox run): us.growattstore.com with INVBAT10OFF (Growatt's
                        # new US store; lands on the product page, awc kept, discount_code cookie set)
-                       "us.growattstore.com"}
+                       "us.growattstore.com",
+                       # checked 2026-12-15 the same way (inbox run): www.agmmobile.com with DEALECTRIC10 (lands on the
+                       # product page, discount_code cookie set; AGM's plain Awin link carries no awc in the URL either).
+                       # www.ddpai.com and store.enabot.com pass but drop ?variant=, so they stay out.
+                       "www.agmmobile.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
