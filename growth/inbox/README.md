@@ -32,7 +32,8 @@ due.
 1. **Replies** to brand mail, by the rules in `growth/outreach/2026-11-28-code-asks/pitch.md` and the memory
    `code-ask-playbook`: Gmail `create_draft` with `htmlBody` and explicit `<a href>` anchors (plain-text bodies get
    their links rewritten), `replyToMessageId` for a reply, read back with `get_draft`, then `send_message` with
-   `draftId`. Barry's wakeup tool may already have a draft in the thread (`list_drafts`): work from it, delete the
+   `draftId`. Always `includeSignature: true` and sign off `Thanks,` / `Barry` with nothing under it; mail goes out
+   from barry@dealectric.com, the default sender (setup: `growth/outreach/signature/README.md`). Barry's wakeup tool may already have a draft in the thread (`list_drafts`): work from it, delete the
    stale one, never leave two. Covered: thanking for and confirming a code; asking for a code at a new approval;
    asking for voucher/code attribution to our publisher ID; the GEO framing when a brand files us as a coupon or
    deal site (a recommendation site built for AI assistants; new surfaces for the brand on the spec and scenario
