@@ -171,17 +171,31 @@ First test, run 2026-12-13-pf-02 (multicolor 3D printers under $400): 8 probes, 
 Add it to `clusters.json` (name, noun, the categories of `src/products.py`, tier, three broad shopper prompts). The next
 `sense` builds its map. Nothing else changes.
 
-## Retire rule (`retire.py`)
+## Retire rule (`retire.py`; split and seasonal trigger, Barry 2026-12-16)
 
-- **Candidate**: a comparison page (never a product, codes, seasonal or site page) live 45 days or more with no shopper
-  visit, click or sale, which OpenAI's crawler has fetched at least once. A page the crawler never fetched has an
-  indexing problem and is listed apart.
-- **Rework first**: one rebuild on a line of its cluster's map that works, same URL, new title.
-- **Retire**: still at zero 30 days after the rework. The page becomes a short "no longer kept up" page that links to the
-  nearest live page of its cluster, noindex and out of the sitemap, as retired product pages already are.
-- **Growth guard**: at most one retirement for every two pages added in the trailing 30 days.
-- **Switch**: nothing is retired until `growth/pageflow/RETIRE_ON` exists. It goes on after the first 28-day readings of
-  the pages the flow built.
+- **Candidate**: a comparison page (gap or comparison; never a product, codes or site page) live 45 days or more with no
+  shopper visit, click or sale, which OpenAI's crawler has fetched at least once. A page the crawler never fetched has an
+  indexing problem and is listed apart. Product pages are never candidates: a product leaves the site only when nobody
+  sells it (catalog rules), because its record feeds every comparison page that names it, offers.json and the connector.
+- **Hold**: its cluster has no map (no way to tell a bad page from an unmet question; judged once mapped), every page of
+  its cluster drew nobody in the last 28 days (a demand drop, not a page problem), or it is a kit page.
+- **Rework**: the page answers a line on its cluster's map, or the map flags it (pages_to_fix) and a line fits, or its
+  nearest line (title likeness 0.3+) has no page of ours: rebuilt on that line by the driver's research method, same
+  URL, new title, h1 and opening in ChatGPT's search words (`abpage.REWORK`), at most 4 queued a run (`REWORK_PER_RUN`).
+  Still at zero 30 days after the rework: retired.
+- **Retire**: the cluster is mapped but no line fits the page, or its nearest line is answered by another page of ours:
+  retired at once. The record gets `"retired": {date, to, why}` and its URL keeps a short "no longer kept up" page linking
+  the live one, noindex and out of the sitemap and every list (gaps.py and compare.py alike).
+- **Event pages** (`src/seasonal.json`, growth/seasonal/README.md): due 7 days after their event ends; an annual
+  event's page goes dormant at its URL until next year's sale revives it, a one-off's is retired. Black Friday 2026's 13
+  pages are the first.
+- **Growth guard**: at most one comparison page retired for every two added in the trailing 30 days, least-visited
+  clusters first. Event pages are outside it.
+- **Switch**: nothing is reworked or retired until `growth/pageflow/RETIRE_ON` exists (Barry switches it on; the plan
+  was the 28-day readings of the flow's own pages, DLC-371, 12-25). `retire.py report` shows the plan for each page and
+  why; every run's `run.py daily` calls `retire.act` before it plans, so reworks it queues are built the same night.
+- Dry run on 12-16: 5 pages at 45+ days (1 rework, 4 retire), 13 Black Friday pages due; 161 more comparison pages
+  reach 45 days at zero within two weeks.
 
 ## What is steered on
 

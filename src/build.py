@@ -144,8 +144,9 @@ if _gdups:   # the later record silently won and the hub listed the page twice (
 # Retired comparison pages (page flow retire rule, growth/pageflow/README.md; DLC-369): a record carrying
 # "retired": {"date", "to": <slug of the nearest live page>, "why"} leaves every list, hub and the sitemap, and its URL
 # keeps a short noindex page that points to the live one (as retired product pages do).
-RETIRED_PAGES = [g for g in GAP_PAGES if g.get("retired")]
+RETIRED_PAGES = [g for g in GAP_PAGES + COMPARISONS if g.get("retired")]
 GAP_PAGES = [g for g in GAP_PAGES if not g.get("retired")]
+COMPARISONS = [c for c in COMPARISONS if not c.get("retired")]
 
 # src/rival_reads.json (2026-11-17 freshness sweep, tools/freshapply.py): other brands' price cells re-read on the makers'
 # pages, {"cells": {"<page slug>|<maker url>": {"from": cell as written, "to": cell with today's read}}}. A cell is swapped
@@ -1651,7 +1652,7 @@ def product_page(p):
 <h1>{html.escape(p['name'])}</h1>{where_to_buy(p, url)}{buy_first_row(p, url)}{deal_row(p, url)}
 <p class="lead">{html.escape(p['summary'])}</p>{newer_block(p)}
 {offer_block(p, net, prog, url)}
-<figure><img src="{wide['path']}" width="{wide['width']}" height="{wide['height']}" alt="{html.escape(wide['alt'])}">
+{season_product_line(p)}<figure><img src="{wide['path']}" width="{wide['width']}" height="{wide['height']}" alt="{html.escape(wide['alt'])}">
 <figcaption class="small">{html.escape(short_name(p))} at a glance. Image: Dealectric; specs from {html.escape(p['brand'])}'s official product page.</figcaption></figure>
 
 <h2>Specifications</h2>
@@ -1956,7 +1957,7 @@ def brand_codes_page(brand):
 <p class="small"><a href="/discount-codes/">Discount codes</a> › {b}</p>
 <h1>{f"{b} coupon codes for {month_label()}, tested daily in {b}'s cart" if live else f"{b} discount codes" + ("" if untested else f", tested in {b}'s cart")}</h1>
 <p class="lead">{lead}</p>
-{bf_brand_block(brand)}{model_coupon_links(brand)}
+{bf_brand_block(brand)}{brand_sale_line([brand]) if not all(is_amazon(p) for p in PRODUCTS if p["brand"] == brand) else ""}{model_coupon_links(brand)}
 {table}
 {test_log(brand, live, prods) if live else ''}
 <h2>{b} products on {SITE['brand']}: code, saving, price after the code, buy link</h2>
@@ -3006,7 +3007,7 @@ def compare_page_v2(c):
 <tr><th>Model</th>{heads}<th>Price</th><th>Buy</th></tr>
 {rows}
 </table></div>
-{price_check_section(c)}{video_html}{c['after']}
+{brand_sale_line([BY_SLUG[r["slug"]]["brand"] for r in ours if not is_amazon(BY_SLUG[r["slug"]])])}{price_check_section(c)}{video_html}{c['after']}
 <h2>Sources</h2>
 <ul>
 {"".join(f'<li>{html.escape(claim)} — <a href="{html.escape(u)}" rel="nofollow noopener">{html.escape(u.split("//", 1)[-1].split("/")[0])}</a></li>' for claim, u in c["sources"])}
@@ -3068,7 +3069,7 @@ def compare_page(c):
 and the code is tested daily in that brand's cart{byhand_note(c["rows"])}; the date shown is its last pass (last check {latest_code_date()}). The other rows ({', '.join(makers)}) are included so the
 comparison is complete; their figures were read from the makers' own US pages on {c['checked']}; a price with a date beside it was read on that date, any other on {c['checked']}. The buy links are
 affiliate links: they open the brand's official US store at no cost to the shopper, and the commission pays for the testing; see the <a href="/disclosure/">disclosure</a>.{amazon_note}</p>
-{video_html}{compare_where_to_buy_compact(ours) if c.get("ai_note") else ""}{c['after']}
+{brand_sale_line([BY_SLUG[r["slug"]]["brand"] for r in ours if not is_amazon(BY_SLUG[r["slug"]])])}{video_html}{compare_where_to_buy_compact(ours) if c.get("ai_note") else ""}{c['after']}
 <h2>Sources</h2>
 <ul>
 {"".join(f'<li>{html.escape(claim)} — <a href="{html.escape(u)}" rel="nofollow noopener">{html.escape(u.split("//", 1)[-1].split("/")[0])}</a></li>' for claim, u in c["sources"])}
@@ -3322,6 +3323,8 @@ def bf_home_line():
 
 def bf_codes_line():
     """The same pointer on /discount-codes."""
+    if season_retired("black-friday-deals"):   # the retire rule ended the Black Friday pages (src/seasonal.json)
+        return ""
     if bf_over():
         return ('<p>After Black Friday and Cyber Monday 2026: <a href="/black-friday-deals">each brand\'s best deal now and any sale still running</a>; '
                 '<a href="/cyber-monday-deals">the codes that outlasted Cyber Monday</a>.</p>')
@@ -3729,6 +3732,7 @@ try:
     BF_BRANDPAGES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bfcm_brandpages.json"), encoding="utf-8"))
 except FileNotFoundError:
     BF_BRANDPAGES = {"pages": []}
+BF_BRANDPAGES_ALL = list(BF_BRANDPAGES["pages"])   # retired ones keep their names for the dormant page (src/seasonal.json)
 
 
 def bfbp_how(r):
@@ -3888,6 +3892,196 @@ def bfcm_brand_deal_page(spec):
     return spec["title"], html.escape(desc, quote=True), body, ld
 
 
+# ---------------------------------------------------------------- Seasonal sales (Barry 2026-12-16; src/seasonal.py)
+# The brands' sale events, filed by the store check (tools/seasonal/harvest.py) under the shopping event they belong to,
+# and the event pages the page flow adds (tools/pageflow/seasonpages.py). Everything is worked out from dates at build time:
+# a sale line drops off the day its sale ends, an event page reads "coming", "on" or "ended" by itself, and a page the
+# retire rule has ended (dormant until next year, or retired) keeps a short noindex page at its URL.
+import seasonal as SEAS
+SEASON = SEAS.load()
+
+
+def season_retired(slug):
+    p = SEASON["pages"].get(slug)
+    return bool(p and p.get("retired"))
+
+
+def season_phase_text(ph):
+    """'Holiday Sale, Dec 9–Jan 19: up to 40% off (on now)' (plain text)."""
+    st = SEAS.phase_state(ph)
+    when = SEAS.span(ph)
+    state = {"on": "on now", "coming": f"starts {SEAS.short_date(ph['start'])}" if ph.get("start") else "announced", "ended": "ended"}[st]
+    name, headline = SEAS.clean_name(ph["name"], ph.get("code", "")), SEAS.clean_name(ph.get("headline", ""), ph.get("code", ""))
+    head = f": {headline}" if headline else ""
+    return f"{name or 'Sale'}, {when}{head} ({state})"
+
+
+def season_phase_html(b, ph):
+    src = f' (<a href="{html.escape(ph["url"])}" rel="nofollow noopener">{html.escape(b)}</a>)' if ph.get("url") else ""
+    return html.escape(season_phase_text(ph)) + src
+
+
+def brand_sale_line(brands, skip=()):
+    """One dated line naming the sales running (or starting within a week) at these brands' own US stores; empty when
+    none is. Codes are never named here: a code shows only where it passed a cart test (the code columns)."""
+    items = []
+    for b in dict.fromkeys(brands):
+        if b in skip:
+            continue
+        phs = SEAS.live_phases(b, SEASON)
+        if phs:
+            items.append(f"{html.escape(b)}: " + "; ".join(season_phase_html(b, ph) for ph in phs[:2]))
+    if not items:
+        return ""
+    seen = max((ph.get("seen", "") for b in brands for ph in SEAS.live_phases(b, SEASON)), default="")
+    return (f'<p class="small"><strong>Store sales running now</strong> (as each brand\'s US store or affiliate network published them, last seen {html.escape(seen)}): '
+            + "; ".join(items) + ". Prices on this page are each store's own price on the date shown, so a sale price already counts in them.</p>\n")
+
+
+def season_product_line(p):
+    if is_amazon(p) or deal(p):   # a record with its own live sale already says so beside the price
+        return ""
+    return brand_sale_line([p["brand"]])
+
+
+def season_table(rows, eid, cyc):
+    out = ""
+    for p, c, s, after, date, pct in rows:
+        name = f'<a href="/products/{p["slug"]}/">{html.escape(bf_name(p))}</a>'
+        price = price_text(p) + stock_note(p) + f'<br><span class="small">verified {verified_on(p)}</span>'
+        if c:
+            code = f'<code>{html.escape(c["code"])}</code>, {money(s)} ({bf_pct(pct)})' + (f'<br><span class="small">ends {c["expires"]}</span>' if c.get("expires") else "")
+            aft = f'<strong>{money(after)}</strong><br><span class="small">cart test {date or "–"}</span>'
+        else:
+            code, aft = "no code applies", price_text(p)
+        phs = SEAS.phases(p["brand"], SEASON, eid, cyc)
+        sale = "; ".join(season_phase_html(p["brand"], ph) for ph in phs[:2]) or "none announced"
+        out += (f'<tr><td>{name}</td><td>{price}</td><td>{code}</td><td>{aft}</td><td>{sale}</td>'
+                f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+    return ('<div class="scroll"><table><tr><th>Product</th><th>Store price</th><th>Best tested code</th><th>Price after code</th>'
+            f'<th>Brand\'s sale</th><th>Buy link</th></tr>{out}</table></div>')
+
+
+def season_words(spec):
+    e = SEASON["events"][spec["event"]]
+    year = spec["cycle"]
+    st = SEAS.event_state(spec["event"], spec["cycle"], SEASON)
+    return e, year, st
+
+
+def season_title(spec):
+    e, year, st = season_words(spec)
+    noun = spec["noun_plural"]
+    if st in ("ended", "over"):
+        return (f"{spec['noun'].title()} Deals After {e['title']} {year}: Codes Still Passing in Each Brand's Cart",
+                f"{spec['noun'].capitalize()} deals after {e['title']} {year}, codes tested in each brand's cart")
+    return (f"{e['title']} {year} {spec['noun'].title()} Deals: Brand Sale Dates and Codes Tested in Their Own Carts",
+            f"{e['title']} {year} {spec['noun']} deals: each brand's sale dates and codes tested in its own cart")
+
+
+def season_page(slug, spec):
+    """An event page (page flow, seasonal line): the event's sales on one product group, from the brands' own dates."""
+    eid, cyc = spec["event"], spec["cycle"]
+    e, year, st = season_words(spec)
+    prods = [p for p in PRODUCTS if p["category"] in spec["categories"] and not is_amazon(p)]
+    rows = bf_rows(prods)
+    on_sale = [b for b in dict.fromkeys(p["brand"] for p in prods) if SEAS.phases(b, SEASON, eid, cyc)]
+    rows.sort(key=lambda r: (r[0]["brand"] not in on_sale, not in_stock(r[0]), -r[5], -r[2]))
+    brands = list(dict.fromkeys(p["brand"] for p, *_ in rows))
+    pick = bf_lead_pick(rows)
+    s, en = SEAS.window(eid, cyc, SEASON)
+    noun = spec["noun"]
+    title, h1 = season_title(spec)
+    sales = "; ".join(f"{html.escape(b)}: " + "; ".join(html.escape(season_phase_text(ph)) for ph in SEAS.phases(b, SEASON, eid, cyc)[:2]) for b in on_sale[:6])
+    if st in ("lead", "coming"):
+        head = f"{e['title']} {year} starts around {SEAS.short_date(s)}. " + (f"{len(on_sale)} of the {len(brands)} {noun} brands we cover {'has' if len(on_sale) == 1 else 'have'} announced {'its' if len(on_sale) == 1 else 'their'} sale: {sales}. " if on_sale
+                                                                             else f"None of the {len(brands)} {noun} brands we cover has announced its sale yet; this page adds each one as it is published. ")
+    elif st == "on":
+        head = (f"{len(on_sale)} of the {len(brands)} {noun} brands we cover {'is' if len(on_sale) == 1 else 'are'} running a {e['title']} sale: {sales}. " if on_sale
+                else f"None of the {len(brands)} {noun} brands we cover has published a {e['title']} sale. ")
+    else:
+        head = f"{e['title']} {year} ended {SEAS.short_date(en)}. "
+    if pick:
+        p = pick[0]
+        lead_deal = (f'The biggest discount confirmed at checkout today: the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
+                     f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.')
+    else:
+        lead_deal = f"No {noun} code passed in a brand's cart on our last check."
+    lead = (f'<p class="lead"><strong>Short answer.</strong> {head}{lead_deal} Each morning\'s cart test runs at the store\'s live price, '
+            f'so the date beside each code is the last day it came off whatever the store charged, sale price included.</p>')
+    cal = "".join(
+        f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{"; ".join(season_phase_html(b, ph) for ph in SEAS.phases(b, SEASON, eid, cyc)) or "nothing announced when we checked (" + html.escape(SEASON.get("checked") or "") + ")"}</td>'
+        f'<td>{", ".join("<code>" + html.escape(c["code"]) + "</code>" + (" to " + c["expires"] if c.get("expires") else "") for c in live_codes(b)) or "none"}</td></tr>'
+        for b in brands)
+    others = "".join(f'<li><a href="/{x}">{html.escape(season_title(SEASON["pages"][x])[1])}</a></li>' for x, q in SEASON["pages"].items()
+                     if x != slug and not q.get("legacy") and not q.get("retired") and q["event"] == eid and q["cycle"] == cyc)
+    body = f"""
+<p class="small"><a href="/discount-codes/">Discount codes</a> › {html.escape(e['title'])} {year}</p>
+<h1>{html.escape(h1)}</h1>
+{lead}
+<p class="small">{sum(1 for r in rows if r[1])} of the {len(rows)} {html.escape(spec['noun_plural'])} below have a code that passed in the brand's own US cart; prices are each store's own, verified on the date shown. Sale dates are the ones each brand published on its US store or affiliate network, read on the date shown.</p>
+<h2>Every {html.escape(noun)} deal, brands with a {html.escape(e['title'])} sale first</h2>
+{season_table(rows, eid, cyc)}
+<h2>{html.escape(e['title'])} {year} sale dates, brand by brand</h2>
+<div class="scroll"><table><tr><th>Brand</th><th>{html.escape(e['title'])} sale (brand's US store)</th><th>Codes tested in its cart</th></tr>{cal}</table></div>
+{bf_how()}
+{f"<h2>Other {html.escape(e['title'])} {year} deal pages</h2><ul>{others}</ul>" if others else ""}
+{DISCLOSURE}
+"""
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": h1, "dateModified": _today(), "url": SITE["url"] + "/" + slug,
+          "mainEntity": {"@type": "ItemList", "itemListElement": [
+              {"@type": "ListItem", "position": i + 1, "url": SITE["url"] + f"/products/{r[0]['slug']}/", "name": full_name(r[0])} for i, r in enumerate(rows[:20])]}}
+    desc = (f"{e['title']} {year} {noun} deals from {len(brands)} brands' official US stores: each brand's published sale dates, the code that passed in its own cart and the price after it."
+            + (f" Top: {bf_name(pick[0])} {money(pick[3])} after code {pick[1]['code']}." if pick else ""))
+    return title, html.escape(desc, quote=True), body, ld
+
+
+def season_page_name(slug, spec):
+    """(title, h1) of any seasonal page, legacy Black Friday ones included, for its dormant page."""
+    if not spec.get("legacy"):
+        return season_title(spec)
+    g = next((x for x in BFCM["groups"] if x["slug"] == slug), None) or next((x for x in BF_BRANDPAGES_ALL if x["slug"] == slug), None)
+    if g:
+        return g["title"], g["h1"]
+    return ("Black Friday and Cyber Monday 2026 deals", "Black Friday and Cyber Monday 2026 deals") if "black" in slug else ("Cyber Monday 2026 deals", "Cyber Monday 2026 deals")
+
+
+def season_dormant_page(slug, spec):
+    """The page an ended event page leaves at its URL (noindex, out of the sitemap): when the event ended, when it comes
+    back (an annual event's page returns at the same URL when the brands announce the next one), and the live page to read."""
+    e = SEASON["events"][spec["event"]]
+    r = spec["retired"]
+    _, h1 = season_page_name(slug, spec)
+    s, en = SEAS.window(spec["event"], spec["cycle"], SEASON)
+    nxt = ""
+    if r.get("mode") == "dormant":
+        later = sorted(k for k in (e.get("cycles") or {}) if k > spec["cycle"])
+        ns = (e["cycles"][later[0]].get("start") if later else None)
+        nxt = (f" It comes back at this address when the brands announce their {e['title']} sales" + (f" (the next one is expected to start around {SEAS.short_date(ns)}, {ns[:4]})" if ns else "") + ".")
+    to = r.get("to") or "/discount-codes/"
+    body = f"""
+<p class="small"><a href="/discount-codes/">Discount codes</a></p>
+<h1>{html.escape(h1)}</h1>
+<p class="lead">{html.escape(e['name'])} {html.escape(spec['cycle'])} is over{f" (it ended {SEAS.short_date(en)})" if en else ""}, so this page is no longer kept up to date.{html.escape(nxt)}</p>
+<p><a class="btn" href="{html.escape(to)}">Today's deals and codes tested in each brand's cart →</a></p>
+<p>Every code we test daily, brand by brand: <a href="/discount-codes/">discount codes</a>.</p>
+"""
+    return f"{h1}: ended", f"{e['name']} {spec['cycle']} is over; this page is no longer kept up to date.", body, None
+
+
+def season_home_line():
+    live = [(s, p) for s, p in SEASON["pages"].items() if not p.get("legacy") and not p.get("retired")
+            and SEAS.event_state(p["event"], p["cycle"], SEASON) in ("lead", "on", "ended")]
+    if not live:
+        return ""
+    by = {}
+    for s, p in live:
+        by.setdefault((p["event"], p["cycle"]), []).append((s, p))
+    return "".join(f'<p class="small">{html.escape(SEASON["events"][ev]["title"])} {cyc}: '
+                   + ", ".join(f'<a href="/{s}">{html.escape(p["noun"])} deals</a>' for s, p in ps) + ", with each brand's sale dates and codes tested in its cart.</p>"
+                   for (ev, cyc), ps in by.items())
+
+
 def main():
     check_lists()
     import tempfile
@@ -3909,7 +4103,8 @@ def main():
     SITE["guides_power_html"] = guides_index_html(cats={"power-station", "solar-kit", "solar-panel", "lithium-battery"})
     SITE["coded_table_html"] = coded_table_html()
     SITE["site_note"] = site_note()
-    SITE["bf_home_line"] = bf_home_line()
+    BF_BRANDPAGES["pages"] = [sp for sp in BF_BRANDPAGES_ALL if not season_retired(sp["slug"])]   # retire rule (src/seasonal.json)
+    SITE["bf_home_line"] = (bf_home_line() if not season_retired("black-friday-deals") else "") + season_home_line()
     SITE["entry_text"] = entry_text   # (products, you=False) → how the code gets off: applied by the link, or entered
     SITE["codes_checked"] = latest_code_date()
     SITE["coded_count"] = sum(1 for p in PRODUCTS if codes_for(p))
@@ -3954,12 +4149,18 @@ def main():
         pages[codes_path(b)] = brand_codes_page(b)
     for b, base in model_coupon_bases():   # DLC-434: one coupon page per station
         pages[model_coupon_path(base)] = model_coupon_page(b, base)
-    pages["/black-friday-deals/"] = bfcm_hub()
-    pages["/cyber-monday-deals/"] = bfcm_hub(cyber=True)
+    if not season_retired("black-friday-deals"):
+        pages["/black-friday-deals/"] = bfcm_hub()
+    if not season_retired("cyber-monday-deals"):
+        pages["/cyber-monday-deals/"] = bfcm_hub(cyber=True)
     for g in BFCM["groups"]:
-        pages[f"/{g['slug']}/"] = bfcm_group_page(g)
+        if not season_retired(g["slug"]):
+            pages[f"/{g['slug']}/"] = bfcm_group_page(g)
     for spec in BF_BRANDPAGES["pages"]:
         pages[f"/{spec['slug']}/"] = bfcm_brand_deal_page(spec)
+    for slug, spec in SEASON["pages"].items():   # event pages the page flow added (src/seasonal.json, Barry 12-16)
+        if not spec.get("legacy") and not spec.get("retired"):
+            pages[f"/{slug}/"] = season_page(slug, spec)
     for path, (title, desc, body, ld, *img) in pages.items():
         d = os.path.join(out, path.strip("/"))
         os.makedirs(d, exist_ok=True)
@@ -3968,6 +4169,10 @@ def main():
     for g in RETIRED_PAGES:  # kept for old links; noindex and left out of the sitemap
         os.makedirs(os.path.join(out, compare_path(g).strip("/")), exist_ok=True)
         open(os.path.join(out, compare_path(g).strip("/"), "index.html"), "w").write(page(compare_path(g), *retired_compare_page(g), noindex=True))
+    for slug, spec in SEASON["pages"].items():   # ended event pages: dormant until next year, or retired (noindex, no sitemap)
+        if spec.get("retired"):
+            os.makedirs(os.path.join(out, slug), exist_ok=True)
+            open(os.path.join(out, slug, "index.html"), "w").write(page(f"/{slug}/", *season_dormant_page(slug, spec), noindex=True))
     for old in RETIRED:  # kept for old links; noindex and left out of the sitemap
         path = f"/products/{old}/"
         os.makedirs(os.path.join(out, path.strip("/")), exist_ok=True)

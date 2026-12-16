@@ -49,6 +49,12 @@ it lands on.
   wait, today plus the longest figure), null if none given. For a kit, the date its LAST part ships, and
   waiting_item names that part ("the 200 W panel").
 - usd_us_store: false if you could only read another currency or region.
+- store_sale (Barry 12-16, seasonal sales): a sale event the store runs or announces that a US shopper sees on this page
+  or the store's top banner, else null: {"name" (as the store words it, "Holiday Sale"), "headline" ("up to 40% off
+  power stations"), "start" and "end" (ISO dates when the store prints them, else null; "ends Dec 26" with no year is
+  the next Dec 26), "url" (the sale page the banner links, if any), "announced" (true when it has not started),
+  "evidence" (the banner text, quoted)}. Only a named, time-limited sale; a standing "10% off your first order" or a
+  plain "Free shipping" bar is not one. Do not hunt for it: what is on the pages you already open.
 - evidence: one short quote per field you filled, saying where (page, .js, cart).
 
 Traps: Shopify opens a default variant (price the one the product names); "pre-order" vs "orders ship within N weeks"
@@ -101,5 +107,5 @@ shopper even if the CA Plug is in stock at another price (TESmart HKS801-L23 and
 Write your results file: ONE ```json block (nothing else is needed):
 {"items": [{"slug": ..., "page_product": ..., "identity": ..., "identity_note": ..., "price": ..., "list_price": ...,
 "cart_total": ..., "auto_discounts": [...], "availability": ..., "ship_words": [...], "ships_text": ..., "ships_date": ...,
-"waiting_item": ..., "usd_us_store": ..., "evidence": "...", "read_at": "<UTC time>"}]}
+"waiting_item": ..., "usd_us_store": ..., "store_sale": ..., "evidence": "...", "read_at": "<UTC time>"}]}
 Copy each slug exactly as your list gives it. Use null where the page does not show something. Prices to the cent.

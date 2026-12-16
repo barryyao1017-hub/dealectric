@@ -97,6 +97,11 @@ def meta(products, gaps, comparisons, kits, links, codes_path, urls, focus_slugs
     for g in (bfcm or {}).get("groups", []):
         add(g["slug"], kind="seasonal", topic=g.get("h1", g["slug"]), experiment="Black Friday", hypothesis=H_SEASON,
             batch="", published="")
+    sj = os.path.join(ROOT, "src", "seasonal.json")   # event pages the page flow adds (Barry 12-16)
+    for k, sp in (json.load(open(sj)).get("pages", {}) if os.path.exists(sj) else {}).items():
+        if not sp.get("legacy"):
+            add(k, kind="seasonal", topic=k.replace("-", " ").capitalize(), experiment=f"Seasonal: {sp['event']} {sp['cycle']}",
+                hypothesis=H_SEASON, batch=sp.get("cluster", ""), published=sp.get("created", ""))
     for u in urls:
         k = key(u)
         if k in ("black-friday-deals", "cyber-monday-deals"):

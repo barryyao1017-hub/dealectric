@@ -25,6 +25,12 @@ affected page reread, and publishes once.
         alternatives for sold-out and long-pre-order products, and list every product whose facts changed.
     python3.12 tools/storecheck/run.py retire BRAND CODE --reason "..."
         The agent's decommission of a dead code; the products that showed it join the page reread.
+    python3.12 tools/storecheck/run.py seasonal [--no-awin]
+        The brands' sale events (Barry 12-16, growth/seasonal/README.md): CJ and Awin promotions plus the sale banners
+        the agent readers saw on each store, classified by shopping event; writes growth/seasonal/<day>/harvest.json
+        only. The agent reads the CHECK lines, then `seasonal-apply [--skip id,id]` files the phases in src/seasonal.json
+        (the build turns them into dated sale lines and event pages; nothing is typed into a page).
+    python3.12 tools/storecheck/run.py seasonal-apply [--skip id,id]
     python3.12 tools/storecheck/run.py pages    [--max-pages 60]
         Whole-page reread of every page that names a product whose stock, ship date, price, alternative or code changed.
     python3.12 tools/storecheck/run.py lint     [--pages a,b] [--days 14]
@@ -860,7 +866,23 @@ def cmd_publish(argv: list[str]) -> int:
     return 0
 
 
-CMDS = {"check": cmd_check, "status": cmd_status, "retry": cmd_retry, "retest": cmd_retest, "settle": cmd_settle,
+def _harvest():
+    spec = importlib.util.spec_from_file_location("seasonal_harvest", ROOT / "tools/seasonal/harvest.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def cmd_seasonal(argv: list[str]) -> int:
+    """Seasonal harvest (Barry 12-16): reads only; the agent reviews, then seasonal-apply files the phases."""
+    return _harvest().cmd_run(([] if "--no-awin" in argv else ["--awin"]) + [a for a in argv if a != "--no-awin"])
+
+
+def cmd_seasonal_apply(argv: list[str]) -> int:
+    return _harvest().cmd_apply(argv)
+
+
+CMDS = {"check": cmd_check, "seasonal": cmd_seasonal, "seasonal-apply": cmd_seasonal_apply, "status": cmd_status, "retry": cmd_retry, "retest": cmd_retest, "settle": cmd_settle,
         "retire": cmd_retire, "pages": cmd_pages, "lint": cmd_lint, "publish": cmd_publish}
 
 if __name__ == "__main__":

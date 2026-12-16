@@ -127,6 +127,41 @@ def sense(n_clusters: int, only: str | None, chats: bool = True) -> dict:
     return out
 
 
+def season_and_retire(publish: bool) -> dict:
+    """Before the queue is built: new event pages from the sales the store check filed (seasonpages.py), then the retire
+    rule's actions (retire.py act: only while RETIRE_ON exists; reworks it queues are built by this run). Each step that
+    changes src/ builds and commits by itself; a publish pushes them with the run's first publish."""
+    import seasonpages as SP
+    out = {}
+    try:
+        out["seasonal_pages"] = SP.add(commit=publish)
+        if out["seasonal_pages"]:
+            say("seasonal pages added: " + ", ".join(out["seasonal_pages"]))
+    except Exception as e:  # noqa: BLE001
+        out["seasonal_error"] = str(e)[:300]
+        say(f"seasonal pages: {e}")
+    try:
+        a = R.act(commit=publish)
+        out["retire"] = {k: v for k, v in a.items() if v}
+        if a.get("switch"):
+            say(f"retire rule: {len(a['retired'])} retired, {len(a['seasonal'])} event pages ended, {len(a['reworks_queued'])} reworks queued"
+                + (f"; skipped {len(a['skipped'])}" if a["skipped"] else ""))
+    except Exception as e:  # noqa: BLE001
+        out["retire_error"] = str(e)[:300]
+        say(f"retire rule: {e}")
+    if publish and (out.get("seasonal_pages") or (out.get("retire") or {}).get("retired") or (out.get("retire") or {}).get("seasonal")):
+        r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
+        out["pushed"] = r.returncode == 0
+        if r.returncode == 0 and out.get("seasonal_pages"):
+            urls = [f"https://dealectric.com/{s}" for s in out["seasonal_pages"]]
+            for _ in range(20):
+                if sh("curl", "-s", "-o", "/dev/null", "-w", "%{http_code}", "-A", "dealectric-linkcheck-bot", urls[-1]).stdout.strip() == "200":
+                    out["indexnow"] = (sh("python3.12", "tools/indexnow.py", *urls).stdout or "").strip()[-120:]
+                    break
+                time.sleep(30)
+    return out
+
+
 def usage_out() -> str:
     """The note tools/abpage.py leaves (DLX_USAGE_MARK) when a research call found every model out of usage."""
     m = os.environ.get("DLX_USAGE_MARK")
@@ -300,8 +335,10 @@ def summary() -> str:
     out.append(f"  pages built by the flow: {len(flow)}; of the {len(old)} that are 14+ days old, {sum(1 for p in old if p['v14'])} had a shopper "
                f"visit in their first 14 days (ledger {led['built']})")
     st = C.jload(R.STATE) or {"pages": {}}
-    n = lambda s: sum(1 for v in st["pages"].values() if v.get("state") == s)   # noqa: E731
-    out.append(f"  retire rule {'on' if R.SWITCH.exists() else 'off'}: {n('rework')} at zero awaiting a rework, {n('reworked')} reworked, {n('due')} due")
+    n = lambda a: sum(1 for v in st["pages"].values() if not v.get("retired") and v.get("state") == "planned" and (v.get("plan") or {}).get("action") == a)   # noqa: E731
+    m = lambda s: sum(1 for v in st["pages"].values() if v.get("state") == s)   # noqa: E731
+    out.append(f"  retire rule {'on' if R.SWITCH.exists() else 'off'}: planned {n('rework')} reworks, {n('retire')} retirements, {n('hold')} held; "
+               f"{m('rework-queued')} rework queued, {m('reworked')} reworked, {m('due')} due, {m('retired') + m('dormant')} retired or dormant")
     return "\n".join(out)
 
 
@@ -664,6 +701,7 @@ def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batc
         back = P.release()
         if back:
             say(f"{len(back)} lines an earlier run left open are queued again")
+        entry["upkeep"] = season_and_retire(publish)   # Barry 12-16: event pages from the store check's sale harvest; retire rule
         entry["sense"] = sense(n_clusters, cluster, chats)
         entry["covered"] = P.recheck_covered(C.jload(C.LEDGER) or L.build())
         if entry["covered"]:

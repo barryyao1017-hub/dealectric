@@ -62,8 +62,15 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **Learnings** (`growth/learnings/LEARNINGS.md`, DLC-454): what our own traffic and sales have taught, refreshed by the
   weekly review. `maps.py` and the compose prompt carry it (`common.learnings_block()`); read it before choosing or
   writing a page by hand too.
-- **Retiring** (`retire.py`): 45+ days at zero and seen by OpenAI's crawler -> one rework -> 30 more days at zero -> a
-  noindex page pointing to the nearest live page; at most one retired per two added; off until `growth/pageflow/RETIRE_ON`.
+- **Retiring** (`retire.py`, split 12-16): a comparison page 45+ days at zero and seen by OpenAI's crawler is held
+  (cluster unmapped, cluster-wide drop, kit), reworked at the same URL when it answers a real map line or its nearest
+  line has no page of ours (at most 4 a run), or retired at once (noindex page pointing to the live one) when no line
+  fits or the line is answered elsewhere; still at zero 30 days after a rework: retired. Product pages are never retired
+  for traffic. One comparison retired per two added. Off until `growth/pageflow/RETIRE_ON`.
+- **Seasonal pages** (Barry 12-16, growth/seasonal/README.md): the store check files brands' sale events in
+  `src/seasonal.json`; each run first adds event pages (`seasonpages.py`: 2+ of our brands on sale in a cluster, inside
+  the 21-day lead, demand) and the retire rule ends them 7 days after the event (annual: dormant at the same URL until
+  next year). Templated from the records, no model writes them.
 
 Commands: `python3.12 tools/pageflow/run.py daily [--publish] [--model opus] [--until HH:MM] [--pages N] [--cluster <id>]` runs it all
 (`--pages N` caps a run by hand; without it the whole queue is built);

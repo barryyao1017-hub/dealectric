@@ -138,11 +138,11 @@ def _plan_items(picks: list[dict], have: set, qs: list[dict], run: str) -> int:
             P.set_status(it["id"], "failed:gone", reason=f"line no longer in the {it['cluster']} map built {m.get('built', '?')}")
             continue
         c = C.clusters()[it["cluster"]]
-        folder = folder_for(it["cluster"], it["line"])
+        folder = it.get("rework_of") or folder_for(it["cluster"], it["line"])   # a rework (retire rule) keeps the page's URL
         qs.append({"qid": f"{folder}--plain", "slug": folder, "item": it["id"], "cid": it["cluster"], "cluster": c["name"], "line": it["line"],
                    "ptype": it["ptype"], "level": "G2", "type": "gap", "mode": "natural", "search": "False", "prompt": line["question"],
                    "why": line.get("why", ""), "notes": line.get("notes", ""), "top3": line.get("top3", []), "ours": line.get("ours", []),
-                   "product": line.get("product") or {}, "score": it["score"]})
+                   "product": line.get("product") or {}, "score": it["score"], **({"rework_of": it["rework_of"]} if it.get("rework_of") else {})})
         P.set_status(it["id"], "building", run=run)
         added += 1
     return added
@@ -205,6 +205,9 @@ def register(run: str) -> list[str]:
         rules = rules_for(q) + ("\n\n" + fam if fam else "")
         O.PAGES[q["slug"]] = {"qids": [], "query": q["prompt"], "run": run, "files": _chat_files(run, q["slug"]), "rules": rules,
                               "flags": {"buy_by_name": True, "ptype": q["ptype"], "flow": flow}}
+        if q.get("rework_of"):   # retire rule (12-16): rebuild the existing page on this line, same URL, new title
+            O.PAGES[q["slug"]]["retarget"] = True
+            A.REWORK.add(q["slug"])
         folders.append(q["slug"])
     return folders
 

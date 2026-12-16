@@ -297,9 +297,15 @@ def angle_prompt(slug: str, letter: str, h: dict, query: str) -> str:
     ])
 
 
+REWORK: set = set()   # slugs rebuilt by the retire rule's rework (tools/pageflow/retire.py): same URL, new title allowed
+
+
 def compose_prompt(slug: str, h: dict, query: str, angles: dict, new_page: bool) -> str:
     ex = _existing(slug)
     fixed = ("" if new_page else
+             f"\n## Rework of an existing page\nslug {slug} stays (the URL keeps its history). The page drew no shopper as "
+             f"{ex['title']!r}: write a new title, h1 and desc for this question, in the words ChatGPT searched with, and a new "
+             f"page. The first sentence of the answer uses the question's own words." if slug in REWORK else
              f"\n## Fixed for this page (A/B test: retrieval must not move)\nslug {slug}; title {ex['title']!r}; h1 {ex['h1']!r}; "
              f"desc may be rewritten. The first sentence of the answer must keep the question's own words.")
     return "\n\n".join([
@@ -497,7 +503,7 @@ def validate(draft: dict, new_page: bool) -> list[str]:
                 errs.append(f"empty cell {k} in {r.get('slug') or r.get('model')}")
     if new_page and not any(r.get("slug") for r in pg.get("rows") or []):
         errs.append("NO_LISTED_PRODUCT: no row is a product we list, so the page has no buy link (recipe: skip)")
-    if not new_page:
+    if not new_page and draft["slug"] not in REWORK:
         ex = _existing(draft["slug"])
         if pg.get("title") != ex["title"] or pg.get("h1") != ex["h1"]:
             errs.append("title or h1 changed (fixed in the A/B test)")

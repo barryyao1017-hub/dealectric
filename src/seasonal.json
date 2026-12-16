@@ -1,0 +1,371 @@
+{
+ "_notes": "Seasonal sales (Barry 2026-12-16). Read src/seasonal.py's docstring and growth/seasonal/README.md. events: the shopping calendar (cycles = the usual window; brand phases win). brands: each brand's sale phases, written by the store check (tools/seasonal/harvest.py apply). pages: event pages, added by the page flow (tools/pageflow/seasonal.py) and retired by its retire rule.",
+ "checked": "",
+ "events": {
+  "after-christmas": {
+   "name": "After-Christmas and New Year",
+   "title": "After-Christmas",
+   "priority": 10,
+   "recurring": "annual",
+   "words": "after[- ]christmas|boxing day|new year|year[- ]end|\\b20\\d\\d\\b.*kick|winter clearance",
+   "cycles": {
+    "2026": {
+     "start": "2026-12-26",
+     "end": "2027-01-05"
+    }
+   }
+  },
+  "christmas": {
+   "name": "Christmas and holiday",
+   "title": "Christmas",
+   "priority": 20,
+   "recurring": "annual",
+   "words": "christmas|xmas|holiday|12 days|gift guide|santa|festive|winter sale|december deal|\\bdecember\\b",
+   "cycles": {
+    "2026": {
+     "start": "2026-12-01",
+     "end": "2026-12-25"
+    },
+    "2027": {
+     "start": "2027-12-01",
+     "end": "2027-12-25"
+    }
+   }
+  },
+  "chinese-new-year": {
+   "name": "Lunar New Year",
+   "title": "Lunar New Year",
+   "priority": 15,
+   "recurring": "annual",
+   "words": "lunar new year|chinese new year|spring festival|\\bcny\\b",
+   "note": "Feb 6, 2027. Many of our brands ship from China-based warehouses and pause dispatch around it.",
+   "cycles": {
+    "2027": {
+     "start": "2027-01-25",
+     "end": "2027-02-20"
+    }
+   }
+  },
+  "valentines": {
+   "name": "Valentine's Day",
+   "title": "Valentine's Day",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "valentine",
+   "cycles": {
+    "2027": {
+     "start": "2027-02-01",
+     "end": "2027-02-14"
+    }
+   }
+  },
+  "presidents-day": {
+   "name": "Presidents' Day",
+   "title": "Presidents' Day",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "president'?s'? day",
+   "cycles": {
+    "2027": {
+     "start": "2027-02-08",
+     "end": "2027-02-16"
+    }
+   }
+  },
+  "spring": {
+   "name": "Spring sale",
+   "title": "Spring",
+   "priority": 40,
+   "recurring": "annual",
+   "words": "spring sale|spring deal|spring savings|easter",
+   "cycles": {
+    "2027": {
+     "start": "2027-03-15",
+     "end": "2027-04-30"
+    }
+   }
+  },
+  "mothers-day": {
+   "name": "Mother's Day",
+   "title": "Mother's Day",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "mother'?s'? day",
+   "cycles": {
+    "2027": {
+     "start": "2027-04-26",
+     "end": "2027-05-09"
+    }
+   }
+  },
+  "memorial-day": {
+   "name": "Memorial Day",
+   "title": "Memorial Day",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "memorial day",
+   "cycles": {
+    "2027": {
+     "start": "2027-05-17",
+     "end": "2027-05-31"
+    }
+   }
+  },
+  "fathers-day": {
+   "name": "Father's Day",
+   "title": "Father's Day",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "father'?s'? day",
+   "cycles": {
+    "2027": {
+     "start": "2027-06-07",
+     "end": "2027-06-20"
+    }
+   }
+  },
+  "prime-day": {
+   "name": "Prime Day",
+   "title": "Prime Day",
+   "priority": 25,
+   "recurring": "annual",
+   "words": "prime day|prime big deal|big deal days",
+   "note": "Amazon sets the dates each year (July, and a second event in October); brands run matching sales on their own stores. The harvest fills the cycle from the brands' phases.",
+   "cycles": {
+    "2027": {
+     "start": null,
+     "end": null
+    }
+   }
+  },
+  "july-4th": {
+   "name": "Fourth of July",
+   "title": "4th of July",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "4th of july|fourth of july|july 4|independence day",
+   "cycles": {
+    "2027": {
+     "start": "2027-06-24",
+     "end": "2027-07-05"
+    }
+   }
+  },
+  "back-to-school": {
+   "name": "Back to school",
+   "title": "Back-to-School",
+   "priority": 35,
+   "recurring": "annual",
+   "words": "back to school|back-to-school|student",
+   "cycles": {
+    "2027": {
+     "start": "2027-07-15",
+     "end": "2027-09-06"
+    }
+   }
+  },
+  "labor-day": {
+   "name": "Labor Day",
+   "title": "Labor Day",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "labor day|labour day",
+   "cycles": {
+    "2027": {
+     "start": "2027-08-30",
+     "end": "2027-09-07"
+    }
+   }
+  },
+  "singles-day": {
+   "name": "Singles' Day (11.11)",
+   "title": "11.11",
+   "priority": 30,
+   "recurring": "annual",
+   "words": "\\b11\\.11\\b|singles'? day|double 11",
+   "cycles": {
+    "2027": {
+     "start": "2027-11-08",
+     "end": "2027-11-11"
+    }
+   }
+  },
+  "black-friday": {
+   "name": "Black Friday and Cyber Monday",
+   "title": "Black Friday",
+   "priority": 5,
+   "recurring": "annual",
+   "words": "black friday|cyber monday|cyber week|\\bbfcm\\b|\\bbf\\b",
+   "note": "2026's pages were built by hand from src/bfcm.json (Barry 11-10) and are listed here with legacy bfcm. Thanksgiving 2027 is Nov 25: Black Friday Nov 26, Cyber Monday Nov 29.",
+   "cycles": {
+    "2026": {
+     "start": "2026-11-01",
+     "end": "2026-11-30"
+    },
+    "2027": {
+     "start": "2027-11-01",
+     "end": "2027-11-29"
+    }
+   }
+  },
+  "brand-sale": {
+   "name": "Brand sale",
+   "title": "",
+   "priority": 99,
+   "recurring": "once",
+   "words": "",
+   "note": "A sale tied to no shopping event (an anniversary, a flash or launch sale): shown in sale lines, never given an event page."
+  }
+ },
+ "brands": {},
+ "pages": {
+  "black-friday-power-station-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "portable power station",
+   "categories": [
+    "power-station",
+    "solar-kit",
+    "solar-panel",
+    "inverter",
+    "electric-cooler",
+    "wind-turbine"
+   ]
+  },
+  "black-friday-headphone-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "headphones and earbuds",
+   "categories": [
+    "headphones",
+    "earbuds",
+    "speaker",
+    "microphone"
+   ]
+  },
+  "black-friday-charger-power-bank-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "charger and power bank",
+   "categories": [
+    "usb-c-charger",
+    "power-bank",
+    "wireless-charger",
+    "cable",
+    "travel-adapter",
+    "phone-wallet",
+    "ssd-enclosure",
+    "usb-switch",
+    "kvm-switch"
+   ]
+  },
+  "black-friday-projector-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "projector",
+   "categories": [
+    "projector",
+    "portable-monitor"
+   ]
+  },
+  "black-friday-lifepo4-battery-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "LiFePO4 battery",
+   "categories": [
+    "lithium-battery",
+    "battery-charger"
+   ]
+  },
+  "black-friday-3d-printer-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "3D printer and 3D scanner",
+   "categories": [
+    "3d-printer",
+    "3d-scanner",
+    "build-plate"
+   ]
+  },
+  "black-friday-security-camera-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "security camera",
+   "categories": [
+    "security-camera",
+    "pet-camera",
+    "bird-feeder-camera",
+    "video-doorbell",
+    "baby-monitor",
+    "dash-cam",
+    "robot-mower",
+    "smart-plug"
+   ]
+  },
+  "black-friday-camera-lens-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "noun": "camera lens and filter",
+   "categories": [
+    "camera-lens",
+    "lens-filter",
+    "camera-accessory",
+    "waterproof-camera",
+    "ptz-camera",
+    "video-recorder",
+    "video-encoder"
+   ]
+  },
+  "black-friday-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "hub": true
+  },
+  "cyber-monday-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-10",
+   "hub": true
+  },
+  "allpowers-black-friday-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-17",
+   "brand_page": true
+  },
+  "bluetti-black-friday-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-17",
+   "brand_page": true
+  },
+  "black-friday-solar-generator-deals": {
+   "event": "black-friday",
+   "cycle": "2026",
+   "legacy": "bfcm",
+   "created": "2026-11-17",
+   "brand_page": true
+  }
+ }
+}
