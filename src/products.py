@@ -14124,6 +14124,22 @@ PRODUCTS = [
  "fit": 'A Model 3 owner who wants Lectron app scheduling and has an electrician-approved 50 A NEMA 14-50 circuit.',
  "caveats": ['The fixed wall plug fits NEMA 14-50.', 'Check that the 16 ft cable reaches the charge port from the outlet.']},
 
+{"slug": 'ugreen-130w-usb-c-car-charger',
+ "brand": 'UGREEN',
+ "program": 'cj:ugreen',
+ "category": 'usb-c-charger',
+ "name": 'UGREEN 130W USB-C Car Charger with 100W USB-C Cable',
+ "model": '90889 / CD293',
+ "url": 'https://us.ugreen.com/products/ugreen-130w-usb-c-car-charger?variant=39964081029182',
+ "price": 22.42,
+ "verified": '2026-12-15',
+ "specs": [('US variant', '39964081029182, listed as Only Charger. UGREEN includes a 3.3 ft 100 W USB-C cable.'), ('Laptop port', 'USB-C2, USB PD up to 100 W at 20 V / 5 A'), ('Two USB-C devices', '100 W on USB-C2 + 30 W on USB-C1, rated'), ('Ports', '2 × USB-C and 1 × USB-A'), ('Maximum total output', '130 W rated'), ('Vehicle input', '12–24 V DC, 14.6 A maximum in the CD293 manual')],
+ "warranty": '2-year product warranty from UGREEN US.',
+ "returns": '30-day returns through UGREEN US.',
+ "summary": 'A three-port accessory-socket charger with a 100 W laptop port and a matching cable in the box.',
+ "fit": 'For short bursts at 100 W or a laptop with lower power needs.',
+ "caveats": ['Techtest’s Michael Barton measured about five minutes at 100 W before output fell to about 45 W.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
