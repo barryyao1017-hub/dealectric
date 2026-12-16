@@ -1,0 +1,178 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that two 12 V inverters rated for 3,000 W AC have different maximum continuous battery-input ratings that put the recommended 350 A Renogy REGO on opposite sides of the cutoff: 310 A for Renogy’s RIV1230PU-126 and 360 A for Samlex’s PST-3000-12.",
+ "standout": 3,
+ "standout_why": "CampingSolar already explains why falling voltage and conversion losses raise DC current. The cited Renogy REGO manual, Ohmitron datasheet, LiTime page and Epoch V2 Elite page give battery-side limits. The top-ranked WattCycle Mini and Go Power pages also give battery-side figures. The two inverter manuals add the model-specific DC input ratings needed to decide whether the saved answer’s 350 A pick has enough headroom.",
+ "decides": "For the Renogy RIV1230PU-126, the REGO 400Ah clears the inverter’s 310 A continuous-input rating on paper. For the Samlex PST-3000-12, its 350 A rating falls 10 A short of the published maximum. The Ohmitron OhmPower-400 clears the Samlex current screen on its datasheet, with US price and availability still unsourced. The WattCycle 314Ah Ultra is the least expensive of the three in-stock 300 A candidates checked and is a conditional pick for an inverter whose full-load draw stays within 300 A at the lowest loaded voltage and whose startup demand the battery can support. The two Vatrer variants have the same continuous-current limit. Dealectric does not test units.",
+ "candidates": [
+  "WattCycle 12V 314Ah Ultra Bluetooth",
+  "Vatrer 12V 300Ah Heated with Cooling Fan",
+  "Vatrer 12V 460Ah Self-Heating",
+  "Renogy REGO 12V 400Ah",
+  "Ohmitron OhmPower-400",
+  "LiThink 12V 334Ah Mini Pro",
+  "Vatrer 12V 300Ah Self-Heating, 200A version",
+  "LiTime 12V 460Ah Group 8D",
+  "Epoch 12V 460Ah V2 Elite",
+  "Victron Lithium SuperPack NG 12.8V/200Ah"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Full-load current and voltage breakpoint",
+   "value": "278 A at 12.0 V, 303 A at 11.0 V, and 11.11 V at 300 A",
+   "source": "https://www.campingsolar.us/lifepo4-battery-max-inverter-size/",
+   "source_title": "12V Lithium Battery Inverter Size: BMS Amp Limits",
+   "read": "2026-12-15",
+   "note": "Calculated as 3,000 W ÷ (loaded voltage at the inverter terminals × 0.90). The 11.11 V result is the approximate minimum loaded voltage for a 300 A battery in this example. The inverter’s actual efficiency and DC input rating govern the pairing."
+  },
+  {
+   "product": "general",
+   "label": "Renogy RIV1230PU-126 maximum continuous battery input",
+   "value": "310 A DC at a 3,000 W AC output rating",
+   "source": "https://www.renogy.com/cdn/shop/files/RIV1210PU-126_RIV1220PU-126_RIV1230PU-126_12V_Inverter_With_Transfer_Switch_EN__UM_A3_0569c5fe-aebb-4f24-866d-61cf83546056.pdf?v=3473929776614824749#page=25",
+   "source_title": "Renogy 12V Pure Sine Wave Inverter with Transfer Switch User Manual",
+   "read": "2026-12-15",
+   "note": "The specifications table gives 87% full-load efficiency and a low-voltage shutdown of 10.5 V ± 0.3 V. Renogy calls the 310 A figure “Maximum Continuous Battery Input Current.”"
+  },
+  {
+   "product": "general",
+   "label": "Samlex PST-3000-12 maximum continuous battery input",
+   "value": "360 A DC at a 3,000 W AC output rating",
+   "source": "https://images.carid.com/samlex/batteries-power/pdf/pst-3000-12-owners-manual.pdf#page=36",
+   "source_title": "Samlex America PST-3000-12 and PST-3000-24 Owner’s Manual",
+   "read": "2026-12-15",
+   "note": "Table 8.2 and Note 1 identify 360 A as the rated continuous DC input current drawn from the battery. The same manual lists 3,000 W continuous output at power factor 1."
+  },
+  {
+   "product": "general",
+   "label": "Vatrer’s own 3,000 W inverter bank guidance",
+   "value": "3 × 100 Ah, 2 × 200 Ah, or 2 × 300 Ah",
+   "source": "https://www.vatrerpower.com/products/vatrer-3000-watt-pure-sine-wave-inverter-12v-dc-to-110v-120v-ac-power-inverter?variant=45676166545566",
+   "source_title": "Vatrer 3000 Watt Pure Sine Wave Inverter 12V DC to 110V/120V AC",
+   "read": "2026-12-15",
+   "note": "Vatrer recommends these configurations for stable 3,000 W operation and says they help prevent excessive voltage drop. This is the inverter maker’s guidance for that model."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Continuous discharge, overcurrent protection, energy and US single-pack price",
+   "value": "300 A continuous, 310 A ± 10 A overcurrent protection, 4,019 Wh nominal, $599.99 USD",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle 12V 314Ah Ultra Bluetooth LiFePO₄ Battery with 300A BMS",
+   "read": "2026-12-15",
+   "note": "Maker’s tech table and in-stock US 1 Pack variant 50327743103272. Dealectric slug wattcycle-12v-314ah-ultra-bluetooth. The protection threshold sits close to the continuous limit. The saved search’s 314Ah Mini is a different model."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "label": "Continuous discharge, energy and US single-pack price",
+   "value": "300 A continuous, 3,840 Wh nominal, $839.99 USD",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with Cooling Fan",
+   "read": "2026-12-15",
+   "note": "Maker’s tech table and in-stock US 1 PACK variant 44669959471262, SKU D-12V-300AH-300A-BT-H-Black. Vatrer says the fan moves heat away from the BMS during sustained discharge. Its stated continuous limit remains 300 A."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Continuous discharge, energy and US single-pack price",
+   "value": "300 A continuous, 5,888 Wh nominal, $1,049.99 USD",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery for RV Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "Maker’s tech table and in-stock US 1 PACK variant 44781783023774, SKU D-460AH-300A-HJR-JZ."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Maximum continuous discharge",
+   "value": "350 A from −20 °C to 60 °C, 5,120 Wh nominal",
+   "source": "https://cdn.shopify.com/s/files/1/0631/0137/0483/files/User_20Manual_REGO_2012V_20400Ah_20Lithium_20Iron_20Phosphate_20Battery.pdf?v=1752029830#page=54",
+   "source_title": "Renogy REGO 12V 400Ah Lithium Iron Phosphate Battery User Manual",
+   "read": "2026-12-15",
+   "note": "Renogy’s electrical specifications give 350 A continuous and rate energy at 0.2C and 25 °C."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Renogy US single-battery listing",
+   "value": "$3,459.99 USD listed, sold out",
+   "source": "https://www.renogy.com/products/rego-12v-400ah-lifepo4-battery",
+   "source_title": "REGO 12V 400Ah Lithium Iron Phosphate Battery | Renogy US",
+   "read": "2026-12-15",
+   "note": "Renogy US variant 43178723311731, 1 battery. Storecheck reported the exact single variant unavailable."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Single-battery listing at the retailer shown by ChatGPT",
+   "value": "$3,459.99 USD before codes, available to order",
+   "source": "https://yourtechhaven.com/products/renogy-rego-12v-400ah-lifepo4-battery",
+   "source_title": "Renogy REGO 12V 400Ah LiFePO4 Battery | Your Tech Haven",
+   "read": "2026-12-15",
+   "note": "Your Tech Haven US 1 Battery variant 50630139281573 returned available in storecheck. This is retailer price and availability evidence for a Renogy partner-brand product."
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Continuous discharge and time-limited surge",
+   "value": "400 A continuous, 800 A for less than 30 s, 1,600 A for 150 ms",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack Specification Sheet",
+   "read": "2026-12-15",
+   "note": "Maker’s electrical table gives 5,120 Wh nominal and a 10 V BMS discharge cutoff. The 400 A figure clears the Samlex maximum-current screen on paper."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro",
+   "label": "Long-term and short-duration discharge",
+   "value": "200 A long-term, 300 A for up to 5 min",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "The maker’s output specification sets a five-minute limit on the 300 A headline figure."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating, 200A version",
+   "label": "Continuous discharge of the similarly named Vatrer",
+   "value": "200 A continuous, 2,560 W DC at 12.8 V nominal",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "source_title": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-15",
+   "note": "SKU D-300AH-HEI-JR-DJ. Vatrer’s FAQ rules out a continuous 3,000 W AC load from one of these batteries."
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "label": "Continuous discharge",
+   "value": "250 A continuous",
+   "source": "https://www.litime.com/products/12v-460ah-lithium-battery",
+   "source_title": "LiTime 12V 460Ah LiFePO4 Lithium Group 8D Battery",
+   "read": "2026-12-15",
+   "note": "The maker’s BMS table gives 3,200 W continuous on the DC side. At 12.8 V and an assumed 90% inverter efficiency, 250 A yields 2,880 W AC."
+  },
+  {
+   "product": "Epoch 12V 460Ah V2 Elite",
+   "label": "Continuous discharge and timed surge",
+   "value": "230 A continuous, 500 A for 30 s",
+   "source": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21",
+   "source_title": "Epoch 12V 460Ah V2 Elite LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "Epoch calculates 2,944 W DC at nominal voltage before inverter losses."
+  },
+  {
+   "product": "Victron Lithium SuperPack NG 12.8V/200Ah",
+   "label": "Conditions on the 400 A rating",
+   "value": "400 A for approximately 10 min at 25 °C ambient and 100% state of charge, 100 A recommended for continuous use",
+   "source": "https://www.victronenergy.com/media/pg/Lithium_SuperPack_NG/en/technical-data.html",
+   "source_title": "Victron Lithium SuperPack NG Manual, Technical Data",
+   "read": "2026-12-15",
+   "note": "Footnote 8 qualifies the table’s maximum continuous-discharge entry. The 400 A figure alone gives insufficient evidence for a sustained 3,000 W recommendation."
+  }
+ ],
+ "unsourced": [
+  "Ohmitron OhmPower-400 US single-battery price and orderable stock. Checked Ohmitron’s site, its specification sheet and exact-model retailer searches on 2026-12-15. Amazon blocked the exact-model query.",
+  "Duration for the WattCycle 314Ah Ultra’s advertised 350 A peak and timed peak ratings for the exact Vatrer heated 300Ah and 460Ah variants. Checked the US listings, manual sources and named-review searches on 2026-12-15.",
+  "Independent bench runs through a full discharge at 3,000 W AC for the exact shortlisted battery and inverter combinations. Checked maker documentation and named-review searches on 2026-12-15.",
+  "The saved Renogy Canada manual URL and NAZ Solar Electric article URL did not open. The Renogy manual was readable through another copy of the manufacturer PDF."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

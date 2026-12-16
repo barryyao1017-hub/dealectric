@@ -1,0 +1,146 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the 12 V Xantrex Freedom XC PRO 3000 is rated at 304 A DC at full load, above the 300 A continuous rating of the WattCycle 314Ah Ultra and both shortlisted Vatrer batteries.",
+ "standout": 3,
+ "standout_why": "The 304 A figure changes the single-battery pick for the Xantrex. CampingSolar estimates inverter demand at 12.8 V and 90% efficiency (https://www.campingsolar.us/lifepo4-battery-max-inverter-size/, read 2026-12-15). The cited Renogy manual gives the REGO battery’s discharge limit (https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54, read 2026-12-15), the Ohmitron datasheet gives battery-side current limits (https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf, read 2026-12-15), and Crimp Studio illustrates a Phoenix 1200 installation (https://crimp.studio/component/batt-renogy-400/, read 2026-12-15). Xantrex’s own manual supplies the model-specific requirement (https://xantrex.com/wp-content/uploads/2024/07/975-0799-01-01_Rev-F.pdf, read 2026-12-15).",
+ "decides": "For the Xantrex Freedom XC PRO 3000, exclude the three 300 A batteries as single-pack picks at the inverter’s published full-load rating. The Renogy REGO 12V 400Ah clears that continuous-current comparison, and Renogy documents a complete one-battery DC connection for its own 3,000 W RIV1230RCH-SPS inverter/charger. For a different inverter whose full-load demand stays within 300 A and whose startup demand fits the battery’s documented limits, the WattCycle 314Ah Ultra is the lower-priced option among the three checked partner single packs. The shopper’s inverter model and startup load determine the final fit. Dealectric did not test these units.",
+ "candidates": [
+  "Renogy REGO 12V 400Ah RBT12400LFPL-SHBT",
+  "WattCycle 12V 314Ah Ultra Bluetooth",
+  "Vatrer 12V 300Ah Heated with Cooling Fan D-12V-300AH-300A-BT-H-Black",
+  "Vatrer 12V 460Ah Self-Heating D-460AH-300A-HJR-JZ",
+  "Ohmitron OhmPower-400"
+ ],
+ "findings": [
+  {
+   "product": "Xantrex Freedom XC PRO 3000",
+   "label": "Full-load DC input",
+   "value": "304 A DC nominal at full load",
+   "source": "https://xantrex.com/wp-content/uploads/2024/07/975-0799-01-01_Rev-F.pdf",
+   "source_title": "Xantrex Freedom XC PRO Owner’s Guide, Rev. F",
+   "read": "2026-12-15",
+   "note": "Table 19 applies to the standard and marine 12 V 3000 models. A 300 A battery falls 4 A below the published nominal figure. Table 5 specifies 4/0 AWG minimum for a one-way run under 5 ft and a maximum 350 A DC battery fuse."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah RBT12400LFPL-SHBT",
+   "label": "Documented one-battery inverter pairing",
+   "value": "Renogy RIV1230RCH-SPS with Anderson SB350, 4/0 AWG adapter cable, REGO 4-port 400 A system combiner and 400 A NH2 fuse",
+   "source": "https://www.renogy.com/content/RIV1230RCH-SPS/User%20Manual_REGO%2012V%203000W%20HF%20Inverter%20Charger.pdf#page=12",
+   "source_title": "Renogy REGO 12V 3000W HF Inverter Charger User Manual",
+   "read": "2026-12-15",
+   "note": "Section 3.3 shows one REGO 400 Ah battery in Scenario A. The 400 A figure is the specified fuse size and inverter input protection threshold. The inverter’s 3,000 W full-load DC input range is 11–15.8 V."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah RBT12400LFPL-SHBT",
+   "label": "Battery continuous discharge",
+   "value": "350 A at −20 to 60 °C, 5,120 Wh at 12.8 V nominal",
+   "source": "https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54",
+   "source_title": "Renogy REGO RBT12400LFPL-SHBT-US User Manual, Technical Specifications",
+   "read": "2026-12-15",
+   "note": "The battery clears Xantrex’s nominal full-load figure by 46 A on the continuous-current comparison. Startup compatibility depends on the actual load."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "US maker single-pack listing",
+   "value": "$3,459.99 USD listed, single pack unavailable",
+   "source": "https://www.renogy.com/products/rego-12v-400ah-lifepo4-battery",
+   "source_title": "Renogy US REGO 12V 400Ah LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "Storecheck verified the 1 battery variant, ID 43178723311731."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Single pack at the retailer ChatGPT showed",
+   "value": "$3,459.99 USD, single pack available",
+   "source": "https://yourtechhaven.com/products/renogy-rego-12v-400ah-lifepo4-battery",
+   "source_title": "Your Tech Haven Renogy REGO 12V 400Ah LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "Storecheck returned the 1 Battery variant, ID 50630139281573, as available. The retailer identifies the REGO 400 Ah model family and omits the Renogy part number."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Single-pack continuous output",
+   "value": "300 A continuous, 4,019 Wh at 12.8 V nominal",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle US 12V 314Ah Ultra Bluetooth LiFePO₄ Battery with 300A BMS",
+   "read": "2026-12-15",
+   "note": "Storecheck verified availability for the 1 Pack variant, ID 50327743103272. Dealectric slug wattcycle-12v-314ah-ultra-bluetooth. This is the Ultra model. The Mini in the top search result is a separate model."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan D-12V-300AH-300A-BT-H-Black",
+   "label": "US cooling-fan variant",
+   "value": "300 A continuous, 3,840 Wh at 12.8 V nominal, $839.99 USD",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with Cooling Fan",
+   "read": "2026-12-15",
+   "note": "Storecheck verified the available US 1 PACK variant, ID 44669959471262. Vatrer names 3,000 W inverter use in the FAQ and gives 3,840 W as continuous battery-side power. The exact inverter governs DC draw."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating UL 1973 D-300AH-HEI-JR-DJ",
+   "label": "Same-capacity model excluded from full-load use",
+   "value": "200 A continuous, 2,560 W battery-side at 12.8 V",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power?sca_ref=12448100.VmpNuZDgj5",
+   "source_title": "Vatrer UL 1973 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-15",
+   "note": "Dealectric slug vatrer-12v-300ah-self-heating-200a-ul1973 identifies this model. The 300 A rating belongs to the separate cooling-fan SKU."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating D-460AH-300A-HJR-JZ",
+   "label": "US heated single-pack variant",
+   "value": "300 A continuous, 5,888 Wh at 12.8 V nominal, $1,049.99 USD",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery for RV Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "Storecheck verified the available US 1 PACK variant, ID 44781783023774. The larger battery adds energy while retaining the 300 A continuous limit."
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Continuous and time-limited discharge",
+   "value": "400 A continuous, 800 A for under 30 s, 1,600 A for 150 ms",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack Datasheet",
+   "read": "2026-12-15",
+   "note": "The continuous rating clears the Xantrex published nominal draw. The datasheet provides battery-side ratings and gives no inverter-specific pairing."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Duration of the advertised 300 A output",
+   "value": "200 A long-term continuous, 300 A for up to 5 minutes",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "Exclude it from the continuous full-load shortlist."
+  },
+  {
+   "product": "Victron MultiPlus-II 2x120V 12/3000/120-50",
+   "label": "Continuous AC output in inverter mode",
+   "value": "2,400 W at 25 °C, 2,200 W at 40 °C",
+   "source": "https://www.victronenergy.com/media/pg/MultiPlus-II_2x120V/en/technical-specifications-mp-ii-2x120v.html",
+   "source_title": "Victron MultiPlus-II 2x120V Technical Specifications",
+   "read": "2026-12-15",
+   "note": "Victron rates this model at 3,000 VA. Its continuous watt rating rules it out when the load itself needs 3,000 W."
+  },
+  {
+   "product": "Victron MultiPlus-II 2x120V 12/3000/120-50",
+   "label": "Recommended battery capacity",
+   "value": "400–1,200 Ah",
+   "source": "https://www.victronenergy.com/media/pg/MultiPlus-II_2x120V/en/installation.html",
+   "source_title": "Victron MultiPlus-II 2x120V Installation",
+   "read": "2026-12-15",
+   "note": "One WattCycle 314 Ah Ultra or one Vatrer 300 Ah Cooling Fan falls below Victron’s recommended capacity. One Vatrer 460 Ah meets the capacity recommendation. The inverter’s own output limit still applies."
+  }
+ ],
+ "unsourced": [
+  "Ohmitron OhmPower-400 US single-pack price, stock and named inverter pairing. I checked Ohmitron’s site, datasheet and retailer search results.",
+  "A timed startup-current rating tied to each exact WattCycle Ultra and Vatrer single-pack SKU. I checked the US spec tables, the makers’ manual listings and exact-model reviewer results. The Vatrer PDFs were served as images without extractable text.",
+  "An independently measured 3,000 W AC run with the exact shortlisted batteries, with inverter model, loaded DC voltage and cutoff stated. I checked maker documents and exact-model reviewer results.",
+  "The original cited Renogy Canada PDF URL failed to open. I used the readable Renogy manual hosted on its Shopify CDN and the cited ManualsLib specification page."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

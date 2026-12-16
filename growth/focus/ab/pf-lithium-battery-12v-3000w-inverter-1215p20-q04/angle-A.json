@@ -1,0 +1,139 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that Go Power!’s 300 Ah battery is rated for 400 A for only 10 minutes from 25°C, while Go Power!’s own SSW-3000-12-HW inverter draws about 280 A at full load and calls for at least 400 Ah of lithium capacity for sustained use.",
+ "standout": 3,
+ "standout_why": "The rank-3 Go Power! battery page claims one pack can run a 3,000 W inverter at full load and lists 200 A continuous and 400 A surge without giving the surge duration. The cited Renogy manual, Ohmitron datasheet, Epoch V2 Elite page and LiTime 460 Ah page give battery-side ratings. CampingSolar explains voltage sag and conversion losses. None makes the model-specific comparison that overturns the Go Power! battery page’s claim. Pages read 2026-12-15: https://gopowersolar.com/products/300ah-advanced-lithium-battery, https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54, https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf, https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21, https://www.litime.com/products/12v-460ah-lithium-battery, https://www.campingsolar.us/lifepo4-battery-max-inverter-size/.",
+ "decides": "For sustained full load on the Go Power! SSW-3000-12-HW, the 400 Ah recommendation rules out the WattCycle 314 Ah Ultra and Vatrer 300 Ah Cooling Fan as single-pack picks. The Vatrer 460 Ah Self-Heating is the lowest-priced single pack checked that clears both Go Power!’s capacity recommendation and its stated full-load draw. It still needs sufficient loaded voltage and a surge rating that covers the actual load. For an inverter with no 400 Ah recommendation whose continuous and transient DC demands fit the battery, the WattCycle Ultra is the value pick among the checked packs. If the load must hold 3,000 W at 11.0 V and 90% efficiency, the Renogy REGO’s 350 A rating clears the approximately 303 A continuous demand. Renogy’s own single-pack listing was sold out, and Your Tech Haven showed the single pack available.",
+ "candidates": [
+  "WattCycle 12V 314Ah Ultra Bluetooth",
+  "Vatrer 12V 300Ah Heated with Cooling Fan",
+  "Vatrer 12V 460Ah Self-Heating",
+  "Renogy REGO 12V 400Ah",
+  "Go Power! GP-ADV-LITH-300",
+  "LiThink 12V 334Ah Mini Pro Heated",
+  "Vatrer 12V 300Ah Self-Heating UL 1973",
+  "Ohmitron OhmPower-400"
+ ],
+ "findings": [
+  {
+   "product": "Go Power! GP-ADV-LITH-300",
+   "label": "Continuous discharge and timed surge",
+   "value": "200 A continuous; 400 A for 10 min; 1,000 A for 1 s",
+   "source": "https://s3-us-west-2.amazonaws.com/catsy.549/GoPowerGP-ADV-LIFEPO4_IOM__AMERICAS-en-fr.pdf",
+   "source_title": "Go Power! Advanced Lithium Battery Installation and Operating Manual",
+   "read": "2026-12-15",
+   "note": "The 300 Ah column gives a 25°C starting temperature for all three ratings. At 12.0 V loaded and 90% inverter efficiency, the continuous rating translates to 2,160 W AC."
+  },
+  {
+   "product": "general",
+   "label": "Go Power! SSW-3000-12-HW full-load draw and battery-bank recommendation",
+   "value": "About 280 A DC at 3,000 W AC; at least 400 Ah of lithium for sustained use",
+   "source": "https://gopowersolar.com/products/ssw-3000-12-hw?variant=42673788223565",
+   "source_title": "Go Power! 3000W Smart Pure Sine Wave Hardwire Inverter, 12V",
+   "read": "2026-12-15",
+   "note": "Go Power!’s inverter FAQ gives the approximate draw and recommended bank capacity. A single GP-ADV-LITH-300 falls short on both continuous current and capacity."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Continuous discharge and nominal energy",
+   "value": "300 A continuous; 4,019.2 Wh",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle 12V 314Ah Ultra Bluetooth LiFePO₄ Battery with 300A BMS",
+   "read": "2026-12-15",
+   "note": "Maker’s continuous rating and 12.8 V × 314 Ah. US one-pack variant 50327743103272 was available in storecheck. Store price {price:wattcycle-12v-314ah-ultra-bluetooth}."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "label": "Continuous discharge, nominal energy and US single-pack price",
+   "value": "300 A continuous; 3,840 Wh; $839.99 USD",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with 300A BMS and Cooling Fan for RVs",
+   "read": "2026-12-15",
+   "note": "Maker’s continuous rating and 12.8 V × 300 Ah. US 1 PACK variant 44669959471262 was available in storecheck at the listed store price before taxes, shipping and discounts."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Continuous discharge, nominal energy and US single-pack price",
+   "value": "300 A continuous; 5,888 Wh; $1,049.99 USD",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery for RV Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "Maker’s continuous rating and 12.8 V × 460 Ah. US 1 PACK variant 44781783023774 was available in storecheck at the listed store price before taxes, shipping and discounts."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Continuous discharge and nominal energy",
+   "value": "350 A continuous from −20°C to 60°C; 5,120 Wh",
+   "source": "https://www.renogy.com/content/RBT12400LFPL-SHBT/Specification_REGO%2012V%20400Ah%20Lithium%20Iron%20Phosphate%20Battery.pdf#page=2",
+   "source_title": "Renogy REGO 12V 400Ah Lithium Iron Phosphate Battery Specification",
+   "read": "2026-12-15",
+   "note": "Renogy specifies 400 Ah at 0.2C and 25°C. Nominal energy is 12.8 V × 400 Ah."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Maker’s US single-pack stock",
+   "value": "Sold out, 1 battery",
+   "source": "https://www.renogy.com/products/rego-12v-400ah-lifepo4-battery",
+   "source_title": "REGO 12V 400Ah Lithium Iron Phosphate Battery | Renogy US",
+   "read": "2026-12-15",
+   "note": "Storecheck returned unavailable for the exact Renogy US single-battery variant 43178723311731."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "US single-pack price at the retailer shown in the saved answer",
+   "value": "$3,459.99 USD",
+   "source": "https://yourtechhaven.com/products/renogy-rego-12v-400ah-lifepo4-battery",
+   "source_title": "Renogy REGO 12V 400Ah LiFePO4 Battery | Your Tech Haven",
+   "read": "2026-12-15",
+   "note": "Your Tech Haven’s 1 Battery variant 50630139281573 was available in storecheck at the displayed price before taxes, shipping and discounts."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Long-term current versus 300 A headline",
+   "value": "200 A long-term; 300 A for up to 5 min",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "Use 200 A for sustained sizing. LiThink’s 3,840 W figure is DC at 12.8 V for the five-minute rating."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating UL 1973",
+   "label": "Continuous discharge on the similarly named heated model",
+   "value": "200 A continuous",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "source_title": "Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating",
+   "read": "2026-12-15",
+   "note": "This is the model already listed as vatrer-12v-300ah-self-heating-200a-ul1973. The separate Cooling Fan model carries Vatrer’s 300 A continuous rating."
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Continuous and timed surge discharge",
+   "value": "400 A continuous; 800 A for under 30 s",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack Datasheet",
+   "read": "2026-12-15",
+   "note": "The datasheet clears the continuous current screen. US single-pack price and availability were omitted."
+  },
+  {
+   "product": "general",
+   "label": "Comparison footnote for a sustained 3,000 W AC load",
+   "value": "278 A at 12.0 V; 303 A at 11.0 V; 300 A break-even at 11.11 V",
+   "source": "https://www.campingsolar.us/lifepo4-battery-max-inverter-size/",
+   "source_title": "12V Lithium Battery Inverter Size: BMS Amp Limits",
+   "read": "2026-12-15",
+   "note": "Dealectric calculation using 3,000 W ÷ (loaded voltage at the inverter’s DC terminals × 0.90). At 11.0 V, the 300 A packs match 2,970 W AC under this assumption. Capacity determines how much energy is available. The continuous current rating determines whether the battery can supply the load at that voltage. Check the inverter’s battery-bank guidance and the size and duration of startup demand independently. Dealectric does not test units."
+  }
+ ],
+ "unsourced": [
+  "A US single-pack offer and price for Ohmitron OhmPower-400. Checked the maker’s datasheet and site at https://ohmitron.com/ and searched for an exact US listing on 2026-12-15.",
+  "A duration for WattCycle’s advertised 350 A peak on the exact 314 Ah Ultra single pack. Checked its US listing, its linked 12V Series manual and Charged Reviews’ exact-SKU profile at https://chargedreviews.com/batteries/wattcycle-wt12v314ah300ultrabt on 2026-12-15.",
+  "An independently measured, sustained 3,000 W AC run with named inverter, loaded DC voltage, test current and cutoff for the exact picks. Checked maker documentation and named coverage including Will Prowse’s 300 Ah roundup at https://www.youtube.com/watch?v=8WmS8OkJ-g4, the Vatrer 460 Ah owner-report review at https://stuffvsthings.com/p/vatrer-12v-460ah-self-heating-lifepo4-battery/ and WattMojo’s REGO audit at https://wattmojo.com/renogy-rego-12v-400ah-lifepo4-battery/ on 2026-12-15."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

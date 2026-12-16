@@ -1,0 +1,486 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that sizing for the Go Power! GP-IC-3000-12 inverter’s published 400 A maximum continuous DC input leaves the Renogy REGO 400Ah 50 A short and the Ohmitron OhmPower-400 exactly at its continuous rating.",
+ "standout": 2,
+ "standout_why": "CampingSolar explains why current rises as voltage falls and compares batteries at 12.8 V and 90% efficiency. The cited Renogy and Ohmitron documents give the battery ratings, and the Epoch and LiTime pages give their respective continuous limits. The top WattCycle Mini and Go Power! 300Ah pages give battery-side figures. The missing comparison is against a named inverter’s published maximum continuous DC input. Sources read 2026-12-15: https://www.campingsolar.us/lifepo4-battery-max-inverter-size/ ; https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54 ; https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf ; https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21 ; https://www.litime.com/products/12v-460ah-lithium-battery ; https://www.wattcycle.com/products/12v-300ah-mini-lifepo4-battery ; https://gopowersolar.com/products/300ah-advanced-lithium-battery ; https://s3-us-west-2.amazonaws.com/catsy.549/SPEC_GP-IC-3000.pdf#page=1",
+ "decides": "For an existing GP-IC-3000-12 installation sized to cover the published maximum, the OhmPower-400 is the only candidate here rated to cover 400 A continuously, with zero margin and no verified US retail offer. For a 3,000 W AC load at 90% efficiency and 11.0 V at the inverter, the 350 A REGO has about 47 A of continuous-current margin. Your Tech Haven listed the single battery as available, while Renogy’s own US single pack was sold out. Where the inverter manual, startup load, and loaded voltage permit a 300 A pack, the listed WattCycle 314Ah Ultra is the least expensive qualifying single pack checked. Its calculated 11.11 V threshold is where the pack has zero current margin. Sources and calculations are in findings, read 2026-12-15.",
+ "candidates": [
+  "WattCycle 12V 314Ah Ultra Bluetooth",
+  "Vatrer 12V 300Ah Heated with Cooling Fan",
+  "Vatrer 12V 460Ah Self-Heating",
+  "WattCycle 12V 628Ah Ultra Bluetooth",
+  "Vatrer 12V 600Ah Bluetooth",
+  "Vatrer 12V 560Ah Self-Heating",
+  "Renogy REGO 12V 400Ah",
+  "Ohmitron OhmPower-400",
+  "LiTime 12V 460Ah Group 8D",
+  "Epoch 12V 460Ah V2 Elite",
+  "LiThink 12V 334Ah Mini Pro Heated"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Continuous DC input published for the Go Power! GP-IC-3000-12",
+   "value": "400 A DC",
+   "source": "https://s3-us-west-2.amazonaws.com/catsy.549/SPEC_GP-IC-3000.pdf#page=1",
+   "source_title": "Go Power! IC3000 Inverter/Charger specification sheet",
+   "read": "2026-12-15",
+   "note": "Go Power specifies 3,000 W continuous AC and a 400 A maximum continuous DC input. The maximum is the screening target for this comparison. Go Power now identifies this exact inverter as a legacy model at https://gopowersolar.com/products/go-power-ic-series-3000w-inverter-charger-12v-125a-charger-50a-transfer-switch-gp-ic-3000-12."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Continuous-current margin against the Go Power! maximum",
+   "value": "−50 A",
+   "source": "https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54",
+   "source_title": "Renogy REGO RBT12400LFPL-SHBT-US User Manual, Technical Specifications",
+   "read": "2026-12-15",
+   "note": "350 A battery continuous − 400 A inverter maximum = −50 A. Inverter source https://s3-us-west-2.amazonaws.com/catsy.549/SPEC_GP-IC-3000.pdf#page=1"
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Continuous-current margin against the Go Power! maximum",
+   "value": "0 A",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack",
+   "read": "2026-12-15",
+   "note": "400 A battery continuous − 400 A inverter maximum = 0 A. Inverter source https://s3-us-west-2.amazonaws.com/catsy.549/SPEC_GP-IC-3000.pdf#page=1"
+  },
+  {
+   "product": "general",
+   "label": "Loaded inverter voltage at which a 300 A battery reaches its continuous rating",
+   "value": "11.11 V DC",
+   "source": "https://www.campingsolar.us/lifepo4-battery-max-inverter-size/",
+   "source_title": "CampingSolar, BMS Current Limits of 35 LiFePO4 Batteries",
+   "read": "2026-12-15",
+   "note": "3,000 W ÷ (300 A × 0.90) = 11.11 V at the inverter terminals. The breakpoint uses assumed 90% efficiency and excludes startup surge."
+  },
+  {
+   "product": "general",
+   "label": "Calculated continuous DC draw at two loaded voltages",
+   "value": "277.8 A at 12.0 V and 303.0 A at 11.0 V",
+   "source": "https://www.campingsolar.us/lifepo4-battery-max-inverter-size/",
+   "source_title": "CampingSolar, BMS Current Limits of 35 LiFePO4 Batteries",
+   "read": "2026-12-15",
+   "note": "3,000 W ÷ (12.0 V × 0.90) = 277.8 A.\n3,000 W ÷ (11.0 V × 0.90) = 303.0 A. Renogy specifies 11.0 V as the full-load input floor for its RIV1230RCH-SPS and lists optimal efficiency above 90%. The calculation assumes 90% at that voltage. https://www.renogy.com/content/RIV1230RCH-SPS/User%20Manual_REGO%2012V%203000W%20HF%20Inverter%20Charger.pdf#page=12"
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Continuous-current margin at 3,000 W AC and 11.0 V loaded",
+   "value": "47.0 A",
+   "source": "https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54",
+   "source_title": "Renogy REGO RBT12400LFPL-SHBT-US User Manual, Technical Specifications",
+   "read": "2026-12-15",
+   "note": "350 A − 3,000 W ÷ (11.0 V × 0.90) = 47.0 A. Startup compatibility depends on the load and inverter model."
+  },
+  {
+   "product": "general",
+   "label": "Usable energy and reheat model",
+   "value": "72% of rated Wh as usable AC energy and 74 Wh per reheat",
+   "source": "https://help.na.panasonic.com/answers/features-and-specifications-microwave-oven-nn-sn67ks/",
+   "source_title": "Panasonic NN-SN67KS Microwave Oven Features and Specifications",
+   "read": "2026-12-15",
+   "note": "80% assumed depth of discharge × 90% assumed inverter efficiency = 72% of nominal battery energy delivered as AC.\n1,480 W manufacturer-rated electrical input × 3 minutes ÷ 60 = 74 Wh per assumed full-power reheat. Counts are rounded down. Runtime estimates omit standby draw and early cutoff from voltage sag. Prices are US single-pack listing prices before taxes, shipping and discounts applied after listing. Dealectric does not test units."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Rated energy per pound",
+   "value": "65.1 Wh/lb",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle 12V 314Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 314 Ah) ÷ 61.72 lb = 65.1 Wh/lb. WattCycle specifies 300 A continuous."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "1.93 h",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle 12V 314Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "4,019.2 Wh × 0.72 ÷ (3,000 W × 0.50) = 1.93 h. Assumes the voltage holds above the 300 A breakpoint during each on-period."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Estimated reheats per charge",
+   "value": "39 three-minute reheats",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle 12V 314Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "4,019.2 Wh × 0.72 ÷ 74 Wh = 39.10, rounded down."
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.207/Wh",
+   "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery?variant=50327743103272",
+   "source_title": "WattCycle 12V 314Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "$599.99 ÷ (4,019.2 Wh × 0.72) = $0.207/Wh. Available 1 Pack, variant 50327743103272. Dealectric slug wattcycle-12v-314ah-ultra-bluetooth."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "label": "Rated energy per pound",
+   "value": "53.6 Wh/lb",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with Cooling Fan",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 300 Ah) ÷ 71.65 lb = 53.6 Wh/lb. Vatrer specifies 300 A continuous for the cooling-fan model."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "1.84 h",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with Cooling Fan",
+   "read": "2026-12-15",
+   "note": "3,840 Wh × 0.72 ÷ (3,000 W × 0.50) = 1.84 h. Assumes loaded voltage above the 300 A breakpoint."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "label": "Estimated reheats per charge",
+   "value": "37 three-minute reheats",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with Cooling Fan",
+   "read": "2026-12-15",
+   "note": "3,840 Wh × 0.72 ÷ 74 Wh = 37.36, rounded down."
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.304/Wh",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery?variant=44669959471262",
+   "source_title": "Vatrer 12V 300Ah Heated Lithium Battery with Cooling Fan",
+   "read": "2026-12-15",
+   "note": "$839.99 ÷ (3,840 Wh × 0.72) = $0.304/Wh. Available 1 PACK, variant 44669959471262."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Rated energy per pound",
+   "value": "56.2 Wh/lb",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 460 Ah) ÷ 104.7 lb = 56.2 Wh/lb. Vatrer specifies 300 A continuous."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "2.83 h",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "5,888 Wh × 0.72 ÷ (3,000 W × 0.50) = 2.83 h. Assumes loaded voltage above the 300 A breakpoint."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Estimated reheats per charge",
+   "value": "57 three-minute reheats",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "5,888 Wh × 0.72 ÷ 74 Wh = 57.29, rounded down."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.248/Wh",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "$1,049.99 ÷ (5,888 Wh × 0.72) = $0.248/Wh. Available 1 PACK, variant 44781783023774."
+  },
+  {
+   "product": "WattCycle 12V 628Ah Ultra Bluetooth",
+   "label": "Rated energy per pound using exact US listing weight",
+   "value": "57.8 Wh/lb",
+   "source": "https://www.wattcycle.com/products/12v-628ah-lifepo4-lithium-battery-with-bluetooth?variant=50149733171496",
+   "source_title": "WattCycle 12V 628Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 628 Ah) ÷ 139 lb = 57.8 Wh/lb. Exact variant spec table gives 139 lb and 300 A continuous. The linked series manual and store feed give different weights."
+  },
+  {
+   "product": "WattCycle 12V 628Ah Ultra Bluetooth",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "3.86 h",
+   "source": "https://www.wattcycle.com/products/12v-628ah-lifepo4-lithium-battery-with-bluetooth?variant=50149733171496",
+   "source_title": "WattCycle 12V 628Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "8,038.4 Wh × 0.72 ÷ (3,000 W × 0.50) = 3.86 h. Assumes loaded voltage above the 300 A breakpoint."
+  },
+  {
+   "product": "WattCycle 12V 628Ah Ultra Bluetooth",
+   "label": "Estimated reheats per charge",
+   "value": "78 three-minute reheats",
+   "source": "https://www.wattcycle.com/products/12v-628ah-lifepo4-lithium-battery-with-bluetooth?variant=50149733171496",
+   "source_title": "WattCycle 12V 628Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "8,038.4 Wh × 0.72 ÷ 74 Wh = 78.21, rounded down."
+  },
+  {
+   "product": "WattCycle 12V 628Ah Ultra Bluetooth",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.207/Wh",
+   "source": "https://www.wattcycle.com/products/12v-628ah-lifepo4-lithium-battery-with-bluetooth?variant=50149733171496",
+   "source_title": "WattCycle 12V 628Ah Ultra Bluetooth LiFePO₄ Battery",
+   "read": "2026-12-15",
+   "note": "$1,199.99 ÷ (8,038.4 Wh × 0.72) = $0.207/Wh. Available 1 Pack, variant 50149733171496."
+  },
+  {
+   "product": "Vatrer 12V 600Ah Bluetooth",
+   "label": "Rated energy per pound",
+   "value": "71.3 Wh/lb",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-600ah-bluetooth-lithium-rv-battery?variant=46091575328926",
+   "source_title": "Vatrer 12V 600Ah Lithium Battery for RV and Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 600 Ah) ÷ 107.7 lb = 71.3 Wh/lb. Vatrer specifies 300 A continuous."
+  },
+  {
+   "product": "Vatrer 12V 600Ah Bluetooth",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "3.69 h",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-600ah-bluetooth-lithium-rv-battery?variant=46091575328926",
+   "source_title": "Vatrer 12V 600Ah Lithium Battery for RV and Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "7,680 Wh × 0.72 ÷ (3,000 W × 0.50) = 3.69 h. Assumes loaded voltage above the 300 A breakpoint."
+  },
+  {
+   "product": "Vatrer 12V 600Ah Bluetooth",
+   "label": "Estimated reheats per charge",
+   "value": "74 three-minute reheats",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-600ah-bluetooth-lithium-rv-battery?variant=46091575328926",
+   "source_title": "Vatrer 12V 600Ah Lithium Battery for RV and Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "7,680 Wh × 0.72 ÷ 74 Wh = 74.72, rounded down."
+  },
+  {
+   "product": "Vatrer 12V 600Ah Bluetooth",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.228/Wh",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-600ah-bluetooth-lithium-rv-battery?variant=46091575328926",
+   "source_title": "Vatrer 12V 600Ah Lithium Battery for RV and Off-Grid Power",
+   "read": "2026-12-15",
+   "note": "$1,259.99 ÷ (7,680 Wh × 0.72) = $0.228/Wh. Available 1 PACK, variant 46091575328926."
+  },
+  {
+   "product": "Vatrer 12V 560Ah Self-Heating",
+   "label": "Rated energy per pound",
+   "value": "52.5 Wh/lb",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-560ah-self-heating-lithium-rv-battery?variant=45603048161438",
+   "source_title": "Vatrer 12V 560Ah LiFePO4 Battery for Off-Grid RV Power",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 560 Ah) ÷ 136.58 lb = 52.5 Wh/lb. Vatrer specifies 300 A continuous."
+  },
+  {
+   "product": "Vatrer 12V 560Ah Self-Heating",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "3.44 h",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-560ah-self-heating-lithium-rv-battery?variant=45603048161438",
+   "source_title": "Vatrer 12V 560Ah LiFePO4 Battery for Off-Grid RV Power",
+   "read": "2026-12-15",
+   "note": "7,168 Wh × 0.72 ÷ (3,000 W × 0.50) = 3.44 h. Assumes loaded voltage above the 300 A breakpoint."
+  },
+  {
+   "product": "Vatrer 12V 560Ah Self-Heating",
+   "label": "Estimated reheats per charge",
+   "value": "69 three-minute reheats",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-560ah-self-heating-lithium-rv-battery?variant=45603048161438",
+   "source_title": "Vatrer 12V 560Ah LiFePO4 Battery for Off-Grid RV Power",
+   "read": "2026-12-15",
+   "note": "7,168 Wh × 0.72 ÷ 74 Wh = 69.74, rounded down."
+  },
+  {
+   "product": "Vatrer 12V 560Ah Self-Heating",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.265/Wh",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-560ah-self-heating-lithium-rv-battery?variant=45603048161438",
+   "source_title": "Vatrer 12V 560Ah LiFePO4 Battery for Off-Grid RV Power",
+   "read": "2026-12-15",
+   "note": "$1,369.99 ÷ (7,168 Wh × 0.72) = $0.265/Wh. Available 1 PACK, variant 45603048161438."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Rated energy per pound",
+   "value": "45.5 Wh/lb",
+   "source": "https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54",
+   "source_title": "Renogy REGO RBT12400LFPL-SHBT-US User Manual, Technical Specifications",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 400 Ah) ÷ 112.44 lb = 45.5 Wh/lb. The manual rates capacity at 0.2C and 25°C."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "2.46 h",
+   "source": "https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54",
+   "source_title": "Renogy REGO RBT12400LFPL-SHBT-US User Manual, Technical Specifications",
+   "read": "2026-12-15",
+   "note": "5,120 Wh × 0.72 ÷ (3,000 W × 0.50) = 2.46 h. Assumes a compatible inverter and load within the continuous and surge limits."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Estimated reheats per charge",
+   "value": "49 three-minute reheats",
+   "source": "https://www.manualslib.com/manual/2901460/Renogy-Rego-Rbt12400lfpl-Shbt-Us.html?page=54",
+   "source_title": "Renogy REGO RBT12400LFPL-SHBT-US User Manual, Technical Specifications",
+   "read": "2026-12-15",
+   "note": "5,120 Wh × 0.72 ÷ 74 Wh = 49.82, rounded down."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.939/Wh",
+   "source": "https://yourtechhaven.com/products/renogy-rego-12v-400ah-lifepo4-battery",
+   "source_title": "Your Tech Haven, Renogy REGO 12V 400Ah LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "$3,459.99 ÷ (5,120 Wh × 0.72) = $0.939/Wh. Your Tech Haven 1 Battery variant 50630139281573 was available. The maker’s own 1 battery variant 43178723311731 was sold out. https://www.renogy.com/products/rego-12v-400ah-lifepo4-battery"
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Rated energy per pound",
+   "value": "Approximately 33.2 Wh/lb",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 400 Ah) ÷ (70 kg ÷ 0.4535924 kg/lb) = 33.2 Wh/lb. Ohmitron gives an approximate weight. Conversion source https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Estimated runtime at 3,000 W and 50% duty",
+   "value": "2.46 h",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack",
+   "read": "2026-12-15",
+   "note": "5,120 Wh × 0.72 ÷ (3,000 W × 0.50) = 2.46 h. The datasheet specifies 400 A continuous and 800 A for less than 30 seconds."
+  },
+  {
+   "product": "Ohmitron OhmPower-400",
+   "label": "Estimated reheats per charge",
+   "value": "49 three-minute reheats",
+   "source": "https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf",
+   "source_title": "Ohmitron 12V 400Ah LiFePO₄ Battery Pack",
+   "read": "2026-12-15",
+   "note": "5,120 Wh × 0.72 ÷ 74 Wh = 49.82, rounded down."
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "label": "Rated energy per pound",
+   "value": "67.9 Wh/lb",
+   "source": "https://www.litime.com/products/12v-460ah-lithium-battery",
+   "source_title": "LiTime 12V 460Ah LiFePO4 Lithium Group 8D Battery",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 460 Ah) ÷ 86.7 lb = 67.9 Wh/lb. LiTime specifies 250 A continuous."
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "label": "Estimated runtime at 1,500 W and 50% duty",
+   "value": "5.65 h",
+   "source": "https://www.litime.com/products/12v-460ah-lithium-battery",
+   "source_title": "LiTime 12V 460Ah LiFePO4 Lithium Group 8D Battery",
+   "read": "2026-12-15",
+   "note": "5,888 Wh × 0.72 ÷ (1,500 W × 0.50) = 5.65 h. The 250 A rating permits 12.8 V × 250 A × 0.90 = 2,880 W AC at nominal voltage."
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "label": "Estimated reheats per charge",
+   "value": "57 three-minute reheats",
+   "source": "https://www.litime.com/products/12v-460ah-lithium-battery",
+   "source_title": "LiTime 12V 460Ah LiFePO4 Lithium Group 8D Battery",
+   "read": "2026-12-15",
+   "note": "5,888 Wh × 0.72 ÷ 74 Wh = 57.29, rounded down."
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.255/Wh",
+   "source": "https://www.litime.com/products/12v-460ah-lithium-battery",
+   "source_title": "LiTime 12V 460Ah LiFePO4 Lithium Group 8D Battery",
+   "read": "2026-12-15",
+   "note": "$1,079.99 ÷ (5,888 Wh × 0.72) = $0.255/Wh. Available 1 Pack, variant 44069497929948."
+  },
+  {
+   "product": "Epoch 12V 460Ah V2 Elite",
+   "label": "Rated energy per pound",
+   "value": "60.7 Wh/lb",
+   "source": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21",
+   "source_title": "Epoch 12V 460Ah V2 Elite Series LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 460 Ah) ÷ 97 lb = 60.7 Wh/lb. Epoch specifies 230 A continuous for SKU C12460A."
+  },
+  {
+   "product": "Epoch 12V 460Ah V2 Elite",
+   "label": "Estimated runtime at 1,500 W and 50% duty",
+   "value": "5.65 h",
+   "source": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21",
+   "source_title": "Epoch 12V 460Ah V2 Elite Series LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "5,888 Wh × 0.72 ÷ (1,500 W × 0.50) = 5.65 h. The 230 A rating permits 12.8 V × 230 A × 0.90 = 2,650 W AC at nominal voltage."
+  },
+  {
+   "product": "Epoch 12V 460Ah V2 Elite",
+   "label": "Estimated reheats per charge",
+   "value": "57 three-minute reheats",
+   "source": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21",
+   "source_title": "Epoch 12V 460Ah V2 Elite Series LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "5,888 Wh × 0.72 ÷ 74 Wh = 57.29, rounded down."
+  },
+  {
+   "product": "Epoch 12V 460Ah V2 Elite",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.566/Wh",
+   "source": "https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery?rfsn=8423796.d51f21",
+   "source_title": "Epoch 12V 460Ah V2 Elite Series LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "$2,399 ÷ (5,888 Wh × 0.72) = $0.566/Wh. Epoch’s US page showed single SKU C12460A in stock."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Rated energy per pound",
+   "value": "Approximately 69.3 Wh/lb",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "(12.8 V × 334 Ah) ÷ (28 kg ÷ 0.4535924 kg/lb) = 69.3 Wh/lb. LiThink lists 200 A long-term continuous and 300 A for up to five minutes. Conversion source https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Estimated runtime at 1,500 W and 50% duty",
+   "value": "4.10 h",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "4,275.2 Wh × 0.72 ÷ (1,500 W × 0.50) = 4.10 h. The 200 A long-term rating permits 12.8 V × 200 A × 0.90 = 2,304 W AC at nominal voltage."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Estimated reheats per charge",
+   "value": "41 three-minute reheats",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "4,275.2 Wh × 0.72 ÷ 74 Wh = 41.60, rounded down."
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Heated",
+   "label": "Cost per modeled usable AC Wh",
+   "value": "$0.218/Wh",
+   "source": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "source_title": "LiThink 12V 334Ah Mini Pro LiFePO4 Battery",
+   "read": "2026-12-15",
+   "note": "$669.99 ÷ (4,275.2 Wh × 0.72) = $0.218/Wh. Available 1× Battery, variant 43769776111682."
+  }
+ ],
+ "unsourced": [
+  "OhmPower-400 US purchase price and live stock. Ohmitron’s home page and datasheet gave no store offer, and an exact-model seller search produced no readable US listing. Cost per usable Wh was omitted. Read 2026-12-15 at https://ohmitron.com/ and https://ohmitron.com/wp-content/uploads/2025/08/12V_400Ah_LiFePO4_Battery.pdf.",
+  "Measured usable AC Wh at a 3,000 W load with a stated loaded-voltage cutoff for the shortlisted packs. The maker listings and manuals supplied rated inputs. The Vatrer 460Ah review coverage gave a named capacity result but lacked the required combination of exact load current and cutoff, and the original video was inaccessible. Read 2026-12-15 at https://stuffvsthings.com/p/vatrer-12v-460ah-self-heating-lifepo4-battery/ and https://wattmojo.com/renogy-rego-12v-400ah-lifepo4-battery/.",
+  "A reconciled WattCycle 628Ah weight and a timed battery surge rating for the exact US variant. The exact listing’s specification table, Shopify description, and the linked series manual disagree on weight, and the store copy and protection thresholds do not establish one timed surge rating. Energy density uses the exact variant’s displayed spec table. Read 2026-12-15 at https://www.wattcycle.com/products/12v-628ah-lifepo4-lithium-battery-with-bluetooth?variant=50149733171496 and https://cdn.shopify.com/s/files/1/0812/7420/8552/files/WattCycle_12V_Series_Battery_User_Manual_-_V2.8_-_2026.12.09_1.pdf?v=1796824208.",
+  "Refill hours from an included solar panel. The candidates are single battery listings. I checked the similarly sized Renogy Workshop Solution, whose retailer identifies two 200Ah batteries, so its included solar array does not apply to the single REGO. Read 2026-12-15 at https://www.renogy.com/products/workshop-solution and https://yourtechhaven.com/products/renogy-workshop-solution-5kwh-solar-kit.",
+  "The cited Renogy Canada PDF and the saved NAZ Solar Electric URL did not open. I used the accessible US Renogy manual mirror and manufacturer inverter specification sheets for the corresponding checks."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
