@@ -3,8 +3,8 @@
 Each daily store check knocked the trip's internet over (the relay log showed "Network is unreachable" from the first
 minute of the 12-15 and 12-16 runs): about 13 store pages loaded at once through the US exit proxy, each pulling in
 dozens of connections. While this is on, every pool of Agent Chrome tabs or reader agents in the store check is capped:
-script tabs (run.py reads, rowlinks.py) at 1, agents (agentread, judge, readaudit, codeaudit) at 3. Everything is
-still read; it just takes longer.
+script tabs (run.py reads, rowlinks.py) at 1 with a 6 s pause between reads, agents (agentread, judge, readaudit,
+codeaudit) at 1. Agent reads stop at their 4 h limit, so products they don't reach keep the script reader's answer.
 
 Kill switch: off by itself from 2026-12-30 (the Mac's local date; Barry leaves Japan that day), and the one-time
 scheduled task `dealectric-japan-throttle-off` (12-30 04:00) reverts the commit that added it, so the store check is
@@ -16,7 +16,8 @@ import datetime as dt
 import os
 
 UNTIL = dt.date(2026, 12, 30)   # first day it no longer applies
-TABS, AGENTS = 1, 3
+TABS, AGENTS = 1, 1
+PAUSE = 6   # seconds between script reads (12-16 11:40: 1 tab + 3 agents still dropped the trip's internet)
 
 
 def on() -> bool:
@@ -31,8 +32,12 @@ def agents(n: int) -> int:
     return min(n, AGENTS) if on() else n
 
 
+def pause() -> float:
+    return PAUSE if on() else 0
+
+
 def line() -> str:
-    return f"Japan throttle on until {UNTIL}: at most {TABS} script tab and {AGENTS} agents per pool" if on() else ""
+    return f"Japan throttle on until {UNTIL}: at most {TABS} script tab ({PAUSE} s apart) and {AGENTS} agent per pool" if on() else ""
 
 
 if __name__ == "__main__":

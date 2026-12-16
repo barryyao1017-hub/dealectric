@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "src"))
 import codesweep as C  # noqa: E402  (Tab: one CDP tab of the Agent Chrome)
+sys.path.insert(0, str(ROOT / "tools" / "storecheck"))  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
+import japanthrottle as JT  # noqa: E402  TEMPORARY Japan trip, off 12-30
 import pricecheck as PC  # noqa: E402  (pick_variant)
 
 import re  # noqa: E402
@@ -195,6 +197,7 @@ def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:
                 p = q.get_nowait()
             except queue.Empty:
                 return
+            time.sleep(JT.pause())  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
             k = kind(p)
             row = {"slug": p["slug"], "brand": p["brand"], "kind": k, "url": p.get("url"), "read_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
             try:
