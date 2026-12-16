@@ -134,6 +134,8 @@ def cmd_run(argv) -> int:
     d = rdir(day)
     items = json.loads((d / "sample.json").read_text())["items"]
     n_agents, size = int(opt(argv, "--agents") or 4), int(opt(argv, "--batch") or 5)
+    import japanthrottle as JT  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
+    n_agents = JT.agents(n_agents)
     slugs = {x["slug"] for x in items}
     have = AR.results(AR.day_dir(day), slugs, SUB)
     todo = [{k: v for k, v in x.items() if not k.startswith("_")} for x in items if x["slug"] not in have]   # blind

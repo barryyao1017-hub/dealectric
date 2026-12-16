@@ -187,6 +187,8 @@ def cmd_run(argv: list[str]) -> int:
     (d / "agent").mkdir(parents=True, exist_ok=True)
     slugs = set(opt(argv, "--slugs").split(",")) if opt(argv, "--slugs") else None
     n_agents, size, model = int(opt(argv, "--agents") or 10), int(opt(argv, "--batch") or 20), opt(argv, "--model") or MODEL
+    import japanthrottle as JT  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
+    n_agents = JT.agents(n_agents)
     if not C.browser_ok():
         raise SystemExit("no browser on localhost:9222; start it: uv --directory ~/Desktop/agent-vault run agent-vault browser")
     ps = store_products(slugs)

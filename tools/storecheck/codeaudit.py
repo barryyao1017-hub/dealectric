@@ -233,6 +233,8 @@ def cmd_run(argv: list[str]) -> int:
     # one auditor per store (its pairs in one batch), so no two auditors are in one store's cart at once; small stores
     # share a batch up to --batch pairs
     n = int(opt(argv, "--agents") or 6)
+    import japanthrottle as JT  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
+    n = JT.agents(n)
     k = int(opt(argv, "--batch") or 8)
     by_host: dict = {}
     for x in sorted(todo, key=lambda x: (x["url"].split("/")[2], x["code"])):

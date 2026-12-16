@@ -246,7 +246,8 @@ def main(argv: list[str]) -> int:
         entries = entries[: int(opt("--limit"))]
     print(f"rowlinks {day}: {len(entries)} typed URLs, {len(asins)} typed ASINs", flush=True)
     t0 = time.monotonic()
-    reads = read_pages(entries, int(opt("--tabs", 3)))
+    import japanthrottle as JT  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
+    reads = read_pages(entries, JT.tabs(int(opt("--tabs", 3))))
     rows = []
     for e in entries:
         r = reads.get(e["url"], {"error": "not read"})

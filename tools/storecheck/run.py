@@ -51,6 +51,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(HERE))
 
 import codesweep as C  # noqa: E402
+import japanthrottle as JT  # noqa: E402  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
 import plan as P  # noqa: E402
 import codes as KC  # noqa: E402
 import agentread as AR  # noqa: E402
@@ -287,18 +288,20 @@ def cmd_check(argv: list[str]) -> int:
     d.state.setdefault("started", time.strftime("%Y-%m-%d %H:%M"))
     d.save()
     mark("start")
+    if JT.on():
+        log(JT.line())  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
     sel = selection(d.state)
     agents = None
     if "agents" not in skip:
         a_slugs = ",".join(p["slug"] for p in sel) if d.state.get("selection") else None
-        cmd = [sys.executable, "tools/storecheck/agentread.py", "run", "--day", d.day, "--agents", opt(argv, "--agents") or "10"]
+        cmd = [sys.executable, "tools/storecheck/agentread.py", "run", "--day", d.day, "--agents", str(JT.agents(int(opt(argv, "--agents") or 10)))]
         (d.stock_dir / "agent").mkdir(parents=True, exist_ok=True)
         agent_log = (d.stock_dir / "agent" / "run.log").open("a")
         agents = subprocess.Popen(cmd + (["--slugs", a_slugs] if a_slugs else []), cwd=ROOT, stdout=agent_log,
                                   stderr=subprocess.STDOUT, text=True)
         log("agent reads started (Haiku agents, one browser context each)")
     if "reads" not in skip:
-        do_reads(d, sel, int(opt(argv, "--tabs") or 3))
+        do_reads(d, sel, JT.tabs(int(opt(argv, "--tabs") or 3)))
     amz = None
     if "amazon" not in skip and not d.state.get("selection"):
         amz = subprocess.Popen([sys.executable, "tools/amzprice.py"], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)

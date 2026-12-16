@@ -116,6 +116,8 @@ def cmd_run(argv) -> int:
     have = AR.results(AR.day_dir(day), {x["slug"] for x in items}, SUB)
     todo = [x for x in items if x["slug"] not in have]
     n_agents, size = int(opt(argv, "--agents") or 8), int(opt(argv, "--batch") or 5)
+    import japanthrottle as JT  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
+    n_agents = JT.agents(n_agents)
     start = len(list(d.glob("b[0-9][0-9][0-9].json")))
     batches = [(f"b{start + i // size + 1:03d}", todo[i:i + size]) for i in range(0, len(todo), size)]
     print(f"judge: {len(todo)} disagreements in {len(batches)} batches, {n_agents} {model} agents at a time", flush=True)
