@@ -41,6 +41,17 @@ def clusters() -> dict:
     return jload(DATA / "clusters.json", {"clusters": {}})["clusters"]
 
 
+def learnings_block() -> str:
+    """The learning loop's lessons in force (growth/learnings/LEARNINGS.md, DLC-454), for the prompts that choose and
+    write pages. Empty when the file is missing."""
+    p = ROOT / "growth/learnings/LEARNINGS.md"
+    if not p.exists():
+        return ""
+    body = p.read_text().split("\n", 1)[-1].strip()
+    return ("## What shoppers' behavior has taught us so far (growth/learnings/LEARNINGS.md: evidence from our own "
+            "traffic and sales, refreshed weekly; weigh it, and the page rules above still win)\n" + body)
+
+
 def cluster_of_category() -> dict:
     return {cat: cid for cid, c in clusters().items() for cat in c["categories"]}
 

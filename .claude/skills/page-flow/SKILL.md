@@ -56,7 +56,12 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **Publishing** needs `--publish` or `growth/pageflow/AUTOPUBLISH`; without it a run leaves drafts only.
 - **Scheduled** as its own Claude task `dealectric-page-flow` (nightly 23:00, `--publish --model opus --until 04:15`),
   kept apart from the cart sweep and the daily update. Barry improves this workflow himself: don't change gates, scores,
-  clusters or batch rules inside a scheduled run; report what looks wrong as a suggestion.
+  clusters or batch rules inside a page flow run; report what looks wrong as a suggestion. The exception is the learning
+  loop's review (`dealectric-learning-loop`, DLC-454, Barry 12-16): it may change gates, scores, the queue, clusters and
+  the retire rule from what shoppers did, logging each change in `growth/learnings/actions.jsonl`.
+- **Learnings** (`growth/learnings/LEARNINGS.md`, DLC-454): what our own traffic and sales have taught, refreshed by the
+  weekly review. `maps.py` and the compose prompt carry it (`common.learnings_block()`); read it before choosing or
+  writing a page by hand too.
 - **Retiring** (`retire.py`): 45+ days at zero and seen by OpenAI's crawler -> one rework -> 30 more days at zero -> a
   noindex page pointing to the nearest live page; at most one retired per two added; off until `growth/pageflow/RETIRE_ON`.
 

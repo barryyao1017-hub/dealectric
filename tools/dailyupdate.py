@@ -1,5 +1,7 @@
 #!/usr/bin/env python3.12
-"""Daily update for Barry's phone (North Star set 2026-10-30): progress to 10 credited outside sales in a rolling
+"""Since 2026-12-16 (DLC-454) the daily update is tools/learnloop/daily.py, run by the scheduled task
+dealectric-learning-loop; it calls this file's readers (amazon_read, sweep_health, the CJ API) and this script stays
+for hand runs. Original purpose: daily update for Barry's phone (North Star set 2026-10-30): progress to 10 credited outside sales in a rolling
 30 days, the leading indicator (ChatGPT-tagged clicks on /go/ from real browsers), new sales, and the cart sweep's
 health.
 

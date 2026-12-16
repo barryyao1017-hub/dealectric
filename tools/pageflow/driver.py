@@ -246,7 +246,9 @@ def _patch() -> None:
 
     def compose_prompt(slug, h, query, angles, new_page):
         current.cid = _REG[slug]["cid"] if slug in _REG else None
-        return orig_compose(slug, h, query, angles, new_page)
+        t = orig_compose(slug, h, query, angles, new_page)
+        lb = C.learnings_block() if slug in _REG else ""
+        return t + ("\n\n" + lb if lb else "")
     A.compose_prompt = compose_prompt
 
 

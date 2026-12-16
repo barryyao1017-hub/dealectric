@@ -110,6 +110,7 @@ def prompt(cid: str) -> str:
     rules = A.COMMON_RULES.replace("TOOLS", str(C.ROOT / "tools"))
     return "\n\n".join(x for x in [
         rules,
+        C.learnings_block(),
         f"""## Your job: the decision map for {c['name']}
 Dealectric (dealectric.com) is an affiliate site whose pages are read mostly through AI assistants. It adds a page only
 where the page helps a shopper decide and one of the products it links is an honest recommendation. A product "we can

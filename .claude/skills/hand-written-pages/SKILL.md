@@ -7,6 +7,9 @@ description: How a session writes or edits a Dealectric page by hand (a src/gaps
 
 The checklist is `growth/pages/CHECKLIST.md`; the page flow's pages meet the same one. Read it before writing.
 
+Read `growth/learnings/LEARNINGS.md` too before choosing or writing a page: what our own shoppers' visits and sales
+have shown works (page shapes, clusters, codes, what the opening must carry), kept current by the learning loop (DLC-454).
+
 Why it matters: the daily store check reads every **record** and, when a price, stock, ship date or code moves, rereads
 every page whose **products list** names it (`growth/stock/page-index.json`, built from the lists; `src/facts.py`
 queues changes made outside the store check). A product with no record, or a page whose list leaves it out, is never

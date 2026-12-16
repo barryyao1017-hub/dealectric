@@ -112,6 +112,11 @@ cart sweep and the daily update (Barry: its own task, so it can be questioned an
 new pages and sends one push notification. The night hours keep its usage and its ChatGPT chats away from the day's
 sessions, and the last batch is done before the 06:37 sweep. A night with nothing queued and no map due builds nothing.
 
+**Learning loop** (DLC-454, since 2026-12-16): the scheduled task `dealectric-learning-loop` reviews shopper traffic and
+sales every week (`growth/learnings/README.md`) and may change this flow's gates, scores, queue, clusters and retire rule
+itself, logging each change in `growth/learnings/actions.jsonl`. Its lessons, `growth/learnings/LEARNINGS.md`, go into
+the map prompt (`maps.py`) and the compose prompt (`driver.py`) through `common.learnings_block()`.
+
 By hand:
 
     python3.12 tools/pageflow/ledger.py build | scores | cluster <id>
