@@ -218,7 +218,7 @@ def do_code_audit(d: Day) -> None:
         d.save()
         log(f"code audit: {AR.fable_paused()}")
         return
-    for args, to in ((["signals", "--day", d.codes_day, "--stock-day", d.day], 600), (["run", "--day", d.codes_day], 3 * 3600),
+    for args, to in ((["signals", "--day", d.codes_day, "--stock-day", d.day], 600), (["run", "--day", d.codes_day], JT.limit(3 * 3600)),  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
                      (["apply", "--day", d.codes_day], 600)):
         r = sh([sys.executable, "tools/storecheck/codeaudit.py", *args], timeout=to)
         step[args[0]] = ((r.stdout or "").strip().splitlines() or [(r.stderr or "")[-200:]])[0][:300]
@@ -320,7 +320,7 @@ def cmd_check(argv: list[str]) -> int:
         log(f"amazon prices: {d.state['steps']['amazon']['line']}")
     if agents is not None:
         try:
-            agents.wait(timeout=4 * 3600)
+            agents.wait(timeout=JT.limit(4 * 3600))  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
             outp = (d.stock_dir / "agent" / "run.log").read_text()
         except subprocess.TimeoutExpired:
             agents.kill()
@@ -360,7 +360,7 @@ def cmd_check(argv: list[str]) -> int:
             d.save()
     if judge is not None:
         try:
-            judge.wait(timeout=3 * 3600)
+            judge.wait(timeout=JT.limit(3 * 3600))  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
         except subprocess.TimeoutExpired:
             judge.kill()
         outp = (d.stock_dir / "judge.log").read_text() if (d.stock_dir / "judge.log").exists() else ""
@@ -373,7 +373,7 @@ def cmd_check(argv: list[str]) -> int:
         log(f"{d.state['steps']['judge']['diff']}; {d.state['steps']['judge']['line']}")
     if raud is not None:
         try:
-            raud.wait(timeout=90 * 60)
+            raud.wait(timeout=JT.limit(90 * 60))  # TEMPORARY Japan trip, off 12-30 (japanthrottle.py)
         except subprocess.TimeoutExpired:
             raud.kill()
         outp = (d.stock_dir / "readaudit.log").read_text() if (d.stock_dir / "readaudit.log").exists() else ""
