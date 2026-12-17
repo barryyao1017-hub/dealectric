@@ -12,6 +12,10 @@ Claude Fable 5.2:
    (Amazon in the Agent Chrome, ChatGPT's page reads, D1), rewrites the last 7 days of `trend.jsonl`, appends each open
    hypothesis's evidence in `watch.json`, flags events and writes `daily/<day>.md`. The task pushes the headline to
    Barry's phone and commits the files. On a day with no review due, it stops there.
+   Amazon's sales reach the Sales Dashboard through this run (Barry 12-17): the Amazon read writes D1 `amazon_daily`,
+   which the dashboard's queries read live, then reads the table back. The update's "Amazon read" line says through
+   which day the table is written; when the write fails it is the first flag and the run fixes it
+   (`python3.12 tools/amzsales.py --store`).
 2. **Review** (every `review_every_days` in `state.json`, 7 to start; Barry stretches it to 14 or 21 if Fable usage runs
    short): `python3.12 tools/learnloop/pack.py` writes `reviews/<day>/pack.md` (exact tables for 7 and 28 days and
    the week before, what every routine and session changed, actions due for a check). The agent then reads the context

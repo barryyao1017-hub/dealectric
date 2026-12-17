@@ -145,7 +145,7 @@ def side_reads(no_amazon: bool) -> dict:
         import dailyupdate as U
         if not no_amazon:
             amz, err = U.amazon_read()
-            out["Amazon read"] = "ok" if amz else f"failed: {err}"
+            out["Amazon read"] = (f"ok; {U.AMAZON_STORE}" if amz else f"failed: {err}; SALES DASHBOARD NOT UPDATED")
         today = D.pt_today()
         out["Store check"] = U.sweep_health(today)
     except Exception as e:  # noqa: BLE001
@@ -186,6 +186,8 @@ def main() -> int:
     today = D.pt_today()
     y = D.day_add(today, -1)
     fl = flags(trend, y, errors)
+    if "NOT UPDATED" in side.get("Amazon read", ""):   # the dashboard is missing Amazon's day: the run must fix it
+        fl.insert(0, "Amazon sales are NOT in the sales dashboard: " + side["Amazon read"][:200])
     s = state()
     head, md = report(trend, y, fl, side, s, today)
     out = D.LEARN / "daily" / f"{y}.md"

@@ -272,13 +272,25 @@ def sweep_health(today: str) -> str:
     return "sweep ok" if day == today else f"sweep MISSED (last {day})"
 
 
+AMAZON_STORE = ""   # what the last amazon_read did to D1 amazon_daily, for the update's sources line
+
+
 def amazon_read() -> tuple[dict | None, str | None]:
     try:
         import amzsales
         r, err = amzsales.read()
         if r:   # keep D1 amazon_daily current for the sales dashboard (2026-11-30)
-            serr = amzsales.store(r)
+            global AMAZON_STORE
+            serr = amzsales.store(r) and amzsales.store(r)   # one retry
+            if not serr:   # read the table back: the dashboard shows what is in it, not what we meant to write (Barry 12-17)
+                got, qerr = E.d1_query("SELECT MAX(day) AS day, MAX(read_at) AS read_at FROM amazon_daily")
+                row = (got or [{}])[0] if not qerr else {}
+                if qerr or (row.get("day") or "") < r["end"]:
+                    serr = qerr or f"table ends {row.get('day')}, the read ends {r['end']}"
+                else:
+                    AMAZON_STORE = f"sales dashboard table written through {row['day']}"
             if serr:
+                AMAZON_STORE = f"SALES DASHBOARD NOT UPDATED: {serr[:160]}"
                 print(f"  (Amazon read ok, but D1 amazon_daily not written: {serr[:160]})", file=sys.stderr)
         return r, err
     except Exception as e:  # noqa: BLE001  (a broken Amazon read never stops the update)
