@@ -1,0 +1,155 @@
+{
+ "day": "2026-12-16",
+ "products": [
+  {
+   "slug": "allpowers-r2500-v2-se100-solar-kit",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "aoostar-wtr-max-intel-i5-1235u",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "bluetti-apex-200-2-b300k",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "bluetti-apex-300-2x200w-solar-kit",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "bluetti-elite-200-v2-200w-solar-kit",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "bluetti-elite-30-mini-100w-solar-kit",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "botslab-w101-window-camera",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "bougerv-crs-53qt-wheelless-fridge-only",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "ecoflow-titan-5000-classic-amazon",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "giraffe-tools-grandfalls-g20",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "hyperx-cloud-iii-wired",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "ionic-12v-100ah-dual-purpose-plus-bluetooth-ic-12v100-ep",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "kf-concept-nd64-nano-x-67mm",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "prusa-textured-powder-coated-print-sheet",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "sofirn-hs10-5000k",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "steelseries-arctis-nova-5x",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "tessan-65w-gan-desktop-power-hub-3-outlets-6-usb",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "ugreen-nasync-dxp4800-pro",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "vankyo-leisure-3r-air-roku-tv",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "xencelabs-pen-tablet-medium-bundle",
+   "stratum": "unchanged",
+   "checked": 4
+  }
+ ],
+ "findings": [
+  {
+   "slug": "hyperx-cloud-iii-wired",
+   "stratum": "changed",
+   "field": "list_price",
+   "haiku": null,
+   "fable": 99.99,
+   "haiku_evidence": ".js: \u201cBlack\u201d, price 6999, compare_at_price 9999, available true; cart one Black headset, USD $69.99. Rendered buy box did not load, so crossed-out price and shipping notice could not be verified.",
+   "fable_evidence": "page: 'Sale 30%', '$99.99 $69.99 SAVE $30.00 MSRP', 'Color: Black', 'Add To Cart', 'Availability: In stock'; .js: 43656365375645 Black price 6999, compare_at_price 9999, available true; cart.js: 1 x 'HyperX Cloud III \u2013 Gaming Headset - Black' 6999, total_price 6999, no discount. Cart cleared afterwards (item_count 0).",
+   "url": "https://hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset?variant=43656365375645",
+   "cause": "haiku",
+   "note": "store .js 12-17 via US exit: variant 43656365375645 $69.99, compare_at $99.99, available; Haiku's buy box did not load"
+  },
+  {
+   "slug": "steelseries-arctis-nova-5x",
+   "stratum": "unchanged",
+   "field": "price",
+   "haiku": null,
+   "fable": 119.99,
+   "haiku_evidence": "Page: \u201cArctis Nova 5X Wireless\u201d, \u201cEstimated delivery: Dec 17 \u2013 21\u201d, \u201cAdd to Cart\u201d; buy-box price did not render. Cart: \u201cBlack\u201d, quantity 1, subtotal $149.99, \u201cDiscount \u2212 $25.00\u201d, estimated total $124.99; cart MSRP is not a page list price.",
+   "fable_evidence": "page buy box: '$119.99 20% Off $149.99 MSRP ... Add to Cart In Stock Estimated delivery: Dec 18 \u2013 22'; JSON-LD price 119.99 USD InStock. Cart slider after the page's Add to Cart: 'Arctis Nova 5X Wireless Black Quantity: 1 $119.99 $149.99 MSRP'; 'Arctis Carrying Bag ... Included Free $29.99'; 'Subtotal $179.98 Discount \u2212 $59.99 Estimated Total $119.99'. The free bag line was added by the store. Ban",
+   "url": "https://steelseries.com/gaming-headsets/arctis-nova-5?color=black&primaryPlatform=xbox",
+   "cause": "haiku",
+   "note": "Haiku's buy box did not render (null); Fable read $119.99 with $149.99 MSRP, and Haiku's own cart showed a discount off $149.99"
+  },
+  {
+   "slug": "steelseries-arctis-nova-5x",
+   "stratum": "unchanged",
+   "field": "list_price",
+   "haiku": null,
+   "fable": 149.99,
+   "haiku_evidence": "Page: \u201cArctis Nova 5X Wireless\u201d, \u201cEstimated delivery: Dec 17 \u2013 21\u201d, \u201cAdd to Cart\u201d; buy-box price did not render. Cart: \u201cBlack\u201d, quantity 1, subtotal $149.99, \u201cDiscount \u2212 $25.00\u201d, estimated total $124.99; cart MSRP is not a page list price.",
+   "fable_evidence": "page buy box: '$119.99 20% Off $149.99 MSRP ... Add to Cart In Stock Estimated delivery: Dec 18 \u2013 22'; JSON-LD price 119.99 USD InStock. Cart slider after the page's Add to Cart: 'Arctis Nova 5X Wireless Black Quantity: 1 $119.99 $149.99 MSRP'; 'Arctis Carrying Bag ... Included Free $29.99'; 'Subtotal $179.98 Discount \u2212 $59.99 Estimated Total $119.99'. The free bag line was added by the store. Ban",
+   "url": "https://steelseries.com/gaming-headsets/arctis-nova-5?color=black&primaryPlatform=xbox",
+   "cause": "haiku",
+   "note": "Haiku's buy box did not render (null); Fable read $119.99 with $149.99 MSRP, and Haiku's own cart showed a discount off $149.99"
+  },
+  {
+   "slug": "ugreen-nasync-dxp4800-pro",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Direct request returned HTTP 429; background browser did not load the product page. Price, availability, and cart could not be read.",
+   "fable_evidence": "page (\"United States\"): \"Sale price $679.99 Regular price $799.99 - $120.00\", model card \"DXP4800 Pro (ETD: Dec 20th)\" with Add to cart (no pre-order wording); .js: price 67999, compare_at_price 79999, available true; cart.js: 1 \u00d7 \"UGREEN NASync DXP4800 Pro - DXP4800 Pro (ETD: Dec 20th)\", USD, total_price 67999, total_discount 0. Site banner \"Christmas Special are Live! Save Up to $365\" is the sal",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dxp4800-pro-4-bay-nas?variant=46626674147522",
+   "cause": "haiku",
+   "note": "store .js 12-17 via US exit: variant 46626674147522 $679.99, compare_at $799.99, available; Haiku got HTTP 429 and called it a different product"
+  }
+ ]
+}
