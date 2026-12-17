@@ -258,6 +258,16 @@ def sweep_health(today: str) -> str:
     if kind == "start":
         return "sweep still running" if day == today else f"sweep never finished (started {day})"
     if code != "0":
+        # The script's publish step can exit 1 (a rebase that did not apply) and the routine's agent then finishes the
+        # publish by hand, as on 12-16: a run whose commit is on main was published, not failed.
+        try:
+            pub = subprocess.run(["git", "log", "origin/main", "--since=4 days ago", "--format=%s", "--grep", "^store check: daily run"],
+                                 cwd=Path(__file__).resolve().parent.parent, capture_output=True, text=True, timeout=30).stdout
+        except Exception:  # noqa: BLE001
+            pub = ""
+        runs = re.findall(r"daily run (\d{4}-\d\d-\d\d)", pub)
+        if runs and max(runs) >= day:
+            return f"sweep published {max(runs)} (script exit {code}, finished by the agent)"
         return f"sweep FAILED {day} (exit {code})"
     return "sweep ok" if day == today else f"sweep MISSED (last {day})"
 
