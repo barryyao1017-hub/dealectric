@@ -40,11 +40,19 @@ JS_READ = r"""(()=>{
   for (const s of sel) {   // the first element of a block can be an empty placeholder: take the first one holding a price
     const e = [...document.querySelectorAll(s)].find(x => /\$\s?[0-9]/.test(x.textContent || ''));
     if (e) { price = e.textContent.trim(); break; } }
+  // 12-17 blind audit: Anker Nano Charger Neo read $19.99, Amazon's "Exclusive Prime price"; everyone else pays the
+  // listed $25.99. When the buy box price is Prime-only, take the regular (List Price) figure and keep the other aside.
+  let prime_price = null;
+  const apex = document.querySelector('#apex_desktop, #corePriceDisplay_desktop_feature_div');
+  const apexText = apex ? apex.innerText.replace(/\s+/g, ' ') : '';
+  if (price && /Exclusive Prime price|Prime Member Price|exclusively for Prime members/i.test(apexText)) {
+    const lp = apexText.match(/List Price:\s*(\$\s?[0-9][0-9,]*(?:\.[0-9]{2})?)/);
+    if (lp) { prime_price = price; price = lp[1]; } }
   const av = document.querySelector('#availability');
   const title = document.querySelector('#productTitle');
   const asinEl = document.querySelector('#ASIN, input[name="ASIN"]');
   const m = location.pathname.match(/\/dp\/([A-Z0-9]{10})/);
-  return {price, avail: av ? av.innerText.trim().slice(0, 120) : null, title: title ? title.innerText.trim().slice(0, 120) : null,
+  return {price, prime_price, avail: av ? av.innerText.trim().slice(0, 120) : null, title: title ? title.innerText.trim().slice(0, 120) : null,
           captcha, ready: document.readyState, landed: (asinEl && asinEl.value) || (m && m[1]) || null};
 })()"""
 

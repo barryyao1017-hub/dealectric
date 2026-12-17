@@ -1480,6 +1480,9 @@ def offer_block(p, net, prog, url):
     sold_out = ("" if in_stock(p) else f"<p><strong>Sold out</strong> on {where_sold} when we checked on {stock_date(p)}; "
                 + (f"until it is back, the buy link opens the {html.escape(title_name(alt))} instead.</p>" if alt
                    else "the buy link shows current stock.</p>"))
+    if not in_stock(p) and p.get("delisted"):   # 12-17 audit: a store page that is gone has no current stock to show
+        sold_out = (f"<p><strong>No longer listed</strong> on {where_sold}: {html.escape(p['delisted'])}"
+                    + (f"; the buy link opens the {html.escape(title_name(alt))} instead.</p>" if alt else ".</p>"))
     if not in_stock(p) and is_amazon(p) and p.get("amz_others_from"):
         sold_out = (f"<p><strong>Not sold by Amazon.com</strong> when we checked on {stock_date(p)}; other sellers on Amazon had "
                     f"new units from {money(p['amz_others_from'])}" + (f"; {html.escape(p['amz_others_note'])}" if p.get("amz_others_note") else "") + ". The buy link shows the current offers.</p>")
@@ -1503,7 +1506,9 @@ def offer_block(p, net, prog, url):
                  + f'{"The buy link applies it for you" if applied_by_link(p, c) else "Enter the code at checkout"}; the store\'s checkout has the final word.</p>')
         if others:
             lines += "".join(code_line(oc, os_, p) for oc, os_ in others)
-            lines += f'<p class="small">{b}\'s checkout usually takes one code per order; the first code saves the most.</p>'
+            same = all(abs((os_ or 0) - (s or 0)) < 0.005 for _, os_ in others)   # 12-17 audit: two codes, same $73.10 off
+            lines += (f'<p class="small">{b}\'s checkout usually takes one code per order; '
+                      + ("the codes save the same here.</p>" if same else "the first code saves the most.</p>"))
         lines += low_line(p)
         bb = BUYBOX.get(p["slug"])
         if bb:
