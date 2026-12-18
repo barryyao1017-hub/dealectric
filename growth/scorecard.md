@@ -1,7 +1,7 @@
 # Weekly growth scorecard (DLC-28)
 
-One row per week, Monday to Sunday UTC. North Star (DLC-102, since 2026-10-30): 10 credited outside sales in a rolling
-30 days; before that (DLC-33) the first one.
+One row per week, Monday to Sunday UTC. North Star 1 (DLC-463, since 2026-12-18): $200 a day earned (commission + Amazon
+earnings), 14-day average; before that 10 credited outside sales in a rolling 30 days (DLC-102), and before that (DLC-33) the first one.
 
 Sources: Cloudflare GraphQL (`python3 tools/cf.py`, `verifiedBotCategory` and `userAgent`); D1 (`wrangler d1 execute
 dealectric --remote`, queries in `worker/README.md`); `site:dealectric.com` read logged out in a clean browser on Google,

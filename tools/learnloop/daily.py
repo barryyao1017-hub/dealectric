@@ -22,7 +22,8 @@ import data as D
 import record as R
 
 STATE = D.LEARN / "state.json"
-GOAL = 10
+GOAL_PER_DAY = 200   # North Star 1 (DLC-463, Barry 2026-12-18): dollars earned a day, averaged over 14 Pacific days
+NS_DAYS = 14
 
 
 def state() -> dict:
@@ -54,6 +55,11 @@ def tot(days: list[dict], field: str) -> float:
 
 def money(c: float) -> str:
     return f"${c / 100:,.2f}"
+
+
+def earned_c(days: list[dict]) -> tuple[float, float]:
+    """North Star money in cents: network commission on credited orders, and Amazon Associates earnings."""
+    return tot(days, "commission_c"), sum(100 * float((d.get("amazon") or {}).get("earnings") or 0) for d in days)
 
 
 def flags(trend: dict, y: str, errors: list) -> list[str]:
@@ -98,7 +104,10 @@ def report(trend: dict, y: str, fl: list[str], side: dict, s: dict, today: str) 
     mean28 = tot(prev28, "commission_c") / max(len(prev28), 1)
     sales30 = int(tot(d30, "sales"))
     amz = yd.get("amazon") or {}
-    head = (f"North Star {sales30}/{GOAL} (30d) · yday {int(yd['totals'].get('sales', 0))} sales "
+    d14 = window(trend, y, NS_DAYS)
+    net14, amz14 = earned_c(d14)
+    ns = (net14 + amz14) / NS_DAYS
+    head = (f"North Star {money(ns)}/day of ${GOAL_PER_DAY} (14d avg) · yday {int(yd['totals'].get('sales', 0))} sales "
             f"{money(yd['totals'].get('commission_c', 0))} (28d avg {money(mean28)}/day) · "
             f"{int(yd['totals'].get('visitors', 0))} visitors, {int(yd['totals'].get('clicks', 0))} clicks"
             + (f" · Amazon {amz.get('ordered_items', 0)} items" if amz else "")
@@ -108,7 +117,10 @@ def report(trend: dict, y: str, fl: list[str], side: dict, s: dict, today: str) 
     L += ["## Sales", f"- Yesterday {int(yd['totals'].get('sales', 0))}, 7 days {int(tot(d7, 'sales'))} "
           f"({money(tot(d7, 'commission_c'))}), 30 days {sales30} ({money(tot(d30, 'commission_c'))}); "
           f"commission per day: yesterday {money(yd['totals'].get('commission_c', 0))}, 7-day "
-          f"{money(tot(d7, 'commission_c') / 7)}, previous 28-day {money(mean28)}."]
+          f"{money(tot(d7, 'commission_c') / 7)}, previous 28-day {money(mean28)}.",
+          f"- North Star: {money(net14 + amz14)} earned in the {NS_DAYS} days to {y} ({money(net14)} commission, "
+          f"{money(amz14)} Amazon) = {money(ns)}/day against ${GOAL_PER_DAY}/day ({100 * ns / (GOAL_PER_DAY * 100):.0f}%)"
+          + (f"; only {len(d14)} of {NS_DAYS} days recorded" if len(d14) < NS_DAYS else "") + "."]
     for x in yd["sales"]:
         how = {"subid": "our link", "price": "code, amount matches one product", "price~": "code, amount close to one product",
                "price+click": "code, same-priced products, the clicked one", "price?": "code, several products fit",
@@ -121,7 +133,7 @@ def report(trend: dict, y: str, fl: list[str], side: dict, s: dict, today: str) 
     m30 = collections.Counter(x["method"] for d in d30 for x in d["sales"])
     L.append(f"- How 30 days of sales were credited and matched: " + ", ".join(f"{k} {v}" for k, v in m30.most_common()))
     if amz:
-        L.append(f"- Amazon (not in the North Star): yesterday {amz.get('clicks', 0)} clicks, {amz.get('ordered_items', 0)} "
+        L.append(f"- Amazon (counts toward the North Star): yesterday {amz.get('clicks', 0)} clicks, {amz.get('ordered_items', 0)} "
                  f"items ordered (${amz.get('ordered_revenue') or 0:,.2f}), ${amz.get('earnings') or 0:,.2f} earned.")
     L += ["", "## Shoppers by platform (visitors, clicks; yesterday | 7 days)"]
     p1, p7 = yd["dims"].get("platform", {}), agg(d7, "platform")
