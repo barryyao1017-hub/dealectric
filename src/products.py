@@ -14416,6 +14416,22 @@ PRODUCTS = [
  "fit": 'A 12 V RV or solar battery system sized around the 50 A recommended discharge.',
  "caveats": ['Size routine loads using the 50 A recommended discharge.']},
 
+{"slug": 'power-queen-12v-100ah-self-heating-group-31',
+ "brand": 'Power Queen',
+ "program": 'impact:powerqueen',
+ "category": 'lithium-battery',
+ "name": 'Power Queen 12V 100Ah Group 31 Self-Heating LiFePO₄ Battery',
+ "model": 'EA-114A14C-0D',
+ "url": 'https://ipowerqueen.com/products/products-power-queen-12v-100ah-self-heating-lifepo4-battery',
+ "price": 255.14,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '1-Pack, 12V 100Ah Heat'), ('Nominal storage', '12.8 V, 100 Ah, 1,280 Wh'), ('Continuous discharge', '100 A'), ('Heating pad', '100 W'), ('Minimum charger current for heating', '10 A')],
+ "warranty": '5 years',
+ "returns": '30-day return and exchange policy',
+ "summary": 'Heated Group 31 battery for a 12 V house system with a compatible charger.',
+ "fit": 'Group 31 installations with at least 10 A of charging current available on cold mornings.',
+ "caveats": ['The heater requires a connected charger.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
