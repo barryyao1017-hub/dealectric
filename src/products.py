@@ -14319,6 +14319,22 @@ PRODUCTS = [
  "fit": 'A dark bedroom where you want built-in Roku TV and prefer the Cube’s lower published fan-noise rating.',
  "caveats": ['The fan-noise figure is Aurzen’s rating.', 'The record shows the U.S. store price before any code.']},
 
+{"slug": 'vankyo-leisure-3r-flip-roku-tv',
+ "brand": 'VANKYO',
+ "program": 'awin:vankyo',
+ "category": 'projector',
+ "name": 'VANKYO Leisure 3R Flip Roku TV Smart Mini Projector, White',
+ "model": 'Leisure 3R Flip',
+ "url": 'https://ivankyo.com/products/vankyo-leisure-3r-flip-roku-tv-smart-mini-projector',
+ "price": 114.0,
+ "verified": '2026-12-19',
+ "specs": [('US variant', 'White projector'), ('Streaming', 'Roku TV built in'), ('Native resolution', '1280 × 720'), ('Rated brightness', '150 lumens, measurement standard unspecified by VANKYO'), ('Placement', '180° flip stand'), ('Power', 'Corded')],
+ "warranty": 'One year from purchase for eligible direct orders. VANKYO warranty policy, read 2026-12-19. https://ivankyo.com/pages/vankyo-warranty-policy',
+ "returns": 'Request a return within 30 calendar days of delivery for eligible direct orders. VANKYO return policy, read 2026-12-19. https://ivankyo.com/pages/refund-policy',
+ "summary": 'A corded 720p mini projector with Roku TV built in and a stand that rotates 180°.',
+ "fit": 'A small, dark room where entry price matters most.',
+ "caveats": ['VANKYO gives a 150-lumen rating without naming a measurement standard.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
