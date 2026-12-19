@@ -145,7 +145,7 @@ BUYBOX = {
     # W3-allpowers-s2000-pro-sp037-solar-kit-L1, 2026-10-29. Dossier: growth/focus/allpowers-s2000-pro-sp037-solar-kit/dossier.md
     # The two-item route (station + panel with BULKRATE) is cheaper than the kit; both items link through our own /go/.
     "allpowers-s2000-pro-sp037-solar-kit": {
-        "headline": "2,400 W from a 13 kg station plus a 400 W panel: {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
+        "headline": "The kit is on pre-order. The SP037 400 W panel sets when the kit ships. ALLPOWERS lists 'Estimated dispatch: from Dec 29, 2026' for the panel (read 2026-12-18). 2,400 W from a 13 kg station plus a 400 W panel for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
         "proof": [
             "<strong>2,400 W from a 13 kg station</strong>: the most inverter per dollar of the solar generator kits near "
             "$1,000 we checked on 2026-10-29 ($0.36 per continuous watt as two items with BULKRATE).",
@@ -161,7 +161,7 @@ BUYBOX = {
         "pick": [
             "You need 2,400 W from a station one person can lift: a microwave, kettle, saw or sump pump.",
             "You'll use it occasionally (camping, outages), not daily.",
-            "You want 400 W of panel for about $860.",
+            "Buyers who want 400 W of solar for about $860 and can wait for the pre-order kit. The SP037 panel sets the kit's estimated dispatch from Dec 29, 2026 (read 2026-12-18).",
         ],
         "skip": [
             "The station mostly stays put (home backup, a van, a cabin): ALLPOWERS' R2500 V2 + SP037 ($852.62 as two items "

@@ -1,0 +1,26 @@
+# Eonon UA13 Plus 10.1-inch Double-DIN Android 13 Car Stereo, Wireless CarPlay & Android Auto
+
+Status 2026-12-20: sold out. Verdict: pending: needs a hand-added record
+
+Winner: ATOTO A5 Lite 10.1-inch Double-DIN Android Car Stereo with Dash Cam (https://business.walmart.com/ip/ATOTO-Double-Din-Car-Stereo-with-Dash-Cam-10-1-Car-Stereo-Touchscreen-Wireless-CarPlay-Wireless-Android-Auto-Car-Radio-with-GPS-Navi/5171951513)
+
+Reason on the page: Same 10.1-inch 720p screen and wireless CarPlay/Android Auto
+
+Why it beats the runner-up: Both ATOTO bundles match the Eonon’s screen size, resolution, memory, double-DIN fit and wired and wireless phone projection. Both use Android 9.0 and showed the same Dec 22 delivery estimate. The dash-cam bundle wins by $0.01 because the original required neither accessory. I used Walmart’s selected 10.1-inch dash-cam option and ATOTO’s manual for the A5LG211T head unit because Walmart’s page metadata names a different model. The exact UA13 Plus has an Amazon listing, but US price and stock could not be read. No in-stock, in-range ATOTO offer was verified through Amazon or ATOTO’s Awin storefront. The Walmart price required no code. [ATOTO manual](https://www.atotodirect.com/en-us/pages/manual-440-en) · [Exact Eonon on Amazon](https://www.amazon.com/dp/B0D45FHLH4) · [ATOTO direct offer](https://www.atotodirect.com/products/atoto-a5lg211t-double-din-radio-with-backup-cam-and-dashcam) · [ATOTO Awin program](https://ui.awin.com/merchant-profile/122276)
+
+Runner-up: {"slug": null, "brand": "ATOTO", "name": "ATOTO A5 Lite 10.1-inch Double-DIN Android Car Stereo with OBD-II Scanner", "model": "A5LG211T-S04", "url": "https://business.walmart.com/ip/ATOTO-Car-Stereo-with-Bluetooth-ODII-10-1-Double-Din-Car-Stereo-Head-Unit-with-Wireless-Apple-CarPlay-Android-Auto-GPS-Navigation-2G-32G/1587227974", "asin": null, "price": 149.99, "stock": "In stock on Dec 20. Sold by ATOTO Official Store, fulfilled by Walmart, with free shipping and Dec 22 delivery shown for Atlanta, GA 30301.", "specs": [["Screen", "10.1-inch IPS touchscreen, 1280 × 720"], ["System", "Android 9.0, MediaTek MT8163 quad-core, 2 GB RAM and 32 GB storage"], ["Phone projection", "Wired and wireless Apple CarPlay and Android Auto"], ["Wi-Fi", "2.4 GHz and 5 GHz"], ["Fit", "Universal double-DIN with an integrated 10.1-inch display"], ["Bundle", "Bluetooth OBD-II scanner"]], "warranty": "ATOTO publishes a 12-month standard warranty. Coverage for this Walmart bundle is not confirmed.", "returns": "Walmart Business showed free holiday returns through Jan 31, 2027.", "summary": "This ATOTO A5 Lite bundle pairs the 10.1-inch Android head unit with a Bluetooth OBD-II scanner.", "fit": "It suits drivers with a compatible double-DIN dash who want wireless phone projection and a scanner for an OBD-II-equipped vehicle."}
+
+| Product | Screen / fit | System / memory | CarPlay and Android Auto | Dec 20 price and stock |
+|---|---|---|---|---|
+| [Eonon UA13 Plus](https://www.eonon.com/Android-Car-GPS/Double-Din-GPS-Navigation/Eonon-10-Inch-Android-13-Double-Din-Wireless-CarPlay--Android-Auto-Car-Radio.html) | 10.1″ 1280 × 720, universal double-DIN | Android 13, RK3562, 2/32 GB | Wired and wireless | $149.99, sold out. [Amazon offer](https://www.amazon.com/dp/B0D45FHLH4) price and stock not confirmed. |
+| [ATOTO A5 Lite with dash cam](https://www.atotodirect.com/en-us/pages/manual-440-en) | 10.1″ 1280 × 720 IPS, universal double-DIN | Android 9.0, MT8163, 2/32 GB | Wired and wireless | $149.98, in stock at Walmart Business |
+| [ATOTO A5 Lite with OBD-II scanner](https://www.atotodirect.com/en-us/products/atoto-a5lg211t-10-1-inch-double-din-car-stereo-with-obd-eu) | 10.1″ 1280 × 720 IPS, universal double-DIN | Android 9.0, MT8163, 2/32 GB | Wired and wireless | $149.99, in stock at Walmart Business |
+| [Podofo 10.1-inch Double-DIN 6/128 GB](https://manuals.plus/ae/1005010270479639) | 10.1″ 1280 × 720 IPS, universal double-DIN | 6/128 GB, Android version not confirmed because the manual and store differ | Wireless, wired support not confirmed | $154.99, shipping shown at [Walmart Business](https://business.walmart.com/ip/PODOFO-10-1-Inch-Car-Stereo-Double-Din-8-Core-6-128GB-Android-13-Wireless-Carplay-IPS-Scren-Android-Radio-Bluetooth-5-0-Android-Auto-GPS-WiFi-32EQ-DS/5537837662?classType=VARIANT) |
+| [Haudio C10E](https://haudiocarstereo.com/products/huadio-cvd1661-aj-10-1-double-din-car-stereo-for-most-vehicles-wireless-carplay-android-auto-hd-backup-camera-gps-navigation-wifi-voice-control-mirrorlink-fm-am-rds-2-64gb) | 10.1″ 1280 × 720 IPS, universal double-DIN | Android 13, MT8163, 2/64 GB | Wired and wireless per maker | $90.99 in the supplied Amazon check, below the $112.50 floor |
+| [Eonon UX7A Plus](https://www.eonon.com/Android-Car-GPS/Double-Din-GPS-Navigation/eonon-2-din-carplay-and-android-auto-car-stereo-ux7a-plus.html) | 10.1″ IPS, universal double-DIN, resolution not confirmed | Android 14, RK3562, 4/64 GB | Wired and wireless | $199.99 direct, above the $187.48 ceiling. [Amazon](https://www.amazon.com/dp/B0FS79NCW6) price and stock not confirmed. |
+
+Reviews: https://www.youtube.com/watch?v=sopIMDPcZdQ, https://www.youtube.com/watch?v=Oi3RTbdG1eY
+
+None reason: -
+
+Model: gpt-6.2-sol
