@@ -15001,6 +15001,22 @@ PRODUCTS = [
  "fit": 'The lower posted-price 5.89 kWh option in this comparison when 250 A continuous discharge is sufficient.',
  "caveats": ['Power Queen specifies a 32–122°F charge range and lists neither a heater nor a low-temperature charge cutoff for this model.']},
 
+{"slug": 'litime-liheat-12v-460ah-mini-with-80a-charger',
+ "brand": 'LiTime',
+ "program": 'awin:litime',
+ "category": 'lithium-battery',
+ "name": 'LiTime LiHeat 12V 460Ah Mini Dual-Mode Self-Heating Battery with 80A Charger',
+ "model": 'L12V460-250-TAZ-8-A250 + L12V80A-BCHA-Y',
+ "url": 'https://www.litime.com/products/12v-460ah-smart-self-heating-lithium-battery?variant=67852331221212',
+ "price": 1425.48,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '67852331221212, one battery and one 80 A charger'), ('Nominal storage', '12.8 V, 460 Ah, 5,888 Wh'), ('Continuous discharge', '250 A'), ('Heating', 'External charger in Regular mode. Stored battery energy in app-started Energy-Efficient mode above 20% state of charge.')],
+ "warranty": '5 years',
+ "returns": '30 days per LiTime’s US listing',
+ "summary": 'One 5.89 kWh battery with an 80 A charger and app-started preheating from stored energy.',
+ "fit": 'A cold RV battery compartment where you want to start warming the cells before solar is available.',
+ "caveats": ['Battery-only variant 67715574333660 was sold out at LiTime on 2026-12-19. The in-stock listing was the charger bundle.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
