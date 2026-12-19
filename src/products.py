@@ -14789,6 +14789,23 @@ PRODUCTS = [
  "fit": 'It suits shoppers who need a brief high-power top-up for two USB-C PD 3.1 laptops. The Anker Prime Power Bank (26K, 300W) is a better fit for shoppers who want a larger 99.75 Wh reserve. Jan at Smartzone measured 13 minutes at 280 W on the Anker before it stepped down to 100 W total.',
  "caveats": ['At a lighter dual load of 100 W per port, N8falke measured 16 minutes before the bank stepped down to 65 W per port at 5% on the display. It ran for 24 minutes total.', 'The 140 W rating requires a compatible device and cable. In a phone test, Chongdiantou measured about 36 W over USB PD 3.0 on an iPhone 17 Pro Max.', 'AOHi includes one cable. A second 140 W-capable cable for dual-laptop charging and a wall charger are separate purchases. Peak 180 W recharging requires both USB-C inputs and tapers during charging.', 'AOHi’s shipping policy estimates 2–3 business days for order processing and 10–15 business days for battery-product delivery.']},
 
+{"slug": 'sharge-hypertower-45-power-bank',
+ "brand": 'SHARGE',
+ "program": 'impact:sharge',
+ "category": 'power-bank',
+ "name": 'SHARGE HyperTower 45 Power Bank, 10,000 mAh',
+ "model": 'E3',
+ "url": 'https://sharge.com/products/hypertower-45?variant=49119306121467',
+ "price": 33.1,
+ "list_price": 49.9,
+ "verified": '2026-12-19',
+ "specs": [('USB-C output to one device', 'Up to 45 W from the built-in cable or USB-C port when used alone, at 15 V/3 A or 20 V/2.25 A'), ('Fixed USB-C output profiles', '5 V/3 A, 9 V/3 A, 12 V/3 A, 15 V/3 A, or 20 V/2.25 A'), ('Battery capacity', '10,000 mAh'), ('Rated output capacity', '5,100 mAh at 5 V/3 A'), ('Phone top-ups', "About 1.5 full charges of an iPhone 17 Pro Max in SHARGE's example"), ('Built-in cable', '60 cm retractable USB-C'), ('Magnetic wireless charging', 'Wired charging only'), ('USB-A output', 'Up to 22.5 W at 10 V/2.25 A'), ('Recharge input', 'Up to 30 W through the USB-C port or built-in cable'), ('Size and weight', '3.5 × 2.1 × 1.5 in, about 8.29 oz (235 g)')],
+ "warranty": 'SHARGE covers manufacturing defects and quality issues with a 12-month limited warranty. Claims require proof of purchase.',
+ "returns": 'SHARGE gives shoppers 30 days from delivery to request an eligible return. The item must be unused and include all original packaging and contents. The policy requires prior approval and lists discounted products among the exclusions.',
+ "summary": 'The HyperTower 45 is a compact 10,000 mAh power bank with a 60 cm retractable USB-C cable and up to 45 W for a single device. In a protocol scan, tech blogger 小锤同学呀 detected a 45 W USB Power Delivery 3.0 profile and PPS.',
+ "fit": 'It suits commuters who want to top up a USB-C phone or tablet without packing a separate cable. Shoppers who want snap-on wireless charging should choose the Baseus PicoGo AM52, which delivers up to 25 W over Qi2.2 to compatible phones.',
+ "caveats": ["The 45 W rating applies to one USB-C output at a time. The phone's charging profile determines how much power it draws.", 'The Power Bank box contains the bank with its built-in cable and a user manual. A wall charger and separate charging cable are sold separately, and the plush charm is a separate option.', "GEEKSHOP lists the E3 at 37 Wh, below the FAA's 100 Wh limit. Power banks must travel in carry-on baggage on U.S. flights.", 'SHARGE lists this Power Bank variant as ready to ship and says it processes orders within three business days.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
