@@ -1,0 +1,175 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "Tesla Support explains who may use a Supercharger, and UL Solutions describes adapter certification. Neither identifies the protocol-translation exclusion in UL 2252 section 1.5 or explains, as EPRI does, why a passive adapter cannot bridge a mismatch between the car and the charger.",
+ "slug": "ul-2252-nacs-to-ccs-tesla-supercharger-compatibility",
+ "must": [
+  "BMW-approved Lectron Vortex Plus",
+  "UL 2252 section 1.5 excludes charging-protocol translation"
+ ],
+ "products": [],
+ "page": {
+  "title": "Will a UL 2252-certified NACS to CCS adapter work at a Tesla Supercharger?",
+  "h1": "Will my car charge at a Tesla Supercharger with a UL 2252-certified NACS to CCS adapter?",
+  "desc": "UL 2252 section 1.5 excludes charging-protocol translation. Check whether your CCS1 car, the Tesla Supercharger and the adapter are approved to work together.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> No. UL 2252 section 1.5 excludes charging-protocol translation. A passive NACS to CCS1 adapter passes signals through, so your car and the Tesla Supercharger need a shared protocol. Pick the BMW-approved Lectron Vortex Plus for an eligible BMW.</p>",
+  "columns": [
+   [
+    "listing",
+    "UL 2252 listing (§1.5 excludes protocol translation)"
+   ],
+   [
+    "fit",
+    "Tesla Supercharger use"
+   ],
+   [
+    "current",
+    "DC current rating"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "lectron-vortex-plus-nacs-to-ccs-500a",
+    "model": "Lectron Vortex Plus",
+    "cells": {
+     "listing": "SGS certified to UL 2252, per Lectron",
+     "fit": "BMW-approved for eligible CCS1 BMWs with the required update at NACS Partner Superchargers. Use the version BMW links.",
+     "current": "500 A max, rated for 1,000 V DC"
+    }
+   },
+   {
+    "brand": "LENZ",
+    "model": "NACS to CCS1 Adapter ADPT-13101",
+    "url": "https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations?variant=45666954674330",
+    "cells": {
+     "listing": "SGS listed to UL 2252, per LENZ. Certificate SGSNA/25/GZ/00379X in its manual.",
+     "fit": "NACS DC to CCS1. Tesla requires a Tesla- or automaker-provided adapter.",
+     "current": "500 A max, rated for 1,000 V DC",
+     "price": "$129.99 (LENZ, 2026-12-19)"
+    }
+   },
+   {
+    "brand": "Amphenol",
+    "model": "HVCONT1001",
+    "url": "https://amphenolpcd.com.cn/products-detail/i-1270.html",
+    "cells": {
+     "listing": "HVCONT1001 certified to UL 2252, per EVolution EVS",
+     "fit": "NACS DC to CCS1. Tesla requires a Tesla- or automaker-provided adapter.",
+     "current": "380 A continuous with an air-cooled cable, rated for 1,000 V DC",
+     "price": "$175.00 (EVolution EVS, 2026-12-19)"
+    }
+   },
+   {
+    "brand": "A2Z EV",
+    "model": "Typhoon Pro, variant 44318422630600",
+    "url": "https://a2zev.com/products/nacs-ccs1?variant=44318422630600",
+    "cells": {
+     "listing": "CSA certified to UL 2252, per A2Z EV. Certificate 80259179.",
+     "fit": "NACS DC to CCS1. Tesla requires a Tesla- or automaker-provided adapter.",
+     "current": "300 A continuous, 500 A max, rated for 1,000 V DC",
+     "price": "$143.65 holiday flash sale, regular $169.00 (A2Z EV US store, 2026-12-19)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>If you drive a CCS1 EV and need an adapter for a NACS DC fast charger, look for UL 2252 certification on the exact adapter model. Match the model and charging direction to the maker’s certification statement or certificate number. Then check whether your automaker and the charging network permit that adapter.</p><table><thead><tr><th>Your situation</th><th>What to use</th></tr></thead><tbody><tr><td>Eligible CCS1 BMW at a NACS Partner Supercharger</td><td>Install BMW’s required Remote Software Upgrade and use the Vortex Plus sold through the Lectron storefront BMW links.</td></tr><tr><td>Another eligible CCS1 car at a Supercharger that requires you to bring an adapter</td><td>Use the NACS DC adapter Tesla or your vehicle maker provides for that car.</td></tr><tr><td>Compatible CCS1 car at a Magic Dock stall</td><td>Use the stall’s built-in adapter.</td></tr><tr><td>NACS DC network and automaker both allow the exact aftermarket adapter</td><td>LENZ is the value pick among the aftermarket offers shown. Choose Amphenol if you need a documented 380 A continuous rating with an air-cooled charger cable.</td></tr></tbody></table><ul><li>Amphenol’s air-cooled continuous rating is 80 A higher than A2Z’s published continuous rating. 380 A − 300 A = 80 A.</li><li>LENZ costs $45.01 less than the Amphenol offer shown. $175.00 − $129.99 = $45.01.</li></ul><p>Lectron’s store price is {price:lectron-vortex-plus-nacs-to-ccs-500a}. Dealectric observed {after:lectron-vortex-plus-nacs-to-ccs-500a} through its link in the December 13, 2026 cart check after the automatic discount.</p><h2>Why a certified adapter can fit and still fail to charge</h2><p>UL 2252 section 1.5 excludes the function that translates between charging protocols, even when the standard covers the adapter itself. EPRI explains that a passive adapter connects the corresponding pins and passes the signals through unchanged. The car has to recognize what the stall is sending before a DC session can start. EPRI distinguishes the single-wire CAN used in legacy Tesla DC charging from the power-line communication used for CCS DC charging.</p><p>Before you buy, check your exact make, model and year in the Tesla app and look up the Supercharger you plan to use. Then check your automaker’s instructions for the approved adapter and any required vehicle update. A 500 A maximum rating describes the adapter’s current limit. It cannot establish access, start the session or predict your charging speed.</p><h2>Not recommended</h2><p>Skip the Lectron Vortex Plug if you’re shopping for UL 2252 certification. Lectron describes the manual-latch Plug as adhering to UL 2252 design standards and identifies the Vortex Plus as the model certified by SGS.</p><p>Dealectric does not test units.</p>",
+  "sources": [
+   [
+    "UL 2252 sections 1.2 and 1.5 cover adapter configurations and exclude the charging-protocol translation function. Read 2026-12-19.",
+    "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL2252_1_S_20250319"
+   ],
+   [
+    "EPRI explains passive signal pass-through and distinguishes legacy Tesla DC single-wire CAN from CCS DC power-line communication. Read 2026-12-19.",
+    "https://restservice.epri.com/publicdownload/000000003002029530/0/Product#page=30"
+   ],
+   [
+    "Tesla Support explains vehicle and station access, the Tesla app and Magic Dock. Read 2026-12-19.",
+    "https://www.tesla.com/support/charging/supercharging-other-evs"
+   ],
+   [
+    "Tesla’s submission to the Federal Highway Administration states the Supercharger requirement for a Tesla- or vehicle-manufacturer-provided DC adapter. Read 2026-12-19.",
+    "https://downloads.regulations.gov/FHWA-2023-0054-0122/attachment_1.pdf#page=4"
+   ],
+   [
+    "BMW USA identifies its approved Vortex Plus, the software upgrade required for NACS Partner Superchargers and the Magic Dock option. Read 2026-12-19.",
+    "https://www.bmwusa.com/all-electric/tesla-nacs-charging.html"
+   ],
+   [
+    "Lectron’s BMW storefront identifies the approved interlock version and lists its U.S. store price. Read 2026-12-19.",
+    "https://ev-lectron.com/pages/BMW"
+   ],
+   [
+    "Lectron identifies SGS certification for the Vortex Plus, its maximum DC ratings, compatible V3 and V4 hardware and the automatic store discount tier. Read 2026-12-19.",
+    "https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers"
+   ],
+   [
+    "LENZ’s exact U.S. variant shows its current price, SGS listing and maximum DC ratings. Read 2026-12-19.",
+    "https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations?variant=45666954674330"
+   ],
+   [
+    "LENZ’s manual identifies ADPT-13101 and certificate SGSNA/25/GZ/00379X. Read 2026-12-19.",
+    "https://cdn.shopify.com/s/files/1/0560/5906/8570/files/NACS_to_CCS_IFU_v11-2026-1.pdf?v=1794706621"
+   ],
+   [
+    "A2Z EV identifies the Typhoon Pro’s CSA certification, continuous and maximum current, compatible DC charger hardware, and its U.S. flash-sale and regular prices. Read 2026-12-19.",
+    "https://a2zev.com/products/nacs-ccs1?variant=44318422630600"
+   ],
+   [
+    "EVLease records A2Z EV’s U.S. offer for the certified Typhoon Pro on 2026-12-19. Read 2026-12-19.",
+    "https://evlease.net/providers/a2zev"
+   ],
+   [
+    "Amphenol identifies part HVCONT1001, its NACS-to-CCS1 direction, 380 A rating and 1,000 V rating. Read 2026-12-19.",
+    "https://amphenolpcd.com.cn/products-detail/i-1270.html"
+   ],
+   [
+    "EVolution EVS identifies Amphenol part HVCONT1001, its certification, air-cooled continuous rating and in-stock U.S. price. Read 2026-12-19.",
+    "https://www.evolutionevs.com/products/amphenol-nacs"
+   ],
+   [
+    "Lectron distinguishes its manual-latch adapter’s UL 2252 design claim from the Plus model’s SGS certification. Read 2026-12-19.",
+    "https://ev-lectron.com/products/lectron-vortex-plug-tesla-supercharger-nacs-to-ccs-adapter"
+   ]
+  ]
+ },
+ "unsourced": [
+  "U.S. Amazon new-offer prices for LENZ, A2Z and Amphenol. The listing checker returned titles without usable prices on 2026-12-19. Amphenol’s Amazon title did not identify the part number. https://www.amazon.com/dp/B0F4Q3DH1F https://www.amazon.com/dp/B0DDCX4V6F https://www.amazon.com/dp/B0GLFNZ5S6",
+  "Continuous-current ratings for the exact LENZ and Lectron models. The maker pages and manuals give maximum ratings, and Roman Kim’s road tests supply no sustained-current trace for either model. Checked 2026-12-19. https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations?variant=45666954674330 https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers https://www.evchargerreviews.net/best-nacs-to-ccs1-adapters/"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "site:tesla.com support supercharging other EVs approved adapter vehicle manufacturer NACS CCS",
+  "site:ul.com UL 2252 adapters electric vehicle safety interoperability"
+ ],
+ "query": "If a NACS to CCS adapter is UL 2252 certified, does that mean my car will actually charge at a Tesla Supercharger?",
+ "verified_changes": 2,
+ "verified_removed": 1,
+ "program_rows": [],
+ "amazon_links": [
+  {
+   "row": "LENZ NACS to CCS1 Adapter ADPT-13101",
+   "brand": "LENZ",
+   "model": "NACS to CCS1 Adapter ADPT-13101",
+   "asin": null
+  },
+  {
+   "row": "Amphenol HVCONT1001",
+   "brand": "Amphenol",
+   "model": "HVCONT1001",
+   "asin": null
+  },
+  {
+   "row": "A2Z EV Typhoon Pro, variant 44318422630600",
+   "brand": "A2Z EV",
+   "model": "Typhoon Pro, variant 44318422630600",
+   "asin": null
+  }
+ ],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 1,
+ "gate": {
+  "date": "2026-12-19",
+  "pass": true,
+  "g": 970
+ }
+}
