@@ -12,6 +12,13 @@ from pathlib import Path
 RELAY = "http://127.0.0.1:8899"
 CONFIG = Path.home() / ".config" / "agent-vault" / "config.toml"
 FLAG = f"--proxy-server={RELAY}"
+# 12-19: the env set here reaches every child, so the store check's Claude and Codex agents sent their model traffic
+# through the IPRoyal proxy too (api.anthropic.com, the Codex backend on chatgpt.com, api.openai.com: thousands of
+# long-lived tunnels a day), and IPRoyal warned the order was nearing its usage thresholds. Model calls need no US
+# address, so they go direct. Agent Chrome is not affected: it uses --proxy-server, not this env, so ChatGPT and Claude
+# in the browser still exit in the US.
+MODEL_HOSTS = (".anthropic.com", "anthropic.com", ".claude.ai", "claude.ai", ".claudeusercontent.com",
+               ".openai.com", "openai.com", ".chatgpt.com", "chatgpt.com")
 
 
 def is_on() -> bool:
@@ -32,5 +39,5 @@ def apply() -> bool:
     for k in ("HTTP_PROXY", "HTTPS_PROXY", "http_proxy", "https_proxy"):
         os.environ[k] = RELAY
     for k in ("NO_PROXY", "no_proxy"):
-        os.environ[k] = "localhost,127.0.0.1,::1"
+        os.environ[k] = "localhost,127.0.0.1,::1," + ",".join(MODEL_HOSTS)
     return True

@@ -16,11 +16,36 @@ import resource
 import subprocess
 import sys
 
-LISTEN = ("127.0.0.1", 8899)
+LISTEN = ("127.0.0.1", int(sys.argv[1]) if len(sys.argv) > 1 else 8899)  # a second port only for testing a change
 # Barry 12-12: "the full US experience" - every site, Google included, goes out through the US proxy.
 DIRECT = ("localhost", "127.0.0.1")
 
+# 12-19: IPRoyal warned that order #91379995 was "nearing the usage thresholds" (proxy speed reduction alert, 12-18).
+# The relay's logs showed a large share of the tunnels going to hosts no read needs: ad and analytics pixels, review and
+# Instagram-feed widgets, store telemetry, and Chrome's own background beacons. Those are refused here with a 403 before
+# any tunnel opens (suffix match). Never list a network's tracking (awin, dwin1, cj, sjv.io, impact, linksynergy), a
+# store's own domain, cdn.shopify.com, or a popup tool that can show a discount (klaviyo, ecomsend, privy, justuno).
+BLOCK = (
+    # ads and analytics
+    "doubleclick.net", "googletagmanager.com", "google-analytics.com", "analytics.google.com", "googleadservices.com",
+    "googlesyndication.com", "adservice.google.com", "clarity.ms", "bat.bing.com", "analytics.tiktok.com",
+    "applovin.com", "connect.facebook.net", "ct.pinterest.com", "a6.pinterest.com", "s.pinimg.com", "hotjar.com",
+    "hotjar.io", "cdn.segment.com", "api.segment.io", "criteo.com", "criteo.net", "taboola.com", "outbrain.com",
+    "tr.snapchat.com", "sc-static.net", "alb.reddit.com", "pixel-config.reddit.com", "quantserve.com",
+    "scorecardresearch.com", "adnxs.com", "amazon-adsystem.com", "unagi.amazon.com", "recovermycart.com",
+    # widgets a price, stock or code read never needs
+    "instafeed.nfcube.com", "loox.io",
+    # store telemetry (Shopify's analytics endpoints, not the storefront or cart)
+    "monorail-edge.shopifysvc.com", "otlp-http-production.shopifysvc.com",
+    "error-analytics-sessions-production.shopifysvc.com",
+    # Chrome's own background traffic
+    "gvt2.com", "optimizationguide-pa.googleapis.com", "content-autofill.googleapis.com",
+)
+
 log = logging.getLogger("usproxy")
+STATS_EVERY = 900  # seconds between "stats" lines: upstream tunnels and blocked requests per host since the last one
+_up: dict[str, int] = {}
+_blocked: dict[str, int] = {}
 
 
 def upstream():
@@ -31,6 +56,26 @@ def upstream():
 
 
 UP_HOST, UP_PORT, UP_AUTH = upstream()
+
+
+def is_blocked(host: str) -> bool:
+    host = host.lower().rstrip(".")
+    return any(host == d or host.endswith("." + d) for d in BLOCK)
+
+
+def _count(table: dict, host: str) -> None:
+    table[host] = table.get(host, 0) + 1
+
+
+async def stats():
+    while True:
+        await asyncio.sleep(STATS_EVERY)
+        up, bl = sum(_up.values()), sum(_blocked.values())
+        top = ", ".join(f"{h} {n}" for h, n in sorted(_up.items(), key=lambda x: -x[1])[:12])
+        topb = ", ".join(f"{h} {n}" for h, n in sorted(_blocked.items(), key=lambda x: -x[1])[:8])
+        log.info("stats %ds: %d upstream tunnels, %d blocked | up: %s | blocked: %s", STATS_EVERY, up, bl, top, topb)
+        _up.clear()
+        _blocked.clear()
 
 
 def is_direct(host: str) -> bool:
@@ -98,6 +143,15 @@ async def handle(cr, cw):
         port = int(port or 80)
     direct = is_direct(host)
     held = False
+    if not direct and is_blocked(host):
+        _count(_blocked, host)
+        try:
+            cw.write(b"HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n")
+            await cw.drain()
+        except Exception:
+            pass
+        cw.close()
+        return
     if method != "CONNECT":
         # Plain http: one request per connection, so a reused client connection never carries
         # a request for another host down the wrong route.
@@ -114,6 +168,7 @@ async def handle(cr, cw):
         else:
             await asyncio.wait_for(_slots.acquire(), SLOT_WAIT)
             held = True
+            _count(_up, host)
             ur, uw = await asyncio.wait_for(asyncio.open_connection(UP_HOST, UP_PORT), 20)
             hdrs = [h for h in lines[1:] if h and not h.lower().startswith("proxy-authorization:")]
             uw.write(("\r\n".join([lines[0]] + hdrs + [f"Proxy-Authorization: {UP_AUTH}"]) + "\r\n\r\n").encode("latin-1"))
@@ -153,7 +208,8 @@ async def main():
     global _slots
     _slots = asyncio.Semaphore(MAX_UP)
     server = await asyncio.start_server(handle, *LISTEN, limit=1 << 20)
-    log.info("listening on %s:%d, upstream %s:%d", *LISTEN, UP_HOST, UP_PORT)
+    log.info("listening on %s:%d, upstream %s:%d, %d hosts blocked", *LISTEN, UP_HOST, UP_PORT, len(BLOCK))
+    asyncio.create_task(stats())
     async with server:
         await server.serve_forever()
 
