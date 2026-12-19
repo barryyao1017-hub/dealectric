@@ -14643,6 +14643,38 @@ PRODUCTS = [
  "fit": 'A gate or driveway where lighting on motion matters more than 4K resolution.',
  "caveats": ['microSD sold separately.', 'Tapo Care saves event clips only.']},
 
+{"slug": 'uperfect-be156ef',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT BE156EF 15.6-inch Portable Monitor with Built-in Battery and Bluetooth Keyboard',
+ "model": 'BE156EF',
+ "url": 'https://uperfect.com/products/wireless-monitor?variant=39670012280904',
+ "price": 179.99,
+ "verified": '2026-12-19',
+ "specs": [('US store variant', '39670012280904, with Bluetooth keyboard'), ('Display', '15.6-inch IPS, 1920 × 1080 at 60 Hz'), ('Built-in battery', '8,000 mAh'), ('HDMI playback on battery', 'About 3 h 40 min at 80% brightness and volume or about 5 h at 50% brightness and volume, per UPERFECT'), ('Video inputs', 'Mini-HDMI and two video-capable USB-C ports')],
+ "warranty": 'One year under UPERFECT’s policy, extendable to two years with UClub registration.',
+ "returns": '60 days from delivery for undamaged items with original packaging and accessories. Buyer pays return shipping for non-quality returns.',
+ "summary": 'A freestanding 1080p screen that can run from its own battery with a console connected by mini-HDMI.',
+ "fit": 'HDMI gaming with one cable to the screen on shorter sessions or when you can lower brightness and volume.',
+ "caveats": ['UPERFECT’s 80% HDMI playback figure falls about 20 minutes short of four hours.', 'The maker’s HDMI figures change brightness and volume together.']},
+
+{"slug": 'uperfect-gr156bf',
+ "brand": 'UPERFECT',
+ "program": 'impact:uperfect',
+ "category": 'portable-monitor',
+ "name": 'UPERFECT GR156BF 15.6-inch 120 Hz Portable Touchscreen Monitor with Built-in Battery',
+ "model": 'GR156BF',
+ "url": 'https://uperfect.com/products/battery-portable-monitor-15-6-touch-screen?variant=41063103725640',
+ "price": 269.99,
+ "verified": '2026-12-19',
+ "specs": [('US store variant', '41063103725640, standalone Touch'), ('Display', '15.6-inch IPS, 1920 × 1080, 120 Hz panel rating'), ('Built-in battery', '10,800 mAh, per UPERFECT'), ('Battery runtime', '3–4 h rated by UPERFECT, with brightness and input unspecified'), ('Ports', 'Mini-HDMI and full-featured USB-C for video, plus a separate USB-C PD power input')],
+ "warranty": 'One year under UPERFECT’s policy, extendable to two years with UClub registration.',
+ "returns": '60 days from delivery for undamaged items with original packaging and accessories. Buyer pays return shipping for non-quality returns.',
+ "summary": 'A freestanding 1080p touchscreen with an internal battery and separate HDMI video and USB-C power connections.',
+ "fit": 'Shoppers who also want a touchscreen for a compatible computer.',
+ "caveats": ['The 3–4 h rating lacks HDMI and brightness test conditions.', 'UPERFECT excludes touch control on PS5, Xbox, Switch, and Steam Deck.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
