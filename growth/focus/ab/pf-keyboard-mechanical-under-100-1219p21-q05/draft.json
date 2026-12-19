@@ -7,43 +7,7 @@
   "$99.99 Gamakay TK75 TMR",
   "3-pin or 5-pin mechanical switches"
  ],
- "products": [
-  {
-   "slug": "aula-f75",
-   "brand": "AULA",
-   "program": "goaffpro:aula",
-   "category": "keyboard",
-   "name": "AULA F75 75% Wireless Mechanical Keyboard, US ANSI, Sea Salt Blue with LEOBOG Reaper switches",
-   "model": "F75",
-   "url": "https://aulakeyboard.com/product/aula-f75/?currency=USD&attribute_keyboard-layout=ANSI%20Layout&attribute_pa_color=sea-salt-blue&attribute_pa_switch=reaper-switch",
-   "price": 69.98,
-   "verified": "2026-12-19",
-   "specs": [
-    [
-     "Variant",
-     "Assembled US ANSI, Sea Salt Blue with Reaper linear switches, variant 10353. In stock at AULA US on 2026-12-19."
-    ],
-    [
-     "Layout",
-     "75%, with a function row and dedicated arrow keys"
-    ],
-    [
-     "Switch sockets",
-     "Hot-swappable sockets for most 3-pin and 5-pin MX-style mechanical switches"
-    ],
-    [
-     "Connection",
-     "USB-C, 2.4 GHz receiver and Bluetooth"
-    ]
-   ],
-   "returns": "Request a return within 7 days of delivery. AULA requires the item to be unused and in its original packaging.",
-   "summary": "A compact wireless mechanical keyboard with factory-installed Reaper linears and replaceable MX-style switches.",
-   "fit": "A 75% layout for typing with conventional mechanical switches and dedicated arrow keys.",
-   "caveats": [
-    "The standard F75 uses mechanical contacts throughout."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "Can you keep Rapid Trigger on WASD and use mechanical switches on the same keyboard?",
   "h1": "Can you keep Rapid Trigger on WASD and use regular mechanical switches for the other keys?",
@@ -223,5 +187,20 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "product aula-f75 already exists"
+  ],
+  "log": [
+   "Removed the duplicate aula-f75 record from products based on the supplied validation error dated 2026-12-19. Retained the comparison row referencing the existing product slug. All other draft fields remain unchanged."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-19",
+  "pass": false,
+  "errors": [
+   "build: page products lists (DLC-429; fix with python3.12 tools/pagelist.py fill <page slug>):\n  rapid-trigger-wasd-mechanical-switches-same-keyboard: products list leaves out aula-f75\n"
+  ]
+ }
 }
