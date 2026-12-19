@@ -14287,6 +14287,22 @@ PRODUCTS = [
  "fit": 'This kit suits drivers who want a dedicated telephoto view of traffic ahead and 4K footage behind. Drivers who are satisfied with 1080p telephoto and rear footage can save $80 with the $169 DDPAI Z100 Front & Rear.',
  "caveats": ['The box includes the front and rear cameras, GPS dock, 3.5 m front power cable, 6 m rear cable, 3.5 A car charger, pry tool, adhesive, electrostatic sticker and manual.', 'The $249 kit excludes the microSD card, parking hardwire kit and 4G GPS Dock Pro. Remote 4G features require the separate dock and a SIM.', 'Both front lenses have fixed apertures. DDPAI’s plate-distance claims come from controlled conditions, and plate legibility varies with lighting, weather, speed and installation.']},
 
+{"slug": 'vankyo-leisure-470r-neo-roku-tv',
+ "brand": 'VANKYO',
+ "program": 'awin:vankyo',
+ "category": 'projector',
+ "name": 'VANKYO Leisure 470R Neo Roku TV HD Smart Projector, White',
+ "model": 'Leisure 470R Neo',
+ "url": 'https://ivankyo.com/products/vankyo-leisure-470r-neo-roku-tv-smart-projector',
+ "price": 125,
+ "verified": '2026-12-19',
+ "specs": [('US variant', 'White projector'), ('Streaming', 'Built-in Roku TV'), ('Native resolution', '1280 × 720'), ('Rated brightness', '180 lumens, VANKYO rating without a stated test standard'), ('Setup', 'Auto vertical keystone correction')],
+ "warranty": '1 year per the quick-start guide',
+ "returns": '30 calendar days from delivery for eligible direct orders. The buyer pays return shipping for preference returns.',
+ "summary": 'A native 720p projector that runs Roku TV on the projector itself.',
+ "fit": 'For shoppers who want built-in Roku TV in the 470R series at a lower VANKYO store price than the Viva.',
+ "caveats": ['VANKYO gives a 180-lumen rating without naming the test standard.', 'The white projector listing is distinct from Meijer’s 100-inch screen bundle.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
