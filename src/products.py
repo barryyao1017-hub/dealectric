@@ -14481,6 +14481,23 @@ PRODUCTS = [
  "fit": '12V-class house systems that fit within 200 A continuous and where app access to battery status is worth the upgrade. Allow extra room for terminals, cables, the lid and the hold-down.',
  "caveats": ['The 3 A figure is the cell-balancing current. The continuous discharge rating is 200 A.', 'The US store lists the clearance price while supplies last.']},
 
+{"slug": 'vatrer-12v-300ah-self-heating-300a-cooling-fan',
+ "brand": 'Vatrer',
+ "program": 'awin:vatrer',
+ "asin": None,
+ "category": 'lithium-battery',
+ "name": 'Vatrer 12V 300Ah Self-Heating LiFePO4 Battery with 300A BMS and Cooling Fan',
+ "model": '12V 300Ah Heated, 300A BMS, Cooling Fan',
+ "url": 'https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery',
+ "price": 839.99,
+ "verified": '2026-12-15',
+ "specs": [('Rated energy', '300 Ah at 12.8 V (3,840 Wh)'), ('Continuous discharge', '300 A (Vatrer spec table)'), ('Cold charging', 'Self-heating powered by the connected charger'), ('Cooling', 'BMS cooling fan'), ('Weight', '71.65 lb')],
+ "warranty": "10 years on 48 V 105 Ah golf-cart batteries per Vatrer's warranty table (updated July 2026), after registering and activating the warranty",
+ "returns": '7-day free returns; 30-day price guarantee (vatrerpower.com banner)',
+ "summary": "A 300 Ah Vatrer pack with a 300 A continuous BMS, charger-powered self-heating and a BMS cooling fan. It is one of the two single 300Ah-class packs checked with 60 A of headroom over Samlex's 240 A rating for the PST-2000-12.",
+ "fit": 'Running a 12 V, 2,000 W inverter at full power from one battery in a cold-weather RV or cabin.',
+ "caveats": ['It costs more than the WattCycle Ultra, which has the same 300 A rating and stores 179.2 Wh more.', 'The heater runs only from a connected charger.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
