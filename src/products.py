@@ -14237,6 +14237,22 @@ PRODUCTS = [
  "fit": 'A single heated 12V battery for a 2,000 W inverter, following Vatrer’s guidance.',
  "caveats": ['One pack cannot sustain a 3,000 W AC load. Vatrer recommends multiple identical batteries in parallel for regular use at that load.']},
 
+{"slug": 'ugreen-nexode-air-slim-45w-gan-charger',
+ "brand": 'UGREEN',
+ "program": 'cj:ugreen',
+ "category": 'usb-c-charger',
+ "name": 'UGREEN Nexode Air Slim 45W USB-C Charger, US Space Gray',
+ "model": 'Nexode Air Slim 45W, US Space Gray, variant 42940005744702',
+ "url": 'https://us.ugreen.com/products/nexode-air-slim-usb-c-charger-45w-foldable-plug?variant=42940005744702',
+ "price": 34.99,
+ "verified": '2026-12-19',
+ "specs": [('Maximum output', '45 W from one USB-C port (UGREEN)'), ('Size and weight', '61 × 40 × 11.7 mm and about 53 g (Notebookcheck’s US launch coverage)'), ('Plug', 'Foldable US prongs'), ('In the box', 'Charger and user manual')],
+ "warranty": '2 years through UGREEN US',
+ "returns": '30 days through UGREEN US',
+ "summary": 'A flat, single-port 45 W wall charger with folding prongs.',
+ "fit": 'Shallow pockets and travel pouches where thickness matters most.',
+ "caveats": ['UGREEN’s timed example reaches about 70% in 30 minutes on the base iPhone 17.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
