@@ -14303,6 +14303,22 @@ PRODUCTS = [
  "fit": 'For shoppers who want built-in Roku TV in the 470R series at a lower VANKYO store price than the Viva.',
  "caveats": ['VANKYO gives a 180-lumen rating without naming the test standard.', 'The white projector listing is distinct from Meijer’s 100-inch screen bundle.']},
 
+{"slug": 'aurzen-eazze-d1r-cube-roku-tv',
+ "brand": 'Aurzen',
+ "program": 'cj:aurzen',
+ "category": 'projector',
+ "name": 'Aurzen EAZZE D1R Cube Roku TV Smart Projector, US projector-only version',
+ "model": 'EAZZE D1R Cube',
+ "url": 'https://aurzen.com/products/aurzen-eazze-d1r-cube-roku-smart-projector?variant=51084099977508',
+ "price": 249.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', 'Projector only, 51084099977508'), ('Fan noise', '≤35 dB at 1 m (Aurzen rating)'), ('Native resolution', '1920 × 1080'), ('Brightness', '330 ANSI lumens (Aurzen rating)'), ('Streaming', 'Built-in Roku TV OS')],
+ "warranty": 'One year included, plus one year with registration.',
+ "returns": 'Aurzen offers a refund or exchange for a quality issue within 30 days of delivery.',
+ "summary": 'A 1080p Roku TV projector with a sealed optical engine and a lower published fan-noise rating than the flat D1R.',
+ "fit": 'A dark bedroom where you want built-in Roku TV and prefer the Cube’s lower published fan-noise rating.',
+ "caveats": ['The fan-noise figure is Aurzen’s rating.', 'The record shows the U.S. store price before any code.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
