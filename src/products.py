@@ -14335,6 +14335,23 @@ PRODUCTS = [
  "fit": 'A small, dark room where entry price matters most.',
  "caveats": ['VANKYO gives a 150-lumen rating without naming a measurement standard.']},
 
+{"slug": 'geyoto-n1000-jumper-cable',
+ "brand": 'GEYOTO',
+ "program": 'impact:geyoto',
+ "category": 'power-station',
+ "name": 'GEYOTO N1000 Portable Power Station with Jumper Cable',
+ "model": 'N1000 with Jumper Cable (1024Wh)',
+ "url": 'https://www.geyoto.com/products/n1000-portable-power-station-with-jumper-cable',
+ "price": 449.99,
+ "list_price": 899.0,
+ "verified": '2026-12-19',
+ "specs": [('Battery', '1,024 Wh LiFePO4 (51.2 V, 20 Ah), rated for 4,000 cycles'), ('Runtime examples', 'GEYOTO estimates about 6.8 hours for a 120 W refrigerator or 17.1 hours for a 48 W Wi-Fi router, each powered on its own.'), ('Continuous AC and startup surge', '1,800 W total pure sine wave output, 3,000 W peak'), ('US AC outlets', 'Four household outlets, 100–120 V AC at 60 Hz'), ('Vehicle battery assist', 'Dedicated XT60 output rated at 12.6 V and 30 A (378 W max), with the jumper cable included'), ('Bundle price', '$449.99 at GEYOTO’s US store, with an $899.00 compare-at price, as of 2026-12-19'), ('Battery expansion', 'GEYOTO’s 1,800 W station manual documents an expansion port for a 614 Wh or 2,560 Wh add-on battery.'), ('Weight and size', '25.57 lb (11.6 kg) and 13.8 × 8.8 × 10.2 in, excluding the silicone armor'), ('USB and accessory power', 'Two 140 W USB-C, two 30 W USB-C, two 12 W USB-A, a 126 W car socket, and 25 W wireless charging'), ('Recharging', 'GEYOTO quotes 43 minutes to 80% and 68 minutes to full on AC fast charge. Solar input is rated at up to 800 W (11–60 V, 20 A max).')],
+ "warranty": 'Three years from delivery for defects in materials or workmanship. GEYOTO membership registration adds two years. Policy read 2026-12-19.',
+ "returns": 'GEYOTO’s US return policy allows 30 days from receipt to request an exchange or refund, with all items in their original packaging. Change-of-mind returns incur shipping and payment fees. For quality issues reported within 30 days of receipt, GEYOTO offers a full refund or a one-time free replacement. Policy read 2026-12-19.',
+ "summary": 'The GEYOTO N1000 cable bundle pairs a 1,024 Wh LiFePO4 battery and 1,800 W continuous AC output with a 12.6 V, 30 A port for assisting a compatible weak vehicle battery. In Outdoor Prepper’s test, the N1000 ran a full-size inverter refrigerator for 11 hours and 49 minutes and still showed 32% charge.',
+ "fit": 'It suits car campers and households that want short-outage power for essentials such as a refrigerator or router, plus a cable for compatible 12 V vehicle battery assistance. Shoppers who need more appliance startup headroom should consider the EcoFlow DELTA 3, which is rated for a 3,600 W surge.',
+ "caveats": ['GEYOTO is accepting orders and quotes dispatch in 3–4 weeks for orders placed after December 1.', 'The included jumper cable is for compatible 12 V lead-acid batteries. GEYOTO says compatibility depends on the vehicle, battery condition, and temperature. The vehicle and GEYOTO instructions govern use.', 'The box contains the station, jumper cable, AC charging cable, car charging cable, and manual. Solar panels and expansion batteries are outside this bundle.', 'The stated charging temperature range is 32–113 °F (0–45 °C).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
