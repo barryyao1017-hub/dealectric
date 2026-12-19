@@ -14530,6 +14530,22 @@ PRODUCTS = [
  "fit": 'A 48 V string of four with app monitoring and a 200 A inverter draw.',
  "caveats": ['DLECT10 has not been cart-tested on this product.', 'No heater: no charging below 32°F.']},
 
+{"slug": 'wattcycle-12v-314ah-mini-smart-bluetooth',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 314Ah Mini Smart Bluetooth LiFePO4 Battery',
+ "model": 'WT12V314AH200MINIBT',
+ "url": 'https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth?variant=50086149456168',
+ "price": 409.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', 'Smart Bluetooth, one battery, 50086149456168'), ('Nominal capacity', '12.8 V, 314 Ah, 4,019.2 Wh calculated'), ('Maximum continuous discharge', '200 A'), ('Cold charging', 'Low-temperature charge protection on this trim')],
+ "warranty": '5 years, extendable to 7 with registration within 3 months. Read 2026-12-19. https://www.wattcycle.com/pages/warranty-policy',
+ "returns": 'The US refund policy allows 30 days for eligible unused items in their original packaging and excludes sale items. Read 2026-12-19. https://www.wattcycle.com/policies/refund-policy',
+ "summary": 'A compact Bluetooth house battery with the same nominal energy as the Ultra and a 200 A continuous rating.',
+ "fit": 'Lower-draw RV loads where total battery current stays comfortably below 200 A.',
+ "caveats": ['The single-battery store price was listed while supplies last.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
