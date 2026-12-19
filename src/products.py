@@ -14756,6 +14756,22 @@ PRODUCTS = [
  "fit": '12V RV house batteries and other deep-cycle setups with a Group 24 tray and enough terminal clearance.',
  "caveats": ['Fits the budget at the advertised sale price.']},
 
+{"slug": 'wattcycle-12v-100ah-group-31-pro',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 100Ah Group 31 Pro LiFePO4 Battery',
+ "model": '12V 100Ah Group 31 Pro',
+ "url": 'https://www.wattcycle.com/products/wattcycle-12v-100ah-pro-group-31-lifepo4-battery?variant=49398385705256',
+ "price": 189.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '1 Pack, 49398385705256'), ('Nominal capacity', '1,280 Wh at 12.8 V and 100 Ah'), ('Maximum continuous charge and discharge', '110 A each'), ('Charging', '14.6 V ± 0.2 V CC/CV, 20 A recommended'), ('Case', 'Group 31, 13.0 × 6.9 × 8.7 in'), ('Cold charging', '32°F cutoff, 41°F automatic recovery')],
+ "warranty": '5 years, extendable to 7 years total with registration under WattCycle’s US warranty policy.',
+ "returns": '30 days for qualifying unused and uninstalled returns. Buyer pays return shipping under WattCycle’s US return policy.',
+ "summary": 'A Group 31 RV house battery with 110 A maker-rated continuous charge and discharge.',
+ "fit": 'For a Group 31 tray with room for the case and terminals. Its charge specifications cover the WF-8965-AD’s lithium bulk rating.',
+ "caveats": ['The single-battery price falls under $200 at the observed sale price.', 'Recharge speed on the WF-8965-AD is still limited by the converter’s output.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
