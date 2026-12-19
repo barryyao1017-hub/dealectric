@@ -46,6 +46,7 @@ log = logging.getLogger("usproxy")
 STATS_EVERY = 900  # seconds between "stats" lines: upstream tunnels and blocked requests per host since the last one
 _up: dict[str, int] = {}
 _blocked: dict[str, int] = {}
+_bytes: dict[str, int] = {}  # bytes through IPRoyal per host, both ways (IPRoyal's usage alert counts traffic, not tunnels)
 
 
 def upstream():
@@ -71,11 +72,15 @@ async def stats():
     while True:
         await asyncio.sleep(STATS_EVERY)
         up, bl = sum(_up.values()), sum(_blocked.values())
+        mb = sum(_bytes.values()) / 1e6
         top = ", ".join(f"{h} {n}" for h, n in sorted(_up.items(), key=lambda x: -x[1])[:12])
+        topmb = ", ".join(f"{h} {n / 1e6:.1f}" for h, n in sorted(_bytes.items(), key=lambda x: -x[1])[:12])
         topb = ", ".join(f"{h} {n}" for h, n in sorted(_blocked.items(), key=lambda x: -x[1])[:8])
-        log.info("stats %ds: %d upstream tunnels, %d blocked | up: %s | blocked: %s", STATS_EVERY, up, bl, top, topb)
+        log.info("stats %ds: %d upstream tunnels, %.1f MB, %d blocked | MB: %s | up: %s | blocked: %s",
+                 STATS_EVERY, up, mb, bl, topmb, top, topb)
         _up.clear()
         _blocked.clear()
+        _bytes.clear()
 
 
 def is_direct(host: str) -> bool:
@@ -96,7 +101,7 @@ SLOT_WAIT = 60
 _slots: asyncio.Semaphore | None = None
 
 
-async def pipe(r, w, last):
+async def pipe(r, w, last, host=None):
     loop = asyncio.get_running_loop()
     try:
         while True:
@@ -109,6 +114,8 @@ async def pipe(r, w, last):
             if not data:
                 break
             last[0] = loop.time()
+            if host:
+                _bytes[host] = _bytes.get(host, 0) + len(data)
             w.write(data)
             await w.drain()
     except (ConnectionError, asyncio.CancelledError):
@@ -198,7 +205,8 @@ async def handle(cr, cw):
         return
     last = [asyncio.get_running_loop().time()]
     try:
-        await asyncio.gather(pipe(cr, uw, last), pipe(ur, cw, last))
+        tag = None if direct else host
+        await asyncio.gather(pipe(cr, uw, last, tag), pipe(ur, cw, last, tag))
     finally:
         if held:
             _slots.release()
