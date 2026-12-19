@@ -14985,6 +14985,22 @@ PRODUCTS = [
  "fit": 'A warm battery bay with room for a Group 8D case and an AC-side energy budget of 2 kWh/day.',
  "caveats": ['LiTime specifies charging at 32°F or above. This version lacks automatic low-temperature charge cutoff.']},
 
+{"slug": 'power-queen-12v-460ah-plus',
+ "brand": 'Power Queen',
+ "program": 'awin:powerqueen_awin',
+ "category": 'lithium-battery',
+ "name": 'Power Queen 12V 460Ah Plus LiFePO4 Battery',
+ "model": 'P12V460-250-PLUS-8-A250',
+ "url": 'https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living?variant=69213030285547',
+ "price": 989.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '1-Pack, 69213030285547'), ('Nominal energy', '5,888 Wh at 12.8 V and 460 Ah'), ('Continuous discharge', '250 A'), ('Charging', '14.4 V ± 0.2 V CC/CV, 92 A recommended'), ('Case and weight', '20.47 × 10.55 × 8.66 in, 83.3 lb')],
+ "warranty": 'Five years',
+ "returns": '30-day return and exchange policy',
+ "summary": 'A 460 Ah battery for a compartment that stays above freezing during charging.',
+ "fit": 'The lower posted-price 5.89 kWh option in this comparison when 250 A continuous discharge is sufficient.',
+ "caveats": ['Power Queen specifies a 32–122°F charge range and lists neither a heater nor a low-temperature charge cutoff for this model.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
