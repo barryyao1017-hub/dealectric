@@ -14204,6 +14204,23 @@ PRODUCTS = [
  "fit": 'For a compatible 300 A setup where stored energy takes priority over price.',
  "caveats": ['It has the same 300 A continuous discharge ceiling as the 314Ah Ultra.']},
 
+{"slug": 'vatrer-12v-600ah-bluetooth-300a',
+ "brand": 'Vatrer',
+ "program": 'awin:vatrer',
+ "asin": None,
+ "category": 'lithium-battery',
+ "name": 'Vatrer 12V 600Ah Bluetooth Lithium RV Battery, 300A BMS',
+ "model": '12V 600Ah Bluetooth',
+ "url": 'https://www.vatrerpower.com/products/vatrer-12v-600ah-bluetooth-lithium-rv-battery?variant=46091575328926',
+ "price": 1259.99,
+ "verified": '2026-12-15',
+ "specs": [('Continuous discharge', '300 A (Vatrer)'), ('Energy', '7,680 Wh (12.8 V × 600 Ah)'), ('Weight', '107.7 lb (Vatrer)'), ('US variant', '1 PACK, 46091575328926')],
+ "warranty": "10 years on 48 V 105 Ah golf-cart batteries per Vatrer's warranty table (updated July 2026), after registering and activating the warranty",
+ "returns": '7-day free returns; 30-day price guarantee (vatrerpower.com banner)',
+ "summary": 'A 600 Ah, 300 A continuous single pack.',
+ "fit": 'Long 3,000 W-class runs from one case.',
+ "caveats": ['Vatrer sells a separate 12V 600Ah Self-Heating UL 1973 model, so match the listing.', '300 A ceiling: 3,000 W holds only above 11.11 V at the inverter (90%).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
