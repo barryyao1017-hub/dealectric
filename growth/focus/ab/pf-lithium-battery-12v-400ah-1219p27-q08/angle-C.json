@@ -1,0 +1,179 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that one Vatrer 12V 460Ah Self-Heating battery can support Vatrer’s D-3kw inverter at 3,000 W continuous on the published ratings, with a calculated minimum of about 11.8 V at the inverter input at 85% efficiency.",
+ "standout": 3,
+ "standout_why": "Eco Solar Kits rules out its single 250 A Husky 2 INV at 3,000 W and recommends two 200 Ah batteries for that load. Off Grid Power Depot also uses two batteries in its 400 Ah bank. The cited Epoch, LiTime Canada and Renogy pages cover Victron, charging or RV-C compatibility without identifying the Vatrer pairing or its full-load voltage limit. The exact BigBattery product URL returned HTTP 403 on direct access. BigBattery’s manuals and RV kit page were accessible, and the indexed product text also omitted the pairing. Sources read 2026-12-19: https://ecosolarkits.com/blogs/guides/12v-300ah-400ah-lithium-battery, https://offgridpowerdepot.com/products/400ah-12v-lifepo4-off-grid-battery-kit-5-12kwh-deep-cycle-battery-bank/, https://www.epochbatteries.com/collections/12v-lithium-batteries, https://ca.litime.com/products/12v-400ah-lithium-battery, https://www.renogy.com/products/rego-12v-400ah-lifepo4-battery, https://bigbattery.com/Rv/.",
+ "decides": "For an RV shopper who needs a single battery to carry a sustained 3,000 W AC load, choose the 300 A Vatrer over the 250 A Husky 2 INV. At 12 V and 90% inverter efficiency, the load requires about 278 A. The Vatrer has little margin at 85% efficiency, so the installer needs to account for voltage drop, other DC loads and startup surge. Sources read 2026-12-19: https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774, https://www.vatrerpower.com/products/vatrer-3000-watt-pure-sine-wave-inverter-12v-dc-to-110v-120v-ac-power-inverter, https://bigbattery.com/wp-content/uploads/2025/06/HUSKY2-INV-Inverter-Version-SpecSheet.pdf#page=1.",
+ "candidates": [
+  "Vatrer 12V 460Ah Self-Heating",
+  "WattCycle 12V 392Ah Mini AI Self-Heating",
+  "Redodo 12V 410Ah Group 8D",
+  "Power Queen 12V 460Ah Plus",
+  "LiTime 12V 460Ah Group 8D",
+  "LiTime LiHeat 12V 460Ah Mini Dual-Mode",
+  "BigBattery 12V HUSKY 2 INV 400Ah",
+  "Epoch 12V 460Ah V2 Elite",
+  "Renogy REGO 12V 400Ah G1",
+  "EG4 LL 12V 400Ah"
+ ],
+ "findings": [
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Exact battery and full-load rating",
+   "value": "300 A continuous discharge, 5,888 Wh nominal, $1,049.99 USD for one battery",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery for All-Season Power",
+   "read": "2026-12-19",
+   "note": "US 1 Pack, variant 44781783023774, SKU D-460AH-300A-HJR-JZ, orderable at the displayed price. Vatrer’s FAQ explicitly supports a 3,000 W RV inverter and calls for cables, terminals and overcurrent protection sized for the DC current. Energy is 12.8 V × 460 Ah."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "D-3kw inverter pairing and voltage limit",
+   "value": "3,000 W AC continuous on a 12 V LiFePO4 system, with a calculated full-load floor of 11.8 V DC at 85% efficiency or 11.1 V DC at 90%",
+   "source": "https://www.vatrerpower.com/products/vatrer-3000-watt-pure-sine-wave-inverter-12v-dc-to-110v-120v-ac-power-inverter",
+   "source_title": "Vatrer 3000 Watt Pure Sine Wave Inverter 12V DC to 110V/120V AC",
+   "read": "2026-12-19",
+   "note": "The battery page links this exact inverter. Vatrer lists 85–95% conversion efficiency. The floor is 3,000 W divided by 300 A and the assumed efficiency, using voltage measured at the inverter input and assuming no other DC loads. At 12 V and 85%, the inverter alone draws about 294 A. The inverter’s own 9.5 V ± 0.5 V shutdown threshold is below the calculated voltage needed for full output on this battery."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Cold charging and RV converter compatibility",
+   "value": "14.2–14.6 V charging. A connected charge source powers the heater at or below 32°F. Cell charging starts after the battery warms above 41°F.",
+   "source": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery?variant=44781783023774",
+   "source_title": "Vatrer 12V 460Ah Self-Heating LiFePO4 Battery for All-Season Power",
+   "read": "2026-12-19",
+   "note": "Vatrer accepts a lithium-compatible RV converter and excludes flooded-lead-acid-only and AGM-only profiles. The heater requires charging input. The battery’s published charging operating range starts at −4°F."
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating",
+   "label": "Recommended shore charger and its own cold limit",
+   "value": "Vatrer D-14.6V-70A-VI-XIN, 70 A and 14.2–14.6 V DC output, 14–104°F charger operating temperature",
+   "source": "https://www.vatrerpower.com/products/12v-lifepo4-battery-charger",
+   "source_title": "Vatrer 14.6V 70A Fast AC-DC 12V LiFePO4 Battery Charger",
+   "read": "2026-12-19",
+   "note": "The battery page links this charger. Its 14°F ambient floor is 18°F warmer than the battery’s published −4°F charging operating floor. The charger needs to stay within its own range even when the battery can preheat in a colder compartment."
+  },
+  {
+   "product": "WattCycle 12V 392Ah Mini AI Self-Heating",
+   "label": "US single pack and charging profile",
+   "value": "$899.99 USD, 392 Ah at 12.8 V, 250 A continuous discharge, 14.4 V ± 0.2 V CC/CV",
+   "source": "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+   "source_title": "WattCycle 12V 392Ah 5kWh Mini Bluetooth LiFePO4 RV Battery with AI & WIFI Monitoring & Self-Heating",
+   "read": "2026-12-19",
+   "note": "Orderable US 1 Pack, variant 68226577826088, SKU WT12V392AH250MINIBTABSHAI. Charging profile and continuous current are from the linked maker manual, which recommends 78.4 A charging. Nominal energy is 5,017.6 Wh by calculation. Manual read 2026-12-19: https://cdn.shopify.com/s/files/1/0812/7420/8552/files/WT12V392AH250MINIBTABSHAI_V1.2-2026.8.31.pdf?v=1794994001."
+  },
+  {
+   "product": "WattCycle 12V 392Ah Mini AI Self-Heating",
+   "label": "WattLINK EcoFlow expansion cable exclusion",
+   "value": "The WattLINK XT150-style cable requires a WattCycle 48 V LiFePO4 battery. The 12.8 V 392 Ah Mini is excluded.",
+   "source": "https://www.wattcycle.com/products/5120w-expansion-pps-kit-for-ecoflow-delta-50a-cable",
+   "source_title": "WattLINK Extra Battery Cable Compatible with EcoFlow Delta 2/3 Series PPS",
+   "read": "2026-12-19",
+   "note": "WattCycle lists DELTA 2, DELTA 2 Max, DELTA 3, DELTA 3 Plus and WAVE 3 on the station side when fitted with a dedicated XT150 expansion port. The maker excludes RIVER, DELTA Pro and batteries of other voltages from this cable’s compatibility."
+  },
+  {
+   "product": "Redodo 12V 410Ah Group 8D",
+   "label": "40 A charger bundle and load exclusions",
+   "value": "$929.99 USD for one battery, 5,248 Wh nominal, up to 4 in series and 4 parallel strings",
+   "source": "https://www.redodopower.com/products/12v-400ah-lithium-battery",
+   "source_title": "Redodo 12V 410Ah Group 8D Lithium LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "US 1 Pack, variant 40198907723866, SKU R12V410-250-BASIC-16-A250. Redodo offers a separate 1 Pack + 40A Charger variant, 68696818647130. Redodo excludes starter and golf-cart service and high-power loads such as electric jacks, lifts, pool vacuums and mowers. Store price before cart discounts."
+  },
+  {
+   "product": "Power Queen 12V 460Ah Plus",
+   "label": "Charger profile and expansion limit",
+   "value": "14.4 V ± 0.2 V CC/CV, 92 A recommended charging current, 32–122°F charge range, up to 4S4P",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living",
+   "source_title": "Power Queen 12V 460Ah Plus LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "Orderable US 1-Pack, variant 69213030285547, SKU P12V460-250-PLUS-8-A250, $989.99 USD. Power Queen lists 250 A continuous discharge and 5,888 Wh nominal. The spec table gives no heater or automatic low-temperature charge cutoff for this variant."
+  },
+  {
+   "product": "LiTime 12V 460Ah Group 8D",
+   "label": "Charging window and optional shunt",
+   "value": "14.2–14.6 V charging, 92 A recommended, 32–122°F charge range, optional LiTime 500 A Bluetooth shunt bundle",
+   "source": "https://www.litime.com/products/12v-460ah-lithium-battery?variant=52097479803100",
+   "source_title": "LiTime 12V 460Ah LiFePO4 Lithium Group 8D Battery",
+   "read": "2026-12-19",
+   "note": "US basic battery 1 Pack, variant 44069497929948, was $1,079.99 USD. The 1 Pack + SHUNT variant 52097479803100 was $1,179.98 USD. LiTime explicitly excludes starting duty and says this pack lacks an automatic low-temperature charge cutoff."
+  },
+  {
+   "product": "LiTime LiHeat 12V 460Ah Mini Dual-Mode",
+   "label": "App-controlled preheat and current US kit",
+   "value": "Battery-powered preheat via the LiTime app at more than 20% state of charge. Regular mode heats from an external charger.",
+   "source": "https://www.litime.com/products/12v-460ah-smart-self-heating-lithium-battery?variant=67852331221212",
+   "source_title": "LiTime LiHeat 12V 460Ah Mini Dual-Mode Self Heating Lithium Battery",
+   "read": "2026-12-19",
+   "note": "LiTime lists a 32°F charge cutoff and 41°F automatic recovery. The $1,149.99 USD battery-only 1 Pack, variant 67715574333660, was sold out. The 1 Pack + 80A Charger, variant 67852331221212, was orderable at $1,425.48 USD before automatic discounts."
+  },
+  {
+   "product": "BigBattery 12V HUSKY 2 INV 400Ah",
+   "label": "Closed-loop inverter protocol by voltage",
+   "value": "Victron CAN protocol 05 for the 12 V and 24 V HUSKY 2 INV. The wider CAN and RS485 inverter list applies to the 48 V version.",
+   "source": "https://bigbattery.com/wp-content/uploads/2026/05/HUSKY-2-USER-MANUAL-1.8-Inverter-Version.pdf#page=21",
+   "source_title": "BigBattery HUSKY 2 INV User Manual v1.8",
+   "read": "2026-12-19",
+   "note": "Section 7.2 and BigBattery’s spec sheet both limit the 12 V model’s inverter communications to Victron. The maker also sells a 12 V AIMS 2,000 W kit. The kit establishes that power pairing, while the manual gives no AIMS communications protocol. Maker pages read 2026-12-19: https://bigbattery.com/Rv/, https://bigbattery.com/wp-content/uploads/2025/06/HUSKY2-INV-Inverter-Version-SpecSheet.pdf#page=1."
+  },
+  {
+   "product": "BigBattery 12V HUSKY 2 INV 400Ah",
+   "label": "Charger voltage and continuous current",
+   "value": "13.9–14.0 V charge target, 14.4 V maximum, 250 A continuous discharge",
+   "source": "https://bigbattery.com/wp-content/uploads/2025/06/HUSKY2-INV-Inverter-Version-SpecSheet.pdf#page=1",
+   "source_title": "BigBattery HUSKY 2 INV Inverter Version Spec Sheet",
+   "read": "2026-12-19",
+   "note": "A fixed 14.6 V lithium profile exceeds the maker’s 12 V model ceiling. Eco Solar Kits already states this charging exclusion."
+  },
+  {
+   "product": "Epoch 12V 460Ah V2 Elite",
+   "label": "Victron GX model, cable and configuration",
+   "value": "Included Epoch harness to BMS-CAN on Cerbo GX or Ekrano GX, or to VE.Can 1 or 2 on Cerbo GX Mk2 at 500 kbit/s",
+   "source": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_C12460A_User_Manual_Letter_V02.pdf?v=1791014442",
+   "source_title": "Epoch C12460A User Manual Rev V02",
+   "read": "2026-12-19",
+   "note": "Section 8 calls for DVCC enabled and Epoch selected as both controlling BMS and battery monitor. With no GX device, the manual specifies locally programmed lithium-compatible chargers. The C12460A was in stock at $2,399 USD on the maker’s US page, read 2026-12-19: https://www.epochbatteries.com/products/12v-460ah-v2-elite-lifepo4-battery."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah G1",
+   "label": "Generation-specific RV-C connector pinout",
+   "value": "7-pin LP16, CAN_H pin 5, CAN_L pin 7, CAN_GND pin 2 on the G1 battery",
+   "source": "https://www.renogy.com/blogs/learn-center/can-communication",
+   "source_title": "Renogy CAN Communication Connections Overview",
+   "read": "2026-12-19",
+   "note": "Renogy explicitly flags RBT12400LFPL-SHBT G1 as an exception to its standard LP16 pinout. Matching the plug shape alone does not establish a matching pinout."
+  },
+  {
+   "product": "Renogy REGO 12V 400Ah G1",
+   "label": "Power connector, monitor and bank exclusions",
+   "value": "Gray Anderson 350 power connector, Renogy ONE M1 or Core, up to 8 identical batteries in parallel",
+   "source": "https://www.renogy.com/products/rego-12v-400ah-lifepo4-battery",
+   "source_title": "Renogy REGO 12V 400Ah LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "Renogy says the mating Anderson cable is separate and excludes series wiring and mixing with a lead-acid bank. Both the one- and two-battery options showed unavailable in the US store’s product data."
+  },
+  {
+   "product": "EG4 LL 12V 400Ah",
+   "label": "Closed-loop host and communications cable",
+   "value": "RS485 or CAN through the host at DIP ID 1, up to 16 modules in parallel with unique IDs",
+   "source": "https://eg4electronics.com/wp-content/uploads/2024/04/EG4%C2%AE-LL12V-24V-User-Manual.pdf#page=16",
+   "source_title": "EG4 LL 12V/24V User Manual",
+   "read": "2026-12-19",
+   "note": "Section 7.1.2 lists a battery communications cable or standard CAT 5, 5e or 6 for non-EG4 closed-loop connections and directs Victron buyers to the distributor for the Victron cable."
+  }
+ ],
+ "unsourced": [
+  "An independent, instrumented test of the exact Vatrer D-460AH-300A-HJR-JZ and D-3kw pairing sustaining 3,000 W AC as voltage falls. Vatrer gives ratings and the pairing, and Mike Builds’ teardown was located, but direct video access was blocked and the accessible description gives no result for that pair.",
+  "The minimum charger current needed to start the heater on the exact Vatrer 460Ah Self-Heating SKU. The US listing specifies the heater sequence and a compatible 70 A charger. Its model-specific PDF was image-only in the available viewer.",
+  "A new US retail listing for the LiTime 12V 400Ah Basic. The US search surfaced a Like New model, while the saved new-product pages were for Canada and Australia.",
+  "Today’s direct US price and stock for the BigBattery HUSKY 2 INV battery-only SKU, and a revision-specific AIMS closed-loop cable or protocol. The product URL returned HTTP 403, the maker’s RV page establishes the AIMS kit pairing, and the spec sheet and v1.8 manual list Victron as the 12 V communications option.",
+  "Shopify storecheck returned HTTP 429 for the partner products. Prices reported here came from opened US storefronts, with public product data used to verify variant IDs and availability where available. Through-link discounts were not cart-tested in this job."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
