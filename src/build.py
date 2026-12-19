@@ -1302,6 +1302,12 @@ _badtrack = sorted({f'{g["slug"]}: {r["track"]}' for g in GAP_PAGES + COMPARISON
                     if r.get("track") and r["track"] not in TRACK_BY_SLUG and r["track"] not in BY_SLUG})
 if _badtrack:
     raise SystemExit("rows whose \"track\" names no record in src/products.py: " + ", ".join(_badtrack))
+# 12-20: the page step rewrote Amazon-record rows as {'slug': <rival record>}, and the build died on a bare KeyError
+_slugtrack = sorted({f'{g["slug"]}: {r["slug"]}' for g in GAP_PAGES + COMPARISONS for r in g.get("rows") or []
+                     if r.get("slug") and r["slug"] not in BY_SLUG and r["slug"] in TRACK_BY_SLUG})
+if _slugtrack:
+    raise SystemExit("rows that key a rival (track_only) record as {'slug': ...}; write {'track': <slug>, 'brand': ..., 'model': ...} "
+                     "instead (README mistake pattern 80): " + ", ".join(_slugtrack))
 # Barry 12-07: a rival record points at a page where it can be bought (buy_ok) or says there is none (no_store);
 # a url with no buy box costs a read every day and its table rows never refresh. Fix with tools/rivalcheck.py.
 # Barry 12-07, how pages show a rival: (a) the exact item on Amazon US (the record's "asin", checked to be the same item)
@@ -3392,9 +3398,23 @@ def bf_phases(brand):
     return sorted((ph for ph in bf_brand(brand).get("phases", []) if bf_state(ph) != "ended"), key=lambda ph: ph.get("start") or "")
 
 
+def bf_after_phases(brand):
+    """After Cyber Monday: the brand's sales running now (or within a week) as the daily store check files them in
+    src/seasonal.json, so the Black Friday pages stop showing November's sale table (blind audit 12-18: 'Nothing
+    announced ... when we checked (2026-11-29)' beside a Christmas sale that ran to Dec 30)."""
+    return SEAS.live_phases(brand, SEASON) if bf_over() else []
+
+
 def bf_sale_html(brand, short=False):
     """What the brand's own US store runs for Black Friday 2026, with its source link; when nothing is announced, says so
-    with the date we looked and last year's dates where we have them."""
+    with the date we looked and last year's dates where we have them. After Cyber Monday, the brand's current sale from
+    src/seasonal.json, or that none is on file."""
+    if bf_over():
+        live = bf_after_phases(brand)
+        if live:
+            return "; ".join(html.escape(season_phase_text(ph)) if short else season_phase_html(brand, ph) for ph in live[:1 if short else 2])
+        if not [ph for ph in bf_phases(brand) if bf_state(ph) == "on" and ph.get("end")]:
+            return f"No sale on file for {html.escape(brand)}'s US store (store sale banners last read {html.escape(SEASON.get('checked') or '')})."
     d, phs = bf_brand(brand), bf_phases(brand)
     if phs:
         if short:   # one phase: the one running now, else the next
@@ -3506,6 +3526,13 @@ def bf_lead_pick(rows):
 def bf_sale_summary(brands, limit=4, day=None):
     """'ALLPOWERS: Black Friday Sale, Nov 13–Dec 1; Soundcore: ...' for the brands whose 2026 sale covers `day`
     (Black Friday by default), plain text."""
+    if bf_over():   # after Cyber Monday: the sales running today (src/seasonal.json), not November's phases
+        on = []
+        for b in brands:
+            phs = bf_after_phases(b)
+            if phs:
+                on.append(f"{b} {SEAS.span(phs[0])}" + (f" ({SEAS.clean_name(phs[0].get('headline', ''), phs[0].get('code', ''))})" if phs[0].get("headline") else ""))
+        return on[:limit], len(on)
     on_bf, other = [], []
     for b in brands:
         phs = bf_phases(b)
