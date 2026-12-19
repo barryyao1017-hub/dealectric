@@ -14627,6 +14627,22 @@ PRODUCTS = [
  "fit": 'A wide driveway or yard where both the overview and the tracking view need 4K detail.',
  "caveats": ['A microSD card is sold separately.']},
 
+{"slug": 'tp-link-tapo-c615f-kit',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'security-camera',
+ "name": 'Tapo C615F Kit 2K Solar Pan/Tilt Floodlight Security Camera',
+ "model": 'C615F Kit (1 camera and 1 A201 panel)',
+ "url": 'https://us.store.tapo.com/products/360-2k-floodlight-pan-tilt-security-camera-kit-with-solar-panel-tapo-c615f-kit',
+ "price": 119.99,
+ "verified": '2026-12-19',
+ "specs": [('Power', 'Rechargeable battery with included A201 solar panel'), ('Video', '2K (2304 × 1296), pan/tilt'), ('Floodlight', '800 lumens, TP-Link rating'), ('Local storage', 'Up to 512 GB microSD or compatible Tapo hub'), ('Recording', '24/7 Capture saves interval snapshots and event video')],
+ "warranty": '1-year TP-Link US limited warranty',
+ "returns": '30 days from delivery for eligible direct orders shipped to the contiguous US. Buyer pays return shipping.',
+ "summary": 'A solar pan/tilt camera with an 800-lumen motion-activated floodlight.',
+ "fit": 'A gate or driveway where lighting on motion matters more than 4K resolution.',
+ "caveats": ['microSD sold separately.', 'Tapo Care saves event clips only.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
