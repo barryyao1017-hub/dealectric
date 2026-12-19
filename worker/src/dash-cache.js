@@ -56,10 +56,20 @@ hc AS (
 )
 INSERT INTO dash_hc SELECT * FROM hc`;
 
-const REFRESH_HV = `WITH hv AS (
+// A view that names our home page as its referrer from a browser that never opened the home page that day is a scraper
+// with a forged referrer, not a shopper walking the site (learning loop review 2026-12-19: 131 such views 12-08..12-17,
+// one page each, from rotating networks in ~30 countries; 1 of those browsers had opened the home page). Left out here
+// so the dashboard, the learning loop and the page flow's ledger all stop counting them as "internal" visitors.
+const REFRESH_HV = `WITH home AS (
+  SELECT DISTINCT date(datetime(ts, '-8 hours')) || '|' || IFNULL(user_agent, '') || '|' || IFNULL(country, '') || '|' || IFNULL(asn, 0) AS visitor
+  FROM pageviews INDEXED BY pageviews_ts WHERE ts >= strftime('%Y-%m-%dT%H:%M:%S', date(datetime('now', '-8 hours'), '-1 day'), '+8 hours') AND bot_like = 0 AND IFNULL(page, '') = ''
+),
+hv AS (
   SELECT p.*, date(datetime(p.ts, '-8 hours')) AS day,
     date(datetime(p.ts, '-8 hours')) || '|' || IFNULL(p.user_agent, '') || '|' || IFNULL(p.country, '') || '|' || IFNULL(p.asn, 0) AS visitor
   FROM pageviews p INDEXED BY pageviews_ts WHERE p.ts >= strftime('%Y-%m-%dT%H:%M:%S', date(datetime('now', '-8 hours'), '-1 day'), '+8 hours') AND p.bot_like = 0
+    AND NOT (p.platform = 'internal' AND p.referrer = 'https://dealectric.com/' AND IFNULL(p.page, '') <> ''
+             AND date(datetime(p.ts, '-8 hours')) || '|' || IFNULL(p.user_agent, '') || '|' || IFNULL(p.country, '') || '|' || IFNULL(p.asn, 0) NOT IN (SELECT visitor FROM home))
 )
 INSERT INTO dash_hv SELECT * FROM hv`;
 
