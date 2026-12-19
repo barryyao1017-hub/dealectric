@@ -59,8 +59,8 @@ review's week, so lessons were stamped where they hold and none was promoted.
   every" (one Perplexity order, one untagged). L-7 carries a caveat: its ledger counted the scraper. New L-14: a
   platform that rises with no clicks and no orders is a bot until shown otherwise. L-4, L-5, L-8 to L-12: no new
   evidence, dates kept.
-- **To-Dos:** DLC-467 (GardePro records), DLC-468 (D1 limit alerts), DLC-469 (who took our places in ChatGPT's
-  results); evidence added to DLC-461; the board's counter said 464 while DLC-466 existed, now 470.
+- **To-Dos:** DLC-467 (GardePro records), DLC-468 (D1 limit alerts), DLC-472 (who took our places in ChatGPT's
+  results); evidence added to DLC-461; the board's counter said 464 while DLC-466 existed, now past 472.
 
 No pages were built or edited: nothing in the data pointed at a page to fix, and the largest finding (item 2) needs
 its cause before any copy changes.
