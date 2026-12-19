@@ -2,11 +2,12 @@
 """Amazon Associates numbers for the daily update, read from Associates Central's own JSON (stopgap, 2026-11-26).
 
 Amazon has no reporting API for Associates website accounts (PA-API / the Creators API are product data only). This
-opens the earnings report in a background tab of the agent's Chrome (localhost:9222, signed in to
-affiliate-program.amazon.com as barrryyao@gmail.com), captures the auth headers the page sends with its own
-`/reporting/summary` request (Authorization, X-CSRF-Token, customerId, ...; without them the endpoint answers 401) and
-repeats that request for the last 30 days. The answer holds one record per day with clicks, ordered items, ordered
-revenue, shipped items and earnings.
+opens the reporting page in a background tab of the agent's Chrome (localhost:9222, signed in to
+affiliate-program.amazon.com as barrryyao@gmail.com) and asks for its "By day" table widget
+(`POST /reporting/w/overview-days`, last 30 days, 100 rows) from inside the page, so the session's cookies carry it.
+The answer is HTML: one row per day with clicks, ordered items, ordered revenue, shipped items and earnings. (Amazon
+redesigned reporting in mid-December 2026; until 12-17 this read the old page's `/reporting/summary` JSON. The widgets
+load lazily and never fire in a hidden tab, hence the direct request.) Amazon notes that low-volume days may be hidden.
 
 It is undocumented and will break when Amazon changes the page or the session signs out. When it fails for more than
 a day or two, the fallback is the S3 data feed Associates support can turn on (see the Dealectric To-Dos).
@@ -22,25 +23,23 @@ own page on 11-26, so which products sold is not read here.
 from __future__ import annotations
 
 import json
+import re
 import sys
 import time
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 STORE = "dealectric-20"
 HOST = "https://affiliate-program.amazon.com"
-PAGE = f"{HOST}/p/reporting/earnings"
-KEEP = ("Accept", "Authorization", "X-CSRF-Token", "X-Requested-With", "customerId", "language", "locale",
-        "marketplaceId", "programId", "roles", "storeId")
+PAGE = f"{HOST}/reporting?view=overview-days"
+MARKETPLACE = "ATVPDKIKX0DER"
 FIELDS = ("clicks", "ordered_items", "ordered_revenue", "shipped_items", "shipped_revenue", "returned_items",
           "total_earnings")
-
-
-def summary_url(start: str, end: str) -> str:
-    return (f"{HOST}/reporting/summary?query[start_date]={start}&query[end_date]={end}&query[type]=commission"
-            f"&query[storeId]={STORE}&query[locale]=US&store_id={STORE}")
+COLUMNS = {"clicks": "Clicks", "ordered_items": "Ordered items", "ordered_revenue": "Ordered revenue",
+           "shipped_items": "Items shipped", "shipped_revenue": "Items shipped revenue",
+           "returned_items": "Items returned", "total_earnings": "Total earnings"}
 
 
 def num(v) -> float:
@@ -50,22 +49,47 @@ def num(v) -> float:
         return 0.0
 
 
-def capture_headers(tab, wait_s: float = 40.0) -> dict | None:
-    """Load the earnings page and return the headers of its own /reporting/summary request."""
-    tab.call("Network.enable")
-    tab.call("Page.navigate", url=PAGE)
-    end = time.monotonic() + wait_s
-    while time.monotonic() < end:
-        tab.ws.settimeout(max(0.1, end - time.monotonic()))
+def widget_body(days: int) -> str:
+    rng = {7: "last_7_days", 30: "last_30_days"}.get(days, "last_30_days")
+    return (f"storeId={STORE}&marketplaceId={MARKETPLACE}&locale=en-US&hasCustomerId=true&layout=table&frame=desktop"
+            f"&view=overview-days&dateRangeType={rng}&pageSize=100")
+
+
+def cell_text(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+
+
+def parse_table(body: str) -> tuple[dict, dict, str, str]:
+    """(per_day, total, last day of the range or '', 'Updated ...' text) from the by-day widget's HTML."""
+    per_day, total, heads = {}, {}, []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", body, re.S):
+        cells = [cell_text(c) for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", tr, re.S)]
+        if not cells:
+            continue
+        if cells[0] == "Date":
+            heads = cells
+            continue
+        if not heads or len(cells) != len(heads):
+            continue
+        row = dict(zip(heads, cells))
+        vals = {f: num(row.get(h)) for f, h in COLUMNS.items()}
+        if cells[0] == "Total":
+            total = vals
+            continue
         try:
-            m = json.loads(tab.ws.recv())
-        except Exception:  # noqa: BLE001  (timeout)
-            break
-        if m.get("method") == "Network.requestWillBeSent":
-            r = m["params"]["request"]
-            if "/reporting/summary" in r["url"] and r.get("headers", {}).get("Authorization"):
-                return {k: v for k, v in r["headers"].items() if k in KEEP}
-    return None
+            day = datetime.strptime(cells[0], "%b %d, %Y").date().isoformat()
+        except ValueError:
+            continue
+        per_day[day] = vals
+    end = ""
+    m = re.search(r"cr-widget-subtitle[^>]*>([^<]*)", body)
+    if m:   # "Nov 18 – Dec 17, 2026"
+        try:
+            end = datetime.strptime(m.group(1).split("–")[-1].strip(), "%b %d, %Y").date().isoformat()
+        except ValueError:
+            pass
+    u = re.search(r"cr-metrics-updated-text[^>]*>([^<]*)", body)
+    return per_day, total, end, (u.group(1).strip() if u else "")
 
 
 def read(days: int = 30) -> tuple[dict | None, str | None]:
@@ -73,33 +97,34 @@ def read(days: int = 30) -> tuple[dict | None, str | None]:
     import codesweep
     if not codesweep.browser_ok():
         return None, "no Agent Chrome on localhost:9222"
-    today = date.today()
-    start, end = (today - timedelta(days=days)).isoformat(), (today - timedelta(days=1)).isoformat()
-    tab = codesweep.Tab("about:blank")
+    tab = codesweep.Tab(PAGE)
     try:
-        hdr = capture_headers(tab)
-        if not hdr:
+        href = ""
+        for _ in range(20):
+            time.sleep(1)
             href = tab.eval("location.href") or ""
-            if "/ap/signin" in href or "signin" in href:
-                return None, "Associates Central signed out in the Agent Chrome (log in through agent-vault)"
-            return None, f"earnings page sent no summary request (page {href[:80]})"
-        js = ("(async()=>{const r=await fetch(%s,{headers:%s,credentials:'include'});"
-              "return [r.status, await r.text()]})()") % (json.dumps(summary_url(start, end)), json.dumps(hdr))
+            if tab.eval("document.readyState") == "complete":
+                break
+        if "/ap/signin" in href or "signin" in href:
+            return None, "Associates Central signed out in the Agent Chrome (log in through agent-vault)"
+        js = ("(async()=>{const r=await fetch('/reporting/w/overview-days',{method:'POST',credentials:'include',"
+              "headers:{'Content-Type':'application/x-www-form-urlencoded'},body:%s});"
+              "return [r.status, await r.text()]})()") % json.dumps(widget_body(days))
         status, body = tab.eval(js)
     finally:
         tab.close()
     if status != 200:
-        return None, f"summary endpoint answered {status}"
-    try:
-        d = json.loads(body)
-    except ValueError:
-        return None, "summary endpoint answered non-JSON"
-    per_day = {r["day"]: {f: num(r.get(f)) for f in FIELDS} for r in d.get("records", []) if r.get("day")}
-    tot = (d.get("total") or {}).get("table") or {}
-    total = {f: num(tot.get(f)) for f in FIELDS} if tot else {f: sum(v[f] for v in per_day.values()) for f in FIELDS}
+        return None, f"by-day widget answered {status} (page {href[:80]})"
+    per_day, total, end, updated = parse_table(body)
+    if not per_day and not total:
+        return None, f"by-day widget had no table (page {href[:80]})"
+    # Amazon hides low-volume days, so a day missing from the table is stored as zeros only when it has no row at all
+    end = end or max(per_day)
+    start = (date.fromisoformat(end) - timedelta(days=days - 1)).isoformat()
     zero = {f: 0.0 for f in FIELDS}
+    total = total or {f: sum(v[f] for v in per_day.values()) for f in FIELDS}
     return {"start": start, "end": end, "days": per_day, "total": total, "yesterday": per_day.get(end, zero),
-            "updated": d.get("last_updated", "")}, None
+            "updated": updated.removeprefix("Updated ").strip()}, None
 
 
 def store(r: dict) -> str | None:
