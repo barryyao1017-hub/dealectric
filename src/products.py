@@ -14675,6 +14675,22 @@ PRODUCTS = [
  "fit": 'Shoppers who also want a touchscreen for a compatible computer.',
  "caveats": ['The 3–4 h rating lacks HDMI and brightness test conditions.', 'UPERFECT excludes touch control on PS5, Xbox, Switch, and Steam Deck.']},
 
+{"slug": 'arenti-pet-3t',
+ "brand": 'Arenti',
+ "program": 'awin:arenti',
+ "category": 'pet-camera',
+ "name": 'Arenti Pet 3T Camera Treat Dispenser',
+ "model": 'Pet 3T',
+ "url": 'https://arenti.com/products/pet-3t-camera-treat-dispenser',
+ "price": 79.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', 'One Pet 3T camera with a built-in treat dispenser'), ('Scheduling', 'Automatic feeding plan in the Arenti app'), ('Serving', 'The manual estimates 1–10 pieces per manual release, depending on food size'), ('Treat fit', 'Pieces smaller than 15 × 15 × 10 mm per the US listing'), ('Hopper', '0.5 L'), ('Camera', '2K, 3 MP with up to 355° pan'), ('Wi-Fi', '2.4 GHz and 5 GHz')],
+ "warranty": 'Two years of limited coverage per Arenti’s US listing and warranty policy.',
+ "returns": '30 days for direct US orders. Keep the original packaging and accessories. Return shipping is the customer’s responsibility, and Arenti deducts the cost of any return label it issues from the refund.',
+ "summary": 'A rotating pet camera with an app feeding plan and a built-in dispenser.',
+ "fit": 'For a fixed spot with 5 GHz Wi-Fi and a view that pans around the room.',
+ "caveats": ['Arenti advises against sticky or powdery food because it can jam.', 'The manual’s piece-count estimate is for a manual release and depends on food size.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
