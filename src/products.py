@@ -14498,6 +14498,38 @@ PRODUCTS = [
  "fit": 'Running a 12 V, 2,000 W inverter at full power from one battery in a cold-weather RV or cabin.',
  "caveats": ['It costs more than the WattCycle Ultra, which has the same 300 A rating and stores 179.2 Wh more.', 'The heater runs only from a connected charger.']},
 
+{"slug": 'power-queen-12v-320ah-bluetooth',
+ "brand": 'Power Queen',
+ "program": 'impact:powerqueen',
+ "category": 'lithium-battery',
+ "name": 'Power Queen 12V 320Ah Bluetooth LiFePO4 Battery, 200A BMS',
+ "model": '12V 320Ah Smart',
+ "url": 'https://ipowerqueen.com/products/power-queen-12v-320ah-bluetooth-deep-cycle-lithium-lifepo4-battery?variant=44855523180589',
+ "price": 615.81,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '1-Pack, 44855523180589 ($615.81). 4-Pack variant 44855523278893 is $2,413.98 (read 2026-12-19)'), ('Rated capacity', '320 Ah at 12.8 V, 4,096 Wh'), ('Continuous discharge', '200 A (0.63C)'), ('Series / parallel', "Max 4P4S (48 V, 16 units), up to 65.5 kWh. The FAQ asks you to balance voltages before connecting. Its same-brand, same-Ah, 1-month purchase rule appears only in the FAQ for Power Queen's 48 V batteries"), ('Size / weight', '14.49 × 7.44 × 10.04 in, 57.17 lb'), ('Cold charging', 'No heater. Charging stops at 32°F and recovers at 41°F')],
+ "warranty": '5 years (Power Queen product page)',
+ "returns": '30-day return and exchange (Power Queen product page)',
+ "summary": 'The 4-Pack is the second-lowest cost per kWh for a 48 V string ($147.34/kWh on 2026-12-19). Bluetooth on every battery lets you watch the string for drift.',
+ "fit": 'Four in series for a 48 V inverter up to about 200 A when you want app monitoring on each battery.',
+ "caveats": ['No heater: no charging below 32°F.']},
+
+{"slug": 'redodo-12v-320ah-mini-bluetooth',
+ "brand": 'Redodo',
+ "program": 'awin:redodo',
+ "category": 'lithium-battery',
+ "name": 'Redodo 12V 320Ah Mini Bluetooth LiFePO4 Battery, 200A BMS',
+ "model": '12V 320Ah Mini Bluetooth',
+ "url": 'https://www.redodopower.com/products/redodo-12v-320ah-mini-bluetooth-lithium-battery?variant=42530598125658',
+ "price": 639.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '1 Pack, 42530598125658 ($639.99). 4 Pack variant 42530598191194 is $2,457.56 (read 2026-12-19)'), ('Rated capacity', '320 Ah at 12.8 V, 4,096 Wh'), ('Continuous discharge', '200 A'), ('Series / parallel', 'Max 4P4S. The FAQ allows up to 4 in series or 4 in parallel'), ('Size / weight', '14.49 × 7.44 × 10.04 in, 57.17 lb'), ('Cold charging', 'No heater. Charging stops below 32°F and resumes above 41°F')],
+ "warranty": '5 years for batteries, 2 years for chargers (Redodo product page)',
+ "returns": "30-Day Money-Back Guarantee (badge on Redodo's product page)",
+ "summary": 'A 4,096 Wh Bluetooth battery rated for up to four in series. The 4 Pack works out to $614 per battery.',
+ "fit": 'A 48 V string of four with app monitoring and a 200 A inverter draw.',
+ "caveats": ['DLECT10 has not been cart-tested on this product.', 'No heater: no charging below 32°F.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
