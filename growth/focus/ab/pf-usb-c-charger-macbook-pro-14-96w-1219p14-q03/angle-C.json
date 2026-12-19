@@ -1,0 +1,202 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the US UGREEN Nexode 200W four-port wall charger allocates up to 100 W each to USB-C1 and USB-C2 when only those two ports are in use.",
+ "standout": 2,
+ "standout_why": "The cited Apple battery guide and fast-charge article explain the MacBook’s charging paths, and Apple’s power-adapter article explains USB PD compatibility. Macworld covers the UGREEN Nexode 100W four-port wall charger, the Anker 140W four-port charger, and a different UGREEN 200W eight-port desktop charger. Those pages omit the 100 W + 100 W pairing on the four-port UGREEN wall model. Compared on 2026-12-15 at https://support.apple.com/guide/macbook-pro/charge-the-battery-apdbc13fd966/2026/mac/26, https://support.apple.com/en-ke/102378, https://support.apple.com/en-us/109509, and https://www.macworld.com/article/819438/best-macbook-usb-c-charger.html.",
+ "decides": "For one 14-inch MacBook Pro, pick the US INIU Cougar A11-E1 and use either USB-C port alone with the included cable. If a second device needs to charge without dropping the Mac below the 96 W supply threshold, the UGREEN 200W wall charger keeps a rated 100 W available on each of its first two USB-C ports. If you already own the Anker A2697, connect the Mac to USB-C1 or USB-C2 and the second device to USB-C3. Using both high-power ports gives each device 70 W. These are adapter ratings. The exact laptop model matters if this is a different 14-inch laptop.",
+ "candidates": [
+  "INIU Cougar A11-E1 100W",
+  "UGREEN Nexode 200W 4-Port Wall Charger (SKU 35538)",
+  "UGREEN Nexode 100W 4-Port GaN Charger (CD226, US SKU 40737)",
+  "Baseus PicoGo Pro AH22 100W (E01259, US)",
+  "Anker Nano 100W (A2679)",
+  "Apple 96W Power Adapter (MW2L3AM/A)",
+  "Anker Charger 140W 4-Port (A2697)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "14-inch MacBook Pro fast-charge breakpoint",
+   "value": "96 W or higher over USB PD",
+   "source": "https://www.apple.com/macbook-pro/liquid-retina-xdr-display/specs/",
+   "source_title": "MacBook Pro with Liquid Retina XDR Display — Technical Specifications",
+   "read": "2026-12-15",
+   "note": "Apple specifies this for the listed 14-inch M6, M5 Pro, and M5 Max configurations. The US UGREEN Nexode 65W three-port charger falls below the requested line at 65 W from either USB-C port, per https://us.ugreen.com/products/65w-3-ports-gan-fast-charger?variant=39889863639102, read 2026-12-15."
+  },
+  {
+   "product": "general",
+   "label": "Apple-supported adapter and cable paths",
+   "value": "96 W or 140 W Apple USB-C adapter with USB-C to MagSafe 3 or a suitable USB-C charge cable",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-15",
+   "note": "Apple lists both paths for 14-inch MacBook Pro models introduced in 2021 or later and describes charging to about 50% in around 30 minutes. Its M6 timing test used a drained preproduction unit, the 96 W A2166 adapter, and the A2363 MagSafe 3 cable. Apple separately lists qualifying third-party displays supplying 94 W, so 96 W is the wall-adapter shopping line."
+  },
+  {
+   "product": "general",
+   "label": "Mac charging ports and MagSafe generation",
+   "value": "1 active charging input at a time",
+   "source": "https://support.apple.com/en-us/102397",
+   "source_title": "Charge your Mac laptop computer",
+   "read": "2026-12-15",
+   "note": "The Mac selects the highest-power attached source. Any of its USB-C ports can be used for charging. Apple excludes original MagSafe and MagSafe 2 adapters and cables from MagSafe 3 compatibility."
+  },
+  {
+   "product": "general",
+   "label": "Direct USB-C cable requirement at 20 V",
+   "value": "5 A e-marked cable for 100 W at 20 V",
+   "source": "https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf?pubDate=20260119#page=37",
+   "source_title": "USB Type-C Cable and Connector Specification, Table 3-1",
+   "read": "2026-12-15",
+   "note": "At 20 V, a 3 A cable caps the connection at 60 W. Apple offers a 240 W USB-C cable for the direct USB-C path. The visually similar 60 W Apple cable falls below the line. Apple cable listings read 2026-12-15 at https://www.apple.com/shop/product/myqt3am/a/240w-usb-c-charge-cable-2-m and https://www.apple.com/shop/product/mw493am/a/60w-usb-c-charge-cable-1-m."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Single-port output and included cable",
+   "value": "100 W at 20 V / 5 A from USB-C1 or USB-C2 alone",
+   "source": "https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c",
+   "source_title": "INIU Cougar A11 100W GaN Charger",
+   "read": "2026-12-15",
+   "note": "INIU includes a 100 W e-marked USB-C to USB-C cable, names 14-inch M1 through M5 MacBook Pros in its compatibility list, and reports testing its single-port setup with a 14-inch MacBook Pro. Apple’s USB PD specification supports the corresponding M6 pairing. The US plug folds."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Port limits with a second device",
+   "value": "USB-C1 + USB-C2: 70 W + 30 W. Either USB-C + USB-A: 70 W + 22.5 W.",
+   "source": "https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c",
+   "source_title": "INIU Cougar A11 100W GaN Charger",
+   "read": "2026-12-15",
+   "note": "With all three ports active, the specified allocation is 45 W + 30 W + 22.5 W. The charger’s maximum total is 100 W."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Exact US store variant",
+   "value": "$29.69 USD",
+   "source": "https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c?variant=44722936086706",
+   "source_title": "INIU Cougar A11 100W GaN Charger",
+   "read": "2026-12-15",
+   "note": "INIU’s Shopify product data marked variant 44722936086706, US / Black / 1 Pack, available at this price. It is a partner-store candidate under awin:iniu."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Sustained output in a bench test",
+   "value": "100 W for about 35 minutes, then 90 W",
+   "source": "https://www.smartzone.de/iniu-100w-pd-ladegeraet-mit-drei-ports-im-test/",
+   "source_title": "INIU 100W PD Ladegerät mit drei Ports im Test",
+   "read": "2026-12-15",
+   "note": "Jan at Smartzone reported this average time to throttling under constant electronic load on the A11-E1. The test used a European sample."
+  },
+  {
+   "product": "UGREEN Nexode 200W 4-Port Wall Charger (SKU 35538)",
+   "label": "USB-C1 and USB-C2 active together",
+   "value": "100 W + 100 W",
+   "source": "https://us.ugreen.com/products/ugreen-200w-dual-laptop-type-c-charge",
+   "source_title": "UGREEN 200W 4-Port Laptop Charger",
+   "read": "2026-12-15",
+   "note": "Two 100 W allocations use the full 200 W charger budget. Use a 5 A e-marked USB-C cable for each laptop. The port diagram identifying USB-C1 and USB-C2 was also read on 2026-12-15 at https://manuals.plus/asin/B0DG91Q6YD. UGREEN’s US Shopify listing showed SKU 35538 in stock at $67.99 USD."
+  },
+  {
+   "product": "UGREEN Nexode 200W 4-Port Wall Charger (SKU 35538)",
+   "label": "Single-port choices",
+   "value": "USB-C1: 140 W. USB-C2: 100 W. USB-C3: 30 W. USB-A: 22.5 W.",
+   "source": "https://manuals.plus/asin/B0DG91Q6YD",
+   "source_title": "UGREEN Nexode 200W USB C Charger Block User Manual",
+   "read": "2026-12-15",
+   "note": "The original X764 diagram identifies the individual port ceilings. The 140 W rating uses USB PD 3.1. A 100 W cable is sufficient for the 96 W target through either of the first two ports, and a 240 W EPR cable is the direct USB-C choice for the full 140 W adapter mode."
+  },
+  {
+   "product": "UGREEN Nexode 200W 4-Port Wall Charger (SKU 35538)",
+   "label": "Sustained dual output on the original X764",
+   "value": "100 W + 100 W for about 60 minutes, then 65 W + 65 W",
+   "source": "https://www.smartzone.de/ugreen-nexode-200w-ladegeraet-im-test-maechtig-leistung-auf-kleinstem-raum/",
+   "source_title": "Ugreen Nexode 200W Ladegerät im Test – mächtig Leistung auf kleinstem Raum",
+   "read": "2026-12-15",
+   "note": "Jan at Smartzone measured the drop under constant electronic load on an early X764 sample. Notebookcheck documented a later US revision on a separate listing, read 2026-12-15 at https://www.notebookcheck.net/New-upgraded-Ugreen-200W-4-port-Charger-coming-to-US.1293728.0.html."
+  },
+  {
+   "product": "Anker Charger 140W 4-Port (A2697)",
+   "label": "Port pairings that preserve the laptop allocation",
+   "value": "USB-C1 or USB-C2 + USB-C3: 100 W + 40 W. USB-C1 or USB-C2 + USB-A: 100 W + 33 W. USB-C1 + USB-C2: 70 W + 70 W.",
+   "source": "https://service.anker.com/article-description/Specification-of-Anker-140W-Charger-A2697",
+   "source_title": "Specification of Anker 140W Charger A2697",
+   "read": "2026-12-15",
+   "note": "Either primary port alone offers 20 V / 5 A or 28 V / 5 A, up to 140 W. With one primary port plus USB-C3 and USB-A, the primary port keeps 100 W and the other two share 24 W. With all four active, the strongest port drops to 65 W and total output is 134 W."
+  },
+  {
+   "product": "Anker Charger 140W 4-Port (A2697)",
+   "label": "Maker’s exclusions and US store status",
+   "value": "100 W or more is conditional on port and cable choice. Anker US showed Sold Out.",
+   "source": "https://www.anker.com/products/a2697-anker-charger-140w-4-port",
+   "source_title": "Anker Charger (140W, 4-Port, PD 3.1) with USB-C Cable",
+   "read": "2026-12-15",
+   "note": "Anker advises unplugging unused cables to keep them from limiting the other ports. It also says the 14-inch Alienware X14 may charge below full speed because of Dell’s proprietary protocol. Retain this as a setup finding for owners and use a verified in-stock model for the shopping pick."
+  },
+  {
+   "product": "UGREEN Nexode 100W 4-Port GaN Charger (CD226, US SKU 40737)",
+   "label": "Single-port and two-port compatibility",
+   "value": "USB-C1 or USB-C2 alone: 100 W at 20 V / 5 A. USB-C1 + USB-C2: 65 W + 30 W.",
+   "source": "https://device.report/m/cf26b89df1abb5289e8d7245c94bf1293dbc9fdcc7298993cd50929a37eb4db3.pdf#page=1",
+   "source_title": "UGREEN 100W 4-Port GaN Fast Charger, CD226 US manual",
+   "read": "2026-12-15",
+   "note": "USB-C3 and USB-A fall below the line even alone. Use a 5 A cable with USB-C1 or USB-C2. The US store variant 40083912261694 was available at $39.98 USD at https://us.ugreen.com/products/100w-3c1a-gan-fast-charger?variant=40083912261694, read 2026-12-15. Dealectric slug: ugreen-nexode-100w-4-port-gan-charger."
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W (E01259, US)",
+   "label": "US model and rated output",
+   "value": "100 W at 20 V / 5 A",
+   "source": "https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w",
+   "source_title": "Baseus PicoGo Pro AH22 Digital Display 3-Port Fast Charger 100W",
+   "read": "2026-12-15",
+   "note": "The black US variant was available at a displayed store price of $59.99 USD. Baseus lists selected 14-inch MacBook Pros and warns that some cables it describes as MagSafe or Lightning can falsely trip Smart Power-Off Protection. Baseus instructs users to unplug and reinsert the charger if this happens."
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W (E01259, US)",
+   "label": "Charging-mode exclusion",
+   "value": "Gentle Mode: 20 W maximum per port. Turbo Mode: USB-C1 has priority.",
+   "source": "https://manuals.plus/m/6b48f696151c21edc4f9ef9dc7a7a987c311c4dfdea42600c18b390d1d836ac7_optim.pdf#page=1",
+   "source_title": "Baseus PicoGo Pro AH22 100W Digital Fast Charger User Guide",
+   "read": "2026-12-15",
+   "note": "Baseus identifies E01259 as the US model and E01260 as the EU model. It excludes laptops from Smart Power-Off Protection and cautions that actual Turbo Mode output depends on the connected device."
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W (E01259, US)",
+   "label": "Independent port and sustained-output measurements",
+   "value": "100 W from any port alone. USB-C1 + USB-C2: 45 W + 45 W. Sustained 100 W fell to 80 W after about 40 minutes.",
+   "source": "https://charge-test.com/baseus-picogo-pro-ah22-review-a-compact-100w-usb-c-charger-tested/",
+   "source_title": "Baseus PicoGo Pro AH22 Review: A Compact 100W USB-C Charger Tested",
+   "read": "2026-12-15",
+   "note": "Michael Barton at Charge-Test used the EU plug version. That review supports the single-port setup and shows why the 100 W nameplate should be kept separate from sustained output."
+  },
+  {
+   "product": "Anker Nano 100W (A2679)",
+   "label": "Single USB-C port and US bundle",
+   "value": "100 W at 20 V / 5 A, with 6 ft USB-C cable included. $35.99 USD.",
+   "source": "https://www.anker.com/products/b2679-nano-100w-usb-c-charger?variant=44058225737878",
+   "source_title": "Anker Nano Charger (100W) with USB-C Cable",
+   "read": "2026-12-15",
+   "note": "Anker’s US listing showed the Black Stone bundle in stock and lists MacBook Pro models for use with the included cable. Its one-port layout avoids power sharing among devices."
+  },
+  {
+   "product": "Apple 96W Power Adapter (MW2L3AM/A)",
+   "label": "Apple’s own adapter and cable exclusion",
+   "value": "96 W. $79.00 USD.",
+   "source": "https://www.apple.com/shop/product/mw2l3am/a/96w-power-adapter",
+   "source_title": "96W Power Adapter",
+   "read": "2026-12-15",
+   "note": "The charge cable is sold separately. Apple recommends this adapter for 14-inch MacBook Pro models introduced in 2021 or later. The US listing supports AC Connector 1 accessories and excludes the new World Travel Adapter Kit."
+  }
+ ],
+ "unsourced": [
+  "A new-condition Amazon US price for the exact Anker A2697 bundle, Anker Nano A2679 bundle, or current Apple MW2L3AM/A adapter. Amazon blocked the A2697 ASIN lookup and the exact-model searches returned no usable listing.",
+  "A separate printed ampere or wattage rating for the USB-C cable in the exact current US Anker Nano Black Stone bundle. Anker’s US listing identifies the cable and supported laptop use, and the reviewed A2679 samples do not establish the identification of the cable in the current US bundle.",
+  "A MacBook Pro draw or time-to-50% measurement for the exact US partner-store variants with each listed cable and simultaneous port pairing. Apple supplies its own timing, the charger makers supply port ratings, and the named bench tests use electronic loads.",
+  "Full text at three lower-ranked saved URLs was inaccessible after retrying on 2026-12-15: https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200037D.pdf, https://alexionapi.research.sts.org/usb-c, and https://www.sciencedirect.com/topics/computer-science/mandatory-component."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
