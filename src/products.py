@@ -14221,6 +14221,22 @@ PRODUCTS = [
  "fit": 'Long 3,000 W-class runs from one case.',
  "caveats": ['Vatrer sells a separate 12V 600Ah Self-Heating UL 1973 model, so match the listing.', '300 A ceiling: 3,000 W holds only above 11.11 V at the inverter (90%).']},
 
+{"slug": 'vatrer-12v-300ah-self-heating-ul-1973-200a',
+ "brand": 'Vatrer',
+ "program": 'awin:vatrer',
+ "category": 'lithium-battery',
+ "name": 'Vatrer 12V 300Ah Self-Heating UL 1973 battery',
+ "model": 'D-300AH-HEI-JR-DJ',
+ "url": 'https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power?variant=43012993810590',
+ "price": 629.99,
+ "verified": '2026-12-19',
+ "specs": [('US variant', '1 PACK, 43012993810590'), ('Maximum continuous discharge', '200 A'), ('Nominal energy', '3,840 Wh (12.8 V × 300 Ah)'), ('Cold charging', 'The heater draws power from a connected charging source'), ('Weight', '56 lb')],
+ "warranty": '5 years with registration and activation before use, per Vatrer’s US warranty policy.',
+ "returns": 'Request within 30 days of delivery. Used or installed batteries may be ineligible. Shipping and restocking fees may apply.',
+ "summary": 'A self-heating 300Ah battery with 3,840 Wh of stored energy and a 200 A continuous discharge limit.',
+ "fit": 'A single heated 12V battery for a 2,000 W inverter, following Vatrer’s guidance.',
+ "caveats": ['One pack cannot sustain a 3,000 W AC load. Vatrer recommends multiple identical batteries in parallel for regular use at that load.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
