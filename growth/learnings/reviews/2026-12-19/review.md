@@ -26,9 +26,13 @@ review's week, so lessons were stamped where they hold and none was promoted.
    For about 30 minutes (06:39-07:09 UTC) a `gpt-instant-fallback` model answered instead of gpt-6-2, in the page
    flow's chats too; it linked us in 2 of 6. All 705 earlier December chats were gpt-6-2.
    Not known: why. Season (last shipping days before Christmas) cannot explain losing places on the same prompts.
-3. **New pages are not where the shoppers land.** The 1,067 pages first published 12-07..12-16 drew 125 visitors, 18
-   clicks and 1 order. On 12-16, 29 of 33 ChatGPT visitors opened a page 15 or more days old. The drop on 12-17 hit
-   old pages hardest, so the stalled page flow (no run 12-15..12-18) is not its cause.
+3. **December's new pages draw far less per page than November's did, from day one.** The 1,067 pages first
+   published 12-07..12-16 drew 125 visitors, 18 clicks and 1 order. ChatGPT visitors per 1,000 page-days in a page's
+   first week: 44.7 for the 11-15..11-30 cohort, 23.2 for 11-01..11-14, 21.6 for 12-01..12-06, 6.4 for 12-07..12-16.
+   Earlier cohorts peaked in their first two weeks, so this is not pages waiting to mature. (Corrected the same day:
+   this item first read the age of visited pages as "new pages need two weeks"; the cohort table shows otherwise.)
+   Season, page mix (many product pages on 12-08) and line quality are not separated yet. The drop on 12-17 hit old
+   pages hardest, so the stalled page flow (no run 12-15..12-18) is not its cause.
 4. **The "internal" rise was a scraper.** 150 views 11-27..12-17 named our home page as referrer from browsers that
    never opened it: one page each across 148 pages, rotating networks in about 30 countries. They made W look like 364
    shoppers. With them out, W is 254 against 258.
@@ -54,7 +58,7 @@ review's week, so lessons were stamped where they hold and none was promoted.
   since 11-29); bird-feeder-camera new → proven (Birdfy 5 orders in 28 days, Kiwibit approved); ev-charger adjacent →
   proven (EVDANCE's 25% exclusive code, an order a week).
 - **Hypotheses:** H-1, H-2, H-3 hold and stay open. H-4 closed as confirmed (DLC-467). Opened H-5 (ChatGPT's search
-  returns us less), H-6 (new pages draw nobody for two weeks), H-7 (orders per read by brand).
+  returns us less), H-6 (December's pages draw far less per page than November's), H-7 (orders per read by brand).
 - **Lessons:** L-1, L-2, L-6, L-13 stamped 12-19 with this week's numbers. L-3 reworded from "every" to "almost
   every" (one Perplexity order, one untagged). L-7 carries a caveat: its ledger counted the scraper. New L-14: a
   platform that rises with no clicks and no orders is a bot until shown otherwise. L-4, L-5, L-8 to L-12: no new
@@ -68,7 +72,7 @@ its cause before any copy changes.
 ## Left for Barry
 
 - DLC-461 (yours): whether the page flow may use the previous day's store check during the throttle. Item 3 says the
-  pause costs little this month.
+  December pages draw little, so the pause costs little; whether more of the same lines are worth building is the open question.
 - Nothing else needs a yes.
 
 ## About the loop itself
