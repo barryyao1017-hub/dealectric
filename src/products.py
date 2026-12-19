@@ -14691,6 +14691,23 @@ PRODUCTS = [
  "fit": 'For a fixed spot with 5 GHz Wi-Fi and a view that pans around the room.',
  "caveats": ['Arenti advises against sticky or powdery food because it can jam.', 'The manual’s piece-count estimate is for a manual release and depends on food size.']},
 
+{"slug": 'nitecore-utl19',
+ "brand": 'Nitecore',
+ "program": 'awin:nitecore',
+ "category": 'flashlight',
+ "name": 'Nitecore UTL19 1800 Lumen Rechargeable 5-in-1 Utility Flashlight with Utility Knife, UV Light, and Green Laser',
+ "model": 'UTL19',
+ "url": 'https://nitecorestore.com/products/utl19-rechargeable-uv-laser-flashlight',
+ "price": 129.95,
+ "list_price": None,
+ "verified": '2026-12-19',
+ "specs": [('U.S. store price', '$129.95'), ('Pocket carry', 'Flat utility light with a deep-carry clip. 5.08 × 1.54 × 1.06 in and 5.22 oz without accessories.'), ('White light', 'Rated maximums of 1,800 lm flood, 1,200 lm mixed beam and 800 lm spot.'), ('White light at 30 seconds', 'Rob at 1Lumen measured 1,673 lm on High flood, 1,126 lm on High mixed and 781 lm on High spot.'), ('Maximum beam distance', '220 m on High spot in Nitecore’s specs, rounded to 240 yd by Nitecore Store.'), ('Battery and charging', 'Built-in 1,500 mAh Li-ion battery with onboard USB-C charging. About 75 minutes with a 5 V/2 A adapter.'), ('Longest rated runtime', '270 hours at 1 lm in Ultralow flood.'), ('UV light', '365–375 nm, with 200, 600 and 1,350 mW levels.'), ('Green laser', 'Class 3R on the U.S. model, 510–530 nm, under 5 mW at the highest setting.'), ('Red light', 'No red-light mode.'), ('Dust and water resistance', 'IP67.')],
+ "warranty": 'Nitecore Store handles U.S. warranty claims. Nitecore covers built-in-battery lights for 24 months, then provides limited lifetime labor and maintenance coverage. Replacement parts and accessories are at the owner’s expense after 24 months. Policy read 2026-12-19.',
+ "returns": 'Nitecore Store requires a return authorization request within 15 days of delivery and the item to be returned within the following 15 days in its original condition. A 15% restocking fee applies to non-defective returns unless waived. If the order shipped free, the store deducts the original shipping cost from the refund. Policy read 2026-12-19.',
+ "summary": 'The UTL19 is a flat pocket utility light with three white beam patterns, UV, a U.S. Class 3R green laser, a replaceable utility blade and an emergency glass breaker. Nitecore rates High flood at 1,800 lumens and High spot at up to 220 m. Rob at 1Lumen measured 1,673 lumens at 30 seconds and 603 lumens at 10 minutes on High flood in a pre-release sample.',
+ "fit": 'It suits warehouse and maintenance workers who want one pocket tool for opening packages and checking fluorescent markings or leak traces. Shoppers who need white light, UV and a green laser and can leave the cutter behind should pick the slimmer Nitecore EDC17.',
+ "caveats": ['The kit includes a lanyard, a USB-C charging cable and one utility blade that ships uninstalled. Buyers supply their own USB wall adapter and any spare blades.', 'Nitecore says the blade is for softer materials and should be retracted and locked between uses.', 'The battery is built in, so a depleted light needs USB-C power to recharge in the field.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
