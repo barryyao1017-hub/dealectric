@@ -14449,6 +14449,38 @@ PRODUCTS = [
  "fit": 'It suits iPhone and AirPods owners who want a stand for a desk or nightstand that folds for travel. Shoppers who also charge an Apple Watch every night may prefer the UGREEN MagFlow 3-in-1 Foldable Magnetic Wireless Charger (55964), which includes an Apple Watch charging pad and a 45 W wall adapter.',
  "caveats": ['Full output calls for a 45 W or stronger wall adapter purchased separately. The side USB-C port can power a separately purchased Apple Watch charging puck.', 'The earbud case needs to support Qi wireless charging. UGREEN recommends a MagSafe or UGREEN magnetic case if the phone is used with a case.', 'Jonas Ekelund of Lyd & Bilde found that he had to tilt the phone up to make room for his earbud case on the lower pad.']},
 
+{"slug": 'wattcycle-12v-314ah-mini-standard',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 314Ah Mini Standard LiFePO4 Battery',
+ "model": '12V 314Ah Mini Standard, 1 Pack',
+ "url": 'https://www.wattcycle.com/products/12v-300ah-mini-lifepo4-battery?variant=49679614148904',
+ "price": 399.99,
+ "verified": '2026-12-16',
+ "specs": [('US single-pack variant', '49679614148904'), ('Rated capacity', '314 Ah at 12.8 V nominal, or 4,019.2 Wh calculated'), ('Maximum continuous discharge', '200 A in WattCycle’s spec table'), ('Case dimensions', '15.12 × 7.64 × 9.76 in as listed'), ('Charging voltage', '14.6 V ± 0.2 V'), ('Configuration', 'Standard (WattCycle’s Basic version) without Bluetooth or self-heating')],
+ "warranty": 'Five years of defect coverage, extended to seven years with registration within three months of purchase. WattCycle’s US policy provides free replacement for a covered defect after the first six months and covers shipping.',
+ "returns": 'WattCycle accepts eligible unused and uninstalled returns within 30 days of receipt. The buyer pays return shipping for a preference return. The warranty policy also lists a restocking fee for preference returns.',
+ "summary": 'A compact 12V-class deep-cycle battery rated at 4,019.2 Wh. WattCycle published a one-hour discharge test at the 200 A limit on the three-wire build.',
+ "fit": 'RV and off-grid house systems that accept a 12.8 V LiFePO4 battery. Check total DC load against the 200 A continuous limit and allow space for terminals, cables, the lid and the hold-down.',
+ "caveats": ['WattCycle documents two wiring builds for the Standard, with stranded or flat braided copper conductors.', 'The US store lists the clearance price while supplies last.', 'WattCycle recommends approximately 2,000 W or less of continuous AC load on one battery. Use the inverter’s DC input requirements and account for other DC loads.']},
+
+{"slug": 'wattcycle-12v-314ah-mini-super',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 12V 314Ah Mini Super Bluetooth LiFePO4 Battery',
+ "model": '12V 314Ah Mini Super, 1 Pack',
+ "url": 'https://www.wattcycle.com/products/12v-314ah-mini-bluetooth-super?variant=51446103212328',
+ "price": 419.99,
+ "verified": '2026-12-16',
+ "specs": [('US single-pack variant', '51446103212328'), ('Rated capacity', '314 Ah at 12.8 V nominal, or 4,019.2 Wh calculated'), ('Maximum continuous discharge', '200 A in WattCycle’s spec table'), ('Peak discharge', '220 A for 10 seconds'), ('Monitoring and balancing', 'Bluetooth 5.0 and 3 A active cell balancing'), ('Case dimensions with handle', '15.22 × 8.12 × 10.74 in as listed')],
+ "warranty": 'Five years of defect coverage, extended to seven years with registration within three months of purchase. WattCycle’s US policy provides free replacement for a covered defect after the first six months and covers shipping.',
+ "returns": 'WattCycle accepts eligible unused and uninstalled returns within 30 days of receipt. The buyer pays return shipping for a preference return. The warranty policy also lists a restocking fee for preference returns.',
+ "summary": 'The 314 Ah Mini with Bluetooth monitoring, a 3 A active balancer and flat braided copper conductors.',
+ "fit": '12V-class house systems that fit within 200 A continuous and where app access to battery status is worth the upgrade. Allow extra room for terminals, cables, the lid and the hold-down.',
+ "caveats": ['The 3 A figure is the cell-balancing current. The continuous discharge rating is 200 A.', 'The US store lists the clearance price while supplies last.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
