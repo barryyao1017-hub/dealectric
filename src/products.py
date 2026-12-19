@@ -14546,6 +14546,23 @@ PRODUCTS = [
  "fit": 'Lower-draw RV loads where total battery current stays comfortably below 200 A.',
  "caveats": ['The single-battery store price was listed while supplies last.']},
 
+{"slug": 'reolink-altas-pt-ultra-6w-black-amazon',
+ "brand": 'Reolink',
+ "program": 'amazon:us',
+ "asin": 'B0D9W5MVN1',
+ "category": 'security-camera',
+ "name": 'Reolink Altas PT Ultra 4K Battery Camera with 6 W Solar Panel 2, Black',
+ "model": 'Altas PT Ultra-B + Solar Panel 2',
+ "url": 'https://www.amazon.com/dp/B0D9W5MVN1',
+ "price": None,
+ "verified": '2026-12-19',
+ "specs": [('Kit', 'One black camera and one 6 W Solar Panel 2'), ('Battery', 'Built-in 20,000 mAh rechargeable battery'), ('Continuous recording', 'Up to 96 hours per full charge, rated by Reolink'), ('Video and network', '4K pan and tilt, dual-band Wi-Fi 6'), ('Local storage', 'Up to 512 GB microSD')],
+ "warranty": '2-year limited Reolink warranty through authorized sellers',
+ "returns": 'See the return terms for the Amazon offer.',
+ "summary": 'A 4K Wi-Fi camera with continuous video on its built-in battery and a solar panel for recharging.',
+ "fit": 'Outdoor Wi-Fi coverage where you need pan and tilt, video between events and local storage.',
+ "caveats": ['Reolink lists the 96-hour estimate under its default 3 fps low-frame-rate settings.', 'Bring a compatible microSD card for in-camera recording.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
