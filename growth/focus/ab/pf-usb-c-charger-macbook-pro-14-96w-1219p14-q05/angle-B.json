@@ -1,0 +1,249 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the Baseus PicoGo AH11 raises its rated laptop allocation from 90 W to 100 W when you add a device on USB-C3 while keeping the laptop on USB-C1 or C2 and an accessory on USB-A.",
+ "standout": 2,
+ "standout_why": "Apple’s cited MacBook Pro charging guide and fast-charge support page establish the 96 W adapter and cable path. Macworld covers the AH11’s 70 W + 70 W example and its four-port split, but leaves out the two-to-three-port change that takes the laptop across 96 W. Compared on 2026-12-15. https://support.apple.com/guide/macbook-pro/charge-the-battery-apdbc13fd966/2026/mac/26 https://support.apple.com/en-ke/102378 https://www.macworld.com/article/819438/best-macbook-usb-c-charger.html",
+ "decides": "For one 14-inch MacBook Pro, the INIU Cougar A11-E1 is the value pick at $29.69 with a 100 W cable included. For a laptop and one USB-A accessory, Anker’s A2697 gives the laptop 100 W while the Baseus AH11 gives it 90 W. The AH11 qualifies for a laptop and two small accessories on USB-C3 and USB-A, with 12 W allocated to each accessory. For two laptops that each need 96 W, the UGREEN 200W 4-Port is rated for 100 W each. These are charger capabilities and port allocations. Dealectric does not test units. Sources read 2026-12-15. https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c?variant=44722936086706 https://www.anker.com/products/a2697-anker-charger-140w-4-port?variant=44320558055574 https://baseus.vn/products/cu-sac-nhanh-baseus-picogo-ah11-140w https://us.ugreen.com/products/ugreen-200w-dual-laptop-type-c-charge",
+ "candidates": [
+  "INIU Cougar A11-E1 100W",
+  "Anker Nano 100W A2679 with cable",
+  "Apple 96W USB-C Power Adapter",
+  "UGREEN Nexode 100W 4-Port CD226",
+  "Baseus PicoGo Pro AH22 100W",
+  "Baseus PicoGo AH11 140W E01224",
+  "Anker 140W 4-Port A2697",
+  "UGREEN Nexode Pro 160W 5-Port X774",
+  "UGREEN 200W 4-Port Laptop Charger 35538"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "14-inch MacBook Pro wall-adapter breakpoint",
+   "value": "96 W",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-15",
+   "note": "Apple lists its 96 W adapter with USB-C to MagSafe 3 or a suitable USB-C charge cable for 14-inch MacBook Pro models introduced in 2021 or later. Apple’s figure is up to 50% battery in around 30 minutes."
+  },
+  {
+   "product": "general",
+   "label": "Cable current needed at the 20 V USB PD profile",
+   "value": "4.8 A minimum",
+   "source": "https://www.st.com/resource/en/technical_note/tn1521-faq-usbc-pd-stmicroelectronics.pdf#page=5",
+   "source_title": "STMicroelectronics FAQ on USB, Type-C, and Power Delivery",
+   "read": "2026-12-15",
+   "note": "96 W ÷ 20 V = 4.8 A. A 5 A cable supports the 20 V × 5 A = 100 W profile. A 3 A cable caps that profile at 20 V × 3 A = 60 W."
+  },
+  {
+   "product": "general",
+   "label": "Example charger excluded at the threshold",
+   "value": "26 W short",
+   "source": "https://www.anker.com/products/a121a-70w-3-ports-charger",
+   "source_title": "Anker Nano Charger (70W, 3 Ports)",
+   "read": "2026-12-15",
+   "note": "Anker rates the A121A at up to 70 W on one USB-C port. 96 W − 70 W = 26 W short."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Rated laptop headroom alone and with a second USB-C device",
+   "value": "+4 W alone, −26 W on C1 with C2 in use",
+   "source": "https://iniushop.com/collections/workspace-charging-essentials/products/iniu-a11-e1-100w-gan-charger-usb-c",
+   "source_title": "INIU Cougar A11 100W GaN Charger",
+   "read": "2026-12-15",
+   "note": "Either USB-C port alone gives 20 V × 5 A − 96 W = +4 W. C1 + C2 is rated 70 W + 30 W, so C1 gives 70 W − 96 W = −26 W. INIU includes an electronically marked 100 W USB-C cable."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "US store price with cable",
+   "value": "$29.69 USD",
+   "source": "https://iniushop.com/products/iniu-a11-e1-100w-gan-charger-usb-c?variant=44722936086706",
+   "source_title": "INIU Cougar A11 100W GaN Charger",
+   "read": "2026-12-15",
+   "note": "Available US / Black / 1 Pack, variant 44722936086706, read from the maker’s Shopify product data."
+  },
+  {
+   "product": "INIU Cougar A11-E1 100W",
+   "label": "Time at full output in bench test",
+   "value": "About 1 hour at 100 W",
+   "source": "https://techtest.org/2x-100-w-iniu-ladegeraete-im-test-augen-auf-beim-kauf/",
+   "source_title": "Techtest comparison of the INIU A11-E1 and AI-641",
+   "read": "2026-12-15",
+   "note": "Michael Barton tested the A11-E1 revision at continuous full load. Post-throttle wattage was omitted from the review."
+  },
+  {
+   "product": "Anker Nano 100W A2679 with cable",
+   "label": "Rated laptop headroom and US kit price",
+   "value": "+4 W at $35.99 USD",
+   "source": "https://www.anker.com/products/b2679-nano-100w-usb-c-charger?variant=44058225737878",
+   "source_title": "Anker Nano Charger (100W) with USB-C Cable",
+   "read": "2026-12-15",
+   "note": "20 V × 5 A − 96 W = +4 W. The in-stock Black Stone kit includes a USB-C cable. Its single port serves one device."
+  },
+  {
+   "product": "Anker Nano 100W A2679 with cable",
+   "label": "Time before first interruption at full load",
+   "value": "About 60–90 minutes at 100 W",
+   "source": "https://techtest.org/anker-a2679-nano-100w-leistungsstarkes-usb-c-ladegeraet-im-kompakten-format/",
+   "source_title": "Techtest review of the Anker A2679 Nano 100W",
+   "read": "2026-12-15",
+   "note": "Michael Barton’s continuous 100 W test first stopped after roughly 1–1.5 hours. The charger reoffered 100 W, and subsequent runs stopped sooner."
+  },
+  {
+   "product": "Apple 96W USB-C Power Adapter",
+   "label": "Rated laptop headroom and US adapter price",
+   "value": "0 W at $79.00 USD",
+   "source": "https://www.apple.com/shop/product/mw2l3am/a/96w-power-adapter",
+   "source_title": "Apple 96W Power Adapter",
+   "read": "2026-12-15",
+   "note": "96 W − 96 W = 0 W. One USB-C port. The cable is sold separately."
+  },
+  {
+   "product": "Apple 96W USB-C Power Adapter",
+   "label": "US total if buying Apple’s 2 m USB-C cable",
+   "value": "$108.00 USD",
+   "source": "https://www.apple.com/shop/product/myqt3am/a/240w-usb-c-charge-cable-2-m",
+   "source_title": "Apple 240W USB-C Charge Cable (2 m)",
+   "read": "2026-12-15",
+   "note": "$79.00 adapter + $29.00 cable = $108.00 before tax. The adapter price was read on Apple’s US store on 2026-12-15. https://www.apple.com/shop/product/mw2l3am/a/96w-power-adapter"
+  },
+  {
+   "product": "UGREEN Nexode 100W 4-Port CD226",
+   "label": "Rated laptop headroom alone and with a second USB-C device",
+   "value": "+4 W alone, −31 W on C1 with C2 in use",
+   "source": "https://device.report/m/cf26b89df1abb5289e8d7245c94bf1293dbc9fdcc7298993cd50929a37eb4db3.pdf#page=1",
+   "source_title": "UGREEN CD226 US 100W 4-Port GaN Fast Charger manual",
+   "read": "2026-12-15",
+   "note": "C1 or C2 alone gives 20 V × 5 A − 96 W = +4 W. The US manual rates C1 + C2 at 65 W + 30 W, so C1 gives 65 W − 96 W = −31 W."
+  },
+  {
+   "product": "UGREEN Nexode 100W 4-Port CD226",
+   "label": "US store price",
+   "value": "$39.98 USD",
+   "source": "https://us.ugreen.com/products/100w-3c1a-gan-fast-charger?variant=40083912261694",
+   "source_title": "UGREEN Nexode 100W 4-Port Charger",
+   "read": "2026-12-15",
+   "note": "Available US SKU 40737, variant 40083912261694, checked against the maker’s Shopify product data."
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W",
+   "label": "Laptop headroom alone and on the two main ports",
+   "value": "+4 W alone, −51 W with C1 and C2 in use",
+   "source": "https://charge-test.com/baseus-picogo-pro-ah22-review-a-compact-100w-usb-c-charger-tested/",
+   "source_title": "Charge-Test review of the Baseus PicoGo Pro AH22",
+   "read": "2026-12-15",
+   "note": "Any USB-C port alone gives 20 V × 5 A − 96 W = +4 W. Michael Barton tested C1 + C2 at 45 W + 45 W, so either side gives 45 W − 96 W = −51 W."
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W",
+   "label": "Bench-test laptop headroom after throttling",
+   "value": "16 W short after about 40 minutes",
+   "source": "https://charge-test.com/baseus-picogo-pro-ah22-review-a-compact-100w-usb-c-charger-tested/",
+   "source_title": "Charge-Test review of the Baseus PicoGo Pro AH22",
+   "read": "2026-12-15",
+   "note": "Michael Barton’s sample went from 100 W to 80 W under continuous full load. 96 W − 80 W = 16 W short."
+  },
+  {
+   "product": "Baseus PicoGo Pro AH22 100W",
+   "label": "US store price",
+   "value": "$59.99 USD",
+   "source": "https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w",
+   "source_title": "Baseus PicoGo Pro AH22 Digital Display 3-Port Fast Charger 100W",
+   "read": "2026-12-15",
+   "note": "In-stock black variant 43510427025485. The maker page advertised a separate coupon. The figure is the listed item price."
+  },
+  {
+   "product": "Baseus PicoGo AH11 140W E01224",
+   "label": "Rated laptop headroom alone and with the two main USB-C ports in use",
+   "value": "+44 W alone, −26 W per port with C1 and C2 in use",
+   "source": "https://baseus.vn/products/cu-sac-nhanh-baseus-picogo-ah11-140w",
+   "source_title": "Baseus PicoGo AH11 140W specifications, E01224",
+   "read": "2026-12-15",
+   "note": "C1 or C2 alone gives 140 W − 96 W = +44 W. With C1 + C2 occupied, 70 W − 96 W = −26 W per port. The US store lists the same SKU E0122400. https://www.baseus.com/products/picogo-ah11-fast-charger-3c-u-140w"
+  },
+  {
+   "product": "Baseus PicoGo AH11 140W E01224",
+   "label": "Laptop headroom with USB-A in use, before and after adding C3",
+   "value": "−6 W with USB-A, +4 W with USB-A and C3",
+   "source": "https://baseus.vn/products/cu-sac-nhanh-baseus-picogo-ah11-140w",
+   "source_title": "Baseus PicoGo AH11 140W port allocation table, E01224",
+   "read": "2026-12-15",
+   "note": "Laptop on C1 or C2 throughout. With USB-A the allocation is 90 W + 44 W, so 90 W − 96 W = −6 W. With USB-A and C3 it is 100 W + 12 W + 12 W, so 100 W − 96 W = +4 W. The laptop gains 100 W − 90 W = 10 W. The distributor’s US-plug listing corroborates the same SKU and split, read 2026-12-15. https://techmall.vn/san-pham/baseus-picogo-ah11-digital-display-fast-charger-3cu-140w-us-cosmic-black/"
+  },
+  {
+   "product": "Baseus PicoGo AH11 140W E01224",
+   "label": "US store price",
+   "value": "$55.99 USD",
+   "source": "https://www.baseus.com/products/picogo-ah11-fast-charger-3c-u-140w",
+   "source_title": "Baseus PicoGo AH11 4-Port Fast Charger 3C+U 140W",
+   "read": "2026-12-15",
+   "note": "In-stock US SKU E0122400, variant 42908280422477."
+  },
+  {
+   "product": "Anker 140W 4-Port A2697",
+   "label": "Rated laptop headroom by port pairing",
+   "value": "+44 W alone, −26 W on C1+C2, +4 W on C1 or C2 with C3 or USB-A",
+   "source": "https://www.anker.com/products/a2697-anker-charger-140w-4-port?variant=44320558055574",
+   "source_title": "Anker Charger (140W, 4-Port, PD 3.1) with USB-C Cable",
+   "read": "2026-12-15",
+   "note": "C1 or C2 alone gives 28 V × 5 A − 96 W = +44 W. With C1 + C2, each gives 70 W − 96 W = −26 W. A laptop on C1 or C2 with a second device on C3 gets 100 W + 40 W, or 100 W + 33 W with USB-A, so 100 W − 96 W = +4 W in either pairing. With both C3 and USB-A in use and the other high-power port empty, the laptop still gets 100 W and the accessories share 24 W."
+  },
+  {
+   "product": "Anker 140W 4-Port A2697",
+   "label": "Bench-test headroom at first throttle step",
+   "value": "+24 W after about 30 minutes",
+   "source": "https://techtest.org/der-anker-charger-140w-4-port-pd3-1-a2697-im-test-sehr-gut-aber-mit-schoenheitsfehlern/",
+   "source_title": "Techtest review of the Anker A2697 140W 4-Port",
+   "read": "2026-12-15",
+   "note": "Michael Barton’s single-output 140 W stress test first stepped down to 120 W at the 28 V profile. 120 W − 96 W = +24 W at that step."
+  },
+  {
+   "product": "UGREEN Nexode Pro 160W 5-Port X774",
+   "label": "Rated single-port laptop headroom and US price",
+   "value": "+44 W at $59.98 USD",
+   "source": "https://us.ugreen.com/products/ugreen-nexode-pro-160w-usb-c-charger?variant=42889983066174",
+   "source_title": "UGREEN Nexode Pro 160W 5-Port USB-C Charger",
+   "read": "2026-12-15",
+   "note": "C1 or C2 alone gives 140 W − 96 W = +44 W. The shared total is rated 160 W. US variant 42889983066174 was available via the maker’s Shopify data."
+  },
+  {
+   "product": "UGREEN Nexode Pro 160W 5-Port X774",
+   "label": "Sustained headroom and documented two-port split",
+   "value": "+44 W at 4 hours under single-port load, +4 W on C2 with C1 occupied in the documented pairing",
+   "source": "https://charge-test.com/ugreen-nexode-pro-160w-review-five-ports-a-smart-display-and-140w-tested/",
+   "source_title": "Charge-Test review of the five-port UGREEN Nexode Pro 160W",
+   "read": "2026-12-15",
+   "note": "Michael Barton sustained 140 W for four hours on his sample, so 140 W − 96 W = +44 W. The review separately documents C1 at 60 W and C2 at 100 W with those two ports in use, so C2 gives 100 W − 96 W = +4 W in that documented allocation."
+  },
+  {
+   "product": "UGREEN 200W 4-Port Laptop Charger 35538",
+   "label": "Rated laptop headroom alone and per port with two laptops",
+   "value": "+44 W alone, +4 W each with two laptops",
+   "source": "https://us.ugreen.com/products/ugreen-200w-dual-laptop-type-c-charge",
+   "source_title": "UGREEN 200W 4-Port Laptop Charger",
+   "read": "2026-12-15",
+   "note": "The 140 W solo port gives 140 W − 96 W = +44 W. UGREEN rates the two-laptop split at 100 W + 100 W, so each gets 100 W − 96 W = +4 W and the pair has 200 W − (2 × 96 W) = 8 W of total rated headroom. Notebookcheck identifies the pair as C1 and C2, read 2026-12-15. https://www.notebookcheck.net/New-upgraded-Ugreen-200W-4-port-Charger-coming-to-US.1293728.0.html"
+  },
+  {
+   "product": "UGREEN 200W 4-Port Laptop Charger 35538",
+   "label": "US store price",
+   "value": "$67.99 USD",
+   "source": "https://us.ugreen.com/products/ugreen-200w-dual-laptop-type-c-charge",
+   "source_title": "UGREEN 200W 4-Port Laptop Charger",
+   "read": "2026-12-15",
+   "note": "Available Space Gray US SKU 35538, variant 41736162803774, checked against the maker’s Shopify product data."
+  }
+ ],
+ "unsourced": [
+  "A named bench test reproducing the Baseus AH11 E01224 transition from 90 W to 100 W on the same laptop. On 2026-12-15 the US listing, indexed manual and ChargerLAB teardown yielded no measured run of that transition. The teardown tested E01207. https://www.baseus.com/products/picogo-ah11-fast-charger-3c-u-140w https://manuals.plus/asin/B0FXVQMTJB https://www.chargerlab.com/teardown-of-baseus-picogo-ah11-140w-gan-fast-charger-e01207/",
+  "Sustained simultaneous 100 W + 100 W from the exact US UGREEN 35538. On 2026-12-15 the US listing and Notebookcheck supplied ratings. The hands-on review used a fixed-plug sample. https://us.ugreen.com/products/ugreen-200w-dual-laptop-type-c-charge https://www.notebookcheck.net/New-upgraded-Ugreen-200W-4-port-Charger-coming-to-US.1293728.0.html https://smartgadgetkit.com/ugreen-nexode-200w-review/",
+  "A consistent in-stock price for the exact Anker A2697 US color variant. On 2026-12-15 Anker product-page views disagreed on stock and selection, and the Shopify product check returned HTTP 404. https://www.anker.com/products/a2697-anker-charger-140w-4-port?variant=44320558088342 https://www.anker.com/products/a2697-anker-charger-140w-4-port?Sort_by=Recommended&collections_usb-c-chargers-for-macbook=&variant=44320558088342",
+  "Three lower-ranked saved results blocked direct reads on 2026-12-15. The novelty check uses the accessible results, including both citations and Macworld. https://www.accessdata.fda.gov/cdrh_docs/pdf20/P200037D.pdf https://alexionapi.research.sts.org/usb-c https://www.sciencedirect.com/topics/computer-science/mandatory-component"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

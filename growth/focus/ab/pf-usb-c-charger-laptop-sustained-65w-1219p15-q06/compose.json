@@ -1,0 +1,140 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "Smartzone reports the 67 °C case reading at the 80 W drop, and ChargingSheet reports a separate 45 W drop while sharing the charger. Neither cited review translates those readings into time for a 10-point top-up on the same C300 DC: about 24 minutes at 80 W alone or 43 minutes at 45 W while sharing.",
+ "slug": "100w-usb-c-charger-solix-c300-dc-hot-charging",
+ "must": [
+  "Baseus PicoGo Pro 100W",
+  "80 W at 67 °C case temperature"
+ ],
+ "products": [],
+ "page": {
+  "title": "100W USB-C charging for the SOLIX C300 DC when the charger gets hot",
+  "h1": "How fast will a 100W USB-C charger charge my SOLIX C300 DC once the charger gets hot?",
+  "desc": "See when the 100W charger throttled in a SOLIX C300 DC test, how Turbo changes a hot top-up, and how much time sharing a second port can add.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Smartzone saw the Baseus PicoGo Pro 100W charge the Anker SOLIX C300 DC at 100 W for 45 minutes, then drop to 80 W at 67 °C case temperature. Use Turbo with one USB-C cable. Once hot, budget about 21 min per 10% at 90 W, or 43 min at 45 W when sharing in Smart mode.</p>",
+  "columns": [
+   [
+    "sustained",
+    "Sustained-load test"
+   ],
+   [
+    "solo",
+    "Maker-rated USB-C output, one port"
+   ],
+   [
+    "split",
+    "Two device allocation, charger ports C1 + C2"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "baseus-picogo-pro-ah22-100w-3-port-display-charger",
+    "model": "Baseus PicoGo Pro 100W (AH22)",
+    "cells": {
+     "sustained": "100 W for 45 min, then 80 W with case up to 67 °C (Smartzone, C300 DC). Turbo fell to 90 W after 40 min (ChargingSheet, C300 DC).",
+     "solo": "100 W at 20 V / 5 A",
+     "split": "67 W + 30 W in Smart at 20 V. 80 W + 15 W in Turbo (ChargingSheet)."
+    }
+   },
+   {
+    "slug": "ugreen-nexode-pro-160w-5-port",
+    "model": "UGREEN Nexode Pro 160W 5-Port (X774)",
+    "cells": {
+     "sustained": "140 W for 4 hours (Michael Barton, Charge-Test bench load)",
+     "solo": "140 W on C1 or C2",
+     "split": "60 W on C1 + 100 W on C2 (Charge-Test)"
+    }
+   },
+   {
+    "slug": "ugreen-nexode-100w-4-port-gan-charger",
+    "model": "UGREEN Nexode 100W 4-Port (CD226)",
+    "cells": {
+     "sustained": "100 W for 6 hours with substantial heating (Michael Barton, Techtest bench load)",
+     "solo": "100 W on C1 or C2 at 20 V / 5 A",
+     "split": "65 W on C1 + 30 W on C2 (UGREEN US manual)"
+    }
+   },
+   {
+    "slug": "ugreen-nexode-air-65w-gan-charger",
+    "model": "UGREEN Nexode Air 65W (X860)",
+    "cells": {
+     "sustained": "65 W for 3 hours on the Version 3 sample (Michael Barton, Charge-Test bench load)",
+     "solo": "65 W from its single USB-C port",
+     "split": "One USB-C port"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>For a long top-up, a 65 W rating can be a brief peak. Michael Barton measured the 65 W Anker Nano Charger Neo dropping to 45 W by 40 minutes, so the comparison uses 65 W as the minimum maker-rated output and shows the measured output separately.</p><p>Ten percentage points of the C300 DC’s rated 288 Wh is 288 Wh × 0.10 = 28.8 Wh. The estimates below assume 90% of USB-C input reaches the battery, the station is powering nothing else, and the listed wattage holds before the battery tapers.</p><ul><li>Turbo, one cable at 90 W. 28.8 Wh ÷ (90 W × 0.90) × 60 ≈ 21 minutes per 10 percentage points.</li><li>Smart, one cable at 80 W. 28.8 Wh ÷ (80 W × 0.90) × 60 = 24 minutes per 10 percentage points.</li><li>Smart, sharing at 45 W into the station. 28.8 Wh ÷ (45 W × 0.90) × 60 ≈ 43 minutes per 10 percentage points.</li><li>From empty with an already-hot charger, the same constant-power calculation gives 288 Wh ÷ (90 W × 0.90) ≈ 3 h 33 min in Turbo and 288 Wh ÷ (80 W × 0.90) = 4 h in Smart. Allow extra time for the final taper.</li></ul><table><thead><tr><th>If you want</th><th>Which setup fits</th></tr></thead><tbody><tr><td>The fastest setup with the PicoGo Pro you own</td><td>Use Turbo and give the C300 DC the charger to itself.</td></tr><tr><td>More power from one USB-C cable</td><td>The Nexode Pro 160W is the speed upgrade here. Its C1 or C2 supports the station’s 140 W input with a cable rated for 140 W or higher.</td></tr><tr><td>A 100 W alternative</td><td>The Nexode 100W CD226 held 100 W on Barton’s bench and heated substantially.</td></tr><tr><td>A smaller charger for slower top-ups</td><td>The Nexode Air is rated 65 W. Barton’s three-hour result applies to his Version 3 sample.</td></tr></tbody></table><h2>What happens when the Baseus charger gets hot</h2><p>Smartzone’s Jan tested the AH22 with the C300 DC in a 23 °C room. At 45 minutes the output dropped from 100 W to 80 W, with the case reaching up to 67 °C and the ports up to 72 °C. ChargingSheet’s N8falke started with a cool charger and a C300 DC at 5% in a 21 °C room. At 40 minutes, Smart dropped to 80 W and Turbo dropped to 90 W in separate runs. In a Smart-mode run with a MacBook Air connected too, the C300 DC went from 67 W to 45 W and the MacBook from 30 W to 20 W at 75 minutes.</p><p>Connect Baseus USB-C1 to the station’s USB-C2 or USB-C3 with a 5 A USB-C cable, and leave the other Baseus ports empty. Double-tap on the Baseus mode-selection screen to select Turbo. Anker rates each station input at up to 140 W and supports up to 280 W when both inputs have 140 W USB-C supplies. The UGREEN sustained-output figures come from separate bench loads. Dealectric does not test units.</p><h2>Not recommended</h2><p>Skip Gentle mode for a fast refill. Baseus’s guide caps it at 20 W per port. The Satechi OntheGo also falls below the table’s 65 W cutoff. Satechi rates it at up to 60 W briefly and 45 W sustained.</p>",
+  "sources": [
+   [
+    "Smartzone’s Jan measured 100 W for 45 minutes, then 80 W, with up to 67 °C on the case and 72 °C at the ports in a 23 °C room. Read 2026-12-19.",
+    "https://www.smartzone.de/baseus-picogo-pro-ah22-test/"
+   ],
+   [
+    "ChargingSheet’s N8falke measured the solo Smart and Turbo step-downs, the two-port allocations, and the 67 W to 45 W drop into the station while sharing with a MacBook Air. Read 2026-12-19.",
+    "https://www.reddit.com/r/ChargingSheet/comments/1w9yhzk/baseus_picogo_pro_ah22_100w_3port_ladeger%C3%A4t_mit/"
+   ],
+   [
+    "Baseus US lists the black AH22, SKU E0125901, and rates it at 100 W, 20 V and 5 A. Read 2026-12-19.",
+    "https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w"
+   ],
+   [
+    "Baseus’s user guide gives the Turbo port priority, mode-selection controls and 20 W Gentle-mode cap. Read 2026-12-19.",
+    "https://manuals.plus/m/6b48f696151c21edc4f9ef9dc7a7a987c311c4dfdea42600c18b390d1d836ac7_optim.pdf"
+   ],
+   [
+    "Anker’s C300 DC manual specifies the 288 Wh capacity, USB-C2 and USB-C3 input profiles at 20 V / 5 A and 28 V / 5 A, and the 280 W dual-input maximum. The top-up estimates use this capacity and the USB power measured by Smartzone and ChargingSheet, with 90% battery charging efficiency assumed. Read 2026-12-19.",
+    "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/TEM_A1726_V1_EN_UM_Web_20240913.pdf?v=1726199909"
+   ],
+   [
+    "UGREEN US identifies SKU 65636 and rates C1 or C2 at 140 W when used alone. Read 2026-12-19.",
+    "https://us.ugreen.com/products/ugreen-nexode-pro-160w-usb-c-charger?variant=42889983066174"
+   ],
+   [
+    "Charge-Test’s Michael Barton ran the X774 at 140 W for four hours and documents the 60 W + 100 W C1/C2 split. Read 2026-12-19.",
+    "https://charge-test.com/ugreen-nexode-pro-160w-review-five-ports-a-smart-display-and-140w-tested/"
+   ],
+   [
+    "UGREEN US lists the 100 W four-port charger under SKU 40737. Read 2026-12-19.",
+    "https://us.ugreen.com/products/100w-3c1a-gan-fast-charger?variant=40083912261694"
+   ],
+   [
+    "UGREEN’s US CD226 manual for part 40737 specifies 100 W on C1 or C2 alone and 65 W + 30 W on C1 and C2 together. Read 2026-12-19.",
+    "https://device.report/m/cf26b89df1abb5289e8d7245c94bf1293dbc9fdcc7298993cd50929a37eb4db3.pdf#page=1"
+   ],
+   [
+    "Techtest’s Michael Barton held the CD226 at 100 W for six hours and reported substantial heating. Read 2026-12-19.",
+    "https://techtest.org/das-ugreen-cd226-100w-usb-c-ladegeraet-im-test/"
+   ],
+   [
+    "UGREEN US lists the single-port Nexode Air 65W Space Gray variant. Read 2026-12-19.",
+    "https://us.ugreen.com/products/nexode-air-usb-c-charger-65w-gan-foldable-plug?variant=42771520946238"
+   ],
+   [
+    "Charge-Test’s Michael Barton held his Nexode Air Version 3 sample at 65 W for three hours. Read 2026-12-19.",
+    "https://charge-test.com/best-iphone-18-pro-max-charger-ugreen-air-65w-mini-review/"
+   ],
+   [
+    "Charge-Test’s Michael Barton measured the 65 W Anker Nano Charger Neo falling to 45 W by the 40-minute mark. Read 2026-12-19.",
+    "https://charge-test.com/anker-nano-charger-neo-vs-apple-40w-dynamic-vs-ugreen-65w-tested/"
+   ],
+   [
+    "Satechi US rates the OntheGo at 60 W peak and 45 W sustained. Read 2026-12-19.",
+    "https://satechi.com/products/onthego-45w-charger-with-60w-max"
+   ]
+  ]
+ },
+ "unsourced": [
+  "A timed empty-to-full run, measured USB-C-to-battery efficiency, and a 120 V thermal curve for the US AH22 paired with the C300 DC. Checked Baseus US, the Anker manual, Smartzone, ChargingSheet and Charge-Test on 2026-12-19. The charging times use an explicit 90% modeling assumption. https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w https://cdn.shopify.com/s/files/1/0493/9834/9974/files/TEM_A1726_V1_EN_UM_Web_20240913.pdf?v=1726199909 https://www.smartzone.de/baseus-picogo-pro-ah22-test/ https://www.reddit.com/r/ChargingSheet/comments/1w9yhzk/baseus_picogo_pro_ah22_100w_3port_ladeger%C3%A4t_mit/ https://charge-test.com/baseus-picogo-pro-ah22-review-a-compact-100w-usb-c-charger-tested/",
+  "Current affiliate checkout totals. Storecheck returned HTTP 429 on 2026-12-19. UGREEN’s US pages displayed $64.78 for the X774, $42.99 for the CD226 and $26.79 with code ULX860 for the Space Gray Air, which differ from the supplied renderer records. Baseus displayed $59.99 and a separate AH22 code advertised to save $16. The page uses existing slugs for renderer prices and makes no checkout-price claim in the copy. https://us.ugreen.com/products/ugreen-nexode-pro-160w-usb-c-charger?variant=42889983066174 https://us.ugreen.com/products/100w-3c1a-gan-fast-charger?variant=40083912261694 https://us.ugreen.com/products/nexode-air-usb-c-charger-65w-gan-foldable-plug?variant=42771520946238 https://www.baseus.com/products/picogo-ah22-digital-display-fast-charger-3c-100w",
+  "The supplied research packet cuts off during report E, before report F. The comparison uses the supplied priced charger roster and reopened maker and test pages."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
