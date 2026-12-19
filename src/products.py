@@ -14772,6 +14772,23 @@ PRODUCTS = [
  "fit": 'For a Group 31 tray with room for the case and terminals. Its charge specifications cover the WF-8965-AD’s lithium bulk rating.',
  "caveats": ['The single-battery price falls under $200 at the observed sale price.', 'Recharge speed on the WF-8965-AD is still limited by the converter’s output.']},
 
+{"slug": 'aohi-future-starship-pro-310w-20000mah',
+ "brand": 'AOHi',
+ "program": 'awin:aohi',
+ "category": 'power-bank',
+ "name": 'AOHi The Future Starship Pro 310W Power Bank, 20,000 mAh, with 240 W USB-C Cable',
+ "model": 'AOC-P013',
+ "url": 'https://iaohi.com/products/aohi-the-future-starship-pro-pd3-1-310w-20-000mah-led-display-power-bank-with-140w-c-c-cable?variant=45651702710462',
+ "price": 119.99,
+ "list_price": 199.0,
+ "verified": '2026-12-19',
+ "specs": [('Battery capacity', '20,000 mAh / 74 Wh. Carry-on only under FAA rules.'), ('Phone top-ups', 'AOHi estimates up to about 2.6 charges for an iPhone 16 Pro Max or 3 for a Galaxy S24.'), ('USB-C output to one device', 'Up to 140 W from either port over USB PD 3.1 at 28 V / 5 A.'), ('Two USB-C devices', 'Up to 140 W + 140 W with compatible devices and cables.'), ('USB-A and total output', 'USB-A up to 30 W with SCP support. Up to 310 W across all three ports.'), ('Wired phone fast charging', 'USB-C supports USB Power Delivery, PPS up to 100 W and UFCS up to 63 W. Actual power depends on the phone and the protocol it accepts.'), ('Magnetic wireless charging', 'Wired charging only.'), ('Cable and box contents', 'One separate 240 W USB-C to USB-C cable, the power bank, a gift box and a user manual.'), ('Power bank recharge', 'Up to 140 W through either USB-C port or 180 W through both. AOHi quotes about 25 minutes from empty to 80% with compatible chargers.'), ('Size and weight', '158 × 57.6 × 45.6 mm and 630 g.')],
+ "warranty": 'AOHi covers direct purchases for 18 months from delivery. Read 2026-12-19.',
+ "returns": 'Eligible returns must be requested within 30 days of delivery. AOHi requires the unused item, original packaging and proof of purchase. The refund policy excludes sale items, and the warranty page says buyers pay return shipping for nondefective items. Read 2026-12-19.',
+ "summary": 'AOHi’s 74 Wh Starship Pro can deliver up to 140 W to each of two compatible USB-C laptops at once. In a full-discharge bench test, ChargingSheet reviewer N8falke measured 7 minutes at 280 W before the display reached 50% and output dropped to 65 W per port, which held until the bank ran empty at 22 minutes total.',
+ "fit": 'It suits shoppers who need a brief high-power top-up for two USB-C PD 3.1 laptops. The Anker Prime Power Bank (26K, 300W) is a better fit for shoppers who want a larger 99.75 Wh reserve. Jan at Smartzone measured 13 minutes at 280 W on the Anker before it stepped down to 100 W total.',
+ "caveats": ['At a lighter dual load of 100 W per port, N8falke measured 16 minutes before the bank stepped down to 65 W per port at 5% on the display. It ran for 24 minutes total.', 'The 140 W rating requires a compatible device and cable. In a phone test, Chongdiantou measured about 36 W over USB PD 3.0 on an iPhone 17 Pro Max.', 'AOHi includes one cable. A second 140 W-capable cable for dual-laptop charging and a wall charger are separate purchases. Peak 180 W recharging requires both USB-C inputs and tapers during charging.', 'AOHi’s shipping policy estimates 2–3 business days for order processing and 10–15 business days for battery-product delivery.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
