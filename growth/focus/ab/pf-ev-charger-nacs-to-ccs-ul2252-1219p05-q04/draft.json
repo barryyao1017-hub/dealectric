@@ -1,0 +1,183 @@
+{
+ "status": "ok",
+ "angle": "B",
+ "why_angle": "Tesla’s cited pages give station limits and ChargeX reports thermal tests on anonymized adapters (https://www.tesla.com/support/charging/supercharging, https://inl.gov/content/uploads/2024/03/ChargeX-report_Thermal-evaluation_August2025.pdf, read 2026-12-19). The missing comparison is the Typhoon Pro’s model-specific 150 kW continuous ceiling on V3 and the 32 kW difference from Amphenol’s air-cooled rating at 400 V.",
+ "slug": "nacs-to-ccs-300-amp-adapter-150-kw-supercharger",
+ "must": [
+  "pick the BMW-approved Lectron Vortex Plus",
+  "150 kW continuous ceiling"
+ ],
+ "products": [],
+ "page": {
+  "title": "Will a 300-amp continuous NACS to CCS adapter cap charging at 150 kW?",
+  "h1": "Will a 300-amp continuous NACS to CCS adapter cap my car at 150 kW?",
+  "desc": "See what 300 amps continuous means on a 500 V Tesla V3 Supercharger, how it compares with 500 A peak ratings, and which adapter your car can use.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> At 300 amps continuous, the A2Z Typhoon Pro NACS to CCS adapter has a 150 kW continuous ceiling at 500 V on a Tesla V3 Supercharger. Higher peak current can exceed it. For an eligible BMW, pick the BMW-approved Lectron Vortex Plus.</p>",
+  "columns": [
+   [
+    "power_at_500v",
+    "Calculated power at 500 V"
+   ],
+   [
+    "current",
+    "Published DC current"
+   ],
+   [
+    "certification",
+    "Exact-model UL 2252 certification"
+   ],
+   [
+    "fit",
+    "Where to use it"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "lectron-vortex-plus-nacs-to-ccs-500a",
+    "model": "Lectron Vortex Plus",
+    "cells": {
+     "power_at_500v": "250 kW at the published maximum current",
+     "current": "Up to 500 A",
+     "certification": "SGS-certified Vortex Plus with interlock, per Lectron",
+     "fit": "BMW-approved for eligible CCS1 BMWs with the required update at NACS Partner Superchargers"
+    }
+   },
+   {
+    "brand": "Amphenol",
+    "model": "HVCONT1001",
+    "url": "https://amphenolpcd.com.cn/products-detail/i-1270.html",
+    "cells": {
+     "power_at_500v": "190 kW on the air-cooled continuous rating",
+     "current": "380 A continuous with an air-cooled charger cable. Amphenol tested 500 A for 25 min with liquid cooling.",
+     "certification": "CSA certificate 80247580 for HVCONT1001",
+     "fit": "NACS DC charger to CCS1 where the automaker and network permit it",
+     "price": "$175.00 (EVolution EVS, 2026-12-19)"
+    }
+   },
+   {
+    "brand": "A2Z EV",
+    "model": "Typhoon Pro",
+    "url": "https://a2zev.com/products/nacs-ccs1?variant=44318422630600",
+    "cells": {
+     "power_at_500v": "150 kW on the continuous rating",
+     "current": "300 A continuous, 500 A maximum",
+     "certification": "CSA certificate 80259179 for the certified Typhoon Pro, per A2Z",
+     "fit": "NACS DC charger to CCS1 where the automaker and network permit it",
+     "price": "$143.65 holiday flash sale, regular $169.00 (A2Z, 2026-12-19)"
+    }
+   },
+   {
+    "brand": "LENZ",
+    "model": "NACS to CCS1 Adapter ADPT-13101",
+    "url": "https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations?variant=45666954674330",
+    "cells": {
+     "power_at_500v": "250 kW at the published maximum current",
+     "current": "500 A maximum",
+     "certification": "SGS-listed ADPT-13101, certificate SGSNA/25/GZ/00379X",
+     "fit": "NACS DC charger to CCS1 where the automaker and network permit it",
+     "price": "$129.99 (LENZ, 2026-12-19)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>If you drive a CCS1 EV and need an adapter for a NACS DC fast charger, look for UL 2252 certification on that exact DC adapter. Match the model number to a lab certificate or the maker’s explicit certification statement. Check your automaker’s adapter instructions and your chosen station’s access rules before comparing amps.</p><p>Multiply actual charging voltage by current and divide by 1,000 to get kilowatts. Tesla’s V3 datasheet rates the post for up to 500 V DC. Your car can charge at a lower voltage or request less current.</p><ul><li>Typhoon Pro at the V3 voltage ceiling. 300 A × 500 V ÷ 1,000 = 150 kW on the continuous rating.</li><li>Typhoon Pro at an illustrative 400 V. 300 A × 400 V ÷ 1,000 = 120 kW on the continuous rating.</li><li>Amphenol with an air-cooled charger cable at 400 V. 380 A × 400 V ÷ 1,000 = 152 kW on the continuous rating.</li><li>Amphenol’s continuous-rating advantage at 400 V. (380 A − 300 A) × 400 V ÷ 1,000 = 32 kW.</li><li>On a charger with a V4 cabinet, if the car is charging at 800 V. 300 A × 800 V ÷ 1,000 = 240 kW on a 300 A current basis.</li></ul><table><thead><tr><th>How you charge</th><th>What fits</th></tr></thead><tbody><tr><td>Eligible CCS1 BMW at a NACS Partner Supercharger</td><td>Get the Lectron Vortex Plus BMW specifies and install the required vehicle software update.</td></tr><tr><td>Another CCS1 EV at an eligible bring-your-own-adapter Supercharger</td><td>Use the DC adapter supplied by Tesla or your vehicle maker for that car.</td></tr><tr><td>NACS DC site and vehicle that both permit the Amphenol adapter</td><td>The HVCONT1001 has the higher documented continuous rating than the Typhoon Pro with an air-cooled cable.</td></tr></tbody></table><h2>Why 500 A peak is different from 300 A continuous</h2><p>A2Z publishes both ratings for the certified Typhoon Pro. At 400 V, 500 A × 400 V ÷ 1,000 = 200 kW at the maximum-current rating. That figure requires the car and station to deliver that combination within the adapter’s limits. A2Z says one temperature switch reduces charging and a second stops it. Lectron and LENZ publish an up-to-500 A figure. The 250 kW calculation in the table for each uses that maximum.</p><p>The Vortex Plus is the pick for eligible BMW owners because BMW names it for NACS Partner Supercharging with the required update. Lectron’s store price is {price:lectron-vortex-plus-nacs-to-ccs-500a}. The automatic cart offer was {after:lectron-vortex-plus-nacs-to-ccs-500a} when checked on 2026-12-13. LENZ advertises 12% off with SUPERCHARGE12 through December 21. Dealectric does not test units.</p><h2>Not recommended</h2><p>Skip the Lectron Vortex Plug if you need a UL 2252-certified adapter. Lectron describes that manual-latch model as designed to the standard and identifies the Vortex Plus as the model with SGS certification.</p>",
+  "sources": [
+   [
+    "Tesla V3 datasheet filed with Ridgeland. The charge-post output is rated for 0–500 V DC. Read 2026-12-19.",
+    "https://www.ridgelandsc.gov/pdfs/Planning-Commission-October-11th-2022-Agenda.pdf#page=3"
+   ],
+   [
+    "Tesla’s charging hardware presentation gives the V4 voltage range through 1,000 V. Read 2026-12-19.",
+    "https://cdn.ncwm.com/userfiles/files/Meetings/EVSE%20Training/2026/Presentations/Tesla%202026%20MD%20RSA%20Technical%20Conference%208_23_26.pdf#page=5"
+   ],
+   [
+    "A2Z’s certified Typhoon Pro variant, 300 A continuous, 500 A maximum, certificate 80259179, two temperature switches, and the U.S. store price of $143.65 on holiday flash sale from $169.00 regular. Read 2026-12-19.",
+    "https://a2zev.com/products/nacs-ccs1?variant=44318422630600"
+   ],
+   [
+    "EVLease lists the certified Typhoon Pro’s U.S. A2Z offer at $169 on 2026-12-19. Read 2026-12-19.",
+    "https://evlease.net/ev-chargers"
+   ],
+   [
+    "Amphenol’s manual gives the 380 A air-cooled rating and the 500 A liquid-cooled internal test for 25 minutes. Read 2026-12-19.",
+    "https://www.amphenolhps.com/u_file/spac952/2025-05/28/202505281428075146.pdf#page=1"
+   ],
+   [
+    "CSA certificate 80247580 names Amphenol HVCONT1001. Read by the measurement researcher on 2026-12-15 and reopened on 2026-12-19.",
+    "https://cdn.shopify.com/s/files/1/0341/3128/0005/files/Amphenol-Adapter-CSA-March-2025.pdf"
+   ],
+   [
+    "EVolution EVS lists the exact Amphenol part in stock at $175 and specifies 380 A continuous with an air-cooled cable. Read 2026-12-19.",
+    "https://www.evolutionevs.com/products/amphenol-nacs"
+   ],
+   [
+    "Lectron’s exact Vortex Plus, up to 500 A, SGS certification and U.S. store price. The cart observation is dated 2026-12-13. Maker page read 2026-12-19.",
+    "https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers"
+   ],
+   [
+    "BMW specifies the Vortex Plus and the vehicle software update for eligible NACS Partner charging. Read 2026-12-19.",
+    "https://www.bmwusa.com/all-electric/tesla-nacs-charging.html"
+   ],
+   [
+    "Tesla’s vehicle access and DC adapter supply rules for Supercharging. Policy read by the angle researchers on 2026-12-15 and support page reopened on 2026-12-19.",
+    "https://www.tesla.com/support/charging/supercharging-other-evs"
+   ],
+   [
+    "LENZ’s exact U.S. variant, $129.99 store price, December 21 offer end and 500 A maximum. Read 2026-12-19.",
+    "https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations?variant=45666954674330"
+   ],
+   [
+    "LENZ’s ADPT-13101 manual specifies 500 A maximum and SGS certificate SGSNA/25/GZ/00379X. Read 2026-12-19.",
+    "https://cdn.shopify.com/s/files/1/0560/5906/8570/files/NACS_to_CCS_IFU_v11-2026-1.pdf?v=1794706621"
+   ],
+   [
+    "UL Standards & Engagement identifies UL 2252 as the standard for adapters used with EV couplers. Read 2026-12-19.",
+    "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL2252_1_S_20250319"
+   ],
+   [
+    "Lectron’s Vortex Plug FAQ distinguishes its design-standard claim from SGS certification of the Plus. Read 2026-12-19.",
+    "https://ev-lectron.com/products/lectron-vortex-plug-tesla-supercharger-nacs-to-ccs-adapter"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Separate continuous-current ratings and timed 500 A limits for Lectron Vortex Plus and LENZ ADPT-13101. Checked both maker pages, exact-model manuals and named road-test coverage on 2026-12-19. https://images.thdstatic.com/catalog/pdfImages/85/85210482-e052-4669-a482-9a19c6489d8f.pdf#page=6 https://cdn.shopify.com/s/files/1/0560/5906/8570/files/NACS_to_CCS_IFU_v11-2026-1.pdf?v=1794706621 https://www.evchargerreviews.net/best-nacs-to-ccs1-adapters/",
+  "Amazon US new-offer prices for the A2Z, LENZ and Amphenol listings. The listing checker returned titles without usable prices on 2026-12-19. https://www.amazon.com/dp/B0DDCX4V6F https://www.amazon.com/dp/B0F4Q3DH1F https://www.amazon.com/dp/B0GLFNZ5S6"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "NACS CCS adapter 300 amps continuous 500 amps peak Tesla supercharger adapter current rating temperature",
+  "Tesla V3 supercharger 500 volt maximum V4 cabinet 1000 volt Tesla official"
+ ],
+ "query": "Will a NACS to CCS adapter rated 300 amps continuous cap my car at 150 kW on a Tesla Supercharger?",
+ "verified_changes": 3,
+ "verified_removed": 1,
+ "program_rows": [],
+ "amazon_links": [
+  {
+   "row": "Amphenol HVCONT1001",
+   "brand": "Amphenol",
+   "model": "HVCONT1001",
+   "asin": null
+  },
+  {
+   "row": "A2Z EV Typhoon Pro",
+   "brand": "A2Z EV",
+   "model": "Typhoon Pro",
+   "asin": null
+  },
+  {
+   "row": "LENZ NACS to CCS1 Adapter ADPT-13101",
+   "brand": "LENZ",
+   "model": "NACS to CCS1 Adapter ADPT-13101",
+   "asin": null
+  }
+ ],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 1,
+ "gate": {
+  "date": "2026-12-19",
+  "pass": true,
+  "g": 968
+ }
+}
