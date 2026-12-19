@@ -55,6 +55,14 @@ JST; keychain item `iproyal-isp-proxy`, account barrryyao@gmail.com via Google s
   JP shop.
 - Agent Chrome uses it through `--proxy-server` in agent-vault's `chrome_args`, so every launch picks it up; the
   plain-HTTP cart checks (`codecheck.py`, `shopperread.py`) pick it up through `usproxy.apply()` in `codesweep.py`.
+- **Load on the proxy (12-19, after IPRoyal's "nearing the usage thresholds" alert of 12-18).** Two leaks were cut.
+  First, `apply()` set `HTTPS_PROXY` for the store check's whole process tree, so the Claude and Codex agents'
+  model traffic (api.anthropic.com, the Codex backend on chatgpt.com, api.openai.com) went through the proxy as well.
+  `NO_PROXY` now sends those hosts direct, while Agent Chrome, which uses `--proxy-server`, still exits in the US.
+  Second, the relay refuses 41 hosts with a 403 before any tunnel opens: ad and analytics pixels, Instafeed and Loox
+  widgets, Shopify's telemetry endpoints and Chrome's background beacons (`BLOCK` in `relay.py`). Never list a
+  network's tracking, a store's own domain or a discount-popup tool there. Every 15 minutes the log shows a `stats`
+  line with upstream tunnels and blocked requests per host.
 - `python3.12 tools/usproxy/ctl.py status|on|off|restart`. `restart` relaunches Agent Chrome and refuses while a
   routine script runs. Switch **off** when the Mac is back in the US or the order expires (a lapsed proxy fails every
   read), then restart Agent Chrome.
