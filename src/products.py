@@ -14432,6 +14432,23 @@ PRODUCTS = [
  "fit": 'Group 31 installations with at least 10 A of charging current available on cold mornings.',
  "caveats": ['The heater requires a connected charger.']},
 
+{"slug": 'ugreen-magflow-qi2-25w-2-in-1-folding-stand-55960',
+ "brand": 'UGREEN',
+ "program": 'cj:ugreen',
+ "category": 'wireless-charger',
+ "name": 'UGREEN MagFlow 2-in-1 Magnetic Wireless Charger (Qi2 25W, MagSafe-Compatible)',
+ "model": 'W752 (SKU 55960)',
+ "url": 'https://us.ugreen.com/products/ugreen-25w-magnetic-iphone-charger-apple-watch',
+ "price": 59.99,
+ "list_price": 59.99,
+ "verified": '2026-12-19',
+ "specs": [('Phone charging', 'Qi2-certified magnetic charging, up to 25 W'), ('iPhone speeds', 'Up to 25 W on eligible iPhone 16 and 17 models running iOS 26 or later. The iPhone Air, 16 and 16 Pro can charge below 25 W. MagSafe iPhone 12–15 models get up to 15 W.'), ('Simultaneous charging', 'Two devices wirelessly, a phone and a compatible earbud case at up to 5 W. A third device can draw up to 5 W from USB-C.'), ('Maximum combined output', '35 W across both wireless pads and the USB-C output'), ('Design', 'Adjustable magnetic stand that folds for travel'), ('Cooling', 'Passive cooling with ThermalGuard temperature monitoring'), ('Wall power', '45 W or higher USB-C PD adapter for full output, sold separately'), ('In the box', 'Charging stand, 1 m USB-C to USB-C cable, and manual'), ('US store price', '$59.99. UGREEN advertised $30.00 with the limited-time code UL55960 on 2026-12-19.'), ('Delivery', 'UGREEN estimated delivery within five days.')],
+ "warranty": 'UGREEN US covers defects in materials or workmanship for two years from delivery and requires proof of purchase. Policy read 2026-12-19.',
+ "returns": 'UGREEN US accepts refund requests within 30 calendar days of delivery. The store offers refunds only. For change-of-mind returns, the buyer pays return shipping and the store keeps the original shipping charge. Policy read 2026-12-19.',
+ "summary": 'This folding MagFlow stand charges an eligible iPhone at up to 25 W and a wireless earbud case at up to 5 W, with a separate 5 W USB-C output for a third device. Rubén Castro of WikiVersus reported that an iPhone 16 Pro Max went from 0% to 50% in about 30–32 minutes.',
+ "fit": 'It suits iPhone and AirPods owners who want a stand for a desk or nightstand that folds for travel. Shoppers who also charge an Apple Watch every night may prefer the UGREEN MagFlow 3-in-1 Foldable Magnetic Wireless Charger (55964), which includes an Apple Watch charging pad and a 45 W wall adapter.',
+ "caveats": ['Full output calls for a 45 W or stronger wall adapter purchased separately. The side USB-C port can power a separately purchased Apple Watch charging puck.', 'The earbud case needs to support Qi wireless charging. UGREEN recommends a MagSafe or UGREEN magnetic case if the phone is used with a case.', 'Jonas Ekelund of Lyd & Bilde found that he had to tilt the phone up to make room for his earbud case on the lower pad.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
