@@ -14270,6 +14270,23 @@ PRODUCTS = [
  "fit": 'It suits someone who types and games at the same desk and wants mechanical contact and adjustable magnetic actuation from the same installed switches. Players who want key depth to control steering or throttle should pick the Keychron Q1 HE 8K for its Gamepad Analog mode.',
  "caveats": ['Lofree showed the wired Space Gray model available to order on 2026-12-19 and quoted 2–5 days before dispatch.', 'The wired box contains the keyboard and a USB-C cable. The 2.4 GHz receiver, seven spare keycaps, keycap puller and carry case are included with Tri-Mode. The Prism palm rest is sold separately.', 'Notebookcheck found the Nexus tactile bump subtle on its Tri-Mode review unit. The keyboard shortcut cycles profiles, and changing the sensing mode within a profile requires the Lofree Hub web driver.']},
 
+{"slug": 'ddpai-z100-pro-front-rear',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z100 Pro Dash Cam, 4K wide front + 2K telephoto + 4K rear',
+ "model": 'Z100 Pro Front & Rear',
+ "url": 'https://www.ddpai.com/en-us/products/z100-pro?variant=53154622112031',
+ "price": 249.0,
+ "list_price": None,
+ "verified": '2026-12-19',
+ "specs": [('Views recorded together', 'Three road views: wide-angle front, forward telephoto and rear.'), ('Front wide-angle', '3840 × 2160 with the rear camera connected. DDPAI lists 25 and 30 fps wide-front modes. The lens is 135° with a fixed f/1.6 aperture.'), ('Front telephoto', '2560 × 1440 at 25 fps, with a 28° field of view and fixed f/1.6 aperture.'), ('Rear camera', '3840 × 2160 at 25 fps, with a 135° field of view and fixed f/1.6 aperture.'), ('Sensors and HDR', 'DDPAI lists 8 MP Sony STARVIS 2 IMX678 sensors for the wide front and rear. Its Pro-specific comparison specifies HDR for both front views.'), ('Parking recording', 'Time-lapse records at a low frame rate with the telephoto off. Collision Wake-up starts both front lenses after an impact. The manual specifies a photo and a 30-second video in this mode.'), ('Parking power', 'A compatible fuse-box or OBD hardwire kit supplies power with the ignition off. The camera shuts down at the configured vehicle-battery voltage threshold.'), ('US kit and parking prices', '$249 for Front & Rear or $269 for the bundle with a hardwire kit. DDPAI lists the compatible fuse-tap and OBD kits at $29.99 each when bought separately. A microSD card is also required.'), ('Recording storage', 'Separate U3-or-faster microSD card, up to 512 GB.')],
+ "warranty": 'DDPAI’s US store gives the dash cam a one-year limited warranty from receipt and covers accessories for three months. The buyer pays to send the unit in for warranty service, and DDPAI pays to ship it back. Policy read 2026-12-19.',
+ "returns": 'DDPAI’s written US policy gives buyers 14 days from delivery to request a refund or exchange for an unused item in its original packaging with proof of purchase. Buyers must email ecommerce@ddpai.com before shipping. Buyer-initiated returns can incur return shipping and customs costs. The product page displays a 30-day money-back badge, so buyers relying on that guarantee should ask DDPAI for its terms. Pages read 2026-12-19.',
+ "summary": 'The DDPAI Z100 Pro Front & Rear records a 4K wide view ahead, a narrower 1440p view for distant details ahead, and a 4K view behind at the same time. The $249 kit includes both camera units, with a separate microSD card required for recording and a hardwire kit required for ignition-off parking recording.',
+ "fit": 'This kit suits drivers who want a dedicated telephoto view of traffic ahead and 4K footage behind. Drivers who are satisfied with 1080p telephoto and rear footage can save $80 with the $169 DDPAI Z100 Front & Rear.',
+ "caveats": ['The box includes the front and rear cameras, GPS dock, 3.5 m front power cable, 6 m rear cable, 3.5 A car charger, pry tool, adhesive, electrostatic sticker and manual.', 'The $249 kit excludes the microSD card, parking hardwire kit and 4G GPS Dock Pro. Remote 4G features require the separate dock and a SIM.', 'Both front lenses have fixed apertures. DDPAI’s plate-distance claims come from controlled conditions, and plate legibility varies with lighting, weather, speed and installation.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
