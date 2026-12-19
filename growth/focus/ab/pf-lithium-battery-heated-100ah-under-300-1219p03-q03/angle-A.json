@@ -1,0 +1,201 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the '−4°F / −22°F minimum charging temperature' figures in its table are the coldest temperature at which the heater will run, not the temperature at which the cells take charge: every heated 100 Ah pack under $300 warms its cells first and only starts charging at 41°F (Redodo), 42.8°F (SunGold) or 50°F (Power Queen). The same results also never say that only one of them, the Power Queen 12V 100Ah Dual-Mode Group 24 ($272.15), can do that warm-up from its own charge (app preheat when it is above 20% charge) before a charger is plugged in; every other pack heats only while a charger supplies at least 10–15 A.",
+ "standout": 3,
+ "standout_why": "I compared against the cited pages and the top uncited results. Off Grid Ninja (cited) states that Redodo's heater 'runs on charging current' and needs 15 A, and that Redodo heats from 32°F to 41°F. It gives Renogy's −22°F only as a 'charge range' and never explains it. It does not cover Power Queen's Dual-Mode pack or any battery-powered preheat. Power Queen's self-heating Group 31 page (cited, from the store's search feed; the product page itself returned HTTP 429) says 'automatic heating below 41°F' and '4000 cycles at 100% DOD', with no mention of preheating without a charger. Redodo's page (cited, from the store search feed) gives 32°F/41°F and '4000 deep cycles (@100% DOD)'. The Off Grid Power Depot SunGold page (cited) gives on 33.8°F, off 42.8°F, '≥4000 (0.2C, 77F, 80% DOD)' and a 50 A recommended discharge behind its '100A' BMS. The Z1Power page (cited) returned 404. The Homebackupco Renogy page (rank 5) did not resolve (DNS error). The LiTime results (ranks 8 and 9) are LiHeat dual-mode packs, but LiTime's store prices them at $409.99 and $469.99, above $300. So the rivals have parts of the heater picture for single brands. None puts the charge-resume temperatures side by side, explains what the −4°F or −22°F numbers mean, notes that cycle counts are rated at different depths of discharge with no end-of-life capacity given, or names the one dual-mode pack under $300.",
+ "decides": "It changes ChatGPT's pick. ChatGPT chose the Power Queen Group 31 self-heating pack ($255.14) and Redodo ($259.99) on '−4°F minimum charging temperature' and '10 A needed for heating'. Once the figures are on one basis, all the packs under $300 behave alike while a charger is connected: they heat at 32–41°F and charge at 41–50°F. They split on whether the battery can warm itself before a charger arrives. The Power Queen Dual-Mode Group 24 ($272.15, $17.01 more than the Group 31) is the only one under $300 that can, which matters for solar or alternator setups where no charger is running at dawn. That backs the cluster map's top pick. Redodo ({after:redodo-12v-100ah-self-heating-lifepo4}, charger-only, 15 A minimum per Off Grid Ninja) stays the lowest price through our link for buyers who always charge from shore power or a generator. LiThink Group 24 ($279.99) wins on continuous current (150 A, so roughly 1,620 W of inverter against roughly 1,080 W for 100 A packs), but its page publishes no heating thresholds.",
+ "candidates": [
+  "Power Queen 12V 100Ah Dual-Mode Self Heating Group24",
+  "Power Queen 12V 100Ah Self-Heating (Group 31)",
+  "Redodo 12V 100Ah Self-Heating",
+  "LiThink 12V 100Ah Group 24 Self-Heating 150A",
+  "SunGold Power 12V 100Ah LiFePO4 Bluetooth Self-Heating (LFP12-100A)",
+  "BLUETTI B1210",
+  "Vatrer 12V 100Ah Group 24 Heated",
+  "LiTime LiHeat 12V 100Ah Group 24 Dual-Mode (over $300)",
+  "Renogy Core Mini 12V 100Ah DuoHeat (over $300)"
+ ],
+ "findings": [
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24",
+   "label": "Price, Power Queen US store, one battery",
+   "value": "$272.15 (compare-at $1,842.36), in stock",
+   "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24 LiFePO4 Battery | For RV, Boats, and Solar Home Systems",
+   "read": "2026-12-19",
+   "note": "Read through storecheck.py's store search feed for ipowerqueen.com. The product page and the product endpoint returned HTTP 429 all day, so variant IDs and heater wattage could not be read."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24",
+   "label": "Heating modes (maker)",
+   "value": "Two modes: automatic heating below 41°F (5°C), or 'manual App preheating before you charge'",
+   "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24 LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "Quoted from the product description in the store search feed. Heater wattage is given only as 'upgraded high-power heating elements'."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24",
+   "label": "Heating conditions, both modes (maker press release)",
+   "value": "Auto mode: starts below 41°F (5°C) if the charging current is at least 10 A, runs on charger power, stops at 50°F (10°C), then charging resumes. App mode: available above 20% state of charge, runs on the battery's own stored energy with no charger. 100 A BMS, 1,280 Wh, about 22.7 lb.",
+   "source": "https://www.manilatimes.net/2026/11/26/tmt-newswire/globenewswire/power-queen-launches-12v-100ah-dual-mode-self-heating-group-24-lithium-battery-to-address-cold-weather-marine-charging-challenges/2478698",
+   "source_title": "Power Queen Launches 12V 100Ah Dual-Mode Self-Heating Group 24 Lithium Battery to Address Cold-Weather Marine Charging Challenges (GlobeNewswire, 2026-11-26)",
+   "read": "2026-12-19",
+   "note": "This is the maker's own announcement, so the figures are the maker's claims. I used it because the product page was rate-limited (HTTP 429). Peak current, cycle life and warranty are not in the release."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Self-Heating (Group 31)",
+   "label": "Price and maker specs",
+   "value": "$255.14 (compare-at $1,672.64). 100 W heating pad, automatic heating below 41°F (5°C), heating takes 30–100 minutes depending on temperature, 100 A BMS, 1,280 Wh / 1,280 W, 'over 4000 cycles at 100% Depth of Discharge', Group 31 (13 × 6.77 × 8.43 in), IP65",
+   "source": "https://ipowerqueen.com/products/products-power-queen-12v-100ah-self-heating-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Self-Heating Deep Cycle Lithium Battery",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed; the product page returned 429. Heating runs only from the charger: no battery-powered mode is mentioned in the description or in Charged Reviews' summary of the manual, which also gives a 10 A minimum for heating and a 50°F stop."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Self-Heating (Group 31)",
+   "label": "Heating stop and charge-resume point (maker manual, via aggregator)",
+   "value": "Heats from −4°F to 41°F (−20°C to 5°C); heating stops at 50°F (10°C), then the battery charges. 10 A minimum charge current for heating. 4,000 cycles at 100% DoD, 6,000 at 80%, 15,000 at 60%, with no end-of-life capacity published. 100 A continuous, 280 A for 5 s.",
+   "source": "https://chargedreviews.com/batteries/power-queen-p12v100-100-heat-he-4-a100",
+   "source_title": "Power Queen 12V 100Ah Self-Heating Deep Cycle Lithium Battery · P12V100-100-HEAT-HE-4-A100 (Charged Reviews)",
+   "read": "2026-12-19",
+   "note": "This aggregator compiles Power Queen's own page and manual and tests nothing, so every figure here is the maker's claim. The original manual PDF loaded but was over 10 MB and could not be parsed."
+  },
+  {
+   "product": "Redodo 12V 100Ah Self-Heating",
+   "label": "Heating window, cutoffs and cycle basis (maker)",
+   "value": "100 W dual heating pads. Heating starts below 32°F (0°C) and stops at 41°F (5°C), where charging resumes. Discharge stops below −4°F. 100 A BMS. '4000 deep cycles (@100% DOD)'. 23.32 lb. Store price $259.99 (compare-at $1,839.99).",
+   "source": "https://www.redodopower.com/products/self-heating-redodo-12v-100ah-lithium-battery",
+   "source_title": "【Xmas Sale】Redodo 12V 100Ah Self-Heating Lithium Battery | For RV, Boats, and Solar Home Systems",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed; the product page returned 429. No battery-powered heating mode is described. The price through our link is in our record (DLECT10, $234.00, cart-tested 2026-12-16)."
+  },
+  {
+   "product": "Redodo 12V 100Ah Self-Heating",
+   "label": "Minimum charger current for heating (rival page)",
+   "value": "'needs at least 15A'; 'The heater runs on charging current'",
+   "source": "https://offgridninja.com/blog/best-100ah-lifepo4-batteries",
+   "source_title": "Best 100Ah LiFePO4 Batteries (2026): 11 Real Picks in 12V, 24V and 48V, Priced Today | Off Grid Ninja",
+   "read": "2026-12-19",
+   "note": "This figure is already on a cited rival page. I could not confirm 15 A on Redodo's own page because its product page was rate-limited."
+  },
+  {
+   "product": "LiThink 12V 100Ah Group 24 Self-Heating 150A",
+   "label": "Price and maker specs",
+   "value": "$279.99 (compare-at $1,999.96). 150 A BMS, '550A Surge Support' (no duration given), Bluetooth, IP65, 1,280 Wh, 'designed for 4,000+ cycles' (no depth of discharge or end capacity stated), about 22.7 lb. Self-heating described only as 'Supports safer charging in cold-weather conditions'.",
+   "source": "https://lithink.com/products/12v-100ah-group-24-lifepo4-battery",
+   "source_title": "LiThink 12V 100Ah Group 24 LiFePO4 Battery with 150A BMS, Bluetooth & Self-Heating — for RVs, Marine & Solar",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed; the product page returned 429. Inverter sizing: 150 A × 12 V × 0.9 ≈ 1,620 W, against about 1,080 W for the 100 A packs."
+  },
+  {
+   "product": "LiThink 12V 100Ah (Bluetooth, self-heating, earlier 120 A unit)",
+   "label": "Measured heater power and heating window (named reviewer)",
+   "value": "About 117 W heater draw. Below 0°C it heats before charging. From 0–5°C it heats and charges together. Heating stops around 15°C (59°F). The cells went from about 5°C to 15°C in roughly 13 minutes at about 0°C outside, on a 10 A charger.",
+   "source": "https://lithink.de/en/blogs/user-stories/lithink-12v-100ah-lifepo-test-heating-capacity-bms",
+   "source_title": "LiThink 12V 100Ah Review: Heating, Capacity and BMS (lithink.de, 2026-10-16)",
+   "read": "2026-12-19",
+   "note": "Reported from YouTuber Krzysiek Raus's test video and hosted on LiThink's German blog. The tested unit had a 120 A BMS, not the current 150 A Group 24, so treat this as indicative for the Group 24. The article does not say whether heating works without a charger."
+  },
+  {
+   "product": "LiThink 12V 100Ah TM",
+   "label": "Heater power source and cycle basis (named reviewer, maker figures)",
+   "value": "Heater runs on the incoming charge source, up to 8 A. Warms the cells to 15°C before normal charging. Maker claims: more than 5,000 cycles at 100% DoD, more than 8,000 at 70%, more than 15,000 at 40%. Measured 104.45 Ah / 1,338.6 Wh on average over five runs at 20–40 A.",
+   "source": "https://charge-test.com/lithink-12v-100ah-tm-review-capacity-tested-bluetooth-self-heating/",
+   "source_title": "LiThink 12V 100Ah TM Review: Capacity Tested, Bluetooth & Self-Heating - Charge-Test (Michael Barton, 2026-10-07)",
+   "read": "2026-12-19",
+   "note": "This is the sister TM model, not the Group 24. Capacity was measured; the heating and cycle figures are the maker's specs and were not tested."
+  },
+  {
+   "product": "SunGold Power 12V 100Ah LiFePO4 Bluetooth Self-Heating (LFP12-100A)",
+   "label": "Price and heating window (maker store)",
+   "value": "$295.00 (compare-at $1,456.00). Heating starts when the core temperature drops below 33.8°F (1°C) and stops at 42.8°F (6°C). 100 A BMS. '4000+ deep cycles' (no basis given on this page). 5-year warranty.",
+   "source": "https://sungoldpower.com/products/12v-100ah-lifepo4-deep-cycle-lithium-battery-bluetooth-self-heating",
+   "source_title": "12V 100AH LiFePO4 Deep Cycle Lithium Battery / Bluetooth /Self-heating / IP65",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed. Sun Gold Power is a program brand (awin:sungoldpower), but we have no record for this SKU yet."
+  },
+  {
+   "product": "SunGold Power 12V 100Ah LiFePO4 Bluetooth Self-Heating (LFP12-100A)",
+   "label": "Cycle basis and real discharge rating (cited rival page)",
+   "value": "Cycle life '>=4000 (0.2C, 77F, 80% DOD)'. 'recommended discharge 50A; peak 200A (15s+/-2s)' behind a '100A' BMS. Charge and discharge range −4°F to 113°F / 131°F.",
+   "source": "https://offgridpowerdepot.com/products/12v-100ah-lifepo4-deep-cycle-lithium-battery-bluetooth-self-heating/",
+   "source_title": "12V 100Ah Self-Heating LiFePO4 | SunGold Power LFP12-100A",
+   "read": "2026-12-19",
+   "note": "Its 4,000 cycles are at 80% DoD, while Power Queen's and Redodo's 4,000 are at 100% DoD, so the same headline count is a lighter test for SunGold. Its '−4°F charging' is the same ambient figure as the others; the cells still wait for the 42.8°F heater stop."
+  },
+  {
+   "product": "BLUETTI B1210",
+   "label": "Price and heating (maker)",
+   "value": "US$279.00 (was US$299.00). Self-heating film activates below 0°C (32°F) and keeps the battery near 25°C (77°F). Requires 'a steady power input'. No heater wattage, minimum current, cycle life or discharge rating on the page.",
+   "source": "https://www.bluettipower.com/products/lifepo4-lithium-batteries",
+   "source_title": "BLUETTI B4810 / B1232 / B1210 Lithium Deep Cycle Batteries for RV/Marine",
+   "read": "2026-12-19",
+   "note": "Our record shows $265.05 through the link with DEALECTRIC (cart-tested 2026-12-16). Under $300."
+  },
+  {
+   "product": "LiTime LiHeat 12V 100Ah Group 24 Dual-Mode",
+   "label": "Price today and cycle basis (why it is left out)",
+   "value": "$409.99 store price. Dual-mode: 'Automatically warm the battery while plugged in, or preheat with battery power before charging'. '4000+ cycles@100%DOD'; LiTime's 100 Ah LiHeat line lists '4000 Cycles at 100% DOD, 6000 Cycles at 80% DOD, 15,000 Cycles at 60% DOD'.",
+   "source": "https://www.litime.com/products/12v-100ah-group-24-bluetooth-self-heating-battery",
+   "source_title": "LiTime LiHeat® 12V 100Ah Group 24 Dual-Mode Self Heating Lithium Battery",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed. Our record has $348.50 through the link (15% cart sale), still over $300, so it is the dual-mode pack just outside the line. The cited result 9 is this product."
+  },
+  {
+   "product": "general",
+   "label": "Energy a battery-powered preheat uses (LiTime figures, reviewer arithmetic)",
+   "value": "LiTime quotes 70–90 minutes from 14°F and 100–150 minutes from −4°F for its 100 W pads. The Camping Nerd puts that at about 117 Wh at the quick end (about 9% of 1,280 Wh) and about 250 Wh at the slow end. LiTime's self-powered mode needs the battery above 20% charge.",
+   "source": "https://thecampingnerd.com/self-heating-lithium-rv-batteries/",
+   "source_title": "Self-Heating Lithium Batteries: How RVers Charge Below Freezing | The Camping Nerd",
+   "read": "2026-12-19",
+   "note": "Arithmetic check: 100 W × 70 min = 117 Wh, and 100 W × 150 min = 250 Wh, so a self-powered preheat costs about 9–20% of a 1,280 Wh pack. Power Queen does not publish its Dual-Mode heater wattage, so this is the closest sourced analogue, not a Power Queen figure."
+  },
+  {
+   "product": "general",
+   "label": "What '−4°F' means in these specs",
+   "value": "−4°F is the discharge floor ('Battle Born, LiTime and Redodo all put the discharge floor at -4°F'). Below freezing, charging is either blocked or done only after the heater has run.",
+   "source": "https://thecampingnerd.com/self-heating-lithium-rv-batteries/",
+   "source_title": "Self-Heating Lithium Batteries: How RVers Charge Below Freezing | The Camping Nerd",
+   "read": "2026-12-19",
+   "note": "This supports the footnote for the table: ChatGPT's 'Min. charging temperature −4°F' column is the heater's or discharge's ambient floor. On the makers' own figures, the cells start charging at 41°F (Redodo), 42.8°F (SunGold) or 50°F (Power Queen, LiTime)."
+  },
+  {
+   "product": "Renogy Core Mini 12V 100Ah DuoHeat",
+   "label": "Price at the maker today (why it is left out)",
+   "value": "$356.99 (compare-at $1,315.99)",
+   "source": "https://www.renogy.com/products/duoheat-tech-core-mini-12v-100ah-lithium-iron-phosphate-battery",
+   "source_title": "Mini Size 12V 100Ah DuoHeat Tech Lithium Iron Phosphate Battery",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed. ChatGPT's $299.88 was from Prepper Hideout, a third-party seller I did not open. Off Grid Ninja lists 5,000 cycles at 80% DoD and a '-22°F to 131°F' charge range, and gives no heater mechanism."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Group 24 Dual Purpose Marine (self-heating)",
+   "label": "Price today (just over the line)",
+   "value": "$304.49",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-100ah-group24-dual-purpose-marine-lithium-battery",
+   "source_title": "Power Queen 12V 100Ah Group 24 Dual Purpose Marine LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "Read through the store search feed. Self-heating, $4.49 over $300; Power Queen has no code today. Redodo's 12V 100Ah Group 27 Dual Purpose with auto-heating is $329.99 (same feed, redodopower.com), so it is also out."
+  }
+ ],
+ "unsourced": [
+  "Power Queen Dual-Mode Group 24 heater wattage, cycle-life basis (DoD and end capacity), peak current and warranty: the product page and its .json endpoint returned HTTP 429 every time on 2026-12-19, through both WebFetch and storecheck.py product. The store search feed and the maker press release omit these figures.",
+  "Power Queen's statement that a 14.6 V 10 A charger is 'not suitable' for the heated pack and that 20 A is recommended. It appeared only in a search snippet; I could not open the product page (429), and the manual PDF was over 10 MB and unreadable.",
+  "BLUETTI B1210 cycle life '6,000 cycles @ 70% capacity' (an end-of-life figure, unlike the others' DoD figures) and '100A Max' discharge with '300A @8 s'. I read these only on a UK retailer page (dynamicsounds.co.uk). bluettipower.com does not list them, and both B1210 manual PDFs (cdn.shopify.com and s4.bluettipower.com) could not be parsed.",
+  "LiThink Group 24 heating start/stop temperatures and minimum charge current: the store search text says only 'Self-Heating', and the product page returned 429.",
+  "Vatrer 12V 100Ah Group 24 Heated: today's price and its heater figures. The Vatrer store search returned HTTP 403 and the product pages returned 429. Our record from 2026-12-16 has $299.99, or $289.99 on a first order.",
+  "LiTime 'LiHeat Dual-Mode Self Heating Best Lithium Battery for Winter' shows 'from $209.99' in the store feed, but I could not read which capacity variants it holds or whether a 12V 100Ah variant is under $300 (the product endpoint returned 429).",
+  "Z1Power 12V 100Ah Self-Heating: the cited URL returned 404, and no Amazon listing for the exact item turned up in amzcheck.py search.",
+  "Redodo's 15 A minimum heating current on Redodo's own page: rate-limited, so it is sourced only from Off Grid Ninja.",
+  "An end-of-life capacity (80% or 70% retained) behind any of the under-$300 cycle ratings: none of the Power Queen, Redodo, LiThink or SunGold pages I read states one; they give only depth of discharge.",
+  "Any named reviewer's measured warm-up time or heating energy for the Power Queen Dual-Mode or the Redodo self-heating pack: none found."
+ ],
+ "_meta": {
+  "model": "opus",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 13,
+  "cost_usd_list": 5.046611499999999
+ }
+}

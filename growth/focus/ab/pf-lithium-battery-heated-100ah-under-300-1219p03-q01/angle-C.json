@@ -1,0 +1,160 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the heater in Redodo's self-heating 12V 100Ah needs at least 15 A of charge current, more than the 10 A that Redodo's own $59.99 14.6V 10A charger puts out, so a buyer who pairs those two Redodo products gets no cold-weather charging (Redodo's 20 A charger does reach it). Power Queen's Dual-Mode Group 24, LiThink's Group 24 and Power Queen's Group 31 start heating at 10 A, and the Dual-Mode can also preheat from its own charge when it is above 20%, so its cold charging does not depend on the charger at all.",
+ "standout": 2,
+ "standout_why": "I compared against the pages ChatGPT cited. Off Grid Ninja (best-100ah-lifepo4-batteries, 2026-12-13) gives Redodo's 15 A heater minimum, the 'not for engine starting' exclusion and Renogy's 4S4P limit. It does not match those thresholds to any charger, does not cover the Power Queen Dual-Mode, and has no mixing rule. ChatGPT's own answer already gives '10A versus Redodo's reported 15A'. The SunGoldPower page at Off Grid Power Depot says a bank needs batteries of the same model and age, so the mixing point is partly covered. The Z1Power URL ChatGPT cited returns HTTP 404 today. No cited page says that Redodo's own 10 A charger falls below its heater threshold, that Redodo's FAQ says not to wire its self-heating pack in series or parallel with its other battery types, that the Power Queen Dual-Mode can preheat from its own charge above 20% SOC, or that the Power Queen Group 31 self-heating pack cannot take Power Queen's Bluetooth module.",
+ "decides": "This supports the map's top pick. The Power Queen Dual-Mode G24 ($272.15, Power Queen store, 2026-12-19) is the only pack under $300 whose cold charging does not depend on the charger delivering a minimum current: it heats from 10 A of charger current, or it preheats from its own charge when above 20% SOC (Power Queen press release). The Redodo row ({after:redodo-12v-100ah-self-heating-lifepo4}) stays in, but its text must say to pair it with a charger of at least 15 A, such as Redodo's 14.6V 20A charger (redodo-14-6v-20a-lifepo4-charger), not the 10 A one, and not to wire it in series or parallel with Redodo's non-heated or low-temperature 100Ah packs. LiThink G24 ($279.99) heats from 10 A and its page names alternator and DC-DC charging, which helps it as a vehicle-charged pick. The Power Queen Group 31 ($255.14), which ChatGPT picked, heats only from a charger and cannot take Bluetooth.",
+ "candidates": [
+  "Power Queen 12V 100Ah Dual-Mode Self-Heating Group 24",
+  "Power Queen 12V 100Ah Self-Heating (Group 31)",
+  "LiThink 12V 100Ah Group 24 Self-Heating 150A",
+  "Redodo 12V 100Ah Self-Heating",
+  "Vatrer 12V 100Ah Group 24 Heated",
+  "BLUETTI B1210 12.8V 100Ah",
+  "SunGoldPower LFP12-100A 12V 100Ah Self-Heating Bluetooth (rival)"
+ ],
+ "findings": [
+  {
+   "product": "Redodo 12V 100Ah Self-Heating",
+   "label": "Required minimum charge current for heating",
+   "value": "≥15 A",
+   "source": "https://www.redodopower.com/products/self-heating-redodo-12v-100ah-lithium-battery",
+   "source_title": "Redodo 12V 100Ah Self-Heating Deep Cycle Lithium Battery",
+   "read": "2026-12-19",
+   "note": "From the maker's US spec table. The store returned HTTP 429 to direct requests, so I read the page text through the r.jina.ai reader. Same page: heating range -4°F to 41°F, heats about 30–60 min from 14°F, recommended charge 14.4 V ±0.2 V at 20 A (0.2C), store price $259.99. 15 A × 14.4 V ≈ 216 W of charger output needed before the heater runs."
+  },
+  {
+   "product": "Redodo 12V 100Ah Self-Heating",
+   "label": "Mixing exclusion (series/parallel)",
+   "value": "Redodo FAQ: 'We do not recommend series-parallel connection of different battery types.' Stacked batteries must be the same brand, BMS, type and capacity and bought within about one month of each other. Max 4P4S.",
+   "source": "https://www.redodopower.com/products/self-heating-redodo-12v-100ah-lithium-battery",
+   "source_title": "Redodo 12V 100Ah Self-Heating Deep Cycle Lithium Battery",
+   "read": "2026-12-19",
+   "note": "This FAQ answer is given to the question of mixing the self-heating pack with a low-temp pack. It rules out mixing this pack with Redodo's non-heated or low-temp-cutoff 100Ah models (several of which Dealectric lists) in one bank."
+  },
+  {
+   "product": "Redodo 12V 100Ah Self-Heating",
+   "label": "Maker-stated exclusions",
+   "value": "Not suitable as a starter battery or golf cart battery, or for high-power loads such as water pumps, electric jacks, elevator lifts, pool vacuums or mowers",
+   "source": "https://www.redodopower.com/products/self-heating-redodo-12v-100ah-lithium-battery",
+   "source_title": "Redodo 12V 100Ah Self-Heating Deep Cycle Lithium Battery",
+   "read": "2026-12-19",
+   "note": "Off Grid Ninja already states the engine-starting and golf-cart exclusion."
+  },
+  {
+   "product": "Redodo 14.6V 10A LiFePO4 Battery Charger",
+   "label": "Output current (falls below the self-heating pack's 15 A heater minimum)",
+   "value": "10 A at 14.6 V; $59.99",
+   "source": "https://www.redodopower.com/products/redodo-14-6v-10a-lifepo4-battery-charger",
+   "source_title": "Redodo 14.6V 10A LiFePO4 Battery Charger",
+   "read": "2026-12-19",
+   "note": "Read with storecheck search (Shopify suggest endpoint): 'output current of 10A'. 10 A < 15 A, so by Redodo's own figures this charger cannot start the self-heating pack's heater below 32°F. Dealectric lists this charger as redodo-14-6v-10a-lifepo4-charger."
+  },
+  {
+   "product": "Redodo 14.6V 20A LiFePO4 Battery Charger",
+   "label": "Output current (meets the 15 A heater minimum)",
+   "value": "20 A at 14.6 V; $82.99",
+   "source": "https://www.redodopower.com/products/redodo-14-6v-20a-lifepo4-battery-charger",
+   "source_title": "Redodo 14.6V 20A LiFePO4 Battery Charger",
+   "read": "2026-12-19",
+   "note": "Read with storecheck search. This is also the charger Redodo recommends on the self-heating battery's page. Dealectric slug: redodo-14-6v-20a-lifepo4-charger."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self-Heating Group 24",
+   "label": "Required minimum charge current for heating (auto mode)",
+   "value": "10 A; heating below 5°C (41°F)",
+   "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24 LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "From the spec table, read through the r.jina.ai reader because the store answered direct requests with HTTP 429. Same table: 100 A continuous charge and discharge, 500 A for 1 s, recommended charge 20 A at 14.4 V ±0.2 V, heats 30–60 min from 14°F and 70–100 min from -4°F, 10.24 × 6.61 × 8.27 in, 22.71 lb. Price $272.15 (storecheck search and page)."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self-Heating Group 24",
+   "label": "App preheat without a charger",
+   "value": "Manual preheat from the Power Queen app uses the battery's own stored energy when SOC is above 20%. Auto heat needs a charger delivering at least 10 A. Heating stops at 50°F (10°C).",
+   "source": "https://hullside.co/2026/11/27/power-queen-self-heating-group-24-marine-lithium-battery/",
+   "source_title": "Power Queen Launches Self-Heating Group 24 Marine Battery — Hullside",
+   "read": "2026-12-19",
+   "note": "Power Queen's own press release text (dated 2026-11-26), republished by Hullside. I also read the same text on manilatimes.net. The product page says 'manual App preheating before you charge' but the part I could read gives no SOC threshold. Inference: once the pack is preheated to 50°F, any lithium charging source can charge it, including one under 10 A. Power Queen does not state this."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self-Heating Group 24",
+   "label": "Series/parallel and motor voltage",
+   "value": "4P4S max (up to 51.2 V or 12.8 V 400 Ah, 20.48 kWh). Trolling motors 30–120 lb thrust in 12 V, 24 V (2S) or 36 V (3S) configurations. Recharge from LiFePO4 chargers, solar, alternators or generators.",
+   "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24 LiFePO4 Battery",
+   "read": "2026-12-19",
+   "note": "Read through the r.jina.ai reader. The 4S4P line also appears in the storecheck search text."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Self-Heating (Group 31)",
+   "label": "Heater power source and minimum current",
+   "value": "Heats only when connected to a charger: 'The auto self-heating function is activated by the BMS when the battery is connected to a charger.' Minimum charge current for heating 10 A; heating range -4°F to 50°F; charging starts after the pack warms to 50°F.",
+   "source": "https://ipowerqueen.com/products/products-power-queen-12v-100ah-self-heating-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Self-Heating Deep Cycle Lithium Battery",
+   "read": "2026-12-19",
+   "note": "Spec table and FAQ, read through the r.jina.ai reader. Price $255.14 (storecheck search and page). 100 A continuous, 4P4S, Group 31, 13 × 6.77 × 8.5 in."
+  },
+  {
+   "product": "Power Queen 12V 100Ah Self-Heating (Group 31)",
+   "label": "Accessory exclusion: Bluetooth",
+   "value": "FAQ: 'This battery is incompatible with the Bluetooth module.' Power Queen points buyers to its 500A Battery Monitor With Shunt instead.",
+   "source": "https://ipowerqueen.com/products/products-power-queen-12v-100ah-self-heating-lifepo4-battery",
+   "source_title": "Power Queen 12V 100Ah Self-Heating Deep Cycle Lithium Battery",
+   "read": "2026-12-19",
+   "note": "The same page also says the battery is 'NOT suitable to be used as a starter battery, golf cart battery, or for high-power applications.'"
+  },
+  {
+   "product": "LiThink 12V 100Ah Group 24 Self-Heating 150A",
+   "label": "Heater threshold and charging sources",
+   "value": "Minimum charging current for heating 10 A. Heats when charging below 41°F, warms cells to 50°F. Charges through an alternator or DC-DC charger, or from solar with an MPPT controller. 4S4P max. 150 A continuous, surge 550 A for 1 s.",
+   "source": "https://lithink.com/products/12v-100ah-group-24-lifepo4-battery",
+   "source_title": "LiThink 12V 100Ah Group 24 LiFePO4 Battery with 150A BMS, Bluetooth & Self-Heating",
+   "read": "2026-12-19",
+   "note": "Read through the r.jina.ai reader. Price $279.99 (storecheck search, 2026-12-19). The page sells 10 A and 20 A chargers as add-ons; the 10 A one exactly meets the heater minimum. Size 10.20 × 6.61 × 8.23 in."
+  },
+  {
+   "product": "Vatrer 12V 100Ah Group 24 Heated",
+   "label": "Heater power source and bank limit",
+   "value": "Heats only from charger input ('the heater runs from incoming charging power'). Enters heating at 32°F with a charger connected and stops above 41°F. Spec table: '4 in Series, and no more than 10PCS in Parallel' (the comparison table on the same page says 4S4P). 150 A continuous. DC-DC and MPPT solar charging named.",
+   "source": "https://vatrerpower.com/products/12v-100ah-self-heating-lithium-battery",
+   "source_title": "Vatrer 12V 100Ah Group 24 Heated Lithium Battery for Cold-Weather RV and Off-Grid Power",
+   "read": "2026-12-19",
+   "note": "Read through the r.jina.ai reader. Price $299.99, compare-at $369.99, ships within 24 h, estimated delivery Dec 21–26. The page gives no minimum heating current."
+  },
+  {
+   "product": "SunGoldPower LFP12-100A (rival, Off Grid Power Depot)",
+   "label": "Mixing and bank rule (rival page)",
+   "value": "Up to 4 in series or 4 in parallel. 'A bank works with batteries of the same model and age.' Heater switches on below 33.8°F and off at 42.8°F. $295.00.",
+   "source": "https://offgridpowerdepot.com/products/12v-100ah-lifepo4-deep-cycle-lithium-battery-bluetooth-self-heating/",
+   "source_title": "12V 100Ah Self-Heating LiFePO4 | SunGold Power LFP12-100A",
+   "read": "2026-12-19",
+   "note": "This is a cited rival page. It is the only one that covers part of the mixing rule. It gives no minimum heating current."
+  },
+  {
+   "product": "general",
+   "label": "What rivals already state",
+   "value": "Off Grid Ninja: Redodo heater 'needs at least 15A'; Redodo and Power Queen are not for engine starting or golf carts; Renogy DuoHeat 4S4P; Dakota 2S4P",
+   "source": "https://offgridninja.com/blog/best-100ah-lifepo4-batteries",
+   "source_title": "Best 100Ah LiFePO4 Batteries (2026): 11 Real Picks in 12V, 24V and 48V, Priced Today | Off Grid Ninja",
+   "read": "2026-12-19",
+   "note": "This is the baseline for the standout score. The Power Queen Dual-Mode is not covered, and no charger is matched to a heater threshold."
+  }
+ ],
+ "unsourced": [
+  "BLUETTI B1210 ($279.00 on bluettipower.com by storecheck search, 2026-12-19): minimum heating current, heater power source, series/parallel limit and RV5/third-party charger compatibility. The product page returned only tracker content through the reader. The B1210 manual PDFs (cdn.shopify.com and s4.bluettipower.com) were either over 10 MB or compressed with no readable text, and device.report / manualslib returned 403.",
+  "Vatrer 12V 100Ah Group 24 Heated: minimum charge current to start the heater and heater watts. Not on the product page I read; the search results showed no Vatrer manual.",
+  "Heater watts for the Power Queen Dual-Mode G24 and the LiThink G24. Neither page section I read lists them.",
+  "Whether the Power Queen Dual-Mode accepts charge under 10 A after an app preheat. Power Queen does not say so; it is only inferred from the 41°F/50°F thresholds.",
+  "The 20% SOC app-preheat threshold for the Power Queen Dual-Mode is sourced only from Power Queen's press release, not from the product page or a manual. No manual PDF for that model turned up in search.",
+  "Redodo self-heating manual PDF (manuals.plus) returned 403 or 'PDF being prepared', so the 15 A figure rests on the US product page alone.",
+  "Z1Power 12V 100Ah Self-Heating (cited by ChatGPT at $170) returns HTTP 404 at the cited URL, so I read no specs or price for it."
+ ],
+ "_meta": {
+  "model": "opus",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 66,
+  "cost_usd_list": 4.2320685
+ }
+}

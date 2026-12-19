@@ -1,0 +1,119 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that UL 2252 section 1.5 explicitly excludes the function that translates between a fast charger’s and a vehicle’s charging protocols.",
+ "standout": 2,
+ "standout_why": "Plug & Pylon identifies compatible Supercharger generations and discusses automaker approval. Fathom covers connector direction, AC versus DC, and certification wording. Lectron lists V3 and V4 support, while the ChargeX report examines thermal performance. Those sources do not explain why the certification badge cannot establish that the car and stall can communicate. The cited EV Charging Stations article could not be opened in full. Sources read 2026-12-15 are https://plugandpylon.com/portable/best-nacs-to-ccs-adapter, https://www.fathomtruckmods.com/reference/ev-connector-adapter-matrix, https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers?_fid=3efc2279f&_pos=2&_ss=c, and https://inl.gov/content/uploads/2024/03/ChargeX-report_Thermal-evaluation_August2025.pdf#page=5.",
+ "decides": "Use UL 2252 to screen the exact NACS-to-CCS1 DC adapter for certification. Then use the vehicle maker’s guidance and the network’s station finder to check that the exact car and stall can start a DC session and that the network permits the adapter. For Tesla Supercharging, Tesla requires a NACS DC adapter supplied by Tesla or the vehicle manufacturer for CCS1 cars. That requirement takes precedence over the retail adapters’ current ratings.",
+ "candidates": [
+  "LENZ NACS to CCS1 Adapter ADPT-13101",
+  "A2Z EV Typhoon Pro",
+  "Lectron Vortex Plus",
+  "Amphenol HVCONT1001"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "UL 2252 scope",
+   "value": "Section 1.5 excludes charging-protocol translation",
+   "source": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL2252_1_S_20250319",
+   "source_title": "UL 2252 — Adapters for Use with Electric Vehicle Couplers",
+   "read": "2026-12-15",
+   "note": "The standard can cover an adapter that provides translation while excluding the translation function itself from its scope."
+  },
+  {
+   "product": "general",
+   "label": "What lets the DC session start",
+   "value": "A passive adapter requires the vehicle to recognize the station’s communications",
+   "source": "https://restservice.epri.com/publicdownload/000000003002029530/0/Product#page=30",
+   "source_title": "EPRI — An Electric Vehicle Charging Standards Guidebook for North America",
+   "read": "2026-12-15",
+   "note": "EPRI explains that passive adapters connect corresponding pins and pass the signals through. Its DC compatibility table distinguishes legacy Tesla single-wire CAN from the power-line communication used for CCS charging."
+  },
+  {
+   "product": "general",
+   "label": "Tesla Supercharger adapter permission",
+   "value": "For a CCS1 vehicle, Tesla requires a NACS DC adapter supplied by Tesla or the vehicle manufacturer",
+   "source": "https://www.tesla.com/support/charging/supercharging-other-evs",
+   "source_title": "Tesla Support — Supercharging Other EVs",
+   "read": "2026-12-15",
+   "note": "Tesla explicitly prohibits third-party adapters. Vehicle access to a compatible Supercharger and permission to use the adapter are separate checks."
+  },
+  {
+   "product": "LENZ NACS to CCS1 Adapter ADPT-13101",
+   "label": "Exact-model certification and DC rating",
+   "value": "SGS listed to ANSI/CAN/UL 2252, certificate SGSNA/25/GZ/00379X, 500 A maximum at up to 1,000 V DC",
+   "source": "https://cdn.shopify.com/s/files/1/0560/5906/8570/files/NACS_to_CCS_IFU_v11-2026-1.pdf?v=1794706621",
+   "source_title": "LENZ NACS to CCS1 Adapter User Manual, ADPT-13101, v11-2026-1",
+   "read": "2026-12-15",
+   "note": "LENZ’s support-linked manual gives the certificate number and specifies that disconnecting the adapter is unsuitable for interrupting the charging current."
+  },
+  {
+   "product": "LENZ NACS to CCS1 Adapter ADPT-13101",
+   "label": "US maker-store price",
+   "value": "$129.99 USD",
+   "source": "https://lenzcharging.com/products/lenz-nacs-supercharger-to-ccs1-adapter-charge-non-tesla-ev-at-supercharger-stations",
+   "source_title": "LENZ NACS to CCS1 Adapter",
+   "read": "2026-12-15",
+   "note": "The current add-to-cart display and Shopify’s data for in-stock variant 45666954674330 agreed on $129.99. A separate rendering showed $119.99."
+  },
+  {
+   "product": "A2Z EV Typhoon Pro",
+   "label": "Exact-variant certification and current",
+   "value": "CSA certified to UL 2252 per A2Z, certificate 80259179, 300 A continuous and 500 A maximum",
+   "source": "https://a2zev.com/products/nacs-ccs1?variant=44318422630600",
+   "source_title": "A2Z EV — NACS Charger to CCS1 Vehicle, The Typhoon Pro",
+   "read": "2026-12-15",
+   "note": "A2Z specifies NACS DC to a CCS1 inlet and lists compatible V3 and V4 Superchargers. It tells owners to check DC charging access in their vehicle’s app."
+  },
+  {
+   "product": "Lectron Vortex Plus",
+   "label": "Exact-product certification, current and station support",
+   "value": "SGS certified to UL 2252 per Lectron, up to 500 A and 1,000 V DC, compatible V3 and V4 Superchargers",
+   "source": "https://ev-lectron.com/products/lectron-nacs-to-ccs-adapter-with-interlock-vortex-plus-500a-1-000v-compatible-with-tesla-superchargers?_fid=3efc2279f&_pos=2&_ss=c",
+   "source_title": "Lectron Vortex Plus NACS to CCS Adapter with Interlock",
+   "read": "2026-12-15",
+   "note": "Lectron explicitly excludes V2 Superchargers and AC Tesla chargers. Dealectric record slug is lectron-vortex-plus-nacs-to-ccs-500a."
+  },
+  {
+   "product": "Amphenol HVCONT1001",
+   "label": "Certification and rated use",
+   "value": "UL 2252 certified per Amphenol, 380 A with air cooling, 500 A for 25 minutes with liquid cooling",
+   "source": "https://www.amphenolpcd.com.cn/u_file/spac952/2025-11/25/202511251335228474.pdf#page=1",
+   "source_title": "Amphenol — NACS to CCS1 DC Adapter User Manual",
+   "read": "2026-12-15",
+   "note": "The newer manual explicitly states certification and directs the owner to verify that the particular NACS DC stall supports CCS1 charging. The timed rating comes from Amphenol’s internal testing."
+  },
+  {
+   "product": "Amphenol HVCONT1001",
+   "label": "US seller price",
+   "value": "$175 USD",
+   "source": "https://www.evolutionevs.com/products/amphenol-nacs",
+   "source_title": "EVolution EVS — Amphenol HVCONT1001 DC Charging Adapter",
+   "read": "2026-12-15",
+   "note": "The seller shows the exact part in stock and labels this a sale price."
+  },
+  {
+   "product": "EVDANCE Pulse Fusion",
+   "label": "Manufacturer’s certification wording",
+   "value": "UL 2252 compliant",
+   "source": "https://www.evdances.com/products/nacs-dc-chargers-to-ccs1-adapter",
+   "source_title": "EVDANCE NACS to CCS Pulse Fusion Adapter with Interlock",
+   "read": "2026-12-15",
+   "note": "The exact-product FAQ uses compliance wording and names no issuer or certificate for the adapter. Exclude it from the certified picks on that evidence."
+  }
+ ],
+ "unsourced": [
+  "Current A2Z Typhoon Pro US maker-store price. The maker page and Shopify check returned CAD, and the exact-variant US Shop listing would not open.",
+  "Current Amazon US new-offer price for LENZ ASIN B0F4Q3DH1F. The Amazon checker opened the listing and returned no usable price.",
+  "Exact-model continuous current for the LENZ ADPT-13101 and Lectron Vortex Plus. The maker pages and manuals give 500 A ratings without a continuous figure. Roman Kim’s LENZ road test at https://www.evchargerreviews.net/best-nacs-to-ccs1-adapters/, read 2026-12-15, gives no sustained-current measurement.",
+  "Independent registry entries for the retail Lectron and LENZ models and the A2Z certificate. The SGS and CSA public directories were checked for model-level evidence. The certification details above are attributed to the manufacturers and their documents.",
+  "The full text of the cited EV Charging Stations article at https://evchargingstations.com/chargingnews/lectron-charging-adapters/. Direct and alternate opens failed on 2026-12-15."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
