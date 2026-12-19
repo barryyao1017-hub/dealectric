@@ -14253,6 +14253,23 @@ PRODUCTS = [
  "fit": 'Shallow pockets and travel pouches where thickness matters most.',
  "caveats": ['UGREEN’s timed example reaches about 70% in 30 minutes on the base iPhone 17.']},
 
+{"slug": 'lofree-hyzen',
+ "brand": 'Lofree',
+ "program": 'cj:lofree',
+ "category": 'keyboard',
+ "name": 'Lofree Hyzen 65% Mechanical Magnetic Keyboard, Space Gray, Wired USB-C',
+ "model": 'Hyzen',
+ "url": 'https://www.lofree.co/products/hyzen-mechanical-magnetic-keyboard',
+ "price": 269.0,
+ "list_price": None,
+ "verified": '2026-12-19',
+ "specs": [('Use', 'Everyday typing in mechanical mode and gaming with adjustable actuation and Rapid Trigger in magnetic mode.'), ('Layout and footprint', '65% layout with 68 keys and no number pad. The side knob switches the number row to F1–F12. The board is 330.9 × 142.3 mm.'), ('Complete keyboard price', '$269 for Space Gray / Wired USB-C at Lofree US.'), ('Switch sensing', 'Each hot-swappable Lofree × Kailh Nexus switch contains a mechanical contact and a magnet. The board uses TMR magnetic sensing, and the same switch stays installed in both modes.'), ('Factory switches', 'Tactile Nexus switches come installed. Lofree offers no silent-switch configuration on this listing.'), ('Profile', 'Lofree groups the Hyzen under Normal-Profile keyboards and labels the switches Low-Profile in its wired spec table. The case is 48.4 mm tall with a fixed 12° tilt.'), ('Connection and polling', 'Wired USB-C only, rated at 8,000 Hz by Lofree.'), ('Magnetic settings', 'Lofree rates Rapid Trigger at 0.01 mm. The Lofree Hub web driver adjusts actuation, remaps keys and stores up to seven profiles.'), ('Build', 'CNC aluminum case, gasket mount, polycarbonate keycaps and RGB backlighting. The wired model weighs 2,520 g.')],
+ "warranty": 'Lofree’s warranty policy covers defects in materials or workmanship for 12 months from delivery. Claims require proof of purchase and images or video of the issue. The product listing dates the one-year term from purchase. Both pages were read on 2026-12-19.',
+ "returns": 'For direct-store purchases, request a return within seven days of delivery. Lofree asks for the unused item in its original packaging and proof of purchase. For non-defect returns, the buyer pays shipping to Lofree’s Hong Kong warehouse and Lofree deducts the original shipping charge from the refund. Policies read on 2026-12-19.',
+ "summary": 'The $269 wired Hyzen is a compact 68-key aluminum keyboard that switches between mechanical contacts for typing and TMR magnetic sensing for gaming without changing the installed Nexus switches. Lofree rates it at 8,000 Hz over USB-C and advertises 0.01 mm Rapid Trigger. Vineet Washington of Notebookcheck reported no missed inputs in his 8,000 Hz wireless test of the separate Tri-Mode model and found that it lacked analog gamepad output.',
+ "fit": 'It suits someone who types and games at the same desk and wants mechanical contact and adjustable magnetic actuation from the same installed switches. Players who want key depth to control steering or throttle should pick the Keychron Q1 HE 8K for its Gamepad Analog mode.',
+ "caveats": ['Lofree showed the wired Space Gray model available to order on 2026-12-19 and quoted 2–5 days before dispatch.', 'The wired box contains the keyboard and a USB-C cable. The 2.4 GHz receiver, seven spare keycaps, keycap puller and carry case are included with Tri-Mode. The Prism palm rest is sold separately.', 'Notebookcheck found the Nexus tactile bump subtle on its Tri-Mode review unit. The keyboard shortcut cycles profiles, and changing the sensing mode within a profile requires the Lofree Hub web driver.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
