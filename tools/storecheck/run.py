@@ -41,7 +41,9 @@ affected page reread, and publishes once.
 """
 from __future__ import annotations
 
+import copy
 import datetime as dt
+import fcntl
 import importlib.util
 import json
 import os
@@ -113,13 +115,24 @@ class Day:
         self.state_f = f
         self.state = json.loads(f.read_text()) if f.exists() else {
             "day": today, "codes_day": dt.datetime.now(dt.timezone.utc).date().isoformat(), "steps": {}}
+        self._base = copy.deepcopy(self.state)   # what this process read: save() writes back only what it changed since
         self.day, self.codes_day = self.state["day"], self.state["codes_day"]
         self.stock_dir = ROOT / "growth" / "stock" / self.day
         self.reads_f = self.stock_dir / "reads.jsonl"
         self.checks_f = ROOT / "growth" / "codes" / f"{self.codes_day}-checks.jsonl"
 
     def save(self) -> None:
-        self.state_f.write_text(json.dumps(self.state, indent=1, ensure_ascii=False) + "\n")
+        """Write this process's changes into the state file as it is now, not over it. Steps can overlap (`pages` runs
+        for hours; a `retire` or a second settle may run meanwhile), and writing the whole state read at the start would
+        erase what the others wrote in between. Under a lock: re-read the file, three-way merge (see _merge), write."""
+        with open(self.state_f.with_suffix(".lock"), "w") as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            disk = json.loads(self.state_f.read_text()) if self.state_f.exists() else copy.deepcopy(self._base)
+            merged = _merge(self._base, self.state, disk)
+            tmp = self.state_f.with_suffix(".tmp")
+            tmp.write_text(json.dumps(merged, indent=1, ensure_ascii=False) + "\n")
+            tmp.replace(self.state_f)
+        self.state, self._base = merged, copy.deepcopy(merged)
 
     def reads(self) -> dict:
         out = {}
@@ -135,6 +148,41 @@ class Day:
 
     def rows(self) -> list[dict]:
         return P.rows_of(self.codes_day)
+
+
+_GONE = object()
+
+
+def _merge(base, mine, disk):
+    """Three-way merge of the day's state: `base` is what this process read, `mine` what it holds now, `disk` the file
+    now. Where this process changed nothing, the file wins; where the file is unchanged, ours wins. Both changed: dicts
+    merge key by key, lists keep the file's items minus the ones we removed plus the ones we added (the `changed`
+    lists, `retired`), and any other value is ours."""
+    if _same(mine, base):
+        return disk
+    if _same(disk, base):
+        return mine
+    if isinstance(mine, dict) and isinstance(disk, dict):
+        b = base if isinstance(base, dict) else {}
+        out = {}
+        for k in list(disk) + [k for k in mine if k not in disk]:
+            v = _merge(b.get(k, _GONE), mine.get(k, _GONE), disk.get(k, _GONE))
+            if v is not _GONE:
+                out[k] = v
+        return out
+    if isinstance(mine, list) and isinstance(disk, list):
+        key = lambda x: json.dumps(x, sort_keys=True, ensure_ascii=False)   # noqa: E731
+        b = {key(x) for x in base} if isinstance(base, list) else set()
+        m = {key(x) for x in mine}
+        removed = b - m
+        have = [x for x in disk if key(x) not in removed]
+        seen = {key(x) for x in have}
+        return have + [x for x in mine if key(x) not in b and key(x) not in seen]
+    return mine
+
+
+def _same(a, b) -> bool:
+    return a is b or (a is not _GONE and b is not _GONE and a == b)
 
 
 def selection(state: dict) -> list[dict]:
@@ -658,7 +706,12 @@ def cmd_retire(argv: list[str]) -> int:
     brand, code, reason = argv[0], argv[1], opt(argv, "--reason")
     if not reason:
         raise SystemExit("--reason is required: what the cart answered and when")
-    before = KC.offers()
+    try:   # KC.offers() imports src/build.py, whose checks refuse at import (12-19: a refusal ended the retire unwritten)
+        before = KC.offers()
+    except SystemExit as e:
+        print(f"NOT RETIRED: {brand} {code} is unchanged in src/coupons.json and the day's state, because src/build.py "
+              f"refuses to load:\n{e}\nFix what the build names, then run this retire again.", file=sys.stderr)
+        return 2
     res = KC.retire(brand, code, reason, d.codes_day, d.rows())
     ch = KC.offer_changes(before, KC.offers(), d.codes_day)
     for s, items in ch.items():

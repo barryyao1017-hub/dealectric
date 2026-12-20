@@ -14,8 +14,10 @@ from __future__ import annotations
 import ast
 import datetime as dt
 import html
+import io
 import json
 import re
+import tokenize
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -132,19 +134,59 @@ PUBLISHED PAGE TEXT:
 {page}"""
 
 
-FACT_KEYS = ("price", "list_price", "in_stock", "preorder", "url", "asin", "program", "slug", "verified")
-_FACT_VAL = r'\s*:\s*(\'(?:[^\'\\]|\\.)*\'|"(?:[^"\\]|\\.)*"|[-\d.]+|True|False|None)'
+# What the page step may change in a product record (src/products.py): the text of these keys, never whether they are
+# there. Every other field (price, stock, ship date, url, program, the alternative, the live sale, cart_variant, ...) is
+# written only by the store check's settle step and tools/setfact.py, and an edit that adds, removes or changes one is
+# dropped. 12-02: a reread carried a stale read (Redodo's 2-pack price) back into a price; 12-13 and 12-18: rereads
+# deleted the record's "alt" (Revopoint INSPIRE 2, TEAC AD-850-SE) and its "deal", which a 9-field list did not cover.
+PROSE_KEYS = {"summary", "fit", "caveats", "specs", "warranty", "returns", "lead", "amz_redirect", "amz_others_note",
+              "delisted", "phase_out", "codes_excluded", "program_uncredited", "not_retail", "no_store", "onboarded"}
+PAIR_KEYS = {"instead", "newer", "sold_out_alt"}   # (slug, text): the text may change, the slug may not
+ALT_PROSE = {"note", "reason"}
 
 
-def _facts(record_text: str) -> dict:
-    """The structured fields of a product record, which only the store check's settle step and tools/setfact.py write.
-    A page-step edit that changes one is dropped: on 12-02 a reread carried a stale queued read (Redodo's 2-pack price)
-    back into the record's price."""
-    out = {}
-    for k in FACT_KEYS:
-        m = re.search(r'["\']%s["\']' % k + _FACT_VAL, record_text)
-        out[k] = m.group(1) if m else None
-    return out
+def _record(text: str) -> dict | None:
+    """The record dict literal that `text` starts with (a src/products.py entry span), or None if it does not parse."""
+    try:
+        depth, end = 0, None
+        for tok in tokenize.generate_tokens(io.StringIO(text).readline):
+            if tok.type == tokenize.OP and tok.string in "{[(":
+                depth += 1
+            elif tok.type == tokenize.OP and tok.string in "}])":
+                depth -= 1
+                if depth == 0:
+                    end = tok.end
+                    break
+        if not end:
+            return None
+        lines = text.split("\n")
+        body = "\n".join(lines[:end[0] - 1] + [lines[end[0] - 1][:end[1]]])
+        v = ast.literal_eval(body)
+        return v if isinstance(v, dict) else None
+    except (SyntaxError, ValueError, tokenize.TokenError, IndentationError):
+        return None
+
+
+def _fact_change(old: dict | None, new: dict | None) -> str | None:
+    """Why an edit from record `old` to `new` touches a field the page step may not write, or None if it is prose only."""
+    if old is None:
+        return None   # not a parseable record (cannot happen for an entry the build reads); the ast check still runs
+    if new is None:
+        return "record no longer parses as a dict"
+    if set(old) != set(new):
+        gone, added = sorted(set(old) - set(new)), sorted(set(new) - set(old))
+        return "fields " + ", ".join([f"-{k}" for k in gone] + [f"+{k}" for k in added])
+    for k in old:
+        a, b = old[k], new[k]
+        if a == b or k in PROSE_KEYS:
+            continue
+        if k in PAIR_KEYS and isinstance(a, (tuple, list)) and isinstance(b, (tuple, list)) and a[:1] == b[:1] and len(a) == len(b):
+            continue
+        if k == "alt" and isinstance(a, dict) and isinstance(b, dict) and set(a) == set(b) and \
+                all(a[x] == b[x] for x in a if x not in ALT_PROSE):
+            continue
+        return f"field {k}"
+    return None
 
 
 def _entry_span(lines: list[str], entry: str) -> tuple[int, int] | None:
@@ -259,16 +301,18 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
             sp = _entry_span(lines, entry)
             a = len("\n".join(lines[:sp[0]])) + (1 if sp[0] else 0)
             b = len("\n".join(lines[:sp[1]]))
-        seg, bad = txt[a:b], []
+        seg, bad, kept = txt[a:b], [], []
         for e in edits:
             if seg.count(e["old"]) != 1:
                 bad.append(e["old"][:80])
                 continue
             nxt = seg.replace(e["old"], e["new"], 1)
-            if source == "src/products.py" and _facts(nxt) != _facts(seg):
-                bad.append("fact field: " + e["old"][:70])   # the page step edits prose only (12-02: it wrote a stale price back)
+            why = _fact_change(_record(seg), _record(nxt)) if source == "src/products.py" else None
+            if why:
+                bad.append(f"fact field ({why}): " + e["old"][:70])   # the page step edits prose only (PROSE_KEYS)
                 continue
             seg = nxt
+            kept.append(e)
         new = txt[:a] + seg + txt[b:]
         try:
             ast.parse(new)
@@ -276,8 +320,8 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
             fail((source, entry, page), f"edits broke the file ({err.msg}); dropped")
             continue
         f.write_text(new)
-        report["pages"].append({"page": page, "source": source, "edits": len(edits) - len(bad), "skipped": bad,
-                                "notes": res.get("notes", ""), "log": [{"old": e["old"][:300], "new": e["new"][:300], "why": e.get("why", "")} for e in edits if e["old"][:80] not in bad]})
+        report["pages"].append({"page": page, "source": source, "edits": len(kept), "skipped": bad,
+                                "notes": res.get("notes", ""), "log": [{"old": e["old"][:300], "new": e["new"][:300], "why": e.get("why", "")} for e in kept]})
     edited = sorted({p["page"].strip("/") for p in report["pages"] if p["source"] in ("src/gaps.py", "src/compare.py")})
     if edited:   # an edit that names another product (a {buy:} token, a link) adds it to the page's products list (DLC-429)
         import sys as _sys
