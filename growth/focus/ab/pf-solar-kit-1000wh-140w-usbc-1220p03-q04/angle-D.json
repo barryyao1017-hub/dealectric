@@ -1,0 +1,178 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Apple lists USB-C to MagSafe 3 for 140 W fast charging on 16-inch MacBook Pro models introduced in 2021 through early 2023 and adds the 240 W USB-C-to-USB-C cable option starting with the November 2023 model.",
+ "standout": 2,
+ "standout_why": "The cited Anker SOLIX US and Anker Singapore pages list source-side USB-C ratings, and the top Jackery Explorer 1000 v2 and HomePower 1000 v2 pages list their own port limits. The saved answer adds generic EPR cable advice. None gives Apple's model-specific cable rule, which changes how the shopper connects the laptop while preserving the choice of compatible kit. Compared on 2026-12-21 using https://www.ankersolix.com/products/c1000-gen2?selected=c1000-gen2-2, https://anker.com.sg/products/anker-solix-c1000-gen-2-portable-power-bank-station-1024wh-2000w-peak-3000w-9-port-generator-a1763?variant=51121943904541, https://www.jackery.com/products/jackery-explorer-1000-v2, https://www.jackery.com/products/jackery-solar-generator-homepower-1000-v2 and https://support.apple.com/en-us/102378.",
+ "decides": "For a single laptop, qualify the kit by finding a USB-C output rated for 28 V at 5 A, then check the laptop's supported cable path. The Anker SOLIX C1000 Gen 2, BLUETTI Elite 100 mini and BLUETTI Elite 100 V2 all clear the source-side requirement. The older 16-inch MacBook Pro uses the station's USB-C output through a USB-C to MagSafe 3 cable. If the shopper requires a USB-C plug at the laptop end, Apple's 140 W fast-charge guidance begins with the November 2023 16-inch model. The sourced port ratings establish eligibility and Apple's guidance establishes the cable path. They do not establish a measured charge rate for every kit and laptop pairing.",
+ "candidates": [
+  "Anker SOLIX C1000 Gen 2",
+  "BLUETTI Elite 100 mini",
+  "BLUETTI Elite 100 V2",
+  "ALLPOWERS P1800",
+  "EcoFlow DELTA 3 Plus",
+  "Jackery HomePower 1000 Plus v2",
+  "Jackery Explorer 1000 v2",
+  "Jackery HomePower 1000 v2",
+  "DJI Power 1000 V2"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Laptop-side fast-charge connection",
+   "value": "140 W via USB-C to MagSafe 3 for 16-inch MacBook Pro models introduced in 2021 or later. A 240 W USB-C-to-USB-C cable is an additional option from November 2023 onward.",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-21",
+   "note": "Apple specifies these combinations with its 140 W USB-C power adapter. This establishes Apple's model and cable requirements."
+  },
+  {
+   "product": "general",
+   "label": "USB Power Delivery profile",
+   "value": "28 V × 5 A = 140 W",
+   "source": "https://usb.org/usb-charger-pd",
+   "source_title": "USB Charger (USB Power Delivery)",
+   "read": "2026-12-21",
+   "note": "USB-IF identifies 28 V as the fixed-voltage profile for up to 140 W in USB PD 3.1. At the same 5 A, a port that tops out at 20 V supplies 100 W."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "USB-C port assignments",
+   "value": "C2 and C3 each support 140 W at 28 V / 5 A. C1 is rated at 15 W, with 20 W shared between C1 and USB-A.",
+   "source": "https://device.report/m/d396788e8110fe06c63e20c5018c94966a8a56827b03cba845af1e40de066232_optim.pdf#page=19",
+   "source_title": "Anker SOLIX C1000 Gen2 Portable Power Station User Manual",
+   "read": "2026-12-21",
+   "note": "Anker's 120 V manual identifies both high-power ports."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Simultaneous high-power USB-C output",
+   "value": "280 W across two USB-C ports, 140 W per port",
+   "source": "https://thetechnologyman.com/record-breaking-charge-speed-anker-solix-c1000-gen-2-power-station-review/",
+   "source_title": "Record-Breaking Charge Speed? Anker Solix C1000 Gen 2 Power Station Review",
+   "read": "2026-12-21",
+   "note": "Gidon at The Technology Man tested the UK unit with an Anker power bank on one port and a load tester on the other. Each drew 140 W in that test."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Exact 100 W kit offer shown by the saved answer",
+   "value": "$749.99 USD at B&H",
+   "source": "https://www.bhphotovideo.com/c/product/1986925-REG/anker_b17631a9_solix_c1000_gen_2.html",
+   "source_title": "Anker SOLIX C1000 Gen 2 Portable Power Station with 100W Bifacial Solar Panel Kit",
+   "read": "2026-12-21",
+   "note": "B17631A9 includes the 1,024 Wh station, one PS100 Bifacial panel and an XT60i solar charging cable. B&H lists it as a special order with availability expected at the end of January 2027."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "USB-C profile and combined DC limit",
+   "value": "One 140 W USB-C port at 28 V / 5 A, one 65 W USB-C port and 200 W total DC output",
+   "source": "https://device.report/m/05169b5b242359928460b73175ca5801ebbed5c106c067c57f917469ceca154a",
+   "source_title": "Shenzhen PowerOak Newener BLUETTI Elite 100 mini FCC test report",
+   "read": "2026-12-21",
+   "note": "The 120 V unit's ratings also show 1,004.8 Wh. One laptop fits the DC budget. The two USB-C port maxima sum to 205 W, which exceeds the 200 W combined DC rating."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "Exact US kit with one 100 W solar panel",
+   "value": "$599.00 USD",
+   "source": "https://www.bluettipower.com/products/elite-100-mini-portable-power-station?variant=49212165259483",
+   "source_title": "BLUETTI Elite 100 mini Portable Power Station | 1,004Wh 700W",
+   "read": "2026-12-21",
+   "note": "Variant 49212165259483. The $599 tile names the 100 W kit. The box list includes an MC4-to-XT60 solar cable, and the station page says shipping starts January 19 for orders placed from December 14 PST."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "USB-C output profile",
+   "value": "One 140 W USB-C port at 28 V / 5 A and one 100 W USB-C port at 20 V / 5 A",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/05/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-compressed-1778644662971-cfcb.pdf",
+   "source_title": "BLUETTI Elite 100 V2 US User Manual",
+   "read": "2026-12-21",
+   "note": "The specifications list the two ports individually on the 1,024 Wh station. Connect the laptop to the port labeled 140 W."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Exact US kit with one 200 W solar panel",
+   "value": "$699.00 USD",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-200w-solar?variant=47048301347035",
+   "source_title": "BLUETTI Elite 100 V2 Portable Power Station | 1,800W 1,024Wh",
+   "read": "2026-12-21",
+   "note": "Variant 47048301347035. The box list includes one 200 W panel and a solar charging cable. The station notice says shipping is expected to begin in late December for orders placed from November 19 PST."
+  },
+  {
+   "product": "ALLPOWERS P1800",
+   "label": "USB-C output rating on the 120 V station",
+   "value": "Two USB-C ports rated at 140 W each",
+   "source": "https://smartbaysolutions.com/products/allpowers-p1800-portable-power-station-1800w-1024wh-lifepo4",
+   "source_title": "ALLPOWERS P1800 Power Station, 1,800W / 1,024Wh LiFePO4",
+   "read": "2026-12-21",
+   "note": "The US seller specifies the four-outlet 120 V version. ALLPOWERS Australia independently publishes 28 V / 5 A for both P1800 ports at https://allpowers.com.au/products/p1800?variant=53031467974949, read 2026-12-21. These are per-port ratings."
+  },
+  {
+   "product": "ALLPOWERS P1800",
+   "label": "Exact US P1800 + SE100 kit listing",
+   "value": "$478.00 USD",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-100w-solar-panel",
+   "source_title": "ALLPOWERS 1800W Solar Generator P1800 1024Wh with 100W Solar Panel",
+   "read": "2026-12-21",
+   "note": "Includes the P1800, one SE100 panel and a solar PV connection cable. The kit selector says pre-order with dispatch from January 11, 2027. The same page also displays Sold out, so orderability is unresolved."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "USB-C profile and simultaneous rating",
+   "value": "140 W per USB-C port at 28 V / 5 A, 280 W total",
+   "source": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1777530776809/EcoFlow%20DELTA%203%20Plus_User%20Manual.pdf#page=27",
+   "source_title": "EcoFlow DELTA 3 Plus User Manual",
+   "read": "2026-12-21",
+   "note": "EcoFlow specifies both per-port and combined output. Its US 220 W kit page displays both Sold out and an end-of-January 2027 pre-order estimate at https://us.ecoflow.com/collections/delta-solar-generators-nav1/products/delta-3-series-solar-generator-pv220w?bvstate=pg%3A2%2Fct%3Aq, read 2026-12-21."
+  },
+  {
+   "product": "Jackery HomePower 1000 Plus v2",
+   "label": "USB-C output profile",
+   "value": "One 140 W USB-C port at 28 V / 5 A and one 30 W USB-C port",
+   "source": "https://faq.jackery.com/hc/en-us/articles/57133065005211-HomePower-1000-Plus-V2-Basic-Information",
+   "source_title": "HomePower 1000 Plus V2 Basic Information",
+   "read": "2026-12-21",
+   "note": "Jackery lists a one-panel SolarSaga 200 W kit at https://www.jackery.com/products/jackery-solar-generator-homepower-1000-plus-v2, read 2026-12-21. The 140 W rating belongs to the Plus v2."
+  },
+  {
+   "product": "Jackery Explorer 1000 v2",
+   "label": "Maximum direct USB-C output",
+   "value": "100 W at 20 V / 5 A",
+   "source": "https://www.jackery.com/products/jackery-explorer-1000-v2",
+   "source_title": "Jackery 1000 v2 Solar Generator | Explorer 1000 v2 Kits",
+   "read": "2026-12-21",
+   "note": "The highest listed USB-C profile falls short of 140 W."
+  },
+  {
+   "product": "Jackery HomePower 1000 v2",
+   "label": "Maximum direct USB-C output",
+   "value": "100 W at 20 V / 5 A",
+   "source": "https://www.jackery.com/blogs/buying-advice/jackery-homepower-1000-plus-v2-vs-homepower-1000-v2",
+   "source_title": "Jackery HomePower 1000 Plus v2 vs. HomePower 1000 v2",
+   "read": "2026-12-21",
+   "note": "Jackery's side-by-side specifications give the 28 V profile to the Plus v2 only."
+  },
+  {
+   "product": "DJI Power 1000 V2",
+   "label": "USB-C output rating on the station",
+   "value": "Two 140 W USB-C outputs, 280 W combined",
+   "source": "https://us.store.dji.com/products/dji-power-1000-v2",
+   "source_title": "DJI Power 1000 V2 | DJI US Store",
+   "read": "2026-12-21",
+   "note": "DJI specifies a PD 3.1 device and an EPR cable. The US store page establishes the station rating and describes solar adapters separately."
+  }
+ ],
+ "unsourced": [
+  "The Anker SOLIX US store lists the single-panel and two-panel bundles. Its pages did not expose readable prices for the selected kits, and storecheck returned HTTP 404. The exact single-panel B&H offer is sourced above.",
+  "Exact US orderability for the ALLPOWERS P1800 + SE100 and EcoFlow DELTA 3 Plus + 220 W kits. Both maker pages display pre-order and sold-out signals. The ALLPOWERS storecheck request returned HTTP 429.",
+  "Current price for the exact Jackery HomePower 1000 Plus v2 + SolarSaga 200 W variant. Jackery's selector showed a price for a different selected variant, and storecheck returned HTTP 429.",
+  "An exact new US DJI Power 1000 V2 kit containing the station, solar panel and connection hardware. DJI's store, accessory guide and manual describe the solar configuration through separate components.",
+  "The ELITE 100 mini's allocation between the two USB-C ports when both devices request their maxima. The US filing and BLUETTI manual give the combined DC limit, and the Dustin Abbott and TechRadar reviews did not publish a controlled allocation measurement."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

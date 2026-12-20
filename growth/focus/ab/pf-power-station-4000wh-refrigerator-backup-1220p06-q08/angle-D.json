@@ -1,0 +1,138 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the ALLWEI PPS2400-3 shuts itself down after one hour at 2 W or less across its outputs while it is receiving no charge, even with ECO mode off.",
+ "standout": 2,
+ "standout_why": "The EcoFlow manual already warns that a cycling refrigerator can trigger AC timeout and tells owners to set it to Never (https://s1.solacity.com/docs/EcoFlow/EcoFlow%20DELTA%20Pro%203%20Portable%20Power%20Station_User%20Manual_en_20250109.pdf#page=15). OutdoorGearLab measured delivered energy (https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/ecoflow-delta-pro-3), CalmWatt estimates energy from appliance labels (https://calmwatt.com/what-size-power-station-24-hour-outage/), and PowerSized discusses inverter idle draw (https://powersized.com/reviews/ecoflow-delta-pro-3/). None gives ALLWEI’s separate shutdown rule. The accessible recap of the cited CNET test covers cycling-load runtime and inverter overhead (https://geekchamp.com/which-portable-power-stations-ran-a-fridge-the-longest-cnets-top-4/). The original Yahoo Tech article was inaccessible. Comparison pages read 2026-12-21.",
+ "decides": "For an unattended two-day outage, check that the station keeps its AC outlet live through the refrigerator’s longest compressor-off interval. If the fridge is the only load and stays at or below 2 W for an hour, the ALLWEI can shut down with charge left. Favor the BLUETTI FridgePower + BC200 if the late-March preorder works. Its AC-ECO mode ships off, and a named reviewer ran one full-size kitchen fridge for about 58 hours on the exact pair. For a purchase before then, the Growatt pair was orderable from its US store. Adjust its inactivity timer in myGro and verify that the fridge restarts through a full battery-only trial with your own appliance. The sources and test conditions are below.",
+ "candidates": [
+  "ALLWEI PPS2400-3 + B200 PRO",
+  "BLUETTI FridgePower + BC200",
+  "Growatt INFINITY 2000 PRO + INFINITY 2000 Extra Battery",
+  "Jackery HomePower 2000 Plus v2 + Battery Pack 2000 Plus v2",
+  "Jackery Solar Generator 4000 Kit",
+  "EcoFlow DELTA Pro 3"
+ ],
+ "findings": [
+  {
+   "product": "ALLWEI PPS2400-3 + B200 PRO",
+   "label": "Auto-Sleep shutdown with ECO off",
+   "value": "≤2 W across AC, DC and USB for 1 hour",
+   "source": "https://www.allweipower.com/pages/allwei-pps2000-3-portable-power-station-help-center",
+   "source_title": "ALLWEI PPS2400-3 Portable Power Station Help Center",
+   "read": "2026-12-21",
+   "note": "Applies while the station receives no charge. The US manual repeats the rule under Auto-Sleep Mode. https://m.media-amazon.com/images/I/D1%2BqhLkOqlL.pdf#page=9"
+  },
+  {
+   "product": "ALLWEI PPS2400-3 + B200 PRO",
+   "label": "AC shutdown with ECO on",
+   "value": "≤50 W AC for 4 hours",
+   "source": "https://m.media-amazon.com/images/I/D1%2BqhLkOqlL.pdf#page=9",
+   "source_title": "ALLWEI 2400W Portable Power Station US User Manual",
+   "read": "2026-12-21",
+   "note": "The timer applies to low or zero AC load."
+  },
+  {
+   "product": "ALLWEI PPS2400-3 + B200 PRO",
+   "label": "Exact US configuration and store price",
+   "value": "4,096 Wh, 2,400 W continuous AC, US$1,478 purchased as separate items",
+   "source": "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+   "source_title": "ALLWEI PPS2400 Portable Power Station",
+   "read": "2026-12-21",
+   "note": "The station was $879 and one 2,048 Wh B200 PRO was $599. The separate one-battery bundle listing showed $1,494 and in stock. Prices are displayed store prices before any cart discount. https://www.allweipower.com/products/b200-pro-expansion-battery-for-pps2400-power-stations https://www.allweipower.com/products/allwei-pps2400-3-b200-pro-home-battery-backup"
+  },
+  {
+   "product": "BLUETTI FridgePower + BC200",
+   "label": "AC-ECO factory setting and optional cutoff",
+   "value": "Off by default. When enabled, 10–40 W threshold and 1–4 hour timer",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/06/FridgePower%C2%A0User%20Manual-1781410555039-a5a5.pdf#page=19",
+   "source_title": "BLUETTI FridgePower User Manual, §6.4 ECO Mode",
+   "read": "2026-12-21",
+   "note": "BLUETTI tells owners to leave ECO off for refrigerators. The app controls AC-ECO and DC-ECO separately."
+  },
+  {
+   "product": "BLUETTI FridgePower + BC200",
+   "label": "Exact US configuration and store price",
+   "value": "4,032 Wh, 1,800 W continuous AC, 3,600 W peak, US$1,799",
+   "source": "https://www.bluettipower.com/products/fridgepower-bc200?country=US&currency=USD&variant=48876295160027",
+   "source_title": "BLUETTI FridgePower + BC200",
+   "read": "2026-12-21",
+   "note": "One FridgePower and one BC200. BLUETTI expects the FridgePower to ship in late March for orders placed on or after December 15 PST."
+  },
+  {
+   "product": "BLUETTI FridgePower + BC200",
+   "label": "Observed refrigerator runtime with one BC200",
+   "value": "About 58 hours to 1% indicated charge",
+   "source": "https://search.theresatrickforthat.com/learn/watch-IlMDyBryDcU/",
+   "source_title": "I Plugged My Fridge Into a Miniature Power Wall… | There’s A Trick For That",
+   "read": "2026-12-21",
+   "note": "The reviewer used a full-size kitchen refrigerator normally and saw 93 W with the compressor running at one check. The reviewer ended the trial at 1% and rounded the duration. This is one household result."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO + INFINITY 2000 Extra Battery",
+   "label": "Factory inactivity settings",
+   "value": "2 minutes to screen-off, then 1 hour of further inactivity to shutdown",
+   "source": "https://cdn.shopify.com/s/files/1/0687/8144/1332/files/INFINITY_2000_PRO_User_Manual_-_US_-_20240717.pdf?v=1737535188",
+   "source_title": "Growatt INFINITY 2000 PRO US User Manual",
+   "read": "2026-12-21",
+   "note": "Growatt says both timers are adjustable in myGro. The manual gives no AC wattage threshold for what counts as inactivity."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO + INFINITY 2000 Extra Battery",
+   "label": "Exact US configuration and store price",
+   "value": "4,096 Wh, 2,400 W continuous AC, 4,800 W peak, US$1,298 purchased as separate items",
+   "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO Portable Power Station",
+   "read": "2026-12-21",
+   "note": "The $799 station listing explicitly names the compatible $499 INFINITY 2000 Extra Battery, SKU EB2000LFP01-US. Both listings showed Add to cart. The extra battery adds 2,048 Wh. https://us.growattstore.com/products/infinity-2000-extra-battery"
+  },
+  {
+   "product": "Jackery HomePower 2000 Plus v2 + Battery Pack 2000 Plus v2",
+   "label": "Default Energy Saving Mode cutoff",
+   "value": "≤25 W AC for 12 hours",
+   "source": "https://r.jackery.net/productGuide/Jackery%20HomePower%202000%20Plus%20User%20Manual%20V2.0-2026-05-28.pdf#page=11",
+   "source_title": "Jackery HomePower 2000 Plus V2 Portable Power Station User Manual",
+   "read": "2026-12-21",
+   "note": "Hold AC1 and the main power button together for more than 3 seconds to disable Energy Saving Mode. Jackery US lists the one-battery bundle at $1,889 on preorder, shipping by January 11. https://www.jackery.com/products/homepower-2000-plus-v2"
+  },
+  {
+   "product": "Jackery Solar Generator 4000 Kit",
+   "label": "Explorer 2000 Plus Energy Saving Mode cutoff",
+   "value": "≤25 W AC for 12 hours",
+   "source": "https://r.jackery.net/productGuide/Jackery%20Explorer%202000%20Plus%20User%20Manual.pdf#page=4",
+   "source_title": "Jackery Explorer 2000 Plus User Manual",
+   "read": "2026-12-21",
+   "note": "The mode is on by default. Hold the AC and main power buttons until its icon disappears. Clean Water Mill displays $2,298 for the 4,085.6 Wh kit with one PackPlus E2000 and two 200 W panels. https://cleanwatermill.com/products/jackery-solar-generator-4000-kit-explorer-2000-plus-and-1x-packplus-e2000-plus-expandable-battery-with-2x200w-solar-panel-4085-wh-lifepo4-3000w-output-for-outdoor-rv-camping-home-emergency"
+  },
+  {
+   "product": "EcoFlow DELTA Pro 3",
+   "label": "AC timeout setting for intermittent refrigeration loads",
+   "value": "Never",
+   "source": "https://s1.solacity.com/docs/EcoFlow/EcoFlow%20DELTA%20Pro%203%20Portable%20Power%20Station_User%20Manual_en_20250109.pdf#page=15",
+   "source_title": "EcoFlow DELTA Pro 3 Portable Power Station User Manual",
+   "read": "2026-12-21",
+   "note": "EcoFlow specifies this app setting for continuous refrigeration. Its US store showed the station sold out. https://us.ecoflow.com/products/delta-pro-3-portable-power-station?om=2621&variant=54526200381513"
+  },
+  {
+   "product": "general",
+   "label": "Observed one-day breakpoint",
+   "value": "24 hours on a 2,048 Wh station",
+   "source": "https://www.bobvila.com/reviews/how-to-choose-the-right-size-power-station/",
+   "source_title": "How to Choose the Right Size Power Station for Your Hobby or Home",
+   "read": "2026-12-21",
+   "note": "Paul Rankin at Bob Vila ran his full-size refrigerator and freezer for a day on a Dabbsson 2000L. This is a reference point for considering a second matched battery for two similar days."
+  }
+ ],
+ "unsourced": [
+  "A documented way to disable the ALLWEI PPS2400-3’s separate Auto-Sleep cutoff, or a test showing automatic AC recovery after that cutoff while grid power is still absent. Checked the exact bundle FAQ, ALLWEI Help Center and both opened manual copies.",
+  "The Growatt’s AC wattage threshold for inactivity and directly comparable refrigerator-load delivered Wh for the three matched battery configurations. Checked the US store specifications, manuals and available named tests.",
+  "The cited Yahoo Tech article and CNET original could not be opened. The comparison uses the opened GeekChamp recap and the accessible cited pages.",
+  "The prescribed storecheck.py requests returned HTTP 429. The reported prices came from the opened US storefront pages."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

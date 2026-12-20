@@ -1,0 +1,244 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that an eight-hour USB-C workday at a steady 27 W needs 216 Wh, beyond the EcoFlow TRAIL 200 DC’s entire 192 Wh rating, while the Anker SOLIX C300X DC delivered enough for 10 h 03 min in a bench test at that draw.",
+ "standout": 2,
+ "standout_why": "The saved answer estimated runtime at 40 W using a flat 90% efficiency assumption. EcoFlow’s TRAIL page gives battery and port ratings, Jackery’s 300D FAQ gives USB-C profiles, TechRadar’s Elite 30 V2 review describes hands-on use, and thisWATT explains watt-hour budgeting. OffGrid Current estimates C300 DC runtime at 60 W using assumed efficiency. The 27 W comparison puts a measured discharge and a hard capacity ceiling against the same eight-hour target. The source comparison is limited to the material readable on 2026-12-21. https://www.ecoflow.com/us/trail-series | https://faq.jackery.com/hc/en-us/articles/52303653927835-Explorer-300D-Basic-Information | https://www.techradar.com/pro/bluetti-elite-30-v2-portable-power-station-review | https://thiswatt.com/guides/portable-power-stations-for-laptops | https://www.offgridcurrent.com/reviews/anker-solix-c300-dc/",
+ "decides": "For one laptop and a full workday away from power, favor the Jackery Explorer 300D for carry weight and independently measured USB-C delivery from the exact model. Marc Kaiser extracted 267 Wh at 112 W, and Jackery lists the 5.5 lb standalone unit at $249. The Anker SOLIX C300 DC is the $229.99 alternative with an explicit 140 W + 140 W output allocation. The 27 W runtime measurement belongs to the C300X DC variant, which Best Buy marked sold out. The TRAIL 200 DC suits shorter sessions, and B&H marked its $99 listing temporarily out of stock. For household AC, the Elite 30 mini covers up to 300 W, while the Elite 30 V2 covers up to 600 W. Sources and offer statuses were read on 2026-12-21 and are detailed below.",
+ "candidates": [
+  "EcoFlow TRAIL 200 DC",
+  "EcoFlow TRAIL 300 DC",
+  "Anker SOLIX C200 DC",
+  "Anker SOLIX C300 DC",
+  "Anker SOLIX C300X DC",
+  "Anker SOLIX C300",
+  "Jackery Explorer 100D",
+  "Jackery Explorer 240D",
+  "Jackery Explorer 300D",
+  "FOSSiBOT FDC300",
+  "BLUETTI Elite 30 mini",
+  "BLUETTI Elite 30 V2"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Station energy for an eight-hour shift",
+   "value": "216 Wh delivered over USB-C",
+   "source": "https://techtest.org/anker-solix-c300x-dc-im-test-die-dc-only-schwester-der-solix-c300-mit-140-w-usb-c/",
+   "source_title": "Anker SOLIX C300X DC im Test — Techtest",
+   "read": "2026-12-21",
+   "note": "8 h × (9 V × 3 A) = 216 Wh. The 27 W scenario uses Michael Barton’s constant USB-C bench load. Check the laptop’s average draw against this scenario."
+  },
+  {
+   "product": "general",
+   "label": "Why 140 W is the fast-charge breakpoint",
+   "value": "140 W",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro — Apple Support",
+   "read": "2026-12-21",
+   "note": "Apple lists a 140 W adapter with a USB-C to MagSafe 3 cable for 16-inch MacBook Pro fast charging. For the November 2023 model and later, Apple also lists a 240 W USB-C charge cable with the 140 W adapter."
+  },
+  {
+   "product": "EcoFlow TRAIL 200 DC",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "7 h 07 min",
+   "source": "https://www.ecoflow.com/us/trail-series",
+   "source_title": "EcoFlow TRAIL Series — EcoFlow US",
+   "read": "2026-12-21",
+   "note": "192 Wh ÷ 27 W ≈ 7.11 h. EcoFlow rates one USB-C output at 140 W and lists 4.03 lb in the US store specs at https://us.ecoflow.com/products/trail-series, also read 2026-12-21."
+  },
+  {
+   "product": "EcoFlow TRAIL 200 DC",
+   "label": "US retailer listing",
+   "value": "$99.00 USD",
+   "source": "https://www.bhphotovideo.com/c/product/1925467-REG/ecoflow_ef_trail200_usamz_n_trail_200_dc_portable.html",
+   "source_title": "EcoFlow TRAIL-Series 200 DC Portable Power Station — B&H",
+   "read": "2026-12-21",
+   "note": "Standalone EF-TRAIL200-USAMZ-N. B&H showed temporary stock depletion and a $20 holiday discount."
+  },
+  {
+   "product": "EcoFlow TRAIL 300 DC",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://us.ecoflow.com/products/trail-series?variant=54553980043337",
+   "source_title": "EcoFlow TRAIL Series — US store",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. The US specs list 5.69 lb and two 140 W USB-C ports. The exact standalone SKU had no active checkout offer. EcoFlow’s series page still displayed $159 on 2026-12-21 at https://www.ecoflow.com/us/trail-series."
+  },
+  {
+   "product": "EcoFlow TRAIL 300 DC",
+   "label": "Runtime derived from a USB-C discharge test",
+   "value": "3 h at 90 W",
+   "source": "https://www.hartware.de/2025/11/17/dc-powerstation-ecoflow-trail-300-im-test/3/",
+   "source_title": "DC-Powerstation Ecoflow Trail 300 im Test — Hartware",
+   "read": "2026-12-21",
+   "note": "Marc Kaiser measured 270 Wh on USB-C. 270 Wh ÷ (20 V × 4.5 A) = 3 h."
+  },
+  {
+   "product": "Anker SOLIX C200 DC",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "7 h 07 min",
+   "source": "https://www.bhphotovideo.com/lit_files/1192754.pdf",
+   "source_title": "Anker SOLIX C200 DC Portable Power Station User Guide",
+   "read": "2026-12-21",
+   "note": "192 Wh ÷ 27 W ≈ 7.11 h. Anker lists 4.2 lb and rates USB-C3 at 28 V × 5 A = 140 W."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://dccf75d8gej24.cloudfront.net/documents/TEM_A1726_V1_EN_UM_Web_20240913.pdf",
+   "source_title": "Anker SOLIX C300 DC Portable Power Station User Guide",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. The 6.17 lb station’s allocation table explicitly lists 140 W + 140 W when the two high-power ports are used together."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "US retailer offer",
+   "value": "$229.99 USD",
+   "source": "https://www.bestbuy.com/product/anker-solix-c300-dc-portable-power-station-288wh90000mah-300w-generator-power-bank-station-for-outdoor-camping-emergency-288-wh-capacity-dark-gray/JJ858RSLZV",
+   "source_title": "Anker SOLIX C300 DC Portable Power Station, Dark Gray — Best Buy",
+   "read": "2026-12-21",
+   "note": "Standalone dark gray SOLIX-26-PS, SKU 6693106. Best Buy showed an active purchase button. Anker’s own US listing showed sold out on 2026-12-21 at https://www.ankersolix.com/products/c300-dc."
+  },
+  {
+   "product": "Anker SOLIX C300X DC",
+   "label": "Runtime derived from a USB-C discharge test",
+   "value": "10 h 03 min at 27 W",
+   "source": "https://techtest.org/anker-solix-c300x-dc-im-test-die-dc-only-schwester-der-solix-c300-mit-140-w-usb-c/",
+   "source_title": "Anker SOLIX C300X DC im Test — Techtest",
+   "read": "2026-12-21",
+   "note": "Michael Barton measured 271.45 Wh. 271.45 Wh ÷ (9 V × 3 A) ≈ 10.05 h. The result applies to the tested C300X DC."
+  },
+  {
+   "product": "Anker SOLIX C300X DC",
+   "label": "Runtime derived from a full-rate USB-C discharge test",
+   "value": "1 h 57 min at 140 W",
+   "source": "https://techtest.org/anker-solix-c300x-dc-im-test-die-dc-only-schwester-der-solix-c300-mit-140-w-usb-c/",
+   "source_title": "Anker SOLIX C300X DC im Test — Techtest",
+   "read": "2026-12-21",
+   "note": "Michael Barton measured 273.08 Wh. 273.08 Wh ÷ (28 V × 5 A) ≈ 1.95 h."
+  },
+  {
+   "product": "Anker SOLIX C300X DC",
+   "label": "US retailer listing",
+   "value": "$239.99 USD",
+   "source": "https://www.bestbuy.com/product/anker-solix-c300x-dc-portable-power-station-288wh90000mah-300w-generator-power-bank-station-for-outdoor-camping-emergency-288-wh-capacity-black/JJ858RYV7S",
+   "source_title": "Anker SOLIX C300X DC Portable Power Station, Black — Best Buy",
+   "read": "2026-12-21",
+   "note": "Standalone black SOLIX-28-PS, SKU 6602626. Best Buy marked this SKU sold out."
+  },
+  {
+   "product": "Anker SOLIX C300",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://www.ankersolix.com/products/c300",
+   "source_title": "Anker SOLIX C300 Portable Power Station — Anker SOLIX US",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. This AC-equipped model has 300 W rated AC and 140 W USB-C. Anker marked the standalone station sold out."
+  },
+  {
+   "product": "Jackery Explorer 100D",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "3 h 33 min",
+   "source": "https://www.jackery.com/products/jackery-explorer-100d-portable-power-station",
+   "source_title": "Jackery Explorer 100D Portable Power Station — Jackery US",
+   "read": "2026-12-21",
+   "note": "96 Wh ÷ 27 W ≈ 3.56 h. Jackery rates a single USB-C connection at 140 W and showed the $119 black standalone unit sold out."
+  },
+  {
+   "product": "Jackery Explorer 100D",
+   "label": "US retailer offer",
+   "value": "$99.00 USD",
+   "source": "https://business.walmart.com/ip/Jackery-Explorer-100D-Portable-Power-Station-96Wh-LiFePO4-Battery-158W-Output-140W-PD-3-1-Fast-Charge-Multi-Device-Charging-1-5H-Recharge/21221315143?classType=REGULAR",
+   "source_title": "Jackery Explorer 100D Portable Power Station — Walmart",
+   "read": "2026-12-21",
+   "note": "Standalone 96 Wh unit, 1.89 lb, sold and shipped by Walmart. The default shipping location showed December 23."
+  },
+  {
+   "product": "Jackery Explorer 240D",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "9 h 29 min",
+   "source": "https://www.globenewswire.com/news-release/2025/09/23/3154696/0/en/Jackery-Launches-Explorer-240D-a-New-Ultra-Portable-DC-Output-Power-Station-for-Outdoor-and-On-the-Go-Lifestyles.html",
+   "source_title": "Jackery Launches Explorer 240D — Jackery release",
+   "read": "2026-12-21",
+   "note": "256 Wh ÷ 27 W ≈ 9.48 h. Jackery rates one USB-C port at 140 W. Jackery’s US store showed $219 and sold out for the standalone unit on 2026-12-21 at https://www.jackery.com/products/jackery-explorer-240d-series."
+  },
+  {
+   "product": "Jackery Explorer 300D",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://www.jackery.com/products/jackery-explorer-300d-portable-power-station?variant=42204275408983",
+   "source_title": "Jackery Explorer 300D Portable Power Station — Jackery US",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. The 5.5 lb standalone unit displayed $249 and a purchase button. Jackery specifies two individual 28 V × 5 A outputs at https://faq.jackery.com/hc/en-us/articles/52303653927835-Explorer-300D-Basic-Information, also read 2026-12-21."
+  },
+  {
+   "product": "Jackery Explorer 300D",
+   "label": "Runtime derived from a high-load USB-C discharge test",
+   "value": "2 h 23 min at 112 W",
+   "source": "https://www.hartware.de/2026/02/11/jackery-explorer-300d-powerstation-im-test/3/",
+   "source_title": "Jackery Explorer 300D Powerstation im Test — Hartware",
+   "read": "2026-12-21",
+   "note": "Marc Kaiser measured 267 Wh on USB-C. 267 Wh ÷ (28 V × 4 A) ≈ 2.38 h."
+  },
+  {
+   "product": "Jackery Explorer 300D",
+   "label": "Price per measured USB-C watt-hour",
+   "value": "$0.93 USD/Wh",
+   "source": "https://www.jackery.com/products/jackery-explorer-300d-portable-power-station?variant=42204275408983",
+   "source_title": "Jackery Explorer 300D Portable Power Station — Jackery US",
+   "read": "2026-12-21",
+   "note": "$249 ÷ 267 Wh ≈ $0.93/Wh. The denominator is Marc Kaiser’s 112 W USB-C result at https://www.hartware.de/2026/02/11/jackery-explorer-300d-powerstation-im-test/3/, read 2026-12-21."
+  },
+  {
+   "product": "FOSSiBOT FDC300",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://us.fossibot.com/products/fossibot-fdc300",
+   "source_title": "FOSSiBOT FDC300 DC Portable Power Station — FOSSiBOT US",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. FOSSiBOT lists 5.86 lb, two individually rated 140 W USB-C outputs and $149 for the standalone unit. The purchase control showed Notify Me When Available."
+  },
+  {
+   "product": "BLUETTI Elite 30 mini",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://www.bluettipower.com/products/elite-30-mini-portable-power-station?variant=50885594087643",
+   "source_title": "BLUETTI Elite 30 mini Portable Power Station — BLUETTI US",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. The standalone 7.3 lb, 300 W AC model was $249.99, with dispatch starting early February 2027. The US manual rates the socket and retractable cable individually at 28 V × 5 A = 140 W. https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/21dab9c4-799a-49ca-ac85-2d5df79a652f.pdf#page=17, read 2026-12-21."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Zero-loss runtime ceiling at 27 W",
+   "value": "10 h 40 min",
+   "source": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station",
+   "source_title": "BLUETTI Elite 30 V2 Portable Power Station — BLUETTI US",
+   "read": "2026-12-21",
+   "note": "288 Wh ÷ 27 W ≈ 10.67 h. The standalone Blush Pink unit displayed $289.99, 600 W continuous AC, 4.3 kg and one 140 W USB-C output. The early-January dispatch notice names Deep Gray and Light Gray."
+  },
+  {
+   "product": "general",
+   "label": "Near miss excluded from the 140 W comparison",
+   "value": "100 W USB-C maximum",
+   "source": "https://thiswatt.com/guides/portable-power-stations-for-laptops",
+   "source_title": "Portable Power Stations for Laptops: Buying by USB-C Load — thisWATT",
+   "read": "2026-12-21",
+   "note": "The guide reproduces EcoFlow’s manual rating of 20 V × 5 A = 100 W on the base RIVER 3 Plus."
+  }
+ ],
+ "unsourced": [
+  "Comparable full-discharge USB-C watt-hours at 27 W for the other candidates. The maker pages, manuals and named reviews yielded a direct 27 W result only for the Anker C300X DC. Hartware’s Jackery 300D and TRAIL 300 DC tests used 112 W and 90 W respectively, and The Technology Man measured the Elite 30 V2 on a separate DC path.",
+  "FOSSiBOT FDC300 simultaneous USB-C output allocation and a comparable discharge test. The US listing and manual give individual port ratings, and Best Batteries describes a conflicting combined limit without a bench test. https://us.fossibot.com/products/fossibot-fdc300 | https://cdn.shopify.com/s/files/1/0811/8386/7202/files/FDC300-User-Manual.pdf | https://en.best-batteries.com/reviews/fossibot-fdc300/ (read 2026-12-21).",
+  "An active US standalone offer and dispatch window for the EcoFlow TRAIL 300 DC, or a current US maker price for the Anker C200 DC and standalone AC-equipped C300. The EcoFlow variant checkout showed bundles, Anker’s C200 DC product URL did not provide a usable listing, and its C300 page showed Sold Out.",
+  "Shopify storecheck returned HTTP 429 or 404 for the requested product checks. Prices above come from readable product pages and are identified as offers or displayed listings according to the page status.",
+  "Direct opens of Macworld’s roundup, both ANZ exhibitor PDFs and several secondary saved-result URLs were blocked. Macworld’s detailed indexed article text was readable, but the direct article could not be verified. https://www.macworld.com/article/3021841/best-portable-power-stations-2.html (attempted 2026-12-21)."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

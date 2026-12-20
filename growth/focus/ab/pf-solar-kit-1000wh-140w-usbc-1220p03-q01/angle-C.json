@@ -1,0 +1,202 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Apple specifies USB-C to MagSafe 3 for 140 W fast charging on the 2021 and early-2023 16-inch MacBook Pro, with the 240 W USB-C-to-USB-C option starting with the November 2023 generation.",
+ "standout": 2,
+ "standout_why": "The cited Anker US product and bundle pages give station and port specs. The cited Anker Singapore page identifies both 140 W ports. The top Jackery Explorer 1000 v2 and HomePower 1000 v2 listings give their USB-C limits. These pages leave out Apple's model-year and cable pairing, and the saved answer gives only generic EPR cable advice. Compared on 2026-12-21 using https://www.ankersolix.com/products/c1000-gen2?aff_id=YOUR_ANKER_AFFILIATE_ID, https://www.ankersolix.com/products/c1000-gen2?selected=c1000-gen2-2, https://anker.com.sg/products/anker-solix-c1000-gen-2-portable-power-bank-station-1024wh-2000w-peak-3000w-9-port-generator-a1763?variant=51121943904541, https://www.jackery.com/products/jackery-explorer-1000-v2, and https://www.jackery.com/products/jackery-solar-generator-homepower-1000-v2.",
+ "decides": "For one compatible laptop, pick the BLUETTI Elite 100 mini + 100 W kit for its 140 W port and included solar lead. Pick the Elite 100 V2 + 200 W kit if you want more panel capacity in the box or need headroom above the mini manual's solar recovery requirement after a 0% shutdown. For a 2021 or early-2023 16-inch MacBook Pro, connect the station's high-power USB-C port to the Mac's MagSafe 3 port. The November 2023 model and later also have Apple's 240 W USB-C cable option. If two devices each need 140 W at once, Anker's C1000 Gen 2 has a measured dual-port advantage.",
+ "candidates": [
+  "BLUETTI Elite 100 mini",
+  "BLUETTI Elite 100 V2",
+  "Anker SOLIX C1000 Gen 2",
+  "EcoFlow DELTA 3 Plus",
+  "Jackery Explorer 1000 v2",
+  "EcoFlow DELTA 3"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "16-inch MacBook Pro cable by generation",
+   "value": "140 W USB-C source to MagSafe 3 for 2021 and early-2023 models. A 240 W USB-C-to-USB-C charge cable is also an Apple-listed option from November 2023 onward.",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro - Apple Support",
+   "read": "2026-12-21",
+   "note": "Apple lists these pairings with its own 140 W adapter. Match the station's 28 V / 5 A output and the laptop's supported charging path. Apple does not report a test of these stations."
+  },
+  {
+   "product": "general",
+   "label": "USB-C cable and power profile",
+   "value": "140 W USB PD uses 28 V / 5 A and a 240 W-rated USB-C-to-USB-C cable for the EPR connection.",
+   "source": "https://usb.org/usb-charger-pd",
+   "source_title": "USB Charger (USB Power Delivery) - USB-IF",
+   "read": "2026-12-21",
+   "note": "USB-IF puts the earlier 5 A profile at 20 V and 100 W. A 5 A marking by itself does not establish EPR capability."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "US laptop port and DC power limit",
+   "value": "1,004.8 Wh. One 140 W USB-C port at 28 V / 5 A, one 65 W USB-C port, and 200 W total DC output.",
+   "source": "https://device.report/m/706cfeca79d12949c7b9ab1cdba2bcb2f4d5c5d087f1fe737d6dea0f33e1a3a7",
+   "source_title": "BLUETTI Elite 100 mini Portable Power Station User Manual, US 120 V edition",
+   "read": "2026-12-21",
+   "note": "Enable DC output and use the port marked 140 W. BLUETTI requires a 5 A e-marked USB-C cable for the 5 A profile. The two USB-C nameplates add to 205 W, above the 200 W DC limit."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "Exact US 100 W kit and connection hardware",
+   "value": "Variant 49212165259483. One 100 W panel and one 10 A MC4-to-XT60 solar lead. US$599 listed.",
+   "source": "https://www.bluettipower.com/products/elite-100-mini-100w?variant=49212165259483",
+   "source_title": "BLUETTI Elite 100 mini + 100W - BLUETTI US",
+   "read": "2026-12-21",
+   "note": "The exact kit's named option shows $599, matching the Shopify search result. The kit page gives a Jan. 19, 2027 shipping start for orders placed on or after Dec. 14 PST. The separate panel page gives its own later estimate. No laptop charging cable appears in the packing list."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "100 W panel ratings and separate shipping notice",
+   "value": "SP100L: 24.62 V open circuit, 5.13 A short circuit, MC4. Expected to ship Jan. 29, 2027 on the panel listing.",
+   "source": "https://www.bluettipower.com/products/foldable-solar-panel-sp100l?variant=46605170671835",
+   "source_title": "BLUETTI SP100L Solar Panel | 100W - BLUETTI US",
+   "read": "2026-12-21",
+   "note": "The panel's published ratings fall within the mini's 12–60 V and 10 A input limits. The shipping notice is from the panel listing."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "Solar input and recovery after 0% during storage or startup",
+   "value": "350 W maximum solar input, 12–60 V open circuit and 10 A maximum through XT60. BLUETTI specifies more than 100 W of actual solar input if using solar for this 0% recovery.",
+   "source": "https://device.report/m/706cfeca79d12949c7b9ab1cdba2bcb2f4d5c5d087f1fe737d6dea0f33e1a3a7",
+   "source_title": "BLUETTI Elite 100 mini Portable Power Station User Manual, US 120 V edition",
+   "read": "2026-12-21",
+   "note": "Section 9 recommends AC for this recovery case. A single panel rated 100 W gives no rated headroom above the manual's threshold. This limit concerns recovery from 0% during storage or startup."
+  },
+  {
+   "product": "BLUETTI Elite 100 mini",
+   "label": "US 200 W option and packing-list omission",
+   "value": "Variant 49212173091035. One 200 W panel at US$649 listed.",
+   "source": "https://www.bluettipower.com/products/elite-100-mini-200w-1?country=US&currency=USD&variant=49212173091035",
+   "source_title": "BLUETTI Elite 100 mini + 200W - BLUETTI US",
+   "read": "2026-12-21",
+   "note": "The packing list names the panel, AC cable and car cable. It omits the MC4-to-XT60 solar lead that the 100 W kit itemizes and the station manual requires."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "US laptop port and solar connector",
+   "value": "1,024 Wh. One 140 W USB-C port at 28 V / 5 A and one 100 W USB-C port at up to 20 V / 5 A. Solar input is 12–60 V open circuit, up to 20 A and 1,000 W via MC4-to-XT60.",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/05/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-compressed-1778644662971-cfcb.pdf#page=21",
+   "source_title": "BLUETTI Elite 100 V2 User Manual, US edition",
+   "read": "2026-12-21",
+   "note": "Enable DC output and connect the laptop to the port labeled 140 W. For solar expansion through both MC4 branches, the manual calls for matching panel types and ratings on the parallel branches."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Exact US 200 W kit and connection hardware",
+   "value": "Variant 47048301347035. One 200 W panel and one solar charging cable. US$699 listed.",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-200w-solar?variant=47048301347035",
+   "source_title": "BLUETTI Elite 100 V2 + 200W - BLUETTI US",
+   "read": "2026-12-21",
+   "note": "The exact kit shows $699, matching the Shopify search result. The kit page expects the station to start shipping in late December 2026 for orders placed on or after Nov. 19 PST. No laptop charging cable appears in the packing list."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "200 W panel ratings and separate shipping notice",
+   "value": "SP200L: 24.6 V open circuit, 10.8 A short circuit, standard MC4. The order-date-specific notice gives Jan. 25, 2027 for orders placed on or after Dec. 14 PST.",
+   "source": "https://www.bluettipower.com/products/200w-portable-solar-panel?variant=46104316248283",
+   "source_title": "BLUETTI 200W Portable Solar Panel - BLUETTI US",
+   "read": "2026-12-21",
+   "note": "The published panel ratings fit the V2's input limits. The panel page also displays a separate late-July banner, so Jan. 25 is the specific notice for the stated order dates."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "A1763 high-power USB-C ports and low-power pair",
+   "value": "1,024 Wh. USB-C2 and USB-C3 each support 140 W at 28 V / 5 A. USB-C1 is 15 W maximum and shares a 20 W budget with USB-A.",
+   "source": "https://326energy.com/docs/products/anker-c1000-gen2/User_Manual.pdf#page=10",
+   "source_title": "Anker SOLIX C1000 Gen 2 Portable Power Station User Guide (A1763)",
+   "read": "2026-12-21",
+   "note": "The two rightmost USB-C ports are C2 and C3. Use either for the laptop."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Measured simultaneous USB-C output",
+   "value": "140 W + 140 W simultaneously, 280 W total.",
+   "source": "https://thetechnologyman.com/record-breaking-charge-speed-anker-solix-c1000-gen-2-power-station-review/",
+   "source_title": "Record-Breaking Charge Speed? Anker Solix C1000 Gen 2 Power Station Review - The Technology Man",
+   "read": "2026-12-21",
+   "note": "Gidon tested a power bank pulling 140 W on one port and a load tester pulling 140 W on the other on his UK review unit. The US manual gives the same individual port ratings. The test did not report simultaneous loading of USB-C1 and USB-A."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Maker US 100 W bundle",
+   "value": "One PS100 100 W bifacial panel. US$999.99 displayed.",
+   "source": "https://us.ankersolix.com/products/c1000-gen2-with-100w-bifacial-solar-panel",
+   "source_title": "Anker SOLIX C1000 Gen 2 Portable Power Station with 100W Bifacial Solar Panel - Ankersolix US",
+   "read": "2026-12-21",
+   "note": "The direct page displays both a sold-out label and an Add to Cart control. The Shopify search result matches the price. Orderability remains unresolved."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "B&H exact 100 W kit and solar hardware",
+   "value": "MFR B17631A9. One PS100 bifacial panel, two 8.2 ft solar cables and one 1.6 ft XT60i solar cable. US$749.99.",
+   "source": "https://www.bhphotovideo.com/c/product/1986925-REG/anker_b17631a9_solix_c1000_gen_2.html",
+   "source_title": "Anker SOLIX C1000 Gen 2 Portable Power Station with 100W Bifacial Solar Panel Kit - B&H",
+   "read": "2026-12-21",
+   "note": "B&H lists the kit as Special Order and expects availability at the end of January 2027. No laptop charging cable appears in the packing list."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Maker US two-panel bundle",
+   "value": "2 × 100 W bifacial panels. US$1,299.99 displayed.",
+   "source": "https://us.ankersolix.com/products/c1000-gen2-100w-bifacial-solar-panel-2",
+   "source_title": "Anker SOLIX C1000 Gen 2 + 2× 100W Bifacial Solar Panel - Ankersolix US",
+   "read": "2026-12-21",
+   "note": "The direct page displays both a sold-out label and an Add to Cart control. The Shopify search result matches the price. Orderability remains unresolved."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "US 140 W USB-C configuration",
+   "value": "1,024 Wh. Two USB-C outputs at 140 W each via 28 V / 5 A, 280 W total.",
+   "source": "https://www.rei.com/media/8f4778a4-a38d-4349-a975-84df009a5988#page=27",
+   "source_title": "EcoFlow DELTA 3 Plus Portable Power Station User Manual",
+   "read": "2026-12-21",
+   "note": "EcoFlow's own manual lists the shared total and identifies the US model in its regional output table."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "US NextGen 220 W kit listing",
+   "value": "One NextGen 220 W bifacial portable panel. US$919 displayed.",
+   "source": "https://us.ecoflow.com/collections/delta-series-solar-generators/products/delta-3-series-solar-generator-pv220w?bvstate=pg%3A2%2Fct%3Aq",
+   "source_title": "EcoFlow DELTA 3 Series Solar Generator (PV220W) - EcoFlow US",
+   "read": "2026-12-21",
+   "note": "EcoFlow says the panel and station ship separately. The page displays Sold out despite an end-of-January 2027 preorder estimate. The station manual specifies a Solar to XT60i cable, which is sold separately for the bare station."
+  },
+  {
+   "product": "Jackery Explorer 1000 v2",
+   "label": "Direct USB-C exclusion",
+   "value": "100 W maximum at 20 V / 5 A on the higher-power USB-C port. The other port is 30 W maximum.",
+   "source": "https://www.jackery.com/products/jackery-explorer-1000-v2",
+   "source_title": "Jackery 1000 v2 Solar Generator | Explorer 1000 v2 Kits",
+   "read": "2026-12-21",
+   "note": "The maker's port table excludes this kit from a 140 W direct-DC finder."
+  },
+  {
+   "product": "EcoFlow DELTA 3",
+   "label": "Standard model USB-C exclusion",
+   "value": "100 W maximum USB-C on the standard DELTA 3 solar kit.",
+   "source": "https://us.ecoflow.com/products/ecoflow-delta-3-solar-generator?variant=55488102269001",
+   "source_title": "EcoFlow DELTA 3 Solar Generator - EcoFlow US",
+   "read": "2026-12-21",
+   "note": "Look for Plus on the station and the kit listing when buying for 140 W."
+  }
+ ],
+ "unsourced": [
+  "Included MC4-to-XT60 solar lead for the exact Elite 100 mini + 200 W variant. The US kit packing list omits it, the US station manual lists it as optional, and the named reviews opened did not document this exact kit's contents.",
+  "Cold-corrected open-circuit voltage for the exact BLUETTI kit panels. The US panel pages and the panel manuals opened give published Voc, but did not supply a verified model-specific Voc temperature coefficient for this calculation.",
+  "Exact US EcoFlow DELTA 3 Plus + NextGen 220 W kit packing list for the Solar to XT60i lead. The maker's bundle page and station manual did not establish inclusion for the exact kit.",
+  "US Anker C1000 Gen 2 output with both 140 W ports, USB-C1 and USB-A loaded together. The US listing and manual give individual port limits and the 20 W low-power pair budget. Gidon's test loaded C2 and C3 only.",
+  "Minimum firmware version for 140 W output and an end-to-end 140 W measurement on an exact supported 16-inch MacBook Pro with a US kit. The maker documents establish port and laptop cable compatibility, and the named reviews opened did not establish those additional details."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
