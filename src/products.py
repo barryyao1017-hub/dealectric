@@ -15144,6 +15144,23 @@ PRODUCTS = [
  "ship_notes": ['Battery-only variant 67715574333660 was sold out at LiTime on 2026-12-19. The in-stock listing was the charger bundle.'],
  "caveats": []},
 
+{"slug": 'fossibot-f3600-pro-sp400-pro-solar-kit',
+ "brand": 'FOSSiBOT',
+ "program": 'impact:fossibot',
+ "category": 'solar-kit',
+ "name": 'FOSSiBOT F3600 Pro + SP400 Pro 400 W Solar Generator Kit',
+ "model": 'F3600 Pro + 1× SP400 Pro',
+ "url": 'https://us.fossibot.com/products/fossibot-f3600pro-solar-generator?variant=68307640254786',
+ "price": 1628,
+ "verified": '2026-12-21',
+ "specs": [('US store variant', '68307640254786'), ('Rated battery', '3,840 Wh LiFePO₄'), ('AC output', '3,600 W continuous, 7,200 W surge'), ('Included solar', 'One SP400 Pro 400 W bifacial panel and the station’s MC4-to-XT90 charging lead'), ('Solar input', '2,000 W maximum, 12–160 V, XT90'), ('Battery expansion', 'Up to two FB3840 packs for 11,520 Wh total')],
+ "warranty": 'FOSSiBOT lists 2 + 3 years for the station purchased direct. Read 2026-12-21 on the US kit page.',
+ "returns": 'FOSSiBOT allows eligible unused, complete returns in original packaging within 30 days of purchase. The buyer pays round-trip shipping for a change-of-mind return. Read 2026-12-21 at https://us.fossibot.com/pages/refund-policy.',
+ "summary": 'A 3,840 Wh power station with one 400 W folding panel for refrigerator backup from a full battery.',
+ "fit": 'Short outages or setups with another way to recharge. Its included panel leaves a modeled 163 Wh daily deficit for a 525 kWh/year refrigerator at five peak sun hours.',
+ "ship_notes": ['2026-12-21 — The selected kit showed Pre-order and an expected December 23, 2026 restock. FOSSiBOT ships the station and panel separately.', '2026-12-21 — The separately sold FB3840 showed Notify Me. Its December 10 restock estimate had passed. https://us.fossibot.com/products/fossibot-fb3840'],
+ "caveats": ['The 400 W in the box is the panel rating. The 2,000 W input rating is the station’s charging ceiling.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

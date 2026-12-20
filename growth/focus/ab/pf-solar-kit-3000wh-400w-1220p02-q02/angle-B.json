@@ -1,0 +1,448 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that a 400 W kit with five peak-sun hours replaces about 1.28 kWh of AC use per day, roughly 0.16 kWh short of the daily energy in the ENERGY STAR rating for a GE GNE25DYR-series refrigerator.",
+ "standout": 2,
+ "standout_why": "Home Stuff Reviews gives a panel derating and refill estimate, Home Power Up gives appliance runtimes and discusses solar charging, and Dealectric already compares refill hours and cost per delivered Wh. The saved answer gives 1.50 kWh/day of solar harvest and a separate 60 W fridge scenario. The new calculation puts both numbers on the AC side of the battery and identifies the daily solar shortfall for a named refrigerator. Compared on 2026-12-21: https://homestuffreviews.com/best-appliances/best-solar-generators/ | https://homepowerup.com/best-solar-generator-kits-for-home-backup/ | https://dealectric.com/best-solar-generator-kit-under-3000 | https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2394075/export/pdf#page=1",
+ "decides": "For a recurring outage, size the solar array to the daily load. The GE example needs about 451 W of rated panels to break even under this model, so extra battery capacity buys time while the daily deficit continues. For a purchase with exactly 400 W included, the BLUETTI Elite 300 is the documented maker preorder and has two lighter panel lifts. The FOSSiBOT F3600 Pro is the stronger capacity-for-price option if ordering reopens. The backordered ABOK Ark3600 has the longest modeled battery-only runtime of these eight, and its included panel takes about 5.1 modeled sunny days to refill it. The public prices, availability and arithmetic supporting those calls are below.",
+ "candidates": [
+  "EcoFlow DELTA 3 Ultra Plus + 400 W",
+  "Anker SOLIX F3000 + PS400 Bifacial",
+  "Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+  "ABOK Ark3600 + Ark3600E + 400 W",
+  "ABOK Ark2000 + Ark2000E + 400 W",
+  "FOSSiBOT F3600 Pro + SP400 Pro",
+  "BLUETTI Elite 300 + 2× SP200L",
+  "ALLPOWERS R3500 + SP037"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Why 3,000 Wh and 400 W is a breakpoint",
+   "value": "9.4 peak-sun hours",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+   "source_title": "OutdoorGearLab — The Best Power Stations of 2026",
+   "read": "2026-12-21",
+   "note": "OutdoorGearLab's estimate for two 200 W panels is 3,000 Wh ÷ (400 W × 0.80) = 9.4 h from empty, about 1.9 days at five peak-sun hours per day."
+  },
+  {
+   "product": "general",
+   "label": "Shared solar and AC planning assumptions",
+   "value": "1,275 Wh AC/day, or 53.1 W averaged across 24 hours",
+   "source": "https://homestuffreviews.com/best-appliances/best-solar-generators/",
+   "source_title": "Home Stuff Reviews — 5 Best Solar Generators, and What the Panel Rating Really Means",
+   "read": "2026-12-21",
+   "note": "400 W × 0.75 × 5 h × 0.85 = 1,275 Wh AC/day. The 75% net solar yield follows Chris Parks's planning factor, and 85% AC delivery and five peak-sun hours per day are explicit scenario assumptions. Refill rows use nominal storage and 300 W net charging, with no simultaneous loads. AC runtime and reheat rows use measured or estimated delivered energy and start from full without solar. Additional inverter standby can shorten cycling runtimes."
+  },
+  {
+   "product": "general",
+   "label": "Daily AC shortfall for the GE GNE25DYR-series refrigerator",
+   "value": "163 Wh/day",
+   "source": "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2394075/export/pdf#page=1",
+   "source_title": "ENERGY STAR certified refrigerator record — GE GNE25DYR series",
+   "read": "2026-12-21",
+   "note": "525,000 Wh/year ÷ 365 − 1,275 Wh/day = 163 Wh/day short. The standardized annual energy figure averages about 60 W and actual outage use varies."
+  },
+  {
+   "product": "general",
+   "label": "Panel rating that breaks even for the same GE refrigerator",
+   "value": "451 W, approximately",
+   "source": "https://www.energystar.gov/productfinder/product/certified-residential-refrigerators/details/2394075/export/pdf#page=1",
+   "source_title": "ENERGY STAR certified refrigerator record — GE GNE25DYR series",
+   "read": "2026-12-21",
+   "note": "(525,000 Wh ÷ 365) ÷ (5 h × 0.75 × 0.85) = 451 W of rated panels, before any additional loads or standby allowance."
+  },
+  {
+   "product": "general",
+   "label": "Comparable microwave reheat",
+   "value": "77.5 Wh per three-minute reheat",
+   "source": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMC1655BS_OM_EN_v1.pdf#page=8",
+   "source_title": "Sharp SMC1655BS microwave operation manual",
+   "read": "2026-12-21",
+   "note": "1,550 W electrical input × 3/60 h = 77.5 Wh. Three minutes at full power is the comparison scenario. Counts are rounded down and exclude standby between reheats."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 400 W",
+   "label": "Nominal energy per carried pound for the identified US hardware",
+   "value": "28.0 Wh/lb",
+   "source": "https://www.bhphotovideo.com/c/product/1933741-REG/ecoflow_d3up_400w_delta_3_ultra_plus.html",
+   "source_title": "B&H — EcoFlow DELTA 3 Ultra Plus with 400W Portable Solar Panel, D3UP-400W",
+   "read": "2026-12-21",
+   "note": "3,072 Wh ÷ (74.3 lb station + 35.3 lb panel) = 28.0 Wh/lb. This is the D3UP-400W configuration identified by B&H. EcoFlow's panel manual gives the panel mass at https://websiteoss.ecoflow.com/cms/upload/2024/5/10/EcoFlow%20400W%20Portable%20Solar%20Panel-User%20Manual%20V1.0%20%28EN%2BDE%2BFR%2BIT%2BES%2BNL%2BRU%2BJP%2BKR%2BCHS%2BCHT%29_1715333767494.pdf#page=9, read 2026-12-21."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 400 W",
+   "label": "Reheats per charge",
+   "value": "36 reheats",
+   "source": "https://brainsreport.com/review/ecoflow-delta-3-ultra-plus-review/",
+   "source_title": "Brains Report — Is the EcoFlow Delta 3 Ultra Plus Worth $1,500?",
+   "read": "2026-12-21",
+   "note": "Floor(2,840 Wh ÷ 77.5 Wh) = 36. Brains Report discharged the station through a 1,500 W space heater, close to the microwave's input."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 400 W",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "43.5 h",
+   "source": "https://www.storagereview.com/review/ecoflow-delta-3-max-plus-ultra-plus-review-scalable-portable-power-stations-for-home-and-off-grid-use",
+   "source_title": "StorageReview — EcoFlow DELTA 3 Max Plus & Ultra Plus Review",
+   "read": "2026-12-21",
+   "note": "2,610 Wh ÷ (150 W × 0.40) = 43.5 h. StorageReview measured 2,610 Wh on a full discharge. The runtime is an extrapolation to the stated cycling load."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 400 W",
+   "label": "Refill from the included panel",
+   "value": "10.2 peak-sun hours, about 2.0 modeled sunny days",
+   "source": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-plus-portable-power-station-3072wh?variant=55612118663241",
+   "source_title": "EcoFlow US — DELTA 3 Ultra Plus, 400 W variant URL",
+   "read": "2026-12-21",
+   "note": "3,072 Wh ÷ (400 W × 0.75) = 10.24 h, using the kit composition opened at B&H on 2026-12-21. The maker page rendered a sold-out bare-station offer in the selector, so its displayed price is excluded."
+  },
+  {
+   "product": "Anker SOLIX F3000 + PS400 Bifacial",
+   "label": "Nominal energy per carried pound",
+   "value": "27.1 Wh/lb",
+   "source": "https://www.ankersolix.com/ca/products/400w-portable-solar-panel?variant=44698863108260",
+   "source_title": "Anker SOLIX — PS400 Bifacial Portable Solar Panel",
+   "read": "2026-12-21",
+   "note": "3,072 Wh ÷ (91.5 lb station + 21.9 lb PS400 Bifacial with stand) = 27.1 Wh/lb. Station from https://www.ankersolix.com/products/f3000, read 2026-12-21. The dealer table gives two different weights for a generically labeled PS400, so this uses Anker's specifically named bifacial model."
+  },
+  {
+   "product": "Anker SOLIX F3000 + PS400 Bifacial",
+   "label": "Reheats per charge",
+   "value": "About 36 reheats",
+   "source": "https://www.notebookcheck.net/Powerhouse-with-3-6-kW-and-3-kWh-Anker-Solix-F3000-review.1230949.0.html",
+   "source_title": "Notebookcheck — Anker Solix F3000 review",
+   "read": "2026-12-21",
+   "note": "Nearly 2,800 Wh ÷ 77.5 Wh ≈ 36. Marcus Schwarten measured nearly 2,800 Wh at 1,800 W on the EU unit. Use as a proxy for the US kit."
+  },
+  {
+   "product": "Anker SOLIX F3000 + PS400 Bifacial",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "41.7 h",
+   "source": "https://www.notebookcheck.net/Powerhouse-with-3-6-kW-and-3-kWh-Anker-Solix-F3000-review.1230949.0.html",
+   "source_title": "Notebookcheck — Anker Solix F3000 review",
+   "read": "2026-12-21",
+   "note": "2,500 Wh ÷ (150 W × 0.40) = 41.7 h. Marcus Schwarten measured about 2,500 Wh at roughly 200 W on the EU unit. Lower-load cycling runtime is an estimate."
+  },
+  {
+   "product": "Anker SOLIX F3000 + PS400 Bifacial",
+   "label": "Refill from the included panel",
+   "value": "10.2 peak-sun hours, about 2.0 modeled sunny days",
+   "source": "https://greenvistaliving.com/products/anker-solix-f3000-portable-power-station-400w-solar-panel-with-free-tt-30-cable",
+   "source_title": "Green Vista Living — Anker SOLIX F3000 + 400 W Bifacial Solar Panel",
+   "read": "2026-12-21",
+   "note": "3,072 Wh ÷ (400 W × 0.75) = 10.24 h. The kit lists a high-voltage cable. Its panel table gives 48 V operating, 57.6 V open circuit and 8.33 A. The US F3000 manual gives the high-PV port 11–165 V, 17 A and 1,600 W at https://device.report/m/f0b8f326d7708e435826eb41f2747cb6e566cca7fd8c1644dfc09d3c7958163f.pdf#page=17, read 2026-12-21."
+  },
+  {
+   "product": "Anker SOLIX F3000 + PS400 Bifacial",
+   "label": "Public kit price per usable AC Wh",
+   "value": "$1.00/Wh",
+   "source": "https://greenvistaliving.com/products/anker-solix-f3000-portable-power-station-400w-solar-panel-with-free-tt-30-cable",
+   "source_title": "Green Vista Living — Anker SOLIX F3000 + 400 W Bifacial Solar Panel",
+   "read": "2026-12-21",
+   "note": "$2,498.99 ÷ 2,500 Wh = $1.00/Wh using the Notebookcheck EU measurement above. Dealer lists preorder. Anker's US station page shows sold out, so the retailer price is only the benchmark for the offer shown in the saved answer."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "label": "Nominal energy per carried pound",
+   "value": "33.9 Wh/lb",
+   "source": "https://ecosolarkits.com/products/jackery-solar-generator-homepower-3600-plus-with-2x-solarsaga-200w",
+   "source_title": "Eco Solar Kits — Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "read": "2026-12-21",
+   "note": "3,584 Wh ÷ (77.16 lb station + 2 × 14.33 lb panels) = 33.9 Wh/lb."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "label": "Reheats per charge",
+   "value": "41 reheats",
+   "source": "https://www.thesolarlab.com/review/jackery-homepower-3600-plus",
+   "source_title": "The Solar Lab — Jackery HomePower 3600 Plus Review",
+   "read": "2026-12-21",
+   "note": "Floor((3,584 Wh × 0.89) ÷ 77.5 Wh) = 41. Estimated using The Solar Lab's measured inverter efficiency."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "53.2 h before additional idle draw",
+   "source": "https://www.thesolarlab.com/review/jackery-homepower-3600-plus",
+   "source_title": "The Solar Lab — Jackery HomePower 3600 Plus Review",
+   "read": "2026-12-21",
+   "note": "(3,584 Wh × 0.89) ÷ (150 W × 0.40) = 53.2 h. The Solar Lab also reports about 34 W of idle consumption, so a cycling appliance with AC left on can run materially less time."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "label": "Refill from the included panels",
+   "value": "11.9 peak-sun hours, about 2.4 modeled sunny days",
+   "source": "https://ecosolarkits.com/products/jackery-solar-generator-homepower-3600-plus-with-2x-solarsaga-200w",
+   "source_title": "Eco Solar Kits — Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "read": "2026-12-21",
+   "note": "3,584 Wh ÷ (2 × 200 W × 0.75) = 11.95 h. The listing gives 18 V operating and 22 V open circuit per panel with two 8 mm inputs rated 12 A each above 16 V and 1,000 W combined. Jackery lists two multifunctional charging cables for the kit at https://www.jackery.com/products/jackery-solar-generator-homepower-3600-plus, read 2026-12-21."
+  },
+  {
+   "product": "Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "label": "Public kit price per estimated usable AC Wh",
+   "value": "$0.80/Wh",
+   "source": "https://ecosolarkits.com/products/jackery-solar-generator-homepower-3600-plus-with-2x-solarsaga-200w",
+   "source_title": "Eco Solar Kits — Jackery HomePower 3600 Plus + 2× SolarSaga 200 W",
+   "read": "2026-12-21",
+   "note": "$2,549 ÷ (3,584 Wh × 0.89) = $0.80/Wh using The Solar Lab's efficiency above. The seller lists preorder with estimated mid-January dispatch and shows an order button."
+  },
+  {
+   "product": "ABOK Ark3600 + Ark3600E + 400 W",
+   "label": "Nominal energy per carried pound",
+   "value": "39.5 Wh/lb",
+   "source": "https://us.abokpower.com/products/ark3600-3840wh-power-station?source=header-nav-drawer",
+   "source_title": "ABOK US — Ark3600 and Ark3600E specifications",
+   "read": "2026-12-21",
+   "note": "7,680 Wh ÷ [92.6 lb + (36.5 kg + 9.68 kg) × 2.20462 lb/kg] = 39.5 Wh/lb, or 194.4 lb across three pieces. Panel mass is from https://us.abokpower.com/cdn/shop/files/pv400_en.pdf?v=12330345399303261800, read 2026-12-21."
+  },
+  {
+   "product": "ABOK Ark3600 + Ark3600E + 400 W",
+   "label": "Reheats per charge",
+   "value": "84 reheats",
+   "source": "https://www.walmart.com/ip/19187564570",
+   "source_title": "Walmart — ABOK Ark3600 7,680 Wh Solar Generator with Expansion Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "Floor((7,680 Wh × 0.85) ÷ 77.5 Wh) = 84 modeled reheats."
+  },
+  {
+   "product": "ABOK Ark3600 + Ark3600E + 400 W",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "108.8 h",
+   "source": "https://www.walmart.com/ip/19187564570",
+   "source_title": "Walmart — ABOK Ark3600 7,680 Wh Solar Generator with Expansion Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "(7,680 Wh × 0.85) ÷ (150 W × 0.40) = 108.8 h, estimated."
+  },
+  {
+   "product": "ABOK Ark3600 + Ark3600E + 400 W",
+   "label": "Refill from the included panel",
+   "value": "25.6 peak-sun hours, about 5.1 modeled sunny days",
+   "source": "https://www.walmart.com/ip/19187564570",
+   "source_title": "Walmart — ABOK Ark3600 7,680 Wh Solar Generator with Expansion Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "7,680 Wh ÷ (400 W × 0.75) = 25.6 h. The station's US spec table gives an XT90 input at 11.5–160 V and 2,000 W. The ASP400 manual gives 40 V operating, 48 V open circuit and 10 A operating into MC4. Sources are the ABOK station page and ASP400 manual cited above, both read 2026-12-21."
+  },
+  {
+   "product": "ABOK Ark3600 + Ark3600E + 400 W",
+   "label": "Public kit price per estimated usable AC Wh",
+   "value": "$0.35/Wh",
+   "source": "https://www.walmart.com/ip/19187564570",
+   "source_title": "Walmart — ABOK Ark3600 7,680 Wh Solar Generator with Expansion Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "$2,299 ÷ (7,680 Wh × 0.85) = $0.35/Wh. The ABOK US marketplace offer was on backorder for the displayed Sacramento ZIP with a January 5, 2027 estimate. The station, expansion battery and panel ship in separate boxes."
+  },
+  {
+   "product": "ABOK Ark2000 + Ark2000E + 400 W",
+   "label": "Nominal energy per carried pound",
+   "value": "33.8 Wh/lb",
+   "source": "https://us.abokpower.com/products/ark2000-2000w-power-station",
+   "source_title": "ABOK US — Ark2000 and Ark2000E specifications",
+   "read": "2026-12-21",
+   "note": "3,072 Wh ÷ [39.7 lb + (13.5 kg + 9.68 kg) × 2.20462 lb/kg] = 33.8 Wh/lb, or 90.8 lb across three pieces. Panel mass is from the ASP400 manual cited above, read 2026-12-21."
+  },
+  {
+   "product": "ABOK Ark2000 + Ark2000E + 400 W",
+   "label": "Reheats per charge",
+   "value": "33 reheats",
+   "source": "https://www.walmart.com/ip/19175263786",
+   "source_title": "Walmart — ABOK Ark2000 3,072 Wh Solar + Storage Kit with Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "Floor((3,072 Wh × 0.85) ÷ 77.5 Wh) = 33 modeled reheats."
+  },
+  {
+   "product": "ABOK Ark2000 + Ark2000E + 400 W",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "43.5 h",
+   "source": "https://www.walmart.com/ip/19175263786",
+   "source_title": "Walmart — ABOK Ark2000 3,072 Wh Solar + Storage Kit with Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "(3,072 Wh × 0.85) ÷ (150 W × 0.40) = 43.5 h, estimated."
+  },
+  {
+   "product": "ABOK Ark2000 + Ark2000E + 400 W",
+   "label": "Refill from the included panel",
+   "value": "10.2 peak-sun hours, about 2.0 modeled sunny days",
+   "source": "https://www.walmart.com/ip/19175263786",
+   "source_title": "Walmart — ABOK Ark2000 3,072 Wh Solar + Storage Kit with Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "3,072 Wh ÷ (400 W × 0.75) = 10.24 h. ABOK's US product page lists 11.5–90 V, 1,200 W and XT60 at https://us.abokpower.com/products/ark2000-2000w-power-station, read 2026-12-21. The ASP400 manual lists an MC4 panel."
+  },
+  {
+   "product": "ABOK Ark2000 + Ark2000E + 400 W",
+   "label": "Public kit price per estimated usable AC Wh",
+   "value": "$0.46/Wh",
+   "source": "https://www.walmart.com/ip/19175263786",
+   "source_title": "Walmart — ABOK Ark2000 3,072 Wh Solar + Storage Kit with Battery and 400 W Panel",
+   "read": "2026-12-21",
+   "note": "$1,199 ÷ (3,072 Wh × 0.85) = $0.46/Wh. The ABOK US marketplace offer was on backorder for the displayed Sacramento ZIP with a January 7, 2027 estimate. The station, expansion battery and panel ship in separate boxes."
+  },
+  {
+   "product": "general",
+   "label": "ABOK panel rating cross-check",
+   "value": "400 W from the ASP400 manual",
+   "source": "https://us.abokpower.com/cdn/shop/files/pv400_en.pdf?v=12330345399303261800",
+   "source_title": "ABOK ASP400 user manual, specifications on page 2",
+   "read": "2026-12-21",
+   "note": "40 V operating × 10 A operating = 400 W. The current US panel page shows 20 V operating and 24 V open circuit, while the same model's manual gives 40 V and 48 V. The estimates use the manual. Store page read 2026-12-21 at https://us.abokpower.com/products/400w-solar-panel."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+   "label": "Nominal energy per carried pound",
+   "value": "34.2 Wh/lb",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "source_title": "FOSSiBOT US — F3600 Pro + 400W Portable Solar Panel",
+   "read": "2026-12-21",
+   "note": "3,840 Wh ÷ (92.59 lb station + 19.8 lb SP400 Pro) = 34.2 Wh/lb. Panel mass from https://us.fossibot.com/products/fossibot-sp400-pro, read 2026-12-21."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+   "label": "Reheats per charge",
+   "value": "42 reheats",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "source_title": "FOSSiBOT US — F3600 Pro + 400W Portable Solar Panel",
+   "read": "2026-12-21",
+   "note": "Floor((3,840 Wh × 0.85) ÷ 77.5 Wh) = 42 modeled reheats."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "54.4 h",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "source_title": "FOSSiBOT US — F3600 Pro + 400W Portable Solar Panel",
+   "read": "2026-12-21",
+   "note": "(3,840 Wh × 0.85) ÷ (150 W × 0.40) = 54.4 h, estimated."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+   "label": "Refill from the included panel",
+   "value": "12.8 peak-sun hours, about 2.6 modeled sunny days",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "source_title": "FOSSiBOT US — F3600 Pro + 400W Portable Solar Panel",
+   "read": "2026-12-21",
+   "note": "3,840 Wh ÷ (400 W × 0.75) = 12.8 h. The station lists 2,000 W and 12–160 V solar input. The SP400 Pro is 32.6 V operating, 39.1 V open circuit and 12.3 A operating with MC4. Panel source read 2026-12-21 at https://us.fossibot.com/products/fossibot-sp400-pro."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+   "label": "Listed kit price per estimated usable AC Wh",
+   "value": "$0.50/Wh",
+   "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator?_pos=5&_sid=045cf442b&_ss=r&variant=68307640254786",
+   "source_title": "FOSSiBOT US — F3600 Pro + 1× SP400 Pro variant 68307640254786",
+   "read": "2026-12-21",
+   "note": "$1,628 ÷ (3,840 Wh × 0.85) = $0.50/Wh. The maker displays a December 23, 2026 expected restock, separate panel shipping and a Notify Me button. This is a listed price for a restock candidate."
+  },
+  {
+   "product": "BLUETTI Elite 300 + 2× SP200L",
+   "label": "Nominal energy per carried pound",
+   "value": "32.7 Wh/lb",
+   "source": "https://www.bluettipower.com/products/200w-portable-solar-panel",
+   "source_title": "BLUETTI US — SP200L 200 W Portable Solar Panel",
+   "read": "2026-12-21",
+   "note": "3,014.4 Wh ÷ (57.98 lb station + 2 × 17.15 lb panels) = 32.7 Wh/lb using BLUETTI's printed pounds. The panel page's parallel kilogram figure converts to a slightly higher weight. Station data from https://www.manualslib.com/manual/4345091/Bluetti-Elite-300.html?page=21, read 2026-12-21."
+  },
+  {
+   "product": "BLUETTI Elite 300 + 2× SP200L",
+   "label": "Reheats per charge",
+   "value": "About 35 reheats",
+   "source": "https://www.notebookcheck.net/3-kWh-in-a-compact-package-Powerstation-Bluetti-Elite-300-review.1246185.0.html",
+   "source_title": "Notebookcheck — BLUETTI Elite 300 review",
+   "read": "2026-12-21",
+   "note": "Floor((3,014.4 Wh × 0.92) ÷ 77.5 Wh) = 35. Marcus Schwarten reported just over 92% at 1,800 W on the EU unit. This is an estimate for the US kit."
+  },
+  {
+   "product": "BLUETTI Elite 300 + 2× SP200L",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "44.2 h",
+   "source": "https://www.notebookcheck.net/3-kWh-in-a-compact-package-Powerstation-Bluetti-Elite-300-review.1246185.0.html",
+   "source_title": "Notebookcheck — BLUETTI Elite 300 review",
+   "read": "2026-12-21",
+   "note": "2,650 Wh ÷ (150 W × 0.40) = 44.2 h. Marcus Schwarten measured around 2,650 Wh at just over 200 W on the EU unit."
+  },
+  {
+   "product": "BLUETTI Elite 300 + 2× SP200L",
+   "label": "Refill from the included panels",
+   "value": "10.0 peak-sun hours, about 2.0 modeled sunny days",
+   "source": "https://www.bluettipower.com/products/elite-300-2-200w?variant=48309261697243",
+   "source_title": "BLUETTI US — Elite 300 + 2×200W, variant 48309261697243",
+   "read": "2026-12-21",
+   "note": "3,014.4 Wh ÷ (2 × 200 W × 0.75) = 10.05 h. The kit lists two solar charging cables. Two SP200L panels give 2 × 24.6 V = 49.2 V nominal open circuit in series versus 60 V at the US input. The panel page gives 10.8 A short circuit per panel, versus the station's 22 A rating. Panel page and US manual above were both read 2026-12-21."
+  },
+  {
+   "product": "BLUETTI Elite 300 + 2× SP200L",
+   "label": "Public kit price per usable AC Wh",
+   "value": "$0.64/Wh",
+   "source": "https://www.bluettipower.com/products/elite-300-2-200w?variant=48309261697243",
+   "source_title": "BLUETTI US — Elite 300 + 2×200W, variant 48309261697243",
+   "read": "2026-12-21",
+   "note": "$1,699 ÷ 2,650 Wh = $0.64/Wh using the Notebookcheck EU measurement above. The kit says orders placed since Nov. 30 dispatch starting early February 2027. The separate panel page gives January 25 for applicable panel orders, read 2026-12-21."
+  },
+  {
+   "product": "ALLPOWERS R3500 + SP037",
+   "label": "Nominal energy per carried pound",
+   "value": "25.7 Wh/lb",
+   "source": "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp037-400w-solar-panel?variant=43451053179033",
+   "source_title": "ALLPOWERS US — R3500 + SP037 400 W, variant 43451053179033",
+   "read": "2026-12-21",
+   "note": "3,168 Wh ÷ (93.00 lb station + 30.42 lb SP037) = 25.7 Wh/lb. Panel mass is from the current US listing at https://iallpowers.com/products/allpowers-400w-portable-solar-panel, read 2026-12-21."
+  },
+  {
+   "product": "ALLPOWERS R3500 + SP037",
+   "label": "Reheats per charge",
+   "value": "34 reheats",
+   "source": "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp037-400w-solar-panel?variant=43451053179033",
+   "source_title": "ALLPOWERS US — R3500 + SP037 400 W, variant 43451053179033",
+   "read": "2026-12-21",
+   "note": "Floor((3,168 Wh × 0.85) ÷ 77.5 Wh) = 34 modeled reheats."
+  },
+  {
+   "product": "ALLPOWERS R3500 + SP037",
+   "label": "Battery-only runtime at a 40% duty cycle",
+   "value": "44.9 h",
+   "source": "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp037-400w-solar-panel?variant=43451053179033",
+   "source_title": "ALLPOWERS US — R3500 + SP037 400 W, variant 43451053179033",
+   "read": "2026-12-21",
+   "note": "(3,168 Wh × 0.85) ÷ (150 W × 0.40) = 44.9 h, estimated."
+  },
+  {
+   "product": "ALLPOWERS R3500 + SP037",
+   "label": "Refill from the included panel",
+   "value": "10.6 peak-sun hours, about 2.1 modeled sunny days",
+   "source": "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp037-400w-solar-panel?variant=43451053179033",
+   "source_title": "ALLPOWERS US — R3500 + SP037 400 W, variant 43451053179033",
+   "read": "2026-12-21",
+   "note": "3,168 Wh ÷ (400 W × 0.75) = 10.56 h. The kit includes an XT60 solar cable and lists 12–150 V, 40 A input. The R3500 V3.0 manual instead lists 12–60 V and 13 A. At the current SP037's 30.5 V operating point, the lower current limit would cap peak input near 397 W, above the 300 W modeled. Manual read 2026-12-21 at https://device.report/m/31dd4a3cc83506b304345bab0194c274b7dbbab260bfe8785ab5a018bf67ca05_optim.pdf#page=1."
+  },
+  {
+   "product": "ALLPOWERS R3500 + SP037",
+   "label": "Listed kit price per estimated usable AC Wh",
+   "value": "$0.64/Wh",
+   "source": "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp037-400w-solar-panel?variant=43451053179033",
+   "source_title": "ALLPOWERS US — R3500 + SP037 400 W, variant 43451053179033",
+   "read": "2026-12-21",
+   "note": "$1,733 ÷ (3,168 Wh × 0.85) = $0.64/Wh. The kit shows Sold out despite a preorder label with an elapsed December 7 panel dispatch estimate. The standalone SP037 page gives December 29, 2026 and also shows Sold out, read 2026-12-21."
+  },
+  {
+   "product": "general",
+   "label": "Exact 400 W kit screened out on capacity",
+   "value": "2,764.8 Wh",
+   "source": "https://www.bluettipower.com/products/apex-300-2-200w",
+   "source_title": "BLUETTI US — Apex 300 + 2×200W Solar Kit",
+   "read": "2026-12-21",
+   "note": "3,000 Wh − 2,764.8 Wh = 235.2 Wh below the cutoff for the kit without an expansion battery."
+  }
+ ],
+ "unsourced": [
+  "EcoFlow DELTA 3 Ultra Plus + 400 W cost per usable Wh. The exact Sam's Club item page at https://www.samsclub.com/ip/19527265897 was inaccessible on 2026-12-21. EcoFlow's 400 W variant URL rendered pricing for the bare station. The Sam's Club panel revision and the exact kit's component dispatch dates also could not be read.",
+  "Full 120 V AC discharge measurements at a stated load for the FOSSiBOT F3600 Pro, both expanded ABOK bundles and ALLPOWERS R3500. Reviewed the US maker specifications, available manuals and named reviews on 2026-12-21. FOSSiBOT attributes an 89% result to CNET, but the linked original could not be read to establish test load or configuration. The comparison uses a labeled 85% model for these four kits.",
+  "The shipped ABOK marketplace panel label and cable inventory for each of the three-box offers. Walmart lists the station, battery and 400 W panel, and ABOK's ASP400 manual gives the consistent 400 W electrical figures. The Walmart copy did not identify the panel revision or enumerate the adapters for the exact offers.",
+  "Manufacturer-specified cold open-circuit voltage for the exact panels across the comparison. The opened kit pages, panel manuals and named sources did not provide a consistent set of applicable voltage-temperature coefficients and revisions, so the figures use published room-temperature ratings and make no cold charging claim.",
+  "Current new-offer Amazon price for the Jackery 5000 Plus with exactly 2×200 W and for the HomePower 3600 Plus with exactly 2×200 W. The Amazon helper returned the matching titles for B0GWM1V7P6 and B0FMXCPWBN on 2026-12-21 without a price. Jackery's cited 5000 Plus US store page emphasizes different panel configurations, so its price was excluded.",
+  "The named Shopify price helper returned HTTP 429 on the direct-store checks and an HTTP 404 on the Anker US product lookup. Price calculations use the exact offer pages that opened successfully on 2026-12-21. No new checkout discount was tested."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
