@@ -1,0 +1,71 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "That load reading reaches the figure that this page’s power specification lists as an exclusive upper limit.",
+   "issue": "Not in the research and not traceable to any listed source. It refers to a product-page power specification that does not appear in the guide or research. CNX Software's unboxing spec list gives power consumption as under 8 W, and GL.iNet support says under 8 W with no USB device attached, but neither is cited here.",
+   "fix": "Cut. If a comparison is wanted: \"CNX Software's spec listing gives power consumption as under 8 W, so that load reading sits at the top of the stated range.\"",
+   "url": "https://www.cnx-software.com/2023/01/08/gl-inet-gl-mt3000-wifi-6-router-review-specs-unboxing-teardown/"
+  },
+  {
+   "sentence": "GL.iNet documents this initial setup without an app, cloud account or active internet connection.",
+   "issue": "The First Time Setup page never mentions the GL.iNet app or a cloud account, and does not state that no internet connection is needed. It only says you may not have internet access until you configure the network.",
+   "fix": "\"GL.iNet's first-time setup guide runs entirely in a browser on the local network, and notes you may not have internet access until the network is configured.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/faq/first_time_setup/"
+  },
+  {
+   "sentence": "Android Authority’s Calvin Wankhede used a browser-equipped device for the sign-in and connected his older Chromecasts using the router’s saved private Wi-Fi credentials.",
+   "issue": "The article does not say he used a browser-equipped device to complete the sign-in, and it says \"the router's saved credentials\", not \"saved private Wi-Fi credentials\". It does say his older Chromecasts cannot handle captive portals and that devices connect to the router's saved credentials and get online.",
+   "fix": "\"Android Authority's Calvin Wankhede wrote that his older Chromecasts cannot handle captive portals at all, and that with the router they simply join its saved credentials and get an internet connection.\"",
+   "url": "https://www.androidauthority.com/glinet-beryl-ax-travel-router-3625513/"
+  },
+  {
+   "sentence": "The router has no built-in cellular modem, SIM slot or eSIM support.",
+   "issue": "The cited Cellular guide says only that some models, such as the GL-MT3000, have no built-in SIM card slot and use a USB modem. It does not mention eSIM or state that there is no built-in modem.",
+   "fix": "\"GL.iNet's cellular guide says the Beryl AX has no built-in SIM card slot and gets cellular service through a USB modem.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/"
+  },
+  {
+   "sentence": "GL.iNet’s model guide says Multi-WAN can switch automatically between configured connections, such as from Ethernet to a tethered phone if the wired link fails.",
+   "issue": "The model guide's own example is \"cellular, repeater, and ethernet\"; the Ethernet-to-tethered-phone example is the guide writer's, not GL.iNet's.",
+   "fix": "\"GL.iNet's model guide says Multi-WAN can hold several connections, such as cellular, repeater and Ethernet, and switches automatically if the active one fails.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/"
+  },
+  {
+   "sentence": "For that setup, GL.iNet recommends the included adapter or a supply that meets the full input rating.",
+   "issue": "\"That setup\" points back to Multi-WAN, but the guidance comes from the Tethering guide and applies to USB tethering. The source wording is an adapter matching the router's input voltage and meeting or exceeding its current rating, with a warning that tethering may fail or disconnect otherwise.",
+   "fix": "\"For USB tethering, GL.iNet's tethering guide says to use the included adapter or one that matches the router's input voltage and meets its current rating, or tethering may fail or disconnect.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/"
+  },
+  {
+   "sentence": "In one outdoor test, CNX Software measured 0.19 Mbps down on a phone connected directly to the upstream router and 7.83 Mbps at the same spot with the Beryl AX placed between them.",
+   "issue": "Numbers match. The review does not say \"outdoor\" or \"between them\"; the reviewer walked about 110 m from the Xiaomi router, carried the Beryl AX out of the house on a power bank to \"a strategic location\", and the phone was about 10 m from the Beryl AX.",
+   "fix": "\"At a weak spot about 110 m from the upstream router, CNX Software measured 0.19 Mbps down on a phone connected directly, and 7.83 Mbps with a power-bank-powered Beryl AX placed about 10 m from the phone.\"",
+   "url": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/"
+  },
+  {
+   "sentence": "For home use, GL.iNet documents a wired access-point mode for the Beryl AX and lists it among its EasyMesh models.",
+   "issue": "The cited Beryl AX user guide does not name an access-point mode; it only links to a generic Network Mode page. That Network Mode page documents Access Point mode for all Wi-Fi models without naming the GL-MT3000. The EasyMesh listing is confirmed.",
+   "fix": "\"For home use, GL.iNet's Network Mode guide documents an Access Point mode for its Wi-Fi routers, and its mesh guide lists the Beryl AX among EasyMesh models.\" Add https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/ to the sources.",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/"
+  },
+  {
+   "sentence": "For a hotel network with a room-number or terms page, GL.iNet’s Repeater guide directs you to complete the hotspot’s sign-in in a browser.",
+   "issue": "The Repeater guide's \"For Public Hotspot\" section does not direct the user to sign in in a browser. It describes an Auto-Enable Login Mode option and says that even without it, the router prompts you to enter Login Mode when it detects a captive portal and fails to log in. The following sentence about DNS switching to automatic and services being suspended is supported.",
+   "fix": "\"For a hotel network with a room-number or terms page, GL.iNet's Repeater guide describes a Login Mode for public hotspots; the router prompts you to enter it when it detects a captive portal and cannot log in, or can enter it automatically if you enable that option.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/"
+  },
+  {
+   "sentence": "RTINGS judged the router’s wireless latency adequate for video calls and casual games, but too inconsistent for competitive gaming.",
+   "issue": "The RTINGS review says the router has mediocre latency and jitter, slightly worse than most routers, acceptable for daily internet use, streaming videos and casual gaming, and that a router with more consistent latency would serve you better. It does not mention video calls or competitive gaming.",
+   "fix": "\"RTINGS rated the router's wireless latency and jitter mediocre, acceptable for everyday browsing, video streaming and casual gaming, but less consistent than most routers it has tested.\"",
+   "url": "https://www.rtings.com/router/reviews/gl-inet/beryl-ax-gl-mt3000"
+  },
+  {
+   "sentence": "RTINGS found nearly matched speeds and better range on the Beryl AX.",
+   "issue": "The fetched RTINGS review contains comparisons with the Slate 7, UniFi Travel Router, Flint 3 and ASUS RT-BE58 Go, but no comparison with the Slate AX, so the claim is not supported by the page text.",
+   "fix": "cut",
+   "url": "https://www.rtings.com/router/reviews/gl-inet/beryl-ax-gl-mt3000"
+  }
+ ]
+}

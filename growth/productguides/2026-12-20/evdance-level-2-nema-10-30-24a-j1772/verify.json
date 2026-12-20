@@ -1,0 +1,65 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Splitvolt’s manual specifies a 26 ft 2 in cable and a 1–16 hour delay, which gives you a longer timer window than EVDANCE’s documented 1–12 hours.",
+   "issue": "The fetched Splitvolt CGB J1-E26 manual says \"26ft Cable\", not \"26 ft 2 in\". The 1–16 hour delay is confirmed there, and the EVDANCE product page now confirms \"schedule charging from 1–12 hours\".",
+   "fix": "Change \"26 ft 2 in cable\" to \"26 ft cable\". Keep the rest as written.",
+   "url": "https://www.manualslib.com/manual/4180432/Splitvolt-Cgb-J1-E26.html"
+  },
+  {
+   "sentence": "Check the circuit before ordering for an existing dryer outlet. EVDANCE’s instructions call for a properly grounded outlet on a dedicated circuit.",
+   "issue": "The fetched EVDANCE product page says \"connect the charger to a properly grounded outlet\" but says nothing about a dedicated circuit.",
+   "fix": "Change to: \"EVDANCE’s instructions call for a properly grounded outlet.\" Drop \"on a dedicated circuit\".",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "EVDANCE describes Plug & Play as ready to charge without phone setup, subject to any schedule set in the car. Its setup instructions say to select the current and set any 1–12 hour delay before connecting the vehicle. The same instructions identify a flashing green light as the charging indicator.",
+   "issue": "The page confirms the step order (select current, set a 1–12 hour delay, then plug into the EV) and \"The green flashing light means charging has started.\" It does not describe the Plug & Play option at all beyond naming it as a Connectivity choice; \"ready to charge without phone setup, subject to any schedule set in the car\" is not on the page.",
+   "fix": "Replace the first sentence with: \"EVDANCE sells the charger in a Wi-Fi-enabled version and a Plug & Play version.\" Keep the second and third sentences as written.",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "EVDANCE advises against use in severe rain, snow or storms, or with a submerged outlet.",
+   "issue": "The page says: \"Keep all electrical connections dry, and do not operate the charger during flooding, severe thunderstorms, or other extreme weather.\" It does not mention snow, rain as such, or a submerged outlet.",
+   "fix": "Change to: \"EVDANCE says to keep all electrical connections dry and not to operate the charger during flooding, severe thunderstorms or other extreme weather.\"",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "In one ShopAbunda-reproduced review, Justin A. Gamache reported about 23.5 A and six to eight hours to go from 20% to 80%, with the vehicle and measurement method unspecified.",
+   "issue": "The ShopAbunda page shows a Justin A Gamache review labeled NEMA 10-30 Plug, but the visible text is truncated at \"I paired this with a smart ... show more\". Neither the 23.5 A figure nor the six-to-eight-hour, 20%-to-80% claim appears in the fetched text.",
+   "fix": "cut",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "Three owners in ShopAbunda’s reproduced 10-30 reviews said they saw no overheating in their setups. Walton reported checking the outlet and cords during the first few charges, and Boca Data Solutions reported temperatures of about 85–110°F with a splitter, with the measurement location and ambient conditions unspecified.",
+   "issue": "Only one visible 10-30 review mentions overheating: Boca Data Solutions says \"Plug into Nema 10-30 splitter share dryer and EV. No overheating problems\". The 85–110°F figure is not in the visible text (review truncated). Walton's visible text mentions neither overheating nor checking the outlet and cords. No third owner is visible, so the count of three is unsupported.",
+   "fix": "Change to: \"One owner in ShopAbunda’s reproduced 10-30 reviews, Boca Data Solutions, reported no overheating problems while sharing a dryer outlet through a 10-30 splitter. This is an observation from a single installation.\" Drop the Walton account, the \"three owners\" count and the 85–110°F figure.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "Ubuy identifies a matching 10-30 J1772 configuration by that model number, with UPC 842193115433.",
+   "issue": "The Ubuy page returned only a Cloudflare \"Performing security verification\" wall, so nothing on it could be read. The fetched ShopAbunda listing does show Model EV-ACS2405U with Size NEMA 10-30 Plug, but it lists no UPC.",
+   "fix": "Cut the Ubuy sentence and its source entry. If a model-number tie-in is still wanted, use the ShopAbunda listing instead: \"ShopAbunda’s listing identifies the 10-30 plug configuration by model number EV-ACS2405U.\" Do not state a UPC.",
+   "url": "https://www.global.ubuy.com/product/QBDJJF8E0-evdance-level-2-ev-charger-24amp-240v-25ft-cable-portable-electric-vehicle-charging-station-10-24a-adjustable-nema-10-30-plug-for-j1772-evs-home"
+  },
+  {
+   "sentence": "Ask a licensed electrician whether the circuit can support a compliant installation and what permits apply, as Pacific Northwest National Laboratory’s residential guidance advises.",
+   "issue": "The PNNL page returned a browser error (ERR_TUNNEL_CONNECTION_FAILED), so its text could not be read.",
+   "fix": "cut",
+   "url": "https://basc.pnnl.gov/resource-guides/electric-vehicle-charging-single-family-homes"
+  },
+  {
+   "sentence": "If you want to leave the dryer connected, Splitvolt says its indoor SPS-C1-011-30A automatically switches power between its dryer and EV outlets and limits EV charging to 24 A.",
+   "issue": "The Splitvolt page confirms automatic power switching between dryer and EV charger, 10-30 plugs and outlets on both sides, and an internal breaker holding EV charging to the 24 A NEC maximum. It does not show the model string \"SPS-C1-011-30A\" or any indoor-only rating.",
+   "fix": "Change to: \"If you want to leave the dryer connected, Splitvolt says its NEMA 10-30 Splitter Switch automatically switches power between its dryer and EV outlets and caps EV charging at 24 A.\" Drop \"indoor\" and the model string.",
+   "url": "https://splitvolt.com/products/splitvolt-safety-certified-splitter-switch-nema-10-30"
+  },
+  {
+   "sentence": "Tesla documents interchangeable wall adapters, a 20 ft cable and a 24 A limit with the 10-30 adapter.",
+   "issue": "The Tesla Gen 2 Mobile Connector manual was not among the fetched pages, so none of the figures could be checked.",
+   "fix": "cut",
+   "url": "https://www.tesla.com/sites/default/files/downloads/gen_2_mobile_connector_owners_manual_32_amp_en_US.pdf#page=8"
+  }
+ ]
+}

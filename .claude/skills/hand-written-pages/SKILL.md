@@ -55,3 +55,13 @@ again). Never change a record's price, stock or ship date by hand: `tools/setfac
 
 A brand whose program approves us: `python3.12 tools/onboard.py <Brand> --program <network:key>` turns its rival
 records into ours and gives their rows our buy link (the daily inbox runs it).
+
+## Product guides (DLC-475, Barry 2026-12-20)
+
+A product page can carry a researched buyer's guide in its record: `guide` = [(heading, [paragraph, ...]), ...],
+`guide_sources` = [(claim, url), ...], `guide_read` = date, placed just before `"caveats"` (the store check treats
+caveats as the record's last field). It renders after the specs; price, stock, code and the check date stay in the
+generated block at the top. Guide text holds lasting facts only: the build refuses one that names a price, a code,
+stock, a sale or a ship date. Why: OpenAI re-reads pages in proportion to their original text (12-20 reading on DLC-423);
+the guides test whether that brings the best sellers' product pages back into its re-read rotation. How they were made
+(worker research, Codex draft, Claude fact-check against the opened sources): `growth/productguides/README.md`.

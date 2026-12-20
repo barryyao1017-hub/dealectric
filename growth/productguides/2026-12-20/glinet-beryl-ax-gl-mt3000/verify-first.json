@@ -1,0 +1,119 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "That load reading reaches the figure that this page’s power specification lists as an exclusive upper limit.",
+   "issue": "Not in the research and not traceable to any listed source. It refers to a product-page power specification that does not appear in the guide or research. CNX Software's unboxing spec list gives power consumption as under 8 W, and GL.iNet support says under 8 W with no USB device attached, but neither is cited here.",
+   "fix": "Cut. If a comparison is wanted: \"CNX Software's spec listing gives power consumption as under 8 W, so that load reading sits at the top of the stated range.\"",
+   "url": "https://www.cnx-software.com/2023/01/08/gl-inet-gl-mt3000-wifi-6-router-review-specs-unboxing-teardown/"
+  },
+  {
+   "sentence": "GL.iNet documents this initial setup without an app, cloud account or active internet connection.",
+   "issue": "The First Time Setup page never mentions the GL.iNet app or a cloud account, and does not state that no internet connection is needed. It only says you may not have internet access until you configure the network.",
+   "fix": "\"GL.iNet's first-time setup guide runs entirely in a browser on the local network, and notes you may not have internet access until the network is configured.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/faq/first_time_setup/"
+  },
+  {
+   "sentence": "For a hotel network with a room-number or terms page, GL.iNet’s Repeater guide directs you to complete the hotspot’s sign-in in a browser.",
+   "issue": "The Repeater guide does not direct the user to sign in in a browser. It describes captive-portal features and says the router prompts you to enter Login Mode when it detects a captive portal and fails to log in.",
+   "fix": "\"For a hotel network with a room-number or terms page, GL.iNet's Repeater guide describes a Login Mode for captive-portal hotspots; the router prompts you to enter it when it detects a portal and cannot log in.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/"
+  },
+  {
+   "sentence": "Android Authority’s Calvin Wankhede used a browser-equipped device for the sign-in and connected his older Chromecasts using the router’s saved private Wi-Fi credentials.",
+   "issue": "The article does not say he used a browser-equipped device to complete the sign-in, and it says \"the router's saved credentials\", not \"saved private Wi-Fi credentials\". It does say his older Chromecasts cannot handle captive portals and that devices connect to the router's saved credentials and get online.",
+   "fix": "\"Android Authority's Calvin Wankhede wrote that his older Chromecasts cannot handle captive portals at all, and that with the router they simply join its saved credentials and get an internet connection.\"",
+   "url": "https://www.androidauthority.com/glinet-beryl-ax-travel-router-3625513/"
+  },
+  {
+   "sentence": "The router has no built-in cellular modem, SIM slot or eSIM support.",
+   "issue": "The cited Cellular guide says only that some models, such as the GL-MT3000, have no built-in SIM card slot and use a USB modem. It does not mention eSIM or state that there is no built-in modem.",
+   "fix": "\"GL.iNet's cellular guide says the Beryl AX has no built-in SIM card slot and gets cellular service through a USB modem.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/"
+  },
+  {
+   "sentence": "GL.iNet’s model guide says Multi-WAN can switch automatically between configured connections, such as from Ethernet to a tethered phone if the wired link fails.",
+   "issue": "The model guide's own example is \"cellular, repeater, and ethernet\"; the Ethernet-to-tethered-phone example is the guide writer's, not GL.iNet's.",
+   "fix": "\"GL.iNet's model guide says Multi-WAN can hold several connections, such as cellular, repeater and Ethernet, and switches automatically if the active one fails.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/"
+  },
+  {
+   "sentence": "For that setup, GL.iNet recommends the included adapter or a supply that meets the full input rating.",
+   "issue": "\"That setup\" points back to Multi-WAN, but the guidance comes from the Tethering guide and applies to USB tethering. The source wording is an adapter matching the router's input voltage and meeting or exceeding its current rating, with a warning that tethering may fail or disconnect otherwise.",
+   "fix": "\"For USB tethering, GL.iNet's tethering guide says to use the included adapter or one that matches the router's input voltage and meets its current rating, or tethering may fail or disconnect.\"",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/"
+  },
+  {
+   "sentence": "In one outdoor test, CNX Software measured 0.19 Mbps down on a phone connected directly to the upstream router and 7.83 Mbps at the same spot with the Beryl AX placed between them.",
+   "issue": "Numbers match. The review does not say \"outdoor\" or \"between them\"; the reviewer walked about 110 m from the Xiaomi router, carried the Beryl AX out of the house on a power bank to \"a strategic location\", and the phone was about 10 m from the Beryl AX.",
+   "fix": "\"At a weak spot about 110 m from the upstream router, CNX Software measured 0.19 Mbps down on a phone connected directly, and 7.83 Mbps with a power-bank-powered Beryl AX placed about 10 m from the phone.\"",
+   "url": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/"
+  },
+  {
+   "sentence": "For home use, GL.iNet documents a wired access-point mode for the Beryl AX and lists it among its EasyMesh models.",
+   "issue": "The cited Beryl AX user guide does not name an access-point mode; it only links to a generic Network Mode page. That Network Mode page documents Access Point mode for all Wi-Fi models without naming the GL-MT3000. The EasyMesh listing is confirmed.",
+   "fix": "\"For home use, GL.iNet's Network Mode guide documents an Access Point mode for its Wi-Fi routers, and its mesh guide lists the Beryl AX among EasyMesh models.\" Add https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/ to the sources.",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/"
+  },
+  {
+   "sentence": "RTINGS judged the router’s wireless latency adequate for video calls and casual games, but too inconsistent for competitive gaming.",
+   "issue": "Could not verify. The RTINGS review page returned only navigation with no article body on three fetch attempts, including the print variant.",
+   "fix": "Verify against the RTINGS review in a browser before publishing, or cut.",
+   "url": "https://www.rtings.com/router/reviews/gl-inet/beryl-ax-gl-mt3000"
+  },
+  {
+   "sentence": "RTINGS found the TP-Link Roam 6 smaller, lighter and faster at close range in its direct comparison. It gave the Beryl AX the edge for range and found its OpenWrt-based software more configurable, with plug-in support.",
+   "issue": "Could not verify. The RTINGS comparison page returned only a title and navigation, no verdict text.",
+   "fix": "Verify against the RTINGS comparison page in a browser before publishing, or cut.",
+   "url": "https://www.rtings.com/router/tools/compare/gl-inet-beryl-ax-gl-mt3000-tp-link-roam-6-tl-wr3002x/42784/148376"
+  },
+  {
+   "sentence": "RTINGS found nearly matched speeds and better range on the Beryl AX.",
+   "issue": "Could not verify. The RTINGS review body was not retrievable, so the Slate AX comparison could not be checked.",
+   "fix": "Verify against the RTINGS review before publishing, or cut.",
+   "url": "https://www.rtings.com/router/reviews/gl-inet/beryl-ax-gl-mt3000"
+  },
+  {
+   "sentence": "Three accounts in one r/GlInet thread described unusually slow repeater connections. The original poster measured about 2 Mbps with a Wi-Fi uplink and 70 Mbps with Ethernet, then reported that a factory reset restored expected speed.",
+   "issue": "Could not verify. Reddit (www and old hosts) refused all fetches, and shell access to retry was not approved. The claim rests on the research summary alone.",
+   "fix": "Have someone open the thread and confirm the three accounts, the 2 Mbps / 70 Mbps figures and the factory-reset outcome before publishing, or cut.",
+   "url": "https://www.reddit.com/r/GlInet/comments/1q5a2md/beryl_ax_glmt3000_very_slow_internet_speed_in/"
+  },
+  {
+   "sentence": "In a separate single-owner report on firmware 4.8.1, a hotel connection rose from about 0.5 Mbps through the router to 26.5 Mbps after a reboot. That owner measured 24.7 Mbps directly on the hotel Wi-Fi during the retest.",
+   "issue": "Could not verify. Reddit refused all fetches.",
+   "fix": "Confirm the 0.5 / 26.5 / 24.7 Mbps figures and firmware version in the thread before publishing, or cut.",
+   "url": "https://www.reddit.com/r/GlInet/comments/1qb8ett/poor_speed_beryl_ax_glmt3000_in_repeater_mode_how/"
+  },
+  {
+   "sentence": "At least two r/GlInet owners reported that the Beryl AX rebooted when another device was plugged into or unplugged from a shared multiport charger. One switched to charging the laptop and phone separately.",
+   "issue": "Could not verify. Reddit refused all fetches.",
+   "fix": "Confirm the two owner accounts in the thread before publishing, or cut.",
+   "url": "https://www.reddit.com/r/GlInet/comments/1qif7fz/beryl_ax_reboots_when_disconnecting_another/"
+  },
+  {
+   "sentence": "In another thread, two owners recovered units that seemed to have failed, one with a factory reset and the other with GL.iNet’s firmware recovery procedure. The cause was unknown in both cases.",
+   "issue": "Could not verify. Reddit refused all fetches.",
+   "fix": "Confirm both recovery accounts in the thread before publishing, or cut.",
+   "url": "https://www.reddit.com/r/GlInet/comments/1pz4lt8/dead_after_2_years_of_light_use/"
+  },
+  {
+   "sentence": "The printed model guide lists a three-month limited accessory warranty and says local law may add coverage.",
+   "issue": "Could not verify. The PDF downloaded on two attempts but its content streams are compressed and no text could be extracted; no PDF renderer was available and the shell extraction command was not approved.",
+   "fix": "Open page 4 of the PDF and confirm the three-month accessory warranty and local-law wording before publishing, or cut.",
+   "url": "https://static.gl-inet.com/www/images/products/user-guide/mt3000_user-guide.pdf#page=4"
+  },
+  {
+   "sentence": "GL.iNet lists dual-band Wi-Fi 7 with Multi-Link Operation and rates the Beryl 7 for up to 1,100 Mbps as a WireGuard client and 1,000 Mbps as an OpenVPN client with DCO.",
+   "issue": "The VPN ratings could not be verified. The GL.iNet product page returned HTTP 429 (rate limit) on every attempt across four regional URLs, and the store URL redirected to the homepage. GL.iNet's Beryl 7 docs page did confirm dual-band Wi-Fi 7 with MLO, two 2.5G Ethernet ports and PD power, so the preceding sentence stands.",
+   "fix": "Confirm the 1,100 Mbps WireGuard and 1,000 Mbps OpenVPN DCO client ratings on the Beryl 7 product page before publishing, or cut the figures and keep the Wi-Fi 7/MLO wording sourced to https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/.",
+   "url": "https://www.gl-inet.com/products/gl-mt3600be/"
+  },
+  {
+   "sentence": "GL.iNet lists two gigabit LAN ports and a microSD slot on the Slate AX, which makes it an option if you regularly plug in two wired devices.",
+   "issue": "Could not verify. The Slate AX product page returned HTTP 429 (rate limit) on every attempt across four regional URLs. GL.iNet's Slate AX docs page gives no port count or gigabit wording and mentions only \"TF cards\" as external storage, not a slot.",
+   "fix": "Confirm the two gigabit LAN ports and microSD slot on the Slate AX product page before publishing, or cut the port count.",
+   "url": "https://www.gl-inet.com/products/gl-axt1800/"
+  }
+ ]
+}

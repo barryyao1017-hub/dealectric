@@ -1,0 +1,53 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The manuals specify six AAs and 9 V external power for the Bushnell and eight AAs and 12 V external power for the E5 2.0.",
+   "issue": "The Bushnell CORE DS-4K/S-4K manual lists 6 AA batteries but states no external input voltage; it says the DC In jack is for Bushnell's solar panel accessory and other supplies should not be used. The 9 V figure comes from Trailcampro's spec table (\"External Battery Jack: 9-volt\"), not the manual.",
+   "fix": "Bushnell's manual specifies six AAs and reserves the DC In jack for its own solar panel accessory; Trailcampro lists that jack as 9 V. The E5 2.0 manual specifies eight AAs and 12 V external power.",
+   "url": "https://cdn.shopify.com/s/files/1/1065/8354/files/Bushnell_DS-4k_4K-S_Manual.pdf?v=1632492470"
+  },
+  {
+   "sentence": "Bushnell’s documentation separately lists 110 ft of night illumination in Long Range mode.",
+   "issue": "The claim is confirmed (CORE S-4K #119949: \"Long Range (110' maximum range)\"), but the cited bushnell.com URL returns 404 Not Found. The only working copy is Bushnell's Shopify-hosted PDF (2021 edition).",
+   "fix": "Keep the sentence; replace the source URL with https://cdn.shopify.com/s/files/1/1065/8354/files/Bushnell_DS-4k_4K-S_Manual.pdf?v=1632492470",
+   "url": "https://www.bushnell.com/on/demandware.static/-/Library-Sites-HuntShootAccessoriesSharedLibrary/default/dw6861c65e/productPdfFiles/Bushnell_DS-4k_4K-S_Manual.pdf"
+  },
+  {
+   "sentence": "GardePro’s product overview says you set up the E5 2.0 using its own screen and buttons, with no phone, app, account, Wi-Fi, or cellular plan required.",
+   "issue": "The product overview says \"No cellular or WiFi connection required\" and \"simply retrieve the SD card to review your footage.\" It does not mention screen-and-button setup (that is in the manual) and does not mention phones, apps, or accounts.",
+   "fix": "GardePro’s product overview says no cellular or Wi-Fi connection is required and footage is retrieved from the SD card, and the manual describes setup through the camera’s own 2.4-inch screen and buttons.",
+   "url": "https://gardepro.com/apps/docs/non-cellular-camera/e5-v2-product-overview"
+  },
+  {
+   "sentence": "According to the manual, the side sensors wake the camera ahead of a central hit, which helps when fast subjects approach from the sides.",
+   "issue": "The manual says the side sensors pre-activate the camera and that the setting \"brings faster trigger speeds and helps capture fast moving animals.\" It does not say \"from the sides.\"",
+   "fix": "According to the manual, the side sensors pre-activate the camera before the center sensor triggers, which it says brings faster trigger speeds and helps capture fast-moving animals.",
+   "url": "https://cdn.shopify.com/s/files/1/0722/0192/8993/files/GardePro_E5_2.0_Instruction_Manual_V1.1_EN_FR_20251007.pdf?v=1768382123"
+  },
+  {
+   "sentence": "The manual says Timelapse Period supports up to two separate windows and retains its own schedule alongside motion recording in Hybrid mode.",
+   "issue": "The manual confirms \"up to 2 different time periods\" and notes that Operation Hours applies in Motion Detection or Hybrid and Timelapse Period applies in Time Lapse or Hybrid. It does not say the two schedules run alongside each other; \"Hybrid mode includes both above\" is the only description.",
+   "fix": "The manual says Timelapse Period supports up to two separate windows, and its notes list both Operation Hours and Timelapse Period as applicable in Hybrid mode.",
+   "url": "https://cdn.shopify.com/s/files/1/0722/0192/8993/files/GardePro_E5_2.0_Instruction_Manual_V1.1_EN_FR_20251007.pdf?v=1768382123"
+  },
+  {
+   "sentence": "In a January 2026 review on GardePro’s site, one owner reported a clear raccoon image in darkness at an estimated 80 ft.",
+   "issue": "Still unverified after a browser fetch: the GardePro product page text contains the product description, feature bullets, and an 'Influencer Reviews' heading, but no customer reviews at all. The raccoon report cannot be confirmed, and neither can the three solar-panel owner reports in the battery section that cite the same page ('Three owners on GardePro’s site described using solar to extend deployment or avoid battery swaps, with one naming the SP350.').",
+   "fix": "cut",
+   "url": "https://gardepro.com/products/gardepro-e5-2-0-non-cellular-trail-camera"
+  },
+  {
+   "sentence": "One owner reported 20 fps at 4K and 30 fps at both lower resolutions in a December 2025 review syndicated by Desertcart, with no original clips, measurement method, or firmware version to verify those figures.",
+   "issue": "Still unverified after a browser fetch: the Desertcart India page returned only its title ('E5 2 0 4k Trail Camera No Glow Night Vision | Desertcart INDIA') with no product body or reviews. The frame-rate owner report cannot be confirmed, and the 20/30 fps figures match official specs for the original E5 and E5S rather than the E5 2.0. The other owner reports attributed to this Desertcart URL (no-card shutdown, close infrared washout, same-tree comparison, strap length) are likewise unconfirmed by this fetch.",
+   "fix": "cut",
+   "url": "https://www.desertcart.in/products/788939152-e5-2-0-trail-camera-non-cellular-non-wifi-4k"
+  },
+  {
+   "sentence": "The E5V2 supplier record lists a 70° image view, and GardePro describes 120° of coverage for the motion-sensor array.",
+   "issue": "The Device.report supplier record still returns a Cloudflare 'Verifying your browser' security-check page, so the citation cannot be confirmed. The 70° figure itself is confirmed on GardePro's E5 2.0 product page spec table (Camera Lens: f/1.6, FOV=70°) and the 120° detection angle on the product overview.",
+   "fix": "Reword to: 'GardePro’s E5 2.0 product page lists a 70° lens field of view, and GardePro describes 120° of coverage for the motion-sensor array.' Remove the Device.report E5V2 source entry and attribute the 70° figure to the GardePro E5 2.0 product page.",
+   "url": "https://device.report/gardepro/e5v2"
+  }
+ ]
+}

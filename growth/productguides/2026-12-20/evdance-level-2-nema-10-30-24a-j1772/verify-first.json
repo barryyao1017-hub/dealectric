@@ -1,0 +1,131 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Splitvolt’s manual specifies a 26 ft 2 in cable and a 1–16 hour delay, which gives you a longer timer window than EVDANCE’s documented 1–12 hours.",
+   "issue": "The E26 manual (read on a manualslib copy of the Splitvolt CGB J1-E26 quick-start guide, since the Device.Report PDF returned 403) says '26ft Cable' and does not contain '26 ft 2 in'. The 1–16 hour delay is confirmed ('delay the start of a charging session between 1-16 hours'). The EVDANCE 1–12 hour figure could not be checked because the EVDANCE product page returned HTTP 429.",
+   "fix": "Change '26 ft 2 in cable' to '26 ft cable'. Keep '1–16 hour delay'. Confirm the EVDANCE 1–12 hour figure on the product page before publishing the comparison.",
+   "url": "https://www.manualslib.com/manual/4180432/Splitvolt-Cgb-J1-E26.html"
+  },
+  {
+   "sentence": "Check the circuit before ordering for an existing dryer outlet. EVDANCE’s instructions call for a properly grounded outlet on a dedicated circuit.",
+   "issue": "Could not verify. evdances.com returned HTTP 429 (rate limited) on every attempt to open the 10-30 product page and its product JSON, including retries after a 150-second wait. Other evdances.com pages (warranty, refund policy, FAQ, 14-30 product page) loaded and were confirmed, so this is a block on the product page only, not a contradiction.",
+   "fix": "Hold until the product page can be opened and the 'properly grounded outlet' and 'dedicated circuit' wording is confirmed there. If the page does not say it, cut.",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "EVDANCE describes Plug & Play as ready to charge without phone setup, subject to any schedule set in the car. Its setup instructions say to select the current and set any 1–12 hour delay before connecting the vehicle. The same instructions identify a flashing green light as the charging indicator.",
+   "issue": "Could not verify (same HTTP 429 block on the EVDANCE product page). A web search of the page surfaced the variant names 'ETL Listed / Wifi-Enabled' and 'ETL Listed / Plug & Play' but no 1–12 hour delay, step order or indicator-light text.",
+   "fix": "Hold until confirmed on the live product page; cut any detail (1–12 hour range, step order, flashing green) that the page does not state.",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "EVDANCE mentions 120 V operation on the product page, but its box list identifies no supported wall-outlet adapter for this version.",
+   "issue": "Could not verify (HTTP 429 on the EVDANCE product page). The sibling 14-30 page, which did load, lists 'Voltage 120V / 240V' and a 'NEMA 5-15 / NEMA 14-30 Adapter', so the 10-30 page's box list needs a direct read before asserting no adapter is listed.",
+   "fix": "Hold until the 10-30 page's spec and box list are read; reword to match exactly what that page lists.",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "EVDANCE lists the charger, a toolkit and a manual, and its setup instructions show a holder being mounted. One buyer, Chimera, reported receiving mounting brackets with the 10-30 version.",
+   "issue": "Could not verify either part. The EVDANCE box list was blocked (HTTP 429) and the Chimera review lives on ShopAbunda, which returned HTTP 403 to every fetch (including the .json variant); Amazon, which hosts the original review, returned HTTP 503.",
+   "fix": "Hold until both the EVDANCE box list and the ShopAbunda/Amazon review can be read; cut whichever part cannot be confirmed.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "EVDANCE advises against use in severe rain, snow or storms, or with a submerged outlet.",
+   "issue": "Could not verify (HTTP 429 on the EVDANCE product page).",
+   "fix": "Hold until confirmed on the product page; cut if the wording is not there.",
+   "url": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger"
+  },
+  {
+   "sentence": "ShopAbunda’s listing for the matching plug configuration gives 3.1 ft on the outlet side of the box and 21.9 ft on the car side. In one review reproduced there, Bob Hendrick said the charger worked as expected and wished the factory cable reached farther.",
+   "issue": "Could not verify. ShopAbunda returned HTTP 403 on every attempt (main URL and .json), and a web search for the listing with '21.9' and '3.1' returned no match. Amazon (original review host) returned HTTP 503.",
+   "fix": "Hold until the ShopAbunda listing is read in a browser; if the 3.1 ft / 21.9 ft split and the Bob Hendrick review are not there, cut.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "ShopAbunda says the weather rating applies to the housing and describes the wall plug and socket connection as vulnerable to water. Its listing also says a cap comes with the vehicle connector and should cover it between charges.",
+   "issue": "Could not verify (ShopAbunda HTTP 403 on every attempt).",
+   "fix": "Hold until the listing is read; cut if the housing/plug distinction and connector-cap text are not present.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "In one ShopAbunda-reproduced review, Justin A. Gamache reported about 23.5 A and six to eight hours to go from 20% to 80%, with the vehicle and measurement method unspecified.",
+   "issue": "Could not verify (ShopAbunda HTTP 403). The 23.5 A and 6–8 hour figures are owner-report figures that must be read from the review itself.",
+   "fix": "Hold until the review is read; cut if the figures cannot be confirmed.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "In another review reproduced by ShopAbunda, R. Brown reported four to five hours for a 2023 RAV4 Prime, compared with overnight on the previous setup.",
+   "issue": "Could not verify (ShopAbunda HTTP 403).",
+   "fix": "Hold until the review is read; cut if not confirmed.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "One owner on r/CadillacOptiq reported that a 2025 Chrysler Pacifica plug-in hybrid went from indicated empty to full in about two hours at the charger’s highest setting.",
+   "issue": "Could not verify. reddit.com, old.reddit.com and web.archive.org are all blocked in this environment, and reveddit returned only an error shell. The author name, charger identification and two-hour figure are unconfirmed.",
+   "fix": "Hold until the post is read in a browser; cut if the post does not say this or does not identify an EVDANCE 10-30 J1772 unit.",
+   "url": "https://www.reddit.com/r/CadillacOptiq/comments/1ygxv6c/home_charging_question_using_nema_1030_dryer/"
+  },
+  {
+   "sentence": "Three owners in ShopAbunda’s reproduced 10-30 reviews said they saw no overheating in their setups. Walton reported checking the outlet and cords during the first few charges, and Boca Data Solutions reported temperatures of about 85–110°F with a splitter, with the measurement location and ambient conditions unspecified.",
+   "issue": "Could not verify (ShopAbunda HTTP 403). The 'three owners', the 85–110°F figure and the Walton account are all unconfirmed, and the count depends on which reviews carry the NEMA 10-30 label.",
+   "fix": "Hold until the reviews are read; confirm the count of 10-30-labeled reviews that say no overheating and the temperature range, or cut.",
+   "url": "https://www.shopabunda.com/products/level-2-ev-charger-24amp-240v-nema-10-30p-charging-station-25ft-cable-for-home-garage-j1772-electric-vehicles-adjustable-current-10-24a-for-j1772-non-tesla-evs-nema-10-30-plug"
+  },
+  {
+   "sentence": "EVDANCE’s US storefront data gives the Wi-Fi option SKU EV-100-0147 and UPC 842193116386, and the Plug & Play option SKU EV-100-0204 and UPC 842193116393.",
+   "issue": "Could not verify. The Shopify product JSON returned HTTP 429 on every attempt. A web search confirmed the two variant names ('Wifi-Enabled' and 'Plug & Play') but not the SKUs or UPCs.",
+   "fix": "Hold until the .js endpoint can be read and the four identifiers confirmed; cut any that do not match.",
+   "url": "https://www.evdances.com/products/evdance-level-2-nema-10-30-24a-j1772-portable-ev-charger.js"
+  },
+  {
+   "sentence": "Ubuy identifies a matching 10-30 J1772 configuration by that model number, with UPC 842193115433.",
+   "issue": "Ubuy returned HTTP 403/400 and an alternate URL returned a 404 page, so it could not be read. Web search results show Amazon listings (ASIN B0F6CQWBRD) giving part number EV-ACS2405U and UPC 842193115433 for the NEMA 10-30 J1772 version, so the figures appear correct but the attribution to Ubuy is unconfirmed. Search also surfaced eBay listings tying EV-ACS2405U to a different UPC (842193115471) for the 14-30 version, so the model number is not unique to the 10-30 plug.",
+   "fix": "Either confirm on the Ubuy page or re-attribute to the Amazon listing for ASIN B0F6CQWBRD. Add that the same model number also appears on 14-30 listings, so the model number alone does not identify the plug.",
+   "url": "https://www.global.ubuy.com/product/QBDJJF8E0-evdance-level-2-ev-charger-24amp-240v-25ft-cable-portable-electric-vehicle-charging-station-10-24a-adjustable-nema-10-30-plug-for-j1772-evs-home"
+  },
+  {
+   "sentence": "Google Play’s EVDANCE listing describes remote start, stop and scheduling for supported chargers, and Apple’s listing requires iOS 15 or later on iPhone.",
+   "issue": "The Apple half is confirmed ('Requires iOS 15.0 or later'). The Google Play half could not be verified: the Play page renders client-side and returned only 38 characters of text on three URL variants, so the remote start/stop/scheduling wording is unconfirmed.",
+   "fix": "Confirm the Play description in a browser, or attribute the remote start/stop and scheduling features to the Apple App Store listing after confirming its description text.",
+   "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.yccteam.evdance"
+  },
+  {
+   "sentence": "Eaton’s summary of the 2026 National Electrical Code says 30 A receptacles used for EV charging must be listed for that use under that edition.",
+   "issue": "Eaton's page returned HTTP 403 and could not be read. Several other 2026 NEC summaries found by search agree that 625.44 requires 30, 50 and 60 A receptacles used for EV charging to be listed for that use, so the substance is consistent, but the attribution to Eaton is unconfirmed.",
+   "fix": "Confirm on the Eaton page in a browser, or re-attribute to a 2026 NEC summary that can be opened.",
+   "url": "https://www.eaton.com/us/en-us/products/residential/nec-2026-updates/evse-equipment-connections.html"
+  },
+  {
+   "sentence": "Ask a licensed electrician whether the circuit can support a compliant installation and what permits apply, as Pacific Northwest National Laboratory’s residential guidance advises.",
+   "issue": "The PNNL page returned HTTP 400 and then 403 to automated fetches. Search snippets of the page confirm it recommends a licensed professional for hard-wired chargers and says a contractor should obtain a local permit where required, which supports the sentence, but the page text itself was not read.",
+   "fix": "Confirm on the PNNL page in a browser; otherwise keep the sentence as written since search snippets of that page support it.",
+   "url": "https://basc.pnnl.gov/resource-guides/electric-vehicle-charging-single-family-homes"
+  },
+  {
+   "sentence": "If you want to leave the dryer connected, Splitvolt says its indoor SPS-C1-011-30A automatically switches power between its dryer and EV outlets and limits EV charging to 24 A.",
+   "issue": "Splitvolt's site refused the connection (ECONNREFUSED) and the manual mirrors returned 403, so the page was not read. Search results from Splitvolt's manual and listings confirm automatic 24 A switching, indoor-only rating and 10-30 sockets, but the model string appears as 'SPS C1-011' in those sources; the '-30A' suffix is unconfirmed.",
+   "fix": "Confirm the exact model string on the Splitvolt page; otherwise write 'SPS C1-011'.",
+   "url": "https://splitvolt.com/products/splitvolt-safety-certified-splitter-switch-nema-10-30"
+  },
+  {
+   "sentence": "Its manual specifies a 16 A maximum and 21 ft of total reach, including 18 ft of cable. It also shows separate indicator lights for power, connection, charging and fault.",
+   "issue": "Partially verified. A search snippet of the same Transend PDF confirms '16A' maximum, '18' of cable' and 'Total reach length of 21'', but the PDF itself has no readable text layer (two copies tried) and the manualslib alternate is a different Lectron product. The 'charging' and 'fault' lights could not be confirmed; only 'Power' and 'Connected' labels appeared in snippet text.",
+   "fix": "Confirm the LED table in the PDF; if only Power and Connected are listed, write 'separate indicator lights for power and connection'.",
+   "url": "https://cdn.transend.us/img/EVCharge10-30-Instructions.pdf#page=8"
+  },
+  {
+   "sentence": "Tesla documents interchangeable wall adapters, a 20 ft cable and a 24 A limit with the 10-30 adapter.",
+   "issue": "Tesla's manual PDF returned HTTP 403, and three mirror copies were unreadable or behind a sign-up wall. A search snippet of the Tesla manual confirms the 10-30 adapter at 24 A and a 20 ft cable 'including the adapter', so the figures appear correct but were not read on the page.",
+   "fix": "Confirm in the manual in a browser; otherwise keep as written, adding 'including the adapter' to the 20 ft figure.",
+   "url": "https://www.tesla.com/sites/default/files/downloads/gen_2_mobile_connector_owners_manual_32_amp_en_US.pdf#page=8"
+  },
+  {
+   "sentence": "On the vehicle side, Tesla says its SAE J1772 Charging Adapter comes with US vehicle delivery, so check your vehicle kit before buying one.",
+   "issue": "Tesla's shop page returned HTTP 403 on both the US and Canadian URLs. A search snippet of the US page says the adapter is 'included with every Tesla vehicle delivery', which supports the sentence, but the page was not read directly.",
+   "fix": "Confirm on the Tesla shop page in a browser; otherwise keep as written.",
+   "url": "https://shop.tesla.com/product/sae-j1772-charging-adapter"
+  }
+ ]
+}

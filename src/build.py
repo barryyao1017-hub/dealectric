@@ -1495,6 +1495,8 @@ def offer_block(p, net, prog, url):
     if not in_stock(p) and is_amazon(p) and p.get("amz_redirect"):   # audit 12-04 r6: one status, saying what the listing opens
         sold_out = (f"<p><strong>Not available on Amazon as listed:</strong> when we checked on {stock_date(p)}, its listing "
                     f"opened {html.escape(p['amz_redirect'])}.</p>")
+    if in_stock(p) and p.get("guide") and not is_amazon(p):   # DLC-475 (Barry 12-20): guided pages state stock up top
+        sold_out = f"<p><strong>In stock</strong> on {where_sold} when we checked on {stock_date(p)}.</p>"
     if preorder(p):
         sold_out = (f"<p><strong>Ships in weeks:</strong> when we checked on {verified_on(p)}, {b}'s US store said {html.escape(lead(p))}.</p>" if lead(p)
                     else f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>")
@@ -1658,6 +1660,7 @@ def product_page(p):
     rows = "".join(f"<tr><th>{html.escape(k)}</th><td>{html.escape(v)}</td></tr>" for k, v in p["specs"])
     caveats = "".join(f"<li>{html.escape(c)}</li>" for c in p["caveats"])
     c, s, after, date = best_offer(p)
+    guide, guide_src = guide_html(p)
     body = f"""
 <p class="small"><a href="/products/">Products</a> › {html.escape(cat_name)} › {html.escape(p['brand'])}</p>
 <h1>{html.escape(p['name'])}</h1>{where_to_buy(p, url)}{buy_first_row(p, url)}{deal_row(p, url)}
@@ -1669,12 +1672,12 @@ def product_page(p):
 <h2>Specifications</h2>
 <div class="scroll"><table>{rows}</table></div>
 <p class="small">Model: {html.escape(p['model'])}. Figures are from the manufacturer's official product page unless a caveat says otherwise.</p>
-{compared_in(p)}
+{guide}{compared_in(p)}
 <h2>Who it's for</h2>
 <p>{html.escape(p['fit'])}</p>
 
 <h2>Caveats</h2>
-<ul>{caveats}</ul>
+<ul>{caveats}</ul>{guide_src}
 
 {DISCLOSURE}
 """
@@ -3109,6 +3112,35 @@ def compared_in(p):
 <p>The {html.escape(short_name(p))} appears in {"this table" if len(cs) == 1 else "these tables"} next to models from other brands:</p>
 <ul>{items}</ul>
 """
+
+
+GUIDE_VOLATILE = re.compile(r"\$\s?\d|\bin stock\b|\bsold out\b|\bout of stock\b|\bpre-?order\b|\bcoupon\b|\bdiscount code\b|"
+                            r"\bships? (?:on|by|from) (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)|"
+                            r"(?-i:\b[Cc]ode [A-Z][A-Z0-9]{3,}\b)", re.I)   # a code is capitals ("code DEALECTRIC10"), not "G-code from"
+
+
+def guide_html(p):
+    """DLC-475 (Barry 12-20): a researched buyer's guide on the product page, so the page carries original text and not
+    only the template. Held in the record as guide = [(heading, [paragraph, ...]), ...], guide_sources = [(claim, url)],
+    guide_read = date. The price, stock, code and freshness date stay in the generated block at the top; the guide holds
+    only lasting facts, so the build refuses one that names a price, a code, stock or a ship date (they would go stale
+    while the daily store check moves the top block)."""
+    g = p.get("guide")
+    if not g:
+        return "", ""
+    for h, paras in g:
+        for t in [h, *paras]:
+            m = GUIDE_VOLATILE.search(t)
+            if m:
+                raise SystemExit(f"{p['slug']}: guide text names something the daily check moves ({m.group(0)!r}): {t[:120]}")
+    secs = "".join(f"\n<h2>{html.escape(h)}</h2>\n" + "".join(f"<p>{html.escape(x)}</p>\n" for x in paras) for h, paras in g)
+    src = p.get("guide_sources") or []
+    srcs = ("" if not src else f"""
+<h2>Sources for this guide</h2>
+<p class="small">Researched by Dealectric; each source read {html.escape(p.get('guide_read', ''))} unless the line gives another date.</p>
+<ul class="small">{"".join(f'<li>{html.escape(c)} — <a href="{html.escape(u)}" rel="nofollow noopener">{html.escape(u.split("//", 1)[-1].split("/")[0])}</a></li>' for c, u in src)}</ul>
+""")
+    return secs, srcs
 
 
 def and_list(xs):

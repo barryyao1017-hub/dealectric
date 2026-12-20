@@ -1,0 +1,198 @@
+{
+ "sections": [
+  {
+   "h": "How the Beryl AX measured in independent tests",
+   "p": [
+    "In a 2023 test on a secondary home network, Joe Porletto of The Gadgeteer measured 116 Mbps with OpenVPN and close to 300 Mbps with WireGuard. His review gives limited detail about the VPN endpoints. In a separate home test, Android Authority’s Calvin Wankhede reported more than 210 Mbps with NordVPN running on the router over a line that delivered 250 Mbps.",
+    "Smartzone measured 218–222 Mbps down through the Beryl AX in repeater mode, compared with 314–355 Mbps when the same laptop joined the upstream Wi-Fi directly. Upload speeds were similar in both setups. Placement can make a difference at a weak spot. In one outdoor test, CNX Software measured 0.19 Mbps down on a phone connected directly to the upstream router and 7.83 Mbps at the same spot with the Beryl AX placed between them.",
+    "CNX Software also saw wide variation between local 5 GHz runs. Its initial download reached about 342 Mbps with thousands of retransmissions, and a repeat reached about 910 Mbps at the receiver with zero retransmissions. In a separate wired test, ServeTheHome measured about 1 Gbps in each direction simultaneously between the WAN and LAN ports.",
+    "For calls that stutter during uploads, Smartzone measured upload-loaded latency of 39–63 ms with CAKE queue management enabled, down from 140–368 ms in its back-to-back tests. With the reviewer’s chosen limits, measured downloads also fell from 207–222 Mbps to 146–160 Mbps. RTINGS judged the router’s wireless latency adequate for video calls and casual games, but too inconsistent for competitive gaming."
+   ]
+  },
+  {
+   "h": "Setup, hotel sign-in and VPN compatibility",
+   "p": [
+    "GL.iNet’s first-time setup guide starts in a browser. Join the Wi-Fi printed on the router’s label or plug a computer into its LAN port, then open 192.168.8.1 to create a local admin password and set up Wi-Fi. GL.iNet documents this initial setup without an app, cloud account or active internet connection.",
+    "For a hotel network with a room-number or terms page, GL.iNet’s Repeater guide directs you to complete the hotspot’s sign-in in a browser. GL.iNet says Login Mode temporarily switches DNS to automatic and may suspend some services, during which the hotspot operator may see network activity. Android Authority’s Calvin Wankhede used a browser-equipped device for the sign-in and connected his older Chromecasts using the router’s saved private Wi-Fi credentials.",
+    "Check the sign-in method if you plan to use campus or corporate Wi-Fi. GL.iNet says the default Beryl AX firmware cannot repeat 802.1X/EAP networks. Its alternative firmware for this model adds EAP-PEAP in the standard web panel and offers EAP-TLS, EAP-TTLS, EAP-PEAP and EAP-FAST through the LuCI interface.",
+    "GL.iNet’s VPN client guides call for credentials or a router configuration from a compatible VPN provider, or a profile from your own compatible server. Devices whose traffic the router sends through that tunnel can use it without their own VPN apps, as Wankhede describes. GL.iNet documents automatic OpenVPN Data Channel Offload from firmware 4.8 with a compatible TUN profile and cipher. The remote endpoint needs DCO support for both sides to offload.",
+    "GL.iNet says its Tailscale integration requires a Tailscale account and can run into routing conflicts if used alongside the router’s WireGuard or OpenVPN client. Its AdGuard Home guide flags a separate interaction. Turning on Handle Client Requests sends DNS queries straight to AdGuard Home, making domain-based VPN policies and parental-control rules ineffective."
+   ]
+  },
+  {
+   "h": "Phone tethering, charger compatibility and USB storage",
+   "p": [
+    "GL.iNet documents cellular service through a supported tethered phone or external USB modem. The router has no built-in cellular modem, SIM slot or eSIM support. GL.iNet’s tethering guide says to enable Personal Hotspot and approve the trust prompt on an iPhone, or enable USB tethering on Android. Smartzone measured 229–251 Mbps down in two runs with a tethered Pixel on O2, with the test laptop connected to the router over Wi-Fi.",
+    "GL.iNet’s model guide says Multi-WAN can switch automatically between configured connections, such as from Ethernet to a tethered phone if the wired link fails. For that setup, GL.iNet recommends the included adapter or a supply that meets the full input rating. With the USB data port empty, GL.iNet support calls for a steady 5 V supply capable of a 2 A peak and says the router does not negotiate USB Power Delivery or Quick Charge.",
+    "CNX Software measured 3.5 W at idle and 8.0 W during a Wi-Fi throughput run with Ethernet connected and the fan off. That load reading reaches the figure that this page’s power specification lists as an exclusive upper limit. In a sustained Wi-Fi test at about 24°C, CNX Software heard the fan at roughly 30 cm after adding a concurrent Ethernet file copy.",
+    "GL.iNet’s network storage guide covers sharing a drive through the USB-A data port. CNX Software’s test drive had NTFS, exFAT, ext4 and Btrfs partitions, and the router recognized all four. The reviewer copied a 1.8 GB file from an Ubuntu laptop to the router’s Samba share at about 46 MB/s."
+   ]
+  },
+  {
+   "h": "What Beryl AX owners report about repeaters and reboots",
+   "p": [
+    "Three accounts in one r/GlInet thread described unusually slow repeater connections. The original poster measured about 2 Mbps with a Wi-Fi uplink and 70 Mbps with Ethernet, then reported that a factory reset restored expected speed. In a separate single-owner report on firmware 4.8.1, a hotel connection rose from about 0.5 Mbps through the router to 26.5 Mbps after a reboot. That owner measured 24.7 Mbps directly on the hotel Wi-Fi during the retest.",
+    "Two owners on GL.iNet’s forum reported a repeater failure on firmware 4.11.0 in November 2026. One said the Beryl AX joined a Claro Colombia router’s Wi-Fi but failed to obtain a usable IP address. GL.iNet support said it had found a similar issue and included a fix in 4.11.1 beta 2, which the Claro user confirmed worked in that setup.",
+    "At least two r/GlInet owners reported that the Beryl AX rebooted when another device was plugged into or unplugged from a shared multiport charger. One switched to charging the laptop and phone separately. In another thread, two owners recovered units that seemed to have failed, one with a factory reset and the other with GL.iNet’s firmware recovery procedure. The cause was unknown in both cases."
+   ]
+  },
+  {
+   "h": "What’s in the box and how warranty claims work",
+   "p": [
+    "GL.iNet’s model guide lists the router, an Ethernet cable, a power adapter, a plug converter, a user manual, a warranty card and a thank-you card. The guide says the plug converter depends on the shipping country. CNX Software’s early review unit came with US, EU and UK plug heads, which describes that particular box.",
+    "GL.iNet’s US store lists a 24-month limited router warranty from purchase and requires proof of purchase and the serial number so support can verify the defect. The policy limits coverage to the country or region of purchase and says cross-border use may affect coverage. A replacement carries the longer of the remaining original warranty and three months. The printed model guide lists a three-month limited accessory warranty and says local law may add coverage. In one account on GL.iNet’s forum, an owner who reported spontaneous reboots received a replacement after a few weeks and reported weeks of uptime on that unit.",
+    "GL.iNet’s UK PSTI table lists a security update commitment through June 11, 2027 or later for the Beryl AX and says actual support extends two years after an end-of-life announcement. GL.iNet’s November 2026 notice says an incident affected some devices connected to its optional GoodCloud service. The notice lists the Beryl AX among models with security firmware and advises installing the latest stable release for the exact model."
+   ]
+  },
+  {
+   "h": "Beryl AX vs. Beryl 7, TP-Link Roam 6 and Slate AX",
+   "p": [
+    "GL.iNet’s Beryl 7 is the upgrade to consider if you want two 2.5GbE ports or plan to power the router with a USB-C Power Delivery travel charger. GL.iNet lists dual-band Wi-Fi 7 with Multi-Link Operation and rates the Beryl 7 for up to 1,100 Mbps as a WireGuard client and 1,000 Mbps as an OpenVPN client with DCO.",
+    "RTINGS found the TP-Link Roam 6 smaller, lighter and faster at close range in its direct comparison. It gave the Beryl AX the edge for range and found its OpenWrt-based software more configurable, with plug-in support. TP-Link lists a microSD slot on the Roam 6, a practical difference if you already carry files on a card.",
+    "GL.iNet lists two gigabit LAN ports and a microSD slot on the Slate AX, which makes it an option if you regularly plug in two wired devices. RTINGS found nearly matched speeds and better range on the Beryl AX. For home use, GL.iNet documents a wired access-point mode for the Beryl AX and lists it among its EasyMesh models. Its mesh guide lists the Slate AX as unsupported."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Home WireGuard and OpenVPN measurements, The Gadgeteer review",
+   "url": "https://the-gadgeteer.com/2023/02/14/gl-inet-beryl-ax-gl-mt3000-travel-router-review-stay-cyber-safe-with-this-powerful-device/"
+  },
+  {
+   "claim": "NordVPN throughput and older Chromecasts on hotel Wi-Fi, Android Authority",
+   "url": "https://www.androidauthority.com/glinet-beryl-ax-travel-router-3625513/"
+  },
+  {
+   "claim": "Repeater throughput, CAKE latency and USB tethering measurements, Smartzone review",
+   "url": "https://www.smartzone.de/gl-inet-beryl-ax-test/"
+  },
+  {
+   "claim": "Weak-signal repeater test, 5 GHz throughput, power, fan and USB storage, CNX Software review",
+   "url": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/"
+  },
+  {
+   "claim": "Simultaneous wired throughput in both directions, ServeTheHome review",
+   "url": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/3/"
+  },
+  {
+   "claim": "Wireless latency judgment and Slate AX comparison, RTINGS review",
+   "url": "https://www.rtings.com/router/reviews/gl-inet/beryl-ax-gl-mt3000"
+  },
+  {
+   "claim": "Local browser setup and admin credentials, GL.iNet First Time Setup guide",
+   "url": "https://docs.gl-inet.com/router/en/4/faq/first_time_setup/"
+  },
+  {
+   "claim": "Hotspot sign-in, temporary DNS setting and service changes, GL.iNet Repeater guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/"
+  },
+  {
+   "claim": "Alternative Beryl AX firmware and supported EAP methods, GL.iNet EAP guide",
+   "url": "https://docs.gl-inet.com/router/en/4/tutorials/eap/"
+  },
+  {
+   "claim": "OpenVPN client setup and profiles, GL.iNet OpenVPN Client guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/openvpn_client/"
+  },
+  {
+   "claim": "WireGuard client setup and profiles, GL.iNet WireGuard Client guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_client/"
+  },
+  {
+   "claim": "OpenVPN offload firmware and endpoint requirements, GL.iNet OpenVPN DCO guide",
+   "url": "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/"
+  },
+  {
+   "claim": "Tailscale account requirement and routing conflicts, GL.iNet Tailscale guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/"
+  },
+  {
+   "claim": "AdGuard Home DNS handling and domain rules, GL.iNet AdGuard Home guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/adguardhome/"
+  },
+  {
+   "claim": "External modem and SIM placement, GL.iNet Cellular guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/"
+  },
+  {
+   "claim": "iPhone and Android USB tethering steps and power guidance, GL.iNet Tethering guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/"
+  },
+  {
+   "claim": "Multi-WAN, access-point mode and package contents, GL.iNet Beryl AX user guide",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/"
+  },
+  {
+   "claim": "USB-C supply and charging protocol requirements, GL.iNet support forum",
+   "url": "https://forum.gl-inet.com/t/gl-mt3000-power-supply-question/55831"
+  },
+  {
+   "claim": "USB drive sharing setup, GL.iNet Network Storage guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/"
+  },
+  {
+   "claim": "Slow repeater reports and one factory reset outcome, r/GlInet owner thread",
+   "url": "https://www.reddit.com/r/GlInet/comments/1q5a2md/beryl_ax_glmt3000_very_slow_internet_speed_in/"
+  },
+  {
+   "claim": "One hotel repeater retest after rebooting, r/GlInet owner thread",
+   "url": "https://www.reddit.com/r/GlInet/comments/1qb8ett/poor_speed_beryl_ax_glmt3000_in_repeater_mode_how/"
+  },
+  {
+   "claim": "Firmware 4.11.0 repeater failure and beta fix, GL.iNet forum",
+   "url": "https://forum.gl-inet.com/t/bug-report-gl-mt3000-firmware-4-11-0-repeater-dhcp-arp-failure-fixed-by-downgrading-to-4-9-0/72734"
+  },
+  {
+   "claim": "Reboots when sharing a multiport charger, r/GlInet owner thread",
+   "url": "https://www.reddit.com/r/GlInet/comments/1qif7fz/beryl_ax_reboots_when_disconnecting_another/"
+  },
+  {
+   "claim": "Two recoveries after apparent failure, r/GlInet owner thread",
+   "url": "https://www.reddit.com/r/GlInet/comments/1pz4lt8/dead_after_2_years_of_light_use/"
+  },
+  {
+   "claim": "Plug heads in the review sample, CNX Software unboxing",
+   "url": "https://www.cnx-software.com/2023/01/08/gl-inet-gl-mt3000-wifi-6-router-review-specs-unboxing-teardown/"
+  },
+  {
+   "claim": "US router warranty, claims, regional terms and replacement coverage, GL.iNet US store policy",
+   "url": "https://www.gl-inet.com/en-us/policies/refund-policy"
+  },
+  {
+   "claim": "Accessory warranty and local-law coverage, GL.iNet printed Beryl AX guide",
+   "url": "https://static.gl-inet.com/www/images/products/user-guide/mt3000_user-guide.pdf#page=4"
+  },
+  {
+   "claim": "One replacement and follow-up uptime report, GL.iNet owner forum",
+   "url": "https://forum.gl-inet.com/t/beryl-ax-crashing-almost-daily/28521"
+  },
+  {
+   "claim": "Security update commitment, GL.iNet PSTI support table",
+   "url": "https://www.gl-inet.com/en-es/pages/psti-support-period"
+  },
+  {
+   "claim": "GoodCloud incident scope and firmware guidance, GL.iNet security notice",
+   "url": "https://forum.gl-inet.com/t/security-notice-goodcloud-remote-management-incident/73056"
+  },
+  {
+   "claim": "Beryl 7 ports, Power Delivery, Wi-Fi and VPN client ratings, GL.iNet product page",
+   "url": "https://www.gl-inet.com/products/gl-mt3600be/"
+  },
+  {
+   "claim": "Relative size, close-range speed, range and software, RTINGS Roam 6 comparison",
+   "url": "https://www.rtings.com/router/tools/compare/gl-inet-beryl-ax-gl-mt3000-tp-link-roam-6-tl-wr3002x/42784/148376"
+  },
+  {
+   "claim": "Roam 6 microSD slot, TP-Link US product page",
+   "url": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/"
+  },
+  {
+   "claim": "Slate AX LAN ports and microSD slot, GL.iNet product page",
+   "url": "https://www.gl-inet.com/products/gl-axt1800/"
+  },
+  {
+   "claim": "Beryl AX and Slate AX mesh compatibility, GL.iNet Mesh guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/mesh/"
+  }
+ ]
+}

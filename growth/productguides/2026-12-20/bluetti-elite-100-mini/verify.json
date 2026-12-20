@@ -1,0 +1,28 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Both reports describe whether the computer stayed on and leave the transfer interval unspecified.",
+   "issue": "Back2Gaming does state a transfer interval: it repeats BLUETTI's rating (\"rated to switch over in under 10ms\", spec table \"Under 10ms\"). What it does not give is a measured interval; its Pokit Pro scope capture showed \"no visible dropout\" without a number.",
+   "fix": "Both reports describe whether the computer stayed on, and neither gives a measured transfer interval; Back2Gaming repeats only BLUETTI's under-10 ms rating.",
+   "url": "https://www.back2gaming.com/review/bluetti-elite-100-mini-portable-power-station/"
+  },
+  {
+   "sentence": "Back2Gaming tested a gaming laptop with a 100 W USB-C input limit that drew at most 91 W from that port and still drained its own battery under heavier gaming.",
+   "issue": "The 91 W peak came in session 1 (F1 25 benchmark loop). The battery drain is reported for the sessions with the game capped at 60 fps, and the page's own wording is only \"the laptop drained its own battery while plugged-in under gaming loads\". The source does not tie the drain to the heavier load.",
+   "fix": "Back2Gaming tested a gaming laptop with a 100 W USB-C input limit that drew at most 91 W from that port and still drained its own battery while gaming plugged in.",
+   "url": "https://www.back2gaming.com/review/bluetti-elite-100-mini-portable-power-station/"
+  },
+  {
+   "sentence": "The V2 manual lists 1,800 W of continuous AC output, up to 1,000 W of solar input and a Turbo wall charge to 80% in 45 minutes.",
+   "issue": "The V2 manual's specification reads \"1,800W Max., 120V, 15A Max., 50Hz / 60Hz\"; it does not use the word \"continuous\". The 1,000 W solar figure and \"80% in 45 mins @25°C / 77°F\" are confirmed.",
+   "fix": "The V2 manual lists a 1,800 W maximum AC output, up to 1,000 W of solar input and a Turbo wall charge to 80% in 45 minutes.",
+   "url": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/05/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-compressed-1778644662971-cfcb.pdf#page=21"
+  },
+  {
+   "sentence": "The page’s fit note gives a broad warning about kitchen appliances.",
+   "issue": "Still not verifiable: no page text was supplied for the Dealectric product page, and read access to the code repository at /Users/jiayiyao/Desktop/dealectric was refused again in this session, so the fit note's wording could not be checked.",
+   "fix": "cut"
+  }
+ ]
+}

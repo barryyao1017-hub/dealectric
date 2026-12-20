@@ -1,0 +1,59 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The manuals specify six AAs and 9 V external power for the Bushnell and eight AAs and 12 V external power for the E5 2.0.",
+   "issue": "The Bushnell CORE DS-4K/S-4K manual lists 6 AA batteries but states no external input voltage; it says the DC In jack is for Bushnell's solar panel accessory and other supplies should not be used. The 9 V figure comes from Trailcampro's spec table (\"External Battery Jack: 9-volt\"), not the manual.",
+   "fix": "Bushnell's manual specifies six AAs and reserves the DC In jack for its own solar panel accessory; Trailcampro lists that jack as 9 V. The E5 2.0 manual specifies eight AAs and 12 V external power.",
+   "url": "https://cdn.shopify.com/s/files/1/1065/8354/files/Bushnell_DS-4k_4K-S_Manual.pdf?v=1632492470"
+  },
+  {
+   "sentence": "Bushnell’s documentation separately lists 110 ft of night illumination in Long Range mode.",
+   "issue": "The claim is confirmed (CORE S-4K #119949: \"Long Range (110' maximum range)\"), but the cited bushnell.com URL returns 404 Not Found. The only working copy is Bushnell's Shopify-hosted PDF (2021 edition).",
+   "fix": "Keep the sentence; replace the source URL with https://cdn.shopify.com/s/files/1/1065/8354/files/Bushnell_DS-4k_4K-S_Manual.pdf?v=1632492470",
+   "url": "https://www.bushnell.com/on/demandware.static/-/Library-Sites-HuntShootAccessoriesSharedLibrary/default/dw6861c65e/productPdfFiles/Bushnell_DS-4k_4K-S_Manual.pdf"
+  },
+  {
+   "sentence": "GardePro’s product overview says you set up the E5 2.0 using its own screen and buttons, with no phone, app, account, Wi-Fi, or cellular plan required.",
+   "issue": "The product overview says \"No cellular or WiFi connection required\" and \"simply retrieve the SD card to review your footage.\" It does not mention screen-and-button setup (that is in the manual) and does not mention phones, apps, or accounts.",
+   "fix": "GardePro’s product overview says no cellular or Wi-Fi connection is required and footage is retrieved from the SD card, and the manual describes setup through the camera’s own 2.4-inch screen and buttons.",
+   "url": "https://gardepro.com/apps/docs/non-cellular-camera/e5-v2-product-overview"
+  },
+  {
+   "sentence": "According to the manual, the side sensors wake the camera ahead of a central hit, which helps when fast subjects approach from the sides.",
+   "issue": "The manual says the side sensors pre-activate the camera and that the setting \"brings faster trigger speeds and helps capture fast moving animals.\" It does not say \"from the sides.\"",
+   "fix": "According to the manual, the side sensors pre-activate the camera before the center sensor triggers, which it says brings faster trigger speeds and helps capture fast-moving animals.",
+   "url": "https://cdn.shopify.com/s/files/1/0722/0192/8993/files/GardePro_E5_2.0_Instruction_Manual_V1.1_EN_FR_20251007.pdf?v=1768382123"
+  },
+  {
+   "sentence": "The manual says Timelapse Period supports up to two separate windows and retains its own schedule alongside motion recording in Hybrid mode.",
+   "issue": "The manual confirms \"up to 2 different time periods\" and notes that Operation Hours applies in Motion Detection or Hybrid and Timelapse Period applies in Time Lapse or Hybrid. It does not say the two schedules run alongside each other; \"Hybrid mode includes both above\" is the only description.",
+   "fix": "The manual says Timelapse Period supports up to two separate windows, and its notes list both Operation Hours and Timelapse Period as applicable in Hybrid mode.",
+   "url": "https://cdn.shopify.com/s/files/1/0722/0192/8993/files/GardePro_E5_2.0_Instruction_Manual_V1.1_EN_FR_20251007.pdf?v=1768382123"
+  },
+  {
+   "sentence": "In a January 2026 review on GardePro’s site, one owner reported a clear raccoon image in darkness at an estimated 80 ft.",
+   "issue": "Could not verify: the GardePro product page's customer reviews are not in the page HTML (JavaScript widget), and pages 1–12 of the store's Loox review feed contain no E5 2.0 reviews and none by Jacob, Conan F., Ethan P., or Wesley T. This also leaves the three solar-panel owner reports in the battery section unconfirmed. The research says Jacob \"stated\" 80 ft; \"estimated\" is not confirmed.",
+   "fix": "Hold until the reviews are confirmed in a browser; if confirmed, use \"at a stated 80 ft\" unless the review itself calls the distance an estimate. If they cannot be found, cut this sentence and the three-owner solar sentence.",
+   "url": "https://gardepro.com/products/gardepro-e5-2-0-non-cellular-trail-camera"
+  },
+  {
+   "sentence": "One owner reported 20 fps at 4K and 30 fps at both lower resolutions in a December 2025 review syndicated by Desertcart, with no original clips, measurement method, or firmware version to verify those figures.",
+   "issue": "Could not verify: every Desertcart domain (.in, .ae, .sg, .com, .co.uk) returns HTTP 403 / Cloudflare challenges to all fetch routes. This also leaves the Q**A no-card shutdown, M**O same-tree, E**S strap, T**J battery-drain, and W**K E5S-preference owner reports unconfirmed. A web search found the 20 fps / 30 fps figures published as official specs for the original E5 and E5S, not the E5 2.0, so this owner figure needs its source confirmed.",
+   "fix": "Hold the Desertcart-sourced owner reports until the pages are checked in a browser; if the J**E review cannot be confirmed, cut the frame-rate sentence.",
+   "url": "https://www.desertcart.in/products/788939152-e5-2-0-trail-camera-non-cellular-non-wifi-4k"
+  },
+  {
+   "sentence": "The E5V2 supplier record lists a 70° image view, and GardePro describes 120° of coverage for the motion-sensor array.",
+   "issue": "Partially verified: GardePro's product page spec table shows \"Camera Lens | f/1.6, FOV=70°\" and the overview shows \"120° wide detection angle.\" The cited Device.report record returns 403 on every route, so that attribution could not be checked.",
+   "fix": "Attribute the 70° figure to GardePro's E5 2.0 product page spec table (f/1.6, FOV=70°), or confirm the Device.report page in a browser before keeping that citation.",
+   "url": "https://device.report/gardepro/e5v2"
+  },
+  {
+   "sentence": "GardePro confirms compatibility with the SP350 and the 10 W SP1100.",
+   "issue": "SP350 compatibility is confirmed on the product overview. The SP1100 fit list and the SP350 manual (12 V output and 5.5 × 2.1 mm plug options) could not be read: gardepro.com refused direct connections and the Manuals+ PDF returned a 403 security-check page.",
+   "fix": "Keep the SP350 claim; confirm the SP1100 fit-list entry and the SP350 output/plug options in a browser before publishing, otherwise cut the SP1100 mention and the instruction to use the panel's 12 V output and matching plug.",
+   "url": "https://gardepro.com/products/gardepro-sp1100-10w-solar-panel?variant=54544486301985"
+  }
+ ]
+}

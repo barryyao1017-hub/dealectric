@@ -1,0 +1,143 @@
+{
+ "sections": [
+  {
+   "h": "How the Mole measured in independent tests",
+   "p": [
+    "Timur Kuznetsov and the 3D Printing Industry team coated a shiny motorcycle triple clamp with scanning spray, captured it in three Fine geometry scans, and printed the resulting model. They took five diameter readings per hole on each part. The three average diameters increased from 49.87 to 49.98 mm, from 49.92 to 49.97 mm, and from 39.96 to 40.02 mm on the printed copy.",
+    "Those differences of 0.11, 0.05, and 0.06 mm cover the full process the 3D Printing Industry team tested, including scanning, meshing, and printing. The team reported standard deviations of 0.040 to 0.062 mm for repeated diameter readings on the copy and 0.022 to 0.027 mm on the original. The Mole listing supplies no whole-part tolerance, so verify critical dimensions on the finished copy if the part has to fit an existing assembly.",
+    "3DMakerpro lists 15 mm as the lower object-size limit. Andrew Sink at Tom's Hardware recovered the general shape of a Gundam model in Fine Quality mode after coating it with matte clear spray, but the scan missed its dull-gold hands and joints. Sink also tried scanning individual pieces and still lost fine detail, so use the size limit as a starting point when deciding what to scan and measure small features separately if they matter."
+   ]
+  },
+  {
+   "h": "Surfaces, tracking, and mesh repair",
+   "p": [
+    "The 3D Printing Industry team aligned four Fine geometry scans to capture the branches, holes, and webbing of a rough, asymmetric steering mount. The team had more trouble with a Florence Cathedral model, which repeatedly lost tracking around corners and near the tower. Makeshift markers suggested by 3DMakerpro support helped the team finish capturing the model, but the markers obscured some detail and the merged mesh had a duplicated roof.",
+    "3D Printing Industry captured detail on black-filament prints, but the software incorrectly merged the similar-looking top and bottom of a black pipe mount. The same team got a good result on a glossy plug adapter after applying scanning spray, while sprayed pliers still had holes and missing detail after merging. At Fabbaloo, Kerry Stevenson captured only the label on a bare glass bottle and was able to scan the bottle after coating it.",
+    "3DMakerpro's JMStudio Desktop manual documents Repair Gaps, which fills holes in the fused mesh after point-cloud conversion. Check intentional openings before printing, since 3D Printing Industry found that mesh conversion rounded a hole saw's teeth and closed openings that were visible in the point cloud."
+   ]
+  },
+  {
+   "h": "What comes in the Standard box and what your computer needs",
+   "p": [
+    "3DMakerpro lists the scanner, power cord, and data cable in the Standard box. A handheld test by 3DPrinting.com captured almost one side of an untreated e-bike in a single pass using JMStudio's distance indicator. You can start with the Standard kit for tethered handheld work, and 3DMakerpro lists the tripod and turntable with Premium.",
+    "Andrew Sink at Tom's Hardware got a grayscale texture from a silver beetle with green wings. JMStudio exported the texture as a separate UV-mapped image alongside the OBJ, which he inspected in Blender. For full-color textures, 3DMakerpro lists a separate Color Kit with a camera controller, lightbox, and cables.",
+    "The Mole product page lists 64-bit Windows 10 or 11 and macOS 12 or 13. Its listed minimum hardware is an eighth-generation Core i5, 16 GB of RAM, and an MX250 with 2 GB of video memory. The general JMStudio download page includes the Mole and also lists macOS 14, so confirm support for your setup if you use that release.",
+    "3DMakerpro's Windows activation notice calls for an internet connection at first launch to register and associate the scanner. The JMStudio Desktop manual says to import a scanner-specific calibration file before the first scan. Windows can retrieve it automatically, and the manual tells Mac users to select the model and use its serial number to download the file. If you're buying a used Mole, the manual also describes removing a bound scanner through JMMeta Device Info."
+   ]
+  },
+  {
+   "h": "What phone scanning with the Mole requires",
+   "p": [
+    "3DMakerpro's Connect page specifies a Mole-specific adapter, a compatible phone cable, and a separately purchased USB-C power bank rated for 12 V USB Power Delivery at 22.5 W. The maker lists OTG compatibility and, for Android, version 10 or later, at least 4 GB of RAM, and more than 2 GB of free storage. It lists iOS 15 or later and recommends an iPhone 12 or later. The iOS kit is pictured with a Lightning cable, so check which cable works with your exact phone before buying the adapter.",
+    "The JMStudio Mobile manual documents Guest Mode and starts Mole setup on a computer. It directs you to import calibration in JMStudio Desktop, add the scanner in the app using the desktop QR code, and transfer captures over the same private Wi-Fi network for further editing in JMStudio Desktop. Plan on access to a computer at both ends of that workflow.",
+    "One Mole owner reported in an August 2023 App Store review that they successfully scanned vehicle interiors away from a computer. Three distinct Mole owners posting between March 2024 and March 2025 reported that the iOS app failed to recognize the connected scanner or would not start a scan. Two said their scanners still worked on desktop. In a separate Reddit report, one Galaxy S24 Ultra owner said desktop setup worked but the mobile app failed to open its QR reader."
+   ]
+  },
+  {
+   "h": "Desktop reliability and how Mole warranty claims work",
+   "p": [
+    "Clever Creations reported that its most complex Mole scans stayed within 10 GB of RAM, while processing and texture mapping regularly fully utilized its Ryzen 9 3900X. The team also saw occasional crashes with JMStudio 2.5.8 on Windows 10. In a March 2024 Reddit thread, one Mole owner said a software update improved tracking on several slowly rotating objects. That owner still saw crashes on roughly half of their point-cloud processing attempts and said relaunching and retrying completed those jobs. In the same thread, a different owner posting in August 2024 said their Mole began capturing only horizontal strips after about 14 months and that 3DMakerpro would not fix it and suggested buying a Moose.",
+    "3DMakerpro's US warranty policy lists 24 months of scanner coverage for defects in materials and workmanship when you buy from the maker or an authorized seller. It asks you to keep proof of purchase and email service@3dmakerpro.com for a claim. The policy lists repair, exchange, or refund after evaluation and directs third-party refund requests to the original seller.",
+    "In a June 2025 r/3DScanning discussion, one Mole owner reported that a replacement was on the way after a failure about two weeks before the warranty expired. A second owner reported receiving a replacement and identified the failed scanner as a Mole in a separate thread."
+   ]
+  },
+  {
+   "h": "How the Mole compares with the POP 3 Plus, Ferret Pro, and Moose",
+   "p": [
+    "Revopoint lists a built-in RGB camera, Wi-Fi, and 5 V USB power for the POP 3 Plus, along with feature, marker, and global marker tracking in Revo Scan. Those tracking options are worth comparing if you regularly scan repetitive shapes like the cathedral model that gave 3D Printing Industry trouble with the Mole. Revopoint labels its 0.08 mm figure as single-frame accuracy, while 3DMakerpro leaves the Mole rating unqualified on its product page.",
+    "Creality lists a built-in 2 MP color camera for the CR-Scan Ferret Pro, and its setup guide documents wireless phone capture through a bridge on supported Android devices and iPhone 11 or later. If color and phone capture are part of your regular workflow, compare those features with the separate Color Kit and Connect adapter that 3DMakerpro documents for the Mole.",
+    "For buyers who want to stay with JMStudio, 3DMakerpro lists blue structured light, 0.03 mm single-frame accuracy, and 0.07 mm resolution for the full Moose. 3DPrinting.com's launch coverage also lists 24-bit color. The Moose is worth comparing if finer detail and color matter, especially if your projects include the kinds of small features that Tom's Hardware struggled to capture on the Mole."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Triple-clamp measurements, steering-mount and cathedral tracking, black and glossy surfaces, and hole-saw meshing, 3D Printing Industry review by Timur Kuznetsov",
+   "url": "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/"
+  },
+  {
+   "claim": "Object-size limit, published accuracy wording, Standard and Premium contents, Color Kit, and desktop requirements, 3DMakerpro US Mole product page",
+   "url": "https://store.3dmakerpro.com/products/mole"
+  },
+  {
+   "claim": "Gundam fine-detail test and grayscale texture export, Tom's Hardware review by Andrew Sink",
+   "url": "https://www.tomshardware.com/3d-printing/3d-scanning/3dmakerpro-mole-3d-scanner"
+  },
+  {
+   "claim": "Bare and coated glass bottle results, Fabbaloo review by Kerry Stevenson",
+   "url": "https://www.fabbaloo.com/news/hands-on-with-the-mole-3d-scanner-part-3"
+  },
+  {
+   "claim": "Repair Gaps, scanner calibration, and device binding removal, 3DMakerpro JMStudio Desktop manual",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html"
+  },
+  {
+   "claim": "Handheld e-bike pass and distance indicator, 3DPrinting.com hands-on review",
+   "url": "https://3dprinting.com/reviews/the-mole-3d-scanner-review/"
+  },
+  {
+   "claim": "Mole in the supported lineup and general macOS 14 listing, 3DMakerpro JMStudio download page",
+   "url": "https://store.3dmakerpro.com/pages/jmstudio"
+  },
+  {
+   "claim": "Internet access and registration at first Windows launch, 3DMakerpro JMStudio activation notice",
+   "url": "https://store.3dmakerpro.com/blogs/3dmakerpro-news/the-new-jmstudio-activation-system"
+  },
+  {
+   "claim": "Phone adapter, cables, power bank, and mobile device requirements, 3DMakerpro Connect product page",
+   "url": "https://store.3dmakerpro.com/products/connect"
+  },
+  {
+   "claim": "Guest Mode, desktop calibration, QR setup, and Wi-Fi transfer, 3DMakerpro JMStudio Mobile manual",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html"
+  },
+  {
+   "claim": "One successful mobile workflow and three iOS connection or scan-start reports, Apple App Store JMStudio owner reviews",
+   "url": "https://apps.apple.com/us/app/jmstudio/id6448431905?platform=iphone&see-all=reviews"
+  },
+  {
+   "claim": "One Galaxy S24 Ultra QR setup report, Reddit r/3DMakerPro_Community",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1lbm9ua/problem_connecting_the_scanner_to_the_jmstudio/"
+  },
+  {
+   "claim": "RAM and CPU use and crashes in JMStudio 2.5.8, Clever Creations editorial review",
+   "url": "https://clevercreations.org/3dmakerpro-mole-3d-scanner-review/"
+  },
+  {
+   "claim": "Owner reports of tracking after a software update, processing retries, and support response to a partial scan failure, Reddit r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1bfyuzv/i_got_the_mole_scanner_about_a_year_ago_and_it/"
+  },
+  {
+   "claim": "Mole coverage, proof of purchase, and claim handling, 3DMakerpro US Warranty & Refund Policy",
+   "url": "https://store.3dmakerpro.com/pages/return-policy"
+  },
+  {
+   "claim": "Two owner accounts of replacement outcomes, Reddit r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1lf6ags/which_consumer_3d_scannet_has_the_best_software/"
+  },
+  {
+   "claim": "Second replacement recipient's identification of the failed scanner as a Mole, Reddit r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1jzvtqx/3dmakerpro_moose_will_not_initiate_scan_any_ideas/"
+  },
+  {
+   "claim": "POP 3 Plus camera, connectivity, power, tracking modes, and single-frame rating, Revopoint product page",
+   "url": "https://www.revopoint3d.com/products/portable-3d-scanner-pop3"
+  },
+  {
+   "claim": "Ferret Pro built-in color camera, Creality product page",
+   "url": "https://www.creality.com/eu/products/cr-scan-ferret-pro"
+  },
+  {
+   "claim": "Ferret Pro wireless bridge and phone setup, Creality Ferret Series Beginner Guide",
+   "url": "https://store.creality.com/eu/blogs/tutorial/creality-ferret-series-beginner-guide"
+  },
+  {
+   "claim": "Full Moose light source, desktop software, and model-specific accuracy and resolution, 3DMakerpro Moose page",
+   "url": "https://store.3dmakerpro.com/pages/moose"
+  },
+  {
+   "claim": "Full Moose 24-bit color, 3DPrinting.com launch coverage",
+   "url": "https://3dprinting.com/news/3dmakerpro-releases-moose-and-moose-lite-3d-scanners/"
+  }
+ ]
+}
