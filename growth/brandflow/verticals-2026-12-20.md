@@ -41,10 +41,32 @@ where the money is (L-2), and only Hbada, Sihoo, Titan, WalkingPad and Mokwheel 
   - UREVO (Awin): bans comparisons that diminish UREVO, uncapped indemnity, custom content needs approval.
 - **Not eligible:** Autonomous (Rakuten): "must have visits greater than 500", "country is excluded: US".
 
+## Impact, 12-20 (after Barry cleared the Cloudflare check and signed in)
+
+Each brand's Contract Terms (the link in the Apply dialog) were read before applying: the plain Impact template
+(payout, schedule, last click, reversal, the Master Program Agreement) applied at once; anything with added clauses
+went to the judge. Every applied brand's terms were checked against its own listed payout.
+
+- **Approved at once:** Sihoo US Store (says it issues affiliate codes).
+- **Pending (24):** e-bike Velotric, Lectric, Heybike, Mokwheel, Super73, Juiced, Hiboy US, JasionBike; home gym
+  Titan Fitness, BowFlex, WalkingPad, Hydrow, Bells of Steel, Peloton, Merachfit; desks and chairs UPLIFT Desk, Vari,
+  X-Chair, HBADA US; outdoor recteq, Solo Stove, Z Grills, Weber, Grilla Grills.
+- **Declined at once:** FlexiSpot.
+- **Held on terms:** Ergatta (non-disparagement, removal on demand).
+- **Not applied, retry (8):** Blackstone, engwe-bikes.com, Horizon Fitness, Echelon, Sunny Health & Fitness,
+  Humanscale, Eureka Ergonomic, TOPOAK (already applied on CJ and Awin). Their terms tabs were not read reliably:
+  another process was opening Impact contract tabs at the same time, and the payout check held every mismatch.
+- **recteq** was applied on a read that captured another tab; its real contract, read after, is the template plus
+  payout rules (5% on grills, 1% for existing customers, nothing under $400 or via coupon sites): ordinary.
+
+Mechanics: search `GET /secure/nositemesh/market/campaign/newAll.ihtml?joinState=all&q=<name>&...&pageSize=N`
+(JSON; `_modalProperty.id/state`, `rowActionsCol_[0].url` is the `openApplyModal(...)` call); the terms open as a
+new tab `/secure/mediapartner/directory/insertionorder/marketplace-bulk-apply-flow.ihtml`; an applied brand drops out
+of `joinState=all` and reads `PENDING_CAMPAIGN_APPROVAL` in the `pending` list. Script: not yet in tools/brandflow.
+
 ## What blocks the rest
 
-- **Impact (about 28 brands, most of all four verticals):** app.impact.com shows a Cloudflare bot check in Agent
-  Chrome (DLC-470). Once Barry clears it, the applications above go out on standard terms.
+- **Impact retries (8 above).** Run one at a time with nothing else opening Impact tabs.
 - **AvantLink** declined us 11-30; the 60-day re-apply opens 2027-01-29 (Aventon, Breeo, iKamper, Roofnest, Camp Chef,
   Sole).
 - **Brand-run portals** (new platform accounts, Barry's yes): Ride1Up (TUNE, PayPal $500 minimum), REP Fitness
