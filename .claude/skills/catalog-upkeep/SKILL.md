@@ -9,7 +9,8 @@ The routine is written up in `growth/stock/README.md`; the alternative rules are
 before acting. In short:
 
 - **Records hold the truth.** `src/products.py`: `in_stock`, `preorder` (the date the product's LAST item ships, e.g.
-  "Jan 19, 2027 (the 200 W panel)"), `price`, `verified`, the managed caveat "Checked <date> on <store>: ...", and
+  "Jan 19, 2027 (the 200 W panel)"), `price`, `verified`, the managed caveat "Checked <date> on <store>: ...", `ship_notes` (every other stock or shipping fact, dated; shown
+  in the page's top block beside the price, never written into caveats, Barry 12-20), and
   `"alt"` (the chosen alternative, or `{"none": why, "checked"}`). Never hand-edit `docs/`.
 - **Read the way a shopper sees it**, on the exact variant we link: product data plus the rendered page in the Agent
   Chrome (localhost:9222), never curl alone for pre-order state (stores mark pre-orders "available").

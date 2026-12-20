@@ -217,7 +217,7 @@ def one_kit_errors(draft: dict, k: dict) -> list[str]:
 
 
 PRODUCT_KEYS = ["slug", "brand", "program", "asin", "category", "name", "model", "url", "official_page", "price", "list_price",
-                "verified", "codes_excluded", "specs", "warranty", "returns", "summary", "fit", "caveats"]
+                "verified", "codes_excluded", "specs", "warranty", "returns", "summary", "fit", "ship_notes", "caveats"]
 
 
 def normalize_products(draft: dict, before: list[dict]) -> list[dict]:

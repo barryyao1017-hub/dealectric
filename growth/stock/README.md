@@ -47,7 +47,9 @@ fails leaves the pages as they were; the next day's run reads everything again, 
    = sold out, "released on" = pre-order; no ship note = ships now); otherwise a model reads the notes and must quote
    the one it relied on. A bundle's ship date is its last item's ("the 200 W panel ships Jan 19").
 3. **Records** (`apply.py`): in_stock, preorder, price, list_price (where kept), verified, and the managed caveat
-   "Checked <date> on <store>: <status>." Amazon reads go to `src/amazon_prices.json`. An Amazon price counts as
+   "Checked <date> on <store>: <status>." (kept first in caveats for the connector; the product page shows it in the
+   top block, not in the bottom list). Any other stock or shipping fact the agent writes goes in the record's
+   `ship_notes` (dated), which the top block shows beside the price, never in `caveats` (Barry 12-20). Amazon reads go to `src/amazon_prices.json`. An Amazon price counts as
    changed against the price the upkeep last saw (`growth/stock/amazon-seen.json`), not against that file, which the
    sweep's `amzprice.py` has already refreshed that morning.
 4. **Alternatives** (`alts.py`, rules in `growth/stock/RULES.md`):

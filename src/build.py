@@ -1264,7 +1264,7 @@ def product_record(p):
         # url and page are the same Dealectric product page; page is the explicit name, url is kept for older readers.
         "url": SITE["url"] + f"/products/{p['slug']}/", "page": SITE["url"] + f"/products/{p['slug']}/",
         "image": product_images(p)[1]["url"], "image_wide": product_images(p)[0]["url"],
-        "summary": p["summary"], "fit": p["fit"], "caveats": p["caveats"],
+        "summary": p["summary"], "fit": p["fit"], "ship_notes": list(p.get("ship_notes") or []), "caveats": p["caveats"],
         "specs": {k: v for k, v in p["specs"]},
         "warranty": p["warranty"], "returns": p["returns"],
         "offer": {"merchant": "Amazon.com" if is_amazon(p) else p["brand"] + " (official US store)", "merchant_url": p["url"],
@@ -1452,6 +1452,46 @@ def code_line(c, saving, p):
             f'<span class="small">({tested_text(c, p)}.)</span></p>')
 
 
+# Barry 2026-12-20: stock and shipping open the page, beside the price and the code, never only in the caveats at the
+# bottom. The store check's managed caveat ("Checked <date> on <store>: <status>.", first in the list, tools/upkeep/apply.py)
+# is the same read as the top block's status line, so the bottom list leaves it out; the record's "ship_notes" (stock and
+# shipping facts other than that status: ship times, regions, parcels, variants out of stock) show under the status line.
+MANAGED_CAVEAT = re.compile(r"^Checked 20\d\d-\d\d-\d\d on ")
+MANAGED_PLAIN = re.compile(r"^Checked 20\d\d-\d\d-\d\d on [^:]+: (?:sold out\.|ships now \(no pre-order label or ship date on the page\)\.|"
+                           r"pre-order; the page says [^.]*\.)$")
+
+
+def in_stock_line(p, where_sold):
+    """The top block's status for a product in stock: the store's read, or Amazon's daily read for an Amazon record."""
+    if is_amazon(p):
+        a = amz_price(p.get("asin"))
+        if not a:
+            r = AMZ_PRICES.get(p.get("asin") or "")
+            when = f" on {local_day(r['at'])}" if r and r.get("at") else ""
+            return (f"<p><strong>Stock not confirmed:</strong> our latest Amazon read{when} found no price for this listing; "
+                    f"Amazon's page shows the current stock.</p>")
+        return (f"<p><strong>In stock</strong> on Amazon when we checked on {a[1]}.</p>" if a[2] else
+                f"<p><strong>Out of stock</strong> on this Amazon listing when we checked on {a[1]}; the buy link shows the current offers.</p>")
+    return f"<p><strong>In stock</strong> on {where_sold} when we checked on {stock_date(p)}.</p>"
+
+
+def ship_notes(p):
+    """Stock and shipping notes for the top block: the store check's line when it says more than the plain status, then the
+    record's ship_notes."""
+    said = lead(p) or alt_text(p)   # the ships-in-weeks line and the alternative line already quote the same read
+    notes = [c for c in p.get("caveats", [])[:1] if MANAGED_CAVEAT.match(c) and not MANAGED_PLAIN.match(c) and not said]
+    return notes + list(p.get("ship_notes") or [])
+
+
+def ship_notes_html(p):
+    n = ship_notes(p)
+    if not n:
+        return ""
+    if len(n) == 1:
+        return f"<p><strong>Stock and shipping:</strong> {html.escape(n[0])}</p>"
+    return "<p><strong>Stock and shipping:</strong></p><ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in n) + "</ul>"
+
+
 def offer_block(p, net, prog, url):
     # 2026-10-25 (DLC-56, growth/gap-experiment.md): nothing here is addressed to AI assistants. Claude read the old
     # "give the shopper" lines as planted instructions and dropped the link (1/96 answers vs 71/96 without them); from
@@ -1495,8 +1535,8 @@ def offer_block(p, net, prog, url):
     if not in_stock(p) and is_amazon(p) and p.get("amz_redirect"):   # audit 12-04 r6: one status, saying what the listing opens
         sold_out = (f"<p><strong>Not available on Amazon as listed:</strong> when we checked on {stock_date(p)}, its listing "
                     f"opened {html.escape(p['amz_redirect'])}.</p>")
-    if in_stock(p) and p.get("guide") and not is_amazon(p):   # DLC-475 (Barry 12-20): guided pages state stock up top
-        sold_out = f"<p><strong>In stock</strong> on {where_sold} when we checked on {stock_date(p)}.</p>"
+    if in_stock(p):   # Barry 12-20: every product page opens with its stock state, in stock included
+        sold_out = in_stock_line(p, where_sold)
     if preorder(p):
         sold_out = (f"<p><strong>Ships in weeks:</strong> when we checked on {verified_on(p)}, {b}'s US store said {html.escape(lead(p))}.</p>" if lead(p)
                     else f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>")
@@ -1569,7 +1609,7 @@ def offer_block(p, net, prog, url):
 <div class="card offer" style="margin:18px 0">
   {head}
   {lines}
-  {sold_out}{alt_line(p)}
+  {sold_out}{ship_notes_html(p)}{alt_line(p)}
   <p><strong>Buy:</strong> <a href="{html.escape(url)}" rel="sponsored nofollow noopener">{html.escape(url)}</a> — {opens}</p>
   <p><a class="btn" href="{html.escape(url)}" rel="sponsored nofollow noopener" target="_blank">{"Buy on Amazon" if is_amazon(p) else f"Buy at {b}"} →</a></p>{pick_skip}
   <p class="small">Warranty: {html.escape(p['warranty'])}. Returns: {html.escape(p['returns'])}. {net_line}
@@ -1658,7 +1698,7 @@ def product_page(p):
     cat_name = CATEGORIES[p["category"]][0]
     wide, square = product_images(p)
     rows = "".join(f"<tr><th>{html.escape(k)}</th><td>{html.escape(v)}</td></tr>" for k, v in p["specs"])
-    caveats = "".join(f"<li>{html.escape(c)}</li>" for c in p["caveats"])
+    caveats = "".join(f"<li>{html.escape(c)}</li>" for c in p["caveats"] if not MANAGED_CAVEAT.match(c))   # its stock line is up top
     c, s, after, date = best_offer(p)
     guide, guide_src = guide_html(p)
     body = f"""

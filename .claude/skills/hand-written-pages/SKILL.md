@@ -56,6 +56,16 @@ again). Never change a record's price, stock or ship date by hand: `tools/setfac
 A brand whose program approves us: `python3.12 tools/onboard.py <Brand> --program <network:key>` turns its rival
 records into ours and gives their rows our buy link (the daily inbox runs it).
 
+## Stock and shipping go up top (Barry 2026-12-20)
+
+Stock and shipping open the page, beside the price and the code. On a product page the build's top block states the
+stock with its check date for every product (in stock, sold out, pre-order, ships in weeks) and lists the record's
+`ship_notes`: stock and shipping facts beyond that status (dispatch or delivery time, regions it does not ship to,
+separate parcels, a variant or bundle part out of stock, sold by / shipped by), each with the date read. Put such facts
+in `ship_notes`, placed just before `"caveats"`, never in `caveats` (the bottom list: limits, what is not in the box,
+warranty and returns). On comparison, code and coupon pages, state a product's stock or ship date in the same sentence
+or cell as its price, never only further down.
+
 ## Product guides (DLC-475, Barry 2026-12-20)
 
 A product page can carry a researched buyer's guide in its record: `guide` = [(heading, [paragraph, ...]), ...],

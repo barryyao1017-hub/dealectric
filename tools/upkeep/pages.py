@@ -59,7 +59,7 @@ on the page that the change says was refused. Rules:
 - Never write a {{buy:...}}, {{price:...}}, {{after:...}} or {{deal:...}} placeholder: the build refuses them.
 - Keep the source valid Python: the text you return goes inside the same string literal, so match its quoting and
   escaping exactly as it appears in the source.
-- Every mention counts, wherever it sits: the short answer, table cells, spec rows, caveats, "Fits" tables, arithmetic,
+- Every mention counts, wherever it sits: the short answer, table cells, spec rows, ship_notes, caveats, "Fits" tables, arithmetic,
   and the Sources list. A Sources line that still gives the old figure or stock as current is wrong: update its figure
   and read date. Search for the old figure in every form ($879, $879.00, 879) and every range form (6–12, 6-12).
 - Quote the store's own shipping words. Say "pre-order" only when the store calls it one; a store that sells now and
@@ -139,7 +139,7 @@ PUBLISHED PAGE TEXT:
 # written only by the store check's settle step and tools/setfact.py, and an edit that adds, removes or changes one is
 # dropped. 12-02: a reread carried a stale read (Redodo's 2-pack price) back into a price; 12-13 and 12-18: rereads
 # deleted the record's "alt" (Revopoint INSPIRE 2, TEAC AD-850-SE) and its "deal", which a 9-field list did not cover.
-PROSE_KEYS = {"summary", "fit", "caveats", "specs", "warranty", "returns", "lead", "amz_redirect", "amz_others_note",
+PROSE_KEYS = {"summary", "fit", "ship_notes", "caveats", "specs", "warranty", "returns", "lead", "amz_redirect", "amz_others_note",
               "delisted", "phase_out", "codes_excluded", "program_uncredited", "not_retail", "no_store", "onboarded"}
 PAIR_KEYS = {"instead", "newer", "sold_out_alt"}   # (slug, text): the text may change, the slug may not
 ALT_PROSE = {"note", "reason"}

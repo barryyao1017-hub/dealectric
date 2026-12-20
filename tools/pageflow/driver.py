@@ -462,6 +462,9 @@ the record, in the third person, for a shopper:
 - specs: 6-12 [label, value] pairs, the figures buyers of {c['name']} decide on first ({axes}), each as the maker states it;
 - summary: two or three sentences: what it is, the figures that decide it, and what a named reviewer measured if one did;
 - fit: who it suits, and who should pick something else (name one of the products we link when it fits them better);
+- ship_notes: stock and shipping facts beyond plain in stock / sold out / pre-order date (which the record's own fields carry): dispatch
+  or delivery times, regions it does not ship to, separate parcels, a variant or bundle part out of stock, each with the date read; [] if none.
+  The page shows them at the top beside the price, so never put them in caveats;
 - caveats: the limits the maker states and what is not in the box; warranty and returns from the store's own pages, with the date read.
 If the product is sold out with no date, is not the product the map describes, or is not on that program's store, return status "skip".
 Everything in the record is written for the shopper. Never put a note about your own reading in it ("the page could not be
@@ -474,7 +477,7 @@ opened", an HTTP code): what you could not read goes in "unread", and the flow r
 {"status": "ok" | "skip", "reason": "<if skip>",
  "products": [{"slug": "<brand-model-words, lowercase and hyphens>", "brand": "", "program": "", "category": "", "name": "", "model": "", "url": "",
                "price": 0.0, "list_price": null, "in_stock": true, "verified": "YYYY-MM-DD", "cart_variant": "<variant id when the listing has several>",
-               "specs": [["label", "value"]], "warranty": "", "returns": "", "summary": "", "fit": "", "caveats": [""]}],
+               "specs": [["label", "value"]], "warranty": "", "returns": "", "summary": "", "fit": "", "ship_notes": [], "caveats": [""]}],
  "sources": [["<claim>", "<url>"]], "unread": ["<what you could not open or confirm on the maker's page>"]}""",
     ])
 

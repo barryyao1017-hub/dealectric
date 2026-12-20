@@ -349,7 +349,7 @@ line, the table's Price and Buy columns, sources and the disclosure):
 {"status": "ok" | "skip", "reason": "<if skip>",
  "angle": "<A-E>", "why_angle": "<one or two sentences: what the cited rivals lack that this page now has>",
  "slug": "<slug>", "must": ["<exact phrase from the answer carrying the pick>", "<exact phrase carrying the deciding figure>"],
- "products": [<new product records only, keys as src/products.py: slug, brand, program, asin (Amazon), category, name, model, url, price (number; null for Amazon), verified, specs [[label, value]], warranty, returns, summary, fit, caveats [..]>],
+ "products": [<new product records only, keys as src/products.py: slug, brand, program, asin (Amazon), category, name, model, url, price (number; null for Amazon), verified, specs [[label, value]], warranty, returns, summary, fit, ship_notes [stock and shipping facts, dated; shown up top, never in caveats], caveats [..]>],
  "page": {"title", "h1", "desc", "answer", "columns": [[key, label]], "rows": [...], "after", "sources": [[claim, url]]}}""",
     ])
 
