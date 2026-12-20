@@ -75,6 +75,7 @@ def amazon_identity(r: dict) -> str | None:
         return f"Amazon opened another listing: {landed} ({(a.get('title') or '')[:90]}), not {asked}"
     title = a.get("title") or ""
     ok = r.get("title_ok")   # a title the agent confirmed is this product ("amz_title_ok" in the record: a prefix)
+    ok = ok if isinstance(ok, str) else ""   # 12-20: a record carried amz_title_ok True and crashed the judge; only a prefix counts
     if title and not (ok and title.lower().startswith(ok.lower())):
         model = r.get("model") or ""
         toks = model_tokens(model)

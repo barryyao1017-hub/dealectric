@@ -12936,7 +12936,7 @@ PRODUCTS = [
  "brand": 'InnoView',
  "program": 'amazon:us',
  "asin": 'B0CPXCHZC8',
- "amz_title_ok": True,
+ "amz_title_ok": 'InnoView Laptop Screen Extender 15.6" Du',
  "category": 'portable-monitor',
  "name": 'InnoView 15.6-inch Dual Stacked Portable Monitor, Black',
  "model": 'INVPM009-02B',
