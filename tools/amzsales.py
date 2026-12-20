@@ -103,8 +103,12 @@ def read(days: int = 30) -> tuple[dict | None, str | None]:
         for _ in range(20):
             time.sleep(1)
             href = tab.eval("location.href") or ""
-            if tab.eval("document.readyState") == "complete":
+            # a new tab reports "complete" on about:blank before the page starts loading (12-20: the
+            # relative fetch below then had no base URL), so wait for a real page
+            if href.startswith("http") and tab.eval("document.readyState") == "complete":
                 break
+        if not href.startswith("http"):
+            return None, f"Associates Central did not load in 20 s (tab at {href[:40] or 'nothing'})"
         if "/ap/signin" in href or "signin" in href:
             return None, "Associates Central signed out in the Agent Chrome (log in through agent-vault)"
         js = ("(async()=>{const r=await fetch('/reporting/w/overview-days',{method:'POST',credentials:'include',"
