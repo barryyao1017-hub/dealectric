@@ -241,7 +241,8 @@ def status() -> dict:
     for k, r in last.items():
         if r["result"].startswith("held") and by_key.get(k, {}).get("status") == "open":
             held.append({"k": k, "name": r["name"], "why": r["result"], "terms": r.get("terms"), "clusters": r.get("clusters")})
-    return {"approved_not_linked": approved, "pending_to_nudge": old_pending, "held_for_barry": held}
+    invited = [{"k": k, "name": r["name"], "url": r.get("url")} for k, r in by_key.items() if r["status"] == "invited"]
+    return {"invited": invited, "approved_not_linked": approved, "pending_to_nudge": old_pending, "held_for_barry": held}
 
 
 def main() -> int:

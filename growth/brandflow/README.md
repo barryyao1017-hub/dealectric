@@ -64,12 +64,36 @@ Mail to brands follows the inbox rules: `tools/mailsend.py`, sourced addresses o
 |---|---|---|---|
 | CJ | yes | yes | `advertiserSearch.json`; join URL applies at once when there are no special terms |
 | Rakuten | yes | yes | `POST /api/search` (cursor), `POST /api/partnerships/<mid>` |
-| Awin | **no** | **no** | 12-19: sign-in host `id.awin.com` fails through the US-exit relay (every attempt since 12-12), so the directory could not be explored. Add `pull_awin` (the `notJoined` directory tab; `tools/brandnet.py` has the paging) and `apply_awin` (the join modal, memory `network-apply-mechanics`) once it signs in |
-| Impact | **no** | **no** | 12-19: signed out behind a Cloudflare bot check (Barry's step). Marketplace listing and apply still to explore |
+| Awin | yes | **not yet** | `merchant-directory/xhr-directory/` with US and eight electronics sectors as GET parameters; each brand's website and description from its profile page (new brands only). The endpoint saves its parameters as the account's directory filter, so the pull puts the earlier filter back. Every Awin program has its own terms: see "Open with Barry" |
+| Impact | yes | **not yet** | Marketplace listing `market/campaign/newAll.ihtml` (US, categories 39,38,40,42, table id `t4892`), in a relay-bypass context. Every Impact brand has its own contract: see "Open with Barry". `PRE_QUALIFIED` brands approve at once |
 | GoAffPro, Partnerize, in-house | no | no | not started |
 
 Adding a network: a `pull_<net>` in `supply.py` returning rows in the common shape, an `apply_<net>` in `apply.py`
 with its own standard-terms test, and a line here.
+
+## Sign-ins and the relay (Japan trip, until the relay is removed)
+
+The Agent Chrome sends everything through the US-exit relay (`tools/usproxy`). Two hosts fail that way: `id.awin.com`
+never answers through it, and `app.impact.com` puts a Cloudflare bot check in front of a proxy address. Neither needs
+the relay changed (Barry 12-20: the store check uses it and must not be disturbed):
+
+- A browser context with its own proxy rule does it: `Target.createBrowserContext(proxyServer=<relay>,
+  proxyBypassList=<hosts>)`. `supply.bypass_tab` does this for Impact on every pull, copying the impact.com cookies in
+  from the main profile and back out, and is an ordinary tab once the relay is off.
+- **Awin sign-in:** open `https://ui.awin.com/idp/us/` in a context with `proxyBypassList="id.awin.com"`, agent-vault
+  `login` (awin.com), then copy the awin.com cookies to the main profile (`supply._copy_cookies("awin", ctx, None)`).
+  `ui.awin.com` itself works through the relay, so reads need no bypass.
+- **Impact sign-in:** in a context with `IMPACT_HOSTS` bypassed, copy the main profile's google.com cookies in, open
+  `app.impact.com/login.user`, "Sign in with Google", choose barrryyao@gmail.com, Continue; then copy the impact.com
+  cookies to the main profile.
+- A bot check that still shows off the proxy is Barry's.
+
+## Open with Barry
+
+- **Awin and Impact applications.** Every program there has its own terms (Awin) or contract (Impact), so none is
+  "standard" by the rule above and the flow applies to neither yet. Proposed: apply when the judge finds nothing out
+  of the ordinary in the terms, hold the rest. Barry's call.
+- Whether home appliances (blenders, air purifiers) count as electronics.
 
 ## Files (`growth/brandflow/`)
 
@@ -88,7 +112,7 @@ Model jobs run on the worker (`.dlx-worker` at the checkout root, `tools/workerj
 
 ## Not built yet
 
-- Awin and Impact (above): the two networks most of our partners are on.
+- Appliers for Awin (the join modal, memory `network-apply-mechanics`) and Impact (the Marketplace apply modal).
 - Demand from our own data (Amazon sales outside the clusters, MCP queries) as a gate input; today demand is the
   research job's sourced evidence only.
 - The brand coverage dashboard (`growth/brands/`, untracked) still has its own brand lists; the flow does not feed it.

@@ -96,7 +96,9 @@ def propose(min_brands: int = 2, max_slugs: int = 60) -> dict:
         for b in g[s]:
             text.append(f"{C.key(b)} | {b['v']['brand'] or b['name']} | {b.get('url') or ''} | {b['net']} {b['status']} | {b.get('rate') or '?'}")
     cl = C.clusters()
-    p = PROMPT % {"existing": "; ".join(f"{cid} ({c['name']})" for cid, c in cl.items()),
+    held = C.jload(FILE, {}) or {}   # candidates already proposed count as covered, or each run adds near-duplicates
+    p = PROMPT % {"existing": "; ".join([f"{cid} ({c['name']})" for cid, c in cl.items()]
+                                        + [f"{cid} ({c.get('name')})" for cid, c in held.items() if cid not in cl]),
                   "excluded": ", ".join(C.EXCLUDED), "groups": "\n".join(text)}
     out = abpage.claude(p, tools=True, timeout=3600, tier="research", label="brandflow-propose")
     got = [c for c in out.get("candidates") or [] if isinstance(c, dict) and c.get("id")]

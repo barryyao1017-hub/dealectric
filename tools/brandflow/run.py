@@ -95,6 +95,8 @@ def report(res: dict | None = None) -> str:
     if res.get("create"):
         L.append(f"\nCreated this run: {json.dumps(res['create'], ensure_ascii=False)}")
     L += ["", "## For the routine's agent"]
+    L.append(f"### Invitations waiting for our answer ({len(st['invited'])}): accepting an invitation is allowed")
+    L += [f"- {x['name']} ({x['k']}) {x.get('url') or ''}" for x in st["invited"]] or ["- none"]
     L.append(f"### Approved, no src/links.json entry yet ({len(st['approved_not_linked'])})")
     L += [f"- {x['name']} ({x['k']}; {', '.join(x['cats'])}) {x.get('url') or ''}" for x in st["approved_not_linked"]] or ["- none"]
     L.append(f"### Pending {C.NUDGE_DAYS}+ days or from before the flow: nudge ({len(st['pending_to_nudge'])})")
