@@ -71,8 +71,19 @@ due.
    `python3.12 tools/onboard.py <Brand> --program <network:key>` (DLC-429, since 2026-12-07), which turns the brand's
    rival records (the `track_only` products our comparison tables already name) into ours and gives their rows our buy
    link; build, check the pages that gained a link, publish. Then its other products and pages (the brand onboarding
-   recipe, as for Rexing on 2026-12-04) and a code ask. A large onboarding (more than ~8 records) may be started as its own Claude
-   session; the report says which.
+   recipe, as for Rexing on 2026-12-04) and a code ask the same run. No cap on onboardings (Barry 2026-12-20: "onboard
+   as many as possible, so far as tokens allow"); a large one may still run as its own Claude session.
+   **Approvals sweep** (since 2026-12-20, Barry): approvals do not wait for an email. Every run starts this step with
+   `python3.12 tools/brandflow/approvals.py --pull`, which reads the joined lists on CJ, Rakuten, Awin and Impact and
+   puts every joined US electronics program in one stage (growth/brandflow/pipeline.json): `code_to_onboard` (a brand
+   sent a code that `src/coupons.json` lacks: cart-test and onboard it), `onboard` (no `src/links.json` entry yet),
+   `ask` (linked, no Dealectric code, never asked), `follow_up` (no reply, last touch 7+ days ago, 30+ after the second
+   follow-up), `in_thread`, `waiting`, `has_code`, `skipped`. Work them in that order, highest-value brands first
+   (clusters with traffic, then commission), with no cap, until usage runs out; whatever is left is tomorrow's list.
+   Before a follow-up, search the brand's mail: a reply or a no turns it into a thread reply or a skip. A brand that
+   says no to a code, or a program not worth onboarding, gets a line in `growth/brandflow/pipeline_skip.json` with
+   the reason, so it is not asked again. The rows for rounds 1-3 (asked 11-08 to 11-27) carry no exact day: check
+   their threads before the first follow-up.
    **impact.com approvals** (since 2026-12-08; ~48 brands pending from the 12-08 Marketplace sweep, DLC-424): the
    entry goes under `impact` in `src/links.json`. Read it in the Agent Chrome at app.impact.com (Google sign-in as
    barrryyao@gmail.com): Brands -> Active Contracts (`/secure/mediapartner/campaigns/mp-view-io-by-campaign-flow.ihtml`)
@@ -80,7 +91,13 @@ due.
    `campaign`) and a Terms link (`...?c=<campaign>`: Online Sale rate = `rate`, Attribution Window = `cookie_days`).
    Follow `<base>?subId1=test` with curl -L to read the store it lands on (= `home`; a click ID `im_ref`/`irclickid`
    must be on the landing URL). Add `clusters`, then onboard as above. Code asks go to the brand's own sourced address
-   or Impact's in-app message to the brand.
+   or, when the brand lists none, Impact's in-app message (Barry 2026-12-20, same standing approval as mail):
+   `python3.12 tools/impactmsg.py send --to "<brand>" --body <plain-text file> --brand <Brand> --kind code-ask`
+   (`--dry-run` first; it types each paragraph as its own chat message, because Impact's chat drops line breaks, and
+   logs to `growth/inbox/sent.jsonl` with channel `impact` only once every part shows in the thread). Draft the body
+   as for mail (pitch.md; `check.py` accepts `impact:` recipients and needs no subject), ending "Thanks,\nBarry\nBarry
+   Yao, Dealectric (dealectric.com)". Replies arrive in Impact's Inbox, not Gmail: `python3.12 tools/impactmsg.py read
+   --to "<brand>"` for each brand asked there in the last 30 days.
 5. **Other program work the mail calls for**: accepting a network invitation to join a program; answering a
    network's or brand's questions about our site, traffic sources or promotion methods (truthfully, from the repo and
    D1); fixing a page or link a brand says is wrong (with `tools/setfact.py` for product facts); retiring a code a

@@ -23,7 +23,15 @@ is on the affiliate networks first and lets the clusters follow.
 
 Then the routine's agent (`dealectric-brand-flow`, Mondays) reads the report and does what needs judgement: checks the
 new clusters and candidates make sense, writes the `links.json` entry for an approval the inbox routine has not
-onboarded, nudges old pending applications, commits, pushes and tells Barry what is held for him. From a cluster's
+onboarded, nudges old pending applications, commits, pushes and tells Barry what is held for him.
+
+**From approval to code (since 2026-12-20, Barry).** An approval no longer waits for an email. The daily inbox routine
+runs `tools/brandflow/approvals.py --pull`, which reads the joined lists on all four networks and puts every joined
+program in one stage: code to onboard, onboard (no `links.json` entry), ask (no Dealectric code, never asked), follow
+up (7 days after the last touch, 30 after the second follow-up), in thread, waiting, has code, skipped
+(`pipeline_skip.json`, with the reason). The inbox works the list with no cap, onboards, and sends the code ask the same
+run: mail to a sourced address, or an Impact message (`tools/impactmsg.py`) when the brand lists none. This report
+shows the same pipeline (`pipeline.json`). From a cluster's
 creation on, the existing routines carry it: the page flow builds its map and pages, the inbox onboards codes and
 products, the store check keeps them true.
 
@@ -99,7 +107,8 @@ the relay changed (Barry 12-20: the store check uses it and must not be disturbe
 
 `supply/<net>.json` the directories as last read · `classified.json` verdict per advertiser · `candidates.json`
 candidate clusters with brands, evidence, gate and state · `applications.jsonl` every application attempt ·
-`terms/` the text of terms that were held · `runs/<day>.md` reports · `log.jsonl` runs and clusters created.
+`terms/` the text of terms that were held · `runs/<day>.md` reports · `log.jsonl` runs and clusters created ·
+`pipeline.json` the approval-to-code stage of every joined program · `pipeline_skip.json` programs left alone, why.
 
 ## By hand
 
@@ -107,12 +116,12 @@ candidate clusters with brands, evidence, gate and state · `applications.jsonl`
     python3.12 tools/brandflow/apply.py plan                # who would be applied to
     python3.12 tools/brandflow/clusters.py show             # candidates and why each fails or passes
     python3.12 tools/brandflow/classify.py show             # electronics brands by category
+    python3.12 tools/brandflow/approvals.py [--pull]        # approval-to-code pipeline: onboard, ask, follow up
 
 Model jobs run on the worker (`.dlx-worker` at the checkout root, `tools/workerjobs/README.md`).
 
 ## Not built yet
 
-- Appliers for Awin (the join modal, memory `network-apply-mechanics`) and Impact (the Marketplace apply modal).
 - Demand from our own data (Amazon sales outside the clusters, MCP queries) as a gate input; today demand is the
   research job's sourced evidence only.
 - The brand coverage dashboard (`growth/brands/`, untracked) still has its own brand lists; the flow does not feed it.

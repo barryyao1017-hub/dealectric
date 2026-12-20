@@ -108,6 +108,17 @@ def report(res: dict | None = None) -> str:
                  + (f" — {'nothing unusual found' if t.get('ordinary') else 'FLAGS: ' + '; '.join(t.get('flags') or [])[:400]}. {t.get('summary', '')}" if t else " — terms not read"))
     if not st["held_for_barry"]:
         L.append("- none")
+    try:      # the approval-to-code pipeline the inbox works daily (tools/brandflow/approvals.py)
+        import approvals
+        pipe = approvals.build()
+        L += ["", "## Approval-to-code pipeline (the inbox routine works it daily)",
+              "Stages: " + ", ".join(f"{k} {v}" for k, v in pipe["counts"].items())]
+        for stg in ("code_to_onboard", "onboard", "ask", "follow_up"):
+            rs = [r["brand"] for r in pipe["rows"] if r["stage"] == stg]
+            if rs:
+                L.append(f"- {stg} ({len(rs)}): " + ", ".join(rs[:40]) + (" ..." if len(rs) > 40 else ""))
+    except Exception as e:
+        L += ["", f"## Approval-to-code pipeline: not read ({type(e).__name__}: {e})"]
     if res.get("tag", {}).get("tagged"):
         L += ["", "## links.json entries tagged with clusters", ", ".join(res["tag"]["tagged"])]
     text = "\n".join(L) + "\n"
