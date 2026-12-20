@@ -94,7 +94,9 @@
    "ship_notes": [
     "FOSSiBOT lists preorder restock expected December 25, 2026, with orders shipping in sequence. Its kit listing gives one restock notice for the bundle (read 2026-12-21)."
    ],
-   "caveats": []
+   "caveats": [
+    "FOSSiBOT’s two-hour solar recharge estimate assumes 500 W of input under ideal conditions. Allow more time with the single 200 W panel included here."
+   ]
   },
   {
    "slug": "geyoto-n1000-s200-solar-kit",
@@ -139,7 +141,9 @@
    "ship_notes": [
     "GEYOTO estimates station dispatch 3–4 weeks after ordering. The panel ships separately (read 2026-12-21)."
    ],
-   "caveats": []
+   "caveats": [
+    "Adding a second 200 W S200 brings the combined panel rating to 400 W, only half the N1000’s 800 W solar input limit."
+   ]
   }
  ],
  "page": {
@@ -337,5 +341,20 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 7
+ "linkable_rows": 7,
+ "fix_pass": {
+  "errors": [
+   "fossibot-f1800-200w-solar-kit: missing caveats",
+   "geyoto-n1000-s200-solar-kit: missing caveats"
+  ],
+  "log": [
+   "Added the FOSSiBOT F1800 caveat explaining that the advertised two-hour solar recharge assumes 500 W under ideal conditions and the included panel is rated at 200 W. Source https://us.fossibot.com/products/fossibot-f1800-solar-generator?variant=52320776945986 (read 2026-12-21).",
+   "Added the GEYOTO N1000 caveat explaining that two 200 W S200 panels total 400 W, half the station’s 800 W solar input limit. The variant URL was inaccessible, so I verified the Classic Black one-panel selection and ratings on the maker’s main kit listing at https://www.geyoto.com/products/1024wh-solar-generator-kit-200w-panel (read 2026-12-21)."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-21",
+  "pass": true,
+  "g": 1039
+ }
 }
