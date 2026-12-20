@@ -1,0 +1,2020 @@
+{
+ "cluster": "solar-kit",
+ "summary": "Shoppers start with what they need to run and for how long, then compare complete kit prices and how much the included panels can put back each day, as reflected in Laura Lancaster’s load guide and RJ Spurrier’s tests at https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/ and https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station. Google suggests home and camping for the kit query and $300, $500, $600, $700, $1,000, $1,500 and $2,000 for the broader budget query at https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20kit%20 and https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20. BLUETTI launched the Elite 200 mini on December 10, its exact 400 W kit was unavailable at the store check, and the orderable ALLPOWERS R2500 V2 with 400 W now clears $1,000 at the maker’s price, according to https://www.prnewswire.com/news-releases/bluetti-debuts-the-elite-200-mini-portable-power-station-now-available-in-the-us-302963097.html, https://www.bluettipower.com/products/elite-200-mini-2-200w and https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit, with all external sources in this map read December 14, 2026.",
+ "axes": [
+  {
+   "id": "capacity",
+   "label": "How long the battery runs the things you need",
+   "kind": "number",
+   "unit": "Wh",
+   "rank": 1,
+   "why": "The supplied ChatGPT sample started with load and runtime in all six chats. Laura Lancaster sizes backup by daily load, while RJ Spurrier’s OutdoorGearLab results show how much rated capacity actually reaches the outlet.",
+   "sources": [
+    "https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://ownyourwatts.com/power-stations/solar-generator-for-home/"
+   ],
+   "breakpoints": [
+    {
+     "value": "300",
+     "why": "Small electronics tier. OutdoorGearLab measured 260 Wh of delivered energy from the Explorer 300.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "600 usable",
+     "why": "Lancaster’s planning example for one eight-hour CPAP night. Size from the actual device and settings.",
+     "source": "https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/"
+    },
+    {
+     "value": "1000 rated",
+     "why": "Camping and short-outage class. OutdoorGearLab measured 890 Wh from the Anker C1000 Gen 2 and 890 Wh from the BLUETTI Elite 100 V2.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "2000 rated",
+     "why": "Extended camping and refrigerator-backup class. OutdoorGearLab measured 1,710 Wh from the 2 kWh-class Explorer 2000 v2, below Lancaster’s 2,000 Wh refrigerator-day example.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "3000 rated",
+     "why": "Own Your Watts models 3,072 Wh as the first size in its comparison to cross one day on its 2.2 kWh essentials basket before solar.",
+     "source": "https://ownyourwatts.com/power-stations/solar-generator-for-home/"
+    },
+    {
+     "value": "5000 rated",
+     "why": "Own Your Watts models roughly two days for the same essentials basket at this size. It is also the size of the Jackery 5000 Plus split-phase system.",
+     "source": "https://ownyourwatts.com/power-stations/solar-generator-for-home/"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "What the station and included panels cost together",
+   "kind": "price",
+   "unit": "$",
+   "rank": 2,
+   "why": "Google’s broader generator query surfaces explicit budget caps. Four of six supplied ChatGPT chats raised final price. StormWatts compares complete kits at equal panel wattage, which makes the panel premium visible.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20",
+    "https://stormwatts.com/articles/solar-generator-kits-compared-same-panel-watts/"
+   ],
+   "breakpoints": [
+    {
+     "value": "300",
+     "why": "Autocomplete tier with several actual small kits below it, including the $289 ALLWEI 256 Wh kit.",
+     "source": "https://www.allweipower.com/products/allwei-300w-256wh-power-station"
+    },
+    {
+     "value": "500",
+     "why": "Autocomplete tier and the cap of a dedicated MachineFanatic buying guide.",
+     "source": "https://www.machinefanatic.com/guide/best-solar-generator-under-500"
+    },
+    {
+     "value": "600",
+     "why": "Autocomplete tier. The sourced $609 EcoFlow 1 kWh kit with a 100 W flexible panel sits just above it.",
+     "source": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station"
+    },
+    {
+     "value": "700",
+     "why": "Autocomplete tier that admits the $698 P1800 with 400 W of included solar.",
+     "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-400w-solar-panel"
+    },
+    {
+     "value": "1000",
+     "why": "Autocomplete and a shopper’s outage budget. The R2500 V2 with 400 W clears it at $968.",
+     "source": "https://www.reddit.com/r/prepping/comments/1xh1rra/looking_for_a_solar_powered_generator_under_1k/"
+    },
+    {
+     "value": "1500",
+     "why": "Autocomplete tier that admits the $1,499 Elite 200 V2 with two 200 W panels, with a panel preorder.",
+     "source": "https://www.bluettipower.com/products/elite-200-v2-2-sp200l"
+    },
+    {
+     "value": "2000",
+     "why": "Autocomplete tier that admits the $1,628 F3600 Pro with 400 W for longer outages.",
+     "source": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator"
+    }
+   ]
+  },
+  {
+   "id": "panel_w",
+   "label": "Solar watts in the box relative to battery size",
+   "kind": "number",
+   "unit": "W",
+   "rank": 3,
+   "why": "OutdoorGearLab compares array size against battery size. In three of six supplied ChatGPT chats, whether solar was the main recharge source changed the choices.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://stormwatts.com/articles/solar-generator-kits-compared-same-panel-watts/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "OutdoorGearLab treats 100 W as a practical starting point for roughly 300 Wh and too little for regular replenishment at 1,000 Wh or above.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "200",
+     "why": "OutdoorGearLab’s table models about 6.3 hours for 1 kWh and 12.5 for 2 kWh on one 200 W panel.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "400",
+     "why": "OutdoorGearLab’s table brings its 2 kWh refill estimate from 12.5 hours to 6.3 with a second 200 W panel.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "600",
+     "why": "A 600 W array has 50% more nameplate power than 400 W. The 1,024 Wh P1800 kit and 2,048 Wh Growatt kit give that increase two distinct uses, fast refill and more overnight storage.",
+     "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station"
+    }
+   ]
+  },
+  {
+   "id": "output",
+   "label": "What the AC outlets can start and keep running",
+   "kind": "number",
+   "unit": "W",
+   "rank": 4,
+   "why": "Lancaster sizes motor starting power separately from sustained draw. Three of six supplied ChatGPT chats asked about output or startup limits.",
+   "sources": [
+    "https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/",
+    "https://www.jackery.com/products/jackery-solar-generator-1000-v2",
+    "https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide"
+   ],
+   "breakpoints": [
+    {
+     "value": "1500 continuous",
+     "why": "The lower appliance-load tier used in the supplied chats. Jackery’s Explorer 1000 v2 and BLUETTI’s new Elite 200 mini are examples.",
+     "source": "https://www.bluettipower.com/pages/bluetti-coming-soon"
+    },
+    {
+     "value": "2000 startup",
+     "why": "Lancaster’s refrigerator startup example. The actual compressor and the inverter’s surge duration decide fit.",
+     "source": "https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/"
+    },
+    {
+     "value": "2400 continuous",
+     "why": "The supplied chats’ upgrade tier, illustrated by the 2,048 Wh Growatt INFINITY 2000 PRO.",
+     "source": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station"
+    },
+    {
+     "value": "3600 at one 120 V outlet",
+     "why": "A 120 V, 30 A TT-30 can supply 3,600 W when the inverter and outlet are both rated for it.",
+     "source": "https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide"
+    }
+   ]
+  },
+  {
+   "id": "solar_in",
+   "label": "How much extra solar the station can accept",
+   "kind": "number",
+   "unit": "W",
+   "rank": 5,
+   "why": "StormWatts compares the solar-input ceiling alongside included panels. The ceiling becomes important to buyers who plan to add panels or rely on daily solar.",
+   "sources": [
+    "https://stormwatts.com/articles/solar-generator-kits-compared-same-panel-watts/",
+    "https://www.jackery.com/products/jackery-solar-generator-2000-v2",
+    "https://www.bluettipower.com/products/elite-200-v2-2-sp200l"
+   ],
+   "breakpoints": [
+    {
+     "value": "400",
+     "why": "The Explorer 2000 v2’s ceiling. More nameplate watts cannot raise the station’s input above this cap.",
+     "source": "https://www.jackery.com/products/jackery-solar-generator-2000-v2"
+    },
+    {
+     "value": "1000",
+     "why": "The Elite 200 V2 and R2500 V2 can accept this much with a compatible array. Their smaller bundled arrays leave room to grow.",
+     "source": "https://www.bluettipower.com/products/elite-200-v2-2-sp200l"
+    },
+    {
+     "value": "2000",
+     "why": "The DELTA 3800 Gen4 reaches this across two 1,000 W inputs. Each input’s limits still apply.",
+     "source": "https://pv-magazine-usa.com/2026/12/02/ecoflow-delta-3800-gen4-review-a-compact-powerful-no-nonsense-portable-power-station/"
+    }
+   ]
+  },
+  {
+   "id": "expandable",
+   "label": "Can you buy a compatible extra battery later",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "Two of six supplied ChatGPT chats offered expansion as a choice. Willrun’s December 11 comparison distinguishes the expandable models from fixed-capacity models.",
+   "sources": [
+    "https://willitrunpower.com/guides/ecoflow-vs-anker-vs-bluetti/",
+    "https://us.fossibot.com/products/fossibot-fb3840",
+    "https://us.growattstore.com/products/infinity-2000-extra-battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "compatible battery orderable separately",
+     "why": "The F3600 Pro’s extra battery has an orderable standalone listing. Growatt’s compatible INFINITY 2000 Extra Battery is sold out at the maker.",
+     "source": "https://us.fossibot.com/products/fossibot-fb3840"
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "label": "What you have to carry, with the panels counted",
+   "kind": "number",
+   "unit": "lb",
+   "rank": 7,
+   "why": "Spurrier measured weight and treated carrying effort as a reason to move between size classes. The supplied chats likewise favored roughly 25 lb stations for camping.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+   ],
+   "breakpoints": [
+    {
+     "value": "about 25 station only",
+     "why": "The tested Anker C1000 Gen 2 weighed 25.2 lb and the Elite 100 V2 weighed 25.0 lb.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    },
+    {
+     "value": "about 40 station only",
+     "why": "The Explorer 2000 v2 weighed 38.9 lb in the same tests. This is a carrying comparison, with the panel weight still to add.",
+     "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+    }
+   ]
+  },
+  {
+   "id": "volt240",
+   "label": "A 240 V outlet powered by one inverter",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "EV Guru distinguishes native 240 V from two-unit systems for buyers with a 240 V appliance or inlet.",
+   "sources": [
+    "https://ev.guru/en-us/magazine/portable-power-station-home-backup-ev-guide/",
+    "https://naturesgenerator.com/products/lithium-6000-solar-generator",
+    "https://www.jackery.com/products/jackery-solar-generator-homepower-3600-plus"
+   ],
+   "breakpoints": [
+    {
+     "value": "240 V from one inverter",
+     "why": "One L6000 provides 120/240 V. The HomePower 3600 Plus requires two units for 240 V.",
+     "source": "https://naturesgenerator.com/products/lithium-6000-solar-generator"
+    }
+   ]
+  },
+  {
+   "id": "rv30",
+   "label": "An RV shore-power outlet that supplies all 30 amps",
+   "kind": "feature",
+   "unit": "",
+   "rank": 9,
+   "why": "Outbound Power’s RV guide asks buyers to check power at the outlet itself. A 30 A label can also describe a 12 V DC connector.",
+   "sources": [
+    "https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide",
+    "https://www.bluettipower.com/pages/bluetti-coming-soon",
+    "https://pv-magazine-usa.com/2026/12/02/ecoflow-delta-3800-gen4-review-a-compact-powerful-no-nonsense-portable-power-station/"
+   ],
+   "breakpoints": [
+    {
+     "value": "120 V AC × 30 A = 3600 W",
+     "why": "The EcoFlow DELTA 3800 Gen4 publishes a 30 A maximum for its high-current AC port and 3,600 W of continuous AC output.",
+     "source": "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "label": "Can the battery take solar charge below freezing",
+   "kind": "feature",
+   "unit": "",
+   "rank": 10,
+   "why": "TechRadar’s Pioneer Na review treats cold charging as a reason to buy. Battery charge, battery discharge, and self-heater startup have distinct temperature ratings.",
+   "sources": [
+    "https://www.techradar.com/pro/bluetti-pioneer-na-review",
+    "https://manuals.plus/growatt/infinity-2000-pro-portable-power-station-manual.pdf#page=15",
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator"
+   ],
+   "breakpoints": [
+    {
+     "value": "32°F",
+     "why": "The DELTA 3800 Gen4 allows charging from 32°F and discharging from 14°F.",
+     "source": "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator"
+    },
+    {
+     "value": "5°F",
+     "why": "BLUETTI’s Pioneer Na specifies charging down to 5°F. Its discharge rating is lower.",
+     "source": "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na?variant=47699993657563"
+    },
+    {
+     "value": "-22°F cold startup",
+     "why": "Growatt’s manual describes solar- or AC-powered battery heating at this temperature. Allow time and energy for warm-up.",
+     "source": "https://manuals.plus/growatt/infinity-2000-pro-portable-power-station-manual.pdf#page=15"
+    }
+   ]
+  },
+  {
+   "id": "ships",
+   "label": "When the complete kit can ship",
+   "kind": "fit",
+   "unit": "",
+   "rank": 11,
+   "why": "Stock decides the purchase for a near-term trip or outage. Exact kit options can have different availability from the base power station.",
+   "sources": [
+    "https://willitrunpower.com/guides/ecoflow-vs-anker-vs-bluetti/",
+    "https://www.jackery.com/products/jackery-solar-generator-2000-v2",
+    "https://us.fossibot.com/products/fossibot-f1800-solar-generator"
+   ],
+   "breakpoints": [
+    {
+     "value": "orderable now, preorder, or sold out",
+     "why": "FOSSiBOT lists a December 25 restock for the F1800 kit. Jackery’s 2000 v2 with two Dune White 200 W panels is a preorder due to ship by January 18.",
+     "source": "https://www.jackery.com/products/jackery-solar-generator-2000-v2"
+    }
+   ]
+  }
+ ],
+ "rules": "A portable solar generator kit includes a power station, the specified solar array, and any required connection hardware identified by the maker. Record the exact United States variant, whole-kit price, and delivery status for every component. Use current public store prices for budget cutoffs and show independently verified checkout discounts separately. A station-only price, a different panel SKU, and a bundle requiring membership each need their own check. Start with the appliance’s measured or documented daily energy and startup draw. Report rated battery capacity and independently measured AC energy with the test load. Compare cycle claims at the same retained-capacity endpoint. Distinguish continuous inverter output, per-outlet limits, brief motor surge, and resistive load-boost modes. For solar refill, use included panel watts, per-port operating voltage, cold-weather open-circuit voltage, and current limits. Label sun-hour calculations as estimates with location, season, and losses stated. For RV and home backup, verify the actual outlet, voltage, and current in the manual. For expansion and cold charging, verify pack availability and whether the battery first needs external power to heat.",
+ "field": [
+  {
+   "product": "EcoFlow TRAIL 300 DC + 45 W",
+   "brand": "EcoFlow",
+   "ours": "ecoflow-trail-300-dc-plus-45-w-solar-panel",
+   "link": "program",
+   "url": "https://us.ecoflow.com/products/trail-series?variant=54590654808137",
+   "price": "$219.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "288 Wh",
+    "panel_w": "45 W",
+    "output": "300 W DC total, USB-C up to 140 W per supported port",
+    "weight": "5.69 lb station",
+    "ships": "exact variant orderable in store data"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLWEI PPS300-4 + 100 W",
+   "brand": "ALLWEI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.allweipower.com/products/allwei-300w-256wh-power-station",
+   "price": "$289.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "256 Wh",
+    "output": "300 W AC",
+    "panel_w": "100 W",
+    "ships": "orderable, variant 51667899777318"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS VOLIX P300 + SE100",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-volix-p300-100w-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/volix-p300-100w-solar-panel",
+   "price": "$226.10",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "256 Wh",
+    "output": "300 W AC, 100 W USB-C",
+    "panel_w": "100 W",
+    "solar_in": "110 W",
+    "ships": "preorder, estimated dispatch from January 15, 2027"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI Elite 30 V2 + 60 W",
+   "brand": "BLUETTI",
+   "ours": "bluetti-elite-30-v2-60w-solar-kit",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/elite-30-v2-60w-solar",
+   "price": "$399.99",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "288 Wh",
+    "output": "600 W AC",
+    "panel_w": "60 W"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS P1800 + SE200",
+   "brand": "ALLPOWERS",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "price": "$618.55",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1024 Wh",
+    "output": "1800 W AC",
+    "panel_w": "200 W",
+    "solar_in": "650 W",
+    "ships": "variant 48279217963161 orderable in store data"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EcoFlow DELTA 3 Classic + 2 × 100 W rigid",
+   "brand": "EcoFlow",
+   "ours": "ecoflow-delta-3-classic-2x100w-rigid-solar-kit",
+   "link": "program",
+   "url": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station",
+   "price": "$659.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1024 Wh",
+    "output": "1800 W AC",
+    "panel_w": "200 W rigid",
+    "solar_in": "500 W",
+    "ships": "orderable, variant 54691871293513"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "FOSSiBOT F1800 + 200 W",
+   "brand": "FOSSiBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.fossibot.com/products/fossibot-f1800-solar-generator?variant=52320776945986",
+   "price": "$659.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1024 Wh",
+    "output": "1800 W AC",
+    "panel_w": "200 W",
+    "solar_in": "500 W",
+    "weight": "24.8 lb station",
+    "ships": "preorder, restock expected December 25, 2026"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI Elite 100 V2 + 200 W",
+   "brand": "BLUETTI",
+   "ours": "bluetti-elite-100-v2-200w-solar-kit",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/elite-100-v2-200w-solar",
+   "price": "$699.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1024 Wh",
+    "output": "1800 W AC",
+    "panel_w": "200 W",
+    "solar_in": "1000 W",
+    "weight": "25 lb station"
+   },
+   "tested_by": [
+    "RJ Spurrier, OutdoorGearLab measured 890 Wh delivered and weighed the station at 25.0 lb, https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+   ]
+  },
+  {
+   "product": "ALLPOWERS P1800 + SP037",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-p1800-sp037-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-400w-solar-panel",
+   "price": "$698.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1024 Wh",
+    "output": "1800 W AC",
+    "panel_w": "400 W",
+    "solar_in": "650 W",
+    "ships": "orderable in store data, panel dispatch should be checked"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS P1800 + SP039",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-p1800-600w-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-600w-solar-panel",
+   "price": "$798.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1024 Wh",
+    "output": "1800 W AC",
+    "panel_w": "600 W",
+    "solar_in": "650 W ceiling, 13 A maximum",
+    "ships": "orderable in store data, exact kit dispatch should be checked"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SE160",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-r2500-v2-se160-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh?variant=49035472273561",
+   "price": "$799.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1920 Wh",
+    "output": "2500 W AC",
+    "panel_w": "160 W",
+    "solar_in": "1000 W",
+    "ships": "exact kit orderable in store data"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SE200",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-r2500-v2-se200-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/allpowers-r2500-v2-200w-solar-panel-2500w-solar-generator-kit",
+   "price": "$838.55",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1920 Wh",
+    "output": "2500 W AC",
+    "panel_w": "200 W",
+    "solar_in": "1000 W",
+    "ships": "orderable, variant 48908282298521"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP037",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-r2500-v2-sp037-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+   "price": "$968.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1920 Wh",
+    "output": "2500 W AC",
+    "panel_w": "400 W",
+    "solar_in": "1000 W",
+    "ships": "orderable, variant 67800818614425, standalone SP037 gives December 29 dispatch"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039",
+   "brand": "ALLPOWERS",
+   "ours": "allpowers-r2500-v2-sp039-solar-kit",
+   "link": "program",
+   "url": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "price": "$1,228.05",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "1920 Wh",
+    "output": "2500 W AC",
+    "panel_w": "600 W",
+    "solar_in": "1000 W",
+    "ships": "orderable in store data, exact kit dispatch should be checked"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ALLWEI PPS2400 + 400 W",
+   "brand": "ALLWEI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+   "price": "$1,279.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "2048 Wh",
+    "output": "2400 W AC",
+    "panel_w": "400 W",
+    "ships": "orderable, variant 50228973306150"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO + 3 × 200 W",
+   "brand": "Growatt",
+   "ours": "growatt-infinity-2000-pro-3x200w-solar-kit",
+   "link": "program",
+   "url": "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "price": "$1,349.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "2048 Wh",
+    "output": "2400 W AC",
+    "panel_w": "600 W",
+    "solar_in": "1200 W maker ceiling",
+    "rv30": "TT-30, within 2400 W station rating",
+    "ships": "orderable, variant 46405190582459"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + 2 × 200 W",
+   "brand": "BLUETTI",
+   "ours": "bluetti-elite-200-v2-2x200w-solar-kit",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/elite-200-v2-2-sp200l",
+   "price": "$1,499.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "2073.6 Wh rated, 1910 Wh measured",
+    "output": "2600 W AC",
+    "panel_w": "400 W",
+    "solar_in": "1000 W",
+    "ships": "orderable in store data, panel dispatch should be checked"
+   },
+   "tested_by": [
+    "StorageReview measured 1,910 Wh delivered and 2,440 Wh to recharge the station, https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review"
+   ]
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+   "brand": "FOSSiBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+   "price": "$1,628.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "3840 Wh",
+    "output": "3600 W AC",
+    "panel_w": "400 W in selected SP400 Pro variant",
+    "solar_in": "2000 W",
+    "rv30": "dedicated 120 V 30 A TT-30",
+    "expandable": "up to 11520 Wh, standalone FB3840 orderable",
+    "ships": "orderable, variant 68307640254786"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Nature’s Generator L3600 + 200 W folding",
+   "brand": "Nature’s Generator",
+   "ours": "natures-generator-l3600-200w",
+   "link": "program",
+   "url": "https://naturesgenerator.com/products/lithium-3600-solar-generator",
+   "price": "$1,949.99",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "3072 Wh",
+    "output": "3600 W AC at 120 V",
+    "panel_w": "200 W",
+    "solar_in": "2400 W",
+    "rv30": "TT-30R",
+    "expandable": "standalone L3600 Power Pod orderable",
+    "ships": "orderable, variant 40832329089059"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EcoFlow DELTA 3800 Gen4 + 400 W",
+   "brand": "EcoFlow",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+   "price": "$2,499.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "3763 Wh",
+    "output": "3600 W AC at 120 V",
+    "panel_w": "400 W",
+    "solar_in": "2000 W across two inputs",
+    "rv30": "120 V 30 A from one outlet",
+    "weight": "67.46 lb station",
+    "expandable": "up to 12 kWh, compatible standalone packs checked were unavailable",
+    "ships": "orderable, variant 67651083567177"
+   },
+   "tested_by": [
+    "Ben Zientara tested the station for pv magazine USA and documented its two 1,000 W solar inputs and full-rated TT-30R, https://pv-magazine-usa.com/2026/12/02/ecoflow-delta-3800-gen4-review-a-compact-powerful-no-nonsense-portable-power-station/"
+   ]
+  },
+  {
+   "product": "Nature’s Generator L6000 + 2 × 200 W folding",
+   "brand": "Nature’s Generator",
+   "ours": "natures-generator-l6000-2x200w",
+   "link": "program",
+   "url": "https://naturesgenerator.com/products/lithium-6000-solar-generator",
+   "price": "$3,199.99",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "3840 Wh",
+    "output": "6000 W continuous",
+    "panel_w": "400 W",
+    "solar_in": "2400 W across two inputs",
+    "volt240": "native 120/240 V, L14-30R",
+    "ships": "orderable, variant 40861969383459"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Jackery Explorer 5000 Plus + 2 × SolarSaga 500 X",
+   "brand": "Jackery",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.jackery.com/products/jackery-solar-generator-5000-plus",
+   "price": "$5,159.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "5040 Wh",
+    "output": "7200 W continuous",
+    "panel_w": "1000 W",
+    "volt240": "native 120/240 V",
+    "ships": "preorder, ships by January 18, 2027, variant 41349431033943"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "EcoFlow DELTA Pro Ultra + 2 × 500 W",
+   "brand": "EcoFlow",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257",
+   "price": "$5,599.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "6144 Wh",
+    "output": "7200 W continuous",
+    "panel_w": "1000 W",
+    "solar_in": "5600 W across two ports",
+    "volt240": "native 120/240 V, one 30 A split-phase outlet",
+    "expandable": "up to 30 kWh with one inverter",
+    "cold": "maker charge range begins at -4°F",
+    "ships": "exact variant orderable in store data"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI Pioneer Na + 100 W",
+   "brand": "BLUETTI",
+   "ours": "bluetti-pioneer-na-100w-solar-kit",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/bluetti-pioneer-nasodium-portable-power-station-1-500w-900wh",
+   "price": "$949.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "900 Wh sodium-ion",
+    "output": "1500 W AC",
+    "panel_w": "100 W",
+    "solar_in": "500 W",
+    "cold": "charges down to 5°F, discharges down to -13°F",
+    "ships": "orderable, variant 47699993657563"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI 5kWh RV Kit + 4 × 100 W",
+   "brand": "BLUETTI",
+   "ours": "bluetti-5kwh-rv-kit-4x100w",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/rv5-b4810-epanel-epad-2-200w?variant=47637303886043",
+   "price": "$4,699.00",
+   "price_read": "2026-12-14",
+   "figures": {
+    "capacity": "5120 Wh B4810 pack",
+    "panel_w": "400 W",
+    "cold": "B4810 manual specifies charging down to -4°F",
+    "ships": "orderable as an RV installation kit"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "2000wh-400w",
+   "ptype": "numbered",
+   "question": "What’s the best 2,000 Wh solar generator kit with 400 W of panels to keep a refrigerator running?",
+   "axes": {
+    "capacity": "1900–2100 rated Wh",
+    "panel_w": "400 W",
+    "output": "check compressor startup"
+   },
+   "why": "OutdoorGearLab’s model puts 2 kWh at about 6.3 hours of good sun with 400 W, compared with 12.5 on 200 W. Check the fridge’s measured daily draw against the kit’s expected solar yield and usable battery.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+    "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+    "https://www.bluettipower.com/products/elite-200-v2-2-sp200l",
+    "https://www.bluettipower.com/products/elite-200-mini-2-200w"
+   ],
+   "asked": "A shopper compares the Elite 200 V2 with two 200 W panels against smaller outage kits at https://www.reddit.com/r/Generator/comments/1wz8289/need_help_deciding_on_solar_generator/. The supplied ChatGPT choices also pair roughly 2 kWh and 400 W or more for refrigerator backup.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS R2500 V2 + SP037",
+     "why": "$968, 1920 Wh, 2500 W AC and 400 W of panel. Lowest price of the orderable exact 400 W kits in the shortlist."
+    },
+    {
+     "product": "ALLWEI PPS2400 + 400 W",
+     "why": "$1,279, 2048 Wh, 2400 W AC and one 400 W panel. A full 2,000 Wh rating with an orderable kit."
+    },
+    {
+     "product": "BLUETTI Elite 200 V2 + 2 × 200 W",
+     "why": "$1,499, 2073.6 Wh and 2600 W AC. StorageReview measured 1910 Wh delivered, the strongest comparable discharge evidence among these three. Check panel dispatch."
+    }
+   ],
+   "ours": [
+    "allpowers-r2500-v2-sp037-solar-kit",
+    "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+    "bluetti-elite-200-v2-2x200w-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Lead with refrigerator draw and winter solar. The existing general 2 kWh page compares bundle value and is an overlap check. Store data marks the new $1,399 Elite 200 mini 400 W variant unavailable, and its inverter is rated at 1,500 W. EcoFlow’s two 400 W DELTA 3 Max listings disagreed on availability.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:open",
+   "run": "2026-11-29-pf-01",
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "allpowers-r2500-v2-sp037-solar-kit, https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w, bluetti-elite-200-v2-2x200w-solar-kit",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 5.21,
+    "score": 7.815
+   }
+  },
+  {
+   "id": "240v",
+   "ptype": "finder",
+   "question": "Which solar generator kit has a 240 V outlet from one unit?",
+   "axes": {
+    "volt240": "native 240 V from one inverter"
+   },
+   "why": "A 240 V load needs the correct outlet and enough continuous power on the correct circuit. The L6000 and DELTA Pro Ultra publish single-inverter 120/240 V output.",
+   "sources": [
+    "https://ev.guru/en-us/magazine/portable-power-station-home-backup-ev-guide/",
+    "https://naturesgenerator.com/products/lithium-6000-solar-generator",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257",
+    "https://www.jackery.com/products/jackery-solar-generator-5000-plus",
+    "https://www.jackery.com/products/jackery-solar-generator-homepower-3600-plus"
+   ],
+   "asked": "EV Guru compares single-unit and paired 240 V systems for 240 V loads at https://ev.guru/en-us/magazine/portable-power-station-home-backup-ev-guide/.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Nature’s Generator L6000 + 2 × 200 W folding",
+     "why": "$3,199.99, native split-phase 120/240 V, 6000 W continuous and 400 W of panels. Lowest-priced orderable finalist."
+    },
+    {
+     "product": "EcoFlow DELTA Pro Ultra + 2 × 500 W",
+     "why": "$5,599, orderable 7200 W system with 6144 Wh and 1000 W of panels."
+    },
+    {
+     "product": "Jackery Explorer 5000 Plus + 2 × SolarSaga 500 X",
+     "why": "$5,159, 7200 W and 5040 Wh with 1000 W of panels. The maker gives a January 18 ship-by date."
+    }
+   ],
+   "ours": [
+    "natures-generator-l6000-2x200w",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The existing Jackery Amazon record has two 200 W panels, a different bundle. The FOSSiBOT F7200 and checked EcoFlow DELTA Pro 3 solar variants were unavailable. Verify plug, per-leg limit and transfer equipment for the intended load.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:open",
+   "run": "2026-11-29-pf-01",
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "natures-generator-l6000-2x200w, https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 5.72,
+    "score": 8.58
+   }
+  },
+  {
+   "id": "rv-30amp",
+   "ptype": "finder",
+   "question": "Which solar generator kit has a 30 amp RV outlet that really delivers 3,600 watts?",
+   "axes": {
+    "rv30": "120 V TT-30, full 30 A",
+    "output": "3600 W through the RV outlet"
+   },
+   "why": "The RV plug’s shape alone gives no power guarantee. Outbound Power distinguishes the 120 V 30 A connector rating from the inverter’s output limit.",
+   "sources": [
+    "https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide",
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "https://naturesgenerator.com/products/lithium-3600-solar-generator",
+    "https://pv-magazine-usa.com/2026/12/02/ecoflow-delta-3800-gen4-review-a-compact-powerful-no-nonsense-portable-power-station/"
+   ],
+   "asked": "Outbound Power’s 30 A RV buying guide addresses the question directly at https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide/.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+     "why": "$1,628, dedicated 120 V 30 A TT-30, 3600 W AC, 3840 Wh and 400 W of panel."
+    },
+    {
+     "product": "EcoFlow DELTA 3800 Gen4 + 400 W",
+     "why": "$2,499, maker specifies 30 A on one 120 V outlet and 3600 W total. It includes 400 W and accepts 2000 W of solar."
+    },
+    {
+     "product": "Nature’s Generator L3600 + 200 W folding",
+     "why": "$1,949.99, 3600 W at 120 V and TT-30R. Lower entry price than the EcoFlow with half its included panel power."
+    }
+   ],
+   "ours": [
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "natures-generator-l3600-200w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The $2,099 DELTA 3000 Gen4 with 400 W also qualifies on published output and is worth including when carrying weight matters. The $2,549 Jackery HomePower 3600 Plus with two 200 W panels is a January preorder at the maker. Link the FOSSiBOT 400 W selector variant, since its product page also shows an older 420 W callout.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:open",
+   "run": "2026-11-29-pf-01",
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator, https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator, natures-generator-l3600-200w",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 5.72,
+    "score": 8.58
+   }
+  },
+  {
+   "id": "cpap-night",
+   "ptype": "numbered",
+   "question": "What solar generator kit can cover a CPAP night that uses about 600 Wh?",
+   "axes": {
+    "capacity": "600 usable Wh per night",
+    "panel_w": "200 W starting point for daily refill"
+   },
+   "why": "Lancaster uses 600 Wh for an eight-hour night. ResMed documents a specific 12/24 V DC converter for AirSense 11, and the actual device and settings determine the load.",
+   "sources": [
+    "https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/",
+    "https://document.resmed.com/documents/products/accessory/air11-dc-dc-90w-converter/user-guide/398192_air11-dcdc-converter-90W_user-guide_glo_mul.pdf#page=3",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://www.bluettipower.com/products/elite-100-v2-200w-solar",
+    "https://us.ecoflow.com/products/delta-3-classic-portable-power-station",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel"
+   ],
+   "asked": "Lancaster has a dedicated CPAP backup section at https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BLUETTI Elite 100 V2 + 200 W",
+     "why": "$699 with 890 Wh delivered in OutdoorGearLab’s station test and a 200 W panel. The measured result provides a basis for margin above the example load."
+    },
+    {
+     "product": "ALLPOWERS P1800 + SE200",
+     "why": "$618.55 for 1024 Wh rated and a 200 W foldable panel. Confirm runtime using the device’s actual draw before relying on it."
+    },
+    {
+     "product": "EcoFlow DELTA 3 Classic + 2 × 100 W rigid",
+     "why": "$659 for 1024 Wh rated and 200 W of rigid panels. Suitable form factor for a stationary array."
+    }
+   ],
+   "ours": [
+    "bluetti-elite-100-v2-200w-solar-kit",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "ecoflow-delta-3-classic-2x100w-rigid-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-solar-generator-kit-for-cpap-600wh-night",
+   "notes": "Refresh the existing page. Quote usable Wh at the applicable load when measured. Check the CPAP model, humidifier, heated tube and converter before estimating runtime or promising a second night.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-solar-generator-kit-for-cpap-600wh-night",
+   "run": "2026-12-01-pf-01",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "600w-panels",
+   "ptype": "numbered",
+   "question": "What’s the best solar generator kit with 600 W of panels for repeated off-grid use?",
+   "axes": {
+    "panel_w": "600 W included",
+    "capacity": "daytime refill versus overnight storage"
+   },
+   "why": "The two larger kits combine a 600 W array with about 2 kWh of storage. The cheaper 1 kWh kit trades overnight reserve for a shorter refill.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-600w-solar-panel",
+    "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp039-600w-solar-panel"
+   ],
+   "asked": "The supplied ChatGPT chats raised solar as the main source, and The Power Porch compares a complete 600 W kit for outages at https://thepowerporch.com/guides/complete-solar-kits. The exact 600 W filter is an editorial hypothesis.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Growatt INFINITY 2000 PRO + 3 × 200 W",
+     "why": "$1,349, 2048 Wh and 600 W in three panels. Largest battery among the orderable 600 W finalists."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SP039",
+     "why": "$1,228.05, 1920 Wh, one 600 W folding panel and 1000 W solar-input ceiling."
+    },
+    {
+     "product": "ALLPOWERS P1800 + SP039",
+     "why": "$798, 1024 Wh and one 600 W panel. The value choice for loads that mostly run during daylight."
+    }
+   ],
+   "ours": [
+    "growatt-infinity-2000-pro-3x200w-solar-kit",
+    "allpowers-r2500-v2-sp039-solar-kit",
+    "allpowers-p1800-600w-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The R3500 + SP039 and R4000 + SP039 were unavailable in maker data. For the P1800, check the panel’s operating voltage and the port’s 13 A limit before modeling power. Compare a day’s harvest against overnight capacity. Verify the possible existing exact-title page internally before opening a new one.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:open",
+   "run": "2026-11-29-pf-01",
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  },
+  {
+   "id": "cold-charging",
+   "ptype": "finder",
+   "question": "Which solar generator kit can recharge from its panels below 32°F?",
+   "axes": {
+    "cold": "solar charging below freezing or solar-powered battery warm-up"
+   },
+   "why": "Charge and discharge temperature limits differ. TechRadar’s Pioneer Na review and the Growatt manual describe two ways to restore energy in cold conditions.",
+   "sources": [
+    "https://www.techradar.com/pro/bluetti-pioneer-na-review",
+    "https://www.bluettipower.com/products/bluetti-pioneer-nasodium-portable-power-station-1-500w-900wh",
+    "https://manuals.plus/growatt/infinity-2000-pro-portable-power-station-manual.pdf#page=15",
+    "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257"
+   ],
+   "asked": "TechRadar reviewed the Pioneer Na specifically for cold-weather charging and use at https://www.techradar.com/pro/bluetti-pioneer-na-review.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BLUETTI Pioneer Na + 100 W",
+     "why": "$949, 900 Wh sodium-ion and manufacturer-rated charging to 5°F. Lowest entry cost among these orderable finalists."
+    },
+    {
+     "product": "Growatt INFINITY 2000 PRO + 3 × 200 W",
+     "why": "$1,349, 2048 Wh and 600 W in the box. The manual describes solar-powered warm-up from as low as -22°F under its cold-start conditions."
+    },
+    {
+     "product": "EcoFlow DELTA Pro Ultra + 2 × 500 W",
+     "why": "$5,599 with 6144 Wh and 1000 W of panels. Its published charge range starts at -4°F, making it the larger home-backup choice."
+    }
+   ],
+   "ours": [
+    "bluetti-pioneer-na-100w-solar-kit",
+    "growatt-infinity-2000-pro-3x200w-solar-kit",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257"
+   ],
+   "ours_rank": 1,
+   "covered_by": "solar-generator-charging-in-freezing-weather",
+   "notes": "The PECRON E1000LFP has documented AC/DC-powered battery heating and its exact 200 W kit was unavailable. The BLUETTI RV5 with B4810 is an installed RV option. Distinguish direct charge temperature from heater startup and check cold panel voltage.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:open",
+   "run": "2026-12-01-pf-01",
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /solar-generator-charging-in-freezing-weather"
+   }
+  },
+  {
+   "id": "under-1500",
+   "ptype": "numbered",
+   "question": "What’s the best solar generator kit under $1,500 for a power outage?",
+   "axes": {
+    "price": "under $1500",
+    "capacity": "about 2 kWh",
+    "panel_w": "prefer 400 W or more"
+   },
+   "why": "At this searched cap, buyers can compare several roughly 2 kWh kits with enough included panel power to make a meaningful difference on a second day.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20",
+    "https://ownyourwatts.com/power-stations/solar-generator-for-home/",
+    "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+    "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit"
+   ],
+   "asked": "Google suggests the $1,500 cap at https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20. The supplied ChatGPT outage picks also clustered below it.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Growatt INFINITY 2000 PRO + 3 × 200 W",
+     "why": "$1,349, 2048 Wh and 600 W of panels. Orderable exact variant."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SP039",
+     "why": "$1,228.05, 1920 Wh and 600 W with a one-panel setup."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SP037",
+     "why": "$968, 1920 Wh and 400 W. Best upfront value of these three."
+    }
+   ],
+   "ours": [
+    "growatt-infinity-2000-pro-3x200w-solar-kit",
+    "allpowers-r2500-v2-sp039-solar-kit",
+    "allpowers-r2500-v2-sp037-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-solar-generator-kit-under-1500",
+   "notes": "The $1,499 Elite 200 V2 is an alternate when measured usable AC energy and inverter headroom matter more than the extra 200 W of panels. Keep the page tied to outage loads because the supplied traffic gives the price alone little support.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-01",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-solar-generator-kit-under-1500"
+   }
+  },
+  {
+   "id": "expandable",
+   "ptype": "finder",
+   "question": "Which solar generator kit lets me add an extra battery I can buy today?",
+   "axes": {
+    "expandable": "compatible standalone pack orderable"
+   },
+   "why": "Expansion becomes useful when the maker sells the compatible pack separately. The buyer should be able to price the next increment and verify it can be ordered.",
+   "sources": [
+    "https://willitrunpower.com/guides/ecoflow-vs-anker-vs-bluetti/",
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.fossibot.com/products/fossibot-fb3840",
+    "https://naturesgenerator.com/products/lithium-3600-solar-generator",
+    "https://naturesgenerator.com/products/lithium-3600-pod",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257",
+    "https://us.ecoflow.com/products/delta-pro-ultra-x-smart-extra-battery"
+   ],
+   "asked": "Two of six supplied ChatGPT chats offered expansion. Willrun has a dedicated expandable-backup comparison at https://willitrunpower.com/guides/ecoflow-vs-anker-vs-bluetti/.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+     "why": "$1,628 for 3840 Wh and 400 W of solar. A separate 3840 Wh FB3840 is $1,099 and orderable."
+    },
+    {
+     "product": "Nature’s Generator L3600 + 200 W folding",
+     "why": "$1,949.99 for 3072 Wh. A separate 3840 Wh Power Pod is $1,299.99 and orderable."
+    },
+    {
+     "product": "EcoFlow DELTA Pro Ultra + 2 × 500 W",
+     "why": "$5,599 for 6144 Wh and 1000 W of panels. EcoFlow lists a separate Ultra Series extra battery at $2,399."
+    }
+   ],
+   "ours": [
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "natures-generator-l3600-200w",
+    "https://us.ecoflow.com/products/delta-pro-ultra?variant=68018820317257"
+   ],
+   "ours_rank": 1,
+   "covered_by": "solar-generator-kit-add-extra-battery-later",
+   "notes": "The Growatt pack and the two compatible EcoFlow packs checked for DELTA 3800 Gen4 were unavailable. At publication, verify that the exact Ultra Series battery offered covers the original Ultra inverter.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "solar-generator-kit-add-extra-battery-later",
+   "run": "2026-11-29-pf-02",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "300wh-under-300",
+   "ptype": "numbered",
+   "question": "What’s the best small solar generator kit under $300 for phones and laptops?",
+   "axes": {
+    "price": "under $300",
+    "capacity": "roughly 250–300 Wh"
+   },
+   "why": "OutdoorGearLab’s compact station tests put this in the small-electronics class. A laptop that supports USB-C charging can use a DC-only kit.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://us.ecoflow.com/products/trail-series?variant=54590654808137",
+    "https://www.allweipower.com/products/allwei-300w-256wh-power-station",
+    "https://iallpowers.com/products/volix-p300-100w-solar-panel",
+    "https://www.jackery.com/products/jackery-explorer-300-solarsaga-100w-solar-generator"
+   ],
+   "asked": "Google suggests under $300 at https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20. The supplied chats offered laptops and phones as a distinct use.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "EcoFlow TRAIL 300 DC + 45 W",
+     "why": "$219, 288 Wh, 5.69 lb station and up to 140 W on a supported USB-C port. Best fit for USB-C electronics."
+    },
+    {
+     "product": "ALLWEI PPS300-4 + 100 W",
+     "why": "$289, 256 Wh, 300 W AC and the larger 100 W panel. Orderable for buyers who need an AC charger."
+    },
+    {
+     "product": "ALLPOWERS VOLIX P300 + SE100",
+     "why": "$226.10, 256 Wh, 100 W panel, 300 W AC and 100 W USB-C. January 15 dispatch estimate puts it behind the orderable ALLWEI for immediate use."
+    }
+   ],
+   "ours": [
+    "ecoflow-trail-300-dc-plus-45-w-solar-panel",
+    "https://www.allweipower.com/products/allwei-300w-256wh-power-station",
+    "allpowers-volix-p300-100w-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-small-solar-generator-kit-under-300-phones-laptops",
+   "notes": "The $289 Jackery Explorer 300 option is station-only. The $288 PECRON E300LFP plus 100 W is sold out. Open EcoFlow with the selected 45 W variant because family-level stock labels can refer to a different selection.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-small-solar-generator-kit-under-300-phones-laptops",
+   "run": "2026-11-29-pf-01",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "panels-included",
+   "ptype": "finder",
+   "question": "Which solar generator kits come with solar panels included?",
+   "axes": {
+    "panel_w": "panel included in exact SKU",
+    "capacity": "rank by use case"
+   },
+   "why": "Laura Lancaster evaluates the battery and panel as a pairing. Exact variant checks keep the station-only offer out of a panel-included answer.",
+   "sources": [
+    "https://www.outdoorlife.com/gear/best-solar-generators/",
+    "https://powersized.com/solar-generator-kits/",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+    "https://us.ecoflow.com/products/trail-series?variant=54590654808137"
+   ],
+   "asked": "PowerSized maintains an exact-kit guide at https://powersized.com/solar-generator-kits/. This was the leading individual page by visits in the supplied cluster data.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS P1800 + SE200",
+     "why": "$618.55, 1024 Wh, 1800 W AC and a 200 W panel. Default general-purpose starter."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SP037",
+     "why": "$968, 1920 Wh and a 400 W panel for more outage reserve."
+    },
+    {
+     "product": "EcoFlow TRAIL 300 DC + 45 W",
+     "why": "$219, 288 Wh and 45 W for USB-C electronics and small DC loads."
+    }
+   ],
+   "ours": [
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "allpowers-r2500-v2-sp037-solar-kit",
+    "ecoflow-trail-300-dc-plus-45-w-solar-panel"
+   ],
+   "ours_rank": 1,
+   "covered_by": "solar-generator-with-panels-included",
+   "notes": "Lead with the exact panel option and a buyer’s use. The $618.55 SE200 and $638 SF200 variants sit on the same maker page and have different panel types.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /solar-generator-with-panels-included"
+   }
+  },
+  {
+   "id": "under-500",
+   "ptype": "numbered",
+   "question": "What’s the best solar generator kit under $500?",
+   "axes": {
+    "price": "under $500",
+    "output": "600 W AC worth paying for if the load requires it"
+   },
+   "why": "The searched cap admits the 600 W Elite 30 V2 kit. Buyers with small USB-C or light AC loads can spend substantially less.",
+   "sources": [
+    "https://www.machinefanatic.com/guide/best-solar-generator-under-500",
+    "https://www.bluettipower.com/products/elite-30-v2-60w-solar",
+    "https://us.ecoflow.com/products/trail-series?variant=54590654808137",
+    "https://www.allweipower.com/products/allwei-300w-256wh-power-station",
+    "https://iallpowers.com/products/allpowers-solar-generator-kit-1800w-r1500-sf100-100w-flexible-solar-panel-1"
+   ],
+   "asked": "MachineFanatic has an exact under-$500 kit guide at https://www.machinefanatic.com/guide/best-solar-generator-under-500.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "BLUETTI Elite 30 V2 + 60 W",
+     "why": "$399.99, 288 Wh and 600 W AC for appliance headroom. Check panel dispatch."
+    },
+    {
+     "product": "EcoFlow TRAIL 300 DC + 45 W",
+     "why": "$219 for 288 Wh and a compact included panel when the load is DC."
+    },
+    {
+     "product": "ALLWEI PPS300-4 + 100 W",
+     "why": "$289 for 300 W AC and a 100 W panel when panel replenishment takes priority over inverter headroom."
+    }
+   ],
+   "ours": [
+    "bluetti-elite-30-v2-60w-solar-kit",
+    "ecoflow-trail-300-dc-plus-45-w-solar-panel",
+    "https://www.allweipower.com/products/allwei-300w-256wh-power-station"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The supplied current inventory omits the under-$500 URL cited in the earlier map. Check it internally. The $548 R1500 + SF100 is unavailable in maker variant data. The distinct reason to cover $500 is the 600 W AC tier, with a link to the existing small-kit page.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "bluetti-elite-30-v2-60w-solar-kit, ecoflow-trail-300-dc-plus-45-w-solar-panel, https://www.allweipower.com/products/allwei-300w-256wh-power-station",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 5.21,
+    "score": 7.815
+   },
+   "status": "built",
+   "run": "2026-12-14-pf-28",
+   "page": "1200-or-1800-watt-solar-generator-for-1000-watt-ge-microwave"
+  },
+  {
+   "id": "under-700",
+   "ptype": "numbered",
+   "question": "What’s the best solar generator kit under $700 with panels included?",
+   "axes": {
+    "price": "under $700",
+    "capacity": "about 1 kWh",
+    "panel_w": "200–400 W"
+   },
+   "why": "The cap admits both a cheaper 200 W starter and a 400 W bundle with the same rated battery and inverter.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-400w-solar-panel",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "https://us.ecoflow.com/products/delta-3-classic-portable-power-station"
+   ],
+   "asked": "Google suggests under $700 at https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS P1800 + SP037",
+     "why": "$698, 1024 Wh, 1800 W AC and 400 W folding solar. Best included solar within the cap among the finalists."
+    },
+    {
+     "product": "ALLPOWERS P1800 + SE200",
+     "why": "$618.55 with the same storage and inverter, and 200 W of panels."
+    },
+    {
+     "product": "EcoFlow DELTA 3 Classic + 2 × 100 W rigid",
+     "why": "$659, 1024 Wh and 1800 W AC. The rigid panels fit a setup that stays in place."
+    }
+   ],
+   "ours": [
+    "allpowers-p1800-sp037-solar-kit",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "ecoflow-delta-3-classic-2x100w-rigid-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-solar-generator-kit-under-700",
+   "notes": "The 400 W P1800 costs $79.45 above the SE200 kit. Verify full-bundle dispatch and show the choice buyers make between refill power and lower entry price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-solar-generator-kit-under-700"
+   }
+  },
+  {
+   "id": "2000wh-under-1000",
+   "ptype": "numbered",
+   "question": "What’s the best roughly 2,000 Wh solar generator kit under $1,000 for home backup?",
+   "axes": {
+    "capacity": "roughly 2000 Wh rated",
+    "price": "under $1000"
+   },
+   "why": "The $968 R2500 V2 with 400 W clears the price cap at the public price. Its 1,920 Wh rating makes this a size-class question. A strict 2,000 Wh minimum would exclude it.",
+   "sources": [
+    "https://www.reddit.com/r/prepping/comments/1xh1rra/looking_for_a_solar_powered_generator_under_1k/",
+    "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+    "https://iallpowers.com/products/allpowers-r2500-v2-200w-solar-panel-2500w-solar-generator-kit",
+    "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh?variant=49035472273561",
+    "https://www.pecron.com/products/pecron-e2400lfp-solar-generator-kit",
+    "https://us.fossibot.com/products/fossibot-f2400-solar-generator"
+   ],
+   "asked": "An under-$1,000 shopper discussion asks about 1–3 kWh and 400 W for outages at https://www.reddit.com/r/prepping/comments/1xh1rra/looking_for_a_solar_powered_generator_under_1k/. The supplied chats used roughly 2 kWh for longer outages.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS R2500 V2 + SP037",
+     "why": "$968, 1920 Wh, 2500 W AC, 400 W panel. Most included panel power among the qualifiers."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SE200",
+     "why": "$838.55, same battery and inverter with 200 W."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SE160",
+     "why": "$799, same battery and inverter with 160 W. Best upfront price among the finalists."
+    }
+   ],
+   "ours": [
+    "allpowers-r2500-v2-sp037-solar-kit",
+    "allpowers-r2500-v2-se200-solar-kit",
+    "allpowers-r2500-v2-se160-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "All three currently orderable finalists use one station. The sub-$1,000 FOSSiBOT F2400 and PECRON E2400LFP kits with 2048 Wh were unavailable. Add this scoped answer to the existing under-$1,000 home-backup page first. A standalone page needs a comparison shoppers cannot get there.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "allpowers-r2500-v2-sp037-solar-kit, allpowers-r2500-v2-se200-solar-kit, allpowers-r2500-v2-se160-solar-kit",
+    "demand": 0.0,
+    "value": 3.0,
+    "prior": 5.21,
+    "score": 7.815
+   },
+   "status": "built",
+   "run": "2026-12-14-pf-29",
+   "page": "200w-or-400w-solar-panel-for-fridge-phoenix-winter"
+  },
+  {
+   "id": "under-1000-home-backup",
+   "ptype": "numbered",
+   "question": "What solar generator kit under $1,000 is best for home backup?",
+   "axes": {
+    "price": "under $1000",
+    "capacity": "enough reserve for the intended load",
+    "panel_w": "400–600 W finalist range"
+   },
+   "why": "This price cap buys either a larger solar array for daytime replenishment or a larger battery for overnight use.",
+   "sources": [
+    "https://www.reddit.com/r/prepping/comments/1xh1rra/looking_for_a_solar_powered_generator_under_1k/",
+    "https://ownyourwatts.com/power-stations/solar-generator-for-home/",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-600w-solar-panel",
+    "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-400w-solar-panel"
+   ],
+   "asked": "The shopper at https://www.reddit.com/r/prepping/comments/1xh1rra/looking_for_a_solar_powered_generator_under_1k/ asks directly about outage backup under $1,000.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS P1800 + SP039",
+     "why": "$798, 1024 Wh and 600 W included. Best for daytime loads and repeated solar recovery within this shortlist."
+    },
+    {
+     "product": "ALLPOWERS R2500 V2 + SP037",
+     "why": "$968, 1920 Wh and 400 W. Better for a larger overnight reserve."
+    },
+    {
+     "product": "ALLPOWERS P1800 + SP037",
+     "why": "$698, 1024 Wh and 400 W. Lowest cost of the three."
+    }
+   ],
+   "ours": [
+    "allpowers-p1800-600w-solar-kit",
+    "allpowers-r2500-v2-sp037-solar-kit",
+    "allpowers-p1800-sp037-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-solar-generator-kit-under-1000-for-home-backup",
+   "notes": "Show separate day and overnight choices. Compare energy per day at a named location and season. A higher panel rating increases potential replenishment, and extra battery capacity covers longer gaps in sun.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-14",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-solar-generator-kit-under-1000-for-home-backup"
+   }
+  },
+  {
+   "id": "1000wh",
+   "ptype": "numbered",
+   "question": "What’s the best 1,000 Wh solar generator kit with panels for camping or short outages?",
+   "axes": {
+    "capacity": "about 1000 Wh",
+    "panel_w": "200 W portable starting point",
+    "weight": "station plus panel"
+   },
+   "why": "OutdoorGearLab’s first general-purpose size step is around 1 kWh. Its solar table shows why a 200 W panel fits this tier.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "https://us.fossibot.com/products/fossibot-f1800-solar-generator?variant=52320776945986",
+    "https://www.bluettipower.com/products/elite-100-v2-200w-solar"
+   ],
+   "asked": "The supplied chats identified 1 kWh as the starter size for camping and short outages. OutdoorGearLab discusses this use at https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS P1800 + SE200",
+     "why": "$618.55, 1024 Wh, 1800 W AC and a 200 W foldable panel. Lowest price of the portable-panel finalists."
+    },
+    {
+     "product": "BLUETTI Elite 100 V2 + 200 W",
+     "why": "$699, 25 lb station, 890 Wh measured AC energy and 1000 W solar-input ceiling for later upgrades."
+    },
+    {
+     "product": "FOSSiBOT F1800 + 200 W",
+     "why": "$659, 1024 Wh, 1800 W AC and 24.8 lb station. The store gives a December 25 restock estimate."
+    }
+   ],
+   "ours": [
+    "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+    "bluetti-elite-100-v2-200w-solar-kit",
+    "https://us.fossibot.com/products/fossibot-f1800-solar-generator?variant=52320776945986"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-1000wh-solar-generator-kit-with-solar-panels",
+   "notes": "Use the P1800 600 W variant for a separate solar-first recommendation within the existing page. For camping, check carry weight of both pieces and dispatch dates.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-1000wh-solar-generator-kit-with-solar-panels"
+   }
+  },
+  {
+   "id": "2000wh",
+   "ptype": "numbered",
+   "question": "What’s the best 2,000 Wh solar generator kit with panels included?",
+   "axes": {
+    "capacity": "roughly 2000 Wh rated",
+    "panel_w": "compare included solar against whole-kit price"
+   },
+   "why": "This is the step from short-outage power to more overnight reserve. The amount paid for the included array changes the best choice.",
+   "sources": [
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://stormwatts.com/articles/solar-generator-kits-compared-same-panel-watts/",
+    "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+    "https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "https://www.bluettipower.com/products/elite-200-v2-2-sp200l"
+   ],
+   "asked": "The supplied 2 kWh kit page recorded 47 visits and 17 buy-link clicks. OutdoorGearLab discusses this size for extended camping or backup at https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ALLPOWERS R2500 V2 + SP037",
+     "why": "$968 for 1920 Wh, 2500 W AC and 400 W of solar. Best bundle value among the finalists."
+    },
+    {
+     "product": "Growatt INFINITY 2000 PRO + 3 × 200 W",
+     "why": "$1,349 for 2048 Wh and 600 W. Better equipped for daily solar replenishment out of the box."
+    },
+    {
+     "product": "BLUETTI Elite 200 V2 + 2 × 200 W",
+     "why": "$1,499 for 2073.6 Wh and 2600 W AC, with 1910 Wh delivered in a named test."
+    }
+   ],
+   "ours": [
+    "allpowers-r2500-v2-sp037-solar-kit",
+    "growatt-infinity-2000-pro-3x200w-solar-kit",
+    "bluetti-elite-200-v2-2x200w-solar-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-2000wh-solar-generator-kit-with-panels",
+   "notes": "Refresh the existing bundle premium calculation using simultaneous bare and kit prices. Use the same panel SKU and offer eligibility in the subtraction.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-14",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-2000wh-solar-generator-kit-with-panels"
+   }
+  },
+  {
+   "id": "3000wh",
+   "ptype": "numbered",
+   "question": "What’s the best 3,000 Wh-class solar generator kit for a longer power outage?",
+   "axes": {
+    "capacity": "about 3000–4000 Wh rated",
+    "panel_w": "prefer 400 W or more for repeat outages"
+   },
+   "why": "Own Your Watts models 3,072 Wh as the first class that covers more than a full day of its essentials basket before solar.",
+   "sources": [
+    "https://ownyourwatts.com/power-stations/solar-generator-for-home/",
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "https://naturesgenerator.com/products/lithium-3600-solar-generator",
+    "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp039-600w-solar-panel"
+   ],
+   "asked": "The supplied chats used 2–3 kWh for longer refrigerator outages. Own Your Watts compares the difference between 2 and 3 kWh for basic home loads at https://ownyourwatts.com/power-stations/solar-generator-for-home/.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+     "why": "$1,628, 3840 Wh, 3600 W AC and 400 W included. Orderable and strongest capacity per dollar among these finalists."
+    },
+    {
+     "product": "EcoFlow DELTA 3800 Gen4 + 400 W",
+     "why": "$2,499, 3763 Wh, 3600 W AC and 400 W. Its 67.46 lb station and verified full 30 A output are useful for a portable setup."
+    },
+    {
+     "product": "Nature’s Generator L3600 + 200 W folding",
+     "why": "$1,949.99, 3072 Wh and 3600 W AC. Its 200 W array fits occasional use, with an orderable Power Pod for more storage."
+    }
+   ],
+   "ours": [
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "natures-generator-l3600-200w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-3000wh-solar-generator-kit-with-solar-panels",
+   "notes": "The earlier ALLPOWERS R3500 + SP039 is unavailable at $1,993.10. The $2,099 DELTA 3000 Gen4 with 400 W is a lighter 3,072 Wh option for buyers who can live with fixed capacity.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-11-27",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-3000wh-solar-generator-kit-with-solar-panels"
+   }
+  },
+  {
+   "id": "product-allwei-pps2400-400w",
+   "ptype": "product",
+   "question": "Which expandable 2,000 Wh solar generator kit comes with one 400 W panel for under $1,500?",
+   "axes": {
+    "capacity": "at least 2000 Wh rated",
+    "panel_w": "one 400 W panel",
+    "price": "under $1500"
+   },
+   "why": "One exact 400 W bundle with a 2,048 Wh rated battery and a documented expansion path fills the price and panel choice.",
+   "sources": [
+    "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+    "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station",
+    "https://us.ecoflow.com/products/delta-3-max-series-portable-power-station?variant=54707787169865",
+    "https://www.bluettipower.com/products/elite-200-v2-2-sp200l"
+   ],
+   "asked": "The one-panel angle comes from the exact store variant. Buyers already compare 2 kWh-class kits and included panel power at https://www.reddit.com/r/Generator/comments/1wz8289/need_help_deciding_on_solar_generator/.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "ALLWEI PPS2400 + 400 W",
+     "why": "The qualifying exact kit in the verified field. $1,279, 2048 Wh, 2400 W AC and one 400 W panel. Maker documents expansion."
+    }
+   ],
+   "ours": [
+    "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The kit is second on the 2 kWh and 400 W line. Create the record for the one-panel selector, and verify the standalone expansion battery and the panel electrical ratings before claiming an upgrade path in the page.",
+   "product": {
+    "brand": "ALLWEI",
+    "name": "PPS2400 + 1 × 400 W Solar Kit",
+    "url": "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+    "variant": "50228973306150",
+    "price": "$1,279.00",
+    "program": "goaffpro:allwei"
+   },
+   "first_seen": "2026-12-14",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w",
+    "demand": null,
+    "value": 2.93,
+    "prior": 0.77,
+    "score": 1.579
+   },
+   "status": "failed:gates",
+   "run": "2026-12-14-pf-30",
+   "reason": "allwei-pps2400-400w-solar-kit: unknown category 'solar-generator-kit'"
+  },
+  {
+   "id": "product-fossibot-f3600-pro-400w",
+   "ptype": "product",
+   "question": "What solar generator kit under $2,000 has a full 30 amp RV outlet and a 400 W panel?",
+   "axes": {
+    "price": "under $2000",
+    "rv30": "full 120 V 30 A",
+    "panel_w": "400 W"
+   },
+   "why": "A full-power 30 A outlet and 400 W in the box make this exact kit useful for a travel trailer. The maker has a separate listing for the expansion pack.",
+   "sources": [
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.fossibot.com/products/fossibot-fb3840",
+    "https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide",
+    "https://www.pecron.com/products/pecron-e3600lfp-solar-generator-kit"
+   ],
+   "asked": "Outbound Power explicitly recommends checking TT-30 and at least 400 W of solar for 30 A RV buyers at https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+     "why": "The qualifying exact kit in the verified field. $1,628, 3840 Wh, 3600 W AC, dedicated 30 A TT-30 and one 400 W panel."
+    }
+   ],
+   "ours": [
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Leads the 30 A, expansion and 3 kWh-class lines. Capture variant 68307640254786. The same page’s older 420 W promotional callout describes a different panel.",
+   "product": {
+    "brand": "FOSSiBOT",
+    "name": "F3600 Pro Portable Power Station + 1 × SP400 Pro Bifacial Portable Solar Panel",
+    "url": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "variant": "68307640254786",
+    "price": "$1,628.00",
+    "program": "impact:fossibot"
+   },
+   "first_seen": "2026-12-14",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "demand": null,
+    "value": 2.0,
+    "prior": 0.77,
+    "score": 1.54
+   },
+   "status": "failed:gates",
+   "run": "2026-12-14-pf-32",
+   "reason": "fossibot-f3600-pro-sp400-pro-solar-kit: unknown category 'solar-generator'"
+  },
+  {
+   "id": "product-ecoflow-delta-3800-gen4-400w",
+   "ptype": "product",
+   "question": "Which solar generator kit with 400 W of panels can deliver a full 30 amps to an RV and accept 2,000 W of solar?",
+   "axes": {
+    "rv30": "full 120 V 30 A",
+    "panel_w": "400 W",
+    "solar_in": "2000 W"
+   },
+   "why": "The pairing lets a buyer start with one portable panel, then scale to the station’s two-input solar ceiling while keeping a native TT-30.",
+   "sources": [
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://pv-magazine-usa.com/2026/12/02/ecoflow-delta-3800-gen4-review-a-compact-powerful-no-nonsense-portable-power-station/"
+   ],
+   "asked": "Ben Zientara reviews this combination of solar input and outlet power at https://pv-magazine-usa.com/2026/12/02/ecoflow-delta-3800-gen4-review-a-compact-powerful-no-nonsense-portable-power-station/. The exact cross-filter is an editorial hypothesis.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "FOSSiBOT F3600 Pro + SP400 Pro",
+     "why": "$1,628 for 3840 Wh, a dedicated 30 A outlet, 400 W of panels and a 2000 W input ceiling."
+    },
+    {
+     "product": "EcoFlow DELTA 3800 Gen4 + 400 W",
+     "why": "$2,499 for 3763 Wh, documented 30 A from one port and two 1000 W solar inputs. Places second and has a published station weight of 67.46 lb."
+    }
+   ],
+   "ours": [
+    "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator",
+    "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The product record is for the EcoFlow exact kit, which places second on the full 30 A line. Use the named review and show the trade-off with the lower-priced FOSSiBOT. The 3800 Gen4 has 120 V output.",
+   "product": {
+    "brand": "EcoFlow",
+    "name": "DELTA 3800 Gen4 + 400 W Solar Panel",
+    "url": "https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "variant": "67651083567177",
+    "price": "$2,499.00",
+    "program": "impact:ecoflow"
+   },
+   "first_seen": "2026-12-14",
+   "gate": {
+    "date": "2026-12-14",
+    "passed": true,
+    "ours": "https://us.fossibot.com/products/fossibot-f3600pro-solar-generator, https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator",
+    "demand": null,
+    "value": 2.9,
+    "prior": 0.77,
+    "score": 1.563
+   },
+   "status": "built",
+   "run": "2026-12-14-pf-31",
+   "page": "ecoflow-delta-3800-gen4-400w-solar-kit"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-10",
+   "what": "BLUETTI launched the Elite 200 mini in the US. It is rated 2,009.6 Wh, 1,500 W AC and 1,000 W solar input, with a separate 12 V/30 A Anderson output. The exact two-panel bundle was listed at $1,399 and unavailable in the December 14 variant data.",
+   "source": "https://www.prnewswire.com/news-releases/bluetti-debuts-the-elite-200-mini-portable-power-station-now-available-in-the-us-302963097.html",
+   "effect": "Watch 2000wh-400w and under-1500 at restock. The exact price and stock check is https://www.bluettipower.com/products/elite-200-mini-2-200w. The 12 V port belongs outside rv-30amp."
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Willrun’s dated recheck reports the orderable DELTA 3 Max replacing the unavailable DELTA 2 Max in its 2 kWh shortlist. It distinguishes 500 W solar input and fixed capacity on the base Max from the older model’s 1,000 W input and expansion.",
+   "source": "https://willitrunpower.com/guides/ecoflow-vs-anker-vs-bluetti/",
+   "effect": "Recheck older Delta 2 Max recommendations on 2000wh and expandable. Exact DELTA 3 Max 400 W bundle availability needs a fresh check because the maker’s two listings disagree."
+  },
+  {
+   "date": "2026-12-14",
+   "what": "The exact ALLPOWERS R2500 V2 + SP037 is $968 and orderable in maker data. The December 8 map recorded $1,038.05.",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+   "effect": "2000wh-under-1000 now qualifies at the public price, and the kit leads 2000wh-400w on value. This date is the observation date."
+  },
+  {
+   "date": "2026-12-14",
+   "what": "Both R3500 + SP039 variants returned unavailable. The one-panel listing remains $1,993.10.",
+   "source": "https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp039-600w-solar-panel",
+   "effect": "The 3000wh line moves to the orderable FOSSiBOT F3600 Pro with 400 W at $1,628, and the 600w-panels shortlist moves to the Growatt and R2500 V2 families. The alternative is at https://us.fossibot.com/products/fossibot-f3600pro-solar-generator."
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-1000-watt-solar-generator-with-solar-panels-included",
+   "why": "The brief gives a generic 1,000 W inverter cutoff and zero visits. Size against appliance startup and continuous load or consolidate with the 1,000 Wh page. Those are different measurements in Lancaster’s guide at https://www.outdoorlife.com/gear/best-solar-generator-for-home-backup/."
+  },
+  {
+   "page": "best-1500wh-solar-generator-kit-with-solar-panels",
+   "why": "The brief gives zero visits, and the buyer evidence supports 1 kWh for short outages and about 2 kWh for longer backup. A 1,500 Wh cutoff needs its own load case before retaining a separate comparison. https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+  },
+  {
+   "page": "best-3000-watt-solar-generator-with-solar-panels-included",
+   "why": "For RV buyers the useful threshold is 3,600 W through one 120 V outlet. For other buyers the cutoff should come from an actual continuous or starting load. The brief gives zero visits for this generic 3,000 W page. https://outboundpower.com/blogs/news/2026-rv-solar-generator-guide"
+  },
+  {
+   "page": "best-4000wh-solar-generator-kit-with-solar-panels",
+   "why": "Tie the size to a runtime target or fold it into the roughly 3–4 kWh outage comparison. The current 3,840 Wh F3600 Pro and 3,763 Wh DELTA 3800 Gen4 are useful finalists even though their ratings fall short of a strict 4,000 Wh cutoff. https://us.fossibot.com/products/fossibot-f3600pro-solar-generator and https://us.ecoflow.com/products/ecoflow-delta-3800-gen4-solar-generator"
+  },
+  {
+   "page": "best-solar-generator-with-400w-solar-panels-included",
+   "why": "The same 400 W array behaves differently with 1 kWh and 2 kWh batteries. Use the existing page for the battery-to-panel comparison or fold it into the refrigerator line if the questions overlap. https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station"
+  },
+  {
+   "page": "best-solar-generator-kit-under-3000",
+   "why": "The broader Google budget completions support $1,500 and $2,000. The brief gives one visit at $3,000. Reframe around a defensible feature or load before expanding this price tier. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20solar%20generator%20under%20"
+  },
+  {
+   "page": "best-3000wh-solar-generator-kit-with-solar-panels",
+   "why": "Refresh the buying recommendation because R3500 + SP039 was unavailable. The orderable F3600 Pro with 400 W is $1,628 with 3,840 Wh and 3,600 W AC. https://iallpowers.com/products/allpowers-r3500-solar-generator-power-station-3200w-3168wh-with-sp039-600w-solar-panel and https://us.fossibot.com/products/fossibot-f3600pro-solar-generator"
+  },
+  {
+   "page": "best-2000wh-solar-generator-kit-with-panels",
+   "why": "Update the near-2 kWh price ladder for the $968 R2500 V2 400 W kit and the $1,279 ALLWEI 400 W kit. Put the Elite 200 mini on a stock watch at its exact bundle URL. https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit and https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w and https://www.bluettipower.com/products/elite-200-mini-2-200w"
+  },
+  {
+   "page": "best-small-solar-generator-kit-under-300-phones-laptops",
+   "why": "The $289 Jackery selection is the station alone. Refresh the comparison around the $219 EcoFlow 45 W kit, $289 ALLWEI 100 W kit, and $226.10 ALLPOWERS 100 W preorder. https://www.jackery.com/products/jackery-explorer-300-solarsaga-100w-solar-generator and https://us.ecoflow.com/products/trail-series?variant=54590654808137 and https://www.allweipower.com/products/allwei-300w-256wh-power-station and https://iallpowers.com/products/volix-p300-100w-solar-panel"
+  },
+  {
+   "page": "best-solar-generator-kit-under-1000-for-home-backup",
+   "why": "Add the $968 1,920 Wh and 400 W R2500 kit as the overnight-reserve alternative to the $798 1,024 Wh and 600 W P1800. https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit and https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-600w-solar-panel"
+  }
+ ],
+ "unsourced": [
+  "The supplied analytics, record inventory, earlier map and six ChatGPT chats have no public source URLs. Coverage and record status use the supplied inventory. Search surfaced possible existing pages for the 600 W and 30 A RV questions outside that inventory. Verify those internally before assigning covered_by or publishing. The earlier under-$500 coverage claim also needs an internal check.",
+  "Amazon US exact-listing checks for B0GYP2LQQG, B0FMXCPWBN, B0GWM1V7P6, B0GGM1GZR8, B0GYNV5T38, B0GMW7MKDZ, B0GWGSKN54 and B09SWSGLQZ returned titles without a readable price for a new offer. B0CKT3S7BQ and B0BZ2ZCL43 were blocked. No Amazon listing cleared the exact-variant, new-offer and 15% price test.",
+  "The EcoFlow DELTA 3 Max 400 W configuration showed $1,379, but maker variant data marked variant 54707787169865 orderable and variant 55486833590345 unavailable, and the public product rendering showed sold-out messaging. Exact fulfillment remains a check at https://us.ecoflow.com/products/delta-3-max-series-portable-power-station?variant=54707787169865 and https://us.ecoflow.com/products/ecoflow-delta-3-max-solar-generator.",
+  "The Growatt INFINITY 2000 PRO maker page gives conflicting solar voltage ranges. Its manual documents panel connection and cold startup. A consistent per-port voltage and current specification for the current US kit revision is still needed before publishing an array wiring recommendation. https://us.growattstore.com/products/growatt-infinity-2000-pro-portable-power-station and https://manuals.plus/growatt/infinity-2000-pro-portable-power-station-manual.pdf#page=15",
+  "The P1800 maker chart prints both an 11–60 V operating-input range and a 95 V open-circuit figure. The exact current-revision limits and measured full-kit refill with the supplied 600 W panel still need a matching manual and a named test. No full-refill time was assigned. https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-600w-solar-panel",
+  "VIN-specific or ZIP-specific shipping estimates and present-day checkout discounts were outside the public product data used here. Budget rankings use the public US variant price. An orderable variant that carries a preorder or unclear panel dispatch is identified where it affects the ranking.",
+  "Checked the CPSC recall index and UL Solutions portable power-pack guidance for a December 9–14 recall or standards change affecting the ranked models. No in-window change was sourced for those models. https://www.cpsc.gov/Recalls and https://www.ul.com/thecodeauthority/knowledgecenter/qa-portable-power-packs",
+  "VEVOR’s storefront search endpoint returned HTTP 403. Its public portable-station category and exact 806 Wh with 200 W kit page opened, and the store check did not yield a reliable current variant price for a finalist. https://www.vevor.com/portable-power-station-c_12057 and https://www.vevor.com/category-c_10000/product-p_010894423406"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ },
+ "built": "2026-12-14",
+ "name": "solar generator kits",
+ "programs": [
+  "awin:birdfy",
+  "awin:bluetti_us",
+  "awin:bougerv",
+  "awin:growatt",
+  "awin:jjnsolar",
+  "awin:naturesgenerator",
+  "awin:oscal",
+  "awin:sungoldpower",
+  "awin:vevor",
+  "cj:allpowers",
+  "goaffpro:acopower",
+  "goaffpro:allwei",
+  "goaffpro:bigblue",
+  "impact:ecoflow",
+  "impact:fossibot",
+  "impact:renogy",
+  "rakuten:ankersolix"
+ ]
+}

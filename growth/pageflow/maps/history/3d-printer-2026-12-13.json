@@ -1,0 +1,1557 @@
+{
+ "cluster": "3d-printer",
+ "summary": "Buyers start with budget and what they want to print, then choose how much setup, build space, and multicolor capability they need. Denise Bertacchi and Anj Bryant’s guide shows why those choices produce different winners, from a beginner printer to a cosplay machine or a resin printer for miniatures (https://www.tomshardware.com/best-picks/best-3d-printers). The December 13 check found a $449 Creality K2 Combo and a $359 Elegoo Neptune 4 Max, while the 500 mm Sovol SV08 Max still costs $1,049 for the US variant (https://store.creality.com/products/creality-k2-combo-3d-printer, https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer, https://www.sovol3d.com/products/sovol-sv08-max-3d-printer).",
+ "axes": [
+  {
+   "id": "price",
+   "label": "How much the printer and required accessories cost",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "Budget came up in all six chats in the brief. The US Google autocomplete check led with under $500, $1,000, $300, $400, $200, and $600 in that order. Bertacchi and Bryant also distinguish budget, beginner, and practical upgrade picks.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20",
+    "https://www.tomshardware.com/best-picks/best-3d-printers"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "Automatic leveling fits at $169 on the Ender-3 V3 SE, and a compact first printer at $199 on the A1 mini.",
+     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
+    },
+    {
+     "value": "300",
+     "why": "A beginner can get a full-size $259 A1 or four included spool positions on the $269 SPARKX i7 Nano Combo.",
+     "source": "https://store.creality.com/products/sparkx-i7-3d-printer"
+    },
+    {
+     "value": "400",
+     "why": "This is 3DPrinting.com's budget-guide ceiling and buys four-color packages such as the $359 A1 Combo.",
+     "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+    },
+    {
+     "value": "500",
+     "why": "Enclosed CoreXY with active heat is available for $449 on the Q2, and four independent heads enter at $499 on the Creator 5.",
+     "source": "https://www.flashforge.com/products/flashforge-creator-5"
+    },
+    {
+     "value": "600",
+     "why": "The $599 X2D adds a second nozzle and a 65 °C heater. The same budget also buys several 420 mm open-frame machines for props.",
+     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes"
+    },
+    {
+     "value": "1000",
+     "why": "This budget buys four independent heads with active chamber heating on the $649 Creator 5 Pro. Bambu's five-tool P3C starts above it at $1,149.",
+     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What you want to print",
+   "kind": "fit",
+   "unit": "",
+   "rank": 2,
+   "why": "All six chats in the brief asked about intended prints. Bertacchi and Bryant give separate recommendations for first prints, cosplay, multicolor models, and high-detail resin work. Broad US autocomplete puts kids and beginners first.",
+   "sources": [
+    "https://www.tomshardware.com/best-picks/best-3d-printers",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20",
+    "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "Kids and first projects",
+     "why": "The beginner guide ranks ease of setup and use. The mBox adds a door-open pause option and an unheated plate for its stated 6–16 age range.",
+     "source": "https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html"
+    },
+    {
+     "value": "Functional parts in ABS, ASA, or nylon",
+     "why": "Large parts in materials prone to warping make enclosure and chamber control buying criteria.",
+     "source": "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
+    },
+    {
+     "value": "One-piece helmets and props",
+     "why": "The large-format guide identifies roughly 300–350 mm for one-piece props and helmets, and 400–500 mm for larger armor pieces.",
+     "source": "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
+    },
+    {
+     "value": "Fine tabletop miniatures",
+     "why": "The resin guide gives small, fine-detail printers their own recommendations and considers the wash-and-cure workflow.",
+     "source": "https://3dprinting.com/3dprinters/best-resin-3d-printers/"
+    }
+   ]
+  },
+  {
+   "id": "multicolor",
+   "label": "Included colors and filament wasted during changes",
+   "kind": "feature",
+   "unit": "",
+   "rank": 3,
+   "why": "Four chats asked about color. Denise Bertacchi measured both time and waste on the same four-color print, showing a meaningful difference even between two single-nozzle systems.",
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review",
+    "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html",
+    "https://www.tomshardware.com/3d-printing/flashforge-creator-5-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "4 colors through one nozzle",
+     "why": "Bertacchi measured 192 g total purge and tower on the Kobra X and 263 g on the A1 for the same 31.74 g castle at default settings.",
+     "source": "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review"
+    },
+    {
+     "value": "2 materials on separate nozzles",
+     "why": "Silvio Werner measured about 20 g of waste with both X2D nozzles and about 70 g with one, on the same 12 g multicolor Benchy.",
+     "source": "https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
+    },
+    {
+     "value": "Dedicated tools",
+     "why": "Stefan Hermann measured roughly 50 mg of tower priming per P3C tool change. Dedicated tools reduce material flushing, and priming still contributes to total waste.",
+     "source": "https://r.jina.ai/https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
+    }
+   ]
+  },
+  {
+   "id": "toolheads",
+   "label": "How many independent heads or swappable nozzles it has",
+   "kind": "number",
+   "unit": "heads or nozzles",
+   "rank": 4,
+   "why": "A December 12 shopper explicitly compared one, two, and four-nozzle options around $1,000. Tom's Hardware has separate picks for budget tool changing and general-purpose dual-nozzle printing.",
+   "sources": [
+    "https://www.reddit.com/r/3dprinter/comments/1yit7zq/help_me_choose/",
+    "https://www.tomshardware.com/best-picks/best-3d-printers"
+   ],
+   "breakpoints": [
+    {
+     "value": "2",
+     "why": "The X2D can dedicate a nozzle to a second material, with a distinct dual-nozzle build envelope.",
+     "source": "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf"
+    },
+    {
+     "value": "4",
+     "why": "The Creator 5 has four complete independent toolheads at $499. The K3 uses four swappable nozzles, and Creality quotes separate timings for nozzle and material changes.",
+     "source": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer"
+    },
+    {
+     "value": "5 included, 7 supported",
+     "why": "The P3C ships with five PrintTools and has two further tool positions. Its seven-spool AMS 3P and seven tool positions are separate specifications.",
+     "source": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/"
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "label": "How large a single part fits",
+   "kind": "number",
+   "unit": "mm",
+   "rank": 5,
+   "why": "The chats used size to distinguish desk projects from large parts. The large-format guide distinguishes bed width, printable height, and space needed by a moving bed. The X2D manual illustrates why the printing mode matters.",
+   "sources": [
+    "https://3dprinting.com/3dprinters/best-large-format-3d-printers/",
+    "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf"
+   ],
+   "breakpoints": [
+    {
+     "value": "180",
+     "why": "The A1 mini's 180 mm cube is the compact class used for small toys and desk projects in the supplied chats.",
+     "source": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes"
+    },
+    {
+     "value": "220–225",
+     "why": "Budget machines can take a larger footprint without reaching the full-size 256 mm class. The Ender-3 V3 SE is 220 × 220 mm and the Neptune 3 Pro is 225 × 225 mm.",
+     "source": "https://us.elegoo.com/products/elegoo-neptune-3-pro-fdm-3d-printer-225x225x280mm"
+    },
+    {
+     "value": "256",
+     "why": "A common full-size desktop bed. The A1 and P2S offer a 256 mm cube, while the X2D's two-nozzle workspace is 235.5 × 256 × 256 mm.",
+     "source": "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf"
+    },
+    {
+     "value": "300–350",
+     "why": "The large-format guide identifies this as a practical class for one-piece props, helmets, and larger functional parts. Fit depends on the mesh and its orientation.",
+     "source": "https://3dprinting.com/3dprinters/best-large-format-3d-printers/"
+    },
+    {
+     "value": "420",
+     "why": "Three sub-$600 open-frame options share a 420 mm square bed but offer 420, 480, or 500 mm of Z travel.",
+     "source": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer"
+    },
+    {
+     "value": "500",
+     "why": "A 500 mm cube increases bed area as well as height. Comgrow's US T500 variant is $799 and Sovol's US SV08 Max is $1,049 with the open frame.",
+     "source": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500?variant=40780438241323"
+    }
+   ]
+  },
+  {
+   "id": "chamber",
+   "label": "Whether the enclosure actively heats and how hot it gets",
+   "kind": "number",
+   "unit": "°C",
+   "rank": 6,
+   "why": "The large-format guide distinguishes props in PLA or PETG from warp-prone engineering parts. Alistair Jennings tested the actively heated X2D, and the Q2 spec sheet gives a distinct chamber rating and heater power.",
+   "sources": [
+    "https://3dprinting.com/3dprinters/best-3d-printers/",
+    "https://www.techradar.com/pro/bambu-lab-x2d-3d-printer-review",
+    "https://us.qidi3d.com/products/qidi-q2"
+   ],
+   "breakpoints": [
+    {
+     "value": "Passive enclosure",
+     "why": "The P3C is enclosed with a 110 °C bed and uses passive chamber heat, as described by Bertacchi.",
+     "source": "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review"
+    },
+    {
+     "value": "55",
+     "why": "3DPrinting.com uses 55 °C and above as a shopping threshold for regular engineering-material work. The filament's specified conditions still govern.",
+     "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+    },
+    {
+     "value": "60",
+     "why": "The $549 K2 Pro actively heats a 300 mm cube to a rated 60 °C.",
+     "source": "https://store.creality.com/products/k2-pro-combo-3d-printer"
+    },
+    {
+     "value": "65",
+     "why": "The Q2, X2D, and Creator 5 Pro offer rated active heating at 65 °C at different prices and with different tool arrangements.",
+     "source": "https://www.flashforge.com/products/flashforge-creator-5-pro"
+    },
+    {
+     "value": "70",
+     "why": "QIDI rates the Q3D at 70 °C. The US offer is a $30 refundable reservation and a separate $499 balance for the $529 standard package.",
+     "source": "https://us.qidi3d.com/products/q3d"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Filament or resin",
+   "kind": "fit",
+   "unit": "",
+   "rank": 7,
+   "why": "Four supplied chats implied this split. Bertacchi and Bryant direct tabletop gamers to resin and compare general-purpose and multicolor machines in filament.",
+   "sources": [
+    "https://www.tomshardware.com/best-picks/best-3d-printers",
+    "https://3dprinting.com/3dprinters/best-resin-3d-printers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "FDM",
+     "why": "General household parts, larger props, and filament multicolor pick from the FDM field.",
+     "source": "https://www.tomshardware.com/best-picks/best-3d-printers"
+    },
+    {
+     "value": "MSLA resin",
+     "why": "Detail-first miniatures favor fine XY pitch and bring a wash-and-cure step.",
+     "source": "https://3dprinting.com/3dprinters/best-resin-3d-printers/"
+    }
+   ]
+  },
+  {
+   "id": "ease",
+   "label": "First-print setup and upkeep",
+   "kind": "fit",
+   "unit": "",
+   "rank": 8,
+   "why": "Three chats asked about prior printer ownership. Bertacchi's beginner guide uses assembly and calibration burden to distinguish first-printer picks.",
+   "sources": [
+    "https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens",
+    "https://www.tomshardware.com/reviews/creality-ender-3-v3-se"
+   ],
+   "breakpoints": [
+    {
+     "value": "Automatic first-layer setup",
+     "why": "Automatic leveling and Z offset make the $169 Ender-3 V3 SE a credible entry point even on a strict budget.",
+     "source": "https://www.tomshardware.com/reviews/creality-ender-3-v3-se"
+    },
+    {
+     "value": "Minimal assembly and guided operation",
+     "why": "Bertacchi's beginner picks distinguish the full-size SPARKX i7 from the compact A1 mini using setup, intended user, and usable space.",
+     "source": "https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens"
+    }
+   ]
+  },
+  {
+   "id": "xy",
+   "label": "Resin screen pixel size across the print",
+   "kind": "number",
+   "unit": "µm",
+   "rank": 9,
+   "why": "It matters primarily after a buyer has chosen resin for fine detail. The resin guide compares pixel pitch alongside plate size and release systems.",
+   "sources": [
+    "https://3dprinting.com/3dprinters/best-resin-3d-printers/",
+    "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+   ],
+   "breakpoints": [
+    {
+     "value": "20",
+     "why": "Sub-20 µm is a useful detail-first shortlist within the $300 tier. The Mono 4 Ultra is rated 17 × 17 µm, the Mars 5 Ultra and HALOT-X1 Neo 18 µm, and the Sonic Mini 8K S 22 µm.",
+     "source": "https://3dprinting.com/3dprinters/best-3d-printers/"
+    }
+   ]
+  }
+ ],
+ "rules": "All cited URLs were read on 2026-12-13. Traffic, chat counts, record coverage, and historical link prices come from the supplied job brief. Researchers should begin with the object, material, usable dimensions, and total price of the required configuration. They should verify the US variant, stock or dispatch estimate, and price before ranking. Where a storefront advertises a promotion above higher variant data, they should record the displayed price and verify it before publication. They should count spools, independent heads, and swappable nozzles separately. A waste comparison should weigh flushed filament and the prime tower for the same model, colors, profiles, and number of changes. Chamber ratings describe manufacturer limits. Rankings for heat-up, noise, or speed require named tests with comparable starting conditions, distances, and settings. Resin comparisons should use XY pixel pitch and printable area, with wash and cure budgeted separately. The brief's stronger traffic for use-case pages supports use-specific questions. Finder traffic is weaker, so a new finder needs a feature that changes the purchase. Manufacturer specifications govern fit. Independent print tests govern performance claims.",
+ "field": [
+  {
+   "product": "Creality Ender-3 V3 SE",
+   "brand": "Creality",
+   "ours": "creality-ender-3-v3-se",
+   "link": "program",
+   "url": "https://store.creality.com/products/ender-3-v3-se-3d-printer",
+   "price": "$169.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "220 × 220 × 250 mm",
+    "toolheads": "1",
+    "chamber": "Open",
+    "ease": "Automatic leveling and Z offset"
+   },
+   "tested_by": [
+    "Denise Bertacchi tested print quality and automatic Z offset. https://www.tomshardware.com/reviews/creality-ender-3-v3-se"
+   ]
+  },
+  {
+   "product": "Bambu Lab A1 mini",
+   "brand": "Bambu Lab",
+   "ours": "bambu-lab-a1-mini",
+   "link": "program",
+   "url": "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes",
+   "price": "$199.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "180 × 180 × 180 mm",
+    "multicolor": "Optional AMS lite",
+    "ease": "Automatic calibration, compact chassis"
+   },
+   "tested_by": [
+    "Denise Bertacchi evaluated it for minimal assembly and ease of use. https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens"
+   ]
+  },
+  {
+   "product": "Elegoo Neptune 3 Pro",
+   "brand": "Elegoo",
+   "ours": "",
+   "link": "none",
+   "url": "https://us.elegoo.com/products/elegoo-neptune-3-pro-fdm-3d-printer-225x225x280mm",
+   "price": "$159.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "225 × 225 × 280 mm",
+    "ease": "Automatic mesh leveling, direct drive",
+    "price": "$159 displayed on the US storefront, $259.99 in Shopify variant data"
+   },
+   "tested_by": [
+    "Denise Bertacchi tested direct-drive printing and auto leveling. https://www.tomshardware.com/reviews/elegoo-neptune-3-pro"
+   ]
+  },
+  {
+   "product": "Bambu Lab A1",
+   "brand": "Bambu Lab",
+   "ours": "bambu-lab-a1",
+   "link": "program",
+   "url": "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes",
+   "price": "$259.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 256 mm",
+    "ease": "Automatic calibration",
+    "multicolor": "Optional AMS lite"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Creality SPARKX i7 Nano Combo",
+   "brand": "Creality",
+   "ours": "creality-sparkx-i7-nano-combo",
+   "link": "program",
+   "url": "https://store.creality.com/products/sparkx-i7-3d-printer",
+   "price": "$269.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "260 × 260 × 255 mm",
+    "multicolor": "Four positions via included CFS Nano",
+    "ease": "Automatic bed leveling"
+   },
+   "tested_by": [
+    "Bertacchi's beginner guide covers setup and printing on the i7 chassis. Its cited feeder configuration uses CFS Lite. https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens"
+   ]
+  },
+  {
+   "product": "Bambu Lab A1 Combo",
+   "brand": "Bambu Lab",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes",
+   "price": "$359.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 256 mm",
+    "multicolor": "Four colors through one nozzle via included AMS lite"
+   },
+   "tested_by": [
+    "Denise Bertacchi measured 229 g of purge and a 34 g tower on a 31.74 g four-color castle at default settings. https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review"
+   ]
+  },
+  {
+   "product": "Anycubic Kobra X",
+   "brand": "Anycubic",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://us.anycubic3d.com/products/kobra-x",
+   "price": "$299.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "260 × 260 × 260 mm",
+    "multicolor": "Built-in four-color feed through one nozzle"
+   },
+   "tested_by": [
+    "Denise Bertacchi measured 150 g of purge and a 42 g tower on the same 31.74 g four-color castle. https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review"
+   ]
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "brand": "Bambu Lab",
+   "ours": "bambu-lab-p2s",
+   "link": "program",
+   "url": "https://r.jina.ai/https://us.store.bambulab.com/products/p2s?skr=yes",
+   "price": "$449.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 256 mm",
+    "chamber": "Enclosed with controlled airflow",
+    "multicolor": "Optional AMS, $649 AMS 2 Pro Combo"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "QIDI Q2",
+   "brand": "QIDI",
+   "ours": "qidi-q2",
+   "link": "program",
+   "url": "https://us.qidi3d.com/products/qidi-q2",
+   "price": "$449.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "270 × 270 × 256 mm",
+    "chamber": "65 °C active, 280 W chamber heater",
+    "use": "370 °C nozzle, 120 °C bed",
+    "multicolor": "Optional QIDI Box"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Creality K2 Combo",
+   "brand": "Creality",
+   "ours": "creality-k2-combo",
+   "link": "program",
+   "url": "https://store.creality.com/products/creality-k2-combo-3d-printer",
+   "price": "$449.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "260 × 260 × 260 mm",
+    "chamber": "Passive enclosure",
+    "multicolor": "One four-slot CFS included"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "brand": "Bambu Lab",
+   "ours": "bambu-lab-x2d",
+   "link": "program",
+   "url": "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes",
+   "price": "$599.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 260 mm main nozzle, 235.5 × 256 × 256 mm in dual mode",
+    "toolheads": "2 nozzles",
+    "chamber": "65 °C active",
+    "multicolor": "$799 AMS Combo"
+   },
+   "tested_by": [
+    "Silvio Werner measured about 20 g of waste in two-nozzle mode and about 70 g in one-nozzle mode on a 12 g Benchy. https://www.notebookcheck.net/Bambu-Lab-X2D-in-detail-Dual-nozzle-halves-printing-time-and-drastically-reduces-waste.1319597.0.html"
+   ]
+  },
+  {
+   "product": "Creality K2 Pro",
+   "brand": "Creality",
+   "ours": "creality-k2-pro",
+   "link": "program",
+   "url": "https://store.creality.com/products/k2-pro-combo-3d-printer",
+   "price": "$549.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "300 × 300 × 300 mm",
+    "chamber": "60 °C active",
+    "use": "300 °C nozzle, 110 °C bed",
+    "multicolor": "$749 CFS Combo"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Flashforge Creator 5",
+   "brand": "Flashforge",
+   "ours": "flashforge-creator-5-amazon",
+   "link": "amazon",
+   "url": "https://www.flashforge.com/products/flashforge-creator-5",
+   "price": "$499.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 256 mm",
+    "toolheads": "4 independent heads",
+    "chamber": "Open",
+    "multicolor": "Dedicated heads with loading purge and prime block"
+   },
+   "tested_by": [
+    "Denise Bertacchi saw substantial loading purge and a large prime block with generic profiles. https://www.tomshardware.com/3d-printing/flashforge-creator-5-review"
+   ]
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "brand": "Flashforge",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.flashforge.com/products/flashforge-creator-5-pro",
+   "price": "$649.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 256 mm",
+    "toolheads": "4 independent heads",
+    "chamber": "65 °C active",
+    "use": "320 °C hardened-steel nozzles"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Snapmaker U1",
+   "brand": "Snapmaker",
+   "ours": "snapmaker-u1-amazon",
+   "link": "amazon",
+   "url": "https://us.snapmaker.com/products/snapmaker-u1-3d-printer",
+   "price": "$699.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "270 × 270 × 270 mm",
+    "toolheads": "4 independent heads, maker rates direct swaps at 5 seconds",
+    "chamber": "Open frame"
+   },
+   "tested_by": [
+    "Bertacchi and Bryant's multicolor pick. https://www.tomshardware.com/best-picks/best-3d-printers"
+   ]
+  },
+  {
+   "product": "Creality K3",
+   "brand": "Creality",
+   "ours": "creality-k3",
+   "link": "program",
+   "url": "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
+   "price": "$849.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "260 × 260 × 260 mm",
+    "toolheads": "4 KliTek nozzles, maker rates nozzle swap at 5 s and material change at 15 s",
+    "price": "$849, estimated dispatch early January"
+   },
+   "tested_by": [
+    "Denise Bertacchi tested automatic calibration, material loading, and the stock open-top printer. https://www.tomshardware.com/3d-printing/creality-k3-review"
+   ]
+  },
+  {
+   "product": "Anycubic Kobra 3 Max V2",
+   "brand": "Anycubic",
+   "ours": "anycubic-kobra-3-max-v2-amazon",
+   "link": "amazon",
+   "url": "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+   "price": "$459.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "420 × 420 × 500 mm, 88.20 L",
+    "chamber": "Open",
+    "multicolor": "Printer only, ACE 2 Pro optional"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Elegoo Neptune 4 Max",
+   "brand": "Elegoo",
+   "ours": "",
+   "link": "none",
+   "url": "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+   "price": "$359.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "420 × 420 × 480 mm, 84.67 L",
+    "chamber": "Open",
+    "price": "$359 Christmas storefront price, Type-C version, $394 in Shopify variant data"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Creality Ender-3 V3 Mega",
+   "brand": "Creality",
+   "ours": "creality-ender-3-v3-mega",
+   "link": "program",
+   "url": "https://r.jina.ai/https://store.creality.com/products/ender-3-v3-mega-3d-printer",
+   "price": "$519.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "420 × 420 × 420 mm, 74.09 L",
+    "chamber": "Open",
+    "multicolor": "$619 Combo"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Comgrow T500",
+   "brand": "Comgrow",
+   "ours": "",
+   "link": "none",
+   "url": "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500?variant=40780438241323",
+   "price": "$799.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "500 × 500 × 500 mm, 125 L",
+    "chamber": "Open",
+    "price": "Selected US printer-only variant enabled for purchase and available in Shopify data"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Elegoo Mars 5 Ultra",
+   "brand": "Elegoo",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
+   "price": "$259.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "tech": "MSLA resin",
+    "xy": "18 µm",
+    "build": "153.36 × 77.76 × 165 mm",
+    "ease": "Tilt release, automatic leveling",
+    "price": "$259 displayed, $284 in variant data"
+   },
+   "tested_by": [
+    "Bertacchi and Bryant's high-resolution pick. https://www.tomshardware.com/best-picks/best-3d-printers"
+   ]
+  },
+  {
+   "product": "Creality HALOT-X1 Neo",
+   "brand": "Creality",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+   "price": "$239.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "tech": "MSLA resin",
+    "xy": "18 × 18 µm per Creality, https://www.creality.com/products/halot-x1-neo",
+    "build": "153.36 × 77.76 × 160 mm"
+   },
+   "tested_by": [
+    "Gidon tested setup and resin prints on the Neo. https://thetechnologyman.com/i-tried-resin-3d-printing-again-budget-9k-creality-halot-x1-neo/"
+   ]
+  },
+  {
+   "product": "Anycubic Photon Mono 4 Ultra",
+   "brand": "Anycubic",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://us.anycubic3d.com/products/photon-mono-4-ultra",
+   "price": "$299.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "tech": "MSLA resin",
+    "xy": "17 × 17 µm",
+    "ease": "Resin-residue and failed-print monitoring"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Creality mBox",
+   "brand": "Creality",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids",
+   "price": "$329.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "153 × 153 × 153 mm",
+    "use": "Ages 6–16 per Creality, enclosure, configurable door-open pause and unheated bed, https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html",
+    "price": "$329, estimated dispatch December 21"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Bambu Lab P3C Combo",
+   "brand": "Bambu Lab",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes",
+   "price": "$1,149.00",
+   "price_read": "2026-12-13",
+   "figures": {
+    "build": "256 × 256 × 260 mm",
+    "toolheads": "5 included, 7 slots",
+    "chamber": "Passive enclosure",
+    "multicolor": "AMS 3P spool storage, hand-loaded tools"
+   },
+   "tested_by": [
+    "Stefan Hermann measured about 6–7 s per tool change and about 50 mg of priming per change. https://r.jina.ai/https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "under-200",
+   "ptype": "numbered",
+   "question": "What's the best 3D printer under $200?",
+   "axes": {
+    "price": "<$200",
+    "ease": "First-printer setup"
+   },
+   "why": "The $200 ceiling buys an automatically leveled filament printer. The decision is between a bigger build area, compact automation, and the ship date.",
+   "sources": [
+    "https://www.tomshardware.com/reviews/creality-ender-3-v3-se",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes",
+    "https://us.elegoo.com/products/elegoo-neptune-3-pro-fdm-3d-printer-225x225x280mm"
+   ],
+   "asked": "The fifth distinct result for the US under-price autocomplete cue was under 200. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality Ender-3 V3 SE",
+     "why": "$169, 220 × 220 × 250 mm, automatic leveling and Z offset. Bertacchi tested the setup and print quality."
+    },
+    {
+     "product": "Bambu Lab A1 mini",
+     "why": "$199, 180 mm cube and automatic calibration. Better fit for a small desk and flexible delivery."
+    },
+    {
+     "product": "Elegoo Neptune 3 Pro",
+     "why": "$159 displayed, 225 × 225 × 280 mm and automatic mesh leveling. The price discrepancy adds checkout uncertainty."
+    }
+   ],
+   "ours": [
+    "creality-ender-3-v3-se",
+    "bambu-lab-a1-mini"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Lead with an immediately useful first-printer comparison. Keep the A1 mini's $199 standalone price separate from the $299 Combo's January 8 estimate. The Neptune product page shows $159, while the same day's Shopify data shows $259.99.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "run": "2026-12-13-pf-23",
+   "first_seen": "2026-12-11",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": true,
+    "ours": "creality-ender-3-v3-se, bambu-lab-a1-mini",
+    "demand": 0.0,
+    "value": 2.16,
+    "prior": 2.08,
+    "score": 2.246
+   },
+   "reason": "left unfinished by 1 run(s), last 2026-12-13-pf-03 (growth/pageflow/runs/2026-12-13-pf-03)",
+   "page": "best-3d-printer-under-200"
+  },
+  {
+   "id": "under-300",
+   "ptype": "numbered",
+   "question": "What's the best 3D printer under $300 for a beginner?",
+   "axes": {
+    "price": "<$300",
+    "ease": "First printer"
+   },
+   "why": "A first printer can move up to a 256 mm-class bed or included four-color feeding at this price.",
+   "sources": [
+    "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes",
+    "https://store.creality.com/products/sparkx-i7-3d-printer",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes",
+    "https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens"
+   ],
+   "asked": "A buyer in the December purchase thread asks for a first filament printer around $300 that is easy to use. https://www.reddit.com/r/3Dprinting/comments/1y9ufmj/purchase_advice_megathread_december_2026/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Bambu Lab A1",
+     "why": "$259, automatic calibration and a 256 mm cube. Best fit for general single-color first projects that can outgrow a mini bed."
+    },
+    {
+     "product": "Creality SPARKX i7 Nano Combo",
+     "why": "$269, 260 × 260 × 255 mm and four spool positions included. Better fit if early projects call for color."
+    },
+    {
+     "product": "Bambu Lab A1 mini",
+     "why": "$199, automatic calibration and 180 mm cube. Strong compact choice when dispatch timing is flexible."
+    }
+   ],
+   "ours": [
+    "bambu-lab-a1",
+    "creality-sparkx-i7-nano-combo",
+    "bambu-lab-a1-mini"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-beginner-3d-printer-under-300",
+   "notes": "Bertacchi's i7 tests support the beginner case for the printer chassis. Check the Nano feeder specifically before transferring any CFS Lite results. Anycubic lists the Kobra 4 Combo at $279 on https://us.anycubic3d.com/products/kobra-4-3d-printer.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-beginner-3d-printer-under-300",
+   "run": "2026-12-12-pf-14",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "multicolor-under-400",
+   "ptype": "numbered",
+   "question": "What's the best multicolor 3D printer under $400?",
+   "axes": {
+    "price": "<$400",
+    "multicolor": "Four colors included"
+   },
+   "why": "The $400 budget-guide ceiling buys several full-size four-color packages. This question ranks the complete starter experience, including the feeder.",
+   "sources": [
+    "https://3dprinting.com/3dprinters/best-3d-printers/",
+    "https://store.creality.com/products/sparkx-i7-3d-printer",
+    "https://us.anycubic3d.com/products/kobra-x",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes",
+    "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0GQGN9J44"
+   ],
+   "asked": "US autocomplete returned under 400, and Bertacchi and Bryant include a budget four-color pick. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20 and https://www.tomshardware.com/best-picks/best-3d-printers",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anycubic Kobra X",
+     "why": "$299, 260 mm cube, four colors included, and materially less waste than the A1 on Bertacchi's same-file castle."
+    },
+    {
+     "product": "Creality SPARKX i7 Nano Combo",
+     "why": "$269, near-full 260 mm footprint and four included slots. The i7 chassis has strong beginner test coverage."
+    },
+    {
+     "product": "Bambu Lab A1 Combo",
+     "why": "$359 with AMS lite, a 256 mm cube, and automatic calibration. Higher waste in Bertacchi's default-profile comparison."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0GQGN9J44",
+    "creality-sparkx-i7-nano-combo",
+    "https://us.store.bambulab.com/products/a1?skr=yes"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The exact Kobra X four-color Amazon offer was $299.98 new. The $519 Kobra X Combo adds a separate feeder. The specific reason to build this line is the complete four-color choice below $400. The existing $500 page answers the low-waste question.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "run": "2026-12-13-pf-02",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0GQGN9J44, creality-sparkx-i7-nano-combo, https://us.store.bambulab.com/products/a1?skr=yes",
+    "demand": 0.0,
+    "value": 2.16,
+    "prior": 2.08,
+    "score": 2.246
+   },
+   "reason": "run 2026-12-13-pf-02: drafts only",
+   "page": "best-multicolor-3d-printer-under-400"
+  },
+  {
+   "id": "under-500",
+   "ptype": "numbered",
+   "question": "What's the best enclosed 3D printer under $500?",
+   "axes": {
+    "price": "<$500",
+    "chamber": "Enclosed"
+   },
+   "why": "$449 now buys active heat, a general-purpose enclosed machine, or an enclosed package with four colors included. The right pick depends on the work.",
+   "sources": [
+    "https://us.qidi3d.com/products/qidi-q2",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/p2s?skr=yes",
+    "https://store.creality.com/products/creality-k2-combo-3d-printer",
+    "https://us.elegoo.com/products/centauri-carbon-2-combo"
+   ],
+   "asked": "Under 500 led the US price completions, and a December 11 shopper compares enclosed models. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20 and https://www.reddit.com/r/3dprinter/comments/1yin4ur/3d_printer/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "QIDI Q2",
+     "why": "$449 for active 65 °C heat, a 370 °C nozzle, and 270 × 270 × 256 mm. Strongest material range per dollar here."
+    },
+    {
+     "product": "Bambu Lab P2S",
+     "why": "$449 for a 256 mm cube and an enclosed general-purpose printer with automatic calibration. Feeder package is $649."
+    },
+    {
+     "product": "Creality K2 Combo",
+     "why": "$449 for a 260 mm cube and included four-slot CFS. Best fit when enclosed four-color printing is the priority."
+    }
+   ],
+   "ours": [
+    "qidi-q2",
+    "bambu-lab-p2s",
+    "creality-k2-combo"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-enclosed-3d-printer-under-500",
+   "notes": "Elegoo's Centauri Carbon 2 Combo is a $375 maker-store alternative for a buyer who can wait for its January 15 dispatch. The exact emoji edition Amazon offer opened at $599, outside the 15% rule. https://r.jina.ai/https://www.amazon.com/gp/product/B0HJBVHJWQ",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-enclosed-3d-printer-under-500",
+   "run": "2026-12-08-pf-02",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "multicolor-under-500",
+   "ptype": "numbered",
+   "question": "What's the best multicolor 3D printer under $500 that doesn't waste much filament?",
+   "axes": {
+    "price": "<$500",
+    "multicolor": "Low waste"
+   },
+   "why": "At $499 a dedicated-head printer competes with single-nozzle feeders. Rank the shared-nozzle options on Bertacchi's same-file waste test, with the tool changer identified by its different architecture and profile dependence.",
+   "sources": [
+    "https://www.flashforge.com/products/flashforge-creator-5",
+    "https://www.tomshardware.com/3d-printing/flashforge-creator-5-review",
+    "https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0H4L74XZT",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0GQGN9J44",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/a1?skr=yes"
+   ],
+   "asked": "Tom's Hardware tests the waste buyers face on lower-cost four-color printing, with a direct comparison of two sub-$500 models. https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Flashforge Creator 5",
+     "why": "$499, four independent heads. Bertacchi observed a large prime block with generic profiles, making the profile a material part of the recommendation."
+    },
+    {
+     "product": "Anycubic Kobra X",
+     "why": "$299, 192 g of purge and tower on the four-color castle at default settings."
+    },
+    {
+     "product": "Bambu Lab A1 Combo",
+     "why": "$359, 263 g of purge and tower on the same print. Useful baseline with an included feeder and clear independent measurements."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0H4L74XZT",
+    "https://www.amazon.com/dp/B0GQGN9J44",
+    "https://us.store.bambulab.com/products/a1?skr=yes"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-multicolor-3d-printer-under-500-low-filament-waste",
+   "notes": "Exact new Amazon offers were $499 and $299.98. The tool changer ranks first for repeat four-color work with adjusted profiles. Its placement is an architecture-based judgment pending a same-file, weighed comparison.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-multicolor-3d-printer-under-500-low-filament-waste",
+   "run": "2026-12-11-pf-02",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "4-heads-under-1000",
+   "ptype": "finder",
+   "question": "Which 3D printer has four independent print heads for under $1,000?",
+   "axes": {
+    "price": "<$1,000",
+    "toolheads": "4 independent heads"
+   },
+   "why": "Four complete heads let a shopper dedicate a head to each filament. The enclosed Creator 5 Pro, larger open U1, and cheaper open Creator 5 serve different needs.",
+   "sources": [
+    "https://www.flashforge.com/products/flashforge-creator-5-pro",
+    "https://us.snapmaker.com/products/snapmaker-u1-3d-printer",
+    "https://www.flashforge.com/products/flashforge-creator-5",
+    "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0H6ZKGMXM",
+    "https://r.jina.ai/https://www.amazon.com/gp/product/B0GYP89RTN",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0H4L74XZT"
+   ],
+   "asked": "A December 12 buyer around $1,000 names the U1 and Creator 5 Pro while asking about multiple nozzles and print size. https://www.reddit.com/r/3dprinter/comments/1yit7zq/help_me_choose/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Flashforge Creator 5 Pro",
+     "why": "$649, four independent heads, 256 mm cube, and active 65 °C chamber. Broadest material fit of the three."
+    },
+    {
+     "product": "Snapmaker U1",
+     "why": "$699, four independent heads, 270 mm cube and maker-rated 5 s direct swaps. Largest square envelope among these three."
+    },
+    {
+     "product": "Flashforge Creator 5",
+     "why": "$499, four independent heads and a 256 mm cube. Least expensive of the three and suitable for open-frame work."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0H6ZKGMXM",
+    "https://www.amazon.com/dp/B0GYP89RTN",
+    "https://www.amazon.com/dp/B0H4L74XZT"
+   ],
+   "ours_rank": 1,
+   "covered_by": "3d-printer-with-4-print-heads-under-1000",
+   "notes": "Exact new Amazon offers were $649, $699, and $499. The partner K3 is $849 with an early-January dispatch estimate and four swappable nozzles. It is a relevant adjacent option when the buyer accepts nozzle exchange.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "3d-printer-with-4-print-heads-under-1000",
+   "run": "2026-12-11-pf-01",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "heated-chamber-under-600",
+   "ptype": "finder",
+   "question": "Which 3D printer under $600 has an actively heated chamber for ABS and nylon?",
+   "axes": {
+    "price": "<$600",
+    "chamber": "Active heat"
+   },
+   "why": "Three regular purchase options reach 60–65 °C in this price tier. Their usable dimensions and nozzle and bed limits distinguish them for specific engineering filaments.",
+   "sources": [
+    "https://us.qidi3d.com/products/qidi-q2",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes",
+    "https://store.bblcdn.com/s6/default/4cece230bee64c048e2dc86aa7fc67bd/X2D_spec.pdf",
+    "https://store.creality.com/products/k2-pro-combo-3d-printer",
+    "https://us.qidi3d.com/products/q3d"
+   ],
+   "asked": "A shopper specifically asks about the X2D for engineering work, and the large-format guide explains when heating matters for ABS, ASA, and nylon. https://www.reddit.com/r/BambuLab/comments/1xxlx8u/is_x2d_good_enough_for_robotics_and_engineering/ and https://3dprinting.com/3dprinters/best-large-format-3d-printers/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "QIDI Q2",
+     "why": "$449, 65 °C active, 370 °C nozzle, 120 °C bed and a 270 mm square bed."
+    },
+    {
+     "product": "Creality K2 Pro",
+     "why": "$549, 60 °C active, 300 °C nozzle and 300 mm cube. Best usable size when the particular filament works at these limits."
+    },
+    {
+     "product": "Bambu Lab X2D",
+     "why": "$599, 65 °C active and 300 °C nozzles. Useful when the job also needs separate support material."
+    }
+   ],
+   "ours": [
+    "qidi-q2",
+    "creality-k2-pro",
+    "bambu-lab-x2d"
+   ],
+   "ours_rank": 1,
+   "covered_by": "3d-printer-with-enclosure-heated-chamber",
+   "notes": "The existing finder and functional-parts page cover the core distinction. Q3D is the 70 °C watch item. Its $529 reservation total involves $30 now and $499 later, with shipping estimated about three months after full payment. The full-price variants are unavailable in current Shopify data.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /3d-printer-with-enclosure-heated-chamber"
+   }
+  },
+  {
+   "id": "under-1000",
+   "ptype": "numbered",
+   "question": "What's the best 3D printer under $1,000?",
+   "axes": {
+    "price": "<$1,000",
+    "use": "General home and workshop use"
+   },
+   "why": "This budget includes good general-purpose dual-nozzle printers and heated four-head tool changers. The ranking leads with broad use, then identifies the stronger choice for frequent four-material work.",
+   "sources": [
+    "https://www.tomshardware.com/best-picks/best-3d-printers",
+    "https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes",
+    "https://www.flashforge.com/products/flashforge-creator-5-pro",
+    "https://us.qidi3d.com/products/qidi-q2",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0H6ZKGMXM"
+   ],
+   "asked": "Under 1,000 was the second US price completion. A December 12 buyer uses the same budget for a printer that can do multicolor and functional parts. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20 and https://www.reddit.com/r/3dprinter/comments/1yit7zq/help_me_choose/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Bambu Lab X2D",
+     "why": "$599 base or $799 AMS Combo, two nozzles and active 65 °C heating. The base takes the overall spot in Bertacchi and Bryant's guide."
+    },
+    {
+     "product": "Flashforge Creator 5 Pro",
+     "why": "$649, four dedicated heads, active 65 °C heat, and a 256 mm cube."
+    },
+    {
+     "product": "QIDI Q2",
+     "why": "$449, 65 °C active heating and 370 °C nozzle. Strong value for engineering parts and occasional color upgrades."
+    }
+   ],
+   "ours": [
+    "bambu-lab-x2d",
+    "https://www.amazon.com/dp/B0H6ZKGMXM",
+    "qidi-q2"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-3d-printer-under-1000",
+   "notes": "Name the X2D variant every time. The $799 Combo showed a January 8 dispatch estimate, while the two-nozzle printing area is 235.5 × 256 × 256 mm under either package.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-3d-printer-under-1000",
+   "run": "2026-12-11-pf-01",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "largest-under-600",
+   "ptype": "numbered",
+   "question": "What's the biggest 3D printer I can get under $600 for cosplay helmets?",
+   "axes": {
+    "price": "<$600",
+    "build": "420 mm square bed",
+    "use": "One-piece helmets"
+   },
+   "why": "For the same 420 mm square footprint, the real difference is 420–500 mm of Z travel and the cost. Rank by usable volume, with fit checked on the actual helmet mesh.",
+   "sources": [
+    "https://3dprinting.com/3dprinters/best-large-format-3d-printers/",
+    "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+    "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+    "https://r.jina.ai/https://store.creality.com/products/ender-3-v3-mega-3d-printer",
+    "https://r.jina.ai/https://www.amazon.com/gp/product/B0H715R6HV"
+   ],
+   "asked": "The large-format buying guide treats one-piece helmets as a reason to buy a larger printer, and US autocomplete returns under 600. https://3dprinting.com/3dprinters/best-large-format-3d-printers/ and https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Anycubic Kobra 3 Max V2",
+     "why": "$459 maker store, 420 × 420 × 500 mm, 88.20 L."
+    },
+    {
+     "product": "Elegoo Neptune 4 Max",
+     "why": "$359 advertised, 420 × 420 × 480 mm, 84.67 L. Cheapest of the three at the displayed price."
+    },
+    {
+     "product": "Creality Ender-3 V3 Mega",
+     "why": "$519, 420 mm cube, 74.09 L. Same bed width and less height."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0H715R6HV",
+    "creality-ender-3-v3-mega"
+   ],
+   "ours_rank": 1,
+   "covered_by": "biggest-3d-printer-under-600-for-cosplay-helmets",
+   "notes": "Anycubic's exact printer-only Amazon offer was $449.99 new. The Neptune Type-C listing advertises $359 and Shopify shows $394. The supplied earlier Creality cart test showed $469, while the current list price is $519.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "biggest-3d-printer-under-600-for-cosplay-helmets",
+   "run": "2026-12-08-pf-03",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "biggest-under-1000",
+   "ptype": "numbered",
+   "question": "What's the biggest 3D printer I can buy for under $1,000?",
+   "axes": {
+    "price": "<$1,000",
+    "build": "Largest usable volume"
+   },
+   "why": "A true 500 mm cube delivers 125 L and a wider bed than the 420 mm class. The US ship-from option decides eligibility for the SV08 Max.",
+   "sources": [
+    "https://comgrow3d.com/products/comgrow-t500-direct-drive-auto-leveling-3d-printer-500-500-500?variant=40780438241323",
+    "https://us.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+    "https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer",
+    "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "https://r.jina.ai/https://www.amazon.com/gp/product/B0H715R6HV"
+   ],
+   "asked": "The large-format guide explicitly compares the 400–500 mm class and Google suggests under 1,000. https://3dprinting.com/3dprinters/best-large-format-3d-printers/ and https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Comgrow T500",
+     "why": "$799 on the enabled US printer-only variant, 500 × 500 × 500 mm, 125 L."
+    },
+    {
+     "product": "Anycubic Kobra 3 Max V2",
+     "why": "$459 US store or $449.99 Amazon, 420 × 420 × 500 mm, 88.20 L."
+    },
+    {
+     "product": "Elegoo Neptune 4 Max",
+     "why": "$359 displayed, 420 × 420 × 480 mm, 84.67 L."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0H715R6HV"
+   ],
+   "ours_rank": 2,
+   "covered_by": "biggest-3d-printer-under-1000",
+   "notes": "Comgrow's generic page text includes a sold-out label. The selected US variant has an enabled Add to cart control and is available in Shopify's variant response. Recheck that exact selection when updating the page. The $999 Sovol variant ships from Canada. The US unit is $1,049, the enclosed US option $1,248, and the enclosed Z limit is 450 mm. Creality's $699 CR-M4 is sold out. https://store.creality.com/products/cr-m4-3d-printer",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "biggest-3d-printer-under-1000",
+   "run": "2026-12-11-pf-03",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "resin-minis-under-300",
+   "ptype": "numbered",
+   "question": "What's the best resin 3D printer for miniatures under $300?",
+   "axes": {
+    "price": "<$300",
+    "tech": "MSLA resin",
+    "xy": "17–18 µm shortlist",
+    "use": "Miniatures"
+   },
+   "why": "This tier buys fine-pitch resin printers with different setup and print-release features. The 1 µm difference between the leading pitches carries less weight here than workflow, plate size, and the price of the complete setup.",
+   "sources": [
+    "https://3dprinting.com/3dprinters/best-resin-3d-printers/",
+    "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
+    "https://us.anycubic3d.com/products/photon-mono-4-ultra",
+    "https://www.creality.com/products/halot-x1-neo",
+    "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0D3TMS8DF",
+    "https://r.jina.ai/https://www.amazon.com/dp/B0DB88XY7X"
+   ],
+   "asked": "The guide has a miniature resin shortlist, and the supplied ChatGPT sessions singled out highly detailed miniatures for resin. https://3dprinting.com/3dprinters/best-resin-3d-printers/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Elegoo Mars 5 Ultra",
+     "why": "$259 displayed, 18 µm, automatic leveling, tilt release and 165 mm height. Bertacchi and Bryant's high-resolution pick."
+    },
+    {
+     "product": "Creality HALOT-X1 Neo",
+     "why": "$239, 18 × 18 µm with a 153.36 × 77.76 × 160 mm build. Lower upfront price and a tested straightforward setup."
+    },
+    {
+     "product": "Anycubic Photon Mono 4 Ultra",
+     "why": "$299, 17 × 17 µm with failure and residue monitoring. The exact Amazon offer is $279.98 new."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0D3TMS8DF",
+    "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+    "https://www.amazon.com/dp/B0DB88XY7X"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Amazon Mars 5 Ultra is $284.99 new, within 15% of the $259 maker offer. Phrozen's $270 Sonic Mini 8K S is 22 µm and showed an unavailable label with a mid-December ETA, so the earlier partner pick falls outside this top three. https://us.phrozen3d.com/products/sonic-mini-8k-s",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0D3TMS8DF, https://store.creality.com/products/halot-x1-neo-resin-3d-printer, https://www.amazon.com/dp/B0DB88XY7X",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 2.08,
+    "score": 0.52
+   },
+   "status": "built",
+   "run": "2026-12-13-pf-29",
+   "reason": "left unfinished by 1 run(s), last 2026-12-13-pf-10 (growth/pageflow/runs/2026-12-13-pf-10)",
+   "page": "best-resin-3d-printer-for-miniatures-under-300"
+  },
+  {
+   "id": "product-bambu-lab-p3c",
+   "ptype": "product",
+   "question": "Is the $1,149 five-tool 3D printer worth it for frequent multicolor prints?",
+   "axes": {
+    "price": "$1,149",
+    "toolheads": "5 included, 7 supported",
+    "multicolor": "Dedicated tools"
+   },
+   "why": "Five included tools cross the four-color limit of the lower-price dedicated-head class. Hermann's measured priming and swap times give shoppers a basis for assessing frequent changes.",
+   "sources": [
+    "https://r.jina.ai/https://us.store.bambulab.com/products/p3c?skr=yes",
+    "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+    "https://www.tomshardware.com/3d-printing/bambu-lab-p3c-review",
+    "https://r.jina.ai/https://www.cnckitchen.com/blog/bambu-lab-p3c-review"
+   ],
+   "asked": "The December 12 comparison includes this printer and several four-head options. https://www.reddit.com/r/3dprinter/comments/1yit7zq/help_me_choose/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Bambu Lab P3C Combo",
+     "why": "$1,149 for five included tools and seven slots. Hermann measured about 6–7 seconds per change and about 50 mg of prime material."
+    }
+   ],
+   "ours": [
+    "https://us.store.bambulab.com/products/p3c?skr=yes"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Single-product question for a new partner record. The base combo showed Buy Now. Note the hand-loaded tools, passive chamber, and distinction between five tools in the box and seven available positions.",
+   "product": {
+    "brand": "Bambu Lab",
+    "name": "P3C Combo",
+    "url": "https://us.store.bambulab.com/products/p3c?skr=yes",
+    "variant": "P3C Combo, five PrintTools",
+    "price": "$1,149.00",
+    "program": "awin:bambulab"
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": true,
+    "ours": "https://us.store.bambulab.com/products/p3c?skr=yes",
+    "demand": null,
+    "value": 1.75,
+    "prior": 0.49,
+    "score": 0.857
+   },
+   "status": "failed:gates",
+   "run": "2026-12-13-pf-05",
+   "reason": "bambu-lab-p3c-combo: our record needs a price and a verified date"
+  },
+  {
+   "id": "product-creality-mbox",
+   "ptype": "product",
+   "question": "Is the $329 enclosed 3D printer with a door-open pause a good first printer for kids?",
+   "axes": {
+    "price": "$329",
+    "use": "Kids",
+    "ease": "Configurable door-open pause"
+   },
+   "why": "A small enclosed printer with an unheated bed and configurable door-open pause is a distinct choice for a parent shopping for a first printer.",
+   "sources": [
+    "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids",
+    "https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html",
+    "https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens"
+   ],
+   "asked": "Kids and beginners led the US broad autocomplete results. The exact door-pause and $329 combination is an editorial angle. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%203d%20printer%20",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Creality mBox",
+     "why": "$329, 153 mm cube, unheated bed, enclosed mechanism, and a configurable door-open pause. Maker lists December 21 estimated dispatch."
+    }
+   ],
+   "ours": [
+    "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Single-product question. The brief's kids page led the cluster with three assistant visits, giving a reason to research the first-print workflow. Creality's feature claims support the comparison, with independent mode and noise testing still needed.",
+   "product": {
+    "brand": "Creality",
+    "name": "mBox",
+    "url": "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids",
+    "variant": "US printer package",
+    "price": "$329.00",
+    "program": "cj:creality"
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": true,
+    "ours": "https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids",
+    "demand": null,
+    "value": 2.16,
+    "prior": 0.49,
+    "score": 0.741
+   },
+   "status": "built",
+   "run": "2026-12-13-pf-07",
+   "page": "creality-mbox"
+  },
+  {
+   "id": "product-creality-halot-x1-neo",
+   "ptype": "product",
+   "question": "Is the $239 resin 3D printer with 18 µm pixels good for tabletop miniatures?",
+   "axes": {
+    "price": "$239",
+    "tech": "MSLA resin",
+    "xy": "18 × 18 µm",
+    "use": "Tabletop miniatures"
+   },
+   "why": "The Neo places in the under-$300 miniatures shortlist with the same nominal pitch as the Mars 5 Ultra and a smaller price tag.",
+   "sources": [
+    "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+    "https://www.creality.com/products/halot-x1-neo",
+    "https://thetechnologyman.com/i-tried-resin-3d-printing-again-budget-9k-creality-halot-x1-neo/",
+    "https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer"
+   ],
+   "asked": "Gidon's review tests this exact device for budget resin printing and compares its setup and detail to filament printing. https://thetechnologyman.com/i-tried-resin-3d-printing-again-budget-9k-creality-halot-x1-neo/",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Creality HALOT-X1 Neo",
+     "why": "$239, 18 × 18 µm and a 153.36 × 77.76 × 160 mm build envelope. The Neo placed second on the broader resin line."
+    }
+   ],
+   "ours": [
+    "https://store.creality.com/products/halot-x1-neo-resin-3d-printer"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Single-product question. Use the Neo review and specs. The $353 maker-store wash-and-cure bundle is a separate configuration.",
+   "product": {
+    "brand": "Creality",
+    "name": "HALOT-X1 Neo",
+    "url": "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+    "variant": "Printer only",
+    "price": "$239.00",
+    "program": "cj:creality"
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-13",
+    "passed": true,
+    "ours": "https://store.creality.com/products/halot-x1-neo-resin-3d-printer",
+    "demand": null,
+    "value": 2.16,
+    "prior": 0.49,
+    "score": 1.058
+   },
+   "status": "built",
+   "run": "2026-12-13-pf-04",
+   "page": "creality-halot-x1-neo"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-13",
+   "what": "Creality's US K2 Combo page displayed $449, down from the $479 December 12 snapshot in the brief.",
+   "source": "https://store.creality.com/products/creality-k2-combo-3d-printer",
+   "effect": "under-500. The K2 Combo now matches the Q2 and P2S sticker prices and includes its four-slot feeder."
+  },
+  {
+   "date": "2026-12-12",
+   "what": "3DPrinting.com's December 12 sale update lists the Neptune 4 Max at $359. Elegoo's US storefront displayed that price on December 13, with $394 still in the Type-C variant data.",
+   "source": "https://3dprinting.com/deals/",
+   "effect": "largest-under-600 and biggest-under-1000. The $359 offer improves its price case, while its 84.67 L capacity keeps its placement. https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer"
+  },
+  {
+   "date": "2026-12-12",
+   "what": "The same holiday update lists the Centauri Carbon 2 Combo at $375. The US storefront displayed $375 and January 15 dispatch on December 13.",
+   "source": "https://3dprinting.com/deals/",
+   "effect": "under-500 and multicolor-under-400. It adds a cheaper enclosed four-color preorder for shoppers with flexible delivery. https://us.elegoo.com/products/centauri-carbon-2-combo"
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Creality's December 11 US announcement details the mBox's $329 package, configurable door-open pause, and unheated bed. The announcement dates US availability to December 10.",
+   "source": "https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html",
+   "effect": "product-creality-mbox and the kids use case. Creality's current store estimate is dispatch December 21. https://store.creality.com/products/creality-mbox-ai-3d-printer-for-kids"
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "sovol-sv08-max",
+   "why": "Correct the earlier map's under-$1,000 product premise wherever it appears. The $999 variant is Canada ship-from. The US variant is $1,049 with an open frame, and the US enclosure variant is $1,248 with 450 mm of usable Z. https://www.sovol3d.com/products/sovol-sv08-max-3d-printer"
+  },
+  {
+   "page": "best-enclosed-3d-printer-under-500",
+   "why": "Refresh the K2 Combo to the $449 US listing and identify it as the included-color option at the same sticker price as the actively heated Q2 and general-purpose P2S. https://store.creality.com/products/creality-k2-combo-3d-printer"
+  },
+  {
+   "page": "biggest-3d-printer-under-600-for-cosplay-helmets",
+   "why": "Refresh the Neptune 4 Max to its $359 displayed promotion, flag the $394 variant data, and put the 500 mm-tall Kobra 3 Max V2 first on usable volume with the exact $449.99 Amazon offer. https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer and https://r.jina.ai/https://www.amazon.com/gp/product/B0H715R6HV"
+  },
+  {
+   "page": "best-3d-printer-for-kids",
+   "why": "Include the newly documented $329 mBox as a separate option when a door-open pause and unheated plate matter. Keep its maker low-noise claim out of any independently measured ranking. https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html"
+  },
+  {
+   "page": "3d-printer-with-4-print-heads-under-1000",
+   "why": "Distinguish complete toolheads from swappable nozzles. The K3 vendor lists 5 seconds for a nozzle change and 15 seconds for a material change. Three four-independent-head models with verified new offers fit below $1,000. https://store.creality.com/products/k3-multi-material-multicolor-3d-printer and https://www.flashforge.com/products/flashforge-creator-5-pro"
+  }
+ ],
+ "unsourced": [
+  "The brief supplies Dealectric coverage slugs, traffic, chat counts, and earlier cart tests without public source URLs. Coverage and page fixes use those supplied records and the store evidence. The Dealectric pages were not opened.",
+  "Exact standalone dispatch dates for the $199 A1 mini, $449 P2S, and $599 X2D. The Bambu store views showed base prices and a primary bundle, with dispatch attached to a bundle where shown. The brief's different same-model dispatch records were not treated as separate printers. https://r.jina.ai/https://us.store.bambulab.com/products/a1-mini?skr=yes, https://r.jina.ai/https://us.store.bambulab.com/products/p2s?skr=yes, https://r.jina.ai/https://us.store.bambulab.com/products/x2d?skr=yes",
+  "Current checkout amounts for the advertised Elegoo promotions and the Ender-3 V3 Mega cart discount. The maker pages and Shopify variant data differed on some Elegoo prices. The map uses displayed sale prices and flags the discrepancies. https://us.elegoo.com/products/neptune-4-max-fdm-3d-printer, https://us.elegoo.com/products/elegoo-neptune-3-pro-fdm-3d-printer-225x225x280mm, https://us.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer, https://store.creality.com/products/ender-3-v3-mega-3d-printer",
+  "Exact eligible new Amazon offers for the Neptune 3 Pro, Neptune 4 Max Type-C, and Comgrow T500. Amazon searches surfaced parts or other printers. Sovol's legacy T500 store URL did not expose an orderable US product. https://www.sovol3d.com/products/comgrow-t500-3d-printer",
+  "Q3D final-payment date and independent testing. QIDI's store specifies refundable deposit terms and a shipping estimate relative to final payment. The earlier product-qidi-q3d line remains a research hold. https://us.qidi3d.com/products/q3d",
+  "Same-file waste measurements across the Creator 5, Kobra X, and i7 Nano configurations, and a named mBox test of door behavior and noise. The available tests and Creality's release cover different configurations or conditions. https://www.tomshardware.com/3d-printing/flashforge-creator-5-review, https://www.tomshardware.com/3d-printing/anycubic-kobra-x-review, https://www.tomshardware.com/3d-printing/best-3d-printers-for-kids-and-teens, https://www.prnewswire.com/news-releases/a-touch-of-inspiration-ideas-take-shape--creality-mbox-arrives-for-christmas-302964123.html",
+  "A December 11–13 recall or newly published standard that changes any shortlisted printer's ranking. Checked the CPSC recalls page and ISO/TC 261 catalogue alongside dated category coverage. https://www.cpsc.gov/Recalls, https://www.iso.org/committee/629086/x/catalogue/, https://www.tinkersignal.com/releases-2/",
+  "A new leading printer from the Phrozen, LONGER, or Tronxy checks. Phrozen's 22 µm compact printer missed the resin top three. LONGER's 320 × 320 × 400 mm LK10 Plus missed the largest top three, and the US Tronxy VEHO 500 PRO was $1,799.99. The available $169 CRUX1S is a separate variant of the compact Tronxy listing. https://us.phrozen3d.com/products/sonic-mini-8k-s, https://www.longer.net/products/lk10-plus-fdm-3d-printer, https://www.tronxy3d.com/products/tronxy-veho-500-pro-large-format-3d-printer-with-high-speed-klipper-320-high-temp-direct-drive-build-volume-500-500-500mm, https://www.tronxy3d.com/products/crux-1-180-180-180mm"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ },
+ "built": "2026-12-13",
+ "name": "3D printers",
+ "programs": [
+  "awin:bambulab",
+  "awin:longer",
+  "awin:phrozen",
+  "awin:qidi",
+  "cj:creality",
+  "goaffpro:tronxy",
+  "impact:sovol"
+ ]
+}
