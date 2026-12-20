@@ -64,8 +64,8 @@ Mail to brands follows the inbox rules: `tools/mailsend.py`, sourced addresses o
 |---|---|---|---|
 | CJ | yes | yes | `advertiserSearch.json`; join URL applies at once when there are no special terms |
 | Rakuten | yes | yes | `POST /api/search` (cursor), `POST /api/partnerships/<mid>` |
-| Awin | yes | **not yet** | `merchant-directory/xhr-directory/` with US and eight electronics sectors as GET parameters; each brand's website and description from its profile page (new brands only). The endpoint saves its parameters as the account's directory filter, so the pull puts the earlier filter back. Every Awin program has its own terms: see "Open with Barry" |
-| Impact | yes | **not yet** | Marketplace listing `market/campaign/newAll.ihtml` (US, categories 39,38,40,42, table id `t4892`), in a relay-bypass context. Every Impact brand has its own contract: see "Open with Barry". `PRE_QUALIFIED` brands approve at once |
+| Awin | yes | yes, when the terms judge finds the program's terms ordinary (Barry 12-20) | `merchant-directory/xhr-directory/` with US and eight electronics sectors as GET parameters; each brand's website and description from its profile page (new brands only). The endpoint saves its parameters as the account's directory filter, so the pull puts the earlier filter back. Join modal: promotional space dealectric.com, a one-line note (`apply.NOTE`), "accepted" ticked |
+| Impact | yes | yes, when the terms judge finds the brand's contract ordinary (Barry 12-20); clicking Apply accepts the contract | Marketplace listing `market/campaign/newAll.ihtml` (US, categories 39,38,40,42, table id `t4892`), in a relay-bypass context. Contract read at `marketplace-bulk-apply-flow.ihtml?c=<eid>`; `PRE_QUALIFIED` brands approve at once |
 | GoAffPro, Partnerize, in-house | no | no | not started |
 
 Adding a network: a `pull_<net>` in `supply.py` returning rows in the common shape, an `apply_<net>` in `apply.py`
@@ -90,9 +90,9 @@ the relay changed (Barry 12-20: the store check uses it and must not be disturbe
 
 ## Open with Barry
 
-- **Awin and Impact applications.** Every program there has its own terms (Awin) or contract (Impact), so none is
-  "standard" by the rule above and the flow applies to neither yet. Proposed: apply when the judge finds nothing out
-  of the ordinary in the terms, hold the rest. Barry's call.
+- **Awin and Impact (decided, Barry 2026-12-20):** apply when the judge finds the terms ordinary; hold the rest for
+  Barry with the judge's flags. Verdicts are cached per distinct text (`terms/verdicts.json`), since most programs reuse
+  one template with only the name changed. Short Awin terms pages (a commission note) count as Awin's own terms.
 - Whether home appliances (blenders, air purifiers) count as electronics.
 
 ## Files (`growth/brandflow/`)

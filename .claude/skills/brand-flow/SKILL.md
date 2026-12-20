@@ -23,6 +23,6 @@ Written up in `growth/brandflow/README.md`. Read it before acting. In short:
 - **The script stage never commits.** The routine commits `growth/brandflow/`, `growth/pageflow/clusters.json` and
   `src/links.json`. When `src/links.json` changed, build under the repo lock and commit `docs/` and `worker/src/` with it.
 - Browser work is in minimized background windows of the Agent Chrome (`codesweep.Tab`); sign-ins through agent-vault.
-- Awin and Impact are read but not applied to: their programs all carry their own terms, and whether judged-clean
-  terms may be accepted is open with Barry (README "Open with Barry"). While the US-exit relay is on, both sign in
-  through a relay-bypass browser context (README "Sign-ins and the relay"); never change the relay for it.
+- Awin and Impact are applied to when the terms judge finds the program's own terms ordinary (Barry 12-20); held ones
+  go to Barry with the flags. While the US-exit relay is on, both sign in through a relay-bypass browser context
+  (README "Sign-ins and the relay"); never change the relay for it.

@@ -27,7 +27,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C  # noqa: E402
 import classify  # noqa: E402
 import clusters as K  # noqa: E402
-from supply import _get, _tab  # noqa: E402
+from supply import _get, _tab, bypass_tab, IMPACT_HOSTS, _impact_signin  # noqa: E402
+import hashlib  # noqa: E402
+import re  # noqa: E402
 
 LEDGER = C.DATA / "applications.jsonl"
 TERMS = C.DATA / "terms"
@@ -199,7 +201,235 @@ def apply_rakuten(rows: list[dict], read_terms: bool = True) -> list[dict]:
     return out
 
 
-APPLIERS = {"cj": apply_cj, "rakuten": apply_rakuten}
+# ---- the note that goes with an application (Awin and Impact ask for one) ------------------------------------------------
+NOTE = ("Dealectric (dealectric.com) is a US site of buying guides and product comparisons for consumer electronics. "
+        "We'd like to feature %(brand)s on our %(what)s pages, with current prices and any code you issue to us.")
+
+
+def _note(r: dict) -> str:
+    cl = C.clusters()
+    cands = C.jload(K.FILE, {}) or {}
+    nouns = [(cl.get(c) or cands.get(c) or {}).get("name") for c in r["clusters"]]
+    nouns = [n for n in nouns if n][:2]
+    return NOTE % {"brand": r["brand"], "what": " and ".join(nouns) or "product"}
+
+
+# Judged once per distinct text: many programs reuse one network template with only the brand name changed.
+_VERDICTS = C.DATA / "terms" / "verdicts.json"
+
+
+def judge_cached(net: str, r: dict, text: str) -> dict:
+    norm = re.sub(r"\s+", " ", text.replace(r["name"], "BRAND").replace(r["brand"], "BRAND")).strip()
+    h = hashlib.sha1(f"{net}|{norm}".encode()).hexdigest()[:16]
+    cache = C.jload(_VERDICTS, {}) or {}
+    if h not in cache:
+        v = judge_terms(net, r["k"], text)
+        if v.get("ordinary") is None:
+            return v          # the judge failed: don't remember it
+        cache = C.jload(_VERDICTS, {}) or {}
+        cache[h] = v
+        C.jsave(_VERDICTS, cache)
+    else:
+        (TERMS / f"{r['k'].replace(':', '-')}.txt").write_text(text)
+    return {**cache[h], "hash": h}
+
+
+# ---- Awin --------------------------------------------------------------------------------------------------------------
+# Every Awin program carries its own terms page (most are short commission notes). Barry, 2026-12-20: apply when the
+# judge finds them ordinary, hold the rest. The join modal (memory network-apply-mechanics): pick our promotional space
+# dealectric.com, write a note, tick "accepted", click Join.
+AWIN_PROMO = "promo:3578520"
+
+AWIN_JOIN_JS = r"""(async()=>{
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const b=document.querySelector("#actionProgramme");
+if(!b){const ops=((document.querySelector("#profileOperations")||{}).innerText||"").replace(/\s+/g," ").trim();
+ return JSON.stringify(/rejected/i.test(ops)?{rejected:ops.slice(0,200)}:{error:"no join button: "+ops.slice(0,120)})}
+const before=b.innerText.trim(); if(before!=="Join Program") return JSON.stringify({before});
+b.click(); await wait(3500);
+const sel=document.querySelector("select[name=promotion]"), ta=document.querySelector("textarea[name=message]"), cb=document.querySelector("input[type=checkbox][name=accepted]");
+if(!sel||!ta||!cb) return JSON.stringify({error:"join form fields missing"});
+if(![...sel.options].some(o=>o.value==%(promo)s)) return JSON.stringify({error:"promotional space dealectric.com not offered"});
+const $=window.jQuery;
+sel.value=%(promo)s; ta.value=%(note)s; cb.checked=true;
+if($){$(sel).trigger("change");$(ta).trigger("change").trigger("keyup");$(cb).trigger("change")} else {[sel,ta,cb].forEach(e=>e.dispatchEvent(new Event("change",{bubbles:true})))}
+await wait(800);
+const save=document.querySelector("button.modal_save"); if(!save) return JSON.stringify({error:"no Join button in the modal"});
+if(save.className.includes("disabled")) return JSON.stringify({error:"Join stayed disabled"});
+save.click(); await wait(6000);
+const after=(document.querySelector("#actionProgramme")||{}).innerText;
+return JSON.stringify({before,after:(after||"").trim(),modal:(document.querySelector(".modal_save")?"open":"closed")})
+})()"""
+
+
+def _awin_state(text: str) -> str:
+    t = (text or "").lower()
+    return "applied" if "pending" in t else "approved" if ("leave" in t or "promote" in t) else "unconfirmed"
+
+
+def apply_awin(rows: list[dict], read_terms: bool = True) -> list[dict]:
+    if not rows:
+        return []
+    pub = "3120687"
+    t = _tab(f"https://ui.awin.com/awin/affiliate/{pub}/merchant-directory/index/tab/notJoined/page/1")
+    out = []
+    try:
+        time.sleep(14)
+        if "merchant-directory" not in (t.eval("location.pathname") or ""):
+            raise RuntimeError("Awin is signed out in the Agent Chrome (README 'Sign-ins and the relay')")
+        for r in rows:
+            res = {"day": C.today(), "k": r["k"], "net": "awin", "name": r["name"], "clusters": r["clusters"], "was": r["status"]}
+            try:
+                s, html = _get(t, f"/awin/affiliate/{pub}/merchant-profile-terms/{r['id']}",
+                               {"headers": {"X-Requested-With": "XMLHttpRequest"}})
+                text = t.eval("(h=>new DOMParser().parseFromString(h,'text/html').body.innerText)(%s)" % json.dumps(html)) if s == 200 else ""
+                text = re.sub(r"\n{3,}", "\n\n", (text or "").strip())
+                if s != 200:
+                    res.update(result="error", note=f"terms answered {s}")
+                else:
+                    body = re.sub(r"^\s*Revision History\s*Latest Version\s*[\d\-: ]*", "", text).strip()
+                    v = judge_cached("Awin", r, text) if len(body) > 120 else {"ordinary": True, "flags": [], "summary": "no terms beyond Awin's own"}
+                    res["terms"] = v
+                    if v.get("ordinary") is not True:
+                        res["result"] = "held_custom_terms" if v.get("ordinary") is False else "error"
+                        if v.get("ordinary") is None:
+                            res["note"] = "the terms judge gave no verdict"
+                    else:
+                        t.call("Page.navigate", url=f"https://ui.awin.com/awin/affiliate/{pub}/merchant-profile/{r['id']}")
+                        time.sleep(9)
+                        note = _note(r)
+                        d = json.loads(t.call("Runtime.evaluate", _timeout=60, returnByValue=True, awaitPromise=True,
+                                              expression=AWIN_JOIN_JS % {"promo": json.dumps(AWIN_PROMO), "note": json.dumps(note)})["result"]["value"])
+                        if d.get("error"):
+                            res.update(result="error", note=d["error"])
+                        elif d.get("rejected"):
+                            res.update(result="declined", note=d["rejected"])
+                        elif "after" not in d:
+                            res.update(result=_awin_state(d["before"]), note=f"button already read {d['before']!r}")
+                        else:
+                            res.update(result=_awin_state(d["after"]), message=note)
+                            if res["result"] == "unconfirmed":
+                                res["note"] = f"button reads {d['after']!r}, modal {d['modal']}"
+            except Exception as e:
+                res.update(result="error", note=f"{type(e).__name__}: {str(e)[:160]}")
+            C.jappend(LEDGER, res)
+            out.append(res)
+            print(f"[apply] awin {r['name']}: {res['result']}", flush=True)
+            time.sleep(2)
+    finally:
+        t.close()
+    return out
+
+
+# ---- Impact ------------------------------------------------------------------------------------------------------------
+# Each Impact brand has its own contract ("Contract Terms": payout, locking, attribution, change notice, reversal
+# policy, sometimes brand-specific rules). Barry, 2026-12-20: apply when the judge finds it ordinary. The apply dialog has
+# no checkbox: clicking Apply accepts the contract.
+MARKET = "https://app.impact.com/secure/mediapartner/marketplace/new-campaign-marketplace-flow.ihtml"
+IMPACT_FIND_JS = r"""(async()=>{
+const r=await fetch("/secure/nositemesh/market/campaign/newAll.ihtml?joinState=&q="+encodeURIComponent(%(q)s)+"&featuredBrands=&categories=&sellsAt=&additional=&servicearea=&eligibility=&hcid=&sortBy=salepercent&sortOrder=DESC&tableId=t4892&page=1&startIndex=0&pageSize=50",{credentials:"include",headers:{"X-Requested-With":"XMLHttpRequest"}});
+const x=await r.text(); let d; try{d=JSON.parse(x)}catch(e){return JSON.stringify({error:"listing answered "+r.status})}
+const rec=d.records.find(z=>String(z._modalProperty.id)===%(id)s); if(!rec) return JSON.stringify({error:"brand not found in the listing"});
+const m=rec._modalProperty, act=(rec.rowActionsCol_||[]).find(a=>/^(Apply|Join|Accept|Get Link)/.test(a.label||"")&&/openApplyModal/.test(a.url||""));
+return JSON.stringify({state:m.state,joined:m.joined,eid:m.eid,apply:act?act.url:null})})()"""
+
+IMPACT_APPLY_JS = r"""(async()=>{
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+eval(%(act)s.replace(/^javascript:/,"")); await wait(6000);
+const dlg=[...document.querySelectorAll("[role=dialog], .modal, .iui-modal")].find(e=>e.offsetParent!==null&&/(Apply to|Join|Accept)/.test(e.innerText));
+if(!dlg) return JSON.stringify({nodialog:true});   // pre-qualified brands ("Get Link") may join without a dialog
+const ta=dlg.querySelector("textarea"); if(ta){ta.focus(); ta.value=%(note)s; ta.dispatchEvent(new Event("input",{bubbles:true})); ta.dispatchEvent(new Event("change",{bubbles:true}))}
+await wait(600);
+const ap=[...dlg.querySelectorAll("button")].find(b=>/^(Apply|Join|Accept|Get Link)/.test(b.innerText.trim())); if(!ap||ap.disabled) return JSON.stringify({error:"Apply button missing or disabled"});
+ap.click(); await wait(7000);
+const still=[...document.querySelectorAll("[role=dialog], .modal, .iui-modal")].filter(e=>e.offsetParent!==null).map(e=>e.innerText.replace(/\s+/g," ").slice(0,200));
+return JSON.stringify({clicked:true,still})})()"""
+
+IMPACT_STATE = {"PENDING_CAMPAIGN_APPROVAL": "applied", "JOINED": "approved", "ACTIVE": "approved", "DECLINED_BY_CAMPAIGN": "declined"}
+
+
+def apply_impact(rows: list[dict], read_terms: bool = True) -> list[dict]:
+    """One fresh tab per brand: in one long-lived tab every lookup after the second application failed (12-20 run)."""
+    out = []
+    for r in rows:
+        try:
+            out += _apply_impact_one(r)
+        except Exception as e:
+            res = {"day": C.today(), "k": r["k"], "net": "impact", "name": r["name"], "clusters": r["clusters"], "was": r["status"],
+                   "result": "error", "note": f"{type(e).__name__}: {str(e)[:160]}"}
+            C.jappend(LEDGER, res)
+            out.append(res)
+            print(f"[apply] impact {r['name']}: error", flush=True)
+            if "signed out" in str(e):
+                break
+    return out
+
+
+def _apply_impact_one(r: dict) -> list[dict]:
+    rows = [r]
+    out = []
+    bt = bypass_tab(MARKET, IMPACT_HOSTS, "impact.com")
+    with bt as t:
+        time.sleep(14)
+        if "marketplace" not in (t.eval("location.pathname") or "") and not (_impact_signin(t, bt.ctx) and (t.eval(f'location.href="{MARKET}"') or True)):
+            raise RuntimeError("Impact is signed out (README 'Sign-ins and the relay')")
+        time.sleep(12)
+        def ev(js, to=90):
+            v = t.call("Runtime.evaluate", _timeout=to, returnByValue=True, awaitPromise=True, expression=js)
+            val = (v.get("result") or {}).get("value")
+            if not isinstance(val, str):
+                return {"error": f"page script gave {type(val).__name__}: {str(v.get('exceptionDetails') or v.get('result'))[:150]}"}
+            return json.loads(val)
+        for r in rows:
+            res = {"day": C.today(), "k": r["k"], "net": "impact", "name": r["name"], "clusters": r["clusters"], "was": r["status"]}
+            try:
+                if "marketplace" not in (t.eval("location.pathname") or ""):
+                    t.call("Page.navigate", url=MARKET)
+                    time.sleep(12)
+                f = ev(IMPACT_FIND_JS % {"q": json.dumps(r["name"][:40]), "id": json.dumps(str(r["id"]))})
+                if f.get("error"):
+                    res.update(result="error", note=f["error"])
+                elif f["state"] not in ("NOT_APPLIED", "PRE_QUALIFIED") or not f.get("apply"):
+                    res.update(result=IMPACT_STATE.get(f["state"], "unconfirmed"), note=f"listing already reads {f['state']}")
+                else:
+                    t.call("Page.navigate", url="https://app.impact.com/secure/mediapartner/directory/insertionorder/"
+                                                f"marketplace-bulk-apply-flow.ihtml?c={f['eid']}")
+                    time.sleep(10)
+                    text = (t.eval("document.body ? document.body.innerText : ''") or "").strip()
+                    if len(text) < 300 or "Payout" not in text:
+                        res.update(result="error", note=f"contract page read {len(text)} chars")
+                    else:
+                        v = judge_cached("impact.com", r, text)
+                        res["terms"] = v
+                        if v.get("ordinary") is not True:
+                            res["result"] = "held_custom_terms" if v.get("ordinary") is False else "error"
+                            if v.get("ordinary") is None:
+                                res["note"] = "the terms judge gave no verdict"
+                        else:
+                            t.call("Page.navigate", url=MARKET)
+                            time.sleep(12)
+                            note = _note(r)
+                            a = ev(IMPACT_APPLY_JS % {"act": json.dumps(f["apply"]), "note": json.dumps(note)}, 60)
+                            if a.get("error"):
+                                res.update(result="error", note=a["error"])
+                            else:
+                                f2 = ev(IMPACT_FIND_JS % {"q": json.dumps(r["name"][:40]), "id": json.dumps(str(r["id"]))})
+                                res.update(result=IMPACT_STATE.get(f2.get("state"), "unconfirmed"), message=note,
+                                           prequalified=f["state"] == "PRE_QUALIFIED")
+                                if res["result"] == "unconfirmed":
+                                    res["note"] = f"listing reads {f2.get('state') or f2.get('error')}; dialog {a.get('still')}"
+            except Exception as e:
+                import traceback
+                where = traceback.extract_tb(e.__traceback__)[-1]
+                res.update(result="error", note=f"{type(e).__name__}: {str(e)[:160]} (line {where.lineno})")
+            C.jappend(LEDGER, res)
+            out.append(res)
+            print(f"[apply] impact {r['name']}: {res['result']}", flush=True)
+            time.sleep(2)
+    return out
+
+
+APPLIERS = {"cj": apply_cj, "rakuten": apply_rakuten, "awin": apply_awin, "impact": apply_impact}
 
 
 def run(cap: int = C.APPLY_CAP, only: str | None = None) -> dict:
@@ -250,10 +480,15 @@ def main() -> int:
     ap.add_argument("cmd", choices=["plan", "run", "status"])
     ap.add_argument("--cap", type=int, default=C.APPLY_CAP)
     ap.add_argument("--only", choices=list(APPLIERS))
+    ap.add_argument("--k", help="apply to this one planned program only (net:id), for tests")
     a = ap.parse_args()
     if a.cmd == "plan":
         for r in plan():
             print(f"{r['net']:8s} {r['status']:8s} {r['brand'][:28]:28s} {','.join(r['clusters'])[:40]:40s} epc {r['epc']} rate {r['rate']}")
+        return 0
+    if a.cmd == "run" and a.k:
+        rows = [r for r in plan() if r["k"] == a.k]
+        print(json.dumps(APPLIERS[rows[0]["net"]](rows) if rows else {"error": f"{a.k} is not in the plan"}, indent=1, ensure_ascii=False))
         return 0
     print(json.dumps(run(a.cap, a.only) if a.cmd == "run" else status(), indent=1, ensure_ascii=False))
     return 0
