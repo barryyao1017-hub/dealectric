@@ -141,7 +141,8 @@ def cmd_run(argv) -> int:
     todo = [{k: v for k, v in x.items() if not k.startswith("_")} for x in items if x["slug"] not in have]   # blind
     start = len(list(d.glob("b[0-9][0-9][0-9].json")))
     batches = [(f"b{start + i // size + 1:03d}", todo[i:i + size]) for i in range(0, len(todo), size)]
-    print(f"reader audit: {len(todo)} products in {len(batches)} batches, {n_agents} {MODEL} agents at a time", flush=True)
+    shown = AR.W.claude_model("judge") if AR.W.on() else MODEL   # 12-20: Opus in a .dlx-no-fable checkout
+    print(f"reader audit: {len(todo)} products in {len(batches)} batches, {n_agents} {shown} agents at a time", flush=True)
     t0 = time.time()
     with ThreadPoolExecutor(max_workers=n_agents) as pool:
         futs = []
@@ -150,7 +151,7 @@ def cmd_run(argv) -> int:
             time.sleep(3)
         for f in futs:
             f.result()
-    tot = {"model": MODEL, "secs": round(time.time() - t0)}
+    tot = {"model": shown, "secs": round(time.time() - t0)}
     for f in d.glob("b*-run.json"):
         r = json.loads(f.read_text())
         for k in ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"):

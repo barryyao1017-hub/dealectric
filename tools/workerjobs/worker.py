@@ -129,9 +129,16 @@ def fable_out() -> str | None:
     return _until(FABLE_PAUSE)
 
 
+def no_fable() -> bool:
+    """Barry 12-20: a file .dlx-no-fable at the checkout's root (git-ignored), which the worker store check creates in its
+    worktree, keeps every Claude judge-tier job there on Opus: the reader audit, and the judge and code audit when Codex
+    is out. Other workflows keep Fable."""
+    return (ROOT / ".dlx-no-fable").exists()
+
+
 def claude_model(tier: str) -> str:
-    if tier == "judge" and fable_out():
-        return "opus"   # Opus stands in while Fable is out of usage (Barry 12-12); jobs.jsonl says so
+    if tier == "judge" and (fable_out() or no_fable()):
+        return "opus"   # Opus stands in while Fable is out of usage (Barry 12-12) or in a .dlx-no-fable checkout (12-20)
     return CLAUDE_ALIAS[tier]
 
 
@@ -376,7 +383,8 @@ def status() -> str:
     lines = [f"DLX_WORKER {'on' if on() else 'off'} in this shell"]
     for t in ("gather", "research", "judge"):
         lines.append(f"  {t:9} Codex {codex_model(t):16} then Claude {claude_model(t)}")
-    lines.append(f"  Codex out: {codex_out() or 'no'}; Claude held: {claude_held() or 'no'}; Fable out: {fable_out() or 'no'}")
+    lines.append(f"  Codex out: {codex_out() or 'no'}; Claude held: {claude_held() or 'no'}; Fable out: {fable_out() or 'no'}; "
+                 f"no-Fable checkout: {'yes' if no_fable() else 'no'}")
     return "\n".join(lines)
 
 
