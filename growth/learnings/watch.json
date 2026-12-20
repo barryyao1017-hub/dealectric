@@ -2448,6 +2448,214 @@
      }
     }
    ]
+  },
+  {
+   "id": "H-8",
+   "opened": "2026-12-20",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [
+    "O-4"
+   ],
+   "budget": "at least 10 pages, 3d-printer; no upper limit",
+   "kill_on": "2027-01-17",
+   "graduate_if": "brand-lineup pages 14+ days old draw at least 2x the visits a page of the cluster's numbered and finder pages of the same age, or an order is matched to a product through one; then brand lines go into every cluster's map",
+   "claim": "A page on one brand's whole lineup (which model for whom, price after our code) draws and sells better than the flow's numbered and finder pages: the 8 hand-built brand pages draw 4.4 visits a page against 0.85 for 447 numbered pages, and orders follow own-code brands (H-7).",
+   "test": "ledger page type shape:brand-lineup against numbered and finder in 3d-printer at the same age; QIDI orders and clicks.",
+   "track": [
+    {
+     "dim": "brand",
+     "key": "QIDI",
+     "measure": "sales"
+    },
+    {
+     "dim": "brand",
+     "key": "QIDI",
+     "measure": "clicks"
+    },
+    {
+     "dim": "brand",
+     "key": "QIDI",
+     "measure": "visitors"
+    },
+    {
+     "dim": "cluster",
+     "key": "3d-printer",
+     "measure": "visitors"
+    },
+    {
+     "dim": "cluster",
+     "key": "3d-printer",
+     "measure": "sales"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "H-9",
+   "opened": "2026-12-20",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [
+    "O-8"
+   ],
+   "budget": "at least 10 pages, bird-feeder-camera; no upper limit",
+   "kill_on": "2027-01-17",
+   "graduate_if": "alternative-to pages 14+ days old are in ChatGPT's results for their own prompt in half the page flow's chats (the cluster's pages: 11 of 47) and draw at least 2x the cluster's visits a page; then the shape is ordered in clusters where a rival leads the searches (3d-printer, power-station, pet-camera)",
+   "claim": "ChatGPT's searches name the market leader we do not sell (Bird Buddy, Bambu A1, EcoFlow Delta Pro 3, Furbo); a page that answers 'what instead of <leader>, for <reason>' with honest ranks is found where our pages that name only our own products are not.",
+   "test": "ledger page type shape:alternative-to; presence in results in the page flow's chats for the cluster; Birdfy orders.",
+   "track": [
+    {
+     "dim": "brand",
+     "key": "Birdfy",
+     "measure": "sales"
+    },
+    {
+     "dim": "brand",
+     "key": "Birdfy",
+     "measure": "clicks"
+    },
+    {
+     "dim": "brand",
+     "key": "Birdfy",
+     "measure": "visitors"
+    },
+    {
+     "dim": "cluster",
+     "key": "bird-feeder-camera",
+     "measure": "visitors"
+    },
+    {
+     "dim": "cluster",
+     "key": "bird-feeder-camera",
+     "measure": "clicks"
+    },
+    {
+     "dim": "cluster",
+     "key": "bird-feeder-camera",
+     "measure": "sales"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "H-10",
+   "opened": "2026-12-20",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [
+    "O-3",
+    "O-6",
+    "O-7"
+   ],
+   "budget": "every product line the maps can source for QIDI, GardePro and Birdfy",
+   "kill_on": "2027-01-17",
+   "graduate_if": "the share of these brands' orders that match no record falls from 7 of 33 (28 days to 12-18) to under 1 in 10, or a newly listed product sells; then coverage is ordered for every brand with 3+ orders in 28 days",
+   "claim": "Brands that sell direct with our code sell products we do not list (GardePro 68 store products against 16 records); listing them turns unmatched orders into leads and gives ChatGPT a page for the exact product.",
+   "test": "sales rows of the three brands by match method; sales of products first listed after 12-20.",
+   "track": [
+    {
+     "dim": "brand",
+     "key": "QIDI",
+     "measure": "sales"
+    },
+    {
+     "dim": "brand",
+     "key": "GardePro",
+     "measure": "sales"
+    },
+    {
+     "dim": "brand",
+     "key": "GardePro",
+     "measure": "visitors"
+    },
+    {
+     "dim": "brand",
+     "key": "Birdfy",
+     "measure": "sales"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "H-11",
+   "opened": "2026-12-20",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [
+    "O-14"
+   ],
+   "budget": "one cluster (label-printer), whatever its map supports",
+   "kill_on": "2027-01-24",
+   "graduate_if": "a second MUNBYN order or 10+ shopper visits to the cluster's pages in 28 days; then a product that sells outside every cluster gets a cluster order as a rule",
+   "claim": "A product that sold with one page and no cluster (MUNBYN RW941BP: 1 order, 6 clicks) marks a category worth mapping.",
+   "test": "MUNBYN orders and clicks; visits to label-printer pages.",
+   "track": [
+    {
+     "dim": "brand",
+     "key": "MUNBYN",
+     "measure": "sales"
+    },
+    {
+     "dim": "brand",
+     "key": "MUNBYN",
+     "measure": "clicks"
+    },
+    {
+     "dim": "brand",
+     "key": "MUNBYN",
+     "measure": "visitors"
+    }
+   ],
+   "evidence": []
+  },
+  {
+   "id": "H-12",
+   "opened": "2026-12-20",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [
+    "O-15",
+    "O-16"
+   ],
+   "budget": "2 reworked pages, 1 control",
+   "kill_on": "2027-01-17",
+   "graduate_if": "the reworked power bank page gets clicks on at least 1 in 5 visits while the control (best-qi2-2-25w-magnetic-power-bank) stays at none; then the opening goes into the compose rules for every page",
+   "claim": "A comparison page that is visited and never clicked hands shoppers over once its first 400 characters carry the store price, price after code, code name, test date and the /go/ link (L-9, shown so far only in our own chats).",
+   "test": "clicks per visit on the two reworked pages against the control, from the day the rework publishes.",
+   "track": [
+    {
+     "dim": "page",
+     "key": "best-20000mah-power-bank-under-50",
+     "measure": "visitors"
+    },
+    {
+     "dim": "page",
+     "key": "best-20000mah-power-bank-under-50",
+     "measure": "clicks"
+    },
+    {
+     "dim": "page",
+     "key": "best-qi2-2-25w-magnetic-power-bank",
+     "measure": "visitors"
+    },
+    {
+     "dim": "page",
+     "key": "best-qi2-2-25w-magnetic-power-bank",
+     "measure": "clicks"
+    },
+    {
+     "dim": "page",
+     "key": "best-small-solar-generator-kit-under-300-phones-laptops",
+     "measure": "visitors"
+    },
+    {
+     "dim": "page",
+     "key": "best-small-solar-generator-kit-under-300-phones-laptops",
+     "measure": "clicks"
+    }
+   ],
+   "evidence": []
   }
  ]
 }
