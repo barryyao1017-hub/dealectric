@@ -10,6 +10,7 @@ import { EmailMessage } from "cloudflare:email";
 import LINKS from "./links-map.json";
 import { handleMcp } from "./mcp.js";
 import { refreshDashCache } from "./dash-cache.js";
+import { META_SQL } from "./meta-sync.js";
 
 const SITE = "https://dealectric.com";
 const FEEDBACK_KINDS = ["missing_product", "wrong_price", "broken_link", "wrong_spec", "question", "other"];
@@ -503,23 +504,8 @@ async function syncMeta(env) {
   if (res.status === 304) return;
   if (!res.ok) throw new Error(`meta fetch ${res.status}`);
   const text = await res.text();
-  const ins = (sql) => env.DB.prepare(sql).bind(text);
   await env.DB.batch([
-    env.DB.prepare("DELETE FROM meta_pages"), env.DB.prepare("DELETE FROM meta_brands"),
-    env.DB.prepare("DELETE FROM meta_brand_alias"), env.DB.prepare("DELETE FROM meta_offers"),
-    ins(`INSERT OR REPLACE INTO meta_pages (page, kind, topic, experiment, hypothesis, batch, published, brand)
-         SELECT json_extract(value, '$.page'), json_extract(value, '$.kind'), json_extract(value, '$.topic'),
-                json_extract(value, '$.experiment'), json_extract(value, '$.hypothesis'), json_extract(value, '$.batch'),
-                json_extract(value, '$.published'), json_extract(value, '$.brand') FROM json_each(?1, '$.pages')`),
-    ins(`INSERT OR REPLACE INTO meta_brands (brand, network, rate, topic, experiment, hypothesis, added)
-         SELECT json_extract(value, '$.brand'), json_extract(value, '$.network'), json_extract(value, '$.rate'),
-                json_extract(value, '$.topic'), json_extract(value, '$.experiment'), json_extract(value, '$.hypothesis'),
-                json_extract(value, '$.added') FROM json_each(?1, '$.brands')`),
-    ins(`INSERT OR IGNORE INTO meta_brand_alias (alias, brand)
-         SELECT a.value, json_extract(b.value, '$.brand') FROM json_each(?1, '$.brands') b, json_each(b.value, '$.aliases') a`),
-    ins(`INSERT OR REPLACE INTO meta_offers (slug, brand, page, network)
-         SELECT json_extract(value, '$.slug'), json_extract(value, '$.brand'), json_extract(value, '$.page'),
-                json_extract(value, '$.network') FROM json_each(?1, '$.offers')`),
+    ...META_SQL.map((sql) => env.DB.prepare(sql).bind(text)),
     env.DB.prepare("INSERT OR REPLACE INTO meta_sync (id, etag, synced_at) VALUES (1, ?, ?)")
       .bind(res.headers.get("etag") || "", new Date().toISOString()),
   ]);
