@@ -15,7 +15,13 @@ Most questions are already answered by the learning loop's files: read them befo
   days; new pages; the ledger by cluster and page type; what changed) → `growth/learnings/reviews/<day>/pack.md`.
 - **What we have learned:** `growth/learnings/LEARNINGS.md` (lessons in force), `watch.json` (hypotheses collecting
   evidence), `actions.jsonl` (what the loop changed and what it expected).
-- Code: `tools/learnloop/data.py` (every reader), `attribute.py` (sale → product), `record.py`, `daily.py`, `pack.py`.
+- **What to build next** (since 12-20): `python3.12 tools/learnloop/leads.py` → `reviews/<day>/leads.md` (every sale
+  and every drawing page as a lead, with the shape that worked), `demand.py demand|rivals` (what we lack), and
+  `growth/pageflow/orders.json` (the orders the review gave the page flow, and what became of each).
+- **Are we still in ChatGPT's search results:** `growth/learnings/canary/trend.jsonl` (the daily citation canary,
+  `citecanary.py`; presence only, the app measures links).
+- Code: `tools/learnloop/data.py` (every reader), `attribute.py` (sale → product), `record.py`, `daily.py`, `pack.py`,
+  `leads.py`, `demand.py`, `citecanary.py`.
 
 ## Sources, and what each cannot see
 

@@ -113,9 +113,39 @@ new pages and sends one push notification. The night hours keep its usage and it
 sessions, and the last batch is done before the 06:37 sweep. A night with nothing queued and no map due builds nothing.
 
 **Learning loop** (DLC-454, since 2026-12-16): the scheduled task `dealectric-learning-loop` reviews shopper traffic and
-sales every week (`growth/learnings/README.md`) and may change this flow's gates, scores, queue, clusters and retire rule
-itself, logging each change in `growth/learnings/actions.jsonl`. Its lessons, `growth/learnings/LEARNINGS.md`, go into
-the map prompt (`maps.py`) and the compose prompt (`driver.py`) through `common.learnings_block()`.
+sales every week (`growth/learnings/README.md`). Its lessons, `growth/learnings/LEARNINGS.md`, go into the map prompt
+(`maps.py`) and the compose prompt (`driver.py`) through `common.learnings_block()`. It may still tune this flow's
+gates, scores, tiers and retire rule (logged in `growth/learnings/actions.jsonl`), but since 2026-12-20 everything it
+wants built, reworked or mapped comes in as an order (next section): it never edits pages, records, `clusters.json` or
+the queue itself.
+
+## Orders from the learning loop (`orders.py`, `orders.json`; Barry 2026-12-20)
+
+One job, one owner: the loop decides what to build from each week's traffic and sales, this flow is the only builder.
+The loop's review writes orders (`orders.py add`); every run's `sense` takes them in before anything else:
+
+| Kind | What the loop asks | What this flow does |
+|---|---|---|
+| `more` (exploit) | more pages for products or brands that sold, or around pages that drew, in the shape that worked | the cluster's map is rebuilt with the order and its leads in the prompt; the lines the map agent adds for it carry the order's id |
+| `shape` (explore) | a page shape the maps do not hold, at least 10 pages, no upper limit | the same, with `ptype: "shape"` and the shape's name; the page is written to the order's brief (`TYPE_RULES["shape"]`) |
+| `coverage` (explore) | products we do not list from a brand that sells | the same, as product lines; the flow researches the records as for any product line |
+| `cluster` (explore) | a category to map and build | added to `clusters.json`; its map is built like any cluster with none |
+| `rework` | a copy change or paired test on a live page | queued as a rework of the page on its own map line, same URL (the retire rule's path), with the brief; works whether or not `RETIRE_ON` exists |
+
+- A cluster with an open order is mapped that run whatever its map's age, up to `DLX_PF_ORDER_MAPS` (default 4) ordered
+  clusters a run, before the clusters that are merely due.
+- **The gates still decide.** An ordered line needs its sources and an honest top three like any line. What changes:
+  our own traffic and sales count as its evidence that shoppers ask it (no "asked" or search-suggestion requirement),
+  its score is multiplied by `ORDER_BOOST` (3), and `pick` takes ordered lines first, ahead of the 70 / 20 / 10 tier split.
+- The order's brief travels with the line (`order_brief`) into the research rules, the probe list (angle-first: the
+  probe questions stay inside what the order asks for, so one ordered line can become up to six pages) and the page
+  writer. The gap record's `flow` carries `order` (and `shape`), which the ledger reads: pages show their order, and an
+  ordered shape is its own page type (`shape:<name>`) in the scores.
+- Each order's `result` says what became of it: lines the map found, how many were queued, what the gates refused and
+  why, pages built, and `SHORT` when a shape got fewer lines or pages than its floor. `run.py` recounts every order at
+  the end of a run (`orders.py progress`), and the loop's pack prints them. States: open, taken, done, failed, cancelled.
+- Not through here yet: the brand flow still adds its clusters to `clusters.json` itself (Mondays). Routing those
+  through `cluster` orders would give the file one writer.
 
 By hand:
 

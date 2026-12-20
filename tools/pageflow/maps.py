@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as C  # noqa: E402
 import ledger as L  # noqa: E402
+import orders as O  # noqa: E402
 
 REFRESH_DAYS = 14   # a map older than this is refreshed before the cluster's next proposals
 
@@ -34,7 +35,8 @@ SCHEMA = """{"cluster": "%(cid)s",
  "field": [{"product": "<brand model>", "brand": "<brand>", "ours": "<our slug, or ''>",
             "link": "program" | "store-no-record" | "amazon" | "none", "url": "<maker or listing page>",
             "price": "<$X>", "price_read": "YYYY-MM-DD", "figures": {"<axis id>": "<value>"}, "tested_by": ["<reviewer: what they measured, url>"]}],
- "lines": [{"id": "<short key, e.g. 100w-under-50>", "ptype": "numbered" | "finder" | "product",
+ "lines": [{"id": "<short key, e.g. 100w-under-50>", "ptype": "numbered" | "finder" | "product" | "shape" (only for a shape order below),
+            "order": "<the id of the learning-loop order this line answers (O-n), or ''>", "shape": "<the ordered shape's name, or ''>",
             "question": "<the shopper's words, as typed into an assistant: no brand, no model>",
             "axes": {"<axis id>": "<value>"},
             "why": "<the breakpoint and its source in one or two sentences; a page opens with this>", "sources": ["<url>"],
@@ -160,6 +162,7 @@ Rules for lines:
         ("## Our own research on this cluster's pages (what each page found that the pages ChatGPT cited lacked; leads, re-check before use)\n"
          + _research_text(led, cid)) if _research_text(led, cid) else "",
         _prev_text(prev),
+        O.prompt_block(cid),   # the learning loop's open orders for this cluster (orders.py, Barry 12-20)
         "## Output JSON\n" + SCHEMA % {"cid": cid},
     ] if x)
 
@@ -178,7 +181,11 @@ def build(cid: str, force: bool = False) -> dict:
         for k in ("status", "page", "run", "skipped", "first_seen"):
             if k in old.get(l["id"], {}):
                 l[k] = old[l["id"]][k]
+        for k in ("order", "order_brief", "shape"):   # a line an earlier order produced stays tied to it across refreshes
+            if not l.get(k) and old.get(l["id"], {}).get(k):
+                l[k] = old[l["id"]][k]
         l.setdefault("first_seen", C.today())
+    O.stamp_lines(cid, out)
     out["built"] = C.today()
     out["name"] = C.clusters()[cid]["name"]
     out["programs"] = sorted(C.cluster_programs(cid))   # run.due_clusters refreshes the map when a partner joins later

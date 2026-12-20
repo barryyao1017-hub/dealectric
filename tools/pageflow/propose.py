@@ -37,6 +37,7 @@ import ledger as L  # noqa: E402
 
 TIER_SHARE = {"proven": 0.7, "adjacent": 0.2, "new": 0.1}
 RANK = {1: 1.0, 2: 0.8, 3: 0.6}
+ORDER_BOOST = 3.0   # a line the learning loop ordered scores ahead of the flow's own lines (orders.py, Barry 2026-12-20)
 STOP = set("the a an for with and or of to in on best top which what is are that can under over my your i buy should 2026 2027".split())
 
 
@@ -97,8 +98,11 @@ def gate_line(line: dict, cid: str, led: dict, with_demand: bool = True) -> dict
     srcs = [s for s in line.get("sources") or [] if str(s).startswith("http")]
     if not line.get("why") or not srcs:
         return dict(g, passed=False, failed="real", reason="no sourced breakpoint or feature")
-    if not line.get("hunch") and not line.get("asked"):
+    ordered = bool(line.get("order"))   # the learning loop ordered it: our own traffic and sales are its evidence (orders.py)
+    if not line.get("hunch") and not line.get("asked") and not ordered:
         return dict(g, passed=False, failed="real", reason="no evidence shoppers ask it, and not marked a hunch")
+    if line["ptype"] == "shape" and not (ordered and line.get("shape")):
+        return dict(g, passed=False, failed="real", reason="a shape line with no learning-loop order behind it")
     if line["ptype"] not in C.PTYPES:
         return dict(g, passed=False, failed="real", reason=f"page type {line['ptype']!r} is not one the flow builds")
     if not 1 <= int(line.get("ours_rank") or 0) <= 3:
@@ -113,13 +117,13 @@ def gate_line(line: dict, cid: str, led: dict, with_demand: bool = True) -> dict
             if p["cluster"] == cid and p["kind"] != "product" and max(similar(line["question"], p["title"]), similar(line["question"], slug)) >= 0.85:   # a backstop for exact repeats only: one more word ("wireless") is another line
                 return dict(g, passed=False, failed="uncovered", reason="covered by /" + slug + " (title match)")
     dem, seen = (demand(line["question"]) if with_demand and line["ptype"] != "product" else (None, {}))
-    if line.get("hunch") and dem is not None and dem <= 0:
+    if line.get("hunch") and dem is not None and dem <= 0 and not ordered:
         return dict(g, passed=False, failed="demand", reason="a hunch, and no search suggestion completes the question", depth=seen)
     val = value(line, cid)
     pri = L.prior(led, cid, line["ptype"])
     dfac = 1.0 if dem is None else 0.5 + dem      # 0.5 (never suggested) to 1.5
-    score = round(max(pri, 0.1) * dfac * val * RANK[int(line["ours_rank"])] * (0.7 if line.get("hunch") else 1.0), 3)
-    return dict(g, passed=True, ours=what, demand=dem, depth=seen, value=val, prior=pri, score=score)
+    score = round(max(pri, 0.1) * dfac * val * RANK[int(line["ours_rank"])] * (0.7 if line.get("hunch") else 1.0) * (ORDER_BOOST if ordered else 1.0), 3)
+    return dict(g, passed=True, ours=what, demand=dem, depth=seen, value=val, prior=pri, score=score, **({"order": line["order"]} if ordered else {}))
 
 
 def gate(cid: str, with_demand: bool = True) -> list[dict]:
@@ -138,7 +142,8 @@ def gate(cid: str, with_demand: bool = True) -> list[dict]:
         line["gate"] = {k: v for k, v in g.items() if k != "depth"}
         item = {"id": iid, "cluster": cid, "line": line["id"], "ptype": line["ptype"], "question": line["question"], "hunch": bool(line.get("hunch")),
                 "status": "queued" if g["passed"] else "failed:" + g["failed"], "reason": g.get("reason", ""), "score": g.get("score", 0),
-                "gate": g, "map_built": m["built"], "added": items.get(iid, {}).get("added", C.today())}
+                "gate": g, "map_built": m["built"], "added": items.get(iid, {}).get("added", C.today()),
+                **({"order": line["order"]} if line.get("order") else {})}
         if items.get(iid, {}).get("status", "").startswith("skipped"):   # the harvest or the research said no: keep that verdict until the map changes the line
             item["status"], item["reason"] = items[iid]["status"], items[iid].get("reason", "")
         items[iid] = item
@@ -158,6 +163,10 @@ def pick(n: int, cluster: str | None = None) -> list[dict]:
     if cluster:
         return queued[:n]
     tiers = {cid: c.get("tier", "new") for cid, c in C.clusters().items()}
+    out = [i for i in queued if i.get("order")][:n]   # the learning loop's orders first, whatever their cluster's tier (Barry 12-20)
+    if len(out) >= n:
+        return out
+    queued, n, first = [i for i in queued if i not in out], n - len(out), out
     out = []
     for tier, share in TIER_SHARE.items():
         out += [i for i in queued if tiers.get(i["cluster"]) == tier][:max(1, round(n * share)) if n >= 3 else n]
@@ -167,7 +176,7 @@ def pick(n: int, cluster: str | None = None) -> list[dict]:
             break
         if i not in out:
             out.append(i)
-    return out
+    return first + out
 
 
 def recheck_covered(led: dict) -> list[str]:

@@ -15,6 +15,7 @@ import argparse
 import collections
 import datetime as dt
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -191,13 +192,26 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-amazon", action="store_true")
     ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--no-canary", action="store_true", help="skip the citation canary (about 10 minutes of Codex CLI searches)")
     a = ap.parse_args()
     side = side_reads(a.no_amazon)          # Amazon first, so amazon_daily has yesterday before the record reads it
+    canary_flag = None
+    try:   # Barry 12-20: is OpenAI's search still finding our pages (tools/learnloop/citecanary.py)
+        import citecanary as K
+        if not a.no_canary:
+            r = subprocess.run([sys.executable, str(D.ROOT / "tools/learnloop/citecanary.py"), "run"], capture_output=True, text=True, timeout=75 * 60)
+            if r.returncode:
+                side["Citation canary run"] = "failed: " + (r.stderr or r.stdout)[-200:]
+        side["Citation canary"], canary_flag = K.line()
+    except Exception as e:  # noqa: BLE001
+        side["Citation canary"] = f"not read ({e})"
     errors: list = []
     trend, _ = R.run(a.days, errors)
     today = D.pt_today()
     y = D.day_add(today, -1)
     fl = flags(trend, y, errors)
+    if canary_flag:
+        fl.insert(0, canary_flag)
     if "NOT UPDATED" in side.get("Amazon read", ""):   # the dashboard is missing Amazon's day: the run must fix it
         fl.insert(0, "Amazon sales are NOT in the sales dashboard: " + side["Amazon read"][:200])
     s = state()

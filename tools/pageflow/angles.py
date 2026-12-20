@@ -106,7 +106,8 @@ weakest become pages. So:
 - Each needs a product we link (the products list below) that honestly wins it or a clear segment of it; a question
   whose honest pick we cannot link is useless to us.
 - Include the seed question itself only if one angle's finding truly decides it.""",
-        f"## The seed topic (the queued line)\n{q['prompt']}\nWhy it was queued: {q.get('why', '')}",
+        f"## The seed topic (the queued line)\n{q['prompt']}\nWhy it was queued: {q.get('why', '')}"
+        + (f"\n{q['order_brief']}\nKeep every question inside what this order asks for (its products, its brand or its page shape)." if q.get("order_brief") else ""),
         "## What ChatGPT did with the seed question (saved app chat)\n" + A._harvest_text(h)[:20000],
         "## The six angle reports\n" + json.dumps(slim, ensure_ascii=False)[:70000],
         "## Our existing pages in this cluster (/slug | title)\n" + ("\n".join(_our_pages(q["cid"])) or "none"),

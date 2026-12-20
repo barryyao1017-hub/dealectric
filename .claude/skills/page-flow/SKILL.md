@@ -57,8 +57,15 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **Scheduled** as its own Claude task `dealectric-page-flow` (nightly 23:00, `--publish --model opus --until 04:15`),
   kept apart from the cart sweep and the daily update. Barry improves this workflow himself: don't change gates, scores,
   clusters or batch rules inside a page flow run; report what looks wrong as a suggestion. The exception is the learning
-  loop's review (`dealectric-learning-loop`, DLC-454, Barry 12-16): it may change gates, scores, the queue, clusters and
-  the retire rule from what shoppers did, logging each change in `growth/learnings/actions.jsonl`.
+  loop's review (`dealectric-learning-loop`, DLC-454, Barry 12-16): it may change gates, scores and the retire rule
+  from what shoppers did, logging each change in `growth/learnings/actions.jsonl`.
+- **Orders from the learning loop** (Barry 12-20; README "Orders from the learning loop", `tools/pageflow/orders.py`):
+  the loop decides what is built next from each week's traffic and sales and this flow is the only builder. Every run
+  takes the open orders in first (`more`, `shape`, `coverage`, `cluster`, `rework`): ordered clusters are mapped that
+  night with the order in the map prompt, ordered lines skip the "asked" evidence (our own sales are the evidence),
+  score x3 and are picked first, and still pass every other gate. `python3.12 tools/pageflow/orders.py list` shows
+  them and what became of each; a session that wants a page built adds an order or a map line, never a hand-made
+  queue item.
 - **Learnings** (`growth/learnings/LEARNINGS.md`, DLC-454): what our own traffic and sales have taught, refreshed by the
   weekly review. `maps.py` and the compose prompt carry it (`common.learnings_block()`); read it before choosing or
   writing a page by hand too.

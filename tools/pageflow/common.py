@@ -17,7 +17,8 @@ OPTIONS = DATA / "options"
 RUNS = DATA / "runs"
 LEDGER = DATA / "ledger.json"
 QUEUE = DATA / "queue.json"
-PTYPES = ("numbered", "finder", "product")   # the page types the flow builds (Barry 2026-11-27)
+PTYPES = ("numbered", "finder", "product", "shape")   # the page types the flow builds (Barry 2026-11-27); "shape" is a page
+# shape the learning loop ordered as an experiment (orders.py, Barry 2026-12-20): the line's "shape" names it
 
 
 def today() -> str:

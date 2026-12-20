@@ -23,11 +23,57 @@ Claude Fable 5.2:
    the pipeline (Barry 12-16): new pages, reworks, retirements, gates, scores, clusters, records, copy. The project's
    standing rules still hold (CLAUDE.md conventions: honest picks, network or brand codes only, `setfact.py`, the build
    lock), and outward steps keep the consent rules (program applications, brand mail beyond code asks, money).
+   Since 2026-12-20 the review acts on pages, records and clusters **only through orders to the page flow** (below):
+   one job, one owner.
 3. **Every action is logged** in `actions.jsonl` with the data behind it, the effect it expects and the date to judge
    it (14 days or more for a page: OpenAI has to recrawl it). The next review judges the actions that are due.
 
 Everything that builds pages reads `LEARNINGS.md`: the page flow (map research, angle and compose prompts) and
 hand-written pages (the `hand-written-pages` skill).
+
+## Explore and exploit: orders to the page flow (Barry 2026-12-20)
+
+Until 12-20 the loop could only reweight what the site already had, and in two reviews it changed four things. Barry:
+react to each week's traffic and sales with a high level of autonomy, exploit what worked, explore on a quota, and keep
+each job in one workflow. So:
+
+- **One job, one owner.** The loop measures, keeps the lessons and decides what to build. The page flow is the only
+  workflow that builds, reworks and publishes pages, writes their product records and maps clusters. The loop never
+  edits `src/` pages, records, `clusters.json` or the queue; it writes **orders** with
+  `python3.12 tools/pageflow/orders.py add --file <json>` (kinds and fields in that file's docstring), and the next
+  page flow run takes them in (`growth/pageflow/README.md`, "Orders from the learning loop"). Code asks stay with the
+  inbox routine, new brands and their clusters with the brand flow, prices, stock and codes with the store check.
+- **Exploit** (most of a week's orders; the loop states the split, about 70 / 30 to start): `leads.py` turns the 28-day
+  sales and the ledger into leads. **No sale is left out**: a sale matched to one product is a lead for it, a sale
+  several products fit is a lead for every candidate (split between them), a brand-only sale is a brand lead; a miss
+  costs less than a missed opportunity (Barry). Pages starting to draw (14 days old or less with a shopper) and pages
+  that keep drawing are leads too. Each product lead names the shape that worked for it, from its own pages' visits,
+  else its cluster's best type, else the site-wide lesson; most orders are code-only, so that is an inference and the
+  file says what it rests on. Order kind `more`.
+- **Explore** (the rest): a page shape the maps do not hold (`shape`: at least 10 pages, no upper limit, the loop sizes
+  the batch from the evidence), a new category (`cluster`), products we do not list from a brand that sells
+  (`coverage`), and copy changes or paired tests on live pages, for the buy-link handover (`rework`).
+- **Two inputs that show what we lack** (`demand.py`): the demand read (ChatGPT's own searches where we were absent,
+  connector calls that returned nothing, feedback notes, products that sold in no cluster) and the rival read (who is
+  linked on the canary's prompts where we no longer are; `--deep N` has the worker compare page against page).
+- **Experiments are hypotheses.** An explore order gets a `watch.json` entry with `"kind": "experiment"`, `orders`
+  (the order ids), `budget`, `kill_on` (a date) and `graduate_if` (the result that moves the shape into the maps or
+  the lessons), beside the usual `track`. The pack marks the ones that are due; a killed one stays in the file with
+  the reason, so it is not tried blind again. Pages an order produced carry its id in the ledger (`order`), and an
+  ordered shape gets its own page type there (`shape:<name>`), so its visits are read like any other type's.
+- **Nothing honest is bent.** An order says where to look and what shape to try. The flow's gates still decide: sourced,
+  one of ours honestly in the top three, not covered, codes only when cart-tested. An order the map agent cannot fill
+  honestly comes back `failed` or `SHORT` with the reason, which is a result.
+
+## Citation canary (`citecanary.py`, in the daily update since 2026-12-20)
+
+20 fixed plain prompts that linked us 12-13..12-15, asked every morning through the Codex CLI with live web search
+(about 10 minutes, no browser). The number is how many have a page of ours in the search results, read against its own
+trailing week; a fall to 60% of that mean is the day's first flag. On 12-20 the CLI agreed with the ChatGPT app on
+"in the results" for 21 of 29 prompts and on "linked" no better than chance, so citation and buy-link rates stay with
+the app. Until `calibrate_until` in `canary/prompts.json` the first 10 prompts are also asked in the app each morning
+(when no page flow run holds the chats); the review decides from those pairs whether the CLI's number can be trusted,
+and moves the canary to the app if not. Do not swap prompts or the pinned model casually: it resets the baseline.
 
 ## Files
 
@@ -41,6 +87,10 @@ hand-written pages (the `hand-written-pages` skill).
 | `reviews/<day>/pack.md`, `review.md` | The review's input tables and its own write-up | `pack.py`, the review |
 | `actions.jsonl` | `{day, action, why, data, expect, check_on, result}`; `result` filled when judged | the review |
 | `state.json` | `review_every_days`, `last_review` | the review |
+| `reviews/<day>/leads.md`, `leads.json`, `orders-draft.json` | Every sale and every drawing page as a lead; a draft exploit order per cluster | `leads.py` |
+| `reviews/<day>/demand.md`, `rivals.md` | What was asked for that we do not serve; who is linked where we no longer are | `demand.py` |
+| `canary/prompts.json`, `<day>.json`, `trend.jsonl` | The canary's fixed prompts, each day's reading per prompt, one line a day | `citecanary.py` |
+| `growth/pageflow/orders.json` | The orders and what became of each (lines, queued, built pages, what the gates refused) | the review adds; the page flow updates |
 | `cache/` | Price history for sale matching (git-ignored is fine; rebuilt from git) | `attribute.py` |
 
 No order or commission ids anywhere here: the repo is public.

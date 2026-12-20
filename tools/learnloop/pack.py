@@ -58,6 +58,7 @@ def dim_table(trend: dict, y: str, dim: str, top: int, sort_key: str = "score") 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", help="what changed since (default: the last review, else 7 days)")
+    ap.add_argument("--out", help="the review's folder name under reviews/ (default: the Pacific day)")
     a = ap.parse_args()
     today = D.pt_today()
     y = D.day_add(today, -1)
@@ -162,6 +163,30 @@ def main() -> int:
                                               + (f", stopped {r['stopped']}" if r.get("stopped") else "") for r in pf))
     L.append("")
 
+    # --- explore and exploit (Barry 12-20): the orders given to the page flow, the canary, and where the new inputs are
+    try:
+        import orders as OR
+        L += ["## Orders given to the page flow (tools/pageflow/orders.py; open, taken, and the last 28 days' finished ones)",
+              "id | status | mode kind | cluster | what | result", OR.summary(("open", "taken")), "",
+              "Finished or refused:", "\n".join(x for x in OR.summary(("done", "failed", "cancelled")).splitlines()[-40:]), ""]
+    except Exception as e:  # noqa: BLE001
+        L += [f"## Orders: not read ({e})", ""]
+    try:
+        import citecanary as K
+        rows = K.load_trend()[-28:]
+        L += ["## Citation canary (Codex CLI, fixed prompts: a page of ours in OpenAI's search results; app = the calibration chats)"]
+        L += table([[r["day"], r.get("n", ""), r.get("present", ""), r.get("cited", ""), (r.get("app") or {}).get("n", ""),
+                     (r.get("app") or {}).get("present", ""), (r.get("app") or {}).get("linked", ""),
+                     f"{(r.get('app') or {}).get('agree_present', '')}/{(r.get('app') or {}).get('pairs', '')}" if r.get("app") else "",
+                     r.get("skipped") or r.get("app_note") or ""] for r in rows],
+                   ["day", "prompts", "in results", "linked", "app prompts", "app in results", "app linked", "agree", "note"]) + [""]
+    except Exception as e:  # noqa: BLE001
+        L += [f"## Citation canary: not read ({e})", ""]
+    L += ["## Inputs to this review's orders (run after this pack, same --out folder)",
+          "- `python3.12 tools/learnloop/leads.py` -> leads.md (every sale and every drawing page as a lead), orders-draft.json",
+          "- `python3.12 tools/learnloop/demand.py demand` -> demand.md (what was asked for that we do not serve)",
+          "- `python3.12 tools/learnloop/demand.py rivals --deep 3` -> rivals.md (who is linked where we no longer are)", ""]
+
     # --- the loop's own state
     acts = [json.loads(x) for x in (D.LEARN / "actions.jsonl").read_text().splitlines() if x.strip()]
     due = [x for x in acts if not x.get("result") and str(x.get("check_on", "9999")) <= today]
@@ -174,10 +199,15 @@ def main() -> int:
             sums = collections.Counter()
             for e in ev[-28:]:
                 sums.update(e["values"])
-            L.append(f"- {h['id']} (opened {h.get('opened')}): {h['claim']} — last {min(len(ev), 28)} days: "
+            exp = ""
+            if h.get("kind") == "experiment":   # Barry 12-20: an experiment names its orders, its budget, when it is killed and what graduates it
+                due = " DUE: judge it now" if str(h.get("kill_on", "9999")) <= today else ""
+                exp = (f" [EXPERIMENT{due}; orders {', '.join(h.get('orders') or []) or '-'}; budget: {h.get('budget', '?')}; "
+                       f"kill on {h.get('kill_on', '?')} unless: {h.get('graduate_if', '?')}]")
+            L.append(f"- {h['id']} (opened {h.get('opened')}): {h['claim']}{exp} — last {min(len(ev), 28)} days: "
                      + ", ".join(f"{k} {v:g}" for k, v in sums.items()))
     L.append("")
-    out = D.LEARN / "reviews" / today / "pack.md"
+    out = D.LEARN / "reviews" / (a.out or today) / "pack.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(L) + "\n")
     print(f"{out.relative_to(D.ROOT)}: {len(L)} lines, ~{len(out.read_text()) // 4} tokens")

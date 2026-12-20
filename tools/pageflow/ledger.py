@@ -125,6 +125,8 @@ def build(use_d1: bool = True) -> dict:
         flow = g.get("flow") or {}
         if kind in KIND_TYPE:
             ptype, src = KIND_TYPE[kind], "kind"
+        elif flow.get("shape"):   # a shape the learning loop ordered as an experiment (orders.py): its own cell in the scores
+            ptype, src = "shape:" + flow["shape"], "record"
         elif flow.get("ptype") or g.get("ptype"):
             ptype, src = flow.get("ptype") or g["ptype"], "record"
         else:
@@ -137,7 +139,8 @@ def build(use_d1: bool = True) -> dict:
             cl = flow.get("cluster") or (votes.most_common(1)[0][0] if votes else None)
         pub = m.get("published") or added.get(slug) or old.get(slug, {}).get("published") or ""
         row = {"kind": kind, "ptype": ptype, "ptype_src": src, "cluster": cl, "line": flow.get("line"), "title": m.get("topic", ""),
-               "published": pub, "age": C.days_between(pub, today) if pub else None, "products": sorted(pp.get(slug, ()))[:12]}
+               "published": pub, "age": C.days_between(pub, today) if pub else None, "products": sorted(pp.get(slug, ()))[:12],
+               **({"order": flow["order"]} if flow.get("order") else {})}
         if t:
             v, c = t["visits"].get(slug, {}), t["clicks"].get(slug, {})
             row.update(visits=sum(v.values()), v14=_window(v, pub, 14), v28=_window(v, pub, 28),

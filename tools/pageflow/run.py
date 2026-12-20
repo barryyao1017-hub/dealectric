@@ -53,6 +53,7 @@ import maps as M  # noqa: E402
 import propose as P  # noqa: E402
 import retire as R  # noqa: E402
 import angles as AF  # noqa: E402  (angle-first pages, Barry 12-13)
+import orders as O  # noqa: E402  (the learning loop's orders, Barry 12-20)
 
 ROOT = C.ROOT
 ASK_DAYS = 30
@@ -90,8 +91,15 @@ def new_partners(cid: str, m: dict) -> list[str]:
 
 
 def due_clusters(limit: int, only: str | None) -> list[str]:
+    """Clusters whose map is built this run: those the learning loop has an open order for (up to orders.order_maps(),
+    whatever their map's age: the order is in the map prompt), then the ones that are due by age or a new partner."""
     if only:
         return [only]
+    first = O.ordered_clusters()[:O.order_maps()]
+    return first + [c for c in _due_by_age(limit + len(first)) if c not in first][:limit]
+
+
+def _due_by_age(limit: int) -> list[str]:
     due = []
     for cid, c in C.clusters().items():
         m = C.jload(C.MAPS / f"{cid}.json")
@@ -106,6 +114,14 @@ def sense(n_clusters: int, only: str | None, chats: bool = True) -> dict:
     out = {"refreshed": [], "errors": []}
     led = L.build()
     say(f"ledger: {len(led['pages'])} pages" + ("" if led["d1"] else f" (D1 not read: {led['errors']})"))
+    try:   # the learning loop's orders (orders.py): new clusters and reworks first, then the ordered clusters' maps below
+        out["orders"] = {"clusters_added": O.apply_clusters(), "reworks_queued": O.queue_reworks(), "mapped": []}
+        if out["orders"]["clusters_added"] or out["orders"]["reworks_queued"]:
+            say(f"orders: clusters added {out['orders']['clusters_added'] or '-'}; reworks queued {out['orders']['reworks_queued'] or '-'}")
+    except Exception as e:  # noqa: BLE001
+        out["orders"] = {"mapped": []}
+        out["errors"].append(f"orders: {e}")
+    ordered = set(O.ordered_clusters())
     for cid in due_clusters(n_clusters, only):
         o = C.jload(C.OPTIONS / f"{cid}.json")
         if chats and (not o or C.days_between(o["read"], C.today()) >= ASK_DAYS):
@@ -119,6 +135,10 @@ def sense(n_clusters: int, only: str | None, chats: bool = True) -> dict:
             out["errors"].append(f"{cid} map: {m['reason']}")
             continue
         items = P.gate(cid)
+        if cid in ordered:
+            got = O.after_gate(cid, C.jload(C.MAPS / f"{cid}.json") or m, items)
+            out["orders"]["mapped"] += got
+            say(f"{cid}: orders " + "; ".join(f"{g['order']} {g['lines']} lines, {g['queued']} queued" for g in got))
         q = [i for i in items if i["status"] == "queued"]
         out["refreshed"].append({"cluster": cid, "lines": len(m["lines"]), "queued": len(q),
                                  "failed": {k: sum(1 for i in items if i["status"] == "failed:" + k) for k in ("real", "ours", "uncovered", "demand")},
@@ -758,6 +778,11 @@ def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batc
                           **({"error": "; ".join(str(b["error"]) for b in bs if b.get("error"))} if any(b.get("error") for b in bs) else {})}
         q = (C.jload(C.QUEUE) or {"items": []})["items"]
         entry["queue"] = {"queued": sum(1 for i in q if i["status"] == "queued"), "total": len(q)}
+        try:   # what became of the learning loop's orders, for its next review (orders.py)
+            L.build()
+            entry["orders"] = O.progress()
+        except Exception as e:  # noqa: BLE001
+            entry["orders_error"] = str(e)[:300]
         log(entry)
         if publish:   # the log line and the queue as the run left it reach main, where the daily update reads them
             L.build()

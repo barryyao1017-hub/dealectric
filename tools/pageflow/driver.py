@@ -60,6 +60,14 @@ TYPE_RULES = {
   cluster rules list them), each with its source.
 - Rank honestly among the products that have the feature; never bend the ranking toward a product we link. If none
   of the top three can be linked (a product we list, or the exact item on amazon.com), return status "skip" with the reason.""",
+    "shape": """## This page tries a page shape the learning loop ordered as an experiment
+- Why this line: {why}
+- The shape and what it asks of the page are in "Why this page was ordered" below. Follow that brief for the page's
+  form (what it opens with, what its table shows, whether its title names a brand or a model); where the brief is
+  silent, the page rules above hold.
+- Every fact still has its source, every price is read today, and every pick is honest on the question's own terms;
+  never bend a pick toward a product we link. If the page cannot name at least one {noun} we can link (a product we
+  list, or the exact item on amazon.com) that belongs on the question's own terms, return status "skip" with the reason.""",
 }
 
 PRICE_RULES = """## Prices on this page (read {today})
@@ -142,7 +150,9 @@ def _plan_items(picks: list[dict], have: set, qs: list[dict], run: str) -> int:
         qs.append({"qid": f"{folder}--plain", "slug": folder, "item": it["id"], "cid": it["cluster"], "cluster": c["name"], "line": it["line"],
                    "ptype": it["ptype"], "level": "G2", "type": "gap", "mode": "natural", "search": "False", "prompt": line["question"],
                    "why": line.get("why", ""), "notes": line.get("notes", ""), "top3": line.get("top3", []), "ours": line.get("ours", []),
-                   "product": line.get("product") or {}, "score": it["score"], **({"rework_of": it["rework_of"]} if it.get("rework_of") else {})})
+                   "product": line.get("product") or {}, "score": it["score"], **({"rework_of": it["rework_of"]} if it.get("rework_of") else {}),
+                   **{k: v for k, v in (("order", it.get("order") or line.get("order")), ("shape", line.get("shape")),
+                                        ("order_brief", it.get("order_brief") or line.get("order_brief"))) if v}})
         P.set_status(it["id"], "building", run=run)
         added += 1
     return added
@@ -184,7 +194,9 @@ def rules_for(q: dict) -> str:
     top = "; ".join(f"{t['product']} ({t['why']})" for t in q.get("top3") or [])
     notes = ("## Research notes for this question (the cluster map's desk research: leads to check, not facts to copy; read every "
              "price and spec again yourself)\n" + (q.get("notes") or "") + (f"\nThe map's top three for this line: {top}" if top else ""))
-    return "\n\n".join(x for x in [cluster, kind, notes, _unlisted(q["cid"]), PRICE_RULES.format(today=C.today())] if x)
+    order = ("## Why this page was ordered (the learning loop, from our own traffic and sales; a lead for what to cover and how, "
+             "never a reason to rank a product higher)\n" + q["order_brief"]) if q.get("order_brief") else ""
+    return "\n\n".join(x for x in [cluster, kind, order, notes, _unlisted(q["cid"]), PRICE_RULES.format(today=C.today())] if x)
 
 
 _REG: dict[str, dict] = {}
@@ -196,7 +208,8 @@ def register(run: str) -> list[str]:
         if q["ptype"] not in TYPE_RULES:
             continue
         _REG[q["slug"]] = q
-        flow = {"cluster": q["cid"], "line": q["line"], "ptype": q["ptype"], "run": run}
+        flow = {"cluster": q["cid"], "line": q["line"], "ptype": q["ptype"], "run": run,
+                **{k: q[k] for k in ("order", "shape") if q.get(k)}}   # the ledger reads these, so the loop can judge an order by its pages
         if q.get("parent"):   # angle-first (Barry 12-13): a page picked from a seed's probes
             flow.update(family=q["parent"], angle=q.get("lead"))
         elif AF.is_af(run) and q["ptype"] != "product":
