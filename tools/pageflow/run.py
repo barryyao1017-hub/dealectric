@@ -115,9 +115,10 @@ def sense(n_clusters: int, only: str | None, chats: bool = True) -> dict:
     led = L.build()
     say(f"ledger: {len(led['pages'])} pages" + ("" if led["d1"] else f" (D1 not read: {led['errors']})"))
     try:   # the learning loop's orders (orders.py): new clusters and reworks first, then the ordered clusters' maps below
-        out["orders"] = {"clusters_added": O.apply_clusters(), "reworks_queued": O.queue_reworks(), "mapped": []}
-        if out["orders"]["clusters_added"] or out["orders"]["reworks_queued"]:
-            say(f"orders: clusters added {out['orders']['clusters_added'] or '-'}; reworks queued {out['orders']['reworks_queued'] or '-'}")
+        out["orders"] = {"clusters_added": O.apply_clusters(), "reworks_queued": O.queue_reworks(), "searches_queued": O.queue_searches(), "mapped": []}
+        if out["orders"]["clusters_added"] or out["orders"]["reworks_queued"] or out["orders"]["searches_queued"]:
+            say(f"orders: clusters added {out['orders']['clusters_added'] or '-'}; reworks queued {out['orders']['reworks_queued'] or '-'}; "
+                f"searches queued {out['orders']['searches_queued'] or '-'}")
     except Exception as e:  # noqa: BLE001
         out["orders"] = {"mapped": []}
         out["errors"].append(f"orders: {e}")

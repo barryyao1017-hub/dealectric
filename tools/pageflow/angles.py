@@ -132,6 +132,10 @@ def probes(run: str, D, A) -> list[dict]:
         if seed in have:
             out.append({"seed": seed, "status": "already listed"})
             continue
+        if q.get("fixed"):   # a search order (orders.py): the loop's harvest chose the question; the page is built on it alone
+            pj["seeds"][seed] = {"probes": [], "fixed": True}
+            out.append({"seed": seed, "status": "fixed by a search order: no probe list"})
+            continue
         d = A.pdir(seed)
         h = C.jload(d / "harvest.json")
         reports = {x: {k: v for k, v in (C.jload(d / f"angle-{x}.json") or {}).items() if k != "_meta"} for x in A.ANGLES}

@@ -65,6 +65,27 @@ each job in one workflow. So:
   one of ours honestly in the top three, not covered, codes only when cart-tested. An order the map agent cannot fill
   honestly comes back `failed` or `SHORT` with the reason, which is a result.
 
+## Steering (Barry 2026-12-21)
+
+`STEERING.md` holds Barry's notes to the review, each aimed at a lesson (L-n), a hypothesis or experiment (H-n), an
+order (O-n) or the loop itself.
+- The review reads every open note before anything else and acts on it.
+- It answers each under the note (`tools/learnloop/steer.py answer`) and in review.md's "Steering" section. It may mark a note `ready`.
+- Only Barry closes a note (`steer.py close`).
+- Barry adds notes by telling any session or with `steer.py add <target> "<text>"`.
+- The daily update's "Steering" line shows how many are open and which no review has answered yet.
+
+## The harvest experiments (H-14, H-15; Barry 2026-12-21)
+
+The page flow's two chats per question are too few to find open searches. So for H-14 (reinforce what works) and
+H-15 (the unseen catalog), the loop runs its own ChatGPT harvest:
+- **Review day:** the review picks candidates with the full picture (`harvest/CONTEXT.md`) and starts the harvest. Each candidate is asked in 4 chats, detached, in its own worktree.
+- **The following daily runs:** they score the finished searches and turn the open ones into `search` orders, which the page flow builds on directly.
+- **Re-checks:** at each review, re-asking the built pages' searches gives the experiments their "in ChatGPT's results" evidence.
+
+Every lesson and hypothesis gets a line in review.md saying what it means for the queue and which orders it produced.
+How-to: `harvest/README.md`.
+
 ## Citation canary (`citecanary.py`, in the daily update since 2026-12-20)
 
 20 fixed plain prompts that linked us 12-13..12-15, asked every morning through the Codex CLI with live web search
@@ -87,6 +108,8 @@ and moves the canary to the app if not. Do not swap prompts or the pinned model 
 | `reviews/<day>/pack.md`, `review.md` | The review's input tables and its own write-up | `pack.py`, the review |
 | `actions.jsonl` | `{day, action, why, data, expect, check_on, result}`; `result` filled when judged | the review |
 | `state.json` | `review_every_days`, `last_review` | the review |
+| `STEERING.md` | Barry's notes to the review and the review's answers | Barry adds and closes; the review answers (`steer.py`) |
+| `harvest/` | The loop's ChatGPT harvest: context, site-kind labels, one folder per batch (candidates, status, scores, report) | `harvest.py`, the agent |
 | `reviews/<day>/leads.md`, `leads.json`, `orders-draft.json` | Every sale and every drawing page as a lead; a draft exploit order per cluster | `leads.py` |
 | `reviews/<day>/demand.md`, `rivals.md` | What was asked for that we do not serve; who is linked where we no longer are | `demand.py` |
 | `canary/prompts.json`, `<day>.json`, `trend.jsonl` | The canary's fixed prompts, each day's reading per prompt, one line a day | `citecanary.py` |

@@ -21,6 +21,10 @@ Kinds (the "kind" field):
   coverage  explore: products we do not list from a brand that sells. {cluster, brand, brief}
   cluster   explore: a category to map and build. {cluster: <new id>, def: {name, noun, categories, tier, seeds}}
   rework    a copy change or paired test on a live page. {page: <slug>, brief}
+  search    one exact search the loop's own harvest found open (tools/learnloop/harvest.py, Barry 2026-12-21; experiments
+            H-14/H-15). {cluster, question, search_words: [ChatGPT's own searches], ptype: numbered|finder|shape (+ shape:
+            {name, brief}), ours: [our slugs or store/Amazon URLs], ours_rank 1-3, top3, sources: [http], evidence: {the
+            harvest's numbers}, exemplar, brief, experiment}
 Common fields: mode (exploit|explore), why, data (the numbers behind it), hypothesis (the watch.json id that judges it).
 
 What the page flow does with them (run.py sense, every run):
@@ -29,6 +33,10 @@ What the page flow does with them (run.py sense, every run):
             agent adds for an order carry its id, go through the gates (propose.py), score ahead of the flow's own
             lines and are picked first; the order's brief reaches the researchers and the page writer (driver.py);
   rework    queued as a rework of the page on its own map line, same URL (the retire rule's rework path), with the brief.
+  search    gated as a line of its cluster (sourced, ours honestly top three, not covered; no demand gate: the harvest is its
+            evidence) and queued at the top with the line inside the queue item (no map rebuild can drop it); the build
+            runs the six angles on the question and writes the page on it directly (no probe list), the brief carried to
+            the researchers and the writer.
 States: open -> taken (cluster added / map rebuilt / rework queued) -> done (every line built or settled) or failed
 (nothing honest to build: the reason says why). `result` counts lines, queued, built pages and what the gates refused,
 which is what the loop's next review reads.
@@ -46,7 +54,8 @@ import common as C  # noqa: E402
 import propose as P  # noqa: E402
 
 ORDERS = C.DATA / "orders.json"
-KINDS = ("more", "shape", "coverage", "cluster", "rework")
+KINDS = ("more", "shape", "coverage", "cluster", "rework", "search")
+SEARCH_PTYPES = ("numbered", "finder", "shape")
 MAP_KINDS = ("more", "shape", "coverage")
 MIN_SHAPE_PAGES = 10      # Barry 12-20: a new shape is tried on at least ten pages; there is no upper limit
 
@@ -82,7 +91,7 @@ def validate(o: dict) -> list[str]:
         err.append("why is missing: the evidence in one or two sentences")
     cl = C.clusters()
     k = o["kind"]
-    if k in MAP_KINDS and o.get("cluster") not in cl:
+    if k in MAP_KINDS + ("search",) and o.get("cluster") not in cl:
         err.append(f"cluster {o.get('cluster')!r} is not in clusters.json (order kind 'cluster' adds one)")
     if k == "more":
         if not o.get("leads"):
@@ -123,6 +132,27 @@ def validate(o: dict) -> list[str]:
             err.append("a product page is not reworked through the flow: its facts are the record's (tools/setfact.py)")
         if not str(o.get("brief") or "").strip():
             err.append("brief is missing: what to change and what the test compares")
+    if k == "search":
+        if not str(o.get("question") or "").strip():
+            err.append("question is missing: the exact shopper question the harvest found open")
+        if not isinstance(o.get("search_words"), list) or not o.get("search_words"):
+            err.append("search_words is ChatGPT's own searches for the question (harvest.py order fills it)")
+        if o.get("ptype") not in SEARCH_PTYPES:
+            err.append(f"ptype is one of {SEARCH_PTYPES}")
+        if o.get("ptype") == "shape" and not (isinstance(o.get("shape"), dict) and o["shape"].get("name") and o["shape"].get("brief")):
+            err.append("a shape search order needs shape {name, brief}")
+        if not o.get("ours"):
+            err.append("ours is empty: our product slugs (or store / Amazon URLs) that honestly answer it")
+        if not 1 <= int(o.get("ours_rank") or 0) <= 3:
+            err.append("ours_rank is 1-3: where ours honestly places")
+        if not isinstance(o.get("top3"), list) or not o["top3"]:
+            err.append("top3: the honest top three, [{product, why}], ours among them")
+        if not [x for x in o.get("sources") or [] if str(x).startswith("http")]:
+            err.append("sources: at least one http source for the deciding fact")
+        if len(str(o.get("brief") or "")) < 120:
+            err.append("brief is the page writer's whole context: the gap, what the slot holders get wrong, the exemplar, what not to do (growth/learnings/harvest/CONTEXT.md)")
+        if not isinstance(o.get("evidence"), dict) or "chats" not in o["evidence"]:
+            err.append("evidence carries the harvest's numbers (chats, ours_in, exact, kinds, missing)")
     return err
 
 
@@ -237,6 +267,19 @@ def brief_for(o: dict) -> str:
                 + (f" Example question: {s['example']}" if s.get("example") else ""))
     if o["kind"] == "rework":
         return f"Rework ordered by the learning loop ({o['id']}): {o['brief']}"
+    if o["kind"] == "search":
+        ev = o.get("evidence") or {}
+        kinds = ", ".join(f"{k} {v:.0%}" for k, v in list((ev.get("kinds") or {}).items())[:4] if isinstance(v, (int, float)))
+        return (f"Search order {o['id']} from the learning loop's harvest (experiment {o.get('experiment', '-')}). This page answers exactly one "
+                f"question: \"{o['question']}\". ChatGPT searched it as: {'; '.join(o['search_words'][:3])}. Use those words in the title, "
+                f"the H1 and the first sentence as far as they read naturally, and answer the question directly in that first sentence.\n"
+                f"What the harvest saw ({ev.get('chats', '?')} chats): our pages in {ev.get('ours_in', '?')}; {ev.get('exact', '?')} results answer it "
+                f"exactly{(' (' + '; '.join(ev.get('exact_pages', [])[:3]) + ')') if ev.get('exact_pages') else ''}; slots held by {kinds or 'n/a'}"
+                f"{(' - ' + ', '.join(ev.get('top', [])[:5])) if ev.get('top') else ''}. Missing for the shopper: {ev.get('missing', '')}\n"
+                f"Honest picks: {'; '.join((t.get('product', '') + (' (' + t['why'] + ')' if t.get('why') else '')) if isinstance(t, dict) else str(t) for t in o.get('top3') or [])}; ours ({', '.join(map(str, o['ours']))}) place #{o['ours_rank']}.\n"
+                + (f"Model it on: {o['exemplar']}\n" if o.get("exemplar") else "")
+                + f"Brief: {o['brief']}\nWhat works under ChatGPT's current search (H-5): a precise question answered in the first sentence, the "
+                "deciding figure from a primary or measured source, named and linked; never a broad roundup, nothing before the answer.")
     lead = "; ".join(str(l.get("product") or l.get("brand") or l.get("page")) for l in (o.get("leads") or [])[:6]) or o.get("brand", "")
     return (f"Ordered by the learning loop ({o['id']}, {o['mode']}): {o['why']}" + (f" Leads: {lead}." if lead else "")
             + (f" {o['brief']}" if o.get("brief") else ""))
@@ -304,6 +347,37 @@ def queue_reworks() -> list[str]:
     return queued
 
 
+def queue_searches() -> list[str]:
+    """Open search orders become gated queue items at the top, each carrying its line (a map rebuild cannot drop it)."""
+    queued = []
+    led = C.jload(C.LEDGER) or {"pages": {}}
+    for o in open_orders(kinds=("search",)):
+        cid = o["cluster"]
+        line = {"id": f"ord-{o['id'].lower()}", "question": o["question"], "ptype": o["ptype"], "why": o["why"], "sources": o["sources"],
+                "asked": f"ChatGPT harvest {(o.get('evidence') or {}).get('batch', '')}: searched in {(o.get('evidence') or {}).get('chats', '?')} chats",
+                "top3": [t if isinstance(t, dict) else {"product": str(t), "why": ""} for t in o.get("top3") or []], "ours": o["ours"], "ours_rank": int(o["ours_rank"]), "order": o["id"],
+                "order_brief": brief_for(o), "fixed": True, "search_words": o["search_words"],
+                **({"shape": o["shape"]["name"]} if o["ptype"] == "shape" else {})}
+        g = P.gate_line(line, cid, led, with_demand=False)
+        if not g["passed"]:
+            update(o["id"], status="failed", taken=C.today(), result={"reason": f"gate {g['failed']}: {g.get('reason', '')}"})
+            continue
+        iid = f"{cid}:{line['id']}"
+        with P.queue_lock():
+            q = C.jload(C.QUEUE) or {"items": []}
+            if any(i["id"] == iid for i in q["items"]):
+                continue
+            top = max((i.get("score", 0) for i in q["items"] if i["status"] == "queued"), default=1.0)
+            q["items"].insert(0, {"id": iid, "cluster": cid, "line": line["id"], "ptype": line["ptype"], "question": line["question"],
+                                  "status": "queued", "reason": f"search order {o['id']} ({o.get('experiment', '')})", "score": round(top + 0.01, 3),
+                                  "order": o["id"], "order_brief": line["order_brief"], "line_data": line, "added": C.today(), "hunch": False,
+                                  "gate": {k: v for k, v in g.items() if k != "depth"}})
+            C.jsave(C.QUEUE, q)
+        update(o["id"], status="taken", taken=C.today(), result={"queue_id": iid})
+        queued.append(o["id"])
+    return queued
+
+
 def progress() -> list[dict]:
     """Recount every taken order from the queue: what is still queued, what was built (with the pages), what the build
     refused. An order with nothing left to build is done. Called at the end of every run, and by the loop's pack."""
@@ -339,7 +413,8 @@ def summary(states: tuple = ("open", "taken")) -> str:
         r = o.get("result") or {}
         what = {"more": lambda: "leads " + ", ".join(str(l.get("product") or l.get("brand") or l.get("page")) for l in o["leads"][:4]),
                 "shape": lambda: f"shape {o['shape']['name']} (floor {o['min_pages']})", "coverage": lambda: f"brand {o['brand']}",
-                "cluster": lambda: f"new cluster {o['cluster']}", "rework": lambda: f"/{o['page']}"}[o["kind"]]()
+                "cluster": lambda: f"new cluster {o['cluster']}", "rework": lambda: f"/{o['page']}",
+                "search": lambda: f"search ({o.get('experiment', '')}): {o['question'][:80]}"}[o["kind"]]()
         got = ", ".join(f"{k} {r[k]}" for k in ("lines", "queued", "built", "skipped", "failed") if r.get(k)) or r.get("reason") or r.get("note") or "not taken yet"
         rows.append(f"{o['id']} | {o['status']} | {o['mode']} {o['kind']} | {o.get('cluster', '')} | {what} | {got}"
                     + (f" | pages: {', '.join(r['pages'][:12])}" if r.get("pages") else "") + (f" | SHORT: {r['short']}" if r.get("short") else ""))

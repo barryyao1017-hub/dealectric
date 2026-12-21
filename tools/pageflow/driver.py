@@ -140,8 +140,8 @@ def _plan_items(picks: list[dict], have: set, qs: list[dict], run: str) -> int:
     added = 0
     for it in picks:
         have.add(it["id"])
-        m = C.jload(C.MAPS / f"{it['cluster']}.json")
-        line = next((l for l in m["lines"] if l["id"] == it["line"]), None)
+        m = C.jload(C.MAPS / f"{it['cluster']}.json") or {"lines": []}
+        line = it.get("line_data") or next((l for l in m["lines"] if l["id"] == it["line"]), None)   # a search order carries its line
         if line is None:   # the map was rebuilt since the line was gated and no longer has it (12-06: its product got a record)
             P.set_status(it["id"], "failed:gone", reason=f"line no longer in the {it['cluster']} map built {m.get('built', '?')}")
             continue
@@ -152,7 +152,8 @@ def _plan_items(picks: list[dict], have: set, qs: list[dict], run: str) -> int:
                    "why": line.get("why", ""), "notes": line.get("notes", ""), "top3": line.get("top3", []), "ours": line.get("ours", []),
                    "product": line.get("product") or {}, "score": it["score"], **({"rework_of": it["rework_of"]} if it.get("rework_of") else {}),
                    **{k: v for k, v in (("order", it.get("order") or line.get("order")), ("shape", line.get("shape")),
-                                        ("order_brief", it.get("order_brief") or line.get("order_brief"))) if v}})
+                                        ("order_brief", it.get("order_brief") or line.get("order_brief")),
+                                        ("fixed", line.get("fixed")), ("search_words", line.get("search_words"))) if v}})
         P.set_status(it["id"], "building", run=run)
         added += 1
     return added

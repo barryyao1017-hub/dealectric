@@ -1451,8 +1451,8 @@
    "id": "H-5",
    "opened": "2026-12-19",
    "status": "open",
-   "claim": "The fall in ChatGPT shoppers from 2026-12-17 (tagged landings 26-40 a day 12-12..12-16, then 13 and 5) is ChatGPT's search returning our pages less often, not a fault of ours: its live reads of us held (156 and 178 a day), other platforms held, pages answered 200. Retest 12-19 of the 34 plain prompts that linked a Dealectric page 12-13..12-15 (29 asked): gpt-6-2 linked us in 8 of 23 (35%) and left us out of its results in 8 (35%); the same kind of repeat 3-10 days apart had linked us 15 of 20 times (75%) and dropped us 2 of 20 (10%). Its result lists grew (median 32 results against 25.5). A 'gpt-instant-fallback' model answered for ~30 minutes on 12-19 (06:39-07:09 UTC, the page flow's chats too) and did no better (2 of 6).",
-   "test": "ChatGPT visitors return to 20+ a day and a rerun of the same 34 prompts goes back above 60% linked without a change of ours: then it was a passing search change. If both stay low into January: find which domains took our places in the result lists (run folder growth/evals/runs/2026-12-19-quiet-retest-fallback against the 12-13..12-15 harvests) and whether OpenAI's stored copies of the dropped pages are still current (DLC-472).",
+   "claim": "The fall in ChatGPT shoppers from 2026-12-17 (tagged landings 26-40 a day 12-12..12-16, then 13 and 5) is ChatGPT's search returning our pages less often, not a fault of ours: its live reads of us held (156 and 178 a day), other platforms held, pages answered 200. Retest 12-19 of the 34 plain prompts that linked a Dealectric page 12-13..12-15 (29 asked): gpt-6-2 linked us in 8 of 23 (35%) and left us out of its results in 8 (35%); the same kind of repeat 3-10 days apart had linked us 15 of 20 times (75%) and dropped us 2 of 20 (10%). Its result lists grew (median 32 results against 25.5). A 'gpt-instant-fallback' model answered for ~30 minutes on 12-19 (06:39-07:09 UTC, the page flow's chats too) and did no better (2 of 6). 12-21 (Barry: a hypothesis, not a lesson): the 66 pinned searches of Nov 1-22 re-run with the identical prompt show the search itself changed: independent sites 50% -> 23% of results (51 searches down, 8 up), major publications 12% -> 8%, papers/government/PDF manuals 2% -> 25%, makers 19% -> 25%, retailers 10% -> 13%, results per search 21 -> 32; dealectric.com in 13 of the 62 non-Black-Friday searches, down from 21. Pages answering one exact spec question kept #1; broad crowded lines fell out (best-2kwh-power-station-for-rv lost all 6, though crawled 12-20). The developer API showed no shift. Run folder growth/evals/runs/2026-12-21-index-shift/ (was L-15 for a few hours). H-14 and H-15 test what to do about it.",
+   "test": "ChatGPT visitors return to 20+ a day and a rerun of the same 34 prompts goes back above 60% linked without a change of ours: then it was a passing search change. If both stay low into January: find which domains took our places in the result lists (run folder growth/evals/runs/2026-12-19-quiet-retest-fallback against the 12-13..12-15 harvests) and whether OpenAI's stored copies of the dropped pages are still current (DLC-472). Monthly (next 2027-01-21): re-run the 66 searches (run folder README: pin_rerun.py pinned-<date>, classify.py, analyze.py pinned-<date>); independent sites back near half of the results means the change passed, and H-14/H-15's results are then read against the search they were built for.",
    "track": [
     {
      "dim": "platform",
@@ -2701,6 +2701,49 @@
     }
    ],
    "evidence": []
+  },
+  {
+   "id": "H-14",
+   "opened": "2026-12-21",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [],
+   "budget": "about 50 pages from 'search' orders (Barry 12-21: a sample large enough to read); no upper limit",
+   "kill_on": "2027-02-07",
+   "graduate_if": "of the pages built on its orders that OpenAI has fetched and that are 14+ days old, at least half are in ChatGPT's results for their own search in at least half of the re-check chats, and they draw at least as many visits a page as their clusters' numbered pages of the same age; then the harvest and 'search' orders become a standing weekly step and a lesson",
+   "claim": "Under the search ChatGPT has run since ~12-17 (H-5), reinforcing what works by building on precise shopper questions whose ChatGPT results are weak, found by a thorough harvest (4+ chats a search), gets our pages into the results and draws shoppers where the page flow's own 2-chat picks no longer do. Candidates: the searches we lost (index-shift run, 12-10..16 harvests), ChatGPT's own searches where we were absent (demand.md), the canary's lost prompts, and new precise questions around the products that sell and the pages that draw. Searches come from the learning loop's own harvest (tools/learnloop/harvest.py; growth/learnings/harvest/README.md and CONTEXT.md): each candidate asked in 4 plain ChatGPT chats, scored for our presence, the results that answer the exact question and the kinds of sites holding the slots; an open search becomes a 'search' order (tools/pageflow/orders.py) the page flow builds on directly, with the harvest's evidence and the exemplar in its brief.",
+   "test": "harvest.py recheck H-14 at each review: presence in ChatGPT's results for each built page's own search (3 chats); ledger visits for the pages (order ids) against their clusters' numbered pages of the same age; sales of their products. Comparison: the page flow's own pages built the same weeks.",
+   "track": [
+    {
+     "dim": "platform",
+     "key": "chatgpt",
+     "measure": "visitors"
+    },
+    {
+     "dim": "platform",
+     "key": "chatgpt",
+     "measure": "sales"
+    }
+   ]
+  },
+  {
+   "id": "H-15",
+   "opened": "2026-12-21",
+   "status": "open",
+   "kind": "experiment",
+   "orders": [],
+   "budget": "about 50 pages from 'search' orders for products and brands no shopper saw; no upper limit",
+   "kill_on": "2027-02-07",
+   "graduate_if": "of the pages built on its orders that OpenAI has fetched and that are 14+ days old, at least 40% are in ChatGPT's results for their own search in at least half of the re-check chats, and products with no visitor in the 28 days before their page get visitors through it; then unseen-catalog harvests become part of the standing weekly step. Sales are recorded, not required (L-2: products without an own code rarely sell even when seen)",
+   "claim": "Most of the catalog is unseen: in the 28 days to 12-18, 1,297 of 1,495 listed products and 154 of 231 brands had no visitor on their own page and no sale. Many are hidden, not unwanted: for each, there are precise shopper questions where it is honestly a top pick and ChatGPT's results are weak, and a page built on such a search makes it visible. A product with no honest winning question is a catalog finding (not competitive), recorded, not built. Brands with an own Dealectric code first (L-2), then the bigger ticket. Searches come from the learning loop's own harvest (tools/learnloop/harvest.py; growth/learnings/harvest/README.md and CONTEXT.md): each candidate asked in 4 plain ChatGPT chats, scored for our presence, the results that answer the exact question and the kinds of sites holding the slots; an open search becomes a 'search' order (tools/pageflow/orders.py) the page flow builds on directly, with the harvest's evidence and the exemplar in its brief.",
+   "test": "harvest.py recheck H-15 at each review (as H-14); first visitors to the products of its pages (ledger and trend by product) against their 28 days before; the list of products with no honest winning question.",
+   "track": [
+    {
+     "dim": "platform",
+     "key": "chatgpt",
+     "measure": "visitors"
+    }
+   ]
   }
  ]
 }
