@@ -15820,6 +15820,23 @@ PRODUCTS = [
  "ship_notes": ['On 2026-12-21, Creality US showed Add to Cart. The directly opened listing still displayed an elapsed Dec 17–19 shipping estimate.'],
  "caveats": ['The UW-03 subtotal covers post-processing for small parts. Check the wash and cure envelopes separately for large one-piece prints.']},
 
+{"slug": 'evdance-level-2-nema-14-30-24a-nacs-wifi',
+ "brand": 'EVDANCE',
+ "program": 'awin:evdance',
+ "category": 'ev-charger',
+ "name": 'EVDANCE Level 2 NEMA 14-30 24A NACS Portable EV Charger, Wi-Fi',
+ "model": 'EV-100-0143',
+ "url": 'https://www.evdances.com/products/evdance-level-2-nema-14-30-24a-tesla-portable-ev-charger?variant=51350701506882',
+ "price": 239.95,
+ "verified": '2026-12-21',
+ "specs": [('US store variant', 'ETL Listed / Wi-Fi Enabled, 51350701506882'), ('Vehicle connector', 'NACS'), ('Outlet plug', 'NEMA 14-30'), ('Maximum output', '24 A at 240 V, 5.76 kW'), ('Cable', '25 ft advertised'), ('Operating temperature', '−22°F to 122°F, per EVDANCE')],
+ "warranty": '12 months',
+ "returns": '30 days under EVDANCE’s return policy',
+ "summary": 'A portable NACS charger with a direct NEMA 14-30 plug and Wi-Fi.',
+ "fit": 'For a NACS car and a verified four-prong 30 A dryer circuit when you want app control.',
+ "ship_notes": ['Available to order with free US standard shipping advertised on 2026-12-21.'],
+ "caveats": ['The maker gives one cable length. Check the vehicle-side reach if the parking route is close to 25 ft.', 'The supplied cart test covers the Plug & Play variant. The Wi-Fi row uses the maker’s displayed price.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
