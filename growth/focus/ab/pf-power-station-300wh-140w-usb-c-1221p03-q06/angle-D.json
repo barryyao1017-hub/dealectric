@@ -1,0 +1,176 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Jackery caps the Explorer 100D at 100 W on both input and output when a 140 W USB-C charger refills it while it powers another device.",
+ "standout": 2,
+ "standout_why": "The cited Jackery Explorer 300D FAQ gives per-port profiles and says the 300D supports pass-through charging. EcoFlow's TRAIL page gives port and station limits. Macworld and thisWATT discuss the 140 W laptop breakpoint. None of those pages gives the Explorer 100D's 100 W pass-through cap. The cap changes the pick for someone who wants full-speed laptop charging while refilling the station. All four pages were read on 2026-12-21. https://faq.jackery.com/hc/en-us/articles/52303653927835-Explorer-300D-Basic-Information https://www.ecoflow.com/us/trail-series https://www.macworld.com/article/3021841/best-portable-power-stations-2.html https://thiswatt.com/guides/portable-power-stations-for-laptops",
+ "decides": "For one compatible laptop on battery power, the EcoFlow TRAIL 200 DC meets the 140 W requirement through USB-C1, provided the shopper can buy it. For a 288 Wh USB-C-only option, the Anker SOLIX C300 DC has an explicit 28 V/5 A output profile and a published power-sharing table. The FOSSiBOT FDC300's conflicting protocol labels give the Anker stronger documentation for this use. For a household outlet and a built-in 140 W cable, the BLUETTI Elite 30 mini qualifies, and its manual directs laptop users to select Output Only. Leave the Explorer 100D off the shortlist if the laptop must get 140 W while the station recharges from a 140 W USB-C adapter. Dealectric did not test these units.",
+ "candidates": [
+  "EcoFlow TRAIL 200 DC",
+  "EcoFlow TRAIL 300 DC",
+  "Anker SOLIX C300 DC",
+  "Anker SOLIX C300X DC",
+  "FOSSiBOT FDC300",
+  "BLUETTI Elite 30 mini",
+  "BLUETTI Elite 30 V2",
+  "Jackery Explorer 300D",
+  "Jackery Explorer 100D"
+ ],
+ "findings": [
+  {
+   "product": "Jackery Explorer 100D",
+   "label": "USB-C pass-through cap",
+   "value": "100 W maximum input and 100 W maximum output",
+   "source": "https://www.jackery.com/products/jackery-explorer-100d-portable-power-station",
+   "source_title": "Jackery Explorer 100D Portable Power Station",
+   "read": "2026-12-21",
+   "note": "Jackery's FAQ specifies this limit while a 140 W PD charger feeds the station and the station powers other devices. USB-C1 accepts input and supplies output. USB-C2 supplies output."
+  },
+  {
+   "product": "general",
+   "label": "Standard USB-C fast-charge breakpoint",
+   "value": "140 W at 28 V × 5 A",
+   "source": "https://usb.org/usb-charger-pd",
+   "source_title": "USB Charger (USB Power Delivery)",
+   "read": "2026-12-21",
+   "note": "USB-IF identifies 28 V as the fixed-voltage step that enables 140 W. The preceding 20 V × 5 A profile tops out at 100 W. The station, cable and laptop charging path must support the higher profile."
+  },
+  {
+   "product": "general",
+   "label": "16-inch MacBook Pro fast-charge path",
+   "value": "140 W adapter with USB-C to MagSafe 3, or with a 240 W USB-C cable on November 2023 and later models",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-21",
+   "note": "Apple lists these combinations with its own 140 W adapter. The model date matters if the shopper plans to plug a station's built-in USB-C cable directly into the Mac."
+  },
+  {
+   "product": "EcoFlow TRAIL 200 DC",
+   "label": "USB-C output by port",
+   "value": "USB-C1 140 W at 28 V/5 A, USB-C2 100 W at 20 V/5 A",
+   "source": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/upload/1752808238764/EcoFlow%20TRAIL%20200%20DC%20%26%20EcoFlow%20TRAIL%20300%20DC_User%20Manual_global_V1.0.pdf",
+   "source_title": "EcoFlow TRAIL 200 DC and TRAIL 300 DC User Manual",
+   "read": "2026-12-21",
+   "note": "EcoFlow's output table identifies USB-C1 as the port for the full 140 W."
+  },
+  {
+   "product": "EcoFlow TRAIL 200 DC",
+   "label": "Retailer price and availability",
+   "value": "$99.00, temporarily out of stock",
+   "source": "https://www.bhphotovideo.com/c/product/1925467-REG/ecoflow_ef_trail200_usamz_n_trail_200_dc_portable.html/overview",
+   "source_title": "EcoFlow TRAIL-Series 200 DC Portable Power Station, B&H",
+   "read": "2026-12-21",
+   "note": "This is the standalone 192 Wh unit at the retailer ChatGPT showed."
+  },
+  {
+   "product": "EcoFlow TRAIL 300 DC",
+   "label": "USB-C output by port",
+   "value": "140 W at 28 V/5 A per USB-C port",
+   "source": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/upload/1752808238764/EcoFlow%20TRAIL%20200%20DC%20%26%20EcoFlow%20TRAIL%20300%20DC_User%20Manual_global_V1.0.pdf",
+   "source_title": "EcoFlow TRAIL 200 DC and TRAIL 300 DC User Manual",
+   "read": "2026-12-21",
+   "note": "The 288 Wh model lists the 28 V profile on both USB-C outputs. These are per-port ratings."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "USB-C output with other ports in use",
+   "value": "140 W + 140 W on USB-C2 and USB-C3 alone, 100 W + 140 W on those ports when USB-C1 is also in use",
+   "source": "https://dccf75d8gej24.cloudfront.net/documents/TEM_A1726_V1_EN_UM_Web_20240913.pdf",
+   "source_title": "Anker SOLIX C300 DC A1726 User Guide",
+   "read": "2026-12-21",
+   "note": "Anker lists 28 V/5 A on both high-power ports. With all three high-power USB-C ports occupied, C1/C2/C3 are allocated 30 W/100 W/140 W."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "Retailer price and availability",
+   "value": "$229.99, available to order",
+   "source": "https://www.bestbuy.com/product/anker-solix-c300-dc-portable-power-station-288wh90000mah-300w-generator-power-bank-station-for-outdoor-camping-emergency-288-wh-capacity-dark-gray/JJ858RSLZV",
+   "source_title": "Anker SOLIX C300 DC Portable Power Station, Best Buy",
+   "read": "2026-12-21",
+   "note": "Best Buy's main offer showed shipping the next day for its displayed location. The listing is the standalone dark gray 288 Wh DC unit, SKU 6693106."
+  },
+  {
+   "product": "Anker SOLIX C300X DC",
+   "label": "Measured energy delivered at the 140 W USB-C profile",
+   "value": "273.08 Wh at 28 V/5 A",
+   "source": "https://techtest.org/anker-solix-c300x-dc-im-test-die-dc-only-schwester-der-solix-c300-mit-140-w-usb-c/",
+   "source_title": "Anker SOLIX C300X DC im Test, Techtest",
+   "read": "2026-12-21",
+   "note": "Michael Barton measured the C300X DC over USB-C. Anker's C300 DC is a separate model, so the measured Wh belong to the C300X DC."
+  },
+  {
+   "product": "FOSSiBOT FDC300",
+   "label": "USB-C protocol in the maker's manual",
+   "value": "140 W maximum per main USB-C output, with PD 3.1 named in the output overview",
+   "source": "https://cdn.shopify.com/s/files/1/0811/8386/7202/files/FDC300-User-Manual.pdf",
+   "source_title": "FOSSiBOT FDC300 Portable DC Power Station User Manual",
+   "read": "2026-12-21",
+   "note": "The specifications table gives wattage for USB-C output and places the explicit 28 V/5 A profile in the USB-C input row."
+  },
+  {
+   "product": "FOSSiBOT FDC300",
+   "label": "US listing specification and offer",
+   "value": "2 × 140 W USB-C labeled PD 3.0, $149.00",
+   "source": "https://us.fossibot.com/products/fossibot-fdc300",
+   "source_title": "FOSSiBOT FDC300 DC Portable Power Station, FOSSiBOT US",
+   "read": "2026-12-21",
+   "note": "The US store showed Notify Me When Available for the standalone 288 Wh unit. Its FAQ says both ports can be used together and that available power depends on the connected devices, protocols, battery level, cables and temperature."
+  },
+  {
+   "product": "BLUETTI Elite 30 mini",
+   "label": "Built-in cable, socket and USB-C power direction",
+   "value": "140 W at 28 V/5 A per connector, with selectable Output Only mode",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/21dab9c4-799a-49ca-ac85-2d5df79a652f.pdf",
+   "source_title": "BLUETTI Elite 30 mini US User Manual",
+   "read": "2026-12-21",
+   "note": "Both the retractable cable and the separate USB-C socket have the profile. BLUETTI directs laptop users to select Output Only in the app or on the LCD. In that mode, plugging in a device automatically enables DC output."
+  },
+  {
+   "product": "BLUETTI Elite 30 mini",
+   "label": "US standalone preorder",
+   "value": "$249.99, shipping starts in early February 2027",
+   "source": "https://www.bluettipower.com/products/elite-30-mini-portable-power-station",
+   "source_title": "BLUETTI Elite 30 mini Portable Power Station, BLUETTI US",
+   "read": "2026-12-21",
+   "note": "BLUETTI gives that dispatch window for orders placed on or after December 9 PST."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "USB-C profiles and shared AC/DC output",
+   "value": "140 W at 28 V/5 A and 100 W at 20 V/5 A, with a 600 W combined AC/DC maximum",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite-30-V2-User-Manual-US-EN-FR-1774505672699-1246.pdf#page=20",
+   "source_title": "BLUETTI Elite 30 V2 US User Manual",
+   "read": "2026-12-21",
+   "note": "Use the labeled 140 W port for the laptop and count any AC load against the combined ceiling."
+  },
+  {
+   "product": "Jackery Explorer 300D",
+   "label": "USB-C profiles and pass-through support",
+   "value": "140 W at 28 V/5 A on USB-C1 and USB-C2, 65 W on USB-C3",
+   "source": "https://faq.jackery.com/hc/en-us/articles/52303653927835-Explorer-300D-Basic-Information",
+   "source_title": "Explorer 300D Basic Information, Jackery",
+   "read": "2026-12-21",
+   "note": "Jackery lists these as per-port output maxima and separately says the 300D supports pass-through charging."
+  },
+  {
+   "product": "EcoFlow RIVER 3 Plus",
+   "label": "Near miss excluded at the 140 W breakpoint",
+   "value": "100 W maximum at 20 V/5 A",
+   "source": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1753869269611/EcoFlow%20RIVER%203%20Plus%20Portable%20Power%20Station_User%20Manual.pdf#page=21",
+   "source_title": "EcoFlow RIVER 3 Plus User Manual",
+   "read": "2026-12-21",
+   "note": "This is the USB-C output of the standalone station."
+  }
+ ],
+ "unsourced": [
+  "FOSSiBOT FDC300 sustained 28 V/5 A discharge and exact dual-port allocation. I checked FOSSiBOT's US store and manual, Best Batteries and FDC300 test-video listings. The sources I could inspect supplied no measured discharge trace at that profile. https://us.fossibot.com/products/fossibot-fdc300 https://cdn.shopify.com/s/files/1/0811/8386/7202/files/FDC300-User-Manual.pdf https://en.best-batteries.com/reviews/fossibot-fdc300/ https://yutura.net/channel/93445/video/iuAgni-fcWg/",
+  "Exact 140 W pass-through output on the Explorer 300D, C300 DC and TRAIL 200 DC. I checked their maker pages and manuals for a wattage under simultaneous input and output. https://faq.jackery.com/hc/en-us/articles/52303653927835-Explorer-300D-Basic-Information https://www.ankersolix.com/products/c300-dc https://dccf75d8gej24.cloudfront.net/documents/TEM_A1726_V1_EN_UM_Web_20240913.pdf https://us.ecoflow.com/products/trail-series?variant=54553979682889&view=trail200",
+  "The Shopify store checker returned HTTP 429 for several stores. Quoted Shopify prices came from the opened US storefronts. The saved BackupPowerHub comparison and Google-hosted C300X DC PDF did not render. https://backuppowerhub.com/compare/anker-solix-c200-dc-vs-c300-dc/ https://storage.googleapis.com/mauser-public-images/prod_description_document%2F2025%2F293%2Fa0352d91fef2ab0c93f95a48dd520495_b141a36f17c755deb7fd58296e03be7cd637586950fd79e4aa6d35a49d852560_optim.pdf"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that, on battery power with a laptop drawing 140 W over USB-C, the BLUETTI Elite 30 mini has at most 160 W left for AC while the Elite 30 V2 has at most 460 W.",
+ "standout": 2,
+ "standout_why": "TechRadar’s cited Elite 30 V2 review lists the 600 W inverter and the 140 W and 100 W USB-C ports separately. KeptPowered and Amphourly likewise list the AC and USB-C ratings without calculating the remaining AC budget with a laptop attached. The cited EcoFlow TRAIL page and Jackery 300D FAQ cover DC-only models. Sources read 2026-12-21: https://www.techradar.com/pro/bluetti-elite-30-v2-portable-power-station-review, https://keptpowered.com/best-compact-portable-power-stations/, https://amphourly.com/learn/best-portable-power-station/, https://www.ecoflow.com/us/trail-series, https://faq.jackery.com/hc/en-us/articles/52303653927835-Explorer-300D-Basic-Information. Several saved results did not open, so the novelty assessment is limited to the pages I could read.",
+ "decides": "For a laptop plus a 200 W AC load, choose the Elite 30 V2 between the two BLUETTIs. Their US manuals put the combined draw of 340 W above the mini’s 300 W limit and within the V2’s 600 W limit, before any appliance startup draw. For USB-C alone, the Anker SOLIX C300 DC was orderable at the Best Buy listing I opened, while B&H showed the saved answer’s $99 TRAIL 200 DC temporarily out of stock and FOSSiBOT’s $149 FDC300 showed a stock notification button. Sources read 2026-12-21: https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/a647ffa2-f2d2-4cc2-9533-771c0a859aaa.pdf#page=21, https://s4.bluettipower.com/bluetti/purchasePageBiz/2025/07/Elite%C2%A030%20V2%C2%A0User%20Manual%20US%20EN-1753167605108-6abe.pdf#page=20, https://www.bestbuy.com/product/anker-solix-c300-dc-portable-power-station-288wh90000mah-300w-generator-power-bank-station-for-outdoor-camping-emergency-288-wh-capacity-dark-gray/JJ858RSLZV, https://www.bhphotovideo.com/c/product/1925467-REG/ecoflow_ef_trail200_usamz_n_trail_200_dc_portable.html, https://us.fossibot.com/products/fossibot-fdc300.",
+ "candidates": [
+  "Anker SOLIX C300 DC",
+  "EcoFlow TRAIL 200 DC",
+  "EcoFlow TRAIL 300 DC",
+  "FOSSiBOT FDC300",
+  "Jackery Explorer 300D",
+  "Jackery Explorer 100D",
+  "BLUETTI Elite 30 mini",
+  "BLUETTI Elite 30 V2"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Laptop fast-charge breakpoint",
+   "value": "140 W at 28 V × 5 A",
+   "source": "https://support.apple.com/en-us/102378",
+   "source_title": "Fast charge your MacBook Air or MacBook Pro",
+   "read": "2026-12-21",
+   "note": "Apple lists a 140 W adapter with a 240 W USB-C cable for direct fast charging on 16-inch MacBook Pro models from November 2023 onward. Apple also lists a USB-C to MagSafe 3 cable option. The 28 V × 5 A source profile is specified in the station manuals below."
+  },
+  {
+   "product": "BLUETTI Elite 30 mini",
+   "label": "Remaining AC output with a 140 W USB-C laptop load",
+   "value": "160 W maximum",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/a647ffa2-f2d2-4cc2-9533-771c0a859aaa.pdf#page=21",
+   "source_title": "BLUETTI Elite 30 mini US User Manual",
+   "read": "2026-12-21",
+   "note": "Table footnote: Subtract the laptop’s actual draw from the maker’s 300 W combined AC and DC output limit. At 140 W, the remaining budget is 160 W with no other loads. The built-in cable and the separate high-power USB-C port each list 28 V at 5 A output. The result is a calculated ceiling."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Remaining AC output with a 140 W USB-C laptop load",
+   "value": "460 W maximum",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2025/07/Elite%C2%A030%20V2%C2%A0User%20Manual%20US%20EN-1753167605108-6abe.pdf#page=20",
+   "source_title": "BLUETTI Elite 30 V2 US User Manual",
+   "read": "2026-12-21",
+   "note": "Table footnote: The US manual lists 600 W combined AC and DC output and a 28 V at 5 A USB-C profile. Subtract 140 W to get 460 W with no other loads. The result is a calculated ceiling for battery operation."
+  },
+  {
+   "product": "BLUETTI Elite 30 mini",
+   "label": "Standalone US offer",
+   "value": "$249.99 USD",
+   "source": "https://www.bluettipower.com/products/elite-30-mini-portable-power-station?country=US&currency=USD&variant=50885594087643",
+   "source_title": "BLUETTI Elite 30 mini Portable Power Station | 288Wh 300W",
+   "read": "2026-12-21",
+   "note": "Dealectric slug bluetti-elite-30-mini. The standalone 288 Wh variant shows shipping starting in early February 2027 for orders placed on or after December 9 PST."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Standalone US offer",
+   "value": "$289.99 USD",
+   "source": "https://www.bluettipower.com/products/bluetti-elite-30-v2-portable-power-station-600w-288wh-light-sand-grey?variant=47844847714523",
+   "source_title": "BLUETTI Elite 30 V2 Portable Power Station | Light Sand Grey",
+   "read": "2026-12-21",
+   "note": "Dealectric slug bluetti-elite-30-v2. BLUETTI expects this standalone Light Sand Grey variant to ship in early January 2027 for orders placed on or after November 19 PST."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "Two high-power USB-C outputs and accessory sharing",
+   "value": "140 W + 140 W on C2 and C3",
+   "source": "https://dccf75d8gej24.cloudfront.net/documents/TEM_A1726_V1_EN_UM_Web_20240913.pdf",
+   "source_title": "Anker SOLIX C300 DC Portable Power Station User Guide, A1726",
+   "read": "2026-12-21",
+   "note": "Anker’s allocation table lists both ports at 28 V and 5 A and explicitly rates them for 140 W each together. With C1 also in use, the table lists 30 W on C1, 100 W on C2 and 140 W on C3. Rated capacity is 288 Wh and net weight is 6.17 lb."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "Standalone US retailer offer",
+   "value": "$229.99 USD",
+   "source": "https://www.bestbuy.com/product/anker-solix-c300-dc-portable-power-station-288wh90000mah-300w-generator-power-bank-station-for-outdoor-camping-emergency-288-wh-capacity-dark-gray/JJ858RSLZV",
+   "source_title": "Best Buy | Anker SOLIX C300 DC Portable Power Station 288Wh, Dark Gray",
+   "read": "2026-12-21",
+   "note": "The Dark Gray SOLIX-26-PS listing showed an active add-to-cart button and free shipping. The financing copy also displayed $239.99. The product price was $229.99."
+  },
+  {
+   "product": "Anker SOLIX C300X DC",
+   "label": "Measured energy delivered directly over USB-C at the 140 W profile",
+   "value": "273.08 Wh at 28 V × 5 A",
+   "source": "https://techtest.org/anker-solix-c300x-dc-im-test-die-dc-only-schwester-der-solix-c300-mit-140-w-usb-c/",
+   "source_title": "Techtest | Anker SOLIX C300X DC im Test",
+   "read": "2026-12-21",
+   "note": "Michael Barton measured the C300X DC variant at three USB-C loads. He recorded 271.45 Wh at 27 W, 269.65 Wh at 100 W and 273.08 Wh at 140 W. These readings apply to the tested C300X DC."
+  },
+  {
+   "product": "EcoFlow TRAIL 200 DC",
+   "label": "Remaining output with a 140 W USB-C laptop load",
+   "value": "80 W maximum across the other ports",
+   "source": "https://www.ecoflow.com/us/trail-series",
+   "source_title": "EcoFlow TRAIL Series | EcoFlow US",
+   "read": "2026-12-21",
+   "note": "EcoFlow rates the 192 Wh model for 220 W total DC output. Subtracting 140 W leaves 80 W across all other ports, so the second USB-C port’s 100 W rating cannot be added in full to a 140 W laptop load. This arithmetic gives a ceiling. It does not identify the unit’s exact split under contention."
+  },
+  {
+   "product": "EcoFlow TRAIL 200 DC",
+   "label": "Exact US retailer offer from the saved answer",
+   "value": "$99.00 USD",
+   "source": "https://www.bhphotovideo.com/c/product/1925467-REG/ecoflow_ef_trail200_usamz_n_trail_200_dc_portable.html",
+   "source_title": "B&H | EcoFlow TRAIL-Series 200 DC Portable Power Station",
+   "read": "2026-12-21",
+   "note": "The standalone EF-TRAIL200-USAMZ-N showed a $99 holiday price and temporary out-of-stock status."
+  },
+  {
+   "product": "EcoFlow TRAIL 300 DC",
+   "label": "Individual USB-C output and total DC budget",
+   "value": "2 × 140 W individually, 300 W total",
+   "source": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/upload/1752808238764/EcoFlow%20TRAIL%20200%20DC%20%26%20EcoFlow%20TRAIL%20300%20DC_User%20Manual_global_V1.0.pdf",
+   "source_title": "EcoFlow TRAIL 200 DC and TRAIL 300 DC User Manual",
+   "read": "2026-12-21",
+   "note": "The EF-TX-288 spec table lists 288 Wh, approximately 5.7 lb and 28 V at 5 A on each USB-C port. Two 140 W loads would use 280 W of the 300 W budget, leaving at most 20 W for accessories."
+  },
+  {
+   "product": "FOSSiBOT FDC300",
+   "label": "USB-C output as rated in the maker-linked manual",
+   "value": "2 × 140 W and 1 × 30 W",
+   "source": "https://cdn.shopify.com/s/files/1/0811/8386/7202/files/FDC300-User-Manual.pdf",
+   "source_title": "FOSSiBOT FDC300 Portable Power Station User Manual",
+   "read": "2026-12-21",
+   "note": "The manual includes PD 3.1 in its description and lists the three USB-C output ratings. Its explicit 28 V at 5 A entry appears in the input row. The output row gives wattage by port."
+  },
+  {
+   "product": "FOSSiBOT FDC300",
+   "label": "Combined USB-C input and standalone US offer",
+   "value": "200 W combined input, $149.00 USD",
+   "source": "https://us.fossibot.com/products/fossibot-fdc300",
+   "source_title": "FOSSiBOT FDC300 DC Portable Power Station | FOSSiBOT US",
+   "read": "2026-12-21",
+   "note": "One USB-C input is capped at 140 W and two are capped at 200 W combined. The standalone 288 Wh, 5.86 lb variant displayed a stock notification button with no dispatch date. The store calls the two ports PD 3.0 in its summary. Use the maker-linked manual for the PD description."
+  },
+  {
+   "product": "Jackery Explorer 300D",
+   "label": "Two high-power USB-C outputs and accessory sharing",
+   "value": "140 W + 140 W on C1 and C2",
+   "source": "https://pdf.lowes.com/productdocuments/c0d4852c-4088-4363-ba1f-d2d3d0175f80/104202269.pdf#page=7",
+   "source_title": "Jackery Explorer 300D User Manual",
+   "read": "2026-12-21",
+   "note": "Jackery’s allocation table lists 140 W per USB-C port with C1 and C2 alone. It lists 100 W per USB-C port when the 12 V outlet also draws its rated 120 W."
+  },
+  {
+   "product": "Jackery Explorer 300D",
+   "label": "Standalone US offer",
+   "value": "$249.00 USD",
+   "source": "https://www.jackery.com/products/jackery-explorer-300d-portable-power-station?variant=42204275408983",
+   "source_title": "Jackery Explorer 300D Portable Power Station",
+   "read": "2026-12-21",
+   "note": "The standalone 288 Wh, 5.5 lb variant displayed an add-to-cart button. The product page gave no specific dispatch date."
+  },
+  {
+   "product": "Jackery Explorer 100D",
+   "label": "USB-C allocation with a second device",
+   "value": "70 W + 70 W on two USB-C ports, or 140 W + 18 W on USB-C and USB-A",
+   "source": "https://r.jackery.net/productGuide/Jackery%20Explorer%20100D%20%28JE-100C%29%20User%20Manual-2026-10-14.pdf#page=13",
+   "source_title": "Jackery Explorer 100D User Manual, JE-100C",
+   "read": "2026-12-21",
+   "note": "Either USB-C port reaches 28 V at 5 A by itself. On this 96 Wh model, use USB-A for the second device if the laptop needs the full 140 W."
+  },
+  {
+   "product": "Jackery Explorer 100D",
+   "label": "Standalone US retailer offer",
+   "value": "$99.00 USD",
+   "source": "https://business.walmart.com/ip/Jackery-Explorer-100D-Portable-Power-Station-96Wh-LiFePO4-Battery-158W-Output-140W-PD-3-1-Fast-Charge-Multi-Device-Charging-1-5H-Recharge/21221315143?classType=REGULAR",
+   "source_title": "Walmart | Jackery Explorer 100D Portable Power Station, 96Wh",
+   "read": "2026-12-21",
+   "note": "Walmart displayed December 23 arrival for the page’s default shipping location."
+  },
+  {
+   "product": "ALLPOWERS VOLIX P300",
+   "label": "USB-C output below the page cutoff",
+   "value": "100 W maximum at 20 V × 5 A",
+   "source": "https://iallpowers.com/products/allpowers-volix-p300-portable-power-station",
+   "source_title": "ALLPOWERS VOLIX P300 Portable Power Station | 300W 256Wh",
+   "read": "2026-12-21",
+   "note": "Leave it out of the 140 W USB-C table. The 300 W output rating applies to AC."
+  }
+ ],
+ "unsourced": [
+  "Comparable measured USB-C watt-hours at 140 W across the shortlist. I checked the makers’ US pages and manuals, then TechRadar, Techtest, NextN and FDC300 reviewer listings. The opened Techtest review supplied a measured figure for the C300X DC. Dealectric did not test these units.",
+  "FDC300 single-port 28 V output profile and sustained simultaneous 140 W plus 140 W output. I checked FOSSiBOT’s US page, its linked manual and external tests. The voltage table specifies 28 V at 5 A for input, and the output figures I could read were per-port ratings.",
+  "Current standalone US maker prices for the EcoFlow TRAIL 200 DC and TRAIL 300 DC. EcoFlow’s pages opened on a TRAIL 300 bundle price even when the page title identified a standalone variant. The TRAIL 300 B&H listing showing $159 was served from an older crawl, so I left it out of current offers. Shopify storecheck returned HTTP 429 on the attempted stores and HTTP 404 on the Anker endpoint.",
+  "Full-text coverage of several saved results. Macworld, the two RXWeb ANZ catalogue PDFs, the Google-hosted C300X DC PDF and Backup Power Hub did not open after retries. Their contents could not be checked for the gap."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
