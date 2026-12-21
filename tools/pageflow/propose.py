@@ -185,8 +185,8 @@ def recheck_covered(led: dict) -> list[str]:
     q = C.jload(C.QUEUE) or {"items": []}
     hit = []
     for i in q["items"]:
-        if i["status"] != "queued" or i["ptype"] == "product":
-            continue
+        if i["status"] != "queued" or i["ptype"] == "product" or i.get("rework_of"):
+            continue   # a rework is meant to land on the page that "covers" it (12-21: O-16 was failed by its own page)
         for slug, pg in led["pages"].items():
             if pg["cluster"] == i["cluster"] and pg["kind"] != "product" and max(similar(i["question"], pg["title"]), similar(i["question"], slug)) >= 0.85:
                 hit.append((i["id"], slug))
