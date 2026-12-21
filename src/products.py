@@ -16128,6 +16128,23 @@ PRODUCTS = [
  "ship_notes": ['The exact US one-pack showed Add to cart on 2026-12-21.', 'GardePro lists free shipping over $50 and estimates 7–15 calendar days for standard US delivery. Policy read 2026-12-21. https://gardepro.com/policies/shipping-policy'],
  "caveats": ['Match one of the supplied SP350 tips to the jack on your camera.']},
 
+{"slug": 'gardepro-e5-2-0-sp350-solar-kit',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro E5 2.0 Trail Camera with SP350',
+ "model": 'E5 2.0, U.S./Canada 1-pack, SP350',
+ "url": 'https://gardepro.com/products/gardepro-e5-2-0-non-cellular-trail-camera?variant=52035607789857',
+ "price": 128.99,
+ "verified": '2026-12-21',
+ "specs": [('Footage access', 'Remove the SD card'), ('Video', '4K, GardePro rating'), ('Solar power', 'Separate 3.5 W SP350 with a 5,200 mAh rechargeable battery'), ('Storage', 'SD card sold separately')],
+ "warranty": 'Two-year direct-store camera warranty for defects.',
+ "returns": 'Request within 30 days of receipt. The return policy requires unused condition and original packaging.',
+ "summary": 'The E5 2.0 and SP350 pairing from the woodland report, sold as a camera-and-panel kit.',
+ "fit": 'For buyers who already own a compatible SD card.',
+ "ship_notes": ['Exact U.S./Canada variant was orderable on 2026-12-21.', 'GardePro lists free shipping on orders over $50, read 2026-12-21.'],
+ "caveats": ['Requires a separately supplied SD card.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
