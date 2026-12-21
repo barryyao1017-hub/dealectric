@@ -1,0 +1,125 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that a 60 mm-wide rectangular part with a 10 mm brim has a nominal one-piece flat length limit of about 343 mm on the Plus4, 364 mm on the Plus5, and 463 mm on the Max4 when turned 45° on the bed.",
+ "standout": 2,
+ "standout_why": "QIDI’s Max4 vs. Plus5 fit guide tells readers to try different orientations, and its Plus5 vs. Plus4 comparison gives the nominal size gains. Tom’s Hardware, 3D Printer World, and China-Gadgets cover individual machines. None of those pages gives the three-model diagonal cutoff for a part with real width and a brim. The saved ChatGPT fit checker excludes diagonal placement. Pages read 2026-12-21: https://qidi3d.com/blogs/news/qidi-max4-vs-plus5-build-volume, https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4, https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review, https://www.3dprinterworld.com/qidi-max4-review/, https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/.",
+ "decides": "Try your largest recurring part diagonally on the Plus4 before buying. In the modeled 60 mm-wide case, a 335 mm rail fits the Plus4, a 355 mm rail justifies the Plus5, and a 440 mm rail needs the Max4 among these three. Use the smallest model that fits the actual sliced part in an orientation that meets its strength requirements, with its brim, supports, and any prime tower included. QIDI’s fit-check method was read 2026-12-21 at https://qidi3d.com/blogs/news/qidi-max4-vs-plus5-build-volume.",
+ "candidates": [
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "QIDI Max4"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Modeled brim allowance",
+   "value": "10 mm per side",
+   "source": "https://qidi3d.com/en-br/blogs/news/abs-3d-printing-success-guide",
+   "source_title": "How to Succeed When 3D Printing With ABS Filament",
+   "read": "2026-12-21",
+   "note": "Uses the upper end of QIDI’s 5–10 mm guidance for large or sharp-cornered ABS parts. The model assumes a flat 60 mm-wide rectangle, 10 mm of space beyond its outline for the brim, and no extra footprint for supports or a prime tower. At 45°, the occupied span on each axis is (length + 60 mm) ÷ √2 + 20 mm."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Nominal flat length limit at 45°",
+   "value": "343.1 mm",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer",
+   "read": "2026-12-21",
+   "note": "From QIDI’s 305 × 305 × 280 mm print envelope, (305 − 2 × 10) × √2 − 60 = 343.1 mm."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Nominal flat length limit at 45°",
+   "value": "364.3 mm",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs",
+   "read": "2026-12-21",
+   "note": "From QIDI’s 320 × 320 × 300 mm print envelope, (320 − 2 × 10) × √2 − 60 = 364.3 mm. Use the upper-left to lower-right diagonal to keep the modeled part and brim away from QIDI’s 9 × 13 mm lower-left cutter exclusion."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Nominal flat length limit at 45°",
+   "value": "463.3 mm",
+   "source": "https://us.qidi3d.com/pages/qidi-max4-techspecs",
+   "source_title": "QIDI Max4 TechSpecs",
+   "read": "2026-12-21",
+   "note": "From QIDI’s 390 × 390 × 340 mm print envelope, (390 − 2 × 10) × √2 − 60 = 463.3 mm."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "US store price",
+   "value": "$649.00 USD",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer?variant=50737704501568",
+   "source_title": "QIDI Plus4 3D Printer",
+   "read": "2026-12-21",
+   "note": "Plus4 with one included filament spool. The US listing showed in stock and dispatch in 1–3 business days after processing. Keeping the shopper’s existing unit requires no printer purchase."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US store price",
+   "value": "$699.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "Plus5 Standard, SKU PLUS5001. In stock, with US warehouse dispatch within 3 business days after processing."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "US store price",
+   "value": "$1,049.00 USD",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer",
+   "read": "2026-12-21",
+   "note": "Max4 Standard with Polar Cooler gift, SKU MAX4001+KT01. In stock, with US warehouse dispatch in 1–3 business days after processing. The cooler ships separately within one month."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Price per extra millimeter of diagonal length over Plus5",
+   "value": "$3.54 USD/mm",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer",
+   "read": "2026-12-21",
+   "note": "At store prices before codes, ($1,049 − $699) ÷ [(390 − 320) × √2] = $3.54 per extra millimeter for the same 60 mm-wide footprint and brim. Plus5 price and dimensions read 2026-12-21 at https://us.qidi3d.com/products/plus5 and https://us.qidi3d.com/pages/qidi-plus5-techspecs."
+  },
+  {
+   "product": "general",
+   "label": "Transfer an existing Plus4 QIDI Box",
+   "value": "$35.99 USD for the hub and cable or $40.99 USD for the upgrade kit, both sold out",
+   "source": "https://us.qidi3d.com/products/qidi-box-hub-and-signal-cable?variant=51871487361344",
+   "source_title": "QIDI BOX Hub and Signal Cable",
+   "read": "2026-12-21",
+   "note": "The exact PLUS5/MAX4 hub and signal cable is MAX4037. QIDI’s Plus5 FAQ specifies it for a Plus4 Box. QIDI’s Box FAQ also identifies a target-model upgrade kit for cross-model use. The US store marked the PLUS5/MAX4 kit, SKU BOX042, unavailable. All read 2026-12-21 at https://us.qidi3d.com/products/plus5, https://us.qidi3d.com/products/qidi-box, and https://us.qidi3d.com/products/upgrade-accessory-kit-for-qidi-box."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US store price with a new QIDI Box",
+   "value": "$849.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5?variant=52704701120832",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "Plus5 Combo Standard, SKU PLUS5001+PLUS5BOX001. In stock, with US warehouse dispatch within 3 business days after processing."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "US store price with a new QIDI Box",
+   "value": "$1,199.00 USD",
+   "source": "https://us.qidi3d.com/products/max4?variant=51271374111040",
+   "source_title": "QIDI Max4 3D Printer",
+   "read": "2026-12-21",
+   "note": "Max4 Combo Standard with Polar Cooler gift, SKU MAX4001+MAX4BOX001+KT01. In stock, with US warehouse dispatch in 1–3 business days after processing. QIDI ships the printer and Box in separate packages and the cooler separately within one month."
+  }
+ ],
+ "unsourced": [
+  "A real print or matched slicer test at these diagonal limits. QIDI’s US specifications and technical sheets give the nominal envelopes. The Tom’s Hardware, 3D Printer World, and China-Gadgets reviews opened on 2026-12-21 did not supply a matched 60 mm rectangle test.",
+  "Full-text comparison against Michael Lydick’s PCMag review. Both the cited Yahoo page and the PCMag original were inaccessible on 2026-12-21 at https://tech.yahoo.com/computing/articles/qidi-max-4-review-bumps-100000933.html and https://www.pcmag.com/reviews/qidi-max-4.",
+  "The requested Shopify Storecheck calls returned HTTP 429 on 2026-12-21. The prices and stock above came from the opened QIDI US product pages and their variant data."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

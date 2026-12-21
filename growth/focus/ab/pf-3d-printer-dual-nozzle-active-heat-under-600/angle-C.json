@@ -1,0 +1,133 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Bambu Studio still requires matching nozzle diameters for a dual-nozzle X2D print and that Bambu Lab targets mixed diameters for February 2027 without the Filament Track Switch and March 2027 with it.",
+ "standout": 2,
+ "standout_why": "3D Universe lists four nozzle sizes, 3DJake gives model-and-support pairings, and The Printer Review covers the second nozzle’s speed, but those pages leave out whether two different nozzle sizes can run in the same Bambu Studio job. The QIDI listing, Print3DIndex, All3DP and Domechy cover the Q3D’s two material paths, while Desktop 3D Printers and B&H provide comparison and shopping context. None gives Bambu’s two rollout dates. All nine pages were opened on 2026-12-21. [3D Universe](https://shop3duniverse.com/collections/equipment/products/bambu-lab-x2d) · [3DJake](https://www.3djake.com/bambu-lab/x2d?sai=43042) · [The Printer Review](https://theprinterreview.com/buying-guides/best-dual-nozzle-3d-printers) · [QIDI](https://qidi3d.com/products/q3d?sca_ref=3567811.A2kXt8frxT) · [Print3DIndex](https://www.print3dindex.com/printers/qidi-q3d) · [All3DP](https://all3dp.com/4/qidis-dual-nozzle-q3d-lands-at-formnext-has-70c-chamber-350-hotend-529-in-presale/) · [Domechy](https://domechy.com/reviews-news/qidi-q3d-dual-nozzle-printer-with-a-70c-chamber-from-529/) · [Desktop 3D Printers](https://desktop3dprinters.us/lists/3d-printers-under-1000/) · [B&H](https://www.bhphotovideo.com/c/buy/3d-printers-accessories/ci/21279)",
+ "decides": "The X2D remains the pick for the earlier advertised dispatch and a hands-on PLA-and-PETG support result. Its two included 0.4 mm nozzles cover that job without an AMS. If you need a 0.2 mm model nozzle alongside a 0.4 mm support nozzle, Bambu Studio cannot slice that combination today. OrcaSlicer 2.5.0 documents mixed-size X2D slicing. The Q3D is the lower-priced reservation and QIDI documents ABS with a separate Support for ABS interface on the standard printer. QIDI’s documents do not establish mixed-diameter operation. Sources and read dates are in the findings below.",
+ "candidates": [
+  "Bambu Lab X2D",
+  "QIDI Q3D"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Mixed nozzle sizes in Bambu Studio",
+   "value": "Same diameter on both nozzles for a dual-nozzle job as of 2026-12-21",
+   "source": "https://csm.bblcdn.com/hub/7c58718aaa2e40edab56efb87419a96a.pdf#page=42",
+   "source_title": "Bambu Lab X2D 3D Printing User Manual",
+   "read": "2026-12-21",
+   "note": "A 0.2 mm model nozzle and a 0.4 mm support nozzle cannot be sliced together in Bambu Studio for the X2D. Bambu’s 2.9.2 release added the feature for the H2D. Its 2.9.2.65 release was a bug-fix update. Both notes were read on 2026-12-21. https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.62 and https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65"
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Bambu’s mixed-diameter rollout estimate",
+   "value": "February 2027 without the Filament Track Switch, March 2027 with it",
+   "source": "https://forum.bambulab.com/t/mixed-nozzle-size-printing-is-coming-to-h2d-h2c-and-x2d/261957",
+   "source_title": "Mixed Nozzle Size printing is coming to H2D, H2C, and X2D",
+   "read": "2026-12-21",
+   "note": "Bambu Lab posted these as estimated software release windows."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Mixed nozzle sizes in OrcaSlicer",
+   "value": "OrcaSlicer 2.5.0 lists mixed-diameter X2D slicing",
+   "source": "https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.0",
+   "source_title": "OrcaSlicer V2.5.0 Official Release",
+   "read": "2026-12-21",
+   "note": "This is the slicer developer’s compatibility statement. The OrcaSlicer guide, read on 2026-12-21, specifies a diameter for each extruder and line widths expressed as percentages of nozzle diameter. https://github.com/OrcaSlicer/OrcaSlicer/wiki/mixed_nozzle_sizes"
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Base setup, chamber and shared workspace",
+   "value": "Two 0.4 mm hardened-steel nozzles, 65 °C active chamber heating, 235.5 × 256 × 256 mm with both nozzles",
+   "source": "https://store.bblcdn.com/s3/default/c36bd23b20bc493a90e3b5e27c32a9a4/X2D_spec.pdf#page=1",
+   "source_title": "Bambu Lab X2D Spec",
+   "read": "2026-12-21",
+   "note": "Feed the model filament to the left direct-drive hotend and the support filament to the right Bowden hotend. The printer-only setup takes an external spool for each route, so required feeder hardware costs $0. Bambu’s Quick Start Guide and Denise Bertacchi’s Tom’s Hardware review, both read on 2026-12-21, describe the two spool holders. https://manuals.plus/m/bf709e0191a32fba25c5c30a1529bac9136ba891e61370240c89bc993a1890bb and https://www.tomshardware.com/3d-printing/bambu-lab-x2d-review"
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Soluble and breakaway support by nozzle size",
+   "value": "Bambu PVA is supported on either hotend at 0.4 mm and excluded at 0.2 mm. Bambu Support for PLA/PETG is listed for both hotends and all nozzle sizes.",
+   "source": "https://csm.bblcdn.com/hub/7c58718aaa2e40edab56efb87419a96a.pdf#page=110",
+   "source_title": "Bambu Lab X2D 3D Printing User Manual",
+   "read": "2026-12-21",
+   "note": "The X2D manual also cautions that a 0.2 mm nozzle on the auxiliary hotend can cause print failures. Bambu identifies Support for PLA/PETG as breakaway material for either PLA or PETG parts."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Material pairing restriction",
+   "value": "A high-temperature and a low-temperature filament profile cannot run together through the printer screen, Bambu Handy or Bambu Studio",
+   "source": "https://csm.bblcdn.com/hub/7c58718aaa2e40edab56efb87419a96a.pdf#page=110",
+   "source_title": "Bambu Lab X2D 3D Printing User Manual",
+   "read": "2026-12-21",
+   "note": "The restriction applies to the print job even when each material has its own nozzle. Bambu’s US filament listing specifies Support for ABS for ABS parts and recommends hardened-steel nozzles in 0.4, 0.6 or 0.8 mm. Read 2026-12-21. https://bambulab-us.myshopify.com/products/support-for-abs"
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Hands-on support pairing",
+   "value": "PLA model with PETG supports",
+   "source": "https://www.techradar.com/pro/bambu-lab-x2d-3d-printer-review",
+   "source_title": "Bambu Lab X2D 3D printer review",
+   "read": "2026-12-21",
+   "note": "Alastair Jennings printed a 3D scan in PLA with PETG supports and reported easy removal and a clean finish."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "US printer-only offer",
+   "value": "$599 USD at 3D Universe, SKU PF004-P-US, 100–120 V",
+   "source": "https://shop3duniverse.com/collections/equipment/products/bambu-lab-x2d",
+   "source_title": "Bambu Lab X2D | 3D Universe",
+   "read": "2026-12-21",
+   "note": "The retailer showed $649 crossed out, marked the unit out of stock and expected dispatch to begin around January 5, 2027. The hardware total for two-spool support printing is $599 before tax and filament. The maker’s US listing could not be read, so this price is from the retailer cited in the saved answer."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Standard US reservation",
+   "value": "$529 USD total for Q3D / Standard / Pre-Sale",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer | QIDI US Store",
+   "read": "2026-12-21",
+   "note": "$30 refundable deposit + $499 balance. QIDI lists $599 regular pricing and estimates dispatch about three months after order placement and full payment. The Q3D Combo with the Box and the separate Q3D + Polar Cooler package each total $679. The Combo with both accessories totals $829."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Separate support without a Box",
+   "value": "ABS in the main nozzle and Support for ABS in the auxiliary nozzle for contact layers",
+   "source": "https://us.qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo",
+   "source_title": "QIDI Q3D vs. Q2 Combo: Which 3D Printer Should You Choose?",
+   "read": "2026-12-21",
+   "note": "QIDI gives this pairing for an ABS bracket. The standard Q3D keeps one spool loaded per nozzle and needs $0 in feeder hardware for this job. The Q2 Combo changes material through one nozzle."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Auxiliary filament limits, chamber and shared workspace",
+   "value": "1.75 mm filament, 70 °C independent active chamber heating, 240 × 260 × 255 mm with both nozzles",
+   "source": "https://cdn.shopify.com/s/files/1/0561/3201/0067/files/Q3D-TDS-20261127.pdf?v=1795780309",
+   "source_title": "QIDI Q3D Technical Specification",
+   "read": "2026-12-21",
+   "note": "QIDI lists PVA and dedicated support grades for PLA, PLA/PETG, ABS and PA/PET on the auxiliary hotend. PLA Aero is excluded from that path. QIDI lists PA/PET support for the auxiliary path and recommends the main hotend for best quality with that material. The chamber rating is the printer’s maximum, independent of the filament pair’s working temperature."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Optional QIDI Box filament limits",
+   "value": "Dried PVA and BVOH accepted by the Box. Damp PVA, damp BVOH, generic TPU and TPU 95A excluded.",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box | QIDI US Store",
+   "read": "2026-12-21",
+   "note": "These are feeder limits. The Q3D listing separately specifies support for up to four Boxes and requires a Box for tangle detection. Read 2026-12-21. https://us.qidi3d.com/products/q3d"
+  }
+ ],
+ "unsourced": [
+  "QIDI Q3D mixed-diameter dual printing and the minimum firmware or QIDI Studio version for it. Checked the US listing, its technical PDF, the QIDI software and firmware index and the named All3DP and Domechy previews on 2026-12-21. https://us.qidi3d.com/pages/software-firmware",
+  "Exact retrofit hub and signal cable SKU for connecting a separately purchased QIDI Box to the Q3D. The Q3D listing says the Box is supported. The standalone Box listing names model-specific hubs and cables for other printers. Both pages were read on 2026-12-21. https://us.qidi3d.com/products/q3d and https://us.qidi3d.com/products/qidi-box",
+  "Bambu Lab US store’s current X2D price, dispatch date and sale end. The maker’s product page would not open and storecheck returned HTTP 404 on 2026-12-21. The saved answer’s 3D Universe listing supplied the exact US SKU, price and expected dispatch. https://us.store.bambulab.com/products/x2d"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

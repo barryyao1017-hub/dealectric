@@ -12,7 +12,7 @@
   "title": "Does the printer wait for a 65°C chamber before printing ABS?",
   "h1": "Does the printer wait for a 65°C chamber before printing ABS?",
   "desc": "See when the QIDI Plus4 starts heating its chamber for ABS, why M191 can finish at 63°C, and what to check before the first layer.",
-  "answer": "<p class=\"lead\"><strong>Short answer.</strong> No. If the job specifies CHAMBER=65, the QIDI Plus4’s stock v2.1.3 start routine requests 65°C chamber heat after bed leveling and continues without waiting. If your slicer adds M191 S65, that command can finish at a 63°C sensor reading.</p>",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> No. Our pick is the <strong>QIDI Plus4 + 1 spool</strong> if your ABS part fits its build area and you can check the chamber temperature before the first layer. If the job specifies CHAMBER=65, the QIDI Plus4’s stock v2.1.3 start routine requests 65°C chamber heat after bed leveling and continues without waiting. If your slicer adds M191 S65, that command can finish at a 63°C sensor reading.</p>",
   "columns": [
    [
     "chamber",
@@ -164,5 +164,21 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 3
+ "linkable_rows": 3,
+ "fix_pass": {
+  "errors": [
+   "the answer recommends 'Cannot determine from the supplied text; it does not state an overall recommendation.' but the table's first row is 'QIDI QIDI Plus4 + 1 spool': the pick must be the first row (add its row, sourced, if it is missing)"
+  ],
+  "log": [
+   "Updated only page.answer to explicitly recommend QIDI Plus4 + 1 spool, matching the first table row and the existing conditional recommendation. Verified the bundle and build specifications on QIDI’s US pages and the M191 tolerance in its firmware on 2026-12-21. https://us.qidi3d.com/products/plus4-3d-printer https://us.qidi3d.com/pages/qidi-plus-4-techspecs https://github.com/QIDITECH/QIDI_PLUS4/blob/Plus4_v2.1.3/config/gcode_macro.cfg",
+   "Storecheck returned HTTP 429 on 2026-12-21. The opened QIDI US product page directly exposed the PLUS4001+PLAMHS variant. No price or table changes were needed. https://us.qidi3d.com/products/plus4-3d-printer"
+  ]
+ },
+ "gate": {
+  "date": "2026-12-21",
+  "pass": false,
+  "errors": [
+   "answer is 391 characters (max ~300)"
+  ]
+ }
 }

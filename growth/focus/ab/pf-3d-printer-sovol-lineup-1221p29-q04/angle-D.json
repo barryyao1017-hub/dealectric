@@ -1,0 +1,115 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the SV08 Max’s optional chamber heater has its own mains cord and that the printer and heater can exceed a single 120 V, 20 A circuit’s nominal capacity if both reach their separately reported warm-up peaks together.",
+ "standout": 2,
+ "standout_why": "Sovol’s US Max listing gives the 1,300 W bed rating and lists the chamber heater as an option. Its Black Friday guide and Max-versus-M1D comparison describe which configurations heat the chamber. Tom’s Hardware reviews the Max with its enclosure. None of those pages gives the add-on’s separate electrical load or compares the combined warm-up load with a household circuit. The finding can rule out a heated Max at a particular installation, while the shopper’s question leaves active chamber heat optional. Pages read 2026-12-21: https://www.sovol3d.com/products/sovol-sv08-max-3d-printer, https://www.sovol3d.com/blogs/news/black-friday-3d-printer-buying-guide-which-sovol-printer-is-right-for-you, https://www.sovol3d.com/blogs/news/sovol-sv08-max-vs-m1d-large-format-speed-or-multi-material-flexibility, https://www.tomshardware.com/3d-printing/sovol-sv08-max-review",
+ "decides": "Choose the SV08 if its 350 × 350 × 345 mm envelope fits and the job needs neither active chamber heat nor automatic tool changes. Choose the Max for larger single-tool parts. If those parts also require active chamber heat, verify that the printer and heater can be supplied by suitably rated separate branch circuits before buying the kit. Two receptacles on the same breaker share its capacity. The M1D Advanced is the smaller option with included active chamber heat and automatic tool changes. Its published bed rating alone cannot establish its full heated wall draw. Sources read 2026-12-21: https://www.sovol3d.com/products/sovol-sv08-3d-printer, https://www.sovol3d.com/products/sovol-sv08-max-3d-printer, https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814905653, https://www.cpsc.gov/s3fs-public/518.pdf#page=13",
+ "candidates": [
+  "Sovol SV08",
+  "Sovol SV08 Max",
+  "Sovol M1D"
+ ],
+ "findings": [
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Optional chamber heater warm-up draw",
+   "value": "1,191 W peak and approximately 870 W after stabilization at 110 V",
+   "source": "https://forum.sovol3d.com/t/whatever-happened-to-the-optional-chamber-heater/9084",
+   "source_title": "Whatever happened to the optional chamber heater? | Sovol3d forum",
+   "read": "2026-12-21",
+   "note": "Sovol’s official account reported these figures in the chamber-heater thread with the heater set to its 60 °C maximum. The post did not explicitly identify the metering boundary. The separate heater-only test below corroborates the magnitude."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Separate wall loads during warm-up",
+   "value": "Approximately 1,400 W printer peak and just under 1,200 W heater peak",
+   "source": "https://www.reddit.com/r/Sovol/comments/1pkzjx3/sv08_max_chamber_heater_review/",
+   "source_title": "SV08 Max Chamber Heater Review | r/Sovol",
+   "read": "2026-12-21",
+   "note": "Owner Lonely-Relative-8887 measured the heater on its own power cord and separately reported the printer’s warm-up peak. Adding their readings gives approximately 2.6 kW if the peaks overlap. This is a load estimate from separate measurements."
+  },
+  {
+   "product": "general",
+   "label": "Nominal US branch-circuit capacity at 120 V",
+   "value": "1,800 W at 15 A and 2,400 W at 20 A",
+   "source": "https://safety.army.mil/Portals/0/Documents/MEDIA/MEDIAARCHIVE/MAGAZINES/RISKMANAGEMENT/Standard/RM_combined_2020.pdf#page=58",
+   "source_title": "Electrical Hazards: Plug Into Safety | U.S. Army Combat Readiness Center",
+   "read": "2026-12-21",
+   "note": "Voltage multiplied by breaker amperage gives the nominal comparison. Loads operating together on the same branch circuit add together."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Open-frame US configuration",
+   "value": "$1,049 USD, 500 × 500 × 500 mm, 1,300 W bed heater",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484261173",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "US warehouse base variant was orderable. The wattage is Sovol’s bed-heater rating. The product page shows no dated dispatch estimate."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US enclosure bundle",
+   "value": "$1,248 USD, 500 × 500 × 450 mm usable build envelope",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484293941",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "The US enclosure bundle was orderable. Sovol sells the active heater separately. The product page shows no dated dispatch estimate."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US add-on cost for active chamber heat",
+   "value": "$69 USD for the heater, $1,317 USD with the enclosure bundle before tax",
+   "source": "https://www.sovol3d.com/products/chamber-heating-module-for-sv08-max?variant=51991728193845",
+   "source_title": "Chamber Heating Module for SV08 MAX",
+   "read": "2026-12-21",
+   "note": "US heater variant was orderable. Sovol directs users to close the glass door and top cover for chamber heating. The total adds the $69 module to the $1,248 US enclosure bundle."
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "Open-frame US configuration",
+   "value": "$529 USD, 350 × 350 × 345 mm",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-3d-printer",
+   "source_title": "Sovol SV08 3D Printer",
+   "read": "2026-12-21",
+   "note": "US warehouse base variant was orderable. The product page shows no dated dispatch estimate."
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "Optional enclosure mechanism",
+   "value": "Passive heat retention",
+   "source": "https://www.sovol3d.com/products/sv08-transparent-plexiglass-open-enclosure",
+   "source_title": "SV08 Glass Open Enclosure",
+   "read": "2026-12-21",
+   "note": "Sovol describes the enclosure as trapping heat and blocking drafts."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "US Essential preorder",
+   "value": "$1,499 USD",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "US Essential is open-frame, with no active chamber heater included. Sovol estimated dispatch from late December 2026 to early January 2027."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "US Advanced preorder and heater specifications",
+   "value": "$1,799 USD, up to 60 °C active chamber heat, 800 W AC bed heating as listed at 110 V",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814905653",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "The US Advanced includes the enclosure and chamber heater. Sovol estimated dispatch from late December 2026 to early January 2027. The 800 W figure covers bed heating."
+  }
+ ],
+ "unsourced": [
+  "Simultaneous wall-meter peak for the Max and its add-on heater on US mains. Sovol’s support post and Lonely-Relative-8887’s review give component readings or separate measurements. Sovol’s linked chamber-heater PDF exposed only a Google Drive preview shell. Checked 2026-12-21 at https://forum.sovol3d.com/t/whatever-happened-to-the-optional-chamber-heater/9084, https://www.reddit.com/r/Sovol/comments/1pkzjx3/sv08_max_chamber_heater_review/, and https://drive.google.com/file/d/10zA6KxDVJlWoMXdjssU3Q8SEeSbF7l7S/view.",
+  "M1D Advanced chamber-heater wattage and concurrent wall draw with the bed and chamber heating. Checked Sovol’s US listing, its Quick Start manual and Tom’s Hardware’s M1D coverage on 2026-12-21 at https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814905653, https://www.manualslib.com/manual/4643988/Sovol-M1d.html?page=49, and https://www.tomshardware.com/3d-printing/sovol-m1d-3d-printer-is-the-first-open-source-idex-design-with-an-integrated-tool-changer-seven-heads-for-quick-swapping-materials-with-two-fully-independent-nozzles."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

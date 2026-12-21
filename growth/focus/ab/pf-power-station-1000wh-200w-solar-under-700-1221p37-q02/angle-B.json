@@ -1,0 +1,185 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that paying $19.45 more for the ALLPOWERS P1800 with the SF200 instead of the SE200 cuts the weight you carry by 6.8 lb while keeping the same 1,024 Wh station, 1,800 W inverter and 200 W of rated solar.",
+ "standout": 2,
+ "standout_why": "StackVersus compares bundle prices, the incremental cost of the panel and nominal battery capacity. EcoFlow gives a refill estimate for its two rigid panels. BLUETTI and the deal articles cover their respective kits. None compares the two ALLPOWERS panel variants or calculates the price of shedding 6.8 lb. Sources read 2026-12-21: https://getstackversus.com/power/us-bundle-prices, https://getstackversus.com/power/us-bundle-prices.pdf, https://us.ecoflow.com/products/delta-3-classic-portable-power-station?variant=55618080473161, https://www.bluettipower.com/products/elite-100-v2-200w-solar?variant=47048301347035, https://9to5toys.com/2026/09/29/jackery-1070wh-explorer-1000-v2-power-station/?extended-comments=1, https://www.popsci.com/gear/black-friday-portable-power-station-deals/.",
+ "decides": "Pick the $618.55 ALLPOWERS P1800 + SE200 for value if the January 11 dispatch estimate works. Choose the $638 SF200 version if lower carry weight matters and the flexible panel suits your setup. The $699 BLUETTI has the strongest directly verified US AC discharge evidence here and the most solar input headroom for a later upgrade. The shared runtime model cannot establish a measured runtime winner. Sources and calculations below were read 2026-12-21.",
+ "candidates": [
+  "ALLPOWERS P1800 + SE200",
+  "ALLPOWERS P1800 + SF200",
+  "FOSSiBOT F1800 + 200 W Solar Panel",
+  "GEYOTO N1000 + S200",
+  "BLUETTI Elite 100 V2 + 200 W Solar Panel",
+  "AFERIY Nomad1800 P180 + 200 W Portable Solar Panel"
+ ],
+ "findings": [
+  {
+   "product": "ALLPOWERS P1800 + SF200",
+   "label": "Weight saved by changing the included panel",
+   "value": "6.8 lb for $19.45 more",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "source_title": "ALLPOWERS P1800 1024Wh with 200W Solar Panel",
+   "read": "2026-12-21",
+   "note": "Weight saved = 7.16 kg × 2.20462 lb/kg − 9.03 lb = 6.76 lb. Price premium = $638.00 − $618.55 = $19.45. Both variants list preorder dispatch from January 11, 2027. Panel specs: https://iallpowers.com/products/allpowers-solax-se200-solar-panel and https://iallpowers.com/products/allpowers-sf200-flexible-solar-panel-200w."
+  },
+  {
+   "product": "general",
+   "label": "Comparable AC energy budget for all six listed kits",
+   "value": "870.4 Wh modeled usable AC per kit",
+   "source": "https://uk.iallpowers.com/collections/balance-use-power-station/products/allpowers-p1800-portable-power-station-1800w-1024wh",
+   "source_title": "ALLPOWERS P1800 Portable Power Station 1800W 1024Wh",
+   "read": "2026-12-21",
+   "note": "Each station is rated 1,024 Wh. For comparison, 1,024 Wh × 0.85 = 870.4 Wh, using the allowance in ALLPOWERS' 100 W example as a shared modeling assumption. The tests below use their own reported loads and energy figures."
+  },
+  {
+   "product": "general",
+   "label": "Microwave reheats per charge for each of the six listed kits",
+   "value": "7 complete five-minute reheats per kit, modeled",
+   "source": "https://gscs-b2c.lge.com/open/downloadFile?fileId=c9FlBltErIHm80QtDGKg#page=5",
+   "source_title": "LG LMC1050 Microwave Oven Owner's Manual",
+   "read": "2026-12-21",
+   "note": "⌊870.4 Wh ÷ (1,450 W × 5/60 h)⌋ = 7. The LG manual lists 1,450 W electrical input. Assumes the microwave starts on the station, runs alone and the inverter is switched off between reheats."
+  },
+  {
+   "product": "general",
+   "label": "Refrigerator runtime for each of the six listed kits",
+   "value": "17.4 hours per kit, modeled",
+   "source": "https://www.geyoto.com/products/geyoto-n1000-portable-power-station-home-backup-1024wh-1800w",
+   "source_title": "GEYOTO N1000 Portable Power Station",
+   "read": "2026-12-21",
+   "note": "870.4 Wh ÷ (120 W × 1/3 + 10 W) = 17.4 h. GEYOTO supplies the example running draw. One-third duty cycle is a scenario assumption. BLUETTI's manual supplies the 10 W idle allowance, applied to all kits for comparison. Compressor starts, room temperature and actual idle draw can change the result. https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%C2%A0100%C2%A0V2%C2%A0User%20Manual%20US%20EN-FR-1774592383582-59bd.pdf"
+  },
+  {
+   "product": "general",
+   "label": "Empty-to-full refill from each listed kit's included panel",
+   "value": "7.6 strong-sun hours per kit, modeled",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "source_title": "ALLPOWERS P1800 1024Wh with 200W Solar Panel",
+   "read": "2026-12-21",
+   "note": "1,024 Wh ÷ (200 W × 0.75 × 0.90) = 7.6 h. Each of the six exact configurations includes a 200 W panel. The model assumes 150 W average panel output during the stated hours, 90% charging efficiency and no connected loads. Actual charging times depend on sun, placement and charging taper."
+  },
+  {
+   "product": "ALLPOWERS P1800 + SE200",
+   "label": "Capacity per pound and kit cost per modeled usable AC Wh",
+   "value": "35.7 Wh/lb station only; $0.711/usable Wh",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "source_title": "ALLPOWERS P1800 1024Wh with 200W Solar Panel",
+   "read": "2026-12-21",
+   "note": "Capacity density ≈ 1,024 Wh ÷ (13 kg × 2.20462 lb/kg) = 35.7 Wh/lb, using the maker's UK weight as a proxy for the US station. Kit cost = $618.55 ÷ 870.4 Wh = $0.711/Wh. The US price is for one SE200 and the PV cable. https://uk.iallpowers.com/collections/balance-use-power-station/products/allpowers-p1800-portable-power-station-1800w-1024wh"
+  },
+  {
+   "product": "ALLPOWERS P1800 + SF200",
+   "label": "Capacity per pound and kit cost per modeled usable AC Wh",
+   "value": "35.7 Wh/lb station only; $0.733/usable Wh",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "source_title": "ALLPOWERS P1800 1024Wh with 200W Solar Panel",
+   "read": "2026-12-21",
+   "note": "Capacity density ≈ 1,024 Wh ÷ 28.66 lb = 35.7 Wh/lb, using the same UK weight proxy as the SE200 kit. Kit cost = $638.00 ÷ 870.4 Wh = $0.733/Wh."
+  },
+  {
+   "product": "ALLPOWERS P1800 + SE200",
+   "label": "Voltage of two SE200 panels in series",
+   "value": "97.92 V open circuit, 2.92 V above the published limit",
+   "source": "https://iallpowers.com/products/allpowers-solax-se200-solar-panel",
+   "source_title": "ALLPOWERS SE200 200 Watt Solar Panel",
+   "read": "2026-12-21",
+   "note": "2 × 48.96 V = 97.92 V, above the P1800's published 95 V open-circuit ceiling before any cold-weather rise. A single panel is rated 41.6 V and 4.8 A at maximum power. https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel"
+  },
+  {
+   "product": "FOSSiBOT F1800 + 200 W Solar Panel",
+   "label": "Capacity per pound and kit cost per modeled usable AC Wh",
+   "value": "41.3 Wh/lb station only; $0.757/usable Wh",
+   "source": "https://us.fossibot.com/products/fossibot-f1800-solar-generator",
+   "source_title": "FOSSiBOT F1800 Solar Generator Kit",
+   "read": "2026-12-21",
+   "note": "Capacity density = 1,024 Wh ÷ 24.8 lb = 41.3 Wh/lb. Kit cost = $659.00 ÷ 870.4 Wh = $0.757/Wh. One 200 W panel selected. The store shows preorder with restock expected December 25, 2026. The selected total is $659 despite a separate Extra $50 Off badge."
+  },
+  {
+   "product": "FOSSiBOT F1800 + 200 W Solar Panel",
+   "label": "High-load discharge test and indicative kit cost",
+   "value": "963 Wh delivered at a 1,200 W test load; $0.684/Wh if reproduced",
+   "source": "https://zolotube.com/watch?v=abNnFSEhwtw",
+   "source_title": "UpsideDownFork FOSSiBOT F1800 review, mirrored video description",
+   "read": "2026-12-21",
+   "note": "UpsideDownFork reports 963 Wh on the UK unit. Applying the US kit price gives $659.00 ÷ 963 Wh = $0.684/Wh. The test is useful supporting evidence, with market and load differences limiting comparison to the US BLUETTI test. https://us.fossibot.com/products/fossibot-f1800-solar-generator"
+  },
+  {
+   "product": "GEYOTO N1000 + S200",
+   "label": "Capacity per pound and kit cost per modeled usable AC Wh",
+   "value": "40.0 Wh/lb station only; 25.2 Wh/lb with panel; $0.758/usable Wh",
+   "source": "https://www.geyoto.com/products/1024wh-solar-generator-kit-200w-panel",
+   "source_title": "GEYOTO N1000 Solar Generator Kit 1024Wh 1800W + 200W Panel",
+   "read": "2026-12-21",
+   "note": "Station density = 1,024 Wh ÷ 25.57 lb = 40.0 Wh/lb. Kit density = 1,024 Wh ÷ (25.57 + 14.99) lb = 25.2 Wh/lb. Kit cost = $659.99 ÷ 870.4 Wh = $0.758/Wh. Classic Black selected. The Christmas sale is listed December 8–28 and the station and panel ship separately."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2 + 200 W Solar Panel",
+   "label": "Capacity per pound and kit cost per modeled usable AC Wh",
+   "value": "40.5 Wh/lb station only; $0.803/usable Wh",
+   "source": "https://www.bluettipower.com/products/elite-100-v2-200w-solar?variant=47048301347035",
+   "source_title": "BLUETTI Elite 100 V2 + 200W Solar",
+   "read": "2026-12-21",
+   "note": "Capacity density = 1,024 Wh ÷ 25.3 lb = 40.5 Wh/lb using the US manual. Kit cost = $699.00 ÷ 870.4 Wh = $0.803/Wh. BLUETTI lists $729 before the discount and late December for the station. The separate SP200L listing says January 25 for orders placed on or after December 14. https://www.bluettipower.com/collections/solar-generators?view=list and https://www.bluettipower.com/products/200w-portable-solar-panel?variant=46104316248283"
+  },
+  {
+   "product": "BLUETTI Elite 100 V2 + 200 W Solar Panel",
+   "label": "Measured high-load usable AC energy and kit cost per measured Wh",
+   "value": "890 Wh AC delivered; $0.785/measured Wh",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/bluetti-elite-100-v2",
+   "source_title": "Bluetti Elite 100 V2 Review | OutdoorGearLab",
+   "read": "2026-12-21",
+   "note": "Kenji Mowrey's GearLab review reports 890 Wh. GearLab's method uses an AC load of about 80% of rated output, or approximately 1,440 W here. Kit cost = $699 ÷ 890 Wh = $0.785/Wh. https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station/how-we-test and https://www.bluettipower.com/products/elite-100-v2-200w-solar?variant=47048301347035"
+  },
+  {
+   "product": "ALLPOWERS P1800 + SE200",
+   "label": "Delivered AC energy needed to match BLUETTI's value",
+   "value": "788 Wh AC at the same test load",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-200w-solar-panel",
+   "source_title": "ALLPOWERS P1800 1024Wh with 200W Solar Panel",
+   "read": "2026-12-21",
+   "note": "Break-even = $618.55 ÷ ($699.00 ÷ 890 Wh) = 787.6 Wh. This is the threshold a comparable US test would have to clear for ALLPOWERS to win on cost per delivered Wh. https://www.outdoorgearlab.com/reviews/camping-and-hiking/power-station/bluetti-elite-100-v2 and https://www.bluettipower.com/products/elite-100-v2-200w-solar?variant=47048301347035"
+  },
+  {
+   "product": "AFERIY Nomad1800 P180 + 200 W Portable Solar Panel",
+   "label": "Capacity per pound and advertised kit cost per modeled usable AC Wh",
+   "value": "39.9 Wh/lb station only; $0.803/usable Wh",
+   "source": "https://www.aferiy.com/products/aferiy-p180-portable-power-station-1800w-1024wh",
+   "source_title": "AFERIY P180 1800W 1024Wh LiFePO4 Portable Power Station",
+   "read": "2026-12-21",
+   "note": "Capacity density = 1,024 Wh ÷ (11.64 kg × 2.20462 lb/kg) = 39.9 Wh/lb. Kit cost = $699.00 ÷ 870.4 Wh = $0.803/Wh. The US variant selector displays $699 for the 200 W portable-panel configuration, down from $799. Kit-specific availability and dispatch remain open."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Classic + 2 × 100 W Rigid Solar Panels",
+   "label": "Screened configuration",
+   "value": "$659 displayed; 200 W combined",
+   "source": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station?variant=55618080473161",
+   "source_title": "EcoFlow DELTA 3 Classic Portable Power Station",
+   "read": "2026-12-21",
+   "note": "2 × 100 W = 200 W across two rigid panels. The maker already gives a 6.4-hour solar refill estimate for that pair. This configuration falls outside the single-panel comparison."
+  },
+  {
+   "product": "Jackery Explorer 1000 v2 + SolarSaga 200W",
+   "label": "Screened configuration",
+   "value": "$879 displayed; 1,500 W continuous AC",
+   "source": "https://www.jackery.com/products/explorer-1000-portable-power-station",
+   "source_title": "Jackery 1000 v2 Solar Generator | Explorer 1000 v2 Solar Kit",
+   "read": "2026-12-21",
+   "note": "$879 − $700 = $179 over the cap. The US page also rates the inverter 300 W below the brief's 1,800 W line."
+  }
+ ],
+ "unsourced": [
+  "Comparable US full-to-cutoff AC discharge at approximately 1,440 W for the ALLPOWERS P1800, FOSSiBOT F1800, GEYOTO N1000 and non-Pro AFERIY P180. I checked maker pages, available manuals and named reviews. The FOSSiBOT result I could read was from a UK unit.",
+  "US-only ALLPOWERS P1800 station weight. The US listing and accessible manual text yielded no figure. The density calculation identifies the maker's UK weight as a proxy.",
+  "Measured empty-to-full solar times under matched conditions for the single-panel kits. I checked the exact kit listings, manuals and named reviews. The refill figures are modeled from the included panels' ratings.",
+  "Exact supplied panel model and kit-specific panel dispatch for the BLUETTI bundle. The bundle names one 200 W panel and the standalone SP200L has a dated shipping notice. FOSSiBOT's kit listing also gives wattage without an exact panel model.",
+  "Checkout applicability of FOSSiBOT's Extra $50 Off badge and AFERIY's exact $699 variant dispatch. No cart check was performed. The AFERIY product lookup returned HTTP 429.",
+  "Current exact US bundle price and availability for the original Anker SOLIX C1000 + 200 W and the C1000 Gen 2 + 200 W. The direct product pages were inaccessible and the store checker returned HTTP 404. The saved chat's PzDeals offers could not be verified from readable seller listings."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

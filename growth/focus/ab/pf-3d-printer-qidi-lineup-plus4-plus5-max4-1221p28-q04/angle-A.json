@@ -1,0 +1,88 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that QIDI Studio’s default 0.4 mm presets cap a solid, bed-aligned square footprint at 293 mm per side on the Plus4, 311 mm on the Plus5, and 374 mm on the Max4 once the presets’ excluded areas are accounted for.",
+ "standout": 2,
+ "standout_why": "QIDI’s fit guide flags the Plus5’s 9 × 13 mm cutter corner and lists the nominal envelopes. Owen Marsh’s Max4 review advises checking profile exclusions, and QIDI’s Max4 spec sheet gives the nominal dimensions. None converts those exclusions into a comparable square-footprint limit across the three printers. The calculation shows why a solid 315 × 315 mm footprint already favors the Max4. Sources read 2026-12-21. [QIDI fit guide](https://qidi3d.com/blogs/news/qidi-max4-vs-plus5-build-volume) · [3D Printer World review](https://www.3dprinterworld.com/qidi-max4-review/) · [QIDI Max4 TechSpecs](https://us.qidi3d.com/pages/qidi-max4-techspecs)",
+ "decides": "Keep the Plus4 if your recurring parts fit its current preset with supports and brims. The Plus5 buys 18 mm more per side for this footprint shape. The Max4 buys 81 mm more per side and is the size upgrade for a recurring part with a 315 × 315 mm occupied footprint that needs to print flat and aligned with the bed. Check the actual sliced part before buying. A long narrow part or a part with a cutaway corner can use the bed differently. These limits come from preset geometry. Dealectric did not test units.",
+ "candidates": [
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "QIDI Max4"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus4",
+   "label": "Largest solid, bed-aligned square footprint",
+   "value": "293 × 293 mm",
+   "source": "https://github.com/QIDITECH/QIDIStudio/blob/v2.07.02.73/resources/profiles/X%204%20Series/machine/Qidi%20X-Plus%204%200.4%20nozzle.json",
+   "source_title": "QIDI Studio v2.07.02.73 — Qidi X-Plus 4 0.4 nozzle preset",
+   "read": "2026-12-21",
+   "note": "The 305 × 305 mm profile has a 12 × 20 mm front-right exclusion and a 35 × 3 mm rear-left exclusion. Using the 293 mm span to the left of the front-right exclusion and staying below the rear-left strip yields the largest square. Reserving 5 mm on each side leaves a 283 × 283 mm part."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Largest solid, bed-aligned square footprint",
+   "value": "311 × 311 mm",
+   "source": "https://github.com/QIDITECH/QIDIStudio/blob/v2.07.02.73/resources/profiles/X%205%20Series/machine/Qidi%20X-Plus%205%200.4%20nozzle.json",
+   "source_title": "QIDI Studio v2.07.02.73 — Qidi X-Plus 5 0.4 nozzle preset",
+   "read": "2026-12-21",
+   "note": "On the 320 × 320 mm profile, placing the square to the right of the 9 × 13 mm cutter exclusion leaves 311 mm. Placing it above the exclusion leaves 307 mm. Reserving 5 mm on each side leaves a 301 × 301 mm part."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Largest solid, bed-aligned square footprint",
+   "value": "374 × 374 mm",
+   "source": "https://github.com/QIDITECH/QIDIStudio/blob/v2.07.02.73/resources/profiles/X%204%20Series/machine/Qidi%20X-Max%204%200.4%20nozzle.json",
+   "source_title": "QIDI Studio v2.07.02.73 — Qidi X-Max 4 0.4 nozzle preset",
+   "read": "2026-12-21",
+   "note": "The 390 × 390 mm preset has a stepped front-left exclusion and strips at both rear corners. The largest square starts to the right of the 16 mm-wide front step and ends before either rear strip. Using the narrower 6 mm step requires starting at least 13 mm back, leaving at most 371 mm before the rear-right strip. Reserving 5 mm on each side leaves a 364 × 364 mm part."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "QIDI US listed price and dispatch",
+   "value": "$649.00 USD",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI US Store — Plus4 3D Printer",
+   "read": "2026-12-21",
+   "note": "Plus4 with one filament spool, SKU PLUS4001+PLAMHS. Listed in stock with dispatch in 1–3 business days after processing. The Shopify checker returned HTTP 429, so prices and stock were read directly from QIDI’s US pages."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "QIDI US listed price and dispatch",
+   "value": "$699.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI US Store — QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "Plus5 Standard, SKU PLUS5001. Listed in stock with US warehouse dispatch within 3 business days after processing. QIDI’s FAQ specifies the Plus5 hub and signal cable to carry over a Plus4 QIDI Box."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "QIDI US listed price and dispatch",
+   "value": "$1,049.00 USD",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI US Store — QIDI Max4 3D Printer",
+   "read": "2026-12-21",
+   "note": "Max4 Standard with one Polar Cooler, SKU MAX4001+KT01. Listed in stock with printer dispatch from the US warehouse in 1–3 business days after processing. QIDI says the cooler ships separately within one month."
+  },
+  {
+   "product": "general",
+   "label": "Hub and signal cable for transferring an existing QIDI Box",
+   "value": "$35.99 USD, sold out",
+   "source": "https://us.qidi3d.com/products/qidi-box-hub-and-signal-cable?variant=51871487361344",
+   "source_title": "QIDI US Store — QIDI BOX Hub and Signal Cable, PLUS5/MAX4 variant",
+   "read": "2026-12-21",
+   "note": "The US listing identifies the shared Plus5/Max4 variant as SKU MAX4037. The Plus5 product FAQ names this accessory for an existing Plus4 Box. Single-spool printing uses the printer’s external feed."
+  }
+ ],
+ "unsourced": [
+  "Maximum physically validated solid-square prints at the calculated limits. QIDI’s US listings, technical sheets, and the named reviews provide nominal dimensions, preset data, or other test prints rather than a matched physical test at these limits.",
+  "Direct access to the saved PCMag review on Yahoo Tech and the PCMag copies was blocked. The search index returned Michael Lydick’s article text, but no finding relies on it."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

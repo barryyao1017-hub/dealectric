@@ -1,0 +1,218 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "B",
+  "why_angle": "The cited pages give the rated dual-nozzle dimensions, and the saved answer flags one cutter zone. This page uses both QIDI cutter exclusions to calculate a placement that leaves 5 mm of depth, then shows how much of the remaining width a brim can use.",
+  "slug": "238-mm-square-dual-nozzle-printing-fit",
+  "must": [
+   "Pick the QIDI Q3D Combo.",
+   "240 × 260 mm dual-nozzle printing area"
+  ],
+  "products": [
+   {
+    "slug": "qidi-q3d",
+    "brand": "QIDI",
+    "program": "awin:qidi",
+    "category": "3d-printer",
+    "name": "QIDI Q3D Standard Dual-Nozzle 3D Printer",
+    "model": "Q3D / Standard / Pre-Sale (US SKU Q3D001)",
+    "url": "https://us.qidi3d.com/products/q3d?variant=68128258949440",
+    "price": 529,
+    "verified": "2026-12-21",
+    "specs": [
+     [
+      "US preorder total",
+      "$529 total, made up of a refundable $30 deposit and a $499 balance. QIDI lists $599 as the regular printer-only price."
+     ],
+     [
+      "Build volume with both nozzles",
+      "240 × 260 × 255 mm (width × depth × height), per QIDI"
+     ],
+     [
+      "Build volume with the main nozzle",
+      "260 × 260 × 260 mm, per QIDI"
+     ],
+     [
+      "Filament feed",
+      "Two built-in nozzle paths. The standard printer can feed one model filament and one support filament without a QIDI Box."
+     ],
+     [
+      "Active chamber heating",
+      "Up to 70 °C, per QIDI"
+     ]
+    ],
+    "warranty": "QIDI lists a one-year consumer printer warranty from receipt.",
+    "returns": "QIDI accepts eligible returns within 14 days of receipt. Original packaging and all included parts are required. The buyer pays return shipping for a change of mind.",
+    "summary": "The printer-only Q3D has the same rated dual-nozzle area as the Q3D Combo.",
+    "fit": "For a 238 mm square including supports, the rated overlap leaves 2 mm of total width. Check the actual slice with the cutter zones, brim and prime tower.",
+    "ship_notes": [
+     "US Standard Pre-Sale was open for reservations on 2026-12-21. QIDI estimates dispatch about three months after order placement and full payment.",
+     "QIDI says the balance is due within seven days of notification and any applicable shipping fees are shown at final payment. Read 2026-12-21."
+    ],
+    "caveats": [
+     "With the cutters installed, QIDI marks 5 × 17 mm and 11 × 17 mm front corner areas as non-printable by default."
+    ]
+   }
+  ],
+  "page": {
+   "title": "Will a 238 mm square part fit flat with both nozzles?",
+   "h1": "Will a 238 mm square part with supports fit flat using both nozzles?",
+   "desc": "Compare dual-nozzle printing areas for a 238 mm square part, including how much room the supports, cutter zones, brim and prime tower leave.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Pick the QIDI Q3D Combo. A 238 mm square part including supports fits flat on paper in its 240 × 260 mm dual-nozzle printing area. Skipping the front 17 mm leaves 5 mm of depth. The Bambu X2D is too narrow at 235.5 mm. Check the brim and prime tower in the slicer.</p>",
+   "columns": [
+    [
+     "shared_area",
+     "Rated area with both nozzles"
+    ],
+    [
+     "width_margin",
+     "Width left for a 238 mm square"
+    ],
+    [
+     "single_area",
+     "Area with one nozzle"
+    ],
+    [
+     "feed",
+     "Two-nozzle setup"
+    ],
+    [
+     "chamber",
+     "Rated active chamber heat"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "qidi-q3d-combo",
+     "model": "QIDI Q3D Combo",
+     "cells": {
+      "shared_area": "240 × 260 mm (QIDI)",
+      "width_margin": "2 mm spare",
+      "single_area": "260 × 260 mm, main nozzle",
+      "feed": "Main and auxiliary nozzles, QIDI Box included",
+      "chamber": "70 °C"
+     }
+    },
+    {
+     "slug": "qidi-q3d",
+     "model": "QIDI Q3D Standard",
+     "cells": {
+      "shared_area": "240 × 260 mm (QIDI)",
+      "width_margin": "2 mm spare",
+      "single_area": "260 × 260 mm, main nozzle",
+      "feed": "Main and auxiliary nozzles, Box optional",
+      "chamber": "70 °C"
+     }
+    },
+    {
+     "slug": "bambu-lab-h2d",
+     "model": "Bambu Lab H2D Basic",
+     "cells": {
+      "shared_area": "300 × 320 mm (Bambu Lab)",
+      "width_margin": "62 mm spare",
+      "single_area": "325 × 320 mm per nozzle",
+      "feed": "Left and right nozzles, two external spools supported",
+      "chamber": "65 °C"
+     }
+    },
+    {
+     "slug": "bambu-lab-x2d",
+     "model": "Bambu Lab X2D",
+     "cells": {
+      "shared_area": "235.5 × 256 mm (Bambu Lab)",
+      "width_margin": "2.5 mm short",
+      "single_area": "256 × 256 mm, main nozzle",
+      "feed": "Main and auxiliary nozzles, two external spools supported",
+      "chamber": "65 °C"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>If you want one nozzle to print the part and the other to lay down a separate support material, check the area both nozzles can reach. Look for the maker’s dimensions for dual-nozzle printing, then use the printer’s slicer profile to check the actual toolpaths. Dealectric does not test units.</p><ul><li>Q3D Standard and Combo width left: 240 − 238 = 2 mm total.</li><li>Q3D depth left behind the front 17 mm: 260 − 17 − 238 = 5 mm.</li><li>X2D width shortfall: 238 − 235.5 = 2.5 mm. Turning a true square on the plate can only keep or increase its projected width.</li><li>H2D width left: 300 − 238 = 62 mm before the slicer adds anything.</li></ul><table><thead><tr><th scope=\"col\">What you need</th><th scope=\"col\">Which fits</th></tr></thead><tbody><tr><td>Print flat with dedicated supports and also use a four-spool feeder</td><td>Q3D Combo. The QIDI Box is included.</td></tr><tr><td>Print the same job with one spool per nozzle</td><td>Q3D Standard at {price:qidi-q3d}. It has the same two nozzles and the same footprint as the Combo at {price:qidi-q3d-combo}.</td></tr><tr><td>Keep more room for a brim or prime tower</td><td>H2D Basic. Its left and right nozzles share a 300 × 320 mm area and can use external spools.</td></tr></tbody></table><p>QIDI lists the Standard and Combo as preorders. Its shipping estimate is about three months after order placement and full payment.</p><h2>Where to place the square in QIDI Studio</h2><p>QIDI reserves 5 × 17 mm at the front left and 11 × 17 mm at the front right for the cutters. Keep the square parallel to the plate edges and start with its front edge just behind that 17 mm strip. This leaves 5 mm of depth to distribute around the square before adding a brim.</p><p>A brim that extends equally on both sides has at most (240 − 238) ÷ 2 = 1 mm per side in the rated width. That uses the entire 240 mm. Before reserving, select the Q3D profile, assign the actual support or interface material to the auxiliary nozzle and preview the sliced part. Check the outermost support and brim lines against the cutter zones and make sure the prime tower has a place of its own.</p><h2>Not recommended</h2><p>Skip the X2D if this square must stay flat and use both nozzles. Its 256 mm main-nozzle width includes a strip Bambu Studio reserves for that nozzle, and Bambu’s manual says a model placed there uses the main nozzle for all its filaments. The X2D is an option for narrower jobs. In Nick Nicholls’s matched PETG jaw test with a PLA support interface, the X2D took 4 h 14 min with 0 g of purge, versus 7 h 25 min and 59.69 g of purge on the single-nozzle P2S.</p><p>The QIDI Q2 Combo has a larger rated footprint and changes spools through a single nozzle. Buy it only if you can use a one-nozzle workflow.</p>",
+   "sources": [
+    [
+     "QIDI US Standard and Combo preorder totals, SKUs, deposit, balance and dispatch estimate. Read 2026-12-21.",
+     "https://us.qidi3d.com/products/q3d"
+    ],
+    [
+     "QIDI engineering sheet for single- and dual-nozzle dimensions, both cutter zones and 70 °C active chamber rating. Read 2026-12-21.",
+     "https://cdn.shopify.com/s/files/1/0561/3201/0067/files/Q3D-TDS-20261127.pdf?v=1795780309"
+    ],
+    [
+     "QIDI’s printer and feeder comparison covers the built-in support nozzle, four-slot Box, Q2 Combo’s single nozzle and slicer checks for brims and towers. Read 2026-12-21.",
+     "https://us.qidi3d.com/blogs/news/qidi-q3d-vs-q2-combo"
+    ],
+    [
+     "QIDI US consumer printer warranty. Read 2026-12-21.",
+     "https://us.qidi3d.com/pages/warranty-statement"
+    ],
+    [
+     "QIDI US return window, packaging requirements and return shipping terms. Read 2026-12-21.",
+     "https://us.qidi3d.com/pages/return-refund-policy"
+    ],
+    [
+     "Bambu Lab X2D engineering dimensions by nozzle mode and 65 °C active chamber rating. Read 2026-12-21.",
+     "https://store.bblcdn.com/s1/default/51cfa300ccf54616a32c8de18065851d/X2D_spec.pdf"
+    ],
+    [
+     "Bambu Lab X2D manual on the main-nozzle-only strip, support assignment and external spools. Read 2026-12-21.",
+     "https://csm.bblcdn.com/hub/7c58718aaa2e40edab56efb87419a96a.pdf"
+    ],
+    [
+     "3D Universe listed the US X2D printer-only at $599, available to order, with shipping expected to begin around 2027-01-05. Read 2026-12-21.",
+     "https://shop3duniverse.com/collections/equipment/products/bambu-lab-x2d"
+    ],
+    [
+     "Dynamism listed the X2D printer-only at $599, in stock with dispatch in one to two business days and the promotion through January 5. Read 2026-12-21.",
+     "https://www.dynamism.com/bambu-lab/bambu-lab-3d-printers/bambu-lab-x2d.html"
+    ],
+    [
+     "Nick Nicholls’s matched X2D and P2S print using a PETG model and PLA support interface, with print times and purge weights. Read 2026-12-21.",
+     "https://planet3dp.com/bambu-lab-p2s-vs-x2d/"
+    ],
+    [
+     "Bambu Lab H2D manual shows the left and right nozzle reach, their overlap and 65 °C active chamber heating. Read 2026-12-21.",
+     "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf#page=70"
+    ],
+    [
+     "Bambu Lab H2D standalone setup guide shows the included holders and routing for two external spools. Read 2026-12-21.",
+     "https://csm.bblcdn.com/hub/default/02f0b00a4c7e45168c9e40da04077ca1.pdf#page=16"
+    ],
+    [
+     "3D Universe listed the US H2D Basic PF003-D-US2 at $1,449. Read 2026-12-21.",
+     "https://shop3duniverse.com/collections/equipment/products/bambu-lab-h2d-basic"
+    ],
+    [
+     "B&H listed the same US H2D printer-only SKU at $1,449 and in stock. Read 2026-12-21.",
+     "https://www.bhphotovideo.com/c/product/1981202-REG/bambu_lab_pf003_d_us2_h2d_us_3d_printer.html"
+    ]
+   ]
+  },
+  "unsourced": [
+   "The shopper’s exact sliced fit with generated supports, brim and prime tower. QIDI’s engineering sheet and US comparison guide establish the rated workspace and the checks to run. The model file and print settings were unavailable.",
+   "Direct US Bambu Lab pricing and dispatch for the X2D and H2D on 2026-12-21. The maker’s listings were inaccessible and the prescribed price checker returned HTTP 404. Opened retailer offers are listed in the sources."
+  ]
+ },
+ "checked": 69,
+ "changed": [
+  {
+   "where": "page.sources[7][0]",
+   "was": "out of stock",
+   "now": "available to order",
+   "why": "The retailer’s page displays conflicting availability indicators. Its Shopify product and variant records both returned available=true at $599, and the listing specifies shipping around January 5, 2027. This wording avoids asserting physical inventory. https://shop3duniverse.com/products/bambu-lab-x2d read 2026-12-21."
+  },
+  {
+   "where": "page.sources[8][0]",
+   "was": "the promotion through 2027-01-05",
+   "now": "the promotion through January 5",
+   "why": "Dynamism explicitly gives January 5 as the promotion deadline but omits the year. https://www.dynamism.com/bambu-lab/bambu-lab-3d-printers/bambu-lab-x2d.html read 2026-12-21."
+  }
+ ],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

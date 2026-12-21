@@ -1,0 +1,207 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that QIDI Studio’s stock Max4 profile leaves at most 361 mm of continuous depth for a flat, axis-aligned footprint spanning the full 390 mm width.",
+ "standout": 2,
+ "standout_why": "On 2026-12-21, QIDI’s Max4 TechSpecs and Max4-versus-Plus5 fit guide gave the nominal Max4 envelope, and 3D Printer World flagged edge exclusions without giving their dimensions or the resulting full-width depth. QIDI’s published slicer profile supplies the coordinates that make the fit check actionable. https://us.qidi3d.com/pages/qidi-max4-techspecs · https://qidi3d.com/blogs/news/qidi-max4-vs-plus5-build-volume · https://www.3dprinterworld.com/qidi-max4-review/",
+ "decides": "Keep the Plus4 if the actual sliced part fits. Choose the Max4 when a required one-piece part exceeds the Plus5’s usable space and fits the Max4’s stock profile with its brim and supports. For a part that nearly fills the bed, load the actual model into QIDI Studio before buying. If the upgrade also needs to reuse a Plus4 QIDI Box, check availability of the shared Plus5/Max4 hub and signal cable before counting on a printer-only purchase.",
+ "candidates": [
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "QIDI Max4"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Max4",
+   "label": "Stock QIDI Studio fit with 0.4 mm nozzle",
+   "value": "390 × 361 mm maximum geometric footprint at full width, before clearance",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%204%20Series/machine/Qidi%20X-Max%204%200.4%20nozzle.json",
+   "source_title": "QIDI Studio X-Max 4 0.4 nozzle machine profile",
+   "read": "2026-12-21",
+   "note": "The profile defines a nominal 390 × 390 × 340 mm envelope. It reserves a stepped lower-left area of 16 × 13 mm plus 6 × 10 mm, a 53 × 3 mm upper-left area, and a 52 × 6 mm upper-right area. A rectangle spanning X = 0–390 mm must stay between Y = 23 and Y = 384 mm, giving 384 − 23 = 361 mm. This is a calculation from the stock profile on QIDI’s main branch. Actual slicer clearance, supports and brims reduce the available footprint."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "0.6 mm nozzle fit profile",
+   "value": "Inherits the 0.4 mm profile’s bed exclusions",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%204%20Series/machine/Qidi%20X-Max%204%200.6%20nozzle.json",
+   "source_title": "QIDI Studio X-Max 4 0.6 nozzle machine profile",
+   "read": "2026-12-21",
+   "note": "The 0.6 mm profile inherits the 0.4 mm profile and supplies no replacement bed-exclusion field."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Stock QIDI Studio fit with 0.4 mm nozzle",
+   "value": "320 × 307 mm maximum geometric footprint at full width, before clearance",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%205%20Series/machine/Qidi%20X-Plus%205%200.4%20nozzle.json",
+   "source_title": "QIDI Studio X-Plus 5 0.4 nozzle machine profile",
+   "read": "2026-12-21",
+   "note": "The 320 × 320 mm bed profile excludes X = 0–9 mm and Y = 0–13 mm at the lower left. At full width the depth is 320 − 13 = 307 mm."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Full-plate printing",
+   "value": "Remove the filament cutter to recover the default 9 × 13 mm exclusion",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs",
+   "read": "2026-12-21",
+   "note": "QIDI documents cutter removal for full-plate printing. The stock profile’s automatic filament-change routine calls the cutter. https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%205%20Series/machine/Qidi%20X-Plus%205%200.4%20nozzle.json"
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Stock QIDI Studio fit with 0.4 mm nozzle",
+   "value": "305 × 282 mm maximum geometric footprint at full width, before clearance",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/X%204%20Series/machine/Qidi%20X-Plus%204%200.4%20nozzle.json",
+   "source_title": "QIDI Studio X-Plus 4 0.4 nozzle machine profile",
+   "read": "2026-12-21",
+   "note": "The 305 × 305 mm bed profile has a 12 × 20 mm lower-right exclusion and a 35 × 3 mm upper-left exclusion. At full width the depth is 302 − 20 = 282 mm."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Transfer an existing QIDI Box",
+   "value": "Plus4 or Q2 Box requires the Plus5/Max4 Hub and Signal Cable. Max4 Box connects directly.",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "The US product FAQ names both transfer cases."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Transfer an existing Plus4 QIDI Box",
+   "value": "Use the target-model PLUS5/MAX4 Hub and Signal Cable, SKU MAX4037",
+   "source": "https://us.qidi3d.com/products/qidi-box-hub-and-signal-cable?variant=51871487361344",
+   "source_title": "QIDI BOX Hub and Signal Cable",
+   "read": "2026-12-21",
+   "note": "QIDI’s Box FAQ identifies the hub and cable as the model-specific parts and specifies adapting an existing Box with target-model hardware. The selected US variant showed $35.99 and Sold Out. QIDI also lists a full PLUS5/MAX4 conversion kit at $40.99, sold out in the US. https://us.qidi3d.com/products/qidi-box · https://us.qidi3d.com/products/upgrade-accessory-kit-for-qidi-box"
+  },
+  {
+   "product": "general",
+   "label": "Multiple QIDI Boxes",
+   "value": "4 slots per Box, up to 4 Boxes and 16 slots. PLUS4 and PLUS5/Q2/MAX4 use different expansion-kit variants.",
+   "source": "https://us.qidi3d.com/products/qidi-box-expansion-kit",
+   "source_title": "QIDI BOX Expansion Kit",
+   "read": "2026-12-21",
+   "note": "Two or more Boxes require the separate expansion kit. For Plus5, QIDI explicitly specifies both the PLUS5/MAX4 hub and cable and the PLUS5/Q2/MAX4 expansion kit. The shared expansion variant was $39.99 and sold out in the US storefront. https://us.qidi3d.com/products/qidi-box · https://us.qidi3d.com/products/plus5"
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "QIDI Box firmware and controls",
+   "value": "V1.7.0 release added multicolor functions. V2.1.1 added support for newer Box firmware.",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/releases",
+   "source_title": "QIDITECH QIDI_PLUS4 firmware releases",
+   "read": "2026-12-21",
+   "note": "QIDI’s V2.1.1 update notes direct users to current QIDI Studio for Box filament settings and exclude Fluidd from that function."
+  },
+  {
+   "product": "general",
+   "label": "QIDI Box feed and spool limits",
+   "value": "1.75 mm filament. Spools 195–202 mm in diameter and 50–72 mm wide. PPS-CF feeds. QIDI PAHT-CF and TPU 95A are excluded.",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box",
+   "read": "2026-12-21",
+   "note": "QIDI also excludes generic TPU, TPE, damp PVA or BVOH, some silk PLA, and glow-in-the-dark PLA. TPU 64D and dry PVA or BVOH are listed as supported. QIDI advises an adapter ring for cardboard spools."
+  },
+  {
+   "product": "general",
+   "label": "QIDI Box drying limit",
+   "value": "65 °C maximum, including drying while printing",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box",
+   "read": "2026-12-21",
+   "note": "This is the feeder’s drying rating. Compare it with the filament’s separate pre-drying specification."
+  },
+  {
+   "product": "general",
+   "label": "QIDI PPS-CF preparation and nozzle pairing",
+   "value": "Pre-dry at 100–140 °C for 8–12 hours. Use a 0.4, 0.6 or 0.8 mm hardened-steel or bimetal nozzle.",
+   "source": "https://us.qidi3d.com/products/pps-cf-filament",
+   "source_title": "QIDI PPS-CF Carbon Fiber Filament",
+   "read": "2026-12-21",
+   "note": "QIDI lists the filament as Box-feed compatible and explicitly excludes a 0.2 mm nozzle. The Box’s 65 °C heater falls 35 °C below the bottom of QIDI’s pre-drying range. https://us.qidi3d.com/products/qidi-box"
+  },
+  {
+   "product": "general",
+   "label": "QIDI PAHT-CF preparation and feed path",
+   "value": "Pre-dry at 80–100 °C for 4–6 hours and feed externally from a sealed dry box below 15% RH",
+   "source": "https://us.qidi3d.com/products/qidi-paht-cf-carbon-fiber-filament",
+   "source_title": "QIDI PAHT-CF Carbon Fiber Nylon Filament",
+   "read": "2026-12-21",
+   "note": "QIDI’s printing guide specifies an external feed path for this filament and excludes the QIDI Box. https://qidi3d.com/blogs/guides/how-to-print-paht-cf-filament"
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Replacement bimetal nozzle family",
+   "value": "Plus4-specific 0.2, 0.4, 0.6 and 0.8 mm variants",
+   "source": "https://us.qidi3d.com/products/plus-4-bimetal-nozzles-2pcs",
+   "source_title": "Plus4 Bimetal Nozzles (2pcs)",
+   "read": "2026-12-21",
+   "note": "QIDI lists this family under Plus4 compatibility."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Replacement bimetal nozzle family",
+   "value": "PLUS5/Q2/Q2C 0.2, 0.4, 0.6 and 0.8 mm variants",
+   "source": "https://us.qidi3d.com/products/q2-bimetal-nozzles2pc",
+   "source_title": "QIDI Q2 Bimetal Nozzles (2pcs)",
+   "read": "2026-12-21",
+   "note": "Although the listing title names Q2, its compatibility selector explicitly includes Plus5 and Q2C."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Replacement bimetal nozzle family",
+   "value": "Max4-specific 0.2, 0.4, 0.6 and 0.8 mm variants",
+   "source": "https://us.qidi3d.com/products/max4-bimetal-nozzles2pcs",
+   "source_title": "QIDI Max4 Bimetal Nozzles (2pcs)",
+   "read": "2026-12-21",
+   "note": "QIDI explicitly rules out swapping these nozzles with Plus4 or Q2 because of hotend design and nozzle length. QIDI lists Plus5 under the separate Q2 nozzle family."
+  },
+  {
+   "product": "general",
+   "label": "Polar Cooler compatibility",
+   "value": "QIDI lists Plus5, Q2 and Max4. With PLA, keep the chamber at or below 45 °C even with the cooler.",
+   "source": "https://us.qidi3d.com/products/qidi-polar-cooler",
+   "source_title": "QIDI Polar Cooler",
+   "read": "2026-12-21",
+   "note": "Plus4 is outside the accessory’s published compatibility list."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "US variant availability",
+   "value": "$649 USD for Plus4 + one filament, in stock",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer?variant=50737704501568",
+   "source_title": "QIDI Plus4 3D Printer",
+   "read": "2026-12-21",
+   "note": "QIDI quoted 1–3 business days from the local warehouse once processed. This is the US store variant."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US printer and feeder bundle",
+   "value": "$699 USD Standard or $849 USD Standard Combo with one QIDI Box, both in stock",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "The Box adds $150 at the listed bundle prices. QIDI quoted dispatch within 3 business days from its US warehouse once processed, with a peak-season caveat."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "US printer and feeder bundle",
+   "value": "$1,049 USD Standard with Polar Cooler or $1,199 USD Standard Combo with Polar Cooler and one QIDI Box, both in stock",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer",
+   "read": "2026-12-21",
+   "note": "The Box adds $150 at the listed bundle prices. QIDI quoted printer dispatch in 1–3 business days from its US warehouse once processed, with the cooler shipped separately within one month. Storecheck matched both exact variants."
+  }
+ ],
+ "unsourced": [
+  "A Max4 supported procedure and guaranteed usable envelope after removing hardware or clearing bed exclusions. The US TechSpecs and TDS show the nominal dimensions, and QIDI’s published stock profile verifies the default exclusions. The fit numbers above apply to that profile.",
+  "A minimum Box firmware version for transferring an existing unit specifically to Plus5 or Max4. QIDI’s Plus5 and Box FAQs specify the hardware, and the Plus4 release notes document Plus4 firmware changes.",
+  "Direct access to Michael Lydick’s Yahoo Tech/PCMag Max4 review was blocked. No specification or compatibility claim relies on that page.",
+  "Storecheck returned HTTP 429 for the Plus4, Plus5 and accessory requests. The prices and stock statuses reported for those items came from their opened QIDI US listings and exact variant data."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

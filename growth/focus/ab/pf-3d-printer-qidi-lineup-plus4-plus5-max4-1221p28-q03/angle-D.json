@@ -1,0 +1,89 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Plus4’s heater airflow can warm the stock sensor ahead of the print area, where the Plus4 Community Wiki measured about 45 °C at the point its tested startup routine would begin printing.",
+ "standout": 2,
+ "standout_why": "QIDI’s Plus4-to-Plus5 comparison gives a Plus4 warm-up time without a probe location, and its Max4-versus-Plus5 fit guide covers orientation, supports and the cutter exclusion. Denise Bertacchi measured the Plus5’s top glass, while China-Gadgets used thermal imaging on the Max4’s bed. The community test measures air near the toolhead and explains why it can lag the displayed temperature. The result helps diagnose the existing printer, but it does not establish which upgrade heats the print area more evenly. Sources read 2026-12-21: https://qidi3d.com/blogs/news/qidi-plus-5-vs-plus-4, https://qidi3d.com/blogs/news/qidi-max4-vs-plus5-build-volume, https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review, https://www.china-gadgets.de/qidi-max4-corexy-3d-drucker-test/, https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-investigation/README.md.",
+ "decides": "If the part fits the Plus4 but a heat-sensitive filament starts lifting early, check the air temperature near the print area against the filament maker’s guidance before replacing the printer. If the part and its supports physically outgrow the Plus4, choose the Plus5 only when they fit its usable envelope in an acceptable orientation. Choose the Max4 when that same job fits only on its larger bed. Both upgrades have a rated chamber ceiling of 65 °C, so the published ceiling alone gives neither a thermal advantage.",
+ "candidates": [
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "QIDI Max4"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus4",
+   "label": "Air near the toolhead at the reported print-start threshold",
+   "value": "About 45 °C after about 10 min",
+   "source": "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-investigation/README.md#the-warm-up-phase",
+   "source_title": "Plus4 Community Wiki — Better Chamber Temperature Readings",
+   "read": "2026-12-21",
+   "note": "The project compared the stock sensor with a separate probe mounted at the toolhead. Heater air travels along the floor and up the right wall past the stock sensor before mixing through the chamber. This is one warm-up trace from the project’s test printer."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Published firmware chamber wait threshold",
+   "value": "2 °C below the requested target, capped at a 65 °C target",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/blob/main/config/gcode_macro.cfg#L3376",
+   "source_title": "QIDITECH QIDI_PLUS4 — gcode_macro.cfg",
+   "read": "2026-12-21",
+   "note": "When invoked with a nonzero target, QIDI’s published M191 macro waits on the stock chamber sensor using `MINIMUM={([s, 65]|min)-2}`. The shipped print-start sequence depends on firmware and slicer settings."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Nominal build envelope and rated chamber ceiling",
+   "value": "305 × 305 × 280 mm and 65 °C",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer — QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists a 400 W chamber heater. The US store showed SKU PLUS4001+PLAMHS at $649.00, in stock, with dispatch in 1–3 business days after processing."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Nominal build envelope and rated chamber ceiling",
+   "value": "320 × 320 × 300 mm and 65 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-plus5-techspecs",
+   "source_title": "QIDI Plus5 TechSpecs",
+   "read": "2026-12-21",
+   "note": "QIDI lists a 550 W chamber heater and a 9 × 13 mm lower-left exclusion with the cutter installed."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Nominal build envelope and rated chamber ceiling",
+   "value": "390 × 390 × 340 mm and 65 °C",
+   "source": "https://us.qidi3d.com/pages/qidi-max4-techspecs",
+   "source_title": "QIDI Max4 TechSpecs",
+   "read": "2026-12-21",
+   "note": "QIDI lists a 500 W chamber heater. The nominal envelope adds 70 mm on each horizontal axis and 40 mm in height over the Plus5."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US store price",
+   "value": "$699.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer — QIDI US Store",
+   "read": "2026-12-21",
+   "note": "Plus5 Standard, SKU PLUS5001. In stock. QIDI lists dispatch within 3 business days after processing."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "US store price",
+   "value": "$1,049.00 USD",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer — QIDI US Store",
+   "read": "2026-12-21",
+   "note": "The listed variant was Max4 Standard with Polar Cooler, SKU MAX4001+KT01. In stock. The printer dispatches within 1–3 business days after processing, and the cooler ships separately within one month."
+  }
+ ],
+ "unsourced": [
+  "Matched air-temperature measurements near the print on all three models during startup and a full-size engineering-filament job. I checked QIDI’s US product pages and technical sheets, Tom’s Hardware, China-Gadgets and the Plus4 Community Wiki.",
+  "The full PCMag Max4 review. Direct opens of the saved Yahoo URL and the PCMag UK copy failed. The Yahoo index exposed excerpts only, so the gap assessment is limited to readable coverage.",
+  "The requested Shopify helper returned HTTP 429. Posted prices, exact SKUs, stock and dispatch came directly from the opened QIDI US listings."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

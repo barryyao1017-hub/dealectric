@@ -1,0 +1,108 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Bambu Studio 2.9.2.62 already lets the H2D print different regions of one part with different nozzle diameters and layer heights, including setups that use the Filament Track Switch.",
+ "standout": 3,
+ "standout_why": "This changes the pick for someone who needs fine lettering and thicker structural layers on the same part today. Bambu Lab’s H3C launch article describes H2D support as forthcoming. MatterHackers compares mixed nozzle sizes on the H3C and H2C but omits the released H2D capability. The Printer Review, Beam & Scan, Trendy Tech Tribe and First Layer Lab describe nozzle counts or material switching without identifying the H2D software release. The Nozzle Notes holiday article and BambuHub tracker cover pricing. Those eight pages were opened on 2026-12-21. The H3C launch video’s published description covers the H3C feature. YouTube playback was inaccessible. https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/ https://www.matterhackers.com/articles/comparison-guide-which-bambu-lab-3d-printer-is-right-for-me https://theprinterreview.com/guides/bambu-lab-3d-printer-lineup-explained https://beamandscan.com/bambu-lab-3d-printers/ https://trendytechtribe.com/picks/which-bambu-lab https://firstlayerlab.com/bambu-lab-3d-printers/ https://nozzlenotes.com/articles/printers/bambu-lab-holiday-sale-2026 https://bambuhub.net/bambu-price-tracking",
+ "decides": "Pick the H2D for a job that needs two nozzle diameters now, active chamber heating and a part that fits its shared 300 × 320 × 325 mm print area. For compatible filament, two external spools can feed its two hotends, so the printer-only setup can do the job with one additional hotend of a different diameter. Pick the P3C with an alternate hotend when the part fits its smaller build area and the job benefits from more than two loaded tools. The H3C makes sense when the same job needs more tool positions and a larger heated chamber. Treat H2C and X2D mixed-diameter support as a roadmap item.",
+ "candidates": [
+  "Bambu Lab H2D",
+  "Bambu Lab P3C",
+  "Bambu Lab H3C",
+  "Bambu Lab H2C",
+  "Bambu Lab X2D"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Released mixed-diameter slicing and printing",
+   "value": "Bambu Studio v02.09.02.62, including Filament Track Switch setups",
+   "source": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.62",
+   "source_title": "Bambu Studio 2.9.2 Public Release",
+   "read": "2026-12-21",
+   "note": "The release lets the user assign the fine nozzle to local details and the wider nozzle to the body within one model. Each diameter uses its own layer height. Bambu Lab flags possible differences between estimated and printed support and wipe tower dimensions."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Dual-nozzle fit and hotend requirement",
+   "value": "300 × 320 × 325 mm shared build volume, 65 °C active chamber, 0.4 mm included nozzle diameter",
+   "source": "https://hub.bblcdn.com/default/02f0b00a4c7e45168c9e40da04077ca1.pdf#page=24",
+   "source_title": "Bambu Lab H2D Printer-Only Quick Start Guide and Specifications",
+   "read": "2026-12-21",
+   "note": "The engineering table lists 0.2, 0.4, 0.6 and 0.8 mm diameters. A 0.2 mm detail and 0.4 mm body setup requires one 0.2 mm hotend in addition to a stock 0.4 mm hotend. Check the oriented part, support footprint and wipe tower in the slicer."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Filament feed for the printer-only setup",
+   "value": "2 external spools feeding 2 hotends",
+   "source": "https://hub.bblcdn.com/default/02f0b00a4c7e45168c9e40da04077ca1.pdf#page=24",
+   "source_title": "Bambu Lab H2D Printer-Only Quick Start Guide and Specifications",
+   "read": "2026-12-21",
+   "note": "The upper PTFE inlet feeds the right hotend and the lower inlet feeds the left. The guide shows two external holders. For a one-color job using both nozzle sizes, load the same color on both paths."
+  },
+  {
+   "product": "Bambu Lab P3C",
+   "label": "Mixed-diameter hardware in the standard Combo",
+   "value": "5 included 0.4 mm PrintTools, 7 tool positions",
+   "source": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+   "source_title": "Bambu Lab P3C brings home its H3C technology at half the price",
+   "read": "2026-12-21",
+   "note": "Bambu Lab demonstrates a 0.2 mm watch dial and 0.4 mm case in one job. Fit a 0.2 mm hotend to one of the supplied tools to use that pair. The demo’s flexible strap uses a separate PrintTool for 2.85 mm TPU."
+  },
+  {
+   "product": "Bambu Lab P3C",
+   "label": "Build volume",
+   "value": "256 × 256 × 260 mm",
+   "source": "https://store.bblcdn.com/s7/qktwm/ab72a00d260148d3b88d94507eba52a2/P3C_Spec.pdf#page=1",
+   "source_title": "Bambu Lab P3C Printer Specifications",
+   "read": "2026-12-21",
+   "note": "Bambu Lab lists 0.2, 0.4, 0.6 and 0.8 mm supported nozzle diameters."
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "How the slicer joins regions printed at different layer heights",
+   "value": "Mixed-diameter slicing from Bambu Studio 2.9.1",
+   "source": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.01.70",
+   "source_title": "Bambu Studio 2.9.1 Public Release",
+   "read": "2026-12-21",
+   "note": "The user assigns different nozzle diameters to regions of a single model. The slicer plans narrow lines and thin layers for the fine region and wider lines and thicker layers for the body."
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "Heated build area and tools",
+   "value": "330 × 320 × 325 mm, 65 °C active chamber, 9 PrintTools",
+   "source": "https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/",
+   "source_title": "Tool changer. Game changer. Bambu Lab presents H3C",
+   "read": "2026-12-21",
+   "note": "Each PrintTool has its own filament path and heater. Bambu Lab lists 0.2, 0.4, 0.6 and 0.8 mm supported nozzle diameters."
+  },
+  {
+   "product": "Bambu Lab H2C",
+   "label": "Mixed-diameter software rollout",
+   "value": "Estimated February 2027 without the Filament Track Switch, March 2027 with it",
+   "source": "https://blog.bambulab.com/h2d-h2c-and-x2d-will-support-hybrid-printing-with-multi-orifice-nozzles/",
+   "source_title": "H2D, H2C and X2D will support hybrid printing with multi-orifice nozzles",
+   "read": "2026-12-21",
+   "note": "Bambu Lab says each model’s filament routing requires changes to the slicing logic and print parameters. Its published dates are estimates."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Mixed-diameter software rollout",
+   "value": "Estimated February 2027 without the Filament Track Switch, March 2027 with it",
+   "source": "https://blog.bambulab.com/h2d-h2c-and-x2d-will-support-hybrid-printing-with-multi-orifice-nozzles/",
+   "source_title": "H2D, H2C and X2D will support hybrid printing with multi-orifice nozzles",
+   "read": "2026-12-21",
+   "note": "This is the schedule for mixing nozzle diameters within one part. Bambu Studio 2.9.2.62 lists X2D support as pending."
+  }
+ ],
+ "unsourced": [
+  "Live US prices, stock and dispatch for the exact printer variants and required hotends, including the printer-plus-hotend totals. On 2026-12-21 the Bambu Lab US product lookups returned HTTP 404 and the store search returned HTTP 429. The opened MatterHackers H2D listing did not expose its selected variant price. https://us.store.bambulab.com/products/h2d https://us.store.bambulab.com/products/p3c https://us.store.bambulab.com/products/h3c https://us.store.bambulab.com/products/h2c https://us.store.bambulab.com/products/x2d https://us.store.bambulab.com/products/bambu-hotend-h2-p2s https://us.store.bambulab.com/products/bambu-hotend-h3c-p3c https://www.matterhackers.com/store/l/bambu-lab-h2d-3d-printer/sk/MK5QYMJQ",
+  "The minimum H2D printer firmware build for mixed-diameter printing. On 2026-12-21 Bambu Studio’s release notes established the slicer version, the linked Bambu Wiki guide was inaccessible, and The Printer Review’s H2D firmware summary did not identify a minimum build for this feature. https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.62 https://wiki.bambulab.com/en/h3c/manual/mixed-nozzle-size-printing https://theprinterreview.com/reviews/bambu-lab-h2d-review"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

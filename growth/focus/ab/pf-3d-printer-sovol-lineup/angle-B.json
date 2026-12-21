@@ -1,0 +1,143 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that a flat 450 × 30 mm rectangular part fits the $529 Sovol SV08 at 45° with 5.3 mm to each nominal bed edge, saving $520 versus upgrading to the SV08 Max for that part.",
+ "standout": 2,
+ "standout_why": "Sovol’s US buying guide gives the build envelopes and advises leaving brim clearance. Its UK comparison uses a recurring part over 350 mm in one dimension as a reason to buy the Max. Tom’s Hardware and Beam & Scan give the Max’s capacity and enclosure trade-off. None works through the same finite-width part across all three beds. A separate Sovol UK guide already gives the 495 mm corner-to-corner span of a 350 mm bed. The new finding is how much of that span a 30 mm-wide part can actually use with edge clearance, and what that saves. Sources read 2026-12-21: https://www.sovol3d.com/blogs/news/black-friday-3d-printer-buying-guide-which-sovol-printer-is-right-for-you, https://sovol.uk/blogs/news/sovol-sv08-vs-sv08-max-which-should-you-buy-this-black-friday, https://www.tomshardware.com/3d-printing/sovol-sv08-max-review, https://beamandscan.com/sovol-3d-printers/, https://sovol.uk/blogs/news/large-build-volume-3d-printer-guide",
+ "decides": "Choose the SV08 if a flat 450 × 30 mm single-material part is driving the upgrade and its full footprint fits your slicer profile. At the same length, a 60 mm-wide rectangular part needs the Max among these three if it must print flat in one piece. Choose the M1D when dedicated toolheads are the reason to buy, and check the envelope for the intended mode. The worked parts are examples based on Sovol’s published dimensions. Dealectric did not test these printers.",
+ "candidates": [
+  "Sovol SV08",
+  "Sovol SV08 Max",
+  "Sovol M1D"
+ ],
+ "findings": [
+  {
+   "product": "Sovol SV08",
+   "label": "Maximum flat length for a 30 mm-wide rectangle with 5 mm clearance to each bed edge",
+   "value": "450.8 mm",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-3d-printer?variant=48547571368245",
+   "source_title": "Sovol SV08 3D Printer",
+   "read": "2026-12-21",
+   "note": "At 45° on the published 350 × 350 mm XY area, (350 − 2 × 5) × √2 − 30 = 450.8 mm. The official OrcaSlicer preset uses the same XY area. Include brims, supports and any exclusions when checking the actual slice. Preset read 2026-12-21 at https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/profiles/Sovol/machine/Sovol%20SV08%200.4%20nozzle.json"
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Maximum flat length for a 30 mm-wide rectangle with 5 mm clearance to each bed edge",
+   "value": "663.0 mm",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484261173",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "At 45° on the published 500 × 500 mm XY area, (500 − 2 × 5) × √2 − 30 = 663.0 mm. Sovol gives the same XY area for the enclosure version."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "Maximum flat length for a 30 mm-wide rectangle with 5 mm clearance to each bed edge",
+   "value": "380.1 mm",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814872885",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "At 45° in single-toolhead or right-side six-toolhead mode, (300 − 2 × 5) × √2 − 30 = 380.1 mm. Sovol lists 240 × 300 mm XY for all seven tools, 178 × 300 mm per part for Copy and 138 × 300 mm per part for Mirror."
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "XY edge clearance for the centered 450 × 30 mm example",
+   "value": "5.3 mm per edge",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-3d-printer?variant=48547571368245",
+   "source_title": "Sovol SV08 3D Printer",
+   "read": "2026-12-21",
+   "note": "At 45°, [350 − (450 + 30) ÷ √2] ÷ 2 = 5.3 mm per edge before any brim or supports are added."
+  },
+  {
+   "product": "general",
+   "label": "Minimum square XY area needed for the flat 450 × 60 mm example",
+   "value": "360.6 mm per side",
+   "source": "https://www.sovol3d.com/",
+   "source_title": "Sovol US printer lineup",
+   "read": "2026-12-21",
+   "note": "For a flat rectangle on a square bed, the better of axis-aligned and 45° placement needs min(450, (450 + 60) ÷ √2) = 360.6 mm per side before clearance. Only the Max’s published XY area exceeds that requirement."
+  },
+  {
+   "product": "general",
+   "label": "US list-price savings for the 450 × 30 mm example",
+   "value": "$520 USD",
+   "source": "https://www.sovol3d.com/",
+   "source_title": "Sovol US printer lineup",
+   "read": "2026-12-21",
+   "note": "Open-frame store prices before tax and shipping: $1,049 − $529 = $520. Sovol’s shipping policy lists both models as subject to shipping charges. Policy read 2026-12-21 at https://www.sovol3d.com/pages/sovol3d-official-online-store-shipping-info"
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "US open-frame price",
+   "value": "$529 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-3d-printer?variant=48547571368245",
+   "source_title": "Sovol SV08 3D Printer",
+   "read": "2026-12-21",
+   "note": "US ship-from variant showed Add to cart. Sovol lists 350 × 350 × 345 mm."
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "US price with Open Enclosure",
+   "value": "$708 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-3d-printer?variant=48937346531637",
+   "source_title": "Sovol SV08 3D Printer",
+   "read": "2026-12-21",
+   "note": "US enclosure bundle showed Add to cart. Sovol names this option as 350 × 350 × 330 mm."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US open-frame price",
+   "value": "$1,049 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484261173",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "US ship-from variant showed Add to cart and lists 500 × 500 × 500 mm. Sovol’s $999 banner identifies Canada."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US price with enclosure",
+   "value": "$1,248 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484293941",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "US enclosure bundle showed Add to cart. Sovol lists 500 × 500 × 450 mm with the kit and sells the chamber heater separately."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US total with enclosure and active chamber heater",
+   "value": "$1,317 USD",
+   "source": "https://www.sovol3d.com/products/chamber-heating-module-for-sv08-max?variant=51991728193845",
+   "source_title": "Chamber Heating Module for SV08 MAX",
+   "read": "2026-12-21",
+   "note": "$1,248 US enclosure bundle + $69 US heating module = $1,317 before tax and shipping. Both pages showed Add to cart. Bundle read 2026-12-21 at https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484293941"
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "US Essential preorder price",
+   "value": "$1,499 USD",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814872885",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "Sovol lists the US Essential as a preorder with estimated dispatch from late December to early January. Essential includes the 1+6 toolhead system."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "US Advanced preorder price",
+   "value": "$1,799 USD",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814905653",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "Sovol lists the US Advanced as a preorder with the same dispatch window and an enclosure with active chamber heating up to 60 °C."
+  }
+ ],
+ "unsourced": [
+  "A physical print of the exact 450 × 30 mm example. Checked Sovol’s product page, manual and Tom’s Hardware SV08 review on 2026-12-21. The dimensions support a geometric fit calculation. https://www.sovol3d.com/products/sovol-sv08-3d-printer, https://images.thdstatic.com/catalog/pdfImages/63/632b742d-cc52-4e30-8bdd-6a7e031f8703.pdf#page=5, https://www.tomshardware.com/3d-printing/sovol-sv08-review",
+  "Variant-specific dispatch dates for the SV08 and SV08 Max, and sale end dates for the quoted US prices. Checked the variant pages and shipping policy on 2026-12-21. The Shopify product helper returned HTTP 429, and the prices above came from the rendered US product pages. https://www.sovol3d.com/products/sovol-sv08-3d-printer?variant=48547571368245, https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484261173, https://www.sovol3d.com/pages/sovol3d-official-online-store-shipping-info",
+  "Battery Wh per pound, per-charge reheats, duty-cycle battery runtime, solar refill hours and cost per usable battery Wh are inapplicable to these AC-powered printers. Power specifications read 2026-12-21 at https://images.thdstatic.com/catalog/pdfImages/63/632b742d-cc52-4e30-8bdd-6a7e031f8703.pdf#page=5, https://manuals.plus/m/c916c1406efb2bf27ab66ce78818969ef3ef9dff4bbf1cf14c6f11cfeb7d4d7f.pdf#page=6, https://www.sovol3d.com/products/sovol-m1d-3d-printer"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

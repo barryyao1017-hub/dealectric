@@ -1,0 +1,125 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that gerGO PRINT 3D assigned the most frequently switched color to the M1D’s fixed head and needed only 684 physical tool swaps for a six-color print with 964 color transitions.",
+ "standout": 2,
+ "standout_why": "Sovol’s Kickstarter FAQ already suggests putting the most-used color on the fixed head, and its SV08 Max vs M1D guide explains that priming and wiping add time. The M1D store page advertises a 5-second toolhead swap. The new evidence is a named reviewer’s count on a completed six-color job, showing that about 29% of its transitions could bypass the tool rack. Sources read 2026-12-21: https://www.kickstarter.com/projects/sovol/sovol-m1d-idex-tool-changing-3d-printer/faqs?comment=Q29tbWVudC00ODA1Njk3Mg%3D%3D, https://www.sovol3d.com/blogs/news/sovol-sv08-max-vs-m1d-large-format-speed-or-multi-material-flexibility, https://www.sovol3d.com/products/sovol-m1d-3d-printer, https://www.reddit.com/r/Sovol/comments/1yefpm9/m1d_toolswap_optimization_964_to_684_swaps_and_an/",
+ "decides": "I’d buy the SV08 for single-material work that fits its bed and pay for the SV08 Max when I regularly need larger parts in one piece. The M1D earns its premium when frequent multicolor or multimaterial jobs can use both heads. The prototype test shows how much tool assignment can matter on one job. For a purchase driven by production throughput, I’d wait for a retail-unit test on a comparable print. Sources read 2026-12-21: https://www.sovol3d.com/products/sovol-sv08-3d-printer, https://www.sovol3d.com/products/sovol-sv08-max-3d-printer, https://www.sovol3d.com/products/sovol-m1d-3d-printer, https://www.reddit.com/r/Sovol/comments/1yefpm9/m1d_toolswap_optimization_964_to_684_swaps_and_an/",
+ "candidates": [
+  "Sovol SV08",
+  "Sovol SV08 Max",
+  "Sovol M1D"
+ ],
+ "findings": [
+  {
+   "product": "Sovol SV08",
+   "label": "Timed PLA Speed Benchy",
+   "value": "13 min 25 s",
+   "source": "https://www.tomshardware.com/3d-printing/sovol-sv08-review",
+   "source_title": "Sovol SV08 Review: A Speedy Voron Tribute",
+   "read": "2026-12-21",
+   "note": "Denise Bertacchi, Tom’s Hardware, published 2024-05-24. She sliced Inland gray PLA with 0.25 mm layers, 0.50 mm line width, two walls and 10% grid infill. The Max test below used a different file and filament, so the two times cannot establish a speed ranking."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Timed PLA Benchy",
+   "value": "10 min 45 s",
+   "source": "https://www.tomshardware.com/3d-printing/sovol-sv08-max-review",
+   "source_title": "Sovol SV08 Max review: Monster printer",
+   "read": "2026-12-21",
+   "note": "Denise Bertacchi, Tom’s Hardware, published 2026-03-06. She ran Sovol’s pre-sliced file with Creality black PLA and reported rough print quality."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "Six-color print time and physical tool swaps",
+   "value": "About 7 h for 964 color transitions and 684 physical tool swaps",
+   "source": "https://www.reddit.com/r/Sovol/comments/1yefpm9/m1d_toolswap_optimization_964_to_684_swaps_and_an/",
+   "source_title": "M1D tool-swap optimization (964 to 684 swaps) and an SV08 vs. H2S print comparison",
+   "read": "2026-12-21",
+   "note": "Gergo of gerGO PRINT 3D reported this on 2026-12-06 in a post marked Brand Affiliate. He analyzed the sliced diorama’s G-code and assigned the most frequently switched color to the fixed left head. The difference is 280 transitions without a physical swap, or about 29%. The completed print used TecBears Silk PLA and slower outer walls on an early prototype running August firmware at reduced acceleration. He published one elapsed time, so the count does not establish minutes saved."
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "Single-color version of the M1D test model",
+   "value": "56 min",
+   "source": "https://www.reddit.com/r/Sovol/comments/1yefpm9/m1d_toolswap_optimization_964_to_684_swaps_and_an/",
+   "source_title": "M1D tool-swap optimization (964 to 684 swaps) and an SV08 vs. H2S print comparison",
+   "read": "2026-12-21",
+   "note": "Gergo of gerGO PRINT 3D, reported 2026-12-06. This was the blank figure for hand-painting, printed in one color of Sovol PLA. The six-color run used silk PLA and different settings."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "Complete material transition on a pre-production unit",
+   "value": "About 15 s through the tool rack, about 10 s between the two heads",
+   "source": "https://www.reddit.com/r/3Dprinting/comments/1vfbuw9/comment/p1oc0w4/",
+   "source_title": "We’ve been testing a pre-production Sovol M1D (1 + 6 IDEX Toolchanger) for 4 weeks",
+   "read": "2026-12-21",
+   "note": "Gergo of gerGO PRINT 3D reported that the rack timing included wiping, while the direct handoff still needed wiping and priming. He reported about 5 s extra if a tool had sat unused long enough to need a small purge. These are estimates from a Sovol-supplied pre-production unit."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Bed-filling PETG print",
+   "value": "56 h 17 min for the successful print after 5 failed attempts",
+   "source": "https://www.tomshardware.com/3d-printing/sovol-sv08-max-review",
+   "source_title": "Sovol SV08 Max review: Monster printer",
+   "read": "2026-12-21",
+   "note": "Denise Bertacchi, Tom’s Hardware, published 2026-03-06. The 522-link dragon filled the bed. She used 0.20 mm layers and a 100 mm/s speed limit. The successful run followed a 0.20 mm Z-offset adjustment and a 20-minute heat soak. This is one print on one review unit."
+  },
+  {
+   "product": "Sovol SV08",
+   "label": "US store price, open-frame SV08",
+   "value": "$529 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-3d-printer",
+   "source_title": "Sovol SV08 3D Printer",
+   "read": "2026-12-21",
+   "note": "Dealectric slug sovol-sv08-us. Sovol showed the US ship-from option and an enabled Add to cart button."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US store price, open-frame SV08 Max",
+   "value": "$1,049 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484261173",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "Dealectric slug sovol-sv08-max. Sovol showed the US ship-from option and an enabled Add to cart button."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "US store price, SV08 Max with Enclosure",
+   "value": "$1,248 USD",
+   "source": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer?variant=51066484293941",
+   "source_title": "Sovol SV08 Max 3D Printer",
+   "read": "2026-12-21",
+   "note": "Sovol showed the US enclosure variant and an enabled Add to cart button. Sovol lists 450 mm of usable Z with the enclosure and lists active chamber heating as optional."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "US store preorder price, Essential",
+   "value": "$1,499 USD",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "Sovol showed US ship-from and estimated dispatch from late December 2026 to early January 2027."
+  },
+  {
+   "product": "Sovol M1D",
+   "label": "US store preorder price, Advanced",
+   "value": "$1,799 USD",
+   "source": "https://www.sovol3d.com/products/sovol-m1d-3d-printer?variant=53364814905653",
+   "source_title": "Pre-Order Sovol M1D 3D Printer",
+   "read": "2026-12-21",
+   "note": "Sovol showed US ship-from and the same estimated dispatch window. Sovol lists active chamber heating up to 60 °C for Advanced."
+  }
+ ],
+ "unsourced": [
+  "A three-way print-speed, noise or bed-heat-up ranking under matched conditions. Checked Sovol’s listings, wiki and manuals, Tom’s Hardware’s two reviews, and hands-on M1D coverage from Aurora Tech and gerGO PRINT 3D. The timed prints here use different files, profiles or materials.",
+  "A retail M1D repeat of the six-color test with elapsed times for both tool assignments, or purge and prime-tower weights with the same model, materials, profiles and swap count. Checked Sovol’s store and documentation, the named prototype reviews and December backer reports. The Sovol wiki FAQ rendered without readable text, and Sovol’s Kickstarter FAQ was readable.",
+  "Exact SV08 and SV08 Max dispatch dates and warehouse quantities. Sovol’s US listings showed enabled Add to cart buttons. The prescribed Shopify checker returned HTTP 429, so the price rows use the exact variants shown on Sovol’s storefront, read 2026-12-21."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
