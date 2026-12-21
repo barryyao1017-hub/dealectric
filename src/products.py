@@ -15298,6 +15298,24 @@ PRODUCTS = [
  "ship_notes": ['2026-12-21. EcoFlow advertised the 288 Wh station option at 159 USD and marked it sold out. The series page gave no dispatch date.'],
  "caveats": ['Each 140 W USB-C rating is a per-port maximum. All outputs share the 300 W total.']},
 
+{"slug": 'qidi-q3d-combo',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Q3D Combo Enclosed CoreXY 3D Printer with QIDI Box, Dual Nozzles and 70 °C Heated Chamber',
+ "model": 'Q3D Combo',
+ "url": 'https://us.qidi3d.com/products/q3d?variant=68128259080512',
+ "price": 679,
+ "list_price": 749,
+ "verified": '2026-12-21',
+ "specs": [('Standard Combo preorder', '$679 total at QIDI’s US store, down from the $749 regular package price. The refundable deposit is $30 and the balance is $649. The printer-plus-Polar Cooler package is also $679, and the Combo with both the feeder and cooler is $829.'), ('Build volume', '260 × 260 × 260 mm with the main nozzle. The auxiliary nozzle alone or both nozzles together can print within 240 × 260 × 255 mm.'), ('Chamber heating', 'Active, up to 70 °C, with an independent 280 W chamber heater.'), ('Printhead and filament paths', 'One CoreXY printhead carries two independently heated nozzles with separate filament paths. The main nozzle uses direct drive, and the auxiliary nozzle has its own extruder.'), ('Nozzle and bed temperatures', 'Up to 350 °C on either nozzle and 120 °C on the bed. The standard quick-swap bimetal nozzle size is 0.4 mm.'), ('Main nozzle materials', '1.75 mm PLA, PETG, ABS, ASA, TPU, nylon (PA), polycarbonate (PC), and carbon- or glass-fiber-reinforced polymers.'), ('Auxiliary nozzle materials', 'PLA other than PLA Aero, PETG, ABS, ASA, TPU 64D, PET, PA, PC, PVA and dedicated support filaments. QIDI’s spec sheet also lists selected carbon- and glass-fiber blends for this path.'), ('Included feeder and colors', 'One four-spool QIDI Box for automatic three- or four-color jobs. QIDI lists support for up to four external Boxes.'), ('Filament changes and waste', 'The two nozzles can each keep a filament loaded, reducing purging when switching between them. Colors that share a nozzle still require filament changes and purging.'), ('Printer setup parts', 'QIDI’s packing graphic shows two spool holders, a separate auxiliary extruder, a filament buffer, PTFE tubing, a power cord, a USB drive and setup tools.')],
+ "warranty": 'QIDI covers the printer for one year from receipt. The warranty excludes normal wear on consumables such as nozzles and build plates. QIDI may replace a consumable with a manufacturing defect at its discretion. Read 2026-12-21.',
+ "returns": 'QIDI’s US store gives eligible returns 14 days from receipt. The warranty statement specifies unopened, unactivated condition for a no-reason return. Returns go through QIDI support with the original packaging and accessories, and the buyer pays shipping for a non-defective return. The $30 reservation deposit is fully refundable if the reservation is canceled. Read 2026-12-21.',
+ "summary": 'The QIDI Q3D Combo is a $679 preorder for an enclosed CoreXY printer with two independent nozzle paths, a four-spool feeder and an actively heated 70 °C chamber. The main nozzle can print a 260 mm cube, while jobs that use the auxiliary nozzle have 240 × 260 × 255 mm of build space.',
+ "fit": 'The Q3D Combo suits shoppers who print engineering plastics with a separate support material and also want automatic four-color printing. The QIDI Q2 Combo is the better fit for mostly three- or four-color PLA work or wider parts, with a 270 × 270 mm footprint and a $599 US store price.',
+ "ship_notes": ['QIDI estimates dispatch about three months after the order is placed and paid in full. Delivery dates are estimates, and QIDI confirms any applicable shipping fees at final payment. Read 2026-12-21.', 'QIDI’s US shipping policy lists free standard shipping for printers and QIDI Boxes in the contiguous 48 states. Remote destinations may incur a surcharge. Read 2026-12-21.'],
+ "caveats": ['The optional Polar Cooler comes with the separate cooler bundle. QIDI gives buyers seven days from the balance email to complete payment. Read 2026-12-21.', 'QIDI reserves 5 × 17 mm and 11 × 17 mm areas at the front corners by default. Its spec sheet calls for removing the cutter to use the full plate. Read 2026-12-21.', 'QIDI recommends feeding soft TPU directly to the main nozzle. It also recommends that nozzle for PLA Silk, PETG-CF, ASA-CF, PA6-CF, TPU 64D and PA/PET support. Read 2026-12-21.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
