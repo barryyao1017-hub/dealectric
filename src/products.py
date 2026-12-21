@@ -15649,6 +15649,24 @@ PRODUCTS = [
  "ship_notes": ['QIDI’s US shipping policy lists 3–10 business days for delivery and $6 shipping on accessory orders under $39.99 in the contiguous 48 states. Read 2026-12-21.', 'QIDI lists $50 shipping on accessory orders under $199 for its remote-region destinations, including Alaska, Hawaii, Puerto Rico, and Guam. Read 2026-12-21.'],
  "caveats": ['The listing is for one removable build plate. The printer, heated-bed assembly, filament, and QIDI Box are sold separately.', 'The textured coating leaves a textured underside on prints and wears with use. QIDI recommends washing the plate with detergent and water and letting it cool for a few minutes before removing a print.', 'The Q2 can print TPU 95A from an external spool. QIDI excludes TPU 95A and generic TPU from the QIDI Box.']},
 
+{"slug": 'qidi-smart5-3-in-1-air-filter-3-pack',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Smart5 3-in-1 Air Filter 3-Pack',
+ "model": 'Smart5',
+ "url": 'https://us.qidi3d.com/products/smart3-3-in-1-air-filter-3',
+ "price": 9.99,
+ "list_price": 9.99,
+ "verified": '2026-12-21',
+ "specs": [('Replacement cost', '$9.99 for three filters at QIDI US, about $3.33 each.'), ('In the box', 'Three QIDI replacement filter cartridges, SKU SMART5016.'), ('Printer compatibility', 'QIDI MakeBuddy Smart5, including the Smart5 printer sold in the Combo.'), ('Filtration media', 'G3 prefilter, H12 HEPA and coconut-shell activated carbon.'), ('Mounting location', 'Rear chamber exhaust on the Smart5.'), ('Printer and feeder cost', 'The Smart5 Standard is $379 at QIDI US and includes starter filament. The $529 Standard Combo adds the QIDI Box. Prices read 2026-12-21.'), ('Printable materials', 'QIDI designed the Smart5 for 1.75 mm PLA and PETG.'), ('Starter filament and color changes', 'The printer includes four 250 g PLA spools and feeds one spool at a time in the Standard package. The optional Smart5 QIDI Box handles automatic color changes. The printer has a built-in filament cutter.'), ('Smart5 build volume', '180 × 180 × 180 mm. The filament cutter occupies an 11 × 22 mm corner by default.'), ('Smart5 chamber', 'Enclosed, with a circulation fan and no dedicated chamber heater. The heated bed is rated to 80 °C.'), ('Smart5 nozzle path', 'One print head with a 0.4 mm nozzle fitted. The QIDI Box feeds that same nozzle.')],
+ "warranty": "QIDI's US warranty statement, read 2026-12-21, excludes air filter cartridges from routine warranty coverage as consumables. QIDI may replace a cartridge with a manufacturing defect at its discretion while the printer is under warranty.",
+ "returns": "QIDI's US policies, read 2026-12-21, give buyers 14 days from receipt to request an eligible return through support. For a change-of-mind return, keep the pack unopened and in new condition, retain the original packaging, and pay return postage. QIDI covers return shipping for defects, transit damage or an incorrect item.",
+ "summary": "QIDI's $9.99 pack contains three factory replacement filters for the MakeBuddy Smart5, each with a G3 prefilter, H12 HEPA and activated carbon. Holger Becker tested the Smart5 for Smartzone and left filter effectiveness unmeasured.",
+ "fit": 'This pack suits Smart5 and Smart5 Combo owners keeping spare cartridges for routine maintenance. Shoppers who need the printer itself can start with the QIDI MakeBuddy Smart5 Standard, which includes its filtration system and starter PLA.',
+ "ship_notes": ['QIDI US generally processes orders in 1–2 working days and lists standard delivery in 3–10 business days. Standard accessory shipping for this pack alone is $6 in the contiguous 48 states. Read 2026-12-21.', 'QIDI may ship accessories from its US or China warehouse and split multi-item orders into separate parcels. Remote destinations can carry higher shipping charges. Read 2026-12-21.'],
+ "caveats": ['The pack contains the three cartridges only. The printer, exhaust fan, feeder and filament are sold separately.', 'The listing names the Smart5. Owners of an X-Smart 3 should use the model name on the listing to check fit, since the URL handle says Smart3.', "QIDI's accessory page gives no comparative emissions measurements. QIDI still recommends good ventilation when using the Smart5."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
