@@ -16349,6 +16349,23 @@ PRODUCTS = [
  "ship_notes": ['The Version 3.1 kit was orderable from LONGER’s US store on 2026-12-21. LONGER’s standard processing window is 1–3 business days after confirmation.'],
  "caveats": ['For the current dual-blower LK5 Pro, LONGER’s guide specifies the DualBlower bracket and compatible probe firmware.']},
 
+{"slug": 'longer-3d-touch-31',
+ "brand": 'LONGER',
+ "program": 'awin:longer',
+ "category": '3d-printer',
+ "name": 'LONGER 3D Touch 3.1 Automatic Bed-Leveling Kit',
+ "model": '3D Touch 3.1',
+ "url": 'https://www.longer.net/products/3d-touch-kits-for-longer-lk-series-3d-printer',
+ "price": 46.99,
+ "verified": '2026-12-21',
+ "specs": [('US variant', '3D Touch kit, version 3.1'), ('LK5 Pro compatibility', 'Contact probe works with the LK5 Pro and its glass plate.'), ('In the box', 'Contact probe, mainboard cable, bracket and probe pin'), ('Setup', 'Fit the probe with the bracket for your printhead, install compatible probe firmware and set the Z-offset manually.')],
+ "warranty": "12 months on the laser module, motherboard, touch screen, motor and power adapter, and 3 months on wearing parts such as rollers, belts and cables, counted from the date of receipt; only for machines bought through LONGER's own channels, with proof of purchase.",
+ "returns": 'LONGER allows eligible returns within 30 days of delivery. An original receipt and a service fee are required for a refund.',
+ "summary": 'A separately sold probe that adds automatic bed probing to a compatible LK-series printer.',
+ "fit": 'For an LK5 Pro owner who is willing to install and configure a probe.',
+ "ship_notes": ['3D Touch 3.1 kit orderable at LONGER US on 2026-12-21.', 'LONGER quoted 1–3 business days for standard order processing after confirmation, excluding weekends and holidays. Read 2026-12-21.'],
+ "caveats": ['Kit price covers the accessory only.', 'LONGER’s installation guide calls for the bracket that matches the printhead, a firmware update and manual Z-offset calibration.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
