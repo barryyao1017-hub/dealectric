@@ -16488,6 +16488,23 @@ PRODUCTS = [
  "ship_notes": ['Birdfy’s U.S. store showed the kit in stock with estimated delivery in 3–7 business days on 2026-12-22.'],
  "caveats": ['Requires 2.4 GHz Wi-Fi.', 'The 3.5 L rating is the combined capacity of both bins.']},
 
+{"slug": 'birdfy-feeder-metal-v',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Metal V Smart Bird Feeder with Camera',
+ "model": 'Feeder Metal V, Feeder Only, US variant 51587676602648',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-metal-v?variant=51587676602648',
+ "price": 149.99,
+ "verified": '2026-12-22',
+ "specs": [('Housing', 'Coated metal housing. Birdfy support lists iron, stainless steel and ABS in the assembly.'), ('Recording', '1296 × 2304 at 20 fps in high-quality mode'), ('Feeding', '1.5 L seed bin and side suet holder'), ('Bird ID', 'Lifetime automatic species ID included in the Feeder Only tier')],
+ "warranty": '2 years',
+ "returns": '60 days',
+ "summary": 'A metal camera feeder with a portrait view, a separate suet holder and included bird species ID.',
+ "fit": 'For shoppers who want portrait clips and separate spots for seed and suet.',
+ "ship_notes": ['Birdfy’s US catalog showed variant 51587676602648 available on 2026-12-22. The US listing offered free shipping and showed estimated delivery December 25–29, 2026.'],
+ "caveats": ['Birdfy’s store materials table lists PC and ABS. Its support specifications list iron, stainless steel and ABS, and the product FAQ specifically identifies the housing as metal.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
