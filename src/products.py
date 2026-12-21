@@ -15212,6 +15212,24 @@ PRODUCTS = [
  "ship_notes": ['GEYOTO estimates station dispatch 3–4 weeks after ordering. The panel ships separately (read 2026-12-21).'],
  "caveats": ['Adding a second 200 W S200 brings the combined panel rating to 400 W, only half the N1000’s 800 W solar input limit.']},
 
+{"slug": 'bluetti-elite-200-mini-200w-solar-kit',
+ "brand": 'BLUETTI',
+ "program": 'awin:bluetti_us',
+ "category": 'solar-kit',
+ "name": 'BLUETTI Elite 200 mini + 200 W Solar Panel Kit (2,009.6 Wh, 1,500 W)',
+ "model": 'Elite 200 mini + 200 W',
+ "url": 'https://www.bluettipower.com/products/elite-200-mini-200w?variant=51406427881691',
+ "price": 1199.0,
+ "list_price": 1199.0,
+ "verified": '2026-12-21',
+ "specs": [('Battery', '2,009.6 Wh LiFePO₄, rated for 6,000+ cycles to 80% capacity'), ('Example runtime', 'BLUETTI estimates 34.7 hours for a refrigerator that uses 1 kWh per day. Actual runtime varies with the appliance and conditions.'), ('Kit price', '$1,199.00 for the station and one 200 W panel from BLUETTI US on 2026-12-21'), ('Included solar', 'One 200 W solar panel for the 2,009.6 Wh battery, with a solar charging cable included'), ('Continuous AC output', '1,500 W total at 120 V'), ('AC startup surge', 'Up to 3,000 W briefly. The manual rates 1,800–2,250 W for 10 seconds and 2,250–3,000 W for 1 second.'), ('Camper DC output', 'Dedicated 12 V, 30 A Anderson port rated up to 360 W'), ('Maximum solar input', '1,000 W through one XT60 input, with 12–60 V open-circuit voltage and up to 25 A. The supplied panel accounts for one-fifth of the rated input ceiling.'), ('Battery expansion', 'Fixed capacity of 2,009.6 Wh. The station has no direct connection for an expansion battery.'), ('Station weight', 'Approximately 41.45 lb')],
+ "warranty": 'The station carries a 3-year limited warranty. BLUETTI US lists 12 months for solar panels and accessories. Coverage starts at purchase, applies in the country of purchase, and requires proof of purchase. Read 2026-12-21.',
+ "returns": 'BLUETTI US allows change-of-mind returns within 30 days of purchase for complete, unused items in the original packaging. The buyer pays shipping both ways and requests return authorization from BLUETTI. Read 2026-12-21.',
+ "summary": 'This kit pairs BLUETTI’s 2,009.6 Wh Elite 200 mini with a single 200 W solar panel. The station supplies 1,500 W of continuous AC power and up to 360 W through its dedicated 12 V Anderson port, with room for up to 1,000 W of compatible solar input. Tyson’s Gear Lab found the display difficult to read in bright light.',
+ "fit": 'The kit suits camper and van owners who want to power compatible 12 V fridges, pumps, and lights directly. Shoppers whose appliances need more than 1,500 W of continuous AC power should consider the BLUETTI Elite 200 V2 + 200 W Solar Panel Kit, rated at 2,600 W.',
+ "ship_notes": ['BLUETTI says orders placed from Dec 13, 2026 Pacific time onward will dispatch in purchase order. Read 2026-12-21.', 'The station and panel ship in separate parcels. BLUETTI lists free shipping. Read 2026-12-21.', 'BLUETTI’s US shipping policy excludes Alaska, Hawaii, Puerto Rico, the U.S. Virgin Islands, Guam, and Majuro. Read 2026-12-21.'],
+ "caveats": ['Combined AC and DC output is capped at 1,600 W. Power Lifting mode supports compatible resistive appliances rated up to 3,000 W while the station still delivers up to 1,500 W of actual AC output.', 'The Anderson port supplies 12 V DC only. RV shore-power hookups require AC.', 'The station is IP20 and BLUETTI specifies a charging temperature of 32–104°F.', 'The box includes the station, one 200 W panel, wall, car and solar charging cables, one Anderson connector, two Anderson terminals, and a quick-start guide. Charger 2 and the solar parallel cable are sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
