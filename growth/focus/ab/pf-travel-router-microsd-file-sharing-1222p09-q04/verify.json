@@ -1,0 +1,178 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "E",
+  "why_angle": "The cited [GL.iNet forum thread](https://forum.gl-inet.com/t/can-some-folks-run-post-actual-drive-performance-benchmarks-for-drives-fast-ones-connected-via-travel-usb-3-x-glinet-routers-vs-direct-usb-3-x-connects-trying-to-gauge-price-vs-performance-benefit/28258) gives one direction-unspecified microSD speed, and [PC Guide](https://www.pcguide.com/router/glinet-gl-axt1800-slate-ax-review/) benchmarked a USB SSD. [GL.iNet’s separate test](https://forum.gl-inet.com/t/slate-ax-and-sd-card-performance/50542) identifies the card and gives wired Samba peaks in both directions, so shoppers can estimate the time to copy files to the card and back (read 2026-12-22).",
+  "slug": "slate-ax-microsd-ethernet-file-transfer-speed",
+  "must": [
+   "GL.iNet Slate AX (GL-AXT1800)",
+   "about 81 MB/s read and 41 MB/s write"
+  ],
+  "products": [],
+  "page": {
+   "title": "How fast is microSD file transfer over Gigabit Ethernet?",
+   "h1": "How fast can I copy files to and from a microSD card over Ethernet?",
+   "desc": "See measured SMB read and write speeds from a travel router’s built-in microSD card over Ethernet, plus what those speeds mean for a 10 GB copy.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> The GL.iNet Slate AX (GL-AXT1800) reached about 81 MB/s read and 41 MB/s write over Ethernet using Samba (SMB). GL.iNet reported those peaks with a 64 GB Samsung EVO Plus microSD card in the built-in slot.</p>",
+   "columns": [
+    [
+     "share",
+     "Onboard microSD sharing"
+    ],
+    [
+     "card",
+     "Card limit"
+    ],
+    [
+     "ethernet",
+     "Ethernet port"
+    ],
+    [
+     "internet",
+     "Internet sources"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "gl-inet-slate-ax-gl-axt1800",
+     "model": "GL.iNet Slate AX (GL-AXT1800)",
+     "cells": {
+      "share": "Wired SMB peaks of 81 MB/s read and 41 MB/s write (GL.iNet)",
+      "card": "512 GB",
+      "ethernet": "2 × Gigabit LAN",
+      "internet": "Ethernet, Wi-Fi repeater"
+     }
+    },
+    {
+     "slug": "tp-link-roam-6-ax3000-tl-wr3002x",
+     "model": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+     "cells": {
+      "share": "SMB in Router and Hotspot modes (TP-Link manual)",
+      "card": "512 GB",
+      "ethernet": "1 × Gigabit LAN, 1 × 2.5 GbE WAN/LAN",
+      "internet": "Ethernet, public Wi-Fi, USB tethering, compatible USB modem"
+     }
+    },
+    {
+     "slug": "gl-inet-mudi-v2-gl-e750v2",
+     "model": "GL.iNet Mudi V2 (GL-E750V2)",
+     "cells": {
+      "share": "Samba requires firmware 4.8 or later (GL.iNet)",
+      "card": "1 TB",
+      "ethernet": "Fast Ethernet via dock",
+      "internet": "Built-in 4G LTE, Ethernet via dock, Wi-Fi repeater"
+     }
+    },
+    {
+     "slug": "gl-inet-spitz-ax-gl-x3000",
+     "model": "GL.iNet Spitz AX (GL-X3000)",
+     "cells": {
+      "share": "Samba from the built-in slot (GL.iNet)",
+      "card": "1 TB",
+      "ethernet": "1 × Gigabit LAN",
+      "internet": "Built-in 5G, Ethernet, Wi-Fi repeater, USB tethering"
+     }
+    },
+    {
+     "brand": "TP-Link",
+     "model": "M8550",
+     "url": "https://www.tp-link.com/us/home-networking/wifi-router/m8550/",
+     "cells": {
+      "share": "Storage Sharing over Wi-Fi or USB (TP-Link guide)",
+      "card": "2 TB",
+      "ethernet": "1 × Gigabit WAN/LAN",
+      "internet": "Built-in 5G/4G, Ethernet",
+      "price": "$389.99 (B&H, 2026-12-22)"
+     }
+    },
+    {
+     "slug": "gl-inet-puli-ax-gl-xe3000",
+     "model": "GL.iNet Puli AX (GL-XE3000)",
+     "cells": {
+      "share": "Samba from the built-in slot (GL.iNet)",
+      "card": "1 TB",
+      "ethernet": "1 × Gigabit LAN",
+      "internet": "Built-in 5G, Ethernet, Wi-Fi repeater, USB tethering"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>A built-in microSD slot lets you leave a card in the travel router and copy photos or video from a laptop on the local network while keeping the USB port free. Check the maker’s manual for both a microSD slot and a file-sharing service that can use it.</p><p>If a 10 GB file could sustain GL.iNet’s reported peaks, these are the approximate copy times.</p><ul><li>From the card to the PC, 10,000 MB ÷ 81 MB/s = 123 seconds, or about 2 min 3 sec.</li><li>From the PC to the card, 10,000 MB ÷ 41 MB/s = 244 seconds, or about 4 min 4 sec.</li><li>Gigabit Ethernet’s raw line rate is 1,000 Mb/s ÷ 8 = 125 MB/s before protocol overhead.</li></ul><table><thead><tr><th>What you need</th><th>Which fits</th></tr></thead><tbody><tr><td>Copy to and from a built-in card over Ethernet with a benchmark you can plan around</td><td>Slate AX. GL.iNet published peaks for both directions.</td></tr><tr><td>Basic card sharing at a lower router price</td><td>Roam 6 AX3000. TP-Link documents SMB and a 512 GB slot.</td></tr><tr><td>A 1 TB share and built-in 5G</td><td>Spitz AX. Pick Puli AX if you also need a built-in battery.</td></tr><tr><td>A 2 TB share for Wi-Fi clients</td><td>M8550. TP-Link documents card access over Wi-Fi.</td></tr></tbody></table><h2>How the wired Samba benchmark works</h2><p>GL.iNet’s Bruce tested a 64 GB Samsung EVO Plus U1 card in the Slate AX and accessed its Samba share from a wired LAN PC. The card affects the speed in each direction. To measure your setup, time a large file copy each way over a LAN port. PC Guide’s separate Slate AX LAN benchmark used a Samsung SSD plugged into USB 3.0. Dealectric did not test these units.</p><p>With the router off, insert the card, then power it on and open <strong>Applications → Network Storage</strong>. Enable Samba, choose a folder on the card and open the share from your computer. Use a read/write account to copy files onto the card. GL.iNet lists NTFS, FAT32 and ext4 in its storage guide.</p><h2>Not recommended</h2><p>Skip the Beryl AX for this setup. GL.iNet’s storage matrix lists USB storage for it, and it has no built-in microSD slot. Check the Mudi V2’s firmware before buying it for card sharing. GL.iNet requires 4.8 or later for Samba on that model, and its published stable security release is 4.3.31.</p>",
+   "sources": [
+    [
+     "GL.iNet’s Bruce reported wired Samba peaks of about 81 MB/s read and 41 MB/s write with a 64 GB Samsung EVO Plus U1 in the Slate AX on 2024-11-15. Source for the 10 GB timing estimates. Read 2026-12-22.",
+     "https://forum.gl-inet.com/t/slate-ax-and-sd-card-performance/50542"
+    ],
+    [
+     "Slate AX US store offer, 512 GB slot, two Gigabit LAN ports, Ethernet WAN and repeater setup. Source for the 125 MB/s raw line-rate calculation. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-axt1800"
+    ],
+    [
+     "GL.iNet’s card-sharing matrix, Samba setup, read/write permissions, filesystem examples, Mudi V2’s 4.8 firmware floor and Beryl AX’s USB-only storage. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/"
+    ],
+    [
+     "Sebastian Kozlowski’s PC Guide storage benchmark used a Samsung USB SSD and a wired LAN PC. Read 2026-12-22.",
+     "https://www.pcguide.com/router/glinet-gl-axt1800-slate-ax-review/"
+    ],
+    [
+     "TP-Link US specifications for the Roam 6 AX3000’s 512 GB card slot, Ethernet ports and internet sources. Read 2026-12-22.",
+     "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/"
+    ],
+    [
+     "TP-Link US store listed the Roam 6 AX3000 at a sale price of 59.99 USD. Read 2026-12-22.",
+     "https://shop.tp-link.com/products/tl-wr3002x"
+    ],
+    [
+     "TP-Link TL-WR3002X manual, chapters 4 and 5, for Samba card sharing in Router and Hotspot modes. Read 2026-12-22.",
+     "https://device.report/m/f274dd56497a069abe464d6731f9e4f824683f19b631b16986d0a21decb628ed_optim.pdf"
+    ],
+    [
+     "Mudi V2 US store variants, 1 TB slot, Fast Ethernet via the dock, repeater setup and 4G LTE. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-e750"
+    ],
+    [
+     "GL.iNet lists 4.3.31 as the Mudi V2’s stable security firmware. Read 2026-12-22.",
+     "https://forum.gl-inet.com/t/security-notice-goodcloud-remote-management-incident/73056"
+    ],
+    [
+     "Spitz AX US store offer, 1 TB card limit, Gigabit LAN and multi-WAN internet sources. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-x3000"
+    ],
+    [
+     "TP-Link M8550 US specifications for the 2 TB card limit, Gigabit WAN/LAN and 5G/4G or Ethernet connectivity. Read 2026-12-22.",
+     "https://www.tp-link.com/us/home-networking/wifi-router/m8550/"
+    ],
+    [
+     "TP-Link documents M8550 card access in USB and Wi-Fi modes. Read 2026-12-22.",
+     "https://www.tp-link.com/us/support/faq/4756/"
+    ],
+    [
+     "B&H listed the exact TP-Link M8550 in stock at $389.99. Read 2026-12-22.",
+     "https://www.bhphotovideo.com/c/product/1971957-REG/tp_link_m8550_5g_mobile_hotspot.html"
+    ],
+    [
+     "Puli AX US store offer, 1 TB card limit, Gigabit LAN, built-in battery and multi-WAN internet sources. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-xe3000"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Sustained Slate AX Ethernet copy rates and the benchmark’s file size, firmware and filesystem. Checked GL.iNet’s product page, storage guide and Bruce’s test, plus PC Guide’s storage review, on 2026-12-22. https://www.gl-inet.com/en-us/products/gl-axt1800 | https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/ | https://forum.gl-inet.com/t/slate-ax-and-sd-card-performance/50542 | https://www.pcguide.com/router/glinet-gl-axt1800-slate-ax-review/",
+   "Matched wired microSD read and write tests for the other rows. On 2026-12-22, the maker pages and guides documented card access. Dong Ngo timed USB storage on the Roam 6, and the Spitz AX owner report omitted the connection type. TP-Link’s M8550 guide documents card access over Wi-Fi and USB. https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/ | https://forum.gl-inet.com/t/slate-ax-and-sd-card-performance/50542 | https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/ | https://www.tp-link.com/us/support/faq/4756/",
+   "Slate AX exFAT read/write support on current firmware. Checked the US listing, GL.iNet’s storage guide and the published card benchmark on 2026-12-22. https://www.gl-inet.com/en-us/products/gl-axt1800 | https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/ | https://forum.gl-inet.com/t/slate-ax-and-sd-card-performance/50542",
+   "Fresh variant-level US price for the Mudi V2 EM060K-G. On 2026-12-22, the maker page displayed a range across two modem variants and storecheck product returned HTTP 429. The row uses the existing catalog record and its supplied dated price. https://www.gl-inet.com/en-us/products/gl-e750",
+   "Amazon US offer prices and condition for the TP-Link Roam 6 and M8550. The amzcheck responses supplied titles without offer prices on 2026-12-22. https://www.amazon.com/dp/B0DY8K122V | https://www.amazon.com/dp/B0FQDMQXRW",
+   "A current new US offer for the D-Link DBR-330. On 2026-12-22 the Woot listing failed to open, the Amazon lookup returned a DBR-560 title, and D-Link’s US announcement described the DBR-330 as Canada-only at launch. https://computers.woot.com/offers/d-link-d-link-ax3000-wi-fi-6-portable-vpn-1 | https://www.amazon.com/dp/B0GDRR87WY | https://shop.us.dlink.com/blogs/news/d-link-announces-new-small-business-and-on-the-go-connectivity-solutions-for-professionals"
+  ]
+ },
+ "checked": 44,
+ "changed": [],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
