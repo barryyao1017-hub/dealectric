@@ -1,0 +1,166 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that BLUETTI’s D40 is limited to 12 V/20 A in Load Mode when powered by the AC200L, the mode that directly supplies the camper’s DC equipment.",
+ "standout": 3,
+ "standout_why": "The AC200L overview describes the D40 pairing. The AC200MAX product page and the PECRON E3600LFP kit and manual describe their own 30 A DC outputs. None gives the AC200L + D40 direct-load limit. Sections 6.5 and 7 of BLUETTI’s D40 manual identify the mode and its 20 A limit, which disqualifies that pairing for this question. Sources read 2026-12-21: https://www.bluettipower.com/pages/ac200l, https://www.bluettipower.com/products/ac200max-power-station, https://www.pecron.com/collections/frontpage/products/pecron-e3600lfp-solar-generator-kit-3600w-3072wh?_fid=5fb6239ee&_pos=2&_ss=c, https://pionpowertech.com/pionPower/wordpress/wp-content/uploads/2025/02/E3600LFP-user-manual_compressed.pdf, https://s4.bluettipower.com/bluetti_lgf/support/2025/08/98d08acf-88aa-4e20-8449-99c9eea267a2.pdf#page=19",
+ "decides": "Exclude the AC200L + D40 for a camper circuit that needs the full 30 A. Choose the BLUETTI Elite 200 mini + 200 W if the camper loads accept either of its documented voltage settings and the January ship date works. Its kit includes the mating Anderson connector and terminals. For more overnight storage, the Elite 300 + 2 × 200 W has a dedicated XT90 output, a separately listed RV cable, and a measured 2,866.2 Wh delivered through that port at 20 A. The Growatt INFINITY 2000 PRO + 3 × 200 W is the alternative if the loads accept 13.2 V and the shopper has a compatible Anderson harness. Sources read 2026-12-21: https://s4.bluettipower.com/bluetti_lgf/support/2025/08/98d08acf-88aa-4e20-8449-99c9eea267a2.pdf#page=19, https://www.bluettipower.com/products/elite-200-mini-200w?variant=51406427881691, https://manualsfile.com/product/k61dc8ca8287.html, https://www.bluettipower.com/products/elite-300-12v-rv-cable, https://thetechnologyman.com/bluetti-elite-300-review-3kwh-capacity-but-there-are-compromises/, https://us.growattstore.com/collections/all/products/growatt-infinity-2000-pro-portable-power-station",
+ "candidates": [
+  "BLUETTI Elite 200 mini",
+  "BLUETTI Elite 300",
+  "Growatt INFINITY 2000 PRO",
+  "PECRON E1500LFP",
+  "PECRON E3600LFP",
+  "BLUETTI AC200MAX",
+  "BLUETTI AC200L + D40"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI AC200L + D40",
+   "label": "Direct camper DC output in D40 Load Mode",
+   "value": "12 V DC, 20 A maximum, equivalent to 240 W",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2025/08/98d08acf-88aa-4e20-8449-99c9eea267a2.pdf#page=19",
+   "source_title": "BLUETTI D40 User Manual, sections 6.5 and 7",
+   "read": "2026-12-21",
+   "note": "The manual applies the 20 A limit when the D40 is powered by the AC200L or another compatible BLUETTI station. The same table lists 30 A as the D40’s general output-current maximum and 400 W as charging power. Section 6.5 also says the D40’s PV/ENGINE input is unavailable in Load Mode."
+  },
+  {
+   "product": "BLUETTI AC200L + D40",
+   "label": "Bare AC200L RV connections",
+   "value": "48 V DC/8 A RV output and 120 V AC/30 A NEMA TT-30",
+   "source": "https://www.bluettipower.com/pages/ac200l",
+   "source_title": "BLUETTI AC200L US overview and specifications",
+   "read": "2026-12-21",
+   "note": "The 48 V port is the station connection used by the D40. The 30 A TT-30 provides AC shore power."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Camper DC port, selectable voltage and shared limit",
+   "value": "Nominal 12 V/30 A Anderson output, selectable to 12.5 V or 13.5 V, 30 A maximum shared with the 10 A cigarette-lighter port",
+   "source": "https://manualsfile.com/product/k61dc8ca8287.html",
+   "source_title": "BLUETTI Elite 200 mini User Manual V1.0, mirrored by ManualsFile",
+   "read": "2026-12-21",
+   "note": "The BLUETTI app’s Advanced Settings changes the voltage of both ports together. A camper circuit drawing the full 30 A uses the entire shared allowance."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Exact US solar kit and mating hardware",
+   "value": "Elite 200 mini + 200 W, variant 51406427881691, US$1,199",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-200w?variant=51406427881691",
+   "source_title": "BLUETTI Elite 200 mini + 200W US store",
+   "read": "2026-12-21",
+   "note": "Potential new kit record under awin:bluetti_us. BLUETTI lists one 200 W panel, one solar charging cable, one Anderson connector and two Anderson terminals. The listed Anderson hardware is a connector and loose terminals, so the camper-side harness still needs to be provided. Orders placed on or after Dec. 13 PST ship starting Jan. 18, 2027, in order of purchase. The page says items ship separately."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Dedicated DC outlet and shared current",
+   "value": "12 V DC/30 A, 30 A total shared with the 12 V/10 A cigarette-lighter port",
+   "source": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite%20300%20User%20Manual%20US%20EN-FR-1772623629263-39f7.pdf#page=21",
+   "source_title": "BLUETTI Elite 300 US User Manual, specifications",
+   "read": "2026-12-21",
+   "note": "The two 12 V sockets are wired in parallel. The manual separately identifies the TT-30 as an AC outlet and the XT60-F as the solar/DC charging input."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Maker’s mating DC cable",
+   "value": "Elite 300-12V/30A RV Cable, separately listed at US$39",
+   "source": "https://www.bluettipower.com/products/elite-300-12v-rv-cable",
+   "source_title": "BLUETTI Elite 300 - 12V RV CABLE",
+   "read": "2026-12-21",
+   "note": "BLUETTI names Elite 300 as the applicable model. The cable is absent from the exact two-panel kit packing list, read the same day at https://www.bluettipower.com/products/elite-300-portable-power-station?id=69a80e6fa50e31c3fe6d4f7a&variant=48309261697243."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Named test of the XT90 DC outlet",
+   "value": "2,866.2 Wh delivered at a 20 A DC load",
+   "source": "https://thetechnologyman.com/bluetti-elite-300-review-3kwh-capacity-but-there-are-compromises/",
+   "source_title": "The Technology Man, Bluetti Elite 300 Review",
+   "read": "2026-12-21",
+   "note": "Gidon measured this through the XT90 on a UK review unit. The tested outlet reached 31.1 A before overload. The US manual supplies the 30 A operating rating. Dealectric does not test units."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Exact US two-panel kit and packing list",
+   "value": "Variant 48309261697243, 2 × 200 W panels and 2 solar charging cables, {price:bluetti-elite-300-2x200w-solar-kit}",
+   "source": "https://www.bluettipower.com/products/elite-300-portable-power-station?id=69a80e6fa50e31c3fe6d4f7a&variant=48309261697243",
+   "source_title": "BLUETTI Elite 300 + 2 × 200W US store",
+   "read": "2026-12-21",
+   "note": "The kit page says orders placed on or after Nov. 30 PST ship starting early February 2027, in order of purchase. The box list includes the panels and solar charging cables. The RV output cable is a separate accessory."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "US camper DC outlet",
+   "value": "13.2 V DC/30 A maximum via Anderson, equivalent to 396 W",
+   "source": "https://us.growattstore.com/collections/all/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO US store and specifications",
+   "read": "2026-12-21",
+   "note": "Check the camper equipment’s allowable voltage against 13.2 V. The manual groups the lighter and DC5521 outlets under a separate 132 W combined maximum. Its packing list names an MC4-to-XT60 solar input cable and a DC5521 output cable. It lists no Anderson output harness. Manual read the same day at https://manualsfile.com/product/k60e7a33921f.html."
+  },
+  {
+   "product": "Growatt INFINITY 2000 PRO",
+   "label": "Exact US three-panel kit",
+   "value": "Variant 46405190582459, SKU PPS2000Pro-200W3-US, 3 × 200 W panels, {price:growatt-infinity-2000-pro-3x200w-solar-kit}",
+   "source": "https://us.growattstore.com/collections/all/products/growatt-infinity-2000-pro-portable-power-station",
+   "source_title": "Growatt INFINITY 2000 PRO US store, kit options and variant data",
+   "read": "2026-12-21",
+   "note": "The store’s variant data marked this bundle available. Its US specifications table gives a 12–60 V solar input window while the same page’s FAQ says 12–150 V. Growatt’s 200 W panel lists 24 V open circuit, making three in series 72 V before any cold-weather rise. That exceeds the 60 V specification. Panel source read the same day at https://us.growattstore.com/products/growatt-200w-solar-panel."
+  },
+  {
+   "product": "PECRON E1500LFP",
+   "label": "US DC outlet and mating plug",
+   "value": "12 V DC/30 A, 360 W maximum via XT60-F output",
+   "source": "https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E1500LFP_100_120V_V3_20260.pdf?v=1778228699",
+   "source_title": "PECRON E1500LFP 100–120 V User Manual V3",
+   "read": "2026-12-21",
+   "note": "The station accepts a mating XT60-M load plug at the dedicated output. The 12 V car outlet is rated 10 A and the DC5525 outlet 5 A. The packing list identifies the included MC4 cable as a solar charging cable and lists no camper output harness."
+  },
+  {
+   "product": "PECRON E1500LFP",
+   "label": "US kit options shown at the maker",
+   "value": "1 × 200 W at US$728 or 2 × 200 W at US$907",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-solar-generator-kit",
+   "source_title": "PECRON E1500LFP Solar Generator Kit",
+   "read": "2026-12-21",
+   "note": "The selected one-panel offer displayed a restock notification. Treat both amounts as displayed store prices and verify orderability for the exact option before ranking it."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "US DC outlet and mating plug",
+   "value": "12 V DC/30 A, 360 W maximum via XT60-F output",
+   "source": "https://cdn.shopify.com/s/files/1/0509/5263/4556/files/PECRON_E3600LFP_user_manual_100V_120V_-20251016.pdf?v=1765511954",
+   "source_title": "PECRON E3600LFP 100–120 V User Manual, 2025-10-16",
+   "read": "2026-12-21",
+   "note": "The mating plug at the 12 V load output is XT60-M. The two high-voltage solar XT60-M ports are inputs. The kit’s 30 A AC cable is for charging the station. Its packing list identifies MC4 solar input leads and lists no camper DC output harness."
+  },
+  {
+   "product": "PECRON E3600LFP",
+   "label": "Exact US one-panel kit shown at the maker",
+   "value": "E3600LFP + 1 × PV300, without trolley, US$1,268",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-solar-generator-kit-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Solar Generator Kit 3600W 3072Wh",
+   "read": "2026-12-21",
+   "note": "The selected offer displayed a restock notification. PECRON lists the PV300 at 36 V operating and 41.4 V open circuit, both with a stated +5% tolerance. That identifies the 32–150 V solar input as the compatible port. Panel source read the same day at https://www.pecron.com/products/pecron-330w-portable-solar-panel."
+  },
+  {
+   "product": "BLUETTI AC200MAX",
+   "label": "Legacy regulated DC outlet and optional mating kit",
+   "value": "12 V DC/30 A, optional aviation-to-XT60 and XT60-to-SPC45 output set",
+   "source": "https://s4.bluettipower.com/bluetti_lgf/support/2025/08/d4b8a6ea-fe40-47db-a6de-8eb773e5d053.pdf#page=8",
+   "source_title": "BLUETTI AC200MAX User Manual, optional 12 V/30 A output accessories",
+   "read": "2026-12-21",
+   "note": "The US product page separates the regulated 12 V RV output from the 120 V TT-30 in its specifications. BLUETTI lists AC200MAX as discontinued, so treat this as compatibility guidance for existing owners. Sources read the same day at https://www.bluettipower.com/products/ac200max-power-station and https://www.bluettipower.com/pages/bluetti-discontinued-models."
+  }
+ ],
+ "unsourced": [
+  "Growatt’s exact mating Anderson housing and contact part numbers, plus the three-panel kit’s included PV branching hardware and the panel temperature coefficient for a cold open-circuit calculation. Checked the Growatt US station and panel listings and the mirrored Growatt manual on 2026-12-21: https://us.growattstore.com/collections/all/products/growatt-infinity-2000-pro-portable-power-station, https://us.growattstore.com/products/growatt-200w-solar-panel, https://manualsfile.com/product/k60e7a33921f.html.",
+  "Separate stock or dispatch dates for the panels, solar leads and camper-output hardware in the BLUETTI bundles, and purchase availability for the separately listed Elite 300 RV cable. The US pages gave bundle or station ship notices, and the cable page displayed multiple purchase-state labels. The named Shopify checker returned HTTP 429. Checked 2026-12-21: https://www.bluettipower.com/products/elite-200-mini-200w?variant=51406427881691, https://www.bluettipower.com/products/elite-300-portable-power-station?id=69a80e6fa50e31c3fe6d4f7a&variant=48309261697243, https://www.bluettipower.com/products/elite-300-12v-rv-cable.",
+  "A PECRON-branded camper output harness for the two XT60-F ports, exact new Amazon offers for the cited PECRON panel counts, and checkout prices. Checked the two PECRON US kit listings and their manuals and searched Amazon by model and panel count on 2026-12-21. The maker’s selected kit pages displayed restock prompts, and the named Shopify checker returned HTTP 429: https://www.pecron.com/products/pecron-e1500lfp-solar-generator-kit, https://www.pecron.com/products/pecron-e3600lfp-solar-generator-kit-3600w-3072wh.",
+  "Some saved result URLs returned errors or storefront navigation alone on 2026-12-21, including the cited Pecron catalog, several BLUETTI tracking variants and the original cited AC200MAX PDF. The comparison used the readable US product pages and the accessible mirror of the cited June 2024 PECRON manual. Blocked examples: https://pecronpower.com/categories/solar-system-kit, https://www.bluettipower.com/products/ac200max-power-station?aff=8, https://bluetti.com/wp-content/uploads/2024/07/AC200MAX-User-Manual-EN-V1.0.pdf."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
