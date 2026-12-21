@@ -1,0 +1,174 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the Beryl 7 costs $31 more than the Beryl AX and adds 700 Mbps of modeled WireGuard client capacity when the rest of the path can sustain 1,000 Mbps, with zero added capacity when that path is capped at 100 Mbps.",
+ "standout": 3,
+ "standout_why": "Read on 2026-12-21, GL.iNet’s Slate 7 US page already compares the Slate 7 and Beryl AX WireGuard ceilings, and the cited Beryl 7 datasheet supplies the Beryl 7 ceiling. The cited Wireless guides establish MLO availability, RTINGS describes the Slate 7’s alternating MLO, and TechRadar discusses VPN performance. Those pages stop short of applying the same travel-path bottleneck to the upgrade and pricing the usable difference. https://www.gl-inet.com/en-us/products/gl-be3600/ https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf https://docs.gl-inet.com/router/en/4/interface_guide/wireless/ https://docs.gl-inet.com/router/en/4/interface_guide/wireless_v4.8/ https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600 https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review",
+ "decides": "Keep a Beryl AX when the typical connection caps the path at 100 Mbps. Pick the Beryl 7 if fast WireGuard is the reason to upgrade and the travel connection and VPN endpoint can use the extra capacity. At the modeled gigabit path, each additional 100 Mbps costs $4.43 on the Beryl 7 and $32.11 on the Slate 7. For a shopper buying MLO mainly on price, the ASUS RT-BE58 Go was $116.92 in stock at B&H, and RTINGS observed alternating MLO. All sources read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3000/ https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://www.gl-inet.com/en-us/products/gl-be3600/ https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview https://www.rtings.com/router/reviews/asus/rt-be58-go-wifi-7",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "ASUS RT-BE58 Go",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000), Wi-Fi 6 baseline"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "WireGuard scenario method",
+   "value": "100 Mbps and 1,000 Mbps path caps",
+   "source": "https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/",
+   "source_title": "GL.iNet Beryl 7 Travel Router GL-MT3600BE Review — NAS Compares",
+   "read": "2026-12-21",
+   "note": "Modeled upper bound = min(router’s rated WireGuard client throughput, rest-of-path capacity in the same direction). The path cap is a scenario input and represents the slowest of the travel connection, client link and VPN endpoint, including home upload for downloads from a home VPN. The GL.iNet inputs are local-network client ceilings. Dealectric does not test units."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wi-Fi 6 reference price and WireGuard ceiling",
+   "value": "$98.99 USD and 300 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) | Pocket-sized Wi-Fi 6 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "US warehouse, US+EU+UK plug variant. GL.iNet rates WireGuard in client mode over a local network. GL.iNet lists the Beryl AX among models without MLO in its Wireless guide. https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wired WAN-to-LAN link ceiling",
+   "value": "1.0 Gbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) | Pocket-sized Wi-Fi 6 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "min(2.5 Gbps WAN, 1.0 Gbps LAN) = 1.0 Gbps nominal for one wired client, before overhead and routing limits."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "US price and premium over the Beryl AX",
+   "value": "$129.99 USD, $31.00 more",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "$129.99 − $98.99 = $31.00. US warehouse, US plug variant. Baseline price https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Wired WAN-to-LAN link ceiling and MLO bands",
+   "value": "2.5 Gbps wired, 2.4 GHz + 5 GHz MLO",
+   "source": "https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf",
+   "source_title": "GL-MT3600BE Beryl 7 datasheet — GL.iNet",
+   "read": "2026-12-21",
+   "note": "min(2.5 Gbps WAN, 2.5 Gbps LAN) = 2.5 Gbps nominal for one wired client. GL.iNet’s manual confirms a client-facing MLO Wi-Fi network. https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Additional modeled WireGuard client capacity versus the Beryl AX",
+   "value": "0 Mbps at a 100 Mbps path and 700 Mbps at a 1,000 Mbps path",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "Slow path: min(100, 1100) − min(100, 300) = 0 Mbps.\nGigabit path: min(1000, 1100) − min(1000, 300) = 700 Mbps.\nThe inputs are GL.iNet’s local-network WireGuard client maxima. Baseline https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Cost per additional 100 Mbps of modeled WireGuard client capacity at a gigabit path",
+   "value": "$4.43 USD per additional 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "($129.99 − $98.99) ÷ (700 Mbps ÷ 100 Mbps) = $4.43. The premium compares new hardware at the two US store prices before tax or shipping. Baseline https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "US price and premium over the Beryl AX",
+   "value": "$159.99 USD, $61.00 more",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "$159.99 − $98.99 = $61.00. US warehouse, US plug variant. Baseline price https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Wired WAN-to-LAN link ceiling and observed MLO mode",
+   "value": "2.5 Gbps wired, alternating 2.4 GHz + 5 GHz MLO",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "min(2.5 Gbps WAN, 2.5 Gbps LAN) = 2.5 Gbps nominal for one wired client. RTINGS observed one band active at a time for the client. https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Additional modeled WireGuard client capacity versus the Beryl AX",
+   "value": "0 Mbps at a 100 Mbps path and 190 Mbps at a 1,000 Mbps path",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "Slow path: min(100, 490) − min(100, 300) = 0 Mbps.\nGigabit path: min(1000, 490) − min(1000, 300) = 190 Mbps.\nGL.iNet’s US Slate 7 page lists both local-network WireGuard client maxima."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Cost per additional 100 Mbps of modeled WireGuard client capacity at a gigabit path",
+   "value": "$32.11 USD per additional 100 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "($159.99 − $98.99) ÷ (190 Mbps ÷ 100 Mbps) = $32.11. The premium compares new hardware at the two US store prices before tax or shipping. Baseline https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "US price and premium over the Beryl AX",
+   "value": "$119.99 USD, $21.00 more",
+   "source": "https://shop.tp-link.com/collections/travel-router/products/tl-wr3602be",
+   "source_title": "TL-WR3602BE — TP-Link US Store",
+   "read": "2026-12-21",
+   "note": "$119.99 − $98.99 = $21.00. TP-Link’s sale offer is for the exact model and its store ships to the contiguous US. B&H also showed $119.99 in stock. https://www.gl-inet.com/en-us/products/gl-mt3000/ https://shop.tp-link.com/pages/shipping-policy https://www.bhphotovideo.com/c/product/1922998-REG/tp_link_tl_wr3602be_be3600_wi_fi_7.html/overview"
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Wired WAN-to-LAN link ceiling and observed MLO mode",
+   "value": "1.0 Gbps wired, alternating 2.4 GHz + 5 GHz MLO",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/",
+   "source_title": "Wi-Fi 7 Travel Router | Roam 7 BE3600 | TL-WR3602BE — TP-Link US",
+   "read": "2026-12-21",
+   "note": "min(2.5 Gbps WAN, 1.0 Gbps LAN) = 1.0 Gbps nominal for one wired client. TP-Link states dual-band MLO support. RTINGS observed one band active at a time and measured faster speeds and better range from the Wi-Fi 6 Roam 6 TL-WR3002X in its comparison. https://www.rtings.com/router/reviews/tp-link/roam-7 https://www.rtings.com/router/tools/compare/tp-link-roam-7-tp-link-roam-6-tl-wr3002x/146298/148376"
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "US retailer price and premium over the Beryl AX",
+   "value": "$116.92 USD, $17.93 more",
+   "source": "https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview",
+   "source_title": "ASUS RT-BE58 Go BE3600 Wireless Dual-Band Gigabit Travel Router (White) — B&H",
+   "read": "2026-12-21",
+   "note": "$116.92 − $98.99 = $17.93. In-stock white model at B&H’s sale price. ASUS’s US Where to Buy page directs shoppers to retailers. https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/where-to-buy/ https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "Wired WAN-to-LAN link ceiling and observed MLO mode",
+   "value": "1.0 Gbps wired, alternating 2.4 GHz + 5 GHz MLO",
+   "source": "https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/",
+   "source_title": "RT-BE58 Go Tech Specs — ASUS USA",
+   "read": "2026-12-21",
+   "note": "min(2.5 Gbps WAN, 1.0 Gbps LAN) = 1.0 Gbps nominal for one wired client. ASUS advertises dual-band MLO. RTINGS observed one band active at a time and reported better performance with MLO disabled in its tests. https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/ https://www.rtings.com/router/reviews/asus/rt-be58-go-wifi-7"
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "Measured WireGuard client throughput by direction",
+   "value": "560 Mbps download, 266 Mbps upload",
+   "source": "https://www.redeszone.net/analisis/routers/asus-rt-be58-go-be3600/",
+   "source_title": "Análisis del router de viaje ASUS RT-BE58 Go — RedesZone",
+   "read": "2026-12-21",
+   "note": "Sergio De Luz measured these speeds with a wired LAN client and a Surfshark WireGuard endpoint in Madrid. This is a named internet test with its own setup. The GL.iNet figures come from the maker’s local-network tests."
+  }
+ ],
+ "unsourced": [
+  "GL.iNet’s US pages and VPN documentation did not specify the upload or download direction for the published WireGuard ceilings. The scenario calculations therefore use a generic one-direction path cap. Checked 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3000/ https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://www.gl-inet.com/en-us/products/gl-be3600/ https://www.gl-inet.com/en-us/pages/vpn",
+  "Looked for the Roam 7’s WireGuard test role, direction and conditions on the US product page, in the US datasheet and in TechRadar’s review. The US product page publishes a maximum beside a description of client and server support, and the sources did not establish which role or direction produced that result. Checked 2026-12-21. https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/ https://static.tp-link.com/upload/product-overview/2025/202504/20250424/TL-WR3602BE%28US%29%201.0%20Datasheet.pdf https://www.techradar.com/pro/tp-link-roam-7-travel-router-review",
+  "Looked for a directly comparable ASUS local-network WireGuard client maximum and a named Beryl 7 test quantifying active MLO bands or speed with MLO on and off. The ASUS test used a commercial endpoint, and the Beryl 7 manual, datasheet and reviews did not provide that MLO measurement. Checked 2026-12-21. https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/ https://www.redeszone.net/analisis/routers/asus-rt-be58-go-be3600/ https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/ https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/ https://www.techradar.com/pro/gl-inet-beryl-7-wi-fi-7-travel-router-review",
+  "The Shopify checker returned HTTP 429, so US store prices were read directly from the opened product pages. Amazon’s checker returned both matching titles without a price and the public listings could not be opened through the web tool, leaving new-condition offer prices and the 15% test unverified. The B&H ASUS offer end date and TP-Link US sale end date were unreadable in the viewed listings. Checked 2026-12-21. https://www.amazon.com/dp/B0FSPQSJGF https://www.amazon.com/dp/B0FHZGXZH7 https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview https://shop.tp-link.com/collections/travel-router/products/tl-wr3602be",
+  "The saved ScienceDirect result did not expose its article through either opened URL. The standout assessment for that entry uses the saved title, which describes a multi-link performance study. Checked 2026-12-21. https://www.sciencedirect.com/science/article/abs/pii/S157087052500277X https://www.sciencedirect.com/science/article/pii/S157087052500277X"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

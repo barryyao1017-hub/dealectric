@@ -1,0 +1,154 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that OpenVPN 2.6 disables client-side DCO if the effective `data-ciphers` list includes AES-256-CBC, even when the server would select AES-256-GCM.",
+ "standout": 2,
+ "standout_why": "GL.iNet’s cited DCO FAQ covers supported ciphers and tells readers to check what the tunnel negotiates. Its cited Beryl 7, Slate AX and Slate 7 pages give speed ceilings. Netgate’s pfSense documentation covers cipher restrictions in its own interface. The OpenVPN manual and source code add the check that matters for an imported provider profile: the client checks every entry in its effective cipher list before it can offload. Sources read 2026-12-21 are attached to the findings below. Netgate PDF read 2026-12-21: https://docs.netgate.com/manuals/pfsense/en/latest/the-pfsense-documentation.pdf#page=251",
+ "decides": "The Beryl 7 remains the speed pick among the sourced US offers if the provider supplies a DCO-compatible profile. If the provider’s only profile retains a legacy cipher in the effective list, ask for an AEAD-only router profile before paying for the advertised acceleration. If the provider cannot supply one, compare ordinary OpenVPN performance. For a compatible profile, the Slate AX is a lower-priced option with a higher maker-rated DCO ceiling than the standard Slate 7. The Mudi 7 is the option here with built-in 5G.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Mudi 7 (GL-E5800)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "OpenVPN 2.6 DCO cipher-list requirement",
+   "value": "Every cipher in the effective `data-ciphers` list must be a supported AEAD cipher.",
+   "source": "https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/",
+   "source_title": "OpenVPN 2.6 Manual",
+   "read": "2026-12-21",
+   "note": "Under `--disable-dco`, the manual says that DCO “requires data-ciphers to only contain AEAD ciphers.” A provider’s claim that it supports AES-GCM does not establish what else its router profile offers."
+  },
+  {
+   "product": "general",
+   "label": "Effect of a mixed AES-GCM and AES-CBC list",
+   "value": "An effective list of `AES-256-GCM:AES-256-CBC` disables DCO in OpenVPN 2.6.",
+   "source": "https://github.com/OpenVPN/openvpn/blob/v2.6.12/src/openvpn/dco.c",
+   "source_title": "OpenVPN v2.6.12 source, dco.c",
+   "read": "2026-12-21",
+   "note": "The option check walks the colon-separated list and disables offload when it encounters an unsupported entry. Putting AES-256-GCM first leaves the CBC entry in the list. This is a source-code check, with no router test performed."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet stock firmware and active-tunnel check",
+   "value": "Supported model and firmware v4.8 or later, with a compatible TUN profile.",
+   "source": "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/",
+   "source_title": "OpenVPN DCO — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet says the firmware uses DCO automatically when the tunnel qualifies. The router can offload locally even if the provider’s server uses its ordinary OpenVPN path. GL.iNet gives `DCO device tun0 opened` as an example of a runtime log entry showing that a DCO interface opened."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "OpenVPN DCO client ceiling",
+   "value": "Up to 1,000 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s local-network client ceiling via Ethernet. The benchmark direction is unspecified. The protocol-specific comparison gives 1,000 Mbps for OpenVPN DCO and 1,100 Mbps for WireGuard."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Maker US store price",
+   "value": "129.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "US warehouse, US plug. B&H also showed the exact GL-MT3600BE in stock for 129.99 USD on 2026-12-21. https://www.bhphotovideo.com/c/product/1975324-REG/gl_inet_gl_mt3600be_beryl_7_dual_band_wi_fi.html/overview"
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "OpenVPN DCO client ceiling",
+   "value": "Up to 700 Mbps",
+   "source": "https://www.gl-inet.com/en-us/pages/vpn",
+   "source_title": "Best VPNs for GL.iNet Routers — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "GL.iNet labels this result as client mode. The comparison gives no upload or download direction."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Maker US store price and uplink",
+   "value": "419.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e5800/",
+   "source_title": "Mudi 7 (GL-E5800) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "US warehouse, North America variant, with a built-in 5G modem."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "OpenVPN DCO client ceiling",
+   "value": "Up to 560 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800/",
+   "source_title": "Slate AX (GL-AXT1800) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s local-network client ceiling. The benchmark direction is unspecified."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Maker US store price",
+   "value": "119.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800/",
+   "source_title": "Slate AX (GL-AXT1800) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "US warehouse, US plug."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "OpenVPN DCO client ceiling and maker US price",
+   "value": "Up to 385 Mbps, 159.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s local-network client ceiling with direction unspecified. Price is for the US warehouse, US plug variant."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "OpenVPN DCO client ceiling",
+   "value": "Up to 300 Mbps",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) — GL.iNet US, Model Comparison",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s Beryl 7 comparison places the Beryl AX at 300 Mbps in the OpenVPN DCO over Ethernet row. The benchmark direction is unspecified. The Beryl AX’s older datasheet lists 150 Mbps for OpenVPN without a DCO label. Older datasheet read 2026-12-21. https://static.gl-inet.com/www/images/products/datasheet/mt3000_datasheet_20240507.pdf#page=1"
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Maker US store price",
+   "value": "98.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "US warehouse listing with US, EU and UK plugs. Store price before any affiliate code."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "Stock-firmware DCO eligibility",
+   "value": "OpenVPN client supported. DCO unsupported.",
+   "source": "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/",
+   "source_title": "OpenVPN DCO — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet explicitly lists the Slate Plus as unsupported for DCO. Its US product page lists ordinary OpenVPN client support. https://www.gl-inet.com/en-us/products/gl-a1300/"
+  },
+  {
+   "product": "GL.iNet Slate 7 Pro (GL-BE10000)",
+   "label": "DCO ceiling and US eligibility",
+   "value": "Up to 1,000 Mbps as a client. GL.iNet lists the model as unavailable in the US until further notice.",
+   "source": "https://www.gl-inet.com/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments",
+   "source_title": "GL.iNet Statement on Recent FCC Regulatory Developments",
+   "read": "2026-12-21",
+   "note": "The maker’s US-facing product page gives the local-network client ceiling, with direction unspecified. The international storefront shows a North America variant from its China warehouse. The maker’s US availability notice governs its exclusion from this shortlist. Both pages read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-be10000/ https://www.gl-inet.com/products/gl-be10000/"
+  }
+ ],
+ "unsourced": [
+  "The shopper did not name a VPN provider or a specific router profile, so its effective cipher list and active DCO status could not be checked.",
+  "Comparable real-world OpenVPN DCO download and upload results for the shortlist. The GL.iNet product pages, Beryl 7 datasheet and Collin Probst’s TechRadar Beryl 7 review did not supply a matched set with direction, DCO status and the same endpoint. The review was read on 2026-12-21. https://www.techradar.com/pro/gl-inet-beryl-7-wi-fi-7-travel-router-review",
+  "Some lower-ranked saved results were blocked on 2026-12-21. ScienceDirect did not return the hardware topic or the three article pages, and PMC returned browser checks for PMC13049606 and PMC10490590. The novelty assessment is based on the accessible results, including the cited product pages, GL.iNet’s DCO FAQ and the relevant Netgate PDF sections."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

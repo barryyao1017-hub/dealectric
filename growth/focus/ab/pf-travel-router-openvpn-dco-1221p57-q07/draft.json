@@ -1,0 +1,183 @@
+{
+ "status": "ok",
+ "angle": "A",
+ "why_angle": "The cited pages give Cudy’s Speed Boost release notes, its separate client speeds, and the older Beryl AX OpenVPN rating. The page checks the exact Cudy firmware release and puts the unlabelled 90/120 Mbps figures beside GL.iNet’s explicit 300 Mbps wired DCO rating, showing which evidence supports a purchase.",
+ "slug": "openvpn-speed-boost-travel-router-300-mbps",
+ "must": [
+  "the Beryl AX is the safer buy of the two",
+  "up to 300 Mbps over Ethernet with DCO"
+ ],
+ "products": [],
+ "page": {
+  "title": "Can OpenVPN Speed Boost Get a Travel Router to 300 Mbps?",
+  "h1": "Can OpenVPN Speed Boost Get a Travel Router to 300 Mbps?",
+  "desc": "Compare the Cudy TR3000 v1’s OpenVPN Speed Boost with the Beryl AX’s 300 Mbps wired DCO rating and see which travel routers give you more headroom.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> For 300 Mbps OpenVPN, the Beryl AX is the safer buy of the two, rated up to 300 Mbps over Ethernet with DCO. Cudy’s TR3000 v1 gained DCO via OpenVPN Speed Boost in firmware 2.5. Its 90 Mbps upload and 120 Mbps download figures leave DCO status unspecified.</p>",
+  "columns": [
+   [
+    "openvpn",
+    "Published OpenVPN throughput"
+   ],
+   [
+    "firmware",
+    "Stock firmware with DCO"
+   ],
+   [
+    "uplink",
+    "Internet uplinks"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "glinet-beryl-ax-gl-mt3000",
+    "model": "GL.iNet Beryl AX (GL-MT3000)",
+    "cells": {
+     "openvpn": "Up to 300 Mbps with DCO over Ethernet, per GL.iNet",
+     "firmware": "GL.iNet v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "cudy-tr3000",
+    "model": "Cudy TR3000 (hardware 1.0)",
+    "cells": {
+     "openvpn": "90 Mbps upload / 120 Mbps download in client mode, per Cudy. Test leaves DCO status unspecified.",
+     "firmware": "Cudy Software Platform 2.5, with DCO called OpenVPN Speed Boost",
+     "uplink": "Ethernet, Wi-Fi in WISP mode, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-ax-gl-axt1800",
+    "model": "GL.iNet Slate AX (GL-AXT1800)",
+    "cells": {
+     "openvpn": "Up to 560 Mbps in client mode with DCO, per GL.iNet",
+     "firmware": "GL.iNet v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "glinet-beryl-7-gl-mt3600be",
+    "model": "GL.iNet Beryl 7 (GL-MT3600BE)",
+    "cells": {
+     "openvpn": "Up to 1,000 Mbps in client mode with DCO over Ethernet, per GL.iNet",
+     "firmware": "GL.iNet v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-7-gl-be3600",
+    "model": "GL.iNet Slate 7 (GL-BE3600)",
+    "cells": {
+     "openvpn": "Up to 385 Mbps in client mode with DCO, per GL.iNet",
+     "firmware": "GL.iNet v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-mudi-7-gl-e5800",
+    "model": "GL.iNet Mudi 7 (GL-E5800NA)",
+    "cells": {
+     "openvpn": "Up to 700 Mbps in client mode with DCO, per GL.iNet",
+     "firmware": "GL.iNet v4.8 or later",
+     "uplink": "Built-in North American 5G with native eSIM or physical SIM, Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-opal-gl-sft1200",
+    "model": "GL.iNet Opal (GL-SFT1200)",
+    "cells": {
+     "openvpn": "Up to 12 Mbps in GL.iNet’s older client test, which carries no DCO label",
+     "firmware": "GL.iNet v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   }
+  ],
+  "after": "<p>OpenVPN Data Channel Offload (DCO) moves tunnel packet processing into the router’s kernel. It matters when you want to keep using OpenVPN and get more throughput from a compatible profile. Check the maker’s firmware notes for your exact model and hardware revision, then look for a benchmark that explicitly says DCO was active.</p><h2>What the differences mean</h2><ul><li><strong>Cudy’s published download figure falls short of the target.</strong> 300 − 120 = 180 Mbps below target in the published comparison. The speed after enabling DCO still needs a separate measurement.</li><li><strong>The Beryl AX reaches the target on paper.</strong> 300 − 300 = 0 Mbps of headroom above the target at GL.iNet’s wired DCO ceiling.</li><li><strong>The Slate AX leaves more room.</strong> 560 − 300 = 260 Mbps of headroom above the target at GL.iNet’s local-network DCO client ceiling.</li></ul><table><thead><tr><th>Your use</th><th>Which fits</th></tr></thead><tbody><tr><td>Buying one of the two for a 300 Mbps connection</td><td>Beryl AX at {after:glinet-beryl-ax-gl-mt3000} if your OpenVPN profile supports DCO and you can live with speeds below 300 Mbps.</td></tr><tr><td>Already own the Cudy TR3000 v1</td><td>Update the stock firmware for your hardware revision and measure through your own VPN before replacing it.</td></tr><tr><td>Want room above 300 Mbps through OpenVPN</td><td>Slate AX at {after:gl-inet-slate-ax-gl-axt1800} is the lowest-priced option here with a published DCO ceiling above 300 Mbps.</td></tr><tr><td>Need the router to supply its own cellular uplink</td><td>Mudi 7 has built-in 5G. GL.iNet lists AT&amp;T and T-Mobile certifications for the North American model.</td></tr></tbody></table><h2>What Cudy’s OpenVPN Speed Boost changes</h2><p>Cudy added Speed Boost to hardware 1.0 in Software Platform 2.5. Its download center lists a 2.5.21 build dated July 10, 2026. The separate product spec gives 90 Mbps upload and 120 Mbps download as an OpenVPN client and leaves the firmware, connection type and offload status unspecified. Check the hardware label before choosing a firmware download.</p><p>GL.iNet’s Beryl 7 comparison explicitly labels the Beryl AX’s 300 Mbps figure as OpenVPN DCO over Ethernet. That comparison omits the test direction and leaves the Beryl AX’s role unstated. GL.iNet’s 2024 Beryl AX datasheet gives the older 150 Mbps OpenVPN figure, which the Beryl AX store page identifies as a local-network client result without a DCO label. The two published figures come from separately described tests.</p><p>In a separate home-network test published in February 2023, Joe Porletto of The Gadgeteer reported about 116 Mbps of OpenVPN download on the Beryl AX. His test predates the stock DCO rollout. Dealectric does not test units.</p><p>On supported GL.iNet firmware, DCO engages automatically with a compatible TUN profile using a supported cipher such as AES-GCM and with compression off. Once connected, a startup log entry such as <code>DCO device tun0 opened</code> shows that OpenVPN opened an offload interface. For a realistic speed check, use Ethernet and your intended VPN endpoint. The VPN server, your home upload when connecting back home, and the travel connection can all limit throughput.</p><h2>Not recommended</h2><p>Skip the Slate Plus (GL-A1300) if you’re buying for OpenVPN Speed Boost. GL.iNet places it on its list of models excluded from DCO support.</p>",
+  "sources": [
+   [
+    "Cudy TR3000 1.0 OpenVPN client upload and download figures and Ethernet, WISP and tethering options. Read 2026-12-21.",
+    "https://www.cudy.com/en-us/products/tr3000-1-0"
+   ],
+   [
+    "Cudy Software Platform 2.5 names OpenVPN Speed Boost as DCO and lists the TR3000 1.0. Read 2026-12-21.",
+    "https://www.cudy.com/en-us/blogs/news/cudy-software-platform-updates?page=2"
+   ],
+   [
+    "Cudy’s TR3000 1.0 download center lists firmware 2.5.21 with its release date. Read 2026-12-21.",
+    "https://www.cudy.com/pages/download-center/tr3000-1-0"
+   ],
+   [
+    "GL.iNet’s Beryl 7 comparison gives the 300 Mbps Beryl AX and 1,000 Mbps Beryl 7 wired DCO figures. The page also gives the Beryl 7’s test mode, uplinks and US offer. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be/"
+   ],
+   [
+    "Beryl AX US store offer and older 150 Mbps local-network OpenVPN client figure. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3000/"
+   ],
+   [
+    "GL.iNet’s 2024 Beryl AX datasheet gives the older OpenVPN rating. Read 2026-12-21.",
+    "https://static.gl-inet.com/www/images/products/datasheet/mt3000_datasheet_20240507.pdf"
+   ],
+   [
+    "GL.iNet DCO support by model and firmware, kernel offload, profile requirements, startup log check and peer limits. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/"
+   ],
+   [
+    "Slate AX US store offer and 560 Mbps local-network DCO client ceiling. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-axt1800/"
+   ],
+   [
+    "Slate AX model guide documents Ethernet, Wi-Fi repeater and USB tethering. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/"
+   ],
+   [
+    "Slate 7 US store offer, 385 Mbps local-network DCO client ceiling and internet connection modes. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-be3600/"
+   ],
+   [
+    "Mudi 7 North American variant, US store offer, internet connection modes, SIM and eSIM support, and carrier certifications. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-e5800/"
+   ],
+   [
+    "GL.iNet assigns the Mudi 7’s 700 Mbps OpenVPN DCO rating to client mode. Read 2026-12-21.",
+    "https://www.gl-inet.com/pages/vpn"
+   ],
+   [
+    "Opal US store offer, internet uplinks and older 12 Mbps OpenVPN client figure. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-sft1200/"
+   ],
+   [
+    "Joe Porletto’s February 2023 OpenVPN speed test and Beryl AX uplink details. Read 2026-12-21.",
+    "https://the-gadgeteer.com/2023/02/14/gl-inet-beryl-ax-gl-mt3000-travel-router-review-stay-cyber-safe-with-this-powerful-device/"
+   ],
+   [
+    "GL.iNet’s v4.8 firmware announcement documents the Beryl AX DCO rollout. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/pages/firmware-features-v4-8"
+   ],
+   [
+    "GL.iNet documents VPN server load, network limitations and the effect of server-side upload speed on client downloads. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/faq/why_is_my_vpn_speed_slow/"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Stock DCO upload and download measurements for the Cudy TR3000 1.0. The maker’s spec, datasheet and firmware notes give speed and support separately. The DNS Club review tested before Speed Boost. Checked 2026-12-21 at https://www.cudy.com/en-us/products/tr3000-1-0, https://www.cudy.com/pages/download-center/tr3000-1-0 and https://club.dns-shop.ru/amp/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/.",
+  "A matched current-firmware Beryl AX and Cudy TR3000 v1 DCO test against the same VPN endpoint. The maker pages publish different test details, and the named Beryl AX test predates the DCO rollout. Checked 2026-12-21 at https://www.gl-inet.com/en-us/products/gl-mt3600be/, https://www.cudy.com/en-us/products/tr3000-1-0 and https://the-gadgeteer.com/2023/02/14/gl-inet-beryl-ax-gl-mt3000-travel-router-review-stay-cyber-safe-with-this-powerful-device/.",
+  "An Opal client speed measured with DCO explicitly active. Checked GL.iNet’s store, DCO guide and VPN comparison on 2026-12-21 at https://www.gl-inet.com/en-us/products/gl-sft1200/, https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/ and https://www.gl-inet.com/pages/vpn.",
+  "A current Amazon price and an explicit hardware 1.0 label for the Cudy offer. On 2026-12-21, the Amazon checker returned a TR3000 title without a price or hardware revision. Sweetwater showed a reservation offer for a 128 MB unit with estimated stock on December 22. Checked https://www.amazon.com/dp/B0BXNCRVRC and https://www.sweetwater.com/store/detail/TR3000--cudy-tr3000-wi-fi-6-travel-router.",
+  "The Shopify checker returned HTTP 429 on 2026-12-21. GL.iNet’s US product pages in the source list supplied the visible store prices and variants. The renderer uses the supplied cart-test date for the Beryl AX offer.",
+  "Joe Porletto’s 116 Mbps OpenVPN result is explicit in the article. Download direction not re-read: the embedded speed-test screenshot yielded no readable image through the browser. Checked 2026-12-21 at https://the-gadgeteer.com/2023/02/14/gl-inet-beryl-ax-gl-mt3000-travel-router-review-stay-cyber-safe-with-this-powerful-device/ and https://the-gadgeteer.com/wp-content/uploads/2023/02/GLX_RevOpenVPN-e1675668088261-800x599.png."
+ ],
+ "new_page": true,
+ "searched_as": [
+  "Cudy TR3000 v1 OpenVPN Speed Boost real-world throughput vs GL.iNet Beryl AX OpenVPN 300 Mbps VPN benchmark"
+ ],
+ "query": "Does the Cudy TR3000 v1’s OpenVPN Speed Boost make it as fast as the Beryl AX, or is the Beryl AX the safer buy for 300 Mbps?",
+ "verified_changes": 3,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 7
+}

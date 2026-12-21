@@ -1,0 +1,157 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "D",
+  "why_angle": "GL.iNet’s cited manual and datasheet establish dual-band MLO, and Arista’s cited report describes laptop adapter behavior. Rob Andrews at NAS Compares identifies the reviewed Beryl 7’s own implementation as single-radio MLO, which explains why two configured bands can still mean one active data link at a time (read 2026-12-21).",
+  "slug": "travel-router-mlo-combine-wifi-bands",
+  "must": [
+   "Pick the Beryl 7",
+   "one active data link at a time"
+  ],
+  "products": [],
+  "page": {
+   "title": "Can Wi-Fi 7 MLO combine 2.4 GHz and 5 GHz speeds on my laptop?",
+   "h1": "Can a Wi-Fi 7 travel router combine 2.4 GHz and 5 GHz speeds with MLO?",
+   "desc": "See how the Beryl 7’s reviewed single-radio MLO mode uses 2.4 GHz and 5 GHz, how to check your laptop’s connection, and when upgrading from the Beryl AX makes sense.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> NAS Compares reports that Beryl 7 Wi-Fi 7 MLO switches between 2.4 GHz and 5 GHz with one active data link at a time. Keep your Beryl AX if combining speeds is your only goal. Pick the Beryl 7 for dual 2.5GbE and faster WireGuard.</p>",
+   "columns": [
+    [
+     "mlo_mode",
+     "Active data links per client"
+    ],
+    [
+     "mlo_bands",
+     "Client MLO bands"
+    ],
+    [
+     "uplink",
+     "Internet sources"
+    ],
+    [
+     "lan",
+     "Wired LAN"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "glinet-beryl-7-gl-mt3600be",
+     "model": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "cells": {
+      "mlo_mode": "1 at a time, single-radio MLO (NAS Compares)",
+      "mlo_bands": "2.4 + 5 GHz (GL.iNet)",
+      "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+      "lan": "2.5 GbE"
+     }
+    },
+    {
+     "slug": "tp-link-roam-7-tl-wr3602be",
+     "model": "TP-Link Roam 7 (TL-WR3602BE)",
+     "cells": {
+      "mlo_mode": "1 at a time, alternating MLO (RTINGS test)",
+      "mlo_bands": "2.4 + 5 GHz (TP-Link)",
+      "uplink": "Ethernet, Wi-Fi Hotspot mode, USB phone tethering, compatible USB cellular modem",
+      "lan": "1 GbE"
+     }
+    },
+    {
+     "brand": "ASUS",
+     "model": "RT-BE58 Go (White)",
+     "url": "https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/",
+     "cells": {
+      "mlo_mode": "1 at a time, alternating MLO (RTINGS test)",
+      "mlo_bands": "2.4 + 5 GHz (ASUS)",
+      "uplink": "Ethernet, public Wi-Fi (WISP), USB phone tethering",
+      "lan": "1 GbE",
+      "price": "$116.92 (B&H US sale, 2026-12-21)"
+     }
+    },
+    {
+     "slug": "gl-inet-slate-7-gl-be3600",
+     "model": "GL.iNet Slate 7 (GL-BE3600)",
+     "cells": {
+      "mlo_mode": "1 at a time, alternating MLO (RTINGS test)",
+      "mlo_bands": "2.4 + 5 GHz (GL.iNet)",
+      "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+      "lan": "2.5 GbE"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>Wi-Fi 7 Multi-Link Operation (MLO) gives a compatible laptop more than one Wi-Fi link to its travel router. It matters if you want the laptop to switch bands as conditions change or carry data on both bands at once. Check the maker’s documentation for the supported bands and look for a named test of the router and laptop adapter for the mode you want.</p><ul><li><strong>Single-radio MLO.</strong> Two available links − one active data link = one alternate link. When the 5 GHz link is carrying data in the mode NAS Compares describes, the 2.4 GHz link adds 0 Mbps of concurrent capacity.</li><li><strong>5 GHz link rate.</strong> The maker-rated difference over the Beryl AX is 2,882 − 2,402 = 480 Mbps, or about 20%. Those are radio link rates. Download speed also depends on the Internet connection and Wi-Fi conditions.</li><li><strong>Wired LAN.</strong> The Beryl 7 adds 2.5 − 1 = 1.5 Gbps of nominal LAN port capacity over the Beryl AX. A wired laptop can use that extra capacity with a compatible Ethernet adapter and a fast enough connection.</li></ul><table><thead><tr><th>What you need</th><th>Which fits</th></tr></thead><tbody><tr><td>Combined 2.4 and 5 GHz speeds on one laptop</td><td>Keep your Beryl AX until you have evidence of simultaneous operation for the router and adapter you plan to pair.</td></tr><tr><td>Dual-band MLO and a faster wired or VPN connection</td><td>Beryl 7 at {after:glinet-beryl-7-gl-mt3600be}. GL.iNet rates its local-network WireGuard client at up to 1,100 Mbps versus 300 Mbps for the Beryl AX.</td></tr><tr><td>Multiple ways to connect on the road</td><td>The Roam 7 supports hotel Wi-Fi, Ethernet, USB phone tethering and a compatible USB modem. TP-Link US listed it at 119.99 USD on 2026-12-21.</td></tr><tr><td>Lower upfront cost for Wi-Fi 7 MLO</td><td>The white ASUS RT-BE58 Go had the lower of the two non-GL.iNet offers we read. RTINGS measured better performance on it with MLO turned off.</td></tr><tr><td>Touchscreen and 2.5 GbE LAN</td><td>Slate 7 at {after:gl-inet-slate-7-gl-be3600}. RTINGS observed alternating MLO in its test.</td></tr></tbody></table><h2>How to tell whether your laptop is using both bands</h2><p>Rob Andrews at NAS Compares describes the reviewed Beryl 7 mode as Enhanced Multi-Link Single Radio (EMLSR). The connection can switch between 2.4 GHz and 5 GHz while sending laptop data over one link at a time. Simultaneous Transmit and Receive (STR) requires support for concurrent operation on the band pair from both the router and laptop. In Arista’s tests, the Intel BE200 used EMLSR on 2.4 GHz and 5 GHz, while the Qualcomm FastConnect 7800 reference adapter used STR on the same pair with Arista’s access point.</p><p>On a compatible Windows 11 laptop running version 24H2 or later, enable the router’s MLO network and join it. In Settings → Network &amp; internet → Wi-Fi → your network’s properties, check <strong>Network band (channel)</strong>. Two bands there show that MLO is available on the connection. To establish simultaneous data transfer, look for the negotiated mode or a test showing both bands carrying client traffic at the same time. Hotel Wi-Fi remains the upstream connection when the travel router is in repeater mode.</p><h2>Not recommended</h2><p>Skip the Mudi 7 for laptop MLO. GL.iNet lists it as unsupported in its Wireless guide. If you mainly want faster Wi-Fi and don’t need MLO, RTINGS measured higher speeds and better range from the Wi-Fi 6 Roam 6 AX3000 (TL-WR3002X) than from the Roam 7. At TP-Link US on 2026-12-21, the Roam 7’s 119.99 USD sale price − the Roam 6’s 59.99 USD sale price = a 60.00 USD premium.</p><p>Dealectric does not test units.</p>",
+   "sources": [
+    [
+     "Rob Andrews at NAS Compares identifies single-radio MLO on the reviewed Beryl 7 and describes its wired and wireless uplinks. Read 2026-12-21.",
+     "https://nascompares.com/review/gl-inet-beryl-7-travel-router-review/amp/"
+    ],
+    [
+     "Beryl 7 US store price and variant, band rates, dual 2.5 GbE ports and local-network WireGuard client ceiling. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-mt3600be/"
+    ],
+    [
+     "Beryl AX US store price and variant, 2,402 Mbps rated 5 GHz link, 1 GbE LAN and 300 Mbps local-network WireGuard client ceiling. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-mt3000/"
+    ],
+    [
+     "GL.iNet’s MLO setup and model support list for firmware v4.9 and later. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+    ],
+    [
+     "Slate 7 US store price and variant, dual-band MLO, uplink modes, 2.5 GbE LAN and touchscreen. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-be3600/"
+    ],
+    [
+     "RTINGS reports one band at a time on the tested Slate 7. Read 2026-12-21.",
+     "https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600"
+    ],
+    [
+     "TP-Link’s US Roam 7 sale price, bands, Internet sources and Ethernet port rates. Read 2026-12-21.",
+     "https://shop.tp-link.com/products/tl-wr3602be"
+    ],
+    [
+     "RTINGS reports alternating MLO on the Roam 7, higher speeds and better range on the Roam 6 TL-WR3002X, and a 1 GbE LAN on both the Roam 7 and ASUS RT-BE58 Go. Read 2026-12-21.",
+     "https://www.rtings.com/router/reviews/tp-link/roam-7"
+    ],
+    [
+     "TP-Link’s US Roam 6 AX3000 TL-WR3002X sale price. Read 2026-12-21.",
+     "https://shop.tp-link.com/products/tl-wr3002x"
+    ],
+    [
+     "ASUS documents dual-band MLO, Ethernet WAN, public Wi-Fi and USB tethering for the RT-BE58 Go. Read 2026-12-21.",
+     "https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/"
+    ],
+    [
+     "B&H US sale price and in-stock status for the white RT-BE58 Go. Read 2026-12-21.",
+     "https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview"
+    ],
+    [
+     "RTINGS reports alternating MLO on the RT-BE58 Go and better performance with MLO turned off in its tests. Read 2026-12-21.",
+     "https://www.rtings.com/router/reviews/asus/rt-be58-go-wifi-7"
+    ],
+    [
+     "Arista reports the negotiated 2.4 GHz and 5 GHz MLO modes of the Intel BE200 and Qualcomm FastConnect 7800 reference adapter on its test network. Read 2026-12-21.",
+     "https://www.arista.com/assets/data/pdf/Whitepapers/Arista-Networks-Initial-Findings-on-Wi-Fi-7-Features-and-Client-Behavior.pdf"
+    ],
+    [
+     "Microsoft documents Windows 11 version 24H2 Wi-Fi 7 support and the Network band (channel) check for MLO. Read 2026-12-21.",
+     "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/faster-and-more-secure-wi-fi-in-windows"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Looked for a Beryl 7 simultaneous 2.4 GHz and 5 GHz traffic test with a named STR client, router firmware and adapter driver, and for a controlled MLO on/off throughput or latency measurement. The maker documents MLO support and NAS Compares describes the reviewed mode. Checked 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/ https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf https://nascompares.com/review/gl-inet-beryl-7-travel-router-review/amp/",
+   "Looked for the test direction of GL.iNet’s WireGuard figures. The manufacturer specifies the client role and local-network conditions. Checked 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "Amazon’s checker returned matching model titles without offer prices for the ASUS RT-BE58 Go and the two TP-Link models. New-condition pricing and the 15% comparison could not be evaluated. The Shopify checker returned HTTP 429, so GL.iNet and TP-Link store prices were read on the public storefronts. Checked 2026-12-21. https://www.amazon.com/dp/B0FSPQSJGF https://www.amazon.com/dp/B0FHZGXZH7 https://www.amazon.com/dp/B0DY8K122V https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://shop.tp-link.com/products/tl-wr3602be",
+   "Looked for sale end dates on the two TP-Link US offers and the white ASUS B&H offer. No end date was visible in the opened pages on 2026-12-21. https://shop.tp-link.com/products/tl-wr3602be https://shop.tp-link.com/products/tl-wr3002x https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview",
+   "The saved Juniper feature guide, Intel Community attachment and ScienceDirect article did not open through the web tool on 2026-12-21. Intel’s separately hosted BE200 brief was readable. https://www.juniper.net/documentation/us/en/software/mist/wi-fi-7-guide/wi-fi-7/topics/concept/wi-fi-7-features-in-detail.html https://community.intel.com/cipcp26785/attachments/cipcp26785/wireless/61423/4/Intel%C2%AE%20WiFi%207%20BE200%20Brief.pdf https://www.sciencedirect.com/science/article/abs/pii/S157087052500277X https://cdrdv2-public.intel.com/761674/761674_Intel_Wi-Fi_7_BE200_GalePeak2_Product_Brief_Rev1p1.pdf"
+  ]
+ },
+ "checked": 42,
+ "changed": [],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

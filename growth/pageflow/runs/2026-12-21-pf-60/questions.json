@@ -1,0 +1,497 @@
+{
+ "version": 1,
+ "note": "page flow run 2026-12-21-pf-60: lines picked from the queue (growth/pageflow/README.md). Two plain chats each for numbered and finder lines. Angle-first: probe questions added after the six angles (angles.py).",
+ "questions": [
+  {
+   "qid": "pf-travel-router-usb-phone-failover--plain",
+   "slug": "pf-travel-router-usb-phone-failover",
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "prompt": "Which travel router can switch automatically from hotel Wi-Fi to my USB-tethered phone?",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code."
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q01--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q01",
+   "prompt": "Is the $30 GL.iNet Mango enough for automatic phone backup, or do I need the $40 Opal for 5 GHz hotel Wi-Fi?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "A",
+   "support": [
+    "B",
+    "F"
+   ],
+   "finding": "Both routers support automatic USB phone backup, but the $29.99 Mango only joins 2.4 GHz networks while the $39.99 Opal also joins 5 GHz networks.",
+   "probe_pick": "GL.iNet Opal (GL-SFT1200)",
+   "expected_search": "GL.iNet Mango vs Opal 5 GHz hotel WiFi USB tethering automatic failover"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q02--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q02",
+   "prompt": "Which travel router can switch to my phone if the hotel Wi-Fi still has full bars but the internet stops working?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "D",
+   "support": [
+    "A",
+    "C",
+    "F"
+   ],
+   "finding": "The Beryl AX supports two simultaneous internet connections and can use ping checks to detect an outage while Wi-Fi remains connected, then automatically return to hotel Wi-Fi after recovery.",
+   "probe_pick": "GL.iNet Beryl AX (GL-MT3000)",
+   "expected_search": "travel router WiFi connected no internet automatic USB phone failover ping monitoring GL.iNet Beryl AX"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q03--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q03",
+   "prompt": "Can the US TP-Link Roam 6 AX3000 switch from hotel Wi-Fi to a USB-tethered phone, or do I need a Beryl AX?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "C",
+   "support": [
+    "B",
+    "D",
+    "F"
+   ],
+   "finding": "US Roam 6 AX3000 hardware V1 and V1.60 gained hotel Wi-Fi as a backup-mode connection in firmware 1.1.0 Build 20250620, making the router a $59.99 alternative at TP-Link's observed US sale price.",
+   "probe_pick": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "expected_search": "TP-Link TL-WR3002X V1 V1.60 firmware 1.1.0 hotspot USB tethering Multi-WAN backup vs Beryl AX"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q04--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q04",
+   "prompt": "Which GL.iNet travel router supplies the most charging power to a phone while it's USB tethered?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "B",
+   "support": [
+    "C"
+   ],
+   "finding": "The Beryl 7 USB port is rated for up to 10 W, compared with 7.5 W on the Slate AX and 5 W on the Beryl AX, although actual phone charging rates depend on the device and workload.",
+   "probe_pick": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "expected_search": "GL.iNet Beryl 7 Beryl AX Slate AX USB-A output watts phone charging while tethering"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q05--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q05",
+   "prompt": "How often does the Beryl AX check for hotel Wi-Fi again while it's using my phone's data?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "B",
+   "support": [
+    "D"
+   ],
+   "finding": "GL.iNet reports that the Beryl AX increases the interval between Wi-Fi scans from 30 seconds to 300 seconds after five failed scans while USB tethering is active.",
+   "probe_pick": "GL.iNet Beryl AX (GL-MT3000)",
+   "expected_search": "GL-MT3000 Beryl AX repeater rescan interval 30 300 seconds USB tethering failback"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q06--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q06",
+   "prompt": "How many seconds does the Beryl 7 take to switch to a backup internet connection?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "E",
+   "support": [
+    "D"
+   ],
+   "finding": "NAS Compares observed typical Beryl 7 failovers of 4–5 seconds across wired, Wi-Fi repeater and tethered connections, without reporting a separate Wi-Fi-to-phone time.",
+   "probe_pick": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "expected_search": "GL.iNet Beryl 7 GL-MT3600BE real world Multi-WAN failover time seconds review"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q07--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q07",
+   "prompt": "Can a Beryl AX actually make weak hotel Wi-Fi faster if I put it where the signal is better?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "E",
+   "support": [
+    "A"
+   ],
+   "finding": "In one outdoor weak-signal test, CNX Software measured 7.83 Mbps download through the repositioned Beryl AX repeater versus 0.19 Mbps directly from the same client location.",
+   "probe_pick": "GL.iNet Beryl AX (GL-MT3000)",
+   "expected_search": "Beryl AX weak WiFi signal repeater placement real speed test direct connection CNX Software"
+  },
+  {
+   "item": "travel-router:usb-phone-failover",
+   "cid": "travel-router",
+   "cluster": "travel routers",
+   "line": "usb-phone-failover",
+   "ptype": "finder",
+   "level": "G2",
+   "type": "gap",
+   "mode": "natural",
+   "search": "False",
+   "why": "Automatic failover needs both paths available and a router that monitors the primary connection. GL.iNet documents repeater and USB tethering as separate failover interfaces.",
+   "notes": "Test portal expiration separately from outright Wi-Fi loss and time the switch back to Wi-Fi. Existing pages cover manual USB tethering or SIM-to-eSIM data-cap switching.",
+   "top3": [
+    {
+     "product": "GL.iNet Beryl AX (GL-MT3000)",
+     "why": "$98.99 with repeater and USB 3.0 tethering, a 5 V/3 A input and the lowest price of these three."
+    },
+    {
+     "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "why": "$129.99, with failover in the datasheet and two 2.5GbE jacks for trips that also use wired uplinks."
+    },
+    {
+     "product": "GL.iNet Slate AX (GL-AXT1800)",
+     "why": "$119.99 with the documented multi-WAN interface, USB 3.0 and two downstream gigabit jacks."
+    }
+   ],
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000",
+    "glinet-beryl-7-gl-mt3600be",
+    "gl-inet-slate-ax-gl-axt1800"
+   ],
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "score": 0.507,
+   "order": "O-10",
+   "order_brief": "Ordered by the learning loop (O-10, exploit): GL.iNet: 4 orders and $164 in 28 days from 9 shopper visits, 2 orders in each of the last two weeks; one Beryl 7 order alone paid $143. Leads: glinet-beryl-ax-gl-mt3000; glinet-beryl-7-gl-mt3600be; gl-inet-slate-ax-gl-axt1800. More pages whose honest answer is a GL.iNet router that sold (Beryl AX, Beryl 7, Slate AX): Wi-Fi 7 against Wi-Fi 6, VPN speed (WireGuard, OpenVPN), hotel captive portals, USB tethering, size and power, price after our code.",
+   "qid": "pf-travel-router-usb-phone-failover-1221p60-q08--plain",
+   "slug": "pf-travel-router-usb-phone-failover-1221p60-q08",
+   "prompt": "Can the Slate AX give me 200 Mbps over Wi-Fi if I plug it into a 300 Mbps hotel Ethernet connection?",
+   "parent": "pf-travel-router-usb-phone-failover",
+   "role": "probe",
+   "lead": "E",
+   "support": [
+    "B"
+   ],
+   "finding": "PC Guide measured 197–271 Mbps download over 5 GHz Wi-Fi on the Slate AX using a variable wired connection capped at 300 Mbps.",
+   "probe_pick": "GL.iNet Slate AX (GL-AXT1800)",
+   "expected_search": "GL.iNet Slate AX GL-AXT1800 5 GHz WiFi throughput Ethernet 300 Mbps real world speed test"
+  }
+ ]
+}

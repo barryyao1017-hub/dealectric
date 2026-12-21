@@ -1,0 +1,183 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that GL.iNet documents built-in Samba sharing from the Mudi V2’s 1 TB microSD slot only on firmware 4.8 or later, while its released firmware remains on the 4.3 branch.",
+ "standout": 3,
+ "standout_why": "The firmware requirement changes whether the Mudi V2 qualifies at all. The top TP-Link Roam 6 pages, GL.iNet Slate AX product page, D-Link DBR-330 datasheets, and B&H Roam 6 listing cover card hardware or sharing on those models. GL.iNet’s Network Storage guide and firmware status page supply the missing Mudi V2 pairing. The D-Link regional product URLs did not open directly, so the comparison used D-Link’s opened datasheets, manual, and Canadian product page. All sources were read on 2026-12-21.",
+ "decides": "Pick the TP-Link TL-WR3002X for ordinary local file sharing from a card up to 512 GB. Pick the Slate AX if you want explicitly documented WebDAV or DLNA from the card. Leave the Mudi V2 off the stable-firmware shortlist. For a 1 TB card and battery-powered cellular use, the Puli AX has documented microSD sharing. The DBR-330 has the larger 2 TB limit and browser access, but a current new U.S. offer could not be verified.",
+ "candidates": [
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "D-Link DBR-330",
+  "GL.iNet Mudi V2 (GL-E750V2)",
+  "GL.iNet Puli AX (GL-XE3000)"
+ ],
+ "findings": [
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Onboard card capacity",
+   "value": "1 microSD/TF slot, up to 512 GB",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/",
+   "source_title": "Roam 6 AX3000 Wi-Fi 6 Travel Router",
+   "read": "2026-12-21",
+   "note": "TP-Link’s U.S. comparison table gives the limit. The product page explicitly says connected devices can share files from the inserted card."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Local share and permissions",
+   "value": "SMB for Windows, macOS and Linux. Secure Sharing gives administrators read/write access and visitors read-only access.",
+   "source": "https://device.report/m/f274dd56497a069abe464d6731f9e4f824683f19b631b16986d0a21decb628ed_optim.pdf",
+   "source_title": "TP-Link TL-WR3002X User Guide, REV1.0.0",
+   "read": "2026-12-21",
+   "note": "TP-Link’s manual, hosted by Device.Report, documents folder selection and credentials under Advanced → USB & microSD → Storage Device in Router/USB Internet and Hotspot modes. It advises Windows users to give the share a different username from their Windows account."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Card sharing while USB tethering",
+   "value": "The onboard microSD share remains available while the USB port is used for cellular tethering.",
+   "source": "https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/",
+   "source_title": "TP-Link Roam 6 (TL-WR3002X) Review: A Solid Travel Router",
+   "read": "2026-12-21",
+   "note": "Dong Ngo describes simultaneous use in his review."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "U.S. retailer offer",
+   "value": "US$55.97 at B&H, in stock",
+   "source": "https://www.bhphotovideo.com/c/product/1884918-REG/tp_link_tl_wr3002x_ax3000_wi_fi_6.html?ap=y&smp=y",
+   "source_title": "TP-Link TL-WR3002X AX3000 Wireless Dual-Band Gigabit Travel Router",
+   "read": "2026-12-21",
+   "note": "B&H lists the exact TL-WR3002X as a holiday offer. The offer-end field displayed no date."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Onboard card capacity",
+   "value": "1 microSD/TF slot, up to 512 GB",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800",
+   "source_title": "Slate AX (GL-AXT1800) Wi-Fi 6 Travel Router",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s U.S. product page specifies the slot and capacity."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Card-sharing protocols and client access",
+   "value": "Samba, WebDAV and DLNA from the onboard microSD slot",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/",
+   "source_title": "Network Storage — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The maker documents SMB access through iOS Files, macOS Finder and a compatible Android app. A DLNA-compatible TV can browse shared media with its media player. New Samba and WebDAV users default to read-only, and the administrator can grant read/write access."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet Router Docs 4 storage formats",
+   "value": "NTFS, FAT32 and ext4 are listed",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/",
+   "source_title": "Network Storage — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The guide lists these formats for supported network-storage models and directs users to power off before inserting a microSD card. Its format list uses inclusive wording."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "Onboard card capacity",
+   "value": "1 microSD slot, up to 1 TB",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e750/",
+   "source_title": "Mudi V2 (GL-E750V2) Portable 4G LTE Router",
+   "read": "2026-12-21",
+   "note": "This is the maker’s hardware specification. The sharing feature has a separate firmware requirement."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "Firmware required for built-in card sharing",
+   "value": "Firmware 4.8 or later for Samba. WebDAV and DLNA are excluded in the model table.",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/#supported-models",
+   "source_title": "Network Storage — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The model row explicitly names GL-E750V2 and lists microSD as a supported source at that firmware threshold."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "Released firmware branch",
+   "value": "4.3.x",
+   "source": "https://www.gl-inet.com/en-us/pages/firmware-versions",
+   "source_title": "Firmware Versions — GL.iNet",
+   "read": "2026-12-21",
+   "note": "GL.iNet lists the GL-E750 and GL-E750V2 together on the 4.3 branch, below the Network Storage guide’s 4.8 floor."
+  },
+  {
+   "product": "D-Link DBR-330",
+   "label": "Onboard card capacity and access",
+   "value": "1 microSD/TF slot, up to 2 TB. Join N’ Share works through a browser or the D-Link app.",
+   "source": "https://dlink.ca/products/d-link-ax3000-wi-fi-6-portable-vpn-travel-router-dbr-330-gigabit-speed-multi-wan-ethernet-cellular-wisp-vpn-support-usb-microsd-file-sharing-compact-wifi-hotspot-for-remote-work-rv-travel",
+   "source_title": "D-Link AX3000 Wi-Fi 6 Portable VPN Travel Router (DBR-330) — D-Link Shop Canada",
+   "read": "2026-12-21",
+   "note": "D-Link qualifies the capacity by the device OS and controller hardware. The card is sold separately."
+  },
+  {
+   "product": "D-Link DBR-330",
+   "label": "Card classes listed by D-Link",
+   "value": "Class 6, Class 10 and UHS-I",
+   "source": "https://www.dlink.com/us/en/-/media/product-pages/dbr/dbr330/datasheet/dbr330a1datasheetv100ww.pdf",
+   "source_title": "DBR-330 AX3000 Wi-Fi 6 Travel Router Datasheet",
+   "read": "2026-12-21",
+   "note": "These are the labels D-Link prints for the slot on page 2."
+  },
+  {
+   "product": "D-Link DBR-330",
+   "label": "Browser sharing permissions",
+   "value": "User accounts with different access privileges and password-protected shares with a configurable expiry",
+   "source": "https://www.manualslib.com/manual/4161182/D-Link-Dbr-330.html?page=41",
+   "source_title": "D-Link DBR-330 User Manual — Join N’ Share",
+   "read": "2026-12-21",
+   "note": "D-Link’s manual, hosted by ManualsLib, directs local clients to the browser link shown in the router’s sharing settings and explicitly includes TF card storage."
+  },
+  {
+   "product": "D-Link DBR-330",
+   "label": "Maker’s launch region",
+   "value": "Canada only in D-Link’s January 6, 2026 launch announcement",
+   "source": "https://shop.us.dlink.com/blogs/news/d-link-announces-new-small-business-and-on-the-go-connectivity-solutions-for-professionals",
+   "source_title": "D-Link Announces New Small Business and On-the-Go Connectivity Solutions for Professionals",
+   "read": "2026-12-21",
+   "note": "The announcement establishes launch availability. A current U.S. reseller offer requires separate verification."
+  },
+  {
+   "product": "GL.iNet Puli AX (GL-XE3000)",
+   "label": "Onboard capacity and cellular hardware",
+   "value": "1 microSD slot, up to 1 TB, with built-in 5G cellular and a battery",
+   "source": "https://www.gl-inet.com/en-us/products/gl-xe3000",
+   "source_title": "Puli AX (GL-XE3000) Wi-Fi 6 5G Cellular Router with Battery",
+   "read": "2026-12-21",
+   "note": "The U.S. store displayed the U.S. warehouse variant with the U.S., EU, UK and AU plugs."
+  },
+  {
+   "product": "GL.iNet Puli AX (GL-XE3000)",
+   "label": "Onboard card-sharing protocols",
+   "value": "Samba, WebDAV and DLNA",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/#supported-models",
+   "source_title": "Network Storage — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The maker’s model table explicitly marks microSD support and all three protocols for GL-XE3000."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Onboard-slot exclusion",
+   "value": "USB network storage only",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/#supported-models",
+   "source_title": "Network Storage — GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The maker’s matrix marks USB support and leaves the microSD column unavailable for GL-MT3000."
+  }
+ ],
+ "unsourced": [
+  "On 2026-12-21, I looked for a filesystem list specifically for the TL-WR3002X onboard slot in TP-Link’s U.S. product page, its model manual, and Dong Ngo’s review. The manual’s FAT32, exFAT, NTFS and HFS+ list is explicitly for USB hard drives.",
+  "On 2026-12-21, I looked for an exhaustive card filesystem list for the DBR-330 in D-Link’s maker listing, datasheet and Join N’ Share manual, and for an exact-model reviewer test. Those sources support the card classes and sharing interface.",
+  "On 2026-12-21, I looked for a stable GL-E750V2 release on the 4.8 branch and a release note showing card sharing on 4.3. The download center’s full release table did not render on direct opens. The directly opened firmware status page and the Network Storage guide support the branch-level comparison.",
+  "On 2026-12-21, I checked D-Link’s U.S. store and tried the exact-model Woot pages and Amazon coverage. The U.S. store search returned no listing, Woot’s offer pages did not open directly, and Amazon blocked access. No D-Link U.S. price or current availability is reported.",
+  "The GL.iNet Shopify product checker returned HTTP 429 on 2026-12-21. The U.S. Mudi V2 page displayed a range covering multiple modem variants, so I omitted an exact price for the EM060K-G variant."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

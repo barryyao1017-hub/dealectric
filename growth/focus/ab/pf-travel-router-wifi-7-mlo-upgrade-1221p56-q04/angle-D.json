@@ -1,0 +1,98 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the reviewed GL.iNet Beryl 7 and TP-Link Roam 7 implementations can switch a client's MLO traffic between 2.4 GHz and 5 GHz while carrying its data on only one band at a time.",
+ "standout": 2,
+ "standout_why": "The cited GL.iNet Wireless guide and Beryl 7 datasheet confirm MLO support. The saved RTINGS Slate 7 review identifies alternating MLO on that model, and the saved ScienceDirect paper explains single-radio MLO in general. Those pages leave the Beryl 7 and Roam 7 implementations unspecified. All four sources were read on 2026-12-21. https://docs.gl-inet.com/router/en/4/interface_guide/wireless/ | https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf | https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600 | https://www.sciencedirect.com/science/article/abs/pii/S157087052500277X",
+ "decides": "Keep a Beryl AX or another Wi-Fi 6 router that already meets your needs if the goal is to add both bands' speeds for one device. The reviewed dual-band MLO implementations let the client switch bands, so a buyer can value that flexibility without budgeting for a speed gain. For a new purchase, the Beryl 7 is the pick when a fast uplink can use its higher WireGuard client ceiling or you need 2.5GbE on the LAN side. Sources and read dates are in the findings.",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "ASUS RT-BE58 Go"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Why single-radio MLO uses one data link at a time",
+   "value": "1 active data link per EMLSR client at a time",
+   "source": "https://www2.nsnam.org/docs/models/html/wifi-design.html",
+   "source_title": "ns-3 Model Library — Wi-Fi Design Documentation",
+   "read": "2026-12-21",
+   "note": "The ns-3 project explains that the client's main radio has full transmit and receive capability and switches among the links set up with the access point."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Client MLO implementation",
+   "value": "2.4 GHz and 5 GHz, with 1 active data link per client at a time",
+   "source": "https://nascompares.com/review/gl-inet-beryl-7-travel-router-review/amp/",
+   "source_title": "GL.iNet Beryl 7 Travel Router Review — NAS Compares",
+   "read": "2026-12-21",
+   "note": "NAS Compares identifies the reviewed implementation as Enhanced Multi-Link Single Radio. GL.iNet confirms dual-band MLO on its US product page, read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3600be/"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Client MLO implementation",
+   "value": "Alternating MLO on 2.4 GHz and 5 GHz, with 1 band at a time per client",
+   "source": "https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600",
+   "source_title": "GL.iNet Slate 7 (GL-BE3600) Review — RTINGS",
+   "read": "2026-12-21",
+   "note": "RTINGS classifies the tested implementation as alternating. GL.iNet confirms MLO support on its US product page, read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-be3600/"
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Client MLO implementation",
+   "value": "Alternating MLO on 2.4 GHz and 5 GHz, with 1 band at a time per client",
+   "source": "https://www.rtings.com/router/reviews/tp-link/roam-7",
+   "source_title": "TP-Link Roam 7 Review — RTINGS",
+   "read": "2026-12-21",
+   "note": "RTINGS classifies the tested implementation as alternating. TP-Link confirms support on its US product page, read 2026-12-21. https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/"
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "Client MLO implementation and measured effect",
+   "value": "Alternating MLO on 2.4 GHz and 5 GHz, with 1 band at a time per client",
+   "source": "https://www.rtings.com/router/reviews/asus/rt-be58-go-wifi-7",
+   "source_title": "ASUS RT-BE58 Go Review — RTINGS",
+   "read": "2026-12-21",
+   "note": "RTINGS reported slower, less consistent speeds with MLO enabled on its test unit. ASUS identifies the two bands in its US product documentation, read 2026-12-21. https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/"
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Wi-Fi 7 model excluded by the MLO requirement",
+   "value": "No MLO support",
+   "source": "https://forum.gl-inet.com/t/fancy-new-mudi-7/65362?page=22",
+   "source_title": "Fancy new Mudi 7 — GL.iNet Official Forum",
+   "read": "2026-12-21",
+   "note": "GL.iNet's Will Qiu attributes the exclusion to hardware limitations. The maker's current Wireless guide lists the Mudi 7 and the Wi-Fi 6 Beryl AX among models without MLO, read 2026-12-21. https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Hardware and VPN reasons to upgrade",
+   "value": "2 × 2.5GbE ports and up to 1,100 Mbps as a WireGuard client",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "One port is configurable as WAN or LAN. The WireGuard rating is GL.iNet's local-network client ceiling."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wi-Fi 6 upgrade baseline",
+   "value": "1GbE LAN and up to 300 Mbps as a WireGuard client",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) — GL.iNet US",
+   "read": "2026-12-21",
+   "note": "GL.iNet rates the WAN port at 2.5GbE and publishes the VPN ceiling from a local-network client test."
+  }
+ ],
+ "unsourced": [
+  "A comparable MLO-on versus MLO-off throughput or latency figure for the Beryl 7, Slate 7 and Roam 7 with the same client and hotel-style wireless uplink. Checked the makers' US pages and documentation and the NAS Compares and RTINGS reviews cited above.",
+  "The upload or download direction of GL.iNet's published WireGuard client ceilings. The US product pages state the client role and local-network conditions."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

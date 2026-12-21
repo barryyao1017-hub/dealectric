@@ -1,0 +1,170 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited GL.iNet guide tells shoppers to verify the negotiated cipher. The OpenVPN 2.6 manual and startup code add the deciding check for a mixed profile: AES-256-CBC anywhere in the effective client cipher list disables DCO even if the server would select AES-256-GCM.",
+ "slug": "openvpn-aes-256-gcm-cbc-travel-router-speed",
+ "must": [
+  "GL.iNet Beryl 7",
+  "up to 1,000 Mbps with OpenVPN DCO"
+ ],
+ "products": [],
+ "page": {
+  "title": "Is a Faster Travel Router Worth It for OpenVPN With AES-256-GCM and AES-256-CBC?",
+  "h1": "My OpenVPN File Lists AES-256-GCM and AES-256-CBC. Is a Faster Travel Router Worth It?",
+  "desc": "Check whether your OpenVPN profile can use Data Channel Offload before paying for a faster travel router. Compare GL.iNet’s U.S. prices and rated client speeds.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> If AES-256-CBC stays in your OpenVPN file’s effective data-ciphers list, OpenVPN 2.6 disables DCO even with AES-256-GCM first. With a compatible profile and a fast uplink, the GL.iNet Beryl 7 is the speed pick at up to 1,000 Mbps with OpenVPN DCO.</p>",
+  "columns": [
+   [
+    "openvpn",
+    "OpenVPN client throughput (GL.iNet lab)"
+   ],
+   [
+    "dco",
+    "How DCO activates"
+   ],
+   [
+    "uplink",
+    "Internet uplinks"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "glinet-beryl-7-gl-mt3600be",
+    "model": "Beryl 7 (GL-MT3600BE)",
+    "cells": {
+     "openvpn": "Up to 1,000 Mbps with DCO over Ethernet",
+     "dco": "Automatic in TUN client mode with a compatible profile",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-mudi-7-gl-e5800",
+    "model": "Mudi 7 (GL-E5800)",
+    "cells": {
+     "openvpn": "Up to 700 Mbps with DCO",
+     "dco": "Automatic in TUN client mode with a compatible profile",
+     "uplink": "Built-in 5G with onboard eSIM or physical SIM, Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-ax-gl-axt1800",
+    "model": "Slate AX (GL-AXT1800)",
+    "cells": {
+     "openvpn": "Up to 560 Mbps with DCO",
+     "dco": "Automatic in TUN client mode with a compatible profile on firmware v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-7-gl-be3600",
+    "model": "Slate 7 (GL-BE3600)",
+    "cells": {
+     "openvpn": "Up to 385 Mbps with DCO",
+     "dco": "Automatic in TUN client mode with a compatible profile on firmware v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "glinet-beryl-ax-gl-mt3000",
+    "model": "Beryl AX (GL-MT3000)",
+    "cells": {
+     "openvpn": "Up to 300 Mbps with DCO over Ethernet",
+     "dco": "Automatic in TUN client mode with a compatible profile on firmware v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   },
+   {
+    "slug": "gl-inet-opal-gl-sft1200",
+    "model": "Opal (GL-SFT1200)",
+    "cells": {
+     "openvpn": "Up to 12 Mbps in GL.iNet’s earlier OpenVPN test",
+     "dco": "Automatic in TUN client mode with a compatible profile on firmware v4.8 or later",
+     "uplink": "Ethernet, Wi-Fi repeater, USB tethering"
+    }
+   }
+  ],
+  "after": "<p>OpenVPN Data Channel Offload (DCO) moves tunnel packet processing into the router’s kernel. It can help when your travel router is holding back a fast VPN connection. GL.iNet’s DCO guide lists supported models and firmware, and the startup log shows whether your connection opened a DCO interface.</p>\n<h2>What the differences mean</h2>\n<p>GL.iNet publishes client-mode lab ceilings without an upload/download split. The figures below compare those ratings. Your travel uplink, Wi-Fi connection or VPN server can cap the speed you see.</p>\n<ul><li>Beryl 7 adds 440 Mbps of rated DCO capacity over Slate AX (1,000 − 560 = 440 Mbps).</li><li>The price difference through our links is {after:glinet-beryl-7-gl-mt3600be} − {after:gl-inet-slate-ax-gl-axt1800} = $10.00.</li><li>Slate AX rates 175 Mbps higher than Slate 7 with DCO (560 − 385 = 175 Mbps).</li></ul>\n<table><thead><tr><th scope=\"col\">Your situation</th><th scope=\"col\">What fits</th></tr></thead><tbody><tr><td>Fast wired uplink, compatible profile, and your current router limits VPN speeds</td><td><strong>Beryl 7</strong> has the highest rated DCO throughput in the table.</td></tr><tr><td>You can spend less and 560 Mbps of rated capacity is enough</td><td><strong>Slate AX</strong> also costs less than the standard Slate 7.</td></tr><tr><td>You already own a Beryl AX</td><td>Update its stock firmware and check DCO with your provider before buying another router.</td></tr><tr><td>You need the router to supply its own cellular internet</td><td><strong>Mudi 7</strong> has built-in 5G and onboard eSIM. Its DCO rating describes the router’s VPN throughput. Your cellular connection sets its own limit.</td></tr></tbody></table>\n<p>Rob Andrews of NAS Compares reported close to 1,000 Mbps with OpenVPN DCO over Ethernet on the Beryl 7. His report gives an approximate speed and leaves the test direction, router role and VPN endpoint unspecified. Dealectric does not test units.</p>\n<h2>What to check in your OpenVPN file</h2>\n<p>Start with <code>data-ciphers</code>. If the effective list is <code>AES-256-GCM:AES-256-CBC</code>, OpenVPN 2.6 disables offload during startup. It checks every cipher the client offers, so a later AES-256-GCM negotiation still leaves DCO disabled. A CBC mention elsewhere in the file needs context. For example, OpenVPN can add the cipher from a separate <code>cipher</code> line to the effective list when older compatibility mode is enabled.</p>\n<p>Ask your VPN provider for a DCO-compatible TUN profile for the server you use, with only supported authenticated ciphers such as AES-256-GCM in the effective list and compression turned off. If you already have a supported router, connect and check its OpenVPN startup log for a message such as <code>DCO device tun0 opened</code>. The router can offload locally while the server still processes packets in user space. If your provider’s profile keeps CBC in the list, base the purchase on ordinary OpenVPN speeds.</p>\n<h2>Not recommended</h2>\n<p>Skip the Slate Plus if you’re buying for this speed boost. GL.iNet supports ordinary OpenVPN on it and lists the model as unsupported for DCO.</p>",
+  "sources": [
+   [
+    "OpenVPN 2.6 manual on the AEAD-only data-ciphers requirement, compatibility mode and cipher negotiation. Read 2026-12-21.",
+    "https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/"
+   ],
+   [
+    "OpenVPN v2.6.12 startup code checks each effective data cipher and disables offload on an unsupported entry. Read 2026-12-21.",
+    "https://github.com/OpenVPN/openvpn/blob/v2.6.12/src/openvpn/dco.c#L400-L465"
+   ],
+   [
+    "GL.iNet DCO guide on kernel offload, model and firmware support, TUN, compression, local offload and startup logs. It lists Slate Plus as unsupported. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/"
+   ],
+   [
+    "GL.iNet Beryl 7 U.S. offer, uplinks and wired DCO comparison with the Beryl AX at 1,000 and 300 Mbps. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be/"
+   ],
+   [
+    "GL.iNet Beryl 7 datasheet gives the 1,000 Mbps OpenVPN DCO rating and wired specifications. Read 2026-12-21.",
+    "https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf"
+   ],
+   [
+    "GL.iNet Mudi 7 North American U.S. offer, 5G, SIM options and uplinks. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-e5800/"
+   ],
+   [
+    "GL.iNet VPN comparison identifies the Mudi 7’s 700 Mbps OpenVPN DCO rating as client mode. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/pages/vpn/"
+   ],
+   [
+    "GL.iNet Slate AX U.S. offer and 560 Mbps local-network DCO client rating. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-axt1800/"
+   ],
+   [
+    "GL.iNet Slate AX manual documents Ethernet, Wi-Fi repeater and USB tethering uplinks. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/"
+   ],
+   [
+    "GL.iNet Slate 7 U.S. offer, uplink modes and 385 Mbps local-network DCO client rating. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-be3600/"
+   ],
+   [
+    "GL.iNet Beryl AX U.S. offer with U.S., EU and UK plugs. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3000/"
+   ],
+   [
+    "GL.iNet Beryl AX manual documents Ethernet, Wi-Fi repeater and USB tethering uplinks. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/"
+   ],
+   [
+    "GL.iNet Opal U.S. offer, uplinks and earlier 12 Mbps OpenVPN client rating. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-sft1200/"
+   ],
+   [
+    "Rob Andrews’s NAS Compares review reports close to 1,000 Mbps over Ethernet with OpenVPN DCO. Read 2026-12-21.",
+    "https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/"
+   ],
+   [
+    "GL.iNet Slate Plus product page documents ordinary OpenVPN client and server support. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-a1300/"
+   ]
+  ]
+ },
+ "unsourced": [
+  "The shopper’s provider, effective profile and live tunnel speed were unspecified. The OpenVPN manual and GL.iNet guide establish the compatibility check. Read 2026-12-21. https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/ https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/",
+  "A current Opal DCO client ceiling and matched upload/download tests across the shortlist were omitted. Checked GL.iNet’s product pages, its Opal datasheet and named Beryl 7 reviews on 2026-12-21. https://www.gl-inet.com/en-us/products/gl-sft1200/ https://static.gl-inet.com/www/images/products/datasheet/sft1200_datasheet_20240301.pdf https://www.techradar.com/pro/gl-inet-beryl-7-wi-fi-7-travel-router-review https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/",
+  "Comparable DCO throughput for Cudy TR3000 1.0 was omitted. Cudy’s firmware notes establish support, and its product page gives OpenVPN upload and download figures without a DCO test label. The Amazon checker supplied a title without a price or hardware revision. Checked 2026-12-21. https://www.cudy.com/blogs/news/cudy-software-platform-updates https://www.cudy.com/products/tr3000-1-0 https://www.amazon.com/dp/B0BXNCRVRC",
+  "The supplied priced report ends mid-entry. The table uses six U.S. offers verified on GL.iNet’s product pages. GL.iNet’s U.S. availability statement excludes the Slate 7 Pro and Mango 2, so their global listings were omitted. Read 2026-12-21. https://www.gl-inet.com/en-us/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments/",
+  "The Shopify helper returned HTTP 429 on 2026-12-21. The six maker prices were read directly from the U.S. storefront pages listed in sources. Through-link pricing uses the supplied cart-test record. The cart-test record was not independently re-read.",
+  "The saved Netgate PDF could not be read through the browser on 2026-12-21. The standalone Netgate DCO chapter was accessible. https://docs.netgate.com/manuals/pfsense/en/latest/the-pfsense-documentation.pdf https://docs.netgate.com/pfsense/en/latest/vpn/openvpn/dco.html"
+ ],
+ "new_page": true,
+ "searched_as": [
+  "GL.iNet Beryl 7 OpenVPN AES-256-GCM AES-256-CBC VPN throughput specs"
+ ],
+ "query": "My VPN’s OpenVPN file lists both AES-256-GCM and AES-256-CBC. Is it worth buying a Beryl 7 for the speed boost?",
+ "verified_changes": 5,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 6
+}

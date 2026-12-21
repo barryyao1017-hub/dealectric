@@ -1,0 +1,195 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that at 120 fps the measured average 64.8 Hz wingbeat of a male Ruby-throated Hummingbird can appear to cycle at 55.2 Hz, almost the same as the measured female average of 54.8 Hz.",
+ "standout": 2,
+ "standout_why": "The saved answer used a hypothetical 50 Hz hummingbird. Kiwibit’s guide says 120 fps suits wingbeats, the Birdfy and Humbirdy pages give recording modes, and Digital Camera World and Homes & Gardens describe high-speed features. Roel Steen’s paper gives the frames-per-wingbeat formula for a 220 fps research camera. Applying Hunter and Picman’s sex-specific field measurements to 100 and 120 fps shows where the feeder modes can misrepresent the cadence. Compared on 2026-12-21. [Kiwibit guide](https://kiwibit.com/blogs/smart-bird-feeder/slow-motion-camera), [Birdfy guide](https://www.birdfy.com/blogs/blogs/birdfy-accessories-cameras), [Humbirdy SH66](https://humbirdy.com/products/bird-feeder-camera-sage?variant=67792564584521), [Digital Camera World](https://www.digitalcameraworld.com/cameras/bird-feeder-cameras/the-worlds-first-360-degree-bird-feeder-camera-lets-you-film-every-bird-from-every-angle), [Homes & Gardens](https://www.homesandgardens.com/gardens/wildlife/kiwibit-bird-feeder-2-pro), [Steen’s paper](https://scispace.com/pdf/the-use-of-a-low-cost-high-speed-camera-to-monitor-wingbeat-1gjhpyb88c.pdf#page=4), [Hunter and Picman, Table 1](https://academic.oup.com/condor/article-pdf/107/3/570/29714841/condor0570.pdf#page=6).",
+ "decides": "For counting individual Ruby-throated Hummingbird wingbeats, neither 100 nor 120 fps reliably resolves the measured male mean from the apparent cadence alone. For watching wing motion in slow motion, the Kiwibit Bird Feeder 2 Pro has a 1080p/120 fps mode on paper, as do the Humbirdy SH66 and nectar-focused SH68. Sam Kieldsen reported choppy playback in Kiwibit’s 120 fps mode, and Kat Merck reported that this mode required microSD recording on her unit. For a shopper who already has a feeder, the Birdfy Cam 2 4K is the better-supported add-on pick at 720p/120 fps. Its lower resolution gives up cropping room while preserving the same nominal frame spacing. [Kiwibit](https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel-lifetime-ai?variant=52623015051547), [Humbirdy SH66](https://humbirdy.com/products/humbirdy-sh66-4k-ultra-5g-wifi-ai-bird-feeder-camera-sage?variant=67792564584521), [Humbirdy SH68](https://humbirdy.com/products/humbirdy-sh68-4k-5g-wifi-hummingbird-feeder-ai-camera), [TechRadar test](https://www.techradar.com/cameras/kiwibit-bird-feeder-2-pro-review), [WIRED Kiwibit test](https://www.wired.com/review/kiwibit-bird-feeder-2-pro/), [WIRED Birdfy test](https://www.wired.com/story/best-smart-bird-feeders/). All read 2026-12-21.",
+ "candidates": [
+  "Kiwibit Bird Feeder 2 Pro (Lifetime AI Included)",
+  "Kiwibit Bird Feeder 2 Pro (AI by Subscription)",
+  "Humbirdy SH66",
+  "Humbirdy SH68",
+  "Birdfy Feeder Metal 2 4K",
+  "Birdfy Cam 2 4K",
+  "Birdfy Hum Feeder Duo",
+  "Birdfy Feeder 2 Pro",
+  "Birdfy Feeder 2 Duo"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Measured Ruby-throated Hummingbird wingbeat frequency",
+   "value": "64.8 Hz male mean and 54.8 Hz female mean",
+   "source": "https://academic.oup.com/condor/article-pdf/107/3/570/29714841/condor0570.pdf#page=6",
+   "source_title": "Characteristics of the Wing Sounds of Four Hummingbird Species that Breed in Canada",
+   "read": "2026-12-21",
+   "note": "Hunter and Picman’s Table 1 reports wingbeat frequency from wing hum. The Ruby-throated samples were 11 males and 12 females. The calculations below use those measured means."
+  },
+  {
+   "product": "general",
+   "label": "Apparent male wingbeat cadence at 120 fps",
+   "value": "55.2 Hz in real-time units",
+   "source": "https://www.eecs.umich.edu/courses/eecs206/archive/w03/public/lec/part4.pdf#page=9",
+   "source_title": "University of Michigan EECS 206 lecture notes on sampling and aliasing",
+   "read": "2026-12-21",
+   "note": "120 − 64.8 = 55.2 Hz for the lowest apparent frequency of an idealized periodic wing-position signal sampled uniformly. The 54.8 Hz female mean is below the 60 Hz sampling limit at 120 fps. These are model predictions using Hunter and Picman’s inputs, without a feeder footage test."
+  },
+  {
+   "product": "general",
+   "label": "Apparent male wingbeat cadence at 100 fps",
+   "value": "35.2 Hz in real-time units",
+   "source": "https://www.eecs.umich.edu/courses/eecs206/archive/w03/public/lec/part4.pdf#page=9",
+   "source_title": "University of Michigan EECS 206 lecture notes on sampling and aliasing",
+   "read": "2026-12-21",
+   "note": "100 − 64.8 = 35.2 Hz under the same sampling model. Playing the clip more slowly preserves the sampled positions and cannot recover the missing positions."
+  },
+  {
+   "product": "general",
+   "label": "Sampling threshold for the measured male mean",
+   "value": "More than 129.6 fps",
+   "source": "https://www.eecs.umich.edu/courses/eecs206/archive/w03/public/lec/part4.pdf#page=9",
+   "source_title": "University of Michigan EECS 206 lecture notes on sampling and aliasing",
+   "read": "2026-12-21",
+   "note": "2 × 64.8 Hz = 129.6 fps. This is the theoretical boundary for the fundamental at that mean. Resolving wing shape and motion through the stroke takes more samples."
+  },
+  {
+   "product": "Kiwibit Bird Feeder 2 Pro (Lifetime AI Included)",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel-lifetime-ai?variant=52623015051547",
+   "source_title": "Kiwibit Bird Feeder 2 Pro | 4K Camera & Lifetime AI",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 at the advertised 1920 × 1080 Ultra Slow Motion setting. The feeder-only Lifetime AI offer was $259.99 with the posted automatic $20 discount. The listing says a microSD card is sold separately."
+  },
+  {
+   "product": "Kiwibit Bird Feeder 2 Pro (AI by Subscription)",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel?variant=54309405589787",
+   "source_title": "Kiwibit Bird Feeder 2 Pro 4K AI Camera with Solar Panel",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 at the advertised 1920 × 1080 Ultra Slow Motion setting. The US feeder-only offer showed $199.99, with a free tier after the optional Premium trial."
+  },
+  {
+   "product": "Kiwibit Bird Feeder 2 Pro (Lifetime AI Included)",
+   "label": "Independent slow-motion sample file",
+   "value": "1024 × 768 at 15 playback fps",
+   "source": "https://www.notebookcheck.net/Kiwibit-Bird-Feeder-2-Pro-review-Birds-can-t-get-enough.1411693.0.html",
+   "source_title": "Notebookcheck | Kiwibit Bird Feeder 2 Pro review",
+   "read": "2026-12-21",
+   "note": "Stephen Pereyra found slow motion choppy and published these file properties for the downloadable slow-motion sample. A true 120 fps source played at one-eighth speed would also show 120 ÷ 8 = 15 frames per playback second. The sample metadata alone cannot establish how many distinct frames the sensor captured."
+  },
+  {
+   "product": "Humbirdy SH66",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://humbirdy.com/products/humbirdy-sh66-4k-ultra-5g-wifi-ai-bird-feeder-camera-sage?variant=67792564584521",
+   "source_title": "Humbirdy SH66 4K AI Bird Feeder Camera",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 at the maker’s 1920 × 1080 setting. This URL selected Green – Feeder Only at $229.99 despite the Sage wording in the page title."
+  },
+  {
+   "product": "Humbirdy SH68",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://humbirdy.com/products/humbirdy-sh68-4k-5g-wifi-hummingbird-feeder-ai-camera",
+   "source_title": "Humbirdy SH68 4K Smart Hummingbird Feeder with AI Camera",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 at the maker’s 1920 × 1080 setting. The US single-feeder listing showed $239.99 and included species ID with no subscription."
+  },
+  {
+   "product": "Humbirdy SH68",
+   "label": "Pixels per high-speed frame versus Birdfy Hum Feeder Duo",
+   "value": "2.64× as many pixels per frame",
+   "source": "https://humbirdy.com/products/humbirdy-sh68-4k-5g-wifi-hummingbird-feeder-ai-camera",
+   "source_title": "Humbirdy SH68 4K Smart Hummingbird Feeder with AI Camera",
+   "read": "2026-12-21",
+   "note": "(1920 × 1080) ÷ (1024 × 768) = 2.64 at the same advertised 120 fps. The SH68 has the larger frame for cropping. Birdfy specifies 120 fps on one camera only. https://support.birdfy.com/product/birdfy-hum-feeder-duo/specifications/ read 2026-12-21."
+  },
+  {
+   "product": "Birdfy Feeder Metal 2 4K",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://www.birdfy.com/products/birdfy-feeder-metal-4k",
+   "source_title": "Birdfy Feeder Metal 2 4K - 4K Metal Smart Bird Feeder",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 in the 1280 × 720 Ultra High Frame Rate mode. The US feeder-only offer showed $199.99 with lifetime Bird ID."
+  },
+  {
+   "product": "Birdfy Cam 2 4K",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://www.birdfy.com/products/birdfy-cam-2-4k",
+   "source_title": "Birdfy Cam 4K - Smart Bird Camera for Any Feeder",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 in the 1280 × 720 Ultra High Frame Rate mode. The 4K camera-only US tier showed $99.99 with lifetime Bird ID."
+  },
+  {
+   "product": "Birdfy Hum Feeder Duo",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.85 frames per wingbeat",
+   "source": "https://www.birdfy.com/products/birdfy-hum-feeder",
+   "source_title": "Birdfy Hum Feeder Duo - Dual Camera Hummingbird Feeder",
+   "read": "2026-12-21",
+   "note": "120 ÷ 64.8 = 1.85 at 1024 × 768 on the main camera per Birdfy’s specification. The US standalone Duo offer showed $199.99 with lifetime Bird ID."
+  },
+  {
+   "product": "Birdfy Feeder 2 Pro",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.54 frames per wingbeat",
+   "source": "https://www.birdfy.com/products/birdfy-feeder-2-pro",
+   "source_title": "Birdfy Feeder 2 Pro - Dual-Lens Bird Feeder Camera with 2K Portrait",
+   "read": "2026-12-21",
+   "note": "100 ÷ 64.8 = 1.54 at 768 × 768 on the upper tracking lens. In the same mode the lower lens records at 20 fps. The standalone US feeder showed $199.99 with lifetime Bird ID."
+  },
+  {
+   "product": "Birdfy Feeder 2 Duo",
+   "label": "Nominal frames per male Ruby-throated wingbeat",
+   "value": "1.54 frames per wingbeat",
+   "source": "https://www.birdfy.com/products/birdfy-feeder-2-duo?variant=49055202246936",
+   "source_title": "Birdfy Feeder 2 Duo - Triple-Lens Dual Camera Bird Feeder",
+   "read": "2026-12-21",
+   "note": "100 ÷ 64.8 = 1.54 at 768 × 768 on the upper portrait lens of the main unit. The US variant 49055202246936 showed $299.99. Birdfy’s help table specifies separate, slower modes for the side unit. https://support.birdfy.com/product/birdfy-feeder-2-series/specifications/ read 2026-12-21."
+  },
+  {
+   "product": "Birdfy Feeder with Solar Panel (2K)",
+   "label": "Highest published recording frame rate",
+   "value": "30 fps at 1920 × 1080",
+   "source": "https://www.birdfy.com/products/birdfy-feeder-with-solar-panel",
+   "source_title": "Birdfy Feeder Solar Bundle | Never Charge, Always Watch Birds in 2K",
+   "read": "2026-12-21",
+   "note": "The maker lists 20 fps at 2304 × 1296 in High Quality and 30 fps at 1920 × 1080 in Standard. The solar bundle falls below the shopper’s 100 fps cutoff."
+  },
+  {
+   "product": "Birdfy Hum Bloom",
+   "label": "Availability of the announced high-speed feeder",
+   "value": "Sold out at the US maker store",
+   "source": "https://www.birdfy.com/products/birdfy-hum-bloom",
+   "source_title": "Birdfy Hum Bloom",
+   "read": "2026-12-21",
+   "note": "The store lists 1080p at 120 fps and displayed Sold out. Birdfy’s December comparison said orders had yet to open. https://www.birdfy.com/blogs/blogs/birdfy-hummingbird-feeders read 2026-12-21."
+  },
+  {
+   "product": "Birdfy Feeder Vista",
+   "label": "Availability of the announced 360° feeder",
+   "value": "Notify Me on the US maker page",
+   "source": "https://www.birdfy.com/pages/feeder-vista",
+   "source_title": "Feeder Vista: 360° 6K Panoramic Bird Feeder Camera",
+   "read": "2026-12-21",
+   "note": "Adam Juniper reported an announced 2K/120 fps mode at CES. Birdfy’s page offered a notification signup. https://www.digitalcameraworld.com/cameras/bird-feeder-cameras/the-worlds-first-360-degree-bird-feeder-camera-lets-you-film-every-bird-from-every-angle read 2026-12-21."
+  }
+ ],
+ "unsourced": [
+  "Distinct captured frames per second in original files on current firmware. The maker specifications and named reviews support nominal recording modes. TechRadar reported a cadence problem on its Kiwibit unit, and Notebookcheck provided playback-file properties. I found no current firmware test that resolves that discrepancy. Dealectric did not test units.",
+  "An exact, shipping-US Birdbuddy Home mode at 100 fps or higher. Birdbuddy’s Home listing and support specs omit the mode’s fps. TechRadar lists a 95–120 fps range for Bird Buddy 2, and Digital Camera World reported that the slow-motion option was unavailable on its test unit. Birdbuddy’s older Nature Cam Pro support article lists both an up-to-120 fps ceiling and a 95 fps slow-motion mode. Sources read 2026-12-21 include https://support.mybirdbuddy.com/hc/en-us/articles/38149813451537-Birdbuddy-Home-Specifications, https://www.digitalcameraworld.com/cameras/bird-feeder-cameras/bird-buddy-2-review-a-premium-smart-camera-upgrade-with-some-frustrating-flaws and https://support.mybirdbuddy.com/hc/en-us/articles/29187038531729-Nature-Cam-Pro-specifications.",
+  "A native capture rate for Hibird Pro’s 6× slow-motion setting. Its US product page, manual and named hands-on coverage give playback or general video details without a native fps figure. https://hibird.com/products/4k-solar-smart-bird-feeder-camera, https://device.report/manual/18578251 and https://www.wired.com/story/best-smart-bird-feeders/ read 2026-12-21.",
+  "Current Amazon US prices for the exact Humbirdy variants. The SH68 lead at https://www.amazon.com/dp/B0FWK482GZ returned no readable price through the Amazon checker, and its SH66 search did not yield a matching listing for the exact feeder-only variant. Checked 2026-12-21."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the TP-Link Roam 7’s stock Action Switch toggles VPN Merge as a whole and that GL.iNet’s stock firmware v4.8 lets you assign the physical switch to a specific VPN client tunnel when several are configured.",
+ "standout": 2,
+ "standout_why": "GL.iNet’s cited Toggle Button Settings guide covers the VPN assignment and how the slider position applies after reboot. Its cited Beryl AX and Slate AX product pages establish the hardware switch, and the Slate 7 product page and Mark Pickavance’s TechRadar review cover its physical control and touchscreen. The distinction between selecting a GL.iNet tunnel and toggling TP-Link’s multi-client VPN feature comes from GL.iNet’s v4.8 release guide and TP-Link’s Roam 7 manuals, outside the saved result set. Compared on 2026-12-21: https://docs.gl-inet.com/router/en/4/interface_guide/toggle_button_settings/ ; https://www.gl-inet.com/en-us/products/gl-mt3000?country=US ; https://www.gl-inet.com/en-us/products/gl-axt1800/ ; https://www.gl-inet.com/en-us/products/gl-be3600/ ; https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review",
+ "decides": "Choose the Beryl AX for regular travel. ServeTheHome used its side switch for a WireGuard connection, and GL.iNet documents Ethernet, Wi-Fi repeater and USB phone tethering. At the budget end, the Mango is the least expensive verified option in this comparison, and the Opal is the budget pick for dual-band Wi-Fi. The Roam 7 also qualifies for a traveler who wants one physical control for VPN Merge. For a traveler who wants to switch a particular client tunnel in a multi-tunnel setup, GL.iNet documents that assignment. Dealectric does not test units.",
+ "candidates": [
+  "GL.iNet Mango (GL-MT300N-V2)",
+  "GL.iNet Shadow (GL-AR300M16)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "Cudy TR3000",
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Stock GL.iNet physical switch by firmware",
+   "value": "Before v4.8, assign OpenVPN Client or WireGuard Client. From v4.8, assign VPN.",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/toggle_button_settings/",
+   "source_title": "Toggle Button Settings – GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The maker lists all eight GL.iNet candidates as supported. Configure the client and assign the function under System → Toggle Button Settings. Reboot reapplies the physical position. GL.iNet illustrates left as on and right as off for WireGuard."
+  },
+  {
+   "product": "general",
+   "label": "Which GL.iNet tunnel the switch controls",
+   "value": "Choose the client tunnel the switch activates when several tunnels are configured.",
+   "source": "https://www.gl-inet.com/en-us/pages/firmware-features-v4-8",
+   "source_title": "Experience Smarter Connectivity with GL.iNet’s New Firmware v4.8 Update",
+   "read": "2026-12-21",
+   "note": "GL.iNet documents multiple simultaneous tunnels in Policy Mode in v4.8. The tunnel choice is part of the stock switch setup."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet traffic protection after VPN failure",
+   "value": "Tunnel Kill Switch blocks traffic assigned to a failed tunnel. Enhanced Kill Switch blocks traffic outside the configured tunnels.",
+   "source": "https://docs.gl-inet.com/router/en/4/faq/block_non_vpn_traffic/",
+   "source_title": "VPN Kill Switch – GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "Treat the physical on/off assignment and the traffic policy as separate settings. On v4.7 and earlier, enabling Block Non-VPN Traffic blocks internet access when the VPN is disabled or disconnected."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "US maker price and hardware",
+   "value": "US$29.99. Physical toggle, 2.4 GHz Wi-Fi and 100 Mbps Ethernet.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt300n-v2/",
+   "source_title": "Mango (GL-MT300N-V2) | Mini Wireless Router",
+   "read": "2026-12-21",
+   "note": "US warehouse variant with Add to cart shown. The lowest maker price among the qualifying models checked."
+  },
+  {
+   "product": "GL.iNet Shadow (GL-AR300M16)",
+   "label": "US maker price and hardware",
+   "value": "US$36.99. Physical toggle, 2.4 GHz Wi-Fi and 100 Mbps Ethernet.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-ar300m/",
+   "source_title": "Shadow (GL-AR300M) | Mini Smart Router",
+   "read": "2026-12-21",
+   "note": "Grey internal-antenna variant, US warehouse, with Add to cart shown."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "US maker price and internet inputs",
+   "value": "US$39.99. Physical toggle, dual-band Wi-Fi repeater, Ethernet, USB phone tethering and compatible USB cellular modem.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200/",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse and US plug. The lowest maker price among the dual-band models checked."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "US maker price and hardware",
+   "value": "US$69.99. Physical toggle, dual-band Wi-Fi, one gigabit WAN port and two gigabit LAN ports.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-a1300/",
+   "source_title": "Slate Plus (GL-A1300) | Efficient VPN Encrypted Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse and US plug."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "US maker price and hardware",
+   "value": "US$98.99. Physical toggle, 2.5 Gbps WAN port and 1 Gbps LAN port.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000?country=US",
+   "source_title": "Beryl AX (GL-MT3000) | Pocket-sized Wi-Fi 6 Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse variant with US, EU and UK plug options. The maker price is before any affiliate discount."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Internet inputs",
+   "value": "Ethernet WAN, Wi-Fi repeater, USB phone tethering or a compatible USB cellular modem.",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) User Guide",
+   "read": "2026-12-21",
+   "note": "GL.iNet documents setup for each input."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Hands-on switch use",
+   "value": "ServeTheHome used the side switch to turn a WireGuard client connection to a home network on and off.",
+   "source": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/3/",
+   "source_title": "GL.iNet Beryl AX GL-MT3000 Travel Router Review – ServeTheHome",
+   "read": "2026-12-21",
+   "note": "Reviewer observation from a family trip."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "US maker price and hardware",
+   "value": "US$119.99. Physical toggle, one gigabit WAN port and two gigabit LAN ports.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800/",
+   "source_title": "Slate AX (GL-AXT1800) | Wi-Fi 6 Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse and US plug. Fits a buyer who wants to connect two wired devices directly."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Stock physical VPN control",
+   "value": "Assign VPN Merge to the Action Switch under Advanced → System → Action Switch.",
+   "source": "https://www.tp-link.com/us/document/113336/",
+   "source_title": "TP-Link Portable Router User Guide (For web)",
+   "read": "2026-12-21",
+   "note": "The switch assignment targets VPN Merge, the feature that runs client profiles. Profile selection and device assignments are configured on the VPN Merge page. The guide shows a separate kill-switch option in the WireGuard profile."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Named review check",
+   "value": "Alastair Jennings reported that the side switch can be assigned to turn the VPN on and off.",
+   "source": "https://www.techradar.com/pro/tp-link-roam-7-travel-router-review",
+   "source_title": "TP-Link Roam 7 travel router review – TechRadar",
+   "read": "2026-12-21",
+   "note": "The review describes the use of the physical control. TP-Link’s manual supplies the exact assignment name."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "US V1 firmware that added the VPN kill switch",
+   "value": "1.0.1 Build 20250618",
+   "source": "https://www.tp-link.com/us/support/download/tl-wr3602be/v1/?app=kasa",
+   "source_title": "Download for TL-WR3602BE V1 – TP-Link",
+   "read": "2026-12-21",
+   "note": "TP-Link’s US V1 release notes date the addition of the software kill switch to the July 29, 2025 release."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "US maker offer and internet inputs",
+   "value": "US$119.99 sale price. Ethernet, hotspot Wi-Fi, USB phone tethering and compatible USB cellular modem.",
+   "source": "https://shop.tp-link.com/products/tl-wr3602be",
+   "source_title": "Roam 7 | TL-WR3602BE – TP-Link Official Store",
+   "read": "2026-12-21",
+   "note": "Add to cart shown. The US product offer gave no sale end date."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Physical switch on the related model",
+   "value": "ECO slider selects Boost, Balance or ECO power mode.",
+   "source": "https://static.tp-link.com/upload/manual/2025/202503/20250324/1910013931_TL-WR3002X%201.0_UG_REV1.0.0.pdf#page=13",
+   "source_title": "TL-WR3002X V1 User Guide – Get to Know About Your Router",
+   "read": "2026-12-21",
+   "note": "Exclude this model from the VPN-switch picks. The model-specific manual assigns the slider to power modes."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Stock physical VPN control",
+   "value": "Configurable physical switch for VPN on/off. Ethernet, WISP Wi-Fi, USB phone tethering and compatible USB cellular modem.",
+   "source": "https://www.cudy.com/en-us/products/tr3000-1-0",
+   "source_title": "AX3000 2.5G Wi-Fi 6 Mini VPN Router, TR3000 1.0 – Cudy",
+   "read": "2026-12-21",
+   "note": "Cudy documents the switch on hardware revision 1.0."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Hands-on stock switch use",
+   "value": "Marc Mylemans used the side switch with OpenVPN on Cudy firmware 2.4.22.",
+   "source": "https://mylemans.online/posts/cudy-tr3000-travel-router-review/",
+   "source_title": "Cudy TR3000 Review: A Budget OpenWrt Travel Router with VPN",
+   "read": "2026-12-21",
+   "note": "Cudy supplied the review unit. Mylemans configured the OpenVPN client in Cudy’s own interface and reported that the switch brought the tunnel up and down."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "US retailer offers",
+   "value": "US$126.99 on Newegg from E-Transit Limited.",
+   "source": "https://www.newegg.com/p/0XP-06KJ-00092",
+   "source_title": "Cudy TR3000 Pocket-Sized Wi-Fi 6 Travel Router – Newegg",
+   "read": "2026-12-21",
+   "note": "The exact model page showed Add to cart. This is a marketplace seller’s offer."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "US retailer reservation price",
+   "value": "US$79.99 at Sweetwater, estimated availability December 22, 2026.",
+   "source": "https://www.sweetwater.com/store/detail/TR3000--cudy-tr3000-wi-fi-6-travel-router",
+   "source_title": "CUDY TR3000 Wi-Fi 6 Travel Router – Sweetwater",
+   "read": "2026-12-21",
+   "note": "Sweetwater displayed Available Soon and offered reservations. Keep this price out of the in-stock ranking."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "US maker price and hardware",
+   "value": "US$129.99. Physical toggle and two 2.5 Gbps Ethernet ports.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse and US plug. The stock VPN switch assignment comes from GL.iNet’s shared toggle guide."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Price at the retailer in the saved answer",
+   "value": "US$110.49 at Best Buy for Mint Green.",
+   "source": "https://www.bestbuy.com/product/gl-inet-gl-mt3600be-beryl-7-dual-band-wi-fi-7-travel-router-mint-green/CZT2W4LHLC",
+   "source_title": "GL.iNet Beryl 7 Dual-Band Wi-Fi 7 Travel Router – Best Buy",
+   "read": "2026-12-21",
+   "note": "Marketplace offer sold and shipped by GL Technologies. The accompanying Best Buy listing showed a December 21, 2026 deal end. https://www.bestbuy.com/site/routers/wi-fi-routers/abcat0503002.c?id=abcat0503002&qp=brand_facet%3DBrand~GL.iNet"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "US maker price and two on-device controls",
+   "value": "US$159.99. Programmable physical toggle plus touchscreen VPN control.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse and US plug. Mark Pickavance located the physical Mode control beneath the left antenna. https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review"
+  }
+ ],
+ "unsourced": [
+  "The exact traffic outcome after deliberately turning VPN Merge off with the Roam 7’s physical switch while a profile’s kill switch is enabled. The product page, TP-Link’s manuals and Alastair Jennings’s review describe the control and the drop-protection setting, but give no test of that combination.",
+  "A current new-condition Amazon US price for Cudy TR3000 B0BXNCRVRC or Roam 7 B0FHZGXZH7. The Amazon checker returned matching titles without prices, so neither offer supports the Amazon price comparison.",
+  "Cudy’s own US checkout price. The maker page provides product specifications, and the priced offers above are from US retailers.",
+  "The saved pfSense PDF was inaccessible, and the NIH paper PDF returned a CAPTCHA. Neither supplied evidence for any comparison above."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

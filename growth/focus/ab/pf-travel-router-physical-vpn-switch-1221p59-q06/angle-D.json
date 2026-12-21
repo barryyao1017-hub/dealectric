@@ -1,0 +1,158 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the TP-Link Roam 7’s physical Action Switch controls VPN Merge, which uses saved client-to-server assignments to send different devices through different VPN profiles at the same time.",
+ "standout": 2,
+ "standout_why": "The cited GL.iNet Toggle Button Settings guide already establishes programmable VPN control and explains how the switch position applies after a reboot. The cited Beryl AX and Slate AX product pages list the hardware toggle, and Mark Pickavance’s Slate 7 review describes its physical VPN control. TP-Link’s model guide and web manual add an eligible Wi-Fi 7 router and identify the firmware feature its switch controls. The new detail matters most when a traveler wants one physical control for several preassigned VPN connections. Compared on 2026-12-21. https://docs.gl-inet.com/router/en/4/interface_guide/toggle_button_settings/ https://www.gl-inet.com/en-us/products/gl-mt3000?country=US https://www.gl-inet.com/en-us/products/gl-axt1800/ https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review https://www.tp-link.com/us/document/113066/ https://www.tp-link.com/us/document/113336/",
+ "decides": "Keep the Beryl AX as the pick for one travel VPN. Rohit Kumar at ServeTheHome used its side switch to connect and disconnect his home WireGuard tunnel. Add the Roam 7 as a Wi-Fi 7 option for travelers who want one button to control VPN Merge after assigning profiles to their devices. Cudy’s TR3000 also qualifies through its stock firmware’s VPN On/Off assignment. Dealectric did not test the routers. Sources read 2026-12-21. https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/ https://www.tp-link.com/us/document/113066/ https://www.tp-link.com/us/document/113336/ https://docs.cudy.com/user_guide/wireless_router/tr3000/",
+ "candidates": [
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "Cudy TR3000",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "GL.iNet Mango (GL-MT300N-V2)"
+ ],
+ "findings": [
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Physical VPN control",
+   "value": "Assignable Action Switch for VPN Merge",
+   "source": "https://www.tp-link.com/us/document/113066/",
+   "source_title": "TL-WR3602BE Product and Installation Guide",
+   "read": "2026-12-21",
+   "note": "TP-Link identifies VPN Merge as the multi-VPN client feature controlled by the physical button."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Which profile the switch activates",
+   "value": "Enabled VPN server profiles assigned to devices in VPN Merge",
+   "source": "https://www.tp-link.com/us/document/113336/",
+   "source_title": "TP-Link Portable Router User Guide (For web)",
+   "read": "2026-12-21",
+   "note": "Assign VPN Merge under Advanced → System → Action Switch. The Server List and Client List under Advanced → VPN Merge determine which enabled profile each device uses in Custom Mode. The manual shows the kill switch inside the VPN profile and describes it as blocking Internet access if that connection drops."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "US V1 firmware that added the VPN kill switch",
+   "value": "1.0.1 Build 20250618",
+   "source": "https://www.tp-link.com/us/support/download/tl-wr3602be/v1/?app=kasa",
+   "source_title": "Download for TL-WR3602BE V1 | TP-Link US",
+   "read": "2026-12-21",
+   "note": "The US V1 release notes identify the addition in the update published 2025-07-29."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Named reviewer’s physical control check",
+   "value": "Side button can be assigned to VPN on/off",
+   "source": "https://www.techradar.com/pro/tp-link-roam-7-travel-router-review",
+   "source_title": "TP-Link Roam 7 travel router review | TechRadar",
+   "read": "2026-12-21",
+   "note": "Alastair Jennings describes the programmable side button after using the router."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "US manufacturer store offer",
+   "value": "119.99 USD",
+   "source": "https://shop.tp-link.com/products/tl-wr3602be",
+   "source_title": "Roam 7 | TL-WR3602BE | TP-Link Official Store",
+   "read": "2026-12-21",
+   "note": "The standalone router was available to add to cart at the displayed sale price. The page gave no sale end date. The Shopify checker returned HTTP 429, so the price was read directly on the storefront."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Named reviewer’s physical control check",
+   "value": "Side switch enables or disables a home WireGuard connection",
+   "source": "https://www.servethehome.com/gl-inet-beryl-ax-gl-mt3000-travel-router-review/",
+   "source_title": "GL.iNet Beryl AX GL-MT3000 Travel Router Review | ServeTheHome",
+   "read": "2026-12-21",
+   "note": "Rohit Kumar configured the switch to control the router’s WireGuard client during travel."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet firmware assignment and reboot behavior",
+   "value": "Separate OpenVPN Client and WireGuard Client assignments before v4.8. A VPN assignment from v4.8 onward.",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/toggle_button_settings/",
+   "source_title": "Toggle Button Settings | GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The maker lists Beryl AX, Beryl 7, Slate AX, Slate 7, Slate Plus, Opal and Mango among the supported models. The router applies the physical position after reboot. GL.iNet’s WireGuard example shows left starting the client and right leaving it off."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet v4.8 switch behavior with multiple VPN tunnels",
+   "value": "User selects the tunnel the physical switch activates",
+   "source": "https://www.gl-inet.com/en-us/pages/firmware-features-v4-8",
+   "source_title": "What’s New in Firmware v4.8 | GL.iNet",
+   "read": "2026-12-21",
+   "note": "GL.iNet explicitly calls for a tunnel selection when multiple tunnels have been set up."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Model-specific physical control",
+   "value": "Programmable hardware toggle in System → Toggle Button Settings",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/",
+   "source_title": "GL-MT3600BE (Beryl 7) | GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The Beryl 7 guide links the physical switch setup to the shared VPN assignment instructions."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Model-specific physical control",
+   "value": "Side toggle with a user-assigned function",
+   "source": "https://manuals.plus/gl-inet/gl-axt1800-slate-ax-wi-fi-6-travel-router-manual",
+   "source_title": "GL.iNet Slate AX Wi-Fi 6 Travel Router User Manual",
+   "read": "2026-12-21",
+   "note": "Section 15.5 shows the side switch and its unassigned default. The shared GL.iNet guide lists this model for the VPN assignment."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Physical VPN control location",
+   "value": "Assignable Mode button under the left antenna",
+   "source": "https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review",
+   "source_title": "GL.iNet Slate 7 portable Wi-Fi 7 travel router review | TechRadar",
+   "read": "2026-12-21",
+   "note": "Mark Pickavance identifies the button beneath the raised antenna and describes assigning it to VPN control."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Stock-firmware physical VPN control",
+   "value": "Configurable DIP switch with VPN On/Off",
+   "source": "https://www.cudy.com/en-us/products/tr3000-1-0",
+   "source_title": "AX3000 2.5G Wi-Fi 6 Mini VPN Router, TR3000 1.0 | Cudy",
+   "read": "2026-12-21",
+   "note": "The maker’s US product page lists the physical DIP switch and its VPN On/Off function."
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Switch assignment and default",
+   "value": "VPN or LED control, unassigned by default",
+   "source": "https://docs.cudy.com/user_guide/wireless_router/advanced_settings_system/#toggle-button",
+   "source_title": "Advanced Settings – System | Cudy Docs",
+   "read": "2026-12-21",
+   "note": "The TR3000 user guide links to this system setting. The user assigns VPN On/Off before using the switch."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Reason to exclude this model",
+   "value": "Physical ECO switch selects Boost, Balance or ECO",
+   "source": "https://static.tp-link.com/upload/manual/2025/202503/20250324/7106511594_TL-WR3002X%201.0_QIG.pdf#page=1",
+   "source_title": "TL-WR3002X Quick Installation Guide | TP-Link",
+   "read": "2026-12-21",
+   "note": "The three switch positions adjust wireless power and performance. The guide documents VPN client setup separately."
+  }
+ ],
+ "unsourced": [
+  "Roam 7 hardware OFF behavior with a profile’s VPN Kill Switch enabled, including whether assigned devices lose Internet or resume direct access and which active profiles reconnect after an OFF/ON cycle. The TP-Link model guide, web guide and US V1 release notes document the controls separately. TechRadar and ServeTheHome did not report that test. Checked 2026-12-21. https://www.tp-link.com/us/document/113066/ https://www.tp-link.com/us/document/113336/ https://www.tp-link.com/us/support/download/tl-wr3602be/v1/?app=kasa https://www.techradar.com/pro/tp-link-roam-7-travel-router-review https://www.servethehome.com/tp-link-be3600-wi-fi-7-portable-travel-router-tl-wr3602be-review/",
+  "Amazon US offer price and new-condition availability for Roam 7 and Cudy TR3000. The approved checker returned matching title text and no prices. The browser could not open either listing. Checked 2026-12-21. https://www.amazon.com/dp/B0FHZGXZH7 https://www.amazon.com/dp/B0BXNCRVRC",
+  "Two lower-ranked saved PDF results could not be read. The Netgate PDF was inaccessible and the NIH PDF returned a browser challenge. Checked 2026-12-21. https://docs.netgate.com/manuals/pfsense/en/latest/the-pfsense-documentation.pdf https://pmc.ncbi.nlm.nih.gov/articles/PMC13049606/pdf/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

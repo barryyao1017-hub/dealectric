@@ -1,0 +1,167 @@
+{
+ "status": "ok",
+ "angle": "B",
+ "why_angle": "The cited GL.iNet pages give the individual limits, and the cited support thread describes storage detection failures. Neither spells out the roughly 7 W shortfall before conversion losses or the 5 W left for the router when the SSD draws 10 W, both derived from the datasheet read on 2026-12-21 at https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf.",
+ "slug": "15w-travel-router-10w-portable-ssd",
+ "must": [
+  "GL.iNet Beryl 7 with its included adapter",
+  "about 7 W short"
+ ],
+ "products": [],
+ "page": {
+  "title": "Is 15 W enough for a travel router and a 10 W portable SSD?",
+  "h1": "Is 15 W enough to run a travel router with a 10 W portable SSD?",
+  "desc": "See how a 10 W portable SSD changes the Beryl 7’s USB-C power budget, which USB PD profiles to use, and when the drive needs its own power.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> No. A 15 W USB-C power supply falls about 7 W short of the budget for a Beryl 7 and a portable SSD that draws up to 10 W, before conversion losses. Pick the GL.iNet Beryl 7 with its included adapter, or use USB-C PD at 9 V/3 A or 12 V/2.5 A.</p>",
+  "columns": [
+   [
+    "budget",
+    "15 W power check"
+   ],
+   [
+    "input",
+    "Maker’s USB-C input"
+   ],
+   [
+    "uplink",
+    "Internet with the USB data port free"
+   ],
+   [
+    "wifi",
+    "Wi-Fi"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "glinet-beryl-7-gl-mt3600be",
+    "model": "GL.iNet Beryl 7 (GL-MT3600BE)",
+    "cells": {
+     "budget": "About 7 W short with a 10 W SSD near the router’s 12 W ceiling",
+     "input": "5 V/3 A, 9 V/3 A or 12 V/2.5 A over USB PD",
+     "uplink": "2.5 GbE WAN or Wi-Fi repeater",
+     "wifi": "Dual-band Wi-Fi 7"
+    }
+   },
+   {
+    "slug": "gl-inet-opal-gl-sft1200",
+    "model": "GL.iNet Opal (GL-SFT1200)",
+    "cells": {
+     "budget": "15 W rated input. GL.iNet lists draw under 6 W.",
+     "input": "5 V/3 A",
+     "uplink": "Gigabit Ethernet WAN or Wi-Fi repeater",
+     "wifi": "Dual-band Wi-Fi 5"
+    }
+   },
+   {
+    "slug": "tp-link-roam-6-ax3000-tl-wr3002x",
+    "model": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+    "cells": {
+     "budget": "TP-Link supports a 15 W bank for router power",
+     "input": "5 V/3 A",
+     "uplink": "2.5 GbE WAN or public Wi-Fi hotspot mode",
+     "wifi": "Dual-band Wi-Fi 6"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-plus-gl-a1300",
+    "model": "GL.iNet Slate Plus (GL-A1300)",
+    "cells": {
+     "budget": "15 W rated input. GL.iNet lists draw under 6.5 W.",
+     "input": "5 V/3 A",
+     "uplink": "Gigabit Ethernet WAN or Wi-Fi repeater",
+     "wifi": "Dual-band Wi-Fi 5"
+    }
+   },
+   {
+    "slug": "glinet-beryl-ax-gl-mt3000",
+    "model": "GL.iNet Beryl AX (GL-MT3000)",
+    "cells": {
+     "budget": "15 W rated input. GL.iNet lists draw under 8 W.",
+     "input": "5 V/3 A",
+     "uplink": "2.5 GbE WAN or Wi-Fi repeater",
+     "wifi": "Dual-band Wi-Fi 6"
+    }
+   },
+   {
+    "slug": "tp-link-roam-7-tl-wr3602be",
+    "model": "TP-Link Roam 7 (TL-WR3602BE)",
+    "cells": {
+     "budget": "TP-Link supports a 15 W PD bank for router power",
+     "input": "5 V/3 A over USB PD",
+     "uplink": "2.5 GbE WAN or public Wi-Fi hotspot mode",
+     "wifi": "Dual-band Wi-Fi 7"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>If your travel router powers a portable SSD over USB, the supply has to cover both devices at once. Check the maker’s voltage and current ratings for the exact charger or power-bank port you’ll use, then check the router’s separate USB-A output rating.</p><ul><li>Supply at 5 V/3 A: 5 V × 3 A = 15 W.</li><li>Beryl 7 USB-A output limit: 5 V × 2 A = 10 W.</li><li>Shortfall near the router’s published ceiling: 12 W + 10 W − 15 W ≈ 7 W before conversion losses.</li><li>Power left for the router and losses when the SSD draws 10 W: 15 W − 10 W = 5 W.</li><li>Higher USB PD profiles: 9 V × 3 A = 27 W and 12 V × 2.5 A = 30 W.</li></ul><p>The 7 W figure is a planning calculation using GL.iNet’s published limits. Rob Andrews of NAS Compares recorded 6.4–6.7 W during sustained traffic with his USB SSD. His review leaves the drive’s peak draw and the negotiated USB-C input profile unspecified. Dealectric does not test units.</p><table><thead><tr><th scope=\"col\">Your setup</th><th scope=\"col\">What fits</th></tr></thead><tbody><tr><td>Beryl 7 and a bus-powered SSD, with a wall outlet</td><td>Start with the Beryl 7’s included adapter. {buy:glinet-beryl-7-gl-mt3600be}</td></tr><tr><td>Beryl 7 and SSD, away from an outlet</td><td>Use a USB-C PD bank that supplies 9 V/3 A or 12 V/2.5 A on the port in use. Plan separate drive power if your SSD needs it.</td></tr><tr><td>15 W bank for the router, with the SSD powered separately</td><td>The Opal has the lowest US maker-store price among these rows for Ethernet or Wi-Fi repeating. Choose the Roam 6 AX3000 for Wi-Fi 6 and 2.5 GbE WAN.</td></tr></tbody></table><h2>Why the SSD can drop out</h2><p>GL.iNet support warns that the Beryl 7 can malfunction on a 5 V/3 A-only supply. In its storage troubleshooting thread, support points owners to the original adapter or a supply with 9 V/3 A or 12 V/2.5 A. Check the output printed for the USB-C port you’re using, including its rating when other ports are occupied.</p><p>The Beryl 7’s USB-A port still tops out at 5 V/2 A with a higher-power input. A drive that reaches 10 W uses that entire allowance. If the drive still fails to mount or disconnects with the included adapter, give it separate power. For a powered USB hub, check that the data port you’ll plug the SSD into can also supply its full 10 W.</p><h2>Not recommended</h2><p>Skip a 15 W-only supply for a Beryl 7 that must power a 10 W SSD directly. The Slate AX is also a poor substitute for that supply and a bus-powered drive. GL.iNet specifies 5 V/4 A at the router’s USB-C input.</p>",
+  "sources": [
+   [
+    "GL.iNet datasheet for the Beryl 7’s under-12 W router-only draw, 5 V/2 A USB-A output limit and three input profiles. The power budget is calculated from these ratings and the stated 10 W SSD load. Read 2026-12-21.",
+    "https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf"
+   ],
+   [
+    "Beryl 7 US-warehouse offer with US plug, dual-band Wi-Fi 7 and 2.5 GbE WAN. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be"
+   ],
+   [
+    "Beryl 7 user guide lists the included adapter and the Ethernet and Wi-Fi repeater modes. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+   ],
+   [
+    "GL.iNet support’s Will Qiu warns about 5 V/3 A-only operation while troubleshooting USB storage and points to the original adapter or a 9 V/3 A or 12 V/2.5 A supply. Read 2026-12-21.",
+    "https://forum.gl-inet.com/t/beryl-7-cannot-power-external-2-5-hdd-ssd/68935"
+   ],
+   [
+    "GL.iNet’s network storage guide lists Beryl 7 support and advises using external drive power where required. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/"
+   ],
+   [
+    "NAS Compares’ Rob Andrews recorded about 6.4–6.7 W with a USB SSD and sustained traffic and discusses powered USB hubs. Read 2026-12-21.",
+    "https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/"
+   ],
+   [
+    "Opal US-warehouse offer with US plug, 5 V/3 A input, published draw under 6 W, gigabit Ethernet, repeater mode and dual-band Wi-Fi 5. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-sft1200"
+   ],
+   [
+    "TP-Link documents 5 V/3 A power-bank support, 2.5 GbE WAN, hotspot mode and dual-band Wi-Fi 6 for the Roam 6 AX3000. Read 2026-12-21.",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/"
+   ],
+   [
+    "TP-Link’s US store listed the exact Roam 6 AX3000 at a sale price of USD 59.99. Read 2026-12-21.",
+    "https://shop.tp-link.com/products/tl-wr3002x"
+   ],
+   [
+    "Slate Plus US-warehouse offer with US plug, 5 V/3 A input, published draw under 6.5 W, gigabit Ethernet, repeater mode and dual-band Wi-Fi 5. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-a1300"
+   ],
+   [
+    "Beryl AX US-warehouse offer with US, EU and UK plugs, 5 V/3 A input, published draw under 8 W, 2.5 GbE WAN, repeater mode and dual-band Wi-Fi 6. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3000/"
+   ],
+   [
+    "TP-Link documents 5 V/3 A PD bank support, 2.5 GbE WAN, hotspot mode and dual-band Wi-Fi 7 for the Roam 7. Read 2026-12-21.",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/"
+   ],
+   [
+    "TP-Link’s US store listed the exact Roam 7 at a sale price of USD 119.99. Read 2026-12-21.",
+    "https://shop.tp-link.com/products/tl-wr3602be"
+   ],
+   [
+    "GL.iNet specifies a 5 V/4 A USB-C input for the Slate AX. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-axt1800"
+   ]
+  ]
+ },
+ "unsourced": [
+  "A controlled startup and sustained-write test powering the Beryl 7 and an SSD with a measured 10 W peak from a strictly 5 V/3 A source. Checked the US product page, GL.iNet’s datasheet and user guide, the storage support thread and Rob Andrews’ NAS Compares review on 2026-12-21. The page uses the published ratings for that calculation.",
+  "Same-day Amazon US prices and new-offer condition for the two TP-Link rows. The checker returned listing titles without prices on 2026-12-21, and direct access to https://www.amazon.com/dp/B0DY8K122V and https://www.amazon.com/dp/B0FHZGXZH7 was blocked. The dated TP-Link US store offers are in the sources."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

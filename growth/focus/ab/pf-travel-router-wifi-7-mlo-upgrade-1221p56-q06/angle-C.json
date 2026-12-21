@@ -1,0 +1,208 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the Wi-Fi 6 Slate AX can repeat an EAP-TLS network through LuCI, while the Wi-Fi 7 Beryl 7 and Slate 7 can repeat only EAP-PEAP among enterprise Wi-Fi authentication methods.",
+ "standout": 2,
+ "standout_why": "GL.iNet spells out the model-by-model exclusions in its separate EAP guide (https://docs.gl-inet.com/router/en/4/tutorials/eap/, read 2026-12-21). The cited Wireless guides list MLO models and settings without specifying which enterprise networks they can repeat (https://docs.gl-inet.com/router/en/4/interface_guide/wireless/ and https://docs.gl-inet.com/router/en/4/interface_guide/wireless_v4.8/, read 2026-12-21). The Slate 7 US product page, Beryl 7 datasheet, and TechRadar and RTINGS Slate 7 reviews also omit the EAP-TLS downgrade (https://www.gl-inet.com/en-us/products/gl-be3600/, https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf, https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review, and https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600, read 2026-12-21). The exclusion can decide the pick when a traveler relies on an EAP-TLS network.",
+ "decides": "Keep a Slate AX if you rely on repeating EAP-TLS Wi-Fi. A Beryl AX can also do it with GL.iNet’s alternate OpenWrt firmware (https://docs.gl-inet.com/router/en/4/tutorials/eap/, read 2026-12-21). For an everyday upgrade from Beryl AX, choose Beryl 7 if you can use the second 2.5GbE port or the higher VPN ceiling. NAS Compares identifies those as practical reasons to upgrade when the connection can use the extra capacity (https://nascompares.com/guide/gl-inet-beryl-7-vs-beryl-ax-travel-router-which-should-you-buy/amp/, read 2026-12-21). The Roam 7 manual confirms client-side MLO in hotel Hotspot mode, and RTINGS found the Wi-Fi 6 Roam 6 AX3000 faster and longer-range in its comparison (https://static.tp-link.com/upload/manual/2025/202510/20251023/1900000298_Portable%20Router%20Features_UG.pdf#page=214 and https://www.rtings.com/router/tools/compare/tp-link-roam-7-vs-tp-link-roam-6-tl-wr3002x/146298/148376, read 2026-12-21).",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "ASUS RT-BE58 Go"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Client-side MLO",
+   "value": "2.4 GHz + 5 GHz",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/",
+   "source_title": "GL-MT3600BE (Beryl 7) - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet documents an MLO Wi-Fi network for compatible clients. Its firmware v4.9-and-later guide lists this model and requires at least two bands when adding the MLO network. https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Client-side MLO",
+   "value": "2.4 GHz + 5 GHz",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/",
+   "source_title": "GL-BE3600 (Slate 7) - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet documents an MLO Wi-Fi network. RTINGS found that the tested unit used alternating MLO, serving the client on one band at a time. https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600"
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Client-side MLO in Hotspot mode",
+   "value": "2.4 GHz + 5 GHz on the router’s MLO network",
+   "source": "https://static.tp-link.com/upload/manual/2025/202510/20251023/1900000298_Portable%20Router%20Features_UG.pdf#page=214",
+   "source_title": "TP-Link Portable Router User Guide, Chapter 5, Configure the Router in Hotspot Mode",
+   "read": "2026-12-21",
+   "note": "Sections 5.1 and 5.5.2 show separate controls for the public Wi-Fi uplink and the MLO network your devices join. The example uses a 5 GHz uplink while the local MLO network advertises both bands. TP-Link requires clients to support MLO. RTINGS observed alternating MLO, with one band carrying client traffic at a time. https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/ and https://www.rtings.com/router/reviews/tp-link/roam-7"
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "Client-side MLO",
+   "value": "2.4 GHz + 5 GHz",
+   "source": "https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/",
+   "source_title": "RT-BE58 Go | WiFi 7 | ASUS USA",
+   "read": "2026-12-21",
+   "note": "ASUS says the supported MLO modes and bands vary by device. RTINGS observed alternating MLO and measured slower, less consistent speeds with MLO enabled on its test setup. https://www.rtings.com/router/reviews/asus/rt-be58-go-wifi-7"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Enterprise Wi-Fi repeater authentication",
+   "value": "EAP-PEAP through the GL.iNet Web Admin Panel",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/eap/",
+   "source_title": "Connect to EAP network - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet excludes EAP-TLS, EAP-TTLS and EAP-FAST for this model."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Enterprise Wi-Fi repeater authentication",
+   "value": "EAP-PEAP through the GL.iNet Web Admin Panel",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/eap/",
+   "source_title": "Connect to EAP network - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet excludes EAP-TLS, EAP-TTLS and EAP-FAST for this model."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Enterprise Wi-Fi repeater authentication",
+   "value": "EAP-TLS, EAP-TTLS, EAP-PEAP and EAP-FAST in LuCI",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/eap/",
+   "source_title": "Connect to EAP network - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The GL.iNet Web Admin Panel also supports EAP-PEAP. The Slate AX is a Wi-Fi 6 model and GL.iNet excludes it from MLO. https://www.gl-inet.com/en-us/products/gl-axt1800/ and https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Enterprise Wi-Fi repeater firmware requirement",
+   "value": "Alternate GL.iNet OpenWrt firmware required",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/eap/",
+   "source_title": "Connect to EAP network - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "Default firmware lacks EAP repeating. The alternate firmware adds EAP-PEAP in the Web Admin Panel and EAP-TLS, EAP-TTLS, EAP-PEAP and EAP-FAST in LuCI. GL.iNet also excludes the Beryl AX from MLO. https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Wi-Fi 7 model excluded from MLO",
+   "value": "MLO unsupported in GL.iNet’s v4.9-and-later Wireless guide",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/wireless/",
+   "source_title": "Wireless - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s US product page lists 2.4 GHz, 5 GHz and 6 GHz Wi-Fi 7 radios. The Wireless guide explicitly lists this model as unsupported for MLO. https://www.gl-inet.com/en-us/products/gl-e5800/"
+  },
+  {
+   "product": "GL.iNet Slate 7 Pro (GL-BE10000)",
+   "label": "Tri-band MLO compatibility",
+   "value": "2.4 GHz, 5 GHz and 6 GHz, with at least two bands selected",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/wireless/",
+   "source_title": "Wireless - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The firmware v4.9-and-later guide lists the Slate 7 Pro and requires WPA3-SAE when the MLO network includes 6 GHz. The US product page identifies the Pro as a tri-band model. https://www.gl-inet.com/en-us/products/gl-be10000/"
+  },
+  {
+   "product": "general",
+   "label": "Verify MLO on a Windows client",
+   "value": "Windows 11 version 24H2 or later with a Wi-Fi 7 adapter",
+   "source": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/faster-and-more-secure-wi-fi-in-windows",
+   "source_title": "Faster and more secure Wi-Fi in Windows",
+   "read": "2026-12-21",
+   "note": "Microsoft says to open the connected network’s properties and check whether Network band (channel) lists more than one band. This checks the connection’s MLO support. RTINGS’ alternating-MLO result for Slate 7 shows why a multiband connection alone does not establish concurrent data transfer. https://www.rtings.com/router/reviews/gl-inet/slate-7-gl-be3600"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "USB-C power profile and phone tethering",
+   "value": "5 V/3 A, 9 V/3 A or 12 V/2.5 A",
+   "source": "https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf",
+   "source_title": "GL.iNet Beryl 7 Datasheet, GL-MT3600BE",
+   "read": "2026-12-21",
+   "note": "The Beryl AX’s specified 5 V/3 A supply matches a supported Beryl 7 input. If USB tethering fails, GL.iNet advises a USB PD adapter with 9 V/3 A or 12 V/2.5 A because the router may be unable to power the attached device. These are input profiles. https://www.gl-inet.com/en-us/products/gl-mt3000/ and https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "USB-C power profile and phone tethering",
+   "value": "5 V/3 A, 9 V/3 A or 12 V/2.5 A",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "If USB tethering fails, GL.iNet advises a USB PD adapter with 9 V/3 A or 12 V/2.5 A to power the attached device. https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/"
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "USB-C power-bank pairing",
+   "value": "5 V/3 A USB-C PD or QC power bank",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/",
+   "source_title": "Wi-Fi 7 Travel Router | Roam 7 BE3600 | TL-WR3602BE",
+   "read": "2026-12-21",
+   "note": "TP-Link specifies the 5 V/3 A output profile and recommends the supplied adapter for wall power."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Wired upgrade from Beryl AX",
+   "value": "2.5GbE WAN + 2.5GbE LAN",
+   "source": "https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf",
+   "source_title": "GL.iNet Beryl 7 Datasheet, GL-MT3600BE",
+   "read": "2026-12-21",
+   "note": "Beryl AX has a 2.5GbE WAN and 1GbE LAN in the default port roles. NAS Compares points out that Beryl 7 can connect a multigig wired client while also using a multigig wired uplink. https://www.gl-inet.com/en-us/products/gl-mt3000/ and https://nascompares.com/guide/gl-inet-beryl-7-vs-beryl-ax-travel-router-which-should-you-buy/amp/"
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "US maker-store price",
+   "value": "$129.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be/",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "US warehouse, US plug. The public storefront and Shopify variant check agreed."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "US maker-store price",
+   "value": "$159.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "US warehouse, US plug. Read on the public storefront after the Shopify helper returned HTTP 429."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Wi-Fi 6 baseline US maker-store price",
+   "value": "$98.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) | Pocket-sized Wi-Fi 6 Travel Router — GL.iNet",
+   "read": "2026-12-21",
+   "note": "US warehouse, US+EU+UK plugs. Read on the public storefront after the Shopify helper returned HTTP 429."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "US maker-store sale price",
+   "value": "$119.99 USD",
+   "source": "https://shop.tp-link.com/products/tl-wr3602be",
+   "source_title": "Roam 7 | TL-WR3602BE | TP-Link US Store",
+   "read": "2026-12-21",
+   "note": "The store showed $189.99 as the regular price and displayed Add to cart. Read on the public storefront after the Shopify helper returned HTTP 429."
+  },
+  {
+   "product": "ASUS RT-BE58 Go",
+   "label": "US retailer price",
+   "value": "$119.99 USD at Best Buy",
+   "source": "https://www.bestbuy.com/product/asus-rt-be58-go-be3600-dual-band-wi-fi-7-travel-router-white/JJGGLQFZWW",
+   "source_title": "ASUS RT-BE58 Go BE3600 Dual-Band Wi-Fi 7 Travel Router, White - Best Buy",
+   "read": "2026-12-21",
+   "note": "White RT-BE58 Go. The product page showed Add to cart and pickup availability that varied by store."
+  }
+ ],
+ "unsourced": [
+  "Beryl 7 client-side MLO transmission mode and the number of links that can carry data simultaneously. Its US product page, datasheet and user guide establish dual-band MLO, and NAS Compares discusses the feature. Those sources supply no model-specific measurement of simultaneous links.",
+  "Current stable-firmware support for a GL.iNet Beryl 7 or Slate 7 to use MLO on its own upstream Repeater connection. The Wireless and Repeater guides document separate settings, and the official forum’s Slate 7 limitation statement is dated December 2025. https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/ and https://forum.gl-inet.com/t/mlo-roaming-on-slate-7/65880 (read 2026-12-21).",
+  "Amazon US new-condition offer prices for the Roam 7 ASIN B0FHZGXZH7 and white ASUS RT-BE58 Go ASIN B0FSPQSJGF. The Amazon helper returned matching titles and no price for either listing on 2026-12-21. https://www.amazon.com/dp/B0FHZGXZH7 and https://www.amazon.com/dp/B0FSPQSJGF",
+  "End date for the Roam 7 sale. The TP-Link US storefront displayed the sale price without an end date when read on 2026-12-21. https://shop.tp-link.com/products/tl-wr3602be"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "SecretNomad already publishes the Thailand-to-US speeds. This page calculates what those speeds mean for a 1 GB download, shows how the Slate 7 and Beryl AX swap places on uploads between the local and overseas tests, and adds Noskov’s separate Bangkok-to-California latency measurement.",
+ "slug": "asia-to-us-wireguard-travel-router-speed-tests",
+ "must": [
+  "Beryl 7 led",
+  "349 Mbps down and 426 Mbps up"
+ ],
+ "products": [],
+ "page": {
+  "title": "Travel router WireGuard speeds from Asia to the US",
+  "h1": "How fast are travel routers over WireGuard from Asia to the US in real tests?",
+  "desc": "See measured WireGuard download and upload speeds for the Beryl 7, Slate 7 and Beryl AX from Thailand to the same US server, plus estimated 1 GB download times.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> In Pavel Noskov’s Asia-to-US WireGuard speed test from Thailand to a Flint 2 server, GL.iNet’s Beryl 7 led at 349 Mbps down and 426 Mbps up. The Slate 7 reached 240 down and 316 up. The Beryl AX reached 111 down and 213 up.</p>",
+  "columns": [
+   [
+    "wireguard",
+    "WireGuard client evidence"
+   ],
+   [
+    "uplink",
+    "Internet sources"
+   ],
+   [
+    "mlo",
+    "Client Wi-Fi 7 MLO"
+   ],
+   [
+    "ethernet",
+    "Ethernet WAN / LAN"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "glinet-beryl-7-gl-mt3600be",
+    "model": "GL.iNet Beryl 7",
+    "cells": {
+     "wireguard": "349 Mbps down / 426 Mbps up, Thailand to US (Noskov)",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+     "mlo": "2.4 + 5 GHz MLO network (GL.iNet)",
+     "ethernet": "2.5 / 2.5 GbE"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-7-gl-be3600",
+    "model": "GL.iNet Slate 7",
+    "cells": {
+     "wireguard": "240 Mbps down / 316 Mbps up, Thailand to US (Noskov)",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+     "mlo": "2.4 + 5 GHz MLO network (GL.iNet)",
+     "ethernet": "2.5 / 2.5 GbE"
+    }
+   },
+   {
+    "brand": "ASUS",
+    "model": "RT-BE58 Go (White)",
+    "url": "https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/",
+    "cells": {
+     "wireguard": "560 Mbps down / 266 Mbps up to a Madrid Surfshark server (RedesZone)",
+     "uplink": "Ethernet, public Wi-Fi, USB phone tethering",
+     "mlo": "2.4 + 5 GHz MLO network (ASUS)",
+     "ethernet": "2.5 / 1 GbE",
+     "price": "$116.92 (B&H, 2026-12-21)"
+    }
+   },
+   {
+    "slug": "tp-link-roam-7-tl-wr3602be",
+    "model": "TP-Link Roam 7",
+    "cells": {
+     "wireguard": "WireGuard client support (TP-Link)",
+     "uplink": "Ethernet, public Wi-Fi, USB phone tethering, compatible USB cellular modem",
+     "mlo": "2.4 + 5 GHz MLO network in Hotspot mode (TP-Link)",
+     "ethernet": "2.5 / 1 GbE"
+    }
+   }
+  ],
+  "after": "<p>Multi-Link Operation (MLO) lets a compatible Wi-Fi 7 phone or laptop connect to a travel router over 2.4 and 5 GHz. If you want that feature, look for an explicit MLO listing in the router’s wireless guide and check that your device supports it. GL.iNet lists the Wi-Fi 6 Beryl AX among its MLO exclusions, so it serves as the WireGuard baseline below.</p><h2>What the differences mean</h2><p>At the download rates Pavel Noskov measured from Thailand, a 1 GB file would take about 23 seconds on the Beryl 7, 33 seconds on the Slate 7 and 72 seconds on the Beryl AX. These are estimates at a steady rate using 1 GB = 8,000 megabits.</p><table><thead><tr><th>Router</th><th>1 GB download at the test rate</th><th>Which use it fits</th></tr></thead><tbody><tr><td>Beryl 7</td><td>8,000 ÷ 349 ≈ 23 seconds</td><td>Frequent large downloads and uploads over a fast connection</td></tr><tr><td>Slate 7</td><td>8,000 ÷ 240 ≈ 33 seconds</td><td>Travelers who want VPN controls on the router’s touchscreen</td></tr><tr><td>Beryl AX</td><td>8,000 ÷ 111 ≈ 72 seconds</td><td>Noskov’s budget pick for calls and everyday work</td></tr></tbody></table><p>The Beryl AX Wi-Fi 6 baseline is {price:glinet-beryl-ax-gl-mt3000} at GL.iNet and {after:glinet-beryl-ax-gl-mt3000} through our link.</p><h2>What one Asia-to-US WireGuard route can tell you</h2><p>Noskov used the three travel routers as WireGuard clients in Thailand with the same Flint 2 server in the US. In his separate local-network test, the Beryl 7 reached 933 Mbps down and 964 up, the Slate 7 reached 578 down and 345 up, and the Beryl AX reached 347 down and 360 up. The Slate 7 trailed the Beryl AX by 15 Mbps on local uploads (345 − 360 = −15 Mbps) and led it by 103 Mbps on uploads from Thailand (316 − 213 = 103 Mbps).</p><p>In a separate Bangkok-to-California VPN test through a Flint 2, Noskov recorded 73.7 Mbps down and 90.9 Mbps up, with 197 ms round-trip latency and 1 ms jitter to a Los Angeles speed-test server. If you download through a US home VPN, the home line’s upload speed can cap what reaches you abroad. Rob Andrews at NAS Compares points to the Beryl 7’s two 2.5GbE ports and extra VPN processing capacity as practical reasons to upgrade when your connection can use them.</p><p>GL.iNet’s WireGuard client ceilings of 1,100 Mbps for the Beryl 7, 490 Mbps for the Slate 7 and 300 Mbps for the Beryl AX come from local-network tests. GL.iNet lists OpenVPN DCO separately. Dealectric does not test units.</p><h2>Not recommended</h2><p>Skip the Slate 7 if your reason for spending more is faster WireGuard to the US. The Beryl 7 costs less at GL.iNet and led in both directions on Noskov’s route. The Slate 7 earns its place when you want its touchscreen.</p>",
+  "sources": [
+   [
+    "Pavel Noskov’s Thailand-to-US WireGuard client downloads and uploads, with inputs for the 1 GB transfer estimates. Read 2026-12-21.",
+    "https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7"
+   ],
+   [
+    "Noskov’s local Flint 2 test and overseas upload rates, with inputs for the Slate 7 and Beryl AX upload comparison. Read 2026-12-21.",
+    "https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7"
+   ],
+   [
+    "Noskov’s separate Bangkok-to-California tunnel test and how US home upload limits downloads abroad. Read 2026-12-21.",
+    "https://secretnomad.club/blog/travel-router-vpn-video-call-lag"
+   ],
+   [
+    "Beryl 7 US store price, Ethernet, internet sources and rated local WireGuard client ceiling. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be/"
+   ],
+   [
+    "Slate 7 US store price, touchscreen, Ethernet, internet sources and rated local WireGuard client ceiling. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-be3600/"
+   ],
+   [
+    "Beryl AX US store price, Wi-Fi 6 and rated local WireGuard client ceiling. Read 2026-12-21.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3000/"
+   ],
+   [
+    "GL.iNet’s firmware v4.9 and later wireless guide lists the Beryl 7 and Slate 7 for client MLO and excludes the Beryl AX. Read 2026-12-21.",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/wireless/"
+   ],
+   [
+    "Rob Andrews on when the Beryl 7’s two 2.5GbE ports and extra VPN capacity matter. Read 2026-12-21.",
+    "https://nascompares.com/guide/gl-inet-beryl-7-vs-beryl-ax-travel-router-which-should-you-buy/amp/"
+   ],
+   [
+    "ASUS dual-band client MLO, public Wi-Fi and USB tethering. Read 2026-12-21.",
+    "https://www.asus.com/us/networking-iot-servers/wifi-7/all-series/rt-be58-go/"
+   ],
+   [
+    "Sergio De Luz’s wired-LAN WireGuard client test with a Surfshark endpoint in Madrid. Read 2026-12-21.",
+    "https://www.redeszone.net/analisis/routers/asus-rt-be58-go-be3600/"
+   ],
+   [
+    "B&H’s in-stock white ASUS RT-BE58 Go offer and Ethernet port rates. Read 2026-12-21.",
+    "https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview"
+   ],
+   [
+    "TP-Link Roam 7 bands, compatible-client MLO, U.S. model ports, internet modes and WireGuard client support. Read 2026-12-21.",
+    "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/"
+   ],
+   [
+    "TP-Link’s portable-router manual shows the separate MLO network setting in Hotspot mode. Read 2026-12-21.",
+    "https://www.tp-link.com/us/document/113336/"
+   ],
+   [
+    "TP-Link’s separate Roam 7 direct US store offer was $119.99 on 2026-12-21.",
+    "https://shop.tp-link.com/products/tl-wr3602be"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Searched for a second same-server comparison of the three GL.iNet models from Japan or Singapore, and for matching Thailand-to-US runs for the ASUS and TP-Link. Checked the named benchmark, the cited Reddit discussion, the makers’ US pages, the TP-Link datasheet, TechRadar and RedesZone on 2026-12-21. The speed comparison uses Noskov’s Thailand measurements only. https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7 https://www.reddit.com/r/GlInet/comments/1wxiv60/beryl_7_vs_slate_7_for_remote_wireguard_use/ https://www.techradar.com/pro/tp-link-roam-7-travel-router-review https://www.redeszone.net/analisis/routers/asus-rt-be58-go-be3600/",
+  "Checked Noskov’s two write-ups on 2026-12-21 for firmware, client connection type and repeat count in the three-router comparison, and for the travel-router model in his separate Bangkok test. Those details were omitted from the write-ups. https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7 https://secretnomad.club/blog/travel-router-vpn-video-call-lag",
+  "Checked GL.iNet and TP-Link US product pages and documentation on 2026-12-21 for rating direction, and the TP-Link datasheet and TechRadar review for the role and conditions of TP-Link’s speed test. GL.iNet specifies the client role and reports a single maximum per model. The TP-Link figure is omitted. https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/ https://static.tp-link.com/upload/product-overview/2025/202504/20250424/TL-WR3602BE%28US%29%201.0%20Datasheet.pdf https://www.techradar.com/pro/tp-link-roam-7-travel-router-review",
+  "On 2026-12-21 the Shopify helper returned HTTP 429, so US store prices were read on the public product pages. The Amazon checker returned matching ASUS and TP-Link titles without prices, so the Amazon price comparison could not be made. The B&H and TP-Link sale listings did not expose an end date in the pages read. https://www.amazon.com/dp/B0FSPQSJGF https://www.amazon.com/dp/B0FHZGXZH7 https://www.bhphotovideo.com/c/product/1925231-REG/asus_rt_be58_go_dual_band_wifi.html/overview https://shop.tp-link.com/products/tl-wr3602be"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

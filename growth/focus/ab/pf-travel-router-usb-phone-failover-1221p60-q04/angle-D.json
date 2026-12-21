@@ -1,0 +1,128 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that TP-Link added hotel Wi-Fi as a selectable Multi-WAN uplink on the US Roam 6 AX3000 (TL-WR3002X V1 and V1.6) in firmware 1.1.0, enabling automatic backup to a USB-tethered phone.",
+ "standout": 3,
+ "standout_why": "GL.iNet’s Multi-WAN guide already explains priority, connection monitoring and automatic failback. Its Beryl AX and Slate AX guides, Beryl 7 store page and datasheet document the GL.iNet choices. The TP-Link result covers the older TL-WR902AC. The missing fact is the firmware change that makes the TL-WR3002X eligible for this exact use. Compared 2026-12-21: https://docs.gl-inet.com/router/en/4/interface_guide/multi-wan/, https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/, https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/, https://www.gl-inet.com/en-us/collections/travel-routers/products/gl-mt3600be, https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf, https://static.tp-link.com/2020/202010/20201019/TL-WR902AC%28EU%26US%293.0_Datasheet.pdf.",
+ "decides": "The firmware version changes whether an existing US TL-WR3002X can do the job. On supported firmware, put Hotspot first and USB Internet second in Multi-WAN Backup. This adds a $59.99 Wi-Fi 6 option at TP-Link’s US sale price. The Beryl AX remains a documented choice when automatic return to hotel Wi-Fi matters. Sources read 2026-12-21: https://www.tp-link.com/us/support/download/tl-wr3002x/v1/, https://www.tp-link.com/us/support/download/tl-wr3002x/, https://www.tp-link.com/us/document/113336/, https://shop.tp-link.com/products/tl-wr3002x, https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/, https://docs.gl-inet.com/router/en/4/interface_guide/multi-wan/.",
+ "candidates": [
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Mango (GL-MT300N-V2)",
+  "GL.iNet Opal (GL-SFT1200)"
+ ],
+ "findings": [
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "US V1 firmware that added Wi-Fi as a failover uplink",
+   "value": "1.1.0 Build 20250620",
+   "source": "https://www.tp-link.com/us/support/download/tl-wr3002x/v1/",
+   "source_title": "Download for TL-WR3002X V1",
+   "read": "2026-12-21",
+   "note": "TP-Link’s July 17, 2025 release notes say the update added “Hotspot Dial-up” to Multi-WAN. The US V1 page lists 1.2.15 Build 20261127 as the newer release."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "US V1.6 firmware that added Wi-Fi as a failover uplink",
+   "value": "1.1.0 Build 20250620",
+   "source": "https://www.tp-link.com/us/support/download/tl-wr3002x/",
+   "source_title": "Download for TL-WR3002X V1.60",
+   "read": "2026-12-21",
+   "note": "The July 17, 2025 entry lists the same feature addition for this hardware revision. The US V1.6 page also lists 1.2.15 Build 20261127 as the newer release."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Firmware menu for the two uplinks",
+   "value": "Priority 1 Hotspot, priority 2 USB Internet",
+   "source": "https://www.tp-link.com/us/document/113336/",
+   "source_title": "Portable Router User Guide (For web)",
+   "read": "2026-12-21",
+   "note": "TP-Link’s web guide places both connection types in Multi-WAN Backup under Advanced → Network → Internet. USB Internet includes USB phone tethering. The guide says the second-priority source takes over when the first fails."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "US store price",
+   "value": "US$59.99 sale price",
+   "source": "https://shop.tp-link.com/products/tl-wr3002x",
+   "source_title": "Roam 6 | TL-WR3002X",
+   "read": "2026-12-21",
+   "note": "The maker’s US product page showed $99.99 as the regular price and offered Add to cart. The Shopify product endpoint returned HTTP 429, so the price was read directly from the storefront."
+  },
+  {
+   "product": "general",
+   "label": "GL.iNet failover and failback trigger",
+   "value": "Interface Status Track with ping and priority-based failback",
+   "source": "https://docs.gl-inet.com/router/en/4/interface_guide/multi-wan/",
+   "source_title": "Multi-WAN - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "With tracking enabled, firmware uses a destination IP to check interface availability. With tracking disabled, firmware uses physical link status. In Failover mode, a restored higher-priority interface takes over again."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Documented failover interfaces",
+   "value": "Repeater and USB Tethering under Multi-WAN",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/",
+   "source_title": "GL-MT3000 (Beryl AX) - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The model guide documents connecting a smartphone through the USB port and setting up multiple internet connections for Multi-WAN."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Documented failover interfaces",
+   "value": "Wi-Fi Repeater and USB phone tethering under Multi-WAN",
+   "source": "https://www.gl-inet.com/en-us/collections/travel-routers/products/gl-mt3600be",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s US page expressly lists automatic failover, Wi-Fi repeating and tethering a smartphone over USB."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Documented failover interfaces",
+   "value": "Repeater and USB Tethering under Multi-WAN",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/",
+   "source_title": "GL-AXT1800 (Slate AX) - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The model guide lists Repeater and Tethering as internet sources and links to Multi-WAN for multiple connections."
+  },
+  {
+   "product": "GL.iNet Mango (GL-MT300N-V2)",
+   "label": "Documented failover interfaces",
+   "value": "Repeater and USB Tethering under Multi-WAN",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt300n-v2/",
+   "source_title": "GL-MT300N-V2 (Mango) - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The model guide documents both connection methods and automatic switchover when the active internet connection fails."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "Documented failover interfaces",
+   "value": "Repeater and USB Tethering under Multi-WAN",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-sft1200/",
+   "source_title": "GL-SFT1200 (Opal) - GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The model guide documents both connection methods and automatic switchover when the active internet connection fails."
+  },
+  {
+   "product": "TP-Link AC750 (TL-WR902AC)",
+   "label": "Why the older TP-Link model is excluded",
+   "value": "USB 2.0 for file sharing and 5 V/1 A phone charging",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr902ac/",
+   "source_title": "AC750 Wi-Fi Travel Router | TL-WR902AC",
+   "read": "2026-12-21",
+   "note": "The US product page lists Hotspot for joining hotel Wi-Fi. Its five operating modes omit phone tethering, and its USB section describes storage and charging."
+  }
+ ],
+ "unsourced": [
+  "Measured automatic Wi-Fi-to-USB-phone switching time, automatic return time and behavior after hotel portal expiry for the TL-WR3002X on the qualifying firmware. I checked the TP-Link US product page, firmware notes and web guide, then Dong Ngo’s review, which used 1.0.3 and described wired WAN with USB backup. Read 2026-12-21: https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/, https://www.tp-link.com/us/support/download/tl-wr3002x/v1/, https://www.tp-link.com/us/document/113336/, https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/.",
+  "Hardware revision and factory firmware shipped with the current TP-Link US store offer, and the end date of its sale. I checked the product and deals pages on 2026-12-21: https://shop.tp-link.com/products/tl-wr3002x, https://shop.tp-link.com/pages/deals.",
+  "The original Flint 2 PDF, ScienceDirect Internet Interface page and NIH mesh paper in the saved results were blocked or inaccessible on 2026-12-21. I read GL.iNet’s HTML Flint 2 guide as a fallback. https://static.gl-inet.com/docs/router/en/4/user_manual/gl-mt6000_user_manual.pdf, https://docs.gl-inet.com/router/en/4/user_guide/gl-mt6000/, https://www.sciencedirect.com/topics/computer-science/internet-interface, https://pmc.ncbi.nlm.nih.gov/articles/PMC3821297/."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

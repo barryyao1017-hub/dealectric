@@ -1,0 +1,87 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that CNX Software measured the GL.iNet Beryl AX at 3.5 W idle and 8.0 W during a Wi-Fi 6 throughput test.",
+ "standout": 2,
+ "standout_why": "The cited Beryl AX pages give a USB-C input rating and a single consumption specification. GL.iNet's 2023 and 2025 catalogs also give a single consumption figure per model. The Slate AX page and the Reddit thread cover Slate AX requirements and owner observations. None supplies the Beryl AX idle and load measurements. All were read on 2026-12-21. https://www.gl-inet.com/products/gl-mt3000/ https://static.gl-inet.com/www/images/products/glinet_product-catalog_20230714.pdf https://static.gl-inet.com/www/images/products/glinet_product-catalog_20251010.pdf https://www.gl-inet.com/en-us/products/gl-axt1800 https://www.reddit.com/r/GlInet/comments/1f2a66v",
+ "decides": "The Beryl AX remains the pick for a 5 V/3 A-only bank. GL.iNet specifies that input, and CNX Software's 8.0 W throughput reading is within the bank port's nominal 15 W budget for that workload. The idle and load readings show why runtime depends on use. TP-Link explicitly supports a 5 V/3 A bank on the Roam 6 AX3000. GL.iNet rates Slate AX at 5 V/4 A and cautions that Beryl 7 can misbehave on 5 V/3 A alone, including when powering USB storage. Sources read on 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3000/ https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/?amp=1 https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/ https://www.gl-inet.com/en-us/products/gl-axt1800 https://forum.gl-inet.com/t/beryl-7-cannot-power-external-2-5-hdd-ssd/68935",
+ "candidates": [
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "Cudy TR3000",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate AX (GL-AXT1800)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Measured idle and Wi-Fi 6 load draw",
+   "value": "3.5 W idle, 8.0 W during iperf3",
+   "source": "https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/?amp=1",
+   "source_title": "GL.iNet Beryl AX OpenWrt router review – WiFi 6 performance, repeater, NAS, and 4G hotspot modes",
+   "read": "2026-12-21",
+   "note": "Jean-Luc Aufranc, CNX Software, published 2023-01-29. Ethernet LAN connected and Wi-Fi radios active for both readings. The fan was off for the 8.0 W reading. The power section does not specify the meter, supply, or attached USB load."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Reviewer-reported daily energy use",
+   "value": "About 140 Wh per 24 h, equivalent to about 5.8 W average",
+   "source": "https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/",
+   "source_title": "TP-Link Roam 6 (TL-WR3002X) Review (vs. TL-WR1502X): An Excellent Travel Router",
+   "read": "2026-12-21",
+   "note": "Dong Ngo, Dong Knows Tech, hands-on review dated 2025-04-05. The table gives daily energy use without detailing the meter, workload, or source used for that figure. The same table lists a 9 V minimum, while TP-Link's current US page expressly supports a 5 V/3 A USB-C bank. Use the maker's page for compatibility and Ngo's figure for energy use. https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/"
+  },
+  {
+   "product": "Cudy TR3000",
+   "label": "Measured wall draw at idle and under load with storage",
+   "value": "About 4 W idle, up to 11 W under load with an external SSD",
+   "source": "https://club.dns-shop.ru/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/",
+   "source_title": "Обзор компактного, мобильного, мультигигабитного Wi-Fi 6 роутера Cudy TR3000",
+   "read": "2026-12-21",
+   "note": "DNS Club reviewer STNVIDNOYE used a smart plug for an approximate AC-side reading on the 128 MB unit supplied with an EU plug. The reading includes the adapter. Cudy specifies USB-C 5 V/3 A DC input for TR3000 v1.0. https://www.cudy.com/products/tr3000-1-0"
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Reviewer-reported daily energy use",
+   "value": "About 145 Wh per 24 h, equivalent to about 6.0 W average",
+   "source": "https://dongknows.com/tp-link-roam-7-tl-wr3602be-travel-router-review/",
+   "source_title": "TP-Link Roam 7 BE3600 Travel Router (TL-WR3602BE) Review: Modest but Effective Wi-Fi 7 On-the-Go",
+   "read": "2026-12-21",
+   "note": "Dong Ngo, Dong Knows Tech, published 2026-06-22. The real-world power table gives about 145 Wh/day for Roam 7 alongside about 140 Wh/day for Roam 6 AX3000. The table does not document a matched workload or the metering setup. TP-Link specifies a 5 V/3 A PD bank for the Roam 7's USB-C input. https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/"
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Measured idle and load draw",
+   "value": "6–7 W idle, 8.1–8.2 W peak under load",
+   "source": "https://nascompares.com/2025/03/05/do-you-need-a-wifi-7-travel-router-gl-inet-slate-7-gl-be3600-review/",
+   "source_title": "Do You NEED a WiFi 7 Travel Router? (GL.iNet Slate 7 GL-BE3600 Review)",
+   "read": "2026-12-21",
+   "note": "Rob Andrews, NAS Compares, published 2025-03-05. The peak was recorded with multiple active connections. The write-up does not identify the negotiated input voltage for the quoted ranges."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Measured draw during streaming, mixed traffic, and USB storage use",
+   "value": "3.7–3.8 W streaming, about 5–6 W under mixed load, about 6.4–6.7 W with USB SSD",
+   "source": "https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/",
+   "source_title": "Gl.iNet Beryl 7 Travel Router GL-MT3600BE Review",
+   "read": "2026-12-21",
+   "note": "Rob Andrews, NAS Compares, published 2026-02-13. The workloads were three simultaneous 4K streams, then Wi-Fi with wired WAN and LAN plus repeated speed tests, then sustained traffic with a USB SSD. The review does not identify the negotiated input voltage for those readings. GL.iNet's support guidance says a 5 V/3 A-only supply can cause trouble. https://forum.gl-inet.com/t/beryl-7-cannot-power-external-2-5-hdd-ssd/68935"
+  }
+ ],
+ "unsourced": [
+  "Opal (GL-SFT1200) idle and load draw from a named reviewer or lab. Checked the US product page, official datasheet, GL.iNet support discussion, and a Reddit USB-meter report. The meter report is from a Reddit user. Read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-sft1200 https://static.gl-inet.com/www/images/products/datasheet/sft1200_datasheet_20240301.pdf https://forum.gl-inet.com/t/gl-sft1200-opal-power-drawings/71138 https://www.reddit.com/r/GlInet/comments/wqoejt/comment/mx69rtm/",
+  "Slate Plus (GL-A1300) idle and load draw from a named reviewer or lab. Checked the US product page, official datasheet, and The Power Consumption Database. The database reading has no named tester. Read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-a1300 https://static.gl-inet.com/www/images/products/datasheet/a1300_datasheet_20230602.pdf https://www.tpcdb.com/product.php?id=7860",
+  "Slate AX (GL-AXT1800) measured USB-C draw and sustained operation from a 5 V/3 A-only bank in a named review or lab test. Checked GL.iNet's US page and datasheet, RTINGS, PC Guide, and the GL.iNet owner's test thread. Read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-axt1800 https://static.gl-inet.com/www/images/products/datasheet/axt1800_datasheet_20230602.pdf https://www.rtings.com/router/reviews/gl-inet/slate-ax-gl-axt1800-dual-band https://www.pcguide.com/router/glinet-gl-axt1800-slate-ax-review/ https://forum.gl-inet.com/t/initial-impressions-slate-ax-gl-axt1800/21684",
+  "A repeatable runtime comparison using the same 5 V/3 A-only bank, with startup and sustained draw logged while a tethered phone or USB drive is attached. Checked CNX Software, NAS Compares, Dong Knows Tech, and David Mohl's Beryl AX field report. Mohl does not identify the bank's output profile or the USB load for his runtime observation. Read 2026-12-21. https://www.cnx-software.com/2023/01/29/gl-inet-beryl-ax-review-with-openwrt-wifi-6-performance-repeater-nas-and-4g-hotspot-modes/?amp=1 https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/ https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/ https://david.coffee/the-case-for-a-travel-router/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

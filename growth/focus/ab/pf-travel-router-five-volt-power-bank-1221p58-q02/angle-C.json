@@ -1,0 +1,186 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that GL.iNet warns a 5 V/3 A-only supply can cause the Beryl 7 to malfunction and advises trying USB-PD at 9 V/3 A or 12 V/2.5 A if USB tethering fails.",
+ "standout": 3,
+ "standout_why": "The cited [Beryl AX product page](https://www.gl-inet.com/products/gl-mt3000/), [Slate AX product page](https://www.gl-inet.com/en-us/products/gl-axt1800) and [2023 GL.iNet catalog](https://static.gl-inet.com/www/images/products/glinet_product-catalog_20230714.pdf) give input ratings for older models. The [2025 catalog](https://static.gl-inet.com/www/images/products/glinet_product-catalog_20251010.pdf) adds a 5 V/3 A entry for Slate 7. The [Slate AX power-bank thread](https://www.reddit.com/r/GlInet/comments/1f2a66v) already discusses the effect of attached USB devices on that model. The Beryl 7 warning comes from [GL.iNet support](https://forum.gl-inet.com/t/beryl-7-cannot-power-external-2-5-hdd-ssd/68935) and its [model-specific user guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/). It changes the choice for someone buying a router to use with a bank that tops out at 5 V/3 A. All pages were read on 2026-12-21.",
+ "decides": "Pick the TP-Link Roam 6 AX3000 (TL-WR3002X) for the clearest documented match. TP-Link explicitly supports a 5 V/3 A bank and lists Ethernet, public Wi-Fi, phone tethering and USB modem uplinks. The Opal is the budget pick, and the Beryl AX is the GL.iNet Wi-Fi 6 pick. For Wi-Fi 7, TP-Link explicitly supports a 5 V/3 A PD bank on the Roam 7. Choose the Beryl 7 only if the bank can supply one of GL.iNet’s higher-voltage profiles on the port you will use. The maker documents and US offers are dated in the findings below.",
+ "candidates": [
+  "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+  "GL.iNet Opal (GL-SFT1200)",
+  "GL.iNet Beryl AX (GL-MT3000)",
+  "GL.iNet Slate Plus (GL-A1300)",
+  "Cudy TR3000 1.0",
+  "TP-Link Roam 7 (TL-WR3602BE)",
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "TP-Link Roam 6 AX1500 (TL-WR1502X)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Listed USB-C input profiles",
+   "value": "5 V/3 A, 9 V/3 A or 12 V/2.5 A",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router",
+   "read": "2026-12-21",
+   "note": "The product page lists all three profiles and rates consumption at less than 12 W with the USB peripheral port unused."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "5 V-only limit",
+   "value": "A 5 V/3 A-only supply can cause improper operation",
+   "source": "https://forum.gl-inet.com/t/beryl-7-cannot-power-external-2-5-hdd-ssd/68935",
+   "source_title": "Beryl 7: Cannot power external 2.5'' HDD/SSD | GL.iNet Official Forum",
+   "read": "2026-12-21",
+   "note": "GL.iNet support’s Will Qiu gave this warning in response to a USB storage detection problem and asked whether the supply could deliver 9 V/3 A or 12 V/2.5 A."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "USB tethering power guidance",
+   "value": "9 V/3 A or 12 V/2.5 A over USB-PD if tethering fails",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/",
+   "source_title": "GL-MT3600BE (Beryl 7) | GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The guide says insufficient input power can leave the router’s USB port unable to power the attached phone or dongle."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Direct power-bank pairing",
+   "value": "5 V/3 A into the USB-C power port",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/",
+   "source_title": "Roam 6 AX3000 | Wi-Fi 6 Travel Router | TL-WR3002X",
+   "read": "2026-12-21",
+   "note": "TP-Link explicitly supports this pairing. Internet uplinks include Ethernet, public Wi-Fi, compatible phone tethering and compatible USB modems. The maker cautions that USB internet sharing depends on the phone or modem."
+  },
+  {
+   "product": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+   "label": "Maker’s US store offer",
+   "value": "US$59.99 sale price",
+   "source": "https://shop.tp-link.com/products/tl-wr3002x",
+   "source_title": "TL-WR3002X | TP-Link US Store",
+   "read": "2026-12-21",
+   "note": "The exact model showed Add to cart. The product page gave no sale end date."
+  },
+  {
+   "product": "GL.iNet Opal (GL-SFT1200)",
+   "label": "USB-C input and US store offer",
+   "value": "5 V/3 A USB-C input, US$39.99",
+   "source": "https://www.gl-inet.com/en-us/products/gl-sft1200",
+   "source_title": "Opal (GL-SFT1200) | Pocket-sized Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse, US plug. The bank’s output matches GL.iNet’s input rating. Listed uplinks include Ethernet, Wi-Fi repeater, USB phone tethering and USB 3G/4G modem."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "USB-C input and US store offer",
+   "value": "5 V/3 A USB-C input, US$98.99",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3000/",
+   "source_title": "Beryl AX (GL-MT3000) | Pocket-sized Wi-Fi 6 Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse with US, EU and UK plugs. GL.iNet’s separate consumption rating is less than 8 W."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Power bank with phone tethering",
+   "value": "5 V/3 A from the bank while tethering a phone over USB",
+   "source": "https://forum.gl-inet.com/t/beryl-ax-corruption-on-power-bank/68816",
+   "source_title": "Beryl AX corruption on power bank | GL.iNet Official Forum",
+   "read": "2026-12-21",
+   "note": "GL.iNet support’s Will Qiu says this setup generally works and specifies that the bank must supply the full 5 V/3 A."
+  },
+  {
+   "product": "GL.iNet Slate Plus (GL-A1300)",
+   "label": "USB-C input and US store offer",
+   "value": "5 V/3 A USB-C input, US$69.99",
+   "source": "https://www.gl-inet.com/en-us/products/gl-a1300",
+   "source_title": "Slate Plus (GL-A1300) | Efficient VPN Encrypted Travel Router",
+   "read": "2026-12-21",
+   "note": "US warehouse, US plug. The bank’s output matches the dedicated USB-C power input. GL.iNet separately rates consumption at less than 6.5 W."
+  },
+  {
+   "product": "Cudy TR3000 1.0",
+   "label": "Third-party power specification",
+   "value": "5 V/3 A via USB-C, or a USB-PD supply",
+   "source": "https://www.cudy.com/products/tr3000-1-0",
+   "source_title": "AX3000 2.5G Wi-Fi 6 Mini VPN Router, TR3000 1.0 | Cudy",
+   "read": "2026-12-21",
+   "note": "Cudy explicitly allows a third-party 5 V/3 A source on this version’s USB-C power jack."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Wi-Fi 7 power-bank pairing",
+   "value": "5 V/3 A USB-PD bank via the USB-C power port",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3602be/",
+   "source_title": "Wi-Fi 7 Travel Router | Roam 7 BE3600 | TL-WR3602BE",
+   "read": "2026-12-21",
+   "note": "TP-Link’s US FAQ explicitly specifies a 5 V/3 A PD power bank."
+  },
+  {
+   "product": "TP-Link Roam 7 (TL-WR3602BE)",
+   "label": "Power-bank use in a hands-on review",
+   "value": "Operated from a UGREEN 145 W power bank",
+   "source": "https://www.techradar.com/pro/tp-link-roam-7-travel-router-review",
+   "source_title": "TP-Link Roam 7 travel router review | TechRadar",
+   "read": "2026-12-21",
+   "note": "Alastair Jennings identifies the bank he used. The bank’s 145 W rating does not describe the router’s draw."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "USB-C PD input and tethering limit",
+   "value": "5 V/3 A, 9 V/3 A or 12 V/2.5 A over USB-PD",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/",
+   "source_title": "GL-BE3600 (Slate 7) | GL.iNet Router Docs 4",
+   "read": "2026-12-21",
+   "note": "The guide lists 5 V/3 A as a supported input. If USB tethering fails, GL.iNet advises 9 V/3 A or 12 V/2.5 A so the router can power the attached device."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Rated USB-C input",
+   "value": "5 V/4 A",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800",
+   "source_title": "Slate AX (GL-AXT1800) | Wi-Fi 6 Travel Router",
+   "read": "2026-12-21",
+   "note": "A 5 V/3 A bank supplies less current than the published input rating."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Lower-current operation without USB peripherals",
+   "value": "5 V/3 A for the router alone",
+   "source": "https://forum.gl-inet.com/t/slate-ax-requirement-for-4a-adapter/21110",
+   "source_title": "Slate AX requirement for 4A adapter | GL.iNet Official Forum",
+   "read": "2026-12-21",
+   "note": "GL.iNet’s alzhao says 3 A can power the router and attributes the 4 A adapter rating to attached USB devices. A named participant in the same thread reported mixed startup results with three chargers rated 5 V/3 A."
+  },
+  {
+   "product": "TP-Link Roam 6 AX1500 (TL-WR1502X)",
+   "label": "Same-name model excluded at 5 V",
+   "value": "9 V or 12 V via USB-C PD/QC, with a 12 V/1.5 A supplied adapter",
+   "source": "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr1502x/",
+   "source_title": "Travel Router | Roam 6 AX1500 Wi-Fi 6 | TL-WR1502X",
+   "read": "2026-12-21",
+   "note": "TP-Link specifies 9 V/12 V PD/QC for power-bank operation. A 5 V/3 A-only bank falls outside the stated profiles."
+  },
+  {
+   "product": "Anker Nano Power Bank (A1638)",
+   "label": "Example of a port that matches the Beryl 7’s higher-voltage profile",
+   "value": "5 V/3 A or 9 V/3 A on either USB-C output used alone",
+   "source": "https://www.anker.com/products/a1638-10k-45w-power-bank",
+   "source_title": "Anker Nano Power Bank (10K, 45W, Built-In Retractable USB-C Cable) | Anker US",
+   "read": "2026-12-21",
+   "note": "This is a match between maker specifications. When the built-in cable and USB-C socket are both in use, Anker caps them at 15 W and 7.5 W respectively. Both caps are below the 27 W represented by 9 V/3 A."
+  }
+ ],
+ "unsourced": [
+  "Amazon US offer prices for TL-WR3002X, TL-WR3602BE and TR3000. The Amazon checker returned listing titles with no price on 2026-12-21.",
+  "A current purchasable US price for the exact Cudy TR3000 1.0. Cudy’s product page gave the specifications, the Adorama listing did not display a price, and Tech-America marked its TR3000 offer out of stock on 2026-12-21.",
+  "Measured Beryl 7 runtime or sustained draw under USB tethering or storage load from a strictly 5 V/3 A-only bank. GL.iNet’s US product page, user guide and support thread establish the compatibility limit but provide no measurement for that setup."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

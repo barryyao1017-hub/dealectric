@@ -1,0 +1,186 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "E",
+  "why_angle": "The cited NAS Compares review already reports the near-gigabit run. The cited review, maker listing and forum thread leave shoppers without a repeatable OpenVPN test, so this page adds a wired upload and download procedure with a check that DCO is active.",
+  "slug": "near-gigabit-openvpn-dco-ethernet-test",
+  "must": [
+   "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "close to 1,000 Mbps over Ethernet with OpenVPN DCO"
+  ],
+  "products": [],
+  "page": {
+   "title": "Has anyone tested near-gigabit OpenVPN over Ethernet?",
+   "h1": "Has anyone tested close to 1 Gbps over OpenVPN on Ethernet?",
+   "desc": "Rob Andrews reported near-gigabit OpenVPN DCO on the Beryl 7 over Ethernet. See what his test establishes, compare five US travel routers and check your own VPN speed.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes. NAS Compares reviewer Rob Andrews reported that the GL.iNet Beryl 7 (GL-MT3600BE) got close to 1,000 Mbps over Ethernet with OpenVPN DCO. It’s our pick for gigabit-class wired OpenVPN. His review omits the VPN endpoint, traffic direction and router role.</p>",
+   "columns": [
+    [
+     "dco_speed",
+     "GL.iNet OpenVPN DCO rating"
+    ],
+    [
+     "dco_mode",
+     "How DCO engages"
+    ],
+    [
+     "uplink",
+     "Internet sources"
+    ],
+    [
+     "ethernet",
+     "Ethernet ports"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "glinet-beryl-7-gl-mt3600be",
+     "model": "Beryl 7 (GL-MT3600BE)",
+     "cells": {
+      "dco_speed": "Up to 1,000 Mbps, local Ethernet client test",
+      "dco_mode": "Automatic with a compatible profile on supported stock firmware",
+      "uplink": "Ethernet, shared Wi-Fi, USB tethering",
+      "ethernet": "2.5GbE WAN + 2.5GbE LAN"
+     }
+    },
+    {
+     "slug": "gl-inet-mudi-7-gl-e5800",
+     "model": "Mudi 7 (GL-E5800)",
+     "cells": {
+      "dco_speed": "Up to 700 Mbps, client rating",
+      "dco_mode": "Automatic with a compatible profile on supported stock firmware",
+      "uplink": "Built-in 5G with SIM or eSIM, Ethernet, shared Wi-Fi, USB tethering",
+      "ethernet": "1× 2.5GbE, configurable as WAN or LAN"
+     }
+    },
+    {
+     "slug": "gl-inet-slate-ax-gl-axt1800",
+     "model": "Slate AX (GL-AXT1800)",
+     "cells": {
+      "dco_speed": "Up to 560 Mbps, local-network client test",
+      "dco_mode": "Automatic with a compatible profile on supported stock firmware",
+      "uplink": "Ethernet, shared Wi-Fi, USB tethering",
+      "ethernet": "1GbE WAN + 2× 1GbE LAN"
+     }
+    },
+    {
+     "slug": "gl-inet-slate-7-gl-be3600",
+     "model": "Slate 7 (GL-BE3600)",
+     "cells": {
+      "dco_speed": "Up to 385 Mbps, local-network client test",
+      "dco_mode": "Automatic with a compatible profile on supported stock firmware",
+      "uplink": "Ethernet, shared Wi-Fi, USB tethering",
+      "ethernet": "2.5GbE WAN + 2.5GbE LAN"
+     }
+    },
+    {
+     "slug": "glinet-beryl-ax-gl-mt3000",
+     "model": "Beryl AX (GL-MT3000)",
+     "cells": {
+      "dco_speed": "Up to 300 Mbps, Ethernet comparison",
+      "dco_mode": "Automatic with a compatible profile on supported stock firmware",
+      "uplink": "Ethernet, shared Wi-Fi, USB tethering",
+      "ethernet": "2.5GbE WAN + 1GbE LAN"
+     }
+    }
+   ],
+   "after": "<p>OpenVPN Data Channel Offload (DCO) moves tunnel packet processing into the router’s kernel. It matters if you want high OpenVPN speeds from a fast wired connection. GL.iNet’s support list identifies which models have DCO, and the OpenVPN startup log can show whether it engaged for your connection.</p><h2>What the differences mean</h2><p>GL.iNet publishes a single maximum for each model above, without upload and download splits. Its Beryl 7 figure comes from a local Ethernet test with the router acting as the OpenVPN client. The speed differences below use GL.iNet’s ratings.</p><ul><li>Beryl 7 adds 440 Mbps over Slate AX (1,000 − 560 = 440 Mbps).</li><li>Slate AX adds 175 Mbps over Slate 7 (560 − 385 = 175 Mbps).</li><li>Beryl 7 adds 300 Mbps over Mudi 7 (1,000 − 700 = 300 Mbps).</li></ul><table><thead><tr><th>What you need</th><th>Which fits</th></tr></thead><tbody><tr><td>A shot at 900 Mbps or higher over wired OpenVPN</td><td>Beryl 7 at {after:glinet-beryl-7-gl-mt3600be}. It has the highest DCO rating here and a named Ethernet test near that rating.</td></tr><tr><td>A lower-priced router with more than 500 Mbps of rated capacity</td><td>Slate AX at {after:gl-inet-slate-ax-gl-axt1800}. It costs less than the standard Slate 7 and has a higher DCO rating.</td></tr><tr><td>A lower-cost option for a slower uplink</td><td>Beryl AX at {after:glinet-beryl-ax-gl-mt3000}. GL.iNet’s wired DCO comparison puts it at up to 300 Mbps.</td></tr><tr><td>Internet from the router’s own 5G modem</td><td>Mudi 7 at {after:gl-inet-mudi-7-gl-e5800}. The 700 Mbps VPN client rating describes the router’s capacity. Your mobile connection also affects the speed you get.</td></tr></tbody></table><h2>What the Ethernet test tells you</h2><p>Andrews’s February 13, 2026 review identifies Ethernet and OpenVPN DCO and gives an approximate throughput. A separate test on the GL.iNet forum used OpenSpeedTest with the VPN switched off. The forum member Blanched_Almond reported 2.5 Gbps in both directions in that routing test. Dealectric does not test units.</p><p>To check the Beryl 7 on a local network, connect a test computer to its LAN port and put an OpenVPN server you control on the WAN side. Check that both links negotiate at 2.5 Gbps. Set the Beryl 7 up as the OpenVPN client using a compatible TUN profile and a supported cipher such as AES-256-GCM. GL.iNet says DCO engages automatically on supported firmware when the profile qualifies. Its guide gives <code>DCO device tun0 opened</code> as an example of the startup log message to look for.</p><p>Run <code>iperf3</code> from the wired computer to a test host reachable through the tunnel, then repeat with <code>-R</code> to measure the reverse direction. Record each receiver rate with the router firmware, VPN endpoint and DCO log entry. For everyday use, measure upload and download again with your own provider and intended endpoint. The travel uplink and remote endpoint can each limit the speed you see.</p><h2>Not recommended</h2><p>Skip the GL.iNet Slate Plus (GL-A1300) if you’re buying for OpenVPN acceleration. GL.iNet lists that model as unsupported for DCO.</p>",
+   "sources": [
+    [
+     "Rob Andrews’s February 13, 2026 NAS Compares review reports near-1,000 Mbps OpenVPN DCO over Ethernet and leaves the endpoint, direction and router role unspecified. Read 2026-12-21.",
+     "https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/"
+    ],
+    [
+     "GL.iNet Beryl 7 US offer, dual 2.5GbE, local-network client benchmark and wired DCO comparison with Beryl AX. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-mt3600be/"
+    ],
+    [
+     "GL.iNet VPN comparison identifies Beryl 7’s 1,000 Mbps and Mudi 7’s 700 Mbps as OpenVPN DCO client figures. Read 2026-12-21.",
+     "https://www.gl-inet.com/pages/vpn"
+    ],
+    [
+     "GL.iNet Mudi 7 US North America offer, built-in 5G, SIM and eSIM, and configurable 2.5GbE port. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-e5800/"
+    ],
+    [
+     "GL.iNet Slate AX US offer, 560 Mbps local-network client DCO rating and three gigabit ports. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-axt1800/"
+    ],
+    [
+     "GL.iNet Slate 7 US offer, 385 Mbps local-network client DCO rating and two 2.5GbE ports. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-be3600/"
+    ],
+    [
+     "GL.iNet Beryl AX US offer, 2.5GbE WAN and gigabit LAN. The newer wired DCO figure appears on GL.iNet’s Beryl 7 comparison. Read 2026-12-21.",
+     "https://www.gl-inet.com/en-us/products/gl-mt3000/"
+    ],
+    [
+     "GL.iNet DCO guide covers kernel offload, model and firmware support, automatic activation, profile requirements and the startup log. It lists Slate Plus as unsupported. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/"
+    ],
+    [
+     "GL.iNet Beryl 7 manual covers Ethernet, shared Wi-Fi and USB tethering as internet sources. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+    ],
+    [
+     "GL.iNet Mudi 7 manual covers cellular, Ethernet, shared Wi-Fi and USB tethering as internet sources. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-e5800/"
+    ],
+    [
+     "GL.iNet Slate AX manual covers Ethernet, shared Wi-Fi and USB tethering as internet sources. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/"
+    ],
+    [
+     "GL.iNet Slate 7 manual covers Ethernet, shared Wi-Fi and USB tethering as internet sources. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/"
+    ],
+    [
+     "GL.iNet Beryl AX manual covers Ethernet, shared Wi-Fi and USB tethering as internet sources. Read 2026-12-21.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/"
+    ],
+    [
+     "ESnet’s iperf3 manual documents client-to-server throughput testing and the reverse direction flag. Read 2026-12-21.",
+     "https://software.es.net/iperf/invoking.html"
+    ],
+    [
+     "GL.iNet forum member Blanched_Almond reported 2.5 Gbps in both directions through the Beryl 7 using OpenSpeedTest with VPN disabled, post 29. Read 2026-12-21.",
+     "https://forum.gl-inet.com/t/beryl-7-gl-mt3600be-tx-speeds-unstable/67283?page=2"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Exact Beryl 7 OpenVPN DCO upload and download readings, endpoint, firmware and router role were omitted after checking the US maker page, maker datasheet and Andrews’s review. The cited forum thread supplied a VPN-off routing figure instead. Read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/ https://forum.gl-inet.com/t/beryl-7-gl-mt3600be-tx-speeds-unstable/67283?page=2",
+   "The comparison uses five US-listed models with a numerical DCO rating. Opal and Cudy TR3000 1.0 have documented DCO support, but the checked store specifications, firmware notes and named testing did not tie their published OpenVPN speeds to active DCO. Checked 2026-12-21. https://www.gl-inet.com/en-us/products/gl-sft1200/ https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/ https://www.cudy.com/products/tr3000-1-0 https://www.cudy.com/blogs/news/cudy-software-platform-updates https://club.dns-shop.ru/amp/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/",
+   "The Shopify product checker returned HTTP 429 on 2026-12-21. Shopify search matched all five visible US storefront offers, and the page uses the supplied cart-test records for through-link prices."
+  ]
+ },
+ "checked": 36,
+ "changed": [
+  {
+   "where": "page.sources[14]",
+   "was": "Forum URL appeared only in unsourced.",
+   "now": "Added the GL.iNet forum source for Blanched_Almond’s 2.5 Gbps bidirectional VPN-off routing result.",
+   "why": "Post 29 explicitly reports OpenSpeedTest through the Beryl 7 with VPN disabled. Read 2026-12-21. https://forum.gl-inet.com/t/beryl-7-gl-mt3600be-tx-speeds-unstable/67283?page=2"
+  },
+  {
+   "where": "unsourced[1]",
+   "was": "https://club.dns-shop.ru/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/",
+   "now": "https://club.dns-shop.ru/amp/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/",
+   "why": "The original URL was inaccessible. The publisher’s AMP copy loaded and reviewer STNVIDNOYE explicitly stated that the tested TR3000 lacked DCO. Cudy’s firmware notes document subsequent support. Read 2026-12-21. https://club.dns-shop.ru/amp/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/ https://www.cudy.com/blogs/news/cudy-software-platform-updates"
+  },
+  {
+   "where": "unsourced[2]",
+   "was": "The Shopify checker returned HTTP 429 on 2026-12-21. The US storefronts supplied the visible maker offers, and the page uses the supplied cart-test records for through-link prices.",
+   "now": "The Shopify product checker returned HTTP 429 on 2026-12-21. Shopify search matched all five visible US storefront offers, and the page uses the supplied cart-test records for through-link prices.",
+   "why": "Direct product checks returned HTTP 429. Shopify search and the opened US listings agreed on Beryl 7 $129.99, Mudi 7 $419.99, Slate AX $119.99, Slate 7 $159.99 and Beryl AX $98.99. The price comparisons hold. Read 2026-12-21. https://www.gl-inet.com/en-us/products/gl-mt3600be/ https://www.gl-inet.com/en-us/products/gl-e5800/ https://www.gl-inet.com/en-us/products/gl-axt1800/ https://www.gl-inet.com/en-us/products/gl-be3600/ https://www.gl-inet.com/en-us/products/gl-mt3000/"
+  }
+ ],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
