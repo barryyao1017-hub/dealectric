@@ -205,6 +205,19 @@ def main() -> int:
         side["Citation canary"], canary_flag = K.line()
     except Exception as e:  # noqa: BLE001
         side["Citation canary"] = f"not read ({e})"
+    try:   # Barry 12-21: his notes to the review (tools/learnloop/steer.py, growth/learnings/STEERING.md)
+        import steer as S
+        side["Steering"] = S.line()
+    except Exception as e:  # noqa: BLE001
+        side["Steering"] = f"not read ({e})"
+    try:   # the loop's own ChatGPT harvest for H-14/H-15 (tools/learnloop/harvest.py): a batch still to score or to finish
+        hv = sorted((D.ROOT / "growth/learnings/harvest").glob("*/status.json"))
+        mc = D.ROOT
+        wt = sorted((mc.parent if mc.parent.name == "worktrees" else mc / ".claude/worktrees").glob("loopharvest-*/growth/learnings/harvest/*/status.json"))
+        side["Harvest"] = "; ".join(sorted({f"{p.parent.name}: " + (__import__("json").loads(p.read_text()).get("stop_reason") or "running")
+                                            for p in hv + wt})) or "no batch"
+    except Exception as e:  # noqa: BLE001
+        side["Harvest"] = f"not read ({e})"
     errors: list = []
     trend, _ = R.run(a.days, errors)
     today = D.pt_today()

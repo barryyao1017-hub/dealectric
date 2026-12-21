@@ -134,6 +134,12 @@ The loop's review writes orders (`orders.py add`); every run's `sense` takes the
 
 - A cluster with an open order is mapped that run whatever its map's age, up to `DLX_PF_ORDER_MAPS` (default 4) ordered
   clusters a run, before the clusters that are merely due.
+- **Search orders** (kind `search`, Barry 2026-12-21): one exact question the loop's own harvest found open
+  (`tools/learnloop/harvest.py`, experiments H-14 and H-15).
+  - In `sense`, it is gated like a line of its cluster: sourced, ours honestly in the top three, not covered. There is no demand gate, because the harvest is its evidence.
+  - It is queued at the top with the line inside the queue item, so a map rebuild can't drop it.
+  - The build marks the seed `fixed`. The six angles run on the question, the probe list is skipped, and the page is written on that question alone, if the openness check at build time still finds it open.
+  - The order's brief reaches the researchers and the writer. It carries ChatGPT's own search words, the gap, what the slot holders get wrong, the honest picks and the exemplar.
 - **The gates still decide.** An ordered line needs its sources and an honest top three like any line. What changes:
   our own traffic and sales count as its evidence that shoppers ask it (no "asked" or search-suggestion requirement),
   its score is multiplied by `ORDER_BOOST` (3), and `pick` takes ordered lines first, ahead of the 70 / 20 / 10 tier split.
