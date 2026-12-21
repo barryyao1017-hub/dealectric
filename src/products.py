@@ -15562,6 +15562,23 @@ PRODUCTS = [
  "ship_notes": ['2026-12-21: The exact USD listing displayed both Sold out and Add to cart.', '2026-12-21: The listing says US orders ship from a US warehouse in 1–3 business days after processing.'],
  "caveats": ['The listed sale is what brings the Luxury Combo under $500. The maker’s banner says it ends December 30 at 10:00 UTC.', 'In guest mode or when the scanner has yet to be linked to the account, JMStudio requires you to scan a QR code from JMStudio desktop to obtain the calibration file before mobile capture.']},
 
+{"slug": '3dmakerpro-moose-lite-luxury',
+ "brand": '3DMakerpro',
+ "program": 'awin:3dmakerpro',
+ "category": '3d-scanner',
+ "name": '3DMakerpro Moose Lite 3D Scanner with Smart Grip, Luxury Combo',
+ "model": 'Moose Lite Luxury, variant 42127948447813',
+ "url": 'https://store.3dmakerpro.com/products/moose-lite?variant=42127948447813',
+ "price": 413,
+ "verified": '2026-12-21',
+ "specs": [('Typical object size (3DMakerpro)', '15–1,500 mm'), ('Light source', 'Near-infrared structured light'), ('Android requirements (3DMakerpro)', 'Android 10+, at least 4 GB RAM and more than 2 GB free storage, with compatible USB OTG. 3DMakerpro recommends 8 GB RAM.'), ('Mobile workflow', 'Smart Grip included. Capture in JMStudio mobile and transfer the scan to JMStudio desktop for editing and model export.')],
+ "warranty": 'The maker’s warranty policy lists 24 months for the Moose Lite scanner and 12 months for accessories. The product page displays a one-year warranty banner. Both read 2026-12-21.',
+ "returns": 'The maker’s policy lists a 14-calendar-day window for qualifying defects and missing contents and states that specials are excluded from refunds. Read 2026-12-21.',
+ "summary": 'The Luxury Combo includes the Smart Grip for phone capture. The listed sale price is under $500 and the $689 regular price is above it. The maker’s sale banner lists December 30 at 10:00 UTC as the end time.',
+ "fit": 'Smaller objects and phone capture when a computer is available for editing and model export.',
+ "ship_notes": ['The US Shopify product feed listed the exact Luxury variant as available on 2026-12-21. The maker’s Global listing displayed both Sold out and Add to cart.', 'The maker lists dispatch from a US warehouse in 1–3 business days after processing. Read 2026-12-21.'],
+ "caveats": ['The Smart Grip requires a phone that supports USB OTG and third-party OTG cables.', 'JMStudio’s guest and unbound-device workflows require desktop calibration before mobile scanning.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
