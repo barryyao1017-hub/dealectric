@@ -1,0 +1,151 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that with a 3 mm brim all around, the H3C has room for a 314 mm flat disc across multiple tool paths, versus 294 mm across both H2D nozzles and 299 mm across the H2C’s right-side Vortek hotends.",
+ "standout": 2,
+ "standout_why": "MatterHackers comes closest. It gives the H2C’s mode-specific dimensions and flags the H3C’s prime tower. The Printer Review gives the H2D’s dual-nozzle dimensions, and Bambu Lab’s launch article gives the H3C’s build envelope. Beam & Scan, Trendy Tech Tribe and First Layer Lab compare build dimensions. Nozzle Notes and BambuHub focus on pricing. None of those eight opened pages calculates the brim-adjusted part size across nozzle paths. All eight were read on 2026-12-21. [MatterHackers](https://www.matterhackers.com/articles/comparison-guide-which-bambu-lab-3d-printer-is-right-for-me) · [The Printer Review](https://theprinterreview.com/guides/bambu-lab-3d-printer-lineup-explained) · [Bambu Lab H3C launch](https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/) · [Beam & Scan](https://beamandscan.com/bambu-lab-3d-printers/) · [Trendy Tech Tribe](https://trendytechtribe.com/picks/which-bambu-lab) · [First Layer Lab](https://firstlayerlab.com/bambu-lab-3d-printers/) · [Nozzle Notes](https://nozzlenotes.com/articles/printers/bambu-lab-holiday-sale-2026) · [BambuHub](https://bambuhub.net/bambu-price-tracking)",
+ "decides": "A flat 310 mm disc with a 3 mm brim needs 316 mm across. If multiple dedicated filament paths must reach that full footprint, the H3C is the only candidate that clears the geometric screen. The H2D and H2C still make sense when the second material stays within their shared reach. For a single-nozzle job of the same size, the A2L and H2S both clear the screen. The H3C example is a calculated layout, with final fit depending on the actual supports and prime tower in Bambu Studio.",
+ "candidates": [
+  "Bambu Lab A1 mini",
+  "Bambu Lab A1",
+  "Bambu Lab A2L",
+  "Bambu Lab P1S",
+  "Bambu Lab P2S",
+  "Bambu Lab X2D",
+  "Bambu Lab P3C",
+  "Bambu Lab H2S",
+  "Bambu Lab H2D",
+  "Bambu Lab H2C",
+  "Bambu Lab H3C"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab A1 mini",
+   "label": "Flat disc diameter with a 3 mm brim, single nozzle",
+   "value": "174 mm",
+   "source": "https://cdn1.bambulab.com/documentation/quick-start-f507128172bdf/Quick%20start%20guide%20-%20A1%20mini-EN.pdf#page=14",
+   "source_title": "Bambu Lab A1 mini Quick Start Guide",
+   "read": "2026-12-21",
+   "note": "min(180, 180) − 2 × 3 = 174 mm. This is the geometric limit before supports, a prime tower or other slicer reservations."
+  },
+  {
+   "product": "Bambu Lab A1",
+   "label": "Flat disc diameter with a 3 mm brim, single nozzle",
+   "value": "250 mm",
+   "source": "https://blog.bambulab.com/best-3d-printer-for-beginners/",
+   "source_title": "Best 3D Printer for Beginners: a Complete Guide",
+   "read": "2026-12-21",
+   "note": "min(256, 256) − 2 × 3 = 250 mm."
+  },
+  {
+   "product": "Bambu Lab A2L",
+   "label": "Flat disc diameter with a 3 mm brim, single nozzle",
+   "value": "314 mm",
+   "source": "https://blog.bambulab.com/bambu-lab-a2l-creative-playground-extra-large/?erid=2VfnxyDtvoo",
+   "source_title": "Bambu Lab A2L - Creative Playground. Extra Large.",
+   "read": "2026-12-21",
+   "note": "min(330, 320) − 2 × 3 = 314 mm."
+  },
+  {
+   "product": "Bambu Lab P1S",
+   "label": "Flat disc diameter with a 3 mm brim, single nozzle",
+   "value": "250 mm",
+   "source": "https://cdn1.bambulab.com/documentation/quick-start-59b0cefdc0fc4/P1S/English%20version-Quick%20Start%20Guide%20for%20P1S.pdf#page=14",
+   "source_title": "Bambu Lab P1S Quick Start Guide",
+   "read": "2026-12-21",
+   "note": "min(256, 256) − 2 × 3 = 250 mm. The centered circular footprint clears the excluded corner in the [Bambu Studio P1S 0.4 mm profile](https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20P1S%200.4%20nozzle.json), read 2026-12-21."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Flat disc diameter with a 3 mm brim, single nozzle",
+   "value": "250 mm",
+   "source": "https://blog.bambulab.com/the-icon-redefined-meet-the-p2s-a-completely-reengineered-version-of-the-ultra-productive-p1-series/",
+   "source_title": "The Icon Redefined: meet the P2S",
+   "read": "2026-12-21",
+   "note": "min(256, 256) − 2 × 3 = 250 mm."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Flat disc diameter with a 3 mm brim, both nozzles reaching the full footprint",
+   "value": "229.5 mm",
+   "source": "https://blog.bambulab.com/xcellence-made-simple-bambu-lab-presents-the-x2d/",
+   "source_title": "Xcellence made simple - Bambu Lab presents the X2D",
+   "read": "2026-12-21",
+   "note": "min(235.5, 256) − 2 × 3 = 229.5 mm. The main-nozzle-only limit is min(256, 256) − 2 × 3 = 250 mm."
+  },
+  {
+   "product": "Bambu Lab P3C",
+   "label": "Flat disc diameter with a 3 mm brim, dedicated PrintTools",
+   "value": "250 mm",
+   "source": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+   "source_title": "Bambu Lab P3C brings home its H3C technology at half the price",
+   "read": "2026-12-21",
+   "note": "min(256, 256) − 2 × 3 = 250 mm before reserving room for the prime tower."
+  },
+  {
+   "product": "Bambu Lab H2S",
+   "label": "Flat disc diameter with a 3 mm brim, single nozzle",
+   "value": "314 mm",
+   "source": "https://blog.bambulab.com/h2s-the-ultimate-single-nozzle-3d-printer-now-bigger-than-ever/",
+   "source_title": "H2S the Ultimate Single-Nozzle 3D Printer Now Bigger Than Ever",
+   "read": "2026-12-21",
+   "note": "min(340, 320) − 2 × 3 = 314 mm."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Flat disc diameter with a 3 mm brim, both nozzles reaching the full footprint",
+   "value": "294 mm",
+   "source": "https://cdn1.bambulab.com/documentation/h2d/en/H2D_Laser_Full_Combo_20250305.pdf#page=34",
+   "source_title": "Bambu Lab H2D Laser Full Combo, specifications",
+   "read": "2026-12-21",
+   "note": "min(300, 320) − 2 × 3 = 294 mm in the shared zone. The single-nozzle limit is min(325, 320) − 2 × 3 = 314 mm."
+  },
+  {
+   "product": "Bambu Lab H2C",
+   "label": "Flat disc diameter with a 3 mm brim, fixed left nozzle and right Vortek hotends",
+   "value": "294 mm",
+   "source": "https://csm.bblcdn.com/hub/eff78da43720461787dc8bbe5fa0372d.pdf#page=91",
+   "source_title": "Bambu Lab H2C 3D Printing User Manual, Large Volume Printing",
+   "read": "2026-12-21",
+   "note": "min(325 − 25, 320) − 2 × 3 = 294 mm using the manual’s shared XY coordinates."
+  },
+  {
+   "product": "Bambu Lab H2C",
+   "label": "Flat disc diameter with a 3 mm brim, right-side Vortek hotends only",
+   "value": "299 mm",
+   "source": "https://csm.bblcdn.com/hub/eff78da43720461787dc8bbe5fa0372d.pdf#page=91",
+   "source_title": "Bambu Lab H2C 3D Printing User Manual, Large Volume Printing",
+   "read": "2026-12-21",
+   "note": "min(330 − 25, 320) − 2 × 3 = 299 mm. The [Vortek section of the same manual](https://csm.bblcdn.com/hub/eff78da43720461787dc8bbe5fa0372d.pdf#page=78), read 2026-12-21, places the swappable induction hotends on the right."
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "Flat disc diameter with a 3 mm brim, dedicated PrintTools",
+   "value": "314 mm",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20H3C%200.4%20nozzle.json",
+   "source_title": "Bambu Studio H3C 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "min(330, 320) − 2 × 3 = 314 mm before reserving room for the prime tower."
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "Example clearance between a brimmed 310 mm disc and a corner prime tower",
+   "value": "15.3 mm",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20H3C%200.4%20nozzle.json",
+   "source_title": "Bambu Studio H3C 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "√[(165 − 40)² + (160 − 40)²] − (155 + 3) = 15.3 mm. Assumes a centered disc and a hypothetical 35 × 35 mm total tower footprint inset 5 mm from the adjacent bed edges. Actual tower and support footprints depend on the slice."
+  }
+ ],
+ "unsourced": [
+  "Exact US store prices, sale end date, stock, dispatch dates and configuration totals on 2026-12-21. The maker’s US product and sale pages did not load. The prescribed storecheck searches and product lookups returned HTTP 404 or 429, including the X2D variant link and an alternate H3C store URL. Earlier prices were omitted.",
+  "The cited H3C YouTube launch video could not be opened through its watch, short-link or embed URLs on 2026-12-21. The comparison covers the eight accessible result pages and the maker’s written launch article.",
+  "A matched print or slice of the specific 310 mm disc with its supports and prime tower. Bambu Lab’s published dimensions, the stock H3C profile and Denise Bertacchi’s Tom’s Hardware review were checked on 2026-12-21. The layout is a geometric calculation. https://www.tomshardware.com/3d-printing/bambu-lab-h3c-3d-printer-review"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

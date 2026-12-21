@@ -1,0 +1,172 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "A",
+  "why_angle": "The cited clamp review gives individual readings and rounded averages. Recomputing from the individual readings puts two holes over the cutoff at +0.104 mm and +0.060 mm and puts the third inside it at +0.046 mm, where subtracting the published rounded averages makes it look exactly on the limit.",
+  "slug": "3d-scanner-0-05-mm-bolt-hole-fit",
+  "must": [
+   "Pick the Mole for overall shape",
+   "0.104 mm and 0.060 mm"
+  ],
+  "products": [],
+  "page": {
+   "title": "Is a 3D scanner accurate enough for bolt holes that must fit within 0.05 mm?",
+   "h1": "Is a 3D scanner accurate enough for bolt holes that must fit within 0.05 mm?",
+   "desc": "Two of three holes in a clamp printed from a Mole scan missed the 0.05 mm diameter limit. See the measured differences and how to copy a bolt pattern that fits.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> The 3DMakerpro Mole alone is too risky for bolt holes that must fit within 0.05 mm. In 3D Printing Industry’s clamp test, two mean diameters grew by 0.104 mm and 0.060 mm after scanning and printing. Pick the Mole for overall shape and measure the holes directly.</p>",
+   "columns": [
+    [
+     "test",
+     "Published test result"
+    ],
+    [
+     "accuracy",
+     "Maker-rated accuracy"
+    ],
+    [
+     "resolution",
+     "Maker-rated resolution"
+    ],
+    [
+     "object_size",
+     "Typical object size (maker)"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "3dmakerpro-mole-3d-scanner",
+     "model": "3DMakerpro Mole Standard",
+     "cells": {
+      "test": "+0.104 mm and +0.060 mm on two of three printed hole diameters (3D Printing Industry)",
+      "accuracy": "0.05 mm",
+      "resolution": "0.10 mm",
+      "object_size": "15–1,500 mm"
+     }
+    },
+    {
+     "slug": "3dmakerpro-seal-lite-3d-scanner",
+     "model": "3DMakerpro Seal Lite Standard",
+     "cells": {
+      "test": "Captured ceramic figurine detail, with harder tracking than the Seal (Fabbaloo)",
+      "accuracy": "0.02 mm",
+      "resolution": "0.07 mm",
+      "object_size": "10–300 mm"
+     }
+    },
+    {
+     "slug": "3dmakerpro-moose-lite-3d-scanner",
+     "model": "3DMakerpro Moose Lite Standard",
+     "cells": {
+      "test": "Needed a rescan to fill a gap between a figurine’s feet (Fabbaloo)",
+      "accuracy": "0.05 mm",
+      "resolution": "0.10 mm",
+      "object_size": "15–1,500 mm"
+     }
+    },
+    {
+     "slug": "3dmakerpro-seal-3d-scanner",
+     "model": "3DMakerpro Seal Standard",
+     "cells": {
+      "test": "−0.16 mm on one axis of a scanned reference block (3D Printing Industry)",
+      "accuracy": "0.01 mm",
+      "resolution": "0.05 mm",
+      "object_size": "10–300 mm"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>Use 0.05 mm as the cutoff if that is how far the finished hole diameter may vary from the original. It is also the Mole’s advertised accuracy, so the four scanners above clear that first screen on 3DMakerpro’s ratings, while the Fox at 0.07 mm and the Lynx at 0.10 mm fall outside it.</p><p>Recalculating the means from the five readings per hole on each part gives these printed-copy minus original differences.</p><ul><li>Large left hole — 49.978 mm − 49.874 mm = <strong>+0.104 mm</strong>, over the limit.</li><li>Large right hole — 49.970 mm − 49.924 mm = <strong>+0.046 mm</strong>, inside the limit on mean diameter.</li><li>Medium hole — 40.022 mm − 39.962 mm = <strong>+0.060 mm</strong>, over the limit.</li></ul><table><thead><tr><th>What you need</th><th>What fits</th></tr></thead><tbody><tr><td>Copy a bolt pattern within 0.05 mm</td><td>Measure the diameters and locations on the original, rebuild the holes in CAD and inspect the finished part.</td></tr><tr><td>Capture overall shape on a 15–1,500 mm object</td><td>Mole Standard. It costs less than Moose Lite Standard through the listed offers and shares its rated accuracy, resolution and typical object range.</td></tr><tr><td>Capture fine detail on a 10–300 mm object</td><td>Seal Lite for the lower-priced kit. The full Seal has the finer rated resolution at 0.05 mm.</td></tr></tbody></table><p>Simply 3D Supply listed the full Seal at $244 on 2026-12-21, with shipping calculated at checkout. The Seal row shows the maker’s offer. The maker lists its Seal, Seal Lite and Moose Lite Christmas prices through December 30 at 10:00 UTC.</p><h2>What the motorcycle-clamp test measured</h2><p>Timur Kuznetsov’s team at 3D Printing Industry applied texture spray to a shiny metal motorcycle triple clamp, made three scans in Fine quality and Geometry mode, then printed the model. They measured the holes on the metal original and the printed copy. The differences cover scanning, mesh processing and printing together. The test reported diameters only, so even the right hole’s +0.046 mm tells you nothing about where its center landed.</p><p>3DMakerpro’s scanner comparison defines accuracy as a single-frame lab measurement and lists resolution separately. On the Mole, the maker lists 0.10 mm resolution. When you join multiple views, JMStudio aligns the scans and fuses the point clouds into a mesh. Its repair feature can fill openings in that mesh. If an opening matters to the fit, use the scan for the surrounding shape and build the hole from physical measurements.</p><h2>Not recommended</h2><p>Skip a scan-only workflow for a bolt pattern with a 0.05 mm fit requirement. Even with the full Seal, Alex Tyrer-Jones’s team at 3D Printing Industry measured a 0.16 mm shortfall on one axis of a turntable scan of a 15 × 20 × 25 mm reference block. For the bolt pattern, use a calibrated coordinate measuring machine or a metrology shop to measure hole diameters and centers relative to the mating face and other reference features. Use those dimensions in CAD and check the same features on the finished copy. Dealectric does not test units.</p>",
+   "sources": [
+    [
+     "Timur Kuznetsov, 3D Printing Industry. Triple-clamp reference, spray, scan settings and five diameter readings per hole on each part. Read 2026-12-21.",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/"
+    ],
+    [
+     "3DMakerpro Mole Standard US listed price, accuracy, resolution and typical object range. Read 2026-12-21.",
+     "https://store.3dmakerpro.com/products/mole"
+    ],
+    [
+     "3DMakerpro Seal Lite Standard US listed price, sale end, accuracy, resolution and typical object range. Read 2026-12-21.",
+     "https://store.3dmakerpro.com/products/seal-lite"
+    ],
+    [
+     "3DMakerpro Moose Lite Standard US listed price, sale end, accuracy, resolution and typical object range. Read 2026-12-21.",
+     "https://store.3dmakerpro.com/products/moose-lite?variant=42127948382277"
+    ],
+    [
+     "3DMakerpro Seal Standard US listed price, sale end, accuracy, resolution and typical object range. Read 2026-12-21.",
+     "https://store.3dmakerpro.com/products/seal"
+    ],
+    [
+     "3DMakerpro’s single-frame lab definition and the Fox and Lynx accuracy ratings. Read 2026-12-21.",
+     "https://store.3dmakerpro.com/collections/christmas-sale"
+    ],
+    [
+     "Kerry Stevenson, Fabbaloo. Comparative figurine capture and tracking on the Seal Lite and Seal. Read 2026-12-21.",
+     "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-seal-3d-scanner-part-3"
+    ],
+    [
+     "Kerry Stevenson, Fabbaloo. Moose Lite figurine scan coverage and rescan. Read 2026-12-21.",
+     "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-moose-lite-3d-scanner-part-2"
+    ],
+    [
+     "Alex Tyrer-Jones, 3D Printing Industry. Full Seal turntable scan against a reference block. Read 2026-12-21.",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-seal-an-affordable-user-friendly-and-high-quality-3d-scanner-228206/"
+    ],
+    [
+     "Simply 3D Supply’s US Seal offer and checkout shipping note. Read 2026-12-21.",
+     "https://simply3dsupply.com/products/3dmakerpro-seal-3d-scanner"
+    ],
+    [
+     "Simply 3D Supply’s eBay listing corroborating the new full Seal variant and US-dollar price. Read 2026-12-21.",
+     "https://www.ebay.com/itm/397970468389"
+    ],
+    [
+     "3DMakerpro JMStudio desktop guide. Scan alignment, mesh fusion and gap repair. Read 2026-12-21.",
+     "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html"
+    ],
+    [
+     "Physikalisch-Technische Bundesanstalt guide to inspecting functional hole patterns relative to datum features. Read 2026-12-21.",
+     "https://oar.ptb.de/files/download/681c518053218de84f08e6c6#page=5"
+    ],
+    [
+     "Ngo and colleagues’ hole-diameter measurement study using a coordinate measuring machine and other methods. Read 2026-12-21.",
+     "https://journals.sagepub.com/doi/full/10.1177/1687814017717183"
+    ]
+   ]
+  },
+  "unsourced": [
+   "Mole mesh-only hole error, hole-center deviations, marker use and the diameter instrument for the triple-clamp run. The review specifies the spray, settings and original-versus-print measurements. Read 2026-12-21. https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "Model-specific volumetric accuracy or ISO 10360-13 acceptance data for the Mole. Checked the maker’s US specifications, JMStudio guide and the published clamp test on 2026-12-21. https://store.3dmakerpro.com/products/mole https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/",
+   "Exact kit inventory for Seal Lite, Moose Lite, Seal and Simply 3D Supply’s Seal, and firm dispatch dates. On 2026-12-21, the maker pages displayed both purchase and sold-out labels. Shopify’s exact-product lookup reported Mole Standard available. Exact-product lookups for the other three maker listings and Simply 3D Supply returned HTTP 429. Store search reported availability at product level. The seller’s eBay listing was independently re-read and showed the new full Seal selected at US $244. https://store.3dmakerpro.com/products/mole https://store.3dmakerpro.com/products/seal-lite https://store.3dmakerpro.com/products/moose-lite?variant=42127948382277 https://store.3dmakerpro.com/products/seal https://simply3dsupply.com/products/3dmakerpro-seal-3d-scanner https://www.ebay.com/itm/397970468389"
+  ]
+ },
+ "checked": 40,
+ "changed": [
+  {
+   "where": "page.after",
+   "was": "JMStudio aligns and fuses them before producing a mesh.",
+   "now": "JMStudio aligns the scans and fuses the point clouds into a mesh.",
+   "why": "The desktop guide describes fusion as the operation that produces the mesh. Read 2026-12-21. https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html"
+  },
+  {
+   "where": "page.sources[10][0]",
+   "was": "Read by the category researcher 2026-12-21.",
+   "now": "Read 2026-12-21.",
+   "why": "The exact eBay listing opened through eBay’s results page and showed Simply 3D Supply, new condition, Seal selected and US $244.00. Read 2026-12-21. https://www.ebay.com/itm/397970468389"
+  },
+  {
+   "where": "unsourced[2]",
+   "was": "Exact kit inventory and firm dispatch dates. On 2026-12-21, the maker pages displayed both purchase and sold-out labels, and Shopify’s exact-product lookups returned HTTP 429. Store search reported availability at product level. The composition-stage browser could open the Simply 3D Supply page but could not reopen the seller’s eBay item, so the exact eBay variant corroboration comes from the category researcher’s dated read.",
+   "now": "Exact kit inventory for Seal Lite, Moose Lite, Seal and Simply 3D Supply’s Seal, and firm dispatch dates. On 2026-12-21, the maker pages displayed both purchase and sold-out labels. Shopify’s exact-product lookup reported Mole Standard available. Exact-product lookups for the other three maker listings and Simply 3D Supply returned HTTP 429. Store search reported availability at product level. The seller’s eBay listing was independently re-read and showed the new full Seal selected at US $244.",
+   "why": "On 2026-12-21, storecheck and the opened product pages supported Mole $194, Seal Lite $215, Moose Lite $239, Seal $419 and Simply 3D Supply Seal $244. Exact Shopify variant availability for the latter four was not re-read: HTTP 429. The Mole variant lookup and eBay listing both succeeded. https://store.3dmakerpro.com/products/mole https://store.3dmakerpro.com/products/seal-lite https://store.3dmakerpro.com/products/moose-lite?variant=42127948382277 https://store.3dmakerpro.com/products/seal https://simply3dsupply.com/products/3dmakerpro-seal-3d-scanner https://www.ebay.com/itm/397970468389"
+  }
+ ],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

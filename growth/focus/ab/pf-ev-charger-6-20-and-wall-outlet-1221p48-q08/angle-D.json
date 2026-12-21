@@ -1,0 +1,150 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that VEVOR’s 28 ft EV-B06-US003A skips 12 A in its current selector, while its 25 ft EV-ACS1602U/K3 is rated for 12 A at 120 V and 16 A at 240 V.",
+ "standout": 3,
+ "standout_why": "The saved answer names the 28 ft VEVOR as its budget option and gives 12 A as the general household charging rate. The J+ 6-20 adapter page and Tesla Gen 2 manual document how their own adapters set current. The DEWALT manual and Webasto spec sheet give their own voltage-specific ratings. The Lectron Explorer page specifies a 14-50 plug for 240 V. None gives the VEVOR model distinction. VEVOR’s US listings and the EV-B06-US003A manual establish that distinction. The cited ACT News TurboCord PDF was inaccessible, so I used the mirrored Webasto spec sheet.",
+ "decides": "For a shopper who wants the full 12 A from a suitable 15 A household circuit, the VEVOR model number changes the pick. The 28 ft model’s highest documented manual setting within the 12 A ceiling is 10 A. The 25 ft LCD J1772 model has a maker-documented 12 A rating on 120 V and reaches 16 A on 240 V through its 6-20 plug. For a NACS car, Tesla documents automatic current selection with the matching Gen 2 adapters. EVDANCE’s Flux Wi-Fi instructions tell the user to select the current before connecting the car.",
+ "candidates": [
+  "VEVOR EV-B06-US003A",
+  "VEVOR EV-ACS1602U/K3",
+  "EVDANCE Level 1 & 2 J1772 12/16 A",
+  "EVDANCE Flux NACS 12/16 A ETL Listed / Wifi-Enabled",
+  "Tesla Mobile Connector Gen 2",
+  "DEWALT DXPAEV016",
+  "ELEGRP Flexible Level 1–2 J1772 16 A",
+  "J+ BOOSTER 2 Dual Traveler",
+  "Webasto TurboCord Dual 23076-020",
+  "Lectron Explorer Portable NACS 24 A and 40 A"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Continuous EV charging current on the two circuit ratings",
+   "value": "12 A on 15 A and 16 A on 20 A",
+   "source": "https://www.energy.gov/cmei/femp/articles/electric-vehicle-supply-equipment-infrastructure-federal-fleet-training",
+   "source_title": "Electric Vehicle Supply Equipment Infrastructure – Federal Fleet Training",
+   "read": "2026-12-21",
+   "note": "The US Department of Energy gives a breaker rating of at least 125% of the EVSE maximum load. Dividing 15 A and 20 A by 1.25 gives the respective ceilings. Apply these figures to the verified circuit rating."
+  },
+  {
+   "product": "VEVOR EV-B06-US003A",
+   "label": "Exact 28 ft model and outlet fit",
+   "value": "28 ft, J1772, NEMA 6-20 at 240 V and included 5-15 adapter at 120 V",
+   "source": "https://www.vevor.com/portable-ev-charger-c_11497/vevor-level-1-2-portable-ev-charger-16-amp-120v-or-240v-electric-vehicle-charger-with-28-foot-charging-cable-nema-6-20p-plug-nema-5-15-adapter-plug-in-home-ev-charging-station-for-sae-j1772-evs-p_010981245345?requestId=6afd302040e510d8e19968f3",
+   "source_title": "VEVOR Level 1+2 Portable EV Charger, 16 Amp, 28-Foot",
+   "read": "2026-12-21",
+   "note": "VEVOR identifies the exact model and lists the same four selectable currents as its manual."
+  },
+  {
+   "product": "VEVOR EV-B06-US003A",
+   "label": "Manual current selector",
+   "value": "8 A, 10 A, 13 A or 16 A",
+   "source": "https://device.report/m/30a37a546dec3336102169766059d29f33f61be78e1ddc6d5296ab7214af8748",
+   "source_title": "VEVOR AC EV Charger User Manual, EV-B06-US003A and EV-B06-US003B",
+   "read": "2026-12-21",
+   "note": "The maker’s button sequence skips 12 A. On a suitable 15 A circuit, 10 A is the highest documented selectable setting within the 12 A ceiling. This is a comparison of settings, with no measurement of actual vehicle draw."
+  },
+  {
+   "product": "VEVOR EV-ACS1602U/K3",
+   "label": "Exact 25 ft LCD model and outlet-specific ratings",
+   "value": "12 A at 120 V and 16 A at 240 V",
+   "source": "https://www.vevor.com/portable-ev-charger-c_11497/level-1-2-ev-charger-portable-charger-16a-adjustable-current-120v-240v-with-lcd-p_010847795961",
+   "source_title": "VEVOR Level 1 and 2 EV Charger – 16A, 25ft Cable, 120-240V",
+   "read": "2026-12-21",
+   "note": "VEVOR identifies the J1772 LCD model with a direct 6-20 plug and included 5-15 adapter. The maker’s Q&A gives 12 A as the 120 V maximum."
+  },
+  {
+   "product": "VEVOR EV-ACS1602U/K3",
+   "label": "US store price for the J1772 LCD selection",
+   "value": "$128.90 USD",
+   "source": "https://www.vevor.com/category-c_10000/product-p_010847795961",
+   "source_title": "VEVOR Level 1 and 2 EV Charger – 16A, 25ft Cable, 120-240V",
+   "read": "2026-12-21",
+   "note": "The selected listing displayed both an in-stock label and a destination restriction. Delivery availability was unresolved."
+  },
+  {
+   "product": "EVDANCE Flux NACS 12/16 A ETL Listed / Wifi-Enabled",
+   "label": "Outlet-specific current and manual selection",
+   "value": "12 A at 120 V via the included 5-15 adapter and 16 A at 240 V via the direct 6-20 plug",
+   "source": "https://www.evdances.com/products/evdance-flux-level-1-nema-5-15-plug-12a-nacs-portable-ev-charger",
+   "source_title": "EVDANCE Flux Level 1 & 2 NEMA 5-15 Plug NACS Portable EV Charger 12A/16A",
+   "read": "2026-12-21",
+   "note": "EVDANCE tells the user to select current with the A button before connecting the vehicle. The named ETL Listed / Wifi-Enabled selection displayed $139.95 USD, with a Christmas deal banner ending December 28. This was the advertised price."
+  },
+  {
+   "product": "EVDANCE Level 1 & 2 J1772 12/16 A",
+   "label": "Advertised outlet pairing and conflicting specification table",
+   "value": "12 A at 120 V with 5-15 and 16 A at 240 V with 6-20 in the product description and FAQ",
+   "source": "https://www.evdances.com/collections/nema-5-15/products/evdance-portable-tesla-level-1-ev-charger-110v-240v-16-amp-nema-5-15-6-20?variant=52928086835522",
+   "source_title": "EVDANCE Level 1&2 EV Charger NEMA 5-15 J1772 Portable Dual Plug In – 12/16A",
+   "read": "2026-12-21",
+   "note": "Variant URL 52928086835522 displayed $139.95 USD and a Christmas deal banner ending December 28. The same page’s lower specification table lists 15 A and a 5-20 plug for Level 1. The conflict prevents treating the listing alone as proof of how the charger imposes a 12 A limit."
+  },
+  {
+   "product": "Tesla Mobile Connector Gen 2",
+   "label": "Automatic current limit by attached adapter",
+   "value": "12 A with 5-15 at 120 V and 16 A with 6-20 at 240 V",
+   "source": "https://digitalassets.tesla.com/tesla-contents/image/upload/gen-2-mobile-connector-owners-manual.pdf",
+   "source_title": "Tesla Gen 2 Mobile Connector Owner’s Manual, North America",
+   "read": "2026-12-21",
+   "note": "Tesla says the controller detects the attached adapter and sets the corresponding current draw. The NEMA 6-20 is an accessory in the Gen 2 adapter line."
+  },
+  {
+   "product": "DEWALT DXPAEV016",
+   "label": "Voltage detection and rated current",
+   "value": "12 A at 120 V and 16 A at 240 V",
+   "source": "https://images.thdstatic.com/catalog/pdfImages/d5/d535d82e-4dd7-41bf-b5cb-ac53fed8f7f7.pdf#page=5",
+   "source_title": "DEWALT DXPAEV016 16 Amp Portable Vehicle Charger Instruction Manual",
+   "read": "2026-12-21",
+   "note": "The manual documents automatic outlet-voltage detection. Its specification table pairs the two voltages with their rated currents."
+  },
+  {
+   "product": "ELEGRP Flexible Level 1–2 J1772 16 A",
+   "label": "Preset current by charging mode",
+   "value": "12 A at 120 V and 16 A at 240 V",
+   "source": "https://store.elegrp.com/products/portable-ev-charger-16a-j1772",
+   "source_title": "ELEGRP Flexible Level 1-2 J1772 EV Portable Charger with Dual Plug",
+   "read": "2026-12-21",
+   "note": "ELEGRP’s FAQ describes preset amperage. Its product description gives 1.44 and 3.84 for the two modes with an energy-unit typo. The published ECP24-16F0-01 guide gives 12 A and 16 A explicitly. https://manuals.plus/asin/B0DY7TT3VD"
+  },
+  {
+   "product": "J+ BOOSTER 2 Dual Traveler",
+   "label": "Automatic current limit by attached adapter",
+   "value": "12 A at 120 V with 5-15 and 16 A at 240 V with 6-20",
+   "source": "https://jplusbooster.com/products/j-booster-2-nema-6-20-adapter",
+   "source_title": "J+ Americas NEMA 6-20 Adapter for EV Charging",
+   "read": "2026-12-21",
+   "note": "J+ states that the BOOSTER 2 detects the adapter type automatically. Its 5-15 page gives the 12 A rating. https://jplusbooster.com/products/j-booster-2-nema-5-15-adapter"
+  },
+  {
+   "product": "Webasto TurboCord Dual 23076-020",
+   "label": "Continuous current by supply voltage",
+   "value": "12 A at 120 V and 16 A at 240 V",
+   "source": "https://di-uploads-pod5.s3.us-east-1.amazonaws.com/currentautomotive1/uploads/2019/07/TurboCord-Specifications.pdf",
+   "source_title": "Webasto TurboCord Portable Electric Vehicle Charger Technical Specifications",
+   "read": "2026-12-21",
+   "note": "These are the Dual model’s ratings. Its quick-start guide shows the bare module for the 5-15 outlet and the snap-on adapter for the 6-20 outlet. https://manualzz.com/doc/53090579/webasto-23076-020-turbocord-dual-120-and-240-volt-16-amp-..."
+  },
+  {
+   "product": "Lectron Explorer Portable NACS 24 A and 40 A",
+   "label": "Manufacturer-supplied 240 V plug",
+   "value": "NEMA 14-50 at 240 V and NEMA 5-15 at 120 V",
+   "source": "https://ev-lectron.com/products/lectron-explorer-portable-level-1-2-tesla-nacs-ev-charger-120v-240v-adjustable-current-nema-5-15-14-50?_fid=9513bb59e&_pos=2&_ss=c",
+   "source_title": "Lectron Explorer Portable Level 1 & 2 Tesla NACS EV Charger",
+   "read": "2026-12-21",
+   "note": "Lectron names the same included plug pair for both variants. The supplied 240 V plug does not fit the shopper’s 6-20 outlet."
+  }
+ ],
+ "unsourced": [
+  "An automatic 12 A clamp or retained current setting for VEVOR EV-B06-US003A after moving from 240 V to 120 V. I checked the exact US listing, two revisions of the maker’s manual and searched for a named test that measured the switchover.",
+  "An automatic 12 A clamp for the exact EVDANCE Flux ETL Listed / Wifi-Enabled selection, and a manufacturer manual tying EV-100-0156 to the current J1772 offer. I checked both US listings, EVDANCE’s manual index and review coverage. The Flux variant-specific URL did not load, and Shopify storecheck returned HTTP 429. The US product page displayed the named Wi-Fi selection and its advertised price.",
+  "A current new-US price and stock for Webasto TurboCord Dual 23076-020, and a readable exact new-offer price for DEWALT DXPAEV016 at Home Depot or Amazon. The Home Depot listing did not open and amzcheck returned no price for the related DEWALT offers."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

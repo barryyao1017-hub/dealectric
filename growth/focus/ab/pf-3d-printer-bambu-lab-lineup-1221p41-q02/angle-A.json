@@ -1,0 +1,96 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the H2D already uses two nozzle diameters at different layer heights in separate regions of the same part in public Bambu Studio 2.9.2.",
+ "standout": 2,
+ "standout_why": "The Printer Review and Beam & Scan describe the H2D as a dual-nozzle printer. MatterHackers explains its two-material printing and explicitly compares mixed nozzle sizes on the H3C and H2C, but omits shipped H2D support. Bambu's H3C launch article describes the H2D feature as forthcoming. Trendy Tech Tribe, First Layer Lab, the Nozzle Notes holiday article and the BambuHub price tracker omit the H2D release. Nozzle Notes covers it in a separate software article outside the saved results. Pages read 2026-12-21. https://theprinterreview.com/guides/bambu-lab-3d-printer-lineup-explained https://beamandscan.com/bambu-lab-3d-printers/ https://www.matterhackers.com/articles/comparison-guide-which-bambu-lab-3d-printer-is-right-for-me https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/ https://trendytechtribe.com/picks/which-bambu-lab https://firstlayerlab.com/bambu-lab-3d-printers/ https://nozzlenotes.com/articles/printers/bambu-lab-holiday-sale-2026 https://bambuhub.net/bambu-price-tracking https://nozzlenotes.com/articles/software/bambu-studio-2-9-2-whats-new",
+ "decides": "Pick the H2D if you need an actively heated chamber and two nozzle diameters for detail and bulk on one part, and the job fits within its 300 mm shared nozzle width. If the part fits the P3C and needs no active chamber heat, compare the standard P3C Combo with one different-diameter hotend added. Its five supplied tools can already run the job once one has a different bore. Read 2026-12-21. https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.62 https://cdn1.bambulab.com/documentation/h2d/en/H2D_Laser_Full_Combo_20250305.pdf#page=34 https://blog.bambulab.com/bambu-lab-launches-h2d-to-rethink-personal-manufacturing/ https://forum.bambulab.com/t/bambu-lab-p3c-is-here-tool-changer-now-standard/263276 https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/ https://cnckitchen.com/blog/bambu-lab-p3c-review",
+ "candidates": [
+  "Bambu Lab A1 mini",
+  "Bambu Lab A1",
+  "Bambu Lab A2L",
+  "Bambu Lab P1S",
+  "Bambu Lab P2S",
+  "Bambu Lab X2D",
+  "Bambu Lab P3C",
+  "Bambu Lab H2S",
+  "Bambu Lab H2D",
+  "Bambu Lab H2C",
+  "Bambu Lab H3C"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Mixed nozzle diameters on one part in public Bambu Studio",
+   "value": "1 nozzle per job on A1 mini, A1, A2L, P1S, P2S and H2S",
+   "source": "https://www.matterhackers.com/articles/comparison-guide-which-bambu-lab-3d-printer-is-right-for-me",
+   "source_title": "Comparison Guide: Which Bambu Lab 3D Printer is Right for Me?",
+   "read": "2026-12-21",
+   "note": "An AMS can feed several filaments through the same nozzle. This comparison counts different physical nozzle bores the printer can use on one part, with each bore assigned its own regions and layer height."
+  },
+  {
+   "product": "Bambu Lab X2D",
+   "label": "Mixed nozzle diameters on one part in public Bambu Studio",
+   "value": "February 2027 target without Filament Track Switch, March 2027 target with it",
+   "source": "https://blog.bambulab.com/h2d-h2c-and-x2d-will-support-hybrid-printing-with-multi-orifice-nozzles/",
+   "source_title": "H2D, H2C and X2D will support hybrid printing with multi-orifice nozzles",
+   "read": "2026-12-21",
+   "note": "These are Bambu's roadmap dates for its own slicer. OrcaSlicer separately lists X2D mixed nozzle sizes in its 2.5.0 alpha release notes, read 2026-12-21. https://github.com/OrcaSlicer/OrcaSlicer/wiki/release_2_5_0_alpha"
+  },
+  {
+   "product": "Bambu Lab P3C",
+   "label": "Mixed nozzle diameters on one part in public Bambu Studio",
+   "value": "Supported. Bambu demonstrates 0.2 mm and 0.4 mm in one job.",
+   "source": "https://forum.bambulab.com/t/bambu-lab-p3c-is-here-tool-changer-now-standard/263276",
+   "source_title": "Bambu Lab P3C is here: Tool changer, now standard",
+   "read": "2026-12-21",
+   "note": "Bambu's watch example uses a 0.2 mm nozzle for dial detail and 0.4 mm nozzles for the case and strap, with layer height assigned per tool. The standard Combo supplies five 0.4 mm PrintTools. Add a compatible 0.2 mm hotend to one of those tools for a two-diameter setup. Bambu lists the optional hotends in its launch article, read 2026-12-21. https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/"
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Mixed nozzle diameters on one part in public Bambu Studio",
+   "value": "Supported since Bambu Studio 2.9.2, build 02.09.02.62",
+   "source": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.62",
+   "source_title": "Bambu Studio 2.9.2 Public Release",
+   "read": "2026-12-21",
+   "note": "The November 24 release lets each nozzle print its assigned regions at its own layer height. Bambu's release notes explicitly include Filament Track Switch setups. Its earlier roadmap had put that configuration in February 2027. The public release is the basis for the support status. Earlier roadmap read 2026-12-21. https://blog.bambulab.com/h2d-h2c-and-x2d-will-support-hybrid-printing-with-multi-orifice-nozzles/"
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Hardware for a two-diameter print",
+   "value": "0.4 mm supplied diameter, 0.2 mm supported, 300 mm shared nozzle width",
+   "source": "https://cdn1.bambulab.com/documentation/h2d/en/H2D_Laser_Full_Combo_20250305.pdf#page=34",
+   "source_title": "Bambu Lab H2D Laser Full Combo Quick Start Guide, specifications",
+   "read": "2026-12-21",
+   "note": "For 0.2 mm detail and a 0.4 mm body, fit one compatible 0.2 mm hotend. Use the manual's dual-nozzle width when both bores need to reach the same area. The 350 mm total width combines both nozzles' reach. Leave room for any slicer-generated supports or prime tower."
+  },
+  {
+   "product": "Bambu Lab H2C",
+   "label": "Mixed nozzle diameters on one part in public Bambu Studio",
+   "value": "February 2027 target without Filament Track Switch, March 2027 target with it",
+   "source": "https://blog.bambulab.com/h2d-h2c-and-x2d-will-support-hybrid-printing-with-multi-orifice-nozzles/",
+   "source_title": "H2D, H2C and X2D will support hybrid printing with multi-orifice nozzles",
+   "read": "2026-12-21",
+   "note": "Bambu's roadmap covers different diameters within one part. The Vortek rack already selects different hotends between jobs, as documented by MatterHackers, read 2026-12-21. https://www.matterhackers.com/articles/comparison-guide-which-bambu-lab-3d-printer-is-right-for-me"
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "Mixed nozzle diameters on one part in public Bambu Studio",
+   "value": "Supported since Bambu Studio 2.9.1, build 02.09.01.70",
+   "source": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.01.70",
+   "source_title": "Bambu Studio 2.9.1 Public Release",
+   "read": "2026-12-21",
+   "note": "The H3C was the first model named in the public release for region-specific diameters and layer heights. The engineering sheet lists 0.4 mm as the included nozzle bore and 0.2, 0.6 and 0.8 mm as other supported bores. The 2.85 mm tool takes a different filament diameter. Spec sheet read 2026-12-21. https://store.bblcdn.com/s7/qmpte/a236ce1320084bc1921ab2b66a0942c4/H3CC_Spec.pdf#page=1"
+  }
+ ],
+ "unsourced": [
+  "December 21 Bambu Lab US store prices, exact variant stock and dispatch dates, and complete prices for the printer plus the required alternate-diameter hotend and any feeder hardware. The direct store pages returned access errors or an older cached page. Storecheck returned HTTP 404 for the product requests and HTTP 429 for store search. Store reads attempted 2026-12-21. https://us.store.bambulab.com/products/p3c https://us.store.bambulab.com/products/h2d https://us.store.bambulab.com/products/h3c",
+  "The cited H3C launch video could not be opened for playback or a full transcript on 2026-12-21. The indexed description covers H3C mixed nozzle sizes. The full video could not be checked for any mention of the H2D release. https://www.youtube.com/watch?v=reLXvBtyxRQ"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
