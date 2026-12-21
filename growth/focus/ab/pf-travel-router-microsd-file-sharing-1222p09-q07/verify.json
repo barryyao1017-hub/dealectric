@@ -1,0 +1,181 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "A",
+  "why_angle": "The cited GL.iNet guide explains user permissions for both services, and the cited Beryl AX manual shows the setup for USB storage. This page identifies the Slate AX as the fit for named accounts on an onboard microSD folder and compares its controls with the Roam 6’s two preset sharing roles.",
+  "slug": "travel-router-read-only-photo-folder",
+  "must": [
+   "GL.iNet Slate AX (GL-AXT1800)",
+   "two services, Samba (SMB) and WebDAV"
+  ],
+  "products": [],
+  "page": {
+   "title": "Which travel router gives friends read-only access to one photo folder?",
+   "h1": "Which travel router lets friends read one photo folder while I can add and delete files?",
+   "desc": "Compare travel routers that share an onboard microSD card, and set up one photo folder with read-only access for friends and read/write access for yourself.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Pick the GL.iNet Slate AX (GL-AXT1800). Share one photo folder from its microSD card over local Wi-Fi using either of two services, Samba (SMB) and WebDAV. Give friends read-only accounts and keep read/write access to add and delete files.</p>",
+   "columns": [
+    [
+     "permissions",
+     "Photo folder permissions"
+    ],
+    [
+     "card",
+     "Onboard microSD limit"
+    ],
+    [
+     "internet",
+     "Internet sources"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "gl-inet-slate-ax-gl-axt1800",
+     "model": "GL.iNet Slate AX (GL-AXT1800)",
+     "cells": {
+      "permissions": "Named read-only and read/write users per folder in SMB and WebDAV",
+      "card": "512 GB",
+      "internet": "Ethernet, Wi-Fi repeater, USB phone tethering or compatible USB modem"
+     }
+    },
+    {
+     "slug": "tp-link-roam-6-ax3000-tl-wr3002x",
+     "model": "TP-Link Roam 6 AX3000 (TL-WR3002X)",
+     "cells": {
+      "permissions": "SMB folder selection with preset visitor read-only and administrator read/write roles",
+      "card": "512 GB",
+      "internet": "Ethernet, Wi-Fi hotspot, USB phone tethering or compatible USB modem"
+     }
+    },
+    {
+     "slug": "gl-inet-spitz-ax-gl-x3000",
+     "model": "GL.iNet Spitz AX (GL-X3000)",
+     "cells": {
+      "permissions": "Named read-only and read/write users per folder in SMB and WebDAV",
+      "card": "1 TB",
+      "internet": "Built-in 5G, Ethernet, Wi-Fi repeater or USB tethering"
+     }
+    },
+    {
+     "slug": "gl-inet-puli-ax-gl-xe3000",
+     "model": "GL.iNet Puli AX (GL-XE3000)",
+     "cells": {
+      "permissions": "Named read-only and read/write users per folder in SMB and WebDAV",
+      "card": "1 TB",
+      "internet": "Built-in 5G, Ethernet, Wi-Fi repeater or USB tethering. Built-in battery"
+     }
+    },
+    {
+     "brand": "TP-Link",
+     "model": "M8550",
+     "url": "https://www.tp-link.com/us/home-networking/wifi-router/m8550/?app=iframe",
+     "cells": {
+      "permissions": "Card-wide Wi-Fi access with one sign-in or anonymous access in TP-Link’s guide",
+      "card": "2 TB",
+      "internet": "Built-in 5G or Ethernet WAN. Removable battery",
+      "price": "$389.99 (B&H, 2026-12-22)"
+     }
+    }
+   ],
+   "after": "<p>An onboard microSD slot lets friends open trip photos over the router’s Wi-Fi while keeping the USB port free. If you’ll be adding and deleting photos during the trip, check the maker’s storage guide for both a selectable folder and separate read-only and read/write permissions on that folder.</p><h2>What the differences mean</h2><p>The Roam 6 is the lower-cost fit if everyone can use one visitor login. The Slate AX lets you give each friend an account and control who can open the folder. Dong Ngo also reports that the Roam 6 can share its card while its USB port is used for cellular tethering.</p><ul><li>The Spitz AX and Puli AX give you 488 GB more nominal card capacity than the Slate AX (1,000 GB − 512 GB = 488 GB).</li><li>The Puli AX adds a built-in battery to the 1 TB and 5G option. At the US maker prices read on 2026-12-22, {price:gl-inet-puli-ax-gl-xe3000} − {price:gl-inet-spitz-ax-gl-x3000} = 30 USD.</li></ul><table><thead><tr><th>What you need</th><th>Which fits</th></tr></thead><tbody><tr><td>One account per friend on a hotel or tethered connection</td><td>Slate AX</td></tr><tr><td>One visitor login for the group and a separate login for you</td><td>Roam 6 AX3000</td></tr><tr><td>Named accounts, a 1 TB card and built-in 5G</td><td>Spitz AX with external power, or Puli AX with a battery</td></tr></tbody></table><p>Dealectric did not test these routers.</p><h2>How to share one folder on the Slate AX</h2><ol><li>With the router off, insert the microSD card. Power it on, open <strong>Applications → Network Storage</strong>, and enable Samba or WebDAV. GL.iNet lists NTFS, FAT32 and ext4 for network storage.</li><li>In the sharing wizard, expand the card and select only your photo folder. Leave anonymous access off. Give friends their own file-sharing accounts, keep each in the folder’s read-only list, and move your account to its read/write list.</li><li>Give friends the folder link shown for their device and have them join the router’s local Wi-Fi. Use your own account in a compatible client to add or delete files. If you enable both services, set the permissions in each service’s folder settings.</li></ol><h2>Not recommended</h2><p>The Beryl AX can assign the same permissions to folders on a USB drive. GL.iNet’s storage matrix shows it has no onboard microSD slot. The Mudi V2 has a slot, but GL.iNet documents built-in Samba sharing from firmware 4.8 onward, above its 4.3.31 stable security release. The M8550 can share its card over Wi-Fi, but TP-Link’s workflow offers card-wide access with one sign-in or anonymous access. Choose one of the other rows for separate owner and visitor permissions.</p>",
+   "sources": [
+    [
+     "GL.iNet storage matrix, supported file systems, and named read-only and read/write users on individual folders in SMB and WebDAV. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/interface_guide/network_storage/"
+    ],
+    [
+     "Slate AX US maker offer for the US warehouse and US plug, plus the 512 GB card limit. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-axt1800"
+    ],
+    [
+     "Slate AX Ethernet, Wi-Fi repeater, USB tethering and external USB modem setup. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/"
+    ],
+    [
+     "RTINGS’ hands-on Slate AX review identifies the onboard slot for up to 512 GB of network storage. Read 2026-12-22.",
+     "https://www.rtings.com/router/reviews/gl-inet/slate-ax-gl-axt1800-dual-band"
+    ],
+    [
+     "Roam 6 AX3000 onboard 512 GB card limit and supported internet sources. Read 2026-12-22.",
+     "https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/"
+    ],
+    [
+     "Roam 6 Hotspot Mode manual shows Secure Sharing, folder selection and the administrator and visitor access roles. Read 2026-12-22.",
+     "https://static.tp-link.com/upload/manual/2026/202612/20261217/1910013931_TL-WR3002X%201.0_UG_REV1.0.0.pdf#page=162"
+    ],
+    [
+     "TP-Link’s US maker store displayed the Roam 6 AX3000 at 59.99 USD on sale with Add to Cart. Read 2026-12-22.",
+     "https://shop.tp-link.com/products/tl-wr3002x"
+    ],
+    [
+     "Dong Ngo’s Roam 6 review describes onboard card sharing while the USB port handles cellular tethering. Read 2026-12-22.",
+     "https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/"
+    ],
+    [
+     "Spitz AX US maker offer, 1 TB card limit, built-in 5G and external power. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-x3000"
+    ],
+    [
+     "Spitz AX guide lists Ethernet, Wi-Fi repeater, cellular and tethering as internet sources. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-x3000/"
+    ],
+    [
+     "Puli AX US maker offer, 1 TB card limit, built-in battery and internet sources. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-xe3000"
+    ],
+    [
+     "M8550 US hardware specifications show 2 TB microSD, built-in 5G, Ethernet WAN and a removable battery. Read 2026-12-22.",
+     "https://www.tp-link.com/us/home-networking/wifi-router/m8550/?app=iframe"
+    ],
+    [
+     "TP-Link’s M8550 guide shows a single signed-in account or anonymous card access over Wi-Fi. Read 2026-12-22.",
+     "https://www.tp-link.com/us/support/faq/4756/"
+    ],
+    [
+     "B&H showed the new M8550 in stock at the price in the table. Read 2026-12-22.",
+     "https://www.bhphotovideo.com/c/product/1971957-REG/tp_link_m8550_5g_mobile_hotspot.html"
+    ],
+    [
+     "Beryl AX manual, section 8.5, shows USB storage setup and writable and read-only users for Samba and WebDAV. Read 2026-12-22.",
+     "https://manuals.plus/m/82e9762d7d86f2967ce2704dc114b4fbb186a8b448eaa0a694e63b1df1a50d22_optim.pdf#page=150"
+    ],
+    [
+     "GL.iNet’s security notice lists 4.3.31 as the minimum security firmware for the GL-E750 and GL-E750V2. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
+    ],
+    [
+     "RemoteToHome’s firmware archive identifies the GL-E750 and GL-E750V2 Mudi 4.3.31 security build as stable. Read 2026-12-22.",
+     "https://gl-fw.remotetohome.io/"
+    ]
+   ]
+  },
+  "unsourced": [
+   "A current new US price for the D-Link DBR-330. Read D-Link’s Canadian store and US launch announcement on 2026-12-22. The US product and Woot offer pages did not open, and the Amazon check returned a different model for the candidate ASIN. https://shop.us.dlink.com/blogs/news/d-link-announces-new-small-business-and-on-the-go-connectivity-solutions-for-professionals https://computers.woot.com/offers/d-link-d-link-ax3000-wi-fi-6-portable-vpn-1 https://www.amazon.com/dp/B0GDRR87WY",
+   "A current Amazon offer price for the exact Roam 6 AX3000. The listing check returned the matching model title without a price on 2026-12-22. https://www.amazon.com/dp/B0DY8K122V",
+   "An explicit list of file systems supported by the Roam 6’s onboard card slot. Checked the US product page, TP-Link’s manual and Dong Ngo’s review on 2026-12-22. The manual’s file-system list is for USB hard drives. https://www.tp-link.com/us/home-networking/wifi-router/tl-wr3002x/ https://static.tp-link.com/upload/manual/2026/202612/20261217/1910013931_TL-WR3002X%201.0_UG_REV1.0.0.pdf#page=70 https://dongknows.com/tp-link-tl-wr3002x-travel-router-review/"
+  ]
+ },
+ "checked": 38,
+ "changed": [
+  {
+   "where": "page.sources",
+   "was": "Beryl AX manual referenced in why_angle but absent from sources.",
+   "now": "Added the Beryl AX manual, section 8.5.",
+   "why": "The manual documents USB storage setup and separate writable and read-only users for both services. Read 2026-12-22. https://manuals.plus/m/82e9762d7d86f2967ce2704dc114b4fbb186a8b448eaa0a694e63b1df1a50d22_optim.pdf#page=150"
+  },
+  {
+   "where": "page.sources",
+   "was": "No release-specific citation for the Mudi V2’s 4.3.31 stable security release.",
+   "now": "Added GL.iNet’s security notice and RemoteToHome’s firmware archive.",
+   "why": "GL.iNet identifies 4.3.31 as the minimum security version, and the archive explicitly identifies that build as stable. The manufacturer's download center required JavaScript. Read 2026-12-22. https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20 https://gl-fw.remotetohome.io/"
+  }
+ ],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
