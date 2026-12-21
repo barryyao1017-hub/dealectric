@@ -16522,6 +16522,24 @@ PRODUCTS = [
  "ship_notes": ['Orderable on Birdfy’s US store on 2026-12-22, with estimated delivery December 25–29.'],
  "caveats": ['Birdfy’s US listing gives conflicting seed-capacity and solar-panel specifications. Those figures are omitted.']},
 
+{"slug": 'birdfy-feeder-2k-solar-bundle',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder 2K Solar Bundle',
+ "model": 'Birdfy Feeder with Solar Panel, Standard Set',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-with-solar-panel',
+ "price": 99.99,
+ "list_price": 219.99,
+ "verified": '2026-12-22',
+ "specs": [('Kit price', '$99.99 for the Standard Set with the separate solar panel, the same price as the kit without solar'), ('Automatic bird ID', '$0 for the life of the feeder. The Birdfy app automatically identifies 6,000+ species.'), ('Wi-Fi and app', 'Strong Wi-Fi at the feeder and a Birdfy account in the iOS or Android app. Older cameras use 2.4 GHz. Newer cameras support 2.4 GHz and 5 GHz.'), ('Solar setup', 'Separate cabled panel and mounting accessories included. Birdfy recommends a full USB-C charge before mounting the panel in direct sunlight.'), ('Battery and charging', '5,200 mAh rechargeable lithium-ion battery, 5 V / 1.5 A USB-C charging, about 5.5 hours for a full wall charge. Birdfy rates it for up to 3 months without solar at ten 20-second clips per day.'), ('Recorded video', '2304 × 1296 at 20 fps in high-quality mode or 1920 × 1080 at 30 fps in standard mode'), ('Recording and storage', 'Motion-triggered recording with 20-second clips and 30 days of cloud retention on the free plan. No microSD recording or playback.'), ('Body and weather rating', 'ABS and polycarbonate body with a metal seed guard. IP65, with a 14 °F to 113 °F operating range.'), ('Seed bin', '50 oz (1.5 L)'), ('In the box', 'Feeder and camera, separate solar panel with accessories, USB-C charging cable, perch and thumbscrew, metal seed guard, hanging and mounting brackets, strap, two hose clips, screw kit, drilling template, manual and birding tips')],
+ "warranty": 'Birdfy’s warranty policy covers the feeder and included add-ons for two years from delivery on online orders (2026-12-22).',
+ "returns": 'Birdfy lists 60 days from receipt for December orders. Returns require approval and the original packaging and accessories. The buyer pays return shipping for a change of mind, and Birdfy supplies a label for defects (2026-12-22).',
+ "summary": 'The $99.99 Birdfy Feeder 2K Solar Bundle is a 1.5 L seed feeder with 2304 × 1296 recording at 20 fps, a separate solar panel, and free lifetime automatic species names. In Juli Clover’s five-month MacRumors test, the 2K feeder’s battery stayed at 90% or higher with morning and afternoon sun.',
+ "fit": 'It suits a shopper with strong Wi-Fi at the feeder and a sunny spot within reach of the panel cable. Where squirrels regularly chew feeders, the $109.99 Birdfy Feeder Metal A is the better fit for its chew-resistant metal body.',
+ "ship_notes": ['Birdfy’s product page estimated delivery December 25–29 (2026-12-22).', 'Birdfy lists free standard US shipping in 3–7 business days. US shipping excludes PO boxes, APO addresses, Alaska, Hawaii, Guam, Puerto Rico, the US Virgin Islands, and Armed Forces Americas, Europe, and Pacific destinations (2026-12-22).'],
+ "caveats": ['Shade, overcast weather, and heavy bird traffic can leave the battery needing a USB-C top-up. The panel is designed to maintain charge after a full wall charge.', 'A wall adapter, birdseed, mounting pole, and squirrel baffle are separate. The Standard Set comes in standard packaging.', 'Birdfy’s Classic Christmas Gift Set FAQ describes a 1080p camera. Shoppers choosing gift packaging should check the gift set’s camera SKU before counting on 2K recording.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
