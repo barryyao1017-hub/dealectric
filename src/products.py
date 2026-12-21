@@ -16247,6 +16247,23 @@ PRODUCTS = [
  "ship_notes": ['The selected ETL Listed / Wifi-Enabled version showed Add to cart on 2026-12-21. EVDANCE advertised dispatch in 1–2 working days.'],
  "caveats": ['EVDANCE directs the user to select a current that suits the outlet and circuit before connecting the vehicle.']},
 
+{"slug": 'evdance-flux-12-16a-nacs-wifi',
+ "brand": 'EVDANCE',
+ "program": 'awin:evdance',
+ "category": 'ev-charger',
+ "name": 'EVDANCE Flux Level 1 & 2 NACS Portable EV Charger, 12/16 A, ETL Listed / Wi-Fi Enabled',
+ "model": 'EV-100-0142, US variant 51589500830018',
+ "url": 'https://www.evdances.com/products/evdance-flux-level-1-nema-5-15-plug-12a-nacs-portable-ev-charger?variant=51589500830018',
+ "price": 139.95,
+ "verified": '2026-12-21',
+ "specs": [('Vehicle connector', 'NACS'), ('120 V wall connection', 'Included NEMA 5-15 adapter, selectable 12 A'), ('240 V wall connection', 'Direct NEMA 6-20 plug, selectable 16 A'), ('Cable', '25 ft advertised by EVDANCE'), ('Safety listing', 'ETL Listed, per EVDANCE')],
+ "warranty": '12 months, per EVDANCE',
+ "returns": '30 days, subject to EVDANCE’s return policy',
+ "summary": 'A native NACS portable charger with an included household-outlet adapter and a direct 6-20 plug for Level 2 charging. EVDANCE’s advertised Christmas deal ends December 28, 2026.',
+ "fit": 'For a NACS vehicle when you want 120 V backup and already have access to a suitable 240 V 6-20 outlet.',
+ "ship_notes": ['EVDANCE’s US store showed this exact variant available and advertised dispatch within 1–2 working days on 2026-12-21.'],
+ "caveats": ['EVDANCE instructs you to select the current before connecting the car. Its specification table gives a dedicated 20 A circuit requirement without breaking it down by mode. Check the instructions for the exact unit before using a 15 A circuit.', 'EVDANCE’s FAQ describes 16 A as an emergency setting for travel and 12 A as the setting for regular home use.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
