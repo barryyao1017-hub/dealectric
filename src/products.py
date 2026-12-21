@@ -15631,6 +15631,24 @@ PRODUCTS = [
  "ship_notes": ['QIDI’s US store showed Sold Out for this exact variant on 2026-12-21. Its purchase button and variant availability data both showed it was unavailable.'],
  "caveats": ['QIDI selects the included filament spool at random. A four-color job needs a compatible spool in each of the four colors you plan to use.']},
 
+{"slug": 'qidi-q2-dual-sided-pei-plate',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Q2 Dual-sided Textured PEI Plate, 280 × 280 mm',
+ "model": 'Q2014',
+ "url": 'https://us.qidi3d.com/products/q2-dual-sided-pei-plate',
+ "price": 32.99,
+ "list_price": 32.99,
+ "verified": '2026-12-21',
+ "specs": [('Replacement price', '$32.99 at QIDI’s US store on 2026-12-21. The compare-at price is also $32.99.'), ('Printer compatibility', 'The Q2/Q2C variant fits the QIDI Q2 and Q2C, including the printers sold in their Combo packages.'), ('Physical plate size', '280 × 280 mm.'), ('Plate construction', 'Textured PEI on both sides of a magnetic 0.5 mm spring-steel core. Net weight is 325 g.'), ('Surface temperature rating', 'Up to 120 °C.'), ('Printer build volume', '270 × 270 × 256 mm on the Q2 and Q2C.'), ('Printer and filament cost', 'The Q2 is $449 and includes a textured PEI plate as standard. The Q2 Combo is $599 with one QIDI Box. A 1 kg spool of black PLA Basic is $16.99. US store prices read 2026-12-21.'), ('Q2 printable materials', 'QIDI lists 1.75 mm PLA, ABS, ASA, PETG, TPU, PA, PC, and carbon- or glass-fiber-reinforced polymers.'), ('Q2 chamber heating', 'Active, up to 65 °C.'), ('Q2 nozzle path', 'One shared 0.4 mm bimetal nozzle, rated up to 370 °C.'), ('Feeder and colors', 'The Q2 feeds one spool at a time as standard. The QIDI Box adds four automatically selected spool slots. It costs $228 separately as of 2026-12-21 and supports up to 16 slots across four boxes with the expansion kit.'), ('Filament waste', 'With the QIDI Box, color changes flush filament through the shared nozzle. QIDI says dark-to-light changes need a larger flush.')],
+ "warranty": 'QIDI’s US warranty statement classifies build plates as consumables and limits coverage to replacement for manufacturing defects. Read 2026-12-21.',
+ "returns": 'QIDI’s US store accepts eligible return requests within 14 days of delivery. The buyer pays return shipping for a change of mind. QIDI requires the original packaging and may reduce the refund if the item is used, damaged, or incomplete. Read 2026-12-21.',
+ "summary": 'This $32.99 QIDI replacement plate measures 280 × 280 mm and has textured PEI on both sides. The Q2 and Q2C have a rated printable footprint of 270 × 270 mm. Alastair Jennings of TechRadar found that prints held firmly to the Q2’s factory textured plate during printing and released easily once it cooled.',
+ "fit": 'It suits Q2 and Q2C owners replacing a worn stock plate or keeping a spare. Buyers should match the plate to their printer model. For larger single-piece prints, the QIDI Plus5 offers a 320 × 320 × 300 mm build volume.',
+ "ship_notes": ['QIDI’s US shipping policy lists 3–10 business days for delivery and $6 shipping on accessory orders under $39.99 in the contiguous 48 states. Read 2026-12-21.', 'QIDI lists $50 shipping on accessory orders under $199 for its remote-region destinations, including Alaska, Hawaii, Puerto Rico, and Guam. Read 2026-12-21.'],
+ "caveats": ['The listing is for one removable build plate. The printer, heated-bed assembly, filament, and QIDI Box are sold separately.', 'The textured coating leaves a textured underside on prints and wears with use. QIDI recommends washing the plate with detergent and water and letting it cool for a few minutes before removing a print.', 'The Q2 can print TPU 95A from an external spool. QIDI excludes TPU 95A and generic TPU from the QIDI Box.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
