@@ -16400,6 +16400,24 @@ PRODUCTS = [
  "ship_notes": ['The version 3.1 kit was orderable at LONGER US on 2026-12-21.', 'LONGER’s US shipping policy lists 1–3 business days for standard processing and free flat-rate shipping on US orders over $49. Read 2026-12-21.'],
  "caveats": ['LONGER’s LK5 Pro installation guide calls for a printed mount matched to the printhead. It provides separate Classic and DualBlower bracket files.']},
 
+{"slug": 'gardepro-e5-2-0-non-cellular-2-pack',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro E5 2.0 Non-Cellular Trail Camera 2-Pack',
+ "model": 'E5 2.0',
+ "url": 'https://gardepro.com/products/gardepro-e5-2-0-non-cellular-trail-camera?variant=52035608019233',
+ "price": 159.99,
+ "list_price": 199.98,
+ "verified": '2026-12-21',
+ "specs": [('Upfront cost', '$159.99 USD before any code for two cameras in the US/Canada pack with accessories set to None'), ('Photo and video access', 'Local SD recording with playback on the built-in 2.4-inch screen, USB transfer to a computer, or card removal'), ('Network at the mount', 'Works offline without Wi-Fi or cellular coverage'), ('Photo previews and plan', 'Zero remote previews. No subscription or data plan.'), ('Capture', 'Up to 64 MP stills and 4K (2160p) video with optional sound. Motion, time-lapse, and hybrid modes.'), ('Motion detection', 'GardePro rates the trigger at 0.1 s, with up to five photos per trigger. The 120° PIR array uses a 60° center sensor to trigger capture and two 30° side sensors to wake the camera.'), ('Night illumination', '36 no-glow 940 nm infrared LEDs. GardePro rates black-and-white night vision up to 100 ft with no visible flash.'), ('Storage per camera', 'Full-size SDHC or SDXC card up to 512 GB'), ('Power per camera', 'Eight 1.5 V AA alkaline or lithium batteries, or an optional GardePro SP350 solar panel via the 12 V/1 A DC input'), ('Weather protection', 'IP66'), ('Other US/Canada configurations', '$84.99 for one bare camera before any code, $305.99 for the bare four-pack, $215.99 for the two-pack with a 64 GB card per camera, and $309.99 for the two-pack with SP350 panels and 64 GB cards. Prices read 2026-12-21.')],
+ "warranty": 'GardePro Shop provides two years of limited coverage from the original purchase date for defects in materials or workmanship under normal use. Proof of purchase is required. Policy read 2026-12-21.',
+ "returns": 'The storefront refund policy gives buyers 30 days from delivery to request a return through support. Items must be unused, with tags, original packaging, and proof of purchase. Buyers prepay return postage, which GardePro reimburses for a confirmed defect or store error. GardePro’s help center gives a different deadline for unopened returns, 30 days from the order date. Both policies read 2026-12-21.',
+ "summary": 'This two-pack records locally to SD cards at two sites without Wi-Fi or cellular service. GardePro rates each camera for up to 64 MP stills, 4K video, a 0.1-second trigger, and up to 100 ft of no-glow night illumination. In CHIP’s field test, Daniel Nusser found motion detection reliable and reported that the supplied mounting strap measured 145 cm.',
+ "fit": 'It suits wildlife watchers who can visit two mounting sites to review footage, including sites beyond Wi-Fi and cellular coverage. For remote alerts and live viewing at a site with supported LTE coverage, the GardePro X66 Pro Cellular Trail Camera is a better fit.',
+ "ship_notes": ['GardePro typically dispatches orders within 48 hours. Its model-specific delivery table lists 2–5 business days from local warehouses for the E5 2.0 in both the US and Canada. Read 2026-12-21.', 'GardePro lists free US shipping on orders over $50 and requires a signature at delivery. Read 2026-12-21.'],
+ "caveats": ['The pack includes two cameras. The manual lists a mounting strap, USB cable, and printed instructions per camera. AA batteries, SD cards, card readers, and SP350 solar panels are sold separately.', 'The manual discourages 1.2 V rechargeable NiMH batteries. Low batteries can stop the infrared flash before daytime recording stops.', 'Glass blocks PIR motion detection. Close obstacles can reflect infrared light and darken the background in night footage.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
