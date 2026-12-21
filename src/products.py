@@ -16454,6 +16454,23 @@ PRODUCTS = [
  "ship_notes": ['GardePro says orders typically ship within 48 hours and qualify for free US shipping above $50. Holiday volumes can delay dispatch. Read 2026-12-21.', 'GardePro lists US delivery for the X66 3.0 Pro at 2–5 business days from its US warehouse or 10–15 business days from China. It lists Canadian delivery at 10–15 business days from China. Read 2026-12-21.', 'GardePro requires a recipient signature at delivery. Read 2026-12-21.'],
  "caveats": ['The two-pack comes without SD cards, solar panels or USB wall adapters. Each camera requires a full-size SD card.', 'Activation and remote features require a GardePro cellular plan and the supplied SIM. Without an active plan, the cameras can continue recording to SD using their current shooting settings, while uploads, live view and changes to shooting settings are unavailable.', 'Live view and requested HD files have separate allowances from photo and video previews. Frequent live viewing or video uploads shorten battery life.', 'GardePro labels its AI recognition beta. Tags can be wrong.', 'The manual says the motion sensors cannot detect subjects through window glass.']},
 
+{"slug": 'birdfy-feeder-2-duo',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder 2 Duo Triple-Lens Smart Bird Feeder',
+ "model": 'Feeder 2 Duo (Triple-Lens, Standard Packaging, variant 49055202246936)',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-2-duo?variant=49055202246936',
+ "price": 299.99,
+ "verified": '2026-12-21',
+ "specs": [('Front camera in High Frame Rate mode', 'Tracking portrait lens at 768 × 768 and 100 fps, fixed wide lens at 1280 × 720 and 20 fps'), ('Separate side camera', 'Older revision at 1920 × 1080 and 20 fps. Newer revision offers 1920 × 1080 at 30 fps or 2304 × 1296 at 20 fps.'), ('Bird ID and clip storage', 'Lifetime basic species ID and 30-day cloud clip retention included'), ('Wi-Fi', 'Older revision uses 2.4 GHz. Newer revision supports 2.4 and 5 GHz.'), ('Solar panel', '5 W panel included')],
+ "warranty": 'Two years under Birdfy’s warranty policy.',
+ "returns": 'Birdfy’s policy lists 30 days from receipt and a 60-day holiday window for orders placed December through February. Buyers pay return shipping for non-defective returns.',
+ "summary": 'The front camera pairs a rotating portrait lens with a fixed tray view. A separately mounted camera adds a side angle.',
+ "fit": 'Choose it for the same pair of front clips as the Feeder 2 Pro plus a side view of the perch.',
+ "ship_notes": ['Birdfy’s US store showed Standard Packaging in stock with estimated delivery in 3–7 business days on 2026-12-21.'],
+ "caveats": ['The front portrait lens is the only lens with a 100 fps mode.', 'Confirm the hardware revision with the seller if you need 5 GHz Wi-Fi.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
