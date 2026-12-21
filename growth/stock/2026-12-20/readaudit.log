@@ -1,0 +1,151 @@
+reader audit sample: 10 of 334 changed, 10 of 1278 unchanged -> /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/growth/stock/2026-12-20/readaudit/sample.json
+reader audit: 20 products in 4 batches, 1 opus agents at a time
+b001: 5/5 answered in 554 s
+b002: 5/5 answered in 411 s
+b003: 5/5 answered in 2018 s
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1085, in _send_output
+    self.send(msg)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1029, in send
+    self.connect()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 995, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 49] Can't assign requested address
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/storecheck/readaudit.py", line 291, in <module>
+    sys.exit(cmds[sys.argv[1]](sys.argv[2:]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/storecheck/readaudit.py", line 153, in cmd_run
+    f.result()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/storecheck/agentread.py", line 155, in run_batch
+    ctx = C.new_context()
+          ^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/codesweep.py", line 193, in new_context
+    return browser_call("Target.createBrowserContext", disposeOnDetach=False)["browserContextId"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/codesweep.py", line 180, in browser_call
+    v = json.loads(urllib.request.urlopen(f"{CDP}/json/version", timeout=10).read())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 49] Can't assign requested address>
+reader audit: 5 products in 1 batches, 1 opus agents at a time
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1331, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1377, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1326, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1085, in _send_output
+    self.send(msg)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1029, in send
+    self.connect()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 995, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+OSError: [Errno 49] Can't assign requested address
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/storecheck/readaudit.py", line 291, in <module>
+    sys.exit(cmds[sys.argv[1]](sys.argv[2:]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/storecheck/readaudit.py", line 153, in cmd_run
+    f.result()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/storecheck/agentread.py", line 155, in run_batch
+    ctx = C.new_context()
+          ^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/codesweep.py", line 193, in new_context
+    return browser_call("Target.createBrowserContext", disposeOnDetach=False)["browserContextId"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-20/tools/codesweep.py", line 180, in browser_call
+    v = json.loads(urllib.request.urlopen(f"{CDP}/json/version", timeout=10).read())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 49] Can't assign requested address>
+reader audit: 5 products in 1 batches, 1 opus agents at a time
+b006: 5/5 answered in 515 s
+reader audit: Fable read 20/20 in 8 min (list-price value $5.85)
+reader audit (Fable vs Haiku): changed 10/10 products, 9/25 fields disagree; unchanged 10/10 products, 2/47 fields disagree
+  [0] changed   aohi-the-future-ai-170w-3-port-car-charger identity: Haiku different / Fable match
+  [1] changed   awol-vision-cinematic-alr-motorized-floor-rising-acoustic identity: Haiku different / Fable match
+  [2] changed   blackview-active-10-pro identity: Haiku different / Fable match
+  [3] changed   bluetti-pioneer-na-350w-solar-kit status: Haiku now / Fable pre
+  [4] changed   bluetti-pioneer-na-350w-solar-kit ships_date: Haiku None / Fable 2027-01-20
+  [5] unchanged bluetti-pioneer-na-charger-2-bundle price: Haiku 1099.0 / Fable 1149.0
+  [6] unchanged bluetti-pioneer-na-charger-2-bundle list_price: Haiku 1199.0 / Fable None
+  [7] changed   bose-quietcomfort-ultra-headphones-2nd-gen-2 identity: Haiku different / Fable match
+  [8] changed   lectron-explorer-portable-12-40a-nacs status: Haiku now / Fable pre
+  [9] changed   lectron-explorer-portable-12-40a-nacs ships_date: Haiku None / Fable 2026-12-25
+  [10] changed   wooting-two-he identity: Haiku different / Fable match

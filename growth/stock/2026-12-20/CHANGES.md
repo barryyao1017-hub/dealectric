@@ -1,0 +1,632 @@
+# Daily catalog upkeep, 2026-12-20
+
+Read 1871 products; 151 record changes; 2 alternatives added, 0 replaced, 1 removed, 26 with none, 211 pending; 36 pages edited, 0 failed, 0 over the page cap and 0 waiting for the next run. Model use: no model calls.
+
+## Flags changed
+
+- [ESR Cyclone 25W Magnetic Charging Pad with CryoBoost](https://dealectric.com/esr-cyclone-25w-qi2-charging-pad-cryoboost): ship date ships now → Jan 8, 2027
+- [ALLPOWERS P1800 Portable Power Station, 1,024 Wh, 1,800 W](https://dealectric.com/allpowers-p1800-1024wh): ship date ships now → Jan 11, 2027
+- [ALLPOWERS S2000 Pro Portable Power Station, 1,451 Wh, 2,400 W](https://dealectric.com/allpowers-s2000-pro-1451wh): ship date Dec 24, 2026 → ships now
+- [ALLPOWERS P1800 + SP037 400 W Solar Generator Kit (1,024 Wh, 1,800 W)](https://dealectric.com/allpowers-p1800-sp037-solar-kit): ship date ships now → Jan 11, 2027 (P1800)
+- [ALLPOWERS P1800 + SF200 200 W Solar Generator Kit (1,024 Wh, 1,800 W)](https://dealectric.com/allpowers-p1800-sf200-solar-kit): ship date ships now → Jan 11, 2027 (P1800 + 1x SF200)
+- [ALLPOWERS S2000 Pro + SP037 400 W Solar Generator Kit (1,451 Wh, 2,400 W)](https://dealectric.com/allpowers-s2000-pro-sp037-solar-kit): ship date Dec 29, 2026 (400W Solar Panel (SP037)) → ships now
+- [Aurzen ZIP Tri-Fold Portable Mini Projector (US version)](https://dealectric.com/aurzen-zip-tri-fold-mini-projector): automatic discount none → ZIPXMAS20: 239.99
+- [Mobile Pixels Trio 3 Pro Triple Laptop Screen Extender, 2 × 14.1" 1400p](https://dealectric.com/mobile-pixels-trio-3-pro): ship date Dec 21, 2026 → no date given
+- [UGREEN Nexode 100W 4-Port GaN Charger, 3× USB-C + USB-A](https://dealectric.com/ugreen-nexode-100w-4-port-gan-charger): price 39.98 → 42.99
+- [UGREEN 80Gbps Thunderbolt 5 M.2 NVMe SSD Enclosure (fanless)](https://dealectric.com/ugreen-thunderbolt-5-nvme-enclosure-80gbps): stock in stock → sold out
+- [soundcore AeroClip 2 Clip-On Open-Ear Earbuds](https://dealectric.com/soundcore-aeroclip-2): ship date Dec 20, 2026 → ships now
+- [Apple Watch SE 3 GPS + Cellular, 40 mm](https://dealectric.com/apple-watch-se-3-gps-cellular-40mm): stock in stock → sold out
+- [Apple Watch SE 3 GPS + Cellular, 40 mm](https://dealectric.com/apple-watch-se-3-gps-cellular-40mm): other sellers None → 171.27
+- [Samsung Galaxy Watch 8, 40 mm, LTE](https://dealectric.com/samsung-galaxy-watch-8-40mm-lte): stock in stock → sold out
+- [Samsung Galaxy Watch 8, 40 mm, LTE](https://dealectric.com/samsung-galaxy-watch-8-40mm-lte): other sellers None → 181.99
+- [Google Pixel Watch 4, 41 mm, LTE](https://dealectric.com/google-pixel-watch-4-41mm-lte): price 392.49 → 393.76
+- [Jabra Drive Bluetooth In-Car Speakerphone, visor clip, 20-hour talk time](https://dealectric.com/jabra-drive-speakerphone): price 29.99 → 34.99
+- [soundcore Select 4 Go Bluetooth Speaker, 5 W, IP67, 20-hour battery, strap](https://dealectric.com/soundcore-select-4-go): stock in stock → sold out
+- [Anker SOLIX S5000 Portable Power Station, 5,024 Wh LFP, 4,500 W, 120/240 V](https://dealectric.com/anker-solix-s5000): ship date Apr 3, 2027 → Apr 5, 2027
+- [3DMakerpro Seal 3D Scanner, blue light, 0.01 mm accuracy, 24-bit color (Standard)](https://dealectric.com/3dmakerpro-seal-3d-scanner): price 699.0 → 419.0
+- [3DMakerpro Seal 3D Scanner, blue light, 0.01 mm accuracy, 24-bit color (Standard)](https://dealectric.com/3dmakerpro-seal-3d-scanner): list price None → 699.0
+- [3DMakerpro Seal Lite 3D Scanner, blue light, 0.02 mm accuracy, mono (Standard)](https://dealectric.com/3dmakerpro-seal-lite-3d-scanner): price 359.0 → 215.0
+- [3DMakerpro Seal Lite 3D Scanner, blue light, 0.02 mm accuracy, mono (Standard)](https://dealectric.com/3dmakerpro-seal-lite-3d-scanner): list price None → 359.0
+- [Redodo 12V 100Ah Group 24 Bluetooth LiFePO4 Battery, low-temperature charge cutoff, 21.8 lb](https://dealectric.com/redodo-12v-100ah-group-24-bluetooth-low-temp): automatic discount Extra $5 Off for Flash Sale Battery: 254.99 → no automatic discount in the cart
+- [Revopoint INSPIRE 2 3D Scanner, infrared structured light + 11-line laser, 0.05 mm accuracy, Wi-Fi 6 (Standard Edition)](https://dealectric.com/revopoint-inspire-2-3d-scanner): stock in stock → sold out
+- [Revopoint INSPIRE 2 3D Scanner, infrared structured light + 11-line laser, 0.05 mm accuracy, Wi-Fi 6 (Standard Edition)](https://dealectric.com/revopoint-inspire-2-3d-scanner): ship date Jan 18, 2027 → ships now
+- [UGREEN 145W 25000mAh 3-Port Power Bank (PD 3.1, 140 W single port)](https://dealectric.com/ugreen-145w-25000mah-3-port-power-bank): price 67.19 → 69.99
+- [QIDI Max4 Large Enclosed CoreXY 3D Printer, 65 °C active chamber heating, 370 °C nozzle, 390 × 390 × 340 mm](https://dealectric.com/qidi-max4): ship date Jan 18, 2027 (Polar Cooler) → Jan 20, 2027 (Polar Cooler)
+- [TEAC AD-850-SE Cassette Deck and CD Player with USB Recording, Black (Silver at the same price)](https://dealectric.com/teac-ad-850-se-cassette-deck-cd-player): ship date Mar 16, 2027 → Jan 4, 2027
+- [Zowietek ZowieREC 4K HDMI Video Recorder (standalone, H.265, microSD / USB / NAS)](https://dealectric.com/zowietek-zowierec-4k-hdmi-video-recorder): automatic discount 4TKYN679 (8% OFF): 183.08 → tfu8uwe5: 182.68
+- [Zowietek ZowieBox 4K HDMI to NDI Video Encoder / Decoder (NDI|HX3, SRT, RTMP, records to microSD / USB / NAS)](https://dealectric.com/zowietek-zowiebox-4k-hdmi-ndi-encoder-decoder): automatic discount TFU8UWE5 (10% OFF): 179.1 → tfu8uwe5: 182.68
+- [Fanttik E1 MAX Precision Electric Screwdriver, 50 bits, 0.05/0.2 N·m](https://dealectric.com/fanttik-e1-max-precision-electric-screwdriver): price 39.99 → 49.97
+- [Fanttik E1 MAX Precision Electric Screwdriver, 50 bits, 0.05/0.2 N·m](https://dealectric.com/fanttik-e1-max-precision-electric-screwdriver): automatic discount none → E1MAXS: 39.97
+- [Synology DiskStation DS925+ 4-Bay NAS, AMD Ryzen V1500B, 4 GB DDR4 ECC](https://dealectric.com/synology-ds925-plus): stock in stock → sold out
+- [Apple Crossbody Strap, Black](https://dealectric.com/apple-crossbody-strap-black): price 26.72 → 29.99
+- [AnywhereCam Eagle 4G Trapper Edition Solar Cellular Trap Camera with Remote Trigger (Standard)](https://dealectric.com/anywherecam-eagle-4g-trapper-edition): ship date Jan 2, 2027 → Jan 4, 2027
+- [Wayne WSB1275 12 V 75 Ah Maintenance-Free Standby Battery for Backup Sump Pumps](https://dealectric.com/wayne-wsb1275-75ah-sump-battery): price 299.99 → 296.18
+- [EINSTAR 2 Wireless Hybrid 3D Scanner, 17-line blue laser + infrared](https://dealectric.com/einstar-2): price 899.0 → 1249.0
+- [EINSTAR 2 Wireless Hybrid 3D Scanner, 17-line blue laser + infrared](https://dealectric.com/einstar-2): list price 1249.0 → None
+- [EINSTAR Rockit Wireless Hybrid 3D Scanner, crossed blue laser + infrared](https://dealectric.com/einstar-rockit): price 1519.0 → 1899.0
+- [EINSTAR Rockit Wireless Hybrid 3D Scanner, crossed blue laser + infrared](https://dealectric.com/einstar-rockit): list price 1899.0 → None
+- [EINSTAR VEGA All-in-One Wireless 3D Scanner with built-in screen and computer](https://dealectric.com/einstar-vega): price 1599.0 → 1999.0
+- [EINSTAR VEGA All-in-One Wireless 3D Scanner with built-in screen and computer](https://dealectric.com/einstar-vega): list price 1999.0 → None
+- [Lectron J1772 to Tesla (NACS) EV Adapter, 240 V, 80 A, UL 2252 Certified](https://dealectric.com/lectron-j1772-to-nacs-80a-ul2252): list price None → 59.99
+- [Anker SOLIX S2000 Portable Power Station, 2,010 Wh LFP, 1,500 W](https://dealectric.com/anker-solix-s2000): ship date Mar 20, 2027 → Mar 22, 2027
+- [Mango Power E Expansion Battery, 3,533 Wh](https://dealectric.com/mango-power-e-expansion-battery): ship date Jan 2, 2027 (Mango Power E Expansion Battery) → Jan 4, 2027 (Mango Power E Expansion Battery)
+- [Hcalory TB MAX2 Diesel Heater, 7.9 L, app control, carbon-clean cycle, 65 h runtime](https://dealectric.com/hcalory-tb-max2): automatic discount none → 2026 Christmas Sale 5%OFF: 285.0
+- [Hcalory TC2S Diesel Heater Toolbox Compact 2S, 5 L, app control](https://dealectric.com/hcalory-tc2s): automatic discount none → 2026 Christmas Sale 5%OFF: 142.5
+- [WiiM Amp Ultra Streaming Amplifier, 100 W/ch into 8 Ω, HDMI ARC with Dolby Digital decoding, subwoofer out](https://dealectric.com/wiim-amp-ultra): price 549.0 → 466.65
+- [Jackery Solar Generator 5000 Plus + 2× 200 W Solar Panels (5,040 Wh, 7,200 W, 400 W of panels)](https://dealectric.com/jackery-solar-generator-5000-plus-2x200w-solar-kit): stock in stock → sold out
+- [Anker SOLIX C1000 Gen 2 Portable Power Station, 1,024 Wh LiFePO4, 2,000 W](https://dealectric.com/anker-solix-c1000-gen-2-ankersolix): ship date Feb 6, 2027 → Feb 8, 2027
+- [SteelSeries Apex Pro Gen 3 Full Size Wired Hall Effect Keyboard, US layout](https://dealectric.com/steelseries-apex-pro-gen-3-full-size-wired): list price 259.99 → None
+- [EINSTAR EinScan Rigil Lite Standalone 3D Scanner, 17 + 17 crossed and 7 parallel blue laser lines + IR VCSEL, 24 GB + 512 GB SSD](https://dealectric.com/einstar-einscan-rigil-lite): price 3099.0 → 3499.0
+- [SABRENT USB4 NVMe SSD Enclosure, Tool-Free, 3900MB/s (EC-U4TN)](https://dealectric.com/sabrent-ec-u4tn-usb4-nvme-enclosure-amazon): price 89.99 → 79.99
+- [Google Fitbit Charge 6 Fitness Tracker, Obsidian/Black](https://dealectric.com/fitbit-charge-6-amazon): stock sold out → in stock
+- [HyperX Cloud Alpha Wireless Gaming Headset for PC, 300-hour rated battery](https://dealectric.com/hyperx-cloud-alpha-wireless-amazon): price 108.49 → 108.99
+- [Antlion ModMic Uni 2+ Attachable 3.5 mm Headset Microphone](https://dealectric.com/antlion-modmic-uni-2-plus-amazon): price 55.21 → 46.93
+- [Renogy E.Flex 200W N-Type Portable Solar Panel](https://dealectric.com/renogy-e-flex-200w-n-type-portable-solar-panel): stock in stock → sold out
+- [Renogy E.Flex 200W N-Type Portable Solar Panel](https://dealectric.com/renogy-e-flex-200w-n-type-portable-solar-panel): ship date Jan 4, 2027 → ships now
+- [Keychron K1 Ultra 8K Wireless Custom Mechanical Keyboard](https://dealectric.com/keychron-k1-ultra-8k): list price 109.99 → None
+- [Hcalory HBH-3S Diesel Heater, All-in-One, 12V/24V, Bluetooth, US plug](https://dealectric.com/hcalory-hbh-3s): automatic discount none → 2026 Christmas Sale 5%OFF: 180.5
+- [Hcalory UNIT 2 Diesel Heater, split, 15 L external tank, 12 V, app control](https://dealectric.com/hcalory-unit-2): automatic discount none → 2026 Christmas Sale 5%OFF: 171.0
+- [Hcalory HBU-3 Diesel Heater, split, 10 L or 15 L external tank, 12 V](https://dealectric.com/hcalory-hbu-3): automatic discount none → 2026 Christmas Sale 5%OFF: 142.5
+- [Hcalory TB3 Diesel Heater, 6 L all-in-one, anti-leak, IPX4](https://dealectric.com/hcalory-tb3): automatic discount none → 2026 Christmas Sale 5%OFF: 266.0
+- [FLASHFORGE Creator 5 Multi-Color 3D Printer, 4 independent toolheads, 256 × 256 × 256 mm, open frame](https://dealectric.com/flashforge-creator-5-amazon): stock sold out → in stock
+- [Creality mBox AI 3D Printer for Kids](https://dealectric.com/creality-mbox): ship date Dec 21, 2026 → ships now
+- [Bambu Lab Bambu Bus Cable - 6pin for AMS 2 Pro and AMS HT](https://dealectric.com/bambu-lab-ams-2-pro-6-pin-bus-cable): stock in stock → sold out
+- [Lenovo ThinkVision M14d 14-inch Portable Monitor, Raven Black](https://dealectric.com/lenovo-thinkvision-m14d-amazon): price 258.3 → 253.0
+- [Soundcore Sleep A30 Special Sleep Earbuds (Mist Lilac Special, Solo)](https://dealectric.com/soundcore-sleep-a30-special): stock in stock → sold out
+- [Soundcore Sleep A30 Special Sleep Earbuds (Mist Lilac Special, Solo)](https://dealectric.com/soundcore-sleep-a30-special): price 169.99 → 199.99
+- [Tapo C220 2K QHD Indoor Pan/Tilt Security Camera](https://dealectric.com/tp-link-tapo-c220): stock in stock → sold out
+- [FOSSiBOT F1800 Portable Power Station, 1,024 Wh LiFePO4, 1,800 W](https://dealectric.com/fossibot-f1800-1024wh): ship date Dec 25, 2026 → no date given
+- [Tapo C216 HybridCam 360 2K Indoor/Outdoor Pan/Tilt Security Camera](https://dealectric.com/tp-link-tapo-c216): stock in stock → sold out
+- [Renogy REGO 12V 400Ah LiFePO4 Battery](https://dealectric.com/renogy-rego-12v-400ah-lifepo4): stock in stock → sold out
+- [Vatrer 12V 300Ah Self-Heating UL 1973 battery](https://dealectric.com/vatrer-12v-300ah-self-heating-ul-1973-200a): automatic discount none → Get $10 off your first order: 619.99
+- [Lofree Hyzen 65% Mechanical Magnetic Keyboard, Space Gray, Wired USB-C](https://dealectric.com/lofree-hyzen): automatic discount none → 15% Off Keyboards - December Holiday Sale: 228.65
+- [Aurzen EAZZE D1R Cube Roku TV Smart Projector, US projector-only version](https://dealectric.com/aurzen-eazze-d1r-cube-roku-tv): automatic discount none → ROKUTV30: 175.0
+- [UGREEN MagFlow 2-in-1 Magnetic Wireless Charger (Qi2 25W, MagSafe-Compatible)](https://dealectric.com/ugreen-magflow-qi2-25w-2-in-1-folding-stand-55960): list price 59.99 → None
+- [Redodo 12V 320Ah Mini Bluetooth LiFePO4 Battery, 200A BMS](https://dealectric.com/redodo-12v-320ah-mini-bluetooth): automatic discount none → AUTO 5% OFF-Applied: 608.0
+- [UPERFECT BE156EF 15.6-inch Portable Monitor with Built-in Battery and Bluetooth Keyboard](https://dealectric.com/uperfect-be156ef): automatic discount none → Merry Christmas: Buy 1 Get 10% Off: 162.0
+- [UPERFECT GR156BF 15.6-inch 120 Hz Portable Touchscreen Monitor with Built-in Battery](https://dealectric.com/uperfect-gr156bf): automatic discount none → XMASPECIAL20: 216.0
+- [AOHi The Future Starship Pro 310W Power Bank, 20,000 mAh, with 240 W USB-C Cable](https://dealectric.com/aohi-future-starship-pro-310w-20000mah): automatic discount none → Starship Pro 20K Bundle: 99.6
+- [LiTime 36V 100Ah Bluetooth Marine LiFePO₄ Battery](https://dealectric.com/litime-36v-100ah-bluetooth-marine): automatic discount none → Christmas Power Sale – 10%OFF: 735.3
+- [LiTime 36V 100Ah Compact Bluetooth Lithium Battery](https://dealectric.com/litime-36v-100ah-compact-bluetooth): automatic discount none → Christmas Power Sale — 6% OFF with $799 Purchase: 830.49
+- [LiTime 36V 100Ah OBM Bluetooth Lithium Battery](https://dealectric.com/litime-36v-100ah-obm-bluetooth): automatic discount none → Christmas Power Sale – 17%OFF: 717.54
+- [LiTime 36V 50Ah Marine Trolling Motor LiFePO4 Battery](https://dealectric.com/litime-36v-50ah-marine-trolling-motor): automatic discount none → Christmas Power Sale – 10%OFF: 396.0
+- [LiTime 36V 50Ah Marine Trolling Motor Lithium Battery with Bluetooth](https://dealectric.com/litime-36v-50ah-marine-trolling-motor-bluetooth): automatic discount none → Christmas Power Sale – 15%OFF: 421.6
+- [Redodo 12V 410Ah Group 8D LiFePO4 Battery](https://dealectric.com/redodo-12v-410ah-group-8d): automatic discount none → AUTO 6% OFF-Applied: 874.2
+- [LiTime 12V 460Ah Group 8D LiFePO4 Battery](https://dealectric.com/litime-12v-460ah-group-8d): automatic discount none → Christmas Power Savings – 10%OFF: 913.68
+- [LiTime LiHeat 12V 460Ah Mini Dual-Mode Self-Heating Battery with 80A Charger](https://dealectric.com/litime-liheat-12v-460ah-mini-with-80a-charger): automatic discount none → Christmas Power Sale – 10%OFF: 1205.97
+- [Synology DiskStation DS1825+ 8-Bay NAS, AMD Ryzen V1500B, 8 GB DDR4 ECC, 2× 2.5GbE (diskless)](https://dealectric.com/synology-ds1825-plus): price 1449.99 → 1497.79
+- [BLUETTI Pioneer Na + 100 W Solar Panel Kit (900 Wh, 1,500 W)](https://dealectric.com/bluetti-pioneer-na-100w-solar-kit): price 949.0 → 899.0
+- [BLUETTI Pioneer Na + Charger 2 Bundle (900 Wh, 1,500 W)](https://dealectric.com/bluetti-pioneer-na-charger-2-bundle): price 1099.0 → 1149.0
+- [BLUETTI Pioneer Na + Charger 2 Bundle (900 Wh, 1,500 W)](https://dealectric.com/bluetti-pioneer-na-charger-2-bundle): list price 1199.0 → None
+- [XPPen Deco Pro LW (Gen 2) with ACK05 Wireless Shortcut Remote](https://dealectric.com/xppen-deco-pro-lw-with-ack05-wireless-shortcut-remote-amazon): price 143.99 → 151.99
+- [XPPen Deco mini7W V2 Wireless Drawing Tablet](https://dealectric.com/xppen-deco-mini7w-v2-wireless-drawing-tablet-amazon): price 44.99 → 69.99
+- [TerraMaster F4-425 Plus 4-Bay NAS, Intel N95, 8 GB, 2× 5GbE, 3× M.2 (diskless)](https://dealectric.com/terramaster-f4-425-plus-4-bay-nas-amazon): price 599.99 → 539.99
+- [Kasa Apple HomeKit Outdoor Smart Plug EP40A, 2 Sockets](https://dealectric.com/kasa-apple-homekit-outdoor-smart-plug-ep40a-amazon): price 25.59 → 25.5
+- [BLUETTI 3× EnergyPro 6K + AT1 Smart Distribution Panel](https://dealectric.com/bluetti-3-energypro-6k-at1-smart-distribution-panel): price 12779.0 → 15430.0
+- [BLUETTI 3× EnergyPro 6K + AT1 Smart Distribution Panel](https://dealectric.com/bluetti-3-energypro-6k-at1-smart-distribution-panel): list price 15430.0 → None
+- [C2000 Gen 2](https://dealectric.com/anker-solix-c2000-gen-2): ship date Apr 3, 2027 → Apr 5, 2027
+- [UltraCharge Pro 3-in-1 (WIZ040)](https://dealectric.com/belkin-ultracharge-pro-3-in-1-wiz040): stock in stock → sold out
+- [NASync DXP4800 Pro](https://dealectric.com/ugreen-nasync-dxp4800-pro): stock in stock → sold out
+- [NASync DXP4800 Pro](https://dealectric.com/ugreen-nasync-dxp4800-pro): ship date Dec 20, 2026 → ships now
+- [F3600 Pro](https://dealectric.com/fossibot-f3600-pro): ship date Dec 23, 2026 → no date given
+- [Premium WordPress hosting](https://dealectric.com/hostinger-premium-wordpress-hosting): price 143.52 → 2.99
+- [Premium WordPress hosting](https://dealectric.com/hostinger-premium-wordpress-hosting): list price 575.52 → 11.99
+- [48V 100Ah Bluetooth Golf Cart Battery (2C) + LiTime 58.4V 18A charger](https://dealectric.com/litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58): automatic discount Christmas Power Sale — 6% OFF with $799 Purchase: 1218.69 → Christmas Power Sale – 8%OFF: 1179.13
+- [Nano Charger 45W with USB-C to USB-C Cable (B2692)](https://dealectric.com/anker-nano-charger-45w-with-usb-c-to-usb-c-cable-b2692): automatic discount WS243KP0IP: 22.1 → no automatic discount in the cart
+- [6000XP](https://dealectric.com/eg4-6000xp): stock in stock → sold out
+- [Travel S Essential Package](https://dealectric.com/torqeedo-travel-s-essential-package): ship date Jan 5, 2027 → no date given
+- [S4 Plus V3](https://dealectric.com/vapcell-s4-plus-v3): price 43.99 → 42.99
+- [V5 51.2V 100Ah (5.12 kWh)](https://dealectric.com/pytes-v5-51-2v-100ah-5-12-kwh): automatic discount No label in cart (price shown struck $1,450.00 then $1,377.50; 5% off): 1377.5 → no automatic discount in the cart
+- [SoundLink Flex (2nd Gen)](https://dealectric.com/bose-soundlink-flex-2nd-gen): ship date Dec 21, 2026 → ships now
+- [BC112B](https://dealectric.com/gpx-bc112b): stock in stock → sold out
+- [10-Outlet Heavy Duty Metal Surge Protector 2800J](https://dealectric.com/crst-10-outlet-heavy-duty-metal-surge-protector-2800j): price 29.99 → 27.0
+- [10-Outlet Heavy Duty Metal Surge Protector 2800J](https://dealectric.com/crst-10-outlet-heavy-duty-metal-surge-protector-2800j): automatic discount Christmas Sale: 10% Off: 27.0 → no automatic discount in the cart
+- [12-Outlet Metal Surge Protector 2100J (mountable)](https://dealectric.com/crst-12-outlet-metal-surge-protector-2100j-mountable): price 49.99 → 45.0
+- [12-Outlet Metal Surge Protector 2100J (mountable)](https://dealectric.com/crst-12-outlet-metal-surge-protector-2100j-mountable): automatic discount Christmas Sale: 10% Off: 45.0 → no automatic discount in the cart
+- [CORE One+ (Gen 2), assembled](https://dealectric.com/prusa-core-one-plus-gen-2-assembled): ship date Jan 16, 2027 → Jan 18, 2027
+- [Z90 Master](https://dealectric.com/ddpai-z90-master): automatic discount VIP20: 303.2 → VIP20: 239.2
+- [G915 X LIGHTSPEED TKL](https://dealectric.com/logitech-g915-x-lightspeed-tkl): price 139.99 → 129.99
+- [Sky Lite Evolve](https://dealectric.com/blisslights-sky-lite-evolve): stock in stock → sold out
+- [Stellar NACS to J1772](https://dealectric.com/a2z-ev-stellar-nacs-to-j1772): price 109.65 → 103.2
+- [Sentinel HDi65S Black WiFi](https://dealectric.com/alorair-sentinel-hdi65s-black-wifi): automatic discount Coupon: save20: 624.93 → Coupon: save20: 614.93
+- [FlexBOSS21](https://dealectric.com/eg4-flexboss21): ship date mid-January 2027 → ships now
+- [FlexBOSS21](https://dealectric.com/eg4-flexboss21): automatic discount none → automatic discount: 3419.99
+- [Cubix100 48V 100Ah](https://dealectric.com/eco-worthy-cubix100-48v-100ah): ship date Dec 21, 2026 → ships now
+- [Cubix100 48V 100Ah](https://dealectric.com/eco-worthy-cubix100-48v-100ah): list price 1299.0 → None
+- [PICOGLF4024240SUL 4000W 24V 120/240V split phase (UL/CSA listed)](https://dealectric.com/aims-power-picoglf4024240sul-4000w-24v-120-240v-split-phase-ul): ship date Jan 16, 2027 → Jan 18, 2027
+- [HP10024D 10000W 24V 120/240V split phase inverter charger](https://dealectric.com/sigineer-hp10024d-10000w-24v-120-240v-split-phase-inverter): ship date Jan 15, 2027 → no date given
+- [5K 48V All-in-One Split Phase](https://dealectric.com/sol-ark-5k-48v-all-in-one-split-phase): ship date ships now → Jan 3, 2027
+- [15K-2P Hybrid Inverter (SA-15K-2P-N)](https://dealectric.com/sol-ark-15k-2p-hybrid-inverter-sa-15k-2p-n): ship date Jan 2, 2027 → Jan 3, 2027
+- [CORE One L+](https://dealectric.com/prusa-core-one-l-plus): ship date Feb 13, 2027 → Feb 15, 2027
+- [MultiCooler (42 qt)](https://dealectric.com/bluetti-multicooler-42-qt): price 699.0 → 669.0
+- [C 3050](https://dealectric.com/nad-c-3050): stock sold out → in stock
+- [P2S](https://dealectric.com/bambu-lab-p2s-3): price 449.0 → 649.0
+- [P2S](https://dealectric.com/bambu-lab-p2s-3): list price 549.0 → None
+- [X2D](https://dealectric.com/bambu-lab-x2d-2): ship date Dec 24, 2026 → Jan 6, 2027
+- [H2S](https://dealectric.com/bambu-lab-h2s): ship date Dec 31, 2026 → ships now
+- [H2S](https://dealectric.com/bambu-lab-h2s): list price 1199.0 → None
+- [S5000 + Expansion Battery + 2× 400W Solar Panel](https://dealectric.com/anker-solix-s5000-plus-expansion-battery-plus-2-400w-solar-panel): ship date Apr 3, 2027 (S5000 and expansion battery (400W panels ship separately, date unspecified)) → Apr 5, 2027 (S5000 and expansion battery)
+- [MagHub Dual Lite 16"](https://dealectric.com/invzi-maghub-dual-lite-16): price 399.0 → 329.0
+- [ELITE 10-2CH](https://dealectric.com/blackvue-elite-10-2ch): price 543.6 → 603.99
+- [ELITE 10-2CH](https://dealectric.com/blackvue-elite-10-2ch): automatic discount none → Holiday Sale 10%: 543.6
+- [BoostCharge Compact USB-C Charger 30W (WCA008)](https://dealectric.com/belkin-boostcharge-compact-usb-c-charger-30w-wca008): stock in stock → sold out
+- [Elite 9-2CH](https://dealectric.com/blackvue-elite-9-2ch): price 467.1 → 518.99
+- [Elite 9-2CH](https://dealectric.com/blackvue-elite-9-2ch): automatic discount none → Holiday Sale 10%: 467.1
+- [DELTA 3 Max](https://dealectric.com/ecoflow-delta-3-max-3): list price 1199.0 → None
+- [RIVER 2 Pro](https://dealectric.com/ecoflow-river-2-pro): stock in stock → sold out
+- [RIVER 2 Pro](https://dealectric.com/ecoflow-river-2-pro): ship date late December 2026 → ships now
+
+## Alternatives
+
+- added: [ALLPOWERS P1800 + SF200 200 W Solar Generator Kit (1,024 Wh, 1,800 W)](https://dealectric.com/allpowers-p1800-sf200-solar-kit) → EcoFlow DELTA 3 Classic + 2 × 100 W Rigid Solar Panels: Same 1,024 Wh LiFePO4 and 1,800 W, with 200 W of rigid solar
+- added: [Amazfit Active 2 Round, 44 mm, standard version](https://dealectric.com/amazfit-active-2-round) → Amazfit Active 2 (Round): Same 44 mm round AMOLED, HYROX Race and 10-day battery
+- removed: [TEAC W-1200 Dual Cassette Deck, Black (Silver at the same price)](https://dealectric.com/teac-w-1200-dual-cassette-deck) → teac-w-1200-dual-cassette-deck-amazon: ships again (pre)
+
+## No qualifying substitute
+
+- [BLUETTI Elite 30 V2 + 100 W Solar Panel Kit (288 Wh, 600 W)](https://dealectric.com/bluetti-elite-30-v2-100w-solar-kit): The 2026-12-03 check found no candidate that matched the original's 288 Wh, 600 W and 100 W panel and shipped sooner. The last pick, BLUETTI's Elite 30 mini + 100 W panel kit on Amazon (B0HMKR7119), stopped being sold as a kit: on 2026-12-03 that listing opened the Elite 30 mini station alone (B0HMJ527CS, $249.99, no panel). The 600 W-class kits failed on 2026-12-01 (ALLPOWERS R600 + 100 W and BLUETTI AC50B + 100 W sold out, EcoFlow RIVER 3 Plus + 110 W unavailable on Amazon, DARAN 600 W + 80 W outside the price band).
+- [QIDI Max4 Large Enclosed CoreXY 3D Printer, 65 °C active chamber heating, 370 °C nozzle, 390 × 390 × 340 mm](https://dealectric.com/qidi-max4): The QIDI Max4 is in stock at the QIDI US store for $1,049. On 2026-12-07, QIDI said the printer ships from its US warehouse in 1-3 business days. The free Polar Cooler gift ships separately from Jan 18, 2027 (read 2026-12-18).
+- [Phrozen Sonic Saber Blade Replacement Kit (20 blades)](https://dealectric.com/phrozen-sonic-saber-blade-replacement-kit): The only blades confirmed to fit the Sonic Saber are Phrozen's own kit and Amazon reseller listings that name the Sonic Saber. Phrozen's own kit is this product; the other listings all cost $25 or more ($25–26 at other stores, $147.68 and $232.20 on Amazon), which is far outside ±25% of $10 ($7.50–$12.50). The in-band blade packs on Amazon (Hanboost C1 $10.99, HOZO $9.99) are made for other cutters, and none confirms the 18 × 4 × 0.38 mm size or Sonic Saber fit. The only pool item is the cutter itself, which is sold out and not a blade substitute.
+- [Gamakay x NaughShark NS68 Hall Effect Keyboard, 65%, Tri-mode (cable, 2.4 GHz, Bluetooth)](https://dealectric.com/gamakay-ns68-tri-mode): Nothing I could check today is an in-stock wireless 65% Hall effect board priced within ±25% of $39.99 ($29.99–$49.99). Our listed candidates are sold out (NS68 wired), not the same use (TK101 has mechanical switches and a 98% layout), or over the price band (NS75, TK75 series, Lofree). Other tri-mode 65% HE boards found (Attack Shark X68 PRO HE and X65 PRO HE at about $72, AULA WIN68 HE Pro at about $54) are also over the band. The same NS68 tri-mode on Amazon (B0F284BYSR) could not be read today (HTTP 503), so its price and stock are not confirmed. It is listed as a provisional runner-up for the upkeep to re-read live.
+- [BLUETTI Apex 200 + B300K + 2× 200 W Solar Panel Kit (5,324.8 Wh, 3,200 W, 400 W of panels)](https://dealectric.com/bluetti-apex-200-b300k-2x200w-solar-kit): None: kits that ship now hold 28%+ less.
+- [BLUETTI Apex 300 + B300K + 2× 200 W Solar Panel Kit (5,529.6 Wh, 3,840 W, 400 W of panels)](https://dealectric.com/bluetti-apex-300-b300k-2x200w-solar-kit): None: the ships-now kits with panels in the band hold 3,840 Wh, 31% under 5,530 Wh; EcoFlow's TITAN panel bundles on Amazon show no stock line.
+- [BLUETTI Apex 300 + B300K + 2× 350 W Solar Panel Kit (5,529.6 Wh, 3,840 W, 700 W of panels)](https://dealectric.com/bluetti-apex-300-b300k-2x350w-solar-kit): None: as Apex 300 + B300K + 2 × 200 W.
+- [BLUETTI Apex 300 + B300K + 500 W Solar Panel Kit (5,529.6 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b300k-500w-solar-kit): None: as Apex 300 + B300K + 2 × 200 W.
+- [BLUETTI Apex 300 + B500K + 500 W Solar Panel Kit (7,884.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b500k-500w-solar-kit): None: ~8 kWh at 120/240 V with panels that ships now is +36% or more over $4,399.
+- [BLUETTI Apex 300 + 2× B300K + 2× 200 W Solar Panel Kit (8,294.4 Wh, 3,840 W, 400 W of panels)](https://dealectric.com/bluetti-apex-300-2-b300k-2x200w-solar-kit): None: as above (+30% over $4,599).
+- [BLUETTI Elite 100 mini + 350 W Solar Panel Kit (1,004.8 Wh, 700 W)](https://dealectric.com/bluetti-elite-100-mini-350w-solar-kit): None confirmed: on 2026-11-26 no ~1 kWh kit with 350–400 W of panels shipped now within ±25% of the then $999; at $899 the P1800 + 400 W ($698, -22%) falls inside the band and its stock has not been rechecked since 2026-11-26; the Elite 100 Mini + 100 W is -41%.
+- [BLUETTI Elite 300 + 2× 200 W Solar Panel Kit (3,014.4 Wh, 2,400 W, 400 W of panels)](https://dealectric.com/bluetti-elite-300-2x200w-solar-kit): None: no ~3 kWh kit with ~400 W of panels shipped when checked on 2026-11-26 within ±25% of the kit's $1,499.99 Black Friday price that day (Nature's Generator L3600 + 200 W, $1,849.99, has half the panels).
+- [BLUETTI Pioneer Na + 350 W Solar Panel Kit (900 Wh, 1,500 W)](https://dealectric.com/bluetti-pioneer-na-350w-solar-kit): None: Pioneer Na + 100 W ($849) is 35% under $1,299; no other sodium-ion station is sold in the US.
+- [BLUETTI AC180 + Charger 1 + 200 W Solar Panel Kit (1,152 Wh, 1,800 W)](https://dealectric.com/bluetti-ac180-charger-1-200w-solar-kit): None: nothing with an alternator charger and a panel ships now within ±25% of $1,018.
+- [BLUETTI Apex 200 + Charger 2 + 2× 200 W Solar Panel Kit (2,560 Wh, 3,200 W)](https://dealectric.com/bluetti-apex-200-charger-2-2x200w-solar-kit): None: nothing with Charger 2-class alternator charging and panels ships sooner within the band.
+- [BLUETTI Apex 200 + Charger 2 + 2× 350 W Solar Panel Kit (2,560 Wh, 3,200 W)](https://dealectric.com/bluetti-apex-200-charger-2-2x350w-solar-kit): None: as above.
+- [BLUETTI Apex 200 + Charger 2 + 2× 500 W Solar Panel Kit (2,560 Wh, 3,200 W)](https://dealectric.com/bluetti-apex-200-charger-2-2x500w-solar-kit): None: as above.
+- [BLUETTI Apex 300 + B300K + Charger 2 + DC Hub Bundle (5,529.6 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b300k-charger-2-dc-hub): None: as above.
+- [BLUETTI Apex 300 + Charger 2 + DC Hub Bundle (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-charger-2-dc-hub): None: as above.
+- [BLUETTI Elite 400 + Charger 2 Bundle (3,840 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-400-charger-2-bundle): None: as Charger 1.
+- [BLUETTI Elite 400 + Charger 1 Bundle (3,840 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-400-charger-1-bundle): None: no 3–4 kWh station with an alternator charger ships now within ±25%.
+- [BLUETTI FridgePower + Charger 2 + DC Hub + 200 W Solar Panel Kit (2,016 Wh, 1,800 W)](https://dealectric.com/bluetti-fridgepower-charger-2-dc-hub-200w-solar-kit): None: nothing with an alternator charger, a panel and ~2 kWh ships now within the band (Elite 300 + 2 × 200 W also waits for its panel, to Jan 8, about two and a half months before this kit, whose FridgePower now ships late March 2027).
+- [BLUETTI FridgePower + Charger 2 + DC Hub Bundle (2,016 Wh, 1,800 W)](https://dealectric.com/bluetti-fridgepower-charger-2-dc-hub): None: the Elite 300 has no Charger 2 bundle on BLUETTI's store; the EcoFlow DELTA 2 Max + alternator charger ($1,249) is 26.5% under.
+- [BLUETTI Elite 200 V2 + Charger 1 560 W Alternator Charger Bundle (2,073.6 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-200-v2-charger-1-bundle): None: the EcoFlow DELTA 2 Max + alternator charger ($1,249) is 14% over this bundle's $1,099 store price, and 20% over its $1,044.05 through our link with code DEALECTRIC.
+- [Mobile Pixels Trio 3 Pro Triple Laptop Screen Extender, 2 × 14.1" 1400p](https://dealectric.com/mobile-pixels-trio-3-pro): The original is orderable and expected to ship within 14 days.
+- [Apple Watch SE 3 GPS + Cellular, 40 mm](https://dealectric.com/apple-watch-se-3-gps-cellular-40mm): The exact original ASIN was back in stock from Amazon.com at $249 on Dec. 21.
+
+## Pending (needs the next run or a hand step)
+
+- Growatt 200 W Foldable Solar Panel, MC4, IP67: over this run's research cap; next run
+- OSCAL PowerMax 3600 SE Portable Power Station, 3,600 Wh, 3,600 W AC: over this run's research cap; next run
+- MOVA LiDAX Ultra 1000 Robot Lawn Mower, 0.25 acre, 3D LiDAR, no RTK, no wire: over this run's research cap; next run
+- MOVA LiDAX Ultra 2000 Robot Lawn Mower, 0.5 acre, 3D LiDAR, no RTK, no wire: over this run's research cap; next run
+- Synology DiskStation DS925+ 4-Bay NAS, AMD Ryzen V1500B, 4 GB DDR4 ECC: over this run's research cap; next run
+- Samsung Galaxy Tab S10 FE+ 13.1-inch 128GB Wi-Fi Android Tablet, US Version, Blue: over this run's research cap; next run
+- TESmart HKS801-L23 8-Port HDMI KVM Switch, 4K 30 Hz, RS232/LAN Control: over this run's research cap; next run
+- TESmart HKS801-M24 8-Port HDMI 2.1 KVM Switch, 4K 144 Hz / 8K 60 Hz, USB 3.2 Gen 1: over this run's research cap; next run
+- NUU B40 5G Unlocked Android Phone with 1.6-inch Rear AMOLED Screen, 8 GB / 256 GB: over this run's research cap; next run
+- TESmart HKS201-EB23 2-Port HDMI KVM Switch, 4K 60 Hz 4:4:4, EDID Emulation, 2 PCs 1 Monitor (B Series): over this run's research cap; next run
+- TESmart HKS201-P23 2-Port HDMI KVM Switch Kit, 4K 60 Hz, USB 3.0 Docking Station, EDID, 2 PCs 1 Monitor: over this run's research cap; next run
+- TESmart HKS202-M24 HDMI 2.1 Dual 4K 144 Hz KVM Switch Gaming Dock, 2 PCs 2 Monitors, EDID, VRR, ALLM: over this run's research cap; next run
+- BLUETTI SORA 500 Portable Solar Panel, 500 W: over this run's research cap; next run
+- Phrozen Sonic Saber Ultrasonic Cutter: over this run's research cap; next run
+- Phrozen Sonic Mini 8K S 7.1" LCD Resin 3D Printer: over this run's research cap; next run
+- FOSSiBOT F2400 Portable Power Station, 2,048 Wh LiFePO4, 2,400 W: over this run's research cap; next run
+- BLUETTI Apex 300 + B300K Home Battery Backup Bundle (5,529.6 Wh LiFePO4, 3,840 W): over this run's research cap; next run
+- Anker SOLIX E10 (1× Power Module + 2× B6000 Battery), 12.288 kWh, 7.68 kW rated / 10 kW turbo, 9 kW solar input, 120/240 V: over this run's research cap; next run
+- Anker SOLIX S2000 Portable Power Station, 2,010 Wh LFP, 1,500 W: over this run's research cap; next run
+- BLUETTI Apex 300 + B300K + SolarX 4K Bundle (5,529.6 Wh, 3,840 W, up to 4,000 W solar): over this run's research cap; next run
+- GardePro E5S Non-Cellular Trail Camera, 64MP Photo & 1296P HD Video: over this run's research cap; next run
+- Mango Power E Home Backup and Portable Power Station, 3,533 Wh CATL LFP, 3,000 W: over this run's research cap; next run
+- Lumary Wi-Fi Smart Gimbal Recessed Light 4 inch 9W (4-pack): over this run's research cap; next run
+- BLUETTI Apex 300 + B300K + Home Backup Kit (Single Apex 300), 5,529.6 Wh, 3,840 W, 120/240 V: over this run's research cap; next run
+- BLUETTI Elite 100 mini Portable Power Station, 1,004.8 Wh, 700 W: over this run's research cap; next run
+- EcoFlow TITAN 5000 Plus (5,017.6 Wh, 7,200 W, up to 10 kW with solar): over this run's research cap; next run
+- BLUETTI FridgePower: over this run's research cap; next run
+- Soundcore C40i: over this run's research cap; next run
+- QIDI Q2C: over this run's research cap; next run
+- LiTime 48(58.4) V 30A LiFePO4 Charger: over this run's research cap; next run
+- VEVOR 30 ft 10 AWG Solar Panel Extension Cable (pair): over this run's research cap; next run
+- 3DMakerpro Toucan (Standard): over this run's research cap; next run
+- Jackery Solar Generator 5000 Plus + 2× 200 W Solar Panels (5,040 Wh, 7,200 W, 400 W of panels): over this run's research cap; next run
+- ALLPOWERS R3500 + 2× SP039 600 W Solar Generator Kit (3,168 Wh, 3,200 W, 1,200 W of panels): over this run's research cap; next run
+- Gamakay x NaughShark NS68 Hall Effect Keyboard, 65%, wired, 8,000 Hz, 0.01 mm rapid trigger: over this run's research cap; next run
+- Vantrue OnDash N4 3-Channel Dash Cam, 1440p front + 1080p cabin + 1080p rear: over this run's research cap; next run
+- ALLPOWERS VOLIX P300 Portable Power Station, 256 Wh LiFePO4, 300 W: over this run's research cap; next run
+- BLUETTI Elite 10 Mini Portable Power Station, 128 Wh LiFePO4, 200 W (Deep Grey): over this run's research cap; next run
+- Anker SOLIX C1000 Gen 2 Portable Power Station, 1,024 Wh LiFePO4, 2,000 W: over this run's research cap; next run
+- BLUETTI Elite 400 Portable Power Station, 3,840 Wh, 2,600 W: over this run's research cap; next run
+- Goal Zero New Sherpa 100AC Power Bank with AC Outlet, 94.7 Wh: over this run's research cap; next run
+- EPOMAKER HE108 Hall Effect Keyboard, 100%, 108 keys, wired / 2.4 GHz / Bluetooth, with Puff Aviator coiled USB cable (bundle): over this run's research cap; next run
+- QNAP TS-233-US 2-Bay NAS, ARM Cortex-A55 quad-core, 2 GB DDR4 (diskless): over this run's research cap; next run
+- Gitzo Traveler Series 1 Carbon Fiber Tripod, 4 sections, legs only (GT1545TUS): over this run's research cap; next run
+- Goal Zero Yeti 1500 Portable Power Station, 1,505 Wh LiFePO4, 2,000 W: over this run's research cap; next run
+- ATK RS6 Ultra Hall Effect Gaming Keyboard, 65%, wired, 8,000 Hz, aluminum case (Rosy Fairy, Gateron Jade Gaming): over this run's research cap; next run
+- Apple Watch Series 12 GPS 42mm Smartwatch: over this run's research cap; next run
+- SPYPOINT Flex-M2 Cellular Trail Camera, 32MP, 1080p, GPS, Dual-SIM LTE: over this run's research cap; next run
+- Creality K3 Multi-Material & Multicolor 3D Printer, 4 KliTek nozzles with 5 s nozzle changes, 260 × 260 × 260 mm: over this run's research cap; next run
+- BLUETTI Elite 200 mini Portable Power Station, 2,009.6 Wh LiFePO4, 1,500 W: over this run's research cap; next run
+- VEVOR IC36 Portable Car Refrigerator with Ice Making Function, 38 QT (36 L), single zone: over this run's research cap; next run
+- Enabot EBO Air FamilyBot Mobile Pet Camera Robot, 1080p, automatic laser, infrared auto-recharge: over this run's research cap; next run
+- BLUETTI 200W Portable Solar Panel: over this run's research cap; next run
+- Renogy E.Flex 200W N-Type Portable Solar Panel: over this run's research cap; next run
+- Creality Falcon A1 10W enclosed diode laser engraver and cutter, Class 1, built-in HD camera: over this run's research cap; next run
+- Hcalory TB2 Diesel Heater Toolbox2, 6 L, all-in-one, Bluetooth control: over this run's research cap; next run
+- Bambu Lab Bambu Bus Cable - 6pin for AMS 2 Pro and AMS HT: over this run's research cap; next run
+- Soundcore P40i Certified Refurbished, Navy Blue: over this run's research cap; next run
+- Soundcore Sleep A30 Special Sleep Earbuds (Mist Lilac Special, Solo): over this run's research cap; next run
+- Baseus Bowie MC2 NC Open-Ear True Wireless Earbuds, Black: over this run's research cap; next run
+- Tapo C220 2K QHD Indoor Pan/Tilt Security Camera: over this run's research cap; next run
+- FOSSiBOT F1800 Portable Power Station, 1,024 Wh LiFePO4, 1,800 W: over this run's research cap; next run
+- EcoFlow DELTA 3 Solar Generator with 220 W Solar Panel: over this run's research cap; next run
+- EcoFlow DELTA 3800 Gen4 + 400 W Solar Panel: over this run's research cap; next run
+- Tapo C216 HybridCam 360 2K Indoor/Outdoor Pan/Tilt Security Camera: over this run's research cap; next run
+- VEVOR CX50 50 L Wheeled 12V Portable Fridge Freezer: over this run's research cap; next run
+- VEVOR C50 53-Quart Portable Car Refrigerator: over this run's research cap; next run
+- VEVOR CX50 50 L Single-Zone Car Fridge with Wheels: over this run's research cap; next run
+- Renogy REGO 12V 400Ah LiFePO4 Battery: over this run's research cap; next run
+- EcoFlow RIVER 3 Portable Power Station, 245 Wh LiFePO4, 300 W: over this run's research cap; next run
+- EcoFlow DELTA 3 Portable Power Station, 1,024 Wh LiFePO4, 1,800 W: over this run's research cap; next run
+- EcoFlow DELTA 3 Plus Portable Power Station, 1,024 Wh LiFePO4, 1,800 W: over this run's research cap; next run
+- BLUETTI Elite 30 V2 + 60 W Solar Panel Kit (288 Wh, 600 W): over this run's research cap; next run
+- ALLPOWERS R3500 Home Backup Power Station, 3,168 Wh LiFePO4, 3,200 W: over this run's research cap; next run
+- EcoFlow DELTA 2 Max Portable Power Station, 2,048 Wh LiFePO4, 2,400 W: over this run's research cap; next run
+- ALLPOWERS R3500 + SP037 400 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS P1800 + 600 W Solar Generator Kit (1,024 Wh, 1,800 W): over this run's research cap; next run
+- ALLPOWERS R3500 + SP039 600 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS R3500 + SF200 200 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS R3500 + SF100 100 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS R1500 + SF100 100 W Solar Generator Kit (1,152 Wh, 1,800 W): over this run's research cap; next run
+- BLUETTI Apex 200 + 2× 200 W Solar Panel Kit (2,560 Wh, 3,200 W, 400 W of panels): over this run's research cap; next run
+- BLUETTI Apex 200 + 350 W Solar Panel Kit (2,560 Wh, 3,200 W): over this run's research cap; next run
+- BLUETTI Apex 200 + 500 W Solar Panel Kit (2,560 Wh, 3,200 W): over this run's research cap; next run
+- BLUETTI Apex 300 + 350 W Solar Panel Kit (2,764.8 Wh, 3,840 W): over this run's research cap; next run
+- BLUETTI Apex 300 + 500 W Solar Panel Kit (2,764.8 Wh, 3,840 W): over this run's research cap; next run
+- BLUETTI Apex 300 + 2× 200 W Solar Panel Kit (2,764.8 Wh, 3,840 W, 400 W of panels): over this run's research cap; next run
+- BLUETTI Elite 30 mini + 60 W Solar Panel Kit (288 Wh, 300 W): over this run's research cap; next run
+- BLUETTI Elite 30 mini + 100 W Solar Panel Kit (288 Wh, 300 W): over this run's research cap; next run
+- BLUETTI Elite 100 mini + 100 W Solar Panel Kit (1,004.8 Wh, 700 W): over this run's research cap; next run
+- BLUETTI Elite 100 mini + 200 W Solar Panel Kit (1,004.8 Wh, 700 W): over this run's research cap; next run
+- BLUETTI Elite 200 V2 + 350 W Solar Panel Kit (2,073.6 Wh, 2,600 W): over this run's research cap; next run
+- BLUETTI Elite 300 + 350 W Solar Panel Kit (3,014.4 Wh, 2,400 W): over this run's research cap; next run
+- BLUETTI Elite 300 + 500 W Solar Panel Kit (3,014.4 Wh, 2,400 W): over this run's research cap; next run
+- BLUETTI Elite 400 + 350 W Solar Panel Kit (3,840 Wh, 2,600 W): over this run's research cap; next run
+- BLUETTI Elite 400 + 500 W Solar Panel Kit (3,840 Wh, 2,600 W): over this run's research cap; next run
+- BLUETTI Elite 400 + 2× 200 W Solar Panel Kit (3,840 Wh, 2,600 W, 400 W of panels): over this run's research cap; next run
+- BLUETTI Pioneer Na + 200 W Solar Panel Kit (900 Wh, 1,500 W): over this run's research cap; next run
+- ALLPOWERS R3500 + 2× SP037 400 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS R3500 + 2× SF200 200 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS R3500 + 2× SF100 100 W Solar Generator Kit (3,168 Wh, 3,200 W): over this run's research cap; next run
+- ALLPOWERS SP033 200 W Foldable Solar Panel: over this run's research cap; next run
+- OSCAL PowerMax 6000 + PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W): over this run's research cap; next run
+- OSCAL PowerMax 6000 + 2× PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W): over this run's research cap; next run
+- OSCAL PowerMax 6000 + 3× PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W): over this run's research cap; next run
+- OSCAL PowerMax 6000 + 4× PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W): over this run's research cap; next run
+- BLUETTI 2× FridgePower + 2× BC200 Bundle (2× 2,016 Wh, 1,800 W): over this run's research cap; next run
+- BLUETTI Apex 200 + 2× B300K Bundle (8,089.6 Wh, 3,200 W): over this run's research cap; next run
+- BLUETTI Apex 200 + B500K Bundle (7,680 Wh, 3,200 W): over this run's research cap; next run
+- BLUETTI Apex 200 + B500K + 30A TT-30 Cable Bundle (7,680 Wh, 3,200 W): over this run's research cap; next run
+- BLUETTI Apex 200 + Charger 2 Bundle (2,560 Wh, 3,200 W): over this run's research cap; next run
+- BLUETTI Apex 300 + B300K + 50A Cable Bundle (5,529.6 Wh, 3,840 W): over this run's research cap; next run
+- BLUETTI Apex 300 + B300K + Hub D1 Bundle (5,529.6 Wh, 3,840 W): over this run's research cap; next run
+- BLUETTI Apex 300 + Hub D1 Bundle (2,764.8 Wh, 3,840 W): over this run's research cap; next run
+- BLUETTI Pioneer Na + 100 W Solar Panel Kit (900 Wh, 1,500 W): over this run's research cap; next run
+- BLUETTI Premium 100 V2 + 200 W Solar Panel Kit (1,024 Wh, 2,000 W): over this run's research cap; next run
+- BLUETTI Elite 200 V2 + Charger 2 Bundle (2,073.6 Wh, 2,600 W): over this run's research cap; next run
+- BLUETTI Elite 100 mini + Charger 1 Bundle (1,004.8 Wh, 700 W): over this run's research cap; next run
+- BLUETTI 2× FridgePower Pack (2× 2,016 Wh, 1,800 W): over this run's research cap; next run
+- BLUETTI FridgePower + 2× BC200 Bundle (6,048 Wh, 1,800 W): over this run's research cap; next run
+- BLUETTI FridgePower + 3× BC200 Bundle (8,064 Wh, 1,800 W): over this run's research cap; next run
+- BLUETTI FridgePower + BC200 Bundle (4,032 Wh, 1,800 W): over this run's research cap; next run
+- BLUETTI Elite 30 mini Portable Power Station (288 Wh, 300 W): over this run's research cap; next run
+- BLUETTI 2× B300K Expansion Battery for Apex 300 / Apex 200, 5,529.6 Wh: over this run's research cap; next run
+- BLUETTI PV100 FX 100 W Flexible Solar Panel, Set of 6 (600 W): over this run's research cap; next run
+- Enabot EBO Air 2 FamilyBot Mobile Pet Camera Robot, 2K, laser pointer, auto-docking: over this run's research cap; next run
+- TORRAS COOLiFY Air bladeless neck air conditioner with cooling plate, cooling, heating and fan modes, Matte Black: over this run's research cap; next run
+- Growatt HELIOS 3600 ×2 + Double Voltage Hub, 7,372 Wh LiFePO4, 120/240 V: over this run's research cap; next run
+- Mango Power E Solar Generator Kit Pro, 3,533 Wh LiFePO4, 3,000 W, 2 × 400 W panels: over this run's research cap; next run
+- EcoFlow DELTA 2 Max + 800 W Alternator Charger, 2,048 Wh LiFePO4, 2,400 W (Amazon): over this run's research cap; next run
+- ALLPOWERS P1800 + 100 W Solar Panel, 1,024 Wh LiFePO4, 1,800 W: over this run's research cap; next run
+- Xencelabs Pen Tablet Medium (Wireless Drawing Tablet Medium with 2 Battery-Free Pens and Pen Case): over this run's research cap; next run
+- Tapo P400M Matter Outdoor Smart Plug, 2 Individual Outlets, IP65: over this run's research cap; next run
+- Rexing C3 3-Channel Dash Cam, 4K front + 1080p cabin and rear, Wi-Fi: over this run's research cap; next run
+- RAPID Pro Power Bank 27,650 mAh 300W: over this run's research cap; next run
+- DELTA Pro 3: over this run's research cap; next run
+- C2000 Gen 2: over this run's research cap; next run
+- NASync DXP4800 Pro: over this run's research cap; next run
+- DotDisk 80Gbps SSD Enclosure: over this run's research cap; next run
+- F3600 Pro: over this run's research cap; next run
+- F3000: over this run's research cap; next run
+- DELTA 3 Classic Solar Generator (220 W bifacial panel): over this run's research cap; next run
+- C300: over this run's research cap; next run
+- DELTA 2 Max Solar Generator: over this run's research cap; next run
+- DELTA 3 Max Plus + 800W Alternator Charger: over this run's research cap; next run
+- HDC202-P23-N: over this run's research cap; next run
+- A1 mini: over this run's research cap; next run
+- MyGrid 10K Gen 2: over this run's research cap; next run
+- RAPID Power Bank (25,000mAh, 170W): over this run's research cap; next run
+- RAPID Pro Power Bank 27,650 mAh 300W (140W built-in cable): over this run's research cap; next run
+- DELTA 2 Max (station only): over this run's research cap; next run
+- 48V 105Ah Heated (charger included, warms from charger input below 32°F): over this run's research cap; next run
+- 400W 12V Complete Solar Panel Kit with 3.6kWh Battery: over this run's research cap; next run
+- A1 mini: over this run's research cap; next run
+- P125 Smart Plug Mini (2-pack): over this run's research cap; next run
+- SnapGo Air 10000mAh (P781): over this run's research cap; next run
+- DELTA Pro 3: over this run's research cap; next run
+- 200W Foldable Solar Panel with Frame, 30A PWM Controller: over this run's research cap; next run
+- AC70: over this run's research cap; next run
+- 1000W Pure Sine Wave Inverter 12V: over this run's research cap; next run
+- DELTA Pro Ultra: over this run's research cap; next run
+- Solar Extension Cable (3 m, pair): over this run's research cap; next run
+- DELTA 3000 Gen4: over this run's research cap; next run
+- DELTA 3 Plus + 400 W Portable Solar Panel: over this run's research cap; next run
+- C1000 Gen 2 + 100 W Bifacial Solar Panel: over this run's research cap; next run
+- X2D: over this run's research cap; next run
+- DELTA 3800 Gen4 + 4 × 160 W Solar Generator: over this run's research cap; next run
+- DELTA 3 Solar Kit + 2× 110 W: over this run's research cap; next run
+- DELTA 3 Max Solar Generator + 2× 220 W: over this run's research cap; next run
+- S5000 + Expansion Battery + 2× 400W Solar Panel: over this run's research cap; next run
+- J5 QMK Wireless: over this run's research cap; next run
+- K3 Version 3: over this run's research cap; next run
+- A229 Plus 3CH: over this run's research cap; next run
+- K2 HE: over this run's research cap; next run
+- Delta Max 18.5 (BE185CF touch, BE185DF non-touch): over this run's research cap; next run
+- RIVER 2 (240): over this run's research cap; next run
+- TITAN 5000: over this run's research cap; next run
+- JuiceGo 240Wh + 100 W solar panel kit: over this run's research cap; next run
+- N2 Front: over this run's research cap; next run
+- RAPID 20K 45W, built-in USB-C cable: over this run's research cap; next run
+- K3 HE: over this run's research cap; next run
+- RAPID Pro 3-in-1 Power Bank 10,000 mAh 67W: over this run's research cap; next run
+- RAPID 3-in-1 Power Bank 10K 45W (retractable cable, AC plug): over this run's research cap; next run
+- S1: over this run's research cap; next run
+- S1: over this run's research cap; next run
+- C300 DC: over this run's research cap; next run
+- DELTA 3: over this run's research cap; next run
+- 400W Portable: over this run's research cap; next run
+- 350W Solar Panel: over this run's research cap; next run
+- NextGen 220W Bifacial: over this run's research cap; next run
+- SP200L 200 W: over this run's research cap; next run
+- NextGen 160W: over this run's research cap; next run
+- Z1FC: over this run's research cap; next run
+- GL.iNet Brume 2 (GL-MT2500) VPN Gateway: over this run's research cap; next run
+- P125M Smart Plug Mini (1-pack): over this run's research cap; next run
+- A229 Pro 3CH: over this run's research cap; next run
+- H2C AMS Combo: over this run's research cap; next run
+- Samsung Galaxy Tab S10 FE+ 13.1-inch 256GB Wi-Fi Android Tablet, US Version, Silver: over this run's research cap; next run
+- RIVER 2 Pro: over this run's research cap; next run
+- DELTA 3 Ultra Plus: over this run's research cap; next run
+- ESR Cyclone 25W Magnetic Charging Pad with CryoBoost: winner ESR Cyclone 25W Magnetic Charging Pad with CryoBoost read unknown live, not shipping sooner
+- ALLPOWERS P1800 Portable Power Station, 1,024 Wh, 1,800 W: winner AFERIY Nomad1800 Portable Power Station is sold by a store we have no program with; add its record by hand
+- ALLPOWERS P1800 + SP037 400 W Solar Generator Kit (1,024 Wh, 1,800 W): winner PECRON E1000LFP Solar Generator Kit with 2 × 200 W Solar Panels is sold by a store we have no program with; add its record by hand
+- UGREEN 80Gbps Thunderbolt 5 M.2 NVMe SSD Enclosure (fanless): provisional pick 80Gbps M.2 NVMe SSD Enclosure with Fanless Cooling: not confirmed today, so not published
+- Eonon UA13 Plus 10.1-inch Double-DIN Android 13 Car Stereo, Wireless CarPlay & Android Auto: winner ATOTO A5L 10.1-inch Double-DIN Android Car Stereo with Backup Camera and Dash Cam is sold by a store we have no program with; add its record by hand
+- BLUETTI Apex 300 Home Battery Backup (2,764.8 Wh, 3,840 W, 120/240 V): winner BLUETTI Apex 300 Portable Power Station is sold by a store we have no program with; add its record by hand
+- soundcore C50i Clip-On Open-Ear Earbuds: winner Soundcore C50i Clip-On Open-Ear Earbuds is sold by a store we have no program with; add its record by hand
+- Samsung Galaxy Watch 8, 40 mm, LTE: provisional pick Samsung Galaxy Watch8, 40 mm, LTE, Silver: not confirmed today, so not published
+- soundcore Select 4 Go Bluetooth Speaker, 5 W, IP67, 20-hour battery, strap: provisional pick soundcore Select 4 Go Bluetooth Speaker: not confirmed today, so not published
+- Xencelabs Pen Tablet Medium Bundle with Quick Keys: winner Xencelabs Pen Tablet Medium Bundle with Quick Keys is sold by a store we have no program with; add its record by hand
+- Xencelabs Pen Tablet Medium (tablet and two pens, no Quick Keys): winner Xencelabs Pen Tablet Medium is sold by a store we have no program with; add its record by hand
+
+## Pages edited
+
+- [/allpowers-p1800-1024wh](https://dealectric.com/allpowers-p1800-1024wh) (src/focus.py): 1 edits
+- [/3d-scanner-no-software-subscription](https://dealectric.com/3d-scanner-no-software-subscription) (src/gaps.py): 2 edits
+- [/3d-scanner-that-captures-color-for-multicolor-print](https://dealectric.com/3d-scanner-that-captures-color-for-multicolor-print) (src/gaps.py): 4 edits
+- [/best-2000wh-power-station-under-600](https://dealectric.com/best-2000wh-power-station-under-600) (src/gaps.py): 1 edits
+- [/best-3-in-1-magsafe-charging-station-that-keeps-phone-cool](https://dealectric.com/best-3-in-1-magsafe-charging-station-that-keeps-phone-cool) (src/gaps.py): 1 edits
+- [/best-3d-printer-under-1000](https://dealectric.com/best-3d-printer-under-1000) (src/gaps.py): 3 edits
+- [/best-diesel-heater-under-150](https://dealectric.com/best-diesel-heater-under-150) (src/gaps.py): 2 edits
+- [/best-diesel-heater-under-200](https://dealectric.com/best-diesel-heater-under-200) (src/gaps.py): 5 edits
+- [/best-fitness-tracker-or-smartwatch](https://dealectric.com/best-fitness-tracker-or-smartwatch) (src/gaps.py): 1 edits
+- [/best-long-cord-power-strip-15-ft-25-ft](https://dealectric.com/best-long-cord-power-strip-15-ft-25-ft) (src/gaps.py): 4 edits
+- [/best-solar-generator-kit-for-cpap-600wh-night](https://dealectric.com/best-solar-generator-kit-for-cpap-600wh-night) (src/gaps.py): 1 edits
+- [/best-solar-generator-kit-under-1000-for-home-backup](https://dealectric.com/best-solar-generator-kit-under-1000-for-home-backup) (src/gaps.py): 1 edits
+- [/can-a-nas-host-a-minecraft-server](https://dealectric.com/can-a-nas-host-a-minecraft-server) (src/gaps.py): 1 edits
+- [/does-the-559-power-station-include-solar-kit-under-700](https://dealectric.com/does-the-559-power-station-include-solar-kit-under-700) (src/gaps.py): 1 edits
+- [/hog-trap-camera-with-remote-trigger](https://dealectric.com/hog-trap-camera-with-remote-trigger) (src/gaps.py): 2 edits
+- [/how-many-watt-hours-do-you-really-get-from-a-1kwh-power-station](https://dealectric.com/how-many-watt-hours-do-you-really-get-from-a-1kwh-power-station) (src/gaps.py): 1 edits
+- [/lifepo4-battery-with-bms-amp-rating](https://dealectric.com/lifepo4-battery-with-bms-amp-rating) (src/gaps.py): 1 edits
+- [/nine-hours-bluetooth-noise-cancelling-overnight](https://dealectric.com/nine-hours-bluetooth-noise-cancelling-overnight) (src/gaps.py): 1 edits
+- [/pet-camera-samsung-pro-endurance-64gb-24-7-recording](https://dealectric.com/pet-camera-samsung-pro-endurance-64gb-24-7-recording) (src/gaps.py): 2 edits
+- [/portable-power-station-for-800w-load-during-outage](https://dealectric.com/portable-power-station-for-800w-load-during-outage) (src/gaps.py): 1 edits
+- [/power-lifting-vs-surge-for-motor-starting](https://dealectric.com/power-lifting-vs-surge-for-motor-starting) (src/gaps.py): 1 edits
+- [/sleep-earbuds-with-active-noise-cancelling](https://dealectric.com/sleep-earbuds-with-active-noise-cancelling) (src/gaps.py): 1 edits
+- [/allpowers-p1800-1024wh](https://dealectric.com/allpowers-p1800-1024wh) (src/products.py): 2 edits
+- [/allpowers-p1800-sp037-solar-kit](https://dealectric.com/allpowers-p1800-sp037-solar-kit) (src/products.py): 1 edits
+- [/bluetti-pioneer-na-charger-2-bundle](https://dealectric.com/bluetti-pioneer-na-charger-2-bundle) (src/products.py): 1 edits
+- [/qidi-max4](https://dealectric.com/qidi-max4) (src/products.py): 0 edits; skipped 1
+- [/revopoint-inspire-2-3d-scanner](https://dealectric.com/revopoint-inspire-2-3d-scanner) (src/products.py): 1 edits
+- [/synology-ds925-plus](https://dealectric.com/synology-ds925-plus) (src/products.py): 2 edits
+- [/12v-car-fridge-with-built-in-ice-maker](https://dealectric.com/12v-car-fridge-with-built-in-ice-maker) (src/gaps.py): 1 edits
+- [/14-inch-hdmi-second-screen-keep-65w-laptop-charging](https://dealectric.com/14-inch-hdmi-second-screen-keep-65w-laptop-charging) (src/gaps.py): 1 edits
+- [/best-14-inch-portable-monitor-for-travel](https://dealectric.com/best-14-inch-portable-monitor-for-travel) (src/gaps.py): 1 edits
+- [/usb-c-laptop-charger-60w-max-continuous-output](https://dealectric.com/usb-c-laptop-charger-60w-max-continuous-output) (src/gaps.py): 1 edits
+- [/apple-crossbody-strap-black](https://dealectric.com/apple-crossbody-strap-black) (src/products.py): 0 edits; skipped 1
+- [/lenovo-thinkvision-m14d-amazon](https://dealectric.com/lenovo-thinkvision-m14d-amazon) (src/products.py): 0 edits; skipped 1
+- [/sabrent-ec-u4tn-usb4-nvme-enclosure-amazon](https://dealectric.com/sabrent-ec-u4tn-usb4-nvme-enclosure-amazon) (src/products.py): 0 edits; skipped 1
+- [/wiim-amp-ultra](https://dealectric.com/wiim-amp-ultra) (src/products.py): 0 edits; skipped 1
+
+## Mentioned on a page but not in the product list
+
+- Anker SOLIX C300X on [/portable-power-station-with-ac-outlet-measured-output](https://dealectric.com/portable-power-station-with-ac-outlet-measured-output)
+
+## Clicks on sold-out products, last 7 days (the cost of keeping the original link)
+
+- [VEVOR IC36 Portable Car Refrigerator with Ice Making Function, 38 QT (36 L), single zone](https://dealectric.com/vevor-ic36-38qt-ice-maker-car-refrigerator): 9 clicks (0 from ChatGPT)
+- [RAPID Pro 3-in-1 Power Bank 10,000 mAh 67W](https://dealectric.com/ecoflow-rapid-pro-3-in-1-power-bank-10-000-mah-67w): 8 clicks (0 from ChatGPT)
+- [EcoFlow DELTA 3800 Gen4 + 400 W Solar Panel](https://dealectric.com/ecoflow-delta-3800-gen4-400w-solar-kit): 8 clicks (0 from ChatGPT)
+- [Solar Extension Cable (3 m, pair)](https://dealectric.com/ecoflow-solar-extension-cable-3-m-pair): 7 clicks (0 from ChatGPT)
+- [NextGen 220W Bifacial](https://dealectric.com/ecoflow-nextgen-220w-bifacial): 7 clicks (0 from ChatGPT)
+- [DELTA Pro 3](https://dealectric.com/ecoflow-delta-pro-3-2): 7 clicks (0 from ChatGPT)
+- [Tapo C220 2K QHD Indoor Pan/Tilt Security Camera](https://dealectric.com/tp-link-tapo-c220): 6 clicks (0 from ChatGPT)
+- [Soundcore P40i Certified Refurbished, Navy Blue](https://dealectric.com/soundcore-p40i-refurbished): 6 clicks (0 from ChatGPT)
+- [Enabot EBO Air FamilyBot Mobile Pet Camera Robot, 1080p, automatic laser, infrared auto-recharge](https://dealectric.com/enabot-ebo-air): 6 clicks (0 from ChatGPT)
+- [RIVER 2 (240)](https://dealectric.com/ecoflow-river-2-240): 6 clicks (0 from ChatGPT)
+- [DELTA 3 Ultra Plus](https://dealectric.com/ecoflow-delta-3-ultra-plus): 6 clicks (0 from ChatGPT)
+- [DELTA 3 Solar Kit + 2× 110 W](https://dealectric.com/ecoflow-delta-3-solar-kit-plus-2-110-w): 6 clicks (0 from ChatGPT)
+- [DELTA 3 Max Plus + 800W Alternator Charger](https://dealectric.com/ecoflow-delta-3-max-plus-plus-800w-alternator-charger): 6 clicks (0 from ChatGPT)
+- [DELTA 2 Max (station only)](https://dealectric.com/ecoflow-delta-2-max-station-only): 6 clicks (0 from ChatGPT)
+- [Z1FC](https://dealectric.com/arzopa-z1fc): 6 clicks (0 from ChatGPT)
+- [Tapo C216 HybridCam 360 2K Indoor/Outdoor Pan/Tilt Security Camera](https://dealectric.com/tp-link-tapo-c216): 5 clicks (0 from ChatGPT)
+- [Soundcore Sleep A30 Special Sleep Earbuds (Mist Lilac Special, Solo)](https://dealectric.com/soundcore-sleep-a30-special): 5 clicks (2 from ChatGPT)
+- [Gamakay x NaughShark NS68 Hall Effect Keyboard, 65%, wired, 8,000 Hz, 0.01 mm rapid trigger](https://dealectric.com/gamakay-ns68-wired): 5 clicks (0 from ChatGPT)
+- [Solar to XT60/XT60i Charging Cable](https://dealectric.com/ecoflow-solar-to-xt60-xt60i-charging-cable): 5 clicks (0 from ChatGPT)
+- [RAPID Pro Power Bank 27,650 mAh 300W](https://dealectric.com/ecoflow-rapid-pro-power-bank-27-650-mah-300w): 5 clicks (0 from ChatGPT)
+- [RAPID Power Bank (25,000mAh, 170W)](https://dealectric.com/ecoflow-rapid-power-bank-25-000mah-170w): 5 clicks (0 from ChatGPT)
+- [RAPID 3-in-1 Power Bank 10K 45W (retractable cable, AC plug)](https://dealectric.com/ecoflow-rapid-3-in-1-power-bank-10k-45w-retractable-cable-ac): 5 clicks (0 from ChatGPT)
+- [DELTA Pro 3](https://dealectric.com/ecoflow-delta-pro-3): 5 clicks (0 from ChatGPT)
+- [DELTA 3800 Gen4 + 4 × 160 W Solar Generator](https://dealectric.com/ecoflow-delta-3800-gen4-plus-4-160-w-solar-generator): 5 clicks (0 from ChatGPT)
+- [DELTA 3 Plus + 400 W Portable Solar Panel](https://dealectric.com/ecoflow-delta-3-plus-plus-400-w-portable-solar-panel): 5 clicks (0 from ChatGPT)
+- [EcoFlow DELTA 3 Plus Portable Power Station, 1,024 Wh LiFePO4, 1,800 W](https://dealectric.com/ecoflow-delta-3-plus-1024wh): 5 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 + 2× 200 W Solar Panel Kit (3,840 Wh, 2,600 W, 400 W of panels)](https://dealectric.com/bluetti-elite-400-2x200w-solar-kit): 5 clicks (0 from ChatGPT)
+- [H2C AMS Combo](https://dealectric.com/bambu-lab-h2c-ams-combo): 5 clicks (0 from ChatGPT)
+- [A229 Pro 3CH](https://dealectric.com/viofo-a229-pro-3ch): 4 clicks (0 from ChatGPT)
+- [A229 Plus 3CH](https://dealectric.com/viofo-a229-plus-3ch): 4 clicks (0 from ChatGPT)
+- [VEVOR CX50 50 L Wheeled 12V Portable Fridge Freezer](https://dealectric.com/vevor-cx50-50l-single-zone): 4 clicks (0 from ChatGPT)
+- [VEVOR CX50 50 L Single-Zone Car Fridge with Wheels](https://dealectric.com/vevor-cx50-50l-car-fridge): 4 clicks (0 from ChatGPT)
+- [VEVOR C50 53-Quart Portable Car Refrigerator](https://dealectric.com/vevor-c50-50l-car-refrigerator): 4 clicks (0 from ChatGPT)
+- [1000W Pure Sine Wave Inverter 12V](https://dealectric.com/vatrer-1000w-pure-sine-wave-inverter-12v): 4 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 6000 + 3× PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W)](https://dealectric.com/oscal-powermax-6000-3x-pm400-se-solar-kit): 4 clicks (0 from ChatGPT)
+- [SnapGo Air 10000mAh (P781)](https://dealectric.com/iniu-snapgo-air-10000mah-p781): 4 clicks (0 from ChatGPT)
+- [Hcalory TB2 Diesel Heater Toolbox2, 6 L, all-in-one, Bluetooth control](https://dealectric.com/hcalory-tb2): 4 clicks (0 from ChatGPT)
+- [GardePro X50S Cellular Trail Camera with SP350 3.5 W Solar Panel (US, 1-pack)](https://dealectric.com/gardepro-x50s-cellular-trail-camera): 4 clicks (0 from ChatGPT)
+- [GardePro E5S Non-Cellular Trail Camera, 64MP Photo & 1296P HD Video](https://dealectric.com/gardepro-e5s-non-cellular-trail-camera): 4 clicks (0 from ChatGPT)
+- [Gamakay x NaughShark NS68 Hall Effect Keyboard, 65%, Tri-mode (cable, 2.4 GHz, Bluetooth)](https://dealectric.com/gamakay-ns68-tri-mode): 4 clicks (0 from ChatGPT)
+- [RAPID Pro Power Bank 27,650 mAh 300W (140W built-in cable)](https://dealectric.com/ecoflow-rapid-pro-power-bank-27-650-mah-300w-140w-built-in-cable): 4 clicks (0 from ChatGPT)
+- [RAPID 20K 45W, built-in USB-C cable](https://dealectric.com/ecoflow-rapid-20k-45w-built-in-usb-c-cable): 4 clicks (0 from ChatGPT)
+- [NextGen 160W](https://dealectric.com/ecoflow-nextgen-160w): 4 clicks (0 from ChatGPT)
+- [EcoFlow DELTA 3 Solar Generator with 220 W Solar Panel](https://dealectric.com/ecoflow-delta-3-plus-220w-solar-kit): 4 clicks (0 from ChatGPT)
+- [DELTA 3 Max Solar Generator + 2× 220 W](https://dealectric.com/ecoflow-delta-3-max-solar-generator-plus-2-220-w): 4 clicks (0 from ChatGPT)
+- [DELTA 3 Classic Solar Generator (220 W bifacial panel)](https://dealectric.com/ecoflow-delta-3-classic-solar-generator-220-w-bifacial-panel): 4 clicks (0 from ChatGPT)
+- [DELTA 2 Max Solar Generator](https://dealectric.com/ecoflow-delta-2-max-solar-generator): 4 clicks (0 from ChatGPT)
+- [TORRAS COOLiFY Air bladeless neck air conditioner with cooling plate, cooling, heating and fan modes, Matte Black](https://dealectric.com/coolify-air): 4 clicks (0 from ChatGPT)
+- [Baseus Blade H1 Digital Display Power Bank, 20,000 mAh, 100 W](https://dealectric.com/baseus-blade-h1-100w-20000mah): 4 clicks (0 from ChatGPT)
+- [F3000](https://dealectric.com/anker-solix-f3000): 4 clicks (0 from ChatGPT)
+- [UGREEN 80Gbps Thunderbolt 5 M.2 NVMe SSD Enclosure (fanless)](https://dealectric.com/ugreen-thunderbolt-5-nvme-enclosure-80gbps): 3 clicks (0 from ChatGPT)
+- [Revopoint MetroX Blue Laser and Full-field Structured Light 3D Scanner, Standard Edition](https://dealectric.com/revopoint-metrox-standard): 3 clicks (0 from ChatGPT)
+- [Renogy E.Flex 200W N-Type Portable Solar Panel](https://dealectric.com/renogy-e-flex-200w-n-type-portable-solar-panel): 3 clicks (0 from ChatGPT)
+- [QIDI Q2C](https://dealectric.com/qidi-q2c): 3 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 6000 + PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W)](https://dealectric.com/oscal-powermax-6000-pm400-se-solar-kit): 3 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 6000 + 2× PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W)](https://dealectric.com/oscal-powermax-6000-2x-pm400-se-solar-kit): 3 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 3600 SE Portable Power Station, 3,600 Wh, 3,600 W AC](https://dealectric.com/oscal-powermax-3600-se-3600wh): 3 clicks (0 from ChatGPT)
+- [Mango Power E Solar Generator Kit Pro, 3,533 Wh LiFePO4, 3,000 W, 2 × 400 W panels](https://dealectric.com/mango-power-e-solar-generator-kit-pro): 3 clicks (0 from ChatGPT)
+- [K3 HE](https://dealectric.com/keychron-k3-he): 3 clicks (0 from ChatGPT)
+- [Enabot EBO Air 2 FamilyBot Mobile Pet Camera Robot, 2K, laser pointer, auto-docking](https://dealectric.com/enabot-ebo-air-2): 3 clicks (0 from ChatGPT)
+- [400W Portable](https://dealectric.com/ecoflow-400w-portable): 3 clicks (0 from ChatGPT)
+- [BLUETTI PV100 FX 100 W Flexible Solar Panel, Set of 6 (600 W)](https://dealectric.com/bluetti-pv100-fx-flexible-solar-panel-6-pack): 3 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 + Charger 2 Bundle (3,840 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-400-charger-2-bundle): 3 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 + 350 W Solar Panel Kit (3,840 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-400-350w-solar-kit): 3 clicks (0 from ChatGPT)
+- [BLUETTI Elite 200 V2 + Charger 1 + 200 W Solar Panel Kit (2,073.6 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-200-v2-charger-1-200w-solar-kit): 3 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + Charger 2 + DC Hub + 2× 350 W Kit](https://dealectric.com/bluetti-apex-300-b300k-charger-2-dc-hub-2x350w-solar-kit): 3 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× B300K Home Battery Backup Bundle (8,294.4 Wh LiFePO4, 3,840 W, 120/240 V)](https://dealectric.com/bluetti-apex-300-2-b300k): 3 clicks (0 from ChatGPT)
+- [Blackview Active 8 Pro Rugged Tablet, 10.36-inch, 8 GB + 256 GB, 22,000 mAh, 4G LTE](https://dealectric.com/blackview-active-8-pro): 3 clicks (0 from ChatGPT)
+- [Baseus Nomos 5-in-1 Desktop Charger, 140 W + Qi2](https://dealectric.com/baseus-nomos-5-in-1-140w-qi2): 3 clicks (0 from ChatGPT)
+- [Baseus Bowie MC2 NC Open-Ear True Wireless Earbuds, Black](https://dealectric.com/baseus-bowie-mc2-nc): 3 clicks (0 from ChatGPT)
+- [Bambu Lab Bambu Bus Cable - 6pin for AMS 2 Pro and AMS HT](https://dealectric.com/bambu-lab-ams-2-pro-6-pin-bus-cable): 3 clicks (0 from ChatGPT)
+- [PS400 Bifacial](https://dealectric.com/anker-solix-ps400-bifacial): 3 clicks (0 from ChatGPT)
+- [PS200 Bifacial](https://dealectric.com/anker-solix-ps200-bifacial): 3 clicks (0 from ChatGPT)
+- [C300](https://dealectric.com/anker-solix-c300-station-only-panel-sold-separately): 3 clicks (0 from ChatGPT)
+- [C1000 Gen 2 + 100 W Bifacial Solar Panel](https://dealectric.com/anker-solix-c1000-gen-2-plus-100-w-bifacial-solar-panel): 3 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + 2× SF100 100 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-2x-sf100-solar-kit): 3 clicks (0 from ChatGPT)
+- [Xencelabs Pen Tablet Medium (Wireless Drawing Tablet Medium with 2 Battery-Free Pens and Pen Case)](https://dealectric.com/xencelabs-pen-tablet-medium-amazon): 2 clicks (0 from ChatGPT)
+- [Xencelabs Pen Tablet Medium (tablet and two pens, no Quick Keys)](https://dealectric.com/xencelabs-pen-tablet-medium): 2 clicks (0 from ChatGPT)
+- [VEVOR 30 ft 10 AWG Solar Panel Extension Cable (pair)](https://dealectric.com/vevor-30-ft-10-awg-solar-panel-extension-cable-pair): 2 clicks (0 from ChatGPT)
+- [200W Foldable Solar Panel with Frame, 30A PWM Controller](https://dealectric.com/vevor-200w-foldable-solar-panel-with-frame-30a-pwm-controller): 2 clicks (0 from ChatGPT)
+- [Vantrue OnDash N4 3-Channel Dash Cam, 1440p front + 1080p cabin + 1080p rear](https://dealectric.com/vantrue-ondash-n4): 2 clicks (0 from ChatGPT)
+- [Delta Max 18.5 (BE185CF touch, BE185DF non-touch)](https://dealectric.com/uperfect-delta-max-18-5-be185cf-touch-be185df-non-touch): 2 clicks (0 from ChatGPT)
+- [UGREEN USB-C Switch, 2 Computers to 4 USB 3.2 Gen 2 (10 Gb/s) Devices](https://dealectric.com/ugreen-usb-c-switch-2-computers-4-port-10gbps): 2 clicks (0 from ChatGPT)
+- [UGREEN NASync DXP8800 Plus 8-Bay NAS, Intel Core i5-1235U, 2× 10GbE, Thunderbolt 4](https://dealectric.com/ugreen-nasync-dxp8800-plus): 2 clicks (0 from ChatGPT)
+- [TESmart HKS201-EB23 2-Port HDMI KVM Switch, 4K 60 Hz 4:4:4, EDID Emulation, 2 PCs 1 Monitor (B Series)](https://dealectric.com/tesmart-hks201-eb23): 2 clicks (0 from ChatGPT)
+- [Tapo P400M Matter Outdoor Smart Plug, 2 Individual Outlets, IP65](https://dealectric.com/tapo-p400m-matter-outdoor-smart-plug-amazon): 2 clicks (0 from ChatGPT)
+- [soundcore C50i Clip-On Open-Ear Earbuds](https://dealectric.com/soundcore-c50i): 2 clicks (0 from ChatGPT)
+- [DotDisk 80Gbps SSD Enclosure](https://dealectric.com/satechi-dotdisk-80gbps-ssd-enclosure): 2 clicks (0 from ChatGPT)
+- [Revopoint MetroX Blue Laser 3D Scanner, 14 cross lines, 0.03 mm accuracy (Standard Edition)](https://dealectric.com/revopoint-metrox-3d-scanner): 2 clicks (0 from ChatGPT)
+- [Phrozen Sonic Saber Blade Replacement Kit (20 blades)](https://dealectric.com/phrozen-sonic-saber-blade-replacement-kit): 2 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 6000 + 4× PM400 SE 400 W Solar Generator Kit (3,600 Wh, 6,000 W)](https://dealectric.com/oscal-powermax-6000-4x-pm400-se-solar-kit): 2 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 1800 SE Portable Power Station, 1,024 Wh, 1,800 W, 100 W USB-C](https://dealectric.com/oscal-powermax-1800-se-1024wh): 2 clicks (0 from ChatGPT)
+- [NUU B40 5G Unlocked Android Phone with 1.6-inch Rear AMOLED Screen, 8 GB / 256 GB](https://dealectric.com/nuu-b40-5g): 2 clicks (0 from ChatGPT)
+- [MOVA LiDAX Ultra 2000 Robot Lawn Mower, 0.5 acre, 3D LiDAR, no RTK, no wire](https://dealectric.com/mova-lidax-ultra-2000): 2 clicks (0 from ChatGPT)
+- [Mango Power E Home Backup and Portable Power Station, 3,533 Wh CATL LFP, 3,000 W](https://dealectric.com/mango-power-e-3533wh): 2 clicks (0 from ChatGPT)
+- [LiTime 48(58.4) V 30A LiFePO4 Charger](https://dealectric.com/litime-48-58-4-v-30a-lifepo4-charger): 2 clicks (0 from ChatGPT)
+- [Leica Monovid 8x25 Black, Leather](https://dealectric.com/leica-monovid-8x25): 2 clicks (0 from ChatGPT)
+- [K2 HE](https://dealectric.com/keychron-k2-he): 2 clicks (0 from ChatGPT)
+- [Hcalory TB2S+ Diesel Heater Toolbox 2S Plus, 6 L, with wireless thermostat remote](https://dealectric.com/hcalory-tb2s-plus): 2 clicks (0 from ChatGPT)
+- [Growatt INFINITY 2000 PRO + 2 × 200 W Solar Panel Kit (2,048 Wh, 2,400 W)](https://dealectric.com/growatt-infinity-2000-pro-2x200w-solar-kit): 2 clicks (0 from ChatGPT)
+- [Growatt 200 W Foldable Solar Panel, MC4, IP67](https://dealectric.com/growatt-200w-solar-panel): 2 clicks (0 from ChatGPT)
+- [RIVER 2 Pro](https://dealectric.com/ecoflow-river-2-pro): 2 clicks (0 from ChatGPT)
+- [JuiceGo 240Wh + 100 W solar panel kit](https://dealectric.com/bougerv-juicego-240wh-plus-100-w-solar-panel-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Solar Charging Cable, 20 A MC4 to XT60](https://dealectric.com/bluetti-solar-charging-cable-mc4-xt60-20a): 2 clicks (0 from ChatGPT)
+- [BLUETTI Pioneer Na + 2× 200 W Solar Panel Kit (900 Wh, 1,500 W, 400 W of panels)](https://dealectric.com/bluetti-pioneer-na-2x200w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 + 500 W Solar Panel Kit (3,840 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-400-500w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 + 2× 350 W Solar Panel Kit (3,840 Wh, 2,600 W, 700 W of panels)](https://dealectric.com/bluetti-elite-400-2x350w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 Portable Power Station, 3,840 Wh, 2,600 W](https://dealectric.com/bluetti-elite-400): 2 clicks (0 from ChatGPT)
+- [BLUETTI Elite 10 Mini Portable Power Station, 128 Wh LiFePO4, 200 W (Deep Grey)](https://dealectric.com/bluetti-elite-10-mini): 2 clicks (0 from ChatGPT)
+- [BLUETTI Elite 10 + 100 W Solar Panel Kit (128 Wh, 200 W)](https://dealectric.com/bluetti-elite-10-100w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI B500K Expansion Battery + Charger 2, 5,120 Wh](https://dealectric.com/bluetti-b500k-charger-2): 2 clicks (0 from ChatGPT)
+- [BLUETTI B300K Expansion Battery + Charger 2, 2,764.8 Wh](https://dealectric.com/bluetti-b300k-charger-2): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + SolarX 4K Bundle (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-solarx-4k): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + Hub D1 Bundle (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-hub-d1): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + Charger 2 + DC Hub Bundle (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-charger-2-dc-hub): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B500K + SolarX 4K Bundle (7,884.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b500k-solarx-4k): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + SolarX 4K Bundle (5,529.6 Wh, 3,840 W, up to 4,000 W solar)](https://dealectric.com/bluetti-apex-300-b300k-solarx-4k): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + 50A Cable Bundle (5,529.6 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b300k-50a-cable): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + 2× 350 W Solar Panel Kit (5,529.6 Wh, 3,840 W, 700 W of panels)](https://dealectric.com/bluetti-apex-300-b300k-2x350w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× 500 W Solar Panel Kit (2,764.8 Wh, 3,840 W, 1,000 W of panels)](https://dealectric.com/bluetti-apex-300-2x500w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× 350 W Solar Panel Kit (2,764.8 Wh, 3,840 W, 700 W of panels)](https://dealectric.com/bluetti-apex-300-2x350w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× 200 W Solar Panel Kit (2,764.8 Wh, 3,840 W, 400 W of panels)](https://dealectric.com/bluetti-apex-300-2x200w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× B500K + SolarX 4K Bundle (13,004.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-2-b500k-solarx-4k): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× B500K Home Battery Backup Bundle (13,004.8 Wh LiFePO4, 3,840 W, 120/240 V)](https://dealectric.com/bluetti-apex-300-2-b500k): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× B300K + 2× 200 W Solar Panel Kit (8,294.4 Wh, 3,840 W, 400 W of panels)](https://dealectric.com/bluetti-apex-300-2-b300k-2x200w-solar-kit): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× B300K + 2× 500 W Solar Panels, 8,294.4 Wh, 3,840 W, 1,000 W solar](https://dealectric.com/bluetti-apex-300-2-b300k-2-500w): 2 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 Home Battery Backup (2,764.8 Wh, 3,840 W, 120/240 V)](https://dealectric.com/bluetti-apex-300): 2 clicks (0 from ChatGPT)
+- [BLUETTI AC200L Portable Power Station](https://dealectric.com/bluetti-ac200l): 2 clicks (0 from ChatGPT)
+- [BLUETTI 2× Apex 300 + 2× B300K + Hub A1 Bundle (11,059.2 Wh, 7,680 W)](https://dealectric.com/bluetti-2-apex-300-2-b300k-hub-a1): 2 clicks (0 from ChatGPT)
+- [Blackview Active 10 Pro 5G Rugged Tablet, 10.95-inch, 12 GB + 256 GB, 30,000 mAh](https://dealectric.com/blackview-active-10-pro): 2 clicks (0 from ChatGPT)
+- [C300 DC](https://dealectric.com/anker-solix-c300-dc-2): 2 clicks (0 from ChatGPT)
+- [Amazfit Active 2 Round, 44 mm, standard version](https://dealectric.com/amazfit-active-2-round): 2 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + SP039 600 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-sp039-solar-kit): 2 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + SF200 200 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-sf200-solar-kit): 2 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + SF100 100 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-sf100-solar-kit): 2 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + 2× SP039 600 W Solar Generator Kit (3,168 Wh, 3,200 W, 1,200 W of panels)](https://dealectric.com/allpowers-r3500-2x-sp039-solar-kit): 2 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + 2× SP037 400 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-2x-sp037-solar-kit): 2 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + 2× SF200 200 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-2x-sf200-solar-kit): 2 clicks (0 from ChatGPT)
+- [Xencelabs Pen Tablet Medium Bundle with Quick Keys](https://dealectric.com/xencelabs-pen-tablet-medium-bundle): 1 clicks (0 from ChatGPT)
+- [NASync DXP4800 Pro](https://dealectric.com/ugreen-nasync-dxp4800-pro): 1 clicks (0 from ChatGPT)
+- [UGREEN MagFlow Qi2 25W 3-in-1 Foldable Wireless Charging Station](https://dealectric.com/ugreen-magflow-qi2-25w-3-in-1-foldable-station): 1 clicks (0 from ChatGPT)
+- [P125M Smart Plug Mini (1-pack)](https://dealectric.com/tp-link-tapo-p125m-smart-plug-mini-1-pack): 1 clicks (0 from ChatGPT)
+- [soundcore Select 4 Go Bluetooth Speaker, 5 W, IP67, 20-hour battery, strap](https://dealectric.com/soundcore-select-4-go): 1 clicks (0 from ChatGPT)
+- [Soundcore C40i](https://dealectric.com/soundcore-c40i): 1 clicks (0 from ChatGPT)
+- [Rexing C3 3-Channel Dash Cam, 4K front + 1080p cabin and rear, Wi-Fi](https://dealectric.com/rexing-c3): 1 clicks (0 from ChatGPT)
+- [Phrozen Sonic Saber Ultrasonic Cutter](https://dealectric.com/phrozen-sonic-saber-ultrasonic-cutter): 1 clicks (0 from ChatGPT)
+- [OSCAL PowerMax 6000 Portable Power Station, 3,600 Wh, 6,000 W, 120/240 V split-phase](https://dealectric.com/oscal-powermax-6000-3600wh-240v): 1 clicks (0 from ChatGPT)
+- [Lumary Wi-Fi Smart Gimbal Recessed Light 4 inch 9W (4-pack)](https://dealectric.com/lumary-wifi-gimbal-4-inch-9w-4-pack): 1 clicks (0 from ChatGPT)
+- [K3 Version 3](https://dealectric.com/keychron-k3-version-3): 1 clicks (0 from ChatGPT)
+- [J5 QMK Wireless](https://dealectric.com/keychron-j5-qmk-wireless): 1 clicks (0 from ChatGPT)
+- [Growatt HELIOS 3600 ×2 + Double Voltage Hub, 7,372 Wh LiFePO4, 120/240 V](https://dealectric.com/growatt-helios-3600-x2-hub): 1 clicks (0 from ChatGPT)
+- [Growatt HELIOS 3600 Portable Power Station, 3,686 Wh LiFePO4, 3,600 W, 240 V capable](https://dealectric.com/growatt-helios-3600): 1 clicks (0 from ChatGPT)
+- [FOSSiBOT F2400 Portable Power Station, 2,048 Wh LiFePO4, 2,400 W](https://dealectric.com/fossibot-f2400-2048wh): 1 clicks (0 from ChatGPT)
+- [Eonon UA13 Plus 10.1-inch Double-DIN Android 13 Car Stereo, Wireless CarPlay & Android Auto](https://dealectric.com/eonon-ua13-plus-10-inch-android-13-wireless-carplay): 1 clicks (0 from ChatGPT)
+- [BLUETTI Elite 400 + Charger 1 Bundle (3,840 Wh, 2,600 W)](https://dealectric.com/bluetti-elite-400-charger-1-bundle): 1 clicks (0 from ChatGPT)
+- [BLUETTI Elite 200 V2 + 2× 350 W Solar Panel Kit (2,073.6 Wh, 2,600 W, 700 W of panels)](https://dealectric.com/bluetti-elite-200-v2-2x350w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI B500K Expansion Battery + Charger 2 + DC Hub, 5,120 Wh](https://dealectric.com/bluetti-b500k-charger-2-dc-hub): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + Charger 1 + Hub D1 Bundle (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-charger-1-hub-d1): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B500K + Home Backup Kit Bundle (7,884.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b500k-home-backup-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B500K + Charger 2 + DC Hub + 2× 350 W + 50A Cable Kit](https://dealectric.com/bluetti-apex-300-b500k-charger-2-dc-hub-2x350w-50a-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B500K + 500 W Solar Panel Kit (7,884.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b500k-500w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B500K Bundle (7,884.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b500k): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + Hub D1 Bundle (5,529.6 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b300k-hub-d1): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + Home Backup Kit (Single Apex 300), 5,529.6 Wh, 3,840 W, 120/240 V](https://dealectric.com/bluetti-apex-300-b300k-home-backup-kit-single): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + 500 W Solar Panel Kit (5,529.6 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-b300k-500w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K + 2× 200 W Solar Panel Kit (5,529.6 Wh, 3,840 W, 400 W of panels)](https://dealectric.com/bluetti-apex-300-b300k-2x200w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + B300K Home Battery Backup Bundle (5,529.6 Wh LiFePO4, 3,840 W)](https://dealectric.com/bluetti-apex-300-b300k): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 500 W Solar Panel Kit (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-500w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 3× 200 W Solar Panel Kit (2,764.8 Wh, 3,840 W, 600 W of panels)](https://dealectric.com/bluetti-apex-300-3x200w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 350 W Solar Panel Kit (2,764.8 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-350w-solar-kit): 1 clicks (0 from ChatGPT)
+- [BLUETTI Apex 300 + 2× B300K + SolarX 4K Bundle (8,294.4 Wh, 3,840 W)](https://dealectric.com/bluetti-apex-300-2-b300k-solarx-4k): 1 clicks (0 from ChatGPT)
+- [AC70](https://dealectric.com/bluetti-ac70): 1 clicks (0 from ChatGPT)
+- [Anker SOLIX F3800 Plus Portable Power Station, 3,840 Wh LFP, 6,000 W, 120/240 V](https://dealectric.com/anker-solix-f3800-plus): 1 clicks (0 from ChatGPT)
+- [C300X DC + 60 W solar panel](https://dealectric.com/anker-solix-c300x-dc-plus-60-w-solar-panel): 1 clicks (0 from ChatGPT)
+- [ALLPOWERS SP033 200 W Foldable Solar Panel](https://dealectric.com/allpowers-sp033-200w-solar-panel): 1 clicks (0 from ChatGPT)
+- [ALLPOWERS R600 Portable Power Station, 299 Wh, 600 W](https://dealectric.com/allpowers-r600-299wh): 1 clicks (0 from ChatGPT)
+- [ALLPOWERS R4000 Portable Power Station, 3,456 Wh, 3,600 W](https://dealectric.com/allpowers-r4000-3456wh): 1 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 + SP037 400 W Solar Generator Kit (3,168 Wh, 3,200 W)](https://dealectric.com/allpowers-r3500-sp037-solar-kit): 1 clicks (0 from ChatGPT)
+- [ALLPOWERS R3500 Home Backup Power Station, 3,168 Wh LiFePO4, 3,200 W](https://dealectric.com/allpowers-r3500-3168wh): 1 clicks (0 from ChatGPT)
+- [ALLPOWERS R1500 + SF100 100 W Solar Generator Kit (1,152 Wh, 1,800 W)](https://dealectric.com/allpowers-r1500-sf100-solar-kit): 1 clicks (0 from ChatGPT)

@@ -78,11 +78,9 @@ BUYBOX = {
     },
     # W3-allpowers-p1800-1024wh-L1, 2026-10-28. Dossier: growth/focus/allpowers-p1800-1024wh/dossier.md
     "allpowers-p1800-1024wh": {
-        "headline": "1,024 Wh and 1,800 W for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
+        "headline": "1,024 Wh and 1,800 W for {after} with code {code} through our link, last passed in ALLPOWERS' cart {date}{ends}. ALLPOWERS lists 'Estimated dispatch: from Jan 11, 2027' (read 2026-12-20).",
         "proof": [
-            "<strong>{after} with {code}</strong>: the lowest price for a new, in-stock 1 kWh LiFePO4 station on the maker "
-            "stores we checked on 2026-10-28 (EcoFlow, Anker, BLUETTI, Jackery, Pecron); the cheapest from EcoFlow, Anker "
-            "and BLUETTI was $489.",
+            "<strong>{after} with {code} through our link</strong>. The ALLPOWERS store price before the code is {price} (read {verified}).",
             "<strong>About 8 nights of CPAP</strong> (ResMed AirSense 11, no humidifier) from its 12 V port on one charge "
             "(our estimate).",
             "<strong>One 400 W panel refills it in about 4 hours</strong> of good sun (our estimate).",
@@ -91,7 +89,7 @@ BUYBOX = {
                  "iallpowers.com and keep the box. It's new since June 2026, with one review on ALLPOWERS' US store; "
                  "Amazon's ratings belong to an older model."),
         "pick": [
-            "You want a 1 kWh LiFePO4 station now for the least money.",
+            "A budget 1 kWh LiFePO4 station is the priority and ALLPOWERS' estimated dispatch from Jan 11, 2027 fits the schedule.",
             "You'll charge it from one 400 W panel or the wall.",
             "You run laptops from its two USB-C ports (140 W max).",
             "You accept a 2-year warranty from a brand with weak support reviews.",
@@ -99,8 +97,8 @@ BUYBOX = {
         "skip": [
             "You want a 5-year warranty from a known brand: the EcoFlow DELTA 3 Classic ($499; register it in EcoFlow's "
             "app for 3+2 years).",
-            "You can wait for Black Friday: watch the Anker SOLIX C1000 Gen 2, which has sold for $349–399.99 at past "
-            "sales (2,000 W, 5 years).",
+            "Shoppers willing to wait for another sale may prefer the Anker SOLIX C1000 Gen 2, which has sold for "
+            "$349–399.99 (2,000 W, 5-year warranty).",
             "You charge mainly from solar or want 1,000 W of panels: the BLUETTI Elite 100 V2 ($489, 5 years).",
             "You'll ever add a battery: the EcoFlow DELTA 3 Plus ($719, pre-order to late November, expands to 5 kWh).",
             "It's a UPS for a desktop PC: its 20 ms switchover (manual) isn't guaranteed to keep one on.",
@@ -145,7 +143,7 @@ BUYBOX = {
     # W3-allpowers-s2000-pro-sp037-solar-kit-L1, 2026-10-29. Dossier: growth/focus/allpowers-s2000-pro-sp037-solar-kit/dossier.md
     # The two-item route (station + panel with BULKRATE) is cheaper than the kit; both items link through our own /go/.
     "allpowers-s2000-pro-sp037-solar-kit": {
-        "headline": "The kit is on pre-order. The SP037 400 W panel sets when the kit ships. ALLPOWERS lists 'Estimated dispatch: from Dec 29, 2026' for the panel (read 2026-12-18). 2,400 W from a 13 kg station plus a 400 W panel for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
+        "headline": "The kit ships now from ALLPOWERS's US store (read 2026-12-20). 2,400 W from a 13 kg station plus a 400 W panel for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
         "proof": [
             "<strong>2,400 W from a 13 kg station</strong>: the most inverter per dollar of the solar generator kits near "
             "$1,000 we checked on 2026-10-29 ($0.36 per continuous watt as two items with BULKRATE).",
@@ -161,7 +159,7 @@ BUYBOX = {
         "pick": [
             "You need 2,400 W from a station one person can lift: a microwave, kettle, saw or sump pump.",
             "You'll use it occasionally (camping, outages), not daily.",
-            "Buyers who want 400 W of solar for about $860 and can wait for the pre-order kit. The SP037 panel sets the kit's estimated dispatch from Dec 29, 2026 (read 2026-12-18).",
+            "Buyers who want 400 W of solar in a kit that ships now from ALLPOWERS's US store (read 2026-12-20).",
         ],
         "skip": [
             "The station mostly stays put (home backup, a van, a cabin): ALLPOWERS' R2500 V2 + SP037 ($852.62 as two items "

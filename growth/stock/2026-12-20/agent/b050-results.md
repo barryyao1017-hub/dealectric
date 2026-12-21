@@ -1,0 +1,523 @@
+```json
+{
+  "items": [
+    {
+      "slug": "minimag-pro-10k",
+      "page_product": "MiniMag Pro Power Bank 10k mAh — Titanium Grey",
+      "identity": "match",
+      "identity_note": "Selected: Titanium Grey",
+      "price": 79.99,
+      "list_price": 99.99,
+      "cart_total": 79.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": "https://torraslife.com/pages/holiday-2026",
+        "announced": false,
+        "evidence": "🔥 Holiday Sale | Up to 50% Off"
+      },
+      "evidence": ".js: “MiniMag Pro Power Bank 10k mAh”, “Titanium Grey”, price 7999, compare_at_price 9999, available True. Cart: “MiniMag Pro Power Bank 10k mAh - Titanium Grey”, total 7999 USD.",
+      "read_at": "2026-12-20T04:29:08.384923+00:00"
+    },
+    {
+      "slug": "coolify-air",
+      "page_product": "TORRAS COOLiFY Air Neck Air Conditioner — Matte Black",
+      "identity": "match",
+      "identity_note": "Selected: Matte Black.",
+      "price": 99.0,
+      "list_price": 149.0,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “TORRAS COOLiFY Air Neck Air Conditioner”, “Color: Matte Black”, “Sale price $99.00 USD / Regular price $149.00 USD”, “Sold out”; .js: available false.",
+      "read_at": "2026-12-20T04:29:17.450640+00:00"
+    },
+    {
+      "slug": "growatt-infinity-2000-pro-3x200w-solar-kit",
+      "page_product": "Growatt INFINITY 2000 PRO Portable Power Station — INFINITY 2000 PRO + 3*200W Solar Panel",
+      "identity": "match",
+      "identity_note": "Selected: INFINITY 2000 PRO + 3*200W Solar Panel",
+      "price": 1349.0,
+      "list_price": null,
+      "cart_total": 1349.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Black Friday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Black Friday Sale / Ends in / 00 Days 00 : 00 : 00"
+      },
+      "evidence": ".js: “Growatt INFINITY 2000 PRO Portable Power Station”, “INFINITY 2000 PRO + 3*200W Solar Panel”, price 134900, compare_at_price 134900, available True. Cart: “Growatt INFINITY 2000 PRO Portable Power Station - INFINITY 2000 PRO + 3*200W Solar Panel”, total 134900 USD.",
+      "read_at": "2026-12-20T04:29:28.513555+00:00"
+    },
+    {
+      "slug": "growatt-infinity-2000-pro-4x200w-solar-kit",
+      "page_product": "Growatt INFINITY 2000 PRO Portable Power Station — INFINITY 2000 PRO + 4*200W Solar Panel",
+      "identity": "match",
+      "identity_note": "Selected: INFINITY 2000 PRO + 4*200W Solar Panel",
+      "price": 1699.0,
+      "list_price": null,
+      "cart_total": 1699.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Black Friday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Black Friday Sale / Ends in / 00 Days 00 : 00 : 00"
+      },
+      "evidence": ".js: “Growatt INFINITY 2000 PRO Portable Power Station”, “INFINITY 2000 PRO + 4*200W Solar Panel”, price 169900, compare_at_price 134900, available True. Cart: “Growatt INFINITY 2000 PRO Portable Power Station - INFINITY 2000 PRO + 4*200W Solar Panel”, total 169900 USD.",
+      "read_at": "2026-12-20T04:29:39.289695+00:00"
+    },
+    {
+      "slug": "growatt-helios-3600-x2-hub",
+      "page_product": "Growatt HELIOS 3600 Portable Power Station — HELIOS 3600*2 +Double Voltage Hub",
+      "identity": "match",
+      "identity_note": "Selected: HELIOS 3600*2 +Double Voltage Hub",
+      "price": 2899.0,
+      "list_price": 3337.0,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “Growatt HELIOS 3600 Portable Power Station”, “HELIOS 3600*2 +Double Voltage Hub”, price 289900, compare_at_price 333700, available False. Cart not used; variant unavailable.",
+      "read_at": "2026-12-20T04:29:48.373404+00:00"
+    },
+    {
+      "slug": "mango-power-e-solar-generator-kit-pro",
+      "page_product": "Mango Power E — Solar Generator Kit Pro",
+      "identity": "match",
+      "identity_note": "Selected: Solar Generator Kit Pro",
+      "price": 2499.0,
+      "list_price": 6648.0,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "Shipping Notice: Due to high seasonal demand, please allow an additional 1–2 weeks for shipping.",
+        "“Please note: The complimentary 30A cable included in this bundle will ship in mid-December.”"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “Mango Power E”, “Solar Generator Kit Pro”, price 249900, compare_at_price 664800, available False. Cart not used; variant unavailable. Page: “Solar Generator Kit Pro / 3kW/3.5kwh@120V | 2* 400W Solar Panel” and “SOLD OUT”.",
+      "read_at": "2026-12-20T04:29:57.481407+00:00"
+    },
+    {
+      "slug": "natures-generator-l6000-power-pod",
+      "page_product": "Nature's Generator L6000 Expandable Power Station — L6000 + Power Pod",
+      "identity": "match",
+      "identity_note": "Selected: L6000 + Power Pod",
+      "price": 3899.99,
+      "list_price": 4499.98,
+      "cart_total": 3899.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": "https://naturesgenerator.com/pages/power-through-the-holidays-sale",
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25% / 00 Days 00 Hours 00 Minutes 00 Seconds"
+      },
+      "evidence": ".js: “Nature's Generator L6000 Expandable Power Station”, “L6000 + Power Pod”, price 389999, compare_at_price 449998, available True. Cart: “Nature&#39;s Generator L6000 Expandable Power Station - L6000 + Power Pod”, total 389999 USD. Page: “L6000 + Power Pod”, “Regular price $4,499.98 / Sale price $3,899.99”.",
+      "read_at": "2026-12-20T04:30:09.656480+00:00"
+    },
+    {
+      "slug": "natures-generator-l6000-2x200w",
+      "page_product": "Nature's Generator L6000 Expandable Solar Generator — L6000 + 2x 200W Folding Solar Panel",
+      "identity": "match",
+      "identity_note": "Selected: L6000 + 2x 200W Folding Solar Panel",
+      "price": 3199.99,
+      "list_price": 3899.99,
+      "cart_total": 3199.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": "https://naturesgenerator.com/pages/power-through-the-holidays-sale",
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25% / 00 Days 00 Hours 00 Minutes 00 Seconds"
+      },
+      "evidence": ".js: “Nature's Generator L6000 Expandable Solar Generator”, “L6000 + 2x 200W Folding Solar Panel”, price 319999, compare_at_price 389999, available True. Cart: “Nature&#39;s Generator L6000 Expandable Solar Generator - L6000 + 2x 200W Folding Solar Panel”, total 319999 USD.",
+      "read_at": "2026-12-20T04:30:26.226549+00:00"
+    },
+    {
+      "slug": "natures-generator-l6000-2x440w",
+      "page_product": "Nature's Generator L6000 Expandable Solar Generator — L6000 + 2x 440W Rigid Bifacial Panel",
+      "identity": "match",
+      "identity_note": "Selected: L6000 + 2x 440W Rigid Bifacial Panel",
+      "price": 3499.99,
+      "list_price": 4219.97,
+      "cart_total": 3499.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": "https://naturesgenerator.com/pages/power-through-the-holidays-sale",
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25% / 00 Days 00 Hours 00 Minutes 00 Seconds"
+      },
+      "evidence": ".js: “Nature's Generator L6000 Expandable Solar Generator”, “L6000 + 2x 440W Rigid Bifacial Panel”, price 349999, compare_at_price 421997, available True. Cart: “Nature&#39;s Generator L6000 Expandable Solar Generator - L6000 + 2x 440W Rigid Bifacial Panel”, total 349999 USD.",
+      "read_at": "2026-12-20T04:30:41.554138+00:00"
+    },
+    {
+      "slug": "natures-generator-l6000-power-pod-4x440w",
+      "page_product": "Nature's Generator L6000 Expandable Solar Generator — L6000 + Power Pod + 4x 440W Rigid Bifacial Panel",
+      "identity": "match",
+      "identity_note": "Selected: L6000 + Power Pod + 4x 440W Rigid Bifacial Panel",
+      "price": 6199.99,
+      "list_price": 6939.94,
+      "cart_total": 6199.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": "https://naturesgenerator.com/pages/power-through-the-holidays-sale",
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25% / 00 Days 00 Hours 00 Minutes 00 Seconds"
+      },
+      "evidence": ".js: “Nature's Generator L6000 Expandable Solar Generator”, “L6000 + Power Pod + 4x 440W Rigid Bifacial Panel”, price 619999, compare_at_price 693994, available True. Cart: “Nature&#39;s Generator L6000 Expandable Solar Generator - L6000 + Power Pod + 4x 440W Rigid Bifacial Panel”, total 619999 USD.",
+      "read_at": "2026-12-20T04:31:13.556148+00:00"
+    },
+    {
+      "slug": "natures-generator-l3600-200w",
+      "page_product": "Nature's Generator L3600 Expandable Solar Generator — L3600 + 200W Folding Panel",
+      "identity": "match",
+      "identity_note": "Selected: L3600 + 200W Folding Panel",
+      "price": 1949.99,
+      "list_price": 2499.99,
+      "cart_total": 1949.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": "https://naturesgenerator.com/pages/power-through-the-holidays-sale",
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25% / 00 Days 00 Hours 00 Minutes 00 Seconds"
+      },
+      "evidence": ".js: “Nature's Generator L3600 Expandable Solar Generator”, “L3600 + 200W Folding Panel”, price 194999, compare_at_price 249999, available True. Cart: “Nature&#39;s Generator L3600 Expandable Solar Generator - L3600 + 200W Folding Panel”, total 194999 USD.",
+      "read_at": "2026-12-20T04:31:25.650070+00:00"
+    },
+    {
+      "slug": "natures-generator-l3600-power-pod-4x440w",
+      "page_product": "Nature's Generator L3600 Expandable Solar Generator — L3600 + Power Pod + 4x 440W Rigid Bifacial Panel",
+      "identity": "match",
+      "identity_note": "Selected: L3600 + Power Pod + 4x 440W Rigid Bifacial Panel",
+      "price": 4999.99,
+      "list_price": 5669.99,
+      "cart_total": 4999.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": "https://naturesgenerator.com/pages/power-through-the-holidays-sale",
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25% / 00 Days 00 Hours 00 Minutes 00 Seconds"
+      },
+      "evidence": ".js: “Nature's Generator L3600 Expandable Solar Generator”, “L3600 + Power Pod + 4x 440W Rigid Bifacial Panel”, price 499999, compare_at_price 566999, available True. Cart: “Nature&#39;s Generator L3600 Expandable Solar Generator - L3600 + Power Pod + 4x 440W Rigid Bifacial Panel”, total 499999 USD.",
+      "read_at": "2026-12-20T04:31:42.054655+00:00"
+    },
+    {
+      "slug": "ecoflow-titan-5000-classic-amazon",
+      "page_product": "EcoFlow TITAN 5000 Classic Whole Home Battery Backup 5-30kWh — TITAN 5000 Classic",
+      "identity": "match",
+      "identity_note": "Selected: TITAN 5000 Classic",
+      "price": 2399.0,
+      "list_price": 3299.0,
+      "cart_total": 2399.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free shipping for all! *No shipment to outlying areas (including Puerto Rico, Hawaii, and Alaska.)"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “EcoFlow TITAN 5000 Classic Whole Home Battery Backup 5-30kWh”, “TITAN 5000 Classic”, price 239900, compare_at_price 329900, available True. Cart: “EcoFlow TITAN 5000 Classic Whole Home Battery Backup 5-30kWh - TITAN 5000 Classic”, total 239900 USD. Page: “Selection Summary / TITAN 5000 Classic / USD $2,399 / $3,299”, “In Stock — Limited Availability”.",
+      "read_at": "2026-12-20T04:31:52.807791+00:00"
+    },
+    {
+      "slug": "allpowers-p1800-100w-amazon",
+      "page_product": "ALLPOWERS 1800W Solar Generator P1800 1024Wh with 100W Solar Panel — P1800 + SE100",
+      "identity": "match",
+      "identity_note": "Selected: P1800 + SE100",
+      "price": 478.0,
+      "list_price": 1059.98,
+      "cart_total": 454.1,
+      "auto_discounts": [
+        {
+          "label": "Welcome Offer – 5% Off Your First Order",
+          "amount": 23.9,
+          "applies_in_cart": true,
+          "first_order": true
+        }
+      ],
+      "availability": "preorder",
+      "ship_words": [
+        "P1800 + SE100 · Estimated dispatch: from Jan 11, 2027",
+        "Local delivery, 3-5 days delivery"
+      ],
+      "ships_text": "Jan 11",
+      "ships_date": "2027-01-11",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “ALLPOWERS 1800W Solar Generator P1800 1024Wh with 100W Solar Panel”, “P1800 + SE100”, price 47800, compare_at_price 105998, available True. Cart: “ALLPOWERS 1800W Solar Generator P1800 1024Wh with 100W Solar Panel - P1800 + SE100”, total 45410 USD. Page: “PRE-ORDER”; cart: “Welcome Offer – 5% Off Your First Order”, $23.90.",
+      "read_at": "2026-12-20T04:32:03.886974+00:00"
+    },
+    {
+      "slug": "esr-cyclone-25w-magnetic-charging-pad-with-cryoboost",
+      "page_product": "Cyclone 25W Magnetic Charging Pad with CryoBoost — Silver",
+      "identity": "match",
+      "identity_note": "Selected: Silver",
+      "price": 43.99,
+      "list_price": 49.99,
+      "cart_total": 43.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “Cyclone 25W Magnetic Charging Pad with CryoBoost”, “Silver”, price 4399, compare_at_price 4999, available True. Cart: “Cyclone 25W Magnetic Charging Pad with CryoBoost - Silver”, total 4399 USD.",
+      "read_at": "2026-12-20T04:32:14.691430+00:00"
+    },
+    {
+      "slug": "nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv",
+      "page_product": "soundcore Nebula Capsule 3 | 1080p Mini Google TV Projector — Nebula Capsule 3",
+      "identity": "match",
+      "identity_note": "Selected: Nebula Capsule 3.",
+      "price": 385.5,
+      "list_price": 529.99,
+      "cart_total": 385.5,
+      "auto_discounts": [
+        {
+          "label": "Discount:(WSTD2425US)",
+          "amount": 144.49,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Fast, Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Gift Guide",
+        "headline": "Save up to 50% on gifts they'll love",
+        "start": null,
+        "end": "2026-12-21",
+        "url": "https://www.soundcore.com/best-deals",
+        "announced": false,
+        "evidence": "🎄 Christmas Gift Guide: Save up to 50% on gifts they'll love. Offers end Dec. 21."
+      },
+      "evidence": "Page: “Nebula Capsule 3”, “$385.50 / $529.99”, “Add to Cart”. Cart: “Discount:(WSTD2425US) You save:$144.49”, “Total: $385.50”; item removed. The page initially displayed $529.99 before rendering completed.",
+      "read_at": "2026-12-20T04:32:25.079971+00:00"
+    },
+    {
+      "slug": "xencelabs-pen-tablet-medium-amazon",
+      "page_product": "Xencelabs Pen Tablet Medium — Medium Standard",
+      "identity": "match",
+      "identity_note": "Page opens on Medium Standard.",
+      "price": 249.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unavailable",
+      "ship_words": [
+        "Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Xencelabs Pen Tablet Medium”, “Medium Standard”, “US$249.99”; banner: “U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only”. No US cart attempt because the store says US sales are unavailable.",
+      "read_at": "2026-12-20T04:32:34.122860+00:00"
+    },
+    {
+      "slug": "tapo-p400m-matter-outdoor-smart-plug-amazon",
+      "page_product": "Matter-Certified IP65 Smart Outdoor Plug, Tapo P400M",
+      "identity": "match",
+      "identity_note": "The product page opens on this item.",
+      "price": 25.99,
+      "list_price": 32.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "Most Orders Ship in 5 Days",
+        "Fast Shipping - Most orders delivered in 5 days (Once shipped)"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "END OF YEAR SALE",
+        "headline": "Up to 55% Off",
+        "start": null,
+        "end": null,
+        "url": "https://us.store.tapo.com/pages/best-deals",
+        "announced": false,
+        "evidence": "END OF YEAR SALE: Up to 55% Off"
+      },
+      "evidence": ".js: “Matter-Certified IP65 Smart Outdoor Plug, Tapo P400M”, “Default Title”, price 2599, compare_at_price 3299, available False. Cart not used; variant unavailable. Page: “SOLD OUT”, “$25.99 / $32.99”.",
+      "read_at": "2026-12-20T04:32:43.182208+00:00"
+    },
+    {
+      "slug": "rexing-r4",
+      "page_product": "Rexing R4 4 Channel Dash Cam W/ All Around 1080p Resolution, Wi-Fi, and GPS",
+      "identity": "match",
+      "identity_note": "The product page opens on this item.",
+      "price": 209.99,
+      "list_price": 299.99,
+      "cart_total": 189.99,
+      "auto_discounts": [
+        {
+          "label": "Buy More, Save More – $20 Off",
+          "amount": 20.0,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “Rexing R4 4 Channel Dash Cam W/ All Around 1080p Resolution, Wi-Fi, and GPS”, “Default Title”, price 20999, compare_at_price 29999, available True. Cart: “Rexing R4 4 Channel Dash Cam W/ All Around 1080p Resolution, Wi-Fi, and GPS”, total 18999 USD. Cart: “Buy More, Save More – $20 Off”, $20.00 automatically applied.",
+      "read_at": "2026-12-20T04:32:53.918721+00:00"
+    },
+    {
+      "slug": "rexing-r4-rd",
+      "page_product": "Rexing R4-RD 4-Channel Dash Cam with All-Around 1080p, Built-in 360° Parking Monitor, Wi-Fi, GPS, IR Night Vision",
+      "identity": "match",
+      "identity_note": "The product page opens on this item.",
+      "price": 279.99,
+      "list_price": 299.99,
+      "cart_total": 259.99,
+      "auto_discounts": [
+        {
+          "label": "Buy More, Save More – $20 Off",
+          "amount": 20.0,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “Rexing R4-RD 4-Channel Dash Cam with All-Around 1080p, Built-in 360° Parking Monitor, Wi-Fi, GPS, IR Night Vision”, “Default Title”, price 27999, compare_at_price 29999, available True. Cart: “Rexing R4-RD 4-Channel Dash Cam with All-Around 1080p, Built-in 360° Parking Monitor, Wi-Fi, GPS, IR Night Vision”, total 25999 USD. Cart: “Buy More, Save More – $20 Off”, $20.00 automatically applied.",
+      "read_at": "2026-12-20T04:33:04.936516+00:00"
+    }
+  ]
+}
+```

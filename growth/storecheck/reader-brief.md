@@ -57,7 +57,7 @@ it lands on.
   plain "Free shipping" bar is not one. Do not hunt for it: what is on the pages you already open.
 - evidence: one short quote per field you filled, saying where (page, .js, cart).
 
-Traps: Shopify opens a default variant (price the one the product names); "pre-order" vs "orders ship within N weeks" A page that did not load (HTTP 429, a blank page, a browser error) is identity "blocked", never "different_product" (12-16: UGREEN DXP4800 Pro).
+Traps: Shopify opens a default variant (price the one the product names); "pre-order" vs "orders ship within N weeks" A page that did not load (HTTP 429, a blank page, a browser error) is identity "blocked", never "different_product" (12-16: UGREEN DXP4800 Pro). A "Configure and order" or "Customize" button is the buy path, not a missing buy box: follow it to the review step, which shows the price, stock and an Add to cart, and read those (12-20: Wooting Two HE was called "not_a_product_page").
 (quote the store); a kit can carry two ship notices; a hidden "pre-order" block in the page source is not what the
 shopper sees (read the rendered text); another product's "sold out" on the same page (add-ons, recommendations) is not
 this item's; a protection plan or gift line the store adds to the cart is not the item; a "Region" or warehouse picker

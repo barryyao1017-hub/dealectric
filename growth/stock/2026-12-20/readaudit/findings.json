@@ -1,0 +1,239 @@
+{
+ "day": "2026-12-20",
+ "products": [
+  {
+   "slug": "aohi-the-future-ai-170w-3-port-car-charger",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "awol-vision-cinematic-alr-motorized-floor-rising-acoustic",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "belkin-12-outlet-home-office-surge-protector-8-ft-sra009p12tt8",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "blackview-active-10-pro",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bluetti-b300k-charger-2-dc-hub",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bluetti-elite-400-2x350w-solar-kit",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bluetti-pioneer-na-350w-solar-kit",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "bluetti-pioneer-na-charger-2-bundle",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "bose-quietcomfort-ultra-headphones-2nd-gen-2",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "creality-k3",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "ecoflow-titan-5000-classic-amazon",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "fopo-s7-dual-14-inch-laptop-screen-extender",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "lectron-explorer-portable-12-40a-nacs",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "lenovo-yoga-tab-11-1-inch-snapdragon-8-gen-3-2025",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "lithink-12v-334ah-mini-pro-heated",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "oscal-powermax-6000-3600wh-240v",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "tp-link-tapo-c615f-kit",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "uperfect-gr16dq",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "vatrer-vatrer-24v-200ah-heated",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "wooting-two-he",
+   "stratum": "changed",
+   "checked": 1
+  }
+ ],
+ "findings": [
+  {
+   "slug": "aohi-the-future-ai-170w-3-port-car-charger",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Browser connection refused; direct curl could not load the page.",
+   "fable_evidence": "page: 'Sale price $49.99 Regular price $79.99 SAVE 38%'; .js: 170W 4999, compare_at 7999, available true; Shopify.currency USD, country US; cart: 1 x '... Car Charger - 170W' 4999, line discount '170W Car Bundle' 15% = 749, total 4250; cart cleared after. Page also shows 'Early Bird Discount 10% Off Code : KCHA7QH670MH Copy Code', a code (not typed, not automatic). No ship date or pre-order notice",
+   "url": "https://www.iaohi.com/products/aohi-the-future-ai-pd-gan-170w-3-port-fast-car-charger",
+   "cause": "haiku",
+   "note": "page failed to load for Haiku (port storm); store shows the 170W charger, $49.99"
+  },
+  {
+   "slug": "awol-vision-cinematic-alr-motorized-floor-rising-acoustic",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Rendered page body was blank. .js: “100''-130'' Cinematic ALR Motorized Floor Rising Acoustic Screen”, Floor Rising Screen / 100”, $1,699.00, available true; cart total $1,699.00. Selected variant and visible page compare-at could not be confirmed.",
+   "fable_evidence": "page: \"Sale price $1,699 Regular price $1,999 SAVE $300\". .js: Floor Rising Screen / 100\" price 169900, compare_at 199900, available true. Shopify.currency USD, country US. Cart (/cart/add.js then /cart.js): one line \"... - Floor Rising Screen / 100\"\" 169900, total 169900, no discounts. Cart cleared afterwards (item_count 0). The \"Estimated Delivery: 04/21 - 05/01\" line on the page belongs to the ",
+   "url": "https://awolvision.com/products/100-130-motorized-floor-rising-projector-screen",
+   "cause": "haiku",
+   "note": "Haiku's page was blank; store shows the 100-130 in floor-rising screen, $1,699"
+  },
+  {
+   "slug": "blackview-active-10-pro",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: browser displayed “This site can’t be reached” / “ERR_TUNNEL_CONNECTION_FAILED”; curl returned HTTP 429. Product and cart could not be read.",
+   "fable_evidence": "Page (en-us, Shopify currency USD, country US): \"Sale price $479.99 USD / Regular price $689.99 USD / Out of stock\", \"12GB+256GB Variant sold out or unavailable\", \"12GB+512GB Variant sold out or unavailable\", button \"Sold Out\". .js: 12GB+256GB / Black / EU Plug 479.99, compare 689.99, available false. All 4 variants have available false. Not carted because the item is sold out. Plain curl got HTTP",
+   "url": "https://store.blackview.hk/products/active10-pro-price",
+   "cause": "haiku",
+   "note": "Haiku hit ERR_TUNNEL_CONNECTION_FAILED; store shows the Active 10 Pro, out of stock"
+  },
+  {
+   "slug": "bluetti-pioneer-na-350w-solar-kit",
+   "stratum": "changed",
+   "field": "status",
+   "haiku": "now",
+   "fable": "pre",
+   "haiku_evidence": "Page: “Pioneer Na+350W”, “US$1,299.00”; .js: available true; cart: “Pioneer Na+350W”, total_price 129900 USD, total_discount 0.",
+   "fable_evidence": "Page: title \"... - BLUETTI US\", price \"US$1,299.00\". In the picker: \"Pioneer Na+350W US$1,299.00\", and after selecting that card: \"1,500W | 900Wh | Sodium-ion / *350W Panel ships on 1.20\" (1.20 read in December = Jan 20, 2027). No crossed-out price is shown. .js: Pioneer Na+350W 1299.00, compare_at 1299.00, available true. Cart (/cart/add.js then /cart.js): 1 x \"Pioneer Na+350W\" 1299.00, total 129",
+   "url": "https://www.bluettipower.com/products/pioneer-na-350w?variant=47699995492571",
+   "cause": "haiku",
+   "note": "store: '*350W Panel ships on 1.20' after picking Na+350W; record already says Jan 20, 2027"
+  },
+  {
+   "slug": "bluetti-pioneer-na-350w-solar-kit",
+   "stratum": "changed",
+   "field": "ships_date",
+   "haiku": null,
+   "fable": "2027-01-20",
+   "haiku_evidence": "Page: “Pioneer Na+350W”, “US$1,299.00”; .js: available true; cart: “Pioneer Na+350W”, total_price 129900 USD, total_discount 0.",
+   "fable_evidence": "Page: title \"... - BLUETTI US\", price \"US$1,299.00\". In the picker: \"Pioneer Na+350W US$1,299.00\", and after selecting that card: \"1,500W | 900Wh | Sodium-ion / *350W Panel ships on 1.20\" (1.20 read in December = Jan 20, 2027). No crossed-out price is shown. .js: Pioneer Na+350W 1299.00, compare_at 1299.00, available true. Cart (/cart/add.js then /cart.js): 1 x \"Pioneer Na+350W\" 1299.00, total 129",
+   "url": "https://www.bluettipower.com/products/pioneer-na-350w?variant=47699995492571",
+   "cause": "haiku",
+   "note": "same: panel ships 1.20"
+  },
+  {
+   "slug": "bluetti-pioneer-na-charger-2-bundle",
+   "stratum": "unchanged",
+   "field": "price",
+   "haiku": 1099.0,
+   "fable": 1149.0,
+   "haiku_evidence": "Page: “Pioneer Na+Charger 2”; .js: “Pioneer Na+Charger 2”, price $1,099.00; compare_at_price $1,199.00, available true. Cart: “Pioneer Na+Charger 2 - Pioneer Na+Charger 2”, quantity 1, total USD $1,099.00, total discount $0.00. Page: “2–5 Business Days Delivery (Except for pre-sale products)”; “Each unit will be delivered separately.”. Page footer: “Sign up now for 5% off your first order!” (requi",
+   "fable_evidence": "page: 'Pioneer Na+Charger 2 ... US$1,149.00', no crossed-out price shown; .js: variant 'Pioneer Na+Charger 2' price 114900, compare_at_price 114900 (equal, not shown as a list price), available true; cart (/cart/add.js then /cart.js, 2nd try; the first /cart.js call got HTTP 429 'Verifying your connection...'): 1 x 'Pioneer Na+Charger 2' USD 114900, total 114900, no discount applications; cart cle",
+   "url": "https://www.bluettipower.com/products/pioneer-na-charger-2?variant=50539069145307",
+   "cause": "haiku",
+   "note": "store .js and cart $1,149 (compare-at equal); Haiku read $1,099"
+  },
+  {
+   "slug": "bluetti-pioneer-na-charger-2-bundle",
+   "stratum": "unchanged",
+   "field": "list_price",
+   "haiku": 1199.0,
+   "fable": null,
+   "haiku_evidence": "Page: “Pioneer Na+Charger 2”; .js: “Pioneer Na+Charger 2”, price $1,099.00; compare_at_price $1,199.00, available true. Cart: “Pioneer Na+Charger 2 - Pioneer Na+Charger 2”, quantity 1, total USD $1,099.00, total discount $0.00. Page: “2–5 Business Days Delivery (Except for pre-sale products)”; “Each unit will be delivered separately.”. Page footer: “Sign up now for 5% off your first order!” (requi",
+   "fable_evidence": "page: 'Pioneer Na+Charger 2 ... US$1,149.00', no crossed-out price shown; .js: variant 'Pioneer Na+Charger 2' price 114900, compare_at_price 114900 (equal, not shown as a list price), available true; cart (/cart/add.js then /cart.js, 2nd try; the first /cart.js call got HTTP 429 'Verifying your connection...'): 1 x 'Pioneer Na+Charger 2' USD 114900, total 114900, no discount applications; cart cle",
+   "url": "https://www.bluettipower.com/products/pioneer-na-charger-2?variant=50539069145307",
+   "cause": "haiku",
+   "note": "no compare-at on store; Haiku's $1,199 list is wrong"
+  },
+  {
+   "slug": "bose-quietcomfort-ultra-headphones-2nd-gen-2",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page blocked or blank; product details and cart could not be read.",
+   "fable_evidence": "Page: \"Selected Color Black / Current Price is: $349.00 / Original Price is: $449.00 / Save $100 when you purchase by December 26, 2026.\", ADD TO CART enabled. Cart (Cart-AddProduct JSON, then /cart): line \"Original Price is: $449.00 / Current Price is: $349.00\", appliedPromotions callOutMsg \"Save $100 when you purchase by December 26, 2026.\" (this $100 is already in the $349 page price), \"Standar",
+   "url": "https://www.bose.com/p/noise-cancelling-headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN-BLK-WW.html",
+   "cause": "haiku",
+   "note": "Haiku's page blank; store shows QC Ultra 2nd Gen $349"
+  },
+  {
+   "slug": "lectron-explorer-portable-12-40a-nacs",
+   "stratum": "changed",
+   "field": "status",
+   "haiku": "now",
+   "fable": "pre",
+   "haiku_evidence": ".js: “12-40A”, price 31999, compare_at_price 35999, available true; rendered page only showed title and navigation; cart: one “12-40A”, USD 289.99, “$30 OFF”.",
+   "fable_evidence": "page: '$319.99 Save 11% Free Shipping', the buy box's compare-at $359.99 is hidden (only 'Save 11%' shows), so list_price null; the visible '$299.99$359.99' is the 12-24A in the comparison table; .js: 12-40A 31999, compare_at 35999, available true; page under Buy Now: '*PRE-SALE: SHIPS IN LATE DECEMBER' (visible, bold); Shopify.currency USD, country US; cart: 1 x '... - 12-40A' 31999, cart-level a",
+   "url": "https://ev-lectron.com/products/lectron-explorer-portable-level-1-2-tesla-nacs-ev-charger-120v-240v-adjustable-current-nema-5-15-14-50?variant=42994748555310",
+   "cause": "haiku",
+   "note": "store: '*PRE-SALE: SHIPS IN LATE DECEMBER'"
+  },
+  {
+   "slug": "lectron-explorer-portable-12-40a-nacs",
+   "stratum": "changed",
+   "field": "ships_date",
+   "haiku": null,
+   "fable": "2026-12-25",
+   "haiku_evidence": ".js: “12-40A”, price 31999, compare_at_price 35999, available true; rendered page only showed title and navigation; cart: one “12-40A”, USD 289.99, “$30 OFF”.",
+   "fable_evidence": "page: '$319.99 Save 11% Free Shipping', the buy box's compare-at $359.99 is hidden (only 'Save 11%' shows), so list_price null; the visible '$299.99$359.99' is the 12-24A in the comparison table; .js: 12-40A 31999, compare_at 35999, available true; page under Buy Now: '*PRE-SALE: SHIPS IN LATE DECEMBER' (visible, bold); Shopify.currency USD, country US; cart: 1 x '... - 12-40A' 31999, cart-level a",
+   "url": "https://ev-lectron.com/products/lectron-explorer-portable-level-1-2-tesla-nacs-ev-charger-120v-240v-adjustable-current-nema-5-15-14-50?variant=42994748555310",
+   "cause": "unclear",
+   "note": "store says only 'ships in late December'; Opus's 2026-12-25 is its own guess, record keeps 'late December 2026'"
+  },
+  {
+   "slug": "wooting-two-he",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: “Wooting Two HE”, “Price range $194.99”, “Configure and order”; no buy box or cart price verified.",
+   "fable_evidence": "Product page: 'Price range $194.99 ... Configure and order ... We ship from the US!'; configurator review step: 'Layout ANSI $194.99 Current total $194.99 In stock · Ships in 1-2 business days. Add to cart'; cart (wooting.io/cart): 'Wooting Two HE ANSI ... $194.99 ... Subtotal $194.99 Shipping Cost Free ... In stock Estimated Delivery 25 – 30 December 2026 ... Total $194.99', no discount line; foo",
+   "url": "https://wooting.io/wooting-two-he",
+   "cause": "haiku",
+   "note": "store shows Wooting Two HE $194.99, ships in 1-2 days; Haiku had no buy box"
+  }
+ ]
+}
