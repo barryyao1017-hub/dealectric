@@ -1,0 +1,182 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that spending $50 more for the QIDI Plus5 over the Plus4 takes a planned batch of 150 × 150 mm square print footprints from one per plate to four, with the cutter in place and at least 5 mm of clearance at the edges and between parts.",
+ "standout": 2,
+ "standout_why": "First Layer Lab gives the Plus5’s 18% build-volume increase over the Plus4, Beam & Scan points batch buyers to the Max4, and QIDI’s US listings, comparison chart and promotions give the dimensions and prices. None works out the four-per-plate threshold or shows that the Plus5 reaches it for $350 less than the Max4. First Layer Lab (https://firstlayerlab.com/qidi-3d-printers/), Beam & Scan (https://beamandscan.com/qidi-3d-printers/), QIDI US Store (https://us.qidi3d.com/), QIDI comparison chart (https://qidi3d.com/pages/compare) and QIDI lineup guide (https://qidi3d.com/blogs/news/qidi-3d-printer-comparison), all read 2026-12-21.",
+ "decides": "Keep the standalone Q2 as the general-purpose pick at $449. Buy the $699 Plus5 if you regularly need to run four parts with these footprints in one job. The Plus4 takes four plate runs for that layout, and the Max4 fits the same four at $350 more than the Plus5. Use the complete footprint of your oriented model, including supports and brim, and check the slicer preview before treating the calculated fit as usable.",
+ "candidates": [
+  "QIDI MakeBuddy Smart5",
+  "QIDI Q2C",
+  "QIDI Q2",
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "QIDI Max4",
+  "QIDI Q3D"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Plate space needed for the example batch",
+   "value": "315 × 315 mm before any extra keep-out allowance",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "Each axis needs 5 + 150 + 5 + 150 + 5 = 315 mm. The example uses four axis-aligned, 150 × 150 × 40 mm envelopes including supports and brim, printed layer by layer without a purge tower. The 5 mm gaps are planning assumptions. Dealectric did not test the printers."
+  },
+  {
+   "product": "QIDI MakeBuddy Smart5",
+   "label": "Calculated fit for the example",
+   "value": "1 part per plate",
+   "source": "https://us.qidi3d.com/products/smart5",
+   "source_title": "MakeBuddy Smart5",
+   "read": "2026-12-21",
+   "note": "A centered footprint leaves (180 − 150) ÷ 2 = 15 mm on each side, clearing QIDI’s 11 × 22 mm lower-right keep-out. Two footprints need 315 mm along an axis."
+  },
+  {
+   "product": "QIDI Q2C",
+   "label": "Calculated fit for the example",
+   "value": "1 part per plate",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/Q%20Series/machine/Qidi%20Q2C%200.4%20nozzle.json",
+   "source_title": "QIDI Studio Q2C 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "A centered footprint leaves (270 − 150) ÷ 2 = 60 mm on each side, clearing the profile’s 11 × 16 mm excluded corner. Two footprints need 315 mm along an axis."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Calculated fit for the example",
+   "value": "1 part per plate",
+   "source": "https://raw.githubusercontent.com/QIDITECH/QIDIStudio/main/resources/profiles/Q%20Series/machine/Qidi%20Q2%200.4%20nozzle.json",
+   "source_title": "QIDI Studio Q2 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "A centered footprint leaves (270 − 150) ÷ 2 = 60 mm on each side, clearing the profile’s 11 × 16 mm excluded corner. Two footprints need 315 mm along an axis."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Calculated fit for the example",
+   "value": "1 part per plate",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer?variant=50737704501568",
+   "source_title": "Plus4 3D Printer, Plus4 + Filament",
+   "read": "2026-12-21",
+   "note": "One centered footprint fits the nominal plate. Two footprints along an axis need 315 mm, which exceeds both 305 mm axes before any slicer exclusions."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Calculated fit for the example",
+   "value": "4 parts per plate",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "Across the 320 mm plate, 10 + 150 + 5 + 150 + 5 = 320 mm. The 10 mm left margin clears QIDI’s 9 × 13 mm lower-left cutter keep-out. Front to back the same grid needs 315 mm with 5 mm edges."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Calculated fit for the example",
+   "value": "4 parts per plate",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "Max4 High-Temp 3D Printer",
+   "read": "2026-12-21",
+   "note": "A centered grid leaves (390 − 2 × 150 − 5) ÷ 2 = 42.5 mm at each edge. Three footprints along one axis would need 470 mm with the same gaps."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "Calculated fit for the example in main-nozzle and dual-nozzle modes",
+   "value": "1 part per plate in either mode",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer",
+   "read": "2026-12-21",
+   "note": "The smallest centered margin across the two modes is (240 − 150) ÷ 2 = 45 mm, clearing both published corner keep-outs. Two footprints need 315 mm along an axis, beyond both modes’ largest 260 mm XY dimension."
+  },
+  {
+   "product": "QIDI MakeBuddy Smart5",
+   "label": "US Standard and Smart5 Combo Standard",
+   "value": "$379 and $529 USD",
+   "source": "https://us.qidi3d.com/products/smart5",
+   "source_title": "MakeBuddy Smart5",
+   "read": "2026-12-21",
+   "note": "Both available in the listing’s variant data, IDs 68060293267776 and 68791940677952. QIDI posts US warehouse dispatch within 3 business days after processing."
+  },
+  {
+   "product": "QIDI Q2C",
+   "label": "US Q2C and Q2C Combo with one random filament",
+   "value": "$349 and $529 USD, both sold out",
+   "source": "https://us.qidi3d.com/products/q2c",
+   "source_title": "Q2C 3D Printer",
+   "read": "2026-12-21",
+   "note": "The listing’s variant data marks IDs 51316071104832 and 51316071137600 unavailable."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "US Standard and Q2 Combo Standard, in-stock selections",
+   "value": "$449 and $599 USD",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer",
+   "read": "2026-12-21",
+   "note": "Both available, IDs 50968342233408 and 51320453333312. QIDI posts US warehouse dispatch within 3 business days after processing."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "US Plus4 + Filament and Plus4 Combo + Filament",
+   "value": "$649 and $799 USD",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer",
+   "read": "2026-12-21",
+   "note": "Both orderable, IDs 50737704501568 and 51307440177472. QIDI posts local warehouse dispatch in 1–3 business days after processing."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US Standard and Plus5 Combo Standard",
+   "value": "$699 and $849 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer",
+   "read": "2026-12-21",
+   "note": "Both available, IDs 52704701088064 and 52704701120832. QIDI posts US warehouse dispatch within 3 business days after processing. The base premium over the Plus4 is $699 − $649 = $50."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "US Max4 and Max4 Combo, both with Polar Cooler",
+   "value": "$1,049 and $1,199 USD",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "Max4 High-Temp 3D Printer",
+   "read": "2026-12-21",
+   "note": "Both available, IDs 51271374078272 and 51271374111040. QIDI posts US warehouse dispatch in 1–3 business days after processing, with the Cooler shipped separately within one month. The base premium over the Plus5 is $1,049 − $699 = $350."
+  },
+  {
+   "product": "QIDI Q3D",
+   "label": "US Standard printer and Standard Combo reservation totals",
+   "value": "$529 and $679 USD",
+   "source": "https://us.qidi3d.com/products/q3d",
+   "source_title": "QIDI Q3D 3D Printer",
+   "read": "2026-12-21",
+   "note": "Base $30 + $499 = $529. Combo $30 + $649 = $679. Reservation IDs 68128258949440 and 68128259080512. QIDI estimates shipping about three months after order placement and full payment, with applicable shipping fees determined at final payment."
+  },
+  {
+   "product": "general",
+   "label": "QIDI US Christmas sale end",
+   "value": "2026-12-27",
+   "source": "https://us.qidi3d.com/pages/christmas-sale-2026",
+   "source_title": "QIDI US Store Christmas Sale 2026",
+   "read": "2026-12-21",
+   "note": "QIDI’s US sale terms give the end date. Prices above come from the product listings and their exact variants."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Named hands-on evidence for the general-purpose pick",
+   "value": "6 months of use",
+   "source": "https://www.techradar.com/pro/qidi-q2-3d-printer-review",
+   "source_title": "TechRadar Qidi Q2 3D printer review",
+   "read": "2026-12-21",
+   "note": "Alastair Jennings reported reliable operation over six months on the base machine, primarily with PLA and also with ASA, ABS and PETG-CF."
+  }
+ ],
+ "unsourced": [
+  "Matched elapsed time and successful-part yield for the same 150 mm batch. QIDI’s product pages and technical sheets, Denise Bertacchi’s Plus4 and Plus5 reviews, and AppleInsider’s Max4 review did not report that matched job. The batch figures use geometry, and the exact job still needs a slicer preview.",
+  "Shopify storecheck product requests returned HTTP 429. Prices and availability were recovered from QIDI’s US product pages and their embedded variant records."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

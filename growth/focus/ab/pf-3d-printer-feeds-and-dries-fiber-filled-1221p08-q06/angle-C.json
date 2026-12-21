@@ -1,0 +1,229 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the QIDI Q2 Combo’s 65 °C-capable Box can heat the spool feeding the print, accepts PETG-CF for automatic switching, and explicitly excludes QIDI’s own PAHT-CF from that feed path.",
+ "standout": 3,
+ "standout_why": "All3DP already covers the QIDI Box’s 65 °C in-print drying and names the Q2, but gives no carbon-fiber feed list or PAHT-CF exclusion. Bambu Lab, Digitmakers and Sync Innovation cover the H3C’s two drying positions. Anycubic’s cited ACE 2 Pro and Kobra S1 Max pages cover a different feeder and its material list. The QIDI exclusion changes which spools qualify for the lower-cost setup. Pages read 2026-12-21: https://all3dp.com/2/best-filament-dryer-diy-dry-box/?omhide=true, https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/, https://www.digitmakers.ca/products/bambu-lab-h3c-3d-printer, https://www.sync-innovation.com/products/bambu-lab-h3c, https://store.anycubic.com/products/ace-2-pro, https://store.anycubic.com/products/kobra-s1-max-combo?variant=46344765046946.",
+ "decides": "Pick the QIDI Q2 Combo for supported PETG-CF spools when the 270 × 270 × 256 mm build area fits. The included Box provides the required feed and heating path at $599 before codes. QIDI’s own PAHT-CF takes that pairing out of contention. Treat automatic switching as a manufacturer-supported capability: Denise Bertacchi encountered repeated jams during multicolor swaps on her review unit. Sources read 2026-12-21: https://us.qidi3d.com/products/qidi-q2?variant=51320453333312, https://us.qidi3d.com/products/qidi-box, https://qidi3d.com/blogs/guides/how-to-setup-multi-color-3d-printing, https://www.tomshardware.com/3d-printing/qidi-q2-combo-review.",
+ "candidates": [
+  "QIDI Q2 Combo",
+  "QIDI Plus5 Combo",
+  "Anycubic Kobra S1 Max Combo",
+  "QIDI Max4 Combo",
+  "Bambu Lab H3C Combo"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Q2 Combo",
+   "label": "Required US bundle",
+   "value": "$599 USD for Q2 Combo / Standard / In Stock, SKU Q2COMBO001, with the Q2-version four-slot QIDI Box",
+   "source": "https://us.qidi3d.com/products/qidi-q2?variant=51320453333312",
+   "source_title": "Enclosed 3D Printer | Easy Setup & High Precision – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists dispatch within 3 business days of processing for in-stock US orders. Build volume is 270 × 270 × 256 mm. The stock 0.4 mm nozzle has a hardened steel tip. Catalog slug qidi-q2-combo."
+  },
+  {
+   "product": "QIDI Box",
+   "label": "Heating the spool that feeds the print",
+   "value": "4 spool positions share a heated enclosure rated up to 65 °C. The Box can feed a selected spool while maintaining a drying setpoint throughout the print.",
+   "source": "https://qidi3d.com/blogs/guides/how-to-setup-multi-color-3d-printing",
+   "source_title": "How to Set Up Multi-Color 3D Printing With QIDI Box",
+   "read": "2026-12-21",
+   "note": "Set the temperature from the printer’s filament screen or QIDI Studio. QIDI says the filament preset limits the temperature and the Box disables in-print drying for a slot it recognizes as PLA. Runout refill requires matching maker, material and color. Planned switches use the slicer’s slot mapping."
+  },
+  {
+   "product": "QIDI Box",
+   "label": "Carbon-fiber feed compatibility",
+   "value": "1.75 mm PLA-CF, PETG-CF, ABS-CF, PET-CF and PPS-CF are listed for automatic feeding. QIDI PAHT-CF is explicitly excluded.",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "16-Color Filament Dry Box | 65°C Drying & NFC – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "The feed list also excludes generic TPU, TPU 95A, TPE, damp PVA or BVOH, some silk filaments and glow-in-the-dark PLA. Spool dimensions are 195–202 mm diameter and 50–72 mm width. QIDI recommends an adapter ring for cardboard spools."
+  },
+  {
+   "product": "QIDI PETG-CF",
+   "label": "Named spool and drying schedule",
+   "value": "65 °C for 5–8 h in a blast drying oven before printing",
+   "source": "https://us.qidi3d.com/products/petg-cf",
+   "source_title": "PETG-CF Carbon Fiber Filament | High Strength Matte PETG – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI also advises a dry box or continuous drying for extended prints and a hardened steel or harder nozzle. The oven schedule describes initial drying."
+  },
+  {
+   "product": "QIDI PLA-CF",
+   "label": "Named spool and drying schedule",
+   "value": "50 °C for 4–6 h in an oven if damp, using a recommended nozzle of at least 0.4 mm",
+   "source": "https://us.qidi3d.com/products/pla-cf",
+   "source_title": "QIDI PLA-CF – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI recommends Phaetus hardened steel grade or higher. The PLA-CF feed listing alone does not establish whether the firmware allows in-print heating for this exact spool or whether it can share a drying setting with PETG-CF."
+  },
+  {
+   "product": "QIDI PAHT-CF",
+   "label": "Named spool and drying schedule",
+   "value": "80–100 °C for 4–6 h in a blast drying oven",
+   "source": "https://us.qidi3d.com/products/qidi-paht-cf-carbon-fiber-filament",
+   "source_title": "PAHT-CF Carbon Fiber Nylon Filament | High Strength – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI specifies an enclosed printer and a 300–320 °C nozzle setting. It lists hardened steel or bimetal nozzles in 0.4, 0.6 or 0.8 mm. These requirements concern printing the material, whose exclusion from QIDI Box feeding is stated on the Box page."
+  },
+  {
+   "product": "QIDI Box",
+   "label": "Model-specific hub and cable",
+   "value": "Q2 uses the Q2 kit. Plus5 and Max4 share the PLUS5/MAX4 hub and signal cable. Plus4 uses its own PLUS4 versions.",
+   "source": "https://qidi3d.com/blogs/news/qidi-box-guide-multi-color-filament-system",
+   "source_title": "QIDI Box Guide: Compatibility, 16 Colors, 65°C Drying",
+   "read": "2026-12-21",
+   "note": "QIDI says the Max4-version Box carries directly to Plus5. Moving a Q2 or Plus4 Box to Plus5 requires the PLUS5/MAX4 hub and signal cable. One Box handles four spools. Up to four Boxes and 16 spools require the applicable expansion kit."
+  },
+  {
+   "product": "QIDI Box",
+   "label": "US retrofit price",
+   "value": "$228 USD for the standalone Box",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "16-Color Filament Dry Box | 65°C Drying & NFC – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "Select the printer-specific variant. The US listing gives 1–3 business days after processing in its main in-stock notice and a longer estimate in its FAQ. The Q2 and Plus5 Combos already include their respective Box."
+  },
+  {
+   "product": "QIDI Q2 Combo",
+   "label": "Independent switching test",
+   "value": "Denise Bertacchi reported repeated multicolor feed jams and described the Box’s 65 °C in-print dryer as effective.",
+   "source": "https://www.tomshardware.com/3d-printing/qidi-q2-combo-review",
+   "source_title": "QIDI Q2 Combo review: Great high temp printer, but skip the box",
+   "read": "2026-12-21",
+   "note": "Her sample jammed even after she added a riser to ease the tube bend. She also said the rear rubber plug needs to be opened for drying."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Independent PETG-CF printing experience",
+   "value": "Alastair Jennings reported reliable PETG-CF printing during about 6 months with the Q2.",
+   "source": "https://www.techradar.com/pro/qidi-q2-3d-printer-review",
+   "source_title": "Qidi Q2 3D printer review",
+   "read": "2026-12-21",
+   "note": "Jennings describes single-filament reliability and had a less favorable experience with the Box. This supports the printer’s PETG-CF capability."
+  },
+  {
+   "product": "QIDI Q2C Combo",
+   "label": "Lower-priced Box bundle and US availability",
+   "value": "$529 USD for Q2C Combo with one Box, marked Sold Out",
+   "source": "https://us.qidi3d.com/products/q2c?variant=51316071137600",
+   "source_title": "Q2C 3D Printer | Zero-offset, 270×270×256 mm – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "The variant’s purchase control says Sold Out and the page’s variant data marks the SKU unavailable. The 270 × 270 × 256 mm printer lists carbon-fiber-reinforced filament support and has no active chamber heater."
+  },
+  {
+   "product": "QIDI Plus5 Combo",
+   "label": "Required US bundle",
+   "value": "$849 USD for Plus5 Combo / Standard, SKU PLUS5001+PLUS5BOX001, with one Plus5-version QIDI Box",
+   "source": "https://us.qidi3d.com/products/plus5?variant=52704701120832",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "In stock. The US warehouse dispatch estimate is within 3 business days after processing, with separate printer and Box shipments. Build volume is 320 × 320 × 300 mm. QIDI specifies Box drying during printing up to 65 °C and lists PPS-CF among the printer’s supported materials. Catalog slug qidi-plus5-combo."
+  },
+  {
+   "product": "QIDI Max4 Combo",
+   "label": "Required US bundle",
+   "value": "$1,199 USD for Max4 Combo / Standard / Polar Cooler*1, SKU MAX4001+MAX4BOX001+KT01",
+   "source": "https://us.qidi3d.com/products/max4?variant=51271374111040",
+   "source_title": "Max4 High-Temp 3D Printer | 390x390x340mm Multi-Material – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "In stock. QIDI lists US dispatch within 1–3 business days after processing, with the printer and Box in separate packages and the Polar Cooler shipping separately within 1 month. The Box supplies the filament feature. Build volume is 390 × 390 × 340 mm."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max Combo",
+   "label": "Required US bundle and included abrasion-resistant nozzles",
+   "value": "$849 USD for Kobra S1 Max Combo (4 Colors) / None, with one ACE 2 Pro, a fitted 0.4 mm hardened steel nozzle and a spare 0.6 mm hardened steel nozzle",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max-combo",
+   "source_title": "Anycubic Kobra S1 Max Combo – Anycubic US Store",
+   "read": "2026-12-21",
+   "note": "Orderable with dispatch stated as 24 hours. The Christmas sale listing displays $1,099 struck through. Build volume is 350 × 350 × 350 mm. Anycubic specifies simultaneous printing and active drying in the ACE 2 Pro up to 65 °C."
+  },
+  {
+   "product": "Anycubic ACE 2 Pro",
+   "label": "Feeder variant and supported carbon-fiber families",
+   "value": "The Kobra X / Kobra S1 Max / Kobra S1 accessory variant lists 1.75 mm PLA-CF, PETG-CF and PAHT-CF for feeding.",
+   "source": "https://us.anycubic3d.com/products/ace-2-pro?variant=52972520046911",
+   "source_title": "Anycubic ACE 2 Pro: Intelligent Filament Drying & Storage",
+   "read": "2026-12-21",
+   "note": "Anycubic rates fiber-reinforced materials as compatible with its drying function with limited efficacy. Spool limits are 195–200 mm flange diameter, 60–68 mm width and 3–6 mm flange thickness. Anycubic advises avoiding cardboard spools."
+  },
+  {
+   "product": "Anycubic PETG-CF",
+   "label": "Named spool and dryer fit",
+   "value": "60–65 °C for 6–8 h before printing, with a hardened steel nozzle of at least 0.4 mm recommended",
+   "source": "https://store.anycubic.com/products/petg-cf-filament?variant=47608792252578",
+   "source_title": "Anycubic PETG-CF Filament – Anycubic Store",
+   "read": "2026-12-21",
+   "note": "The spool maker’s specified temperature is within the ACE 2 Pro’s range. Anycubic marks pre-drying as required."
+  },
+  {
+   "product": "Anycubic PA6-CF",
+   "label": "Named nylon spool and dryer limit",
+   "value": "90–100 °C for 8–12 h before printing",
+   "source": "https://store.anycubic.com/products/pa6-cf?variant=47608801099938",
+   "source_title": "Anycubic PA6-CF Filament – Anycubic Store",
+   "read": "2026-12-21",
+   "note": "Anycubic lists the S1 series for printing this material. Its minimum pre-drying temperature is 25 °C above the ACE 2 Pro’s 65 °C ceiling. The spool listing does not grant ACE 2 Pro feed approval."
+  },
+  {
+   "product": "Bambu Lab H3C Combo",
+   "label": "Included feeder, tools and previous-generation AMS path",
+   "value": "AMS 3H has 9 feed positions and 2 positions rated for drying up to 85 °C. Bambu names PA-CF and PET-CF among the printer’s materials.",
+   "source": "https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/",
+   "source_title": "Tool changer. Game changer. Bambu Lab presents H3C",
+   "read": "2026-12-21",
+   "note": "Bambu says drying can run during printing. Older AMS units feed through PrintTool No. 1. An AMS 2 Pro or AMS HT can add drying capacity."
+  },
+  {
+   "product": "Bambu Lab H3C Combo",
+   "label": "Physical drying slots",
+   "value": "Slots 6 and 8 share the covered 85 °C drying compartment.",
+   "source": "https://www.tomshardware.com/3d-printing/bambu-lab-h3c-3d-printer-review",
+   "source_title": "Bambu Lab H3C 3D printer review: A nine-tool monster",
+   "read": "2026-12-21",
+   "note": "Denise Bertacchi identifies the two positions on her review unit. The cited Sync Innovation listing limits in-print drying to selected filaments that remain stable at drying temperature."
+  },
+  {
+   "product": "Bambu Lab H3C Combo",
+   "label": "Price at the US retailer shown in the answer",
+   "value": "$2,499 USD for the H3C Combo with AMS 3H at fbrc8",
+   "source": "https://fbrc8.com/products/bambu-lab-h3c",
+   "source_title": "Bambu Lab H3C Combo 9-Material 3D Printer with AMS 3H – fbrc8",
+   "read": "2026-12-21",
+   "note": "The listing gives estimated January shipping and displays both a preorder option and a Sold out label. It also lists 330 × 320 × 325 mm build volume."
+  },
+  {
+   "product": "Creality K2 Series",
+   "label": "Original CFS versus CFS 2",
+   "value": "Original CFS provides desiccant storage. CFS 2 adds a pre-print heating cycle up to 85 °C and a separate print-dehumidification mode.",
+   "source": "https://store.creality.com/blogs/tutorial/creality-cfs-2-guide",
+   "source_title": "Creality CFS 2 Guide: How to Dry, Store, and Feed Filament",
+   "read": "2026-12-21",
+   "note": "Creality specifies firmware 1.1.6.7 or later for K2, K2 Pro and K2 Plus. The original CFS can coexist with CFS 2 on supported firmware. CFS-C, CFS Lite and CFS Nano cannot share that configuration. CFS 2 uses separate AC power for its timed drying cycle and Creality instructs users to retract filament fully from the feeders before running that cycle."
+  },
+  {
+   "product": "Creality CFS 2",
+   "label": "Feeder upgrade price, stock and feed fit",
+   "value": "$319 USD, Sold Out. Four spool slots in two independently controlled chambers. PLA-CF and PETG-CF are listed.",
+   "source": "https://store.creality.com/products/cfs-2-creality-filament-system",
+   "source_title": "Creality CFS 2 Filament System & 3D Printer Filament Dryer",
+   "read": "2026-12-21",
+   "note": "The US store specifies 197–203 mm spool diameter and 50–68 mm thickness and excludes cardboard spools. The store identifies automatic dehumidification as the moisture-control mode during printing."
+  }
+ ],
+ "unsourced": [
+  "A named test that switches between two specified carbon-fiber formulations on a Q2 Combo while logging heat in the Box and confirming successful feeding throughout the job. The QIDI store and setup guide describe the supported workflow. Tom’s Hardware and TechRadar report separate evidence about feeding and print performance.",
+  "The firmware behavior of a QIDI PLA-CF profile during active drying, and a shared in-print setpoint approved for QIDI PLA-CF and PETG-CF in one Box. The QIDI Box specifications, setup guide and two filament pages give separate limits.",
+  "A Bambu maker document identifying which exact CF spools can feed from slots 6 and 8 while the heater is running, and orderable US stock for the H3C Combo. The launch article and named review establish the dryer layout. The Bambu US product page did not load, and fbrc8 displayed conflicting availability labels.",
+  "The ACE 2 Pro behavior for the exact spool being extruded, and the full restrictions on brittle PAHT-CF formulations. The Anycubic US store gives the general material list and simultaneous drying claim. The cited drying guide and model-specific compatibility wiki did not provide readable page text.",
+  "A QIDI Smart5 printer-side CF compatibility specification for the stock nozzle. The US store verifies the Smart5-version QIDI Box and the $529 Standard Combo, but the printer’s material table identifies PLA and PETG without specifying CF grades.",
+  "The cited Bambu H3C launch video, the alternate H2C manual mirror, the standalone AMS HT PDF and the Jordan Automation X2D manual mirror did not expose readable content. The accessible Bambu launch article, listed retailers and accessible X2D, H2D and H2C manuals were used for comparison."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

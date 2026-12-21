@@ -1,0 +1,168 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited QIDI and Flashforge pages give the temperature limits. OrcaSlicer’s 2.5.0 release notes and preset validation, read 2026-12-21, explain why an older Creator 5 Pro preset could leave its 65 °C chamber heater off and why the fix still leaves a 30 °C nozzle shortfall.",
+ "slug": "3d-printer-350c-nozzle-65c-chamber-pps-cf",
+ "must": [
+  "Get the QIDI Q2",
+  "320 °C after the OrcaSlicer 2.5.0 chamber-control fix"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which 3D printer can run a 350 °C nozzle and 65 °C chamber for PPS-CF?",
+  "h1": "Which 3D printer can run a 350 °C nozzle and 65 °C chamber for PPS-CF?",
+  "desc": "The QIDI Q2 meets both temperature requirements. See what OrcaSlicer 2.5.0 fixes on the Flashforge Creator 5 Pro and which printers offer more build room.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Get the QIDI Q2 for PPS-CF that needs a 350 °C nozzle and a 65 °C chamber. QIDI rates it for a 370 °C nozzle and 65 °C active chamber heat. The Flashforge Creator 5 Pro nozzle still tops out at 320 °C after the OrcaSlicer 2.5.0 chamber-control fix.</p>",
+  "columns": [
+   [
+    "nozzle",
+    "Max nozzle temperature"
+   ],
+   [
+    "chamber",
+    "Max active chamber temperature"
+   ],
+   [
+    "bed",
+    "Max bed temperature"
+   ],
+   [
+    "build",
+    "PPS-CF build area (XYZ)"
+   ],
+   [
+    "setup",
+    "Maker-listed PPS-CF setup"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-q2",
+    "model": "QIDI Q2 Standard",
+    "cells": {
+     "nozzle": "370 °C",
+     "chamber": "65 °C, dedicated heater (QIDI)",
+     "bed": "120 °C",
+     "build": "270 × 270 × 256 mm",
+     "setup": "Stock 0.4 mm hardened bimetal nozzle"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "QIDI Plus5 Standard",
+    "cells": {
+     "nozzle": "370 °C",
+     "chamber": "65 °C, dedicated heater (QIDI)",
+     "bed": "120 °C",
+     "build": "320 × 320 × 300 mm",
+     "setup": "Stock 0.4 mm bimetal nozzle"
+    }
+   },
+   {
+    "slug": "qidi-plus4",
+    "model": "QIDI Plus4 + 1 filament spool",
+    "cells": {
+     "nozzle": "370 °C",
+     "chamber": "65 °C, dedicated heater (QIDI)",
+     "bed": "120 °C",
+     "build": "305 × 305 × 280 mm",
+     "setup": "Stock hardened-tip nozzle"
+    }
+   },
+   {
+    "slug": "qidi-max4",
+    "model": "QIDI Max4 Standard with Polar Cooler",
+    "cells": {
+     "nozzle": "370 °C",
+     "chamber": "65 °C, dedicated heater (QIDI)",
+     "bed": "120 °C",
+     "build": "390 × 390 × 340 mm",
+     "setup": "Stock 0.4 mm bimetal nozzle"
+    }
+   },
+   {
+    "slug": "bambu-lab-h2d",
+    "model": "Bambu Lab H2D, printer only",
+    "cells": {
+     "nozzle": "350 °C",
+     "chamber": "65 °C, dedicated heater (Bambu Lab)",
+     "bed": "120 °C",
+     "build": "325 × 320 × 320 mm with the left nozzle",
+     "setup": "Left hardened-steel nozzle, external spool. Bambu lists 310–340 °C (±10 °C) for PPS-CF."
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>If your PPS-CF spool calls for a 350 °C nozzle and a 65 °C chamber, look for both temperatures in the printer maker’s specifications. Check for a dedicated chamber heater and look for a print report that names the filament and the chamber setpoint.</p><p>QIDI listed the Q2 Standard (SKU Q2001) at {price:qidi-q2} on 2026-12-21. It came to {after:qidi-q2} with <strong>DEALCTRIC5</strong> in the 2026-12-18 cart test for that SKU. QIDI listed it in stock for dispatch from its US warehouse within three business days of processing. QIDI’s Christmas sale terms list December 27, 2026 as the end date. {buy:qidi-q2}</p><ul><li>Q2 nozzle headroom at your setting: 370 − 350 = 20 °C.</li><li>Q2 chamber headroom at your setting: 65 − 65 = 0 °C. Your target is the chamber’s rated ceiling.</li><li>Creator 5 Pro nozzle shortfall: 350 − 320 = 30 °C.</li></ul><table><thead><tr><th scope=\"col\">What you’re printing</th><th scope=\"col\">Which fits</th></tr></thead><tbody><tr><td>A part that fits within 270 × 270 × 256 mm with supports and brim</td><td><strong>Q2 Standard.</strong> It has the lowest maker price in the table. Kōmei at B-SKY Lab printed a PPS-CF robot leg on a QIDI-supplied Q2 Combo after tuning the filament profile.</td></tr><tr><td>A larger part, with a named print at both setpoints</td><td><strong>Plus5.</strong> Denise Bertacchi at Tom’s Hardware printed a QIDI PPS-CF sanding block with no visible warping at 350 °C nozzle, 100 °C bed and a 65 °C chamber setting.</td></tr><tr><td>A part that fits the 305 × 305 × 280 mm build area at a lower price than the Plus5</td><td><strong>Plus4.</strong> It has the same rated temperatures. Bertacchi reported poorer results with the same filament on her Plus4 and gave the settings for her Plus5 run.</td></tr><tr><td>A part that needs the most build room in this comparison</td><td><strong>Max4.</strong> It gives you 390 × 390 × 340 mm with the same rated nozzle and chamber limits as the Q2.</td></tr></tbody></table><p>QIDI listed the Plus5 Standard (SKU PLUS5001) at {price:qidi-plus5} on 2026-12-21. That SKU came to {after:qidi-plus5} with DEALCTRIC5 in the 2026-12-18 cart test. On December 21, QIDI showed the Plus5, Plus4 and Max4 offers in stock. The Plus5 was listed to dispatch within three business days after processing. QIDI quoted one to three business days for the Plus4 and Max4 printers, with the Max4’s Polar Cooler shipping separately within a month.</p><p>The H2D reaches both temperatures at its rated limits. Bambu’s PPS-CF table calls for the left hardened-steel nozzle and excludes AMS 2 Pro feeding for this material. Check your spool’s H2D profile before buying for a 350 °C print. B&amp;H listed the printer-only model PF003-D-US2 in stock on 2026-12-21 at the same price shown in the table. Dealectric does not test printers.</p><h2>What OrcaSlicer 2.5.0 fixes</h2><p>The older Creator 5 Pro preset put <code>M191 S0</code> in the printer’s startup instructions. OrcaSlicer saw that chamber command and skipped generating the one from the filament profile, so the heater could stay off even with chamber temperature control enabled. In the OrcaSlicer team’s 45 °C profile check, the old preset generated only <code>M191 S0</code>. The corrected preset generated <code>M191 S45</code> before startup.</p><p>For a filament grade that fits the Flashforge nozzle limit, use the corrected Creator 5 Pro preset in OrcaSlicer 2.5.0 or later and enable chamber temperature control in the filament profile. The fix lets the slicer request chamber heat. The printer’s nozzle ceiling is 320 °C.</p><h2>Not recommended</h2><p>Skip the <strong>Flashforge Creator 5 Pro</strong> for a spool that requires 350 °C. Its 65 °C active chamber meets your target, but its PPS-CF listing only helps with a profile that works within the 320 °C nozzle limit. Flashforge’s US store listed the printer in stock at $649.00 on 2026-12-21, with its Christmas sale advertised through December 25.</p><p>The <strong>Creality K2 Plus</strong> reaches 350 °C at the nozzle but falls 5 °C short in the chamber (65 − 60 = 5 °C). The printer without CFS was {price:creality-k2-plus} at Creality’s US store on 2026-12-21. The listing still displayed a December 17–19 dispatch estimate.</p>",
+  "sources": [
+   [
+    "QIDI US Store, Q2 Standard SKU Q2001, price, stock, dispatch, nozzle, chamber, bed, build dimensions and PPS-CF listing. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/qidi-q2"
+   ],
+   [
+    "OrcaSlicer pull request #17323, cause of the Creator 5 Pro heater issue and generated-code validation at 45 °C. Read 2026-12-21.",
+    "https://github.com/OrcaSlicer/OrcaSlicer/pull/17323"
+   ],
+   [
+    "OrcaSlicer 2.5.0 release notes, corrected Creator 5 Pro profile with chamber temperature control enabled. Read 2026-12-21.",
+    "https://github.com/OrcaSlicer/OrcaSlicer/wiki/release_2_5_0"
+   ],
+   [
+    "Flashforge US Store, exact Creator 5 Pro variant, price, stock, Christmas sale date, PPS-CF listing and hardware limits. Read 2026-12-21.",
+    "https://www.flashforge.com/products/flashforge-creator-5-pro?country=US&currency=USD&variant=43637618245710"
+   ],
+   [
+    "QIDI US Store, Plus5 Standard SKU PLUS5001, price, stock, dispatch and maker specifications. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus5"
+   ],
+   [
+    "QIDI US Store, Plus4 with one filament spool, price, stock, dispatch and maker specifications. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus4-3d-printer"
+   ],
+   [
+    "QIDI US Store, Max4 Standard with Polar Cooler, price, stock, separate dispatch and maker specifications. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/max4"
+   ],
+   [
+    "Bambu Lab H2D user manual, left-nozzle limits in chapter 6, PPS-CF path and bed limit in chapter 8, and heated chamber rating in chapter 9. Read 2026-12-21.",
+    "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf"
+   ],
+   [
+    "B&H, stock and price for the printer-only H2D, PF003-D-US2. Read 2026-12-21.",
+    "https://www.bhphotovideo.com/c/product/1981202-REG/bambu_lab_pf003_d_us2_h2d_us_3d_printer.html"
+   ],
+   [
+    "Kōmei at B-SKY Lab, QIDI-supplied Q2 Combo and tuned PPS-CF robot-leg print. Read 2026-12-21.",
+    "https://note.com/b_sky_lab/n/ncb217e951d80"
+   ],
+   [
+    "Denise Bertacchi at Tom’s Hardware, Plus5 sanding-block temperatures and visible outcome, and her experience with the same filament on the Plus4. Read 2026-12-21.",
+    "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review"
+   ],
+   [
+    "QIDI US Store, Christmas sale terms with December 27 end date. Read 2026-12-21.",
+    "https://us.qidi3d.com/pages/christmas-sale-2026"
+   ],
+   [
+    "Creality, K2 Plus 350 °C nozzle and 60 °C active chamber specifications. Read 2026-12-21.",
+    "https://www.creality.com/products/creality-k2-plus-cfs-combo"
+   ],
+   [
+    "Creality US Store, price and displayed dispatch estimate for the K2 Plus without CFS. Read 2026-12-21.",
+    "https://store.creality.com/products/creality-k2-plus-3d-printer"
+   ]
+  ]
+ },
+ "unsourced": [
+  "The supplied Angle F report ends mid-sentence, so its full row list was unavailable. The page uses the exact US variants readable in the store and retailer listings cited above.",
+  "B-SKY Lab’s Q2 print report and QIDI’s US listing were checked for a logged, sustained 65 °C chamber temperature during a PPS-CF print. The report documents the part and QIDI gives the chamber rating. https://note.com/b_sky_lab/n/ncb217e951d80 and https://us.qidi3d.com/products/qidi-q2, read 2026-12-21.",
+  "The Bambu Lab US product page was inaccessible. B&H supplied the current price and stock for the printer-only H2D. https://us.store.bambulab.com/products/h2d and https://www.bhphotovideo.com/c/product/1981202-REG/bambu_lab_pf003_d_us2_h2d_us_3d_printer.html, checked 2026-12-21.",
+  "The Amazon checker read the exact Creator 5 Pro listing titles but exposed no US price. https://www.amazon.com/dp/B0GST2MH14 and https://www.amazon.com/dp/B0H94B4DG4, checked 2026-12-21."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

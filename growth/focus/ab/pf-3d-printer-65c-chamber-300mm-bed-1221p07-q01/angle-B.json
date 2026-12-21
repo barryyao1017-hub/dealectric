@@ -1,0 +1,188 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that OrcaSlicer’s 0.4 mm profiles give the Anycubic Kobra S1 Max a 350 × 350 mm uninterrupted square and the QIDI Plus4 a 293 × 293 mm uninterrupted square, even though both were $649 at their makers’ US stores on December 21, 2026.",
+ "standout": 3,
+ "standout_why": "Desktop 3D Printers’ chamber and large-enclosed comparisons use published build dimensions. 3D Printer Fits lists the rated chamber and slicer build volume, and BambuHub and Nozzle Notes discuss nozzle reach on Bambu models. The cited QIDI Plus4 and global Anycubic listings provide dimensions and prices. None calculates how the Plus4’s slicer exclusions affect a solid 300 × 300 mm footprint or compares that fit at the matching US prices. Read 2026-12-21. https://desktop3dprinters.us/lists/chamber-temperature-specs/ | https://desktop3dprinters.us/lists/large-enclosed-3d-printers/ | https://3dprinterfits.com/guides/heated-chamber-printers | https://bambuhub.net/articles/bambu-vs-creality-k2 | https://nozzlenotes.com/articles/printers/creality-k2-plus-vs-bambu-lab-h2d | https://us.qidi3d.com/products/plus4-3d-printer | https://store.anycubic.com/products/kobra-s1-max?variant=46481936089250",
+ "decides": "For a solid 300 × 300 mm part laid flat with its edges parallel to the bed, pick the Kobra S1 Max at the observed maker prices. The Plus4 still qualifies on its published bed dimensions and can suit narrower parts. The Plus5 is the lower-priced QIDI option checked here that clears the solid-square requirement in its published stock geometry. Its supplied December 18 cart test was {after:qidi-plus5} with DEALCTRIC5 on PLUS5001. Allow space for supports, brims and any prime tower when checking the actual part.",
+ "candidates": [
+  "Anycubic Kobra S1 Max",
+  "QIDI Plus4",
+  "QIDI Plus5",
+  "QIDI Max4",
+  "Bambu Lab H2S",
+  "Bambu Lab H2D",
+  "Bambu Lab H2C",
+  "Bambu Lab H3C",
+  "Bambu Lab H2D Pro"
+ ],
+ "findings": [
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Largest uninterrupted square in OrcaSlicer’s 0.4 mm profile",
+   "value": "350 × 350 mm",
+   "source": "https://raw.githubusercontent.com/SoftFever/OrcaSlicer/main/resources/profiles/Anycubic/machine/Anycubic%20Kobra%20S1%20Max%200.4%20nozzle.json",
+   "source_title": "OrcaSlicer Anycubic Kobra S1 Max 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "min(350, 350) = 350 mm per side. The profile lists an empty bed exclusion area. This is a geometric limit before print-specific clearance."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Largest uninterrupted square in OrcaSlicer’s 0.4 mm profile",
+   "value": "293 × 293 mm",
+   "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/profiles/Qidi/machine/Qidi%20X-Plus%204%200.4%20nozzle.json",
+   "source_title": "OrcaSlicer Qidi X-Plus 4 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "max(305 − 12, 305 − 20) = 293 mm per side to clear the front-right exclusion. A square at X 0–293 and Y 0–293 also clears the rear-left exclusion, which begins at Y 302. QIDI publishes 305 × 305 × 280 mm and 65 °C independent chamber heating. https://us.qidi3d.com/pages/qidi-plus-4-techspecs"
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Largest uninterrupted square with the stock cutter in place",
+   "value": "311 × 311 mm",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "max(320 − 9, 320 − 13) = 311 mm per side. QIDI lists 320 × 320 × 300 mm, 65 °C active chamber heating and a 9 × 13 mm lower-left exclusion. OrcaSlicer places the 9 mm leg along X, so X 9–320 and Y 0–311 clears it. QIDI says cutter removal enables full-plate printing. https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/profiles/Qidi/machine/Qidi%20X-Plus%205%200.4%20nozzle.json"
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Largest uninterrupted square in OrcaSlicer’s 0.4 mm profile",
+   "value": "374 × 374 mm",
+   "source": "https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/main/resources/profiles/Qidi/machine/Qidi%20X-Max%204%200.4%20nozzle.json",
+   "source_title": "OrcaSlicer Qidi X-Max 4 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "max(390 − 16, 384 − 13) = 374 mm per side. A square at X 16–390 and Y 0–374 clears the profile exclusions. A larger square reaches both the front-left and rear-right exclusions unless shifted past one of those limits. QIDI publishes 390 × 390 × 340 mm and 65 °C independent chamber heating. https://us.qidi3d.com/products/max4"
+  },
+  {
+   "product": "Bambu Lab H2S",
+   "label": "Largest uninterrupted square in Bambu Studio’s 0.4 mm profile",
+   "value": "320 × 320 mm",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20H2S%200.4%20nozzle.json",
+   "source_title": "Bambu Studio H2S 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "min(340, 320) = 320 mm per side. The profile lists an empty bed exclusion area. Bambu specifies a 340 × 320 × 340 mm build volume and 65 °C active chamber heating. https://blog.bambulab.com/h2s-the-ultimate-single-nozzle-3d-printer-now-bigger-than-ever/"
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Largest square within one nozzle’s reach and within both nozzles’ shared reach",
+   "value": "320 × 320 mm with one nozzle. 300 × 300 mm in the shared area.",
+   "source": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf",
+   "source_title": "Bambu Lab H2D 3D Printing User Manual",
+   "read": "2026-12-21",
+   "note": "One nozzle: min(325, 320) = 320 mm per side. Shared: min(325 − 25, 320) = 300 mm per side. The two nozzles’ X ranges are 0–325 and 25–350 mm. Bambu rates the heated chamber at 65 °C. https://blog.bambulab.com/bambu-lab-launches-h2d-to-rethink-personal-manufacturing/"
+  },
+  {
+   "product": "Bambu Lab H2C",
+   "label": "Largest square by hotend and shared reach",
+   "value": "320 × 320 mm left. 305 × 305 mm right. 300 × 300 mm shared.",
+   "source": "https://csm.bblcdn.com/hub/eff78da43720461787dc8bbe5fa0372d.pdf#page=91",
+   "source_title": "Bambu Lab H2C 3D Printing User Manual",
+   "read": "2026-12-21",
+   "note": "Left: min(325, 320) = 320 mm. Right: min(330 − 25, 320) = 305 mm. Shared: min(325 − 25, 320) = 300 mm. The manual caps height at 320 mm on the left and 325 mm on the right. Bambu rates active chamber heating at 65 °C. https://blog.bambulab.com/bambu-lab-h2c-where-multi-material-vortek-system-meets-engineering-precision/"
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "Largest uninterrupted square in Bambu Studio’s 0.4 mm profile",
+   "value": "320 × 320 mm",
+   "source": "https://raw.githubusercontent.com/bambulab/BambuStudio/master/resources/profiles/BBL/machine/Bambu%20Lab%20H3C%200.4%20nozzle.json",
+   "source_title": "Bambu Studio H3C 0.4 mm machine profile",
+   "read": "2026-12-21",
+   "note": "min(330, 320) = 320 mm per side. The profile lists an empty bed exclusion area. Bambu specifies 330 × 320 × 325 mm and 65 °C active chamber heating. https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/"
+  },
+  {
+   "product": "Bambu Lab H2D Pro",
+   "label": "Largest square from the engineering sheet’s one- and dual-nozzle envelopes",
+   "value": "320 × 320 mm with one nozzle. 300 × 300 mm with both nozzles across the footprint.",
+   "source": "https://www.3d-printerstore.ch/mediafiles/Sonstiges/BambuLab/H2D/H2D%20Pro/Bambu_Lab_H2D_Pro_Tech_Specs_EN.pdf",
+   "source_title": "Bambu Lab H2D Pro – Technical Specifications",
+   "read": "2026-12-21",
+   "note": "One nozzle: min(325, 320) = 320 mm per side. Dual nozzle: min(300, 320) = 300 mm per side. Bambu’s sheet gives 65 °C maximum active chamber heat."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "US maker price and dispatch for the printer only",
+   "value": "$649.00 USD",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max",
+   "source_title": "Kobra S1 Max: Outsize & Outperform Large Format 3D Printer – Anycubic US Store",
+   "read": "2026-12-21",
+   "note": "Selected machine Kobra S1 Max, selected filament None. The page showed Add to Cart and estimated dispatch within 24 hours. Its listed build volume is 350 × 350 × 350 mm with 65 °C active chamber heating. The global listing ChatGPT used showed $699. https://store.anycubic.com/products/kobra-s1-max?variant=46481936089250"
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "US maker price and dispatch",
+   "value": "$649.00 USD",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "Plus4 with one filament spool, SKU PLUS4001+PLAMHS, in stock. QIDI estimates dispatch within 1–3 business days after processing. The supplied December 20 same-product DEALCTRIC5 cart test was {after:qidi-plus4}."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "US maker price and dispatch",
+   "value": "$699.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "Plus5 Standard, SKU PLUS5001, in stock. QIDI estimates dispatch from its US warehouse within three business days after processing."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "US maker price and dispatch",
+   "value": "$1,049.00 USD",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 Large Enclosed 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "Max4 Standard, in stock. QIDI estimates dispatch from its US warehouse within 1–3 business days after processing."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Named hands-on review",
+   "value": "Large PETG mask printed",
+   "source": "https://3dtoday.ru/blogs/3dvision-su/bolsaya-pecat-obzor-anycubic-kobra-s1-max",
+   "source_title": "3DVision’s Anycubic Kobra S1 Max review on 3DToday",
+   "read": "2026-12-21",
+   "note": "3DVision printed a large mask in black PETG on the Combo and reported good print quality. The fit calculations use published slicer geometry. Dealectric does not test units."
+  },
+  {
+   "product": "QIDI X-Max 3",
+   "label": "Discontinued model from the saved answer",
+   "value": "325 × 325 mm published XY at 65 °C active chamber rating",
+   "source": "https://us.qidi3d.com/collections/on-sale/products/qidi-x-max-3",
+   "source_title": "QIDI X-Max 3 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "min(325, 325) = 325 mm per side from QIDI’s dimensions. QIDI says the X-Max 3 is discontinued, and 3D Printers Bay showed it out of stock. https://www.3dprintersbay.com/qidi-tech/qidi-x-max-3"
+  },
+  {
+   "product": "Creality K2 Plus",
+   "label": "Chamber rating for the near-match",
+   "value": "60 °C",
+   "source": "https://www.creality.com/products/k2-series-3d-printer",
+   "source_title": "Creality K2 Series 3D Printer – Official Model Comparison",
+   "read": "2026-12-21",
+   "note": "Creality lists 350 × 350 mm XY for the K2 Plus and 300 × 300 mm XY for the K2 Pro. Both fall 65 − 60 = 5 °C short of the requested chamber rating."
+  },
+  {
+   "product": "Flashforge Guider 4 Pro",
+   "label": "Announced fit from the heated-chamber guide",
+   "value": "300 × 300 mm nominal XY at 65 °C active chamber rating",
+   "source": "https://all3dp.com/4/flashforge-reveals-the-guider-4-and-guider-4-pro-3d-printers/",
+   "source_title": "Flashforge Reveals the Guider 4 and Guider 4 Pro 3D Printers – All3DP",
+   "read": "2026-12-21",
+   "note": "min(300, 300) = 300 mm per side from Shawn Frey’s launch coverage. The exact listing I could read was priced in Canadian dollars, so this is a spec lead outside the US shortlist. https://www.printersplus.net/FlashForge-3D-Printer-Guider-4-Pro"
+  }
+ ],
+ "unsourced": [
+  "Amazon US price for the exact Anycubic Kobra S1 Max printer-only variant. amzcheck returned the matching title for ASIN B0GSN2JK49 without a price. https://www.amazon.com/dp/B0GSN2JK49",
+  "An exact end date for the $649 Kobra S1 Max offer. The Anycubic US listing labeled it a Christmas sale and rendered the countdown as dashes. https://us.anycubic3d.com/products/kobra-s1-max",
+  "Current exact US prices and dispatch for the Bambu Lab H2S printer only, H2D printer only, H2C AMS Combo, H3C Combo and H2D Pro. The official store URLs either failed to load or returned prices without the required variant match. https://us.store.bambulab.com/en/products/h2s | https://us.store.bambulab.com/en/products/h2d | https://us.store.bambulab.com/en/products/h2c | https://us.store.bambulab.com/en/products/h3c | https://us.store.bambulab.com/en/products/h2d-pro",
+  "The equivalent current QIDI Studio exclusion coordinates for Plus4 and Max4. The maker’s store specifications give nominal dimensions, and the readable coordinate files were OrcaSlicer profiles. https://github.com/QIDITECH/QIDIStudio | https://us.qidi3d.com/pages/qidi-plus-4-techspecs | https://us.qidi3d.com/products/max4",
+  "A currently orderable new US Flashforge Guider 4 Pro and its supported slicer exclusions. Checked Flashforge, MatterHackers and the Guider 4 Pro listings surfaced by the heated-chamber guide. https://www.flashforge.com/products/guider-4-pro | https://www.matterhackers.com/store/c/flashforge | https://www.printersplus.net/FlashForge-3D-Printer-Guider-4-Pro",
+  "The GAMS and Northern Arizona University H2D PDFs in the saved results returned access errors. The H2D geometry comes from Bambu’s own user manual. https://www.gams3d.com/wp-content/uploads/2025/04/H2D_Spec.pdf | https://nano.nau.edu/Manuals_and_Specs/3DPrinter_Specs.pdf"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the QIDI Plus4’s v2.1.3 print-start routine heats and levels the bed before requesting chamber heat, then continues without waiting for the chamber to reach its 65 °C target.",
+ "standout": 2,
+ "standout_why": "QIDI’s US listing gives the 65 °C rating, and QIDI’s Plus4 review identifies the independently controlled PTC heater. Desktop 3D Printers compares rated temperatures. 3DPrinterFits says that active chambers reach temperature without waiting on the bed. QIDI’s firmware shows the Plus4’s actual start sequence and the separate temperature-wait command. Pages read 2026-12-21. https://us.qidi3d.com/products/plus4-3d-printer | https://qidi3d.com/blogs/news/qidi-tech-plus4-all3dp-review | https://desktop3dprinters.us/lists/chamber-temperature-specs/ | https://3dprinterfits.com/guides/heated-chamber-printers/ | https://github.com/QIDITECH/QIDI_PLUS4/blob/Plus4_v2.1.3/config/gcode_macro.cfg",
+ "decides": "The Plus4 qualifies on QIDI’s published 65 °C active-heating rating and 305 × 305 mm usable XY. If the job requires 65 °C before the first layer, verify the chamber reading before starting. The stock start routine issues a temperature request, and the separate chamber-wait command can release at a 63 °C sensor reading when set to 65 °C. The finding changes how to start that job and preserves the Plus4 as a match for the shopper’s stated specs. Sources read 2026-12-21. https://us.qidi3d.com/products/plus4-3d-printer | https://github.com/QIDITECH/QIDI_PLUS4/blob/Plus4_v2.1.3/config/gcode_macro.cfg",
+ "candidates": [
+  "QIDI Plus4",
+  "Anycubic Kobra S1 Max",
+  "QIDI Plus5",
+  "QIDI Max4",
+  "Bambu Lab H2S",
+  "Bambu Lab H2D",
+  "Bambu Lab H2C",
+  "Bambu Lab H3C"
+ ],
+ "findings": [
+  {
+   "product": "QIDI Plus4",
+   "label": "Chamber heating in the stock print-start routine",
+   "value": "Up to 65 °C chamber setpoint, requested after bed heating and probing",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/blob/Plus4_v2.1.3/config/gcode_macro.cfg",
+   "source_title": "QIDITECH QIDI_PLUS4 v2.1.3 gcode_macro.cfg",
+   "read": "2026-12-21",
+   "note": "PRINT_START waits for the bed with M190, runs Z tilt adjustment and G29 bed probing, then calls M141 to set the chamber target. The routine contains no chamber-temperature wait. A slicer can issue a separate wait."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Separate chamber wait at the maximum setpoint",
+   "value": "63 °C minimum sensor reading for a 65 °C request",
+   "source": "https://github.com/QIDITECH/QIDI_PLUS4/blob/Plus4_v2.1.3/config/gcode_macro.cfg",
+   "source_title": "QIDITECH QIDI_PLUS4 v2.1.3 gcode_macro.cfg",
+   "read": "2026-12-21",
+   "note": "M191 sets the target through M141 and waits for the chamber sensor to reach the lower of the requested temperature and 65 °C, minus 2 °C. This is a firmware threshold at the chamber sensor."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Active chamber rating and build volume",
+   "value": "65 °C, 305 × 305 × 280 mm",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "Maker’s specification for second-generation active chamber heating. The US store showed $649 for Plus4 + Filament ×1, SKU PLUS4001+PLAMHS, in stock with dispatch in 1–3 business days after processing."
+  },
+  {
+   "product": "Anycubic Kobra S1 Max",
+   "label": "Active chamber rating and build volume",
+   "value": "65 °C, 350 × 350 × 350 mm",
+   "source": "https://us.anycubic3d.com/products/kobra-s1-max",
+   "source_title": "Kobra S1 Max: Outsize & Outperform Large Format 3D Printer – Anycubic US",
+   "read": "2026-12-21",
+   "note": "The printer-only variant with no filament bundle includes active chamber heating. The US store showed $649 and estimated dispatch within 24 hours. ACE 2 Pro filament drying is a separate feature."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Dedicated chamber heater and build volume",
+   "value": "550 W chamber heater, 65 °C rated maximum, 320 × 320 × 300 mm",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists a separate 500 W bed heater. The US store showed $699 for Plus5 Standard, SKU PLUS5001, in stock with dispatch within three business days after processing."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Observed chamber warm-up",
+   "value": "About 33 minutes from 35 °C to 64 °C",
+   "source": "https://www.ixbt.com/live/3d-modelling/obzor-3d-printera-qidi-plus5-370-c-na-sople-i-65-c-v-kamere-proveryaem-vozmozhnosti.html",
+   "source_title": "QIDI Plus5 review: 370 °C at the nozzle and 65 °C in the chamber – iXBT Live",
+   "read": "2026-12-21",
+   "note": "BadMadSam reported the warm-up with the chamber heater enabled. The warm-up passage gives the start and end readings and elapsed time."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Dedicated chamber heater and build volume",
+   "value": "500 W PTC chamber heater, 65 °C rated maximum, 390 × 390 × 340 mm",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 High-Temp 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists a separate 700 W bed heater. The US store showed $1,049 for the standard Max4 without the Polar Cooler, in stock with dispatch in 1–3 business days after processing."
+  },
+  {
+   "product": "Bambu Lab H2S",
+   "label": "Active chamber rating and single-nozzle build volume",
+   "value": "65 °C, 340 × 320 × 340 mm",
+   "source": "https://blog.bambulab.com/h2s-the-ultimate-single-nozzle-3d-printer-now-bigger-than-ever/",
+   "source_title": "H2S the Ultimate Single-Nozzle 3D Printer Now Bigger Than Ever – Bambu Lab",
+   "read": "2026-12-21",
+   "note": "Bambu Lab specifies active chamber heating and gives one build volume for the single-nozzle machine."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Active chamber rating and usable XY by nozzle mode",
+   "value": "65 °C, 325 × 320 mm single nozzle, 300 × 320 mm dual nozzle",
+   "source": "https://cdn1.bambulab.com/documentation/h2d/en/H2D_Laser_Full_Combo_20250305.pdf#page=34",
+   "source_title": "Bambu Lab H2D Laser Full Combo",
+   "read": "2026-12-21",
+   "note": "Bambu’s spec sheet gives 350 × 320 mm as the total area across both nozzles. The shared dual-nozzle mode clears the 300 mm width requirement exactly."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Chamber heating mode and preheat",
+   "value": "65 °C chamber setpoint example, 100 °C bed setting to assist warm-up",
+   "source": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf#page=117",
+   "source_title": "Bambu Lab H2D 3D Printing User Manual, §8.5 High-Temperature Filament Printing Guide",
+   "read": "2026-12-21",
+   "note": "Bambu’s guide tells the operator to set the desired chamber temperature before starting a high-temperature print. Setting it switches the printer into heating mode. The bed setting is an optional aid to warm-up."
+  },
+  {
+   "product": "Bambu Lab H2C",
+   "label": "Active chamber rating and usable XY by nozzle mode",
+   "value": "65 °C, 305 × 320 mm single nozzle, 300 × 320 mm dual nozzle",
+   "source": "https://blog.bambulab.com/bambu-lab-h2c-where-multi-material-vortek-system-meets-engineering-precision/",
+   "source_title": "Bambu Lab H2C: where Multi-Material Vortek System meets engineering precision",
+   "read": "2026-12-21",
+   "note": "Both specified printing modes meet 300 × 300 mm. Bambu lists a separate 330 × 320 mm total area across both nozzles."
+  },
+  {
+   "product": "Bambu Lab H3C",
+   "label": "Dual-zone active chamber heating and build volume",
+   "value": "65 °C, 330 × 320 × 325 mm",
+   "source": "https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/",
+   "source_title": "Bambu Lab presents H3C – the defining new generation of 3D printers",
+   "read": "2026-12-21",
+   "note": "Bambu identifies dual-zone active heating as the mechanism for warming the chamber."
+  },
+  {
+   "product": "Creality K2 Plus and K2 Pro",
+   "label": "Active chamber ceiling",
+   "value": "60 °C",
+   "source": "https://store.creality.com/products/k2-pro-combo-3d-printer",
+   "source_title": "Creality K2 Pro 3D Printer – Creality US Store",
+   "read": "2026-12-21",
+   "note": "Creality gives the same 60 °C active-heating ceiling for both models, 5 °C below the requested temperature."
+  },
+  {
+   "product": "Sovol SV08 Max",
+   "label": "Maximum setpoint with the optional chamber heater",
+   "value": "60 °C at 110 V",
+   "source": "https://forum.sovol3d.com/t/whatever-happened-to-the-optional-chamber-heater/9084/17",
+   "source_title": "Sovol’s SV08 Max chamber-heater test and maximum setting",
+   "read": "2026-12-21",
+   "note": "Sovol’s official account identifies 60 °C as the maximum setting in its 110 V test of the optional module."
+  },
+  {
+   "product": "QIDI X-Max 3",
+   "label": "US maker availability",
+   "value": "Discontinued and sold out at QIDI",
+   "source": "https://us.qidi3d.com/products/qidi-x-max-3",
+   "source_title": "X-Max 3 3D Printer – QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists the original 65 °C active chamber and 325 × 325 × 315 mm build volume and directs shoppers to the Max4 as its current large-format printer."
+  }
+ ],
+ "unsourced": [
+  "I looked for a matched test of minimum air temperature across the full 300 × 300 mm footprint at the first layer. The QIDI and Anycubic US listings give ratings, the firmware and manuals describe control behavior, and the named Plus5 tests do not give a spatial map for that condition.",
+  "The Anycubic printer-only Amazon US listings at https://www.amazon.com/dp/B0GSN2JK49 and https://www.amazon.com/dp/B0GSMQRK78 returned titles through amzcheck but no price on 2026-12-21. The Anycubic figure above is from the US maker store.",
+  "Bambu Lab’s US store product endpoints for H2S, H2D, H2C and H3C returned unavailable pages or HTTP 404 on 2026-12-21. Current US prices and dispatch are omitted. The QIDI and Anycubic storecheck calls returned HTTP 429, so their prices and dispatch above come from the opened US product pages.",
+  "The comparison could not include the unreadable GAMS H2D PDF, NAU H2D PDF, QIDI YouTube result or Print3DIndex Plus5 page on 2026-12-21. Bambu’s own H2D spec sheet and the accessible cited pages supplied the relevant comparison."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

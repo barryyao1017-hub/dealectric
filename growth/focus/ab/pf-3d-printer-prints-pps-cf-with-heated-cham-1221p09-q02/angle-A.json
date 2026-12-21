@@ -1,0 +1,158 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the Bambu Lab H2D’s recommended PPS-CF print path uses the left nozzle, limiting a single PPS-CF part to 325 × 320 × 320 mm before allowing space for supports or a brim.",
+ "standout": 2,
+ "standout_why": "The saved Bambu H2D Laser Full Combo guide (https://cdn1.bambulab.com/documentation/h2d/en/H2D_Laser_Full_Combo_20250305.pdf#page=34) and GAMS3D spec sheet (https://www.gams3d.com/wp-content/uploads/2025/04/H2D_Spec.pdf#page=1) give 325 × 320 × 325 mm for single-nozzle printing. Print3DIndex repeats that figure (https://www.print3dindex.com/printers/qidi-max4). FirstPrintCheck checks temperature and material support (https://firstprintcheck.com/comparisons/which-enclosed-3d-printers-reach-340c-for-pps-cf/). 3DZentrale identifies external spool feed for the H2D (https://www.3dzentrale.de/filamente/wissen/cf/pps-cf/). Bambu’s full manual supplies the missing connection between the left-nozzle material rule and the left nozzle’s 320 mm Z limit. All pages cited here were read 2026-12-21.",
+ "decides": "Choose the QIDI Q2 if the part and supports fit its 270 × 270 × 256 mm envelope. QIDI lists PPS-CF, and B-SKY Lab documented a successful print with QIDI’s own filament. Choose the QIDI Plus5 for more room and Denise Bertacchi’s documented 65 °C chamber result with that same filament. For a part that exceeds the H2D’s left-nozzle envelope in every workable orientation, check the QIDI Max4 for its 390 × 390 × 340 mm envelope or the Creality K2 Plus for its 350 mm cube if the chosen grade can use a 60 °C chamber. Check the sliced part, including supports and brim, before buying.",
+ "candidates": [
+  "QIDI Q2",
+  "QIDI Plus5",
+  "Flashforge Creator 5 Pro",
+  "QIDI Plus4",
+  "Creality K2 Plus",
+  "QIDI Max4",
+  "Bambu Lab H2D"
+ ],
+ "findings": [
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Usable single-material PPS-CF build envelope",
+   "value": "325 × 320 × 320 mm (X × Y × Z)",
+   "source": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf#page=71",
+   "source_title": "Bambu Lab H2D 3D Printing User Manual, Print Positions and Height Limits",
+   "read": "2026-12-21",
+   "note": "The left nozzle covers X 0–325 mm and Y 0–320 mm and tops out at 320 mm Z. The right nozzle reaches 325 mm Z. A 323 mm-tall part in an orientation that must remain vertical exceeds the PPS-CF path’s Z limit even in the shared area."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Maker-supported PPS-CF feed path",
+   "value": "Left nozzle only in the material table. Hardened steel required, 0.6 mm recommended, 310–340 °C listed.",
+   "source": "https://csm.bblcdn.com/hub/4668d0ca43994ff3bff4b37f1a65c2e7.pdf#page=108",
+   "source_title": "Bambu Lab H2D 3D Printing User Manual, Filament Compatibility and Printing Settings",
+   "read": "2026-12-21",
+   "note": "Bambu warns that brittle PPS-CF can break in the right PTFE path during homing. Its table marks AMS 2 Pro incompatible with this material and requires pre-drying."
+  },
+  {
+   "product": "Bambu Lab H2D",
+   "label": "Hardware limits and exact retailer variant",
+   "value": "350 °C nozzle, 120 °C bed, 65 °C active chamber. H2D Combo with AMS 2 Pro at $1,649.00.",
+   "source": "https://www.bhphotovideo.com/c/product/1946341-REG/bambu_lab_pf003_d_sa007_us_h2d_ams_combo_us.html",
+   "source_title": "B&H Photo, Bambu Lab H2D 3D Printer Combo with AMS 2 Pro",
+   "read": "2026-12-21",
+   "note": "B&H, the retailer shown in the saved answer, listed SKU PF003-D+SA007-US in stock. Bambu’s hardware limits are in its engineering sheet, also read 2026-12-21 (https://cdn1.bambulab.com/documentation/h2d/en/H2D_Laser_Full_Combo_20250305.pdf#page=34)."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Stock PPS-CF hardware, build envelope and US price",
+   "value": "370 °C nozzle, 120 °C bed, 65 °C active chamber, 270 × 270 × 256 mm, $449.00 USD",
+   "source": "https://us.qidi3d.com/products/qidi-q2",
+   "source_title": "QIDI Q2 3D Printer, QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists PPS-CF and a stock 0.4 mm hardened bimetal nozzle. Standard SKU Q2001 was in stock, with dispatch within three business days of processing. The supplied same-product cart test recorded DEALCTRIC5 at {after:qidi-q2} on 2026-12-18. The stock hardware covers QIDI’s published PPS-CF temperature window."
+  },
+  {
+   "product": "QIDI Q2",
+   "label": "Documented print with QIDI’s PPS-CF",
+   "value": "1 robot leg printed in about 5 h 48 min",
+   "source": "https://note.com/b_sky_lab/n/ncb217e951d80",
+   "source_title": "B-SKY Lab, QIDI Q2でPPS-CFを使ってみる",
+   "read": "2026-12-21",
+   "note": "Kōmei used a QIDI-supplied printer and filament, fitted a fresh nozzle, and tuned the material in QIDI Studio. The reviewer reports completion 12 minutes after the 5 h 36 min estimate and shows the part after support removal. The result documents a tuned print."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Stock PPS-CF hardware, build envelope and US price",
+   "value": "370 °C nozzle, 120 °C bed, 65 °C active chamber, 320 × 320 × 300 mm, $699.00 USD",
+   "source": "https://us.qidi3d.com/products/plus5",
+   "source_title": "QIDI Plus5 3D Printer, QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists PPS-CF and a stock 0.4 mm bimetal nozzle. The filament’s own compatibility table accepts that nozzle type and size (https://us.qidi3d.com/products/pps-cf-filament, read 2026-12-21). Standard SKU PLUS5001 was in stock, with US dispatch within three business days after processing. The supplied same-product cart test recorded DEALCTRIC5 at {after:qidi-plus5} on 2026-12-18."
+  },
+  {
+   "product": "QIDI Plus5",
+   "label": "Documented PPS-CF print settings and result",
+   "value": "350 °C nozzle, 100 °C bed, 65 °C chamber setting",
+   "source": "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+   "source_title": "Denise Bertacchi, QIDI Plus5 3D printer review: The best one yet, Tom’s Hardware",
+   "read": "2026-12-21",
+   "note": "Bertacchi printed a QIDI PPS-CF sanding block and reported no visible warping. She reported poorer results with the same filament on the Plus4. The 65 °C figure is the chamber setting. The review does not give the Plus4 trial’s settings."
+  },
+  {
+   "product": "QIDI Plus4",
+   "label": "Stock hardware and US price",
+   "value": "370 °C nozzle, 65 °C active chamber, 305 × 305 × 280 mm, $649.00 USD",
+   "source": "https://us.qidi3d.com/products/plus4-3d-printer",
+   "source_title": "QIDI Plus4 3D Printer, QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists PPS-CF and showed the printer in stock with local warehouse dispatch in one to three business days after processing. Loyal Moses also reported printing QIDI PPS-CF test pieces after obtaining a custom profile, with better layer adhesion at 350 °C than at 330 °C (https://us.qidi3d.com/blogs/news/qidi-plus4-3d-printer-review, read 2026-12-21)."
+  },
+  {
+   "product": "QIDI Max4",
+   "label": "Stock PPS-CF hardware and exact US package",
+   "value": "370 °C nozzle, 120 °C bed, 65 °C active chamber, 390 × 390 × 340 mm, $1,049.00 USD",
+   "source": "https://us.qidi3d.com/products/max4",
+   "source_title": "QIDI Max4 3D Printer, QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI lists PPS-CF and a hardened bimetal nozzle. The $1,049 in-stock package was Max4 Standard with one Polar Cooler, SKU MAX4001+KT01. QIDI listed US printer dispatch in one to three business days after processing, with the cooler shipping separately within one month."
+  },
+  {
+   "product": "Creality K2 Plus",
+   "label": "Stock PPS-CF hardware and feed path",
+   "value": "350 °C nozzle, 120 °C bed, 60 °C active chamber, 350 × 350 × 350 mm",
+   "source": "https://www.creality.com/products/creality-k2-plus-cfs-combo",
+   "source_title": "Creality K2 Plus Combo 3D Printer, Creality Official",
+   "read": "2026-12-21",
+   "note": "Creality lists PPS-CF for the printer. Its original CFS supported-filament list omits PPS-CF, so the printer-only model with an external spool is the relevant purchase for this workflow. The US Shopify store search returned the printer without CFS as available at $899.00 (https://us.store.creality.com/products/creality-k2-plus-3d-printer, read 2026-12-21)."
+  },
+  {
+   "product": "Flashforge Creator 5 Pro",
+   "label": "Stock hardware, grade qualification and US price",
+   "value": "320 °C nozzle, 120 °C bed, 65 °C active chamber, 256 × 256 × 256 mm, $649.00 USD",
+   "source": "https://www.flashforge.com/products/flashforge-creator-5-pro?country=US&currency=USD&variant=43637618245710",
+   "source_title": "Flashforge Creator 5 Pro, Flashforge US Store",
+   "read": "2026-12-21",
+   "note": "Flashforge lists PPS-CF, four independent toolheads and stock 0.4 mm nozzles. The US variant was in stock, and the store banner gave December 25 as the Christmas sale end. Flashforge’s own PPS-CF sheet recommends 320 °C from testing on a Guider 3 Ultra, which puts that grade’s recommendation at the Creator 5 Pro’s ceiling (https://after-support.flashforge.jp/uploads/datasheet/tds/PPS_CF_TDS_EN.pdf#page=1, read 2026-12-21). The Creator 5 Pro cannot reproduce Bertacchi’s 350 °C Plus5 test setting."
+  },
+  {
+   "product": "Bambu Lab P2S",
+   "label": "Common look-alike excluded from the comparison",
+   "value": "300 °C nozzle, about 50 °C passive chamber",
+   "source": "https://bambuhub.net/articles/bambu-p2s-vs-qidi-q2",
+   "source_title": "Bambu Lab P2S vs Qidi Q2: Filament by Filament, BambuHub",
+   "read": "2026-12-21",
+   "note": "BambuHub cites Bambu’s FAQ for the absence of a dedicated chamber heater. Bambu’s launch specifications independently give the 300 °C nozzle limit (https://blog.bambulab.com/the-icon-redefined-meet-the-p2s-a-completely-reengineered-version-of-the-ultra-productive-p1-series/, read 2026-12-21)."
+  },
+  {
+   "product": "general",
+   "label": "QIDI PPS-CF print and drying requirements",
+   "value": "310–350 °C nozzle, 100 °C bed with adhesive, 60–65 °C active chamber, 100–140 °C initial drying for 8–12 h",
+   "source": "https://us.qidi3d.com/products/pps-cf-filament",
+   "source_title": "PPS-CF Filament, QIDI US Store",
+   "read": "2026-12-21",
+   "note": "The store gives the nozzle, bed and drying figures. QIDI’s separate printing guide supplies the chamber range (https://qidi3d.com/blogs/guides/how-to-print-pps-cf-filament-perfectly, read 2026-12-21). A 750 g black spool was $104.99. Printer plus one spool was $553.99 for the Q2 or $803.99 for the Plus5 before codes, tax, shipping and any drying equipment the buyer needs."
+  },
+  {
+   "product": "QIDI Box",
+   "label": "PPS-CF feeding and drying limit",
+   "value": "PPS-CF listed for feeding, 65 °C dryer maximum",
+   "source": "https://us.qidi3d.com/products/qidi-box",
+   "source_title": "QIDI Box, QIDI US Store",
+   "read": "2026-12-21",
+   "note": "QIDI’s pre-drying range for its PPS-CF starts at 100 °C, 35 °C above the Box’s maximum. The Box can feed pre-dried material. Budget for access to a higher-temperature dryer or oven even if buying the Combo."
+  }
+ ],
+ "unsourced": [
+  "The saved Japanese Bambu catalogue at https://crafthouse.jp/wp-content/uploads/2026/07/bambulab-catalog-2026-07.pdf was inaccessible on 2026-12-21. The novelty judgment covers the relevant saved pages that could be read.",
+  "The Bambu US store did not expose a verifiable H2D printer-only price or dispatch date on 2026-12-21. The B&H price is for the exact AMS 2 Pro Combo shown in the saved answer.",
+  "Amazon title checks identified the exact Flashforge Creator 5 Pro at https://www.amazon.com/dp/B0GST2MH14 and https://www.amazon.com/dp/B0H94B4DG4, but returned no price on 2026-12-21. An exact maker dispatch date and a US price for the Flashforge PPS-CF grade were also unavailable.",
+  "The Q2 robot-leg report does not state its actual build-chamber setpoint. QIDI’s 65 °C figure is the printer’s rating.",
+  "A current budget for an orderable consumer dryer that reaches QIDI’s 120 °C standard drying setting could not be established. West3D’s 120 °C Filament Toaster was marked sold out at https://west3d.com/products/west3d-filament-toaster-high-temperature-filament-dryer-for-all-filament-types on 2026-12-21."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

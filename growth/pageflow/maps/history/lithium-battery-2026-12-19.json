@@ -1,0 +1,1791 @@
+{
+ "cluster": "lithium-battery",
+ "summary": "Shoppers pick a LiFePO4 battery by budget and use first, then by capacity (100/200/300/400 Ah at 12 V; 24 V or 36 V for trolling motors), continuous BMS amps against their inverter or motor, and cold-weather charging. Reviewers' lines match this: Solartap (Greg K., updated 2026-12-18) ranks on cost per kWh, BMS amps (100 A ≈ 1,200 W, 2,000 W needs about 185 A) and the 32°F charge cutoff, and RV Gear Lab (Bowen Higgins, updated 2026-10-01) sizes Ah by daily Wh and BMS by inverter watts. Since 2026-12-13 there has been no LiFePO4 launch or CPSC recall, but two named RV guides were refreshed with heated picks (Solartap 12-18, The Camping Nerd 12-15), and today's store reads put 400 Ah-class packs at $900–$1,150 and partner 36 V 100 Ah packs at $697–$860. Three new lines and two new product lines come out of this: heated 100 Ah under $300, 36 V 100 Ah trolling and 12 V 400 Ah; the products are Power Queen's dual-mode Group 24 and WattCycle's 392 Ah.",
+ "axes": [
+  {
+   "id": "price",
+   "label": "Price for one battery (or one complete kit)",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "ChatGPT asked for a budget in 6 of 6 broad chats (Under $200, Under $300, $300–$600, $600–$1,000, $1,000+). Solartap ranks picks on cost per kWh at store price (read 2026-12-19).",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "The cheapest new 12 V 100 Ah packs sit just under it: WattCycle 100Ah Mini $179.99 and Mini Bluetooth $189.99, read 2026-12-19. Redodo ($218.70 through our link), ECO-WORTHY ($219) and Power Queen ($240.96) are above it.",
+     "source": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery"
+    },
+    {
+     "value": "300",
+     "why": "A ChatGPT budget option. On 2026-12-19 it buys a self-heating 100 Ah: Power Queen Dual-Mode G24 $272.15, LiThink G24 heated $279.99, Redodo self-heating $259.99.",
+     "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery"
+    },
+    {
+     "value": "600",
+     "why": "The top of the $300–$600 tier. It buys a 314 Ah pack with 300 A continuous: WattCycle 314Ah Ultra $599.99, read 2026-12-19.",
+     "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery"
+    },
+    {
+     "value": "1000",
+     "why": "The boundary of ChatGPT's $600–$1,000 tier. The 392–460 Ah 12 V packs straddle it: WattCycle 392Ah $899.99, Power Queen 460Ah $989.99, Vatrer 460Ah heated $1,049.99, read 2026-12-19.",
+     "source": "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living"
+    },
+    {
+     "value": "1700",
+     "why": "The budget in our 48 V golf-cart kit question. Vatrer's Club Car kit was $1,659.99 on the 2026-12-16 record, leaving about $40 for cart-specific parts.",
+     "source": "https://vatrerpower.com/products/38-4v-105ah-lifepo4-golf-cart-battery-built-in-200a-bms-4000-cycles-rechargeable-lithium-battery-max-7-68kw-power-output"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What the battery powers",
+   "kind": "feature",
+   "unit": "",
+   "rank": 2,
+   "why": "ChatGPT asked about the application in 4 of 6 chats. Google completes 'best lifepo4 battery for' with rv, solar, trolling motor, home backup, inverter, ham radio and car audio (read 2026-12-19).",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%20for"
+   ],
+   "breakpoints": [
+    {
+     "value": "RV house battery",
+     "why": "RV Gear Lab sizes Ah by daily Wh (up to 1,000 Wh: 200 Ah; 1,500–2,000 Wh: 320 Ah) and aims for at least two days of use.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "Trolling motor",
+     "why": "Suggestions split by voltage: 'best lithium trolling motor battery 12v / 24v / 36v' and 'best 36v 100ah lithium trolling motor battery'.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lithium%20trolling%20motor%20battery"
+    },
+    {
+     "value": "Home backup / inverter",
+     "why": "Suggested as 'best lifepo4 battery for home backup' and 'for inverter'. ChatGPT tied 48 V 100 Ah (5.12 kWh) to whole-home storage.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%20for"
+    }
+   ]
+  },
+  {
+   "id": "ah",
+   "label": "How much one battery stores (amp-hours at 12.8 V)",
+   "kind": "number",
+   "unit": "Ah",
+   "rank": 3,
+   "why": "Google completes 'best lifepo4 battery 12v' with 200ah, 100ah, 300ah and 400ah, in that order (read 2026-12-19). ChatGPT asked for capacity in 3 of 6 chats.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%2012v"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "1,280 Wh. Solartap's best overall is a 100 Ah Group 24 (LiTime). The Camping Nerd recommends 200 Ah or more once daily use nears 100 Ah.",
+     "source": "https://thecampingnerd.com/best-rv-lithium-battery-reviews/"
+    },
+    {
+     "value": "200",
+     "why": "2,560 Wh. RV Gear Lab's 'Best Compact 200Ah' and 'Best Value 200Ah' picks. This is the top 12 V suggestion.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "300",
+     "why": "About 3,840–4,019 Wh. Solartap matches a two-person trailer's ~1,900 Wh/day to a 300 Ah bank.",
+     "source": "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+    },
+    {
+     "value": "400",
+     "why": "Suggested as 'best lifepo4 battery 12v 400ah'. The class is 392–460 Ah, about 5.0–5.9 kWh in one case (WattCycle 392Ah 5,020 Wh; 460Ah packs 5,888 Wh).",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lifepo4%20battery%2012v"
+    }
+   ]
+  },
+  {
+   "id": "volts",
+   "label": "Battery voltage the motor or inverter takes",
+   "kind": "fit",
+   "unit": "V",
+   "rank": 4,
+   "why": "ChatGPT asked for voltage (12/24/48 V) in 2 of 6 chats. The trolling suggestions split into 12 V, 24 V and 36 V.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%2036v%20lithium%20trolling%20motor%20battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "36",
+     "why": "100–120 lb motors run on 36 V. LiTime, Power Queen, Redodo and WattCycle each sell their 36 V packs as 'for 100–120 lb trolling motors' (store pages read 2026-12-19).",
+     "source": "https://www.litime.com/products/36v-100ah-bluetooth-marine-lifepo4-battery"
+    },
+    {
+     "value": "48",
+     "why": "A 51.2 V 100 Ah rack module holds 5.12 kWh. ChatGPT tied 48 V to whole-home solar.",
+     "source": "https://sungoldpower.com/products/48v-100ah-server-rack-lifepo4-lithium-battery-sg48100p"
+    }
+   ]
+  },
+  {
+   "id": "bms_a",
+   "label": "Continuous current the battery can deliver (BMS amps)",
+   "kind": "number",
+   "unit": "A",
+   "rank": 5,
+   "why": "Solartap and RV Gear Lab both size the BMS to the inverter. ChatGPT split picks at 100 A (1,000 W) and 200 A (2,000 W).",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries",
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+   ],
+   "breakpoints": [
+    {
+     "value": "60",
+     "why": "Minn Kota lists a 60 A max draw for QUEST motors at 24 V and 36 V (the earlier map read this 2026-12-13; it returned 403 on 2026-12-19). Packs rated 50 A continuous fall under it.",
+     "source": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/6477037780631-Lithium-Battery-Selection-and-Recommendations"
+    },
+    {
+     "value": "100",
+     "why": "Solartap: a 100 A BMS supports about 1,200 W of inverter load.",
+     "source": "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+    },
+    {
+     "value": "200",
+     "why": "RV Gear Lab: a 200 A BMS supports roughly 2,000–2,400 W at 12 V. Solartap: a 2,000 W inverter needs about 185 A.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "300",
+     "why": "RV Gear Lab: a 3,000 W inverter needs more than a 200 A BMS. Vatrer rates its 300 A 460 Ah pack at 3,840 W of load. The 250 A packs (LiTime/Power Queen 460 Ah) top out at 3,200 W.",
+     "source": "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "label": "Whether it can charge below freezing",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "ChatGPT split picks three ways: no cutoff (budget), cutoff below 32°F, and self-heating (winter). Solartap and The Camping Nerd both give a cold-weather award (updated 12-18 and 12-15).",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries",
+    "https://thecampingnerd.com/best-rv-lithium-battery-reviews/"
+   ],
+   "breakpoints": [
+    {
+     "value": "32°F charge cutoff",
+     "why": "Solartap: charging below 32°F can permanently damage LiFePO4 cells, so the BMS blocks it unless the pack has a heater.",
+     "source": "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+    },
+    {
+     "value": "Heats from the charger",
+     "why": "Vatrer G24 heated: at 32°F with a charger connected, charging power goes to the heater; charging starts above 41°F.",
+     "source": "https://vatrerpower.com/products/12v-100ah-self-heating-lithium-battery"
+    },
+    {
+     "value": "Preheats from its own charge (dual-mode)",
+     "why": "Power Queen Dual-Mode G24 and LiTime LiHeat can warm the pack from the app before any charger is connected.",
+     "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "label": "Fit in the battery box (BCI group)",
+   "kind": "fit",
+   "unit": "",
+   "rank": 7,
+   "why": "Google suggests 'best lithium battery for rv group 24'. Solartap ranks on fit in standard boxes and gives 'best for small battery boxes' to the Renogy Core Mini.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20lithium%20battery%20for%20rv"
+   ],
+   "breakpoints": [
+    {
+     "value": "Group 24",
+     "why": "About 10.24 × 6.61 × 8.3 in. Most RV and bass-boat trays take it.",
+     "source": "https://www.litime.com/products/12v-100ah-group-24-smart-bluetooth"
+    },
+    {
+     "value": "Group 31",
+     "why": "About 13 × 6.8 × 8.5 in. The compact 200 Ah packs (Redodo Ultra Mini, LiTime Xtra Mini) and the 36 V 50 Ah packs use this case.",
+     "source": "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery"
+    }
+   ]
+  },
+  {
+   "id": "usd_per_kwh",
+   "label": "Cost for the energy stored",
+   "kind": "number",
+   "unit": "$/kWh",
+   "rank": 8,
+   "why": "Solartap computes store price ÷ rated kWh for every pick ($194/kWh for its 'best value' LiTime 230Ah Plus). ChatGPT used Ah per $100.",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "bluetooth",
+   "label": "Battery status on a phone",
+   "kind": "feature",
+   "unit": "",
+   "rank": 9,
+   "why": "ChatGPT's budget pick had no Bluetooth and its everyday picks did. The Camping Nerd gives a 'best smart battery' award.",
+   "sources": [
+    "https://thecampingnerd.com/best-rv-lithium-battery-reviews/"
+   ],
+   "breakpoints": [
+    {
+     "value": "Built-in Bluetooth",
+     "why": "Several makers sell the same cells with and without an app. WattCycle's 314Ah Mini is $399.99 as Mini Compact and $399.99 as Mini Bluetooth (read 2026-12-19).",
+     "source": "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth"
+    }
+   ]
+  },
+  {
+   "id": "measured_ah",
+   "label": "Measured capacity against the label",
+   "kind": "number",
+   "unit": "Ah",
+   "rank": 10,
+   "why": "Charge-test.com (Techtest.org data) lists measured Ah for 22 packs. ChatGPT quoted it.",
+   "sources": [
+    "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100% of rating",
+     "why": "20 of 22 packs met or beat their rating. Shentec 200Ah measured 86.05% and EREL and Power Queen OTCB measured about 98%.",
+     "source": "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+    }
+   ]
+  },
+  {
+   "id": "warranty",
+   "label": "Years of warranty",
+   "kind": "number",
+   "unit": "years",
+   "rank": 11,
+   "why": "Solartap lists warranty years for every pick (5 LiTime and Renogy, 7 SOK). ChatGPT preferred at least 5 years.",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ],
+   "breakpoints": [
+    {
+     "value": "5 / 7",
+     "why": "5 years is the budget-brand norm (LiTime, Redodo, Power Queen). SOK's heated pack carries 7, per Solartap.",
+     "source": "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+    }
+   ]
+  }
+ ],
+ "rules": "Energy is nominal 12.8 V × Ah: compare Wh or $/kWh, never Ah across voltages. 'BMS 200A' must mean continuous discharge. Several makers print a peak (LiThink 334Ah: 300 A for 5 minutes, 200 A long-term) or a 30-minute rating (Redodo and Power Queen 36V 50Ah: 50 A steady, 60 A for 30 minutes). Inverter sizing uses continuous amps × 12 V × ~0.9: 250 A packs cannot carry a 3,000 W inverter. 'Self-heating' means one of two things. Most packs heat only from a connected charger (Vatrer, Redodo, WattCycle). Dual-mode packs (Power Queen Dual-Mode, LiTime LiHeat) can preheat from their own charge. State which one. Prices: use the maker's US store price, then the through-link price (Redodo DLECT10 10%, Vatrer VIPD2026, LiTime cart sales 8–15%). WattCycle, Power Queen, LiThink and Renogy have no code today. Traps: WattCycle's 36V 50Ah listing text is copied from its 24 V pack (1,280 Wh, 29.2 V charger). LiTime's 'Will Prowse Best Value' line is the maker quoting, not an opened review. Measured Ah comes only from charge-test.com/Techtest, by named model.",
+ "field": [
+  {
+   "product": "WattCycle 12V 100Ah Mini Bluetooth",
+   "brand": "WattCycle",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+   "price": "$189.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "bms_a": "100",
+    "size": "Group 22NF-class mini",
+    "bluetooth": "yes",
+    "measured_ah": "103.10"
+   },
+   "tested_by": [
+    "charge-test.com: WattCycle Mini 100Ah with Bluetooth measured 103.10 Ah, https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ]
+  },
+  {
+   "product": "WattCycle 12V 100Ah Mini",
+   "brand": "WattCycle",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-lifepo4-battery",
+   "price": "$179.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "bluetooth": "no"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime 12V 100Ah Group 24 Bluetooth",
+   "brand": "LiTime",
+   "ours": "litime-12v-100ah-group-24-bluetooth",
+   "link": "program",
+   "url": "https://www.litime.com/products/12v-100ah-group-24-smart-bluetooth",
+   "price": "$365.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "bms_a": "100",
+    "size": "Group 24",
+    "cold": "32°F cutoff",
+    "bluetooth": "yes",
+    "measured_ah": "102.46"
+   },
+   "tested_by": [
+    "Solartap (Greg K.): 'Best overall', 22 lb, 100 A, https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries",
+    "charge-test.com: LiTime Group24 100Ah measured 102.46 Ah, https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/"
+   ]
+  },
+  {
+   "product": "Power Queen 12V 100Ah Dual-Mode Self-Heating Group 24",
+   "brand": "Power Queen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+   "price": "$272.15",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "size": "Group 24",
+    "cold": "dual-mode: auto heat below 41°F or app preheat before charging",
+    "bluetooth": "yes"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiThink 12V 100Ah Group 24 Self-Heating 150A",
+   "brand": "LiThink",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://lithink.com/products/12v-100ah-group-24-lifepo4-battery",
+   "price": "$279.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "bms_a": "150",
+    "size": "Group 24",
+    "cold": "self-heating",
+    "bluetooth": "yes"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 100Ah Self-Heating",
+   "brand": "Redodo",
+   "ours": "redodo-12v-100ah-self-heating-lifepo4",
+   "link": "program",
+   "url": "https://www.redodopower.com/products/self-heating-redodo-12v-100ah-lithium-battery",
+   "price": "$259.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "bms_a": "100",
+    "cold": "100 W pads, heats below 32°F with charger, charges above 41°F"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 100Ah Group 24 Heated",
+   "brand": "Vatrer",
+   "ours": "vatrer-12v-100ah-group-24-heated",
+   "link": "program",
+   "url": "https://vatrerpower.com/products/12v-100ah-self-heating-lithium-battery",
+   "price": "$299.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "size": "Group 24",
+    "cold": "charger input heats at 32°F, charges above 41°F"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Renogy Core Mini 12V 100Ah DuoHeat",
+   "brand": "Renogy",
+   "ours": "renogy-core-mini-12v-100ah-duoheat",
+   "link": "program",
+   "url": "https://www.renogy.com/products/duoheat-tech-core-mini-12v-100ah-lithium-iron-phosphate-battery",
+   "price": "$356.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "100",
+    "bms_a": "100",
+    "cold": "heated"
+   },
+   "tested_by": [
+    "Solartap (Greg K.): 'Best for small battery boxes', $279/kWh, 21 lb, https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ]
+  },
+  {
+   "product": "WattCycle 12V 200Ah Plus",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-200ah-plus",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery",
+   "price": "$369.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "200",
+    "bms_a": "200",
+    "cold": "32°F cutoff",
+    "usd_per_kwh": "145"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 200Ah Plus",
+   "brand": "Redodo",
+   "ours": "redodo-12v-200ah-plus-lifepo4",
+   "link": "program",
+   "url": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery",
+   "price": "$449.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "200",
+    "bms_a": "200",
+    "usd_per_kwh": "158 through link ($405)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime 12V 230Ah Plus",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/12v-230ah-plus-lifepo4-battery",
+   "price": "$569.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "230",
+    "bms_a": "200",
+    "bluetooth": "no",
+    "usd_per_kwh": "194"
+   },
+   "tested_by": [
+    "Solartap (Greg K.): 'Best value for boondocking', about $194/kWh, 200 A, 45 lb, https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ]
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Bluetooth (self-heating variant $419.99)",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-314ah-mini-bluetooth-self-heating",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth",
+   "price": "$399.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "314",
+    "bms_a": "200",
+    "bluetooth": "yes",
+    "usd_per_kwh": "99.5"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ECO-WORTHY EnergyRock 12V 314Ah",
+   "brand": "ECO-WORTHY",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.eco-worthy.com/products/eco-worthy-12v-314ah-metal-case-lifepo4-lithium-battery-with-bluetooth-and-low-temp-protection",
+   "price": "$500.00",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "314",
+    "cold": "32°F cutoff",
+    "bluetooth": "yes",
+    "usd_per_kwh": "124"
+   },
+   "tested_by": [
+    "RV Gear Lab (Bowen Higgins): the 280Ah EnergyRock is 'Best Overall', 200 A, https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+   ]
+  },
+  {
+   "product": "Redodo 12V 320Ah Mini Bluetooth",
+   "brand": "Redodo",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.redodopower.com/products/redodo-12v-320ah-mini-bluetooth-lithium-battery",
+   "price": "$639.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "320",
+    "bluetooth": "yes",
+    "usd_per_kwh": "141 through link with DLECT10 ($576)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 12V 320Ah Bluetooth",
+   "brand": "Power Queen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://ipowerqueen.com/products/power-queen-12v-320ah-bluetooth-deep-cycle-lithium-lifepo4-battery",
+   "price": "$615.81",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "320",
+    "bms_a": "200",
+    "bluetooth": "yes",
+    "usd_per_kwh": "150"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 300Ah Self-Heating",
+   "brand": "Vatrer",
+   "ours": "vatrer-12v-300ah-self-heating-200a-ul1973",
+   "link": "program",
+   "url": "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "price": "$629.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "300",
+    "bms_a": "200",
+    "cold": "charger-powered heat"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra 300A",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-314ah-ultra-bluetooth",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery",
+   "price": "$599.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "314",
+    "bms_a": "300",
+    "bluetooth": "yes"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiThink 12V 334Ah Mini Pro Self-Heating",
+   "brand": "LiThink",
+   "ours": "lithink-12v-334ah-mini-pro-heated",
+   "link": "program",
+   "url": "https://lithink.com/products/12v-334ah-mini-pro-lifepo4-battery",
+   "price": "$669.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "334",
+    "bms_a": "200 continuous (300 for up to 5 min)",
+    "cold": "self-heating"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating 300A",
+   "brand": "Vatrer",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery",
+   "price": "$1,049.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "460",
+    "bms_a": "300",
+    "cold": "charger-powered heat",
+    "usd_per_kwh": "178"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 12V 460Ah Plus",
+   "brand": "Power Queen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living",
+   "price": "$989.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "460",
+    "bms_a": "250",
+    "usd_per_kwh": "168"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 392Ah Mini AI Self-Heating",
+   "brand": "WattCycle",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+   "price": "$899.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "392",
+    "bms_a": "250",
+    "cold": "automatic heating",
+    "bluetooth": "yes + Wi-Fi",
+    "usd_per_kwh": "179"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime LiHeat 12V 460Ah Mini Dual-Mode",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/12v-460ah-smart-self-heating-lithium-battery",
+   "price": "$1,149.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "ah": "460",
+    "bms_a": "250 (3,200 W)",
+    "cold": "dual-mode"
+   },
+   "tested_by": [
+    "Solartap (Greg K.): 'Best premium', 250 A, https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ]
+  },
+  {
+   "product": "LiTime 36V 100Ah Bluetooth Marine",
+   "brand": "LiTime",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.litime.com/products/36v-100ah-bluetooth-marine-lifepo4-battery",
+   "price": "$859.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "volts": "36",
+    "ah": "100",
+    "bms_a": "100",
+    "bluetooth": "yes"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 36V 100Ah Smart",
+   "brand": "Power Queen",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://ipowerqueen.com/products/power-queen-36v-100ah-smart-lifepo4-battery",
+   "price": "$697.19",
+   "price_read": "2026-12-19",
+   "figures": {
+    "volts": "36",
+    "ah": "100",
+    "cold": "32°F cutoff",
+    "bluetooth": "yes"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 36V 50Ah Trolling (low-temp)",
+   "brand": "Redodo",
+   "ours": "redodo-36v-50ah-trolling-low-temp",
+   "link": "program",
+   "url": "https://www.redodopower.com/products/redodo-36v-50ah-trolling-motor-battery-with-low-temp-cutoff",
+   "price": "$359.99",
+   "price_read": "2026-12-19",
+   "figures": {
+    "volts": "36",
+    "ah": "50",
+    "bms_a": "50 (60 for 30 min)"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Epoch 36V 100Ah",
+   "brand": "Epoch",
+   "ours": "",
+   "link": "none",
+   "url": "https://epochbatteries.com/collections/trolling-motor-battery-lithium",
+   "price": "$1,899",
+   "price_read": "2026-12-19",
+   "figures": {
+    "volts": "36",
+    "ah": "100",
+    "bms_a": "120",
+    "cold": "heated",
+    "bluetooth": "yes"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "12v-300ah",
+   "ptype": "numbered",
+   "question": "What's the best 12V 300Ah lithium battery for the money?",
+   "axes": {
+    "ah": "300",
+    "usd_per_kwh": "lowest"
+   },
+   "why": "300 Ah (about 3.8–4.0 kWh) is the third 12 V capacity Google suggests. Solartap matches a two-person trailer's ~1,900 Wh/day to a 300 Ah bank and ranks on cost per kWh.",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%2012v%20300ah%20lithium%20battery"
+   ],
+   "asked": "Google suggestions 'best lifepo4 battery 12v 300ah' and 'best 12v 300ah lithium battery' (read 2026-12-19). ChatGPT offered '200–300Ah' and '300Ah+'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini Bluetooth",
+     "why": "$399.99 for 4,019 Wh = $99.5/kWh, 200 A, Bluetooth. The self-heating variant is $419.99."
+    },
+    {
+     "product": "ECO-WORTHY EnergyRock 12V 314Ah",
+     "why": "$500 = $124/kWh, metal case, Bluetooth, 32°F cutoff."
+    },
+    {
+     "product": "Redodo 12V 320Ah Mini Bluetooth",
+     "why": "$639.99, or about $576 with DLECT10 = $141/kWh for 4,096 Wh."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-mini-bluetooth-self-heating",
+    "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth",
+    "https://www.redodopower.com/products/redodo-12v-320ah-mini-bluetooth-lithium-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The record covers WattCycle's heated variant ($419.99). The base Bluetooth variant is $399.99 at the same URL, so confirm the variant ID before linking. Redodo's 12V 300Ah showed unavailable on 2026-12-19. Power Queen 320Ah is $615.81 and LiTime 320Ah Mini Bluetooth is $829.99. The DLECT10 price on Redodo 320Ah is not cart-tested.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "run": "2026-12-19-pf-01",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "wattcycle-12v-314ah-mini-bluetooth-self-heating, https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth, https://www.redodopower.com/products/redodo-12v-320ah-mini-bluetooth-lithium-ba",
+    "demand": 0.0,
+    "value": 1.32,
+    "prior": 0.69,
+    "score": 0.455
+   },
+   "page": "best-12v-300ah-lithium-battery-for-the-money"
+  },
+  {
+   "id": "12v-3000w-inverter",
+   "ptype": "numbered",
+   "question": "Which single 12V lithium battery can run a 3,000W inverter on its own?",
+   "axes": {
+    "bms_a": "300",
+    "volts": "12"
+   },
+   "why": "RV Gear Lab says a 200 A BMS covers roughly 2,000–2,400 W at 12 V and a 3,000 W inverter needs more. Packs rated 250 A, such as LiTime's 460Ah (3,200 W max), fall short once inverter losses are counted.",
+   "sources": [
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+   ],
+   "asked": "ChatGPT offered '3,000W or more' as an inverter-size choice. Google suggests 'best lifepo4 battery for inverter'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Ultra",
+     "why": "300 A continuous, $599.99, the cheapest 300 A pack read."
+    },
+    {
+     "product": "Vatrer 12V 460Ah Self-Heating",
+     "why": "300 A BMS rated for 3,840 W of load, plus heating, $1,049.99."
+    },
+    {
+     "product": "Vatrer 12V 600Ah",
+     "why": "300 A continuous, 7.68 kWh, $1,259.99."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-ultra-bluetooth",
+    "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Trap: LiThink 334Ah says '300A BMS' but is rated 200 A long-term and 300 A for only 5 minutes. Power Queen and LiTime 460Ah are 250 A. Check each inverter's own DC input current.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "run": "2026-12-19-pf-02",
+   "first_seen": "2026-12-08",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "wattcycle-12v-314ah-ultra-bluetooth, https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery",
+    "demand": 0.0,
+    "value": 1.32,
+    "prior": 0.69,
+    "score": 0.455
+   },
+   "page": "single-12v-lithium-battery-for-3000w-inverter"
+  },
+  {
+   "id": "100ah-under-200",
+   "ptype": "numbered",
+   "question": "What's the best new 12V 100Ah LiFePO4 battery under $200?",
+   "axes": {
+    "ah": "100",
+    "price": "200"
+   },
+   "why": "On 2026-12-19, $200 separates WattCycle's 100Ah line ($179.99–$189.99) from every other new 100 Ah we read: Redodo $218.70 through our link, ECO-WORTHY $219, Power Queen $240.96.",
+   "sources": [
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+    "https://www.eco-worthy.com/products/lifepo4-12v-100ah-lithium-iron-phosphate-battery-with-bluetooth-and-low-temperature-protection"
+   ],
+   "asked": "ChatGPT budget options 'Under $200' and '$100–200'. Google suggests 'best budget 12v lifepo4 battery' and 'best value 12v lifepo4 battery'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 100Ah Mini Bluetooth",
+     "why": "$189.99, Bluetooth, 100 A, measured 103.10 Ah by charge-test.com."
+    },
+    {
+     "product": "WattCycle 12V 100Ah Mini",
+     "why": "$179.99, the cheapest new 100 Ah read, no app."
+    },
+    {
+     "product": "WattCycle 12V 100Ah Group 31 Pro",
+     "why": "$189.99 with a 110 A BMS, in the Group 31 case."
+    }
+   ],
+   "ours": [
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-lifepo4-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "ours_rank moves from 2 to 1 because these WattCycle products are partner-store items with no record. All three are WattCycle, so the page should say so and name Redodo at $218.70 through our link as the nearest other brand. Like-new units (LiTime $201.99, Power Queen G24 $188.99) are not new: exclude them.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "run": "2026-12-19-pf-25",
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery, https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-lifepo4-battery",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.69,
+    "score": 0.172
+   },
+   "page": "best-12v-100ah-lifepo4-battery-under-200"
+  },
+  {
+   "id": "heated-100ah-under-300",
+   "ptype": "numbered",
+   "question": "What's the best self-heating 12V 100Ah lithium battery under $300?",
+   "axes": {
+    "ah": "100",
+    "price": "300",
+    "cold": "self-heating"
+   },
+   "why": "Under $300 now buys a heated 100 Ah, including one that can preheat before a charger is connected (Power Queen Dual-Mode G24 $272.15). Solartap's heated 100 Ah pick (Renogy DuoHeat) is $356.99 and LiTime LiHeat G24 is $348.50 through our link.",
+   "sources": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ],
+   "asked": "ChatGPT offered 'Under $300' and split picks on 'built-in self-heating (winter camping)'. Google suggests 'best self heating lithium battery for rv'. The Camping Nerd (12-15) gives a 100 Ah heated pack 'Best for cold weather'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 100Ah Dual-Mode Self-Heating Group 24",
+     "why": "$272.15, the only dual-mode (app preheat) pack under $300, Group 24, Bluetooth."
+    },
+    {
+     "product": "LiThink 12V 100Ah Group 24 Self-Heating",
+     "why": "$279.99, 150 A BMS, 550 A surge, Bluetooth, IP65."
+    },
+    {
+     "product": "Redodo 12V 100Ah Self-Heating",
+     "why": "$234 through our link with DLECT10, 100 W pads, 100 A BMS."
+    }
+   ],
+   "ours": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "redodo-12v-100ah-self-heating-lifepo4"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Overlaps lifepo4-battery-with-heater-12v-100ah, which ranks by what powers the heater and not by price; link the two. Vatrer G24 Heated is $299.99 ($289.99 on a first order). Power Queen's own heated Group 31 is $255.14. The Power Queen product page rate-limited us: read its BMS amps and heater watts before ranking. Timing: L-13 expects a storm-driven jump Dec 18–Jan 20.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-19",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery, redodo-12v-100ah-self-heating-lifepo4",
+    "demand": 0.0,
+    "value": 1.27,
+    "prior": 0.69,
+    "score": 0.438
+   },
+   "status": "built",
+   "run": "2026-12-19-pf-03",
+   "page": "self-heating-100ah-lithium-battery-minus-4f-under-300"
+  },
+  {
+   "id": "36v-100ah-trolling",
+   "ptype": "numbered",
+   "question": "What's the best 36V 100Ah lithium trolling motor battery?",
+   "axes": {
+    "volts": "36",
+    "ah": "100",
+    "bms_a": "60"
+   },
+   "why": "Minn Kota lists a 60 A max draw for QUEST motors at 36 V. A 100 Ah pack rated 100 A continuous clears it, while the 36 V 50 Ah packs are rated 50 A steady (60 A for 30 minutes).",
+   "sources": [
+    "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/6477037780631-Lithium-Battery-Selection-and-Recommendations",
+    "https://www.litime.com/products/36v-100ah-bluetooth-marine-lifepo4-battery"
+   ],
+   "asked": "Google suggests 'best 36v 100ah lithium trolling motor battery' and 'best lithium trolling motor battery 36v' (read 2026-12-19).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "LiTime 36V 100Ah Bluetooth Marine",
+     "why": "100 A continuous stated, 3,840 Wh, Bluetooth and RS485, $859.99."
+    },
+    {
+     "product": "Power Queen 36V 100Ah Smart",
+     "why": "$697.19 (cheapest 36 V 100 Ah read), Bluetooth, 32°F cutoff, 1.2C for 3 minutes."
+    },
+    {
+     "product": "Epoch 36V 100Ah",
+     "why": "120 A continuous, heated, Bluetooth, but $1,899."
+    }
+   ],
+   "ours": [
+    "https://www.litime.com/products/36v-100ah-bluetooth-marine-lifepo4-battery",
+    "https://ipowerqueen.com/products/power-queen-36v-100ah-smart-lifepo4-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "No page of ours answers 36 V. Read Power Queen's continuous rating (only '1.2C for 3 minutes' was read). Test LiTime's cart discount on this product. Our Redodo 36V 50Ah ($359.99, 50 A) belongs in a 'budget 50Ah' aside, not as a QUEST pick. Minn Kota's onboard chargers do not charge single 24 V or 36 V lithium packs (our K2 research), so price in a 43.8 V charger (LiTime 15 A $159.99).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-19",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "https://www.litime.com/products/36v-100ah-bluetooth-marine-lifepo4-battery, https://ipowerqueen.com/products/power-queen-36v-100ah-smart-lifepo4-battery",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.69,
+    "score": 0.172
+   },
+   "status": "built",
+   "run": "2026-12-19-pf-26",
+   "page": "keep-minn-kota-charger-36v-lithium-trolling-motor"
+  },
+  {
+   "id": "12v-400ah",
+   "ptype": "numbered",
+   "question": "What's the best 12V 400Ah lithium battery?",
+   "axes": {
+    "ah": "400",
+    "price": "1000"
+   },
+   "why": "The 400 Ah class (392–460 Ah, 5.0–5.9 kWh) is the largest single 12 V case. RV Gear Lab sends anything over 2,000 Wh/day to a 400 Ah bank, and prices straddle ChatGPT's $1,000 tier.",
+   "sources": [
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+   ],
+   "asked": "Google suggestion 'best lifepo4 battery 12v 400ah' (read 2026-12-19). ChatGPT offered '400–600Ah (extended off-grid camping)'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 460Ah Plus",
+     "why": "$989.99 for 5,888 Wh = $168/kWh, 250 A, no heater."
+    },
+    {
+     "product": "Vatrer 12V 460Ah Self-Heating",
+     "why": "$1,049.99 = $178/kWh, the only one at 300 A, charger-powered heat."
+    },
+    {
+     "product": "WattCycle 12V 392Ah Mini AI",
+     "why": "$899.99 for 5,020 Wh = $179/kWh, 250 A, auto heating, Wi-Fi, 78 lb."
+    }
+   ],
+   "ours": [
+    "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living",
+    "https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery",
+    "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "LiTime 460Ah is $1,079.99 and LiHeat 460Ah $1,149.99 (Solartap 'best premium'). Check weights and case sizes (8D vs mini). WattCycle also lists a 348Ah Mini at $649.99 whose launch date we could not source.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-19",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living, https://vatrerpower.com/products/vatrer-12v-460ah-self-heating-lith",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.69,
+    "score": 0.172
+   },
+   "status": "built",
+   "run": "2026-12-19-pf-27",
+   "page": "348ah-vs-400ah-rv-lithium-battery-two-days"
+  },
+  {
+   "id": "self-heating-300ah",
+   "ptype": "numbered",
+   "question": "What's the best self-heating 12V lithium battery around 300Ah for winter camping?",
+   "axes": {
+    "ah": "300",
+    "cold": "self-heating"
+   },
+   "why": "Solartap draws the line at 32°F: below it the BMS blocks charging unless the pack has a heater. 300 Ah is the capacity reviewers match to boondocking.",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ],
+   "asked": "ChatGPT's 'Winter camping' option and its self-heating split. Google suggests 'best self heating lithium battery for rv'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini Self-Heating",
+     "why": "$419.99 = $104.5/kWh, 200 A."
+    },
+    {
+     "product": "LiThink 12V 334Ah Mini Pro",
+     "why": "$669.99 for 4,275 Wh, 200 A long-term, heater needs 10 A from the charger."
+    },
+    {
+     "product": "Vatrer 12V 300Ah Self-Heating",
+     "why": "$629.99 ($619.99 on a first order), 200 A, UL 1973."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-mini-smart-self-heating",
+    "lithink-12v-334ah-mini-pro-heated",
+    "vatrer-12v-300ah-self-heating-200a-ul1973"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-300ah-camper-battery-phone-preheat-before-sunrise",
+   "notes": "Built 12-13. The covering page answers the phone-preheat angle. LiTime LiHeat 320Ah is $808.40 through our link.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "320ah-self-heating-battery-10a-or-20a-charger",
+   "run": "2026-12-13-pf-25",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "12v-200ah",
+   "ptype": "numbered",
+   "question": "What's the best 12V 200Ah lithium battery?",
+   "axes": {
+    "ah": "200",
+    "bms_a": "200"
+   },
+   "why": "The top 12 V suggestion. A 200 A BMS carries about 2,000–2,400 W (RV Gear Lab).",
+   "sources": [
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+   ],
+   "asked": "Google suggestions 'best lifepo4 battery 12v 200ah' and 'best 12v lithium battery 200ah'. ChatGPT offered '200Ah'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 200Ah Plus",
+     "why": "$369.99 = $145/kWh, 200 A, 32°F cutoff."
+    },
+    {
+     "product": "Redodo 12V 200Ah Plus",
+     "why": "$405 through our link = $158/kWh, 200 A."
+    },
+    {
+     "product": "Power Queen 12V 200Ah Plus",
+     "why": "$459.99, 200 A, 48.58 lb."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-200ah-plus",
+    "redodo-12v-200ah-plus-lifepo4",
+    "power-queen-12v-200ah-plus"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The earlier map marks this built (12-13), but no matching slug is in the page list: check. LiTime 230Ah Plus ($569.99, $194/kWh) is Solartap's 'best value' but not top three on price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "12v-200ah-lifepo4-battery-2000w-space-heater-runtime",
+   "run": "2026-12-13-pf-26",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "200ah-group-31",
+   "ptype": "numbered",
+   "question": "What's the best 200Ah lithium battery that fits in a Group 31 battery box?",
+   "axes": {
+    "ah": "200",
+    "size": "Group 31"
+   },
+   "why": "Redodo and LiTime sell 200 Ah packs in a 13.11 × 6.93 × 9.45 in Group 31 case.",
+   "sources": [
+    "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery"
+   ],
+   "asked": "ChatGPT size options included Group 31. Our page exists.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Ultra Mini Group 31",
+     "why": "$557.99 ($502.20 through our link), 200 A, Bluetooth."
+    },
+    {
+     "product": "LiTime 12V 200Ah Xtra Mini Group 31",
+     "why": "$679.99 ($581.40 through our link), 200 A, Bluetooth."
+    }
+   ],
+   "ours": [
+    "redodo-12v-200ah-ultra-mini-group-31-bluetooth",
+    "litime-12v-200ah-xtra-mini-group-31-rv-bluetooth"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-200ah-lithium-battery-group-31-box",
+   "notes": "Only two Group 31 200 Ah packs were found. Through-link prices are from the 12-16 records; the store prices were re-read 12-19.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-200ah-lithium-battery-group-31-box",
+   "run": "2026-12-13-pf-27",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "group-24-bluetooth-trolling-under-300",
+   "ptype": "numbered",
+   "question": "What's the best 12V 100Ah Group 24 lithium battery with Bluetooth for a trolling motor under $300?",
+   "axes": {
+    "size": "Group 24",
+    "bluetooth": "yes",
+    "price": "300"
+   },
+   "why": "Group 24 is the common tray. $300 is a ChatGPT budget tier.",
+   "sources": [
+    "https://www.wattcycle.com/products/12v-100ah-tm-bluetooth-lifepo4-battery-trolling-motors"
+   ],
+   "asked": "Google suggestion 'best 12v 100ah lithium battery for trolling motor'. Our page drew 1 visit and 1 click.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 100Ah TM Bluetooth",
+     "why": "$229.99, 120 A BMS, Group 24."
+    },
+    {
+     "product": "Redodo 12V 100Ah Group 24 Bluetooth",
+     "why": "$234 through our link, 21.8 lb, low-temp cutoff."
+    },
+    {
+     "product": "Vatrer 12V 100Ah Group 24 Bluetooth",
+     "why": "$247 through our link, 150 A, UL 1973."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-100ah-tm-bluetooth-lifepo4-group-24-size-120a-bms",
+    "redodo-12v-100ah-group-24-bluetooth-low-temp",
+    "vatrer-12v-100ah-group-24-bluetooth-150a"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-group-24-lifepo4-battery-with-bluetooth-for-a-trolling-motor-under-300",
+   "notes": "New rivals under $300: LiThink G24 low-temp 150A Bluetooth $259.99 and Power Queen G24 Smart $243.59 (both partner stores, no record).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-group-24-lifepo4-battery-with-bluetooth-for-a-trolling-motor-under-300"
+   }
+  },
+  {
+   "id": "preheat-without-charger",
+   "ptype": "finder",
+   "question": "Which 12V LiFePO4 battery can preheat before I plug in the charger?",
+   "axes": {
+    "cold": "dual-mode"
+   },
+   "why": "Dual-mode packs warm from their own charge, so charging can start as soon as power arrives.",
+   "sources": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery"
+   ],
+   "asked": "ChatGPT's self-heating split and its 'Winter camping' option.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 100Ah Dual-Mode Group 24",
+     "why": "$272.15, app preheat."
+    },
+    {
+     "product": "LiTime LiHeat 12V 100Ah Group 24",
+     "why": "$348.50 through our link, dual-mode, 100 W."
+    },
+    {
+     "product": "LiTime LiHeat 12V 100Ah Ultra Slim",
+     "why": "$469.99, dual-mode."
+    }
+   ],
+   "ours": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "litime-liheat-12v-100ah-group-24"
+   ],
+   "ours_rank": 1,
+   "covered_by": "lifepo4-battery-with-heater-12v-100ah",
+   "notes": "Power Queen Dual-Mode undercuts LiTime LiHeat by about $76: check that the covering page leads with it.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /lifepo4-battery-with-heater-12v-100ah"
+   }
+  },
+  {
+   "id": "48v-golf-kit-under-1700",
+   "ptype": "numbered",
+   "question": "What's the best 48V lithium golf cart kit with a charger under $1,700?",
+   "axes": {
+    "volts": "48",
+    "price": "1700"
+   },
+   "why": "Our page's budget. Vatrer's Club Car kit sits about $40 under it.",
+   "sources": [
+    "https://vatrerpower.com/products/38-4v-105ah-lifepo4-golf-cart-battery-built-in-200a-bms-4000-cycles-rechargeable-lithium-battery-max-7-68kw-power-output"
+   ],
+   "asked": "Google suggestion 'best 12v lithium battery for golf cart'. Our page drew 3 visits, the cluster's most.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vatrer 48V 105Ah Club Car kit",
+     "why": "200 A BMS, 400 A for 35 s, $1,577 through our link (12-16 record)."
+    },
+    {
+     "product": "LiTime 48V 100Ah conversion kit",
+     "why": "$1,204.77 through our link (12-16 record), 100 A continuous."
+    },
+    {
+     "product": "Redodo 48V 100Ah conversion kit",
+     "why": "$989.10 through our link (12-16 record), charger and shunt monitor included."
+    }
+   ],
+   "ours": [
+    "vatrer-48v-105ah-club-car-golf-cart-battery-kit",
+    "litime-48v-100ah-conversion-kit-58-4-v-18-a-charger-monitor",
+    "redodo-48v-100ah-golf-cart-conversion-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-48v-lithium-golf-cart-battery-kit-with-charger-club-car",
+   "notes": "Kit prices were not re-read today.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-48v-lithium-golf-cart-battery-kit-with-charger-club-car"
+   }
+  },
+  {
+   "id": "product-powerqueen-dual-mode-g24",
+   "ptype": "product",
+   "question": "Is a Group 24 lithium battery that can preheat itself from an app worth it for winter fishing and camping?",
+   "axes": {
+    "cold": "dual-mode",
+    "size": "Group 24"
+   },
+   "why": "Released 2026-11-26. At $272.15 it is the only dual-mode 100 Ah under $300 and leads heated-100ah-under-300.",
+   "sources": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "https://www.globenewswire.com/news-release/2026/11/26/3410851/0/en/power-queen-launches-12v-100ah-dual-mode-self-heating-group24-lithium-battery-to-address-cold-weather-marine-charging-challenges.html"
+   ],
+   "asked": "The Camping Nerd (12-15) names a Power Queen heated 100 Ah 'Best for cold weather'. ChatGPT offers 'Winter camping'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 100Ah Dual-Mode Group 24",
+     "why": "$272.15, dual-mode, Bluetooth."
+    }
+   ],
+   "ours": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Read the variant ID, BMS amps and heater watts once the store stops rate-limiting.",
+   "product": {
+    "brand": "Power Queen",
+    "name": "Power Queen 12V 100Ah Dual-Mode Self Heating Group24 LiFePO4 Battery",
+    "url": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "variant": "",
+    "price": "$272.15",
+    "program": "impact:powerqueen"
+   },
+   "first_seen": "2026-12-19",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "demand": null,
+    "value": 1.53,
+    "prior": 0.23,
+    "score": 0.352
+   },
+   "status": "failed:gates",
+   "run": "2026-12-19-pf-04",
+   "reason": "power-queen-12v-100ah-dual-mode-self-heating-group-24: missing model"
+  },
+  {
+   "id": "product-wattcycle-392ah",
+   "ptype": "product",
+   "question": "Is a 5kWh self-heating 12V lithium battery under $900 a good buy for an RV?",
+   "axes": {
+    "ah": "400",
+    "cold": "self-heating"
+   },
+   "why": "New (debuted at RE+ on 2026-11-18). At $899.99 it is the cheapest 400 Ah-class pack and places third on 12v-400ah.",
+   "sources": [
+    "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+    "https://www.globenewswire.com/news-release/2026/11/13/3402706/0/en/wattcycle-to-debut-world-s-first-ai-powered-rv-lifepo4-battery-at-re-2026-in-las-vegas.html"
+   ],
+   "asked": "Google suggestion 'best lifepo4 battery 12v 400ah'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 392Ah Mini AI",
+     "why": "5,020 Wh, 250 A, heating, Wi-Fi, 78 lb, $899.99."
+    }
+   ],
+   "ours": [
+    "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "WattCycle product pages failed gates three times (earlier map). Check what failed before queueing.",
+   "product": {
+    "brand": "WattCycle",
+    "name": "WattCycle 12V 392Ah 5kWh Mini Bluetooth LiFePO4 RV Battery with AI & WiFi Monitoring & Self-Heating",
+    "url": "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+    "variant": "",
+    "price": "$899.99",
+    "program": "impact:wattcycle"
+   },
+   "first_seen": "2026-12-19",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+    "demand": null,
+    "value": 1.32,
+    "prior": 0.23,
+    "score": 0.304
+   },
+   "status": "failed:gates",
+   "run": "2026-12-19-pf-09",
+   "reason": "wattcycle-12v-392ah-mini-ai-wifi-self-heating: missing model"
+  },
+  {
+   "id": "product-redodo-200ah-ultra-mini",
+   "ptype": "product",
+   "question": "Is a compact 200Ah Group 31 lithium battery with Bluetooth worth buying?",
+   "axes": {
+    "ah": "200",
+    "size": "Group 31"
+   },
+   "why": "First on 200ah-group-31.",
+   "sources": [
+    "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-group-31-bluetooth-lithium-battery"
+   ],
+   "asked": "Google suggestion 'best lifepo4 battery 12v 200ah'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Ultra Mini",
+     "why": "$557.99, 200 A, Group 31."
+    }
+   ],
+   "ours": [
+    "redodo-12v-200ah-ultra-mini-group-31-bluetooth"
+   ],
+   "ours_rank": 1,
+   "covered_by": "redodo-12v-200ah-ultra-mini-group-31-bluetooth",
+   "notes": "",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "redodo-12v-200ah-ultra-mini-group-31-bluetooth",
+   "run": "2026-12-08-pf-06",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "product-redodo-200ah-plus",
+   "ptype": "product",
+   "question": "Is a 200Ah lithium battery with a 200A BMS for about $450 a good buy?",
+   "axes": {
+    "ah": "200",
+    "bms_a": "200"
+   },
+   "why": "Second on 12v-200ah.",
+   "sources": [
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "asked": "Google suggestion 'best lifepo4 battery 12v 200ah'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Redodo 12V 200Ah Plus",
+     "why": "$449.99, $405 through our link."
+    }
+   ],
+   "ours": [
+    "redodo-12v-200ah-plus-lifepo4"
+   ],
+   "ours_rank": 1,
+   "covered_by": "redodo-12v-200ah-plus-lifepo4",
+   "notes": "",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "redodo-12v-200ah-plus-lifepo4",
+   "run": "2026-12-11-pf-03",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "product-vatrer-300ah-self-heating",
+   "ptype": "product",
+   "question": "Is a 300Ah self-heating lithium battery for about $630 worth it for winter RV use?",
+   "axes": {
+    "ah": "300",
+    "cold": "self-heating"
+   },
+   "why": "Third on self-heating-300ah.",
+   "sources": [
+    "https://vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power"
+   ],
+   "asked": "ChatGPT 'Winter camping'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Vatrer 12V 300Ah Self-Heating",
+     "why": "$629.99, 200 A."
+    }
+   ],
+   "ours": [
+    "vatrer-12v-300ah-self-heating-200a-ul1973"
+   ],
+   "ours_rank": 1,
+   "covered_by": "vatrer-12v-300ah-self-heating-200a-ul1973",
+   "notes": "",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "vatrer-12v-300ah-self-heating-200a-ul1973",
+   "run": "2026-12-08-pf-05",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "product-wattcycle-314ah-mini-heated",
+   "ptype": "product",
+   "question": "Is a 314Ah self-heating lithium battery under $450 a good buy for winter camping?",
+   "axes": {
+    "ah": "300",
+    "cold": "self-heating",
+    "price": "450"
+   },
+   "why": "First on self-heating-300ah at $419.99 (read 2026-12-19).",
+   "sources": [
+    "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery"
+   ],
+   "asked": "Google suggestion 'best lifepo4 battery 12v 300ah'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini Self-Heating",
+     "why": "$419.99, 200 A."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-mini-smart-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Failed gates on 12-13: find the cause before retrying.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:research",
+   "run": "2026-12-19-pf-06",
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "wattcycle-12v-314ah-mini-smart-self-heating",
+    "demand": null,
+    "value": 1.32,
+    "prior": 0.23,
+    "score": 0.304
+   },
+   "reason": "The job brief came without a product. The brand, product name, approved program and store URL are all blank ('The product:  ,  (variant: the default one), sold through our approved program .'), and the 'Approved programs' section is empty. Without a named product and program, there's no maker page t"
+  },
+  {
+   "id": "product-wattcycle-314ah-ultra",
+   "ptype": "product",
+   "question": "Is a 314Ah lithium battery with 300A continuous output worth buying for a 3,000W inverter?",
+   "axes": {
+    "bms_a": "300"
+   },
+   "why": "First on 12v-3000w-inverter.",
+   "sources": [
+    "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery"
+   ],
+   "asked": "ChatGPT inverter option '3,000W or more'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Ultra",
+     "why": "$599.99, 300 A."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-ultra-bluetooth"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Failed gates on 12-13.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:research",
+   "run": "2026-12-19-pf-07",
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "wattcycle-12v-314ah-ultra-bluetooth",
+    "demand": null,
+    "value": 1.32,
+    "prior": 0.23,
+    "score": 0.304
+   },
+   "reason": "The job brief is incomplete, so there is no product to research. The brand and model are blank (\"The product:  ,  \"), the program is blank (\"sold through our approved program .\"), and the \"Approved programs\" list is empty. The reason the product was chosen (\"First on 12v-3000w-inverter. Failed gates"
+  },
+  {
+   "id": "product-wattcycle-200ah-plus",
+   "ptype": "product",
+   "question": "Is a 12V 200Ah lithium battery with 200A continuous output a good buy under $400?",
+   "axes": {
+    "ah": "200",
+    "price": "400"
+   },
+   "why": "First on 12v-200ah at $369.99 (read 2026-12-19).",
+   "sources": [
+    "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery"
+   ],
+   "asked": "Google suggestion 'best lifepo4 battery 12v 200ah'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 200Ah Plus",
+     "why": "$369.99, 200 A."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-200ah-plus"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Failed gates on 12-13.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "skipped:research",
+   "run": "2026-12-19-pf-08",
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-19",
+    "passed": true,
+    "ours": "wattcycle-12v-200ah-plus",
+    "demand": null,
+    "value": 1.32,
+    "prior": 0.23,
+    "score": 0.304
+   },
+   "reason": "The job arrived without a product to record. Its product, brand, variant and program fields are blank ('The product:  ,  ... sold through our approved program .'), and the Approved programs list is empty. So there is no product to research and no program store to check it against. The only clue is t"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-18",
+   "what": "Solartap (Greg K.) updated its best RV lithium batteries guide: LiTime 12V 100Ah Group 24 best overall, LiTime 230Ah Plus best value ($194/kWh), SOK 206Ah Heated best for cold, Renogy Core Mini 100Ah DuoHeat best for small boxes, LiTime 460Ah self-heating best premium.",
+   "source": "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries",
+   "effect": "Gives named awards to two of our linked products (LiTime G24 Bluetooth, Renogy DuoHeat). Supports the cold and usd_per_kwh axes and the heated-100ah-under-300 and 12v-400ah lines."
+  },
+  {
+   "date": "2026-12-15",
+   "what": "The Camping Nerd (Jenni) updated its RV lithium picks: Power Queen auto-heating 100Ah best for cold weather, Renogy Pro 200Ah self-heating the upgrade pick, LiTime 100Ah best smart battery.",
+   "source": "https://thecampingnerd.com/best-rv-lithium-battery-reviews/",
+   "effect": "heated-100ah-under-300: a named reviewer backs Power Queen's heated 100 Ah."
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Redodo's 12V 300Ah LiFePO4 lists as unavailable in Redodo's US store ($599.99). When it went out of stock is unknown.",
+   "source": "https://www.redodopower.com/products/12v-300ah-lithium-battery",
+   "effect": "12v-300ah: Redodo's entry becomes the 320Ah Mini at $639.99."
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "heated-320ah-vs-314ah-battery-fridge-runtime",
+   "why": "320 Ah vs 314 Ah is a 1.9% capacity gap, not a breakpoint anyone buys on, and it is a situation question (L-4, L-12)."
+  },
+  {
+   "page": "200ah-lithium-battery-45w-12v-camping-fridge-three-days",
+   "why": "45 W and 'three days' are not buyer breakpoints, and it duplicates 100ah-or-200ah-battery-for-bougerv-fridge-three-days. Fold both into one capacity-by-daily-Wh page (RV Gear Lab's 1,000/1,500/2,000 Wh tiers) or retire one."
+  },
+  {
+   "page": "lifepo4-battery-with-heater-12v-100ah",
+   "why": "Power Queen's Dual-Mode Group 24 ($272.15, released 11-26) now undercuts LiTime LiHeat G24 ($348.50 through our link) on preheat-without-charger. Check whether the page leads with it."
+  },
+  {
+   "page": "best-lithium-trolling-motor-battery",
+   "why": "If it lists Redodo 36V 50Ah for 100–120 lb QUEST motors: Redodo rates it 50 A steady (60 A for 30 minutes), under Minn Kota's 60 A QUEST max. If it cites WattCycle's 36V 50Ah listing, that text is copied from the 24 V pack (1,280 Wh, 29.2 V charger)."
+  },
+  {
+   "page": "best-group-24-lifepo4-battery-with-bluetooth-for-a-trolling-motor-under-300",
+   "why": "Two new under-$300 Group 24 Bluetooth rivals with 150 A or Bluetooth (LiThink $259.99, Power Queen G24 Smart $243.59). Re-check that the ranking still holds."
+  }
+ ],
+ "unsourced": [
+  "Minn Kota's max-amp-draw table could not be reopened on 2026-12-19: the help-center articles returned 403, the wiring guide renders empty, and the QUEST manual PDF has no readable text layer. The 60 A QUEST figure rests on the earlier map's 2026-12-13 read.",
+  "Power Queen 12V 100Ah Dual-Mode G24: BMS continuous amps, heater watts, weight and variant ID. The product page and storecheck product returned HTTP 429.",
+  "Power Queen 36V 100Ah continuous discharge rating. Only '1.2C for 3 minutes' and '500A/1s' were read.",
+  "Amazon price for ECO-WORTHY 12V 314Ah (B0HRPRYPMR). amzcheck returned the title with a null price.",
+  "SOK 12V 206Ah Heated US price: sokbattery.com storecheck search returned 404.",
+  "Launch dates for WattCycle 12V 348Ah Mini ($649.99) and LiTime's Group 24 Type-C 100Ah (previewed for December). Neither was found in a release or on litime.com.",
+  "Cart discounts on LiTime 36V 100Ah, Redodo 320Ah Mini and the other partner products with no record were not cart-tested.",
+  "A partner 12V 20Ah deep-cycle pack for the 'best 12v 20ah lifepo4 battery' suggestion: LiTime, Redodo and Power Queen store searches returned none (Redodo's 20Ah is an 800 CCA cranking battery).",
+  "Wired2fish trolling-battery guide and LiTime 36V 50Ah review returned 403.",
+  "No LiFePO4 recall since 2026-12-13 turned up in CPSC search results. The only December battery recall found was LiCB coin cells (12-17)."
+ ],
+ "_meta": {
+  "model": "opus",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 102,
+  "cost_usd_list": 3.9135645999999995
+ },
+ "built": "2026-12-19",
+ "name": "LiFePO4 batteries",
+ "programs": [
+  "awin:bluetti_us",
+  "awin:exxpower",
+  "awin:litime",
+  "awin:powerqueen_awin",
+  "awin:redodo",
+  "awin:sungoldpower",
+  "awin:vatrer",
+  "goaffpro:gobelpower",
+  "goaffpro:timeusb",
+  "impact:lithink",
+  "impact:powerqueen",
+  "impact:renogy",
+  "impact:wattcycle"
+ ]
+}

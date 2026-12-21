@@ -1,0 +1,162 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "The earlier answer mentioned a feet rescan and left out the exact count used in the finished model. Fabbaloo documents two side passes, the gap they left between the feet, and the third pass that supplied the missing geometry.",
+ "slug": "scan-figurine-feet-with-three-passes",
+ "must": [
+  "3DMakerpro Moose Lite",
+  "three scan passes"
+ ],
+ "products": [],
+ "page": {
+  "title": "Can You Scan a Figurine to 3D Print a Copy, Feet Included?",
+  "h1": "Can a 3D Scanner Copy a Figurine, Including the Bottoms of Its Feet?",
+  "desc": "Fabbaloo 3D printed a 150 mm ceramic figurine from three scan passes. See how to capture the soles, align the scans in JMStudio and check the STL before printing.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes. The 3DMakerpro Moose Lite can scan a figurine for a 3D-printed copy, including the bottoms of its feet. Fabbaloo printed a 150 mm figurine from three scan passes, merging two side scans and a separate feet scan in desktop JMStudio.</p>",
+  "columns": [
+   [
+    "evidence",
+    "Hands-on scan evidence"
+   ],
+   [
+    "object_size",
+    "Typical object size (maker)"
+   ],
+   [
+    "capture",
+    "Single-frame coverage (maker)"
+   ],
+   [
+    "accuracy",
+    "Accuracy (maker)"
+   ],
+   [
+    "resolution",
+    "Resolution (maker)"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "3dmakerpro-moose-lite-3d-scanner",
+    "model": "3DMakerpro Moose Lite (Standard)",
+    "cells": {
+     "evidence": "3 passes for a 150 mm figurine print, including a dedicated feet pass (Fabbaloo)",
+     "object_size": "15–1,500 mm",
+     "capture": "200 × 100 mm",
+     "accuracy": "0.05 mm",
+     "resolution": "0.10 mm"
+    }
+   },
+   {
+    "slug": "3dmakerpro-mole-3d-scanner",
+    "model": "3DMakerpro Mole (Standard)",
+    "cells": {
+     "evidence": "2 handheld passes fused into a mesh of the same figurine (Fabbaloo)",
+     "object_size": "15–1,500 mm",
+     "capture": "200 × 100 mm",
+     "accuracy": "0.05 mm",
+     "resolution": "0.10 mm"
+    }
+   },
+   {
+    "slug": "3dmakerpro-seal-lite-3d-scanner",
+    "model": "3DMakerpro Seal Lite (Standard)",
+    "cells": {
+     "evidence": "Scanned the same figurine. Tracking took more effort than with the Seal (Fabbaloo)",
+     "object_size": "10–300 mm",
+     "capture": "100 × 75 mm",
+     "accuracy": "0.02 mm",
+     "resolution": "0.07 mm"
+    }
+   },
+   {
+    "slug": "3dmakerpro-seal-3d-scanner",
+    "model": "3DMakerpro Seal (Standard)",
+    "cells": {
+     "evidence": "Captured more detail than the Seal Lite on the same figurine (Fabbaloo)",
+     "object_size": "10–300 mm",
+     "capture": "100 × 75 mm",
+     "accuracy": "0.01 mm",
+     "resolution": "0.05 mm"
+    }
+   },
+   {
+    "slug": "3dmakerpro-moose-3d-scanner",
+    "model": "3DMakerpro Moose (Standard)",
+    "cells": {
+     "evidence": "Recovered handheld tracking by returning to an already scanned area (Paul Hatton, Creative Bloq)",
+     "object_size": "15–1,500 mm",
+     "capture": "200 × 100 mm",
+     "accuracy": "0.03 mm",
+     "resolution": "0.07 mm"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>Two side scans left a gap between the feet of Kerry Stevenson’s 150 mm ceramic Hummel figurine. The third pass mattered because it captured that missing area, and Stevenson printed the combined mesh after processing it in JMStudio.</p><ul><li>Passes in the finished Moose Lite model = 2 side passes + 1 feet pass = 3.</li><li>Moose Lite versus Seal Lite nominal capture area = (200 × 100) ÷ (100 × 75) ≈ 2.7 times as much area per frame.</li><li>Seal Lite’s finer rated resolution = 0.10 mm − 0.07 mm = 0.03 mm smaller point spacing.</li></ul><p>3DMakerpro lists 15 mm at the lower end of the Moose Lite’s typical object range. Anton Månsson found roughly 50–500 mm more representative of the objects he tried. The maker’s accuracy and resolution figures describe different things. The accuracy rating applies to a single frame, while resolution describes point spacing. Stevenson described the printed figurine’s overall dimensions qualitatively. Dealectric does not test units.</p><table><thead><tr><th>What you want to copy</th><th>Which scanner fits</th></tr></thead><tbody><tr><td>A ceramic figurine like the 150 mm test piece, with soles included</td><td>Moose Lite. Stevenson documented the feet pass and showed the finished print.</td></tr><tr><td>A similar figurine on a tighter budget, with handheld capture</td><td>Mole. Stevenson fused two handheld passes into a mesh of the same subject.</td></tr><tr><td>A small miniature with fine raised or recessed detail</td><td>Seal Lite for finer rated point spacing at a lower price than the Seal. Choose the Seal if you also want 24-bit color texture for a digital model.</td></tr><tr><td>A medium figurine where you want a wide frame and color texture</td><td>Moose. It shares the Moose Lite’s capture area and has finer rated point spacing.</td></tr></tbody></table><p>The Moose Lite Standard costs {price:3dmakerpro-moose-lite-3d-scanner} before optional accessories. It includes the scanner, power adapter and data cable. Stevenson used a tripod and turntable, which 3DMakerpro includes in the Premium bundle. The maker’s Moose and Seal listings show the holiday sale ending December 30 at 10:00 UTC.</p><h2>How to capture the bottoms of the feet in JMStudio</h2><ol><li>For the turntable setup, initialize with the platform empty. Scan the figurine on one side, then use <strong>Append</strong> to capture the opposite side. Use the preview and distance indicator to position the scanner. 3DMakerpro specifies a working distance of 150–400 mm for the Moose Lite.</li><li>Reposition the figurine so the bottoms of both feet are visible. Append a pass that also includes some of the ankles or lower legs, giving JMStudio shared geometry to align with the side scans.</li><li>Auto Align the side scans and align the feet pass to that group. If the preview shows doubled edges, try <strong>Manual Align</strong> with corresponding points on both views. Stevenson traced one bad merge to an unaligned layer he had accidentally selected again.</li><li>Check the aligned scan from underneath before using <strong>Fusion</strong> and <strong>Repair gaps</strong>. Rescan any missing sole detail you want to reproduce. Gap repair closes the surface using the surrounding mesh. Export the finished model as STL and inspect the underside in your slicer.</li></ol><h2>Not recommended</h2><p>Skip the CR-Scan Ferret Pro for small miniatures. Creality’s usage FAQ recommends objects from 150 to 2,000 mm, putting even Fabbaloo’s figurine at the low end of that recommendation. For the Moose Lite, skip a single upright turntable pass when the soles matter. A separate view captures the surfaces hidden by the platform.</p>",
+  "sources": [
+   [
+    "Read 2026-12-21. Fabbaloo’s Kerry Stevenson scanned a 150 mm, nonreflective ceramic Hummel figurine, combined two side passes and a feet pass, and printed the processed model. The review also documents the unaligned-layer mistake.",
+    "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-moose-lite-3d-scanner-part-2"
+   ],
+   [
+    "Read 2026-12-21. Fabbaloo’s review setup used the optional tripod and turntable and documents separate turntable and handheld modes.",
+    "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-moose-lite-3d-scanner-part-1"
+   ],
+   [
+    "Read 2026-12-21. 3DMakerpro US Moose Lite Standard listing supplies the listed price, bundle contents, holiday end time, object range, working distance, capture area, accuracy and resolution.",
+    "https://store.3dmakerpro.com/products/moose-lite?variant=42127948382277"
+   ],
+   [
+    "Read 2026-12-21. The desktop JMStudio manual documents turntable initialization, Append, automatic and manual alignment, fusion, gap repair and STL export.",
+    "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html"
+   ],
+   [
+    "Read 2026-12-21. Anton Månsson identifies 0.05 mm as single-frame accuracy and 0.10 mm as point spacing, and estimates a practical 50–500 mm object range in his Moose Lite testing.",
+    "https://www.antonmansson.com/videos/3dmakerpro-moose-3d-scanner-review"
+   ],
+   [
+    "Read 2026-12-21. Fabbaloo’s Mole test fused two handheld scans of the same ceramic Hummel figurine.",
+    "https://www.fabbaloo.com/news/hands-on-with-the-mole-3d-scanner-part-3"
+   ],
+   [
+    "Read 2026-12-21. 3DMakerpro US Mole Standard listing supplies the listed price, typical object size, capture area, accuracy and resolution.",
+    "https://store.3dmakerpro.com/products/mole"
+   ],
+   [
+    "Read 2026-12-21. Fabbaloo compared Seal and Seal Lite scans of the same Hummel figurine and reported more difficult tracking with the Seal Lite.",
+    "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-seal-3d-scanner-part-3"
+   ],
+   [
+    "Read 2026-12-21. 3DMakerpro US Seal Lite listing supplies the listed price, holiday end time, 10–300 mm typical size, 100 × 75 mm capture area, 0.02 mm accuracy and 0.07 mm resolution.",
+    "https://store.3dmakerpro.com/products/seal-lite"
+   ],
+   [
+    "Read 2026-12-21. 3DMakerpro US Seal listing supplies the listed price, holiday end time, 10–300 mm typical size, 100 × 75 mm capture area, 0.01 mm accuracy, 0.05 mm resolution and 24-bit color.",
+    "https://store.3dmakerpro.com/products/seal"
+   ],
+   [
+    "Read 2026-12-21. 3DMakerpro US Moose Standard listing supplies the listed price, holiday end time, 15–1,500 mm typical size, 200 × 100 mm capture area, 0.03 mm accuracy, 0.07 mm resolution and 24-bit color.",
+    "https://store.3dmakerpro.com/products/moose"
+   ],
+   [
+    "Read 2026-12-21. Paul Hatton describes regaining tracking with the full Moose by returning to geometry he had already scanned.",
+    "https://www.creativebloq.com/3d/3dmakerpro-moose-3d-scanner-review-compact-device-with-great-results"
+   ],
+   [
+    "Read 2026-12-21. Creality’s Ferret Pro usage FAQ recommends objects from 15 to 200 cm for scanning.",
+    "https://store.creality.com/blogs/all/how-to-use-ferret-pro"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Numerical error on the printed soles or across the whole figurine, and the smallest reproduced sole detail. The maker’s listing and manual supply specifications and workflow, and Fabbaloo describes the printed dimensions qualitatively. Read 2026-12-21. https://store.3dmakerpro.com/products/moose-lite?variant=42127948382277 https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-moose-lite-3d-scanner-part-2",
+  "Exact US stock for Moose Lite Standard. The maker page exposed both Sold out and Add to cart text, the storefront search returned product-level availability, and the variant-specific check returned HTTP 429. B&H showed the Standard configuration as temporarily out of stock. Read 2026-12-21. https://store.3dmakerpro.com/products/moose-lite?variant=42127948382277 https://www.bhphotovideo.com/c/product/1959163-REG/3dmakerpro_moose_lite_3d_scanner.html/overview"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

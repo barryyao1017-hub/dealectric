@@ -1,0 +1,148 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited specifications, community investigation and OrcaSlicer thread cover the 65°C rating, the 2°C tolerance or M191 support. QIDI’s v2.1.3 firmware shows the missing sequence: PRINT_START clears any existing chamber target, heats and levels the bed, then requests chamber heat without waiting.",
+ "slug": "qidi-plus4-65c-chamber-wait-before-abs-printing",
+ "must": [
+  "QIDI Plus4",
+  "63°C sensor reading"
+ ],
+ "products": [],
+ "page": {
+  "title": "Does the printer wait for a 65°C chamber before printing ABS?",
+  "h1": "Does the printer wait for a 65°C chamber before printing ABS?",
+  "desc": "See when the QIDI Plus4 starts heating its chamber for ABS, why M191 can finish at 63°C, and what to check before the first layer.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> No. The QIDI Plus4’s stock v2.1.3 start routine requests 65°C chamber heat after bed leveling and continues without waiting. If your slicer adds M191 S65, that command can finish at a 63°C sensor reading.</p>",
+  "columns": [
+   [
+    "chamber",
+    "Chamber heat and startup"
+   ],
+   [
+    "build",
+    "Rated build volume"
+   ],
+   [
+    "bed",
+    "Max bed temperature"
+   ],
+   [
+    "dispatch",
+    "US stock and dispatch"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-plus4",
+    "model": "QIDI Plus4 + 1 spool",
+    "cells": {
+     "chamber": "65°C active, 400 W. Stock v2.1.3 requests heat after leveling. Separate M191 can finish at 63°C.",
+     "build": "305 × 305 × 280 mm",
+     "bed": "120°C",
+     "dispatch": "In stock, 1–3 business days after processing"
+    }
+   },
+   {
+    "brand": "Anycubic",
+    "model": "Kobra S1 Max, printer only",
+    "url": "https://us.anycubic3d.com/products/kobra-s1-max",
+    "amazon_url": "https://www.amazon.com/dp/B0GSN2JK49",
+    "cells": {
+     "chamber": "65°C active, built-in chamber heater",
+     "build": "350 × 350 × 350 mm",
+     "bed": "120°C",
+     "dispatch": "Orderable, estimated dispatch within 24 hours",
+     "price": "$649 (maker, 2026-12-21)"
+    }
+   },
+   {
+    "slug": "qidi-plus5",
+    "model": "QIDI Plus5 Standard",
+    "cells": {
+     "chamber": "65°C active, separate 550 W chamber heater",
+     "build": "320 × 320 × 300 mm",
+     "bed": "120°C",
+     "dispatch": "In stock, within 3 business days after processing"
+    }
+   },
+   {
+    "slug": "qidi-max4",
+    "model": "QIDI Max4 Standard with Polar Cooler",
+    "cells": {
+     "chamber": "65°C active, separate 500 W PTC chamber heater",
+     "build": "390 × 390 × 340 mm",
+     "bed": "120°C",
+     "dispatch": "In stock, printer in 1–3 business days after processing. Cooler ships separately within a month."
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>Active chamber heating helps keep large ABS parts warm as they print. Check the maker’s chamber rating for the heater’s ceiling and the firmware or exported G-code for when the printer starts waiting.</p><p>The QIDI Plus4 is the pick if your part fits its build area and you can verify the chamber temperature before the first layer. QIDI lists the Plus4 with one spool (PLUS4001+PLAMHS) at {price:qidi-plus4}. DEALCTRIC5 brought it to {after:qidi-plus4} in Dealectric’s December 20, 2026 cart test.</p><ul><li>Plus4 chamber wait with M191 S65: 65°C − 2°C = 63°C at the built-in sensor.</li><li>Kobra S1 Max over Plus4: 350 mm − 305 mm = 45 mm more rated room along each horizontal axis at the same US maker price before codes.</li><li>Plus5 over Plus4: 320 mm − 305 mm = 15 mm more rated room along each horizontal axis.</li></ul><table><thead><tr><th>What you need</th><th>Which fits</th></tr></thead><tbody><tr><td>ABS parts that fit the Plus4</td><td>QIDI Plus4. Ron Burke of GamingTrend reported that its chamber held around 65°C in his test. Check the first-layer temperature separately.</td></tr><tr><td>More build room at the same maker price</td><td>Anycubic Kobra S1 Max, with a rated 350 mm on all three axes.</td></tr><tr><td>A step up in build area within QIDI</td><td>Plus5 Standard (PLUS5001), {price:qidi-plus5} at QIDI and {after:qidi-plus5} with DEALCTRIC5 in Dealectric’s December 18, 2026 cart test.</td></tr><tr><td>Widest rated bed in this comparison</td><td>QIDI Max4, with 390 mm on both horizontal axes.</td></tr></tbody></table><p>Check the part’s orientation, supports and brim in the slicer before buying for a tight fit. QIDI’s US Christmas sale lists the Plus5 and Max4 offers through December 27, 2026. Dealectric does not test units.</p><h2>When the Plus4 starts heating the chamber</h2><p>On stock v2.1.3, <code>PRINT_START</code> clears the chamber target with <code>M141 S0</code>. It waits for the bed with <code>M190</code>, levels and probes it, then brings the nozzle to temperature. Near the end it calls <code>M141</code> to set the requested chamber target and moves on.</p><p>Check the exported start G-code for <code>M191</code> and where it appears. OrcaSlicer can insert it before the machine’s start G-code when chamber control is enabled for the printer and filament. A wait there can finish at 63°C, and the Plus4’s <code>PRINT_START</code> then clears the heater target again until setup finishes.</p><p>If your ABS job needs 65°C at the first layer, preheat and verify the air temperature near the part before it starts. In one Plus4 Community Wiki warm-up test with a 60°C target, an independent probe read about 45°C when the printer’s sensor read about 58°C. QIDI’s ABS guide suggests letting the bed and chamber reach the filament’s working temperatures, then giving a large part another 10–15 minutes of preheat.</p><h2>Not recommended</h2><p>Skip the Creality K2 Plus if your job calls for 65°C chamber heat. Creality rates its active chamber at 60°C, which is 65°C − 60°C = 5°C short.</p>",
+  "sources": [
+   [
+    "QIDI stock Plus4 v2.1.3 firmware. PRINT_START clears the chamber target and requests heat after leveling and nozzle warm-up. M191 waits for the capped target minus 2°C. Read 2026-12-21.",
+    "https://github.com/QIDITECH/QIDI_PLUS4/blob/Plus4_v2.1.3/config/gcode_macro.cfg"
+   ],
+   [
+    "OrcaSlicer documentation. Enabling chamber temperature control for the printer and filament can insert M191 before the machine start G-code. Read 2026-12-21.",
+    "https://github.com/OrcaSlicer/OrcaSlicer/wiki/printer_basic_information_accessory"
+   ],
+   [
+    "QIDI Plus4 specifications. Rated build volume, 120°C bed and 400 W active chamber heater rated up to 65°C. Read 2026-12-21.",
+    "https://us.qidi3d.com/pages/qidi-plus-4-techspecs"
+   ],
+   [
+    "QIDI US Plus4 listing. The PLUS4001+PLAMHS variant was $649 and in stock, with dispatch in 1–3 business days after processing. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus4-3d-printer"
+   ],
+   [
+    "Anycubic US printer-only listing. The no-filament configuration was $649 and orderable, with estimated dispatch within 24 hours. The maker lists 350 × 350 × 350 mm, a 120°C bed and 65°C active chamber heat. Read 2026-12-21.",
+    "https://us.anycubic3d.com/products/kobra-s1-max"
+   ],
+   [
+    "Amazon US printer-only Kobra S1 Max listing. The ASIN checker returned the matching title. Read 2026-12-21.",
+    "https://www.amazon.com/dp/B0GSN2JK49"
+   ],
+   [
+    "QIDI US Plus5 listing. The PLUS5001 Standard variant was $699 and in stock, with dispatch within three business days after processing. Build volume, bed rating and 550 W chamber-heater specification. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus5"
+   ],
+   [
+    "QIDI US Max4 listing. The MAX4001+KT01 Standard variant was $1,049 and in stock. Build volume, bed rating, 500 W chamber heater and separate cooler dispatch. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/max4"
+   ],
+   [
+    "QIDI’s US Christmas sale lists the Plus5 and Max4 offers and a December 27, 2026 end date. Read 2026-12-21.",
+    "https://us.qidi3d.com/pages/christmas-sale-2026"
+   ],
+   [
+    "GamingTrend’s Ron Burke reported that the Plus4 chamber held around 65°C in his hands-on test. Read 2026-12-21.",
+    "https://gamingtrend.com/reviews/qidi-plus4-3d-printer-review-incredibly-easy-fantastic-results/"
+   ],
+   [
+    "Plus4 Community Wiki probe test. The stock sensor’s position in the heater airflow explains the higher reading during warm-up. Read 2026-12-21.",
+    "https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-investigation/README.md"
+   ],
+   [
+    "QIDI’s ABS printing guide explains the effect of chamber heat on warping and recommends a 10–15 minute heat soak after reaching temperature for large parts. Read 2026-12-21.",
+    "https://qidi3d.com/blogs/news/abs-3d-printing-success-guide"
+   ],
+   [
+    "Creality rates the K2 Plus active chamber at up to 60°C. Read 2026-12-21.",
+    "https://store.creality.com/products/k2-pro-combo-3d-printer"
+   ]
+  ]
+ },
+ "unsourced": [
+  "The Amazon ASIN checker returned the printer-only title without a price on 2026-12-21. The comparison uses the opened Anycubic US store price. https://www.amazon.com/dp/B0GSN2JK49",
+  "The exact start G-code exported by the current QIDI Studio ABS preset. The public profile paths checked were inaccessible on 2026-12-21. The startup claim uses QIDI’s published v2.1.3 firmware, and the slicer example uses OrcaSlicer’s documentation. https://github.com/QIDITECH/QIDIStudio/tree/main/resources/profiles",
+  "A matched first-layer air-temperature test at a 65°C setpoint across all four models. The maker pages give chamber ratings, and the Plus4 Community Wiki’s independent warm-up run used a 60°C setpoint. Sources read 2026-12-21. https://github.com/qidi-community/Plus4-Wiki/blob/main/content/chamber-heater-investigation/README.md",
+  "An end date for the Plus4’s current US store price. Its product page showed $649 without an end date, and QIDI’s dated Christmas sale page did not list the Plus4. Read 2026-12-21. https://us.qidi3d.com/products/plus4-3d-printer https://us.qidi3d.com/pages/christmas-sale-2026"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

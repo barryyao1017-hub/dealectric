@@ -1,0 +1,157 @@
+{
+ "status": "ok",
+ "angle": "A",
+ "why_angle": "The cited QIDI specifications give the bed dimensions and the cutter exclusion. The OrcaSlicer profile supplies the coordinates for calculating what the cited pages leave out: a 311 mm strip and a 4.5 mm rightward offset that clears the cutter with the full brim drawn around the plate.",
+ "slug": "3d-printer-under-700-300-mm-pps-cf-plate",
+ "must": [
+  "QIDI Plus5",
+  "310 × 310 mm footprint"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which 3D printer under $700 fits a 300 mm PPS-CF plate with a 5 mm brim?",
+  "h1": "Which 3D printer under $700 can print a 300 mm square PPS-CF plate flat with a 5 mm brim?",
+  "desc": "The QIDI Plus5 fits the 310 × 310 mm footprint. See where to place the brim to clear the cutter and what the printer and PPS-CF spool cost.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The $699 QIDI Plus5 fits a 300 mm square PPS-CF plate flat with a 5 mm brim. Shift the 310 × 310 mm footprint 4.5 mm right of center on its 320 × 320 mm bed to clear the cutter zone. DEALCTRIC5 brought it to $664.05 in our 2026-12-18 cart test.</p>",
+  "columns": [
+   [
+    "footprint",
+    "310 × 310 mm footprint"
+   ],
+   [
+    "xy",
+    "Rated XY print area"
+   ],
+   [
+    "nozzle",
+    "Max nozzle temperature"
+   ],
+   [
+    "bed",
+    "Max bed temperature"
+   ],
+   [
+    "chamber",
+    "Active chamber maximum"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "qidi-plus5",
+    "model": "QIDI Plus5 Standard",
+    "cells": {
+     "footprint": "Fits off-center with the cutter installed, by the published geometry",
+     "xy": "320 × 320 mm, with a 9 × 13 mm corner excluded",
+     "nozzle": "370 °C, bimetal",
+     "bed": "120 °C",
+     "chamber": "65 °C"
+    }
+   },
+   {
+    "slug": "qidi-plus5-combo",
+    "model": "QIDI Plus5 Combo Standard",
+    "cells": {
+     "footprint": "Same off-center fit as the Standard, with QIDI Box included",
+     "xy": "320 × 320 mm, with a 9 × 13 mm corner excluded",
+     "nozzle": "370 °C, bimetal",
+     "bed": "120 °C",
+     "chamber": "65 °C"
+    }
+   },
+   {
+    "slug": "creality-k2-plus",
+    "model": "Creality K2 Plus without CFS",
+    "cells": {
+     "footprint": "Fits on rated XY, with PPS-CF from an external spool",
+     "xy": "350 × 350 mm",
+     "nozzle": "350 °C, hardened steel tip",
+     "bed": "120 °C",
+     "chamber": "60 °C"
+    }
+   },
+   {
+    "slug": "qidi-max4",
+    "model": "QIDI Max4 Standard with Polar Cooler",
+    "cells": {
+     "footprint": "Fits on rated XY, with 40 mm nominal clearance per side when centered",
+     "xy": "390 × 390 mm",
+     "nozzle": "370 °C, hardened bimetal",
+     "bed": "120 °C",
+     "chamber": "65 °C"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>For a one-piece PPS-CF plate printed flat, the brim must fit inside the usable first-layer area. Compare the maker’s rated XY dimensions with the full footprint, then check the sliced first layer for overlaps with any excluded zones.</p><p>The Plus5 Standard (SKU PLUS5001) was in stock at QIDI’s US store on 2026-12-21, with dispatch within three business days after processing. Its advertised regular price is above $700. QIDI lists December 27, 2026 as the end of the Christmas sale. A 750 g spool of QIDI PPS-CF brings the printer-and-filament subtotal to $803.99 before codes, taxes or drying equipment ({price:qidi-plus5} + $104.99).</p><ul><li><strong>Footprint per axis</strong> — 300 + 5 + 5 = 310 mm.</li><li><strong>Plus5 with the cutter installed</strong> — 320 − 9 = 311 mm to the right of the cutter zone.</li><li><strong>Plus5 rightward shift</strong> — A centered brim starts 5 mm from the left edge. Moving it 4.5 mm right puts its left edge at 5 + 4.5 = 9.5 mm and its right edge at 9.5 + 310 = 319.5 mm.</li><li><strong>Max4 nominal margin</strong> — (390 − 310) ÷ 2 = 40 mm per side.</li></ul><table><thead><tr><th>If you need</th><th>Which fits</th></tr></thead><tbody><tr><td>This plate with a printer budget under $700</td><td>Plus5 Standard. Check the offset with the actual brim in the slicer.</td></tr><tr><td>More room around the plate on a QIDI printer</td><td>Max4, at {price:qidi-max4} from QIDI.</td></tr><tr><td>A lower-cost QIDI for smaller PPS-CF parts</td><td>Q2, at {price:qidi-q2} from QIDI, with a 270 × 270 mm rated XY print area.</td></tr></tbody></table><h2>How to place the brim and print with PPS-CF</h2><p>With the cutter installed, the nominal 4.5 mm shift leaves 0.5 mm between the brim and the excluded corner on one side and 0.5 mm to the bed edge on the other. Keep the sides parallel to the bed and inspect the generated first layer, including the actual brim and any purge line. If the offset fails the preview, QIDI specifies removing the cutter for full-plate printing. With the full-plate setup, (320 − 310) ÷ 2 leaves 5 mm per side on a centered print.</p><p>Tom’s Hardware’s Denise Bertacchi printed a QIDI PPS-CF sanding block on the Plus5 at 350 °C nozzle, 100 °C bed and a 65 °C chamber setting, with no visible warping. Dealectric does not test printers. The sanding-block result demonstrates the material on this machine, while flatness over a 300 mm square remains unmeasured.</p><p>The stock 0.4 mm bimetal nozzle is on QIDI’s compatibility list for this spool. QIDI specifies 100–140 °C for 8–12 hours in a forced-air drying oven. The optional QIDI Box can feed the filament after drying, and its 65 °C heater falls 100 − 65 = 35 °C below QIDI’s minimum for initial drying.</p><h2>Not recommended</h2><p>Skip the Plus4 for this plate. QIDI lists PPS-CF support, but its 305 × 305 mm print area falls 310 − 305 = 5 mm short on each axis. QIDI also lists the 325 × 325 mm X-Max 3 as discontinued.</p>",
+  "sources": [
+   [
+    "Plus5 Standard SKU PLUS5001 at $699, stock, dispatch, PPS-CF support and maker-rated hardware. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus5"
+   ],
+   [
+    "Plus5 printable dimensions, stock 0.4 mm bimetal nozzle, 9 × 13 mm cutter exclusion and full-plate printing after cutter removal. Basis for the footprint and clearance arithmetic. Read 2026-12-21.",
+    "https://us.qidi3d.com/pages/qidi-plus5-techspecs"
+   ],
+   [
+    "OrcaSlicer Plus5 0.4 mm profile. Printable XY spans 0 to 320 mm and the excluded corner spans X 0 to 9 mm and Y 0 to 13 mm. Basis for the 311 mm strip and 4.5 mm placement calculation. Read 2026-12-21.",
+    "https://github.com/OrcaSlicer/OrcaSlicer/blob/main/resources/profiles/Qidi/machine/Qidi%20X-Plus%205%200.4%20nozzle.json"
+   ],
+   [
+    "QIDI Christmas sale lists the Plus5 at $699 against $749 and gives December 27, 2026 as the sale end date. Read 2026-12-21.",
+    "https://us.qidi3d.com/pages/christmas-sale-2026"
+   ],
+   [
+    "Plus5 Combo Standard SKU PLUS5001+PLUS5BOX001 at $849, in stock with the same build dimensions and heating limits. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus5?variant=52704701120832"
+   ],
+   [
+    "Max4 Standard with Polar Cooler at $1,049, in stock, with a 390 × 390 mm rated XY area, hardened bimetal nozzle and maker-listed PPS-CF support. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/max4"
+   ],
+   [
+    "Creality K2 Plus printer-only offer at $899 with Add to Cart available. The displayed December 17–19 shipping estimate had passed by the read date. Read 2026-12-21.",
+    "https://store.creality.com/products/creality-k2-plus-3d-printer"
+   ],
+   [
+    "Creality’s K2 Plus dimensions, nozzle and heater limits, printer PPS-CF support, and separate original CFS supported-material list. Read 2026-12-21.",
+    "https://www.creality.com/products/creality-k2-plus-cfs-combo"
+   ],
+   [
+    "Plus4 with one spool at $649, in stock, with PPS-CF support and a 305 × 305 mm rated XY area. Basis for the 5 mm footprint shortfall. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/plus4-3d-printer"
+   ],
+   [
+    "Q2 Standard at $449 with 270 × 270 mm rated XY and maker-listed PPS-CF support. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/qidi-q2"
+   ],
+   [
+    "QIDI PPS-CF black 750 g spool at $104.99, compatible nozzle sizes and initial drying conditions. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/pps-cf-filament"
+   ],
+   [
+    "QIDI Box feed support for PPS-CF and maximum drying temperature of 65 °C. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/qidi-box"
+   ],
+   [
+    "Denise Bertacchi’s Plus5 sanding-block print with QIDI PPS-CF, reported temperature settings and visual warp observation. Read 2026-12-21.",
+    "https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review"
+   ],
+   [
+    "QIDI lists the X-Max 3 as discontinued and gives its 325 × 325 mm rated XY dimensions. Read 2026-12-21.",
+    "https://us.qidi3d.com/products/qidi-x-max-3"
+   ]
+  ]
+ },
+ "unsourced": [
+  "The supplied angle F report cuts off before its candidate rows. The table uses independently checked US listings for printers that fit the footprint, and the page covers the smaller QIDI models in the use table and exclusion section.",
+  "Checked QIDI’s Plus5 technical sheet, the OrcaSlicer profile and Denise Bertacchi’s review on 2026-12-21 for a sliced or printed 300 mm square PPS-CF plate with a continuous 5 mm brim and measured flatness. The placement is a geometric calculation and the review covers a sanding block. https://us.qidi3d.com/pages/qidi-plus5-techspecs | https://github.com/OrcaSlicer/OrcaSlicer/blob/main/resources/profiles/Qidi/machine/Qidi%20X-Plus%205%200.4%20nozzle.json | https://www.tomshardware.com/3d-printing/qidi-plus5-3d-printer-review",
+  "The exact Plus5 code price comes from the supplied 2026-12-18 same-SKU cart test. The public product page supports the $699 store price on 2026-12-21. https://us.qidi3d.com/products/plus5",
+  "Checked QIDI’s drying guidance and the West3D 120 °C Filament Toaster listing for an orderable dryer to include in the subtotal. West3D marked that model sold out on 2026-12-21. https://us.qidi3d.com/products/pps-cf-filament | https://west3d.com/products/west3d-filament-toaster-high-temperature-filament-dryer-for-all-filament-types"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
