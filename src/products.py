@@ -16179,6 +16179,23 @@ PRODUCTS = [
  "ship_notes": ['GardePro displayed Add to cart for this exact US/CA variant and listed free shipping on U.S. orders over $50, read 2026-12-21.'],
  "caveats": ['Remote access requires a powered hub and internet over Ethernet.', 'GardePro labels AI Smart Capture and recognition as beta.']},
 
+{"slug": 'gardepro-r3-2-0-pro-camera-only',
+ "brand": 'GardePro',
+ "program": 'awin:gardepro',
+ "category": 'trail-camera',
+ "name": 'GardePro R3 2.0 Pro Add-On Trail Camera',
+ "model": 'R3V2P-1P (US/CA, one camera, no accessories)',
+ "url": 'https://gardepro.com/products/gardepro-link-1-0-ai-3000ft-long-range-wifi-trail-camera?variant=53433881198881',
+ "price": 187.99,
+ "verified": '2026-12-21',
+ "specs": [('Offline recording', 'Standalone SD recording without a hub (GardePro)'), ('Local video', '4K (GardePro)'), ('Power', 'Rechargeable 7,800 mAh battery (GardePro)'), ('Remote access', 'Requires pairing to a separately supplied Link 1.0 Hub with Ethernet internet (GardePro)')],
+ "warranty": 'GardePro Shop gives the camera two years of coverage for defects under normal use.',
+ "returns": 'Request a return within 30 days of receipt. GardePro requires the item to be unused and in its original packaging, with proof of purchase.',
+ "summary": 'One R3 2.0 Pro for recording to an SD card at the cabin and joining an existing Link 1.0 Hub when internet is available.',
+ "fit": 'A shopper who wants the R3 2.0 Pro and already has a compatible hub for later remote access.',
+ "ship_notes": ['The exact US/CA camera-only variant showed Add to cart on 2026-12-21.', 'GardePro listed free US shipping on orders over $50 and a 10–15 business day delivery estimate for R3 2.0 Pro cameras shipping from its China warehouse, read 2026-12-21.'],
+ "caveats": ['SD card and Link 1.0 Hub sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
