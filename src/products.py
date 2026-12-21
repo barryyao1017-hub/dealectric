@@ -16505,6 +16505,23 @@ PRODUCTS = [
  "ship_notes": ['Birdfy’s US catalog showed variant 51587676602648 available on 2026-12-22. The US listing offered free shipping and showed estimated delivery December 25–29, 2026.'],
  "caveats": ['Birdfy’s store materials table lists PC and ABS. Its support specifications list iron, stainless steel and ABS, and the product FAQ specifically identifies the housing as metal.']},
 
+{"slug": 'birdfy-feeder-bamboo-a-pro',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Bamboo A Pro Smart Bird Feeder with Dual-Lens Camera',
+ "model": 'Feeder Bamboo A Pro, standard US kit',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-bamboo-a-pro',
+ "price": 299.99,
+ "verified": '2026-12-22',
+ "specs": [('Seed guard', 'Bamboo A Pro metal seed guard included'), ('Camera', 'One dual-lens camera with a tracking portrait lens and fixed wide view'), ('Standard recording', '1536 × 1536 at 20 fps and 1440 × 1080 at 30 fps, per Birdfy support'), ('Bird ID', 'Automatic species ID included for life'), ('Wi-Fi', '2.4 GHz, per Birdfy support')],
+ "warranty": '2 years',
+ "returns": '30 days from receipt under Birdfy’s standard policy. The buyer pays return shipping for non-defective items.',
+ "summary": 'A bamboo feeder with a wide view, a tracking portrait view, and its own metal seed guard in the box.',
+ "fit": 'For shoppers who want a bamboo housing and two views from one camera. The Feeder 2 Series replacement guard is made for a different mount.',
+ "ship_notes": ['Orderable on Birdfy’s US store on 2026-12-22, with estimated delivery December 25–29.'],
+ "caveats": ['Birdfy’s US listing gives conflicting seed-capacity and solar-panel specifications. Those figures are omitted.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
