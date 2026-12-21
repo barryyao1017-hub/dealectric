@@ -15441,6 +15441,24 @@ PRODUCTS = [
  "ship_notes": ['The 0.8 mm option was also in stock. The 0.6 mm option was sold out, with no restock date posted (2026-12-21).', 'QIDI’s US shipping policy lists 3–10 business days for delivery in the contiguous US and free accessory shipping on purchases over $39.99. Remote-area rates differ (2026-12-21).', 'QIDI says accessories may ship from a local warehouse or from China. A printer and accessories in the same order can arrive in separate parcels (2026-12-21).'],
  "caveats": ['The pack contains the nozzle only. The complete hotend and heater assembly are separate.', 'The Plus4 and Max4 require their own nozzles because their hotend designs and nozzle lengths differ.', 'QIDI recommends dedicating a nozzle to one filament type. Switching between materials with widely different printing temperatures can cause clogs.']},
 
+{"slug": 'qidi-pps-cf-filament',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI PPS-CF Filament, Black, 750 g',
+ "model": 'PPS-CF',
+ "url": 'https://us.qidi3d.com/products/pps-cf-filament',
+ "price": 104.99,
+ "list_price": 129.99,
+ "verified": '2026-12-21',
+ "specs": [('Included', 'One 750 g spool of black carbon fiber-reinforced polyphenylene sulfide (PPS-CF), 1.75 mm filament'), ('Nozzle temperature', '310–350 °C'), ('Nozzle options', 'Hardened steel or bimetal, in 0.4, 0.6 or 0.8 mm'), ('Initial drying', '100–140 °C for 8–12 hours in a forced-air drying oven'), ('Humidity during printing and storage', 'Below 20% relative humidity in a sealed container with desiccant'), ('Feeder compatibility', 'The optional four-slot QIDI Box accepts PPS-CF and heats to 65 °C to help keep the pre-dried spool dry while feeding'), ('Bed and print speed', '100 °C bed with adhesive and 30–100 mm/s print speed on the spool listing'), ('Print chamber', "QIDI's PPS-CF guide recommends active chamber heating at 60–65 °C"), ('Example printer setup', 'QIDI Q2 has a 270 × 270 × 256 mm build volume, an actively heated chamber up to 65 °C and one 0.4 mm bimetal nozzle rated to 370 °C'), ('U.S. setup prices', '$104.99 for the spool, $449 for the QIDI Q2 and $228 for the optional QIDI Box when bought separately, as listed on 2026-12-21')],
+ "warranty": "QIDI's U.S. warranty statement classifies filament as a consumable and excludes it from warranty coverage (read 2026-12-21).",
+ "returns": "QIDI's U.S. policies allow eligible returns within 14 days of receipt. For a change-of-mind return, the buyer should keep the spool unopened, retain the original packaging, contact QIDI support and pay return shipping. QIDI covers return shipping for defects, transit damage or an incorrect item (read 2026-12-21).",
+ "summary": "QIDI PPS-CF is a black carbon fiber-reinforced filament for stiff parts exposed to heat or chemicals. QIDI specifies a 310–350 °C nozzle and 8–12 hours of initial drying at 100–140 °C, with the optional 65 °C QIDI Box serving to maintain dry feed during printing. Igor Gaspar of My Tech Fun printed his main QIDI PPS-CF test specimens at 340 °C and ran a separate trial at 370 °C, above QIDI's listed range.",
+ "fit": 'It suits experienced users making heat- or chemical-resistant fixtures and housings who already have a compatible high-temperature printer and a way to dry the spool before use. Shoppers who mainly want to print small PLA or PETG models can choose the Bambu Lab A1 mini and use those materials.',
+ "ship_notes": ['QIDI says this filament has yet to reach every local warehouse. Its listing describes free shipping when the China option is selected, with any import duties and taxes paid by the buyer (read 2026-12-21).', "QIDI's U.S. shipping policy gives a general processing time of 1–2 working days and standard delivery of 3–10 business days. The spool qualifies for free standard shipping in the contiguous 48 states under the policy's $39.99 threshold. Remote destinations have separate rates (read 2026-12-21).", 'A printer and filament ordered together may ship in separate parcels from different warehouses (read 2026-12-21).'],
+ "caveats": ['The listing is for the spool alone. A compatible printer, initial drying equipment, bed adhesive and optional QIDI Box are separate.', 'QIDI rules out 0.2 mm nozzles and advises against stainless steel, brass and copper-plated nozzles for this blend. QIDI also warns that drying above 160 °C can damage the spool.', 'On a QIDI Q2 with the Box, automatic color changes share one nozzle and flush out the previous filament between colors.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
