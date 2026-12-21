@@ -15230,6 +15230,23 @@ PRODUCTS = [
  "ship_notes": ['BLUETTI says orders placed from Dec 13, 2026 Pacific time onward will dispatch in purchase order. Read 2026-12-21.', 'The station and panel ship in separate parcels. BLUETTI lists free shipping. Read 2026-12-21.', 'BLUETTI’s US shipping policy excludes Alaska, Hawaii, Puerto Rico, the U.S. Virgin Islands, Guam, and Majuro. Read 2026-12-21.'],
  "caveats": ['Combined AC and DC output is capped at 1,600 W. Power Lifting mode supports compatible resistive appliances rated up to 3,000 W while the station still delivers up to 1,500 W of actual AC output.', 'The Anderson port supplies 12 V DC only. RV shore-power hookups require AC.', 'The station is IP20 and BLUETTI specifies a charging temperature of 32–104°F.', 'The box includes the station, one 200 W panel, wall, car and solar charging cables, one Anderson connector, two Anderson terminals, and a quick-start guide. Charger 2 and the solar parallel cable are sold separately.']},
 
+{"slug": 'bluetti-elite-200-mini-2x200w-solar-kit',
+ "brand": 'BLUETTI',
+ "program": 'awin:bluetti_us',
+ "category": 'solar-kit',
+ "name": 'BLUETTI Elite 200 mini + 2 × 200 W Solar Panel Kit',
+ "model": 'Elite 200 mini + 2 × 200 W',
+ "url": 'https://www.bluettipower.com/products/elite-200-mini-2-200w?variant=51406431125723',
+ "price": 1549,
+ "verified": '2026-12-21',
+ "specs": [('US variant', '51406431125723'), ('Battery', '2,009.6 Wh LiFePO₄'), ('DC outputs', 'Anderson rated 30 A and car socket rated 10 A, with 30 A shared. Both switch between 12.5 V and 13.5 V in the app.'), ('Solar input', 'XT60, 12–60 V open circuit, 25 A and 1,000 W maximum'), ('In the box', 'Two 200 W panels, two solar charging cables, one Anderson connector housing and two terminals')],
+ "warranty": '3 years for the station, per Tyson Matanich',
+ "returns": 'BLUETTI US accepts complete, unused items in their original packaging within 30 days of purchase. Shipping charges apply to voluntary returns.',
+ "summary": 'This kit combines the Elite 200 mini’s 13.5 V setting with 400 W of included solar panels.',
+ "fit": 'For a shopper who wants the 13.5 V setting and faster solar refills than the one-panel bundle.',
+ "ship_notes": ['2026-12-21 BLUETTI US preorder. The kit page shows dispatch starting January 18 for orders placed on or after December 13 PST and says components ship separately.', '2026-12-21 BLUETTI US lists January 25 as the expected dispatch for standalone 200 W panel orders placed on or after December 14 PST. The same page also shows a conflicting late-July shipping notice.'],
+ "caveats": ['Select 13.5 V in the app’s Advanced Settings for the CFX3 25 on High.', 'Check the delivered panels’ cold open-circuit voltage against the station’s 60 V input limit before connecting them in series.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
