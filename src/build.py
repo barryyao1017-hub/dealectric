@@ -1030,11 +1030,26 @@ def best_offer(p):
     return c, s, after, (t["date"] if t else None)
 
 
+def auto_cart_test(c, p):
+    """The latest passing cart test of c on p, at today's price, whose cart total is below the price minus the code's own
+    line: the store took an automatic discount as well (LiTime's Christmas Power Sale, Zowietek's TFU8UWE5, 12-21).
+    None otherwise."""
+    t = last_test(c, p)
+    if (t and t["product"] == p["slug"] and t.get("qty", 1) == 1 and t.get("paid_total") is not None
+            and abs(t["subtotal"] - p["price"]) < 0.005 and t["paid_total"] < round(t["subtotal"] - t["discount"], 2) - 0.005):
+        return t
+    return None
+
+
 def passed_line(c, s, p):
     """'the store accepted the code and took $X off this product at $P.' When the store's price moved after the last
     passing test on this product (2026-11-21: BLUETTI raised the sold-out Apex 300 bundles, which the cart can no longer
     test), the sentence quotes the test's own figures and says the saving shown is the terms worked out on today's price."""
     t = last_test(c, p)
+    ta = auto_cart_test(c, p)
+    if ta:   # audit 12-21: "took $90 off this product at $999.99" when the code came off the store's $900.00 sale price
+        return (f'the store accepted the code and took {money(ta["discount"])} off this product on top of the store\'s automatic '
+                f'discount ({money(ta["subtotal"])} before any discount), for a cart total of {money(ta["paid_total"])}.')
     if t and t["product"] == p["slug"] and t.get("qty", 1) == 1 and abs(t["subtotal"] - p["price"]) >= 0.005:
         return (f'the store accepted the code and took {money(t["discount"])} off this product at {money(t["subtotal"])}, its price that day; '
                 f'{money(s)} is the same terms worked out on the current {money(p["price"])}.')
@@ -1545,8 +1560,23 @@ def offer_block(p, net, prog, url):
         exp = f' Expires {c["expires"]}.' if c.get("expires") else ""
         head = f'<h2 style="margin-top:0">{code_word(c)} {html.escape(c["code"])}: {money(s)} off at {b}</h2>'
         excl = f' Exclusive to {SITE["brand"]}: {b} issued it to {SITE["brand"]} only.' if is_exclusive(c) else ""
+        saving = (f'<p><strong>Saving on this product:</strong> {money(s)}. Store price {price}{was}, verified {verified_on(p)}; '
+                  f'<strong>{money(after)} after the code</strong> at {b}\'s official US store.</p>')
+        ta = auto_cart_test(c, p)
+        if ta:   # audit 12-21 (LiTime, Zowietek): "Saving $90. Store price $999.99; $810 after the code" did not add up
+            base = ta.get("no_code_total")
+            if base is not None and base < p["price"] - 0.005 and base > after + 0.005:
+                net = round(base - after, 2)
+                saving = (f'<p><strong>Saving on this product:</strong> {money(net)} below the store\'s own {money(base)} checkout total. '
+                          f'Store price {price}{was}, verified {verified_on(p)}; the store\'s automatic discounts bring it to {money(base)} '
+                          f'in the cart with no code, and <strong>{money(after)} with the code</strong> at {b}\'s official US store'
+                          + (f' (the code takes {money(s)} but replaces part of the automatic discount)' if net < s - 0.005 else '') + '.</p>')
+            else:
+                saving = (f'<p><strong>Saving on this product:</strong> {money(s)} from the code. Store price {price}{was}, verified {verified_on(p)}; '
+                          f'with the store\'s automatic discounts also taken off in the cart, <strong>{money(after)} after the code</strong> '
+                          f'at {b}\'s official US store.</p>')
         lines = (f'<p><strong>Code:</strong> <code>{html.escape(c["code"])}</code> — {html.escape(c["terms"])}.{exp}{excl}</p>'
-                 f'<p><strong>Saving on this product:</strong> {money(s)}. Store price {price}{was}, verified {verified_on(p)}; <strong>{money(after)} after the code</strong> at {b}\'s official US store.</p>'
+                 + saving
                  + (f'<p><strong>Not yet cart-tested on this product:</strong> the code passed in {b}\'s cart {html.escape(elsewhere(p, borrowed_test(p, c)))}; '
                     f'{money(s)} is its stated terms worked out on this product\'s {money(p["price"])}, and the daily test will check it here. '
                     if borrowed_test(p, c) else
