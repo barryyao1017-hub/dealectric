@@ -16230,6 +16230,23 @@ PRODUCTS = [
  "ship_notes": ['2026-12-21. Enabot’s store search listed the model as available.', '2026-12-21. Enabot lists free US shipping for main units and estimates 5–15 days. https://store.enabot.com/policies/shipping-policy'],
  "caveats": ['Enabot rates doorway obstacles up to 10 mm.']},
 
+{"slug": 'evdance-flux-12-16a-nacs-etl-wifi',
+ "brand": 'EVDANCE',
+ "program": 'awin:evdance',
+ "category": 'ev-charger',
+ "name": 'EVDANCE Flux Level 1 & 2 NACS Portable EV Charger, 12/16 A, ETL Listed / Wi-Fi Enabled',
+ "model": 'Flux 12/16 A NACS, ETL Listed / Wifi-Enabled',
+ "url": 'https://www.evdances.com/products/evdance-flux-level-1-nema-5-15-plug-12a-nacs-portable-ev-charger',
+ "price": 139.95,
+ "verified": '2026-12-21',
+ "specs": [('Vehicle connector', 'Native NACS'), ('240 V wall connection', 'Direct NEMA 6-20 plug, up to 16 A'), ('120 V wall connection', 'Included NEMA 5-15 adapter, up to 12 A'), ('Current settings', '8, 10, 12 or 16 A'), ('Cable', '25 ft advertised'), ('Safety listing', 'ETL Listed, per EVDANCE for this selection')],
+ "warranty": '1 year, per the US product page read 2026-12-21.',
+ "returns": "30 days from receipt, subject to the conditions in EVDANCE's US refund policy, read 2026-12-21.",
+ "summary": 'Portable NACS charger with a direct 6-20 plug and an included household-outlet adapter.',
+ "fit": 'For a compatible NACS vehicle using a suitable 6-20 outlet or a 5-15 outlet for backup charging. EVDANCE specifies a dedicated 20 A circuit.',
+ "ship_notes": ['The selected ETL Listed / Wifi-Enabled version showed Add to cart on 2026-12-21. EVDANCE advertised dispatch in 1–2 working days.'],
+ "caveats": ['EVDANCE directs the user to select a current that suits the outlet and circuit before connecting the vehicle.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
