@@ -15990,6 +15990,23 @@ PRODUCTS = [
  "ship_notes": ['Orderable at Bambu Lab US on 2026-12-21.'],
  "caveats": ['A ninth 1.75 mm path requires replacing the factory 2.85 mm PrintTool.']},
 
+{"slug": 'bambu-lab-a2l-combo',
+ "brand": 'Bambu Lab',
+ "program": 'awin:bambulab',
+ "category": '3d-printer',
+ "name": 'Bambu Lab A2L Combo with AMS lite',
+ "model": 'A2L Combo',
+ "url": 'https://us.store.bambulab.com/products/a2l?skr=yes&id=736733711756750856',
+ "price": 519,
+ "verified": '2026-12-21',
+ "specs": [('US variant', 'A2L Combo, variant 736733711756750856'), ('Build volume', '330 × 320 × 325 mm'), ('Nozzle paths', 'One physical nozzle'), ('Included color feeder', 'AMS lite')],
+ "warranty": 'Bambu Lab advertises a two-year printer warranty on official-store purchases, subject to its warranty terms.',
+ "returns": 'The US listing advertises 30-day returns, subject to the store policy.',
+ "summary": 'A large open-frame printer with an included AMS lite feeder.',
+ "fit": 'The 290 mm sign and its brim fit on paper when both colors can share one nozzle.',
+ "ship_notes": ['Orderable on 2026-12-21. Bambu Lab listed dispatch from its US warehouse within 1–3 business days after order processing.'],
+ "caveats": ['The included AMS lite changes filament through one nozzle. Allow space for the bed to travel and for its cable to move freely.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
