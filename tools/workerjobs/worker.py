@@ -277,6 +277,9 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
         return subprocess.run(cmd, timeout=timeout, env=env, cwd=cwd, **kw)
     o = _parse(cmd)
     tier = tier or tier_for(o.get("model"))
+    no_claude = tier == "judge" and os.environ.get("DLX_JUDGE_NO_CLAUDE") == "1"   # Barry 12-21: judge jobs on Codex only, none on Claude
+    if no_claude:
+        engine = "auto"
     env = {**(env or os.environ)}
     job = JOBS / f"{dt.datetime.now():%Y-%m-%d}" / f"{dt.datetime.now():%H%M%S}-{(label or tier)[:40]}-{uuid.uuid4().hex[:6]}"
     job.mkdir(parents=True, exist_ok=True)
@@ -304,7 +307,7 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
     elif engine == "auto":
         tried.append("codex: out of usage")
     if r is None or r["is_error"]:
-        held = claude_held() if engine == "auto" else None
+        held = (claude_held() or ("judge jobs kept off Claude, DLX_JUDGE_NO_CLAUDE" if no_claude else None)) if engine == "auto" else None
         if held:
             tried.append(f"claude: held for the master ({held})")
             r = r if r and not r.get("limit") else {"engine": "none", "model": "", "is_error": True, "limit": True, "secs": 0,
