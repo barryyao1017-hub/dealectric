@@ -15281,6 +15281,23 @@ PRODUCTS = [
  "ship_notes": ['The standalone US product page displayed a stock notification button on 2026-12-21.'],
  "caveats": ['The US listing labels the ports PD 3.0 and the manual describes PD 3.1. The manual gives per-port output wattage and specifies 28 V at 5 A in its input table. [FOSSiBOT FDC300 manual, read 2026-12-21](https://cdn.shopify.com/s/files/1/0811/8386/7202/files/FDC300-User-Manual.pdf)']},
 
+{"slug": 'ecoflow-trail-300-dc-standalone',
+ "brand": 'EcoFlow',
+ "program": 'impact:ecoflow',
+ "category": 'power-station',
+ "name": 'EcoFlow TRAIL 300 DC Portable Power Station, 288 Wh',
+ "model": 'EF-TX-288 (288 Wh US store option 54553980043337)',
+ "url": 'https://us.ecoflow.com/products/trail-series?variant=54553980043337',
+ "price": 159,
+ "verified": '2026-12-21',
+ "specs": [('Battery', '288 Wh LiFePO₄'), ('USB-C output', '140 W max at 28 V × 5 A per USB-C port'), ('Total output', '300 W DC'), ('Startup', 'USB ports are ready from standby without a power-button press'), ('Weight', 'About 5.7 lb'), ('AC outlets', 'None')],
+ "warranty": '3 years',
+ "returns": 'Request an eligible direct-store return within 30 days of receipt.',
+ "summary": 'A 288 Wh portable power station with two individually rated 140 W USB-C ports ready to charge from standby.',
+ "fit": 'Button-free USB-C charging with more battery capacity than the TRAIL 200 DC.',
+ "ship_notes": ['2026-12-21. EcoFlow advertised the 288 Wh station option at 159 USD and marked it sold out. The series page gave no dispatch date.'],
+ "caveats": ['Each 140 W USB-C rating is a per-port maximum. All outputs share the 300 W total.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
