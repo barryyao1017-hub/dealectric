@@ -16025,6 +16025,24 @@ PRODUCTS = [
  "ship_notes": ['For regular US orders, 3DMakerpro typically processes orders in 1–2 business days and estimates delivery in 3–5 business days from a local warehouse or 7–14 business days from China. The policy lists free US shipping on orders over $150 and allows surcharges for remote addresses. Read 2026-12-21.', "The store's holiday promotion says delivery depends on location and availability and gives no Christmas delivery guarantee. Read 2026-12-21."],
  "caveats": ['Standard includes the S module, base, manual turntable, 65 W charger, data cable and USB-C-to-USB-A adapter. The Control Pad, tripod, scanning spray and additional modules are separate purchases.', '3DMakerpro says actual accuracy varies with scan conditions and surface finish. It recommends scanning spray for glossy, transparent, highly reflective or very smooth surfaces.', 'The S, M and L modules can be swapped between scans. The Control Pad supports Turtle modules only.']},
 
+{"slug": 'evdance-level-1-2-nema-6-20-16a-j1772-portable-ev-charger',
+ "brand": 'EVDANCE',
+ "program": 'awin:evdance',
+ "category": 'ev-charger',
+ "name": 'EVDANCE Level 1 & 2 NEMA 6-20 12/16 A J1772 Portable EV Charger',
+ "model": 'EV-ACS1601U',
+ "url": 'https://www.evdances.com/products/evdance-portable-tesla-level-1-ev-charger-110v-240v-16-amp-nema-5-15-6-20?variant=52928086835522',
+ "price": 139.95,
+ "list_price": 249.99,
+ "verified": '2026-12-21',
+ "specs": [('Vehicle connector', 'SAE J1772 for AC charging'), ('Level 1 output', 'Up to 12 A at 120 V (1.44 kW)'), ('Level 2 output', 'Up to 16 A at 240 V (3.84 kW)'), ('Outlet and circuit', 'NEMA 6-20 plug on a 20 A circuit, or the included NEMA 5-15 adapter on a 15 A circuit'), ('Current control', 'The outlet sets the maximum and the vehicle’s charging settings can lower the draw'), ('Cable', '25 ft'), ('Enclosure', 'IP66'), ('Safety listing', 'ETL listed, per EVDANCE'), ('Hardware price', '$139.95 before any outlet installation')],
+ "warranty": 'EVDANCE covers defects in materials and workmanship for one year. The purchase date starts coverage unless the original buyer reports first use within 30 days and first use occurred within six months of purchase. Policy read 2026-12-21.',
+ "returns": 'EVDANCE accepts eligible returns requested within 30 days of receipt. For buyer-error or change-of-mind returns, the buyer pays return postage and a 30% fee based on the amount paid after discounts. EVDANCE covers return postage for quality issues or incorrect items it shipped. Used items and items damaged by the buyer are ineligible. Policy read 2026-12-21.',
+ "summary": 'This portable J1772 charger supplies up to 16 A at 240 V through its NEMA 6-20 plug. The included NEMA 5-15 adapter lets it charge at up to 12 A on a standard 120 V outlet.',
+ "fit": 'It suits J1772 EV and plug-in hybrid drivers who want a travel or backup cord that also works on a dedicated 240 V NEMA 6-20 outlet. Drivers with a suitable four-prong NEMA 14-30 dryer outlet who need faster charging are better served by the EVDANCE Level 2 NEMA 14-30 24 A J1772 Portable EV Charger.',
+ "ship_notes": ['The product page advertises dispatch within 1–2 working days and estimates delivery in 3–5 business days. EVDANCE’s general U.S. shipping policy estimates 5–7 business days for delivery and says handling can take longer on weekends or holidays. Read 2026-12-21.', 'Shipping is free in the contiguous U.S. EVDANCE excludes Alaska, Hawaii, APO/FPO addresses, American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, the U.S. Virgin Islands and the U.S. Minor Outlying Islands. Read 2026-12-21.'],
+ "caveats": ['The box includes the charger, a NEMA 5-15 wall-outlet adapter, a carrying bag, two cable straps and the manual. Cars with a NACS inlet need a separate J1772-to-NACS AC adapter.', 'EVDANCE calls for a dedicated, properly grounded outlet. The vehicle can draw less than the charger’s rated maximum. The manual advises against use in severe weather or with a wet plug or submerged outlet.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
