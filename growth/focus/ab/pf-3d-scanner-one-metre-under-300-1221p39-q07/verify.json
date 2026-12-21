@@ -1,0 +1,192 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "E",
+  "why_angle": "The cited clamp review publishes the raw readings, and the saved answer summarizes the mean errors. Neither calls out that two printed bores had individual readings below their original means even though all three printed means were larger.",
+  "slug": "3d-scanner-accuracy-40-to-50-mm-holes",
+  "must": [
+   "Pick the 3DMakerpro Mole",
+   "0.05 mm, 0.06 mm and 0.11 mm larger"
+  ],
+  "products": [],
+  "page": {
+   "title": "3D Scanner Accuracy for 40–50 mm Holes After Printing",
+   "h1": "How accurate are 40–50 mm holes after 3D scanning and printing?",
+   "desc": "See how much three 40–50 mm holes changed in a scan-to-print test, how the individual readings varied, and what to measure before printing a close-fitting part.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Pick the 3DMakerpro Mole for scanning and 3D printing parts with 40–50 mm holes. In 3D Printing Industry’s independent test, the published rounded mean hole diameters came out 0.05 mm, 0.06 mm and 0.11 mm larger. Individual readings on two bores fell below the original means.</p>",
+   "columns": [
+    [
+     "evidence",
+     "Dimensional or fit evidence"
+    ],
+    [
+     "accuracy",
+     "Scan accuracy (maker)"
+    ],
+    [
+     "resolution",
+     "Resolution or point spacing (maker)"
+    ],
+    [
+     "object_size",
+     "Typical whole-part size (maker)"
+    ],
+    [
+     "connection",
+     "Computer connection in this kit"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "3dmakerpro-mole-3d-scanner",
+     "model": "3DMakerpro Mole Standard",
+     "cells": {
+      "evidence": "+0.05 to +0.11 mm on the three rounded mean printed bore diameters, 3D Printing Industry",
+      "accuracy": "0.05 mm",
+      "resolution": "0.10 mm resolution",
+      "object_size": "15–1,500 mm",
+      "connection": "USB to Windows or Mac"
+     }
+    },
+    {
+     "slug": "3dmakerpro-fox-3d-scanner",
+     "model": "3DMakerpro Fox",
+     "cells": {
+      "evidence": "Within 0.13 mm on controller mesh measurements versus calipers, Chris Hoffman",
+      "accuracy": "0.07 mm",
+      "resolution": "0.10 mm resolution",
+      "object_size": "40–1,200 mm",
+      "connection": "USB to Windows or Mac"
+     }
+    },
+    {
+     "slug": "3dmakerpro-moose-lite-3d-scanner",
+     "model": "3DMakerpro Moose Lite Standard",
+     "cells": {
+      "evidence": "Printed figurine compared visually with the original, Kerry Stevenson",
+      "accuracy": "0.05 mm",
+      "resolution": "0.10 mm resolution",
+      "object_size": "15–1,500 mm",
+      "connection": "USB to Windows or Mac"
+     }
+    },
+    {
+     "slug": "3dmakerpro-lynx-3d-scanner",
+     "model": "3DMakerpro Lynx Standard (US/CA)",
+     "cells": {
+      "evidence": "Printed trim fitted the gap in a side table, Andrew Sink",
+      "accuracy": "0.10 mm",
+      "resolution": "0.30 mm resolution",
+      "object_size": "100–2,000 mm",
+      "connection": "USB to Windows or Mac"
+     }
+    },
+    {
+     "slug": "creality-cr-scan-ferret-se",
+     "model": "Creality CR-Scan Ferret SE",
+     "cells": {
+      "evidence": "Creality publishes a scan accuracy rating for the SE",
+      "accuracy": "Up to 0.10 mm",
+      "resolution": "0.16 mm point spacing",
+      "object_size": "150–2,000 mm advertised range",
+      "connection": "USB to Windows or Mac"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>The 40–50 mm range refers to the insides of the three holes that Timur Kuznetsov’s team at 3D Printing Industry measured. Use the maker’s whole-part size range to check whether the scanner suits the part around those holes.</p><p>Each published mean uses five readings. Subtracting the review’s rounded original means from its rounded printed means gives:</p><ul><li>Left 50 mm hole: 49.98 − 49.87 = +0.11 mm.</li><li>Right 50 mm hole: 49.97 − 49.92 = +0.05 mm.</li><li>Medium 40 mm hole: 40.02 − 39.96 = +0.06 mm.</li></ul><p>The right hole had the closest mean and the widest spread among the five printed readings: 50.03 − 49.86 = 0.17 mm. Its smallest reading was 49.86 − 49.92 = −0.06 mm against the original mean. The medium hole also had a reading below its original mean: 39.93 − 39.96 = −0.03 mm. If a shaft has to pass through the hole, check the tight spots as well as the average.</p><table><thead><tr><th>What you’re making</th><th>How to check it</th></tr></thead><tbody><tr><td>Cover or loose-clearance prototype</td><td>Print the Mole mesh and check it against the mating part.</td></tr><tr><td>Bracket with a close-fitting pin or shaft</td><td>Measure the original bore and the mating piece, then rebuild the hole in CAD and print a short test section.</td></tr><tr><td>Bearing seat or press fit</td><td>Set the required fit in CAD and gauge the cooled test bore at several depths and angles before printing the full part.</td></tr></tbody></table><h2>From scanning a bore to printing it</h2><p>Kuznetsov’s team applied texture spray to a shiny metal motorcycle triple clamp and made three passes in Fine quality, Geometry mode. They compared the original with a single printed copy after processing the scan. The differences include the whole workflow, from capturing the bore walls to making the print. The five readings on each bore describe that copy. Repeat prints would be needed to estimate print-to-print variation.</p><p>The Mole Standard includes the power and data cables for a compatible Windows or Mac computer, and JMStudio exports STL. Inspect the mesh inside each hole before exporting. If part of the bore wall is missing or irregular, use the mesh to locate the bore and a caliper or bore gauge to set its dimensions in CAD. Print the test section in the final material, orientation and slicer profile. Once it cools, check the entrance and the rest of the bore before adjusting its diameter.</p><p>The Mole is the pick because Kuznetsov measured the same size of hole through to the printed part. Hoffman’s Fox numbers compare a mesh with calipers. Stevenson’s Moose Lite print and Sink’s Lynx repair show different kinds of fit evidence. 3DMakerpro lists December 30 at 10:00 UTC as the end of the Fox, Lynx and Moose Lite sales. Dealectric does not test units.</p><h2>Not recommended</h2><p>Keep the Mole’s 0.05 mm scanner rating out of the fit tolerance for the finished print. Use the measured original, the clearance the mating piece needs and a test print to size the bore. If the whole part is a metre long, leave out the Seal and Seal Lite. 3DMakerpro lists 300 mm as the typical upper limit for both.</p>",
+   "sources": [
+    [
+     "Timur Kuznetsov’s coated metal clamp test, scan settings, five original and printed readings per bore, and published means used for the calculations (read 2026-12-21)",
+     "https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/"
+    ],
+    [
+     "3DMakerpro Mole Standard US price, cable contents, scan specifications, object range and STL export (read 2026-12-21)",
+     "https://store.3dmakerpro.com/products/mole"
+    ],
+    [
+     "3DMakerpro Fox US price, specifications, computer workflow and sale end (read 2026-12-21)",
+     "https://store.3dmakerpro.com/products/fox"
+    ],
+    [
+     "Chris Hoffman’s Fox controller mesh measurements versus physical caliper readings (read 2026-12-21)",
+     "https://www.hoffman.engineering/blog/3dmakerpro-fox-hands-on-starter-scanner-that-cant-see-red/"
+    ],
+    [
+     "3DMakerpro Moose Lite Standard US price, specifications, computer workflow and sale end (read 2026-12-21)",
+     "https://store.3dmakerpro.com/products/moose-lite"
+    ],
+    [
+     "Kerry Stevenson’s Moose Lite scan and printed figurine comparison (read 2026-12-21)",
+     "https://www.fabbaloo.com/news/hands-on-with-the-3dmakerpro-moose-lite-3d-scanner-part-2"
+    ],
+    [
+     "3DMakerpro Lynx Standard US/CA price, specifications, computer workflow and sale end (read 2026-12-21)",
+     "https://store.3dmakerpro.com/products/lynx"
+    ],
+    [
+     "Andrew Sink’s Lynx scan-to-print fit check on a side-table trim piece (read 2026-12-21)",
+     "https://www.tomshardware.com/reviews/3dmakerpro-lynx-3d-scanner"
+    ],
+    [
+     "Creality Ferret SE US kit price (read 2026-12-21)",
+     "https://store.creality.com/products/cr-scan-ferret-se-3d-scanner"
+    ],
+    [
+     "Creality Ferret SE scan accuracy, point spacing, object range and wired computer support (read 2026-12-21)",
+     "https://store.creality.com/blogs/all/creality-3d-scanner-comparison"
+    ],
+    [
+     "Autodesk Fusion method for rebuilding a hole in a scan mesh with a dimensioned cylinder (read 2026-12-21)",
+     "https://www.autodesk.com/products/fusion-360/blog/working-with-imported-mesh-files-autodesk-fusion/"
+    ],
+    [
+     "MachinistCalcs test-print procedure for controlling material, orientation and slicer settings and checking bore size at multiple depths and directions (read 2026-12-21)",
+     "https://machinistcalcs.com/guides/hole-compensation/"
+    ],
+    [
+     "3DMakerpro Seal typical 300 mm object ceiling (read 2026-12-21)",
+     "https://store.3dmakerpro.com/products/seal"
+    ],
+    [
+     "3DMakerpro Seal Lite typical 300 mm object ceiling (read 2026-12-21)",
+     "https://store.3dmakerpro.com/products/seal-lite"
+    ]
+   ]
+  },
+  "unsourced": [
+   "The supplied angle reports end partway through E, before F. The five comparison rows use the overlapping shortlist in the supplied reports and US maker listings read on 2026-12-21.",
+   "Separate scanner-only bore error, a volumetric accuracy formula for the Mole, clamp bore depths, and copy-to-copy variation. Checked the US product page, the Mole hardware manual at https://wiki.3dmakerpro.com/en/3d-scanner/hardware/mole/manual.html and Kuznetsov’s review on 2026-12-21.",
+   "The printer model, print material, gauge and measurement positions for the motorcycle clamp. Checked Kuznetsov’s replication procedure and measurement table on 2026-12-21.",
+   "Variant-level stock counts. The product lookup returned HTTP 429 for 3DMakerpro and HTTP 404 for Creality on 2026-12-21. Opened US storefronts supplied the displayed kit prices."
+  ]
+ },
+ "checked": 54,
+ "changed": [
+  {
+   "where": "page.answer",
+   "was": "mean hole diameters came out 0.05 mm, 0.06 mm and 0.11 mm larger",
+   "now": "the published rounded mean hole diameters came out 0.05 mm, 0.06 mm and 0.11 mm larger",
+   "why": "The published means support all three differences. Recalculating the left bore from the raw readings gives 49.978 − 49.874 = 0.104 mm, while subtracting the published rounded means gives 49.98 − 49.87 = 0.11 mm. The qualification makes the calculation explicit. https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/ (read 2026-12-21)"
+  },
+  {
+   "where": "page.rows[0].cells.evidence",
+   "was": "+0.05 to +0.11 mm on the three mean printed bore diameters, 3D Printing Industry",
+   "now": "+0.05 to +0.11 mm on the three rounded mean printed bore diameters, 3D Printing Industry",
+   "why": "The upper endpoint depends on subtracting the published rounded means. https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/ (read 2026-12-21)"
+  },
+  {
+   "where": "page.after",
+   "was": "Center 40 mm hole / The center hole",
+   "now": "Medium 40 mm hole / The medium hole",
+   "why": "Kuznetsov’s measurement table identifies the third bore as the medium hole and gives no positional label for it. The accompanying photograph could not be independently retrieved through image search due to HTTP 429. https://3dprintingindustry.com/news/review-3dmakerpro-mole-3d-scanner-a-versatile-and-affordable-gateway-into-3d-scanning-223819/ (read 2026-12-21)"
+  }
+ ],
+ "removed": [],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
