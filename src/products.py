@@ -16366,6 +16366,23 @@ PRODUCTS = [
  "ship_notes": ['3D Touch 3.1 kit orderable at LONGER US on 2026-12-21.', 'LONGER quoted 1–3 business days for standard order processing after confirmation, excluding weekends and holidays. Read 2026-12-21.'],
  "caveats": ['Kit price covers the accessory only.', 'LONGER’s installation guide calls for the bracket that matches the printhead, a firmware update and manual Z-offset calibration.']},
 
+{"slug": 'longer-lk4-x',
+ "brand": 'LONGER',
+ "program": 'awin:longer',
+ "category": '3d-printer',
+ "name": 'LONGER LK4 X FDM 3D Printer',
+ "model": 'LK4 X',
+ "url": 'https://www.longer.net/products/lk4-x-fdm-3d-printer',
+ "price": 279.99,
+ "verified": '2026-12-21',
+ "specs": [('US variant', 'LK4 X with Ship to set to US'), ('Build volume', '220 × 220 × 250 mm, per LONGER'), ('Stock bed leveling', 'Automatic, per LONGER'), ('50 mm-wide flat strip limit', '247.0 mm long with 5 mm clear at each bed edge, calculated from the advertised build area')],
+ "warranty": 'LONGER covers major parts for 12 months and listed wear parts for 3 months from receipt, subject to its warranty terms.',
+ "returns": 'Eligible returns within 30 days of delivery. LONGER requires the original receipt and charges a service fee.',
+ "summary": 'An older LONGER FDM model with a 220 mm square build area. The price is the figure displayed on the sold-out US listing.',
+ "fit": 'A comparison for shoppers checking whether an LK4 X they already own can fit the strip.',
+ "ship_notes": ['The selected US variant was sold out at LONGER on 2026-12-21.'],
+ "caveats": ['Its build area is too small for a 380 × 50 mm strip laid flat.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
