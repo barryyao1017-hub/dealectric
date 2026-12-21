@@ -16007,6 +16007,24 @@ PRODUCTS = [
  "ship_notes": ['Orderable on 2026-12-21. Bambu Lab listed dispatch from its US warehouse within 1–3 business days after order processing.'],
  "caveats": ['The included AMS lite changes filament through one nozzle. Allow space for the bed to travel and for its cable to move freely.']},
 
+{"slug": '3dmakerpro-turtle-series-s-module',
+ "brand": '3DMakerpro',
+ "program": 'awin:3dmakerpro',
+ "category": '3d-scanner',
+ "name": '3DMakerpro Turtle Series S Module, blue light, 0.01 mm accuracy (Standard)',
+ "model": 'Turtle Series S Module',
+ "url": 'https://store.3dmakerpro.com/products/turtle-series-s-combo?variant=45567288508485',
+ "price": 489.0,
+ "list_price": 699.0,
+ "verified": '2026-12-21',
+ "specs": [('Kit price', '$489 at the 3DMakerpro US store for the Standard S kit, using a compatible computer the buyer already has.'), ('Typical object size', '10–300 mm'), ('Capture, cleanup and export', 'The module connects by USB-C to a computer running free JMStudio. 3DMakerpro lists Windows 11 and macOS 12 or 13 for the full workflow, with M1/M2 Macs specified for capture.'), ('Single-frame accuracy (maker)', '0.01 mm'), ('Resolution (maker)', '0.05 mm'), ('Light source', 'Blue LED structured light'), ('Scan modes', 'JMStudio Easy Scan for freehand capture and Table Scan for small objects on a turntable with the scanner mounted on a tripod.'), ('Tracking', "Uses the object's geometry and texture. No marker dots required."), ('Single capture area', '160 × 120 mm'), ('Working distance', '180–280 mm'), ('Capture rate', 'Up to 30 fps with a computer connected'), ('Color and export', '24-bit color texture. Exports OBJ, STL, PLY and ASC.')],
+ "warranty": "3DMakerpro lists a two-year limited warranty for Turtle manufacturing defects. The store's general policy lists 12 months for accessories and requires proof of purchase. Read 2026-12-21.",
+ "returns": 'The official store lists 14 calendar days from delivery for manufacturing defects or missing contents, 14 calendar days from purchase for items that differ from their description, and immediate reporting for transit damage. Its policy excludes sale-priced items from refunds and may charge shipping for personal returns. Read 2026-12-21.',
+ "summary": "The Turtle S Standard is a computer-connected blue-light scanner for objects typically 10–300 mm across. 3DMakerpro rates it at 0.01 mm single-frame accuracy and 0.05 mm resolution, with the same headline figures as the Seal and a wider 160 × 120 mm frame. In All3DP's side-by-side kettlebell test, Matthew Mensley showed finer detail from the S module than from the M and L modules.",
+ "fit": 'The Standard S kit suits buyers scanning miniatures, jewelry-scale objects or small mechanical parts who want a wider frame and the option to add M or L modules later. The 3DMakerpro Seal Standard costs less and suits buyers who scan the same size range and can work with a 100 × 75 mm capture frame.',
+ "ship_notes": ['For regular US orders, 3DMakerpro typically processes orders in 1–2 business days and estimates delivery in 3–5 business days from a local warehouse or 7–14 business days from China. The policy lists free US shipping on orders over $150 and allows surcharges for remote addresses. Read 2026-12-21.', "The store's holiday promotion says delivery depends on location and availability and gives no Christmas delivery guarantee. Read 2026-12-21."],
+ "caveats": ['Standard includes the S module, base, manual turntable, 65 W charger, data cable and USB-C-to-USB-A adapter. The Control Pad, tripod, scanning spray and additional modules are separate purchases.', '3DMakerpro says actual accuracy varies with scan conditions and surface finish. It recommends scanning spray for glossy, transparent, highly reflective or very smooth surfaces.', 'The S, M and L modules can be swapped between scans. The Control Pad supports Turtle modules only.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
