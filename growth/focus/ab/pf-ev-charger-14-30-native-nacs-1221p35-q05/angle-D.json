@@ -1,0 +1,129 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Hyundai lists Tesla’s portable Mobile Connector as incompatible with the native-NACS 2025 IONIQ 5 even though Hyundai lists Tesla’s AC Wall Connector as compatible with that same inlet.",
+ "standout": 3,
+ "standout_why": "Read on 2026-12-21, Tesla Shop’s Mobile Connector and Gen 2 NEMA Adapters pages describe the hardware and outlet options, while AC WORKS and INFGO explain the 24 A limit. EVDANCE, SEGUMA and EV Cables describe their NACS connector options. Those pages omit Hyundai’s model-specific AC compatibility distinction, which can rule out a charger that fits at both ends. Sources: https://shop.tesla.com/product/mobile-connector?poe=solarpanels, https://shop.tesla.com/product/gen-2-nema-adapters, https://acworks.com/products/g2ev1430-24a-gen-2-ev-charging-nema-14-30-adapter-for-gen-ii-tesla-mobile, https://www.infgoev.com/blog/dryer-outlet-ev-charging, https://www.evdances.com/collections/tesla-chargers/products/evdance-level-2-nema-14-30-24a-tesla-portable-ev-charger, https://evseguma.com/products/evseguma-nema-14-30-level-2-portable-ev-charger, https://evcables.com/en-us/products/level-2-portable-ev-charger",
+ "decides": "A native NACS handle establishes physical fit. The charger and car still have to communicate to start AC charging. For the native-NACS 2025 IONIQ 5, use Hyundai’s compatibility table to rule out the Mobile Connector it lists and verify the exact charger and vehicle pairing before buying. For a compatible Tesla, the factory 14-30 plug gives the Mobile Connector an automatic 24 A ceiling. EVDANCE Plug & Play is the simpler direct-fit candidate when the car supports it. Grizzl-E’s included dryer plug requires the user to set the 24 A ceiling before use. The findings below give the sources and conditions for each.",
+ "candidates": [
+  "EVDANCE Level 2 NEMA 14-30 24 A NACS Portable EV Charger, Plug & Play",
+  "SEGUMA NEMA 14-30 24 A Portable EV Charger, NACS",
+  "Tesla Mobile Connector Gen 2 with NEMA 14-30 adapter",
+  "Tesla Mobile Connector Gen 3 with NEMA 14-30 adapter",
+  "Grizzl-E Mini Connect 40 A, NACS",
+  "Wottz Level 2 Dryer Outlet Charger, NACS"
+ ],
+ "findings": [
+  {
+   "product": "Tesla Mobile Connector",
+   "label": "Hyundai’s AC compatibility decision",
+   "value": "2025 IONIQ 5 with native NACS: Mobile Connector incompatible, Wall Connector compatible",
+   "source": "https://owners.hyundaiusa.com/us/en/resources/general-information/hyundai-nacs-adapter-faqs",
+   "source_title": "Hyundai NACS FAQs",
+   "read": "2026-12-21",
+   "note": "Hyundai marks the portable Level 1/Level 2 Mobile Connector row NO and the home Level 2 Wall Connector row YES for the native-NACS inlet. Hyundai gives the portable unit’s ratings as 12 A and 32 A and does not identify a generation or firmware version."
+  },
+  {
+   "product": "Tesla Mobile Connector Gen 3",
+   "label": "Vehicle communication required for AC charging",
+   "value": "6 red flashes with the green lights off when charging stops because the unit could not communicate with the vehicle",
+   "source": "https://digitalassets-shop.tesla.com/image/upload/v1744243732/content/dam/tesla/manuals/Mobile_Connector_Manual.pdf",
+   "source_title": "Gen 3 Mobile Connector Owner’s Manual, North America",
+   "read": "2026-12-21",
+   "note": "Tesla documents this stop condition in Troubleshooting. Hyundai’s compatibility table gives neither the diagnostic code nor the cause for its Mobile Connector result."
+  },
+  {
+   "product": "general",
+   "label": "Continuous charging on a verified 30 A dryer circuit",
+   "value": "24 A maximum continuous, or 5.76 kW AC at 240 V",
+   "source": "https://www.tesla.com/sites/default/files/blog_attachments/NEMA_14-30_Installation_sheet.pdf",
+   "source_title": "Tesla Installing an Alternative 240 Volt Outlet, NEMA 14-30",
+   "read": "2026-12-21",
+   "note": "Tesla specifies a 30 A breaker and 24 A maximum continuous operating current. Calculated AC input is 240 V × 24 A before vehicle losses. The receptacle face alone cannot verify the circuit."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 14-30 24 A NACS Portable EV Charger, Plug & Play",
+   "label": "Direct fit and advertised current ceiling",
+   "value": "NEMA 14-30P to NACS, up to 24 A at 240 V",
+   "source": "https://www.evdances.com/collections/portable-ev-chargers/products/evdance-level-2-nema-14-30-24a-tesla-portable-ev-charger?_fid=e4d3040a2&_pos=9&_ss=c&variant=50913494663490",
+   "source_title": "EVDANCE Level 2 NEMA 14-30 24A NACS Portable EV Charger",
+   "read": "2026-12-21",
+   "note": "The exact Plug & Play selection, 50913494663490, displayed $229.95 USD. The title and connector field identify NACS, and the product description gives a 24 A maximum. Other copy on the same page says 6–32 A and mentions a J1772 adapter, so use the exact variant and manufacturer documentation to resolve the conflicting copy."
+  },
+  {
+   "product": "SEGUMA NEMA 14-30 24 A Portable EV Charger, NACS",
+   "label": "Direct fit and selectable current",
+   "value": "NEMA 14-30P to NACS, selectable 10, 16, 20 or 24 A at 240 V",
+   "source": "https://manuals.plus/asin/B0F6BKJ4FK",
+   "source_title": "SEGUMA Level 2 Tesla Charger (NEMA 14-30) Instruction Manual",
+   "read": "2026-12-21",
+   "note": "The model-specific instructions identify EV-ACS2402T and describe selecting the current at the control box before the session. Select the NACS variant in the maker’s store."
+  },
+  {
+   "product": "SEGUMA NEMA 14-30 24 A Portable EV Charger, NACS",
+   "label": "US store price",
+   "value": "$329.99 USD",
+   "source": "https://evseguma.com/products/evseguma-nema-14-30-level-2-portable-ev-charger",
+   "source_title": "EVSEGUMA NEMA 14-30 Level 2 Portable EV Charger",
+   "read": "2026-12-21",
+   "note": "The maker page’s variant data lists NACS selection 46626777465062 as available at this price."
+  },
+  {
+   "product": "Tesla Mobile Connector Gen 2 with NEMA 14-30 adapter",
+   "label": "Automatic wall-side limit",
+   "value": "24 A at 240 V with the NEMA 14-30 adapter",
+   "source": "https://digitalassets.tesla.com/tesla-contents/image/upload/gen-2-mobile-connector-owners-manual.pdf",
+   "source_title": "Gen 2 Mobile Connector Owner’s Manual, North America",
+   "read": "2026-12-21",
+   "note": "Tesla says the controller detects the attached adapter and sets the current. The 14-50 and 6-50 entries are 32 A, which shows why the actual plug attached to the controller matters."
+  },
+  {
+   "product": "Tesla Mobile Connector Gen 3 with NEMA 14-30 adapter",
+   "label": "Automatic wall-side limit in the manual linked by Tesla Shop",
+   "value": "24 A at 240 V with the NEMA 14-30 adapter",
+   "source": "https://digitalassets-shop.tesla.com/image/upload/v1744243732/content/dam/tesla/manuals/Mobile_Connector_Manual.pdf",
+   "source_title": "Gen 3 Mobile Connector Owner’s Manual, North America",
+   "read": "2026-12-21",
+   "note": "The $300 US Mobile Connector listing links this Gen 3 manual. The manual lists 24 A for 14-30 and says the controller automatically detects the attached adapter. The store lists the included plugs as 5-15 and 14-50. Store listing read 2026-12-21: https://shop.tesla.com/product/mobile-connector?poe=solarpanels"
+  },
+  {
+   "product": "Grizzl-E Mini Connect 40 A, NACS",
+   "label": "Included dryer plug and manually configured current ceiling",
+   "value": "Included NEMA 14-30P wall adapter, 40 A factory ceiling, 24 A selectable hardware ceiling",
+   "source": "https://ecommerce-space.nyc3.digitaloceanspaces.com/User_Manual_Mini_Connect_V2_0_ae95bbe158.pdf#page=22",
+   "source_title": "United Chargers Grizzl-E Mini / Mini Connect User Manual and Installation Guide, Rev. 2.0",
+   "read": "2026-12-21",
+   "note": "United Chargers says the charger “can not detect the circuit amperage limit.” Its local current slider is bounded by the internal DIP switch setting. The included adapter supplies the wall fit, so set the charger for 24 A before dryer-circuit use. The maker’s US listing offers a native NACS configuration and displayed $349.99. Store listing read 2026-12-21: https://grizzl-e.com/us/products/grizzl-e-mini"
+  },
+  {
+   "product": "Wottz Level 2 Dryer Outlet Charger, NACS",
+   "label": "Listed connector option and current ceiling",
+   "value": "NEMA 14-30, optional NACS handle, up to 24 A at 240 V",
+   "source": "https://evcables.com/en-us/products/level-2-portable-ev-charger",
+   "source_title": "EV Cables Level 2 EV Charger – Dryer Outlet (NEMA 14-30)",
+   "read": "2026-12-21",
+   "note": "The US page offers a NACS selector and shows Sold out on the rendered default J1772 selection. The linked manual covers other connectors and currents, so the availability of the exact NACS variant is unresolved."
+  },
+  {
+   "product": "EVDANCE Level 2 NEMA 14-30 24 A J1772 Portable EV Charger",
+   "label": "Same dryer plug, different vehicle connector",
+   "value": "NEMA 14-30P to SAE J1772, up to 24 A",
+   "source": "https://www.evdances.com/collections/ev-chargers/products/evdance-level-2-nema-14-30-24a-j1772-portable-ev-charger",
+   "source_title": "EVDANCE Level 2 NEMA 14-30 24A J1772 Portable EV Charger",
+   "read": "2026-12-21",
+   "note": "The manufacturer identifies the vehicle connector as J1772. This version needs a car-side adapter for a native-NACS inlet."
+  }
+ ],
+ "unsourced": [
+  "Exact generation, firmware, and AC signaling cause behind Hyundai’s Mobile Connector compatibility decision. Hyundai’s FAQ and Tesla’s Gen 2 and Gen 3 manuals establish the reported incompatibility and the general communication requirement. Hyundai’s separate protocol warning points to CCS-equipped stations and gives no Mobile Connector diagnosis. Read 2026-12-21: https://ownersmanual.hyundai.com/full_webhelp/NE1a/2025/en_US/id28234a65b37.html",
+  "A named test or automaker approval for direct 240 V charging on the native-NACS 2025 IONIQ 5 with the exact EVDANCE, SEGUMA or Grizzl-E configurations above. The charger documentation describes connector types, and the Hyundai table covers Tesla equipment.",
+  "Exact Wottz NACS variant stock, exact Tesla factory 14-30 adapter price, and a readable copy of the Grizzl-E Rev. 3.0 manual linked from the current store. The Shopify checker returned HTTP 429, Tesla showed a $35–$45 adapter family range, and the Rev. 3.0 PDF link did not load. The Grizzl-E current findings use the manufacturer’s Rev. 2.0 manual.",
+  "Full-text review of several saved results was blocked, including the Home Depot adapter listing, the EV Chargers product listing, the DigiKey PDF and NHTSA bulletin MC-11008784-0001. The gap judgment rests on the accessible cited pages and top results."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
