@@ -15545,6 +15545,23 @@ PRODUCTS = [
  "ship_notes": ['On 2026-12-21, the bundle showed a sold-out marker and a notice that preorders ship when stock returns.'],
  "caveats": ['EcoFlow specifies the supplied XT150 cable for the high-power path. Its XT60 path tops out at 500 W.']},
 
+{"slug": '3dmakerpro-moose-lite-luxury-3d-scanner',
+ "brand": '3DMakerpro',
+ "program": 'awin:3dmakerpro',
+ "category": '3d-scanner',
+ "name": '3DMakerpro Moose Lite 3D Scanner with Smart Grip (Luxury Combo)',
+ "model": 'Moose Lite Luxury Combo, variant 42127948447813',
+ "url": 'https://store.3dmakerpro.com/en-gb/products/moose-lite?variant=42127948447813',
+ "price": 413,
+ "verified": '2026-12-21',
+ "specs": [('Included mobile accessory', 'Smart Grip'), ('Typical object size (3DMakerpro)', '15–1,500 mm'), ('Accuracy (3DMakerpro)', '0.05 mm'), ('Resolution (3DMakerpro)', '0.10 mm'), ('Phone workflow', 'Capture in JMStudio mobile, then process and export the model in JMStudio desktop')],
+ "warranty": 'One year as listed on the Luxury product page, read 2026-12-21.',
+ "returns": 'The store policy lists a 14-calendar-day request window for qualifying issues and excludes sale items from its general refund provision. Read 2026-12-21 at https://store.3dmakerpro.com/en-gb/pages/return-policy.',
+ "summary": 'The Luxury Combo bundles the Moose Lite with the Smart Grip for phone capture. JMStudio desktop handles editing and finished-model export. Sources read 2026-12-21 include the exact variant listing and https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html.',
+ "fit": 'For smaller objects when you want to capture on a phone and can finish the model on a computer.',
+ "ship_notes": ['2026-12-21: The exact USD listing displayed both Sold out and Add to cart.', '2026-12-21: The listing says US orders ship from a US warehouse in 1–3 business days after processing.'],
+ "caveats": ['The listed sale is what brings the Luxury Combo under $500. The maker’s banner says it ends December 30 at 10:00 UTC.', 'In guest mode or when the scanner has yet to be linked to the account, JMStudio requires you to scan a QR code from JMStudio desktop to obtain the calibration file before mobile capture.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
