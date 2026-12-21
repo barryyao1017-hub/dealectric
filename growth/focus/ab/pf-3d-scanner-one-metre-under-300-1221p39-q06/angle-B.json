@@ -1,0 +1,221 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that a straight 1-metre span takes 3 nominal Lynx views, 7 on the Mole, Moose Lite or Fox, and 2 on any Ferret at 700 mm, using the makers’ frame widths and assuming 25% overlap.",
+ "standout": 2,
+ "standout_why": "Beam & Scan already recommends the Lynx for large objects and gives its frame dimensions. The Printer Review gives the Fox width and says the Moose Lite shares it. The two Ferret reviews give the Ferret footprint. The saved answer also compares frame area. The new figure is the minimum number of overlapping views along the shopper’s actual 1-metre span. Sources read 2026-12-21: https://beamandscan.com/best-budget-3d-scanner/ ; https://theprinterreview.com/buying-guides/best-cheap-3d-scanners ; https://beamandscan.com/creality-cr-scan-ferret-se-review/ ; https://theprinterreview.com/reviews/creality-cr-scan-ferret-pro-review",
+ "decides": "Pick the Lynx Standard for broad, matte, feature-rich objects when a tethered computer is practical. It models at 3 views versus 7 on the less expensive Mole, and Andrew Sink used it to reproduce a piece of a satin-finished side table. Pick the Mole when finer sampling matters or the object resembles the dark satin saddle Sink scanned. Pick the Ferret Pro if wireless movement matters and you can collect it at the verified Micro Center sale price. Its 2-view result assumes 700 mm of working distance. The Ferret SE gives the same nominal coverage with a wired computer. B&H marked the original Ferret temporarily out of stock. Sources read 2026-12-21: https://store.3dmakerpro.com/products/lynx ; https://store.3dmakerpro.com/products/mole ; https://www.tomshardware.com/reviews/3dmakerpro-lynx-3d-scanner ; https://www.tomshardware.com/3d-printing/3d-scanning/3dmakerpro-mole-3d-scanner ; https://www.microcenter.com/product/682661/cr-scan-ferret-pro-for-3d-printing?storeid=165 ; https://store.creality.com/blogs/all/creality-3d-scanner-comparison ; https://store.creality.com/products/cr-scan-ferret-se-3d-scanner ; https://www.bhphotovideo.com/c/product/1763778-REG/creality_cr_scan_ferret_3d_scanner.html",
+ "candidates": [
+  "3DMakerpro Lynx",
+  "3DMakerpro Mole",
+  "3DMakerpro Moose Lite",
+  "3DMakerpro Fox",
+  "Creality CR-Scan Ferret SE",
+  "Creality CR-Scan Ferret Pro",
+  "Creality CR-Scan Ferret"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Coverage calculation",
+   "value": "1,000 mm straight span with 25% overlap between adjacent nominal views",
+   "source": "https://store.creality.com/blogs/all/creality-3d-scanner-comparison",
+   "source_title": "Creality 3D Scanner Series Specs Comparison",
+   "read": "2026-12-21",
+   "note": "Align the long side of each maker-rated frame with the span. Minimum views = 1 + ceil((1,000 mm − frame width) ÷ (0.75 × frame width)). The 25% is an illustrative assumption. These are geometric lower bounds for one direction on a flat surface. They give no elapsed scan time, tracking guarantee or finished-mesh accuracy."
+  },
+  {
+   "product": "3DMakerpro Lynx",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "3 views",
+   "source": "https://store.3dmakerpro.com/products/lynx",
+   "source_title": "3DMakerpro Lynx 3D Scanner",
+   "read": "2026-12-21",
+   "note": "400 + 2 × (0.75 × 400) = 1,000 mm. The maker gives a 400 × 250 mm frame, a 400–900 mm working distance, a typical 100–2,000 mm object range and 0.30 mm resolution. The three-view layout has zero spare length at the assumed overlap."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "7 views",
+   "source": "https://store.3dmakerpro.com/products/mole",
+   "source_title": "3DMakerpro Mole 3D Scanner",
+   "read": "2026-12-21",
+   "note": "200 + 6 × (0.75 × 200) = 1,100 mm. The maker gives a 200 × 100 mm frame, a 150–400 mm working distance, a typical 15–1,500 mm object range and 0.10 mm resolution."
+  },
+  {
+   "product": "3DMakerpro Moose Lite",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "7 views",
+   "source": "https://store.3dmakerpro.com/products/moose-lite",
+   "source_title": "3DMakerpro Moose Lite 3D Scanner",
+   "read": "2026-12-21",
+   "note": "200 + 6 × (0.75 × 200) = 1,100 mm. The maker gives a 200 × 100 mm frame, a 150–400 mm working distance, a typical 15–1,500 mm object range and 0.10 mm resolution."
+  },
+  {
+   "product": "3DMakerpro Fox",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "7 views",
+   "source": "https://store.3dmakerpro.com/products/fox",
+   "source_title": "3DMakerpro Fox 3D Scanner",
+   "read": "2026-12-21",
+   "note": "200 + 6 × (0.75 × 200) = 1,100 mm. The maker gives a 200 × 100 mm frame, a 150–400 mm working distance, a typical 40–1,200 mm object range and 0.10 mm resolution."
+  },
+  {
+   "product": "Creality CR-Scan Ferret SE",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "2 views",
+   "source": "https://store.creality.com/blogs/all/creality-3d-scanner-comparison",
+   "source_title": "Creality 3D Scanner Series Specs Comparison",
+   "read": "2026-12-21",
+   "note": "820 + 0.75 × 820 = 1,435 mm. Creality gives a 560 × 820 mm frame specifically at 700 mm, 0.16 mm point spacing and wired Windows or Mac operation. Beam & Scan quotes the maker’s 150–2,000 mm object range, read 2026-12-21 at https://beamandscan.com/creality-cr-scan-ferret-se-review/."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "2 views",
+   "source": "https://store.creality.com/blogs/all/creality-3d-scanner-comparison",
+   "source_title": "Creality 3D Scanner Series Specs Comparison",
+   "read": "2026-12-21",
+   "note": "820 + 0.75 × 820 = 1,435 mm. Creality gives a 560 × 820 mm frame at 700 mm, 0.16 mm point spacing and an included wireless bridge. The Printer Review reports the maker’s 2,000 mm object limit, read 2026-12-21 at https://theprinterreview.com/reviews/creality-cr-scan-ferret-pro-review."
+  },
+  {
+   "product": "Creality CR-Scan Ferret",
+   "label": "Nominal overlapping views across 1 metre",
+   "value": "2 views",
+   "source": "https://store.creality.com/blogs/all/creality-3d-scanner-comparison",
+   "source_title": "Creality 3D Scanner Series Specs Comparison",
+   "read": "2026-12-21",
+   "note": "820 + 0.75 × 820 = 1,435 mm. Creality gives a 560 × 820 mm frame at 700 mm and 0.16 mm point spacing. The original uses a wired connection even with a compatible Android phone."
+  },
+  {
+   "product": "3DMakerpro Lynx",
+   "label": "US maker price, Standard with US/Canada plug",
+   "value": "$230.00 USD",
+   "source": "https://store.3dmakerpro.com/products/lynx",
+   "source_title": "3DMakerpro Lynx 3D Scanner",
+   "read": "2026-12-21",
+   "note": "The wired Standard kit includes the scanner, power cord and data cable. The maker’s $459 regular price exceeds the cap. Its Christmas sale banner gives December 30 at 10:00 UTC. The store catalog returned the product as available."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "US maker price, Standard",
+   "value": "$194.00 USD",
+   "source": "https://store.3dmakerpro.com/products/mole",
+   "source_title": "3DMakerpro Mole 3D Scanner",
+   "read": "2026-12-21",
+   "note": "Wired kit with power and data cables. Its listed regular price exceeds the cap. The store catalog returned the product as available."
+  },
+  {
+   "product": "3DMakerpro Moose Lite",
+   "label": "US maker price, Standard",
+   "value": "$239.00 USD",
+   "source": "https://store.3dmakerpro.com/products/moose-lite",
+   "source_title": "3DMakerpro Moose Lite 3D Scanner",
+   "read": "2026-12-21",
+   "note": "Wired kit with power adapter and data cable. The maker’s $399 regular price exceeds the cap. Its Christmas sale banner gives December 30 at 10:00 UTC. The store catalog returned the product as available."
+  },
+  {
+   "product": "3DMakerpro Fox",
+   "label": "US maker price, base kit",
+   "value": "$209.00 USD",
+   "source": "https://store.3dmakerpro.com/products/fox",
+   "source_title": "3DMakerpro Fox 3D Scanner",
+   "read": "2026-12-21",
+   "note": "Tethered desktop workflow at this price. The $249 regular price is also under the cap. The maker’s Christmas sale banner gives December 30 at 10:00 UTC. The store catalog returned the product as available."
+  },
+  {
+   "product": "Creality CR-Scan Ferret SE",
+   "label": "US maker price, Ferret SE",
+   "value": "$299.00 USD",
+   "source": "https://store.creality.com/products/cr-scan-ferret-se-3d-scanner",
+   "source_title": "Creality CR-Scan Ferret SE 3D Scanner",
+   "read": "2026-12-21",
+   "note": "The maker’s $319 regular price exceeds the cap. The page offered Add to Cart and displayed a December 17–19 shipping estimate that had already passed."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "US maker price, Ferret Pro",
+   "value": "$359.00 USD",
+   "source": "https://store.creality.com/products/cr-scan-ferret-pro-3d-scanner",
+   "source_title": "Creality CR-Scan Ferret Pro 3D Scanner",
+   "read": "2026-12-21",
+   "note": "The maker’s kit exceeds the cap. The under-cap offer was at Micro Center."
+  },
+  {
+   "product": "Creality CR-Scan Ferret Pro",
+   "label": "Verified local pickup sale, new unit",
+   "value": "$299.99 USD",
+   "source": "https://www.microcenter.com/product/682661/cr-scan-ferret-pro-for-3d-printing?storeid=165",
+   "source_title": "Micro Center Creality CR-Scan Ferret Pro for 3D Printing",
+   "read": "2026-12-21",
+   "note": "Indianapolis showed one new unit, in-store only. Yonkers showed three new units at the same price, read 2026-12-21 at https://www.microcenter.com/product/682661/cr-scan-ferret-pro-for-3d-printing?ob=1&rf=Search+Results&storeid=105. The retailer listed $399.99 as the original price."
+  },
+  {
+   "product": "Creality CR-Scan Ferret",
+   "label": "B&H listing price and stock, original FERRET",
+   "value": "$230.62 USD, temporarily out of stock",
+   "source": "https://www.bhphotovideo.com/c/product/1763778-REG/creality_cr_scan_ferret_3d_scanner.html",
+   "source_title": "B&H Creality CR-Scan Ferret 3D Handheld Scanner",
+   "read": "2026-12-21",
+   "note": "This exact original kit is excluded from the buyable picks at the displayed price."
+  },
+  {
+   "product": "3DMakerpro Moose Lite",
+   "label": "B&H listing price and stock, Premium kit",
+   "value": "$275.00 USD, temporarily out of stock",
+   "source": "https://www.bhphotovideo.com/c/product/1959164-REG/3dmakerpro_moose_lite_premium_3d.html",
+   "source_title": "B&H 3DMakerPro Moose Lite Premium 3D Scanner",
+   "read": "2026-12-21",
+   "note": "This is the Premium kit in the saved answer. The maker’s lower-priced Standard kit suffices for tethered handheld capture."
+  },
+  {
+   "product": "3DMakerpro Lynx",
+   "label": "Named hands-on furniture example",
+   "value": "3 separate scans of a side-table section",
+   "source": "https://www.tomshardware.com/reviews/3dmakerpro-lynx-3d-scanner",
+   "source_title": "Tom’s Hardware 3DMakerPro Lynx 3D Scanner Review",
+   "read": "2026-12-21",
+   "note": "Andrew Sink captured front, top and rear views of the satin-finished section, manually aligned the scans and printed a replacement that fit the gap. These are three separate scans of a real object section. The calculated three nominal views describe a different task."
+  },
+  {
+   "product": "3DMakerpro Mole",
+   "label": "Named hands-on dark satin example",
+   "value": "4 scans of a black bicycle saddle",
+   "source": "https://www.tomshardware.com/3d-printing/3d-scanning/3dmakerpro-mole-3d-scanner",
+   "source_title": "Tom’s Hardware 3DMakerPro Mole 3D Scanner Review",
+   "read": "2026-12-21",
+   "note": "Andrew Sink used Easy Scan with Fine Detail and maximum brightness and sensitivity against a white background. He captured the top surface clearly but struggled to align the underside scans."
+  },
+  {
+   "product": "3DMakerpro Seal Lite",
+   "label": "Shortfall from the one-metre requirement",
+   "value": "700 mm short",
+   "source": "https://store.3dmakerpro.com/products/seal-lite",
+   "source_title": "3DMakerpro Seal Lite 3D Scanner",
+   "read": "2026-12-21",
+   "note": "1,000 − 300 = 700 mm, using the maker’s typical maximum object length. The Seal has the same 300 mm ceiling on its maker page, read 2026-12-21 at https://store.3dmakerpro.com/products/seal."
+  },
+  {
+   "product": "Revopoint INSPIRE 2",
+   "label": "US maker price, Standard Edition",
+   "value": "$494.00 USD",
+   "source": "https://store.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2",
+   "source_title": "Revopoint INSPIRE 2 Portable Infrared Laser and Structured Light 3D Scanning",
+   "read": "2026-12-21",
+   "note": "The Standard Edition is $494 − $300 = $194 over the cap. The product page showed a shipping notice of approximately 30 days after payment."
+  }
+ ],
+ "unsourced": [
+  "Finished-mesh dimensional error on a 1-metre reference object for the seven comparison models. The maker pages, available manuals and named hands-on reviews checked on 2026-12-21 supplied no suitable 1-metre result. Relevant checks included https://wiki.3dmakerpro.com/en/3d-scanner/hardware/lynx/manual.html, https://wiki.3dmakerpro.com/en/3d-scanner/hardware/mole/manual.html, https://wiki.3dmakerpro.com/en/3d-scanner/hardware/moose-and-moose-lite/manual.html, https://www.bhphotovideo.com/lit_files/1203272.pdf, https://www.hoffman.engineering/blog/3dmakerpro-fox-hands-on-starter-scanner-that-cant-see-red/ and https://3dwithus.com/creality-cr-scan-ferret-pro-review-3d-scanner-testing.",
+  "A comparable tracking-overlap requirement or timed 1-metre scan for the seven models. The 25% overlap is a calculation assumption, and the resulting view counts cannot establish a speed ratio.",
+  "The saved $279 Ferret SE flash-sale offer. The opened US maker listing showed $299 on 2026-12-21 at https://store.creality.com/products/cr-scan-ferret-se-3d-scanner.",
+  "Exact Shopify variant inventory through the product endpoint. It returned HTTP 429 for the 3DMakerpro checks. The maker’s catalog search returned product-level availability and its opened US pages supplied the displayed configurations and prices. No cart was opened.",
+  "The Majkl3D Ferret SE page at https://www.majkl3d.eu/p/creality-cr-scan-ferret-se. Direct opens failed on 2026-12-21. The indexed copy was reviewed for overlap with the angle and supplied no price or spec used in the calculations."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
