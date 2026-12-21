@@ -1,4 +1,23 @@
-Store check 2026-12-20: 1871 products read, 151 record changes; cart checks 482 accepted, 11 refused, 9 unanswered; 0 codes retired; 36 pages reread and edited, 0 waiting.
+Store check 2026-12-20 (worker trial, published 2026-12-21): 1871 products read, 151 record changes (plus hand fixes); cart checks 482 accepted, 11 refused, 9 unanswered; 0 codes retired; about 480 pages reread and edited across five page passes, 204 queued for the next run; blind audit on Opus 6.8% wrong (7 days), 62 repeats.
+
+Worker: worker 2026-12-20: gather codex gpt-6.1-terra 218 jobs, judge codex gpt-6.3-astra 126, research codex gpt-6.2-sol 1628, 0 failed; 2026-12-21: gather terra 152, judge astra 89, research sol 1347, judge claude opus 4 (reader audit), 0 failed. Claude judge-tier jobs ran on Opus (.dlx-no-fable, Barry 12-20). The Fable jobs in the worker log on these days (guide-*, verify-pf) belong to the product-guides session and the page flow, not this run.
+Claude usage at start: weekly all models 53% (Fable 76%); Claude released for worker jobs.
+Run: started 2026-12-20 05:07 JST; check stage ended 2026-12-21 05:46 (24.5 h, Japan throttle: 1 script tab, 1 agent); published 2026-12-21 ~13:20 JST (e19ee550a), audit commit after.
+Blind audit on Opus (Barry 12-20: this workflow uses no Fable).
+
+## What went wrong and what was done (master's notes)
+- Port exhaustion (12-21 05:10 and ~10:30 JST): leftover uperfect.com tabs in the Agent Chrome retried instafeed.nfcube.com (blocked by the US-exit relay) ~530 times a second; ~16k sockets in TIME_WAIT left nothing able to reach localhost:9222. Killed the judge and reader audit twice. Closed the tabs; the relay now waits 5 s before answering a blocked host (tools/usproxy/relay.py in the main checkout, UNCOMMITTED: it sits on another session's staged usproxy changes). Follow-up: the check stage should close its leftover store tabs when it ends.
+- Judge crashed: a record carried "amz_title_ok": True (InnoView, added 12-18); classify now accepts only a title prefix (aae6ed0fd).
+- Reader audit closed on Opus: 10 of 11 findings Haiku's (mostly pages that never loaded during the storm, marked "different"); configurator trap added to the reader brief.
+- Revopoint INSPIRE 2: a wrong "sold out" read (store: $494, Add to cart, ships ~30 days) went to the page step and 14 sentences on 8 pages said sold out; one page swapped its pick. Record restored, pages reread with a correction, pick restored; its Amazon alt restored (main's PROSE_KEYS fix now guards that, pattern 84). README patterns 86-88.
+- Hand-reverted reads: Hostinger ($2.99/mo read for a 48-month record), CRST surge protectors (6 ft read, 15 ft records; ?variant= set), Bambu P2S ($649 Combo read for the $449 standalone record), ESR Cyclone pad (ships in 7-14 days, not a pre-order), Tapo C260 pages (back in stock 12-21).
+- 9 BLUETTI bundles removed from the store (404) marked sold out; GardePro, LiTime 36V, FOPO S788 urls moved; Govee and Apex 300 Amazon notes; TEAC Amazon record retired (TEAC's store ships the W-1200).
+- Push was rejected (main moved 32 commits, incl. the ship_notes restructure): records and pages merged entry by entry (facts from this run, prose from main); 82 pages both sides changed keep main's text and are queued for the next reread.
+- Sample: 20 read, 2 reverted (color-scanner pick swapped to the Seal after the bad INSPIRE 2 read; P2S Combo row lost its Amazon ASIN).
+- Lint: 1283 findings on 502 pages (stale 1119, preorder 42, price 42, stock 35, seller 26, pick 14, double 5). Worked: stock (Tapo C260), preorder (RIVER 260 Gen4, FOPO S999); most other stock/preorder flags were about other products named in the sentence. Not worked: pick 14, seller 26, price 42, double 5, stale 1119 (rows with no record).
+- Seasonal: Awin read failed (fetch URL error); harvest rerun without Awin for the run's day: 92 phases filed, 6 stale banners skipped. New network codes for the inbox run: ALLPOWERS AFFAP12, XMAS10; Hohem AFF5, AFTERDARK, LM48 (+1).
+- LiTime DEALECTRIC8: every cart takes 10%, not the agreed 8%; coupons.json now says 10% (Barry may want to tell LiTime).
+- Code tracker (9b) and Command Center (11) skipped: the Artifact and ArtifactData tools were not available in this session.
 
 # Store check 2026-12-20: what the stores answered
 
@@ -6,9 +25,9 @@ Reads: 1871 products read, 4 failed: 70mai-a810s-4k-road-trip-kit-front-plus-rea
 Cart checks: 482 accepted, 11 refused, 11 could not be put in the cart, 9 unanswered.
   Unanswered by store (run `retry`, after a wait if the store was limiting): www.bluettipower.com 9 (product 404 )
 Agent reads (store products, Haiku): agent reads: 1661/1661 store products in 848 min; 327,060,339 tokens (~196,905 per product; list-price value $0)
-Agent vs script: no diff line
-Judge: AttributeError: 'bool' object has no attribute 'lower'
-Reader audit: urllib.error.URLError: <urlopen error [Errno 49] Can't assign requested address> (findings: growth/stock/2026-12-20/readaudit/findings.json; set each cause, then `readaudit.py close`)
+Agent vs script: agent vs script reader: 261 of 1651 products disagree (15.8%): status 237, ships 44, price 19
+Judge (worker, Codex Astra; rerun after a crash fix): 256 of 261 disagreements settled by its read: Haiku right 91, script right 152, each partly 2, neither 11; unread 5 (Haiku's answer kept)
+Reader audit (Opus): 20 products re-read; 11 findings: haiku 10, unclear 1; 6-day: changed 26/203 fields Haiku wrong (12.8%), unchanged 4/289 (1.4%)
 Code audit: code audit: 357 of 512 pairs show a signal (errored 226, ambiguous 219, changed 20, new code 20, refused 6, mismatch 6, refused after a pass 1); 199 go to the auditor (158 left over a store's daily cap) code audit: 192 auditor answers recorded; 121 overturn the script
   - OVERTURNED ALLPOWERS ALLPOWERS26 on ALLPOWERS S2000 Pro + SF200 200 W Solar Generator Kit (1,451 Wh, 2,400 W): script unanswered, auditor refused (/discount/ALLPOWERS26 showed only the automatic $37.44 welcome offer, with no 10% savings or rejection text. A repeat add hit HTTP 429.)
   - OVERTURNED ALLPOWERS ALLPOWERS26 on ALLPOWERS R2500 V2 + SE200 200 W Solar Generator Kit (1,920 Wh, 2,500 W): script unanswered, auditor accepted (/cart.js allocated $88.85 to the product and $2.01 to protection. Without the code, the automatic 5% welcome offer took off $45.43.)
