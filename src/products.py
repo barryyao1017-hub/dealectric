@@ -16383,6 +16383,23 @@ PRODUCTS = [
  "ship_notes": ['The selected US variant was sold out at LONGER on 2026-12-21.'],
  "caveats": ['Its build area is too small for a 380 × 50 mm strip laid flat.']},
 
+{"slug": 'longer-3d-touch-31-kit',
+ "brand": 'LONGER',
+ "program": 'awin:longer',
+ "category": '3d-printer',
+ "name": 'LONGER 3D Touch Auto-Leveling Kit V3.1 for LK Series',
+ "model": '3D Touch 3.1 Kit',
+ "url": 'https://www.longer.net/products/3d-touch-kits-for-longer-lk-series-3d-printer',
+ "price": 46.99,
+ "verified": '2026-12-21',
+ "specs": [('US variant', 'Version 3.1, the US listing’s single Default Title selection'), ('Compatibility', 'LONGER LK5 Pro, LK1, LK1 Pro, LK4 and LK4 Pro'), ('In the box', 'Contact probe, mainboard cable, bracket and probe pin'), ('LK5 Pro setup', 'Use the matching printhead bracket and precompiled probe firmware, then set the Z-offset and update the slicer’s start G-code')],
+ "warranty": "12 months on the laser module, motherboard, touch screen, motor and power adapter, and 3 months on wearing parts such as rollers, belts and cables, counted from the date of receipt; only for machines bought through LONGER's own channels, with proof of purchase.",
+ "returns": 'LONGER’s general policy allows eligible returns within 30 days of delivery with the original receipt, intact contents and a service fee.',
+ "summary": 'A contact-probe retrofit for a compatible LONGER printer you already own.',
+ "fit": 'The direct upgrade for an LK5 Pro owner who wants automatic bed compensation and is comfortable doing the installation.',
+ "ship_notes": ['The version 3.1 kit was orderable at LONGER US on 2026-12-21.', 'LONGER’s US shipping policy lists 1–3 business days for standard processing and free flat-rate shipping on US orders over $49. Read 2026-12-21.'],
+ "caveats": ['LONGER’s LK5 Pro installation guide calls for a printed mount matched to the printhead. It provides separate Classic and DualBlower bracket files.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
