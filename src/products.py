@@ -16471,6 +16471,23 @@ PRODUCTS = [
  "ship_notes": ['Birdfy’s US store showed Standard Packaging in stock with estimated delivery in 3–7 business days on 2026-12-21.'],
  "caveats": ['The front portrait lens is the only lens with a 100 fps mode.', 'Confirm the hardware revision with the seller if you need 5 GHz Wi-Fi.']},
 
+{"slug": 'birdfy-feeder-bamboo',
+ "brand": 'Birdfy',
+ "program": 'awin:birdfy',
+ "category": 'bird-feeder-camera',
+ "name": 'Birdfy Feeder Bamboo Smart Bird Feeder with Camera and Solar Panel',
+ "model": 'Feeder Bamboo, full-size dual-bin solar kit',
+ "url": 'https://www.birdfy.com/products/birdfy-feeder-bamboo',
+ "price": 219.99,
+ "verified": '2026-12-22',
+ "specs": [('Seed capacity', '3.5 L total across two bins'), ('Recorded video', '2304 × 1296 at 20 fps in high-quality mode or 1920 × 1080 at 30 fps in standard mode'), ('Solar charging', 'Separate 3 W panel included'), ('Wi-Fi', '2.4 GHz'), ('Bird identification', 'Automatic species names included without a paid plan')],
+ "warranty": 'Two years from delivery for online orders.',
+ "returns": 'Standard window is 30 days from receipt. Buyer pays return shipping for discretionary returns.',
+ "summary": 'Full-size solar camera feeder with two bins that together hold 3.5 L of seed.',
+ "fit": 'For busy yards where birds use up the seed and maximizing capacity is worth the higher upfront price.',
+ "ship_notes": ['Birdfy’s U.S. store showed the kit in stock with estimated delivery in 3–7 business days on 2026-12-22.'],
+ "caveats": ['Requires 2.4 GHz Wi-Fi.', 'The 3.5 L rating is the combined capacity of both bins.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
