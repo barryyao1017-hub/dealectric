@@ -15614,6 +15614,23 @@ PRODUCTS = [
  "ship_notes": ['Open for US reservations on 2026-12-21. The $529 total consists of a $30 refundable deposit and a $499 balance. QIDI estimates dispatch about three months after order placement and full payment.'],
  "caveats": ['Using the auxiliary nozzle reduces available width by 20 mm and height by 5 mm compared with the main nozzle alone.']},
 
+{"slug": 'qidi-q2c-combo',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Q2C Combo Enclosed 3D Printer with QIDI Box and One Filament Spool',
+ "model": 'Q2C Combo',
+ "url": 'https://us.qidi3d.com/products/q2c?variant=51316071137600',
+ "price": 529,
+ "verified": '2026-12-21',
+ "specs": [('Exact US variant', 'Q2C Combo with one random filament spool, variant 51316071137600, SKU Q2C001+Q2CBOX001+PLAMHS'), ('Build volume', '270 × 270 × 256 mm (width × depth × height)'), ('Automatic PLA colors', 'Up to four compatible PLA spools through the included QIDI Box')],
+ "warranty": 'QIDI advertises one year of printer coverage on the US listing, read 2026-12-21.',
+ "returns": 'QIDI advertises a 14-day window for eligible returns on the US listing, read 2026-12-21.',
+ "summary": 'The Q2C Combo bundles a printer with a 270 mm build width and a four-slot QIDI Box for automatic PLA color changes.',
+ "fit": 'A lower-priced option for a wide four-color PLA print when QIDI restocks the Combo.',
+ "ship_notes": ['QIDI’s US store showed Sold Out for this exact variant on 2026-12-21. Its purchase button and variant availability data both showed it was unavailable.'],
+ "caveats": ['QIDI selects the included filament spool at random. A four-color job needs a compatible spool in each of the four colors you plan to use.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
