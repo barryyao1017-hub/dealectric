@@ -15597,6 +15597,23 @@ PRODUCTS = [
  "ship_notes": ['QIDI says in-stock orders leave its US warehouse within three business days after processing. Peak-season shipping can take longer. Read 2026-12-21.', 'The Polar Cooler ships in a separate parcel within one month. Read 2026-12-21.', 'QIDI lists free printer and QIDI Box shipping with delivery in 3–10 business days in the contiguous 48 states. Its shipping table lists a $280 Q2 or Q2 Combo charge for remote destinations including Alaska, Hawaii, Puerto Rico and Guam. Read 2026-12-21.'],
  "caveats": ['The Q2 Combo reviewed by Tom’s Hardware came with a small filament sample. Full-size spools, extra QIDI Boxes and the expansion kit are separate purchases.', 'QIDI excludes generic TPU, TPU 95A, TPE, QIDI PAHT-CF and glow-in-the-dark PLA from the Box. The printer can feed supported flexibles from the external spool holder.', 'QIDI caps the chamber at 45 °C for PLA when using active chamber heating with the Polar Cooler. For other materials, QIDI says to keep the chamber at or below the filament’s softening point.']},
 
+{"slug": 'qidi-q3d',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Q3D Dual-Nozzle 3D Printer',
+ "model": 'Q3D Standard',
+ "url": 'https://us.qidi3d.com/products/q3d?variant=68128258949440',
+ "price": 529,
+ "verified": '2026-12-21',
+ "specs": [('US variant', 'Standard pre-sale, SKU Q3D001'), ('Main-nozzle build volume', '260 × 260 × 260 mm'), ('Auxiliary or dual-nozzle build volume', '240 × 260 × 255 mm'), ('Included hardware', 'Main and auxiliary nozzles'), ('Active chamber heat', 'Up to 70 °C, per QIDI')],
+ "warranty": 'One year from receipt under QIDI’s US warranty statement.',
+ "returns": 'The $30 reservation deposit is refundable. After delivery, eligible returns must be requested within 14 calendar days.',
+ "summary": 'A dual-nozzle printer that can keep a model filament and a separate support filament loaded for the same print.',
+ "fit": 'Choose it when your part and separate supports fit the dual-nozzle build area.',
+ "ship_notes": ['Open for US reservations on 2026-12-21. The $529 total consists of a $30 refundable deposit and a $499 balance. QIDI estimates dispatch about three months after order placement and full payment.'],
+ "caveats": ['Using the auxiliary nozzle reduces available width by 20 mm and height by 5 mm compared with the main nozzle alone.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
