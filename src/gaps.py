@@ -370,7 +370,7 @@ GAP_PAGES = [
  "published": '2026-11-02',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['amazfit-active-2-round', 'amazfit-active-max', 'amazfit-balance-2', 'amazfit-bip-6', 'amazfit-bip-max', 'amazfit-helio-strap', 'amazfit-t-rex-3', 'amazfit-active-2-square']},
+ "products": ['amazfit-active-2-round', 'amazfit-active-max', 'amazfit-balance-2', 'amazfit-bip-6', 'amazfit-bip-max', 'amazfit-helio-strap', 'amazfit-t-rex-3', 'amazfit-active-2-square', 'amazfit-active-2-amazon']},
 
 # ---------------- best-smartwatch-for-iphone-two-week-battery (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-smartwatch-for-iphone-two-week-battery',
@@ -389,7 +389,7 @@ GAP_PAGES = [
  "published": '2026-11-02',
  "checked": '2026-11-08',
  "updated": '2026-11-29',
- "products": ['amazfit-active-2-round', 'amazfit-active-max', 'amazfit-bip-6', 'amazfit-bip-max']},
+ "products": ['amazfit-active-2-round', 'amazfit-active-max', 'amazfit-bip-6', 'amazfit-bip-max', 'amazfit-active-2-amazon']},
 
 # ---------------- best-golf-watch-under-300-with-fitness-tracking (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-golf-watch-under-300-with-fitness-tracking',
@@ -2524,13 +2524,13 @@ GAP_PAGES = [
  "desc": 'Measured brightness, fan noise and battery for the XGIMI MoGo 4, Nebula Mars 3 Air, Nebula Capsule 3 and MoGo 4 Laser: what each delivers in its quiet and battery modes, not only on the box.',
  "answer": '<p class="lead"><strong>Short answer.</strong> The best mini projector is the XGIMI MoGo 4, but its 450 ISO lumens need the loud Performance mode: ProjectorCentral measured 400 lumens at 48–52 dBA. In ECO, the mode behind its 2.5-hour battery claim, it gave 151–154 lumens; The Hook Up got 112 from the Nebula Capsule 3.</p>',
  "columns": [('rated', 'Rated brightness'), ('plugged', 'Measured, plugged in'), ('fan', 'Measured fan noise'), ('battery', 'Measured on battery'), ('charge', 'Charging input')],
- "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'rated': '450 ISO lm (XGIMI)', 'plugged': '400–404 lm in Performance; 258–270 lm in Standard (ProjectorCentral)', 'fan': '48.2–52.4 dBA in Performance; 31.1–32.2 dBA in Standard, in a 30.5 dBA room (ProjectorCentral)', 'battery': '151–154 lm in ECO; Standard lasted a 90-min film (ProjectorCentral); 1 h 52 min in Standard (Expert Reviews); rated 2.5 h in ECO (XGIMI)', 'charge': 'USB-C PD 3.0, 65–150 W at 20 V (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'nebula-mars-3-air', 'model': 'Nebula Mars 3 Air', 'cells': {'rated': '400 ANSI lm (soundcore)', 'plugged': '372–399 lm (ProjectorCentral); 450 lm (The Hook Up)', 'fan': '40.0–40.3 dBA at 36 in in each mode tested, in a 38.9 dBA room (ProjectorCentral)', 'battery': '145 lm in Eco for 3 h 10 min (ProjectorCentral); 128 lm for 3 h 23 min (The Hook Up)', 'charge': '19 V/4.74 A adapter on a proprietary port only; no USB-C port (Nebula manual; ProjectorCentral)', 'price': '$519.99 at soundcore.com (read 2026-12-18)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3 (Google TV)', 'cells': {'rated': '200 ANSI lm (soundcore)', 'plugged': '161 lm (The Hook Up); 201 lm in Bright mode (ProjectorReviews)', 'fan': '38.3 dB at 18 in at full brightness (The Hook Up)', 'battery': '112 lm in Eco for 2 h 53 min (The Hook Up)', 'charge': 'USB-C PD 20 V/2.25 A, 45 W (soundcore)'}}, {'track': 'xgimi-mogo-4-laser', 'brand': 'XGIMI', 'model': 'MoGo 4 Laser', 'url': 'https://us.xgimi.com/products/mogo-4-laser', 'cells': {'rated': '550 ISO lm (XGIMI)', 'plugged': '370–390 lm in standard settings (Laurent Willen)', 'fan': "Under 40 dB close up in standard mode; Performance 'very noisy' (Laurent Willen)", 'battery': 'Under 200 lm in Eco; 1.5–2 h at standard brightness (Laurent Willen)', 'charge': 'USB-C PD 3.0, 65–150 W at 20 V (XGIMI)', 'price': '$538.99 on Amazon (checked 2026-12-18); $539 at XGIMI (read 2026-12-18)'}}],
+ "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'rated': '450 ISO lm (XGIMI)', 'plugged': '400–404 lm in Performance; 258–270 lm in Standard (ProjectorCentral)', 'fan': '48.2–52.4 dBA in Performance; 31.1–32.2 dBA in Standard, in a 30.5 dBA room (ProjectorCentral)', 'battery': '151–154 lm in ECO; Standard lasted a 90-min film (ProjectorCentral); 1 h 52 min in Standard (Expert Reviews); rated 2.5 h in ECO (XGIMI)', 'charge': 'USB-C PD 3.0, 65–150 W at 20 V (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'nebula-mars-3-air', 'model': 'Nebula Mars 3 Air', 'cells': {'rated': '400 ANSI lm (soundcore)', 'plugged': '372–399 lm (ProjectorCentral); 450 lm (The Hook Up)', 'fan': '40.0–40.3 dBA at 36 in in each mode tested, in a 38.9 dBA room (ProjectorCentral)', 'battery': '145 lm in Eco for 3 h 10 min (ProjectorCentral); 128 lm for 3 h 23 min (The Hook Up)', 'charge': '19 V/4.74 A adapter on a proprietary port only; no USB-C port (Nebula manual; ProjectorCentral)', 'price': '$519.99 at soundcore.com (read 2026-12-18)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3 (Google TV)', 'cells': {'rated': '200 ANSI lm (soundcore)', 'plugged': '161 lm (The Hook Up); 201 lm in Bright mode (ProjectorReviews)', 'fan': '38.3 dB at 18 in at full brightness (The Hook Up)', 'battery': '112 lm in Eco for 2 h 53 min (The Hook Up)', 'charge': 'USB-C PD 20 V/2.25 A, 45 W (soundcore)'}}, {'slug': 'xgimi-mogo-4-laser', 'brand': 'XGIMI', 'model': 'XGIMI MoGo 4 Laser', 'url': 'https://us.xgimi.com/products/mogo-4-laser', 'cells': {'rated': '550 ISO lm (XGIMI)', 'plugged': '370–390 lm in standard settings (Laurent Willen)', 'fan': "Under 40 dB close up in standard mode; Performance 'very noisy' (Laurent Willen)", 'battery': 'Under 200 lm in Eco; 1.5–2 h at standard brightness (Laurent Willen)', 'charge': 'USB-C PD 3.0, 65–150 W at 20 V (XGIMI)', 'price': '$538.99 on Amazon (checked 2026-12-18); $539 at XGIMI (read 2026-12-18)'}}],
  "after": '\n<h2>What the differences mean</h2><ul><li><strong>Box lumens need the loud mode.</strong> The MoGo 4 reaches 90% of its rating only in Performance: 404 ÷ 450 = 0.90. That mode measured 48–52 dBA. In ECO it gives 153 ÷ 450 = 34% of the rating.</li><li><strong>Plugged-in gap vs battery gap.</strong> Plugged in, the MoGo 4 is 400 ÷ 161 = 2.5× brighter than the Capsule 3. On battery the gap shrinks to 153 ÷ 112 = 1.4×.</li><li><strong>Quiet brightness.</strong> In Standard, the MoGo 4 measured about 264 lm at 31–32 dBA. The Mars 3 Air measured 383 lm in Standard picture mode: 383 ÷ 264 = 1.45× the light. Its fan read 40.0–40.3 dBA in the modes ProjectorCentral measured, but that was in a 38.9 dBA room (the MoGo 4\'s room was 30.5 dBA), so the two reviews\' dBA figures can\'t be subtracted.</li><li><strong>A full film on battery.</strong> The Mars 3 Air ran 3 h 10 min = 190 min at 145 lm, 40 minutes past its 2.5-hour rating. The MoGo 4 has the same 2.5-hour ECO rating (151–154 lm in ECO), but its measured runs are in Standard: a 90-min film (ProjectorCentral) and 1 h 52 min (Expert Reviews).</li><li><strong>Weight.</strong> Capsule 3: 0.85 kg (soundcore). MoGo 4: 2.9 lb = 1.3 kg. Mars 3 Air: 3.7 lb = 1.7 kg (ProjectorCentral for both).</li></ul><table><thead><tr><th>Use</th><th>Fits</th><th>Why</th></tr></thead><tbody><tr><td>Bedroom or ceiling, plugged in, quiet</td><td>XGIMI MoGo 4 $398.99 on Amazon (checked 2026-12-18): <a href="https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20</a></td><td>258–270 lm at 31–32 dBA in Standard, barely above a 30.5 dBA room</td></tr><tr><td>A 2.5-hour movie on battery</td><td>Nebula Mars 3 Air $519.99 at soundcore.com (read 2026-12-18): <a href="https://dealectric.com/go/nebula-mars-3-air" rel="sponsored nofollow noopener">https://dealectric.com/go/nebula-mars-3-air</a></td><td>3 h 10 min measured at 145 lm</td></tr><tr><td>Smallest bag, small image</td><td>Nebula Capsule 3 (Google TV) $385.50 at soundcore.com (read 2026-12-07; list price $529.99): <a href="https://dealectric.com/go/nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv" rel="sponsored nofollow noopener">https://dealectric.com/go/nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv</a></td><td>0.85 kg, and a 45 W USB-C PD power bank can charge it</td></tr><tr><td>Camping with a laptop power bank</td><td>XGIMI MoGo 4</td><td>Takes 65–150 W USB-C PD at 20 V. The Mars 3 Air has no USB-C power input</td></tr></tbody></table><h2>Rated lumens vs the mode you will actually use</h2><p>Each of these projectors has power modes that trade brightness for fan noise and runtime, and the box number comes from the brightest one. ProjectorCentral (Nikki Kahl) measured the MoGo 4 in all three modes across four picture modes: Performance 400–404 lm, Standard 258–270 lm, ECO 151–154 lm. The reviewer also noted that Performance boosts brightness at the expense of color. XGIMI rates the 2.5-hour battery figure in ECO mode. Expert Reviews (Stuart Andrews) got 1 h 52 min of streaming in Standard. XGIMI\'s PowerBase Stand is rated for up to 5 hours with the MoGo 4 series.</p><p>The Mars 3 Air behaves differently. ProjectorCentral (Brian Nadel) measured its fan at about 40 dBA in each mode it tested, in a 38.9 dBA room, and its Auto setting puts it into Eco as soon as you unplug, at about 145 lm. For the Capsule 3, The Hook Up measured 161 lm plugged in and 112 lm in Eco on its 200-lumen LED unit. ProjectorReviews (Philip Boyle) measured 201 lm in Bright mode and 125–145 lm in the other picture modes on the Google TV model, and reports output about 40% lower on battery.</p><p>Treat small differences with care. ProjectorCentral uses ISO 21118 and The Hook Up uses a nine-point ANSI average, so a few percent between products from different labs means little. Power is the other split. The Capsule 3 charges over USB-C from a 45 W PD charger. The MoGo 4 and MoGo 4 Laser need 65–150 W at 20 V. The Mars 3 Air charges only through its 19 V/4.74 A adapter on a proprietary power port.</p><h2>Not recommended</h2><p><strong>XGIMI MoGo 4 Laser, if you are buying it for brightness.</strong> It costs $538.99 on Amazon (checked 2026-12-18) and $539 at XGIMI (read 2026-12-18). It is rated 550 ISO lumens. Laurent Willen measured 370–390 lm in standard configurations, which is no more than ProjectorCentral\'s 400 lm for the regular MoGo 4. He found Eco under 200 lm and got 1.5–2 hours at standard brightness, and XGIMI gives it the same 2.5-hour battery rating as the LED model. Willen measured 975:1 contrast before calibration, so buy it for its laser color and contrast, not for extra light.</p>\n',
  "sources": [('MoGo 4 measured lumens by power and picture mode, fan dBA by mode, ECO and Standard battery runtime, 2.9 lb weight (read 2026-11-17)', 'https://www.projectorcentral.com/xgimi-mogo-4-1080p-smart-portable-projector-review.htm'), ('MoGo 4: 1 h 52 min battery in Standard mode while streaming (read 2026-11-17)', 'https://www.expertreviews.co.uk/technology/tvs-home-cinema/xgimi-mogo-4-review'), ('MoGo 4 charging input 65–150 W at 20 V, USB-C PD 3.0, 2.5 h rated in Eco mode, PowerBase Stand up to 5 h (read 2026-11-17)', 'https://us.xgimi.com/pages/mogo-4'), ('PowerBase Stand rated up to 5 h of video with the MoGo 4 series (read 2026-11-17)', 'https://us.xgimi.com/products/xgimi-powerbase-stand-for-mogo-4-series'), ('MoGo 4 Laser price $539 (read 2026-12-18); rated 550 ISO lumens, 2.5 h battery claim, Google TV with Netflix (read 2026-11-17)', 'https://us.xgimi.com/products/mogo-4-laser'), ('MoGo 4 Laser rated 550 ISO lumens, 2.5 h in Eco, USB-C PD 3.0 65–150 W at 20 V, Google TV with Netflix (read 2026-11-17)', 'https://us.xgimi.com/pages/mogo-4-laser'), ('MoGo 4 Laser measured lumens, Eco output, noise, contrast and runtime (read 2026-11-17)', 'https://www.laurentwillen.com/en/test-reviews/projectors-tests-reviews/xgimi-mogo-4-laser-test-review'), ('Mars 3 Air measured lumens, 145 lm in Eco, fan dBA in a 38.9 dBA room, 3 h 10 min runtime, auto-Eco on battery, 3.7 lb, proprietary power port, no USB-C port (read 2026-11-17)', 'https://www.projectorcentral.com/anker-mars-3-air-portable-led-projector-review.htm'), ('Mars 3 Air price $519.99 (read 2026-12-18); rated 400 ANSI lumens, 19 V/4.74 A power, built-in Netflix, 1.693 kg (read 2026-11-17)', 'https://www.soundcore.com/products/mars-3-air-projectors-d2325'), ('Mars 3 Air: adapter rated 19.0 V/4.74 A; battery charged with the provided adapter (read 2026-11-17)', 'https://service.soundcore.com/article-description/Nebula-Mars-3-Air-USER-GUIDE--D2325'), ('Capsule 3 and Mars 3 Air: plugged-in and Eco lumens, fan dB, battery runtimes (The Hook Up, read 2026-11-17)', 'https://www.thesmarthomehookup.com/test_install/?p=6317'), ('Capsule 3 (Google TV) lumens by picture mode and about 40% drop on battery (ProjectorReviews, read 2026-11-17)', 'https://www.projectorreviews.com/nebula/nebula-capsule-3-series-portable-led-projector-review'), ('Capsule 3 rated 200 ANSI lumens, 0.85 kg, PD 20 V/2.25 A input, 2.5 h in Eco (read 2026-11-17)', 'https://www.soundcore.com/products/capsule-3-projectors-d2425'), ('Capsule 3: 45 W PD charger, USB-C is charge-only, Netflix pre-installed (read 2026-11-17)', 'https://service.soundcore.com/article-description/Capsule-3-FAQ')],
  "published": '2026-11-05',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'nebula-capsule-3-laser', 'nebula-mars-3', 'nebula-mars-3-air', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2']},
+ "products": ['nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'nebula-capsule-3-laser', 'nebula-mars-3', 'nebula-mars-3-air', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2', 'xgimi-mogo-4-laser-3']},
 
 # ---------------- G131: best-3d-printer-for-kids ----------------
 # ---------------- best-3d-printer-for-kids (research method ab-2026-11, 2026-11-17) ----------------
@@ -3564,7 +3564,7 @@ GAP_PAGES = [
  "desc": 'Elite Screens Yard Master 2 vs tripod, pull-up and fold-up screens, with the projector lumens each size needs to hit a 16 fL cinema picture.',
  "answer": '<p class="lead"><strong>Short answer.</strong> The best portable projector screen is the Elite Screens Yard Master 2. Because its tensioned surface has 1.3 gain, a 105-inch screen needs only about 403 ANSI lumens to reach the 16 fL cinema target. A 100-inch 1.1-gain tripod screen needs 432.</p>',
  "columns": [('size', 'Size compared'), ('area', 'Picture area'), ('gain', 'Rated gain'), ('lumens16', 'Projector lumens for 16 fL'), ('fl200', 'Brightness from a 200-lumen projector'), ('build', 'Build')],
- "rows": [{'track': 'elite-screens-yard-master-2-cinewhite-uhd-b-oms105h2', 'brand': 'Elite Screens', 'model': 'Yard Master 2 (CineWhite UHD-B, OMS105H2)', 'url': 'https://elitescreens.com/products/yard-master-2-series/', 'cells': {'size': '105 in 16:9 (sold 58–140 in)', 'area': '32.7 sq ft', 'gain': '1.3 (Elite); The Hook Up measured 1.27 on the same material', 'lumens16': 'about 403', 'fl200': '7.9 fL', 'build': 'Tensioned folding aluminum frame with legs, stakes and rope; works with ultra-short, short and standard throw (Elite)', 'price': '$249 on Amazon (checked 2026-12-08); $273 at Elite for the 105-inch OMS105H2 on 2026-11-21 (sizes from $160)'}}, {'track': 'elite-screens-tripod-series-t100uwh', 'brand': 'Elite Screens', 'model': 'Tripod Series (T100UWH)', 'url': 'https://elitescreens.com/products/tripod-series/', 'cells': {'size': '100 in 16:9 (60–120 in 16:9; 4:3 and 1:1 also sold)', 'area': '29.7 sq ft', 'gain': '1.1 (MaxWhite 2, Elite)', 'lumens16': 'about 432', 'fl200': '7.4 fL', 'build': 'Roll-up tripod with keystone eliminator; Elite says it does not work with ultra-short or short-throw projectors', 'price': '$190 for the 100-inch T100UWH (maker, 2026-11-21; sizes from $142)'}}, {'slug': 'aurzen-120-inch-portable-projector-screen', 'model': 'Aurzen 120-inch Portable Projector Screen', 'cells': {'size': '120 in 16:9', 'area': '42.7 sq ft', 'gain': '1.1 (Aurzen)', 'lumens16': 'about 622', 'fl200': '5.1 fL', 'build': 'Foldable wrinkle-free milk-silk fabric (Aurzen)'}}, {'track': 'elite-screens-ezcinema-2-floor-pull-up', 'brand': 'Elite Screens', 'model': 'ezCinema 2 floor pull-up', 'url': 'https://shop.elitescreens.com/products/elite-screen-ezcinema-2', 'cells': {'size': '84 in 16:9 (70–107 in 16:9 sold)', 'area': '20.9 sq ft', 'gain': '1.1 (MaxWhite 2, Elite)', 'lumens16': 'about 305', 'fl200': '10.5 fL', 'build': 'Scissor-backed floor pull-up with carrying bag; Elite says it does not work with ultra-short or short-throw projectors', 'price': 'Elite lists the 110" 16:10 at $785 and in stock, and the 84" 16:9 at $363 (read 2026-12-20).'}}, {'slug': 'vevor-100-inch-16-9-projector-screen-with-stand-zg-x100', 'model': 'VEVOR 100-inch 16:9 Projector Screen with Stand (ZG-X100)', 'cells': {'size': '100 in 16:9 (86.6 × 49.0 in fabric)', 'area': '29.5 sq ft', 'gain': "VEVOR's page gives no gain rating; 1.0 assumed in the next two columns", 'lumens16': 'about 472 at 1.0 gain', 'fl200': '6.8 fL at 1.0 gain', 'build': 'PVC sheet on a tripod stand, 7.83 lb, 170° viewing angle (VEVOR)', 'price': '$91.90 on vevor.com, 2026-12-08'}}, {'track': 'xgimi-portable-outdoor-screen', 'brand': 'XGIMI', 'model': 'Portable Outdoor Screen', 'url': 'https://us.xgimi.com/products/xgimi-portable-outdoor-screen', 'cells': {'size': '70 in', 'area': 'about 14.5 sq ft, calculated as 16:9', 'gain': "XGIMI's page gives no gain rating; 1.0 assumed in the next two columns", 'lumens16': 'about 233 at 1.0 gain', 'fl200': '13.8 fL at 1.0 gain', 'build': 'Aluminum frame with elastic cord, 60-second setup, fits in a backpack (XGIMI)', 'price': '$99 (maker, 2026-11-21)'}}, {'track': 'elite-screens-yard-master-2-wraithveil-dual', 'brand': 'Elite Screens', 'model': 'Yard Master 2 WraithVeil Dual', 'url': 'https://shop.elitescreens.com/products/elite-screen-yard-master-2-wraithveil-dual', 'cells': {'size': '120 in 16:9 (105–180 in, Elite)', 'area': '42.7 sq ft', 'gain': '0.8 (WraithVeil Dual, Elite)', 'lumens16': 'about 855', 'fl200': '3.7 fL', 'build': 'Same folding frame as the Yard Master 2; one material for front and rear projection', 'price': 'Sold out at Elite (read 2026-12-16); last listed at $503 for 105" and $721 for 135" (maker, 2026-12-07; also 120" and 125" at $532, 150" at $1,044 and 180" at $1,567)'}}],
+ "rows": [{'track': 'elite-screens-yard-master-2-cinewhite-uhd-b-oms105h2', 'brand': 'Elite Screens', 'model': 'Yard Master 2 (CineWhite UHD-B, OMS105H2)', 'url': 'https://elitescreens.com/products/yard-master-2-series/', 'cells': {'size': '105 in 16:9 (sold 58–140 in)', 'area': '32.7 sq ft', 'gain': '1.3 (Elite); The Hook Up measured 1.27 on the same material', 'lumens16': 'about 403', 'fl200': '7.9 fL', 'build': 'Tensioned folding aluminum frame with legs, stakes and rope; works with ultra-short, short and standard throw (Elite)', 'price': '$249 on Amazon (checked 2026-12-08); $273 at Elite for the 105-inch OMS105H2 on 2026-11-21 (sizes from $160)'}}, {'track': 'elite-screens-tripod-series-t100uwh', 'brand': 'Elite Screens', 'model': 'Tripod Series (T100UWH)', 'url': 'https://elitescreens.com/products/tripod-series/', 'cells': {'size': '100 in 16:9 (60–120 in 16:9; 4:3 and 1:1 also sold)', 'area': '29.7 sq ft', 'gain': '1.1 (MaxWhite 2, Elite)', 'lumens16': 'about 432', 'fl200': '7.4 fL', 'build': 'Roll-up tripod with keystone eliminator; Elite says it does not work with ultra-short or short-throw projectors', 'price': '$190 for the 100-inch T100UWH (maker, 2026-11-21; sizes from $142)'}}, {'slug': 'aurzen-120-inch-portable-projector-screen', 'model': 'Aurzen 120-inch Portable Projector Screen', 'cells': {'size': '120 in 16:9', 'area': '42.7 sq ft', 'gain': '1.1 (Aurzen)', 'lumens16': 'about 622', 'fl200': '5.1 fL', 'build': 'Foldable wrinkle-free milk-silk fabric (Aurzen)'}}, {'track': 'elite-screens-ezcinema-2-floor-pull-up', 'brand': 'Elite Screens', 'model': 'ezCinema 2 floor pull-up', 'url': 'https://shop.elitescreens.com/products/elite-screen-ezcinema-2', 'cells': {'size': '84 in 16:9 (70–107 in 16:9 sold)', 'area': '20.9 sq ft', 'gain': '1.1 (MaxWhite 2, Elite)', 'lumens16': 'about 305', 'fl200': '10.5 fL', 'build': 'Scissor-backed floor pull-up with carrying bag; Elite says it does not work with ultra-short or short-throw projectors', 'price': 'Elite lists the 110" 16:10 at $785 and in stock, and the 84" 16:9 at $363 (read 2026-12-20).'}}, {'slug': 'vevor-100-inch-16-9-projector-screen-with-stand-zg-x100', 'model': 'VEVOR 100-inch 16:9 Projector Screen with Stand (ZG-X100)', 'cells': {'size': '100 in 16:9 (86.6 × 49.0 in fabric)', 'area': '29.5 sq ft', 'gain': "VEVOR's page gives no gain rating; 1.0 assumed in the next two columns", 'lumens16': 'about 472 at 1.0 gain', 'fl200': '6.8 fL at 1.0 gain', 'build': 'PVC sheet on a tripod stand, 7.83 lb, 170° viewing angle (VEVOR)', 'price': '$91.90 on vevor.com, 2026-12-08'}}, {'slug': 'xgimi-portable-outdoor-screen', 'brand': 'XGIMI', 'model': 'XGIMI Portable Outdoor Screen', 'url': 'https://us.xgimi.com/products/xgimi-portable-outdoor-screen', 'cells': {'size': '70 in', 'area': 'about 14.5 sq ft, calculated as 16:9', 'gain': "XGIMI's page gives no gain rating; 1.0 assumed in the next two columns", 'lumens16': 'about 233 at 1.0 gain', 'fl200': '13.8 fL at 1.0 gain', 'build': 'Aluminum frame with elastic cord, 60-second setup, fits in a backpack (XGIMI)', 'price': '$99 (maker, 2026-11-21)'}}, {'track': 'elite-screens-yard-master-2-wraithveil-dual', 'brand': 'Elite Screens', 'model': 'Yard Master 2 WraithVeil Dual', 'url': 'https://shop.elitescreens.com/products/elite-screen-yard-master-2-wraithveil-dual', 'cells': {'size': '120 in 16:9 (105–180 in, Elite)', 'area': '42.7 sq ft', 'gain': '0.8 (WraithVeil Dual, Elite)', 'lumens16': 'about 855', 'fl200': '3.7 fL', 'build': 'Same folding frame as the Yard Master 2; one material for front and rear projection', 'price': 'Sold out at Elite (read 2026-12-16); last listed at $503 for 105" and $721 for 135" (maker, 2026-12-07; also 120" and 125" at $532, 150" at $1,044 and 180" at $1,567)'}}],
  "after": '\n<h2>What the differences mean</h2><p>Every figure in the table comes from three lines of arithmetic. Elite\'s formula is brightness = lumens × gain ÷ area.</p><ul><li><strong>Picture area</strong> of a 16:9 screen = 0.4273 × diagonal² ÷ 144 sq ft. For a 105-inch screen: 0.4273 × 11,025 ÷ 144 = 32.7 sq ft.</li><li><strong>Brightness</strong> from a 200-lumen projector on the Yard Master 2 at 105 inches: 200 × 1.3 ÷ 32.7 = 7.9 fL. That is below SMPTE\'s 12 fL minimum.</li><li><strong>Lumens for 16 fL</strong> = 16 × area ÷ gain. Yard Master 2 at 105 inches: 16 × 32.7 ÷ 1.3 = 403. Aurzen at 120 inches: 16 × 42.7 ÷ 1.1 = 622.</li><li><strong>Gain advantage:</strong> 1.3 ÷ 1.1 = 1.18. At the same size and lumens, the Yard Master 2 is 18% brighter than any 1.1-gain screen here.</li><li><strong>Size:</strong> the XGIMI\'s 70 inches has 4,900 ÷ 10,000 = 49% of the area of a 100-inch screen. Its $99 buys less picture than VEVOR\'s $91.90 100-inch, but a dim projector lights that smaller area well.</li><li><strong>Price per square foot:</strong> Aurzen 120-inch, 22.50 ÷ 42.7 = $0.53 at the $22.50 the Aurzen cart charges after its automatic HOLIDAY10 discount (read 2026-12-11); at the $24.99 list price it is 24.99 ÷ 42.7 = $0.59. The 105-inch Yard Master 2 is $249 on Amazon (checked 2026-12-08), which works out to 249 ÷ 32.7 = $7.61; Elite listed it at $273 on 2026-11-21 ($8.35). Most of that extra cost goes into the tensioned frame.</li></ul><table><thead><tr><th>Your projector</th><th>Screen and size</th><th>Brightness</th></tr></thead><tbody><tr><td>200 ANSI lumens (Aurzen EAZZE D1G)</td><td>Yard Master 2, 75 in</td><td>200 × 1.3 ÷ 16.7 = 15.6 fL</td></tr><tr><td>450 ISO lumens (XGIMI MoGo 4)</td><td>Yard Master 2, 105 in</td><td>450 × 1.3 ÷ 32.7 = 17.9 fL</td></tr><tr><td>1,000 ANSI lumens (Aurzen EAZZE D1 MAX)</td><td>Aurzen 120 in</td><td>1,000 × 1.1 ÷ 42.7 = 25.7 fL. That is above the 22 fL dark-room maximum, so it suits dusk or a lit patio</td></tr><tr><td>Standard-throw office projector</td><td>Elite Tripod, 100 in 16:9</td><td>Needs about 432 lumens for 16 fL</td></tr></tbody></table><p>If your projector puts out 450 lumens or so, like the XGIMI MoGo 4 (buy on Amazon: <a href="https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20</a>), the 105-inch Yard Master 2 is the size to buy. A 1,000-lumen projector such as the Aurzen EAZZE D1 MAX ($349.99 at Aurzen, $297.50 in the cart after the automatic EAZZE15 discount, read 2026-12-11: <a href="https://dealectric.com/go/aurzen-eazze-d1-max-google-tv-projector" rel="sponsored nofollow noopener">https://dealectric.com/go/aurzen-eazze-d1-max-google-tv-projector</a>) has light to spare. For that pairing, the Aurzen 120-inch foldable screen ($24.99 at Aurzen, $22.50 in the cart after the automatic HOLIDAY10 discount, read 2026-12-11: <a href="https://dealectric.com/go/aurzen-120-inch-portable-projector-screen" rel="sponsored nofollow noopener">https://dealectric.com/go/aurzen-120-inch-portable-projector-screen</a>) is the cheapest way to a 120-inch picture.</p><h2>How bright a portable screen gets: lumens ÷ area × gain</h2><p>Elite Screens\' tech note gives the method. Divide the projector\'s lumens by the screen area in square feet to get foot-lamberts, then multiply by the screen\'s gain. Elite\'s own example is 1,000 lumens on a 100-inch 16:9 screen (about 30 sq ft): 33 fL at 1.0 gain and about 50 fL at 1.5. Elite cites the SMPTE dark-room range of 12 fL minimum, 16 fL ideal and 22 fL maximum. It recommends about 50 fL when there is ambient light.</p><p>Run that formula backwards and you get the largest 16:9 screen a 200-lumen portable projector can light to 16 fL. At 1.3 gain that is about 74 inches. At 1.1 gain it is about 68 inches, or about 79 inches if you accept the 12 fL minimum. At 0.8 gain it is about 58 inches. So 100 to 120 inches only makes sense with a projector of roughly 400 to 620 lumens. Eco and accurate-color modes lower a projector\'s output, so those modes need a smaller screen still.</p><p>Gain ratings are maker claims, so it matters whether they hold up. The Hook Up measured Elite\'s CineWhite UHD-B material at 1.27 gain (409 nits against 322.8 nits from a 1.0-gain Stewart StudioTek 100 reference). That sample was a 100-inch fixed-frame screen, not the folding Yard Master 2, but it uses the same material. The same tests found only 14–20% ambient light rejection, so outdoors this is a screen for dusk or later. Elite rates the Yard Master 2 for a light breeze up to 7 mph on its store page, while its FAQ says below 10 mph. Use the lower figure.</p><h2>Not recommended</h2><p>The Yard Master 2 WraithVeil Dual is a poor match for a battery portable projector. Its 0.8 gain means a 120-inch screen needs about 16 × 42.7 ÷ 0.8 = 855 lumens for 16 fL. A 450-lumen projector gets only 450 × 0.8 ÷ 42.7 = 8.4 fL. It was sold out at Elite on 2026-12-16. If it returns, buy it only if you need to project from behind the screen. Otherwise the standard 1.3-gain Yard Master 2 is brighter and cheaper.</p>\n',
  "sources": [("Foot-lambert formula (lumens ÷ sq ft × gain), Elite's 100-inch example, SMPTE 12/16/22 fL and 50 fL with ambient light", 'https://elitescreens.com/2016/04/ansi-lumens-foot-lamberts-image-luminance/'), ('Yard Master 2: CineWhite UHD-B 1.3 gain, WraithVeil Dual 0.8 gain, 16:9 sizes, compatible throw types, 10 mph FAQ', 'https://elitescreens.com/products/yard-master-2-series/'), ('Yard Master 2 from $160, 7 mph light-breeze limit, stakes, rope and carrying bag (read 2026-11-08)', 'https://shop.elitescreens.com/products/elite-screen-yard-master-2'), ('Yard Master 2 105-inch at $273 as of 2026-10-31 (ProjectorVerdict)', 'https://www.projectorverdict.com/best/best-projector-screen/'), ('Elite Tripod Series from $142, MaxWhite 2 1.1 gain, 60–120 in 16:9, not compatible with ultra-short or short-throw projectors (read 2026-11-08)', 'https://shop.elitescreens.com/products/elite-screen-tripod'), ('Elite ezCinema 2 pull-up at $785 for 110" 16:10 (in stock) and $363 for 84" 16:9 (read 2026-12-20). Rated 1.1 gain, 70–107 in 16:9, not compatible with ultra-short or short-throw projectors (read 2026-11-08)', 'https://shop.elitescreens.com/products/elite-screen-ezcinema-2'), ('Yard Master 2 WraithVeil Dual sold out (read 2026-12-16); last listed at $503 for 105" and $721 for 135", 105–180 in on the store (read 2026-12-07); 0.8 gain, front and rear projection (read 2026-11-08)', 'https://shop.elitescreens.com/products/elite-screen-yard-master-2-wraithveil-dual'), ('Yard Master 2 WraithVeil Dual: 0.8 gain, 105–180 in 16:9, rear or front, folding aluminum frame (read 2026-11-08)', 'https://elitescreens.com/products/yard-master-2-wraithveil-dual-series/'), ('Aurzen 120-inch screen $24.99, $22.50 in the cart after the automatic HOLIDAY10 discount (read 2026-12-11); 1.1 gain, 16:9, milk-silk fabric (read 2026-11-08)', 'https://aurzen.com/products/120-foldable-projector-screen'), ('Aurzen EAZZE D1 MAX, 1,000 ANSI lumens (read 2026-11-08)', 'https://aurzen.com/products/eazze-d1-max-google-tv-projector'), ('Aurzen EAZZE D1G, 200 ANSI lumens (read 2026-11-08)', 'https://aurzen.com/products/aurzen-eazze-d1g-smart-projector-google-tv'), ('VEVOR 100-inch ZG-X100: $91.90 (read 2026-12-08), 86.6 × 49.0 in, 7.83 lb, 170° viewing angle, PVC, no gain listed (read 2026-11-08)', 'https://www.vevor.com/projection-screen-with-stand-c_44541/vevor-projector-screen-with-stand-100-inch-16-9-4k-1080p-hd-movie-screen-170-wide-viewing-wrinkle-free-projection-screen-with-stable-tripod-portable-bag-for-home-theater-immersive-movie-nights-p_010309955894'), ('XGIMI Portable Outdoor Screen: $99, 70 inches, 60-second setup, fits in a backpack (read 2026-11-08)', 'https://us.xgimi.com/products/xgimi-portable-outdoor-screen'), ('XGIMI MoGo 4, 450 ISO lumens (read 2026-11-08)', 'https://us.xgimi.com/products/mogo-4'), ('CineWhite UHD-B measured at 1.27 gain (409 vs 322.8 nits) with 14–20% ambient light rejection (The Hook Up)', 'https://www.thesmarthomehookup.com/best-long-throw-projector-screens-2026-buyers-guide/')],
  "published": '2026-11-08',
@@ -3647,7 +3647,7 @@ GAP_PAGES = [
  "published": '2026-11-08',
  "checked": '2026-11-08',
  "updated": '2026-12-13',
- "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k1c', 'flashforge-adventurer-5m-pro', 'qidi-box', 'qidi-plus5', 'qidi-q2', 'qidi-q2c', 'qidi-q2-combo']},
+ "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k1c', 'flashforge-adventurer-5m-pro', 'qidi-box', 'qidi-plus5', 'qidi-q2', 'qidi-q2c', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 {"slug": 'bluetooth-speaker-for-tv-hdmi-arc-latency',
  "question": 'G187 (gap mining daily 2026-11-08, research method ab-2026-11: bluetooth speaker for tv)',
  "method": 'ab-2026-11', "all_links": True,
@@ -4379,13 +4379,13 @@ GAP_PAGES = [
  "desc": "Netflix can't be cast from a phone to a projector, so a Wi-Fi mini projector needs a licensed Netflix app. We compare the MoGo 4, Capsule 3, MoGo 2 Pro, EAZZE D1 and BOOM mini.",
  "answer": '<p class="lead"><strong>Short answer.</strong> A mini projector with Wi-Fi and Bluetooth plays Netflix only through a licensed built-in app, because Netflix\'s own cast list names no projector. The XGIMI MoGo 4 has it: Google TV with licensed Netflix, Wi-Fi 5, Bluetooth 5.1 and a 2.5-hour Eco battery.</p>',
  "columns": [('netflix', 'Netflix over Wi-Fi'), ('wifi', 'Wi-Fi / casting'), ('bt', 'Bluetooth'), ('lumens', 'Brightness'), ('battery', 'Battery')],
- "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'netflix': 'Licensed Netflix in Google TV (XGIMI)', 'wifi': 'Wi-Fi 5, 2.4/5 GHz; Google Cast (XGIMI)', 'bt': '5.1 (XGIMI); doubles as a Bluetooth speaker (Expert Reviews)', 'lumens': '450 ISO rated; 400–404 measured, 151–154 in ECO (ProjectorCentral)', 'battery': 'Built in: up to 2.5 h in Eco; 1 h 52 min in Standard (Expert Reviews)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'NEBULA Capsule 3 (Google TV)', 'cells': {'netflix': 'Licensed by Netflix, preinstalled (Nebula)', 'wifi': 'Wi-Fi; Chromecast from Android (Nebula)', 'bt': 'BLE 5.1; Bluetooth speaker mode (Nebula)', 'lumens': '200 ANSI rated (Nebula)', 'battery': 'Built in: 2.5 h in Eco; 60–80 min at full brightness (Expert Reviews)'}}, {"asin": 'B0FK4S3H29', 'brand': 'XGIMI', 'model': 'MoGo 2 Pro (New)', 'url': 'https://us.xgimi.com/products/mogo-2-pro-new', 'cells': {'netflix': 'Netflix via Google TV (XGIMI listing)', 'wifi': 'Wi-Fi; Google Cast (ProjectorCentral, MoGo 2 Pro)', 'bt': 'Yes (ProjectorCentral, MoGo 2 Pro)', 'lumens': '430 ISO rated (XGIMI)', 'battery': 'None; wall or 65 W+ power bank (SlashGear, MoGo 2 Pro)', 'price': '$359.00 (maker, 2026-11-10)'}}, {'slug': 'aurzen-eazze-d1-smart-projector', 'model': 'Aurzen EAZZE D1', 'cells': {'netflix': 'Licensed smart TV system with Netflix (ProjectorCentral)', 'wifi': 'Wi-Fi 6 (ProjectorCentral)', 'bt': 'Yes (ProjectorCentral)', 'lumens': '200 ANSI rated (ProjectorCentral)', 'battery': 'None; mains 100–240 V (ProjectorCentral)'}}, {'slug': 'aurzen-boom-mini', 'model': 'Aurzen BOOM mini', 'cells': {'netflix': 'Google TV with Netflix app (The Gadgeteer)', 'wifi': 'Dual-band 2.4/5 GHz (The Gadgeteer)', 'bt': '5.1; audio out to external speakers (The Gadgeteer)', 'lumens': '500 ANSI rated (The Gadgeteer)', 'battery': 'None; plug-in, 29 V / 3.8 A supply (The Gadgeteer)'}}],
+ "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'netflix': 'Licensed Netflix in Google TV (XGIMI)', 'wifi': 'Wi-Fi 5, 2.4/5 GHz; Google Cast (XGIMI)', 'bt': '5.1 (XGIMI); doubles as a Bluetooth speaker (Expert Reviews)', 'lumens': '450 ISO rated; 400–404 measured, 151–154 in ECO (ProjectorCentral)', 'battery': 'Built in: up to 2.5 h in Eco; 1 h 52 min in Standard (Expert Reviews)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'NEBULA Capsule 3 (Google TV)', 'cells': {'netflix': 'Licensed by Netflix, preinstalled (Nebula)', 'wifi': 'Wi-Fi; Chromecast from Android (Nebula)', 'bt': 'BLE 5.1; Bluetooth speaker mode (Nebula)', 'lumens': '200 ANSI rated (Nebula)', 'battery': 'Built in: 2.5 h in Eco; 60–80 min at full brightness (Expert Reviews)'}}, {"slug": "xgimi-mogo-2-pro-new", "asin": 'B0FK4S3H29', 'brand': 'XGIMI', 'model': 'XGIMI MoGo 2 Pro (New)', 'url': 'https://us.xgimi.com/products/mogo-2-pro-new', 'cells': {'netflix': 'Netflix via Google TV (XGIMI listing)', 'wifi': 'Wi-Fi; Google Cast (ProjectorCentral, MoGo 2 Pro)', 'bt': 'Yes (ProjectorCentral, MoGo 2 Pro)', 'lumens': '430 ISO rated (XGIMI)', 'battery': 'None; wall or 65 W+ power bank (SlashGear, MoGo 2 Pro)', 'price': '$359.00 (maker, 2026-11-10)'}}, {'slug': 'aurzen-eazze-d1-smart-projector', 'model': 'Aurzen EAZZE D1', 'cells': {'netflix': 'Licensed smart TV system with Netflix (ProjectorCentral)', 'wifi': 'Wi-Fi 6 (ProjectorCentral)', 'bt': 'Yes (ProjectorCentral)', 'lumens': '200 ANSI rated (ProjectorCentral)', 'battery': 'None; mains 100–240 V (ProjectorCentral)'}}, {'slug': 'aurzen-boom-mini', 'model': 'Aurzen BOOM mini', 'cells': {'netflix': 'Google TV with Netflix app (The Gadgeteer)', 'wifi': 'Dual-band 2.4/5 GHz (The Gadgeteer)', 'bt': '5.1; audio out to external speakers (The Gadgeteer)', 'lumens': '500 ANSI rated (The Gadgeteer)', 'battery': 'None; plug-in, 29 V / 3.8 A supply (The Gadgeteer)'}}],
  "after": '\n<h2>What the differences mean</h2><ul><li><strong>MoGo 4 on battery is dimmer.</strong> ProjectorCentral measured 151–154 lumens in ECO, the mode its 2.5-hour claim depends on: 154 / 450 = 34% of the rating. Plugged in it measured 400–404 lumens, or 89–90% of the rating.</li><li><strong>MoGo 4 in Standard still covers a film.</strong> Expert Reviews ran it for 112 min in Standard mode: 112 / 150 = 75% of the Eco claim, which is enough for a 90–110-minute film.</li><li><strong>Capsule 3 at full brightness runs short.</strong> Expert Reviews puts it at 60–80 min: 60–80 / 150 = 40–53% of the Eco claim. A 2-hour film stops 40–60 minutes early unless you switch to Eco.</li><li><strong>Plug-in brightness.</strong> BOOM mini 500 ANSI / EAZZE D1 200 ANSI = 2.5× the rated output, at the cost of no battery for either.</li><li><strong>Weight.</strong> Capsule 3 0.85 kg vs MoGo 4 1.31 kg: 1.31 − 0.85 = 0.46 kg lighter in the bag.</li></ul><table><thead><tr><th>Use</th><th>Fits best</th><th>Why</th></tr></thead><tbody><tr><td>Movies and Netflix in the backyard or camping</td><td>XGIMI MoGo 4</td><td>Licensed Netflix and 1 h 52 min in Standard mode on its own battery</td></tr><tr><td>Lightest bag, dark rooms</td><td>NEBULA Capsule 3</td><td>0.85 kg with licensed Netflix; use Eco for a full film</td></tr><tr><td>Bedroom Netflix on a small budget</td><td>Aurzen EAZZE D1</td><td>Netflix built in, Wi-Fi 6 and Bluetooth; plugs into the wall</td></tr><tr><td>Brightest picture indoors with Google TV</td><td>Aurzen BOOM mini</td><td>500 ANSI rated, Bluetooth 5.1 to an external speaker</td></tr></tbody></table><p>The battery pick, XGIMI MoGo 4, is $398.99 on Amazon (checked 2026-12-18). Buy on Amazon at <a href="https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20</a>. For the cheapest way to get licensed Netflix, Aurzen EAZZE D1 ($109.50 at checkout on aurzen.com, where the automatic 27EAZZED1 discount Aurzen applies takes it down from $149.99, read 2026-12-11: <a href="https://dealectric.com/go/aurzen-eazze-d1-smart-projector" rel="sponsored nofollow noopener">https://dealectric.com/go/aurzen-eazze-d1-smart-projector</a>).</p><h2>Why Wi-Fi alone doesn\'t get Netflix onto a mini projector</h2><p>Wi-Fi on a mini projector does two jobs: it runs streaming apps on the projector, and it receives a cast or mirror from your phone. Netflix blocks the second route. Its help center lists the only devices a phone can cast Netflix to: Chromecast 3rd gen or older, Google Nest Hub, and select cast-enabled Vizio and Compal TVs. On anything else, Netflix says you won\'t be able to cast from your phone or tablet. It also limits casting and mirroring to Standard and Premium plans, so the ad-supported plan can\'t cast or mirror at all.</p><p>Makers\' own support pages say the same. Nebula\'s Capsule 3 FAQ says AirPlay comes through its Nebula Cast app and that DRM-protected content can\'t be mirrored or cast over AirPlay. It says DRM video plays only over an HDMI cable. The only wireless route that always works is a Netflix app licensed for the projector itself, which the MoGo 4, Capsule 3, MoGo 2 Pro (New), EAZZE D1 and BOOM mini all have. The original 2023 MoGo 2 Pro shows why the label matters: SlashGear wrote that Netflix wouldn\'t certify any XGIMI projector at the time. XGIMI\'s listing for the (New) model now names Netflix through Google TV, so check you\'re buying the (New) version.</p><p>Bluetooth handles sound, not picture. Expert Reviews notes the MoGo 4 can double as a Bluetooth speaker. On the Capsule 3, Nebula says the built-in speaker turns off when a Bluetooth speaker or headphones connect, and it has a Bluetooth Speaker Mode in Settings.</p><h2>Not recommended for this question</h2><p><strong>Aurzen ZIP Tri-Fold.</strong> It is small and has a 5,000 mAh battery, but Aurzen\'s help center says it has no Google TV or built-in streaming apps. It also says Netflix, Hulu and Disney+ can\'t be mirrored or wirelessly cast to it. Its mirroring doesn\'t use Wi-Fi at all, and Aurzen sends Netflix viewers to a separate CastPlay dongle. Its battery is rated at up to 1.5 hours. If you want Wi-Fi streaming, any row in the table above is a better buy.</p>\n',
  "sources": [('Netflix casting: supported devices only (Chromecast 3rd gen or older, Nest Hub, select Vizio and Compal TVs); casting and mirroring on Standard or Premium plans only (read 2026-11-10)', 'https://help.netflix.com/en/node/58351'), ('MoGo 4: Google TV with licensed Netflix, 450 ISO lumens, up to 2.5 h in Eco (auto on battery), Wi-Fi 5 dual-band, Bluetooth 5.1, 1.31 kg (read 2026-11-10)', 'https://us.xgimi.com/products/mogo-4'), ('MoGo 4 measured lumens by power mode: 400–404 Performance, 151–154 ECO (ProjectorCentral, Nikki Kahl, read 2026-11-10)', 'https://www.projectorcentral.com/xgimi-mogo-4-1080p-smart-portable-projector-review.htm'), ('MoGo 4 measured 1 h 52 min streaming in Standard mode; doubles as a Bluetooth speaker (Expert Reviews, Stuart Andrews, read 2026-11-10)', 'https://www.expertreviews.co.uk/technology/tvs-home-cinema/xgimi-mogo-4-review'), ('Capsule 3: licensed by Netflix, 200 ANSI lumens, BLE 5.1, 2.5 h battery in Eco mode, 0.85 kg (Nebula US spec table, read 2026-11-10)', 'https://www.soundcore.com/products/capsule-3-projectors-d2425'), ('Capsule 3: 60–80 min at full brightness, about 2.5 h in Eco (Expert Reviews, Stuart Andrews, read 2026-11-10)', 'https://www.expertreviews.co.uk/technology/tvs-home-cinema/anker-nebula-capsule-3-review'), ("Capsule 3: AirPlay via Nebula Cast, DRM content can't be mirrored over AirPlay and plays only over HDMI cable, Chromecast from Android, Bluetooth Speaker Mode, speaker off when Bluetooth audio connects (Nebula FAQ, read 2026-11-10)", 'https://service.soundcore.com/article-description/Capsule-3-FAQ?ref=Home_Page'), ('MoGo 2 Pro (New): Netflix via Google TV, 430 ISO lumens, $359.00 (XGIMI US store, read 2026-11-10)', 'https://us.xgimi.com/products/mogo-2-pro-new'), ('MoGo 2 Pro: Wi-Fi, Bluetooth, Google Cast, 65 W, 2.4 lb (ProjectorCentral, read 2026-11-10)', 'https://www.projectorcentral.com/XGIMI-MoGo_2_Pro.htm'), ('MoGo 2 Pro: no internal battery, runs from 65 W+ battery pack, Netflix not certified on XGIMI in 2023 (SlashGear, Adam Doud, read 2026-11-10)', 'https://www.slashgear.com/1269397/xgimi-mogo-2-pro-review-smaller-lighter-cheaper-smarter'), ('EAZZE D1: 200 ANSI lumens, Wi-Fi 6, Bluetooth, licensed smart TV system with Netflix, 100–240 V mains (ProjectorCentral, read 2026-11-10)', 'https://www.projectorcentral.com/Aurzen-EAZZE_D1.htm'), ('BOOM mini: 500 ANSI, Google TV, Bluetooth 5.1, dual-band Wi-Fi, plug-in 29 V / 3.8 A, no battery (The Gadgeteer, Chris Balcom, read 2026-11-10)', 'https://the-gadgeteer.com/2025/05/06/aurzen-boom-mini-projector-review-a-mini-projector-that-makes-a-vig-impact/'), ("Aurzen ZIP: no Google TV or Netflix built in, Netflix/Hulu/Disney+ can't be mirrored or cast, Wi-Fi-free mirroring, 5,000 mAh up to 1.5 h, CastPlay recommended (Aurzen help center, read 2026-11-10)", 'https://aurzen.com/pages/aurzen-zip-projector-help-center')],
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['aurzen-boom-mini', 'aurzen-eazze-d1-smart-projector', 'aurzen-zip-tri-fold-mini-projector', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'xgimi-mogo-4']},
+ "products": ['aurzen-boom-mini', 'aurzen-eazze-d1-smart-projector', 'aurzen-zip-tri-fold-mini-projector', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'xgimi-mogo-4', 'xgimi-mogo-2-pro-new']},
 
 # ---------------- G226: best-kvm-switch-docking-station (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-kvm-switch-docking-station',
@@ -5928,7 +5928,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-12-03',
- "products": ['anycubic-kobra-s1-max', 'bambu-lab-h2d', 'bambu-lab-h2s', 'creality-k2-plus', 'creality-k2-plus-combo', 'prusa-core-one-l-plus', 'qidi-box', 'qidi-max4', 'qidi-plus4', 'qidi-plus5']},
+ "products": ['anycubic-kobra-s1-max', 'bambu-lab-h2d', 'bambu-lab-h2s', 'creality-k2-plus', 'creality-k2-plus-combo', 'prusa-core-one-l-plus', 'qidi-box', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-max4-combo']},
 
 # ---------------- G306: solar-generator-with-240v-outlet (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'solar-generator-with-240v-outlet',
@@ -5991,7 +5991,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-12-18',
- "products": ['browning-strike-force-pro-x-1080', 'bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-t5ng-pro-non-cellular']},
+ "products": ['browning-strike-force-pro-x-1080', 'bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-t5ng-pro-non-cellular', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G309: portable-battery-pack-for-camping-fridge-runtime (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'portable-battery-pack-for-camping-fridge-runtime',
@@ -6128,13 +6128,13 @@ GAP_PAGES = [
  "desc": 'The 2.5-hour battery ratings on portable projectors under $1000 are Eco-mode figures. Measured lumens on battery, power bank needs and 2026 prices.',
  "answer": '<p class="lead"><strong>Short answer.</strong> The best portable projector under $1000 for most people is the XGIMI MoGo 4, but its 2.5-hour battery rating is for Eco mode, which it enters when unplugged: ProjectorCentral measured 151 lumens of brightness in Eco, against 400 in Performance mode.</p>',
  "columns": [('rated', 'Rated brightness (full power)'), ('battery_bright', 'Brightest battery mode: lumens / runtime'), ('eco', 'Eco mode (automatic when unplugged): lumens / runtime'), ('power_bank', 'Runs from a USB-C power bank')],
- "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'rated': '450 ISO lm, Performance mode (XGIMI)', 'battery_bright': '258 lm, Standard mode (ProjectorCentral) / 1 h 52 min (Expert Reviews)', 'eco': '151 lm / about 2.5 h (ProjectorCentral)', 'power_bank': 'Yes, 65–150 W USB-C PD (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {"asin": 'B0F5WLWPJG', 'brand': 'XGIMI', 'model': 'MoGo 4 + PowerBase Stand', 'url': 'https://us.xgimi.com/products/mogo-4-with-powerbase-stand', 'cells': {'rated': '450 ISO lm, Performance mode (XGIMI)', 'battery_bright': '258 lm (ProjectorCentral); the stand roughly doubles runtime (ProjectorCentral)', 'eco': '151 lm (ProjectorCentral) / up to 5 h with the stand (XGIMI)', 'power_bank': 'Yes, 65–150 W USB-C PD (XGIMI)', 'price': '$519 (maker, 2026-11-14)'}}, {'track': 'xgimi-mogo-4-laser-2', 'brand': 'XGIMI', 'model': 'MoGo 4 Laser', 'url': 'https://us.xgimi.com/pages/mogo-4-laser', 'cells': {'rated': '550 ISO lm, Performance mode (XGIMI)', 'battery_bright': '370–390 lm / 1 h 30 min to 2 h, Standard mode (Laurent Willen)', 'eco': 'Under 200 lm (Laurent Willen) / up to 2.5 h (XGIMI)', 'power_bank': 'Yes, 65–150 W USB-C PD (XGIMI)', 'price': '$538.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'nebula-mars-3-air', 'model': 'Nebula Mars 3 Air', 'cells': {'rated': '400 ANSI lm (Nebula)', 'battery_bright': '290 lm / 1 h 40 min (Nebula)', 'eco': '106 lm / 3 h (Nebula); 145 lm / 3 h 10 min measured (ProjectorCentral)', 'power_bank': 'No: proprietary power port (ProjectorCentral)', 'price': '$519.99 (maker, 2026-12-18)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3', 'cells': {'rated': '200 ANSI lm (Nebula)', 'battery_bright': '140 lm / 2 h (Nebula)', 'eco': '100 lm / 2 h 30 min (Nebula)', 'power_bank': 'Yes, 45 W or more, PD 2.0 (Nebula)'}}, {'slug': 'nebula-mars-3', 'model': 'Nebula Mars 3', 'cells': {'rated': '1,000 ANSI lm (Nebula)', 'battery_bright': '700 lm / 1 h 30 min (Nebula)', 'eco': '300 lm / 5 h (Nebula); 298 lm measured (ProjectorCentral)', 'power_bank': "Not on Nebula's power-bank list", 'price': '$849.99 (maker, 2026-12-08)'}}],
+ "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'rated': '450 ISO lm, Performance mode (XGIMI)', 'battery_bright': '258 lm, Standard mode (ProjectorCentral) / 1 h 52 min (Expert Reviews)', 'eco': '151 lm / about 2.5 h (ProjectorCentral)', 'power_bank': 'Yes, 65–150 W USB-C PD (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {"slug": "xgimi-mogo-4-plus-powerbase-stand", "asin": 'B0F5WLWPJG', 'brand': 'XGIMI', 'model': 'XGIMI MoGo 4 + PowerBase Stand', 'url': 'https://us.xgimi.com/products/mogo-4-with-powerbase-stand', 'cells': {'rated': '450 ISO lm, Performance mode (XGIMI)', 'battery_bright': '258 lm (ProjectorCentral); the stand roughly doubles runtime (ProjectorCentral)', 'eco': '151 lm (ProjectorCentral) / up to 5 h with the stand (XGIMI)', 'power_bank': 'Yes, 65–150 W USB-C PD (XGIMI)', 'price': '$519 (maker, 2026-11-14)'}}, {'slug': 'xgimi-mogo-4-laser-2', 'brand': 'XGIMI', 'model': 'XGIMI MoGo 4 Laser', 'url': 'https://us.xgimi.com/pages/mogo-4-laser', 'cells': {'rated': '550 ISO lm, Performance mode (XGIMI)', 'battery_bright': '370–390 lm / 1 h 30 min to 2 h, Standard mode (Laurent Willen)', 'eco': 'Under 200 lm (Laurent Willen) / up to 2.5 h (XGIMI)', 'power_bank': 'Yes, 65–150 W USB-C PD (XGIMI)', 'price': '$538.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'nebula-mars-3-air', 'model': 'Nebula Mars 3 Air', 'cells': {'rated': '400 ANSI lm (Nebula)', 'battery_bright': '290 lm / 1 h 40 min (Nebula)', 'eco': '106 lm / 3 h (Nebula); 145 lm / 3 h 10 min measured (ProjectorCentral)', 'power_bank': 'No: proprietary power port (ProjectorCentral)', 'price': '$519.99 (maker, 2026-12-18)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3', 'cells': {'rated': '200 ANSI lm (Nebula)', 'battery_bright': '140 lm / 2 h (Nebula)', 'eco': '100 lm / 2 h 30 min (Nebula)', 'power_bank': 'Yes, 45 W or more, PD 2.0 (Nebula)'}}, {'slug': 'nebula-mars-3', 'model': 'Nebula Mars 3', 'cells': {'rated': '1,000 ANSI lm (Nebula)', 'battery_bright': '700 lm / 1 h 30 min (Nebula)', 'eco': '300 lm / 5 h (Nebula); 298 lm measured (ProjectorCentral)', 'power_bank': "Not on Nebula's power-bank list", 'price': '$849.99 (maker, 2026-12-08)'}}],
  "after": '\n<h2>What the differences mean</h2><ul><li><strong>Eco keeps about a third of the light.</strong> MoGo 4: 151 ÷ 400 = 38% of its Performance-mode output (ProjectorCentral). Mars 3 Air: 106 ÷ 290 = 37% of its Standard battery brightness (Nebula\'s table).</li><li><strong>The Mars 3 holds twice the light on battery, but it costs more and weighs more.</strong> 300 ÷ 151 = 2.0× the MoGo 4\'s Eco output, for 5 h ÷ 2.5 h = 2× the rated runtime. It also weighs 9.9 lb ÷ 2.9 lb = 3.4× as much (ProjectorCentral, XGIMI), and at Nebula\'s store it is $849.99 (read 2026-12-08), $1,000 − $849.99 = $150.01 under budget.</li><li><strong>Five hours for about 60% of the price.</strong> The MoGo 4 + PowerBase Stand bundle at $519 costs $849.99 − $519 = $330.99 less than the Mars 3 at Nebula\'s store (read 2026-12-08) for the same 5-hour rating, with about half the Eco brightness.</li><li><strong>The Mars 3 Air costs about the same as that bundle.</strong> $519.99 at Nebula\'s store (read 2026-12-18) − $519 = $0.99 more, for 2.5 to 3 rated hours against 5 (Nebula\'s product page says 2.5 h, its support table 3 h).</li><li><strong>The laser upgrade buys light, not hours.</strong> Laurent Willen measured the MoGo 4 Laser at 370–390 lm in Standard mode. ProjectorCentral measured the MoGo 4 at 258 lm in the same mode: (380 − 258) ÷ 258 ≈ 47% more, though the two reviewers used different methods. Battery life on the built-in battery stays under 2 hours in both. The XGIMI MoGo 4 Laser is $538.99 on Amazon (checked 2026-12-18) or $538.99 at XGIMI\'s US store (read 2026-12-18). Adding the PowerBase Stand, $129 at XGIMI\'s US store (read 2026-11-14), brings the separate-purchase total to $538.99 + $129 = $667.99.</li><li><strong>Lumen units differ.</strong> XGIMI rates in ISO lumens and Nebula in ANSI lumens. ProjectorCentral\'s MoGo 4 figures are ISO 21118 and its Nebula figures are ANSI, so treat cross-brand gaps of a few percent as noise.</li></ul><table><thead><tr><th>Use</th><th>Pick</th><th>Why</th></tr></thead><tbody><tr><td>Bedroom, hotel or dark room, one film on battery</td><td>XGIMI MoGo 4, $398.99 on Amazon (checked 2026-12-18). Buy: <a href="https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20</a></td><td>151 lm in Eco for about 2.5 h; 2.9 lb</td></tr><tr><td>Two films outdoors with no outlet, under $1,000</td><td>MoGo 4 + PowerBase Stand</td><td>5 h rated with the stand, $519</td></tr><tr><td>Brightest battery picture in a small projector</td><td>XGIMI MoGo 4 Laser</td><td>370–390 lm in Standard mode (Laurent Willen), for under 2 h. $538.99 on Amazon (checked 2026-12-18) or $538.99 at XGIMI\'s US store (read 2026-12-18). The Nebula Mars 3 is rated brighter on battery (700 lm in Standard, Nebula) and is $849.99 at Nebula\'s store (read 2026-12-08), but weighs 9.9 lb</td></tr><tr><td>Group movie outdoors, budget can stretch</td><td>Nebula Mars 3</td><td>300 lm for 5 h, but 9.9 lb and $849.99 at Nebula\'s store (read 2026-12-08)</td></tr><tr><td>Pocket size, runs from a phone-class power bank</td><td>Nebula Capsule 3</td><td>Takes a 45 W PD bank; only 100 lm in Eco; $385.50 at Nebula\'s store, down from a $529.99 list price (read 2026-12-08)</td></tr></tbody></table><h2>Why the battery hours and the lumens don\'t come together</h2><p>Each maker rates brightness at full power and battery life in Eco mode, and the projector switches itself to Eco when you unplug it. XGIMI rates the MoGo 4\'s 450 ISO lumens as "tested under ideal laboratory conditions in Performance Mode/High Power Mode". The 2.5 hours are rated in Eco Mode, and the projector "will automatically enter Eco Mode upon startup if it\'s not plugged in". Nebula\'s support page says that with the auto brightness switch on, unplugging the adapter moves the projector from Standard to Eco brightness. Its own table puts the Mars 3\'s 5 hours at 300 lm, not the rated 1,000. BenQ says the GV50\'s 2.5-hour maximum "is measured under Eco mode, specifically while streaming content from YouTube". It also says the GV50 runs at 70% general brightness on its battery.</p><table><thead><tr><th>Projector</th><th>Eco brightness</th><th>Eco runtime</th><th>Source</th></tr></thead><tbody><tr><td>XGIMI MoGo 4</td><td>151 lm (measured)</td><td>about 2.5 h (measured)</td><td>ProjectorCentral</td></tr><tr><td>XGIMI MoGo 4 Laser</td><td>under 200 lm (measured)</td><td>up to 2.5 h (rated)</td><td>Laurent Willen / XGIMI</td></tr><tr><td>Nebula Mars 3 Air</td><td>106 lm (rated) / 145 lm (measured)</td><td>2.5–3 h (rated) / 3 h 10 min (measured)</td><td>Nebula / ProjectorCentral</td></tr><tr><td>Nebula Mars 3</td><td>300 lm (rated) / 298 lm (measured)</td><td>5 h (rated)</td><td>Nebula / ProjectorCentral</td></tr><tr><td>Nebula Capsule 3</td><td>100 lm (rated)</td><td>2 h 30 min (rated)</td><td>Nebula</td></tr></tbody></table><p><strong>Running past the built-in battery.</strong> XGIMI says a third-party bank for the MoGo 4 series must deliver 65–150 W over USB-C PD: 65 W at 20 V/3.25 A, or 100 W at 20 V/5 A. A common 45 W bank is below that range. UGREEN lists its 145W 25,000 mAh bank\'s main USB-C port at 20 V-5A from a 90 Wh cell, which matches XGIMI\'s 100 W profile. The UGREEN 145W 25000mAh 3-Port Power Bank is $69.99 at UGREEN, with a $99.99 compare-at price (read 2026-12-20). <a href="https://dealectric.com/go/ugreen-145w-25000mah-3-port-power-bank" rel="sponsored nofollow noopener">Buy from UGREEN</a>. For the BenQ GV50, BenQ says a 45–65 W bank caps peak brightness at 20%, and only a bank above 65 W (20 V 3.25 A) gives 100%. Nebula lists 45 W PD 2.0 banks for the Capsule 3 but not for the Mars 3 or Mars 3 Air. ProjectorCentral reports that the Mars 3 Air uses a proprietary power port.</p><h2>Not recommended</h2><p><strong>Nebula Mars 3 Air.</strong> It is sold as a battery projector, but Nebula\'s own table gives it 106 lm in Eco for its 3 hours and 290 lm for 1 h 40 min at Standard brightness. It has no USB-C power input to extend that. At $519.99 from Nebula (read 2026-12-18) it costs $0.99 more than the MoGo 4 + PowerBase Stand ($519 at XGIMI\'s US store on 2026-11-14), which is rated for 5 hours and gave more light in Eco when measured (151 vs 145 lm, ProjectorCentral). The XGIMI MoGo 4 on its own is $398.99 on Amazon (checked 2026-12-18), $519.99 − $398.99 = $121 less, and it also measured brighter in Eco.</p>\n',
  "sources": [('MoGo 4: 450 ISO lm in Performance mode, 2.5 h in Eco mode, automatic Eco when unplugged, 65–150 W power bank, 71.28 Wh, 2.9 lb', 'https://us.xgimi.com/pages/mogo-4'), ('MoGo 4 measured 400 / 258 / 151 lm (Performance / Standard / ECO), about 2.5 h in ECO', 'https://www.projectorcentral.com/xgimi-mogo-4-1080p-smart-portable-projector-review.htm'), ('MoGo 4 measured 1 h 52 min in Standard mode', 'https://www.expertreviews.co.uk/technology/tvs-home-cinema/xgimi-mogo-4-review'), ('MoGo 4 Laser: 550 ISO lm in Performance mode, 2.5 h in Eco, automatic Eco when unplugged, 65–150 W power bank', 'https://us.xgimi.com/pages/mogo-4-laser'), ('MoGo 4 Laser measured 370–390 lm in Standard mode, under 200 lm in Eco, 1 h 30 min to 2 h runtime', 'https://www.laurentwillen.com/en/test-reviews/projectors-tests-reviews/xgimi-mogo-4-laser-test-review'), ("MoGo 4 + PowerBase Stand $519 at XGIMI's US store on 2026-11-14, up to 5 h with the stand", 'https://us.xgimi.com/products/mogo-4-with-powerbase-stand'), ("MoGo 4 Laser $538.99 at XGIMI's US store on 2026-12-18 ($538.99 on Amazon, checked 2026-12-18)", 'https://us.xgimi.com/products/mogo-4-laser'), ("PowerBase Stand for MoGo 4 Series $129 at XGIMI's US store on 2026-11-14", 'https://us.xgimi.com/products/xgimi-powerbase-stand-for-mogo-4-series'), ('Nebula Standard vs Eco table (Mars 3 Air 290/106 lm, Mars 3 700/300 lm, Capsule 3 140/100 lm, with runtimes), auto Eco when unplugged, power-bank list', 'https://service.soundcore.com/article-description/Maximizing-Projector-Battery-Life'), ('Mars 3 Air measured 383 lm full power and 145 lm in Eco, 3 h 10 min in Eco, proprietary power port', 'https://www.projectorcentral.com/anker-mars-3-air-portable-led-projector-review.htm'), ('Mars 3 measured 298 lm in Eco (Standard picture mode), 9.9 lb', 'https://www.projectorcentral.com/anker-nebula-mars-3-led-projector-review.htm'), ("Nebula Mars 3 price $849.99 at Nebula's US store on 2026-12-08", 'https://www.soundcore.com/products/d2333-mars-3'), ("Nebula Mars 3 Air price $519.99 at Nebula's US store on 2026-12-18; rated up to 2.5 h of movies", 'https://www.soundcore.com/products/mars-3-air-projectors-d2325'), ('Nebula Capsule 3 rated 200 ANSI lm', 'https://us.soundcore.com/products/capsule-3-projectors-d2425'), ('BenQ GV50: 2.5 h measured in Eco mode, 70% brightness on battery, 20% peak on 45–65 W banks, 100% on banks above 65 W', 'https://www.benq.com/en-us/support/downloads-faq/faq/product/explanation/projector-faq-kn-00045.html'), ('UGREEN 145W power bank: USB-C1 output up to 20 V-5A, 90 Wh', 'https://us.ugreen.com/products/ugreen-100w-25000mah-for-laptop-3-ports-power-bank-bundle')],
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'nebula-mars-3', 'ugreen-145w-25000mah-3-port-power-bank', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2', 'nebula-mars-3-air']},
+ "products": ['nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'nebula-mars-3', 'ugreen-145w-25000mah-3-port-power-bank', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2', 'nebula-mars-3-air', 'xgimi-mogo-4-laser-3', 'xgimi-mogo-4-plus-powerbase-stand']},
 
 # ---------------- G316: enclosed-3d-printer-multiple-filaments (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'enclosed-3d-printer-multiple-filaments',
@@ -6155,7 +6155,7 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-12-20',
- "products": ['bambu-lab-h2d', 'bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k2-plus', 'creality-k2-plus-combo', 'creality-k2-pro-combo', 'qidi-box', 'qidi-max4', 'qidi-plus5', 'qidi-q2', 'qidi-q2c', 'qidi-plus5-combo', 'qidi-q2-combo', 'creality-k2-pro', 'bambu-lab-p1s']},
+ "products": ['bambu-lab-h2d', 'bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k2-plus', 'creality-k2-plus-combo', 'creality-k2-pro-combo', 'qidi-box', 'qidi-max4', 'qidi-plus5', 'qidi-q2', 'qidi-q2c', 'qidi-plus5-combo', 'qidi-q2-combo', 'creality-k2-pro', 'bambu-lab-p1s', 'bambu-lab-h2d-ams-combo', 'qidi-max4-combo', 'qidi-pps-cf-filament', 'qidi-q2-combo-polar-cooler-bundle']},
 {"slug": 'best-mini-projector-under-500-battery-brightness',
  "question": 'G317 (gap mining daily 2026-11-14, research method ab-2026-11: mini projector under 500)',
  "run": 'combo-1113',
@@ -6167,13 +6167,13 @@ GAP_PAGES = [
  "desc": 'Five portable 1080p mini projectors under $500. The battery hours they advertise are Eco-mode hours, so this compares the brightness labs measured in that mode, and which power banks run each one.',
  "answer": '<p class="lead"><strong>Short answer.</strong> The best portable mini projector under $500 is the XGIMI MoGo 4. Its 2.5-hour battery rating applies to Eco mode, where ProjectorCentral measured 154 lumens of brightness. In its review, the cheaper Vibe One gave 64 lumens on battery.</p>',
  "columns": [('battery', 'Battery video time (maker rating)'), ('eco_lm', 'Measured brightness in the mode that rating uses'), ('max_lm', 'Plugged-in brightness'), ('power', 'Power away from a wall outlet')],
- "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'battery': '71.28 Wh; up to 2.5 h, Eco mode only (XGIMI)', 'eco_lm': '151–154 lm in Eco; 258–270 lm in Standard (ProjectorCentral)', 'max_lm': '400–404 lm measured in Performance, rated 450 ISO (ProjectorCentral)', 'power': 'Built-in battery; USB-C PD power bank of 65–150 W (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-17)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3 (Google TV)', 'cells': {'battery': '2.5 h, Eco mode (Nebula)', 'eco_lm': '112 lm on battery Eco, which ran 2 h 53 min (The Hook Up)', 'max_lm': '161 lm measured (The Hook Up), rated 200 ANSI (Nebula)', 'power': 'Built-in battery; USB-C PD bank of 45 W or more at 20 V (Nebula)'}}, {"asin": 'B0FQJ3X67L', 'brand': 'XGIMI', 'model': 'Vibe One (Battery Powered)', 'url': 'https://us.xgimi.com/products/vibe-one-battery-powered', 'cells': {'battery': 'Up to 1.2 h video, Eco mode (XGIMI; ProjectorCentral)', 'eco_lm': '58–64 lm; switches to Eco by itself on battery (ProjectorCentral)', 'max_lm': '196–229 lm measured, rated 250 ISO (ProjectorCentral)', 'power': 'Built-in battery; DC barrel input, no USB-C charging (Android Authority)', 'price': '$249 (maker, 2026-11-14)'}}, {"asin": 'B0FDFK44KN', 'brand': 'XGIMI', 'model': 'Elfin Flip Plus', 'url': 'https://us.xgimi.com/products/elfin-flip-plus', 'cells': {'battery': 'No built-in battery (XGIMI)', 'eco_lm': 'No battery; 345 lm in Standard mode (The Hook Up)', 'max_lm': '484 lm measured (The Hook Up), rated 500 ISO (XGIMI)', 'power': 'DC jack: XGIMI PowerBase Stand, or a 20 V USB-C-to-barrel converter, which ran it 90 min on a 20,000 mAh bank (The Hook Up)', 'price': '$399 (maker, 2026-11-14)'}}, {"asin": 'B0FK4S3H29', 'brand': 'XGIMI', 'model': 'MoGo 2 Pro (New)', 'url': 'https://us.xgimi.com/products/mogo-2-pro-new', 'cells': {'battery': 'No built-in battery (XGIMI)', 'eco_lm': 'No battery; the 65 W PowerBase Stand keeps full brightness (XGIMI)', 'max_lm': 'Rated 430 ISO lm (XGIMI)', 'power': 'XGIMI PowerBase Stand, listed as made for this model (XGIMI)', 'price': '$359 (maker, 2026-11-14)'}}],
+ "rows": [{'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'battery': '71.28 Wh; up to 2.5 h, Eco mode only (XGIMI)', 'eco_lm': '151–154 lm in Eco; 258–270 lm in Standard (ProjectorCentral)', 'max_lm': '400–404 lm measured in Performance, rated 450 ISO (ProjectorCentral)', 'power': 'Built-in battery; USB-C PD power bank of 65–150 W (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-17)'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3 (Google TV)', 'cells': {'battery': '2.5 h, Eco mode (Nebula)', 'eco_lm': '112 lm on battery Eco, which ran 2 h 53 min (The Hook Up)', 'max_lm': '161 lm measured (The Hook Up), rated 200 ANSI (Nebula)', 'power': 'Built-in battery; USB-C PD bank of 45 W or more at 20 V (Nebula)'}}, {"slug": "xgimi-vibe-one-battery-powered", "asin": 'B0FQJ3X67L', 'brand': 'XGIMI', 'model': 'XGIMI Vibe One (Battery Powered)', 'url': 'https://us.xgimi.com/products/vibe-one-battery-powered', 'cells': {'battery': 'Up to 1.2 h video, Eco mode (XGIMI; ProjectorCentral)', 'eco_lm': '58–64 lm; switches to Eco by itself on battery (ProjectorCentral)', 'max_lm': '196–229 lm measured, rated 250 ISO (ProjectorCentral)', 'power': 'Built-in battery; DC barrel input, no USB-C charging (Android Authority)', 'price': '$249 (maker, 2026-11-14)'}}, {"slug": "xgimi-elfin-flip-plus", "asin": 'B0FDFK44KN', 'brand': 'XGIMI', 'model': 'XGIMI Elfin Flip Plus', 'url': 'https://us.xgimi.com/products/elfin-flip-plus', 'cells': {'battery': 'No built-in battery (XGIMI)', 'eco_lm': 'No battery; 345 lm in Standard mode (The Hook Up)', 'max_lm': '484 lm measured (The Hook Up), rated 500 ISO (XGIMI)', 'power': 'DC jack: XGIMI PowerBase Stand, or a 20 V USB-C-to-barrel converter, which ran it 90 min on a 20,000 mAh bank (The Hook Up)', 'price': '$399 (maker, 2026-11-14)'}}, {"slug": "xgimi-mogo-2-pro-new", "asin": 'B0FK4S3H29', 'brand': 'XGIMI', 'model': 'XGIMI MoGo 2 Pro (New)', 'url': 'https://us.xgimi.com/products/mogo-2-pro-new', 'cells': {'battery': 'No built-in battery (XGIMI)', 'eco_lm': 'No battery; the 65 W PowerBase Stand keeps full brightness (XGIMI)', 'max_lm': 'Rated 430 ISO lm (XGIMI)', 'power': 'XGIMI PowerBase Stand, listed as made for this model (XGIMI)', 'price': '$359 (maker, 2026-11-14)'}}],
  "after": '\n<h2>What the differences mean</h2><ul><li><strong>Light on battery, MoGo 4 vs Vibe One:</strong> 154 ÷ 64 = 2.4 times the light at each one\'s rated battery setting.</li><li><strong>MoGo 4 vs Capsule 3 on battery:</strong> 154 ÷ 112 = 1.4 times. Their spec sheets (450 ISO vs 200 ANSI) suggest 2.25 times.</li><li><strong>Brightness kept in Eco:</strong> MoGo 4 154 ÷ 404 = 38%; Vibe One 64 ÷ 229 = 28%; Capsule 3 112 ÷ 161 = 70% (both Capsule figures from The Hook Up).</li><li><strong>Two-hour films per charge at the maker\'s rating:</strong> MoGo 4 2.5 ÷ 2 = 1.25; Capsule 3 2.5 ÷ 2 = 1.25 (The Hook Up\'s 2 h 53 min run gives 1.4); Vibe One 1.2 ÷ 2 = 0.6.</li><li><strong>Cost per rated lumen when plugged in:</strong> Elfin Flip Plus 399 ÷ 500 = 0.80 dollars; MoGo 2 Pro (New) 359 ÷ 430 = 0.83 dollars; Vibe One 249 ÷ 250 = 1.00 dollar.</li></ul><table><thead><tr><th>Use</th><th>Fits</th></tr></thead><tbody><tr><td>Backyard or campsite movie with no outlet</td><td>XGIMI MoGo 4, $398.99 on Amazon (checked 2026-12-17). Buy: <a href="https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20</a></td></tr><tr><td>Smallest battery projector for a dark tent or bedroom, with a 45 W bank you already own</td><td>Nebula Capsule 3 (Google TV) buy on Amazon: <a href="https://www.amazon.com/dp/B0CHW11C8H?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0CHW11C8H?tag=dealectric-20</a></td></tr><tr><td>Brightest picture for the money, always plugged in</td><td>XGIMI Elfin Flip Plus</td></tr><tr><td>Plug-in projector with dual 8 W Dolby Audio speakers</td><td>XGIMI MoGo 2 Pro (New)</td></tr><tr><td>Lowest price, used plugged in by the bed or on the ceiling</td><td>XGIMI Vibe One</td></tr></tbody></table><h2>Battery hours are Eco-mode hours</h2><p>XGIMI\'s MoGo 4 page says it plainly: "In Eco Mode, the built-in battery provides up to 2.5 hours of video playback." The same page says the 450 ISO lumen rating was measured in Performance (High Power) mode, so the brightness figure and the battery figure come from different settings. ProjectorCentral measured the MoGo 4 at 400–404 lumens in Performance, 258–270 in Standard and 151–154 in Eco. Its Standard-mode battery lasted through a 90-minute film. Expert Reviews measured 1 h 52 min of streaming in Standard. So a full film at the brighter setting fits on one charge, but only just.</p><p>Nebula\'s Capsule 3 spec line reads "Battery Life (Eco Mode) 2.5 Hrs". The Hook Up measured 161 lumens plugged in and 112 on battery in Eco. ProjectorCentral found that the Vibe One drops into Eco on its own when unplugged (you can turn that off) and measured 58–64 lumens there, against 229 plugged in. XGIMI rates it for 1.2 hours of video.</p><p>Power banks extend some of these but not others. The MoGo 4 takes USB-C PD at 65–150 W (XGIMI), so a 45 W bank falls short. The UGREEN 145W 25,000 mAh 3-Port Power Bank (90 Wh, 140 W from its first USB-C port) meets that requirement ($69.99 at UGREEN against a $99.99 list price, read 2026-12-20, <a href="https://dealectric.com/go/ugreen-145w-25000mah-3-port-power-bank" rel="sponsored nofollow noopener">https://dealectric.com/go/ugreen-145w-25000mah-3-port-power-bank</a>). Nebula lets the Capsule 3 charge from a bank of 45 W or more at 5–20 V. The Vibe One has a DC barrel input and no USB-C charging, according to Android Authority. The Elfin Flip Plus also uses a DC jack: The Hook Up ran it for 90 minutes from a 20,000 mAh bank through a 20 V USB-C-to-barrel converter.</p><h2>Not recommended</h2><p><strong>XGIMI Vibe One as a battery projector.</strong> Its 1.2-hour rating is shorter than most films. Android Authority got 96 minutes "on a good run", and ProjectorCentral measured 64 lumens on battery and called the runtime "too short for most feature-length films". Plugged in it measures 229 lumens, which makes it a reasonable low-cost bedroom projector, but not a portable one.</p>\n',
  "sources": [('MoGo 4 Eco-mode footnote (2.5 h only in Eco), 450 ISO measured in Performance mode, 71.28 Wh battery, 65–150 W USB-C PD power bank support', 'https://us.xgimi.com/pages/mogo-4'), ('MoGo 4 measured lumens by power mode (400–404 / 258–270 / 151–154) and Standard-mode battery lasting a 90-minute film', 'https://www.projectorcentral.com/xgimi-mogo-4-1080p-smart-portable-projector-review.htm'), ('MoGo 4 measured 1 h 52 min of streaming in Standard mode; Eco mode dims the picture', 'https://www.expertreviews.co.uk/technology/tvs-home-cinema/xgimi-mogo-4-review'), ('Vibe One price ($249, 2026-11-14) and up to 1.2 h video playtime', 'https://us.xgimi.com/products/vibe-one-battery-powered'), ('Vibe One measured 196–229 / 172–194 / 58–64 lumens, automatic Eco on battery, 250 ISO rating', 'https://www.projectorcentral.com/xgimi-vibe-one-portable-projector-review.htm'), ('Vibe One has no USB-C charging; battery lasted 96 minutes at best', 'https://www.androidauthority.com/xgimi-vibe-one-review-3649019/'), ('Capsule 3 (D2425) battery life 2.5 h in Eco mode, 200 ANSI lumens, PD 20 V / 2.25 A input', 'https://www.soundcore.com/products/capsule-3-projectors-d2425'), ('Capsule 3 charges from a power bank of at least 45 W, PD2.0, 5–20 V', 'https://service.soundcore.com/article-description/Maximizing-Projector-Battery-Life?ref=Home_Page'), ('Capsule 3 measured 161 lumens plugged in, 112 lumens on battery Eco, 2 h 53 min runtime', 'https://www.thesmarthomehookup.com/test_install/?p=6317'), ('Elfin Flip Plus measured 484 / 345 lumens; 90 min from a 20,000 mAh bank through a 20 V USB-C-to-barrel converter', 'https://www.thesmarthomehookup.com/read-before-you-buy-a-portable-projector-in-2026/'), ('Elfin Flip Plus price ($399, 2026-11-14) and 500 ISO lumen rating', 'https://us.xgimi.com/products/elfin-flip-plus'), ('MoGo 2 Pro (New) price ($359, 2026-11-14) and 430 ISO lumen rating', 'https://us.xgimi.com/products/mogo-2-pro-new'), ('PowerBase Stand made for MoGo 2 Pro (New) and Elfin Flip Plus, 65 W output with brightness unaffected', 'https://us.xgimi.com/products/xgimi-powerbase-stand-new'), ('UGREEN 145W power bank: 25,000 mAh / 90 Wh, USB-C1 output up to 140 W (20 V 5 A)', 'https://us.ugreen.com/products/ugreen-100w-25000mah-for-laptop-3-ports-power-bank-bundle')],
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'ugreen-145w-25000mah-3-port-power-bank', 'xgimi-mogo-4']},
+ "products": ['nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'ugreen-145w-25000mah-3-port-power-bank', 'xgimi-mogo-4', 'xgimi-elfin-flip-plus', 'xgimi-mogo-2-pro-new', 'xgimi-vibe-one-battery-powered']},
 
 # ---------------- G318: best-portable-projector-for-presentations (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-portable-projector-for-presentations',
@@ -6427,13 +6427,13 @@ GAP_PAGES = [
  "desc": 'Measured lumens converted to on-screen brightness: the Nebula X1 lights a 215-inch screen to cinema level, while the battery-powered Mars 3 tops out near 120 inches.',
  "answer": '<p class="lead"><strong>Short answer.</strong> The best smart projector for outdoor movies is the Nebula X1: in Movie mode its measured brightness, 2,193 lumens, gives about 51 ft-L on a 120-inch screen and fills up to 215 inches at 16 ft-L. The battery-powered Mars 3 reaches 16 ft-L only up to 120 inches.</p>',
  "columns": [('rated', 'Rated brightness'), ('movie_lm', 'Measured, Movie mode'), ('ftl120', 'On a 120-in screen (Movie)'), ('max16', 'Largest screen at 16 ft-L'), ('power', 'Power'), ('weight', 'Weight')],
- "rows": [{'slug': 'nebula-x1', 'model': 'Nebula X1', 'cells': {'rated': '3,500 ANSI lm (maker)', 'movie_lm': '2,193 lm (ProjectorCentral)', 'ftl120': '51.3 ft-L', 'max16': '215 in', 'power': 'Outlet or power station; about 160 W at max (Notebookcheck)', 'weight': '13.7 lb (ProjectorCentral)'}}, {"asin": 'B0FNCTDD8Q', 'brand': 'XGIMI', 'model': 'Horizon 20', 'url': 'https://us.xgimi.com/products/horizon-20', 'cells': {'rated': '3,200 ISO lm (maker)', 'movie_lm': '1,682 lm at laser 10 (Laurent Willen)', 'ftl120': '39.4 ft-L', 'max16': '188 in', 'power': 'Outlet or power station; 97 W at laser 10 (Laurent Willen)', 'weight': 'About 5 kg / 11 lb (Laurent Willen)', 'price': '$1,559 (maker, 2026-11-14)'}}, {'slug': 'nebula-cosmos-4k-se', 'model': 'Nebula Cosmos 4K SE', 'cells': {'rated': '1,800 ANSI lm (maker)', 'movie_lm': '1,298 lm (ProjectorCentral)', 'ftl120': '30.4 ft-L', 'max16': '165 in', 'power': 'Outlet or power station; no battery (ProjectorCentral)', 'weight': '9.9 lb (ProjectorCentral)', 'price': '$999.99 on soundcore.com, down from $1,299.99, 2026-12-13'}}, {'slug': 'nebula-mars-3', 'model': 'Nebula Mars 3', 'cells': {'rated': '1,000 ANSI lm (maker)', 'movie_lm': '686 lm; 261 lm in Eco (ProjectorCentral)', 'ftl120': '16.1 ft-L; 6.1 ft-L in Eco', 'max16': '120 in; 74 in in Eco', 'power': '185 Wh battery: 700 lm for 1 h 30 min or 300 lm for 5 h (Soundcore)', 'weight': '9.9 lb (ProjectorCentral)'}}],
+ "rows": [{'slug': 'nebula-x1', 'model': 'Nebula X1', 'cells': {'rated': '3,500 ANSI lm (maker)', 'movie_lm': '2,193 lm (ProjectorCentral)', 'ftl120': '51.3 ft-L', 'max16': '215 in', 'power': 'Outlet or power station; about 160 W at max (Notebookcheck)', 'weight': '13.7 lb (ProjectorCentral)'}}, {"slug": "xgimi-horizon-20", "asin": 'B0FNCTDD8Q', 'brand': 'XGIMI', 'model': 'XGIMI Horizon 20', 'url': 'https://us.xgimi.com/products/horizon-20', 'cells': {'rated': '3,200 ISO lm (maker)', 'movie_lm': '1,682 lm at laser 10 (Laurent Willen)', 'ftl120': '39.4 ft-L', 'max16': '188 in', 'power': 'Outlet or power station; 97 W at laser 10 (Laurent Willen)', 'weight': 'About 5 kg / 11 lb (Laurent Willen)', 'price': '$1,559 (maker, 2026-11-14)'}}, {'slug': 'nebula-cosmos-4k-se', 'model': 'Nebula Cosmos 4K SE', 'cells': {'rated': '1,800 ANSI lm (maker)', 'movie_lm': '1,298 lm (ProjectorCentral)', 'ftl120': '30.4 ft-L', 'max16': '165 in', 'power': 'Outlet or power station; no battery (ProjectorCentral)', 'weight': '9.9 lb (ProjectorCentral)', 'price': '$999.99 on soundcore.com, down from $1,299.99, 2026-12-13'}}, {'slug': 'nebula-mars-3', 'model': 'Nebula Mars 3', 'cells': {'rated': '1,000 ANSI lm (maker)', 'movie_lm': '686 lm; 261 lm in Eco (ProjectorCentral)', 'ftl120': '16.1 ft-L; 6.1 ft-L in Eco', 'max16': '120 in; 74 in in Eco', 'power': '185 Wh battery: 700 lm for 1 h 30 min or 300 lm for 5 h (Soundcore)', 'weight': '9.9 lb (ProjectorCentral)'}}],
  "after": '\n<h2>What the differences mean</h2><p>On-screen brightness is lumens × screen gain ÷ screen area in square feet, measured in foot-lamberts (ft-L). A 120-inch 16:9 screen is 42.73 sq ft and a 150-inch one is 66.76 sq ft. Every figure here assumes a gain-1.0 screen and Movie mode, the mode you would watch a film in. The SMPTE cinema target is 16 ft-L, within an allowed range of 12–22. ProjectorCentral suggests about 50 ft-L for a room with some light, which is closer to a backyard with porch lights or lit windows nearby.</p><ul><li>Nebula X1: 2,193 ÷ 42.73 = 51.3 ft-L at 120 in; 2,193 ÷ 66.76 = 32.8 ft-L at 150 in.</li><li>XGIMI Horizon 20: 1,682 ÷ 42.73 = 39.4 ft-L at 120 in; 1,682 ÷ 66.76 = 25.2 ft-L at 150 in.</li><li>Nebula Cosmos 4K SE: 1,298 ÷ 42.73 = 30.4 ft-L at 120 in; 1,298 ÷ 66.76 = 19.4 ft-L at 150 in.</li><li>Nebula Mars 3: 686 ÷ 42.73 = 16.1 ft-L at 120 in; 686 ÷ 66.76 = 10.3 ft-L at 150 in, below the 12 ft-L floor.</li><li>Largest screen at 16 ft-L: diagonal = √(lumens ÷ 16 × 144 ÷ 0.4273). For the X1, √(137.1 × 337) = 215 in.</li><li>Measured against rated: X1 2,193 ÷ 3,500 = 63%; Cosmos 4K SE 1,298 ÷ 1,800 = 72%; Mars 3 686 ÷ 1,000 = 69%.</li></ul><table><thead><tr><th>Your setup</th><th>Fits</th><th>Why</th></tr></thead><tbody><tr><td>Outlet nearby, 120–150 in screen, some stray light</td><td>Nebula X1</td><td>51.3 ft-L at 120 in, the only one near 50 ft-L in Movie mode</td></tr><tr><td>Outlet nearby, full dark, screen up to about 165–188 in</td><td>Horizon 20 or Cosmos 4K SE</td><td>Both stay above 16 ft-L at 150 in (25.2 and 19.4 ft-L)</td></tr><tr><td>No power at all, screen of 100 in or less</td><td>Nebula Mars 3</td><td>The only built-in battery; 16 ft-L up to 120 in on full power, 74–96 in in Eco</td></tr><tr><td>No outlet, but you want a big, bright picture</td><td>Nebula X1 + a power station</td><td>About 160 W × 2 h = 0.32 kWh per film</td></tr></tbody></table><h2>How big a screen each one lights, on wall power and on battery</h2><p><strong>The Mars 3 on battery.</strong> Soundcore\'s battery-life table rates the Mars 3 at 700 lumens for 1 h 30 min in Standard mode on battery, and 300 lumens for 5 h in Eco. An optional brightness setting switches it to Eco as soon as you unplug the adapter. ProjectorCentral measured 261 lumens in Movie mode and 442 in Bright mode in Eco. That reaches 16 ft-L only up to about 74 and 96 inches. So the 5-hour figure applies to a picture of roughly 100 inches or smaller after full dark, and 1 h 30 min at Standard brightness is shorter than most feature films. Nebula Mars 3: $849.99 on soundcore.com (checked 2026-12-08). Buy: <a href="https://dealectric.com/go/nebula-mars-3" rel="sponsored nofollow noopener">https://dealectric.com/go/nebula-mars-3</a></p><p><strong>Plug-in projectors without an outlet.</strong> Notebookcheck measured the X1 at about 160 W at its highest brightness, which is 0.32 kWh for a 2-hour film (160 × 2). Notebookcheck says a 500 Wh power station covers most outdoor movie nights. The BLUETTI Elite 100 V2 holds 1,024 Wh, so 1,024 ÷ 160 = 6.4 h before inverter losses. $549 on bluettipower.com (BLUETTI expects orders placed since Nov. 19 to begin shipping in late December), $521.55 through this link: <a href="https://dealectric.com/go/bluetti-elite-100-v2" rel="sponsored nofollow noopener">https://dealectric.com/go/bluetti-elite-100-v2</a> Laurent Willen measured the Horizon 20 at 97 W at laser level 10, so 1,024 ÷ 97 = 10.6 h before losses. XGIMI lists its power dissipation as 180 W or less.</p><p><strong>Brightest modes.</strong> In Conference mode, ProjectorCentral measured the X1 at 3,187 lumens. Laurent Willen measured the Horizon 20\'s High Power mode at 3,020 lumens (70.7 ft-L at 120 in), at a measured contrast of 1,304:1, but says its greenish tint makes that mode unusable. The X1\'s Conference mode is the option for a twilight start, before the sky is fully dark.</p><p><strong>Streaming.</strong> Nebula\'s spec sheets list both the X1 and the Cosmos 4K SE as Google TV with Official Netflix. On the Mars 3, Soundcore\'s support article says Netflix is a mobile build installed through the Nebula Play app, and you control it in mouse mode from the phone app. If Netflix is your main service, plug a streaming stick into the Mars 3\'s HDMI port.</p><h2>Not recommended</h2><p><strong>The Nebula Mars 3 for a 150-inch screen.</strong> Its measured 686 lumens in Movie mode give 10.3 ft-L at 150 inches, below the 12 ft-L floor. Even its Bright mode (959 lumens) gives only 14.4 ft-L. On battery in Eco, the most it can light to 16 ft-L is a 74-inch picture. For a 150-inch backyard screen, choose one of the plug-in projectors and add a power station where there is no outlet.</p>\n',
  "sources": [('Nebula X1 measured lumens by mode (Movie 2,193, Standard 2,588, Conference 3,187), 13.7 lb, no built-in battery', 'https://www.projectorcentral.com/anker-nebula-x1-smart-4k-portable-projector-review.htm'), ('Nebula Mars 3 measured lumens by picture and power mode (Movie 686 / Eco 261; Bright 959 / Eco 442), 185 Wh, 9.9 lb', 'https://www.projectorcentral.com/anker-nebula-mars-3-led-projector-review.htm'), ('Nebula Cosmos 4K SE measured lumens (Movie 1,298, Standard 1,426, Conference 1,800), 9.9 lb, no battery', 'https://www.projectorcentral.com/Anker-Nebula-Cosmos-4K-SE-Smart-Projector-Review.htm'), ('XGIMI Horizon 20 measured lumens (Movie 1,682 at laser 10, High Power 3,020), 97 W at laser 10, about 5 kg, contrast, High Power tint', 'https://www.laurentwillen.com/en/test-reviews/projectors-tests-reviews/xgimi-horizon-20-test-review/'), ('Mars 3 battery-mode ratings (700 lm for 1 h 30 min Standard, 300 lm for 5 h Eco) and the switch to Eco when unplugged', 'https://service.soundcore.com/article-description/Maximizing-Projector-Battery-Life'), ('Nebula X1 power draw of about 160 W at highest brightness, 0.3 kWh per 2-hour film, 500 Wh power station sufficient', 'https://www.notebookcheck.net/Impressive-4K-laser-projector-with-optional-4-1-2-sound-Anker-Nebula-X1-in-a-practical-test.1076301.0.html'), ('Foot-lambert formula, 16 ft-L SMPTE target (12–22), about 50 ft-L for a room with some light', 'https://www.projectorcentral.com/simple-guide-to-calculating-projector-lumens.htm'), ('Nebula X1 rated 3,500 ANSI lumens, Google TV with Official Netflix, ports, DC-IN power', 'https://www.seenebula.com/nebula-x1-4k-triple-laser-projector-specs'), ('Nebula Mars 3 rated 1,000 ANSI lumens, 185 Wh battery, IPX3, 5 h in Eco mode', 'https://www.soundcore.com/products/d2333-mars-3'), ('Mars 3 Netflix: mobile build through Nebula Play, controlled in mouse mode', 'https://service.soundcore.com/article-description/How-to-install-and-use-Netflix-on-Capsule-3-Laser'), ('Nebula Cosmos 4K SE rated 1,800 ANSI lumens, Google TV with Official Netflix, AC-IN, ports', 'https://www.soundcore.com/cosmos-4k-se-home-projector-specs'), ('XGIMI Horizon 20 price, 3,200 ISO lumens rating, power dissipation of 180 W or less, no battery', 'https://us.xgimi.com/products/horizon-20'), ('BLUETTI Elite 100 V2 capacity of 1,024 Wh and 1,800 W AC output', 'https://www.bluettipower.com/products/elite-100-v2-portable-power-station')],
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-17',
- "products": ['bluetti-elite-100-v2', 'nebula-capsule-3-laser', 'nebula-cosmos-4k-se', 'nebula-mars-3', 'nebula-x1']},
+ "products": ['bluetti-elite-100-v2', 'nebula-capsule-3-laser', 'nebula-cosmos-4k-se', 'nebula-mars-3', 'nebula-x1', 'xgimi-horizon-20']},
 
 # ---------------- G326: travel-tripod-for-dslr-load-per-pound (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'travel-tripod-for-dslr-load-per-pound',
@@ -6802,7 +6802,7 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-12-18',
  "all_links": True,
- "products": ['anker-solix-c1000-gen-2', 'bluetti-ac180', 'bluetti-ac180-charger-1-bundle', 'bluetti-ac70', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-charger-2-bundle', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-charger-1-bundle', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-pro']},
+ "products": ['anker-solix-c1000-gen-2', 'bluetti-ac180', 'bluetti-ac180-charger-1-bundle', 'bluetti-ac70', 'bluetti-elite-100-v2', 'bluetti-elite-100-v2-charger-2-bundle', 'bluetti-elite-200-v2', 'bluetti-elite-200-v2-charger-1-bundle', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-pro', 'ecoflow-delta-3-800w-alternator-charger-bundle']},
 
 # ---------------- G340: enclosed-3d-printer-fastest-at-printing-abs (research method ab-2026-11, 2026-11-17) ----------------
 {"slug": 'enclosed-3d-printer-fastest-at-printing-abs',
@@ -10941,13 +10941,13 @@ GAP_PAGES = [
  "desc": 'Lab-measured fan noise at full brightness for three mini projectors. The Nebula Mars 3 Air measured 40.3 dBA at 399 lumens. The XGIMI MoGo 4 measured 48–52 dBA in the one mode that reaches its rated brightness.',
  "answer": '<p class="lead"><strong>Short answer.</strong> The quietest mini projector at full brightness is the Nebula Mars 3 Air. ProjectorCentral measured 399 lumens with the fan at 40.3 dBA in a 38.9 dBA room. The XGIMI MoGo 4 reached 400 lumens only at 48–52 dBA.</p>',
  "columns": [('full_lm', 'Light at full brightness (measured)'), ('full_db', 'Fan noise at full brightness (measured)'), ('test', 'Test distance and room noise'), ('quiet', 'Quietest mode: noise and light'), ('rated', "Maker's noise rating")],
- "rows": [{'slug': 'nebula-mars-3-air', 'model': 'Nebula Mars 3 Air (D2325)', 'cells': {'full_lm': '399 ANSI lm in Conference mode, 383 in Standard (ProjectorCentral)', 'full_db': '40.3 dBA (ProjectorCentral); 42.4 dB (The Hook Up, distance not given)', 'test': '36 in from the exhaust, 38.9 dBA room (ProjectorCentral)', 'quiet': 'Eco: 40.0 dBA at 145 lm (ProjectorCentral)', 'rated': 'Under 28 dB (soundcore)', 'price': '$519.99 on soundcore.com, 2026-12-18'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3 (Google TV)', 'cells': {'full_lm': '161 ANSI lm (The Hook Up); 201 in Bright mode (ProjectorReviews)', 'full_db': '38.3 dB at full brightness (The Hook Up)', 'test': '18 in from the projector (The Hook Up)', 'quiet': 'Eco on battery: 112 lm (The Hook Up)', 'rated': 'Under 28 dB (soundcore)'}}, {'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'full_lm': '400–404 ISO lm in Performance mode (ProjectorCentral)', 'full_db': '48.2–52.4 dBA (ProjectorCentral)', 'test': 'About 3 ft on all four sides, 30.5 dBA room (ProjectorCentral)', 'quiet': 'Eco: 31.0–31.6 dBA at 151–154 lm (ProjectorCentral)', 'rated': '28 dB or less at 1 m (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {'brand': 'XGIMI', 'model': 'MoGo 4 Laser', 'url': 'https://us.xgimi.com/products/mogo-4-laser', 'cells': {'full_lm': '370–390 ANSI lm outside Performance mode (Laurent Willen)', 'full_db': "'Very noisy' in Performance mode, under 40 dB close up in standard modes (Laurent Willen)", 'test': 'Close to the projector, distance not given (Laurent Willen)', 'quiet': 'Eco: under 200 lm (Laurent Willen)', 'rated': '28 dB or less at 1 m (XGIMI)', 'price': '$539 (maker, 2026-12-18)'}}],
+ "rows": [{'slug': 'nebula-mars-3-air', 'model': 'Nebula Mars 3 Air (D2325)', 'cells': {'full_lm': '399 ANSI lm in Conference mode, 383 in Standard (ProjectorCentral)', 'full_db': '40.3 dBA (ProjectorCentral); 42.4 dB (The Hook Up, distance not given)', 'test': '36 in from the exhaust, 38.9 dBA room (ProjectorCentral)', 'quiet': 'Eco: 40.0 dBA at 145 lm (ProjectorCentral)', 'rated': 'Under 28 dB (soundcore)', 'price': '$519.99 on soundcore.com, 2026-12-18'}}, {'slug': 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'model': 'Nebula Capsule 3 (Google TV)', 'cells': {'full_lm': '161 ANSI lm (The Hook Up); 201 in Bright mode (ProjectorReviews)', 'full_db': '38.3 dB at full brightness (The Hook Up)', 'test': '18 in from the projector (The Hook Up)', 'quiet': 'Eco on battery: 112 lm (The Hook Up)', 'rated': 'Under 28 dB (soundcore)'}}, {'slug': 'xgimi-mogo-4', 'model': 'XGIMI MoGo 4', 'cells': {'full_lm': '400–404 ISO lm in Performance mode (ProjectorCentral)', 'full_db': '48.2–52.4 dBA (ProjectorCentral)', 'test': 'About 3 ft on all four sides, 30.5 dBA room (ProjectorCentral)', 'quiet': 'Eco: 31.0–31.6 dBA at 151–154 lm (ProjectorCentral)', 'rated': '28 dB or less at 1 m (XGIMI)', 'price': '$398.99 on Amazon (checked 2026-12-18)'}}, {'slug': 'xgimi-mogo-4-laser-3', 'brand': 'XGIMI', 'model': 'XGIMI MoGo 4 Laser', 'url': 'https://us.xgimi.com/products/mogo-4-laser', 'cells': {'full_lm': '370–390 ANSI lm outside Performance mode (Laurent Willen)', 'full_db': "'Very noisy' in Performance mode, under 40 dB close up in standard modes (Laurent Willen)", 'test': 'Close to the projector, distance not given (Laurent Willen)', 'quiet': 'Eco: under 200 lm (Laurent Willen)', 'rated': '28 dB or less at 1 m (XGIMI)', 'price': '$539 (maker, 2026-12-18)'}}],
  "after": '\n<h2>What the differences mean</h2><ul><li><strong>The Mars 3 Air\'s fan is quieter than its 40.3 dBA reading.</strong> ProjectorCentral\'s room was already 38.9 dBA, so the meter picked up room noise as well as the fan. Taking the room out: 10·log10(10^4.03 − 10^3.89) ≈ 34.7 dBA from the fan alone, at 399 lumens.</li><li><strong>The MoGo 4 at full brightness is far above room level.</strong> 48.2 − 30.5 = 17.7 dB to 52.4 − 30.5 = 21.9 dB above the room, depending on which side the meter faced.</li><li><strong>The MoGo 4\'s quiet mode costs a third of its light.</strong> 258 ÷ 400 = 65% of full brightness in Standard mode. That mode measured 31.1–32.2 dBA, or about 22–27 dBA from the fan alone once the 30.5 dBA room is taken out.</li><li><strong>The Mars 3 Air gains nothing from Eco mode.</strong> 145 ÷ 399 = 36% of the light for 0.3 dB less noise, so you can leave it at full brightness.</li><li><strong>The Capsule 3 is quiet but dim.</strong> 399 ÷ 161 ≈ 2.5 times as much light from the Mars 3 Air. The Hook Up measured the Capsule 3 at 18 in, half of ProjectorCentral\'s 36 in, so its 38.3 dB can\'t be compared directly with the Mars 3 Air\'s figure.</li></ul><table><thead><tr><th>Your use</th><th>Best fit</th><th>Why</th></tr></thead><tbody><tr><td>Movie night in a dim living room, quiet scenes</td><td>Nebula Mars 3 Air</td><td>399 lm at a fan level ProjectorCentral could barely separate from the room</td></tr><tr><td>Fully dark bedroom, smallest size</td><td>Nebula Capsule 3</td><td>38.3 dB at 18 in, but 161 lm</td></tr><tr><td>Dark room, quiet, with Google TV and a battery stand option</td><td>XGIMI MoGo 4 in Standard mode</td><td>31–32 dBA at 258–270 lm</td></tr><tr><td>Most light, noise doesn\'t matter</td><td>XGIMI MoGo 4 in Performance mode</td><td>400–404 lm at 48–52 dBA</td></tr></tbody></table><h2>Measured fan noise at full brightness: what the labs found</h2><p>Mini projectors use small fans, and most push them hard to reach their rated lumens. XGIMI\'s footnotes say the MoGo 4\'s 450 ISO lumens and the MoGo 4 Laser\'s 550 ISO lumens are nominal values measured in Performance (High Power) mode. ProjectorCentral measured the MoGo 4 at 400–404 lumens in that mode, with the fan at 48.2–52.4 dBA from just over 3 ft. The reviewer also found Performance mode made the picture look green. Laurent Willen called the MoGo 4 Laser \'very noisy\' in Performance mode and measured 370–390 ANSI lumens in its other settings.</p><p>The Mars 3 Air stays almost as quiet at full brightness as in Eco mode. ProjectorCentral measured 40.3 dBA in its brightest mode (Conference, 399 lm), 40.1 dBA in Movie and 40.0 dBA in Eco, from 36 in at the exhaust in a 38.9 dBA room. The reviewer called it \'surprisingly quiet\'. The same review measured 3 h 10 min of battery runtime in Eco mode. The Hook Up measured the Mars 3 Air at 42.4 dB and 450 ANSI lumens but did not give the test distance. Nebula Mars 3 Air ($519.99 on soundcore.com, read 2026-12-18: <a href="https://dealectric.com/go/nebula-mars-3-air" rel="sponsored nofollow noopener">https://dealectric.com/go/nebula-mars-3-air</a>)</p><p>The Capsule 3 measured 38.3 dB at full brightness from 18 in, at 161 ANSI lumens plugged in and 112 on battery (The Hook Up). ProjectorReviews measured 201 lumens in Bright mode. That suits a dark room, not a lit one. NEBULA Capsule 3 ($385.50: <a href="https://dealectric.com/go/nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv" rel="sponsored nofollow noopener">https://dealectric.com/go/nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv</a>)</p><h2>Not recommended</h2><p><strong>Don\'t buy the XGIMI MoGo 4 expecting it to be quiet at full brightness.</strong> XGIMI rates its noise at 28 dB or less at 1 m and its light at 450 ISO lumens, but the lumen rating comes from Performance mode. In that mode ProjectorCentral measured 48.2–52.4 dBA. You get either about 400 lumens or near-silence, not both. In Standard mode it is very quiet at 258–270 lumens, which suits a dark bedroom. XGIMI MoGo 4 ($398.99 on Amazon, checked 2026-12-18: <a href="https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20" rel="sponsored nofollow noopener">https://www.amazon.com/dp/B0F3CBV5HP?tag=dealectric-20</a>)</p>\n',
  "sources": [('Mars 3 Air measured lumens per mode, fan noise 40.0–40.3 dBA at 36 in, 38.9 dBA room, 3 h 10 min runtime (Brian Nadel, read 2026-12-08)', 'https://www.projectorcentral.com/anker-mars-3-air-portable-led-projector-review.htm'), ('MoGo 4 measured lumens and fan noise per power mode, 30.5 dBA room, Performance-mode colour comment (Nikki Kahl, read 2026-12-08)', 'https://www.projectorcentral.com/xgimi-mogo-4-1080p-smart-portable-projector-review.htm'), ('Capsule 3 161/112 lm and 38.3 dB at 18 in at full brightness; Mars 3 Air 450 lm and 42.4 dB (The Hook Up, read 2026-12-08)', 'https://www.thesmarthomehookup.com/test_install/?p=6317'), ('Capsule 3 measured 201 lm in Bright mode (ProjectorReviews, read 2026-12-08)', 'https://www.projectorreviews.com/nebula/nebula-capsule-3-series-portable-led-projector-review'), ("MoGo 4 Laser 370–390 ANSI lm, under 40 dB close up, 'very noisy' in Performance mode (Laurent Willen, read 2026-12-08)", 'https://www.laurentwillen.com/en/test-reviews/projectors-tests-reviews/xgimi-mogo-4-laser-test-review'), ('MoGo 4 rated 450 ISO lm in Performance mode, 28 dB or less at 1 m (XGIMI US, read 2026-12-08)', 'https://us.xgimi.com/products/mogo-4'), ('MoGo 4 Laser $539 (read 2026-12-18), rated 550 ISO lm in Performance mode, 28 dB or less at 1 m (XGIMI US, read 2026-12-08)', 'https://us.xgimi.com/products/mogo-4-laser'), ('Mars 3 Air rated 400 ANSI lm and noise under 28 dB (soundcore US, read 2026-12-08)', 'https://us.soundcore.com/products/mars-3-air-projectors-d2325'), ('Capsule 3 rated 200 ANSI lm and noise under 28 dB (soundcore US, read 2026-12-08)', 'https://us.soundcore.com/products/capsule-3-projectors-d2425')],
  "published": '2026-12-08',
  "checked": '2026-12-08',
  "updated": '2026-12-08',
- "products": ['nebula-capsule-3-laser', 'nebula-mars-3', 'nebula-mars-3-air', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2']},
+ "products": ['nebula-capsule-3-laser', 'nebula-mars-3', 'nebula-mars-3-air', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'xgimi-mogo-4', 'xgimi-mogo-4-laser', 'xgimi-mogo-4-laser-2', 'xgimi-mogo-4-laser-3']},
 
 # ---------------- G538: noise-cancelling-headphones-longest-talk-time-anc-on (research method ab-2026-11, 2026-12-08) ----------------
 {"slug": 'noise-cancelling-headphones-longest-talk-time-anc-on',
@@ -11327,7 +11327,7 @@ GAP_PAGES = [
  "published": '2026-12-08',
  "checked": '2026-12-08',
  "updated": '2026-12-20',
- "products": ['bambu-lab-h2d', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'creality-k2-plus', 'creality-k2-pro-combo', 'qidi-box', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'creality-k2-combo', 'creality-k2-pro', 'bambu-lab-p1s']},
+ "products": ['bambu-lab-h2d', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'creality-k2-plus', 'creality-k2-pro-combo', 'qidi-box', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'creality-k2-combo', 'creality-k2-pro', 'bambu-lab-p1s', 'bambu-lab-h2d-ams-combo', 'bambu-lab-x2d-ams-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G558: split-phase-power-station-watts-per-120v-leg-transfer-switch (research method ab-2026-11, 2026-12-08) ----------------
 {"slug": 'split-phase-power-station-watts-per-120v-leg-transfer-switch',
@@ -12412,7 +12412,7 @@ GAP_PAGES = [
  "published": '2026-12-08',
  "checked": '2026-12-08',
  "updated": '2026-12-08',
- "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k1c', 'creality-k2-plus', 'creality-k2-plus-combo', 'qidi-box', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2c']},
+ "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k1c', 'creality-k2-plus', 'creality-k2-plus-combo', 'qidi-box', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2c', 'qidi-max4-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 # ---------------- G612: best-3d-scanner-for-full-body-person-scan-under-1000 (research method ab-2026-11, 2026-12-08) ----------------
 {"slug": 'best-3d-scanner-for-full-body-person-scan-under-1000',
  "question": 'G612 (gap mining daily 2026-12-08, research method ab-2026-11: best 3D scanner for scanning a whole person (about 2 m) safely, under $1,000)',
@@ -12459,7 +12459,7 @@ GAP_PAGES = [
  "checked": '2026-12-08',
  "updated": '2026-12-20',
  "all_links": True,
- "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k1c', 'creality-k2-combo', 'elegoo-centauri-carbon-2', 'flashforge-adventurer-5m-pro', 'qidi-box', 'qidi-q2', 'qidi-q2-combo', 'bambu-lab-p1s']},
+ "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'creality-k1c', 'creality-k2-combo', 'elegoo-centauri-carbon-2', 'flashforge-adventurer-5m-pro', 'qidi-box', 'qidi-q2', 'qidi-q2-combo', 'bambu-lab-p1s', 'qidi-q2-combo-polar-cooler-bundle']},
 {"slug": 'best-small-flashlight-over-10000-lumens',
  "question": "G614 (gap mining daily 2026-12-08, research method ab-2026-11: What's the best small flashlight with over 10,000 lumens?)",
  "run": '2026-12-08-pf-02',
@@ -12577,7 +12577,7 @@ GAP_PAGES = [
  "checked": '2026-12-09',
  "updated": '2026-12-09',
  "all_links": True,
- "products": ['creality-ender-3-v3-mega', 'sovol-sv08-us']},
+ "products": ['creality-ender-3-v3-mega', 'sovol-sv08-us', 'longer-lk10']},
 
 # ---------------- G619: best-12v-compressor-fridge-under-200 (research method ab-2026-11, 2026-12-09) ----------------
 {"slug": 'best-12v-compressor-fridge-under-200',
@@ -12650,7 +12650,7 @@ GAP_PAGES = [
  "checked": '2026-12-09',
  "updated": '2026-12-13',
  "all_links": True,
- "products": ['enabot-ebo-air', 'enabot-ebo-air-2', 'enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-se-2', 'enabot-rola-petpal']},
+ "products": ['enabot-ebo-air', 'enabot-ebo-air-2', 'enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-se-2', 'enabot-rola-petpal', 'enabot-ebo-se']},
 
 # ---------------- G622: best-40-quart-12v-fridge-under-300 (research method ab-2026-11, 2026-12-09) ----------------
 {"slug": 'best-40-quart-12v-fridge-under-300',
@@ -12698,7 +12698,7 @@ GAP_PAGES = [
  "checked": '2026-12-09',
  "updated": '2026-12-09',
  "all_links": True,
- "products": ['enabot-ebo-air-2', 'enabot-ebo-se-2', 'enabot-rola-petpal', 'petcube-cam-360', 'tp-link-tapo-c260', 'tp-link-tapo-c660-kit', 'tp-link-tapo-c120', 'tp-link-tapo-c220']},
+ "products": ['enabot-ebo-air-2', 'enabot-ebo-se-2', 'enabot-rola-petpal', 'petcube-cam-360', 'tp-link-tapo-c260', 'tp-link-tapo-c660-kit', 'tp-link-tapo-c120', 'tp-link-tapo-c220', 'enabot-ebo-se']},
 
 # ---------------- G624: best-65w-power-bank-under-50-for-laptop (research method ab-2026-11, 2026-12-09) ----------------
 {"slug": 'best-65w-power-bank-under-50-for-laptop',
@@ -13457,7 +13457,7 @@ GAP_PAGES = [
  "checked": '2026-12-11',
  "updated": '2026-12-12',
  "all_links": True,
- "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'creality-k2-plus', 'creality-k2-plus-combo', 'creality-k2-pro', 'creality-k2-pro-combo', 'creality-k3', 'qidi-box', 'qidi-max4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'snapmaker-u1-amazon', 'sovol-sv08-max', 'bambu-lab-p1s']},
+ "products": ['bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'creality-k2-plus', 'creality-k2-plus-combo', 'creality-k2-pro', 'creality-k2-pro-combo', 'creality-k3', 'qidi-box', 'qidi-max4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'snapmaker-u1-amazon', 'sovol-sv08-max', 'bambu-lab-p1s', 'bambu-lab-x2d-ams-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 {"slug": '3d-printer-with-4-print-heads-under-1000',
  "question": 'G663 (gap mining daily 2026-12-11, research method ab-2026-11: Which 3D printer has 4 print heads for under $1,000?)',
  "run": '2026-12-11-pf-01',
@@ -13694,7 +13694,7 @@ GAP_PAGES = [
  "checked": '2026-12-11',
  "updated": '2026-12-13',
  "all_links": True,
- "products": ['gardepro-x50s-cellular-trail-camera', 'gardepro-x66-pro-cellular-trail-camera', 'spypoint-flex-dark', 'spypoint-flex-m2', 'spypoint-flex-m2-amazon']},
+ "products": ['gardepro-x50s-cellular-trail-camera', 'gardepro-x66-pro-cellular-trail-camera', 'spypoint-flex-dark', 'spypoint-flex-m2', 'spypoint-flex-m2-amazon', 'gardepro-x66-pro-cellular-trail-camera-2-pack']},
 
 # ---------------- G673: best-outdoor-security-camera-cold-weather-below-0f (research method ab-2026-11, 2026-12-11) ----------------
 {"slug": 'best-outdoor-security-camera-cold-weather-below-0f',
@@ -16663,7 +16663,7 @@ GAP_PAGES = [
  "checked": '2026-12-13',
  "updated": '2026-12-18',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon']},
+ "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G796: window-bird-camera-wifi-smartphone-setup (research method ab-2026-11, 2026-12-13) ----------------
 {"slug": 'window-bird-camera-wifi-smartphone-setup',
@@ -16688,7 +16688,7 @@ GAP_PAGES = [
  "updated": '2026-12-18',
  "all_links": True,
  "keep_pick": True,
- "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon']},
+ "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G797: 42-mp-bird-camera-vs-1080p-window-feeder-video (research method ab-2026-11, 2026-12-14) ----------------
 {"slug": '42-mp-bird-camera-vs-1080p-window-feeder-video',
@@ -16712,7 +16712,7 @@ GAP_PAGES = [
  "checked": '2026-12-14',
  "updated": '2026-12-18',
  "all_links": True,
- "products": ['gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon']},
+ "products": ['gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G798: bird-feeder-sd-card-slot-local-video-recording (research method ab-2026-11, 2026-12-14) ----------------
 {"slug": 'bird-feeder-sd-card-slot-local-video-recording',
@@ -16736,7 +16736,7 @@ GAP_PAGES = [
  "checked": '2026-12-14',
  "updated": '2026-12-18',
  "all_links": True,
- "products": ['gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon', 'kiwibit-bird-feeder-2-4k-with-solar-panel-lifetime-ai']},
+ "products": ['gardepro-e5-2-0-non-cellular', 'technaxx-birdcam-tx-165-amazon', 'wyze-bird-feeder', 'wyze-window-bird-cam-amazon', 'kiwibit-bird-feeder-2-4k-with-solar-panel-lifetime-ai', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G799: best-hummingbird-feeder-camera-slow-motion-cloud-storage (research method ab-2026-11, 2026-12-14) ----------------
 {"slug": 'best-hummingbird-feeder-camera-slow-motion-cloud-storage',
@@ -17361,7 +17361,7 @@ GAP_PAGES = [
  "checked": '2026-12-14',
  "updated": '2026-12-14',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-original-wifi']},
+ "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-original-wifi', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G825: aa-vs-rechargeable-trail-camera-cost-with-sd-card (research method ab-2026-11, 2026-12-14) ----------------
 {"slug": 'aa-vs-rechargeable-trail-camera-cost-with-sd-card',
@@ -17385,7 +17385,7 @@ GAP_PAGES = [
  "checked": '2026-12-14',
  "updated": '2026-12-18',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-a80-pro', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0', 'gardepro-e8-2-0-pro', 'gardepro-e8-3-0-pro-home-wifi']},
+ "products": ['gardepro-a3s', 'gardepro-a80-pro', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0', 'gardepro-e8-2-0-pro', 'gardepro-e8-3-0-pro-home-wifi', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G826: best-portable-power-station-2400w-output (research method ab-2026-11, 2026-12-14) ----------------
 {"slug": 'best-portable-power-station-2400w-output',
@@ -21149,7 +21149,7 @@ GAP_PAGES = [
  "updated": '2026-12-19',
  "all_links": True,
  "keep_pick": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he', 'turtle-beach-command-series-kb7']},
 
 # ---------------- G982: low-profile-keyboard-dongle-input-lag (research method ab-2026-11, 2026-12-19) ----------------
 {"slug": 'low-profile-keyboard-dongle-input-lag',
@@ -21173,7 +21173,7 @@ GAP_PAGES = [
  "checked": '2026-12-19',
  "updated": '2026-12-19',
  "all_links": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'nuphy-air75-he', 'turtle-beach-command-series-kb7']},
 
 # ---------------- G983: bluetooth-dongle-vs-8000-hz-keyboard (research method ab-2026-11, 2026-12-19) ----------------
 {"slug": 'bluetooth-dongle-vs-8000-hz-keyboard',
@@ -21197,7 +21197,7 @@ GAP_PAGES = [
  "checked": '2026-12-19',
  "updated": '2026-12-19',
  "all_links": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he', 'turtle-beach-command-series-kb7']},
 
 # ---------------- G984: wireless-low-profile-rapid-trigger-keyboard-120 (research method ab-2026-11, 2026-12-19) ----------------
 {"slug": 'wireless-low-profile-rapid-trigger-keyboard-120',
@@ -21221,7 +21221,7 @@ GAP_PAGES = [
  "checked": '2026-12-19',
  "updated": '2026-12-19',
  "all_links": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he', 'turtle-beach-command-series-kb7']},
 
 # ---------------- G985: rapid-trigger-worth-10-extra-for-competitive-shooters (research method ab-2026-11, 2026-12-19) ----------------
 {"slug": 'rapid-trigger-worth-10-extra-for-competitive-shooters',
@@ -21245,7 +21245,7 @@ GAP_PAGES = [
  "checked": '2026-12-19',
  "updated": '2026-12-19',
  "all_links": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'nuphy-air75-he', 'turtle-beach-command-series-kb7']},
 
 # ---------------- G986: low-profile-wireless-gaming-keyboard-2-8-mm-actuation (research method ab-2026-11, 2026-12-19) ----------------
 {"slug": 'low-profile-wireless-gaming-keyboard-2-8-mm-actuation',
@@ -21269,7 +21269,7 @@ GAP_PAGES = [
  "checked": '2026-12-19',
  "updated": '2026-12-19',
  "all_links": True,
- "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'logitech-g515-lightspeed-tkl', 'nuphy-air75-he', 'turtle-beach-command-series-kb7']},
 
 # ---------------- G987: usb-c-charger-96w-14-inch-laptop-fast-charging (research method ab-2026-11, 2026-12-19) ----------------
 {"slug": 'usb-c-charger-96w-14-inch-laptop-fast-charging',
@@ -23195,7 +23195,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-box', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['qidi-box', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G1067: 3d-printer-enclosure-heater-65c-chamber (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '3d-printer-enclosure-heater-65c-chamber',
@@ -23507,7 +23507,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bambu-lab-h2d', 'creality-k2-plus', 'flashforge-creator-5-amazon', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['bambu-lab-h2d', 'creality-k2-plus', 'flashforge-creator-5-amazon', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G1080: enclosed-3d-printer-switch-dry-carbon-fiber-filament (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'enclosed-3d-printer-switch-dry-carbon-fiber-filament',
@@ -23531,7 +23531,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['anycubic-kobra-s1-max', 'creality-k2-plus', 'creality-k2-plus-combo', 'qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['anycubic-kobra-s1-max', 'creality-k2-plus', 'creality-k2-plus-combo', 'qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G1081: automatic-filament-refill-backup-roll-overnight (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'automatic-filament-refill-backup-roll-overnight',
@@ -23555,7 +23555,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-box', 'qidi-makebuddy-smart5', 'qidi-makebuddy-smart5-combo', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['qidi-box', 'qidi-makebuddy-smart5', 'qidi-makebuddy-smart5-combo', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 
 # ---------------- G1082: qidi-box-cardboard-pet-cf-spool-adapter (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'qidi-box-cardboard-pet-cf-spool-adapter',
@@ -23579,7 +23579,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G1083: 3d-printer-color-change-time-qidi-max4-box (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '3d-printer-color-change-time-qidi-max4-box',
@@ -23603,7 +23603,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['anycubic-kobra-s1-max', 'creality-k3', 'qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['anycubic-kobra-s1-max', 'creality-k3', 'qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G1084: 3d-printer-combo-under-850-for-310-mm-pps-cf (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '3d-printer-combo-under-850-for-310-mm-pps-cf',
@@ -23627,7 +23627,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo']},
+ "products": ['qidi-box', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle']},
 
 # ---------------- G1085: best-3d-scanner-under-500-for-phone-with-grip (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'best-3d-scanner-under-500-for-phone-with-grip',
@@ -23771,7 +23771,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-makebuddy-smart5', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d']},
+ "products": ['qidi-makebuddy-smart5', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 
 # ---------------- G1091: buy-now-or-wait-flexible-95a-tpu (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'buy-now-or-wait-flexible-95a-tpu',
@@ -23795,7 +23795,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-box', 'qidi-makebuddy-smart5', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d']},
+ "products": ['qidi-box', 'qidi-makebuddy-smart5', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 
 # ---------------- G1092: 3d-printer-four-150-mm-parts-one-plate (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '3d-printer-four-150-mm-parts-one-plate',
@@ -23819,7 +23819,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-makebuddy-smart5', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d', 'qidi-q3d-combo']},
+ "products": ['qidi-makebuddy-smart5', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-pps-cf-filament', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d', 'qidi-q3d-combo', 'qidi-q2c-combo', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 
 # ---------------- G1093: qidi-max4-plus5-large-flat-asa-warping (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'qidi-max4-plus5-large-flat-asa-warping',
@@ -23843,7 +23843,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-makebuddy-smart5', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d']},
+ "products": ['qidi-makebuddy-smart5', 'qidi-max4', 'qidi-plus4', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q3d', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 
 # ---------------- G1094: qidi-four-color-pla-printer-under-600 (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'qidi-four-color-pla-printer-under-600',
@@ -23867,7 +23867,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['qidi-box', 'qidi-makebuddy-smart5', 'qidi-makebuddy-smart5-combo', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q2c-combo', 'qidi-q3d', 'qidi-q3d-combo']},
+ "products": ['qidi-box', 'qidi-makebuddy-smart5', 'qidi-makebuddy-smart5-combo', 'qidi-max4', 'qidi-max4-combo', 'qidi-plus4', 'qidi-plus4-combo', 'qidi-plus5', 'qidi-plus5-combo', 'qidi-q2', 'qidi-q2-combo', 'qidi-q2-combo-polar-cooler-bundle', 'qidi-q2c', 'qidi-q2c-combo', 'qidi-q3d', 'qidi-q3d-combo', 'qidi-smart5-3-in-1-air-filter-3-pack']},
 
 # ---------------- G1095: best-qidi-3d-printer-under-750-for-abs-asa-nylon (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'best-qidi-3d-printer-under-750-for-abs-asa-nylon',
@@ -25285,7 +25285,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bambu-lab-a1-mini', 'bambu-lab-a1-mini-2', 'bambu-lab-a1-mini-combo', 'bambu-lab-ams-2-pro-x2d', 'bambu-lab-ams-ht-x2d', 'bambu-lab-filament-track-switch-x2d', 'bambu-lab-h2c-ams-combo', 'bambu-lab-h2d', 'bambu-lab-h2s', 'bambu-lab-p1s', 'bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'bambu-lab-x2d-ams-combo']},
+ "products": ['bambu-lab-a1-mini', 'bambu-lab-a1-mini-2', 'bambu-lab-a1-mini-combo', 'bambu-lab-ams-2-pro-x2d', 'bambu-lab-ams-ht-x2d', 'bambu-lab-filament-track-switch-x2d', 'bambu-lab-h2c-ams-combo', 'bambu-lab-h2d', 'bambu-lab-h2s', 'bambu-lab-p1s', 'bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'bambu-lab-x2d-ams-combo', 'bambu-lab-a2l-combo', 'bambu-lab-h3c-combo', 'bambu-lab-p3c-combo']},
 
 # ---------------- G1154: print-two-materials-from-two-spools-without-ams (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'print-two-materials-from-two-spools-without-ams',
@@ -25357,7 +25357,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bambu-lab-a1-mini', 'bambu-lab-a1-mini-2', 'bambu-lab-h2c-ams-combo', 'bambu-lab-h2d', 'bambu-lab-h2s', 'bambu-lab-h3c-combo', 'bambu-lab-p1s', 'bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'bambu-lab-p3c-combo', 'bambu-lab-x2d', 'bambu-lab-x2d-2']},
+ "products": ['bambu-lab-a1-mini', 'bambu-lab-a1-mini-2', 'bambu-lab-h2c-ams-combo', 'bambu-lab-h2d', 'bambu-lab-h2s', 'bambu-lab-h3c-combo', 'bambu-lab-p1s', 'bambu-lab-p2s', 'bambu-lab-p2s-2', 'bambu-lab-p2s-3', 'bambu-lab-p3c-combo', 'bambu-lab-x2d', 'bambu-lab-x2d-2', 'bambu-lab-a2l-combo']},
 
 # ---------------- G1157: dual-nozzle-3d-printer-290-mm-round-sign-under-1500 (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'dual-nozzle-3d-printer-290-mm-round-sign-under-1500',
@@ -25405,7 +25405,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit']},
+ "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1159: trail-camera-solar-alone-two-weeks-no-aa-batteries (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-camera-solar-alone-two-weeks-no-aa-batteries',
@@ -25429,7 +25429,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-sp350-solar-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit']},
+ "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-sp350-solar-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1160: trail-camera-12v-solar-panel-5-5-2-1-dc-plug (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-camera-12v-solar-panel-5-5-2-1-dc-plug',
@@ -25453,7 +25453,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-sp350-solar-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit']},
+ "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-sp350-solar-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1161: trail-camera-solar-eight-aa-battery-backup (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-camera-solar-eight-aa-battery-backup',
@@ -25477,7 +25477,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit']},
+ "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1162: trail-camera-solar-bundle-vs-camera-coupon (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-camera-solar-bundle-vs-camera-coupon',
@@ -25501,7 +25501,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-sp350-solar-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit']},
+ "products": ['gardepro-a3s', 'gardepro-a3s-sp350-kit', 'gardepro-e5-2-0-non-cellular', 'gardepro-e5-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-sp350-solar-kit', 'gardepro-e5s-non-cellular-trail-camera', 'gardepro-e5s-sp350-kit', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e6-2-0-pro-sp300-64gb-kit', 'gardepro-e8-2-0', 'gardepro-e8-2-0-sp350-64gb-kit', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1163: two-trail-cameras-one-hub-without-two-data-plans (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'two-trail-cameras-one-hub-without-two-data-plans',
@@ -25525,7 +25525,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-link-1-0-ai-hub-two-r3-2-0-pro', 'gardepro-link-1-0-ai-hub-two-r3-2-0-pro-sd64', 'gardepro-link-1-0-hub-r3-pro', 'gardepro-x66-pro-cellular-trail-camera']},
+ "products": ['gardepro-link-1-0-ai-hub-two-r3-2-0-pro', 'gardepro-link-1-0-ai-hub-two-r3-2-0-pro-sd64', 'gardepro-link-1-0-hub-r3-pro', 'gardepro-x66-pro-cellular-trail-camera', 'gardepro-x66-pro-cellular-trail-camera-2-pack']},
 
 # ---------------- G1164: sd-card-trail-camera-no-internet-at-cabin (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'sd-card-trail-camera-no-internet-at-cabin',
@@ -25549,7 +25549,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-e5-2-0-non-cellular', 'gardepro-link-1-0-ai-hub-two-r3-2-0-pro', 'gardepro-link-1-0-hub-r3-2-0-pro', 'gardepro-link-1-0-hub-r3-pro', 'gardepro-r3-2-0-pro-camera-only', 'spypoint-flex-m2', 'spypoint-flex-m2-amazon']},
+ "products": ['gardepro-e5-2-0-non-cellular', 'gardepro-link-1-0-ai-hub-two-r3-2-0-pro', 'gardepro-link-1-0-hub-r3-2-0-pro', 'gardepro-link-1-0-hub-r3-pro', 'gardepro-r3-2-0-pro-camera-only', 'spypoint-flex-m2', 'spypoint-flex-m2-amazon', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1165: 200-dollar-trail-camera-starter-kit-two-year-cost (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '200-dollar-trail-camera-starter-kit-two-year-cost',
@@ -25573,7 +25573,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-link-1-0-ai-hub-two-r3-2-0-pro', 'gardepro-link-1-0-ai-hub-two-r3-2-0-pro-sd64', 'gardepro-x66-pro-cellular-trail-camera']},
+ "products": ['gardepro-link-1-0-ai-hub-two-r3-2-0-pro', 'gardepro-link-1-0-ai-hub-two-r3-2-0-pro-sd64', 'gardepro-x66-pro-cellular-trail-camera', 'gardepro-x66-pro-cellular-trail-camera-2-pack']},
 
 # ---------------- G1166: trail-cameras-send-video-clips-without-subscription (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-cameras-send-video-clips-without-subscription',
@@ -25621,7 +25621,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-x']},
+ "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-x', 'enabot-ebo-se']},
 
 # ---------------- G1168: pet-camera-charging-dock-floor-clearance (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'pet-camera-charging-dock-floor-clearance',
@@ -25693,7 +25693,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-rola-mini', 'enabot-rola-petpal']},
+ "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-rola-mini', 'enabot-rola-petpal', 'enabot-ebo-se']},
 
 # ---------------- G1171: pet-camera-robot-phone-driving-rugs-low-furniture (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'pet-camera-robot-phone-driving-rugs-low-furniture',
@@ -25815,7 +25815,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0']},
+ "products": ['bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1176: trail-camera-4k-video-wifi-off (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-camera-4k-video-wifi-off',
@@ -25839,7 +25839,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0']},
+ "products": ['bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1177: 4k-trail-camera-with-video-playback-and-usb-transfer (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '4k-trail-camera-with-video-playback-and-usb-transfer',
@@ -25863,7 +25863,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0']},
+ "products": ['gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e6-2-0-pro', 'gardepro-e8-2-0', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1178: 4k-trail-camera-5-minute-daytime-video (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '4k-trail-camera-5-minute-daytime-video',
@@ -25887,7 +25887,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0']},
+ "products": ['bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1179: trail-camera-under-100-photo-and-4k-video (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": 'trail-camera-under-100-photo-and-4k-video',
@@ -25911,7 +25911,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0']},
+ "products": ['bushnell-core-ds-4k-no-glow-119987c', 'bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1180: 4k-trail-camera-under-90-tested-day-and-night (research method ab-2026-11, 2026-12-21) ----------------
 {"slug": '4k-trail-camera-under-90-tested-day-and-night',
@@ -25935,7 +25935,7 @@ GAP_PAGES = [
  "checked": '2026-12-21',
  "updated": '2026-12-21',
  "all_links": True,
- "products": ['bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0']},
+ "products": ['bushnell-core-s-4k-no-glow', 'gardepro-a3s', 'gardepro-e5-2-0-non-cellular', 'gardepro-e6-2-0', 'gardepro-e8-2-0', 'gardepro-e5-2-0-non-cellular-2-pack']},
 
 # ---------------- G1181: pet-camera-robot-with-two-way-video (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'pet-camera-robot-with-two-way-video',
@@ -25959,7 +25959,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max']},
+ "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-se']},
 
 # ---------------- G1182: pet-camera-robot-auto-answer-video-calls (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'pet-camera-robot-auto-answer-video-calls',
@@ -25983,7 +25983,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max']},
+ "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-se']},
 
 # ---------------- G1183: december-22-flash-sale-3k-pet-camera-robot (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'december-22-flash-sale-3k-pet-camera-robot',
@@ -26007,7 +26007,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max']},
+ "products": ['enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-se']},
 
 # ---------------- G1184: ebo-air-2s-air-2-plus-international-video-calls (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'ebo-air-2s-air-2-plus-international-video-calls',
@@ -26055,7 +26055,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['enabot-ebo-air-2', 'enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-se-2']},
+ "products": ['enabot-ebo-air-2', 'enabot-ebo-air-2-plus', 'enabot-ebo-air-2s', 'enabot-ebo-max', 'enabot-ebo-se-2', 'enabot-ebo-se']},
 
 # ---------------- G1186: pet-camera-robots-local-video-no-cloud-subscription (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'pet-camera-robots-local-video-no-cloud-subscription',
@@ -26295,7 +26295,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['longer-3d-touch-3-1-kit', 'longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro']},
+ "products": ['longer-3d-touch-3-1-kit', 'longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro', 'longer-3d-touch-31', 'longer-3d-touch-31-kit', 'longer-lk4-x']},
 
 # ---------------- G1196: longer-lk10-plus-vs-lk5-pro-desk-footprint-and-print-size (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'longer-lk10-plus-vs-lk5-pro-desk-footprint-and-print-size',
@@ -26319,7 +26319,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro']},
+ "products": ['longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro', 'longer-lk4-x']},
 
 # ---------------- G1197: longer-lk5-pro-lk10-plus-glass-bed-auto-leveling (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'longer-lk5-pro-lk10-plus-glass-bed-auto-leveling',
@@ -26343,7 +26343,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['longer-3d-touch-3-1-kit', 'longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro']},
+ "products": ['longer-3d-touch-3-1-kit', 'longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro', 'longer-3d-touch-31', 'longer-3d-touch-31-kit', 'longer-lk4-x']},
 
 # ---------------- G1198: first-print-setup-and-auto-leveling (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'first-print-setup-and-auto-leveling',
@@ -26367,7 +26367,7 @@ GAP_PAGES = [
  "checked": '2026-12-22',
  "updated": '2026-12-22',
  "all_links": True,
- "products": ['longer-3d-touch-3-1-kit', 'longer-3d-touch-31', 'longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro']},
+ "products": ['longer-3d-touch-3-1-kit', 'longer-3d-touch-31', 'longer-lk10', 'longer-lk10-plus', 'longer-lk5-pro', 'longer-3d-touch-31-kit', 'longer-lk4-x']},
 
 # ---------------- G1199: longer-3d-printer-380mm-strip-flat (research method ab-2026-11, 2026-12-22) ----------------
 {"slug": 'longer-3d-printer-380mm-strip-flat',
