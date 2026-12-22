@@ -33,3 +33,11 @@ misattributed) plus 15 wording nits; Sol applied them (`final-before-astra.json`
 the 40 unchecked guides may hold about 20 substantive slips; the store check's page step rereads guide text like any
 prose. Guides run 1,180-1,480 words with 18-40 sources each. Only the 50 guided pages changed in the build (their
 sitemap lastmod moved, as any page edit moves it; the daily store check moves both arms' lastmod routinely).
+
+## Wave 2 (Barry 12-22: "expand it to 100", i.e. 100 guided pages)
+
+`pairs-wave2.json`, fixed before any wave-2 guide was written: 50 more pairs drawn the same way from the 243 pages left
+after wave 1 (up to 3 pairs per category, round-robin), coin flip `random.Random(20261223)`. Balance: median page
+words 517 guided / 502 unguided; ChatGPT-User opens in 30 days 33 / 31; 6 Amazon pairs. Same models and steps as wave 1;
+Astra re-checks 10 random wave-2 guides. Wave 2 is read 14 and 28 days after it goes live and pooled with wave 1 by
+pair (100 pairs in all).
