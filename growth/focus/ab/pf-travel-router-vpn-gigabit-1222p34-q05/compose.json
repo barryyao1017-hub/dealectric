@@ -1,0 +1,160 @@
+{
+ "status": "ok",
+ "angle": "E",
+ "why_angle": "The cited GL.iNet pages give one WireGuard client rating per router (https://www.gl-inet.com/en-us/products/gl-be3600/ and https://www.gl-inet.com/products/gl-mt3000/, read 2026-12-22). SecretNomad’s same-server benchmark shows the split that matters for this upgrade: the Slate 7 gained 231 Mbps on local download and lost 15 Mbps on local upload, then improved both directions on the Thailand-to-US route (https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7, read 2026-12-22).",
+ "slug": "wireguard-upload-vs-download-travel-router-upgrade",
+ "must": [
+  "Pick the Beryl 7",
+  "345 vs 360 Mbps upload and 578 vs 347 Mbps download"
+ ],
+ "products": [],
+ "page": {
+  "title": "Will a Travel Router Upgrade Speed Up WireGuard Uploads or Just Downloads?",
+  "h1": "Will upgrading my travel router speed up WireGuard uploads or just downloads?",
+  "desc": "Compare Beryl AX and Slate 7 WireGuard upload and download benchmarks on a local network and a Thailand-to-US tunnel, and see when the Beryl 7 is worth buying.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> A Beryl AX to Slate 7 upgrade can speed up WireGuard uploads. SecretNomad’s local benchmark showed 345 vs 360 Mbps upload and 578 vs 347 Mbps download. Slate 7 uploaded faster from Thailand to the US. Pick the Beryl 7 if your router is the upload bottleneck.</p>",
+  "columns": [
+   [
+    "local",
+    "SecretNomad local WireGuard client test (upload / download)"
+   ],
+   [
+    "uplink",
+    "Internet uplinks"
+   ],
+   [
+    "ports",
+    "Ethernet ports"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "glinet-beryl-7-gl-mt3600be",
+    "model": "GL.iNet Beryl 7 (GL-MT3600BE)",
+    "cells": {
+     "local": "964 / 933 Mbps",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+     "ports": "2 × 2.5 GbE"
+    }
+   },
+   {
+    "brand": "OurVPNs",
+    "model": "Travel Pro",
+    "url": "https://ourvpns.com/routers/travel-pro/",
+    "cells": {
+     "local": "Outside SecretNomad’s three-router test",
+     "uplink": "Ethernet, Wi-Fi repeater",
+     "ports": "2 × 2.5 GbE",
+     "price": "$199.99 (maker, 2026-12-22)"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-7-gl-be3600",
+    "model": "GL.iNet Slate 7 (GL-BE3600)",
+    "cells": {
+     "local": "345 / 578 Mbps",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+     "ports": "2 × 2.5 GbE"
+    }
+   },
+   {
+    "slug": "glinet-beryl-ax-gl-mt3000",
+    "model": "GL.iNet Beryl AX (GL-MT3000)",
+    "cells": {
+     "local": "360 / 347 Mbps",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+     "ports": "2.5 GbE WAN + 1 GbE LAN"
+    }
+   },
+   {
+    "slug": "gl-inet-slate-ax-gl-axt1800",
+    "model": "GL.iNet Slate AX (GL-AXT1800)",
+    "cells": {
+     "local": "Outside SecretNomad’s three-router test",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering",
+     "ports": "1 × 1 GbE WAN + 2 × 1 GbE LAN"
+    }
+   },
+   {
+    "slug": "gl-inet-mudi-7-gl-e5800",
+    "model": "GL.iNet Mudi 7 (GL-E5800)",
+    "cells": {
+     "local": "Outside SecretNomad’s three-router test",
+     "uplink": "Built-in 5G, Ethernet, Wi-Fi repeater, USB phone tethering",
+     "ports": "1 × 2.5 GbE WAN/LAN"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2>\n<p>If you have a gigabit uplink and want to use that capacity through WireGuard, start with a 1,000 Mbps cutoff for the maker’s client rating. GL.iNet rates the Beryl 7 at 1,100 Mbps, while Pavel Noskov of SecretNomad measured 933 Mbps down and 964 Mbps up on his local tunnel.</p>\n<ul><li><strong>Slate 7 local download gain over Beryl AX:</strong> 578 − 347 = 231 Mbps.</li><li><strong>Slate 7 local upload change:</strong> 345 − 360 = −15 Mbps.</li><li><strong>Slate 7 upload gain from Thailand to the US:</strong> 316 − 213 = 103 Mbps.</li><li><strong>Beryl 7 local upload gain over Beryl AX:</strong> 964 − 360 = 604 Mbps.</li></ul>\n<table><caption>Which travel router fits your use?</caption><thead><tr><th scope=\"col\">Use</th><th scope=\"col\">Router</th><th scope=\"col\">Published WireGuard client rating</th></tr></thead><tbody><tr><td>Faster uploads when the travel router is the bottleneck</td><td>Beryl 7 at {after:glinet-beryl-7-gl-mt3600be}</td><td>Up to 1,100 Mbps, GL.iNet</td></tr><tr><td>Gigabit-rated option with a provider setup service</td><td>OurVPNs Travel Pro, with US shipping charged separately</td><td>Up to 1,100 Mbps, OurVPNs</td></tr><tr><td>Your current upload speed already meets your needs</td><td>Keep the Beryl AX</td><td>Up to 300 Mbps, GL.iNet</td></tr><tr><td>Touchscreen controls and faster downloads in Noskov’s comparison</td><td>Slate 7</td><td>Up to 490 Mbps, GL.iNet</td></tr><tr><td>Two wired LAN devices on a below-gigabit setup</td><td>Slate AX</td><td>Up to 550 Mbps, GL.iNet</td></tr><tr><td>Built-in 5G for places without usable Wi-Fi or Ethernet</td><td>Mudi 7</td><td>Up to 600 Mbps, GL.iNet</td></tr></tbody></table>\n<p>The Beryl 7 costs less than the Travel Pro, accepts USB phone tethering as well as Ethernet and Wi-Fi, and led both directions in Noskov’s comparison. The Mudi 7 and Slate AX are below-gigabit alternatives.</p>\n<h2>Why WireGuard upload and download gains differ</h2>\n<p>Noskov connected each travel router as a WireGuard client to a Flint 2 server. On the Thailand-to-US route, he measured 111 Mbps down and 213 Mbps up on the Beryl AX, 240 down and 316 up on the Slate 7, and 349 down and 426 up on the Beryl 7. The Slate 7’s upload gain on that route shows why a local benchmark alone can miss what you’ll see on a different connection. Dealectric does not test units.</p>\n<p>GL.iNet’s 490 Mbps Slate 7 and 300 Mbps Beryl AX figures are single local-network client ratings. Your travel connection’s upload speed limits what you can send into the tunnel. When you download through a home WireGuard server, your home connection has to upload that traffic to you. Wi-Fi, the route and the remote endpoint can also limit throughput. GL.iNet says these routers run slower in server mode, so use client-mode figures when the travel router is the client.</p>\n<h2>Not recommended</h2>\n<p>Skip the Slate 7 if faster uploads are your only reason to replace a Beryl AX. Run upload and download tests on the same device with WireGuard off and then on, using Ethernet where possible and keeping the same test destination. If the travel connection’s upload is already the limit, keep the Beryl AX. If you’ve isolated the travel router as the bottleneck, the {buy:glinet-beryl-7-gl-mt3600be} is the stronger upgrade on Noskov’s two test paths.</p>",
+  "sources": [
+   [
+    "Pavel Noskov’s SecretNomad WireGuard client benchmarks against a Flint 2, with separate upload and download results for the local network and Thailand-to-US route. Read 2026-12-22.",
+    "https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7"
+   ],
+   [
+    "Beryl 7 US store offer, local WireGuard client rating and dual 2.5 GbE ports. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be"
+   ],
+   [
+    "OurVPNs Travel Pro US hardware and shipping offer, local WireGuard client rating, Ethernet ports, hotel Wi-Fi and preconfiguration options. Read 2026-12-22.",
+    "https://ourvpns.com/routers/travel-pro/"
+   ],
+   [
+    "Slate 7 US store offer, local WireGuard client rating, server-mode caveat, touchscreen and Ethernet ports. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/products/gl-be3600/"
+   ],
+   [
+    "Beryl AX US store offer, local WireGuard client rating, server-mode caveat and Ethernet ports. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/products/gl-mt3000"
+   ],
+   [
+    "Slate AX US store offer, local WireGuard client rating and gigabit Ethernet ports. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/products/gl-axt1800"
+   ],
+   [
+    "North American Mudi 7 US store offer, built-in 5G, 2.5 GbE port and WireGuard rating. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/products/gl-e5800"
+   ],
+   [
+    "GL.iNet identifies the Mudi 7’s 600 Mbps WireGuard figure as a client rating. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/pages/vpn"
+   ],
+   [
+    "Beryl 7 internet connection methods. Read 2026-12-22.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+   ],
+   [
+    "Slate 7 internet connection methods. Read 2026-12-22.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/"
+   ],
+   [
+    "Beryl AX internet connection methods. Read 2026-12-22.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3000/"
+   ],
+   [
+    "Slate AX internet connection methods. Read 2026-12-22.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-axt1800/"
+   ],
+   [
+    "Mudi 7 internet connection methods. Read 2026-12-22.",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-e5800/"
+   ],
+   [
+    "GL.iNet guidance on home upload, Wi-Fi, network path and endpoint limits, and using Ethernet for speed comparisons. Read 2026-12-22.",
+    "https://www.gl-inet.com/en-us/blogs/blog/why-your-wireguard-vpn-may-be-slow-when-traveling-abroad"
+   ]
+  ]
+ },
+ "unsourced": [
+  "Separate maker upload and download ratings for Slate 7 and Beryl AX. The US product pages and datasheets give one WireGuard figure per model. NAS Compares supplies a Slate 7 peak without a matching Beryl AX upload and download test. Read 2026-12-22. https://www.gl-inet.com/en-us/products/gl-be3600/ | https://www.gl-inet.com/en-us/products/gl-mt3000 | https://static.gl-inet.com/www/images/products/datasheet/be3600_datasheet_20250605.pdf | https://static.gl-inet.com/www/images/products/datasheet/mt3000_datasheet_20240507.pdf | https://nascompares.com/2025/03/05/do-you-need-a-wifi-7-travel-router-gl-inet-slate-7-gl-be3600-review/amp/",
+  "Repeat runs and test duration for the directional results. SecretNomad reports the readings and the two setups without publishing those details. Read 2026-12-22. https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7",
+  "Current new US purchase offers for TP-Link TL-WR3012X and TL-WR3602BE. Both TP-Link storefronts displayed Sold out when opened. Amazon’s offer price and condition were unavailable from the listing check, so both models were omitted. Checked 2026-12-22. https://shop.tp-link.com/products/tl-wr3012x | https://shop.tp-link.com/products/tl-wr3602be"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that a Beryl 7 OpenVPN profile using AES-256-CBC or the compress option disables Data Channel Offload, so the router’s 1,000 Mbps OpenVPN DCO rating does not apply to that profile.",
+ "standout": 2,
+ "standout_why": "The GL.iNet US product page and datasheet give the ceiling, Theory Road and NetGenie repeat it, and TechRadar covers the slower Slate 7. iFeeltech gets closest by flagging that DCO needs compatible settings, but it leaves shoppers without the exact profile exclusions. GL.iNet’s DCO manual supplies those exclusions and explains that each endpoint offloads independently. All sources were read 2026-12-22. [GL.iNet US product page](https://www.gl-inet.com/en-us/products/gl-mt3600be), [GL.iNet datasheet](https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf), [Theory Road](https://www.theoryroad.com/insights/best-travel-router), [NetGenie](https://www.netgenie.net/reviews/best-travel-router.html), [TechRadar](https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review), [iFeeltech](https://ifeeltech.com/blog/gl-inet-travel-router-vs-unifi-travel-router), [GL.iNet DCO manual](https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/).",
+ "decides": "The Beryl 7 remains the US pick for a buyer shopping on the maker’s rated ceiling. If the buyer must keep an incompatible OpenVPN profile, the 1,000 Mbps DCO figure is irrelevant to that setup. A provider or home server that processes OpenVPN in user space can also limit the tunnel even when the Beryl 7 offloads its side. For WireGuard, SecretNomad measured 933 Mbps down and 964 Mbps up on a local tunnel to a Flint 2. Those measurements leave sustained 1,000 Mbps unverified. Sources read 2026-12-22. [GL.iNet US store](https://www.gl-inet.com/en-us/products/gl-mt3600be), [GL.iNet DCO manual](https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/), [SecretNomad’s measurements](https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7).",
+ "candidates": [
+  "GL.iNet Beryl 7 (GL-MT3600BE)",
+  "GL.iNet Slate 7 Pro (GL-BE10000)",
+  "GL.iNet Mudi 7 (GL-E5800)",
+  "GL.iNet Slate AX (GL-AXT1800)",
+  "GL.iNet Slate 7 (GL-BE3600)",
+  "GL.iNet Beryl AX (GL-MT3000)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "OpenVPN profile and firmware compatibility",
+   "value": "GL.iNet firmware v4.8 or later is the documented DCO feature baseline. Use a matching TUN profile with AES-GCM or ChaCha20-Poly1305.",
+   "source": "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/",
+   "source_title": "OpenVPN DCO — GL.iNet Router Docs 4",
+   "read": "2026-12-22",
+   "note": "GL.iNet lists the Beryl 7 as supported. AES-256-CBC, compression configured with compress, or disable-dco prevents offload. Check the imported profile and options pushed by the server."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Model-specific firmware guidance",
+   "value": "4.9.2 minimum for the November 20 security update",
+   "source": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20?country=US",
+   "source_title": "Security Notice: GoodCloud Remote Management Incident — GL.iNet",
+   "read": "2026-12-22",
+   "note": "GL.iNet directs owners to install the latest stable release for GL-MT3600BE. The DCO feature baseline and the security update minimum serve different purposes."
+  },
+  {
+   "product": "general",
+   "label": "OpenVPN peer compatibility for offload at both ends",
+   "value": "The peer needs OpenVPN 2.6.0 or later, a DCO-capable build, matching kernel support, and compatible tunnel settings.",
+   "source": "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/",
+   "source_title": "OpenVPN DCO — GL.iNet Router Docs 4",
+   "read": "2026-12-22",
+   "note": "The router can offload locally while an otherwise compatible peer processes its side in user space. The peer can then be the throughput bottleneck."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "US variant and rated Ethernet VPN client ceilings",
+   "value": "US warehouse, US plug. Up to 1,100 Mbps WireGuard and 1,000 Mbps OpenVPN DCO.",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router — GL.iNet US",
+   "read": "2026-12-22",
+   "note": "The US store showed this variant with Add to Cart. GL.iNet’s ceilings are local-network client tests over Ethernet. GL.iNet says speeds are lower when the Beryl 7 runs as a server."
+  },
+  {
+   "product": "GL.iNet Brume 3 (GL-MT5000)",
+   "label": "Home VPN endpoint to pair with a Beryl 7 travel client",
+   "value": "GL.iNet lists the Beryl 7 as a client and the Brume 3 as a server, each at 1,100 Mbps WireGuard and 1,000 Mbps OpenVPN DCO.",
+   "source": "https://www.gl-inet.com/en-us/pages/vpn",
+   "source_title": "Best VPNs for GL.iNet Routers — GL.iNet",
+   "read": "2026-12-22",
+   "note": "These are role-specific maker figures. The Brume 3 is the wired home endpoint in this pairing."
+  },
+  {
+   "product": "GL.iNet Beryl 7 (GL-MT3600BE)",
+   "label": "Measured WireGuard pairing with a Flint 2 home endpoint",
+   "value": "933 Mbps down and 964 Mbps up locally. 349 Mbps down and 426 Mbps up from Thailand to the US.",
+   "source": "https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7",
+   "source_title": "Best VPN Travel Router: Beryl AX vs Beryl 7 vs Slate 7 — SecretNomad",
+   "read": "2026-12-22",
+   "note": "SecretNomad used the Beryl 7 as the WireGuard client and Flint 2 as the other endpoint. The two sets of figures describe different network paths."
+  },
+  {
+   "product": "GL.iNet Slate 7 Pro (GL-BE10000)",
+   "label": "Pro generation VPN client ceilings",
+   "value": "Up to 1,100 Mbps WireGuard and 1,000 Mbps OpenVPN DCO",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be10000/",
+   "source_title": "Slate 7 Pro (GL-BE10000) | Tri-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "GL.iNet labels these local-network client figures and identifies Ethernet for the DCO comparison. The model code distinguishes the Pro from the slower GL-BE3600."
+  },
+  {
+   "product": "GL.iNet Slate 7 Pro (GL-BE10000)",
+   "label": "US market exclusion",
+   "value": "GL.iNet lists the GL-BE10000 as unavailable in the US until further notice.",
+   "source": "https://www.gl-inet.com/en-us/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments",
+   "source_title": "GL.iNet Statement on Recent FCC Regulatory Developments",
+   "read": "2026-12-22",
+   "note": "The US product page displayed specifications without an Add to Cart control. The global page offered a CN warehouse North America variant, which did not establish US delivery. [US product page](https://www.gl-inet.com/en-us/products/gl-be10000/), [global offer](https://www.gl-inet.com/products/gl-be10000). Both read 2026-12-22."
+  },
+  {
+   "product": "GL.iNet Mudi 7 (GL-E5800)",
+   "label": "Cellular alternative VPN client ceilings",
+   "value": "Up to 600 Mbps WireGuard and 700 Mbps OpenVPN DCO",
+   "source": "https://www.gl-inet.com/en-us/pages/vpn",
+   "source_title": "Best VPNs for GL.iNet Routers — GL.iNet",
+   "read": "2026-12-22",
+   "note": "GL.iNet lists both ceilings under VPN client. Both fall below 1,000 Mbps."
+  },
+  {
+   "product": "GL.iNet Slate AX (GL-AXT1800)",
+   "label": "Wi-Fi 6 Slate VPN client ceilings",
+   "value": "Up to 550 Mbps WireGuard and 560 Mbps OpenVPN DCO",
+   "source": "https://www.gl-inet.com/en-us/products/gl-axt1800",
+   "source_title": "Slate AX (GL-AXT1800) | Wi-Fi 6 Travel Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "Local-network client test with DCO for the OpenVPN figure."
+  },
+  {
+   "product": "GL.iNet Slate 7 (GL-BE3600)",
+   "label": "Standard Slate 7 VPN client ceilings",
+   "value": "Up to 490 Mbps WireGuard and 385 Mbps OpenVPN DCO",
+   "source": "https://www.gl-inet.com/en-us/products/gl-be3600/",
+   "source_title": "Slate 7 (GL-BE3600) | Dual-band Wi-Fi 7 Travel Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "GL.iNet’s local-network client figures govern the model comparison. TechRadar’s review lists 395 Mbps for OpenVPN DCO in its specs table. [TechRadar review](https://www.techradar.com/pro/gl-inet-slate-7-portable-wi-fi-7-travel-router-review), read 2026-12-22."
+  },
+  {
+   "product": "GL.iNet Beryl AX (GL-MT3000)",
+   "label": "Previous Beryl generation with DCO",
+   "value": "Up to 300 Mbps WireGuard and 300 Mbps OpenVPN DCO over Ethernet",
+   "source": "https://www.gl-inet.com/en-us/products/gl-mt3600be",
+   "source_title": "Beryl 7 (GL-MT3600BE) | Dual-band Wi-Fi 7 Travel Router — GL.iNet US",
+   "read": "2026-12-22",
+   "note": "These are the GL-MT3000 figures in GL.iNet’s side-by-side comparison. The Beryl AX’s own page separately gives 150 Mbps for OpenVPN without a DCO label. [Beryl AX US product page](https://www.gl-inet.com/en-us/products/gl-mt3000), read 2026-12-22."
+  }
+ ],
+ "unsourced": [
+  "GL.iNet’s Beryl 7 US product page, datasheet, and DCO manual gave no upload-versus-download breakdown for the advertised maxima and no Beryl 7 throughput figure for OpenVPN with DCO disabled. SecretNomad’s direction-specific comparison tested WireGuard.",
+  "No opened named test established sustained 1,000 Mbps through the Beryl 7 or measured the Beryl 7 and Brume 3 together. SecretNomad tested the Beryl 7 with a Flint 2. GL.iNet’s VPN comparison gives individual endpoint ceilings.",
+  "A new US-deliverable Slate 7 Pro offer and price could not be sourced from the US product page, the global North America variant, or the distributor page. The distributor page could not be opened and the global listing did not establish delivery to the US.",
+  "The saved HomeLabRouter, Travel Hacker, GL.iNet holiday deals, and YouTube pages could not be opened directly on 2026-12-22. Their full contents are outside the gap comparison."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
