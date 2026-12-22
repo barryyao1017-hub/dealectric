@@ -16956,6 +16956,23 @@ PRODUCTS = [
  "ship_notes": ['2026-12-22: GL.iNet’s U.S. store displayed Add to cart for the U.S.-warehouse RS485 variant.'],
  "caveats": ['The single LTE jack can connect one cellular lead from an external antenna.']},
 
+{"slug": 'tp-link-tapo-c560ws',
+ "brand": 'TP-Link Tapo',
+ "program": 'impact:tapo',
+ "category": 'security-camera',
+ "name": 'Tapo C560WS 4K Pan/Tilt Wired Outdoor Security Camera (Single Camera)',
+ "model": 'C560WS',
+ "url": 'https://us.store.tapo.com/products/4k-pan-tilt-outdoor-security-camera-tapo-c560ws',
+ "price": 74.99,
+ "verified": '2026-12-22',
+ "specs": [('Video', '3840 × 2160 at 25 fps'), ('Tracking', 'Motorized pan and tilt with automatic pet tracking'), ('Network', '2.4 or 5 GHz Wi-Fi 6 or Ethernet'), ('Local recording', 'Up to 512 GB microSD, card sold separately'), ('Weather resistance', 'IP66'), ('Power', '12 V DC power adapter')],
+ "warranty": '2-year limited US warranty.',
+ "returns": '30 days from delivery for eligible direct orders shipped to the contiguous US. The buyer pays return shipping.',
+ "summary": 'An outdoor pan-and-tilt camera that follows pets and supports local 4K video at 25 fps.',
+ "fit": 'Watching a dog in the yard where the camera can reach an outlet and either Wi-Fi or Ethernet.',
+ "ship_notes": ['The US Tapo Store showed Add to cart for the single camera at $74.99 on 2026-12-22 and advertised free ground shipping on orders of $49 or more.'],
+ "caveats": ['Add a microSD card for local recording. Tapo Care cloud storage requires a subscription.', 'Use the DC power adapter with either network connection.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
