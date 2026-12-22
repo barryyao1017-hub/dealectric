@@ -16716,6 +16716,24 @@ PRODUCTS = [
  "ship_notes": ['The US store showed Add to Cart for the green AI by Subscription kit and estimated free standard delivery in 3–7 business days, read 2026-12-22.'],
  "caveats": ['Choosing Slow Motion switches off HDR.']},
 
+{"slug": 'bluetti-b1232-12v-314ah',
+ "brand": 'BLUETTI',
+ "program": 'awin:bluetti_us',
+ "category": 'lithium-battery',
+ "name": 'BLUETTI B1232 LiFePO4 Battery, 12.8 V 314 Ah',
+ "model": 'B1232',
+ "url": 'https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah?variant=47618478407899',
+ "price": 499.0,
+ "list_price": 499.0,
+ "verified": '2026-12-22',
+ "specs": [('Price', '$499 for one new battery from BLUETTI US, checked 2026-12-22'), ('Powers', 'RV house circuits, 12 V marine house systems, and off-grid solar storage'), ('Nominal energy', '4,019.2 Wh at 12.8 V and 314 Ah'), ('System voltage', '12 V system, 12.8 V nominal, with a 10–14.6 V operating range'), ('Continuous discharge', '140 A maximum per battery'), ('Peak discharge', '310 A for 8 seconds'), ('Charge current', '70 A recommended, 140 A maximum'), ('Cold charging', 'The built-in heater activates below 32°F with steady input. BLUETTI lists charging from 32°F to 131°F and extends the lower limit to −4°F with a charger connected and charging current above 1 A.'), ('Case dimensions', '16.38 × 11.42 × 9.09 in (L × W × H), IP65'), ('Monitoring', 'Bluetooth app for state of charge, voltage, temperature, and estimated time remaining')],
+ "warranty": '5 years from purchase for the original buyer, covering defects in materials and workmanship with valid proof of purchase. BLUETTI US policy checked 2026-12-22.',
+ "returns": 'Change-of-mind returns within 30 days of purchase require the complete, unused item in its original packaging and a return authorization. The buyer covers shipping both ways under BLUETTI US policy, checked 2026-12-22.',
+ "summary": 'The BLUETTI B1232 is a self-heating 12 V LiFePO4 house battery rated for 4,019.2 Wh and up to 140 A of continuous discharge. Its cold charging range extends to −4°F with a connected charger and charging current above 1 A. In his Love Your RV test, Ray Burr observed that his external shunt counted heater draw as charging while the cells were warming.',
+ "fit": 'It suits shoppers who want about 4 kWh in one battery for an RV, boat house system, or off-grid solar setup and can keep continuous battery draw within 140 A. For a 12 V setup that needs more than 140 A and up to 200 A continuously from one battery, the WattCycle 12V 314Ah Mini Standard is the better fit.',
+ "ship_notes": ['BLUETTI lists delivery in 2–5 business days for regular orders and warns that holiday processing can take longer (2026-12-22).', 'BLUETTI US lists free shipping and excludes Alaska, Hawaii, Puerto Rico, the U.S. Virgin Islands, Guam, and Majuro (2026-12-22).', 'Items in a multi-item order may arrive in separate parcels (2026-12-22).'],
+ "caveats": ['The box includes one B1232 battery, mounting brackets and hardware, a drilling template, terminal covers, an Ethernet cable, and the manual and warranty card. The charger, inverter, battery power cables, and Edock communication box are separate.', 'BLUETTI specifies house and storage use. The battery should stay dry, upright, and ventilated, and is unsuitable for engine starting or marine propulsion.', 'The above-1 A condition describes the manual’s cold charging range. Warm-up time and net charge from a particular solar panel depend on the setup.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
