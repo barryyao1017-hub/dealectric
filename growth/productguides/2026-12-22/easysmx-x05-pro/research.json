@@ -1,0 +1,466 @@
+{
+ "product": "EasySMX X05 Pro Multiplatform Wireless Controller with Quiet Buttons",
+ "findings": [
+  {
+   "topic": "Wired input latency",
+   "claim": "Franek Ziemian measured average latency of 4.95 ms for buttons and 13.58 ms for sticks at a reported 987.17 Hz. The November 9, 2025 tests used a Prometheus 82 physical test rig, Windows 11, wired XInput and firmware 1.2. The stick measurement was taken at 99% deflection.",
+   "kind": "measured",
+   "source": "Arkivo, reproducing Gamepadla tests #7175 and #7182",
+   "url": "https://arkivo.dev/controllers/easysmx-x05-pro",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Receiver input latency",
+   "claim": "On the same November 9, 2025 Windows 11 setup, Ziemian measured 10.51 ms average button latency and 35.82 ms average stick latency over the receiver in XInput mode on firmware 1.2. Stick results ranged from 32.15 to 44.23 ms despite a 979.43 Hz report rate. The wired setup was faster for both inputs.",
+   "kind": "measured",
+   "source": "Arkivo, reproducing Gamepadla tests #7178 and #7185",
+   "url": "https://arkivo.dev/controllers/easysmx-x05-pro",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Bluetooth input latency",
+   "claim": "Ziemian's November 9, 2025 Prometheus 82 tests in Switch-protocol Bluetooth mode on a Windows 11 PC averaged 13.96 ms for buttons and 19.84 ms for sticks. Maximum readings were 32.47 and 38.64 ms, respectively. These results apply to the tested PC and protocol.",
+   "kind": "measured",
+   "source": "Arkivo, reproducing Gamepadla tests #7180 and #7187",
+   "url": "https://arkivo.dev/controllers/easysmx-x05-pro",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Bluetooth polling by protocol",
+   "claim": "Using the Polling utility, the reviewer averaged 155.28 Hz in Bluetooth XInput over 2,000 test steps and 449.84 Hz in Bluetooth Switch mode over 6,000 steps on PC. This measures report frequency. The review page gives no publication date.",
+   "kind": "measured",
+   "source": "\u0412\u0441\u0451 \u043e \u0433\u0435\u0439\u043c\u043f\u0430\u0434\u0430\u0445, X05 Pro bench review",
+   "url": "https://zamhomegamepad.blogspot.com/p/easysmx-x05pro.html?m=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Stick resolution and centering",
+   "claim": "John Punch's November 27, 2025 Stick Tracer test found 256 full-axis steps, 0.4% circularity error on each stick and center errors of 3.5% and 3.6%. This was one unit tested over wired XInput on Windows with firmware 1.07, using a small-angle release for the centering measurement.",
+   "kind": "measured",
+   "source": "Arkivo, reproducing John Punch's Gamepadla Stick Tracer test",
+   "url": "https://arkivo.dev/controllers/easysmx-x05-pro",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Outer stick dead zone",
+   "claim": "Franciszek Ziemian reported a large, asymmetric outer dead zone and 8-bit analog resolution in his March 2, 2026 review. This matters for fine stick control near the edge of travel even when a circularity figure looks good.",
+   "kind": "measured",
+   "source": "HLPlanet, Franciszek Ziemian",
+   "url": "https://www.hlplanet.com/easysmx-x05pro-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Stick-test variation",
+   "claim": "Sarfraz Khan's December 3, 2025 review reported less than 1% circle error in Hardware Tester and 1.5% with Gamepadla's tool, with zero inner dead zones and visible snapback on his sample. The two tools produced different circularity readings on the same review sample.",
+   "kind": "measured",
+   "source": "Wccftech, Sarfraz Khan",
+   "url": "https://wccftech.com/review/easysmx-x05-pro-review/amp/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Runtime with and without lighting",
+   "claim": "Fang's July 30, 2026 comparison reported about 6 hours with RGB on and 8 hours with it off. The review did not specify a timed discharge protocol or the rumble setting for those figures.",
+   "kind": "measured",
+   "source": "HLPlanet, Fang",
+   "url": "https://www.hlplanet.com/gamesir-nova-2-lite-vs-easysmx-x05-pro/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Runtime in regular play",
+   "claim": "Scott Adams reported about 8\u20139 hours per charge, roughly three play sessions, in his August 4, 2026 review. He played mostly on a docked MSI Claw 8 AI+ and also tried a PC. He did not specify the lighting or vibration settings for the runtime observation.",
+   "kind": "measured",
+   "source": "The Outerhaven, Scott Adams",
+   "url": "https://www.theouterhaven.net/easysmx-x05pro-gaming-controller-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Longer owner-reported runtime",
+   "claim": "Single anecdote from 1 owner. They reported averaging 12\u201315 hours per charge and taking around 3 hours to charge. They did not specify the settings or a timing protocol.",
+   "kind": "owner-report",
+   "source": "Reddit r/Controller, u/naturalselection241",
+   "url": "https://www.reddit.com/r/Controller/comments/1s6v2ve/quiet_controller_recommendation_for_pc_gaming/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Charging time and indicator",
+   "claim": "The manual specifies 5 V input and approximately 3 hours to charge. With the controller switched off, the indicator flashes red while charging and turns green at full charge.",
+   "kind": "manual",
+   "source": "EasySMX multilingual X05 Pro manual, hosted by Device.Report",
+   "url": "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Which inputs are audible",
+   "claim": "In the November 19, 2025 review, Ban heard a softer face-button clack than on the Fantech EOS Pro or Stadia controller and found the D-pad quietly tactile. The shoulder buttons and M1/M2 felt somewhat mushy. The comparison was by ear.",
+   "kind": "review-opinion",
+   "source": "Retro Handhelds, Ban",
+   "url": "https://retrohandhelds.gg/easysmx-x05-pro-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Quiet trigger setting",
+   "claim": "In a side-by-side comparison on Android 16, 1 owner who bought the controller found its face buttons quieter than a DualSense and described the triggers as effectively silent in long-travel mode. This was a single subjective comparison.",
+   "kind": "owner-report",
+   "source": "Reddit r/Controller, X05 Pro quietness comparison",
+   "url": "https://www.reddit.com/r/Controller/comments/1q0ipjd/easysmx_x05_pro_quietness_quick_review_and/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "False full pulls during analog trigger use",
+   "claim": "Liam Squires-Hand reproduced the fault after roughly three quick, light pulls in long-travel mode. Further light pulls then registered at 100% until he fully depressed the trigger. His November 10, 2025 review followed several weeks of use.",
+   "kind": "measured",
+   "source": "GamingOnLinux, Liam Squires-Hand",
+   "url": "https://www.gamingonlinux.com/2025/11/the-easysmx-x05-pro-wireless-controller-is-cheap-feature-filled-and-comfortable-with-a-big-flaw/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on the trigger firmware update",
+   "claim": "Two buyers and the supplied-unit reviewer in this thread reported improvement after updating. The reviewer still reproduced the false full pull and said about 40% travel cleared it on the updated unit. One buyer who posted a before-and-after check on November 16, 2025 said the fault became harder to trigger but still occurred.",
+   "kind": "owner-report",
+   "source": "Reddit r/Controller, sonicrings4 review and follow-up comments",
+   "url": "https://www.reddit.com/r/Controller/comments/1nl63oo/easysmx_x05_pro_review_a_very_polished_and_silent/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Variation in the trigger fault",
+   "claim": "Single anecdote from 1 owner. ImaBlatant did not encounter the rapid-tap fault on their unit. They speculated about a newer batch, with no production or firmware evidence to identify one.",
+   "kind": "owner-report",
+   "source": "Reddit r/Controller, u/ImaBlatant",
+   "url": "https://www.reddit.com/r/Controller/comments/1u18s43/easysmx_x05_pro_little_tips_for_other_users/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Firmware installation and recovery",
+   "claim": "EasySMX's support page links a Windows executable labelled V1.2_251013. The instructions call for a wired connection and holding X + Y + Home to enter update mode. If a failed update leaves the pad unable to power on, EasySMX directs users to the physical reset button on the back.",
+   "kind": "maker",
+   "source": "EasySMX X05 Pro support and linked firmware listing",
+   "url": "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Bluetooth input mapping on Android",
+   "claim": "Three named accounts in this thread reported wrong inputs or similar mapping behavior. The original poster's right stick registered as triggers, another user's left trigger registered as face buttons, and a third said selecting Bluetooth DInput fixed their mapping. The third user reported holding Back + Home for three seconds and pairing again as EasySMX X05 Pro.",
+   "kind": "owner-report",
+   "source": "Reddit r/EasySMX, Android mapping thread",
+   "url": "https://www.reddit.com/r/EasySMX/comments/1pqopx9/my_x05_pro_is_acting_weird_on_android_the_right/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Additional Bluetooth mapping report",
+   "claim": "One additional user, in a thread about a different controller, explicitly said their own X05 Pro also had wrong inputs in Bluetooth mode. The thread's original post concerned an M05, so it provides only one X05 Pro report.",
+   "kind": "owner-report",
+   "source": "Reddit r/EasySMX, X05 Pro owner's comment in the M05 thread",
+   "url": "https://www.reddit.com/r/EasySMX/comments/1vw6eid/weird_issue_with_my_easysmx_m05/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Wired workaround for Bluetooth mapping",
+   "claim": "Single anecdote from 1 owner. In Bluetooth XInput, Start registered as RB and neither stick click worked on their TV or phone. Wired use cleared the issue. DInput also corrected the inputs, but the owner reported losing vibration in that mode.",
+   "kind": "owner-report",
+   "source": "Reddit r/EasySMX, u/Lan_1914",
+   "url": "https://www.reddit.com/r/EasySMX/comments/1y833kv/help_easysmx_x05_pro/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Trigger rumble in Forza Horizon 5",
+   "claim": "Single firsthand report from 1 owner. Native trigger rumble worked over Bluetooth but did not work over the 2.4 GHz receiver on that owner's PC in Forza Horizon 5. The thread did not establish a receiver-mode fix.",
+   "kind": "owner-report",
+   "source": "Reddit r/EasySMX, X05 Pro trigger vibration thread",
+   "url": "https://www.reddit.com/r/EasySMX/comments/1rz0xix/easy_smx_x05_pro_trigger_vibration/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Trigger vibration settings between sessions",
+   "claim": "Two distinct customer reviews reported that trigger vibration settings did not persist between uses. One also reported stronger vibration in the left trigger.",
+   "kind": "owner-report",
+   "source": "EasySMX storefront customer reviews, Noah S. and Santiago",
+   "url": "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Trigger rumble controls",
+   "claim": "EasySMX documents native rumble as the default. Holding LT + O for two seconds toggles vibration tied to trigger presses. RT + O toggles vibration linked to the grip motors. M plus left-stick up or down adjusts intensity across levels 0\u20134.",
+   "kind": "maker",
+   "source": "EasySMX X05 Pro support FAQ",
+   "url": "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Steam Deck and Linux",
+   "claim": "In the November 10, 2025 review, Liam Squires-Hand used the controller on both a Linux desktop and Steam Deck and reported plug-and-play input through Steam Input.",
+   "kind": "compatibility",
+   "source": "GamingOnLinux, Liam Squires-Hand",
+   "url": "https://www.gamingonlinux.com/2025/11/the-easysmx-x05-pro-wireless-controller-is-cheap-feature-filled-and-comfortable-with-a-big-flaw/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Switch 2 pairing and wake from sleep",
+   "claim": "HandheldBOSS paired the pad on Switch 2 by setting the rear slider to NS, opening Change Grip/Order and holding Home for five seconds. In the October 15, 2026 test, the controller played normally after pairing but could not wake the console from standby.",
+   "kind": "compatibility",
+   "source": "HandheldBOSS Switch 2 hands-on test",
+   "url": "https://handheldboss.de/reviews/easysmx-x05-pro-im-test-der-perfekt-leise-controller-fuer-nachtzocker/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Switch 2 wake workaround tested",
+   "claim": "Tech Fairy also paired and used the controller on Switch 2 in a review published July 16, 2026. Removing and reattaching the Joy-Cons after pairing did not enable controller wake-up.",
+   "kind": "compatibility",
+   "source": "Tech Fairy, Fairy",
+   "url": "https://tech-fairy.com/easysmx-x05-pro-review-a-fancy-quiet-controller/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Motion aiming",
+   "claim": "Jordan Biordi's September 12, 2026 review identified the lack of motion controls as a limitation for Switch play.",
+   "kind": "compatibility",
+   "source": "CGMagazine, Jordan Biordi",
+   "url": "https://www.cgmagonline.com/review/hardware/easysmx-x05-pro-controller",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Official platform scope",
+   "claim": "The US listing names Switch, Switch Lite, Switch OLED, Windows 7 through 11, Android and iOS. Native Xbox and PlayStation console support is absent from the compatibility list.",
+   "kind": "compatibility",
+   "source": "EasySMX US X05 Pro product page",
+   "url": "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "iPhone and mobile pairing",
+   "claim": "The manual specifies iOS 13.0 or later and MFi-compatible games. For first-time phone pairing, set the rear slider to BT, hold Home for five seconds and select Xbox Wireless Controller in the phone's Bluetooth settings.",
+   "kind": "manual",
+   "source": "EasySMX multilingual X05 Pro manual, hosted by Device.Report",
+   "url": "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "PC wired setup and receiver re-pairing",
+   "claim": "The rear slider stays in the 2.4 GHz position for USB wired play. If the receiver stops reconnecting, hold its pairing button for one second, then hold Home on the powered-off controller for five seconds. With the receiver connected, Back + Start for three seconds switches between XInput and DInput.",
+   "kind": "maker",
+   "source": "EasySMX X05 Pro support FAQ",
+   "url": "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "On-controller mapping and lighting",
+   "claim": "Basic setup and customization require no companion app or account. The manual shows how to bind a single input or a combination to M1 or M2 with M and the target button, then press the target button again to save. RGB has an Off setting.",
+   "kind": "manual",
+   "source": "EasySMX multilingual X05 Pro manual, hosted by Device.Report",
+   "url": "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Stick dead-zone and output-shape controls",
+   "claim": "Hold the right stick click and O for two seconds to toggle the default dead zone, or hold the left stick click and O for two seconds to switch output between circular and square boundaries. Both shortcuts work while connected.",
+   "kind": "maker",
+   "source": "EasySMX X05 Pro support FAQ",
+   "url": "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Accidental presses on the extra buttons",
+   "claim": "The M1/M2 buttons sit next to the shoulder bumpers. In his August 4, 2026 review, Scott Adams initially pressed them by accident when reaching across the bumpers and adapted by pressing the bumpers with the sides of his fingers.",
+   "kind": "review-opinion",
+   "source": "The Outerhaven, Scott Adams",
+   "url": "https://www.theouterhaven.net/easysmx-x05pro-gaming-controller-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Standard box contents",
+   "claim": "Sarfraz Khan's December 3, 2025 unboxing found the controller, a USB-A to USB-C cable, the 2.4 GHz receiver and an instruction manual.",
+   "kind": "review-opinion",
+   "source": "Wccftech, Sarfraz Khan",
+   "url": "https://wccftech.com/review/easysmx-x05-pro-review/amp/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Charging dock bundle",
+   "claim": "The US listing offers separate packages with and without the charging dock. Scott Adams opened the dock bundle for his August 4, 2026 review and found the dock alongside the controller, cable and receiver.",
+   "kind": "review-opinion",
+   "source": "The Outerhaven, Scott Adams",
+   "url": "https://www.theouterhaven.net/easysmx-x05pro-gaming-controller-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Replacement receiver",
+   "claim": "EasySMX lists a standalone USB receiver specifically for the X05 Pro. Its support FAQ gives a forced-pairing procedure for a receiver that fails to reconnect.",
+   "kind": "maker",
+   "source": "EasySMX X05 Pro replacement receiver listing",
+   "url": "https://www.easysmx.com/products/easysmx%C2%AE-2-4g-receiver-usb-dongle-for-x05-pro-game-controller",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Direct-store warranty and marketplace claims",
+   "claim": "EasySMX's live direct-store policy says 18 months from receipt for quality issues and requires proof of purchase. It describes a factory repair route and says repair itself generally takes up to 15 days. Amazon, AliExpress and Walmart buyers are directed to the corresponding seller. Misuse, external damage and third-party repairs are excluded.",
+   "kind": "policy",
+   "source": "EasySMX live warranty policy",
+   "url": "https://www.easysmx.com/pages/warranty-policy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty wording in the manual",
+   "claim": "The X05 Pro manual states a one-year warranty for defects or damage. The current direct-store policy advertises 18 months, so keep the purchase record and check which terms the seller applies.",
+   "kind": "manual",
+   "source": "EasySMX multilingual X05 Pro manual, hosted by Device.Report",
+   "url": "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Support outcome for bad input mapping",
+   "claim": "Single anecdote from 1 owner. The Android mapping thread's original poster said the firmware update did not help, support neither fixed the problem nor issued a refund, and they sold the controller. The correspondence and purchase channel were not documented.",
+   "kind": "owner-report",
+   "source": "Reddit r/EasySMX, u/arthurvoiid",
+   "url": "https://www.reddit.com/r/EasySMX/comments/1pqopx9/my_x05_pro_is_acting_weird_on_android_the_right/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Support outcome for a missing shipment",
+   "claim": "Single anecdote from 1 customer. An updated storefront review said a replacement was shipped after the original order had been stuck in delivery status for more than four months. The complaint concerned shipping.",
+   "kind": "owner-report",
+   "source": "EasySMX storefront customer review",
+   "url": "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Early ownership and drift",
+   "claim": "Single anecdote from 1 owner. Gonzalo R. reported no stick drift after more than two months, with working PC receiver and mobile Bluetooth connections.",
+   "kind": "owner-report",
+   "source": "EasySMX storefront customer reviews, Gonzalo R.",
+   "url": "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "US radio authorization",
+   "claim": "The US FCC record identifies the exact controller as model X05PRO, FCC ID 2AUZP-X05PRO, with a final action date of August 22, 2025 and a listed band of 2402\u20132480 MHz.",
+   "kind": "regulation",
+   "source": "FCC equipment authorization record, mirrored by FCCID.io",
+   "url": "https://fccid.io/2AUZP-X05PRO",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "How quiet is it for late-night play?",
+   "answer": "Retro Handhelds heard subdued face buttons and a quiet tactile D-pad. GamingOnLinux found stick clicks were the prominent exception. A side-by-side owner comparison found long-travel triggers particularly quiet. These are listening impressions.",
+   "urls": [
+    "https://retrohandhelds.gg/easysmx-x05-pro-review/",
+    "https://www.gamingonlinux.com/2025/11/the-easysmx-x05-pro-wireless-controller-is-cheap-feature-filled-and-comfortable-with-a-big-flaw/",
+    "https://www.reddit.com/r/Controller/comments/1q0ipjd/easysmx_x05_pro_quietness_quick_review_and/"
+   ]
+  },
+  {
+   "question": "Which connection should I use on PC if I care about response time?",
+   "answer": "Use wired XInput for the lowest latency in the documented test. Average button and stick latency were 4.95 and 13.58 ms wired, versus 10.51 and 35.82 ms with the receiver. Keep the rear slider in the 2.4 GHz position when using the USB data cable.",
+   "urls": [
+    "https://arkivo.dev/controllers/easysmx-x05-pro",
+    "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller"
+   ]
+  },
+  {
+   "question": "Has the analog-trigger fault been fixed?",
+   "answer": "The official updater is available. Two buyers and the supplied-unit reviewer in one Reddit thread reported improvement, with repeatable false full pulls still documented after updating. GamingOnLinux originally reproduced the fault with several quick, light squeezes in long-travel mode.",
+   "urls": [
+    "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+    "https://www.reddit.com/r/Controller/comments/1nl63oo/easysmx_x05_pro_review_a_very_polished_and_silent/",
+    "https://www.gamingonlinux.com/2025/11/the-easysmx-x05-pro-wireless-controller-is-cheap-feature-filled-and-comfortable-with-a-big-flaw/"
+   ]
+  },
+  {
+   "question": "Does it work on Switch 2, and can it wake the console?",
+   "answer": "Two independent reviewers paired and played on Switch 2 in NS mode. Both found that the controller could not wake Switch 2 from sleep. CGMagazine also reported a lack of motion controls for Switch play.",
+   "urls": [
+    "https://handheldboss.de/reviews/easysmx-x05-pro-im-test-der-perfekt-leise-controller-fuer-nachtzocker/",
+    "https://tech-fairy.com/easysmx-x05-pro-review-a-fancy-quiet-controller/",
+    "https://www.cgmagonline.com/review/hardware/easysmx-x05-pro-controller"
+   ]
+  },
+  {
+   "question": "Will it work on Steam Deck, Xbox or PlayStation?",
+   "answer": "GamingOnLinux used it successfully on Steam Deck through Steam Input. Xbox and PlayStation consoles are outside the maker's supported platform list. The Xbox Wireless Controller name shown during phone pairing is the controller's Bluetooth identity.",
+   "urls": [
+    "https://www.gamingonlinux.com/2025/11/the-easysmx-x05-pro-wireless-controller-is-cheap-feature-filled-and-comfortable-with-a-big-flaw/",
+    "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button",
+    "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller"
+   ]
+  },
+  {
+   "question": "How do I pair a phone, and what if the buttons map incorrectly?",
+   "answer": "Slide to BT, hold Home for five seconds and select Xbox Wireless Controller in Bluetooth settings. The manual specifies iOS 13.0 or later and MFi-compatible games. One Android owner corrected bad mapping by switching to DInput with Back + Home for three seconds and pairing again as EasySMX X05 Pro.",
+   "urls": [
+    "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+    "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2",
+    "https://www.reddit.com/r/EasySMX/comments/1pqopx9/my_x05_pro_is_acting_weird_on_android_the_right/"
+   ]
+  },
+  {
+   "question": "How long does it run, and how long does charging take?",
+   "answer": "HLPlanet reported about 6 hours with RGB and 8 hours with it off. The Outerhaven got about 8\u20139 hours in ordinary play. One owner reported 12\u201315 hours under unspecified settings. The manual gives approximately 3 hours to recharge.",
+   "urls": [
+    "https://www.hlplanet.com/gamesir-nova-2-lite-vs-easysmx-x05-pro/",
+    "https://www.theouterhaven.net/easysmx-x05pro-gaming-controller-review/",
+    "https://www.reddit.com/r/Controller/comments/1s6v2ve/quiet_controller_recommendation_for_pc_gaming/",
+    "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2"
+   ]
+  },
+  {
+   "question": "Does the box include the receiver and dock?",
+   "answer": "The standard box includes the 2.4 GHz USB receiver, USB-A to USB-C data cable and manual. Choose the dock bundle if you want the charging cradle in the box. EasySMX also lists a dedicated replacement receiver.",
+   "urls": [
+    "https://wccftech.com/review/easysmx-x05-pro-review/amp/",
+    "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button",
+    "https://www.easysmx.com/products/easysmx%C2%AE-2-4g-receiver-usb-dongle-for-x05-pro-game-controller"
+   ]
+  },
+  {
+   "question": "Do I need an app or account to remap buttons or turn off RGB?",
+   "answer": "No. M1/M2 mapping, RGB and vibration can be changed with controls on the pad. The separate official firmware updater is a Windows executable and uses a USB data connection.",
+   "urls": [
+    "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2",
+    "https://www.easysmx.com/pages/support-about-easysmx-x05pro-controller",
+    "https://u.pcloud.link/publink/show?code=XZHout5ZOxl11vg8WtydJR7BuNCUMXn6X7gV"
+   ]
+  },
+  {
+   "question": "Who handles warranty claims?",
+   "answer": "EasySMX's live direct-store policy gives 18 months from receipt for quality issues with proof of purchase. Marketplace buyers are directed to their seller. The X05 Pro manual says one year, so verify the term attached to the seller and order.",
+   "urls": [
+    "https://www.easysmx.com/pages/warranty-policy",
+    "https://device.report/m/a47f472d9e514d543962b3bd01592c780598a3cdc7b34c04b0122f843e571c48.pdf#page=2"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "GameSir Nova 2 Lite",
+   "why_compared": "Buyers directly cross-shop these two tri-mode Hall-effect controllers. HLPlanet tested them side by side, and Retro Handhelds described the GameSir as the closest of its comparisons for button volume.",
+   "differences": "GameSir offers two remappable rear buttons, desktop and mobile customization apps, and an electronic hair-trigger setting alongside physical stops. EasySMX places its extra buttons next to the bumpers and adds two trigger motors. In separate Windows 11 Prometheus 82 tests compiled by Arkivo, receiver stick latency averaged 17.11 ms for the GameSir and 35.82 ms for the EasySMX.",
+   "urls": [
+    "https://www.reddit.com/r/Gamesir/comments/1xg166d/nova_lite_2_vs_8bitdo_ultimate_2c_and_easysmx_x05/",
+    "https://www.hlplanet.com/gamesir-nova-2-lite-vs-easysmx-x05-pro/",
+    "https://retrohandhelds.gg/easysmx-x05-pro-review/",
+    "https://gamesir.com/pages/faq-questions-about-nova-2-lite",
+    "https://arkivo.dev/compare/easysmx-x05-pro-vs-gamesir-nova-2-lite"
+   ]
+  },
+  {
+   "name": "8BitDo Ultimate 2C Wireless",
+   "why_compared": "Reddit buyers and HLPlanet compare this exact Wireless edition with the X05 Pro for PC play, latency and battery life. Both have Hall-effect sticks and extra shoulder buttons.",
+   "differences": "8BitDo officially supports Windows over cable or receiver and Android over Bluetooth. It rates the battery at 19 hours over the receiver and 32 over Bluetooth, with a two-hour recharge. HLPlanet's September 7, 2026 comparison reported 18\u201320 hours over the receiver and faster response than the X05 Pro. The EasySMX provides Switch and iOS support, trigger stops, trigger vibration and an optional dock.",
+   "urls": [
+    "https://www.reddit.com/r/Controllers/comments/1q458h5/8bitdo_ultimate_2c_vs_easysmx_x05_prox15/",
+    "https://www.hlplanet.com/8bitdo-ultimate-2c-vs-easysmx-x05-pro/",
+    "https://www.8bitdo.com/ultimate-2c-wireless-controller/",
+    "https://www.easysmx.com/products/easysmx-x05pro-multiplatform-wireless-gaming-controller-with-noise-canceling-button"
+   ]
+  }
+ ],
+ "not_found": [
+  "No calibrated per-button sound levels in dBA, microphone-distance protocol, or controlled side-by-side acoustic test. The opened reviews used listening or microphone demonstrations.",
+  "No independent usable battery-capacity measurement, controlled USB-versus-dock charge test, or measured receiver/Bluetooth range and dropout test.",
+  "No official firmware changelog or version-by-version retest proving the false full-pull fault is gone. The Windows updater listing gives a versioned filename.",
+  "No confirmed hardware revision or serial-number cutoff for the trigger fault, multi-unit failure rate, or long-term durability study for the exact X05 Pro.",
+  "No independently documented successful hardware-defect warranty repair or replacement for this model. The documented replacement concerned a missing shipment.",
+  "The Gamepadla product page blocked direct access. The numerical results above come from the opened Arkivo transcription, with broad latency results also checked against HLPlanet. Final Weapon also blocked full-page access, so its runtime figure was omitted.",
+  "No public query-volume data establishes the most common questions or ranks rivals. The selections reflect repeated topics and direct comparisons in the opened sources."
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "product": "Spytec Pulse OBD Plug-In GPS Tracker",
+ "findings": [
+  {
+   "topic": "Two hardware generations",
+   "claim": "Hapn identifies the FMM00A as the current OBD tracker for purchases from May 2025 onward and the GV500 as the previous unit. The model number on the device label is the way to tell them apart.",
+   "kind": "manual",
+   "source": "Hapn Help Center, Understanding the LED Lights on Your OBD GPS Tracker",
+   "url": "https://help.gethapn.com/knowledge-base/understanding-the-led-lights-on-your-obd-gps-tracker",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Current electrical specs",
+   "claim": "The current US product page lists 10\u201330 V DC, a 115 mAh backup battery, and a 63 g body measuring 2.65 \u00d7 2 \u00d7 1 inches. These figures differ from the supplied guide specs and match the corresponding ratings in Teltonika's manual for the current FMM00A hardware.",
+   "kind": "maker",
+   "source": "Spytec GPS, Pulse OBD US product page",
+   "url": "https://spytec.com/products/obd-vehicle-gps-tracker",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Legacy electrical specs",
+   "claim": "Spytec's archived GV-500 manual specifies 8\u201332 V DC and a 60 mAh backup battery. Those figures apply to the older unit.",
+   "kind": "manual",
+   "source": "ManualsLib, archived Spytec GPS OBD Tracker for Vehicles (GV-500) manual",
+   "url": "https://www.manualslib.com/guide/3120487/spytec-gps-obd-tracker-for-vehicles-gv-500-manual.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Independent radio bench measurement",
+   "claim": "TA Technology (Shanghai) tested a Teltonika FMM00A-Q2IB0 on June 7 and July 8, 2022. With a base-station simulator commanding maximum LTE Band 26 output, the lab recorded 20.49 dBm conducted power and reported 20.84 dBm effective radiated power at 819 MHz in one 16QAM test. The test covers the underlying radio hardware. It supplies no in-vehicle range or Hapn notification latency.",
+   "kind": "measured",
+   "source": "TA Technology (Shanghai), FCC filing R2205A0454-R6, issued August 6, 2022, hosted by FCC.report",
+   "url": "https://fcc.report/FCC-ID/2A3HUFMM00A/6123038.pdf#page=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Parked battery draw",
+   "claim": "Teltonika rates the FMM00A at under 6.5 mA in Ultra Deep Sleep, under 8 mA in Deep Sleep, and under 16.3 mA in GPS Sleep, all at 12 V. These are hardware ratings. The manual gives no parked-current measurement for Spytec's configuration.",
+   "kind": "manual",
+   "source": "Teltonika Telematics, FMM00A Quick Manual v1.9",
+   "url": "https://wiki.teltonika-gps.com/images/e/ea/QM-FMM00A.pdf#page=16",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Temperature and moisture limits",
+   "claim": "The FMM00A manual rates the enclosure IP41 and gives a backup-battery charging range of 0 to 45 \u00b0C and a discharge range of \u221220 to 60 \u00b0C. The manual separately lists a wider operating range for the hardware with the battery excluded.",
+   "kind": "manual",
+   "source": "Teltonika Telematics, FMM00A Quick Manual v1.9",
+   "url": "https://wiki.teltonika-gps.com/images/e/ea/QM-FMM00A.pdf#page=16",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Installation clearance under FCC grant",
+   "claim": "The equipment authorization for FMM00A, FCC ID 2A3HUFMM00A, calls for at least 20 cm of separation between the transmitter antenna and all people. Port placement matters in a tight footwell.",
+   "kind": "regulation",
+   "source": "FCC equipment authorization for Teltonika FMM00A, mirrored by FCC ID",
+   "url": "https://fccid.io/2A3HUFMM00A",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Which vehicles have the port",
+   "claim": "The US EPA identifies model-year 1996 and newer light-duty cars and trucks as the standard US OBD baseline. That guidance concerns the diagnostic system; Hapn separately qualifies which vehicles and metrics its tracker supports.",
+   "kind": "regulation",
+   "source": "US Environmental Protection Agency, OBD Frequently Asked Questions",
+   "url": "https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02014.pdf#page=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Compatibility check for work vans",
+   "claim": "Teltonika's March 18, 2024 compatibility table for the FMM00A hardware marks mileage and fuel volume for 2015\u20132021 Ford Transit 150, 250, and 350 models. The supplier table is a pre-purchase reference for the underlying device. Availability in Hapn still depends on the vehicle and the service configuration.",
+   "kind": "compatibility",
+   "source": "Teltonika Telematics, FMX001 and FMX00A Supported Vehicles List",
+   "url": "https://wiki.teltonika-gps.com/images/a/af/FMX001_%2B_FMX00A_Supported_Vehicles_20231009.pdf#page=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Unsupported-vehicle experience",
+   "claim": "Single underlying-hardware anecdote. On December 3\u20134, 2024, one FMM00A buyer on Teltonika Community reported incorrect ECU readings on vehicles outside the compatibility list. Entering a VIN manually, as the forum responder suggested, failed to fix the issue. The buyer did not identify the Spytec service or the vehicles.",
+   "kind": "owner-report",
+   "source": "Teltonika Community, Question about OBD compatibility in cars",
+   "url": "https://community.teltonika.lt/t/question-about-obd-compatibility-in-cars/10818",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Check-engine data and EV battery charge",
+   "claim": "Hapn's Telematics panel can show check-engine status and diagnostic trouble codes, along with VIN, engine hours, and external power where the vehicle supplies them. For compatible EV telematics it can display battery charge in place of fuel level. The available fields depend on the vehicle.",
+   "kind": "compatibility",
+   "source": "Hapn Help Center, Does My Tracker Show Fuel Level and Vehicle Data?",
+   "url": "https://help.gethapn.com/knowledge-base/does-my-tracker-show-fuel-level-and-vehicle-data",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Crash notifications",
+   "claim": "Hapn explicitly lists the Pulse OBD as crash-capable. The built-in accelerometer detects an impact independently of the vehicle's airbag computer. The Crash alert starts enabled, and the alert rule controls who gets notified and how.",
+   "kind": "maker",
+   "source": "Hapn Help Center, Will Hapn Tell Me If My Vehicle Crashes?",
+   "url": "https://help.gethapn.com/knowledge-base/will-hapn-tell-me-if-my-vehicle-crashes-crash-detection-and-crash-alerts",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Contents and shared diagnostic port",
+   "claim": "The Pulse manual lists a factory-installed SIM. A mechanic can temporarily unplug the tracker to use the diagnostic port, or an optional OBD splitter can leave a second socket available. Hapn warns that the splitter may interfere with reading vehicle data.",
+   "kind": "manual",
+   "source": "Hapn Help Center, User Manual \u2013 Pulse OBD Plug-In",
+   "url": "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Retail box contents",
+   "claim": "Spytec's US product listing names the tracker and a quick-start guide as the box contents. The listing does not include an extension or splitter.",
+   "kind": "maker",
+   "source": "Spytec GPS, Pulse OBD US product page",
+   "url": "https://spytec.com/products/obd-vehicle-gps-tracker",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Activation depends on where it was bought",
+   "claim": "Hapn says units bought directly from Spytec arrive pre-activated on a Hapn account created for the buyer. Manual activation uses the 15-digit IMEI. For a secondhand unit still linked to an account, the previous account holder must authorize release through support.",
+   "kind": "compatibility",
+   "source": "Hapn Help Center, My IMEI Number Isn't Working",
+   "url": "https://help.gethapn.com/knowledge-base/my-imei-number-isnt-working-how-to-solve-this-issue",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Apple device requirements",
+   "claim": "The Hapn GPS App Store listing requires iOS 16.4 or later on iPhone and iPadOS 16.4 or later on iPad. The Mac app requires an Apple M1 chip or later and macOS 12 or later.",
+   "kind": "compatibility",
+   "source": "Apple App Store, Hapn GPS compatibility listing",
+   "url": "https://apps.apple.com/us/app/hapn-gps/id1502695089",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "International setup and SIM restrictions",
+   "claim": "Hapn asks buyers to verify the destination country with support. A change to the network mode under Advanced Settings requires the powered tracker to be online so it can receive the command. Hapn says third-party SIMs will not work.",
+   "kind": "compatibility",
+   "source": "Hapn Help Center, Will My Tracker Work Outside the United States?",
+   "url": "https://help.gethapn.com/knowledge-base/will-my-tracker-work-outside-the-united-states",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Conflicting update-speed claims",
+   "claim": "BetterPickAdvisor's comparison independently documented that Spytec advertised a one-second maximum on one page and two seconds on the Pulse product page. The Pulse manual specifies two seconds moving and three hours stationary as the default. The advertised interval gives no end-to-end app latency measurement.",
+   "kind": "review-opinion",
+   "source": "BetterPickAdvisor, GPS Tracker Product and Plan Data",
+   "url": "https://betterpickadvisor.com/gps-trackers/data/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Towing and unplugging",
+   "claim": "Spytec says towing motion can wake the sleeping tracker and send an alert. Its OBD guide describes the backup battery sending a final power-disconnected alert when the tracker is removed.",
+   "kind": "maker",
+   "source": "Spytec GPS, OBD GPS Tracker for Fleets",
+   "url": "https://spytec.com/blogs/news/obd-gps-tracker",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Backup runtime and revision-specific troubleshooting",
+   "claim": "Hapn says the current FMM00A can remain powered for up to a few hours after removal in its hard-reset instructions. It publishes no off-port reporting interval there. Its model-specific LED guide says the FMM00A's GPS light blinks once per second when connected and blinks erratically during a firmware update. The older GV500 uses a solid blue GPS light when connected.",
+   "kind": "manual",
+   "source": "Hapn Help Center, Understanding the LED Lights on Your OBD GPS Tracker",
+   "url": "https://help.gethapn.com/knowledge-base/understanding-the-led-lights-on-your-obd-gps-tracker",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Cellular outage and trip history",
+   "claim": "Hapn's offline guide covers the Pulse OBD and says a powered tracker with GPS can record positions through a cellular outage and upload them when it reconnects. The guide distinguishes that situation from periods without power or active service, when positions are not recorded.",
+   "kind": "manual",
+   "source": "Hapn Help Center, My Tracker Is Offline",
+   "url": "https://help.gethapn.com/knowledge-base/my-tracker-is-offline-troubleshooting-guide",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on setup",
+   "claim": "Two distinct verified Pulse OBD buyers on Spytec's Loox review feed reported easy setup. Al K. (August 7, 2026) described entering the IMEI and plugging it in. Maria T. (July 24, 2026) reported under 60 seconds from plugging it in to seeing it on her phone. Her time is a single anecdote with no documented timing method.",
+   "kind": "owner-report",
+   "source": "Loox, Spytec GPS verified purchase reviews",
+   "url": "https://loox.io/sr/GccEFTZwvT",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on port clearance and exposure",
+   "claim": "Two distinct verified Pulse OBD buyers raised mounting concerns. Maria T. (July 24, 2026) reported that the tracker protruded into knee space in her SUV and moved the port behind the dash. Scott R. (May 8, 2026) flagged visibility and easy removal. These are two reports about mounting, with one actual knee-clearance problem.",
+   "kind": "owner-report",
+   "source": "Loox, Spytec GPS verified purchase reviews",
+   "url": "https://loox.io/s/GccEFTZwvT/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on vehicle data",
+   "claim": "Two distinct verified Pulse OBD buyers specifically found vehicle data useful. Al K. (August 7, 2026) saw a low-fuel warning the afternoon of installation. Gwen D. (August 20, 2026) found the vehicle stats and live movement useful across multiple trackers. One owner specifically reported a low-fuel warning.",
+   "kind": "owner-report",
+   "source": "Loox, Spytec GPS verified purchase reviews",
+   "url": "https://loox.io/s/GccEFTZwvT/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Mercedes-Benz Metris experience",
+   "claim": "Single anecdote. Verified Pulse OBD buyer Dominik L. (August 21, 2026) reported ongoing location and vehicle-status updates on a Metris. The review gives no model year or list of diagnostic fields that worked.",
+   "kind": "owner-report",
+   "source": "Loox, Spytec GPS verified purchase reviews",
+   "url": "https://loox.io/s/GccEFTZwvT/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Retailer owner reports",
+   "claim": "Two distinct verified Best Buy purchasers posted incentivized reviews. BrittanyS highlighted ignition and geofence notifications. PinkIE reported easy setup and use after three weeks of ownership. The page displays relative posting dates.",
+   "kind": "owner-report",
+   "source": "Best Buy customer reviews, Spytec GPS OBD Vehicle GPS Tracker, SKU 10225321",
+   "url": "https://www.bestbuy.com/product/spytec-gps-obd-vehicle-gps-tracker-real-time-2-second-updates-vehicle-movements-personal-work-car-monitoring-black/JXGH3FV59V/sku/10225321/reviews",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Published hardware warranty",
+   "claim": "Spytec's US refund policy promises a nontransferable lifetime hardware warranty while the subscription stays active, with a valid receipt and purchase from an authorized seller. It excludes third-party compatibility issues. For qualifying failures after 30 days, Spytec can exchange the device for a similar or better model that may be refurbished.",
+   "kind": "policy",
+   "source": "Spytec GPS, US Refund Policy",
+   "url": "https://spytec.com/policies/refund-policy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Conflicting warranty duration",
+   "claim": "The current Hapn Pulse OBD manual still says six months for hardware coverage. That differs from the lifetime-with-active-service wording in Spytec's US store policy and Hapn's general return guide. Buyers who need the longer coverage should obtain written confirmation for their seller and device.",
+   "kind": "policy",
+   "source": "Hapn Help Center, User Manual \u2013 Pulse OBD Plug-In",
+   "url": "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Defective returns and conflicting trial terms",
+   "claim": "Hapn's returns guide calls for a return authorization and says defects reported within 30 days of receipt qualify for prepaid return shipping and immediate replacement. It calls tracking plans nonrefundable. Spytec's US store refund policy says its 30-day satisfaction guarantee covers service plans, so the two published descriptions differ.",
+   "kind": "policy",
+   "source": "Hapn Help Center, How to Return or Exchange Your Order",
+   "url": "https://help.gethapn.com/knowledge-base/how-to-return-or-exchange-your-order",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Keeping history after a hardware failure",
+   "claim": "Hapn directs customers with a failed tracker to use Replace Tracker in the tracker's settings. That workflow carries the subscription and tracking history over to the replacement.",
+   "kind": "maker",
+   "source": "Hapn Help Center, How to Remove or Deactivate a Tracker",
+   "url": "https://help.gethapn.com/knowledge-base/how-to-remove-or-deactivate-a-tracker",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Historic cancellation complaints",
+   "claim": "Two separate Trustpilot customers, Mark (June 14, 2020) and JC (March 6, 2020), reported charges continuing after they attempted to cancel. These are historic Spytec service complaints. Neither review identifies the Pulse OBD.",
+   "kind": "owner-report",
+   "source": "Trustpilot, Spytec GPS customer reviews",
+   "url": "https://www.trustpilot.com/review/www.spytec.com?page=2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Documented response to a cancellation complaint",
+   "claim": "Single brand-level case of unspecified hardware. In a December 18, 2023 BBB complaint, one subscriber reported repeated cancellation problems. Spytec replied December 30 that it processed the verified request the following morning and kept the prepaid annual service active through the end of the term. BBB records the case as answered.",
+   "kind": "owner-report",
+   "source": "Better Business Bureau, Spytec GPS complaint and business response",
+   "url": "https://www.bbb.org/us/ny/new-york/profile/global-positioning-systems/spytec-gps-inc-0121-136863/complaints",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Consent and fleet tracking",
+   "claim": "The National Conference of State Legislatures' survey describes different state rules for vehicle-owner consent and for tracking a person's location. Fleet exceptions depend on the state. Virginia, for example, has a fleet-owner exception in its unauthorized electronic tracking statute.",
+   "kind": "regulation",
+   "source": "National Conference of State Legislatures, Private Use of Location Tracking Devices",
+   "url": "https://www.ncsl.org/technology-and-communication/private-use-of-location-tracking-devices-state-statutes",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Rival benchmark, Bouncie initial setup",
+   "claim": "Car and Driver testers Katherine Keeler and Gannon Burgett got Bouncie operating after a 10-minute setup drive. Their wider test used a Ford Bronco through city streets, highway driving, and tunnels, with geofence and speed alerts monitored back at the office. The review was updated September 18, 2026 and did not test the Pulse OBD.",
+   "kind": "measured",
+   "source": "Car and Driver, Best Car GPS Trackers, Tested",
+   "url": "https://www.caranddriver.com/car-accessories/g43163976/best-gps-trackers-tested/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Rival benchmark, Bouncie tamper notification",
+   "claim": "Bouncie logs the removal interval and sends a tamper notification after reinstallation. It says the device cannot communicate while unplugged and calls for a 10\u201315 minute drive to reinitialize after reinstallation.",
+   "kind": "maker",
+   "source": "Bouncie Help Center, Tamper Detection Notifications",
+   "url": "https://help.bouncie.com/en/articles/1741009-tamper-detection-notifications",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Rival benchmark, Vyncs sampling and uploads",
+   "claim": "Vyncs lists Basic 4G+ as taking one GPS sample per minute and uploading three points together every three minutes. Pro 4G+ takes a point every 20 seconds and sends three each minute. The tracker wakes hourly with ignition off and sends its removal alert after reconnection.",
+   "kind": "maker",
+   "source": "Vyncs, About Vyncs Connected Vehicle Management System",
+   "url": "https://vyncs.com/about-vyncs-gps-tracking.aspx",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Rival benchmark, One Step GPS parked and disconnected reporting",
+   "claim": "One Step GPS specifies one- to 30-second reports with the vehicle on, roughly 30-minute reports with it off, and about two hours of reporting on backup power after disconnecting. These are the rival's published figures.",
+   "kind": "maker",
+   "source": "One Step GPS, Plugin GPS Trackers for Fleet Vehicles",
+   "url": "https://www.onestepgps.com/products/plug-in-tracker-for-fleet-vehicles",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Will it work in my car, van, hybrid, or EV?",
+   "answer": "Start with a powered 16-pin OBD-II port. The EPA identifies 1996 and newer US light-duty cars and trucks as the standard OBD baseline. The current FMM00A hardware is rated for 10\u201330 V DC, and Hapn says vehicle data varies by model. For an EV, hybrid, or heavy-duty truck, check the exact connector and have Hapn confirm the make, model, year, and fields you need. A compatible EV may show battery charge instead of fuel.",
+   "urls": [
+    "https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02014.pdf#page=1",
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://help.gethapn.com/knowledge-base/does-my-tracker-show-fuel-level-and-vehicle-data"
+   ]
+  },
+  {
+   "question": "What comes in the box, and do I need a phone or an installer?",
+   "answer": "Spytec lists the tracker and a quick-start guide. Hapn says the SIM is preinstalled. Direct orders come pre-activated, and manual activation uses the 15-digit IMEI. Plug the tracker in with ignition off, then follow Hapn's recommendation to drive 10\u201315 minutes in good cellular coverage and check the map. View it from the Hapn web dashboard or the iOS or Android app.",
+   "urls": [
+    "https://spytec.com/products/obd-vehicle-gps-tracker",
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://help.gethapn.com/knowledge-base/my-imei-number-isnt-working-how-to-solve-this-issue",
+    "https://help.gethapn.com/hc/en-us/articles/13801701586580-How-to-Install-Your-Pulse-OBD-GPS-Tracker"
+   ]
+  },
+  {
+   "question": "Can my mechanic use the diagnostic port with the tracker installed?",
+   "answer": "The mechanic can temporarily unplug the tracker for a diagnostic scan. Hapn documents an optional splitter to keep a second socket available, but warns that it may interfere with the tracker's vehicle-data readings. Check footwell clearance before choosing an installation.",
+   "urls": [
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://loox.io/s/GccEFTZwvT/"
+   ]
+  },
+  {
+   "question": "Can it read check-engine codes and track fuel?",
+   "answer": "Yes, on supported vehicles. Hapn can show check-engine status and available diagnostic trouble codes, fuel level, odometer, and other telematics. Spytec lists maintenance reminders based on mileage, engine hours, or date. I found no documentation that Hapn clears fault codes.",
+   "urls": [
+    "https://help.gethapn.com/knowledge-base/does-my-tracker-show-fuel-level-and-vehicle-data",
+    "https://spytec.com/pages/fleet-maintenance"
+   ]
+  },
+  {
+   "question": "What happens when the car is parked, towed, or out of cell coverage?",
+   "answer": "Hapn documents a default of two seconds while moving and three hours while stationary. Spytec says towing motion can wake the sleeping tracker and trigger an alert. Hapn says a powered tracker with satellite reception can store positions through a cell outage and upload them after reconnecting. Live notifications depend on connectivity.",
+   "urls": [
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://spytec.com/blogs/news/obd-gps-tracker",
+    "https://help.gethapn.com/knowledge-base/my-tracker-is-offline-troubleshooting-guide"
+   ]
+  },
+  {
+   "question": "Will I know if someone unplugs it, and how long will tracking continue?",
+   "answer": "Spytec says the backup battery lets it send a power-disconnected alert. Hapn's hard-reset instructions say the current FMM00A can remain powered for up to a few hours after removal. The documentation gives no guaranteed off-port reporting duration or cadence, and I found no independent timing test.",
+   "urls": [
+    "https://spytec.com/blogs/news/obd-gps-tracker",
+    "https://help.gethapn.com/knowledge-base/understanding-the-led-lights-on-your-obd-gps-tracker"
+   ]
+  },
+  {
+   "question": "Does it send crash alerts, and who receives them?",
+   "answer": "Yes. Hapn lists the Pulse OBD as crash-capable, with its motion-sensor crash alert enabled by default. Check the Crash rule to see its recipients and delivery methods. Hapn documents alerts to configured recipients. I found no documentation of automatic emergency dispatch by the Pulse OBD.",
+   "urls": [
+    "https://help.gethapn.com/knowledge-base/will-hapn-tell-me-if-my-vehicle-crashes-crash-detection-and-crash-alerts"
+   ]
+  },
+  {
+   "question": "Can I take the tracker across borders?",
+   "answer": "Spytec lists the US, Canada, and Mexico for the Pulse OBD. For other destinations, Hapn says to confirm the specific country with support and change the network mode while the tracker is still powered and connected if instructed. The included SIM is required.",
+   "urls": [
+    "https://spytec.com/products/obd-vehicle-gps-tracker",
+    "https://help.gethapn.com/knowledge-base/will-my-tracker-work-outside-the-united-states"
+   ]
+  },
+  {
+   "question": "What warranty and return terms apply if it fails or doesn't fit?",
+   "answer": "Spytec's US store policy promises lifetime hardware coverage with active service and proof of purchase from an authorized seller. The Pulse manual still says six months. Spytec also says its 30-day satisfaction guarantee covers service plans, while Hapn's return guide describes service as nonrefundable. Ask for the terms for your order in writing and get a return authorization before mailing hardware back.",
+   "urls": [
+    "https://spytec.com/policies/refund-policy",
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://help.gethapn.com/knowledge-base/how-to-return-or-exchange-your-order"
+   ]
+  },
+  {
+   "question": "How do I stop renewal and keep a copy of my trips?",
+   "answer": "In Hapn, go to Settings \u2192 Billing, choose Cancel for that tracker, and finish the confirmation prompts. Hapn says service runs through the current billing cycle and then the unit stops reporting. Export Trip and Stop History or Tracker Positions to CSV before canceling. Returning the hardware is a separate step from canceling service.",
+   "urls": [
+    "https://help.gethapn.com/knowledge-base/how-to-cancel-your-service-plan",
+    "https://help.gethapn.com/knowledge-base/getting-your-data-out-of-hapn-exports-scheduled-reports-and-the-api",
+    "https://help.gethapn.com/knowledge-base/how-to-return-or-exchange-your-order"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "Bouncie GPS Car Tracker",
+   "why_compared": "A direct OBD-II alternative for families and small fleets that want location, geofences, driving alerts, and vehicle health. Spytec publishes a head-to-head comparison, and Car and Driver road-tested Bouncie.",
+   "differences": "Bouncie sends the tamper alert when the unit is reinstalled. Spytec describes an alert at power loss. Bouncie asks the user to verify and periodically correct the odometer reading, while Spytec lists vehicle-reported odometer mileage where supported. These are clearer buying distinctions than the advertised map refresh speeds.",
+   "urls": [
+    "https://spytec.com/blogs/news/bouncie-vs-spytec-gps",
+    "https://www.caranddriver.com/car-accessories/g43163976/best-gps-trackers-tested/",
+    "https://help.bouncie.com/en/articles/1741009-tamper-detection-notifications",
+    "https://help.bouncie.com/en/articles/6365683-navigating-the-bouncie-mobile-app",
+    "https://spytec.com/blogs/news/obd-gps-tracker",
+    "https://spytec.com/products/obd-vehicle-gps-tracker"
+   ]
+  },
+  {
+   "name": "Vyncs Basic 4G+ and Pro 4G+",
+   "why_compared": "These OBD-II trackers combine trip history, driver scoring, and fault-code data. Konnect GPS lists Vyncs alongside the Pulse OBD and Bouncie in its diagnostic tracker comparison.",
+   "differences": "Vyncs says Basic samples each minute and uploads every three minutes. Pro samples every 20 seconds and uploads each minute. Vyncs reports hourly with ignition off, compared with the Pulse OBD's default three-hour stationary interval. Vyncs reports tampering after reconnection. Spytec describes an alert at removal.",
+   "urls": [
+    "https://konnectgps.com/blogs/post/obd2-trouble-codes",
+    "https://vyncs.com/about-vyncs-gps-tracking.aspx",
+    "https://vyncs.com/features.aspx",
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://spytec.com/blogs/news/obd-gps-tracker"
+   ]
+  },
+  {
+   "name": "One Step GPS Plug-In Tracker",
+   "why_compared": "A direct small-fleet OBD option with geofences, driver reports, and vehicle diagnostics. One Step GPS publishes a head-to-head comparison with Spytec.",
+   "differences": "One Step GPS publishes one- to 30-second updates with the vehicle on, about 30-minute updates with it off, and roughly two hours of reporting after disconnection. Hapn gives a two-second default in motion and a three-hour stationary default, but its backup guidance describes approximate power-on time without specifying a reporting cadence. One Step GPS also advertises up to three years of route and stop history.",
+   "urls": [
+    "https://www.onestepgps.com/compare/one-step-gps-vs-spytec-gps",
+    "https://www.onestepgps.com/products/plug-in-tracker-for-fleet-vehicles",
+    "https://www.onestepgps.com/plug-in-tracker",
+    "https://help.gethapn.com/knowledge-base/user-manual-pulse-obd-plug-in",
+    "https://help.gethapn.com/knowledge-base/understanding-the-led-lights-on-your-obd-gps-tracker"
+   ]
+  }
+ ],
+ "not_found": [
+  "No independent road or bench test of the complete retail Pulse OBD and Hapn service measuring GPS position error, true map update interval, geofence or tamper alert latency, crash-detection sensitivity, or missed alerts. The numeric lab result found covers the underlying FMM00A radio.",
+  "No independently measured unplugged reporting runtime, usable battery capacity, or parked current draw for Spytec's configuration. I also found no model-specific evidence establishing how long a vehicle can safely sit with the tracker plugged in.",
+  "No public Hapn vehicle-by-vehicle list of Pulse OBD diagnostic fields, EV state-of-charge compatibility, or published list of supported splitter part numbers. Teltonika's hardware table does not establish which fields Hapn will expose.",
+  "No public Pulse-specific list of countries and carriers, cellular backfill limit in hours or points, or confirmed test of indoor and underground reception.",
+  "No confirmed Pulse OBD warranty-claim record identifying the revision, defect, exchange turnaround, and outcome. Public Spytec service complaints often do not identify the tracker model.",
+  "No recurring exact-model fault pattern, documented common vehicle-battery drain issue, long-term failure rate, or Spytec-specific hardware firmware changelog in the owner and support sources reviewed.",
+  "No published shopper-question frequency or sales comparison data. The questions and rivals are based on public support topics, retailer Q&A, owner reports, and published comparisons.",
+  "No readable verification of whether the Pulse OBD makes an audible sound or triggers a nearby-tracker warning. Best Buy's public Q&A displayed both questions without answers."
+ ]
+}

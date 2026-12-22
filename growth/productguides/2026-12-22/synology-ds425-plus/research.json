@@ -1,0 +1,464 @@
+{
+ "product": "Synology DiskStation DS425+ 4-Bay NAS (diskless)",
+ "findings": [
+  {
+   "topic": "Large-file transfer over 2.5GbE",
+   "claim": "In ComputerBase's review published October 20, 2025, Frank H\u00fcber copied a 5.9 GB file over CIFS using four HDDs in RAID 5 and the single 2.5GbE port. He measured 280.03 MB/s read and 259.51 MB/s write.",
+   "kind": "measured",
+   "source": "ComputerBase, Frank H\u00fcber",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/seite-2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Transfer speed with a two-drive mirror",
+   "claim": "In a July 21, 2025 review, Noud van Kruysbergen measured 246 MB/s read and 170 MB/s write using two 8 TB Synology HAT3310 drives in RAID 1. Bonding both LAN ports did not improve the measured read speed in that setup.",
+   "kind": "measured",
+   "source": "c't Netherlands, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/synology-ds425-ds1525-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Benefit of bonding both Ethernet ports",
+   "claim": "ComputerBase's October 20, 2025 review found that adding the 1GbE port through link aggregation gained about 2 MB/s write and 10 MB/s read for a single large file. For a 15 GB folder containing 4,000 files, the gains were about 40 MB/s write and 25 MB/s read.",
+   "kind": "measured",
+   "source": "ComputerBase, Frank H\u00fcber",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/seite-2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Encrypted shared-folder write speed",
+   "claim": "In a September 4, 2026 review, Jos copied the same large file from Windows Explorer over 2.5GbE. The reported write speed was 261 MB/s for the ordinary share and 156 MB/s for the encrypted shared folder.",
+   "kind": "measured",
+   "source": "TostieTech, Jos",
+   "url": "https://tostietech.nl/synology-ds425-plus-nas-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Synthetic SMB throughput",
+   "claim": "TostieTech's September 4, 2026 review reported up to 295.66 MB/s read and 278.73 MB/s write in CrystalDiskMark over an unencrypted SMB share. The PC and intervening network equipment supported 10GbE, and the NAS was connected at 2.5GbE.",
+   "kind": "measured",
+   "source": "TostieTech, Jos",
+   "url": "https://tostietech.nl/synology-ds425-plus-nas-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "SSD cache and large sequential transfers",
+   "claim": "In TostieTech's September 4, 2026 cache comparison, read speed was 271 MB/s with or without cache. Write speed was 262 MB/s without it and 260 MB/s with it. That workload showed no speed gain from the cache.",
+   "kind": "measured",
+   "source": "TostieTech, Jos",
+   "url": "https://tostietech.nl/synology-ds425-plus-nas-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Populated power draw",
+   "claim": "TostieTech measured 30.7 W idle and 44.2 W under load for its September 4, 2026 review. The configuration was three 4 TB Synology HAT3300 HDDs, a 6 TB WD Red Plus WD60EFPX, and a 400 GB Synology SNV3410 NVMe SSD.",
+   "kind": "measured",
+   "source": "TostieTech, Jos",
+   "url": "https://tostietech.nl/synology-ds425-plus-nas-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Close-range noise and drive temperatures",
+   "claim": "For the September 4, 2026 review, TostieTech measured 37 dB(A) idle and 43 dB(A) under heavy CPU load with the meter 10 cm in front of the NAS. Reported HDD temperature moved from 31\u00b0C to 33\u00b0C, while NVMe temperature stayed at 35\u00b0C.",
+   "kind": "measured",
+   "source": "TostieTech, Jos",
+   "url": "https://tostietech.nl/synology-ds425-plus-nas-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Fresh installation with a third-party HDD",
+   "claim": "In ComputerBase's October 20, 2025 review, automatic DSM installation failed on its DS425+ with an HDD error. H\u00fcber manually selected the DS425+ DSM 7.3 installation file in the setup wizard and successfully initialized the unit with a third-party HDD that had never been used in a Synology NAS.",
+   "kind": "review-opinion",
+   "source": "ComputerBase, Frank H\u00fcber",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Third-party SATA policy",
+   "claim": "Synology's October 8, 2025 DSM 7.3 announcement opened installation and storage-pool creation to third-party drives on the 2025 DiskStation Plus series. The policy applies to SATA HDDs and 2.5-inch SATA SSDs. M.2 cache and M.2 pools still require drives on the applicable compatibility list.",
+   "kind": "policy",
+   "source": "Synology DSM 7.3 announcement",
+   "url": "https://www.synology.com/en-global/company/news/article/dsm73/Synology",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Support for unlisted drives",
+   "claim": "Synology's DSM 7.3 drive policy allows eligible unlisted SATA drives at the customer's discretion. Support for an unlisted drive is limited to the NAS hardware, software, and configuration and excludes issues caused by the drive or its firmware.",
+   "kind": "policy",
+   "source": "Synology Knowledge Center, Drive compatibility policies FAQs",
+   "url": "https://kb.synology.com/en-us/DSM/tutorial/Drive_compatibility_policies",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports of working third-party HDDs",
+   "claim": "Three separate DS425+ owners across the linked Reddit threads reported successful use of third-party SATA HDDs. In this thread, 3-way-handshake upgraded from DSM 7.2 to 7.3, then created volumes with Seagate IronWolf Pro drives. This owner also described those drives as loud at desk distance.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, 3-way-handshake in Synology NAS",
+   "url": "https://www.reddit.com/r/synology/comments/1pkcd03/synology_nas/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports of working third-party HDDs",
+   "claim": "A second of the three owners, wshiu99, said Seagate IronWolf HDDs worked in a newly acquired DS425+ without issues. The same owner reported extra steps for an NVMe SSD and gave no SSD model.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, wshiu99 in DS425+",
+   "url": "https://www.reddit.com/r/synology/comments/1r0zfwi/ds425/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports of working third-party HDDs",
+   "claim": "A third owner, luuk-b, reported about a year of trouble-free DS425+ operation without modifications with two Seagate ST4000VN008-2DDR166 drives and one WD80EFPX-68C4ZN0. The same owner reported a working Crucial CT4G4SFS8266 memory module, a single compatibility anecdote.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, luuk-b in Using third Party HDDs on DS425+",
+   "url": "https://www.reddit.com/r/synology/comments/1xmrt63/using_third_party_hdds_on_ds425/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports of audible HDDs",
+   "claim": "Two separate DS425+ owners reported intrusive drive noise. In this thread the owner found 12 TB WD Red Plus WD120EFGX drives louder than expected in a central apartment location. The other owner, in the Synology NAS thread, described Seagate IronWolf Pro drives as loud when sitting near the NAS.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, Too many WD Red Plus drives",
+   "url": "https://www.reddit.com/r/synology/comments/1prxdrn/too_many_wd_red_plus_drives_efgx_efbx_efax/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Launch-era HDD detection",
+   "claim": "A single DS425+ owner reported that used WD Red drives were shown as unrecognized in July 2025, before DSM 7.3 changed the policy. The date matters when reading launch-era compatibility complaints.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, Bought DS425+ it won't detect WD red drives",
+   "url": "https://www.reddit.com/r/synology/comments/1mbmjy5/bought_ds425_it_wont_detect_wd_red_drives/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Plex hardware transcoding owner reports",
+   "claim": "At least two distinct owners explicitly identified their units as DS425+ and reported failed Plex hardware transcoding in July 2025. The original poster had Plex Pass. The second owner had migrated from a DS224+ and still saw the failure after manually updating Plex.",
+   "kind": "owner-report",
+   "source": "Plex Forum, Plichtao and c_le5",
+   "url": "https://forums.plex.tv/t/synology-ds425-hardware-transcoding-issue/926093",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Synology support's Plex response",
+   "claim": "A Synology support response reproduced in the Plex Forum thread corrected earlier guidance in September 2025 and said the DS425+ did not officially support Plex hardware transcoding. Support logged it as a feature request.",
+   "kind": "compatibility",
+   "source": "Synology Support response posted to Plex Forum",
+   "url": "https://forums.plex.tv/t/synology-ds425-hardware-transcoding-issue/926093?page=4",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Plex Direct Play versus GPU transcoding",
+   "claim": "On September 20, 2026, Lon Seidman reported that the DS425+ can serve Plex streams that do not require transcoding and that out-of-box Plex hardware transcoding was still disabled. He identified the available community driver modification as unsupported.",
+   "kind": "review-opinion",
+   "source": "Lon.TV, Lon Seidman",
+   "url": "https://blog.lon.tv/2026/09/20/synology-update-drive-restriction-lifted-plex-server-week-sale-hardware-transcode-patch/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Migration failure anecdote",
+   "claim": "One October 2025 DS425+ owner migrating two WD Reds from a DS720+ already on DSM 7.3 reported that the destination's DSM 7.3 update failed during the disk-migration wizard. A second report in the thread concerned a different destination model.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, Help! DSM 7.3 update fails on ds425+ when migrating from 720+",
+   "url": "https://www.reddit.com/r/synology/comments/1oesatq/help_dsm_73_update_fails_on_ds425_when_migrating/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Migration assistance from support",
+   "claim": "One owner said Synology support supplied the disk-migration procedure from a damaged, out-of-warranty DS415+ to a DS425+, and the owner followed it. This was a technical-support anecdote.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, extracting data off broken NAS using known good one that is in use",
+   "url": "https://www.reddit.com/r/synology/comments/1pwp6su/extracting_data_off_broken_nas_using_known_good/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "External USB backup-drive hibernation",
+   "claim": "One owner specifically identified a DS425+ and said a 24 TB Seagate USB drive stayed awake beyond the configured 10-minute hibernation period. A commenter identifying themselves as Synology Support requested a ticket, logs, and enclosure details. No resolution was posted for that DS425+.",
+   "kind": "owner-report",
+   "source": "Reddit r/synology, External USB drives do not sleep",
+   "url": "https://www.reddit.com/r/synology/comments/1noh869/external_usb_drives_do_not_sleep/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Box contents",
+   "claim": "The diskless box includes the NAS, one AC adapter, one AC cord, two RJ-45 LAN cables, two drive-tray keys, and 18 screws for 2.5-inch drives. SATA and M.2 drives are separate purchases.",
+   "kind": "manual",
+   "source": "Synology DS425+ Product Manual, section 1.1",
+   "url": "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/25-year/DS425%2B/enu/DS425p_HIG_enu.pdf#page=54",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Physical drive installation",
+   "claim": "ComputerBase's October 20, 2025 review confirmed that the 3.5-inch drives clip into the plastic trays without tools, while 2.5-inch drives screw into the trays. The bottom-mounted M.2 drives use tool-free retaining clips.",
+   "kind": "manual",
+   "source": "ComputerBase, Frank H\u00fcber",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Initial setup and accounts",
+   "claim": "The DS425+ manual describes installing browser-based DSM from a computer on the same network as the NAS. A local DSM user account signs in to the NAS. The separate Synology Account manages registration, support, and online services such as QuickConnect and C2.",
+   "kind": "manual",
+   "source": "Synology NAS User's Guide for DSM 7.4, setup and account guidance",
+   "url": "https://kb.synology.com/en-ph/UG/Syno_UsersGuide_NAServer_7_4/2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "M.2 storage pool and DSM boot limits",
+   "claim": "The DS425+ can create an M.2 storage pool with compatible Synology NVMe SSDs. DSM itself requires at least one non-M.2 drive, which means a SATA drive in this model. An M.2 installation or replacement requires powering off and disconnecting the NAS.",
+   "kind": "compatibility",
+   "source": "Synology Knowledge Center, Which Synology NAS models support using M.2 SSDs to create storage pools?",
+   "url": "https://kb.synology.com/en-us/DSM/tutorial/Which_models_support_M_2_SSD_storage_pool",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Supported RAM upgrade",
+   "claim": "The 2 GB factory RAM is soldered. The supported way to reach 6 GB is to add the Synology D4NS01-4G 4 GB non-ECC SO-DIMM. Synology says third-party memory limits its product warranty and technical support.",
+   "kind": "compatibility",
+   "source": "Synology DS425+ US specifications and accessories",
+   "url": "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Starting small and growing the backup pool",
+   "claim": "The DS425+ supports adding drives to an SHR pool. Synology documents that adding a second drive to a single-drive SHR pool can add one-drive fault tolerance. The DS425+ has a 108 TB single-volume ceiling, with usable space dependent on drive sizes, RAID, filesystem, and metadata.",
+   "kind": "compatibility",
+   "source": "Synology DS425+ US specifications, Storage Management",
+   "url": "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Btrfs requirement and snapshot storage use",
+   "claim": "A shared folder needs to reside on a Btrfs volume for Snapshot Replication. The local snapshot resides on the same volume as the share and retains changed blocks, so changes to backup image files can keep space occupied in older snapshots.",
+   "kind": "compatibility",
+   "source": "Synology Snapshot Technology white paper",
+   "url": "https://global.download.synology.com/download/Document/Software/WhitePaper/Firmware/DSM/All/enu/Synology_Data_Protection_White_Paper.pdf#page=5",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Immutable snapshot retention",
+   "claim": "Snapshot Replication's immutable protection period blocks deletion of protected snapshots and of a containing share or storage space while protection applies. Synology recommends a 7- to 14-day protection period.",
+   "kind": "manual",
+   "source": "Synology Knowledge Center, What is an immutable snapshot? How do I use it?",
+   "url": "https://kb.synology.com/en-ph/DSM/tutorial/what_is_an_immutable_snapshot",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Snapshot count limits",
+   "claim": "Synology lists model limits of 128 snapshots per shared folder, 32 per LUN, and 1,024 per system. The per-folder limit matters when choosing both frequency and retention for Windows image shares.",
+   "kind": "maker",
+   "source": "Synology DS425+ US specifications, Snapshot Replication",
+   "url": "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Veeam Windows image target",
+   "claim": "Veeam Agent for Microsoft Windows accepts an SMB shared folder as a backup destination. Veeam's shared-folder instructions specify a UNC path and credentials with access to the share when authentication is required.",
+   "kind": "compatibility",
+   "source": "Veeam Backup & Replication User Guide, Shared Folder Settings",
+   "url": "https://helpcenter.veeam.com/docs/vbr/userguide/agent_policy_win_target_share.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Macrium Windows image target",
+   "claim": "Macrium Reflect X accepts a UNC network-share path as the destination for a disk image.",
+   "kind": "compatibility",
+   "source": "Macrium KnowledgeBase X, Getting Started with Macrium Reflect X",
+   "url": "https://kbx.macrium.com/macrium-reflect-x/getting-started-with-macrium-reflect-x",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Macrium recovery from a NAS share",
+   "claim": "To restore a Reflect X image stored on a network share from bootable Rescue Media, first map the share in the rescue environment, then browse to the image.",
+   "kind": "manual",
+   "source": "Macrium KnowledgeBase X, Restoring Images using the Rescue Media",
+   "url": "https://kbx.macrium.com/macrium-reflect-x/restoring-images-using-the-rescue-media",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "US hardware warranty",
+   "claim": "The DS425+ has a three-year limited hardware warranty from the purchase date on the receipt. Extended Warranty Plus can extend it to five years in eligible regions.",
+   "kind": "policy",
+   "source": "Synology DS425+ US specifications, Warranty",
+   "url": "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty claim procedure",
+   "claim": "The model manual's warranty terms say Synology may repair, provide technical support, or replace a verified defective product or part. The return procedure calls for proof of purchase and removal of accessories that were added after purchase, such as drives and memory.",
+   "kind": "policy",
+   "source": "Synology DS425+ Product Manual, Limited Warranty and Remedies",
+   "url": "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/25-year/DS425%2B/enu/DS425p_HIG_enu.pdf#page=54",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Extended warranty enrollment and replacement",
+   "claim": "Synology says to activate Extended Warranty Plus within 90 days of hardware purchase. Its warranty terms describe advance replacement where available, with the replacement dispatched before the defective unit is returned.",
+   "kind": "policy",
+   "source": "Synology Extended Warranty Plus",
+   "url": "https://www.synology.com/en-us/dsm/solution/extended-warranty-plus",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Expansion limits",
+   "claim": "In his June 11, 2025 model overview, Dong Ngo identified the absence of a Synology expansion-unit port on the DS425+. A buyer who expects to grow beyond the four internal SATA bays can use a DX525 with the DS925+.",
+   "kind": "compatibility",
+   "source": "Dong Knows Tech, Dong Ngo",
+   "url": "https://dongknows.com/synology-diskstation-ds425-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "DS925+ upgrade path",
+   "claim": "The standard DS925+ has dual 2.5GbE, 4 GB of ECC RAM expandable to 32 GB, and support for one DX525 to reach nine SATA bays. It retains Synology DSM and SHR.",
+   "kind": "maker",
+   "source": "Synology DS925+ US specifications",
+   "url": "https://www.synology.com/en-us/products/DS925%2B?tab=specs",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "QNAP TS-464-8G upgrade path",
+   "claim": "QNAP's four-bay TS-464-8G has an Intel Celeron N5095, 8 GB of RAM, two 2.5GbE ports, two M.2 slots, and a PCIe Gen 3 x2 slot that can take a compatible 10GbE card.",
+   "kind": "maker",
+   "source": "QNAP TS-464 US hardware specifications",
+   "url": "https://www.qnap.com/en-us/product/ts-464/specs/hardware",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "UGREEN DXP4800 Pro hardware and software trade-off",
+   "claim": "TechRadar's May 9, 2026 review identifies the Core i3-1315U, 8 GB of DDR5 expandable to 96 GB, 10GbE plus 2.5GbE, and two PCIe 4.0 x4 M.2 slots. The reviewer found that the hardware handled concurrent containers, transfers, and Plex transcoding, while describing UGOS as less mature than DSM.",
+   "kind": "review-opinion",
+   "source": "TechRadar, Ugreen DXP4800 Pro 4-bay NAS review",
+   "url": "https://www.techradar.com/computing/ugreen-dxp4800-pro-4-bay-nas-review",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Can I set up a new DS425+ with WD Red Plus or Seagate IronWolf drives?",
+   "answer": "Yes, install DSM 7.3 or later for third-party SATA drives. If automatic setup fails on an older unit, ComputerBase successfully selected the model-specific DSM 7.3 installation file manually during setup. Check the exact drive model if full manufacturer support matters.",
+   "urls": [
+    "https://www.synology.com/en-global/company/news/article/dsm73/Synology",
+    "https://kb.synology.com/en-us/DSM/tutorial/Drive_compatibility_policies",
+    "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/"
+   ]
+  },
+  {
+   "question": "Can I use the M.2 slots for storage, and can I start with only NVMe drives?",
+   "answer": "Compatible Synology NVMe SSDs can form a storage pool, and cache also requires a drive on the compatibility list. Use at least one SATA drive to install DSM. Power the unit off before changing M.2 drives.",
+   "urls": [
+    "https://kb.synology.com/en-us/DSM/tutorial/Which_models_support_M_2_SSD_storage_pool",
+    "https://www.synology.com/en-global/company/news/article/dsm73/Synology"
+   ]
+  },
+  {
+   "question": "What comes in the box, and do I need an app or cloud account for local setup?",
+   "answer": "It includes the enclosure, AC adapter and cord, two Ethernet cables, two tray keys, and screws for 2.5-inch drives. Buy the storage separately. Use a browser on the LAN for DSM installation and a local DSM account for access. The separate Synology Account is for registration, support, and services such as QuickConnect.",
+   "urls": [
+    "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/25-year/DS425%2B/enu/DS425p_HIG_enu.pdf#page=54",
+    "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/25-year/DS425%2B/enu/DS425p_HIG_enu.pdf#page=26",
+    "https://kb.synology.com/en-ph/UG/Syno_UsersGuide_NAServer_7_4/2"
+   ]
+  },
+  {
+   "question": "Can I start with two drives and add more later?",
+   "answer": "Yes. Create an SHR pool with one-drive fault tolerance and keep the other bays free for expansion. Synology's Storage Manager lists eligible additions based on the existing disk sizes. The 108 TB single-volume limit is a ceiling, and usable space depends on the pool and filesystem.",
+   "urls": [
+    "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+    "https://kb.synology.com/index.php/en-us/DSM/help/DSM/StorageManager/storage_pool_expand_add_disk"
+   ]
+  },
+  {
+   "question": "Can Veeam Agent or Macrium Reflect store Windows images on it?",
+   "answer": "Yes. Create an SMB share in DSM and use its UNC path and permitted credentials in the backup software. For a Macrium restore from bootable Rescue Media, map the NAS share in that environment before selecting the image.",
+   "urls": [
+    "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+    "https://helpcenter.veeam.com/docs/vbr/userguide/agent_policy_win_target_share.html",
+    "https://kbx.macrium.com/macrium-reflect-x/getting-started-with-macrium-reflect-x",
+    "https://kbx.macrium.com/macrium-reflect-x/restoring-images-using-the-rescue-media"
+   ]
+  },
+  {
+   "question": "How do I make snapshots of my backup images immutable?",
+   "answer": "Place the backup share on Btrfs and enable immutable snapshots in its Snapshot Replication schedule. Set a protection period and allow space for changed image blocks retained by older snapshots. Synology recommends 7 to 14 days of protection and lists a ceiling of 128 snapshots per shared folder on this model.",
+   "urls": [
+    "https://kb.synology.com/en-ph/DSM/tutorial/what_is_an_immutable_snapshot",
+    "https://global.download.synology.com/download/Document/Software/WhitePaper/Firmware/DSM/All/enu/Synology_Data_Protection_White_Paper.pdf#page=5",
+    "https://www.synology.com/en-us/products/DS425%2B?tab=specs"
+   ]
+  },
+  {
+   "question": "How fast will a large backup copy over the network?",
+   "answer": "A 2.5GbE path is needed for the cited speeds. ComputerBase measured about 280 MB/s read and 260 MB/s write for one large file on four HDDs in RAID 5. c't measured 246 MB/s read and 170 MB/s write with a two-disk mirror. TostieTech's Windows copy to an encrypted shared folder dropped from 261 to 156 MB/s. These are file-copy results from specific configurations.",
+   "urls": [
+    "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/seite-2",
+    "https://www.ct.nl/reviews/synology-ds425-ds1525-review/",
+    "https://tostietech.nl/synology-ds425-plus-nas-review/"
+   ]
+  },
+  {
+   "question": "Does Plex hardware transcoding work out of the box?",
+   "answer": "Synology support confirmed that the DS425+ lacks official Plex hardware transcoding. A September 2026 follow-up still found that hardware transcoding required an unsupported community modification. Plex can serve streams that the client can play directly.",
+   "urls": [
+    "https://forums.plex.tv/t/synology-ds425-hardware-transcoding-issue/926093?page=4",
+    "https://blog.lon.tv/2026/09/20/synology-update-drive-restriction-lifted-plex-server-week-sale-hardware-transcode-patch/"
+   ]
+  },
+  {
+   "question": "Can I move the drives from an older Synology into this one?",
+   "answer": "Possibly. Use Synology's HDD migration guide to check the source and destination models, the pool, and drive count, and back up first. One owner reported following Synology's DS415+ migration procedure successfully. A separate DS720+ owner reported a DSM update failure during migration.",
+   "urls": [
+    "https://kb.synology.com/en-ca/DSM/tutorial/How_to_migrate_between_Synology_NAS_DSM_6_0_HDD",
+    "https://www.reddit.com/r/synology/comments/1pwp6su/extracting_data_off_broken_nas_using_known_good/",
+    "https://www.reddit.com/r/synology/comments/1oesatq/help_dsm_73_update_fails_on_ds425_when_migrating/"
+   ]
+  },
+  {
+   "question": "What is the warranty, and can a replacement ship before I return mine?",
+   "answer": "The standard limited hardware warranty is three years. Eligible Extended Warranty Plus coverage extends that to five years and offers advance replacement where available. Activate it within 90 days and keep your purchase receipt.",
+   "urls": [
+    "https://www.synology.com/en-us/products/DS425%2B?tab=specs",
+    "https://www.synology.com/en-us/dsm/solution/extended-warranty-plus",
+    "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/25-year/DS425%2B/enu/DS425p_HIG_enu.pdf#page=54"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "Synology DiskStation DS925+",
+   "why_compared": "Buyers explicitly weigh the two four-bay units when they want Synology DSM and are deciding how much room to leave for future expansion.",
+   "differences": "The standard DS925+ keeps DSM and SHR and adds dual 2.5GbE, 4 GB of ECC RAM expandable to 32 GB, and a DX525 expansion path to nine SATA bays. The DS425+ is limited to its four internal SATA bays.",
+   "urls": [
+    "https://www.reddit.com/r/synology/comments/1snhjp4/ds425_or_ds925_do_i_need_hardware_transcoding/",
+    "https://www.synology.com/en-us/products/DS925%2B?tab=specs",
+    "https://dongknows.com/synology-diskstation-ds425-review/"
+   ]
+  },
+  {
+   "name": "QNAP TS-464-8G",
+   "why_compared": "Home NAS shoppers have shortlisted the TS-464 and DS425+ together for backup, shared storage, and media. Both are four-bay Intel NAS units with M.2 slots.",
+   "differences": "The QNAP offers an N5095, 8 GB RAM, dual 2.5GbE, and a PCIe slot for optional 10GbE. It defaults to QTS, with QNAP's storage, backup, and snapshot tools. The DS425+ uses DSM, SHR, and Synology Snapshot Replication.",
+   "urls": [
+    "https://www.reddit.com/r/HomeNAS/comments/1qguveu/nas_to_backup_google_drive_possibly_for_media/",
+    "https://www.qnap.com/en-us/product/ts-464/specs/hardware",
+    "https://www.qnap.com/en-us/product/ts-464",
+    "https://www.synology.com/en-us/products/DS425%2B?tab=specs"
+   ]
+  },
+  {
+   "name": "UGREEN NASync DXP4800 Pro",
+   "why_compared": "A HomeNAS buyer directly compared it with the DS425+, and Android Central groups the two among its four-bay home options.",
+   "differences": "The UGREEN has a Core i3-1315U, 8 GB of DDR5 expandable to 96 GB, PCIe 4.0 x4 M.2 slots, and built-in 10GbE plus 2.5GbE. Those differences matter for concurrent media, containers, and transfers. TechRadar judged UGOS less mature than Synology DSM.",
+   "urls": [
+    "https://www.reddit.com/r/HomeNAS/comments/1viposu/starting_a_homelab_not_sure_which_nas_to_get/",
+    "https://www.androidcentral.com/best-nas-home",
+    "https://ai.ugreen.com/products/ugreen-nasync-dxp4800-pro-4-bay-nas",
+    "https://www.techradar.com/computing/ugreen-dxp4800-pro-4-bay-nas-review"
+   ]
+  }
+ ],
+ "not_found": [
+  "No public, completed DS425+ chassis warranty claim with a confirmed repair or replacement outcome and turnaround time. The model-specific threads document troubleshooting and migration assistance.",
+  "No independent end-to-end Veeam Agent or Macrium Reflect bare-metal restore timing on the exact DS425+, or measured space growth for a long image chain under immutable retention.",
+  "No independent mixed-drive usable-capacity benchmark for the exact model that reported DSM's actual available capacity alongside the complete drive, RAID, and filesystem configuration.",
+  "No representative DS425+ failure-rate or long-term reliability dataset. The longest specifically identified firsthand report found was about one year.",
+  "No model-specific search-volume or retailer-question dataset to rank shopper questions or alternatives. The selections reflect recurring subjects in the discussions and comparisons read."
+ ]
+}

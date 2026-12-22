@@ -1,0 +1,59 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Ford’s owner guide tells drivers to use an adapter sold or provided by Ford or Tesla at Superchargers.",
+   "issue": "The cited Ford URL did not resolve. Ford’s working copy confirms that the requirement applies to NACS DC adapters.",
+   "fix": "Ford’s Power Promise guide says to use only NACS DC adapters sold or supplied by Ford or Tesla at Tesla Superchargers. Replace the Ford guide link in the source list with the working URL.",
+   "url": "https://api.mss.ford.com/dbi-kb/api/knowledge/v1/search/get-drupal-file/sites/default/files/2024-12/FPP-WhatAdapterDoINeed-20241205_v8%281%29.pdf#page=1"
+  },
+  {
+   "sentence": "Kia tells drivers to use a Kia-approved adapter and find compatible sites in the Kia Access app.",
+   "issue": "Kia’s adapter guidance for Supercharging applies to vehicles with CCS ports. The cited Kia URL returned an access block, and Kia’s public owner site confirms the guidance.",
+   "fix": "Kia says drivers of eligible CCS-equipped Kia EVs should use a Kia-approved NACS-to-CCS adapter at Tesla Superchargers and can find compatible sites in the Kia Access app. Use the public Kia Owners URL in the source list.",
+   "url": "https://owners.kia.com/us/en/kia-electrify.html"
+  },
+  {
+   "sentence": "The report could not isolate the adapter, truck or charger as the cause of the lower reading.",
+   "issue": "The report leaves the cause open. Its examples are the battery, the charger and the charger’s connector.",
+   "fix": "The report says one session was insufficient to establish the cause and cites the battery, the charger and the charger’s connector as possibilities.",
+   "url": "https://evchargingstations.com/chargingnews/state-of-charge-checks-lectron-vortex-plus-safety-certified-nacs-to-ccs1-adapter/"
+  },
+  {
+   "sentence": "Those are two snapshots from the same session, and the Lightning test used a different vehicle and starting charge.",
+   "issue": "Willis gives two battery readings during the session. The ID.4’s starting charge is unreported, so the difference in starting charge is unverified.",
+   "fix": "Those are two snapshots from a single ID.4 session. The separate F-150 Lightning test started at 14% charge.",
+   "url": "https://evhelphub.com/reviews/lectron-supercharger-adapter-vortex-plus/"
+  },
+  {
+   "sentence": "For a heat-related charging fault, the manual says to let both the charger and adapter cool for about 30 minutes before trying again.",
+   "issue": "The manual gives the 30-minute instruction specifically for charging faults caused by excessively warm weather.",
+   "fix": "If excessively warm weather causes a charging fault, Lectron’s manual advises letting the charger and adapter cool for about 30 minutes before retrying.",
+   "url": "https://images.thdstatic.com/catalog/pdfImages/85/85210482-e052-4669-a482-9a19c6489d8f.pdf#page=11"
+  },
+  {
+   "sentence": "Lectron’s manual says to seat and latch the Supercharger handle in the adapter first, then plug the assembly into the car.",
+   "issue": "The connection instructions omit the underside NACS unlock button and the latch checks. The manual also directs drivers who start through an app or vehicle display to activate the session first to unlock the station.",
+   "fix": "Lectron’s manual says to activate the session first if you’re starting it through an app or the vehicle display. Press the underside NACS unlock button and insert the Supercharger handle until it clicks. Check that it has latched, then plug the assembly into the car’s CCS1 inlet and check that latch too.",
+   "url": "https://images.thdstatic.com/catalog/pdfImages/85/85210482-e052-4669-a482-9a19c6489d8f.pdf#page=7"
+  },
+  {
+   "sentence": "If charging fails to start, Lectron recommends confirming that the stall supports CCS1 vehicles, checking both connections, safely disconnecting and reconnecting, and checking the charger and vehicle displays for errors.",
+   "issue": "The manual directs drivers to verify charging status on both displays. The sentence changes that instruction to checking for errors.",
+   "fix": "If charging fails to start, Lectron recommends confirming that the charger supports CCS1 vehicles, checking both connections, disconnecting and reconnecting as directed in the manual, and verifying charging status on the charger and vehicle displays.",
+   "url": "https://images.thdstatic.com/catalog/pdfImages/85/85210482-e052-4669-a482-9a19c6489d8f.pdf#page=10"
+  },
+  {
+   "sentence": "One BMW iX owner on r/BMWiX who named the Vortex Plus said they waited for an end stall so the cable could reach the inlet without blocking another space.",
+   "issue": "The owner explicitly said they waited to avoid blocking another space. The sentence presents cable reach as part of that statement, although the owner discussed cable length separately.",
+   "fix": "One BMW iX owner on r/BMWiX reported charging with the Vortex Plus after waiting for an end stall to avoid blocking another space.",
+   "url": "https://www.reddit.com/r/BMWiX/comments/1p4q5b2/supercharger_worked/"
+  },
+  {
+   "sentence": "A2Z identifies its certification as certificate 80259179.",
+   "issue": "A2Z lists 305840 (MC) and 80259179 together under certification without labeling 80259179 specifically as the certificate number.",
+   "fix": "A2Z lists UL 2252 and CAN/CSA C22.2 certification for the Typhoon Pro, with references 305840 (MC) and 80259179.",
+   "url": "https://a2zev.com/collections/charging-adapters/products/nacs-ccs1"
+  }
+ ]
+}

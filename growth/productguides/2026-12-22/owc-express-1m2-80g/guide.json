@@ -1,0 +1,179 @@
+{
+ "sections": [
+  {
+   "h": "Check your port and operating system before buying",
+   "p": [
+    "If you have a 2024 14-inch MacBook Pro, check the chip in About This Mac. Apple publishes separate port specifications for the base M4 and the M4 Pro or M4 Max configurations, even though they share the same screen size and model year. Use the specification for your chip when deciding which benchmark results apply to your Mac.",
+    "OWC’s manual calls for macOS 15.3 or later on Thunderbolt 5 and macOS 14 or later on Thunderbolt 4 and USB4. It specifies macOS 15 or later for Thunderbolt 3 and Intel Macs. For PCs, the manual lists Windows 11 or later.",
+    "OWC gives conflicting guidance for USB 3.2-only hosts. The My OWC landing page advertises 950 MB/s over USB 3.2, while OWC’s main product page calls for Thunderbolt or USB4 on PCs. An OWC representative explicitly ruled out USB 3 for the 80G, and one r/OWC owner reported USB detection without a usable disk on both an Intel iMac and a Windows 11 laptop. If you need to use a USB 3.2-only port, choose an enclosure with documented support for it."
+   ]
+  },
+  {
+   "h": "How the Express 1M2 80G measured in benchmarks and file copies",
+   "p": [
+    "Phototrend’s Louis Royer held the enclosure and its factory-installed 1 TB Aura Ultra IV constant when switching between two Macs. His Thunderbolt 4 MacBook Pro M2 Pro reached 3,354 MB/s read and 3,263 MB/s write in AmorphousDiskMark. Moving the same drive to a Thunderbolt 5 MacBook Pro M5 Pro roughly doubled read speed and increased write speed by about 70%.",
+    "For an everyday Mac transfer, look at what Jon L. Jacobi saw in Macworld’s review. Finder copies on macOS 15.6.1 appeared to top out around 3 GB/s in his setup, although Blackmagic Disk Speed Test returned about 5.6 GB/s read and 5.5 GB/s write. On a Thunderbolt 4 Windows laptop, Phototrend’s manual copy of a 269 GB ZIP took a little over 2 minutes 50 seconds, with speeds fluctuating between 1 and 1.8 GB/s after the initial burst.",
+    "Folder contents also mattered in SSD-Tester’s Windows copy benchmark with caching enabled. Markus measured about 2,260 MB/s for two large ISO files and about 715 MB/s for a program folder with many small files. The program-folder result is a closer comparison if you routinely move projects made up of lots of small files.",
+    "If your desk setup routes storage through a dock, mono-logue measured roughly 10% lower throughput through its Thunderbolt 5 dock than through a direct connection to an M4 Max Mac Studio. That result came from repeated Blackmagic runs with three Samsung SSD models. Compare your own dock and a direct connection if you need to know what a particular workstation can sustain."
+   ]
+  },
+  {
+   "h": "Choose a bare SSD and plan the installation",
+   "p": [
+    "OWC’s exact-model manual excludes drives with factory heatsinks and Western Digital’s SN5xx-series drives in the 2280 size. The manual shows two mounting positions, and OWC’s model comparison lists 2230 support for the original enclosure only. If you already own a 2230 blade, factor that into the enclosure choice before ordering.",
+    "OWC describes the 80G as built to PCIe 4.0 specifications. In Thomas Bergbold’s AJA 4K test on the same M4 Max Mac Studio and enclosure, the PCIe 4.0 Seagate FireCuda 530R wrote at 6,048 MB/s and the PCIe 5.0 Lexar NM990 wrote at 4,461 MB/s. If writes matter most to you, compare results for the specific drives you’re considering. OWC ties its Gen 5 power guidance to sustained transfers and the power available from the computer, dock or hub.",
+    "OWC’s DIY box list includes the empty enclosure, a screwdriver, a QR setup card and a 0.3 m USB4 cable. Phototrend reported a shorter cable with its review sample, which accounts for the length shown in the specs above. Allow some flexibility in where the enclosure can sit if it needs to reach a port behind a monitor or dock.",
+    "The included screwdriver handles the case and SSD screws, according to OWC’s setup instructions. For a 2242 drive, the manual calls for a separate hex socket to move the mounting post. OWC also directs you to line up the thermal pad over the SSD and press the cover down to establish contact."
+   ]
+  },
+  {
+   "h": "Cooling and connection reports from everyday use",
+   "p": [
+    "Thomas Bergbold reported a DriveDx reading of 31°C at idle and 42°C after about 30 minutes of continuous reads and writes on an M4 Max Mac Studio. DriveDx was reporting the SSD’s temperature. In his Macwelt review, Bergbold describes the one-hour Blackmagic run with an Aura IV separately from the Mac Studio speed figures shown in the specs. He observed only minor throttling during that hour.",
+    "FutureMusic reported three months of Omnisphere use across two computers, with no playback problems in its patch-and-effects stress tests. An editor there also used the enclosure for 4K editing and wanted a fitted travel case. Phototrend’s Royer reported no IP certification and judged the enclosure better suited to a desk than rough travel.",
+    "Two Logik Forums users reported intermittent disconnects. The user who identified the 80G said a powered Thunderbolt 5 hub restored stability in their setup. OWC’s manual starts with reseating the cable, trying another USB4 cable and testing a second host. One r/OWC owner using a 2 TB Samsung 990 Pro also reported better stability so far after replacing the supplied cable.",
+    "One M5 MacBook Air owner reported that either of their two units mounted on its own, but whichever unit they attached second failed to mount. In a separate report on OWC’s product page, one M4 Max Mac Studio owner described repeated disconnects after sleep. If your workflow depends on two enclosures or on a drive staying connected overnight, test those conditions on your own Mac before relying on it."
+   ]
+  },
+  {
+   "h": "Formatting for Mac, Windows and Time Machine",
+   "p": [
+    "OWC’s DIY instructions have you format the installed SSD with the operating system’s disk tools. The setup requires neither an OWC account nor an app. If you plan to move the drive between Mac and Windows, Apple’s Disk Utility guide lists exFAT as a Windows-compatible format you can create on a Mac.",
+    "For a dedicated Mac backup, Apple supports directly attached drives for Time Machine and prefers APFS or APFS Encrypted for new backup disks. On Windows, OWC says the Better performance disk policy can improve throughput and can be enabled without its optional app. OWC’s manual directs you to eject the volume before unplugging the enclosure."
+   ]
+  },
+  {
+   "h": "DIY warranty and how to start a claim",
+   "p": [
+    "OWC’s manual lists a two-year limited warranty for the empty enclosure and three years for factory-populated units. Opening a factory-populated unit voids its coverage under the manual’s terms, so the DIY model makes sense if you expect to swap SSDs during that period.",
+    "Under OWC’s US two-year terms, the original purchaser can receive a repair or equivalent replacement for covered defects, at OWC’s discretion. OWC’s US exchange terms require a return merchandise authorization, and the manual puts the support serial number on the underside of the enclosure and on the original packaging. One verified MacSales buyer reported two failed units, and OWC publicly replied that it had emailed troubleshooting steps and was awaiting a response. That exchange leaves the outcome and turnaround time unknown."
+   ]
+  },
+  {
+   "h": "How the Express 1M2 80G compares with other enclosures",
+   "p": [
+    "The original OWC Express 1M2 is the more straightforward choice if you need USB 3.2 fallback or a native 2230 mount. OWC documents both for the original model. Macwelt measured 3,665 MB/s read and 3,257 MB/s write on that enclosure, which gives you a reference point if your computers mainly use 40 Gb/s ports.",
+    "The ACASIS TB501 Pro is worth comparing if you want an 80 Gb/s enclosure with active cooling and documented USB 3 compatibility. ACASIS lists a manual fan button and an automatic start at 55°C. Choose based on whether you want a controllable fan or prefer the OWC’s passive cooling.",
+    "For a travel kit, Satechi lists the DotDisk at 93.2 g, and B&H lists the OWC at 280 g. Satechi specifies a built-in fan and a 2280-only mount. The lighter enclosure is an option if your drive is already a 2280 and weight matters more to you than passive cooling."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Base 2024 14-inch M4 MacBook Pro port specifications, Apple Support",
+   "url": "https://support.apple.com/en-us/121552"
+  },
+  {
+   "claim": "Port specifications for the 2024 14-inch M4 Pro and M4 Max MacBook Pro, Apple Support",
+   "url": "https://support.apple.com/en-us/121553"
+  },
+  {
+   "claim": "Operating systems, SSD fit, DIY contents and installation, troubleshooting, disk setup and warranty, OWC Express 1M2 80G Support Manual",
+   "url": "https://eshop.macsales.com/manuals/owc-express-1m2-80gbs-support-manual"
+  },
+  {
+   "claim": "Advertised USB 3.2 support and speed, My OWC landing page",
+   "url": "https://my.owc.com/solutions/1m280/"
+  },
+  {
+   "claim": "Supported PC ports and sustained power guidance for PCIe 5.0 drives, OWC Express 1M2 80G product page",
+   "url": "https://www.owc.com/solutions/express-1m2-80g"
+  },
+  {
+   "claim": "OWC representative’s USB 3 guidance, r/OWC",
+   "url": "https://www.reddit.com/r/OWC/comments/1rnw41k/1m2_80g_enclosure_issue/"
+  },
+  {
+   "claim": "One owner’s detection and mounting problems on USB connections, r/OWC",
+   "url": "https://www.reddit.com/r/OWC/comments/1x81f60/owc_express_1m2_80g_usb4_not_working_with_mac_or/"
+  },
+  {
+   "claim": "Same-SSD Thunderbolt benchmarks, 269 GB Windows copy, review cable and travel assessment, Phototrend, Louis Royer",
+   "url": "https://phototrend.fr/2026/07/test-owc-express-1m2-80g/"
+  },
+  {
+   "claim": "Finder and Blackmagic throughput measurements, Macworld, Jon L. Jacobi",
+   "url": "https://www.macworld.com/article/2899568/owc-express-1m2-80g-review.html"
+  },
+  {
+   "claim": "Windows copy benchmarks for large ISO files and small program files, SSD-Tester, Markus",
+   "url": "https://www.ssd-tester.com/owc_express_1m2_80g.html"
+  },
+  {
+   "claim": "Direct connection and Thunderbolt 5 dock benchmark comparison, mono-logue",
+   "url": "https://mono-logue.studio/44486"
+  },
+  {
+   "claim": "Mounting sizes by model and PCIe specifications, OWC’s Express 1M2 model comparison",
+   "url": "https://www.owc.com/ca/blog/owc-express-1m2-vs-express-1m2-80g-when-to-step-up-to-80gb-s"
+  },
+  {
+   "claim": "PCIe 4.0 and 5.0 drive comparison and SSD temperature readings, bewegte-werke, Thomas Bergbold",
+   "url": "https://bergbold.de/voller-speed-mit-usb4-und-thunderbolt-5-nvme-laufwerksgehaeuse-im-test"
+  },
+  {
+   "claim": "One-hour stress run, Mac Studio benchmarks and original Express 1M2 measurements, Macwelt, Thomas Bergbold",
+   "url": "https://www.macwelt.de/article/2960935/owc-express-1m2-80g-test.html"
+  },
+  {
+   "claim": "Three months of audio production use and an editor’s 4K experience, FutureMusic",
+   "url": "https://futuremusic.com/2026/04/owc-express-1m2-80g-ssd-review/"
+  },
+  {
+   "claim": "Disconnect reports and one powered Thunderbolt 5 hub workaround, Logik Forums",
+   "url": "https://forum.logik.tv/t/finally-new-owc-4m2-ultra-m-2-thunderbolt-5-enclosure/14421"
+  },
+  {
+   "claim": "One owner’s stability report after a cable swap, r/OWC",
+   "url": "https://www.reddit.com/r/OWC/comments/1sj8lp9/express_1m2_80g_enclosure_connection_issue/"
+  },
+  {
+   "claim": "One owner’s mounting problem with two enclosures on an M5 MacBook Air, r/macbookair",
+   "url": "https://www.reddit.com/r/macbookair/comments/1y9fozc/owc_express_1m2_80g_enclosure_review/"
+  },
+  {
+   "claim": "One owner’s sleep-disconnect report, OWC product-page customer reviews",
+   "url": "https://www.owc.com/eu/solutions/express-1m2-80g"
+  },
+  {
+   "claim": "exFAT formatting in Disk Utility for Windows compatibility, Apple",
+   "url": "https://support.apple.com/en-in/guide/disk-utility/dsku19ed921c/mac"
+  },
+  {
+   "claim": "Directly attached backup disks and preferred formats for Time Machine, Apple",
+   "url": "https://support.apple.com/guide/mac-help/types-of-disks-you-can-use-with-time-machine-mh15139/mac"
+  },
+  {
+   "claim": "Original-purchaser coverage and repair or replacement remedies, OWC US Two-Year Limited Warranty",
+   "url": "https://www.owc.com/2-year-owc-limited-warranty"
+  },
+  {
+   "claim": "Return merchandise authorization for exchanges, OWC US terms",
+   "url": "https://www.owc.com/terms-conditions-of-sale"
+  },
+  {
+   "claim": "One verified buyer’s two failures and OWC’s public support response, MacSales",
+   "url": "https://eshop.macsales.com/item/owc-express-1m2-80g?sku=OWCUS4V2EXP1M2"
+  },
+  {
+   "claim": "USB 3.2 fallback for the original Express 1M2, OWC",
+   "url": "https://www.owc.com/solutions/express-1m2/"
+  },
+  {
+   "claim": "TB501 Pro fan controls and USB 3 compatibility, ACASIS",
+   "url": "https://www.acasis.com/collections/frontpage/products/acasis-80gbps-ssd-enclosure-with-intel-jhl9480-chip-compatible-with-thunderbolt-5"
+  },
+  {
+   "claim": "DotDisk weight and built-in fan, Satechi",
+   "url": "https://satechi.com/products/dotdisk-80gbps-ssd-enclosure"
+  },
+  {
+   "claim": "DotDisk 2280 drive fit, Satechi installation instructions",
+   "url": "https://support.satechi.com/hc/en-us/articles/57415563507867-SSD-Installation-DotDisk-80Gbps-SSD-Enclosure-ST-EDD80C-ST-EDD80S"
+  },
+  {
+   "claim": "Express 1M2 80G enclosure weight, B&H Photo",
+   "url": "https://www.bhphotovideo.com/c/product/1914383-REG/owc_owcus4v2exp1m2_express_1m2_80g_usb4.html/overview"
+  }
+ ]
+}

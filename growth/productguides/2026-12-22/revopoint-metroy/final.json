@@ -1,0 +1,163 @@
+{
+ "sections": [
+  {
+   "h": "What MetroY tests show about usable detail",
+   "p": [
+    "In a November 2025 QUICKSURFACE demonstration, Proschi 3D listed a 25.4011 mm reference target and roughly 3,500 frames per scan. The video description gives the target dimension and leaves the measured deviation and exact hardware variant unspecified. In a separate comparison against the Sermoon S1 using the same stated target size, Reddit user Few-Consideration483 identified the Revopoint scanner as a MetroY Pro.",
+    "In December 2025, Reddit owner SlenderPL scanned metal taps from M3 through M6 and reported better overall results with cross lines than with single or parallel lines. The owner judged M4 the smallest usable thread detail and suggested M6 might be suitable for printing directly from the mesh, with print fit still unverified. In the same round of tests, a scan of a 1 cm clove showed its overall shape with little fine detail.",
+    "In March 2026, another Reddit owner, MasterTentacles, reported using single-line mode to scan a penny and a putty impression without spray or other surface prep. The owner captured more than 20,000 frames and described processing as quick, with no elapsed time or dimensional error reported. For another view of what the scanner captures, Learn Everything About Design shared five meshes of cast-aluminum thermostat and turbo housings in an affiliate-disclosed review. The set includes minimally processed meshes and remeshed versions you can inspect to see which details simplification removes.",
+    "In October 2025, Reddit user u/Original_Contest_874 reported getting clean meshes of four toy dinosaurs with little adjustment and shared the models on other platforms under the names JulienMairy and mairyjulien. The owner described the largest example identified in the discussion as about 320 mm long and 120 mm tall."
+   ]
+  },
+  {
+   "h": "Markers, spray and coverage on the MetroY",
+   "p": [
+    "Revopoint's series manual calls for at least five irregularly placed markers visible in each frame, typically spaced about 6–7 cm apart. Revopoint recommends placing markers on flat surfaces and avoiding soft pads or cloth. Plan marker placement around the surfaces you need to reach, since SlenderPL reported that the marker support blocked views of the back of a watch.",
+    "Revopoint's manual says the laser modes can capture dark paint and machined aluminum without spray. It calls for spray on transparent or mirror-like surfaces such as glass, polished stainless steel and electroplated finishes. In the watch test, SlenderPL captured the black rubber-like body and some shiny metal, then lost part of the watch face during fusion even though it appeared in the raw scan. Check the fused point cloud and resulting mesh for gaps before dismantling the setup.",
+    "Revopoint's support FAQ says you can change laser modes during a project as long as you stay in the same tracking mode. In Revo Metro, finish the current pass, choose Continue, switch modes and resume. The FAQ also says you can merge sections captured separately, which gives you another way to cover surfaces that need a different setup."
+   ]
+  },
+  {
+   "h": "Computer, Wi-Fi and power requirements",
+   "p": [
+    "Revopoint's MetroY support FAQ says the scanner streams capture data to a computer and has no built-in battery. Revopoint's product specifications list a 12 V DC, 3 A power requirement. Its support FAQ confirms that the scanner can run from the supplied adapter or a compatible power bank. Revopoint's Revo Mirror manual describes phone viewing and control of the computer session, and its download center lists the app for iOS and Android. Apple lists iOS 13 or later for the iPhone app.",
+    "Revopoint's series manual documents direct Wi-Fi in Host mode and connection through an existing network in Client mode. In Client mode, the scanner and computer need to be on the same local network. The manual flags captive portals, enterprise encryption restrictions and client isolation as possible barriers to connecting.",
+    "Revopoint's download center lists Revo Scan 6 V6.4.8 for the standard MetroY on x86-64 Windows and Apple silicon Macs. Revopoint's model-specific requirements list an M2 Pro with 16 GB of RAM as the Mac minimum and an M4 Pro with 24 GB as the recommendation. The Windows minimum lists a 13th-generation Core i7 or Ryzen 7 5800, 32 GB of RAM and an RTX 3060 with 8 GB of graphics memory. Check the requirements page when choosing a computer, since it excludes AMD and Mac GPUs from laser-line acceleration and the store table uses broader wording."
+   ]
+  },
+  {
+   "h": "Offline software, color textures and CAD export",
+   "p": [
+    "Revopoint says the Revo Metro desktop app can capture, edit, merge, import and export scans offline. For Revo Scan 6, Revopoint documents both online and offline device activation. If connecting to the scanner's Wi-Fi takes your computer offline, support can supply an offline activation package in advance.",
+    "Revopoint's release notes say Revo Metro V5.8.8 added color textures in Marker mode for the standard MetroY with current scanner firmware. Revopoint's store comparison table still lists the earlier color limitation. Check the app version and scanner firmware if texture capture matters to your work.",
+    "Artisans of Vaul's demonstration with a Revopoint-supplied MetroY shows the steps after capture, including point-cloud processing, mesh editing and export. Autodesk says Fusion imports STL, OBJ and 3MF files as mesh bodies. To rebuild a solid or surface body, Autodesk documents creating multiple sections with Create Mesh Section Sketch and tracing them with Fit Curves To Mesh Section."
+   ]
+  },
+  {
+   "h": "Standard box contents, first setup and US warranty",
+   "p": [
+    "3DJake lists the standard kit with the scanner, a USB-C to USB-C cable, a wall adapter, markers, a calibration board and a carrying case. Check the seller's itemized list if you need a mobile grip, tripod or turntable. Swing Design, for example, lists a retailer-specific bundle with a Mobile Kit, tripod, hard case and 200 markers.",
+    "Revopoint's manual says to power the scanner and connect it directly to the computer's USB 3.0 port, bypassing docks. Before calibration, allow a 10-minute warm-up, open Scanner Calibration in Revo Metro and scan the QR code on the back of the included board to import its calibration data. If USB fails to connect or capture drops below 10 frames per second, the manual says to leave the scanner powered and reconnect the USB cable at the computer.",
+    "Revopoint's US direct-store warranty covers the scanner for two years and accessories for one year. Start with support and have proof of purchase, the serial number and evidence of the defect ready, as the policy requires. Revopoint requires buyers to report outer packaging damage or a dead-on-arrival unit within seven calendar days of receipt. Revopoint covers return shipping when its support team confirms a defect."
+   ]
+  },
+  {
+   "h": "MetroY Pro, Sermoon S1 and CR-Scan Raptor compared",
+   "p": [
+    "Revopoint lists a wider laser field of view, full-field blue structured light with feature tracking and automatic capture on an included dual-axis turntable for the MetroY Pro. In 3DWork's review, the Pro produced detailed turntable scans on well-prepared objects, though the reviewers still lost tracking during handheld runs with markers. CNC Kitchen tested the Pro on reference ball bars and reported most center-to-center readings within ±0.03 mm of the reference, with two short-bar readings slightly outside the maker's tolerance. The turntable results are the comparison to look at if you regularly scan batches of small parts.",
+    "Creality lists a wider laser frame for the Sermoon S1, an infrared mode and a maximum object envelope of 4 × 4 × 4 m. Creality also lists marker-free laser scanning in wired PC mode, while Tom's Hardware used the optional Scan Bridge for battery power and Wi-Fi. If you're comparing scanners for recesses, Notebookcheck reported caliper differences of 0.02–0.04 mm on a test ball and 0.50–0.60 mm for recessed depth on its marked test piece.",
+    "For buyers who also scan larger objects with distinctive surface geometry, Gregori Pujol's Journal du Geek review describes the original CR-Scan Raptor's near-infrared mode, which can track those features without markers. Revopoint's MetroY listing gives you cross lines for coverage, a dedicated single line for narrow recesses and built-in Wi-Fi to the computer. Pick the workflow that suits the parts you scan most often."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Reference target, frame count and test description, Proschi 3D on YouTube",
+   "url": "https://www.youtube.com/watch?v=g_BYpcRs6bo"
+  },
+  {
+   "claim": "MetroY Pro identification and target size in the Sermoon S1 comparison, Few-Consideration483 on r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1p7waac/accuracy_test_metroy_vs_sermoon_s1/"
+  },
+  {
+   "claim": "Tap and clove detail, watch coverage and loss during fusion, SlenderPL on r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1pm00ko/metroy_quick_tests_and_first_thoughts/"
+  },
+  {
+   "claim": "Single-line penny and putty scans and reported frame count, MasterTentacles on r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1rqd3ht/i_wanted_to_test_how_much_detail_i_could_squeeze/"
+  },
+  {
+   "claim": "Downloadable automotive housing meshes and remesh examples, Learn Everything About Design on YouTube",
+   "url": "https://www.youtube.com/watch?v=6IZWAoikvss"
+  },
+  {
+   "claim": "First-use toy dinosaur meshes and example dimensions, u/Original_Contest_874 on r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1o4h80v/my_first_scans_with_the_revopoint_metroy_4/"
+  },
+  {
+   "claim": "Marker placement, spray guidance, Wi-Fi modes, USB setup and calibration, Revopoint MetroY Series User Manual",
+   "url": "https://revopedia.revopoint3d.com/en/MetroYSeries/Usermanual"
+  },
+  {
+   "claim": "Computer requirement, lack of a built-in battery, external power options, changing laser modes mid-project and merging scans, Revopoint MetroY Support FAQ",
+   "url": "https://www.revopoint3d.com/pages/support-metroy"
+  },
+  {
+   "claim": "Phone viewing and control of a desktop scan session, Revopoint Revo Mirror User Manual",
+   "url": "https://revopedia.revopoint3d.com/en/RevoMirror/Usermanual"
+  },
+  {
+   "claim": "Desktop MetroY support and mobile Revo Mirror downloads, Revopoint Software Download Center",
+   "url": "https://www.revopoint3d.com/pages/support-download"
+  },
+  {
+   "claim": "Revo Mirror iPhone requirements, Apple App Store",
+   "url": "https://apps.apple.com/us/app/revo-mirror/id6751487589"
+  },
+  {
+   "claim": "Mac and Windows hardware requirements and GPU acceleration limits, Revopoint Revo Scan 6 System Requirements",
+   "url": "https://revopedia.revopoint3d.com/en/Revoscan/SystemRequirements"
+  },
+  {
+   "claim": "Power requirement, store GPU and color wording, MetroY laser workflows and Pro hardware features, Revopoint MetroY product page",
+   "url": "https://www.revopoint3d.com/products/blue-laser-3d-scanner-metroy"
+  },
+  {
+   "claim": "Offline capture, editing and export, Revopoint Revo Metro FAQ",
+   "url": "https://revopedia.revopoint3d.com/en/FAQ/RevoMetro"
+  },
+  {
+   "claim": "Online and offline Revo Scan 6 device activation, Revopoint Revopedia Connection Issues",
+   "url": "https://revopedia.revopoint3d.com/en/FAQ/1ConnectionIssues"
+  },
+  {
+   "claim": "Marker mode color textures and firmware requirement, Revopoint Revo Metro release notes",
+   "url": "https://www.revopoint3d.com/pages/previous-versions-download"
+  },
+  {
+   "claim": "MetroY small-part capture and mesh processing workflow, Artisans of Vaul on YouTube",
+   "url": "https://www.youtube.com/watch?v=eW6R61R6MFo"
+  },
+  {
+   "claim": "Mesh import and tools for rebuilding solids and surfaces, Autodesk Fusion Help",
+   "url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Mesh/files/MESH-CREATE-TOOLS.htm"
+  },
+  {
+   "claim": "Standard MetroY package contents, 3DJake",
+   "url": "https://www.3djake.com/revopoint/metroy?sai=37225"
+  },
+  {
+   "claim": "Retailer-specific Mobile Kit bundle and accessories, Swing Design",
+   "url": "https://www.swingdesign.com/products/revopoint-metroy-wireless-3d-scanner-for-small-to-medium-objects"
+  },
+  {
+   "claim": "US direct-store coverage, claim evidence, reporting window and return shipping, Revopoint Warranty Policy",
+   "url": "https://www.revopoint3d.com/pages/warranty"
+  },
+  {
+   "claim": "MetroY Pro turntable results and handheld tracking experience, JJR at 3DWork",
+   "url": "https://3dwork.io/en/revopoint-metroy-pro/"
+  },
+  {
+   "claim": "Measured MetroY Pro ball-bar results, CNC Kitchen",
+   "url": "https://www.cnckitchen.com/blog/creality-raptor-pro-vs-revopoint-metro-y-pro"
+  },
+  {
+   "claim": "Sermoon S1 field of view, object envelope, infrared mode and wired marker-free scanning, Creality",
+   "url": "https://www.creality.com/products/sermoon-s1-3d-scanner"
+  },
+  {
+   "claim": "Sermoon S1 wireless operation with Scan Bridge, Denise Bertacchi at Tom's Hardware",
+   "url": "https://www.tomshardware.com/3d-printing/3d-scanning/creality-sermoon-s1-3d-scanner-review"
+  },
+  {
+   "claim": "Sermoon S1 exposed-ball and recessed-depth measurements, Vineet Washington at Notebookcheck",
+   "url": "https://www.notebookcheck.net/Creality-Sermoon-S1-3D-scanner-review-Precision-for-everyday-engineering.1172583.0.html"
+  },
+  {
+   "claim": "Original CR-Scan Raptor geometry-tracked near-infrared mode, Gregori Pujol at Journal du Geek",
+   "url": "https://www.journaldugeek.com/test/test-creality-cr-scan-raptor-le-compagnon-ideal-pour-votre-imprimante-3d/"
+  }
+ ]
+}

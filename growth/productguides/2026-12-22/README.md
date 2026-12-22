@@ -23,3 +23,13 @@ links, so both arms get the same crawl signals; guides name rivals in text only.
 Success: guided pages re-read clearly more often than their unguided pair (at least 60% of guided re-read and a
 difference that a paired sign test over 50 pairs calls real, p < 0.05). If not, text length is not what drives
 re-reads and guides should not be extended to selling pages for that reason.
+
+**Made 2026-12-22** (files per guided page in `<slug>/`): research, draft, fact-check of all 50 and fixes on Codex Sol
+6.2 (`research.json`, `guide.json`, `verify.json`, `final.json`); sources Sol could not open were fetched in the Agent
+Chrome and re-judged. Barry's model call: Codex for everything, Claude Opus 5.6 only if Codex ran out (it did not; no
+Claude job ran). Sol's check found 459 problems (about 9 a guide; 26 cuts). Codex Astra 6.3 then re-checked 10 random
+finished guides (`check10.json`): 5 substantive problems in about 670 sentences (1 wrong, 2 unsupported, 2
+misattributed) plus 15 wording nits; Sol applied them (`final-before-astra.json` keeps the earlier text). By that rate
+the 40 unchecked guides may hold about 20 substantive slips; the store check's page step rereads guide text like any
+prose. Guides run 1,180-1,480 words with 18-40 sources each. Only the 50 guided pages changed in the build (their
+sitemap lastmod moved, as any page edit moves it; the daily store check moves both arms' lastmod routinely).

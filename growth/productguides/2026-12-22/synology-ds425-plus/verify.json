@@ -1,0 +1,65 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Synology’s product manual lists the enclosure, AC adapter and cord, two Ethernet cables, two tray keys, and screws for 2.5-inch drives.",
+   "issue": "The contents are correct, but the citation opens the warranty section on PDF page 54. The package list is on PDF page 3.",
+   "fix": "Keep the sentence and cite section 1.1 on PDF page 3.",
+   "url": "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/25-year/DS425%2B/enu/DS425p_HIG_enu.pdf#page=3"
+  },
+  {
+   "sentence": "Plan to buy the storage separately, as the manual lists SATA and M.2 drives as separate purchases.",
+   "issue": "The manual omits drives from the package list. The product page explicitly says drives are sold separately.",
+   "fix": "The DS425+ comes diskless. Synology’s product page says drives are sold separately.",
+   "url": "https://www.synology.com/en-us/products/DS425%2B"
+  },
+  {
+   "sentence": "If automatic setup fails, ComputerBase’s Frank Hüber got a factory-fresh third-party hard drive working by selecting the DS425+ DSM 7.3 installation file manually in the setup wizard.",
+   "issue": "Hüber says the drive had never been used in a Synology NAS. He does not say it was factory-new. The failure was in the automatic DSM 7.3 installation during initial setup.",
+   "fix": "When automatic DSM 7.3 installation failed during initial setup, ComputerBase’s Frank Hüber initialized the DS425+ with a third-party hard drive by manually selecting the model’s DSM 7.3 installation file. The drive had never been used in a Synology NAS.",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/"
+  },
+  {
+   "sentence": "Check the exact WD Red Plus or Seagate IronWolf model before buying, since Synology says troubleshooting for eligible unlisted drives covers the NAS hardware, software, and configuration and excludes problems caused by the drive or its firmware.",
+   "issue": "The cited drive-policy FAQ covers eligibility. The DS425+ compatibility list states the specific support exclusions and describes the remaining system support as limited.",
+   "fix": "Check the exact WD Red Plus or Seagate IronWolf model against Synology’s DS425+ compatibility list. Synology offers limited support for system hardware, software, and configuration when you use an unlisted drive. It excludes issues caused by the drive or its firmware.",
+   "url": "https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&model=DS425%2B&search_by=drives&sort_col=-size"
+  },
+  {
+   "sentence": "Both results describe the reviewers’ specific file-transfer setups.",
+   "issue": "ComputerBase specifies a file-copy test. c’t reports measured read and write speeds without identifying a file-copy method.",
+   "fix": "Both results describe performance in the reviewers’ specific test configurations.",
+   "url": "https://www.ct.nl/reviews/synology-ds425-ds1525-review/"
+  },
+  {
+   "sentence": "ComputerBase found that bonding both ports added about 10 MB/s to reads and 2 MB/s to writes for one large file.",
+   "issue": "The gains are aggregate throughput across simultaneous clients. The wording implies a gain on a single transfer.",
+   "fix": "With multiple clients transferring a large file simultaneously, ComputerBase found that bonding both ports raised combined throughput by about 10 MB/s for reads and 2 MB/s for writes.",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/seite-2"
+  },
+  {
+   "sentence": "The same review measured larger gains with a 15 GB folder containing 4,000 files, at about 25 MB/s for reads and 40 MB/s for writes.",
+   "issue": "The folder size, file count, and gains are correct. The gains also represent combined throughput across simultaneous clients.",
+   "fix": "In the same multi-client test, bonding both ports raised combined throughput by about 25 MB/s for reads and 40 MB/s for writes when transferring a 15 GB folder containing 4,000 files.",
+   "url": "https://www.computerbase.de/artikel/storage/synology-ds425-nas-test.94384/seite-2"
+  },
+  {
+   "sentence": "If large image files are your main workload, that cache test gives you a reason to start with SATA storage alone.",
+   "issue": "The review describes testing both large files and random I/O, but it does not identify the workload behind the published cache figures or report a backup-image test.",
+   "fix": "cut",
+   "url": "https://tostietech.nl/synology-ds425-plus-nas-review/"
+  },
+  {
+   "sentence": "Another owner reported creating volumes with Seagate IronWolf Pro drives after upgrading from DSM 7.2 to 7.3 and found the drives loud at desk distance.",
+   "issue": "The owner describes the drives as loud when sitting nearby, without specifying a desk setup or a distance.",
+   "fix": "Another DS425+ owner reported creating volumes with Seagate IronWolf Pro drives after upgrading from DSM 7.2 to 7.3 and said the drives were loud when sitting nearby.",
+   "url": "https://www.reddit.com/r/synology/comments/1pkcd03/synology_nas/"
+  },
+  {
+   "sentence": "Synology says Extended Warranty Plus can extend eligible coverage to five years and must be activated within 90 days of hardware purchase.",
+   "issue": "The five-year total and ordinary 90-day deadline are supported. The DS425+ product page gives a separate purchase deadline when the device purchase date is unavailable.",
+   "fix": "Extended Warranty Plus can extend eligible DS425+ coverage to five years. Synology lists a purchase deadline of 90 days from the device purchase date, or 180 days from manufacture if the purchase date is unavailable.",
+   "url": "https://www.synology.com/en-us/products/DS425%2B"
+  }
+ ]
+}
