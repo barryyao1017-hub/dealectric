@@ -1,0 +1,134 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the North American Spitz V2 modem supports LTE Band 71 even though that band falls entirely below the published range of its bundled antennas, while the North American Spitz Plus lists Band 71 and ships with antennas whose published range covers it.",
+ "standout": 2,
+ "standout_why": "The GL.iNet US Spitz and Spitz Plus listings and the external-antenna guide give the antenna types and ranges, and the Spitz Plus listing gives the modem’s band list. The Spitz Plus user guide explains SIM setup. The missing step is comparing Quectel’s EC25-AF band list and Band 71’s actual frequencies with the Spitz V2 antenna’s 700 MHz lower limit. The UK TP-Link TL-MR100P and KuWFi pages identify their own SMA and TS9 options. Those pages were opened on 2026-12-22. The sources and arithmetic for the comparison are in the findings.",
+ "decides": "Pick the North American Spitz Plus for a new US purchase. It takes a physical nano-SIM and accepts a two-lead external LTE antenna through its dedicated SMA jacks. Where the carrier uses LTE Band 71, choose an external antenna rated for both 617–652 MHz and 663–698 MHz. An existing North American Spitz V2 can take a replacement pair rated for those frequencies, although its bundled antennas are specified from 700 MHz. The US store showed that V2 variant sold out. The Teltonika RUT241 is the alternative when an existing installation has one external coax lead and needs a documented primary jack.",
+ "candidates": [
+  "GL.iNet Spitz Plus (GL-X2000-NA)",
+  "Teltonika RUT241 (RUT241098000)",
+  "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Table footnote — LTE Band 71 in MHz",
+   "value": "617–652 MHz downlink and 663–698 MHz uplink",
+   "source": "https://members.calyx.org/help/hotspot-connectivity/frequency-bands",
+   "source_title": "Frequency Bands — Calyx Institute",
+   "read": "2026-12-22",
+   "note": "Compare both ranges with the supplied antenna specifications. Both ranges sit below 700 MHz and within 600–3,800 MHz. This compares published frequency coverage. Dealectric does not test units."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000-NA)",
+   "label": "Physical SIM, external LTE connections and supplied antenna range",
+   "value": "2 nano-SIM slots sharing 1 modem, 2 dedicated SMA LTE connections, 600–3,800 MHz supplied LTE antennas",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000/",
+   "source_title": "Spitz Plus (GL-X2000) | 4G LTE Wi-Fi 6 Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "The North American Quectel EG120K-NA is Cat 12 and lists LTE Band 71. GL.iNet lists AT&T and T-Mobile IoT certification. The two Wi-Fi jacks serve a separate radio."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000-NA)",
+   "label": "External antenna hookup",
+   "value": "2 LTE leads to the two rear 4G jacks",
+   "source": "https://www.waveform.com/guides/gl-inet-spitz-plus-gl-x2000",
+   "source_title": "GL-iNet 4G Spitz Plus (GL-X2000) External Antenna Guide — Waveform",
+   "read": "2026-12-22",
+   "note": "Triona Giblin’s installation guide shows a 2×2 cellular panel replacing the two LTE paddles while the Wi-Fi paddles stay connected. GL.iNet identifies the Wi-Fi connectors as RP-SMA in its antenna guide at https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/, read 2026-12-22."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000-NA)",
+   "label": "LTE modem peak download and upload",
+   "value": "600 Mbps down, 150 Mbps up",
+   "source": "https://static.gl-inet.com/www/images/products/datasheet/x2000_datasheet_20260305.pdf#page=7",
+   "source_title": "GL.iNet Datasheet — GL-X2000, version 20260305",
+   "read": "2026-12-22",
+   "note": "The maker’s highest listed theoretical cellular rates. The figures describe the LTE modem under suitable network conditions."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000-NA)",
+   "label": "US store price",
+   "value": "$175.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679",
+   "source_title": "Spitz Plus (GL-X2000) | 4G LTE Wi-Fi 6 Router — GL.iNet US Store",
+   "read": "2026-12-22",
+   "note": "US warehouse, Quectel EG120K-NA, US plug. The page offered Add to cart and the Shopify search reported availability. Existing Dealectric record gl-inet-spitz-plus-gl-x2000."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "Physical SIM, external LTE connections and LTE modem peak",
+   "value": "1 mini-SIM (2FF), 2 SMA-female LTE jacks, Cat 4 at up to 150 Mbps down and 50 Mbps up",
+   "source": "https://test-web1.teltonika-networks.com/cdn/products/2024/06/667aa67385e600-84379338/datasheet/rut241-datasheet-v151.pdf",
+   "source_title": "Teltonika RUT241 Datasheet v1.51",
+   "read": "2026-12-22",
+   "note": "The North American order-code table lists B2, B4, B5, B12, B13, B14, B66 and B71. The rear diagram identifies Mobile MAIN and Mobile AUX and a separate RP-SMA Wi-Fi jack. Rates are maker maxima."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "One external antenna lead",
+   "value": "1 lead to Mobile MAIN, the SMA jack farthest from Wi-Fi",
+   "source": "https://community.teltonika.lt/t/directional-antennas-for-rut241/6044",
+   "source_title": "Directional Antennas for RUT241 — Teltonika Community",
+   "read": "2026-12-22",
+   "note": "Teltonika’s Marijus identifies MAIN for a single external directional antenna and advises checking whether leaving the supplied antenna on AUX helps at the installation site."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "US retailer price at IP Phone Warehouse",
+   "value": "$223.99 USD",
+   "source": "https://www.ipphone-warehouse.com/teltonika-rut241-industrial-4g-router-rut241098000/",
+   "source_title": "Teltonika RUT241 Industrial 4G Router — IP Phone Warehouse",
+   "read": "2026-12-22",
+   "note": "Exact North American part number, condition New, usually ships the same business day. The seller showed a discount and gave no end date on the listing."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "US retailer price at Grid Connect",
+   "value": "$249.00 USD",
+   "source": "https://www.gridconnect.com/products/teltonika-rut241-industrial-cellular-router-wifi-ethernet/",
+   "source_title": "Teltonika RUT241 Industrial Cellular Router, Wi-Fi, Ethernet — USA & Canada — Grid Connect",
+   "read": "2026-12-22",
+   "note": "Exact North American part number. The listing gave a 7–14 business day dispatch estimate. The Shopify search returned the same price and availability."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+   "label": "Physical SIM, external LTE connections and supplied antenna range",
+   "value": "1 micro-SIM slot, 2 detachable SMA LTE connections, 700–2,700 MHz supplied LTE antennas",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x750",
+   "source_title": "Spitz (GL-X750) | 4G LTE Smart Router — GL.iNet US Store",
+   "read": "2026-12-22",
+   "note": "The exact US selection is the Cat 4 EC25-AF variant with a US plug, listed as sold out. The global page at https://www.gl-inet.com/products/gl-x750/, also read 2026-12-22, offered Add to cart for a China-warehouse selection. It did not establish US delivery for that variant."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+   "label": "North American modem bands and peak rates",
+   "value": "LTE Cat 4, FDD B2/B4/B5/B12/B13/B14/B66/B71, 150 Mbps down and 50 Mbps up",
+   "source": "https://www.quectel.com/content/uploads/2024/03/Quectel_EC25_Series_LTE_Standard_Specification_V2.7-1.pdf#page=3",
+   "source_title": "Quectel EC25 Series LTE Standard Specification v2.7",
+   "read": "2026-12-22",
+   "note": "Quectel’s figures apply to the EC25-AF module. The advertised range of the router’s supplied LTE antennas starts 2 MHz above the top of Band 71 uplink."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "Physical SIM and stock cellular antenna access",
+   "value": "1 nano-SIM slot, 2 internal LTE antennas, 0 user-accessible LTE antenna jacks",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e750",
+   "source_title": "Mudi V2 (GL-E750V2) | Portable 4G LTE Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "The maker lists both LTE antennas as internal and enumerates the external interfaces. The stock Mudi V2 misses the external-antenna requirement."
+  }
+ ],
+ "unsourced": [
+  "Measured Band 71 gain or sensitivity for the bundled Spitz V2 antennas. Checked the GL.iNet US listing, datasheet, antenna guide and FCC exhibit index. The detailed WWAN antenna exhibit is listed as metadata only. The comparison uses the published ranges.",
+  "A new Spitz V2 EC25-AF offer with US delivery. GL.iNet’s US page and Shopify search showed it sold out, and the global listing did not establish US delivery for the exact variant. The saved AFI Wireless product page and the GL.iNet YouTube watch page could not be opened directly.",
+  "A readable current Amazon price and new-condition offer for the Teltonika RUT241098000. The Amazon checker matched ASIN B0CFGCYKD3 to the exact part number and returned no price. Direct page access was blocked."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the Waveform OmniRoam 220 covers all 15 listed LTE bands of the North American Spitz Plus, while the Teltonika PR1KCO28 roof antenna covers 13 and leaves out Bands 71 and 48 despite using the same SMA connector type.",
+ "standout": 2,
+ "standout_why": "The GL.iNet Spitz Plus store page lists the modem bands and names the OmniRoam, the Spitz V2 store page and GL.iNet antenna guide give connector types and stock antenna ranges, and the Powerful Signal Nighthawk M6 bundle maps bands for a different antenna. The cited Spitz Plus setup guide covers SIM and antenna installation. None of those pages calculates how many of each candidate’s modem bands the two roof antennas preserve. Pages read 2026-12-22. [Spitz Plus store](https://www.gl-inet.com/en-us/products/gl-x2000/) · [Spitz V2 store](https://www.gl-inet.com/en-us/products/gl-x750) · [GL.iNet antenna guide](https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/) · [Spitz Plus setup guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-x2000/) · [Powerful Signal M6 bundle](https://powerfulsignal.com/netgear-nighthawk-m6-poynting-xpol-2/)",
+ "decides": "Pick the North American GL.iNet Spitz Plus for a U.S. vehicle setup. It takes two physical nano-SIMs, uses one at a time, and has two dedicated LTE SMA jacks. If the route depends on T-Mobile LTE Band 71, pair it with a roof antenna that specifies Band 71 or covers both 617–652 MHz and 663–698 MHz. The RUT241 is the industrial alternative. The Spitz V2 remains a technical match, but GL.iNet’s U.S. store showed its North American variant sold out. Dealectric does not test units. Sources read 2026-12-22. [GL.iNet setup guide](https://docs.gl-inet.com/router/en/4/user_guide/gl-x2000/) · [GL.iNet antenna guide](https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/) · [Calyx Institute frequency table](https://members.calyx.org/help/hotspot-connectivity/frequency-bands) · [Teltonika datasheet](https://www.voipsupply.com/mwdownloads/download/link/id/53063#page=14) · [Spitz V2 U.S. store](https://www.gl-inet.com/en-us/products/gl-x750)",
+ "candidates": [
+  "GL.iNet Spitz Plus (GL-X2000, EG120K-NA)",
+  "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+  "Teltonika RUT241 (RUT241098000)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "LTE Band 71 spectrum",
+   "value": "35 MHz downlink + 35 MHz uplink",
+   "source": "https://www.etsi.org/deliver/etsi_ts/136100_136199/136101/15.24.00_60/ts_136101v152400p.pdf#page=43",
+   "source_title": "ETSI TS 136 101, Table 5.5-1",
+   "read": "2026-12-22",
+   "note": "Downlink 652 − 617 = 35 MHz and uplink 698 − 663 = 35 MHz. Calyx identifies B71 as T-Mobile Extended Range 4G. https://members.calyxinstitute.org/help/hotspot-connectivity/frequency-bands"
+  },
+  {
+   "product": "general",
+   "label": "Roof antennas used in the comparison",
+   "value": "2 cellular SMA leads per antenna",
+   "source": "https://www.waveform.com/products/omniroam-220",
+   "source_title": "Waveform OmniRoam 4-in-1 Mobile Antenna",
+   "read": "2026-12-22",
+   "note": "Count each modem band once when the antenna lists it or its rated range contains all applicable uplink and downlink frequencies. Waveform lists B71 and B48. Teltonika’s PR1KCO28 specifies 698–960 and 1710–2690 MHz, which excludes both. These counts describe published frequency coverage. https://download.axilogi.com/Teltonika/Datasheet/PR1KCO28.pdf#page=1"
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000, EG120K-NA)",
+   "label": "LTE bands covered by the two roof antennas",
+   "value": "15 of 15 bands with OmniRoam 220 / 13 of 15 with PR1KCO28",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000/",
+   "source_title": "GL.iNet Spitz Plus U.S. product page",
+   "read": "2026-12-22",
+   "note": "13 FDD + 2 TDD = 15. OmniRoam covers all 15. PR1KCO28 gives 15 − B71 − B48 = 13. B29 is supplemental downlink. GL.iNet lists two physical nano-SIM slots, two LTE SMA jacks and LTE Cat 12 for this variant."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+   "label": "LTE bands covered by the two roof antennas",
+   "value": "8 of 8 bands with OmniRoam 220 / 7 of 8 with PR1KCO28",
+   "source": "https://www.quectel.com/content/uploads/2024/03/Quectel_EC25_Series_LTE_Standard_Specification_V2.7-1.pdf#page=3",
+   "source_title": "Quectel EC25 Series LTE Standard Specification v2.7",
+   "read": "2026-12-22",
+   "note": "EC25-AF lists 8 FDD bands. OmniRoam covers all 8. PR1KCO28 gives 8 − B71 = 7. GL.iNet identifies the North American model as Cat 4 with one micro-SIM slot and two detachable LTE SMA antennas. https://www.gl-inet.com/en-us/products/gl-x750"
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "LTE bands covered by the two roof antennas",
+   "value": "8 of 8 bands with OmniRoam 220 / 7 of 8 with PR1KCO28",
+   "source": "https://www.voipsupply.com/mwdownloads/download/link/id/53063#page=14",
+   "source_title": "Teltonika RUT241 Datasheet v1.60",
+   "read": "2026-12-22",
+   "note": "RUT241098000 lists 8 FDD bands. OmniRoam covers all 8. PR1KCO28 gives 8 − B71 = 7. The physical SIM holder takes one mini-SIM and the two LTE SMA jacks are separate from the Wi-Fi RP-SMA jack."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+   "label": "Band 71 overlap with the supplied antennas",
+   "value": "0 of 70 MHz of paired spectrum",
+   "source": "https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/",
+   "source_title": "GL.iNet Router Docs, Install or change external antennas",
+   "read": "2026-12-22",
+   "note": "The supplied antennas start at 700 MHz and Band 71 ends at 698 MHz, so rated overlap is 0 MHz downlink + 0 MHz uplink even though Quectel lists B71 for the modem. A frequency rating does not predict reception outside that range."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000, EG120K-NA)",
+   "label": "Router energy budget for 8 hours continuously on",
+   "value": "<112 Wh at the router input",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000/",
+   "source_title": "GL.iNet Spitz Plus U.S. product page",
+   "read": "2026-12-22",
+   "note": "8 h × <14 W = <112 Wh at 100% on-time, using GL.iNet’s published ceiling and excluding power conversion losses."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+   "label": "Router energy budget for 8 hours continuously on",
+   "value": "<44 Wh at the router input",
+   "source": "https://static.gl-inet.com/www/images/products/datasheet/x750v2_datasheet_20230602.pdf#page=3",
+   "source_title": "GL.iNet GL-X750V2 Datasheet",
+   "read": "2026-12-22",
+   "note": "8 h × <5.5 W = <44 Wh at 100% on-time, using the V2 datasheet’s full-capacity figure and excluding power conversion losses."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "Router energy budget for 8 hours continuously on",
+   "value": "<52 Wh at the router input",
+   "source": "https://www.voipsupply.com/mwdownloads/download/link/id/53063#page=14",
+   "source_title": "Teltonika RUT241 Datasheet v1.60",
+   "read": "2026-12-22",
+   "note": "8 h × <6.5 W = <52 Wh at 100% on-time, using Teltonika’s published maximum and excluding power conversion losses."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000, EG120K-NA)",
+   "label": "GL.iNet U.S. store price",
+   "value": "$175.99 USD",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679",
+   "source_title": "GL.iNet U.S. store, Spitz Plus EG120K-NA",
+   "read": "2026-12-22",
+   "note": "US warehouse, US plug, Add to cart shown and availability returned by storecheck. Existing Dealectric record gl-inet-spitz-plus-gl-x2000."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2, EC25-AF)",
+   "label": "Displayed U.S. store price and stock status",
+   "value": "$125.99 USD displayed, sold out",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x750",
+   "source_title": "GL.iNet U.S. store, Spitz V2",
+   "read": "2026-12-22",
+   "note": "U.S. page and U.S. storecheck both show the North American CN-warehouse listing unavailable. The global page displays Add to cart, which does not establish delivery of this variant to a U.S. address. https://www.gl-inet.com/products/gl-x750"
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "Grid Connect U.S. retailer price",
+   "value": "$249.00 USD",
+   "source": "https://www.gridconnect.com/products/teltonika-rut241-industrial-cellular-router-wifi-ethernet",
+   "source_title": "Grid Connect, Teltonika RUT241 Industrial Cellular Router USA & Canada",
+   "read": "2026-12-22",
+   "note": "Storecheck returned $249.00 and available for the exact RUT241098000. The older rendered snapshot displayed $209.00. The retailer lists dispatch in 7–14 business days."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "External cellular antenna compatibility",
+   "value": "0 external LTE antenna jacks",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e750/",
+   "source_title": "GL.iNet Mudi V2 U.S. product page",
+   "read": "2026-12-22",
+   "note": "GL.iNet lists a physical nano-SIM slot and two internal LTE antennas. The published interface list has no external cellular antenna jack."
+  }
+ ],
+ "unsourced": [
+  "New U.S. delivery for the exact Spitz V2 EC25-AF. The U.S. store was sold out, the global store did not establish U.S. delivery for the variant, and the TechSolve offer was refurbished. https://www.gl-inet.com/en-us/products/gl-x750 · https://www.gl-inet.com/products/gl-x750 · https://store.techsolve.llc/products/d8fb380e4a/2948665000025754039",
+  "Current new-condition Amazon price for RUT241098000. Amzcheck returned title matches without prices for both ASINs, so the Amazon price comparison was skipped. https://www.amazon.com/dp/B0F1CH4LS8 · https://www.amazon.com/dp/B0CJF61GRR",
+  "An independent same-route signal, throughput or power comparison for all three exact North American variants with either roof antenna. The calculations use published specifications."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

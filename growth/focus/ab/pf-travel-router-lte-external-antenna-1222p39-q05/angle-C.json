@@ -1,0 +1,134 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the North American Spitz V2’s EC25-AF modem supports LTE Band 71 while both Band 71 frequency ranges fall below the 700 MHz lower limit GL.iNet publishes for its supplied antennas.",
+ "standout": 2,
+ "standout_why": "The cited Spitz V2 store page identifies the EC25-AF and rates the supplied antennas at 700–2700 MHz. The cited Spitz Plus store page lists its regional bands and names an RV antenna, and the cited setup guide explains SIM installation. The antenna tutorial lists the two routers’ antenna ranges. None of those pages makes the Spitz V2 Band 71 comparison. Quectel’s modem specification and the ETSI band table supply the missing facts. The GL.iNet pages were read on 2026-12-22 at https://www.gl-inet.com/en-us/products/gl-x750, https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679, https://docs.gl-inet.com/router/en/4/user_guide/gl-x2000/ and https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/. The access limits for AFI Wireless and YouTube are recorded below.",
+ "decides": "For a US traveler who needs LTE Band 71, pick the Spitz Plus with the EG120K-NA modem. Its supplied antennas cover Band 71 on paper, and an outside antenna for that band should cover both the 617–652 MHz downlink and the 663–698 MHz uplink. A traveler who already owns the EC25-AF Spitz V2 can choose replacement SMA antennas rated for both ranges. Where Band 71 is unnecessary, SIM-plan eligibility and the bands used on the route can decide between the models.",
+ "candidates": [
+  "GL.iNet Spitz Plus (GL-X2000), EG120K-NA",
+  "GL.iNet Spitz V2 (GL-X750V2), EC25-AF",
+  "Teltonika RUT241 (RUT241098000)"
+ ],
+ "findings": [
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2)",
+   "label": "Physical SIM and supplied cellular antennas",
+   "value": "1 micro-SIM slot and 2 detachable SMA LTE antennas rated 700–2700 MHz",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x750",
+   "source_title": "Spitz (GL-X750) | 4G LTE Smart Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "The listing is for GL-X750V2. Its Wi-Fi antennas are internal. GL.iNet identifies the EC25-AF V2 as AT&T IoT-certified and explicitly excludes AT&T compatibility for the original GL-X750."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2)",
+   "label": "North American Cat 4 modem bands",
+   "value": "EC25-AF Mini PCIe LTE-FDD bands 2, 4, 5, 12, 13, 14, 66 and 71",
+   "source": "https://www.quectel.com/content/uploads/2026/03/Quectel_EC25_Series_Mini_PCiE_LTE_Standard_Module_Specification_V2.7.pdf#page=3",
+   "source_title": "Quectel EC25 Series Mini PCIe LTE Standard Module Specification V2.7",
+   "read": "2026-12-22",
+   "note": "Quectel specifies the modem’s bands. GL.iNet identifies this modem in the North American store variant at https://www.gl-inet.com/en-us/products/gl-x750, read the same day."
+  },
+  {
+   "product": "general",
+   "label": "LTE Band 71 frequencies",
+   "value": "617–652 MHz downlink and 663–698 MHz uplink",
+   "source": "https://etsi.org/deliver/etsi_ts/136100_136199/136101/17.13.00_60/ts_136101v171300p.pdf#page=46",
+   "source_title": "ETSI TS 136 101 V17.13.0, Table 5.5-1",
+   "read": "2026-12-22",
+   "note": "Both ranges end below the Spitz V2 supplied antennas’ published 700 MHz lower bound. This comparison uses published frequency ranges. Actual reception depends on the installation."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2)",
+   "label": "Band 71 replacement antenna example",
+   "value": "Rfwel RFWR64204SMAM, SMA male, with a 615–960 MHz low-band range",
+   "source": "https://wdi.rfwel.com/antennas/search/cellular/GL-X750V2/",
+   "source_title": "Find GL.iNet GL-X750V2 Cellular Replacement Antennas — Rfwel",
+   "read": "2026-12-22",
+   "note": "Rfwel lists this specific replacement for the V2. Its published low-band range spans both Band 71 ranges. GL.iNet shows two LTE antennas in its installation guide at https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/, read the same day."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "North American modem and cellular antenna ports",
+   "value": "EG120K-NA Cat 12 LTE with Band 71 and 2 SMA cellular connections, supplied LTE antennas rated 600 MHz–3.8 GHz",
+   "source": "https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679",
+   "source_title": "Spitz Plus (GL-X2000) | 4G LTE Wi-Fi 6 Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "The selected offer is the US-warehouse model with a US plug. The regional table lists Band 71 for EG120K-NA and omits it for EG120K-EA. GL.iNet identifies the separate Wi-Fi connectors as RP-SMA at https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/, read the same day. Use the existing record gl-inet-spitz-plus-gl-x2000 for pricing."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "Physical SIM and eSIM firmware limits",
+   "value": "2 physical nano-SIM slots, 1 active SIM at a time, physical eSIM card support on firmware 4.7 or later",
+   "source": "https://docs.gl-inet.com/router/en/4/user_guide/gl-x2000/",
+   "source_title": "GL-X2000 (Spitz Plus) — GL.iNet Router Docs 4",
+   "read": "2026-12-22",
+   "note": "The second SIM serves as a backup. The store reserves the integrated eSIM chip for bulk orders at https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679, read the same day."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "Exact RV antenna and lead mapping",
+   "value": "Waveform OmniRoam 4-in-1, 2 magenta cellular leads to the two 4G SMA ports and 2 white Wi-Fi leads to the two Wi-Fi 6 ports",
+   "source": "https://www.waveform.com/guides/gl-inet-spitz-plus-gl-x2000",
+   "source_title": "GL-iNet 4G Spitz Plus (GL-X2000) External Antenna Guide — Waveform",
+   "read": "2026-12-22",
+   "note": "Antenna maker Waveform says either lead can go to either port within its labeled pair. Its cellular-only 2×2 panel uses the two 4G ports and leaves the supplied Wi-Fi antennas attached. GL.iNet names the OmniRoam on https://www.gl-inet.com/en-us/products/gl-x2000/, read the same day."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "UK EE SIM firmware condition",
+   "value": "IPv4 for affected EE SIM cards",
+   "source": "https://docs.gl-inet.com/router/en/4/faq/problem_notification_and_solutions_for_x3000_x2000_failure_to_work_with_ee_sim_cards/",
+   "source_title": "Problem Notification and Solutions for GL-X3000/GL-X2000 Failure to Work with EE SIM Cards — GL.iNet Router Docs 4",
+   "read": "2026-12-22",
+   "note": "GL.iNet says some EE SIMs support IPv4 only and can fail when the router defaults to IPv4 plus IPv6. Its support notice links firmware that changes the default to IPv4."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2)",
+   "label": "North American variant store offer",
+   "value": "USD 125.99 displayed for the Cat 4 EC25-AF with a US plug, shipping from the China warehouse",
+   "source": "https://www.gl-inet.com/products/gl-x750",
+   "source_title": "Spitz (GL-X750) | 4G LTE Smart Router — GL.iNet global store",
+   "read": "2026-12-22",
+   "note": "The global listing displayed an add-to-cart control. The US storefront marked the same variant sold out at https://www.gl-inet.com/en-us/products/gl-x750, read the same day. The global offer’s delivery eligibility for this SKU remains open."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "North American order code, SIM and antenna fit",
+   "value": "Cat 4 LTE-FDD bands 2, 4, 5, 12, 13, 14, 66 and 71, 1 mini-SIM (2FF) holder, 2 SMA LTE ports and 1 RP-SMA Wi-Fi port",
+   "source": "https://test-web1.teltonika-networks.com/cdn/products/2024/06/667aa67385e600-84379338/datasheet/rut241-datasheet-v151.pdf#page=16",
+   "source_title": "Teltonika RUT241 Datasheet v1.51",
+   "read": "2026-12-22",
+   "note": "The LTE ports take SMA-male antenna leads. Teltonika also lists a US plug for global order code RUT241038000, whose band table omits Band 71. The order code identifies the radio region."
+  },
+  {
+   "product": "Teltonika RUT241 (RUT241098000)",
+   "label": "Exact US retailer offer",
+   "value": "USD 249.00, in stock at NTS Direct",
+   "source": "https://shop.ntsdirect.com/product/RUT241098000-Z/Teltonika-RUT241098000---RUT241-All-Carriers.html?cid=657",
+   "source_title": "Teltonika RUT241098000 – RUT241 (All Carriers) — NTS Direct",
+   "read": "2026-12-22",
+   "note": "The retailer displays the exact North American order code and US power supply."
+  },
+  {
+   "product": "GL.iNet Mudi V2 (GL-E750V2)",
+   "label": "External cellular antenna exclusion",
+   "value": "1 nano-SIM slot and 2 internal LTE antennas, with no external cellular connector listed",
+   "source": "https://www.gl-inet.com/en-us/products/gl-e750",
+   "source_title": "Mudi V2 (GL-E750V2) | Portable 4G LTE Router — GL.iNet",
+   "read": "2026-12-22",
+   "note": "GL.iNet’s interface inventory and LTE antenna specifications exclude this model from the external-antenna picks."
+  }
+ ],
+ "unsourced": [
+  "Exact US delivery eligibility for the GL-X750V2 China-warehouse EC25-AF offer. The product listing and https://www.gl-inet.com/pages/shipping-policy were read on 2026-12-22. The policy lists the United States generally. The Shopify checker returned HTTP 429 on both storefronts.",
+  "A current Grid Connect price for RUT241098000. The opened listing at https://www.gridconnect.com/products/teltonika-rut241-industrial-cellular-router-wifi-ethernet showed an older cached price that differed from its search result on 2026-12-22. The Shopify checker returned HTTP 429. NTS Direct supplied the opened in-stock US offer.",
+  "A full-text check for the Band 71 comparison on the saved AFI Wireless Spitz page and GL.iNet launch video. Direct opens of https://www.afiwireless.com/products/gl-x750/ and https://www.youtube.com/watch?v=_C6pMc9UMSQ failed on 2026-12-22."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

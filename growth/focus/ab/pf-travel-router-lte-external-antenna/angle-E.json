@@ -1,0 +1,72 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got states that LS telcom UK and Siroda measured a weighted median mobile signal loss of 8.9 dB at the dashboard and center console compared with the roof across eight vehicles.",
+ "standout": 2,
+ "standout_why": "GL.iNet’s [Spitz Plus US listing](https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679) already describes an external dome antenna for RVs. Its [Spitz Plus manual](https://docs.gl-inet.com/router/en/4/user_guide/gl-x2000/), [Spitz US listing](https://www.gl-inet.com/en-us/products/gl-x750/), and [antenna guide](https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/) cover hardware and setup. The Ofcom field study adds a measured roof-to-cabin difference that explains why the port matters in a vehicle. Sources read 2026-12-22.",
+ "decides": "Keep the Spitz Plus as the main pick for a US vehicle installation. GL.iNet documents physical nano-SIM support, two SMA cellular ports, and a wired dome antenna option on the model it lists with the North American EG120K-NA modem. The Ofcom study supports placing the antenna outside when cabin reception is weak. The individual router tests used different setups and cannot rank their LTE speeds. The Mudi V2 takes a nano-SIM and uses internal LTE antennas, so it does not meet the external-port requirement. [Spitz Plus US listing](https://www.gl-inet.com/en-us/products/gl-x2000?variant=45270842474679), [Spitz Plus manual](https://docs.gl-inet.com/router/en/4/user_guide/gl-x2000/), [antenna guide](https://docs.gl-inet.com/router/en/4/tutorials/how_to_install_or_change_antennas/), [Mudi V2 US specifications](https://www.gl-inet.com/en-us/products/gl-e750), read 2026-12-22.",
+ "candidates": [
+  "GL.iNet Spitz Plus (GL-X2000)",
+  "GL.iNet Spitz V2 (GL-X750V2)",
+  "Teltonika RUT241 (RUT241098000)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Weighted median mobile signal loss inside a vehicle relative to the roof",
+   "value": "8.9 dB",
+   "source": "https://www.lstelcom.com/fileadmin/content/lst/marketing/media/in-car-mobile-signal-attenuation-report.pdf#page=4",
+   "source_title": "In-car Mobile Signal Attenuation Measurements",
+   "read": "2026-12-22",
+   "note": "LS telcom UK and Siroda reported the result for Ofcom on 2017-11-08. They measured roof and cabin positions simultaneously along a 100 km Berkshire route. The weighted median pools dashboard and console readings across eight vehicles and includes LTE at 800, 1800 and 2600 MHz and UMTS at 900 and 2100 MHz. This measures vehicle attenuation. The gain from a particular router and roof antenna remains unmeasured."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "Observed LTE throughput near a cell tower",
+   "value": "Approximately 100–130 Mbps",
+   "source": "https://ghidulit.ro/gl-inet-spitz-plus-gl-x2000-review/",
+   "source_title": "GL.iNET SPITZ PLUS (GL-X2000) Review – Router portabil Dual-SIM pentru lucru Remote in orice context",
+   "read": "2026-12-22",
+   "note": "Ghidul IT reported this range on 2025-09-30 using a Digi 4G SIM and a Windows laptop near a cell tower with four signal bars. The review does not identify the tested modem SKU in this passage."
+  },
+  {
+   "product": "GL.iNet Spitz Plus (GL-X2000)",
+   "label": "Observed LTE throughput at a wooded work location",
+   "value": "Approximately 3.05 Mbps",
+   "source": "https://ghidulit.ro/gl-inet-spitz-plus-gl-x2000-review/",
+   "source_title": "GL.iNET SPITZ PLUS (GL-X2000) Review – Router portabil Dual-SIM pentru lucru Remote in orice context",
+   "read": "2026-12-22",
+   "note": "Ghidul IT reported this rate in the same 2025-09-30 review while working on Digi 4G at the wooded location. The reviewer changed locations, so the two observations cannot isolate the effect of the antenna."
+  },
+  {
+   "product": "GL.iNet Spitz V2 (GL-X750V2)",
+   "label": "Desk LTE speed test",
+   "value": "51 Mbps download / 12.6 Mbps upload",
+   "source": "https://tech.scargill.net/the-4g-gl-inet-spitz-gl-x750v2-at-last/",
+   "source_title": "The 4G GL-iNET Spitz GL-X750V2 – At LAST",
+   "read": "2026-12-22",
+   "note": "Peter Scargill used the Android Speedtest.net app with the router on his desk and an Orange SIM in Spain. Published 2022-08-27 and updated 2022-11-20. The tested modem SKU is unspecified."
+  },
+  {
+   "product": "Teltonika RUT241",
+   "label": "Power draw with the supplied antennas mounted outside an enclosure",
+   "value": "0.5–0.8 W idle / 2.1 W in light use",
+   "source": "https://blog.voltaicsystems.com/powering-the-teltonika-rut241-wifi-router-with-solar/",
+   "source_title": "Powering the Teltonika RUT241 WiFi Router with Solar",
+   "read": "2026-12-22",
+   "note": "Lizabeth Arum reported Voltaic Systems’ measurements on 2025-02-21. The team powered the router from a CORE battery and mounted the included antennas outside a waterproof case through SMA bulkhead connectors. The article names the RUT241 but gives no order code for the test unit."
+  }
+ ],
+ "unsourced": [
+  "Matched LTE speed or signal measurements with stock antennas versus a roof antenna on the three exact North American variants. Checked the GL.iNet product pages and manuals, Teltonika’s product page and RUT241 datasheet, Waveform’s Spitz Plus antenna guide, and the named tests above. The available measurements use different setups or do not identify the modem SKU.",
+  "A named LTE throughput measurement for Teltonika order code RUT241098000. Teltonika’s datasheet gives rated speeds, Voltaic Systems measures power, and the Teltonika Community speed tests are user reports without that exact order code.",
+  "Confirmed US delivery for the GL-X750V2 EC25-AF on 2026-12-22. The [GL.iNet US page](https://www.gl-inet.com/en-us/products/gl-x750) showed sold out. The [global listing](https://www.gl-inet.com/products/gl-x750) displayed $125.99 and Add to cart for the China-warehouse variant with a US plug. Storecheck returned HTTP 429.",
+  "The cited [AFI Wireless Spitz page](https://www.afiwireless.com/products/gl-x750/) and the [GL.iNet launch video](https://www.youtube.com/watch?v=_C6pMc9UMSQ) could not be opened on 2026-12-22. Search extracts from those pages were excluded from the findings."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
