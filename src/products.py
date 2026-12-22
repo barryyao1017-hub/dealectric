@@ -16558,6 +16558,24 @@ PRODUCTS = [
  "ship_notes": ['Free standard U.S. shipping, with estimated delivery in 3–7 business days (read 2026-12-22).', 'Birdfy’s U.S. store excludes Alaska, Hawaii, Guam, Puerto Rico, the U.S. Virgin Islands, Armed Forces Americas, Armed Forces Europe and Armed Forces Pacific. It also excludes P.O. boxes and APO addresses (read 2026-12-22).'],
  "caveats": ['The kit includes a USB-C charging cable. A wall adapter and a de-icer are outside the box contents.', 'The fountain has no backup battery. Birdfy recommends using the bath above 32 °F to keep the water from freezing. The camera is rated for 14–122 °F.', 'The kit is designed for its freestanding stand. Birdfy offers no wall or deck mount for the bath.', 'Birdfy recommends changing the water and cleaning the basin every 2–4 days, deep-cleaning it weekly and wiping the lens occasionally to clear splashes.']},
 
+{"slug": 'allwei-pps2400-400w-solar-kit',
+ "brand": 'ALLWEI',
+ "program": 'goaffpro:allwei',
+ "category": 'solar-kit',
+ "name": 'ALLWEI PPS2400 + 1 × 400 W Solar Kit',
+ "model": 'PPS2400 + 1 × XY-400 Solar Panel',
+ "url": 'https://www.allweipower.com/products/pps2400-portable-power-station-2048wh-2400w?variant=50228973306150',
+ "price": 1279.0,
+ "list_price": 2357.0,
+ "verified": '2026-12-22',
+ "specs": [('Rated battery', '2,048 Wh LiFePO₄, rated for 3,500 cycles to at least 70% capacity'), ('Example runtimes', 'ALLWEI estimates 41 hours for a 35 W camping light and 3 hours for its 520 W refrigerator example. Refrigerator runtime varies with compressor cycling.'), ('Kit price', '$1,279 for the station and one 400 W panel at ALLWEI US on 2026-12-22'), ('Included solar', 'One XY-400 panel rated at 400 W for the 2,048 Wh battery'), ('AC output', '2,400 W continuous total, with a 4,800 W startup peak for 0.2 seconds. Three 120 V AC outlets and one 120 V TT-30R RV outlet.'), ('Solar input', 'Plan for up to 500 W via XT60, 16–60 V open circuit and 10 A, based on ALLWEI’s US FAQ. That leaves 100 W of input headroom above the included panel’s rating.'), ('Battery expansion', 'ALLWEI US sells the compatible 2,048 Wh B200 PRO separately for $599 as of 2026-12-22. One pack brings total capacity to 4,096 Wh, and four bring it to 10,240 Wh.'), ('In the box', 'PPS2400 station, one XY-400 panel, M25 US wall cord, XT60 car charging cable, XT60-to-MC4 solar adapter and user manual'), ('Station weight', 'About 51.8 lb')],
+ "warranty": 'ALLWEI lists three years of standard coverage for the PPS2400 from purchase. A further three years is available with registration and is marked paid in the warranty table. Read 2026-12-22.',
+ "returns": 'ALLWEI allows returns within 30 days of receipt for unused, undamaged items with the original packaging, accessories, proof of purchase and prior return authorization. Buyers pay return shipping for reasons unrelated to product quality. A separate PPS2400 policy allows replacement requests within 90 days of purchase. Read 2026-12-22.',
+ "summary": 'This $1,279 kit combines a 2,048 Wh LiFePO₄ power station, 2,400 W of continuous AC output and one 400 W solar panel. A separately sold $599 B200 PRO doubles rated storage to 4,096 Wh. In a wall-charging test of the PPS2400-3, Battery Skills’ Bernard Ryan reported reaching a full charge in a little over an hour.',
+ "fit": 'It suits RV campers and households that want backup for plug-in essentials and the option to add battery capacity later. Shoppers who want more solar wattage in the box should consider the ALLPOWERS R2500 V2 + SP039 600 W Solar Generator Kit.',
+ "ship_notes": ['ALLWEI typically processes and ships orders in 1–2 business days and quotes 3–7 business days for standard delivery. Read 2026-12-22.', 'Free ground shipping is limited to the contiguous US. Alaska, Hawaii, US territories, PO boxes and APO, FPO or DPO addresses are excluded. Read 2026-12-22.', 'ALLWEI says items in the same order may ship separately and arrive on different days. Read 2026-12-22.'],
+ "caveats": ['ALLWEI’s listing advertises 1,200 W solar input, while its US FAQ and help center specify 500 W. Buyers planning to add panels should check the input rating printed on their station before connecting them.', 'The B200 PRO expansion battery and any additional panels are sold separately.', 'The manual says AC output shuts off at 5% battery remaining and limits UPS bypass to 1,800 W.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
