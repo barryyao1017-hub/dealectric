@@ -16665,6 +16665,23 @@ PRODUCTS = [
  "ship_notes": ['Kiwibit showed Add to Cart on the US listing on 2026-12-22.', 'Kiwibit listed free standard shipping with estimated delivery in 3–7 business days on 2026-12-22.'],
  "caveats": ['Motion-triggered clips require cloud storage to be enabled even with a microSD card installed.']},
 
+{"slug": 'kiwibit-bird-feeder-2-mini-bw514-ai-by-subscription',
+ "brand": 'Kiwibit',
+ "program": 'impact:kiwibit',
+ "category": 'bird-feeder-camera',
+ "name": 'Kiwibit Bird Feeder 2 Mini with Solar Panel (Green, AI by Subscription)',
+ "model": 'BW514, Green, AI by Subscription, US variant 52370986926363',
+ "url": 'https://kiwibit.com/products/bird-feeder-2-mini-with-solar-panel?variant=52370986926363',
+ "price": 109.99,
+ "verified": '2026-12-22',
+ "specs": [('Video', '3840 × 2160 HDR per the US listing. Kiwibit support documents a selectable 60 fps Slow Motion mode.'), ('Solar', 'Built-in 1.8 W panel and 4,500 mAh rechargeable battery'), ('Seed hopper', '0.8 L, two compartments'), ('Automatic bird names', 'Paid plan after the 30-day Premium trial offered when you subscribe')],
+ "warranty": 'One-year limited warranty. Eligible Warranty+ coverage extends to two years.',
+ "returns": 'Unused items in their original packaging can be returned within 30 days of delivery. Kiwibit covers return shipping for defective or damaged items.',
+ "summary": 'A compact solar feeder with a 4K HDR specification and a documented 60 fps recording option.',
+ "fit": 'For a small feeding station where compact size and a selectable motion mode matter.',
+ "ship_notes": ['The Green US variant showed Add to Cart on 2026-12-22. Kiwibit listed free standard shipping with estimated delivery in 3–7 business days.'],
+ "caveats": ['Kiwibit’s model guide documents the Slow Motion selector. The US listing gives the HDR frame dimensions. Choose a model with a published 4K recording preset and frame rate if those details decide your purchase.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
