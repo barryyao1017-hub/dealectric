@@ -16648,6 +16648,23 @@ PRODUCTS = [
  "ship_notes": ['The kit page lists free shipping and dispatch in 1–4 business days. Read 2026-12-22.', "ExxPower's general policy lists 1–2 business days for order processing and 3–7 business days for standard delivery. Free standard shipping is limited to street addresses in the contiguous US. Alaska, Hawaii, international destinations and P.O. boxes are excluded. Read 2026-12-22."],
  "caveats": ['The store identifies the kit as B2, SKU B248105, and the product URL contains B1.', 'The linked B2 Plus manual lists a 300 A battery management system and surge limits of 400 A for 10 seconds and 1,000 A for 1 second. The product page lists a 400 A battery management system and longer surge durations. Both give the whole battery a 200 A continuous rating. Buyers sizing for surge loads should check the limits on the battery label.', 'Carts with 12 V accessories need a compatible voltage reducer. ExxPower lists the reducer as a separate accessory.', 'ExxPower excludes damage from improper mounting, installation or deep discharge from warranty coverage. For warranty repairs, the buyer pays shipping to ExxPower, and ExxPower pays to send the repaired battery back. Read 2026-12-22.']},
 
+{"slug": 'kiwibit-bird-feeder-2-mini-bw514-lifetime-ai-included',
+ "brand": 'Kiwibit',
+ "program": 'impact:kiwibit',
+ "category": 'bird-feeder-camera',
+ "name": 'Kiwibit Bird Feeder 2 Mini 4K with Solar Panel (Lifetime AI Included)',
+ "model": 'BW514, Lifetime AI Included',
+ "url": 'https://kiwibit.com/products/bird-feeder-2-mini-with-solar-panel-lifetime-ai',
+ "price": 159.99,
+ "verified": '2026-12-22',
+ "specs": [('Recorded resolution', '3840 × 2160'), ('Automatic bird names', 'Lifetime FeatherPal included'), ('Solar panel', 'Built-in 1.8 W'), ('Seed hopper', '0.8 L across two compartments'), ('Wi-Fi', '2.4 GHz'), ('Local storage', 'microSD up to 128 GB, card sold separately')],
+ "warranty": 'One-year limited warranty. The listing advertises Warranty+ for up to two years on eligible coverage.',
+ "returns": 'Return unused items in original packaging within 30 days of delivery. The buyer pays return shipping unless the item is defective or damaged.',
+ "summary": 'Compact solar feeder with 4K recording, prepaid automatic bird names and a microSD slot.',
+ "fit": 'A complete kit for a compact wall or pole setup with 2.4 GHz Wi-Fi.',
+ "ship_notes": ['Kiwibit showed Add to Cart on the US listing on 2026-12-22.', 'Kiwibit listed free standard shipping with estimated delivery in 3–7 business days on 2026-12-22.'],
+ "caveats": ['Motion-triggered clips require cloud storage to be enabled even with a microSD card installed.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
