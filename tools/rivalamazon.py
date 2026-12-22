@@ -81,7 +81,7 @@ Return ONLY a JSON object: {{"items": [{{"key": <copied>, "same": "yes" | "no" |
 
 def cmd_judge(argv) -> int:
     f = Path(argv[0])
-    model = argv[argv.index("--model") + 1] if "--model" in argv else "claude-sonnet-5-5"
+    model = argv[argv.index("--model") + 1] if "--model" in argv else "claude-sonnet-5-6"
     data = json.loads(f.read_text())
     rv = RC.rivals()
     todo = [(k, v) for k, v in data.items() if "same" not in v and v.get("title")]

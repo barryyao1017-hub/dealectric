@@ -301,7 +301,7 @@ def act(commit: bool = False) -> dict:
     C.jsave(STATE, st)
     if commit and (out["retired"] or out["seasonal"]):
         msg = (f"pageflow: retire rule ({len(out['retired'])} retired, {len(out['seasonal'])} event pages ended, "
-               f"{len(out['reworks_queued'])} reworks queued)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+               f"{len(out['reworks_queued'])} reworks queued)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n")
         r = subprocess.run(["python3.12", "tools/repolock.py", "run", "pageflow-retire", "--", "sh", "-c",
                             "python3.12 src/build.py > /dev/null && git add -A src docs worker/src growth/stock growth/pageflow/retire.json growth/pageflow/queue.json && git commit -q -m \"$0\"", msg],
                            cwd=ROOT, capture_output=True, text=True)

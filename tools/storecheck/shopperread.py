@@ -1,6 +1,6 @@
 """Shopper-view store read (Barry, 2026-12-05): read each product's store page the way a shopper sees it, not through
 store-specific parsing. Each page is opened in a background tab of the Agent Chrome, pop-ups are cleared the way a
-shopper would close them, and a model (Claude Sonnet 5.5) gets two screenshots of the page plus its visible text and
+shopper would close them, and a model (Claude Sonnet 5.6) gets two screenshots of the page plus its visible text and
 reports what a US shopper ordering this exact item would see: which product it is, the price, list price, automatic
 discounts, availability, the store's own shipping words, and on Amazon who sells it.
 
@@ -44,7 +44,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import codesweep as C  # noqa: E402  (Tab: one background CDP tab of the Agent Chrome)
 import llm  # noqa: E402  (claude -p on plan usage, token use added up)
 
-MODEL = [("claude-sonnet-5-5", None)]   # Barry 12-05: Sonnet 5.5 reads, audited by Fable 5.2
+MODEL = [("claude-sonnet-5-6", None)]   # Barry 12-05: Sonnet reads (5.6 since 12-22), audited by Fable 5.2
 VIEW_W, VIEW_H = 1280, 900
 TEXT_CAP = 16000
 

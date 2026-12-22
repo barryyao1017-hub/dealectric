@@ -115,7 +115,7 @@ def add(commit: bool = False) -> list[str]:
     if due:
         S.save(d)
     if due and commit:
-        msg = "pageflow: seasonal pages " + ", ".join(x["slug"] for x in due) + "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"
+        msg = "pageflow: seasonal pages " + ", ".join(x["slug"] for x in due) + "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
         r = subprocess.run(["python3.12", "tools/repolock.py", "run", "pageflow-seasonal", "--", "sh", "-c",
                             "python3.12 src/build.py > /dev/null && git add -A src docs worker/src growth/stock && git commit -q -m \"$0\"", msg],
                            cwd=ROOT, capture_output=True, text=True)

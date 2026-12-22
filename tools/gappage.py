@@ -31,7 +31,7 @@ import repolock  # noqa: E402  (one build at a time per working tree, DLC-267)
 QUEUE = ROOT / "growth/gapmine/queue.json"
 DRAFTS = ROOT / "growth/gapmine/drafts"
 POOL = ROOT / "growth/gapmine/runs/pool"
-MODEL = "claude-opus-5-5"   # Barry 11-10: research on Opus 5.5 (high effort), no Fable
+MODEL = "claude-opus-5-6"   # Barry 11-10: research on Opus (high effort), no Fable; 5.6 since 12-22
 PAGES_PER_DAY = 10         # Barry 2026-11-06: "at least 10 pages per day" (was 3, plan-usage cap, daily-plan.md conflict 2)
 END_MARK = "# Brands whose own programs declined us"
 
@@ -416,7 +416,7 @@ def commit_local(draft: dict, item: dict, n, new_imgs: list[Path]) -> str:
     what = (f"Gap page G{n} /{draft['slug']}" if n else f"Products for {item.get('brand')}") + \
            (f": {item.get('brand')} brand page ({item.get('lead')})" if item.get("kind") == "brand" else f": {item.get('cluster')} (Claude coverage {item.get('coverage')})")
     msg = (f"{what}\n\nResearched and gated by tools/gappage.py (Claude gap loop, DLC-192); products: "
-           f"{', '.join(p['slug'] for p in draft.get('products') or []) or 'none new'}.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+           f"{', '.join(p['slug'] for p in draft.get('products') or []) or 'none new'}.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n")
     r = sh("git", "commit", "-q", "-m", msg)
     return "committed" if r.returncode == 0 else "commit failed: " + (r.stderr or r.stdout)[-200:]
 
