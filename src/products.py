@@ -16682,6 +16682,23 @@ PRODUCTS = [
  "ship_notes": ['The Green US variant showed Add to Cart on 2026-12-22. Kiwibit listed free standard shipping with estimated delivery in 3–7 business days.'],
  "caveats": ['Kiwibit’s model guide documents the Slow Motion selector. The US listing gives the HDR frame dimensions. Choose a model with a published 4K recording preset and frame rate if those details decide your purchase.']},
 
+{"slug": 'kiwibit-bird-feeder-2-bw512-ai-by-subscription',
+ "brand": 'Kiwibit',
+ "program": 'impact:kiwibit',
+ "category": 'bird-feeder-camera',
+ "name": 'Kiwibit Bird Feeder 2 4K with Solar Roof (AI by Subscription)',
+ "model": 'BW512, AI by Subscription',
+ "url": 'https://kiwibit.com/products/bird-feeder-2-with-solar-panel',
+ "price": 159.99,
+ "verified": '2026-12-22',
+ "specs": [('Solar', 'Built-in 4.4 W solar roof included'), ('Video', '3840 × 2160 with black-and-white infrared night vision'), ('Battery', 'Removable 5,200 mAh battery with USB-C charging'), ('Seed hopper', '1.5 L across two compartments'), ('Wi-Fi', '2.4 GHz'), ('Automatic bird identification', 'Premium subscription after a 30-day trial when you subscribe')],
+ "warranty": 'One-year limited warranty. Warranty+ extends eligible coverage to two years.',
+ "returns": 'Unused items in original packaging within 30 days of delivery. Kiwibit covers return shipping for defective or damaged items.',
+ "summary": 'A 4K feeder with a built-in 4.4 W solar roof and infrared night vision.',
+ "fit": 'Choose the AI by Subscription kit for a lower upfront price if you can use 2.4 GHz Wi-Fi and are comfortable paying separately for automatic species names.',
+ "ship_notes": ['Available in the US on 2026-12-22. Kiwibit listed free standard shipping and estimated delivery in 3–7 business days.'],
+ "caveats": ['Automatic bird identification requires Premium after the trial.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
