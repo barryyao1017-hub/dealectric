@@ -16699,6 +16699,23 @@ PRODUCTS = [
  "ship_notes": ['Available in the US on 2026-12-22. Kiwibit listed free standard shipping and estimated delivery in 3–7 business days.'],
  "caveats": ['Automatic bird identification requires Premium after the trial.']},
 
+{"slug": 'kiwibit-bird-feeder-2-mini-ai-by-subscription',
+ "brand": 'Kiwibit',
+ "program": 'impact:kiwibit',
+ "category": 'bird-feeder-camera',
+ "name": 'Kiwibit Bird Feeder 2 Mini (AI by Subscription, Green)',
+ "model": 'BW514',
+ "url": 'https://kiwibit.com/products/bird-feeder-2-mini-with-solar-panel',
+ "price": 109.99,
+ "verified": '2026-12-22',
+ "specs": [('Video', '3840 × 2160 HDR and a selectable 60 fps Slow Motion mode'), ('Field of view', '132°'), ('Solar charging', 'Built-in 1.8 W panel and 4,500 mAh rechargeable battery'), ('Automatic bird identification', 'Paid plan after the 30-day Premium trial offered when you subscribe')],
+ "warranty": 'One-year limited warranty. Eligible Warranty+ registration extends coverage to two years.',
+ "returns": 'Unused items in original packaging can be returned within 30 days of delivery. Kiwibit covers return shipping for defective or damaged items.',
+ "summary": 'A compact solar feeder with selectable 60 fps recording for watching quick hops around the perch.',
+ "fit": 'For a small feeding area where you mainly want smoother playback of quick movements.',
+ "ship_notes": ['The US store showed Add to Cart for the green AI by Subscription kit and estimated free standard delivery in 3–7 business days, read 2026-12-22.'],
+ "caveats": ['Choosing Slow Motion switches off HDR.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
