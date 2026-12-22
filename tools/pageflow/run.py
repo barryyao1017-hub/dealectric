@@ -40,6 +40,7 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -70,7 +71,19 @@ def say(*a) -> None:
 
 
 def sh(*cmd, timeout: int | None = None) -> subprocess.CompletedProcess:
-    return subprocess.run(list(cmd), cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    """One command in its own process group: on a timeout the whole group ends. subprocess.run ends only the direct child,
+    and on 12-22 a timed-out chats step left its scan driving ChatGPT for another hour."""
+    p = subprocess.Popen(list(cmd), cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
+    try:
+        out, err = p.communicate(timeout=timeout)
+    except BaseException:
+        try:
+            os.killpg(p.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        p.wait()
+        raise
+    return subprocess.CompletedProcess(list(cmd), p.returncode, out, err)
 
 
 def step(name: str, *args, timeout: int | None = None) -> tuple[int, str]:

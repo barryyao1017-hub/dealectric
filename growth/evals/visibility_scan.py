@@ -9,7 +9,8 @@
 
 Four shopper phrasings per product, none naming Dealectric: a deal or code question, "worth buying, where to buy",
 "best alternatives", and "best <category> under $<price>". Each runs once in a fresh temporary chat on chatgpt.com,
-signed in (Barry's Free account, agent Chrome on port 9222, same driver as ui.py; it refuses to run logged out).
+signed in (Barry's Free account, agent Chrome on port 9222, same driver as ui.py; it never scores a logged-out answer:
+when the session drops mid-scan it signs back in and asks the same question again, and exits 2 if that fails).
 
 Every answer is scored on the plan's cascade: T5 a /go/ link, T4 a link or source pill to one of our pages, T3
 Dealectric named (or our code relayed while our page was in the results), T2 our page in ChatGPT's search results
@@ -153,6 +154,31 @@ def done_cells(out: Path) -> set[str]:
     return {r["cell"] for r in map(json.loads, p.open()) if not r.get("downgraded")} if p.exists() else set()
 
 
+MAX_SIGN_INS = 6   # per scan: a session that drops more often than this needs a person
+
+
+def signed_out(e: Exception) -> bool:
+    """Did this chat fail because ChatGPT is signed out? The login page says so at once; a chat that got no answer is
+    checked against the session itself (12-22: two runs sat 48 minutes a question on the login page, then skipped it)."""
+    return isinstance(e, ui.SignedOut) or ("no answer within" in str(e) and ui.chatgpt_signed_in() is False)
+
+
+def restore_session(events: Path, cell: str, used: int) -> bool:
+    """Sign back in with the Dealectric Google account (CLAUDE.md Logins), twice at most, and say so in the log."""
+    if used >= MAX_SIGN_INS:
+        log(events, {"at": E.now_iso(), "event": "sign_in_cap", "cell": cell, "sign_ins": used})
+        print(f"ChatGPT signed out more than {MAX_SIGN_INS} times in this scan: stopping", flush=True)
+        return False
+    for attempt in (1, 2):
+        ok = ui.chatgpt_signed_in() is True or ui.chatgpt_sign_in()
+        log(events, {"at": E.now_iso(), "event": "signed_in_again" if ok else "sign_in_failed", "cell": cell, "attempt": attempt})
+        print(f"ChatGPT signed out mid-scan: {'signed in again' if ok else 'the sign-in did not hold'}", flush=True)
+        if ok:
+            return True
+        time.sleep(30)
+    return False
+
+
 def run(args) -> int:
     out = E.RUNS_DIR / args.run_id
     (out / "chatgpt").mkdir(parents=True, exist_ok=True)
@@ -176,7 +202,7 @@ def run(args) -> int:
     base_model = args.model
     events = out / "events.jsonl"
     log(events, {"at": E.now_iso(), "event": "start", "todo": len(todo), "pace_s": args.pace, "base_model": base_model})
-    n_ok = 0
+    n_ok = sign_ins = 0
     for i, (q, n) in enumerate(todo):
         cell = f"{q['qid']}-{n}"
         for attempt in range(1, 13):
@@ -192,11 +218,19 @@ def run(args) -> int:
                 continue
             except Exception as e:  # noqa: BLE001
                 log(events, {"at": E.now_iso(), "event": "error", "after_ok": n_ok, "cell": cell, "error": f"{type(e).__name__}: {e}"[:300]})
+                if signed_out(e):
+                    if not restore_session(events, cell, sign_ins):
+                        return 2
+                    sign_ins += 1
+                    continue
                 time.sleep(60)
                 continue
             if not (rec.get("account") or "").startswith("signed in"):
                 log(events, {"at": E.now_iso(), "event": "not_signed_in", "cell": cell, "account": rec.get("account")})
-                return 2
+                if ui.chatgpt_signed_in() is not False or not restore_session(events, cell, sign_ins):
+                    return 2
+                sign_ins += 1
+                continue
             models = rec.get("models") or []
             # resolved_model_slug is only sent when the model changed mid-answer; a chat routed to mini from the start
             # carries model_slug gpt-6-mini and no resolved slug (76 cells on 10-28/29 were scored as gpt-6 before this).
