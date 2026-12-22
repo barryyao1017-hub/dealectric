@@ -16871,6 +16871,23 @@ PRODUCTS = [
  "ship_notes": ['EVIQO showed the standard-warranty variant available, with free shipping and dispatch in 1–2 business days on 2026-12-22.'],
  "caveats": ['The advertised sale puts the hardware below $500. Installation is separate.']},
 
+{"slug": 'eviqo-evipower-gen-2-j1772-48a-factory-hardwired',
+ "brand": 'EVIQO',
+ "program": 'impact:eviqo',
+ "category": 'ev-charger',
+ "name": 'EVIQO EVIPOWER Gen 2 Factory-Hardwired 48 A EV Charger, J1772',
+ "model": 'Factory-hardwired J1772, standard US variant 49966442479929',
+ "url": 'https://eviqo.io/products/eviqo-level-2-ev-charger-hardwire-version-240v-48-amp-home-charging-station-25-cable-40-input-cable',
+ "price": 400.99,
+ "verified": '2026-12-22',
+ "specs": [('Continuous charging', '48 A at 240 V by default on a dedicated 60 A circuit'), ('Installation', 'Factory-hardwired, with installation by a licensed electrician'), ('Vehicle connector and cable', 'SAE J1772, 25 ft vehicle cable'), ('Scheduling', 'EVIQO app over 2.4 GHz Wi-Fi')],
+ "warranty": '3 years with the standard US variant, per EVIQO.',
+ "returns": '30-day returns advertised by EVIQO.',
+ "summary": 'A factory-hardwired EVIPOWER with a preset 48 A limit and a 25 ft J1772 cable.',
+ "fit": 'For a J1772 vehicle that accepts 48 A AC and a home with room for a dedicated 60 A circuit.',
+ "ship_notes": ['EVIQO’s US product page showed the standard variant available to order and advertised dispatch in 1–2 business days on 2026-12-22.'],
+ "caveats": ['The US offer was under $500 at the sale price. EVIQO displayed a $510.00 regular price on 2026-12-22.', 'Professional installation is separate.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
