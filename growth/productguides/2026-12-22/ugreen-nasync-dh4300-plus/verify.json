@@ -1,0 +1,65 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The specifications above give a lower capacity ceiling and omit RAID 6 and RAID 10.",
+   "issue": "The product-page specifications referenced by this sentence were not supplied. UGREEN’s US specifications list 128 TB raw, RAID 6 and RAID 10.",
+   "fix": "cut",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage"
+  },
+  {
+   "sentence": "UGREEN’s file system guide says the Snapshot app protects folders on Btrfs volumes.",
+   "issue": "The file system guide confirms Btrfs snapshot support. UGREEN’s separate Snapshot User Guide identifies the app and the folders it can protect.",
+   "fix": "UGREEN’s Snapshot User Guide says the app can take snapshots of shared and personal folders on Btrfs volumes. Cite https://support.ugnas.com/detail/article/en-US/654.",
+   "url": "https://support.ugnas.com/detail/article/en-US/662"
+  },
+  {
+   "sentence": "UGREEN documents running Plex in Docker and recommends Direct Play on the DH4300 Plus.",
+   "issue": "The cited Plex setup guide confirms Docker support on this model. The model-specific recommendation to favor direct playback appears in the DH4300 Plus product FAQ.",
+   "fix": "UGREEN’s Plex guide documents running Plex in Docker on the DH4300 Plus. The product FAQ recommends planning around direct playback. Cite both the Plex guide and https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage.",
+   "url": "https://ai.ugreen.com/blogs/how-to/best-nas-for-plex-setup"
+  },
+  {
+   "sentence": "For a TV connected directly to the NAS, UGREEN documents local HDMI playback through its Theater app.",
+   "issue": "The cited product FAQ confirms local HDMI playback but does not name Theater. UGREEN’s October 2026 update notes explicitly document access to Theater through HDMI Desktop.",
+   "fix": "UGREEN’s October 2026 update notes say Theater is accessible through HDMI Desktop on a display connected directly to the NAS. Cite https://support.ugnas.com/detail/article/en-US/963.",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage"
+  },
+  {
+   "sentence": "Techtest reported converting one 4K Blu-ray in real time after enabling hardware transcoding in Jellyfin.",
+   "issue": "The cited review describes real-time 4K Blu-ray conversion and confirms that Jellyfin uses the video processor with hardware transcoding enabled. It does not specify a sample count. The reviewer’s later comparison identifies a 4K Blu-ray source used in the test.",
+   "fix": "Techtest reported that Jellyfin could transcode 4K Blu-ray video in real time with hardware transcoding enabled.",
+   "url": "https://techtest.org/das-ugreen-nasync-dh4300-plus-im-test-wie-gut-ist-der-rk3588c/"
+  },
+  {
+   "sentence": "The reviewer used one regular drive bay for read caching or two for read/write caching, so weigh that measured write gain against the bays you want for storage.",
+   "issue": "The reviewer describes single-SSD read caching as a configuration option. The reported cache benchmark used two SATA SSDs for read/write caching.",
+   "fix": "The NAS can use one drive bay for a SATA SSD read cache or two for a read/write cache. The measured write gain came from the two-bay setup.",
+   "url": "https://www.ct.nl/reviews/ugreen-dh4300-plus-review/"
+  },
+  {
+   "sentence": "UGREEN’s manual lists an Ethernet cable, power cord and adapter, mounting screws, a screwdriver, a manual and a warranty card with the enclosure.",
+   "issue": "The manual’s package list also includes an HDMI cable. B&H adds the cable length.",
+   "fix": "UGREEN’s manual lists Ethernet and HDMI cables, a power cord and adapter, mounting screws, a screwdriver, a manual and a warranty card with the enclosure.",
+   "url": "https://files.bbystatic.com/75Dy%2BVFpqBeM6LnfKawqyw%3D%3D/681ace5f-b31e-462b-a154-6713d07513be.pdf#page=1"
+  },
+  {
+   "sentence": "UGREEN asks for proof of purchase, a defect description and the serial number where applicable, and may request photos or video and inspect the returned unit before repair or replacement.",
+   "issue": "The warranty policy lists photos or video as claim documentation when damage is visible.",
+   "fix": "UGREEN asks for proof of purchase, a defect description, the serial number if applicable, and photos or video if damage is visible. It may require the unit to be returned for inspection before processing a repair or replacement.",
+   "url": "https://ai.ugreen.com/pages/warranty"
+  },
+  {
+   "sentence": "Tom’s Hardware reported that DSM 7.3 restored third-party SATA drive installation and pool creation on the model, while M.2 storage pools still require compatible Synology SSDs.",
+   "issue": "Tom’s Hardware reports the change for the 2025 Plus series and describes the M.2 restriction in terms of the official compatibility list. Synology’s DS425+ specifications use the more precise requirement of Synology-verified SSDs.",
+   "fix": "Tom’s Hardware reported that DSM 7.3 restored storage-pool creation with third-party hard drives and 2.5-inch SATA SSDs on 2025 DiskStation Plus models, including the DS425+. Synology’s DS425+ specifications say that M.2 storage pools require Synology-verified SSDs.",
+   "url": "https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update"
+  },
+  {
+   "sentence": "The manual documents browser access using the NAS’s IP address and a local NAS account.",
+   "issue": "No fetched page text was provided to verify that the manual documents direct browser login using the NAS’s IP address and a local NAS account.",
+   "fix": "cut",
+   "url": "https://storage.googleapis.com/guides.broadbandbuyer.com/UGREEN/DH4300-Plus-User-Manual.pdf#page=4"
+  }
+ ]
+}

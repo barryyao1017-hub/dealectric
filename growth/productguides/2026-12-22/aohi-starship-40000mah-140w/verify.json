@@ -1,0 +1,77 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The approval route described in this page’s airline spec is consistent with current FAA PackSafe guidance, which also allows carriers to impose tighter limits.",
+   "issue": "FAA PackSafe states the approval rule, but the product page’s airline spec was not supplied for comparison.",
+   "fix": "FAA PackSafe says passengers may carry up to two 101–160 Wh spare lithium-ion batteries or power banks in carry-on baggage with airline approval. Carriers may impose tighter limits.",
+   "url": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries"
+  },
+  {
+   "sentence": "From January 1, 2027, IATA’s 68th-edition Dangerous Goods Regulations bar power banks over 100 Wh on flights applying those rules, even with prior carrier approval.",
+   "issue": "The cited provision specifically applies to power banks containing lithium-ion batteries. The sentence omits that qualifier.",
+   "fix": "From January 1, 2027, IATA’s 68th-edition Dangerous Goods Regulations bar passengers and crew from carrying lithium-ion power banks over 100 Wh on flights applying those rules, even with prior carrier approval.",
+   "url": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-en-significant-changes.pdf"
+  },
+  {
+   "sentence": "ChargerLAB’s sample was marked 146 Wh, as shown in this page’s capacity spec, and both ratings exceed 100 Wh.",
+   "issue": "ChargerLAB supports the 146 Wh rating on its sample. The separate product page capacity spec was not supplied for comparison.",
+   "fix": "ChargerLAB’s sample was marked 146 Wh. Both that rating and AOHi’s listed 144 Wh exceed 100 Wh.",
+   "url": "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2/"
+  },
+  {
+   "sentence": "The lab also saw output power drop once the bank fell below 10% charge and included energy from that lower-power portion in its totals.",
+   "issue": "ChargerLAB describes a below-10% output limit and says it counted the remaining discharge energy. Its description gives 45 W for that final portion and does not establish a lower-power phase for every load cited, including the nominal 45 W run.",
+   "fix": "ChargerLAB says the bank limits output below 10% charge and that its discharge totals include energy delivered during the final portion.",
+   "url": "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2/"
+  },
+  {
+   "sentence": "On a maker-supplied unit, Parka Blogs found that a laptop requiring at least 80 W stopped charging when a second device was connected, while its other tested computers accepted about 60 W.",
+   "issue": "The reviewer says the 80 W laptop could not charge while another device was charging. The review does not say the laptop was already charging and then stopped when the second device was connected.",
+   "fix": "On an AOHi-supplied unit, Parka Blogs found that a laptop requiring at least 80 W would not charge while another device was charging. The reviewer’s MacBook Pro, another Windows laptop and a Windows tablet could charge at about 60 W.",
+   "url": "https://www.parkablogs.com/content/aohi-starship-40000-mah-power-bank"
+  },
+  {
+   "sentence": "With a 140 W wall adapter, the lab logged more than 130 W for the first 47 minutes, and the display reached 50% in 32 minutes.",
+   "issue": "ChargerLAB reports the power and timing figures, but does not identify the bank’s display as the source of its 50% reading.",
+   "fix": "Using a 140 W wall adapter, ChargerLAB logged input above 130 W for the first 47 minutes and reported that the bank reached 50% charge after 32 minutes.",
+   "url": "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2/"
+  },
+  {
+   "sentence": "AndroPlus found that station mode started automatically when a wall charger and devices were connected, with no app or account needed in that setup.",
+   "issue": "AndroPlus confirms automatic switching when input and output are active. The review does not address app or account requirements.",
+   "fix": "AndroPlus reported that the bank switched automatically to charging-station mode when it received input power while supplying power to attached devices.",
+   "url": "https://androplus.jp/entry/aohi-the-future-starship-review/"
+  },
+  {
+   "sentence": "AndroPlus also saw output continue after it unplugged the adapter, with the switchover time unmeasured.",
+   "issue": "AndroPlus reports that output continues when input power is interrupted. It does not say the reviewer physically unplugged the adapter or provide a measured switchover time.",
+   "fix": "AndroPlus reported that output continued when input power was interrupted. The review gives no measured switchover time.",
+   "url": "https://androplus.jp/entry/aohi-the-future-starship-review/"
+  },
+  {
+   "sentence": "The page’s capacity caveat describes a Trustpilot backer’s figure as a measurement.",
+   "issue": "The product page’s capacity caveat was not supplied. The Trustpilot post attributes the 25,000 mAh figure to AOHi and gives no measurement procedure. The next guide sentence already conveys that attribution.",
+   "fix": "cut",
+   "url": "https://www.trustpilot.com/review/iaohi.com"
+  },
+  {
+   "sentence": "UGREEN caps recharge input at 65 W, so allow more time at the wall if you choose it for its lower weight and two-port output.",
+   "issue": "UGREEN confirms the 65 W input ceiling. Peak input alone does not establish a longer full-recharge time, since battery capacity and charging taper also affect the result.",
+   "fix": "UGREEN lists a maximum recharge input of 65 W through either USB-C port.",
+   "url": "https://uk.ugreen.com/products/ugreen-nexode-power-bank-25000mah-200w?variant=49035075027250"
+  },
+  {
+   "sentence": "The page’s three-port power figure comes from a plugged-in ChargerLAB test that measured 134.94 W at the bank’s input and 57.48 W, 33.89 W and 13.39 W at the three outputs.",
+   "issue": "ChargerLAB confirms the plugged-in readings and reports different readings in its separate three-port test. The supplied text does not establish which test the product page used.",
+   "fix": "In ChargerLAB’s plugged-in test, the bank drew 134.94 W and delivered 57.48 W on USB-C2, 33.89 W on USB-C3 and 13.39 W on USB-A.",
+   "url": "https://www.chargerlab.com/review-of-aohi-starship-40000mah-140w-power-bank-2/"
+  },
+  {
+   "sentence": "One Trendyol buyer reported a 61 W peak followed by a sharp drop after about ten minutes as the bank grew hot, with the adapter and cable unspecified.",
+   "issue": "The fetched Trendyol page shows a proxy connection error, so the buyer’s report and equipment details remain unverified.",
+   "fix": "cut",
+   "url": "https://www.trendyol.com/aohi/starship-40-000-mah-140w-powerbank-dijital-gostergeli-2si1-arada-tasinabilir-sarj-istasyonu-p-934129208"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "sections": [
+  {
+   "h": "How the DS124 measured in independent tests",
+   "p": [
+    "Prüfmagazin measured 108 MB/s reading and 96 MB/s writing a single 10.4 GB file over wired Gigabit Ethernet in its September 2026 test. In an undated Testberichte.de reader test, Robby Ventura measured about 100 MB/s writing a 70 GB file to an encrypted share over Gigabit Ethernet, with 35% CPU and 29% memory utilization.",
+    "Ventura measured 60 MB/s from an external USB SSD to the internal SSD and 113 MB/s in the reverse direction. That reader test leaves the external SSD model unspecified, so the two results describe transfers with that particular setup.",
+    "Ventura also reported a 3.5 W reading with a 4 TB Samsung SSD installed, with the meter and workload unspecified. Synology’s general power-test guide specifies a HAT5300-12T for systems that accept 3.5-inch drives and averages readings over one minute with a Chroma 66205 meter. The difference in test setups limits what the SSD reading can tell you about your own installation."
+   ]
+  },
+  {
+   "h": "Setting up the DS124 for offsite backup and recovery",
+   "p": [
+    "Synology’s remote backup guide says to install Hyper Backup Vault on the DS124 and create the task in Hyper Backup on your main NAS. The guide calls for the version of Vault on the receiver to match or be newer than Hyper Backup on the source. If you already have a multi-version archive, Synology’s relinking guide says to use the same task type, select the destination containing the archive, and authenticate as the owner of the .hbk file.",
+    "Synology requires the source NAS to support the Entire System task before it can send that kind of archive. Its recovery guide says an entire-system archive can be restored to the original source model or its successor, so check which replacement you could use even if the archive lives on a DS124. Synology also requires more drive capacity in the recovery NAS than in the backed-up NAS and says a full restore overwrites existing data on the recovery destination.",
+    "Tailscale’s Synology guide gives you a way to connect the two sites without opening inbound router ports. It calls for the current package from Tailscale’s own package server and a tailnet sign-in. If Hyper Backup on a DSM 7 source NAS initiates the connection, follow Tailscale’s additional instructions for outbound access from NAS apps.",
+    "One r/synology owner ran that setup at a relative’s home with a 16 TB Seagate IronWolf. They reported some incremental jobs lasting eight to ten hours or longer, with version cleanup adding disk activity, and found the noise disruptive in the living room. The owner supplied no throughput or sound measurements, so use the wired test results for local file transfers and plan remote backup time around the connection between the two homes. For unattended use, Synology says you can enable automatic restart after an outage in Control Panel under Hardware & Power, General, then Power Recovery."
+   ]
+  },
+  {
+   "h": "What to buy and how to install a drive",
+   "p": [
+    "Synology lists the enclosure, accessory pack, 36 W power adapter, Ethernet cable, and quick installation guide in the box. Its hardware documentation shows that a 3.5-inch SATA hard drive fits directly and specifies a separately sold Type C holder for a 2.5-inch SATA SSD. Synology marks the bay as non-hot-swappable, so plan to shut the unit down before changing drives.",
+    "The 108 TB figure in Synology’s specifications refers to the maximum size of a single DSM volume. For a drive purchase, check the exact model and firmware against the DS124 compatibility list. Synology lists its 24 TB HAT5320-24T at firmware 1401 and the 4 TB Seagate IronWolf ST4000VN006-3CW104 and 16 TB IronWolf ST16000VN001-2YU101 at firmware SC60. Usable space depends on the installed disk, filesystem, and metadata, and Synology limits support for unlisted drives.",
+    "Synology’s manual says to connect the DS124 by Ethernet and open Web Assistant in a browser on the same local network. Web Assistant uses the internet to download DSM, and a fresh installation can erase the drive, so back up its contents before reusing it. Stiftung Warentest found that local use required no online account, while Synology’s documentation says its optional QuickConnect service uses a Synology Account."
+   ]
+  },
+  {
+   "h": "What owners report about setup, slowdowns, and fan alerts",
+   "p": [
+    "Two verified LDLC buyers, ClaudeP and ManuelR, described installation as easy. One B&H owner reported an easy setup with an existing 8 TB drive and left the model unspecified, while one verified LDLC buyer said their 1 TB Seagate ST1000DM03 failed to work and gave no diagnostic result. One Coolblue buyer moved a drive from a DS118, accepted DSM’s Migrate prompt, and reported getting their setup running in about 20 minutes.",
+    "One r/synology owner said a disk check and a USB transfer made DSM hard to use with a 2 TB HGST drive that had nearly 82,000 operating hours, then reported usable performance under heavy disk activity after replacing it. A separate owner running Synology Drive Server and Tailscale saw only a marginal improvement in high disk wait times after moving from an SMR drive to a CMR IronWolf. That thread left the cause unresolved.",
+    "Two DS124 owners in one r/synology thread reported fan-stop warnings, including alerts in Full-Speed mode. One said switching to Cool mode appeared to stop the alerts at the time. An owner in the same thread reported that reseating the connector helped briefly, Synology sent a replacement fan, and the warnings had stopped by their follow-up. The posts establish neither a firmware cause nor a service turnaround time."
+   ]
+  },
+  {
+   "h": "How the DS124 warranty works",
+   "p": [
+    "Synology lists a two-year limited hardware warranty for the DS124. Its US warranty terms use a valid receipt or invoice to establish the start date and fall back to the manufacturing date when proof of purchase is unavailable. After verifying a claim, Synology can provide technical support, repair, or replacement, and the warranty excludes data recovery.",
+    "Synology’s US Extended Warranty Plus terms offer two additional years for four years of hardware coverage in total. The US terms call for activation within 90 days of purchase and offer advance replacement subject to the service terms."
+   ]
+  },
+  {
+   "h": "Time Machine, direct playback, and DSM packages",
+   "p": [
+    "Synology’s Time Machine guide calls for an SMB shared folder, a DSM user with read and write access, and a quota to limit how much space the Mac can use. You then select the share in Time Machine. One verified Galaxus buyer reported using the DS124 this way to replace an Apple Time Capsule and described it as quiet.",
+    "One Tweakers owner reported streaming 4K files successfully to VLC on a Google TV Streamer. That report describes direct playback and leaves the bitrate and server-side transcoding performance untested.",
+    "Synology lists the DS124 for Container Manager, and B&H identifies its onboard memory as fixed, so weigh container workloads against the memory already in the unit. If you need Active Backup for Business for PCs or virtual machines, Synology lists the DS224+ for the server package and leaves the DS124 off the supported-model list."
+   ]
+  },
+  {
+   "h": "DS124 vs. DS223j, DS223, and QNAP TS-133",
+   "p": [
+    "Synology’s DS223j has a second bay and supports RAID 1 or Synology Hybrid RAID, so you can mirror the remote copy across two drives. Synology also lists it for Hyper Backup Vault, making it the closest option here if mirroring is the deciding feature.",
+    "Synology’s DS223 also supports two-drive mirroring and Hyper Backup Vault. Its specifications list 2 GB of RAM, three USB 3.2 Gen 1 ports, and a physical USB copy button. The additional memory and USB controls are reasons to consider it if the remote NAS will also run DSM apps or handle regular USB transfers.",
+    "QNAP lists 2 GB of fixed RAM, one USB 3.2 Gen 1 port, and one USB 2.0 port for the TS-133. QNAP documents receiving Synology Hyper Backup data through the rsync server in Hybrid Backup Sync 3. For Synology’s Entire System task, the documented destinations are a Synology NAS running Vault or an eligible Synology C2 plan, so the task type decides whether the QNAP fits."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Wired single-file read and write measurements, Prüfmagazin test 2609000897",
+   "url": "https://pruefmagazin.de/synology-diskstation-ds124-1-bay-nas/"
+  },
+  {
+   "claim": "Encrypted-share write speed, system utilization, USB transfer speeds, and SSD power reading, Robby Ventura’s Testberichte.de reader test",
+   "url": "https://www.testberichte.de/p/synology-tests/diskstation-ds124-testbericht.html"
+  },
+  {
+   "claim": "General power-test drive, meter, and averaging period, Synology Knowledge Center",
+   "url": "https://kb.synology.com/en-global/DSM/tutorial/How_is_power_consumption_tested_on_Synology_devices"
+  },
+  {
+   "claim": "Remote Hyper Backup setup and Vault version requirements, Synology Knowledge Center",
+   "url": "https://kb.synology.com/en-id/DSM/tutorial/How_to_back_up_your_data_to_a_remote_Synology_NAS_or_file_server_with_Hyper_Backup"
+  },
+  {
+   "claim": "Relinking a task to an existing multi-version archive, Synology Knowledge Center",
+   "url": "https://kb.synology.com/en-ro/DSM/tutorial/How_to_relink_to_existing_backup_tasks_of_Hyper_Backup"
+  },
+  {
+   "claim": "Entire System source eligibility, supported backup destinations, and recovery model requirements, Synology Knowledge Center",
+   "url": "https://kb.synology.com/index.php/en-us/DSM/help/HyperBackup/entire_system_backup?version=7"
+  },
+  {
+   "claim": "Entire-system restoration capacity and data overwrite requirements, Synology Knowledge Center",
+   "url": "https://kb.synology.com/index.php/en-global/DSM/help/HyperBackup/restore"
+  },
+  {
+   "claim": "Synology package installation, tailnet sign-in, and DSM 7 outbound access, Tailscale Docs",
+   "url": "https://tailscale.com/docs/integrations/synology"
+  },
+  {
+   "claim": "One relative’s-home backup installation, incremental job duration, version cleanup, and perceived noise, r/synology owner report",
+   "url": "https://www.reddit.com/r/synology/comments/1q328b9/how_to_manage_the_noisy_ds124_offsite_backup_and/"
+  },
+  {
+   "claim": "Automatic restart when power returns, Synology Knowledge Center",
+   "url": "https://kb.synology.com/en-ph/DSM/help/DSM/AdminCenter/system_hardware_general?version=7"
+  },
+  {
+   "claim": "Package contents, SATA drive mounting, bay specifications, volume size limit, and standard warranty length, Synology US DS124 specifications",
+   "url": "https://www.synology.com/en-us/products/DS124?tab=specs"
+  },
+  {
+   "claim": "Validated 24 TB drive and firmware, Synology DS124 compatibility list",
+   "url": "https://www.synology.com/en-global/compatibility?category=hdds_no_ssd_trim&model=DS124&search_by=drives"
+  },
+  {
+   "claim": "Validated third-party IronWolf models, firmware, and unlisted-drive support terms, Synology US DS124 compatibility list",
+   "url": "https://www.synology.com/en-us/compatibility?category=hdds_no_ssd_trim&display_brand=other&model=DS124&search_by=drives"
+  },
+  {
+   "claim": "Drive installation and reused-drive erasure precautions, Synology DS124 Product Manual",
+   "url": "https://kb.synology.com/en-global/HIGs/DS124_HIG/2"
+  },
+  {
+   "claim": "Browser-based DSM installation and internet download, Synology DS124 Product Manual",
+   "url": "https://kb.synology.com/en-us/HIGs/DS124_HIG/3"
+  },
+  {
+   "claim": "Local use without an online account, Stiftung Warentest DS124 test",
+   "url": "https://www.test.de/nas-systeme-im-test-5463733-detail/310000030640!02/"
+  },
+  {
+   "claim": "Optional QuickConnect setup and Synology Account requirement, Synology Knowledge Center",
+   "url": "https://kb.synology.com/en-sg/DSM/help/DSM/AdminCenter/connection_quickconnect"
+  },
+  {
+   "claim": "Easy setup and one unsuccessful attempt to reuse a specific Seagate drive, verified LDLC buyer reviews",
+   "url": "https://www.ldlc.com/en/product/PB00564622.html"
+  },
+  {
+   "claim": "Fixed onboard memory and one successful setup with an existing 8 TB drive, B&H specifications and Warren’s review",
+   "url": "https://www.bhphotovideo.com/c/product/1781610-REG/synology_1_bay_diskstation_ds124.html/overview"
+  },
+  {
+   "claim": "One drive migration from a DS118, Coolblue buyer review",
+   "url": "https://www.coolblue.de/en/product/934567/synology-ds124.html"
+  },
+  {
+   "claim": "DSM responsiveness during disk activity before and after replacing an old HGST drive, r/synology owner report",
+   "url": "https://www.reddit.com/r/synology/comments/1rk7f26/ds124_chugging_while_doing_anything_that_requires/"
+  },
+  {
+   "claim": "Persistent high I/O wait after a drive change, r/synology owner report",
+   "url": "https://www.reddit.com/r/synology/comments/1iq8hwc/really_high_io_wait_on_ds124_even_with_ironwolf/"
+  },
+  {
+   "claim": "Two owners’ fan-stop warnings, fan mode, and one replacement fan, r/synology owner thread",
+   "url": "https://www.reddit.com/r/synology/comments/18ye97o/synology_tells_me_the_fan_stops_working_while_it/"
+  },
+  {
+   "claim": "Proof of purchase, claim remedies, and data recovery exclusion, Synology US Limited Product Warranty",
+   "url": "https://www.synology.com/en-us/company/legal/warranty"
+  },
+  {
+   "claim": "Extended hardware coverage, activation deadline, and advance replacement terms, Synology US Extended Warranty Plus",
+   "url": "https://www.synology.com/en-us/dsm/solution/extended-warranty-plus"
+  },
+  {
+   "claim": "Time Machine setup over SMB, permissions, and quota, Synology Knowledge Center",
+   "url": "https://kb.synology.com/en-ca/DSM/tutorial/How_to_back_up_files_from_Mac_to_Synology_NAS_with_Time_Machine"
+  },
+  {
+   "claim": "Time Capsule replacement and perceived noise, philipp’s verified Galaxus review",
+   "url": "https://www.galaxus.de/de/productrating/ersatz-fuer-apple-time-capsule-backup-9807277"
+  },
+  {
+   "claim": "4K playback in VLC on a Google TV Streamer, Michster’s Tweakers review",
+   "url": "https://tweakers.net/productreview/370330/synology-diskstation-ds124-zonder-harde-schijf.html"
+  },
+  {
+   "claim": "DS124 support for Container Manager, Synology package compatibility list",
+   "url": "https://www.synology.com/en-global/dsm/packages/ContainerManager?os_ver=7.4&search=docker"
+  },
+  {
+   "claim": "Supported Active Backup for Business server models, Synology package compatibility list",
+   "url": "https://www.synology.com/en-id/dsm/packages/ActiveBackup"
+  },
+  {
+   "claim": "DS223j drive bays and mirroring options, Synology DS223j product documentation",
+   "url": "https://www.synology.com/en-us/products/DS223j"
+  },
+  {
+   "claim": "DS223 drive mirroring, memory, USB ports, and copy button, Synology DS223 specifications",
+   "url": "https://www.synology.com/en-us/products/DS223?tab=specs"
+  },
+  {
+   "claim": "Hyper Backup Vault support for the DS124 and Synology rivals, Synology package compatibility list",
+   "url": "https://www.synology.com/en-nz/dsm/packages/HyperBackupVault?os_ver=7.4"
+  },
+  {
+   "claim": "TS-133 memory and USB ports, QNAP hardware specifications",
+   "url": "https://www.qnap.com/en-us/product/ts-133/specs/hardware"
+  },
+  {
+   "claim": "Receiving Synology Hyper Backup jobs through the Hybrid Backup Sync 3 rsync server, QNAP support FAQ",
+   "url": "https://www.qnap.com/en-us/how-to/faq/article/how-can-i-back-up-data-from-a-synology-nas-to-a-qnap-nas-via-rysnc"
+  }
+ ]
+}

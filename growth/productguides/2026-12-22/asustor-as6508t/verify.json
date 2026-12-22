@@ -1,0 +1,53 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "For encrypted Mac copies, Cachem’s Fx recorded a peak write speed of 105 MB/s over one 10GbE link using three IronWolf Pro drives in Btrfs RAID 5 with an SSD cache.",
+   "issue": "Cachem reported average transfer rates for its copy tests and said encrypted writes stayed at or below 105 MB/s. The review gives no instantaneous peak measurement.",
+   "fix": "Cachem’s Fx reported that encrypted macOS writes stayed at or below 105 MB/s in file-copy tests over one 10GbE link, using three IronWolf Pro drives in Btrfs RAID 5 with an SSD cache.",
+   "url": "https://www.cachem.fr/nas-test-asustor-as6508t/"
+  },
+  {
+   "sentence": "Discussions on the Plex forums describe 4K Direct Play on compatible clients and explain how subtitles that need to be burned into the picture can trigger a video transcode.",
+   "issue": "The cited “Best NAS Device for Media Server” thread omits 4K Direct Play. The separate subtitle thread supports the burn-in claim, and Plex’s Smart TV support documentation confirms 4K Direct Play on compatible devices.",
+   "fix": "Plex documents 4K Direct Play on compatible clients. Subtitles that need to be burned into the picture require a video transcode.",
+   "url": "https://support.plex.tv/articles/203810286-what-media-formats-are-supported/"
+  },
+  {
+   "sentence": "Zebulon also found that Storage Manager blocked RAID-level migration until the cache was removed, after which it could be recreated.",
+   "issue": "The wording ties cache recreation to its removal. Zebulon specifies that the migration must finish before the cache is recreated.",
+   "fix": "Zebulon found that Storage Manager blocked RAID-level migration while the volume’s SSD cache was active. The cache had to be removed before migration and could be recreated once migration finished.",
+   "url": "https://www.zebulon.fr/dossiers/tests-materiels/test-du-nas-lockerstor-8-as6508t.html"
+  },
+  {
+   "sentence": "The page’s drive-bay specification needs a clarification for the Xpanstor 4.",
+   "issue": "This is an editorial note about the product page. The installation guide supports the expansion details in the following sentence.",
+   "fix": "cut",
+   "url": "https://downloadgb.asustor.com/download/docs/QIG/AS5004U/ASUSTOR_AS5004U_QIG_ENU_4.20607.pdf#page=13"
+  },
+  {
+   "sentence": "Asustor’s AS5004U installation guide lists the AS65 series for two simultaneous USB expansion enclosures, giving the AS6508T 12 SATA bays with one AS5004U and 16 with two.",
+   "issue": "The bay counts are correct. The sentence omits the software requirement and the RAID restriction. Asustor’s Xpanstor 4 specifications list ADM 4.2.4 or later and say that expansion drives cannot join the same RAID array as drives inside the NAS.",
+   "fix": "On ADM 4.2.4 or later, the AS6508T supports up to two four-bay Xpanstor 4 AS5004U USB enclosures, for 12 total SATA bays with one or 16 with two. Expansion drives use RAID arrays separate from the NAS’s internal drives.",
+   "url": "https://www.asustor.com/en/product/AS5004U_belonging?tab=3"
+  },
+  {
+   "sentence": "Asustor Support recommends backing up before moving an existing disk set, checking that the destination is compatible and has enough bays, and placing a drive in bay 1.",
+   "issue": "Asustor recommends a backup and requires enough bays on a compatible destination and a drive in bay 1. The sentence presents these requirements as recommendations.",
+   "fix": "Asustor Support recommends backing up before moving an existing disk set. The destination NAS must be compatible, have enough bays for the source drives, and have a drive installed in bay 1.",
+   "url": "https://support.asustor.com/knowledgebase.php?article=129"
+  },
+  {
+   "sentence": "IT Pro documented scheduled Btrfs volume snapshots as often as every five minutes and restored individual files or folders through File Explorer.",
+   "issue": "IT Pro describes individual file and folder restoration as a feature. The review does not report performing a snapshot restore.",
+   "fix": "IT Pro reported that Btrfs volume snapshots can run as often as every five minutes and that File Explorer lets users browse snapshots and restore individual files or folders.",
+   "url": "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy"
+  },
+  {
+   "sentence": "If that channel is unavailable, the sheet directs buyers to Asustor Technical Support for an international return authorization and says handling, two-way freight and import charges can apply.",
+   "issue": "The warranty sheet says customers using international RMA will be charged handling fees and all costs incurred. The wording understates that obligation.",
+   "fix": "If the original seller or distributor is unavailable, buyers may contact Asustor Technical Support for international RMA service. The customer pays handling fees and any costs incurred, including round-trip freight, duties, taxes and brokerage fees.",
+   "url": "https://m.media-amazon.com/images/I/71UP9Z0GYJS.pdf#page=2"
+  }
+ ]
+}

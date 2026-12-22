@@ -1,0 +1,405 @@
+{
+ "product": "3DMakerpro Moose 3D Scanner",
+ "findings": [
+  {
+   "topic": "How the lab tested the Moose",
+   "claim": "Thomas P. Kersten, Malte Marsmann and Heinz-J\u00fcrgen Przybilla published their comparison on July 22, 2026. They scanned the objects with the Moose in March 2025 using the supplied calibration file, handheld EasyScan, geometry tracking and Fine mode. They took multiple passes and compared best-fit meshes with a ZEISS ATOS 5 reference. They found TableScan impractical for larger objects because it limited the number of scans and was more susceptible to alignment errors.",
+   "kind": "measured",
+   "source": "Kersten et al., ISPRS Archives, HafenCity University Hamburg",
+   "url": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Printed parts and local error",
+   "claim": "In the July 22, 2026 ISPRS paper, the Moose's mesh of a 100 \u00d7 100 \u00d7 100 mm PLA staircase with five 20 mm steps averaged +0.09 mm against the ZEISS reference, with local deviations from \u22120.55 to +0.81 mm. The Moose and MetroX both had a 0.10 mm standard deviation, but the MetroX's deviations spanned 8.04 mm versus 1.36 mm on the Moose.",
+   "kind": "measured",
+   "source": "Kersten et al., ISPRS Archives, Table 5",
+   "url": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Flat-part accuracy",
+   "claim": "In the July 22, 2026 ISPRS paper, five checked locations on the Moose's scan of a 300 \u00d7 300 mm granite plate were \u22120.24 to +1.70 mm from the adjusted plane. The MetroX had lower overall scatter on that plate, with a 0.29 mm standard deviation versus 0.60 mm for the Moose.",
+   "kind": "measured",
+   "source": "Kersten et al., ISPRS Archives, Table 2",
+   "url": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Complex shapes and deep detail",
+   "claim": "In the July 22, 2026 ISPRS paper, the Moose's scan of the 380 mm complex Testy target had a 0.19 mm surface-deviation standard deviation and a largest positive deviation of 12.8 mm against the ZEISS reference. The MetroX had a 1.57 mm standard deviation on the same target. The Moose's low overall scatter still left a substantial local error.",
+   "kind": "measured",
+   "source": "Kersten et al., ISPRS Archives, Table 4",
+   "url": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Bustes and porous figures",
+   "claim": "In the July 22, 2026 ISPRS paper, the Moose's deviations spanned 1.19 mm on a 160 mm gypsum Einstein bust and 3.31 mm on a 140 mm porous Moai. The lab noted that some local Moai differences came from reference targets present in the ZEISS capture and absent in the later comparison scans. The Moose also struggled at the transition into the pupil.",
+   "kind": "measured",
+   "source": "Kersten et al., ISPRS Archives, Tables 3 and 6",
+   "url": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Caliper check on a Raspberry Pi",
+   "claim": "Nathan Roe reported a 0.04 mm difference between one caliper measurement on a Raspberry Pi and the corresponding mesh measurement in JMStudio. He cautioned that the measurements may not have been taken perfectly square to the part. The review was published September 2, 2025, updated March 12, 2026, and used a maker-supplied scanner with no financial compensation.",
+   "kind": "measured",
+   "source": "Nathan Roe, Lidar News",
+   "url": "https://lidarnews.com/3dmakerpro-moose-3d-scanner-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Fine detail and through-holes",
+   "claim": "Nathan Roe's September 2, 2025 review reported that the Moose captured Raspberry Pi case engravings less than 1 mm deep. Matte deer antler retained sharper detail than the slightly reflective case. JMStudio also sometimes closed real through-holes during processing.",
+   "kind": "review-opinion",
+   "source": "Nathan Roe, Lidar News",
+   "url": "https://lidarnews.com/3dmakerpro-moose-3d-scanner-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Caliper check and live capture speed",
+   "claim": "In a July 2, 2025 review, Gidon measured the back of a Milwaukee impact driver at about 60 mm with calipers and 60.13 mm in the JMStudio mesh. He reported live capture just above 10 frames per second on the driver.",
+   "kind": "measured",
+   "source": "Gidon, The Technology Man",
+   "url": "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Scanning a drone for a fitted accessory",
+   "claim": "In a July 2, 2025 review, Gidon used a contrasting mat and white printed shapes to give the Moose more tracking features around a DJI Neo. JMStudio automatically aligned four scans. He reported measured dimensions within 0.5 mm, with thin propeller guard details and the translucent gimbal guard missing.",
+   "kind": "measured",
+   "source": "Gidon, The Technology Man",
+   "url": "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Multi-pass alignment benchmark",
+   "claim": "In its September 4, 2024 review, the 3D Printing Industry engineering team captured its double-sided test tile in four handheld passes averaging 1,703 frames per pass. JMStudio automatically aligned all four. A separate two-pass football-boot scan needed manual reference points to align successfully.",
+   "kind": "measured",
+   "source": "Alex Tyrer-Jones and the 3D Printing Industry engineering team",
+   "url": "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Material and overhang test",
+   "claim": "On the ten-material test tile in the September 4, 2024 review, the team scored sandpaper 5/5 for fidelity and gave sponge and a clear PETG triangle 2/5 each. The scanner missed the underside of an overhanging numeral and left gaps in the mesh. These were reviewer scores on one tile.",
+   "kind": "measured",
+   "source": "Alex Tyrer-Jones and the 3D Printing Industry engineering team",
+   "url": "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Color processing time",
+   "claim": "The September 4, 2024 review's football-boot scan had to be simplified to 2 million triangular faces before texture mapping succeeded. The team reported two hours of post-processing render time on that job. This documents the reviewer\u2019s software at the time of testing.",
+   "kind": "measured",
+   "source": "Alex Tyrer-Jones and the 3D Printing Industry engineering team",
+   "url": "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Scan-to-print and deep bores",
+   "claim": "In the September 4, 2024 review, the team exported a scanned motorcycle airbox lid to STL, printed it on a Bambu Lab X1E and reported a usable part after light sanding. A tube connector scan missed material between narrowing bores and needed CAD cleanup in that area.",
+   "kind": "review-opinion",
+   "source": "Alex Tyrer-Jones and the 3D Printing Industry engineering team",
+   "url": "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Figurine reproduction",
+   "claim": "In a June 9, 2024 review originally published by ReadWrite, Paul McNally combined a turntable scan of an articulated toy figurine with a separate overhead handheld pass to capture its head. He exported STL, sliced it in OrcaSlicer and printed the copy on a Creality K1C. He reported clear clothing detail.",
+   "kind": "review-opinion",
+   "source": "Paul McNally, ReadWrite review archived by the author",
+   "url": "https://paulmcnally.online/pro/reviews/3dmakerpro-moose-3d-scanner-review",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Tripod mounting and tracking recovery",
+   "claim": "In a February 13, 2025 review, Paul Hatton found a standard quarter-inch tripod thread on the Moose. When tracking dropped, he recovered it by returning to an already captured area and waiting for the scanner to pick it up again.",
+   "kind": "review-opinion",
+   "source": "Paul Hatton, Creative Bloq",
+   "url": "https://www.creativebloq.com/3d/3dmakerpro-moose-3d-scanner-review-compact-device-with-great-results",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Recurring owner reports of shifted geometry",
+   "claim": "One of two separate full-Moose owners who reported geometry shifting during long handheld passes said the second pass over a roughly 12 \u00d7 5 inch automotive trim piece shifted the earlier surface by about an inch. Adding reference objects did not fix it for this owner. The turntable gave a stable but incomplete scan. Posted August 19, 2024.",
+   "kind": "owner-report",
+   "source": "Reddit r/3DScanning, Unable to get reliable scan of object",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1ew2e5x/unable_to_get_reliable_scan_of_object_always_end/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Recurring owner reports of shifted geometry",
+   "claim": "The second full-Moose owner in the two-report pattern described roughly 60 cm model railway rails shifting, overlapping or twisting during handheld capture even when JMStudio showed good distance. The owner had already tried scanning spray and a matte black background. Posted December 5, 2025.",
+   "kind": "owner-report",
+   "source": "Drucktipps3D forum, Moose on long narrow parts",
+   "url": "https://forum.drucktipps3d.de/forum/thread/46104-hat-jemand-erfahrung-mit-3d-scanner-moose-und-schmalen-langen-teilen/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Recurring calibration download error",
+   "claim": "One of two separate full-Moose owners who reported JMStudio failing to find the scanner's serial-number calibration file was using macOS. The March 26, 2025 thread gives no confirmed fix.",
+   "kind": "owner-report",
+   "source": "Reddit r/3DMakerPro_Community, Newbie here",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1jk98co/newbie_here/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Recurring calibration download error",
+   "claim": "The second owner in the two-report pattern received the same serial-number-not-found error with a new Moose Premium after registering the JMStudio account. Trying other USB ports and a second PC did not solve it for that owner. The September 13, 2025 thread gives no confirmed fix.",
+   "kind": "owner-report",
+   "source": "Reddit r/3DMakerPro_Community, Cannot register Moose Premium or download calibration file",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1ng05ix/cannot_register_moose_premium_or_download/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Preview works but the scanner captures zero frames",
+   "claim": "One owner anecdote. In an April 15, 2025 thread, a Moose that had worked previously still showed a preview but captured zero frames. The owner reported that changing the separate power adapter restored capture.",
+   "kind": "owner-report",
+   "source": "Reddit r/3DScanning, 3Dmakerpro Moose will not initiate scan",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1jzvtqx/3dmakerpro_moose_will_not_initiate_scan_any_ideas/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Smart Grip tracking and support response",
+   "claim": "Two separate Smart Grip users in a July 11, 2025 thread reported worse tracking than on a PC. One saw a live preview on an iPhone 16 Pro Max but got no point data, while the same Moose worked on the PC. The second got the grip working but still preferred the PC results. The first owner alone reported asking for a refund and receiving an acknowledgment that the request was forwarded. The thread records no final outcome.",
+   "kind": "owner-report",
+   "source": "Reddit r/3DMakerPro_Community, Moose Smart Grip",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1lxfz1n/moose_smart_grip/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Large multi-pass project performance",
+   "claim": "One owner anecdote. On May 3, 2026, a Moose user scanning a person-height stone object said JMStudio began lagging after 10\u201312 passes. The user started a second project and then had difficulty moving the aligned raw scans between projects.",
+   "kind": "owner-report",
+   "source": "Reddit r/3DMakerPro_Community, Importing/Exporting grouped scans",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1t2pxqh/importingexporting_grouped_scans/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Handheld technique and turntable cleanup",
+   "claim": "One verified-purchase anecdote, posted March 22, 2025. A buyer reported getting more usable figurine scans after switching from a fixed tripod to handheld scanning, sometimes still rotating the object on a turntable. The buyer also reported that a self-printed black turntable top stopped the scanner merging the platform with the object.",
+   "kind": "owner-report",
+   "source": "3DJake Germany, verified Moose customer review",
+   "url": "https://www.3djake.de/3dmakerpro/moose?sai=18176",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Desktop wiring",
+   "claim": "The hardware manual shows a split lead. The long right-angle end goes into the scanner, and the two other ends go to the computer USB port and the power adapter. The turntable has its own USB connection.",
+   "kind": "manual",
+   "source": "3DMakerpro Moose and Moose Lite User Manual V2.1, hosted by B&H",
+   "url": "https://www.bhphotovideo.com/lit_files/1357745.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "USB-C-only computers",
+   "claim": "The July 2, 2025 review identified the desktop data plug on its supplied cable as USB-A and the power plug as USB-C. The reviewer needed a USB-A adapter for the Mac and said it was not supplied with the tested kit.",
+   "kind": "compatibility",
+   "source": "Gidon, The Technology Man",
+   "url": "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Desktop software, requirements and export",
+   "claim": "The US JMStudio page offers the software free and lists Windows 10/11 64-bit and macOS 12/13/14. Its minimum hardware table lists an 8th-generation Core i5, 16 GB RAM and an MX250 with 2 GB VRAM. The Mac download is labeled 2.3.15, dated April 7, 2026. Export formats include STL, OBJ, PLY, ASC and native RSCAN.",
+   "kind": "compatibility",
+   "source": "3DMakerpro US, JMStudio download and FAQ",
+   "url": "https://store.3dmakerpro.com/pages/jmstudio",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Apple silicon hands-on check",
+   "claim": "In his July 2, 2025 review, Gidon used JMStudio for both capture and processing on an M3 Pro MacBook Pro. He also used a high-end Windows desktop and found color texture mapping the slow step.",
+   "kind": "compatibility",
+   "source": "Gidon, The Technology Man",
+   "url": "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "First-use calibration and account",
+   "claim": "The JMStudio V4.6.6 manual says first use needs an internet connection to download the scanner's calibration file. On Windows the download can start automatically once the scanner is connected. On Mac the Moose recognizes its serial number during the network-import workflow. The manual documents guest mode and lets users decline account binding.",
+   "kind": "manual",
+   "source": "3DMakerpro JMStudio V4.6.6 manual, hosted by Richvalsky",
+   "url": "https://www.richvalsky.cz/user/related_files/jmstudio_manual-1.pdf#page=14",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Phone hardware compatibility",
+   "claim": "The US Smart Grip page requires a phone with USB On-The-Go and compatible cables. It specifies at least 4 GB RAM and more than 2 GB free storage on Android, recommends 8 GB RAM or more and an iPhone 12 or newer for iOS, and flags possible incompatibilities with Huawei, Honor and Xiaomi models. 3DMakerpro also lists a model-specific Smart Grip cable for the Moose series.",
+   "kind": "compatibility",
+   "source": "3DMakerpro US, Smart Grip",
+   "url": "https://store.3dmakerpro.com/products/smart-grip",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Moose-specific mobile cable",
+   "claim": "3DMakerpro identifies its Moose-series Smart Grip cable as compatible with the full Moose and Moose Lite. This is a separately documented part to check when matching a grip to the scanner.",
+   "kind": "compatibility",
+   "source": "3DMakerpro US, Smart Grip Cable for Moose Series",
+   "url": "https://store.3dmakerpro.com/products/smart-grip-cable-for-moose-series",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Mobile first setup and processing",
+   "claim": "The JMStudio Mobile manual says a scanner already bound on desktop can be used by signing into the same account on the phone. Guest or unbound users first import calibration in desktop JMStudio, then scan its QR code with the phone. For editing captured files, the manual documents transfer to desktop JMStudio over the same Wi-Fi network.",
+   "kind": "manual",
+   "source": "3DMakerpro Support Wiki, JMStudio Mobile",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Distance from the scanner to the part",
+   "claim": "The US product page specifies a 150\u2013400 mm working distance and a 200 \u00d7 100 mm single capture area. Those are the stand-off and per-frame coverage figures to use when planning a fixture or scanning a larger object in overlapping passes.",
+   "kind": "maker",
+   "source": "3DMakerpro US, Moose scan performance parameters",
+   "url": "https://store.3dmakerpro.com/products/moose",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Standard box from a US retailer",
+   "claim": "B&H's Standard listing for the full Moose identifies the scanner, 65 W power adapter, data transmission cable and a two-year limited manufacturer warranty.",
+   "kind": "compatibility",
+   "source": "B&H Photo Video, 3DMakerpro Moose Standard, Items Included",
+   "url": "https://www.bhphotovideo.com/c/product/1959162-REG/3dmakerpro_moose_3d_scanner.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Premium and Luxury boxes",
+   "claim": "On the maker's US listing, Premium adds a basic powered turntable, tabletop tripod and carry bag to the Standard kit. Luxury adds a Smart Grip to the Premium contents.",
+   "kind": "maker",
+   "source": "3DMakerpro US, Moose box contents",
+   "url": "https://store.3dmakerpro.com/products/moose",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty scope and claims",
+   "claim": "3DMakerpro lists 24 months for the Moose scanner and 12 months for accessories. Its limited warranty covers original, unmodified products with material or workmanship defects bought direct or from authorized vendors. It excludes misuse, accidental damage and normal deterioration. Keep proof of purchase and contact service@3dmakerpro.com. The policy says the maker covers evaluation, labor and shipment of a replacement to the customer for a confirmed quality problem. Third-party purchase refunds go through the seller.",
+   "kind": "policy",
+   "source": "3DMakerpro US, Warranty & Refund Policy",
+   "url": "https://store.3dmakerpro.com/pages/return-policy",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Can I expect 0.03 mm accuracy on a whole part?",
+   "answer": "Use the lab's part-specific results when judging fit. In the ISPRS test, the printed staircase had a 0.10 mm standard deviation, with local differences from \u22120.55 to +0.81 mm. The granite plate scattered more. Lidar News found a 0.04 mm difference on one Raspberry Pi dimension, so check critical dimensions on the part and in the mesh.",
+   "urls": [
+    "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+    "https://lidarnews.com/3dmakerpro-moose-3d-scanner-review/"
+   ]
+  },
+  {
+   "question": "Can it scan black plastic, polished metal or clear parts?",
+   "answer": "Results vary by surface. The 3D Printing Industry team sprayed a chrome sump cover and rated clear PETG poorly on its test tile. The Technology Man still got an incomplete black flashlight scan after applying spray. 3DMakerpro recommends surface treatment for transparent and reflective objects.",
+   "urls": [
+    "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/",
+    "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+    "https://store.3dmakerpro.com/products/moose"
+   ]
+  },
+  {
+   "question": "Do I need tracking dots, and what if tracking jumps?",
+   "answer": "The Moose tracks surface geometry or texture. Creative Bloq recovered tracking by returning to an area already captured. The Technology Man got a useful drone scan by adding nearby shapes and using overlapping passes. Two owners still reported shifted geometry on long narrow rails or automotive trim, so similar parts can take several attempts.",
+   "urls": [
+    "https://www.creativebloq.com/3d/3dmakerpro-moose-3d-scanner-review-compact-device-with-great-results",
+    "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+    "https://forum.drucktipps3d.de/forum/thread/46104-hat-jemand-erfahrung-mit-3d-scanner-moose-und-schmalen-langen-teilen/",
+    "https://www.reddit.com/r/3DScanning/comments/1ew2e5x/unable_to_get_reliable_scan_of_object_always_end/"
+   ]
+  },
+  {
+   "question": "Will it work on my Mac or Windows PC?",
+   "answer": "3DMakerpro lists 64-bit Windows 10/11 and macOS 12/13/14 for JMStudio. The Technology Man used it successfully on an M3 Pro MacBook Pro and needed an adapter for the supplied USB-A data plug. The scanner also uses a separate connection to its power adapter.",
+   "urls": [
+    "https://store.3dmakerpro.com/pages/jmstudio",
+    "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+    "https://www.bhphotovideo.com/lit_files/1357745.pdf"
+   ]
+  },
+  {
+   "question": "Can I set it up without an account or internet?",
+   "answer": "The JMStudio manual documents guest mode and optional account binding. A fresh setup still needs internet access to download the scanner-specific calibration file. With an unbound scanner, the mobile app gets calibration by scanning a QR code from desktop JMStudio.",
+   "urls": [
+    "https://www.richvalsky.cz/user/related_files/jmstudio_manual-1.pdf#page=14",
+    "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html"
+   ]
+  },
+  {
+   "question": "Can my phone handle the whole scanning workflow?",
+   "answer": "A compatible phone and Smart Grip can capture in mobile JMStudio. Check the grip's USB On-The-Go, memory and phone-model requirements before buying. The mobile manual sends captured files to desktop JMStudio for editing and documents desktop calibration setup for guests.",
+   "urls": [
+    "https://store.3dmakerpro.com/products/smart-grip",
+    "https://store.3dmakerpro.com/products/smart-grip-cable-for-moose-series",
+    "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html"
+   ]
+  },
+  {
+   "question": "Can I print the scan or edit it as a CAD part?",
+   "answer": "JMStudio exports STL for a slicer and textured OBJ for color workflows. Paul McNally printed a Moose scan through OrcaSlicer after aligning two passes. For a fitted or editable part, expect to inspect the mesh and rebuild any missing or critical geometry in CAD. The 3D Printing Industry team identified narrowing bores as one area that needed cleanup.",
+   "urls": [
+    "https://store.3dmakerpro.com/pages/jmstudio",
+    "https://paulmcnally.online/pro/reviews/3dmakerpro-moose-3d-scanner-review",
+    "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/"
+   ]
+  },
+  {
+   "question": "Which bundle includes a turntable and phone grip?",
+   "answer": "3DMakerpro's US Standard box has the scanner, data cable and 65 W adapter. Premium adds a turntable, tripod and carry bag. The US Luxury box includes those items and the Smart Grip.",
+   "urls": [
+    "https://store.3dmakerpro.com/products/moose",
+    "https://www.bhphotovideo.com/c/product/1959162-REG/3dmakerpro_moose_3d_scanner.html"
+   ]
+  },
+  {
+   "question": "How long does a full-color scan take?",
+   "answer": "Capture and texture rendering can take very different amounts of time. The Technology Man saw just over 10 frames per second during live capture on an impact driver. In its 2024 football-boot test, the 3D Printing Industry team had to simplify the mesh to 2 million faces for texturing and reported two hours of post-processing. That timing applies to the tested job and software.",
+   "urls": [
+    "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/",
+    "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "Revopoint MetroX",
+   "why_compared": "Kersten and colleagues tested the MetroX and Moose against the same ZEISS reference, including on a printed part and a flatness target.",
+   "differences": "The July 22, 2026 ISPRS study favors the MetroX on the granite plate, with a 0.29 mm standard deviation versus 0.60 mm for the Moose. On the PLA staircase, both reached 0.10 mm standard deviation and the Moose had the narrower deviation span, 1.36 mm versus 8.04 mm. Revopoint's manual also documents blue laser modes for shiny black or metal objects, with marker tracking required for the cross-line and parallel-line modes.",
+   "urls": [
+    "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf",
+    "https://download.revopoint3d.com/support/download/metrox/metrox-quickstartguide-en-v1.2-20250106.pdf#page=8"
+   ]
+  },
+  {
+   "name": "Creality CR-Scan Otter",
+   "why_compared": "High Performance Academy put the Otter and Moose through the same engine-block and car-panel comparison.",
+   "differences": "Creality's Otter manual lists infrared structured light, touch controls, a 110\u20131,000 mm working distance and up to 20 frames per second. The Moose is rated for 150\u2013400 mm stand-off and 10 frames per second. The Otter's longer working distance and larger maximum per-frame coverage are relevant for bodywork. In Digitec's June 30, 2026 test, the Otter still struggled to track some flat, feature-poor areas and capture a subject's glasses.",
+   "urls": [
+    "https://www.hpacademy.com/blog/scan-off-reveals-best-sub-1000-3d-scanners/",
+    "https://www.123-3d.nl/pdf/DAR01619_Manual_EN.pdf#page=4",
+    "https://store.3dmakerpro.com/products/moose",
+    "https://www.digitec.ch/de/page/cr-scan-otter-3d-scannen-ist-ganz-einfach-mit-etwas-uebung-43083"
+   ]
+  },
+  {
+   "name": "Revopoint INSPIRE 2",
+   "why_compared": "Creative Bloq identified it as a close Moose alternative for handheld scanning and compared their approaches to material capture and portability.",
+   "differences": "The INSPIRE 2 offers infrared full-field structured light and an 11-line infrared laser mode. Its full-field mode can scan directly to a phone over Wi-Fi. Revopoint says laser mode still requires a connected PC. In the March 15, 2026 Creative Bloq review, Paul Hatton captured a very shiny ornament without spray after adding more markers and combining turntable and handheld passes.",
+   "urls": [
+    "https://www.creativebloq.com/3d/i-tested-the-revopoint-inspire-2-with-the-shiniest-object-i-could-find",
+    "https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2"
+   ]
+  }
+ ],
+ "not_found": [
+  "I found no controlled repeatability or volumetric-accuracy test of a full Moose scan near the advertised 1,500 mm object limit. The ISPRS study and caliper spot checks cover smaller targets.",
+  "I found no independent Smart Grip battery-runtime or recharge-time test with a Moose and a named phone. The accessory page provides a maker runtime rating.",
+  "I found no verifiable completed Moose scanner warranty repair or replacement with a recorded turnaround. The Smart Grip refund thread documents an escalation without a published resolution.",
+  "I found no Moose-specific firmware changelog tying a named version to fixes for the reported calibration or tracking problems. The JMStudio download page lists software releases.",
+  "I found no model-specific failure-rate or multi-year reliability data. The ownership evidence comes from individual posts and reviews.",
+  "The US JMStudio page lists macOS 12, 13 and 14. I found no official Moose-specific compatibility matrix for later macOS releases or a native Linux version.",
+  "I found no verified Moose-specific ingress rating or regulatory document establishing a use restriction for the US model."
+ ]
+}

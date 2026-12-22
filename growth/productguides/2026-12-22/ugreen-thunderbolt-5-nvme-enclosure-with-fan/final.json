@@ -1,0 +1,158 @@
+{
+ "sections": [
+  {
+   "h": "How fast the UGREEN D705 copies files",
+   "p": [
+    "Wujie at Chongdiantou copied a 100 GB movie to a Samsung 990 Pro in 15 seconds using an M4 Pro Mac mini and the cable in the review box. Wujie reported about 6,500 MB/s for that transfer. The review leaves open how fast the drive writes once its cache fills, since it gives neither cache controls nor a post-cache measurement.",
+    "Macwelt’s Thomas Bergbold measured 6,511 MB/s read and 6,001 MB/s write with a 4 TB Samsung 990 Pro in AJA System Test Lite. Mac OTAKARA measured 6,040 MB/s read and 3,180 MB/s write with a 2 TB FanXiang S880 on an M4 Max MacBook Pro over Thunderbolt 5. If you’re buying the enclosure to move footage or other large files onto an SSD, those results make the drive’s write speed worth checking before you buy.",
+    "In SSD-Tester’s Windows AS SSD copy test, Markus recorded about 1,068 MB/s for the ISO workload with two large files, about 734 MB/s for a game folder with mixed file sizes, and about 314 MB/s for a program folder with many small files. Markus ran those copies with Windows caching enabled and with reads and writes happening at the same time. The report leaves the SSD model unspecified, so use the results to gauge how much the workload can matter."
+   ]
+  },
+  {
+   "h": "Heat, fan noise, and daily use",
+   "p": [
+    "Wujie measured 36 °C on the outside of the lid after more than 15 minutes of continuous Blackmagic reads and writes in a 19.4 °C room and reported steady throughput during the loop. At Macwelt, Bergbold measured the Kingston KC3000 itself at 40 °C under stress using DriveDx and described the shell as very warm. In a separate roughly 30-minute run for bewegte-werke, Bergbold recorded 45 °C in DriveDx and left the SSD model for that temperature reading unspecified.",
+    "Bergbold described the fan in his Macwelt review as a quiet, audible hum and judged it considerably quieter than the fans in UGREEN’s older USB4 enclosures. His description is subjective, so it leaves the actual sound level at a desk open.",
+    "In a later follow-up on r/MacStudio, one owner who paired a 1 TB Samsung 990 with an M4 Max Mac Studio reported consistent speeds and said the enclosure got warm but its temperatures seemed acceptable. In a separate r/Thunderbolt thread, one owner reported that the enclosure ran cool under load, and another reported stable use without disconnects or slowdowns. Those reports describe individual setups and leave long-term fan reliability unmeasured."
+   ]
+  },
+  {
+   "h": "Which ports work with the D705",
+   "p": [
+    "Use a rear port on a 2024 Mac mini. Apple lists Thunderbolt 5 at the rear of the M4 Pro model and Thunderbolt 4 at the rear of the base M4 model. Apple identifies the front USB-C ports on both as USB 3, and UGREEN’s US listing excludes USB 3 and USB 2 fallback.",
+    "UGREEN’s US product page specifies macOS 15 or later for Thunderbolt 3 use, and UGREEN’s UK product page excludes Thunderbolt 3 outright. Mac OTAKARA measured 3,039 MB/s read and 2,771 MB/s write over Thunderbolt 3 on a 2020 M1 MacBook Air with a 2 TB FanXiang S880. The review, which credits UGREEN’s cooperation, leaves the macOS version unspecified, so check support for your specific computer if Thunderbolt 3 is your only option.",
+    "One r/UsbCHardware owner tested a 2 TB Samsung 9100 Pro on an M5 Max MacBook Pro with Blackmagic’s 5 GB workload. Writes reached about 6.43 GB/s with a direct connection and about 6.2 GB/s through either a CalDigit Element 5 hub or a UGREEN Revodok Max dock. That gives you a sense of the difference in one setup."
+   ]
+  },
+  {
+   "h": "Which SSD fits the UGREEN D705",
+   "p": [
+    "For a new drive, choose a bare M.2 2280 PCIe 4.0 NVMe model. UGREEN Canada specifies M-key or M+B-key drives and excludes B-key and SATA M.2 drives, and the Manuals+ setup guide calls for a drive without a preinstalled heatsink. Bergbold tested the 4 TB Samsung 990 Pro and 2 TB Kingston KC3000 for Macwelt, so both are documented options.",
+    "UGREEN Canada excludes PCIe 5.0 drives and specifically names the Samsung 9100 series. The 9100 Pro in the owner’s dock test worked in that one setup, outside UGREEN Canada’s published support. Intel specifies a PCIe 4.0 x4 connection on the enclosure’s bridge, so a Gen5 drive that happens to work still runs over that Gen4 connection.",
+    "If the drive disappears when you tighten the lid, check its fit. UGREEN’s D705 FAQ says a slightly thicker SSD can lose its connection when the lid is tightened and suggests trying a thinner thermal pad. Two r/Thunderbolt owners used pads around 1 mm thick on their 4 TB Samsung 990 Pro drives. That thickness comes from their installations, and UGREEN’s FAQ gives no universal thickness."
+   ]
+  },
+  {
+   "h": "What comes in the box and how to set up the drive",
+   "p": [
+    "ChargerLAB’s unboxing found a Thunderbolt 5 cable, a silicone sleeve, a screwdriver, spare screws, a thermal pad, and paperwork. You supply the SSD. ChargerLAB’s teardown shows a single USB-C input, and the box includes no separate power adapter. ChargerLAB measured its cable at about 81 cm and Mac OTAKARA listed an 80 cm cable, while Macwelt described a 1 m cable in its sample. Keep those sample differences in mind if the cable has to reach a port under a desk.",
+    "Wujie installed the SSD with the included Phillips screwdriver, peeled the protective film from both sides of the thermal pad, and placed the pad over the drive before closing the lid. The Manuals+ guide describes plug-and-play setup, typically with the operating system’s existing drivers. Its steps call for the cable and the operating system, with no UGREEN app or account step.",
+    "For a blank SSD, Apple documents using Disk Utility to prepare the drive and lists APFS for Mac storage and exFAT for Windows-compatible volumes over 32 GB. For a disk over 32 GB that you plan to use with both a Mac and a Windows PC, Apple recommends exFAT. Microsoft’s Disk Management instructions cover initializing a new disk, formatting a volume, and assigning a drive letter if the blank SSD does not yet appear in File Explorer.",
+    "If Windows writes lag reads, UGREEN’s D705 FAQ suggests trying the Better performance policy and enabling write caching. Microsoft says that with Better performance enabled, you must use Safely Remove Hardware before unplugging the drive so pending writes can finish."
+   ]
+  },
+  {
+   "h": "How UGREEN’s US warranty claims work",
+   "p": [
+    "UGREEN’s direct US store gives a two-year limited warranty from delivery for defects in materials or workmanship. Its policy ends coverage when the enclosure is transferred and excludes data loss, purchases from unauthorized resellers, and damage from misuse. For a marketplace purchase, check the terms attached to the seller and platform.",
+    "UGREEN asks for proof of purchase and a description of the defect. If the defective item is damaged, UGREEN requires visible evidence and the item’s serial number when available. It may also require a return for inspection. UGREEN lists international returns and cases where inspection finds the unit working among the situations in which the buyer pays return shipping."
+   ]
+  },
+  {
+   "h": "How the D705 compares with ACASIS, OWC, and Satechi",
+   "p": [
+    "The ACASIS TB501 Pro is worth a look if you need to reuse a shorter SSD or connect to a USB 3 host. ACASIS lists tool-free installation, support for M.2 lengths from 2230 through 2280, compatibility with the Samsung 9100 Pro, and USB 3 fallback. ACASIS also lists manual fan control and says some older Thunderbolt 3 systems may fall back to 10 Gb/s USB.",
+    "If fan noise matters most, OWC describes the Express 1M2 80G as a fanless enclosure with a finned heatsink and room for single- or double-sided 2242 and 2280 drives. In Bergbold’s bewegte-werke roundup, the OWC measured 6,288 MB/s read and 6,048 MB/s write with a FireCuda 530R. The D705 measured 6,280 MB/s read and 6,012 MB/s write with that same SSD, putting the two close together in his AJA test.",
+    "For a drive you carry daily, Satechi lists the DotDisk at 93.2 g with a 30 cm cable. ChargerLAB weighed its D705 sample at about 198 g without the sleeve, and measured a longer cable. In one r/UsbCHardware owner’s direct Blackmagic tests using 2 TB Samsung 9100 Pro SSDs, the DotDisk wrote at about 6,452 MB/s and the D705 at about 6,430 MB/s."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "100 GB movie copy, lid temperature, sustained Blackmagic loop, and SSD installation, Chongdiantou / Wujie",
+   "url": "https://www.chongdiantou.com/archives/1736909224294.html"
+  },
+  {
+   "claim": "Samsung 990 Pro and Kingston KC3000 tests, SSD temperature, audible fan, and review-sample cable length, Macwelt / Thomas Bergbold",
+   "url": "https://www.macwelt.de/article/2807262/ugreen-thunderbolt-5-ssd-gehaeuse-test.html"
+  },
+  {
+   "claim": "FanXiang S880 results over Thunderbolt 3 and 5 and included cable length, Mac OTAKARA",
+   "url": "https://www.macotakara.jp/hardware/entry-48832.html"
+  },
+  {
+   "claim": "Cached Windows file and folder copy measurements, SSD-Tester / Markus",
+   "url": "https://ssd-tester.co.uk/ugreen_thunderbolt_5.html"
+  },
+  {
+   "claim": "Roughly 30-minute DriveDx result and same-SSD OWC comparison, bewegte-werke / Thomas Bergbold",
+   "url": "https://bergbold.de/voller-speed-mit-usb4-und-thunderbolt-5-nvme-laufwerksgehaeuse-im-test"
+  },
+  {
+   "claim": "One owner’s follow-up on daily use, r/MacStudio / bushwickrik",
+   "url": "https://www.reddit.com/r/MacStudio/comments/1jq5hr7/comment/nsr8bnu/"
+  },
+  {
+   "claim": "Two owners’ observations on heat and stability, r/Thunderbolt / alias_rezistance and Superhero360",
+   "url": "https://www.reddit.com/r/Thunderbolt/comments/1mul5vt/i_tested_the_ugreen_thunderbolt_5_enclosure_with/"
+  },
+  {
+   "claim": "Front and rear port specifications for both 2024 Mac mini models, Apple Support",
+   "url": "https://support.apple.com/en-au/121555"
+  },
+  {
+   "claim": "US Thunderbolt 3 requirements and USB fallback exclusions, UGREEN US product page",
+   "url": "https://us.ugreen.com/products/ugreen-nvme-80gbps-storage-case-8tb"
+  },
+  {
+   "claim": "UK Thunderbolt 3 exclusion, UGREEN UK product page",
+   "url": "https://uk.ugreen.com/products/m2-nvme-ssd-enclosure-80gbps-thunderbolt5-8tb?_pos=1&_sid=b64880d0f&_ss=r"
+  },
+  {
+   "claim": "One owner’s direct, hub, and dock benchmarks and DotDisk comparison with a Samsung 9100 Pro, r/UsbCHardware / tomtomdotcom",
+   "url": "https://www.reddit.com/r/UsbCHardware/comments/1wq68sz/thunderbolt_5_enclosure_benchmarks_on_latest_16in/"
+  },
+  {
+   "claim": "Supported drive size and keying and Gen5, Samsung 9100, and SATA exclusions, UGREEN Canada product page",
+   "url": "https://www.ugreen.com/en-ca/products/ca-45789?from=nav_product"
+  },
+  {
+   "claim": "Plug-and-play setup and heatsink clearance guidance, Manuals+ D705 setup guide",
+   "url": "https://manuals.plus/asin/B0DP9GYKVX"
+  },
+  {
+   "claim": "Bridge-side PCIe 4.0 x4 interface, Intel JHL9480 product specifications",
+   "url": "https://www.intel.com/content/www/us/en/products/sku/225919/intel-jhl9480-thunderbolt-5-accessory-controller/specifications.html"
+  },
+  {
+   "claim": "Lid-related detection advice, thinner thermal pads, and Windows caching guidance, UGREEN UK D705 FAQ",
+   "url": "https://ai-uk.ugreen.com/products/m2-nvme-ssd-enclosure-80gbps-thunderbolt5-8tb?from=mega-menu"
+  },
+  {
+   "claim": "Two owners’ replacement pad thickness on the 4 TB Samsung 990 Pro, r/Thunderbolt / Superhero360 and Odabius",
+   "url": "https://www.reddit.com/r/Thunderbolt/comments/1mul5vt/comment/njs5412/"
+  },
+  {
+   "claim": "Unboxed accessories, cable length, bus power, and enclosure weight, ChargerLAB D705 teardown",
+   "url": "https://www.chargerlab.com/teardown-of-ugreen-thunderbolt-5-80gbps-m-2-nvme-ssd-enclosure-d705/"
+  },
+  {
+   "claim": "APFS and exFAT choices in Disk Utility, Apple Support",
+   "url": "https://support.apple.com/en-my/guide/disk-utility/file-system-formats-dsku19ed921c/22.7/mac/27"
+  },
+  {
+   "claim": "Initializing a disk, formatting a volume, and assigning a drive letter, Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows"
+  },
+  {
+   "claim": "Better performance write caching and safe removal, Microsoft Learn",
+   "url": "https://learn.microsoft.com/en-us/windows/client-management/client-tools/change-default-removal-policy-external-storage-media"
+  },
+  {
+   "claim": "Direct US store warranty period, exclusions, claim documents, and return shipping terms, UGREEN US warranty policy",
+   "url": "https://us.ugreen.com/pages/warranty"
+  },
+  {
+   "claim": "TB501 Pro drive fit, tool-free installation, USB fallback, and fan control, ACASIS product page",
+   "url": "https://www.acasis.com/products/acasis-80gbps-ssd-enclosure-with-intel-jhl9480-chip-compatible-with-thunderbolt-5"
+  },
+  {
+   "claim": "Express 1M2 80G passive cooling and supported drive sizes, OWC product page",
+   "url": "https://www.owc.com/solutions/express-1m2-80g"
+  },
+  {
+   "claim": "DotDisk enclosure weight and cable length, Satechi product page",
+   "url": "https://satechi.com/products/dotdisk-80gbps-ssd-enclosure?variant=43966008131672"
+  }
+ ]
+}

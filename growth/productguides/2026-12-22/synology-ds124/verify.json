@@ -1,0 +1,47 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "If you already have a multi-version archive, Synology’s relinking guide says to use the same task type, select the destination containing the archive, and authenticate as the owner of the .hbk file.",
+   "issue": "The guide requires the original destination type as well as the original backup type. Selecting the archive directory is a separate step under Relink to existing task.",
+   "fix": "To relink a multi-version archive, sign in as the owner of the .hbk file, choose the original backup type and destination type, then select Relink to existing task and choose the directory containing the archive.",
+   "url": "https://kb.synology.com/en-ro/DSM/tutorial/How_to_relink_to_existing_backup_tasks_of_Hyper_Backup"
+  },
+  {
+   "sentence": "Synology also requires more drive capacity in the recovery NAS than in the backed-up NAS and says a full restore overwrites existing data on the recovery destination.",
+   "issue": "Synology’s Restoration help calls for greater capacity, while its DSM 7.4 technical specifications say at least as much available space and specify drive count, type, and bay positions. The overwrite warning is supported.",
+   "fix": "Synology’s DSM 7.4 specifications call for at least as many drives and at least as much available storage as the source NAS, with matching drive types and bay positions. Its Restoration help calls for higher-capacity drives and warns that an entire-system restore overwrites all data on the recovery NAS.",
+   "url": "https://www.synology.com/en-us/dsm/7.4/software_spec/hyper_backup"
+  },
+  {
+   "sentence": "Synology marks the bay as non-hot-swappable, so plan to shut the unit down before changing drives.",
+   "issue": "The non-hot-swappable specification is correct. The manual also instructs users to disconnect AC power before working inside the enclosure because standby power remains after shutdown.",
+   "fix": "The DS124’s bay is non-hot-swappable. Shut down and unplug the NAS before opening it to change the drive.",
+   "url": "https://kb.synology.com/en-global/HIGs/DS124_HIG/2"
+  },
+  {
+   "sentence": "Web Assistant uses the internet to download DSM, and a fresh installation can erase the drive, so back up its contents before reusing it.",
+   "issue": "The download claim is supported. The manual gives a definite warning that fresh setup formats a drive containing data and erases its contents.",
+   "fix": "Web Assistant downloads DSM over the internet. Back up a reused drive before a fresh installation, which will format it and erase its contents.",
+   "url": "https://kb.synology.com/en-global/HIGs/DS124_HIG/2"
+  },
+  {
+   "sentence": "The US terms call for activation within 90 days of purchase and offer advance replacement subject to the service terms.",
+   "issue": "The US service page gives the 90-day activation deadline. The US DS124 product page also lists a 180-day purchase window measured from manufacture if the device purchase date is unavailable.",
+   "fix": "Synology’s US service page calls for activation within 90 days of device purchase. If the purchase date is unavailable, the US DS124 product page gives a purchase window of 180 days from manufacture. Advance replacement is optional and subject to the service terms.",
+   "url": "https://www.synology.com/en-us/products/DS124?tab=specs"
+  },
+  {
+   "sentence": "You then select the share in Time Machine.",
+   "issue": "The setup sequence skips how the share appears in Time Machine. Synology documents Bonjour discovery or a manual SMB connection from Finder.",
+   "fix": "Select the share in Time Machine after DSM advertises it over Bonjour or after you connect to it over SMB in Finder.",
+   "url": "https://kb.synology.com/en-ca/DSM/tutorial/How_to_back_up_files_from_Mac_to_Synology_NAS_with_Time_Machine"
+  },
+  {
+   "sentence": "That report describes direct playback and leaves the bitrate and server-side transcoding performance untested.",
+   "issue": "The owner confirms successful playback in VLC but gives no playback details that establish a direct stream from the NAS. The review provides neither a bitrate nor a server-side transcoding measurement.",
+   "fix": "The review gives no bitrate or details establishing whether the DS124 transcoded the stream.",
+   "url": "https://tweakers.net/productreview/370330/synology-diskstation-ds124-zonder-harde-schijf.html"
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "product": "Asustor Lockerstor 8 AS6508T 8-bay diskless NAS",
+ "findings": [
+  {
+   "topic": "10GbE large-file and backup transfers",
+   "claim": "Dave Mitchell's IT Pro review, updated 2021-08-04, used four 16 TB Seagate IronWolf drives in RAID 5 and a Windows Server 2019 host. Over one 10GbE link, a 25 GB file averaged 5.1 Gbps reading from the NAS and 3.6 Gbps writing to it. A 22.4 GB backup folder copied to the NAS at 1.3 Gbps.",
+   "kind": "measured",
+   "source": "IT Pro, Dave Mitchell",
+   "url": "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "10GbE synthetic and two-client throughput",
+   "claim": "In the same four-drive RAID 5 review, updated 2021-08-04, Iometer sequential throughput was 9.3 Gbps read and 5.5 Gbps write with one 10GbE host. Two Xeon servers running Iometer simultaneously reached a combined 18.5 Gbps read and 8.2 Gbps write.",
+   "kind": "measured",
+   "source": "IT Pro, Dave Mitchell",
+   "url": "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Real transfers on 2.5GbE",
+   "claim": "IT Pro's four-IronWolf RAID 5 setup averaged 2.3 Gbps read and 2.1 Gbps write for a 25 GB file over 2.5GbE. The 22.4 GB backup folder averaged 1 Gbps. The review was updated 2021-08-04.",
+   "kind": "measured",
+   "source": "IT Pro, Dave Mitchell",
+   "url": "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "RAID 6 sustained write performance",
+   "claim": "William Harmon reported about 700 MB/s over 10GbE in a 128 KB sequential CIFS write test with RAID 6. ServeTheHome preconditioned the NAS for several hours before steady-state testing. The review was published 2020-02-12.",
+   "kind": "measured",
+   "source": "ServeTheHome, William Harmon",
+   "url": "https://www.servethehome.com/asustor-lockerstor-8-as6508t-review/5/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "How RAID level affected SSD speeds over 2.5GbE",
+   "claim": "Tyler Bernath used four Seagate 600 Pro SATA SSDs and tested at 2.5GbE. With 128 KB sequential transfers at queue depth 32, RAID 0, 5 and 6 all read at 295 MB/s. Writes were 234, 228 and 222 MB/s, respectively. The review was published 2020-01-10.",
+   "kind": "measured",
+   "source": "TweakTown, Tyler Bernath",
+   "url": "https://www.tweaktown.com/reviews/9309/asustor-lockerstor-8-eight-bay-nas-review/index.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Gigabit network performance",
+   "claim": "BlackSheep reported 110\u2013120 MB/s for file transfers, sometimes lower depending on file size and type, using six 1 TB hard drives in RAID 5 on a 1GbE network built around a Fritz!Box 7590. The review was published 2021-03-17 and updated 2023-12-14.",
+   "kind": "measured",
+   "source": "Hardware-Inside, BlackSheep",
+   "url": "https://www.hardwareinside.de/asustor-lockerstor-8-as6508t-nas-im-test-58260/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "10GbE Windows file copies",
+   "claim": "Mobile01 reviewer djtopy reported about 410 MB/s from a Windows 10 PC's BarraCuda 510 NVMe SSD to the NAS and about 950 MB/s in reverse. The test used an AKiTiO 10GBASE-T PCIe adapter and Netgear XS508M switch. The review was posted 2020-04-06.",
+   "kind": "measured",
+   "source": "Mobile01, djtopy",
+   "url": "https://www.mobile01.com/topicdetail.php?f=494&t=6062481",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "10GbE benchmark with all eight SATA bays filled",
+   "claim": "Taiwan Bear's 2020-06-23 review used eight 4 TB Seagate ST4000VN008 hard drives in RAID 0, one 10GbE link and the default 1500-byte MTU. Its fastest CrystalDiskMark results with the 16 GB test size were 1,015.17 MB/s read and 531.21 MB/s write. The same review reported 426 MB/s writing to the NAS with Windows Copy.",
+   "kind": "measured",
+   "source": "Taiwan Bear, \u53f0\u7063\u718a",
+   "url": "https://twbear.cc/blog/post/unboxingasustor8baynas6508tssdcache-madeintaiwannetworkattachedstorageperforemancetestreview/2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Usable capacity shown at setup",
+   "claim": "With eight nominal 4 TB Seagate drives, Taiwan Bear's 2020-06-23 review reported that the setup wizard offered 25.44 TB for RAID 5 or 29.08 TB for RAID 0, using the units printed in the review. The reviewer chose RAID 0 for benchmarking.",
+   "kind": "measured",
+   "source": "Taiwan Bear, \u53f0\u7063\u718a",
+   "url": "https://twbear.cc/blog/post/unboxingasustor8baynas6508tssdcache-madeintaiwannetworkattachedstorageperforemancetestreview/2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Encrypted writes from a Mac",
+   "claim": "Cachem's 2020-05-12 test used three Seagate IronWolf Pro drives in Btrfs RAID 5, an SSD cache, ADM 3.4.7 and one 10GbE link. Encrypted writes from macOS topped out at 105 MB/s in its file-copy tests.",
+   "kind": "measured",
+   "source": "Cachem, Fx",
+   "url": "https://www.cachem.fr/nas-test-asustor-as6508t/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Power with three disks",
+   "claim": "Cachem reported under 45 W in ordinary use with three IronWolf Pro hard drives and up to 49 W during a heavy encrypted transfer. The review was published 2020-05-12.",
+   "kind": "measured",
+   "source": "Cachem, Fx",
+   "url": "https://www.cachem.fr/nas-test-asustor-as6508t/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Power during and after initial setup",
+   "claim": "Taiwan Bear's 2020-06-23 review reported 55 W during setup and 29 W after the configured NAS had been left for a while. The article did not establish which disks, if any, had entered hibernation at the 29 W reading.",
+   "kind": "measured",
+   "source": "Taiwan Bear, \u53f0\u7063\u718a",
+   "url": "https://twbear.cc/blog/post/unboxingasustor8baynas6508tssdcache-madeintaiwannetworkattachedstorageperforemancetestreview/2",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "SSD cache and sequential media transfers",
+   "claim": "Cachem reported that its sequential file transfers went directly to the hard drives with an SSD cache installed. Its 2020-05-12 review identified random access as the workload more likely to benefit from cache. The test used three IronWolf Pro drives in Btrfs RAID 5 on ADM 3.4.7.",
+   "kind": "review-opinion",
+   "source": "Cachem, Fx",
+   "url": "https://www.cachem.fr/nas-test-asustor-as6508t/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Changing RAID levels with an SSD cache",
+   "claim": "In its 2021-04-19 review, Zebulon showed Storage Manager blocking a RAID-level migration while the volume's SSD cache was active. It documented removing the cache before migration and recreating it afterward.",
+   "kind": "compatibility",
+   "source": "Zebulon, ZzGeek",
+   "url": "https://www.zebulon.fr/dossiers/tests-materiels/test-du-nas-lockerstor-8-as6508t.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Snapshots and file recovery",
+   "claim": "IT Pro's review, updated 2021-08-04, documented Btrfs volume snapshots and iSCSI LUN snapshots, with scheduling as often as every five minutes. File Explorer let users browse a snapshot and restore individual files or folders.",
+   "kind": "compatibility",
+   "source": "IT Pro, Dave Mitchell",
+   "url": "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Removable MyArchive backups",
+   "claim": "IT Pro created a MyArchive disk from a spare 12 TB IronWolf, copied data to it with File Explorer, then moved the disk to a seven-year-old AS-606T and could immediately read the files. The review was updated 2021-08-04.",
+   "kind": "compatibility",
+   "source": "IT Pro, Dave Mitchell",
+   "url": "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on cooling under automatic fan control",
+   "claim": "Two distinct AS6508T owners reported drive temperatures around 50 \u00b0C or higher in separate 2025 threads, under different conditions. In this thread, one owner said IronWolf and Exos drives reached 50 \u00b0C on Auto. Medium fan speed was loud enough in their workspace that they moved the NAS to another room.",
+   "kind": "owner-report",
+   "source": "Reddit r/asustor, Lockerstor Gen 3 fan-speed discussion",
+   "url": "https://www.reddit.com/r/asustor/comments/1i6gcdn/lockerstor_gen_3_fan_speed_hdd_temps_and_loadavg/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on ADM 5 fan control and support",
+   "claim": "In this 2025 thread, one AS6508T owner said that after upgrading to ADM 5, the fans barely reached 700 rpm at any setting and disk temperatures went above 50 \u00b0C. The owner said Asustor reviewed their logs and replied that it was working on fan settings. A second AS6508T owner in the thread reported working manual control on ADM 5.0.1 RKJ2, with roughly 1,211 and 1,225 rpm on High. The failure to respond to manual settings is a single exact-model anecdote.",
+   "kind": "owner-report",
+   "source": "Reddit r/asustor, ADM 5 fan-control discussion",
+   "url": "https://www.reddit.com/r/asustor/comments/1mqe216/psa_adm5_cooks_fan_control_on_some_asustor_units/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner report on NFS after a firmware update",
+   "claim": "One AS6508T owner in 2022 reported 30\u201350% client I/O delay after moving from ADM 4.0.5.RUE3 to 4.1.0.RJ72, with the problem persisting on 4.1.0.RJD1. Restarting NFS or remounting helped for about 10\u201315 minutes. CIFS worked in the same setup. The owner reported that support asked how to reproduce the problem. Single anecdote tied to those firmware versions.",
+   "kind": "owner-report",
+   "source": "Reddit r/asustor, AS6508T High NFS IO Delay",
+   "url": "https://www.reddit.com/r/asustor/comments/w57b5j/as6508t_high_nfs_io_delay/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner report on four-port networking",
+   "claim": "One owner in 2023 reported packet loss and intermittent disconnects while using a 2.5GbE aggregate and both 10GbE ports with VLANs and jumbo frames. The post and a follow-up explicitly identify the AS6508T even though the thread title says Gen2. Single anecdote for this network configuration.",
+   "kind": "owner-report",
+   "source": "Reddit r/asustor, packet-loss and link-aggregation discussion",
+   "url": "https://www.reddit.com/r/asustor/comments/13vdhep/lockerstor8_gen2_dual_10gb_and_25gb_packet_loss/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner report on 10GbE transfer asymmetry",
+   "claim": "One owner in 2020 reported roughly 770 MB/s reads and 350 MB/s writes with two 6 TB WD Red drives in RAID 0, a 500 GB NVMe cache and a Windows PC on 10GbE. Their Ubuntu live test with iperf3 reported 9.35 Gbps NAS-to-PC and roughly 5 Gbps in reverse. This is one owner across cross-posts, and the cause of the asymmetry was unconfirmed.",
+   "kind": "owner-report",
+   "source": "Reddit r/HomeNetworking, Help getting 10GbE network working",
+   "url": "https://www.reddit.com/r/HomeNetworking/comments/fvp86u/help_getting_10gbe_network_working/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner report on recovering an array after enclosure failure",
+   "claim": "One owner in 2021 reported that their replacement chassis initially offered to erase and initialize the original array. They used a spare disk to bring the replacement up to the same ADM beta, shut it down, and reinserted the original disks. The owner reported that data and settings returned and that they used another LAN port to regain access. The r/HomeNAS cross-post is the same owner. The thread does not identify who supplied the replacement or whether it was a warranty claim.",
+   "kind": "owner-report",
+   "source": "Reddit r/asustor, replacement NAS migration discussion",
+   "url": "https://www.reddit.com/r/asustor/comments/q32xwu/migrating_hdds_to_replacement_nas_without_loosing/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Owner reports on running without an SSD cache",
+   "claim": "One AS6508T owner in a 2023 long-term-use thread reported using five 4 TB WD Red Pro drives for file transfers, cloud storage and Plex and finding the system fast enough without an M.2 cache. Single exact-model anecdote. The other owner who gave a nearly two-year duration had an AS6510T.",
+   "kind": "owner-report",
+   "source": "Reddit r/asustor, AS6508T long-term-use discussion",
+   "url": "https://www.reddit.com/r/asustor/comments/121u6yx/any_longterm_asustorlockestor_as6508t_reviews/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Box contents and included Ethernet cables",
+   "claim": "ServeTheHome's 2020-02-12 retail unboxing found the diskless enclosure, AC power cord, two Cat 5e and two Cat 6a Ethernet cables, drive screws, two M.2 thumbscrews and the quick-start guide. The power supply is internal. Asustor's packing list specifies 32 screws for 3.5-inch drives and another 32 for 2.5-inch drives.",
+   "kind": "compatibility",
+   "source": "ServeTheHome, William Harmon, with quantities cross-checked in the Asustor AS65XXT Quick Installation Guide",
+   "url": "https://www.servethehome.com/asustor-lockerstor-8-as6508t-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "First drive and tray installation",
+   "claim": "The quick-start guide calls for at least one compatible 2.5-inch or 3.5-inch SATA drive and a Phillips screwdriver. Each drive takes four screws, through the sides for 3.5-inch drives or the bottom for 2.5-inch drives. A flathead screwdriver turns the optional tray latch lock. Fresh initialization erases the installed disks.",
+   "kind": "manual",
+   "source": "Asustor AS65XXT Quick Installation Guide",
+   "url": "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=5",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Local setup and discovery",
+   "claim": "The NAS can initialize from its front LCD or from a browser on the local network when its IP address is known. The manual also documents Asustor Control Center and AiMaster as discovery and setup options.",
+   "kind": "manual",
+   "source": "Asustor AS65XXT Quick Installation Guide",
+   "url": "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=5",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Account requirements",
+   "claim": "The ADM user guide says an Asustor ID is required to download apps through App Central or apply for Cloud ID service. The NAS quick-start guide separately documents local browser and front-panel initialization.",
+   "kind": "manual",
+   "source": "Asustor ADM User Guide",
+   "url": "https://downloadgb.asustor.com/download/docs/User_Guide/ADM30/ASUSTOR_NAS_USER_GUIDE_ENU_3.4.0.0514_v1.pdf?20230512=#page=86",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "M.2 protocol and boot compatibility",
+   "claim": "The quick-start guide documents mounting positions for 2280, 2260 and 2242 modules. It recommends using two identical drives and warns that installing one PCIe NVMe drive alongside one SATA AHCI drive prevents the NAS from booting.",
+   "kind": "manual",
+   "source": "Asustor AS65XXT Quick Installation Guide, M.2 installation",
+   "url": "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/V2/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=16",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "One- and two-drive cache behavior",
+   "claim": "Zebulon's 2021-04-19 review describes read-only cache for one SSD and demonstrated read/write cache with two SSDs in Storage Manager. The cache was assigned to a selected volume. Its two-drive demonstration used 2.5-inch SATA SSDs, and the review also documents the M.2 option.",
+   "kind": "compatibility",
+   "source": "Zebulon, ZzGeek",
+   "url": "https://www.zebulon.fr/dossiers/tests-materiels/test-du-nas-lockerstor-8-as6508t.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Memory upgrade compatibility",
+   "claim": "Kingston's exact-model configurator lists the KVR26S19D8/32 as a 32 GB DDR4-2666, 1.2 V, 260-pin non-ECC unbuffered SO-DIMM. The Asustor installation guide documents a 64 GB ceiling for AS65 devices and says third-party modules carry no Asustor compatibility guarantee.",
+   "kind": "compatibility",
+   "source": "Kingston Technology exact-model memory configurator, cross-checked against the Asustor installation guide",
+   "url": "https://www.kingston.com/en/memory/search/model/103175/asus-asustor-lockerstor-8-as6508t",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Copper 10GbE and wake behavior",
+   "claim": "The built-in 10GbE ports use RJ45 copper, as shown in ServeTheHome's unboxing. Asustor's model datasheet assigns Wake-on-LAN and Wake-on-WAN to the 2.5GbE ports, which matters when the NAS is wired only through 10GbE.",
+   "kind": "compatibility",
+   "source": "Asustor AS6508T datasheet hosted by Reichelt",
+   "url": "https://cdn-reichelt.de/documents/datenblatt/E910/ASUS_AS6508T_DB-EN.pdf#page=7",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Compatible four-bay USB expansion",
+   "claim": "Asustor's Xpanstor 4 installation guide lists the AS65 series for two simultaneous AS5004U enclosures. Each adds four bays, so one brings the AS6508T to 12 SATA bays and two bring it to 16.",
+   "kind": "compatibility",
+   "source": "Asustor AS5004U Quick Installation Guide",
+   "url": "https://downloadgb.asustor.com/download/docs/QIG/AS5004U/ASUSTOR_AS5004U_QIG_ENU_4.20607.pdf#page=13",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Migrating an existing Asustor disk set",
+   "claim": "Asustor Support says a compatible destination must have enough bays for the source disks and a drive must occupy bay 1. It recommends backing up before moving disks and says EZ-Connect needs to be re-enabled after migration.",
+   "kind": "manual",
+   "source": "Asustor Support Center, disk migration knowledge base article 129",
+   "url": "https://support.asustor.com/knowledgebase.php?article=129",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Plex software transcoding limits",
+   "claim": "Plex's compatibility table rates the exact AS6508T for SD and 720p software transcoding, some 1080p software transcoding, and neither of its two 2160p software categories. It marks every hardware-transcoding category and external GPU support as unavailable for this model.",
+   "kind": "compatibility",
+   "source": "Plex NAS Compatibility spreadsheet, AS6508T row",
+   "url": "https://docs.google.com/spreadsheets/d/1MfYoJkiwSqCXg8cm5-Ac4oOLPRtCkgUxU0jdj3tmMPc/edit",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Disk hibernation versus system sleep",
+   "claim": "Asustor's ADM 5.1 hardware comparison lists disk hibernation for the AS6508T and explicitly lists no S3 system sleep mode. An AS6508T owner separately reported that the Sleep Mode setting was absent in ADM.",
+   "kind": "maker",
+   "source": "Asustor ADM 5.1 hardware comparison",
+   "url": "https://www.asustor.com/materials/datasheet/Datasheet_ADM5_1_ENG.pdf#page=7",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty coverage and remedy",
+   "claim": "Asustor's limited warranty sheet hosted by Amazon covers defects in materials or workmanship under normal use for three years from purchase. It excludes accessories, user-installed drives and data loss. Asustor can repair the defect or provide an equivalent new or reconditioned replacement. Newegg's exact-model listing also states a three-year warranty.",
+   "kind": "policy",
+   "source": "Asustor Limited Warranty sheet hosted by Amazon",
+   "url": "https://m.media-amazon.com/images/I/71UP9Z0GYJS.pdf#page=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty claim procedure",
+   "claim": "The limited warranty sheet directs buyers to the original seller or distributor with proof of purchase and the serial number. If that channel is unavailable, it directs buyers to Asustor Technical Support for international RMA and says handling, two-way freight and import-related charges can apply.",
+   "kind": "policy",
+   "source": "Asustor Limited Warranty sheet hosted by Amazon",
+   "url": "https://m.media-amazon.com/images/I/71UP9Z0GYJS.pdf#page=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "UK security-support declaration",
+   "claim": "Asustor's exact-model UK PSTI declaration, dated 2026-04-23, states a five-year defined security-support period and limits that declaration to products sold in the UK. The PDF does not specify a calendar end date.",
+   "kind": "regulation",
+   "source": "Asustor AS6508T UK PSTI Statement of Compliance",
+   "url": "https://downloadgb.asustor.com/download/docs/PSTI_UK/ASUSTOR_PSTI_AS6508T.pdf#page=1",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "What speeds should I expect from one 10GbE port?",
+   "answer": "IT Pro's four-disk RAID 5 array averaged 5.1 Gbps read and 3.6 Gbps write for a 25 GB file. Its backup folder copied at 1.3 Gbps. Mobile01 recorded about 950 MB/s reading and 410 MB/s writing in a different Windows 10GbE setup. The direction and workload made a substantial difference in both tests.",
+   "urls": [
+    "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy",
+    "https://www.mobile01.com/topicdetail.php?f=494&t=6062481"
+   ]
+  },
+  {
+   "question": "Do I need two Ethernet cables or a 10GbE switch to use it?",
+   "answer": "One Ethernet connection is enough for setup. ServeTheHome confirmed that the 10GbE ports are RJ45 copper and can negotiate down to 1GbE. For 10GbE through a switch, the NAS, switch port and client adapter all need to support that rate. IT Pro's 18.5 Gbps result combined traffic from two hosts.",
+   "urls": [
+    "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=5",
+    "https://www.servethehome.com/asustor-lockerstor-8-as6508t-review/",
+    "https://www.itpro.com/server-storage/network-attached-storage-nas/356512/asustor-lockerstor-8-as6508t-review-a-speedy"
+   ]
+  },
+  {
+   "question": "Can it run Plex itself, or should I use a separate Plex server?",
+   "answer": "Plex lists the AS6508T as a supported NAS with software transcoding for SD, 720p and some 1080p. For compatible clients it can serve 4K files by Direct Play. Use a separate Plex host if you expect 4K conversion or subtitle burn-in that requires a video transcode. The AS6508T can still store the library on a network share.",
+   "urls": [
+    "https://docs.google.com/spreadsheets/d/1MfYoJkiwSqCXg8cm5-Ac4oOLPRtCkgUxU0jdj3tmMPc/edit",
+    "https://forums.plex.tv/t/best-nas-device-for-media-server/902398",
+    "https://forums.plex.tv/t/why-i-cant-play-this-mkv-media-file-with-a-subtitle-log-direct-play-is-disabled/849337"
+   ]
+  },
+  {
+   "question": "What do I have to buy separately to get started?",
+   "answer": "Buy at least one compatible SATA drive and have a Phillips screwdriver. The enclosure ships diskless with mounting screws, an AC cord and four Ethernet cables. ServeTheHome identified two of the cables as Cat 6a. M.2 drives are optional.",
+   "urls": [
+    "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=5",
+    "https://www.servethehome.com/asustor-lockerstor-8-as6508t-review/",
+    "https://www.newegg.com/asustor-as6508t/p/14P-0016-000D9?OUR=1&item=14P-0016-000D9"
+   ]
+  },
+  {
+   "question": "Should I buy M.2 SSDs for a media library?",
+   "answer": "For long sequential copies, Cachem observed transfers going directly to the hard disks even with cache installed. Cache is more relevant for repeated small or random reads. Zebulon documented read-only and read/write modes. If you install two M.2 drives, follow Asustor's pairing guidance and use the same protocol in both slots.",
+   "urls": [
+    "https://www.cachem.fr/nas-test-asustor-as6508t/",
+    "https://www.zebulon.fr/dossiers/tests-materiels/test-du-nas-lockerstor-8-as6508t.html",
+    "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/V2/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=16"
+   ]
+  },
+  {
+   "question": "Can I set it up without a cloud account or mobile app?",
+   "answer": "Yes. Asustor documents initialization through the local web interface or the front LCD. AiMaster is optional. The ADM user guide requires an Asustor ID for App Central downloads and Cloud ID service.",
+   "urls": [
+    "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=5",
+    "https://downloadgb.asustor.com/download/docs/User_Guide/ADM30/ASUSTOR_NAS_USER_GUIDE_ENU_3.4.0.0514_v1.pdf?20230512=#page=86"
+   ]
+  },
+  {
+   "question": "Can I add more than eight drives and what does that require?",
+   "answer": "Yes. One four-bay USB Xpanstor 4 AS5004U brings the total to 12 SATA bays and two bring it to 16. Asustor's Xpanstor 4 manual explicitly lists the AS65 series for two simultaneous units.",
+   "urls": [
+    "https://downloadgb.asustor.com/download/docs/QIG/AS5004U/ASUSTOR_AS5004U_QIG_ENU_4.20607.pdf#page=13"
+   ]
+  },
+  {
+   "question": "Can I move my existing Asustor drives into this chassis without wiping them?",
+   "answer": "Asustor supports migration between compatible models and advises backing up first. If the replacement prompts for destructive initialization, stop before confirming. One AS6508T owner recovered the original array after updating the replacement to the same ADM beta using a spare drive.",
+   "urls": [
+    "https://support.asustor.com/knowledgebase.php?article=129",
+    "https://www.reddit.com/r/asustor/comments/q32xwu/migrating_hdds_to_replacement_nas_without_loosing/",
+    "https://downloadgb.asustor.com/download/docs/QIG/AS65XXT/ASUSTOR_AS65XXT_QIG_ENU_340606.pdf#page=5"
+   ]
+  },
+  {
+   "question": "Can the entire NAS go to sleep overnight?",
+   "answer": "Asustor lists disk hibernation and no S3 suspend-to-RAM mode for the AS6508T. An exact-model owner also reported that ADM did not show the Sleep Mode option.",
+   "urls": [
+    "https://www.asustor.com/materials/datasheet/Datasheet_ADM5_1_ENG.pdf#page=7",
+    "https://www.reddit.com/r/asustor/comments/1o3j35r/does_lockerstor_as6508t_or_as6510t_support_s3/"
+   ]
+  },
+  {
+   "question": "What should I keep for a warranty claim?",
+   "answer": "Keep the purchase receipt and enclosure serial number. Asustor's three-year limited warranty sheet directs buyers to the original seller or distributor and allows a repair or equivalent replacement. Drive warranties are separate.",
+   "urls": [
+    "https://m.media-amazon.com/images/I/71UP9Z0GYJS.pdf#page=1",
+    "https://www.newegg.com/asustor-as6508t/p/14P-0016-000D9?OUR=1&item=14P-0016-000D9"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "Asustor Lockerstor 8 Gen3 AS6808T",
+   "why_compared": "It is the direct eight-bay ADM successor for buyers who want the same storage layout and built-in dual copper 10GbE. NASHQ explicitly pairs it with the AS6508T as its replacement model.",
+   "differences": "Asustor lists a Ryzen Embedded V3C14, 16 GB of ECC DDR5, four M.2 positions, two USB4 ports and two 5GbE ports alongside the two 10GbE ports. Asustor rates it at 25 W in disk hibernation and 2.4 W in S3 sleep. Its AS6508T comparison lists 37.2 W in disk hibernation and no S3 sleep.",
+   "urls": [
+    "https://www.nashq.com/p/asustor.html?v=122220260211",
+    "https://www.asustor.com/materials/datasheet/Datasheet_LOCKERSTOR_8_Gen3_AS6808T_ENG.pdf#page=6",
+    "https://www.asustor.com/materials/datasheet/Datasheet_ADM5_1_ENG.pdf#page=7"
+   ]
+  },
+  {
+   "name": "QNAP TS-873A-8G",
+   "why_compared": "A Plex shopper weighing eight-bay options listed it alongside the AS6508T. It also gives buyers a choice of QNAP operating systems and PCIe expansion.",
+   "differences": "QNAP lists two built-in 2.5GbE ports and two PCIe Gen 3 x4 slots. A compatible PCIe card is required for 10GbE, which ships built in on the Asustor. The QNAP has two NVMe slots, supports ECC memory and can run QTS or ZFS-based QuTS hero. QNAP lists hardware transcoding as optional with a compatible PCIe graphics adapter.",
+   "urls": [
+    "https://www.reddit.com/r/PleX/comments/16y7e6k/nas_plex_server_nvidia_shield_plex_player/",
+    "https://www.qnap.com/en/product/ts-873a/specs/hardware",
+    "https://www.qnap.com/en/product/ts-873a"
+   ]
+  },
+  {
+   "name": "UGREEN NASync DXP8800 Plus",
+   "why_compared": "It matches the eight SATA bays and built-in dual RJ45 10GbE and gives buyers an option for hosting hardware-transcoded Plex on the enclosure itself.",
+   "differences": "UGREEN lists an Intel Core i5-1235U, two Thunderbolt 4 ports, HDMI and a PCIe expansion slot. Intel confirms Quick Sync Video for that processor. UGREEN documents Plex hardware transcoding through Docker with graphics access and Plex Pass. Plex's compatibility table gives the AS6508T software-only transcoding.",
+   "urls": [
+    "https://ai.ugreen.com/products/ugreen-nasync-dxp8800-plus-nas-storage?from=nas-homepage",
+    "https://ai.ugreen.com/blogs/buying-guide/nas-hardware-buying-guide",
+    "https://www.intel.com/content/www/us/en/products/sku/226261/intel-core-i51235u-processor-12m-cache-up-to-4-40-ghz/specifications.html",
+    "https://docs.google.com/spreadsheets/d/1MfYoJkiwSqCXg8cm5-Ac4oOLPRtCkgUxU0jdj3tmMPc/edit"
+   ]
+  }
+ ],
+ "not_found": [
+  "Amazon blocked access to the supplied US listing and its customer-review page. Newegg's accessible page showed a review count but did not expose the review text.",
+  "No independent exact-model sound-pressure test with a stated distance, drive load and fan setting, or repeatable fully populated wall-power test with confirmed disk hibernation, was found.",
+  "The live model-filtered drive compatibility table was inaccessible. The largest currently validated internal HDD, its exact firmware and support for specific 24 TB or larger drives were not verified.",
+  "The exact current AS6508T firmware build and a U.S.-specific guaranteed security-update end date could not be verified from the accessible manufacturer pages.",
+  "The minimum ADM release that enables a standalone M.2 storage volume on the exact AS6508T and whether that volume can host the initial ADM installation were not verified from primary documentation.",
+  "No exact-model U.S. warranty claim with a verified approval, repair or replacement turnaround was found. The owner who documented migrating to a replacement did not identify how the replacement was obtained.",
+  "No representative long-term failure rate, confirmed current fix for the historical NFS or fan reports, or head-to-head shopper frequency data was found."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "It reported that the 100 W port dropped out around minute 22, leaving about 55 W total.",
+   "issue": "ChargerHub’s test description reports a drop to about 55 W, while its conclusion attributes that reading to the port initially loaded at 100 W. The article does not establish that 55 W was the combined output.",
+   "fix": "Around minute 22, ChargerHub reported a disruption on the port initially loaded at 100 W and a drop to about 55 W on the trace.",
+   "url": "https://www.ixbt.com/live/supply/obzor-zaryadnogo-ustroystva-anker-prime-160w-a2687-tri-porta-ekran-i-test-na-grani-vozmozhnostey.amp.html"
+  },
+  {
+   "sentence": "The A2687 user guide and Notebookcheck describe a C1 Priority split that budgets up to 100 W for the laptop on C1 and up to 60 W for the second device.",
+   "issue": "Notebookcheck reports the 100 W and 60 W figures without identifying the prioritized port or naming C1 Priority. Anker’s user guide identifies the mode and port.",
+   "fix": "Anker’s A2687 user guide shows that with two devices connected in C1 Priority, the laptop on C1 gets a budget of up to 100 W and the second device gets up to 60 W.",
+   "url": "https://www.notebookcheck.net/Compact-new-Anker-3-port-charger-launches-with-discount.1127046.0.html"
+  },
+  {
+   "sentence": "Anker says the laptop reduces its draw automatically above 80% battery.",
+   "issue": "Anker says charging power decreases automatically above 80% battery. Its support article does not attribute that reduction specifically to the laptop.",
+   "fix": "Anker says charging power decreases automatically once the battery exceeds 80%.",
+   "url": "https://service.anker.com/article-description/Why-can-t-the-single-port-output-of-Anker-Prime-Charger-160W-3-Ports-Smart-Display-reach-140W"
+  },
+  {
+   "sentence": "Anker Support gives the page's single-port limit as the USB Power Delivery ceiling for compatible laptops.",
+   "issue": "The unnamed limit is ambiguous. Anker’s specifications list a 150 W single-port maximum under its own protocol and separately specify up to 140 W over USB Power Delivery.",
+   "fix": "Anker specifies up to 140 W over USB Power Delivery 3.1 from one A2687 port for a laptop that supports that input.",
+   "url": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan"
+  },
+  {
+   "sentence": "In other modes, Anker says to set the port budget above 45 W.",
+   "issue": "Anker specifies that the connected port must be able to deliver more than 45 W. The FAQ does not instruct users to configure a custom budget in every other mode.",
+   "fix": "In other modes, Anker says to use a port that can supply more than 45 W in the selected mode.",
+   "url": "https://service.anker.com/au/article-description/Anker-Prime-Charger-160W-3-Ports-GaNPrime-FAQ"
+  },
+  {
+   "sentence": "Other r/UsbCHardware owners reported sustained charging on a single port.",
+   "issue": "The owners describe sustained power to individual devices without specifying whether the other ports were idle. One report concerns powering a light.",
+   "fix": "Other r/UsbCHardware owners reported sustained high power draw with MacBook Pros and an Amaran light.",
+   "url": "https://www.reddit.com/r/UsbCHardware/comments/1re22nd/are_there_any_nonsponsored_reviews_for_the_anker/"
+  },
+  {
+   "sentence": "Anker gives a typical firmware update time of seven to ten minutes and tells you to keep the app open and disconnect charging devices during the update.",
+   "issue": "The user guide gives the stated duration and says to keep the app open and avoid charging other devices. It does not instruct users to physically disconnect them.",
+   "fix": "Anker says firmware updates usually take seven to ten minutes. Keep the app open and avoid charging other devices during the update.",
+   "url": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/Anker_Prime_Charger_160W_3_Ports_Smart_Display_User_Guide.pdf?v=1760066078"
+  },
+  {
+   "sentence": "At 77 °F in its single-port testing, Anker reports at least one hour at full output on 100–130 V and no reduction on 220–240 V.",
+   "issue": "Anker reports operation without derating under those conditions. The test note does not specify the wattage, so “full output” could be read as a claim about the charger’s proprietary 150 W mode.",
+   "fix": "At 77 °F, Anker reports single-port operation without derating at 220–240 V and for at least one hour at 100–130 V.",
+   "url": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan"
+  },
+  {
+   "sentence": "ChargerLAB weighed its teardown sample at about 206 g, below the weight in this page's specs.",
+   "issue": "ChargerLAB confirms the sample weight. The guide does not include the Dealectric page’s specification for comparison. Anker’s US listing supplies a verifiable comparison weight of 220 g.",
+   "fix": "ChargerLAB weighed its teardown sample at about 206 g. Anker’s US specifications list 220 g.",
+   "url": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan"
+  },
+  {
+   "sentence": "SHI lists a two-year limited manufacturer warranty for the A2687, and Anker's US policy limits warranty coverage to the original country of purchase.",
+   "issue": "The warranty duration and country limit are supported. For overseas use, the policy also explicitly says taking the charger outside the country of purchase voids the warranty.",
+   "fix": "SHI lists a two-year limited manufacturer warranty for the A2687. Anker’s US policy says taking the charger outside the country of purchase voids its limited warranty.",
+   "url": "https://us.anker.com/policies/refund-policy"
+  },
+  {
+   "sentence": "Anker's US policy asks for proof of purchase, the results of any troubleshooting and a serial number or clear evidence of the defect.",
+   "issue": "The policy specifies clear visual evidence of the defect and says it may require the serial number, visual evidence, or both.",
+   "fix": "Anker’s US policy requires proof of purchase and documentation of any troubleshooting results. It also requires the serial number, clear visual evidence of the defect, or both.",
+   "url": "https://us.anker.com/policies/refund-policy"
+  },
+  {
+   "sentence": "Anker may ask you to return the unit, and its policy puts an equivalent factory-refurbished unit first in the replacement order, followed by a new unit.",
+   "issue": "The policy specifies a factory-refurbished product of equal value and allows differences in appearance or features. A new unit is the fallback when a refurbished replacement is unavailable.",
+   "fix": "Anker may ask you to return the defective unit. It offers a factory-refurbished replacement of equal value when possible and sends a new unit if it has no refurbished replacement.",
+   "url": "https://us.anker.com/policies/refund-policy"
+  }
+ ]
+}

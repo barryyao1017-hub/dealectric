@@ -1,0 +1,406 @@
+{
+ "product": "Sun Gold Power 8KW 48V Split Phase Solar Inverter (SPH8048P)",
+ "findings": [
+  {
+   "topic": "Motor rating conflict",
+   "claim": "The US sales page advertises 6 HP, but the V1.3 manual linked from that page assigns 5 HP to the SPH8048P and 6 HP to the 10 kW SPH10048P. For a pump near either limit, confirm the rating for the unit being supplied before sizing around it.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, section 9",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Battery charging limits",
+   "claim": "The SPH8048P column specifies up to 180 A from solar, 100 A from grid or generator, and 180 A combined. The manual puts the 200 A solar and combined limits in the 10 kW model column, despite the 8 kW sales page advertising 200 A.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, section 9",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Overload and restart behavior",
+   "claim": "The manual lists shutdown after 5 minutes at 102\u2013110% load, 10 seconds at 110\u2013125%, and 5 seconds above 125%. It describes a 3-minute recovery and a manual restart after five overloads. These are protection thresholds. The 16 kW peak rating has no separately stated hold time.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, section 9",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Measured idle draw",
+   "claim": "James Ndungu reported 70\u2013100 W continuously at idle on the SPH8048P in his Inverter Geek review, last updated 2026-04-17. He describes a 48 V LiFePO4 garage installation but gives no meter, dwell time or source configuration for the idle reading.",
+   "kind": "measured",
+   "source": "Inverter Geek, James Ndungu",
+   "url": "https://invertergeek.com/inverter-reviews/sungoldpower-8000w-inverter-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Measured well-pump start",
+   "claim": "In a 2026-05-25 home-workshop review of a retail SPH8048P kit, tester Mark Holman reported that one 120 V leg dipped to 108 V for about 400 ms when his 1.5 HP, 240 V well pump started. The review gives no meter, waveform or starting-current trace. This is one reported pump start.",
+   "kind": "measured",
+   "source": "Homyprovement, Marc Mansson article with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Measured resistive overload",
+   "claim": "Mark Holman reported applying 9,500 W of electric heaters and getting about eight seconds before overload shutdown in the 2026-05-25 Homyprovement review. The article gives no instrumentation or repeat count. The experiment did not apply a 16 kW load.",
+   "kind": "measured",
+   "source": "Homyprovement, Marc Mansson article with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Measured fan noise",
+   "claim": "Mark Holman reported 48 dB at three feet under a moderate load and 52 dB at the same distance above 3 kW in his workshop, published 2026-05-25. The article omits the sound meter, frequency weighting and background reading.",
+   "kind": "measured",
+   "source": "Homyprovement, Marc Mansson article with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Measured battery-voltage display",
+   "claim": "In the 2026-05-25 review, Mark Holman compared the display with a calibrated multimeter at the battery terminals. The display showed 53.1 V versus 53.2 V at rest and 52.0 V versus 51.6 V at a 2 kW load. The readings were taken at different points, so they do not isolate display error from wiring voltage drop.",
+   "kind": "measured",
+   "source": "Homyprovement, Marc Mansson article with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Wi-Fi dropouts",
+   "claim": "Two separate hands-on reviewer accounts describe intermittent Wi-Fi monitoring. In the 2026-05-25 Homyprovement review, Mark Holman reported two dropouts in two weeks and re-entered his network credentials to reconnect. This is one of the two accounts.",
+   "kind": "owner-report",
+   "source": "Homyprovement, Marc Mansson article with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Wi-Fi dropouts",
+   "claim": "In the second account, James Ndungu described occasional connection drops with the bundled dongle and Solar Touch app in his SPH8048P kit review, last updated 2026-04-17. He gave no dropout count.",
+   "kind": "review-opinion",
+   "source": "Inverter Geek, James Ndungu",
+   "url": "https://invertergeek.com/inverter-reviews/sungoldpower-8kw-48v-inverter-kit-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Years of gel-battery operation",
+   "claim": "One owner, Complex-Iron-3430, reported on 2025-11-22 that their original SPH8048P had worked for a few years on a 48 V gel bank. They added a second unit after a mini-split pushed the first into overload. Single-owner anecdote.",
+   "kind": "owner-report",
+   "source": "Reddit r/SolarDIY, Complex-Iron-3430",
+   "url": "https://www.reddit.com/r/SolarDIY/comments/1p3homl/sungold_power_10kw_issues/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Parallel commissioning failure",
+   "claim": "The same Reddit owner reported that the second SPH8048P stayed in standby after parallel configuration. It woke on PV but delivered no output and would not start on the battery alone. The owner said both units ran the same firmware. No confirmed fix appears in the thread. This is the same owner as the gel-battery report.",
+   "kind": "owner-report",
+   "source": "Reddit r/SolarDIY, Complex-Iron-3430",
+   "url": "https://www.reddit.com/r/SolarDIY/comments/1p3homl/sungold_power_10kw_issues/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Home loads with scheduling",
+   "claim": "One unverified owner, @oksolar, reported on 2026-11-14 that their month-old installation ran a washer and dryer, refrigeration, most receptacles, lights and EV charging. They scheduled the dryer and EV charger for different times on a shared 240 V circuit and left the air conditioner off the system.",
+   "kind": "owner-report",
+   "source": "Charged Reviews, @oksolar",
+   "url": "https://chargedreviews.com/inverters/sungoldpower-sph8048p",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Early temperature fault and service",
+   "claim": "One DIY Solar Forum owner, Westxx, reported a persistent error 20 after two days of use in December 2025. The search-indexed thread records that SunGoldPower offered repair and return shipping, the owner paid to send the unit in after holding it about a month, and a separately purchased replacement worked. The owner identified an 8 kW SunGoldPower unit without giving its SKU. The direct thread returned an access error and the original unit's repair outcome could not be verified.",
+   "kind": "owner-report",
+   "source": "DIY Solar Forum, Westxx, search-indexed thread",
+   "url": "https://diysolarforum.com/threads/error-20-inverter-temp-persistent-code.118244/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Support response",
+   "claim": "In one SPH8048P kit review published 2026-05-25, Mark Holman reported a 22-minute phone wait for a setup question and a useful email reply within 24 hours. This was one support inquiry.",
+   "kind": "owner-report",
+   "source": "Homyprovement, Marc Mansson article with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Franklin SubDrive generator sizing",
+   "claim": "Franklin Electric's SubDrive Connect manual recommends 6,000 W for SubDrive20, 7,000 W for SubDrive30 and 11,000 W for SubDrive50. Its generator rule is 1.5 times maximum drive input watts, rounded up to the next common generator size. Using those figures as an inverter screening proxy puts one SPH8048P above the first two and below the third, before other loads. The comparison does not establish tested inverter compatibility.",
+   "kind": "compatibility",
+   "source": "Franklin Electric SubDrive Connect Installation and Operation Manual, Generator Sizing",
+   "url": "https://franklinagua.com/media/179473/226203103_subdrive_connect_om.pdf#page=10",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Two-wire Franklin pump compatibility",
+   "claim": "Franklin documents two-wire single-phase motor operation on supported SubDrive20 and SubDrive30 units. Its switch-label note identifies May 2024 or later production and firmware 5.6.0 or newer, and its two-wire surface-pump instructions require the FE Connect app for configuration. The SubDrive50 is outside that two-wire configuration.",
+   "kind": "compatibility",
+   "source": "Franklin Electric SubDrive Connect Installation and Operation Manual, Drive Configuration",
+   "url": "https://franklinagua.com/media/179473/226203103_subdrive_connect_om.pdf#page=10",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Two-wire submersible pressure tank",
+   "claim": "Franklin specifies at least a 20-gallon tank for its supported two-wire submersible applications so water remains available during the motor's minimum off-time. That requirement belongs to the pump drive installation.",
+   "kind": "compatibility",
+   "source": "Franklin Electric SubDrive Connect Installation and Operation Manual, Pressure Tank",
+   "url": "https://franklinagua.com/media/179473/226203103_subdrive_connect_om.pdf#page=10",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "PV string sizing",
+   "claim": "The SPH8048P accepts 11 kW of PV in total, with a 125\u2013425 VDC tracking window and 22 A maximum input current on each tracker. The 500 VDC figure is the open-circuit ceiling. String design has to allow for higher open-circuit voltage in cold weather.",
+   "kind": "compatibility",
+   "source": "Adventure Motion SPH8048P technical listing",
+   "url": "https://adventuremotion.com/collections/controllers-inverters/products/8kw-48v-split-phase-solar-inverter",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "One-leg loading",
+   "claim": "Adventure Motion's review of the SPH8048P documentation found no published continuous limit for one 120 V leg in split-phase mode and no load-imbalance derating table. The manual's 42 A figure appears in the output wiring table and does not establish a continuous per-leg rating.",
+   "kind": "compatibility",
+   "source": "Adventure Motion SPH8048P technical listing",
+   "url": "https://adventuremotion.com/collections/controllers-inverters/products/8kw-48v-split-phase-solar-inverter",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Closed-loop battery communication",
+   "claim": "The battery operating range is 40\u201360 VDC. The manual provides a dedicated RS485/CAN battery-management port and lists protocol options including SunGoldPower, PACE, Pylontech, Deye and Luxpower. Verify the specific battery's protocol and cable pinout before assuming it will communicate.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, settings 32\u201333 and section 6",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Running without a battery",
+   "claim": "The manual documents a utility-priority mode in which PV and mains can power loads together with no battery connected. Battery-free operation offers no stored backup when the other sources are unavailable.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, section 5.4",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Installation location",
+   "claim": "The SPH8048P is IP20 and intended for an indoor wall installation. Its specified ambient range is \u221210 to 55 \u00b0C, with output derating above 45 \u00b0C.",
+   "kind": "compatibility",
+   "source": "Solar Factory Outlet SPH8048P technical listing",
+   "url": "https://solarfactoryoutlet.net/product/solar-inverter-8000-watt-48v-split-phase-2/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Parallel installation requirements",
+   "claim": "The manual specifies a shielded DB15 communication cable, a shared battery bank and independent PV arrays for each inverter and tracker. It specifies one common AC input source for the parallel system.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, section 4.9",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Automatic generator start",
+   "claim": "The dry-contact port supports generator start and stop. The manual ties the contact behavior to battery thresholds and full charge. The generator needs a compatible remote-start interface.",
+   "kind": "manual",
+   "source": "SunGoldPower SPH8048P/SPH10048P User Manual V1.3, section 6.5",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Economy mode and small loads",
+   "claim": "Economy mode is disabled by default. When enabled, the unit can turn off AC output after five minutes below 50 W and restart above 50 W. This setting matters if small loads need continuous power.",
+   "kind": "compatibility",
+   "source": "Grid Getaway SPH8048P technical listing",
+   "url": "https://gridgetaway.com/products/8kw-off-grid-solar-inverter-ul1741",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Wired third-party monitoring",
+   "claim": "SolarAssistant explicitly lists the SPH8048P and documents wired connections over RS485 or a USB Type-B printer cable. This gives buyers a monitoring path independent of the bundled Wi-Fi dongle.",
+   "kind": "compatibility",
+   "source": "SolarAssistant SPH-P Solar Charger monitoring documentation",
+   "url": "https://solar-assistant.io/help/inverters/sungoldpower/SPH5048P",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Official PC monitoring",
+   "claim": "SunGoldPower lists Windows iPower software for the SPH8048P. Its guide documents a USB connection for viewing inverter data and changing parameters.",
+   "kind": "maker",
+   "source": "SunGoldPower Monitoring Software and linked iPower instructions",
+   "url": "https://sungoldpower.com/pages/monitoring-software",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Inverter-only box contents",
+   "claim": "Outbound Power lists the inverter, Wi-Fi box, parallel communication cable, a second communication cable, cable lugs and screws, manual and warranty card. The included parallel cable is also identified in the manufacturer's installation manual.",
+   "kind": "compatibility",
+   "source": "Outbound Power SPH8048P box list",
+   "url": "https://outboundpower.com/products/sungold-power-8kw-48v-split-phase-solar-inverter",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Installation items sold separately",
+   "claim": "Renewable Outdoors lists solar panels, PV disconnects, conduit, battery power cables and a transfer switch or critical-load panel separately. Its inverter-only option also requires a separately sourced battery bank if the buyer wants stored backup.",
+   "kind": "compatibility",
+   "source": "Renewable Outdoors SPH8048P box list and configurations",
+   "url": "https://renewableoutdoors.com/collections/energy-solutions/products/sungold-power-8kw-48v-split-phase-solar-inverter",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Model-specific warranty term",
+   "claim": "Grid Getaway advertises a two-year manufacturer warranty for the SPH8048P. SunGoldPower's general policy says the term varies by product, so confirm the model-specific term with the chosen seller and retain the receipt.",
+   "kind": "policy",
+   "source": "Grid Getaway SPH8048P warranty listing",
+   "url": "https://gridgetaway.com/products/8kw-off-grid-solar-inverter-ul1741",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty eligibility and shipping",
+   "claim": "SunGoldPower's policy requires proof of first purchase, limits coverage to the original buyer, and excludes misuse, modification and unauthorized repair. For verified faults within 30 days of receipt the policy covers shipping. After 30 days buyers ship the unit to its California facility at their expense and SunGoldPower covers covered repair work and return shipping, subject to the policy's exclusions.",
+   "kind": "policy",
+   "source": "SunGoldPower Warranty & Return policy",
+   "url": "https://sungoldpower.com/pages/warranty-return-1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Certification scope",
+   "claim": "Intertek certificate 2309A1674SHA-001, issued 2026-04-10 under control number 5028462, explicitly names SPH8048P as a standalone solar charger inverter under UL 1741 and CSA C22.2 No. 107.1. Its stated scope is standalone operation.",
+   "kind": "regulation",
+   "source": "Intertek Certificate of Compliance, mirrored by Device.report",
+   "url": "https://device.report/m/8320902c204a5dd6e3eb28bfa0155d12d00e62142f2f08f5df4e8124e4becd03.pdf",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Battery-system permitting",
+   "claim": "UL Solutions describes UL 9540 as certification of the energy storage system, including its power conversion and storage components working together. UL 9540A covers thermal-runaway fire-propagation testing. Where a permit requires UL 9540, verify the exact inverter-and-battery combination.",
+   "kind": "regulation",
+   "source": "UL Solutions Battery Energy Storage System Testing and Certification",
+   "url": "https://www.ul.com/services/energy-storage-system-testing-and-certification",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Will one SPH8048P start my 240 V well pump?",
+   "answer": "Check the pump's starting current, the battery bank's short-duration discharge capability and the other loads that will be on. SunGoldPower's linked manual gives the SPH8048P 5 HP while the listing says 6 HP. Mark Holman reported starting one 1.5 HP pump with a brief voltage dip. That result applies to his setup.",
+   "urls": [
+    "https://sungoldpower.com/products/8kw-off-grid-solar-inverter-ul1741",
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+    "https://www.homyprovement.com/sungoldpower-8000w-review/"
+   ]
+  },
+  {
+   "question": "Can it run a Franklin SubDrive20, SubDrive30 or SubDrive50 Connect?",
+   "answer": "Franklin's generator recommendations are 6, 7 and 11 kW respectively. Comparing those figures with the SunGoldPower's 8 kW continuous rating gives the 20 and 30 a preliminary pass and puts the 50 beyond one unit. That is a screening proxy. Confirm the drive, battery bank and simultaneous loads before relying on the pairing.",
+   "urls": [
+    "https://franklinagua.com/media/179473/226203103_subdrive_connect_om.pdf#page=10",
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+   ]
+  },
+  {
+   "question": "How many solar panels can I connect?",
+   "answer": "There is no fixed panel count. Use each panel's electrical data to keep both strings within the 125\u2013425 V operating window and 22 A per tracker, and keep cold-weather open-circuit voltage within the 500 V ceiling. The manual gives 11 kW total PV input.",
+   "urls": [
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+    "https://adventuremotion.com/collections/controllers-inverters/products/8kw-48v-split-phase-solar-inverter"
+   ]
+  },
+  {
+   "question": "Can I use a third-party 48 V battery, and what charge current should I plan for?",
+   "answer": "A suitable battery must fit the 40\u201360 V range and support the system's charging and discharge needs. Use a supported BMS protocol for closed-loop communication or confirm the appropriate user-defined settings with the battery maker. The SPH8048P manual specifies up to 100 A from AC and 180 A from solar or combined charging. Set a lower limit when the battery requires it.",
+   "urls": [
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+    "https://gridgetaway.com/products/8kw-off-grid-solar-inverter-ul1741"
+   ]
+  },
+  {
+   "question": "Do I need Wi-Fi or a cloud account to set it up?",
+   "answer": "The inverter has a local LCD and physical setup controls. SunGoldPower documents Windows iPower over USB, and SolarAssistant supports wired monitoring. The mobile monitoring module is a separate route. Its current cloud-account requirements could not be verified.",
+   "urls": [
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+    "https://sungoldpower.com/pages/monitoring-software",
+    "https://solar-assistant.io/help/inverters/sungoldpower/SPH5048P"
+   ]
+  },
+  {
+   "question": "Can I use a generator, and can the inverter start it automatically?",
+   "answer": "The inverter accepts a generator on its AC input and can charge batteries while supplying loads. It has dry contacts for a generator with a compatible remote-start interface. Match the generator to the required AC configuration and allow for charging and passed-through loads.",
+   "urls": [
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf",
+    "https://renewableoutdoors.com/collections/energy-solutions/products/sungold-power-8kw-48v-split-phase-solar-inverter"
+   ]
+  },
+  {
+   "question": "Can I export power or use the inverter's ETL certificate for a battery-system permit?",
+   "answer": "The Intertek certificate covers a standalone inverter. Use it for off-grid or backup service with utility power as an input. If the permit requires UL 9540, check the listing for the complete inverter and battery combination.",
+   "urls": [
+    "https://device.report/m/8320902c204a5dd6e3eb28bfa0155d12d00e62142f2f08f5df4e8124e4becd03.pdf",
+    "https://www.ul.com/services/energy-storage-system-testing-and-certification",
+    "https://renewableoutdoors.com/collections/energy-solutions/products/sungold-power-8kw-48v-split-phase-solar-inverter"
+   ]
+  },
+  {
+   "question": "Can I draw all 8 kW from one 120 V leg in split-phase mode?",
+   "answer": "The 8 kW rating is for total output. The published documentation reviewed gives no continuous per-leg figure. Have the installer confirm the limit and plan the distribution of large 120 V loads across both legs.",
+   "urls": [
+    "https://adventuremotion.com/collections/controllers-inverters/products/8kw-48v-split-phase-solar-inverter",
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+   ]
+  },
+  {
+   "question": "What else do I need to buy with the inverter-only version?",
+   "answer": "Outbound Power lists the monitoring module, communication leads, lugs, screws, manual and warranty card in its box. Budget separately for the battery bank if you need stored backup, plus site wiring and electrical protection. A PV installation also needs the array and its disconnects. The inverter needs a ventilated indoor mounting location.",
+   "urls": [
+    "https://outboundpower.com/products/sungold-power-8kw-48v-split-phase-solar-inverter",
+    "https://renewableoutdoors.com/collections/energy-solutions/products/sungold-power-8kw-48v-split-phase-solar-inverter",
+    "https://solarfactoryoutlet.net/product/solar-inverter-8000-watt-48v-split-phase-2/"
+   ]
+  },
+  {
+   "question": "How long is the warranty, and who pays to ship a failed inverter?",
+   "answer": "Grid Getaway advertises two years for this model. SunGoldPower's policy requires original-purchase proof and says it covers shipping for a verified fault within 30 days of receipt. After that, the buyer pays to ship the unit in and SunGoldPower covers covered repair and return shipping. Confirm the term and claim route with the seller.",
+   "urls": [
+    "https://gridgetaway.com/products/8kw-off-grid-solar-inverter-ul1741",
+    "https://sungoldpower.com/pages/warranty-return-1"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "EG4 6000XP",
+   "why_compared": "A 48 V split-phase off-grid all-in-one for smaller backup loads. A SolarDIY buyer directly weighed it against SunGoldPower's adjacent 6.5 kW model.",
+   "differences": "EG4 specifies 6 kW continuous and 8 kW of usable PV input. It publishes timed surge figures of 12 kW for about 3.5 seconds and 11 kW for about 5 seconds, plus a five-year standard warranty. The SPH8048P gives more continuous output and PV capacity.",
+   "urls": [
+    "https://www.reddit.com/r/SolarDIY/comments/1p0top1/sungold_aio_inverters_am_i_about_to_make_a_mistake/",
+    "https://eg4electronics.com/wp-content/uploads/2024/04/EG4-6000XP-Inverter-Spec-Sheet.pdf",
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+   ]
+  },
+  {
+   "name": "Growatt SPF 12000T DVM-MPV",
+   "why_compared": "The Homyprovement reviewer considered Growatt's 12000T line while shopping for the SPH8048P kit. The DVM-MPV is a split-phase option for buyers who want more output from one inverter.",
+   "differences": "Growatt specifies 12 kW continuous and a 36 kW surge rating. Its PV limit is 7 kW with 250 V maximum open circuit, compared with 11 kW and 500 V on the SPH8048P. Existing high-voltage strings may need redesign for the Growatt.",
+   "urls": [
+    "https://www.homyprovement.com/sungoldpower-8000w-review/",
+    "https://us.growatt.com/upload/file/SPF_4000-12000T_DVM-MPV_Datasheet_EN_202212.pdf#page=2",
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+   ]
+  },
+  {
+   "name": "Schneider Electric XW Pro 6848 NA 120/240 V",
+   "why_compared": "The Homyprovement reviewer considered the XW Pro. Buyers with motor loads can compare its published overload duration, and buyers who need utility export can check its documented grid-interactive features.",
+   "differences": "Schneider specifies 6.8 kW continuous, 8.5 kW for 30 minutes and 12 kW for 60 seconds at 25 \u00b0C. Its datasheet lists grid sell and separate MPPT charge controllers as compatible equipment. The SPH8048P offers 8 kW continuous and built-in PV trackers in one unit.",
+   "urls": [
+    "https://www.homyprovement.com/sungoldpower-8000w-review/",
+    "https://download.se.com/files?p_Doc_Ref=XWPro-UL_Datasheet&p_enDocType=Catalog#page=2",
+    "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+   ]
+  }
+ ],
+ "not_found": [
+  "No instrumented lab report, repeatable 8 kW continuous-output test, timed 16 kW surge test, or controlled 5 HP or 6 HP motor-start test for the SPH8048P surfaced in the reviews, videos and forums checked. The published measurements are field reports with incomplete methods.",
+  "No direct SPH8048P test with a Franklin SubDrive20, SubDrive30 or SubDrive50 Connect was found. Franklin's generator table supports a sizing comparison only.",
+  "No written manufacturer clarification tied the conflicting 5 HP versus 6 HP and 180 A versus 200 A figures to a hardware revision, firmware release or serial-number range.",
+  "No definitive continuous per-leg rating, load-imbalance curve, or independently measured efficiency and temperature-derating curve was found for this SKU.",
+  "No public SPH8048P firmware changelog, confirmed fix for the exact-model parallel standby report, or usable failure-rate data was found. The manufacturer-linked ReeWray Outdoors video was identifiable as an installation walkthrough, but its measurement details could not be verified from the accessible material.",
+  "No firsthand confirmation of the current mobile app's sign-in requirements or a uniform box inventory across every seller was found. The box findings describe the configurations identified by the named sellers.",
+  "No completed repair record for the December 2025 error-20 report was verified. The direct DIY Solar Forum page denied access and the account was available in indexed thread text. Amazon blocked direct access to its review pages.",
+  "No current Intertek directory record or UL 9540 listing for an exact SPH8048P and battery combination was independently verified. The April 2026 Intertek certificate was available and reviewed.",
+  "No buyer-search, clickstream or cross-shopping data was available to rank rival models or FAQ frequency. The rivals reflect documented comparisons and the FAQs reflect purchase decisions raised by the sources."
+ ]
+}

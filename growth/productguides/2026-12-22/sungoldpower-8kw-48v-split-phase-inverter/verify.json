@@ -1,0 +1,65 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Use those figures to screen how much capacity a drive would leave for other loads.",
+   "issue": "Franklin’s generator recommendations factor in a sizing margin and round up to a standard generator size. Treating them as drive demand would give misleading estimates of the inverter capacity available for other loads.",
+   "fix": "Use Franklin’s recommendations as a preliminary generator-sizing comparison. To estimate inverter capacity for other loads, check the drive’s maximum input requirements and the loads that will run at the same time.",
+   "url": "https://franklinagua.com/media/179473/226203103_subdrive_connect_om.pdf#page=10"
+  },
+  {
+   "sentence": "SunGoldPower’s manual lists overload shutdown after five minutes at 102–110% load, 10 seconds at 110–125% and five seconds above 125%.",
+   "issue": "The manual uses strict inequalities for the first two bands. The ranges as written assign two different times to exactly 110% and imply specified behavior at exactly 102% and 125%.",
+   "fix": "SunGoldPower’s manual says AC output shuts off after five minutes above 102% and below 110% load, after 10 seconds above 110% and below 125%, and after five seconds above 125%.",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+  },
+  {
+   "sentence": "The U.S. product page gives the higher charging figure shown in the specs above, which the manual assigns to the solar and combined limits of the SPH10048P.",
+   "issue": "The U.S. listing advertises 200 A, and the manual assigns 200 A solar and combined charging to the SPH10048P. The supplied draft omits the specs block referenced by the sentence.",
+   "fix": "SunGoldPower’s U.S. product page advertises up to 200 A of battery charging. The V1.3 manual assigns 200 A solar and combined charging limits to the SPH10048P.",
+   "url": "https://sungoldpower.com/products/8kw-off-grid-solar-inverter-ul1741"
+  },
+  {
+   "sentence": "SunGoldPower’s manual documents a dry contact that can start and stop a generator with a compatible remote-start interface based on battery charge thresholds.",
+   "issue": "Section 6.5 also requires the generator to have an automatic transfer switch. It describes switching based on battery voltage thresholds and full charge.",
+   "fix": "SunGoldPower’s manual documents dry-contact generator start and stop based on battery voltage thresholds and a full-charge condition. The generator must have an automatic transfer switch and support remote start and stop.",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+  },
+  {
+   "sentence": "Holman reported two Wi-Fi dropouts in two weeks and said he re-entered his network credentials to reconnect.",
+   "issue": "The review mentions two weeks of daily use and reports two app disconnections, but gives no timeframe for the two incidents.",
+   "fix": "Holman reported that the Wi-Fi app lost its connection to the inverter twice and that he had to re-enter his network credentials to reconnect.",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/"
+  },
+  {
+   "sentence": "Outbound Power lists the inverter, Wi-Fi box, parallel communication cable, a second communication cable, lugs, screws, manual and warranty card.",
+   "issue": "Outbound Power’s current package list for one unit names only the inverter and one parallel communication cable. The other accessories are unconfirmed for that seller’s package.",
+   "fix": "Outbound Power lists the SPH8048P inverter and one parallel communication cable in its single-inverter package.",
+   "url": "https://outboundpower.com/products/sungold-power-8kw-48v-split-phase-solar-inverter"
+  },
+  {
+   "sentence": "For one setup question, Holman reported a 22-minute phone wait and a useful email reply within 24 hours.",
+   "issue": "The review identifies the subject of the phone call and reports the email response separately. It does not say whether the email addressed the same question.",
+   "fix": "Holman reported waiting 22 minutes on hold for a split-phase setup question. He also reported receiving a useful email reply within 24 hours.",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/"
+  },
+  {
+   "sentence": "Schneider Electric rates the XW Pro 6848 NA at 6.8 kW continuous, 8.5 kW for 30 minutes and 12 kW for 60 seconds at 25 °C.",
+   "issue": "These are standalone ratings for the 120/240 V split-phase configuration. The same datasheet gives different continuous and 30-minute ratings for the 120 V configuration under the same model name.",
+   "fix": "At 25 °C in standalone operation, Schneider Electric rates the 120/240 V split-phase XW Pro 6848 NA at 6.8 kW continuous, 8.5 kW for 30 minutes and 12 kW for 60 seconds.",
+   "url": "https://download.se.com/files?p_Doc_Ref=XWPro-UL_Datasheet&p_enDocType=Catalog#page=2"
+  },
+  {
+   "sentence": "Compare its timed output if you’re sizing around a motor load, and account for the separate controllers if you’re adding solar.",
+   "issue": "The datasheet supports two solar configurations. Separate MPPT charge controllers apply to DC-coupled solar, while AC-coupled solar uses a separate PV inverter.",
+   "fix": "Compare the timed output with your motor’s startup requirements. For solar, account for an MPPT charge controller in a DC-coupled system or a PV inverter in an AC-coupled system.",
+   "url": "https://download.se.com/files?p_Doc_Ref=XWPro-UL_Datasheet&p_enDocType=Catalog#page=2"
+  },
+  {
+   "sentence": "SunGoldPower’s U.S. product page advertises a 6 HP loaded-motor rating, which is the figure shown in the product specs above.",
+   "issue": "The fetched page shows a proxy connection error (ERR_TUNNEL_CONNECTION_FAILED), so the advertised 6 HP rating could not be verified from the page text. The supplied draft also omits the product specs block.",
+   "fix": "cut",
+   "url": "https://sungoldpower.com/products/8kw-off-grid-solar-inverter-ul1741"
+  }
+ ]
+}

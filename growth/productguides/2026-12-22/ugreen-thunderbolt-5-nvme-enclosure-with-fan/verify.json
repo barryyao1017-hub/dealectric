@@ -1,0 +1,47 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "On Windows, SSD-Tester’s Markus averaged about 1,068 MB/s in an AS SSD copy test with two large ISO files, about 734 MB/s with a mixed-size game folder, and about 314 MB/s with a program folder full of small files.",
+   "issue": "SSD-Tester calls the workload ISO but describes its contents only as two large files. It does not identify their file format.",
+   "fix": "In SSD-Tester’s Windows AS SSD copy test, Markus recorded about 1,068 MB/s for the ISO workload with two large files, about 734 MB/s for a game folder with mixed file sizes, and about 314 MB/s for a program folder with many small files.",
+   "url": "https://ssd-tester.co.uk/ugreen_thunderbolt_5.html"
+  },
+  {
+   "sentence": "In a later follow-up on r/MacStudio, one owner using a 1 TB Samsung 990 with an M4 Max Mac Studio reported consistent speeds and what they considered acceptable warmth in daily use.",
+   "issue": "The owner reported consistent speeds and acceptable temperatures in a follow-up. They did not say how often they used the enclosure.",
+   "fix": "In a later follow-up on r/MacStudio, one owner who paired a 1 TB Samsung 990 with an M4 Max Mac Studio reported consistent speeds and said the enclosure got warm but its temperatures seemed acceptable.",
+   "url": "https://www.reddit.com/r/MacStudio/comments/1jq5hr7/comment/nsr8bnu/"
+  },
+  {
+   "sentence": "The compatibility row above lists Thunderbolt 3.",
+   "issue": "The supplied guide contains no compatibility row. UGREEN’s US listing confirms its own conditional Thunderbolt 3 support but cannot verify the referenced row.",
+   "fix": "cut",
+   "url": "https://us.ugreen.com/products/ugreen-nvme-80gbps-storage-case-8tb"
+  },
+  {
+   "sentence": "You supply the SSD, and ChargerLAB found that the enclosure draws power through its host cable.",
+   "issue": "ChargerLAB documents one USB-C input and shows that the box contains neither an SSD nor a separate power adapter. The teardown does not report a host-power test.",
+   "fix": "You supply the SSD. ChargerLAB’s teardown shows a single USB-C input, and the box includes no separate power adapter.",
+   "url": "https://www.chargerlab.com/teardown-of-ugreen-thunderbolt-5-80gbps-m-2-nvme-ssd-enclosure-d705/"
+  },
+  {
+   "sentence": "Choose exFAT if the drive needs to move between a Mac and a Windows PC.",
+   "issue": "Apple’s formatting instructions recommend exFAT for shared disks over 32 GB and MS-DOS (FAT) for disks of 32 GB or less. The sentence drops the size condition.",
+   "fix": "For a disk over 32 GB that you plan to use with both a Mac and a Windows PC, Apple recommends exFAT.",
+   "url": "https://support.apple.com/en-gb/guide/disk-utility/-dskutl1010/mac"
+  },
+  {
+   "sentence": "Its policy says it can also request visible evidence, a serial number where available, or a return for inspection.",
+   "issue": "The policy requires visible evidence and the serial number if the defective item is damaged and those are available. A return for inspection is a separate possible requirement.",
+   "fix": "If the defective item is damaged, UGREEN requires visible evidence and the item’s serial number when available. It may also require a return for inspection.",
+   "url": "https://us.ugreen.com/pages/warranty"
+  },
+  {
+   "sentence": "In one r/UsbCHardware owner’s direct Blackmagic comparison with the same 2 TB Samsung 9100 Pro, the DotDisk wrote at 6,452 MB/s and the D705 at 6,430 MB/s.",
+   "issue": "The rounded results match the owner’s table. The post lists two 2 TB Samsung 9100 Pro SSDs and does not establish that the same physical SSD produced both results.",
+   "fix": "In one r/UsbCHardware owner’s direct Blackmagic tests using 2 TB Samsung 9100 Pro SSDs, the DotDisk wrote at about 6,452 MB/s and the D705 at about 6,430 MB/s.",
+   "url": "https://www.reddit.com/r/UsbCHardware/comments/1wq68sz/thunderbolt_5_enclosure_benchmarks_on_latest_16in/"
+  }
+ ]
+}

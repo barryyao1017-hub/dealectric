@@ -41,3 +41,7 @@ after wave 1 (up to 3 pairs per category, round-robin), coin flip `random.Random
 words 517 guided / 502 unguided; ChatGPT-User opens in 30 days 33 / 31; 6 Amazon pairs. Same models and steps as wave 1;
 Astra re-checks 10 random wave-2 guides. Wave 2 is read 14 and 28 days after it goes live and pooled with wave 1 by
 pair (100 pairs in all).
+
+**Wave 2 made 2026-12-22**, all on Codex (no Claude job): guides 1,161-1,432 words. Sol's check found 492 problems;
+Astra's re-check of 10 found 6 substantive slips (3 unsupported, 3 misattributed, none wrong) plus wording nits,
+all applied. Only the 50 wave-2 guided pages changed in the build; no unguided page of either wave changed.

@@ -1,0 +1,410 @@
+{
+ "product": "UGREEN NASync DH4300 Plus 4-Bay Home NAS",
+ "findings": [
+  {
+   "topic": "Real file copies over 1GbE and 2.5GbE",
+   "claim": "Thomas Bergbold's review, published 2025-11-02, used Helios LAN Test with four 4 TB Seagate IronWolf drives. RAID 5 reached 103 MB/s read and 92 MB/s write over 1GbE, and 220 MB/s read and 140 MB/s write over 2.5GbE.",
+   "kind": "measured",
+   "source": "Macwelt",
+   "url": "https://www.macwelt.de/article/2946199/ugreen-dh4300-plus-im-test-wie-gut-ist-das-familien-nas-wirklich.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Peak benchmark versus practical RAID 5 transfers",
+   "claim": "Michael Barton's review, published 2025-10-13, recorded 295 MB/s read and 258 MB/s write in CrystalDiskMark with four 4 TB HDDs in RAID 5. His practical transfers reached about 251 MB/s read and 229 MB/s write on the same setup.",
+   "kind": "measured",
+   "source": "Techtest",
+   "url": "https://techtest.org/das-ugreen-nasync-dh4300-plus-im-test-wie-gut-ist-der-rk3588c/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Windows SMB speed on a large file",
+   "claim": "In a review published 2026-01-20, Nerces copied an archive of several dozen gigabytes using Windows 11 File Explorer over SMB. The RAID 5 setup on 2.5GbE reached about 282 MB/s from the NAS and 230 MB/s to it.",
+   "kind": "measured",
+   "source": "Clubic",
+   "url": "https://www.clubic.com/test-produit-595168-test-ugreen-nasync-dh2300-plus-ugreen-monte-en-puissance-avec-un-nas-4-baies-a-petit-prix.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "SATA SSD cache and its bay cost",
+   "claim": "Noud van Kruysbergen's review, published 2025-10-06, measured 280 MB/s read and 179 MB/s write on the WD Red Plus HDD setup with c't NAS-bench. Two SATA SSDs used as a read/write cache for the HDD volume returned 279 MB/s read and 219 MB/s write. The reviewer configured one SATA SSD for read cache or two for read/write cache, each occupying a regular drive bay.",
+   "kind": "measured",
+   "source": "c't Netherlands",
+   "url": "https://www.ct.nl/reviews/ugreen-dh4300-plus-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "External USB backup speed",
+   "claim": "Sergio De Luz's review, published 2025-10-06, copied between a Samsung 990 EVO Plus in a 40Gbps external enclosure and two internal WD SA500 SATA SSDs in RAID 0. The rear USB-A test reached 394 MB/s into the NAS and 249 MB/s out. The front USB-C test reached 384 MB/s in and 236 MB/s out. RedesZone identified both ports as 5Gbps USB 3.2 Gen 1.",
+   "kind": "measured",
+   "source": "RedesZone",
+   "url": "https://www.redeszone.net/analisis/nas/ugreen-nasync-dh4300-plus/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Power with four hard drives",
+   "claim": "Thomas Bergbold's 2025-11-02 review measured 26 W during file transfers, 18.8 W while idle and 6.8 W with all four 4 TB Seagate IronWolf drives asleep.",
+   "kind": "measured",
+   "source": "Macwelt",
+   "url": "https://www.macwelt.de/article/2946199/ugreen-dh4300-plus-im-test-wie-gut-ist-das-familien-nas-wirklich.html",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Power without disks",
+   "claim": "Michael Barton measured about 5 W with no drives installed and the 2.5GbE link connected. With four 4 TB HDDs, he measured about 20 W idle and 27 W under network load. The review was published 2025-10-13.",
+   "kind": "measured",
+   "source": "Techtest",
+   "url": "https://techtest.org/das-ugreen-nasync-dh4300-plus-im-test-wie-gut-ist-der-rk3588c/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Operating noise at one meter",
+   "claim": "Myrhdin's 2025-12-23 review reported 27\u201331 dB(A) at one meter in continuous operation with four 4 TB Seagate IronWolf HDDs in RAID 5. The same review measured 6 W with the disks asleep and 31 W under sustained load using a wattmeter.",
+   "kind": "measured",
+   "source": "JeuxOnLine Hardware",
+   "url": "https://hardware.jeuxonline.info/actualite/65684/test-ugreen-dh4300-plus-nas-4-baies-maison",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Disk temperature during RAID synchronization",
+   "claim": "Sergio De Luz reported disk temperatures of 41\u201346\u00b0C about four hours into RAID 5 synchronization with four Seagate IronWolf Pro HDDs in a 27\u00b0C room. The review was published 2025-10-06.",
+   "kind": "measured",
+   "source": "RedesZone",
+   "url": "https://www.redeszone.net/analisis/nas/ugreen-nasync-dh4300-plus/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Phone uploads on a home network",
+   "claim": "In a hands-on review first published 2026-02-05 and updated 2026-02-27, the author timed an 8.8 GB iPhone video upload at 3 minutes 12 seconds. Five photos totaling 13.5 MB took about five seconds from the iPhone over Wi-Fi and under a second from a wired Mac on that setup.",
+   "kind": "measured",
+   "source": "\u3072\u3068\u3064\u306e\u97f3\u697d\u5ba4",
+   "url": "https://1102music.com/ugreen-dh4300plus-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Measured outage runtime with the US3000",
+   "claim": "Florian Burnel's test, published 2026-03-24, cut mains power to a US3000 powering a DH4300 Plus with four mechanical HDDs. It took 79 minutes to reach the configured 15% battery threshold and begin automatic shutdown.",
+   "kind": "measured",
+   "source": "IT-Connect",
+   "url": "https://www.it-connect.fr/test-ugreen-nas-ups-120w-une-protection-ideale-pour-votre-nas/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Plex conversion limits",
+   "claim": "In Sergio De Luz's 2025-10-06 Plex tests, 1080p-to-720p conversion played smoothly on both a movie and a TV episode. The two 4K-to-1080p tests repeatedly stalled. This was a playback test with those files and clients.",
+   "kind": "measured",
+   "source": "RedesZone",
+   "url": "https://www.redeszone.net/analisis/nas/ugreen-nasync-dh4300-plus/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Jellyfin hardware acceleration",
+   "claim": "Michael Barton reported in his 2025-10-13 review that the NAS converted a 4K Blu-ray in real time using the Rockchip video processor. He had to enable hardware transcoding in Jellyfin's settings.",
+   "kind": "review-opinion",
+   "source": "Techtest",
+   "url": "https://techtest.org/das-ugreen-nasync-dh4300-plus-im-test-wie-gut-ist-der-rk3588c/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Jellyfin installation method",
+   "claim": "UGREEN recommends the App Center build for this model because it supplies access to the Rockchip video processor. In Jellyfin, select Rockchip MPP under Playback \u2192 Transcoding and enable the supported formats.",
+   "kind": "compatibility",
+   "source": "UGREEN Jellyfin Installation Guide",
+   "url": "https://ai.ugreen.com/blogs/how-to/install-jellyfin-setup-step-by-step",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Drives waking after an update",
+   "claim": "Two distinct commenters reported recurring drive wake-ups in a thread about the DH4300 Plus. The original poster named UGOS 1.22.1.0022 and a 20\u201330-minute interval. The second commenter said turning off drive activation on login reduced the frequency. The original poster still saw wake-ups after trying that setting, and the second commenter did not specify a model or firmware version.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1ymz3bb/drives_waking_up_every_2030_minutes_for_no_reason/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Theater app and drive sleep",
+   "claim": "Single-owner anecdote. A DH4300 Plus owner with a three-drive IronWolf RAID 5 pool reported that the disks stayed awake for four days and slept again after they disabled Theater.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1sbmepq/what_does_the_system_starts_to_reorganize_storage/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Older WD Green disks showing as SSDs",
+   "claim": "Three distinct posters described the same drive-classification symptom in one thread. The original poster confirmed two 3 TB WD Green HDDs appeared as SSDs on a DH4300 Plus. One reply echoed the problem without specifying a model, and another said UGOS 1.8.11.0048 fixed it with the same WD disks.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1mhwlcf/ssdhdd_issue_on_dh4300_plus/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Linux Mint transfer slowdown",
+   "claim": "Single-owner anecdote. With four 24 TB WD Ultrastar HC590 HDDs in a synchronized Btrfs RAID 5 pool and a 2.5GbE link, the owner saw 114\u2013117 MB/s in Linux Mint's Nemo file manager over SMB. The same owner reported up to 200 MB/s over FTP and 240 MB/s through the NAS web interface.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1qn7f3j/1gbps_speed_in_4300_plus/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Firmware 1.21 update experience",
+   "claim": "Two distinct DH4300 Plus owners reported successful upgrades to UGOS 1.21.0.0190 on 2026-11-02 and 2026-11-03. One reported that the Apple TV client update had arrived while the corresponding Android TV client update was still unavailable to them.",
+   "kind": "owner-report",
+   "source": "UGREEN.FORUM DACH Community",
+   "url": "https://ugreen-forum.de/forum/thread/3393-ugos-pro-1-21-0-0190-firmware-update-changelog-infos/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Support replacement and recovery with original disks",
+   "claim": "Single-owner anecdote. An owner reported repeated photo-sync network errors, said UGREEN support recommended a replacement, and confirmed receiving it. The owner restored the original RAID 5 volume through the drive import option and reported that the existing sync task did not immediately reuse the old folders.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1lg9png/migrating_drives_from_an_existing_ugreen_nas_to_a/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Support diagnostics for a drive detection problem",
+   "claim": "Single-owner anecdote. An owner said support responded quickly, requested diagnostic logs and suggested cleaning the connectors. The disassembly guide they received was for the DXP4800 Plus. A local repair shop got the affected IronWolf working by cleaning corrosion from its connectors.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1rekby7/ugreen_dh4300_plus_killed_two_hard_drives/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Documented changes to drive sleep",
+   "claim": "The August 2026 update notes include the DH4300 series. UGREEN says UGOS 1.19.1.0126 changed how external storage sleeps and how hard-drive sleep coordinates with fan speed.",
+   "kind": "maker",
+   "source": "UGREEN Knowledge Center, August 2026 System Update Notes",
+   "url": "https://support.ugnas.com/detail/article/en-US/947",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "RAID 6, RAID 10 and usable capacity",
+   "claim": "The current US product page lists 128 TB raw with four 32 TB drives. With those drives, UGREEN quotes approximately 96 TB for RAID 5 and 64 TB for either RAID 6 or RAID 10 before formatting overhead. RAID 5 tolerates one drive failure, RAID 6 tolerates two, and RAID 10 survives two only when they are in different mirrored pairs.",
+   "kind": "maker",
+   "source": "UGREEN US DH4300 Plus Product Page",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Exact 32 TB drive model",
+   "claim": "PlainSpecs' survey of UGREEN's regional compatibility lists, published 2026-11-16, records the 32 TB Seagate IronWolf Pro ST32000NT000 and 30 TB ST30000NT011 as listed for the DH4300 Plus in the US, UK and EU.",
+   "kind": "compatibility",
+   "source": "PlainSpecs",
+   "url": "https://plainspecs.com/dh4300-plus-compatible-drives/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Starting small and expanding",
+   "claim": "UGREEN documents starting on one drive in Basic mode or two matched drives in RAID 1, then adding compatible disks to migrate to RAID 5. A JBOD or RAID 0 pool must be backed up and recreated to move to RAID 5.",
+   "kind": "compatibility",
+   "source": "UGREEN US DH4300 Plus Product FAQ",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Drive installation and existing data",
+   "claim": "Drives mount vertically in trays under the top cover. The manual instructs owners to shut down and unplug the unit before inserting or removing drives, and to back up existing files because fresh storage setup formats the disks.",
+   "kind": "manual",
+   "source": "UGREEN DH4300 Plus User Manual hosted by Best Buy",
+   "url": "https://files.bbystatic.com/75Dy%2BVFpqBeM6LnfKawqyw%3D%3D/681ace5f-b31e-462b-a154-6713d07513be.pdf#page=1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Mounting hardware supplied",
+   "claim": "Dong Ngo's 2025-09-04 review used six screws per 3.5-inch drive and four per 2.5-inch drive. His box contained 26 screws for 3.5-inch drives, 18 for 2.5-inch drives and a magnetized screwdriver.",
+   "kind": "review-opinion",
+   "source": "Dong Knows Tech",
+   "url": "https://dongknows.com/ugreen-nasync-dh4300-plus-nas-server-review/",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "US box contents and HDMI cable",
+   "claim": "B&H's US enclosure listing for item 85449 includes the NAS, a 3.3-foot HDMI cable, Ethernet cable, power cord, external power adapter, mounting screws and screwdriver. The enclosure-only listing supplies zero storage drives.",
+   "kind": "compatibility",
+   "source": "B&H Photo Video",
+   "url": "https://www.bhphotovideo.com/c/product/1910765-REG/ugreen_85449_dh4300_plus_nas_enclosure.html?msockid=2c9f8bc67aa6606e3d309db67b2b61b1",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Local access and remote account",
+   "claim": "The manual lets users connect over the local network using the NAS IP and local NAS credentials. UGREENlink is optional and requires a UGREEN cloud account when enabled.",
+   "kind": "manual",
+   "source": "UGREEN DH4300 Plus User Manual hosted by Broadbandbuyer",
+   "url": "https://storage.googleapis.com/guides.broadbandbuyer.com/UGREEN/DH4300-Plus-User-Manual.pdf#page=4",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Snapshots and file-system choice",
+   "claim": "UGOS Pro can create volumes with Btrfs or ext4. The Snapshot app protects folders on Btrfs volumes. Switching an existing volume's file system requires reformatting.",
+   "kind": "compatibility",
+   "source": "UGREEN Knowledge Center, File System Selection",
+   "url": "https://support.ugnas.com/detail/article/en-US/662",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Importing an existing UGOS RAID pool",
+   "claim": "For an existing UGOS pool, UGREEN instructs owners to move all original RAID members together and use Storage \u2192 Hard Drive \u2192 Use Hard Drive \u2192 Import storage pool. Back up the system configuration separately if you need to restore settings.",
+   "kind": "compatibility",
+   "source": "UGREEN Knowledge Center, Migrating Hard Drives",
+   "url": "https://support.ugnas.com/detail/article/en-US/767",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Compatible DC battery backups and wiring",
+   "claim": "UGREEN lists the US2000 and US3000 for the DH4300 Plus. Either sits inline between the NAS power adapter and the NAS and uses a separate USB data connection so UGOS can detect it. The US3000 uses the NAS's original power adapter.",
+   "kind": "compatibility",
+   "source": "UGREEN NAS UPS Buying and Setup Guide",
+   "url": "https://ai.ugreen.com/blogs/how-to/ups-for-nas-buying-setup-guide",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "US warranty and claim requirements",
+   "claim": "UGREEN lists two years for the main device and one year each for the power adapter and network cable. Claims require proof of purchase, a defect description and the serial number where applicable. UGREEN may request photos or video and inspect the returned unit before repair or replacement.",
+   "kind": "policy",
+   "source": "UGREEN US After-Sales Service Warranty Policy",
+   "url": "https://ai.ugreen.com/pages/warranty",
+   "read": "2026-12-22"
+  },
+  {
+   "topic": "Warranty extension and security updates",
+   "claim": "UGREEN's US policy lists up to three additional years of enclosure coverage, for a maximum of five years total. The extension is bound to the original serial number, is non-transferable, and has no cross-border service. The policy separately states five years of NAS operating-system security updates from receipt.",
+   "kind": "policy",
+   "source": "UGREEN US Extended Warranty Policy",
+   "url": "https://ai.ugreen.com/pages/extended-warranty-policy",
+   "read": "2026-12-22"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Which drives should I buy, and how much space will I get?",
+   "answer": "UGREEN recommends matched CMR NAS drives and checking the exact model number. Its current US FAQ lists 128 TB raw with four 32 TB drives, about 96 TB in RAID 5, or about 64 TB in RAID 6 or RAID 10 before formatting overhead. PlainSpecs lists the Seagate IronWolf Pro ST32000NT000 as a compatible 32 TB example. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+    "https://ai.ugreen.com/pages/compatibility",
+    "https://plainspecs.com/dh4300-plus-compatible-drives/"
+   ]
+  },
+  {
+   "question": "Can I start with two drives and add more without copying everything off first?",
+   "answer": "Yes. UGREEN documents starting with two matched disks in RAID 1, adding at least one compatible disk and converting to RAID 5 in Storage. Back up before converting. JBOD and RAID 0 require backup and recreation to make that change. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+    "https://ai.ugreen.com/blogs/how-to/upgrade-nas-drives-guide"
+   ]
+  },
+  {
+   "question": "Does the NAS need Ethernet, and do I need to make a cloud account?",
+   "answer": "The NAS connects to a router or switch by Ethernet. Phones and computers can connect to it over Wi-Fi on the same network. The UGREEN manual documents browser discovery and access with a local NAS account. A UGREEN cloud account is required if you enable UGREENlink for remote access. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/collections/ugreen-nasync-dh-series",
+    "https://files.bbystatic.com/75Dy%2BVFpqBeM6LnfKawqyw%3D%3D/681ace5f-b31e-462b-a154-6713d07513be.pdf#page=1",
+    "https://storage.googleapis.com/guides.broadbandbuyer.com/UGREEN/DH4300-Plus-User-Manual.pdf#page=4"
+   ]
+  },
+  {
+   "question": "Will I notice a difference on a 2.5GbE network?",
+   "answer": "Yes, if the network path and the computer's Ethernet adapter support 2.5GbE. Macwelt's 2025-11-02 RAID 5 test went from 103 MB/s read and 92 MB/s write at 1GbE to 220 MB/s read and 140 MB/s write at 2.5GbE. Clubic's 2026-01-20 test with a large SMB archive reached about 282 MB/s read and 230 MB/s write at 2.5GbE. Sources read 2026-12-22.",
+   "urls": [
+    "https://www.macwelt.de/article/2946199/ugreen-dh4300-plus-im-test-wie-gut-ist-das-familien-nas-wirklich.html",
+    "https://www.clubic.com/test-produit-595168-test-ugreen-nasync-dh2300-plus-ugreen-monte-en-puissance-avec-un-nas-4-baies-a-petit-prix.html"
+   ]
+  },
+  {
+   "question": "Can I run Plex or Jellyfin, and can I plug it directly into a TV?",
+   "answer": "UGREEN documents Plex through Docker and recommends Direct Play on this model. RedesZone's 2025-10-06 Plex test repeatedly stalled when converting its 4K files to 1080p. UGREEN's Jellyfin guide documents hardware acceleration through Rockchip MPP in the App Center build. For local TV playback, UGREEN Theater can output over HDMI at up to 4K60. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/blogs/how-to/best-nas-for-plex-setup",
+    "https://www.redeszone.net/analisis/nas/ugreen-nasync-dh4300-plus/",
+    "https://ai.ugreen.com/blogs/how-to/install-jellyfin-setup-step-by-step",
+    "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+    "https://www.macwelt.de/article/2946199/ugreen-dh4300-plus-im-test-wie-gut-ist-das-familien-nas-wirklich.html"
+   ]
+  },
+  {
+   "question": "Can I run Docker apps or virtual machines, or add an SSD cache?",
+   "answer": "UGREEN supports Docker images that offer a linux/arm64 build. Virtual Machine Manager is unavailable on this model, and memory is fixed at 8 GB. c't tested SATA SSD cache in the regular drive bays in its 2025-10-06 review. A read cache uses one bay, and a read/write cache uses two. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/collections/ugreen-nasync-dh-series",
+    "https://ai.ugreen.com/pages/solution-software",
+    "https://www.ct.nl/reviews/ugreen-dh4300-plus-review/"
+   ]
+  },
+  {
+   "question": "Can several iPhones or Android phones back up automatically, and does Mac Time Machine work?",
+   "answer": "Yes. UGREEN documents Photo Backup in the mobile app, with separate NAS accounts and backup folders for each person. Install Photos and Sync & Backup on the NAS. For Time Machine, UGREEN documents macOS Monterey 12 or later and UGOS Pro 1.9.0.0035 or later, with SMB, Bonjour and a designated shared folder. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage",
+    "https://support.ugnas.com/detail/article/en-US/841",
+    "https://support.ugnas.com/detail/article/en-US/350"
+   ]
+  },
+  {
+   "question": "Can it shut down automatically in a power outage?",
+   "answer": "Yes, with a compatible UPS connected for power and USB communication. UGREEN lists both the US2000 and US3000. In IT-Connect's 2026-03-24 test, the US3000 supported a four-HDD DH4300 Plus for 79 minutes before the 15% threshold triggered shutdown. Runtime depends on load and battery condition. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/blogs/how-to/ups-for-nas-buying-setup-guide",
+    "https://www.it-connect.fr/test-ugreen-nas-ups-120w-une-protection-ideale-pour-votre-nas/"
+   ]
+  },
+  {
+   "question": "What do I need to supply to get started?",
+   "answer": "Buy at least one compatible SATA drive and have an Ethernet port on your router or switch. The UGREEN manual lists the enclosure, power adapter and cord, Ethernet cable, mounting screws, screwdriver, manual and warranty card. B&H's US listing for item 85449 also specifies a 3.3-foot HDMI cable. Sources read 2026-12-22.",
+   "urls": [
+    "https://www.bhphotovideo.com/lit_files/1244283.pdf?msockid=00787f4c73a6647315d3693672246574#page=1",
+    "https://www.bhphotovideo.com/c/product/1910765-REG/ugreen_85449_dh4300_plus_nas_enclosure.html?msockid=2c9f8bc67aa6606e3d309db67b2b61b1",
+    "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage"
+   ]
+  },
+  {
+   "question": "How long is the warranty, and what do I need for a claim?",
+   "answer": "UGREEN's US policy gives the enclosure two years, the adapter and Ethernet cable one year each, and drives their own manufacturer's coverage. Keep proof of purchase and have the serial number and defect description ready. Eligible buyers can extend enclosure coverage to five years total. Sources read 2026-12-22.",
+   "urls": [
+    "https://ai.ugreen.com/pages/warranty",
+    "https://ai.ugreen.com/pages/extended-warranty-policy"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "Synology DiskStation DS425+",
+   "why_compared": "c't directly compares these four-bay NAS models, and an r/HomeNAS buyer included the DS425+ while choosing a first home NAS. Sources read 2026-12-22.",
+   "differences": "Synology adds DSM, Synology Hybrid RAID, an extra 1GbE port alongside 2.5GbE, two M.2 NVMe slots and a three-year hardware warranty. DSM 7.3 restored third-party SATA drive installation and pool creation on this 2025 DiskStation Plus model. M.2 pools still require compatible Synology SSDs. The DH4300 Plus has HDMI for direct TV playback. Sources read 2026-12-22.",
+   "urls": [
+    "https://www.ct.nl/reviews/ugreen-dh4300-plus-review/",
+    "https://www.reddit.com/r/HomeNAS/comments/1vrxmgk/beginner_home_nas_ugreen_dh4300_plus_or_synology/",
+    "https://www.synology.com/en-us/products/DS425%2B",
+    "https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update"
+   ]
+  },
+  {
+   "name": "UGREEN NASync DXP4800 Plus",
+   "why_compared": "Macwelt compares the two because both use UGOS Pro and offer four SATA bays. Buyers weighing heavier media or application use can keep the same operating system and move to Intel hardware. Sources read 2026-12-22.",
+   "differences": "The DXP4800 Plus has an Intel Pentium Gold 8505 with Quick Sync, 8 GB DDR5 expandable to 64 GB, two NVMe slots, one 10GbE port plus one 2.5GbE port, and virtual-machine support. UGREEN documents Plex hardware transcoding on this model with Plex Pass and container access to Intel graphics. Sources read 2026-12-22.",
+   "urls": [
+    "https://www.macwelt.de/article/2946199/ugreen-dh4300-plus-im-test-wie-gut-ist-das-familien-nas-wirklich.html",
+    "https://ai.ugreen.com/products/ugreen-nasync-dxp4800-plus-nas-storage",
+    "https://ai.ugreen.com/collections/ugreen-nasync-dh-series",
+    "https://ai.ugreen.com/blogs/how-to/best-nas-for-plex-setup"
+   ]
+  },
+  {
+   "name": "QNAP TS-433-4G",
+   "why_compared": "TechRadar identifies it as a direct competitor, and Newegg Insider compares the two for home backups and media libraries. Both are four-bay ARM units with 2.5GbE. Sources read 2026-12-22.",
+   "differences": "QNAP lists four Cortex-A55 cores, 4 GB fixed memory, one 2.5GbE port plus a separate 1GbE port, and a front USB Copy button. Its hardware port list has no HDMI output. The DH4300 Plus offers 8 GB fixed memory and HDMI, with a single Ethernet port. Sources read 2026-12-22.",
+   "urls": [
+    "https://www.techradar.com/computing/ugreen-nasync-dh4300-plus-review",
+    "https://www.newegg.com/insider/best-nas-home-2026",
+    "https://www.qnap.com/en/product/ts-433/specs/hardware",
+    "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage"
+   ]
+  }
+ ],
+ "not_found": [
+  "No independent test showing post-format free space from four 32 TB drives on this exact model. The 96 TB and 64 TB figures come from UGREEN's pre-format RAID examples.",
+  "No reproducible full-drive RAID rebuild time for populated high-capacity disks. Clubic's 2026-01-20 simulated failure test used about 110 GB of files and gives conflicting rebuild times in the image caption and article text. https://www.clubic.com/test-produit-595168-test-ugreen-nasync-dh2300-plus-ugreen-monte-en-puissance-avec-un-nas-4-baies-a-petit-prix.html",
+  "No controlled simultaneous 4K transcode benchmark covering codecs, HDR tone mapping, subtitles and multiple clients on this exact model.",
+  "No official confirmation of a fix for the drive wake-ups reported on UGOS 1.22.1.0022. The August 2026 release notes cover earlier sleep changes. https://support.ugnas.com/detail/article/en-US/947",
+  "No model-specific multi-year failure-rate data, published US warranty turnaround statistics, or enough completed claims to establish a typical support outcome.",
+  "No reliable public data ranking the questions or rival models by buyer search frequency. The selection reflects recurring topics in the maker FAQ, reviews, retailer questions and owner discussions."
+ ]
+}

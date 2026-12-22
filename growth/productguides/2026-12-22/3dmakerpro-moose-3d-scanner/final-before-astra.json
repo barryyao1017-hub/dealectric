@@ -1,0 +1,156 @@
+{
+ "sections": [
+  {
+   "h": "How the Moose measured in independent tests",
+   "p": [
+    "Kersten, Marsmann and Przybilla used the supplied calibration file and scanned in handheld EasyScan with geometry tracking and Fine mode. They took multiple passes and used best-fit alignment to compare the object meshes with ZEISS ATOS 5 reference meshes. For the granite plate flatness test, they measured deviations from an adjusted plane. The researchers found TableScan impractical for larger objects because it limited the number of scans and was more prone to alignment errors.",
+    "On the lab’s 100 mm PLA staircase, the Moose mesh averaged +0.09 mm against the reference, with local deviations from −0.55 to +0.81 mm. On the granite plate, the researchers checked five locations and measured differences from −0.24 to +1.70 mm relative to the adjusted plane. For a part that has to mate with another, check the individual surfaces that determine the fit.",
+    "The same team measured a peak positive deviation of 12.8 mm on its complex 380 mm Testy target. In a separate Lidar News review, Nathan Roe measured a 0.04 mm difference between a Raspberry Pi dimension taken with calipers and the corresponding JMStudio mesh dimension. Roe cautioned that the measurements may have been taken slightly off square."
+   ]
+  },
+  {
+   "h": "Handheld tracking and scan alignment",
+   "p": [
+    "Creative Bloq’s Paul Hatton recovered dropped tracking by returning to an area he had already captured and waiting for the Moose to pick it up again. The Technology Man’s Gidon gave the scanner more features to follow around a DJI Neo with a contrasting mat and white printed shapes. JMStudio aligned his four scans automatically, and Gidon reported that his measurements were within 0.5 mm. The scan missed fine details on the propeller guards and did not capture the translucent gimbal guard.",
+    "The 3D Printing Industry engineering team also got automatic alignment across four handheld passes on a double-sided test tile. Its two-pass football boot scan needed manual reference points. If you’ll be scanning pieces with awkward undersides, allow time to align a separate pass and inspect the join.",
+    "Two Moose owners reported shifted geometry during handheld scans of long parts. One r/3DScanning poster said a second pass shifted an earlier surface by about an inch on an automotive trim piece, even after adding reference objects. A Drucktipps3D poster reported overlap and twisting on roughly 60 cm model railway rails after trying scanning spray and a matte black background. If trim or rails are your main use, check the merged mesh against the original before building a design around it."
+   ]
+  },
+  {
+   "h": "JMStudio setup on a computer or phone",
+   "p": [
+    "3DMakerpro’s JMStudio download page lists 64-bit Windows 10 and 11 and macOS 12, 13 and 14. Its minimum hardware table lists an eighth-generation Core i5, 16 GB of RAM and an MX250 with 2 GB of video memory. Gidon captured and processed scans on an M3 Pro MacBook Pro and needed an adapter for the supplied USB-A data plug. The Moose hardware manual shows a separate power connection on the same split lead.",
+    "The JMStudio manual says first use requires internet access to download the scanner-specific calibration file. It documents guest mode and makes account binding optional. Two people in separate r/3DMakerPro_Community threads reported that JMStudio failed to download their Moose calibration file and displayed an “SN file not found” error. One was on macOS, and the other tried different USB ports and a second PC. Neither thread records a confirmed fix.",
+    "3DMakerpro’s Smart Grip documentation calls for USB On-The-Go and compatible cables. It specifies at least 4 GB of RAM and more than 2 GB of free storage for Android, recommends an iPhone 12 or newer, and flags possible incompatibilities with some Huawei, Honor and Xiaomi models. The maker also identifies a Moose-series cable for the grip, so check the cable as well as the phone.",
+    "The JMStudio Mobile manual directs guest users to import calibration on desktop first and scan a QR code with the phone. It documents sending captured files to desktop JMStudio over the same Wi-Fi network for editing. Two Smart Grip users in one Reddit thread reported worse tracking than on a PC. One said an iPhone 16 Pro Max showed a live preview and captured zero point data, while the same scanner worked on a PC."
+   ]
+  },
+  {
+   "h": "Moose bundles and warranty claims",
+   "p": [
+    "B&H’s Standard listing for the full Moose includes the scanner, a data cable and a 65 W power adapter. On 3DMakerpro’s US listing, Premium adds a powered turntable, a tabletop tripod and a carry bag. Luxury adds the Smart Grip to the Premium contents.",
+    "3DMakerpro’s limited warranty lists 24 months for the scanner and 12 months for accessories. The policy covers defects in materials or workmanship on original, unmodified products bought directly or through authorized vendors, and excludes misuse, accidental damage and normal deterioration. The maker directs buyers to keep proof of purchase and contact service@3dmakerpro.com. For confirmed quality problems, it says it covers evaluation, labor and shipping a replacement to the customer. Refunds for third-party purchases go through the seller."
+   ]
+  },
+  {
+   "h": "How the Moose compares with the MetroX, Otter and INSPIRE 2",
+   "p": [
+    "On the complex Testy target, Kersten’s team measured a surface-deviation standard deviation of 0.19 mm for the Moose and 1.57 mm for the Revopoint MetroX. The MetroX quick-start guide identifies Cross Lines mode for scanning shiny metals and black objects. It requires markers for both the cross-line and parallel-line modes, so factor in the marker setup if those materials make up much of your work.",
+    "Creality’s CR-Scan Otter manual lists a working distance of 110–1,000 mm. 3DMakerpro lists 150–400 mm for the Moose and a 200 × 100 mm single capture area, figures you can use to plan overlapping passes. The Otter’s longer reach is relevant if you scan body panels, though Digitec’s reviewer still struggled to track some flat, feature-poor areas.",
+    "Revopoint says the INSPIRE 2 can capture directly to a phone over Wi-Fi in full-field mode and requires a connected PC for its infrared laser mode. In Creative Bloq’s review, Hatton captured a very shiny ornament without spray after adding more markers and combining turntable and handheld passes. If phone capture is a priority, compare the modes you would use on your actual objects."
+   ]
+  },
+  {
+   "h": "Which surfaces and details are hard to capture?",
+   "p": [
+    "3DMakerpro recommends surface treatment for transparent and reflective objects. The 3D Printing Industry team sprayed a chrome sump cover and gave clear PETG 2 out of 5 for fidelity on its material test tile. Gidon still got an incomplete scan of a black flashlight after applying spray, so budget time for a test pass on the material you care about.",
+    "The 3D Printing Industry team found gaps where the Moose missed the underside of an overhanging numeral. Roe reported that the scanner picked up Raspberry Pi case engravings less than 1 mm deep, but also saw JMStudio sometimes fill real through-holes during processing. Before exporting a mesh, check that any holes you need are still open and inspect the underside from another angle."
+   ]
+  },
+  {
+   "h": "Printing a Moose scan or keeping its color",
+   "p": [
+    "3DMakerpro lists STL and OBJ among JMStudio’s export formats. The 3D Printing Industry team exported a motorcycle airbox lid as an STL and reported a usable print after light sanding. Its tube connector scan missed material between narrowing bores and needed CAD cleanup. For a fitted part, use the mesh as a starting point and verify the dimensions you’ll use to rebuild any missing features.",
+    "If you need color, a textured OBJ is an option in JMStudio. Gidon saw just over 10 frames per second during live capture of an impact driver and found texture mapping the slow step in his workflow. In its 2024 football boot test, the 3D Printing Industry team had to simplify the mesh to 2 million triangular faces before texture mapping succeeded and reported two hours of post-processing. That timing describes the team’s test and the software it used."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Handheld test procedure and deviations on the PLA staircase, granite plate and Testy target, Kersten et al., ISPRS Archives",
+   "url": "https://isprs-archives.copernicus.org/articles/XLIX-B1-2026/263/2026/isprs-archives-XLIX-B1-2026-263-2026.pdf"
+  },
+  {
+   "claim": "Raspberry Pi caliper check, shallow engravings and filled through-holes, Nathan Roe, Lidar News",
+   "url": "https://lidarnews.com/3dmakerpro-moose-3d-scanner-review/"
+  },
+  {
+   "claim": "Recovering Moose tracking by revisiting a captured area, Paul Hatton, Creative Bloq",
+   "url": "https://www.creativebloq.com/3d/3dmakerpro-moose-3d-scanner-review-compact-device-with-great-results"
+  },
+  {
+   "claim": "DJI Neo alignment, Mac setup, black flashlight and capture and texturing observations, Gidon, The Technology Man",
+   "url": "https://thetechnologyman.com/moose-3d-scanner-review-accurate-detailed-and-a-bit-frustrating/"
+  },
+  {
+   "claim": "Alignment and texture processing, materials and overhangs, airbox lid printing and tube connector cleanup, 3D Printing Industry",
+   "url": "https://3dprintingindustry.com/news/3dmakerpro-moose-a-high-quality-user-friendly-full-color-3d-scanner-232399/"
+  },
+  {
+   "claim": "One Moose owner’s automotive trim shift during handheld capture, r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1ew2e5x/unable_to_get_reliable_scan_of_object_always_end/"
+  },
+  {
+   "claim": "One Moose owner’s alignment problems on long model railway rails, Drucktipps3D",
+   "url": "https://forum.drucktipps3d.de/forum/thread/46104-hat-jemand-erfahrung-mit-3d-scanner-moose-und-schmalen-langen-teilen/"
+  },
+  {
+   "claim": "Desktop operating systems, minimum hardware and export formats, 3DMakerpro JMStudio download and FAQ",
+   "url": "https://store.3dmakerpro.com/pages/jmstudio"
+  },
+  {
+   "claim": "Split USB and power lead, 3DMakerpro Moose and Moose Lite User Manual hosted by B&H",
+   "url": "https://www.bhphotovideo.com/lit_files/1357745.pdf"
+  },
+  {
+   "claim": "First-use calibration download, guest mode and optional account binding, 3DMakerpro JMStudio manual hosted by Richvalsky",
+   "url": "https://www.richvalsky.cz/user/related_files/jmstudio_manual-1.pdf#page=14"
+  },
+  {
+   "claim": "One Moose owner’s calibration lookup error on macOS, r/3DMakerPro_Community",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1jk98co/newbie_here/"
+  },
+  {
+   "claim": "One Moose Premium owner’s calibration lookup error and USB and PC troubleshooting, r/3DMakerPro_Community",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1ng05ix/cannot_register_moose_premium_or_download/"
+  },
+  {
+   "claim": "Phone hardware requirements and compatibility notes, 3DMakerpro Smart Grip page",
+   "url": "https://store.3dmakerpro.com/products/smart-grip"
+  },
+  {
+   "claim": "Moose-series Smart Grip cable compatibility, 3DMakerpro",
+   "url": "https://store.3dmakerpro.com/products/smart-grip-cable-for-moose-series"
+  },
+  {
+   "claim": "Mobile guest calibration and Wi-Fi transfer for desktop editing, 3DMakerpro JMStudio Mobile manual",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html"
+  },
+  {
+   "claim": "Two Smart Grip users’ tracking reports and one iPhone capture failure, r/3DMakerPro_Community",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1lxfz1n/moose_smart_grip/"
+  },
+  {
+   "claim": "Full Moose Standard box contents, B&H Photo Video",
+   "url": "https://www.bhphotovideo.com/c/product/1959162-REG/3dmakerpro_moose_3d_scanner.html"
+  },
+  {
+   "claim": "Premium and Luxury contents, working distance, capture area and surface treatment, 3DMakerpro US Moose product page",
+   "url": "https://store.3dmakerpro.com/products/moose"
+  },
+  {
+   "claim": "Scanner and accessory coverage, claim handling and third-party refunds, 3DMakerpro US Warranty & Refund Policy",
+   "url": "https://store.3dmakerpro.com/pages/return-policy"
+  },
+  {
+   "claim": "Blue laser modes and marker tracking requirements, Revopoint MetroX Quick Start Guide",
+   "url": "https://download.revopoint3d.com/support/download/metrox/metrox-quickstartguide-en-v1.2-20250106.pdf#page=8"
+  },
+  {
+   "claim": "Otter working distance, Creality CR-Scan Otter manual hosted by 123-3D",
+   "url": "https://www.123-3d.nl/pdf/DAR01619_Manual_EN.pdf#page=4"
+  },
+  {
+   "claim": "Otter tracking on flat, feature-poor surfaces, Digitec",
+   "url": "https://www.digitec.ch/de/page/cr-scan-otter-3d-scannen-ist-ganz-einfach-mit-etwas-uebung-43083"
+  },
+  {
+   "claim": "INSPIRE 2 phone capture over Wi-Fi and PC requirement for laser mode, Revopoint",
+   "url": "https://www.revopoint3d.com/products/infrared-laser-3d-scanner-inspire2"
+  },
+  {
+   "claim": "Shiny ornament capture with markers and combined passes on the INSPIRE 2, Paul Hatton, Creative Bloq",
+   "url": "https://www.creativebloq.com/3d/i-tested-the-revopoint-inspire-2-with-the-shiniest-object-i-could-find"
+  }
+ ]
+}

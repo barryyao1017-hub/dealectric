@@ -1,0 +1,147 @@
+{
+ "sections": [
+  {
+   "h": "Will the SPH8048P start your well pump?",
+   "p": [
+    "Section 9 of SunGoldPower’s linked V1.3 manual assigns 5 HP to the SPH8048P. If your pump is near that limit, confirm the rating for the unit you’ll receive and check the pump’s starting current, the battery bank’s short-duration discharge capability and the loads that will be on during startup.",
+    "Franklin Electric recommends a 6 kW generator for the SubDrive20 Connect and a 7 kW generator for the SubDrive30 Connect. Use Franklin’s recommendations as a preliminary generator-sizing comparison. To estimate inverter capacity for other loads, check the drive’s maximum input requirements and the loads that will run at the same time. Direct compatibility between the SPH8048P and the SubDrive20, SubDrive30 or SubDrive50 Connect remains unverified.",
+    "For a two-wire pump, Franklin documents a configuration on supported SubDrive20 and SubDrive30 units. Its switch-label note identifies May 2024 or later production and firmware 5.6.0 or newer. Franklin requires the FE Connect app for configuring a two-wire surface pump and specifies at least a 20-gallon pressure tank for supported two-wire submersible installations to cover the motor’s minimum off-time."
+   ]
+  },
+  {
+   "h": "What reviewers measured on the SPH8048P",
+   "p": [
+    "In Marc Mansson’s Homyprovement review, tester Mark Holman reported that one 120 V leg dipped to 108 V for about 400 milliseconds when his 1.5 HP, 240 V well pump started. Holman also reported that 9,500 W of electric heaters ran for about eight seconds before overload shutdown. The review leaves the instrumentation and starting-current trace unspecified, so the pump result describes one start in his workshop.",
+    "SunGoldPower’s manual says AC output shuts off after five minutes above 102% and below 110% load, after 10 seconds above 110% and below 125%, and after five seconds above 125%. The manual describes a three-minute recovery period and calls for a manual restart after five overloads. Those are the inverter’s protection timings, and Holman’s heater run gives one observed shutdown at the load he applied.",
+    "James Ndungu reported a continuous idle draw of 70–100 W in his Inverter Geek review of a garage installation with a LiFePO4 battery bank. His review leaves the meter, observation time and power-source configuration unspecified. Use his reported range as a rough allowance when budgeting battery runtime between pump cycles.",
+    "Holman reported 48 dB at three feet under moderate load and 52 dB at the same distance above 3 kW. His review leaves the sound meter, frequency weighting and background noise unspecified. He also reported 53.1 V on the inverter display versus 53.2 V at the battery terminals at rest, and 52.0 V versus 51.6 V under a 2 kW load. Those readings came from different points, leaving wiring voltage drop and display error unresolved."
+   ]
+  },
+  {
+   "h": "Solar panels, battery charging and generator setup",
+   "p": [
+    "Adventure Motion lists 11 kW of total PV input, a 125–425 VDC tracking window and a 22 A input limit per tracker. Work from your panels’ electrical data to determine the string sizes. Adventure Motion identifies the open-circuit limit as a separate ceiling from the tracking window, so check the string voltage at the coldest expected conditions.",
+    "SunGoldPower’s V1.3 manual specifies up to 100 A of charging from grid or generator and 180 A from solar or combined sources for the SPH8048P. SunGoldPower’s U.S. product page advertises up to 200 A of battery charging. The V1.3 manual assigns 200 A solar and combined charging limits to the SPH10048P. Use the SPH8048P figures for planning and set a lower limit if your battery requires it.",
+    "SunGoldPower’s manual gives a 40–60 VDC battery operating range and documents RS485/CAN communication with protocol options including PACE and Pylontech. For a third-party battery, verify its charge and discharge limits, BMS protocol and cable pinout. If you plan to use user-defined settings, confirm those settings with the battery maker.",
+    "SunGoldPower’s manual documents dry-contact generator start and stop based on battery voltage thresholds and a full-charge condition. The generator must have an automatic transfer switch and support remote start and stop. When sizing the generator, allow for both charging and the loads it will supply through the inverter. The manual also documents battery-free operation in utility-priority mode, where PV and utility power can supply loads together. Stored backup requires a battery."
+   ]
+  },
+  {
+   "h": "What owners report about daily use and monitoring",
+   "p": [
+    "One r/SolarDIY owner, Complex-Iron-3430, reported that their first SPH8048P ran on a gel battery bank for a few years. They added a second unit after a mini-split pushed the first into overload. The owner said the second inverter stayed in standby after parallel setup, even with matching firmware, and the thread records no confirmed fix. SunGoldPower’s manual calls for a shared battery bank, a shielded DB15 communication cable, separate PV arrays for each inverter and tracker, and a common AC input source when paralleling units.",
+    "An unverified Charged Reviews contributor, @oksolar, said their month-old system ran laundry appliances, refrigeration, lights, most receptacles and EV charging. They scheduled the dryer and EV charger for different times on a shared circuit and left the air conditioner off the inverter.",
+    "Holman reported that the Wi-Fi app lost its connection to the inverter twice and that he had to re-enter his network credentials to reconnect. In a separate kit review, Ndungu reported occasional connection drops with the bundled dongle and Solar Touch app and gave no count. SunGoldPower’s manual describes local setup through the inverter’s display and buttons, and the company offers Windows iPower monitoring and settings changes over USB. SolarAssistant lists wired monitoring over RS485 or USB Type-B, while the mobile app’s current sign-in requirements remain unverified."
+   ]
+  },
+  {
+   "h": "What comes in the box and how warranty claims work",
+   "p": [
+    "Outbound Power lists the SPH8048P inverter and one parallel communication cable in its single-inverter package. Renewable Outdoors lists panels, PV disconnects, conduit, battery power cables and a transfer switch or critical-load panel separately. If you want stored backup, budget for the battery bank with the inverter-only package.",
+    "Solar Factory Outlet specifies indoor wall mounting and an ambient range of −10 to 55 °C, with output derating above 45 °C. Grid Getaway says economy mode is off by default and can shut off AC output after five minutes below 50 W when enabled. Leave it off if small loads need uninterrupted power.",
+    "Grid Getaway advertises a two-year manufacturer warranty for this model, and SunGoldPower’s general policy says the term varies by product. Confirm the term and claim route with your seller and keep the original purchase receipt. SunGoldPower says it covers shipping for verified faults within 30 days of receipt. After that, the original buyer pays to send the unit to the California facility, and SunGoldPower pays for covered repairs and return shipping. Holman reported waiting 22 minutes on hold for a split-phase setup question. He also reported receiving a useful email reply within 24 hours."
+   ]
+  },
+  {
+   "h": "One-leg loads, utility export and battery permits",
+   "p": [
+    "Adventure Motion’s review of the documentation found no continuous rating for a single 120 V leg or table for how uneven loads affect capacity. SunGoldPower’s manual gives a 42 A figure in its output wiring table, so have your installer confirm the continuous per-leg limit and plan how to distribute large 120 V loads.",
+    "Intertek’s certificate names the SPH8048P and covers standalone operation. For a project that needs utility export, look for an inverter with documented grid-interactive approval. UL Solutions describes UL 9540 as covering the complete energy storage system. If your permit calls for it, verify the listing for the exact inverter and battery combination."
+   ]
+  },
+  {
+   "h": "How the SPH8048P compares with three alternatives",
+   "p": [
+    "EG4 specifies 6 kW continuous output and 8 kW of usable PV input for the 6000XP. It publishes surge durations of about 3.5 seconds at 12 kW and about five seconds at 11 kW, plus a five-year standard warranty. If your loads fit its lower continuous rating, those timed figures give you a way to compare the inverter’s surge capability with your pump’s startup requirements.",
+    "Growatt specifies 12 kW continuous output and a 36 kW surge rating for the SPF 12000T DVM-MPV. Its datasheet limits PV input to 7 kW and 250 V open circuit. If you want the extra output from one inverter, check whether existing high-voltage strings need to be reconfigured for the Growatt.",
+    "At 25 °C in standalone operation, Schneider Electric rates the 120/240 V split-phase XW Pro 6848 NA at 6.8 kW continuous, 8.5 kW for 30 minutes and 12 kW for 60 seconds. Its datasheet documents grid selling and lists separate MPPT charge controllers as compatible equipment. Compare the timed output with your motor’s startup requirements. For solar, account for an MPPT charge controller in a DC-coupled system or a PV inverter in an AC-coupled system."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Advertised battery charge current, SunGoldPower U.S. product page",
+   "url": "https://sungoldpower.com/products/8kw-off-grid-solar-inverter-ul1741"
+  },
+  {
+   "claim": "Model-specific motor and charging limits, overload protection, battery communication, generator control, parallel wiring and local controls, SunGoldPower V1.3 user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH8-10KW_User_Manual_V1.3_20250909.pdf"
+  },
+  {
+   "claim": "Generator sizing and supported two-wire configurations, Franklin Electric SubDrive Connect installation and operation manual",
+   "url": "https://franklinagua.com/media/179473/226203103_subdrive_connect_om.pdf#page=10"
+  },
+  {
+   "claim": "Reported pump start, heater overload, fan noise, battery-voltage readings, Wi-Fi dropouts and support inquiry, Homyprovement review with tester Mark Holman",
+   "url": "https://www.homyprovement.com/sungoldpower-8000w-review/"
+  },
+  {
+   "claim": "Reported idle draw in a garage installation, James Ndungu’s Inverter Geek inverter review",
+   "url": "https://invertergeek.com/inverter-reviews/sungoldpower-8000w-inverter-review/"
+  },
+  {
+   "claim": "PV input limits and the lack of a published continuous per-leg rating, Adventure Motion technical listing",
+   "url": "https://adventuremotion.com/collections/controllers-inverters/products/8kw-48v-split-phase-solar-inverter"
+  },
+  {
+   "claim": "One owner’s gel-battery operation and parallel standby problem, Complex-Iron-3430 on r/SolarDIY",
+   "url": "https://www.reddit.com/r/SolarDIY/comments/1p3homl/sungold_power_10kw_issues/"
+  },
+  {
+   "claim": "One owner’s household loads and circuit scheduling, @oksolar on Charged Reviews",
+   "url": "https://chargedreviews.com/inverters/sungoldpower-sph8048p"
+  },
+  {
+   "claim": "Occasional dongle and app connection drops, James Ndungu’s Inverter Geek kit review",
+   "url": "https://invertergeek.com/inverter-reviews/sungoldpower-8kw-48v-inverter-kit-review/"
+  },
+  {
+   "claim": "Windows iPower monitoring and USB settings access, SunGoldPower monitoring software and linked instructions",
+   "url": "https://sungoldpower.com/pages/monitoring-software"
+  },
+  {
+   "claim": "SPH8048P wired monitoring over RS485 or USB, SolarAssistant connection documentation",
+   "url": "https://solar-assistant.io/help/inverters/sungoldpower/SPH5048P"
+  },
+  {
+   "claim": "Inverter-only box contents, Outbound Power product listing",
+   "url": "https://outboundpower.com/products/sungold-power-8kw-48v-split-phase-solar-inverter"
+  },
+  {
+   "claim": "Separately supplied installation equipment and battery bank, Renewable Outdoors product listing",
+   "url": "https://renewableoutdoors.com/collections/energy-solutions/products/sungold-power-8kw-48v-split-phase-solar-inverter"
+  },
+  {
+   "claim": "Indoor mounting, operating temperatures and high-temperature derating, Solar Factory Outlet technical listing",
+   "url": "https://solarfactoryoutlet.net/product/solar-inverter-8000-watt-48v-split-phase-2/"
+  },
+  {
+   "claim": "Advertised two-year warranty and economy-mode behavior, Grid Getaway product listing",
+   "url": "https://gridgetaway.com/products/8kw-off-grid-solar-inverter-ul1741"
+  },
+  {
+   "claim": "Original-purchase eligibility and responsibility for warranty shipping, SunGoldPower warranty and return policy",
+   "url": "https://sungoldpower.com/pages/warranty-return-1"
+  },
+  {
+   "claim": "SPH8048P standalone certification scope, Intertek certificate mirrored by Device.report",
+   "url": "https://device.report/m/8320902c204a5dd6e3eb28bfa0155d12d00e62142f2f08f5df4e8124e4becd03.pdf"
+  },
+  {
+   "claim": "UL 9540 certification scope for complete energy storage systems, UL Solutions",
+   "url": "https://www.ul.com/services/energy-storage-system-testing-and-certification"
+  },
+  {
+   "claim": "6000XP continuous output, usable PV input, surge durations and warranty, EG4 spec sheet",
+   "url": "https://eg4electronics.com/wp-content/uploads/2024/04/EG4-6000XP-Inverter-Spec-Sheet.pdf"
+  },
+  {
+   "claim": "SPF 12000T DVM-MPV continuous output, surge rating and PV limits, Growatt datasheet",
+   "url": "https://us.growatt.com/upload/file/SPF_4000-12000T_DVM-MPV_Datasheet_EN_202212.pdf#page=2"
+  },
+  {
+   "claim": "XW Pro continuous and timed output, grid selling and charge controller options, Schneider Electric datasheet",
+   "url": "https://download.se.com/files?p_Doc_Ref=XWPro-UL_Datasheet&p_enDocType=Catalog#page=2"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "sections": [
+  {
+   "h": "How the SG48100P measured in an independent discharge test",
+   "p": [
+    "Lithium Solar measured about 102 Ah and 5.3 kWh from one SG48100P in a July 2023 bench discharge. The reviewer charged the pack, then discharged it through an inverter while an external meter recorded energy on the battery side. The final reading appears around 4:55 in the video and represents one sample’s DC output.",
+    "SunGoldPower’s manual recommends operating between 20% and 95% state of charge. Applied to the rated capacity, that window gives you about 3.84 kWh to plan around before inverter losses. Your AC runtime will depend on the load, inverter, and cutoff settings.",
+    "SunGoldPower’s manual gives its cycle rating at 80% depth of discharge, 25°C ± 2°C, and a 0.5C rate for both charging and discharging. Use those conditions when comparing cycle claims, particularly if you expect to cycle the battery more deeply or use it in a space with large temperature swings."
+   ]
+  },
+  {
+   "h": "Sizing the battery bank for a 6.5 kW inverter",
+   "p": [
+    "SunGoldPower’s battery manual specifies 50 A as the standard charge and discharge current and 100 A as the continuous maximum in either direction. At nominal voltage, that maximum works out to about 5.12 kW on the battery side before inverter losses, leaving one pack short of the power needed for a sustained 6.5 kW AC load. The manual puts the BMS discharge protection thresholds at 110 A with a one-second delay and at least 150 A with a half-second delay. Size for the continuous rating and verify the surge demand of the loads you plan to run.",
+    "SunGoldPower’s SPH6548P inverter manual specifies up to 140 A of combined charging current. For a one-pack setup, configure the inverter’s combined charging limit for the battery’s rating. The battery manual recommends a charging voltage of 54.5 V."
+   ]
+  },
+  {
+   "h": "Inverter communication and per-pack monitoring",
+   "p": [
+    "SunGoldPower demonstrates a two-pack setup with its SPH5048P. For another inverter, confirm the BMS protocol, the pin assignments at both ends of the cable, and the required inverter settings. SunGoldPower’s manual shows that the similarly shaped inverter and battery-link jacks have different pin assignments and functions. Victron directs buyers of third-party batteries outside its tested list, which omits SunGoldPower, to their supplier for integration support.",
+    "SunGoldPower’s display guide shows how to read state of charge, pack current, individual cell voltages, and fault records on the front panel without a phone or account. The maker offers Windows PBMS Tools for wired diagnostics and lists the USB-to-RS232 console cable as optional. Its phone app documentation names specific 12 V and 24 V models.",
+    "SolarAssistant says a supported SunGoldPower inverter can pass basic battery readings, with state of charge and temperature available through a working inverter-to-BMS connection. Individual cell readings, cycle counts, and per-pack data depend on direct BMS access and the setup. DIY Solar Power Forum user Kenny_ reported getting both SolarAssistant and a SunGoldPower inverter to communicate with the bank by connecting SolarAssistant to the first pack’s RS232 console and linking the packs over RS485. In separate setups, forum user JS43 and Reddit user SummitV12 reported incomplete per-pack readings, so verify that your intended connection exposes the data you want from every pack."
+   ]
+  },
+  {
+   "h": "Rack fit, cold-weather use, and adding packs",
+   "p": [
+    "SunGoldPower’s current manual describes a 3U enclosure with a 442 × 460 × 133 mm body and a weight of about 95 lb. Sun Energy Depot gives overall dimensions of 19.3 × 18.9 × 5.5 inches. For a cabinet with tight clearances, check its usable depth, rail spacing, and shelf load rating against the dimensional drawing for the unit you’re buying.",
+    "The current SunGoldPower manual specifies IP20 and prohibits rain exposure, while a SunGoldPower sheet hosted by Solaris says IP65 and a SolarTown copy of the manual says IP31. Use the current manual and the documentation for the unit you’re offered to judge whether a location is suitable. The current manual permits discharge down to −4°F but sets the charging minimum at 32°F, so an unheated garage can be warm enough for the battery to power loads while still being too cold to recharge.",
+    "SunGoldPower’s manual assigns each parallel pack a unique DIP-switch address and warns against mixing new and old batteries or different battery types. The older Solaris-hosted sheet gives a 32-pack limit, while the current manual provides addresses beyond 32. For a larger bank, confirm the battery revision and how many packs your inverter can manage. If you’re adding to an older bank, get written confirmation from the maker that it supports the proposed combination."
+   ]
+  },
+  {
+   "h": "What the UL documents mean for a permit",
+   "p": [
+    "UL certificate MH66714 names the SG48100P as a UL Recognized Component evaluated to ANSI/UL 1973:2022 requirements for installation in complete equipment. The certificate directs buyers to look for the mark on the product. Charged Reviews attributes the advertised UL 9540A claim to SunGoldPower and leaves the report number and test level unspecified.",
+    "UL Solutions describes UL 9540A as a test method for thermal runaway and fire propagation and UL 9540 as the safety standard for the complete energy storage system. Section R330.2 of the 2024 International Residential Code calls for a UL 9540 listing and label where its residential energy storage requirements apply. Before buying for a permitted installation, ask the local authority what documentation it accepts and verify that the system listing covers the proposed battery and inverter configuration."
+   ]
+  },
+  {
+   "h": "What comes in the box and how warranty claims work",
+   "p": [
+    "SunGoldPower’s battery-only packing list includes a pair of 0.5 m power leads, a 0.5 m battery-link cable, mounting-ear screws, a dry-contact terminal, and paperwork. The rack, inverter, and remaining system wiring are separate purchases for a battery-only order. Sun Energy Depot also lists a 59-inch battery-to-inverter cable set and a USB-to-RS232 cable, so confirm those two items with your seller before buying.",
+    "SunGoldPower advertises ten years of warranty coverage. Its general policy limits eligibility to the original buyer, requires proof of purchase, and says a product that fails to operate within 30 days is eligible for replacement under its terms. Sun Energy Depot asks its customers to contact the dealer for diagnosis before shipping and says it covers replacement parts and shipping in year one, with customer-paid shipping for parts afterward.",
+    "In one November 2026 Trustpilot report, buyer Erando said three SG48100P packs worked and a fourth arrived discharged and unable to operate. The buyer reported paying return freight, and the post leaves the final claim outcome open. Lithium Battery Supply describes coverage for cell capacity below 80%, a threshold SunGoldPower’s general policy leaves unspecified. Ask your seller to put any capacity guarantee and full-module return freight terms in writing."
+   ]
+  },
+  {
+   "h": "How the SG48100P compares with ECO-WORTHY, EG4, and RUiXU",
+   "p": [
+    "ECO-WORTHY documents Bluetooth and Wi-Fi app monitoring for its Cubix100. Intertek names the ECO-LFP4810002 in an authorization to mark under UL 1973 and in a separate UL 9540A unit-level test verification. If permitting drives the choice, verify the system listing for the inverter pairing you intend to install.",
+    "EG4 documents automatic addressing on the LiFePower4 48V v2 Auto-ID revision when paired with EG4 batteries and inverters in closed loop. EG4 also lists an emergency-stop connection and support for up to 64 batteries in closed loop. Its product page distinguishes the earlier IN-02 from the Auto-ID IN-03, so check the revision if automatic addressing matters to you.",
+    "For a cold garage or cabin, RUiXU says the RX-LFP48100-H uses a charger-powered heater that allows charging at ambient temperatures down to −4°F. That gives you an option to compare if the battery needs to recharge in a space that routinely drops below freezing."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Measured DC discharge from one SG48100P, Lithium Solar bench test",
+   "url": "https://www.youtube.com/watch?v=Aq6EHw44i8Y&t=295s"
+  },
+  {
+   "claim": "Recommended charging voltage and state-of-charge window, SunGoldPower SG48100P user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728#page=3"
+  },
+  {
+   "claim": "Charge and discharge current, enclosure rating, rack dimensions, weight, and operating temperatures, SunGoldPower SG48100P user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728#page=4"
+  },
+  {
+   "claim": "Cycle-rating conditions and IP31 enclosure rating, SunGoldPower manual hosted by SolarTown",
+   "url": "https://solartown.com/content/SG48100P_48V100Ah_LithiumBattery-20240731.pdf#page=4"
+  },
+  {
+   "claim": "BMS discharge protection thresholds and delays, SunGoldPower SG48100P user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728#page=8"
+  },
+  {
+   "claim": "Maximum combined charging current, SunGoldPower SPH6548P user manual hosted by Device.Report",
+   "url": "https://device.report/m/0994148d1acb0b099d67384a859b83d1b2a65658b8aadf000e51274f6368b91d_optim.pdf#page=62"
+  },
+  {
+   "claim": "Two-battery installation with the SPH5048P inverter, SunGoldPower setup video",
+   "url": "https://www.youtube.com/watch?v=ap_AZoSfdHE"
+  },
+  {
+   "claim": "Inverter, battery-link, and console port functions and pin assignments, SunGoldPower SG48100P user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728#page=11"
+  },
+  {
+   "claim": "Tested-battery list and supplier support for additional batteries, Victron Energy compatibility documentation",
+   "url": "https://www.victronenergy.com/live/battery_compatibility:start?do="
+  },
+  {
+   "claim": "Front-panel readings and fault records, SunGoldPower LCD guide hosted by ManualsLib",
+   "url": "https://www.manualslib.com/manual/4513665/Sun-Gold-Power-Sg48100p.html?page=25"
+  },
+  {
+   "claim": "Windows PBMS Tools and mobile app model coverage, SunGoldPower Monitoring Software",
+   "url": "https://sungoldpower.com/pages/monitoring-software"
+  },
+  {
+   "claim": "Metrics available through the inverter and through direct BMS access, SolarAssistant integration guide",
+   "url": "https://solar-assistant.io/explore/sungoldpower"
+  },
+  {
+   "claim": "Kenny_’s working console setup and JS43’s incomplete per-pack readings, DIY Solar Power Forum",
+   "url": "https://diysolarforum.com/threads/solar-assistant-questions.68073/"
+  },
+  {
+   "claim": "SummitV12’s report of incomplete per-pack readings after adding a battery, Reddit r/SolarDIY",
+   "url": "https://www.reddit.com/r/SolarDIY/comments/1tp61j6/anyone_monitoring_multiple_sg48100p_batteries/"
+  },
+  {
+   "claim": "Overall cabinet-fit dimensions, Sun Energy Depot SG48100P listing",
+   "url": "https://sunenergydepot.com/products/51-2v-100ah-server-rack-lifepo4-lithium-battery-sg48100p"
+  },
+  {
+   "claim": "Older IP65 rating and 32-pack parallel limit, SunGoldPower specification sheet hosted by Solaris",
+   "url": "https://www.solaris-shop.com/content/48V_SG48100P_LifePO4_Battery_Specification_Sheet_20240731.pdf#page=2"
+  },
+  {
+   "claim": "Rain exposure and battery mixing restrictions, SunGoldPower SG48100P user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728#page=21"
+  },
+  {
+   "claim": "DIP-switch addresses for parallel packs, SunGoldPower SG48100P user manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728#page=17"
+  },
+  {
+   "claim": "UL 1973 component recognition and product marking, UL LLC certificate MH66714",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_SG48100M_UL1973_Component_Certificate_of_Compliance.pdf?v=1776322096"
+  },
+  {
+   "claim": "Scope of the available evidence for the advertised UL 9540A claim, Charged Reviews",
+   "url": "https://chargedreviews.com/batteries/sungoldpower-48v-100ah-rack-sg48100p"
+  },
+  {
+   "claim": "UL 9540 system standard and UL 9540A fire test method, UL Solutions",
+   "url": "https://www.ul.com/thecodeauthority/knowledge/understanding-UL-9540A-NFPA-855?trk=public_post_comment-text"
+  },
+  {
+   "claim": "Residential energy storage system listing and labeling, International Code Council 2024 IRC section R330.2",
+   "url": "https://codes-conv.iccsafe.org/content/IRC2024V1.1/chapter-3-building-planning"
+  },
+  {
+   "claim": "Battery-only package contents and optional PC cable, SunGoldPower packing list hosted by SolarTown",
+   "url": "https://solartown.com/content/SG48100P_48V100Ah_LithiumBattery-20240731.pdf#page=19"
+  },
+  {
+   "claim": "Dealer-listed inverter leads and PC cable, Sun Energy Depot package description",
+   "url": "https://sunenergydepot.com/products/51-2v-100ah-server-rack-lifepo4-lithium-battery-sg48100p#in-the-box"
+  },
+  {
+   "claim": "Advertised warranty term, original-purchaser eligibility, proof of purchase, and early replacement terms, SunGoldPower warranty and product documentation",
+   "url": "https://sungoldpower.com/pages/warranty-return-1"
+  },
+  {
+   "claim": "Dealer diagnosis process and parts shipping terms, Sun Energy Depot warranty policy",
+   "url": "https://sunenergydepot.com/pages/warranty"
+  },
+  {
+   "claim": "Erando’s report of a defective SG48100P and owner-paid return freight, Trustpilot",
+   "url": "https://www.trustpilot.com/review/sungoldpower.com"
+  },
+  {
+   "claim": "Dealer-stated capacity coverage threshold, Lithium Battery Supply SG48100P warranty summary",
+   "url": "https://www.lithiumbatterysupply.com/products/sungold-power-48v-100ah-server-rack-battery-sg48100p-ul1973"
+  },
+  {
+   "claim": "Cubix100 Bluetooth and Wi-Fi monitoring, ECO-WORTHY product documentation",
+   "url": "https://www.eco-worthy.com/collections/all/products/eco-worthy-51-2v-100ah-lifepo4-lithium-battery-5-12kwh-capacity-server-rack-battery"
+  },
+  {
+   "claim": "ECO-LFP4810002 UL 1973 authorization to mark, Intertek",
+   "url": "https://es.eco-sources.com/storage/uploads/pdf/202507/17/1752746680_IE1NYkp71P.pdf#page=1"
+  },
+  {
+   "claim": "ECO-LFP4810002 UL 9540A unit-level test verification, Intertek",
+   "url": "https://storage.googleapis.com/mauser-public-images/prod_description_document%2F2025%2F271%2Ff9fd6048b74bbd5d0657eacf09e1f79c_eco-worthy_51.2v_100ah_9540a.pdf#page=2"
+  },
+  {
+   "claim": "LiFePower4 v2 revisions, automatic addressing, emergency-stop connection, and closed-loop bank size, EG4 Electronics product documentation",
+   "url": "https://eg4electronics.com/categories/batteries/lifepower4-48v-v2/"
+  },
+  {
+   "claim": "Charger-powered heater and minimum ambient charging temperature, RUiXU RX-LFP48100-H product documentation",
+   "url": "https://www.ruixubattery.com/product-page/rx-lfp48100-19-rack-mounted-3u-module-ul1973-certified-self-heating"
+  }
+ ]
+}

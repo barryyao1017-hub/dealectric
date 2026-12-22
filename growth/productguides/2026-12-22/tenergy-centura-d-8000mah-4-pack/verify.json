@@ -1,0 +1,41 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "At the same current, stopping at 1.0 V yielded 8,228–8,956 mAh, and stopping at 1.1 V yielded 7,748–8,529 mAh.",
+   "issue": "The figures are correct, but the tester recorded them as the cells passed those voltages during discharges that continued to 0.9 V.",
+   "fix": "At 1.6 A, the cells had delivered 8,228–8,956 mAh by the time they reached 1.0 V and 7,748–8,529 mAh by the time they reached 1.1 V.",
+   "url": "https://www.candlepowerforums.com/threads/tenergy-centura-d-8000-mah-capacity-check.316524/"
+  },
+  {
+   "sentence": "Tenergy’s procedure checks discharge time every 50 cycles and ends the test after two checks fall below three hours.",
+   "issue": "The datasheet calls for an immediate repeat of the 50th-cycle check after a result below three hours. The test ends if that repeat also falls below three hours.",
+   "fix": "Tenergy checks discharge time every 50 cycles. When a check falls below three hours, Tenergy repeats the 50th-cycle procedure and ends the test if the repeat also falls below three hours.",
+   "url": "https://files.batteryjunction.com/frontend/files/tenergy/datasheet/TENERGY-10107-CENTURA-D-2PK-Datasheet.pdf#page=4"
+  },
+  {
+   "sentence": "BudgetLightForum member Rexlion reported that a lightly used set was still holding up reasonably well at about six to seven years old.",
+   "issue": "The cited 2021 post gives the age and condition. The light-use detail comes from a separate 2020 post, and the two posts leave the identity of the set unconfirmed.",
+   "fix": "BudgetLightForum member Rexlion reported in 2021 that their Centura Ds were about six to seven years old and had held up reasonably well.",
+   "url": "https://budgetlightforum.com/t/d-battery-nimh-amazon-basics-d-or-tenergy-centura/68055"
+  },
+  {
+   "sentence": "Both accounts describe individual sets in light use.",
+   "issue": "Alaric describes cells in low-use lights without identifying individual sets, and Rexlion’s cited 2021 post gives no usage frequency.",
+   "fix": "Both are individual owners’ reports.",
+   "url": "https://www.candlepowerforums.com/threads/nimh-d-cells.479649/"
+  },
+  {
+   "sentence": "Thomas, a verified Walmart Business buyer of this exact four-pack, also found charging slow.",
+   "issue": "Walmart Business displays the review on the four-pack page, but Walmart’s retail listing identifies Thomas’s verified purchase as the 12-count variant. The source description should also identify the review as covering the 12-count variant.",
+   "fix": "Thomas, a verified Walmart buyer of the 12-count Centura D pack, also found charging slow.",
+   "url": "https://www.walmart.com/ip/Tenergy-Centura-D-Size-8000mAh-Low-Self-Discharge-LSD-NiMH-Rechargeable-Batteries-2-Cards-4-Pack/626078441"
+  },
+  {
+   "sentence": "EBL advertises up to 80% charge after three years and says its D cells reach peak performance after three to five cycles.",
+   "issue": "EBL supports the retention figure. Its cycling statement describes good performance after three to five charge and discharge cycles when the cells are new or have been unused for a long time. The listing gives no peak-performance threshold.",
+   "fix": "EBL advertises up to 80% charge retention after three years without use and says the cells perform well after three to five charge and discharge cycles when new or after a long period without use.",
+   "url": "https://www.eblofficial.com/products/rechargeable-d-batteries-10000mah-new-retail-package"
+  }
+ ]
+}
