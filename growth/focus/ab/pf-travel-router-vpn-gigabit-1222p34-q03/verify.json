@@ -1,0 +1,155 @@
+{
+ "draft": {
+  "status": "ok",
+  "angle": "C",
+  "why_angle": "GL.iNet’s product page gives the 1,000 Mbps rating, and its cited DCO guide identifies compress as incompatible. The page adds a check in the Beryl 7’s VPN Dashboard and explains how a profile that only accepts incoming compression can still disable offload (sources read 2026-12-22: https://www.gl-inet.com/en-us/products/gl-mt3600be, https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/, https://docs.gl-inet.com/router/en/4/interface_guide/vpn_dashboard/, https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/, https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.6/src/openvpn/dco.c).",
+  "slug": "openvpn-compression-profile-for-1-gbps-travel-router",
+  "must": [
+   "GL.iNet Beryl 7",
+   "1 Gbps (1,000 Mbps) OpenVPN speed requires Data Channel Offload (DCO)"
+  ],
+  "products": [],
+  "page": {
+   "title": "Do I Need OpenVPN Compression for 1 Gbps on a Travel Router?",
+   "h1": "Which OpenVPN profile do I need for 1 Gbps on a travel router?",
+   "desc": "Use your VPN provider’s OpenVPN profile without compression for the Beryl 7’s rated 1 Gbps. Check which settings let Data Channel Offload run and how to verify it.",
+   "answer": "<p class=\"lead\"><strong>Short answer.</strong> Choose your VPN provider’s OpenVPN profile without compression for the GL.iNet Beryl 7. Its advertised 1 Gbps (1,000 Mbps) OpenVPN speed requires Data Channel Offload (DCO). The <code>compress</code> option disables DCO even with AES-256-GCM.</p>",
+   "columns": [
+    [
+     "openvpn",
+     "Rated OpenVPN client speed"
+    ],
+    [
+     "wireguard",
+     "Rated WireGuard client speed"
+    ],
+    [
+     "uplinks",
+     "Internet uplinks"
+    ],
+    [
+     "ethernet",
+     "Ethernet ports"
+    ]
+   ],
+   "rows": [
+    {
+     "slug": "glinet-beryl-7-gl-mt3600be",
+     "model": "GL.iNet Beryl 7 (GL-MT3600BE)",
+     "cells": {
+      "openvpn": "Up to 1,000 Mbps with DCO and no compression",
+      "wireguard": "Up to 1,100 Mbps",
+      "uplinks": "Ethernet, Wi-Fi repeater, USB phone tethering or USB cellular modem",
+      "ethernet": "2 × 2.5 GbE"
+     }
+    },
+    {
+     "brand": "OurVPNs",
+     "model": "Travel Pro",
+     "url": "https://ourvpns.com/routers/travel-pro/",
+     "cells": {
+      "openvpn": "Up to 1,000 Mbps (maker’s rating per OurVPNs)",
+      "wireguard": "Up to 1,100 Mbps",
+      "uplinks": "Ethernet or Wi-Fi repeater",
+      "ethernet": "2 × 2.5 GbE",
+      "price": "$199.99 (OurVPNs, 2026-12-22)"
+     }
+    }
+   ],
+   "after": "<h2>What the differences mean</h2><p>On a 1 Gbps uplink, the router’s OpenVPN client can set the speed limit. GL.iNet’s 1,000 Mbps rating comes from a local Ethernet test with the Beryl 7 in client mode and DCO active. The two sellers give local client ceilings without a download or upload label.</p><p>The Beryl 7 at {after:glinet-beryl-7-gl-mt3600be} is the pick for a provider-supplied OpenVPN profile. Both routers can use Ethernet or repeat hotel Wi-Fi. The Beryl 7 also supports USB phone tethering, while OurVPNs offers preconfiguration and a self-hosted purchase option.</p><ul><li>Hardware price difference before shipping and tax: $199.99 − {price:glinet-beryl-7-gl-mt3600be} = $70.00 more for the Travel Pro.</li><li>Local WireGuard download shortfall in Pavel Noskov’s SecretNomad test with a Flint 2 server: 1,000 − 933 = 67 Mbps.</li><li>Local WireGuard upload shortfall in the same test: 1,000 − 964 = 36 Mbps.</li></ul><p>Peter Okonkwo reports reaching 1,000 Mbps with OpenVPN DCO and omits the test direction and duration. If you need a sustained gigabit, test the Beryl 7 over Ethernet against the provider endpoint you plan to use. The provider’s server and your uplink can limit throughput even when the router offloads its side. Dealectric does not test units.</p><table><thead><tr><th>Your use</th><th>What fits</th></tr></thead><tbody><tr><td>You already own a Beryl 7 and your provider offers both profiles</td><td>Import the profile without compression and check that DCO starts.</td></tr><tr><td>You’re buying for Ethernet, hotel Wi-Fi or phone tethering</td><td>Choose the Beryl 7 for its documented DCO setup, lower hardware price and USB tethering.</td></tr><tr><td>You want a router preconfigured for an optional VPN service</td><td>OurVPNs offers the Travel Pro. Confirm profile compatibility with the seller if you plan to use your own provider.</td></tr></tbody></table><p>GL.iNet rates the built-in-5G Mudi 7 at 700 Mbps and the Slate AX at 560 Mbps as OpenVPN DCO clients. Both sit below the gigabit cutoff. GL.iNet lists the Slate 7 Pro as unavailable in the US until further notice.</p><h2>How to tell whether your OpenVPN profile uses DCO</h2><p>Data Channel Offload moves packet processing into the kernel. The Beryl 7 enables it automatically on compatible firmware when the tunnel uses TUN mode, negotiates a supported cipher such as AES-256-GCM or ChaCha20-Poly1305, and has compatible settings at connection time. A <code>compress</code> directive disables offload even with a supported cipher. OpenVPN 2.6 also disables it with <code>allow-compression asym</code>, which accepts compressed traffic on download while sending uncompressed traffic on upload.</p><p>Connect using the provider’s profile without compression, then open the connection log under <strong>VPN → VPN Dashboard</strong>. A message such as <code>DCO device tun0 opened</code> shows that OpenVPN opened an offload interface. The interface name can vary. If the log reports that compression disabled offload, ask your provider for a TUN profile and endpoint that leave compression disabled, including in settings the server sends after connection.</p>",
+   "sources": [
+    [
+     "Beryl 7 US warehouse and US plug offer, local Ethernet VPN client ceilings, and dual 2.5 GbE ports. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-mt3600be"
+    ],
+    [
+     "Beryl 7 Ethernet, Wi-Fi repeater, USB phone tethering and external cellular modem setup. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+    ],
+    [
+     "GL.iNet documents automatic Beryl 7 DCO, TUN and cipher requirements, compression exclusions, the startup log example, and independent offload at each endpoint. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/"
+    ],
+    [
+     "GL.iNet VPN Dashboard location and connection log. Read 2026-12-22.",
+     "https://docs.gl-inet.com/router/en/4/interface_guide/vpn_dashboard/"
+    ],
+    [
+     "OpenVPN 2.6 manual defines receive-only compression with allow-compression asym. Read 2026-12-22.",
+     "https://openvpn.net/community-docs/community-articles/openvpn-2-6-manual/"
+    ],
+    [
+     "OpenVPN 2.6 source checks receive-only compression and logs that data channel offload is disabled. Read 2026-12-22.",
+     "https://raw.githubusercontent.com/OpenVPN/openvpn/release/2.6/src/openvpn/dco.c"
+    ],
+    [
+     "Travel Pro US hardware price, local client ratings, Ethernet and Wi-Fi uplinks, two 2.5 GbE ports, and optional service. Read 2026-12-22.",
+     "https://ourvpns.com/routers/travel-pro/"
+    ],
+    [
+     "Pavel Noskov measured 933 Mbps down and 964 Mbps up on a local Beryl 7 WireGuard tunnel to a Flint 2. Read 2026-12-22.",
+     "https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7"
+    ],
+    [
+     "Peter Okonkwo reports 1,000 Mbps with OpenVPN DCO and gives no test direction or duration. Read 2026-12-22.",
+     "https://www.emayzine.com/best-travel-routers-for-international-research-trips/"
+    ],
+    [
+     "GL.iNet Mudi 7 built-in 5G and rated OpenVPN DCO throughput. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-e5800"
+    ],
+    [
+     "GL.iNet identifies the Mudi 7’s 700 Mbps OpenVPN DCO figure as a client rating. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/pages/vpn"
+    ],
+    [
+     "GL.iNet Slate AX local OpenVPN DCO client rating of 560 Mbps. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/products/gl-axt1800"
+    ],
+    [
+     "GL.iNet lists the Slate 7 Pro as unavailable in the US until further notice. Read 2026-12-22.",
+     "https://www.gl-inet.com/en-us/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments"
+    ]
+   ]
+  },
+  "unsourced": [
+   "The 1,000 Mbps cutoff and US availability yielded two eligible rows, fewer than the requested four. The Beryl 7 and Travel Pro meet the advertised OpenVPN client cutoff. The Slate 7 Pro meets the speed cutoff but GL.iNet lists it as unavailable in the US. Sources read 2026-12-22: https://www.gl-inet.com/en-us/products/gl-mt3600be, https://ourvpns.com/routers/travel-pro/, https://www.gl-inet.com/en-us/products/gl-be10000, https://www.gl-inet.com/en-us/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments.",
+   "Sought a Beryl 7 OpenVPN speed with DCO disabled and a sustained gigabit test with direction and duration. The maker’s product page and datasheet give ceilings, Rob Andrews of NAS Compares describes near-ceiling performance, and Peter Okonkwo reports reaching 1,000 Mbps with DCO without stating direction or duration. Read 2026-12-22: https://www.gl-inet.com/en-us/products/gl-mt3600be, https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf, https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/, https://www.emayzine.com/best-travel-routers-for-international-research-trips/.",
+   "Sought the Travel Pro’s DCO status and an exact Amazon listing. The seller’s page gives the client rating without the offload setting. Amazon’s direct search page was inaccessible, and the Amazon listing checker returned other products for both searches. Seller page read 2026-12-22: https://ourvpns.com/routers/travel-pro/. Amazon search attempted 2026-12-22: https://www.amazon.com/s?k=OurVPNs+Travel+Pro."
+  ]
+ },
+ "checked": 24,
+ "changed": [
+  {
+   "where": "page.rows[1].cells.openvpn",
+   "was": "Up to 1,000 Mbps (OurVPNs rating)",
+   "now": "Up to 1,000 Mbps (maker’s rating per OurVPNs)",
+   "why": "OurVPNs explicitly attributes the local client-mode figures to the manufacturer. The speed is correct. Read 2026-12-22: https://ourvpns.com/routers/travel-pro/."
+  },
+  {
+   "where": "unsourced[1]",
+   "was": "NAS Compares describes near-ceiling performance",
+   "now": "Rob Andrews of NAS Compares describes near-ceiling performance",
+   "why": "The review identifies Rob Andrews as its author and describes OpenVPN DCO performance close to 1,000 Mbps over Ethernet. Read 2026-12-22: https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/."
+  },
+  {
+   "where": "unsourced[2]",
+   "was": "Amazon blocked direct access.",
+   "now": "Amazon’s direct search page was inaccessible, and the Amazon listing checker returned other products for both searches.",
+   "why": "The Amazon checker completed searches for OurVPNs Travel Pro and OurVPNs Travel Pro VPN router without an exact listing. Direct Amazon search not re-read: inaccessible through the web tool on 2026-12-22 at https://www.amazon.com/s?k=OurVPNs+Travel+Pro. The seller’s $199.99 price was re-read on 2026-12-22 at https://ourvpns.com/routers/travel-pro/."
+  }
+ ],
+ "removed": [
+  {
+   "where": "unsourced[3]",
+   "why": "The Shopify store-check command succeeded during verification and returned an available US warehouse, US plug variant at $129.99. GL.iNet’s US product page independently displayed $129.99. The $70.00 hardware price difference is correct. Read 2026-12-22: https://www.gl-inet.com/en-us/products/gl-mt3600be and https://ourvpns.com/routers/travel-pro/."
+  }
+ ],
+ "_meta": {
+  "model": "gpt-6.3-astra",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
