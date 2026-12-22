@@ -5,7 +5,7 @@ questions whose answer is a bundle, sold behind one link that opens a filled car
 Barry: the kit is worth handing over only when picking the set takes real knowledge. So the five research angles are
 about what makes a set work (sizing, compatibility, traps), what our stores can put in one cart, and what the shopper
 would otherwise assemble; the composer picks the one fact no result ChatGPT got states and builds the page and the kit
-around it. Research runs on abpage.MODELS (Opus 5.5 high).
+around it. Research runs on abpage.MODELS (Opus 5.6 high).
 
     python3.12 tools/kitpage.py harvest <slug>... --runs <run id>
     python3.12 tools/kitpage.py research <slug>...
@@ -362,7 +362,7 @@ def apply(slug: str, local: bool) -> dict:
             return {"slug": slug, "status": "failed", "errors": ["cart test: " + f for f in fails]}
         subprocess.run(["git", "add", "src/products.py", "src/kits.py", "src/kits-tested.json", "src/img"], cwd=ROOT)
         subprocess.run(["git", "commit", "-q", "-m", f"Kits {', '.join(k['slug'] for k in draft_kits(draft))} for /{draft['slug']}: products and cart test (DLC-223)\n\n"
-                        "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n"], cwd=ROOT)
+                        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"], cwd=ROOT)
         sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
         # 2. the page: abpage.apply with the record carrying "kit"; products are already in, so none are re-inserted
         import importlib

@@ -82,7 +82,7 @@ fails leaves the pages as they were; the next day's run reads everything again, 
 ## Costs and limits
 
 - Reads, records, build and publish use no model tokens. The model reads unclear stock notes (cheap model, batches of
-  10), researches alternatives and rewrites pages (Fable high, Opus 5.5 high when Fable is out of usage); `report.json`
+  10), researches alternatives and rewrites pages (Fable high, Opus 5.6 high when Fable is out of usage); `report.json`
   records the token use of each run.
 - Research and page rewrites need the `claude` CLI signed in on this Mac. When it isn't, the run still reads and
   updates records and lists everything else as pending.

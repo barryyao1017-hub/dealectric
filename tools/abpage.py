@@ -22,7 +22,7 @@ Per page, everything lives under growth/focus/ab/<slug>/:
 All six angle reports are kept, not only the one the page uses: tools/research_library.py indexes them by page
 (growth/focus/ab/library.json, LIBRARY.md) and searches their findings, so unused research can be reused later.
 
-Research runs in `claude -p` (plan usage): Fable 5.2 at high effort, Opus 5.5 high when Fable is out of usage (Barry 11-17).
+Research runs in `claude -p` (plan usage): Fable 5.2 at high effort, Opus 5.6 high when Fable is out of usage (Barry 11-17; 5.6 since 12-22).
 usage (Barry 11-08). The agents never edit files; this script writes src/ only in `apply`.
 """
 from __future__ import annotations
@@ -48,7 +48,7 @@ import repolock  # noqa: E402  (one build at a time per working tree, DLC-267)
 AB = ROOT / "growth/focus/ab"
 RUNS = ROOT / "growth/evals/runs"
 DEFAULT_RUNS = ["2026-11-07-liveplain", "2026-11-07-liveplain-rest"]
-MODELS = [("claude-fable-5-2", "high"), ("claude-opus-5-5", "high")]   # Barry 11-17: "research using fable"; Opus 5.5 high only when Fable is out of usage (Opus only 11-13..11-17)
+MODELS = [("claude-fable-5-2", "high"), ("claude-opus-5-6", "high")]   # Barry 11-17: "research using fable"; Opus 5.6 high only when Fable is out of usage (Opus only 11-13..11-17)
 METHOD = "ab-2026-11"
 _fable_out = threading.Event()   # set once Fable reports a usage limit; every later call goes straight to Opus
 _WORKER_ON = os.environ.get("DLX_WORKER", "").lower() in ("1", "true", "yes", "on") or (ROOT / ".dlx-worker").exists()
@@ -80,7 +80,7 @@ ANGLES = {
 def models() -> list[tuple[str, str]]:
     """The models a call tries, read at call time. DLX_RESEARCH_MODEL=opus (page flow runs, Barry 11-29: "Opus 5.5 on
     high") leaves Fable out; unset, it is MODELS."""
-    if os.environ.get("DLX_RESEARCH_MODEL", "").lower() in ("opus", "claude-opus-5-5"):
+    if os.environ.get("DLX_RESEARCH_MODEL", "").lower() in ("opus", "claude-opus-5-6"):
         return [m for m in MODELS if m[0].startswith("claude-opus")]
     return MODELS
 
@@ -175,7 +175,7 @@ def harvest(slug: str, runs: list[str]) -> dict:
 
 def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threading.Semaphore | None = None,
            tier: str = "research", engine: str = "auto", label: str = "") -> dict:
-    """One agent call on each model in MODELS in turn (Opus 5.5 high only since 11-10); a usage-limit reply moves to the next, if any."""
+    """One agent call on each model in MODELS in turn (Opus high only 11-10 to 11-17); a usage-limit reply moves to the next, if any."""
     import evallib as E
     t = str(ROOT / "tools")
     allowed = ["WebSearch", "WebFetch", f"Bash(python3.12 {t}/storecheck.py:*)", f"Bash(python3.12 {t}/amzcheck.py:*)"]
@@ -204,7 +204,7 @@ def claude(prompt: str, tools: bool = True, timeout: int = 3600, slots: threadin
         if d.get("is_error") and re.search(r"usage limit|limit reached|reached your \w+ limit|out of (extra )?usage|weekly limit|session limit|usage credits", msg, re.I):
             if model.startswith("claude-fable"):
                 _fable_out.set()
-                print(f"[abpage] Fable out of usage ({msg[:120]}); Opus 5.5 high from now on", flush=True)
+                print(f"[abpage] Fable out of usage ({msg[:120]}); Opus 5.6 high from now on", flush=True)
             last = {"status": "error", "reason": msg[:400], "model": model}
             continue
         if d.get("is_error"):

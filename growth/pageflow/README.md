@@ -103,7 +103,7 @@ the shared git dir), and the plain chats wait while the daily cart sweep is usin
 
 `--publish`, or the file `growth/pageflow/AUTOPUBLISH`, lets a run apply and push. Without it a run stops after research:
 drafts only. `--model opus` keeps every research call (maps, records, six angles, compose, verify, the re-read's
-rewrites) on Opus 5.5 high; without it the tools' own order applies (Fable, then Opus when Fable is out). Every run
+rewrites) on Opus 5.6 high (since 12-22); without it the tools' own order applies (Fable, then Opus when Fable is out). Every run
 appends a line to `log.jsonl`; each batch writes `runs/<run>/report.md`.
 
 **Scheduled** (since 2026-11-29): the Claude scheduled task `dealectric-page-flow`, nightly at 23:00, separate from the

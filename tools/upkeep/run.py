@@ -196,7 +196,7 @@ def main(argv: list[str]) -> int:
     sh(["git", "add", "src", "docs", "worker/src", "growth/stock"])
     msg = (f"upkeep: daily catalog read {today}: {len(changes)} record changes, alternatives +{len(alt['added'])} "
            f"~{len(alt['replaced'])} -{len(alt['removed'])}, {len(pg['pages'])} pages edited\n\nDetails: growth/stock/{today}/CHANGES.md\n\n"
-           "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+           "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     c = sh(["git", "commit", "-q", "-m", msg])
     log("commit: " + (c.stdout + c.stderr).strip()[-300:])
     if not push:
@@ -217,7 +217,7 @@ def main(argv: list[str]) -> int:
         b2 = sh(["python3.12", "tools/repolock.py", "run", "upkeep", "--", "python3.12", "src/build.py"], timeout=3600)
         if b2.returncode == 0 and sh(["git", "status", "--porcelain", "--", "docs", "worker/src", "growth/stock/page-index.json"]).stdout.strip():
             sh(["git", "add", "docs", "worker/src", "growth/stock/page-index.json"])
-            sh(["git", "commit", "-q", "-m", f"upkeep: rebuild after rebase {today}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"])
+            sh(["git", "commit", "-q", "-m", f"upkeep: rebuild after rebase {today}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"])
         p = sh(["git", "push", "-q", "origin", "HEAD:main"])
         if p.returncode != 0:
             log("push failed after rebase: " + p.stderr[-500:])
@@ -232,7 +232,7 @@ def main(argv: list[str]) -> int:
         extra["link_failures"] = bad
         write_report(day_dir, today, by, changes, alt, pg, index, clicks, extra)
         sh(["git", "add", "growth/stock"])
-        sh(["git", "commit", "-q", "-m", f"upkeep: link check failures {today}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"])
+        sh(["git", "commit", "-q", "-m", f"upkeep: link check failures {today}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"])
         sh(["git", "push", "-q", "origin", "HEAD:main"])
     pages = sorted({x["page"] for x in pg["pages"]} | {f"/{s}" for s in changed})
     if pages:

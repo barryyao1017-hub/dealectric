@@ -7,8 +7,8 @@ Tiers (Barry 12-12: cheap models gather, mid models research and draft, the top 
     gather    Codex GPT-<latest>-Terra   then Claude Haiku (latest)
     research  Codex GPT-<latest>-Sol     then Claude Opus (latest)
     judge     Codex GPT-<latest>-Astra   then Claude Fable (latest; Opus stands in while Fable is out of usage)
-The newest Codex model of each family is read from ~/.codex/models_cache.json; Claude's short names (haiku, opus,
-fable) resolve to the newest version by themselves.
+The newest Codex model of each family is read from ~/.codex/models_cache.json; Claude's short names (haiku,
+fable) resolve in the installed CLI; Opus is named in full (OPUS below), so a new Opus needs an edit there.
 
 The worker gets no memory and no project context, on either engine: one job package (the WORKER preamble, the caller's
 prompt, the files it names) in an empty job folder under ~/.config/dealectric-worker/jobs/, the only place it may
@@ -55,7 +55,8 @@ FABLE_PAUSE = ROOT / "growth" / "storecheck" / "fable-paused.json"
 CODEX_HOME = Path.home() / ".codex"
 
 CODEX_FAMILY = {"gather": "terra", "research": "sol", "judge": "astra"}
-CLAUDE_ALIAS = {"gather": "haiku", "research": "opus", "judge": "fable"}
+OPUS = "claude-opus-5-6"   # by full name (Barry 12-22): the installed CLI's short name "opus" still meant 5.5
+CLAUDE_ALIAS = {"gather": "haiku", "research": OPUS, "judge": "fable"}
 TIER_OF_MODEL = [("haiku", "gather"), ("sonnet", "gather"), ("opus", "research"), ("fable", "judge")]
 
 CODEX_CAP_S = 2700   # Barry 12-13: a Codex job is cut at 45 min (12-12: good research jobs took 6 min median, 40 max)
@@ -138,7 +139,7 @@ def no_fable() -> bool:
 
 def claude_model(tier: str) -> str:
     if tier == "judge" and (fable_out() or no_fable()):
-        return "opus"   # Opus stands in while Fable is out of usage (Barry 12-12) or in a .dlx-no-fable checkout (12-20)
+        return OPUS   # Opus stands in while Fable is out of usage (Barry 12-12) or in a .dlx-no-fable checkout (12-20)
     return CLAUDE_ALIAS[tier]
 
 
@@ -267,7 +268,7 @@ def _claude(job: Path, cmd: list[str], prompt: str, tier: str, timeout: int, env
     except subprocess.TimeoutExpired:
         d = {"is_error": True, "result": f"timed out after {timeout} s"}
     msg = str(d.get("result") or "")
-    stand_in = " (Opus standing in for Fable)" if tier == "judge" and model == "opus" else ""
+    stand_in = " (Opus standing in for Fable)" if tier == "judge" and model == OPUS else ""
     return {**d, "engine": "claude", "model": model + stand_in, "limit": bool(d.get("is_error") and LIMIT.search(msg)),
             "secs": round(time.time() - t0)}
 

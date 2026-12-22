@@ -60,6 +60,10 @@ THROTTLE_RE = re.compile(r"try again in (\d+) (minute|hour|second)s?", re.I)
 THROTTLE_RETRIES = 3
 
 
+class SignedOut(RuntimeError):
+    """ChatGPT sent the chat to its login page: nothing will be answered until the session is restored."""
+
+
 class Throttled(RuntimeError):
     def __init__(self, wait_s: int, msg: str):
         super().__init__(msg)
@@ -195,6 +199,58 @@ def browser_ok() -> str | None:
         return v.get("Browser")
     except Exception:
         return None
+
+
+# ---------------------------------------------------------------- ChatGPT session (moved here from tools/pageflow/driver.py 2026-12-22)
+
+def chatgpt_signed_in() -> bool | None:
+    """ChatGPT's own session endpoint, read in a background Agent Chrome tab: True, False, or None when it could not be
+    read. A signed-out ChatGPT answers nothing the scan can use, and the scan then retries its first question for
+    hours (2026-11-29: 36 minutes lost before the sign-in was restored by hand)."""
+    try:
+        t = Tab("https://chatgpt.com/")
+        try:
+            for _ in range(30):
+                time.sleep(1)
+                if t.eval("location.host") == "chatgpt.com" and t.eval("document.readyState") == "complete":
+                    break
+            v = t.eval("fetch('/api/auth/session').then(r => r.json()).then(j => (j && j.user) ? 'in' : 'out').catch(() => 'unread')")
+            return {"in": True, "out": False}.get(v)
+        finally:
+            t.close()
+    except Exception:  # noqa: BLE001  (no browser, a hung tab: the scan itself will say so)
+        return None
+
+
+def chatgpt_sign_in() -> bool:
+    """CLAUDE.md "Logins" (Barry 11-01): sign ChatGPT in with the Dealectric Google account without asking, in a background
+    Agent Chrome tab (the page's own element.click(); the chooser entry by data-identifier, never the personal account)."""
+    try:
+        t = Tab("https://chatgpt.com/auth/login")
+        try:
+            ev = t.eval
+            for _ in range(30):
+                time.sleep(1)
+                if ev("document.readyState") == "complete":
+                    break
+            time.sleep(3)
+            ev("(() => { const b=[...document.querySelectorAll('button,a')].find(e=>/continue with google/i.test(e.textContent||'')); if(b) b.click(); })()")
+            for _ in range(40):
+                time.sleep(1)
+                if "accounts.google.com" in str(ev("location.host")):
+                    break
+            time.sleep(3)
+            ev("(() => { const e=document.querySelector('[data-identifier=\"barrryyao@gmail.com\"]'); if(e) e.click(); })()")
+            for _ in range(60):
+                time.sleep(1)
+                if str(ev("location.host")) == "chatgpt.com" and ev("document.readyState") == "complete":
+                    break
+            time.sleep(4)
+        finally:
+            t.close()
+    except Exception as e:  # noqa: BLE001
+        print(f"ChatGPT sign-in failed: {type(e).__name__}: {e}", flush=True)
+    return chatgpt_signed_in() is True
 
 
 # ---------------------------------------------------------------- one prompt
@@ -425,6 +481,8 @@ def _ask_chatgpt(prompt: str, shot_path: Path | None = None, search: bool = True
                 continue
             trace.append({"t": round(time.time() - t0, 1), "url": state["url"][:60], "answer_len": len(state["answer"]),
                           "streaming": state["streaming"], "send": state.get("send"), "composer": (state.get("composer") or "")[:30]})
+            if urllib.parse.urlparse(state["url"]).path.startswith("/auth/"):
+                raise SignedOut(f"ChatGPT is signed out (url {state['url'][:60]})")
             if account is None and state.get("body_len", 0) > 200:
                 account = ("signed in" + (f" ({state['plan']})" if state.get("plan") else "")) if state.get("logged_in") else "logged out"
             if temporary is None and state.get("composer") is not None:

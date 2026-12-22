@@ -28,7 +28,7 @@ due, gates their lines, and builds every line in the queue, best score first. No
   publish  only with --publish, or when growth/pageflow/AUTOPUBLISH exists: merge main, rebuild, push, deploy the Worker
            when the link map changed, IndexNow for the new pages. Without it a run stops after research: drafts only.
   retire   the retire rule's states advance (retire.py); nothing is retired while growth/pageflow/RETIRE_ON is absent.
---model opus runs every research call (maps, records, the six angles, compose, verify, the re-read's rewrites) on Opus 5.5
+--model opus runs every research call (maps, records, the six angles, compose, verify, the re-read's rewrites) on Opus 5.6
 high and leaves Fable out; without it the tools' own order applies (Fable, then Opus). One routine run at a time (a lock).
 Each run appends one line to growth/pageflow/log.jsonl (the daily update reads it); each batch writes runs/<run>/report.md.
 """
@@ -40,6 +40,7 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -70,7 +71,19 @@ def say(*a) -> None:
 
 
 def sh(*cmd, timeout: int | None = None) -> subprocess.CompletedProcess:
-    return subprocess.run(list(cmd), cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    """One command in its own process group: on a timeout the whole group ends. subprocess.run ends only the direct child,
+    and on 12-22 a timed-out chats step left its scan driving ChatGPT for another hour."""
+    p = subprocess.Popen(list(cmd), cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
+    try:
+        out, err = p.communicate(timeout=timeout)
+    except BaseException:
+        try:
+            os.killpg(p.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            pass
+        p.wait()
+        raise
+    return subprocess.CompletedProcess(list(cmd), p.returncode, out, err)
 
 
 def step(name: str, *args, timeout: int | None = None) -> tuple[int, str]:
@@ -463,14 +476,14 @@ def publish_group(runs: list[str], publish: bool, live_pending: list[str]) -> di
         for d in ROOT.glob(f"growth/evals/runs/{r}-harvest"):
             sh("git", "add", "--", str(d))
     if sh("git", "diff", "--cached", "--quiet").returncode:
-        sh("git", "commit", "-q", "-m", f"pageflow: runs {runs[0]}..{runs[-1]} (chats)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+        sh("git", "commit", "-q", "-m", f"pageflow: runs {runs[0]}..{runs[-1]} (chats)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n")
     # 12-13: a close after the turn's last build marks the map line's page, so docs/decision-maps.json (and the facts
     # snapshot) can be left behind; src/ is clean here, so a rebuild from the committed records lands docs/ with its src/
     if sh("git", "status", "--porcelain", "--", "src").stdout.strip() == "" and sh("git", "status", "--porcelain", "--", "docs", "growth/stock").stdout.strip():
         sh("python3.12", "tools/repolock.py", "run", "pageflow", "--", "python3.12", "src/build.py", timeout=1800)
         sh("git", "add", "--", "docs", "growth/stock", "worker/src")
         if sh("git", "diff", "--cached", "--quiet").returncode:
-            sh("git", "commit", "-q", "-m", "pageflow: docs rebuilt after the turn's closes (map pages, facts snapshot)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n")
+            sh("git", "commit", "-q", "-m", "pageflow: docs rebuilt after the turn's closes (map pages, facts snapshot)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n")
     if not out["built"] and sh("git", "status", "-sb").stdout.splitlines()[0].count("ahead") == 0:
         return out
     before = sh("git", "rev-parse", "origin/main:worker/src/links-map.json").stdout.strip()

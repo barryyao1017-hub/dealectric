@@ -15,9 +15,9 @@ import evallib as E  # noqa: E402
 sys.path.insert(0, str(ROOT / "tools" / "workerjobs"))
 import worker as W  # noqa: E402   Barry 12-12: with DLX_WORKER=1 every call runs on the worker (Codex, then Claude)
 
-CHEAP = [("claude-sonnet-5-5", None)]                                   # reading a page's stock notes
-DEEP = [("claude-fable-5-2", "high"), ("claude-opus-5-5", "high")]      # research and page rewrites (Barry 11-17: research on Fable)
-if __import__("os").environ.get("DLX_RESEARCH_MODEL", "").lower() in ("opus", "claude-opus-5-5"):   # page flow runs on Opus 5.5 high (Barry 11-29)
+CHEAP = [("claude-sonnet-5-6", None)]                                   # reading a page's stock notes
+DEEP = [("claude-fable-5-2", "high"), ("claude-opus-5-6", "high")]      # research and page rewrites (Barry 11-17: research on Fable)
+if __import__("os").environ.get("DLX_RESEARCH_MODEL", "").lower() in ("opus", "claude-opus-5-6"):   # page flow runs on Opus high (Barry 11-29), 5.6 since 12-22
     DEEP = [m for m in DEEP if m[0].startswith("claude-opus")]
 USAGE: dict = {}
 _out_of_usage: set[str] = set()

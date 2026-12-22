@@ -319,59 +319,20 @@ def fresh(run: str) -> int:
 # ---------------------------------------------------------------- chats, and the openness gate
 
 def chatgpt_signed_in() -> bool | None:
-    """ChatGPT's own session endpoint, read in a background Agent Chrome tab: True, False, or None when it could not be
-    read. A signed-out ChatGPT answers nothing the scan can use, and the scan then retries its first question for
-    hours (2026-11-29: 36 minutes lost before the sign-in was restored by hand)."""
-    import time
+    """ChatGPT's session in the Agent Chrome: True, False, or None when it could not be read (growth/evals/ui.py)."""
     sys.path.insert(0, str(ROOT / "growth" / "evals"))
     try:
         import ui
-        t = ui.Tab("https://chatgpt.com/")
-        try:
-            for _ in range(30):
-                time.sleep(1)
-                if t.eval("location.host") == "chatgpt.com" and t.eval("document.readyState") == "complete":
-                    break
-            v = t.eval("fetch('/api/auth/session').then(r => r.json()).then(j => (j && j.user) ? 'in' : 'out').catch(() => 'unread')")
-            return {"in": True, "out": False}.get(v)
-        finally:
-            t.close()
-    except Exception:  # noqa: BLE001  (no browser, a hung tab: the scan itself will say so)
+    except ImportError:
         return None
+    return ui.chatgpt_signed_in()
 
 
 def chatgpt_sign_in() -> bool:
-    """CLAUDE.md "Logins" (Barry 11-01): sign ChatGPT in with the Dealectric Google account without asking, in a background
-    Agent Chrome tab (the page's own element.click(); the chooser entry by data-identifier, never the personal account)."""
-    import time
+    """Signs ChatGPT back in with the Dealectric Google account (growth/evals/ui.py)."""
     sys.path.insert(0, str(ROOT / "growth" / "evals"))
-    try:
-        import ui
-        t = ui.Tab("https://chatgpt.com/auth/login")
-        try:
-            ev = t.eval
-            for _ in range(30):
-                time.sleep(1)
-                if ev("document.readyState") == "complete":
-                    break
-            time.sleep(3)
-            ev("(() => { const b=[...document.querySelectorAll('button,a')].find(e=>/continue with google/i.test(e.textContent||'')); if(b) b.click(); })()")
-            for _ in range(40):
-                time.sleep(1)
-                if "accounts.google.com" in str(ev("location.host")):
-                    break
-            time.sleep(3)
-            ev("(() => { const e=document.querySelector('[data-identifier=\"barrryyao@gmail.com\"]'); if(e) e.click(); })()")
-            for _ in range(60):
-                time.sleep(1)
-                if str(ev("location.host")) == "chatgpt.com" and ev("document.readyState") == "complete":
-                    break
-            time.sleep(4)
-        finally:
-            t.close()
-    except Exception as e:  # noqa: BLE001
-        print(f"ChatGPT sign-in failed: {type(e).__name__}: {e}", flush=True)
-    return chatgpt_signed_in() is True
+    import ui
+    return ui.chatgpt_sign_in()
 
 
 def chats(run: str, n: int = 2) -> int:
@@ -387,7 +348,7 @@ def chats(run: str, n: int = 2) -> int:
         print("ChatGPT signed in again", flush=True)
     r = subprocess.run(["python3.12", str(ROOT / "growth/evals/visibility_scan.py"), "--questions", str(qf), "--run-id", harvest_run(run),
                         "--n", str(n), "--only", only], cwd=ROOT)
-    return r.returncode
+    return 4 if r.returncode == 2 else r.returncode   # 2: signed out mid-run and the scan's own sign-in did not hold
 
 
 def keep(run: str) -> dict:
