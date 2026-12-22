@@ -1,0 +1,133 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited GL.iNet specs give the Beryl 7’s OpenVPN ceiling, and iFeeltech flags profile compatibility. GL.iNet’s firmware guide adds the buying detail those pages leave out: the Beryl 7 automatically offloads packet processing to the kernel when the tunnel settings are compatible, and the VPN server offloads its side independently (read 2026-12-22: https://www.gl-inet.com/en-us/products/gl-mt3600be, https://ifeeltech.com/blog/gl-inet-travel-router-vs-unifi-travel-router, https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/).",
+ "slug": "travel-router-gigabit-vpn-speed",
+ "must": [
+  "GL.iNet Beryl 7",
+  "1,000 Mbps on OpenVPN with automatic kernel offload"
+ ],
+ "products": [],
+ "page": {
+  "title": "Which travel router can run a VPN at gigabit speed?",
+  "h1": "Which travel router can run a VPN at gigabit speed?",
+  "desc": "The Beryl 7 is rated for gigabit VPN speed. See what OpenVPN offload requires, how it compares with the Travel Pro, and what a WireGuard test measured.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Pick the GL.iNet Beryl 7 for gigabit-rated VPN speed. GL.iNet rates it at 1,100 Mbps on WireGuard and 1,000 Mbps on OpenVPN with automatic kernel offload on compatible profiles. SecretNomad measured 933 Mbps down over local WireGuard.</p>",
+  "columns": [
+   [
+    "wireguard",
+    "WireGuard client rating"
+   ],
+   [
+    "openvpn",
+    "OpenVPN client rating"
+   ],
+   [
+    "uplink",
+    "Internet sources"
+   ],
+   [
+    "ethernet",
+    "Wired ports"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "glinet-beryl-7-gl-mt3600be",
+    "model": "GL.iNet Beryl 7 (GL-MT3600BE)",
+    "cells": {
+     "wireguard": "Up to 1,100 Mbps",
+     "openvpn": "Up to 1,000 Mbps with automatic DCO on compatible profiles",
+     "uplink": "Ethernet, Wi-Fi repeater, USB phone tethering or USB cellular modem",
+     "ethernet": "2 × 2.5GbE"
+    }
+   },
+   {
+    "brand": "OurVPNs",
+    "model": "Travel Pro",
+    "url": "https://ourvpns.com/routers/travel-pro/",
+    "cells": {
+     "wireguard": "Up to 1,100 Mbps (seller rating)",
+     "openvpn": "Up to 1,000 Mbps (seller rating)",
+     "uplink": "Ethernet or Wi-Fi repeater",
+     "ethernet": "2 × 2.5GbE",
+     "price": "$199.99 (OurVPNs, 2026-12-22)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>A gigabit connection can carry 1,000 Mbps, so a VPN client rated below that speed can limit a fast uplink. On a slower hotel connection, the uplink may set the limit first.</p><p>GL.iNet’s Beryl 7 ratings come from local Ethernet tests in client mode. OurVPNs also quotes local client-mode ratings. The Beryl 7 has the lower US hardware price and supports USB phone tethering alongside Ethernet and Wi-Fi repeater mode. The Travel Pro offers seller preconfiguration with its VPN service and a hardware-only option for self-hosting.</p><ul><li>Beryl 7 rated WireGuard headroom: 1,100 − 1,000 = 100 Mbps.</li><li>Beryl 7 rated OpenVPN headroom with DCO: 1,000 − 1,000 = 0 Mbps.</li><li>SecretNomad’s local WireGuard test fell short by 1,000 − 933 = 67 Mbps down and 1,000 − 964 = 36 Mbps up.</li></ul><p>Pavel Noskov of SecretNomad also measured 349 Mbps down and 426 Mbps up from Thailand to the US using the same Flint 2 server. Peter Okonkwo reported reaching 1,100 Mbps on WireGuard with iperf3 and 1,000 Mbps on OpenVPN with DCO. His write-up omits direction and duration. Dealectric does not test units.</p><table><thead><tr><th>Your setup</th><th>What fits</th></tr></thead><tbody><tr><td>Fast Ethernet and a WireGuard provider</td><td>Choose the Beryl 7 and measure throughput through the provider endpoint you’ll use.</td></tr><tr><td>An existing OpenVPN setup</td><td>Choose the Beryl 7 if your profile supports offload. Check the VPN server’s offload support separately.</td></tr><tr><td>WireGuard back to home</td><td>Choose the Beryl 7 as the travel client. Test home upload speed and VPN server throughput as well.</td></tr><tr><td>Router with seller setup</td><td>Consider the Travel Pro if you want OurVPNs to preconfigure its service.</td></tr></tbody></table><h2>When OpenVPN can reach the gigabit rating</h2><p>Data Channel Offload (DCO) lets the Beryl 7’s kernel process VPN packets directly. GL.iNet’s firmware activates it automatically when the tunnel uses a compatible TUN profile and negotiates a supported cipher such as AES-256-GCM. Each endpoint offloads independently. A VPN server that handles packets in user space can still limit throughput while the Beryl 7 offloads its side.</p><h2>Not recommended</h2><p>Skip the standard Slate 7 (GL-BE3600) if gigabit VPN throughput is the goal. Its two 2.5GbE ports describe the wired link. GL.iNet rates its VPN client at up to 490 Mbps on WireGuard and 385 Mbps on OpenVPN with DCO. The Mudi 7 adds built-in 5G and tops out at a rated 700 Mbps with OpenVPN DCO. The Slate AX reaches a rated 560 Mbps in that mode. GL.iNet lists the gigabit-rated Slate 7 Pro as unavailable in the US.</p>",
+  "sources": [
+   [
+    "Beryl 7 US warehouse and plug offer, local Ethernet VPN client ratings and 2.5GbE ports (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/products/gl-mt3600be"
+   ],
+   [
+    "Beryl 7 datasheet and protocol-specific VPN ceilings (read 2026-12-22)",
+    "https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf"
+   ],
+   [
+    "Beryl 7 Ethernet, repeater, USB tethering and USB modem options (read 2026-12-22)",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/"
+   ],
+   [
+    "GL.iNet DCO guide for kernel processing, automatic activation, profile compatibility and independent offload at each endpoint (read 2026-12-22)",
+    "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/"
+   ],
+   [
+    "OurVPNs Travel Pro US hardware offer, setup options, ports, uplinks and local VPN client ratings (read 2026-12-22)",
+    "https://ourvpns.com/routers/travel-pro/"
+   ],
+   [
+    "Pavel Noskov’s Beryl 7 WireGuard download and upload tests with a Flint 2 on a local network and from Thailand to the US (read 2026-12-22)",
+    "https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7"
+   ],
+   [
+    "Peter Okonkwo’s reported WireGuard and OpenVPN DCO results (read 2026-12-22)",
+    "https://www.emayzine.com/best-travel-routers-for-international-research-trips/"
+   ],
+   [
+    "iFeeltech on how uplink speed, Wi-Fi and the VPN endpoint affect tunnel throughput (read 2026-12-22)",
+    "https://ifeeltech.com/blog/gl-inet-travel-router-vs-unifi-travel-router"
+   ],
+   [
+    "Standard Slate 7 ports and VPN client ratings (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/products/gl-be3600"
+   ],
+   [
+    "Slate AX VPN client ratings (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/products/gl-axt1800"
+   ],
+   [
+    "Mudi 7 OpenVPN DCO client ceiling (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/pages/vpn"
+   ],
+   [
+    "Mudi 7 built-in 5G (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/products/gl-e5800"
+   ],
+   [
+    "Slate 7 Pro VPN client ratings (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/products/gl-be10000"
+   ],
+   [
+    "GL.iNet’s US availability notice naming the Slate 7 Pro (read 2026-12-22)",
+    "https://www.gl-inet.com/en-us/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments"
+   ]
+  ]
+ },
+ "unsourced": [
+  "The gigabit cutoff and the requirement for a US offer yielded two qualifying rows against the requested four-row minimum. GL.iNet’s US Slate 7 Pro page lists specs, its availability notice excludes the US, and Streakwave showed backorder status on 2026-12-22. https://www.gl-inet.com/en-us/products/gl-be10000 | https://www.gl-inet.com/en-us/blogs/blog/glinet-statement-on-recent-fcc-regulatory-developments | https://streakwave.focuspointsap.com/slate-7-pro-tri-band-wi-fi-7-travel-routercn-warehouse-na-version",
+  "Sought sustained throughput at or above 1,000 Mbps with direction and duration specified. GL.iNet’s US page and datasheet report maxima, SecretNomad’s directional measurements fall below the cutoff, and the published reports by Peter Okonkwo and NAS Compares omit run duration. Read 2026-12-22. https://www.gl-inet.com/en-us/products/gl-mt3600be | https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf | https://secretnomad.club/blog/best-vpn-travel-router-beryl-ax-beryl-7-slate-7 | https://www.emayzine.com/best-travel-routers-for-international-research-trips/ | https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/",
+  "Sought a Beryl 7 OpenVPN client benchmark with DCO inactive and the direction of the maker’s benchmarks. Checked the US page, datasheet, DCO guide and NAS Compares on 2026-12-22. https://www.gl-inet.com/en-us/products/gl-mt3600be | https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf | https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/ | https://nascompares.com/2026/02/13/gl-inet-beryl-7-travel-router-gl-mt3600be-review/amp/",
+  "Sought the Travel Pro’s OpenVPN offload status, benchmark direction and an exact Amazon offer on 2026-12-22. The seller publishes local client maxima, and the Amazon listing checker returned other items. The row uses the seller’s US hardware offer. https://ourvpns.com/routers/travel-pro/",
+  "The named Shopify checker returned HTTP 429 for the Beryl 7 on 2026-12-22. The opened GL.iNet US product page supplied its price and variant. https://www.gl-inet.com/en-us/products/gl-mt3600be",
+  "Direct opens of the saved HomeLabRouter and Travel Hacker articles, GL.iNet video, older Beryl AX datasheet, US holiday-deals page and Netgate PDF failed on 2026-12-22. The angle assessment uses the cited product pages and the comparison pages that opened."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
