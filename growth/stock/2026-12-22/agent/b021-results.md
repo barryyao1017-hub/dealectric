@@ -1,0 +1,490 @@
+```json
+{
+  "items": [
+    {
+      "slug": "sirui-traveler-7c-carbon-travel-tripod",
+      "page_product": "SIRUI Traveler 7C Carbon-fiber Travel Tripod — Traveler Tripod",
+      "identity": "match",
+      "identity_note": "Opens on Traveler Tripod; page describes the E-10 Aluminum Ball Head.",
+      "price": 149.9,
+      "list_price": null,
+      "cart_total": 149.9,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Shipping calculated at checkout."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "CHRISTMAS GIFT SEASON",
+        "headline": "BFCM Price Now; Up to 80% OFF",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "CHRISTMAS GIFT SEASON — BFCM Price Now — Up to 80% OFF"
+      },
+      "evidence": "Page: “SIRUI Traveler 7C Carbon-fiber Travel Tripod”, “E-10 Aluminum Ball Head”, “$149.90”, “Add to cart”; .js: “Traveler Tripod”, available true; cart: USD total 14990, no discounts.",
+      "read_at": "2026-12-21T22:49:15.449577+00:00"
+    },
+    {
+      "slug": "bluetti-apex-300-2-b300k",
+      "page_product": "Apex 300 Versatile Power Station",
+      "identity": "blocked",
+      "identity_note": "Page opens on Apex 300; the visible options do not show the requested 2× B300K bundle. More options and variant data could not be verified.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [
+        "2–5 Business Days Delivery (Except for pre-sale products)",
+        "Each unit will be delivered separately."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Apex 300 is currently sold out”; “Apex 300 + B300K” is “Out of Stock”; “Show More”. The .js request returned HTTP 429 “Verifying your connection” bot check, so the exact two-battery option and its price could not be verified.",
+      "read_at": "2026-12-21T22:49:27.320871+00:00"
+    },
+    {
+      "slug": "bluetti-pioneer-na",
+      "page_product": "BLUETTI Pioneer Na(Sodium) Portable Power Station | 1,500W 900Wh",
+      "identity": "match",
+      "identity_note": "Page opens on Pioneer Na; standalone station appears among options.",
+      "price": 699.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [
+        "2–5 Business Days Delivery (Except for pre-sale products)",
+        "Each unit will be delivered separately."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “BLUETTI Pioneer Na(Sodium) Portable Power Station | 1,500W 900Wh”, “US$699.00”, “Buy Now”. .js returned HTTP 429 “Verifying your connection” bot check; variant availability and cart blocked.",
+      "read_at": "2026-12-21T22:49:37.339117+00:00"
+    },
+    {
+      "slug": "bluetti-elite-100-mini",
+      "page_product": "BLUETTI Elite 100 mini Portable Power Station | 1,004Wh 700W",
+      "identity": "match",
+      "identity_note": "Page opens on Elite 100 mini, with standalone station listed.",
+      "price": 399.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "ships_later",
+      "ship_words": [
+        "Orders placed on or after Dec. 14 (PST): Ships starting Jan. 19 (in order of purchase).",
+        "2–5 Business Days Delivery (Except for pre-sale products)"
+      ],
+      "ships_text": "Jan 19",
+      "ships_date": "2027-01-19",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Elite 100 mini”, “1,004.8 Wh”, “700W”, “US$399.00”, “Buy Now”, and “Ships starting Jan. 19”. .js returned HTTP 429 “Verifying your connection” bot check; cart blocked.",
+      "read_at": "2026-12-21T22:49:47.382762+00:00"
+    },
+    {
+      "slug": "ecoflow-delta-3-ultra",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": null,
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: browser remained at “about:blank”; product page, variant data and cart could not be read.",
+      "read_at": "2026-12-21T22:49:57.458943+00:00"
+    },
+    {
+      "slug": "ecoflow-titan-5000-plus",
+      "page_product": "EcoFlow TITAN 5000 Plus Whole Home Battery Storage 5-30kWh — TITAN 5000 Plus",
+      "identity": "match",
+      "identity_note": "Page opens on TITAN 5000 Plus.",
+      "price": 3699.0,
+      "list_price": 4999.0,
+      "cart_total": 3699.0,
+      "auto_discounts": [],
+      "availability": "preorder",
+      "ship_words": [
+        "Pre-Order: Ships mid-Feburary 2027",
+        "Orders placed from Nov 17 - Nov 25: Shipping late-December 2026",
+        "Orders placed from Nov 26 - Dec 21: Shipping late-January 2027",
+        "Orders placed on and after Dec 21: Shipping mid-Feburary 2027"
+      ],
+      "ships_text": "mid-February",
+      "ships_date": "2027-02-15",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “TITAN 5000 Plus”, “USD $3,699”, “$4,999”, “Pre-Order: Ships mid-Feburary 2027”; .js: selected variant available; cart: one TITAN 5000 Plus, USD 369900, no discount.",
+      "read_at": "2026-12-21T22:50:07.092494+00:00"
+    },
+    {
+      "slug": "autel-maxicharger-80a-19-2kw",
+      "page_product": "MaxiCharger 80A 19.2kW Residential EV Charger — Charger",
+      "identity": "match",
+      "identity_note": "Opens on Charger; page specifies J1772 and 25 ft cable.",
+      "price": 909.0,
+      "list_price": 1299.0,
+      "cart_total": 909.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Gift will ship within 30 days",
+        "Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas EV Charger Sale",
+        "headline": "Up to 41% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Christmas EV Charger Sale | Up to 41% Off | Shop Now >>"
+      },
+      "evidence": "Page: “MaxiCharger 80A 19.2kW Residential EV Charger”, “SAE J1772”, “CABLE LENGTH 25 ft”, “Sale price $909.00 USD”, “Regular price $1,299.00 USD”, “Free Gift will ship within 30 days”; .js Charger available true; cart total USD 90900, no discount. Gift is offered via “Get Free Gift” and was not in the cart.",
+      "read_at": "2026-12-21T22:50:17.125528+00:00"
+    },
+    {
+      "slug": "himiway-d5-pro",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": null,
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: browser remained at “about:blank”; product page, variant data and cart could not be read.",
+      "read_at": "2026-12-21T22:50:29.558682+00:00"
+    },
+    {
+      "slug": "himiway-d5-2-0",
+      "page_product": "Himiway D5 2.0 eBike — Space Grey / 15Ah / Regular",
+      "identity": "match",
+      "identity_note": "Opens on Space Grey / 15Ah / Regular, D5 2.0 step-over.",
+      "price": 1999.0,
+      "list_price": 2199.0,
+      "cart_total": 1999.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Himiway D5 2.0 eBike”, “Color: Space Grey”, “Sale price $1,999.00”, “Regular price $2,199.00”, “750W 90Nm”; .js selected variant available true; cart one bike, USD 199900, no discount.",
+      "read_at": "2026-12-21T22:50:39.193602+00:00"
+    },
+    {
+      "slug": "himiway-d5-2-0-camo",
+      "page_product": "Himiway D5 2.0 Camo eBike — Regular / 15Ah",
+      "identity": "match",
+      "identity_note": "Opens on Regular / 15Ah.",
+      "price": 2199.0,
+      "list_price": 2399.0,
+      "cart_total": 2199.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Himiway D5 2.0 Camo eBike”, “Sale price $2,199.00”, “Regular price $2,399.00”, “750W 90Nm”; .js selected variant available true; cart one bike, USD 219900, no discount.",
+      "read_at": "2026-12-21T22:50:50.906473+00:00"
+    },
+    {
+      "slug": "oukitel-wp100-titan",
+      "page_product": "OUKITEL WP100Titan 5G Rugged Phone — Black / 16GB+512GB / US",
+      "identity": "match",
+      "identity_note": "Opens on Black / 16GB+512GB / US.",
+      "price": 599.99,
+      "list_price": 980.0,
+      "cart_total": 599.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "WP100 Titan (16GB + 512GB): US Charger for US Market Only",
+        "Fast Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “33,000mAh”, “Built-In Projector”, “Sale price $599.99 USD”, “Regular price $980.00 USD”; .js US 16GB+512GB available true; cart one US variant, USD 59999, no discount.",
+      "read_at": "2026-12-21T22:51:02.468905+00:00"
+    },
+    {
+      "slug": "oukitel-wp63",
+      "page_product": "OUKITEL WP63 5G Rugged Phone with Built-in Outdoor Igniter, 20,000mAh Battery",
+      "identity": "match",
+      "identity_note": "Only the default variant is shown; memory capacity was not visible in the rendered page.",
+      "price": 339.0,
+      "list_price": 599.0,
+      "cart_total": 339.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Fast Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “OUKITEL WP63 5G Rugged Phone”, “20,000mAh Battery”, “Sale price $339.00 USD”, “Regular price $599.00 USD”; .js default available true; cart one phone, USD 33900, no discount. Page’s November launch promotion has ended.",
+      "read_at": "2026-12-21T22:51:14.449935+00:00"
+    },
+    {
+      "slug": "treblab-u5",
+      "page_product": "Treblab Focus One ANC Headphones (U5) — Black",
+      "identity": "match",
+      "identity_note": "Opens on Black; page states up to 65 hours.",
+      "price": 69.97,
+      "list_price": null,
+      "cart_total": 69.97,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free US shipping on orders over $49",
+        "Standard delivery: 3–8 business days."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "HOLIDAY SALE",
+        "headline": "20% OFF EVERYTHING WITH CODE GIFT20",
+        "start": null,
+        "end": "2026-12-25",
+        "url": null,
+        "announced": false,
+        "evidence": "HOLIDAY SALE · 20% OFF EVERYTHING WITH CODE GIFT20 · ENDS DEC 25· SHOP NOW"
+      },
+      "evidence": "Page: “Treblab Focus One ANC Headphones (U5)”, “$69.97”, “Black”, “Hybrid ANC”, “IPX4”; .js Black available true; cart USD 6997, no discount. Sale requires a code, which was not entered.",
+      "read_at": "2026-12-21T22:51:25.977868+00:00"
+    },
+    {
+      "slug": "imalent-ms32",
+      "page_product": "IMALENT MS32 · World’s Brightest",
+      "identity": "match",
+      "identity_note": "Opens on MS32.",
+      "price": 637.46,
+      "list_price": 749.95,
+      "cart_total": 637.46,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "2-year warranty · Ships from [US/UK/EU/AU warehouse] · Free returns",
+        "Free Delivery to top markets"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “IMALENT MS32 · World’s Brightest”, “$749.95” and “$637.46”, “15%OFF”; .js: MS32 available true; cart: one item, USD 63746, no discount.",
+      "read_at": "2026-12-21T22:51:37.829101+00:00"
+    },
+    {
+      "slug": "imalent-sr16",
+      "page_product": "IMALENT SR16 55000 lumen flashlight",
+      "identity": "match",
+      "identity_note": "Opens on Default Title.",
+      "price": 314.46,
+      "list_price": 369.95,
+      "cart_total": 314.46,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Delivery to top markets"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “IMALENT SR16 55000 lumen flashlight”, “$369.95” and “$314.46”, “15%OFF”; .js: Default Title available true; cart: one item, USD 31446, no discount.",
+      "read_at": "2026-12-21T22:51:49.867364+00:00"
+    },
+    {
+      "slug": "imalent-ms03",
+      "page_product": "IMALENT MS03 — 13,000-Lumen Palm-Sized EDC Flashlight",
+      "identity": "match",
+      "identity_note": "Opens on MS03.",
+      "price": 110.46,
+      "list_price": 129.95,
+      "cart_total": 110.46,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Delivery to top markets"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “IMALENT MS03 — 13,000-Lumen Palm-Sized EDC Flashlight”, “$129.95” and “$110.46”, “15%OFF”; .js: MS03 available true; cart: one item, USD 11046, no discount.",
+      "read_at": "2026-12-21T22:52:01.870238+00:00"
+    },
+    {
+      "slug": "tenways-cgo600-pro-c",
+      "page_product": "TENWAYS CGO600 Pro — 8-Speed - Chain / Sky Blue / M",
+      "identity": "match",
+      "identity_note": "Opens on 8-Speed - Chain / Sky Blue / M.",
+      "price": 1599.0,
+      "list_price": 1899.0,
+      "cart_total": 1599.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Ships in 3-5 business days from the United States",
+        "Free shipping & 14-day trial & 2-year warranty"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Get Ahead of Christmas",
+        "headline": "Up to $600 Off Gift-Worthy E-Bikes",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Get Ahead of Christmas: Up to $600 Off Gift-Worthy E-Bikes."
+      },
+      "evidence": "Page: “TENWAYS CGO600 Pro”, “$1,599”, “$1,899”, “Ships in 3-5 business days from the United States”; .js: 8-Speed - Chain / Sky Blue / M available true; cart one bike, USD 159900, no discount. Subscription gifts require subscription.",
+      "read_at": "2026-12-21T22:52:15.489284+00:00"
+    },
+    {
+      "slug": "tenways-ago-x",
+      "page_product": "TENWAYS AGO X — Ocean Blue / XL",
+      "identity": "match",
+      "identity_note": "Opens on Ocean Blue / XL.",
+      "price": 1899.0,
+      "list_price": 2499.0,
+      "cart_total": 1899.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Ships in 3-5 business days from the United States",
+        "Free shipping & 14-day trial & 2-year warranty"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Get Ahead of Christmas",
+        "headline": "Up to $600 Off Gift-Worthy E-Bikes",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Get Ahead of Christmas: Up to $600 Off Gift-Worthy E-Bikes."
+      },
+      "evidence": "Page: “TENWAYS AGO X”, “$1,899”, “$2,499”, “Ships in 3-5 business days from the United States”; .js: Ocean Blue / XL available true; cart one bike, USD 189900, no discount. Subscription gifts require subscription.",
+      "read_at": "2026-12-21T22:52:32.312768+00:00"
+    },
+    {
+      "slug": "wybot-s2-solar-vision",
+      "page_product": "WYBOT S2 Solar Vision Robotic Pool Cleaner",
+      "identity": "match",
+      "identity_note": "Default variant.",
+      "price": 1599.99,
+      "list_price": 1999.99,
+      "cart_total": 1599.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free and Fast Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Holiday Sale"
+      },
+      "evidence": "Page: “WYBOT S2 Solar Vision Robotic Pool Cleaner”, “$1,999.99”, “$1,599.99”, “Free and Fast Shipping”; .js: default variant available true; cart one item, USD 159999, no discount.",
+      "read_at": "2026-12-21T22:52:44.443830+00:00"
+    },
+    {
+      "slug": "wybot-s2-cordless-robotic-pool-cleaner",
+      "page_product": "WYBOT S2 High-end Cordless Robotic Pool Cleaner",
+      "identity": "match",
+      "identity_note": "Default variant.",
+      "price": 759.99,
+      "list_price": 999.99,
+      "cart_total": 759.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free and Fast Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Holiday Sale"
+      },
+      "evidence": "Page: “WYBOT S2 High-end Cordless Robotic Pool Cleaner”, “$999.99”, “$759.99”, “Free and Fast Shipping”; .js: default variant available true; cart one item, USD 75999, no discount.",
+      "read_at": "2026-12-21T22:52:56.411251+00:00"
+    }
+  ]
+}
+```

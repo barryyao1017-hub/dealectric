@@ -1,0 +1,500 @@
+```json
+{
+  "items": [
+    {
+      "slug": "alorair-sentinel-hdi90-built-in-pump",
+      "page_product": "AlorAir WiFi 198 PPD Crawl Space Dehumidifier with Condensate Pump | Sentinel HDi90 Wifi | Size for 2600 sq.ft",
+      "identity": "match",
+      "identity_note": "Default Title",
+      "price": 1279.11,
+      "list_price": null,
+      "cart_total": 1279.11,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Local delivery in the US"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Regular price $1,279.11”; “Add To Cart”; “United States (USD $)”. Cart: “AlorAir WiFi 198 PPD Crawl Space Dehumidifier with Condensate Pump | Sentinel HDi90 Wifi | Size for 2600 sq.ft” quantity 1; total $1279.11.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "vatrer-vatrer-24v-200ah-heated",
+      "page_product": "Vatrer 24V 200Ah Heated Lithium Battery Built for RV and Off-Grid Power in Cold Weather",
+      "identity": "match",
+      "identity_note": "1 PACK",
+      "price": 899.99,
+      "list_price": 1999.99,
+      "cart_total": 889.99,
+      "auto_discounts": [
+        {
+          "label": "Get $10 off your first order",
+          "amount": 10.0,
+          "applies_in_cart": true,
+          "first_order": true
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Shipping from US Warehouse",
+        "Estimated delivery between Dec 24 and Dec 29. Order within ."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Vatrer Christmas deals",
+        "headline": "Up to 65% off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Vatrer Christmas deals!🎁 – Up to 65% off! ✨Code: XMAS26"
+      },
+      "evidence": "Page: “1 PACK $899.99 $1,999.99”; “Add to cart”. Cart: “Vatrer 24V 200Ah Heated Lithium Battery Built for RV and Off-Grid Power in Cold Weather - 1 PACK” quantity 1; total $889.99. Cart discounts: “Get $10 off your first order” $10.00.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "redodo-redodo-24v-200ah",
+      "page_product": "Redodo 24V 200Ah LiFePO4 Lithium Battery, 1 Pack",
+      "identity": "match",
+      "identity_note": "Rendered product section did not load; .js lists 1 Pack.",
+      "price": 859.99,
+      "list_price": null,
+      "cart_total": 808.4,
+      "auto_discounts": [
+        {
+          "label": "AUTO 6% OFF-Applied",
+          "amount": 51.59,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Up to 54%",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄Christmas Sale Up to 54%"
+      },
+      "evidence": ".js: “1 Pack”, price 85999, compare_at_price 166999, available true; cart accepted one. Rendered product section was blank. Cart: “🎄【Xmas Sale】Redodo 24V 200Ah LiFePO4 Lithium Battery | Trolling Motor, Marine, RV, Solar Home, Home Backup - 1 Pack” quantity 1; total $808.40. Cart discounts: “AUTO 6% OFF-Applied” $51.59.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "litime-24v-100ah-bluetooth-low-temp-cut-off",
+      "page_product": "LiTime 24V 100Ah Bluetooth Lithium Battery with Low-Temp Cut-Off Protection",
+      "identity": "match",
+      "identity_note": "1 Pack 24V 100Ah Bluetooth",
+      "price": 485.99,
+      "list_price": 639.99,
+      "cart_total": 485.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "FREE delivery Thu, Dec 24 - Sun, Dec 27"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “$485.99 $639.99”; “Add to Cart”. Cart: “LiTime 24V 100Ah Bluetooth Lithium Battery with Low-Temp Cut-Off Protection, for Trolling Motors, RVs, Marine and Off-Grid - 1 Pack 24V 100Ah Bluetooth” quantity 1; total $485.99.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "epoch-24v-100ah-heated-bluetooth-b24100a-c",
+      "page_product": "24V 100Ah LiFePO4 Battery (2.56kWh), heated and Bluetooth",
+      "identity": "match",
+      "identity_note": "24V 100Ah",
+      "price": 1199.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “SKU B24100A-C”, “Out of Stock”, “$1,199”, “Heated”.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "ckl-622dp-4",
+      "page_product": "CKL 2-Port KVM Switch 2 Monitors DisplayPort 1.4 8K@30Hz 4K@144Hz | 622DP-4",
+      "identity": "match",
+      "identity_note": "Default Title",
+      "price": 149.99,
+      "list_price": null,
+      "cart_total": 149.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “622DP-4”, “SALE PRICE $149.99”, “ADD TO CART”. Cart: “CKL 2-Port KVM Switch 2 Monitors DisplayPort 1.4 8K@30Hz 4K@144Hz | 622DP-4” quantity 1; total $149.99.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "ckl-622dp-5",
+      "page_product": "CKL 2 Port KVM Switch Dual Monitor DisplayPort 1.4 8K@60Hz with Emulated EDID 622DP-5",
+      "identity": "match",
+      "identity_note": "Default Title",
+      "price": 379.0,
+      "list_price": null,
+      "cart_total": 379.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “622DP-5”, “SALE PRICE $379.00”, “ADD TO CART”. Cart: “CKL 2 Port KVM Switch Dual Monitor DisplayPort 1.4 8K@60Hz with Emulated EDID 622DP-5” quantity 1; total $379.00.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "level1techs-1-4-displayport-kvm-dual-monitor-two-computer",
+      "page_product": "1.4 Display Port KVM Switch - Dual Monitor - Two Computer",
+      "identity": "match",
+      "identity_note": "USB Interface not selected; 5 Gigabit and 10 Gigabit options.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "L1 Techs Holiday Merchandise Sale",
+        "headline": "Save 15% on all L1 Techs merchandise",
+        "start": null,
+        "end": "2026-12-31",
+        "url": null,
+        "announced": false,
+        "evidence": "Save 15% on all L1 Techs merchandise. Sale ends December 31, 2026. Excludes all hardware and cables."
+      },
+      "evidence": "Page: “from $520.00”; “Select USB Interface”; exact option price and stock were not established. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "schumacher-sc1353-wheeled-200-a-engine-start",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store error page.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: “Oops!! Something went wrong. Please refresh page”. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "schumacher-sc1281l-100-a-engine-start",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Page did not render.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Browser returned no readable document body. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "ulanzi-zero-y-travel-tripod",
+      "page_product": "Ulanzi Zero Y Lightweight Travel Tripod with Arca-Swiss Ball Head 3028",
+      "identity": "match",
+      "identity_note": "Zero Y Lightweight Travel Tripod 3028",
+      "price": 279.95,
+      "list_price": null,
+      "cart_total": 223.96,
+      "auto_discounts": [
+        {
+          "label": "Christmas 20% OFF",
+          "amount": 55.99,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎅🏻Christmas Sale"
+      },
+      "evidence": "Page: “Regular price $279.95”; “Add to cart”. Cart: “Ulanzi Zero Y Lightweight Travel Tripod with Arca-Swiss Ball Head 3028 - Zero Y Lightweight Travel Tripod 3028” quantity 1; total $223.96. Cart discounts: “Christmas 20% OFF” $55.99.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "eufy-video-doorbell-e340-plus-smart-display-e10",
+      "page_product": "eufy Smart Display E10 + Video Doorbell E340",
+      "identity": "match",
+      "identity_note": "eufy Smart Display E10 + Video Doorbell E340",
+      "price": 419.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Standard Shipping",
+        "Order by 12 PM for: 3-7 Business Days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Secret Santa Calendar",
+        "headline": "A New Surprise Every Day! Up to $1100 Off!",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎁 Secret Santa Calendar Is Open: A New Surprise Every Day! Up to $1100 Off!"
+      },
+      "evidence": "Page: “eufy Smart Display E10 + Video Doorbell E340”, “$419.99”, “Add to Cart”. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "switchbot-smart-video-doorbell-4-3-inch-monitor-included",
+      "page_product": "SwitchBot Smart Video Doorbell · Video Doorbell + Add-on Monitor",
+      "identity": "match",
+      "identity_note": "Video Doorbell + Add-on Monitor",
+      "price": 219.98,
+      "list_price": null,
+      "cart_total": 147.39,
+      "auto_discounts": [
+        {
+          "label": "XMASX33",
+          "amount": 72.59,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Local Warehouse",
+        "Fast Delivery"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Gift Sale",
+        "headline": "Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Christmas Gift Sale | Up to 50% Off →"
+      },
+      "evidence": "Page: “Video Doorbell + Add-on Monitor $219.98”, “Add to Cart”. Cart: “SwitchBot Smart Video Doorbell - Video Doorbell + Add-on Monitor” quantity 1; total $147.39. Cart discounts: “XMASX33” $72.59.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "acopower-plk-120w-portable-solar-panel-kit-20a-charge-controller",
+      "page_product": "ACOPower Plk 120W Portable Solar Panel Kit, Lightweight Briefcase with 20A Charge Controller",
+      "identity": "match",
+      "identity_note": "Default Title; rendered product section did not load.",
+      "price": 279.99,
+      "list_price": null,
+      "cart_total": 279.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": ".js: “Default Title”, price 27999, available true; cart accepted one. Rendered product section was blank. Cart: “ACOPower Plk 120W Portable Solar Panel Kit, Lightweight Briefcase with 20A Charge Controller” quantity 1; total $279.99.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "vevor-200w-foldable-solar-panel-with-frame-30a-pwm-controller",
+      "page_product": "VEVOR 200W Foldable Solar Panel with Frame, 30A PWM Controller & MC4 Output",
+      "identity": "match",
+      "identity_note": "200W × 1",
+      "price": 129.9,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “VEVOR 200W Foldable Solar Panel with Frame ... 30A PWM Controller”; “$ 129 90”; no visible add-to-cart control. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "eg4-flexboss21",
+      "page_product": "FlexBOSS21 Hybrid Inverter | USA Built",
+      "identity": "match",
+      "identity_note": "Inverter only",
+      "price": 3599.99,
+      "list_price": 4199.0,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “FlexBOSS21 Hybrid Inverter | USA Built”; “$4,199.00 $3,599.99”; “ADD TO CART”. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "sol-ark-15k-2p-n",
+      "page_product": "Sol-Ark 15K-2P-N Limitless 15K-LV 48V Hybrid Inverter",
+      "identity": "match",
+      "identity_note": "EMP Hardened: No",
+      "price": 5750.0,
+      "list_price": null,
+      "cart_total": 5750.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Available to order - Ships directly from manufacturer",
+        "Drop-ship item - Ships directly to you"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “EMP Hardened : No”, “$5,750.00”, “Available to order”, “Add to Cart”. Cart: “EMP Hardened: No”, “Subtotal $5,750.00”; removed, then “Your cart is empty.”",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "eg4-12000xp",
+      "page_product": "EG4 12000XP Off-Grid Inverter V2",
+      "identity": "match",
+      "identity_note": "Inverter only",
+      "price": 1899.99,
+      "list_price": 2333.33,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "ships_later",
+      "ship_words": [
+        "On backorder· Expected to ship Mid April",
+        "Order now to reserve yours. We'll ship it as soon as new stock arrives."
+      ],
+      "ships_text": "mid-April",
+      "ships_date": "2027-04-15",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “$2,333.33 $1,899.99”, “ADD TO CART”, “On backorder· Expected to ship Mid April”. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "litime-liheat-12v-165ah-dual-mode-self-heating",
+      "page_product": "LiTime LiHeat® 12V 165Ah Dual-Mode Self Heating Lithium Battery",
+      "identity": "match",
+      "identity_note": "1 Pack",
+      "price": 515.99,
+      "list_price": null,
+      "cart_total": 464.4,
+      "auto_discounts": [
+        {
+          "label": "Christmas Power Sale – 10%OFF",
+          "amount": 51.59,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "FREE delivery Thu, Dec 24 - Sun, Dec 27"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Power Sale",
+        "headline": "10%OFF",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Christmas Power Sale – 10%OFF"
+      },
+      "evidence": "Page: “1 Pack $515.99”; “Add to cart to see your final price with savings applied automatically.” Cart: “LiTime LiHeat® 12V 165Ah Dual-Mode Self Heating Lithium Battery - 1 Pack” quantity 1; total $464.40. Cart discounts: “Christmas Power Sale – 10%OFF” $51.59.",
+      "read_at": "2026-12-22T05:55:48Z"
+    },
+    {
+      "slug": "epoch-12v-300ah-essential-series-heated",
+      "page_product": "12V 300Ah Essential Series LiFePO4 Battery (3.84kWh)",
+      "identity": "match",
+      "identity_note": "12V 300Ah",
+      "price": 1249.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Available to ship today"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “SKU 12300A-H”, “$1,249”, “Heated”, “In Stock”, “Add to cart”. Cart total not established.",
+      "read_at": "2026-12-22T05:55:48Z"
+    }
+  ]
+}
+```

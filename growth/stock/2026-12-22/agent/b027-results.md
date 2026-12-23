@@ -1,0 +1,492 @@
+```json
+{
+  "items": [
+    {
+      "slug": "lofree-flow-lite-2-100",
+      "page_product": "Flow Lite 2 100 Low-profile Mechanical Keyboard",
+      "identity": "match",
+      "identity_note": "Opened on White / US (ANSI).",
+      "price": 119,
+      "list_price": null,
+      "cart_total": 101.15,
+      "auto_discounts": [
+        {
+          "label": "15% Off Keyboards - December Holiday Sale",
+          "amount": 17.85,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "December Holiday Sale",
+        "headline": "15% off keyboards · 20% off accessories",
+        "start": null,
+        "end": null,
+        "url": "https://www.lofree.co/collections",
+        "announced": false,
+        "evidence": "🎄December Holiday Sale · 15% off keyboards · 20% off accessories 🎅"
+      },
+      "evidence": "page: “100 keys”, “45g POM Echo switches”, “Case: ABS”, “Add to cart”; .js: White / US (ANSI), available true, price 11900; cart: total_price 10115, “15% Off Keyboards - December Holiday Sale”",
+      "read_at": "2026-12-21T23:41:11Z"
+    },
+    {
+      "slug": "ugreen-nexode-20000mah-165w-retractable-cable",
+      "page_product": "UGREEN Nexode Power Bank 20000mAh 165W with Retractable USB-C Cable",
+      "identity": "match",
+      "identity_note": "Opened on Default Title.",
+      "price": 99.99,
+      "list_price": null,
+      "cart_total": 99.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Expected to be delivered within 5 days",
+        "Fast & Free Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Up to 45% Off",
+        "start": null,
+        "end": null,
+        "url": "https://us.ugreen.com/pages/ugreen-christmas-sales",
+        "announced": false,
+        "evidence": "Christmas Sale: Up to 45% Off"
+      },
+      "evidence": "page: “$99.99”, “$82.49 with code”, “Add to Cart”; .js: available true; cart: total_price 9999",
+      "read_at": "2026-12-21T23:41:46.638807+00:00"
+    },
+    {
+      "slug": "anker-charger-140w-4-port-a2697",
+      "page_product": "Anker Charger (140W, 4-Port, PD 3.1) with USB-C Cable",
+      "identity": "match",
+      "identity_note": "Opened on Silver.",
+      "price": 89.99,
+      "list_price": null,
+      "cart_total": 59.99,
+      "auto_discounts": [
+        {
+          "label": "WS243KP0IP",
+          "amount": 30,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated delivery in 3 - 7 business days."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love.",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄The Christmas sale is here! Save on gifts they'll love.💗 | Shop Now >>"
+      },
+      "evidence": "page: “$89.99”, “Save $30.00”, “Silver”, “(In Stock) Estimated delivery in 3 - 7 business days.” Cart: “WS243KP0IP (-$30.00)”, “Total: $59.99”; page: “Save $30 with our auto-applied code.”",
+      "read_at": "2026-12-21T23:41:56.705452+00:00"
+    },
+    {
+      "slug": "anker-nano-charger-70w-a121a",
+      "page_product": "Anker Nano Charger (70W, 3 Ports)",
+      "identity": "match",
+      "identity_note": "Opened on Shell White.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “Shell White”, “Sold Out”, “Notify Me”; no buy-box price shown.",
+      "read_at": "2026-12-21T23:42:07.393280+00:00"
+    },
+    {
+      "slug": "keychron-k10-he-lime-amazon",
+      "page_product": "Keychron K10 HE Wireless Magnetic Switch Custom Keyboard",
+      "identity": "match",
+      "identity_note": "Opened on Standard Version / Black / Keychron Ultra-fast Lime Magnetic Switch.",
+      "price": 107.99,
+      "list_price": 134.99,
+      "cart_total": 107.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Save Up to 40% Plus $30 OFF $300+",
+        "start": null,
+        "end": null,
+        "url": "https://www.keychron.com/collections/holiday-sale-2026-us",
+        "announced": false,
+        "evidence": "Holiday Sale is Live! Save Up to 40% Plus $30 OFF $300+"
+      },
+      "evidence": "page: “Sale price $107.99”, “Regular price $134.99”, “Add to Cart”; .js: selected Lime variant available true; cart: total_price 10799",
+      "read_at": "2026-12-21T23:42:18.488736+00:00"
+    },
+    {
+      "slug": "steelseries-apex-pro-gen-3-full-size-wired",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product details could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "page: product content did not load; only site navigation and banner were visible.",
+      "read_at": "2026-12-21T23:42:28.576083+00:00"
+    },
+    {
+      "slug": "ddpai-z100-front-rear",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product details could not be read.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "page: “Your connection needs to be verified before you can proceed” (bot check).",
+      "read_at": "2026-12-21T23:42:38.630356+00:00"
+    },
+    {
+      "slug": "aohi-the-future-ai-170w-pd3-2-3-port-display-charger",
+      "page_product": "[NEW] AOHI The Future AI PD3.2 170W 3-Port LED Display Wall Charger",
+      "identity": "match",
+      "identity_note": "Opened on US Plug.",
+      "price": 99.99,
+      "list_price": 139.99,
+      "cart_total": 99.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “Sale price $99.99”, “Regular price $139.99”, “US Plug”, “ADD TO CART”; .js available true; cart: total_price 9999",
+      "read_at": "2026-12-21T23:42:48.663861+00:00"
+    },
+    {
+      "slug": "anker-prime-power-bank-9-6k-65w-fusion",
+      "page_product": "Anker Prime Power Bank (9.6K, 65W, Fusion)",
+      "identity": "match",
+      "identity_note": "Opened on default.",
+      "price": 89.99,
+      "list_price": null,
+      "cart_total": 74.99,
+      "auto_discounts": [
+        {
+          "label": "WS2438199K",
+          "amount": 15,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated delivery in 3 - 7 business days."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love.",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄The Christmas sale is here! Save on gifts they'll love.💗 | Shop Now >>"
+      },
+      "evidence": "page: “$89.99”, “Save $15.00”, “(In Stock) Estimated delivery in 3 - 7 business days.” Cart: “WS2438199K (-$15.00)”, “Total: $74.99”; page: “Save $15 with our auto-applied code.”",
+      "read_at": "2026-12-21T23:42:58.353808+00:00"
+    },
+    {
+      "slug": "torras-easygo-power-bank-10k",
+      "page_product": "[US Only] EasyGo Power Bank 10k mAh",
+      "identity": "match",
+      "identity_note": "Opened on Pearl White / 3.3ft Retractable Cable (45W).",
+      "price": 99.99,
+      "list_price": 159.99,
+      "cart_total": 99.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": "https://torraslife.com/pages/holiday-2026",
+        "announced": false,
+        "evidence": "🔥 Holiday Sale | Up to 50% Off"
+      },
+      "evidence": "page: “Sale price $99.99”, “Regular price $159.99”, “3.3ft Retractable Cable (45W)”, “built-in foldable US plug”; .js available true; cart total_price 9999",
+      "read_at": "2026-12-21T23:43:09.442504+00:00"
+    },
+    {
+      "slug": "revopoint-metroy-ultra-standard",
+      "page_product": "Revopoint MetroY Ultra",
+      "identity": "match",
+      "identity_note": "Opened on MetroY Ultra Standard Edition.",
+      "price": 1500,
+      "list_price": 1899,
+      "cart_total": 1500.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “MetroY Ultra Standard Edition”, “Sale price $1,500.00”, “Regular price $1,899.00”, “In Stock”; cart total_price 150000",
+      "read_at": "2026-12-21T23:43:19.480050+00:00"
+    },
+    {
+      "slug": "creality-raptor-pro-max",
+      "page_product": "Creality Raptor Pro Max 3D Scanner",
+      "identity": "match",
+      "identity_note": "Opened on Creality Raptor Pro Max 3D Scanner.",
+      "price": 1619,
+      "list_price": 1799,
+      "cart_total": 1651.69,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated Shipping Date: Dec 22 - Dec 24"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “$1,619.00”, “$1,799.00”, “Add To Cart”; shipping date is stale. Cart: “Worry-Free Purchase” $32.69 automatically added; total $1,651.69; scanner line $1,619.00. Later rendered page: “Estimated Shipping Date: Dec 22 - Dec 24”.",
+      "read_at": "2026-12-21T23:43:29.708598+00:00"
+    },
+    {
+      "slug": "revopoint-trackit-sr-standard",
+      "page_product": "Revopoint Trackit SR",
+      "identity": "match",
+      "identity_note": "Opened on Trackit SR Standard Edition.",
+      "price": 3329,
+      "list_price": 3699,
+      "cart_total": 3329.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “Trackit SR Standard Edition”, “Sale price $3,329.00”, “Regular price $3,699.00”, “Add to cart”; .js available true; cart total_price 332900",
+      "read_at": "2026-12-21T23:43:39.669401+00:00"
+    },
+    {
+      "slug": "einstar-ez-go",
+      "page_product": "EINSTAR EZ GO",
+      "identity": "match",
+      "identity_note": "Opened on EZ GO.",
+      "price": 999,
+      "list_price": null,
+      "cart_total": 999.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "In stock! Ship within 1-2 business days."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “EINSTAR EZ GO”, “$999.00”, “EZ GO”, “In stock, ready to ship”, “In stock! Ship within 1-2 business days.”; .js available true; cart total_price 99900.",
+      "read_at": "2026-12-21T23:43:49.958585+00:00"
+    },
+    {
+      "slug": "revopoint-miraco-pro",
+      "page_product": "Revopoint MIRACO",
+      "identity": "match",
+      "identity_note": "Opened on MIRACO Pro.",
+      "price": 1899,
+      "list_price": 1999,
+      "cart_total": 1899.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “MIRACO Pro”, “Sale price $1,899.00”, “Regular price $1,999.00”, “In stock”; .js available true; cart total_price 189900",
+      "read_at": "2026-12-21T23:44:00.147856+00:00"
+    },
+    {
+      "slug": "revopoint-range-3-pro-3d-scanner",
+      "page_product": "Revopoint RANGE 3 & RANGE 3 Pro",
+      "identity": "match",
+      "identity_note": "Opened on RANGE 3 Pro.",
+      "price": 436,
+      "list_price": 459,
+      "cart_total": 436.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “RANGE 3 Pro”, “Sale price $436.00”, “Regular price $459.00”, “Add to cart”; .js available true; cart total_price 43600",
+      "read_at": "2026-12-21T23:44:10.267922+00:00"
+    },
+    {
+      "slug": "3dmakerpro-fox-3d-scanner",
+      "page_product": "Fox 3D Scanner",
+      "identity": "match",
+      "identity_note": "Opened on Default Title.",
+      "price": 209,
+      "list_price": 249,
+      "cart_total": 209.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Up to 50% off selected models",
+        "start": null,
+        "end": "2026-12-30",
+        "url": "https://store.3dmakerpro.com/collections/christmas-sale",
+        "announced": false,
+        "evidence": "Christmas Sale · Up to 50% off selected models · Shop now →; Christmas Sale Ends Dec 30 · 10:00 UTC"
+      },
+      "evidence": "page: “Fox 3D Scanner”, “Sale price $209.00”, “Regular price $249.00”; .js available true; cart total_price 20900",
+      "read_at": "2026-12-21T23:44:20.438537+00:00"
+    },
+    {
+      "slug": "creality-sermoon-p1s",
+      "page_product": "Creality Sermoon P1S All-in-One 3D Scanner",
+      "identity": "match",
+      "identity_note": "Opened on Creality Sermoon P1S All-in-One 3D Scanner.",
+      "price": 2069,
+      "list_price": 2299,
+      "cart_total": 2111.89,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated Shipping Date",
+        "Dec 22 - Dec 24"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “$2,069.00”, “$2,299.00”, “Add To Cart”; “Estimated Shipping Date Dec 22 - Dec 24”. Cart: “Worry-Free Purchase” $42.89 automatically added; total $2,111.89; scanner line $2,069.00.",
+      "read_at": "2026-12-21T23:44:30.525847+00:00"
+    },
+    {
+      "slug": "einstar-einscan-rigil-24gb",
+      "page_product": "EinScan Rigil",
+      "identity": "match",
+      "identity_note": "Opened on 24GB.",
+      "price": 4699,
+      "list_price": null,
+      "cart_total": 4699.0,
+      "auto_discounts": [
+        {
+          "label": "FREE $399 Bundle",
+          "amount": 399,
+          "applies_in_cart": false,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “EinScan Rigil”, “$4,699.00”, “24GB”, “Add to cart”; .js available true; cart total_price 469900. Page banner: “Buy Rigil, Get a FREE $399 Bundle – Ends Dec 31!”; no bundle line appeared in cart.",
+      "read_at": "2026-12-21T23:44:40.547848+00:00"
+    },
+    {
+      "slug": "einstar-einscan-rigil-lite",
+      "page_product": "EinScan Rigil Lite",
+      "identity": "match",
+      "identity_note": "Opened on 24GB LPDDR5+512GB SSD.",
+      "price": 3499,
+      "list_price": null,
+      "cart_total": 3499.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "page: “$3,499.00”, “24GB LPDDR5+512GB SSD”, “Add to cart”; .js available true; cart total_price 349900",
+      "read_at": "2026-12-21T23:44:50.572065+00:00"
+    }
+  ]
+}
+```

@@ -1,0 +1,512 @@
+```json
+{
+  "items": [
+    {
+      "slug": "natures-generator-l3600-expandable-power-station",
+      "page_product": "Nature's Generator L3600 Expandable Power Station — L3600 Power Station",
+      "identity": "match",
+      "identity_note": "Page opens on L3600 Power Station.",
+      "price": 1499.99,
+      "list_price": 1999.99,
+      "cart_total": 1499.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25%"
+      },
+      "evidence": "Page: “3072Wh LiFePO₄ battery” and “150W of wind”; .js: “L3600 Power Station”, available true; page: “Sale price $1,499.99”, “Regular price $1,999.99”; cart: L3600 Power Station, total_price 149999 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "natures-generator-150w-wind-turbine",
+      "page_product": "Nature's Generator 150W Wind Turbine",
+      "identity": "match",
+      "identity_note": "Page opens on Default Title.",
+      "price": 549.99,
+      "list_price": null,
+      "cart_total": 549.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25%"
+      },
+      "evidence": "Page: “controller box, 100 ft of wind-rated cable” and “Mounting pole is not included”; “Regular price $549.99”; .js: available true; cart: total_price 54999 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "natures-generator-l6000-expandable-power-station",
+      "page_product": "Nature's Generator L6000 Expandable Power Station — L6000 Power Station",
+      "identity": "match",
+      "identity_note": "Page opens on L6000 Power Station.",
+      "price": 2399.99,
+      "list_price": 2999.99,
+      "cart_total": 2399.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Deals",
+        "headline": "Save Up to 25%",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Explore Holiday Deals. Save Up to 25%"
+      },
+      "evidence": "Page: “3,840 Wh”, “120 V/240 V” and “150W wind”; “Sale price $2,399.99”, “Regular price $2,999.99”; .js: L6000 Power Station available true; cart: total_price 239999 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "agm-x7-pro",
+      "page_product": "AGM X7 Pro Thermal Imaging Rugged Smartphone — US T-Mobile Only Version",
+      "identity": "match",
+      "identity_note": "Page opens on US T-Mobile Only Version.",
+      "price": 529.0,
+      "list_price": 599.0,
+      "cart_total": 529.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “6GB+256GB”, “10000mAh Battery”, “Android 16”; “Sale price $529.00”, “Regular price $599.00”; .js: US T-Mobile Only Version available true; cart: total_price 52900 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "agm-g3-pro",
+      "page_product": "AGM G3 PRO Thermal Imaging Rugged Smartphone — 12GB+512GB / US T-Mobile Only Version",
+      "identity": "match",
+      "identity_note": "Page opens on 12GB+512GB / US T-Mobile Only Version.",
+      "price": 559.0,
+      "list_price": 699.0,
+      "cart_total": 559.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “12GB+512GB”, “10000mAh Battery”, “Camping light”; “Sale price $559.00”, “Regular price $699.00”; .js: US version available true; cart: total_price 55900 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "maono-pd400x-usb-xlr-dynamic-microphone",
+      "page_product": "MAONO PD400X Dynamic Microphone — Black / PD400X【Desktop Stand】",
+      "identity": "match",
+      "identity_note": "Page opens on Black / PD400X【Desktop Stand】.",
+      "price": 154.99,
+      "list_price": null,
+      "cart_total": 127.1,
+      "auto_discounts": [
+        {
+          "label": "XMAS18OFF",
+          "amount": 27.89,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Shipping from US & EU Warehouses"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Flash Sale",
+        "headline": "15% off under $100, 18% off $100–$200, 20% off over $200",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Holiday Flash Sale ❄️ 15% off under $100, 18% off $100–$200, 20% off over $200 — save automatically in cart (no code)."
+      },
+      "evidence": "Page: “USB & XLR Connection” and “$154.99”; .js: Black / PD400X【Desktop Stand】 available true; cart: “XMAS18OFF” 2789, total_price 12710 USD.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "maono-pd200x-usb-xlr-dynamic-microphone",
+      "page_product": "Maono PD200X Dynamic Microphone — USB/XLR / Black / PD200X【BA20 Boom Arm】",
+      "identity": "match",
+      "identity_note": "Page opens on USB/XLR / Black / PD200X【BA20 Boom Arm】.",
+      "price": 79.99,
+      "list_price": null,
+      "cart_total": 68.0,
+      "auto_discounts": [
+        {
+          "label": "XMAS15OFF",
+          "amount": 11.99,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Shipping from US & EU Warehouses"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Flash Sale",
+        "headline": "15% off under $100, 18% off $100–$200, 20% off over $200",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Holiday Flash Sale ❄️ 15% off under $100, 18% off $100–$200, 20% off over $200 — save automatically in cart (no code)."
+      },
+      "evidence": "Page: “USB & XLR Connection” and “$79.99”; .js: USB/XLR / Black / PD200X【BA20 Boom Arm】 available true; cart: “XMAS15OFF” 1199, total_price 6800 USD.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "minoston-mp22z-z-wave-800-outdoor-plug",
+      "page_product": "Minoston Z-Wave 800 Series Smart Plug for Outdoor and Indoor (MP22Z) — 1 PACK",
+      "identity": "match",
+      "identity_note": "Page opens on 1 PACK.",
+      "price": 26.35,
+      "list_price": null,
+      "cart_total": 26.35,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “IP65 Weather-resistant”, “15A” and “$26.35”; .js: “1 PACK”, available true; cart: total_price 2635 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "minoston-mp22zd-z-wave-800-outdoor-dimmer-plug",
+      "page_product": "Minoston Z-Wave 800 Series Dimmer Smart Plug for Outdoor and Indoor (MP22ZD) — 1 PACK",
+      "identity": "match",
+      "identity_note": "Page opens on 1 PACK.",
+      "price": 27.2,
+      "list_price": null,
+      "cart_total": 27.2,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Event",
+        "headline": "25% OFF",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄Christmas Event 25% OFF"
+      },
+      "evidence": "Page: “IP65 weatherproof housing”, “400W Max Power” and “$27.20”; .js: “1 PACK”, available true; cart: total_price 2720 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "minoston-mp24z-z-wave-800-outdoor-dual-plug",
+      "page_product": "Minoston Z-Wave 800 Series Dual Smart Plug for Outdoor and Indoor (MP24Z) — 1 PACK",
+      "identity": "match",
+      "identity_note": "Page opens on 1 PACK.",
+      "price": 28.89,
+      "list_price": null,
+      "cart_total": 28.89,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Event",
+        "headline": "25% OFF",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄Christmas Event 25% OFF"
+      },
+      "evidence": "Page: “2 Independently Controlled outlets”, “IP65” and “$28.89”; .js: “1 PACK”, available true; cart: total_price 2889 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "xencelabs-pen-tablet-medium-bundle",
+      "page_product": "Xencelabs Pen Tablet Medium Bundle with Quick Keys — Medium Bundle",
+      "identity": "match",
+      "identity_note": "Page opens on Medium Bundle.",
+      "price": 212.79,
+      "list_price": 329.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unavailable",
+      "ship_words": [
+        "U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Pen Tablet Medium Bundle with Quick Keys”, “US$212.79 US$329.99 Save 36%”; “U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only”. Cart total unavailable.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "xencelabs-pen-tablet-medium",
+      "page_product": "Xencelabs Pen Tablet Medium — Medium Standard",
+      "identity": "match",
+      "identity_note": "Page opens on Medium Standard.",
+      "price": 249.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unavailable",
+      "ship_words": [
+        "U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Xencelabs Pen Tablet Medium”, “Two Pens Included”, “US$249.99”; “U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only”. Cart total unavailable.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "xencelabs-pen-tablet-small",
+      "page_product": "Xencelabs Pen Tablet Small",
+      "identity": "match",
+      "identity_note": "Page shows the small tablet.",
+      "price": 59.99,
+      "list_price": 139.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unavailable",
+      "ship_words": [
+        "U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Xencelabs Pen Tablet Small”, “Two Pens Included”, “Dongle”, “US$59.99 US$139.99 Save 57%”; “U.S. Sales Temporarily Unavailable Due to Low Stock | Restock Date TBA | Canada Only”. Cart total unavailable.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "growatt-infinity-2000-pro-2x200w-solar-kit",
+      "page_product": "Growatt INFINITY 2000 PRO + 2*200W Solar Panel — INFINITY 2000 PRO + 2*200W Solar Panel",
+      "identity": "match",
+      "identity_note": "Page opens on INFINITY 2000 PRO + 2*200W Solar Panel.",
+      "price": 1199.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Black Friday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Black Friday Sale — Ends in 00 Days 00 : 00 : 00"
+      },
+      "evidence": "Page: “INFINITY 2000 PRO + 2*200W Solar Panel $1,199.00 USD SOLD OUT”; .js: available false.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "growatt-infinity-2000-pro",
+      "page_product": "Growatt INFINITY 2000 PRO Portable Power Station — INFINITY 2000 PRO",
+      "identity": "match",
+      "identity_note": "Page opens on INFINITY 2000 PRO.",
+      "price": 799.0,
+      "list_price": null,
+      "cart_total": 799.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Black Friday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Black Friday Sale — Ends in 00 Days 00 : 00 : 00"
+      },
+      "evidence": "Page: “2048Wh capacity &2400W output”, “INFINITY 2000 PRO USD $799.00”, “ADD TO CART”; .js: available true; cart: total_price 79900 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "growatt-helios-3600",
+      "page_product": "Growatt HELIOS 3600 Portable Power Station — HELIOS 3600",
+      "identity": "match",
+      "identity_note": "Page opens on HELIOS 3600.",
+      "price": 1599.0,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Black Friday Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Black Friday Sale — Ends in 00 Days 00 : 00 : 00"
+      },
+      "evidence": "Page: “3686Wh capacity & 3600W power output”, “HELIOS 3600 $1,599.00 USD SOLD OUT”; .js: available false.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "growatt-200w-solar-panel",
+      "page_product": "Growatt 200W Solar Panel — 1 pc",
+      "identity": "match",
+      "identity_note": "Page opens on 1 pc.",
+      "price": 199.0,
+      "list_price": 449.0,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "US Local Warehouse, Free Shipping for All products!"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “200W”, “MC4 Connector”, “IP67 Waterproof”, “1 pc $199.00 USD $449.00 SOLD OUT”; .js: available false.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "birdfy-hum-feeder",
+      "page_product": "Birdfy Hum Feeder - Smart Camera for Hummingbird — Hum Feeder only",
+      "identity": "match",
+      "identity_note": "Page opens on Hum Feeder only.",
+      "price": 109.99,
+      "list_price": 199.99,
+      "cart_total": 109.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free US Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “1080P”, “built-in ant moat”, “14 fl oz”, “$109.99 $199.99”; .js: available true; cart: total_price 10999 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "birdfy-hum-feeder-duo",
+      "page_product": "Birdfy Hum Feeder Duo - Dual Camera watch Hummingbird — Hum Feeder Duo only",
+      "identity": "match",
+      "identity_note": "Page opens on Hum Feeder Duo only.",
+      "price": 199.99,
+      "list_price": 319.99,
+      "cart_total": 199.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free US Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “2K high-resolution dual cameras”, “20 fl oz”, “$199.99 $319.99”; .js: available true; cart: total_price 19999 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    },
+    {
+      "slug": "eksa-e900-pro-7-1-gaming-headset",
+      "page_product": "EKSA® E900 Pro 7.1 Virtual Surround Sound Gaming Headset (Upgraded) — BLACK",
+      "identity": "match",
+      "identity_note": "Page opens on BLACK.",
+      "price": 46.99,
+      "list_price": null,
+      "cart_total": 46.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "FREE SHIPPING on Orders Over $45"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "up to 20% off selected headsets",
+        "start": "2026-12-11",
+        "end": "2027-01-03",
+        "url": null,
+        "announced": false,
+        "evidence": "Holiday Sale: Dec 11-Jan 3(PST). Enjoy up to 20% off selected headsets!"
+      },
+      "evidence": "Page: “EKSA® E900 Pro 7.1 Virtual Surround Sound Gaming Headset (Upgraded)”, “$46.99 USD”, “Availability : In Stock”; .js: Black available true; cart: total_price 4699 USD, total_discount 0.",
+      "read_at": "2026-12-21T21:02:07Z"
+    }
+  ]
+}
+```

@@ -1,0 +1,512 @@
+```json
+{
+  "items": [
+    {
+      "slug": "nitecore-mt2a-pro",
+      "page_product": "Nitecore MT2A Pro 1000 Lumen LED EDC Rechargeable Flashlight, Use 2x AA",
+      "identity": "match",
+      "identity_note": "Default Title; includes NL1416R.",
+      "price": 44.95,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually ships within 24hrs"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Save up to 20% off SITEWIDE",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Tis the Seaon with our Holiday Sale | Save up to 20% off SITEWIDE"
+      },
+      "evidence": "Page: \"$44.95\", \"included rechargeable Nitecore NL1416R battery\", \"Add to cart\", \"Usually ships within 24hrs\". .js: available true, 4495, no compare-at. Cart add returned 429 and \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:33:22.611635+00:00"
+    },
+    {
+      "slug": "ddpai-mini-pro-4k-hardwire-kit",
+      "page_product": "MINI Pro 4K — MINI PRO 4K + Hardwire Kit",
+      "identity": "match",
+      "identity_note": "Opens on MINI PRO 4K + Hardwire Kit.",
+      "price": 69,
+      "list_price": null,
+      "cart_total": 69,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "DDPAI Holiday Sale",
+        "headline": "Up to 20% OFF",
+        "start": null,
+        "end": "2026-12-24",
+        "url": "https://www.ddpai.com/pages/christmas-sale-2026",
+        "announced": false,
+        "evidence": "DDPAI Holiday Sale | Ends Dec. 24 | Up to 20% OFF"
+      },
+      "evidence": "Page: \"MINI PRO 4K + Hardwire Kit\", \"$69.00\", \"Supercapacitor\", \"Add to Cart\", \"USA (EN)\". .js: selected variant available true, 6900, no compare-at. Cart: one MINI PRO 4K + Hardwire Kit, total 6900 USD, no discounts.",
+      "read_at": "2026-12-22T00:33:34.032161+00:00"
+    },
+    {
+      "slug": "ddpai-mini-pro-3k-hardwire-kit",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page blocked by connection verification.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:33:54.230353+00:00"
+    },
+    {
+      "slug": "viofo-a329t-2ch",
+      "page_product": "VIOFO A329T 2-Channel 4K 60FPS and 2K 4x Optical Zoom Telephoto Dash Cam — Telephoto Cable 1 Meter",
+      "identity": "match",
+      "identity_note": "Opens on Front + Telephoto A329T 2CH, Telephoto Cable 1 Meter.",
+      "price": 449.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Normally ships within 2 business days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save Up to $100 on 4K Dash Cams",
+        "start": null,
+        "end": "2026-12-25",
+        "url": "https://www.viofo.com/pages/christmas-sale-2026",
+        "announced": false,
+        "evidence": "Christmas Sale: Save Up to $100 on 4K Dash Cams Through Dec 25 — Shop Deals →"
+      },
+      "evidence": "Page: \"A329T 2CH\", \"$449.99\", \"Sony STARVIS 2\", \"Add To Cart\", \"Normally ships within 2 business days\". .js: 1 Meter available true, 44999, no compare-at. Cart add returned 429 verification (bot check).",
+      "read_at": "2026-12-22T00:34:04.216560+00:00"
+    },
+    {
+      "slug": "vevor-2kw-all-in-one-diesel-heater-zm2003",
+      "page_product": "VEVOR 2KW Diesel Heater, 12V/24V All in One, White, 2L",
+      "identity": "match",
+      "identity_note": "Opens on White / 2L, model ZM2003.",
+      "price": 108.08,
+      "list_price": 135.9,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page on reread: \"Item Model Number ZM2003\", \"Color: White\", \"Fuel Tank Capacity: 2L\", \"$108.08\", \"$135.90\", \"EN/USD\". No usable add-to-cart control was visible; cart and stock could not be verified.",
+      "read_at": "2026-12-22T00:34:14.734883+00:00"
+    },
+    {
+      "slug": "bougerv-pro-5kw-portable-diesel-heater",
+      "page_product": "BougeRV 2026 New PRO 110V/12V Outdoor Portable Diesel Heater — Diesel Heater Only",
+      "identity": "match",
+      "identity_note": "Opens on Diesel Heater Only.",
+      "price": 309.99,
+      "list_price": 399.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save $90.00",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄Christmas Sale\n\nSave $90.00"
+      },
+      "evidence": "Page: \"Diesel Heater Only\", \"$309.99\", \"Regular price $399.99\", \"ADD TO CART\". .js: selected variant available true, 30999, compare-at 39999. Cart add returned 429 verification (bot check).",
+      "read_at": "2026-12-22T00:34:25.107167+00:00"
+    },
+    {
+      "slug": "vevor-klc-fj-y-5-a1-dual-motor-diesel-heater",
+      "page_product": "VEVOR Diesel Heater Dual-Motor 1.6 Gal / 6 L, Black",
+      "identity": "match",
+      "identity_note": "Opens on Brushless Dual-Motor / Black / 6L, model KLC-FJ-Y/5-A1.",
+      "price": 170.91,
+      "list_price": 189.9,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: \"Motor Type: Brushless Dual-Motor\", \"Color: Black\", \"Fuel Tank Capacity: 6L\", \"Power 3.16 kW\", \"$170.91\", \"$189.90\", \"EN/USD\". No usable add-to-cart control was visible; cart and stock could not be verified.",
+      "read_at": "2026-12-22T00:34:36.032142+00:00"
+    },
+    {
+      "slug": "viofo-t340-4ch",
+      "page_product": "VIOFO T340 4CH 4K Front, Cabin, Telephoto and Rear Dash Cam — 1M / 6M",
+      "identity": "match",
+      "identity_note": "Opens on T340 4CH, telephoto cable 1M and rear cable 6M.",
+      "price": 599.99,
+      "list_price": null,
+      "cart_total": 519.99,
+      "auto_discounts": [
+        {
+          "label": "$80USD Off Auto-applied Discount",
+          "amount": 80,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Normally ships within 2 business days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save Up to $100 on 4K Dash Cams",
+        "start": null,
+        "end": "2026-12-25",
+        "url": "https://www.viofo.com/pages/christmas-sale-2026",
+        "announced": false,
+        "evidence": "Christmas Sale: Save Up to $100 on 4K Dash Cams Through Dec 25 — Shop Deals →"
+      },
+      "evidence": "Page: \"T340 4CH\", \"$599.99\", \"Add To Cart\", \"Normally ships within 2 business days\". .js: 1M / 6M available true, 59999, no compare-at. Cart: one 1M / 6M, \"$80USD Off Auto-applied Discount\" 8000, total 51999 USD.",
+      "read_at": "2026-12-22T00:34:46.327357+00:00"
+    },
+    {
+      "slug": "aurzen-eazze-d1r-air",
+      "page_product": "Aurzen EAZZE D1R air Portable Roku TV Smart Projector — EAZZE D1R air Only / United States",
+      "identity": "match",
+      "identity_note": "Opens on EAZZE D1R air Only / United States.",
+      "price": 239.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [
+        {
+          "label": "Christmas Special",
+          "amount": "35%",
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Shipping Tip: Shipping begins within 1-3 days (excluding pre-orders)"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Enjoy Up to 52% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Merry Christmas! Enjoy Up to 52% Off 🎄"
+      },
+      "evidence": "Page: \"$239.99\", \"EAZZE D1R air Only\", \"United States\", \"Add to cart\", \"🎄Christmas Special: Save 35% with our auto-applied code.\" .js: available true, price 23999; equal compare-at not displayed as a crossed-out list price. Cart add returned 429 verification (bot check); announced discount could not be verified in cart.",
+      "read_at": "2026-12-22T00:34:58.068341+00:00"
+    },
+    {
+      "slug": "eviqo-evipower-gen-3-40a-nema-14-50-j1772",
+      "page_product": "EVIQO Gen 3 Level 2 EV Charger, 40A, NEMA 14-50 Plug-in, J1772 — 3-year (standard)",
+      "identity": "match",
+      "identity_note": "Opens on 3-year (standard) warranty.",
+      "price": 460.99,
+      "list_price": 559,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Ships in 1-2 business days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: \"NEMA 14-50 Plug-in, J1772\", \"$460.99\", \"$559.00\", \"Add to Cart\", \"Ships in 1-2 business days\". .js: 3-year available true, 46099, compare-at 55900. Cart add returned 429 verification (bot check).",
+      "read_at": "2026-12-22T00:35:09.210716+00:00"
+    },
+    {
+      "slug": "eviqo-evipower-gen-3-40a-nema-14-50-nacs",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page blocked by connection verification.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:35:20.336064+00:00"
+    },
+    {
+      "slug": "eviqo-evipower-gen-2-40a-nema-14-50-j1772",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page blocked by connection verification.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:35:30.273937+00:00"
+    },
+    {
+      "slug": "ugreen-magflow-qi2-25w-2-in-1-foldable-55313",
+      "page_product": "UGREEN MagFlow Qi2 25W 2-in-1 Foldable Wireless Charger",
+      "identity": "match",
+      "identity_note": "Default Title.",
+      "price": 59.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Expected to be delivered within 5 days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Up to 45% Off",
+        "start": null,
+        "end": null,
+        "url": "https://us.ugreen.com/pages/ugreen-christmas-sales",
+        "announced": false,
+        "evidence": "Christmas Sale: Up to 45% Off"
+      },
+      "evidence": "Page: \"$59.99\", \"$49.99 with code\", \"Add to Cart\", \"Expected to be delivered within 5 days\". .js: available true, 5999; equal compare-at is not a crossed-out list price. Cart add returned 429 verification (bot check).",
+      "read_at": "2026-12-22T00:35:40.377259+00:00"
+    },
+    {
+      "slug": "ugreen-magflow-qi2-25w-2-in-1-cube-55960",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page blocked by connection verification.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:35:51.953986+00:00"
+    },
+    {
+      "slug": "ugreen-magflow-qi2-25w-2-in-1-stand-55963",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page blocked by connection verification.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:36:02.064715+00:00"
+    },
+    {
+      "slug": "autel-ac-single-loadaware-50a-dual-ct-nacs",
+      "page_product": "AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT",
+      "identity": "match",
+      "identity_note": "Default Title.",
+      "price": 579,
+      "list_price": 836,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Gift will ship within 30 days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas EV Charger Sale",
+        "headline": "Up to 41% Off",
+        "start": null,
+        "end": null,
+        "url": "https://store.autelenergy.com/pages/autelenergy-christmas-sales",
+        "announced": false,
+        "evidence": "Christmas EV Charger Sale | Up to 41% Off | Shop Now >>"
+      },
+      "evidence": "Page: \"AC Single LoadAware 50A 12kW NACS Home EV Charger with Dual CT\", \"$579.00 USD\", \"$836.00 USD\", \"Add to Cart\"; offered RFID card gift: \"Free Gift will ship within 30 days\". .js: available true, 57900, compare-at 83600. Cart add returned 429 verification (bot check), so gift inclusion and cart total could not be verified.",
+      "read_at": "2026-12-22T00:36:12.107129+00:00"
+    },
+    {
+      "slug": "eviqo-evipower-gen-2-j1772-48a",
+      "page_product": "EVIQO Level 2 EV Charger, 40A plug-in or 48A hardwired, J1772 — 3-year (standard)",
+      "identity": "match",
+      "identity_note": "Opens on 3-year (standard) warranty; page identifies Gen 2.",
+      "price": 299,
+      "list_price": 499,
+      "cart_total": 299,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Ships in 1-2 business days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: \"Gen 2 EV charger\", \"if Hardwired 48A\", \"$299.00\", \"$499.00\", \"Ships in 1-2 business days\". .js: standard available true, 29900, compare-at 49900. Cart: one standard, total 29900 USD and no discounts.",
+      "read_at": "2026-12-22T00:36:23.091983+00:00"
+    },
+    {
+      "slug": "lectron-explorer-portable-12-40a-nacs",
+      "page_product": "Lectron Explorer Portable Level 1 & 2 Tesla NACS EV Charger — 12-40A",
+      "identity": "match",
+      "identity_note": "Opens on 12-40A.",
+      "price": 319.99,
+      "list_price": 359.99,
+      "cart_total": 289.99,
+      "auto_discounts": [
+        {
+          "label": "$30 OFF",
+          "amount": 30,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "preorder",
+      "ship_words": [
+        "*PRE-SALE: SHIPS IN LATE DECEMBER"
+      ],
+      "ships_text": "late December",
+      "ships_date": "2026-12-25",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "HOLIDAY SALE",
+        "headline": "$20 OFF $170+ | $30 OFF $220+ | $50 OFF $420+",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "⚡ HOLIDAY SALE: $20 OFF $170+ | $30 OFF $220+ | $50 OFF $420+ 🎁"
+      },
+      "evidence": "Page: \"12-40A\", \"$319.99\", \"Original price $359.99\", \"*PRE-SALE: SHIPS IN LATE DECEMBER\". .js: available true, 31999, compare-at 35999. Cart: one 12-40A, \"$30 OFF\" 3000, total 28999 USD.",
+      "read_at": "2026-12-22T00:36:36.746711+00:00"
+    },
+    {
+      "slug": "evdance-portable-40a-pro-j1772-plug-and-play",
+      "page_product": "EVDANCE Level 1-2 J1772 Portable EV Charger — 40A (14-50) Pro / Plug & Play",
+      "identity": "match",
+      "identity_note": "Opens on 40A (14-50) Pro / Plug & Play.",
+      "price": 229.95,
+      "list_price": 329.99,
+      "cart_total": null,
+      "auto_discounts": [
+        {
+          "label": "Buy 2+ Eligible Items & Save",
+          "amount": "15%",
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "CHRISTMAS DEAL",
+        "headline": "12% off with code",
+        "start": null,
+        "end": "2026-12-28",
+        "url": null,
+        "announced": false,
+        "evidence": "CHRISTMAS DEAL\nEnds Dec 28\nYour price with code\n$202.36\n$229.95\n12% off · Save $27.59"
+      },
+      "evidence": "Page: \"40A (14-50) Pro\", \"Plug & Play\", \"$229.95 USD\", \"$329.99 USD\", \"Add to cart\", \"Buy 2+ Eligible Items & Save 15% · Auto-applied\". .js: selected variant available true, 22995, compare-at 32999. Cart add returned 429 verification (bot check); two-item promotion does not apply to one unit.",
+      "read_at": "2026-12-22T00:36:49.658620+00:00"
+    },
+    {
+      "slug": "evdance-flux-portable-40a-nacs",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page blocked by connection verification.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+      "read_at": "2026-12-22T00:37:00.745498+00:00"
+    }
+  ]
+}
+```

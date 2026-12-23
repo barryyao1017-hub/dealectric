@@ -1,0 +1,152 @@
+```json
+{
+  "items": [
+    {
+      "slug": "om-system-tough-tg-7",
+      "page_product": "OM SYSTEM TG-7 Black (V110030BU000), No Protection Plan",
+      "identity": "match",
+      "identity_note": "The US page opens on TG-7 Black with no protection plan. The description specifies a 12MP sensor and F2.0 25-100mm lens.",
+      "price": 579.99,
+      "list_price": 649.99,
+      "cart_total": 579.99,
+      "auto_discounts": [
+        {"label": "Total Savings", "amount": 70.00, "applies_in_cart": true, "first_order": false}
+      ],
+      "availability": "in_stock",
+      "ship_words": ["Free Shipping on order $100+", "Delivered within 2-5 business days"],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Savings",
+        "headline": "Unwrap Your Next Adventure. Get holiday deals!",
+        "start": null,
+        "end": null,
+        "url": "https://explore.omsystem.com/promotions",
+        "announced": false,
+        "evidence": "Unwrap Your Next Adventure. Get holiday deals! · Holiday Savings + Limited Time Only: 20% Off Protection Plans!"
+      },
+      "evidence": "US /us/en/ page: “TG-7 Black”, “Model: V110030BU000”, “$649.99”, “$579.99”, “$70.00 savings!”, “No Protection Plan”, “Add to cart”, “In stock”, “Free Shipping on order $100+”. Cart: “You have 1 product in your cart.”, “TG-7 Black”, “Subtotal $649.99”, “Total Savings - $70.00”, “Order total: $579.99”, “Delivered within 2-5 business days”. The savings are already reflected in the page price.",
+      "winner": "script",
+      "wrong": {"haiku": ["status"], "script": []},
+      "why": "The black camera’s buy box says “In stock” and the US cart accepted one for $579.99. Haiku’s page failed to load, so it missed the stock message.",
+      "read_at": "2026-12-23T06:26:52Z"
+    },
+    {
+      "slug": "ostand-q3-air-pro-iphone-17-pro-max",
+      "page_product": "TORRAS Ostand Q3 Air Pro for iPhone 18/17 series — iPhone 17 Pro Max / Obsidian Core",
+      "identity": "match",
+      "identity_note": "The URL selects variant 68401945411886, iPhone 17 Pro Max / Obsidian Core. The sold-out labels refer to other colors.",
+      "price": 79.99,
+      "list_price": null,
+      "cart_total": 79.99,
+      "auto_discounts": [
+        {"label": "Get 10% Off Your First Order", "amount": "10%", "applies_in_cart": false, "first_order": true}
+      ],
+      "availability": "in_stock",
+      "ship_words": ["Free Shipping Over $29.99 USD", "Ships to 100+ countries"],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": "https://torraslife.com/pages/holiday-2026",
+        "announced": false,
+        "evidence": "🔥 Holiday Sale | Up to 50% Off"
+      },
+      "evidence": "Page: “United States / EN”, “Ostand Q3 Air Pro for iPhone 18/17 series”, “Regular price $79.99”, “Add to Cart”, “Free Shipping Over $29.99 USD”, “Ships to 100+ countries”. Footer: “Get 10% Off Your First Order” with “Subscribe for exclusive offers”. The separate Christmas special says “with code”. Product .js: “iPhone 17 Pro Max / Obsidian Core”, price 7999, compare_at_price null, available true. Cart: “iPhone 17 Pro Max / Obsidian Core”, quantity 1, USD total_price 7999, total_discount 0.",
+      "winner": "script",
+      "wrong": {"haiku": ["status"], "script": []},
+      "why": "The selected case showed “Add to Cart” with no delayed shipping notice, .js marked it available and the cart accepted one at $79.99. Haiku encountered a bot check, but the US product page loaded here.",
+      "read_at": "2026-12-23T06:27:37Z"
+    },
+    {
+      "slug": "pecron-f3000lfp",
+      "page_product": "PECRON F3000LFP Portable Power Station 3600W 3072Wh — F3000LFP / Without Cart",
+      "identity": "match",
+      "identity_note": "The page opens on the standalone F3000LFP without a trolley, variant 44730689159356.",
+      "price": 899.00,
+      "list_price": 1999.00,
+      "cart_total": 899.00,
+      "auto_discounts": [],
+      "availability": "preorder",
+      "ship_words": ["PRE-ORDER | Ships Early to Mid-Jan", "Pre-Order | Est. Shipping", "Before Nov. 27: By mid-Dec.", "Nov. 27 – Dec. 21: Late Dec. to early Jan.", "Dec. 22 onward: Mid-Jan.", "Pre-Order | Ships Mid-Jan:", "We Offering Free Shipping Across US Mainland"],
+      "ships_text": "mid-January",
+      "ships_date": "2027-01-15",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Hurry & Save Up to $1,000",
+        "start": null,
+        "end": null,
+        "url": "https://www.pecron.com/pages/merry-christmas-2026",
+        "announced": false,
+        "evidence": "Christmas Sale! Hurry & Save Up to $1,000 Shop Now"
+      },
+      "evidence": "US page: “PECRON F3000LFP Portable Power Station 3600W 3072Wh PRE-ORDER | Ships Early to Mid-Jan”, “$1,999.00”, “$899.00”, “Save 55%”, “Dec. 22 onward: Mid-Jan.”, “ADD TO CART”. Product .js: “F3000LFP / Without Cart”, price 89900, compare_at_price 199900, available true. Cart: “F3000LFP / Without Cart”, quantity 1, USD total_price 89900, total_discount 0. The header’s “Christmas SALE” links to the event page.",
+      "winner": "script",
+      "wrong": {"haiku": ["status", "ships"], "script": []},
+      "why": "The base unit now shows “ADD TO CART” and available true in .js, and the cart accepted one for $899, so Haiku’s sold-out reading no longer matches. The preorder schedule says “Dec. 22 onward: Mid-Jan.”, placing today’s order in mid-January 2027.",
+      "read_at": "2026-12-23T06:28:08Z"
+    },
+    {
+      "slug": "pecron-f5000lfp",
+      "page_product": "PECRON F5000LFP Portable Power Station 7200W 5120Wh 120V/240V — F5000LFP | Ships Early Jan",
+      "identity": "match",
+      "identity_note": "The selected variant is the standalone F5000LFP, ID 46039615865020. The PV500 bundle is a separate option.",
+      "price": 2399.00,
+      "list_price": 2999.00,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": ["Pre-Order | Ships Early-Mid Jan", "F5000LFP | Ships Early Jan", "Shipping Notice: Orders placed from Nov. onward are expected to ship in early-mid Jan. 2027. We're prioritizing existing orders and expect to resume F5000LFP sales in late Dec."],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Hurry & Save Up to $1,000",
+        "start": null,
+        "end": null,
+        "url": "https://www.pecron.com/pages/merry-christmas-2026",
+        "announced": false,
+        "evidence": "Christmas Sale! Hurry & Save Up to $1,000 Shop Now"
+      },
+      "evidence": "Shopify US/USD page: “F5000LFP | Ships Early Jan”, “$2,399.00”, “$2,999.00”, “Save 20%”, “OUT OF STOCK”, “NOTIFY ME WHEN AVAILABLE”, “We're prioritizing existing orders and expect to resume F5000LFP sales in late Dec.” Product .js: “F5000LFP | Ships Early Jan”, price 239900, compare_at_price 299900, available false. The header’s “Christmas SALE” links to the event page.",
+      "winner": "haiku",
+      "wrong": {"haiku": [], "script": ["price"]},
+      "why": "The selected standalone F5000LFP is $2,399.00 on the page and in .js. The script’s $2,898.00 matches the separate “F5000LFP+ PV500” bundle.",
+      "read_at": "2026-12-23T06:28:28Z"
+    },
+    {
+      "slug": "philips-taz4300",
+      "page_product": "PHILIPS Portable Bluetooth CD Boombox with FM Radio, USB & AUX, Top-Loading CD/CD-R/CD-RW/MP3 Player, Black",
+      "identity": "blocked",
+      "identity_note": "Target’s initial US listing showed the black boombox and the page description named the TAZ4300. The rendered page failed before the buy box finished loading, including on retry.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Target US page: “PHILIPS Portable Bluetooth CD Boombox with FM Radio, USB & AUX”, “Sold & shipped by B&L Photo Inc.” Page description in HTML: “Bring your music anywhere with the Philips TAZ4300 Portable Bluetooth CD Player Boombox”. The shipping button said “shipping - loading...” and “Add to cart” was disabled. The page then displayed “We’re sorry, but something went wrong. Please try again.”",
+      "winner": "unread",
+      "wrong": {"haiku": [], "script": []},
+      "why": "Target returned a page error before shipping and price loaded, so I could neither verify the script’s arrival date nor add the item to confirm stock. The disabled button during loading does not establish stock status.",
+      "read_at": "2026-12-23T06:29:39Z"
+    }
+  ]
+}
+```

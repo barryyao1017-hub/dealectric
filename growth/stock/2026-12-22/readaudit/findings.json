@@ -1,0 +1,227 @@
+{
+ "day": "2026-12-22",
+ "products": [
+  {
+   "slug": "aurzen-travelplay-autocinema-tesla-model-y",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "autel-ac-single-loadaware-50a-dual-ct-j1772",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "bluetti-pv100-fx-flexible-solar-panel-6-pack",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bougerv-arch2-200w",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "bougerv-crs-42qt-wheels",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "ceptics-ctu-9c-european-travel-adapter",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "ddpai-mini-pro-3k-hardwire-kit",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "fanttik-e2-ultra-precision-electric-screwdriver",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "fopo-s999-18-5-inch-triple-laptop-screen-extender",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "maono-dgm20-gamerwave",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "melgeek-centauri-80",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "natures-generator-l6000-expandable-power-station",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "nuphy-air75-v3-2",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "nuphy-air75-v3-blush-nano-silent",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "prusa-smooth-pei-print-sheet",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "qidi-q3d-combo",
+   "stratum": "changed",
+   "checked": 5
+  },
+  {
+   "slug": "sungoldpower-6000w-24v-split-phase-inverter-charger",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "ugreen-nasync-dxp6800-ultra",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "viofo-a229-ultra-2ch",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "wasserstein-bird-feeder-camera-case",
+   "stratum": "changed",
+   "checked": 1
+  }
+ ],
+ "findings": [
+  {
+   "slug": "bluetti-pv100-fx-flexible-solar-panel-6-pack",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page bot check: \u201cYour connection needs to be verified before you can proceed\u201d.",
+   "fable_evidence": "Page: \"US$987.00\", \"PV100 FX Flexible Solar Panel | 600W (Set of 6) $987.00\", no crossed-out price; .js: [47607050436827, \"PV100 FX Flexible Solar Panel | 600W (Set of 6)\", 98700, compare_at 98700, available false]; buy-box \"Add to cart\" and \"Buy Now\" buttons disabled (a hidden \"Out of Stock\" button is also in the page); trial /cart/add.js = 422 \"... 600W (Set of 6)' is already sold out.\", cart le",
+   "url": "https://www.bluettipower.com/products/pv100fx-flexible-solar-panel?variant=47607050436827",
+   "cause": "unclear",
+   "note": "Agent read said 'blocked' (bot check / 429), which is right: nothing was recorded from it. readaudit maps blocked to 'different', so this is a scoring artefact, not a wrong read."
+  },
+  {
+   "slug": "bougerv-arch2-200w",
+   "stratum": "unchanged",
+   "field": "price",
+   "haiku": 229.99,
+   "fable": 219.99,
+   "haiku_evidence": "Page: \u201c$229.99\u201d, \u201cRegular price $279.99\u201d, \u201c\ud83d\udd25Solar Products Extra 6% Off\u201d; .js: 1PC available true; cart: \u201cNYSALE\u201d $13.79 off, total $216.20.",
+   "fable_evidence": "page: \"Save $60.00 $219.99 Limited Time Deal Regular price $279.99 Sale price\", \"\ud83d\udd25Solar Panels Extra 6% Off\"; .js: variant 51532413927640 \"1PC\" 219.99 compare_at 279.99 available true; cart.js: one line \"... - 1PC\" original 219.99, automatic line discount \"NYSALE\" 6% -13.19 (no code entered, fresh context), total 206.80 USD; not automatic: \"Your New Customer Price: $208.99 / Subscribe to unlock\". ",
+   "url": "https://www.bougerv.com/products/arch-n-type-200w-flexible-solar-panel?variant=51532413927640",
+   "cause": "drift",
+   "note": "Agent Chrome 12-23 17:58 JST: .js 219.99 compare 279.99 available; agent saw $229.99 and a differently worded banner earlier, so the store changed. Record set to 219.99 after settle."
+  },
+  {
+   "slug": "bougerv-arch2-200w",
+   "stratum": "unchanged",
+   "field": "auto",
+   "haiku": 216.2,
+   "fable": 206.8,
+   "haiku_evidence": "Page: \u201c$229.99\u201d, \u201cRegular price $279.99\u201d, \u201c\ud83d\udd25Solar Products Extra 6% Off\u201d; .js: 1PC available true; cart: \u201cNYSALE\u201d $13.79 off, total $216.20.",
+   "fable_evidence": "page: \"Save $60.00 $219.99 Limited Time Deal Regular price $279.99 Sale price\", \"\ud83d\udd25Solar Panels Extra 6% Off\"; .js: variant 51532413927640 \"1PC\" 219.99 compare_at 279.99 available true; cart.js: one line \"... - 1PC\" original 219.99, automatic line discount \"NYSALE\" 6% -13.19 (no code entered, fresh context), total 206.80 USD; not automatic: \"Your New Customer Price: $208.99 / Subscribe to unlock\". ",
+   "url": "https://www.bougerv.com/products/arch-n-type-200w-flexible-solar-panel?variant=51532413927640",
+   "cause": "drift",
+   "note": "Agent Chrome 12-23 17:58 JST: .js 219.99 compare 279.99 available; agent saw $229.99 and a differently worded banner earlier, so the store changed. Record set to 219.99 after settle."
+  },
+  {
+   "slug": "ddpai-mini-pro-3k-hardwire-kit",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+   "fable_evidence": "page (/en-us/, market \"USA (EN)\"): \"Sale price $59.00\", \"MINI PRO 3K + Hardwire Kit $59.00\", \"Add to Cart\", no crossed-out price; .js: variant 52734564925727 59.00 compare_at null available true; cart.js: one line \"MINI Pro 3K - MINI PRO 3K + Hardwire Kit\" 59.00, total_discount 0, total 59.00 USD (the first cart call got a 429 \"Verifying your connection...\" page; it worked when retried). The page ",
+   "url": "https://www.ddpai.com/en-us/products/mini-pro-3k?variant=52734564925727",
+   "cause": "unclear",
+   "note": "Agent read said 'blocked' (bot check / 429), which is right: nothing was recorded from it. readaudit maps blocked to 'different', so this is a scoring artefact, not a wrong read."
+  },
+  {
+   "slug": "melgeek-centauri-80",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page loaded only navigation and \u201cMelGeek Centauri 60/80 Hall Effect Gaming Keyboard\u201d; buy box and selected model did not render; .js returned HTML.",
+   "fable_evidence": "Page: \"Regular price $399.00\" (nothing crossed out), \"Buy Centauri60/80 Get Free Christmas Keycaps Set / Offer ends in 00:00:00:00\", \"Add To Cart\". .js: Gray / Centauri80 price 39900, compare_at null, available true. Cart (scripted /cart/add.js got a 429, so I used the page's own Add To Cart): \"Centauri60/80 Hall Effect Gaming Keyboard - Gray / Centauri80 $399.00 ... Estimate total $399.00 USD\", t",
+   "url": "https://www.melgeek.com/products/centauri-hall-effect-gaming-keyboard",
+   "cause": "unclear",
+   "note": "Agent read said 'blocked' (bot check / 429), which is right: nothing was recorded from it. readaudit maps blocked to 'different', so this is a scoring artefact, not a wrong read."
+  },
+  {
+   "slug": "nuphy-air75-v3-2",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: product content did not load; cart blocked.",
+   "fable_evidence": "page: \"$139.95 USD / SAVE $20 / Holiday Sale / Discount automatically applied.\", no crossed-out price for the keyboard; embedded variant data: 42579051282541 \"Nova White / Brown nano / ANSI - US English\" price 139.95 USD, compareAtPrice null, availableForSale true, quantityAvailable 87. cart (page's ADD TO CART, then /cart): \"NuPhy Air75 V3 / Nova White / Brown nano / ANSI - US English / 1 / $118.",
+   "url": "https://nuphy.com/products/nuphy-air75-v3?variant=42579051282541",
+   "cause": "unclear",
+   "note": "Agent read said 'blocked' (bot check / 429), which is right: nothing was recorded from it. readaudit maps blocked to 'different', so this is a scoring artefact, not a wrong read."
+  },
+  {
+   "slug": "nuphy-air75-v3-blush-nano-silent",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Curl returned HTTP 429; the browser page was blank, so the product and cart could not be read.",
+   "fable_evidence": "page (headless Next.js store, no .js; hidden-tab render forced through the page's own reveal): \"$139.95 USD / SAVE $20 / Holiday Sale / Discount automatically applied.\", no crossed-out price for the keyboard; embedded variant data: 42579051315309 price 139.95 USD, compareAtPrice null, availableForSale true, quantityAvailable 528. cart (page's ADD TO CART, then /cart): \"NuPhy Air75 V3 / Nova White ",
+   "url": "https://nuphy.com/products/nuphy-air75-v3?variant=42579051315309",
+   "cause": "unclear",
+   "note": "Agent read said 'blocked' (bot check / 429), which is right: nothing was recorded from it. readaudit maps blocked to 'different', so this is a scoring artefact, not a wrong read."
+  },
+  {
+   "slug": "prusa-smooth-pei-print-sheet",
+   "stratum": "unchanged",
+   "field": "price",
+   "haiku": null,
+   "fable": 34.99,
+   "haiku_evidence": "Page: \u201cSmooth PEI Print Sheet\u201d, \u201cIn stock\u201d, \u201cPreparation time: 4-7 business days.\u201d, \u201cShip to United States \u00b7 USD\u201d. Price did not render; item appeared in cart but price and total did not render. Cart cleared.",
+   "fable_evidence": "Page: \"Ship to United States \u00b7 USD\", buy box price span data-testid=product-price \"$34.99\" (no crossed-out figure; the page's JSON-LD says 37.99, but the shopper sees $34.99), \"In stock\", \"Preparation time: 4-7 business days.\", \"Import duties already included.\" Not Shopify, so no .js. Cart (page's Add to cart, then /cart/): line \"Smooth PEI Print Sheet In stock $34.99\" at qty 1, no discount line. ",
+   "url": "https://www.prusa3d.com/product/smooth-pei-print-sheet/",
+   "cause": "haiku",
+   "note": "Agent read gave no price (did not render); auditor read the buy-box $34.99."
+  },
+  {
+   "slug": "qidi-q3d-combo",
+   "stratum": "changed",
+   "field": "ships_date",
+   "haiku": null,
+   "fable": "2027-03-23",
+   "haiku_evidence": "Page: \u201cQ3D Combo\u201d, \u201cQ3D Pre-order: Pay $30, Save $70\u201d, \u201c$30 deposit\u201d, \u201c$649\u201d later and \u201c$679\u201d total; .js: Q3D Combo / Standard / Pre-Sale 3000, available true. Cart request returned HTML rather than cart data, followed by a bot check; total could not be read. The shipping estimate depends on the unknown full-payment date.",
+   "fable_evidence": "Page: \"Sale price $30.00 USD\", \"Status Pre-Sale\", \"Q3D Pre-order: Pay $30, Save $70\", table row \"Q3D Combo $749 $30 $649 $679\", \"Your $30 deposit is fully refundable\", T&C \"Estimated shipping is approximately 3 months after order placement and full payment.\"; .js: [68128259080512, \"Q3D Combo / Standard / Pre-Sale\", 3000, null, true], [68128259047744, \"Q3D Combo / Standard / Price\", 74900, 74900, f",
+   "url": "https://us.qidi3d.com/products/q3d?variant=68128259080512",
+   "cause": "fable",
+   "note": "Store says shipping is approximately 3 months after order placement AND full payment; no fixed date. Auditor's 2027-03-23 is a computed guess; the agent's null is right."
+  },
+  {
+   "slug": "sungoldpower-6000w-24v-split-phase-inverter-charger",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: bot check \u201cYour connection needs to be verified before you can proceed\u201d; product and cart blocked.",
+   "fable_evidence": "Page: \"$1,355.00 $1,694.00 SAVE $339.00\", \"ADD TO CART\", Shopify.currency USD, country US. .js: Only Inverter price 135500, compare_at 169400, available true. Cart (page's ADD TO CART, /cart.js and /cart): \"Battery Option: Only Inverter ... Item total: $1,355.00 SUBTOTAL $1,355.00 USD\", total_discount 0. The $50 first-order offer appears only in the banner; the cart did not take it. No item-specif",
+   "url": "https://sungoldpower.com/products/6000w-peak-18000w-dc-24v-split-pure-sine-wave-inverter-with-charger?variant=39652618535049",
+   "cause": "unclear",
+   "note": "Agent read said 'blocked' (bot check / 429), which is right: nothing was recorded from it. readaudit maps blocked to 'different', so this is a scoring artefact, not a wrong read."
+  }
+ ]
+}

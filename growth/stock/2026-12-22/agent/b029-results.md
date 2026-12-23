@@ -1,0 +1,491 @@
+```json
+{
+  "items": [
+    {
+      "slug": "gardepro-x50s-cellular-trail-camera",
+      "page_product": "GardePro X50S Cellular Trail Camera — United States / BEST VALUE (2-Pack) / 3.5W Solar Panel SP350",
+      "identity": "match",
+      "identity_note": "Opens on the US 2-pack with solar; the requested SOLO SCOUT 1-pack with solar is selectable.",
+      "price": 79.99,
+      "list_price": 178.99,
+      "cart_total": 79.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Day Deal",
+        "headline": "Save Up To $699",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🔥Christmas Day Deal, Save Up To $699"
+      },
+      "evidence": "Page: “GardePro X50S Cellular Trail Camera”; .js: “United States / SOLO SCOUT (1-Pack) / 🔥3.5W Solar Panel SP350 ❤️Best Choice❤️”, price 7999, compare_at_price 17899, available true; cart: total_price 7999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "creality-k3",
+      "page_product": "K3 Multi-Material & Multicolor 3D Printer — K3",
+      "identity": "match",
+      "identity_note": "Opens on K3.",
+      "price": 849,
+      "list_price": null,
+      "cart_total": 865.99,
+      "auto_discounts": [],
+      "availability": "ships_later",
+      "ship_words": [
+        "Estimated Shipping Date: Early January"
+      ],
+      "ships_text": "early January",
+      "ships_date": "2027-01-05",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “K3 Multi-Material & Multicolor 3D Printer”, “$849.00”, “Add To Cart”, “Estimated Shipping Date Early January”; cart: K3 $849.00, “Worry-Free Purchase” $16.99, “Total $865.99”.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "creality-ender-3-v3-mega",
+      "page_product": "Creality Ender-3 V3 Mega / Mega Combo 3D Printer — Ender-3 V3 Mega",
+      "identity": "match",
+      "identity_note": "Opens on the standalone Mega.",
+      "price": 519,
+      "list_price": 599,
+      "cart_total": 505.18,
+      "auto_discounts": [
+        {
+          "label": "Save $50 on Ender-3 V3 Mega & Mega Combo",
+          "amount": 50.0,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated Shipping Date: Dec 17 - Dec 19"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Ender-3 V3 Mega”, “$519.00”, “$599.00”, “Add To Cart”; shipping date Dec 17–19 is stale. Cart: Mega $469.00, “Save $50 on Ender-3 V3 Mega & Mega Combo”; “Worry-Free Purchase” $10.19, “3D Printed Surprise Eggs 1-Pack - 12 Pieces” $25.99, total $505.18.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "creality-otter-lite-3d-scanner",
+      "page_product": "(🔥 Hot Sale) Otter Lite/Basic 3D Scanner — Otter Lite",
+      "identity": "match",
+      "identity_note": "Opens on Otter Lite.",
+      "price": 607,
+      "list_price": 759,
+      "cart_total": 619.89,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated Shipping Date: Dec 22 - Dec 24"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Otter Lite”, “$607.00”, “$759.00”, “Add To Cart”, “Estimated Shipping Date: Dec 22 - Dec 24”; cart: Otter Lite $607.00, Worry-Free Purchase $12.89, total $619.89.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "revopoint-range-3-3d-scanner",
+      "page_product": "Revopoint RANGE 3 & RANGE 3 Pro: Wireless VCSEL & Laser 3D Scanner for Large Objects — RANGE 3",
+      "identity": "match",
+      "identity_note": "Opens on RANGE 3 scanner.",
+      "price": 351,
+      "list_price": 369,
+      "cart_total": 351,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Edition: RANGE 3”, “$351.00”, “$369.00”, “Add to cart”; .js: RANGE 3 available true; cart: RANGE 3, total_price 35100 USD, no discounts.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "creality-k2-combo",
+      "page_product": "K2 / K2 Combo 3D Printer — K2 (Without CFS)",
+      "identity": "match",
+      "identity_note": "Opens on K2 (Without CFS); selected K2 Combo.",
+      "price": 499,
+      "list_price": 699,
+      "cart_total": 509.19,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated Shipping Date: Dec 22 - Dec 24"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page after selecting K2 Combo: “$499.00”, “$699.00”, “Add To Cart”, “Estimated Shipping Date: Dec 22 - Dec 24”; cart: K2 Combo $499.00, Worry-Free Purchase $10.19, total $509.19.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "wuben-x1-pro",
+      "page_product": "Wuben X1Pro 12300 Lumens EDC Flashlight | Flood & Spot Beam — Black",
+      "identity": "match",
+      "identity_note": "Opens on Black.",
+      "price": 139.99,
+      "list_price": 174.99,
+      "cart_total": 139.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Orders are processed within 3 business days."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Color: Black”, “Sale price $139,99”, “Regular price $174,99”, “Add to cart”; .js Black available true; cart: Black total_price 13999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "wuben-lightok-x1",
+      "page_product": "WUBEN Lightok X1 Brightest Rechargeable EDC LED Flashlight - 12000 Lumens — Black",
+      "identity": "match",
+      "identity_note": "Opens on Black.",
+      "price": 179.99,
+      "list_price": 229.99,
+      "cart_total": 179.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Orders ship within 3 business days."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Color: Black”, “Sale price $179,99”, “Regular price $229,99”, “Add to cart”; .js Black available true; cart: Black total_price 17999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "sofirn-q8-plus",
+      "page_product": "Sofirn Q8 Plus Rechargeable Flashlight 16000 Lumens with Anduril 2.0 UI — Q8PLUS with battery, 6500K",
+      "identity": "match",
+      "identity_note": "Opens on Q8PLUS with battery, 6500K.",
+      "price": 71.99,
+      "list_price": 141.41,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated delivery time：Dec-25 - Jan-03"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Q8PLUS with battery”, “6500K”, “$71.99”, “$141.41”, “Add to cart”; cart page showed no product after the add attempt, so total was unreadable.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "bluetti-elite-200-mini",
+      "page_product": "BLUETTI Elite 200 mini Portable Power Station | 2,009.6Wh 1,500W — Elite 200 mini",
+      "identity": "match",
+      "identity_note": "Standalone Elite 200 mini.",
+      "price": 849,
+      "list_price": null,
+      "cart_total": 849,
+      "auto_discounts": [],
+      "availability": "ships_later",
+      "ship_words": [
+        "Orders placed on or after Dec. 13 (PST): Ships starting Jan. 18 (in order of purchase)."
+      ],
+      "ships_text": "Jan 18",
+      "ships_date": "2027-01-18",
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Elite 200 mini US$849.00” and “Orders placed on or after Dec. 13 (PST): Ships starting Jan. 18 (in order of purchase).”; .js available true; cart: Elite 200 mini, total_price 84900 USD, no discounts.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "vevor-ic36-38qt-ice-maker-car-refrigerator",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page remained blank; no body rendered.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": false,
+      "store_sale": null,
+      "evidence": "Browser: product URL loaded with no document body; product, US view, price, stock and cart could not be read.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "imalent-ms32w",
+      "page_product": "IMALENT MS32 · World’s Brightest — MS32W",
+      "identity": "match",
+      "identity_note": "Opens at the MS32W variant URL; .js identifies MS32W as warm white.",
+      "price": 637.46,
+      "list_price": 749.95,
+      "cart_total": 637.46,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Ships from [US/UK/EU/AU warehouse]"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “-IMALENT MS32W : Warm white”, “$749.95$637.46”, “Add To Cart”; .js MS32W available true; cart: MS32W total_price 63746 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "creality-cr-scan-otter",
+      "page_product": "CR-Scan Otter 3D Scanner — Otter",
+      "identity": "match",
+      "identity_note": "Opens on Otter.",
+      "price": 719,
+      "list_price": 899,
+      "cart_total": 733.89,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Estimated Shipping Date: Dec 22 - Dec 24"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Otter”, “$719.00”, “$899.00”, “Add To Cart”, “Estimated Shipping Date: Dec 22 - Dec 24”; cart: Otter $719.00, Worry-Free Purchase $14.89, total $733.89.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "bougerv-cr-30qt-fridge-only",
+      "page_product": "BougeRV 12V 30 Quart (28L) Portable Car Fridge — Fridge Only",
+      "identity": "match",
+      "identity_note": "Opens on Fridge Only.",
+      "price": 219.99,
+      "list_price": 269.99,
+      "cart_total": 219.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄Christmas Sale"
+      },
+      "evidence": "Page: “Fridge Only”, “$219.99”, “Regular price $269.99”, “ADD TO CART”; .js Fridge Only available true; cart: Fridge Only total_price 21999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "bougerv-crx3-23qt-fridge-only",
+      "page_product": "BougeRV New CRX3 23QT Portable Car Fridge with 240Wh Battery — Fridge+Battery",
+      "identity": "match",
+      "identity_note": "Opens on Fridge+Battery; Fridge Only(Battery Not Included) is selectable.",
+      "price": 209.99,
+      "list_price": 249.99,
+      "cart_total": 209.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": null,
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄Christmas Sale"
+      },
+      "evidence": "Page: “Fridge+Battery”, “Fridge Only(Battery Not Included)”; .js: Fridge Only price 20999, compare_at_price 24999, available true; cart: Fridge Only total_price 20999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "enabot-ebo-air-2s",
+      "page_product": "EBO Air 2S FamilyBot — US Plug",
+      "identity": "match",
+      "identity_note": "Opens on US Plug.",
+      "price": 239.99,
+      "list_price": 299,
+      "cart_total": 239.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Fast Shipping Worldwide"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎁Christmas Sale, Save Up to 50% Off"
+      },
+      "evidence": "Page: “EBO Air 2S FamilyBot”, “US Plug”, “$239.99”, “$299.00”; .js US Plug available true; cart: US Plug total_price 23999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "enabot-ebo-se-2",
+      "page_product": "EBO SE 2 FamilyBot — Starlight Eyes / US Plug",
+      "identity": "match",
+      "identity_note": "Opens on Starlight Eyes / US Plug.",
+      "price": 159.99,
+      "list_price": 179.99,
+      "cart_total": 159.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎁Christmas Sale, Save Up to 50% Off"
+      },
+      "evidence": "Page: “EBO SE 2 FamilyBot”, “Starlight Eyes”, “US Plug”, “$159.99”, “$179.99”; .js Starlight Eyes / US Plug available true; cart: total_price 15999 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "enabot-rola-petpal",
+      "page_product": "ROLA PetPal Pet Robot — With Treat Dispenser / US Plug",
+      "identity": "match",
+      "identity_note": "Opens on With Treat Dispenser / US Plug.",
+      "price": 179,
+      "list_price": 199,
+      "cart_total": 179,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎁Christmas Sale, Save Up to 50% Off"
+      },
+      "evidence": "Page: “ROLA PetPal Pet Robot”, “With Treat Dispenser”, “US Plug”, “$179.00”, “$199.00”; .js available true; cart: With Treat Dispenser / US Plug total_price 17900 USD, no discount.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "enabot-ebo-air",
+      "page_product": "EBO Air FamilyBot",
+      "identity": "match",
+      "identity_note": "Opens on EBO Air.",
+      "price": 119,
+      "list_price": 199,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sale",
+        "headline": "Save Up to 50% Off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎁Christmas Sale, Save Up to 50% Off"
+      },
+      "evidence": "Page: “EBO Air FamilyBot”, “$119.00”, “$199.00”, “Out of stocks”, “Only available for delivery within U.S.”; .js available false.",
+      "read_at": "2026-12-22T00:15:25Z"
+    },
+    {
+      "slug": "vatrer-12v-300ah-self-heating-200a-ul1973",
+      "page_product": "【UL 1973】 Vatrer 12V 300Ah LiFePO4 Battery with Self-Heating for RV and Off-Grid Power — 1 PACK",
+      "identity": "match",
+      "identity_note": "Opens on 1 PACK.",
+      "price": 629.99,
+      "list_price": 999.99,
+      "cart_total": 619.99,
+      "auto_discounts": [
+        {
+          "label": "Get $10 off your first order",
+          "amount": 10.0,
+          "applies_in_cart": true,
+          "first_order": true
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Shipping from US Warehouse",
+        "Estimated delivery between Dec 24 and Dec 29."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Vatrer Christmas deals",
+        "headline": "Up to 65% off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Vatrer Christmas deals!🎁 – Up to 65% off! ✨Code: XMAS26"
+      },
+      "evidence": "Page: “1 PACK”, “$629.99”, “$999.99”, “Add to cart”, “Shipping from US Warehouse”; .js available true; cart: 1 PACK final_line_price 61999 USD, “Get $10 off your first order” 1000.",
+      "read_at": "2026-12-22T00:15:25Z"
+    }
+  ]
+}
+```

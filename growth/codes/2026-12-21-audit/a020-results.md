@@ -1,0 +1,111 @@
+```json
+{
+  "items": [
+    {
+      "id": "c083",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Verifying your connection...",
+      "evidence": "US /cart/clear.js showed 0 items. Adding one 72inch / Black / S ALR via /cart/add.js and the final clear both returned HTTP 429 before code testing.",
+      "checked_at": "2026-12-23T00:06:31Z"
+    },
+    {
+      "id": "c084",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "The S PRO UST product page stopped at connection verification before variant selection or cart testing.",
+      "checked_at": "2026-12-23T00:06:47Z"
+    },
+    {
+      "id": "c192",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "The Arizona warehouse S PRO Plus page stopped at connection verification before variant selection or cart testing.",
+      "checked_at": "2026-12-23T00:06:59Z"
+    },
+    {
+      "id": "c055",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Verifying your connection...",
+      "evidence": "US /cart/clear.js showed 0 items. Adding one BT30D PRO+32V/5A via /cart/add.js and the final clear both returned HTTP 429 before code testing.",
+      "checked_at": "2026-12-23T00:07:24Z"
+    },
+    {
+      "id": "c103",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "The M03 product URL stopped at connection verification before I could confirm the 32 V supply or test the cart.",
+      "checked_at": "2026-12-23T00:07:38Z"
+    },
+    {
+      "id": "c101",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Sold Out - Notify me when it’s available",
+      "evidence": "The US 425W URL and product JSON showed only unavailable 450W packs of 2, 4, 6 or 8. No 425W Updated Packaging variant was listed.",
+      "checked_at": "2026-12-23T00:07:51Z"
+    },
+    {
+      "id": "c186",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Verifying your connection...",
+      "evidence": "US /cart/clear.js showed 0 items. Adding one 200Wx1 via /cart/add.js and the final clear both returned HTTP 429 before code testing.",
+      "checked_at": "2026-12-23T00:08:22Z"
+    }
+  ]
+}
+```
