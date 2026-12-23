@@ -5,7 +5,8 @@ Dealectric code, whether or not an approval email came.
     python3.12 tools/brandflow/approvals.py [--pull]     # --pull refreshes the four networks' lists first
 
 It reads the networks' own state (growth/brandflow/supply/*.json, refreshed by supply.py pull), src/links.json,
-src/coupons.json, every code ask we sent (growth/inbox/sent.jsonl, mail and Impact messages; the round-4 record
+src/coupons.json, every code ask we sent (growth/inbox/sent.jsonl, mail and Impact messages since 12-18;
+growth/inbox/asks-before-1218.json, the Gmail asks before it; the round-4 record
 growth/outreach/2026-11-28-code-asks/sent.json in the main checkout) and growth/brandflow/pipeline_skip.json, and
 puts each joined program in one stage:
 
@@ -15,7 +16,7 @@ puts each joined program in one stage:
     ask            linked, no Dealectric code, never asked    -> code ask (mail to a sourced address, or Impact message)
     follow_up      no reply, last touch 7+ days ago (30+ after the second follow-up) -> follow-up with new evidence
     waiting        asked under 7 days ago
-    has_code       a working Dealectric code (exclusive: true) on file
+    has_code       a working code on file that the brand issued to Dealectric, exclusive or shared, and not expired
     skipped        in pipeline_skip.json, with the reason (a brand that said no, out of scope, ...)
 
 It writes growth/brandflow/pipeline.json and prints the work list. The daily inbox routine works it every day with
@@ -38,6 +39,7 @@ import classify  # noqa: E402
 PIPE = C.DATA / "pipeline.json"
 SKIP = C.DATA / "pipeline_skip.json"
 SENT = C.ROOT / "growth" / "inbox" / "sent.jsonl"
+GMAIL_ASKS = C.ROOT / "growth" / "inbox" / "asks-before-1218.json"
 ROUND4 = Path.home() / "Desktop" / "dealectric" / "growth" / "outreach" / "2026-11-28-code-asks" / "sent.json"
 FOLLOW_UP_DAYS = 7
 ASK_KINDS = {"code-ask", "follow-up", "match-request"}
@@ -46,7 +48,10 @@ ASK_KINDS = {"code-ask", "follow-up", "match-request"}
 def _codes() -> dict:
     out: dict = {}
     for c in json.load(open(C.ROOT / "src" / "coupons.json"))["codes"]:
-        if c.get("exclusive") and c.get("result") == "works" and not c.get("retired_at"):
+        if c.get("expires") and c["expires"] < C.today():
+            continue
+        ours = c.get("exclusive") or (c.get("publish") and "for Dealectric" in (c.get("source") or ""))
+        if ours and c.get("result") == "works" and not c.get("retired_at"):
             out.setdefault(C.norm(c["brand"]), []).append(c["code"])
     return out
 
@@ -56,14 +61,18 @@ def _asks() -> dict:
     out: dict = {}
 
     def add(brand, day, channel):
-        r = out.setdefault(C.norm(brand), {"first": day, "last": day, "n": 0, "channels": set()})
+        r = out.setdefault(C.norm(brand), {"first": day, "last": day, "days": set(), "channels": set()})
         r["first"], r["last"] = min(r["first"], day), max(r["last"], day)
-        r["n"] += 1
+        r["days"].add(day)                  # the same ask can sit in two records: count it once
+        r["n"] = len(r["days"])
         r["channels"].add(channel)
 
     for line in C.jlines(SENT):
         if line.get("kind") in ASK_KINDS and line.get("brand"):
             add(line["brand"], line["ts"][:10], line.get("channel") or "mail")
+    for brand, days in (C.jload(GMAIL_ASKS, {}) or {}).get("asks", {}).items():
+        for d in days:
+            add(brand, d, "mail")
     facts = ROUND4.parent / "facts.py"
     if facts.exists():
         m = re.search(r"ASKED = \{x\.lower\(\) for x in \((.*?)\)\.split", facts.read_text(), re.S)
@@ -77,13 +86,14 @@ def _asks() -> dict:
             continue
         day = lambda x: str(x.get("date") if isinstance(x, dict) else x)[:10]
         days = [day(v[f]) for f in ("date", "followup_1", "followup_2") if v.get(f)]
-        for d in days:
-            add(brand, d, "mail")
-        r = out[C.norm(brand)]
-        if v.get("reply"):
-            r["reply"] = day(v["reply"])
-            r["last"] = max(r["last"], r["reply"])
-        r["r4"] = v["status"]
+        for one in brand.split(" + "):      # one mail asked for two brands ("Wasserstein + Lectron")
+            for d in days:
+                add(one, d, "mail")
+            r = out[C.norm(one)]
+            if v.get("reply"):
+                r["reply"] = day(v["reply"])
+                r["last"] = max(r["last"], r["reply"])
+            r["r4"] = v["status"]
     return out
 
 
