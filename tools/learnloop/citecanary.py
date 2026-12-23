@@ -103,8 +103,9 @@ def ask_cli(p: dict, model: str, work: Path) -> dict:
         out, err = (e.stdout.decode() if isinstance(e.stdout, bytes) else e.stdout or ""), "timed out after 600 s"
     (job / "events.jsonl").write_text(out)
     res = parse(out, last.read_text() if last.exists() else "")
-    if err and not res["answered"]:
-        res["error"] = err
+    if err and not res["answered"]:   # the CLI's own message is in its event stream; stderr only says it read stdin
+        said = re.findall(r'"message":\s*"((?:[^"\\]|\\.)*)"', out)
+        res["error"] = said[-1] if said else err
     if res["our_urls"]:
         E.footprint("codex-cli", t0, script="tools/learnloop/citecanary.py", run_id="canary", prompt_id=p["id"], prompt=p["prompt"],
                     cited=[u for u in res["our_urls"] if res["cited"]], retrieved=res["our_urls"])
@@ -119,7 +120,10 @@ def run_cli(day: str, c: dict) -> dict:
     work = D.LEARN / "cache" / "canary" / day
     with ThreadPoolExecutor(PARALLEL) as ex:
         res = list(ex.map(lambda p: ask_cli(p, c["model"], work), c["prompts"]))
-    return {"engine": "codex-cli", "model": c["model"], "prompts": {p["id"]: r for p, r in zip(c["prompts"], res)}}
+    out = {"engine": "codex-cli", "model": c["model"], "prompts": {p["id"]: r for p, r in zip(c["prompts"], res)}}
+    if not any(r["answered"] for r in res):   # 12-23: the plan's weekly limit answered nothing and read as a plain zero
+        out["skipped"] = "no prompt answered: " + (next((r["error"] for r in res if r.get("error")), "no reason given"))[:200]
+    return out
 
 
 def pageflow_running() -> bool:
@@ -182,6 +186,13 @@ def line() -> tuple[str, str | None]:
     if not rows:
         last = (load_trend() or [{}])[-1]
         return "not read yet" + (f" ({last['skipped']})" if last.get("skipped") else ""), None
+    newest = load_trend()[-1]
+    if not newest.get("n"):   # never pass an older day off as today's reading
+        why = newest.get("skipped") or "no prompt answered"
+        app = f"; app not read ({newest['app_note'][:80].strip()})" if newest.get("app_note") else ""
+        r = rows[-1]
+        return (f"{newest['day']}: NOT READ ({why}){app}; last reading {r['day']}: in the results for {r['present']} of {r['n']}, "
+                f"linked in {r['cited']}"), None
     t, prev = rows[-1], rows[-8:-1]
     rate = t["present"] / t["n"]
     s = f"{t['day']}: a page of ours in the results for {t['present']} of {t['n']} prompts ({rate:.0%}), linked in {t['cited']} (Codex CLI)"

@@ -266,7 +266,9 @@ def sweep_health(today: str) -> str:
         except Exception:  # noqa: BLE001
             pub = ""
         runs = re.findall(r"daily run (\d{4}-\d\d-\d\d)", pub)
-        if runs and max(runs) >= day:
+        # 12-23: a run can last past midnight (39 h on 12-22), so its publish is dated by the day it STARTED, not ended.
+        started = [t for t, k, _ in marks if k == "start" and t <= ts]
+        if runs and max(runs) >= (pt_day(max(started)) if started else day):
             return f"sweep published {max(runs)} (script exit {code}, finished by the agent)"
         return f"sweep FAILED {day} (exit {code})"
     return "sweep ok" if day == today else f"sweep MISSED (last {day})"
