@@ -141,14 +141,16 @@ Reading the data:
 **Dashboard cache (2026-11-17).** D1's free plan allows 5M rows read a day; it ran out on 2026-11-15 because the sales
 dashboard (artifact TpCiDy6fNvUTHaifH3LyWA, nine live D1 queries, refreshed every 5 minutes while open) re-derived
 the human-click and shopper-view rows from all history in every query, about 136k rows read per refresh. Now:
-`dash_hc` and `dash_hv` hold exactly the `hc` / `hv` rows of those queries; the dashboard's queries read them for days
-before today and compute only today live (about 28k rows per refresh, results checked identical), and the dashboard
-refreshes every 30 minutes (`dash/settings` `updates: 30`). The cron (`refreshDashCache`, `src/dash-cache.js`)
-recomputes yesterday and today every 30 minutes (about 6k rows read a run). Older days stay as cached, so after a
-backfill or rule change that re-judges older clicks or page views, rebuild both tables:
+`dash_hc` (clicks) and `dash_hv` (page views) hold the rows that are people, and `src/dash-cache.js` is the only
+definition of that. The dashboard, the learning loop and the page flow's ledger all read these two tables, today
+included (DLC-473), never `pageviews` or `clicks`. The cron (`refreshDashCache`) recomputes yesterday and today every
+30 minutes; older days stay as cached, so after a rule change or a backfill that re-judges older rows, rebuild:
 
-    wrangler d1 execute dealectric --remote --command "DELETE FROM dash_hc; DELETE FROM dash_hv"
-    # then run the CREATE-free form of the refresh with the window set to the start of logging, or drop the tables
-    # and re-create them from the dashboard's hc / hv definitions (CREATE TABLE dash_hc AS WITH seen ..., hc ... SELECT * FROM hc)
+    node rebuild-dash.mjs 2026-10-28 --select > /tmp/sel.sql   # the changed filter's ids: compare with dash_hc first
+    node rebuild-dash.mjs 2026-10-28 > /tmp/rebuild.sql        # add --views to rebuild dash_hv too
+    npx wrangler d1 execute dealectric --remote --file /tmp/rebuild.sql
 
-If a dashboard query's `hc` / `hv` definition changes, change `src/dash-cache.js` to match and rebuild.
+**Which clicks are people (2026-12-23, DLC-455).** Measured against the 38 orders of 11-15..12-23 that name a click:
+the filter keeps 35 (30 before) and drops 113 crawler clicks, 55 of them from one crawler on 12-20. A click from one
+of our pages needs a page view by the same browser on the same network that day; a click with no referrer counts when it
+comes from a US home or mobile network, which is how a phone or desktop app opens a link.
