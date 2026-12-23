@@ -2760,6 +2760,7 @@ def pick_line(c):
         bc = gap_compare(c, p) if c.get("buy_compare") else None
         if not in_stock(p):   # 2026-12-23: 79 pages opened on a sold-out pick's price as if it could be bought
             gone = f'sold out on {store_host(p)} (checked {stock_date(p)})'
+            name = re.sub(r"\s*(?:\(|—|–|,)\s*sold out\b.*$", "", name, flags=re.I) or name   # the row's own "(sold out, read …)"
             hit = alternative(p)
             if hit:   # the researched product that ships now, on the same line when it fits
                 q = hit[0]
@@ -4280,6 +4281,11 @@ def main():
     os.makedirs(os.path.dirname(lm), exist_ok=True)
     lmap = links_map()
     open(lm, "w").write(json.dumps(lmap, indent=1, ensure_ascii=False) + "\n")
+    dead = sorted({f"{g['slug']}: {s}" for g in GAP_PAGES + COMPARISONS for s in
+                   re.findall(r"dealectric\.com/go/([a-z0-9-]+)", json.dumps(g, default=str)) if s not in lmap})
+    if dead:   # 2026-12-23: two pages carried a /go/ link of an Amazon record, which the Worker answers with a 404
+        print(f"WARNING {len(dead)} /go/ links in page text open nothing (an Amazon record takes its amazon.com/dp/ link): "
+              + "; ".join(dead[:20]), file=sys.stderr)
     # Sales dashboard: page, brand and offer records (topic, experiment, hypothesis), copied into D1 by the Worker cron.
     import dashmeta
     # growth/stock/README.md: where each product is written about, for the weekly upkeep's page rewrites
