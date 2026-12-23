@@ -484,40 +484,6 @@ def return_policy(p):
     return pol
 
 
-# DLC-201: src/stock.json was the daily stock read (tools/pricecheck.py --stock-out, run by the cart sweep until 11-29):
-# {"date": ..., "in_stock": {slug: bool}}. Since 11-29 (Barry) the daily catalog upkeep (tools/upkeep) is the only stock
-# read: it updates the record and rewrites every page that mentions the product, where this file flipped only the status
-# line and left the rest of the page contradicting it. The file is frozen at 2026-11-29 and overrides a record only while
-# it is newer than the record's verified date (a product the upkeep has not read since); it can go once none is left.
-try:
-    STOCK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "stock.json"), encoding="utf-8"))
-except FileNotFoundError:
-    STOCK = {"date": "", "in_stock": {}}
-
-
-# DLC-237/240 buy-link pilot: src/buycompare.json holds, for pilot products only, other sellers' prices read the same day
-# (tools/buycheck.py -> tools/buycompare.py): {"products": {slug: {"date", "sellers": [[name, price], ...]}}}. Amazon
-# prices are not in it (tools/amzprice.py keeps those, src/amazon_prices.json). Pages opt in with the record flag "buy_compare".
-try:
-    BUYCOMPARE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "buycompare.json"), encoding="utf-8"))
-except FileNotFoundError:
-    BUYCOMPARE = {"products": {}}
-
-
-# Barry 11-13: the A/B-treated gap pages ("all_links") read their own seller prices, refreshed on their own schedule, so
-# the DLC-250 pilot's src/buycompare.json stays as its reading needs it. Written by tools/buycompare.py --file.
-try:
-    BUYCOMPARE_AB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "buycompare_ab.json"), encoding="utf-8"))
-except FileNotFoundError:
-    BUYCOMPARE_AB = {"products": {}}
-
-
-def bc_after(p, after):
-    """Cart total through our link when the brand runs a store-wide cart offer that stacks with the code (buycompare.json
-    "cart"; UGREEN's "Spend $79+, Save $8", 2026-11-11), so both sides of the comparison are what the cart charges."""
-    return ((BUYCOMPARE["products"].get(p["slug"]) or {}).get("cart") or {}).get("ours", after)
-
-
 # DLC-320 (Barry 2026-11-18: "prioritize our code when it is the lowest price; when our code does not have the edge, find
 # the best offer and use our associate link to link it"). src/bestoffer.json is the per-product check behind that rule:
 #   {"products": {slug: {"date": day of the check, "asin": the same item's Amazon listing (exact model and contents, new,
@@ -525,8 +491,7 @@ def bc_after(p, after):
 #                         item read that day (Amazon, retailers, "<store host> without the link"),
 #                        "beaten": [name, price] the cheapest same-item seller we hold no program with, when it was below
 #                         our link's price that day}}}
-# A product listed there takes its comparison from this file alone (the older buycompare*.json / pricecheck.json entries
-# for it are ignored). Three outcomes: Amazon is the cheaper seller we can link -> amazon_lead(), the page's first buy link
+# Three outcomes: Amazon is the cheaper seller we can link -> amazon_lead(), the page's first buy link
 # is the tagged Amazon link and ours is the second option; ours is the lowest -> best_sellers(), the "Lowest of N sellers
 # checked <date>" line; a seller we cannot link is cheaper ("beaten") -> neither, the page makes no lowest claim; another
 # seller is level with ours ("tie": [name, price], within $1 or 1%) -> the page opens with our code price, no lowest line.
@@ -534,22 +499,13 @@ try:
     BESTOFFER = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bestoffer.json"), encoding="utf-8"))
 except FileNotFoundError:
     BESTOFFER = {"products": {}}
-BESTOFFER_DAYS = 10   # a seller check older than this claims nothing (same window as PRICECHECK_DAYS)
-
-
-def fresh_check(b):
-    """A seller comparison from src/buycompare.json or buycompare_ab.json, or None once it is older than BESTOFFER_DAYS
-    (DLC-275, 2026-12-04: 21 pages still said 'Lowest price checked 2026-11-13' three weeks on; bestoffer.json and
-    pricecheck.json already expired this way)."""
-    if not b or not b.get("date"):
-        return None
-    return b if (datetime.date.today() - datetime.date.fromisoformat(b["date"][:10])).days <= BESTOFFER_DAYS else None
+BESTOFFER_DAYS = 10   # a seller check older than this claims nothing
 
 
 def link_price(p):
-    """What the shopper pays through our link today: the store price less the code that applies, cart offers included."""
+    """What the shopper pays through our link today: the store price less the code that applies."""
     c, _, after, _ = best_offer(p)
-    return bc_after(p, after) if c else p.get("price")
+    return after if c else p.get("price")
 
 
 import unicodedata as _ud
@@ -622,7 +578,7 @@ def second_offer_text(p):
     t = last_test(c, p)
     how = "discount applied in the cart" if applied_by_link(p, c) else f"with code {c['code']} at checkout"
     when = "not yet cart-tested on this product" if borrowed_test(p, c) else f"tested {t['date']}"
-    return f"Or {money(bc_after(p, after))} at {store} through this link, {how} ({when}){pre}"
+    return f"Or {money(after)} at {store} through this link, {how} ({when}){pre}"
 
 
 def best_sellers(p):
@@ -677,39 +633,21 @@ def buy_first(p):
     best-offer check (bestoffer.json) that Amazon does not lead. In DLC-322's 30 where-to-buy chats ChatGPT handed over
     our link when all of that sat in the page's first ~400 characters, and quoted our price with a link to the brand's
     store when it did not. lowest_tail() adds the lowest-of-N sentence only where the check found ours the lowest."""
-    if amazon_lead(p) or buy_compare(p):
+    if amazon_lead(p):
         return False
     c = best_offer(p)[0]   # a checked product opens this way too when another seller is cheaper: it then carries no lowest line
     checked = p["slug"] in BESTOFFER["products"] and in_stock(p) and p.get("price") is not None and not (c and borrowed_test(p, c))
     return p["slug"] in BUY_FIRST or checked
 
 
-def buy_compare(p, short=False):
-    """'$247 through this link, discount applied in Vatrer's cart (tested on this model 2026-11-11); Walmart $299.99,
-    vatrer.com $259.99 without it, checked 2026-11-11' (plain text), or None when the product has no comparison or its
-    discount was not cart-tested on this exact product (DLC-239)."""
-    b = None if p["slug"] in BESTOFFER["products"] else fresh_check(BUYCOMPARE["products"].get(p["slug"]))   # DLC-320: see buy_first()
-    c, _, after, _ = best_offer(p)
-    if not b or not c or not applied_by_link(p, c) or borrowed_test(p, c):
-        return None
-    t = last_test(c, p)
-    after = bc_after(p, after)
-    others = ", ".join(f"{n} {money(x)}" for n, x in b["sellers"])
-    if short:
-        return f"{money(after)} through this link, discount applied (tested {t['date']}); {others}, checked {b['date']}"
-    return (f"{money(after)} through this link, discount applied in {p['brand']}'s cart (tested on this {"kit" if "kit" in p["slug"] else "model"} {t['date']}); "
-            f"{others}, checked {b['date']}")
-
-
 def lowest_parts(p):
     """(price through our link, store, cart-test date, 'Lowest of N sellers checked <date>', [(seller, price), ...]) when
-    our link is the lowest of the sellers checked (src/buycompare.json) and its discount was cart-tested on this exact
+    our link is the lowest of the sellers checked (src/bestoffer.json) and its discount was cart-tested on this exact
     product (DLC-239), else None."""
-    b = best_sellers(p) if p["slug"] in BESTOFFER["products"] else fresh_check(BUYCOMPARE_AB["products"].get(p["slug"]))   # DLC-320
+    b = best_sellers(p)
     c, _, after, _ = best_offer(p)
     if not b or not c or not applied_by_link(p, c) or borrowed_test(p, c):
         return None
-    after = bc_after(p, after)
     if any(x <= after for _, x in b["sellers"]):
         return None
     store = store_host(p)
@@ -719,7 +657,7 @@ def lowest_parts(p):
 
 
 def lowest_compare(p, short=False):
-    """Gap pages (Barry 11-13; product pages keep buy_compare() until the DLC-250 reading): one stated lowest price, then
+    """Gap pages (Barry 11-13): one stated lowest price, then
     the sellers it beat: 'Lowest of 4 sellers checked 2026-11-14: $1,170.40 at bluettipower.com through this link,
     discount applied in the cart (tested on this kit 2026-11-11); Amazon $1,199, Walmart $1,249, bluettipower.com
     without the link $1,232' (plain text). In reading 2 (DLC-208) ChatGPT quoted the store price from the older
@@ -737,25 +675,17 @@ def lowest_compare(p, short=False):
 
 
 def gap_compare(c, p, short=False):
-    """The comparison a gap page shows: Barry's 11-13 lowest-of-sellers form on the A/B-treated pages ("all_links"),
-    the older line on the DLC-250 pilot's own lead pages until that reading is in."""
-    return lowest_compare(p, short) if c.get("all_links") else buy_compare(p, short)
-
-
-def _stock_read(p):
-    """The frozen 11-29 read for this record, when it is newer than the record's own verified date, else None."""
-    v = STOCK["in_stock"].get(p["slug"])
-    return v if v is not None and STOCK["date"] > verified_on(p) else None
+    """The comparison a gap page shows: Barry's 11-13 lowest-of-sellers form, on the pages flagged "all_links"."""
+    return lowest_compare(p, short) if c.get("all_links") else None
 
 
 def in_stock(p):
-    v = _stock_read(p)
-    return p.get("in_stock", True) if v is None else v
+    return p.get("in_stock", True)
 
 
 def stock_date(p):
-    """The date the stock state shown for this record was read: the daily read's, else the record's verified date."""
-    return STOCK["date"] if _stock_read(p) is not None else verified_on(p)
+    """The date the stock state shown for this record was read."""
+    return verified_on(p)
 
 
 def sold_out_alt(p):
@@ -1345,11 +1275,47 @@ def _row_usd(r):
     return float(m.group(1).replace(",", "")) if m else None
 
 
+def bm(brand, model):
+    """Brand and model for a table row, without "Anker SOLIX SOLIX C300" (audit 12-04 r4): see full_name."""
+    return full_name({"brand": brand, "name": model})
+
+
+def full_name(p):
+    if p["name"].lower().startswith(p["brand"].lower()):
+        return p["name"]
+    head, _, last = p["brand"].rpartition(" ")   # "TP-Link Tapo" + "Tapo P400M …" was "TP-Link Tapo Tapo P400M" (audit 12-04)
+    if head and p["name"].lower().startswith(last.lower() + " "):
+        return head + " " + p["name"]
+    return p["brand"] + " " + p["name"]
+
+
+OURS_UNLINKED: list[str] = []   # rows that track a record of ours at another price than the record's (another variant?)
+
+
+def _claim_row(g, r):
+    """A row that tracks one of our own records is our row (2026-12-23: 62 rows of brands whose program had approved us
+    still linked the maker; onboard.py converts a brand's rows once, and pages written later tracked them again). Where
+    the row's price is not the record's, the record may be another variant, so the row stays and the build says so."""
+    p = BY_SLUG.get(r.get("track"))
+    if r.get("slug") or p is None or p.get("program_uncredited") or r.get("program_uncredited"):
+        return
+    if str(p.get("program") or "none").split(":")[0] in ("none", "amazon"):
+        return
+    usd, known = _row_usd(r), [x for x in (p.get("price"), (p.get("deal") or {}).get("auto_total")) if x]
+    if usd is not None and not any(abs(usd - x) <= max(1.0, 0.01 * x) for x in known):
+        OURS_UNLINKED.append(f'{g["slug"]}: {r["track"]} (row ${usd:,.2f}, record {p.get("price")})')
+        return
+    r["slug"] = r.pop("track")
+    r["model"] = full_name({"brand": r.get("brand") or p["brand"], "name": r.get("model") or p["name"]})
+    r.pop("asin", None)
+
+
 for _g in GAP_PAGES + COMPARISONS:
     if not _g.get("rows"):
         continue
     _keep = []
     for _r in _g["rows"]:
+        _claim_row(_g, _r)
         _rec = TRACK_BY_SLUG.get(_r.get("track")) if not _r.get("slug") else None
         if _rec is not None:
             if _rec.get("no_store"):
@@ -1368,6 +1334,10 @@ for _g in GAP_PAGES + COMPARISONS:
                 _r.pop("asin")
         _keep.append(_r)
     _g["rows"] = _keep
+
+if OURS_UNLINKED:
+    print(f"WARNING {len(OURS_UNLINKED)} rows track a record of ours at another price, so they link the maker and earn nothing; "
+          "point each at the right record as {'slug': ...}: " + "; ".join(OURS_UNLINKED), file=sys.stderr)
 
 # Barry 12-08: a brand we have a program with is never a rival and never an Amazon row: its products get a record of
 # ours (tools/onboard.py BRAND --program P turns its rival records into ours) and the /go/ link, even when Amazon is
@@ -1520,10 +1490,10 @@ def offer_block(p, net, prog, url):
     pick_skip = ""
     if landing(p) == "checkout":
         opens = (f"opens {b}'s official US checkout with the {html.escape(short_name(p))} in the cart"
-                 + ((" and the discount already applied" if buy_compare(p) else f" and code {html.escape(c['code'])} already applied") if c else "") + ", at no extra cost.")
+                 + (f" and code {html.escape(c['code'])} already applied" if c else "") + ", at no extra cost.")
     elif landing(p) == "applied":
         opens = (f"opens the {html.escape(short_name(p))} page on {b}'s official US store with "
-                 + ("the discount" if buy_compare(p) else f"code {html.escape(c['code'])}") + " already applied, "
+                 f"code {html.escape(c['code'])} already applied, "
                  f"at no extra cost: the page shows the store price, and checkout takes the discount off with nothing to type.")
     elif is_amazon(p):
         opens = (f"opens the {html.escape(short_name(p))} listing on Amazon.com at no extra cost." if in_stock(p) else
@@ -1628,11 +1598,6 @@ def offer_block(p, net, prog, url):
                     f'<p><strong>Discount code:</strong> none of the {b} codes we tested applies to this product'
                     + (f' (last cart test {latest_code_date(p["brand"])})' if live_codes(p["brand"]) else f' (last cart test {brand_test_date(p["brand"])})') + '.</p>')
                  + low_line(p))
-    if c and buy_compare(p):   # DLC-243 pilot: the link applies the discount, so no code text for an answer to relay
-        head = f'<h2 style="margin-top:0">{money(after)} through this link, discount applied</h2>'
-        lines = (f'<p><strong>Where to buy:</strong> {html.escape(buy_compare(p))}. Store price {price}{was} at {b}\'s official US store; '
-                 f'the link takes {money(s)} off in {b}\'s cart, with nothing to type at checkout.</p>' + low_line(p))
-        pick_skip = ""
     net_line = (f"Affiliate program: Amazon Associates; tracking cookie: 24 hours. As an Amazon Associate, {SITE['brand']} earns from qualifying purchases."
                 if is_amazon(p) else f"Affiliate network: {net}" + (f"; tracking cookie: {prog['cookie_days']} day{'s' if prog['cookie_days'] != 1 else ''}." if prog.get("cookie_days") else "."))   # was "None days" (audit 12-04 r5)
     return f"""
@@ -1677,7 +1642,7 @@ def buy_first_row(p, url):
 def deal_row(p, url):
     """W3 "deal row first" (src/focus.py DEAL_ROW): buy link, code, price after it and the cart test date in one line
     under the product name, in the shape of the list-page rows that earned ChatGPT's /go/ links. Empty elsewhere."""
-    if p["slug"] not in DEAL_ROW or buy_compare(p) or amazon_lead(p) or (p["slug"] in BESTOFFER["products"] and buy_first(p)):
+    if p["slug"] not in DEAL_ROW or amazon_lead(p) or (p["slug"] in BESTOFFER["products"] and buy_first(p)):
         return ""
     b, link = html.escape(p["brand"]), html.escape(url)
     c, _, after, date = best_offer(p)
@@ -1715,11 +1680,7 @@ def where_to_buy(p, url):
                   else html.escape(second_offer_text(p)) + ".")
         return (f'\n<p class="lead"><strong>Where to buy the {name}:</strong> {html.escape(amazon_lead_text(p))}: '
                 f'<a href="{al["url"]}" rel="sponsored nofollow noopener">{al["url"]}</a>. {second}</p>')
-    bc = buy_compare(p)
-    if not bc:
-        return ""
-    return (f'\n<p class="lead"><strong>Where to buy the {name}:</strong> {html.escape(bc)}: '
-            f'<a href="{url}" rel="sponsored nofollow noopener">{url}</a></p>')
+    return ""
 
 
 def product_page(p):
@@ -1779,9 +1740,6 @@ def product_page(p):
         title = (f"Where to buy the {title_name(p)}: " + (f"{money(a[0])} on Amazon" if a else "on Amazon" if is_amazon(p)
                  else f"{money(after)} with code {c['code']}" if co else f"{money(p['price'])} at {p['brand']}"))
         desc = f"{where_line(p)}. Buy: {url}" + (f" . {lowest_tail(p)}." if lowest_tail(p) else "")
-    elif c and buy_compare(p):   # DLC-241/243 pilot: answer "where to buy <model>", with no code text to relay
-        title = f"Where to buy the {title_name(p)}: {money(bc_after(p, after))} with the discount applied"
-        desc = f"{re.split(r'\s*\(', short_name(p))[0]}: {buy_compare(p)}. Buy: {url}"
     elif not in_stock(p) and not is_amazon(p):   # 2026-12-03: a sold-out product's title and summary no longer sell it "with code"
         title = f"{title_name(p)}: sold out at {p['brand']}"
         desc = (f"{short_name(p)}: sold out at {p['brand']}'s official US store when read on {stock_date(p)}"
@@ -1868,20 +1826,6 @@ def guide_deal_line(slug):
     deal = (f'<strong>{code_word(c)} {html.escape(c["code"])}</strong> saves {money(s)}: {money(after)} after the code; {html.escape(pass_clause(p, c, date))}.{html.escape(perks_text(p, c))}'
             if c else "No discount code applies.")
     return f'{deal} Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
-
-
-def bm(brand, model):
-    """Brand and model for a table row, without "Anker SOLIX SOLIX C300" (audit 12-04 r4): see full_name."""
-    return full_name({"brand": brand, "name": model})
-
-
-def full_name(p):
-    if p["name"].lower().startswith(p["brand"].lower()):
-        return p["name"]
-    head, _, last = p["brand"].rpartition(" ")   # "TP-Link Tapo" + "Tapo P400M …" was "TP-Link Tapo Tapo P400M" (audit 12-04)
-    if head and p["name"].lower().startswith(last.lower() + " "):
-        return head + " " + p["name"]
-    return p["brand"] + " " + p["name"]
 
 
 def product_index_html():
@@ -2728,40 +2672,21 @@ def amazon_row_link(asin):
     return f"https://www.amazon.com/dp/{asin}?tag={LINKS['amazon']['us']['tag']}"
 
 
-# Combo run 2026-11-13 (Barry): src/pricecheck.json holds, for products on pages flagged "price_check", the same-day prices
-# of the sellers checked (tools/combopage.py price): {"products": {slug: {"date", "how", "sellers": [[name, price], ...]}}}.
-# "how" says what our link's price is: "link" (discount applied by the link, cart-tested on this product), "store" (the
-# brand store's own price, which the link opens) or "amazon" (Amazon's price, read by tools/amzprice.py). The line shows
-# only while our link's price is strictly the lowest and the check is at most PRICECHECK_DAYS old.
-try:
-    PRICECHECK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pricecheck.json"), encoding="utf-8"))
-except FileNotFoundError:
-    PRICECHECK = {"products": {}}
-PRICECHECK_DAYS = 10
-
-
 def price_check_data(p):
-    """(our price, how, entry) when the product's price check is fresh and our link's price is strictly the lowest."""
-    b = PRICECHECK["products"].get(p["slug"])
-    if p["slug"] in BESTOFFER["products"]:   # DLC-320: the newer check decides, in the same shape
-        b, c0 = best_sellers(p), best_offer(p)[0]
-        b = b and {**b, "how": "link" if c0 and applied_by_link(p, c0) and not borrowed_test(p, c0) else "store"}
-        if b and b["how"] == "store" and c0:
-            return None   # a code typed at checkout: this block's wording has no form for it (the product page says it, lowest_tail)
-        if b and b["how"] == "store":   # no code: the store's own price is ours, so it is not also a rival
-            b["sellers"] = [s for s in b["sellers"] if not s[0].endswith(" without the link")]
-    if not b or not b.get("sellers") or (datetime.date.today() - datetime.date.fromisoformat(b["date"])).days > PRICECHECK_DAYS:
+    """(our price, how, entry) when the product's best-offer check (src/bestoffer.json) is at most BESTOFFER_DAYS old and
+    our link's price is strictly the lowest. "how": "link" (discount applied by the link, cart-tested on this product) or
+    "store" (the brand store's own price, which the link opens)."""
+    b, c = best_sellers(p), best_offer(p)[0]
+    if not b:
         return None
-    how = b.get("how")
-    if how == "amazon":
-        a = amz_price(p["asin"]) if is_amazon(p) else None
-        ours = a[0] if a and a[2] else None
-    elif how == "link":
-        c, _, after, _ = best_offer(p)
-        ours = bc_after(p, after) if c and applied_by_link(p, c) and not borrowed_test(p, c) else None
-    else:
-        ours = p.get("price")
-    if ours is None or min(x for _, x in b["sellers"]) - ours < max(1.0, 0.01 * ours):
+    how = "link" if c and applied_by_link(p, c) and not borrowed_test(p, c) else "store"
+    if how == "store" and c:
+        return None   # a code typed at checkout: this block's wording has no form for it (the product page says it, lowest_tail)
+    b = {**b, "how": how}
+    if how == "store":   # no code: the store's own price is ours, so it is not also a rival
+        b["sellers"] = [s for s in b["sellers"] if not s[0].endswith(" without the link")]
+    ours = link_price(p)
+    if not b["sellers"] or ours is None or min(x for _, x in b["sellers"]) - ours < max(1.0, 0.01 * ours):
         return None
     return ours, how, b
 
@@ -2774,9 +2699,7 @@ def price_check(p, short=False):
         return None
     ours, how, b = d
     others = ", ".join(f"{n} {money(x)}" for n, x in b["sellers"])
-    if how == "amazon":
-        mine = f"Amazon {money(ours)} through this link"
-    elif how == "link":
+    if how == "link":
         c = best_offer(p)[0]
         mine = f"{money(ours)} through this link" + ("" if short else f" (discount applied in {p['brand']}'s cart, tested {last_test(c, p)['date']})")
     else:
@@ -2835,6 +2758,22 @@ def pick_line(c):
             return line + second if len(re.sub(r"<[^>]+>", "", line + second)) <= room else line
         lo = link_offer(p) if in_stock(p) else None
         bc = gap_compare(c, p) if c.get("buy_compare") else None
+        if not in_stock(p):   # 2026-12-23: 79 pages opened on a sold-out pick's price as if it could be bought
+            gone = f'sold out on {store_host(p)} (checked {stock_date(p)})'
+            hit = alternative(p)
+            if hit:   # the researched product that ships now, on the same line when it fits
+                q = hit[0]
+                alt = (f'. In stock instead: {html.escape(short_name(q))}: <a href="{go_link(q)}" '
+                       f'rel="{"sponsored nofollow noopener" if q.get("program") != "none" else "nofollow noopener"}">{go_link(q)}</a>')
+            was = f', {money(p["price"])} when listed' if p.get("price") is not None else ""
+            forms = [f'{gone}{was}', gone]
+            room = 500 - len(f"{c['title']} · {SITE['brand']}") - len(c["h1"]) - len(f"Updated {c.get('updated') or c['published']}") - 4
+            for tail in ([alt] if hit and not hit[1].get("alt_ships") else []) + [""]:
+                for f in forms:
+                    line = f' · {label}: {name}: {f}: {link}{tail}'
+                    if len(re.sub(r"<[^>]+>", "", line)) <= room:
+                        return line
+            return f' · {label}: {name}: {gone}: {link}'
         if pc:
             forms = [html.escape(pc), html.escape(price_check(p, short=True)), html.escape(price_check(p, short=True).split(";")[0])]
         elif bc:

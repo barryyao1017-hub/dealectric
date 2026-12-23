@@ -2,11 +2,7 @@
 """Weekly price and stock check (DLC-9): read every Shopify product record's live price and availability from the
 store's /products/<handle>.js and list what differs from src/products.py. Read-only; it never edits the records.
 
-    python3.12 tools/pricecheck.py [--out growth/codes/<date>-prices.json] [--stock-out src/stock.json] [slug ...]
-
---stock-out (DLC-201; the daily cart sweep runs it) writes {"date", "in_stock": {slug: bool}} for every record it could
-read. build.py lets that read override a record's in_stock, so a sold-out product's /go/ link opens its sold_out_alt
-and switches back by itself the day the store has it again. A record it could not read keeps its products.py value.
+    python3.12 tools/pricecheck.py [--out growth/codes/<date>-prices.json] [slug ...]
 
 The variant is the one the record names (?variant= in its URL, else cart_variant). A record that names none is matched
 to the listing by its name and price (pick_variant, shared with tools/freshapply.py), so a record whose own variant is
@@ -196,11 +192,9 @@ def check(p: dict) -> dict:
 def main(argv: list[str]) -> int:
     args = [a for a in argv if not a.startswith("--")]
     outp = argv[argv.index("--out") + 1] if "--out" in argv else None
-    stockp = argv[argv.index("--stock-out") + 1] if "--stock-out" in argv else None
-    args = [a for a in args if a not in (outp, stockp)]
+    args = [a for a in args if a != outp]
     # DLC-358 (11-26): read one store per thread, each store paced on its own and a store that answers 429 read through r.jina.ai (_product_json), so ~580 records
-    # across ~100 stores finish well inside the sweep's 1500 s; past DEADLINE the rows read so far are written anyway
-    # (the 11-18 to 11-26 runs read one record at a time, timed out every day and left stock.json at 11-18).
+    # across ~100 stores finish well inside the sweep's 1500 s; past DEADLINE the rows read so far are written anyway.
     todo = [p for p in PRODUCTS if not args or p["slug"] in args]
     by_host: dict[str, list[dict]] = {}
     for p in todo:
@@ -225,13 +219,6 @@ def main(argv: list[str]) -> int:
         print(f"deadline: {len(todo) - len(rows)} records not read in {DEADLINE} s", flush=True)
     if outp:
         Path(outp).write_text(json.dumps({"date": _dt.date.today().isoformat(), "rows": rows}, indent=1))
-    if stockp:
-        read = {r["slug"]: r["live_available"] for r in rows if "live_available" in r}
-        # UTC date, like the sweep's own date and VERIFIED comparisons in build.py
-        Path(stockp).write_text(json.dumps({"date": _dt.datetime.now(_dt.timezone.utc).date().isoformat(),
-                                            "in_stock": dict(sorted(read.items()))}, indent=1) + "\n")
-        flips = [f"{r['slug']} {'back in stock' if r['live_available'] else 'sold out'}" for r in rows if r.get("stock_diff")]
-        print(f"stock: {len(read)} read, {len(rows) - len(read)} unread; differs from products.py: {', '.join(flips) or 'none'}")
     return 0
 
 

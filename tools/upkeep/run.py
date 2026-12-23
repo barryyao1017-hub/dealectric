@@ -4,7 +4,7 @@ page that mentions a changed product, keep each sold-out or long-pre-order produ
 commit, deploy and check the links, and write the day's report for the daily update.
 
 Run every day (10:00) by the Claude scheduled task dealectric-weekly-upkeep ("Dealectric daily catalog upkeep"), in a fresh worktree of origin/main,
-after the daily code sweep. It is the only stock read: since 11-29 the sweep no longer writes src/stock.json. By hand:
+after the daily code sweep. It is the only stock read. By hand:
     python3.12 tools/upkeep/run.py [--brands BLUETTI,OSCAL] [--slugs a,b] [--no-push] [--max-research 15]
                                    [--max-pages 60] [--tabs 3]
 --no-push: everything up to and including the local commit; nothing is pushed or deployed (a test run).

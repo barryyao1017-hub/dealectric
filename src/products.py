@@ -114,7 +114,7 @@ PRODUCTS = [
 # ---------------- BASEUS (Awin 38962) ----------------
 {"slug": "baseus-blade-h1-100w-20000mah", "alt": {'slug': 'baseus-blade-hd-laptop-power-bank-amazon', 'checked': '2026-12-23', 'status': 'sold out', 'reason': 'same Blade pack sold on Amazon: 20,000 mAh (74 Wh), 100 W USB-C', 'note': "The winner is the same power bank sold on Amazon, which the rules say wins every rule when it ships sooner: Baseus's own Amazon store has it In Stock with delivery by Dec 8, while baseus.com is sold out with no restock date. The Amazon listing (model PPBLD100HD, the Blade HD) matches the store's Blade H1 on every published figure: 20,000 mAh / 74 Wh, 100 W USB-C, 2× USB-C + 2× USB-A, 60 W input, 451 g, 13.4 × 13.4 cm, and a 100 W cable in the box. The one caveat is that baseus.com prints no model number, so the identity rests on those matching specs rather than a model-number match. Its regula"}, "brand": "Baseus", "program": "awin:baseus_us", "category": "power-bank",
  "name": "Baseus Blade H1 Digital Display Power Bank, 20,000 mAh, 100 W", "model": "Blade H1 (P10021604123-00)",
- "url": "https://www.baseus.com/products/blade-h1-digital-display-power-bank-20000mah-100w", "price": 89.99, "in_stock": False, "list_price": 99.99,
+ "url": "https://www.baseus.com/products/blade-h1-digital-display-power-bank-20000mah-100w", "price": 89.99, "verified": '2026-12-22', "in_stock": False, "list_price": 99.99,
  "specs": [("Capacity", "20,000 mAh (≈74 Wh nominal)"), ("Max output", "100 W (USB-C PD)"), ("Ports", "2× USB-C (in/out), 2× USB-A (out)"),
            ("Max input", "60 W; about 1.5 h to full"), ("Pass-through charging", "Yes"), ("Airline carry-on", "Yes — under 100 Wh"), ("Display", "Digital display"),
            ("Size / weight", "134 × 134 × 18 mm, about 451 g (an image on the page says 1.08 lb, ~490 g)"), ("In the box", "100 W USB-C cable")],
@@ -125,7 +125,7 @@ PRODUCTS = [
 
 {"slug": "baseus-gan5-pro-65w-2c-u", "brand": "Baseus", "program": "awin:baseus_us", "category": "usb-c-charger",
  "name": "Baseus GaN5 Pro 65W Fast Charger, 2× USB-C + USB-A (2-pack)", "model": "GaN5 Pro E0104500",
- "url": "https://www.baseus.com/products/gan5-pro-2-pack-fast-charger-2c-u-65w", "price": 49.99, "list_price": 59.99,
+ "url": "https://www.baseus.com/products/gan5-pro-2-pack-fast-charger-2c-u-65w", "price": 49.99, "verified": '2026-12-22', "list_price": 59.99,
  "specs": [("Total output", "65 W"), ("Ports", "2× USB-C, 1× USB-A"), ("Protocols", "USB PD 3.0, PPS, QC 3.0"), ("GaN", "Yes; 92% efficiency claimed"),
            ("Single-device", "65 W from either USB-C port; 60 W from USB-A"), ("Multi-device", "C1+C2 45 + 20 W; C1+A 45 + 18 W; C2+A 15 W shared; all three: C1 45 W, C2+A 15 W shared"), ("Plug", "Foldable prongs"),
            ("Pack", "Sold as a 2-pack on baseus.com US")],
@@ -136,7 +136,7 @@ PRODUCTS = [
 
 {"slug": "baseus-nomos-5-in-1-140w-qi2", "alt": {'slug': 'cuktech-15-desktop-charging-station-amazon', 'checked': '2026-12-23', 'status': 'sold out', 'reason': 'same 140 W port, 100 W retractable cable, Qi2 pad and display', 'note': "The CUKTECH 15 (TA1406U) wins on rule 1 because it is the only in-stock product found that repeats the Nomos's whole layout: 140 W total, a 140 W USB-C port, a 100 W retractable USB-C cable, a second USB-C, a USB-A, a Qi2 magnetic pad and a display. It adds a 5 W earbuds pad, and CUKTECH rates the magnetic pad at 25 W against the Nomos's 15 W. It is in stock on Amazon at $149.99, the same price as the original and so inside ±25%, and as an Amazon listing it earns. The runner-up, the ESR 100W 6-in-1 we already list ($142.99, in stock, earns via Awin), is a weaker substitute: 100 W total, 65 W t"}, "brand": "Baseus", "program": "awin:baseus_us", "category": "usb-c-charger",
  "name": "Baseus Nomos 5-in-1 Desktop Charger, 140 W + Qi2", "model": "Nomos 5-in-1 (P10170901123-00)",
- "url": "https://www.baseus.com/products/nomos-5-in-1-desktop-charger-qi2-140w", "price": 149.99, "in_stock": False,
+ "url": "https://www.baseus.com/products/nomos-5-in-1-desktop-charger-qi2-140w", "price": 149.99, "verified": '2026-12-22', "in_stock": False,
  "specs": [("Total output", "140 W"), ("Ports", "USB-C 140 W, USB-C, USB-A, retractable USB-C cable (100 W), Qi2 magnetic pad (15 W)"),
            ("Protocols", "USB PD 3.1 (EPR) on the 140 W port"), ("Qi2", "WPC-certified per Baseus (Qi-ID 22121, which the WPC database lists as the Baseus Nomos Power Strip); 15 W on iPhone 13–16, 5 W on other Qi2 phones"),
            ("Power modes", "Three allocation modes; 1–5 devices at once"), ("Power", "Desktop unit with detachable AC cord; LED display")],
@@ -157,7 +157,7 @@ PRODUCTS = [
 
 {"slug": "baseus-usb-c-cable-100w", "brand": "Baseus", "program": "awin:baseus_us", "category": "cable",
  "name": "Baseus USB-C to USB-C Cable, 100 W (1 m / 2 m / 3 m)", "model": "CAWJ020001",
- "url": "https://www.baseus.com/products/usb-c-to-usb-c-cable-100w", "price": 9.99, "list_price": 14.99,
+ "url": "https://www.baseus.com/products/usb-c-to-usb-c-cable-100w", "price": 9.99, "verified": '2026-12-22', "list_price": 14.99,
  "specs": [("Charging rating", "100 W (5 A, e-marked)"), ("Data", "USB 2.0, 480 Mbps"), ("Video", "No DisplayPort Alt Mode"), ("Lengths", "1 m $9.99, 2 m $12.99, 3 m $16.99"),
            ("Build", "Braided nylon, zinc-alloy connectors, 20,000-bend test")],
  "warranty": "18–24 months", "returns": "7-day no-reason return; 30-day defect guarantee",
@@ -178,7 +178,7 @@ PRODUCTS = [
 # ---------------- ESR (Awin 24915) ----------------
 {"slug": "esr-cryoboost-3-in-1-qi2-2-25w-stand", "brand": "ESR", "program": "awin:esr_us", "cart_variant": 69132263129315, "category": "wireless-charger",
  "name": "ESR CryoBoost 3-in-1 Magnetic Charging Station, Qi2.2 25 W", "model": "3-in-1 25W Qi2.2 (US plug, black)",
- "url": "https://www.esrtech.com/products/white-3-in-1-qi2-2-25w-magnetic-charging-station-us-plug?variant=69132263129315", "price": 109.99, "list_price": 129.99,
+ "url": "https://www.esrtech.com/products/white-3-in-1-qi2-2-25w-magnetic-charging-station-us-plug?variant=69132263129315", "price": 109.99, "verified": '2026-12-22', "list_price": 129.99,
  "specs": [("Phone", "Qi2.2 magnetic, 25 W"), ("Watch", "Apple Watch pad"), ("Earbuds", "Qi pad"), ("Cooling", "CryoBoost active fan"), ("Adapter", "50 W, included")],
  "warranty": "12 months; 24 months with free ESR Super User registration", "returns": "30-day money-back",
  "summary": "A three-device stand that charges an iPhone 17 at the full 25 W Qi2.2 rate while actively cooling it, plus an Apple Watch and AirPods.",
@@ -187,7 +187,7 @@ PRODUCTS = [
 
 {"slug": "esr-cyclone-25w-qi2-charging-pad-cryoboost", "lead": 'ships Jan 8, 2027', "brand": "ESR", "program": "awin:esr_us", "cart_variant": 69132271714531, "category": "wireless-charger",
  "name": "ESR Cyclone 25W Magnetic Charging Pad with CryoBoost", "model": "Cyclone 25W (black, 1 set)",
- "url": "https://www.esrtech.com/products/silver-cyclone-wireless-25w-qi2-charging-pad-stand-cryoboost?variant=69132271714531", "price": 46.99, "preorder": 'Jan 14, 2027', "list_price": 49.99,
+ "url": "https://www.esrtech.com/products/silver-cyclone-wireless-25w-qi2-charging-pad-stand-cryoboost?variant=69132271714531", "price": 46.99, "verified": '2026-12-22', "preorder": 'Jan 14, 2027', "list_price": 49.99,
  "specs": [("Phone", "Qi2-certified magnetic, 25 W"), ("Cooling", "CryoBoost active fan (ESR: 11.7°F cooler)"), ("Stand", "Adjustable 0–150°, metal hinge"), ("Adapter", "Not included; 25 W needs a 35 W or larger USB-C adapter")],
  "warranty": "12 months; 24 months with Super User registration", "returns": "30-day money-back",
  "summary": "A single 25 W Qi2 magnetic charger with a cooling fan and a fold-out stand: the full 25 W for an iPhone 17 for the price of a basic pad plus a fan.",
@@ -199,7 +199,7 @@ PRODUCTS = [
 
 {"slug": "esr-100w-6-in-1-magsafe-cryoboost-station", "brand": "ESR", "program": "awin:esr_us", "cart_variant": 69132238913763, "category": "usb-c-charger",
  "name": "ESR 100W 6-in-1 Charging Station with MagSafe + CryoBoost", "model": "6-in-1 100W (US plug)",
- "url": "https://www.esrtech.com/products/100w-6-in-1-charging-station-with-magsafe-cryoboost?variant=69132238913763", "price": 142.99, "list_price": 179.99,
+ "url": "https://www.esrtech.com/products/100w-6-in-1-charging-station-with-magsafe-cryoboost?variant=69132238913763", "price": 142.99, "verified": '2026-12-22', "list_price": 179.99,
  "specs": [("Total output", "100 W GaN"), ("Wired ports", "2× USB-C, 1× USB-A; one USB-C 100 W with the pads idle, 65 W while they charge"), ("Wireless", "Apple-certified MagSafe pad, Apple Watch charger, AirPods pad"), ("Cooling", "CryoBoost"), ("Form", "Desktop station, US plug")],
  "warranty": "12 months; 24 months with Super User registration", "returns": "30-day money-back",
  "summary": "A desk station combining a 100 W GaN charger with Apple-certified MagSafe, Watch and AirPods pads under one plug.",
@@ -208,7 +208,7 @@ PRODUCTS = [
 
 {"slug": "esr-halolock-15w-wireless-car-charger-cryoboost", "brand": "ESR", "program": "awin:esr_us", "cart_variant": 69132263260387, "category": "wireless-charger",
  "name": "ESR HaloLock 15W Wireless Car Charger with CryoBoost", "model": "15W car charger (black)",
- "url": "https://www.esrtech.com/products/15w-wireless-car-charger-with-cryoboost-halolock?variant=69132263260387", "price": 39.99, "list_price": 59.99,
+ "url": "https://www.esrtech.com/products/15w-wireless-car-charger-with-cryoboost-halolock?variant=69132263260387", "price": 39.99, "verified": '2026-12-22', "list_price": 59.99,
  "specs": [("Wireless", "Magnetic (MagSafe-compatible), 15 W"), ("Cooling", "CryoBoost fan, ~7.6 °C cooler claimed"), ("Qi2 certification", "WPC Qi2, Qi-ID 21376 (certificate shown on the page)"), ("Mount", "Air-vent clamp or dashboard (3M adhesive)")],
  "warranty": "12 months; 24 months with Super User registration", "returns": "30-day money-back",
  "summary": "A magnetic 15 W car mount with a built-in fan to stop the phone throttling while it navigates and charges.",
@@ -220,7 +220,7 @@ PRODUCTS = [
 
 {"slug": "esr-qi2-mini-wireless-charger-15w", "brand": "ESR", "program": "awin:esr_us", "cart_variant": 69132242714851, "category": "wireless-charger",
  "name": "ESR Magnetic Charging Pad, 15 W (formerly Qi2 Mini)", "model": "Magnetic Charging Pad 15W (silver)",
- "url": "https://www.esrtech.com/products/15w-mini-wireless-charger-sliver-2-set?variant=69132242714851", "price": 19.99, "list_price": 29.99,
+ "url": "https://www.esrtech.com/products/15w-mini-wireless-charger-sliver-2-set?variant=69132242714851", "price": 19.99, "verified": '2026-12-22', "list_price": 29.99,
  "specs": [("Wireless", "Magnetic (MagSafe-style), 15 W"), ("Works with", "iPhone 13 or later per the page text (its compatibility chart says iPhone 12 or later, except iPhone 16 models); Galaxy S25 / S26 with a magnetic case"), ("Cable", "Braided nylon, 5 ft, reinforced base"), ("Adapter", "Not stated whether included")],
  "warranty": "12 months; 24 months with Super User registration", "returns": "30-day money-back",
  "summary": "A basic magnetic 15 W puck at a low price, for a bedside or desk top-up.",
@@ -230,7 +230,7 @@ PRODUCTS = [
 # ---------------- TENERGY (CJ 1826017) ----------------
 {"slug": "tenergy-tn480u-8-bay-nimh-charger", "brand": "Tenergy", "program": "cj:tenergy", "category": "battery-charger",
  "name": "Tenergy TN480U 8-Bay NiMH AA/AAA Charger with LCD, USB-C input", "model": "TN480U (P/N 01480)",
- "url": "https://power.tenergy.com/tenergy-tn480u-8-bay-nimh-battery-lcd-display-fast-charger-micro-usb-type-c-input/", "price": 23.99,
+ "url": "https://power.tenergy.com/tenergy-tn480u-8-bay-nimh-battery-lcd-display-fast-charger-micro-usb-type-c-input/", "price": 23.99, "verified": '2026-12-22',
  "specs": [("Bays", "8 (AA or AAA, mixed)"), ("Charge current", "500 mA per AA, 250 mA per AAA"), ("Input", "5 V 2 A via USB-C or Micro-USB (adapter not included)"),
            ("Termination", "Negative delta-V with bad-cell detection"), ("Display", "Per-slot LCD"), ("Size / weight", "137 × 100 × 26 mm, 145 g"), ("Cert", "FCC, CE, CEC")],
  "warranty": "12 months", "returns": "30 days; new, in the original box, with an RMA number; buyer pays return shipping",
@@ -301,7 +301,7 @@ PRODUCTS = [
  "name": "BLUETTI AC200L Portable Power Station", "model": "AC200L",
  # DLC-305 (2026-11-18): BLUETTI removed the remaining-stock page /products/ac200l (it 302/301s here) and its variant
  # 44449450852571 (/variants/<id> is a 404). This is the main AC200L listing: one variant, $899, marked Discontinued and
- # not available in the store's product JSON, so the record is sold out until a read says otherwise (src/stock.json).
+ # not available in the store's product JSON, so the record is sold out until a read says otherwise.
  "url": "https://www.bluettipower.com/products/ac200l-portable-power-station", "price": 899, "in_stock": False, "verified": '2026-12-22',
  # DLC-71 (2026-10-28): the old page rendered no buy button, so /go/ opens BLUETTI's cart permalink for this variant instead
  # (build.py buy_url); tools/linkcheck.py and tools/pricecheck.py read this variant's availability.
@@ -680,7 +680,7 @@ PRODUCTS = [
 # page's canonical URL) and the record states that colour. No CJ coupon links for Marshall, so no codes.
 {"slug": "marshall-major-v", "brand": "Marshall", "program": "cj:marshall", "category": "headphones",
  "name": "Marshall Major V Wireless On-Ear Headphones", "model": "Major V (Black, pid 1006832)",
- "url": "https://www.marshall.com/us/en/product/major-v?pid=1006832", "price": 79.99,
+ "url": "https://www.marshall.com/us/en/product/major-v?pid=1006832", "price": 79.99, "verified": '2026-12-22',
  "specs": [("Type", "On-ear, foldable; no ANC"), ("Battery", "100+ h wireless; 15 min charge = 15 h; 3 h full charge"), ("Bluetooth", "5.3, multipoint; LE Audio-ready; 10 m range"),
            ("Codecs", "SBC, AAC, LC3"), ("ANC", "None"), ("Drivers", "40 mm dynamic, 32 Ω, 20–20,000 Hz"),
            ("Charging", "USB-C cable, or a wireless charging pad (pad not included)"), ("Wired", "3.5 mm input/output; cable included"),
@@ -709,7 +709,7 @@ PRODUCTS = [
 
 {"slug": "marshall-minor-iv", "brand": "Marshall", "program": "cj:marshall", "category": "earbuds",
  "name": "Marshall Minor IV True Wireless Earbuds", "model": "Minor IV (Black, pid 1006653)",
- "url": "https://www.marshall.com/us/en/product/minor-iv?pid=1006653", "price": 79.99,
+ "url": "https://www.marshall.com/us/en/product/minor-iv?pid=1006653", "price": 79.99, "verified": '2026-12-22',
  "specs": [("Design", "In-ear true wireless; no ANC"), ("Battery", "7 h, 30+ h with case; 15 min charge = 3 h"), ("Bluetooth", "Multipoint; 2 devices at once, remembers 8; LE Audio-ready; version not published"),
            ("Codecs", "Not published"), ("ANC", "None"), ("Driver", "12 mm dynamic; 32 Ω, 20–20,000 Hz"),
            ("Case charging", "USB-C, 2 h for the case; wireless charging; buds refill in 1.1 h"), ("Water", "IPX4 (earbuds)"),
@@ -727,7 +727,7 @@ PRODUCTS = [
 
 {"slug": "marshall-emberton-iii", "brand": "Marshall", "program": "cj:marshall", "category": "speaker",
  "name": "Marshall Emberton III Portable Bluetooth Speaker", "model": "Emberton III (Black and Brass, pid 1006884)",
- "url": "https://www.marshall.com/us/en/product/emberton-iii?pid=1006884", "price": 119.99,
+ "url": "https://www.marshall.com/us/en/product/emberton-iii?pid=1006884", "price": 119.99, "verified": '2026-12-22',
  "specs": [("Playtime", "32+ h; 20 min charge = 6 h; 2 h full charge"), ("Water", "IP67 (1 m for 30 min), dustproof"), ("Bluetooth", "5.3, multipoint; LE Audio-ready; up to 100 m in free field"),
            ("Drivers", "2-inch 10 W full-range; 2 passive radiators; 2 × 38 W class D amplifier"), ("Sound", "Stereo, True Stereophonic 360°; 65–20,000 Hz; 90 dB SPL max at 1 m"),
            ("Charging", "USB-C"), ("Weight", "0.67 kg; 160 × 68 × 76.9 mm"),
@@ -1332,7 +1332,7 @@ PRODUCTS = [
 
 {"slug": "tessan-voyager-205-universal-travel-adapter", "brand": "TESSAN", "program": "awin:tessan", "category": "travel-adapter",
  "name": "TESSAN Voyager 205 Universal Travel Adapter, 205 W GaN", "model": "Voyager 205 (TS-WTA13-BK-C)",
- "url": "https://tessan.com/products/voyager-205?variant=53715541229880", "price": 119.0, "list_price": 128.0,
+ "url": "https://tessan.com/products/voyager-205?variant=53715541229880", "price": 119.0, "verified": '2026-12-22', "list_price": 128.0,
  "specs": [("Total USB output", "205 W GaN (TESSAN: the most powerful travel adapter sold)"), ("Plugs", "Universal: Type A, C, G and I, 150+ countries"), ("Weight", "About 1 kg shipping weight; TESSAN does not list the net weight"), ("Voltage conversion", "None: a plug adapter for 100–250 V devices")],
  "warranty": "12–24 months depending on the product (TESSAN warranty page)", "returns": "7 days from delivery, unused, in original packaging (TESSAN FAQ)",
  "summary": "The only universal travel adapter that advertises laptop-class 205 W of GaN charging, for the traveller who carries a 16-inch MacBook Pro and a bag of USB-C gear.",
@@ -1350,7 +1350,7 @@ PRODUCTS = [
 
 {"slug": "tessan-250w-voltage-converter-travel-adapter-tc03", "deal": {'name': '5% OFF over $39.00 NEW', 'auto_total': 38.95, 'seen': '2026-12-06', 'first_order': True}, "brand": "TESSAN", "program": "awin:tessan", "category": "travel-adapter",
  "name": "TESSAN 250W Voltage Converter with Universal Travel Adapter (TC03)", "model": "TC03 (TS-TC03US00-GR)",
- "url": "https://tessan.com/products/250w-voltage-converter-with-universal-travel-adapter-tc03", "price": 40.99,
+ "url": "https://tessan.com/products/250w-voltage-converter-with-universal-travel-adapter-tc03", "price": 40.99, "verified": '2026-12-22',
  "specs": [("Conversion", "220–230 V AC in, 110 V AC out, 250 W max"), ("Outlets", "2 AC outlets"), ("USB", "2 USB-C (one PD) + 2 USB-A"), ("Plugs", "Universal Type A, C, G, I")],
  "warranty": "12–24 months depending on the product (TESSAN warranty page)", "returns": "7 days from delivery, unused, in original packaging (TESSAN FAQ)",
  "summary": "A step-down converter and universal plug adapter in one box, for the few single-voltage 110 V gadgets under 250 W that travellers still carry.",
@@ -1368,7 +1368,7 @@ PRODUCTS = [
 
 {"slug": "petcube-bites-2-lite", "brand": "Petcube", "program": "awin:petcube", "category": "pet-camera",
  "name": "Petcube Bites 2 Lite Pet Camera with Treat Dispenser", "model": "Bites 2 Lite (Bites2LiteUS)",
- "url": "https://petcube.com/store/product/bites-2-lite/", "price": 69.99,
+ "url": "https://petcube.com/store/product/bites-2-lite/", "price": 69.99, "verified": '2026-12-22',
  "specs": [("Video", "1080p, 160° view, 8× digital zoom, night vision"), ("Audio", "Two-way"), ("Treats", "Tossing with adjustable amount and distance; 1.5 lb detachable, dishwasher-safe container; autoplay mode"), ("Wi-Fi", "2.4 GHz only"), ("Size", "5.7 × 3 × 10.6 in"), ("Without a plan", "Live view, talk, treat tossing and the 24/7 vet chat"), ("Petcube Care", "$9.99 a month on the product page (bundles from $5.99): cloud history, daily diary, pet and human alerts")],
  "warranty": "1 year", "returns": "45-day money-back guarantee",
  "summary": "The Petcube Bites 2 Lite costs $69.99 at Petcube's US store (read 2026-12-12) and offers live view, two-way audio and treat tossing without a subscription.",
@@ -1377,7 +1377,7 @@ PRODUCTS = [
 
 {"slug": "petcube-cam-360", "brand": "Petcube", "program": "awin:petcube", "category": "pet-camera",
  "name": "Petcube Cam 360 Pan-Tilt Pet Camera", "model": "Cam 360",
- "url": "https://petcube.com/store/product/cam-360/", "price": 34.99,
+ "url": "https://petcube.com/store/product/cam-360/", "price": 34.99, "verified": '2026-12-22',
  "specs": [("Video", "1080p, 360° pan-tilt, 8× digital zoom, night vision"), ("Audio", "Two-way"), ("Privacy", "Lens-blocking privacy mode and camera-off"), ("Vet", "24/7 online vet chat in the app"), ("Packs", "2-pack $83.99, 3-pack $119.99 on 2026-11-03"), ("Without a plan", "Live view, talk, pan-tilt; no recordings")],
  "warranty": "1 year", "returns": "45-day money-back guarantee",
  "summary": "A $34.99 pan-tilt camera that follows a cat around the room, for owners who want live view and talk-back rather than recordings.",
@@ -1428,7 +1428,7 @@ PRODUCTS = [
 
 {"slug": "mojawa-purra-swim-32gb-bone-conduction", "brand": "MOJAWA", "program": "awin:mojawa", "category": "headphones",
  "name": "MOJAWA Purra Swim Bone Conduction Swimming Headphones, IP68, 32 GB, 15-hour battery", "model": "Purra Swim, black (PS-BK-GL-01)",
- "url": "https://mojawa.com/products/purra-swim-bone-conduction-headphones-best-swimming-headphones?variant=48736539050226", "price": 149.99, "list_price": 169.99,
+ "url": "https://mojawa.com/products/purra-swim-bone-conduction-headphones-best-swimming-headphones?variant=48736539050226", "price": 149.99, "verified": '2026-12-22', "list_price": 169.99,
  "specs": [("Water", "IP68; submersible to 2 m"), ("Storage", "32 GB MP3, about 8,000 songs"), ("Battery", "15 hours (MOJAWA, at 50% volume); magnetic USB charge in 2 hours"), ("Bluetooth", "5.0, for land use"), ("Fit", "Open-ear; earplugs included for the pool")],
  "warranty": "2 years when bought through official channels", "returns": "30-day money-back guarantee",
  "summary": "MOJAWA's swim-first model: the same 32 GB as the Shokz OpenSwim Pro with more than twice the MP3 battery, for $149.99 at MOJAWA (list $169.99, read 2026-12-06), about $30 under Shokz's $179.95 street price.",
@@ -1590,7 +1590,7 @@ PRODUCTS = [
 
 {"slug": "anker-prime-160w-3-port-a2687", "brand": "Anker", "program": "impact:anker", "asin": "B0F9NK4M7Q", "amz_title_ok": "Anker Prime Charger, 160W Max 3-Port GaN", "category": "usb-c-charger",
  "name": "Anker Prime 160W 3-Port GaN Charger with Smart Display", "model": "A2687",
- "url": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan", "official_page": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan", "price": 149.99,
+ "url": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan", "official_page": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan", "price": 149.99, "verified": '2026-12-22',
  "specs": [("Total output", "160 W"), ("Ports", "3× USB-C, each up to 140 W alone; no USB-A"), ("Size / weight", "65 × 52 × 35 mm, 220 g"),
            ("Display / app", "Yes; Bluetooth app with charging modes"), ("In the box", "No cable")],
  "warranty": "Anker's warranty for the listing", "returns": "See Anker's US store for return terms",
@@ -1616,7 +1616,7 @@ PRODUCTS = [
 # ---------------- x21 gap-mining batch (2026-11-05, DLC-168): mini projector, Bluetooth CD player, iPhone wallet, women's fitness tracker ----------------
 {"slug": "xgimi-mogo-4", "brand": "XGIMI", "program": "cj:xgimi", "asin": "B0F3CBV5HP", "category": "projector",
  "name": "XGIMI MoGo 4 Portable Projector, 1080p, Google TV, built-in battery", "model": "MoGo 4",
- "url": "https://us.xgimi.com/products/mogo-4?variant=41975693115440", "official_page": "https://us.xgimi.com/products/mogo-4", "price": 479.0,
+ "url": "https://us.xgimi.com/products/mogo-4?variant=41975693115440", "official_page": "https://us.xgimi.com/products/mogo-4", "price": 479.0, "verified": '2026-12-22',
  "specs": [("Resolution", "1080p native"), ("Brightness", "450 ISO lumens (XGIMI); no independent measurement found"),
            ("Streaming", "Google TV with licensed Netflix"), ("Battery", "Built in, about 2.5 h (XGIMI)"), ("Stand", "360° adjustable")],
  "warranty": "Per XGIMI; see the listing", "returns": "Per XGIMI's US store policy",
@@ -1889,7 +1889,7 @@ PRODUCTS = [
  "model": 'StormBox Micro 3',
  "url": 'https://tribit.com/products/tribit-stormbox-micro-3-portable-speaker',
  "official_page": 'https://www.tribit.com/products/tribit-stormbox-micro-3-portable-speaker',
- "price": 64.99,
+ "price": 64.99, "verified": '2026-12-22',
  "specs": [('Output', '13 W, mono'), ('Battery (claimed)', 'Up to 24 h at 50% volume; 15-minute charge gives about 3 h'), ('Mount', 'Stretch strap wraps a headrest post, grab handle or bag strap; magnets in the feet hold to steel'), ('Calls', 'Built-in mic; voice assistant button'), ('Bluetooth', '6.0, connects to two phones at once'), ('Water and dust', 'IP68'), ('Size and weight', '4.4 × 4.3 × 1.8 in, 11.7 oz (331 g)'), ('Extras', 'USB-C power-bank output to top up a phone')],
  "warranty": 'Tribit limited warranty; register the speaker on tribit.com for the current term',
  "returns": 'Tribit.com 30-day returns (request within 30 days of delivery)',
@@ -7773,7 +7773,7 @@ PRODUCTS = [
  "model": 'DELTA 3 Ultra (EFDELTA3U-US)',
  "url": 'https://us.ecoflow.com/products/ecoflow-delta-3-ultra-portable-power-station-3072wh',
  "official_page": 'https://us.ecoflow.com/products/ecoflow-delta-3-ultra-portable-power-station-3072wh',
- "price": 1499.0,
+ "price": 1499.0, "verified": '2026-12-22',
  "specs": [('Capacity', '3,072 Wh LFP'), ('AC output', '3,600 W continuous, 7,200 W surge'), ('X-Boost', 'Up to 4,600 W'), ('Wall charging', '0–80% in 89 min'), ('Charging methods', '4 (wall, generator and others)'), ('UPS switchover', '10 ms auto-switch'), ('Noise', '≤25 dB at 600 W'), ('Home connection', 'Manual transfer switch or inlet box')],
  "warranty": 'Up to 5 years: 3-year standard plus 2 years with EcoFlow app registration (https://us.ecoflow.com/products/ecoflow-delta-3-ultra-portable-power-station-3072wh)',
  "returns": "Sold by EcoFlow on its US store (us.ecoflow.com); returns follow EcoFlow's store policy for the item",
@@ -7841,7 +7841,7 @@ PRODUCTS = [
  "model": 'TITAN 5000 Plus',
  "url": 'https://us.ecoflow.com/products/ecoflow-titan-5000-plus',
  "official_page": 'https://us.ecoflow.com/products/ecoflow-titan-5000-plus',
- "price": 3699.0, "preorder": 'mid-February 2027',
+ "price": 3699.0, "verified": '2026-12-22', "preorder": 'mid-February 2027',
  "specs": [('Capacity', '5 kWh (5,017.6 Wh), LFP'), ('AC output', '7,200 W at 120V/240V, 60 Hz (up to 10 kW with PV input)'), ('Solar input', '4 kW × 2, 40-450V, 16 A (8,000 W total)'), ('AC charging input', '10 kW max (5P8); 1,800 W (CP20)'), ('Outlets on unit', 'NEMA 5-20R × 2; NEMA L14-50R × 1'), ('Expansion', 'Up to 30 kWh (main unit + 5 TITAN 5kWh batteries)'), ('UPS switchover', '≤20 ms'), ('Weight / size', '121.3 lb (55 kg); 623 × 336 × 428 mm'), ('Noise', '<39 dB (25°C, 1 m, 5,000 W load)'), ('Rating / temperature', 'IP20 (indoor); charging 32°F to 113°F, discharging 14°F to 113°F')],
  "warranty": '5 years (EcoFlow US spec page, https://www.ecoflow.com/us/ecoflow-titan-series/specs, read 2026-11-15)',
  "returns": "Sold by EcoFlow on its US store (us.ecoflow.com); returns follow EcoFlow's store policy for the item",
@@ -17297,7 +17297,7 @@ PRODUCTS = [
              "Amazon carries several near-identical C1000 Gen 2 listings (with a bag, a 200 W or 400 W panel, or the alternator charger); this is the bare unit."]},
 {"slug": "ecoflow-delta-3-1024wh", "brand": "EcoFlow", "program": 'impact:ecoflow', "category": "power-station",
  "name": "EcoFlow DELTA 3 Portable Power Station, 1,024 Wh LiFePO4, 1,800 W", "model": "DELTA 3 (EF-DL-H10-3)",
- "url": 'https://us.ecoflow.com/products/delta-3-portable-power-station', "official_page": "https://us.ecoflow.com/products/delta-3-portable-power-station", "price": 629.0, "preorder": 'no date given',
+ "url": 'https://us.ecoflow.com/products/delta-3-portable-power-station', "official_page": "https://us.ecoflow.com/products/delta-3-portable-power-station", "price": 629.0, "verified": '2026-12-22', "preorder": 'no date given',
  "specs": [("Capacity", "1,024 Wh (51.2 V, 20 Ah); expandable to 5 kWh through the XT150 port with the DELTA 3, DELTA Pro 3, DELTA 2, DELTA 2 Max or DELTA Max extra battery"),
            ("Chemistry", "LiFePO4; 80%+ capacity after 4,000 cycles; battery pack rated IP65"),
            ("AC output", "6× 120 V pure sine outlets, 1,800 W continuous, 3,600 W surge; X-Boost runs devices rated up to 2,200 W (EcoFlow's US page; the manual's table says 2,600 W)"),
@@ -17318,7 +17318,7 @@ PRODUCTS = [
 
 {"slug": "ecoflow-delta-3-plus-1024wh", "brand": "EcoFlow", "program": 'impact:ecoflow', "category": "power-station",
  "name": "EcoFlow DELTA 3 Plus Portable Power Station, 1,024 Wh LiFePO4, 1,800 W", "model": "DELTA 3 Plus (EF-DL-H10-4)",
- "url": 'https://us.ecoflow.com/products/delta-3-plus-portable-power-station', "official_page": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station", "price": 719.0, "in_stock": False,
+ "url": 'https://us.ecoflow.com/products/delta-3-plus-portable-power-station', "official_page": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station", "price": 719.0, "verified": '2026-12-22', "in_stock": False,
  "specs": [("Capacity", "1,024 Wh (51.2 V, 20 Ah); expandable to 5 kWh through the XT150 port with the DELTA 3, DELTA Pro 3, DELTA 2, DELTA 2 Max or DELTA Max extra battery"),
            ("Chemistry", "LiFePO4; 80%+ capacity after 4,000 cycles; battery pack rated IP65"),
            ("AC output", "6× 120 V pure sine outlets, 1,800 W continuous, 3,600 W surge; X-Boost runs devices rated up to 2,200 W (EcoFlow's US page; the manual's table says 2,600 W)"),

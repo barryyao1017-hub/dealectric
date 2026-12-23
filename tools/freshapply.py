@@ -190,22 +190,6 @@ def apply(out: dict, reads: dict, day: str, rv: dict, skip: set) -> None:
             b2 = b2.replace(f'"price": {new_price}', f'"price": {new_price}, "verified": "{day}"', 1)
         s = s[:i] + b2 + s[j:]
     pp.write_text(s)
-    # 2a. stock: the daily read takes the first available variant, so on a listing with several variants a record whose own
-    # variant is sold out reads "in stock". Where the variants were re-read, use the variant that is this record; where
-    # that variant can't be singled out, drop the read and keep the record's own in_stock.
-    sp = src / "stock.json"
-    if sp.exists():
-        st = json.loads(sp.read_text())
-        for slug, rv_ in RECVAR.items():
-            p = BY_SLUG.get(slug)
-            if p is None or slug not in st["in_stock"] or len(rv_.get("variants", [])) < 2:
-                continue
-            v, _ = pick_variant(p["name"], rv_["variants"], p.get("price"))
-            if v is None:
-                st["in_stock"].pop(slug)
-            else:
-                st["in_stock"][slug] = bool(v.get("available"))
-        sp.write_text(json.dumps(st, indent=1) + "\n")
     # 2. read dates for every price read (build.py uses one only where it matches the record)
     (src / "price_reads.json").write_text(json.dumps({"date": day, "prices": dict(sorted(reads.items()))}, indent=1) + "\n")
     # 3. rival rows: src/rival_reads.json {"date", "cells": {"<page>|<maker url>": {"from": old cell, "to": new cell}}};

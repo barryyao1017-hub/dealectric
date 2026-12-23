@@ -6,7 +6,7 @@ Barry, 2026-11-27: the ALLPOWERS/BLUETTI stock fix (DLC-358, 2026-11-26) as a ro
 things true on every page: each product's stock state, ship date and price; everything a page says that depends on
 them; and, for a product shoppers can't get soon, one researched alternative that ships now.
 
-Barry, 2026-11-29: daily, and the only stock read. The sweep's separate stock read (DLC-201's `src/stock.json`) flipped
+Barry, 2026-11-29: daily, and the only stock read. The sweep's old separate stock read (gone since 12-23) flipped
 a product's status line overnight but left the rest of its pages saying the opposite (the SP033 panel read "Sold out"
 under an intro and a caveat that still said it ships now), and it never saw ship dates. So the upkeep runs every day
 and every stock, ship-date or price change goes through the whole-page rewrite. The sweep keeps the cart code tests,
@@ -86,8 +86,5 @@ fails leaves the pages as they were; the next day's run reads everything again, 
   records the token use of each run.
 - Research and page rewrites need the `claude` CLI signed in on this Mac. When it isn't, the run still reads and
   updates records and lists everything else as pending.
-- The daily stock read (`tools/pricecheck.py --stock-out`, DLC-201's flip) is off since 11-29. `src/stock.json` is
-  frozen at that date and overrides a record only while it is newer than the record's verified date, i.e. for a
-  product the upkeep has not read since; once none is left it can be deleted with its code in `build.py`.
 - Daily cost: after the first runs, a day's research is only the products that newly sold out or slipped past 14 days
   (cap 15) and the page rewrites only the pages of products that changed (cap 60).

@@ -172,7 +172,11 @@ def apply(products: list[dict], statuses: dict, reads: dict, today: str | None =
             new = _set_deal(new, ad[0])
             changes.append({"slug": p["slug"], "field": "automatic discount", "old": ad[1], "new": ad[2]})
         if price is not None or s["status"] == "sold":
-            new = re.sub(r'"verified": [\'"][\d-]+[\'"]', f'"verified": {today!r}', new, count=1)
+            # 12-23: 25 records had no "verified" key, so this wrote nothing and their pages kept November dates
+            if re.search(r'"verified": [\'"][\d-]+[\'"]', new):
+                new = re.sub(r'"verified": [\'"][\d-]+[\'"]', f'"verified": {today!r}', new, count=1)
+            elif '"price": ' in new:
+                new = _set(new, "verified", today)
         # the managed caveat: exactly one per record, first in the list. Read what the record's text holds (not the
         # parsed p, which can lag the text), drop every earlier copy and put today's first, so a second call on the same
         # record (a rerun, or a duplicate slug before build.py refused them) replaces rather than appends.
