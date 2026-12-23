@@ -51,7 +51,7 @@ latest version of each family is used.
 - **Codex out of usage:** after a usage-limit reply from Codex, `~/.config/dealectric-worker/codex-out.json` makes jobs
   skip Codex for 1 hour. Delete the file to retry sooner.
 - **Claude held back:**
-  - The master runs `worker.py hold-claude` when its weekly usage is at 75% or more. Claude then takes no worker jobs,
+  - The master runs `worker.py hold-claude` when its weekly usage is at 95% or more (Barry 12-23; was 75%). Claude then takes no worker jobs,
     so the master keeps its reserve.
   - `release-claude` undoes it.
 - **Job log:** every job is a line in `~/.config/dealectric-worker/jobs.jsonl`.

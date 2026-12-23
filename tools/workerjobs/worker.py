@@ -26,7 +26,7 @@ checkout's root) it is plain subprocess.run, so the paused routines behave exact
 
 Switches (files in ~/.config/dealectric-worker/):
     codex-out.json     Codex is out of usage until its "until"; written on a Codex limit reply, deleted to retry early.
-    claude-hold.json   the master holds Claude back from worker jobs (its weekly usage passed the 75% reserve line).
+    claude-hold.json   the master holds Claude back from worker jobs (its weekly usage passed the 95% reserve line; Barry 12-23, was 75%).
     jobs.jsonl         one line per job: time, label, tier, engine, model, seconds, tokens, outcome.
 
     python3.12 tools/workerjobs/worker.py status          engines, models per tier, switches
