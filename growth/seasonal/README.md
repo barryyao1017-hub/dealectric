@@ -16,7 +16,8 @@ under 1, and are now handled by the same retire rule.
   (anniversary, flash, launch): they get sale lines, never an event page.
 - **brands**: each brand's sale phases, `{id, event, cycle, name, headline, start, end, url, source, seen, first_seen}`.
   A phase's own dates win over the calendar window. A phase with no dates counts as running while it was seen in the last
-  3 days. Phases that ended 60+ days ago leave the file.
+  3 days. A banner that stops printing its dates keeps the ones on file until the end date passes. Phases that ended
+  60+ days ago leave the file.
 - **pages**: the event pages, `slug -> {event, cycle, noun, noun_plural, categories, cluster, created, gate, retired?}`.
   Black Friday 2026's pages are listed with `"legacy": "bfcm"` (rendered by the Black Friday code in `build.py`).
 
@@ -28,7 +29,7 @@ under 1, and are now handled by the same retire rule.
 |---|---|---|
 | CJ | link-search API (`tools/bfcm_offers.cj`) | promotion name, code, start, end |
 | Awin | My Offers in a background Agent Chrome tab (`bfcm_offers.awin`) | the same |
-| Brand store | the store check's Haiku readers record `store_sale` (the sale banner or sale page a US shopper sees) while reading each product, so finding sales costs no extra store visit | name, headline, start, end, url, announced |
+| Brand store | the store check's Haiku readers record `store_sale` (the sale banner or sale page a US shopper sees) while reading each product, so finding sales costs no extra store visit. The newest readings of the last 3 days are used and each sale is dated by the day it was read, so a check that ends after midnight still refreshes them (12-24) | name, headline, start, end, url, announced |
 
 A network promotion counts as a sale phase only when it has **no code** and either names an event or is a short sale
 (45 days or less) with an end date. A code promotion ("Extra 10% off with XMAS10") is a code, not a sale a shopper

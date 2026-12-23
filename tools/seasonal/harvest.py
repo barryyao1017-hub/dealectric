@@ -84,14 +84,22 @@ def from_network(offers: list[dict], day: str, d: dict) -> tuple[list[dict], int
     return out, skipped, codes
 
 
+READS_BACK = 3   # days; the same span an undated sale stays "on" unseen (seasonal.phase_state)
+
+
 def from_store(day: str, d: dict) -> list[dict]:
-    """store_sale fields from the store check's agent reads of the day (growth/stock/<day>/agent-reads.jsonl)."""
+    """store_sale fields from the store check's newest agent reads (growth/stock/<day>/agent-reads.jsonl), at most
+    READS_BACK days old. Each phase carries the day it was read ("seen"), never the harvest's day: a store check that ends
+    after midnight harvests a day later than it read, and on 12-23 that found no reads, so no banner was refreshed and
+    63 undated Christmas sales would have been called ended on December 24 (2026-12-24)."""
     import products as P
     by_slug = {p["slug"]: p for p in P.PRODUCTS}
-    f = ROOT / "growth/stock" / day / "agent-reads.jsonl"
+    days = [S.add_days(day, -n) for n in range(READS_BACK + 1)]
+    read_day = next((x for x in days if (ROOT / "growth/stock" / x / "agent-reads.jsonl").exists()), None)
     out, seen = [], set()
-    if not f.exists():
+    if not read_day:
         return out
+    f = ROOT / "growth/stock" / read_day / "agent-reads.jsonl"
     for line in f.read_text().splitlines():
         try:
             r = json.loads(line)
@@ -105,10 +113,11 @@ def from_store(day: str, d: dict) -> list[dict]:
         if key in seen:
             continue
         seen.add(key)
+        head = re.sub(r"^" + re.escape(ss["name"].strip()) + r"[^\w$%]*", "", (ss.get("headline") or "").strip(), flags=re.I)   # not the name twice
         eid = S.classify(f"{ss.get('name', '')} {ss.get('headline', '')}", d)
-        out.append({"brand": p["brand"], "event": eid, "name": S.clean_name(ss["name"], ss.get("code") or "")[:160], "headline": S.clean_name(ss.get("headline") or "", ss.get("code") or "")[:160],
+        out.append({"brand": p["brand"], "event": eid, "name": S.clean_name(ss["name"], ss.get("code") or "")[:160], "headline": S.clean_name(head, ss.get("code") or "")[:160],
                     "start": ss.get("start") or None, "end": ss.get("end") or None, "url": ss.get("url") or "", "code": ss.get("code") or "",
-                    "source": "store", "announced": bool(ss.get("announced")), "evidence": (ss.get("evidence") or "")[:200]})
+                    "source": "store", "seen": read_day, "announced": bool(ss.get("announced")), "evidence": (ss.get("evidence") or "")[:200]})
     return out
 
 
@@ -157,6 +166,8 @@ def cmd_run(argv) -> int:
             errs.append(f"awin: {e}")
     net, other, codes = from_network(offers, day, d)
     store = from_store(day, d)
+    if not store:
+        errs.append(f"store: no sale banner in the store check's reads of the last {READS_BACK} days, so undated sales will lapse")
     cands = compare(net + store, day, d)
     out = {"day": day, "errors": errs, "offers_read": len(offers), "other_market_skipped": other,
            "store_reads": len(store), "candidates": cands, "codes": codes}
@@ -217,7 +228,11 @@ def cmd_apply(argv) -> int:
         rec = {k: c.get(k) for k in ("id", "event", "cycle", "name", "headline", "start", "end", "url", "code", "source") if c.get(k) not in (None, "")}
         if c.get("announced"):
             rec["announced"] = True
-        rec["seen"] = day
+        # A banner that no longer prints its dates keeps the ones on file; an end date the sale has outlived is dropped.
+        for k in ("start", "end"):
+            if old and old.get(k) and not rec.get(k) and (k == "start" or old[k] >= (c.get("seen") or day)):
+                rec[k] = old[k]
+        rec["seen"] = max(c.get("seen") or day, (old or {}).get("seen") or "")   # the day it was read, never moved back
         rec["first_seen"] = (old or {}).get("first_seen") or day
         if old:
             old.clear()
@@ -230,7 +245,7 @@ def cmd_apply(argv) -> int:
         d["brands"][b] = [p for p in d["brands"][b] if not (p.get("end") and S.days_between(p["end"], day) > 60)]
         if not d["brands"][b]:
             d["brands"].pop(b)
-    d["checked"] = day
+    d["checked"] = max(day, d.get("checked") or "")
     S.save(d)
     print(f"seasonal: {n} phases filed in src/seasonal.json ({len(skip)} skipped by the agent); "
           f"{sum(len(v) for v in d['brands'].values())} phases on file for {len(d['brands'])} brands")
