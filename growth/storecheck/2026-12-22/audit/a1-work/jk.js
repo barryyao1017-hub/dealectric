@@ -1,0 +1,1 @@
+(()=>{const t=document.body.innerText;const out=[];const re=/(Pre-?order|Ships by|ship|Sold out|Out of stock|Notify)/ig;let m;const seen=new Set();while((m=re.exec(t))){const k=Math.floor(m.index/150);if(seen.has(k))continue;seen.add(k);out.push(t.slice(Math.max(0,m.index-200),m.index+150).replace(/\s+/g,' '))}return out.slice(0,25).join('\n---\n')})()

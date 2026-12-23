@@ -1,0 +1,1 @@
+(()=>[...document.querySelectorAll('[data-asin]')].filter(e=>e.dataset.asin).slice(0,10).map(e=>e.dataset.asin+' | '+(e.querySelector('h2')||{innerText:''}).innerText.slice(0,140)+' | '+((e.querySelector('.a-price .a-offscreen')||{textContent:''}).textContent)+' | '+((e.innerText.match(/(Delivery|delivery)[^\n]{0,60}/)||[''])[0])).join('\n'))()

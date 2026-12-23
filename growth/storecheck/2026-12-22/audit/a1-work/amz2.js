@@ -1,0 +1,1 @@
+(()=>{const ids=['corePrice_feature_div','corePriceDisplay_desktop_feature_div','apex_desktop','buybox','tabular-buybox','usedBuySection','newAccordionRow','qualifiedBuybox','exportsBuybox'];return ids.map(i=>{const e=document.getElementById(i);return i+': '+(e?e.innerText.replace(/\s+/g,' ').slice(0,400):'-')}).join('\n')})()

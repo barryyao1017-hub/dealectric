@@ -1,0 +1,1 @@
+(()=>{const t=document.body.innerText.replace(/\n+/g,' | ');const r=[];for(const k of ['Extra Savings','$10 off','$10 OFF','$100+','$250','$600','Save $10','Ends','ends']){const i=t.indexOf(k);r.push(k+' => '+(i<0?'NOT FOUND':t.slice(Math.max(0,i-150),i+150)))}return r.join('\n')})()

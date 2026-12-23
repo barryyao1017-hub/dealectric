@@ -1,0 +1,1 @@
+(()=>{const t=document.body.innerText;const L=t.split('\n').map(s=>s.trim()).filter(Boolean);const re=/(ship|pre-?order|sold ?out|in stock|out of stock|dispatch|deliver|add to cart|buy now|notify|\$\s?\d|unavailable|estimated|arriv)/i;const out=[];L.forEach((l,i)=>{if(re.test(l)&&l.length<300)out.push(l)});return [...new Set(out)].slice(0,80).join('\n')})()

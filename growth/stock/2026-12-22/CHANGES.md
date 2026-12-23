@@ -1522,6 +1522,7 @@ Read 1956 products; 307 record changes; 3 alternatives added, 0 replaced, 2 remo
 ## Mentioned on a page but not in the product list
 
 - Anker SOLIX C300X on [/portable-power-station-with-ac-outlet-measured-output](https://dealectric.com/portable-power-station-with-ac-outlet-measured-output)
+- Birdfy Feeder Metal Espresso (1080p, Sam’s Club bundle) on [/cheaper-bird-feeder-camera-10-clips-no-sun](https://dealectric.com/cheaper-bird-feeder-camera-10-clips-no-sun)
 
 ## Clicks on sold-out products, last 7 days (the cost of keeping the original link)
 

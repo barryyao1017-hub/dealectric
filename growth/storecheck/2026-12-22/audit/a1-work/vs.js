@@ -1,0 +1,1 @@
+(async()=>{const out=[];for(const q of ['N4 Pro S','GPS mount']){const r=await fetch('/search/suggest.json?q='+encodeURIComponent(q)+'&resources[type]=product&resources[limit]=6');const d=await r.json();(d.resources.results.products||[]).forEach(p=>out.push(q+' => '+p.title+' | '+p.url+' | $'+p.price+' | avail '+p.available))}return out.join('\n')})()

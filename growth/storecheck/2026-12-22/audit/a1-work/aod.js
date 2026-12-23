@@ -1,0 +1,4 @@
+(async()=>{const a=document.querySelector('#ASIN').value;const r=await fetch('/gp/product/ajax/aodAjaxMain/ref=dp_aod_ALL_mbc?asin='+a+'&pc=dp&experienceId=aodAjaxMain');const h=await r.text();const d=new DOMParser().parseFromString(h,'text/html');
+const offs=[...d.querySelectorAll('#aod-pinned-offer, #aod-offer')].map(o=>{const g=s=>{const e=o.querySelector(s);return e?e.innerText.replace(/\s+/g,' ').trim():''};return [o.innerText.replace(/\s+/g,' ').slice(0,160),g('#aod-offer-heading'),g('#aod-offer-shipsFrom'),g('#aod-offer-soldBy')].join(' | ')});
+const mb=[...document.querySelectorAll('#dynamic-aod-ingress-box, #olpLinkWidget_feature_div, #usedAccordionRow, #newAccordionRow_0, #newAccordionRow')].map(e=>e.innerText.replace(/\s+/g,' ').slice(0,300));
+return JSON.stringify({offs,mb,price137:[...document.querySelectorAll('.a-price .a-offscreen')].map(e=>e.textContent).slice(0,8)},null,1)})()
