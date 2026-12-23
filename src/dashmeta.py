@@ -14,12 +14,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # One sentence per experiment, from the growth/ write-ups named in each comment.
 H_GAPMINE = "Pages for questions with measured demand and thin coverage (opening = demand x (1 - coverage)) earn assistant landings (growth/gapmine/README.md)."
-H_FUNNEL = "A page aimed at a gap question (few good answers) gets a higher code-and-link rate than one on a saturated question (growth/gap-experiment.md H1-H3)."
-H_QUERY = "A page titled with the query the assistants themselves type gets indexed, ranks top 10 and is cited unprompted (DLC-51, growth/query-pages.md)."
+H_FUNNEL = "A page aimed at a gap question (few good answers) gets a higher code-and-link rate than one on a saturated question."
+H_QUERY = "A page titled with the query the assistants themselves type gets indexed, ranks top 10 and is cited unprompted (DLC-51)."
 H_BRAND_LAUNCH = "A page per newly approved program makes its products citable as soon as the program is linked."
 H_KIT = "A researched bundle behind one filled-cart link sells where single products don't (kit pilot DLC-223)."
-H_CODES = "A code tested in the brand's own cart makes assistants carry our /go/ link along with the code (Phase 2, growth/improvement-loop.md)."
-H_FOCUS = "W3 focus product: copy changes on a few products ChatGPT already shows raise the share of answers with our /go/ link (growth/first-sale-plan.md)."
+H_CODES = "A code tested in the brand's own cart makes assistants carry our /go/ link along with the code (Phase 2)."
+H_FOCUS = "W3 focus product: copy changes on a few products ChatGPT already shows raise the share of answers with our /go/ link."
 H_SEASON = "Black Friday and Cyber Monday shoppers ask for deals; one hub per category with cart-tested codes catches that demand."
 
 FAMILIES = [   # (regex on the gap question's family, experiment name, hypothesis)

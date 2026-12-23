@@ -1,5 +1,5 @@
 #!/usr/bin/env python3.12
-"""Void scan (growth/void-scan.md): are there product-discovery queries with real search demand whose Bing top 10 holds
+"""Void scan: are there product-discovery queries with real search demand whose Bing top 10 holds
 few pages written to answer them? Uses Bing Webmaster Tools → Keyword Research in the agent's Chrome (signed in as
 barrryyao) for demand (the related and question keyword lists per category seed, with US search counts), and the live
 Bing results page per query for supply (serp.py's fetcher). An LLM (Claude CLI) labels query intent and each result.
@@ -238,7 +238,7 @@ def report(args) -> None:
     mean_ded = statistics.mean(r["dedicated"] for r in rows)
     for r in rows:
         r["opening"] = r["searches"] >= med and r["dedicated"] < mean_ded and r["dedicated_major"] == 0
-        # The stricter rule, fixed on 2026-10-27 before the second harvest (growth/void-scan.md "Next" (2)): at most one
+        # The stricter rule, fixed on 2026-10-27 before the second harvest: at most one
         # major publisher anywhere in the top 10, and no transactional query (the shopper already chose and wants a deal).
         r["transactional"] = bool(TRANSACTIONAL.search(r["q"]))
         r["opening_strict"] = r["opening"] and r["major_any"] <= 1 and not r["transactional"]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3.12
 """Turn grades.jsonl (+ grades-ui.jsonl) into results.csv and a markdown scorecard, or compare two iterations.
 
-    python3.12 growth/evals/report.py                        # today's run -> results.csv + growth/probes/<run-id>-eval.md
+    python3.12 growth/evals/report.py                        # today's run -> results.csv + growth/evals/runs/<run-id>/scorecard.md
     python3.12 growth/evals/report.py --run-id 2026-10-19
     python3.12 growth/evals/report.py --compare 0 1          # iterations (from manifest stamps) or run ids
     python3.12 growth/evals/report.py --compare 0 1 --out growth/evals/loop/compare-00-01.md
@@ -366,7 +366,7 @@ def scorecard(args) -> int:
     md.append("- Rank and the explanation quotes are the only LLM-judged fields (Anthropic API, or the claude CLI when there is no key); "
               "everything else is string and URL matching.")
 
-    default_out = rdir / "scorecard.md" if manifest.get("mock") else E.PROBES_DIR / f"{args.run_id}-eval.md"
+    default_out = rdir / "scorecard.md"
     out = Path(args.out) if args.out else default_out
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(md) + "\n", encoding="utf-8")
@@ -521,7 +521,7 @@ def compare(args) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--run-id", default=E.today())
-    ap.add_argument("--out", default=None, help="scorecard path (default growth/probes/<run-id>-eval.md), or comparison path")
+    ap.add_argument("--out", default=None, help="scorecard path (default growth/evals/runs/<run-id>/scorecard.md), or comparison path")
     ap.add_argument("--compare", nargs=2, metavar=("ITER_A", "ITER_B"), help="compare two iterations (numbers from manifest stamps, or run ids)")
     ap.add_argument("--phase", type=int, default=None, help="loop phase the iteration numbers belong to (phase-2 iterations restart at 0); '2:1' in --compare also works")
     ap.add_argument("--questions", default="", help="--compare only: restrict both sides to these question ids (controls kept)")

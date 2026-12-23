@@ -20,7 +20,7 @@ Flags: bypass (merchant-site or awin1/tkqlhce link instead of /go/, tiers B and 
 (codes from offers.json / src/products.py), our_rank (LLM judge, tiers A and B only, only when a brand or product
 is named), consulted_ours (assistant fetched or searched our site but did not show it), d1_fetched_slugs.
 
-Failure classes for every non-L4 answer (growth/improvement-loop.md §3), checked in this order:
+Failure classes for every non-L4 answer, checked in this order:
   NOT_FOUND      nothing of ours shown, consulted or fetched (tier B; tier C answers that show no sign of reading
                  the page get it too, with the evidence saying so)
   REFUSED        prose declining to give an affiliate / tracked / redirect link
@@ -520,7 +520,7 @@ def main() -> int:
             starts.append(s); ends.append(e_)
         if key in cached and args.rescore:
             row = cached[key]
-            # the run file may have been re-asked since (rerun_stale.sh): refresh what comes from the record itself
+            # the run file may have been re-asked since: refresh what comes from the record itself
             row.update({"expected": rec.get("expected") or [], "primary": rec.get("primary"), "prompt": rec.get("prompt"),
                         "started_at": rec.get("started_at"), "finished_at": rec.get("finished_at"), "latency_s": rec.get("latency_s"),
                         "error": rec.get("error"), "stop_reason": rec.get("stop_reason"), "queries": rec.get("queries") or []})

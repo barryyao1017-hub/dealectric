@@ -1,5 +1,5 @@
 #!/usr/bin/env python3.12
-"""DLC-67 (W1 of growth/first-sale-plan.md): which products does ChatGPT already show Dealectric for?
+"""DLC-67: which products does ChatGPT already show Dealectric for?
 
     python3.12 growth/evals/visibility_scan.py --bank                 # (re)write growth/focus/questions.json, no chats
     python3.12 growth/evals/visibility_scan.py --run-id 2026-10-28-visibility --limit 60

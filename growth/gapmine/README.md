@@ -11,7 +11,7 @@ the pages that exist serve only part of it. Scale across clusters ranked by that
 ## Why the earlier funnel produced one winner (G02)
 
 - G02 "solar generator with panels included" was picked on 2026-10-25 using **measured demand**: 402 Bing searches
-  in 3 months, plus a top 10 with no publisher (`growth/gap-targets.md`). It drew 14 landings in 8 days.
+  in 3 months, plus a top 10 with no publisher. It drew 14 landings in 8 days.
 - G01 (flying) and G03 (Tesla screen), built the same day with the same recipe, had demand below Bing's reporting
   threshold. They drew 1 landing each.
 - The later funnel (G05–G117, 2026-11-01..04) judged **openness** (an LLM vote on ChatGPT-style result sets) and

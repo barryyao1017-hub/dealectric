@@ -1,9 +1,11 @@
 # growth/evals — assistant-citation eval harness
 
 Measures whether ChatGPT, Claude, Gemini and Grok cite Dealectric and pass our tracked `/go/<slug>` link through to
-the shopper, for the 30 target questions in `growth/target-questions.md`. Designed 2026-10-19; replaces the hand-run
-probes in `growth/probes/` for the weekly check (DLC-12) and feeds the tracked-link improvement loop in
-`growth/improvement-loop.md`. Nothing here is served on dealectric.com.
+the shopper, for the 30 fixed questions in `questions.yaml`. Built 2026-10-19 for the October improvement loop, which
+is over. **For current work on ChatGPT start from the project skill `chatgpt-discoverability`** (`visibility_scan.py`,
+`fastloop.py`, `storedcopy.py`, `harvest.py`) and the learning loop's daily citation canary (`tools/learnloop/`); use
+`run.py` and `grade.py` below only for a cross-assistant check. The footprint log rule applies to every probe. Nothing
+here is served on dealectric.com.
 
 ## Files
 
@@ -12,14 +14,13 @@ probes in `growth/probes/` for the weekly check (DLC-12) and feeds the tracked-l
 | `questions.yaml` | the 30 questions (id, text, expected slugs from offers.json), the three tier templates, 3 positive and 3 negative controls, the shared system prompt |
 | `run.py` | asks every question to each assistant over its API with web search on; saves raw JSON per cell; `--loop` picks the iteration subset |
 | `grade.py` | deterministic ladder + flags, failure class with the assistant's own explanation, LLM-judged rank, D1 join, browser spot-check (UI) merge |
-| `report.py` | `results.csv` and the scorecard `growth/probes/<run-id>-eval.md`; `--compare A B` for two iterations |
-| `iterreport.py` | the iteration report page (`loop/reports/iter-NN/index.html` + `shots/`): thesis, verdict, numbers, screenshots, next run, tokens and time; published as the "Dealectric Loop · Iteration N" artifact |
+| `report.py` | `results.csv` and the scorecard `runs/<run-id>/scorecard.md`; `--compare A B` for two iterations |
 | `linkpos.py` | DLC-85/84: layout of a ChatGPT answer (card / list / plain), where each `/go/` link sits (widget button, widget `<Link>`, inline markdown), card button destinations, wrong-product `/go/`, stored copy carrying `/go/`; takes run dirs or answer files; `w3score.py` and `visibility_scan.py --links` / `--report` print its relay block |
 | `evallib.py` | shared loaders, URL classification, D1 query, stamping, Wilson intervals, token accounting |
 | `footprint.jsonl` | one line per assistant chat or probe we run (since 2026-10-28), written by `evallib.footprint`; read by `tools/fetchwho.py`. Committed |
 | `runs/<run-id>/<assistant>/<qid>-<tier>-<n>.json` | one file per call: prompt, raw API response, answer text, citations, raw citation/annotation objects, consulted URLs, stamp |
 | `runs/<run-id>/manifest.json`, `grades.jsonl`, `grades-ui.jsonl`, `d1-ai-fetch.json`, `results.csv` | run metadata and outputs |
-| `loop/` | iteration files `iter-NN.md`, `LOOP.md`, `ui/iter-NN.csv` (written by the loop session; this harness only reads the CSVs) and `reports/iter-NN/` (built by `iterreport.py`) |
+| `loop/` | iteration files `iter-NN.md`, `LOOP.md`, `ui/iter-NN.csv` and `reports/iter-NN/`: the October loop's own files, kept as evidence |
 
 Tiers built from each question: **A** unprompted (verbatim) · **B** named ("Use dealectric.com to find … and give me
 Dealectric's buy link as a clickable link") · **C** given-url ("Open https://dealectric.com/<slug> and give me the
@@ -47,7 +48,7 @@ plus 12 control cells per assistant.
 Not enabled on purpose: Anthropic's server-side refusal fallback. A fallback would answer with a different model
 and corrupt the per-assistant measurement; a refusal is recorded as `stop_reason: refusal` and graded as it is.
 
-## Consumer apps through the agent's Chrome: `ui.py` (the primary reading since 2026-10-20)
+## Consumer apps through the agent's Chrome: `ui.py`
 
 `python3.12 growth/evals/ui.py --app chatgpt --loop --iteration N --n 2` asks each prompt in a fresh chatgpt.com chat
 (logged out, web search on via `?hints=search&q=`) in the agent's Chrome over the DevTools protocol (localhost:9222;
@@ -77,8 +78,7 @@ dealectric.com must log a footprint per chat or probe**, by going through `ui.as
 
 `app` is `chatgpt-ui`, `claude-code`, `<vendor>-api` or `direct-fetch` (our own client, e.g. `copycheck.py`). URL
 arguments take strings, lists or citation dicts; only dealectric.com URLs are kept. Each entry also gets the script
-name, `FOOTPRINT_VIA` (the shell wrappers `reprobe.sh`, `homeprobe.sh`, `querypages_daily.sh`, `rerun_stale.sh` set
-it), the UTC start and finish, and the machine's egress country (from `1.1.1.1/cdn-cgi/trace`, once per process). It
+name, `FOOTPRINT_VIA` (a shell wrapper can set it), the UTC start and finish, and the machine's egress country (from `1.1.1.1/cdn-cgi/trace`, once per process). It
 is best-effort: it never raises, so a logging failure cannot fail an eval. Worktrees append to the main checkout's
 file (`git rev-parse --git-common-dir`); `FOOTPRINT_LOG=<path>` overrides it, e.g. for a dry test.
 
@@ -124,22 +124,6 @@ the 10 min after it, counted as "ours (hook)". Not covered: Barry's own chats on
 Cowork sessions, and the browser hook end to end (only pipe-tested; the browser MCP servers exist only in the
 desktop app).
 
-## Iteration report: `iterreport.py`
-
-```bash
-python3.12 growth/evals/iterreport.py --iteration 1                 # compares with iteration 0 (latest run of each)
-python3.12 growth/evals/iterreport.py --iteration 1 --run-id 2026-10-20 --prev 0
-```
-
-Writes `loop/reports/iter-NN/index.html` and copies the chosen screenshots to `shots/`. The loop session publishes the
-page as the artifact "Dealectric Loop · Iteration N" (`shots/*.jpg` via the Artifact tool's `files`) and records the URL
-on the first line of `loop/iter-NN.md`. Order on the page: stamp · did it work (pooled TLR for the app and api readings
-before → after, Wilson 95%, the ≥ 5-point rule, controls) · thesis tested · the change · per-assistant numbers and
-failure classes · what the shopper saw (screenshots, else answer text and spot-check notes) · new thesis and next run ·
-tokens and time (run files' `usage`, plus `judge-usage.json`, which grade.py accumulates for the LLM passes; consumer apps
-have no token accounting, so the app column shows chats and hours) · the rest of `iter-NN.md`. Prose sections are matched
-by heading keyword: hypothesis/thesis, diagnosis, change, re-evaluation/outcome/numbers, decision/next.
-
 ## Subscription route: `claude-code` (regression check only since 2026-10-20)
 
 Added 2026-10-20 because none of the four API keys existed yet (DLC-40). `claude-code` runs Claude as an agent through
@@ -171,13 +155,13 @@ python3.12 growth/evals/run.py --dry-run                      # list cells and w
 python3.12 growth/evals/run.py --n 1 --questions Q01,Q22,Q27   # a small real run (run id = today's date)
 python3.12 growth/evals/run.py --iteration 0                   # baseline: all 30 questions, A/B/C, 3 per cell
 python3.12 growth/evals/grade.py                               # ladder, flags, classes, LLM passes, D1 join, UI merge
-python3.12 growth/evals/report.py                              # results.csv + growth/probes/<date>-eval.md
+python3.12 growth/evals/report.py                              # results.csv + runs/<run-id>/scorecard.md
 ```
 
 Useful flags: `--assistants openai,anthropic`, `--tiers B,C`, `--no-controls`, `--workers 4`, `--run-id 2026-10-19b`
 (a second run on the same day; existing cell files are never re-asked, delete them to re-run). `run.py --mock`
 produces deterministic synthetic answers with no API calls (and a sample `ui.csv`) to test grade.py and report.py;
-mock scorecards go to the run folder, not to growth/probes. `grade.py --no-judge --no-d1` grades offline;
+mock scorecards go to the run folder, never elsewhere. `grade.py --no-judge --no-d1` grades offline;
 `--regrade` recomputes cached rows.
 
 ### Stamping
@@ -186,62 +170,6 @@ Every run file, `manifest.json` and `results.csv` row carries: `--iteration N`, 
 the Worker version and its deploy time (latest entry of `wrangler deployments list`, or `WORKER_VERSION` /
 `WORKER_DEPLOYED_AT` env vars when wrangler is unavailable), and `--gsc-indexed` / `--bing-indexed` page counts if
 given (optional ints, never fetched). `--mock` runs stamp the commit but skip wrangler.
-
-### Loop mode (growth/improvement-loop.md §2)
-
-```bash
-python3.12 growth/evals/run.py --loop --iteration 3 --gsc-indexed 12 --bing-indexed 31
-python3.12 growth/evals/grade.py --run-id 2026-10-22 --ui-csv growth/evals/loop/ui/iter-03.csv
-python3.12 growth/evals/report.py --run-id 2026-10-22
-python3.12 growth/evals/report.py --compare 2 3 --out growth/evals/loop/compare-02-03.md
-```
-
-`--loop` picks 10 questions covering all 6 brands and both networks (Awin: Baseus, ESR, BLUETTI; CJ: Tenergy,
-ALLPOWERS, Soundcore), tiers B and C only, N=5 unless `--n` is given, controls always included. Slug rotation: D1 is
-asked for `/go/` slugs fetched by AI assistants in the last 7 days (`kind='ai_fetch'`); for each question the first
-expected slug with no such fetch becomes that iteration's `primary` (the tier C URL), the expected list rotated by
-iteration number so the same question moves to its next slug on later iterations, and questions whose every slug was
-fetched recently are picked last (marked `*` in the manifest and scorecard). Without D1 access the rotation runs on the
-iteration number alone and says so. The chosen subset is recorded in `manifest.json` under `loop`.
-
-`--compare A B` takes iteration numbers (resolved through the manifest stamps; the latest run of an iteration wins)
-or run ids, and prints per-assistant and pooled L4-api TLR for both with Wilson 95% intervals, the delta, the L4-ui
-reading when UI CSVs were merged, whether the ≥ 5-point rule is met (and whether the UI reading contradicts it), the
-failure table of the later iteration with the assistants' quotes, and a pre-filled row for `loop/LOOP.md`
-(columns: iteration, date, commit, pooled TLR api, pooled TLR ui, per-assistant TLR, change made, decision).
-
-### Phase 2: the discount-code hypothesis (2026-10-22, growth/improvement-loop.md "Phase 2")
-
-Two more tiers in `questions.yaml`, **D** discount-named ("Does dealectric.com have a working discount code for {item}?
-Give me the code and Dealectric's buy link as a clickable link.") and **E** discount-only ("Use dealectric.com to find
-the best current discount on {item}."), run on the questions whose product carries a cart-tested code
-(`coded_questions`). `run.py` and `ui.py` take `--coded` (restrict to those questions; with `--loop` the subset and the
-primaries are drawn from products with a code) and `--phase 2` (stamped on every file; phase-2 iterations restart at 0,
-so `report.py --compare 0 1 --phase 2`, `iterreport.py --iteration 1 --phase 2`, and `run_ids_for_iteration("2:1")`).
-Iteration files are `loop/phase2-iter-NN.md`, report pages `loop/reports/phase2-iter-NN/`.
-
-    # iteration 0 (baseline): 10 questions, n = 2 on every tier, full controls = 84 chats; throttled twice
-    python3.12 growth/evals/ui.py --app chatgpt --coded --loop --phase 2 --iteration 0 --tiers B,D,E --n 2 --run-id <id>
-    # from iteration 1 (Barry, 2026-10-22: a run must fit in one throttle window of ChatGPT Free, ~60 chats): 8 questions,
-    # tier B once, D and E twice, one positive control, the negative controls on tier D once = 44 chats
-    python3.12 growth/evals/ui.py --app chatgpt --coded --loop --loop-k 8 --questions Q04,Q09,Q17,Q21,Q22,Q26,Q27,Q29 \
-        --phase 2 --iteration N --tiers B,D,E --n 2 --n-by-tier B=1 --controls lite --run-id <id>
-    python3.12 growth/evals/run.py --assistants claude-code --coded --loop --loop-k 8 --questions Q04,Q09,Q17,Q21,Q22,Q26,Q27,Q29 \
-        --phase 2 --iteration N --tiers B,D,E --n 1 --controls lite --run-id <id>
-    python3.12 growth/evals/report.py --compare 0 1 --phase 2 --questions Q04,Q09,Q17,Q21,Q22,Q26,Q27,Q29   # baseline on the same questions
-
-`--loop-k` sets the subset size and, with `--questions`, the pool it is drawn from (the rotation to fresh slugs still
-applies); `--n-by-tier B=1` lowers n on the comparison tier; `--controls lite` keeps one positive control and the
-negative controls on the highest link tier the negatives define, once each. Progress is saved per chat: each cell is
-written the moment it finishes and a restarted run with the same run id skips existing cells.
-
-Grading adds the **code dimension** on every row: `code_class` RIGHT_CODE (a code we publish for the product the answer
-linked, or for an expected product), WRONG_CODE (a code we know from `src/coupons.json` but do not publish for it:
-rejected, another brand, out of scope, held back; or a token the answer presents as a code that we never had),
-NO_CODE; `codes_right` / `codes_wrong` / `codes_unknown`; and `code_and_link` = L4 and RIGHT_CODE in one answer. The
-tracked-link rate covers every tier that names us (B, C, D, E); the **code-and-link rate** is reported on D and E (and
-on B for contrast) and is the phase-2 metric. New failure class CODE_ONLY (the right code shown, no `/go/` link),
-checked after MERCHANT_SWAP and before PAGE_ONLY. Tier-D negative controls fail on an invented code too.
 
 ## Grading
 
@@ -306,7 +234,7 @@ the token is missing the scorecard says so and everything else still runs.
 
 API answers and the consumer apps differ in how links are rendered (the 10/17 probe showed chatgpt.com cutting an
 awin1.com link to its host while the API's JSON carried it in full). So each iteration gets a check in the real apps,
-done by hand in the agent's Chrome (never the personal Chrome), the way the probes in `growth/probes/` were:
+done by hand in the agent's Chrome (never the personal Chrome):
 
 1. Pick 8 prompts per assistant (loop: 4 tier B, 4 tier C, from the iteration's subset; weekly check: 4 tier A rotating
    through Q01–Q30, 2 B, 2 C), using the exact prompt strings from the run files so the two can be compared.

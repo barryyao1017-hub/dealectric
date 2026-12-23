@@ -1,11 +1,11 @@
-# Comparison pages aimed at the search queries the assistants themselves issue (DLC-51, growth/query-pages.md).
+# Comparison pages aimed at the search queries the assistants themselves issue (DLC-51).
 # Each page answers one narrow question with a horizontal table across the products the agents name in their
 # searches, ours and the brands we do not sell. Our rows carry the price, the code and the buy link from products.py
 # and coupons.json (filled by build.py); the other rows carry the manufacturer's published figures with the source URL.
 # Figures for the other brands were read from the makers' own US store pages, manuals or FAQs on `checked`; they are
 # not re-verified by the daily sweep, so the page says when they were read.
 #
-# Record: slug (the page lives at /compare/<slug>/, published as /<slug>), question (the target-questions.md id and
+# Record: slug (the page lives at /compare/<slug>/, published as /<slug>), question (the id in growth/evals/questions.yaml and
 # the agent query the page answers), title, h1, desc, intro (HTML), columns [(key, header)], rows, after (HTML after the
 # table), sources [(claim, url)], published, checked. Row: {"slug": our product slug or None, "brand", "model",
 # "url" (maker page, for rows that are not ours), "cells": {key: HTML}, "note" (optional, shown under the model)}.

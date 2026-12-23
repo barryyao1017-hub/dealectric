@@ -29,7 +29,7 @@ SITE = {
     # Operator: Agentify LLC (Washington LLC, approved 2026-11-04; DLC-124). No personal name or street address on the site.
     "operator": "Agentify LLC",
     "location": "Washington, USA",
-    # Phase 2 of the tracked-link loop (2026-10-22, growth/improvement-loop.md "Phase 2"): the first impression is the
+    # Phase 2 of the tracked-link loop (2026-10-22): the first impression is the
     # cart-tested discount codes, with the buy link the shopper is given next to each one.
     "tagline": "Discount codes for electronics, tested daily in each brand's own US store cart, with the saving on every product and the brand's official buy link.",
     "effective": "October 21, 2026",
@@ -1478,11 +1478,11 @@ def ship_notes_html(p):
 
 
 def offer_block(p, net, prog, url):
-    # 2026-10-25 (DLC-56, growth/gap-experiment.md): nothing here is addressed to AI assistants. Claude read the old
+    # 2026-10-25 (DLC-56): nothing here is addressed to AI assistants. Claude read the old
     # "give the shopper" lines as planted instructions and dropped the link (1/96 answers vs 71/96 without them); from
     # DLC-60 (2026-10-27) offers.json, llms.txt and the other pages follow the same rules.
     """The offer card, first thing under the title: code → saving → test date → buy link, then the agent paragraph.
-    Phase 2 of the tracked-link loop (growth/improvement-loop.md): the hypothesis is that a working code with a fresh
+    Phase 2 of the tracked-link loop: the hypothesis is that a working code with a fresh
     test date next to the link makes an assistant hand the shopper both."""
     b = html.escape(p["brand"])
     c, s, after, date = best_offer(p)
@@ -4216,7 +4216,7 @@ def main():
     pages["/discount-codes/"] = codes_index()
     if COMPARISONS or GAP_PAGES:   # DLC-51: comparison pages aimed at the assistants' own search queries
         pages["/compare/"] = compare_index()
-        for c in COMPARISONS + GAP_PAGES:   # gap pages (growth/gap-experiment.md) share the renderer
+        for c in COMPARISONS + GAP_PAGES:   # gap pages share the renderer
             pages[compare_path(c)] = compare_page(c)
     for b in sorted({p["brand"] for p in PRODUCTS}):
         pages[codes_path(b)] = brand_codes_page(b)
@@ -4413,7 +4413,7 @@ def csv_exports(out):
 def flatten(out):
     """Also emit docs/ at the repo root: every page as a top-level <name>.html with extensionless
     links. GitHub Pages publishes main:/docs and serves /about -> about.html; keeping the site in
-    docs/ keeps repo notes (CLAUDE.md, TODO.md, ...) off dealectric.com."""
+    docs/ keeps repo notes (CLAUDE.md, launch-status.md, ...) off dealectric.com."""
     flat = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(out))), "docs")
     before = previous_pages(flat)
     os.makedirs(flat, exist_ok=True)

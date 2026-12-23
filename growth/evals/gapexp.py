@@ -1,5 +1,5 @@
 #!/usr/bin/env python3.12
-"""Content-gap experiment, stage 1 (growth/gap-experiment.md): conditional on our page being in the result set, does a
+"""Content-gap experiment, stage 1: conditional on our page being in the result set, does a
 gap in the rest of the set make the model hand over our link and code more often, and does a page aimed at the agent's
 own query do better than our product page? Gives Claude (CLI, no tools) the real result set ChatGPT saw for each target
 question, with nothing (NONE), our product page (BASELINE) or a query-targeted page (TARGETED) added, and grades.

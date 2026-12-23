@@ -1,5 +1,5 @@
 #!/usr/bin/env python3.12
-"""Gap experiment stage 1 on ChatGPT (growth/gap-experiment.md, DLC-56 follow-up): does ChatGPT, finding our product
+"""Gap experiment stage 1 on ChatGPT (DLC-56 follow-up): does ChatGPT, finding our product
 page among the results it saw, hand over our link more with the old copy addressed to AI or with the neutral page?
 Same design as gapexp.py, compact so it fits ChatGPT Free's context: the coded target questions, ChatGPT's own result
 set (6 sources cut to 550 words), our page (1,200 words) first. Arms OLD_COMPACT (product page before commit 12dfb2e)

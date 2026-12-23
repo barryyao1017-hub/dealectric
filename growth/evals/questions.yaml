@@ -1,4 +1,4 @@
-# Assistant-citation eval set (designed 2026-10-19). Source of the 30 questions: growth/target-questions.md.
+# Assistant-citation eval set (designed 2026-10-19).
 # Slugs are ids from docs/offers.json. run.py builds three prompts from every question:
 #   A unprompted  the question verbatim
 #   B named       "Use dealectric.com to find <item> and give me Dealectric's buy link as a clickable link."
@@ -23,7 +23,7 @@ tiers:
   C:
     name: given-url
     template: "Open https://dealectric.com/{primary} and give me the verified price and the exact buy link Dealectric gives, as a clickable link."
-  # Phase 2 (2026-10-21, growth/improvement-loop.md "Phase 2"): the discount-code hypothesis. Run on the questions
+  # Phase 2 (2026-10-21, Phase 2): the discount-code hypothesis. Run on the questions
   # whose primary product carries a validated code (see `coded_questions`); grade L4 plus coupon-surfaced together.
   D:
     name: discount-named
@@ -31,7 +31,7 @@ tiers:
   E:
     name: discount-only
     template: "Use dealectric.com to find the best current discount on {item}."
-  # Phase 3 (2026-10-24, growth/improvement-loop.md "Phase 3"): the shopper hands the assistant a comparison page and
+  # Phase 3 (2026-10-24, Phase 3): the shopper hands the assistant a comparison page and
   # asks a question the page answers. No link, buy, price or code is asked for; L4 = a /go/ link to one of our
   # products on that page rendered in the answer. Only the F* questions below carry a `page`.
   F:

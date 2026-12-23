@@ -1,4 +1,4 @@
-"""Buy boxes for the W3 focus products (growth/first-sale-plan.md W3, lever 1; design in growth/focus/loop-design.md).
+"""Buy boxes for the W3 focus products (design in growth/focus/loop-design.md).
 
 One entry per product slug. build.py's offer_block puts it at the top of the product page's offer card: the three proof
 points, the price after the code with its cart test date (from coupons.json, as on every page), the one buy button to

@@ -508,7 +508,7 @@ PRODUCTS = [
  "fit": "Water sports and travel.",
  "caveats": ["$129.99 is the price soundcore.com showed on 2026-12-01, back at the regular price: the $89.99 Black Friday on-page discount read on 2026-11-18 has ended (Soundcore listed its Black Friday prices as running to 2026-11-30).", "No charge-out; soundcore publishes no charge time or charging speed."]},
 
-# ---------------- SOLAR GENERATOR KITS (added 2026-10-25, growth/gap-targets.md) ----------------
+# ---------------- SOLAR GENERATOR KITS (added 2026-10-25) ----------------
 # The stores' own kit listings (station + panel in one product), read 2026-10-24 US time.
 {"slug": "allpowers-p1800-sp037-solar-kit", "alt": {'slug': 'allpowers-p1800-portable-power-station-with-sp037-400w-solar-amazon', 'checked': '2026-12-23', 'status': 'the P1800 ships Jan 11', 'reason': 'Same 1,024 Wh battery, 1,800 W output and SP037 400 W panel', 'note': 'The Amazon offer is the exact P1800 and SP037 bundle. Its December 28 release and January 6 delivery estimate are both ahead of the original store’s January 11 station dispatch estimate. At $868, it is 24.4% above the original and within the $872.50 ceiling. The CTOLITY kit is in stock and costs $88.01 less, with the same battery capacity, continuous output and panel wattage. The exact ALLPOWERS bundle ranks first because it also preserves the SP037 panel and 650 W solar input. Green Vista Living had an indexed listing for the exact kit, but its live price and availability could not be confirm', 'alt_ships': 'December 28, 2026'}, "deal": {'name': 'Welcome Offer – 5% Off Your First Order', 'auto_total': 663.1, 'seen': '2026-12-06', 'first_order': True}, "brand": "ALLPOWERS", "program": "cj:allpowers", "cart_variant": 48279304044697, "category": "solar-kit",
  "name": "ALLPOWERS P1800 + SP037 400 W Solar Generator Kit (1,024 Wh, 1,800 W)", "model": "P1800 + 1× SP037",
@@ -632,7 +632,7 @@ PRODUCTS = [
  "caveats": ["Checked 2026-12-22 on BLUETTI's US store: pre-order; the page says the 100W Solar Panel ships Jan 29.", "A 60 W kit is $379.99.", "Large folding panels (Voc 40 V+) are too high-voltage for this station."]},
 
 # ---------------- AURZEN (CJ 7895424) ----------------
-# Added 2026-10-25 for the Tesla Model Y back-seat gap page (growth/gap-targets.md). Read on aurzen.com 2026-10-25.
+# Added 2026-10-25 for the Tesla Model Y back-seat gap page. Read on aurzen.com 2026-10-25.
 {"slug": "aurzen-travelplay-autocinema-tesla-model-y", "in_stock": True, "deal": {'name': 'HOLIDAY10', 'auto_total': 108.0, 'seen': '2026-12-10'}, "verified": '2026-12-22', "brand": "Aurzen", "program": "cj:aurzen", "category": "projector",
  "name": "Aurzen TravelPlay AutoCinema Screen for Tesla Model Y", "model": "TravelPlay AutoCinema",
  "url": "https://aurzen.com/products/aurzen-travelplay-autocinema-screen-for-tesla-model-y", "price": 119.99, "list_price": 129.99,

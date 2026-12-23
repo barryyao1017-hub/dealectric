@@ -10,7 +10,7 @@ GitHub Pages unchanged (since 2026-10-28 the Worker is routed for `dealectric.co
   PerplexityBot / Google-Extended user agent) get a 200 `text/plain` page instead of the 302: it tells the
   assistant to present the `/go/` URL itself as the buy link, with the verified price and product page URL.
   That keeps the tracked link in the assistant's answer and sends no bot click to the network (the
-  2026-10-18 probe in growth/probes showed ChatGPT following the redirect and linking the merchant page).
+  2026-10-18 probe showed ChatGPT following the redirect and linking the merchant page).
   Such rows have `kind = 'ai_fetch'` in `clicks`; browser clicks have `kind = 'redirect'`. curl and other
   generic clients keep the redirect. `bot_like` is 1 for a scanner-looking user agent and, since 2026-11-06, for any
   request from Google's networks (`SCANNER_ASNS`; `clicks.asn` and `landings.asn` store the network): a new YouTube

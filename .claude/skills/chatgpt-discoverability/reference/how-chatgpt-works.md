@@ -30,7 +30,7 @@ unless a path says otherwise. The app is the Free plan, signed in, temporary cha
   before. Possibly live fetches seed the index. Untested.
 - **A live ChatGPT-User fetch is reused by later chats for a few minutes.** [observed: one page, 4 chats]
 
-## 2. The query (`readings/gap-vs-focus.md`, `context-probe.md`, `growth/query-pages.md`)
+## 2. The query (`readings/gap-vs-focus.md`, `context-probe.md`)
 
 - **The app usually runs one search per answer.** [measured: median 1, 324 W3 and visibility chats; 10 of 10 in the
   card probe] The API runs a median of 4 (2–15) for the same question.

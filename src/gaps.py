@@ -1,4 +1,4 @@
-# Content-gap pages (growth/gap-experiment.md, growth/gap-targets.md). Each answers a shopper question whose search
+# Content-gap pages. Each answers a shopper question whose search
 # results, as the assistants see them, hold few pages with real data: rules pages with no product choice, or AI-written
 # listicles on unrelated domains. Same record shape and renderer as compare.py (build.compare_page), so the loop-3 changes
 # to compare_page apply here too; the gap experiment measures frozen snapshots of the rendered HTML.

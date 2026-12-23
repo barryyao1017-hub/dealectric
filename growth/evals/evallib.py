@@ -21,7 +21,6 @@ OFFERS_PATH = REPO / "docs" / "offers.json"
 LINKS_PATH = REPO / "src" / "links.json"
 PRODUCTS_PY = REPO / "src" / "products.py"
 QUESTIONS_PATH = EVALS_DIR / "questions.yaml"
-PROBES_DIR = REPO / "growth" / "probes"
 
 SITE_HOSTS = {"dealectric.com", "www.dealectric.com"}
 NETWORK_HOSTS = {"awin1.com", "www.awin1.com", "tkqlhce.com", "www.tkqlhce.com", "anrdoezrs.net", "jdoqocy.com", "dpbolvw.net", "kqzyfj.com"}
@@ -444,7 +443,7 @@ def add_usage(acc: dict, usage: dict, cost_usd: float | None = None) -> dict:
     return acc
 
 
-# ---------------------------------------------------------------- loop support (added 2026-10-19, growth/improvement-loop.md)
+# ---------------------------------------------------------------- loop support (added 2026-10-19)
 
 import csv as _csv
 import math as _math
