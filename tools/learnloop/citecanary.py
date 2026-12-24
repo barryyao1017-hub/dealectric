@@ -130,17 +130,18 @@ def pageflow_running() -> bool:
     return subprocess.run(["pgrep", "-f", "tools/pageflow/run.py|visibility_scan.py"], capture_output=True).returncode == 0
 
 
-def run_app(day: str, c: dict, n: int) -> dict:
-    """The first n prompts in the ChatGPT app (plain chats, Agent Chrome), for the calibration pairs."""
+def run_app(day: str, c: dict, n: int, model: str | None = None) -> dict:
+    """The first n prompts in the ChatGPT app (plain chats, Agent Chrome), for the calibration pairs. With `model`, answers
+    from that model are accepted (the stand-in reading below) and the run is kept apart as <day>-canary-app-<model>."""
     if pageflow_running():
         return {"skipped": "a page flow run or another scan holds the ChatGPT chats"}
     qf = HOME / "app-questions.json"
     qf.write_text(json.dumps({"version": 1, "note": "citation canary, app side (calibration)", "questions": [
         {"qid": p["id"] + "--plain", "slug": p["id"], "prompt": p["prompt"]} for p in c["prompts"][:n]]}, indent=1))
-    run = f"{day}-canary-app"
+    run = f"{day}-canary-app" + (f"-{model}" if model else "")
     try:
         r = subprocess.run([sys.executable, str(D.ROOT / "growth/evals/visibility_scan.py"), "--run-id", run, "--questions", str(qf),
-                            "--stop-on-limit"], capture_output=True, text=True, timeout=45 * 60, cwd=D.ROOT)
+                            "--stop-on-limit", *(["--model", model] if model else [])], capture_output=True, text=True, timeout=45 * 60, cwd=D.ROOT)
         note = "" if r.returncode == 0 else f"scan exit {r.returncode}: {(r.stderr or r.stdout)[-200:]}"
     except subprocess.TimeoutExpired:
         note = "scan stopped after 45 minutes (signed out, or throttled)"
@@ -151,7 +152,23 @@ def run_app(day: str, c: dict, n: int) -> dict:
         if not x.get("downgraded"):
             rows[x["slug"]] = {"tier": x["tier"], "present": x["tier"] >= 2, "linked": x["tier"] >= 4, "our_rank": x.get("our_rank"),
                                "n_results": x.get("n_results"), "model": x.get("answer_model")}
-    return {"run": run, "prompts": rows, **({"note": note} if note else {})}
+    return {"run": run, "prompts": rows, **({"note": note} if note else {}), **({"model": model} if model else {})}
+
+
+def app_stand_in(day: str, c: dict, app: dict | None) -> dict | None:
+    """2026-12-24: with Codex out of usage (until 12-27) and the app answering every chat on gpt-instant-fallback, the
+    canary went unread for five days. The search results arrive in the chat's stream whatever model answers, so when the
+    CLI gave nothing and the app's first answer was downgraded, all the prompts are asked in the app with that model
+    accepted. It is a reading of PRESENT only, on another model's search queries: compare it with app readings, not the CLI's."""
+    if app is None or app.get("skipped") or app.get("prompts"):
+        return app
+    sj = D.ROOT / "growth/evals/runs" / app.get("run", "") / "scan.jsonl"
+    rows = [json.loads(l) for l in sj.read_text().splitlines()] if sj.is_file() else []
+    model = rows[-1].get("answer_model") if rows and rows[-1].get("downgraded") else None
+    if not model:
+        return app
+    alt = run_app(day, c, len(c["prompts"]), model=model)
+    return alt if alt.get("prompts") else app
 
 
 def tally(day: str, reading: dict) -> dict:
@@ -163,7 +180,7 @@ def tally(day: str, reading: dict) -> dict:
     app = (reading.get("app") or {}).get("prompts") or {}
     if app:
         both = [k for k in app if cli.get(k, {}).get("answered")]
-        row["app"] = {"n": len(app), "present": sum(1 for r in app.values() if r["present"]), "linked": sum(1 for r in app.values() if r["linked"]),
+        row["app"] = {**({"model": reading["app"]["model"]} if reading["app"].get("model") else {}), "n": len(app), "present": sum(1 for r in app.values() if r["present"]), "linked": sum(1 for r in app.values() if r["linked"]),
                       "pairs": len(both), "agree_present": sum(1 for k in both if app[k]["present"] == cli[k]["present"])}
     elif (reading.get("app") or {}).get("skipped") or (reading.get("app") or {}).get("note"):
         row["app_note"] = reading["app"].get("skipped") or reading["app"].get("note")
@@ -190,6 +207,11 @@ def line() -> tuple[str, str | None]:
     if not newest.get("n"):   # never pass an older day off as today's reading
         why = newest.get("skipped") or "no prompt answered"
         app = f"; app not read ({newest['app_note'][:80].strip()})" if newest.get("app_note") else ""
+        if newest.get("app"):
+            x = newest["app"]
+            base = next((y["app"] for y in reversed(load_trend()[:-1]) if y.get("app")), None)
+            app = (f"; app stand-in on {x.get('model', 'the app')}: in the results for {x['present']} of {x['n']}, linked in {x['linked']}"
+                   + (f" (last app reading: {base['present']} of {base['n']}, linked {base['linked']})" if base else ""))
         r = rows[-1]
         return (f"{newest['day']}: NOT READ ({why}){app}; last reading {r['day']}: in the results for {r['present']} of {r['n']}, "
                 f"linked in {r['cited']}"), None
@@ -222,6 +244,8 @@ def main() -> int:
         reading = {"day": day, "cli": run_cli(day, c)}
         if n_app:
             reading["app"] = run_app(day, c, n_app)
+        if reading["cli"].get("skipped"):   # no CLI reading: the app stands in, on all the prompts (app_stand_in)
+            reading["app"] = app_stand_in(day, c, reading.get("app") or run_app(day, c, len(c["prompts"])))
         (HOME / f"{day}.json").write_text(json.dumps(reading, indent=1, ensure_ascii=False) + "\n")
         save_row(tally(day, reading))
     if cmd in ("run", "line"):
