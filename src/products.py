@@ -1763,6 +1763,7 @@ PRODUCTS = [
 {"slug": 'pioneer-deh-s4220bt',
  "brand": 'Pioneer',
  "program": 'amazon:us',
+ "program_uncredited": '2026-12-24: the store our Pioneer program credits (us.pioneer-av.com, home audio) lists no car stereos',
  "asin": 'B07Y2DQPCJ',
  "category": 'car-stereo',
  "name": 'Pioneer DEH-S4220BT Single-DIN CD Receiver with Bluetooth, USB and AUX',
