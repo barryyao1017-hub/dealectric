@@ -38,7 +38,8 @@ due.
    `--subject` instead of `--reply-to`). It sends as barry@dealectric.com through Resend, adds the Dealectric
    signature and the quoted message, threads the reply, files it in Gmail's Sent, and logs it to
    `growth/inbox/sent.jsonl` (commit it with the run). Read the body file back before sending; `--dry-run` writes the
-   .eml without sending. Before writing in a thread, `list_drafts`: if Barry (or his wakeup tool, when its drafts are
+   .eml without sending. A follow-up whose `--reply-to` is our own sent message needs `--to <brand address>` too:
+   without it the mail goes to barry@dealectric.com (12-24). Before writing in a thread, `list_drafts`: if Barry (or his wakeup tool, when its drafts are
    on) left a draft there, build on it, send with mailsend, then `delete_draft` it, so only the sent mail remains. Covered: thanking for and confirming a code; asking for a code at a new approval;
    asking for voucher/code attribution to our publisher ID; the GEO framing when a brand files us as a coupon or
    deal site (a recommendation site built for AI assistants; new surfaces for the brand on the spec and scenario
@@ -87,6 +88,7 @@ due.
    **impact.com approvals** (since 2026-12-08; ~48 brands pending from the 12-08 Marketplace sweep, DLC-424): the
    entry goes under `impact` in `src/links.json`. Read it in the Agent Chrome at app.impact.com (Google sign-in as
    barrryyao@gmail.com): Brands -> Active Contracts (`/secure/mediapartner/campaigns/mp-view-io-by-campaign-flow.ihtml`)
+   (25 rows at first; scroll the page's `.newDashNav` container to load the rest, 12-24)
    lists each joined brand with its Tracking Link (`https://<host>/c/7945788/<ad>/<campaign>` = `base`, `ad`,
    `campaign`) and a Terms link (`...?c=<campaign>`: Online Sale rate = `rate`, Attribution Window = `cookie_days`).
    Follow `<base>?subId1=test` with curl -L to read the store it lands on (= `home`; a click ID `im_ref`/`irclickid`
