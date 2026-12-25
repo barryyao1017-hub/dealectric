@@ -45,7 +45,7 @@ Two things set our offer apart, and the site says each one wherever the code app
      with the code applied and says so. The daily sweep keeps testing the code; when no code passes, the link
      still opens checkout with the product in the cart and the pre-applied wording drops out.
 
-**Our code alone when it at least matches** (Barry, 2026-12-25). When a Dealectric-exclusive code saves at least as
+**Our code alone when it at least matches** (2026-12-25; Barry approved it for the AOHi and Enabot pages, applied site-wide by the session that fixed them). When a Dealectric-exclusive code saves at least as
 much on a product as a public code does, the product page, `offers.json` `coupons` and the brand's codes page (lead,
 codes table, title) print only ours; a public code prints beside ours only when it saves strictly more, and then it
 leads (ESR's MRCH20 over DEALECTRIC18). One helper, `shown_codes()` in `src/build.py` (`brand_shown_codes()` for a
