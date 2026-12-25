@@ -45,6 +45,26 @@ Two things set our offer apart, and the site says each one wherever the code app
      with the code applied and says so. The daily sweep keeps testing the code; when no code passes, the link
      still opens checkout with the product in the cart and the pre-applied wording drops out.
 
+**Our code alone when it at least matches** (Barry, 2026-12-25). When a Dealectric-exclusive code saves at least as
+much on a product as a public code does, the product page, `offers.json` `coupons` and the brand's codes page (lead,
+codes table, title) print only ours; a public code prints beside ours only when it saves strictly more, and then it
+leads (ESR's MRCH20 over DEALECTRIC18). One helper, `shown_codes()` in `src/build.py` (`brand_shown_codes()` for a
+codes page); `codes_for()` stays unfiltered. Public codes stay in `src/coupons.json` and keep being cart-tested (the
+floor in `tools/codefloor.py` and the best-offer rule need them), and a codes page's cart test log still lists every
+tested code. Ties between public codes are untouched.
+
+**A code is shown only when it beats the store's own checkout price** (generator guard, 2026-12-25; storecheck
+pattern 65). `codes_for()` leaves a code out for a product when the price with it is not strictly below a no-code price
+that can be trusted beside the code's newest cart test on that product: the record's automatic total (`deal`
+`auto_total`, never a first-order one) from a store read on that day or later (the record's `verified`), or the test's
+own `no_code_total` measured that day (`no_code_date`). The page then leads with the automatic price, `/go/` applies
+no code (deploy the Worker after such a build), and the build warns with the list. When the automatic total is older
+than the code test, nothing is compared: the code shows with its own tested total, the automatic figure is not
+printed beside it, and a second warning lists the pairs (marked NOT BELOW where the old figure is the lower one) for
+a no-code cart read. `tools/codes_merge.py` carries a `no_code_total` forward only while the store price and the
+code's own amount are both unchanged. A third build warning lists exclusive codes whose `slugs` cover fewer products
+than the brand has while their terms read store-wide.
+
 Every new product and every new code goes through both checks before its page ships (the fast loop's step 7,
 `.claude/skills/chatgpt-discoverability/SKILL.md`).
 

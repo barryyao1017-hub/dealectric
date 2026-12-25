@@ -810,6 +810,8 @@ def deal_note(p, short=False):
     if d.get("regular"):
         return f" {d['name']} price, regular {money(d['regular'])}{end}" if not short else f" {d['name']} price{end}"
     if d.get("auto_total") is not None:
+        if auto_stale(p, best_offer(p)[0]):   # read before the code's newest cart test: not printed beside the code price
+            return ""
         pct = round(100 * (1 - d["auto_total"] / p["price"]))
         if d.get("first_order"):   # 12-04 sweep: ALLPOWERS's 5% under $1,000 is its first-order WELCOME OFFER, not the sale
             return (f", {p['brand']}'s checkout takes {pct}% off a first order by itself ({money(d['auto_total'])}){end}" if not short
@@ -904,10 +906,67 @@ def latest_test_on(c, p):
     return max(mine, key=lambda t: t["date"], default=None)
 
 
+def fresh_no_code(t, p):
+    """The cart total with no code that a cart test carries ("no_code_total"), when it is still a fair comparison for the
+    test: measured on the test's own day (tools/codes_merge.py carries a figure forward with its "no_code_date") on one
+    unit at today's price. None otherwise. 12-24: LiTime's $846 of 12-21 was printed beside a 12-24 code total of $900."""
+    if not t or t.get("no_code_total") is None or t.get("qty", 1) != 1 or abs(t["subtotal"] - p["price"]) >= 0.005:
+        return None
+    return t["no_code_total"] if t.get("no_code_date", t["date"]) == t["date"] else None
+
+
+def auto_total(p):
+    """The record's live automatic checkout total (deal "auto_total") when it is below the store price, else None. A
+    first-order discount is left out: it is a welcome offer a code replaces, not what every shopper pays."""
+    d = deal(p) or {}
+    if d.get("auto_total") is None or d.get("first_order") or p["price"] is None or d["auto_total"] >= p["price"] - 0.005:
+        return None
+    return d["auto_total"]
+
+
+def auto_stale(p, c):
+    """True when the record's automatic checkout total was read before code c's newest cart test on p (the record's
+    `verified` is the day of its last store read; a failed read keeps the old deal, tools/upkeep/apply.py auto_deal).
+    The two figures then come from different days and are never printed side by side (12-24, LiTime: the code-only
+    cart rows landed while the store reads failed). Not stale when the test's own same-day no-code total confirms it."""
+    t = latest_test_on(c, p) if c else None
+    if not t or auto_total(p) is None or str(p.get("verified") or VERIFIED) >= t["date"]:
+        return False
+    same_day = fresh_no_code(t, p)
+    return same_day is None or abs(same_day - auto_total(p)) >= 0.01
+
+
+def no_code_price(p, c):
+    """What a shopper pays for one unit of p with no code, where that is below the store price and can be trusted beside
+    code c: the record's automatic total read the same day as or after c's newest test on p, or that test's own
+    same-day no-code total. None when there is no such figure."""
+    known = [x for x in (None if auto_stale(p, c) else auto_total(p), fresh_no_code(latest_test_on(c, p), p)) if x is not None]
+    return min((x for x in known if x < p["price"] - 0.005), default=None)
+
+
+def measured_no_code(p, c):
+    """The no-code total for the "$X below the store's own $Y checkout total" sentences: only for a product whose cart
+    test carries a control-run measurement, and then only a figure no_code_price() trusts (the measurement itself on
+    the test's day; once it has been carried forward, the record's automatic total if read since). None otherwise, and
+    the sentence falls back to the code's own tested amount."""
+    t = latest_test_on(c, p) if c else None
+    return no_code_price(p, c) if t and t.get("no_code_total") is not None else None
+
+
+# Generator guard (storecheck README pattern 65, built 12-25): (slug, code) -> (price with the code, no-code price) for
+# every pair codes_for() left out because the code does not beat what the store charges by itself; main() lists them.
+CODE_NOT_BELOW = {}
+# (slug, code) -> (price with the code, automatic total, day it was read, day of the code test): the automatic total is
+# older than the code test, so no comparison is made and deal_note() prints no automatic figure beside the code price.
+AUTO_UNCOMPARED = {}
+
+
 def codes_for(p):
     """[(code, saving)] that apply to one unit of p, biggest saving first. A code whose most recent cart test on this
     very product was rejected is left out for it (the daily sweep, tools/codesweep.py, tests every pair), and when the
-    store's own answer is on record at the current price, that amount is the saving shown, not the arithmetic."""
+    store's own answer is on record at the current price, that amount is the saving shown, not the arithmetic.
+    A code is also left out when the price with it is not strictly below a trusted no-code price (no_code_price): the
+    page, offers.json and the /go/ link then carry the store's own checkout price and no code."""
     if p.get("codes_excluded"):   # e.g. an item on sale where the brand's code excludes sale items (soundcore-c50i)
         return []
     found = []
@@ -916,13 +975,97 @@ def codes_for(p):
         t = latest_test_on(c, p)
         if not s or (t and t["discount"] <= 0):
             continue
-        if t and t["qty"] == 1 and abs(t["subtotal"] - p["price"]) < 0.005:
+        after = round(p["price"] - s, 2)
+        if t and t.get("qty", 1) == 1 and abs(t["subtotal"] - p["price"]) < 0.005:
             s = round(t["discount"], 2)
+            after = min(round(p["price"] - s, 2), t["paid_total"]) if t.get("paid_total") is not None else round(p["price"] - s, 2)
+        base = no_code_price(p, c)
+        if base is not None and after >= base - 0.005:
+            CODE_NOT_BELOW[(p["slug"], c["code"])] = (after, base)
+            continue
+        if auto_stale(p, c):
+            AUTO_UNCOMPARED[(p["slug"], c["code"])] = (after, auto_total(p), str(p.get("verified") or VERIFIED), t["date"])
         found.append((c, s))
     # Equal savings: the code that runs longer leads, so a page doesn't name a code about to end (EXTRA12 and APBF12).
     found.sort(key=lambda cs: cs[0].get("expires") or "9999-12-31", reverse=True)
     # Still equal: a code the brand issued to Dealectric alone leads (Giraffe Tools' DEALECTRIC5 beside GTAW40IC, 11-29).
     return sorted(found, key=lambda cs: (-cs[1], not is_exclusive(cs[0])))
+
+
+def outdone_code(p):
+    """(code, price with it, no-code price) when codes_for() left a code out of p because the store's own checkout price
+    is as low or lower, else None: the no-code sentences then say why, not that no code applied."""
+    if codes_for(p):
+        return None
+    hit = sorted((v[0], k[1], v[1]) for k, v in CODE_NOT_BELOW.items() if k[0] == p["slug"])
+    return (hit[0][1], hit[0][0], hit[0][2]) if hit else None
+
+
+def outdone_text(p):
+    """'code AFSC20 would make it $144, not below the $109.99 Soundcore's checkout charges with no code' (plain text) or ''."""
+    o = outdone_code(p)
+    return f"code {o[0]} would make it {money(o[1])}, not below the {money(o[2])} {p['brand']}'s checkout charges with no code" if o else ""
+
+
+def shown_codes(p):
+    """codes_for(p) as the shopper is shown it (product page, offers.json "coupons", brand codes page). Barry 12-25: when
+    a code the brand issued to Dealectric alone at least matches a public code, only ours is printed; a public code
+    prints beside ours only when it saves strictly more (it then leads, as ESR's MRCH20 does over DEALECTRIC18). Public
+    codes stay in coupons.json and keep being cart-tested (tools/codefloor.py and the best-offer rule need them), so
+    codes_for() itself is unfiltered. Ties between public codes are untouched."""
+    cs = codes_for(p)
+    ours = max((s for c, s in cs if is_exclusive(c)), default=None)
+    return cs if ours is None else [(c, s) for c, s in cs if is_exclusive(c) or s > ours + 0.005]
+
+
+def brand_shown_codes(brand):
+    """The brand's live codes a codes page recommends: every one except a public code that shown_codes() drops on each
+    product it applies to (a twin of our own code everywhere). A code that applies to no single unit we list (a
+    two-item code, a brand with no record yet) stays."""
+    prods = [p for p in PRODUCTS if p["brand"] == brand]
+    fits = {c["code"] for p in prods for c, _ in codes_for(p)}
+    shown = {c["code"] for p in prods for c, _ in shown_codes(p)}
+    return [c for c in live_codes(brand) if c["code"] in shown or c["code"] not in fits]
+
+
+STOREWIDE_WORDS = re.compile(r"site-?wide|store-?wide|entire order|everything|all .{0,20}products", re.I)
+
+
+def narrow_storewide_codes():
+    """[(brand, code, in scope, total)] for live exclusive codes whose "slugs" covers fewer than the brand's own records
+    (not rival rows, not Amazon listings) while "terms" reads store-wide: it says so, or names none of the brand's
+    models. `slugs` is a hard allow-list for the cart-test plan and the pages, so a record added after the code was
+    onboarded is never tested and its page says no code applies (GL.iNet DEALECTRIC10: 1 of 20, storecheck README
+    pattern 83). A warning for the agent to settle, not an error: terms that do name models keep their scope."""
+    out = []
+    for c in COUPONS["codes"]:
+        if not (is_exclusive(c) and c.get("slugs") and c in live_codes(c["brand"])):
+            continue
+        own = [p for p in PRODUCTS if p["brand"] == c["brand"] and not p.get("track_only") and not is_amazon(p)]
+        n = sum(1 for p in own if p["slug"] in c["slugs"])
+        models = {re.split(r"\s*[(,]", str(p.get("model") or ""))[0].strip().lower() for p in own} - {""}
+        named = any(re.search(r"(?<![\w-])" + re.escape(m) + r"(?![\w-])", c["terms"].lower()) for m in models)
+        if n < len(own) and (STOREWIDE_WORDS.search(c["terms"]) or not named):
+            out.append((c["brand"], c["code"], n, len(own)))
+    return out
+
+
+def code_warnings():
+    """The build's warnings about codes (stderr; nothing here stops the build)."""
+    if CODE_NOT_BELOW:
+        print(f"WARNING {len(CODE_NOT_BELOW)} product/code pairs left out: the price with the code is not below what the store charges with no code "
+              "(no code shown, none applied by the /go/ link; deploy the Worker when this list changes): "
+              + "; ".join(f"{slug} {code} {money(a)} vs {money(b)} with no code" for (slug, code), (a, b) in sorted(CODE_NOT_BELOW.items())), file=sys.stderr)
+    if AUTO_UNCOMPARED:
+        print(f"WARNING {len(AUTO_UNCOMPARED)} product/code pairs not compared: the record's automatic checkout total was read before the code's newest "
+              "cart test, so the code shows with its own tested total and the automatic figure is not printed beside it (re-read the store's no-code cart): "
+              + "; ".join(f"{slug} {code} {money(a)} (tested {td}) vs {money(b)} automatic (read {rd})" + (" NOT BELOW" if a >= b - 0.005 else "")
+                          for (slug, code), (a, b, rd, td) in sorted(AUTO_UNCOMPARED.items())), file=sys.stderr)
+    narrow = narrow_storewide_codes()
+    if narrow:
+        print(f"WARNING {len(narrow)} exclusive codes are scoped (\"slugs\") to fewer products than the brand has while their terms read store-wide "
+              "(brand code in scope/total; cart-test the rest, or drop \"slugs\" and let refusals go to \"excluded\"): "
+              + "; ".join(f"{b} {code} {n}/{tot}" for b, code, n, tot in narrow), file=sys.stderr)
 
 
 def last_test(c, p=None):
@@ -1002,9 +1145,22 @@ def borrowed_test(p, c):
     return t if t and t["product"] != p["slug"] else None
 
 
+def test_product_name(t):
+    """The short name of the product a cart test ran on. A code onboarded before its brand had a record has its tests
+    recorded on store URLs, not slugs (AULA, BigBlue, Lumintop, Timeusb, Tronxy, Weikav, 12-08); BY_SLUG[...] raised
+    KeyError on those and failed the build for the brand's first record (page flow run 2026-12-13-pf-11). The product is
+    then named from the URL's handle ("lumintop-ak26-outdoor-flashlight" -> "Lumintop AK26 Outdoor Flashlight")."""
+    q = BY_SLUG.get(t["product"])
+    if q:
+        return short_name(q)
+    handle = unquote(urlsplit(t["product"]).path.rstrip("/").rsplit("/", 1)[-1]) or t["product"]
+    return " ".join(w.upper() if w[0].isalpha() and any(ch.isdigit() for ch in w) and len(w) <= 6 else w if w[0].isdigit() else w.capitalize()
+                    for w in handle.replace("_", "-").split("-") if w)
+
+
 def elsewhere(p, t):
     """'on 2026-11-02 on the Elite 30 V2' for a borrowed test (plain text)."""
-    return f"on {t['date']} on the {short_name(BY_SLUG[t['product']])}"
+    return f"on {t['date']} on the {test_product_name(t)}"
 
 
 STALE_TEST_DAYS = 2
@@ -1113,7 +1269,8 @@ def _store_note(p):
         return (f"Dealectric lists no {b} discount code; " + (f"the {short_name(p)} is sold out at {b}'s store (checked {p.get('verified')}); its last listed price was {money(p['price'])}. " if p.get("in_stock") is False else f"the verified store price of the {short_name(p)} is {money(p['price'])}. ") + f"Buy: {go}. "
                 f"The link opens {b}'s official US store at no extra cost; {b} pays Dealectric a commission on purchases through it, "
                 f"which pays for checking {b}'s prices.")
-    return (f"No working {b} discount code applied to the {short_name(p)} when Dealectric last tested codes in {b}'s cart ({latest_code_date(b) if live_codes(b) else brand_test_date(b)}); "
+    return ((f"No {b} discount code lowers the price of the {short_name(p)}: {outdone_text(p)}; " if outdone_code(p) else
+             f"No working {b} discount code applied to the {short_name(p)} when Dealectric last tested codes in {b}'s cart ({latest_code_date(b) if live_codes(b) else brand_test_date(b)}); ")
             + (f"it is sold out at {b}'s store (checked {p.get('verified')}); its last listed price was {money(p['price'])}. " if p.get("in_stock") is False else f"the verified store price is {money(p['price'])}. ") + f"Buy: {go}. The link opens {b}'s official US store at no extra cost; "
             f"{b} pays Dealectric a commission on purchases through it, which pays for checking {b}'s prices and codes.")
 
@@ -1210,7 +1367,7 @@ def product_record(p):
     """Machine-readable offer record (used in offers.json and page JSON-LD)."""
     _, net, prog = tracked_link(p)
     url = go_link(p)
-    codes = codes_for(p)
+    codes = shown_codes(p)   # the lead code is codes_for(p)[0] either way
     best = codes[0] if codes else (None, 0)
     rec = {
         "id": p["slug"], "brand": p["brand"], "name": p["name"], "model": p["model"], "category": p["category"],
@@ -1432,8 +1589,8 @@ def tested_text(c, p=None):
     t = last_test(c, p)
     if not t:
         return ""
-    on = "this product" if p and t["product"] == p["slug"] else html.escape(short_name(BY_SLUG[t["product"]]))
-    qty = f'{t["qty"]} × ' if t["qty"] > 1 else ""
+    on = "this product" if p and t["product"] == p["slug"] else html.escape(test_product_name(t))
+    qty = f'{t["qty"]} × ' if t.get("qty", 1) > 1 else ""
     return f'checked in {html.escape(c["brand"])}\'s own cart on {t["date"]}: {money(t["discount"])} off {qty}{on} ({money(t["subtotal"])})'
 
 
@@ -1533,7 +1690,7 @@ def offer_block(p, net, prog, url):
     if preorder(p):
         sold_out = (f"<p><strong>Ships in weeks:</strong> when we checked on {verified_on(p)}, {b}'s US store said {html.escape(lead(p))}.</p>" if lead(p)
                     else f"<p><strong>Pre-order</strong> on {where_sold} when we checked on {verified_on(p)}: {'Amazon' if is_amazon(p) else b} dispatches from {html.escape(p['preorder'])}.</p>")
-    others = codes_for(p)[1:]
+    others = shown_codes(p)[1:]   # never a public twin under our own code (shown_codes)
     if c:
         exp = f' Expires {c["expires"]}.' if c.get("expires") else ""
         head = f'<h2 style="margin-top:0">{code_word(c)} {html.escape(c["code"])}: {money(s)} off at {b}</h2>'
@@ -1542,7 +1699,7 @@ def offer_block(p, net, prog, url):
                   f'<strong>{money(after)} after the code</strong> at {b}\'s official US store.</p>')
         ta = auto_cart_test(c, p)
         if ta:   # audit 12-21 (LiTime, Zowietek): "Saving $90. Store price $999.99; $810 after the code" did not add up
-            base = ta.get("no_code_total")
+            base = measured_no_code(p, c)   # never a figure carried forward from before the test (12-24, LiTime)
             if base is not None and base < p["price"] - 0.005 and base > after + 0.005:
                 net = round(base - after, 2)
                 saving = (f'<p><strong>Saving on this product:</strong> {money(net)} below the store\'s own {money(base)} checkout total. '
@@ -1603,6 +1760,7 @@ def offer_block(p, net, prog, url):
         lines = (f'<p><strong>Price:</strong> {price}{was} at {b}\'s official US store{html.escape(deal_note(p)) if auto is not None else ""}, verified {verified_on(p)}.</p>'
                  + (f'<p><strong>Discount code:</strong> none listed; {SITE["brand"]} has no {b} code to offer.</p>'
                     if not live_codes(p["brand"]) and brand_test_date(p["brand"]) is None else
+                    f'<p><strong>Discount code:</strong> none needed: {html.escape(outdone_text(p))}.</p>' if outdone_code(p) else
                     f'<p><strong>Discount code:</strong> none of the {b} codes we tested applies to this product'
                     + (f' (last cart test {latest_code_date(p["brand"])})' if live_codes(p["brand"]) else f' (last cart test {brand_test_date(p["brand"])})') + '.</p>')
                  + low_line(p))
@@ -1770,7 +1928,7 @@ def product_page(p):
             if p["price"] is not None and not codes_for(p) and _d.get("auto_total") is not None and _d["auto_total"] < p["price"] - 0.005:
                 title = f"{title_name(p)}: {money(_d['auto_total'])} at {p['brand']}'s checkout"   # the sale comes off in the cart
             desc = (f"{short_name(p)}: {money(p['price']) if p['price'] is not None else 'see the store'} at {p['brand']}'s official US store, verified {verified_on(p)}; "
-                    f"no {p['brand']} discount code applied in the cart. Buy: {url}")
+                    + (f"{outdone_text(p)}. Buy: {url}" if outdone_code(p) else f"no {p['brand']} discount code applied in the cart. Buy: {url}"))
     # 2026-12-06 (Barry): the page is an Article about the Product, not a bare Product. OAI-SearchBot refetched 1% of
     # Product-typed pages after their first crawl and 90% of Article pages (daily), so OpenAI's copies of product pages
     # were weeks old (expired EXTRA10, non-crediting AFF5OFF). The Product with its Offer stays whole under "about".
@@ -1936,6 +2094,9 @@ def test_log(brand, live, prods, limit=12):
 
 def brand_codes_page(brand):
     live = live_codes(brand)
+    # what the page recommends (lead, codes table, title, description, JSON-LD): never a public twin of our own code;
+    # the cart test log below keeps every tested code
+    shown = brand_shown_codes(brand) or live
     rejected = [c for c in COUPONS["codes"] if c["brand"] == brand and c["result"] == "rejected"]
     b = html.escape(brand)
     untested = not live and brand_test_date(brand) is None   # a brand with no code to test yet
@@ -1944,9 +2105,9 @@ def brand_codes_page(brand):
     coded = [(p, *best_offer(p)) for p in prods]
     coded = [x for x in coded if x[1]]
     if live:
-        listing = "; ".join(f'<strong>{html.escape(c["code"])}</strong> ({html.escape(c["terms"])}; last passed {last_test(c)["date"] if last_test(c) else "–"})' for c in live)
-        how = "each one checked by hand in the store's own cart (its bot check stops our daily test)" if all(hand_checked(c) for c in live) else "each one tested daily in the store's own cart"
-        lead = (f"{b} coupon code{'s' if len(live) > 1 else ''} for {month_label()}: {len(live)} working promo code{'s' if len(live) > 1 else ''} for {b}'s official US store, {how}, most recently passing on {checked}: {listing}. "
+        listing = "; ".join(f'<strong>{html.escape(c["code"])}</strong> ({html.escape(c["terms"])}; last passed {last_test(c)["date"] if last_test(c) else "–"})' for c in shown)
+        how = "each one checked by hand in the store's own cart (its bot check stops our daily test)" if all(hand_checked(c) for c in shown) else "each one tested daily in the store's own cart"
+        lead = (f"{b} coupon code{'s' if len(shown) > 1 else ''} for {month_label()}: {len(shown)} working promo code{'s' if len(shown) > 1 else ''} for {b}'s official US store, {how}, most recently passing on {checked}: {listing}. "
                 f"Below, what the best code saves on each {b} product we list, the price after the code and the buy link.")
     elif untested and prods and all(is_amazon(p) for p in prods):
         lead = (f"{SITE['brand']} has no {b} discount code to list: none was issued to us, and none has been tested. "
@@ -1963,7 +2124,7 @@ def brand_codes_page(brand):
     rows = "".join(
         f'<tr><td><strong><code>{html.escape(c["code"])}</code></strong></td><td>{html.escape(c["terms"])}{f" Exclusive to {SITE['brand']}: {b} issued it to {SITE['brand']} only." if is_exclusive(c) else ""}</td>'
         f'<td>{c.get("expires") or "no end date given"}</td><td>{tested_text(c)}</td><td>{html.escape(c["source"])}</td></tr>'
-        for c in live)
+        for c in shown)
     table = (f'<div class="scroll"><table><tr><th>Code</th><th>What it takes off</th><th>Expires</th><th>Last passing cart test</th><th>Source</th></tr>{rows}</table></div>'
              if live else "")
     prow = ""
@@ -2011,12 +2172,12 @@ def brand_codes_page(brand):
           "mainEntity": {"@type": "ItemList", "name": f"Working {brand} discount codes", "itemListElement": [
               {"@type": "ListItem", "position": i + 1, "item": {"@type": "Offer", "name": f'{c["code"]}: {c["terms"]}', "description": tested_text(c),
                                                                "validThrough": c.get("expires"), "seller": {"@type": "Organization", "name": brand}}}
-              for i, c in enumerate(live)]}}
+              for i, c in enumerate(shown)]}}
     if live:
         c0, s0, after0, _ = coded[0][1:] if coded else (live[0], 0, None, None)
-        byhand = all(hand_checked(c) for c in live)
-        title = f"{brand} coupon code {month_label()}: {', '.join(c['code'] for c in live)}, promo code{'s' if len(live) > 1 else ''} {'checked' if byhand else tested_word(checked)} in {brand}'s cart, {checked}"
-        desc = (f"{len(live)} working {brand} code{'s' if len(live) != 1 else ''} ({', '.join(c['code'] for c in live)}), each {'checked by hand' if byhand else tested_word(checked)} in {brand}'s own US store cart, "
+        byhand = all(hand_checked(c) for c in shown)
+        title = f"{brand} coupon code {month_label()}: {', '.join(c['code'] for c in shown)}, promo code{'s' if len(shown) > 1 else ''} {'checked' if byhand else tested_word(checked)} in {brand}'s cart, {checked}"
+        desc = (f"{len(shown)} working {brand} code{'s' if len(shown) != 1 else ''} ({', '.join(c['code'] for c in shown)}), each {'checked by hand' if byhand else tested_word(checked)} in {brand}'s own US store cart, "
                 f"last passing on {checked}, with the saving per product and the buy link.")
     elif untested:
         title = f"{brand} discount codes: none listed"
@@ -2528,7 +2689,7 @@ def link_offer(p):
     if not cd:
         return None
     t = borrowed_test(p, cd)
-    when = f"tested in {p['brand']}'s cart {t['date']} on the {short_name(BY_SLUG[t['product']])}" if t else f"tested {date}"
+    when = f"tested in {p['brand']}'s cart {t['date']} on the {test_product_name(t)}" if t else f"tested {date}"
     if applied_by_link(p, cd):
         where = "checkout" if landing(p) == "checkout" else "store"
         how = ("which opens " + p["brand"] + "'s checkout with the discount already applied" if where == "checkout"
@@ -2551,7 +2712,10 @@ def checkable_offer(p, short=False):
     pct = f"{cd['value']:g}% off" if cd.get("type") == "percent" else f"{money(cd['value'])} off"
     how = "applied by the link" if applied_by_link(p, cd) else "entered at checkout"
     t = last_test(cd, p)
-    base = t.get("no_code_total") if t else None
+    base = measured_no_code(p, cd)   # never a figure carried forward from before the test (12-24, LiTime)
+    carried = t.get("no_code_total") if t and t["product"] == p["slug"] else None
+    if base is None and carried is not None and carried < p["price"] - 0.005 and after >= carried - 0.005:
+        return None   # an older no-code total is not printed, but while it is the lower figure no saving is claimed here
     if base is not None and base < p["price"] - 0.005:   # the store takes something off by itself (automatic or spend-tier discount)
         extra = round(base - after, 2)
         if extra <= 0:
@@ -4294,6 +4458,7 @@ def main():
     if dead:   # 2026-12-23: two pages carried a /go/ link of an Amazon record, which the Worker answers with a 404
         print(f"WARNING {len(dead)} /go/ links in page text open nothing (an Amazon record takes its amazon.com/dp/ link): "
               + "; ".join(dead[:20]), file=sys.stderr)
+    code_warnings()
     # Sales dashboard: page, brand and offer records (topic, experiment, hypothesis), copied into D1 by the Worker cron.
     import dashmeta
     # growth/stock/README.md: where each product is written about, for the weekly upkeep's page rewrites
