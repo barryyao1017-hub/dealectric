@@ -1,0 +1,463 @@
+```json
+{
+ "items": [
+  {
+   "slug": "allpowers-s2000-sp037-solar-kit",
+   "page_product": "ALLPOWERS Solar Generator Kit 2000W (S2000 + SP037 400W Solar Panel), the kit's single variant (Default Title) selected",
+   "identity": "match",
+   "identity_note": "Kit page with one variant (Default Title), available and selectable; page opens on it.",
+   "price": 973.00,
+   "list_price": 1999.00,
+   "cart_total": 924.35,
+   "auto_discounts": [
+    {
+     "label": "Welcome Offer – 5% Off Your First Order",
+     "amount": 48.65,
+     "applies_in_cart": true,
+     "first_order": true
+    }
+   ],
+   "availability": "preorder",
+   "ship_words": [
+    "PRE-ORDER",
+    "SP-037 · Estimated dispatch: from Dec 31, 2026",
+    "Note 2:If you purchase a power station and solar panel combination product, the solar panels and power station will be shipped separately."
+   ],
+   "ships_text": "Dec 31",
+   "ships_date": "2026-12-31",
+   "waiting_item": "the SP-037 400 W solar panel",
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'PRE-ORDER $973.00 USD $1,999.00 USD'; 'SP-037 · Estimated dispatch: from Dec 31, 2026'; .js: variant 43391394742425 price 97300 compare_at 199900 available True; cart: 'Welcome Offer – 5% Off Your First Order' discount 4865, total_price 92435",
+   "read_at": "2026-12-24T15:57:43Z"
+  },
+  {
+   "slug": "allpowers-r1500-sf100-solar-kit",
+   "page_product": "ALLPOWERS Solar Generator Kit 1800W (R1500 + SF100 100W Flexible Solar Panel), variant 'R1500 + SF100 100W Solar Panel' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'R1500 + SF100 100W Solar Panel' (URL variant 44309884895385), which is this item. The page shows 'Sold out' for it and .js says available false.",
+   "price": 548.00,
+   "list_price": 1028.00,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "'PRE-ORDER' badge and 'SF100 · Estimated dispatch: from Oct 30, 2026' on the selected option card (a date already past when read)",
+    "Note 2:If you purchase a power station and solar panel combination product, the solar panels and power station will be shipped separately."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Sold out' then 'PRE-ORDER $548.00 USD $1,028.00 USD'; 'Sold out' above Shipping in place of Add to cart; .js: variant 44309884895385 price 54800 compare_at 102800 available False. Not a valid cart read: the item is sold out, so cart_total is null. A one-unit add was made by mistake before the availability check; it was cleared and the cart was empty afterwards.",
+   "read_at": "2026-12-24T15:57:56Z"
+  },
+  {
+   "slug": "bluetti-apex-200-200w-solar-kit",
+   "page_product": "BLUETTI Apex 200 + 200W Solar Panel kit, variant 'Apex 200 + 200W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 200 + 200W' (URL variant 51037246816475), which is this item.",
+   "price": 1699.00,
+   "list_price": null,
+   "cart_total": 1699.00,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "early March",
+   "ships_date": "2027-03-05",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "top notice: 'Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).'; list: 'Apex 200 + 200W US$1,699.00'; .js: variant 51037246816475 price 169900 compare_at 169900 available True; cart: total_price 169900, total_discount 0",
+   "read_at": "2026-12-24T15:58:29Z"
+  },
+  {
+   "slug": "bluetti-apex-200-2x200w-solar-kit",
+   "page_product": "BLUETTI Apex 200 + 2 x 200W Solar Panel kit, variant 'Apex 200 + 2 x 200W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 200 + 2 x 200W' (URL variant 51037250060507), which is this item.",
+   "price": 2099.00,
+   "list_price": null,
+   "cart_total": 2099.00,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "early March",
+   "ships_date": "2027-03-05",
+   "waiting_item": "the Apex 200 power station",
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "top notice: 'Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).'; bundle list: 'Apex 200 + 2 x 200W US$2,099.00'; .js: variant 51037250060507 price 209900 compare_at 209900 available True; cart: total_price 209900, total_discount 0",
+   "read_at": "2026-12-24T15:59:06Z"
+  },
+  {
+   "slug": "bluetti-apex-200-350w-solar-kit",
+   "page_product": "BLUETTI Apex 200 + 350W Solar Panel kit, variant 'Apex 200 + 350W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 200 + 350W' (URL variant 51037247144155), which is this item.",
+   "price": 1999.00,
+   "list_price": null,
+   "cart_total": 1999.00,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).",
+    "*350W Panel ships on 1.20 (kit card, under 2,560 Wh | Up to 3,600W | LiFePO₂)",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "Jan 20",
+   "ships_date": "2027-01-20",
+   "waiting_item": "the 350 W solar panel",
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "kit card: '*350W Panel ships on 1.20'; top notice: 'Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).'; bundle list: 'Apex 200 + 350W US$1,999.00'; .js: variant 51037247144155 price 199900 compare_at 199900 available True; cart: 'Apex 200 + 350W' final_line 199900, total_discount 0",
+   "read_at": "2026-12-24T15:59:23Z"
+  },
+  {
+   "slug": "bluetti-apex-200-500w-solar-kit",
+   "page_product": "BLUETTI Apex 200 + 500W Solar Panel kit, variant 'Apex 200 + 500W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 200 + 500W' (URL variant 50988811092187), which is this item.",
+   "price": 2199.00,
+   "list_price": null,
+   "cart_total": 2199.00,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).",
+    "*500W panel ships 1.20 (kit card, under 2,560Wh | 3,200W to 3,600W | 500W Solar Kit)",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "Jan 20",
+   "ships_date": "2027-01-20",
+   "waiting_item": "the 500 W solar panel",
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "kit card: '*500W panel ships 1.20'; top notice: 'Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).'; bundle list: 'Apex 200 + 500W US$2,199.00'; .js: variant 50988811092187 price 219900 compare_at 219900 available True; cart line 'Apex 200 + 500W' final_line 219900, discounts [] (the cart also held a leftover 350W line from the previous read; it is not counted here)",
+   "read_at": "2026-12-24T15:59:35Z"
+  },
+  {
+   "slug": "bluetti-apex-200-b300k-2x200w-solar-kit",
+   "page_product": "BLUETTI Apex 200 + B300K + 2 x 200W Solar Panel kit, variant 'Apex 200 + B300K + 2 x 200W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 200 + B300K + 2 x 200W' (URL variant 51037249011931), which is this item.",
+   "price": 3299.00,
+   "list_price": null,
+   "cart_total": 3299.00,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).",
+    "*200W panel ships from 1.25 (kit card)",
+    "*B300K ships from 1.20 (kit card)",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "Jan 25",
+   "ships_date": "2027-01-25",
+   "waiting_item": "the 200 W solar panel",
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "kit card: '*200W panel ships from 1.25', '*B300K ships from 1.20'; top notice: 'Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).'; bundle list: 'Apex 200 + B300K + 2 x 200W' .js: variant 51037249011931 price 329900 compare_at 329900 available True; cart: total_price 329900, total_discount 0",
+   "read_at": "2026-12-24T16:00:03Z"
+  },
+  {
+   "slug": "bluetti-apex-200-b500k-2x500w-solar-kit",
+   "page_product": "BLUETTI Apex 200 + B500K + 2 x 500W + CA90 Cable kit, variant 'Apex 200 + B500K + 2 × 500W+ CA90 Cable' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 200 + B500K + 2 × 500W+ CA90 Cable' (URL variant 50988816236763), which is this item.",
+   "price": 5099.00,
+   "list_price": null,
+   "cart_total": 5099.00,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).",
+    "*500W panel ships 1.20 (kit card, under 7,680Wh | Up to 3,600W | 1,000W Solar Kit)",
+    "*CA90 External Battery Connection Cable: Expected to ship in mid-February. (kit card)",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "mid-February",
+   "ships_date": "2027-02-15",
+   "waiting_item": "the CA90 External Battery Connection Cable",
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "kit card: '*CA90 External Battery Connection Cable: Expected to ship in mid-February.' and '*500W panel ships 1.20'; top notice: 'Orders placed on or after Dec. 14 (PST): Ships starting early March (in order of purchase).'; .js: variant 50988816236763 price 509900 compare_at 509900 available True; cart: total_price 509900, total_discount 0",
+   "read_at": "2026-12-24T16:00:38Z"
+  },
+  {
+   "slug": "bluetti-apex-300-350w-solar-kit",
+   "page_product": "BLUETTI Apex 300 + 350W Solar Panel kit, variant 'Apex 300+350W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Apex 300+350W' (URL variant 47354031636699), which is this item.",
+   "price": 2348.00,
+   "list_price": null,
+   "cart_total": 2348.00,
+   "auto_discounts": [],
+   "availability": "preorder",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February.",
+    "Limited Apex 300 preorders available. Ships in early February; 350W ships together with Apex 300.",
+    "2–5 Business Days Delivery (Except for pre-sale products)",
+    "Tip: Each unit will be delivered separately."
+   ],
+   "ships_text": "early February",
+   "ships_date": "2027-02-05",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "top banner: 'Limited stock available for preorder. Ships in early February.'; body: 'Limited Apex 300 preorders available. Ships in early February; 350W ships together with Apex 300.'; .js: variant 47354031636699 price 234800 compare_at 234800 available True; cart: 'Apex 300+350W' final_line 234800, total_discount 0",
+   "read_at": "2026-12-24T16:00:51Z"
+  },
+  {
+   "slug": "bluetti-apex-300-500w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00). The 'Apex 300 + 500W' variant is not in the page's bundle picker.",
+   "identity": "different_variant",
+   "identity_note": "URL variant 49004059197659 is 'Apex 300 + 500W' (.js: 249900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The page opens on the base Apex 300, so this item is not sold here.",
+   "price": 2499.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "Apex 300 is available for preorder in limited quantities, with shipping expected in early February.",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00 ... Buy Now'; picker: 'Apex 300 + 350W US$2,348.00' etc., no 500W entry; .js: variant 49004059197659 'Apex 300 + 500W' price 249900 compare_at 249900 available False. Not carted: the variant is not offered on the page and .js says available False.",
+   "read_at": "2026-12-24T16:01:15Z"
+  },
+  {
+   "slug": "bluetti-apex-300-2x200w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page (title says '+ 2×200W Solar Kit'); the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 47354130235611 is 'Apex 300+2*200W' (.js: 239900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The 2×200W kit is not offered on the page.",
+   "price": 2399.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "title: 'BLUETTI Apex 300 Home Battery Backup + 2×200W Solar Kit'; buy box: 'Apex 300 US$1,699.00'; picker: 'Apex 300 | US$1,699.00 | Apex 300 + B300K | US$2,799.00 | Apex 300 + 350W | US$2,348.00 | Apex 300 + B500K + CA90 Cable | US$3,799.00'; .js: variant 47354130235611 'Apex 300+2*200W' price 239900 compare_at 239900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:02:45Z"
+  },
+  {
+   "slug": "bluetti-apex-300-3x200w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 47506414567643 is 'Apex 300+3*200W' (.js: 289900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The 3×200W kit is not offered on the page.",
+   "price": 2899.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 47506414567643 'Apex 300+3*200W' price 289900 compare_at 289900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:04:15Z"
+  },
+  {
+   "slug": "bluetti-apex-300-2x350w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 51037839950043 is 'Apex 300+2*350W' (.js: 289900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The 2×350W kit is not offered on the page.",
+   "price": 2899.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 51037839950043 'Apex 300+2*350W' price 289900 compare_at 289900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:04:42Z"
+  },
+  {
+   "slug": "bluetti-apex-300-2x500w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 49046586491099 is 'Apex 300 + 2 × 500W' (.js: 329900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The 2×500W kit is not offered on the page.",
+   "price": 3299.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 49046586491099 'Apex 300 + 2 × 500W' price 329900 compare_at 329900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:05:04Z"
+  },
+  {
+   "slug": "bluetti-apex-300-b300k-2x200w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 47498676666587 is 'Apex 300+B300K+2*200W' (.js: 349900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The B300K + 2×200W kit is not offered on the page.",
+   "price": 3499.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 47498676666587 'Apex 300+B300K+2*200W' price 349900 compare_at 349900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:05:36Z"
+  },
+  {
+   "slug": "bluetti-apex-300-b300k-2x350w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 47354165887195 is 'Apex 300+B300K+2*350W' (.js: 399800, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The B300K + 2×350W kit is not offered on the page.",
+   "price": 3998.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 47354165887195 'Apex 300+B300K+2*350W' price 399800 compare_at 399800 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:05:58Z"
+  },
+  {
+   "slug": "bluetti-apex-300-b300k-500w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page; the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 50526969331931 is 'Apex 300 + B300K + 500W' (.js: 359800, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The B300K + 500W kit is not offered on the page.",
+   "price": 3598.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 50526969331931 'Apex 300 + B300K + 500W' price 359800 compare_at 359800 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:06:26Z"
+  },
+  {
+   "slug": "bluetti-apex-300-b500k-500w-solar-kit",
+   "page_product": "BLUETTI Apex 300 + B500K + 500W page (title); the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "The page title names 'Apex 300 + B500K + 500W | 7.8kWh Home Backup', and the URL variant 50538335961307 is 'Apex 300 + B500K + 500W' (.js: 439900, available False). But the buy box shows the base Apex 300 (US$1,699.00), and the bundle picker offers only Apex 300, Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). This variant is not selectable here.",
+   "price": 4399.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "title: 'BLUETTI Apex 300 + B500K + 500W | 7.8kWh Home Backup - BLUETTI US'; buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 50538335961307 'Apex 300 + B500K + 500W' price 439900 compare_at 439900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:06:48Z"
+  },
+  {
+   "slug": "bluetti-apex-300-2-b300k-2x200w-solar-kit",
+   "page_product": "BLUETTI Apex 300 Home Battery Backup page (title 'Apex 300+2*B300K+2*200W'); the buy box opens on the base 'Apex 300' (US$1,699.00).",
+   "identity": "different_variant",
+   "identity_note": "URL variant 47498682859739 is 'Apex 300+2*B300K+2*200W' (.js: 459900, available False), but the bundle picker offers only Apex 300 (US$1,699.00), Apex 300 + B300K (US$2,799.00), Apex 300 + 350W (US$2,348.00) and Apex 300 + B500K + CA90 Cable (US$3,799.00). The 2×B300K + 2×200W kit is not offered on the page.",
+   "price": 4599.00,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "unavailable",
+   "ship_words": [
+    "Limited stock available for preorder. Ships in early February. (top banner, for the Apex 300 station)",
+    "2–5 Business Days Delivery (Except for pre-sale products)"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "title: 'Apex 300+2*B300K+2*200W - BLUETTI US'; buy box: 'Apex 300 US$1,699.00'; picker as above; .js: variant 47498682859739 'Apex 300+2*B300K+2*200W' price 459900 compare_at 459900 available False. Not carted: .js available False.",
+   "read_at": "2026-12-24T16:07:19Z"
+  },
+  {
+   "slug": "bluetti-elite-30-mini-60w-solar-kit",
+   "page_product": "BLUETTI Elite 30 mini + 60W (300W | 288Wh | 60W Solar) kit, variant 'Elite 30 mini + 60W' selected",
+   "identity": "match",
+   "identity_note": "Opens on variant 'Elite 30 mini + 60W' (URL variant 50948240900315), which is this item; the picker also lists Elite 30 mini (US$249.99) and Elite 30 mini + 100W (US$439.99).",
+   "price": 349.99,
+   "list_price": null,
+   "cart_total": 349.99,
+   "auto_discounts": [],
+   "availability": "ships_later",
+   "ship_words": [
+    "Orders placed on or after Dec. 9 (PST): Ships starting early-February (in order of purchase).",
+    "Each unit will be delivered separately."
+   ],
+   "ships_text": "early February",
+   "ships_date": "2027-02-05",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "top notice: 'Orders placed on or after Dec. 9 (PST): Ships starting early-February (in order of purchase).'; picker: 'Elite 30 mini + 60W US$349.99 300W | 288Wh | 60W Solar'; .js: variant 50948240900315 price 34999 compare_at 34999 available True; cart: total_price 34999, total_discount 0",
+   "read_at": "2026-12-24T16:07:41Z"
+  }
+ ]
+}
+```
