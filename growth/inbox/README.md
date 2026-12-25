@@ -121,8 +121,9 @@ due.
      the answer on the code in `src/coupons.json`.
    - `needs_records`: a linked program with 0 own records in `src/products.py`, on any network or portal (GoAffPro,
      BixGrow and Partnerize rows are listed since 12-25). Queue the page-flow order as in step 3 (kind `coverage`, or
-     `cluster` when no cluster fits), or write the `pipeline_skip.json` line. An open order settles the row until
-     the order ends. Rows marked "stage kept" are network programs still in an ask stage: order their records too.
+     `cluster` when no cluster fits), or write the `pipeline_skip.json` line. An open order settles the row, and so
+     does one that ended in the last 30 days: when it built nothing the script prints the brand under "ordered,
+     still 0 records", which goes into the report (never a second order the next day). Rows marked "stage kept" are network programs still in an ask stage: order their records too.
      The advisory line (1-2 records) is settled once per brand the same way; it is not daily work.
    Every handled message gets its `handled.jsonl` line the same run: the `match_follow_up` list reads it to know a
    brand replied.

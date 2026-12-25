@@ -29,7 +29,8 @@ its stage is the first that applies (the row's "work" lists all of them):
     needs_records    a linked program (not "unused") with 0 own, non-retired records in src/products.py, on any
                      network or portal -> queue a page-flow order (tools/pageflow/orders.py, kind coverage or
                      cluster) or write a pipeline_skip.json line with the reason. An open or taken order for the brand
-                     settles it until the order ends.
+                     settles it; so does one that ended in the last 30 days, even with nothing built
+                     ("records_order_ended"), so the same order is not filed again every day.
 
 Portal programs (GoAffPro, BixGrow, Partnerize, ...) get a row only as has_code or one of the three stages above, never
 as ask or follow_up: their asks went through portal forms no log holds, so a blind ask could repeat one. Programs on
@@ -67,6 +68,7 @@ RENEW_DAYS = 21                                 # a renewal ask goes out this lo
 RENEW_QUIET_DAYS = 10                           # ... unless one of RENEW_KINDS went to the brand this recently
 RENEW_KINDS = {"code-upkeep", "follow-up", "match-request", "renewal"}
 FEW_RECORDS = 2                                 # 1-2 records: advisory only
+REORDER_DAYS = 30                               # an order that ended without records settles the row this long
 FREE_MAIL = {"gmail.com", "163.com", "qq.com", "outlook.com", "hotmail.com", "126.com", "yahoo.com", "foxmail.com"}
 
 
@@ -134,13 +136,21 @@ def _records() -> tuple[dict, dict]:
     return by_prog, by_brand
 
 
-def _orders() -> dict:
-    """norm(brand) -> id of an open or taken page-flow order that will bring its records (coverage, or a cluster
-    order whose `brand` names it)."""
+def _orders(today: dt.date) -> dict:
+    """norm(brand) -> {id, status} of the page-flow order that brings its records (coverage, or a cluster order whose
+    `brand` names it): an open or taken one, else one that ended (done, failed) in the last REORDER_DAYS. Without the
+    second, a brand whose order built nothing would be listed again the next day and ordered again every day."""
     out: dict = {}
     for o in (C.jload(ORDERS, {}) or {}).get("orders", []):
-        if o.get("status") in ("open", "taken") and o.get("kind") in ("coverage", "cluster") and o.get("brand"):
-            out[C.norm(o["brand"])] = o["id"]
+        if o.get("kind") not in ("coverage", "cluster") or not o.get("brand"):
+            continue
+        b = C.norm(o["brand"])
+        if o.get("status") in ("open", "taken"):
+            out[b] = {"id": o["id"], "status": o["status"]}
+        elif o.get("status") in ("done", "failed") and out.get(b, {}).get("status") not in ("open", "taken"):
+            end = o.get("done") or o.get("taken") or o.get("day") or ""
+            if end and (today - dt.date.fromisoformat(end)).days <= REORDER_DAYS:
+                out[b] = {"id": o["id"], "status": o["status"], "ended": end}
     return out
 
 
@@ -172,7 +182,9 @@ def _after_code(row: dict, names: list[str], x: dict, today: dt.date) -> None:
         row["records"] = n
         order = _first(x["orders"], names)
         if order:
-            row["records_order"] = order
+            row["records_order"] = order["id"]
+            if order.get("ended") and n == 0:      # it built nothing: say so, and do not order again for REORDER_DAYS
+                row["records_order_ended"] = f"{order['status']} {order['ended']}"
         elif n == 0:
             work.append("needs_records")
     if work:
@@ -226,7 +238,7 @@ def build() -> dict:
     skip = C.jload(SKIP, {}) or {}
     codes, asks = _codes(), _asks()
     by_prog, by_brand = _records()
-    x = {"ending": _ending(today), "sent": _sent(), "by_prog": by_prog, "by_brand": by_brand, "orders": _orders()}
+    x = {"ending": _ending(today), "sent": _sent(), "by_prog": by_prog, "by_brand": by_brand, "orders": _orders(today)}
     linked = C.linked_programs()
     L = C.links()
     for p in linked:
@@ -403,6 +415,10 @@ def main() -> int:
                         (f"; clusters {', '.join(r['clusters'])}" if r.get("clusters") else "; no cluster in links.json") + \
                         ("" if r["stage"] in (st, "renew", "match_follow_up") else f"; stage kept: {r['stage']}")
             print(f"- {r['brand']} [{r['linked'] or r['k']}] {extra}")
+    ended = [f"{r['brand']} ({r['records_order']} {r['records_order_ended']})" for r in doc["rows"] if r.get("records_order_ended")]
+    if ended:
+        print(f"\n## ordered, still 0 records ({len(ended)}): report the order's result; a skip line or, after {REORDER_DAYS} days, a new order")
+        print("  " + "; ".join(ended))
     print(f"\n## advisory: 1-{FEW_RECORDS} records, no order ({len(doc['few_records'])}): settle once by an order or a pipeline_skip line")
     print("  " + "; ".join(doc["few_records"]))
     return 0
