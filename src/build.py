@@ -271,7 +271,11 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        "www.agmmobile.com",
                        # checked 2026-12-24 the same way (inbox run): rexing.com and jjnsolar.com and wosports.com land on
                        # the product page with awc kept and the discount_code cookie set
-                       "rexing.com", "jjnsolar.com", "wosports.com"}
+                       "rexing.com", "jjnsolar.com", "wosports.com",
+                       # checked 2026-12-25 (inbox run, curl through the US exit): www.autelpilot.com with DEALECTRIC5, 302 to
+                       # the product page with awc kept and the discount_code cookie set. store.autelenergy.com passes too
+                       # but drops ?variant=, so its records use the cart_variant checkout landing.
+                       "www.autelpilot.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
