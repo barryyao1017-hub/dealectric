@@ -17298,7 +17298,7 @@ PRODUCTS = [
  "fit": 'It suits owners of a 16-inch MacBook Pro, or another laptop that takes 140 W, who also travel abroad. With all four ports in use the laptop port drops to 65 W, so someone who charges two laptops at once should check the split first.',
  "caveats": ['140 W goes to one port at a time; the power is shared as soon as a second device is plugged in.', 'With all four ports in use, the USB-A port and the third USB-C port get 7.5 W each.', "BMX's holiday sale had it at $67.49, ending December 24 (read 2026-12-25)."]},
 
-{"slug": 'lenz-nacs-to-ccs1-adapter-adpt-13101', "deal": {'name': 'Holiday Deal (16% off in the cart)', 'ends': '2026-12-28', 'auto_total': 109.2, 'seen': '2026-12-25'},
+{"slug": 'lenz-nacs-to-ccs1-adapter-adpt-13101', "deal": {'name': 'Holiday Deal', 'ends': '2026-12-28', 'auto_total': 109.2, 'seen': '2026-12-25'},
  "brand": 'LENZ',
  "program": 'awin:lenz',
  "category": 'ev-adapter',
@@ -17315,7 +17315,7 @@ PRODUCTS = [
  "fit": 'It suits owners of CCS1 cars whose carmaker and charging network permit an aftermarket adapter. It is for DC fast charging only; for a Tesla Wall Connector or Destination Charger, look at the LENZ NACS to J1772 adapter.',
  "caveats": ["Tesla asks drivers to use the adapter supplied by Tesla or the carmaker at Superchargers; check your car's rules first.", "The car's brand must have Supercharger access, and sessions start in the Tesla app.", "500 A is LENZ's maximum, not a continuous rating."]},
 
-{"slug": 'lenz-nacs-to-j1772-adapter-adpt-12201', "deal": {'name': 'Holiday Deal (10% off in the cart)', 'ends': '2026-12-28', 'seen': '2026-12-25'},
+{"slug": 'lenz-nacs-to-j1772-adapter-adpt-12201', "deal": {'name': 'Holiday Deal', 'ends': '2026-12-28', 'seen': '2026-12-25'},
  "brand": 'LENZ',
  "program": 'awin:lenz',
  "category": 'ev-adapter',
