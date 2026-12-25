@@ -1,0 +1,481 @@
+{
+ "product": "LiTime 500A Smart Battery Shunt with Bluetooth",
+ "findings": [
+  {
+   "topic": "Power draw",
+   "claim": "LiTime says the smart shunt itself uses less than 0.1 W. This is a maker figure; no independent measurement was found.",
+   "kind": "maker",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "The power consumption is extremely low (less than 0.1W).",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Bluetooth range",
+   "claim": "LiTime's shunt article claims monitoring from up to 15 m over Bluetooth 5.0.",
+   "kind": "maker",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "Remote. Monitor from up to 15m away via Bluetooth.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Bluetooth range",
+   "claim": "LiTime's app page gives a shorter working distance than the 15 m shunt claim: stay within about 10 m of the battery and reduce obstacles and other Bluetooth interference. That advice is written for its batteries, not specifically the shunt.",
+   "kind": "maker",
+   "source": "LiTime App page",
+   "url": "https://www.litime.com/pages/app-download",
+   "quote": "keep your phone within about 10 meters of the battery",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "No display",
+   "claim": "The smart shunt has no screen of its own: LiTime's install steps say to secure it without installing a separate display, so readings are taken on a phone.",
+   "kind": "maker",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "Secure the device with screws or cable ties without installing a separate display.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Installation",
+   "claim": "It is wired in series with the battery negative, with battery power disconnected first, plus a separate voltage-sensing wire. The same article's comparison table says 'No signal wires or hole-drilling required', which conflicts with its own step to connect the sensing wire.",
+   "kind": "maker",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "Disconnect battery power and install the smart shunt in the negative circuit.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Data it collects",
+   "claim": "LiTime says the shunt collects voltage, current and temperature, with 8 alarm types and 13 historical data points.",
+   "kind": "maker",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "The LiTime 500A Smart Battery Shunt offers Bluetooth 5.0, 8 types of smart alarms, and 13 historical data points.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Battery compatibility",
+   "claim": "LiTime states 8V-120V and compatibility with LiFePO4, AGM and lead-acid batteries.",
+   "kind": "compatibility",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "Both models support a wide voltage range (8V-120V) and are compatible with LiFePO4, AGM, and Lead-Acid batteries.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Wiring rule",
+   "claim": "LiTime's guide for its wired 500A monitor says nothing but the shunt may connect to the battery negative; any load or charger attached there is left out of the state-of-charge calculation. The guide is for the sibling model, but the rule follows from how any in-line shunt counts current.",
+   "kind": "maker",
+   "source": "LiTime blog, What is a Battery Monitor (dated Nov 26, 2026; wired sibling model)",
+   "url": "https://www.litime.com/blogs/knowledge/what-is-a-battery-monitor",
+   "quote": "Any load or charger connected here will be excluded from the battery state of charge calculation.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Wiring rule",
+   "claim": "For parallel or series-parallel banks, LiTime recommends two bus bars, for the total positive and total negative, when fitting its wired 500A monitor. This is an extra purchase to plan for if a similar layout is used with the Bluetooth shunt.",
+   "kind": "maker",
+   "source": "LiTime blog, What is a Battery Monitor (dated Nov 26, 2026; wired sibling model)",
+   "url": "https://www.litime.com/blogs/knowledge/what-is-a-battery-monitor",
+   "quote": "it is recommended to use two bus bars for the total positive and total negative output/input connections of the battery bank.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Setup preparation",
+   "claim": "LiTime's wired-monitor guide tells owners to fully charge the battery, then test and record its resting voltage before connecting. No equivalent instruction specific to the Bluetooth shunt could be opened.",
+   "kind": "maker",
+   "source": "LiTime blog, What is a Battery Monitor (dated Nov 26, 2026; wired sibling model)",
+   "url": "https://www.litime.com/blogs/knowledge/what-is-a-battery-monitor",
+   "quote": "Before connecting, fully charge the battery/battery system, test and record its resting voltage, and prepare for the setup after the connection is completed.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "App account",
+   "claim": "LiTime's app FAQ includes registering an account as a setup step. The page is written around batteries but also has a 'Smart Shunt Real-time Data & Settings' section.",
+   "kind": "compatibility",
+   "source": "LiTime App page",
+   "url": "https://www.litime.com/pages/app-download",
+   "quote": "Then download the LiTime App, turn on Bluetooth on your phone, open the App, and register an account.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "App offline use",
+   "claim": "The iOS release notes for app versions 2.0.3/2.0.4 (Oct-Nov 2025) added a Guest Mode for managing devices without a network. Whether the shunt works fully in Guest Mode is not stated.",
+   "kind": "compatibility",
+   "source": "Apple App Store, LiTime version history",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872",
+   "quote": "manage your devices even without a network",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "App version needed",
+   "claim": "Shunt support arrived in LiTime iOS app version 2.5.0 (listed Apr 7), so an older installed copy needs updating.",
+   "kind": "compatibility",
+   "source": "Apple App Store, LiTime version history",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872",
+   "quote": "Support the newly launched 500A Smart Shunt device.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Phone requirement",
+   "claim": "The iPhone app requires iOS 15.5 or later.",
+   "kind": "compatibility",
+   "source": "Apple App Store, LiTime",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "App rating",
+   "claim": "The LiTime iOS app that the shunt depends on was rated 3.1 out of 5 from 282 ratings when read. The rating covers all LiTime Bluetooth devices, mostly batteries.",
+   "kind": "owner-report",
+   "source": "Apple App Store, LiTime",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "App shows stale readings",
+   "claim": "4 separate reviewers of the 10 visible on the App Store page described old or non-refreshing battery status. Reviews with a year shown date from 2024-2025, before shunt support; they concern LiTime batteries, not this shunt.",
+   "kind": "owner-report",
+   "source": "Apple App Store reviews, LiTime",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872?see-all=reviews&platform=iphone",
+   "quote": "does not refresh when the Bluetooth connection is re-established",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "App opens on promotions",
+   "claim": "2 separate reviewers (Nov 17 and Nov 23, 2025) complained that an update made the app open on a community or promotional page instead of their devices.",
+   "kind": "owner-report",
+   "source": "Apple App Store reviews, LiTime",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872?see-all=reviews&platform=iphone",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Battery's own app SOC can be wrong",
+   "claim": "Single anecdote (Aug 8, 2024): a LiTime Bluetooth battery owner said the app stayed at 99% in standby while actual charge was about 60%. The reviewer had bought the battery hoping to avoid fitting a shunt. The complaint is about the battery's built-in reading, not this shunt.",
+   "kind": "owner-report",
+   "source": "Apple App Store review by hiker3332001",
+   "url": "https://apps.apple.com/us/app/litime/id6472779872?see-all=reviews&platform=iphone",
+   "quote": "I bought a Bluetooth battery hoping to avoid installing a shunt or having to disconnect the battery every day.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Alarm type",
+   "claim": "The product listing copy describes an abnormal-battery alert as the shunt's status light flashing every 0.5 seconds. It mentions no buzzer or relay, so check how alerts reach the phone if the shunt will sit in a closed compartment.",
+   "kind": "maker",
+   "source": "Best Auto Picks, reproducing the listing bullets (July 16, 2026)",
+   "url": "https://bestautopicks.com/best-rv-battery-monitor/",
+   "quote": "When the battery operates abnormally, the shunt status light flashes every 0.5 seconds.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Alarm settings and history",
+   "claim": "Reproduced listing copy says alarms are adjustable for low capacity, temperature, over-voltage, under-voltage and over-current, and history covers discharge capacity, cycles, and voltage highs and lows.",
+   "kind": "maker",
+   "source": "Best Auto Picks, reproducing the listing bullets (July 16, 2026)",
+   "url": "https://bestautopicks.com/best-rv-battery-monitor/",
+   "quote": "Supports viewing historical data such as discharge capacity, charge/discharge cycles, and voltage highs and lows.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Phone dependence",
+   "claim": "A desk-compiled roundup lists the lack of a built-in display and the app's learning curve as the main drawbacks. It shows no test data.",
+   "kind": "review-opinion",
+   "source": "Best Auto Picks (July 16, 2026)",
+   "url": "https://bestautopicks.com/best-rv-battery-monitor/",
+   "quote": "No built-in display; relies on phone app",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "First-time setup",
+   "claim": "An AI-assisted roundup says setup can be complex for first-time users. The article carries an AI disclosure and shows no testing, so treat it as weak evidence.",
+   "kind": "review-opinion",
+   "source": "EnergyLast (2026)",
+   "url": "https://energylast.com/vetted/best-battery-shunt-monitor/",
+   "quote": "Setup can be complex for first-time users",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Size and weight",
+   "claim": "A third-party spec list gives 3.94 x 1.97 x 1.75 inches and 9.3 ounces.",
+   "kind": "review-opinion",
+   "source": "EnergyLast (2026)",
+   "url": "https://energylast.com/vetted/best-battery-shunt-monitor/",
+   "quote": "Dimensions: 3.94 x 1.97 x 1.75 inches",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Hands-on impression",
+   "claim": "One reviewer who says they used it in an RV reported effortless pairing but occasional app lag. No measurements were given.",
+   "kind": "review-opinion",
+   "source": "BatteryWisely, Efaz (June 20, 2026, page marked updated December 2026)",
+   "url": "https://batterywisely.com/best-bluetooth-lithium-battery-monitor/",
+   "quote": "App sometimes lags.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Waterproofing",
+   "claim": "BatteryWisely's comparison table lists the LiTime Bluetooth shunt's waterproof rating as not specified, and no rating was found in anything else opened.",
+   "kind": "review-opinion",
+   "source": "BatteryWisely (June 20, 2026, page marked updated December 2026)",
+   "url": "https://batterywisely.com/best-bluetooth-lithium-battery-monitor/",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Two similar LiTime products",
+   "claim": "LiTime also sells a wired 500A Battery Monitor with Shunt, which has a screen on a 20 ft shielded cable. It is easy to confuse with the Bluetooth shunt when ordering or reading reviews.",
+   "kind": "maker",
+   "source": "LiTime blog, Battery Shunt vs Battery Monitor (dated Oct 6, 2026)",
+   "url": "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+   "quote": "The LiTime 500A Battery Monitor with Shunt features a high-definition screen and a 20ft shielded cable for flexible mounting.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Two similar LiTime products",
+   "claim": "A review of the wired sibling says that model has no app and is not waterproof, and should not be used on boats or trolling motors. This applies to the sibling and should not be assumed for the Bluetooth shunt.",
+   "kind": "review-opinion",
+   "source": "EcoGardenHouse (Dec 3, 2026)",
+   "url": "https://ecogardenhouse.com/litime-500a-battery-monitor-review/",
+   "quote": "should not be used in boats, ships, yachts, or trolling motors.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Warranty length",
+   "claim": "LiTime's warranty table lists 'Monitor 12V/24V/36V/48V 500A' at 1 year, while its batteries are listed at up to 5 years. No row names the smart shunt.",
+   "kind": "policy",
+   "source": "LiTime Warranty Policy",
+   "url": "https://www.litime.com/pages/warranty-policy",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Warranty length",
+   "claim": "The Bluetooth shunt's own listing copy, as reproduced by a roundup, states a 1-year warranty.",
+   "kind": "policy",
+   "source": "Best Auto Picks, reproducing the listing bullets (July 16, 2026)",
+   "url": "https://bestautopicks.com/best-rv-battery-monitor/",
+   "quote": "LiTime provides a 1-year warranty.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Warranty limits",
+   "claim": "The warranty covers only purchases from LiTime's official website or official Amazon store, and does not transfer to a later owner.",
+   "kind": "policy",
+   "source": "LiTime Warranty Policy",
+   "url": "https://www.litime.com/pages/warranty-policy",
+   "quote": "is not transferable to any subsequent owner",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Returns",
+   "claim": "Returns are accepted for 30 days from delivery on LiTime website and LiTime Amazon store orders. LiTime pays return shipping for defects, delayed shipping or damaged packages; otherwise it is deducted from the refund, and items not in original condition incur a restocking fee.",
+   "kind": "policy",
+   "source": "LiTime Warranty Policy",
+   "url": "https://www.litime.com/pages/warranty-policy",
+   "quote": "LiTime offers a 30-day return policy, starting from the date you receive your order",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Making a claim",
+   "claim": "Claims start by email (service@litime.com for US, Canada and Australia) with order information, serial number, reason and photos or video. An RMA number is required before shipping anything back.",
+   "kind": "policy",
+   "source": "LiTime Warranty Policy",
+   "url": "https://www.litime.com/pages/warranty-policy",
+   "quote": "Please do not ship any return items to us without first initiating a return request.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Support reputation",
+   "claim": "LiTime as a company scored 4.6 from 2,009 Trustpilot reviews, with 5% one-star; Trustpilot shows replies to 79% of negative reviews, typically within 1 week. This is company-wide, not about the shunt.",
+   "kind": "owner-report",
+   "source": "Trustpilot, LiTime",
+   "url": "https://www.trustpilot.com/review/litime.com",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Support reputation",
+   "claim": "2 separate one-star reviewers in December 2026 described unresolved shipping problems, one over a lost breaker whose promised replacement had not shipped. Neither concerned the shunt.",
+   "kind": "owner-report",
+   "source": "Trustpilot, LiTime (Dec 5 and Dec 16, 2026)",
+   "url": "https://www.trustpilot.com/review/litime.com",
+   "quote": "Think twice before you buy from LiTime if you expect them to stand behind your order when something goes wrong.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "State of charge drifts",
+   "claim": "RV electricity writer Mike Sokol advises confirming calibration and checking against a digital meter before trusting any state-of-charge meter (Jul 30, 2024). This is general advice, not about LiTime.",
+   "kind": "review-opinion",
+   "source": "RV Electricity, Mike Sokol",
+   "url": "https://rvelectricity.substack.com/p/dont-believe-your-state-of-charge",
+   "quote": "Don't believe what your State-of-Charge meter tells you until you confirm calibration and check it against a digital meter for actual battery voltage.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Rival voltage limit",
+   "claim": "Victron's SmartShunt accepts 6.5-70 V DC, against 8-120 V claimed for the LiTime. A 72V-nominal pack is therefore outside the Victron's range but inside LiTime's stated range.",
+   "kind": "manual",
+   "source": "Victron SmartShunt manual, technical data",
+   "url": "https://www.victronenergy.com/media/pg/SmartShunt/en/technical-data.html",
+   "quote": "Supply voltage range 6.5 - 70 VDC",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Rival accuracy",
+   "claim": "Victron publishes \u00b10.4% current and \u00b10.3% voltage accuracy and a draw under 1 mA. No accuracy figure for the LiTime Bluetooth shunt appeared on any page that could be opened.",
+   "kind": "manual",
+   "source": "Victron SmartShunt manual, technical data",
+   "url": "https://www.victronenergy.com/media/pg/SmartShunt/en/technical-data.html",
+   "quote": "Accuracy of current measurement \u00b1 0.4%",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Rival measured accuracy",
+   "claim": "One user bench-tested one Victron SmartShunt 500A (posted Dec 12, 2025): it read 0.95 A at 1.0001 A, 4.89 A at 5.002 A and 9.80 A at 10.002 A, and drew over 3 mA. Another user argued the \u00b10.4% is of full scale. It is one unit, but shows small-load readings on a 500A shunt can be several percent off.",
+   "kind": "measured",
+   "source": "Victron Community, user mystudio",
+   "url": "https://community.victronenergy.com/t/mismatch-smartshunt-500a-and-specifications/50145",
+   "quote": "Specs say it should be acting within 0.4%.",
+   "read": "2026-12-24"
+  },
+  {
+   "topic": "Rival warranty",
+   "claim": "Victron advertises a 5-year standard warranty, against the 1 year in LiTime's listing copy.",
+   "kind": "policy",
+   "source": "Victron SmartShunt product page",
+   "url": "https://www.victronenergy.com/battery-monitors/smart-battery-shunt",
+   "quote": "industry-leading 5-year standard warranty and global repair service",
+   "read": "2026-12-24"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Does it have a screen?",
+   "answer": "No. LiTime's install steps say no separate display is fitted, and readings are viewed on a phone. LiTime's wired 500A Battery Monitor with Shunt is the version with a screen, on a 20 ft cable.",
+   "urls": [
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+    "https://bestautopicks.com/best-rv-battery-monitor/"
+   ]
+  },
+  {
+   "question": "Do I need an account or internet to use the app?",
+   "answer": "LiTime's app FAQ includes registering an account. The iOS release notes for late 2025 added a Guest Mode for use without a network, but do not say whether every shunt feature works in it. Set it up at home before relying on it off-grid.",
+   "urls": [
+    "https://www.litime.com/pages/app-download",
+    "https://apps.apple.com/us/app/litime/id6472779872"
+   ]
+  },
+  {
+   "question": "Will it work with my golf cart or non-LiTime battery?",
+   "answer": "LiTime states 8V-120V and support for LiFePO4, AGM and lead-acid batteries, and reproduced listing copy names 12V, 24V, 36V and 48V systems. Nothing opened limits it to LiTime batteries. No golf-cart test of this model was found.",
+   "urls": [
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+    "https://bestautopicks.com/best-rv-battery-monitor/"
+   ]
+  },
+  {
+   "question": "How is it installed?",
+   "answer": "Disconnect power, put the shunt in the battery's negative line, connect the voltage-sensing wire and secure the unit. LiTime's guide for its wired 500A monitor adds that every load and charger negative must be on the system side of the shunt, or its current will not be counted.",
+   "urls": [
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+    "https://www.litime.com/blogs/knowledge/what-is-a-battery-monitor"
+   ]
+  },
+  {
+   "question": "How accurate is it?",
+   "answer": "Unknown from the sources opened: no independent test and no readable maker accuracy figure for this Bluetooth model was found. As a guide to 500A shunts generally, one user measured a Victron SmartShunt reading 0.95 A at a 1 A reference, so small loads are the hard case.",
+   "urls": [
+    "https://community.victronenergy.com/t/mismatch-smartshunt-500a-and-specifications/50145",
+    "https://cleanenergybusinesscouncil.com/buying-guides/best-smart-battery-monitor-for-lifepo4/"
+   ]
+  },
+  {
+   "question": "How far does the Bluetooth reach?",
+   "answer": "LiTime claims up to 15 m for the shunt, while its app page advises staying within about 10 m of the battery with few obstacles. No independent range test was found.",
+   "urls": [
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+    "https://www.litime.com/pages/app-download"
+   ]
+  },
+  {
+   "question": "Will it drain my battery in storage?",
+   "answer": "LiTime says it uses less than 0.1 W. That has not been independently checked in anything found.",
+   "urls": [
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor"
+   ]
+  },
+  {
+   "question": "Is it waterproof or safe on a boat?",
+   "answer": "No waterproof rating was found, and one comparison table lists it as not specified. Listing copy mentions marine use, but without a rating it is prudent to choose a dry location. The explicit 'not waterproof' warning found is for LiTime's wired model.",
+   "urls": [
+    "https://batterywisely.com/best-bluetooth-lithium-battery-monitor/",
+    "https://bestautopicks.com/best-rv-battery-monitor/",
+    "https://ecogardenhouse.com/litime-500a-battery-monitor-review/"
+   ]
+  },
+  {
+   "question": "What is the warranty?",
+   "answer": "Reproduced listing copy says 1 year, matching the 1-year row for a 500A monitor in LiTime's policy. Cover applies only to purchases from LiTime's own site or official Amazon store and does not transfer to a new owner.",
+   "urls": [
+    "https://bestautopicks.com/best-rv-battery-monitor/",
+    "https://www.litime.com/pages/warranty-policy"
+   ]
+  },
+  {
+   "question": "Do I need this if my LiTime battery already has Bluetooth?",
+   "answer": "It may help if you want one reading for the whole bank. One LiTime battery owner reported the app stuck at 99% in standby when real charge was about 60%. That is a single 2024 report, and no source opened tests whether this shunt does better.",
+   "urls": [
+    "https://apps.apple.com/us/app/litime/id6472779872?see-all=reviews&platform=iphone"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "Victron SmartShunt 500A",
+   "why_compared": "It is the other screenless, app-read 500A Bluetooth shunt, and roundups that list the LiTime commonly list it too.",
+   "differences": "Victron covers 6.5-70 V against LiTime's stated 8-120 V, so LiTime suits higher-voltage packs such as 72V. Victron publishes \u00b10.4% current accuracy and under 1 mA draw, keeps up to 45 days of trends, has a VE.Direct port for GX and remote monitoring, documents automatic full-charge sync, and advertises a 5-year warranty against LiTime's 1 year. The standard Victron is IP21 and must be mounted dry, with IP65 models available. It has no buzzer or relay, and its temperature sensor is sold separately.",
+   "urls": [
+    "https://www.victronenergy.com/media/pg/SmartShunt/en/technical-data.html",
+    "https://www.victronenergy.com/media/pg/SmartShunt/en/operation.html",
+    "https://www.victronenergy.com/media/pg/SmartShunt/en/installation.html",
+    "https://www.victronenergy.com/battery-monitors/smart-battery-shunt",
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+    "https://bestautopicks.com/best-rv-battery-monitor/"
+   ]
+  },
+  {
+   "name": "Renogy 500A Battery Monitor with Shunt (RBM500)",
+   "why_compared": "It appears beside the LiTime in several roundups, as the choice for people who want a wired screen instead of a phone.",
+   "differences": "Renogy has a wired display with a 20 ft shielded cable and roundups say it has no Bluetooth or app; the LiTime is the reverse. Renogy is listed at 10-120 V and 1% accuracy, against LiTime's 8-120 V with no accuracy figure found. Renogy's own product page could not be opened, so these come from a Best Buy page and roundups.",
+   "urls": [
+    "https://www.bestbuy.com/site/questions/renogy-500a-battery-monitor-with-shunt-black/6612691",
+    "https://bestautopicks.com/best-rv-battery-monitor/",
+    "https://energylast.com/vetted/best-battery-shunt-monitor/"
+   ]
+  },
+  {
+   "name": "LiTime 500A Battery Monitor with Shunt (wired LCD version)",
+   "why_compared": "Same brand, same 500A and 8-120 V ratings and a similar name, so shoppers can easily mix them up.",
+   "differences": "The wired version shows readings on an LCD at the end of a 20 ft cable and has a buzzer, but no app, and needs a 94 x 57 mm panel cutout. The Bluetooth version needs no cutout or display cable but depends on a phone. A review says the wired version is not waterproof.",
+   "urls": [
+    "https://www.litime.com/blogs/knowledge/battery-shunt-vs-battery-monitor",
+    "https://www.litime.com/blogs/knowledge/what-is-a-battery-monitor",
+    "https://ecogardenhouse.com/litime-500a-battery-monitor-review/"
+   ]
+  }
+ ],
+ "not_found": [
+  "Maker's product page: https://www.litime.com/products/500a-battery-shunt returned HTTP 429 on every attempt, as did the Canadian and German product pages. Its spec table, FAQ and reviews were not read.",
+  "Independent measurements: no lab, bench, clamp-meter or video test of this exact shunt was found for accuracy, range, self-consumption or heat.",
+  "Accuracy: no figure for the Bluetooth model on any page opened. Search results showed \u00b11% for LiTime's wired monitor; that should not be carried over.",
+  "Manual: no shunt manual was visible in the readable part of LiTime's user-manuals page (the list was cut off). A Manuals+ copy of an 'LT-500A' manual refused access (403). Search summaries of it mention a starter-battery port and syncing capacity to 100% after a full charge, but this was not read and is not confirmed.",
+  "Box contents: not confirmed. Search summaries conflict (one mentions two sampling wires, a temperature sensor and tools; another lists a wire, screwdriver, reset pin, terminal wrench, screws and sticker), and neither source page could be opened.",
+  "Owner reports on this exact shunt: none could be opened. Amazon returned 503, eBay 403, and DIY Solar Forum, iRV2, Cartaholics, Forest River Forums and MyGrandRV returned 403. Searches turned up no Reddit threads.",
+  "Stud size, torque, waterproof rating, operating temperature, maximum bank capacity, and continuous versus peak current for the Bluetooth model: not confirmed on any page opened.",
+  "Whether app alarms send phone notifications in the background, and whether Guest Mode supports every shunt function: not documented in anything read.",
+  "Firmware history and long-term reliability for the shunt: nothing found. App support for it only appeared in version 2.5.0.",
+  "Google Play rating, reviews and minimum Android version: the page returned no usable content.",
+  "How LiTime has handled warranty claims on this shunt specifically: no documented cases found.",
+  "Electrical code or regulatory limits specific to this shunt: none came up in the pages read; no dedicated search was run.",
+  "Renogy's and Thornwave's own product pages (429) and the Thornwave PowerMon manual (unreadable or blocked) could not be read, so Thornwave is not listed as a rival. No Junctek or AiLi product pages were opened."
+ ]
+}

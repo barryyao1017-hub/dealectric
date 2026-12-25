@@ -1,0 +1,77 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "For a solar restart, the manual calls for enough sun, compatible startup behavior from the solar and storage systems, and Black Start enabled in the app.",
+   "issue": "The app setting is an explicit condition for automatic restart from AC-coupled solar. The manual gives a separate procedure for starting the system manually through the app.",
+   "fix": "For automatic restart from AC-coupled solar, BLUETTI requires sufficient solar power, both systems to meet their startup conditions, and Black Start enabled in the app.",
+   "url": "https://s4.bluettipower.com/bluetti/common/2025/10/AT1UserManual-1760077576906-68b1.pdf#page=10"
+  },
+  {
+   "sentence": "In the documented procedure, the loads reconnect once the batteries reach at least 20% charge.",
+   "issue": "The 20% threshold applies to the manual Black Start procedure. Reconnection requires manually switching the backup-load breaker back on.",
+   "fix": "For a manual solar restart, BLUETTI calls for keeping the backup loads disconnected during startup and manually reconnecting them once the batteries reach at least 20% charge.",
+   "url": "https://s4.bluettipower.com/bluetti/common/2025/10/AT1UserManual-1760077576906-68b1.pdf#page=10"
+  },
+  {
+   "sentence": "For generator auto-start, the AT1 manual specifies a normally open dry contact and calls for a generator that supports remote start and stop.",
+   "issue": "The manual specifies the normally open dry contact and automatic startup. BLUETTI’s product information explicitly states that the generator must support automatic start and stop.",
+   "fix": "The AT1 manual specifies a normally open dry contact for generator auto-start. BLUETTI’s product information says the generator must support automatic start and stop.",
+   "url": "https://www.bluetti-ess.com/products/ep6k"
+  },
+  {
+   "sentence": "TheClearBuy’s check of the AT1 manual found that BLUETTI excludes occupied living spaces and sites within 500 meters of the coast or exposed to sea breezes, and requires shelter or a cover outdoors.",
+   "issue": "The siting exclusions are supported. The outdoor requirement specifies a high-quality shelter or a waterproof cover to protect against direct sunlight and rain.",
+   "fix": "BLUETTI’s AT1 manual rules out occupied living spaces, sites within 500 meters of the coast, and sites exposed to sea breezes. For outdoor installations, it calls for a high-quality shelter or waterproof cover to protect the panel from direct sunlight and rain.",
+   "url": "https://theclearbuy.com/guides/bluetti-at1-smart-distribution-panel-whats-in-the-box/"
+  },
+  {
+   "sentence": "BLUETTI’s EP6K manual says charging stops at 30.2°F and resumes at 35.6°F, and output decreases above 113°F ambient.",
+   "issue": "The manual lists 30.2°F and 35.6°F as battery charging protection and recovery thresholds. It specifies ambient temperature for the separate 113°F output derating threshold.",
+   "fix": "BLUETTI lists 30.2°F as the EP6K battery’s low-temperature charging cutoff and 35.6°F as its charging recovery threshold. The manual separately says output decreases above an ambient temperature of 113°F.",
+   "url": "https://s4.bluettipower.com/bluetti/common/2025/10/EP6KUserManualEN-1760077528455-e1c7.pdf#page=78"
+  },
+  {
+   "sentence": "BLUETTI’s battery warranty defaults to a start date three months after production.",
+   "issue": "The warranty specifies the first day after the three-month period from production has elapsed.",
+   "fix": "The default start date for BLUETTI’s battery warranty is the day after the three-month period measured from production ends.",
+   "url": "https://s4.bluettipower.com/bluetti/common/2025/09/EP6k%C2%A0LimitedWarrantyEN-1759205438280-7793.pdf#page=4"
+  },
+  {
+   "sentence": "One commenter whose battery model was unclear reported draining to zero despite a low-charge setting, and drgath reported that raising the reserve prompted a switch to grid power within seconds.",
+   "issue": "The first commenter said the system would drain to zero unless they manually turned off AC output. Drgath said the system began drawing power from the grid within seconds. The post does not establish a complete switch to grid power.",
+   "fix": "One commenter whose battery model was unclear said the system would drain to zero despite the low-charge setting unless they manually turned off AC output. Drgath said the system began drawing power from the grid within seconds of raising the reserve.",
+   "url": "https://www.reddit.com/r/bluetti/comments/1pnqigr/at1_users_whats_your_experience_like_with_the/"
+  },
+  {
+   "sentence": "Tesla’s Expansion adds battery energy alone, and BLUETTI’s expansion design adds a battery and inverter with each EP6K.",
+   "issue": "The comparison is supported, but the cited Tesla system-design URL covers AC-coupled solar sizing. Tesla’s separate Expansion documentation explicitly confirms that the Expansion has no inverter.",
+   "fix": "Keep the sentence. Replace the Tesla citation with its Powerwall 3 Expansion Units documentation and retain the BLUETTI EP6K manual for the BLUETTI design.",
+   "url": "https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/SystemDesign/en-us/GUID-2F106183-5E3F-4B53-B407-F0BA7DD06211.html"
+  },
+  {
+   "sentence": "EcoFlow’s FAQ says an existing grid-tied array on the main panel stops generating during an outage in the setup it describes.",
+   "issue": "The cited DELTA Pro Ultra product page does not state this outage behavior. EcoFlow documents it in its separate article on adding DELTA Pro Ultra and Smart Home Panel 2 to an existing grid-tied rooftop system.",
+   "fix": "In EcoFlow’s illustrated DELTA Pro Ultra and Smart Home Panel 2 setup, the existing grid-tied rooftop array keeps its original wiring and shuts down during a grid outage.",
+   "url": "https://www.ecoflow.com/us/blog/saving-money-with-shp2"
+  },
+  {
+   "sentence": "Use the battery output in the specs above to plan which appliances can run together during an outage.",
+   "issue": "The supplied guide does not include the referenced specs row, and the fetched manual excerpt ends before the system specifications. The proposed 17.28 kW rating for three units remains unverified.",
+   "fix": "cut",
+   "url": "https://s4.bluettipower.com/bluetti/common/2025/10/EP6KUserManualEN-1760077528455-e1c7.pdf"
+  },
+  {
+   "sentence": "The manufacturer’s bundle page did not provide an itemized packing list, so have the seller or installer put the required combiner and any special power leads in writing.",
+   "issue": "The bundle URL displays BLUETTI’s general EnergyPro 6K overview, which does not itemize the three-unit shipment.",
+   "fix": "Ask the seller or installer for an itemized list showing whether the three-unit bundle includes the required combiner and any installation-specific power leads.",
+   "url": "https://www.bluettipower.com/products/3-energypro-6k-at1"
+  },
+  {
+   "sentence": "The certification row above flags UL 9540 as unconfirmed on BLUETTI’s product pages.",
+   "issue": "The supplied guide does not include the referenced certification row, and the fetched product overview contains no UL 9540 information.",
+   "fix": "cut",
+   "url": "https://www.bluettipower.com/pages/energypro-6k-home-energy-storage-system"
+  }
+ ]
+}

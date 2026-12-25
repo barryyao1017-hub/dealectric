@@ -1,0 +1,131 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "In a separate test, Geeky Gadgets reported that most of CNC Kitchen’s Raptor Pro ball-bar readings varied by about ±0.02 mm, with one measurement slightly outside the claimed specification.",
+   "issue": "The ±0.02 mm describes deviation from the ball bars’ reference lengths. The guide leaves the reference out, so the figure could be read as variation between repeated scans.",
+   "fix": "Geeky Gadgets reports that all but one of CNC Kitchen’s Raptor Pro ball-bar readings differed from the reference length by about ±0.02 mm. One reading fell slightly outside Creality’s claimed specification.",
+   "url": "https://www.geeky-gadgets.com/creality-raptor-pro-vs-revopoint/"
+  },
+  {
+   "sentence": "MatterHackers lists a supported object size of 5 to 4,000 mm per side for the blue laser modes, which use tracking markers.",
+   "issue": "MatterHackers lists the stated size range and marker tracking. Creality also documents marker-free laser scanning when the scanner is wired to a PC.",
+   "fix": "MatterHackers lists a supported object size of 5 to 4,000 mm per side for blue-laser scanning. The laser modes can track with markers, and Creality also lists marker-free laser scanning in wired PC mode.",
+   "url": "https://www.creality.com/products/creality-raptor-pro"
+  },
+  {
+   "sentence": "For a small bracket or knob, plan on using the laser mode and placing markers before you start.",
+   "issue": "The advice presents marker placement as a required setup step. Creality documents marker-free laser scanning in wired PC mode.",
+   "fix": "For a small bracket or knob below the infrared mode’s listed size range, use blue-laser scanning. If you use marker tracking, set out the markers before scanning.",
+   "url": "https://www.creality.com/products/creality-raptor-pro"
+  },
+  {
+   "sentence": "Its recommended Windows 10 or 11 setup moves up to a 10th-generation Core i7, 8 GB of video memory, and 32 GB of RAM.",
+   "issue": "SparkLab supports these figures, but Creality’s own store compatibility guide recommends a higher CPU tier and specifies an NVIDIA GPU model.",
+   "fix": "For 64-bit Windows 10 or 11, Creality’s store compatibility guide recommends a 13th-generation Intel Core i7 or better, an NVIDIA GeForce RTX 4060 with at least 8 GB of video memory or better, and at least 32 GB of RAM.",
+   "url": "https://store.creality.com/blogs/tutorial/creality-3d-scanner-compatibility-system-requirements"
+  },
+  {
+   "sentence": "SparkLab also lists Apple M1, M2, and M3 Macs with 16 GB of RAM and macOS 11.7.7 or later.",
+   "issue": "SparkLab lists those figures, but Creality’s store compatibility guide gives a different Mac configuration. The guide presents only the less demanding listing.",
+   "fix": "SparkLab lists M1, M2, and M3 Macs with at least 16 GB of RAM and macOS 11.7.7 or later. Creality’s store compatibility guide lists M3 or M4 Macs with at least 32 GB of RAM and macOS 14 or later for the Raptor Pro.",
+   "url": "https://store.creality.com/blogs/tutorial/creality-3d-scanner-compatibility-system-requirements"
+  },
+  {
+   "sentence": "In separate Creality Community Forum posts, one owner said a Windows 11 desktop with an RTX 5090 failed to detect the scanner even though a MacBook did, and another reported a USB 3 error on Windows 11 with a cable that worked on an M2 MacBook Pro.",
+   "issue": "The first owner said Windows Device Manager detected the scanner. The detection failure was in Creality Scan. The second report is accurate.",
+   "fix": "One Creality Community Forum owner said Creality Scan failed to recognize the Raptor Pro on a Windows 11 desktop with an RTX 5090, even though Device Manager detected it and the scanner worked on a MacBook. Another reported a USB 3 error in Creality Scan on Windows 11 using a cable that worked on an M2 MacBook Pro.",
+   "url": "https://forum.creality.com/t/raptor-pro-not-been-detectected-on-windows-11/52038"
+  },
+  {
+   "sentence": "Basic Tutorials estimates 30 to 60 minutes from setup to the first print, including a self-test that took about 16 minutes in its review.",
+   "issue": "The review estimates time until the printer is ready to start. It attributes the 16-minute self-test figure to the printer’s display.",
+   "fix": "Basic Tutorials estimates 30 to 60 minutes to get ready for a first print. The printer’s display estimated about 16 minutes for the self-test.",
+   "url": "https://basic-tutorials.com/reviews/gadget-reviews/creality-k2-pro-combo/"
+  },
+  {
+   "sentence": "One Creality Community Forum owner printed TPU 95A successfully from the external holder on a second try and attributed the first failure to spool drag.",
+   "issue": "The successful retry followed a failed print fed from a Space Pi Plus dryer. The owner described the external holder’s spool drag during a separate failed print.",
+   "fix": "One Creality Community Forum owner completed a TPU 95A test print from the external spool holder after the same print failed when fed from a Space Pi Plus dryer. The owner also reported that a separate print failed when the spool dragged on the external holder.",
+   "url": "https://forum.creality.com/t/space-pi-plus-as-a-tpu-feeder-on-a-k2-pro-the-filament-arrives-stretched-and-the-external-spool-arm-is-not-much-better/54203"
+  },
+  {
+   "sentence": "In one Creality Community Forum thread, four owners reported the printer stopping at 300 °C during a CFS filament change.",
+   "issue": "Three owners clearly describe experiencing the same hang. Another participant describes the behavior and suggests a rollback but does not clearly report experiencing a 300 °C hang during a CFS change on their own printer.",
+   "fix": "In one Creality Community Forum thread, several K2 Pro owners described the printer hanging at 300 °C while trying to print or change filament with the CFS.",
+   "url": "https://forum.creality.com/t/k2-pro-will-print-from-spool-but-hangs-at-300c-doing-nothing-when-trying-to-print-from-cfs/47519"
+  },
+  {
+   "sentence": "In a separate thread, four owners reported the FR2865 filament retraction error.",
+   "issue": "Four participants describe FR2865 or similar CFS retraction symptoms. The thread does not establish that all four saw that exact error code.",
+   "fix": "In a separate Creality Community Forum thread, four participants reported FR2865 or described similar CFS filament retraction failures.",
+   "url": "https://forum.creality.com/t/k2-pro-combo-cfs-fr2865-retrude-error-failed-to-exit-connections-during-filament-change-and-final-unload/51507"
+  },
+  {
+   "sentence": "One resolved it by removing a broken piece of filament from the extruder, and the original poster counted 14 failed jobs.",
+   "issue": "The original poster counted at least 14 failed or interrupted jobs. The guide treats that lower bound as an exact count and omits interrupted jobs.",
+   "fix": "One participant said removing a broken filament fragment from the extruder fixed the error. The original poster counted at least 14 failed or interrupted jobs.",
+   "url": "https://forum.creality.com/t/k2-pro-combo-cfs-fr2865-retrude-error-failed-to-exit-connections-during-filament-change-and-final-unload/51507"
+  },
+  {
+   "sentence": "A small, self-selected Creality Community Forum thread includes one happy owner with just under 3,000 hours and others who described failures at about 80 and 500 hours.",
+   "issue": "The owner at about 500 hours describes recurring errors and replacements but gives no hour count for when they began.",
+   "fix": "In a small, self-selected Creality Community Forum thread, one owner was happy with the printer after just under 3,000 hours. Another reported problems after about 80 hours, and an owner with about 500 hours described recurring errors and several repairs.",
+   "url": "https://forum.creality.com/t/k2-pro-owners-how-long-have-you-had-yours-any-problems/52652"
+  },
+  {
+   "sentence": "Creality’s store policy gives the printer and CFS a 12-month standard warranty, with three months for the hotend, nozzle, print platform, and belts.",
+   "issue": "The figures match the policy, which makes the standard warranty subject to local rules and sales-platform requirements.",
+   "fix": "Creality lists a 12-month standard warranty for the printer and CFS, subject to local rules and sales-platform requirements. It lists three months for the hotend, nozzle, print platform, and timing belts.",
+   "url": "https://store.creality.com/pages/return-policy"
+  },
+  {
+   "sentence": "Creality’s store policy gives you 14 calendar days to request a return, starting the day after receipt.",
+   "issue": "The window applies to eligible returns. Creality also requires buyers to contact customer service before sending anything back.",
+   "fix": "Under Creality’s store return policy, buyers can request an eligible return within 14 calendar days starting the day after receipt. Contact customer service before sending anything back.",
+   "url": "https://store.creality.com/pages/return-policy"
+  },
+  {
+   "sentence": "Whether the store will accept a return of just one item from this bundle remains unverified.",
+   "issue": "Creality’s terms of sale explicitly allow partial returns for qualifying bundle orders and explain how the refund is calculated.",
+   "fix": "Creality’s terms of sale allow partial returns on qualifying bundle orders. The refund is based on the returned item’s share of the bundle total.",
+   "url": "https://store.creality.com/pages/terms-conditions"
+  },
+  {
+   "sentence": "Makers101 favors the P2S for general home printing if your parts fit its 256 mm-per-side build volume.",
+   "issue": "Makers101 makes the recommendation for everyday PLA and PETG printing. The guide broadens it to home printing generally.",
+   "fix": "Makers101 favors the P2S for everyday PLA and PETG parts that fit its 256 mm-per-side build volume.",
+   "url": "https://makers101.com/bambulab-p2s-vs-creality-k2-pro-2025/"
+  },
+  {
+   "sentence": "The 3DPrinting.com hands-on review describes the MetroY Pro’s included battery handle for cable-free scanning.",
+   "issue": "3DPrinting.com confirms that the included mobile kit contains a battery pack and phone holder. Geeky Gadgets is the cited source that describes using the kit for wireless scanning.",
+   "fix": "3DPrinting.com lists a battery pack and phone holder in the MetroY Pro’s included mobile kit. Geeky Gadgets reports that CNC Kitchen used the kit for wireless handheld scanning.",
+   "url": "https://3dprinting.com/reviews/hands-on-review-revopoint-metroy-pro-3d-scanner/"
+  },
+  {
+   "sentence": "The Rockit coverage lists a 13th-generation Core i7, an RTX 3060, and 32 GB of RAM as the recommended PC setup.",
+   "issue": "CPHunt describes 32 GB as recommended. EINSTAR’s current product specifications label 32 GB the minimum and recommend at least 64 GB.",
+   "fix": "EINSTAR lists a 13th-generation Core i7-13700H and GeForce RTX 3060 Laptop GPU or better for Windows. It lists 32 GB of dual-channel DDR5 RAM as the minimum and recommends at least 64 GB.",
+   "url": "https://global.einstar.com/products/einstar-rockit"
+  },
+  {
+   "sentence": "A direct scan comparison between the Rockit and Raptor Pro remains unverified.",
+   "issue": "A 3DToday contributor published a direct comparison before December 25, 2026, with side-by-side scans of the same objects.",
+   "fix": "A 3DToday contributor compared the Rockit and Raptor Pro by scanning the same objects, including coins, a battery pack, and a metal steering-wheel base.",
+   "url": "https://3dtoday.ru/blogs/harh/shining-rockit-vs-creality-raptor-pro-sravnenie-3d-skanerov"
+  },
+  {
+   "sentence": "3DShelf, summarizing another reviewer’s tests, reports about 400 g of purge waste for a 125 g multicolor dragon and about 200 g for an 80 g three-color plate.",
+   "issue": "The Age of 3DP review confirms the dragon and waste weights. The three-color plate figures remain unverified against the underlying test.",
+   "fix": "Age of 3DP reported about 400 g of filament waste from printing a multicolor dragon that weighed about 125 g.",
+   "url": "https://unolaboratory.com/creality-k2-pro-combo/"
+  },
+  {
+   "sentence": "The full list of accessories packed with the Raptor Pro remains unverified.",
+   "issue": "Creality publishes a standard packing list for the Raptor Pro. The exact contents of the scanner box in this bundle remain unverified.",
+   "fix": "Creality’s Raptor Pro Quick Guide lists a USB 3.0 data cable, a power adapter with a plug adapter, a glass calibration plate, reflective markers, a lanyard, a USB-C adapter, a cleaning cloth, documentation, and a waterproof case as standard accessories. The exact contents of the scanner box in this bundle remain unverified.",
+   "url": "https://cdn.creality.com/ow/official/14a79cfd-a143-481c-b5a6-85c3ce6bf859.pdf#page=8"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The product record above lists the printer’s size, weight and motion system as unstated by LONGER.",
+   "issue": "The product record’s wording conflicts with LONGER’s published documentation. The Plus manual gives the machine dimensions and weight and describes the bed’s Y-axis movement.",
+   "fix": "cut",
+   "url": "https://cdn.shopify.com/s/files/1/0987/2808/3819/files/LK10-Plus-User-Manual.pdf?v=1787207281"
+  },
+  {
+   "sentence": "SimplyPrint identifies the machine as a Cartesian bed-slinger, and LONGER’s preflight instructions show the heated bed moving back and forth on the Y axis.",
+   "issue": "SimplyPrint calls the machine a bed-slinger. The cited page does not use the term Cartesian.",
+   "fix": "SimplyPrint identifies the LK10 Plus as a bed-slinger, and LONGER’s preflight instructions show the heated bed moving back and forth on the Y axis.",
+   "url": "https://simplyprint.io/compatibility/longer-lk10-plus"
+  },
+  {
+   "sentence": "SmarteraShop advises leaving extra room behind and around the machine for bed travel, cables, the spool and access to remove prints.",
+   "issue": "SmarteraShop advises allowing clearance for those items without specifying where that clearance should be.",
+   "fix": "SmarteraShop advises allowing extra space for bed travel, cables, the spool and access to remove prints.",
+   "url": "https://en.smarterashop.com/RU/collections/fdm-printer-build-volume-print-in-one-piece-or-split-your-model"
+  },
+  {
+   "sentence": "If your installation is missing the LK10 Plus preset, LONGER’s manual explains how to import the profile archive from the supplied USB stick.",
+   "issue": "The manual instructs users to extract the archive and copy its contents into the OrcaSlicer profiles folder. It does not describe importing the archive itself.",
+   "fix": "If OrcaSlicer is missing the LK10 Plus preset, LONGER’s manual directs you to close OrcaSlicer, extract the profiles archive from the supplied USB stick and copy the LONGER folder and accompanying profile file into OrcaSlicer’s profiles folder.",
+   "url": "https://cdn.shopify.com/s/files/1/0987/2808/3819/files/LK10-Plus-User-Manual.pdf?v=1787207281"
+  },
+  {
+   "sentence": "The product record above also lists the heat limits as unstated, but LONGER’s Plus manual specifies 300 °C at the nozzle and 110 °C at the bed.",
+   "issue": "The product record’s wording conflicts with the manufacturer’s manual, which explicitly gives both maximum temperatures.",
+   "fix": "LONGER’s LK10 Plus manual lists a maximum nozzle temperature of 300 °C and a maximum bed temperature of 110 °C.",
+   "url": "https://cdn.shopify.com/s/files/1/0987/2808/3819/files/LK10-Plus-User-Manual.pdf?v=1787207281"
+  },
+  {
+   "sentence": "Use that material profile when estimating a PETG job, since its flow limit affects the print time.",
+   "issue": "The flow limit affects the estimate when it constrains the requested extrusion speed. The sentence makes that effect sound unconditional.",
+   "fix": "When estimating a job with the Generic PETG profile, its flow limit can lengthen the estimate if OrcaSlicer has to slow extrusion moves.",
+   "url": "https://github.com/orcaslicer/orcaslicer/wiki/material_volumetric_speed_limitation"
+  },
+  {
+   "sentence": "Elegoo’s Neptune 4 Plus has the same bed dimensions and 15 mm less vertical build space, according to Elegoo’s specifications and LONGER’s Plus manual.",
+   "issue": "The 320 × 320 mm match is in the advertised printable area. Elegoo separately lists a 330 × 330 mm physical PEI platform, and the cited LONGER manual does not establish a physical plate-size match.",
+   "fix": "Both printers list a 320 × 320 mm printable area. The Neptune 4 Plus lists 385 mm of build height, 15 mm less than the LK10 Plus’s 400 mm.",
+   "url": "https://www.elegoo.com/products/neptune-4-plus-fdm-3d-printer"
+  },
+  {
+   "sentence": "Pruett Woodworking’s exact-model video description offers first impressions without a timed print or measured part.",
+   "issue": "The fetched description is truncated. The visible excerpt lists printer features and leaves the first-impressions characterization unverified. Playback and captions were also unverified.",
+   "fix": "The visible excerpt of Pruett Woodworking’s LK10 Plus video description highlights Klipper-powered printing and a 320 × 320 × 400 mm build volume. The excerpt gives no print time or part measurements.",
+   "url": "https://www.youtube.com/watch?v=hgY0jjGdrPs"
+  }
+ ]
+}

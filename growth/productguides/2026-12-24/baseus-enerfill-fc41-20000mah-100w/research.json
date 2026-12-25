@@ -1,0 +1,380 @@
+{
+ "product": "Baseus EnerFill FC41 Digital Display Power Bank, 20,000 mAh, 100 W, dual built-in USB-C cables, White (model E0028N, U.S. SKU E0028N04)",
+ "findings": [
+  {
+   "topic": "Which outputs actually support 100 W",
+   "claim": "The official E0028N quick-start guide specifies 20 V at 5 A, or 100 W, for the open USB-C port and built-in cable C1 when used individually. It lists the other built-in cable, C2, at 20 V and 3 A, or 60 W. The parts diagram identifies the two cables.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, pp. 1 and 6\u20137",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Regional discrepancy for the second cable",
+   "claim": "Baseus Australia lists C2 at 20 V and 3.25 A, or 65 W, for the Cosmic Black E0028N03. That differs from the model guide's 60 W. Both Baseus sources give 100 W to C1 and the open USB-C port.",
+   "kind": "maker",
+   "source": "Baseus Australia, E0028N03 specification table",
+   "url": "https://baseus.com.au/products/baseus-enerfill-fc41-digital-display-power-bank-with-dual-built-in-usb-c-cables-20000mah-100w",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Laptop and second device",
+   "claim": "With C1 in use, the guide gives C1 up to 65 W and gives the other built-in cable or the open USB-C port up to 35 W. Pairing C1 with USB-A gives 65 W plus 22.5 W.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, pp. 7\u20138",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Port combinations that cut charging speed",
+   "claim": "Pair C2 with either open port and the guide gives the pair a shared 5 V at 3 A, or 15 W. With all four outputs active, C1 gets up to 65 W and the other three share 15 W. Which cable the laptop uses matters as much as how many devices are connected.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, pp. 9\u201310",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Peak USB-C output",
+   "claim": "CHARGER HUB's April 30, 2026 bench review measured 19.70 V at the nominal 20 V/5 A load on the open USB-C port and reported about 99 W. The reviewer used FNB58 and WITRN instruments for loaded measurements.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB",
+   "url": "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Sustained laptop output",
+   "claim": "In CHARGER HUB's April 30, 2026 nominal 100 W discharge test, full power lasted only a few minutes. The Power-Z trace shows brief interruptions and a long stretch near 20 V at under 1.6 A after the early reductions. The complete run delivered 63.16 Wh over about 1 hour 45 minutes.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB Power-Z discharge trace",
+   "url": "https://img.ixbt.site/live/images/original/38/91/75/2026/04/18/0a75050e17.jpg?w=1250&format=jpeg",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Usable energy at a lower load",
+   "claim": "In the April 30, 2026 review, CHARGER HUB's Power-Z trace logged 62.13 Wh over about 3 hours 54 minutes at the nominal 5 V/3 A setting. The tested bank delivered about 12 Ah at the USB output in that run.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB Power-Z discharge trace",
+   "url": "https://img.ixbt.site/live/images/original/38/91/75/2026/04/18/7d8f9fa979.png?w=1250&format=jpeg",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Measured recharge time",
+   "claim": "CHARGER HUB's April 30, 2026 review recorded 75.11 Wh going into the bank over about 2 hours 30 minutes on a 20 V source. The Power-Z trace shows the input current falling well before the final taper.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB Power-Z recharge trace",
+   "url": "https://img.ixbt.site/live/images/original/38/91/75/2026/04/18/081d685d79.jpg?w=1250&format=jpeg",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Peak recharge input",
+   "claim": "WhatWatts lists a measured 63 W charging input for a retail E0028N. Its published procedure uses Power-Z logging and checks for power reductions during charging and discharging. The entry gives no test date.",
+   "kind": "measured",
+   "source": "WhatWatts E0028N test database",
+   "url": "https://whatwatts.github.io/d/powerbanks/baseus-enerfill-fc41-100w-20000-mah-e0028n/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Case temperature under load",
+   "claim": "CHARGER HUB's April 30, 2026 review recorded case temperatures of 41.7\u201343.7 \u00b0C in the nominal 100 W discharge test at about 21 \u00b0C ambient. During recharge, thermal images showed a case maximum of 32\u201333 \u00b0C at about 19 \u00b0C ambient.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB thermal measurements",
+   "url": "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Charging protocols differ by connector",
+   "claim": "Using a Power-Z tester for the April 30, 2026 review, CHARGER HUB detected USB PD 3.0 with fixed profiles up to 20 V/5 A and two PPS ranges at the open USB-C port. The reviewer detected 44 W UFCS and Quick Charge 2.0 on one integrated lead. The review gives no wattage measurements from a connected phone.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB",
+   "url": "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Pass-through measured on the bench",
+   "claim": "In the April 30, 2026 review, CHARGER HUB observed only 5 V output with a charger and load attached at the same time. The published test does not specify the wall adapter's wattage, so it leaves Baseus's 65 W charger recommendation unverified.",
+   "kind": "measured",
+   "source": "iXBT Live, CHARGER HUB",
+   "url": "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Pass-through charger requirement",
+   "claim": "Baseus U.S. recommends a charger rated at least 65 W for stable pass-through and says input below 30 W can interrupt charging to a high-power device. The FAQ gives no guaranteed laptop output wattage during pass-through.",
+   "kind": "maker",
+   "source": "Baseus U.S. product FAQ",
+   "url": "https://www.baseus.com/products/enerfill-fc41-digital-display-power-bank-20000mah-100w",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Intermittent charging reported by owners",
+   "claim": "Three distinct Slickdeals commenters described charging cutouts in the exact-model thread in August 2026. TylerE2384 reported that his phone and laptop could stop charging while the bank still had power and that reconnecting restarted it. NateN8140 and mvp112 associated the issue with low-draw devices. NateN8140 said connecting a second device usually kept charging active. The posts do not establish how frequently the issue occurs across units.",
+   "kind": "owner-report",
+   "source": "Slickdeals E0028N discussion, TylerE2384, NateN8140 and mvp112",
+   "url": "https://slickdeals.net/f/19870965-baseus-100w-portable-laptop-charger-w-built-in-dual-usb-c-cables-digital-display-20000mah-33-29-free-shipping-w-prime-or-orders-35?p=186049131",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "OnePlus 12 cable behavior",
+   "claim": "Single owner anecdote. On August 14, 2026, slipperybargainsman said a OnePlus 12 showed ultra-fast charging on the shorter built-in cable and regular fast charging on the longer cable, with the phone connected alone. The owner supplied no meter readings.",
+   "kind": "owner-report",
+   "source": "Slickdeals E0028N discussion, slipperybargainsman",
+   "url": "https://slickdeals.net/f/19870965-baseus-100w-portable-laptop-charger-w-built-in-dual-usb-c-cables-digital-display-20000mah-33-29-free-shipping-w-prime-or-orders-35?p=186049131",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Case and label wear",
+   "claim": "Single verified-owner anecdote for Cosmic Black. On August 24, 2026, TheTrueCoder reported a gouge in the soft-touch housing after lending out the bank and said the low-contrast technical text on the back became hard to read after use.",
+   "kind": "owner-report",
+   "source": "PB Tech verified owner review, TheTrueCoder",
+   "url": "https://www.pbtech.co.nz/product/BAPBAS0099/Baseus-EnerFill-FC41-Digital-Display-Power-Bank-wi?is-review=1",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Laptop charging in everyday use",
+   "claim": "Two separate PB Tech verified owners of Cosmic Black described using the bank to charge a laptop. TheTrueCoder, on August 24, 2026, said it was useful with a laptop whose original charger was 65 W. WarwickB62, on November 28, 2026, also reported charging a laptop and said the bank could charge and discharge simultaneously. Neither specified the laptop model or measured the output.",
+   "kind": "owner-report",
+   "source": "PB Tech verified owner reviews, TheTrueCoder and WarwickB62",
+   "url": "https://www.pbtech.co.nz/product/BAPBAS0099/Baseus-EnerFill-FC41-Digital-Display-Power-Bank-wi?is-review=1",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Owner experience with bulk and refill time",
+   "claim": "Single verified-purchase anecdote for Cosmic Black. On October 30, 2026, Allegro buyer C...6 described the bank as heavy and thick, reported a two-to-three-hour refill and liked having the cables built in. The buyer did not identify the wall charger.",
+   "kind": "owner-report",
+   "source": "Allegro verified purchase review, C...6",
+   "url": "https://allegro.pl/produkt/powerbank-baseus-20000-mah-czarny-643cc85b-485c-4c6d-a21a-1d7cb3a7406a?offerId=18900043697&fromInactiveOffer=archived",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Low-current mode and controls",
+   "claim": "The guide shows wired setup using the power button and connectors, with no app or account step. One press turns the bank on, a long press turns it off, and a double press toggles low-current mode for small accessories.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, pp. 2\u20134",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "How to connect a wall charger",
+   "claim": "Both built-in USB-C cables and the open USB-C port accept input. The highest input profile shown is 20 V at 3.25 A, or 65 W. The open port can be used with a separate cable when the built-in leads are too short to reach the charger.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, pp. 5\u20136",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Dimensions and operating limits",
+   "claim": "The model guide lists 152 \u00d7 66 \u00d7 27 mm and 421 g. It specifies operation at 0\u201330 \u00b0C in non-tropical areas and storage at 0\u201340 \u00b0C. For bag fit, the guide's dimensions are more specific than the conflicting dimensions in the U.S. storefront table.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, p. 12",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "MacBook charging and fast-charge thresholds",
+   "claim": "Apple says USB-C Macs accept USB Power Delivery. For MacBook Air fast charging, Apple lists a 70 W adapter and also lists 67 W for 13.6-inch models. The FC41's 65 W shared-output mode is below both listed adapter ratings. Apple's fast-charge setup for 16-inch MacBook Pro models introduced in 2021 or later uses a 140 W adapter or a listed display.",
+   "kind": "compatibility",
+   "source": "Apple Support, Fast charge your MacBook Air or MacBook Pro",
+   "url": "https://support.apple.com/en-us/102378",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Steam Deck compatibility",
+   "claim": "Valve specifies a 45 W USB-C PD 3.0 supply for the Steam Deck. The FC41's open USB-C port meets that requirement on paper when used alone. Its 35 W allocation alongside C1 falls below Valve's supply rating.",
+   "kind": "compatibility",
+   "source": "Valve Steam Deck technical specifications",
+   "url": "https://www.steamdeck.com/en/tech",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Lightning iPhones need their own cable",
+   "claim": "Apple lists its USB-C to Lightning cable for iPhone 14, 13 and 12 models. For a Lightning iPhone, use the FC41's open USB-C port with a USB-C to Lightning cable. The two integrated leads terminate in USB-C.",
+   "kind": "compatibility",
+   "source": "Apple USB-C to Lightning Cable compatibility list",
+   "url": "https://www.apple.com/shop/product/muq93am/a/usb-c-to-lightning-cable-1-m",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Official box contents",
+   "claim": "The model guide illustrates one power bank with its integrated leads, one safety manual, one quick-start guide and one emoji sticker sheet. It lists no wall adapter or separate charging cable.",
+   "kind": "manual",
+   "source": "Baseus E0028N Quick Start Guide, p. 11",
+   "url": "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "White U.S. retail package",
+   "claim": "Baseus's Starlight Off-White listing on Newegg specifies the integrated cables, user manual and 24-month warranty with lifetime support. Its package list names no separate charging cable or wall adapter.",
+   "kind": "maker",
+   "source": "Baseus Brand Store on Newegg, Starlight Off-White E0028N",
+   "url": "https://www.newegg.com/starlight-off-white-baseus-e0028n-20000-milliamp-hours/p/39G-00F3-000A0",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Warranty length and claim process",
+   "claim": "The exact-model guide promises a 24-month warranty and lifetime technical support. Baseus's policy starts the warranty at delivery, directs buyers to their purchase channel first and asks Baseus.com customers for an order number or sales invoice. A replacement carries the unused portion of the original warranty.",
+   "kind": "policy",
+   "source": "Baseus U.S. warranty policy and E0028N Quick Start Guide",
+   "url": "https://www.baseus.com/pages/warranty-information",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Warranty remedies and exclusions",
+   "claim": "Baseus lists return, replacement or repair as possible remedies based on the issue and purchase channel. Its exclusions include insufficient proof of purchase, unauthorized resellers, third-party repairs and damage from misuse such as drops or water.",
+   "kind": "policy",
+   "source": "Baseus U.S. warranty policy",
+   "url": "https://www.baseus.com/pages/warranty-information",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "U.S. carry-on rules",
+   "claim": "The guide rates the bank at 73 Wh, below the FAA's ordinary 100 Wh limit. The FAA requires power banks in carry-on baggage, with terminals protected from short circuits. Remove the bank and keep it in the cabin if the carry-on is checked at the gate.",
+   "kind": "regulation",
+   "source": "FAA PackSafe and Baseus E0028N Quick Start Guide",
+   "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "International in-flight use",
+   "claim": "ICAO's 2025\u20132026 Technical Instructions addendum limits passengers to two power banks, prohibits recharging the banks on board and recommends against using them to charge other devices in flight. The FC41's 73 Wh rating addresses capacity eligibility. The airline's rules also matter for in-flight use.",
+   "kind": "regulation",
+   "source": "ICAO, information on Addendum No. 1 to the 2025\u20132026 Technical Instructions",
+   "url": "https://www.icao.int/filebrowser/download/92841?fid=92841#page=1",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Domestic flights in China",
+   "claim": "Beijing's official English notice says Chinese domestic flights bar power banks with absent or unclear CCC markings and recalled models or batches. A legible CCC mark on the exact U.S. White SKU could not be verified.",
+   "kind": "regulation",
+   "source": "Beijing Municipal Government, notice on the CAAC rule effective June 28, 2025",
+   "url": "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html",
+   "read": "2026-12-25"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Do both built-in cables deliver 100 W, and what happens when I plug in a second device?",
+   "answer": "Baseus's model guide gives 100 W to built-in C1 and the open USB-C port individually. It gives C2 a 60 W ceiling. With both built-in cables attached, C1 gets up to 65 W and C2 up to 35 W. With all four outputs active, C1 gets up to 65 W and the others share 15 W.",
+   "urls": [
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf"
+   ]
+  },
+  {
+   "question": "How much energy can I actually get out, and will it hold 100 W?",
+   "answer": "CHARGER HUB's April 30, 2026 test logged 62.13 Wh at the nominal 5 V/3 A setting and 63.16 Wh in a run starting at the nominal 100 W setting. The bank held its top output for only a few minutes before reducing power. The roughly 62\u201363 Wh was delivered at the USB output, before losses in the device being charged.",
+   "urls": [
+    "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html"
+   ]
+  },
+  {
+   "question": "Will it fast-charge my MacBook Air?",
+   "answer": "For a USB-C MacBook Air, use C1 or the open USB-C port by itself to access the higher power profiles. Apple lists 70 W for its fast-charge setup and 67 W for 13.6-inch models. The FC41's 65 W shared mode can still charge the laptop. A timed fast-charge result for this bank and the Air remains unverified.",
+   "urls": [
+    "https://support.apple.com/en-us/102378",
+    "https://support.apple.com/en-us/109509",
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf"
+   ]
+  },
+  {
+   "question": "Will it power my Steam Deck while I play?",
+   "answer": "The open USB-C port used alone meets Valve's 45 W USB-C PD 3.0 supply requirement on paper. Use that port with a suitable USB-C cable. Some shared configurations cut it to 35 W or less. Actual gameplay runtime with this bank remains unverified.",
+   "urls": [
+    "https://www.steamdeck.com/en/tech",
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+    "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html"
+   ]
+  },
+  {
+   "question": "Can I recharge the bank and my laptop at the same time?",
+   "answer": "Baseus advertises pass-through and recommends a 65 W or higher wall charger. One PB Tech owner reported simultaneous charging without measuring output. CHARGER HUB saw only 5 V output in its pass-through setup, so laptop-speed pass-through remains unverified.",
+   "urls": [
+    "https://www.baseus.com/products/enerfill-fc41-digital-display-power-bank-20000mah-100w",
+    "https://www.pbtech.co.nz/product/BAPBAS0099/Baseus-EnerFill-FC41-Digital-Display-Power-Bank-wi?is-review=1",
+    "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html"
+   ]
+  },
+  {
+   "question": "What wall charger do I need, and how long does a refill take?",
+   "answer": "For the highest input profile, use a USB-C PD wall charger that supplies 20 V at 3.25 A. Either built-in cable or the open USB-C port can recharge the bank. Baseus advertises about two hours, and CHARGER HUB logged about two and a half hours in its test.",
+   "urls": [
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+    "https://www.newegg.com/starlight-off-white-baseus-e0028n-20000-milliamp-hours/p/39G-00F3-000A0",
+    "https://www.ixbt.com/live/supply/obzor-vneshnego-akkumulyatora-baseus-enerfill-fc41-100w-20000-mah-moschnost-shredingera-100-vt-est-no-ne-dlya-vseh-i-ne-vsegda.html"
+   ]
+  },
+  {
+   "question": "How do I charge earbuds or a smartwatch if the bank keeps switching off?",
+   "answer": "Double-press the power button to turn on low-current mode and connect the accessory with its normal charging cable or puck. Two Slickdeals users described cutoffs with low-draw devices. Their posts do not show whether they tried low-current mode.",
+   "urls": [
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+    "https://slickdeals.net/f/19870965-baseus-100w-portable-laptop-charger-w-built-in-dual-usb-c-cables-digital-display-20000mah-33-29-free-shipping-w-prime-or-orders-35?p=186049131"
+   ]
+  },
+  {
+   "question": "Can I take the 73 Wh bank on a plane?",
+   "answer": "It falls below the FAA's ordinary 100 Wh ceiling. Pack it in carry-on baggage, protect its terminals and remove it if the carry-on is gate-checked. Check the airline's quantity and in-flight use rules. Chinese domestic flights also require a readable CCC mark, which remains unverified for the U.S. White SKU.",
+   "urls": [
+    "https://www.baseus.com/products/enerfill-fc41-digital-display-power-bank-20000mah-100w",
+    "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+    "https://www.icao.int/filebrowser/download/92841?fid=92841#page=1",
+    "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html"
+   ]
+  },
+  {
+   "question": "Does the White model come with a wall charger or an extra cable?",
+   "answer": "The included charging leads are the two built-in USB-C cables. The official E0028N guide lists the bank, safety manual, quick-start guide and sticker sheet. The U.S. Starlight Off-White listing likewise lists no wall adapter or separate cable.",
+   "urls": [
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf",
+    "https://www.newegg.com/starlight-off-white-baseus-e0028n-20000-milliamp-hours/p/39G-00F3-000A0"
+   ]
+  },
+  {
+   "question": "What warranty do I get, and what do I need to start a claim?",
+   "answer": "Baseus specifies a 24-month warranty and lifetime technical support. Start with the seller or purchase platform. For a Baseus.com order, keep the order number or sales invoice. The policy says a replacement keeps the remaining term of the original purchase.",
+   "urls": [
+    "https://www.baseus.com/products/enerfill-fc41-digital-display-power-bank-20000mah-100w",
+    "https://www.baseus.com/pages/warranty-information"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "UGREEN Nexode 20,000 mAh 165 W with Retractable USB-C Cable (55987)",
+   "why_compared": "It matches the FC41's nominal capacity and adds built-in cable convenience with a higher two-device USB-C power budget.",
+   "differences": "UGREEN specifies one retractable USB-C cable, 100 W plus 65 W across the two USB-C connections and up to 100 W recharge input. It lists about 535 g. The FC41 manual lists two built-in leads, 65 W plus 35 W across them and 421 g. In Lewis Maddison's August 17, 2025 TechRadar review, the UGREEN refilled in about 1 hour 40 minutes and took a 57 Wh ThinkPad T14s Gen 4 from 5% to 90% before running out. Sources read December 25, 2026.",
+   "urls": [
+    "https://us.ugreen.com/products/ugreen-retractable-cable-power-bank-20000mah",
+    "https://www.techradar.com/phones/phone-accessories/ugreen-nexode-power-bank-20000mah-165w-review",
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf"
+   ]
+  },
+  {
+   "name": "Anker Laptop Power Bank 25,000 mAh 165 W (A1695)",
+   "why_compared": "It has the same two-built-in-cable setup for laptop travelers who want more battery capacity and stronger output with multiple devices.",
+   "differences": "Anker specifies 90 Wh, up to 165 W with two devices, up to 130 W with three or four, and a peak 100 W recharge rate. One built-in USB-C cable retracts to the body and extends to 2.3 ft. The second is a 0.98 ft carrying strap. Anker lists 595 g, compared with 421 g and 73 Wh in the FC41 manual. Sources read December 25, 2026.",
+   "urls": [
+    "https://www.anker.com/products/a1695-anker-power-bank-25000mah-165w",
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf"
+   ]
+  },
+  {
+   "name": "INIU 20,000 mAh 65 W Power Bank (P62-E1)",
+   "why_compared": "An FC41 discussion explicitly raised INIU's compact line as an alternative. The P62-E1 is a same-capacity match for buyers prioritizing carry weight.",
+   "differences": "INIU lists 323 g, a detachable USB-C lanyard cable, 65 W maximum single-port output, 45 W plus 20 W across both USB-C ports and 45 W recharge input. The FC41 manual lists 421 g, two fixed USB-C leads, a 100 W single-output peak and 65 W recharge input. Sources read December 25, 2026.",
+   "urls": [
+    "https://iniushop.com/products/iniu-p62-e1-power-bank-smallest-20000mah-65w?variant=44915616678066",
+    "https://slickdeals.net/f/19870965-baseus-100w-portable-laptop-charger-w-built-in-dual-usb-c-cables-digital-display-20000mah-33-29-free-shipping-w-prime-or-orders-35?p=186049131",
+    "https://cdnus.baseuscloud.com/overseas/manual/3wDaKHy2swpdg4ONBqwMX36RFKSR2nD3.pdf"
+   ]
+  }
+ ],
+ "not_found": [
+  "No bench test explicitly identified the U.S. White E0028N04 sample or tested multiple retail units. The detailed iXBT review used a black E0028N. The WhatWatts record does not establish a second independent replication.",
+  "No independent measurement of the White unit's individual built-in cable limits or all port combinations. The exact-model quick-start guide and Baseus Australia's black-unit listing disagree on the C2 standalone ceiling.",
+  "No quantified laptop pass-through test using an identified 65 W or higher input charger and a documented USB-C load. No test established whether connecting or removing a second device interrupts the first device in each port combination.",
+  "No independent timed MacBook Air, Steam Deck, iPhone 17 Pro or Galaxy S25 Ultra charging test with this exact bank. No measured gaming-runtime gain or minimum load and timeout for low-current mode.",
+  "No model-specific firmware release notes, documented cable replacement procedure, cycle-life test or confirmed permanent fix for the reported charging cutouts.",
+  "No documented E0028N warranty claim outcome, turnaround time or resolution after escalation. Amazon review access was blocked, and the Ozon listing surfaced reviews of other Baseus models, so those reports were excluded from the owner counts.",
+  "No verified CCC marking for the U.S. White SKU. The CPSC and Baseus recall notices checked named other models, and no notice naming E0028N was located.",
+  "No reliable shopper data ranking the most common FC41 questions or the rivals most frequently cross-shopped. The questions come from the product FAQ, manual, bench review and owner discussions. The rivals cover the closest documented trade-offs in integrated cables, simultaneous output and weight."
+ ]
+}

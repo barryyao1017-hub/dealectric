@@ -1,0 +1,178 @@
+{
+ "sections": [
+  {
+   "h": "What hands-on Rigil Lite demos measured",
+   "p": [
+    "Scanner reseller Vision Miner reported capturing one automotive interior component in place in under two minutes, with no surface prep or markers. Its demo description leaves out the resolution setting, meshing time, and dimensional error. In a separate review for 3DHeaven, Manuel Strauß found the Lite noticeably faster at capturing data than the Revopoint MetroY Pro. His roughly 15-minute capture of a Makita plunge-saw base plate was on the MetroY Pro, and he gave no corresponding time for the Lite.",
+    "Scan Print Drive used a manufacturer-supplied Rigil Lite in the Regular Edition configuration for a whole-car demo. The video description gives no dimensional check or total scan-to-mesh time. In EINSTAR’s own black-truck demo, Vivi Lin used IR at a 1.5 mm resolution setting with texture, feature, and marker alignment together. The Rigil quick-start guide directs users with large datasets to EXScan Rigil for desktop processing, so plan for that option if whole vehicles will be a regular job.",
+    "For tight spaces such as a footwell, check how far back you can hold the scanner while keeping the surface in view. Afinia lists a working distance of 170–550 mm in Laser HD and 160–1,500 mm in IR Rapid."
+   ]
+  },
+  {
+   "h": "Tracking on smooth parts and accuracy for fitted parts",
+   "p": [
+    "For parts with few or repetitive surface features, SHINING 3D recommends placing markers on the surface for Marker Alignment or adding distinctive geometric features on or around the part for Feature Alignment. It calls for randomly spaced markers away from highly curved spots and recommends scanning spray for transparent or difficult reflective surfaces. After several months of use, EINSTAR forum owner bobness reported that marker tracking recovered slowly after a loss and that turning the scanner over a sharp edge could trigger a loss. On one difficult part, that owner got a better scan with 67 stickers and spray.",
+    "In a separate report on r/3DScanning, one owner, Wonderful_Hawk_6186, praised tracking, mesh detail, and hole filling after scanning 15 objects. That owner found the software less intuitive than the software for scanners they had used before. EINSTAR’s desktop release notes also list texture-assisted marker-free laser tracking as a feature added in earlier EXScan Rigil builds.",
+    "Afinia lists 0.05 mm as the finest published Laser HD resolution setting. If you need a scan to hold a fit tolerance across a panel or mounting points, look for dimensional measurements against a known reference. 3DJake gives a volumetric accuracy figure in its Lite listing, while EINSTAR’s Lite FAQ assigns that figure to the full Rigil. The factory ball-bar results published by 3Druck also identify the full Rigil as the model tested."
+   ]
+  },
+  {
+   "h": "First setup, local exports, and Fusion",
+   "p": [
+    "SHINING 3D’s setup manual calls for a network connection and a Passport account to activate the scanner. You can skip activation and go straight to scanning, with cloud uploads and file transfers to a computer disabled on that setup path. After activation, the export manual describes a local route for leaving the cloud out of the workflow. Save the mesh to Models, disconnect any active EXScan Rigil connection, and enable USB Drive Mode before transferring over a USB-C data cable.",
+    "The on-device export manual lists STL, OBJ, and PLY. If you captured the scan with texture disabled, the documented onboard mesh export is STL only. Autodesk’s Fusion help says Insert Mesh brings STL or OBJ in as a mesh body. Josiah Fallaise demonstrated the additional design step by using a Lite scan of a clay mold to build a design in Fusion.",
+    "If you want to switch to a computer midway through a job, finish capturing the part before importing the project. The EXScan Rigil 1.4.0 manual says the desktop app keeps the point clouds from imported Lite projects for meshing and measurement. Any additional capture for that project has to happen on the scanner."
+   ]
+  },
+  {
+   "h": "Windows and Mac requirements for EXScan Rigil",
+   "p": [
+    "EINSTAR Support’s December 21 listing puts the Windows build on 64-bit Windows 11 and recommends a Core i7-13700H or Ryzen 9 7900X or better, at least 64 GB of RAM, and a GeForce RTX 3060 or better. The same listing calls for macOS Tahoe 26.2 or later and recommends at least 24 GB of unified memory. Its listed Apple chips include M1 Max, M1 Ultra, M3 Pro, and M4 Pro, and it excludes MacBook Air from the recommended models.",
+    "EINSTAR lists desktop builds 1.4.0-44 for Windows and 1.4.0-32 for macOS, both requiring scanner firmware V1.4.0. If your workflow depends on opening older projects, check that with a project you can afford to duplicate. In October, one Lite owner, bobness, reported that Mac build 1.4.0-23 crashed when upgrading and opening some saved projects. The owner filed a ticket, and the forum thread records no outcome.",
+    "In November, another Lite owner, lavrgs, reported that a scanner update to build -43 left them without matching desktop software. The same owner reported on Reddit that EXScan flagged their Core i5, 16 GB HP ZBook Fury G9 with an NVIDIA RTX 1000 before they transferred or processed a scan. The initial warning came before any scan transfer. In a follow-up, the owner reported limited success with the same computer after closing processes that used memory, without detailing which processing steps they completed."
+   ]
+  },
+  {
+   "h": "Regular Edition box contents, spare batteries, and warranty",
+   "p": [
+    "Afinia identifies the Regular Edition as part 44398, barcode 6970163089850. Contrive’s packing list includes a calibration board, a universal holder, a carrying case, and 3 mm and 6 mm reflective markers. Contrive lists the turntable and magnetic targets under the separate Pro Accessory Kit. SHINING 3D’s manual calls for calibration before first use, after one to two weeks idle, after significant vibration, or when tracking or accuracy deteriorates.",
+    "3WAY lists two rechargeable batteries, a separate dual-battery charger, a power adapter, and a USB-C data cable in the standard kit. For spares, EINSTAR specifies 21700 cells rated at 3.6 V and 5,500 mAh, measuring 75.4 ± 0.3 mm long and 21.7 ± 0.3 mm across. The manual says to install cells within 10 percentage points of each other in charge to avoid unreliable readings or automatic shutdown. The available Lite demos leave actual runtime, recharge time, and whether an active capture survives a battery change unverified.",
+    "EINSTAR’s US direct-store policy gives new EinScan units 12 months of manufacturing-defect coverage, usually starting at first activation. For an approved defect within 14 days of arrival, it provides replacement and prepaid return arrangements and requires prior authorization, original packaging, and accessories. For standard repairs after that window, the buyer pays inbound freight and EINSTAR targets seven to 14 working days from receipt. If you’re buying through a dealer, check its service terms. Contrive, for example, offers a setup call and 30 days of priority text and email support on its own purchases."
+   ]
+  },
+  {
+   "h": "How the Lite compares with the full Rigil, Rockit, and Sermoon P1",
+   "p": [
+    "For frequent laser scanning or jobs that call for a published volumetric specification, compare the full EinScan Rigil. EINSTAR rates its crossed-laser capture at 4.8 million points per second and specifies Laser HD volumetric accuracy of up to 0.04 mm + 0.06 mm/m. EINSTAR lists a full Rigil configuration with 24 GB of memory and 512 GB of UFS storage, so check the model name or part number to identify the Lite.",
+    "EINSTAR lists the Rockit at 420 g with its battery and says it runs with EXStar on a supported phone, tablet, or computer. If you already have a suitable host and want less weight in your scanning hand, the Rockit is worth comparing.",
+    "The Sermoon P1 has a single blue laser line option, and Creality specifies volumetric accuracy of 0.02 mm + 0.06 mm/m for blue-laser scanning. In Digital Camera World, Rob Redman reported around an hour of continuous use per P1 battery and about an hour to recharge. He described the batteries as hot-swappable without downtime. If desktop Mac compatibility matters, Creality’s recommended configuration starts at macOS 14 with an M3, M4, or M5 and at least 32 GB of memory."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Timed in-car capture and details omitted from the demo description, Vision Miner field demo",
+   "url": "https://www.youtube.com/watch?v=KFpSwFeolws"
+  },
+  {
+   "claim": "Relative capture speed and timed MetroY Pro example, Manuel Strauß for 3DHeaven",
+   "url": "https://www.3dheaven.de/testberichte/revopoint-metro-y-pro-advanced-kit"
+  },
+  {
+   "claim": "Whole-car demo on the Regular Edition configuration, Scan Print Drive",
+   "url": "https://www.youtube.com/watch?v=wuDs-JC4mks"
+  },
+  {
+   "claim": "Black-truck scan settings and combined alignment, Vivi Lin on the EINSTAR User Community",
+   "url": "https://forum.einstar.com/t/a-black-truck-scanned-with-einscan-rigil-lite/2245"
+  },
+  {
+   "claim": "Desktop processing for large datasets, SHINING 3D Rigil Series quick-start guide",
+   "url": "https://docs.shining3d.com/einscan-rigil/latest/en-us/quick-guide/"
+  },
+  {
+   "claim": "Working distances, finest Laser HD resolution setting, and Regular Edition identifiers, Afinia",
+   "url": "https://afinia.com/products/einscan-rigil-lite"
+  },
+  {
+   "claim": "Markers, geometric references, and spray guidance, SHINING 3D scan preparation manual",
+   "url": "https://docs.shining3d.com/einscan-rigil/latest/en-us/scan-preparation/"
+  },
+  {
+   "claim": "One owner’s sharp-edge tracking and surface preparation experience, bobness on the EINSTAR User Community",
+   "url": "https://forum.einstar.com/t/tracking-markers/2350"
+  },
+  {
+   "claim": "One owner’s tracking, mesh, and software feedback after scanning 15 objects, Wonderful_Hawk_6186 on r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1nl9box/opinions_just_trying_to_make_a_decision_looking/"
+  },
+  {
+   "claim": "Desktop requirements, current builds, matching scanner firmware, and prior tracking feature, EINSTAR Support",
+   "url": "https://support.einstar.com/support/solutions/articles/60001600504-download-exscan-rigil-pc-software-for-einscan-rigil-"
+  },
+  {
+   "claim": "Retailer attribution of a volumetric accuracy figure to the Lite, 3DJake",
+   "url": "https://www.3djake.com/shining-3d/einscan-rigil-lite"
+  },
+  {
+   "claim": "Full Rigil attribution of the volumetric figure and compatible spare-cell specifications, EINSTAR Rigil Lite FAQ",
+   "url": "https://www.einstar.com/pages/download-center-einscan-rigil-lite"
+  },
+  {
+   "claim": "Factory ball-bar table identifying the full Rigil as the tested model, 3Druck sponsored launch coverage",
+   "url": "https://3druck.com/en/scanner/shining-3d-introduces-a-scan-rigil-lite-and-expands-the-all-in-one-series-rigil-55155846/"
+  },
+  {
+   "claim": "Activation, restrictions when skipping setup, and battery charge matching, SHINING 3D activation and connection manual",
+   "url": "https://docs.shining3d.com/einscan-rigil/latest/en-us/device-activation/"
+  },
+  {
+   "claim": "On-device mesh formats and USB Drive Mode transfer, SHINING 3D save and export manual",
+   "url": "https://docs.shining3d.com/einscan-rigil/latest/en-us/device-save-data/"
+  },
+  {
+   "claim": "STL and OBJ insertion as mesh bodies, Autodesk Fusion Help",
+   "url": "https://help.autodesk.com/view/fusion360/ENU/?contextId=MESH-INSERT-MESH"
+  },
+  {
+   "claim": "Clay mold scan used to build a Fusion design, Josiah Fallaise",
+   "url": "https://www.youtube.com/watch?v=mIagix6H7MU"
+  },
+  {
+   "claim": "Point-cloud imports and limits on resuming capture, SHINING 3D EXScan Rigil 1.4.0 manual",
+   "url": "https://docs.shining3d.com/exscan-rigil/1.4.0/en-us/pc-homepage/"
+  },
+  {
+   "claim": "One owner’s Mac project migration crash and support ticket, bobness on the EINSTAR User Community",
+   "url": "https://forum.einstar.com/t/latest-eiscan-rigil-software-crashes-on-macbook/2341"
+  },
+  {
+   "claim": "One Lite owner’s build -43 desktop software mismatch, lavrgs on the EINSTAR User Community",
+   "url": "https://forum.einstar.com/t/tips-please-update-the-software-blocking-wired-connection-to-computer-blocking-point-cloud-optimization-processing/2370"
+  },
+  {
+   "claim": "The same owner’s EXScan workstation warning, Lite model identification, and follow-up on using the same computer, lavrgs on r/3DScanning",
+   "url": "https://www.reddit.com/r/3DScanning/comments/1x223ra/im_gonna_rant_about_my_newly_acquired_rigil_lite/"
+  },
+  {
+   "claim": "Regular kit contents, separate Pro Accessory Kit, and dealer setup support, Contrive Mechanical Design",
+   "url": "https://contrive.design/products/einscan-rigil-wireless-3d-scanner"
+  },
+  {
+   "claim": "Calibration board matching and recalibration schedule, SHINING 3D calibration manual",
+   "url": "https://docs.shining3d.com/einscan-rigil/latest/en-us/device-calibration-notice/"
+  },
+  {
+   "claim": "Included batteries, dual-battery charger, adapter, and data cable, 3WAY",
+   "url": "https://www.3way-world.com/product/shining-3d-einscan-rigil-lite-handheld-3d-scanner/"
+  },
+  {
+   "claim": "Direct-store coverage, initial replacement window, freight, and repair target, EINSTAR Warranty Policy",
+   "url": "https://www.einstar.com/pages/warranty-policy"
+  },
+  {
+   "claim": "Full Rigil crossed-laser rate and Laser HD volumetric accuracy claim, EINSTAR specifications",
+   "url": "https://www.einstar.com/pages/einscan-rigil-specs"
+  },
+  {
+   "claim": "Full Rigil memory and storage configurations, EINSTAR",
+   "url": "https://www.einstar.com/products/einscan-rigil"
+  },
+  {
+   "claim": "Rockit weight with battery, EINSTAR Canada",
+   "url": "https://ca.einstar.com/products/einstar-rockit?variant=46141324918919"
+  },
+  {
+   "claim": "Rockit host devices and EXStar workflow, SHINING 3D",
+   "url": "https://www.shining3d.com/entry-level-solutions/best-cost-effective-3d-scanners-for-beginners/einstar-rockit"
+  },
+  {
+   "claim": "Sermoon P1 single-line laser, volumetric accuracy claim, and Mac recommendations, Creality",
+   "url": "https://www.creality.com/eu/products/sermoon-p1"
+  },
+  {
+   "claim": "Sermoon P1 battery runtime and recharge estimates and description of hot swapping, Rob Redman for Digital Camera World",
+   "url": "https://www.digitalcameraworld.com/tech/scanners/creality-sermoon-p1-review"
+  }
+ ]
+}

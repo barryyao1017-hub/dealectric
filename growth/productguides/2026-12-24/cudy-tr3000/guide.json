@@ -1,0 +1,170 @@
+{
+ "sections": [
+  {
+   "h": "How fast was the TR3000 in independent VPN tests?",
+   "p": [
+    "Sergey Troshin’s April 2025 DNS Club review supplies the independent VPN measurements missing from this page’s earlier VPN research note. Using a wired client, Cudy firmware 2.3.7 and a directly connected Windows 11 VPN server, Troshin measured WireGuard at 406 Mbps down and 423 Mbps up with one TCP stream. With 16 streams, he measured 490 Mbps down and 432 Mbps up.",
+    "In the same review, Troshin’s single-stream OpenVPN tests reached 110 Mbps down and 114 Mbps up with AES-256-GCM, and 141 Mbps in both directions with ChaCha20-Poly1305. When he retested with Ubuntu on the same server hardware, single-stream WireGuard reached 471 Mbps down and 415 Mbps up. OpenVPN with AES-256-GCM reached 103 Mbps down and 110 Mbps up in that retest.",
+    "For upstream OpenWrt, contributor wen-long posted a 377 Mbps receive result for a TR3000 v1 running OpenWrt 24.10.0. That benchmark ran the tunnel entirely on the router, while Troshin used a directly attached server. Both setups measured local performance, so speeds through a hotel connection or commercial VPN will depend on the rest of the connection."
+   ]
+  },
+  {
+   "h": "Will the TR3000 join hotel or campsite Wi-Fi?",
+   "p": [
+    "Cudy documents WISP mode for using another Wi-Fi network as the internet connection. One campsite owner on r/openwrt said the same sign-in page worked on Cudy firmware 2.4.7, stopped loading after an update to 2.5.27, and worked again after a return to 2.4.22. A separate owner reported on Cudy’s WISP FAQ that ordinary Wi-Fi worked and the guest sign-in page failed to appear. Cudy suggested checking a setting, and the public exchange gives no confirmed resolution.",
+    "Cudy Support said in July 2025 that the TR3000’s WISP mode did not support joining PEAP networks, the type of username-based Wi-Fi the owner in that exchange was trying to join. Later PEAP support could not be verified. For a trip that involves moving between networks, one r/HomeNetworking owner on firmware 2.4.7 reported switching manually between wired Router mode and WISP and manually selecting a new Wi-Fi uplink.",
+    "Longer-term reports include one r/openwrt owner who described roughly two years of use on Cudy firmware for VPN, extender and mesh duties. Another owner in the same thread reported stable service in the first weeks after replacing a Beryl AX. Those accounts describe individual setups."
+   ]
+  },
+  {
+   "h": "Local setup, phone tethering and power",
+   "p": [
+    "Cudy’s quick setup guide says you can connect over Wi-Fi or Ethernet, open cudy.net and create a local administrator password in the browser. Cudy’s VPN guide shows how to import a WireGuard .conf or an OpenVPN .ovpn from your provider or server. Cudy’s firmware notes list support for multiple saved VPN profiles from version 2.5.21 on the standard TR3000 1.0.",
+    "Cudy’s VPN guide says the kill switch requires a preferred DNS setting and a domain rule requires both a DNS setting and a domain. The TR3000 manual says the side button ships disabled and can be assigned to VPN control under Advanced Settings → System → Toggle Button.",
+    "Cudy says USB tethering was added in firmware 2.3.7. Its guide calls for a USB data cable plugged into USB-A, with USB tethering enabled on Android or Personal Hotspot enabled on iPhone. Cudy lists the ZTE F50 as a compatible hotspot and says it needs external power or a powered USB hub.",
+    "Cudy specifies a USB-C source that supplies 5 V at 3 A or supports USB Power Delivery. Troshin measured about 4 W at the wall while idle and up to 11 W under load with an SSD attached. Those wall readings leave power-bank runtime unverified for any particular bank."
+   ]
+  },
+  {
+   "h": "Wi-Fi across rooms, wired clients and shared storage",
+   "p": [
+    "Troshin’s local 5 GHz test averaged 1,925 Mbps down and 1,970 Mbps up in the router’s room and 437 Mbps down and 139 Mbps up across the apartment. He used a laptop with an Intel BE200 adapter on a 160 MHz channel and reported averages from the best test series. In a separate test that loaded both Wi-Fi bands while playing video from USB, he saw periodic 5 GHz drops to about 400 Mbps after roughly 15 minutes and attributed the pattern to thermal throttling.",
+    "Cudy’s documentation shows a 1 GbE client port in wired Router mode and says the faster port can serve a local device in WISP mode. HardwareZone member xiaofan tested a similar arrangement on upstream OpenWrt, with a 5 GHz uplink to a nearby Asus router. The wired laptop reached about 1,223 Mbps down in that internet speed test, and the same laptop reached about 664 Mbps down when connected over Wi-Fi.",
+    "Troshin measured about 110 MB/s read and 45 MB/s write on large NTFS transfers from a shared SSD using CrystalDiskMark. With that SSD formatted as ext4, he saw about 190 MB/s read and 145 MB/s write in a Windows Explorer copy. The format and the test method both changed. In a separate r/openwrt thread, one owner reported getting two drives to work with auxiliary power, and another reported repeated disconnects and restarts with a 5G dongle."
+   ]
+  },
+  {
+   "h": "Which OpenWrt image fits your TR3000?",
+   "p": [
+    "The OpenWrt 25.12.6 release index lists separate targets for the standard TR3000 v1 and the 256 MB v1. It also lists a separate target for standard v1 units already using the OpenWrt U-Boot layout. Cudy’s installation guidance calls for a signed intermediate image that matches the device before installing the corresponding upstream build.",
+    "Cudy says later TR3000 1.0 production moved to the F50L1G41LC flash chip around November 2025. Cudy directs owners of affected units to its updated intermediate image and OpenWrt 24.10.5 or newer because older images can leave those units unable to boot. For a sense of room for extra packages, HardwareZone member xiaofan measured 37.9 MB of available writable space on one standard 128 MB unit running OpenWrt 24.10.2.",
+    "One r/homelab owner reported Wi-Fi-triggered reboots or loss of the WAN interface on OpenWrt 24.10.1 and 24.10.4. The same owner said returning to Cudy firmware restored Wi-Fi and that a subsequent fresh OpenWrt installation with mostly default settings also worked."
+   ]
+  },
+  {
+   "h": "What comes in the US box and how warranty service works",
+   "p": [
+    "Cudy’s US documentation lists the router, a 5 V/3 A adapter, an Ethernet cable and an installation guide. Cudy rates the supplied adapter for 100–240 V AC at 50/60 Hz.",
+    "Sweetwater lists the TR3000 under its two-year Total Confidence Coverage warranty. Sweetwater’s terms cover malfunctions during normal use, limit coverage to the original buyer and require the buyer to send the unit to Sweetwater and pay shipping both ways. A written US manufacturer warranty term from Cudy for this model could not be verified."
+   ]
+  },
+  {
+   "h": "How the TR3000 compares with the Beryl AX, Roam 6 and UniFi Travel Router",
+   "p": [
+    "For frequent hotel stays, GL.iNet’s Beryl AX is worth comparing for its guest network controls. GL.iNet documents a dedicated public-hotspot login mode and a per-network MAC setting in the repeater interface. Its published VPN figures come from its own local tests under different conditions from Troshin’s TR3000 benchmarks.",
+    "TP-Link’s Roam 6 AX1500 puts captive-portal sign-in in Quick Setup, according to its installation guide. That guide lists Gigabit Ethernet ports and USB 2.0 for a phone, modem or drive. If you plan to share a drive, Cudy documents USB 3.0 on the TR3000.",
+    "For a lighter bag, Ubiquiti lists the UniFi Travel Router at 89 g, compared with 160 g in Cudy’s specifications. Ubiquiti describes both standalone use and the option to extend an existing UniFi network. Its specifications list Wi-Fi 5, two Gigabit Ethernet ports and a user-supplied 5 V/2 A USB-C adapter."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Wired VPN benchmarks, apartment Wi-Fi, sustained load, wall draw and SSD transfers, Sergey Troshin’s DNS Club review",
+   "url": "https://club.dns-shop.ru/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/"
+  },
+  {
+   "claim": "Local WireGuard tunnel benchmark on upstream OpenWrt, wen-long’s wg-bench test log on GitHub",
+   "url": "https://github.com/cyyself/wg-bench/pull/58"
+  },
+  {
+   "claim": "Using a wireless uplink in WISP mode, Cudy Docs",
+   "url": "https://docs.cudy.com/user_guide/wireless_router/general_settings_wisp/"
+  },
+  {
+   "claim": "One campsite sign-in report across firmware versions, r/openwrt",
+   "url": "https://www.reddit.com/r/openwrt/comments/1vpz3s0/cudy_tr3000_troubles/"
+  },
+  {
+   "claim": "Separate guest sign-in report and support reply, Cudy WISP setup FAQ",
+   "url": "https://www.cudy.com/blogs/faq/how-to-configure-cudy-wi-fi-router-into-wisp-mode?page=17"
+  },
+  {
+   "claim": "July 2025 statement on PEAP upstream support, Cudy Support in the WISP setup FAQ",
+   "url": "https://www.cudy.com/en-oc/blogs/faq/how-to-configure-cudy-wi-fi-router-into-wisp-mode?page=19"
+  },
+  {
+   "claim": "One owner’s manual uplink switching on firmware 2.4.7, r/HomeNetworking",
+   "url": "https://www.reddit.com/r/HomeNetworking/comments/1nui6nk/cudy_tr3000_modes/"
+  },
+  {
+   "claim": "Two owners’ experiences over a few weeks and roughly two years, r/openwrt",
+   "url": "https://www.reddit.com/r/openwrt/comments/1nq59zw/cudy_tr3000_is_not_bad/"
+  },
+  {
+   "claim": "Local browser setup and administrator password, Cudy Docs quick setup guide",
+   "url": "https://docs.cudy.com/user_guide/wireless_router/quick_setup/"
+  },
+  {
+   "claim": "VPN configuration imports and DNS requirements for policies, Cudy Docs VPN guide",
+   "url": "https://docs.cudy.com/user_guide/wireless_router/general_settings_vpn/"
+  },
+  {
+   "claim": "Multiple VPN profiles and Ethernet port reassignment in WISP mode, Cudy US firmware release notes",
+   "url": "https://www.cudy.com/en-us/pages/download-center/tr3000-1-0"
+  },
+  {
+   "claim": "Side button defaults and VPN assignment, Cudy Docs TR3000 overview",
+   "url": "https://docs.cudy.com/user_guide/wireless_router/overview_tr3000/"
+  },
+  {
+   "claim": "USB tethering requirements for Android and iPhone, Cudy’s TR3000 tethering guide",
+   "url": "https://www.cudy.com/en-us/blogs/faq/tr3000-usb-tethering-function-setting-guide"
+  },
+  {
+   "claim": "ZTE F50 tethering and external power requirement, Cudy China firmware release notes",
+   "url": "https://www.cudy.com/zh-cn/pages/download-center/tr3000-1-0"
+  },
+  {
+   "claim": "Power input, US package contents, adapter rating, USB and Ethernet interfaces, and weight, Cudy US product documentation",
+   "url": "https://www.cudy.com/en-us/products/tr3000-1-0"
+  },
+  {
+   "claim": "Wired and wireless client speed tests and available OpenWrt overlay space, xiaofan’s HardwareZone posts",
+   "url": "https://forums.hardwarezone.com.sg/threads/openwrt-router-firmware.5967482/page-36"
+  },
+  {
+   "claim": "Owner reports of USB drive and dongle power symptoms, r/openwrt USB sharing thread",
+   "url": "https://www.reddit.com/r/openwrt/comments/1qxt0uc/will_cudy_tr3000_benefit_from_openwrt_upgrade_in/"
+  },
+  {
+   "claim": "Separate TR3000 flash and bootloader layout targets, OpenWrt 25.12.6 release index",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/filogic/"
+  },
+  {
+   "claim": "Signed intermediate images and updated installation requirements for the later flash chip, Cudy OpenWrt Software Download",
+   "url": "https://www.cudy.com/en-us/blogs/faq/openwrt-software-download"
+  },
+  {
+   "claim": "One owner’s upstream OpenWrt restarts and eventual recovery, r/homelab",
+   "url": "https://www.reddit.com/r/homelab/comments/1pqzr91/issues_with_cudy_tr3000_running_openwrt/"
+  },
+  {
+   "claim": "Two-year retailer warranty for this model, Sweetwater TR3000 listing",
+   "url": "https://www.sweetwater.com/store/detail/TR3000--cudy-tr3000-wi-fi-6-travel-router"
+  },
+  {
+   "claim": "Coverage, ownership and shipping terms, Sweetwater Total Confidence Coverage",
+   "url": "https://www.sweetwater.com/about/warranty/"
+  },
+  {
+   "claim": "Public-hotspot login and per-network MAC settings, GL.iNet repeater guide",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/"
+  },
+  {
+   "claim": "Beryl AX local VPN benchmark conditions, GL.iNet product documentation",
+   "url": "https://www.gl-inet.com/products/gl-mt3000/"
+  },
+  {
+   "claim": "Captive-portal Quick Setup and wired interfaces, TP-Link TL-WR1502X installation guide",
+   "url": "https://static.tp-link.com/upload/manual/2023/202312/20231228/7106510694_TL-WR1502X%201.0_V1.pdf#page=1"
+  },
+  {
+   "claim": "UniFi Travel Router weight, wireless standard, Ethernet ports and USB-C power, Ubiquiti technical specifications",
+   "url": "https://techspecs.ui.com/unifi/cloud-gateways/utr"
+  },
+  {
+   "claim": "Standalone and UniFi network operation, Ubiquiti UniFi Travel Router product page",
+   "url": "https://store.ui.com/us/en/category/cloud-gateways-compact/collections/unifi-travel-router/products/utr"
+  }
+ ]
+}

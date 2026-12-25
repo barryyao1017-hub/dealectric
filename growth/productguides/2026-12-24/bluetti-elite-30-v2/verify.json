@@ -1,0 +1,71 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The Technology Man measured 231 Wh at the AC outlets and 244 Wh through the DC output on a UK unit.",
+   "issue": "The measurements match the review, but the UK test unit had one AC outlet.",
+   "fix": "On the UK unit, The Technology Man measured 231 Wh from the single AC outlet and 244 Wh from the DC output.",
+   "url": "https://thetechnologyman.com/this-189-bluetti-elite-30-v2-power-station-is-better-than-i-expected/"
+  },
+  {
+   "sentence": "Apple lists USB-C to MagSafe 3 for 2021 and later models and also lists a 240 W USB-C cable for direct charging on models from November 2023 onward.",
+   "issue": "Apple pairs both cable options with a 140 W USB-C power adapter. The sentence omits the power requirement from the fast-charging guidance.",
+   "fix": "For 16-inch MacBook Pro fast charging, Apple lists a 140 W USB-C power adapter with a USB-C to MagSafe 3 cable for 2021 and later models, or with a 240 W USB-C charge cable for November 2023 and later models.",
+   "url": "https://support.apple.com/en-us/102378"
+  },
+  {
+   "sentence": "The Technology Man's 450 W air duster tripped the UK unit in normal mode, and his meter recorded roughly 2,300 W at startup.",
+   "issue": "The clamp meter measured startup current above 10 A. The reviewer calculated the roughly 2,300 W figure from that current.",
+   "fix": "The Technology Man’s 450 W air duster overloaded the UK unit with Power Lifting off. His clamp meter measured more than 10 A at startup.",
+   "url": "https://thetechnologyman.com/this-189-bluetti-elite-30-v2-power-station-is-better-than-i-expected/"
+  },
+  {
+   "sentence": "For a kettle or heater, BLUETTI's manual describes Power Lifting as a reduced-voltage mode for compatible resistive loads.",
+   "issue": "The US manual specifies the supported load type and output limit. The description of how the mode reduces voltage comes from The Technology Man’s review.",
+   "fix": "BLUETTI’s US manual limits Power Lifting to purely resistive loads rated from 600 W to 1,500 W, such as compatible kettles and heaters. The station’s actual output remains capped at 600 W.",
+   "url": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite-30-V2-User-Manual-US-EN-FR-1774505672699-1246.pdf#page=16"
+  },
+  {
+   "sentence": "For a USB-C setup, Starlink specifies a 100 W Power Delivery supply at 20 V and 5 A with its USB-C-to-barrel accessory.",
+   "issue": "Starlink specifies 100 W as the minimum supply rating.",
+   "fix": "With Starlink’s USB-C-to-barrel accessory, the Starlink Mini requires a USB Power Delivery supply rated for at least 100 W and capable of delivering 20 V at 5 A.",
+   "url": "https://starlink.com/public-files/specification_sheet_mini.pdf#page=3"
+  },
+  {
+   "sentence": "The Technology Man verified the transfer with an oscilloscope and kept a desktop running through a clean outage during a graphics benchmark on the UK unit.",
+   "issue": "The written review confirms the desktop switchover and the oscilloscope measurement. It gives no details that establish the interruption as a clean outage.",
+   "fix": "On the UK unit, The Technology Man measured a transfer time under 10 ms with an oscilloscope and reported that his desktop kept running through the switchover during a graphics benchmark.",
+   "url": "https://thetechnologyman.com/this-189-bluetti-elite-30-v2-power-station-is-better-than-i-expected/"
+  },
+  {
+   "sentence": "One 230 V owner on r/bluetti reported intermittent trouble above roughly 350–400 W with a particular Cooler Master SFX power supply and seamless transfers with the ATX supplies they tried.",
+   "issue": "The owner explicitly reported using several Cooler Master units of the same model and revision. They described the ATX transfers as apparently seamless.",
+   "fix": "One r/bluetti owner testing on 230 V reported intermittent transfer trouble above roughly 350–400 W with several Cooler Master V850 SFX revision 2 power supplies. Transfers with the ATX supplies they tried appeared seamless.",
+   "url": "https://www.reddit.com/r/bluetti/comments/1n6n2lo/ups_switching_time_too_slow_above_60_ac_output/"
+  },
+  {
+   "sentence": "Another owner reported losing power to a computer during a brief grid flicker, with the cause unconfirmed.",
+   "issue": "The owner reported that their monitor dimmed and recovered several times during rapid grid flickers. They did not report a computer shutdown.",
+   "fix": "Another r/bluetti owner reported that their computer monitor dimmed and recovered several times during rapid grid flickers. The cause was unconfirmed.",
+   "url": "https://www.reddit.com/r/bluetti/comments/1nrb36k/bluetti_elite_30_v2_not_a_true_ups_hydro_flicking/"
+  },
+  {
+   "sentence": "BLUETTI's US manual places the bypass figure shown in the page's spec table under maximum AC input and gives AC output its own rating.",
+   "issue": "The product page’s spec table was not supplied, so its figure could not be checked. The US manual directly verifies both ratings.",
+   "fix": "BLUETTI’s US manual lists a maximum AC input of 980 W with bypass and rates total AC output at 600 W.",
+   "url": "https://s4.bluettipower.com/bluetti/purchasePageBiz/2026/03/Elite-30-V2-User-Manual-US-EN-FR-1774505672699-1246.pdf#page=20"
+  },
+  {
+   "sentence": "ResMed specifies a separate Air11 DC/DC converter for the AirSense 11 that takes a compatible 12 V or 24 V auxiliary socket.",
+   "issue": "The compatibility description leaves out ResMed’s negative-ground requirement.",
+   "fix": "ResMed specifies the separate Air11 DC/DC converter for powering an AirSense 11 from a 12 V or 24 V negative-ground vehicle auxiliary outlet with a suitable battery.",
+   "url": "https://document.resmed.com/documents/products/accessory/air11-dc-dc-90w-converter/user-guide/398192_air11-dcdc-converter-90W_user-guide_glo_mul.pdf#page=4"
+  },
+  {
+   "sentence": "The Anker label lists 300 W AC output and 100 W solar input, so the Elite 30 V2 has more headroom for AC appliances and solar charging according to BLUETTI's manual.",
+   "issue": "The label calls the 100 W rating DC input. Anker’s US A1722 user guide explicitly identifies the 100 W solar input limit.",
+   "fix": "Anker’s US A1722 user guide rates the C300 at 300 W of AC output and up to 100 W of solar input. BLUETTI’s US manual rates the Elite 30 V2 at 600 W of AC output and up to 200 W of solar input.",
+   "url": "https://support.ankersolix.com/s/article/Anker-SOLIX-C300-Portable-Power-Station-User-Guide-A1722"
+  }
+ ]
+}

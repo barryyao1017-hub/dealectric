@@ -1,0 +1,71 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "The product summary says no independent lab test had been published, but yanhui’s November 2 bench review for Chongdiantou covered a China-market AOC-C024.",
+   "issue": "The cited review documents lab testing. The research gap concerns specific tests on confirmed US retail hardware. The reference to a product summary blurs that distinction.",
+   "fix": "In a November 2 bench review for Chongdiantou, yanhui tested a China-market AOC-C024.",
+   "url": "https://www.chongdiantou.com/archives/1793582566026.html"
+  },
+  {
+   "sentence": "Notebookcheck’s Abid Ahsan Shanto attributed the roughly 10-minute Turbo estimate to AOHi.",
+   "issue": "The launch report cites AOHi as its source and reports the duration, but it does not explicitly attribute the 10-minute figure to AOHi or document a timed test.",
+   "fix": "Notebookcheck’s Abid Ahsan Shanto reported that the 200 W Turbo mode lasts around 10 minutes. The launch report cites AOHi and gives no timed test.",
+   "url": "https://www.notebookcheck.net/New-Aohi-PD3-2-charger-arrives-globally-with-display-and-170W-fast-charging-support.1439439.0.html"
+  },
+  {
+   "sentence": "For another laptop, USB-IF’s Extended Power Range specification gives you two things to check if you want the same speed over USB-C: a 5 A cable rated for 240 W and a laptop that accepts the 28 V USB Power Delivery profile.",
+   "issue": "A laptop that accepts 28 V can still draw less than 5 A. Getting the full 140 W requires the laptop to support both values.",
+   "fix": "For 140 W over USB-C, use a 240 W Extended Power Range cable and a laptop that supports 28 V at 5 A over USB Power Delivery.",
+   "url": "https://www.usb.org/usb-charger-pd"
+  },
+  {
+   "sentence": "Yanhui measured about 52 W over AVS on either USB-C port with an iPhone 18 Pro Max.",
+   "issue": "The review text explicitly identifies AVS for the USB-C1 reading. It gives watts and volts for the USB-C2 reading without naming the protocol, and I could not open the USB-C2 meter photo to confirm it.",
+   "fix": "With an iPhone 18 Pro Max, yanhui measured 52.32 W over AVS on USB-C1 and 52.51 W on USB-C2.",
+   "url": "https://www.chongdiantou.com/archives/1793582566026.html"
+  },
+  {
+   "sentence": "The manual shows both automatic discovery and a manual Add Device option, along with individual port switches and firmware controls.",
+   "issue": "The manual places Add Device in the regular search-and-select flow. The separate manual connection flow uses Manually Add Product.",
+   "fix": "The manual shows a device search under Add Device and a separate manual pairing route labeled Manually Add Product. It also shows individual port switches and firmware controls.",
+   "url": "https://manuals.plus/hootek/aoc-c024-three-ports-wall-charger-manual"
+  },
+  {
+   "sentence": "One owner, TJyapping, reported in the App Store that Bluetooth discovery was prompt, per-port controls were available, and both updates finished within seconds.",
+   "issue": "The owner says the controller and charger firmware updates went through in seconds without specifying an exact count.",
+   "fix": "One owner, TJyapping, reported in the App Store that the charger appeared quickly over Bluetooth, per-port controls were available, and the firmware updates finished in seconds.",
+   "url": "https://apps.apple.com/us/app/aohi/id6754863764?platform=iphone&see-all=reviews"
+  },
+  {
+   "sentence": "Heat at full load, outlet clearance and travel",
+   "issue": "The heat test used a 140 W single-port load. The heading can be read as a test at the charger’s 170 W combined rating.",
+   "fix": "Heat at 140 W, outlet clearance and travel",
+   "url": "https://www.chongdiantou.com/archives/1793582566026.html"
+  },
+  {
+   "sentence": "A cable and storage sleeve are absent from that list, and AOHi offers a separate bundle with its Adonis cable.",
+   "issue": "The standalone packing list supports the box-contents claim. Cut the current-offer language, which concerns availability and comes from a separate bundle listing.",
+   "fix": "The standalone packing list omits both a charging cable and a storage sleeve.",
+   "url": "https://iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger"
+  },
+  {
+   "sentence": "For a manufacturing defect, AOHi asks you to email the order number, proof of purchase and a photo or video showing the problem.",
+   "issue": "The policy asks for those materials when starting a return. For a manufacturing defect, it directs customers to contact support to start the claim.",
+   "fix": "For a manufacturing defect, AOHi directs buyers to contact customer service. To start a return, its policy asks for the order number, proof of purchase and a photo or video of the fault.",
+   "url": "https://iaohi.com/pages/warranty"
+  },
+  {
+   "sentence": "Anker also claims at least one hour at full single-port output before any power reduction at 77 °F on 100–130 V input.",
+   "issue": "Anker’s sustained-output claim concerns 140 W USB PD. The charger also lists a proprietary 150 W mode, which makes “full single-port output” ambiguous.",
+   "fix": "Anker claims it can sustain 140 W from a single USB-C port for at least one hour at 77 °F on 100–130 V input.",
+   "url": "https://www.anker.com/products/a2687-anker-prime-charger-160w-3-ports-gan"
+  },
+  {
+   "sentence": "The size and weight in the product record match AOHi’s indexed copy, but the listing with US Plug selected showed a larger body at 80 × 74.5 × 36 mm and a weight of about 360 g.",
+   "issue": "The fetched Adonis bundle page gives no charger dimensions or weight, so it cannot verify the size and weight comparison.",
+   "fix": "cut",
+   "url": "https://iaohi.com/products/new-aohi-the-future-ai-pd-170w-3-port-led-display-wall-charger-with-adonis-usb4-2-0-usb-c-to-usb-c-cable"
+  }
+ ]
+}

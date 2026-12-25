@@ -1,0 +1,65 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Sergey Troshin’s April 2025 DNS Club review supplies the independent VPN measurements missing from this page’s earlier VPN research note.",
+   "issue": "The review confirms the author, date, and measurements. The claim about what an earlier page note omitted is unverified.",
+   "fix": "In an April 2025 DNS Club review, Sergey Troshin published independent WireGuard and OpenVPN benchmarks for the TR3000.",
+   "url": "https://club.dns-shop.ru/review/t-280-marshrutizatoryi/143697-obzor-kompaktnogo-mobilnogo-multigigabitnogo-wi-fi-6-routera/"
+  },
+  {
+   "sentence": "One campsite owner on r/openwrt said the same sign-in page worked on Cudy firmware 2.4.7, stopped loading after an update to 2.5.27, and worked again after a return to 2.4.22.",
+   "issue": "The poster was a router user at a campsite. They reported that the connection worked after the rollback and gave no explicit account of seeing the sign-in page again.",
+   "fix": "One TR3000 owner at a campsite reported on r/openwrt that the sign-in page loaded on Cudy firmware 2.4.7 and stopped appearing after an update to 2.5.27. The owner said the connection worked immediately after returning to 2.4.22.",
+   "url": "https://www.reddit.com/r/openwrt/comments/1vpz3s0/cudy_tr3000_troubles/"
+  },
+  {
+   "sentence": "For a trip that involves moving between networks, one r/HomeNetworking owner on firmware 2.4.7 reported switching manually between wired Router mode and WISP and manually selecting a new Wi-Fi uplink.",
+   "issue": "The owner reported manually switching modes between work and home. They described changing Wi-Fi uplinks as a scenario that would also require manual setup.",
+   "fix": "One r/HomeNetworking owner on firmware 2.4.7 reported manually switching between wired Router mode at work and WISP at home. The owner said switching to a different Wi-Fi uplink in WISP mode would also require manual setup.",
+   "url": "https://www.reddit.com/r/HomeNetworking/comments/1nui6nk/cudy_tr3000_modes/"
+  },
+  {
+   "sentence": "Cudy’s VPN guide shows how to import a WireGuard .conf or an OpenVPN .ovpn from your provider or server.",
+   "issue": "The cited guide shows imports of files exported from a VPN server. Cudy documents provider-supplied files in a separate VPN client FAQ.",
+   "fix": "Cudy’s VPN guide shows how to import a WireGuard .conf or an OpenVPN .ovpn exported from a VPN server.",
+   "url": "https://docs.cudy.com/user_guide/wireless_router/general_settings_vpn/"
+  },
+  {
+   "sentence": "Its guide calls for a USB data cable plugged into USB-A, with USB tethering enabled on Android or Personal Hotspot enabled on iPhone.",
+   "issue": "The setup summary omits the hotspot setting in both of Cudy’s Android examples and the authorization step for a first-time iPhone connection.",
+   "fix": "Cudy’s guide calls for a USB data cable connected to the router’s USB-A port. Its Samsung and Xiaomi examples enable both the phone’s hotspot and USB tethering. On iPhone, the guide calls for enabling Personal Hotspot and authorizing the first connection.",
+   "url": "https://www.cudy.com/en-us/blogs/faq/tr3000-usb-tethering-function-setting-guide"
+  },
+  {
+   "sentence": "In a separate r/openwrt thread, one owner reported getting two drives to work with auxiliary power, and another reported repeated disconnects and restarts with a 5G dongle.",
+   "issue": "The first owner named two drives that failed to start and described using a power splitter to supply extra power to a drive. The post leaves the outcome for each drive unclear. The second owner reported that the dongle itself repeatedly reset.",
+   "fix": "In a separate r/openwrt thread, one owner reported that two drives failed to start on the router’s USB power and described using a power splitter to supply extra power. Another owner reported USB disconnects and repeated resets of a 5G dongle.",
+   "url": "https://www.reddit.com/r/openwrt/comments/1qxt0uc/will_cudy_tr3000_benefit_from_openwrt_upgrade_in/"
+  },
+  {
+   "sentence": "Cudy’s installation guidance calls for a signed intermediate image that matches the device before installing the corresponding upstream build.",
+   "issue": "Cudy specifies that its intermediate image is used from the Cudy web interface. The sentence leaves that starting condition unstated immediately after discussing units already on the OpenWrt U-Boot layout.",
+   "fix": "When moving from Cudy firmware to upstream OpenWrt, Cudy directs owners to install its signed intermediate image for their hardware before installing the corresponding upstream build.",
+   "url": "https://www.cudy.com/en-us/blogs/faq/openwrt-software-download"
+  },
+  {
+   "sentence": "For a sense of room for extra packages, HardwareZone member xiaofan measured 37.9 MB of available writable space on one standard 128 MB unit running OpenWrt 24.10.2.",
+   "issue": "The posted `df -h` output shows `37.9M` available on the writable overlay. That display uses binary units, so the figure is approximately 37.9 MiB.",
+   "fix": "HardwareZone member xiaofan reported about 37.9 MiB free on the writable overlay of one standard 128 MB TR3000 running OpenWrt 24.10.2.",
+   "url": "https://forums.hardwarezone.com.sg/threads/openwrt-router-firmware.5967482/page-36"
+  },
+  {
+   "sentence": "For frequent hotel stays, GL.iNet’s Beryl AX is worth comparing for its guest network controls.",
+   "issue": "The cited controls govern how the router joins an upstream public hotspot. Calling them guest network controls suggests settings for a guest Wi-Fi network hosted by the router.",
+   "fix": "For frequent hotel stays, GL.iNet’s Beryl AX is worth comparing for its controls for joining public Wi-Fi.",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/"
+  },
+  {
+   "sentence": "Its published VPN figures come from its own local tests under different conditions from Troshin’s TR3000 benchmarks.",
+   "issue": "GL.iNet identifies its tests as local-network tests in VPN client mode. It gives too little setup detail to establish how its test conditions differed from Troshin’s.",
+   "fix": "GL.iNet’s published VPN figures come from its own local-network tests with the Beryl AX in VPN client mode.",
+   "url": "https://www.gl-inet.com/products/gl-mt3000/"
+  }
+ ]
+}

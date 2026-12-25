@@ -1,0 +1,180 @@
+{
+ "sections": [
+  {
+   "h": "Battery-only output, runtime and motor starts",
+   "p": [
+    "One SPH6548P supplies 120/240 V split phase, according to Sun Gold Power’s inverter manual. For overnight loads on battery power alone, start with the SG48100P’s continuous discharge rating. Charged Reviews documents a 100 A limit, which works out to 5.12 kW of DC power at the nominal 51.2 V before conversion losses. Actual AC output at that current depends on battery voltage and inverter efficiency, so one pack cannot sustain the inverter’s full 6.5 kW.",
+    "The battery manual lists 51.2 V nominal voltage and 100 Ah rated capacity, which work out to 5.12 kWh of nominal battery energy. It recommends operating between 20% and 95% state of charge. Estimate runtime using the energy available within that window, the loads you plan to keep on and inverter losses. The manual rates the pack for at least 7,000 cycles at 80% depth of discharge, 25°C ± 2°C, and 0.5C charging and discharging.",
+    "In a four-week affiliate review for CarReviewGeeks, Rafael reported 92–94% conversion efficiency and a transfer under 20 ms in a simulated outage. His setup used a larger 10 kWh lithium bank and 4 kW of solar, and the review gives no meter models, measurement points or raw readings. Dealectric’s research found no reproducible independent measurements of usable AC energy or sustained battery-only output for this exact pairing.",
+    "For a 240 V well pump, check its starting demand, the loads already running and the battery bank’s ability to supply the surge. Charged Reviews’ audit puts the inverter’s peak at 13,000 VA and found no stated duration for that rating. One DIY Solar Forum owner, zoshie, reported that the lights dimmed when a well pump started and again when a dryer started. The excerpt gives no voltage-sag measurement or battery-bank details."
+   ]
+  },
+  {
+   "h": "Charging, battery communication and expansion",
+   "p": [
+    "Sun Gold Power’s inverter manual lists up to 140 A of combined charging, and its battery manual specifies 50 A as standard and 100 A as the maximum continuous charge current for one pack. Configure charging around the battery’s applicable BMS limit. Renewable Outdoors identifies this pairing as supporting closed-loop CAN, which lets the inverter receive state of charge and charge limits from the battery.",
+    "Sun Gold Power’s inverter manual uses menu item 32 to select CAN or RS485 and item 33 to select the matching protocol. The manual identifies SGP as Sun Gold Power’s protocol and makes percentage-based source switching contingent on working BMS communication. If you plan to reuse a third-party battery, check its exact model and protocol. One Trustpilot reviewer, Lee Hill, reported that the inverter powered up with solar and two EG4 LL batteries, with load testing and closed-loop communication still unconfirmed.",
+    "For future expansion, Sun Gold Power’s manuals say parallel inverters share a battery bank and use shielded DB15 communications, while parallel SG48100P packs each need a unique DIP-switch address. The current battery manual lists up to 63 packs, and a 2024 Sun Gold Power sheet hosted by Solaris lists 32. Confirm the limit for the hardware revision your seller supplies."
+   ]
+  },
+  {
+   "h": "Solar strings, utility power and generator input",
+   "p": [
+    "Sun Gold Power’s inverter manual lists a 150–450 V operating window, an 18 A input limit and a 550 V open-circuit ceiling for each solar tracker. Check string operating voltage and cold-weather open-circuit voltage separately, along with current. The dealer notes that the two trackers can take separately sized strings for different roof planes.",
+    "Renewable Outdoors says the inverter can use utility power to charge the battery or supply downstream loads through bypass and that the SPH series does not export to the utility. Sun Gold Power’s manual documents a separate generator input and specifies a generator with an automatic transfer switch and remote start and stop support for dry-contact control. For a router or another small load that needs continuous power, leave energy-saving mode disabled. The manual says that mode switches off AC output after five minutes below 50 W."
+   ]
+  },
+  {
+   "h": "Indoor installation and residential permits",
+   "p": [
+    "Renewable Outdoors describes the SG48100P as an indoor IP20 rack battery without self-heating and lists a charging range of 32–113°F. An unheated garage can fall below the charging minimum while remaining within the dealer’s stated discharge range of −4–140°F. Charged Reviews’ audit of the indoor inverter calls for 20 cm of clearance above and below and 50 cm on each side, with output derating above 113°F.",
+    "Intertek’s certificate covers the stand-alone SPH6548P inverter under UL 1741, and UL Solutions’ certificate identifies the SG48100P as a UL 1973 Recognized Component. Dealectric’s research could not verify a UL 9540 system listing for this exact pairing. Confirm the locally adopted requirements and the documentation your permitting authority will accept before buying for a permitted installation."
+   ]
+  },
+  {
+   "h": "Front-panel setup and monitoring",
+   "p": [
+    "Sun Gold Power’s inverter manual documents routine setup and status checks through the LCD and four physical buttons, with no Wi-Fi or account required. The maker lists iPower for the SPH6548P and PBMS Tools for the SG48100P, both for Windows. SolarAssistant lists wired monitoring for the SPH6548P over USB Type-B or RS485 and says to select SRNE as the inverter type for USB.",
+    "One DIY Solar Forum owner, sross942, reported being unable to get Wi-Fi working, and the excerpt gives no dongle revision or confirmed cause. Dealectric’s research did not establish the module, phone app or account requirements for this exact bundle. If remote monitoring matters, ask the seller to identify the module and app before ordering."
+   ]
+  },
+  {
+   "h": "Box contents, warranty and return freight",
+   "p": [
+    "Outbound Power lists one parallel communication cable with the inverter. Sun Gold Power’s manual describes Wi-Fi as an optional external module. OffGridPowerDepot lists short power leads and an RS485 battery cascade cable with the pack. Renewable Outdoors describes the rack, battery-to-inverter cables, communication cables and fusing as separate purchases on its standalone battery listing. Ask your seller which parts are supplied, including the inverter-side BMS lead and the hardware needed for your installation.",
+    "OffGridSelection lists a two-year inverter warranty, and Sun Gold Power advertises ten years for the battery. The maker’s general warranty requires proof of first purchase and limits coverage to the original consumer purchaser. OffGridPowerDepot says it handles claims for its buyers, who generally pay inbound freight after 30 days, with covered repair and return freight handled by the dealer. Get your seller’s component coverage and freight terms in writing.",
+    "One SG48100P owner, Erando, reported on Trustpilot that three packs worked and a fourth arrived discharged, then showed uneven cell readings after reaching a displayed full charge. The owner said they paid to send it back, and the review gives no completed replacement outcome. In a review republished by Eco Solar Kits, Brandon Huffman wrote after a year that Sun Gold Power replaced one battery with a faulty cell at no cost. The review leaves the failed pack’s model unconfirmed."
+   ]
+  },
+  {
+   "h": "How it compares with EG4 and MPP Solar",
+   "p": [
+    "EG4 rates the 6000XP at 6 kW output and 8 kW of utilized solar, and Sun Gold Power lists 6.5 kW output and 10 kW of solar input for the SPH6548P. EG4 publishes a five-year inverter warranty and documents a UL 9540 configuration with its WallMount 280Ah Indoor Battery. That configuration is worth comparing if your permit calls for a system listing and you also want a larger battery bank.",
+    "MPP Solar’s manual for the original LV6548 specifies a 90–230 V tracking window and a 250 V open-circuit ceiling, which can suit shorter strings that fall below the SPH6548P’s 150 V tracking minimum. One original LV6548 supplies 120 V. MPP Solar specifies at least two units in parallel for 120/240 V split phase. Sun Gold Power provides split phase from one SPH6548P.",
+    "For larger simultaneous loads, EG4 rates the 12 kW version of the 12000XP at 12 kW continuous across both legs and up to 24 kW of utilized solar. EG4’s installation manual calls for at least 400 Ah of battery capacity to support the output specifications. Compare the inverter and the bank needed to support it when weighing that option against a single 100 Ah pack."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Continuous discharge rating and nominal DC output calculation, Charged Reviews battery documentation",
+   "url": "https://chargedreviews.com/batteries/sungoldpower-48v-100ah-rack-sg48100p"
+  },
+  {
+   "claim": "Nominal voltage and rated capacity used to calculate nominal energy, daily charge window, cycle rating and test conditions, charging and addressing, Sun Gold Power battery manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_48V100Ah_Lithium_Battery_User_Manual.pdf?v=1780391728"
+  },
+  {
+   "claim": "Split phase, output, charging, BMS settings, parallel wiring, generator, controls, optional Wi-Fi and solar input limits, Sun Gold Power inverter manual",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/6.5KW_48V_Split_Phase_Solar_Inverter_SPH6548P-20260511.pdf"
+  },
+  {
+   "claim": "Reported efficiency, transfer time and test setup, Rafael at CarReviewGeeks",
+   "url": "https://carreviewgeeks.com/sungoldpower-sph6548p-inverter-worth-it/"
+  },
+  {
+   "claim": "Peak VA and missing duration, installation clearances and derating, Charged Reviews inverter audit",
+   "url": "https://chargedreviews.com/inverters/sungoldpower-sph6548p"
+  },
+  {
+   "claim": "Individual motor-start and Wi-Fi reports, zoshie and sross942 on DIY Solar Forum",
+   "url": "https://diysolarforum.com/equipment/sungoldpower-sph6548p/"
+  },
+  {
+   "claim": "Closed-loop CAN, utility bypass and no export, Renewable Outdoors inverter guide",
+   "url": "https://renewableoutdoors.com/collections/energy-solutions/products/sungold-6500w-48v-solar-charge-inverter-parallel-wifi-monitor-ul1741-standard"
+  },
+  {
+   "claim": "Individual startup report with EG4 batteries, Lee Hill on Trustpilot",
+   "url": "https://www.trustpilot.com/review/sungoldpower.com?page=6"
+  },
+  {
+   "claim": "Earlier parallel battery limit, Sun Gold Power specification sheet hosted by Solaris",
+   "url": "https://www.solaris-shop.com/content/48V_SG48100P_LifePO4_Battery_Specification_Sheet_20240731.pdf#page=2"
+  },
+  {
+   "claim": "Separate string sizing for the two solar trackers, OffGridPowerDepot inverter FAQ",
+   "url": "https://offgridpowerdepot.com/products/6500w-48v-solar-charge-inverter-parallel-wifi-monitor/"
+  },
+  {
+   "claim": "Indoor battery siting, temperature limits and separately listed parts, Renewable Outdoors",
+   "url": "https://renewableoutdoors.com/collections/member-collection/products/sungold-power-48v-100ah-server-rack-lifepo4-lithium-battery-sg48100p"
+  },
+  {
+   "claim": "Stand-alone inverter certification scope, Intertek certificate",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SPH6548P_UL1741_certificate_of_compliance.pdf"
+  },
+  {
+   "claim": "Battery component certification scope, UL Solutions certificate",
+   "url": "https://cdn.shopify.com/s/files/1/0323/4090/2025/files/SG48100P_SG48100M_UL1973_Component_Certificate_of_Compliance.pdf?v=1776322096"
+  },
+  {
+   "claim": "Model-specific Windows monitoring software, Sun Gold Power",
+   "url": "https://sungoldpower.com/pages/monitoring-software"
+  },
+  {
+   "claim": "Wired SPH6548P support and SRNE selection, SolarAssistant connection guide",
+   "url": "https://solar-assistant.io/help/inverters/sungoldpower/SPH8048P/usb-b"
+  },
+  {
+   "claim": "One parallel communication cable included per inverter, Outbound Power",
+   "url": "https://outboundpower.com/products/sungold-power-6-5kw-48v-split-phase-solar-inverter"
+  },
+  {
+   "claim": "Battery leads and cascade cable, OffGridPowerDepot packing list",
+   "url": "https://offgridpowerdepot.com/products/48v-100ah-server-rack-lifepo4-lithium-battery-sg48100p/"
+  },
+  {
+   "claim": "Listed inverter warranty term, OffGridSelection",
+   "url": "https://offgridselection.com/products/sungold-power-6-5kw-48v-split-phase-solar-inverter-sph6548p-sph6548p-sph6548p-sg48100p"
+  },
+  {
+   "claim": "Advertised battery warranty term, Sun Gold Power product page",
+   "url": "https://sungoldpower.com/collections/globo_basis_collection/products/48v-100ah-server-rack-lifepo4-lithium-battery-sg48100p"
+  },
+  {
+   "claim": "Proof-of-purchase and original purchaser terms, Sun Gold Power warranty policy",
+   "url": "https://sungoldpower.com/pages/warranty-return-1"
+  },
+  {
+   "claim": "Dealer claim handling and freight terms, OffGridPowerDepot warranty policy",
+   "url": "https://offgridpowerdepot.com/policies/warranty/"
+  },
+  {
+   "claim": "Individual discharged pack and return freight report, Erando on Trustpilot",
+   "url": "https://www.trustpilot.com/review/sungoldpower.com"
+  },
+  {
+   "claim": "Individual no-cost replacement report, Brandon Huffman republished by Eco Solar Kits",
+   "url": "https://ecosolarkits.com/products/4x-sungold-power-5120wh-48v-100ah-server-rack-lifepo4-lithium-battery-sg48100p"
+  },
+  {
+   "claim": "6000XP output and warranty, EG4 Electronics",
+   "url": "https://eg4electronics.com/categories/inverters/eg4-6000xp-all-in-one-off-grid-inverter/"
+  },
+  {
+   "claim": "6000XP maximum utilized solar power, EG4 Electronics manual",
+   "url": "https://eg4electronics.com/wp-content/uploads/2024/04/EG4-6000XP-Manual.pdf#page=4"
+  },
+  {
+   "claim": "Documented UL 9540 configuration with the WallMount 280Ah Indoor Battery, EG4 Electronics",
+   "url": "https://eg4electronics.com/the-only-ul-9540-certified-off-grid-ess-eg4-delivers-certified-safety-beyond-the-grid/"
+  },
+  {
+   "claim": "Original LV6548 solar voltage limits, MPP Solar manual",
+   "url": "https://mppsolar.com/manual/SPLIT%20PHASE%20LV/LV6548%20split%20phase%20manual-20210416.pdf#page=44"
+  },
+  {
+   "claim": "Original LV6548 single-unit output voltage and split-phase minimum, MPP Solar manual",
+   "url": "https://mppsolar.com/manual/SPLIT%20PHASE%20LV/LV6548%20split%20phase%20manual-20210416.pdf#page=47"
+  },
+  {
+   "claim": "12 kW 12000XP continuous output and maximum utilized solar power, EG4 Electronics manual",
+   "url": "https://eg4electronics.com/wp-content/uploads/2024/09/EG4-12000XP-Manual.pdf#page=4"
+  },
+  {
+   "claim": "12000XP minimum battery bank guidance, EG4 Electronics installation manual",
+   "url": "https://eg4electronics.com/wp-content/uploads/2024/09/EG4-12000XP-Manual.pdf#page=28"
+  }
+ ]
+}

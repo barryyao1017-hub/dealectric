@@ -1,0 +1,413 @@
+{
+ "product": "UGREEN NASync DXP6800 Ultra 6-Bay NAS, US diskless model, SKU 95580",
+ "findings": [
+  {
+   "topic": "Thunderbolt speed with NVMe",
+   "claim": "In the DIGIBITE test reported by NAS Compares on 2026-10-12, a Mac read at up to about 2,000 MB/s from a two-drive Gen4 NVMe RAID 1 pool over direct Thunderbolt 4. The reviewer configured a matching IP range on the Mac and mounted the share over the Thunderbolt network link. The reported figure is a peak read result for that SSD pool.",
+   "kind": "measured",
+   "source": "NAS Compares / DIGIBITE",
+   "url": "https://nascompares.com/news/ugreen-dxp6800-ultra-thunderbolt-4-2000mbs-nas-tested/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Thunderbolt speed with hard drives",
+   "claim": "On 2026-11-30, the gadgetChecks NAS team reported 330.1 MB/s read and 416.6 MB/s write in Blackmagic with a 5 GB test file on a Mac mini connected over Thunderbolt to six HDDs in RAID 5. A separate 48 GiB file test reached 270 MB/s read and 477 MB/s write on the same Thunderbolt path.",
+   "kind": "measured",
+   "source": "gadgetChecks NAS Team",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "10GbE and 2.5GbE file copies",
+   "claim": "Alex Kidman reported 788.2 MB/s read and 708.9 MB/s write in TweakTown's 10GbE file-copy benchmark on 2026-11-24. The same review's 2.5GbE run reached 259.68 MB/s read and 233.85 MB/s write. The review used six 2 TB drives supplied by UGREEN.",
+   "kind": "measured",
+   "source": "TweakTown / Alex Kidman",
+   "url": "https://www.tweaktown.com/reviews/11678/ugreen-nasync-dxp6800-ultra-nas-powerful-potential/index.html",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "10GbE with six SATA SSDs",
+   "claim": "NAS Compares' 2026-10-12 write-up reports roughly 700\u2013840 MB/s in Blackmagic-style testing with six SATA SSDs in RAID 10 over a 10GbE switch. A separate run approached 1,000 MB/s.",
+   "kind": "measured",
+   "source": "NAS Compares / DIGIBITE",
+   "url": "https://nascompares.com/news/ugreen-dxp6800-ultra-thunderbolt-4-2000mbs-nas-tested/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "SSD cache on large reads and writes",
+   "claim": "Kai Malura's 2026-12-23 Hardwareluxx review ran LAN Speed Test 4.4 over one 10GbE port on a six-HDD RAID 0 array. Average read throughput rose from 265 MB/s to 806 MB/s with SSD cache. Average writes moved from 330 to 337 MB/s. The workload used 63 test packets ranging from 1 KB to 9 GB.",
+   "kind": "measured",
+   "source": "Hardwareluxx / Kai Malura",
+   "url": "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=5",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "First RAID 5 sync and reported capacity",
+   "claim": "In the 2026-11-30 gadgetChecks review, UGOS reported a 9.02 TB volume from six 2 TB HDDs in RAID 5. Initial parity synchronization took 10 hours and 12 minutes. The volume could be used during synchronization, and the reviewer ran the published performance tests after it completed.",
+   "kind": "measured",
+   "source": "gadgetChecks NAS Team",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Sustained load and temperatures",
+   "claim": "The gadgetChecks NAS team reported on 2026-11-30 that a 30-minute, 70% read and 30% write workload on the HDD RAID, with all 12 CPU threads stressed in parallel, averaged 227 MB/s read and 98 MB/s write. The CPU peaked at 68 \u00b0C, the system SSD at 40 \u00b0C, and the HDDs at 37 \u00b0C. The team observed no thermal throttling.",
+   "kind": "measured",
+   "source": "gadgetChecks NAS Team",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Power with six 8 TB hard drives",
+   "claim": "In Hardwareluxx's 2026-12-23 review, the Ultra drew 76 W idle, peaked at 103 W during boot, and reached 111 W under sustained load. The lab used six 8 TB Seagate IronWolf HDDs and two WD Red SN700 NVMe SSDs and measured the power supply with a Janitza UMG 96RM-E.",
+   "kind": "measured",
+   "source": "Hardwareluxx / Kai Malura",
+   "url": "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=5",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Close-range noise measurement",
+   "claim": "In an SMZDM hands-on review published 2026-10-21, Stark-C measured 46.2 dBA less than 10 cm from the Ultra under full stress load, with six mechanical drives installed. Room background was 34.7 dBA. The short measurement distance matters when comparing it with other NAS tests.",
+   "kind": "measured",
+   "source": "SMZDM / Stark-C",
+   "url": "https://post.smzdm.com/p/a70pge3d/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "4K transcoding alongside a virtual machine",
+   "claim": "Steven Parker's 2026-10-11 Neowin test used Jellyfin with Intel Quick Sync to transcode a high-bitrate 4K HEVC HDR movie to 1080p at 10 Mb/s while a Windows 11 VM ran on two performance cores. UGOS showed 18.8% total host CPU and 0.3% for Jellyfin. Both workloads ran from the NVMe pool.",
+   "kind": "measured",
+   "source": "Neowin / Steven Parker",
+   "url": "https://www.neowin.net/reviews/ugreen-nasync-dxp6800-ultra-review-the-best-6-bay-nas-just-got-better",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Docker memory headroom on stock RAM",
+   "claim": "On 2026-11-30, gadgetChecks reported about 2.8 GiB of memory in use before starting its Docker stack, 4.6 GiB with nine containers running, and a peak of 5.1 GiB during a Paperless-ngx OCR import. UGOS showed about 7.5 GiB usable on the stock configuration.",
+   "kind": "measured",
+   "source": "gadgetChecks NAS Team",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Home Assistant and USB hardware",
+   "claim": "Jowi Morales reported on 2026-12-22 that he moved his Home Assistant setup from a separate PC into a UGOS VM in under an hour. The VM ran on a 256 GB SATA SSD in bay 6 and used a Zigbee USB controller connected to the NAS.",
+   "kind": "measured",
+   "source": "BGR / Jowi Morales",
+   "url": "https://www.bgr.com/2354179/ugreen-dxp6800-ultra-nas-review/?zsource=yahoo",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "External-drive ingest",
+   "claim": "In the 2026-11-30 gadgetChecks test, UGOS File Manager copied a 76.2 GB movie from an external exFAT SSD to the HDD RAID in 3 minutes 14 seconds, averaging about 390 MB/s. The SSD was plugged into a front Thunderbolt port and operated as a USB drive.",
+   "kind": "measured",
+   "source": "gadgetChecks NAS Team",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "iPhone photo backups in daily use",
+   "claim": "In his 2026-11-29 review, Rajesh Pandey reported having to reopen the UGREEN NAS iPhone app to get his photo uploads to finish. He switched to Immich on the Ultra using Docker. This is one reviewer's experience with the app.",
+   "kind": "review-opinion",
+   "source": "Cult of Mac / Rajesh Pandey",
+   "url": "https://www.cultofmac.com/reviews/this-six-bay-ugreen-nas-has-power-to-spare-but-needs-more-polish-review",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Owner report of repeated drive noise",
+   "claim": "One self-identified Ultra owner, consultvps27, reported repeated clacking with short pauses from a setup using three 16 TB Seagate IronWolf Pro drives in RAID 5. This is a single anecdote. The cause and a fix were unconfirmed.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync / consultvps27",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1r1ys3f/comment/19tz115mdu4u8/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Owner report of placement difficulty",
+   "claim": "One self-identified Ultra buyer who works in photography and video said finding a practical spot for the enclosure while keeping it accessible was difficult. This is a single anecdote about placement.",
+   "kind": "owner-report",
+   "source": "Reddit r/UgreenNASync / 4 or 6 bays?!",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1y8t419/4_or_6_bays/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Repeated feedback on initial setup",
+   "claim": "Three distinct review entries on UGREEN's Ultra listing, from Anonymous, Howie, and Nigel Packer, described installation or setup as easy. The comments do not independently identify the model they received, so the count is three listing entries and the exact-model owner count is unverified.",
+   "kind": "owner-report",
+   "source": "UGREEN US storefront customer reviews",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Drive mounting and upgrade access",
+   "claim": "Hardwareluxx's 2026-12-23 hands-on found that the lockable trays take 3.5-inch SATA drives without screws. The 2.5-inch drives use the included screws. Two screws secure the underside panel that exposes both DDR5 SO-DIMM sockets and both data M.2 slots.",
+   "kind": "compatibility",
+   "source": "Hardwareluxx / Kai Malura",
+   "url": "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=1",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Unequal NVMe slot bandwidth",
+   "claim": "In its 2026-12-23 review, Hardwareluxx verified from the board markings that one M.2 2280 NVMe data slot is wired for PCIe 4.0 x4 and the other for PCIe 3.0 x2. Either slot can be used for an SSD pool or caching under UGOS.",
+   "kind": "compatibility",
+   "source": "Hardwareluxx / Kai Malura",
+   "url": "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=1",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "RAM configuration and ECC",
+   "claim": "Hardwareluxx found a single 8 GB Samsung SO-DIMM in its 2026-12-23 review unit, leaving a socket free. UGREEN's spec table lists DDR5 on-die error correction. Intel specifies that the Core 5 120U lacks system-level ECC memory support.",
+   "kind": "compatibility",
+   "source": "Intel Product Specifications for Core 5 120U",
+   "url": "https://www.intel.com/content/www/us/en/products/sku/236796/intel-core-5-processor-120u-12m-cache-up-to-5-00-ghz/specifications.html?wapkw=120U",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Checking component part numbers",
+   "claim": "UGREEN's compatibility tool checks exact model or part numbers for HDDs, 2.5-inch SSDs, M.2 SSDs, memory, UPS units and expansion hardware. UGREEN advises confirming the exact kit with support for a 96 GB upgrade. Its compatibility page provides no SAS-drive confirmation.",
+   "kind": "compatibility",
+   "source": "UGREEN NAS Compatibility List",
+   "url": "https://ai.ugreen.com/pages/compatibility",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "PCIe card installation",
+   "claim": "Steven Parker's 2026-10-11 Neowin teardown found that installing a PCIe card requires removing chassis fasteners and sliding the inner assembly out of the outer shell. The bottom service panel gives direct access to RAM and the data NVMe slots.",
+   "kind": "compatibility",
+   "source": "Neowin / Steven Parker",
+   "url": "https://www.neowin.net/reviews/ugreen-nasync-dxp6800-ultra-review-the-best-6-bay-nas-just-got-better",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "First boot and accounts",
+   "claim": "UGREEN's setup guide calls for Ethernet to the router and a setup device on the same LAN. A browser or the UGREEN NAS app can find and initialize the unit. A local administrator account is required. UGREEN account binding can be skipped and is required if you choose to enable UGREENlink remote access.",
+   "kind": "manual",
+   "source": "UGREEN Knowledge Center / Beginner's Guide",
+   "url": "https://support.ugnas.com/detail/article/en-US/287",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Storage initialization and existing data",
+   "claim": "The first-use wizard requires at least one healthy, unused drive to create a storage pool. Creating a new pool through this wizard formats the selected drives. UGOS then needs a volume and folders for files and application data.",
+   "kind": "manual",
+   "source": "UGREEN Knowledge Center / Beginner's Guide",
+   "url": "https://support.ugnas.com/detail/article/en-US/287",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Migrating a UGOS RAID array",
+   "claim": "UGREEN documents an Import Storage Pool workflow for UGOS-to-UGOS moves. It calls for moving all RAID members, keeping the bay order where possible, and removing the old SSD cache through UGOS first when the old unit works. System settings, accounts and app configuration require separate backup or reconfiguration.",
+   "kind": "manual",
+   "source": "UGREEN Knowledge Center / Migrating Hard Drives to a New UGREEN NAS Device",
+   "url": "https://support.ugnas.com/detail/article/en-US/767",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "File systems and mixed-size disks",
+   "claim": "NAS Compares saw ext4 and Btrfs as the two volume choices in its 2026-10-12 Ultra setup test. Hardwareluxx's 2026-12-23 test identified Btrfs as the option for shared-folder snapshots and quotas. TweakTown's 2026-11-24 review found no hybrid RAID option for reclaiming excess capacity on mixed-size drives.",
+   "kind": "compatibility",
+   "source": "NAS Compares / DIGIBITE, with Hardwareluxx and TweakTown corroboration under shopper questions",
+   "url": "https://nascompares.com/news/ugreen-dxp6800-ultra-thunderbolt-4-2000mbs-nas-tested/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Mac Time Machine",
+   "claim": "UGREEN's Time Machine instructions call for enabling SMB and Bonjour and selecting a dedicated shared folder as the backup destination. The share supports a capacity quota so backups can be given a fixed allocation.",
+   "kind": "manual",
+   "source": "UGREEN Knowledge Center / Backup Mac Files to UGREEN NAS Using Time Machine",
+   "url": "https://support.ugnas.com/detail/article/en-US/350",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Unraid fan and LED integration",
+   "claim": "The community ugreen-nas-control hardware matrix lists a DXP6800 Ultra profile. It lists fan control as unavailable for that profile and LED support as expected, with the bay order still unverified. The matrix records community testing of both features on the DXP6800 Pro.",
+   "kind": "compatibility",
+   "source": "ugreen-nas-control project / GitHub hardware matrix",
+   "url": "https://github.com/ugreen-nas-control/ugreen-nas-control/blob/main/docs/hardware.md",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Firmware fixes relevant to setup",
+   "claim": "The US Download Center feed for the DXP6800 Ultra lists firmware 1.21.1.0016 dated 2026-11-05 with a fix for an App Center blank screen caused by a log error. Its 1.22.1.0022 entry dated 2026-11-28 adds support for connecting to third-party NUT services for UPS monitoring.",
+   "kind": "maker",
+   "source": "UGREEN US Download Center / DXP6800 Ultra firmware feed",
+   "url": "https://api-us.ugnas.com/api/system/v2/sa/official/getFirmwareList?modelId=28",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "US box contents",
+   "claim": "B&H's SKU 95580 listing includes the enclosure, power cord, two Cat 7 Ethernet cables, two silicone SSD pads, two tray keys, screws and a screwdriver. Its packing list contains no data drive or Thunderbolt cable.",
+   "kind": "maker",
+   "source": "B&H Photo Video / SKU 95580 items included",
+   "url": "https://www.bhphotovideo.com/c/product/1997832-REG/ugreen_95580_ultra_high_speed_6_bay_thunderbolt.html/overview",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Paperwork in the box",
+   "claim": "Steven Parker's 2026-10-11 unboxing also found a quick guide and warranty card. The two tray keys, two Cat 7 cables, screwdriver, 2.5-inch drive screws and two SSD pads matched the US retailer packing list.",
+   "kind": "review-opinion",
+   "source": "Neowin / Steven Parker",
+   "url": "https://www.neowin.net/reviews/ugreen-nasync-dxp6800-ultra-review-the-best-6-bay-nas-just-got-better",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "US warranty term and start date",
+   "claim": "UGREEN lists three years of hardware coverage for new DXP6800-series units and one year for the included network cables. Eligible defects are covered by repair or replacement. The purchase date is used for an offline NAS. The client activation date can govern when it falls within 90 days of purchase under UGREEN's policy.",
+   "kind": "policy",
+   "source": "UGREEN US After-Sales Service Warranty Policy",
+   "url": "https://ai.ugreen.com/pages/warranty",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Warranty claims and shipping",
+   "claim": "The published claim process calls for proof of purchase, a defect description, the serial number if available, and photos or video for visible damage. UGREEN states it supplies a prepaid label for a qualifying defect return within the country of purchase. The customer bears international shipping after taking the unit outside that country.",
+   "kind": "policy",
+   "source": "UGREEN US After-Sales Service Warranty Policy",
+   "url": "https://ai.ugreen.com/pages/warranty",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Third-party OS warranty scope",
+   "claim": "UGREEN's US policy says independently installing a third-party NAS OS leaves hardware coverage in place. Software failures, compatibility issues and data loss caused by that installation are excluded.",
+   "kind": "policy",
+   "source": "UGREEN US After-Sales Service Warranty Policy",
+   "url": "https://ai.ugreen.com/pages/warranty",
+   "read": "2026-12-25"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Can I plug it directly into my Mac for editing, and what cable do I need?",
+   "answer": "Yes. Use a certified Thunderbolt cable and mount the SMB share over the dedicated Thunderbolt network interface. Budget for the cable separately. The NAS remains a network share over this link. NAS Compares reached about 2,000 MB/s peak read with NVMe RAID 1, while gadgetChecks got 330.1 MB/s read and 416.6 MB/s write in Blackmagic with HDD RAID 5. The UGREEN guide explains cabling and IP setup, and the two reviews verify operation on the Ultra.",
+   "urls": [
+    "https://ai.ugreen.com/blogs/how-to/optimize-thunderbolt-4-nas-issues",
+    "https://nascompares.com/news/ugreen-dxp6800-ultra-thunderbolt-4-2000mbs-nas-tested/",
+    "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/",
+    "https://www.bhphotovideo.com/c/product/1997832-REG/ugreen_95580_ultra_high_speed_6_bay_thunderbolt.html/overview"
+   ]
+  },
+  {
+   "question": "What file speed can I expect from one 10GbE connection?",
+   "answer": "TweakTown got 788.2 MB/s read and 708.9 MB/s write in its file-copy test. NAS Compares approached 1,000 MB/s in one six-SSD RAID 10 run. Hardwareluxx saw large reads slow sharply on its uncached HDD pool, with its LAN Speed Test read average rising from 265 to 806 MB/s when it enabled NVMe cache.",
+   "urls": [
+    "https://www.tweaktown.com/reviews/11678/ugreen-nasync-dxp6800-ultra-nas-powerful-potential/index.html",
+    "https://nascompares.com/news/ugreen-dxp6800-ultra-thunderbolt-4-2000mbs-nas-tested/",
+    "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=5"
+   ]
+  },
+  {
+   "question": "How much space do six 32 TB drives give me, and can I mix sizes?",
+   "answer": "With six equal 32 TB SATA drives, the nominal decimal capacity before filesystem and system overhead is 160 TB in RAID 5, 128 TB in RAID 6, or 96 TB in RAID 10. These are published RAID calculations. Standard RAID capacity is based on the smallest member, and reviewers found no Synology-style hybrid RAID in UGOS. For a measured reference, gadgetChecks saw a 9.02 TB volume from six 2 TB drives in RAID 5.",
+   "urls": [
+    "https://www.itechguides.com/which-drives-and-raid-setup-should-you-use-for-the-dxp6800-ultra/",
+    "https://ai.ugreen.com/blogs/knowledge/what-is-raid",
+    "https://www.tweaktown.com/reviews/11678/ugreen-nasync-dxp6800-ultra-nas-powerful-potential/index.html",
+    "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/"
+   ]
+  },
+  {
+   "question": "Can I move my existing drives over without erasing them?",
+   "answer": "For an existing UGOS pool, use UGREEN's Import Storage Pool workflow and move all RAID members together. UGREEN advises preserving bay order and removing any SSD cache through the old NAS interface first when possible. Creating a new pool formats the selected disks. Verify the source platform and import path before moving drives that contain your data.",
+   "urls": [
+    "https://support.ugnas.com/detail/article/en-US/767",
+    "https://support.ugnas.com/detail/article/en-US/287"
+   ]
+  },
+  {
+   "question": "What RAM and SSDs should I shop for?",
+   "answer": "Look for DDR5 SO-DIMMs and M.2 2280 NVMe SSDs by exact part number in UGREEN's Ultra compatibility selector. The Ultra ships with one 8 GB module and a free socket. UGREEN advises confirming the kit for its 96 GB ceiling. Intel lists no system-level ECC support. For SSD placement, one data slot is PCIe 4.0 x4 and the other is PCIe 3.0 x2. UGOS can give Docker or VMs a separate NVMe volume while all six SATA bays remain available for bulk storage.",
+   "urls": [
+    "https://ai.ugreen.com/pages/compatibility",
+    "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage",
+    "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=1",
+    "https://www.intel.com/content/www/us/en/products/sku/236796/intel-core-5-processor-120u-12m-cache-up-to-5-00-ghz/specifications.html?wapkw=120U"
+   ]
+  },
+  {
+   "question": "Can I use it locally without a UGREEN account or desktop app?",
+   "answer": "Yes. Initialize it in a browser on the same LAN, create a local administrator, and skip UGREEN account binding. Ordinary SMB access uses local NAS credentials. A UGREEN account is required for UGREENlink remote access. Mac Time Machine works through a configured SMB share with Bonjour enabled.",
+   "urls": [
+    "https://support.ugnas.com/detail/article/en-US/287",
+    "https://support.ugnas.com/knowledgecenter/detail/article/en-US/78",
+    "https://support.ugnas.com/detail/article/en-US/350"
+   ]
+  },
+  {
+   "question": "Does it run Plex or Jellyfin with hardware transcoding?",
+   "answer": "Plex runs in Docker. UGREEN documents passing the Intel graphics device to the container and using an active Plex Pass for hardware transcoding. Neowin demonstrated Jellyfin converting one 4K HEVC HDR stream to 1080p at 10 Mb/s using Intel Quick Sync while a Windows VM was active.",
+   "urls": [
+    "https://ai.ugreen.com/blogs/how-to/best-nas-for-plex-setup",
+    "https://www.neowin.net/reviews/ugreen-nasync-dxp6800-ultra-review-the-best-6-bay-nas-just-got-better"
+   ]
+  },
+  {
+   "question": "Can I run TrueNAS or Unraid, and what changes if I do?",
+   "answer": "ComputingForGeeks reports that the Ultra can boot them. Check the hardware features you rely on. The current ugreen-nas-control matrix offers no Ultra fan control and marks the LEDs as unconfirmed. UGREEN keeps hardware warranty coverage in place and excludes issues caused by the replacement software. The stock UGOS setup offers ext4 and Btrfs. Hardwareluxx observed shared-folder snapshots with Btrfs.",
+   "urls": [
+    "https://computingforgeeks.com/ugreen-dxp-ultra-truenas-unraid/",
+    "https://github.com/ugreen-nas-control/ugreen-nas-control/blob/main/docs/hardware.md",
+    "https://ai.ugreen.com/pages/warranty",
+    "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=3"
+   ]
+  },
+  {
+   "question": "How loud is it and how much power does it draw in a small office?",
+   "answer": "Stark-C measured 46.2 dBA from less than 10 cm away under stress with six HDDs in a 34.7 dBA room. That is a close-range result. Power varied with the setup and workload. Stark-C reported 27.67 W in sleep, 41.96 W in normal operation and 58.14 W under stress. Hardwareluxx measured 76 W idle and 111 W under sustained load with six 8 TB IronWolf drives and two NVMe SSDs.",
+   "urls": [
+    "https://post.smzdm.com/p/a70pge3d/",
+    "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html?start=5"
+   ]
+  },
+  {
+   "question": "What do I need to buy separately, and how long is it covered?",
+   "answer": "Buy at least one compatible data drive and a certified Thunderbolt cable if you plan to connect that way. B&H lists the power cord, two Cat 7 cables, tray keys, SSD pads, screws and screwdriver in the box. The new US enclosure has a three-year limited warranty. Keep the proof of purchase for a claim.",
+   "urls": [
+    "https://www.bhphotovideo.com/c/product/1997832-REG/ugreen_95580_ultra_high_speed_6_bay_thunderbolt.html/overview",
+    "https://support.ugnas.com/detail/article/en-US/287",
+    "https://ai.ugreen.com/pages/warranty"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "UGREEN NASync DXP6800 Pro",
+   "why_compared": "The direct predecessor appears alongside the Ultra in multiple r/UgreenNASync buying threads about six-bay home servers, media and virtualization.",
+   "differences": "Both have six SATA bays, two M.2 slots, dual 10GbE and dual Thunderbolt 4. The Pro uses the Core i5-1235U and has a 64 GB maker-rated RAM ceiling. The Ultra uses the Core 5 120U and raises the ceiling to 96 GB. The ugreen-nas-control project has community-tested fan and LED control for the Pro. Its Ultra profile has no fan control and LED behavior remains unconfirmed.",
+   "urls": [
+    "https://www.reddit.com/r/UgreenNASync/comments/1xfrhcb/dxp6800_pro_vs_ultra_for_home_servernas/",
+    "https://www.reddit.com/r/UgreenNASync/comments/1yjhtje/debating_between_dxp4800_pro_dxp6800_pro_or/",
+    "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage",
+    "https://github.com/ugreen-nas-control/ugreen-nas-control/blob/main/docs/hardware.md"
+   ]
+  },
+  {
+   "name": "QNAP TVS-h674T-i5-32G",
+   "why_compared": "A six-bay, dual-Thunderbolt 4 alternative designed for the same direct-attached editing and small-studio workflows.",
+   "differences": "The QNAP ships with 32 GB DDR4 and supports 64 GB, runs ZFS-based QuTS hero, and has two PCIe 4.0 x4 NVMe slots plus support for QNAP expansion enclosures. It has two built-in 2.5GbE ports and takes a PCIe adapter for faster Ethernet. The UGREEN supplies dual 10GbE onboard and supports up to 96 GB of DDR5.",
+   "urls": [
+    "https://www.qnap.com/en/product/tvs-h674t",
+    "https://www.qnap.com/en-us/product/tvs-h674t/specs/hardware",
+    "https://www.techradar.com/news/the-10-best-nas-devices-reviewed",
+    "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage"
+   ]
+  },
+  {
+   "name": "ASUSTOR Lockerstor 6 Gen3 (AS6806T)",
+   "why_compared": "Hardwareluxx names it as a six-bay alternative. It suits buyers comparing built-in 10GbE, NVMe expansion and memory reliability.",
+   "differences": "The ASUSTOR ships with 16 GB of system-level ECC DDR5, supports up to 64 GB, has four M.2 slots and adds two 5GbE ports alongside dual 10GbE. Its USB4 ports support external drives and direct links between specified ASUSTOR NAS models. For a direct workstation link, the Ultra has independently tested Thunderbolt networking to a Mac.",
+   "urls": [
+    "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/70927-ugreen-nasync-dxp6800-ultra.html",
+    "https://www.asustor.com/materials/datasheet/Datasheet_LOCKERSTOR_6_Gen3_AS6806T_ENG.pdf#page=6",
+    "https://sklepasustor.pl/asustor-lockerstor-6-gen3-as6806t-kartapdf-590.html#page=3",
+    "https://nascompares.com/news/ugreen-dxp6800-ultra-thunderbolt-4-2000mbs-nas-tested/"
+   ]
+  }
+ ],
+ "not_found": [
+  "No publicly documented end-to-end warranty claim for exact US SKU 95580 with a diagnosis, turnaround and final repair or replacement outcome. I checked Reddit, owner forums and retailer reviews.",
+  "No recurring fault or year-plus reliability pattern confirmed by multiple independently identifiable DXP6800 Ultra owners. The B&H Ultra listing surfaces older DXP6800 feedback and explicitly labels some answers Pro, so I excluded that feedback from the Ultra owner count.",
+  "No independently verified test of two simultaneous Thunderbolt workstations or both 10GbE ports sustaining a combined transfer on this exact model. The Ethernet results cited here are for one link.",
+  "No independent measurement of the final formatted capacity or rebuild time with six 32 TB drives in RAID 5 or RAID 6. The 32 TB examples use published RAID formulas.",
+  "No standalone manufacturer PDF manual for SKU 95580 surfaced in the accessible Download Center output, retailer documents or manual searches. Setup details come from UGREEN's Knowledge Center and exact-model hands-on reviews.",
+  "No exact 2 \u00d7 48 GB kit part number or comprehensive PCIe GPU fit and power matrix verified from the public sources I could read. UGREEN's compatibility page uses a dynamic model and component selector."
+ ]
+}

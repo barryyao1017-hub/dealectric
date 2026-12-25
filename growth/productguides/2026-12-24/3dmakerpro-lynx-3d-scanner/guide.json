@@ -1,0 +1,145 @@
+{
+ "sections": [
+  {
+   "h": "What it took to turn Lynx scans into printable parts",
+   "p": [
+    "Thomas Sanladerer used the Lynx handheld to scan a plastic toilet-flush linkage after applying scanning spray and placing objects nearby to help the scanner track its position. He reported about 10 minutes for three passes, about 5 minutes to align and combine them, and another 5 minutes to generate the surface mesh. The full job took 33 minutes through Meshmixer cleanup to reach a printable file.",
+    "Sanladerer’s print clipped into place and swiveled, but he found that it was too wide and the clip’s inside diameter was too tight. That fit check supports using the mesh as a shape reference and measuring mating features separately. In a furniture repair for Tom’s Hardware, Andrew Sink manually picked matching points across three scans after automatic alignment missed, then isolated and repaired the trim in Blender before printing a piece that fit the gap.",
+    "Clever Creations’ smallest reliably captured turntable subject was a printed bust about 20 × 20 × 10 cm, and the team still saw artifacts around its pencil holes. One owner on r/3DMakerPro_Community reported that a thermostat measuring 13 cm square and 1.5 cm deep kept losing tracking on the turntable even after they raised the frame limit and added reference objects. Those two examples make depth and recognizable surface features worth considering alongside the subject’s width."
+   ]
+  },
+  {
+   "h": "Scanning car panels, glossy surfaces and people",
+   "p": [
+    "Andrew Sink’s first mesh of a koala figurine largely missed its glossy black nose. When he repeated the same passes after coating it with dry shampoo, the scan picked up the nose and the contours of the ears. Nozzler reviewer Gauthier Le Rouzic could not capture an untreated dark, reflective camshaft and reported that scanning spray cleared up artifacts on a scooter spoiler. For smooth or rounded subjects with few features to track, 3DMakerpro’s FAQ suggests masking tape or drawn X marks where appropriate.",
+    "Clever Creations captured creases, zippers and padding on a dark gray backpack, but parts of the black straps were missing. The reviewers noted that moving the soft bag for extra passes would have changed its shape. Sink’s self-scan omitted his dark hair and facial hair, so his test gives a concrete example of what a scan of a person can leave out.",
+    "Clever Creations found the supplied tether too short to circle a person comfortably and used a USB 3 Type-A extension at the computer end. Joe A., one rally-car owner reviewing the Lynx on 3DMakerpro’s store, also wanted more cable reach and reported that automatic alignment worked consistently for his turntable passes, while his handheld passes usually needed manual alignment. 3DMakerpro’s FAQ describes a full-car scan as possible and gives a theoretical reach of 5 m. Dimensional drift across a full vehicle remains unverified in the independent tests reviewed."
+   ]
+  },
+  {
+   "h": "What comes with the Lynx Standard and how desktop setup works",
+   "p": [
+    "3DMakerpro’s hardware manual lists the scanner, split device cable, power adapter and paper manual in the Standard kit. That hardware is enough to start scanning handheld once desktop JMStudio is set up. The manual lists the tripod, powered turntable, platter and turntable cable under Premium. For Lynx Table Scan mode, the JMStudio macOS guide specifies subjects from 100 to 500 mm and instructs you to initialize the empty platter before placing the object on it.",
+    "The hardware manual shows the split cable connecting to both the computer’s USB port and the power adapter. It says to line up the red dot with the groove on the scanner’s port and pull back the locking sleeve before disconnecting. The desktop guide calls for an internet connection to import calibration before the first scan. Windows can download the file automatically after detecting the scanner, while the guide directs Mac users to select the Lynx and enter the serial number from its underside under File → Import calib → Network Download.",
+    "Andrew Sink successfully used the Lynx on an M1 Max MacBook Pro with JMStudio 2.2.6 in his June 2023 review. The general JMStudio download page includes macOS 14, while the US Lynx listing gives a narrower macOS range. One M1 Mac owner commenting on Clever Creations reported about ten crashes and difficulty joining scans manually, giving a separate example of how the software behaved on that owner’s setup.",
+    "Clever Creations saw JMStudio reach 21 GB of RAM on Windows with texture mapping off, and the team still reported substantial waits on larger scans with 32 GB installed. Its original OBJ of stacked clothes and towels exceeded 1.5 GB, and its original scan of a person approached 3 GB. Those workloads put the published memory minimum in context and give you a basis for planning disk space. In a separate 3DWithUs test, Will Zoobkoff said JMStudio appeared to keep using integrated graphics after he selected the laptop’s RTX 4050 in Windows, and processing still took several minutes with his settings."
+   ]
+  },
+  {
+   "h": "Phone capture, true color and exporting from JMStudio",
+   "p": [
+    "3DMakerpro lists support for third-party USB OTG cables among the Connect requirements. The maker lists Android 10 or later, at least 4 GB of RAM and more than 2 GB of free storage, or iOS 15 or later with an iPhone 12 or newer recommended. The JMStudio Mobile guide says Guest Mode starts with calibration in desktop JMStudio and a QR code that you scan with your phone. The guide then sends captures over the same Wi-Fi network to desktop JMStudio for editing.",
+    "3DMakerpro lists STL, OBJ, PLY and ASC exports, plus native RSCAN data you can reopen for processing. One irate4x4 forum member who said they had owned a Lynx for about a year described cleaning scans in MeshLab and bringing them into Fusion for reverse engineering. For true color, Clever Creations describes a separate Color Kit workflow that uses photos from your own phone or DSLR. The review team described that workflow without testing it."
+   ]
+  },
+  {
+   "h": "How the Lynx compares with the RANGE 2, Ferret Pro and Mole",
+   "p": [
+    "For bodies, furniture and vehicles, Revopoint lists a working distance of up to 1,300 mm for the RANGE 2, with an 860 × 1,380 mm single frame at that distance. Revopoint also lists built-in color and Wi-Fi 6 for mobile capture, two features worth weighing against the Lynx’s separate accessory workflows. Read Revopoint’s figures by their labels when comparing spec sheets. Its single-frame precision is listed at 0.1 mm and its single-frame accuracy at 0.3 mm.",
+    "For a lighter setup, Creality lists the Ferret Pro scanner body at 105 g with a built-in 2 MP color camera. Its manual lists a battery grip and Wi-Fi 6 bridge, and specifies a minimum target of 50 × 50 × 50 mm. 3DWithUs still reported difficulty with dark or translucent targets and with tracking in its Ferret Pro tests.",
+    "If most of your work involves smaller parts, 3DMakerpro lists the Mole for typical subjects from 15 to 1,500 mm, with 0.05 mm accuracy and 0.10 mm resolution. Its 200 × 100 mm single frame trades coverage for finer detail in the maker’s specifications. Clever Creations describes combining Mole detail scans with Lynx overview scans in JMStudio, a workflow to consider when one project includes both broad surfaces and smaller features."
+   ]
+  },
+  {
+   "h": "Lynx warranty coverage and claims",
+   "p": [
+    "3DMakerpro’s published policy gives the Lynx scanner a 24-month limited warranty and lists 12 months for accessories. The maker covers defects in materials or workmanship on purchases from its own store or authorized vendors. The policy directs you to keep proof of purchase and email service@3dmakerpro.com for an evaluation. For a confirmed quality problem, 3DMakerpro says it covers testing, labor and outbound replacement shipping.",
+    "3DMakerpro directs refund requests for third-party purchases to the original seller. In its June 2023 hands-on video description, Make It RC reported that 3DMakerpro offered to replace a turntable. That account documents the offer, and scanner-body claim turnaround remains unverified in the sources reviewed."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Linkage capture and processing times, mesh cleanup and print fit, Thomas Sanladerer, Tom’s 3D Printing Guides and Reviews",
+   "url": "https://toms3d.org/2024/12/13/make-replacement-parts-faster-with-cad-or-a-3d-scan/"
+  },
+  {
+   "claim": "Furniture trim repair, glossy surface preparation, missing hair and M1 Max test setup, Andrew Sink, Tom’s Hardware",
+   "url": "https://www.tomshardware.com/reviews/3dmakerpro-lynx-3d-scanner"
+  },
+  {
+   "claim": "Smallest reliable turntable subject, backpack capture, tether extension, memory use, file sizes, Color Kit and combined Mole scans, Clever Creations review, with Matt’s M1 crash report in the comments",
+   "url": "https://clevercreations.org/3dmakerpro-lynx-3d-scanner-review/"
+  },
+  {
+   "claim": "One owner’s shallow thermostat tracking report, r/3DMakerPro_Community",
+   "url": "https://www.reddit.com/r/3DMakerPro_Community/comments/1iy3ejr/is_my_lynx_or_jmstudio_broken/"
+  },
+  {
+   "claim": "Reflective camshaft and scooter spoiler tests, Gauthier Le Rouzic, Nozzler",
+   "url": "https://nozzler.io/tests-scanners-3d/test-du-scanner-3d-lynx-de-chez-3dmakerpro/"
+  },
+  {
+   "claim": "Reference marks for smooth subjects and theoretical full-car scanning reach, 3DMakerpro Europe Lynx FAQ",
+   "url": "https://eu.store.3dmakerpro.com/products/lynx"
+  },
+  {
+   "claim": "Joe A.’s automotive tether and alignment report, Lynx-specific macOS listing and published memory minimum, 3DMakerpro US Lynx page",
+   "url": "https://store.3dmakerpro.com/products/lynx"
+  },
+  {
+   "claim": "Standard and Premium box contents, 3DMakerpro Lynx hardware manual",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/hardware/lynx/manual.html"
+  },
+  {
+   "claim": "Table Scan subject range and empty-platter initialization, 3DMakerpro JMStudio macOS guide hosted by Manuals+",
+   "url": "https://manuals.plus/3dmakerpro/jmstudio-macos-app-manual.pdf#page=7"
+  },
+  {
+   "claim": "Split cable, port alignment and locking sleeve, 3DMakerpro Lynx hardware manual hosted by DigiKey",
+   "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6294/1300100059.pdf#page=2"
+  },
+  {
+   "claim": "First-run calibration on Windows and macOS, 3DMakerpro JMStudio Desktop guide",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/desktop.html"
+  },
+  {
+   "claim": "General macOS compatibility and export formats, 3DMakerpro JMStudio download page",
+   "url": "https://store.3dmakerpro.com/pages/jmstudio"
+  },
+  {
+   "claim": "Laptop graphics behavior and processing waits, Will Zoobkoff, 3DWithUs Lynx review",
+   "url": "https://3dwithus.com/3dmakerpro-lynx-review-3d-scanner-testing"
+  },
+  {
+   "claim": "USB OTG and phone requirements, 3DMakerpro Connect for Lynx",
+   "url": "https://store.3dmakerpro.com/products/connect-for-lynx"
+  },
+  {
+   "claim": "Guest Mode calibration, QR setup and Wi-Fi transfer to desktop, 3DMakerpro JMStudio Mobile guide",
+   "url": "https://wiki.3dmakerpro.com/en/3d-scanner/software/jmstudio/mobile.html"
+  },
+  {
+   "claim": "One owner’s MeshLab and Fusion workflow after about a year, irate4x4 3D Scanners thread",
+   "url": "https://irate4x4.com/threads/3d-scanners.405210/"
+  },
+  {
+   "claim": "RANGE 2 positioning, working distance, capture frame, color, Wi-Fi, precision and accuracy, Revopoint",
+   "url": "https://global.revopoint3d.com/pages/handheld-3d-scanner-range2"
+  },
+  {
+   "claim": "Ferret Pro body weight and color camera, Creality",
+   "url": "https://www.creality.com/products/cr-scan-ferret-pro"
+  },
+  {
+   "claim": "Ferret Pro minimum target size, battery grip and wireless bridge, Creality Ferret Pro manual",
+   "url": "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/09/c02241c1b9f2079b258c03a8a1f486e0-1.pdf#page=8"
+  },
+  {
+   "claim": "Ferret Pro tracking and dark or translucent surface results, 3DWithUs Ferret Pro review",
+   "url": "https://3dwithus.com/creality-cr-scan-ferret-pro-review-3d-scanner-testing"
+  },
+  {
+   "claim": "Mole subject range, single frame, resolution and accuracy, 3DMakerpro Mole product page",
+   "url": "https://store.3dmakerpro.com/products/mole"
+  },
+  {
+   "claim": "Warranty periods, defect evaluation, covered costs and refund routing, 3DMakerpro Warranty & Refund Policy",
+   "url": "https://store.3dmakerpro.com/pages/return-policy"
+  },
+  {
+   "claim": "Turntable replacement offer, Make It RC Lynx hands-on video description",
+   "url": "https://www.youtube.com/watch?v=7Cyy_147t7Y"
+  }
+ ]
+}

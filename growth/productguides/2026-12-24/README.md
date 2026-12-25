@@ -11,3 +11,12 @@ Balance: median page words 429 guided / 429 unguided; ChatGPT-User opens since 1
 arm; 4 Amazon pairs. Models as before (Codex Sol 6.2 for everything, Codex Astra 6.3 re-checks 20 random guides,
 Claude Opus 5.6 only if Codex is out). Read 14 and 28 days after go-live, pooled with waves 1-2 by pair, and also
 reported apart (newer pages may be crawled differently).
+
+**Wave 3 made 2026-12-25** (files per guided page in `<slug>/`, as in waves 1-2). Codex ran out on 12-23, so the first
+15 research jobs ran on Claude Opus 5.6 (Barry's fallback rule); Codex returned and the other 85 research jobs and
+every draft, fact-check, fix and re-check ran on Codex (Sol 6.2, Astra 6.3). Guides 1,085-1,727 words, 17-39 sources.
+Sol's check found about 1,000 problems (10 a guide), all applied. Astra's re-check of 20 random guides
+(`random.Random(202612241)`) found 10 substantive slips (2 wrong, 2 unsupported, 6 misattributed) plus 24 wording
+nits in 14 guides; Sol applied them (`final-before-astra.json` keeps the earlier text). By that rate the 80 unchecked
+guides may hold about 40 substantive slips. Only the 100 wave-3 guided pages changed in the build (plus their sitemap
+lastmod); no unguided page of any wave changed.

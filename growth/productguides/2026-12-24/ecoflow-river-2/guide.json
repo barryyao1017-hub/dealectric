@@ -1,0 +1,160 @@
+{
+ "sections": [
+  {
+   "h": "RIVER 2 runtime and outage switchover",
+   "p": [
+    "New Edge Times measured 164 Wh of usable AC energy before shutdown while running a 50 W air purifier on a European RIVER 2. The review put that at 64% of rated battery energy, and even that test load can be higher than what some routers and fiber ONTs draw together. For a runtime you can plan around, fully charge the station and time your own equipment on the output you intend to use.",
+    "The product record’s caveat about AC idle draw applies to a direct battery-side measurement in watts. Power Station Geek’s James Ndungu did report a loss of 4.4% of charge per hour with the inverter on and idle on a 120 V unit, with no detailed test protocol given. Gough Lui’s separate 3.71 W reading came from a plugged-in Australian unit in backup mode with its AC output enabled.",
+    "EcoFlow’s U.S. manual says to use the supplied cord at a grounded wall receptacle, plug your equipment into the station and enable AC output. EcoFlow specifies up to 30 ms to switch to battery power, and Lui measured about 16 ms with a lamp on his Australian unit. To see whether your router and ONT can ride through the gap, unplug the station from the wall with both devices running and check whether either reboots."
+   ]
+  },
+  {
+   "h": "Direct DC, USB-C and U.S. outlet compatibility",
+   "p": [
+    "EcoFlow’s combined manual identifies the U.S. RIVER 2 as EFR600 and the RIVER 2 240 as EFR603. It specifies 100–120 V AC input and 120 V AC output for the U.S. EFR600. A travel plug adapter changes the plug shape, leaving a 230 V outlet outside EcoFlow’s specified input range.",
+    "EcoFlow’s manual rates the front car-style outlet at 12.6 V and 8 A and shows a separate button to enable DC output. For a router with a barrel jack, check that the router accepts 12.6 V and that your car-plug cable matches the jack size and polarity. One r/Ecoflow_community owner reported that their router and ONT, drawing about 8–9 W together, lost DC power when the grid went down. That report leaves the cause unclear, so test your own DC setup with both devices attached and the station unplugged.",
+    "Lui’s USB-C tests found fixed Power Delivery profiles up to 60 W and no PPS, so a phone that relies on PPS for its highest charging speed may charge more slowly. TechRadar’s Lindsay Handmer found that some USB-C power banks charged from the station while others fed power into it. If your power bank sends power the wrong way, Handmer points to a USB-C car charger in the station’s front outlet as a dedicated charging source."
+   ]
+  },
+  {
+   "h": "Wall, USB-C and solar recharging",
+   "p": [
+    "Handmer measured a full recharge from empty in 58 minutes on AC and just over five hours on USB-C. At peak AC charging speed, a five-minute top-up added 10 percentage points on the display. Handmer heard the fan during fast wall charging and could still hear it with AC charging reduced to 100 W in the app. The fan stayed off during USB-C use in that test.",
+    "EcoFlow’s U.S. manual lists the solar panel and MC4-to-XT60 cable as separate items and specifies an 11–30 V input rated up to 8 A and 110 W. The manual says to keep panel output below 30 V, so check the panel’s open-circuit voltage as well as its connector before buying. T3’s Richard Baguley saw about 50 W from a 100 W panel on one sunny day. EcoFlow’s U.S. FAQ says the RIVER 2 takes one charging input at a time, so plan around the source you expect to use."
+   ]
+  },
+  {
+   "h": "Owner reports on noise and firmware",
+   "p": [
+    "Four owners in one r/Ecoflow_community thread reported buzzing or humming from their base RIVER 2 units. Another owner in that thread said theirs was silent at no load. In a separate thread about crackling and buzzing, the original poster said their replacement charged quietly, and a second owner said a replacement was being arranged.",
+    "At least three owners in another r/Ecoflow_community thread reported problems after installing firmware 3.1.3.16. The original poster described charging trouble and an overload indication. One commenter said a circuit-board replacement restored operation, and another reported receiving a replacement unit. The accounts leave the regional versions of the affected units unclear.",
+    "Lui operated the station with its physical controls without setting up the app. In his setup the app required an account and worked locally over Bluetooth, with 2.4 GHz Wi-Fi setup optional for local use. His firmware update required Wi-Fi."
+   ]
+  },
+  {
+   "h": "Appliances, outdoor use and air travel",
+   "p": [
+    "EcoFlow describes X-Boost as suitable for certain heating and motor-driven appliances rated up to 600 W and excludes voltage-sensitive equipment. Baguley ran a fan and a small blender in his T3 test. His toaster oven and electric heater each tripped the AC output after about 30 seconds, and one Best Buy reviewer reported that their Keurig failed to run. Check compatibility with the specific appliance you want to power.",
+    "EcoFlow’s U.S. FAQ gives the RIVER 2 an IP20 rating and says it lacks EcoFlow Extra Battery support. Plan for a dry operating spot and enough runtime from the built-in battery. The FAA bars lithium battery-powered generators above 160 Wh from both carry-on and checked baggage on passenger flights, which puts the RIVER 2 over the limit."
+   ]
+  },
+  {
+   "h": "Box contents, warranty claims and storage",
+   "p": [
+    "EcoFlow’s standalone U.S. manual and its combined manual list the station, AC charging cable and paperwork. The standalone manual and Device.report’s record for ASIN B0B8MXPRDB also list a car charging cable, which the combined manual omits. Confirm the cable is included if vehicle charging matters to you. EcoFlow’s combined manual says to start the vehicle first and use the rear input for 12 V or 24 V vehicle charging.",
+    "EcoFlow’s U.S. warranty covers defects in materials or workmanship for five years from delivery to the original end-user purchaser on qualifying purchases from EcoFlow or an authorized seller. EcoFlow asks for the serial number and dated proof of purchase or delivery. For a covered claim, its policy allows repair, replacement with a new or refurbished unit, or a partial or full refund. EcoFlow describes prepaid labels for mail-in claims where its shipping service is available and the packing instructions are followed.",
+    "EcoFlow’s combined manual calls for discharging to 0% and recharging to 60% every three months during long-term storage. The manual says the warranty excludes units left more than six months without charging or discharging."
+   ]
+  },
+  {
+   "h": "How the RIVER 2 compares with BLUETTI, Jackery and Anker",
+   "p": [
+    "BLUETTI rates the EB3A at 268 Wh, with 600 W continuous AC, 100 W USB-C and up to 200 W solar input. The two manufacturers’ ratings put the batteries close in size and give the EB3A more headroom for AC appliances and higher-power solar panels.",
+    "Jackery lists 288 Wh and USB-C Power Delivery up to 100 W for the Explorer 300 Plus, with the same continuous AC rating as the RIVER 2. In separate wall recharge tests, New Edge Times reported roughly two hours for the Jackery, about twice the time TechRadar measured for the EcoFlow.",
+    "Anker’s support sheet lists 200 W AC and up to 60 W USB-C for the 521 PowerHouse, which comes with an external AC adapter and has a built-in light. New Edge Times reported about four hours to recharge it with the adapter or 2.5 hours with USB-C charging added."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Usable AC energy with a 50 W air purifier on a European unit, New Edge Times RIVER 2 review",
+   "url": "https://www.newedgetimes.com/ecoflow-river-2/"
+  },
+  {
+   "claim": "Idle inverter battery loss expressed as percent per hour on a 120 V unit, James Ndungu at Power Station Geek",
+   "url": "https://powerstationgeek.com/product-review/ecoflow-river-2-review/"
+  },
+  {
+   "claim": "Australian unit switchover and plugged-in backup draw, USB-C profiles and app setup, Gough Lui at Gough’s Tech Zone",
+   "url": "https://goughlui.com/2025/03/30/review-ecoflow-river-2-portable-power-station-300w-256wh/"
+  },
+  {
+   "claim": "Grounded wall connection, backup setup and transfer time, solar input and standalone packing list, EcoFlow U.S. manual hosted by Electric Generators Direct",
+   "url": "https://www.electricgeneratorsdirect.com/manuals/ecoflow-e57e27f4ce1ec3d8bf5d422289199ba1.pdf"
+  },
+  {
+   "claim": "Model identifiers, U.S. AC voltage, front DC output and long-term storage instructions, EcoFlow combined manual",
+   "url": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1753869446342/EcoFlow%20RIVER%202%20%26%20RIVER%202%20240%20Portable%20Power%20Station_User%20Manual.pdf#page=9"
+  },
+  {
+   "claim": "One owner’s low-draw DC shutdown with networking equipment, r/Ecoflow_community",
+   "url": "https://www.reddit.com/r/Ecoflow_community/comments/1qd0jdm/8w_dc_discharge_not_enough_to_keep_battery_from/"
+  },
+  {
+   "claim": "USB-C power-bank charging direction, recharge times and fan behavior, Lindsay Handmer at TechRadar",
+   "url": "https://www.techradar.com/pro/ecoflow-river-2-portable-power-station-review"
+  },
+  {
+   "claim": "Field solar output and appliance overload tests, Richard Baguley at T3",
+   "url": "https://www.t3.com/reviews/ecoflow-river-2-review"
+  },
+  {
+   "claim": "Single-input charging, EcoFlow U.S. RIVER 2 FAQ",
+   "url": "https://www.ecoflow.com/us/support/faq?category=ecoflow-river-2&page=2"
+  },
+  {
+   "claim": "Owner reports of inverter buzzing, hum and quiet operation, r/Ecoflow_community",
+   "url": "https://www.reddit.com/r/Ecoflow_community/comments/1eifpty/"
+  },
+  {
+   "claim": "Owner reports of replacements for noise complaints, r/Ecoflow_community",
+   "url": "https://www.reddit.com/r/Ecoflow_community/comments/1hgtpap/ecoflow_river_2_cracklingsparking_sounds_when/"
+  },
+  {
+   "claim": "Owner reports of firmware 3.1.3.16 problems and service outcomes, r/Ecoflow_community",
+   "url": "https://www.reddit.com/r/Ecoflow_community/comments/1kmlu38/firmware_31316_broke_my_river_2/"
+  },
+  {
+   "claim": "X-Boost appliance compatibility and limits, EcoFlow combined manual",
+   "url": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1753869446342/EcoFlow%20RIVER%202%20%26%20RIVER%202%20240%20Portable%20Power%20Station_User%20Manual.pdf#page=8"
+  },
+  {
+   "claim": "One owner’s Keurig compatibility report, Best Buy customer reviews",
+   "url": "https://www.bestbuy.com/product/ecoflow-256wh-compact-energy-solution-portable-power-station-river-2-256-wh-capacity-black/J36C7VKLVQ/sku/6527043/reviews"
+  },
+  {
+   "claim": "IP20 rating and lack of Extra Battery support, EcoFlow U.S. RIVER 2 FAQ",
+   "url": "https://www.ecoflow.com/us/support/faq?category=ecoflow-river-2&page=3"
+  },
+  {
+   "claim": "Passenger baggage limit for lithium battery-powered generators, FAA PackSafe",
+   "url": "https://www.faa.gov/hazmat/packsafe/airline-passengers-and-batteries"
+  },
+  {
+   "claim": "Indexed box contents for ASIN B0B8MXPRDB, Device.report",
+   "url": "https://device.report/ef-ecoflow/river-2"
+  },
+  {
+   "claim": "Packing list that omits the car charging cable, EcoFlow combined manual",
+   "url": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1753869446342/EcoFlow%20RIVER%202%20%26%20RIVER%202%20240%20Portable%20Power%20Station_User%20Manual.pdf#page=10"
+  },
+  {
+   "claim": "Vehicle charging voltage, rear input and startup instructions, EcoFlow combined manual",
+   "url": "https://ecoflow-service-us-prod.oss-us-west-1.aliyuncs.com/cms/manual/1753869446342/EcoFlow%20RIVER%202%20%26%20RIVER%202%20240%20Portable%20Power%20Station_User%20Manual.pdf#page=7"
+  },
+  {
+   "claim": "Warranty term, eligibility, claim documentation, remedies and mail-in labels, EcoFlow U.S. Warranty Policy",
+   "url": "https://us.ecoflow.com/pages/warranty-policy"
+  },
+  {
+   "claim": "EB3A battery, AC, USB-C and solar ratings, BLUETTI U.S.",
+   "url": "https://www.bluettipower.com/pages/bluetti-eb3a/"
+  },
+  {
+   "claim": "RIVER 2 ratings used in the rival comparisons, EcoFlow U.S.",
+   "url": "https://www.ecoflow.com/us/river-2-portable-power-station"
+  },
+  {
+   "claim": "Explorer 300 Plus battery, USB-C and continuous AC ratings, Jackery",
+   "url": "https://ca.jackery.com/products/jackery-explorer-300-plus-portable-power-station?_pos=1&_sid=a27b3fe24&_ss=r&variant=43092789461173"
+  },
+  {
+   "claim": "Explorer 300 Plus wall recharge time, New Edge Times",
+   "url": "https://www.newedgetimes.com/jackery-explorer-300-plus/"
+  },
+  {
+   "claim": "521 PowerHouse output ratings, external AC adapter and built-in light, Anker Support",
+   "url": "https://service.anker.com/article-description/Introduction-to-Anker-521-Portable-Power-Station-PowerHouse-256Wh"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "sections": [
+  {
+   "h": "How fast the NASync DH2300 was in independent tests",
+   "p": [
+    "TechRadar’s Mark Pickavance measured 118 MB/s in both directions over the built-in Ethernet port with two 4 TB Seagate IronWolf drives in RAID 0. COMPUTER BILD’s Sven Schulz saw up to 104 MB/s read and 94 MB/s write with large files, with small-file transfers falling to 4 MB/s. Hardwareluxx’s Kai Malura averaged 73 MB/s in a write test that mixed files ranging from 1 KB to 9 GB.",
+    "MacSources’ Nicholas Calderone tested a wired DH2300 with two 2 TB WD Red Plus drives in RAID 1, using a MacBook Pro connected over Wi-Fi 6. He measured 100.8 MB/s write near the router and 35 MB/s write across the house. During the initial RAID 1 sync, which took several hours, he could still access the NAS and measured 15.5 MB/s write and 96.4 MB/s read.",
+    "Pickavance reached 296 MB/s read and 286 MB/s write with a UGREEN CM648 USB-A adapter, the same RAID 0 drives and a 2.5GbE PC. He found no option to combine the adapter and built-in port for link aggregation or failover. One Reddit owner using a UGREEN USB-C 2.5GbE adapter reported roughly 200 MB/s on large ISO files after a full power cycle, while a separate commenter reported that their adapter stopped working after a patch."
+   ]
+  },
+  {
+   "h": "What comes with the DH2300 and how setup works",
+   "p": [
+    "UGREEN lists drive trays, a power adapter, an Ethernet cable, mounting screws, a screwdriver and a user guide in the box. The diskless DH2300 needs at least one compatible SATA drive. Direct TV playback requires an HDMI cable. The quick-start guide says to shut down and unplug the unit before installing or removing drives, which screw into trays that lift out through the top.",
+    "UGREEN’s quick-start guide says to connect the NAS by Ethernet and put the setup device on the same local network. It offers browser discovery and a local administrator account, with phone and NFC setup as additional options. The guide says email binding is optional for local use and enables UGREENlink remote access. Digital Camera World’s Paul Hatton reported setting up the DH2300 in under 10 minutes. He installed one hard drive, connected the NAS to his router and used UGREEN’s dedicated client."
+   ]
+  },
+  {
+   "h": "Choosing drives, starting a mirror and moving an existing library",
+   "p": [
+    "UGREEN recommends NAS-rated CMR hard drives for always-on storage and RAID, and its compatibility checker lets you look up the exact drive part number against the DH2300. UGREEN treats a missing entry as an unverified pairing. Its high-capacity drive guide lists the 32 TB Seagate IronWolf Pro ST32000NT000 for this model.",
+    "UGREEN’s FAQ says you can start with one drive in a Basic pool and convert it to RAID 1 after adding a compatible second drive. UGREEN advises making a separate backup first because the conversion erases the added drive. UGREEN’s RAID guidance puts mirrored capacity at roughly the size of the smaller disk before filesystem overhead, so pairing an 8 TB drive with a 16 TB drive gives about 8 TB at that stage.",
+    "The DH2300 quick-start guide says initializing drives as internal storage erases their contents. For a working Synology or QNAP, UGREEN’s migration FAQ calls for creating a new pool on the DH2300 and transferring files across the network over SMB or rsync. In volume setup, c’t Netherlands reviewer Noud van Kruysbergen found both ext4 and Btrfs and identified Btrfs as the option for snapshots and per-user quotas."
+   ]
+  },
+  {
+   "h": "Phone backups, Time Machine and TV playback",
+   "p": [
+    "UGREEN lets iPhone and Android users choose which albums to back up. Its photo-backup instructions recommend Wi-Fi for the first backup and document an optional mobile data setting. UGREEN documents background and overnight backup settings for iOS and recommends using them when the phone has sufficient battery power or is connected to a charger. Two DH2300 owners in separate Reddit threads reported that uploads did not start in the background. One had to open the app and tap Continue. The other said uploads began when they opened the app.",
+    "UGREEN’s Time Machine guide documents setup with macOS Monterey 12 or later and UGOS firmware 1.9.0.0035 or later. UGREEN says to enable SMB and Bonjour, designate a dedicated shared folder, set a quota and select the share as the backup disk on the Mac.",
+    "UGREEN’s DH-series FAQ supports keeping movie files on the DH2300 while a separate computer runs Plex or Jellyfin. UGREEN’s October update notes describe opening Theater on a directly connected display through HDMI Desktop and document photo slideshows in the Android TV and Apple TV apps. A DH2300 owner writing on note reported playing Theater videos over direct HDMI and said photo slideshows were unavailable through that connection."
+   ]
+  },
+  {
+   "h": "Power, fan noise and reports of drives staying awake",
+   "p": [
+    "Hardwareluxx measured 33 W at startup, 22 W at idle, a 26 W peak under sustained load and just under 6 W in standby with its 8 TB IronWolf reference drives. With an SSD, Techtest’s Michael Barton measured about 2.9–3.5 W at idle and a peak of about 4–5 W under load. With two 4 TB IronWolf drives, NAS Compares measured 31–32 dBA at idle on the low fan setting and 38–41 dBA during sustained reads and writes. Van Kruysbergen at c’t Netherlands found that Quiet mode let the fan stop when cooling demand allowed.",
+    "Two DH2300 owners in separate Reddit threads reported that their drives stayed awake past their configured sleep timers. A third DH2300 owner reported a similar hibernation problem in another thread. One of them said disabling Theater restored drive sleep and posted a reply in which UGREEN support said it had identified a Theater issue that caused constant disk access and was working on a fix. UGREEN’s July 2026 release notes describe reduced idle-drive wake-ups from Model Management and Sync & Backup, with updates required for those apps."
+   ]
+  },
+  {
+   "h": "US warranty and what to keep for service",
+   "p": [
+    "UGREEN’s US NAS warranty lists two years for the enclosure and one year each for the supplied power adapter and Ethernet cable. UGREEN says separately purchased drives follow their manufacturers’ warranties. Its service instructions say to keep the serial number and proof of purchase and to back up your settings and personal data before sending in the unit.",
+    "One DH2300 owner on Reddit said the unit became unusable and that they returned it after a poor support experience. That account ends with the return and leaves manufacturer repair or replacement turnaround unverified."
+   ]
+  },
+  {
+   "h": "How the DH2300 compares with the DS223j, DXP2800 and DH4300 Plus",
+   "p": [
+    "TechRadar identifies the Synology DiskStation DS223j as a close entry-level rival, and Synology lists Synology Photos, Hyper Backup and Synology Hybrid RAID for it. In the same CrystalDiskMark Real World Performance chart, Hardwareluxx measured 113 MB/s sequential writes on the DS223j and 96 MB/s on the DH2300. For backups and photo storage, weigh the Synology apps against direct TV playback on the DH2300, which UGREEN documents.",
+    "UGREEN lists built-in 2.5GbE, expandable memory and two M.2 NVMe slots for cache or a separate storage pool on the NASync DXP2800. UGREEN also offers official Docker and virtual machine support on the DXP2800, making it the two-bay option to compare if you expect to run more services on the NAS itself.",
+    "For a growing library, UGREEN lists four drive bays and built-in 2.5GbE on the NASync DH4300 Plus. UGREEN also documents official ARM Docker support and a path from RAID 1 to RAID 5, which gives you an option to expand a setup that starts with two mirrored disks."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Built-in Ethernet and CM648 benchmarks, adapter limits and DS223j comparison, Mark Pickavance at TechRadar",
+   "url": "https://www.techradar.com/computing/ugreen-nasync-dh2300-review"
+  },
+  {
+   "claim": "Large-file and small-file speeds, Sven Schulz at COMPUTER BILD",
+   "url": "https://www.computerbild.de/artikel/Tests-Speicher-Ugreen-NASync-DH2300-Test-der-Netzwerk-Festplatte-00882-40576959.html"
+  },
+  {
+   "claim": "Mixed-size writes, hard-drive power measurements and DS223j benchmark, Kai Malura at Hardwareluxx",
+   "url": "https://www.hardwareluxx.de/index.php/artikel/hardware/netzwerk/67454-ugreen-nasync-dh2300-im-test.html?start=6"
+  },
+  {
+   "claim": "Wi-Fi throughput and initial RAID 1 synchronization, Nicholas Calderone at MacSources",
+   "url": "https://macsources.com/ugreen-nasync-dh2300-nas-review/"
+  },
+  {
+   "claim": "USB-C adapter performance, power cycling and post-patch problem, r/UgreenNASync owner thread",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1p39yzp/can_i_use_a_ugreen_25gb_usb_ca_to_ethernet/"
+  },
+  {
+   "claim": "Box contents, separately sold drives and Basic-to-RAID 1 conversion, UGREEN US DH2300 product FAQ",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh2300-nas-storage"
+  },
+  {
+   "claim": "HDMI cable for direct TV connection, UGREEN DH2300 quick-start guide hosted by B&H Photo",
+   "url": "https://www.bhphotovideo.com/lit_files/1280828.pdf#page=1"
+  },
+  {
+   "claim": "Drive installation and erasure, network discovery and local accounts, UGREEN DH2300 quick-start guide hosted by B&H Photo",
+   "url": "https://www.bhphotovideo.com/lit_files/1280828.pdf#page=4"
+  },
+  {
+   "claim": "Initial setup time, Paul Hatton at Digital Camera World",
+   "url": "https://www.digitalcameraworld.com/cameras/cloud-storage/ugreen-nasync-dh2300-review-the-perfect-first-nas-for-photographers"
+  },
+  {
+   "claim": "Exact drive part-number lookup and CMR drive recommendation, UGREEN NAS Compatibility List",
+   "url": "https://ai.ugreen.com/pages/compatibility"
+  },
+  {
+   "claim": "Compatibility of the 32 TB Seagate ST32000NT000, UGREEN High-Capacity NAS Hard Drive Guide",
+   "url": "https://ai.ugreen.com/blogs/buying-guide/high-capacity-nas-hdd-selection"
+  },
+  {
+   "claim": "RAID 1 capacity and separate-computer Plex or Jellyfin setup, UGREEN NASync DH Series FAQ",
+   "url": "https://ai.ugreen.com/collections/ugreen-nasync-dh-series"
+  },
+  {
+   "claim": "Migration from Synology or QNAP over SMB or rsync, UGREEN NAS Storage Systems FAQ",
+   "url": "https://ai.ugreen.com/collections/nas-storage"
+  },
+  {
+   "claim": "Filesystem choices and Quiet fan mode, Noud van Kruysbergen at c’t Netherlands",
+   "url": "https://www.ct.nl/reviews/ugreen-nasync-dh2300-review/"
+  },
+  {
+   "claim": "Recommended Wi-Fi for the first backup and optional mobile data, UGREEN photo-backup instructions",
+   "url": "https://support.ugnas.com/detail/article/en-US/841"
+  },
+  {
+   "claim": "Phone album selection, iOS background and overnight backup settings, and battery guidance, UGREEN Sync & Backup User Guide",
+   "url": "https://support.ugnas.com/detail/article/en-US/926"
+  },
+  {
+   "claim": "DH2300 owner report of photo backup failing to start in the background, r/UgreenNASync background backup thread",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1pfk0yy/dh2300_photos_app_backing_up_in_the_background/"
+  },
+  {
+   "claim": "Separate DH2300 owner report of app-dependent photo backup, r/UgreenNASync mobile backup thread",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1xubk7q/ugreen_mobile_app_photo_backup_only_works_when/"
+  },
+  {
+   "claim": "Time Machine requirements and shared-folder setup, UGREEN Time Machine Setup Guide",
+   "url": "https://ai.ugreen.com/blogs/buying-guide/manage-mac-files-with-nas"
+  },
+  {
+   "claim": "HDMI Desktop and photo slideshows on Android TV and Apple TV, UGREEN October 2026 System Version Update Notes",
+   "url": "https://support.ugnas.com/knowledgecenter/detail/article/en-US/963"
+  },
+  {
+   "claim": "DH2300 owner experience with Theater video and slideshow limits over HDMI, nicsan on note",
+   "url": "https://note.com/nicsan9393/n/n6fd30a7932f9?hl=en"
+  },
+  {
+   "claim": "Idle and peak power measurements with an SSD, Michael Barton at Techtest",
+   "url": "https://techtest.org/das-ugreen-nasync-dh2300-im-test-2-bay-nas-mit-rk3576-und-ki-foto-erkennung-fuer-200-e/"
+  },
+  {
+   "claim": "Idle and sustained-transfer noise measurements with two hard drives, NAS Compares",
+   "url": "https://nascompares.com/review/ugreen-dh2300-nas-review/"
+  },
+  {
+   "claim": "Owner report of drives staying awake despite a sleep timer, r/UgreenNASync drive sleep thread",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1qyw9c6/dh2300_never_lets_drives_sleep/"
+  },
+  {
+   "claim": "Separate owner report of drives failing to hibernate, r/UgreenNASync hibernation thread",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1qcephd/disc_hibernation/"
+  },
+  {
+   "claim": "Owner’s Theater workaround and posted UGREEN support reply, r/UgreenNASync HDD sleep thread",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1sedu24/hdd_sleepauto_turnoff_after_time_not_working/"
+  },
+  {
+   "claim": "Idle-drive wake-up changes and required app updates, UGREEN July 2026 System Update Notes",
+   "url": "https://support.ugnas.com/detail/article/en-US/915"
+  },
+  {
+   "claim": "US warranty periods and service preparation, UGREEN NAS Product Warranty",
+   "url": "https://support.ugnas.com/detail/article/en-US/133"
+  },
+  {
+   "claim": "Single owner’s report of an unusable DH2300, poor support experience and return, CopperSteve on r/UgreenNASync",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1otrw8f/a_1010_support_experience_automatically_disabling/"
+  },
+  {
+   "claim": "DS223j photo, backup and RAID features, Synology DS223j product page",
+   "url": "https://www.synology.com/en-us/products/DS223j"
+  },
+  {
+   "claim": "DXP2800 Ethernet, memory, SSD slots and application support, UGREEN DXP2800 product page",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dxp2800-nas-storage?from=nas-selector"
+  },
+  {
+   "claim": "DH4300 Plus drive bays, Ethernet, ARM Docker and RAID expansion, UGREEN DH4300 Plus product page",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh4300-plus-nas-storage"
+  }
+ ]
+}

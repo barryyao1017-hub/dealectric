@@ -1,0 +1,185 @@
+{
+ "sections": [
+  {
+   "h": "How the DS223j measured in independent tests",
+   "p": [
+    "StorageReview measured 115 MB/s for both reads and writes over the built-in gigabit port in a 128 KB sequential test. Ethan Beeler got those results over both SMB and iSCSI with two WD Red Pro hard drives in RAID 1. TweakTown measured 112 MB/s read and 118 MB/s write in CrystalDiskMark on a mapped network drive, using Synology hard drives in SHR.",
+    "PC-WELT measured about 109 MB/s in each direction when copying a UHD film to and from an SHR volume. The same review measured 35.87 MB/s when writing a 2 GB test backup containing 4,195 files, a more useful comparison if your folders contain thousands of small files. Both tests ran on DSM 7.2.1 Update 5.",
+    "PC-WELT measured 16.4 W at idle, 3.1 W in sleep and 22.3 W under load with its test drives. In a separate comparison, PC Magazin/PCgo also measured about 3 W in sleep.",
+    "Synology’s 18.2 dB(A) figure comes from an idle test with two Seagate 2 TB hard drives and microphones one meter from the enclosure. One r/synology owner reported hearing clicks every 20 to 30 minutes overnight and said the wake-ups became less frequent after stopping Universal Search. Another owner reported wake-ups every 30 minutes to two hours, followed by a single quieter night after changing the system tuning profile. If the NAS will sit in a bedroom, those reports give you a reason to consider how often your own drives will spin up."
+   ]
+  },
+  {
+   "h": "Setting up and running offsite Hyper Backup",
+   "p": [
+    "Synology’s setup guide calls for Hyper Backup on your main NAS and Hyper Backup Vault at the destination, with Vault on the same or a later version. Select Remote NAS Device and supply an address the source can reach and the destination NAS’s DSM credentials. Synology documents client-side encryption for the stored backup and says it cannot recover a lost encryption password.",
+    "One r/synology owner reported that their DS920+ backed up nightly to a DS223j at their parents’ house and that the arrangement worked well. A separate DS920+ owner reported running the first backup locally on a DS223j with one drive, then moving it to a relative’s home and continuing with incremental backups. If you need to relink to the existing repository after the move, Synology’s instructions say to keep its destination folder name intact.",
+    "For an offsite run, consider the source’s upload speed and the destination’s download speed alongside the difference PC-WELT measured between large and small files on the LAN. One photographer on r/synology reported more than six months of normal operation before a backup stalled. After rebuilding it, the owner said about 100 GB of new data took three days, with roughly 9 TB and a million files in the full backup and an 80 Mbps download link at the destination. The cause remained unresolved.",
+    "One SPACEREX forum member said their backup over Tailscale resumed after they rebooted both NAS units together, with the cause still uncertain. In a separate power-schedule test, PC Magazin/PCgo observed the DS223j switch back on at the scheduled time after a power interruption."
+   ]
+  },
+  {
+   "h": "What comes in the box and which drives to buy",
+   "p": [
+    "Synology lists the enclosure, AC adapter and power cord, Ethernet cable, quick-install guide and accessory pack in the diskless box. Buy the drives separately and check Synology’s DS223j compatibility list for the exact model and firmware. One listed third-party option is the 4 TB Seagate IronWolf ST4000VN006, variant 3CW104, with SC60 firmware.",
+    "Synology’s manual says to slide the case open and secure the drives with screws. Use the included bracket for a 3.5-inch drive that has two screw holes per side, and buy a separate Type C Disk Holder for each 2.5-inch SSD you plan to fit. The manual calls for shutting down the NAS before swapping a drive.",
+    "Synology’s RAID Calculator shows that two equal-size drives in RAID 1 or SHR with one-drive protection give you roughly one drive’s capacity before system and filesystem overhead. Either layout can tolerate one drive failure. When sizing the drives, leave room for the backup versions you plan to retain under Hyper Backup’s rotation settings.",
+    "For initial setup, Synology’s manual says to connect the NAS by Ethernet and open Web Assistant in a browser on a computer on the same local network. The NAS needs internet access for this installation method."
+   ]
+  },
+  {
+   "h": "File restores, Mac backups and app compatibility",
+   "p": [
+    "Synology stores multi-version Hyper Backup repositories in its .hbk format, and Hyper Backup Explorer lets you browse versions and extract individual files. For a full-system recovery, Synology requires an entire-system backup from a supported source and a compatible replacement with sufficient capacity and the required drive layout. If you use the DS223j itself as the backup source, Synology’s product specifications list folder and package backup for that role.",
+    "For Time Machine, Synology documents an SMB backup share and a DSM user with read and write permission. You can enable Bonjour discovery so the share appears in macOS. Synology recommends a quota to limit backup growth, and Btrfs lets you set that quota on the shared folder. Synology lists Btrfs support on the DS223j starting with DSM 7.2-64570.",
+    "Synology’s download feed lists an ARMv8 build of Container Manager for DSM 7.3.2. Check that the container images you want support ARM64 and account for the fixed memory that Android Central verified. If you need image-based Windows PC backups through Active Backup for Business, Synology’s applicable-model list omits the DS223j.",
+    "Four self-identified DS223j owners in one r/synology thread reported working Synology Photos setups. One said photos took 5 to 10 seconds to appear in the browser and then scrolled smoothly. For Plex, Android Central reported that the native package streamed to other devices, flagged high-bitrate playback as a limitation and found that Plex hardware transcoding was unavailable."
+   ]
+  },
+  {
+   "h": "US warranty and replacement",
+   "p": [
+    "Synology lists a two-year limited hardware warranty for the DS223j. Its US warranty terms tie coverage to the original purchaser through an authorized channel and date it from the purchase receipt or invoice. In a standard direct claim, Synology validates the fault and requires the failed enclosure back before shipping the replacement. Synology excludes data recovery from warranty service.",
+    "Synology says eligible US buyers can extend hardware coverage to four years with Extended Warranty Plus. The plan requires activation within 90 days of purchase and proof of purchase. With Synology’s optional advance replacement service, the replacement ships first and the defective unit must be returned within 28 days."
+   ]
+  },
+  {
+   "h": "How the DS223j compares with the DS124, DS223 and DH2300",
+   "p": [
+    "Synology lists Hyper Backup Vault for the DS124 as well, so it supports the same backup destination workflow. Synology’s model comparison shows that the DS124 has one internal bay, which rules out an internal mirror.",
+    "Synology lists 2 GB of memory and three USB 3.2 Gen 1 ports for the DS223, with the same gigabit Ethernet connection as the DS223j. Android Central found that the extra memory gave the DS223 more room for demanding software alongside routine NAS work. That matters if you plan to run several packages while backups are underway.",
+    "TechRadar compared the UGREEN NASync DH2300 directly with the DS223j. UGREEN lists 4 GB of memory, UGOS Pro and a 4K HDMI output for direct TV playback. If your main Synology already uses Hyper Backup and you want the documented Remote NAS Device workflow, Synology’s setup guide calls for Hyper Backup Vault on the receiving NAS."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Sequential gigabit LAN benchmark and RAID 1 test setup, Ethan Beeler, StorageReview.",
+   "url": "https://www.storagereview.com/review/synology-ds223j-review"
+  },
+  {
+   "claim": "Mapped network drive benchmark with Synology drives in SHR, Tyler Bernath, TweakTown.",
+   "url": "https://www.tweaktown.com/reviews/10505/synology-diskstation-ds223j-2-bay-home-nas/index.html"
+  },
+  {
+   "claim": "Large-file and small-file copy speeds, DSM test version and measured power draw, Ines Walke-Chomjakov, PC-WELT.",
+   "url": "https://www.pcwelt.de/article/2389650/synology-diskstation-ds223j-test.html"
+  },
+  {
+   "claim": "Independent sleep power measurement and scheduled power-on after an interruption, Michael Seemann, PC Magazin/PCgo via connect-living.",
+   "url": "https://www.connect-living.de/testbericht/sysnoogy-ds223j-nas-test-3206875.html"
+  },
+  {
+   "claim": "Idle noise test conditions, Btrfs support, source backup scope and standard warranty length, Synology DS223j specifications.",
+   "url": "https://www.synology.com/en-us/products/DS223j"
+  },
+  {
+   "claim": "One owner’s overnight clicking and fewer wake-ups after stopping Universal Search, r/synology.",
+   "url": "https://www.reddit.com/r/synology/comments/1bv2rr0/"
+  },
+  {
+   "claim": "One owner’s disk wake-up intervals and single-night follow-up after changing the tuning profile, r/synology.",
+   "url": "https://www.reddit.com/r/synology/comments/1fkn5ok/"
+  },
+  {
+   "claim": "Remote NAS Device setup, Vault version requirement, destination credentials and client-side encryption, Synology Knowledge Center.",
+   "url": "https://kb.synology.com/en-global/DSM/tutorial/How_to_back_up_your_data_to_a_remote_Synology_NAS_or_file_server_with_Hyper_Backup"
+  },
+  {
+   "claim": "One owner’s nightly DS920+ backups to a DS223j at their parents’ house, r/synology.",
+   "url": "https://www.reddit.com/r/synology/comments/1guuzhe/"
+  },
+  {
+   "claim": "One owner’s local first backup followed by offsite incremental backups, r/synology.",
+   "url": "https://www.reddit.com/r/synology/comments/1crtcl2/"
+  },
+  {
+   "claim": "Relinking an existing backup repository and retaining its destination folder name, Synology DSM Help.",
+   "url": "https://kb.synology.com/en-global/DSM/help/HyperBackup/data_backup_create?version=7"
+  },
+  {
+   "claim": "One photographer’s offsite backup stall, later slowdown and link and workload details, r/synology.",
+   "url": "https://www.reddit.com/r/synology/comments/1vtjsk6/"
+  },
+  {
+   "claim": "One owner’s remote backup recovery after rebooting both NAS units, AlainG, SPACEREX forum.",
+   "url": "https://forums.spacerex.co/t/failed-hyperbackup-to-remote-nas/2013"
+  },
+  {
+   "claim": "Box contents, mounting hardware, drive swaps and Web Assistant setup, Synology DS223j Product Manual.",
+   "url": "https://global.download.synology.com/download/Document/Hardware/HIG/DiskStation/23-year/DS223j/enu/DS223j_HIG_enu.pdf#page=21"
+  },
+  {
+   "claim": "Model-specific third-party drive listings, including the exact IronWolf example, Synology Compatibility List.",
+   "url": "https://www.synology.com/en-global/compatibility?category=hdds_no_ssd_trim&display_brand=other&model=DS223j&search_by=drives"
+  },
+  {
+   "claim": "Usable capacity and single-drive fault tolerance in two-drive SHR and RAID 1, Synology RAID Calculator.",
+   "url": "https://www.synology.com/en-us/support/RAID_calculator?drives=8+TB%7C8+TB&raid=SHR_1%7CRAID_1"
+  },
+  {
+   "claim": "Version rotation, .hbk repositories, file extraction and full-system backup requirements, Synology Hyper Backup Technical Specifications.",
+   "url": "https://www.synology.com/en-sg/dsm/7.3/software_spec/hyper_backup"
+  },
+  {
+   "claim": "Supported sources and replacement requirements for entire-system restores, Synology DSM Help.",
+   "url": "https://kb.synology.com/index.php/en-us/DSM/help/HyperBackup/entire_system_backup?version=7"
+  },
+  {
+   "claim": "Time Machine share permissions, SMB and Bonjour discovery, Synology Knowledge Center.",
+   "url": "https://kb.synology.com/en-ca/DSM/tutorial/How_to_back_up_files_from_Mac_to_Synology_NAS_with_Time_Machine"
+  },
+  {
+   "claim": "Time Machine quotas and shared-folder quota scope with Btrfs, Synology Knowledge Center.",
+   "url": "https://kb.synology.com/en-ca/DSM/tutorial/How_can_I_limit_space_taken_up_by_Time_Machine_backup"
+  },
+  {
+   "claim": "DS223j ARMv8 Container Manager package for DSM 7.3.2, Synology Download Center.",
+   "url": "https://www.synology.com/api/support/findDownloadInfo?lang=en-us&product=DS223j&major=7&minor=3"
+  },
+  {
+   "claim": "Fixed memory and Plex playback and transcoding observations, Harish Jonnalagadda, Android Central.",
+   "url": "https://www.androidcentral.com/accessories/smart-home/synology-diskstation-ds223j-review"
+  },
+  {
+   "claim": "Applicable models for the Active Backup for Business server package, Synology.",
+   "url": "https://www.synology.com/en-nz/dsm/packages/ActiveBackup"
+  },
+  {
+   "claim": "Synology Photos experiences from four DS223j owners, r/synology.",
+   "url": "https://www.reddit.com/r/synology/comments/1dubm66/"
+  },
+  {
+   "claim": "Original purchaser and receipt terms, standard replacement process and data recovery exclusion, Synology US Limited Product Warranty.",
+   "url": "https://www.synology.com/en-us/company/legal/warranty"
+  },
+  {
+   "claim": "Extended coverage, activation deadline and advance replacement return window, Synology Extended Warranty Plus.",
+   "url": "https://www.synology.com/en-us/dsm/solution/extended-warranty-plus"
+  },
+  {
+   "claim": "Hyper Backup Vault package listing for the DS124, Synology Download Center.",
+   "url": "https://www.synology.com/api/support/findDownloadInfo?lang=en-us&product=DS124&major=7&minor=3"
+  },
+  {
+   "claim": "DS124 internal bay count, Synology DiskStation model comparison.",
+   "url": "https://www.synology.com/en-us/products/compare/DS124/DS223j/DS223/DS225%2B"
+  },
+  {
+   "claim": "DS223 memory, USB ports and Gigabit Ethernet comparison, Synology.",
+   "url": "https://www.synology.com/en-us/products/compare/DS223j/DS223"
+  },
+  {
+   "claim": "DS223 memory headroom for additional software, Android Central.",
+   "url": "https://www.androidcentral.com/best-cheap-nas"
+  },
+  {
+   "claim": "Direct comparison of the DH2300 and DS223j, Mark Pickavance, TechRadar.",
+   "url": "https://www.techradar.com/computing/ugreen-nasync-dh2300-review"
+  },
+  {
+   "claim": "DH2300 memory, UGOS Pro and 4K HDMI playback, UGREEN product specifications.",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dh2300-nas-storage"
+  }
+ ]
+}

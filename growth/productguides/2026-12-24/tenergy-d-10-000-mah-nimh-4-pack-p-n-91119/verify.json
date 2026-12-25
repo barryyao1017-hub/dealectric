@@ -1,0 +1,95 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "Tenergy lists the 91119 pack as the four-piece version of its button-top 10100 cell.",
+   "issue": "Tenergy lists four button-top cells and links to the 10100 as a related product. The pack listing does not identify the individual cells as P/N 10100.",
+   "fix": "Tenergy lists four button-top D cells in the 91119 pack and links to the single-cell 10100 as a related product.",
+   "url": "https://power.tenergy.com/tenergy-d-10-000mah-nimh-rechargeable-battery-4pcs/"
+  },
+  {
+   "sentence": "Tenergy’s datasheet specifies at least 110 minutes at a continuous 5 A draw down to 1.0 V and at least 52 minutes at 10 A down to 0.9 V.",
+   "issue": "Both runtime figures are correct, but both tests start within one hour after a standard charge. That condition matters when using the figures to estimate runtime.",
+   "fix": "For tests started within one hour after a standard charge, Tenergy’s 10100 datasheet specifies at least 110 minutes at a continuous 5 A draw to 1.0 V and at least 52 minutes at a continuous 10 A draw to 0.9 V.",
+   "url": "https://files.batteryjunction.com/frontend/files/tenergy/datasheet/TENERGY-10100-NIMH-D-10000-Datasheet.pdf"
+  },
+  {
+   "sentence": "If your device takes a full set of four, check its manual before buying, since Tenergy’s warranty policy excludes device incompatibility.",
+   "issue": "Tenergy states the device-incompatibility exclusion under its battery-pack terms. The policy does not expressly identify the 91119 retail four-pack as subject to those terms.",
+   "fix": "If your device uses four or more cells, check its manual for NiMH support before buying.",
+   "url": "https://power.tenergy.com/warranty/"
+  },
+  {
+   "sentence": "The 10100 datasheet lists 16 hours at 1 A, 7 hours at 2 A, and 2.4 hours at 5 A with negative-delta-V cut-off.",
+   "issue": "The times and currents match. The rapid-charge procedure also specifies the 5 mV negative-delta-V cutoff setting.",
+   "fix": "The 10100 datasheet lists 16 hours at 1 A for standard charging, 7 hours at 2 A for quick charging, and 2.4 hours at 5 A for rapid charging with a 5 mV negative-delta-V cutoff.",
+   "url": "https://files.batteryjunction.com/frontend/files/tenergy/datasheet/TENERGY-10100-NIMH-D-10000-Datasheet.pdf"
+  },
+  {
+   "sentence": "That table stops below this pack’s nominal capacity, so allow for a longer charge and treat the exact time as unconfirmed.",
+   "issue": "The manual does not establish that the charger will take longer. Both its timing table and its separate D-cell capacity specification stop at 9,000 mAh.",
+   "fix": "The T9688 manual lists D cells up to 9,000 mAh and gives no charge time for these 10,000 mAh cells.",
+   "url": "https://power.tenergy.com/content/manuals/01127_manual.pdf#page=1"
+  },
+  {
+   "sentence": "In the 10100 datasheet’s 28-day storage test at 20 °C, Tenergy specifies at least 180 minutes at 2 A.",
+   "issue": "The source specifies a storage temperature of 20 ± 2 °C after standard charging and a 1.0 V discharge cutoff. The cutoff defines the runtime used in the next sentence’s capacity calculation.",
+   "fix": "After a standard charge and 28 days of storage at 20 ± 2 °C, the 10100 datasheet specifies at least 180 minutes of discharge at 2 A to 1.0 V, measured at 20 °C.",
+   "url": "https://files.batteryjunction.com/frontend/files/tenergy/datasheet/TENERGY-10100-NIMH-D-10000-Datasheet.pdf"
+  },
+  {
+   "sentence": "For storage up to a year, Tenergy’s datasheet recommends −20 to 30 °C, which makes a hot garage or car a poor place to keep a spare set.",
+   "issue": "The datasheet labels this temperature range for storage of less than one year. It gives separate ranges for storage under 30 and 90 days.",
+   "fix": "For longer-term storage of less than a year, the 10100 datasheet recommends −20 to 30 °C. A garage or car that exceeds 30 °C is a poor place to keep a spare set for months.",
+   "url": "https://files.batteryjunction.com/frontend/files/tenergy/datasheet/TENERGY-10100-NIMH-D-10000-Datasheet.pdf"
+  },
+  {
+   "sentence": "One Reactual commenter who tested the Premium reported strong results and described it as a conventional NiMH cell with self-discharge.",
+   "issue": "The strong-results comment refers to Tenergy Premium NiMH batteries generally and does not identify the D cell. A different commenter explicitly reported using the white Premium D cells.",
+   "fix": "One Reactual reader said the white Premium D cells worked as well as the older blue Tenergy D cells and gave no charge-retention measurements.",
+   "url": "https://reactual.com/portable-electronics/d-size-rechargeable-batteries.html"
+  },
+  {
+   "sentence": "One BudgetLightForum owner described their eight EBL D cells as low self-discharge and traced slow charging to an underpowered USB adapter.",
+   "issue": "The owner described the cells as low self-discharge without reporting a retention test. Other forum members suggested the adapter was limiting charge speed, and the owner did not report testing a replacement adapter.",
+   "fix": "One BudgetLightForum owner described their eight EBL D cells as low self-discharge and reported slow charging. Other members pointed to the charger’s low-output USB adapter as a likely cause.",
+   "url": "https://budgetlightforum.com/t/rechargeable-d-cells-defective/62774"
+  },
+  {
+   "sentence": "Dealectric could not verify EBL’s retention, cycle, or warranty terms from its product page, so that report gives you little basis for comparing long-term performance.",
+   "issue": "EBL publishes a retention claim for its 10,000 mAh D cells in new retail packaging and links to a 12-month warranty for direct purchases. Its C9008 bundle page also advertises up to 1,200 cycles for the included rechargeable batteries. Those are maker claims with no confirmed link to the cells in the 2020 forum post.",
+   "fix": "For its 10,000 mAh D cells in new retail packaging, EBL claims up to 80% charge retention after three years and lists a 12-month warranty for direct purchases. The forum report provides no measured retention or cycle life.",
+   "url": "https://www.eblofficial.com/products/rechargeable-d-batteries-10000mah-new-retail-package"
+  },
+  {
+   "sentence": "Tenergy Power’s warranty policy says it replaces faulty rechargeable batteries within a 90-day warranty period.",
+   "issue": "The 90-day period is correct. The policy provides for full product replacement or replacement parts, as applicable.",
+   "fix": "Tenergy Power lists a 90-day warranty for rechargeable batteries and battery packs. For covered faults it provides a full replacement or replacement parts, as applicable.",
+   "url": "https://power.tenergy.com/warranty/"
+  },
+  {
+   "sentence": "Tenergy’s warranty policy excludes problems from device incompatibility, an unsuitable charger, over-discharge from leaving cells connected while unused, and prolonged storage in heat, humidity, or extreme cold.",
+   "issue": "The device-incompatibility exclusion is stated under the battery-pack terms. The over-discharge exclusion refers to leaving batteries attached to unused devices for long periods, and the storage exclusion specifies high heat.",
+   "fix": "Tenergy’s battery-pack warranty terms exclude device incompatibility. The policy also lists incompatible chargers, over-discharge from leaving batteries attached to unused devices for long periods, and prolonged storage in high heat, humidity, or extreme cold as excluded misuse or maintenance.",
+   "url": "https://power.tenergy.com/warranty/"
+  },
+  {
+   "sentence": "The policy puts return shipping on the buyer and specifies a restocking fee of at least 15% if the return conditions aren’t met.",
+   "issue": "The buyer pays return shipping. If the conditions are unmet, Tenergy reserves the right to refuse the return or charge a restocking fee of at least 15%.",
+   "fix": "The buyer pays return shipping. If the return conditions are unmet, Tenergy may refuse the return or charge a restocking fee of at least 15%.",
+   "url": "https://power.tenergy.com/return-policy/"
+  },
+  {
+   "sentence": "TSA allows NiMH D cells in carry-on and checked bags when they’re protected from damage and sparking.",
+   "issue": "TSA also requires protection against dangerous heat generation.",
+   "fix": "TSA allows NiMH D cells in carry-on and checked bags. Protect them from damage and pack them so they cannot spark or generate dangerous heat.",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/dry-batteries-aa-aaa-c-and-d"
+  },
+  {
+   "sentence": "Powerex minimum capacity and retention claims, Maha Energy battery comparison",
+   "issue": "The comparison table gives the 10,000 mAh rated capacity and retention claim. The 9,000 mAh minimum appears on Maha’s product listing.",
+   "fix": "Powerex rated capacity and retention claim, Maha Energy battery comparison. Credit the 9,000 mAh minimum to the separate Maha Energy product listing already in the source list.",
+   "url": "https://mahaenergy.com/battery-comparison/"
+  }
+ ]
+}

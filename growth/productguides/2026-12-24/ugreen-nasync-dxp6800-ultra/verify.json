@@ -1,0 +1,71 @@
+{
+ "verdict": "fix",
+ "problems": [
+  {
+   "sentence": "UGREEN’s Thunderbolt guide calls for a certified Thunderbolt cable and compatible IP settings on the Mac and NAS.",
+   "issue": "The guide recommends certified cabling and explains Thunderbolt networking, but its supported-model table omits the DXP6800 Ultra. The model-specific setup is documented by the independent tests.",
+   "fix": "UGREEN’s general Thunderbolt guide recommends a certified cable. In its DXP6800 Ultra test, DIGIBITE configured the laptop with a matching IP range and mounted the share over Thunderbolt.",
+   "url": "https://ai.ugreen.com/blogs/how-to/optimize-thunderbolt-4-nas-issues"
+  },
+  {
+   "sentence": "Initial parity synchronization took 10 hours and 12 minutes, and the volume was usable during the sync.",
+   "issue": "gadgetChecks reports that the storage pool was usable during synchronization. It ran its performance tests after synchronization finished.",
+   "fix": "Initial parity synchronization took 10 hours and 12 minutes, and gadgetChecks reported that the storage pool was usable during the sync.",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/"
+  },
+  {
+   "sentence": "For an existing UGOS array, the migration guide directs you to use Import Storage Pool, move all RAID members together and preserve their bay order where possible.",
+   "issue": "The workflow omits UGREEN’s migration prerequisites. The guide calls for a verified backup, healthy drives and a healthy pool, compatible UGOS versions, and installation of all RAID members before powering on the new NAS.",
+   "fix": "Before moving a UGOS RAID array, verify an external backup, check that the pool and drives are healthy, and confirm that both NAS units run the same or similar UGOS versions. Power off both units, install all RAID members in the new NAS in their original bay order where possible, then power it on and choose Import Storage Pool.",
+   "url": "https://support.ugnas.com/detail/article/en-US/767"
+  },
+  {
+   "sentence": "UGREEN advises confirming the exact kit with support if you plan to install the maximum memory configuration.",
+   "issue": "The exact-kit advice appears in the Ultra product FAQ. The guide’s source list assigns it to the compatibility selector, which provides tested part numbers.",
+   "fix": "Cite UGREEN’s Ultra product FAQ for this wording: UGREEN advises confirming the exact kit with support before upgrading to 96 GB.",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage"
+  },
+  {
+   "sentence": "With about 7.5 GiB of usable memory on the factory configuration, gadgetChecks measured 2.8 GiB in use before starting Docker, 4.6 GiB with nine containers running and a 5.1 GiB peak during a Paperless-ngx OCR import.",
+   "issue": "The 2.8 GiB baseline was measured before starting the review’s Docker stack. The review gives no baseline for the Docker service itself being stopped.",
+   "fix": "With about 7.5 GiB of usable memory on the factory configuration, gadgetChecks measured 2.8 GiB in use before starting its Docker stack, 4.6 GiB with all nine containers running and a 5.1 GiB peak during a Paperless-ngx OCR import.",
+   "url": "https://gadgetchecks.de/review-ugreen-nasync-dxp6800-ultra-6-bay-nas-mit-thunderbolt-4-und-intel-core-5-im-test/"
+  },
+  {
+   "sentence": "Cult of Mac’s Rajesh Pandey reported that he had to reopen the UGREEN iPhone app to finish photo uploads in his own setup.",
+   "issue": "Pandey said he had to open the app and check progress because background uploads left some photos unbacked up. The review describes no reopening step that reliably completed uploads.",
+   "fix": "Cult of Mac’s Rajesh Pandey reported that some photos failed to upload in the background in his setup, so he had to open the UGREEN NAS iPhone app and check backup progress.",
+   "url": "https://www.cultofmac.com/reviews/this-six-bay-ugreen-nas-has-power-to-spare-but-needs-more-polish-review"
+  },
+  {
+   "sentence": "The policy uses the purchase date for an offline NAS and says client activation can set the start date if it occurs within 90 days of purchase.",
+   "issue": "The policy uses the warranty start date displayed in the NAS client when it falls within 90 days of purchase and requires an internet connection so UGREEN can retrieve that date.",
+   "fix": "UGREEN uses the purchase date for an offline NAS or when the client’s warranty start date falls more than 90 days after purchase. When the displayed date falls within 90 days, it applies if the NAS connects to the internet so UGREEN can verify it.",
+   "url": "https://ai.ugreen.com/pages/warranty"
+  },
+  {
+   "sentence": "Shoppers on r/UgreenNASync compare the DXP6800 Pro and Ultra for home servers and virtualization.",
+   "issue": "The cited thread compares the models for a home server running containers, media services and game servers. Virtualization is absent from the stated shopping requirements.",
+   "fix": "A shopper on r/UgreenNASync compared the DXP6800 Pro and Ultra for a home server running Docker services, Jellyfin and small game servers.",
+   "url": "https://www.reddit.com/r/UgreenNASync/comments/1xfrhcb/dxp6800_pro_vs_ultra_for_home_servernas/"
+  },
+  {
+   "sentence": "UGREEN rates the Pro for up to 64 GB of memory, below the Ultra’s ceiling.",
+   "issue": "The figures are correct, but the source list assigns the Pro’s limit to the Reddit thread. UGREEN’s product FAQ is the manufacturer source for both limits.",
+   "fix": "UGREEN lists a maximum of 64 GB for the DXP6800 Pro and 96 GB for the DXP6800 Ultra. Cite UGREEN’s product FAQ for both figures.",
+   "url": "https://ai.ugreen.com/products/ugreen-nasync-dxp6800-ultra-nas-storage"
+  },
+  {
+   "sentence": "ComputingForGeeks reports that the Ultra can boot TrueNAS and Unraid, while the community ugreen-nas-control matrix lists tested fan and LED control for the Pro, fan control as unavailable for the Ultra profile, and the Ultra’s LED bay order as unverified.",
+   "issue": "ComputingForGeeks describes an expected boot path based on older models and says it found no published Ultra test of either operating system. The community matrix also marks Ultra LED control itself as unconfirmed, along with the bay order.",
+   "fix": "ComputingForGeeks expects the Ultra to use the same TrueNAS and Unraid boot path as older models and says it found no published hands-on Ultra test of either OS. The ugreen-nas-control matrix records community-tested fan and LED control for the Pro. Its Ultra profile offers no fan control and lists LED support as expected but unconfirmed, with the bay order unverified.",
+   "url": "https://computingforgeeks.com/ugreen-dxp-ultra-truenas-unraid/"
+  },
+  {
+   "sentence": "Its datasheet documents USB4 for external storage and direct links between specified ASUSTOR NAS models.",
+   "issue": "The linked PDF is a retailer-generated product sheet. It supports the claim, and ASUSTOR’s own online datasheet specifies the compatible NAS families.",
+   "fix": "ASUSTOR’s online datasheet lists USB4 support for external storage and direct links to another Lockerstor Gen3 or Flashstor Gen2 NAS. Cite the manufacturer’s datasheet at https://www.asustor.com/en/datasheet?p_id=87.",
+   "url": "https://sklepasustor.pl/asustor-lockerstor-6-gen3-as6806t-kartapdf-590.html#page=3"
+  }
+ ]
+}

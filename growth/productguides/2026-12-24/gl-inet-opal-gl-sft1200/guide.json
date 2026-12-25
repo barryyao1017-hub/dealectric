@@ -1,0 +1,161 @@
+{
+ "sections": [
+  {
+   "h": "How the Opal measured on hotel and office Wi-Fi",
+   "p": [
+    "Hesham Bahhur of HBTECHSOLUTIONS ran Speedtest on the same MacBook at a Nashville Hilton in October 2026. He measured about 71 Mbps down and 76 Mbps up directly on the hotel Wi-Fi, and about 10 Mbps in both directions through the Opal in repeater mode. Bahhur got much the same result on the Opal’s 2.4 GHz and 5 GHz networks and when he plugged the MacBook into the Opal with Ethernet. The router still used hotel Wi-Fi for its uplink in all three cases, and Bahhur left the cause of the slowdown open.",
+    "In the same report, Bahhur measured 14.6 Mbps down and 7.5 Mbps up on an iPhone hotspot, then 10.7 Mbps down and 2.6 Mbps up through the Opal using that hotspot as its wireless uplink. In a separate 2023 office test, Alex of Sypnotix measured about 120 Mbps down directly from the office router, about 30 Mbps through the Opal on 2.4 GHz and about 50 Mbps on 5 GHz. The Sypnotix review leaves the test distance and firmware version unspecified.",
+    "Tweakers reviewer Bernard Pauwels reported a different result in a February 2025 follow-up while discussing the 4.7.2 beta. With a wireless uplink, he reported a maximum of 3 Mbps over Wi-Fi to the client and 256 Mbps over Ethernet to the client on the same Opal. Pauwels left the test tool and distances unspecified, so treat that result as one example of how much the client connection can matter in a particular setup."
+   ]
+  },
+  {
+   "h": "What owners report about connection drops",
+   "p": [
+    "Across two GL.iNet forum threads from 2023 to 2025, five distinct Opal owners reported repeated drops or unstable repeater behavior. One owner, ASchneiderBR, said locking the Opal to one access point’s BSSID solved the problem in a setup where two access points shared a network name. Another owner, MrDenis, sometimes had to delete and re-add the wireless uplink and later said a wired uplink worked well for daily use.",
+    "In July 2026, Pauwels said the stable 4.8.3 release made his Opal usable again after more than a year of trying different builds. He still reported being unable to use 5 GHz DFS channels on that setup. Separately, one frequent traveler posting as pixelsinner on Reddit said the Opal had worked fairly well for most of roughly two years, then reported hotel connections dropping after five to seven hours following a move from firmware v3 to v4. That owner sometimes needed a hard reboot.",
+    "One GL.iNet forum owner, andybiochem, reported brief Ethernet uplink losses across three Opals running 4.8.5 as wired access points on Netgear GS205 switches. The owner reported that the drops stopped after disabling Energy Efficient Ethernet on the affected links. The report covers one network with that switch model."
+   ]
+  },
+  {
+   "h": "Browser setup and hotel or campus sign-in",
+   "p": [
+    "GL.iNet’s Opal guide says you can start by connecting over Ethernet or joining the Wi-Fi network printed on the router label. Open 192.168.8.1 in a browser and create a local admin password. GL.iNet documents this setup without an account and offers its phone app as another setup option.",
+    "For a hotel sign-in page, GL.iNet says to join the hotel network under Internet > Repeater and complete the venue’s login in a browser. If the page fails to open, GL.iNet’s Public Hotspot Login Mode sets DNS to automatic and temporarily suspends some services. Bahhur successfully signed in to a Hilton Honors portal and got the devices behind the Opal online. Alex of Sypnotix reported getting stuck in a room-login loop at a Disney hotel.",
+    "For a workplace or campus network, GL.iNet documents enterprise Wi-Fi repeating on Opal firmware 4.8 and later. The standard web panel supports EAP-PEAP, while EAP-TLS, EAP-TTLS and EAP-FAST require the advanced LuCI interface. Check which method your network uses before counting on the Opal."
+   ]
+  },
+  {
+   "h": "Phone tethering, power and what comes in the box",
+   "p": [
+    "GL.iNet’s Opal guide lists Ethernet WAN, a Wi-Fi uplink, USB phone tethering and an external USB cellular modem as ways to get online. The guide shows USB-A for the phone or modem and a separate USB-C power input. For a SIM you plan to use independently of a phone, GL.iNet’s documented option is a compatible external USB modem.",
+    "GL.iNet’s tethering guide calls for a USB data cable. On an iPhone, accept the Trust prompt and enable Personal Hotspot. On Android, enable USB Tethering or the equivalent hotspot setting. GL.iNet directs you to Internet > Tethering in the router panel to finish connecting.",
+    "GL.iNet lists the router, a power adapter with a converter for the shipping country, one Ethernet cable, a manual, a warranty card and a thank-you card. Plan to bring your own phone data cable or cellular dongle if you need one. For a power bank or replacement charger, match GL.iNet’s specified 5 V/3 A USB-C supply. One owner, gc22, reported router reboots when unplugging a phone from a shared multiport charger and saw the behavior with two chargers. GL.iNet support said whether a port renegotiates power depends on the charger."
+   ]
+  },
+  {
+   "h": "Home VPN, guest Wi-Fi and ad blocking",
+   "p": [
+    "Christian Mohn of vNinja.net used the Opal’s WireGuard client to connect to his existing home server and ran a separate, isolated guest Wi-Fi network outside the VPN. To keep VPN, guest Wi-Fi and DHCP while repeating a hotspot, GL.iNet says to leave Network Mode set to Router and configure the uplink under Internet > Repeater. GL.iNet says those features are turned off in Access Point and Extender modes.",
+    "One NordVPN user, Parrot132, reported under 10 Mbps download over OpenVPN and 59.4 Mbps after switching to WireGuard on the 4.7.2 beta. The owner’s account leaves it unclear whether both tests used the same server. If you want the router itself to run AdGuard Home, GL.iNet’s feature guide lists the Opal as unsupported."
+   ]
+  },
+  {
+   "h": "Firmware updates and US warranty claims",
+   "p": [
+    "Before traveling with a new or used Opal, follow GL.iNet’s advice to install the latest stable firmware for the GL-SFT1200. If the unit was previously connected to GoodCloud, GL.iNet advises changing stored passwords and replacing access keys after the update.",
+    "GL.iNet’s US policy lists a 24-month limited router warranty from purchase. The policy says you need proof of purchase and the serial number, and support verifies the defect. Coverage applies in the original country or region of purchase, and GL.iNet says cross-border use may void it. An approved replacement carries the rest of the original term or three months of coverage, whichever is longer.",
+    "One buyer, Ricesteam, told the GL.iNet forum that a new Opal repeatedly rejected the local login after setup. GL.iNet staff asked about a factory reset and possible interference from browser security software. The buyer said they planned to return it, and the thread leaves the outcome open."
+   ]
+  },
+  {
+   "h": "How the Opal compares with Beryl AX, Slate Plus and Cudy TR1200",
+   "p": [
+    "GL.iNet specifies Wi-Fi 6, a 2.5 GbE WAN port and one gigabit LAN port for the Beryl AX, with lab VPN maxima of 300 Mbps on WireGuard and 150 Mbps on OpenVPN. GL.iNet lists two gigabit LAN ports on the Opal, so it can take two wired clients without a switch. One owner of both routers, MaxPrints, reported 50 Mbps through the Opal and at least 220 Mbps through the Beryl AX on the same public Wi-Fi. The owner said a VPN was running on the Beryl AX and left the Opal’s VPN state and test method unspecified.",
+    "For buyers who want three gigabit Ethernet ports and more VPN headroom, GL.iNet lists that port count on the Slate Plus and rates it at up to 170 Mbps on WireGuard and 28 Mbps on OpenVPN. GL.iNet’s Tailscale guide lists both the Slate Plus and Beryl AX as supported.",
+    "Cudy lists ZeroTier support on the TR1200 hardware version 1.0, along with a WireGuard client result of 49 Mbps up and 43 Mbps down. Cudy specifies two 10/100 Mbps Ethernet ports, and GL.iNet specifies three gigabit Ethernet ports on the Opal. If you use hotel Ethernet or move files between wired devices, that port-speed difference matters."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Hilton repeater tests, iPhone hotspot measurements and successful hotel portal login, Hesham Bahhur at HBTECHSOLUTIONS",
+   "url": "https://wordpress.hbtechsolutions.com/2026/10/03/portable-data-center-in-a-bag-part-5-the-first-real-world-field-test/"
+  },
+  {
+   "claim": "Office Wi-Fi measurements and Disney hotel sign-in loop, Alex at Sypnotix",
+   "url": "https://www.sypnotix.com/reviews/glinet-opal-travel-router-review"
+  },
+  {
+   "claim": "Older beta repeater measurements and follow-up on stable 4.8.3 and DFS channels, Bernard Pauwels at Tweakers",
+   "url": "https://tweakers.net/productreview/332476/gl-punt-inet-opal-gl-sft1200.html"
+  },
+  {
+   "claim": "Recurring 2.4 GHz repeater drops and one owner’s access point workaround, GL.iNet Official Forum",
+   "url": "https://forum.gl-inet.com/t/sft1200-2-4-ghz-repeater-disconnects/34423"
+  },
+  {
+   "claim": "Repeater instability and one owner’s experience with a wired uplink, GL.iNet Official Forum",
+   "url": "https://forum.gl-inet.com/t/opal-unstable-wifi-repeater-mode/53335"
+  },
+  {
+   "claim": "Long-term hotel use and later connection drops, pixelsinner on Reddit r/GlInet",
+   "url": "https://www.reddit.com/r/GlInet/comments/1ga3ocu/issues_with_hotel_wificaptive_portal/"
+  },
+  {
+   "claim": "Ethernet drops on Netgear GS205 switches and the owner’s Energy Efficient Ethernet workaround, andybiochem on the GL.iNet Official Forum",
+   "url": "https://forum.gl-inet.com/t/gl-sft1200-opal-random-ethernet-link-drops-fixed-by-disabling-eee-802-3az-on-the-uplink-phy/73626"
+  },
+  {
+   "claim": "Local browser setup, uplink options, USB connections and box contents, GL.iNet Opal User Guide",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-sft1200/"
+  },
+  {
+   "claim": "Browser sign-in and Public Hotspot Login Mode, GL.iNet Router Docs",
+   "url": "https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/"
+  },
+  {
+   "claim": "Opal enterprise Wi-Fi support and EAP methods by interface, GL.iNet Router Docs",
+   "url": "https://docs.gl-inet.com/router/en/4/tutorials/eap/"
+  },
+  {
+   "claim": "iPhone and Android USB tethering steps, GL.iNet Router Docs",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/"
+  },
+  {
+   "claim": "USB-C supply rating and gigabit Ethernet ports, GL.iNet Opal product page",
+   "url": "https://www.gl-inet.com/products/gl-sft1200/"
+  },
+  {
+   "claim": "Shared charger reboots and charger-dependent power renegotiation, gc22 and GL.iNet support on the GL.iNet Official Forum",
+   "url": "https://forum.gl-inet.com/t/opal-gl-sft1200-router-compatible-with-high-power-multi-port-usb-power-supply/43305"
+  },
+  {
+   "claim": "Home WireGuard connection and isolated guest Wi-Fi, Christian Mohn at vNinja.net",
+   "url": "https://vninja.net/2024/08/25/gl-inet-opal-travel-router-first-impressions/"
+  },
+  {
+   "claim": "Repeater configuration and feature limits in other network modes, GL.iNet Router Docs",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/"
+  },
+  {
+   "claim": "One owner’s NordVPN results over OpenVPN and WireGuard, Parrot132 on Reddit r/nordvpn",
+   "url": "https://www.reddit.com/r/nordvpn/comments/1mmqgzv/i_set_up_nordvpn_on_this_cheap_opal_router_that/"
+  },
+  {
+   "claim": "Opal exclusion from built-in AdGuard Home support, GL.iNet Router Docs",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/adguardhome/"
+  },
+  {
+   "claim": "Stable firmware and steps for units previously connected to GoodCloud, GL.iNet Security Notice",
+   "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"
+  },
+  {
+   "claim": "US warranty term, claim requirements, geographic conditions and replacement coverage, GL.iNet US Return & Refund Policy",
+   "url": "https://www.gl-inet.com/en-us/policies/refund-policy"
+  },
+  {
+   "claim": "First-day login failure and support response, Ricesteam and GL.iNet support on the GL.iNet Official Forum",
+   "url": "https://forum.gl-inet.com/t/gl-opal-bricked-out-of-the-box/50976"
+  },
+  {
+   "claim": "Beryl AX wireless, Ethernet and lab VPN specifications, GL.iNet Beryl AX product page",
+   "url": "https://www.gl-inet.com/products/gl-mt3000/"
+  },
+  {
+   "claim": "One owner’s Opal and Beryl AX results on the same public network, MaxPrints on Reddit r/GlInet",
+   "url": "https://www.reddit.com/r/GlInet/comments/1mw65as/travel_router_or_normal_router_on_public_wifi/"
+  },
+  {
+   "claim": "Slate Plus Ethernet ports and lab VPN specifications, GL.iNet Slate Plus product page",
+   "url": "https://www.gl-inet.com/en-us/products/gl-a1300"
+  },
+  {
+   "claim": "Tailscale support for Slate Plus and Beryl AX, GL.iNet Router Docs",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/"
+  },
+  {
+   "claim": "TR1200 hardware version 1.0 Ethernet ports, WireGuard result and ZeroTier support, Cudy product page",
+   "url": "https://www.cudy.com/products/tr1200-1-0"
+  }
+ ]
+}

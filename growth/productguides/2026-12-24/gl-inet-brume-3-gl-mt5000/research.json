@@ -1,0 +1,497 @@
+{
+ "product": "GL.iNet Brume 3 (GL-MT5000) VPN Gateway",
+ "findings": [
+  {
+   "topic": "Independent WireGuard server throughput",
+   "claim": "Noud van Kruysbergen measured 1,181 Mbps with the Brume 3 acting as a WireGuard server and OpenSpeedTest hosted on a PC on the test network. The review was published on 2026-02-17. This was a local test, so it establishes what the gateway can deliver under those conditions.",
+   "kind": "measured",
+   "source": "c\u2019t Nederland, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Independent OpenVPN server throughput",
+   "claim": "In the same review, published on 2026-02-17, van Kruysbergen measured 833 Mbps with the Brume 3 running an OpenVPN server and the exported profile loaded into a client. The review does not specify whether the test negotiated Data Channel Offload (DCO).",
+   "kind": "measured",
+   "source": "c\u2019t Nederland, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Power during VPN use",
+   "claim": "c\u2019t reported about 3.5 W at baseline and a modest increase during heavy VPN traffic in its 2026-02-17 review. The reviewer did not identify the meter or give a separate load wattage.",
+   "kind": "measured",
+   "source": "c\u2019t Nederland, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Factory storage usage",
+   "claim": "On the unit reviewed by c\u2019t on 2026-02-17, the factory system occupied about 1.25 GB of the 8 GB of eMMC.",
+   "kind": "measured",
+   "source": "c\u2019t Nederland, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Local Ethernet throughput",
+   "claim": "\u4e4c\u5ba2wuke\u2019s hands-on test, published on Bilibili on 2026-01-23 and summarized by SMZDM, recorded 2.24 Gbps down and 2.27 Gbps up in a local wired bandwidth test. The written summary does not identify the test software.",
+   "kind": "measured",
+   "source": "SMZDM, summary of \u4e4c\u5ba2wuke\u2019s Bilibili test",
+   "url": "https://post.smzdm.com/p/aeow49zm/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Routed Ethernet throughput",
+   "claim": "\u4e4c\u5ba2wuke\u2019s 2026-01-23 test separately measured 1.97 Gbps down and 1.84 Gbps up in a WAN-to-LAN forwarding test. These figures describe wired forwarding, with no tunnel reported.",
+   "kind": "measured",
+   "source": "SMZDM, summary of \u4e4c\u5ba2wuke\u2019s Bilibili test",
+   "url": "https://post.smzdm.com/p/aeow49zm/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Idle power and cooling construction",
+   "claim": "The written summary of \u4e4c\u5ba2wuke\u2019s 2026-01-23 test reports 2\u20133 W at idle without naming the meter. The teardown found aluminum heatsinks on both sides of the board.",
+   "kind": "measured",
+   "source": "SMZDM, summary of \u4e4c\u5ba2wuke\u2019s Bilibili test",
+   "url": "https://post.smzdm.com/p/aeow49zm/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Home WireGuard over mobile data",
+   "claim": "One owner, nameless-user, reported about 500 Mbps down and 50 Mbps up through the Brume 3\u2019s WireGuard server over mobile data, roughly the same speeds they saw from the mobile network itself. Their home service was 1,500/1,000 Mbps fiber over PPPoE. Single anecdote.",
+   "kind": "owner-report",
+   "source": "Reddit r/GlInet, Brume 3 launch thread",
+   "url": "https://www.reddit.com/r/GlInet/comments/1qunb3v/brume_3_glmt5000_is_here/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "WireGuard between two homes",
+   "claim": "Two owners reported widely varying results with a Brume 3 server. kylek_92 saw about 250 Mbps between two Brume 3 units on Verizon Fios and reported 960 Mbps down and 875 Mbps up through the Brume with WireGuard disconnected. Temporary-Cherry-282 reported about 700 Mbps from a UK PC to a Brume 3 in Atlanta in one test and about 350\u2013400 Mbps using a Beryl 7 client. Neither owner published a controlled benchmark.",
+   "kind": "owner-report",
+   "source": "Reddit r/GlInet, Brume 3 to Brume 3 WireGuard",
+   "url": "https://www.reddit.com/r/GlInet/comments/1w7c60e/brume_3_to_brume_3_wireguard/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Commercial WireGuard VPN performance",
+   "claim": "One owner on a gigabit connection reported an initial 800 Mbps result, followed by 200\u2013250 Mbps down and 100 Mbps up across NordVPN servers with the Brume 3 as the client. Single anecdote with limited test detail.",
+   "kind": "owner-report",
+   "source": "Reddit r/GlInet, Brume 3: VPN Speeds",
+   "url": "https://www.reddit.com/r/GlInet/comments/1qy5lcc/brume_3_vpn_speeds/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "First setup and client identification",
+   "claim": "One owner, FirefighterDecent935, described the physical swap from Brume 2 as straightforward and found the VPN faster. Several clients appeared as unknown in the interface. The owner suspected their Wi-Fi mesh but did not establish the cause. Single anecdote.",
+   "kind": "owner-report",
+   "source": "Reddit r/GlInet, Brume 3 is up and running",
+   "url": "https://www.reddit.com/r/GlInet/comments/1r1k025/brume_3_is_up_and_running/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Dynamic DNS after a reboot on launch firmware",
+   "claim": "One installer, rthco, reproduced Dynamic DNS failing after reboot on six Brume 3 units running 4.8.4. Toggling Dynamic DNS in the web interface restarted it. GL.iNet opened an internal ticket and said on 2026-03-31 that 4.8.5 beta contained a fix. The six devices came from one reporter.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, Brume 3 broken DDNS",
+   "url": "https://forum.gl-inet.com/t/brume-3-mt5000-broken-ddns-bug-and-part-fix/67826",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Dual-WAN DDNS edge case",
+   "claim": "One owner, Cocolote, reported in June 2026 that DDNS picked the nonpublic ISP address on two Brume 3 gateways using load balancing, leaving the VPN servers unreachable. They reported that DDNS worked in failover mode. Single owner with two installations.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, Brume 3 broken DDNS",
+   "url": "https://forum.gl-inet.com/t/brume-3-mt5000-broken-ddns-bug-and-part-fix/67826",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Drop-in Gateway connectivity on 4.9.0",
+   "claim": "Two owners reported losing client internet access through Drop-in Gateway, one on 4.9.0 beta in June 2026 and one on 4.9.0 Release 1 in August. GL.iNet reproduced the beta issue and could not reproduce the later owner\u2019s issue locally. The later owner retained working DNS filtering when the primary router handled routing.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, Brume 3 v4.9.0 Drop-in Gateway thread",
+   "url": "https://forum.gl-inet.com/t/brume-3-v-4-9-0-error-reset-error-drop-in-gateway/69136",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Tagged LAN VLAN owner reports",
+   "claim": "One Reddit owner, mrpink57, lost connectivity when applying a LAN VLAN configuration in LuCI for an Omada access-point setup. Single anecdote on Reddit. A separate owner, dsouza, documented a similar loss of connectivity in GL.iNet\u2019s upstream OpenWrt forum thread.",
+   "kind": "owner-report",
+   "source": "Reddit r/openwrt, VLAN issues on Brume 3",
+   "url": "https://www.reddit.com/r/openwrt/comments/1t3h6it/vlan_issues_brume_3_using_openwrt/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Tagged LAN VLAN reproduction",
+   "claim": "One owner, dsouza, reported in June 2026 that applying a tagged VLAN caused loss of connectivity on the untagged VLAN. Changing the untagged VLAN to ID 100 and using ID 50 for the tagged VLAN still produced the problem. This was a separate report from the Omada setup on Reddit.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, Brume 3 upstream OpenWrt support",
+   "url": "https://forum.gl-inet.com/t/gl-mt5000-brume-3-upstream-openwrt-support/67297?page=3",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Tagged LAN VLAN fix by firmware",
+   "claim": "GL.iNet support said on 2026-12-15 that the switch port\u2019s default VLAN ID fix (PVID) was omitted from 4.9.1 and 4.9.2 because those were emergency security releases.",
+   "kind": "maker",
+   "source": "GL.iNet Official Forum, 4.9.2 tagged VLAN thread",
+   "url": "https://forum.gl-inet.com/t/brume-3-gl-mt5000-4-9-2-tagged-vlan-fix-included-swconfig-reports-enable-vlan-0/73932",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "December beta VLAN fix and WAN regression",
+   "claim": "GL.iNet confirmed the VLAN fix in the 4.11 beta on 2026-12-18. In the same thread, one owner, frav_se, reported that one of their two Brume 3 units repeatedly failed to get internet on 4.11.1 beta 2 after clean installs. Returning that unit to 4.9.2 immediately restored service. The WAN failure is a single-owner anecdote.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, Brume 3 v4.11 beta feedback",
+   "url": "https://forum.gl-inet.com/t/gl-mt5000-brume-3-v4-11-beta-feedback-and-issues/74110",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "December beta DPI failures and fix",
+   "claim": "Three distinct owners on page two of the beta thread, AllanLau, avnlevent and mlorda, reported DPI activation or operation failures after upgrading. On 2026-12-24, GL.iNet announced 4.11.2 beta 1 with a fix for Data Statistics and Content Filter and said GoodPAS was temporarily unavailable in that build. One of the three owners confirmed that DPI worked after updating.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, Brume 3 v4.11 beta feedback, page 2",
+   "url": "https://forum.gl-inet.com/t/gl-mt5000-brume-3-v4-11-beta-feedback-and-issues/74110?page=2",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Large downloads through the WireGuard client on 4.9.2",
+   "claim": "On 2026-12-17, one Brume 3 owner testing 1 GB HTTPS downloads from a CDN through a commercial WireGuard tunnel reported four errors across 6 GB at 102\u2013107 MB/s. With Generic Receive Offload disabled on the tunnel interface, they reported zero errors across 5 GB at about 88 MB/s. GL.iNet referred the report to development. Single-owner test of the Brume 3 in client mode.",
+   "kind": "owner-report",
+   "source": "GL.iNet Official Forum, WireGuard GRO thread, ManolLaPomme",
+   "url": "https://forum.gl-inet.com/t/bug-beryl-7-gl-mt3600be-fw-4-9-0-wireguard-gro-causes-tls-download-failures-workaround-found/72266",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Brume 2 migration",
+   "claim": "In a migration thread about an existing Brume 2 WireGuard server with two remote Flint clients, a community responder said LuCI backups are model-specific. The thread includes no successful full configuration restore onto a Brume 3.",
+   "kind": "compatibility",
+   "source": "Reddit r/GlInet, Migrate from Brume 2 to Brume 3",
+   "url": "https://www.reddit.com/r/GlInet/comments/1rh76im/migrate_from_brume_2_to_brume_3/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Tailscale exit node on early firmware",
+   "claim": "Two Brume 3 users in the same thread described having to configure Tailscale exit-node hosting manually on early units. One explicitly named 4.8.4. These are reports about launch-era firmware.",
+   "kind": "owner-report",
+   "source": "Reddit r/GlInet, Brume 3 with Tailscale",
+   "url": "https://www.reddit.com/r/GlInet/comments/1r1reu3/brume_3_with_tailscale/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Native Tailscale exit node",
+   "claim": "GL.iNet lists the Brume 3 as supported and documents Run Exit Node starting with v4.9. Hosting requires joining a Tailscale network and approving exit-node routing in its admin console. GL.iNet warns of routing conflicts when Tailscale runs alongside WireGuard Client, OpenVPN Client, ZeroTier or certain GL.iNet remote networking services.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Tailscale",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Tailscale after a firmware upgrade",
+   "claim": "One owner upgrading to 4.9.0 with a third-party Tailscale add-on reported that their exit node stopped advertising. Resetting to the original GL.iNet Tailscale integration and reinstalling the add-on restored it. Another owner in the thread said the exit node worked after a factory reset. These are two separate owner experiences.",
+   "kind": "owner-report",
+   "source": "Reddit r/GlInet, Brume 3 4.9.0 stable?",
+   "url": "https://www.reddit.com/r/GlInet/comments/1vjnu43/brume_3_490_stable/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Tailscale relay performance",
+   "claim": "Tailscale documents that hard NAT or blocked UDP can force a relayed connection. Tailscale\u2019s DERP relays generally offer lower throughput than a direct connection, so the connection type matters when using the Brume 3 as an exit node.",
+   "kind": "compatibility",
+   "source": "Tailscale Docs, Connection types",
+   "url": "https://tailscale.com/docs/reference/connection-types",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Direct WireGuard reachability and profiles",
+   "claim": "GL.iNet\u2019s home-server setup calls for a reachable public IP. When the Brume 3 sits behind a primary router, forward its WireGuard UDP port on that router. The default is UDP 51820. A changing public address can use DDNS. Profiles export as a QR code, text or a .conf file, and access to the home LAN is a separate server setting.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, WireGuard Server",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_server/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Home upload as a travel download limit",
+   "claim": "GL.iNet explains that a download through a private home VPN uses the home ISP\u2019s upload link. A fast gateway cannot make the tunnel deliver more than that uplink can carry.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Why is my VPN speed slower than expected?",
+   "url": "https://docs.gl-inet.com/router/en/4/faq/why_is_my_vpn_speed_slow/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "OpenVPN DCO profile compatibility",
+   "claim": "OpenVPN\u2019s DCO compatibility table supports routed TUN mode and AEAD ciphers such as AES-GCM and ChaCha20-Poly1305 on Linux. Legacy compression and bridged TAP mode are incompatible with DCO.",
+   "kind": "compatibility",
+   "source": "OpenVPN Community Wiki, Data Channel Offload supported features",
+   "url": "https://community.openvpn.net/DataChannelOffload/Features",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Keeping an existing router or mesh",
+   "claim": "Drop-in Gateway connects the Brume 3 by Ethernet to the existing router and can process traffic for all devices or selected ones. GL.iNet documents AdGuard Home, VPN client and encrypted DNS as uses. Selected devices set the Brume as gateway and DNS. The all-device setup can require changing DHCP settings on the primary router.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Drop-in Gateway",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/drop-in_gateway/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Bridge mode",
+   "claim": "Bridge mode makes the Brume 3 act as a wired switch. Router functions including NAT, firewall and DHCP are disabled. The web admin panel moves to the IP assigned by the upstream router.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Network Mode",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "DPI and traffic shaping trade-offs",
+   "claim": "GL.iNet\u2019s December DPI guide says Data Statistics, Content Filter and QoS have no effect in Drop-in Gateway mode, and neither does Smart Queue Management. Enabling DPI in Router mode automatically disables Network Acceleration. The guide\u2019s v4.9\u2013v4.10 setup shows local acceptance of the terms in the web admin panel.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, DPI Engine",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/dpi_engine/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Cloud use on early DPI firmware",
+   "claim": "On 2026-02-05, GL.iNet support said the launch-era DPI workflow used GoodCloud for license issuance or verification and signature updates, while traffic analysis ran locally. It said existing DPI features continued working offline with the installed signatures.",
+   "kind": "maker",
+   "source": "GL.iNet Official Forum, Brume 3 DPI GoodCloud?",
+   "url": "https://forum.gl-inet.com/t/brume-3-dpi-goodcloud/66969",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Local administration and VPN profiles",
+   "claim": "In its 2026-02-17 review, c\u2019t set up the gateway from a wired PC at 192.168.8.1 with a local admin password. The reviewer found a single administrator account and access to LuCI under Advanced Settings. OpenVPN\u2019s certificate-only server option exported a client profile without creating a separate user login.",
+   "kind": "compatibility",
+   "source": "c\u2019t Nederland, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Second Ethernet WAN",
+   "claim": "c\u2019t confirmed in its 2026-02-17 review that two of the three 2.5GbE ports can be configured as WAN. The remaining port can feed a wired access point or switch.",
+   "kind": "compatibility",
+   "source": "c\u2019t Nederland, Noud van Kruysbergen",
+   "url": "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "What failover does to connections",
+   "claim": "GL.iNet documents failover and load balancing as mutually exclusive modes. Failover sends new connections to the next available link. When the preferred link recovers, existing connections on the backup stay there until they end. Load balancing assigns new connections across links by weight.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Multi-WAN",
+   "url": "https://docs.gl-inet.com/router/en/4/interface_guide/multi-wan/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "USB tethering and modem accessories",
+   "claim": "The manual calls for a USB 3.0 data cable for phone tethering. For an external USB-A cellular modem, it calls for a separate USB-C-to-USB-A adapter cable. The USB-C data port and USB-C power input are separate.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Brume 3 user guide",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt5000/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "China-market firmware",
+   "claim": "One owner writing on 2026-10-06 reported that a China-market GL-MT5000 on factory firmware 4.8.6 hid the VPN menu in its domestic interface even though the WireGuard packages were present. This is an observation from one regional unit and firmware version.",
+   "kind": "owner-report",
+   "source": "Fat\u2019s \u6742\u7269\u5c4b, GL-MT5000 China-market hands-on notes",
+   "url": "https://blog.fat.plus/archives/281",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Upstream OpenWrt support",
+   "claim": "The pull request to add the MT5000 to upstream OpenWrt was still open. Its July 2026 submission described WAN-to-LAN operation and identified LAN-to-LAN communication as a limitation of the proposed code.",
+   "kind": "compatibility",
+   "source": "OpenWrt project on GitHub, pull request #24237",
+   "url": "https://github.com/openwrt/openwrt/pull/24237",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Stock firmware versus community builds",
+   "claim": "A community OpenWrt 25.12 build for the Brume 3 documents a ported switch driver and explicitly flags LAN-to-LAN communication, VLAN trunking and 2.5GbE operation as needing hardware validation on that build.",
+   "kind": "compatibility",
+   "source": "dmtpascoal\u2019s gl-mt5000-openwrt project on GitHub",
+   "url": "https://github.com/dmtpascoal/gl-mt5000-openwrt",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "GoodCloud incident and credential recovery",
+   "claim": "GL.iNet\u2019s November incident notice advises devices previously connected to GoodCloud to update and then replace credentials stored on or accessible from the router, including the admin password and any VPN and SSH keys. If compromise is suspected, its strongest standard recovery procedure is to install official firmware without preserving settings and configure the device again.",
+   "kind": "maker",
+   "source": "GL.iNet Security Notice, GoodCloud Remote Management Incident",
+   "url": "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20?country=US",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "GoodCloud incident reporting",
+   "claim": "Lawrence Abrams reported on 2026-12-05 that GL.iNet attributed some router remote-access activity seen in logs after the November breach to its own investigation and remediation. This reporting covers the GoodCloud incident across devices. It gives no compromise rate for the Brume 3.",
+   "kind": "review-opinion",
+   "source": "BleepingComputer, Lawrence Abrams",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Box contents",
+   "claim": "The online manual lists the Brume 3, power adapter, one Ethernet cable, user manual, thank-you card and a plug converter based on the shipping country.",
+   "kind": "manual",
+   "source": "GL.iNet Router Docs 4, Brume 3 user guide",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt5000/",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Printed warranty card and operating limits",
+   "claim": "GL.iNet\u2019s February 2026 datasheet lists a warranty card with the gateway, adapter, Ethernet cable and manual. It specifies 0\u201340 \u00b0C (32\u2013104 \u00b0F) for operation and 5\u201395% noncondensing operating humidity.",
+   "kind": "maker",
+   "source": "GL.iNet GL-MT5000 datasheet",
+   "url": "https://static.gl-inet.com/www/images/products/datasheet/mt5000_datasheet_20260204.pdf#page=5",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "US direct-store warranty and replacement terms",
+   "claim": "The official store gives gateways a 24-month limited warranty from purchase in the original purchase country or region. Claims require proof of purchase, a serial number and technical confirmation. Replacement coverage lasts for the longer of the original term remaining or three months. The policy directs third-party purchases to the original seller\u2019s after-sales process and lists unauthorized firmware changes as an exclusion.",
+   "kind": "policy",
+   "source": "GL.iNet US Return & Warranty Policy",
+   "url": "https://www.gl-inet.com/en-us/pages/return-and-refund-policy",
+   "read": "2026-12-25"
+  },
+  {
+   "topic": "Hardware compliance",
+   "claim": "GL.iNet\u2019s manual lists FCC Part 15 Class B and Canada ICES-3(B) compliance and declares EU conformity under the EMC and Low Voltage directives.",
+   "kind": "regulation",
+   "source": "GL.iNet Router Docs 4, Brume 3 regulatory statements",
+   "url": "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt5000/",
+   "read": "2026-12-25"
+  }
+ ],
+ "shopper_questions": [
+  {
+   "question": "Can it really serve WireGuard at gigabit speed?",
+   "answer": "c\u2019t measured 1,181 Mbps in a local OpenSpeedTest server test. Its OpenVPN server test yielded 833 Mbps. For travel, the home ISP\u2019s upload capacity and the connection at the travel end determine how much of that performance you can use. Sources read 2026-12-25: c\u2019t Nederland and GL.iNet Router Docs 4.",
+   "urls": [
+    "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+    "https://docs.gl-inet.com/router/en/4/faq/why_is_my_vpn_speed_slow/"
+   ]
+  },
+  {
+   "question": "Can a Beryl 7, Slate 7 or phone connect to it?",
+   "answer": "Yes. Export a WireGuard .conf profile from the Brume 3 for the Beryl 7 or Slate 7, or scan the profile\u2019s QR code using the WireGuard app on a phone. Enable remote LAN access on the server if you also want to reach home devices. Sources read 2026-12-25: GL.iNet Router Docs 4.",
+   "urls": [
+    "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_server/",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt3600be/",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-be3600/"
+   ]
+  },
+  {
+   "question": "Can I keep my existing ISP router or mesh?",
+   "answer": "Yes. You can put the Brume 3 behind the existing router and forward the WireGuard UDP port to it, or use Drop-in Gateway to send selected clients through it while the existing router keeps serving Wi-Fi. Drop-in mode has limitations for DPI and Smart Queue Management. Sources read 2026-12-25: GL.iNet Router Docs 4.",
+   "urls": [
+    "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_server/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/drop-in_gateway/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/dpi_engine/"
+   ]
+  },
+  {
+   "question": "What if my ISP uses carrier-grade NAT?",
+   "answer": "DDNS gives your address a hostname. It does not create a reachable inbound port through carrier-grade NAT. Ask the ISP about a public IP for a direct WireGuard server, or use the Brume 3\u2019s Tailscale exit-node feature with a Tailscale account. A relayed Tailscale connection can be slower than a direct connection. Sources read 2026-12-25: GL.iNet Router Docs 4 and Tailscale Docs.",
+   "urls": [
+    "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_server/",
+    "https://docs.gl-inet.com/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/tailscale/",
+    "https://tailscale.com/docs/reference/connection-types"
+   ]
+  },
+  {
+   "question": "Do I need a GL.iNet account, phone app or commercial VPN subscription?",
+   "answer": "Local setup and self-hosted WireGuard use the web admin panel and exported client profiles. A phone app, GL.iNet account and VPN subscription are unnecessary for that setup. GoodCloud remote administration uses an account. Sources read 2026-12-25: GL.iNet Router Docs 4 and c\u2019t Nederland.",
+   "urls": [
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt5000/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_server/",
+    "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/"
+   ]
+  },
+  {
+   "question": "Can it use two wired ISPs or a tethered phone as a backup?",
+   "answer": "Yes. One Ethernet port can be reassigned as a second WAN, leaving one LAN port. A phone can supply a backup connection through the USB-C data port using a data-capable cable and USB tethering. Failover switches new connections to the available link. Sources read 2026-12-25: c\u2019t Nederland and GL.iNet Router Docs 4.",
+   "urls": [
+    "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+    "https://docs.gl-inet.com/router/en/4/user_guide/gl-mt5000/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/multi-wan/"
+   ]
+  },
+  {
+   "question": "Will my old OpenVPN profile use the faster DCO path?",
+   "answer": "Only if the negotiated profile is compatible. GL.iNet documents routed TUN mode and a supported AEAD cipher such as AES-256-GCM. Compression or an old CBC cipher prevents DCO use, and the peer\u2019s own DCO support also matters for throughput. Sources read 2026-12-25: GL.iNet Router Docs 4 and the OpenVPN Community Wiki.",
+   "urls": [
+    "https://docs.gl-inet.com/router/en/4/faq/openvpn_dco/",
+    "https://community.openvpn.net/DataChannelOffload/Features"
+   ]
+  },
+  {
+   "question": "Does tagged LAN VLAN support work on 4.9.2?",
+   "answer": "GL.iNet says 4.9.2 omitted the PVID fix for the tagged-LAN issue. Support confirmed inclusion in the December 4.11 beta, which also drew reports of other regressions. Verify the exact firmware and VLAN configuration before depending on it for a managed switch or access point. Source read 2026-12-25: GL.iNet Official Forum.",
+   "urls": [
+    "https://forum.gl-inet.com/t/brume-3-gl-mt5000-4-9-2-tagged-vlan-fix-included-swconfig-reports-enable-vlan-0/73932",
+    "https://forum.gl-inet.com/t/gl-mt5000-brume-3-v4-11-beta-feedback-and-issues/74110",
+    "https://forum.gl-inet.com/t/gl-mt5000-brume-3-v4-11-beta-feedback-and-issues/74110?page=2"
+   ]
+  },
+  {
+   "question": "Can I restore my Brume 2 settings onto the Brume 3?",
+   "answer": "A cross-model LuCI restore is unverified. A community responder in a Brume 2 migration thread says LuCI backups are model-specific. Plan to configure the Brume 3 and verify the remote WireGuard profiles before retiring the old gateway. Sources read 2026-12-25: Reddit r/GlInet and GL.iNet Router Docs 4.",
+   "urls": [
+    "https://www.reddit.com/r/GlInet/comments/1rh76im/migrate_from_brume_2_to_brume_3/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_server/"
+   ]
+  },
+  {
+   "question": "What warranty do I get and who handles the claim?",
+   "answer": "For direct GL.iNet US store purchases, the gateway has a 24-month limited warranty. Keep the receipt and serial number. Support verifies the defect and sends return instructions if a return is needed. For third-party purchases, the current store policy directs buyers to the original seller. Source read 2026-12-25: GL.iNet US Return & Warranty Policy.",
+   "urls": [
+    "https://www.gl-inet.com/en-us/pages/return-and-refund-policy"
+   ]
+  }
+ ],
+ "rivals": [
+  {
+   "name": "GL.iNet Brume 2 (GL-MT2500)",
+   "why_compared": "It is the previous wired gateway in the same line. Reddit shoppers directly compare the two for a home VPN host or a Tailscale exit node.",
+   "differences": "Brume 2 has one 2.5GbE WAN and one gigabit LAN. In c\u2019t\u2019s 2023-03-01 review, Noud van Kruysbergen measured 326 Mbps down and 352 Mbps up using its WireGuard server on a gigabit internet connection. His Brume 3 review reached 1,181 Mbps on a local test, so the two measurements come from different test setups. Sources read 2026-12-25: Reddit r/GlInet, GL.iNet and c\u2019t Nederland.",
+   "urls": [
+    "https://www.reddit.com/r/GlInet/comments/1ylqxtc/brume_2_vs_brume_3_as_vpn_host/",
+    "https://www.gl-inet.com/en-us/products/gl-mt2500/",
+    "https://www.ct.nl/reviews/gl-inet-brume-2-review/",
+    "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/"
+   ]
+  },
+  {
+   "name": "GL.iNet Flint 2 (GL-MT6000)",
+   "why_compared": "Reddit shoppers compare it with Brume 3 when they want the home VPN server to double as the household Wi-Fi router.",
+   "differences": "Flint 2 adds Wi-Fi 6, two 2.5GbE ports and four gigabit LAN ports. GL.iNet labels its 900 Mbps WireGuard and 880 Mbps OpenVPN-DCO figures as client-mode measurements. Choose between a single Wi-Fi router and the Brume 3\u2019s three 2.5GbE wired ports with a separate access point. Sources read 2026-12-25: Reddit r/GlInet and GL.iNet.",
+   "urls": [
+    "https://www.reddit.com/r/GlInet/comments/1xmbwdk/brume_3_or_flint_2_for_vpn_host/",
+    "https://www.reddit.com/r/GlInet/comments/1trjkkz/im_looking_at_the_brume_3_as_my_server_for_a/",
+    "https://www.gl-inet.com/en-us/products/gl-mt6000/",
+    "https://www.gl-inet.com/en-us/products/gl-mt5000/"
+   ]
+  },
+  {
+   "name": "Firewalla Purple",
+   "why_compared": "A Brume 3 discussion specifically compares the Purple for buyers prioritizing traffic visibility and firewall controls.",
+   "differences": "The original Purple offers app-based setup, per-device traffic history and firewall features in transparent bridge mode. It has two gigabit Ethernet ports, and Firewalla support quotes up to 500 Mbps raw WireGuard performance. Brume 3 offers three 2.5GbE ports and a higher independently measured local WireGuard server result. GL.iNet documents its wired Bridge mode as basic switching. Sources read 2026-12-25: Reddit r/GlInet, TechRadar, Firewalla Support, c\u2019t Nederland and GL.iNet Router Docs 4.",
+   "urls": [
+    "https://www.reddit.com/r/GlInet/comments/1qv8vh7/now_that_brume_3_is_here/",
+    "https://www.techradar.com/reviews/firewalla-purple",
+    "https://help.firewalla.com/hc/en-us/community/posts/35339626743699-firewalla-purple-VPN-server-speed",
+    "https://help.firewalla.com/hc/en-us/articles/1500012304202-Firewalla-Transparent-Bridge-Mode",
+    "https://www.ct.nl/reviews/gl-inet-gl-mt5000-brume-3-review/",
+    "https://docs.gl-inet.com/router/en/4/interface_guide/network_mode/"
+   ]
+  }
+ ],
+ "not_found": [
+  "I found one named independent VPN-server review with numerical results. I did not find a second independent test with a reproducible method, per-direction results and matching firmware, or a controlled Brume 3-to-Beryl 7 or Slate 7 internet benchmark. The c\u2019t review does not identify the firmware, OpenVPN DCO status or test direction.",
+  "I did not find controlled measurements of sustained enclosure temperature, latency under load, VPN throughput with DPI or SQM enabled, or how long a live VPN session takes to recover after failing over between ISPs.",
+  "I looked for Brume 3 warranty claims in owner discussions and GL.iNet\u2019s support forum. I found public troubleshooting and firmware responses, but no documented replacement or refund outcome for a verified GL-MT5000 warranty claim and no model-specific failure rate.",
+  "I did not find an official stable upstream OpenWrt image for the Brume 3. The OpenWrt 25.12.7 Filogic image list had no GL-MT5000 entry, and the device-support pull request remained open.",
+  "I did not find model-specific cross-shopping data or a ranked list of shopper questions. The rivals and questions reflect the purchase comparisons and setup topics visible in the sources."
+ ]
+}
