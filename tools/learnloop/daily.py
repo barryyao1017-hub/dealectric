@@ -175,8 +175,8 @@ def code_flags(trend: dict, y: str, prods: dict | None = None) -> list[str]:
 def flags(trend: dict, y: str, errors: list) -> list[str]:
     out = []
     yd = trend.get(y)
-    if not yd:
-        return [f"no data recorded for {y}"]
+    if not yd:   # still say which updates are missing: a gap is never silent
+        return [f"no data recorded for {y}"] + missing_flags(y, last_update_before(y))
     hist = window(trend, D.day_add(y, -1), 59)
     seen_products = {s["product"] for d in hist for s in d["sales"] if s["product"]}
     for s in yd["sales"]:
