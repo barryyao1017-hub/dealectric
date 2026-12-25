@@ -238,6 +238,7 @@ def build(today: dt.date, use_d1: bool) -> dict:
             "orders_30d": len(o30), "sales_30d": money(o30, "sale"), "commission_30d": money(o30, "commission"),
             "orders_all": len(orders), "sales_all": money(orders, "sale"),
             "last_order": max((o["date"] for o in orders), default=None),
+            "days_since_order": (today - d).days if (d := day(max((o["date"] for o in orders), default=None))) else None,
             "attention": "; ".join(flags), "urgent": bool(flags),
             "source": EMAIL.sub("(email)", c.get("source") or ""), "note": note[:400] + ("…" if len(note) > 400 else ""),
         })
