@@ -26,6 +26,8 @@ Kinds (the "kind" field):
             {name, brief}), ours: [our slugs or store/Amazon URLs], ours_rank 1-3, top3, sources: [http], evidence: {the
             harvest's numbers}, exemplar, brief, experiment}
 Common fields: mode (exploit|explore), why, data (the numbers behind it), hypothesis (the watch.json id that judges it).
+The daily inbox also writes coverage orders, and cluster orders with an extra `brand` field, for a linked program or a
+held code with no product record (growth/inbox/README.md steps 3-4; tools/brandflow/approvals.py reads them back).
 
 What the page flow does with them (run.py sense, every run):
   cluster   added to growth/pageflow/clusters.json; its map is built like any cluster with no map;

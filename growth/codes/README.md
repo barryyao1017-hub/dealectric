@@ -48,6 +48,28 @@ Two things set our offer apart, and the site says each one wherever the code app
 Every new product and every new code goes through both checks before its page ships (the fast loop's step 7,
 `.claude/skills/chatgpt-discoverability/SKILL.md`).
 
+## Rules for writing a code's line (2026-12-25)
+
+1. **`slugs` and `categories` say what the brand's terms say, not where we tested.** Write them only when the terms
+   name products or categories. A store-wide code gets neither. A product the cart refuses is recorded as a test
+   with `"discount": 0`; a product refused twice while the code passes elsewhere goes on the code's `excluded` list
+   (`tools/storecheck/codes.py`), is hidden on that product's page and retried weekly. Why: `slugs` is a hard
+   allow-list for the test plan (`codesweep.in_scope`) and the pages, so records added later are never tested and
+   never shown. GL.iNet's DEALECTRIC10 was store-wide by its terms, carried one slug from 12-08 and showed on 1 of
+   20 products while shoppers used it on others.
+2. **A code with no product record is not onboarded.** It is on no page and in no daily test. The run that adds the
+   code also orders the brand's records and pages from the page flow (`tools/pageflow/orders.py add`, kind
+   `coverage`, or `cluster` when no cluster covers the category; example in `growth/inbox/README.md`, step 3), and
+   `tools/brandflow/approvals.py` lists the brand under `needs_records` until an order or a skip line settles it.
+3. **An end date is worked before it arrives.** `approvals.py` lists a Dealectric code under `renew` 21 days before
+   its `expires`; the inbox asks for the same code with no end date first.
+4. **`tools/codefloor.py` has three lists.** Beaten: send the match request. Stale: a public code last passed more
+   than 7 days ago; re-test it in the cart before it counts for anything. Ties: information for the report only.
+5. **When a Dealectric code at least matches, pages print only ours.** A public code prints beside ours only when
+   it saves strictly more. This is the generator's rule (`src/build.py`); it is listed here so nobody adds the
+   public twin back by hand. Public codes stay in `src/coupons.json` and keep being cart-tested, because rule 4
+   needs them.
+
 ## Re-checking: the daily sweep (since 2026-10-22, DLC-46)
 
 **Since 2026-11-30 the cart checks run inside the daily store check (`growth/storecheck/README.md`), which orders them, records the answers and leaves retiring a code to its agent; the 06:37 launchd sweep is paused. The pacing and cart mechanics below still hold.**

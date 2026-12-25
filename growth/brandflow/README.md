@@ -31,7 +31,11 @@ program in one stage: code to onboard, onboard (no `links.json` entry), ask (no 
 up (7 days after the last touch, 30 after the second follow-up), in thread, waiting, has code, skipped
 (`pipeline_skip.json`, with the reason). The inbox works the list with no cap, onboards, and sends the code ask the same
 run: mail to a sourced address, or an Impact message (`tools/impactmsg.py`) when the brand lists none. This report
-shows the same pipeline (`pipeline.json`). From a cluster's
+shows the same pipeline (`pipeline.json`). Since 2026-12-25 has code is not the end: a brand that holds a code moves to
+`renew` (a Dealectric code ends within 21 days and no renewal mail went out in the last 10), `match_follow_up` (a match
+request 7+ days old with no reply and no later send) or `needs_records` (a linked program with 0 own records; the inbox
+queues a page-flow order or writes a skip line), and the inbox works those three lists every run
+(`growth/inbox/README.md`, step 4). From a cluster's
 creation on, the existing routines carry it: the page flow builds its map and pages, the inbox onboards codes and
 products, the store check keeps them true.
 
@@ -74,7 +78,7 @@ Mail to brands follows the inbox rules: `tools/mailsend.py`, sourced addresses o
 | Rakuten | yes | yes | `POST /api/search` (cursor), `POST /api/partnerships/<mid>` |
 | Awin | yes | yes, when the terms judge finds the program's terms ordinary (Barry 12-20) | `merchant-directory/xhr-directory/` with US and eight electronics sectors as GET parameters; each brand's website and description from its profile page (new brands only). The endpoint saves its parameters as the account's directory filter, so the pull puts the earlier filter back. Join modal: promotional space dealectric.com, a one-line note (`apply.NOTE`), "accepted" ticked |
 | Impact | yes | yes, when the terms judge finds the brand's contract ordinary (Barry 12-20); clicking Apply accepts the contract | Marketplace listing `market/campaign/newAll.ihtml` (US, categories 39,38,40,42, table id `t4892`), in a relay-bypass context. Contract read at `marketplace-bulk-apply-flow.ihtml?c=<eid>`; `PRE_QUALIFIED` brands approve at once |
-| GoAffPro, Partnerize, in-house | no | no | not started |
+| GoAffPro, Partnerize, in-house | no | no | not started. Their `links.json` programs are in the pipeline since 12-25, only as `has_code`, `renew`, `match_follow_up` or `needs_records`, never as ask or follow up (portal-form asks are in no log, so a blind ask could repeat one) |
 
 Adding a network: a `pull_<net>` in `supply.py` returning rows in the common shape, an `apply_<net>` in `apply.py`
 with its own standard-terms test, and a line here.
