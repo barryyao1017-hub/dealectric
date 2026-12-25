@@ -122,7 +122,10 @@ the queue itself.
 ## Orders from the learning loop (`orders.py`, `orders.json`; Barry 2026-12-20)
 
 One job, one owner: the loop decides what to build from each week's traffic and sales, this flow is the only builder.
-The loop's review writes orders (`orders.py add`); every run's `sense` takes them in before anything else:
+The loop's review writes orders (`orders.py add`); every run's `sense` takes them in before anything else.
+One second writer since 2026-12-25: the daily inbox writes a `coverage` order (or a `cluster` order carrying `brand`)
+for a linked program or held code with no product record (`growth/inbox/README.md`, steps 3 and 4). Those orders
+pass the same gates, so they may build nothing:
 
 | Kind | What the loop asks | What this flow does |
 |---|---|---|

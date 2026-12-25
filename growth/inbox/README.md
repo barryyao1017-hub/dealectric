@@ -68,6 +68,31 @@ due.
    the floor is still onboarded, and the thank-you asks, the same run, for a level that at least matches, naming the
    offer. Each run also runs `python3.12 tools/codefloor.py`, which lists every Dealectric code a public store-wide code
    now beats, and sends each listed brand a match request (skip a brand whose thread shows one in the last 14 days).
+   It prints two more lists (since 2026-12-25), and neither is a reason to write to a brand:
+   - **stale, re-test first**: a public code that would beat or tie ours, but whose newest passing cart test is older
+     than 7 days. Cart-test it first (same tools as a new code). If it passes it moves to the beaten or tie list on
+     the next run; if the cart refuses it, record the refusal. Never send a match request on a stale code.
+   - **ties**: a freshly tested public code equal to ours. The rule is "at least match", so a tie passes. The list
+     goes into the day's report only. Asking a brand to raise ours or retire its public code over a tie is not a
+     routine step; Barry decides that brand by brand.
+   **Scope of a code (`slugs`, `categories`; since 2026-12-25).** Write `slugs` or `categories` on a code only when
+   the brand's terms name products or categories. A store-wide code gets neither, even when it was tested on a few
+   products only. A product the cart refuses is recorded as a test with `"discount": 0` on that product; the store
+   check's `excluded` logic then hides the code there and retries it weekly. Why: `slugs` is a hard allow-list for
+   the daily cart tests and for the pages. GL.iNet's DEALECTRIC10 (terms: "all products ... except pre-sale items
+   and selected accessories") was written with the one product tested on 12-08, so it showed on 1 of 20 products
+   and was never tested on the rest while shoppers used it on others.
+   **A code for a brand with no product record is not onboarded yet (since 2026-12-25).** A `src/coupons.json` line
+   with no record puts the code on no page and in no daily cart test. The same run orders the records and pages
+   from the page flow and logs the order id in the day's report:
+   `python3.12 tools/pageflow/orders.py add '{"kind":"coverage","mode":"explore","cluster":"keyboard","brand":"AULA","brief":"We hold AULA's code DEALECTRIC5 and its GoAffPro link (aulakeyboard.com) but list none of its products. Look at the keyboards that store sells now and add the ones that honestly place.","why":"inbox 2026-12-25: code DEALECTRIC5 held since 12-09, 0 AULA records (pipeline stage needs_records)"}'`
+   (`cluster` is the brand's `clusters` entry in `src/links.json`; one order per cluster). When no cluster covers the
+   brand's category, order the cluster instead, with `brand` added so the pipeline sees it:
+   `python3.12 tools/pageflow/orders.py add '{"kind":"cluster","mode":"explore","cluster":"smart-lighting","brand":"<Brand>","def":{"name":"Smart lighting","noun":"smart light","categories":["smart-lighting"],"tier":"new","seeds":["<three broad shopper prompts>","...","..."]},"why":"inbox <day>: code <CODE> held, 0 records, no cluster covers smart lighting"}'`.
+   An order says where to look, not what to rank: its lines still pass the page flow's gates (one of ours honestly
+   top three, not covered), so it may build nothing. Report that as the order's result, never as "pages coming".
+   A program not worth records (for example 1% commission) gets a `growth/brandflow/pipeline_skip.json` line with
+   the reason instead of an order.
 4. **Approvals**: a new approval gets `src/links.json` (ids, home, rate, cookie_days), then
    `python3.12 tools/onboard.py <Brand> --program <network:key>` (DLC-429, since 2026-12-07), which turns the brand's
    rival records (the `track_only` products our comparison tables already name) into ours and gives their rows our buy
@@ -81,6 +106,27 @@ due.
    `ask` (linked, no Dealectric code, never asked), `follow_up` (no reply, last touch 7+ days ago, 30+ after the second
    follow-up), `in_thread`, `waiting`, `has_code`, `skipped`. Work them in that order, highest-value brands first
    (clusters with traffic, then commission), with no cap, until usage runs out; whatever is left is tomorrow's list.
+   **After the code (since 2026-12-25).** `has_code` is not the end. The script prints three more lists from
+   `src/coupons.json`, `growth/inbox/sent.jsonl`, `growth/inbox/handled.jsonl` and `src/products.py`; work all three
+   every run, before the ask stages:
+   - `renew`: a Dealectric code ends within 21 days and nothing of kind code-upkeep, follow-up, match-request or
+     renewal went to the brand in the last 10 days. Send the renewal ask in the code's thread (`--kind code-upkeep`):
+     ask first for the same code with no end date, and only if the brand wants a term, for the longest it offers.
+     Read the thread first; a brand that already answered gets a reply to that answer, not a fresh ask. The ask
+     repeats every 10 days until the code ends or the brand answers; this is the one exception to the 7-day and
+     30-day follow-up pace.
+   - `match_follow_up`: a match request went out 7 or more days ago, nothing was sent to the brand since and
+     `handled.jsonl` holds no later mail from it. Search the brand's mail, then send one follow-up in the thread
+     (`--kind follow-up`). A brand that answered with its ceiling ("20% is the maximum") is not asked again; note
+     the answer on the code in `src/coupons.json`.
+   - `needs_records`: a linked program with 0 own records in `src/products.py`, on any network or portal (GoAffPro,
+     BixGrow and Partnerize rows are listed since 12-25). Queue the page-flow order as in step 3 (kind `coverage`, or
+     `cluster` when no cluster fits), or write the `pipeline_skip.json` line. An open order settles the row, and so
+     does one that ended in the last 30 days: when it built nothing the script prints the brand under "ordered,
+     still 0 records", which goes into the report (never a second order the next day). Rows marked "stage kept" are network programs still in an ask stage: order their records too.
+     The advisory line (1-2 records) is settled once per brand the same way; it is not daily work.
+   Every handled message gets its `handled.jsonl` line the same run: the `match_follow_up` list reads it to know a
+   brand replied.
    Before a follow-up, search the brand's mail: a reply or a no turns it into a thread reply or a skip. A brand that
    says no to a code, or a program not worth onboarding, gets a line in `growth/brandflow/pipeline_skip.json` with
    the reason, so it is not asked again. The rows for rounds 1-3 (asked 11-08 to 11-27) carry no exact day: check
