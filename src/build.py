@@ -1701,11 +1701,11 @@ def offer_block(p, net, prog, url):
         if ta:   # audit 12-21 (LiTime, Zowietek): "Saving $90. Store price $999.99; $810 after the code" did not add up
             base = measured_no_code(p, c)   # never a figure carried forward from before the test (12-24, LiTime)
             if base is not None and base < p["price"] - 0.005 and base > after + 0.005:
-                net = round(base - after, 2)
-                saving = (f'<p><strong>Saving on this product:</strong> {money(net)} below the store\'s own {money(base)} checkout total. '
+                gain = round(base - after, 2)   # not `net`: that is the network name printed further down ("Affiliate network: 80.0")
+                saving = (f'<p><strong>Saving on this product:</strong> {money(gain)} below the store\'s own {money(base)} checkout total. '
                           f'Store price {price}{was}, verified {verified_on(p)}; the store\'s automatic discounts bring it to {money(base)} '
                           f'in the cart with no code, and <strong>{money(after)} with the code</strong> at {b}\'s official US store'
-                          + (f' (the code takes {money(s)} but replaces part of the automatic discount)' if net < s - 0.005 else '') + '.</p>')
+                          + (f' (the code takes {money(s)} but replaces part of the automatic discount)' if gain < s - 0.005 else '') + '.</p>')
             else:
                 saving = (f'<p><strong>Saving on this product:</strong> {money(s)} from the code. Store price {price}{was}, verified {verified_on(p)}; '
                           f'with the store\'s automatic discounts also taken off in the cart, <strong>{money(after)} after the code</strong> '
@@ -2714,8 +2714,15 @@ def checkable_offer(p, short=False):
     t = last_test(cd, p)
     base = measured_no_code(p, cd)   # never a figure carried forward from before the test (12-24, LiTime)
     carried = t.get("no_code_total") if t and t["product"] == p["slug"] else None
-    if base is None and carried is not None and carried < p["price"] - 0.005 and after >= carried - 0.005:
-        return None   # an older no-code total is not printed, but while it is the lower figure no saving is claimed here
+    if base is None and carried is not None and carried < p["price"] - 0.005:
+        if after >= carried - 0.005:
+            return None   # an older no-code total is not printed, but while it is the lower figure no saving is claimed here
+        # The store took something off by itself when the no-code cart was last read, and that reading is older than the
+        # code test: the tested total alone, with neither the old comparison nor the full "saves" amount (AOHi Future
+        # Starship: $99.96 with no code on 12-07, so "saves $23.80" off the $119 store price would overstate it).
+        if short:
+            return f"{money(after)} with code {cd['code']} (tested {date})"
+        return f"{money(after)} with code {cd['code']} {how} (tested in {p['brand']}'s cart {date}), sold and shipped by {p['brand']}"
     if base is not None and base < p["price"] - 0.005:   # the store takes something off by itself (automatic or spend-tier discount)
         extra = round(base - after, 2)
         if extra <= 0:
