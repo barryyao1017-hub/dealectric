@@ -1,4 +1,4 @@
-Store check 2026-12-24: 1999 products read, 238 record changes; cart checks 534 accepted, 18 refused, 11 unanswered; 2 codes retired; 0 pages reread and edited, 1336 waiting.
+Store check 2026-12-24: 1999 products read, 238 record changes; cart checks 534 accepted, 18 refused, 11 unanswered; 2 codes retired; 1112 pages reread and edited, 1 waiting.
 
 # Store check 2026-12-24: what the stores answered
 
@@ -258,6 +258,6 @@ Publish build (changes made outside this run, queued for the next page step): fa
   - CHECK westinghouse-igen160s: the store page could not be read today
   - RETIRED IMALENT DZYJ10YHM: the store's cart refused it on every product in the 2026-12-24 check and again on 2026-12-25 JST; second refusal running (last passed 2026-12-20)
   - RETIRED UGREEN UL35027: the store's cart refused it on every product in the 2026-12-24 check and again on 2026-12-25 JST; second refusal running (last passed 2026-12-20)
-Pages: 0 edited, 1 failed, 1336 over the cap, 1336 waiting.
+Pages: 1112 edited, 1 failed, 0 over the cap, 1 waiting.
 
 Record, alternative and page detail: growth/stock/2026-12-24/CHANGES.md

@@ -143,13 +143,13 @@ BUYBOX = {
     # W3-allpowers-s2000-pro-sp037-solar-kit-L1, 2026-10-29. Dossier: growth/focus/allpowers-s2000-pro-sp037-solar-kit/dossier.md
     # The two-item route (station + panel with BULKRATE) is cheaper than the kit; both items link through our own /go/.
     "allpowers-s2000-pro-sp037-solar-kit": {
-        "headline": "The kit ships now from ALLPOWERS's US store (read 2026-12-20). 2,400 W from a 13 kg station plus a 400 W panel for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
+        "headline": "ALLPOWERS's US store says the kit's 400 W SP037 panel \"dispatches from Dec 31, 2026\" (read 2026-12-25). 2,400 W from a 13 kg station plus a 400 W panel for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
         "proof": [
             "<strong>2,400 W from a 13 kg station</strong>: the most inverter per dollar of the solar generator kits near "
             "$1,000 we checked on 2026-10-29 ($0.36 per continuous watt as two items with BULKRATE).",
             "<strong>$857.07 as two items with BULKRATE</strong>: the <a href=\"https://dealectric.com/go/allpowers-s2000-pro-1451wh\" rel=\"sponsored nofollow noopener\">S2000 Pro</a> "
             "and the <a href=\"https://dealectric.com/go/allpowers-sp037-400w-solar-panel\" rel=\"sponsored nofollow noopener\">SP037 panel</a> added to "
-            "ALLPOWERS' cart separately (our cart test 2026-10-29; code ends 2026-11-15), $9.63 less than the kit with {code}.",
+            "ALLPOWERS' cart separately (our cart test 2026-10-29; code ends 2026-11-15), $9.63 less than the kit with {code}. The kit's 400 W SP037 panel \"dispatches from Dec 31, 2026\" (read 2026-12-25).",
             "<strong>One 400 W panel refills it in about 5–6 hours</strong> of good sun; two in series take about 3 on units "
             "made after mid-2024 (our estimates).",
         ],
@@ -159,7 +159,7 @@ BUYBOX = {
         "pick": [
             "You need 2,400 W from a station one person can lift: a microwave, kettle, saw or sump pump.",
             "You'll use it occasionally (camping, outages), not daily.",
-            "Buyers who want 400 W of solar in a kit that ships now from ALLPOWERS's US store (read 2026-12-20).",
+            "Buyers who can wait for the kit's 400 W SP037 panel, which ALLPOWERS says \"dispatches from Dec 31, 2026\" (read 2026-12-25).",
         ],
         "skip": [
             "The station mostly stays put (home backup, a van, a cabin): ALLPOWERS' R2500 V2 + SP037 ($852.62 as two items "
