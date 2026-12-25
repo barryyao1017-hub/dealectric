@@ -62,12 +62,121 @@ def earned_c(days: list[dict]) -> tuple[float, float]:
     """North Star money in cents: network commission on credited orders, and Amazon Associates earnings."""
     return tot(days, "commission_c"), sum(100 * float((d.get("amazon") or {}).get("earnings") or 0) for d in days)
 
+QUIET_MIN, QUIET_RUN, QUIET_DAYS = 3, 10, 7   # 3+ code orders inside 10 days, then none for 7: one prompt per quiet spell
+
+
+def _bkey(s: str) -> str:
+    return "".join(ch for ch in (s or "").lower() if ch.isalnum())
+
+
+def own_codes(day: str) -> dict[str, list[dict]]:
+    """Live Dealectric-only codes by brand: the codes a no-click order can have been credited through."""
+    out = collections.defaultdict(list)
+    for c in D.coupons():
+        if c.get("exclusive") and c.get("publish") and c.get("result") == "works" and not (c.get("expires") and c["expires"] < day):
+            out[_bkey(c["brand"])].append(c)
+    return out
+
+
+def code_covers(c: dict, slug: str, prods: dict) -> bool:
+    """Whether our pages show the code on this product: the scope the build and the cart tests use (slugs, categories,
+    excluded in src/coupons.json)."""
+    if c.get("slugs") and slug not in c["slugs"]:
+        return False
+    if c.get("categories") and prods.get(slug, {}).get("category") not in c["categories"]:
+        return False
+    return slug not in {x["slug"] if isinstance(x, dict) else x for x in c.get("excluded") or []}
+
+
+def _code_orders(day: dict) -> list[dict]:
+    return [s for s in day.get("sales", []) if s.get("code_only") and s.get("platform") == "no click"]
+
+
+def scope_flags(trend: dict, y: str, prods: dict) -> list[str]:
+    """A no-click order (so credited through our code) whose matched product, or one of its candidates, our pages show
+    without the code: the cart took the code where we say it does not apply (GL.iNet 12-09, 12-22, 12-23)."""
+    codes, hits = own_codes(y), collections.OrderedDict()
+    for s in _code_orders(trend.get(y, {})):
+        mine = codes.get(_bkey(s["advertiser"]))
+        if not mine or not s.get("product"):
+            continue
+        fits = [x for x in dict.fromkeys([s["product"]] + list(s.get("candidates") or [])) if x in prods]
+        outside = [x for x in fits if not any(code_covers(c, x, prods) for c in mine)]
+        if outside:   # weaker when the amount also fits a product that does carry the code: say so
+            also = [x for x in fits if x not in outside]
+            hits.setdefault((s["advertiser"], " or ".join(outside) + (f" (the amount also fits {', '.join(also)}, which "
+                                                                       f"carries the code)" if also else "")), []).append(s)
+    out = []
+    for (brand, names), ss in hits.items():
+        c = codes[_bkey(brand)][0]
+        n = len(c.get("slugs") or [])
+        on = (f"{n} named product{'s' * (n != 1)}" if n else "categories " + ", ".join(c["categories"]) if c.get("categories")
+              else "every product but the excluded ones")
+        out.append(f"code order outside the code's scope: {brand} {names}, {len(ss)} no-click order{'s' * (len(ss) != 1)} "
+                   f"({', '.join(sorted({s['method'] for s in ss}))}); code {c['code']} is on {on} on our pages, narrower than "
+                   f"what the cart accepted: cart-test it on this product and widen the scope")
+    return out
+
+
+def quiet_flags(trend: dict, y: str, since: str) -> list[str]:
+    """A brand with a live Dealectric-only code whose code orders came in a run (3+ inside 10 days) and then stopped for
+    7 days. It fires on the day the spell reaches 7 days, or in the first update after it when updates were missed
+    (`since` = the day of the update before this one), so once per spell and with no state of its own."""
+    out = []
+    for bkey, mine in own_codes(y).items():
+        per_day = {d: n for d in trend if d <= y and (n := sum(1 for s in _code_orders(trend[d]) if _bkey(s["advertiser"]) == bkey))}
+        if not per_day:
+            continue
+        last = max(per_day)
+        if not since < D.day_add(last, QUIET_DAYS) <= y:
+            continue
+        lo = D.day_add(last, -(QUIET_RUN - 1))
+        n = sum(v for d, v in per_day.items() if d >= lo)
+        if n < QUIET_MIN:
+            continue
+        c = mine[0]
+        passed = max((t["date"] for t in c.get("tests") or [] if isinstance(t, dict) and (t.get("discount") or 0) > 0), default=None)
+        gap = (dt.date.fromisoformat(y) - dt.date.fromisoformat(last)).days
+        out.append(f"code brand gone quiet: {c['brand']} {n} code-credited orders {min(d for d in per_day if d >= lo)}..{last}, "
+                   f"none in the {gap} days since; code {c['code']} last passed a cart test {passed or 'never'}. A prompt to check, "
+                   f"not a verdict (gaps this long also happen by chance at this volume): the code's cart state, the store's "
+                   f"price / stock / URL moves since {last}, its delivery promise against the next holiday, and the network's "
+                   f"transaction list (pending and declined)")
+    return out
+
+
+def last_update_before(y: str) -> str | None:
+    days = sorted(p.stem for p in (D.LEARN / "daily").glob("20??-??-??.md") if p.stem < y)
+    return days[-1] if days else None
+
+
+def missing_flags(y: str, prev: str | None) -> list[str]:
+    """Pacific days between the last written update and this one with no daily/<day>.md, so a gap is never silent."""
+    gone = []
+    d = D.day_add(prev, 1) if prev else y
+    while d < y:
+        gone.append(d)
+        d = D.day_add(d, 1)
+    if not gone:
+        return []
+    return [f"daily update missing: no growth/learnings/daily file for {', '.join(gone) if len(gone) <= 5 else f'{gone[0]}..{gone[-1]}'} "
+            f"({len(gone)} day{'s' * (len(gone) != 1)}; the last update before this one is {prev}): the routine did not run or did "
+            f"not finish; find out why, and read this update's flags as covering those days too"]
+
+
+def code_flags(trend: dict, y: str, prods: dict | None = None) -> list[str]:
+    """The flags that need no D1 read (so they replay on trend.jsonl: daily.py --replay-flags N)."""
+    prev = last_update_before(y)
+    if prods is None:
+        prods = D.catalog()["products"]
+    return missing_flags(y, prev) + scope_flags(trend, y, prods) + quiet_flags(trend, y, prev or D.day_add(y, -1))
+
 
 def flags(trend: dict, y: str, errors: list) -> list[str]:
     out = []
     yd = trend.get(y)
-    if not yd:
-        return [f"no data recorded for {y}"]
+    if not yd:   # still say which updates are missing: a gap is never silent
+        return [f"no data recorded for {y}"] + missing_flags(y, last_update_before(y))
     hist = window(trend, D.day_add(y, -1), 59)
     seen_products = {s["product"] for d in hist for s in d["sales"] if s["product"]}
     for s in yd["sales"]:
@@ -92,6 +201,10 @@ def flags(trend: dict, y: str, errors: list) -> list[str]:
     for b, v in b7.items():
         if v.get("clicks", 0) >= 10 and not b14[b].get("sales"):
             out.append(f"clicks without sales: {b} {v['clicks']} clicks in 7 days, no sale in 14")
+    try:
+        out += code_flags(trend, y)
+    except Exception as e:  # noqa: BLE001
+        out.append(f"data error: code flags not computed ({e})")
     if not yd.get("amazon"):
         out.append("Amazon: no amazon_daily row for yesterday (read failed or Amazon not posted yet)")
     out += [f"data error: {e}" for e in errors]
@@ -193,7 +306,16 @@ def main() -> int:
     ap.add_argument("--no-amazon", action="store_true")
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--no-canary", action="store_true", help="skip the citation canary (about 10 minutes of Codex CLI searches)")
+    ap.add_argument("--replay-flags", type=int, metavar="N", help="print the code and missing-update flags for the last N "
+                    "recorded days from trend.jsonl as it stands, then stop (no D1, no browser, nothing written)")
     a = ap.parse_args()
+    if a.replay_flags:
+        trend, prods = R.load_trend(), D.catalog()["products"]
+        for y in sorted(trend)[-a.replay_flags:]:
+            ran = (D.LEARN / "daily" / f"{y}.md").exists() or not last_update_before(y)
+            for f in code_flags(trend, y, prods):
+                print(f"{y}  {f}" + ("" if ran else "  [no update was written for this day: it would not have been seen]"))
+        return 0
     side = side_reads(a.no_amazon)          # Amazon first, so amazon_daily has yesterday before the record reads it
     canary_flag = None
     try:   # Barry 12-20: is OpenAI's search still finding our pages (tools/learnloop/citecanary.py)

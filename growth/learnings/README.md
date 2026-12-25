@@ -96,6 +96,27 @@ the app. Until `calibrate_until` in `canary/prompts.json` the first 10 prompts a
 (when no page flow run holds the chats); the review decides from those pairs whether the CLI's number can be trusted,
 and moves the canary to the app if not. Do not swap prompts or the pinned model casually: it resets the baseline.
 
+## Code and gap flags (`daily.py`, since 2026-12-25)
+
+Three flags in the daily update's "Flags" section, computed from `trend.jsonl`, `src/coupons.json` and the files in
+`daily/` alone (no D1, no state file). Replay them on history: `python3.12 tools/learnloop/daily.py --replay-flags 30`.
+
+- **code order outside the code's scope**: a no-click order (so credited through our code) whose matched product, or
+  one of its candidates, is outside the brand's Dealectric-only code as our pages show it (`slugs`, `categories`,
+  `excluded`). The cart took the code where we say it does not apply: cart-test the product and widen the scope. The
+  match is by amount, so the line says when the amount also fits a product that does carry the code. History:
+  GL.iNet 12-09, 12-22, 12-23; Birdfy, QIDI, 3DMakerpro and GardePro too.
+- **code brand gone quiet**: a brand with a live Dealectric-only code had 3 or more code-credited orders inside 10 days
+  and then none for 7. It fires once per quiet spell, on the day the spell reaches 7 days or in the first update after
+  it when updates were missed. It is a prompt to check, not a verdict: the code's cart state, the store's price, stock
+  and URL moves, its delivery promise against the next holiday, and the network's transaction list (pending and
+  declined). History: GardePro on 12-23 only; GL.iNet's 6-day gap 12-16..12-21 ended one day short of it. A network
+  that posts orders days late (CJ) can set it off early.
+- **daily update missing**: the Pacific days between the last written `daily/<day>.md` and this one that have no file
+  (12-19..12-21 would have shown in the 12-22 update). It can only speak in the next update that does run.
+
+The Code Tracker's code rows carry `days_since_order` beside `last_order` for the standing view.
+
 ## Files
 
 | File | What it is | Who writes it |
