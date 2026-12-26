@@ -20,6 +20,12 @@ Threads from the last 3 days (so a missed day is caught up) that are any of:
 - mail from a brand whose program we belong to (`src/links.json`) or one we asked (round 4 record:
   `growth/outreach/2026-11-28-code-asks/`).
 
+**Gmail's Spam folder** (since 2026-12-26): brand replies land there too (ANYKING's codes and AlorAir's offer on 12-26),
+and the Gmail connector only says that it left something out. Each run, list Spam's senders and subjects over IMAP,
+read-only (`mailsend._app_password()`, folder `[Gmail]/Spam`), and read only messages from a brand we wrote to. To
+answer one, `--reply-to` our own sent message in the thread with `--to <brand address>`: mailsend cannot see Spam.
+Moving mail out of Spam is Barry's.
+
 Skip: newsletters and promotions, sale alerts from our own Worker, Barry's `[wakeup]` notices, sign-in codes (agent-vault
 reads those itself), job or personal mail.
 
