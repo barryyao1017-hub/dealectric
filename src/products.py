@@ -17722,6 +17722,24 @@ PRODUCTS = [
  "ship_notes": ['AULA Keyboard usually dispatches orders in 1–3 business days. Processing can take up to 15 business days during holidays, promotions or peak periods. Read 2026-12-27.', 'After dispatch, AULA Keyboard estimates 7–14 business days for standard shipping and 1–5 business days for express where available. Read 2026-12-27.', 'US standard shipping excludes remote areas, territories including Puerto Rico and Guam, and APO/FPO military addresses. Read 2026-12-27.'],
  "caveats": ['The standard-edition manual gives 0.1–3.4 mm as the adjustment range. AULA’s specification page lists a 0.08 mm minimum.', 'Rapid Trigger and remapping are configured through AULA’s Standard Edition web driver. Hot-swap requires compatible magnetic switches.', 'AULA lists the assembled keyboard, USB-C cable, keycap and switch puller, two spare switches and manual. A wrist rest would be a separate purchase.']},
 
+{"slug": 'meike-85mm-f1-8-pro-nikon-z',
+ "brand": 'Meike',
+ "program": 'awin:meike',
+ "category": 'camera-lens',
+ "name": 'Meike 85mm F1.8 Pro Full Frame Auto Focus STM Lens, Nikon Z mount',
+ "model": '85mm F1.8 Pro (Nikon Z)',
+ "url": 'https://meikeglobal.com/products/8518proz?variant=47583186256100',
+ "price": 279.99,
+ "list_price": None,
+ "verified": '2026-12-27',
+ "specs": [('Mount and coverage', 'Nikon Z mirrorless, with full-frame FX coverage and a tighter field of view on DX bodies'), ('Focal length and angle of view', '85 mm prime. Diagonal view is 28° on full frame and 18.6° on APS-C.'), ('Aperture', 'f/1.8 to f/16, with 9 rounded blades'), ('US store price', '$279.99 USD. Code G8SR brought the lens subtotal to $252.00 on 2026-12-27.'), ('Autofocus', 'STM stepping motor with eye detection and tracking on supported bodies'), ('Lens controls', 'Clicked aperture ring with an A position for camera control, AF/MF switch, and electronic manual focus ring'), ('Close focus and magnification', '0.85 m (2.8 ft) minimum focus, with 0.11× maximum magnification'), ('Optics', '11 elements in 8 groups, including 2 ED, 3 high-refractive-index and 1 aspherical element'), ('Filter thread', '62 mm'), ('Size and weight', '76 mm diameter × 97 mm long, approximately 395 g in Nikon Z mount'), ('Firmware', 'USB-C port at the lens mount')],
+ "warranty": 'Meike lists a one-year warranty and offers exchanges for defects reported within seven days of delivery. Free repair excludes user-caused damage (store FAQ, read 2026-12-27).',
+ "returns": 'Return requests are due within seven days of delivery. Meike requires an unused item in its original packaging and proof of purchase. Approved returns go to Meike’s factory in China by DHL or FedEx, with a tracking number and parcel photo (refund policy, read 2026-12-27).',
+ "summary": 'The Meike 85mm F1.8 Pro is a full-frame Nikon Z portrait prime with STM autofocus and a clicked aperture ring. Its f/1.8 opening helps blur backgrounds, and it focuses down to 0.85 m at 0.11× magnification. In his Nikon Z stills test, Mike Prince reported quick, quiet autofocus and no visible change in framing as focus shifted.',
+ "fit": 'It suits Nikon Z portrait photographers who want to set aperture from the lens barrel. Shoppers who prefer camera-dial control can save $80 at the listed store prices with the Nikon Z Meike 85mm F1.8 SE Mark II, which also focuses closer at 0.65 m. For stepless aperture changes during video, the Viltrox AF 85mm F2 EVO is the first alternative, with switchable clicks, followed by the 7Artisans AF 85mm F1.8 for shoppers who want a stepless ring and an f/1.8 maximum aperture.',
+ "ship_notes": ['This variant ships from Meike’s US warehouse. Shipping charges are calculated at checkout (read 2026-12-27).'],
+ "caveats": ['Eye detection and tracking depend on the camera body. Linear manual focus follows the camera’s settings.', 'Stabilization relies on the camera’s in-body system. Meike specifies a dust- and moisture-resistant seal at the lens mount.', 'Mike Prince’s Nikon Z review box contained the lens, hood and both caps. A carrying pouch or case is a separate purchase.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
