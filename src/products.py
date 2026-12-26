@@ -17848,6 +17848,24 @@ PRODUCTS = [
  "ship_notes": ['Lumintop’s general policy lists dispatch within 3–5 business days after payment verification. Orders shipped from China usually take another 12–25 days to reach most destinations. Policy read 2026-12-27.', 'Lumintop lists the Black Cat in its U.S. warehouse collection and says it prioritizes local fulfillment when stock is available. Read 2026-12-27.'],
  "caveats": ['Turbo steps down after 30 seconds to limit heat. Lumintop’s High runtime is cumulative because of thermal step-down.', 'The IPX4 rating covers splashes only.', 'The USB charging cable is included. A wall adapter is sold separately.']},
 
+{"slug": 'timeusb-12v-200ah-plus-lifepo4-2-pack',
+ "brand": 'Timeusb',
+ "program": 'goaffpro:timeusb',
+ "category": 'lithium-battery',
+ "name": 'Timeusb 12V 200Ah Plus LiFePO4 Solar Battery (2 Pack)',
+ "model": 'A160 2 Pack, T12V200-200-Plus-8-A160-pack2',
+ "url": 'https://www.timeusbpower.com/products/12v-200ah-plus-lifepo4-battery?variant=43441678254301',
+ "price": 673.18,
+ "list_price": 1399.99,
+ "verified": '2026-12-27',
+ "specs": [('Price', '$673.18 for two new batteries, or $336.59 per battery in the pack'), ('Powers', 'RV house systems, off-grid solar storage and home backup'), ('System voltage', '12 V class, 12.8 V nominal per battery'), ('Nominal capacity', '200 Ah and 2,560 Wh per battery, 5.12 kWh for the pair'), ('Continuous discharge', '200 A maximum per battery, rated at 2,560 W continuous output'), ('Charging', '14.4 V ± 0.2 V CC/CV, with 40 A recommended per battery'), ('Operating temperatures', '32–122°F for charging and −4–140°F for discharging'), ('Case and weight', '21 × 8.2 × 8.5 in (L × W × H) and about 45.59 lb per battery'), ('Bank expansion', 'Up to four matching batteries in series or parallel, or 16 in a 4P4S bank'), ('In the box', 'Two batteries. Timeusb lists a quick-start guide, a manual, two M8 terminal bolts, two plastic nut caps and two flat washers per battery.')],
+ "warranty": 'Timeusb’s five-year limited warranty covers defects in materials and workmanship for the original buyer. Battery-cell coverage requires a full charge within seven days of purchase and at least once every three months. Policy read 2026-12-27.',
+ "returns": 'Timeusb accepts direct-store returns within 30 days of delivery and requires return authorization. It pays return shipping for defective products, delayed shipments or damaged packages. For other returns, it deducts return shipping from the refund. Policy read 2026-12-27.',
+ "summary": 'The Timeusb A160 two-pack provides 5.12 kWh of nominal storage for $673.18, about $131.48 per nominal kWh. Each battery supplies up to 200 A continuously and needs room for a 21 × 8.2 × 8.5 in case.',
+ "fit": 'The pair suits RV and off-grid solar owners who have room for two cases and can keep the batteries at or above 32°F while charging. For a bay with less length or width and room for a 9.4-in-tall case, the WattCycle 12V 200Ah Plus measures 19.0 × 6.6 × 9.4 in per battery and has an automatic 32°F charge cutoff.',
+ "ship_notes": ['The listing advertises free shipping in 2–5 days. Timeusb’s shipping policy specifies one weekday for handling, 2–5 weekdays in transit and normally 3–8 working days from order to delivery. Read 2026-12-27.', 'Timeusb ships to the lower 48 states. Alaska, Hawaii and Puerto Rico are outside its delivery area. Read 2026-12-27.', 'The single battery, four-pack and both charger bundles are sold out. Read 2026-12-27.'],
+ "caveats": ['A LiFePO4 charger is sold separately.', 'Timeusb excludes engine starting, water pumps, electric jacks, electric stackers and lifts, and pool vacuums.', 'Timeusb gives different trolling-motor thrust ranges on the same listing. The overview says 70–100 lb and the product FAQ says 30–70 lb.', 'Timeusb specifies matching batteries bought within one month of one another for series or parallel connections.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
