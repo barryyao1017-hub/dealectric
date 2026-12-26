@@ -212,7 +212,7 @@ const PLATFORM_HOSTS = [
   [/(^|\.)youtube\.com$|^youtu\.be$/, "youtube"], [/(^|\.)reddit\.com$/, "reddit"], [/(^|\.)facebook\.com$|(^|\.)instagram\.com$/, "meta"],
 ];
 function platformOf(tag, referrer) {
-  const t = (tag || "").toLowerCase().replace(/^ref:/, "");
+  const t = (tag || "").toLowerCase().replace(/^ref:/, "").replace(/[.,;:)]+$/, "");   // "muse." from a link copied with its full stop
   if (t) {
     if (t.startsWith("chatgpt")) return "chatgpt";
     // "muse" is Meta's assistant (its tag, or a page opened from meta.ai / muse.ai); "meta" is a link opened inside
@@ -305,8 +305,10 @@ async function logPageview(url, request, status, tag, env) {
 // characters long. Assistants shorten long ids (ChatGPT wrote /go/allpowers-sp037-400w for
 // allpowers-sp037-400w-solar-panel in 4 loop-3 answers, a dead link until 2026-10-25); a prefix shared by two offers
 // stays a 404 so a shopper is never sent to the wrong product. growth/evals/evallib.py resolve_go_slug is the same rule.
+// Punctuation after the id is dropped (2026-12-26): our pages write "Buy: https://dealectric.com/go/<id>." at the end of
+// a sentence, and Meta's crawler requested 136 such links with the full stop in a week, each a 404.
 function resolveSlug(requested) {
-  const s = (requested || "").toLowerCase();
+  const s = (requested || "").toLowerCase().replace(/[^a-z0-9-]+$/, "");
   if (LINKS[s]) return s;
   if (s.length < 8) return null;
   const hits = Object.keys(LINKS).filter((k) => k.startsWith(s));

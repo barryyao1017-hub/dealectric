@@ -279,7 +279,7 @@ def resolve_go_slug(slug: str, offers) -> str | None:
     """The offer a /go/<slug> link reaches, by the Worker's rule (worker/src/index.js resolveSlug, 2026-10-25): the
     exact id, else the one id that starts with the slug when it is at least 8 characters (ChatGPT shortened
     allpowers-sp037-400w-solar-panel to allpowers-sp037-400w in 4 phase-3 answers; that link 404ed until then)."""
-    s = (slug or "").lower()
+    s = (slug or "").lower().rstrip(".,;:)!?'\"")   # the Worker drops punctuation after the id (2026-12-26)
     if s in offers:
         return s
     if len(s) >= 8:
