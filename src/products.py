@@ -17884,6 +17884,24 @@ PRODUCTS = [
  "ship_notes": ['Timeusb showed two 2 Packs left on 2026-12-27. The 1 Pack, 4 Pack and both charger bundles were sold out.', 'Timeusb ships free to the contiguous 48 states. Its US policy lists one weekday for handling, two to five weekdays in transit and a typical total of three to eight working days from order. Read 2026-12-27.', 'Timeusb says items in the same order may ship separately when stocked at different warehouses. Read 2026-12-27.'],
  "caveats": ['A compatible LiFePO₄ charger is sold separately. Timeusb specifies charging at 32°F or warmer and lists a discharge range of −4°F to 140°F.', 'Timeusb rules out engine starting, water pumps, electric jacks, electric lifts and pool vacuums.', 'Timeusb gives two different trolling-motor thrust ranges. The listing description and store FAQ say 70–100 lb, while the product FAQ says 30–70 lb. Trolling-motor buyers should check their specific motor with Timeusb before ordering.']},
 
+{"slug": 'timeusb-14-6v-40a-fast-charging-lifepo4-battery-charger',
+ "brand": 'Timeusb',
+ "program": 'goaffpro:timeusb',
+ "category": 'lithium-battery',
+ "name": 'Timeusb 14.6V 40A Fast Charging LiFePO4 Battery Charger with Handle',
+ "model": 'T12V40A-BCHA-H-Y',
+ "url": 'https://www.timeusbpower.com/products/timeusb-14-6v-40a-fast-charging-lifepo4-battery-charger?variant=46397081321693',
+ "price": 164.99,
+ "list_price": 289.99,
+ "verified": '2026-12-27',
+ "specs": [('Price', '$164.99 for one new charger from Timeusb US, with a $289.99 compare-at price'), ('Battery fit', '12 V-class LiFePO4 batteries whose maker permits charging at 14.6 V and 40 A'), ('Charge output', '14.6 V DC, 40 A'), ('AC input', '100–240 V AC, 50–60 Hz, 10 A maximum input current'), ('Charging profile', 'Pre-charge, constant current, then constant voltage, with automatic shutoff at full charge'), ('Battery activation', 'Lithium battery activation mode'), ('Battery connection', '50 A Anderson connector and M8 terminals'), ('Mounting and weight', 'Carry handle, fixed mounting holes, and approximately 6.17 lb'), ('Charger operating temperature', '−4°F to 104°F'), ('In the box', 'Charger, user manual, 1.2 m AC cord, 1.2 m DC output cable, 50 A Anderson connector, and mounting screws')],
+ "warranty": 'Two years from the original purchase date for defects in materials or workmanship. Timeusb directs US store buyers to its warranty registration form. Read 2026-12-27.',
+ "returns": 'Direct store orders have a 30-day return window from delivery and require return authorization. Timeusb covers return shipping for defects, delayed shipping, or damaged packages. For other returns, it deducts return shipping and handling from the refund. A restocking fee applies if the item comes back in altered condition. Read 2026-12-27.',
+ "summary": 'This AC-powered charger delivers 14.6 V DC at up to 40 A to compatible 12 V-class LiFePO4 batteries. Its carry handle and mounting holes let it move between charging locations or stay bolted in place.',
+ "fit": 'It suits shoppers who have AC power and a 12 V-class LiFePO4 battery whose maker permits both 14.6 V and 40 A charging. A battery with a lower charge-current limit needs a lower-current charger. Shoppers setting up a 24 V trolling motor who need both a battery and a charger can choose the Redodo 24 V 50 Ah Bluetooth bundle with its 29.2 V, 20 A charger.',
+ "ship_notes": ['Free standard shipping is limited to the lower 48 states. Timeusb excludes Alaska, Hawaii, and Puerto Rico. Read 2026-12-27.', 'Timeusb lists one weekday for handling and 2–5 weekdays in transit, usually by UPS Ground. Its shipping policy gives a typical total of 3–8 working days from order. Read 2026-12-27.', 'Multi-item orders can arrive in separate parcels if items ship from different warehouses. Read 2026-12-27.'],
+ "caveats": ['The battery is sold separately.', "The −4°F figure is the charger's ambient operating limit. The battery maker sets the minimum temperature for charging the cells."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
