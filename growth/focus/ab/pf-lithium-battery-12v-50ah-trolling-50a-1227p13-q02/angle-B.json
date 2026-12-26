@@ -1,0 +1,357 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states that the 50 Ah Monster Marine Hyena Bluetooth gives a 50 A motor 50 A of continuous current headroom while weighing just 0.23 lb more than the Redodo Bluetooth and carrying the same 640 Wh nominal.",
+ "standout": 3,
+ "standout_why": "The cited Redodo page gives about one hour at full draw, and the cited LiTime and Redodo pages both rate their batteries at 50 A continuous and 60 A for 30 minutes. The top Timeusb result shows the same current limits. The Epoch specification sheet already budgets 512 Wh for runtime. The new finding is a specific, comparably light 50 Ah battery that delivers the 100 A continuous rating the saved answer suggested. Compared on 2026-12-27 against https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234, https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth?_pos=19&_sid=003c4121a&_ss=r&variant=45466251428060, https://www.timeusbpower.com/collections/lithium-batteries/products/timeusb-12v-50ah-lithium-trolling-motor-battery and https://manuals.plus/m/4ccb9c9147cb7cdd881ecb65608df9d30e8550872769e4239b54f85abe3239e4.pdf.",
+ "decides": "For a compatible 12 V motor drawing up to 50 A by itself, Timeusb is the lightest and has the lowest U.S. maker-store price of the three trolling models rated for 60 A for 30 minutes. Redodo is the lower-priced Bluetooth choice of those three. If simultaneous loads take the battery above 50 A for sustained periods, the Hyena Bluetooth is the stronger compact pick on its maker's rating. Its extra current capacity leaves the modeled 48-minute runtime at a steady 50 A unchanged. Prices and specifications were read on 2026-12-27 and are sourced below.",
+ "candidates": [
+  "Timeusb 12V 50Ah Trolling Motor",
+  "Redodo 12V 50Ah Bluetooth Trolling Motor",
+  "LiTime 12V 50Ah TM Bluetooth",
+  "Power Queen 12V 50Ah Classic",
+  "Power Queen 12V 50Ah Smart",
+  "Epoch 12V 50Ah Essential 1250A-ES",
+  "Monster Marine Hyena MML-CW1250",
+  "Monster Marine Hyena Bluetooth MML-CW1250B",
+  "Astro Lithium 12V 50Ah Dual Purpose"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Motor breakpoint",
+   "value": "50 A maximum at 12 V",
+   "source": "https://minnkota.johnsonoutdoors.com/us/shop/freshwater-trolling-motors/endura-max/1352156m",
+   "source_title": "Endura Max 55 lb. Thrust, 42-inch Shaft",
+   "read": "2026-12-27",
+   "note": "Minn Kota's published maximum draw for the Endura Max 55 establishes the 50 A battery screening threshold."
+  },
+  {
+   "product": "general",
+   "label": "Motor maker's lithium guidance",
+   "value": "85% speed or lower on motors designed for flooded lead-acid batteries",
+   "source": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/6477037780631-Lithium-Battery-Selection-and-Recommendations",
+   "source_title": "Lithium Battery Selection and Recommendations",
+   "read": "2026-12-27",
+   "note": "Minn Kota asks buyers to match the battery's continuous current rating to the motor's maximum draw and gives this speed guidance for motors designed for flooded lead-acid. The runtime calculation uses a stated current draw rather than a throttle setting."
+  },
+  {
+   "product": "general",
+   "label": "Planning energy for every candidate",
+   "value": "512 Wh with a 20% reserve",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "12.8 V × 50 Ah × 0.80 = 512 Wh. Epoch publishes this planning allowance for its battery. The same reserve is a comparison assumption for the other candidates."
+  },
+  {
+   "product": "general",
+   "label": "Modeled runtime at steady 50 A for every candidate",
+   "value": "0.80 h, or 48 min",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "50 Ah × 0.80 ÷ 50 A = 0.80 h. Assumes a fully charged pack, a direct DC load with no inverter or accessories, and no early cutoff. Voltage sag or a motor or battery cutoff can shorten actual runtime."
+  },
+  {
+   "product": "general",
+   "label": "Modeled elapsed runtime at 50% duty for every candidate",
+   "value": "1.60 h, or 96 min",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "50 Ah × 0.80 ÷ (50 A × 0.50) = 1.60 h. The scenario is 50 A for half the elapsed time and 0 A for the other half, with the same reserve and cutoff assumptions as the steady-load estimate."
+  },
+  {
+   "product": "Timeusb 12V 50Ah Trolling Motor",
+   "label": "Continuous headroom at 50 A",
+   "value": "0 A",
+   "source": "https://www.timeusbpower.com/collections/lithium-batteries/products/timeusb-12v-50ah-lithium-trolling-motor-battery",
+   "source_title": "Timeusb 12V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection",
+   "read": "2026-12-27",
+   "note": "50 A rated continuous − 50 A motor draw = 0 A. Timeusb separately specifies 60 A for 30 minutes and 250 A for one second."
+  },
+  {
+   "product": "Timeusb 12V 50Ah Trolling Motor",
+   "label": "Nominal energy per pound",
+   "value": "58.18 Wh/lb",
+   "source": "https://www.timeusbpower.com/collections/lithium-batteries/products/timeusb-12v-50ah-lithium-trolling-motor-battery",
+   "source_title": "Timeusb 12V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 11 lb = 58.18 Wh/lb using Timeusb's specifications."
+  },
+  {
+   "product": "Timeusb 12V 50Ah Trolling Motor",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.332/Wh",
+   "source": "https://www.timeusbpower.com/collections/lithium-batteries/products/timeusb-12v-50ah-lithium-trolling-motor-battery",
+   "source_title": "Timeusb 12V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection",
+   "read": "2026-12-27",
+   "note": "$169.99 ÷ 512 Wh = $0.332/Wh. Available 1 Pack, variant 45887074304221, SKU T12V50-50-TM-4-A38. Price before code and tax."
+  },
+  {
+   "product": "Redodo 12V 50Ah Bluetooth Trolling Motor",
+   "label": "Continuous headroom at 50 A",
+   "value": "0 A",
+   "source": "https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234",
+   "source_title": "Redodo 12V 50Ah Bluetooth Battery for Trolling Motors",
+   "read": "2026-12-27",
+   "note": "50 A rated continuous − 50 A motor draw = 0 A. Redodo separately specifies 60 A for 30 minutes and 250 A for one second."
+  },
+  {
+   "product": "Redodo 12V 50Ah Bluetooth Trolling Motor",
+   "label": "Nominal energy per pound",
+   "value": "56.79 Wh/lb",
+   "source": "https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234",
+   "source_title": "Redodo 12V 50Ah Bluetooth Battery for Trolling Motors",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 11.27 lb = 56.79 Wh/lb using Redodo's spec table."
+  },
+  {
+   "product": "Redodo 12V 50Ah Bluetooth Trolling Motor",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.352/Wh",
+   "source": "https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234",
+   "source_title": "Redodo 12V 50Ah Bluetooth Battery for Trolling Motors",
+   "read": "2026-12-27",
+   "note": "$179.99 ÷ 512 Wh = $0.352/Wh. In-stock single battery, variant 41413734662234, before code and tax. Dealectric slug redodo-12v-50ah-bluetooth-trolling-motor-battery."
+  },
+  {
+   "product": "LiTime 12V 50Ah TM Bluetooth",
+   "label": "Continuous headroom at 50 A",
+   "value": "0 A",
+   "source": "https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth?_pos=19&_sid=003c4121a&_ss=r&variant=45466251428060",
+   "source_title": "LiTime 12V 50Ah Lithium Trolling Motor Battery with Bluetooth",
+   "read": "2026-12-27",
+   "note": "50 A rated continuous − 50 A motor draw = 0 A. LiTime separately specifies 60 A for 30 minutes and 250 A for one second."
+  },
+  {
+   "product": "LiTime 12V 50Ah TM Bluetooth",
+   "label": "Nominal energy per pound",
+   "value": "56.79 Wh/lb",
+   "source": "https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth?_pos=19&_sid=003c4121a&_ss=r&variant=45466251428060",
+   "source_title": "LiTime 12V 50Ah Lithium Trolling Motor Battery with Bluetooth",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 11.27 lb = 56.79 Wh/lb using the U.S. retail variant's spec table. LiTime Solutions separately publishes 11.13 lb on its wholesale page at https://litimesolutions.com/products/litime-12v-50ah-lithium-bluetooth-battery-for-trolling-motor, read 2026-12-27."
+  },
+  {
+   "product": "LiTime 12V 50Ah TM Bluetooth",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.469/Wh",
+   "source": "https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth?_pos=19&_sid=003c4121a&_ss=r&variant=45466251428060",
+   "source_title": "LiTime 12V 50Ah Lithium Trolling Motor Battery with Bluetooth",
+   "read": "2026-12-27",
+   "note": "$239.99 ÷ 512 Wh = $0.469/Wh. Available single battery, variant 45466251428060, before code and tax."
+  },
+  {
+   "product": "Power Queen 12V 50Ah Classic",
+   "label": "Continuous headroom at 50 A",
+   "value": "0 A",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-50ah-lifepo4-battery?variant=43294711054381",
+   "source_title": "Power Queen 12V 50Ah Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "50 A rated continuous − 50 A motor draw = 0 A. Power Queen specifies 100 A for five seconds and favors 100 Ah on 40–55 lb motors in its sizing guide at https://ipowerqueen.com/blogs/guide/what-size-lithium-battery-for-12v-trolling-motor, read 2026-12-27."
+  },
+  {
+   "product": "Power Queen 12V 50Ah Classic",
+   "label": "Nominal energy per pound",
+   "value": "55.32 Wh/lb",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-50ah-lifepo4-battery?variant=43294711054381",
+   "source_title": "Power Queen 12V 50Ah Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 11.57 lb = 55.32 Wh/lb using Power Queen's spec table."
+  },
+  {
+   "product": "Power Queen 12V 50Ah Classic",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.308/Wh",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-50ah-lifepo4-battery?variant=43294711054381",
+   "source_title": "Power Queen 12V 50Ah Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "$157.49 ÷ 512 Wh = $0.308/Wh for the 1-Pack before code and tax. Lowest posted cost per planning Wh in this comparison."
+  },
+  {
+   "product": "Power Queen 12V 50Ah Smart",
+   "label": "Continuous headroom at 50 A",
+   "value": "0 A",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-50ah-samrt-deep-cycle-lithium-battery",
+   "source_title": "Power Queen 12V 50Ah Smart Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "50 A rated continuous − 50 A motor draw = 0 A. The Smart model's spec table gives 100 A for five seconds."
+  },
+  {
+   "product": "Power Queen 12V 50Ah Smart",
+   "label": "Nominal energy per pound",
+   "value": "57.50 Wh/lb",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-50ah-samrt-deep-cycle-lithium-battery",
+   "source_title": "Power Queen 12V 50Ah Smart Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 11.13 lb = 57.50 Wh/lb using Power Queen's spec table."
+  },
+  {
+   "product": "Power Queen 12V 50Ah Smart",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.345/Wh",
+   "source": "https://ipowerqueen.com/products/power-queen-12v-50ah-samrt-deep-cycle-lithium-battery",
+   "source_title": "Power Queen 12V 50Ah Smart Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "$176.39 ÷ 512 Wh = $0.345/Wh for the 1-Pack before code and tax."
+  },
+  {
+   "product": "Epoch 12V 50Ah Essential 1250A-ES",
+   "label": "Continuous headroom at 50 A",
+   "value": "0 A",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "50 A rated continuous − 50 A motor draw = 0 A. Epoch specifies a 170 A startup peak for up to three seconds."
+  },
+  {
+   "product": "Epoch 12V 50Ah Essential 1250A-ES",
+   "label": "Nominal energy per pound",
+   "value": "44.76 Wh/lb",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 14.3 lb = 44.76 Wh/lb using Epoch's specifications."
+  },
+  {
+   "product": "Epoch 12V 50Ah Essential 1250A-ES",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.584/Wh",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "$299.00 ÷ 512 Wh = $0.584/Wh for one in-stock 1250A-ES before tax."
+  },
+  {
+   "product": "Monster Marine Hyena MML-CW1250",
+   "label": "Continuous headroom at 50 A",
+   "value": "10 A",
+   "source": "https://www.monstermarinelithium.com/collections/batteries-12v-batteries/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-mml-cw1250",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena MML-CW1250",
+   "read": "2026-12-27",
+   "note": "60 A rated continuous − 50 A motor draw = 10 A. This is the maker's rating for the SKU without the B suffix."
+  },
+  {
+   "product": "Monster Marine Hyena MML-CW1250",
+   "label": "Nominal energy per pound",
+   "value": "45.71 Wh/lb",
+   "source": "https://www.monstermarinelithium.com/collections/batteries-12v-batteries/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-mml-cw1250",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena MML-CW1250",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 14 lb = 45.71 Wh/lb using the maker's current spec table. Eco Emperor lists 11.5 lb at https://ecoemperor.com/products/monster-marine-lithium-12v-50ah-battery-mml-cw1250, read 2026-12-27."
+  },
+  {
+   "product": "Monster Marine Hyena MML-CW1250",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.635/Wh",
+   "source": "https://www.monstermarinelithium.com/collections/batteries-12v-batteries/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-mml-cw1250",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena MML-CW1250",
+   "read": "2026-12-27",
+   "note": "$325.00 ÷ 512 Wh = $0.635/Wh for one battery before tax. The maker displayed an order button."
+  },
+  {
+   "product": "Monster Marine Hyena Bluetooth MML-CW1250B",
+   "label": "Continuous headroom at 50 A",
+   "value": "50 A",
+   "source": "https://www.monstermarinelithium.com/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-bluetooth-mml-cw1250b",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena Bluetooth MML-CW1250B",
+   "read": "2026-12-27",
+   "note": "100 A rated continuous − 50 A motor draw = 50 A. JigShack lists the same 100 A continuous rating for this exact SKU at https://jigshackoutdoors.com/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-bluetooth-mml-cw1250b, read 2026-12-27."
+  },
+  {
+   "product": "Monster Marine Hyena Bluetooth MML-CW1250B",
+   "label": "Nominal energy per pound",
+   "value": "55.65 Wh/lb",
+   "source": "https://www.monstermarinelithium.com/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-bluetooth-mml-cw1250b",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena Bluetooth MML-CW1250B",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 11.5 lb = 55.65 Wh/lb using the maker's specifications."
+  },
+  {
+   "product": "Monster Marine Hyena Bluetooth MML-CW1250B",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.732/Wh",
+   "source": "https://www.monstermarinelithium.com/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-bluetooth-mml-cw1250b",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena Bluetooth MML-CW1250B",
+   "read": "2026-12-27",
+   "note": "$375.00 ÷ 512 Wh = $0.732/Wh for one battery before tax. The maker displayed an order button."
+  },
+  {
+   "product": "Monster Marine Hyena Bluetooth MML-CW1250B",
+   "label": "Added battery weight versus Redodo Bluetooth",
+   "value": "0.23 lb",
+   "source": "https://www.monstermarinelithium.com/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-bluetooth-mml-cw1250b",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena Bluetooth MML-CW1250B",
+   "read": "2026-12-27",
+   "note": "11.50 lb − 11.27 lb = 0.23 lb, using both makers' listed weights. Redodo source read 2026-12-27 at https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234."
+  },
+  {
+   "product": "Monster Marine Hyena Bluetooth MML-CW1250B",
+   "label": "U.S. maker-store premium versus Redodo Bluetooth",
+   "value": "$195.01",
+   "source": "https://www.monstermarinelithium.com/products/12v-50ah-deep-cycle-lithium-marine-battery-hyena-bluetooth-mml-cw1250b",
+   "source_title": "Monster Marine Lithium 12V 50Ah Hyena Bluetooth MML-CW1250B",
+   "read": "2026-12-27",
+   "note": "$375.00 − $179.99 = $195.01 before codes or tax. Redodo source read 2026-12-27 at https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234."
+  },
+  {
+   "product": "Astro Lithium 12V 50Ah Dual Purpose",
+   "label": "Continuous headroom at 50 A",
+   "value": "50 A",
+   "source": "https://astrolithium.com/products/12v-50ah-lithium-dual-purpose-battery",
+   "source_title": "Astro Lithium 12V 50Ah Lithium Battery",
+   "read": "2026-12-27",
+   "note": "100 A rated continuous − 50 A motor draw = 50 A."
+  },
+  {
+   "product": "Astro Lithium 12V 50Ah Dual Purpose",
+   "label": "Nominal energy per pound",
+   "value": "45.71 Wh/lb",
+   "source": "https://astrolithium.com/products/12v-50ah-lithium-dual-purpose-battery",
+   "source_title": "Astro Lithium 12V 50Ah Lithium Battery",
+   "read": "2026-12-27",
+   "note": "640 Wh ÷ 14 lb = 45.71 Wh/lb using Astro's specifications."
+  },
+  {
+   "product": "Astro Lithium 12V 50Ah Dual Purpose",
+   "label": "U.S. maker-store cost per modeled usable Wh",
+   "value": "$0.877/Wh",
+   "source": "https://astrolithium.com/products/12v-50ah-lithium-dual-purpose-battery",
+   "source_title": "Astro Lithium 12V 50Ah Lithium Battery",
+   "read": "2026-12-27",
+   "note": "$449.00 ÷ 512 Wh = $0.877/Wh for one battery at Astro's online price before tax. Astro separately advertises $399.00 through a local dealer."
+  },
+  {
+   "product": "general",
+   "label": "Example screened out below 50 A",
+   "value": "10 A short",
+   "source": "https://www.lithiumbatterycompany.com/battery-packs/12v-50ah-lithium-ion-battery",
+   "source_title": "Lithium Battery Company LBC50 12.8V 50Ah OEM Battery Pack",
+   "read": "2026-12-27",
+   "note": "50 A motor draw − 40 A rated discharge = 10 A short for the LBC50."
+  },
+  {
+   "product": "general",
+   "label": "Same electrical rating with narrower maker-stated motor fit",
+   "value": "20–30 lb thrust",
+   "source": "https://www.litime.com/products/litime-12v-50ah-lifepo4-lithium-ion-battery?variant=43673493078236",
+   "source_title": "LiTime 12V 50Ah Lithium Deep Cycle Battery for RV & Marine",
+   "read": "2026-12-27",
+   "note": "LiTime lists 50 A continuous for its standard 50 Ah model and targets 20–30 lb trolling motors. Timeusb gives the same 20–30 lb range for its 50 Ah Pro at https://www.timeusbpower.com/collections/lithium-batteries/products/12v-50ah-lithium-battery-pro, read 2026-12-27. Both are different trims from the dedicated trolling batteries above."
+  }
+ ],
+ "unsourced": [
+  "Exact-model usable Wh and minimum voltage under a sustained 50 A load. I checked maker specifications, available manuals and named-reviewer searches. Techtest's Timeusb test was of the separate 50 Ah Pro at 10 A and 20 A, so its measurements were excluded. https://techtest.org/guenstiger-lifepo4-akku-fuer-diy-projekte-die-timeusb-128v-50ah-pro-lifepo4-batterie-im-test/ was read 2026-12-27.",
+  "An instrumented continuous-load test of the Hyena Bluetooth at 100 A. The maker and JigShack publish a rating, so the 50 A headroom is derived from that rating.",
+  "Exact U.S. Amazon listings or prices for the two Hyena SKUs and the Astro 50 Ah. The exact-model Amazon searches yielded no matching listing.",
+  "The Shopify helper returned HTTP 429 for several stores. Prices reported here come from the opened U.S. maker pages. The saved alternate Renogy URL was inaccessible. Renogy's U.S. page showed a backorder notice at https://www.renogy.com/products/12v-50ah-core-series-deep-cycle-lithium-iron-phosphate-battery?gtm_latency=1, read 2026-12-27."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
