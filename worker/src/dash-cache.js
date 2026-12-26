@@ -28,7 +28,9 @@ hc AS (
   SELECT c.*, date(datetime(c.ts, '-8 hours')) AS day,
     CASE
       WHEN c.tag LIKE 'chatgpt%' THEN 'chatgpt'
-      WHEN c.tag IN ('muse', 'ref:muse', 'ref:meta.ai', 'ref:meta-app', 'meta.ai', 'meta-app') THEN 'meta'
+      WHEN c.tag IN ('muse', 'ref:muse', 'ref:meta.ai', 'meta.ai') THEN 'muse'
+      WHEN c.tag IN ('ref:meta-app', 'meta-app') THEN 'meta'
+      WHEN c.tag = 'duckassist' THEN 'duckduckgo'
       WHEN c.tag LIKE 'ref:%' THEN substr(c.tag, 5)
       WHEN c.tag <> '' THEN c.tag
       WHEN c.referrer LIKE '%perplexity.ai%' THEN 'perplexity'

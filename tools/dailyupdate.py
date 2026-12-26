@@ -76,7 +76,7 @@ def chatgpt_clicks(now: datetime, sources: tuple[str, ...] = ("chatgpt.com",)) -
 
 # Tags the edge Worker puts on our links in pages served to a verified agent browser (worker/src/index.js
 # agentBrowser, DLC-146, since 2026-11-03): a shopper's tap on a link Muse handed over arrives with utm_source=muse.
-AGENT_TAGS = ("muse", "chatgpt-agent", "signed-agent")
+AGENT_TAGS = ("muse", "chatgpt-agent", "signed-agent", "agent-other", "exa", "duckassist", "hark", "jina", "keenable", "mistral", "google-lens")   # worker/src/index.js AGENT_TAGS
 
 
 def keychain(service: str) -> str:

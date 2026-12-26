@@ -57,7 +57,7 @@ CREATE INDEX IF NOT EXISTS landings_page ON landings (page);
 CREATE TABLE IF NOT EXISTS agent_pages (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   ts TEXT NOT NULL,            -- ISO 8601 UTC
-  agent TEXT NOT NULL,         -- tag put on the links: muse | chatgpt-agent | signed-agent
+  agent TEXT NOT NULL,         -- tag put on the links: muse | chatgpt-agent | exa | duckassist | ... | signed-agent | agent-other (index.js AGENT_TAGS)
   path TEXT NOT NULL,          -- path and query requested
   status INTEGER,
   user_agent TEXT,
@@ -132,7 +132,7 @@ CREATE TABLE IF NOT EXISTS pageviews (
   ts TEXT NOT NULL,            -- ISO 8601 UTC
   page TEXT NOT NULL,          -- path without slashes or .html ("" = home), as landings.page
   status INTEGER,
-  platform TEXT,               -- chatgpt | perplexity | gemini | claude | copilot | meta | google | bing | direct | internal | other ...
+  platform TEXT,               -- chatgpt | perplexity | gemini | claude | copilot | muse (Meta's assistant) | meta (its apps) | google | bing | direct | internal | other ...
   tag TEXT,                    -- raw utm_source or ref: tag, if any
   referrer TEXT,
   user_agent TEXT,

@@ -100,17 +100,27 @@ function untaggedSource(request, res) {
 // `clicks` / `landings`. Only for a Cloudflare-verified AI Assistant that is not one of the answer fetchers in AI_UA
 // (ChatGPT-User and co. keep the page byte for byte: ChatGPT appends its own utm_source to every link it shows).
 // Everyone else, people and crawlers, still gets the origin's response untouched.
-const SIGNERS = [[/chatgpt\.com|openai\.com/i, "chatgpt-agent"], [/meta\.com|facebook\.com|fb\.com|muse/i, "muse"]];
+// Labels since 2026-12-26 (Barry): "muse" only for a reader signed by Meta or muse.ai. Until then every unsigned agent
+// was stored as "muse" (Keenable, Mistral and Google Lens were, 34 rows 12-10..12-26) and every other signer as
+// "signed-agent" (Exa's fetcher: ~300 reads a day from 12-22; DuckDuckGo's assistant). A signer or agent not listed
+// here is "signed-agent" / "agent-other": give it a name when one shows up in agent_pages. Every name must be in
+// AGENT_TAGS below.
+const SIGNERS = [[/chatgpt\.com|openai\.com/i, "chatgpt-agent"], [/meta\.com|facebook\.com|fb\.com|muse/i, "muse"],
+  [/exa\.ai/i, "exa"], [/duckduckgo\.com/i, "duckassist"], [/hark\.com/i, "hark"], [/jina\.ai/i, "jina"]];
+const UNSIGNED_AGENTS = [[/Keenable/i, "keenable"], [/MistralAI/i, "mistral"], [/Google-Lens/i, "google-lens"], [/DuckAssistBot/i, "duckassist"], [/ExaUser/i, "exa"]];
 function agentBrowser(request, env) {
   const ua = request.headers.get("user-agent") || "";
   const verified = (request.cf || {}).verifiedBotCategory === "AI Assistant" || (env.TEST_AGENT_UA && ua === env.TEST_AGENT_UA);
   if (!verified || AI_UA.test(ua)) return null;
   // Web Bot Auth: a signed agent names its key directory in Signature-Agent. Meta's fetcher for Muse sends
-  // "https://www.meta.com" (meta-webindexer/1.1, ed25519, agent_pages row 1, 11-03). An unsigned verified agent browser
-  // is also "muse", the only one seen on the site (5 home-page reads 10-30..11-03, each followed by meta-webindexer).
+  // "https://www.meta.com" (meta-webindexer/1.1, ed25519, agent_pages row 1, 11-03) or "https://muse.ai" (from 11-22).
+  // An unsigned one is named by its user agent, else "agent-other" (Muse's own unsigned reads, 5 on 10-30..11-03,
+  // were plain Linux Chrome and stopped once it signed).
   const sig = request.headers.get("signature-agent") || "";
   const hit = SIGNERS.find(([re]) => re.test(sig));
-  return hit ? hit[1] : sig ? "signed-agent" : "muse";
+  if (hit) return hit[1];
+  if (sig) return "signed-agent";
+  return (UNSIGNED_AGENTS.find(([re]) => re.test(ua)) || [, "agent-other"])[1];
 }
 
 function tagLinks(res, agent) {
@@ -197,7 +207,7 @@ async function logLanding(url, request, status, utm, env) {
 const PLATFORM_HOSTS = [
   [/(^|\.)chatgpt\.com$|(^|\.)openai\.com$/, "chatgpt"], [/(^|\.)perplexity\.ai$/, "perplexity"],
   [/(^|\.)(gemini|bard)\.google\.com$/, "gemini"], [/(^|\.)claude\.ai$/, "claude"], [/(^|\.)copilot\.microsoft\.com$/, "copilot"],
-  [/(^|\.)meta\.ai$|(^|\.)muse\.ai$/, "meta"], [/(^|\.)grok\.com$/, "grok"], [/(^|\.)x\.com$|^t\.co$/, "x"],
+  [/(^|\.)meta\.ai$|(^|\.)muse\.ai$/, "muse"], [/(^|\.)grok\.com$/, "grok"], [/(^|\.)x\.com$|^t\.co$/, "x"],
   [/(^|\.)google\.[a-z.]+$/, "google"], [/(^|\.)bing\.com$/, "bing"], [/(^|\.)duckduckgo\.com$/, "duckduckgo"],
   [/(^|\.)youtube\.com$|^youtu\.be$/, "youtube"], [/(^|\.)reddit\.com$/, "reddit"], [/(^|\.)facebook\.com$|(^|\.)instagram\.com$/, "meta"],
 ];
@@ -205,7 +215,11 @@ function platformOf(tag, referrer) {
   const t = (tag || "").toLowerCase().replace(/^ref:/, "");
   if (t) {
     if (t.startsWith("chatgpt")) return "chatgpt";
-    if (t === "muse" || t === "meta.ai" || t === "meta-app") return "meta";
+    // "muse" is Meta's assistant (its tag, or a page opened from meta.ai / muse.ai); "meta" is a link opened inside
+    // Facebook, Instagram or WhatsApp. One platform, "meta", until 2026-12-26; older rows were relabelled that day.
+    if (t === "muse" || t === "meta.ai") return "muse";
+    if (t === "meta-app") return "meta";
+    if (t === "duckassist") return "duckduckgo";
     return clip(t.replace(/[^a-z0-9.-].*$/, ""), 40) || "other";
   }
   let host = "";
@@ -757,7 +771,7 @@ const SCANNER_ASNS = new Set([15169, 396982, 19527, 36040, 43515]);
 
 // Cloud and hosting networks that sent only untagged, scripted clicks (DLC-216, 2026-11-09): Tencent Cloud, AWS, OVH,
 // DigitalOcean, Hetzner, Akamai/Linode. A shopping agent's cloud browser may come from one of these too, so a click
-// carrying an agent tag (utm_source muse / chatgpt-agent / signed-agent, set on pages served to a verified agent) is
+// carrying an agent tag (AGENT_TAGS: muse, chatgpt-agent, exa and the rest, set on pages served to a verified agent) is
 // never flagged by network. Microsoft (8075) is left off on purpose: ChatGPT's own browsing runs on Azure.
 // Added 2026-11-11 (dashboard audit): Alibaba Cloud US (ChatGPT-tagged landings with years-old Mac and Firefox agents),
 // Oxylabs (a scraping-proxy seller), HostRoyale, Web2Objects, Ace Data Centers, Servers.com and Latitude.sh (the
@@ -773,7 +787,8 @@ const VPN_ASNS = new Set([9009, 212238, 3257, 21859, 46635]);
 // Only the engines' own search hosts: mail.google.com is a person opening a link they emailed themselves (DLC-376: a
 // 3DMakerpro buyer's click on 11-27 was stored as a bot under the old any-subdomain pattern).
 const SEARCH_REFERRER = /^https?:\/\/(www\.|search\.|[a-z]{2}\.search\.)?(google|bing|duckduckgo|yahoo|yandex|baidu)\.[a-z.]+\/?$/i;
-const AGENT_TAGS = new Set(["muse", "chatgpt-agent", "signed-agent"]);
+const AGENT_TAGS = new Set(["muse", "chatgpt-agent", "signed-agent", "agent-other", "exa", "duckassist", "hark", "jina", "keenable", "mistral", "google-lens"]);
+const AGENT_TAGS_SQL = [...AGENT_TAGS].map((t) => `'${t}'`).join(", ");
 // Affiliate-network and brand dashboards (2026-11-12): a page or /go/ link opened from one of them is a program manager
 // reviewing the site after our application (9 of 25 browser visits on 11-12 came from ui.awin.com, app.awin.com and
 // members.cj.com), not a shopper. Stored as bot_like = 3.
@@ -819,7 +834,7 @@ async function flagBurst(env, ua, cf, utm) {
   const r = await env.DB.prepare(`SELECT COUNT(DISTINCT slug) AS n FROM clicks INDEXED BY clicks_ts WHERE ${same}`).bind(...args).first();
   if ((r?.n || 0) < BURST_SLUGS) return;
   await env.DB.prepare(
-    `UPDATE clicks INDEXED BY clicks_ts SET bot_like = 1 WHERE ${same} AND bot_like = 0 AND IFNULL(utm_source, '') NOT IN ('muse', 'chatgpt-agent', 'signed-agent')`,
+    `UPDATE clicks INDEXED BY clicks_ts SET bot_like = 1 WHERE ${same} AND bot_like = 0 AND IFNULL(utm_source, '') NOT IN (${AGENT_TAGS_SQL})`,
   ).bind(...args).run();
 }
 

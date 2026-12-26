@@ -52,8 +52,10 @@ GitHub Pages unchanged (since 2026-10-28 the Worker is routed for `dealectric.co
   October 2026, against 100k). `wrangler deploy` resets that flag, so deploy with `deploy.sh`, which sets it again.
   One exception since 2026-11-03 (DLC-146): a request that Cloudflare verifies as an "AI Assistant" but whose user
   agent is not one of the answer fetchers above (an agent's own cloud browser, such as Meta's Muse, which reads pages
-  as Linux Chrome 138) gets its HTML with `utm_source=<agent>` added to every dealectric.com link (`muse`,
-  `chatgpt-agent` or `signed-agent`, from the `Signature-Agent` header when there is one). The shopper's tap on a link
+  as Linux Chrome 138) gets its HTML with `utm_source=<agent>` added to every dealectric.com link (`muse` only when
+  signed by Meta or muse.ai, `chatgpt-agent`, `exa`, `duckassist`, `hark`, `jina`, else `signed-agent`, from the
+  `Signature-Agent` header; an unsigned one by its user agent, `keenable`, `mistral`, `google-lens`, else `agent-other`;
+  names since 2026-12-26, older `agent_pages` rows relabelled). The shopper's tap on a link
   the agent handed over then carries the tag into `clicks` / `landings`. `/go/` URLs written in page text, JSON-LD and
   `<meta content>` (the description a link preview reads) get the tag too: Muse copied an untagged one from there. Each such page or text fetch also writes a
   row to D1 `agent_pages` (path, user agent, country, ASN and network name, `Signature-Agent`, `Signature-Input`).
