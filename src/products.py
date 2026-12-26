@@ -17866,6 +17866,24 @@ PRODUCTS = [
  "ship_notes": ['The listing advertises free shipping in 2–5 days. Timeusb’s shipping policy specifies one weekday for handling, 2–5 weekdays in transit and normally 3–8 working days from order to delivery. Read 2026-12-27.', 'Timeusb ships to the lower 48 states. Alaska, Hawaii and Puerto Rico are outside its delivery area. Read 2026-12-27.', 'The single battery, four-pack and both charger bundles are sold out. Read 2026-12-27.'],
  "caveats": ['A LiFePO4 charger is sold separately.', 'Timeusb excludes engine starting, water pumps, electric jacks, electric stackers and lifts, and pool vacuums.', 'Timeusb gives different trolling-motor thrust ranges on the same listing. The overview says 70–100 lb and the product FAQ says 30–70 lb.', 'Timeusb specifies matching batteries bought within one month of one another for series or parallel connections.']},
 
+{"slug": 'timeusb-12v-200ah-plus-a160n-2-pack',
+ "brand": 'Timeusb',
+ "program": 'goaffpro:timeusb',
+ "category": 'lithium-battery',
+ "name": 'Timeusb 12V 200Ah Plus Deep Cycle LiFePO₄ Battery, 2 Pack',
+ "model": 'New Version, 2 Pack, T12V200-200-Plus-8-A160N-pack2',
+ "url": 'https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery?variant=45755511734493',
+ "price": 673.18,
+ "list_price": 1399.98,
+ "verified": '2026-12-27',
+ "specs": [('US store price', '$673.18 for two new batteries, or $336.59 per battery within the pair, read 2026-12-27'), ('Powers', 'RV and camper house loads, marine house loads, and off-grid solar or home backup systems'), ('System voltage', '12 V class, 12.8 V nominal per battery'), ('Nominal capacity', '200 Ah and 2.56 kWh per battery, 5.12 kWh total for the pair'), ('Continuous discharge', '200 A and 2,560 W maximum per battery'), ('Charging', '14.4 V ± 0.2 V CC/CV, with 40 A recommended per battery'), ('Charging temperature', '32–122°F (0–50°C) per Timeusb'), ('A160N case and weight', '20.95 × 8.15 × 8.5 in (L × W × H), about 45.6 lb per battery'), ('In the box', 'Two batteries. Timeusb lists a manual, two M8 terminal bolts, two plastic terminal caps and two flat washers per battery.')],
+ "warranty": 'Timeusb gives the original purchaser a five-year limited warranty against defects in materials and workmanship. Proof of purchase is required. For cell coverage, Timeusb requires a full charge within seven days of purchase and at least every three months thereafter. Policy read 2026-12-27.',
+ "returns": 'Timeusb accepts direct-store returns within 30 days of delivery. The buyer must request the return first. Timeusb covers return shipping for defects, late shipments or damaged packages. For other returns, it deducts shipping and handling and may charge a restocking fee if the item is returned outside its original condition. Policy read 2026-12-27.',
+ "summary": 'This A160N two-pack gives an RV or off-grid battery bank 5.12 kWh of nominal storage. Each 12.8 V battery is rated for 200 A of continuous discharge and measures 20.95 × 8.15 × 8.5 inches.',
+ "fit": 'The pair suits RV and off-grid owners who want two matching deep-cycle batteries and have room for both cases. For a smaller 12 V setup that needs to recharge in freezing weather, the Redodo 12V 100Ah Self-Heating LiFePO₄ Battery has built-in heating pads and suits loads within its 100 A rating.',
+ "ship_notes": ['Timeusb showed two 2 Packs left on 2026-12-27. The 1 Pack, 4 Pack and both charger bundles were sold out.', 'Timeusb ships free to the contiguous 48 states. Its US policy lists one weekday for handling, two to five weekdays in transit and a typical total of three to eight working days from order. Read 2026-12-27.', 'Timeusb says items in the same order may ship separately when stocked at different warehouses. Read 2026-12-27.'],
+ "caveats": ['A compatible LiFePO₄ charger is sold separately. Timeusb specifies charging at 32°F or warmer and lists a discharge range of −4°F to 140°F.', 'Timeusb rules out engine starting, water pumps, electric jacks, electric lifts and pool vacuums.', 'Timeusb gives two different trolling-motor thrust ranges. The listing description and store FAQ say 70–100 lb, while the product FAQ says 30–70 lb. Trolling-motor buyers should check their specific motor with Timeusb before ordering.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
