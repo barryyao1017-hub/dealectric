@@ -1,0 +1,165 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that the full-frame Blackmagic Cinema Camera 6K offers only a 1.6× desqueeze preset in 6K 3:2 open gate, leaving both the 1.5× Talon and the 1.33× Astra without a matching in-camera preview in that mode.",
+ "standout": 2,
+ "standout_why": "CVP already reports Blackmagic support in the Talon 50mm’s v1.4.0 lens update and the Sigma exclusion. The four SYNTEX listings, the three B&H category pages, Blazar’s Talon and comparison pages, and SIRUI’s Astra pages cover the lenses or their body compatibility. None of those pages gives the Blackmagic recording-mode and desqueeze pairing. The Macfilos and Camera Times articles did not load, so novelty against those two pages could not be checked directly. Compared on 2026-12-27. Key references are https://cvp.com/product/blazar-talon-50mm-t2-1-1-5x-ff-af-l-mount, https://blazarlens.com/pages/specs, https://store.sirui.com/products/sirui-astra-series-1-33x-full-frame-auto-focus-anamorphic-cine-lens and https://documents.blackmagicdesign.com/UserManuals/BlackmagicCinemaCameraManual.pdf?_v=1786345211000#page=86.",
+ "decides": "A Blackmagic Cinema Camera 6K owner who needs full-height open gate and an accurately desqueezed live image should plan on external monitoring with either family. The Talon is the better-documented autofocus candidate for that body because Blazar publishes focal-length-specific Blackmagic compatibility updates. A Sigma fp, fp L or BF owner should start with the Astra because SIRUI lists those bodies for photos and video and Blazar excludes Sigma.",
+ "candidates": [
+  "SIRUI Astra 50mm T1.8 1.33× AF (L-mount)",
+  "SIRUI Astra 75mm T1.8 1.33× AF (L-mount)",
+  "SIRUI Astra 100mm T1.8 1.33× AF (L-mount)",
+  "Blazar Talon 35mm T2.1 1.5× AF (L-mount)",
+  "Blazar Talon 50mm T2.1 1.5× AF (L-mount)",
+  "Blazar Talon 75mm T2.1 1.5× AF (L-mount)"
+ ],
+ "findings": [
+  {
+   "product": "Blackmagic Cinema Camera 6K",
+   "label": "In-camera anamorphic preview by recording mode",
+   "value": "6K 3:2 open gate offers 1.6×. 6K DCI offers 1.33×. The manual lists no 1.5× preset.",
+   "source": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicCinemaCameraManual.pdf?_v=1786345211000#page=86",
+   "source_title": "Blackmagic Cinema Camera 6K Installation and Operation Manual, Anamorphic Desqueeze",
+   "read": "2026-12-27",
+   "note": "The menu changes the preview and writes the selected factor into clip metadata. The Astra’s nominal factor matches the 6K DCI preset. Neither lens family matches the open-gate preset."
+  },
+  {
+   "product": "Blackmagic Cinema Camera 6K",
+   "label": "Recorded sensor area and HDMI output",
+   "value": "6K 3:2 open gate is 6048 × 4032 up to 36 fps. 6K DCI is 6048 × 3200 up to 48 fps. HDMI output is up to 1080p60.",
+   "source": "https://www.blackmagicdesign.com/products/blackmagiccinemacamera/techspecs/W-CIN-20",
+   "source_title": "Blackmagic Cinema Camera 6K Tech Specs",
+   "read": "2026-12-27",
+   "note": "Choosing 6K DCI for its 1.33× preview preserves the recorded width and gives up 832 rows of sensor height. The body lists single-shot AF, continuous AF, object tracking and face tracking with compatible L-mount lenses."
+  },
+  {
+   "product": "Blackmagic Cinema Camera 6K",
+   "label": "Body firmware for continuous phase-detect AF",
+   "value": "Blackmagic Camera 10.2.2",
+   "source": "https://www.dpreview.com/news/blackmagic-cinema-camera-6k-gets-continuous-af-making-it-a-more-competitive-budget-cinema-option/",
+   "source_title": "Blackmagic’s Cinema Camera 6K gets continuous AF, making it a more competitive budget cinema option",
+   "read": "2026-12-27",
+   "note": "Mitchell Clark reports that this release adds continuous phase-detect AF, object tracking and face detection when a compatible L-mount lens is attached. This is the camera update."
+  },
+  {
+   "product": "Atomos Ninja V+",
+   "label": "External monitoring desqueeze",
+   "value": "1.33× for Astra and 1.5× for Talon",
+   "source": "https://support.atomos.com/hc/en-us/articles/5693006023055-Monitoring-Features-Frame-Guides-Safe-Areas-Anamorphic-De-Squeeze",
+   "source_title": "Monitoring Features – Frame Guides, Safe Areas & Anamorphic De-Squeeze",
+   "read": "2026-12-27",
+   "note": "Apply the factor on the monitor to a squeezed feed. Atomos says scopes are unavailable while desqueeze is active."
+  },
+  {
+   "product": "Blazar Talon 35mm T2.1 1.5× AF (L-mount)",
+   "label": "Native mount and focus",
+   "value": "35 mm, T2.1, 1.5×, full-frame native L-mount AF/MF",
+   "source": "https://blazarlens.com/products/talon-35mm-t2-1-full-frame-1-5x-af-anamorphic-lens-e",
+   "source_title": "Talon 35mm T2.1 Full Frame 1.5X AF Anamorphic Lens (E/L)",
+   "read": "2026-12-27",
+   "note": "Select L-mount. Blazar excludes Sigma cameras and lens adapters."
+  },
+  {
+   "product": "Blazar Talon 50mm T2.1 1.5× AF (L-mount)",
+   "label": "Native mount and focus",
+   "value": "50 mm, T2.1, 1.5×, full-frame native L-mount AF/MF",
+   "source": "https://blazarlens.com/products/talon-50mm-t2-1-full-frame-1-5x-af-anamorphic-lens-e",
+   "source_title": "Talon 50mm T2.1 Full Frame 1.5X AF Anamorphic Lens (E/L)",
+   "read": "2026-12-27",
+   "note": "Select L-mount. Blazar excludes Sigma cameras and lens adapters."
+  },
+  {
+   "product": "Blazar Talon 75mm T2.1 1.5× AF (L-mount)",
+   "label": "Native mount and focus",
+   "value": "75 mm, T2.1, 1.5×, full-frame native L-mount AF/MF",
+   "source": "https://blazarlens.com/products/talon-75mm-t2-1-full-frame-1-5x-af-anamorphic-lens-e",
+   "source_title": "Talon 75mm T2.1 Full Frame 1.5X AF Anamorphic Lens (E/L)",
+   "read": "2026-12-27",
+   "note": "Select L-mount. Blazar excludes Sigma cameras and lens adapters."
+  },
+  {
+   "product": "Blazar Talon 35mm T2.1 1.5× AF (L-mount)",
+   "label": "Lens firmware by camera family",
+   "value": "v1.6.0 for full-frame Blackmagic Cinema Camera support, released 2026-12-12. v1.5.0 added select LUMIX support on 2026-12-10.",
+   "source": "https://blazarlens.com/pages/firmware",
+   "source_title": "Blazar Lens Firmware Updates",
+   "read": "2026-12-27",
+   "note": "The current 35mm L-mount file is JY_L_35_F2_1_V1.6.0.bin. Blazar requires a file matching both focal length and mount. The release notes give camera families and do not enumerate AF modes."
+  },
+  {
+   "product": "Blazar Talon 50mm T2.1 1.5× AF (L-mount)",
+   "label": "Lens firmware by camera family",
+   "value": "v1.4.0 for full-frame Blackmagic Cinema Camera support, released 2026-12-12. v1.3.0 added select LUMIX support on 2026-12-10.",
+   "source": "https://blazarlens.com/pages/firmware",
+   "source_title": "Blazar Lens Firmware Updates",
+   "read": "2026-12-27",
+   "note": "The current 50mm L-mount file is JY_L_50_F2_1_V1.4.0.bin."
+  },
+  {
+   "product": "Blazar Talon 75mm T2.1 1.5× AF (L-mount)",
+   "label": "Lens firmware by camera family",
+   "value": "v1.4.0 for full-frame Blackmagic Cinema Camera support, released 2026-12-12. v1.3.0 added select LUMIX support on 2026-12-10.",
+   "source": "https://blazarlens.com/pages/firmware",
+   "source_title": "Blazar Lens Firmware Updates",
+   "read": "2026-12-27",
+   "note": "The current 75mm L-mount file is JY_L_75_F2_1_V1.4.0.bin. The 50mm and 75mm downloads share a version number and have separate files."
+  },
+  {
+   "product": "SIRUI Astra 50mm, 75mm and 100mm T1.8 1.33× AF (L-mount)",
+   "label": "Native mount, focus and optical coverage",
+   "value": "50 mm, 75 mm and 100 mm at T1.8, each in native L-mount with STM AF, AF/MF switching and a 44 mm image circle",
+   "source": "https://www.sirui.com/cf/astra-1.33x-Fullframe-AF-anamorphic?lang=en-us",
+   "source_title": "SIRUI Astra 1.33x FF Autofocus Anamorphic Lens",
+   "read": "2026-12-27",
+   "note": "All three focal lengths share the nominal 1.33× squeeze. The 100mm also has a native L-mount version."
+  },
+  {
+   "product": "SIRUI Astra 50mm, 75mm and 100mm T1.8 1.33× AF (L-mount)",
+   "label": "Bodies SIRUI marks compatible for photo and video",
+   "value": "Panasonic LUMIX S1, S1H, S1R, S1R II, S5, S5 II, S9 and SHX1. Sigma fp, fp L and BF. Leica SL, SL2, SL3 and CL.",
+   "source": "https://store.sirui.com/products/sirui-astra-series-1-33x-full-frame-auto-focus-anamorphic-cine-lens",
+   "source_title": "SIRUI Astra 50/75/100mm T1.8 1.33x Full-Frame Autofocus Anamorphic Cine Lens",
+   "read": "2026-12-27",
+   "note": "The store gives series-level photo and video checkmarks. It does not specify tracking modes, frame rates or minimum body firmware for those checkmarks."
+  },
+  {
+   "product": "Panasonic LUMIX S5 II",
+   "label": "Camera preview and HDMI behavior",
+   "value": "1.33× for Astra and 1.5× for Talon in Anamorphic Desqueeze Display",
+   "source": "https://help.na.panasonic.com/wp-content/uploads/2023/02/DCS5M2_DVQP2839ZA_ENG.pdf#page=439",
+   "source_title": "Panasonic DC-S5M2 Operating Instructions, Anamorphic Recording",
+   "read": "2026-12-27",
+   "note": "Panasonic specifies an in-camera display correction. HDMI carries the squeezed image. SIRUI lists the S5 II by model, while Blazar names select LUMIX bodies collectively in its firmware notes."
+  },
+  {
+   "product": "SIRUI Venus 50mm T2.9 1.6× (L-mount)",
+   "label": "Autofocus exclusion",
+   "value": "Manual focus only",
+   "source": "https://www.bhphotovideo.com/lit_files/898757.pdf#page=1",
+   "source_title": "SIRUI 50mm T2.9 1.6x Full-Frame Anamorphic Lens User Manual",
+   "read": "2026-12-27",
+   "note": "SIRUI’s manual lists the L-mount version and specifies manual focusing."
+  },
+  {
+   "product": "Blazar Apex 50mm T1.8 1.33× AF (L-mount)",
+   "label": "Optical coverage exclusion",
+   "value": "Native AF with Super 35 / APS-C optical coverage",
+   "source": "https://blazarlens.com/products/apex-50mm-t1-8-1-33x-s35-auto-focus-anamorphic-lens",
+   "source_title": "Apex 50mm T1.8 1.33X S35 Auto-Focus Anamorphic Lens (E/L)",
+   "read": "2026-12-27",
+   "note": "Blazar’s product specification sets the coverage. Its separate firmware page describes making full-frame recording modes selectable on LUMIX for this lens with v15. That release note describes camera mode access. https://blazarlens.com/pages/firmware"
+  }
+ ],
+ "unsourced": [
+  "Exact Talon LUMIX and Leica body-by-body AF mode support, including a named test of simultaneous AF and exact desqueeze in a specified recording mode. Blazar’s product pages and firmware notes give family-level information. The opened Better Focus comparison used a Sony FX3. https://blazarlens.com/pages/firmware https://better-focus.com/blogs/news/blazar-talon-vs-sirui-astra-autofocus-anamorphic",
+  "Astra L-mount lens firmware versions, minimum body firmware, and model-specific Blackmagic AF support. SIRUI’s Astra firmware downloads list E and Z, and its separate guide mentions Blackmagic only in general terms. The store’s camera table also has an unexplained Sigma FP2 entry, which was omitted. https://store.sirui.com/pages/lens-firmware-download https://store.sirui.com/blogs/guides/why-choose-the-sirui-astra-anamorphic-lens-for-cinematic-storytelling https://store.sirui.com/products/sirui-astra-series-1-33x-full-frame-auto-focus-anamorphic-cine-lens",
+  "Exact US L-mount variant prices, stock status and the Dealectric Astra link’s preselected mount. Shopify search returned product-level results, and the variant product checks returned HTTP 429. The job brief supplied the catalog slug without the outbound destination.",
+  "Full-text novelty check against Macfilos and Camera Times. The article URLs and alternate paths failed to open on 2026-12-27. https://www.macfilos.com/2026/11/17/sirui-astra-50mm-review-autofocus-anamorphic-for-l-mount/ https://cameratimes.org/best-l-mount-anamorphic-lenses-for-indie-filmmaking/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
