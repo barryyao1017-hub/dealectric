@@ -17686,6 +17686,24 @@ PRODUCTS = [
  "ship_notes": ['AULA typically dispatches standard orders within 1–3 business days. Processing can take up to 15 business days during holidays, promotions or peak periods (read 2026-12-27).', 'After dispatch, AULA estimates 7–14 business days for standard shipping and 1–5 business days for express, where available (read 2026-12-27).', 'Standard shipping excludes Puerto Rico, Guam, some remote U.S. areas and APO/FPO military addresses. P.O. boxes may also be ineligible depending on destination and carrier (read 2026-12-27).'],
  "caveats": ['The standard F75 box list excludes a wrist rest and wall charger.', 'AULA recommends charging from a computer’s USB port and advises against using fast phone chargers.']},
 
+{"slug": 'weikav-nut75',
+ "brand": 'Weikav',
+ "program": 'goaffpro:weikav',
+ "category": 'keyboard',
+ "name": 'Weikav NUT75 75% Wireless Mechanical Keyboard, Black Anodized, HMX Naihuang, ANSI',
+ "model": 'NUT75',
+ "url": 'https://weikav.com/product/weikav-nut75/',
+ "price": 179.0,
+ "list_price": None,
+ "verified": '2026-12-27',
+ "specs": [('Use', 'Everyday typing and gaming on a compact desktop keyboard.'), ('Layout', '75% US ANSI with a dedicated F1–F12 row, arrow keys, navigation keys and a side volume wheel. No number pad.'), ('Complete keyboard price', '$179.00 from Weikav for the assembled Black Anodized version with HMX Naihuang switches and a knurled aluminum weight.'), ('Switch sensing', 'Mechanical contacts with hot-swappable sockets.'), ('Factory switches', 'Factory-lubed HMX Naihuang linears. No silent switches are fitted.'), ('Switch profile', 'Standard-height MX-style switches with 3.60 ± 0.30 mm total travel and 45 ± 5 g operating force.'), ('Connections', 'USB-C wired, 2.4 GHz wireless with the included receiver, and Bluetooth.'), ('Polling rate', 'Weikav rates USB-C and 2.4 GHz at 8,000 Hz. Its manual lists Bluetooth at 125 Hz.'), ('Battery capacity', '10,000 mAh.'), ('Case and mount', 'Black anodized 6063 aluminum case, knurled aluminum weight, gasket mount and polycarbonate plate.'), ('Size and weight', '314.8 × 136.8 mm, with a 19 mm front edge and a listed assembled weight of 1,830 g.'), ('Keycaps', 'Double-shot PBT, Cherry profile.')],
+ "warranty": 'Weikav covers hardware defects under normal use for one year from delivery on direct purchases. The policy excludes accidental damage, normal wear, damage from unauthorized modifications and problems caused by flashing firmware without Weikav’s guidance. Approved claims are generally handled with a replacement part first, with shipping covered by Weikav. Read 2026-12-27.',
+ "returns": 'US returns are limited to defective, damaged or incorrect items reported within 30 days of delivery. Weikav requires proof of purchase, original packaging and approval before the item is sent back. Read 2026-12-27.',
+ "summary": 'The $179 Weikav NUT75 is a prebuilt 75% wireless mechanical keyboard with a 6063 aluminum case, a 10,000 mAh battery and hot-swappable HMX Naihuang switches. Weikav rates polling at 8,000 Hz over USB-C and 2.4 GHz, and Potato Keebs demonstrates the stock Naihuang switches in a typing sound test.',
+ "fit": 'It suits desk typists and gamers who want an aluminum board with a dedicated function row, three connection modes and standard-height hot-swap switches. Buyers who prefer a low-profile board with silent switches already installed should pick the Lofree Flow 2 84 with Void switches.',
+ "ship_notes": ['The product page says dispatch is within 48 hours of order confirmation. Weikav’s shipping policy says in-stock processing normally takes up to three business days and pauses on weekends and public holidays. Read 2026-12-27.', 'Estimated US transit is 7–12 business days after dispatch. Some remote, island and military addresses may fall outside standard delivery coverage, and import charges may apply. Read 2026-12-27.', 'Orders with multiple items may arrive in separate parcels on different days. Weikav applies no extra standard shipping charge for splitting an order. Read 2026-12-27.'],
+ "caveats": ['Weikav lists the assembled keyboard, a USB-C cable, an 8K 2.4 GHz receiver and a switch puller in the box. A wrist rest and spare switches would need to be supplied separately.', 'The keyboard’s battery-level shortcut works only in wireless mode with the cable disconnected. Weikav recommends charging from a computer USB port and advises against phone fast chargers.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
