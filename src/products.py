@@ -17776,6 +17776,24 @@ PRODUCTS = [
  "ship_notes": ['AULA typically dispatches standard orders in 1–3 business days. Processing can take up to 15 business days during promotions, holidays or peak seasons. Read 2026-12-27.', 'After dispatch, AULA estimates 7–14 business days with standard Yun Express shipping and 1–5 business days with express shipping where available. Read 2026-12-27.', 'Standard US shipping excludes remote areas, territories such as Puerto Rico and Guam, and APO/FPO addresses. Read 2026-12-27.'],
  "caveats": ['Bluetooth runs at 125 Hz. Wireless 8,000 Hz requires the included 2.4 GHz receiver.', 'The manual lists about 16 hours for a full charge and recommends charging from a computer’s USB port.', 'A wrist rest and wall charger are separate accessories.']},
 
+{"slug": 'lumintop-gt-nano-5-0',
+ "brand": 'Lumintop',
+ "program": 'goaffpro:lumintop',
+ "category": 'flashlight',
+ "name": 'Lumintop GT Nano 5.0 USB-C Flashlight with UV, Black, Two 10280 Cells',
+ "model": 'GT Nano 5.0',
+ "url": 'https://www.lumintoponline.com/products/gt-nano-5-0',
+ "price": 37.95,
+ "list_price": 54.99,
+ "verified": '2026-12-27',
+ "specs": [('Ready-to-use price', '$37.95 for the Black kit with two 10280 cells'), ('Carry', '66 × 25.6 mm and about 57 g with batteries. Detachable magnetic tailcap and included lanyard.'), ('Batteries', 'Two replaceable 300 mAh 10280 Li-ion cells in parallel'), ('Charging', 'Onboard USB-C with a charge indicator. About 1.5 hours to fully charge.'), ('White Turbo and throw', '1,400 lm for 50 seconds, then 350 lm for 42 minutes in Lumintop’s lab rating. Maximum rated beam distance is 180 m.'), ('White Medium', '350 lm for 50 minutes in Lumintop’s lab rating'), ('UV and laser', '365 nm UV side LED rated for 4 hours. The light has LED emitters only.'), ('White side light', '22 lm for 7 hours or 8 lm for 18 hours, with separate red, green and blue modes'), ('Water and impact resistance', 'IPX8 to 2 m and rated for a 1 m drop'), ('In the box', 'Black GT Nano 5.0 with two 10280 cells, charging cable, lanyard and manual')],
+ "warranty": 'For direct store purchases, Lumintop offers repair or replacement for manufacturing defects within 30 days and free repairs for normal-use issues within two years. Parts charges apply after the guarantee period (2026-12-27).',
+ "returns": 'The store’s refund policy gives 14 days from purchase, while its warranty page gives 30 days. Both require an unused item in its original packaging and proof of purchase. The buyer pays return shipping (2026-12-27).',
+ "summary": 'The Lumintop GT Nano 5.0 is a 57 g pocket flashlight with USB-C charging, a magnetic tail and a 365 nm UV side light. ZeroAir measured 1,409 lumens of white light at 30 seconds on Turbo, and Lumintop rates Medium at 350 lumens for 50 minutes.',
+ "fit": 'It suits shoppers who want a short, bright white beam for quick checks and a UV side light for spotting fluorescent markings or leak dyes. Shoppers who need a green laser or AAA backup power should choose the Wuben X5 Class 3R.',
+ "ship_notes": ['Lumintop generally dispatches within 1–3 business days after payment verification and estimates another 7–15 days for delivery in most regions (2026-12-27).', 'The Green variant is sold out (2026-12-27).'],
+ "caveats": ['Heat protection reduces output on High and Turbo. Lumintop’s published runtimes for those modes include the lower-output portion.', 'A USB wall adapter is outside the supplied kit.', 'The rubber USB-C cover must be seated after charging to maintain water resistance.', 'Lumintop warns against direct UV exposure to eyes and skin.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
