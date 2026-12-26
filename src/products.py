@@ -17956,6 +17956,24 @@ PRODUCTS = [
  "ship_notes": ['WattCycle lists free UPS Ground or FedEx shipping, with 1–2 business days for processing and 2–5 business days in transit. Read 2026-12-27.', 'WattCycle ships only within the contiguous US. Alaska, Hawaii and Puerto Rico are excluded. Read 2026-12-27.'],
  "caveats": ['The 1 Pack contains one battery. The 29.2 V LiFePO4 charger is sold separately. WattCycle calls for connecting a charger to activate the battery on first use or after manual shutdown.', 'The BMS overcurrent protection is timed at 60 A for 9–12 seconds and 100 A ± 10 A for 0.7–2 seconds. Size the motor load against the 50 A continuous rating.', 'WattCycle’s manual calls for keeping the battery above water and using a separate battery for engine starting.']},
 
+{"slug": 'kiwibit-bw511-bird-feeder-solar-panel-kit-lifetime-ai',
+ "brand": 'Kiwibit',
+ "program": 'impact:kiwibit',
+ "category": 'bird-feeder-camera',
+ "name": 'Kiwibit Bird Feeder 4K AI Camera Solar Panel Kit (Brown, Lifetime AI Included)',
+ "model": 'BW511',
+ "url": 'https://kiwibit.com/products/bird-feeder-solar-panel-kit-lifetime-ai',
+ "price": 179.99,
+ "list_price": 299.99,
+ "verified": '2026-12-27',
+ "specs": [('Complete kit price', '$179.99 for the Brown feeder with the separate solar panel and Lifetime AI Included'), ('Automatic bird names', 'Lifetime FeatherPal bird identification included, with no recurring fee'), ('Camera setup', 'Requires a strong 2.4 GHz Wi-Fi signal at the feeder, a Kiwibit account, and the Kiwibit app for iOS or Android'), ('Solar placement', 'The separate 3 W panel can be mounted behind the feeder or independently and tilted toward direct sunlight'), ('Battery and recharge', 'Removable 5,200 mAh battery. The manual recommends a full USB-C charge before installation and lists 9 hours for a full charge.'), ('Recorded video', '4K HDR at 3840 × 2160, with a 132° field of view and black-and-white infrared night vision'), ('Local storage', 'Up to 512 GB on a U3 or V30 microSD card formatted as FAT32'), ('Seed access', '1.5 L across two removable, washable compartments. The roof releases for refills, and a valve controls seed flow.'), ('Chew resistance', 'The solar cable has a standard jacket. The squirrel baffle is sold separately.'), ('In the box', 'Feeder, roof, perch, wall and pole brackets, tree strap, drilling template, screws, USB-C cable, and solar panel with mounting hardware')],
+ "warranty": 'Kiwibit covers defects in materials or workmanship under normal residential use for one year from purchase. Registration for Warranty+ in the Kiwibit app extends coverage to two years. Policy checked 2026-12-27.',
+ "returns": 'Returns can be requested within 30 days of delivery. For a change of mind, the feeder must be unused and complete, with its original packaging where possible, and the buyer pays return shipping. Kiwibit covers US return shipping for defects, transit damage, missing parts, or incorrect items. Policy checked 2026-12-27.',
+ "summary": 'This $179.99 kit pairs the original Kiwibit 4K feeder with a separate, aimable 3 W panel, lifetime automatic bird names, and support for microSD cards up to 512 GB. TechRadar’s Richard Sibley reported a stable connection throughout his test with the feeder about 15 m from his router and a clear path through a window.',
+ "fit": 'It suits a yard with strong 2.4 GHz Wi-Fi where the best spot for watching birds is shaded but the panel can reach nearby sun. Shoppers who regularly deal with squirrel damage should consider the Birdfy Feeder Metal A for its chew-resistant metal housing.',
+ "ship_notes": ['Kiwibit typically processes orders in 1–2 business days. Free standard US delivery is estimated at 3–7 business days after dispatch. Checked 2026-12-27.', 'US shipping excludes Alaska, Hawaii, American Samoa, Guam, the Marshall Islands, the Northern Mariana Islands, Palau, Puerto Rico, the U.S. Virgin Islands, PO boxes, and military or diplomatic postal addresses. Checked 2026-12-27.', 'Orders with separately purchased add-ons may arrive in multiple parcels. Checked 2026-12-27.'],
+ "caveats": ['Motion-triggered recording requires cloud storage to be enabled even with a microSD card. The feeder must be online to play card recordings in the app.', 'Solar charging depends on sunlight, placement, weather, and camera use. The manual specifies a charging temperature range of 32–113°F.', 'A microSD card, USB power adapter, mounting pole, birdseed, and squirrel baffle are sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
