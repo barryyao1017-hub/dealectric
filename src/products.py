@@ -17704,6 +17704,24 @@ PRODUCTS = [
  "ship_notes": ['The product page says dispatch is within 48 hours of order confirmation. Weikav’s shipping policy says in-stock processing normally takes up to three business days and pauses on weekends and public holidays. Read 2026-12-27.', 'Estimated US transit is 7–12 business days after dispatch. Some remote, island and military addresses may fall outside standard delivery coverage, and import charges may apply. Read 2026-12-27.', 'Orders with multiple items may arrive in separate parcels on different days. Weikav applies no extra standard shipping charge for splitting an order. Read 2026-12-27.'],
  "caveats": ['Weikav lists the assembled keyboard, a USB-C cable, an 8K 2.4 GHz receiver and a switch puller in the box. A wrist rest and spare switches would need to be supplied separately.', 'The keyboard’s battery-level shortcut works only in wireless mode with the cable disconnected. Weikav recommends charging from a computer USB port and advises against phone fast chargers.']},
 
+{"slug": 'aula-win60-he',
+ "brand": 'AULA',
+ "program": 'goaffpro:aula',
+ "category": 'keyboard',
+ "name": 'AULA WIN60 HE 60% Wired Hall Effect Gaming Keyboard, Black, Gray Wood switches',
+ "model": 'WIN60 HE',
+ "url": 'https://aulakeyboard.com/product/aula-win60-he-magnetic-switch-keyboard/?currency=USD',
+ "price": 39.98,
+ "list_price": 44.98,
+ "verified": '2026-12-27',
+ "specs": [('Best for', 'Competitive gaming, especially FPS and MOBA games'), ('Layout', '61 keys, 60% US ANSI. Letter and number rows stay. Arrows, F1–F12 and navigation commands use the Fn layer. There is no number pad.'), ('Complete keyboard price', '$39.98 for the assembled Black / Gray Wood configuration, variation 3297, at AULA Keyboard US on 2026-12-27.'), ('Switch sensing', 'Hall effect with hot-swappable Gray Wood linear magnetic switches.'), ('Factory switches', 'Pre-lubed Gray Wood linears. Silent switches are a separate upgrade.'), ('Switch profile', 'Standard-height Gray Wood switches with 3.4 ± 0.1 mm total travel.'), ('Actuation and Rapid Trigger', 'AULA lists 0.08–3.4 mm adjustable actuation. Rapid Trigger adjusts when a key resets as it is released.'), ('Connection and polling', 'Wired USB-C with up to 8,000 Hz polling, rated by AULA.')],
+ "warranty": 'AULA Keyboard’s WIN60 FAQ states a one-year warranty for manufacturing defects and advises keeping proof of purchase. Read 2026-12-27.',
+ "returns": 'AULA Keyboard’s seven-day return policy requires unused condition, original packaging and proof of purchase. The policy excludes sale items, including this configuration at its current price. AULA asks buyers to report damage, defects or incorrect items immediately. Buyers pay return shipping, and original shipping charges and duties are nonrefundable. Read 2026-12-27.',
+ "summary": 'The AULA WIN60 HE is a 61-key wired Hall effect gaming keyboard with Rapid Trigger, adjustable actuation and an AULA-rated polling rate of up to 8,000 Hz. Techolay contributor akingudek reported 500–1,000 Hz on a Gray Wood unit in a browser-based test and cautioned that the method could give inaccurate readings.',
+ "fit": 'The 60% layout suits FPS players who want more room to move the mouse and are comfortable using Fn shortcuts. Buyers who want dedicated arrow keys, a function row or factory-silent switches should choose the 75% Gamakay TK75HE V2 with Phoenix V3 silent magnetic switches.',
+ "ship_notes": ['AULA Keyboard usually dispatches orders in 1–3 business days. Processing can take up to 15 business days during holidays, promotions or peak periods. Read 2026-12-27.', 'After dispatch, AULA Keyboard estimates 7–14 business days for standard shipping and 1–5 business days for express where available. Read 2026-12-27.', 'US standard shipping excludes remote areas, territories including Puerto Rico and Guam, and APO/FPO military addresses. Read 2026-12-27.'],
+ "caveats": ['The standard-edition manual gives 0.1–3.4 mm as the adjustment range. AULA’s specification page lists a 0.08 mm minimum.', 'Rapid Trigger and remapping are configured through AULA’s Standard Edition web driver. Hot-swap requires compatible magnetic switches.', 'AULA lists the assembled keyboard, USB-C cable, keycap and switch puller, two spare switches and manual. A wrist rest would be a separate purchase.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
