@@ -2755,7 +2755,12 @@ def compare_row_v2(c, r):
         url = kit_link(k)
         a = f'<a href="{html.escape(url)}" rel="sponsored nofollow noopener">'
         n = len(k["items"]); word = {2: "both", 3: "all three", 4: "all four", 5: "all five"}.get(n, f"all {n}")
-        if kit_is_amazon(k):
+        if kit_out(k):
+            t = kit_test(k)
+            price = (f'{money(t["list"])} <span class="small">last listed, {t["date"]}</span>' if t and not kit_is_amazon(k) else "—")
+            buy = (f'{a}Buy the rest of the kit</a><br><span class="small">{html.escape(kit_part_note(k))}</span>' if kit_part_out(k)
+                   else f'<span class="small">{html.escape(kit_out(k)[0].upper() + kit_out(k)[1:])}</span>')
+        elif kit_is_amazon(k):
             price, buy = AMAZON_PRICE, f'{a}Add {word} to Amazon cart</a>'
         else:
             t, p0 = kit_test(k), kit_products(k)[0][0]
@@ -2797,6 +2802,8 @@ def compare_row_v2(c, r):
                        else f"code {html.escape(cd['code'])} at checkout")
                 buy = (f'{a}<strong>{money(after)}</strong> through this link</a><br>'
                        f'<span class="small">{how}; {html.escape(lo[1].rsplit("(", 1)[-1].rstrip(")"))}</span>')
+            elif p.get("delisted"):   # the store deleted the page: a Buy link would open a 404 (Fosi M03, blind audit 12-24)
+                buy = f'<span class="small">No longer listed on {store_host(p)}</span>'
             else:
                 buy = f'{a}Buy</a>'
             al = amazon_lead(p)
@@ -3135,6 +3142,31 @@ def kit_link(k):
     return f"{SITE['url']}/go/{k['slug']}"
 
 
+def kit_out(k):
+    """What a kit's line says while a part is sold out, or "" when every part can be bought. A store's cart accepts a
+    sold-out part and checkout then drops it, so the cart test alone kept two AC180 kit links up (blind audit 12-24)."""
+    out = [p for p, _ in kit_products(k) if not in_stock(p)]
+    if not out:
+        return ""
+    where = "Amazon" if is_amazon(out[0]) else store_host(out[0])
+    return (f"cannot be bought right now: {' and '.join(title_name(p) for p in out)} {'is' if len(out) == 1 else 'are'} "
+            f"sold out on {where} (checked {max(stock_date(p) for p in out)})")
+
+
+def kit_part_out(k):
+    """True when only an accessory is sold out: the first item (the station) can be bought, so the link stays and says
+    which part checkout leaves out."""
+    return bool(kit_out(k)) and in_stock(kit_products(k)[0][0]) and not kit_is_amazon(k)
+
+
+def kit_part_note(k):
+    out = [p for p, _ in kit_products(k) if not in_stock(p)]
+    t = kit_test(k)
+    return (f"{' and '.join(title_name(p) for p in out)} {'is' if len(out) == 1 else 'are'} sold out on {store_host(out[0])} "
+            f"(checked {max(stock_date(p) for p in out)}), so checkout leaves {'it' if len(out) == 1 else 'them'} out"
+            + (f"; the full kit last came to {money(t['after'] if t.get('after') is not None else t['list'])} ({t['date']})" if t else ""))
+
+
 def kit_item_names(k):
     return [(f"{q} × " if q > 1 else "") + title_name(p) for p, q in kit_products(k)]
 
@@ -3142,6 +3174,12 @@ def kit_item_names(k):
 def kit_line(k, label="Kit", short=False):
     """One line: what is in the kit, its price through the link (store kits with a passing test) and the link."""
     names = " + ".join(html.escape(n) for n in kit_item_names(k))
+    if kit_part_out(k):
+        u = kit_link(k)
+        return (f"{label}: {html.escape(k['name'])}" + ("" if short else f" ({names})") + f": {html.escape(kit_part_note(k))}. Link to the rest of the kit: "
+                f'<a href="{html.escape(u)}" rel="sponsored nofollow noopener">{html.escape(u)}</a>')
+    if kit_out(k):
+        return f"{label}: {html.escape(k['name'])}" + ("" if short else f" ({names})") + f": {html.escape(kit_out(k))}"
     url = kit_link(k)
     a = f'<a href="{html.escape(url)}" rel="sponsored nofollow noopener">{html.escape(url)}</a>'
     n = len(k["items"])

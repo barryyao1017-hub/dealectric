@@ -1,5 +1,27 @@
 Store check 2026-12-24: 1999 products read, 238 record changes; cart checks 534 accepted, 18 refused, 11 unanswered; 2 codes retired; 1112 pages reread and edited, 1 waiting.
 
+worker 2026-12-24 (whole day): gather claude haiku 39 jobs (0 failed), gather with no engine 90 jobs (90 failed), research claude-opus-5-6 15 jobs (0 failed); 54 fell back from Codex to Claude.
+worker 2026-12-25 (at 17:25 JST): gather claude haiku 340 jobs (330 failed), 178 agent-min, 2,251,526 new tokens; judge claude-opus-5-6 176 (176 failed); research claude-opus-5-6 15 (15 failed); research codex gpt-6.2-sol 1,394 (0 failed), 1,334 agent-min, 24,252,751 new tokens; 527 fell back from Codex to Claude.
+Claude weekly usage: 99% at the start (held), 0% after the 09:00 JST reset on 12-24, 25% at 15:23 JST on 12-25, 11% at 16:00 JST on 12-26.
+Start 05:06 JST 2026-12-24. Records, codes and sales live 15:30 JST 12-25; page edits live 15:54 JST 12-26.
+
+## Run notes (master)
+
+- **Page edits were a day late.** The second publish failed at 17:42 JST 12-25: main had moved and the rebase hit conflicts in src/gaps.py and src/products.py. The session then ended, so nobody saw it until 15:40 JST 12-26. Merged by hand sentence by sentence (41 places; where both sides changed a sentence, main's newer text won). Product facts checked equal to main on all 1,607 products.
+- **No judge, reader audit, code audit, stock classification or alternatives research.** Codex was out and Claude held at the start; the claude CLI sign-in then expired about 02:40 JST 12-25. 665 products have a script read but no agent read; none of them had a record change.
+- Awin offers failed twice ("Failed to parse URL from /awin/affiliate/..."): no Awin offers in this sale harvest.
+- Hand reverts after bad settle reads: 42+ records restored, 4 `alt`s restored. Mistake patterns 89 and 90 are in growth/storecheck/README.md.
+- Page rereads: 1,347 pages reread, 1,112 edited, 1 failed, 1 carried; 104 edits dropped by the fact-field guard.
+- sample: 20 read, 0 reverted; 3 pages corrected by hand (a false "ships now" quote, an ended Arzopa sale name, an old Jackery price), then the first fixed site-wide (124 places) and the prompt changed.
+- Lint before the final publish: 3,542 findings, 3,073 of them price dates past their age limit (2,803 a day earlier; the rise is the date rolling over).
+- NEW CODES, untested, for the inbox run (some may have been handled since): Soundcore AFSC20; ALLPOWERS AFFAP12, XMAS10; Aurzen CJ10; Hohem HOHEM10OFF, LM40, AFF5, AFTERDARK, LM48, LM85; SwitchBot SWITCHBOT20OFF.
+- Not resolved: 111 "no product data" CHECK lines; botslab G980H kit bundle; creality-sparkx-i7-nano-combo; EVIQO 48A factory-hardwired x2; K&F ND2-32 67/77 mm; 30%+ price moves not opened one by one (Tapo C425/C460 kit, Soundcore AeroClip, Vantrue S1 Pro Max, Wyze feeder, TP-Link Roam 6, Antlion ModMic).
+- Code tracker: 2026-12-26: 128 live codes on 70 of 153 partner brands, 44 Dealectric-only, 20 ending within 14 days, 41 need attention.
+- blind audit on Opus (12-26): 14 pages, 264 claims, 34 wrong and 5 inconsistent; causes: drift 28 (18 of them one event, the BLUETTI AC180 and its cable selling out), miss 8, 3 repeats of known patterns (79, 7, 62). All fixed or removed. Not verified: Crown XLS 1002 price (Amazon checkpoint), DEWALT at Home Depot (error page), BLUETTI "Special Sale" and Renogy "New Launch Offer" banners, the Apex earlier ship notice.
+- audit 7d (2026-12-10..2026-12-24): 10.4% wrong overall; flagged 12.1%, fine 8.6%; 32 repeats of known patterns. Targets (1% wrong, 0 repeats) missed.
+- Fixed from the audit: AC180, two kits and the 20 A cable sold out (83 pages reread); LiTime 24V 100Ah $539.99; Anker C2000 Gen 2 within 5–8 weeks; C300 DC $349.99 in page data, sold out; 14 kits with a sold-out part now say so (generator); duplicate sale lines removed, with a guard in `harvest.py`. Patterns 91 and 92.
+- For the 12-26 run: its agent read calls the AC180 and its 200 W kit in stock. That is wrong (`available` is false on every variant).
+
 # Store check 2026-12-24: what the stores answered
 
 Reads: 1999 products read, 3 failed: sma-sunny-boy-7-0-us-sb7-0-1sp-us-40-with-secure-power-supply, teslatap-mini-60a, westinghouse-igen160s.

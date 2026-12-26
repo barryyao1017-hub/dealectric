@@ -210,6 +210,17 @@ def cmd_status(argv) -> int:
     return 0
 
 
+def same_sale(c: dict, ps: list[dict]) -> dict | None:
+    """The sale already on file that the store has only renamed ("Christmas Sales" / "2026 Christmas Sales"): same event
+    and cycle, same headline once punctuation is dropped. Filed apart, a page listed it twice, once with its end date and
+    once with "no end date given" (LONGER, blind audit 12-24; about ten brands had such pairs)."""
+    norm = lambda s: re.sub(r"[^a-z0-9%$]+", "", (s or "").lower())
+    h = norm(c.get("headline"))
+    if len(h) < 6:
+        return None
+    return next((p for p in ps if p.get("event") == c["event"] and p.get("cycle") == c["cycle"] and norm(p.get("headline")) == h), None)
+
+
 def cmd_apply(argv) -> int:
     day = opt(argv, "--day") or S.today()
     skip = set((opt(argv, "--skip") or "").split(",")) - {""}
@@ -224,7 +235,9 @@ def cmd_apply(argv) -> int:
         if c["id"] in skip:
             continue
         ps = d["brands"].setdefault(c["brand"], [])
-        old = next((p for p in ps if p["id"] == c["id"]), None)
+        old = next((p for p in ps if p["id"] == c["id"]), None) or same_sale(c, ps)
+        if old:
+            c["id"] = old["id"]
         rec = {k: c.get(k) for k in ("id", "event", "cycle", "name", "headline", "start", "end", "url", "code", "source") if c.get(k) not in (None, "")}
         if c.get("announced"):
             rec["announced"] = True
