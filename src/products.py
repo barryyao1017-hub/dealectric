@@ -17938,6 +17938,24 @@ PRODUCTS = [
  "ship_notes": ['Kiwibit lists free standard US shipping. Orders typically take 1–2 business days to process, followed by an estimated 3–7 business days in transit (read 2026-12-27).', 'Kiwibit excludes Alaska, Hawaii, US territories, the Marshall Islands, Palau, PO boxes and military or diplomatic postal addresses from US shipping (read 2026-12-27).'],
  "caveats": ['The 8 W rating is for the panel. Shade can leave the camera running on battery power, so USB-C top-ups may still be needed.', 'The subscription box includes the bracket and USB-C cable. A mounting pole, squirrel baffle, USB power adapter and the All-in-One Bird Feeding Kit are separate.']},
 
+{"slug": 'wattcycle-24v-50ah-group-24-bluetooth-trolling-motor-battery',
+ "brand": 'WattCycle',
+ "program": 'impact:wattcycle',
+ "category": 'lithium-battery',
+ "name": 'WattCycle 24V 50Ah Group 24 LiFePO4 Trolling Motor Battery with Bluetooth',
+ "model": 'WT24V50AH50TMBT-01',
+ "url": 'https://www.wattcycle.com/products/24v-50ah-tm-bluetooth-lifepo4-battery-for-70-100lb-trolling-motors?variant=52159509758248',
+ "price": 249.99,
+ "list_price": 359.99,
+ "verified": '2026-12-27',
+ "specs": [('US store price', '$249.99 for one new battery, with a $359.99 compare-at price'), ('Equipment', 'Compatible 24 V trolling motors in the 70–100 lb thrust class. Check the motor’s maximum current draw.'), ('System voltage', '24 V class, 25.6 V nominal'), ('Rated capacity', '50 Ah at 25.6 V nominal, or 1,280 Wh'), ('Continuous discharge', '50 A per battery, rated at 1,280 W maximum continuous output'), ('Cold charging', 'Low-temperature charge cutoff. WattCycle lists 32°F (0°C) as the minimum charging temperature. No built-in heater.'), ('Charger', '29.2 V LiFePO4 charger sold separately. WattCycle recommends 10 A.'), ('Case and weight', 'BCI Group 24, 10.24 × 6.61 × 8.35 in (L × W × H), 20.61 lb, M8 terminals'), ('Monitoring', 'Bluetooth 5.0 shows remaining charge, voltage and battery temperature in the WattCycle app'), ('Enclosure', 'IP65 dust and splash protection')],
+ "warranty": 'WattCycle covers qualifying defects in materials and workmanship for five years from purchase. Registration within three months extends coverage to seven years total. Read 2026-12-27.',
+ "returns": 'WattCycle accepts eligible returns within 30 days of delivery if the battery is unused, uninstalled and returned with its original packaging and accessories. The buyer pays return shipping for a change of mind, and the policy’s fee table lists a restocking fee. Read 2026-12-27.',
+ "summary": 'This Group 24 LiFePO4 battery supplies 1,280 Wh at 25.6 V nominal and lets anglers check remaining charge from their phone. WattCycle rates one battery for 50 A continuous, so the motor’s maximum current draw determines fit within the advertised thrust range.',
+ "fit": 'It suits anglers with one Group 24 space and a compatible 24 V motor that draws 48 A at full power. For a sustained 56 A or 60 A load, the Redodo 24V 100Ah Group 31 Trolling Motor Bluetooth Lithium Battery is rated for 100 A continuous and fits a larger Group 31 tray.',
+ "ship_notes": ['WattCycle lists free UPS Ground or FedEx shipping, with 1–2 business days for processing and 2–5 business days in transit. Read 2026-12-27.', 'WattCycle ships only within the contiguous US. Alaska, Hawaii and Puerto Rico are excluded. Read 2026-12-27.'],
+ "caveats": ['The 1 Pack contains one battery. The 29.2 V LiFePO4 charger is sold separately. WattCycle calls for connecting a charger to activate the battery on first use or after manual shutdown.', 'The BMS overcurrent protection is timed at 60 A for 9–12 seconds and 100 A ± 10 A for 0.7–2 seconds. Size the motor load against the 50 A continuous rating.', 'WattCycle’s manual calls for keeping the battery above water and using a separate battery for engine starting.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
