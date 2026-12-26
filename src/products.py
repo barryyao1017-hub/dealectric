@@ -17794,6 +17794,24 @@ PRODUCTS = [
  "ship_notes": ['Lumintop generally dispatches within 1–3 business days after payment verification and estimates another 7–15 days for delivery in most regions (2026-12-27).', 'The Green variant is sold out (2026-12-27).'],
  "caveats": ['Heat protection reduces output on High and Turbo. Lumintop’s published runtimes for those modes include the lower-output portion.', 'A USB wall adapter is outside the supplied kit.', 'The rubber USB-C cover must be seated after charging to maintain water resistance.', 'Lumintop warns against direct UV exposure to eyes and skin.']},
 
+{"slug": 'timeusb-24v-50ah-lithium-trolling-motor-battery',
+ "brand": 'Timeusb',
+ "program": 'goaffpro:timeusb',
+ "category": 'lithium-battery',
+ "name": 'Timeusb 24V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection',
+ "model": 'T24V50-50-TM-8-A70, 1 Pack',
+ "url": 'https://www.timeusbpower.com/products/24v-50ah-lithium-trolling-motor-battery?variant=45680257433821',
+ "price": 269.99,
+ "list_price": 419.99,
+ "verified": '2026-12-27',
+ "specs": [('US store price', '$269.99 for one new battery, with a $419.99 compare-at price'), ('Equipment', '70–100 lb thrust 24 V trolling motors and compatible electric outboards'), ('System voltage', '24 V class, 25.6 V nominal'), ('Rated capacity', '50 Ah at 25.6 V nominal (1,280 Wh)'), ('Continuous discharge', '50 A per battery, rated at 1,280 W maximum continuous output'), ('Short-duration discharge', '60 A for up to 30 minutes and 250 A for 1 second'), ('Cold-charge protection', 'Charging stops below 32°F (0°C) and resumes above 41°F (5°C). Cutoff only, with no self-heating.'), ('Charging', '28.8 V ± 0.4 V CC/CV, with 10 A recommended'), ('Size and weight', '10.24 × 6.61 × 8.27 in (L × W × H), about 21.2 lb'), ('Enclosure', 'IP65 with M8 terminals')],
+ "warranty": 'Timeusb’s five-year limited warranty covers defects in materials or workmanship for the original buyer. Proof of purchase is required, and Timeusb directs US buyers to register. Cell coverage requires a full charge within seven days of purchase and at least once every three months. Read 2026-12-27.',
+ "returns": 'Direct-store buyers have 30 days from delivery to request a return and obtain an RMA. Timeusb covers return shipping for defects, delayed shipping, or damaged packaging. For other returns, it deducts return shipping and handling from the refund. A restocking fee applies if the item is returned outside its original condition. Read 2026-12-27.',
+ "summary": 'This 24 V LiFePO4 trolling motor battery stores 1,280 Wh and weighs about 21.2 lb. Its 50 A continuous rating clears the 48 A maximum draw Newport lists for the 86 lb L Series on current alone. Timeusb allows 60 A for up to 30 minutes and blocks charging below freezing.',
+ "fit": 'It suits anglers whose 24 V motor accepts the pack’s voltage and draws no more than 50 A at maximum power. For longer outings or motors that need more continuous current, the Redodo 24V 100Ah LiFePO4 Battery offers 2,560 Wh and 100 A continuous discharge.',
+ "ship_notes": ['Timeusb offers free shipping to the contiguous 48 states. It excludes Alaska, Hawaii, and Puerto Rico. The product page quotes 2–5 days, and the shipping policy specifies one weekday for handling, 2–5 weekdays in transit, and typically 3–8 working days from order to delivery. Read 2026-12-27.', 'Items in a multi-item order may ship separately if they are stocked in different warehouses. Read 2026-12-27.', 'The 2 Pack was available for $531.99 and the 4 Pack for $1,047.99. The bundle with a 29.2 V 20 A charger was sold out. Read 2026-12-27.'],
+ "caveats": ['The 1 Pack includes the battery, a manual, two M8 terminal bolts, two plastic nut caps, and two flat washers. A compatible LiFePO4 charger is sold separately.', 'Timeusb stops discharge below −4°F and excludes water pumps, electric jacks, electric stackers or lifts, and pool vacuums.', 'Newport specifies lithium battery output below 25.6 V for its 24 V trolling motors. L Series owners need to verify the pack’s actual output voltage with Timeusb before pairing it with the motor.', 'Timeusb states the five-year warranty and original-buyer, proof-of-purchase, and charging requirements in its limited warranty. Its return policy gives direct buyers 30 days from receipt and requires return authorization. Both policies were read 2026-12-27.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
