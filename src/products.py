@@ -17668,6 +17668,24 @@ PRODUCTS = [
  "ship_notes": ['The US Tapo Store showed Add to cart for the single camera at $74.99 on 2026-12-22 and advertised free ground shipping on orders of $49 or more.'],
  "caveats": ['Add a microSD card for local recording. Tapo Care cloud storage requires a subscription.', 'Use the DC power adapter with either network connection.']},
 
+{"slug": 'aula-f75',
+ "brand": 'AULA',
+ "program": 'goaffpro:aula',
+ "category": 'keyboard',
+ "name": 'AULA F75 75% Wireless Mechanical Keyboard, ANSI, Sea Salt Blue, Reaper Linear',
+ "model": 'F75',
+ "url": 'https://aulakeyboard.com/product/aula-f75/?currency=USD',
+ "price": 69.98,
+ "list_price": None,
+ "verified": '2026-12-27',
+ "specs": [('Use', 'Everyday typing and gaming.'), ('Layout and footprint', '75% US ANSI with 80 keys, an F1–F12 row, dedicated arrows and a rotary knob. No number pad. 322.7 × 143.2 × 43.1 mm.'), ('Complete keyboard price', '$69.98 assembled in Sea Salt Blue with Reaper switches at AULA Keyboard, read 2026-12-27.'), ('Switch sensing', 'Conventional mechanical contacts.'), ('Installed switches and sound', 'Factory-lubed LEOBOG Reaper linears with an audible, poppy keystroke. Five layers of damping soften case resonance.'), ('Switch height and replacement', 'Standard-height MX-style switches. The hot-swap sockets accept most 3-pin and 5-pin MX-style mechanical switches.'), ('Connections', 'USB-C wired, 2.4 GHz USB receiver or Bluetooth 5.0 with up to three paired devices.'), ('Polling rate', '1,000 Hz over USB-C and 2.4 GHz, and 125 Hz over Bluetooth, per AULA’s manual.'), ('Battery', '4,000 mAh. AULA rates it at about 17.5 hours with the default lighting and 266.5 hours with all lighting off.'), ('Build and controls', 'ABS plastic case, gasket mount, per-key RGB and an aluminum knob for volume or lighting.'), ('In the box', 'The standard F75 kit includes the assembled keyboard, 2.4 GHz receiver, USB-C cable, combined keycap and switch puller, and manual.')],
+ "warranty": 'For warranty help, buyers can contact AULA Keyboard support at support@aulakeyboard.com (read 2026-12-27).',
+ "returns": 'Request authorization within 7 days of tracked delivery. AULA limits standard returns to quality issues that support cannot resolve and asks for the original packaging and proof of purchase. Buyers pay return shipping, and original shipping fees and duties are nonrefundable. Discretionary change-of-mind refunds carry a 10% deduction (read 2026-12-27).',
+ "summary": 'The AULA F75 is a $69.98 prebuilt mechanical keyboard with 80 keys, hot-swappable Reaper linears, a volume knob and three ways to connect. Laptop Mag’s Stevie Bonifield reached 100 words per minute at 98% accuracy on Monkeytype using a Reaper-equipped Epomaker x AULA F75.',
+ "fit": 'It suits buyers who share a desk between typing and gaming and want to keep the function row and arrow keys in a compact footprint. Buyers who want adjustable actuation, Rapid Trigger or factory-installed silent switches can choose the GamaKay TK75HE V2 with Phoenix V3 switches.',
+ "ship_notes": ['AULA typically dispatches standard orders within 1–3 business days. Processing can take up to 15 business days during holidays, promotions or peak periods (read 2026-12-27).', 'After dispatch, AULA estimates 7–14 business days for standard shipping and 1–5 business days for express, where available (read 2026-12-27).', 'Standard shipping excludes Puerto Rico, Guam, some remote U.S. areas and APO/FPO military addresses. P.O. boxes may also be ineligible depending on destination and carrier (read 2026-12-27).'],
+ "caveats": ['The standard F75 box list excludes a wrist rest and wall charger.', 'AULA recommends charging from a computer’s USB port and advises against using fast phone chargers.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
