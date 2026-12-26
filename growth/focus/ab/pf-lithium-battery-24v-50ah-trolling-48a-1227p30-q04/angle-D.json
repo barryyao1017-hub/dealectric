@@ -1,0 +1,147 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that Newport recommends full-throttle bursts under 5 minutes on its 24 V, 48 A NV 86 when powered by lithium because sustained higher voltage can overheat the motor.",
+ "standout": 3,
+ "standout_why": "The six LiTime listing URLs and the cited Redodo listing cover battery-side current. The LiTime comparison discusses BMS shutdown and short-term current ratings. Timeusb, WattCycle and Ionic also give battery-side limits, and the Redodo manual gives resting voltage. None of those pages gives Newport's motor-side full-throttle limit. Newport's own compatibility guide explicitly names the 86 lb motor, even though the guide's title says 12 V. Sources were read 2026-12-27.",
+ "decides": "A 50 A continuous pack clears a verified 48 A maximum draw by 2 A. For the NV 86, Newport's own 24 V 50 Ah pack is the documented pairing for operation within Newport's throttle guidance. If the shopper needs sustained full throttle on that motor, a bigger BMS leaves the motor's overheating limit in place. For a different 24 V motor rated for the pack's actual lithium output, WattCycle, Power Queen, Timeusb, Redodo and LiTime all clear 48 A on their published continuous ratings.",
+ "candidates": [
+  "Newport 24V 50Ah Lithium LiFePO4 Battery",
+  "WattCycle 24V 50Ah TM Bluetooth Group 24",
+  "Power Queen 24V 50Ah Smart",
+  "Timeusb 24V 50Ah Trolling Motor",
+  "Redodo 24V 50Ah Bluetooth Trolling Motor",
+  "LiTime 24V 50Ah TM Bluetooth"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Newport NV 86 maximum draw",
+   "value": "48 A at 24 V DC",
+   "source": "https://newportvessels.com/products/nv-series-saltwater-trolling-motor",
+   "source_title": "NV Series - Electric Trolling Motor for Salt & Freshwater",
+   "read": "2026-12-27",
+   "note": "Newport's product specifications assign 48 A maximum draw to the 86 lb model. A pack rated for 50 A continuous has 2 A of current margin."
+  },
+  {
+   "product": "general",
+   "label": "Newport NV 86 full-throttle guidance on lithium",
+   "value": "Under 5 minutes per full-throttle burst",
+   "source": "https://newportvessels.com/blogs/learn/newport-12v-lithium-batteries-trolling-motor-compatibility-guide",
+   "source_title": "Newport 12V Lithium Batteries - Trolling Motor Compatibility Guide",
+   "read": "2026-12-27",
+   "note": "Newport reports that lithium sustained higher voltage than AGM and motor temperature continued rising under constant load. Its recommendations explicitly include the 86 lb motor and flag prolonged operation above 40 A. The five-minute figure is operating guidance from Newport."
+  },
+  {
+   "product": "general",
+   "label": "Newport guidance on third-party lithium output",
+   "value": "Below 25.6 V output",
+   "source": "https://newportvessels.com/pages/lithium-batteries-with-trolling-motors",
+   "source_title": "Lithium Batteries With Trolling Motors?",
+   "read": "2026-12-27",
+   "note": "Newport's support page bases this guidance on actual output voltage and explicitly endorses its own 24 V lithium battery for the 86 lb motor. Its own battery manual lists 25.6 V as operating and nominal voltage, so the explicit pairing is stronger evidence than applying the generic number to a nameplate."
+  },
+  {
+   "product": "Newport 24V 50Ah Lithium LiFePO4 Battery",
+   "label": "Continuous discharge, surge and charging",
+   "value": "50 A continuous, 150 A for 5 s, 29.2 V charging",
+   "source": "https://cdn.shopify.com/s/files/1/0520/3954/9089/files/24B1000204-24V50Ah_Newport-Bluetooth-Lithium-Battery_Owners-Manual_Digital_1.pdf?v=1762366242",
+   "source_title": "Newport 24V 50Ah Bluetooth Lithium Battery Owner's Manual",
+   "read": "2026-12-27",
+   "note": "The manual also lists 25.6 V nominal and operating voltage and a 20 V low-voltage disconnect. Nominal energy is 1,280 Wh from 25.6 V × 50 Ah."
+  },
+  {
+   "product": "Newport 24V 50Ah Lithium LiFePO4 Battery",
+   "label": "U.S. maker-store price",
+   "value": "$659.99 for one battery",
+   "source": "https://newportvessels.com/products/newport-24v-50ah-lithium-battery-lifepo4",
+   "source_title": "24V 50Ah LiFePO4 Lithium Battery – Lightweight, Durable Power",
+   "read": "2026-12-27",
+   "note": "Displayed price before any cart discount. The page exposed both Add to cart and Notify Me When Available controls, so it did not resolve purchase availability."
+  },
+  {
+   "product": "WattCycle 24V 50Ah TM Bluetooth Group 24",
+   "label": "Continuous discharge and first overcurrent threshold",
+   "value": "50 A continuous, 60 A first-stage overcurrent at 9–12 s",
+   "source": "https://www.wattcycle.com/products/24v-50ah-tm-bluetooth-lifepo4-battery-for-70-100lb-trolling-motors",
+   "source_title": "WattCycle 24V 50Ah Group 24 LiFePO4 Trolling Motor Battery",
+   "read": "2026-12-27",
+   "note": "WattCycle's spec table gives the timed figure as an overcurrent protection threshold. The page showed $249.99 for one battery and lists 25.6 V nominal, 1,280 Wh and 29.2 ± 0.32 V charging."
+  },
+  {
+   "product": "Power Queen 24V 50Ah Smart",
+   "label": "Continuous and timed discharge",
+   "value": "50 A continuous, 60 A for 30 min",
+   "source": "https://ipowerqueen.com/products/power-queen-24v-50ah-smart-lifepo4-battery?variant=42925159219245",
+   "source_title": "Power Queen 24V 50Ah Smart Lithium Battery",
+   "read": "2026-12-27",
+   "note": "The U.S. 1-Pack variant 42925159219245 showed $267.74. Power Queen lists 25.6 V nominal, 1,280 Wh and 28.8 ± 0.4 V charging."
+  },
+  {
+   "product": "Timeusb 24V 50Ah Trolling Motor",
+   "label": "Continuous and timed discharge",
+   "value": "50 A continuous, 60 A for 30 min, 250 A for 1 s",
+   "source": "https://www.timeusbpower.com/products/24v-50ah-lithium-trolling-motor-battery",
+   "source_title": "Timeusb 24V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection",
+   "read": "2026-12-27",
+   "note": "The product page's embedded variant data lists U.S. 1-Pack 45680257433821 as available at $269.99. The spec table lists 25.6 V nominal, 1,280 Wh and 28.8 ± 0.4 V charging."
+  },
+  {
+   "product": "Redodo 24V 50Ah Bluetooth Trolling Motor",
+   "label": "Continuous and timed discharge",
+   "value": "50 A continuous, 60 A for 30 min, 250 A for 1 s",
+   "source": "https://www.redodopower.com/products/redodo-24v-50ah-trolling-motor-battery-with-bluetooth?variant=41466086457434",
+   "source_title": "Redodo 24V 50Ah Lithium Trolling Motor Battery with Bluetooth",
+   "read": "2026-12-27",
+   "note": "The selected 1 Pack showed $269.99. Redodo lists 25.6 V nominal, 1,280 Wh and 28.8 ± 0.4 V charging. The listing also offers a battery-plus-charger option."
+  },
+  {
+   "product": "Redodo 24V 50Ah Bluetooth Trolling Motor",
+   "label": "Resting terminal voltage at full charge",
+   "value": "At least 26.66 V at 100% state of charge",
+   "source": "https://m.media-amazon.com/images/I/913zfOpyhDL.pdf#page=5",
+   "source_title": "Redodo 24V 50Ah Trolling Motor Bluetooth LiFePO4 Battery User Manual",
+   "read": "2026-12-27",
+   "note": "Redodo's reference table calls for 30 minutes of rest with the charger and load disconnected. This is the voltage the connected motor can initially see with the throttle off. The table gives no 48 A terminal-voltage measurement."
+  },
+  {
+   "product": "LiTime 24V 50Ah TM Bluetooth",
+   "label": "Continuous and timed discharge",
+   "value": "50 A continuous, 60 A for 30 min, 250 A for 1 s",
+   "source": "https://www.litime.com/products/litime-24v-50ah-tm-bluetooth-lifepo4-battery",
+   "source_title": "LiTime 24V 50Ah LiFePO4 Lithium Trolling Motor Battery",
+   "read": "2026-12-27",
+   "note": "The feature section gives the 30-minute rating and the spec table gives the continuous and one-second ratings. The battery-only 1 Pack showed $349.99. LiTime lists 25.6 V nominal and 1,280 Wh."
+  },
+  {
+   "product": "general",
+   "label": "Higher-current 24 V motors outside this shortlist",
+   "value": "56 A maximum for Minn Kota 80 lb and 60 A maximum for Minn Kota QUEST 24V",
+   "source": "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide",
+   "source_title": "Trolling Motor Wiring and Battery Guide",
+   "read": "2026-12-27",
+   "note": "Both maker-rated maxima exceed the shortlisted packs' 50 A continuous discharge rating."
+  },
+  {
+   "product": "Sunder Battery 24V 50Ah LiFePO4 Battery",
+   "label": "Battery excluded by current rating",
+   "value": "10 A continuous, 40 A maximum",
+   "source": "https://sunderbattery.com/products/24v-50ah-lifepo4-battery-1200wh.html",
+   "source_title": "24V 50Ah LiFePO4 Battery 1200Wh",
+   "read": "2026-12-27",
+   "note": "The maker's parameter table puts even maximum discharge 8 A below the shopper's 48 A load."
+  }
+ ],
+ "unsourced": [
+  "The shopper's exact motor model. Newport NV 86 is the maker-documented 48 A example.",
+  "A model-specific terminal-voltage trace at 48 A across state of charge, or Newport approval for the third-party packs on the NV 86. Checked maker listings, available manuals, Newport support and reviewer coverage. The WattCycle manual has a general 25°C charge-discharge curve and the Redodo manual has a resting-voltage table.",
+  "Today's selected Redodo battery-plus-charger total and exact bundle variant. The product and comparison pages named the option, but the selected bundle price was unavailable in the pages read. Storecheck returned HTTP 429 on the attempted Shopify checks, so quoted prices came from the opened U.S. storefront pages or their embedded variant data.",
+  "Whether the standard Newport pack could ship immediately. The U.S. product page exposed both purchase and availability-notification controls."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
