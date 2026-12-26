@@ -17740,6 +17740,24 @@ PRODUCTS = [
  "ship_notes": ['This variant ships from Meike’s US warehouse. Shipping charges are calculated at checkout (read 2026-12-27).'],
  "caveats": ['Eye detection and tracking depend on the camera body. Linear manual focus follows the camera’s settings.', 'Stabilization relies on the camera’s in-body system. Meike specifies a dust- and moisture-resistant seal at the lens mount.', 'Mike Prince’s Nikon Z review box contained the lens, hood and both caps. A carrying pouch or case is a separate purchase.']},
 
+{"slug": 'weikav-eg75-he',
+ "brand": 'Weikav',
+ "program": 'goaffpro:weikav',
+ "category": 'keyboard',
+ "name": 'Weikav EG75 HE 75% Wired Hall Effect Keyboard, Black Anodized, Ice Blade',
+ "model": 'EG75 HE',
+ "url": 'https://weikav.com/product/weikav-eg75-he/',
+ "price": 177.0,
+ "list_price": None,
+ "verified": '2026-12-27',
+ "specs": [('Use', 'Competitive FPS gaming with adjustable actuation and Rapid Trigger.'), ('Layout', '75% ANSI with F1–F12, dedicated arrow keys, Insert, Delete, Page Up and Page Down. No number pad.'), ('Complete keyboard price', '$177 at Weikav for the assembled Black Anodized / Ice Blade / Wired configuration.'), ('Switch sensing', 'Hall effect with preinstalled, hot-swappable Ice Blade magnetic switches.'), ('Switch feel and sound', 'Weikav rates Ice Blade at 35 ± 5 g operating force. The case has five layers of sound damping, and Weikav lists no dedicated silent-switch option.'), ('Switch and case profile', 'MX-style Ice Blade housings with 3.30 ± 0.4 mm total travel. The front of the case is 18 mm high.'), ('Connection and polling', 'Wired USB-C with 8,000 Hz polling rated by Weikav.'), ('Rapid Trigger', 'Adjustable from 0.01 to 3.4 mm with 0.001 mm precision, according to Weikav.'), ('Case and mount', 'CNC-machined anodized 6063 aluminum, gasket mount and polycarbonate plate. 316.4 × 136.3 mm, about 1.68 kg.'), ('Configuration', 'Web driver and ECHO RGB. Weikav lists Windows, macOS and Linux compatibility.')],
+ "warranty": 'Weikav covers hardware defects under normal use for one year from delivery on direct purchases. It sends replacement parts for the buyer to install first and replaces the board if a part cannot fix the issue. Weikav pays shipping for approved warranty replacements. Policy read 2026-12-27.',
+ "returns": 'For eligible defective, damaged or incorrect items, the buyer must contact Weikav within 30 days of delivery and obtain approval before sending anything back. The US policy excludes change-of-mind returns and lists sale items as ineligible. Policy read 2026-12-27.',
+ "summary": 'The EG75 HE is a $177 assembled 75% Hall effect gaming keyboard with a 6063 aluminum case, a full function row and dedicated arrows. Weikav rates its wired USB-C connection at 8,000 Hz and lists a 0.01–3.4 mm Rapid Trigger range. Minai at 371blog measured the anodized silver review unit at about 1.8 kg.',
+ "fit": 'It suits FPS players who want adjustable magnetic switches, a substantial aluminum case and enough desk space for wide mouse movements without giving up the function row or arrows. The Gamakay TK75HE V2 with Phoenix V3 silent switches is a better fit for shoppers who want quieter keys or a wireless connection.',
+ "ship_notes": ['The product page says orders ship within 48 hours of confirmation. Weikav’s general policy says in-stock orders normally process within three business days and excludes weekends and public holidays from processing. Read 2026-12-27.', 'Estimated US transit is 7–12 business days after dispatch. Some remote, island and military addresses may fall outside standard carrier coverage. US orders may incur separate import charges. Read 2026-12-27.', 'Orders with multiple items may arrive in separate parcels on different days without an extra standard shipping charge for the split. Read 2026-12-27.', 'The Pink Spray / Ice Blade and Orange Spray / Ice Blade variants are out of stock. Read 2026-12-27.'],
+ "caveats": ['The wired package includes an assembled keyboard and a USB cable. This configuration has no Bluetooth or 2.4 GHz mode.', 'Normal wear, accidental damage, unauthorized modifications and problems caused by self-directed firmware flashing are excluded from Weikav’s warranty. Policy read 2026-12-27.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
