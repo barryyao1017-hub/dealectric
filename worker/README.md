@@ -55,7 +55,9 @@ GitHub Pages unchanged (since 2026-10-28 the Worker is routed for `dealectric.co
   as Linux Chrome 138) gets its HTML with `utm_source=<agent>` added to every dealectric.com link (`muse` only when
   signed by Meta or muse.ai, `chatgpt-agent`, `exa`, `duckassist`, `hark`, `jina`, else `signed-agent`, from the
   `Signature-Agent` header; an unsigned one by its user agent, `keenable`, `mistral`, `google-lens`, else `agent-other`;
-  names since 2026-12-26, older `agent_pages` rows relabelled). The shopper's tap on a link
+  names since 2026-12-26, older `agent_pages` rows relabelled). Meta's indexer, `meta-webindexer`, is `muse` whatever
+  category Cloudflare verifies it under (it moved from "AI Assistant" to "Page Preview" about 11-24 and went untagged
+  until 12-26, DLC-503); it reads thousands of pages a day, so only 1 read in 50 gets an `agent_pages` row). The shopper's tap on a link
   the agent handed over then carries the tag into `clicks` / `landings`. `/go/` URLs written in page text, JSON-LD and
   `<meta content>` (the description a link preview reads) get the tag too: Muse copied an untagged one from there. Each such page or text fetch also writes a
   row to D1 `agent_pages` (path, user agent, country, ASN and network name, `Signature-Agent`, `Signature-Input`).

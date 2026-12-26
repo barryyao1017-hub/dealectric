@@ -69,7 +69,9 @@ async function passThrough(url, request, env, ctx) {
   const agent = agentBrowser(request, env);
   if (!agent) return res;
   // Pages and text files only: the browser's stylesheet, image and font requests add nothing.
-  if (/text\/html|text\/plain|text\/xml|application\/(json|xml)/.test(res.headers.get("content-type") || "")) ctx.waitUntil(logAgentPage(url, request, res.status, agent, env).catch((e) => console.error("agent_pages insert failed", e)));
+  // Meta's indexer reads thousands of pages a day: one row in INDEXER_SAMPLE is logged (multiply to estimate).
+  const sampled = !META_INDEXER.test(request.headers.get("user-agent") || "") || Math.random() < 1 / INDEXER_SAMPLE;
+  if (sampled && /text\/html|text\/plain|text\/xml|application\/(json|xml)/.test(res.headers.get("content-type") || "")) ctx.waitUntil(logAgentPage(url, request, res.status, agent, env).catch((e) => console.error("agent_pages insert failed", e)));
   return tagLinks(res, agent);
 }
 
@@ -108,9 +110,17 @@ function untaggedSource(request, res) {
 const SIGNERS = [[/chatgpt\.com|openai\.com/i, "chatgpt-agent"], [/meta\.com|facebook\.com|fb\.com|muse/i, "muse"],
   [/exa\.ai/i, "exa"], [/duckduckgo\.com/i, "duckassist"], [/hark\.com/i, "hark"], [/jina\.ai/i, "jina"]];
 const UNSIGNED_AGENTS = [[/Keenable/i, "keenable"], [/MistralAI/i, "mistral"], [/Google-Lens/i, "google-lens"], [/DuckAssistBot/i, "duckassist"], [/ExaUser/i, "exa"]];
+// Meta's indexer (2026-12-26, DLC-503, Barry: restore the tag). meta-webindexer is the fetcher behind Muse's answers
+// and the source of the 688 "muse" rows of 11-03..11-23. About 11-24 Cloudflare moved it from "AI Assistant" to
+// "Page Preview", so its pages silently lost the tag and a shopper Muse sent arrived as "direct". It is named here by
+// user agent plus Cloudflare's verification, whatever the category becomes next.
+const META_INDEXER = /meta-webindexer/i;
+const INDEXER_SAMPLE = 50;
 function agentBrowser(request, env) {
   const ua = request.headers.get("user-agent") || "";
-  const verified = (request.cf || {}).verifiedBotCategory === "AI Assistant" || (env.TEST_AGENT_UA && ua === env.TEST_AGENT_UA);
+  const cat = (request.cf || {}).verifiedBotCategory || "";
+  if (META_INDEXER.test(ua) && (cat || (env.TEST_AGENT_UA && request.headers.get("x-dlc-test") === env.TEST_AGENT_UA))) return "muse";
+  const verified = cat === "AI Assistant" || (env.TEST_AGENT_UA && ua === env.TEST_AGENT_UA);
   if (!verified || AI_UA.test(ua)) return null;
   // Web Bot Auth: a signed agent names its key directory in Signature-Agent. Meta's fetcher for Muse sends
   // "https://www.meta.com" (meta-webindexer/1.1, ed25519, agent_pages row 1, 11-03) or "https://muse.ai" (from 11-22).
