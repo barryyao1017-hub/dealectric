@@ -1,0 +1,111 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the exact $519.99 LiTime 12V 200Ah Bluetooth battery is rated for 100 A continuous discharge, so two in parallel store 5.12 kWh but have a combined ceiling of 200 A, or 2.56 kW DC at nominal voltage.",
+ "standout": 2,
+ "standout_why": "WattMojo rates the non-Bluetooth LiTime PLUS at 200 A. KeptPowered and PowerVerdict cover the 200 A Mini Bluetooth model. Eco Solar Kits explains current sharing but does not give the limit for LiTime variant 45632552435932, the model that matches the saved answer’s price. The new finding changes the pick for a shopper who needs 3 kW continuously. Sources read 2026-12-27: https://wattmojo.com/best-12v-200ah-lifepo4-battery/ , https://keptpowered.com/litime-12v-200ah-lifepo4-battery-review/ , https://power-verdict.com/guides/best-12v-200ah-lifepo4-battery/ , https://ecosolarkits.com/blogs/guides/batteries-in-series-vs-parallel , https://www.litime.com/products/12v-200ah-bluetooth-lithium-battery?variant=45632552435932",
+ "decides": "For a 12 V bank expected to deliver 3 kW continuously, rule out the $519.99 LiTime Bluetooth model. At 12.8 V, that load needs about 234 A even before inverter losses. The Timeusb A160N two-pack is the value pick among the checked 200 A-per-battery options for above-freezing charging and compatible loads. The A160 two-pack costs the same and uses slightly larger cases. WattCycle Plus is the value alternative when an automatic cold-charge cutoff matters. If Bluetooth and higher current both matter, choose the 200 A LiTime Xtra Mini RV. Check the inverter’s DC demand at its low operating voltage and verify the installed bank’s current sharing and protection before counting on the sum of the two battery ratings.",
+ "candidates": [
+  "Timeusb 12V 200Ah Plus Deep Cycle A160N",
+  "Timeusb 12V 200Ah Plus Solar A160",
+  "WattCycle 12V 200Ah Plus",
+  "LiTime 12V 200Ah Bluetooth Smart",
+  "LiTime 12V 200Ah Xtra Mini Group 31 RV Bluetooth",
+  "Renogy Pro 12V 200Ah Smart Self-Heating",
+  "Redodo 12V 200Ah Plus"
+ ],
+ "findings": [
+  {
+   "product": "LiTime 12V 200Ah Bluetooth Smart",
+   "label": "Continuous discharge and parallel-bank ceiling",
+   "value": "100 A and 1,280 W DC per battery. Two in parallel reach at most 200 A, or 2.56 kW DC at 12.8 V, under ideal current sharing.",
+   "source": "https://www.litime.com/products/12v-200ah-bluetooth-lithium-battery?variant=45632552435932",
+   "source_title": "LiTime 12V 200Ah Bluetooth Lithium Battery for RVs, Marine",
+   "read": "2026-12-27",
+   "note": "LiTime’s US store showed the in-stock 1 Pack at $519.99, or $1,039.98 for two singles before code and tax. Two packs at 12.8 V and 200 Ah each give 400 Ah and 5.12 kWh nominal. LiTime’s separate 500 A rating lasts one second."
+  },
+  {
+   "product": "general",
+   "label": "DC current for a 3 kW continuous inverter load",
+   "value": "234.4 A at 12.8 V with ideal conversion, or about 269 A at 87% full-load efficiency",
+   "source": "https://www.renogy.com/collections/inverters/products/3000w-12v-pro-pure-sine-wave-inverter-with-ecosleep-mode",
+   "source_title": "Renogy 3000W 12V Pure Sine Wave Inverter w/ EcoSleep Mode",
+   "read": "2026-12-27",
+   "note": "Renogy specifies 3,000 W rated AC output and at least 87% full-load efficiency. These are calculated examples using 3,000 W divided by battery voltage and efficiency. Current rises as the voltage at the inverter falls."
+  },
+  {
+   "product": "general",
+   "label": "What limits current sharing",
+   "value": "Equal-resistance paths to each battery",
+   "source": "https://www.victronenergy.com/media/pg/The_Wiring_Unlimited_book/en/battery-bank-wiring.html",
+   "source_title": "Victron Energy Wiring Unlimited, Battery bank wiring",
+   "read": "2026-12-27",
+   "note": "Victron explains that cable, lug and terminal resistance affect how the bank splits current. It shows busbars and equal-length branch leads as one way to balance the paths. The sum of the individual ratings is a ceiling."
+  },
+  {
+   "product": "Timeusb 12V 200Ah Plus Deep Cycle A160N",
+   "label": "Continuous discharge, parallel support and two-pack price",
+   "value": "200 A continuous and 800 A for one second per battery. Up to four identical batteries in parallel. $673.18 for two.",
+   "source": "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+   "source_title": "Timeusb 12V 200Ah Plus Deep Cycle Battery",
+   "read": "2026-12-27",
+   "note": "The maker page’s variant data show the 2 Pack available at that US store price before code and tax. SKU T12V200-200-Plus-8-A160N-pack2, variant 45755511734493. Each case is 20.95 × 8.15 × 8.5 in. The two rated 2,560 Wh packs give 5.12 kWh nominal. Timeusb lists a 32°F minimum charge temperature and excludes water pumps and electric jacks."
+  },
+  {
+   "product": "Timeusb 12V 200Ah Plus Solar A160",
+   "label": "Continuous discharge, parallel support and two-pack price",
+   "value": "200 A continuous and 800 A for one second per battery. Up to four batteries in parallel. $673.18 for two.",
+   "source": "https://www.timeusbpower.com/products/12v-200ah-plus-lifepo4-battery",
+   "source_title": "Timeusb 12V 200Ah Plus LiFePO4 Solar Battery",
+   "read": "2026-12-27",
+   "note": "The maker page’s variant data show the 2 Pack available at that US store price before code and tax. SKU T12V200-200-Plus-8-A160-pack2, variant 43441678254301. Each case is 21 × 8.2 × 8.5 in. Timeusb requires the same battery type, voltage, capacity and BMS, purchased within one month. Use a matched A160 pair."
+  },
+  {
+   "product": "WattCycle 12V 200Ah Plus",
+   "label": "Continuous discharge and cold-charge protection",
+   "value": "200 A continuous per battery. Charging cuts off at 32°F and automatically resumes at 41°F.",
+   "source": "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery",
+   "source_title": "WattCycle 12V 200Ah Plus 200A BMS LiFePO4 Deep Cycle Battery",
+   "read": "2026-12-27",
+   "note": "The US store displayed $369.99 for one, or $739.98 for two singles before code and tax. The maker lists 4S4P expansion and a 19.0 × 6.6 × 9.4 in case."
+  },
+  {
+   "product": "LiTime 12V 200Ah Xtra Mini Group 31 RV Bluetooth",
+   "label": "Continuous discharge on the higher-current Bluetooth version",
+   "value": "200 A and 2,560 W DC continuous per battery",
+   "source": "https://www.litime.com/products/12v-200ah-xtra-mini-rv-lithium-battery?variant=47608591417564",
+   "source_title": "LiTime 12V 200Ah Xtra Mini Group 31 Bluetooth Lithium Battery for RV, Camping & Off-Grid",
+   "read": "2026-12-27",
+   "note": "LiTime’s US store showed $679.99 for variant 47608591417564, the 1 Pack, and $1,339.58 for the separate 2 Pack before code and tax. The case is 13.11 × 6.93 × 9.45 in, or 10.04 in tall with terminals."
+  },
+  {
+   "product": "Renogy Pro 12V 200Ah Smart Self-Heating",
+   "label": "Continuous discharge and bank topology",
+   "value": "200 A continuous per battery. Parallel only, up to eight batteries.",
+   "source": "https://www.renogy.com/cdn/shop/files/UM_2012V_20200Ah_20Pro_20Series_20Battery_20User_20Manual_20A0.pdf?v=5189244307395663261",
+   "source_title": "Renogy Pro Series 12.8V 200Ah Smart Lithium Iron Phosphate Battery User Manual, RBT12200LFP-BT",
+   "read": "2026-12-27",
+   "note": "The manual specifies 12.8 V and 200 Ah per pack. A matched pair suits a 12 V parallel bank. The manual permits parallel expansion only."
+  },
+  {
+   "product": "Redodo 12V 200Ah Plus",
+   "label": "Continuous discharge and bank topology",
+   "value": "200 A continuous per battery, with up to four parallel branches",
+   "source": "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery",
+   "source_title": "Redodo 12V 200Ah Plus LiFePO4 Deep Cycle Lithium Battery",
+   "read": "2026-12-27",
+   "note": "The maker rates each pack at 2,560 Wh and lists 4P4S expansion. Its US store displays the two-pack price rounded per battery."
+  }
+ ],
+ "unsourced": [
+  "Automatic low-temperature cutoff and recovery thresholds for the exact Timeusb A160 and A160N. The two US listings give a charge-temperature range and list five BMS protections. The manual mirror at https://manuals.plus/asin/B0BGZPV8FF does not identify either exact SKU, and the Enigmascape review at https://www.youtube.com/watch?v=pOrAl-kLcpI did not open. Checked 2026-12-27.",
+  "Exact Redodo two-pack total to the cent. The maker page labels the option $445 each, and storecheck returned HTTP 429 on 2026-12-27.",
+  "Full-page novelty check for PowerStationWiki and the Brigade Overland DCS PDF. Both supplied URLs failed to open on 2026-12-27."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
