@@ -17830,6 +17830,24 @@ PRODUCTS = [
  "ship_notes": ['Timeusb offers free shipping to the lower 48 states. Its US policy lists one weekday for handling, two to five weekdays in transit, and typical delivery three to eight working days after ordering. Alaska, Hawaii, and Puerto Rico are excluded (2026-12-27).', 'Timeusb says orders with multiple items may arrive in separate parcels if they ship from different warehouses (2026-12-27).', 'The 2 Pack was available for $334.99. The 4 Pack and the 10 A, 20 A, and 40 A charger bundles were sold out (2026-12-27).'],
  "caveats": ['The 1 Pack includes one battery, a manual, two M8 terminal bolts, two plastic nut caps, and two flat washers. The charger is sold separately.', 'Discharge cuts off below −4°F (−20°C). Mercer Street Salon lists this model without a built-in heater, so a cold pack must warm up before charging can resume.', 'Timeusb rules out engine starting, water pumps, electric jacks, electric stackers or lifts, and pool vacuums.', 'Minn Kota recommends limiting its brushed motors to 85% speed or less on lithium batteries.']},
 
+{"slug": 'lumintop-black-cat',
+ "brand": 'Lumintop',
+ "program": 'goaffpro:lumintop',
+ "category": 'flashlight',
+ "name": 'Lumintop Black Cat 4-in-1 USB-C Keychain Flashlight',
+ "model": 'Black Cat, Dark Gray',
+ "url": 'https://www.lumintoponline.com/products/black-cat-edc-flashlight-4-in-1-keychain-light',
+ "price": 9.9,
+ "list_price": 16.95,
+ "verified": '2026-12-27',
+ "specs": [('U.S. store price', '$9.90 before shipping, compared with $16.95'), ('Carry', '74.5 × 16 mm and about 22 g, with a keyring attachment, reversible pocket clip and magnetic tail'), ('Battery and charging', 'Built-in 450 mAh lithium-polymer battery with onboard USB-C charging'), ('Front white Turbo', '400 lm for 30 seconds, then steps down to 100 lm, per Lumintop'), ('Front white runtime', 'Medium starts at 60 lm and is rated for 4 hours. Low starts at 16 lm and is rated for 16 hours.'), ('Warm side light', '3000 K, rated at 40 lm with 4 hours of runtime, with one-click access from the separate side button'), ('UV and laser', '395 nm UV LED rated for 6 hours. No laser.'), ('RGB', 'Steady colors and flashing modes from the side button'), ('Water resistance', 'IPX4 splash resistance'), ('In the box', 'Light, USB-A to USB-C charging cable, pocket clip, keyring attachment and manual')],
+ "warranty": 'For direct purchases, Lumintop offers repair or replacement for manufacturing defects within 30 days and free repairs for normal-use faults for two years. Accessories are covered for one year. Store warranty read 2026-12-27.',
+ "returns": 'The store’s Refund Policy gives 14 days from purchase. The warranty page gives 30 days from purchase for returns. Both require unused items in the original packaging and proof of purchase. The buyer pays return postage. Both pages were read on 2026-12-27.',
+ "summary": 'The $9.90 Lumintop Black Cat is a 22 g keychain light with 395 nm UV and a separate button that turns on its 3000 K warm side light with one click. Lumintop rates the front beam at 400 lumens on Turbo, and Tim McMahon measured 441 lumens at startup and 274 lumens at 30 seconds.',
+ "fit": 'It suits shoppers who want a light on their keys for occasional UV checks and a warm side light for close-up tasks. Shoppers who need 365 nm UV or a green laser should pick the Wuben X5 Class 1.',
+ "ship_notes": ['Lumintop’s general policy lists dispatch within 3–5 business days after payment verification. Orders shipped from China usually take another 12–25 days to reach most destinations. Policy read 2026-12-27.', 'Lumintop lists the Black Cat in its U.S. warehouse collection and says it prioritizes local fulfillment when stock is available. Read 2026-12-27.'],
+ "caveats": ['Turbo steps down after 30 seconds to limit heat. Lumintop’s High runtime is cumulative because of thermal step-down.', 'The IPX4 rating covers splashes only.', 'The USB charging cable is included. A wall adapter is sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
