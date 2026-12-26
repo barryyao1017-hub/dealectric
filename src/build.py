@@ -276,7 +276,13 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        # the product page with awc kept and the discount_code cookie set. store.autelenergy.com passes too
                        # but drops ?variant=, so its records use the cart_variant checkout landing.
                        # anyking.com with S13AWIN30 passes the same check (2026-12-25).
-                       "www.autelpilot.com", "anyking.com"}
+                       "www.autelpilot.com", "anyking.com",
+                       # checked 2026-12-26 the same way (inbox run): anran-cctv.com with DEALECTRIC through the Impact link (im_ref
+                       # kept, discount_code cookie set). www.geyoto.com with DEALECTRIC5 passes and drops ?variant=, but both
+                       # records are the product's first variant, which is what opens. vatrerpower.com with DEALECTRIC5 (awc
+                       # kept; sends to www). www.oneodio.com drops ?variant= too and would open the Studio Max 2's dearer
+                       # Signed Edition, so it uses the cart_variant checkout landing.
+                       "anran-cctv.com", "www.geyoto.com", "vatrerpower.com", "www.vatrerpower.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
