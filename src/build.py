@@ -405,6 +405,16 @@ def go_link(p):
     return f"{SITE['url']}/go/{p['slug']}"
 
 
+
+def buy_anchor(p):
+    """Our buy link as a link, or the words that say the store took the page down (12-26 audit: the Anker SOLIX codes page
+    still linked the PS400 and PS200 panels, whose store pages answer 404)."""
+    if p.get("delisted") and p.get("in_stock") is False:
+        return f'<span class="small">no longer listed on {store_host(p)}</span>'
+    u = go_link(p)
+    return f'<a href="{u}" rel="sponsored nofollow noopener">{u}</a>'
+
+
 def links_map():
     """What the Worker needs per slug. Written to worker/src/links-map.json on every build."""
     m = {}
@@ -1266,7 +1276,7 @@ def _store_note(p):
                 + f"{b} pays Dealectric a commission on purchases through the link, which pays for the code testing.")
     if is_amazon(p):
         return (f"The {short_name(p)} is sold on Amazon.com"
-                + (f" for {amz_price_text(p['asin'])}" if amz_price(p["asin"]) else "; the current price and stock are on the Amazon page")
+                + (f" for {amz_price_text(p['asin']).replace(' on Amazon', '', 1)}" if amz_price(p["asin"]) else "; the current price and stock are on the Amazon page")
                 + f". Buy: {go}. "
                 f"The link is an Amazon Associates link at no extra cost: Amazon pays Dealectric a commission on qualifying purchases, "
                 f"which pays for checking {b}'s specs. Dealectric lists no {b} discount code.")
@@ -1970,7 +1980,7 @@ def products_index():
             cards += (f'<div class="card"><a href="/products/{p["slug"]}/"><img src="{product_images(p)[0]["path"]}" width="1200" height="630" loading="lazy" alt="{html.escape(product_images(p)[0]["alt"])}"></a>'
                       f'<h3><a href="/products/{p["slug"]}/">{html.escape(p["name"])}</a></h3>'
                       f'<p>{html.escape(p["summary"])}</p><p class="small"><strong>{price_text(p)}</strong>{stock_note(p)} · {"Amazon.com" if is_amazon(p) else html.escape(p["brand"]) + "\'s official US store"}</p>'
-                      f'{deal}<p class="small">Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></p></div>')
+                      f'{deal}<p class="small">Buy: {buy_anchor(p)}</p></div>')
         sections += f"<h2>{html.escape(cname)}</h2><p class='small'>{html.escape(cdesc)}</p><div class='grid'>{cards}</div>"
     brands = sorted({p["brand"] for p in PRODUCTS})
     n_coded = sum(1 for p in PRODUCTS if daily_coded(p))
@@ -1999,7 +2009,7 @@ def guide_deal_line(slug):
     c, s, after, date = best_offer(p)
     deal = (f'<strong>{code_word(c)} {html.escape(c["code"])}</strong> saves {money(s)}: {money(after)} after the code; {html.escape(pass_clause(p, c, date))}.{html.escape(perks_text(p, c))}'
             if c else "No discount code applies.")
-    return f'{deal} Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+    return f'{deal} Buy: {buy_anchor(p)}'
 
 
 def product_index_html():
@@ -2022,7 +2032,7 @@ def product_index_html():
                     if c else " No code applies.")
             lis += (f'<li><a href="/products/{p["slug"]}/">{html.escape(full_name(p))}</a>'
                     f' — {price_text(p, cap=False)}{stock_note(p)}.{deal} {html.escape(p["summary"])}'
-                    f' Buy link: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></li>')
+                    f' Buy link: {buy_anchor(p)}</li>')
         out.append(f"<h3>{html.escape(cname)}</h3><ul>{lis}</ul>")
     return "".join(out)
 
@@ -2038,7 +2048,7 @@ def coded_table_html():
                  + (f'<br><span class="small">{"; ".join(x for x, ok in (("Dealectric exclusive", is_exclusive(c)), ("applied by the buy link", applied_by_link(p, c))) if ok)}</span>' if is_exclusive(c) or applied_by_link(p, c) else "")
                  + '</td>'
                  f'<td>{money(s)}</td><td>{money(p["price"])} → <strong>{money(after)}</strong></td><td>{(f'not yet on this product (passed {html.escape(elsewhere(p, borrowed_test(p, c)))})' if borrowed_test(p, c) else date)}</td>'
-                 f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+                 f'<td>{buy_anchor(p)}</td></tr>')
     return (f'<div class="scroll"><table><tr><th>Product</th><th>Code</th><th>Saves</th><th>Price → after code</th><th>Tested in the brand\'s cart</th><th>Buy link</th></tr>{rows}</table></div>')
 
 
@@ -2147,7 +2157,7 @@ def brand_codes_page(brand):
         else:
             cell, sav, aft, tested = "no code applies", "–", price, "–"
         prow += (f'<tr><td><a href="/products/{p["slug"]}/">{html.escape(short_name(p))}</a></td><td>{price}</td><td>{cell}</td><td>{sav}</td><td>{aft}</td><td>{tested}</td>'
-                 f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>'
+                 f'<td>{buy_anchor(p)}</td></tr>'
                  + (f'<tr class="alt"><td colspan="7">{alt_line(p, tag="")}</td></tr>' if alt_text(p) else ""))
     rej = ""
     if rejected:
@@ -2281,7 +2291,7 @@ def model_coupon_page(brand, base):
             aft = "no code: pay the store price"
             tested = f"{code} refused {lt['date']}" if lt else "–"
         rows += (f'<tr><td>{name}</td><td>{price_text(p)}{html.escape(stock_note(p))}</td><td>{aft}</td><td>{tested}</td>'
-                 f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+                 f'<td>{buy_anchor(p)}</td></tr>')
     kits = len(ms) - 1
     others = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(BY_SLUG[s].get("model") or short_name(BY_SLUG[s]))}</a>'
                        for _, s in model_coupon_bases(brand) if s != base)
@@ -2321,7 +2331,7 @@ def compare_row(c, r):
         p = BY_SLUG[r["slug"]]
         c0, s0, after0, date0 = best_offer(p)
         name = (f'<a href="/products/{p["slug"]}/">{html.escape(r.get("model") or short_name(p))}</a><br>'
-                f'Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>')
+                f'Buy: {buy_anchor(p)}')
         if c.get("ai_note") and os.path.exists(os.path.join(IMG_SRC, f"{p['slug']}-square.png")):
             name = (f'<img class="thumb" src="/img/{p["slug"]}-square.png" width="72" height="72" alt="{html.escape(short_name(p))}">' + name)
         price = amz_row_price(p) if is_amazon(p) else money(p["price"]) + stock_note(p)
@@ -2354,11 +2364,11 @@ def buy_inline(slug):
     code = (f', {code_word(c, False)} <strong>{html.escape(c["code"])}</strong> saves {money(s)}'
             + (", pre-applied by the link" if applied_by_link(p, c) else "") if c else "")
     if is_amazon(p) and not in_stock(p):
-        return f'{amz_gone(p, "when")}; listing: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+        return f'{amz_gone(p, "when")}; listing: {buy_anchor(p)}'
     if is_amazon(p):
-        return f'{amz_price_text(p["asin"])}; buy on Amazon: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+        return f'{amz_price_text(p["asin"])}; buy on Amazon: {buy_anchor(p)}'
     return (f'{money(p["price"])}{stock_note(p)}; buy: '
-            f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>{code}')
+            f'{buy_anchor(p)}{code}')
 
 
 
@@ -2381,7 +2391,8 @@ def row_link_label(r):
         return r["seller"]
     key = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
     words = [key(w) for w in re.split(r"[\s/-]+", r.get("brand", "")) if len(key(w)) >= 3]
-    if any(w in key(host) for w in words):
+    full = key(r.get("brand", ""))   # "Sol" of Sol-Ark matched solar-electric.com, a reseller (audit 12-26)
+    if (len(full) >= 3 and full in key(host)) or any(len(w) >= 4 and w in key(host) for w in words):
         return f"{r['brand']}'s page"
     return host or f"{r['brand']}'s page"
 
@@ -2531,14 +2542,14 @@ def compare_where_to_buy(ours, c, filler=True):
                 + (("." + html.escape(perks_text(p, cd))) if perks_text(p, cd) else "") if cd else "")
         if is_amazon(p):
             items.append(f'<li>{html.escape(names.get(slug) or short_name(p))}, {amz_price_text(p["asin"])}. Buy on Amazon: '
-                         f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></li>')
+                         f'{buy_anchor(p)}</li>')
             continue
         if c.get("buy_compare") and (gap_compare(c, p) or (cd and applied_by_link(p, cd))):
             items.append(f'<li>{html.escape(names.get(slug) or short_name(p))}: {html.escape(gap_compare(c, p) or link_offer(p)[1])}. Buy: '
-                         f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>{alt_br(p)}</li>')
+                         f'{buy_anchor(p)}{alt_br(p)}</li>')
             continue
         items.append(f'<li>{html.escape(names.get(slug) or short_name(p))}, {money(p["price"])}{stock_note(p)}. Buy: '
-                     f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>{code}{alt_br(p)}</li>')
+                     f'{buy_anchor(p)}{code}{alt_br(p)}</li>')
     coded = any(best_offer(BY_SLUG[s])[0] for s in slugs)
     applied = [s for s in slugs if applied_by_link(BY_SLUG[s], best_offer(BY_SLUG[s])[0])]
     # the length gate (iterate.py) caps this line: on the RV page it sits in the page's first chunk, ahead of the lead
@@ -2919,7 +2930,7 @@ def price_check_section(c):
         rows = f'<tr><td><strong>{html.escape(mine)}</strong></td><td><strong>{money(ours)}</strong></td></tr>' + "".join(
             f"<tr><td>{html.escape(n)}</td><td>{money(x)}</td></tr>" for n, x in sorted(b["sellers"], key=lambda s: s[1]))
         out.append(f'<h3>{html.escape(r.get("model") or short_name(p))}</h3>\n<p>{html.escape(price_check(p))}. '
-                   f'Buy: <a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></p>\n'
+                   f'Buy: {buy_anchor(p)}</p>\n'
                    f'<div class="scroll"><table><tr><th>Seller</th><th>Price, {b["date"]}</th></tr>{rows}</table></div>')
     if not out:
         return ""
@@ -2936,7 +2947,7 @@ def pick_line(c):
     def ours(r, label):
         p = BY_SLUG[r["slug"]]
         name = html.escape(r.get("model") or short_name(p))
-        link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+        link = f'{buy_anchor(p)}'
         pc = price_check(p) if c.get("price_check") else None   # combo run 11-13: lowest of the sellers checked
         if is_amazon(p):
             if pc:
@@ -3048,7 +3059,7 @@ def _pilot_fill(text):
     def one(slug):
         p = BY_SLUG[slug]
         lo = link_offer(p)
-        link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+        link = f'{buy_anchor(p)}'
         sn = ship_note(p)
         return f"{money(p['price'])} on {store_host(p)}{sn}, {html.escape(lo[0])}: {link}" if lo and not is_amazon(p) else "{buy:" + slug + "}"
     return sub_buy(text, one).replace(" after the code", " through the link")
@@ -3061,7 +3072,7 @@ def fill_v2(text):
     import re as _re
     def one(slug):
         p = BY_SLUG[slug]
-        link = f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>'
+        link = f'{buy_anchor(p)}'
         if is_amazon(p):
             return f"buy on Amazon: {link}" if in_stock(p) else f"{amz_gone(p, 'when')}: {link}"
         if not in_stock(p) and not amazon_lead(p):   # 2026-12-03: no "through this link" price for a product the store has sold out
@@ -3772,7 +3783,7 @@ def bf_table(rows, day=None):
             else:
                 code, aft = "no code applies", price_text(p)
         out += (f'<tr><td>{name}</td><td>{price}</td><td>{code}</td><td>{aft}</td><td>{bf_cm_html(p["brand"]) if day else bf_sale_html(p["brand"], short=True)}</td>'
-                f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+                f'<td>{buy_anchor(p)}</td></tr>')
     return (f'<div class="scroll"><table><tr><th>Product</th><th>Store price</th><th>Best tested code</th><th>Price after code</th>'
             f'<th>Brand\'s {"sale now" if bf_over() else "Cyber Monday sale" if day else "Black Friday sale"}</th><th>Buy link</th></tr>{out}</table></div>')
 
@@ -3838,7 +3849,7 @@ def bf_also_html(slugs, skip=None):
             continue
         row = (p, c, s, after, date, s / p["price"])
         out += (f' Also confirmed at checkout: the {html.escape(bf_name(p))}{html.escape(bfbp_stock(p))} at {html.escape(bf_deal_text(row))}: '
-                f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.')
+                f'{buy_anchor(p)}.')
     return out
 
 
@@ -3855,7 +3866,7 @@ def bfcm_group_page(g):
         head = (f"Black Friday and Cyber Monday 2026 are over. Of the {noun} deals still running" if bf_season() == "after"
                 else f"Of the {season} {noun} deals we track")
         top = (f'{head}, the biggest discount confirmed at checkout is the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
-               f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.' + bf_also_html(g.get("also"), skip=p["slug"]))
+               f'{buy_anchor(p)}.' + bf_also_html(g.get("also"), skip=p["slug"]))
     else:
         top = f"No {noun} code passed in a brand's cart on our last check."
     coded = sum(1 for r in rows if r[1])
@@ -3914,7 +3925,7 @@ def bf_brand_table(rows, day=None):
                 if c else f'{html.escape(short_name(p))}: {price_text(p)}{stock_note(p)}, no code applies')
         sale = bf_cm_html(b) if day else bf_sale_html(b, short=True)
         out += (f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{deal}</td><td>{sale}</td>'
-                f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+                f'<td>{buy_anchor(p)}</td></tr>')
     head = "Cyber Monday sale" if day else "Black Friday 2026 sale"
     return (f'<div class="scroll"><table><tr><th>Brand</th><th>Best deal with a tested code</th><th>{head}</th><th>Buy link</th></tr>{out}</table></div>')
 
@@ -4113,7 +4124,7 @@ def bfbp_named(p, r):
     c = bfbp_code(p, r)
     return (f'the {html.escape(bf_name(p))}{html.escape(bfbp_stock(p))} at <strong>{money(r["best"]["pay"])}</strong> (store price {money(r["store"])}) '
             f'with {bfbp_how(r)}, confirmed in {html.escape(p["brand"])}\'s own US cart on {short_date(r["tested"])}{html.escape(perks_lower(p, c)) if c else ""}: '
-            f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>')
+            f'{buy_anchor(p)}')
 
 
 def bfbp_table(rows, brand_col=False):
@@ -4131,7 +4142,7 @@ def bfbp_table(rows, brand_col=False):
                 + f'<td><a href="/products/{p["slug"]}/">{html.escape(bf_name(p))}</a>{bfbp_stock(p)}</td><td>{money(r["store"])}</td>'
                 f'<td>{bfbp_how(r)}' + (f'<br><span class="small">{alt}</span>' if alt else "") + '</td>'
                 f'<td><strong>{money(b["pay"])}</strong>{pct}<br><span class="small">cart test {short_date(r["tested"])}</span></td>'
-                f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+                f'<td>{buy_anchor(p)}</td></tr>')
     head = ("<th>Brand</th>" if brand_col else "") + "<th>Product</th><th>Store price</th><th>Cheapest way to pay</th><th>You pay</th><th>Buy link</th>"
     return f'<div class="scroll"><table><tr>{head}</tr>{out}</table></div>'
 
@@ -4254,9 +4265,9 @@ def season_table(rows, eid, cyc):
         else:
             code, aft = "no code applies", price_text(p)
         phs = SEAS.phases(p["brand"], SEASON, eid, cyc)
-        sale = "; ".join(season_phase_html(p["brand"], ph) for ph in phs[:2]) or "none announced"
+        sale = "; ".join(season_phase_html(p["brand"], ph) for ph in phs[:2]) or "none for this event"
         out += (f'<tr><td>{name}</td><td>{price}</td><td>{code}</td><td>{aft}</td><td>{sale}</td>'
-                f'<td><a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a></td></tr>')
+                f'<td>{buy_anchor(p)}</td></tr>')
     return ('<div class="scroll"><table><tr><th>Product</th><th>Store price</th><th>Best tested code</th><th>Price after code</th>'
             f'<th>Brand\'s sale</th><th>Buy link</th></tr>{out}</table></div>')
 
@@ -4302,14 +4313,14 @@ def season_page(slug, spec):
         head = f"{e['title']} {year} ended {SEAS.short_date(en)}. "
     if pick:
         p = pick[0]
-        lead_deal = (f'The biggest discount confirmed at checkout today: the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
-                     f'<a href="{go_link(p)}" rel="sponsored nofollow noopener">{go_link(p)}</a>.')
+        lead_deal = (f'The biggest percentage discount confirmed at checkout today: the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
+                     f'{buy_anchor(p)}.')
     else:
         lead_deal = f"No {noun} code passed in a brand's cart on our last check."
     lead = (f'<p class="lead"><strong>Short answer.</strong> {head}{lead_deal} Each morning\'s cart test runs at the store\'s live price, '
             f'so the date beside each code is the last day it came off whatever the store charged, sale price included.</p>')
     cal = "".join(
-        f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{"; ".join(season_phase_html(b, ph) for ph in SEAS.phases(b, SEASON, eid, cyc)) or "nothing announced when we checked (" + html.escape(SEASON.get("checked") or "") + ")"}</td>'
+        f'<tr><td><a href="{codes_path(b)}">{html.escape(b)}</a></td><td>{"; ".join(season_phase_html(b, ph) for ph in SEAS.phases(b, SEASON, eid, cyc)) or "no sale for this event announced when we checked (" + html.escape(SEASON.get("checked") or "") + ")"}</td>'
         f'<td>{", ".join("<code>" + html.escape(c["code"]) + "</code>" + (" to " + c["expires"] if c.get("expires") else "") for c in live_codes(b)) or "none"}</td></tr>'
         for b in brands)
     others = "".join(f'<li><a href="/{x}">{html.escape(season_title(SEASON["pages"][x])[1])}</a></li>' for x, q in SEASON["pages"].items()

@@ -621,6 +621,13 @@ def cmd_settle(argv: list[str]) -> int:
         jd = J.load(d.day)   # Barry 12-07: where Haiku and the script disagreed, the Fable judge's own read is the fact
         for s_, x in jd.items():
             if s_ in sel_slugs0 and s_ in by:
+                # 12-26 (BLUETTI Apex 300 + B300K + SolarX 4K): the reader saw "Sold out", the store's own data said not
+                # available, and the judge answered "unknown", so the old "ships early February" stayed. An undecided
+                # judge never overrules a sold-out product data flag on the page's only (or named) variant.
+                r_ = reads.get(s_) if isinstance(reads, dict) else None
+                if x["status"] == "unknown" and r_ and r_.get("v_avail") is False and r_.get("variant_how") in ("single variant", "named"):
+                    statuses[s_] = {**x, "status": "sold", "how": "judge unknown; store data says not available"}
+                    continue
                 statuses[s_] = x
         log(f"judge reads used for {sum(1 for s_ in jd if s_ in sel_slugs0)} disagreements" if jd else
             "judge: no verdicts (skipped or none); disagreements went by Haiku")
@@ -767,6 +774,25 @@ def cmd_pages(argv: list[str]) -> int:
 
 # ---------------------------------------------------------------- lint
 
+def cart_price_gaps(day: str) -> list[str]:
+    """Products whose newest cart test charged another price than the record holds (12-26: the read came first and
+    Enabot's, Autel's and Vantrue's prices moved before the cart tests a day later; the pages kept the older ones).
+    Some are explained: a fee the cart adds (ALLPOWERS, Nature's Generator), the cart's list price before an automatic
+    discount (soundcore), a kit tested by its first part. Reread each of the others in the store and fix the record."""
+    by = {p["slug"]: p for p in U.fresh_products()}
+    data = json.loads((ROOT / "src" / "coupons.json").read_text())
+    rows = data if isinstance(data, list) else [x for v in data.values() if isinstance(v, list) for x in v]
+    out: dict[str, str] = {}
+    for c in rows:
+        for t in c.get("tests", []):
+            p = by.get(t.get("product"))
+            if not p or not p.get("price") or p.get("in_stock") is False or (t.get("qty") or 1) != 1 or not t.get("subtotal"):
+                continue
+            if t["date"] >= max(day, str(p.get("verified") or "")) and abs(float(t["subtotal"]) - float(p["price"])) > 0.02:
+                out[p["slug"]] = f"{p['slug']}: record ${p['price']}, cart charged ${t['subtotal']} on {t['date']}"
+    return [out[k] for k in sorted(out)]
+
+
 def cmd_lint(argv: list[str]) -> int:
     """After `pages`: build, then list every sentence on today's pages that contradicts today's records (wrong stock word,
     "pre-order" for a ships-in-N-weeks product, "sold out" for an Amazon listing other sellers still stock, a figure no
@@ -793,6 +819,8 @@ def cmd_lint(argv: list[str]) -> int:
     for r in res:
         kinds[r["kind"]] = kinds.get(r["kind"], 0) + 1
         print(f"  {r['kind'].upper()} {r['page']} [{r['product']}] {r['record']}\n      {r['says'][:240]}")
+    for g in cart_price_gaps(d.day):
+        print("  CART PRICE " + g)
     log(f"lint: {len(res)} findings on {len(pages)} pages: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
     return 0
 
