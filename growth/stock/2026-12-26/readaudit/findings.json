@@ -1,0 +1,203 @@
+{
+ "day": "2026-12-26",
+ "products": [
+  {
+   "slug": "anker-nano-charger-neo-a120m",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bambu-lab-a1",
+   "stratum": "changed",
+   "checked": 4
+  },
+  {
+   "slug": "bluetti-ac180-charger-1-bundle",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "bluetti-apex-200-500w-solar-kit",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "bluetti-apex-300-350w-solar-kit",
+   "stratum": "changed",
+   "checked": 4
+  },
+  {
+   "slug": "bluetti-b300k-charger-2",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "bluetti-elite-100-mini-350w-solar-kit",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "bluetti-premium-100-v2-200w-solar-kit",
+   "stratum": "unchanged",
+   "checked": 6
+  },
+  {
+   "slug": "evdance-level-2-nema-14-30-24a-j1772",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "gardepro-a80-2-pack-64gb",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "hughes-power-watchdog-gen-ii-50a-wi-fi-epo-pwd50epow",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "litime-24v-20a-waterproof-mountable-charger",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "lofree-flow-2-84-for-mac",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "lofree-flow-lite-2-84",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "qidi-max4",
+   "stratum": "changed",
+   "checked": 6
+  },
+  {
+   "slug": "qidi-q2c",
+   "stratum": "unchanged",
+   "checked": 4
+  },
+  {
+   "slug": "ugreen-nexode-100w-4-port-gan-charger",
+   "stratum": "changed",
+   "checked": 1
+  },
+  {
+   "slug": "ugreen-nexode-145w-retractable-car-charger",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "viofo-a329t-2ch",
+   "stratum": "unchanged",
+   "checked": 5
+  },
+  {
+   "slug": "wooting-two-he",
+   "stratum": "unchanged",
+   "checked": 5
+  }
+ ],
+ "findings": [
+  {
+   "slug": "anker-nano-charger-neo-a120m",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Browser error: “The proxy server couldn’t establish a secure connection.” “ERR_TUNNEL_CONNECTION_FAILED”.",
+   "fable_evidence": "price: the buy box shows '$19.99 Saved $6.00', which is the price after '$6.00 Off with Code WSPDV2IYDFMK'; before the code it is $25.99 (page product data 'price 25.99' for every colour; cart 'Subtotal $25.99'). No crossed-out price on the page. cart: Add to Cart alone, no code typed, gave 'WSPDV2IYDFMK Save $6.00', 'Discount: -$6.00', 'Shipping FREE', 'Total: $19.99': the store attached the code",
+   "url": "https://www.anker.com/products/a120m",
+   "cause": "haiku",
+   "note": "page did not load for the reader (bot check, proxy error or blank body); recorded as blocked, not as another product. The listing is the right one (re-read 12-27)"
+  },
+  {
+   "slug": "bambu-lab-a1",
+   "stratum": "changed",
+   "field": "price",
+   "haiku": 359.0,
+   "fable": 259.0,
+   "haiku_evidence": "Page: “Bambu Lab A1 3D Printer”, “$359.00 USD”, “Typical Price: $399.00 USD”, “Add to Cart”. Cart attempt did not show a line or total; cart page said “Log in to synchronize the items in your shopping cart.” .js HTTP 404.",
+   "fable_evidence": "price/list (page, A1 selected): '$259.00 USD Typical Price: $299.00 USD Extend Black Friday Price'; page data (ld+json): 'Bambu Lab A1 3D Printer - A1' price 259, strikethrough 299, InStock; cart (No Filaments, No Accessories chosen): 'Bambu Lab A1 3D Printer / A1 / $259.00 ... Total: $259.00', no discount line; availability (page): 'Add to Cart' and 'Buy Now' enabled, cart took it; shipping (page",
+   "url": "https://us.store.bambulab.com/products/a1",
+   "cause": "haiku",
+   "note": "read the A1 Combo ($359/$399), the option the page opens on; the store data lists the A1 alone at $259/$299 (re-read 12-27)"
+  },
+  {
+   "slug": "bambu-lab-a1",
+   "stratum": "changed",
+   "field": "list_price",
+   "haiku": 399.0,
+   "fable": 299.0,
+   "haiku_evidence": "Page: “Bambu Lab A1 3D Printer”, “$359.00 USD”, “Typical Price: $399.00 USD”, “Add to Cart”. Cart attempt did not show a line or total; cart page said “Log in to synchronize the items in your shopping cart.” .js HTTP 404.",
+   "fable_evidence": "price/list (page, A1 selected): '$259.00 USD Typical Price: $299.00 USD Extend Black Friday Price'; page data (ld+json): 'Bambu Lab A1 3D Printer - A1' price 259, strikethrough 299, InStock; cart (No Filaments, No Accessories chosen): 'Bambu Lab A1 3D Printer / A1 / $259.00 ... Total: $259.00', no discount line; availability (page): 'Add to Cart' and 'Buy Now' enabled, cart took it; shipping (page",
+   "url": "https://us.store.bambulab.com/products/a1",
+   "cause": "haiku",
+   "note": "read the A1 Combo ($359/$399), the option the page opens on; the store data lists the A1 alone at $259/$299 (re-read 12-27)"
+  },
+  {
+   "slug": "hughes-power-watchdog-gen-ii-50a-wi-fi-epo-pwd50epow",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page body was blank; browser could not read rendered text.",
+   "fable_evidence": "price/list (page): 'List Price: $399.99 $338.99 **Click For Lower Price**'; cart: line price '$322.49', 'FREE SHIPPING $0.00', 'Total: $322.49' - the cart prices the line at $322.49 with no separate discount line, so the $16.50 is the page price minus the cart price and the label is the page's; availability (page): 'Quantity in Stock :30', 'Availability: In Stock'; store_sale: none seen. Volusion ",
+   "url": "https://www.rvupgradestore.com/Hughes-PWD50EPOW-50A-Smart-Surge-Protector-p/08-7867.htm",
+   "cause": "haiku",
+   "note": "page did not load for the reader (bot check, proxy error or blank body); recorded as blocked, not as another product. The listing is the right one (re-read 12-27)"
+  },
+  {
+   "slug": "lofree-flow-lite-2-84",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: “Your connection needs to be verified before you can proceed” (bot check).",
+   "fable_evidence": "price (page): 'Sale price $109.00'; .js: White / US (ANSI) 10900, compare_at null, available true; list_price: none on page or .js (the $109.00 'Regular price' is crossed out only in the cart); cart: 'Sale price $92.65 Regular price $109.00 ... 15% Off Keyboards - December Holiday Sale (-$16.35)', 'Total $92.65 USD'; availability: 'Add to cart' shown, cart took it; shipping (page, 'Shipping Requir",
+   "url": "https://www.lofree.co/products/flow-lite-2-84-low-profile-mechanical-keyboard",
+   "cause": "haiku",
+   "note": "page did not load for the reader (bot check, proxy error or blank body); recorded as blocked, not as another product. The listing is the right one (re-read 12-27)"
+  },
+  {
+   "slug": "qidi-max4",
+   "stratum": "changed",
+   "field": "status",
+   "haiku": "pre",
+   "fable": "now",
+   "haiku_evidence": "Page: “QIDI Max4 3D Printer”, “Regular price $1,149.00 USD”, “Sale price $1,049.00 USD”, “Gift Polar Cooler*1”, “In stock, ready to ship”; .js: selected variant available; cart: one Max4 / Standard / Polar Cooler*1, total USD 1049.00, no discounts.",
+   "fable_evidence": "price/list: page 'Regular price $1,149.00 USD' (struck) 'Sale price $1,049.00 USD'; .js variant 51271374078272 price 104900, compare_at 114900, available true. cart: cart.js total 104900 USD, no discounts. stock: page 'In stock, ready to ship'. gift: page 'The Polar Cooler will be shipped separately within 1 month.' Codes shown on page, not used and not automatic: '30FOR700 Spend $700, Save $30', ",
+   "url": "https://us.qidi3d.com/products/max4?variant=51271374078272",
+   "cause": "fable",
+   "note": "printer in stock, but the store says the included Polar Cooler ships separately within 1 month; house rule (pattern 48) keeps that in the ship notice"
+  },
+  {
+   "slug": "qidi-max4",
+   "stratum": "changed",
+   "field": "ships_date",
+   "haiku": "2027-01-26",
+   "fable": null,
+   "haiku_evidence": "Page: “QIDI Max4 3D Printer”, “Regular price $1,149.00 USD”, “Sale price $1,049.00 USD”, “Gift Polar Cooler*1”, “In stock, ready to ship”; .js: selected variant available; cart: one Max4 / Standard / Polar Cooler*1, total USD 1049.00, no discounts.",
+   "fable_evidence": "price/list: page 'Regular price $1,149.00 USD' (struck) 'Sale price $1,049.00 USD'; .js variant 51271374078272 price 104900, compare_at 114900, available true. cart: cart.js total 104900 USD, no discounts. stock: page 'In stock, ready to ship'. gift: page 'The Polar Cooler will be shipped separately within 1 month.' Codes shown on page, not used and not automatic: '30FOR700 Spend $700, Save $30', ",
+   "url": "https://us.qidi3d.com/products/max4?variant=51271374078272",
+   "cause": "fable",
+   "note": "printer in stock, but the store says the included Polar Cooler ships separately within 1 month; house rule (pattern 48) keeps that in the ship notice"
+  },
+  {
+   "slug": "ugreen-nexode-100w-4-port-gan-charger",
+   "stratum": "changed",
+   "field": "identity",
+   "haiku": "different",
+   "fable": "match",
+   "haiku_evidence": "Page: \"Your connection needs to be verified before you can proceed\" (bot check).",
+   "fable_evidence": "price: buy box '$54.99', then '$42.99 with code', 'Code: UL40737' (shown on the page, not entered; $42.99 needs the code). list_price: $54.99 is not crossed out in the buy box (it is in the recommendation and comparison blocks, beside the $42.99); .js 5499, compare_at 5499. cart_total: cart 'Estimated total $54.99', no automatic discount. availability: page 'Add to Cart', .js available true, cart ",
+   "url": "https://us.ugreen.com/products/100w-3c1a-gan-fast-charger",
+   "cause": "haiku",
+   "note": "page did not load for the reader (bot check, proxy error or blank body); recorded as blocked, not as another product. The listing is the right one (re-read 12-27)"
+  }
+ ]
+}

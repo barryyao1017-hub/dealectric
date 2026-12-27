@@ -1,0 +1,513 @@
+```json
+{
+  "items": [
+    {
+      "slug": "sony-wh-1000xm6-2",
+      "page_product": "WH-1000XM6 Best Wireless Noise Cancelling Headphones | Black",
+      "identity": "match",
+      "identity_note": "Page opens on Black.",
+      "price": 348.0,
+      "list_price": 459.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Model: WH-1000XM6/B”, “Sale Price $348.00”, “Original Price $459.99”, “Select delivery method”, “ADD TO CART”; clicking the first add button did not add an item; cart total could not be read.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "polarpro-pmvnd-edition-ii-2-5-or-6-9-stop-version",
+      "page_product": "PMVND - Edition II | 2-5 Stop | 49mm",
+      "identity": "match",
+      "identity_note": "Page opens on 2-5 Stop / 49mm; both stop ranges are offered.",
+      "price": 149.99,
+      "list_price": null,
+      "cart_total": 149.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “2-5 Stop / 49mm” and “$149.99”; .js: available true; cart: “PMVND - Edition II - 2-5 Stop / 49mm”, total 14999 USD cents. Page also says “This production run is over.”",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "freewell-hard-stop-variable-nd-2-5-or-6-9-stop-version",
+      "page_product": "Hard Stop Variable ND — 67mm / 2-5 Stop",
+      "identity": "match",
+      "identity_note": "Page opens on 67mm / 2-5 Stop; 82mm / 6-9 Stop also offered.",
+      "price": 109.99,
+      "list_price": null,
+      "cart_total": 109.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Hard Stop Variable ND”, “$109.99 USD”, “67mm”, “2-5 Stop”; .js: available true; cart: total 10999 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "tiffen-variable-nd-filter",
+      "page_product": "Variable ND Filter — 52mm",
+      "identity": "match",
+      "identity_note": "Page opens on 52mm.",
+      "price": 59.99,
+      "list_price": 109.0,
+      "cart_total": 59.99,
+      "auto_discounts": [
+        {
+          "label": "Save 10% on two filters",
+          "amount": "10%",
+          "applies_in_cart": false,
+          "first_order": false
+        },
+        {
+          "label": "20% on three or more",
+          "amount": "20%",
+          "applies_in_cart": false,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Variable ND Filter”, “$59.99”, “$109.00”, “52mm”, “Add to cart”; cart: total 5999 USD cents. Page: “Save 10% on two filters. 20% on three or more.”",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "kiwibit-bird-feeder-2-4k-with-solar-panel-lifetime-ai",
+      "page_product": "Kiwibit Bird Feeder 2 4K AI Camera with Solar Panel (Lifetime AI Included)",
+      "identity": "match",
+      "identity_note": "Page opens on Kiwibit Bird Feeder 2, feeder only.",
+      "price": 219.99,
+      "list_price": 319.99,
+      "cart_total": 219.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Delivery in 3–7 Days",
+        "Fast Shipping: 3-7 Business Days",
+        "Fast & Free Standard Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Last-Minute Christmas Gifts",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Last-Minute Christmas Gifts; 🎁 Holiday Sale"
+      },
+      "evidence": "Page: “Lifetime AI Included”, “$219.99”, “$319.99”, “Add to Cart”; cart: total 21999 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "kiwibit-bird-feeder-4k-ai-camera-with-solar-panel-kit",
+      "page_product": "Kiwibit Bird Feeder 4K AI Camera Solar Panel Kit — AI by Subscription / Sage Pine",
+      "identity": "match",
+      "identity_note": "Page opens on AI by Subscription / Sage Pine.",
+      "price": 129.99,
+      "list_price": 249.99,
+      "cart_total": 129.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Fast Shipping: 3-7 Business Days",
+        "Fast & Free Standard Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Holiday Sale",
+        "headline": "Last-Minute Christmas Gifts",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Last-Minute Christmas Gifts; 🎁 Holiday Sale"
+      },
+      "evidence": "Page: “AI by Subscription / Sage Pine”, “$129.99”, “$249.99”, “Add to Cart”; cart: total 12999 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "birdfy-feeder-wood",
+      "page_product": "Birdfy Feeder Wood",
+      "identity": "match",
+      "identity_note": "Page opens on Gift Set, with free gift packaging.",
+      "price": 99.99,
+      "list_price": 189.99,
+      "cart_total": 99.99,
+      "auto_discounts": [
+        {
+          "label": "FREE GIFT UPGRADE",
+          "amount": 25.99,
+          "applies_in_cart": false,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free US Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas Sales",
+        "headline": "FREE Gift Packaging This Christmas",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Make Gift-Giving Special! Enjoy FREE Gift Packaging This Christmas! →"
+      },
+      "evidence": "Page: “Birdfy Feeder Wood”, “$99.99 $189.99”, “Gift Set”, “FREE GIFT UPGRADE”, “Includes a gift bag & gift card.”; cart: feeder total 9999 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "crst-10-outlet-heavy-duty-metal-surge-protector-2800j",
+      "page_product": "10-Outlet Metal Heavy Duty Surge Protector Power Strip — 15 Feet",
+      "identity": "match",
+      "identity_note": "Page opens on 15 Feet.",
+      "price": 29.99,
+      "list_price": 34.99,
+      "cart_total": 29.99,
+      "auto_discounts": [
+        {
+          "label": "Volume pricing: 5-10",
+          "amount": "12%",
+          "applies_in_cart": false,
+          "first_order": false
+        },
+        {
+          "label": "Volume pricing: 11+",
+          "amount": "15%",
+          "applies_in_cart": false,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "In stock — ships from California within 24h · typically arrives in 3–7 business days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “2800 joules”, “15 Feet”, “$29.99”, “$34.99”; cart: total 2999 USD cents. Page: “5-10 12% off”, “11+ 15% off”, “Discount applies automatically in cart and at checkout.”",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "crst-12-outlet-metal-surge-protector-2100j-mountable",
+      "page_product": "CRST 12-Outlet Metal Surge Protector Power Strip — 15FT Power Cord",
+      "identity": "match",
+      "identity_note": "Page opens on 15FT Power Cord.",
+      "price": 49.99,
+      "list_price": 59.99,
+      "cart_total": 49.99,
+      "auto_discounts": [
+        {
+          "label": "Volume pricing: 5-10",
+          "amount": "12%",
+          "applies_in_cart": false,
+          "first_order": false
+        },
+        {
+          "label": "Volume pricing: 11+",
+          "amount": "15%",
+          "applies_in_cart": false,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "In stock — ships from California within 24h · typically arrives in 3–7 business days"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “2100 joules”, “15FT Power Cord”, “$49.99”, “$59.99”; cart: total 4999 USD cents. Page: “5-10 12% off”, “11+ 15% off”, “Discount applies automatically in cart and at checkout.”",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "gogreen-power-gg-16315-15-6-outlet-surge-protector",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Product page loaded blank.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": false,
+      "store_sale": null,
+      "evidence": "Browser: page body was blank; product, price, stock, region and cart could not be read.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "tessan-flat-plug-surge-protector-power-strip-1026",
+      "page_product": "TESSAN Flat Plug Surge Protector Power Strip 1026 — Gray / 5 FT",
+      "identity": "match",
+      "identity_note": "Page opens on Gray / 5 FT.",
+      "price": 27.99,
+      "list_price": 34.99,
+      "cart_total": 27.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas AERO Sale",
+        "headline": "Give the Gift of Power",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Christmas AERO Sale — Give the Gift of Power"
+      },
+      "evidence": "Page: “Gray”, “5 FT”, “Sale price $27.99”, “Regular price $34.99”, “Add To Cart”; cart: total 2799 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "tessan-ps09-10-ft-surge-protector",
+      "page_product": "TESSAN 10 FT Surge Protector PD 20W PS09 — 10 FT",
+      "identity": "match",
+      "identity_note": "Page opens on 10 FT.",
+      "price": 46.99,
+      "list_price": null,
+      "cart_total": 44.65,
+      "auto_discounts": [
+        {
+          "label": "5% OFF over $39.00 NEW",
+          "amount": 2.34,
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas AERO Sale",
+        "headline": "Give the Gift of Power",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Christmas AERO Sale — Give the Gift of Power"
+      },
+      "evidence": "Page: “10 FT”, “Sale price $46.99”, “Add To Cart”; cart: “5% OFF over $39.00 NEW”, discount 234 cents, total 4465 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "tripp-lite-by-eaton-power-it-ps725b",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Browser page did not load.",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": false,
+      "store_sale": null,
+      "evidence": "Browser: page body unavailable; product, price, stock, region and cart could not be read.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "ceptics-ctu-9c-european-travel-adapter",
+      "page_product": "European Travel Adapter - Type C - USB A + USB C (CTU-9C) — 1 Pack",
+      "identity": "match",
+      "identity_note": "Page opens on 1 Pack.",
+      "price": 9.99,
+      "list_price": null,
+      "cart_total": 9.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “CTU-9C”, “Sale price $9.99”, “1 Pack”; .js: available true; cart: total 999 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "ceptics-ctu-9-9c-european-combo-2-adapters",
+      "page_product": "Europe Travel Adapter Plug Combo - Type C, E/F | USB-A + USB-C – European Combo (CTU-9-9C)",
+      "identity": "match",
+      "identity_note": "Page opens on the two-adapter combo.",
+      "price": 17.99,
+      "list_price": null,
+      "cart_total": 17.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free shipping",
+        "Overnight shipping*: Wednesday, December 30",
+        "Two days shipping: Wednesday, December 30",
+        "*Overnight shipping doesn't include Weekends, or any holidays."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “European Combo (CTU-9-9C)”, “$17.99”, “includes both grounded and non-grounded plug types”, “ADD TO CART”; cart: total 1799 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "tessan-european-travel-plug-adapter-with-ac-usb-ports-type-c",
+      "page_product": "TESSAN European Travel Plug Adapter With AC & USB Ports — 2 USB-A + 1 USB-C (Foldable) / 1 Pack",
+      "identity": "match",
+      "identity_note": "Page opens on foldable / 1 Pack.",
+      "price": 25.99,
+      "list_price": null,
+      "cart_total": 25.99,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas AERO Sale",
+        "headline": "Give the Gift of Power",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "Christmas AERO Sale — Give the Gift of Power"
+      },
+      "evidence": "Page: “2 USB-A + 1 USB-C (Foldable)”, “1 Pack”, “$25.99”, “Add To Cart”; cart: total 2599 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "sungoldpower-sgr-6510e",
+      "page_product": "Off-Grid Solar Kit 6500W 10.24KWH, 8 X 450W Solar Panels SGR-6510E",
+      "identity": "match",
+      "identity_note": "Page opens on SGR-6510E; its panels are now 450W each.",
+      "price": 5510.0,
+      "list_price": 7347.0,
+      "cart_total": 5510.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “SGR-6510E”, “8 X 450W SOLAR PANELS”, “$5,510.00”, “$7,347.00”, “ADD TO CART”; cart: total 551000 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "sungoldpower-sgr-13km",
+      "page_product": "Off-Grid Solar Kit 13000W 20.48KWH, 14 X 450W Solar Panels SGR-13KM",
+      "identity": "match",
+      "identity_note": "Page opens on SGR-13KM; its panels are now 450W each.",
+      "price": 10990.0,
+      "list_price": 14653.0,
+      "cart_total": 10990.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “SGR-13KM(13KW INV+14*450W PV+4*100AH BAT)”, “$10,990.00”, “$14,653.00”; cart: total 1099000 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "eco-worthy-10kw-complete-off-grid-solar-power-system-20-48-kwh",
+      "page_product": "ECO-WORTHY Complete Off-Grid Solar Power System — 5310W PV&20.48kWh Battery",
+      "identity": "match",
+      "identity_note": "Named 5310W PV / 20.48kWh variant exists in .js; selected option on rendered page could not be read.",
+      "price": 7999.0,
+      "list_price": null,
+      "cart_total": 7999.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Product content did not render; .js: “5310W PV&20.48kWh Battery”, price 799900, compare_at_price 1099900, available true; page did not render a crossed-out list price. Cart: named variant, total 799900 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    },
+    {
+      "slug": "eg4-13kw-complete-off-grid-kit-kit-e0003",
+      "page_product": "EG4 Complete Off-Grid Solar Kit KIT-E0003 — 27 x Canadian Solar 280W",
+      "identity": "match",
+      "identity_note": "Page opens on 27 x Canadian Solar 280W panels.",
+      "price": 12476.52,
+      "list_price": null,
+      "cart_total": 12476.52,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "✔ Ships from Texas!",
+        "As particular items reach high demand, some items may ship separately.",
+        "If you’re in the main 48 states we do our best to get you your order within 5-15 business days as long as no items are in backorder status.",
+        "Recently with the mainstream demand for our products, our delivery times to customer’s door are averaging around 9-16 business days.",
+        "Items in your kit may ship separately."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “KIT-E0003”, “27 x Canadian Solar 280 Watt Poly Solar Panels (up to 7,560 Watts PV!)”, “$12,476.52”, “Add to cart”; cart: total 1247652 USD cents.",
+      "read_at": "2026-12-26T05:43:53.559872Z"
+    }
+  ]
+}
+```

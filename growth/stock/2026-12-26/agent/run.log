@@ -1,0 +1,148 @@
+round 1: 1818 store products in 91 batches, 1 claude-haiku-5-5 agents at a time
+b001: 20/20 answered in 504 s
+b002: 20/20 answered in 564 s
+b003: 20/20 answered in 563 s
+b004: 20/20 answered in 347 s
+b005: 20/20 answered in 600 s
+b006: 20/20 answered in 669 s
+b007: 20/20 answered in 355 s
+b008: 20/20 answered in 357 s
+b009: 20/20 answered in 369 s
+b010: 20/20 answered in 338 s
+b011: 20/20 answered in 600 s
+b012: 20/20 answered in 366 s
+b013: 20/20 answered in 510 s
+b014: 20/20 answered in 444 s
+b015: 20/20 answered in 306 s
+b016: 20/20 answered in 558 s
+b017: 20/20 answered in 409 s
+b018: 20/20 answered in 602 s
+b019: 20/20 answered in 677 s
+b020: 20/20 answered in 507 s
+b021: 20/20 answered in 618 s
+b022: 20/20 answered in 667 s
+b023: 20/20 answered in 675 s
+b024: 20/20 answered in 911 s
+b025: 20/20 answered in 397 s
+b026: 20/20 answered in 607 s
+b027: 20/20 answered in 586 s
+b028: 20/20 answered in 583 s
+b029: 20/20 answered in 676 s
+b030: 20/20 answered in 624 s
+b031: 20/20 answered in 706 s
+b032: 20/20 answered in 691 s
+b033: 20/20 answered in 627 s
+b034: 20/20 answered in 636 s
+b035: 20/20 answered in 383 s
+b036: 20/20 answered in 497 s
+b037: 20/20 answered in 488 s
+b038: 20/20 answered in 544 s
+b039: 20/20 answered in 455 s
+b040: 20/20 answered in 322 s
+b041: 20/20 answered in 454 s
+b042: 20/20 answered in 432 s
+b043: 20/20 answered in 518 s
+b044: 20/20 answered in 740 s
+b045: 20/20 answered in 422 s
+b046: 20/20 answered in 427 s
+b047: 20/20 answered in 454 s
+b048: 20/20 answered in 388 s
+b049: 20/20 answered in 292 s
+b050: 20/20 answered in 301 s
+b051: 20/20 answered in 385 s
+b052: 20/20 answered in 299 s
+b053: 20/20 answered in 312 s
+b054: 20/20 answered in 478 s
+b055: 20/20 answered in 379 s
+b056: 20/20 answered in 430 s
+b057: 20/20 answered in 590 s
+b058: 20/20 answered in 489 s
+b059: 20/20 answered in 840 s
+b060: 20/20 answered in 361 s
+b061: 20/20 answered in 532 s
+b062: 20/20 answered in 791 s
+b063: 20/20 answered in 734 s
+b064: 20/20 answered in 455 s
+b065: 20/20 answered in 650 s
+b066: 20/20 answered in 593 s
+b067: 20/20 answered in 528 s
+b068: 20/20 answered in 573 s
+b069: 20/20 answered in 558 s
+b070: 20/20 answered in 647 s
+b071: 20/20 answered in 575 s
+b072: 20/20 answered in 447 s
+b073: 20/20 answered in 593 s
+b074: 20/20 answered in 408 s
+b075: 20/20 answered in 671 s
+b076: 20/20 answered in 661 s
+b077: 20/20 answered in 894 s
+b078: 20/20 answered in 517 s
+b079: 20/20 answered in 979 s
+b080: 20/20 answered in 512 s
+b081: 20/20 answered in 420 s
+Traceback (most recent call last):
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-26/tools/storecheck/agentread.py", line 367, in <module>
+    sys.exit({"run": cmd_run, "merge": cmd_merge, "diff": cmd_diff}[sys.argv[1]](sys.argv[2:]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-26/tools/storecheck/agentread.py", line 213, in cmd_run
+    info = f.result()
+           ^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-26/tools/storecheck/agentread.py", line 155, in run_batch
+    ctx = C.new_context()
+          ^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-26/tools/codesweep.py", line 193, in new_context
+    return browser_call("Target.createBrowserContext", disposeOnDetach=False)["browserContextId"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jiayiyao/Desktop/dealectric/.claude/worktrees/storecheck-2026-12-26/tools/codesweep.py", line 180, in browser_call
+    v = json.loads(urllib.request.urlopen(f"{CDP}/json/version", timeout=10).read())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/urllib/request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1423, in getresponse
+    response.begin()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+round 1: 198 store products in 10 batches, 1 claude-haiku-5-5 agents at a time
+b092: 20/20 answered in 331 s
+b093: 20/20 answered in 1152 s
+b094: 20/20 answered in 748 s
+b095: 20/20 answered in 1057 s
+b096: 20/20 answered in 1206 s
+b097: 20/20 answered in 942 s
+b098: 20/20 answered in 1920 s
+b099: 20/20 answered in 574 s
+b100: 20/20 answered in 615 s
+b101: 18/18 answered in 459 s
+agent reads: 1818/1818 store products in 150 min; 309,693,151 tokens (~170,348 per product; list-price value $0)

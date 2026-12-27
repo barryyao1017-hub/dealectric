@@ -1,0 +1,111 @@
+```json
+{
+  "items": [
+    {
+      "id": "c179",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "US RANGE 3 Pro (67754452910445) cart cleared to 0. Add and cleanup returned HTTP 429, then verification blocked the cart check. Time is the Revopoint review close.",
+      "checked_at": "2026-12-27T06:21:54Z"
+    },
+    {
+      "id": "c202",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "Connection verification blocked the INSPIRE 2 product page before Standard Edition selection or cart testing.",
+      "checked_at": "2026-12-27T06:21:19Z"
+    },
+    {
+      "id": "c210",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "Connection verification blocked the Trackit SR Standard Edition page (53500981674349) before cart testing.",
+      "checked_at": "2026-12-27T06:21:34Z"
+    },
+    {
+      "id": "c212",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "Connection verification blocked the POP 4 product page before Standard Edition selection or cart testing.",
+      "checked_at": "2026-12-27T06:21:49Z"
+    },
+    {
+      "id": "c167",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Verifying your connection...",
+      "evidence": "US Venus 50mm / E Mount (42080787497186) cart cleared to 0. /cart/add.js returned HTTP 429 before code entry.",
+      "checked_at": "2026-12-27T06:22:07Z"
+    },
+    {
+      "id": "c183",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "Connection verification blocked the Astra product page before 50mm selection or cart testing.",
+      "checked_at": "2026-12-27T06:22:22Z"
+    },
+    {
+      "id": "c190",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": "Your connection needs to be verified before you can proceed",
+      "evidence": "Connection verification blocked the 50mm F1.8 APS-C lens page before cart testing.",
+      "checked_at": "2026-12-27T06:22:37Z"
+    }
+  ]
+}
+```
