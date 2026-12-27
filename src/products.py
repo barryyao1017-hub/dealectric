@@ -18309,6 +18309,23 @@ PRODUCTS = [
  "ship_notes": ["On 2026-12-27, SIRUI's US variant data marked ST2-35Z in stock. Shipping is calculated at checkout. https://store.sirui.com/products/saturn-v2-series-full-frame-anamorphic-cine-lens?variant=48334455734498"],
  "caveats": ['Manual focus with a 0.90 m minimum focus distance.']},
 
+{"slug": 'sirui-venus-75mm-t2-9-1-6x-canon-rf',
+ "brand": 'SIRUI',
+ "program": 'awin:sirui',
+ "category": 'camera-lens',
+ "name": 'SIRUI Venus 75mm T2.9 1.6× Full-Frame Anamorphic Lens, Canon RF',
+ "model": 'Venus R75',
+ "url": 'https://store.sirui.com/products/75mm-t2-9-1-6x-full-frame-anamorphic-lens',
+ "price": 399,
+ "verified": '2026-12-27',
+ "specs": [('Variant', '75mm / Canon RF'), ('Coverage', 'Full frame'), ('Aperture', 'T2.9–T16'), ('Squeeze', 'Nominal 1.6×, per SIRUI'), ('Minimum focus', '0.85 m'), ('Focus', 'Manual with geared focus and iris rings'), ('Filter thread', '82 mm')],
+ "warranty": 'SIRUI’s store lists three years of replacement coverage for qualifying product defects.',
+ "returns": 'SIRUI’s U.S. return window is 30 days from receipt. Buyer-paid return shipping and deductions may apply.',
+ "summary": 'A longer anamorphic prime for tighter interview framing when there’s room to move the camera back.',
+ "fit": 'Canon RF. Select 75mm / RF on SIRUI’s store.',
+ "ship_notes": ['SIRUI U.S. displayed a backorder notice for Venus R75 and calculates shipping at checkout, read 2026-12-27.', 'B&H showed the exact Canon RF variant in stock, read 2026-12-27.'],
+ "caveats": ['Check de-squeeze at your intended focus distance before applying a preset.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
