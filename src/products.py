@@ -18025,6 +18025,23 @@ PRODUCTS = [
  "ship_notes": ['The With 14500 Battery kit was in stock at the listed sale price on 2026-12-27.', 'Lumintop’s shipping policy lists 1–3 working days to dispatch most in-stock orders. Read 2026-12-27. https://www.lumintoponline.com/pages/shipping-policy'],
  "caveats": ['Lumintop’s 760-lumen Turbo rating requires a 14500. An AA tops out at 320 lumens on NiMH or 280 lumens on alkaline.', 'Lumintop rates Turbo runtime at just 20 minutes on an alkaline AA versus 65 minutes on a NiMH AA.']},
 
+{"slug": 'sofirn-st10-gray-kit',
+ "brand": 'Sofirn',
+ "program": 'goaffpro:sofirn',
+ "category": 'flashlight',
+ "name": 'Sofirn ST10 Clip-On Magnetic EDC Flashlight, Gray Kit',
+ "model": 'ST10, Gray, TN-3535, 14500 included',
+ "url": 'https://us.sofirnlight.com/products/sofirn-st10-a-detachable-3-beam-in-1-flashlight-with-100lm-instant-on-side-red-light?variant=43058018549850',
+ "price": 24.99,
+ "verified": '2026-12-27',
+ "specs": [('Power and charging', 'One NiMH or alkaline AA, or the included 900 mAh 14500 with USB-C on the cell, per Sofirn.'), ('Carry', '69.3 mm long with a clip and magnetic mounting, per Sofirn.'), ('Main beam on one Eneloop', 'Andru at 1Lumen measured 410 lm at turn-on, 390 lm at 30 seconds and 243 lm at 10 minutes in Turbo on the TN-3535 sample.')],
+ "warranty": 'Sofirn terms quoted by 1Lumen give one year for the light and six months for the battery. Read 2026-12-27. https://1lumen.com/review/sofirn-st10/',
+ "returns": 'Sofirn US allows eligible returns and exchanges within 30 calendar days of delivery. Read 2026-12-27. https://us.sofirnlight.com/policies/refund-policy',
+ "summary": 'A compact clip-on light with independently measured 390-lumen output at 30 seconds on one Eneloop.',
+ "fit": 'One-AA pocket carry and hands-free work with the clip or magnetic mount.',
+ "ship_notes": ['The US listing accepted add-to-cart on 2026-12-27. Sofirn estimates 3–5 days after dispatch from its US warehouse or 7–14 days after dispatch from overseas if domestic stock runs out.'],
+ "caveats": ['USB-C charges the removed 14500. Recharge the Eneloop in a separate NiMH charger.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
