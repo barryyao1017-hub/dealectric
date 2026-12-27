@@ -2,9 +2,9 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| What's the best 4K bird feeder camera under $200? | numbered | pending |  |
+| What's the best 4K bird feeder camera under $200? | numbered | built | [best-4k-bird-feeder-camera-under-200](https://dealectric.com/best-4k-bird-feeder-camera-under-200), [4k-bird-feeder-camera-under-200-cardinals-blue-jays](https://dealectric.com/4k-bird-feeder-camera-under-200-cardinals-blue-jays), [bird-feeder-256gb-v30-microsd-card-compatibility](https://dealectric.com/bird-feeder-256gb-v30-microsd-card-compatibility), [4k-bird-feeder-camera-60-upgrade-limited-direct-sun](https://dealectric.com/4k-bird-feeder-camera-60-upgrade-limited-direct-sun), [4k-bird-feeder-camera-under-200-vacation-house](https://dealectric.com/4k-bird-feeder-camera-under-200-vacation-house) |
 
-Queue after the run: 0 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 321 built
+Queue after the run: 16 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 324 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-27:
 - comparison pages 45+ days at zero: 117; planned: due 13, hold 47, retire 66, rework 4

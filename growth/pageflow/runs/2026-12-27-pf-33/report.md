@@ -2,9 +2,9 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| Which full-frame L-mount anamorphic lenses have autofocus? | finder | pending |  |
+| Which full-frame L-mount anamorphic lenses have autofocus? | finder | built | [full-frame-l-mount-anamorphic-lenses-with-autofocus](https://dealectric.com/full-frame-l-mount-anamorphic-lenses-with-autofocus), [leica-sl2-50mm-anamorphic-autofocus-low-light-stills](https://dealectric.com/leica-sl2-50mm-anamorphic-autofocus-low-light-stills), [lumix-shx1-anamorphic-desqueeze-autofocus-50mm](https://dealectric.com/lumix-shx1-anamorphic-desqueeze-autofocus-50mm), [autofocus-anamorphic-lens-lumix-s5-ii-5-9k-2-39-crop](https://dealectric.com/autofocus-anamorphic-lens-lumix-s5-ii-5-9k-2-39-crop), [lumix-anamorphic-firmware-full-frame-coverage](https://dealectric.com/lumix-anamorphic-firmware-full-frame-coverage) |
 
-Queue after the run: 0 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 321 built
+Queue after the run: 15 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 325 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-27:
 - comparison pages 45+ days at zero: 117; planned: due 13, hold 47, retire 66, rework 4

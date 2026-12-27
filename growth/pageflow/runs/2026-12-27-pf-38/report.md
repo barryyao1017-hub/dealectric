@@ -2,9 +2,9 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| Which bird feeder camera is rated to work at −4°F? | numbered | pending |  |
+| Which bird feeder camera is rated to work at −4°F? | numbered | built | [bird-feeder-camera-rated-minus-4-f](https://dealectric.com/bird-feeder-camera-rated-minus-4-f), [original-4k-bird-feeder-spare-battery-compatibility](https://dealectric.com/original-4k-bird-feeder-spare-battery-compatibility), [solar-bird-feeder-recharge-two-sunny-days-from-30-percent](https://dealectric.com/solar-bird-feeder-recharge-two-sunny-days-from-30-percent), [bird-feeder-camera-30-dollar-upgrade-battery-solar](https://dealectric.com/bird-feeder-camera-30-dollar-upgrade-battery-solar), [outdoor-post-mount-bird-feeder-camera-110](https://dealectric.com/outdoor-post-mount-bird-feeder-camera-110) |
 
-Queue after the run: 0 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 321 built
+Queue after the run: 18 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 322 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-27:
 - comparison pages 45+ days at zero: 117; planned: due 13, hold 47, retire 66, rework 4

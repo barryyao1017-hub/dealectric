@@ -2,9 +2,9 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| Which small pocket flashlight runs on one AA and a rechargeable battery? | finder | pending |  |
+| Which small pocket flashlight runs on one AA and a rechargeable battery? | finder | built | [single-aa-14500-pocket-flashlights](https://dealectric.com/single-aa-14500-pocket-flashlights), [one-rechargeable-battery-flashlight-weight-savings](https://dealectric.com/one-rechargeable-battery-flashlight-weight-savings), [one-aa-vs-two-aa-flashlight-brightness-eneloop](https://dealectric.com/one-aa-vs-two-aa-flashlight-brightness-eneloop), [magnetic-pocket-flashlight-one-aa-usb-c](https://dealectric.com/magnetic-pocket-flashlight-one-aa-usb-c), [aa-flashlight-with-separate-usb-c-battery-charging](https://dealectric.com/aa-flashlight-with-separate-usb-c-battery-charging) |
 
-Queue after the run: 0 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 321 built
+Queue after the run: 17 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 323 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-27:
 - comparison pages 45+ days at zero: 117; planned: due 13, hold 47, retire 66, rework 4
