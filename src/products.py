@@ -18042,6 +18042,23 @@ PRODUCTS = [
  "ship_notes": ['The US listing accepted add-to-cart on 2026-12-27. Sofirn estimates 3–5 days after dispatch from its US warehouse or 7–14 days after dispatch from overseas if domestic stock runs out.'],
  "caveats": ['USB-C charges the removed 14500. Recharge the Eneloop in a separate NiMH charger.']},
 
+{"slug": 'sofirn-st10-se-burgundy',
+ "brand": 'Sofirn',
+ "program": 'goaffpro:sofirn',
+ "category": 'flashlight',
+ "name": 'Sofirn ST10 SE Clip-On Magnetic EDC Flashlight, Burgundy',
+ "model": 'ST10 SE Burgundy, SFT25R',
+ "url": 'https://www.sofirnlight.com/products/sofirn-st10-se-clip-on-magnetic-edc-flashlight',
+ "price": 33.99,
+ "verified": '2026-12-27',
+ "specs": [('Pocket carry', 'About 70 mm long, with a clip and magnetic tail'), ('Battery', 'One included 14500 or one alkaline or NiMH AA'), ('Charging', 'USB-C on the removable 14500'), ('Emitters', 'SFT25R main LED and Nichia 519A 4000 K side flood')],
+ "warranty": 'Sofirn lists a one-year flashlight warranty.',
+ "returns": 'Sofirn allows change-of-mind exchanges within 28 days of delivery for unopened, unused goods. The buyer pays return shipping.',
+ "summary": 'Magnetic clip-on pocket light with a spot beam, side flood and red light.',
+ "fit": 'For close work where the clip or magnetic tail lets you keep both hands free.',
+ "ship_notes": ['On 2026-12-27, Sofirn showed the Burgundy kit available to order, with an estimated Dec 30–Jan 8 delivery window.'],
+ "caveats": ['Remove the 14500 to charge it over USB-C.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
