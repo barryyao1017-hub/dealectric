@@ -161,7 +161,25 @@ through its code page, but our 52 NAS pages draw almost nobody and DLC-282 is Ba
 
 ## The harvest (H-14, H-15)
 
-HARVEST_SECTION
+First batch, `2026-12-27` (`growth/learnings/harvest/2026-12-27/`). No batch had run since the harvest was built on 12-21.
+
+- Targets: 21 for H-14 (the eleven brand groups that sold, and ten searches we lost from the index-shift run and
+  the canary) and 20 for H-15 (own-code brands whose products no shopper saw in 28 days, three products each).
+- The worker drafted 72 questions, each with the thread where shoppers ask it. I dropped 3 that fit a spec sheet
+  more than a need and added 6 of my own: the product-level code question for six products that sell ("Is there a
+  discount code for the QIDI Q2 3D printer right now?"). Those six are a measurement for L-15 and H-16, marked
+  `measure_only`, not candidates for an order. 75 searches: 41 for H-14, 34 for H-15, 300 chats.
+- **The chats have not started.** At 11:47 a page flow build was running by hand in `pageflow-2026-12-27`
+  (`driver.py apply 2026-12-27-pf-16`) and holds the ChatGPT lock. A detached retry starts the chats as soon as it
+  lets go and gives up at 20:30; the next daily run resumes the batch either way (STEP 1, 3c).
+- Products with no honest question: 39 for H-14 and 13 for H-15
+  (`no-honest-question.jsonl`). For the sellers the reason is nearly always "our pages already cover its buyers'
+  questions" (Beryl 7, Slate 7, Opal, Plus5, Plus4, the Q2 and Plus5 combos, three Enabot models, two EVDANCE
+  chargers): last week's 271 pages used up the precise questions around what sells, which is why this week's
+  exploit orders ask for the lineup and code shapes rather than more of the same. H-15 finding: wuben-lightok-x1, anyking-a6-14-inch-laptop-screen-extender, lumintop-edc15-14500-kit, natures-generator-l3600-power-pod-4x440w, litime-48v-100ah-bluetooth-golf-cart-battery-2c-plus-litime-58, autel-ac-lite-home-50a-hardwired-j1772, vantrue-nexus-5s-512gb-bundle, vantrue-s1-pro-max-4k-4k, ddpai-z90-master-2ch-4g, ddpai-z90-master, meike-85mm-f1-8-pro-sony-e, meike-85mm-f1-8-pro-nikon-z, aohi-starship-40k-with-140-w-magcube-pro-gan-plus-3-port.
+- No re-check was run: no page has been built from a search order yet.
+- Site kinds: no batch report yet. The rival read still shows makers' pages and manuals holding our old slots, so
+  the H-5 change has not passed.
 
 ## What I changed
 
