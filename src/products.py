@@ -18836,6 +18836,23 @@ PRODUCTS = [
  "ship_notes": ['The US listing displayed Unavailable and Backorder alongside an Add to cart control and a generic shipping estimate on 2026-12-27.'],
  "caveats": ['The store lists the light and clasp in the box. Have a USB-C cable on hand.']},
 
+{"slug": 'lumintop-tool-aa-uv-2-0',
+ "brand": 'Lumintop',
+ "program": 'goaffpro:lumintop',
+ "category": 'flashlight',
+ "name": 'Lumintop Tool AA UV 2.0 365 nm Flashlight with 14500 Battery',
+ "model": 'Tool AA UV 2.0, With 14500 Battery',
+ "url": 'https://www.lumintoponline.com/products/lumintop-tool-aa-uv',
+ "price": 29.95,
+ "verified": '2026-12-27',
+ "specs": [('UV emitter', '365 nm Luminus SST-10-UV (Lumintop)'), ('Filter', 'ZWB2 visible-light-blocking glass (Lumintop)'), ('Battery and charging', 'Included removable 14500 Li-ion cell with a USB-C charging port on the cell (Lumintop and 1Lumen)'), ('Carry', '92 × 18 mm, 24 g without the cell (Lumintop)')],
+ "warranty": 'The US storefront offers free repair for covered faults for two years. Policy read 2026-12-27. https://www.lumintoponline.com/pages/warranty',
+ "returns": 'The US storefront lists a 30-day return policy for unused items in original packaging. Buyer pays return shipping. Policy read 2026-12-27. https://www.lumintoponline.com/pages/warranty',
+ "summary": 'Dedicated 365 nm UV flashlight with a ZWB2 filter and rechargeable battery included.',
+ "fit": 'For fluorescence checks where visible purple spill obscures the target.',
+ "ship_notes": ['The US storefront showed the With 14500 Battery kit in stock at its sale price on 2026-12-27.', 'Lumintop lists a typical dispatch window of 1–3 working days for stocked orders. Policy read 2026-12-27. https://www.lumintoponline.com/pages/shipping-policy'],
+ "caveats": ['The beam is UV only. Remove the cell to reach its USB-C charging port.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
