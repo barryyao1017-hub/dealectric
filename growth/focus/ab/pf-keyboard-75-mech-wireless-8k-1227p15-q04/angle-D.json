@@ -1,0 +1,165 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the 2.4 GHz receiver also needs a High-Speed USB connection to the computer, because a Full-Speed USB interrupt endpoint is capped at 1,000 Hz.",
+ "standout": 2,
+ "standout_why": "Tom’s Guide identifies the included dongle, TechRadar describes the adjustable polling rate, and Weikav specifies a dedicated 8K receiver. Womier gives separate rates for USB, 2.4 GHz and Bluetooth. Those pages establish which modes qualify. The new finding explains why a qualifying keyboard can still miss 8,000 Hz on the shopper’s USB setup. All four read 2026-12-27. https://www.tomsguide.com/computing/keyboards/keychron-v1-ultra-8k-review | https://www.techradar.com/computing/keyboards/frankly-absurd-i-reviewed-the-keychron-v1-ultra-8k-and-loved-its-ridiculously-epic-660-hour-battery-life-and-sky-high-8-000hz-max-polling-rate | https://weikav.com/product/weikav-nut75/ | https://womierkeyboard.com/collections/products/products/womier-wd75-he-magnetic-keyboard",
+ "decides": "The Keychron V1 Ultra 8K remains the best-supported conventional mechanical pick. Keychron documents 8,000 Hz as the receiver-mode default, and Tom’s Guide used the included dongle in games. The Gamakay TK75 SOCD is the factory-silent option and the Weikav NUT75 is the aluminum option. All three meet the maker-rated threshold through their 2.4 GHz receivers. If a monitor hub cannot sustain 8,000 Hz, Keychron advises connecting the receiver directly to a suitable PC USB port. See the dated findings for the product evidence and the V1 Ultra order-status caveat.",
+ "candidates": [
+  "Keychron V1 Ultra 8K",
+  "Gamakay TK75 SOCD",
+  "Weikav NUT75",
+  "Keychron K2 Ultra 8K",
+  "Keychron Q1 Ultra 8K",
+  "Keychron K3 Ultra 8K",
+  "YUNZII RT75 PRO"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Minimum USB interrupt polling interval",
+   "value": "125 µs at High-Speed USB and 1 ms at Full-Speed USB",
+   "source": "https://www.alsa-project.org/files/pub/datasheets/usb/usb_20.pdf#page=64",
+   "source_title": "Universal Serial Bus Specification Revision 2.0",
+   "read": "2026-12-27",
+   "note": "Section 5.7.4 specifies a High-Speed interrupt interval of 2^(bInterval−1) × 125 µs. At bInterval = 1, that is 8,000 poll opportunities per second. The shortest Full-Speed interrupt interval gives 1,000 per second. These are USB scheduling intervals."
+  },
+  {
+   "product": "general",
+   "label": "Receiver-to-computer connection",
+   "value": "8,000 Hz requires a USB path that supports 125 µs polling",
+   "source": "https://www.keychron.com/blogs/news/8k-polling-rate-keyboard",
+   "source_title": "8K Polling Rate Keyboard: 1000 Hz vs 8000 Hz and Who Notices",
+   "read": "2026-12-27",
+   "note": "Keychron advises trying the receiver directly in a compatible PC USB port if 8,000 Hz is difficult to reach or maintain through a monitor hub. The interval describes one stage of input delivery. Switch actuation, keyboard scanning and game processing contribute their own delays."
+  },
+  {
+   "product": "Keychron V1 Ultra 8K",
+   "label": "Maker-documented default polling",
+   "value": "8,000 Hz on 2.4 GHz and wired USB",
+   "source": "https://manuals.plus/keychron/v1-ultra-8k-wireless-mechanical-keyboard-manual.pdf#page=11",
+   "source_title": "Keychron V1 Ultra 8K Wireless Mechanical Keyboard User Manual",
+   "read": "2026-12-27",
+   "note": "The manual’s default report-rate table gives 8,000 Hz for both modes and lists Bluetooth separately."
+  },
+  {
+   "product": "Keychron V1 Ultra 8K",
+   "label": "Reviewed wireless setup",
+   "value": "2.4 GHz via the included USB dongle",
+   "source": "https://www.tomsguide.com/computing/keyboards/keychron-v1-ultra-8k-review",
+   "source_title": "Keychron V1 Ultra 8K review: 8,000Hz polling and 660 hours of battery make it a winner",
+   "read": "2026-12-27",
+   "note": "Tom’s Guide played Counter-Strike 2 and Clair Obscur: Expedition 33 over the dongle with Silk POM Banana switches. This was a hands-on gaming test."
+  },
+  {
+   "product": "Keychron V1 Ultra 8K",
+   "label": "Fully assembled US store listing",
+   "value": "$103.49 USD",
+   "source": "https://www.keychron.com/products/keychron-v1-ultra-8k-wireless-custom-mechanical-keyboard?variant=42855259865177",
+   "source_title": "Keychron V1 Ultra 8K Wireless Custom Mechanical Keyboard",
+   "read": "2026-12-27",
+   "note": "Variant 42855259865177, SKU V1U-D4, is the 75% ANSI Black board with knob and Silk POM Banana mechanical switches. The retrieved page includes a backorder notice alongside an Add to Cart control. This is the displayed price."
+  },
+  {
+   "product": "Gamakay TK75 SOCD",
+   "label": "Maker-rated receiver polling and silent switch option",
+   "value": "Up to 8,000 Hz on 2.4 GHz and USB-C",
+   "source": "https://gamakay.com/products/gamakay-tk75-75-gamakay-gateron-switch-triple-mode-rgb-mechanical-gaming-keyboard-with-pbt-cherry-profile-keycaps?variant=46609132552381",
+   "source_title": "Gamakay TK75 SOCD Silent Gaming Keyboard – TK75 V2 Upgrade",
+   "read": "2026-12-27",
+   "note": "The page displays $79.99 USD and offers US ANSI with 81 keys and Phoenix V2 silent linear mechanical switches. Gamakay explicitly identifies the TK75 SOCD as the 8K upgrade to the TK75 V2 that TechRadar discusses."
+  },
+  {
+   "product": "Weikav NUT75",
+   "label": "Supplied wireless receiver",
+   "value": "8,000 Hz on 2.4 GHz and wired USB",
+   "source": "https://weikav.com/product/weikav-nut75/",
+   "source_title": "Weikav NUT75 – Dual 8K Wireless Mechanical Keyboard",
+   "read": "2026-12-27",
+   "note": "Weikav includes a dedicated 8K dongle with the prebuilt 75% ANSI board. The Black Anodized option combines a 6063 aluminum case with HMX Naihuang linear switches when that switch option is selected."
+  },
+  {
+   "product": "Weikav NUT75",
+   "label": "Wireless mode selection",
+   "value": "8,000 Hz on 2.4 GHz and 125 Hz on Bluetooth",
+   "source": "https://manuals.plus/m/c03ccb7502f75a91887e1ab474e58e4007e8562a704d5d3944b40af05f044ec0_optim.pdf#page=12",
+   "source_title": "WEIKAV NUT75 Wireless Keyboard Instructions",
+   "read": "2026-12-27",
+   "note": "The maker’s manual specifies a short press of Fn+R to select 2.4 GHz mode and a three-second hold to pair the receiver."
+  },
+  {
+   "product": "Keychron K2 Ultra 8K",
+   "label": "Maker-rated receiver polling",
+   "value": "8,000 Hz on 2.4 GHz and wired USB",
+   "source": "https://www.keychron.com/products/keychron-k2-ultra-8k-wireless-custom-mechanical-keyboard",
+   "source_title": "Keychron K2 Ultra 8K Wireless Custom Mechanical Keyboard",
+   "read": "2026-12-27",
+   "note": "The 75% Black Apex Red mechanical configuration, SKU K2U-J1, displays $107.99 USD and a backorder notice."
+  },
+  {
+   "product": "Keychron Q1 Ultra 8K",
+   "label": "Maker-rated receiver polling",
+   "value": "8,000 Hz on 2.4 GHz and wired USB",
+   "source": "https://www.keychron.com/products/keychron-q1-ultra-8k-wireless-custom-mechanical-keyboard",
+   "source_title": "Keychron Q1 Ultra 8K Wireless Custom Mechanical Keyboard",
+   "read": "2026-12-27",
+   "note": "The 75% all-metal Black configuration with knob and Silk POM Red mechanical switches displays $206.99 USD and a backorder notice."
+  },
+  {
+   "product": "Keychron K3 Ultra 8K",
+   "label": "Low-profile mechanical receiver polling",
+   "value": "8,000 Hz on 2.4 GHz and wired USB out of the box",
+   "source": "https://www.keychron.com/products/keychron-k3-ultra-8k-wireless-custom-mechanical-keyboard",
+   "source_title": "Keychron K3 Ultra 8K Wireless Custom Mechanical Keyboard",
+   "read": "2026-12-27",
+   "note": "The 75% Black configuration with Milk POM Red low-profile mechanical switches displays $98.99 USD and a backorder notice."
+  },
+  {
+   "product": "YUNZII RT75 PRO",
+   "label": "Hall-effect alternative receiver polling",
+   "value": "8,000 Hz on 2.4 GHz and USB-C, 125 Hz on Bluetooth",
+   "source": "https://www.yunzii.com/products/yunzii-rt75-pro-dual-8k-rapid-trigger-wireless-gaming-magnetic-keyboard",
+   "source_title": "YUNZII RT75 PRO Dual-8K Rapid Trigger Wireless Gaming Magnetic Keyboard",
+   "read": "2026-12-27",
+   "note": "The 75% Black configuration with Outemu Magnetic Red switches displays $79.99 USD and a backorder notice."
+  },
+  {
+   "product": "YUNZII RT75 PRO",
+   "label": "Measured single-key input latency",
+   "value": "1.01 ms on 2.4 GHz and 0.65 ms wired",
+   "source": "https://www.hlplanet.com/yunzii-rt75-pro-review/",
+   "source_title": "Yunzii RT75 PRO Review",
+   "read": "2026-12-27",
+   "note": "Marcus Richardson at HLPlanet used OSLTT and reported the average of 10 tests. This measures input latency, a separate quantity from the 125 µs polling interval."
+  },
+  {
+   "product": "Womier WD75 HE",
+   "label": "Wireless rate below the threshold",
+   "value": "1,000 Hz on 2.4 GHz and 8,000 Hz wired",
+   "source": "https://womierkeyboard.com/collections/products/products/womier-wd75-he-magnetic-keyboard",
+   "source_title": "Womier WD75 HE 75% Wireless Hall Effect Wooden Keyboard",
+   "read": "2026-12-27",
+   "note": "The maker’s US product page assigns the headline 8,000 Hz to wired mode and gives the wireless rates separately."
+  },
+  {
+   "product": "Keychron V1 Max",
+   "label": "Similar mechanical model below the threshold",
+   "value": "1,000 Hz on 2.4 GHz and wired USB",
+   "source": "https://www.keychron.com/products/keychron-v1-max-qmk-via-wireless-custom-mechanical-keyboard",
+   "source_title": "Keychron V1 Max QMK/VIA Wireless Custom Mechanical Keyboard",
+   "read": "2026-12-27",
+   "note": "Keychron’s mode-specific specifications put the V1 Max below the V1 Ultra 8K’s receiver rate."
+  }
+ ],
+ "unsourced": [
+  "A comparable USB capture of the effective receiver polling rate for the exact V1 Ultra 8K, TK75 SOCD and NUT75. The maker pages and manuals give ratings. RTINGS reports 8,000 Hz effective updates for the V Ultra series after testing the V3 Ultra 8K. Tom’s Guide and TechRadar describe hands-on V1 use, and the NUT75 review repeats Weikav’s rating. Read 2026-12-27. https://www.rtings.com/keyboard/reviews/keychron/v3-v1-v5-v6-etc-ultra-8k | https://www.tomsguide.com/computing/keyboards/keychron-v1-ultra-8k-review | https://www.techradar.com/computing/keyboards/frankly-absurd-i-reviewed-the-keychron-v1-ultra-8k-and-loved-its-ridiculously-epic-660-hour-battery-life-and-sky-high-8-000hz-max-polling-rate | https://gamingtested.com/reviews/weikav-nut75-8k-wireless-keyboard",
+  "Live availability of the exact V1 Ultra 8K Banana variant and an independent variant read for the TK75 SOCD ANSI Phoenix V2. The prescribed store checker returned HTTP 403 for both stores. The opened listings supplied displayed prices, but the V1 listing exposed both backorder text and a purchase control, and the Gamakay text showed both layout and switch options. Read 2026-12-27. https://www.keychron.com/products/keychron-v1-ultra-8k-wireless-custom-mechanical-keyboard?variant=42855259865177 | https://gamakay.com/products/gamakay-tk75-75-gamakay-gateron-switch-triple-mode-rgb-mechanical-gaming-keyboard-with-pbt-cherry-profile-keycaps?variant=46609132552381",
+  "Exact current Weikav price and stock for the Black Anodized / HMX Naihuang / ANSI NUT75. The opened maker page exposed the option names and the product-level range of $179.00–$199.00 USD. The variant endpoint was inaccessible. Read 2026-12-27. https://weikav.com/product/weikav-nut75/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

@@ -9,7 +9,7 @@ Usage: python3.12 tools/preapply.py <slug> [<variant id>]
 Opens the affiliate deep link (CJ or Awin, the same one the Worker redirects to) with the Shopify cart permalink
 /cart/<variant>:1?discount=<code> as its destination, in a background tab of the agent's Chrome (localhost:9222), and
 reports: the landing page, whether the code shows as applied with the expected saving, and whether the network's click
-ID (Awin awc / CJ cjevent) reached the store. Exit 0 only when all three hold. One test click goes to the network."""
+ID (Awin awc / CJ cjevent / Impact im_ref) reached the store. Exit 0 only when all three hold. One test click goes to the network."""
 import json, re, sys, time, urllib.request
 from pathlib import Path
 
@@ -42,7 +42,10 @@ def main() -> int:
             time.sleep(2)
             href = t.eval("location.href") or ""
             if "/checkouts/" in href:
-                time.sleep(6)
+                for _ in range(12):   # the order summary can take 20 s or more to draw (OneOdio, 2026-12-26)
+                    time.sleep(3)
+                    if c["code"] in (t.eval("document.body.innerText") or ""):
+                        break
                 break
         href = t.eval("location.href") or ""
         txt = t.eval("document.body.innerText") or ""
@@ -51,7 +54,7 @@ def main() -> int:
         t.close()
     at_checkout = "/checkouts/" in href
     applied = c["code"] in txt and f"{saving:.2f}" in txt
-    click_id = any(k in href.lower() or k in ck for k in ("awc=", "cjevent"))
+    click_id = any(k in href.lower() or k in ck for k in ("awc=", "cjevent", "im_ref="))
     print(f"checkout: {at_checkout} ({href.split('?')[0]})")
     print(f"code {c['code']} applied with saving ${saving:.2f}: {applied}")
     print(f"network click ID at the store: {click_id}")

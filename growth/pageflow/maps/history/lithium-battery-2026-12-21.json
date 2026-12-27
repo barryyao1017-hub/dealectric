@@ -1,0 +1,1607 @@
+{
+ "cluster": "lithium-battery",
+ "summary": "Shoppers start with price and use, then narrow by voltage, stored energy, continuous current, and physical fit, as reflected in US search completions and Solartap’s RV guide, https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery and https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries. The clearest price change since the prior map is BLUETTI’s B1210 at $249, down from the supplied $279 baseline, while ExxPower’s $1,099 B2 kit and Timeusb’s $339.99 200Ah Plus are newly identified partner options, https://www.bluettipower.com/products/lifepo4-lithium-batteries, https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1 and https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery. All cited sources were read on 2026-12-21, and the most consequential fit correction is that a Group 31 tray and a closed Group 31 box can take different batteries, https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery.",
+ "axes": [
+  {
+   "id": "price",
+   "label": "Price for one new battery or one complete kit",
+   "kind": "price",
+   "unit": "$",
+   "rank": 1,
+   "why": "Budget was the most frequent choice in the supplied ChatGPT sample. US autocomplete surfaced value shopping, and current US listings show what features each tier actually buys.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery",
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+    "https://www.bluettipower.com/products/lifepo4-lithium-batteries",
+    "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "200",
+     "why": "A new 12V 100Ah battery with Bluetooth is available for $189.99, so app monitoring can fit the entry budget.",
+     "source": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery"
+    },
+    {
+     "value": "300",
+     "why": "The tier buys a built-in heater and can also buy app-started battery-powered heating.",
+     "source": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery"
+    },
+    {
+     "value": "600",
+     "why": "The $599.99 WattCycle Ultra reaches 300 A continuous in the 314Ah class.",
+     "source": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery"
+    },
+    {
+     "value": "1000",
+     "why": "Power Queen lists one 5.888 kWh pack at $989.99, making this a usable cutoff when comparing large single 12V packs.",
+     "source": "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living"
+    },
+    {
+     "value": "1700",
+     "why": "Vatrer’s $1,659.99 Club Car kit leaves $40.01 for cart-specific parts within the existing shopping cap.",
+     "source": "https://www.vatrerpower.com/products/vatrer-48v-105ah-club-car-golf-cart-batteries?variant=43829993406622"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "label": "What the battery will power",
+   "kind": "fit",
+   "unit": "",
+   "rank": 2,
+   "why": "Autocomplete surfaces RV, trolling motor, solar and backup. The application determines whether daily energy, motor draw, cranking suitability or inverter communication controls the purchase.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%20for",
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking",
+    "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide",
+    "https://www.victronenergy.com/live/battery_compatibility:pytes"
+   ],
+   "breakpoints": [
+    {
+     "value": "RV house",
+     "why": "RV Gear Lab starts from energy use and compares storage with the inverter’s load.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "Trolling motor",
+     "why": "Minn Kota publishes voltage and maximum draw by motor, so compatibility is decided by the actual motor model.",
+     "source": "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide"
+    },
+    {
+     "value": "Home storage",
+     "why": "A closed-loop system can require a supported battery, inverter and communications configuration. Victron publishes a model-specific setup for Pytes.",
+     "source": "https://www.victronenergy.com/live/battery_compatibility:pytes"
+    }
+   ]
+  },
+  {
+   "id": "ah",
+   "label": "How much energy one battery stores at its nominal voltage",
+   "kind": "number",
+   "unit": "Ah",
+   "rank": 3,
+   "why": "US completions explicitly surface 100Ah, 200Ah, 300Ah and 400Ah at 12V. RV Gear Lab uses daily loads to distinguish capacity classes.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%2012v",
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking",
+    "https://thecampingnerd.com/best-rv-lithium-battery-reviews/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "1,280 Wh at 12.8 V. Solartap uses a 100Ah Group 24 battery as its general RV pick.",
+     "source": "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+    },
+    {
+     "value": "200",
+     "why": "2,560 Wh at 12.8 V. RV Gear Lab distinguishes compact and value choices at this capacity.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "300–320",
+     "why": "3.84–4.096 kWh nominal at 12.8 V. This is a searched size class for larger RV banks, and the guide separates its higher-capacity picks here.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "390.625",
+     "why": "At 12.8 V, 5.0 kWh nominal begins at 390.625 Ah by calculation. The 392Ah WattCycle clears it and qualifies for the searched 400Ah class.",
+     "source": "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating"
+    }
+   ]
+  },
+  {
+   "id": "volts",
+   "label": "Voltage the motor, inverter or charger accepts",
+   "kind": "number",
+   "unit": "V",
+   "rank": 4,
+   "why": "Voltage is a compatibility gate. Minn Kota’s table shows actual motor configurations, and the Pytes and EG4 documentation identify specific 48V-class storage equipment.",
+   "sources": [
+    "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide",
+    "https://www.victronenergy.com/live/battery_compatibility:pytes",
+    "https://eg4electronics.com/categories/batteries/eg4-ll-s-48v-100ah-lithium-iron-phosphate-battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "12 / 24 / 36",
+     "why": "Minn Kota assigns voltage and current by motor. A 55 lb 12V motor has a 50 A maximum, and the QUEST table has separate 24V and 36V entries.",
+     "source": "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide"
+    },
+    {
+     "value": "48",
+     "why": "A 48V-class rack module such as the EG4 LL-S is 51.2 V nominal and stores 5.12 kWh at 100Ah. Match the inverter’s actual DC input and supported battery combinations.",
+     "source": "https://eg4electronics.com/categories/batteries/eg4-ll-s-48v-100ah-lithium-iron-phosphate-battery"
+    }
+   ]
+  },
+  {
+   "id": "bms_a",
+   "label": "Continuous amps the whole battery can deliver",
+   "kind": "number",
+   "unit": "A",
+   "rank": 5,
+   "why": "Minn Kota gives maximum motor draw and Samlex gives DC input current at continuous power. Those figures decide whether the battery can carry the load.",
+   "sources": [
+    "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide",
+    "https://samlexamerica.com/wp-content/uploads/2024/09/12002-SAM-3000-12-0924.pdf#page=1",
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+   ],
+   "breakpoints": [
+    {
+     "value": "50 / 60",
+     "why": "Minn Kota’s 55 lb 12V entry draws up to 50 A. QUEST can draw 60 A at either 24V or 36V, so a 50 A continuous battery falls below the QUEST requirement.",
+     "source": "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide"
+    },
+    {
+     "value": "100 / 200",
+     "why": "Useful screening tiers for roughly 1,000 W and 2,000 W of AC load on a 12V system. Read the inverter’s input current and low-voltage limits before assigning a battery.",
+     "source": "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking"
+    },
+    {
+     "value": "300",
+     "why": "Samlex specifies 300 A input at continuous power for its SAM-3000-12. A 300 A battery matches that published figure exactly and leaves zero current headroom against it.",
+     "source": "https://samlexamerica.com/wp-content/uploads/2024/09/12002-SAM-3000-12-0924.pdf#page=1"
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "label": "What happens when the battery is too cold to charge",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "Solartap calls out freezing charge conditions, and the maker manuals distinguish a charge cutoff, charger-triggered heating and preheating with stored energy.",
+   "sources": [
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries",
+    "https://www.litime.com/products/12v-100ah-group-24-bluetooth-self-heating-battery",
+    "https://manuals.plus/m/a0d5c51950f1f471877da9a1e6ebb8c3c1ea3edfa4e45775154a0d3ac6c025e0_optim.pdf#page=24"
+   ],
+   "breakpoints": [
+    {
+     "value": "32°F",
+     "why": "A common cell-charge cutoff. Battery-specific recovery temperature determines when charging can resume.",
+     "source": "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery"
+    },
+    {
+     "value": "10 A from charger",
+     "why": "LiTime specifies at least 10 A for the 100Ah LiHeat’s charger-only mode. That minimum determines whether a small charging source can use that mode.",
+     "source": "https://www.litime.com/products/12v-100ah-group-24-bluetooth-self-heating-battery"
+    },
+    {
+     "value": "App preheat above 20% state of charge",
+     "why": "LiTime’s battery-only mode has a charge reserve requirement. Cold-weather shoppers can use it before a charger is connected.",
+     "source": "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "label": "Fit in the tray, box or compartment",
+   "kind": "fit",
+   "unit": "in",
+   "rank": 7,
+   "why": "A BCI group is a starting point. The equipment’s inside dimensions, terminal height and cable exit determine fit.",
+   "sources": [
+    "https://batterycouncil.org/wp-content/uploads/2023/10/BCI-Group-Sizes.pdf#page=6",
+    "https://www.litime.com/products/litime-portable-battery-box-for-marine-rv-use-built-in-voltmeter-fits-group-24-27-size-batteries?variant=47240816492764"
+   ],
+   "breakpoints": [
+    {
+     "value": "Group 24",
+     "why": "A common constrained tray class. WattCycle’s 100Ah TM measures 10.2 × 6.6 × 8.2 in.",
+     "source": "https://www.wattcycle.com/products/12v-100ah-tm-bluetooth-lifepo4-battery-trolling-motors"
+    },
+    {
+     "value": "Group 31 tray vs closed box",
+     "why": "Redodo’s 13.11 × 6.93 × 9.45 in Ultra Mini is listed for Group 31 trays and expressly excluded from standard Group 31 boxes.",
+     "source": "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery"
+    }
+   ]
+  },
+  {
+   "id": "usd_per_kwh",
+   "label": "Store price per kWh of nominal storage",
+   "kind": "number",
+   "unit": "$/kWh",
+   "rank": 8,
+   "why": "Autocomplete surfaces best for the money. Dollars per nominal kWh is a tie-breaker within the same voltage and load class. It has no independent equipment cutoff.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery",
+    "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth"
+   ],
+   "breakpoints": []
+  },
+  {
+   "id": "bluetooth",
+   "label": "Check charge and battery status from a phone",
+   "kind": "feature",
+   "unit": "",
+   "rank": 9,
+   "why": "The same compact 100Ah shopping tier includes both styles. WattCycle’s Bluetooth Mini costs $10 more than its Mini Standard.",
+   "sources": [
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-lifepo4-battery"
+   ],
+   "breakpoints": [
+    {
+     "value": "Built-in app monitoring",
+     "why": "The Bluetooth trim supports phone monitoring without a separate meter. App heating is a separate feature that must be documented on the exact battery.",
+     "source": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery"
+    }
+   ]
+  },
+  {
+   "id": "measured_ah",
+   "label": "Measured capacity against the label",
+   "kind": "number",
+   "unit": "%",
+   "rank": 10,
+   "why": "Michael Barton’s Techtest comparison uses measured capacity. Ben Stein’s Panbo testing illustrates the separate question of capacity retained after repeated cycles.",
+   "sources": [
+    "https://charge-test.com/best-lifepo4-batteries-2026-22-models-compared/",
+    "https://techtest.org/test-redodo-12-v-100-ah-lifepo4-wirklich-100ah-kapazitaet-ja/",
+    "https://panbo.com/long-term-lifepo4-cycle-life-testing-continues-claims-looking-better/"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "Meeting the label is a test threshold under the stated load and cutoff. Techtest measured about 1,378 Wh on its standard Redodo 100Ah sample at 5, 10 and 15 A.",
+     "source": "https://techtest.org/test-redodo-12-v-100-ah-lifepo4-wirklich-100ah-kapazitaet-ja/"
+    }
+   ]
+  },
+  {
+   "id": "warranty",
+   "label": "Years of free remedy and what happens after",
+   "kind": "number",
+   "unit": "years",
+   "rank": 11,
+   "why": "The supplied ChatGPT choices include warranty length. Epoch’s terms show why the remedy schedule matters more than the headline term alone.",
+   "sources": [
+    "https://www.epochbatteries.com/pages/11-year-warranty"
+   ],
+   "breakpoints": [
+    {
+     "value": "3 / 11",
+     "why": "Epoch’s applicable 11-year tiers offer free repair or replacement in years 1–3 and a 40% discount off MSRP in years 4–11.",
+     "source": "https://www.epochbatteries.com/pages/11-year-warranty"
+    }
+   ]
+  },
+  {
+   "id": "listing",
+   "label": "Certification or communications required by the installation",
+   "kind": "fit",
+   "unit": "",
+   "rank": 12,
+   "why": "UL’s guidance distinguishes the completed storage system from battery fire testing. Victron publishes the tested model and configuration for communications.",
+   "sources": [
+    "https://www.ul.com/services/ul-9540a-test-method?productId=UL9540A_4_S_20191112",
+    "https://eg4electronics.com/categories/batteries/eg4-ll-s-48v-100ah-lithium-iron-phosphate-battery",
+    "https://www.victronenergy.com/live/battery_compatibility:pytes",
+    "https://abycinc.org/standards-list/"
+   ],
+   "breakpoints": [
+    {
+     "value": "UL 1973 / UL 9540A / UL 9540",
+     "why": "EG4 publishes battery-level documentation, a test verification and a separate UL 9540 certificate for a named system combination. Verify which document the installation requires.",
+     "source": "https://eg4electronics.com/categories/batteries/eg4-ll-s-48v-100ah-lithium-iron-phosphate-battery"
+    },
+    {
+     "value": "Named closed-loop inverter support",
+     "why": "Victron’s tested battery documentation names models and settings. The physical presence of a CAN port leaves compatibility to be checked.",
+     "source": "https://www.victronenergy.com/live/battery_compatibility:pytes"
+    }
+   ]
+  }
+ ],
+ "rules": "The equipment maker’s manual controls voltage, maximum draw, charger profile and supported battery combinations. The exact US battery page and manual control continuous discharge, surge current and duration, dimensions with terminals, charging limits and heater behavior. Researchers convert Ah to nominal Wh using the battery’s rated nominal voltage and use inverter input current at the specified load and operating voltage. They quote measured Wh with the tester, load, cutoff and matching battery revision. A charger-enabled heater, a freezing charge cutoff and battery-powered preheat answer different questions. A BCI tray label needs actual box clearance, space for lugs and cables, and any maker fit exclusions. Researchers compare cycle life at the same depth of discharge, retained capacity, temperature and rate, and compare warranty remedies by year. They verify the exact certificate and system pairing for stationary storage. They read the US single-unit or full-kit price, check availability and record the date. Automatic savings and affiliate checkout prices require their own evidence.",
+ "field": [
+  {
+   "product": "WattCycle 12V 100Ah Mini Standard",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-100ah-mini-standard-lifepo4",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-lifepo4-battery",
+   "price": "$179.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah, 1,280 Wh nominal",
+    "bms_a": "100 A continuous",
+    "size": "9.02 × 5.43 × 8.19 in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 100Ah Mini Bluetooth",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-100ah-mini-bluetooth-lifepo4",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+   "price": "$189.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah, 1,280 Wh nominal",
+    "bms_a": "100 A continuous",
+    "size": "Group 22NF class",
+    "bluetooth": "Built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "DC HOUSE 12V 100Ah Deep Cycle Bluetooth",
+   "brand": "DC HOUSE",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.dchousepower.com/products/12v-100ah-deep-cycle-lifepo4-lithium-battery-1",
+   "price": "$189.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah",
+    "bms_a": "100 A BMS",
+    "cold": "Maker says charge cutoff below 32°F",
+    "bluetooth": "Built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 12V 100Ah Group 24 Dual-Mode Self-Heating",
+   "brand": "Power Queen",
+   "ours": "power-queen-12v-100ah-dual-mode-self-heating-group-24",
+   "link": "program",
+   "url": "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+   "price": "$272.15",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah, 1,280 Wh nominal",
+    "size": "Group 24",
+    "cold": "Automatic heating during charge and app-controlled preheat"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI B1210",
+   "brand": "BLUETTI",
+   "ours": "bluetti-b1210-12v-100ah",
+   "link": "program",
+   "url": "https://www.bluettipower.com/products/lifepo4-lithium-batteries",
+   "price": "$249.00",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah at 12.8 V",
+    "cold": "Heating film activates below 32°F with steady input",
+    "use": "Deep cycle, including trolling motor"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiThink 12V 100Ah Group 24 Heated",
+   "brand": "LiThink",
+   "ours": "lithink-12v-100ah-group-24-self-heating-150a",
+   "link": "program",
+   "url": "https://lithink.com/products/12v-100ah-group-24-lifepo4-battery",
+   "price": "$279.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah, 1,280 Wh nominal",
+    "bms_a": "150 A continuous",
+    "size": "Group 24",
+    "cold": "At least 10 A charger current for heater",
+    "bluetooth": "Built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 100Ah TM Bluetooth Group 24",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-100ah-tm-bluetooth-lifepo4-group-24-size-120a-bms",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/12v-100ah-tm-bluetooth-lifepo4-battery-trolling-motors",
+   "price": "$229.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah",
+    "bms_a": "120 A BMS",
+    "size": "10.2 × 6.6 × 8.2 in",
+    "bluetooth": "Built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 100Ah Group 24 Bluetooth",
+   "brand": "Redodo",
+   "ours": "redodo-12v-100ah-group-24-bluetooth-low-temp",
+   "link": "program",
+   "url": "https://www.redodopower.com/products/12v-100ah-group-24-battery-with-bluetooth",
+   "price": "$259.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah, 1,280 Wh nominal",
+    "bms_a": "100 A continuous",
+    "size": "Group 24, 21.8 lb",
+    "cold": "Charge cutoff",
+    "bluetooth": "Built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 100Ah Group 24 Bluetooth 150A",
+   "brand": "Vatrer",
+   "ours": "vatrer-12v-100ah-group-24-bluetooth-150a",
+   "link": "program",
+   "url": "https://www.vatrerpower.com/products/vatrer-12v-100ah-group-24-lithium-battery",
+   "price": "$259.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "100 Ah, 1,280 Wh nominal",
+    "bms_a": "150 A continuous",
+    "size": "Group 24",
+    "bluetooth": "Built in",
+    "listing": "Maker states UL 1973"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Smart Bluetooth",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-314ah-mini-smart-bluetooth",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth",
+   "price": "$409.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "314 Ah, 4,019.2 Wh calculated",
+    "bms_a": "200 A continuous",
+    "cold": "Low-temperature charge protection",
+    "bluetooth": "Built in",
+    "usd_per_kwh": "$102.01 nominal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 314Ah Mini Smart Self-Heating",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-314ah-mini-smart-self-heating",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+   "price": "$419.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "314 Ah, 4,019.2 Wh calculated",
+    "bms_a": "200 A continuous",
+    "cold": "Built-in heating",
+    "usd_per_kwh": "$104.50 nominal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "BLUETTI B1232",
+   "brand": "BLUETTI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+   "price": "$499.00",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "314 Ah, 4,019.2 Wh",
+    "bms_a": "140 A max discharge, 310 A for 8 s",
+    "cold": "Manual lists charging down to −4°F with a charger connected and charge current above 1 A",
+    "manual": "https://manuals.plus/m/a0d5c51950f1f471877da9a1e6ebb8c3c1ea3edfa4e45775154a0d3ac6c025e0_optim.pdf#page=24"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ECO-WORTHY EnergyRock 12V 314Ah Metal Case",
+   "brand": "ECO-WORTHY",
+   "ours": "",
+   "link": "none",
+   "url": "https://www.eco-worthy.com/products/eco-worthy-12v-314ah-metal-case-lifepo4-lithium-battery-with-bluetooth-and-low-temp-protection",
+   "price": "$500.00",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "314 Ah",
+    "bms_a": "200 A BMS",
+    "cold": "Low-temperature charge cutoff",
+    "bluetooth": "Built in",
+    "size": "Metal enclosure"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-314ah-ultra-bluetooth",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery",
+   "price": "$599.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "314 Ah, 4,019 Wh nominal",
+    "bms_a": "300 A continuous",
+    "bluetooth": "Built in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 460Ah Self-Heating 300A",
+   "brand": "Vatrer",
+   "ours": "vatrer-12v-460ah-self-heating-300a",
+   "link": "program",
+   "url": "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery",
+   "price": "$1,049.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "460 Ah, 5,888 Wh nominal",
+    "bms_a": "300 A continuous",
+    "cold": "Built-in heating"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+   "brand": "Vatrer",
+   "ours": "vatrer-12v-300ah-heated-cooling-fan-300a",
+   "link": "program",
+   "url": "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery",
+   "price": "$839.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "300 Ah, 3,840 Wh nominal",
+    "bms_a": "300 A continuous",
+    "cold": "Built-in heating"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 392Ah Mini AI Self-Heating",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-392ah-mini-ai-self-heating",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+   "price": "$899.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "392 Ah, 5,017.6 Wh calculated",
+    "bms_a": "250 A continuous",
+    "cold": "Built-in heating",
+    "size": "15.82 × 8.76 × 11.54 in, 78.26 lb ±3%",
+    "bluetooth": "Bluetooth and Wi-Fi"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 12V 460Ah Plus",
+   "brand": "Power Queen",
+   "ours": "power-queen-12v-460ah-plus-lifepo4",
+   "link": "program",
+   "url": "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living",
+   "price": "$989.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "460 Ah, 5,888 Wh nominal",
+    "bms_a": "250 A continuous",
+    "usd_per_kwh": "$168.14 nominal",
+    "size": "20.47 × 10.55 × 8.66 in"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Redodo 12V 410Ah Group 8D",
+   "brand": "Redodo",
+   "ours": "redodo-12v-410ah-group-8d",
+   "link": "program",
+   "url": "https://www.redodopower.com/products/12v-400ah-lithium-battery",
+   "price": "$929.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "410 Ah, 5,248 Wh nominal",
+    "bms_a": "250 A continuous",
+    "size": "20.47 × 10.55 × 8.66 in",
+    "usd_per_kwh": "$177.21 nominal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Timeusb 12V 200Ah Plus New Version",
+   "brand": "Timeusb",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+   "price": "$339.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "200 Ah, 2,560 Wh nominal",
+    "bms_a": "200 A continuous",
+    "size": "20.95 × 8.15 × 8.5 in",
+    "usd_per_kwh": "$132.81 nominal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "WattCycle 12V 200Ah Plus",
+   "brand": "WattCycle",
+   "ours": "wattcycle-12v-200ah-plus-lifepo4",
+   "link": "program",
+   "url": "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery",
+   "price": "$369.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "ah": "200 Ah, 2,560 Wh nominal",
+    "bms_a": "200 A continuous",
+    "cold": "Low-temperature charge protection",
+    "usd_per_kwh": "$144.53 nominal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Power Queen 36V 100Ah Smart",
+   "brand": "Power Queen",
+   "ours": "power-queen-36v-100ah-smart",
+   "link": "program",
+   "url": "https://ipowerqueen.com/products/power-queen-36v-100ah-smart-lifepo4-battery",
+   "price": "$697.19",
+   "price_read": "2026-12-21",
+   "figures": {
+    "volts": "38.4 V nominal",
+    "ah": "100 Ah, 3,840 Wh nominal",
+    "bms_a": "100 A continuous in the specification table",
+    "cold": "Charge cutoff"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "LiTime 36V 100Ah Compact Bluetooth",
+   "brand": "LiTime",
+   "ours": "litime-36v-100ah-compact-bluetooth",
+   "link": "program",
+   "url": "https://www.litime.com/products/36v-100ah-electric-outboard-motors-lithium-battery",
+   "price": "$883.49",
+   "price_read": "2026-12-21",
+   "figures": {
+    "volts": "38.4 V nominal",
+    "ah": "100 Ah, 3,840 Wh nominal",
+    "bms_a": "100 A continuous",
+    "size": "15.35 × 7.99 × 10 in, IP67",
+    "listing": "Maker states ABYC E-13 compliance"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ExxPower B2 48V 105Ah Golf Cart Kit",
+   "brand": "ExxPower",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1",
+   "price": "$1,099.00",
+   "price_read": "2026-12-21",
+   "figures": {
+    "volts": "51.2 V nominal",
+    "ah": "105 Ah, 5,376 Wh calculated",
+    "bms_a": "200 A continuous, 400 A for 30 s",
+    "use": "48V Standard kit with 18 A charger and mounting bracket"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Vatrer 48V 105Ah Club Car Conversion Kit",
+   "brand": "Vatrer",
+   "ours": "vatrer-48v-105ah-club-car-golf-cart-battery-kit",
+   "link": "program",
+   "url": "https://www.vatrerpower.com/products/vatrer-48v-105ah-club-car-golf-cart-batteries?variant=43829993406622",
+   "price": "$1,659.99",
+   "price_read": "2026-12-21",
+   "figures": {
+    "volts": "51.2 V nominal",
+    "ah": "105 Ah, 5,376 Wh calculated",
+    "bms_a": "200 A continuous, 600 A for 3 s",
+    "use": "58.4 V 18 A charger and LCD included",
+    "listing": "Maker states UL 2271"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "12v-300ah",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 12V 300Ah lithium battery for the money?",
+   "axes": {
+    "volts": "12",
+    "ah": "300–320",
+    "usd_per_kwh": "Nominal"
+   },
+   "why": "The searched 300Ah class starts at 3.84 kWh nominal. For the shortlist, compare price per nominal kWh among packs with cold-charge protection and a 200 A discharge specification or BMS tier.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%2012v",
+    "https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth",
+    "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+    "https://www.eco-worthy.com/products/eco-worthy-12v-314ah-metal-case-lifepo4-lithium-battery-with-bluetooth-and-low-temp-protection",
+    "https://www.wattcycle.com/blogs/news/wattcycle-official-statement-on-the-12v-314ah-mini-basic-version"
+   ],
+   "asked": "US Google completes the query with 12v 300ah and the broad query with for the money. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini Smart Bluetooth",
+     "why": "$409.99, 4,019.2 Wh, $102.01 per nominal kWh and 200 A continuous."
+    },
+    {
+     "product": "WattCycle 12V 314Ah Mini Smart Self-Heating",
+     "why": "$419.99, $104.50 per nominal kWh and 200 A continuous, with heating for $10 more."
+    },
+    {
+     "product": "ECO-WORTHY EnergyRock 12V 314Ah Metal Case",
+     "why": "$500, about $124 per nominal kWh, with a metal case, 200 A BMS and cold-charge cutoff."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-mini-smart-bluetooth",
+    "wattcycle-12v-314ah-mini-smart-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-12v-300ah-lithium-battery-for-the-money",
+   "notes": "The $399.99 Basic is a price-floor comparator. WattCycle describes two production revisions, so match the tested unit to the retail revision before recommending it on a teardown. The Smart Bluetooth product page shows $409.99 and the catalog search surfaces a lower starting price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-12v-300ah-lithium-battery-for-the-money",
+   "run": "2026-12-19-pf-01",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "12v-3000w-inverter",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "Which single 12V lithium battery can run a 3,000W inverter on its own?",
+   "axes": {
+    "volts": "12",
+    "bms_a": "300 A manufacturer input example"
+   },
+   "why": "Samlex’s SAM-3000-12 specifies 300 A input at 3,000 W continuous. These three match that DC figure on paper, and eligibility at full load still depends on the specific inverter’s draw, minimum operating voltage and startup demand.",
+   "sources": [
+    "https://samlexamerica.com/wp-content/uploads/2024/09/12002-SAM-3000-12-0924.pdf#page=1",
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking",
+    "https://www.wattcycle.com/products/12v-314ah-ultra-lithium-battery",
+    "https://www.vatrerpower.com/products/vatrer-12v-300ah-rv-lithium-battery-with-self-heating-function-300a-bms-with-cooling-fan-3kwh-battery",
+    "https://www.vatrerpower.com/products/vatrer-12v-460ah-self-heating-lithium-rv-battery-5kwh-300a-bms-heated-battery"
+   ],
+   "asked": "The supplied ChatGPT chats offered 3,000 W or more, and RV Gear Lab discusses the limit explicitly. https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Ultra Bluetooth",
+     "why": "$599.99, 300 A continuous and 4,019 Wh. Lowest price of the three at the stated current."
+    },
+    {
+     "product": "Vatrer 12V 300Ah Heated with Cooling Fan",
+     "why": "$839.99, 300 A continuous and 3,840 Wh, with a cooling fan and heater."
+    },
+    {
+     "product": "Vatrer 12V 460Ah Self-Heating 300A",
+     "why": "$1,049.99, 300 A continuous and 5,888 Wh for longer runtime at a given load."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-ultra-bluetooth",
+    "vatrer-12v-300ah-heated-cooling-fan-300a",
+    "vatrer-12v-460ah-self-heating-300a"
+   ],
+   "ours_rank": 1,
+   "covered_by": "single-12v-lithium-battery-for-3000w-inverter",
+   "notes": "The companion 300Ah page overlaps the purchasing question. At an illustrative 11 V under load and 90% efficiency, 3,000 W AC requires about 303 A. All three rankings are specification shortlists, with no sustained inverter test used.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "single-12v-lithium-battery-for-3000w-inverter",
+   "run": "2026-12-19-pf-02",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "100ah-under-200",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best new 12V 100Ah LiFePO4 battery under $200?",
+   "axes": {
+    "volts": "12",
+    "ah": "100",
+    "price": "<200"
+   },
+   "why": "The $200 cap admits new 1,280 Wh packs from more than one maker, including Bluetooth models. Rank by everyday features and fit, with the cheapest eligible compact pack as the price pick.",
+   "sources": [
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-bluetooth-lifepo4-battery",
+    "https://www.dchousepower.com/products/12v-100ah-deep-cycle-lifepo4-lithium-battery-1",
+    "https://www.wattcycle.com/products/wattcycle-12v-100ah-mini-lifepo4-battery",
+    "https://www.timeusbpower.com/products/12v-100ah-pro-lifepo4-lithium-battery"
+   ],
+   "asked": "The supplied ChatGPT budget options include under $200, and US Google completes the battery query with 12v 100ah. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%2012v",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 100Ah Mini Bluetooth",
+     "why": "$189.99, 100 A continuous and Bluetooth in the compact Group 22NF class."
+    },
+    {
+     "product": "DC HOUSE 12V 100Ah Deep Cycle Bluetooth",
+     "why": "$189.99, Bluetooth and a maker-stated charge cutoff below 32°F. A close rival when mini fit is unnecessary."
+    },
+    {
+     "product": "WattCycle 12V 100Ah Mini Standard",
+     "why": "$179.99, 1,280 Wh and 100 A continuous. Saves $10 where phone monitoring is optional."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-100ah-mini-bluetooth-lifepo4",
+    "wattcycle-12v-100ah-mini-standard-lifepo4"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-12v-100ah-lifepo4-battery-under-200",
+   "notes": "Timeusb’s cheaper Pro appeared unavailable in the US catalog. The DC HOUSE Amazon candidate yielded no readable current price, so the ranking uses the maker price and the rival carries no eligible link.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-12v-100ah-lifepo4-battery-under-200",
+   "run": "2026-12-19-pf-25",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "heated-100ah-under-300",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best self-heating 12V 100Ah lithium battery under $300?",
+   "axes": {
+    "volts": "12",
+    "ah": "100",
+    "price": "<300",
+    "cold": "Built-in heater"
+   },
+   "why": "Under $300 now buys either simple charger-triggered heat or a pack that can preheat before plugging in. Rank by how much control the heating mode gives the shopper, then by price and load capability.",
+   "sources": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "https://www.bluettipower.com/products/lifepo4-lithium-batteries",
+    "https://lithink.com/products/12v-100ah-group-24-lifepo4-battery",
+    "https://www.solartap.com/blogs/rv-marine-solar/best-rv-lithium-batteries"
+   ],
+   "asked": "US Google suggests self heating lithium battery for RV. The supplied chats offered under $300 and split out built-in heating for winter camping. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20self%20heating%20lifepo4%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 100Ah Group 24 Dual-Mode Self-Heating",
+     "why": "$272.15 and the only battery in this shortlist with manufacturer-documented app preheat and automatic charger heating."
+    },
+    {
+     "product": "BLUETTI B1210",
+     "why": "$249 and heating below 32°F with steady power input. Lowest store price of the three."
+    },
+    {
+     "product": "LiThink 12V 100Ah Group 24 Heated",
+     "why": "$279.99, 150 A continuous and a specified 10 A heater input minimum."
+    }
+   ],
+   "ours": [
+    "power-queen-12v-100ah-dual-mode-self-heating-group-24",
+    "bluetti-b1210-12v-100ah",
+    "lithink-12v-100ah-group-24-self-heating-150a"
+   ],
+   "ours_rank": 1,
+   "covered_by": "self-heating-100ah-lithium-battery-minus-4f-under-300",
+   "notes": "Update the price shortlist in the existing page. Keep minimum charging-source current, lowest heating-start temperature and cell-charge recovery separate.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "self-heating-100ah-lithium-battery-minus-4f-under-300",
+   "run": "2026-12-19-pf-03",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "36v-100ah-trolling",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 36V 100Ah lithium battery for a trolling motor?",
+   "axes": {
+    "volts": "36",
+    "ah": "100",
+    "bms_a": ">=60 A for a 36V QUEST motor"
+   },
+   "why": "Minn Kota specifies 60 A maximum draw for a 36V QUEST. A 100Ah single pack holds 3.84 kWh nominal at 38.4 V, and each finalist clears the QUEST current screen.",
+   "sources": [
+    "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide",
+    "https://ipowerqueen.com/products/power-queen-36v-100ah-smart-lifepo4-battery",
+    "https://www.litime.com/products/36v-100ah-electric-outboard-motors-lithium-battery",
+    "https://www.litime.com/products/36v-100ah-bluetooth-marine-lifepo4-battery",
+    "https://www.epochbatteries.com/products/36v-100ah-trolling-motor-battery"
+   ],
+   "asked": "US Google completes best 36v lithium trolling motor battery with best 36v 100ah lithium trolling motor battery. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%2036v%20lithium%20trolling%20motor%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 36V 100Ah Smart",
+     "why": "$697.19 and 100 A continuous in the specification table. Lowest price among the three qualifying single packs."
+    },
+    {
+     "product": "LiTime 36V 100Ah Compact Bluetooth",
+     "why": "$883.49, 100 A continuous, IP67 and a 15.35 in case length for tighter installations."
+    },
+    {
+     "product": "LiTime 36V 100Ah Bluetooth Marine",
+     "why": "$859.99, the same 3.84 kWh and 100 A continuous for an installation that can accommodate the standard marine model."
+    }
+   ],
+   "ours": [
+    "power-queen-36v-100ah-smart",
+    "litime-36v-100ah-compact-bluetooth",
+    "litime-36v-100ah-bluetooth-marine"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The existing four-hour runtime page answers a load calculation. This line ranks single packs and should include charger compatibility. Use Power Queen’s 100 A specification table because its marketing copy also claims 2C. Epoch’s $1,899 heated 120 A model is a specialist alternative.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "keep-minn-kota-charger-36v-lithium-trolling-motor",
+   "run": "2026-12-19-pf-26",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "12v-400ah",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 12V lithium battery with at least 5 kWh in one case?",
+   "axes": {
+    "volts": "12",
+    "ah": "400Ah class, >=5 kWh nominal"
+   },
+   "why": "At 12.8 V, 5 kWh nominal begins at about 391 Ah. The 392Ah, 410Ah and 460Ah candidates clear that threshold and differ in fit, heating and cost per nominal kWh.",
+   "sources": [
+    "https://www.wattcycle.com/products/12v-392ah-mini-lifepo-rv-battery-bluetooth-ai-monitoring-self-heating",
+    "https://www.redodopower.com/products/12v-400ah-lithium-battery",
+    "https://ipowerqueen.com/products/power-queen-12v-460ah-plus-lifepo4-battery-extra-large-capacity-for-rv-boondocking-off-grid-living"
+   ],
+   "asked": "US Google completes the category with best lifepo4 battery 12v 400ah. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%2012v",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 460Ah Plus",
+     "why": "$989.99, 5.888 kWh, 250 A and $168.14 per nominal kWh. Lowest storage cost per kWh of these options."
+    },
+    {
+     "product": "WattCycle 12V 392Ah Mini AI Self-Heating",
+     "why": "$899.99, 5.018 kWh and 250 A, with heat and a shorter 15.82 in case."
+    },
+    {
+     "product": "Redodo 12V 410Ah Group 8D",
+     "why": "$929.99, 5.248 kWh and 250 A, with a Group 8D footprint and about $177 per nominal kWh."
+    }
+   ],
+   "ours": [
+    "power-queen-12v-460ah-plus-lifepo4",
+    "wattcycle-12v-392ah-mini-ai-self-heating",
+    "redodo-12v-410ah-group-8d"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Keep the earlier 400Ah line ID. The existing air-conditioner and fixed-converter pages answer narrower equipment questions. Check inverter draw before using any of these 250 A ratings in a 3,000 W recommendation.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "348ah-vs-400ah-rv-lithium-battery-two-days",
+   "run": "2026-12-19-pf-27",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "self-heating-300ah",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best self-heating 12V lithium battery around 300Ah for winter camping?",
+   "axes": {
+    "volts": "12",
+    "ah": "300–320",
+    "cold": "Built-in heater"
+   },
+   "why": "In the roughly 4 kWh class, winter charging depends on what starts and powers the heater. Match the charging source before choosing between a value heated pack, a documented low-current charging condition and battery-powered preheat.",
+   "sources": [
+    "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+    "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+    "https://manuals.plus/m/a0d5c51950f1f471877da9a1e6ebb8c3c1ea3edfa4e45775154a0d3ac6c025e0_optim.pdf#page=24",
+    "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+   ],
+   "asked": "Google suggests self heating lithium battery for RV, and the supplied chats list winter camping and 300Ah-plus capacity. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20self%20heating%20lifepo4%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 314Ah Mini Smart Self-Heating",
+     "why": "$419.99, 4.019 kWh and 200 A continuous. Lowest price here for buyers with a suitable charging source."
+    },
+    {
+     "product": "BLUETTI B1232",
+     "why": "$499, 4.019 kWh, and a manual-specified cold-charge range down to −4°F with a charger connected and current above 1 A. Its maximum discharge is 140 A."
+    },
+    {
+     "product": "LiTime LiHeat 12V 320Ah Mini",
+     "why": "$859.99 and 4.096 kWh. App-started heating can use stored energy above 20% state of charge."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-314ah-mini-smart-self-heating",
+    "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+    "litime-liheat-12v-320ah-mini-dual-mode-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The phone-preheat page covers the third use case. A broad page earns its place only if it compares charger-input requirements and clearly identifies which figure the manual gives for each trim.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "320ah-self-heating-battery-10a-or-20a-charger",
+   "run": "2026-12-13-pf-25",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "12v-200ah",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 12V 200Ah lithium battery?",
+   "axes": {
+    "volts": "12",
+    "ah": "200",
+    "bms_a": "200"
+   },
+   "why": "At 2.56 kWh nominal, buyers can keep the same capacity and move from basic protection to a documented low-temperature charging cutoff for a modest price difference.",
+   "sources": [
+    "https://www.rvgearlab.com/power-electrical/best-rv-battery-for-boondocking",
+    "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery",
+    "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "asked": "US Google puts 12v 200ah at the top of the 12V autocomplete list. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%2012v",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 200Ah Plus",
+     "why": "$369.99, 2,560 Wh, 200 A continuous and explicit low-temperature charge protection."
+    },
+    {
+     "product": "Timeusb 12V 200Ah Plus New Version",
+     "why": "$339.99, 2,560 Wh and 200 A continuous. Lowest store price of the three for temperature-controlled installations."
+    },
+    {
+     "product": "Redodo 12V 200Ah Plus",
+     "why": "$449.99, 2,560 Wh and 200 A continuous. Its listed charging range begins at 32°F, so price and cold-weather protection favor the other two."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-200ah-plus-lifepo4",
+    "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+    "redodo-12v-200ah-plus-lifepo4"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The 2,000 W and box-fit pages answer narrower questions. Deduplicate WattCycle Plus records and keep the Timeusb new-version listing separate from its other 200Ah listings and used stock.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "12v-200ah-lifepo4-battery-2000w-space-heater-runtime",
+   "run": "2026-12-13-pf-26",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "200ah-group-31",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 200Ah lithium battery that fits in a Group 31 battery box?",
+   "axes": {
+    "ah": "200",
+    "size": "Closed Group 31 box"
+   },
+   "why": "Redodo expressly limits its compact 200Ah to trays, and LiTime’s RV model reaches 10.04 in with terminals. LiTime lists about 8.66 in of inside height for its own advertised Group 24/27/31 box.",
+   "sources": [
+    "https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery",
+    "https://www.globenewswire.com/news-release/2026/03/26/3262721/0/en/LiTime-Launches-World-s-First-12V-200Ah-Xtra-Mini-RV-Lithium-Battery-Delivering-Full-200Ah-Capacity-in-Group-31-Size.html",
+    "https://www.litime.com/products/litime-portable-battery-box-for-marine-rv-use-built-in-voltmeter-fits-group-24-27-size-batteries?variant=47240816492764"
+   ],
+   "asked": "The supplied brief lists this exact shopper question. LiTime’s 200Ah launch also addresses demand for the Group 31 footprint. https://www.globenewswire.com/news-release/2026/03/26/3262721/0/en/LiTime-Launches-World-s-First-12V-200Ah-Xtra-Mini-RV-Lithium-Battery-Delivering-Full-200Ah-Capacity-in-Group-31-Size.html",
+   "hunch": false,
+   "top3": [],
+   "ours": [],
+   "ours_rank": 0,
+   "covered_by": "best-200ah-lithium-battery-group-31-box",
+   "notes": "Publish a fit answer for the exact box, with measured inside height and cable clearance. Treat the $557.99 Redodo and $679.99 LiTime as open-tray leads. A three-product ranking would imply enclosed fit that the available evidence does not establish.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "best-200ah-lithium-battery-group-31-box",
+   "run": "2026-12-13-pf-27",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "group-24-bluetooth-trolling-under-300",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 12V 100Ah Group 24 Bluetooth battery for a trolling motor under $300?",
+   "axes": {
+    "volts": "12",
+    "ah": "100",
+    "size": "Group 24",
+    "bluetooth": "Built in",
+    "price": "<300"
+   },
+   "why": "Minn Kota gives 50 A maximum draw for a 55 lb 12V motor. Once current clears that equipment requirement, price, actual fit and weight decide more than a higher BMS number.",
+   "sources": [
+    "https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide",
+    "https://www.wattcycle.com/products/12v-100ah-tm-bluetooth-lifepo4-battery-trolling-motors",
+    "https://www.redodopower.com/products/12v-100ah-group-24-battery-with-bluetooth",
+    "https://www.vatrerpower.com/products/vatrer-12v-100ah-group-24-lithium-battery"
+   ],
+   "asked": "The supplied traffic identifies this exact comparison as visited and clicked. US Google also completes the motor battery query with 12v 100ah. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lithium%20trolling%20motor%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "WattCycle 12V 100Ah TM Bluetooth Group 24",
+     "why": "$229.99, 120 A BMS and a documented 10.2 × 6.6 × 8.2 in case."
+    },
+    {
+     "product": "Redodo 12V 100Ah Group 24 Bluetooth",
+     "why": "$259.99, 100 A continuous, low-temperature charge cutoff and 21.8 lb."
+    },
+    {
+     "product": "Vatrer 12V 100Ah Group 24 Bluetooth 150A",
+     "why": "$259.99, 150 A continuous and maker-stated UL 1973 listing. The extra current is relevant to another load sharing the battery."
+    }
+   ],
+   "ours": [
+    "wattcycle-12v-100ah-tm-bluetooth-lifepo4-group-24-size-120a-bms",
+    "redodo-12v-100ah-group-24-bluetooth-low-temp",
+    "vatrer-12v-100ah-group-24-bluetooth-150a"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-group-24-lifepo4-battery-with-bluetooth-for-a-trolling-motor-under-300",
+   "notes": "Compare the exact charger profile and battery cutoffs when refreshing the existing page. The store prices support the cap independently of an affiliate discount.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-21",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-group-24-lifepo4-battery-with-bluetooth-for-a-trolling-motor-under-300"
+   }
+  },
+  {
+   "id": "preheat-without-charger",
+   "ptype": "finder",
+   "shape": "",
+   "question": "Which 12V LiFePO4 battery can preheat before I plug in the charger?",
+   "axes": {
+    "volts": "12",
+    "cold": "Battery-powered app preheat"
+   },
+   "why": "The deciding feature is a heater the battery can power from its own stored charge. LiTime gives a greater-than-20% state-of-charge threshold for its battery-only mode.",
+   "sources": [
+    "https://ipowerqueen.com/products/12v-100ah-dual-mode-self-heating-group24-lifepo4-battery",
+    "https://www.litime.com/products/12v-100ah-group-24-bluetooth-self-heating-battery",
+    "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+   ],
+   "asked": "The supplied page ledger contains a phone-preheat-before-sunrise question. Autocomplete supports the broader self-heating RV topic. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20self%20heating%20lifepo4%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Power Queen 12V 100Ah Group 24 Dual-Mode Self-Heating",
+     "why": "$272.15 and manual app-controlled preheat in the least expensive documented pack on this shortlist."
+    },
+    {
+     "product": "LiTime LiHeat 12V 100Ah Group 24",
+     "why": "$409.99 and battery-only app heating above 20% state of charge. LiTime specifies a heating window of −4°F to 41°F and heater stop at 50°F."
+    },
+    {
+     "product": "LiTime LiHeat 12V 320Ah Mini",
+     "why": "$859.99, 4.096 kWh and app-started battery-powered heating above 20% state of charge."
+    }
+   ],
+   "ours": [
+    "power-queen-12v-100ah-dual-mode-self-heating-group-24",
+    "litime-liheat-12v-100ah-group-24",
+    "litime-liheat-12v-320ah-mini-dual-mode-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "lifepo4-battery-with-heater-12v-100ah",
+   "notes": "The 300Ah phone-preheat page covers the larger trim. Refresh the 100Ah comparison with the current Power Queen offer and the difference between battery-only and blended heating.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-21",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /lifepo4-battery-with-heater-12v-100ah"
+   }
+  },
+  {
+   "id": "48v-golf-kit-under-1700",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What’s the best 48V lithium golf cart kit with a charger under $1,700?",
+   "axes": {
+    "volts": "48",
+    "price": "<1700",
+    "use": "Golf cart conversion kit with charger"
+   },
+   "why": "The pack must match the cart’s controller draw, fit the compartment and come with a compatible charger. On carts with an active onboard computer, the required charging conversion parts can change which kits fit the cap.",
+   "sources": [
+    "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1",
+    "https://www.vatrerpower.com/products/vatrer-48v-105ah-club-car-golf-cart-batteries?variant=43829993406622",
+    "https://www.weizeus.com/products/48v-105ah-bluetooth-lifepo4-lithium-battery-for-golf-cart-trolling-motor-solar-system-rv-off-grids",
+    "https://lesterelectrical.com/service-support/legacy-chargers/"
+   ],
+   "asked": "US autocomplete shows conversion kit and with charger, and the supplied visit ledger shows shoppers reached the existing under-$1,700 page. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%2048v%20lithium%20golf%20cart%20battery",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ExxPower B2 48V 105Ah Golf Cart Kit",
+     "why": "$1,099, 200 A continuous, 400 A for 30 s, included bracket and 18 A charger. The $99.01 premium over WEIZE buys the documented bracket and a higher claimed short burst."
+    },
+    {
+     "product": "WEIZE 48V 105Ah Bluetooth Golf Cart Conversion Kit",
+     "why": "$999.99, 200 A continuous, 400 A for 35 s and included 58.4 V 18 A charger. Lowest store price among these 200 A finalists."
+    },
+    {
+     "product": "Vatrer 48V 105Ah Club Car Conversion Kit",
+     "why": "$1,659.99, 200 A continuous, included 58.4 V 18 A charger and a maker-stated UL 2271 listing. The listing and Club Car package can decide a specific installation."
+    }
+   ],
+   "ours": [
+    "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1",
+    "vatrer-48v-105ah-club-car-golf-cart-battery-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-48v-lithium-golf-cart-battery-kit-with-charger-club-car",
+   "notes": "Use continuous battery output and separately report surge duration. ExxPower’s 400 A headline corresponds to a timed peak. Verify the actual cart connector and onboard-computer configuration before adding parts to the kit total. WEIZE’s exact Amazon kit did not yield a usable listing.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-13",
+   "gate": {
+    "date": "2026-12-21",
+    "passed": false,
+    "failed": "uncovered",
+    "reason": "covered by /best-48v-lithium-golf-cart-battery-kit-with-charger-club-car"
+   }
+  },
+  {
+   "id": "product-exxpower-b2-48v-105ah",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a 48V golf cart kit with a 200 A continuous rating and an included charger worth $1,100?",
+   "axes": {
+    "volts": "48",
+    "bms_a": "200 continuous",
+    "price": "About 1100"
+   },
+   "why": "The approved partner’s $1,099 kit places first on the charger-included golf-cart line and provides a documented timed surge and mounting bracket.",
+   "sources": [
+    "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1",
+    "https://www.weizeus.com/products/48v-105ah-bluetooth-lifepo4-lithium-battery-for-golf-cart-trolling-motor-solar-system-rv-off-grids",
+    "https://www.vatrerpower.com/products/vatrer-48v-105ah-club-car-golf-cart-batteries?variant=43829993406622"
+   ],
+   "asked": "Autocomplete supports kits with a charger. This specific $1,100 product angle is an editorial hunch. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%2048v%20lithium%20golf%20cart%20battery",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "ExxPower B2 48V 105Ah Golf Cart Kit",
+     "why": "$1,099, 200 A continuous, 400 A for 30 s, bracket and 18 A charger."
+    },
+    {
+     "product": "WEIZE 48V 105Ah Bluetooth Golf Cart Conversion Kit",
+     "why": "$999.99, 200 A continuous and an 18 A charger."
+    },
+    {
+     "product": "Vatrer 48V 105Ah Club Car Conversion Kit",
+     "why": "$1,659.99, 200 A continuous and maker-stated UL 2271 for buyers who need the listing."
+    }
+   ],
+   "ours": [
+    "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1",
+    "vatrer-48v-105ah-club-car-golf-cart-battery-kit"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The store calls the selected option 48V Standard. Keep the package and continuous-current figure visible because the product handle says B1 and the title says B2.",
+   "product": {
+    "brand": "ExxPower",
+    "name": "B2 48V 105Ah Golf Cart LiFePO4 Battery Kit",
+    "url": "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1",
+    "variant": "48V / Standard",
+    "price": "$1,099.00",
+    "program": "awin:exxpower"
+   },
+   "first_seen": "2026-12-21",
+   "gate": {
+    "date": "2026-12-21",
+    "passed": true,
+    "ours": "https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1, vatrer-48v-105ah-club-car-golf-cart-battery-kit",
+    "demand": null,
+    "value": 3.0,
+    "prior": 0.16,
+    "score": 0.336
+   },
+   "status": "built",
+   "run": "2026-12-22-pf-33",
+   "page": "exxpower-b2-48v-105ah-golf-cart-battery-kit"
+  },
+  {
+   "id": "product-timeusb-200ah-plus",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a 200Ah 12V lithium battery with 200 A output worth buying for about $340?",
+   "axes": {
+    "volts": "12",
+    "ah": "200",
+    "bms_a": "200",
+    "price": "About 340"
+   },
+   "why": "Timeusb offers the lowest maker-store price among the 200Ah, 200 A finalists, with WattCycle’s low-temperature protection available for $30 more.",
+   "sources": [
+    "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+    "https://www.wattcycle.com/products/wattcycle-12v-200ah-lifepo4-battery",
+    "https://www.redodopower.com/products/12v-200ah-plus-deep-cycle-lithium-battery"
+   ],
+   "asked": "The 12V 200Ah class appears in US autocomplete. The exact $340 product angle is an editorial hunch. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20lifepo4%20battery%2012v",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Timeusb 12V 200Ah Plus New Version",
+     "why": "Lowest price at $339.99 for 2,560 Wh and 200 A continuous."
+    },
+    {
+     "product": "WattCycle 12V 200Ah Plus",
+     "why": "$369.99 with the same capacity and current plus documented cold-charge protection."
+    },
+    {
+     "product": "Redodo 12V 200Ah Plus",
+     "why": "$449.99 for the same capacity and continuous current."
+    }
+   ],
+   "ours": [
+    "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+    "wattcycle-12v-200ah-plus-lifepo4",
+    "redodo-12v-200ah-plus-lifepo4"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Use the in-stock New Version listing and the single new battery price. The listed BMS protections omit a low-temperature charge cutoff, so leave that feature out pending exact documentation.",
+   "product": {
+    "brand": "Timeusb",
+    "name": "12V 200Ah Plus Deep Cycle Solar Battery",
+    "url": "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+    "variant": "New Version, one battery",
+    "price": "$339.99",
+    "program": "goaffpro:timeusb"
+   },
+   "first_seen": "2026-12-21",
+   "gate": {
+    "date": "2026-12-21",
+    "passed": true,
+    "ours": "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery, wattcycle-12v-200ah-plus-lifepo4, redodo-12v-200ah-plus-lifepo4",
+    "demand": null,
+    "value": 1.33,
+    "prior": 0.16,
+    "score": 0.149
+   },
+   "status": "skipped:research",
+   "run": "2026-12-22-pf-40",
+   "reason": "On 2026-12-22, Timeusb’s US store marked the New Version 1 Pack (variant 45755511701725) as sold out and listed no preorder or restock date. The stock notice on the page applies to the 2 Pack."
+  },
+  {
+   "id": "product-bluetti-314ah-heated",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a 314Ah self-heating battery worth buying if I charge it from a small source in winter?",
+   "axes": {
+    "volts": "12",
+    "ah": "314",
+    "cold": "Charger connected, more than 1 A in the manual’s cold-charge condition"
+   },
+   "why": "The B1232 manual gives a low-current condition for its cold charging range and a 140 A discharge maximum. Those figures make it a different purchase from the 200 A WattCycle.",
+   "sources": [
+    "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+    "https://manuals.plus/m/a0d5c51950f1f471877da9a1e6ebb8c3c1ea3edfa4e45775154a0d3ac6c025e0_optim.pdf#page=24",
+    "https://www.wattcycle.com/products/wattcycle-12v-314ah-mini-self-heating-bluetooth-lifepo4-battery",
+    "https://www.litime.com/products/12v-320ah-mini-smart-self-heating-lithium-battery"
+   ],
+   "asked": "The supplied page list includes winter solar and 10 A heater-start questions. Applying those questions to this 314Ah trim is an editorial hunch. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20self%20heating%20lifepo4%20battery",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "BLUETTI B1232",
+     "why": "$499, 4,019.2 Wh and a documented charger-connected cold range with current above 1 A. The manual’s 140 A maximum discharge controls load fit."
+    },
+    {
+     "product": "LiTime LiHeat 12V 320Ah Mini",
+     "why": "$859.99, with battery-powered heating above 20% state of charge if the charging source is weak or disconnected."
+    },
+    {
+     "product": "WattCycle 12V 314Ah Mini Smart Self-Heating",
+     "why": "$419.99 and 200 A continuous. A lower-cost heated option when the charging source meets the heater’s requirements."
+    }
+   ],
+   "ours": [
+    "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+    "litime-liheat-12v-320ah-mini-dual-mode-self-heating",
+    "wattcycle-12v-314ah-mini-smart-self-heating"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The official US Shopify variant returned $499. The manual’s current threshold describes the charging condition and supplies no promise about warm-up duration or net charging from a particular solar panel.",
+   "product": {
+    "brand": "BLUETTI",
+    "name": "B1232 LiFePO4 Battery, 12.8 V 314 Ah",
+    "url": "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah",
+    "variant": "47618478407899, Default Title",
+    "price": "$499.00",
+    "program": "awin:bluetti_us"
+   },
+   "first_seen": "2026-12-21",
+   "gate": {
+    "date": "2026-12-21",
+    "passed": true,
+    "ours": "https://www.bluettipower.com/products/bluetti-b1232-lifepo-battery-12-8-v-314-ah, litime-liheat-12v-320ah-mini-dual-mode-self-heating, wattcycle-12v-314ah-mini-smart-self-heating",
+    "demand": null,
+    "value": 2.05,
+    "prior": 0.16,
+    "score": 0.23
+   },
+   "status": "built",
+   "run": "2026-12-22-pf-35",
+   "page": "bluetti-b1232-12v-314ah"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-21",
+   "what": "BLUETTI’s US B1210 single-battery variant returned $249, $30 below the supplied $279 baseline. This is the observation date.",
+   "source": "https://www.bluettipower.com/products/lifepo4-lithium-batteries",
+   "effect": "heated-100ah-under-300. It is the lowest-priced finalist at the observed store prices."
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "best-200ah-lithium-battery-group-31-box",
+   "why": "Correct the fit premise. Redodo explicitly excludes standard Group 31 boxes, and LiTime gives 10.04 in with terminals for its RV pack. Give measured inside clearance for the specific box or answer the open-tray question. https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery and https://www.globenewswire.com/news-release/2026/03/26/3262721/0/en/LiTime-Launches-World-s-First-12V-200Ah-Xtra-Mini-RV-Lithium-Battery-Delivering-Full-200Ah-Capacity-in-Group-31-Size.html"
+  },
+  {
+   "page": "best-48v-lithium-golf-cart-battery-kit-with-charger-club-car",
+   "why": "Refresh the comparison with the $1,099 ExxPower and $999.99 WEIZE 200 A kits. The earlier angle’s Vatrer URL containing 38-4v resolves to a 36V product. Use the verified 48V Club Car kit URL. https://www.exxpower.com/products/%F0%9F%94%A5exxpower-b1-48v-105ah-golf-cart-battery-1, https://www.weizeus.com/products/48v-105ah-bluetooth-lifepo4-lithium-battery-for-golf-cart-trolling-motor-solar-system-rv-off-grids, https://vatrerpower.com/products/38-4v-105ah-lifepo4-golf-cart-battery-built-in-200a-bms-4000-cycles-rechargeable-lithium-battery-max-7-68kw-power-output and https://www.vatrerpower.com/products/vatrer-48v-105ah-club-car-golf-cart-batteries?variant=43829993406622"
+  },
+  {
+   "page": "compact-12v-100ah-bluetooth-battery-200a-surge-22nf",
+   "why": "The title supplies 200 A for five seconds without naming an equipment requirement. Tie the surge to a documented startup load and duration or fold it into the fit comparison. Equipment documentation such as Minn Kota’s guide establishes the actual load requirement. https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-and-battery-guide"
+  },
+  {
+   "page": "renogy-rego-12v-400ah-lifepo4",
+   "why": "The US REGO 400Ah address redirected to a Core 300Ah product and the US catalog search failed to return the old battery. Verify a live US offer before using the record as a pick. https://www.renogy.com/products/rego-12v-400ah-lithium-iron-phosphate-battery"
+  }
+ ],
+ "unsourced": [
+  "Searches for line-changing releases, reviews, recalls and standards from 2026-12-20 through 2026-12-21 yielded no dated item for this shortlist beyond the B1210 price observation. Checked CPSC’s recall index, UL’s November–December bulletin, press searches and reviewer searches. WattCycle’s 392Ah announcement was already public in November. https://www.cpsc.gov/Recalls, https://www.ul.com/thecodeauthority/knowledge/november-december-2026 and https://www.globenewswire.com/news-release/2026/11/13/3402706/0/en/wattcycle-to-debut-world-s-first-ai-powered-rv-lifepo4-battery-at-re-2026-in-las-vegas.html",
+  "Amazon candidate checks did not expose a current new price for DC HOUSE B0GLGCBB98 or ECO-WORTHY Cubix100 B0DP4LTRMG. Searches for the exact EnergyRock 12V 314Ah, WEIZE 48V 105Ah charger kit and Epoch 36V heated 100Ah returned no qualifying exact offer. No Amazon link was promoted. https://www.amazon.com/dp/B0GLGCBB98 and https://www.amazon.com/dp/B0DP4LTRMG",
+  "Checked all unique approved stores. Gobel’s PowerGlee 5 asks for a custom quote, while the opened Tenergy catalog’s 100Ah deep-cycle pack was $299.99 and did not place on the entry-price line. https://www.gobelpower.com/gobel-powerglee-5-lithium-battery-5kwh-51-2v-100ah-lifepo4-battery_p170.html?cPath=3 and https://power.tenergy.com/battery-packs/lifep04/12-8v/",
+  "Looked for three currently buyable 200Ah packs with documented fit in a standard closed Group 31 box, including terminal clearance. Redodo excludes that fit, LiTime documents open-tray fit and the residential box example is shorter than both battery heights. https://www.redodopower.com/products/redodo-12v-200ah-ultra-mini-bluetooth-lithium-battery, https://www.globenewswire.com/news-release/2026/03/26/3262721/0/en/LiTime-Launches-World-s-First-12V-200Ah-Xtra-Mini-RV-Lithium-Battery-Delivering-Full-200Ah-Capacity-in-Group-31-Size.html and https://www.litime.com/products/litime-portable-battery-box-for-marine-rv-use-built-in-voltmeter-fits-group-24-27-size-batteries?variant=47240816492764",
+  "Looked for current affiliate checkout totals and exact single-variant prices where Shopify product checks returned HTTP 429. The affected entries use the opened single-battery listing or US maker catalog result, with the visible $409.99 WattCycle Smart Bluetooth product-page price used over its lower indexed starting price. No fresh affiliate checkout amount is asserted. https://www.wattcycle.com/products/12v-300ah-lithium-battery-bluetooth",
+  "Looked for comparable full-load inverter runs, cold heater-start measurements and exact production-revision capacity tests for the ranked variants. The opened Techtest and Panbo material is used as method evidence where the retail trim or revision could not be matched. https://techtest.org/test-redodo-12-v-100-ah-lifepo4-wirklich-100ah-kapazitaet-ja/ and https://panbo.com/long-term-lifepo4-cycle-life-testing-continues-claims-looking-better/"
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ },
+ "built": "2026-12-21",
+ "name": "LiFePO4 batteries",
+ "programs": [
+  "awin:bluetti_us",
+  "awin:exxpower",
+  "awin:litime",
+  "awin:powerqueen_awin",
+  "awin:redodo",
+  "awin:sungoldpower",
+  "awin:vatrer",
+  "cj:tenergy",
+  "goaffpro:gobelpower",
+  "goaffpro:timeusb",
+  "impact:lithink",
+  "impact:powerqueen",
+  "impact:renogy",
+  "impact:wattcycle"
+ ]
+}

@@ -28,10 +28,13 @@ hc AS (
   SELECT c.*, date(datetime(c.ts, '-8 hours')) AS day,
     CASE
       WHEN c.tag LIKE 'chatgpt%' THEN 'chatgpt'
-      WHEN c.tag IN ('muse', 'ref:muse', 'ref:meta.ai', 'ref:meta-app', 'meta.ai', 'meta-app') THEN 'meta'
+      WHEN c.tag IN ('muse', 'ref:muse', 'ref:meta.ai', 'meta.ai') THEN 'muse'
+      WHEN c.tag IN ('ref:meta-app', 'meta-app') THEN 'meta'
+      WHEN c.tag = 'duckassist' THEN 'duckduckgo'
       WHEN c.tag LIKE 'ref:%' THEN substr(c.tag, 5)
       WHEN c.tag <> '' THEN c.tag
       WHEN c.referrer LIKE '%perplexity.ai%' THEN 'perplexity'
+      WHEN c.referrer LIKE '%meta.ai%' OR c.referrer LIKE '%muse.ai%' THEN 'muse'   -- a /go/ link tapped inside Meta AI arrives from l.meta.ai (5 clicks and a $427.68 order were filed as direct until 2026-12-26)
       WHEN c.referrer LIKE '%claude.ai%' THEN 'claude'
       WHEN c.referrer LIKE '%gemini.google%' THEN 'gemini'
       WHEN c.referrer LIKE '%copilot.microsoft%' THEN 'copilot'

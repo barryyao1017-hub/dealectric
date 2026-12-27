@@ -1,0 +1,166 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Newport’s own 12 V 50 Ah Bluetooth battery is rated for 50 A continuously while its 12 V NV 55 trolling motor draws 52 A at full speed.",
+ "standout": 2,
+ "standout_why": "LiTime’s cited FAQ already tells shoppers to check the motor’s current rating, Redodo uses a generic 55 lb example, and Timeusb names Newport and Minn Kota without specifying the motor models. The Power Queen listing and the Epoch and Tycon datasheets also give battery-side ratings. Newport’s motor guide and battery manual supply the exact same-brand pairing and its 2 A shortfall. That changes the choice for the NV 55. The shopper did not identify their motor. Compared on 2026-12-27: https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth, https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery, https://www.timeusbpower.com/collections/lithium-batteries/products/timeusb-12v-50ah-lithium-trolling-motor-battery, https://ipowerqueen.com/products/power-queen-12v-50ah-lifepo4-battery, https://manuals.plus/m/4ccb9c9147cb7cdd881ecb65608df9d30e8550872769e4239b54f85abe3239e4.pdf, https://www.tyconsystems.com/specsheets/TPBAT12-50-L_Lithium_Battery_Spec_Sheet.pdf.",
+ "decides": "For a lithium-compatible 12 V motor whose published maximum is 50 A, the Timeusb, Redodo and LiTime trolling trims all meet the current requirement on their own. A 50 A motor uses the entire continuous rating of each battery. For sustained full-speed use of the Newport NV 55, those three batteries and Newport’s own 50 Ah battery fall short of the motor’s 52 A draw on continuous rating. Astro’s 100 A model is an option if the motor maker approves its output voltage. A brushed Minn Kota has a separate speed limit with lithium, even when the battery meets the current requirement. Sources and dates for each limit are below.",
+ "candidates": [
+  "Timeusb 12V 50Ah Trolling Motor T12V50-50-TM-4-A38",
+  "Redodo 12V 50Ah Bluetooth Trolling Motor AE-A0A10AB-23",
+  "LiTime 12V 50Ah TM Bluetooth, US variant 45466251428060",
+  "Newport 12V 50Ah Bluetooth LiFePO4",
+  "Astro Lithium 12V 50Ah Marine",
+  "Epoch 12V 50Ah Essential 1250A-ES"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Newport NV 55 full-speed load",
+   "value": "12 V, 52 A at full speed",
+   "source": "https://newportvessels.com/blogs/learn/buyers-guide-trolling-motor-performance-and-speed",
+   "source_title": "Buyers Guide – Trolling Motor Performance and Speed",
+   "read": "2026-12-27",
+   "note": "Newport identifies the NV 55 by name. Its US product page specifies a 60 A breaker for the 55 lb version. https://newportvessels.com/products/nv-series-saltwater-trolling-motor"
+  },
+  {
+   "product": "Newport 12V 50Ah Bluetooth LiFePO4",
+   "label": "Continuous discharge available to the NV 55",
+   "value": "50 A continuous, 90 A for 5 seconds",
+   "source": "https://cdn.shopify.com/s/files/1/0520/3954/9089/files/24B1000209-12V50Ah_Newport-Bluetooth-Lithium-Battery_Digital-Owners-Manual.pdf?v=1737149925",
+   "source_title": "Newport 12V 50Ah Bluetooth Lithium Battery Owner’s Manual",
+   "read": "2026-12-27",
+   "note": "The manual is linked from the exact US battery page. The NV 55's published full-speed draw exceeds the continuous rating by 2 A. The five-second rating gives no basis for choosing it for sustained full throttle. https://newportvessels.com/products/newport-12v-50ah-lithium-battery"
+  },
+  {
+   "product": "general",
+   "label": "Newport’s third-party lithium voltage limit",
+   "value": "Rated output below 13.8 V for Newport 12 V trolling motors",
+   "source": "https://newportvessels.com/pages/lithium-batteries-with-trolling-motors",
+   "source_title": "Lithium Batteries With Trolling Motors?",
+   "read": "2026-12-27",
+   "note": "The guidance calls for checking battery output voltage with the battery maker and says the trolling motor’s LED battery meter will fail to indicate charge correctly with lithium. Use the battery’s output specification for this check."
+  },
+  {
+   "product": "general",
+   "label": "Minn Kota Endura Max 55 motor and circuit protection",
+   "value": "12 V, 50 A maximum draw, 60 A breaker at 12 VDC",
+   "source": "https://johnsonoutdoors.widen.net/content/cq0pwq2shs/pdf/Endura-Max-55-Manual-2064989rh.pdf",
+   "source_title": "Endura Max 55 Transom Mount Owner’s Manual",
+   "read": "2026-12-27",
+   "note": "The manual says the maximum draw occurs intermittently. Minn Kota’s US 12 V wiring diagram identifies the MKR-27 breaker (1865115) and the optional MKR-28 plug (1865120). https://minnkota.johnsonoutdoors.com/us/support/trolling-motor-installation-guides/trolling-motor-wiring-diagrams"
+  },
+  {
+   "product": "general",
+   "label": "Minn Kota lithium operating limit by motor type",
+   "value": "Brushed motors at 85% speed or lower, equivalent to Speed 8.5 or lower on Minn Kota’s scale",
+   "source": "https://minnkota-help.johnsonoutdoors.com/hc/en-us/articles/6477037780631-Lithium-Battery-Selection-and-Recommendations",
+   "source_title": "Lithium Battery Selection and Recommendations",
+   "read": "2026-12-27",
+   "note": "Minn Kota warns that full speed on lithium can damage brushed motors. Its lithium-optimized QUEST motors use 24 V or 36 V systems, so a single 12 V battery falls outside that pairing."
+  },
+  {
+   "product": "Timeusb 12V 50Ah Trolling Motor T12V50-50-TM-4-A38",
+   "label": "Motor load and US single-battery variant",
+   "value": "12.8 V nominal, 50 Ah, 50 A continuous, 60 A for up to 30 minutes, 250 A for 1 second",
+   "source": "https://www.timeusbpower.com/products/timeusb-12v-50ah-lithium-trolling-motor-battery",
+   "source_title": "Timeusb 12V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection",
+   "read": "2026-12-27",
+   "note": "Timeusb names 30–70 lb motors, including Minn Kota and Newport as brands. The opened US product page identifies the 1 Pack as variant 45887074304221, available at $169.99 before discounts. The variant-specific URL did not render separately."
+  },
+  {
+   "product": "Timeusb 12V 50Ah Trolling Motor T12V50-50-TM-4-A38",
+   "label": "Charger and terminal fit",
+   "value": "14.2–14.6 V CC/CV, 10 A or 25 A recommended in the FAQ, M8 terminals",
+   "source": "https://www.timeusbpower.com/products/timeusb-12v-50ah-lithium-trolling-motor-battery",
+   "source_title": "Timeusb 12V 50Ah Lithium Trolling Motor Battery with Low-Temp Protection",
+   "read": "2026-12-27",
+   "note": "The spec table lists 10 A as the recommended current and 50 A as the maximum continuous charge current. The FAQ calls for a DC-to-DC charger when the alternator or generator supplies DC. The specific Timeusb 14.6 V 10 A charger was marked unavailable in the maker’s storefront data. https://www.timeusbpower.com/products/12v-10a-battery-charger"
+  },
+  {
+   "product": "Redodo 12V 50Ah Bluetooth Trolling Motor AE-A0A10AB-23",
+   "label": "Motor load and US single-battery variant",
+   "value": "12.8 V nominal, 50 Ah, 50 A continuous, 60 A for up to 30 minutes, 250 A for 1 second",
+   "source": "https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234",
+   "source_title": "Redodo 12V 50Ah Bluetooth Battery for Trolling Motors",
+   "read": "2026-12-27",
+   "note": "The US 1 Pack was orderable at $179.99 before discounts. Redodo’s up-to-70 lb claim is a thrust description. The motor’s actual voltage and maximum current determine the electrical fit."
+  },
+  {
+   "product": "Redodo 12V 50Ah Bluetooth Trolling Motor AE-A0A10AB-23",
+   "label": "Charger and terminal fit",
+   "value": "14.4 ± 0.2 V CC/CV, 10 A recommended, M8 × 14 mm terminal bolts",
+   "source": "https://www.redodopower.com/products/12v-50ah-smart-bluetooth-lithium-battery?variant=41413734662234",
+   "source_title": "Redodo 12V 50Ah Bluetooth Battery for Trolling Motors",
+   "read": "2026-12-27",
+   "note": "Redodo offers the same battery with its waterproof 14.6 V 10 A GaN charger as a separate bundle. The charger’s 14.6 V output is the top of the battery’s specified range. https://www.redodopower.com/products/redodo-12v-10a-gan-waterproof-lifepo4-battery-charger"
+  },
+  {
+   "product": "LiTime 12V 50Ah TM Bluetooth, US variant 45466251428060",
+   "label": "Motor load and US single-battery variant",
+   "value": "12.8 V nominal, 50 Ah, 50 A continuous, 60 A for up to 30 minutes, 250 A for 1 second",
+   "source": "https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth?variant=45466251428060",
+   "source_title": "LiTime 12V 50Ah Lithium Battery for Trolling Motor with Bluetooth",
+   "read": "2026-12-27",
+   "note": "The 1 Pack was listed at $239.99 before discounts. The 30-minute rating appears in the product highlights. LiTime’s FAQ specifies a lithium-capable 12 V motor and discourages using this battery for electric outboards or engine starting."
+  },
+  {
+   "product": "LiTime 12V 50Ah TM Bluetooth, US variant 45466251428060",
+   "label": "Charger, first activation and terminal fit",
+   "value": "14.2–14.6 V LiFePO4 charger, LiTime 14.6 V 10 A recommended, M8 terminals",
+   "source": "https://www.litime.com/products/12v-50ah-tm-lifepo4-battery-with-bluetooth?variant=45466251428060",
+   "source_title": "LiTime 12V 50Ah Lithium Battery for Trolling Motor with Bluetooth",
+   "read": "2026-12-27",
+   "note": "LiTime ships the Bluetooth battery switched off, with a reported 3–5 V at the terminals in that state. LiTime instructs buyers to charge it first to activate the battery and Bluetooth. https://www.litime.com/products/litime-12v-10a-lithium-battery-charger"
+  },
+  {
+   "product": "Astro Lithium 12V 50Ah Marine",
+   "label": "50 Ah option with continuous current above 50 A",
+   "value": "12.8 V nominal, 50 Ah, 100 A continuous, 14.6 V charging with 12.5 A or less recommended",
+   "source": "https://cdn.shopify.com/s/files/1/0590/2807/8751/files/Astro_Lithium_Marine_Owners_Manual.pdf?v=1790011054",
+   "source_title": "Astro Lithium Marine Battery Owner’s Manual",
+   "read": "2026-12-27",
+   "note": "The current rating clears both example loads. The maker’s US site offered the battery for $449.00. The 14.6 V figure is the charging setpoint. Newport’s separate rated-output condition still applies. https://astrolithium.com/products/12v-50ah-lithium-dual-purpose-battery"
+  },
+  {
+   "product": "Epoch 12V 50Ah Essential 1250A-ES",
+   "label": "Essential versus heated 50 Ah model",
+   "value": "Essential 1250A-ES: 50 A continuous and 170 A for up to 3 seconds",
+   "source": "https://www.epochbatteries.com/products/12v-50ah-marine-lithium-battery",
+   "source_title": "Epoch 12V 50Ah Essential Series LiFePO4 Battery",
+   "read": "2026-12-27",
+   "note": "Epoch explicitly limits this $299 in-stock US model to compatible 12 V motors with maxima of 50 A or less. Epoch’s separate heated IP67 50 Ah model is rated for 100 A continuously and was marked sold out on its US page. https://www.epochbatteries.com/products/lithium-trolling-motor-battery-12v-50ah"
+  },
+  {
+   "product": "Power Queen 12V 50Ah Deep Cycle",
+   "label": "Maker’s recommended motor range for the basic trim",
+   "value": "12 V, 20–30 lb thrust in Power Queen’s selection table",
+   "source": "https://ipowerqueen.com/blogs/compare-batteries/what-size-trolling-motor-do-i-need",
+   "source_title": "What Size Trolling Motor Do I Need?",
+   "read": "2026-12-27",
+   "note": "The US battery spec lists 50 A continuous, but Power Queen’s own motor table points shoppers in the 30–70 lb band to its 100 Ah battery. This is a maker recommendation for motor fit, separate from the electrical current rating. https://ipowerqueen.com/products/power-queen-12v-50ah-lifepo4-battery"
+  },
+  {
+   "product": "general",
+   "label": "Newport Smart Battery Box lithium exclusion",
+   "value": "Newport excludes lithium on the box’s product page and explicitly excludes lithium from the built-in charge meter in the FAQ",
+   "source": "https://newportvessels.com/collections/sale/products/smart-battery-box",
+   "source_title": "Newport Smart Battery Box Power Station",
+   "read": "2026-12-27",
+   "note": "Case dimensions and the 60 A breaker alone do not establish an approved LiFePO4 pairing for this box. The FAQ specifically describes the meter limitation. https://newportvessels.com/blogs/faqs/smart-battery-box-faqs"
+  }
+ ],
+ "unsourced": [
+  "Newport approval for the exact third-party battery pairings and rated output voltage at the NV 55 input across state of charge. Newport’s lithium guide and the battery makers’ pages and manuals give the individual limits. No named reviewer measurement established the pairing.",
+  "Exact sustained 50 A voltage traces or measured time to protection cutoff for the shortlisted US trolling trims. The Techtest Timeusb review covers the earlier 50 Ah Pro, and the TechRadar Redodo and LiTime reviews cover larger models. https://techtest.org/guenstiger-lifepo4-akku-fuer-diy-projekte-die-timeusb-128v-50ah-pro-lifepo4-batterie-im-test/",
+  "Astro 50 Ah terminal hardware for the current US shipping revision. The US listing specifies M8 and the maker’s linked marine manual specifies M6. No exact-revision evidence resolved the discrepancy. https://astrolithium.com/products/12v-50ah-lithium-dual-purpose-battery and https://cdn.shopify.com/s/files/1/0590/2807/8751/files/Astro_Lithium_Marine_Owners_Manual.pdf?v=1790011054.",
+  "Independent Shopify price-check output for the three shortlisted partner variants. The required storecheck script returned HTTP 429 for all three. Prices above came from the opened US maker pages and their variant data. No cart prices were tested.",
+  "Two saved result URLs did not open directly. The Renogy US product page and the CDC report record were read in their place. https://www.renogy.com/products/12v-50ah-core-series-deep-cycle-lithium-iron-phosphate-battery and https://stacks.cdc.gov/view/cdc/131759."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}

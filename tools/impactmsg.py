@@ -79,7 +79,8 @@ def _tab_run(js: str, timeout: int = 120) -> dict:
         return {"error": str(e)}
 
 
-COMPOSE = ('await wait(3000); const c=all("svg.chat-create")[0]; if(!c) return JSON.stringify({error:"no Compose icon in the Inbox"});'
+COMPOSE = ('await wait(3000); let c=null; for(let i=0;i<20;i++){c=all("svg.chat-create")[0]; if(c) break; await wait(1500)}'   # the Inbox can take 20 s to draw (12-26)
+           'await wait(1500); if(!c) return JSON.stringify({error:"no Compose icon in the Inbox"});'
            'c.closest(".icon-button-container").click(); await wait(4000);'
            'const s=all("input").find(i=>i.placeholder=="Search for contacts..."); if(!s) return JSON.stringify({error:"no contact search after Compose"});'
            's.focus(); return JSON.stringify({ok:true})')

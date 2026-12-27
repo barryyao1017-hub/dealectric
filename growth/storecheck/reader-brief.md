@@ -41,6 +41,9 @@ it lands on.
 - availability: in_stock / ships_later (orderable now, store says it ships later without calling it a pre-order) /
   preorder (store calls it pre-order or reservation) / sold_out / unavailable (cannot be ordered here at all) / unclear.
   For a variant page, the named variant's availability.
+  "Out of Stock" on the main button, or Add to cart / Buy Now there but greyed out, is sold_out. On BLUETTI's pages the
+  other Buy Now and Add to cart buttons belong to other products further down, and "Free Local Shipping" is printed on
+  sold-out products too (12-26: the AC180 was read as in stock this way).
 - ship_words: the store's own shipping/dispatch/release wording for this item, quoted exactly (for kits, every part's
   notice including footnotes; for a free gift or included part that ships later, its notice too).
 - ships_text and ships_date (only when ships_later or preorder): ships_text as "Jan 19" (three-letter month, no year)

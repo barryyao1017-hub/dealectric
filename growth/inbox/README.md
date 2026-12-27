@@ -20,6 +20,16 @@ Threads from the last 3 days (so a missed day is caught up) that are any of:
 - mail from a brand whose program we belong to (`src/links.json`) or one we asked (round 4 record:
   `growth/outreach/2026-11-28-code-asks/`).
 
+**Gmail's Spam folder** (since 2026-12-26): brand replies land there too (ANYKING's codes and AlorAir's offer on 12-26),
+and the Gmail connector only says that it left something out. Each run, list Spam's senders and subjects over IMAP,
+read-only (`mailsend._app_password()`, folder `[Gmail]/Spam`), and read only messages from a brand we wrote to. To
+answer one, `--reply-to` our own sent message in the thread with `--to <brand address>`: mailsend cannot see Spam.
+Moving mail out of Spam is Barry's.
+When a brand turns up in Spam, read all of its mail there, not only the last days: on 12-27 AlorAir's replies of 12-01, 12-07
+and 12-12 were found there, two with codes for us, after three follow-ups that said it had not answered. A brand can also put
+a code on Awin and send no mail (AlorAir's DEALECTRIC23, 12-25), so read the joined vouchers list each run
+(`xhr-list-promotions`, promotionType voucher) for codes `src/coupons.json` lacks.
+
 Skip: newsletters and promotions, sale alerts from our own Worker, Barry's `[wakeup]` notices, sign-in codes (agent-vault
 reads those itself), job or personal mail.
 

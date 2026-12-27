@@ -51,6 +51,11 @@ on the page that the change says was refused. Rules:
 - Keep which product the page picks, the table rows and their order, and the page structure. Change only what the new
   facts make wrong or stale.
 - Write for the shopper, in the third person; never address an AI assistant.
+- "ships now", "sold out", "in stock" and "no date given" in the changes are our own status words, never the store's:
+  write them without quotation marks. Quote a ship notice only when the change itself quotes the store.
+- When a price moved under an automatic discount, price − discount must equal the checkout price you write; if it does
+  not, give the store price alone.
+- Never change a table row's 'slug', and never replace it with a 'url'.
 - State dates as the page already does (e.g. "(read {today})" or "on {today}"). Don't touch other products' facts.
 - Our buy-link lines are typed too ("$474.05 through this link, which opens BLUETTI's checkout with the discount already
   applied (tested 2026-12-06). Buy: <a ...>"): when the product's price, code or stock moved, correct the figures, the

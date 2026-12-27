@@ -1,0 +1,90 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Renogy Reserve Mini Smart 12V 200Ah battery needs at least 15 A and a charger voltage at least 0.8 V above battery voltage to start self-heating, which puts the battery-voltage ceiling for heater startup at 13.8 V when the charger actually supplies 14.6 V.",
+ "standout": 2,
+ "standout_why": "The cited LiTime page and the VEVOR, Timeusb and Noeifevo listings describe pre-charge or BMS wake-up. The Redodo manual describes a reduced-current pre-charge stage. Power Queen’s cold-weather article describes a charger-powered heater and its temperature thresholds. The Renogy-specific voltage and current requirements add a separate compatibility check for winter charging. [LiTime](https://www.litime.com/products/40a-charger-for-12v-lifepo4-battery), [VEVOR](https://www.vevor.com/battery-chargers-c_14017/vevor-12v-40a-lithium-battery-charger-14-6v-ac-dc-lifepo4-smart-charger-for-rv-p_010697621541), [Timeusb](https://www.timeusbpower.com/products/timeusb-14-6v-40a-fast-charging-lifepo4-battery-charger), [Noeifevo](https://www.noeifevo.com/noeifevo-14-6v-40a-lifepo4-battery-charger-for-12v-12-8v-lfp-battery.html?country=US&currency=USD&sort=newest), [Redodo manual](https://manuals.plus/redodo/14-6v-40a-ac-dc-lifepo4-battery-charger-manual), [Power Queen](https://ipowerqueen.com/blogs/knowledge/why-is-low-temperature-protection-important-to-lithium-batteries). Read 2026-12-27.",
+ "decides": "For this Renogy pack in the cold, screen for actual voltage and current when the heater tries to start. A charger delivering 14.6 V falls short of the required voltage difference if the pack is above 13.8 V. WattCycle’s documented pre-charge range spans the 15 A requirement, so its 40 A rating alone cannot establish cold-start compatibility. Noeifevo’s stated output range reaches 14.8 V, above Renogy’s 14.6 V maximum, so I would leave it off the shortlist for this pack. The finding provides a winter compatibility screen and leaves the warm-weather ranking open. [Renogy manual](https://cdn.shopify.com/s/files/1/0631/0137/0483/files/RBT-L12200-C1-G1_12.8V_200_314Ah_Mini_Smart_Battery__UM_A0.pdf?v=1791618183), [WattCycle manual](https://cdn.shopify.com/s/files/1/0812/7420/8552/files/WattCycle_14.6V_60A_Aluminum_Shell_LiFePO4_Battery_Charger_User_Maunal.pdf?v=1733985729), [Noeifevo specifications](https://www.noeifevo.com/noeifevo-14-6v-40a-lifepo4-battery-charger-for-12v-12-8v-lfp-battery.html?country=US&currency=USD&sort=newest). Read 2026-12-27.",
+ "candidates": [
+  "WattCycle 14.6V 40A AC-DC Aluminum Shell LiFePO4 Battery Charger",
+  "Timeusb 14.6V 40A Fast Charging LiFePO4 Battery Charger with Handle",
+  "Redodo 14.6V 40A Ultra Fast Handle LiFePO4 Battery Charger",
+  "Noeifevo 14.6V 40A LiFePO4 Battery Charger, US plug"
+ ],
+ "findings": [
+  {
+   "product": "Renogy Reserve Mini Smart 12V 200Ah LiFePO4 Battery",
+   "label": "Heater startup requirements",
+   "value": "At least 15 A and charger voltage at least 0.8 V above battery voltage",
+   "source": "https://www.renogy.com/products/reserve-mini-smart-12v-200ah-300ah-lifepo4-battery?variant=45494887055475",
+   "source_title": "Renogy Reserve Mini Smart LiFePO4 Battery, US product page",
+   "read": "2026-12-27",
+   "note": "Renogy says automatic heating can start below 41°F when it detects stable charging that meets both conditions. Heating stops above 50°F."
+  },
+  {
+   "product": "Renogy Reserve Mini Smart 12V 200Ah LiFePO4 Battery",
+   "label": "Maximum charge voltage and resulting heater-start ceiling at 14.6 V",
+   "value": "14.6 V maximum charge voltage, 13.8 V battery voltage at heater startup",
+   "source": "https://cdn.shopify.com/s/files/1/0631/0137/0483/files/RBT-L12200-C1-G1_12.8V_200_314Ah_Mini_Smart_Battery__UM_A0.pdf?v=1791618183",
+   "source_title": "Renogy 12.8V 200Ah and 314Ah Mini Smart Battery User Manual",
+   "read": "2026-12-27",
+   "note": "The 13.8 V figure is calculated as 14.6 V minus 0.8 V and assumes the charger actually supplies 14.6 V at startup. The 200 Ah pack’s low-temperature charge protection trips at or below 32°F and recovers at or above 37.4°F."
+  },
+  {
+   "product": "WattCycle 14.6V 40A AC-DC Aluminum Shell LiFePO4 Battery Charger",
+   "label": "Reduced-current pre-charge",
+   "value": "12–16 A calculated from 30–40% of 40 A",
+   "source": "https://cdn.shopify.com/s/files/1/0812/7420/8552/files/WattCycle_14.6V_60A_Aluminum_Shell_LiFePO4_Battery_Charger_User_Maunal.pdf?v=1733985729",
+   "source_title": "WattCycle Aluminum Shell LiFePO4 Battery Charger User Manual, 40 A, 60 A and 80 A models",
+   "read": "2026-12-27",
+   "note": "WattCycle links this shared manual from the 40 A product page. The calculated range applies when the charger enters pre-charge. It spans Renogy’s 15 A threshold."
+  },
+  {
+   "product": "WattCycle 14.6V 40A AC-DC Aluminum Shell LiFePO4 Battery Charger",
+   "label": "Rated output and U.S. store price",
+   "value": "14.6 V DC, 40 A, USD 159.99",
+   "source": "https://www.wattcycle.com/products/wattcycle-12v-40a-aluminum-shell-lifepo4-battery-charger?variant=49659406483752",
+   "source_title": "WattCycle US 12V (14.6V) 40A AC-DC Aluminum Shell LiFePO4 Battery Charger",
+   "read": "2026-12-27",
+   "note": "Variant 49659406483752 showed Add to cart. One new charger before any code or tax."
+  },
+  {
+   "product": "Timeusb 14.6V 40A Fast Charging LiFePO4 Battery Charger with Handle",
+   "label": "Rated output and U.S. store price",
+   "value": "14.6 V DC, 40 A, USD 164.99",
+   "source": "https://www.timeusbpower.com/products/timeusb-14-6v-40a-fast-charging-lifepo4-battery-charger",
+   "source_title": "Timeusb 14.6V 40A Fast Charging LiFePO4 Battery Charger with Handle",
+   "read": "2026-12-27",
+   "note": "The page showed variant 46397081321693 as available and describes pre-charge, constant-current and constant-voltage stages. Price is for one new charger before any code or tax."
+  },
+  {
+   "product": "Redodo 14.6V 40A Ultra Fast Handle LiFePO4 Battery Charger",
+   "label": "Rated output and U.S. store price",
+   "value": "40 A, 14.6 V headline output with 14.4 V ± 0.2 V in the spec table, USD 179.99",
+   "source": "https://www.redodopower.com/products/redodo-14-6v-40a-lifepo4-upgrade-handle-battery-charger",
+   "source_title": "Redodo 14.6V 40A Ultra Fast Handle LiFePO4 Battery Charger",
+   "read": "2026-12-27",
+   "note": "The maker showed the handle variant in stock. Price is for one new charger before any code or tax."
+  },
+  {
+   "product": "Noeifevo 14.6V 40A LiFePO4 Battery Charger, US plug",
+   "label": "Stated output tolerance",
+   "value": "14.4–14.8 V DC at a nominal 14.6 V, rated 40 A",
+   "source": "https://www.noeifevo.com/noeifevo-14-6v-40a-lifepo4-battery-charger-for-12v-12-8v-lfp-battery.html?country=US&currency=USD&sort=newest",
+   "source_title": "Noeifevo 14.6V 40A LiFePO4 Battery Charger",
+   "read": "2026-12-27",
+   "note": "The seller explicitly gives the approximate voltage range. Its upper end exceeds the Renogy manual’s maximum by 0.2 V."
+  }
+ ],
+ "unsourced": [
+  "Actual voltage and current at heater startup for the exact WattCycle, Timeusb and Redodo chargers paired with the cold Renogy 200 Ah pack. Checked the maker listings, available manuals and named reviews. Jack Laurent’s TechRadar test used a Redodo 165 Ah battery. The Camping Nerd’s Timeusb test covered the 20 A charger. https://www.techradar.com/pro/redodo-battery-and-accessories-review and https://thecampingnerd.com/timeusb-lithium-battery-charger-review, read 2026-12-27.",
+  "The saved Home Depot and Target product pages and three ScienceDirect pages blocked direct reads on 2026-12-27. The rival comparison is limited to pages that opened. https://www.homedepot.com/p/345590627 and https://www.target.com/p/-/A-1007776069.",
+  "Shopify storecheck returned HTTP 429 for WattCycle, Timeusb, Redodo and LiTime. The reported prices come from directly opened U.S. store pages. The current Timeusb discount for this exact charger was outside the verified evidence."
+ ],
+ "_meta": {
+  "model": "gpt-6.2-sol",
+  "engine": "codex",
+  "effort": "high",
+  "turns": null,
+  "cost_usd_list": null
+ }
+}
