@@ -18768,6 +18768,23 @@ PRODUCTS = [
  "ship_notes": ['Orderable on Sofirn’s US store on 2026-12-27. Sofirn estimates 3–5 days after dispatch from its US warehouse or 7–14 days after dispatch if it fulfills from overseas.'],
  "caveats": ['The roughly 8 W reverse-charging result applies to the receiving flashlight in Andru’s test.']},
 
+{"slug": 'lumintop-ak26',
+ "brand": 'Lumintop',
+ "program": 'goaffpro:lumintop',
+ "category": 'flashlight',
+ "name": 'Lumintop AK26 USB-C Rechargeable Flashlight, Gray SFN60 Kit',
+ "model": 'AK26 (Gray, SFN60, 26800 battery kit)',
+ "url": 'https://www.lumintoponline.com/products/lumintop-ak26-outdoor-flashlight',
+ "price": 55.95,
+ "verified": '2026-12-27',
+ "specs": [('Battery', 'One replaceable 7,000 mAh 26800 Li-ion cell in the pictured store kit. At 3.7 V nominal, it stores 25.9 Wh.'), ('USB-C power-bank output', 'Up to 5 V at 3 A (15 W), per the AK26 manual.'), ('Carry', '135 mm long, approximately 182 g without the cell, with a magnetic tailcap.'), ('Emitter', 'SFN60. Lumintop rates peak output at 7,000 lumens and maximum beam distance at 650 m.')],
+ "warranty": 'Lumintop’s direct-store policy lists repair or replacement for manufacturing defects within 30 days and free repair for normal-use faults within two years. Read 2026-12-27. https://www.lumintoponline.com/pages/warranty',
+ "returns": '30 days from purchase for unused items in original packaging, with proof of purchase. The buyer pays return shipping under the direct-store policy. Read 2026-12-27. https://www.lumintoponline.com/pages/warranty',
+ "summary": 'A magnetic-tail flashlight with a replaceable 26800 cell and USB-C power-bank output.',
+ "fit": 'Choose it for portable work lighting, a swappable cell and occasional USB-C top-ups.',
+ "ship_notes": ['The maker’s store showed the Gray option and listed the AK26 in stock on 2026-12-27. https://www.lumintoponline.com/products/lumintop-ak26-outdoor-flashlight'],
+ "caveats": ['USB output cuts off at critically low battery charge, according to the AK26 manual. Read 2026-12-27. https://manuals.plus/m/cb2f659d159c3ac4d5600e8569a3c1df95c90dc4ee37403dfa41725a688cdda2']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
