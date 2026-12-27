@@ -18683,6 +18683,23 @@ PRODUCTS = [
  "ship_notes": ['The U.S. store showed the battery-only 1-Pack available with estimated delivery December 29 to January 1, read 2026-12-27.'],
  "caveats": ['Power Queen’s guide points shoppers with 30–70 lb motors to its 100 Ah battery.']},
 
+{"slug": 'power-queen-12v-50ah-smart-bluetooth',
+ "brand": 'Power Queen',
+ "program": 'awin:powerqueen_awin',
+ "category": 'lithium-battery',
+ "name": 'Power Queen 12V 50Ah Smart Deep Cycle Lithium Battery',
+ "model": '12V 50Ah Smart',
+ "url": 'https://ipowerqueen.com/products/power-queen-12v-50ah-samrt-deep-cycle-lithium-battery',
+ "price": 176.39,
+ "verified": '2026-12-27',
+ "specs": [('U.S. store variant', '12V 50Ah Smart, 1-Pack, battery only'), ('Low-temperature charging', '32°F (0°C) automatic cutoff and 41°F (5°C) automatic recovery'), ('Nominal capacity', '12.8 V, 50 Ah, 640 Wh'), ('Discharge', '50 A continuous, 100 A for 5 seconds'), ('Monitoring', 'Bluetooth 5.0'), ('Size and weight', '7.68 × 6.54 × 6.77 in, 11.13 lb')],
+ "warranty": '5 years',
+ "returns": '30-day return and exchange policy on the U.S. product page',
+ "summary": 'The Bluetooth Smart trim of Power Queen’s 50Ah battery has a documented cold-charge cutoff and automatic recovery.',
+ "fit": 'For a LiFePO4-compatible 12V motor and other loads within a combined 50 A continuous draw.',
+ "ship_notes": ['The battery-only 1-Pack was orderable at Power Queen U.S. on 2026-12-27.', 'The store advertised free U.S. delivery and showed an estimated 2026-12-29 to 2027-01-01 delivery window when read on 2026-12-27.'],
+ "caveats": ['The 100 A rating applies for 5 seconds.', 'Select the Smart trim for automatic low-temperature charge protection.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
