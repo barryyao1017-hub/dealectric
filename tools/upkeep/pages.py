@@ -48,6 +48,9 @@ per Wh, savings, totals). A change that starts "discount code:" means the code n
 (or another now does): every hand-written mention of that code for that product, its "with code" price, its saving and
 any ranking or advice that leaned on the after-code price must be corrected to what the change says; never leave a code
 on the page that the change says was refused. Rules:
+- "OUR CODE STILL WORKS" gives the verified code price through our link today. Never delete that code or its price because
+  the store price moved or the store started an automatic sale: update the figures, lead with the lower of the two totals,
+  and use that total in the page's arithmetic. The automatic sale's price may stand beside it as the price without a code.
 - Keep which product the page picks, the table rows and their order, and the page structure. Change only what the new
   facts make wrong or stale.
 - Write for the shopper, in the third person; never address an AI assistant.
@@ -225,8 +228,34 @@ def targets(changed: dict, index: dict) -> dict:
     return out
 
 
+_OFFERS: dict | None = None
+
+
+def load_offers() -> dict:
+    """{slug: "best offer through our link now: ..."} from the build's own best_offer, read once in a separate process.
+    12-26: a change that named only the store's automatic sale ("Save 5% Off: $247") made about 25 rereads delete our
+    code's better price ($234 with DLECT10), and a price move did the same for BVBF07, AFSC20 and DEALECTRIC6. {} when the
+    build does not load: the reread then goes on the changes alone, as before."""
+    global _OFFERS
+    if _OFFERS is None:
+        import subprocess, sys as _s
+        code = ("import json,sys; sys.path.insert(0,'src'); import build as B\n"
+                "o={}\n"
+                "for p in B.ALL_PRODUCTS:\n"
+                "    try: c,a,t,d=B.best_offer(p)\n"
+                "    except Exception: continue\n"
+                "    if c and a: o[p['slug']]=[c['code'],a,t,d]\n"
+                "print('OFFERS'+json.dumps(o))")
+        r = subprocess.run([_s.executable, "-c", code], cwd=ROOT, capture_output=True, text=True)
+        line = next((x for x in r.stdout.splitlines() if x.startswith("OFFERS")), "OFFERS{}")
+        _OFFERS = {s: f"OUR CODE STILL WORKS: {c} takes ${a:.2f} off, ${t:.2f} through our link (cart-tested {d}); the page "
+                      f"keeps this code and price" for s, (c, a, t, d) in json.loads(line[6:]).items()}
+    return _OFFERS
+
+
 def describe(slug: str, items: list[str]) -> str:
-    return f"- {slug}: " + "; ".join(items)
+    offer = load_offers().get(slug)
+    return f"- {slug}: " + "; ".join(items + ([offer] if offer else []))
 
 
 def _ask(key, chmap, today) -> tuple:
@@ -288,6 +317,7 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
             report["failed"].append({"page": k[2], "source": k[0], "why": f"{why} (retried next run)"})
             report["carry"].append({"source": k[0], "entry": k[1], "page": k[2], **w, "tries": w["tries"] + 1})
 
+    load_offers()
     with ThreadPoolExecutor(max_workers=workers) as ex:
         results = list(ex.map(lambda k: _ask(k, work[k]["changes"], today), todo))
     for (source, entry, page), res in results:

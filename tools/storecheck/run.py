@@ -856,7 +856,7 @@ def cmd_publish(argv: list[str]) -> int:
     paths = ["src", "docs", "worker/src", "growth/stock", "growth/codes", "growth/storecheck"]
     sh(["git", "add", *paths])
     msg = (f"store check: daily run {d.day}\n\n{d.state['headline']}.\n\nReport: growth/storecheck/{d.day}/REPORT.md\n\n"
-           "Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>")
+           "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     c = sh(["git", "commit", "-q", "-m", msg])
     log("commit: " + ((c.stdout + c.stderr).strip()[-300:] or "ok"))
     if not push:
@@ -887,7 +887,7 @@ def cmd_publish(argv: list[str]) -> int:
         rebuilt = ["docs", "worker/src", "growth/stock/page-index.json", "growth/stock/facts.json", "growth/stock/pending-pages.json"]
         if sh(["git", "status", "--porcelain", "--", *rebuilt]).stdout.strip():
             sh(["git", "add", *rebuilt])
-            sh(["git", "commit", "-q", "-m", f"store check: rebuild after rebase {d.day}\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"])
+            sh(["git", "commit", "-q", "-m", f"store check: rebuild after rebase {d.day}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"])
         p = sh(["git", "push", "-q", "origin", "HEAD:main"])
     if p.returncode != 0:
         log("push failed: " + p.stderr[-500:])
@@ -907,7 +907,7 @@ def cmd_publish(argv: list[str]) -> int:
         extra["link_failures"] = bad
         write_reports(d, extra)
         sh(["git", "add", "growth/stock", "growth/storecheck"])
-        sh(["git", "commit", "-q", "-m", f"store check: /go/ link failures {d.day}\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"])
+        sh(["git", "commit", "-q", "-m", f"store check: /go/ link failures {d.day}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"])
         sh(["git", "push", "-q", "origin", "HEAD:main"])
     if index_urls:
         r = sh([sys.executable, "tools/indexnow.py", *index_urls[:1000]])
