@@ -18377,6 +18377,23 @@ PRODUCTS = [
  "ship_notes": ['Power Queen U.S. showed Out of Stock on 2026-12-27.'],
  "caveats": ['Power Queen specifies dry use.']},
 
+{"slug": 'vevor-uy900c-lf1240-40a-lifepo4-charger',
+ "brand": 'VEVOR',
+ "program": 'awin:vevor',
+ "category": 'battery-charger',
+ "name": 'VEVOR 12V 40A LiFePO4 Smart Charger',
+ "model": 'UY900C-LF1240, 14.6 V / 40 A option, product ID 010697621541',
+ "url": 'https://www.vevor.com/battery-chargers-c_14017/vevor-12v-40a-lithium-battery-charger-14-6v-ac-dc-lifepo4-smart-charger-for-rv-p_010697621541',
+ "price": 118.9,
+ "verified": '2026-12-27',
+ "specs": [('Rated DC output', '14.6 V, 40 A'), ('AC input', '100–120 V AC, 60 Hz'), ('Battery type', '12.8 V LiFePO4'), ('Included adapter', '1.4 ft 50 A Anderson-to-M8 lead')],
+ "warranty": '12-month standard VEVOR warranty.',
+ "returns": 'VEVOR gives most items in original condition 30 days from delivery for an authorized return or exchange.',
+ "summary": 'VEVOR rates the U.S. UY900C-LF1240 at 14.6 V and 40 A and includes an Anderson-to-M8 adapter.',
+ "fit": 'A 12 V-class LiFePO4 battery whose maker permits the charger’s voltage and current, with a 100–120 V, 60 Hz AC supply.',
+ "ship_notes": ['VEVOR’s U.S. voltage selector marked the 14.6 V option out of stock on 2026-12-27.'],
+ "caveats": ['Match the charger to the battery manufacturer’s charging specifications and the battery-side connector.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
