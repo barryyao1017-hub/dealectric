@@ -2,15 +2,15 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| What's the best 85mm autofocus portrait lens under $300 for full-frame E mount? | numbered | pending |  |
+| What's the best 85mm autofocus portrait lens under $300 for full-frame E mount? | numbered | built | [best-85mm-autofocus-portrait-lens-under-300-e-mount](https://dealectric.com/best-85mm-autofocus-portrait-lens-under-300-e-mount), [85mm-f1-8-vs-f2-sony-e-light-transmission-under-300](https://dealectric.com/85mm-f1-8-vs-f2-sony-e-light-transmission-under-300), [best-85mm-f1-8-sony-fe-under-200-portrait-bokeh](https://dealectric.com/best-85mm-f1-8-sony-fe-under-200-portrait-bokeh), [sony-a7-v-85mm-autofocus-under-200-firmware](https://dealectric.com/sony-a7-v-85mm-autofocus-under-200-firmware) |
 
-Queue after the run: 27 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 310 built
+Queue after the run: 1 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 339 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-27:
-- comparison pages 45+ days at zero: 117; planned: due 13, hold 47, retire 66, rework 4
+- comparison pages 45+ days at zero: 115; planned: due 13, hold 45, retire 66, rework 4
 - 0 more are at zero but OpenAI's crawler never fetched them (an indexing problem, not counted against the page)
-- the growth guard allows 442 comparison retirements now; at most 4 reworks are queued a run
-- held: 43 × no decision map for cluster -; 2 × kit page; 1 × no decision map for cluster amplifier; 1 × no page of camera-lens drew a shopper in the last 28 days
+- the growth guard allows 480 comparison retirements now; at most 4 reworks are queued a run
+- held: 41 × no decision map for cluster -; 2 × kit page; 1 × no decision map for cluster amplifier; 1 × no page of camera-lens drew a shopper in the last 28 days
   rework: /iphone-17-25w-wireless-charger: answers line 25w-full-speed (Which wireless charger gives my 25 W iPhone its full 25 W?) but drew nobody: new title and opening in the search words
   rework: /3d-printer-with-enclosure-heated-chamber: answers line heated-chamber-under-600 (Which 3D printer under $600 has an actively heated chamber for ABS and nylon?) but drew nobody: new title and o
   rework: /best-power-bank-for-phone-fast-charge-wattage: nearest line iphone-18-pro-60w-avs (Which power bank supports 60 W AVS to fast-charge my phone?, likeness 0.33) has no page of ours
