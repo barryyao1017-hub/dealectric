@@ -2,15 +2,15 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| Which flashlight has a magnetic base and can charge my phone by USB-C? | finder | pending |  |
+| Which flashlight has a magnetic base and can charge my phone by USB-C? | finder | built | [magnetic-base-flashlight-usb-c-phone-charging](https://dealectric.com/magnetic-base-flashlight-usb-c-phone-charging), [flashlight-usb-c-power-bank-battery-capacity](https://dealectric.com/flashlight-usb-c-power-bank-battery-capacity), [red-light-headlamp-15w-usb-c-flashlight-under-85](https://dealectric.com/red-light-headlamp-15w-usb-c-flashlight-under-85), [56-vs-24-flashlight-for-under-hood-work](https://dealectric.com/56-vs-24-flashlight-for-under-hood-work) |
 
-Queue after the run: 11 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 317 built
+Queue after the run: 5 queued, 0 failed:real, 19 failed:ours, 82 failed:uncovered, 5 failed:demand, 25 skipped, 335 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-27:
-- comparison pages 45+ days at zero: 117; planned: due 13, hold 47, retire 66, rework 4
+- comparison pages 45+ days at zero: 115; planned: due 13, hold 45, retire 66, rework 4
 - 0 more are at zero but OpenAI's crawler never fetched them (an indexing problem, not counted against the page)
-- the growth guard allows 442 comparison retirements now; at most 4 reworks are queued a run
-- held: 43 × no decision map for cluster -; 2 × kit page; 1 × no decision map for cluster amplifier; 1 × no page of camera-lens drew a shopper in the last 28 days
+- the growth guard allows 471 comparison retirements now; at most 4 reworks are queued a run
+- held: 41 × no decision map for cluster -; 2 × kit page; 1 × no decision map for cluster amplifier; 1 × no page of camera-lens drew a shopper in the last 28 days
   rework: /iphone-17-25w-wireless-charger: answers line 25w-full-speed (Which wireless charger gives my 25 W iPhone its full 25 W?) but drew nobody: new title and opening in the search words
   rework: /3d-printer-with-enclosure-heated-chamber: answers line heated-chamber-under-600 (Which 3D printer under $600 has an actively heated chamber for ABS and nylon?) but drew nobody: new title and o
   rework: /best-power-bank-for-phone-fast-charge-wattage: nearest line iphone-18-pro-60w-avs (Which power bank supports 60 W AVS to fast-charge my phone?, likeness 0.33) has no page of ours
