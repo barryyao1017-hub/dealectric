@@ -4295,14 +4295,16 @@ def season_page(slug, spec):
     e, year, st = season_words(spec)
     prods = [p for p in PRODUCTS if p["category"] in spec["categories"] and not is_amazon(p)]
     rows = bf_rows(prods)
-    on_sale = [b for b in dict.fromkeys(p["brand"] for p in prods) if SEAS.phases(b, SEASON, eid, cyc)]
+    # a sale that has ended is not "running" (audit 12-26: "5 of the 7 ... are running" counted Enabot's and SwitchBot's)
+    on_sale = [b for b in dict.fromkeys(p["brand"] for p in prods)
+               if any(SEAS.phase_state(ph) != "ended" for ph in SEAS.phases(b, SEASON, eid, cyc))]
     rows.sort(key=lambda r: (r[0]["brand"] not in on_sale, not in_stock(r[0]), -r[5], -r[2]))
     brands = list(dict.fromkeys(p["brand"] for p, *_ in rows))
     pick = bf_lead_pick(rows)
     s, en = SEAS.window(eid, cyc, SEASON)
     noun = spec["noun"]
     title, h1 = season_title(spec)
-    sales = "; ".join(f"{html.escape(b)}: " + "; ".join(html.escape(season_phase_text(ph)) for ph in SEAS.phases(b, SEASON, eid, cyc)[:2]) for b in on_sale[:6])
+    sales = "; ".join(f"{html.escape(b)}: " + "; ".join(html.escape(season_phase_text(ph)) for ph in [x for x in SEAS.phases(b, SEASON, eid, cyc) if SEAS.phase_state(x) != "ended"][:2]) for b in on_sale[:6])
     if st in ("lead", "coming"):
         head = f"{e['title']} {year} starts around {SEAS.short_date(s)}. " + (f"{len(on_sale)} of the {len(brands)} {noun} brands we cover {'has' if len(on_sale) == 1 else 'have'} announced {'its' if len(on_sale) == 1 else 'their'} sale: {sales}. " if on_sale
                                                                              else f"None of the {len(brands)} {noun} brands we cover has announced its sale yet; this page adds each one as it is published. ")

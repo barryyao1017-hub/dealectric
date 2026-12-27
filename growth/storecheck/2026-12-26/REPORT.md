@@ -1,5 +1,29 @@
 Store check 2026-12-26: 2019 products read, 302 record changes; cart checks 633 accepted, 5 refused, 0 unanswered; 0 codes retired; 900 pages reread and edited, 0 waiting.
 
+Worker: 12-26 gather Terra 85 jobs, research Sol 135; 12-27 gather Terra 438, judge Astra 152, judge Opus 4, research Sol 283; 12-28 research Sol 1,433; 0 failed. (The 97 Fable judge jobs on 12-27 are the page flow's.) Master checks on Opus, no Fable. Claude weekly usage at the publish: 37% (Fable 40%).
+
+Run: started 2026-12-26 05:07 JST, first publish 2026-12-28 02:12, audit fixes about 04:15. The check stage lost about six hours when Agent Chrome's main process hung (restarted 12-26 22:54); the Japan throttle (1 tab, 1 agent) did the rest.
+
+## By hand
+
+- Records corrected after settle: 17 products with wrong reads (Bambu P2S $649 was the Combo, now $449; QIDI's $30 deposit; Hostinger's monthly rate; Anker and Nebula automatic discounts), plus Redodo's automatic "Save 5% Off" on 25.
+- Five Amazon stand-ins retired; their originals take orders again (BLUETTI Elite 30 V2, ALLPOWERS P1800 + SP037, soundcore C50i, ESR wallet stand, Leica Monovid).
+- sample: 20 read, 1 reverted (dropped a working Enabot code). The same mistake was found on 38 pages, mostly Redodo's DLECT10 (10%) replaced by the store's automatic 5%; all restored and the reread brief changed (patterns 93, 94).
+- Lint: 3,354 findings left, 2,985 of them ageing read dates, the rest confirmed (history with its date, other variants or sellers, BLUETTI pre-order wording). Six stale stock or price lines fixed; 30 rows now link the seller whose price they quote.
+- typedships.py lists 250 store URLs; NOT reread this run (only the 12 with a passed date were looked at; all carry their read date).
+- Cart mismatches left: ALLPOWERS, Nature's Generator, GardePro E6 2.0 Pro and LiTime 36V 50Ah (small, look like an added cart fee, not confirmed), soundcore (list price before the automatic discount), a LiTime kit, QIDI combos and ESR, BougeRV panel (cart shows a lower price than the record: not looked into).
+
+## Not done or failed
+
+- Awin's promotions were not read (id.awin.com times out through the US proxy). Sales came from CJ and the store banners.
+- Three rivals unread: sma-sunny-boy (expired certificate), teslatap-mini-60a (unreachable through the proxy), westinghouse-igen160s (Lowe's 403).
+- GL.iNet (6 products) hit a bot check in the code audit; nine BLUETTI kit pages answer 404 there.
+- For the inbox run: SwitchBot SWITCHBOT20OFF (to 2027-10-30, worth a cart test); ALLPOWERS AFFAP12 and XMAS10; Hohem AFF5, AFTERDARK, LM48, LM85. None published.
+
+## Blind audit on Opus
+
+14 pages, 325 claims: 34 wrong (10.5%), 9 inconsistent. Causes: 21 drift, 17 miss, 4 repeats of known patterns (50 and 79), 1 auditor error. All confirmed ones fixed except an Amazon Lightning Deal. Largest: 16 prices (Enabot, Autel, Aurzen, GardePro, Vantrue) that moved between the read and the publish. Guards: patterns 95 to 97.
+
 # Store check 2026-12-26: what the stores answered
 
 Reads: 2019 products read, 3 failed: sma-sunny-boy-7-0-us-sb7-0-1sp-us-40-with-secure-power-supply, teslatap-mini-60a, westinghouse-igen160s.
