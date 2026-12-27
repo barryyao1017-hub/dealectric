@@ -282,7 +282,9 @@ DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "a
                        # records are the product's first variant, which is what opens. vatrerpower.com with DEALECTRIC5 (awc
                        # kept; sends to www). www.oneodio.com drops ?variant= too and would open the Studio Max 2's dearer
                        # Signed Edition, so it uses the cart_variant checkout landing.
-                       "anran-cctv.com", "www.geyoto.com", "vatrerpower.com", "www.vatrerpower.com"}
+                       "anran-cctv.com", "www.geyoto.com", "vatrerpower.com", "www.vatrerpower.com",
+                       # www.mangoal.com with MANGOAL5 through the Impact link: 302 to the product, im_ref kept, cookie set (2026-12-27).
+                       "www.mangoal.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
