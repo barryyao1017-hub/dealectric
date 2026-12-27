@@ -18785,6 +18785,23 @@ PRODUCTS = [
  "ship_notes": ['The maker’s store showed the Gray option and listed the AK26 in stock on 2026-12-27. https://www.lumintoponline.com/products/lumintop-ak26-outdoor-flashlight'],
  "caveats": ['USB output cuts off at critically low battery charge, according to the AK26 manual. Read 2026-12-27. https://manuals.plus/m/cb2f659d159c3ac4d5600e8569a3c1df95c90dc4ee37403dfa41725a688cdda2']},
 
+{"slug": 'nitecore-tiki-usb-c-uv',
+ "brand": 'Nitecore',
+ "program": 'awin:nitecore',
+ "category": 'flashlight',
+ "name": 'Nitecore TIKI USB-C Keychain Flashlight, UV/High CRI',
+ "model": 'TIKI USB-C UV/High CRI, FL-NITE-TIKI-UV',
+ "url": 'https://nitecorestore.com/products/nitecore-tiki-usb-c-rechargeable-keychain-flashlight',
+ "price": 19.95,
+ "verified": '2026-12-27',
+ "specs": [('UV sidelight', '365 nm, 500 mW and 45 min rated by Nitecore'), ('UV control', 'Three presses from off'), ('Battery and charging', 'Built-in 130 mAh Li-ion with onboard USB-C charging'), ('Carry size', '55 mm long, 12 g'), ('White main beam', '300 lm peak, rated by Nitecore')],
+ "warranty": 'The manual specifies 24 months of free repair for qualifying faults, followed by limited service.',
+ "returns": 'Request authorization within 15 days of delivery and return the item within the following 15 days. A 15% restocking fee can apply to nondefective returns.',
+ "summary": 'A 12 g keyring light with a specified 365 nm auxiliary emitter and a separate white beam.',
+ "fit": 'Choose the USB-C UV/High CRI version for a compact keyring light when the task calls for 365 nm.',
+ "ship_notes": ['Nitecore Store displayed a backorder notice alongside its purchase control on 2026-12-27.', 'Battery Junction showed the USB-C model with UV and high-CRI sidelights in stock on 2026-12-27.'],
+ "caveats": ['The box list names the light and keychain clasp. Have a USB-C charging cable on hand.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
