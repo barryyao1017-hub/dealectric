@@ -244,7 +244,8 @@ def tracked_link(p, dest=None):
 # every non-residential IP tried, and the AC200L page renders no product, DLC-71), Soundcore (headless storefront,
 # /discount/ is a 404), and the stores with no published code. A BLUETTI record with `cart_variant` keeps the checkout
 # landing below until the share link is checked from a home connection.
-DISCOUNT_LINK_HOSTS = {"www.baseus.com", "www.esrtech.com", "iallpowers.com", "aurzen.com",
+DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the Agent Chrome with P63EXTRA20: product page, awc kept, cookie set
+                       "www.baseus.com", "www.esrtech.com", "iallpowers.com", "aurzen.com",
                        "us.ugreen.com",  # us.ugreen.com checked 2026-11-03 (DLC-148): 302 to the product path, cjevent kept, discount_code cookie set
                        # checked 2026-11-30 in a background Agent Chrome tab (curl gets 403 from these stores): the share
                        # link lands on the product page, awc / cjevent stays in the URL, discount_code cookie is set

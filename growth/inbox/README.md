@@ -28,7 +28,11 @@ Moving mail out of Spam is Barry's.
 When a brand turns up in Spam, read all of its mail there, not only the last days: on 12-27 AlorAir's replies of 12-01, 12-07
 and 12-12 were found there, two with codes for us, after three follow-ups that said it had not answered. A brand can also put
 a code on Awin and send no mail (AlorAir's DEALECTRIC23, 12-25), so read the joined vouchers list each run
-(`xhr-list-promotions`, promotionType voucher) for codes `src/coupons.json` lacks.
+(`xhr-list-promotions`, promotionType voucher) for codes `src/coupons.json` lacks. The list gives 10 rows a page whatever
+`itemsPerPage` says (544 vouchers, 55 pages on 12-28): fetch four pages at a time from an Awin tab. Two uses beyond our own
+codes (12-28): a public code for a product we list that beats what we show (BougeRV DEC10, INIU P63EXTRA20), and an end date
+on one of our codes that differs from `expires` in `src/coupons.json` (AGM promised a long-term code, Awin still said
+December 31). Run at most two Agent Chrome lanes at once: more fill the relay's ~32 connections and every fetch fails.
 
 Skip: newsletters and promotions, sale alerts from our own Worker, Barry's `[wakeup]` notices, sign-in codes (agent-vault
 reads those itself), job or personal mail.
@@ -144,7 +148,7 @@ due.
    **impact.com approvals** (since 2026-12-08; ~48 brands pending from the 12-08 Marketplace sweep, DLC-424): the
    entry goes under `impact` in `src/links.json`. Read it in the Agent Chrome at app.impact.com (Google sign-in as
    barrryyao@gmail.com): Brands -> Active Contracts (`/secure/mediapartner/campaigns/mp-view-io-by-campaign-flow.ihtml`)
-   (25 rows at first; scroll the page's `.newDashNav` container to load the rest, 12-24)
+   (25 rows at first; from that page, `fetch('/secure/nositemesh/mediapartner/mpCampaignsJSON.ihtml?q=&sortBy=&sortOrder=&tableId=myCampaignsTable&page=1&startIndex=0&pageSize=100')` with `X-Requested-With: XMLHttpRequest` returns every joined contract and its tracking link, 12-28. Compare those campaign ids with `src/links.json` and `pipeline_skip.json` when an Impact approval comes in: the sweep drops brands the classifier does not call US electronics, and hid Heybike's 12-20 approval and Mokwheel's)
    lists each joined brand with its Tracking Link (`https://<host>/c/7945788/<ad>/<campaign>` = `base`, `ad`,
    `campaign`) and a Terms link (`...?c=<campaign>`: Online Sale rate = `rate`, Attribution Window = `cookie_days`).
    Follow `<base>?subId1=test` with curl -L to read the store it lands on (= `home`; a click ID `im_ref`/`irclickid`
