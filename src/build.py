@@ -3520,14 +3520,15 @@ def retired_compare_page(g):
 def retired_page(old):
     name, new, note = RETIRED[old]
     nxt = (f'<p><a class="btn" href="/products/{new}/">See the {html.escape(short_name(BY_SLUG[new]))} →</a></p>' if new else "")
+    state = "listed on another page" if note.startswith("This is the same") else "no longer sold"   # a merged duplicate is still sold
     body = f"""
 <p class="small"><a href="/products/">Products</a></p>
-<h1>{html.escape(name)}: no longer sold</h1>
+<h1>{html.escape(name)}: {state}</h1>
 <p class="lead">{html.escape(note)}</p>
 {nxt}
 <p>Everything we currently list, with verified prices and codes: <a href="/products/">all products</a>.</p>
 """
-    return f"{name}: no longer sold", note[:155], body, None
+    return f"{name}: {state}", note[:155], body, None
 
 
 INDEXNOW_KEY = "dlc-31c73feed521769132773e90e1732d25"
