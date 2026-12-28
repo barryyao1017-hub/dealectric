@@ -172,6 +172,32 @@ def read_other(t, p: dict) -> dict:
     return {"final_url": page["url"], "page_title": page["title"], "btns": page["btns"], **page_parts(page["text"], page["title"])}
 
 
+# Amazon prints the signed-in account's first name and delivery ZIP in its header; the repo is public (2026-12-28).
+# Only a line with a US ZIP, or the name line above one, is touched, so "Deliver to Japan" stays readable.
+ACCOUNT_TEXT = (
+    (re.compile(r"(Deliver(?:ing)? to )[^\n]{1,40}?(\s*(?:-|\n)\s*)[A-Z][A-Za-z .'-]{1,30} \d{5}\u200c?"), r"\1[name]\2[ZIP]"),
+    (re.compile(r"(Deliver(?:ing)? to )[A-Z][A-Za-z .'-]{1,30} \d{5}\u200c?"), r"\1[ZIP]"),
+    (re.compile(r"(Hello, )(?!sign in)[^\n]{1,40}"), r"\1[name]"),
+)
+
+
+def scrub_account(v, names: set | None = None):
+    """The row without the account's name and ZIP. A stock line holds "Deliver to <name>" alone, so the names found in
+    the full text are removed from every other field too."""
+    if names is None:
+        names = set(re.findall(r"Hello, (?!sign in)([^\n\"\\]{1,40})", json.dumps(v, ensure_ascii=False)))
+    if isinstance(v, dict):
+        return {k: scrub_account(x, names) for k, x in v.items()}
+    if isinstance(v, list):
+        return [scrub_account(x, names) for x in v]
+    if isinstance(v, str):
+        for rx, to in ACCOUNT_TEXT:
+            v = rx.sub(to, v)
+        for n in names:
+            v = v.replace(f"Deliver to {n}", "Deliver to [name]").replace(f"Delivering to {n}", "Delivering to [name]")
+    return v
+
+
 def read_amazon(t, p: dict) -> dict:
     t.call("Page.navigate", url=f"https://www.amazon.com/dp/{p['asin']}")
     r: dict = {}
@@ -212,6 +238,8 @@ def worker(q: "queue.Queue", out_path: Path, lock: threading.Lock) -> None:
                 t.call("Page.enable")
             if "error" not in row and "chrome-error://" in json.dumps(row):   # 12-13: a proxy or network failure (354 reads), not a delisting
                 row["error"] = "network: the browser could not load the page (chrome-error)"
+            if "amazon.com" in (row.get("url") or ""):
+                row = scrub_account(row)
             with lock:
                 with out_path.open("a") as f:
                     f.write(json.dumps(row, ensure_ascii=False) + "\n")

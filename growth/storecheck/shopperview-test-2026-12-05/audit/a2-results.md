@@ -1,6 +1,6 @@
 # Store page audit a2: what a US shopper sees, read 2026-12-05 22:54-23:04 UTC
 
-Method: Shopify stores read from `products/<handle>.js` (curl) plus the rendered page in a background tab of the agent Chrome; cart prices read with curl and a fresh cookie jar (add one unit, read `cart.js`, nothing else), so no browser coupon state is involved. Amazon read in a background tab (the browser's Amazon session delivers to ZIP 98004 and is not a Prime account), with the all-offers panel read for other sellers. Tenergy read by curl and in a tab; Creality in a tab only. No checkout started anywhere.
+Method: Shopify stores read from `products/<handle>.js` (curl) plus the rendered page in a background tab of the agent Chrome; cart prices read with curl and a fresh cookie jar (add one unit, read `cart.js`, nothing else), so no browser coupon state is involved. Amazon read in a background tab (the browser's Amazon session delivers to [home ZIP] and is not a Prime account), with the all-offers panel read for other sellers. Tenergy read by curl and in a tab; Creality in a tab only. No checkout started anywhere.
 
 Things a reader should not miss:
 - Three stores charge less in the cart than on the page, with no code: Redodo ($233.99 -> $222.30), Lofree ($119.00 -> $101.15), VIVIDSTORM (72 inch $1,774.00 -> $1,383.72). ALLPOWERS does the same under a first-order label ($664.05 -> $630.85).
@@ -67,12 +67,12 @@ Things a reader should not miss:
     "In Stock",
     "FREE delivery Thursday, December 10"
    ],
-   "ships_by": "delivery Thursday, December 10 (to ZIP 98004)",
+   "ships_by": "delivery Thursday, December 10 (to [home ZIP])",
    "sold_by_amazon": false,
    "seller": "AllmaybeDirect (ships from Amazon)",
    "others_from": null,
    "usd_us_store": true,
-   "evidence": "title: \"...(8pcs 1.5V AA 4150mWh)\"; ASIN field B0CF8WTYX4; price: buy box \"One-time purchase $45.99 / $5.75 per count\"; no List Price line near the price; availability: \"In Stock\"; seller: \"Ships from Amazon / Sold by AllmaybeDirect\"; others: all-offers panel total 0 beyond the pinned offer; US: \"Deliver to ... Bellevue 98004\", prices in $.",
+   "evidence": "title: \"...(8pcs 1.5V AA 4150mWh)\"; ASIN field B0CF8WTYX4; price: buy box \"One-time purchase $45.99 / $5.75 per count\"; no List Price line near the price; availability: \"In Stock\"; seller: \"Ships from Amazon / Sold by AllmaybeDirect\"; others: all-offers panel total 0 beyond the pinned offer; US: \"Deliver to ... [home ZIP]\", prices in $.",
    "read_at": "2026-12-05T22:54Z"
   },
   {
@@ -91,12 +91,12 @@ Things a reader should not miss:
     "FREE delivery December 13 - 18",
     "Or fastest delivery December 13 - 16"
    ],
-   "ships_by": "delivery December 13 - 18 (to ZIP 98004)",
+   "ships_by": "delivery December 13 - 18 (to [home ZIP])",
    "sold_by_amazon": true,
    "seller": "Amazon.com",
    "others_from": null,
    "usd_us_store": true,
-   "evidence": "title and ASIN field B0BMWLH7X1; price: buy box \"$25.11\"; no List Price line; availability: \"Only 15 left in stock (more on the way).\"; seller: \"Shipper / Seller Amazon.com\"; others: all-offers panel total 0; US: \"Deliver to ... Bellevue 98004\".",
+   "evidence": "title and ASIN field B0BMWLH7X1; price: buy box \"$25.11\"; no List Price line; availability: \"Only 15 left in stock (more on the way).\"; seller: \"Shipper / Seller Amazon.com\"; others: all-offers panel total 0; US: \"Deliver to ... [home ZIP]\".",
    "read_at": "2026-12-05T22:55Z"
   },
   {
@@ -114,7 +114,7 @@ Things a reader should not miss:
     "In Stock",
     "FREE delivery Thursday, December 10"
    ],
-   "ships_by": "delivery Thursday, December 10 (to ZIP 98004)",
+   "ships_by": "delivery Thursday, December 10 (to [home ZIP])",
    "sold_by_amazon": false,
    "seller": "NuPhy-Store (ships from Amazon)",
    "others_from": null,
@@ -214,7 +214,7 @@ Things a reader should not miss:
     "In Stock",
     "FREE delivery Thursday, December 10"
    ],
-   "ships_by": "delivery Thursday, December 10 (to ZIP 98004)",
+   "ships_by": "delivery Thursday, December 10 (to [home ZIP])",
    "sold_by_amazon": false,
    "seller": "AnkerDirect (ships from Amazon)",
    "others_from": 39.99,
@@ -237,7 +237,7 @@ Things a reader should not miss:
     "In Stock",
     "FREE delivery Thursday, December 10"
    ],
-   "ships_by": "delivery Thursday, December 10 (to ZIP 98004)",
+   "ships_by": "delivery Thursday, December 10 (to [home ZIP])",
    "sold_by_amazon": true,
    "seller": "Amazon.com",
    "others_from": 169.99,
@@ -333,7 +333,7 @@ Things a reader should not miss:
     "FREE delivery Thursday, December 10",
     "Join Prime to get FREE delivery Tomorrow, December 6"
    ],
-   "ships_by": "delivery Thursday, December 10 at the regular price (to ZIP 98004)",
+   "ships_by": "delivery Thursday, December 10 at the regular price (to [home ZIP])",
    "sold_by_amazon": false,
    "seller": "UGREEN GROUP LIMITED (ships from Amazon)",
    "others_from": null,
@@ -534,7 +534,7 @@ Things a reader should not miss:
     "Only 12 left in stock - order soon.",
     "FREE delivery Thursday, December 10"
    ],
-   "ships_by": "delivery Thursday, December 10 (to ZIP 98004)",
+   "ships_by": "delivery Thursday, December 10 (to [home ZIP])",
    "sold_by_amazon": false,
    "seller": "8849 Mobile Phone (ships from Amazon)",
    "others_from": null,

@@ -105,7 +105,7 @@ Method: Shopify stores read by the product .js, the rendered page in a backgroun
    "seller": "Baseus Brand Store",
    "others_from": null,
    "usd_us_store": true,
-   "evidence": "one listing load succeeded at 23:55Z (four other loads hit the bot check): price '$53.95 with 40 percent savings', 'List Price: $89.99', badge 'Limited time deal'; availability 'In Stock'; 'Ships from Amazon / Sold by Baseus Brand Store'; no Prime-only price message. Not counted: 'Save 5% on 2 select item(s)', 'Free bonus item with $82.99 purchase'. others_from null = bot check: the all-offers list returned 503 / the interstitial on every try; the listing itself said 'Other sellers on Amazon New (4) from $53.95 & FREE Shipping', so other new offers exist but were not read. Browser was signed in to an Amazon account with a WA 98004 delivery address.",
+   "evidence": "one listing load succeeded at 23:55Z (four other loads hit the bot check): price '$53.95 with 40 percent savings', 'List Price: $89.99', badge 'Limited time deal'; availability 'In Stock'; 'Ships from Amazon / Sold by Baseus Brand Store'; no Prime-only price message. Not counted: 'Save 5% on 2 select item(s)', 'Free bonus item with $82.99 purchase'. others_from null = bot check: the all-offers list returned 503 / the interstitial on every try; the listing itself said 'Other sellers on Amazon New (4) from $53.95 & FREE Shipping', so other new offers exist but were not read. Browser was signed in to an Amazon account with a [home ZIP] delivery address.",
    "read_at": "2026-12-05T23:55:54Z"
   },
   {
@@ -126,7 +126,7 @@ Method: Shopify stores read by the product .js, the rendered page in a backgroun
    "seller": "Jackery Inc",
    "others_from": null,
    "usd_us_store": true,
-   "evidence": "buy box '$3,499.00', no crossed-out price shown; 'Add to cart' and 'Buy Now' present; the availability line was empty (no 'In Stock' text) and the only timing is 'FREE delivery January 7 - 11 ... Arrives after Christmas', about a month out, so ships_later rather than in_stock (not called a pre-order); 'Shipper / Seller Jackery Inc' (seller-fulfilled, not Amazon); all-offers list loaded (HTTP 200): one pinned New offer $3,499.00, ships from and sold by Jackery Inc, other-offer count 0, so others_from null. Read at 23:54Z in the one window Amazon served the page; a re-read hit the bot check. Browser was signed in to an Amazon account with a WA 98004 delivery address.",
+   "evidence": "buy box '$3,499.00', no crossed-out price shown; 'Add to cart' and 'Buy Now' present; the availability line was empty (no 'In Stock' text) and the only timing is 'FREE delivery January 7 - 11 ... Arrives after Christmas', about a month out, so ships_later rather than in_stock (not called a pre-order); 'Shipper / Seller Jackery Inc' (seller-fulfilled, not Amazon); all-offers list loaded (HTTP 200): one pinned New offer $3,499.00, ships from and sold by Jackery Inc, other-offer count 0, so others_from null. Read at 23:54Z in the one window Amazon served the page; a re-read hit the bot check. Browser was signed in to an Amazon account with a [home ZIP] delivery address.",
    "read_at": "2026-12-05T23:54:55Z"
   },
   {

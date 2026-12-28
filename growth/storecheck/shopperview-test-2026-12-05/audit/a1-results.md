@@ -2,7 +2,7 @@
 
 How read: Shopify stores by curl (`.js`, page HTML, and a cookie-less `cart/add.js` + `cart.js` to see automatic
 discounts) and rendered once in a background tab of the agent's Chrome; Amazon in background tabs only (signed-in,
-non-Prime view, "Deliver to Bellevue 98004"), plus Amazon's all-offers panel for other sellers. Every cart line I added
+non-Prime view, "Deliver to [home ZIP]"), plus Amazon's all-offers panel for other sellers. Every cart line I added
 was removed; all carts were left empty.
 
 Three things a reader should know before the per-product notes:
