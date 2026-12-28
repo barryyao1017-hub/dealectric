@@ -1,5 +1,5 @@
 {
- "seq": 60,
+ "seq": 70,
  "orders": [
   {
    "id": "O-1",
@@ -2192,6 +2192,770 @@
    "brand": "DATOUBOSS",
    "brief": "We hold DATOUBOSS on Awin (datouboss.com) but list none of its products. Look at the batteries that store sells in the US now and add the ones that honestly place.",
    "why": "inbox 2026-12-28: linked, 0 DATOUBOSS records (needs_records)",
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-61",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "travel-router",
+   "question": "Which travel router can share cruise ship Wi-Fi with my family's devices when the ship allows routers and the cabin has no Ethernet?",
+   "search_words": [
+    "best travel router cruise ship Wi-Fi share multiple devices captive portal Wi-Fi as WAN 2026 GL.iNet Beryl AX",
+    "GL.iNet Beryl AX Opal Slate AX repeater captive portal public wifi cruise router official documentation",
+    "GL.iNet Beryl AX Opal Slate AX repeater captive portal public wifi cruise official documentation"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "glinet-beryl-ax-gl-mt3000"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "glinet-beryl-ax-gl-mt3000",
+     "why": "The Beryl AX can join the ship's Wi-Fi as a repeater and create a private network for the family's devices. GL.iNet documents captive-portal Login Mode, and owners in the buyer thread report successful use on several ships. Compatibility depends on the ship and its Wi-Fi policy. https://docs.gl-inet.com/router/en/4/tutorials/connect_to_a_hotspot_with_captive_portal/"
+    },
+    {
+     "product": "GL.iNet Opal or Slate AX",
+     "why": "candidate to verify, not yet sourced: GL.iNet Opal or Slate AX (same repeater and captive-portal login mode; research which fits a cabin best)"
+    },
+    {
+     "product": "TP-Link travel router with hotspot/WISP mode",
+     "why": "candidate to verify, not yet sourced: TP-Link travel router with hotspot/WISP mode (verify captive-portal handling at TP-Link's own documentation)"
+    }
+   ],
+   "sources": [
+    "https://docs.gl-inet.com/router/en/4/tutorials/connect_to_a_hotspot_with_captive_portal/",
+    "https://www.reddit.com/r/GlInet/comments/1gw6t8r/glmt3000_on_a_cruise/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 1 exact answers (open); slots held by GL.iNet product pages, setup guides and cruise forum threads",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-which-travel-router-can-share-cruise-ship-wi-fi-",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 1,
+    "exact_pages": [
+     "reddit.com: Great for P&O Cruises single device plan"
+    ],
+    "kinds": {
+     "maker": 0.39,
+     "reference": 0.23,
+     "independent": 0.16,
+     "community": 0.14,
+     "major_pub": 0.03,
+     "other": 0.03,
+     "retailer": 0.01
+    },
+    "top": [
+     "gl-inet.com (maker)",
+     "reddit.com (community)",
+     "docs.gl-inet.com (maker)",
+     "static.tp-link.com (maker)",
+     "sciencedirect.com (reference)",
+     "static.gl-inet.com (maker)",
+     "tp-link.com (maker)",
+     "device.report (reference)"
+    ],
+    "missing": "Shoppers lack a verified cruise-specific router recommendation covering wireless uplink, captive portal login and family device sharing without Ethernet."
+   },
+   "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph.",
+   "brief": "Answer exactly: \"Which travel router can share cruise ship Wi-Fi with my family's devices when the ship allows routers and the cabin has no Ethernet?\" Real buyers ask it: https://www.reddit.com/r/GlInet/comments/1gw6t8r/glmt3000_on_a_cruise/. Put ChatGPT's own search words (best travel router cruise ship Wi-Fi share multiple devices captive portal Wi-Fi as WAN 2026 GL.iNet Beryl AX; GL.iNet Beryl AX Opal Slate AX repeater captive portal public wifi cruise router official documentation) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are GL.iNet product pages, setup guides and cruise forum threads; the one near-exact answer is a Reddit thread about a single cruise line. None gives a cruise-specific pick that covers the three things the shopper asked: joining the ship's Wi-Fi wirelessly (no Ethernet in the cabin), logging in through the captive portal, and sharing with the family's devices. The page says which router does it, the steps in order, and plainly that it works only where the cruise line allows routers and that a one-device plan is the line's rule to keep. Our pick and the fact behind it: The Beryl AX can join the ship's Wi-Fi as a repeater and create a private network for the family's devices. GL.iNet documents captive-portal Login Mode, and owners in the buyer thread report successful use on several ships. Compatibility depends on the ship and its Wi-Fi policy. https://docs.gl-inet.com/router/en/4/tutorials/connect_to_a_hotspot_with_captive_portal/ The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 1
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-62",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "3d-printer",
+   "question": "What enclosed 3D printer under $500 can I set up and print with over USB without connecting it to the internet?",
+   "search_words": [
+    "best enclosed 3D printers under $500 USB cable direct computer printing offline no internet QIDI Q1 Pro Flashforge Adventurer 5M Pro 2026",
+    "Flashforge Adventurer 5M Pro Qidi Q1 Pro Creality K1C offline first setup USB flash drive no internet account printing price",
+    "Qidi Q1 Pro Flashforge Adventurer 5M Pro Creality K1C offline initial setup USB flash drive no internet account printing price"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "qidi-q2"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "qidi-q2",
+     "why": "The $449 QIDI Q2 is enclosed and supports USB file printing. Owners in the buyer thread confirm they run it offline with files sliced on a computer and transferred by USB drive. https://us.qidi3d.com/pages/qidi-q2-faq"
+    },
+    {
+     "product": "Flashforge Adventurer 5M Pro",
+     "why": "candidate to verify, not yet sourced: Flashforge Adventurer 5M Pro (ChatGPT's own search names it; verify offline first setup and price at Flashforge)"
+    },
+    {
+     "product": "Creality K1C",
+     "why": "candidate to verify, not yet sourced: Creality K1C (verify whether first setup needs an account and its current price)"
+    }
+   ],
+   "sources": [
+    "https://us.qidi3d.com/pages/qidi-q2-faq",
+    "https://www.reddit.com/r/QidiTech3D/comments/1yj8o07/offline_printing/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Manufacturer listings, printer manuals and general hardware reviews",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-what-enclosed-3d-printer-under-500-can-i-set-up-",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.46,
+     "reference": 0.34,
+     "independent": 0.07,
+     "retailer": 0.04,
+     "major_pub": 0.04,
+     "community": 0.03,
+     "other": 0.01
+    },
+    "top": [
+     "qidi3d.com (maker)",
+     "pmc.ncbi.nlm.nih.gov (reference)",
+     "manuals.plus (reference)",
+     "flashforge.com (maker)",
+     "us.elegoo.com (maker)",
+     "us.qidi3d.com (maker)",
+     "elegoo.com (maker)",
+     "device.report (reference)"
+    ],
+    "missing": "No single result establishes a sub-$500 enclosed printer with fully offline initial setup and clearly distinguishes USB flash-drive printing from direct USB cable printing."
+   },
+   "exemplar": "cheapest-nas-for-infuse-apple-tv-4k-remux (https://dealectric.com/cheapest-nas-for-infuse-apple-tv-4k-remux): one exact use and one exact constraint, the pick named in the first sentence, the deciding figure from a named measured source. Copy the one-use, one-constraint framing.",
+   "brief": "Answer exactly: \"What enclosed 3D printer under $500 can I set up and print with over USB without connecting it to the internet?\" Real buyers ask it: https://www.reddit.com/r/QidiTech3D/comments/1yj8o07/offline_printing/. Put ChatGPT's own search words (best enclosed 3D printers under $500 USB cable direct computer printing offline no internet QIDI Q1 Pro Flashforge Adventurer 5M Pro 2026; Flashforge Adventurer 5M Pro Qidi Q1 Pro Creality K1C offline first setup USB flash drive no internet account printing price) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker listings, manuals and general reviews. No result establishes an enclosed printer under $500 with a fully offline first setup, and none separates printing from a USB flash drive from printing over a USB cable to a computer, which the shopper's words blur. The page settles both: which printers set up with no account and no network, and which USB route each really supports (say plainly if the pick prints from a USB drive and not over a cable). Our pick and the fact behind it: The $449 QIDI Q2 is enclosed and supports USB file printing. Owners in the buyer thread confirm they run it offline with files sliced on a computer and transferred by USB drive. https://us.qidi3d.com/pages/qidi-q2-faq The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on cheapest-nas-for-infuse-apple-tv-4k-remux (https://dealectric.com/cheapest-nas-for-infuse-apple-tv-4k-remux): one exact use and one exact constraint, the pick named in the first sentence, the deciding figure from a named measured source. Copy the one-use, one-constraint framing. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-63",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "3d-printer",
+   "question": "Is there an alternative to the Bambu Lab H2D that can print a flexible TPU part with PLA supports using a separate nozzle for each?",
+   "search_words": [
+    "3D printers separate nozzle TPU PLA support IDEX Prusa XL Snapmaker U1 alternatives Bambu H2D",
+    "Prusa XL TPU PLA supports separate toolhead TPU 85A Snapmaker J1S IDEX TPU PLA support Flashforge Creator 4",
+    "3d printer TPU PLA supports separate toolheads Snapmaker U1 Prusa XL TPU PLA support IDEX tested"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "qidi-q3d-combo"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "qidi-q3d-combo",
+     "why": "QIDI lists TPU on the Q3D Combo's direct-drive main hotend and standard PLA on its independently heated auxiliary hotend. The two-nozzle build area is 240 × 260 × 255 mm. The Combo is a $679 US preorder, and the material pairing is supported by QIDI's specifications. https://us.qidi3d.com/products/q3d"
+    },
+    {
+     "product": "Snapmaker U1",
+     "why": "candidate to verify, not yet sourced: Snapmaker U1 (toolchanger; ChatGPT's search names it; verify TPU plus PLA support printing at Snapmaker)"
+    },
+    {
+     "product": "Prusa XL",
+     "why": "candidate to verify, not yet sourced: Prusa XL (toolchanger; verify TPU hardness limits at Prusa)"
+    }
+   ],
+   "sources": [
+    "https://us.qidi3d.com/products/q3d",
+    "https://www.reddit.com/r/BambuLab/comments/1nh0n8z/possible_to_print_in_tpu_via_right_nozzle_and_pla/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Snapmaker product pages, toolchanger specifications and multimaterial roundups",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-is-there-an-alternative-to-the-bambu-lab-h2d-tha",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.53,
+     "reference": 0.24,
+     "community": 0.08,
+     "independent": 0.07,
+     "major_pub": 0.06,
+     "other": 0.02,
+     "retailer": 0.02
+    },
+    "top": [
+     "pmc.ncbi.nlm.nih.gov (reference)",
+     "help.prusa3d.com (maker)",
+     "snapmaker.com (maker)",
+     "us.snapmaker.com (maker)",
+     "wiki.snapmaker.com (maker)",
+     "flashforge.com (maker)",
+     "prusa3d.com (maker)",
+     "tomshardware.com (major_pub)"
+    ],
+    "missing": "Shoppers lack a demonstrated H2D alternative printing a flexible TPU part with removable PLA supports through separate nozzles, including compatible TPU hardness and slicer settings."
+   },
+   "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph.",
+   "brief": "Answer exactly: \"Is there an alternative to the Bambu Lab H2D that can print a flexible TPU part with PLA supports using a separate nozzle for each?\" Real buyers ask it: https://www.reddit.com/r/BambuLab/comments/1nh0n8z/possible_to_print_in_tpu_via_right_nozzle_and_pla/. Put ChatGPT's own search words (3D printers separate nozzle TPU PLA support IDEX Prusa XL Snapmaker U1 alternatives Bambu H2D; Prusa XL TPU PLA supports separate toolhead TPU 85A Snapmaker J1S IDEX TPU PLA support Flashforge Creator 4) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are Snapmaker product pages, toolchanger specifications and multi-material roundups. None shows an H2D alternative printing a flexible TPU part with PLA supports from separate nozzles, with the TPU hardness each nozzle takes and the slicer setting that assigns supports to the second nozzle. The page gives that per printer, from the makers' own material tables. The Q3D Combo is a pre-order: state its ship date as the store shows it. Our pick and the fact behind it: QIDI lists TPU on the Q3D Combo's direct-drive main hotend and standard PLA on its independently heated auxiliary hotend. The two-nozzle build area is 240 × 260 × 255 mm. The Combo is a $679 US preorder, and the material pairing is supported by QIDI's specifications. https://us.qidi3d.com/products/q3d The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-64",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "pet-camera",
+   "question": "What pet camera robot can follow my cat around the room on its own while I'm away?",
+   "search_words": [
+    "best autonomous pet camera robot follows pets around home cat tracking self-driving 2026 reviews features limitations",
+    "pet camera robot autonomous follow cat EBO Air 2 ROLA PetPal automatic pet tracking follow robot",
+    "autonomous pet camera robot automatically follows cat Enabot EBO Air 2 Plus ROLA Mini pet tracking automatic follow"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "enabot-ebo-air-2-plus"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "enabot-ebo-air-2-plus",
+     "why": "Enabot's EBO Air 2 Plus uses visual recognition to track a pet and drive behind it. That makes it a match for a shopper who wants the camera itself to move with the cat. Owner reports indicate that furniture and other obstacles can interrupt tracking. https://www.enabot.com/home-robot/ebo-air-2-plus"
+    },
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "candidate to verify, not yet sourced: Enabot ROLA PetPal (ChatGPT's search names it; verify whether it drives after the pet or only turns the camera)"
+    },
+    {
+     "product": "Enabot EBO Air 2S or EBO SE",
+     "why": "candidate to verify, not yet sourced: Enabot EBO Air 2S or EBO SE (verify which of the line has auto-follow and which is remote-drive only)"
+    }
+   ],
+   "sources": [
+    "https://www.enabot.com/home-robot/ebo-air-2-plus",
+    "https://www.reddit.com/r/smarthome/comments/1u3icre/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Enabot store listings, general pet camera roundups and robot reviews",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-what-pet-camera-robot-can-follow-my-cat-around-t",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.39,
+     "reference": 0.33,
+     "major_pub": 0.13,
+     "independent": 0.06,
+     "retailer": 0.06,
+     "other": 0.02,
+     "community": 0.01
+    },
+    "top": [
+     "pmc.ncbi.nlm.nih.gov (reference)",
+     "store.enabot.com (maker)",
+     "enabot.com (maker)",
+     "petlibro.com (maker)",
+     "digitalcameraworld.com (major_pub)",
+     "moorebot.com (maker)",
+     "chewy.com (retailer)",
+     "frontiersin.org (reference)"
+    ],
+    "missing": "Shoppers lack verified evidence that a mobile camera robot can physically follow a moving cat around a room without human steering while the owner is away."
+   },
+   "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph.",
+   "brief": "Answer exactly: \"What pet camera robot can follow my cat around the room on its own while I'm away?\" Real buyers ask it: https://www.reddit.com/r/smarthome/comments/1u3icre/. Put ChatGPT's own search words (best autonomous pet camera robot follows pets around home cat tracking self-driving 2026 reviews features limitations; pet camera robot autonomous follow cat EBO Air 2 ROLA PetPal automatic pet tracking follow robot) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are Enabot store listings, general pet-camera roundups and robot reviews. None gives evidence that a camera robot physically follows a moving cat with nobody steering while the owner is away. The page separates the three things sold as 'tracking' (the lens turning, the robot driving after the pet, the owner driving it from the app), says which models do which from the maker's own feature pages, and states the limits owners report (furniture, thresholds, losing the cat). Our pick and the fact behind it: Enabot's EBO Air 2 Plus uses visual recognition to track a pet and drive behind it. That makes it a match for a shopper who wants the camera itself to move with the cat. Owner reports indicate that furniture and other obstacles can interrupt tracking. https://www.enabot.com/home-robot/ebo-air-2-plus The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-65",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "3d-scanner",
+   "question": "What 3D scanner under $300 can capture the shape of a car door panel so I can design a speaker pod that fits?",
+   "search_words": [
+    "best 3D scanner under $300 2026 Creality Ferret 3DMakerpro Seal Lite Revopoint Inspire car interior panel scanning",
+    "Creality Ferret SE Revopoint Inspire 3DMakerpro Moose Lite car interior door panel scanner price under 300 2026",
+    "best 3D scanner under $300 scan car interior door panel automotive reverse engineering accuracy 2026"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "3dmakerpro-moose-lite-3d-scanner"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "3dmakerpro-moose-lite-3d-scanner",
+     "why": "The Moose Lite Standard costs $239, captures a 200 × 100 mm area per frame, and is rated for objects up to 1,500 mm across multiple passes. That makes it a budget fit for capturing the mounting contour as a CAD reference. Black or glossy trim may need scan spray. https://store.3dmakerpro.com/products/moose-lite"
+    },
+    {
+     "product": "Creality CR-Scan Ferret SE",
+     "why": "candidate to verify, not yet sourced: Creality CR-Scan Ferret SE (ChatGPT's search names it; verify price and single-frame area)"
+    },
+    {
+     "product": "Revopoint Inspire",
+     "why": "candidate to verify, not yet sourced: Revopoint Inspire (verify current price is under $300 and its range for a door-sized part)"
+    }
+   ],
+   "sources": [
+    "https://store.3dmakerpro.com/products/moose-lite",
+    "https://www.reddit.com/r/3DScanning/comments/1pbscnl/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Budget scanner roundups, manufacturer specifications and automotive scanning guides",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-what-3d-scanner-under-300-can-capture-the-shape-",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.36,
+     "reference": 0.27,
+     "independent": 0.18,
+     "retailer": 0.12,
+     "community": 0.04,
+     "major_pub": 0.02,
+     "other": 0.01
+    },
+    "top": [
+     "store.3dmakerpro.com (maker)",
+     "pmc.ncbi.nlm.nih.gov (reference)",
+     "beamandscan.com (independent)",
+     "eu.store.3dmakerpro.com (maker)",
+     "theprinterreview.com (independent)",
+     "bhphotovideo.com (retailer)",
+     "reddit.com (community)",
+     "3djake.com (retailer)"
+    ],
+    "missing": "A demonstrated scan with a scanner under $300 could show whether it captures a dark curved door panel accurately enough to design and fit a speaker pod."
+   },
+   "exemplar": "cheapest-nas-for-infuse-apple-tv-4k-remux (https://dealectric.com/cheapest-nas-for-infuse-apple-tv-4k-remux): one exact use and one exact constraint, the pick named in the first sentence, the deciding figure from a named measured source. Copy the one-use, one-constraint framing.",
+   "brief": "Answer exactly: \"What 3D scanner under $300 can capture the shape of a car door panel so I can design a speaker pod that fits?\" Real buyers ask it: https://www.reddit.com/r/3DScanning/comments/1pbscnl/. Put ChatGPT's own search words (best 3D scanner under $300 2026 Creality Ferret 3DMakerpro Seal Lite Revopoint Inspire car interior panel scanning; Creality Ferret SE Revopoint Inspire 3DMakerpro Moose Lite car interior door panel scanner price under 300 2026) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are budget-scanner roundups, maker specifications and automotive scanning guides. None says whether a scanner under $300 captures a dark, curved door panel well enough to design a speaker pod that fits. The page works it from the makers' numbers: frame area and maximum object size against a door panel's size, stated accuracy against the fit a pod needs, and what dark or glossy trim needs (scan spray, markers), with a real owner scan linked if research finds one. Our pick and the fact behind it: The Moose Lite Standard costs $239, captures a 200 × 100 mm area per frame, and is rated for objects up to 1,500 mm across multiple passes. That makes it a budget fit for capturing the mounting contour as a CAD reference. Black or glossy trim may need scan spray. https://store.3dmakerpro.com/products/moose-lite The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on cheapest-nas-for-infuse-apple-tv-4k-remux (https://dealectric.com/cheapest-nas-for-infuse-apple-tv-4k-remux): one exact use and one exact constraint, the pick named in the first sentence, the deciding figure from a named measured source. Copy the one-use, one-constraint framing. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-66",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "solar-kit",
+   "question": "What 3 kWh solar generator kit can I take camping if 60 pounds is the most I can lift at once?",
+   "search_words": [
+    "best 3000Wh portable power stations weight under 60 pounds 2026 camping solar generator",
+    "3 kWh portable solar generator camping Jackery 3000 v2 weight 59.5 pounds EcoFlow Delta 3 Max Plus weight solar kit",
+    "best 3000Wh portable power stations weight capacity solar generator kits 2026 camping specifications reviews"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "bluetti-elite-300-2x200w-solar-kit"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "bluetti-elite-300-2x200w-solar-kit",
+     "why": "The Elite 300 has 3,014 Wh of rated storage and weighs 57.98 lb. Each included 200 W panel weighs 17.15 lb and can be carried separately. The 60 lb limit applies to each lift. BLUETTI listed the kit for dispatch starting in early February 2027."
+    },
+    {
+     "product": "Jackery HomePower 3000 / Explorer 3000 v2",
+     "why": "candidate to verify, not yet sourced: Jackery HomePower 3000 / Explorer 3000 v2 (ChatGPT's search quotes 59.5 lb; verify at Jackery and whether a solar kit is sold with it)"
+    },
+    {
+     "product": "EcoFlow Delta 3 Max Plus",
+     "why": "candidate to verify, not yet sourced: EcoFlow Delta 3 Max Plus (verify weight and capacity; it may fail the 60 lb limit or the 3 kWh size)"
+    }
+   ],
+   "sources": [
+    "https://www.reddit.com/r/Portable_PowerStation/comments/1y9j8ys/help_with_deciding_on_a_power_station/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Weight and capacity roundups, maker specifications and retailer listings",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-what-3-kwh-solar-generator-kit-can-i-take-campin",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.28,
+     "reference": 0.27,
+     "independent": 0.2,
+     "major_pub": 0.16,
+     "retailer": 0.07,
+     "other": 0.02
+    },
+    "top": [
+     "us.ecoflow.com (maker)",
+     "s3.amazonaws.com (reference)",
+     "goodhousekeeping.com (major_pub)",
+     "sciencedirect.com (reference)",
+     "images.thdstatic.com (reference)",
+     "pmc.ncbi.nlm.nih.gov (reference)",
+     "jackery.com (maker)",
+     "homepowerup.com (independent)"
+    ],
+    "missing": "A verified 3 kWh camping kit with individual component weights showing that no single lift exceeds 60 pounds."
+   },
+   "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+   "brief": "Answer exactly: \"What 3 kWh solar generator kit can I take camping if 60 pounds is the most I can lift at once?\" Real buyers ask it: https://www.reddit.com/r/Portable_PowerStation/comments/1y9j8ys/help_with_deciding_on_a_power_station/. Put ChatGPT's own search words (best 3000Wh portable power stations weight under 60 pounds 2026 camping solar generator; 3 kWh portable solar generator camping Jackery 3000 v2 weight 59.5 pounds EcoFlow Delta 3 Max Plus weight solar kit) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are weight-and-capacity roundups, maker specifications and retailer listings. None lists a 3 kWh kit piece by piece to show that no single lift passes 60 lb. The page is that table: station weight and each panel's weight from the makers' specifications, the heaviest single lift per kit, and which 3 kWh stations fail the limit. The BLUETTI kit is a pre-order: state its ship date as the store shows it, and name what ships now. Our pick and the fact behind it: The Elite 300 has 3,014 Wh of rated storage and weighs 57.98 lb. Each included 200 W panel weighs 17.15 lb and can be carried separately. The 60 lb limit applies to each lift. BLUETTI listed the kit for dispatch starting in early February 2027. The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-67",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "power-station",
+   "question": "Is there a small power station that lets me force USB-C to charge my power bank instead of pulling power from it?",
+   "search_words": [
+    "small portable power station dedicated USB-C PD output charge USB-C power bank direction bidirectional port source output",
+    "small portable power station USB C output only 100W EcoFlow River 2 Jackery Explorer 100 Plus Anker C300 DC USB C output only",
+    "compact power station USB-C port input output charge another power bank USB-C direction control role swap"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "bluetti-elite-30-mini"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "bluetti-elite-30-mini",
+     "why": "At 7.28 lb, the Elite 30 mini is small enough to carry, and its US manual documents an Output Only mode on both 140 W USB-C connections. An owner reports using that setting to fix charging in the wrong direction with a small power bank. https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/21dab9c4-799a-49ca-ac85-2d5df79a652f.pdf#page=17"
+    },
+    {
+     "product": "Another small station whose manual documents a USB-C output-only or direction setting",
+     "why": "candidate to verify, not yet sourced: Another small station whose manual documents a USB-C output-only or direction setting (research: EcoFlow River 3, Anker SOLIX C300; verify in each manual)"
+    },
+    {
+     "product": "A station with a dedicated output-only USB-C port",
+     "why": "candidate to verify, not yet sourced: A station with a dedicated output-only USB-C port (verify at the maker's port table)"
+    }
+   ],
+   "sources": [
+    "https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/21dab9c4-799a-49ca-ac85-2d5df79a652f.pdf#page=17",
+    "https://www.reddit.com/r/bluetti/comments/1xxuo8a/elite_30_mini_really_cool_feature/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Reddit troubleshooting threads, maker listings and product manuals",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-is-there-a-small-power-station-that-lets-me-forc",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.46,
+     "reference": 0.42,
+     "community": 0.04,
+     "retailer": 0.04,
+     "independent": 0.02,
+     "other": 0.01,
+     "major_pub": 0.01
+    },
+    "top": [
+     "manuals.plus (reference)",
+     "ankersolix.com (maker)",
+     "jackery.com (maker)",
+     "s3.amazonaws.com (reference)",
+     "us.ecoflow.com (maker)",
+     "reddit.com (community)",
+     "device.report (reference)",
+     "omnicharge.co (maker)"
+    ],
+    "missing": "A confirmed compact power station with an output-only USB-C port or manual direction control and instructions for charging a power bank."
+   },
+   "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph.",
+   "brief": "Answer exactly: \"Is there a small power station that lets me force USB-C to charge my power bank instead of pulling power from it?\" Real buyers ask it: https://www.reddit.com/r/bluetti/comments/1xxuo8a/elite_30_mini_really_cool_feature/. Put ChatGPT's own search words (small portable power station dedicated USB-C PD output charge USB-C power bank direction bidirectional port source output; small portable power station USB C output only 100W EcoFlow River 2 Jackery Explorer 100 Plus Anker C300 DC USB C output only) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are Reddit troubleshooting threads, maker listings and manuals. None confirms a compact station with an output-only USB-C setting and tells the shopper how to turn it on. The page names the station, quotes the manual page for the setting, gives the steps, and says which popular small stations have no such control (their USB-C ports negotiate direction by themselves), each from its own manual. Our pick and the fact behind it: At 7.28 lb, the Elite 30 mini is small enough to carry, and its US manual documents an Output Only mode on both 140 W USB-C connections. An owner reports using that setting to fix charging in the wrong direction with a small power bank. https://s4.bluettipower.com/bluetti_lgf/cms/2026/10/21dab9c4-799a-49ca-ac85-2d5df79a652f.pdf#page=17 The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-68",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "solar-kit",
+   "question": "What 1 kWh solar generator kit comes with a flexible 200-watt panel for a camper roof?",
+   "search_words": [
+    "\"1kWh\" \"200W flexible\" solar generator kit camper roof 2026",
+    "solar generator kit 1 kWh 200W flexible solar panel camper roof bundle EcoFlow Bluetti",
+    "\"1kWh\" solar generator kit \"200W\" flexible solar panel camper"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "allpowers-p1800-sf200-solar-kit"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "allpowers-p1800-sf200-solar-kit",
+     "why": "The $638 P1800 bundle pairs a 1,024 Wh station with the SF200, an explicitly flexible 200 W ETFE panel. The panel includes a solar-to-XT60 cable. Roof mounting still depends on the camper and the panel's mounting requirements. The kit was listed for dispatch from January 11, 2027. https://iallpowers.com/products/allpowers-sf200-flexible-solar-panel-200w"
+    },
+    {
+     "product": "A 1 kWh station sold with a flexible panel by BLUETTI or EcoFlow",
+     "why": "candidate to verify, not yet sourced: A 1 kWh station sold with a flexible panel by BLUETTI or EcoFlow (verify a real bundle exists; most bundles use folding panels)"
+    },
+    {
+     "product": "A 1 kWh station plus a separately bought 200 W flexible panel with a matching connector",
+     "why": "candidate to verify, not yet sourced: A 1 kWh station plus a separately bought 200 W flexible panel with a matching connector (name it only as the fallback, with the connector)"
+    }
+   ],
+   "sources": [
+    "https://iallpowers.com/products/allpowers-sf200-flexible-solar-panel-200w",
+    "https://www.reddit.com/r/CamperVans/comments/1dth4ih/flexible_or_rigid_solar_panels/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Maker bundles at other capacities and RV solar retailer listings",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-what-1-kwh-solar-generator-kit-comes-with-a-flex",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.57,
+     "retailer": 0.18,
+     "reference": 0.14,
+     "independent": 0.06,
+     "major_pub": 0.01,
+     "community": 0.01,
+     "other": 0.01
+    },
+    "top": [
+     "iallpowers.com (maker)",
+     "shopsolarkits.com (retailer)",
+     "jackery.com (maker)",
+     "uk.iallpowers.com (maker)",
+     "s3.amazonaws.com (reference)",
+     "renogy.com (maker)",
+     "geyoto.com (maker)",
+     "sciencedirect.com (reference)"
+    ],
+    "missing": "A confirmed 1 kWh generator bundle that includes a genuinely flexible 200W panel suitable for mounting on a camper roof."
+   },
+   "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+   "brief": "Answer exactly: \"What 1 kWh solar generator kit comes with a flexible 200-watt panel for a camper roof?\" Real buyers ask it: https://www.reddit.com/r/CamperVans/comments/1dth4ih/flexible_or_rigid_solar_panels/. Put ChatGPT's own search words (\"1kWh\" \"200W flexible\" solar generator kit camper roof 2026; solar generator kit 1 kWh 200W flexible solar panel camper roof bundle EcoFlow Bluetti) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker bundles at other capacities and RV solar retailers. None confirms a 1 kWh bundle that includes a genuinely flexible 200 W panel for a camper roof. The page confirms it from the maker's bundle and panel pages (panel type, weight, bend limit, connector and the cable in the box), and says what roof mounting still needs. The kit is a pre-order: state its ship date as the store shows it. Our pick and the fact behind it: The $638 P1800 bundle pairs a 1,024 Wh station with the SF200, an explicitly flexible 200 W ETFE panel. The panel includes a solar-to-XT60 cable. Roof mounting still depends on the camper and the panel's mounting requirements. The kit was listed for dispatch from January 11, 2027. https://iallpowers.com/products/allpowers-sf200-flexible-solar-panel-200w The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-69",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "solar-kit",
+   "question": "Can a roughly 2 kWh solar generator kit get from half full to full in one sunny afternoon with just its included 400-watt panel?",
+   "search_words": [
+    "400 watt solar panel real world output peak sun hours solar generator charging losses estimate",
+    "400 watt solar panel portable power station actual output 300 watts charging losses 2000Wh solar charging EcoFlow Jackery",
+    "400 watt solar panel real world output peak sun hours solar charging battery losses NREL PVWatts"
+   ],
+   "ptype": "shape",
+   "ours": [
+    "allpowers-r2500-v2-sp037-solar-kit"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "allpowers-r2500-v2-sp037-solar-kit",
+     "why": "The $1,018 R2500 V2 kit needs to put back about 960 Wh from half charge. At the SP037 manual's 260–320 W normal-sun output, that takes about 3–4 hours before charging losses. Budget about 4–5 hours of strong sun with the station's loads off. The included panel was listed to dispatch from December 31, 2026."
+    },
+    {
+     "product": "EcoFlow Delta 3 Max or Delta 2 Max with a 400 W panel",
+     "why": "candidate to verify, not yet sourced: EcoFlow Delta 3 Max or Delta 2 Max with a 400 W panel (verify solar input limit and the panel's stated real output)"
+    },
+    {
+     "product": "Jackery Explorer 2000 v2 or Anker SOLIX kit with 400 W of panels",
+     "why": "candidate to verify, not yet sourced: Jackery Explorer 2000 v2 or Anker SOLIX kit with 400 W of panels (verify the same)"
+    }
+   ],
+   "sources": [
+    "https://www.reddit.com/r/AnkerSOLIXCommunity/comments/1xtm99n/s2000_with_either_200w_or_400w_panel/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Manufacturer solar output guides and panel manuals",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-can-a-roughly-2-kwh-solar-generator-kit-get-from",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "reference": 0.4,
+     "maker": 0.35,
+     "independent": 0.14,
+     "other": 0.04,
+     "retailer": 0.04,
+     "major_pub": 0.02
+    },
+    "top": [
+     "ecoflow.com (maker)",
+     "sciencedirect.com (reference)",
+     "pmc.ncbi.nlm.nih.gov (reference)",
+     "mdpi.com (reference)",
+     "scispace.com (reference)",
+     "bluettipower.com (maker)",
+     "jackery.com (maker)",
+     "powerbencher.com (independent)"
+    ],
+    "missing": "Shoppers need a real-world 50% to 100% charging test for a roughly 2 kWh kit using only its included 400W panel during one sunny afternoon."
+   },
+   "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+   "brief": "Answer exactly: \"Can a roughly 2 kWh solar generator kit get from half full to full in one sunny afternoon with just its included 400-watt panel?\" Real buyers ask it: https://www.reddit.com/r/AnkerSOLIXCommunity/comments/1xtm99n/s2000_with_either_200w_or_400w_panel/. Put ChatGPT's own search words (400 watt solar panel real world output peak sun hours solar generator charging losses estimate; 400 watt solar panel portable power station actual output 300 watts charging losses 2000Wh solar charging EcoFlow Jackery) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are makers' solar-output guides and panel manuals. None works the shopper's case: half to full on a roughly 2 kWh kit with only its included 400 W panel in one sunny afternoon. The honest answer is close to 'only just, on a long clear afternoon': about 1 kWh to put back, 260 to 320 W of real output per the panel's manual, so 3 to 4 hours before losses and 4 to 5 with them. Lead with that, show the math per kit from each maker's numbers, and say what shortens it (tilt, loads off, a second panel). Our pick and the fact behind it: The $1,018 R2500 V2 kit needs to put back about 960 Wh from half charge. At the SP037 manual's 260–320 W normal-sun output, that takes about 3–4 hours before charging losses. Budget about 4–5 hours of strong sun with the station's loads off. The included panel was listed to dispatch from December 31, 2026. The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "shape": {
+    "name": "worked-answer",
+    "brief": "A 'can X do Y in time Z' question answered in the first sentence with a worked figure (energy needed, real panel output from the manual, hours), then the kits it applies to. One table of the math per kit, no ranking for its own sake."
+   },
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
+   "status": "open",
+   "result": {}
+  },
+  {
+   "id": "O-70",
+   "day": "2026-12-28",
+   "kind": "search",
+   "mode": "exploit",
+   "experiment": "H-14",
+   "cluster": "power-station",
+   "question": "What 2 kWh power station can I recharge from empty in under two hours on a gas generator at camp?",
+   "search_words": [
+    "2026 portable power station 2kWh AC charging time 0-100% generator input watts EcoFlow Delta 2 Max Bluetti AC200L Anker Solix F2000 Jackery 2000 v2",
+    "2 kWh power station 0 100 AC charging time EcoFlow Delta 3 Max Jackery 2000 v2 Anker C2000 Bluetti Elite 200 V2 generator",
+    "best 2kWh portable power stations AC charging time full recharge under 2 hours gas generator 2026"
+   ],
+   "ptype": "finder",
+   "ours": [
+    "anker-solix-c2000-gen-2",
+    "bluetti-elite-200-v2"
+   ],
+   "ours_rank": 1,
+   "top3": [
+    {
+     "product": "anker-solix-c2000-gen-2",
+     "why": "Anker reports a full generator recharge in 88 minutes at 1,800 W. BLUETTI rates the Elite 200 V2 at about 84 minutes on Turbo AC at 77°F and specifies a compatible pure-sine generator for generator charging. [Anker recharge tests](https://www.ankersolix.com/products/c2000-gen2) [BLUETTI manual](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf#page=12)"
+    },
+    {
+     "product": "bluetti-elite-200-v2",
+     "why": "Anker reports a full generator recharge in 88 minutes at 1,800 W. BLUETTI rates the Elite 200 V2 at about 84 minutes on Turbo AC at 77°F and specifies a compatible pure-sine generator for generator charging. [Anker recharge tests](https://www.ankersolix.com/products/c2000-gen2) [BLUETTI manual](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf#page=12)"
+    },
+    {
+     "product": "EcoFlow Delta 3 Max",
+     "why": "candidate to verify, not yet sourced: EcoFlow Delta 3 Max (ChatGPT's search names it; verify its 0 to 100% AC time and input watts)"
+    }
+   ],
+   "sources": [
+    "https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf#page=12",
+    "https://www.ankersolix.com/products/c2000-gen2",
+    "https://www.reddit.com/r/Generator/comments/1xxmmta/anyone_running_a_generator_battery_station_hybrid/"
+   ],
+   "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Manufacturer product pages, charging manuals and general power station comparisons",
+   "evidence": {
+    "batch": "2026-12-27",
+    "qid": "h-14-what-2-kwh-power-station-can-i-recharge-from-emp",
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0,
+    "exact_pages": [],
+    "kinds": {
+     "maker": 0.49,
+     "reference": 0.3,
+     "independent": 0.11,
+     "retailer": 0.06,
+     "community": 0.02,
+     "other": 0.01,
+     "major_pub": 0.01
+    },
+    "top": [
+     "us.ecoflow.com (maker)",
+     "jackery.com (maker)",
+     "ankersolix.com (maker)",
+     "s3.amazonaws.com (reference)",
+     "us.growattstore.com (maker)",
+     "mdpi.com (reference)",
+     "nyc.gov (reference)",
+     "s4.bluettipower.com (maker)"
+    ],
+    "missing": "Shoppers need verified 0–100% gas-generator recharge times under two hours for specific 2 kWh stations, alongside the minimum continuous generator wattage each requires."
+   },
+   "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+   "brief": "Answer exactly: \"What 2 kWh power station can I recharge from empty in under two hours on a gas generator at camp?\" Real buyers ask it: https://www.reddit.com/r/Generator/comments/1xxmmta/anyone_running_a_generator_battery_station_hybrid/. Put ChatGPT's own search words (2026 portable power station 2kWh AC charging time 0-100% generator input watts EcoFlow Delta 2 Max Bluetti AC200L Anker Solix F2000 Jackery 2000 v2; 2 kWh power station 0 100 AC charging time EcoFlow Delta 3 Max Jackery 2000 v2 Anker C2000 Bluetti Elite 200 V2 generator) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker product pages, charging manuals and general comparisons. None gives 0 to 100% recharge times on a gas generator under two hours per 2 kWh station together with the continuous generator wattage each needs. The page is that table from the makers' own figures: AC input watts, full-charge time, the smallest generator that holds that input (with the pure-sine requirement where the manual states one), and how to turn the input down for a smaller generator. Our pick and the fact behind it: Anker reports a full generator recharge in 88 minutes at 1,800 W. BLUETTI rates the Elite 200 V2 at about 84 minutes on Turbo AC at 77°F and specifies a compatible pure-sine generator for generator charging. [Anker recharge tests](https://www.ankersolix.com/products/c2000-gen2) [BLUETTI manual](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/11/Elite%C2%A0200%C2%A0V2%C2%A0User%20Manual%20US%20EN-1731482812892-8cac.pdf#page=12) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim.",
+   "hypothesis": "H-14",
+   "data": {
+    "chats": 4,
+    "ours_in": 0,
+    "exact": 0
+   },
    "status": "open",
    "result": {}
   }
