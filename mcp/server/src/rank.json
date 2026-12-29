@@ -1,0 +1,764 @@
+{
+ "_about": "What the ranking looks at per category. size: facts that only need to cover the need (extra counts little). default: used when the shopper names no priority. known: brands shoppers ask about, so an answer always says where they landed. assume: what a plain request means unless the shopper says otherwise; the answer states it. family: facts that make two listings the same product for the picks. version: what makes two versions of one model comparable. baseline: features whose clear absence counts heavily against a pick. hear: what plain words in the request ask for when no requirement was passed for that fact; shown as a requirement, and dropped (and said so) when nothing would fit.",
+ "power-station": {
+  "version": [
+   "capacity_wh"
+  ],
+  "size": [
+   "capacity_wh",
+   "watts"
+  ],
+  "default": [
+   "capacity_wh",
+   "lifepo4",
+   "weight_lb",
+   "watts"
+  ],
+  "known": [
+   "Jackery",
+   "EcoFlow",
+   "Anker SOLIX",
+   "BLUETTI",
+   "DJI",
+   "Goal Zero"
+  ],
+  "assume": [
+   {
+    "fact": "watts",
+    "min": 1,
+    "say": "it needs AC outlets"
+   }
+  ],
+  "hear": [
+   {
+    "when": "(?<![\\d.,])(\\d{1,2},\\d{3}|\\d{3,5}|\\d{1,2}(\\.\\d+)? ?k) ?-?wh\\b",
+    "fact": "capacity_wh",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "(?<!\\b(solar|panels?|input|charg\\w*|recharg\\w*|surge|peak|start\\w*)\\b[^,.;]{0,16})(?<![\\d.,])(\\d{1,2},\\d{3}|\\d{3,5}|\\d(\\.\\d+)? ?k) ?-?w(atts?)?\\b(?! ?-?(of )?(\\w+ )?(solar|pv|panels?|h\\b|hours?|input|surge|peak|start\\w*|or faster))",
+    "fact": "watts",
+    "min": "$",
+    "times": 0.95,
+    "cap": false
+   },
+   {
+    "when": "(?<![\\d.,])(\\d{1,2},\\d{3}|\\d{3,5}|\\d(\\.\\d+)? ?k) ?-?w(atts?)?\\b(?= ?-?(of )?(surge|peak|start\\w*))|\\b(surge|peak|starting)( power| watts| load| draw)?( of| at| is|:)? (\\d{1,2},\\d{3}|\\d{3,5}) ?-?w(atts?)?\\b",
+    "fact": "surge_w",
+    "min": "$",
+    "times": 0.95,
+    "cap": false
+   },
+   {
+    "when": "(?<![\\d.])\\d+(\\.\\d+)? ?-?(lbs?|pounds?)\\b",
+    "fact": "weight_lb",
+    "max": "$",
+    "limit": true
+   },
+   {
+    "when": "240 ?v|(?<!\\b(hair|blow|boot|food|gas|propane|filament|shoe|glove|pet|nail|herb|dog|grooming|fur|hand)[ -])\\bdryer\\b(?! ?-?(vent|fan|sheet|hose|lint|box))|(?<!\\b(live|bait)[ -]?)well pump|split.?phase",
+    "fact": "v240",
+    "is": true
+   },
+   {
+    "when": "\\b(expand|add (more|another|extra) batter)",
+    "fact": "expandable",
+    "is": true
+   },
+   {
+    "when": "tt-?30|\\b(30|50) ?-?a(mps?)?\\b|\\b14-?50\\b|\\bshore power\\b",
+    "fact": "rv30",
+    "is": true,
+    "with": "\\b(rv|camper|motorhome|trailer|tt-?30)\\b"
+   },
+   {
+    "when": "charg\\w*\\b.{0,30}\\b(below|under|in) (32|freez\\w*|sub.?zero)|below.freezing charg|sub.?zero charg",
+    "fact": "charge_min_f",
+    "max": 31
+   }
+  ]
+ },
+ "solar-kit": {
+  "version": [
+   "capacity_wh",
+   "panel_w"
+  ],
+  "size": [
+   "capacity_wh",
+   "panel_w",
+   "watts"
+  ],
+  "default": [
+   "capacity_wh",
+   "panel_w",
+   "lifepo4",
+   "watts"
+  ],
+  "known": [
+   "Jackery",
+   "EcoFlow",
+   "Anker SOLIX",
+   "BLUETTI",
+   "Goal Zero"
+  ],
+  "family": [
+   "capacity_wh",
+   "watts"
+  ],
+  "assume": [
+   {
+    "fact": "capacity_wh",
+    "min": 1,
+    "say": "a kit with a battery",
+    "unless": "\\bjust (the |some |a )?(solar )?panels?\\b|\\b(solar )?panels? only\\b|\\bonly (the |some |a )?(solar )?panels?\\b|\\bwithout (a |the |any )?battery\\b|\\balready (have|own|got) (a|an|the|my) ([\\w-]+ ){0,3}(battery|power station)\\b"
+   },
+   {
+    "fact": "panel_w",
+    "min": 1,
+    "say": "solar panels in the box"
+   },
+   {
+    "fact": "install",
+    "isnt": true,
+    "say": "a kit you plug in, with nothing to mount or wire",
+    "unless": "off.?grid|cabin|\\bshed|homestead|install|\\bbarn|\\bwir(e|ed|ing)|\\broof|ranch|\\bfarm|(?<!\\b(live|bait)[ -]?)well pump|whole.?(home|house)|\\bmount|\\brv\\b.{0,30}\\b(build|install|system|kit)|\\bmotorhome|camper ?van"
+   },
+   {
+    "fact": "watts",
+    "min": 1,
+    "say": "it needs AC outlets",
+    "unless": "\\bjust (the |some |a )?(solar )?panels?\\b|\\b(solar )?panels? only\\b|\\bonly (the |some |a )?(solar )?panels?\\b|\\bwithout (a |the |any )?battery\\b|\\balready (have|own|got) (a|an|the|my) ([\\w-]+ ){0,3}(battery|power station)\\b|\\b(usb|dc|12 ?v(olts?)?)[- ]only\\b|\\bonly (usb|dc|12 ?v)\\b"
+   }
+  ],
+  "hear": [
+   {
+    "when": "\\bjust (the |some |a )?(solar )?panels?\\b|\\b(solar )?panels? only\\b|\\bonly (the |some |a )?(solar )?panels?\\b|\\bwithout (a |the |any )?battery\\b|\\balready (have|own|got) (a|an|the|my) ([\\w-]+ ){0,3}(battery|power station)\\b",
+    "fact": "capacity_wh",
+    "none": true
+   },
+   {
+    "when": "(?<![\\d.,])(\\d{1,2},\\d{3}|\\d{3,5}|\\d{1,2}(\\.\\d+)? ?k) ?-?wh\\b",
+    "fact": "capacity_wh",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "(?<![\\d.,])(\\d,\\d{3}|\\d{3,4}) ?-?w(atts?)? (of )?(solar )?(panels?\\b|solar\\b(?! (generators?|power stations?|inverters?|input)))",
+    "fact": "panel_w",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "(?<=\\bsolar( panels?| array)?( of| at|:|,)? )(\\d,\\d{3}|\\d{3,4}) ?-?w(atts?)?\\b(?! ?-?(inverter|load|heater|microwave|kettle))",
+    "fact": "panel_w",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "240 ?v|(?<!\\b(hair|blow|boot|food|gas|propane|filament|shoe|glove|pet|nail|herb|dog|grooming|fur|hand)[ -])\\bdryer\\b(?! ?-?(vent|fan|sheet|hose|lint|box))|(?<!\\b(live|bait)[ -]?)well pump|split.?phase",
+    "fact": "v240",
+    "is": true
+   },
+   {
+    "when": "tt-?30|\\b(30|50) ?-?a(mps?)?\\b|\\b14-?50\\b|\\bshore power\\b",
+    "fact": "rv30",
+    "is": true,
+    "with": "\\b(rv|camper|motorhome|trailer|tt-?30)\\b"
+   },
+   {
+    "when": "(?<![\\d.,])(\\d,\\d{3}|\\d{3,4}) ?-?w(atts?)? (portable )?(solar )?(generators?|power stations?|inverters?)\\b",
+    "fact": "watts",
+    "min": "$",
+    "times": 0.95
+   }
+  ]
+ },
+ "power-bank": {
+  "version": [
+   "capacity_mah"
+  ],
+  "size": [
+   "capacity_mah",
+   "watts"
+  ],
+  "default": [
+   "capacity_mah",
+   "watts",
+   "weight_oz"
+  ],
+  "known": [
+   "Anker",
+   "UGREEN",
+   "Belkin",
+   "Baseus",
+   "INIU"
+  ],
+  "hear": [
+   {"when": "(?!.*\\b(?:one at a time|in turns?|one after the other)\\b)\\b(two|three|four|five|six|both|[2-6]) (1[1-8](\\.\\d)?[- ]?(inch|in|\")? )?((?!year|month|inch|port|usb|phone|iphone|tablet|ipad|and |or |device|different|people)[a-z]+ ){0,3}(laptops|notebooks|chromebooks|macbooks?( (pro|air)s?)?)\\b", "fact": "each_w", "min": 45},
+   {"when": "(?!.*\\b(?:one at a time|in turns?|one after the other)\\b)(?:\\b(?:two|both|2|pair of) (?:[a-z]+ ){0,2}?(?:steam decks|rog allys|handhelds|gaming handhelds|handheld (?:gaming )?(?:pcs|consoles))\\b|(?=.*\\b(?:both|at once|same time|together|simultaneous\\w*)\\b)\\b(?:laptop|macbook(?: (?:pro|air))?|chromebook|steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b[^.;]{0,16}\\b(?:and|plus|with)\\b (?:an? |my |the |his |her )?(?:second |another )?(?:steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b|(?=.*\\b(?:both|at once|same time|together|simultaneous\\w*)\\b)\\b(?:steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b[^.;]{0,16}\\b(?:and|plus|with)\\b (?:an? |my |the |his |her )?(?:second |another )?(?:laptop|macbook(?: (?:pro|air))?|chromebook|steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b)", "fact": "each_w", "min": 45},
+   {
+    "when": "\\b(with|has|have|having|need|want) (a |an )?((digital|led|lcd|color|smart|built-in) )*(screen|display)\\b(?! ?-?(protector|time))|\\b(screen|display) (that )?(shows?|showing|with)\\b|\\bshows? (me )?(the )?(battery |exact )?percent(age)?\\b|\\bpercent(age)? (display|readout|screen)\\b|\\bdigital (display|screen|readout)\\b",
+    "fact": "display",
+    "is": true
+   },
+   {"when": "(?<!\\b(re-?charg\\w*|refill\\w*|top(s|ped|ping)? ?up|charg(e|es|ed|ing) (it|itself|the bank|up|from|on|with|via)|charges|plugs? into?)\\b[^.;,]*)(?:(?<!\\b(from|into|to|via|using|off|at|in|near|by|through) ((a|an|the|any|my|your) )?((ac|household|mains|regular|standard|normal) )?)\\b(ac|1[12]0 ?-?v(olts?)?|household|mains|regular|standard|normal|(three|3)-?prong) ((ac|wall|electrical|household|power) ){0,2}(outlets?|sockets?|receptacles?)\\b|(?<!\\b(built[ -]?in|fold\\w*|flip\\w*|from|into|to|via|using) ((a|an|the) )?)\\b(household|regular|standard|normal|(three|3)-?prong) ((wall|ac|electrical) )?plugs?\\b(?![^.;]{0,30}\\b(fold|flip|recharg|refill|top ?up|charge (it|itself)))|(?<=\\b(with|has|have|having|needs?|wants?|offers?|includes?) ((an?|its own|one|two|real|actual|built-?in) ){0,2})((1[12]0 ?-?v(olts?)?|wall|power|ac|electrical) )+(outlets?|sockets?)\\b(?![^.;,]{0,24}\\b(recharg|refill|to charge|charge (it|itself)))|\\b1[12]0 ?-?v(olts?)? plugs?(?= for (a|an|my|the|our)\\b))", "fact": "ac_outlet", "is": true},{"when": "\\b(run|runs|running|power|powers|powering|plug|plugs|plugging|use|using|operate|bank for|charger for)\\b((?!while\\b)[^.;,]){0,40}?(?<!\\b(usb(-?[ac])?|rechargeable|cordless|battery|battery[ -](powered|operated)|portable|hand ?held|mini|toy|12 ?-?v(olts?)?)[ -])\\b(sewing machines?|box fans?|desk fans?|blenders?|nebuli[sz]ers?|projectors?|soldering irons?|(hair |beard |dog )?clippers)\\b|\\b(run|runs|running|power|powers|powering|plug|plugs|plugging)( in)? ((a|an|my|the|our|some|small|big|old|led|smart|table|desk|floor|bedside|\\d+ ?-?w(atts?)?|\\d+ ?-?(inch|in|\"))[ -]){0,4}(?<!\\b(usb(-?[ac])?|rechargeable|cordless|battery|battery[ -](powered|operated)|portable|hand ?held|mini|toy|12 ?-?v(olts?)?)[ -])(tvs?|televisions?|lamps?|mini[ -]?fridges?)\\b(?! ?-?(sticks?|box|remote))", "fact": "ac_outlet", "is": true, "cond": "mains_device_needs_outlet"},
+   {
+    "when": "\\b(built|build)[- ]?in[- ](usb.?c |charging |lightning )?(cable|cord)s?\\b|\\b(cable|cord)s? (is |already |that'?s |comes )?(attached|built[- ]?in)\\b|\\b(attached|integrated|retractable) (cable|cord)s?\\b",
+    "fact": "builtin_cable",
+    "is": true,
+    "deny": "false"
+   },
+   {
+    "when": "(?<![\\d.,])(\\d{1,2},?\\d{3} ?-?mah|\\d{2} ?k(?= ?mah|\\b(?! ?w)))",
+    "fact": "capacity_mah",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "(?<![\\d.,])\\d{2,3} ?-?w(atts?)?\\b",
+    "fact": "watts",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "(?<![\\d.])\\d+(\\.\\d+)? ?-?(oz|ounces?)\\b",
+    "fact": "weight_oz",
+    "max": "$",
+    "limit": true
+   },
+   {
+    "when": "\\b(fly|flying|flights?|planes?|airplanes?|carry-?ons?|airlines?|airports?)\\b(?! of (stairs|steps))", "cond": "taken_on_plane",
+    "fact": "wh",
+    "max": 100
+   },
+   {
+    "when": "\\blaptops?\\b|\\bmac ?books?\\b(?! ?air)(?! case| sleeve)|\\b(dell )?xps\\b|\\bthink ?pads?\\b|\\b(ultra|zen|vivo|elite)books?\\b|\\b(latitude|inspiron|ideapad|lg gram|galaxy book)\\b",
+    "fact": "watts",
+    "min": 60
+   },
+   {
+    "when": "(?<!\\btrue[ -])wireless(?![ -]((?!charg|power|bank|pack|pad|for|and|or|with|to)[\\w-]+ ){0,2}(ear ?-?(buds?|phones?|pieces?)|buds|head ?(phones?|sets?)|air ?pods?|mics?|microphones?|lav(alier)?s?|speakers?|mouse|mice|keyboards?|controllers?|gamepads?|cameras?|cams?|doorbells?|routers?|hotspots?|printers?|monitors?|car ?play|android auto)\\b)|magsafe|\\bqi ?2?\\b|magnetic",
+    "fact": "wireless_w",
+    "min": 5
+   }
+  ],
+  "twins": [
+   "capacity_mah",
+   "wh"
+  ]
+ },
+ "usb-c-charger": {
+  "size": [
+   "watts",
+   "usb_c_ports"
+  ],
+  "default": [
+   "watts",
+   "usb_c_ports"
+  ],
+  "known": [
+   "Apple",
+   "Anker",
+   "UGREEN",
+   "Samsung",
+   "Belkin"
+  ],
+  "assume": [
+   {
+    "fact": "form",
+    "not": [
+     "car",
+     "strip"
+    ],
+    "say": "a wall or desk charger, not a car charger or power strip",
+    "said": "\\broad ?-?trips?\\b|(?<!\\b(?:into|from|only|one|single|few|enough|limited|behind|near)(?: a| an| the| wall)? )\\b(?:(?:ac|regular|normal|standard|extra|more|(?:3|three)[- ]?prong) (?:ac |(?:3|three)[- ]?prong )?(?:outlets?|sockets?)|(?<=\\b(?:with|has|have|and|plus) )outlets?|outlets? (?:and|plus) usb|outlets built[- ]in)\\b"
+   },
+   {
+    "fact": "form",
+    "not": [
+     "strip"
+    ],
+    "say": "a charger for the car or a wall outlet, not a power strip",
+    "when": "\\broad ?-?trips?\\b"
+   }
+  ],
+  "hear": [
+   {
+    "when": "(?<![\\d.,])\\d{2,3} ?-?w(atts?)?\\b",
+    "fact": "watts",
+    "min": "$",
+    "times": 0.95
+   },
+   {
+    "when": "\\b(\\d|two|three|four) (usb.?c|type.?c) ports?\\b",
+    "fact": "usb_c_ports",
+    "min": "$"
+   },
+   {
+    "when": "\\b(three|four|five|six|[3-6]) (1[1-8](\\.\\d)?[- ]?(inch|in|\")? )?((?!year|month|inch|port|usb|phone|iphone|tablet|ipad|and |or |device|different|people)[a-z]+ ){0,3}(laptops|notebooks|chromebooks|macbooks?( (pro|air)s?)?)\\b",
+    "fact": "usb_c_ports",
+    "min": "$"
+   },
+   {
+    "when": "power strip|surge protector|outlet strip",
+    "fact": "form",
+    "is": "strip"
+   },
+   {
+    "when": "\\bdesk(top)?\\b",
+    "fact": "form",
+    "is": "desktop",
+    "deny": "not",
+    "soft": true
+   },
+   {
+    "when": "\\b(two|three|four|five|six|both|[2-6]) (1[1-8](\\.\\d)?[- ]?(inch|in|\")? )?((?!year|month|inch|port|usb|phone|iphone|tablet|ipad|and |or |device|different|people)[a-z]+ ){0,3}(laptops|notebooks|chromebooks|macbooks?( (pro|air)s?)?)\\b",
+    "fact": "each_w",
+    "min": 60
+   },
+   {"when": "(?!.*\\b(?:one at a time|in turns?|one after the other)\\b)(?:\\b(?:two|both|2|pair of) (?:[a-z]+ ){0,2}?(?:steam decks|rog allys|handhelds|gaming handhelds|handheld (?:gaming )?(?:pcs|consoles))\\b|(?=.*\\b(?:both|at once|same time|together|simultaneous\\w*)\\b)\\b(?:laptop|macbook(?: (?:pro|air))?|chromebook|steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b[^.;]{0,16}\\b(?:and|plus|with)\\b (?:an? |my |the |his |her )?(?:second |another )?(?:steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b|(?=.*\\b(?:both|at once|same time|together|simultaneous\\w*)\\b)\\b(?:steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b[^.;]{0,16}\\b(?:and|plus|with)\\b (?:an? |my |the |his |her )?(?:second |another )?(?:laptop|macbook(?: (?:pro|air))?|chromebook|steam decks?|rog (?:xbox )?ally(?: x)?|legion go(?: s)?|msi claws?|ayaneos?|handheld (?:gaming )?(?:pcs?|consoles?)|gaming handhelds?|handhelds)\\b)", "fact": "each_w", "min": 45},
+   {
+    "when": "\\b(in|for) (a|the|my|our) ((semi|pickup|work|rental|family) )*(car|truck|van|suv|rv|camper)\\b|car charger|cigarette ?lighter|\\b12 ?-?v(olts?)?\\b[^.;]{0,12}\\b(sockets?|outlets?|plugs?|ports?)\\b|\\blighter (socket|plug|port)|\\bback ?seat|\\bwhile driving\\b",
+    "fact": "form",
+    "is": "car"
+   },
+   {
+    "when": "\\b(travel(l?ing)?|(?<!\\broad[- ])trips?|vacation|hotels?|carry.?on|backpack)\\b",
+    "fact": "folding_plug",
+    "is": true,
+    "soft": true
+   },
+   {
+    "when": "\\b(laptops?|notebooks?|chromebooks?)\\b|\\bmac ?books?\\b(?! ?air)(?! case| sleeve)|\\b(dell )?xps\\b|\\bthink ?pads?\\b|\\b(ultra|zen|vivo|elite)books?\\b|\\b(latitude|inspiron|ideapad|lg gram|galaxy book)\\b",
+    "fact": "watts",
+    "min": 60
+   },
+   {
+    "when": "\\b(laptop|macbook|notebook|phone|iphone|tablet|ipad|galaxy|pixel|samsung)\\b[^.;]{0,20}( and |, | plus | \\+ | & )[^.;]{0,40}\\b(at once|(at )?(the )?same time|together|simultaneously)\\b",
+    "fact": "usb_c_ports",
+    "min": 2
+   }, {"when": "\\b(two|2|both) (\\w+ )?(phones|devices|tablets|laptops)\\b[^.;]{0,40}\\b(at once|same time|together|simultaneously)\\b", "fact": "usb_c_ports", "min": 2}
+  ]
+ },
+ "dash-cam": {
+  "version": [
+   "channels"
+  ],
+  "size": [
+   "channels",
+   "front_px"
+  ],
+  "default": [
+   "front_px",
+   "starvis2",
+   "parking_mode",
+   "gps"
+  ],
+  "known": [
+   "Garmin",
+   "BlackVue",
+   "Thinkware",
+   "Nextbase",
+   "VIOFO",
+   "Vantrue"
+  ],
+  "baseline": [
+   "parking_mode"
+  ],
+  "hear": [
+   {"when": "\\b(4 ?k|uhd|2160p?|ultra ?hd)\\b ((on|at|in) )?(the )?((front|both|dual) ?(and|&|\\+|/) ?(the )?)?(rear|back)\\b(?! ?(window|glass))|\\b(4 ?k|uhd|2160p?|ultra ?hd)\\b[^.;,\\d]{0,20}\\b(front|both) (and|&|\\+|/) (the )?(rear|back)\\b|\\b(4 ?k|uhd|2160p?|ultra ?hd) ?(\\+|and|/|&) ?4k\\b|\\b(rear|back)( (camera|cam|channel|video))?( (is|in|at|of|also|too))* (4 ?k|uhd|2160p?|ultra ?hd)\\b|\\bboth[^.;,\\d]{0,20}\\b(4 ?k|uhd|2160p?|ultra ?hd)\\b", "fact": "rear_px", "min": 2160, "firm": true},
+   {"when": "\\b(4 ?k|uhd|2160p?|ultra ?hd)\\b(?! ?(rear|back)\\b)(?! ?(tv|monitor|video on|phone))", "fact": "front_px", "min": 2160, "firm": true},
+   {"when": "\\bbuffered\\b|\\bpre-?(hit|impact|event|crash)\\b|\\bbefore (the |an |any )?(impact|hit)\\b", "fact": "buffered", "is": true},
+   {"when": "\\b(1440p?|qhd|2\\.5k|2\\.7k|2k)\\b(?! ?(rear|back|cabin|inside|interior)\\b)(?<!\\+ ?2k)(?<!\\band 2k)", "fact": "front_px", "min": 1440, "firm": true},
+   {"when": "\\bplates?\\b[^.;]{0,40}\\b(front (and|&|\\+) (rear|back)|both (ends|ways|directions)|rear|behind)\\b|\\b(front (and|&|\\+) (rear|back)|rear|behind)\\b[^.;]{0,24}\\bplates?\\b", "fact": "rear_px", "min": 1440, "soft": true},
+   {"when": "\\b(licen[sc]e )?plates?\\b(?! (mount|holder|frame|bracket))", "fact": "front_px", "min": 2160, "soft": true},
+   {
+    "when": "\\bfront[- ]only\\b|\\bonly (a |the )?front\\b|\\bfront (dash ?)?(camera|cam) only\\b",
+    "fact": "channels",
+    "is": 1
+   },
+   {
+    "when": "\\b(no|without( an?)?|don'?t (need|want)( an?)?) rear\\b(?! ?(window|glass|windshield|view|visibility|defrost\\w*)| (camera|cam)[^.;]{0,20}\\b(from|factory|came|now|yet|currently))",
+    "fact": "rear",
+    "is": false
+   },
+   {
+    "when": "\\blte\\b|\\b4g\\b|\\bcellular\\b|\\b(watch|view|see|check|look)\\w*\\b[^.;]{0,40}\\b(live|remotely|from (my |the )?(home|house|work|office|anywhere|far away))\\b(?! ?(in|at|on|with|near)\\b)|\\b(live|remote) (view\\w*|stream\\w*|feed|access)\\b|\\bremotely\\b",
+    "fact": "lte",
+    "is": true
+   },
+   {
+    "when": "\\b(interior|inside|cabin|in-?cab|cab|driver|passenger|inward)[- ]?(facing[- ]?)?(cameras?|cams?|lens(es)?|view|footage|recording)\\b(?! ?(mounts?|mounted))|\\b(interior|cabin) (record|film|video)\\w*",
+    "fact": "cabin",
+    "is": true,
+    "deny": "false"
+   },
+   {
+    "when": "(?<!\\b(national|state|theme|water|dog|rv|trailer|amusement) )\\bpark(ed|ing|s)?\\b|hit.?and.?run|vandal|overnight|street|driveway|break-?ins?\\b|\\b(car|engine|ignition) is off\\b|\\b24/7\\b|surveillance",
+    "fact": "parking_mode",
+    "is": true
+   },
+   {
+    "when": "hit.?and.?run|vandal|\\bkey(ed|ing)\\b|\\b(hit|hits|hitting|dent\\w*|scratch\\w*|bump\\w*|scrap\\w*)\\b.{0,30}\\b(my|the|parked|our) (car|truck|van|suv|vehicle)|\\b(parked|parking|street|lot)\\b.{0,60}\\b(hit|hits|hitting|dent\\w*|scratch\\w*|scrap\\w*)\\b",
+    "fact": "buffered",
+    "is": true
+   },
+   {
+    "when": "\\bfront( ?,| and| ?&| ?\\+| ?\\/) ?(the )?inside\\b(?! (the|my|of|a)\\b)|\\binside( ?,| and| ?&| ?\\+) ?(the )?(rear|back)\\b(?! (window|glass|windshield|seat))|\\buber|\\blyft|ride-?share|\\btaxi|passengers?\\b|\\bcabin\\b|(record|film|see|watch|cover|video|monitor|captur|show)\\w*( \\w+){0,4} inside( (the|my|our|a))?( (car|truck|van|vehicle|cab|taxi|suv))?\\b(?! (of )?(the |my |a )?(garage|parking|car park|windshield|windscreen))|\\bwhat (happens|goes on|is going on) inside\\b|\\bdual[- ]?facing\\b|\\b(see|show|watch|record|film|monitor|video)\\w* (the |my |our |your )?drivers?\\b(?!'?s? ?-?(side|door|seat|window))|\\bwhat (the|my|our) drivers? (is|are|does|do)\\b|(?<!\\b(crew|extended|quad|double|regular|king|super|access|mega|day|single|from|in|inside|outside|behind|near|above|to|on) ((the|my|a|our|your) )?)(?<=\\b(record(s|ing)?|film(s|ing)?|videos?( of)?|see(s|ing)?|views?( of)?|cover(s|ing)?|captur(e|es|ing)|footage of|monitor(s|ing)?|watch(es|ing)?) [^.;,]{0,25})\\bcab\\b(?! ?-?(over|mounts?|mounted|roof|lights?|chassis|corners?|rides?|company|drivers?|window))|\\b(record|film)(s|ing)? in (the|my|our) cab\\b|\\b(happens?|goes on|going on) in (the|my|our) cab\\b|\\bin-cab\\b(?! ?(displays?|mounts?|power|outlets?|screens?|tablets?))|\\broad and (the |my )?cab\\b|(?<!\\b(crew|extended|quad|double|king|day) )\\bcab (filmed|recorded|covered|camera|footage)\\b|\\bcab[ -]facing\\b|\\bdriver[ -]facing\\b", "cond": "records_cabin",
+    "fact": "cabin",
+    "is": true,
+    "deny": "false"
+   },
+   {
+    "when": "\\b(both|the|all) sides\\b(?! of the (road|street))|\\bside[- ](facing )?(cameras?|views?|windows?)\\b|\\bsides of (my|the|our) (car|truck|van|vehicle)\\b|\\bblind ?spots?\\b",
+    "fact": "sides",
+    "is": true
+   },
+   {
+    "when": "\\bsee (what'?s )?behind\\b|\\btailgat|\\brear\\b(?! ?(window|glass|windshield|view mirror|visibility|defrost\\w*)| (camera|cam)[^.;]{0,20}\\b(from|factory|came|now|yet|currently))|behind (me|us|the car)|rear-?end|tailgat|front and back|\\bback of (the|my|our) (trailer|truck|car|van)\\b",
+    "fact": "rear",
+    "is": true
+   },
+   {
+    "when": "hit.?and.?run|vandal|\\bkey(ed|ing)\\b|\\b(hit|hits|hitting|dent\\w*|scratch\\w*|bump\\w*|scrap\\w*)\\b.{0,30}\\b(my|the|parked|our) (car|truck|van|suv|vehicle)|\\b(parked|parking|street|lot)\\b.{0,60}\\b(hit|hits|hitting|dent\\w*|scratch\\w*|scrap\\w*)\\b",
+    "fact": "rear",
+    "is": true,
+    "soft": true
+   },
+   {
+    "when": "\\bhot\\b|\\bheat\\b|phoenix|arizona|las vegas|desert",
+    "fact": "supercap",
+    "is": true
+   },
+   {
+    "when": "\\b(4|four|quad)[- ]?(cameras?|channels?|ch|cams?)\\b",
+    "fact": "channels",
+    "min": 4
+   },
+   {
+    "when": "\\b(3|three|triple)[- ]?(cameras?|channels?|ch|cams?)\\b",
+    "fact": "channels",
+    "min": 3
+   },
+   {
+    "when": "\\b(2|two|dual)[- ]?(cameras?|channels?|ch|cams?)\\b",
+    "fact": "channels",
+    "min": 2
+   },
+   {
+    "when": "\\bgps\\b",
+    "fact": "gps",
+    "is": true
+   }
+  ]
+ },
+ "3d-printer": {
+  "version": [
+   "colors_in_box"
+  ],
+  "size": [
+   "build_min_mm"
+  ],
+  "default": [
+   "auto_level",
+   "build_min_mm",
+   "enclosed"
+  ],
+  "known": [
+   "Bambu Lab",
+   "Prusa",
+   "Creality",
+   "Elegoo",
+   "Anycubic"
+  ],
+  "assume": [
+   {
+    "fact": "tech",
+    "not": [
+     "resin",
+     "clay"
+    ],
+    "say": "a filament printer, not resin"
+   }
+  ],
+  "baseline": [
+   "auto_level"
+  ],
+  "hear": [
+   {
+    "when": "\\b(?!)",
+    "fact": "tech",
+    "is": "filament",
+    "refuse": "\\b(resin|m?sla)\\b"
+   },
+   {
+    "when": "\\b(filament|fdm)\\b",
+    "fact": "tech",
+    "is": "filament"
+   },
+   {
+    "when": "\\b(not|non|un|without)[ -]?(an? )?enclos\\w*|\\bopen[- ]?frame",
+    "fact": "enclosed",
+    "is": false
+   },
+   {"when": "(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?[1-9]\\d{2}(\\.\\d+)? ?-?(mm|millimet(er|re)s?)\\b(?= ?-?(tall|high|long|wide|deep|across|in (height|length|diameter)|diameter)\\b(?! (?=(\\w+ )?(shel(f|ves)|spaces?|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?))))|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)(?<=\\bprint(s|ing)?\\b ((?!(for|at|with|on|of|to|from|using)\\b)[^.;\\d]){0,30})\\b(up to )?[1-9]\\d{2}(\\.\\d+)? ?-?(mm|millimet(er|re)s?)\\b(?= ?-?[a-z])(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?! ?-?(of|for|from|away|apart|or less|max)\\b)|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?[1-9]\\d{2}(\\.\\d+)? ?-?(mm|millimet(er|re)s?)\\b(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?=[^.;]{0,40}\\b(in|as) (one|a single|1) (piece|print|part)\\b)", "fact": "build_max_mm", "min": "$", "cap": false},
+   {"when": "(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?\\d{2,3}(\\.\\d+)? ?-?(cm|centimet(er|re)s?)\\b(?= ?-?(tall|high|long|wide|deep|across|in (height|length|diameter)|diameter)\\b(?! (?=(\\w+ )?(shel(f|ves)|spaces?|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?))))|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)(?<=\\bprint(s|ing)?\\b ((?!(for|at|with|on|of|to|from|using)\\b)[^.;\\d]){0,30})\\b(up to )?\\d{2,3}(\\.\\d+)? ?-?(cm|centimet(er|re)s?)\\b(?= ?-?[a-z])(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?! ?-?(of|for|from|away|apart|or less|max)\\b)|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?\\d{2,3}(\\.\\d+)? ?-?(cm|centimet(er|re)s?)\\b(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?=[^.;]{0,40}\\b(in|as) (one|a single|1) (piece|print|part)\\b)", "fact": "build_max_mm", "min": "$", "times": 10, "cap": false},
+   {"when": "(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?([5-9]|[1-4]\\d)(\\.\\d+)? ?-?(inch(es)?\\b|in\\b|\"|”)(?= ?-?(tall|high|long|wide|deep|across|in (height|length|diameter)|diameter)\\b(?! (?=(\\w+ )?(shel(f|ves)|spaces?|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?))))|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)(?<=\\bprint(s|ing)?\\b ((?!(for|at|with|on|of|to|from|using)\\b)[^.;\\d]){0,30})\\b(up to )?([5-9]|[1-4]\\d)(\\.\\d+)? ?-?(inch(es)?\\b|\"|”)(?= ?-?[a-z])(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?! ?-?(of|for|from|away|apart|or less|max)\\b)|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?([5-9]|[1-4]\\d)(\\.\\d+)? ?-?(inch(es)?\\b|\"|”)(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?=[^.;]{0,40}\\b(in|as) (one|a single|1) (piece|print|part)\\b)", "fact": "build_max_mm", "min": "$", "times": 25.4, "cap": false},
+   {"when": "(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?[1-3](\\.\\d+)? ?-?(foot|feet|ft)\\b(?= ?-?(tall|high|long|wide|deep|across|in (height|length|diameter)|diameter)\\b(?! (?=(\\w+ )?(shel(f|ves)|spaces?|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?))))|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)(?<=\\bprint(s|ing)?\\b ((?!(for|at|with|on|of|to|from|using)\\b)[^.;\\d]){0,30})\\b(up to )?[1-3](\\.\\d+)? ?-?(foot|feet|ft)\\b(?= ?-?[a-z])(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?! ?-?(of|for|from|away|apart|or less|max)\\b)|(?<!\\b(fits?|fitting|shel(f|ves)|desks?|tables?|cabinets?|closets?|gap|space|room|opening|footprint|printers?( (is|that is|up to|under))?|only) ([^.;,\\d]{0,20} )?)(?<![\\d.,/x×*] ?)\\b(up to )?[1-3](\\.\\d+)? ?-?(foot|feet|ft)\\b(?! ?-?(shel(f|ves)|space|desks?|tables?|cabinets?|closets?|gap|opening|nook|spot|printers?|machines?|enclosures?|footprints?|bed|build|nozzles?|layers?|filament|spools?|rolls?|walls?|rods?|/ ?s|per\\b|a s|x|×|by|(\\w+ )?(laptops?|notebooks?|macbooks?|tablets?|ipads?|phones?|monitors?|tvs?|screens?|displays?)\\b))(?=[^.;]{0,40}\\b(in|as) (one|a single|1) (piece|print|part)\\b)", "fact": "build_max_mm", "min": "$", "times": 304.8, "cap": false},
+   {
+    "when": "helmet",
+    "fact": "build_min_mm",
+    "min": 300
+   },
+   {
+    "when": "\\bminiatures?\\b|\\bminis\\b|warhammer|\\bd ?& ?d\\b|\\bdnd\\b|jewel|\\bresin\\b|\\bm?sla\\b|\\blcd printer",
+    "fact": "tech",
+    "is": "resin"
+   },
+   {
+    "when": "\\babs\\b(?![- ]?like)|\\basa\\b|\\bnylon\\b",
+    "cond": "prints_abs_asa_nylon", "fact": "enclosed",
+    "is": true
+   },
+   {"when": "\\b(two|2|dual|double|multi)[- ]?materials?\\b|\\bdual[- ]?(extru\\w*|nozzles?)\\b|\\bsupport interface\\b|\\b(soluble|dissolvable|breakaway|pva) supports?\\b", "fact": "colors_in_box", "min": 2},
+   {
+    "when": "multi[- ]?colou?r|(\\b[34]|three|four|several|many|different) colou?rs|(\\b[34]|\\b(three|four))[- ]colou?r\\b",
+    "fact": "colors_in_box",
+    "min": 4
+   },
+   {
+    "when": "\\benclosed\\b|\\benclosure\\b",
+    "fact": "enclosed",
+    "is": true
+   },
+   {
+    "when": "carbon[- ]?fib|glass[- ]?fib|\\b(pa\\d*|petg|pla|abs|pps|pc|nylon)[- ]?(cf|gf)\\b",
+    "fact": "fiber",
+    "is": true
+   }
+  ]
+ },
+ "3d-scanner": {
+  "size": [
+   "max_object_mm"
+  ],
+  "default": [
+   "accuracy_mm",
+   "standalone",
+   "laser"
+  ],
+  "known": [
+   "Revopoint",
+   "Creality",
+   "EINSTAR",
+   "3DMakerpro"
+  ],
+  "hear": [
+   {
+    "when": "\\b(scan(ning)?|scans of|for) ((a|an|my|the|whole|entire|full) )*(car|truck|vehicle|motorcycle|furniture|room|sofa|couch|armchair|dresser|bookcase|mattress|(dining|coffee) table)\\b(?! (part|panel|door|hood|seat|key|wheel|badge|emblem|mirror|bumper|trim|dash|knob|handle|interior))",
+    "fact": "max_object_mm",
+    "min": 1000
+   },{"when": "\\bfull[- ]?body\\b[^.;]{0,30}\\b(adult|grown|man|woman)\\b|\\b(adult|grown|man|woman)\\b[^.;]{0,30}\\bfull[- ]?body\\b", "fact": "max_object_mm", "min": 2000, "cond": "scans_people"},{"when": "\\b(scan(ning)?|scans of|for) ((a|an|my|the|whole|entire|full) )*(person|people|(human )?body)\\b(?!(?: ?-?|'s )(part|panel|kit|work|shop|template|repair|filler|mou?ld|line|swap|mod|damage|armou?r|side|frame|cavit)(s|es|ies|y|ing)?\\b)|\\bfull.?body\\b|\\b(people|torsos?|belly)\\b(?! (who|that|with|say|carriers?|movers?))|\\b3d selfies?\\b", "fact": "max_object_mm", "min": 1000, "cond": "scans_people"},
+   {"when": "(?<!\\b(car|truck|auto) (body )?)\\b(scan(s|ning)?( of)?|portraits? of|busts? of|statues? of|minis of|figur(in)?es? of|(3d )?models? of) ([^.;,]{0,25}\\b(and|or|&|plus) )?(((a|an|my|our|the|his|her|your|this|both|two|three|whole|entire|full|pet|little|young|old|own|sleeping|wiggly|\\d{1,2}[ -](year|month)[ -]old) ){1,4}(kids?|child(ren)?|toddlers?|sons?|daughters?|husband|wife|spouse|partner|family|families|friends?|mom|dad|mother|father|parents?|grand\\w+|girlfriend|boyfriend|brother|sister|couple|m[ae]n|wom[ae]n|boys?|girls?|teen(ager)?s?|clients?|customers?|guests?|(fashion|live) models?)|kids|children|humans|myself|me|ourselves|us)\\b(?=\\s*$|\\s*[.,;:!?)]| (and|or|for|with|in|on|to|into|at|as|while|who|so|before|from|by|using|without|standing|sitting|every|once|now|then|life|full)\\b)(?! (and|or) (\\w+ ){0,2}(toys?|collars?|photos?|pictures?|teeth|tooth|feet|foot|hands?|faces?|heads?|ears?|crafts?|drawings?|clothes)\\b)(?! for (\\w+ ){0,2}(insoles?|orthotics?|ear ?molds?|mouth ?guards?|aligners?|rings?)\\b)|(?<!\\b(car|truck|auto|vehicle|van|motorcycle|bike|boat|guitar|violin|doll|camera|drone|rc)[ -])\\bbody scan(s|ning)?\\b(?! of (?!(a|an|my|our|the|his|her)? ?(kids?|child\\w*|people|person|clients?|husband|wife|son|daughter|family|friends?|customers?|patients?|m[ae]n|wom[ae]n)))|\\bself[- ]portraits?\\b", "cond": "scans_people", "fact": "max_object_mm", "min": 1000},
+   {"when": "(?<!\\b(car|truck|auto) (body )?)\\b(scan(s|ning)?( of)?|portraits? of|busts? of|figur(in)?es? of|(3d )?models? of) ([^.;,]{0,25}\\b(and|or|&|plus) )?(((a|an|my|our|the|his|her|your|this|both|two|three|whole|entire|full|pet|little|young|old|own|sleeping|wiggly|\\d{1,2}[ -](year|month)[ -]old) ){1,4}(dogs?|cats?|pets?|pupp(y|ies)|kittens?)|dogs|cats|pets)\\b(?=\\s*$|\\s*[.,;:!?)]| (and|or|for|with|in|on|to|into|at|as|while|who|so|before|from|by|using|without|standing|sitting|every|once|now|then|life|full)\\b)(?! (and|or) (\\w+ ){0,2}(toys?|collars?|photos?|pictures?|teeth|tooth|feet|foot|hands?|faces?|heads?|ears?|crafts?|drawings?|clothes)\\b)(?! for (\\w+ ){0,2}(insoles?|orthotics?|ear ?molds?|mouth ?guards?|aligners?|rings?)\\b)|\\b(scan|captur)\\w* (a |an |my |our |the |his |her )?((sleeping|little|new) )?(newborns?|infants?|bab(y|ies))( (boy|girl|baby|daughter|son))?\\b(?=\\s*$|\\s*[.,;:!?)]| (and|or|for|while|in|to|at|who|without)\\b)", "cond": "scans_pets", "fact": "max_object_mm", "min": 500},
+   {
+    "when": "jewel|\\brings?\\b|\\bcoins?\\b|miniatures?|\\bdental\\b|\\bteeth\\b|\\btooth\\b|\\btiny (parts|objects|items)\\b",
+    "fact": "min_object_mm",
+    "max": 10
+   },
+   {
+    "when": "\\bsmall (\\w+ ){0,2}(parts?|objects?|items?|gears?|brackets?|clips?|knobs?|screws?|bolts?|fittings?|pieces|components?|hinges?|levers?|sprockets?)\\b|\\b(car|trim|dash|panel|fender|bumper|door|interior|plastic|auto|snap) (trim )?clips?\\b",
+    "fact": "min_object_mm",
+    "max": 20
+   },
+   {
+    "when": "\\b(action figures?|figurines?|toys?)\\b(?! ?-?(poodles?|dogs?|breeds?|box|store))",
+    "fact": "min_object_mm",
+    "max": 100,
+    "own": true
+   },
+   {
+    "when": "\\b(without|no|not have|don'?t have|don'?t own) (a |any |my )?(computer|laptop|pc)\\b", "cond": "no_computer",
+    "fact": "standalone",
+    "is": true
+   },{"when": "\\bstandalone\\b", "fact": "standalone", "is": true},
+   {"when": "(?<!(?<!\\b(no|not|without|any|don'?t (have|own)|do not (have|own)|lack)( an?| my| any)?( windows| mac)? )\\b(windows|pcs?|macs?|macbooks?|imac|desktop computer|gaming laptop|linux)\\b[\\s\\S]*)(?<!\\b(not|no|without|never|isn'?t|don'?t (have|own|use)|instead of|replac\\w*)( \\w+){0,2} )\\bchrome ?-?(books?|os)\\b(?![\\s\\S]*(?<!\\b(no|not|without|any|don'?t (have|own)|do not (have|own)|lack)( an?| my| any)?( windows| mac)? )\\b(windows|pcs?|macs?|macbooks?|imac|desktop computer|gaming laptop|linux)\\b)", "cond": "no_computer", "fact": "standalone", "is": true},
+   {
+    "when": "shiny|\\bgloss(y|ed)?\\b|\\bpolished\\b|\\bglazed\\b|\\bmetal|(?<!\\bgoogle )(?<!\\b(in|with|on|using|via) (?=chrome\\s*($|[.,;])))\\bchromed?\\b(?! ?-?(book|os\\b|browser|cast|tab|extension))|black (parts|plastic|car)",
+    "fact": "laser",
+    "is": true
+   },
+   {
+    "when": "\\blasers?\\b(?! (engrav|cut|print))",
+    "fact": "laser",
+    "is": true,
+    "deny": "false"
+   }
+  ]
+ },
+ "lithium-battery": {
+  "version": [
+   "ah"
+  ],
+  "size": [
+   "ah",
+   "wh"
+  ],
+  "default": [
+   "wh",
+   "bms_a",
+   "low_temp_cutoff",
+   "warranty_years"
+  ],
+  "known": [
+   "Battle Born",
+   "LiTime",
+   "Renogy",
+   "Redodo",
+   "Power Queen"
+  ],
+  "assume": [
+   {
+    "fact": "volts",
+    "is": 12,
+    "say": "a 12 V battery"
+   }
+  ],
+  "baseline": [
+   "low_temp_cutoff"
+  ],
+  "hear": [
+   {
+    "when": "\\bbluetooth\\b(?! ?-?(speakers?|audio|stereo|radio|headphones?|receiver|soundbar)\\b)",
+    "fact": "bluetooth",
+    "is": true
+   },
+   {
+    "when": "\\b25\\.6[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 24
+   },
+   {
+    "when": "\\b38\\.4[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 36
+   },
+   {
+    "when": "\\b51\\.2[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 48
+   },
+   {
+    "when": "(?<![\\d.])12[ -]?v(olts?)?( (?!to\\b|and\\b|or\\b|into\\b)[\\w-]+){0,2} (battery|batteries|bank|system)\\b(?![^.;]{0,16}\\b(to|into|for) (an? )?(24|36|48))",
+    "fact": "volts",
+    "is": 12
+   },
+   {
+    "when": "(?<![\\d.])(?<!\\b(panels?|arrays?|alternators?|chargers?)[ -])(24|36|48|72)[ -]?v(olts?|dc)?\\b(?! ?-?(solar )?(panels?|arrays?|modules?|pv|alternators?)\\b)",
+    "fact": "volts",
+    "is": "$"
+   },
+   {
+    "when": "(?<![\\d.])(?<!\\b(two|2|pair of|four|4|six|6|eight|8) (x )?(old |dead |tired |lead[- ]acid )?)6[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 6
+   },
+   {
+    "when": "\\b(two|2|pair of) (x )?(old |dead |tired |lead[- ]acid )?6[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 12
+   },
+   {
+    "when": "\\b(six|6) (x )?(old |dead |tired |lead[- ]acid )?6[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 36
+   },
+   {
+    "when": "\\b(eight|8) (x )?(old |dead |tired |lead[- ]acid )?6[ -]?v(olts?)?\\b",
+    "fact": "volts",
+    "is": 48
+   },
+   {
+    "cond": "below_freezing",
+    "fact": "heated",
+    "is": true
+   },
+   {"when": "(?<![\\d.])(?:8[1-9]|9\\d|1\\d\\d) ?-?(?:lbs?\\.?|pounds?|#)[ -]?(?:of )?(?:thrust|terrova|ulterra|ultrex|powerdrive|power drive|endura|maxxum|riptide|vantage|traxxis|trolling)\\b|\\bthrust (?:of |is |at )?(?:8[1-9]|9\\d|1\\d\\d) ?-?(?:lbs?|pounds?)?\\b(?! ?-?v)", "fact": "volts", "is": 36},
+   {"when": "(?<![\\d.])(?:5[6-9]|6\\d|7\\d|80) ?-?(?:lbs?\\.?|pounds?|#)[ -]?(?:of )?(?:thrust|terrova|ulterra|ultrex|powerdrive|power drive|endura|maxxum|riptide|vantage|traxxis|trolling)\\b|\\bthrust (?:of |is |at )?(?:5[6-9]|6\\d|7\\d|80) ?-?(?:lbs?|pounds?)?\\b(?! ?-?v)", "fact": "volts", "is": 24},
+   {"when": "(?<![\\d.])(?:[1-4]\\d|5[0-5]) ?-?(?:lbs?\\.?|pounds?|#)[ -]?(?:of )?(?:thrust|terrova|ulterra|ultrex|powerdrive|power drive|endura|maxxum|riptide|vantage|traxxis|trolling)\\b|\\bthrust (?:of |is |at )?(?:[1-4]\\d|5[0-5]) ?-?(?:lbs?|pounds?)?\\b(?! ?-?v)", "fact": "volts", "is": 12},
+   {"when": "\\b(stops?|stopping|cuts?(?: off)?|cut-?offs?|shuts?(?: off)?|blocks?|prevents?|disables?|refuses? to|must not|should not|cannot)\\b[^.;,]{0,24}\\bcharg\\w*[^.;,]{0,24}\\b(below|under|at|in) (freezing|32|the cold)|\\blow[- ]temp\\w* (charg\\w* )?(cut-?off|protection)\\b", "fact": "low_temp_cutoff", "is": true, "firm": true},
+   {
+    "when": "self.?heat\\w*|heated (lithium |lifepo4 )?batter\\w*|with (a )?(built.in )?heat(er|ing)\\b",
+    "fact": "heated",
+    "is": true
+   },
+   {
+    "when": "(?<![\\d.])\\d{2,3} ?ah\\b|(?<![\\d.])\\d{2,3} ?amp.?hours?\\b",
+    "fact": "ah",
+    "min": "$",
+    "upto": 1.4
+   },
+   {
+    "when": "\\b(group|grp|bci)[ -]?(size )?22NF\\b",
+    "fact": "group",
+    "is": "22NF"
+   },
+   {
+    "when": "\\b(group|grp|bci)[ -]?(size )?24\\b",
+    "fact": "group",
+    "is": "24"
+   },
+   {
+    "when": "\\b(group|grp|bci)[ -]?(size )?27\\b",
+    "fact": "group",
+    "is": "27"
+   },
+   {
+    "when": "\\b(group|grp|bci)[ -]?(size )?31\\b",
+    "fact": "group",
+    "is": "31"
+   },
+   {
+    "when": "\\b(group|grp|bci)[ -]?(size )?8D\\b",
+    "fact": "group",
+    "is": "8D"
+   },
+   {
+    "when": "(?<![\\d.])\\d{2,3} ?-?a(mps?)?( of)? (continuous|output|discharge|draw|current)\\b",
+    "fact": "bms_a",
+    "min": "$"
+   },
+   {
+    "when": "(?<![\\d.])\\d{2,3} ?-?a(mps?)?\\b(?! ?-?(h\\b|hours?|charg\\w*|breaker|fuse))",
+    "fact": "bms_a",
+    "min": "$",
+    "with": "trolling|\\bmotor\\b"
+   },
+   {
+    "when": "\\bquest\\b",
+    "fact": "bms_a",
+    "min": 60,
+    "with": "trolling|minn ?kota|\\bmotor\\b"
+   }
+  ],
+  "twins": [
+   "ah",
+   "wh"
+  ],
+  "usual": {
+   "fact": "ah",
+   "min": 100,
+   "volts": 12,
+   "unless": [
+    "ah",
+    "wh",
+    "volume_in3",
+    "weight_lb",
+    "group"
+   ],
+   "skip": "kayak|canoe|\\bsmall|light ?weight|portable|\\bgate\\b|50 ?ah",
+   "say": "one standard battery"
+  }
+ }
+}

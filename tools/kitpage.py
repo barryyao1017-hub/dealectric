@@ -315,7 +315,7 @@ def apply(slug: str, local: bool) -> dict:
     # From the first edit of src/ through the kit commit and the page, one holder: nothing else builds or commits here (DLC-267).
     with repolock.hold("kitpage"):
         dirty = [l for l in subprocess.run(["git", "status", "--porcelain", "src", "docs"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
-                 if not l.endswith(("docs/offers.json", "docs/price-history.json"))]
+                 if not l.endswith(("docs/offers.json", "docs/price-history.json", "docs/app-data.json"))]
         if dirty:
             return {"slug": slug, "status": "skipped", "reason": "src/ or docs/ has uncommitted changes"}
         # 1. products and the kit, cart-tested, committed first (abpage.apply refuses a dirty src/)

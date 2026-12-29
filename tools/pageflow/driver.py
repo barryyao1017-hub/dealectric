@@ -498,7 +498,7 @@ def products(run: str) -> list[dict]:
         if not errs:
             with repolock.hold("pageflow"):
                 dirty = [l for l in A.sh("git", "status", "--porcelain", "src", "docs").stdout.splitlines()
-                         if not l.endswith(("docs/offers.json", "docs/price-history.json"))]
+                         if not l.endswith(("docs/offers.json", "docs/price-history.json", "docs/app-data.json"))]
                 if dirty:
                     errs.append("src/ or docs/ has uncommitted changes")
                 else:

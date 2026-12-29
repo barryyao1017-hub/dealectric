@@ -4547,6 +4547,11 @@ def main():
     facts.on_build(ALL_PRODUCTS, best_offer, amz_price, pidx)
     dashmeta.write(os.path.join(repo, "worker", "src", "dash-meta.json"), PRODUCTS, GAP_PAGES, COMPARISONS, KITS, LINKS,
                    codes_path, urls, lmap)
+    # The assistant app at /mcp reads the day's codes and ship dates from this file (mcp/live/app_data.py; Barry 12-29). When
+    # it refuses to write (a broken input), it puts the last published file back, and the site's build goes on.
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(repo, "mcp", "live", "app_data.py"), "--repo", repo,
+                    "--offers", os.path.join(out, "offers.json"), "--out", os.path.join(out, "app-data.json")])
     sync_tree(out, final)
     shutil.rmtree(out, ignore_errors=True)
     print(f"built {len(urls)} pages -> {final}; {len(PRODUCTS)} offers -> {os.path.relpath(lm, repo)}")

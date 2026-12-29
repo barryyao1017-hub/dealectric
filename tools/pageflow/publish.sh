@@ -5,8 +5,8 @@
 set -u
 cd "$(dirname "$0")/../.."
 log(){ echo "[publish $(date +%H:%M:%S)] $*"; }
-if [ -n "$(git status --porcelain src docs worker/src | grep -v -e 'docs/offers.json$' -e 'docs/price-history.json$')" ]; then log "src/ or docs/ dirty: commit or finish the apply first"; exit 2; fi
-git checkout -q -- docs/offers.json docs/price-history.json 2>/dev/null
+if [ -n "$(git status --porcelain src docs worker/src | grep -v -e 'docs/offers.json$' -e 'docs/price-history.json$' -e 'docs/app-data.json$')" ]; then log "src/ or docs/ dirty: commit or finish the apply first"; exit 2; fi
+git checkout -q -- docs/offers.json docs/price-history.json docs/app-data.json 2>/dev/null
 # The apply step's builds rewrite growth/stock/ (facts snapshot, page queue: src/facts.py) without committing it; a dirty
 # file there made the merge below refuse silently, so every push was non-fast-forward (2026-12-06-pf-02). Commit it first.
 if [ -n "$(git status --porcelain growth/stock)" ]; then git add -A growth/stock && git commit -q -m "pageflow: facts snapshot from the apply build"; fi
