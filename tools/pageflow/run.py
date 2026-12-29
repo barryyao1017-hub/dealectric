@@ -54,6 +54,8 @@ import maps as M  # noqa: E402
 import propose as P  # noqa: E402
 import retire as R  # noqa: E402
 import angles as AF  # noqa: E402  (angle-first pages, Barry 12-13)
+sys.path.append(str(Path(__file__).resolve().parents[1]))   # tools/, last: nothing there may shadow this folder
+import deploypending as DP  # noqa: E402
 import orders as O  # noqa: E402  (the learning loop's orders, Barry 12-20)
 
 ROOT = C.ROOT
@@ -307,9 +309,11 @@ def do_publish(run: str) -> dict:
     if r.returncode:
         out["error"] = f"publish exit {r.returncode}"
         return out
-    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before:
-        d = sh("bash", "worker/deploy.sh", timeout=900)
-        out["worker"] = "deployed" if d.returncode == 0 else "deploy failed: " + (d.stderr or d.stdout)[-200:]
+    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before or DP.pending():
+        ok, detail = DP.deploy("page flow")   # DLC-515: two tries; a failure is left pending for the next publish to retry
+        out["worker"] = "deployed" if ok else "deploy failed, pending a retry: " + detail[-200:]
+        if not ok:
+            out["error"] = "worker deploy failed (pending): " + detail[-200:]
     extra = [p for r in res for p in r.get("new_records") or []]   # product pages a comparison page's research added
     out["new_records"] = extra
     urls = [f"https://dealectric.com/{p}" for p in dict.fromkeys(pages + extra)]
@@ -493,9 +497,11 @@ def publish_group(runs: list[str], publish: bool, live_pending: list[str]) -> di
     if r.returncode:
         out["error"] = f"publish exit {r.returncode}"
         return out
-    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before:
-        d = sh("bash", "worker/deploy.sh", timeout=900)
-        out["worker"] = "deployed" if d.returncode == 0 else "deploy failed: " + (d.stderr or d.stdout)[-200:]
+    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before or DP.pending():
+        ok, detail = DP.deploy("page flow")   # DLC-515: two tries; a failure is left pending for the next publish to retry
+        out["worker"] = "deployed" if ok else "deploy failed, pending a retry: " + detail[-200:]
+        if not ok:
+            out["error"] = "worker deploy failed (pending): " + detail[-200:]
     if live_pending:
         i = sh("python3.12", "tools/indexnow.py", *live_pending)
         out["indexnow"] = (i.stdout or i.stderr).strip()[-120:]

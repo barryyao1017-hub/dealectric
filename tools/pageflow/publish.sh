@@ -27,10 +27,12 @@ for try in 1 2 3 4; do
       done
       python3.12 -c "import ast; [ast.parse(open(f).read()) for f in (\"src/gaps.py\",\"src/products.py\")]" || { echo "merged src does not parse"; git merge --abort; exit 5; }
       REPOLOCK_HELD=1 python3.12 src/build.py > "${TMPDIR:-/tmp}/pageflow-publish-build.log" 2>&1 || { echo "build failed after merge"; tail -5 "${TMPDIR:-/tmp}/pageflow-publish-build.log"; git merge --abort; exit 6; }
-      python3.12 tools/docsguard.py | tail -1
+      # DLC-515: the guard was piped through tail, which dropped its exit code, so a refusal was printed and the merge went on
+      g=$(python3.12 tools/docsguard.py 2>&1) || { echo "docs guard refused after the merge build: $(echo "$g" | tail -2)"; git merge --abort; exit 9; }
+      echo "$g" | tail -1
       if [ "${REINDEX:-}" = 1 ]; then python3.12 tools/research_library.py build >/dev/null 2>&1; git add growth/focus/ab/LIBRARY.md growth/focus/ab/library.json; fi
       git add -A src docs worker/src growth/stock
-      git commit -q --no-edit -m "Merge main into the page flow run; docs rebuilt from the merged src" || true
+      git commit -q --no-edit -m "Merge main into the page flow run; docs rebuilt from the merged src" || echo "merge commit did not land; the push below will be refused and the loop tries again"
     ' || { log "merge failed ($?)"; exit 1; }
   fi
   if git push -q origin HEAD:main; then log "pushed $(git rev-parse --short HEAD)"; exit 0; fi

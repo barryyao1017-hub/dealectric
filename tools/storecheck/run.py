@@ -884,6 +884,13 @@ def cmd_publish(argv: list[str]) -> int:
            "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>")
     c = sh(["git", "commit", "-q", "-m", msg])
     log("commit: " + ((c.stdout + c.stderr).strip()[-300:] or "ok"))
+    if c.returncode != 0 and sh(["git", "status", "--porcelain", "--", *paths]).stdout.strip():
+        # DLC-515: a refused commit (the commit guard, a hook) used to be only logged; the run then pushed its older
+        # commits and stamped itself published. A non-zero exit with a clean tree just means there was nothing to commit.
+        log("the day's commit did not land and its changes are still in the tree, so nothing was pushed. Fix what the "
+            "commit line above names (python3.12 tools/repolock.py status), then run publish again.")
+        mark("end (exit 1)")
+        return 1
     if not push:
         log("--no-push: stopping before push and deploy")
         return 0
@@ -919,10 +926,15 @@ def cmd_publish(argv: list[str]) -> int:
         mark("end (exit 1)")
         return 1
     log("pushed")
-    if (ROOT / "worker" / "src" / "links-map.json").read_bytes() != before:
+    # DLC-515: a failed deploy used to be only logged, and the next publish, its map unchanged, never retried it. Now it
+    # is tried twice, a failure leaves a marker every publish (this one and the page flow's) retries, and the run exits 2.
+    import deploypending as DP
+    deploy_failed = ""
+    if (ROOT / "worker" / "src" / "links-map.json").read_bytes() != before or DP.pending():
         tok = subprocess.run(["security", "find-generic-password", "-s", "cloudflare-workers-token", "-w"], capture_output=True, text=True).stdout.strip()
-        dp = sh(["bash", "worker/deploy.sh"], timeout=600, env={**os.environ, "CLOUDFLARE_API_TOKEN": tok})
-        log("worker deploy: " + ("ok" if dp.returncode == 0 else (dp.stdout + dp.stderr).strip()[-300:]))
+        ok, detail = DP.deploy("store check", timeout=600, env={**os.environ, "CLOUDFLARE_API_TOKEN": tok})
+        log("worker deploy: " + ("ok" if ok else detail[-300:]))
+        deploy_failed = "" if ok else detail[-300:]
     time.sleep(90)   # let GitHub Pages publish
     changed = d.state.get("changed") or {}
     by = {p["slug"]: p for p in U.fresh_products()}
@@ -938,7 +950,14 @@ def cmd_publish(argv: list[str]) -> int:
         r = sh([sys.executable, "tools/indexnow.py", *index_urls[:1000]])
         log("indexnow: " + (r.stdout or r.stderr).strip()[-200:])
     d.state["published"] = time.strftime("%Y-%m-%d %H:%M")
+    if deploy_failed:
+        d.state["worker_deploy"] = "failed, pending: " + deploy_failed
     d.save()
+    if deploy_failed:
+        log("the pages are live, but the Worker deploy failed twice, so new or moved /go/ links may open old pages until it "
+            "lands. It is marked pending and every publish retries it; to retry now: python3.12 tools/deploypending.py retry")
+        mark("end (exit 2)")
+        return 2
     mark("end (exit 0)")
     log(f"done; {d.state['headline']}; /go/ failures: {len(bad)}; {U.llm.usage_line()}")
     return 0
