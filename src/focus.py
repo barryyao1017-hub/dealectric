@@ -14,16 +14,16 @@ rivals_checked (the date other brands' prices in skip were read).
 BUYBOX = {
     # W3-aurzen-travelplay-autocinema-tesla-model-y-L1, 2026-10-28. Dossier: growth/focus/aurzen-travelplay-autocinema-tesla-model-y/dossier.md
     "aurzen-travelplay-autocinema-tesla-model-y": {
-        "headline": "A 47-inch movie screen for the parked 2025–26 Model Y: {after} with code {code}, last passed in Aurzen's cart {date}",
+        "headline": "A 47-inch movie screen for a parked 2025–26 Model Y costs $119.99 at Aurzen (read 2026-12-28)",
         "proof": [
             "<strong>A 46.6-inch picture</strong> fits the rear panel, about 34 times the area of the Model Y's 8-inch rear screen "
             "(our arithmetic, 16:9; the full size needs tailgate mode or a roof-mounted projector).",
-            "<strong>{after} with code {code}</strong>, about what Tesla charges for its glass-roof sunshade alone ($105 on 2026-10-28), "
-            "and this one is also a movie screen.",
+            "<strong>The TravelPlay AutoCinema costs $119.99</strong>, $14.99 more than Tesla's glass-roof sunshade ($105 on 2026-10-28), "
+            "and doubles as a movie screen.",
             "<strong>A two-hour movie with Camp Mode on uses about 2–3%</strong> of a Long Range battery in mild weather "
             "(our estimate from owner and press measurements; about 5% near freezing).",
         ],
-        "all_in": "It needs a projector: with Aurzen's ZIP ($259.99) the whole setup is about $368. Best after dark: "
+        "all_in": "The screen needs a separate projector. The TravelPlay AutoCinema ($119.99) and Aurzen's ZIP projector ($259.99) total $379.98. Best after dark: "
                   "a 100–200 lumen projector washes out in a sunny cabin.",
         "pick": [
             "You have a 2025–2026 Model Y with the see-through glass roof (Premium, Performance).",
@@ -143,13 +143,13 @@ BUYBOX = {
     # W3-allpowers-s2000-pro-sp037-solar-kit-L1, 2026-10-29. Dossier: growth/focus/allpowers-s2000-pro-sp037-solar-kit/dossier.md
     # The two-item route (station + panel with BULKRATE) is cheaper than the kit; both items link through our own /go/.
     "allpowers-s2000-pro-sp037-solar-kit": {
-        "headline": "ALLPOWERS's US store says the kit's 400 W SP037 panel \"dispatches from Dec 31, 2026\" (read 2026-12-25). 2,400 W from a 13 kg station plus a 400 W panel for {after} with code {code}, last passed in ALLPOWERS' cart {date}{ends}",
+        "headline": "The kit pairs a 2,400 W, 13 kg station with a 400 W panel for {after} through our link with code {code}, last passed in ALLPOWERS' cart {date}{ends}. The kit ships Dec 31, 2026, the date ALLPOWERS's US store gives for the included 400 W panel (read 2026-12-30).",
         "proof": [
-            "<strong>2,400 W from a 13 kg station</strong>: the most inverter per dollar of the solar generator kits near "
-            "$1,000 we checked on 2026-10-29 ($0.36 per continuous watt as two items with BULKRATE).",
-            "<strong>$857.07 as two items with BULKRATE</strong>: the <a href=\"https://dealectric.com/go/allpowers-s2000-pro-1451wh\" rel=\"sponsored nofollow noopener\">S2000 Pro</a> "
+            "<strong>2,400 W from a 13 kg station</strong> works out to about $0.37 per continuous watt at "
+            "$882.64 through our link with DEALECTRIC12 (cart-tested 2026-12-29). The code takes $120.36 off the $1,003 price at ALLPOWERS (read 2026-12-30).",
+            "<strong>$857.07 as two items in the 2026-10-29 cart test</strong>: the <a href=\"https://dealectric.com/go/allpowers-s2000-pro-1451wh\" rel=\"sponsored nofollow noopener\">S2000 Pro</a> "
             "and the <a href=\"https://dealectric.com/go/allpowers-sp037-400w-solar-panel\" rel=\"sponsored nofollow noopener\">SP037 panel</a> added to "
-            "ALLPOWERS' cart separately (our cart test 2026-10-29; code ends 2026-11-15), $9.63 less than the kit with {code}. The kit's 400 W SP037 panel \"dispatches from Dec 31, 2026\" (read 2026-12-25).",
+            "ALLPOWERS' cart separately with BULKRATE, which expired 2026-11-15. The kit ships Dec 31, 2026, the dispatch date for its included 400 W panel (read 2026-12-30).",
             "<strong>One 400 W panel refills it in about 5–6 hours</strong> of good sun; two in series take about 3 on units "
             "made after mid-2024 (our estimates).",
         ],
@@ -159,7 +159,7 @@ BUYBOX = {
         "pick": [
             "You need 2,400 W from a station one person can lift: a microwave, kettle, saw or sump pump.",
             "You'll use it occasionally (camping, outages), not daily.",
-            "Buyers who can wait for the kit's 400 W SP037 panel, which ALLPOWERS says \"dispatches from Dec 31, 2026\" (read 2026-12-25).",
+            "Buyers who can wait for the kit to ship Dec 31, 2026, the date ALLPOWERS lists for the included 400 W panel (read 2026-12-30).",
         ],
         "skip": [
             "The station mostly stays put (home backup, a van, a cabin): ALLPOWERS' R2500 V2 + SP037 ($852.62 as two items "
