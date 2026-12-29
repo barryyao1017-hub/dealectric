@@ -46,8 +46,21 @@ export default {
     ctx.waitUntil(pollImpact(env).catch((e) => console.error("impact poll failed", e)));
     ctx.waitUntil(syncMeta(env).catch((e) => console.error("dashboard meta sync failed", e)));
     ctx.waitUntil(refreshDashCache(env).catch((e) => console.error("dashboard cache refresh failed", e)));
+    ctx.waitUntil(dropOldClicks(env, event.scheduledTime).catch((e) => console.error("old clicks not deleted", e)));
   },
 };
+
+// The privacy page promises that /go/ click records are kept for 13 months and then deleted (Barry, 2026-12-29). Once a
+// day, in the first run after midnight UTC. Nothing is that old before November 2027.
+const CLICK_MONTHS = 13;
+async function dropOldClicks(env, now) {
+  const d = new Date(now), day = d.getUTCDate();
+  if (d.getUTCHours() !== 0 || d.getUTCMinutes() >= 30) return 0;
+  d.setUTCMonth(d.getUTCMonth() - CLICK_MONTHS);
+  if (d.getUTCDate() !== day) d.setUTCDate(0); // Mar 31 less 13 months is the last of February, never early March
+  const r = await env.DB.prepare("DELETE FROM clicks WHERE ts < ?1").bind(d.toISOString()).run();
+  return r.meta?.changes ?? 0;
+}
 
 // ---------------------------------------------------------------- pages (GitHub Pages pass-through)
 // Every page and file reaches the visitor exactly as the origin sends it, crawlers included: no headers added, no
