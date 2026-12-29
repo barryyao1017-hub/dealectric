@@ -1,0 +1,101 @@
+"""Second look at every Shopify price just before the page step (README mistake pattern 99).
+
+A run can take a day or two, and store sales end in the middle of it: on 12-29 a sweep found about 95 of 1,250 products had
+changed price or stock since their read the day before (Christmas sales ended at Revopoint, Birdfy, Amazfit, Vantrue).
+This opens one background tab per store, asks the store's own product data for each product (1.3 s apart) and prints the
+products whose price or availability differs from the run's read. It decides nothing: reread the products it lists
+(upkeep/read.py), fix their records, then run `pages`.
+
+    python3.12 tools/storecheck/pricesweep.py [--day 2026-12-28] [--stores 3]
+Writes growth/stock/<day>/sweep.jsonl ({slug, then, now}: price, crossed-out price, available) and prints MOVE lines.
+"""
+from __future__ import annotations
+
+import collections
+import json
+import re
+import sys
+import time
+import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+JS = """(async()=>{const H=%s,o={};for(const h of H){try{const r=await fetch(h+'.js');
+if(r.ok){const d=await r.json();o[h]=d.variants.map(v=>[v.id,v.price/100,v.compare_at_price?v.compare_at_price/100:null,v.available])}
+else o[h]=r.status}catch(e){o[h]='ERR'}await new Promise(s=>setTimeout(s,1300))}window.__sw=JSON.stringify(o)})();1"""
+
+
+def opt(k, default=None):
+    return sys.argv[sys.argv.index(k) + 1] if k in sys.argv else default
+
+
+def moved(then: list, now) -> bool:
+    return isinstance(now, list) and (abs(now[1] - then[0]) > 0.02 or bool(now[3]) != bool(then[2]))
+
+
+def main() -> int:
+    import codesweep as C
+    day = opt("--day") or sorted((ROOT / "growth" / "stock").glob("2*/reads.jsonl"))[-1].parent.name
+    folder = ROOT / "growth" / "stock" / day
+    last = {}
+    for line in (folder / "reads.jsonl").open():
+        r = json.loads(line)
+        if r.get("variant") and r.get("v_price"):
+            last[r["slug"]] = r
+    by = collections.defaultdict(list)
+    for r in last.values():
+        u = r.get("final_url") or r["url"]
+        m = re.search(r"https?://[^/]+((?:/[^?#]*)?/products/[^/?#]+)", u)   # keep /en-us/ (DDPAI): the bare path is another market
+        if m:
+            by[urllib.parse.urlsplit(u).netloc].append((r, m.group(1), u))
+    rows: list[dict] = []
+
+    def store(item):
+        host, items = item
+        ctx = C.new_context()
+        try:
+            t = C.Tab(items[0][2], ctx)
+            time.sleep(8)
+            handles, res = sorted({x[1] for x in items}), {}
+            for i in range(0, len(handles), 10):
+                chunk = handles[i:i + 10]
+                t.eval("window.__sw=null;1")
+                t.eval(JS % json.dumps(chunk))
+                for _ in range(40):
+                    time.sleep(1.5)
+                    got = t.eval("window.__sw")
+                    if got:
+                        res.update(json.loads(got))
+                        break
+                if any(res.get(c) == 429 for c in chunk):
+                    time.sleep(45)
+            t.close()
+            for r, h, _ in items:
+                v = res.get(h)
+                v = next((x for x in v if x[0] == r["variant"]), "gone") if isinstance(v, list) else v
+                rows.append({"slug": r["slug"], "then": [r["v_price"], r.get("v_compare"), r["v_avail"]], "now": v})
+        except Exception as e:   # noqa: BLE001 - one store's failure must not stop the others
+            print(f"  store {host}: {str(e)[:100]}", flush=True)
+        finally:
+            C.dispose_context(ctx)
+
+    try:
+        import japanthrottle as JT
+        stores = JT.tabs(int(opt("--stores") or 3))
+    except ImportError:
+        stores = int(opt("--stores") or 3)
+    with ThreadPoolExecutor(stores) as ex:
+        list(ex.map(store, sorted(by.items(), key=lambda x: -len(x[1]))))
+    (folder / "sweep.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    mv = [r for r in rows if moved(r["then"], r["now"])]
+    for r in mv:
+        print(f"MOVE {r['slug']}: ${r['then'][0]} → ${r['now'][1]}, {'available' if r['now'][3] else 'not available'}")
+    print(f"sweep: {len(rows)} products at {len(by)} stores, {len(mv)} moved since the read, "
+          f"{sum(not isinstance(r['now'], list) for r in rows)} not answered by the store's product data")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -161,6 +161,24 @@ def _new_slug(w: dict, products: list[dict]) -> str:
     return s
 
 
+def _variant(url: str | None) -> str | None:
+    return urllib.parse.parse_qs(urllib.parse.urlsplit(url or "").query).get("variant", [None])[0]
+
+
+def same_page(w: dict, x: dict) -> bool:
+    """The candidate is the listed product: same store page and same variant. When only one of the two names a variant, the
+    prices must agree within 3% (12-28, pattern 98: a station + panels kit was taken for the bare station on its page)."""
+    wu, xu = ((r.get("url") or "").split("?")[0].rstrip("/") for r in (w, x))
+    if not wu or wu != xu:
+        return False
+    wv, xv = _variant(w.get("url")), _variant(x.get("url"))
+    if wv == xv:
+        return True
+    if wv and xv:
+        return False
+    return bool(w.get("price") and x.get("price")) and abs(w["price"] - x["price"]) <= 0.03 * x["price"]
+
+
 def minimal_record(w: dict, products: list[dict], today: str, category: str) -> dict | None:
     if w.get("asin"):
         prog, url, price = "amazon:us", f"https://www.amazon.com/dp/{w['asin']}", None
@@ -255,9 +273,7 @@ def run(products: list[dict], statuses: dict, day_dir: Path, verify_read, max_re
             continue
         q = by.get(w.get("slug") or "")
         if not q:   # a product we list under another slug: same Amazon ASIN or same store page
-            wu = (w.get("url") or "").split("?")[0].rstrip("/")
-            q = next((x for x in products if (w.get("asin") and x.get("asin") == w["asin"]) or
-                      (wu and (x.get("url") or "").split("?")[0].rstrip("/") == wu)), None)
+            q = next((x for x in products if (w.get("asin") and x.get("asin") == w["asin"]) or same_page(w, x)), None)
         if not q:
             rec = minimal_record(w, products, today, p["category"])
             if not rec:
