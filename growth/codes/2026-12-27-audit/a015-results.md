@@ -1,0 +1,111 @@
+```json
+{
+  "items": [
+    {
+      "id": "c027",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "US/USD Nexus 5S variant 51050603675957 verified and cart cleared. /cart/add.js and the final /cart/clear.js returned HTTP 429 before AFECTRIC could be tested.",
+      "checked_at": "2026-12-29T01:16:16Z"
+    },
+    {
+      "id": "c152",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "/products/vantrue-n4?variant=44453310464309 showed “Your connection needs to be verified before you can proceed” before variant or cart access.",
+      "checked_at": "2026-12-29T01:16:37Z"
+    },
+    {
+      "id": "c160",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "/products/s1-pro-max?variant=51188169212213 showed “Your connection needs to be verified before you can proceed” before variant or cart access.",
+      "checked_at": "2026-12-29T01:16:53Z"
+    },
+    {
+      "id": "c181",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "/products/s1-pro-max?variant=51188169244981 showed “Your connection needs to be verified before you can proceed” before variant or cart access.",
+      "checked_at": "2026-12-29T01:17:23Z"
+    },
+    {
+      "id": "c212",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "/products/sonnet-1-pro?variant=50976638075189 showed “Your connection needs to be verified before you can proceed” before variant or cart access.",
+      "checked_at": "2026-12-29T01:17:53Z"
+    },
+    {
+      "id": "c216",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "/products/bundle-n5s-512gb?variant=68001161118005 showed “Your connection needs to be verified before you can proceed” before variant or cart access.",
+      "checked_at": "2026-12-29T01:18:23Z"
+    },
+    {
+      "id": "c225",
+      "verdict": "inconclusive",
+      "code_amount": null,
+      "subtotal": null,
+      "total": null,
+      "auto_total": null,
+      "lines": [],
+      "addons": [],
+      "discounts": [],
+      "matches_terms": null,
+      "message": null,
+      "evidence": "/products/bundle-n5s-256gb?variant=68001157710133 showed “Your connection needs to be verified before you can proceed” before variant or cart access.",
+      "checked_at": "2026-12-29T01:18:53Z"
+    }
+  ]
+}
+```

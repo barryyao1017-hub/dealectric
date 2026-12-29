@@ -1,0 +1,491 @@
+```json
+{
+  "items": [
+    {
+      "slug": "antlion-audio-modmic-uni-2-plus",
+      "page_product": "ModMic Uni 2+",
+      "identity": "match",
+      "identity_note": "Default Title selected",
+      "price": 64.95,
+      "list_price": null,
+      "cart_total": 64.95,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “ModMic Uni 2+”, “Default Title - $64.95 USD”, “ADD TO CART”; .js: available true, compare_at_price null; cart: one ModMic Uni 2+, total $64.95.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "anker-nano-charger-45w-with-usb-c-to-usb-c-cable-b2692",
+      "page_product": "Anker Nano Charger (45W) with USB-C to USB-C Cable, Black",
+      "identity": "match",
+      "identity_note": "Black selected; model B2692",
+      "price": 25.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Standard shipping delivers within 3–7 business days and is free."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love",
+        "start": null,
+        "end": null,
+        "url": "https://www.anker.com/christmas-sale",
+        "announced": false,
+        "evidence": "The Christmas sale is here! Save on gifts they'll love. Shop Now >>"
+      },
+      "evidence": "Page: “Model Number B2692”, “Black”, “$25.99”, “Add to Cart”; cart did not become readable after add; /cart returned 404.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "belkin-boostcharge-compact-usb-c-charger-45w-plus-usb-c-cable",
+      "page_product": "Compact USB-C Charger 30W, White",
+      "identity": "match",
+      "identity_note": "Opens on 30W Standalone; 45W + USB-C to USB-C Cable is selectable and its own page shows SKU WCA013dq1MWH-B6.",
+      "price": 39.99,
+      "list_price": null,
+      "cart_total": 39.99,
+      "auto_discounts": [
+        {
+          "label": "Bundle & save: Buy any 2 eligible items",
+          "amount": "15%",
+          "applies_in_cart": true,
+          "first_order": false
+        },
+        {
+          "label": "Bundle & save: Buy any 3 or more",
+          "amount": "25%",
+          "applies_in_cart": true,
+          "first_order": false
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Free Standard Shipping on $75+",
+        "Free 2-Day Shipping on $100+"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “45W + USB-C to USB-C Cable”, “$39.99”, “Add To Cart”; “Discount applies automatically in cart” for 2 or 3+ eligible items. Cart: one White 45W + cable, “Items (1) $39.99”, “Estimated total $39.99”; removed and cart showed “Your cart is currently empty.”",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "shokz-openfit-2",
+      "page_product": "OpenFit 2",
+      "identity": "match",
+      "identity_note": "Selected color not rendered; .js lists Black and Beige.",
+      "price": 179.95,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page rendered only “OpenFit 2” navigation; .js lists Black and Beige at 17995 cents, compare_at_price null, available false for both. The full buy box did not render.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "epoch-12v-105ah-essential-heated-12105a-h",
+      "page_product": "12V 105Ah Essential Series LiFePO4 Battery (1.34kWh), Heated",
+      "identity": "match",
+      "identity_note": "105Ah selected, SKU 12105A-H",
+      "price": 549.0,
+      "list_price": null,
+      "cart_total": 549.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Available to ship today"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “SKU 12105A-H”, “Heated”, “In Stock”, “$549”, “Available to ship today”; cart: one battery, “Total $549”.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "vatrer-12v-100ah-group-24-heated",
+      "page_product": "Vatrer 12V 100Ah Group 24 Heated Lithium Battery, 1 PACK",
+      "identity": "match",
+      "identity_note": "1 PACK selected",
+      "price": 299.99,
+      "list_price": 369.99,
+      "cart_total": 289.99,
+      "auto_discounts": [
+        {
+          "label": "Get $10 off your first order",
+          "amount": 10.0,
+          "applies_in_cart": true,
+          "first_order": true
+        }
+      ],
+      "availability": "in_stock",
+      "ship_words": [
+        "Shipping from US Warehouse",
+        "Estimated delivery between Dec 30 and Jan 04. Order within ."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Vatrer Christmas deals",
+        "headline": "Up to 65% off",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "🎄 Vatrer Christmas deals!🎁 – Up to 65% off! ✨Code: XMAS26"
+      },
+      "evidence": "Page: “1 PACK”, “$299.99 USD”, “$369.99 USD”, “Hurry-Only 4 Left in Stock!”; .js: 1 PACK available true; cart: “Get $10 off your first order”, total $289.99.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "battle-born-bb10012h-12v-100ah-heated-1-battery-kit",
+      "page_product": "100Ah 12V Heated LiFePO4 Deep Cycle Battery Kit, Heated / Standard",
+      "identity": "match",
+      "identity_note": "Heated / Standard selected, BB10012H-1KIT",
+      "price": 999.0,
+      "list_price": 1149.0,
+      "cart_total": 999.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "FREE Ground Shipping"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “BB10012H-1KIT”, “Heated / Standard”, “Sale price $999.00”, “Regular price $1,149.00”, “Add to Cart”; .js available true; cart total $999.00.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "anker-351-power-strip-12-outlets-a9192",
+      "page_product": "Anker 351 Power Strip, Black",
+      "identity": "match",
+      "identity_note": "Black selected",
+      "price": 28.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Standard shipping delivers within 3–7 business days and is free."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love",
+        "start": null,
+        "end": null,
+        "url": "https://www.anker.com/christmas-sale",
+        "announced": false,
+        "evidence": "The Christmas sale is here! Save on gifts they'll love. Shop Now >>"
+      },
+      "evidence": "Page: “12 AC outlets; Model Number: A9192”, “Black”, “$28.99”, “Add to Cart”; cart did not become readable after add; /cart returned 404.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "anker-usb-power-strip-12-in-1-35-w-a91f4",
+      "page_product": "Anker USB Power Strip (12-in-1, 35W), Black",
+      "identity": "match",
+      "identity_note": "Black selected",
+      "price": 29.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Standard shipping delivers within 3–7 business days and is free."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love",
+        "start": null,
+        "end": null,
+        "url": "https://www.anker.com/christmas-sale",
+        "announced": false,
+        "evidence": "The Christmas sale is here! Save on gifts they'll love. Shop Now >>"
+      },
+      "evidence": "Page: “Model number A91F4”, “Black”, “$29.99”, “Add to Cart”; cart did not become readable after add; /cart returned 404.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "anker-nano-charging-station-6-in-1-67-w-a9129",
+      "page_product": "Anker Nano Charging Station (6-in-1, 67W), Black Stone",
+      "identity": "match",
+      "identity_note": "Black Stone selected",
+      "price": 39.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Standard shipping delivers within 3–7 business days and is free."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love",
+        "start": null,
+        "end": null,
+        "url": "https://www.anker.com/christmas-sale",
+        "announced": false,
+        "evidence": "The Christmas sale is here! Save on gifts they'll love. Shop Now >>"
+      },
+      "evidence": "Page: “Model Number: A9129”, “Black Stone”, “$39.99”, “Add to Cart”; cart did not become readable after add; /cart returned 404.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "anker-prime-6-in-1-charging-station-140-w-a9128",
+      "page_product": "Anker Prime 6-in-1 Charging Station (140W)",
+      "identity": "match",
+      "identity_note": "No color selection rendered",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "Standard shipping delivers within 3–7 business days and is free."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "Christmas sale",
+        "headline": "Save on gifts they'll love",
+        "start": null,
+        "end": null,
+        "url": "https://www.anker.com/christmas-sale",
+        "announced": false,
+        "evidence": "The Christmas sale is here! Save on gifts they'll love. Shop Now >>"
+      },
+      "evidence": "Page: “Anker Prime 6-in-1 Charging Station (140W)”, “Sold Out”; no buy-box price displayed.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "eg4-6000xp",
+      "page_product": "EG4 6000XP Off-Grid Inverter",
+      "identity": "match",
+      "identity_note": "EG4 6000XP, SKU 1511090",
+      "price": 1499.99,
+      "list_price": 1629.99,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "ships_later",
+      "ship_words": [
+        "On backorder· Expected to ship in May",
+        "Order now to reserve yours. We'll ship it as soon as new stock arrives."
+      ],
+      "ships_text": "May",
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “EG4 6000XP Off-Grid Inverter”, “$1,629.99”, “$1,499.99”, “ADD TO CART”, “On backorder· Expected to ship in May”. The May notice has no year and is stale; date is unknown. Cart control could not be activated.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "aims-power-picoglf60w48v240vs-6000-w-inverter-charger",
+      "page_product": "AIMS Power 6000 Watt Pure Sine Inverter Charger 48Vdc / 240Vac Input & 120/240Vac Split Phase Output",
+      "identity": "match",
+      "identity_note": "SKU PICOGLF60W48V240VS",
+      "price": 2248.86,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “SKU: PICOGLF60W48V240VS”, “$2,248.86”, “ADD TO CART”; cart retry navigated to a blank page, so total was not read.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "logitech-g435-lightspeed",
+      "page_product": "Logitech G435 LIGHTSPEED Wireless Gaming Headset, Black and Neon Yellow",
+      "identity": "match",
+      "identity_note": "Black and Neon Yellow selected",
+      "price": 79.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unavailable",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": {
+        "name": "GREAT GIFTS, BETTER DEALS",
+        "headline": "BOGO 30%",
+        "start": null,
+        "end": null,
+        "url": null,
+        "announced": false,
+        "evidence": "GREAT GIFTS, BETTER DEALS | BOGO 30%"
+      },
+      "evidence": "Page: “G435 LIGHTSPEED Wireless Gaming Headset”, “$79.99”, “Color Black and Neon Yellow”, “Not available”.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "revopoint-pop-3-plus",
+      "page_product": "POP 3 Plus Standard Edition",
+      "identity": "match",
+      "identity_note": "POP 3 Plus Standard Edition selected",
+      "price": 557.0,
+      "list_price": 619.0,
+      "cart_total": 557.0,
+      "auto_discounts": [],
+      "availability": "in_stock",
+      "ship_words": [
+        "Usually, free shipping for most 3D scanners, 3-5 working days fast receipt."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “POP 3 Plus Standard Edition”, “Sale price $557.00”, “Regular price $619.00”, “Add to cart”; .js available true; cart one Standard Edition, total $557.00.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "ecoflow-rapid-power-bank-25-000mah-170w",
+      "page_product": "EcoFlow RAPID Power Bank (25,000mAh, 170W), Silver",
+      "identity": "match",
+      "identity_note": "Silver displayed first; all colors sold out in .js",
+      "price": 85.99,
+      "list_price": 109.0,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "sold_out",
+      "ship_words": [
+        "Free shipping for all! *No shipment to outlying areas (including Puerto Rico, Hawaii, and Alaska.)"
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “USD $85.99”, “$109”, “SOLD OUT”, “United States (English / $ USD)”; .js Silver, Green and Black available false.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "microsoft-xbox-wireless-headset-2024",
+      "page_product": "Microsoft Xbox Wireless Headset Xbox Series X/S, Xbox One, and Windows Devices, New",
+      "identity": "match",
+      "identity_note": "New selected; page advertises up to 20 hours battery life",
+      "price": 119.99,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [
+        "Due to Lithium Battery Restrictions, some shipping options are unavailable."
+      ],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Microsoft Xbox Wireless Headset”, “Condition New”, “$119.99”, “up to 20 hours of battery life”; no purchase control rendered, so stock and cart total could not be read.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "shining-3d-freescan-ue-pro2",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page returned 403",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page: “403 - Forbidden | Access to this page is forbidden.”",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "creaform-handyscan-3d-pro",
+      "page_product": "Creaform HandySCAN 3D PRO Series",
+      "identity": "not_a_product_page",
+      "identity_note": "Informational series page with Get Pricing; no buy box",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unavailable",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": true,
+      "store_sale": null,
+      "evidence": "Page: “Creaform HandySCAN 3D PRO Series”, “Get Pricing”; no price or purchase control.",
+      "read_at": "2026-12-28T05:28:08Z"
+    },
+    {
+      "slug": "reolink-go-pt-ultra-also-sold-as-go-series-g440",
+      "page_product": null,
+      "identity": "blocked",
+      "identity_note": "Store page did not render in browser",
+      "price": null,
+      "list_price": null,
+      "cart_total": null,
+      "auto_discounts": [],
+      "availability": "unclear",
+      "ship_words": [],
+      "ships_text": null,
+      "ships_date": null,
+      "waiting_item": null,
+      "usd_us_store": null,
+      "store_sale": null,
+      "evidence": "Page browser read failed: document body was null on both attempts. HTTP response contained product information, but rendered buy box and cart were not readable.",
+      "read_at": "2026-12-28T05:28:08Z"
+    }
+  ]
+}
+```
