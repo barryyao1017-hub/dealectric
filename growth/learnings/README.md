@@ -53,6 +53,17 @@ each job in one workflow. So:
 - **Explore** (the rest): a page shape the maps do not hold (`shape`: at least 10 pages, no upper limit, the loop sizes
   the batch from the evidence), a new category (`cluster`), products we do not list from a brand that sells
   (`coverage`), and copy changes or paired tests on live pages, for the buy-link handover (`rework`).
+- **Own-code brands** (Barry 2026-12-29; `codebrands.py`, run by `leads.py`). The leads follow sales, so a brand whose
+  Dealectric-only code had not sold yet got no orders: on 12-29, 13 of the 44 code brands had none. Standing rule, every
+  review: each brand with a working, published exclusive code in `src/coupons.json` must have its code page live and
+  printing the code, and a `coverage` order, open or done. `code-brands.md` in the review's folder lists every code
+  brand with its records, pages, orders and what it lacks; the review queues `code-orders-draft.json` (one coverage
+  order per brand that lacks one; a brand at 10+ records and 20+ comparison pages counts as covered) and says in
+  review.md what it queued and what the earlier ones built. These orders are outside the exploit / explore split and
+  judged as experiment H-18. A code brand whose products sit in no cluster waits on H-17 (a `cluster` order per held
+  code): until that graduates the review lists those brands and orders a cluster only where the evidence supports one.
+  A code brand with no records is the inbox's (its coverage order). Per-product code pages (shape `code-check`, H-16)
+  spread to every code brand only if H-16 graduates.
 - **Two inputs that show what we lack** (`demand.py`): the demand read (ChatGPT's own searches where we were absent,
   connector calls that returned nothing, feedback notes, products that sold in no cluster) and the rival read (who is
   linked on the canary's prompts where we no longer are; `--deep N` has the worker compare page against page).

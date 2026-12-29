@@ -19,6 +19,9 @@ The review decides; this file counts. From growth/learnings/trend.jsonl (28 days
 
 orders-draft.json is a starting point for `tools/pageflow/orders.py add --file`: one exploit order per cluster that has
 leads. The review edits it (drops, merges, adds the explore orders and the why) before anything is queued.
+
+It also runs codebrands.py (the own-code rule, Barry 2026-12-29), which writes code-brands.md and code-orders-draft.json
+into the same folder: sales order the leads, so a code that has not sold yet would otherwise get no pages.
 """
 from __future__ import annotations
 
@@ -183,6 +186,9 @@ def main() -> int:
         L += ["", "## Product leads in no cluster (a cluster order would let the flow build for them)",
               *[f"- {r['product']} ({r['brand']}, category {cat['products'].get(r['product'], {}).get('category')}): weight {r['weight']}" for r in nocl]]
     (out / "leads.md").write_text("\n".join(L) + "\n")
+    import codebrands as CB   # the own-code rule (Barry 2026-12-29): every code brand's pages and coverage order, beside the leads
+    crs, cdr = CB.write(cat, today, folder)
+    print(f"growth/learnings/reviews/{folder}/code-brands.md: {len(crs)} own-code brands, {sum(1 for r in crs if r['need'])} missing something, {len(cdr)} coverage orders drafted")
     print(f"{(out / 'leads.md').relative_to(D.ROOT)}: {len(rows)} product leads, {len(brow)} brands, {len(doc['starting'])} pages starting, "
           f"{len(doc['steady'])} steady, {len(draft)} draft orders")
     return 0
