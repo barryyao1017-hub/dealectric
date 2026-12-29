@@ -155,7 +155,7 @@ def main() -> int:
     ncl = set(json.loads((D.ROOT / "growth/pageflow/clusters.json").read_text())["clusters"])
     L.append(f"- clusters: {len(ncl)} now; added {sorted(ncl - ocl) or '-'}; removed {sorted(ocl - ncl) or '-'}")
     L.append("- routine reports to read: " + ", ".join(
-        sorted(str(p.relative_to(D.ROOT)) for p in (D.ROOT / "growth/inbox").glob("2026-*.md") if p.stem >= since)
+        sorted(str(p.relative_to(D.ROOT)) for p in (D.ROOT / "growth/inbox").glob("20??-??-??.md") if p.stem >= since)   # any year (DLC-510: "2026-*" broke on 01-01)
         + sorted(str(p.relative_to(D.ROOT)) for p in (D.ROOT / "growth/storecheck").glob("*/REPORT.md") if p.parent.name >= since)))
     pf = [json.loads(x) for x in (D.ROOT / "growth/pageflow/log.jsonl").read_text().splitlines() if x.strip()]
     pf = [r for r in pf if str(r.get("date", "")) >= since]
