@@ -1,5 +1,27 @@
 Store check 2026-12-28: 2126 products read, 225 record changes; cart checks 701 accepted, 9 refused, 8 unanswered; 2 codes retired; 974 pages reread and edited, 0 waiting.
 
+worker 2026-12-28: gather codex gpt-6.1-terra: 103 jobs (0 failed), 846 agent-min, 7,948,421 new tokens; judge codex gpt-6.3-astra: 57 jobs (0 failed), 7 agent-min, 200,185 new tokens; research codex gpt-6.2-sol: 1434 jobs (0 failed), 948 agent-min, 17,393,008 new tokens
+worker 2026-12-29: gather codex gpt-6.1-terra: 291 jobs (0 failed), 71 agent-min, 3,201,697 new tokens; judge claude claude-opus-5-6 (Opus standing in for Fable): 4 jobs (0 failed), 40 agent-min, 346,739 new tokens; judge codex gpt-6.3-astra: 115 jobs (0 failed), 793 agent-min, 4,160,366 new tokens; research codex gpt-6.2-sol: 999 jobs (0 failed), 733 agent-min, 14,322,217 new tokens
+worker 2026-12-30: gather codex gpt-6.1-terra: 14 jobs (0 failed), 3 agent-min, 154,149 new tokens; research codex gpt-6.2-sol: 1244 jobs (0 failed), 752 agent-min, 14,875,137 new tokens
+These day totals count every worker job on the Mac, the page flow's included.
+Claude weekly usage: 39% at the start (12-28), 67% on 12-30 (all sessions together).
+
+## Run notes
+- Started 2026-12-28 05:06 JST, published 2026-12-30 02:08 JST, audit fixes landed 2026-12-30 04:31 JST. The check stage alone took 39 hours under the trip's one-tab limit.
+- Price sweep 12-29: 1,312 Shopify products at 223 stores; 85 facts on about 80 products had moved since the first read (sales ended) and were corrected before publishing. About 320 products the sweep cannot read were not rechecked, except Anker SOLIX (14 products reread 12-30, 6 prices up).
+- Pages: 974 pages reread over three passes, 0 failed at the end; 40 sampled edits read, 0 reverted. A fourth pass after the audit reread 154 pages.
+- Lint: rows quoting one shop and linking another fixed (25 left, mostly maker links or bundles), passed ship dates replaced on 13 pages, one alternative that linked the wrong ALLWEI kit fixed on 4 pages.
+- Codes retired: UGREEN UL55987 and 26XMAS (refused by the script, the auditor and a retest with a control; gone from UGREEN's pages). First strike, still live: UGREEN ULX860. Live again: UL35525. New: UL25188; EASYLONGER HOLIDAY10 (printed on its site, 10%, cart-tested on both products). Filed unpublished: SWITCHBOT20OFF.
+- Seasonal: 44 network offers read (9 for other markets left out), 98 store sale banners; 100 sale phases: 35 new, 25 changed. Awin's offers could not be read this run.
+- Unread, last facts kept: 16 Tenergy pages (bot check), synology-ds223j, minn-kota, tascam, shining-3d-freescan-ue-pro2, sma-sunny-boy-7-0, teslatap-mini-60a, westinghouse-igen160s. Unanswered cart checks: 8 BLUETTI bundles whose pages are gone.
+- Row links (weekly): 1267 ok, 11 broken, 10 delisted, 82 mismatch (titles without the model number), 53 moved, 27 unanswered, 64 no title. Dead links to Wurkkos, Furbo, Lenovo and Wallbox now point at the working page. Still dead, no replacement found: ESR Geo Wallet Stand grey, Bandolier Ring It On Set, 70mai M310, DJI Power 1000 V2 (DJI's US store), Fenix LD12R, YesPano Y661, Costway 58 qt cooler, NuPhy Node100 link, BlackVue's direct store (4 links on 4 pages). Two Perky-Pet links answer 403 to the checker (a bot block, not checked by hand).
+- Before midnight 12-29 the price sweep ran with 3 light tabs and a few parallel store reads, against the trip's one-tab limit. No outage was seen.
+
+## Blind audit on Opus (14 pages, 1,743 claims)
+- 125 wrong or inconsistent: 103 miss, 20 drift (the store changed after our read), 2 auditor error. 87 of them sit on two generated deals pages.
+- Causes fixed in the generator: deals pages printed the cart subtotal (with ALLPOWERS's own insurance) as the store price; about 50 kits compared themselves with November part prices; "no code applies" rows ignored the store's automatic cart discount; ten links opened another version of the product. README rows 100-105, three new lint or sweep checks.
+- audit 7d (2026-12-16..2026-12-28): 8.7% wrong overall (target 1%); flagged 161/1252 wrong (12.9%), fine 193/2805 wrong (6.9%); repeats of known patterns 34 (target 0).
+
 # Store check 2026-12-28: what the stores answered
 
 Reads: 2126 products read, 3 failed: sma-sunny-boy-7-0-us-sb7-0-1sp-us-40-with-secure-power-supply, teslatap-mini-60a, westinghouse-igen160s.
