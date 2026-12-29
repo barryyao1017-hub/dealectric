@@ -58,7 +58,7 @@ each job in one workflow. So:
   review: each brand with a working, published exclusive code in `src/coupons.json` must have its code page live and
   printing the code, and a `coverage` order, open or done. `code-brands.md` in the review's folder lists every code
   brand with its records, pages, orders and what it lacks; the review queues `code-orders-draft.json` (one coverage
-  order per brand that lacks one; a brand at 10+ records and 20+ comparison pages counts as covered) and says in
+  order per brand that lacks one; no brand is skipped for being deep already, Barry 12-29) and says in
   review.md what it queued and what the earlier ones built. These orders are outside the exploit / explore split and
   judged as experiment H-18. A code brand whose products sit in no cluster waits on H-17 (a `cluster` order per held
   code): until that graduates the review lists those brands and orders a cluster only where the evidence supports one.

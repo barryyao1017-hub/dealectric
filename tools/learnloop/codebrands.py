@@ -29,8 +29,6 @@ import record as R
 RETRY_FAILED_DAYS = 28   # a coverage order that failed is tried again after this long
 
 
-DEEP = (10, 20)           # records, comparison pages: a brand at or past both is covered already and gets no coverage order
-
 
 def code_slug(brand: str) -> str:
     """The brand's code page as the build names it; the spellings differ for names with & or an apostrophe."""
@@ -70,7 +68,7 @@ def rows(cat: dict, today: str) -> list[dict]:
         elif not clusters:
             if not any(o["kind"] == "cluster" and o["status"] != "failed" for o in mine):
                 need.append("cluster")
-        elif not has_cov and not (len(recs) >= DEEP[0] and len(comp) >= DEEP[1]):
+        elif not has_cov:   # deep brands too (Barry 12-29): no brand is skipped for having many pages
             need.append("coverage")
         if recs and not code_page:
             need.append("code page")
