@@ -63,6 +63,11 @@ In order; the first that fails is recorded on the line with its reason. A run in
 Score = prior x demand x value x rank. The build budget across clusters is split 70 / 20 / 10 between proven, adjacent
 and new clusters (`tier` in `clusters.json`).
 
+**Duplicate products** (Barry, 2026-12-29; `gappage.same_product`, shared by gap, A/B, kit and page flow drafts): a new
+product record is refused when its store page is already on file, unless it is clearly another version: both links name
+an option and the options differ, the price differs, or the sizes differ. It reads `src/products.py` from disk for every
+draft, so it also sees records added earlier in the same run. The page then names the existing record.
+
 ## One run (`run.py daily`)
 
 Only on a day the daily store check published (Barry 12-06): `daily` first looks for the "store check: daily run

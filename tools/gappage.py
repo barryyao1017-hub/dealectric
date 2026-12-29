@@ -126,10 +126,58 @@ def _url_key(u) -> str:
     return x.netloc.removeprefix("www.") + x.path.rstrip("/") + ("?" + q if q else "")
 
 
+def _variant(p: dict) -> str:
+    """The store option a record sells, when it names one: the link's variant, the draft's cart_variant, or "variant <id>" in
+    the model text. "" when it only names the page."""
+    from urllib.parse import urlsplit, parse_qsl
+    q = {k.lower(): v for k, v in parse_qsl(urlsplit(str(p.get("url") or "")).query)}
+    v = next((q[k] for k in ("variant", "varid", "sku", "id", "pid") if q.get(k)), None) or p.get("cart_variant")
+    if not v:
+        m = re.search(r"variant (\d{10,})", str(p.get("model") or ""))
+        v = m.group(1) if m else ""
+    return str(v).lower()
+
+
+def _sizes(p: dict) -> dict[str, set[str]]:
+    """The sizes in a record's name and model, by unit: {"mm": {"50"}, "ah": {"100"}}."""
+    out: dict[str, set[str]] = {}
+    for n, u in re.findall(r"(\d+(?:\.\d+)?)[\s-]*(mm|cm|inch|qt|quart|ah|wh|mah|kw|w|gb|tb|pack|a|v)\b",
+                           f"{p.get('name')} {p.get('model')}".lower().replace(",", "")):
+        out.setdefault({"quart": "qt"}.get(u, u), set()).add(n)
+    return out
+
+
+def same_product(a: dict, b: dict) -> bool:
+    """Are two records of one store page the same product? (Barry 12-29: refuse a repeated store page unless it is clearly
+    a different version; on 12-27 one run added VEVOR, WattCycle, Lumintop and Nitecore records twice, because the links
+    were bare and the model wording differed.) Two named options decide it by themselves. Otherwise the records are the
+    same unless the price differs, or both give a size in one unit and share none (50 mm and 75 mm lenses)."""
+    va, vb = _variant(a), _variant(b)
+    if va and vb:
+        return va == vb
+    norm = lambda m: re.sub(r"[^a-z0-9]", "", str(m or "").lower())   # noqa: E731
+    if norm(a.get("model")) and norm(a.get("model")) == norm(b.get("model")) and _url_key(a.get("url")) == _url_key(b.get("url")):
+        return True
+    if a.get("price") and b.get("price") and float(a["price"]) != float(b["price"]):
+        return False
+    sa, sb = _sizes(a), _sizes(b)
+    return not any(sa[u].isdisjoint(sb[u]) for u in sa.keys() & sb.keys())
+
+
+def _products_now():
+    """src/products.py as it is on disk. One process checks many drafts, so the imported module misses the records its own
+    run has added since (12-27: two Nitecore records two minutes apart)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_products_now", ROOT / "src/products.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def validate(draft: dict) -> list[str]:
     import amzcheck
     import gaps
-    import products as P
+    P = _products_now()
     errs = []
     page, prods = draft.get("page") or {}, draft.get("products") or []
     slug = draft.get("slug") or ""
@@ -147,20 +195,23 @@ def validate(draft: dict) -> list[str]:
         errs.append(f"slug {slug} already exists")
     progs = programs()
     new = {}
-    # Same store url = same product under another slug (2026-12-12: a page and a product line researched at once by the
-    # page flow pipeline each added a BougeRV PRO record). The draft must name the existing record instead.
-    by_url = {_url_key(p.get("url")): p for p in P.PRODUCTS if p.get("url")}
-    norm = lambda m: re.sub(r"[^a-z0-9]", "", str(m or "").lower())   # noqa: E731
+    # Same store page = same product under another slug, unless same_product() says it is another version. The draft must
+    # name the existing record instead.
+    page_of = lambda p: _url_key(p.get("url")).split("?")[0]   # noqa: E731
+    by_page: dict[str, list[dict]] = {}
+    for p in P.PRODUCTS:
+        if p.get("url"):
+            by_page.setdefault(page_of(p), []).append(p)
     for p in prods:
         s = p.get("slug", "")
         if s in have or s in new:
             errs.append(f"product {s} already exists"); continue
-        key = _url_key(p.get("url"))
-        twin = by_url.get(key) if p.get("url") else None
-        # one store page can sell several variants under one bare url: a twin is the same variant url or the same model
-        if twin and ("?" in key or (norm(twin.get("model")) and norm(twin.get("model")) == norm(p.get("model")))):
-            errs.append(f"product {s} already exists as {twin['slug']} (same store url): name {twin['slug']} instead of adding a record"); continue
-        by_url[key] = p
+        twins = by_page.setdefault(page_of(p), []) if p.get("url") else []
+        twin = next((t for t in twins if same_product(p, t)), None)
+        if twin:
+            errs.append(f"product {s} already exists as {twin['slug']} (same store page): name {twin['slug']} instead of adding a record; "
+                        "(another version has another price or size, or its own ?variant= where that record's link has one too)"); continue
+        twins.append(p)
         new[s] = p
         if p.get("program") not in progs:
             errs.append(f"{s}: program {p.get('program')!r} not approved")
