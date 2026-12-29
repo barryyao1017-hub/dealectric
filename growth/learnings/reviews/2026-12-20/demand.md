@@ -61,10 +61,8 @@ What shoppers and assistants asked for that we did not serve. Leads for explore 
 | price_history | `{"product":"BLUETTI Elite 200 V2","days":30}` | 1 |  |
 
 ## Notes left on /feedback, 28 days: 4
-- 2026-11-28 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
-- 2026-12-05 missing_product: EXAMPLE (on )
-- 2026-12-05 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
-- 2026-12-18 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
+- by kind: missing_product 4
+- the text of the notes was removed from this file on 2026-12-30: what is sent to /feedback is never published (DLC-514).
 
 ## Products that sold and sit in no cluster: 5
 - birdfy-cam-2-4k (Birdfy): weight 6.57, 3.37 orders

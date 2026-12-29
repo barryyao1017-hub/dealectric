@@ -96,7 +96,9 @@ def build_days(first: str, last: str, errors: list) -> dict[str, dict]:
     for f in ag["feedback"]:
         dd = D.day_add(f["ts"][:10], 0)
         if dd in days:
-            days[dd].setdefault("feedback", []).append({k: f.get(k) for k in ("kind", "page", "message", "agent")})
+            # counts by kind only: the privacy page promises that what is sent to /feedback is never published, and this
+            # file is in the public repo (DLC-514). The Worker keeps `kind` to a fixed list; the text stays in D1.
+            days[dd].setdefault("feedback", collections.Counter())[f.get("kind") or "other"] += 1
     for l in ag["landings"]:
         if l["day"] in days:
             days[l["day"]].setdefault("landings", collections.Counter())[l["utm_source"] or "?"] += l["n"]
@@ -109,6 +111,8 @@ def build_days(first: str, last: str, errors: list) -> dict[str, dict]:
         x["dims"] = {dim: {k: dict(v) for k, v in vals.items()} for dim, vals in x["dims"].items()}
         if "landings" in x:
             x["landings"] = dict(x["landings"])
+        if "feedback" in x:
+            x["feedback"] = dict(x["feedback"])
     return days
 
 

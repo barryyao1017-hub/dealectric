@@ -60,13 +60,8 @@ What shoppers and assistants asked for that we did not serve. Leads for explore 
 | recommend | `{"category":"power station","needs":[{"axis":"capacity","min":1000},{"axis":"watts","min":1500}],"max_price":1000,"ships_now":true,"limit":1` | 1 |  |
 
 ## Notes left on /feedback, 28 days: 7
-- 2026-11-28 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
-- 2026-12-05 missing_product: EXAMPLE (on )
-- 2026-12-05 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
-- 2026-12-18 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
-- 2026-12-24 missing_product: Missing product: Gizmoride A10 4-Channel 360 Dash Cam (4K front, side and rear cameras, GPS). Product page: https://gizmoride.com/products/4-channel-360-dash-cam-4k-gps . Merchant: Gizmoride, online s (on https://dealectric.com/best-4-channel-dash-cam)
-- 2026-12-25 missing_product: Anker Prime 250W power bank (on https://dealectric.com/products)
-- 2026-12-25 missing_product: EXAMPLE (on )
+- by kind: missing_product 7
+- the text of the notes was removed from this file on 2026-12-30: what is sent to /feedback is never published (DLC-514).
 
 ## Products that sold and sit in no cluster: 5
 - birdfy-cam-2-4k (Birdfy): weight 3.37, 3.37 orders

@@ -22,7 +22,7 @@ Bing and Brave; Google Search Console and Bing Webmaster Tools (agent Chrome, ba
   VOLIX P300 kit, 6 to the Elite 30 V2 kit, 3 to the AC180 kit. The 452 untagged real-UA redirects are mostly
   scanners. `tools/fetchwho.py`: of the 92 `ai_fetch` rows, 63 are crawlers, 16 ours, 12 outside or outside-likely, 1
   ambiguous. Tagged page landings: 91 (86 chatgpt.com).
-- Feedback: one row, `missing_product` "Anker Prime 250W power bank" (10-31), the same Anker ask as before.
+- Feedback: one row, `missing_product` (10-31), the same ask as before.
 - Bing (DLC-31) moved: verified Bingbot fetched inner pages for the first time, 13 distinct ones from 10-28 (/data) on,
   faster from 11-01: /bluetti-ac200l, /bluetti-ac180, /best-2kwh-power-station-for-rv, /allpowers-p1800-1024wh,
   /soundcore-aerofit-2, /baseus-gan5-pro-65w-2c-u, /bluetti-elite-200-v2, /agents, /contact, /products (all 200).
@@ -38,8 +38,8 @@ Bing and Brave; Google Search Console and Bing Webmaster Tools (agent Chrome, ba
   countries, 59 from an "iPhone OS 13_2_3 ... App" UA that walks the catalog from 9 countries about every 10 minutes
   (a scanner), 46 from `Mozilla/5.0 (compatible)` (37 of them with `utm_source=chatgpt.com`, i.e. ChatGPT opening the
   buy link during our evals), 12 Android, 3 iOS 17, 1 Mac. The `bot_like` flag misses the scanner; worth tagging it.
-- Feedback: three `missing_product` rows, all Anker ("Anker Prime 250W power bank" on 10-21 and 10-24, "Anker" on
-  10-23), no agent name. The only product agents have asked for is one we can't link (Impact stalled, DLC-15).
+- Feedback: three `missing_product` rows (10-21, 10-23, 10-24), no agent name. The only product agents have asked
+  for is one we can't link (Impact stalled, DLC-15).
 - Sales: no sale or commission email from CJ or Awin; the dashboards were not read this week.
 - GSC: 46 pages indexed, 17 excluded on purpose (12 noindex, 3 redirects, 2 404s), none left "Discovered, not
   indexed" as of the 10-25 report; the pages added since 10-23 are not in it yet (11 requested 10-27). 32 impressions,

@@ -11,7 +11,7 @@ demand: questions and products shoppers and assistants wanted that we did not se
   - the searches ChatGPT itself wrote in the page flow's plain chats of the last days where none of our pages was in
     its results (the words its index is queried with; growth/evals/runs/*-harvest/scan.jsonl);
   - calls to the Dealectric connector (D1 mcp_calls): what agents searched and asked for, and which calls returned nothing;
-  - notes left on /feedback (missing products);
+  - notes left on /feedback (missing products): counts in the report, the text in a git-ignored file beside it;
   - products that sold but sit in no cluster, so the page flow cannot build for them (from leads.json).
   Search Console queries are not read yet: no reader exists (tools/gscindex.py only requests indexing).
 
@@ -28,6 +28,8 @@ import re
 import sys
 
 import data as D
+
+FEEDBACK_NOTES = "feedback-notes.md"   # git-ignored (.gitignore): what people sent to /feedback is never published
 
 sys.path.insert(0, str(D.ROOT / "tools/pageflow"))
 RUNS = D.ROOT / "growth/evals/runs"
@@ -92,7 +94,14 @@ def demand(days: int, folder: str) -> str:
         by[k][1] += 1 if not c.get("results") else 0
     L += [f"| {t} | `{a}` | {n} | {z or ''} |" for (t, a), (n, z) in sorted(by.items(), key=lambda kv: (-kv[1][1], -kv[1][0]))[:40]]
     fb = ag.get("feedback") or []
-    L += ["", f"## Notes left on /feedback, 28 days: {len(fb)}"] + [f"- {f['ts'][:10]} {f.get('kind')}: {str(f.get('message'))[:200]} (on {f.get('page')})" for f in fb]
+    # The privacy page promises that what is sent to /feedback is never published and this report is in the public repo
+    # (DLC-514): the report carries counts by kind, the text goes to a git-ignored file beside it for the review to read.
+    kinds = collections.Counter(f.get("kind") or "other" for f in fb)
+    L += ["", f"## Notes left on /feedback, 28 days: {len(fb)}",
+          "- by kind: " + (", ".join(f"{k} {n}" for k, n in kinds.most_common()) or "none"),
+          f"- their text is in `{FEEDBACK_NOTES}` beside this file on the Mac that ran the review; it is kept out of git. "
+          "Never quote it in a committed file."]
+    notes = [f"- {f['ts'][:10]} {f.get('kind')}: {str(f.get('message'))[:200]} (on {f.get('page')})" for f in fb]
     lj = D.LEARN / "reviews" / folder / "leads.json"
     if lj.exists():
         nocl = [r for r in json.loads(lj.read_text())["products"] if not r["cluster"]]
@@ -102,6 +111,7 @@ def demand(days: int, folder: str) -> str:
     out = D.LEARN / "reviews" / folder / "demand.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(L) + "\n")
+    (out.parent / FEEDBACK_NOTES).write_text("\n".join(["# Notes left on /feedback, 28 days (private: never commit or quote in a committed file)", "", *notes]) + "\n")
     return str(out.relative_to(D.ROOT))
 
 

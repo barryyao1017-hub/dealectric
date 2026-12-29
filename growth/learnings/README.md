@@ -144,6 +144,7 @@ The Code Tracker's code rows carry `days_since_order` beside `last_order` for th
 | `harvest/` | The loop's ChatGPT harvest: context, site-kind labels, one folder per batch (candidates, status, scores, report) | `harvest.py`, the agent |
 | `reviews/<day>/leads.md`, `leads.json`, `orders-draft.json` | Every sale and every drawing page as a lead; a draft exploit order per cluster | `leads.py` |
 | `reviews/<day>/demand.md`, `rivals.md` | What was asked for that we do not serve; who is linked where we no longer are | `demand.py` |
+| `reviews/<day>/feedback-notes.md` (git-ignored) | The text of the notes left on `/feedback`. The privacy page promises it is never published, so `demand.md` and `trend.jsonl` carry counts by kind only; never quote it in a committed file (DLC-514) | `demand.py` |
 | `canary/prompts.json`, `<day>.json`, `trend.jsonl` | The canary's fixed prompts, each day's reading per prompt, one line a day | `citecanary.py` |
 | `growth/pageflow/orders.json` | The orders and what became of each (lines, queued, built pages, what the gates refused) | the review adds; the page flow updates |
 | `cache/` | Price history for sale matching (git-ignored is fine; rebuilt from git) | `attribute.py` |
