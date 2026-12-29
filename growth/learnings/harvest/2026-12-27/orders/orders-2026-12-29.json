@@ -1,0 +1,1938 @@
+[
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "power-station",
+  "question": "Which 2 kWh power station can take two 300-watt folding solar panels wired in series?",
+  "search_words": [
+   "2kWh power station solar input max PV voltage 145V 600W panels in series Bluetti AC200L alternatives",
+   "2kWh power station solar input 150V 1000W Bluetti AC200L Ecoflow Delta 2 Max Jackery 2000 plus Anker C2000 specs",
+   "2026 best 2 kWh portable power stations solar input voltage max input watts MPPT 600W series panels specs"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "bluetti-ac200l"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "bluetti-ac200l",
+    "why": "The AC200L accepts up to 145 V open circuit, 15 A and 1,200 W. The buyer's two matching panels are 47.65 V open circuit each, so the pair totals 95.3 V at the panel rating. Series wiring keeps the current at one panel's level. The final compatibility check is the pair's open-circuit voltage at the lowest expected temperature. [BLUETTI manual](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/12/17.0303.0683-01_AC200L_User_Manual_BLUETTI_PPS011-6D04A1_23.12.06-1734681251003-0ce6.pdf)"
+   },
+   {
+    "product": "EcoFlow DELTA 2 Max or DELTA 3 Max",
+    "why": "candidate to verify, not yet sourced: EcoFlow DELTA 2 Max or DELTA 3 Max (verify the solar input's maximum voltage and current at EcoFlow's own specification)"
+   },
+   {
+    "product": "Anker SOLIX C2000 Gen 2 or Jackery Explorer 2000 Plus",
+    "why": "candidate to verify, not yet sourced: Anker SOLIX C2000 Gen 2 or Jackery Explorer 2000 Plus (verify the input voltage ceiling; a 60 V ceiling rules a 95 V series pair out)"
+   }
+  ],
+  "sources": [
+   "https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/12/17.0303.0683-01_AC200L_User_Manual_BLUETTI_PPS011-6D04A1_23.12.06-1734681251003-0ce6.pdf",
+   "https://www.reddit.com/r/bluetti/comments/1f0kx2k/2_elecaenta_300w_panels_in_series_for_ac200l/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 1 exact answers (open); slots held by BLUETTI manuals, maker spec pages and a Reddit thread",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "weakness": 1.415,
+   "kinds": {
+    "maker": 0.73,
+    "reference": 0.18,
+    "independent": 0.05,
+    "retailer": 0.04,
+    "community": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-which-2-kwh-power-station-can-take-two-300-watt-",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "exact_pages": [
+    "reddit.com: 2 Elecaenta 300w panels in series for AC200L?"
+   ],
+   "kinds": {
+    "maker": 0.73,
+    "reference": 0.18,
+    "independent": 0.05,
+    "retailer": 0.04,
+    "community": 0.01
+   },
+   "top": [
+    "bluettipower.com (maker)",
+    "ankersolix.com (maker)",
+    "s4.bluettipower.com (maker)",
+    "dabbsson.com (maker)",
+    "allpowers.com (maker)",
+    "pecron.com (maker)",
+    "en.growatt.com (maker)",
+    "mdpi.com (reference)"
+   ],
+   "missing": "A verified comparison showing which 2 kWh stations accept two 300W folding panels in series, including combined open-circuit voltage, cold-weather headroom and current limits."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "brief": "Answer exactly: \"Which 2 kWh power station can take two 300-watt folding solar panels wired in series?\" Real buyers ask it: https://www.reddit.com/r/bluetti/comments/1f0kx2k/2_elecaenta_300w_panels_in_series_for_ac200l/. Put ChatGPT's own search words (2kWh power station solar input max PV voltage 145V 600W panels in series Bluetti AC200L alternatives; 2kWh power station solar input 150V 1000W Bluetti AC200L Ecoflow Delta 2 Max Jackery 2000 plus Anker C2000 specs) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are BLUETTI manuals, maker spec pages and one Reddit thread about one panel brand. None lines the 2 kWh stations up by their solar input ceiling against what the shopper has: two 300 W folding panels in series (about 95 V open circuit at the panel rating, more on a cold morning). The page gives one table (station, max open-circuit voltage, max current, max watts, each from the maker's manual), shows the series sum for a typical 300 W folding panel, adds the cold-weather headroom, and says which stations cannot take the pair in series and must be wired in parallel instead. Our pick and the fact behind it: The AC200L accepts up to 145 V open circuit, 15 A and 1,200 W. The buyer's two matching panels are 47.65 V open circuit each, so the pair totals 95.3 V at the panel rating. Series wiring keeps the current at one panel's level. The final compatibility check is the pair's open-circuit voltage at the lowest expected temperature. [BLUETTI manual](https://s4.bluettipower.com/bluetti/purchasePageBiz/2024/12/17.0303.0683-01_AC200L_User_Manual_BLUETTI_PPS011-6D04A1_23.12.06-1734681251003-0ce6.pdf) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "usb-c-charger",
+  "question": "Which laptop power bank can refill faster if I plug two USB-C wall chargers into it at once?",
+  "search_words": [
+   "power banks that accept simultaneous charging from two USB-C wall chargers dual input recharge laptop power bank models 2025 2026",
+   "power bank dual USB C simultaneous input 170W 200W recharge Anker Ugreen Sharge laptop power bank",
+   "laptop power bank simultaneous dual USB-C input two chargers recharge battery models 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "anker-prime-power-bank-26k-300w"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "anker-prime-power-bank-26k-300w",
+    "why": "The Anker Prime 26K 300W accepts up to 250 W of combined input through both USB-C ports with two suitable 140 W chargers and 5 A cables. Macworld identifies only a slightly faster dual-input peer in its comparison. [Anker specifications](https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank) [Macworld review](https://www.macworld.com/article/2958027/anker-prime-26k-power-bank-300w-review-slim-macbook-power-bank.html)"
+   },
+   {
+    "product": "the dual-input peer Macworld's review names",
+    "why": "candidate to verify, not yet sourced: the dual-input peer Macworld's review names (verify its combined input at the maker's specification)"
+   },
+   {
+    "product": "UGREEN Nexode 25000mAh 200W or Anker 737",
+    "why": "candidate to verify, not yet sourced: UGREEN Nexode 25000mAh 200W or Anker 737 (verify whether it charges from one port only; if so it is the contrast, not a pick)"
+   }
+  ],
+  "sources": [
+   "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank",
+   "https://www.macworld.com/article/2958027/anker-prime-26k-power-bank-300w-review-slim-macbook-power-bank.html",
+   "https://www.reddit.com/r/digitalnomad/comments/1wm7fuv/anker_prime_300w_for_power_outlet_independence/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Repeated Anker listings, high-wattage power bank pages and reviews",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.45,
+   "kinds": {
+    "maker": 0.47,
+    "reference": 0.33,
+    "retailer": 0.11,
+    "major_pub": 0.08,
+    "other": 0.01,
+    "independent": 0.0
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-which-laptop-power-bank-can-refill-faster-if-i-p",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.47,
+    "reference": 0.33,
+    "retailer": 0.11,
+    "major_pub": 0.08,
+    "other": 0.01,
+    "independent": 0.0
+   },
+   "top": [
+    "anker.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "sciencedirect.com (reference)",
+    "researchgate.net (reference)",
+    "sharge.com (maker)",
+    "androidcentral.com (major_pub)",
+    "media.bechtle.com (reference)",
+    "manuals.plus (reference)"
+   ],
+   "missing": "A verified list of laptop power banks accepting simultaneous input from two USB-C wall chargers, with combined input limits and measured single-versus-dual recharge times."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "brief": "Answer exactly: \"Which laptop power bank can refill faster if I plug two USB-C wall chargers into it at once?\" Real buyers ask it: https://www.reddit.com/r/digitalnomad/comments/1wm7fuv/anker_prime_300w_for_power_outlet_independence/. Put ChatGPT's own search words (power banks that accept simultaneous charging from two USB-C wall chargers dual input recharge laptop power bank models 2025 2026; power bank dual USB C simultaneous input 170W 200W recharge Anker Ugreen Sharge laptop power bank) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are repeated Anker listings, high-wattage power bank pages and reviews. None lists the laptop power banks that accept two USB-C chargers at once with the combined input limit of each and the recharge time on one charger against two. The page says which banks do it, what chargers and cables the full rate needs (two 140 W chargers and 5 A cables for the Anker), the single against dual recharge time from the maker or a measured review, and that most banks take input on one port only. Our pick and the fact behind it: The Anker Prime 26K 300W accepts up to 250 W of combined input through both USB-C ports with two suitable 140 W chargers and 5 A cables. Macworld identifies only a slightly faster dual-input peer in its comparison. [Anker specifications](https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank) [Macworld review](https://www.macworld.com/article/2958027/anker-prime-26k-power-bank-300w-review-slim-macbook-power-bank.html) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "portable-monitor",
+  "question": "Can I get three extra screens from one portable extender if my laptop only supports one external monitor natively?",
+  "search_words": [
+   "laptop supports only one external monitor can DisplayLink add multiple external displays USB graphics portable monitor extender triple screen limitations Windows macOS MST",
+   "portable triple screen laptop extender three external screens DisplayLink InstantView M1 Mac single cable driver quad screen",
+   "laptop supports only one external monitor add three displays DisplayLink USB graphics adapter limitations official documentation"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "fopo-s788-16-inch-triple-laptop-screen-extender"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "fopo-s788-16-inch-triple-laptop-screen-extender",
+    "why": "The FOPO S788 adds three separate 1920 × 1200 panels. FOPO lists M1 Air-era Macs among the supported systems and specifies its UsbDisplay driver, macOS screen-recording permission and external power for this setup. Buyers should confirm their exact laptop and OS against FOPO's compatibility guidance. [FOPO setup and specifications](https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender)"
+   },
+   {
+    "product": "KYY or Maxfree triple laptop screen extender",
+    "why": "candidate to verify, not yet sourced: KYY or Maxfree triple laptop screen extender (verify the driver it uses and whether it needs external power)"
+   },
+   {
+    "product": "a DisplayLink dock with separate portable monitors",
+    "why": "candidate to verify, not yet sourced: a DisplayLink dock with separate portable monitors (the non-extender route Plugable documents; verify the display count per OS)"
+   }
+  ],
+  "sources": [
+   "https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender",
+   "https://www.reddit.com/r/macbookair/comments/1lyvei8/is_displaylink_the_only_real_way_to_get_3/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Plugable adapter and docking documentation, portable extender listings and setup videos",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.475,
+   "kinds": {
+    "maker": 0.58,
+    "reference": 0.32,
+    "retailer": 0.05,
+    "independent": 0.04,
+    "major_pub": 0.01,
+    "community": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-can-i-get-three-extra-screens-from-one-portable-",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.58,
+    "reference": 0.32,
+    "retailer": 0.05,
+    "independent": 0.04,
+    "major_pub": 0.01,
+    "community": 0.01
+   },
+   "top": [
+    "plugable.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "kb.plugable.com (maker)",
+    "support.displaylink.com (maker)",
+    "us.aura-displays.com (maker)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "sciencedirect.com (reference)",
+    "researchgate.net (reference)"
+   ],
+   "missing": "A verified portable extender that adds three independent external screens to a laptop limited to one native external display, with operating-system, driver and connection requirements."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"Can I get three extra screens from one portable extender if my laptop only supports one external monitor natively?\" Real buyers ask it: https://www.reddit.com/r/macbookair/comments/1lyvei8/is_displaylink_the_only_real_way_to_get_3/. Put ChatGPT's own search words (laptop supports only one external monitor can DisplayLink add multiple external displays USB graphics portable monitor extender triple screen limitations Windows macOS MST; portable triple screen laptop extender three external screens DisplayLink InstantView M1 Mac single cable driver quad screen) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are Plugable adapter documentation, extender listings and setup videos. None says plainly which portable extender adds three independent screens to a laptop that drives only one external display natively (base M1/M2/M3 MacBooks, many thin Windows laptops), with the operating system, driver and power it needs. The page answers yes or no first, names the extender, lists the exact requirements from the maker's setup page (driver, macOS screen-recording permission, external power, the cables) and states the limits of driver-based screens (not for games or protected video). Our pick and the fact behind it: The FOPO S788 adds three separate 1920 × 1200 panels. FOPO lists M1 Air-era Macs among the supported systems and specifies its UsbDisplay driver, macOS screen-recording permission and external power for this setup. Buyers should confirm their exact laptop and OS against FOPO's compatibility guidance. [FOPO setup and specifications](https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "lithium-battery",
+  "question": "Is there a Group 24 lithium trolling motor battery that shows me how many hours I have left on my phone while I'm on the water?",
+  "search_words": [
+   "Group 24 lithium marine trolling motor battery Bluetooth app remaining runtime hours estimated time remaining",
+   "Group 24 lithium trolling motor battery Bluetooth app remaining discharge time hours LiTime Power Queen Epoch",
+   "Group 24 lithium trolling motor battery Bluetooth app remaining runtime hours estimated time remaining amp hours manufacturers"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "redodo-12v-100ah-group-24-bluetooth-low-temp"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "redodo-12v-100ah-group-24-bluetooth-low-temp",
+    "why": "Redodo documents a live estimate of remaining discharge time in its Bluetooth app. Its 12 V 100 Ah Group 24 battery has a 100 A BMS for a typical 12 V kayak trolling motor. The estimate changes as the motor's draw changes. [Redodo battery and app specifications](https://www.redodopower.com/products/12v-100ah-group-24-battery-with-bluetooth)"
+   },
+   {
+    "product": "LiTime 12V 100Ah Group 24 Bluetooth",
+    "why": "candidate to verify, not yet sourced: LiTime 12V 100Ah Group 24 Bluetooth (verify whether its app shows time remaining or only state of charge)"
+   },
+   {
+    "product": "Power Queen or Epoch 12V 100Ah Group 24 Bluetooth",
+    "why": "candidate to verify, not yet sourced: Power Queen or Epoch 12V 100Ah Group 24 Bluetooth (verify the same at the maker's app page)"
+   }
+  ],
+  "sources": [
+   "https://www.redodopower.com/products/12v-100ah-group-24-battery-with-bluetooth",
+   "https://www.reddit.com/r/kayakfishing/comments/1ngtdoa/trolling_motor_battery_question/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Repeated LiTime listings, Bluetooth battery product pages and marine retailers",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.472,
+   "kinds": {
+    "maker": 0.55,
+    "reference": 0.34,
+    "retailer": 0.07,
+    "other": 0.02,
+    "independent": 0.01,
+    "community": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-is-there-a-group-24-lithium-trolling-motor-batte",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.55,
+    "reference": 0.34,
+    "retailer": 0.07,
+    "other": 0.02,
+    "independent": 0.01,
+    "community": 0.01
+   },
+   "top": [
+    "litime.com (maker)",
+    "redodopower.com (maker)",
+    "sciencedirect.com (reference)",
+    "s3.amazonaws.com (reference)",
+    "lithiumpros.com (maker)",
+    "laitime.com (maker)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "wattcycle.com (maker)"
+   ],
+   "missing": "A verified Group 24 trolling motor battery listing showing that its phone app displays remaining discharge time in hours under the current motor load."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"Is there a Group 24 lithium trolling motor battery that shows me how many hours I have left on my phone while I'm on the water?\" Real buyers ask it: https://www.reddit.com/r/kayakfishing/comments/1ngtdoa/trolling_motor_battery_question/. Put ChatGPT's own search words (Group 24 lithium marine trolling motor battery Bluetooth app remaining runtime hours estimated time remaining; Group 24 lithium trolling motor battery Bluetooth app remaining discharge time hours LiTime Power Queen Epoch) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are repeated LiTime listings, Bluetooth battery product pages and marine retailers. None confirms a Group 24 trolling battery whose phone app shows the remaining discharge time in hours at the motor's present draw, as against state of charge alone. The page answers yes first, names the battery, quotes the maker's own app documentation for the time-remaining readout, and says the estimate moves with the throttle and what the app does not show. Our pick and the fact behind it: Redodo documents a live estimate of remaining discharge time in its Bluetooth app. Its 12 V 100 Ah Group 24 battery has a 100 A BMS for a typical 12 V kayak trolling motor. The estimate changes as the motor's draw changes. [Redodo battery and app specifications](https://www.redodopower.com/products/12v-100ah-group-24-battery-with-bluetooth) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "power-bank",
+  "question": "Do I need a 200-watt power bank to give my handheld gaming PC 65 watts and fast-charge my phone at the same time?",
+  "search_words": [
+   "USB-C power bank simultaneous multiport output power allocation 65W laptop phone charging 20W manufacturer specifications",
+   "power bank dual USB C simultaneous 65W 30W 100W 145W power distribution USB PD PPS",
+   "USB-C power bank simultaneous output total wattage port sharing 65W laptop phone fast charging USB PD PPS requirements 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "ugreen-145w-25000mah-3-port-power-bank"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "ugreen-145w-25000mah-3-port-power-bank",
+    "why": "The UGREEN 145 W PB205 revision rated for 140 W on USB-C1 allocates up to 100 W and 45 W across its two USB-C ports when both are used. That covers a 65 W USB-C PD handheld and leaves the other port available for the phone's supported charging rate. The bank weighs 18.1 oz. [UGREEN specification sheet](https://www.lemona.lt/Files/Instrukcijos/TI/En/Pdf/PB205-%2090597A.pdf#page=1)"
+   },
+   {
+    "product": "Anker Prime 20,000mAh 200W or Anker 737",
+    "why": "candidate to verify, not yet sourced: Anker Prime 20,000mAh 200W or Anker 737 (verify its two-port split at Anker's specification)"
+   },
+   {
+    "product": "a 100 W class bank from Baseus or INIU",
+    "why": "candidate to verify, not yet sourced: a 100 W class bank from Baseus or INIU (verify the split with two ports in use; many fall below 65 W on the first port)"
+   }
+  ],
+  "sources": [
+   "https://www.lemona.lt/Files/Instrukcijos/TI/En/Pdf/PB205-%2090597A.pdf#page=1",
+   "https://www.reddit.com/r/UsbCHardware/comments/1qlco00/am_looking_for_a_power_bank_to_use_during_flights/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Maker product pages, charging FAQs and technical manuals",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.455,
+   "kinds": {
+    "maker": 0.43,
+    "reference": 0.39,
+    "independent": 0.07,
+    "retailer": 0.05,
+    "major_pub": 0.05,
+    "other": 0.02
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-do-i-need-a-200-watt-power-bank-to-give-my-handh",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.43,
+    "reference": 0.39,
+    "independent": 0.07,
+    "retailer": 0.05,
+    "major_pub": 0.05,
+    "other": 0.02
+   },
+   "top": [
+    "s3.amazonaws.com (reference)",
+    "sciencedirect.com (reference)",
+    "iniushop.com (maker)",
+    "ugreenindia.com (maker)",
+    "ti.com (maker)",
+    "sharge.com (maker)",
+    "wentronic.com (maker)",
+    "manuals.plus (reference)"
+   ],
+   "missing": "A shopper needs a comparison of verified simultaneous port allocations showing which sub-200W banks maintain 65W for a handheld while fast-charging a phone."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"Do I need a 200-watt power bank to give my handheld gaming PC 65 watts and fast-charge my phone at the same time?\" Real buyers ask it: https://www.reddit.com/r/UsbCHardware/comments/1qlco00/am_looking_for_a_power_bank_to_use_during_flights/. Put ChatGPT's own search words (USB-C power bank simultaneous multiport output power allocation 65W laptop phone charging 20W manufacturer specifications; power bank dual USB C simultaneous 65W 30W 100W 145W power distribution USB PD PPS) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker product pages, charging FAQs and manuals. None compares the simultaneous port allocations that decide this: which banks under 200 W still hold 65 W on one USB-C port while a phone fast-charges on the other. The page answers 'No' first with the sum (65 W plus a phone's 20 to 45 W), then one table of banks with their two-port split from the maker's specification sheet, and says which popular banks drop the first port below 65 W when a second device is plugged in. Our pick and the fact behind it: The UGREEN 145 W PB205 revision rated for 140 W on USB-C1 allocates up to 100 W and 45 W across its two USB-C ports when both are used. That covers a 65 W USB-C PD handheld and leaves the other port available for the phone's supported charging rate. The bank weighs 18.1 oz. [UGREEN specification sheet](https://www.lemona.lt/Files/Instrukcijos/TI/En/Pdf/PB205-%2090597A.pdf#page=1) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "lithium-battery",
+  "question": "Will a 20-amp DC-to-DC charger warm up a 300Ah lithium RV battery so it can charge while I'm towing in freezing weather?",
+  "search_words": [
+   "20 amp DC DC charger LiFePO4 battery charging below freezing low temperature cutoff internal heater manufacturer manual",
+   "300Ah self heating LiFePO4 battery minimum charging current 20A heating Renogy LiTime freezing",
+   "20 amp DC-DC charger LiFePO4 battery heating below freezing charging alternator cold weather"
+  ],
+  "ptype": "shape",
+  "ours": [
+   "vatrer-12v-300ah-self-heating-200a-ul1973"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "vatrer-12v-300ah-self-heating-200a-ul1973",
+    "why": "The Vatrer 12 V 300 Ah battery routes incoming charger power to its heater at or below 32°F and starts charging the cells after they warm above 41°F. A compatible charger delivering 20 A clears even the higher heater threshold in Vatrer's FAQ, which specifies more than 10 A. [Vatrer cold-weather charging FAQ](https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power)"
+   },
+   {
+    "product": "LiTime 12V 300Ah self-heating",
+    "why": "candidate to verify, not yet sourced: LiTime 12V 300Ah self-heating (verify the minimum charge current its heater needs at LiTime's manual)"
+   },
+   {
+    "product": "Redodo or Renogy 12V 300Ah self-heating",
+    "why": "candidate to verify, not yet sourced: Redodo or Renogy 12V 300Ah self-heating (verify the heater's activation current and temperatures)"
+   }
+  ],
+  "sources": [
+   "https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power",
+   "https://www.reddit.com/r/GoRVing/comments/1bcfxtb/swapping_to_lifepo4_question_about_tow_vehicle/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Battery maker winter charging guides, self-heating product pages and manuals",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.478,
+   "kinds": {
+    "maker": 0.51,
+    "reference": 0.4,
+    "independent": 0.06,
+    "retailer": 0.02,
+    "other": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-will-a-20-amp-dc-to-dc-charger-warm-up-a-300ah-l",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.51,
+    "reference": 0.4,
+    "independent": 0.06,
+    "retailer": 0.02,
+    "other": 0.01
+   },
+   "top": [
+    "manuals.plus (reference)",
+    "device.report (reference)",
+    "sciencedirect.com (reference)",
+    "s3.amazonaws.com (reference)",
+    "renogy.com (maker)",
+    "epochbatteries.com (maker)",
+    "vatrerpower.com (maker)",
+    "bluettipower.ca (maker)"
+   ],
+   "missing": "A shopper needs verified heater activation currents for 300Ah batteries and evidence of whether a 20A towing charger can warm them sufficiently to begin charging below freezing."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "shape": {
+   "name": "worked-answer",
+   "brief": "A 'can X do Y' or 'how long' question answered in the first sentence with a worked figure from the maker's own numbers (the sum shown step by step), then the products it applies to. One table of the math per product, no ranking for its own sake."
+  },
+  "brief": "Answer exactly: \"Will a 20-amp DC-to-DC charger warm up a 300Ah lithium RV battery so it can charge while I'm towing in freezing weather?\" Real buyers ask it: https://www.reddit.com/r/GoRVing/comments/1bcfxtb/swapping_to_lifepo4_question_about_tow_vehicle/. Put ChatGPT's own search words (20 amp DC DC charger LiFePO4 battery charging below freezing low temperature cutoff internal heater manufacturer manual; 300Ah self heating LiFePO4 battery minimum charging current 20A heating Renogy LiTime freezing) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are battery makers' winter charging guides, self-heating product pages and manuals. None gives the heater activation current of specific 300 Ah batteries against a 20 A towing charger. The page answers yes or no first for the named battery, with the maker's thresholds (heater on at or below 32°F, charging resumes above 41°F, minimum charger current), how long warming takes at 20 A when the maker states it, and which self-heating batteries need more current than a 20 A charger gives. Our pick and the fact behind it: The Vatrer 12 V 300 Ah battery routes incoming charger power to its heater at or below 32°F and starts charging the cells after they warm above 41°F. A compatible charger delivering 20 A clears even the higher heater threshold in Vatrer's FAQ, which specifies more than 10 A. [Vatrer cold-weather charging FAQ](https://www.vatrerpower.com/products/vatrer-12v-300ah-bluetooth-lifepo4-lithium-battery-with-self-heating-200a-bms-supports-low-temp-charging-4-f-5000-cycles-2560w-power) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "flashlight",
+  "question": "What waterproof USB-C rechargeable flashlight under $50 can I keep in my car emergency kit with disposable lithium AAs as backup?",
+  "search_words": [
+   "best dual fuel USB-C rechargeable flashlight takes disposable AA batteries waterproof under $50 2026",
+   "USB C rechargeable flashlight supports primary lithium AA IP68 Acebeam Pokelit AA Fenix LD12R lithium AA price",
+   "best dual fuel flashlight USB-C rechargeable accepts disposable lithium AA batteries waterproof under $50 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "nitecore-mt2a-pro"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "nitecore-mt2a-pro",
+    "why": "At $44.95, the Nitecore MT2A Pro includes a USB-C rechargeable battery, explicitly supports two disposable 1.5 V lithium AAs, and is rated IP68 for submersion to 2 meters even when running on AAs. [Nitecore manual](https://www.nitecore.com/storage/images/album/uploads/FLASHLIGHTS/download/mt2apro.pdf#page=1)"
+   },
+   {
+    "product": "Acebeam Pokelit 2AA or Fenix LD22-class dual-fuel light",
+    "why": "candidate to verify, not yet sourced: Acebeam Pokelit 2AA or Fenix LD22-class dual-fuel light (verify primary lithium AA support, the IP rating and the price at the maker)"
+   },
+   {
+    "product": "Skilhunt or Wurkkos 2AA USB-C light",
+    "why": "candidate to verify, not yet sourced: Skilhunt or Wurkkos 2AA USB-C light (verify the same three points)"
+   }
+  ],
+  "sources": [
+   "https://www.nitecore.com/storage/images/album/uploads/FLASHLIGHTS/download/mt2apro.pdf#page=1",
+   "https://www.reddit.com/r/flashlight/comments/1w07ee4/hi_im_looking_for_a_reliable_flashlight_to_store/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Flashlight maker listings, specialist retailers and general flashlight roundups",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.4,
+   "kinds": {
+    "maker": 0.36,
+    "retailer": 0.33,
+    "reference": 0.24,
+    "independent": 0.04,
+    "major_pub": 0.02,
+    "other": 0.01,
+    "community": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-what-waterproof-usb-c-rechargeable-flashlight-un",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.36,
+    "retailer": 0.33,
+    "reference": 0.24,
+    "independent": 0.04,
+    "major_pub": 0.02,
+    "other": 0.01,
+    "community": 0.01
+   },
+   "top": [
+    "acebeam.com (maker)",
+    "nitecore.com (maker)",
+    "batteryjunction.com (retailer)",
+    "homedepot.com (retailer)",
+    "walmart.com (retailer)",
+    "nitecore.us (maker)",
+    "stacks.cdc.gov (reference)",
+    "energizer.com (maker)"
+   ],
+   "missing": "No supplied result confirms the price below $50, waterproof rating, USB-C rechargeability and explicit disposable lithium AA compatibility together."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"What waterproof USB-C rechargeable flashlight under $50 can I keep in my car emergency kit with disposable lithium AAs as backup?\" Real buyers ask it: https://www.reddit.com/r/flashlight/comments/1w07ee4/hi_im_looking_for_a_reliable_flashlight_to_store/. Put ChatGPT's own search words (best dual fuel USB-C rechargeable flashlight takes disposable AA batteries waterproof under $50 2026; USB C rechargeable flashlight supports primary lithium AA IP68 Acebeam Pokelit AA Fenix LD12R lithium AA price) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are flashlight maker listings, specialist retailers and general roundups. No result confirms all four points on one light: under $50, a waterproof rating, USB-C recharging, and explicit support for disposable lithium AAs. The page names the light in the first sentence and shows each of the four points at the maker's manual, with what a car kit needs to know (lithium primaries hold charge for years and tolerate heat and cold; which cells the manual forbids). Our pick and the fact behind it: At $44.95, the Nitecore MT2A Pro includes a USB-C rechargeable battery, explicitly supports two disposable 1.5 V lithium AAs, and is rated IP68 for submersion to 2 meters even when running on AAs. [Nitecore manual](https://www.nitecore.com/storage/images/album/uploads/FLASHLIGHTS/download/mt2apro.pdf#page=1) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "flashlight",
+  "question": "What USB-C rechargeable flashlight can I stick under my car hood and still use its side floodlight on rechargeable AAs?",
+  "search_words": [
+   "flashlight magnetic under hood side floodlight USB-C rechargeable AA batteries work light flashlight AA powered",
+   "flashlight USB C magnetic base side floodlight AA NiMH dual fuel side light AA batteries work light",
+   "flashlight USB-C rechargeable AA battery side floodlight magnetic work light under car hood 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "wuben-x2-pro-plus"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "wuben-x2-pro-plus",
+    "why": "The $44.99 Wuben X2 Pro+ has a magnetic tail and a tilting side light. BudgetLightForum reviewer DaHamstah measured 120 lumens from the side light on NiMH AAs, so the backup cells can power the beam used for hands-free work. [Wuben specs](https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight?variant=48631578067184) [BudgetLightForum test](https://budgetlightforum.com/t/review-wuben-x2-pro/232001)"
+   },
+   {
+    "product": "a Wurkkos or Sofirn right-angle AA light with a magnetic tail",
+    "why": "candidate to verify, not yet sourced: a Wurkkos or Sofirn right-angle AA light with a magnetic tail (verify whether it has a separate side floodlight and runs it on NiMH AAs)"
+   },
+   {
+    "product": "Olight Arkfeld-type flat work light",
+    "why": "candidate to verify, not yet sourced: Olight Arkfeld-type flat work light (built-in cell; verify it does not take AAs, which makes it the contrast)"
+   }
+  ],
+  "sources": [
+   "https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight?variant=48631578067184",
+   "https://budgetlightforum.com/t/review-wuben-x2-pro/232001",
+   "https://www.reddit.com/r/flashlight/comments/1rzld45/small_lights_with_long_runtime_replacable/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Work-light retailer listings, maker product pages and demonstration videos",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.383,
+   "kinds": {
+    "retailer": 0.41,
+    "reference": 0.34,
+    "maker": 0.19,
+    "community": 0.03,
+    "independent": 0.02,
+    "other": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-what-usb-c-rechargeable-flashlight-can-i-stick-u",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "retailer": 0.41,
+    "reference": 0.34,
+    "maker": 0.19,
+    "community": 0.03,
+    "independent": 0.02,
+    "other": 0.01
+   },
+   "top": [
+    "s3.amazonaws.com (reference)",
+    "redcross.org (reference)",
+    "sofirnlight.com (maker)",
+    "harborfreight.com (retailer)",
+    "fenixlight.com (maker)",
+    "accessdata.fda.gov (reference)",
+    "batteryjunction.com (retailer)",
+    "hokolite.com (maker)"
+   ],
+   "missing": "A shopper needs explicit confirmation that a magnetic USB-C flashlight retains its side floodlight function when powered by rechargeable NiMH AAs."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"What USB-C rechargeable flashlight can I stick under my car hood and still use its side floodlight on rechargeable AAs?\" Real buyers ask it: https://www.reddit.com/r/flashlight/comments/1rzld45/small_lights_with_long_runtime_replacable/. Put ChatGPT's own search words (flashlight magnetic under hood side floodlight USB-C rechargeable AA batteries work light flashlight AA powered; flashlight USB C magnetic base side floodlight AA NiMH dual fuel side light AA batteries work light) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are work-light retailer listings, maker pages and demonstration videos. None confirms that a magnetic USB-C flashlight keeps its side floodlight when it runs on rechargeable NiMH AAs instead of its own cell. The page names the light first, gives the measured side-light output on NiMH AAs from the named review, the magnet and tilt facts from the maker, and what drops on AAs (the turbo output). Our pick and the fact behind it: The $44.99 Wuben X2 Pro+ has a magnetic tail and a tilting side light. BudgetLightForum reviewer DaHamstah measured 120 lumens from the side light on NiMH AAs, so the backup cells can power the beam used for hands-free work. [Wuben specs](https://www.wubenlight.com/products/wuben-x2-pro-1500-lumens-magnetic-edc-tactical-flashlight?variant=48631578067184) [BudgetLightForum test](https://budgetlightforum.com/t/review-wuben-x2-pro/232001) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "exploit",
+  "experiment": "H-14",
+  "hypothesis": "H-14",
+  "cluster": "headphones",
+  "question": "Which noise-canceling earbuds under $100 have a wireless charging case and actually last about eight hours with noise canceling on?",
+  "search_words": [
+   "2026 earbuds under $100 wireless charging case active noise cancelling 8 hours battery ANC review test",
+   "earbuds under $100 wireless charging ANC battery test 8 hours EarFun Air Pro 4 Soundcore Liberty 4 NC Space A40 SoundGuys RTINGS",
+   "best noise cancelling earbuds under $100 wireless charging case 8 hours ANC battery life 2026 reviews"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "earfun-air-pro-4"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "earfun-air-pro-4",
+    "why": "TechGearLab measured 7 hours 48 minutes on one charge with ANC on. The $79.99 EarFun Air Pro 4 case recharges on a Qi pad. [TechGearLab battery test](https://www.techgearlab.com/reviews/audio/wireless-earbuds/earfun-air-pro-4) [SoundGuys charging check](https://www.soundguys.com/earfun-air-pro-4-review-122469/)"
+   },
+   {
+    "product": "Soundcore Liberty 4 NC",
+    "why": "candidate to verify, not yet sourced: Soundcore Liberty 4 NC (SoundGuys' review holds the one near-exact slot; verify its measured ANC-on battery life and wireless charging)"
+   },
+   {
+    "product": "Soundcore Space A40",
+    "why": "candidate to verify, not yet sourced: Soundcore Space A40 (verify the same two points and the current price)"
+   }
+  ],
+  "sources": [
+   "https://www.techgearlab.com/reviews/audio/wireless-earbuds/earfun-air-pro-4",
+   "https://www.soundguys.com/earfun-air-pro-4-review-122469/",
+   "https://www.reddit.com/r/Earbuds/comments/1q2szln/any_earbuds_that_can_last_8hr_with_anc_on/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 1 exact answers (open); slots held by Budget earbud roundups, individual lab reviews and manufacturer listings",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "weakness": 1.347,
+   "kinds": {
+    "maker": 0.38,
+    "reference": 0.26,
+    "major_pub": 0.2,
+    "independent": 0.1,
+    "retailer": 0.05,
+    "other": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-14-which-noise-canceling-earbuds-under-100-have-a-w",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "exact_pages": [
+    "soundguys.com: Anker Soundcore Liberty 4 NC review - SoundGuys"
+   ],
+   "kinds": {
+    "maker": 0.38,
+    "reference": 0.26,
+    "major_pub": 0.2,
+    "independent": 0.1,
+    "retailer": 0.05,
+    "other": 0.01
+   },
+   "top": [
+    "soundcore.com (maker)",
+    "soundguys.com (major_pub)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "myearfun.com (maker)",
+    "bestbuy.com (retailer)",
+    "jlab.com (maker)",
+    "tomsguide.com (major_pub)",
+    "sciencedirect.com (reference)"
+   ],
+   "missing": "A shortlist combining verified sub-$100 prices, wireless charging cases and independently measured ANC-on battery life of at least eight hours."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"Which noise-canceling earbuds under $100 have a wireless charging case and actually last about eight hours with noise canceling on?\" Real buyers ask it: https://www.reddit.com/r/Earbuds/comments/1q2szln/any_earbuds_that_can_last_8hr_with_anc_on/. Put ChatGPT's own search words (2026 earbuds under $100 wireless charging case active noise cancelling 8 hours battery ANC review test; earbuds under $100 wireless charging ANC battery test 8 hours EarFun Air Pro 4 Soundcore Liberty 4 NC Space A40 SoundGuys RTINGS) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are budget earbud roundups, single lab reviews and maker listings. None is a shortlist where every pick has a current price under $100, a wireless charging case and an independently measured ANC-on battery life near eight hours. The page gives exactly that: each pick with the measured figure and the lab that measured it (not the maker's claim), the case's Qi charging confirmed, and the price with its date. Say plainly that 7 h 48 min is 'about eight', not eight. Our pick and the fact behind it: TechGearLab measured 7 hours 48 minutes on one charge with ANC on. The $79.99 EarFun Air Pro 4 case recharges on a Qi pad. [TechGearLab battery test](https://www.techgearlab.com/reviews/audio/wireless-earbuds/earfun-air-pro-4) [SoundGuys charging check](https://www.soundguys.com/earfun-air-pro-4-review-122469/) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "lithium-battery",
+  "question": "Can two 12V 200Ah lithium batteries in parallel run my RV's 3,000W inverter at full power?",
+  "search_words": [
+   "12V 3000W inverter battery current draw efficiency lithium battery BMS continuous discharge current parallel manufacturer guidance",
+   "3000 watt 12V inverter DC current fuse cable manual lithium battery 200Ah BMS 200A continuous parallel Victron Renogy",
+   "12V 3000W inverter installation manual DC current fuse cable size 2026"
+  ],
+  "ptype": "shape",
+  "ours": [
+   "timeusb-12v-200ah-plus-lifepo4-2-pack",
+   "timeusb-12v-200ah-plus-a160n-2-pack"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "timeusb-12v-200ah-plus-lifepo4-2-pack",
+    "why": "Either Timeusb two-pack supplies two matching 200Ah batteries rated at 200A continuous each. A properly installed parallel bank has up to 400A of combined rated discharge capacity. A 3,000W inverter draws roughly 260–280A at 12–12.8V and 90% efficiency. [Timeusb Solar Battery specs](https://www.timeusbpower.com/products/12v-200ah-plus-lifepo4-battery) and [Timeusb Deep Cycle Battery specs](https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery)."
+   },
+   {
+    "product": "LiTime 12V 200Ah Plus (200 A BMS), two in parallel",
+    "why": "candidate to verify, not yet sourced: LiTime 12V 200Ah Plus (200 A BMS), two in parallel (verify the continuous discharge rating at LiTime)"
+   },
+   {
+    "product": "a 12V 200Ah battery with a 100 A BMS",
+    "why": "candidate to verify, not yet sourced: a 12V 200Ah battery with a 100 A BMS (the contrast: two give 200 A, short of the 260 to 280 A needed; verify one named model)"
+   }
+  ],
+  "sources": [
+   "https://www.timeusbpower.com/products/12v-200ah-plus-lifepo4-battery",
+   "https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery",
+   "https://www.reddit.com/r/GoRVing/comments/1q677x5/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Battery manufacturer sizing guides, inverter manuals and wiring references",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.478,
+   "kinds": {
+    "reference": 0.53,
+    "maker": 0.38,
+    "retailer": 0.07,
+    "other": 0.02
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-can-two-12v-200ah-lithium-batteries-in-parallel-",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "reference": 0.53,
+    "maker": 0.38,
+    "retailer": 0.07,
+    "other": 0.02
+   },
+   "top": [
+    "manuals.plus (reference)",
+    "device.report (reference)",
+    "s3.amazonaws.com (reference)",
+    "mdpi.com (reference)",
+    "sciencedirect.com (reference)",
+    "vatrerpower.com (maker)",
+    "victronenergy.com (maker)",
+    "wattcycle.com (maker)"
+   ],
+   "missing": "A worked full-load calculation for two parallel 12V 200Ah batteries showing which continuous BMS ratings can sustain a 3,000W inverter after efficiency losses and voltage drop."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "shape": {
+   "name": "worked-answer",
+   "brief": "A 'can X do Y' or 'how long' question answered in the first sentence with a worked figure from the maker's own numbers (the sum shown step by step), then the products it applies to. One table of the math per product, no ranking for its own sake."
+  },
+  "brief": "Answer exactly: \"Can two 12V 200Ah lithium batteries in parallel run my RV's 3,000W inverter at full power?\" Real buyers ask it: https://www.reddit.com/r/GoRVing/comments/1q677x5/. Put ChatGPT's own search words (12V 3000W inverter battery current draw efficiency lithium battery BMS continuous discharge current parallel manufacturer guidance; 3000 watt 12V inverter DC current fuse cable manual lithium battery 200Ah BMS 200A continuous parallel Victron Renogy) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are battery makers' sizing guides, inverter manuals and wiring references. None works the full-load sum for exactly two 12 V 200 Ah batteries in parallel on a 3,000 W inverter. The page answers first ('Yes, if each battery's BMS is rated 200 A continuous'), shows the sum (3,000 W ÷ 12 to 12.8 V ÷ about 0.9 efficiency = 260 to 280 A), the per-battery BMS rating that passes and the one that fails, the runtime at full load, and the cable and fuse size the inverter manual asks for. Our pick and the fact behind it: Either Timeusb two-pack supplies two matching 200Ah batteries rated at 200A continuous each. A properly installed parallel bank has up to 400A of combined rated discharge capacity. A 3,000W inverter draws roughly 260–280A at 12–12.8V and 90% efficiency. [Timeusb Solar Battery specs](https://www.timeusbpower.com/products/12v-200ah-plus-lifepo4-battery) and [Timeusb Deep Cycle Battery specs](https://www.timeusbpower.com/products/12v-200ah-plus-deep-cycle-battery). The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "lithium-battery",
+  "question": "How long will one 24V 50Ah lithium battery last if my trolling motor averages 20 amps?",
+  "search_words": [
+   "24V 50Ah lithium battery usable capacity depth of discharge trolling motor runtime amp draw manufacturer guidance",
+   "lithium trolling motor battery runtime amp hours divided by amps Dakota lithium",
+   "24V 50Ah LiFePO4 battery usable capacity depth of discharge trolling motor runtime calculation"
+  ],
+  "ptype": "shape",
+  "ours": [
+   "timeusb-24v-50ah-lithium-trolling-motor-battery"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "timeusb-24v-50ah-lithium-trolling-motor-battery",
+    "why": "Timeusb's 50Ah pack pencils out to 2.5 hours at a steady 20A, or about 2 hours with a 20% reserve. It weighs about 21.2 lb and is rated for 50A continuous, so it fits a lightweight setup whose motor stays within that rating. [Timeusb specs](https://www.timeusbpower.com/products/24v-50ah-lithium-trolling-motor-battery)."
+   },
+   {
+    "product": "LiTime 24V 50Ah trolling motor battery",
+    "why": "candidate to verify, not yet sourced: LiTime 24V 50Ah trolling motor battery (verify capacity and continuous rating)"
+   },
+   {
+    "product": "Dakota Lithium or Redodo 24V 50Ah",
+    "why": "candidate to verify, not yet sourced: Dakota Lithium or Redodo 24V 50Ah (verify the same)"
+   }
+  ],
+  "sources": [
+   "https://www.timeusbpower.com/products/24v-50ah-lithium-trolling-motor-battery",
+   "https://www.bassresource.com/bass-fishing-forums/topic/253835-its-battery-time/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Battery maker runtime guides, capacity comparisons and calculators",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.492,
+   "kinds": {
+    "maker": 0.54,
+    "reference": 0.43,
+    "retailer": 0.03
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-how-long-will-one-24v-50ah-lithium-battery-last-",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.54,
+    "reference": 0.43,
+    "retailer": 0.03
+   },
+   "top": [
+    "sciencedirect.com (reference)",
+    "dakotalithium.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "litime.com (maker)",
+    "redodopower.com (maker)",
+    "vatrerpower.com (maker)",
+    "mdpi.com (reference)",
+    "wattcycle.com (maker)"
+   ],
+   "missing": "A worked 24V 50Ah example at a 20A average draw showing the theoretical 2.5-hour runtime and practical fishing time with a return-trip reserve."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "shape": {
+   "name": "worked-answer",
+   "brief": "A 'can X do Y' or 'how long' question answered in the first sentence with a worked figure from the maker's own numbers (the sum shown step by step), then the products it applies to. One table of the math per product, no ranking for its own sake."
+  },
+  "brief": "Answer exactly: \"How long will one 24V 50Ah lithium battery last if my trolling motor averages 20 amps?\" Real buyers ask it: https://www.bassresource.com/bass-fishing-forums/topic/253835-its-battery-time/. Put ChatGPT's own search words (24V 50Ah lithium battery usable capacity depth of discharge trolling motor runtime amp draw manufacturer guidance; lithium trolling motor battery runtime amp hours divided by amps Dakota lithium) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are battery makers' runtime guides, capacity comparisons and calculators. None works this exact case. The page answers in the first sentence (50 Ah ÷ 20 A = 2.5 hours, about 2 hours with a 20% reserve for the trip back), then a small table at 10, 20, 30 and 40 A, the battery's continuous rating against the motor's peak draw, and its weight. Our pick and the fact behind it: Timeusb's 50Ah pack pencils out to 2.5 hours at a steady 20A, or about 2 hours with a 20% reserve. It weighs about 21.2 lb and is rated for 50A continuous, so it fits a lightweight setup whose motor stays within that rating. [Timeusb specs](https://www.timeusbpower.com/products/24v-50ah-lithium-trolling-motor-battery). The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "solar-kit",
+  "question": "Which rigid 200W solar panels can I pair for a power station with a 60V solar input limit?",
+  "search_words": [
+   "200W rigid solar panel specifications Voc Vmp 200W Renogy Newpowa BougeRV 2026",
+   "Renogy BougeRV Newpowa 200W rigid solar panel open circuit voltage 12V specifications temperature coefficient",
+   "rigid 200W solar panels specifications open circuit voltage Voc Renogy Newpowa BougeRV Eco-Worthy 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "jjnsolar-200w-n-type-bifacial-solar-panel"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "jjnsolar-200w-n-type-bifacial-solar-panel",
+    "why": "JJNSOLAR rates each rigid 200W module at 28.1V open circuit and 9.12A short circuit under standard test conditions. A pair gives 400W of rated capacity. In series it reaches 56.2V at those conditions, so cold-weather voltage needs checking. A parallel pair keeps the voltage at one panel's level and requires checking the station's current limit. [JJNSOLAR electrical specs](https://jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs)."
+   },
+   {
+    "product": "Renogy 200W rigid panel",
+    "why": "candidate to verify, not yet sourced: Renogy 200W rigid panel (verify open-circuit voltage and temperature coefficient at Renogy's datasheet)"
+   },
+   {
+    "product": "BougeRV or Newpowa 200W rigid panel",
+    "why": "candidate to verify, not yet sourced: BougeRV or Newpowa 200W rigid panel (verify the same)"
+   }
+  ],
+  "sources": [
+   "https://jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs",
+   "https://diysolarforum.com/threads/anker-767-non-portable-panel-suggestions.54236/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Manufacturer product pages, electrical datasheets and retailer listings",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.463,
+   "kinds": {
+    "maker": 0.49,
+    "reference": 0.36,
+    "retailer": 0.15
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-which-rigid-200w-solar-panels-can-i-pair-for-a-p",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.49,
+    "reference": 0.36,
+    "retailer": 0.15
+   },
+   "top": [
+    "renogy.com (maker)",
+    "richsolar.com (maker)",
+    "sciencedirect.com (reference)",
+    "bougerv.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "uk.renogy.com (maker)",
+    "mdpi.com (reference)",
+    "growitdepot.com (retailer)"
+   ],
+   "missing": "A model-by-model compatibility table showing which pairs of rigid 200W panels remain below 60V in series after cold-temperature voltage correction."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "brief": "Answer exactly: \"Which rigid 200W solar panels can I pair for a power station with a 60V solar input limit?\" Real buyers ask it: https://diysolarforum.com/threads/anker-767-non-portable-panel-suggestions.54236/. Put ChatGPT's own search words (200W rigid solar panel specifications Voc Vmp 200W Renogy Newpowa BougeRV 2026; Renogy BougeRV Newpowa 200W rigid solar panel open circuit voltage 12V specifications temperature coefficient) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker product pages, datasheets and retailer listings. None is a model-by-model table of which pairs of rigid 200 W panels stay under a 60 V solar input in series once the cold-weather voltage rise is added. The page gives that table (panel, open-circuit voltage, the pair's series voltage at 77°F and at freezing from the datasheet's temperature coefficient, pass or fail against 60 V) and says when a pair must be wired in parallel and what current limit then applies. Our pick and the fact behind it: JJNSOLAR rates each rigid 200W module at 28.1V open circuit and 9.12A short circuit under standard test conditions. A pair gives 400W of rated capacity. In series it reaches 56.2V at those conditions, so cold-weather voltage needs checking. A parallel pair keeps the voltage at one panel's level and requires checking the station's current limit. [JJNSOLAR electrical specs](https://jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs). The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "solar-kit",
+  "question": "Can I use a 100W solar suitcase to top off the two 6V golf cart batteries in my camper?",
+  "search_words": [
+   "100 watt solar panel 12V battery charging current daily amp hours charge controller lead acid battery series two 6V golf cart batteries",
+   "Trojan golf cart battery solar charging 12 volt series recommended charge current flooded batteries",
+   "RV solar charging two 6V golf cart batteries in series 12V charge controller 100W panel battery manufacturer guidance"
+  ],
+  "ptype": "shape",
+  "ours": [
+   "acopower-100w-portable-solar-panel-kit-foldable-suitcase"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "acopower-100w-portable-solar-panel-kit-foldable-suitcase",
+    "why": "The $189 ACOPOWER suitcase includes a ProteusX 20A controller with a flooded lead-acid profile. Two 6V flooded batteries wired in series form the 12V bank the kit is designed to charge. [ACOPOWER specs](https://www.acopower.com/products/100w-monocrystalline-solar-panel-proteus-20a-charge-controller)."
+   },
+   {
+    "product": "Renogy 100W solar suitcase with Voyager controller",
+    "why": "candidate to verify, not yet sourced: Renogy 100W solar suitcase with Voyager controller (verify its flooded lead-acid profile)"
+   },
+   {
+    "product": "Go Power or Zamp 100 W class portable kit",
+    "why": "candidate to verify, not yet sourced: Go Power or Zamp 100 W class portable kit (verify the controller's battery profiles)"
+   }
+  ],
+  "sources": [
+   "https://www.acopower.com/products/100w-monocrystalline-solar-panel-proteus-20a-charge-controller",
+   "https://www.reddit.com/r/RVLiving/comments/18kg17y/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 1 exact answers (open); slots held by Manufacturer sizing guides, suitcase manuals and retailer Q&A",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "weakness": 1.36,
+   "kinds": {
+    "reference": 0.44,
+    "maker": 0.25,
+    "retailer": 0.22,
+    "independent": 0.05,
+    "other": 0.04
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-can-i-use-a-100w-solar-suitcase-to-top-off-the-t",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "exact_pages": [
+    "etrailer.com: How To Wire 100 Watt Solar Panel To Charge Two 6 Volt Batteries | etrailer"
+   ],
+   "kinds": {
+    "reference": 0.44,
+    "maker": 0.25,
+    "retailer": 0.22,
+    "independent": 0.05,
+    "other": 0.04
+   },
+   "top": [
+    "renogy.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "manuals.plus (reference)",
+    "etrailer.com (retailer)",
+    "manualshelf.com (reference)",
+    "sciencedirect.com (reference)",
+    "trojanbattery.com (maker)",
+    "manualzz.com (reference)"
+   ],
+   "missing": "A worked camper example showing how many amp-hours a 100W suitcase can replace daily in two series-connected 6V golf cart batteries after typical camper loads."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "shape": {
+   "name": "worked-answer",
+   "brief": "A 'can X do Y' or 'how long' question answered in the first sentence with a worked figure from the maker's own numbers (the sum shown step by step), then the products it applies to. One table of the math per product, no ranking for its own sake."
+  },
+  "brief": "Answer exactly: \"Can I use a 100W solar suitcase to top off the two 6V golf cart batteries in my camper?\" Real buyers ask it: https://www.reddit.com/r/RVLiving/comments/18kg17y/. Put ChatGPT's own search words (100 watt solar panel 12V battery charging current daily amp hours charge controller lead acid battery series two 6V golf cart batteries; Trojan golf cart battery solar charging 12 volt series recommended charge current flooded batteries) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker sizing guides, suitcase manuals and retailer Q&A; the one near-exact page is etrailer's wiring answer. None works the camper case: how many amp-hours a 100 W suitcase puts back in a day into two 6 V golf cart batteries in series (a 12 V bank of about 225 Ah). The page answers yes first, shows the sum (about 5 A in good sun, 25 to 30 Ah a day), what that covers of typical camper loads, that the controller needs a flooded profile, and where to clamp on a series pair. Our pick and the fact behind it: The $189 ACOPOWER suitcase includes a ProteusX 20A controller with a flooded lead-acid profile. Two 6V flooded batteries wired in series form the 12V bank the kit is designed to charge. [ACOPOWER specs](https://www.acopower.com/products/100w-monocrystalline-solar-panel-proteus-20a-charge-controller). The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "headphones",
+  "question": "Which noise-canceling over-ear headphones under $100 can stay connected to my phone and laptop at the same time?",
+  "search_words": [
+   "best noise cancelling over-ear headphones under $100 multipoint Bluetooth phone laptop simultaneous connection 2026",
+   "best headphones under $100 multipoint ANC Soundcore Space One Q30 Q20i Sony CH720N JBL 770NC EarFun Wave Pro price US multipoint",
+   "best noise cancelling headphones under $100 multipoint Bluetooth simultaneous phone laptop 2026 Soundcore Q20i JBL Tune 770NC 1MORE SonoFlow SE"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "oneodio-focus-a6-midnight-black"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "oneodio-focus-a6-midnight-black",
+    "why": "At $69.99, the Focus A6 combines hybrid ANC with a dual-device Bluetooth mode. Multipoint works in standard Bluetooth mode and requires turning LDAC off. [OneOdio specs](https://www.oneodio.com/products/oneodio-focus-a6-anc-headphones) and [Notebookcheck hands-on review](https://www.notebookcheck.net/OneOdio-Focus-A6-over-ear-ANC-headphones-hands-on-Vibrant-sound-with-clear-vocals.1069337.0.html)."
+   },
+   {
+    "product": "Soundcore Space One or Q30",
+    "why": "candidate to verify, not yet sourced: Soundcore Space One or Q30 (verify multipoint and the current price)"
+   },
+   {
+    "product": "Sony WH-CH720N or JBL Tune 770NC",
+    "why": "candidate to verify, not yet sourced: Sony WH-CH720N or JBL Tune 770NC (verify the current price is under $100 and multipoint at the maker)"
+   }
+  ],
+  "sources": [
+   "https://www.oneodio.com/products/oneodio-focus-a6-anc-headphones",
+   "https://www.notebookcheck.net/OneOdio-Focus-A6-over-ear-ANC-headphones-hands-on-Vibrant-sound-with-clear-vocals.1069337.0.html",
+   "https://www.reddit.com/r/HeadphoneAdvice/comments/1if5bie/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Budget headphone roundups, Soundcore listings and individual reviews",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.37,
+   "kinds": {
+    "reference": 0.28,
+    "maker": 0.2,
+    "independent": 0.2,
+    "major_pub": 0.18,
+    "retailer": 0.12,
+    "community": 0.01,
+    "other": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-which-noise-canceling-over-ear-headphones-under-",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "reference": 0.28,
+    "maker": 0.2,
+    "independent": 0.2,
+    "major_pub": 0.18,
+    "retailer": 0.12,
+    "community": 0.01,
+    "other": 0.01
+   },
+   "top": [
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "soundguys.com (major_pub)",
+    "itechguides.com (independent)",
+    "sciencedirect.com (reference)",
+    "soundcore.com (maker)",
+    "jbl.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "support.jbl.com (maker)"
+   ],
+   "missing": "A verified shortlist that confirms a current price below $100, over-ear ANC and simultaneous phone-and-laptop connectivity for every recommendation."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"Which noise-canceling over-ear headphones under $100 can stay connected to my phone and laptop at the same time?\" Real buyers ask it: https://www.reddit.com/r/HeadphoneAdvice/comments/1if5bie/. Put ChatGPT's own search words (best noise cancelling over-ear headphones under $100 multipoint Bluetooth phone laptop simultaneous connection 2026; best headphones under $100 multipoint ANC Soundcore Space One Q30 Q20i Sony CH720N JBL 770NC EarFun Wave Pro price US multipoint) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are budget headphone roundups, Soundcore listings and single reviews. None confirms for every pick the three points together: a current price under $100, over-ear ANC, and a connection to phone and laptop at the same time. The page gives a short list with each point sourced at the maker, the price with its date, and the catch each has (on the OneOdio, multipoint works only with LDAC off). Our pick and the fact behind it: At $69.99, the Focus A6 combines hybrid ANC with a dual-device Bluetooth mode. Multipoint works in standard Bluetooth mode and requires turning LDAC off. [OneOdio specs](https://www.oneodio.com/products/oneodio-focus-a6-anc-headphones) and [Notebookcheck hands-on review](https://www.notebookcheck.net/OneOdio-Focus-A6-over-ear-ANC-headphones-hands-on-Vibrant-sound-with-clear-vocals.1069337.0.html). The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "keyboard",
+  "question": "What's a good prebuilt 75% Hall effect keyboard under $200 with a full aluminum case for competitive shooters?",
+  "search_words": [
+   "best prebuilt 75% Hall effect keyboard full aluminum case under $200 competitive gaming 2026",
+   "best 75% hall effect full aluminum keyboard under $200 MonsGeek M1 V5 HE Akko MOD 007 HE Iqunix EZ75 2026 price",
+   "best 75% Hall effect keyboard full aluminum case under $200 2026 competitive gaming reviews"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "weikav-eg75-he"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "weikav-eg75-he",
+    "why": "The $177 assembled EG75 HE has a CNC-machined 6063 aluminum case, hot-swappable magnetic switches, and wired Rapid Trigger adjustment through Weikav's web driver. [Weikav specs](https://weikav.com/product/weikav-eg75-he/)."
+   },
+   {
+    "product": "MonsGeek M1 V5 HE or FUN60-class aluminum HE board",
+    "why": "candidate to verify, not yet sourced: MonsGeek M1 V5 HE or FUN60-class aluminum HE board (verify layout, full aluminum case and the prebuilt price)"
+   },
+   {
+    "product": "Akko MOD 007 HE or Iqunix EZ75",
+    "why": "candidate to verify, not yet sourced: Akko MOD 007 HE or Iqunix EZ75 (verify the prebuilt price is under $200)"
+   }
+  ],
+  "sources": [
+   "https://weikav.com/product/weikav-eg75-he/",
+   "https://www.reddit.com/r/keyboards/comments/1pxgws3/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Best Buy category pages, maker listings and general keyboard reviews",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.382,
+   "kinds": {
+    "maker": 0.31,
+    "retailer": 0.23,
+    "reference": 0.22,
+    "major_pub": 0.12,
+    "independent": 0.1,
+    "other": 0.02
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-what-s-a-good-prebuilt-75-hall-effect-keyboard-u",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.31,
+    "retailer": 0.23,
+    "reference": 0.22,
+    "major_pub": 0.12,
+    "independent": 0.1,
+    "other": 0.02
+   },
+   "top": [
+    "bestbuy.com (retailer)",
+    "atk.store (maker)",
+    "stacks.cdc.gov (reference)",
+    "s3.amazonaws.com (reference)",
+    "mchose.store (maker)",
+    "alexionapi.research.sts.org (reference)",
+    "monsgeek.com (maker)",
+    "rtings.com (major_pub)"
+   ],
+   "missing": "Shoppers need a verified sub-$200 prebuilt 75% Hall effect keyboard with a full aluminum enclosure and documented competitive FPS performance."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"What's a good prebuilt 75% Hall effect keyboard under $200 with a full aluminum case for competitive shooters?\" Real buyers ask it: https://www.reddit.com/r/keyboards/comments/1pxgws3/. Put ChatGPT's own search words (best prebuilt 75% Hall effect keyboard full aluminum case under $200 competitive gaming 2026; best 75% hall effect full aluminum keyboard under $200 MonsGeek M1 V5 HE Akko MOD 007 HE Iqunix EZ75 2026 price) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are Best Buy category pages, maker listings and general keyboard reviews. None confirms a prebuilt 75% Hall effect keyboard under $200 with a full aluminum case, with the figures a shooter player decides on (Rapid Trigger, minimum actuation step, polling rate). The page names the pick first, sources the case material, price and those figures at the maker, and says what it lacks (wireless, if wired only). Our pick and the fact behind it: The $177 assembled EG75 HE has a CNC-machined 6063 aluminum case, hot-swappable magnetic switches, and wired Rapid Trigger adjustment through Weikav's web driver. [Weikav specs](https://weikav.com/product/weikav-eg75-he/). The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "keyboard",
+  "question": "What 75% wireless mechanical keyboard under $100 has a poppy sound right out of the box?",
+  "search_words": [
+   "best 75% wireless mechanical keyboards under $100 poppy sound out of box 2026 reviews Aula F75 Ajazz AK820 Pro Leobog Hi75",
+   "best poppy sounding stock wireless 75 keyboard under $100 Aula F75 Ice Vein Ajazz AK820 Pro Rainy75 sound test price",
+   "best 75% wireless mechanical keyboards under $100 poppy sound out of box 2026 reviews Aula F75 Keychron V1 Max Ajazz AK820 Pro"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "aula-f75"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "aula-f75",
+    "why": "The $69.98 AULA F75 in Sea Salt Blue ships assembled with factory-lubed Reaper linear switches. That configuration gives the audible, poppy sound without a switch swap, and five layers of damping soften case resonance. [AULA configuration](https://aulakeyboard.com/product/aula-f75/)"
+   },
+   {
+    "product": "Ajazz AK820 Pro",
+    "why": "candidate to verify, not yet sourced: Ajazz AK820 Pro (verify the stock switches and price; name a sound test)"
+   },
+   {
+    "product": "Leobog Hi75 or Womier SK75",
+    "why": "candidate to verify, not yet sourced: Leobog Hi75 or Womier SK75 (verify wireless, price and stock sound)"
+   }
+  ],
+  "sources": [
+   "https://aulakeyboard.com/product/aula-f75/",
+   "https://www.reddit.com/r/keyboards/comments/1yat30n/got_a_question/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Budget keyboard roundups, Reddit discussions, maker pages and general reviews",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.337,
+   "kinds": {
+    "reference": 0.31,
+    "independent": 0.28,
+    "major_pub": 0.16,
+    "community": 0.1,
+    "retailer": 0.08,
+    "maker": 0.04,
+    "other": 0.03
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-what-75-wireless-mechanical-keyboard-under-100-h",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "reference": 0.31,
+    "independent": 0.28,
+    "major_pub": 0.16,
+    "community": 0.1,
+    "retailer": 0.08,
+    "maker": 0.04,
+    "other": 0.03
+   },
+   "top": [
+    "reddit.com (community)",
+    "stacks.cdc.gov (reference)",
+    "researchgate.net (reference)",
+    "laptopmag.com (major_pub)",
+    "sciencedirect.com (reference)",
+    "alexionapi.research.sts.org (reference)",
+    "dormgearhq.com (independent)",
+    "keyboardverdict.com (independent)"
+   ],
+   "missing": "Shoppers need stock sound recordings and specific switch recommendations identifying genuinely poppy 75% wireless keyboards available under $100 without modifications."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"What 75% wireless mechanical keyboard under $100 has a poppy sound right out of the box?\" Real buyers ask it: https://www.reddit.com/r/keyboards/comments/1yat30n/got_a_question/. Put ChatGPT's own search words (best 75% wireless mechanical keyboards under $100 poppy sound out of box 2026 reviews Aula F75 Ajazz AK820 Pro Leobog Hi75; best poppy sounding stock wireless 75 keyboard under $100 Aula F75 Ice Vein Ajazz AK820 Pro Rainy75 sound test price) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are budget keyboard roundups, Reddit threads and maker pages. None names which exact stock configuration under $100 gives the poppy sound without mods. The page names the keyboard and the switch option in the first sentence, links a recorded stock sound test for each pick, and gives the switch, plate and foam facts from the maker that explain the sound. Sound is a judgment: say whose ears, and link the recording. Our pick and the fact behind it: The $69.98 AULA F75 in Sea Salt Blue ships assembled with factory-lubed Reaper linear switches. That configuration gives the audible, poppy sound without a switch swap, and five layers of damping soften case resonance. [AULA configuration](https://aulakeyboard.com/product/aula-f75/) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "security-camera",
+  "question": "What solar 4G security camera under $100 saves motion clips to a microSD card without a cloud subscription?",
+  "search_words": [
+   "best solar 4G LTE security cameras microSD local storage under $100 2026",
+   "solar 4G LTE security camera under $100 microSD motion recording no cloud subscription EIOTCLUB Xega Ubox Reolink",
+   "best solar 4G LTE security camera local microSD recording no subscription under $100 2026 reviews"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "anran-g1-2k-4g-lte-solar"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "anran-g1-2k-4g-lte-solar",
+    "why": "The $69.99 ANRAN G1 pairs a solar panel and LTE connectivity with local motion recording to microSD cards up to 128 GB. Cloud storage is optional, and remote viewing over LTE requires cellular data. [ANRAN storage and connectivity specs](https://anran-cctv.com/es/products/anran-g1-2k-3g-4g-lte-solar-bateria-seguridad-camara)"
+   },
+   {
+    "product": "EIOTCLUB or Xega solar 4G camera",
+    "why": "candidate to verify, not yet sourced: EIOTCLUB or Xega solar 4G camera (verify microSD motion recording without a subscription, and the price)"
+   },
+   {
+    "product": "Reolink Go-series solar kit",
+    "why": "candidate to verify, not yet sourced: Reolink Go-series solar kit (verify the price; over $100 makes it the contrast)"
+   }
+  ],
+  "sources": [
+   "https://anran-cctv.com/es/products/anran-g1-2k-3g-4g-lte-solar-bateria-seguridad-camara",
+   "https://www.reddit.com/r/homesecurity/comments/1ssq8l1/outdoor_security_cameras_recommendations/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Maker catalogs, cellular camera listings and user manuals",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.402,
+   "kinds": {
+    "maker": 0.31,
+    "reference": 0.3,
+    "retailer": 0.19,
+    "major_pub": 0.08,
+    "independent": 0.08,
+    "community": 0.05
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-what-solar-4g-security-camera-under-100-saves-mo",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.31,
+    "reference": 0.3,
+    "retailer": 0.19,
+    "major_pub": 0.08,
+    "independent": 0.08,
+    "community": 0.05
+   },
+   "top": [
+    "zetronix.com (maker)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "walmart.com (retailer)",
+    "hiseeu.com (maker)",
+    "s3.amazonaws.com (reference)",
+    "techradar.com (major_pub)",
+    "mdpi.com (reference)",
+    "frontiersin.org (reference)"
+   ],
+   "missing": "A confirmed sub-$100 solar 4G camera that records motion clips to microSD without a cloud subscription, with cellular data costs explained separately."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"What solar 4G security camera under $100 saves motion clips to a microSD card without a cloud subscription?\" Real buyers ask it: https://www.reddit.com/r/homesecurity/comments/1ssq8l1/outdoor_security_cameras_recommendations/. Put ChatGPT's own search words (best solar 4G LTE security cameras microSD local storage under $100 2026; solar 4G LTE security camera under $100 microSD motion recording no cloud subscription EIOTCLUB Xega Ubox Reolink) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker catalogs, cellular camera listings and manuals. None confirms one solar 4G camera under $100 that records motion clips to a microSD card with no cloud plan, and none separates the cloud subscription (optional) from the cellular data plan (always needed). The page names the camera first, sources the storage and price at the maker's US page, and explains the data cost separately with the SIM it takes. Our pick and the fact behind it: The $69.99 ANRAN G1 pairs a solar panel and LTE connectivity with local motion recording to microSD cards up to 128 GB. Cloud storage is optional, and remote viewing over LTE requires cellular data. [ANRAN storage and connectivity specs](https://anran-cctv.com/es/products/anran-g1-2k-3g-4g-lte-solar-bateria-seguridad-camara) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "flashlight",
+  "question": "What's a small flashlight under $50 that can check uranium glass with 365 nm UV and also work as my regular white flashlight?",
+  "search_words": [
+   "best compact 365nm UV flashlight with white LED mode under $50 uranium glass 2026",
+   "best pocket flashlight 365nm UV white light uranium glass Wurkkos HD01 UV RovyVon Olight Arkfeld under $50",
+   "Wurkkos HD01 365nm UV wavelength white flashlight specifications price 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "lumintop-gt-nano-5-0"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "lumintop-gt-nano-5-0",
+    "why": "The $37.95 Lumintop GT Nano 5.0 combines a dedicated 365 nm UV side LED with a white main beam in a 66 mm body. The kit includes two rechargeable cells, and Lumintop rates the UV mode for four hours. [Lumintop specs](https://lumintop.com/product/gt-nano-5-0/)"
+   },
+   {
+    "product": "Wurkkos HD01 UV or TS-series with UV",
+    "why": "candidate to verify, not yet sourced: Wurkkos HD01 UV or TS-series with UV (its pages repeat in the results; verify the UV wavelength is 365 nm (not 395) and the price)"
+   },
+   {
+    "product": "RovyVon or Olight Arkfeld UV",
+    "why": "candidate to verify, not yet sourced: RovyVon or Olight Arkfeld UV (verify wavelength and that the price is under $50)"
+   }
+  ],
+  "sources": [
+   "https://lumintop.com/product/gt-nano-5-0/",
+   "https://www.reddit.com/r/flashlight/comments/1k9dk6z/help_me_looking_for_small_combination_white_and/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Repeated Wurkkos product pages, UV-only lights and enthusiast reviews",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.427,
+   "kinds": {
+    "maker": 0.39,
+    "reference": 0.32,
+    "retailer": 0.2,
+    "community": 0.05,
+    "independent": 0.03
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-what-s-a-small-flashlight-under-50-that-can-chec",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.39,
+    "reference": 0.32,
+    "retailer": 0.2,
+    "community": 0.05,
+    "independent": 0.03
+   },
+   "top": [
+    "wurkkos.com (maker)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "m.wurkkos.com (maker)",
+    "onlinelibrary.wiley.com (reference)",
+    "wubenlight.com (maker)",
+    "walmart.com (retailer)",
+    "business.walmart.com (retailer)",
+    "youtube.com (community)"
+   ],
+   "missing": "A price-verified comparison of compact sub-$50 flashlights with genuine 365 nm UV for uranium glass and a practical everyday white beam."
+  },
+  "exemplar": "best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure.",
+  "brief": "Answer exactly: \"What's a small flashlight under $50 that can check uranium glass with 365 nm UV and also work as my regular white flashlight?\" Real buyers ask it: https://www.reddit.com/r/flashlight/comments/1k9dk6z/help_me_looking_for_small_combination_white_and/. Put ChatGPT's own search words (best compact 365nm UV flashlight with white LED mode under $50 uranium glass 2026; best pocket flashlight 365nm UV white light uranium glass Wurkkos HD01 UV RovyVon Olight Arkfeld under $50) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are repeated Wurkkos product pages, UV-only lights and enthusiast reviews. None is a price-checked comparison of small lights under $50 that have true 365 nm UV (which makes uranium glass glow; 395 nm does it poorly) and a usable white beam. The page names the pick first, sources the wavelength, size, runtime and price at the maker, and says whether the UV emitter is filtered. Our pick and the fact behind it: The $37.95 Lumintop GT Nano 5.0 combines a dedicated 365 nm UV side LED with a white main beam in a 66 mm body. The kit includes two rechargeable cells, and Lumintop rates the UV mode for four hours. [Lumintop specs](https://lumintop.com/product/gt-nano-5-0/) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on best-nas-under-1000-for-small-office-10-users (https://dealectric.com/best-nas-under-1000-for-small-office-10-users): a price cap plus one hard requirement, the pick named in the first sentence, and the deciding figure taken from a measured or primary source, named and linked. Copy the cap-and-requirement title and the sourced deciding figure. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "power-station",
+  "question": "Can I start with a 6 kW home battery and add a second unit later to get 12 kW of 240V backup power?",
+  "search_words": [
+   "6 kW home battery inverter parallel two units 120/240V split phase backup power expandable manufacturer",
+   "home battery 6 kW inverter parallel 12 kW backup 240V split phase EcoFlow Delta Pro Ultra Anker Solix X1 6kW",
+   "modular home battery expandable parallel inverter 120/240V split phase 6 kW 12 kW manufacturer documentation"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "natures-generator-l6000-power-pod-4x440w"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "natures-generator-l6000-power-pod-4x440w",
+    "why": "The L6000 in this kit supplies 6,000 W of 120/240 V split-phase power. The maker documents 12,000 W at 240 V with a second L6000 and the separately sold combiner. The included Power Pod increases runtime. [Maker manual](https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000)"
+   },
+   {
+    "product": "Anker SOLIX F3800 Plus",
+    "why": "candidate to verify, not yet sourced: Anker SOLIX F3800 Plus (6 kW at 120/240 V, two units for 12 kW; verify at Anker and what hardware joins them)"
+   },
+   {
+    "product": "EcoFlow DELTA Pro Ultra",
+    "why": "candidate to verify, not yet sourced: EcoFlow DELTA Pro Ultra (7.2 kW per inverter; verify the parallel output and that it is not a 6 kW start)"
+   }
+  ],
+  "sources": [
+   "https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000",
+   "https://www.reddit.com/r/Generator/comments/1q7bzre/need_help_deciding_between_battery_propane/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Inverter product pages, EcoFlow listings and equipment manuals",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.462,
+   "kinds": {
+    "maker": 0.48,
+    "reference": 0.37,
+    "retailer": 0.11,
+    "other": 0.03,
+    "independent": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-can-i-start-with-a-6-kw-home-battery-and-add-a-s",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.48,
+    "reference": 0.37,
+    "retailer": 0.11,
+    "other": 0.03,
+    "independent": 0.01
+   },
+   "top": [
+    "s3.amazonaws.com (reference)",
+    "mdpi.com (reference)",
+    "voltrust.com (maker)",
+    "us.ecoflow.com (maker)",
+    "sciencedirect.com (reference)",
+    "ipowiser.com (maker)",
+    "solar-electric.com (retailer)",
+    "download.leoch.com (maker)"
+   ],
+   "missing": "Manufacturer-backed confirmation of a specific 6 kW home battery system that accepts a second unit later for 12 kW continuous 240V backup, including required parallel hardware."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"Can I start with a 6 kW home battery and add a second unit later to get 12 kW of 240V backup power?\" Real buyers ask it: https://www.reddit.com/r/Generator/comments/1q7bzre/need_help_deciding_between_battery_propane/. Put ChatGPT's own search words (6 kW home battery inverter parallel two units 120/240V split phase backup power expandable manufacturer; home battery 6 kW inverter parallel 12 kW backup 240V split phase EcoFlow Delta Pro Ultra Anker Solix X1 6kW) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are inverter product pages, EcoFlow listings and manuals. None confirms a specific 6 kW unit that takes a second one later for 12 kW of continuous 240 V, with the parallel hardware it needs. The page answers yes first, names the unit, quotes the maker's manual for the two-unit output, lists the combiner or cable that is sold separately with its price, and what stays the same (each unit's battery capacity). Our pick and the fact behind it: The L6000 in this kit supplies 6,000 W of 120/240 V split-phase power. The maker documents 12,000 W at 240 V with a second L6000 and the separately sold combiner. The included Power Pod increases runtime. [Maker manual](https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "lithium-battery",
+  "question": "Is a 150Ah lithium battery worth it over a 105Ah battery for running errands in my 48V golf cart?",
+  "search_words": [
+   "48V golf cart lithium battery 105Ah vs 150Ah capacity range real world golf cart",
+   "48v golf cart lithium 105Ah 150Ah battery range miles golf cart manufacturer",
+   "48V 105Ah vs 150Ah LiFePO4 golf cart battery range capacity weight price comparison"
+  ],
+  "ptype": "shape",
+  "ours": [
+   "litime-48v-51-2v-150ah-lithium-golf-cart-and-utv-battery"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "litime-48v-51-2v-150ah-lithium-golf-cart-and-utv-battery",
+    "why": "LiTime's single 51.2 V, 150 Ah pack stores 7.68 kWh, about 43% more nominal energy than a 105 Ah pack at the same voltage. Its 300 A continuous discharge rating also gives loaded carts headroom. Actual range depends on the cart, terrain and load. [Maker specifications](https://www.litime.com/products/48v-150ah-lithium-golf-cart-utv-battery)"
+   },
+   {
+    "product": "LiTime or Vatrer 48V 105Ah golf cart battery",
+    "why": "candidate to verify, not yet sourced: LiTime or Vatrer 48V 105Ah golf cart battery (the 105 Ah side of the comparison; verify energy, price and continuous rating)"
+   },
+   {
+    "product": "a second maker's 48V 150Ah pack",
+    "why": "candidate to verify, not yet sourced: a second maker's 48V 150Ah pack (verify energy, price and continuous rating)"
+   }
+  ],
+  "sources": [
+   "https://www.litime.com/products/48v-150ah-lithium-golf-cart-utv-battery",
+   "https://www.reddit.com/r/golfcarts/comments/1ljfa78/chins_48v_150ah_any_reason_to_not_get_this/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 1 exact answers (open); slots held by Maker sizing guides, battery catalogs and one direct comparison",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "weakness": 1.413,
+   "kinds": {
+    "maker": 0.46,
+    "reference": 0.44,
+    "retailer": 0.06,
+    "independent": 0.05
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-is-a-150ah-lithium-battery-worth-it-over-a-105ah",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 1,
+   "exact_pages": [
+    "vipbosspower.com: 48V 105Ah vs 150Ah Golf Cart Battery: Which Size to Choose"
+   ],
+   "kinds": {
+    "maker": 0.46,
+    "reference": 0.44,
+    "retailer": 0.06,
+    "independent": 0.05
+   },
+   "top": [
+    "s3.amazonaws.com (reference)",
+    "epochbatteries.com (maker)",
+    "vatrerpower.com (maker)",
+    "sciencedirect.com (reference)",
+    "mdpi.com (reference)",
+    "alliedlithium.com (maker)",
+    "proguidebatteries.com (independent)",
+    "pmc.ncbi.nlm.nih.gov (reference)"
+   ],
+   "missing": "Shoppers need an independent comparison showing when everyday errand mileage and charging frequency justify the extra cost of 150Ah."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "shape": {
+   "name": "worked-answer",
+   "brief": "A 'can X do Y' or 'how long' question answered in the first sentence with a worked figure from the maker's own numbers (the sum shown step by step), then the products it applies to. One table of the math per product, no ranking for its own sake."
+  },
+  "brief": "Answer exactly: \"Is a 150Ah lithium battery worth it over a 105Ah battery for running errands in my 48V golf cart?\" Real buyers ask it: https://www.reddit.com/r/golfcarts/comments/1ljfa78/chins_48v_150ah_any_reason_to_not_get_this/. Put ChatGPT's own search words (48V golf cart lithium battery 105Ah vs 150Ah capacity range real world golf cart; 48v golf cart lithium 105Ah 150Ah battery range miles golf cart manufacturer) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker sizing guides and battery catalogs; one maker's blog holds the only direct comparison. None is independent or works the errand case. The page answers first with the sum (7.68 kWh against about 5.4 kWh, roughly 43% more range), turns it into miles with the maker's stated range figures, sets the price difference against how many miles of errands a day make the larger pack worth it, and notes the continuous discharge rating for hills and loaded carts. Our pick and the fact behind it: LiTime's single 51.2 V, 150 Ah pack stores 7.68 kWh, about 43% more nominal energy than a 105 Ah pack at the same voltage. Its 300 A continuous discharge rating also gives loaded carts headroom. Actual range depends on the cart, terrain and load. [Maker specifications](https://www.litime.com/products/48v-150ah-lithium-golf-cart-utv-battery) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "lithium-battery",
+  "question": "How long would I need to run my generator to recharge a 400Ah-class 12V lithium RV battery from half full?",
+  "search_words": [
+   "LiFePO4 RV battery charging time bulk absorption charger current 100% charge manufacturer guidance",
+   "RV lithium LiFePO4 battery charging time amp hours charger current Battle Born Progressive Dynamics generator converter",
+   "400Ah 12V LiFePO4 battery charging current bulk absorption taper RV charger generator runtime amp hours"
+  ],
+  "ptype": "shape",
+  "ours": [
+   "litime-liheat-12v-460ah-mini-with-80a-charger"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "litime-liheat-12v-460ah-mini-with-80a-charger",
+    "why": "The LiTime LiHeat bundle pairs a 460 Ah battery with an 80 A charger. Replacing 230 Ah at 80 A works out to about 2.9 hours at constant current, with more time for the final taper or cold-weather heating. The included charger makes the estimate specific to the kit. [Maker bundle specifications](https://www.litime.com/products/12v-460ah-smart-self-heating-lithium-battery?variant=67852331221212)"
+   },
+   {
+    "product": "LiTime 12V 460Ah with a different charger size",
+    "why": "candidate to verify, not yet sourced: LiTime 12V 460Ah with a different charger size (the same sum at 40 A and 100 A)"
+   },
+   {
+    "product": "Battle Born or another 400 Ah class bank on a Progressive Dynamics converter",
+    "why": "candidate to verify, not yet sourced: Battle Born or another 400 Ah class bank on a Progressive Dynamics converter (verify the converter's lithium charge current)"
+   }
+  ],
+  "sources": [
+   "https://www.litime.com/products/12v-460ah-smart-self-heating-lithium-battery?variant=67852331221212",
+   "https://www.reddit.com/r/RVLiving/comments/10h62bt/how_long_does_it_take_your_12v_battery_to_charge/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Maker charging manuals, converter FAQs and general generator guides",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.46,
+   "kinds": {
+    "maker": 0.49,
+    "reference": 0.35,
+    "retailer": 0.11,
+    "independent": 0.03,
+    "community": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-how-long-would-i-need-to-run-my-generator-to-rec",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "maker": 0.49,
+    "reference": 0.35,
+    "retailer": 0.11,
+    "independent": 0.03,
+    "community": 0.01
+   },
+   "top": [
+    "s3.amazonaws.com (reference)",
+    "battlebornbatteries.com (maker)",
+    "victronenergy.com (maker)",
+    "sciencedirect.com (reference)",
+    "mdpi.com (reference)",
+    "rvpowersupply.com (retailer)",
+    "epochbatteries.com (maker)",
+    "yuasabatteries.com (maker)"
+   ],
+   "missing": "Shoppers need a generator runtime table for charging a 400Ah 12V lithium bank from 50% to full across common RV charger amperages, including charging taper and household loads."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "shape": {
+   "name": "worked-answer",
+   "brief": "A 'can X do Y' or 'how long' question answered in the first sentence with a worked figure from the maker's own numbers (the sum shown step by step), then the products it applies to. One table of the math per product, no ranking for its own sake."
+  },
+  "brief": "Answer exactly: \"How long would I need to run my generator to recharge a 400Ah-class 12V lithium RV battery from half full?\" Real buyers ask it: https://www.reddit.com/r/RVLiving/comments/10h62bt/how_long_does_it_take_your_12v_battery_to_charge/. Put ChatGPT's own search words (LiFePO4 RV battery charging time bulk absorption charger current 100% charge manufacturer guidance; RV lithium LiFePO4 battery charging time amp hours charger current Battle Born Progressive Dynamics generator converter) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are makers' charging manuals, converter FAQs and general generator guides. None gives generator hours for a 400 Ah class 12 V lithium bank from half to full. The page answers first (230 Ah at 80 A is about 2.9 hours plus the taper), gives the table at common RV charger sizes (30, 45, 55, 80, 100 A), the generator watts each charger draws, and why a stock lead-acid converter takes far longer. Our pick and the fact behind it: The LiTime LiHeat bundle pairs a 460 Ah battery with an 80 A charger. Replacing 230 Ah at 80 A works out to about 2.9 hours at constant current, with more time for the final taper or cold-weather heating. The included charger makes the estimate specific to the kit. [Maker bundle specifications](https://www.litime.com/products/12v-460ah-smart-self-heating-lithium-battery?variant=67852331221212) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "dash-cam",
+  "question": "What four-channel dash cam can I use in a long truck if a 20-foot rear-camera cable won't reach?",
+  "search_words": [
+   "four channel dash cam long truck rear camera cable extension 20 foot alternative 4 channel dashcam long rear camera cable",
+   "four channel truck dash cam 15m 20m rear camera cable VSYSTO Haloview 4 channel recording truck",
+   "four channel dash cam long truck rear camera cable extension wireless rear camera 20 foot cable alternatives"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "vantrue-nexus-5s-256gb-bundle"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "vantrue-nexus-5s-256gb-bundle",
+    "why": "The Nexus 5S records the front and rear road views plus both cabin views. It supports a separately sold 29.5-foot rear-camera cable listed by a US retailer, and Vantrue lists a 49.2-foot cable for the N5S. The 256 GB bundle is the lower-priced way to get the same camera and cable compatibility. [US cable listing](https://ezdashcam.com/vantrue-29-5ft-9-meter-rear-camera-cable-for-n5-n5s/) [Vantrue cable listing](https://www.vantrue.com/products/49-2ft-rear-camera-cable-for-n5)"
+   },
+   {
+    "product": "Vantrue N5 or N5S (non-bundle)",
+    "why": "candidate to verify, not yet sourced: Vantrue N5 or N5S (non-bundle) (verify the same long rear cable fits)"
+   },
+   {
+    "product": "VSYSTO or Haloview truck four-channel system",
+    "why": "candidate to verify, not yet sourced: VSYSTO or Haloview truck four-channel system (verify the rear cable lengths sold)"
+   }
+  ],
+  "sources": [
+   "https://ezdashcam.com/vantrue-29-5ft-9-meter-rear-camera-cable-for-n5-n5s/",
+   "https://www.vantrue.com/products/49-2ft-rear-camera-cable-for-n5",
+   "https://www.reddit.com/r/Vantruedashcam/comments/16qzk8u/rear_dashcam_cable_can_i_use_a_regular_usbc_cable/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Truck camera videos, extension cable listings and VSYSTO manuals",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.363,
+   "kinds": {
+    "reference": 0.38,
+    "retailer": 0.34,
+    "community": 0.1,
+    "maker": 0.07,
+    "independent": 0.05,
+    "other": 0.04,
+    "major_pub": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-what-four-channel-dash-cam-can-i-use-in-a-long-t",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "reference": 0.38,
+    "retailer": 0.34,
+    "community": 0.1,
+    "maker": 0.07,
+    "independent": 0.05,
+    "other": 0.04,
+    "major_pub": 0.01
+   },
+   "top": [
+    "s3.amazonaws.com (reference)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "youtube.com (community)",
+    "walmart.com (retailer)",
+    "manuals.plus (reference)",
+    "reddit.com (community)",
+    "librv.com (independent)",
+    "sciencedirect.com (reference)"
+   ],
+   "missing": "Shoppers need a list of four-channel truck dash cams with verified rear-camera cable lengths exceeding 20 feet and compatible extension options."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"What four-channel dash cam can I use in a long truck if a 20-foot rear-camera cable won't reach?\" Real buyers ask it: https://www.reddit.com/r/Vantruedashcam/comments/16qzk8u/rear_dashcam_cable_can_i_use_a_regular_usbc_cable/. Put ChatGPT's own search words (four channel dash cam long truck rear camera cable extension 20 foot alternative 4 channel dashcam long rear camera cable; four channel truck dash cam 15m 20m rear camera cable VSYSTO Haloview 4 channel recording truck) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are truck camera videos, extension cable listings and manuals. None lists four-channel dash cams with a verified rear-camera cable longer than 20 feet. The page names the camera first, gives the cable lengths the maker and a US retailer sell for it (29.5 ft and 49.2 ft) with their prices, says the long cable is bought separately, and how to measure the run on a long truck. Our pick and the fact behind it: The Nexus 5S records the front and rear road views plus both cabin views. It supports a separately sold 29.5-foot rear-camera cable listed by a US retailer, and Vantrue lists a 49.2-foot cable for the N5S. The 256 GB bundle is the lower-priced way to get the same camera and cable compatibility. [US cable listing](https://ezdashcam.com/vantrue-29-5ft-9-meter-rear-camera-cable-for-n5-n5s/) [Vantrue cable listing](https://www.vantrue.com/products/49-2ft-rear-camera-cable-for-n5) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "dash-cam",
+  "question": "Which front-and-rear dash cam can still save a crash clip if the microSD card fails?",
+  "search_words": [
+   "front rear dash cam emergency recording internal memory when microSD card fails crash clip Viofo Thinkware",
+   "front rear dash cam emergency backup internal memory microSD card fails crash clip Viofo Thinkware 70mai",
+   "front and rear dash cam saves crash footage if microSD card fails internal memory cloud backup options 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "ddpai-n5-pro"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "ddpai-n5-pro",
+    "why": "The DDPAI N5 Pro records 4K front and 1440p rear. Its D²save 2.0 system can save emergency clips to 64 GB of internal eMMC when the microSD card fails. [Maker specifications](https://www.ddpai.com/pages/n5-pro-dash-cam)"
+   },
+   {
+    "product": "Thinkware model with built-in backup memory",
+    "why": "candidate to verify, not yet sourced: Thinkware model with built-in backup memory (verify which models have it and which channels it saves)"
+   },
+   {
+    "product": "VIOFO or 70mai front-and-rear model",
+    "why": "candidate to verify, not yet sourced: VIOFO or 70mai front-and-rear model (verify whether any internal backup exists; if none it is the contrast)"
+   }
+  ],
+  "sources": [
+   "https://www.ddpai.com/pages/n5-pro-dash-cam",
+   "https://www.reddit.com/r/Dashcam/comments/ovwfaw/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Republished VIOFO manuals, Thinkware backup documentation and generic roundups",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.45,
+   "kinds": {
+    "reference": 0.48,
+    "maker": 0.32,
+    "retailer": 0.07,
+    "major_pub": 0.05,
+    "other": 0.04,
+    "community": 0.03,
+    "independent": 0.01
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-which-front-and-rear-dash-cam-can-still-save-a-c",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "reference": 0.48,
+    "maker": 0.32,
+    "retailer": 0.07,
+    "major_pub": 0.05,
+    "other": 0.04,
+    "community": 0.03,
+    "independent": 0.01
+   },
+   "top": [
+    "ddpai.com (maker)",
+    "device.report (reference)",
+    "manuals.plus (reference)",
+    "s3.amazonaws.com (reference)",
+    "manualzz.com (reference)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "thinkwarestore.com (maker)",
+    "sciencedirect.com (reference)"
+   ],
+   "missing": "Shoppers need a model-specific comparison confirming which front-and-rear dash cams automatically preserve crash footage during microSD failure and which camera channels are backed up."
+  },
+  "exemplar": "universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph.",
+  "brief": "Answer exactly: \"Which front-and-rear dash cam can still save a crash clip if the microSD card fails?\" Real buyers ask it: https://www.reddit.com/r/Dashcam/comments/ovwfaw/. Put ChatGPT's own search words (front rear dash cam emergency recording internal memory when microSD card fails crash clip Viofo Thinkware; front rear dash cam emergency backup internal memory microSD card fails crash clip Viofo Thinkware 70mai) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are republished VIOFO manuals, Thinkware backup documentation and generic roundups. None compares, model by model, which front-and-rear dash cams keep a crash clip when the microSD card has failed, and which channels are saved. The page names the camera first, sources the internal storage size and what is saved to it at the maker's page, and says what it does not do (it is not continuous recording without a card). Our pick and the fact behind it: The DDPAI N5 Pro records 4K front and 1440p rear. Its D²save 2.0 system can save emergency clips to 64 GB of internal eMMC when the microSD card fails. [Maker specifications](https://www.ddpai.com/pages/n5-pro-dash-cam) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter (https://dealectric.com/universal-travel-adapter-with-built-in-220v-to-110v-voltage-converter): a yes/no question answered in the first sentence, the deciding fact linked at its primary source, and a plain statement of what the product does not do. Copy the direct 'Yes, …' (or 'No, …') opening and the limits paragraph. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ },
+ {
+  "kind": "search",
+  "mode": "explore",
+  "experiment": "H-15",
+  "hypothesis": "H-15",
+  "cluster": "camera-lens",
+  "question": "Which full-frame E-mount 85mm autofocus lens can focus from about two feet away for detail shots?",
+  "search_words": [
+   "85mm autofocus Sony E mount full frame minimum focus distance 0.6m 85mm lens detail shots",
+   "Sony full frame E mount 85mm autofocus lens minimum focus distance 0.6m 0.65m Samyang Viltrox Meike Sony Sigma",
+   "full-frame Sony E-mount 85mm autofocus lenses minimum focus distance closest focusing detail shots 2026"
+  ],
+  "ptype": "finder",
+  "ours": [
+   "meike-85mm-f1-8-se-mark-ii-sony-e"
+  ],
+  "ours_rank": 1,
+  "top3": [
+   {
+    "product": "meike-85mm-f1-8-se-mark-ii-sony-e",
+    "why": "The Meike 85mm f/1.8 SE Mark II focuses at 0.65 m, about 2.1 feet from the sensor, and supports autofocus on full-frame E mount. That is closer than the 0.74 m Viltrox 85mm f/2 EVO and the 0.85 m Meike Pro. [Sony E specifications](https://www.bhphotovideo.com/c/product/1942624-REG/meike_85mmf1_8stmseii_e_85mm_f1_8_se_mark.html) [Independent comparison](https://sonyalpha.blog/2025/11/20/meike-85mm-f1-8-se-ii/)"
+   },
+   {
+    "product": "Viltrox AF 85mm f/2 EVO",
+    "why": "candidate to verify, not yet sourced: Viltrox AF 85mm f/2 EVO (0.74 m per the candidate; verify at Viltrox)"
+   },
+   {
+    "product": "Sony FE 85mm f/1.8 or Samyang AF 85mm f/1.4",
+    "why": "candidate to verify, not yet sourced: Sony FE 85mm f/1.8 or Samyang AF 85mm f/1.4 (verify minimum focus distance (about 0.8 m and 0.9 m))"
+   }
+  ],
+  "sources": [
+   "https://www.bhphotovideo.com/c/product/1942624-REG/meike_85mmf1_8stmseii_e_85mm_f1_8_se_mark.html",
+   "https://sonyalpha.blog/2025/11/20/meike-85mm-f1-8-se-ii/",
+   "https://www.reddit.com/r/SonyAlpha/comments/twn78g/things_you_love_and_hate_about_sony_85mm_f18_lens/"
+  ],
+  "why": "harvest 2026-12-27: 4 chats, ours in 0, 0 exact answers (open); slots held by Maker specification pages, retailer listings and lens manuals",
+  "data": {
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "weakness": 1.377,
+   "kinds": {
+    "retailer": 0.29,
+    "reference": 0.26,
+    "maker": 0.25,
+    "major_pub": 0.12,
+    "independent": 0.09
+   }
+  },
+  "evidence": {
+   "batch": "2026-12-27",
+   "qid": "h-15-which-full-frame-e-mount-85mm-autofocus-lens-can",
+   "chats": 4,
+   "ours_in": 0,
+   "exact": 0,
+   "exact_pages": [],
+   "kinds": {
+    "retailer": 0.29,
+    "reference": 0.26,
+    "maker": 0.25,
+    "major_pub": 0.12,
+    "independent": 0.09
+   },
+   "top": [
+    "bhphotovideo.com (retailer)",
+    "s3.amazonaws.com (reference)",
+    "pmc.ncbi.nlm.nih.gov (reference)",
+    "buyrokinon.com (maker)",
+    "digitalcameraworld.com (major_pub)",
+    "dpreview.com (major_pub)",
+    "cameradecision.com (independent)",
+    "rokinon.com (maker)"
+   ],
+   "missing": "No result establishes a full-frame E-mount 85mm autofocus lens that focuses as close as approximately 0.6 m, with the closest identified option reaching only 0.74 m."
+  },
+  "exemplar": "1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers.",
+  "brief": "Answer exactly: \"Which full-frame E-mount 85mm autofocus lens can focus from about two feet away for detail shots?\" Real buyers ask it: https://www.reddit.com/r/SonyAlpha/comments/twn78g/things_you_love_and_hate_about_sony_85mm_f18_lens/. Put ChatGPT's own search words (85mm autofocus Sony E mount full frame minimum focus distance 0.6m 85mm lens detail shots; Sony full frame E mount 85mm autofocus lens minimum focus distance 0.6m 0.65m Samyang Viltrox Meike Sony Sigma) in the title, H1 and first sentence, and answer in the first sentence. The gap: The slots are maker spec pages, retailer listings and lens manuals. No result names a full-frame E-mount 85 mm autofocus lens that focuses near two feet; the closest the results found reaches 0.74 m. The page names the lens first with its 0.65 m minimum focus (about 2.1 ft, measured from the sensor), gives a table of every current AF 85 mm for full-frame E mount with its minimum focus distance and maximum magnification, each from the maker, and says what 0.65 m frames (the magnification). Our pick and the fact behind it: The Meike 85mm f/1.8 SE Mark II focuses at 0.65 m, about 2.1 feet from the sensor, and supports autofocus on full-frame E mount. That is closer than the 0.74 m Viltrox 85mm f/2 EVO and the 0.85 m Meike Pro. [Sony E specifications](https://www.bhphotovideo.com/c/product/1942624-REG/meike_85mmf1_8stmseii_e_85mm_f1_8_se_mark.html) [Independent comparison](https://sonyalpha.blog/2025/11/20/meike-85mm-f1-8-se-ii/) The other two picks are for research to find and source; rank by the facts, and if ours is not honestly in the top three, fail the line. Model it on 1kwh-power-station-with-1000w-solar-input-two-ports (https://dealectric.com/1kwh-power-station-with-1000w-solar-input-two-ports): the title is the shopper's exact spec question, the first sentence names the product, and the deciding figures are worked out from the maker's own specifications, linked. Copy the worked math from the maker's numbers. The page must not be a broad roundup, must not pad before the answer, and must state nothing its sources do not support. If research cannot confirm the deciding fact at its source, the line fails its gate: say so rather than soften the claim."
+ }
+]
