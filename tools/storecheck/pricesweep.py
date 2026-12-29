@@ -81,11 +81,7 @@ def main() -> int:
         finally:
             C.dispose_context(ctx)
 
-    try:
-        import japanthrottle as JT
-        stores = JT.tabs(int(opt("--stores") or 3))
-    except ImportError:
-        stores = int(opt("--stores") or 3)
+    stores = int(opt("--stores") or 3)
     with ThreadPoolExecutor(stores) as ex:
         list(ex.map(store, sorted(by.items(), key=lambda x: -len(x[1]))))
     (folder / "sweep.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
