@@ -5,6 +5,9 @@ One list for every page in `src/gaps.py` or `src/compare.py`, whether a session 
 items marked **(build)**; the rest are rules the daily store check, its audit and claimlint keep finding when skipped.
 
 ## Records: every product on the page has one
+- [ ] A record's `url` names the exact variant when the store page opens on another option (the price sweep prints OPTION
+      lines), and a kit's comparison with its parts is the record's `"parts": [(slug, count)]`, which the build writes from
+      today's prices, never typed. **(lint: OLDPARTS)**
 - [ ] Every table row points at a record: `"slug"` for one of ours (our buy link), `"track"` for a rival record, `"kit"`
       for a kit, or `"asin"` for an Amazon-only row. **(build: a `track` with no record is refused)**
 - [ ] A product with no record gets one in `src/products.py` before the page uses it. A brand we have no program with:

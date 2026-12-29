@@ -9095,7 +9095,7 @@ PRODUCTS = [
  "category": 'portable-monitor',
  "name": 'Mobile Pixels Duex Plus DS Attachable Laptop Monitor, 13.3"',
  "model": 'Duex Plus DS',
- "url": 'https://www.mobilepixels.us/products/duex-ds-series',
+ "url": 'https://www.mobilepixels.us/products/duex-ds-series?variant=42717917904962',
  "price": 183.99,
  "verified": '2026-12-28',
  "specs": [('Screen', '13.3-inch (the smaller of the two Duex DS sizes; the Duex Max DS is 14.1-inch)'), ('Connection', "USB-C and Mini HDMI inputs, 'without the need for drivers or software' (Mobile Pixels)"), ('Layout', 'Magnetic, slides out from behind the laptop lid; landscape, portrait, kickstand and presentation modes; G-sensor auto-rotation (Mobile Pixels)'), ('Build', 'PC-ABS plastic and aluminum alloy (Mobile Pixels)')],
