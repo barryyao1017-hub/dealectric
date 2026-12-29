@@ -191,6 +191,12 @@ _parts_caveats()
 LINKS = json.load(open(os.path.join(os.path.dirname(__file__), "links.json")))
 # Discount codes, each tested in the brand's own cart before it is published (tools/codecheck.py; raw runs in growth/codes/).
 COUPONS = json.load(open(os.path.join(os.path.dirname(__file__), "coupons.json")))
+_PRICE = {p["slug"]: p.get("price") for p in PRODUCTS}
+for _c in COUPONS["codes"]:   # some carts report the subtotal with the code already off (blind audit 12-28: EINSTAR, "$50 off at $4,649, its price that day")
+    for _t in _c.get("tests", []):
+        if (_t.get("discount") or 0) > 0 and _t.get("paid_total") is not None and abs(_t["subtotal"] - _t["paid_total"]) < 0.005 \
+                and _PRICE.get(_t["product"]) and abs(_t["subtotal"] + _t["discount"] - _PRICE[_t["product"]]) < 0.02:
+            _t["subtotal"] = round(_t["subtotal"] + _t["discount"], 2)
 CJ_PID = "101901491"
 AWIN_AFFID = "3120687"
 DISCLOSURE = ('<p class="small">Affiliate link: if you buy through it, the merchant pays us a commission at no cost to you; that commission pays for the cart tests behind every code here. '
@@ -3797,6 +3803,15 @@ def perks_lower(p, c):
     return "; " + (t[0].lower() + t[1:] if t.startswith("The ") else t) if t else ""   # a brand name keeps its capital
 
 
+def no_code_cell(p):
+    """What one unit costs where no code applies: the store's automatic cart price when it takes money off by itself
+    (blind audit 12-28: ALLWEI, Renogy and EcoFlow rows showed the page price)."""
+    auto = auto_total(p)
+    if auto is None:
+        return price_text(p)
+    return f'<strong>{money(auto)}</strong><br><span class="small">taken off in the store\'s cart by itself, no code needed</span>'
+
+
 def bf_table(rows, day=None):
     out = ""
     for p, c, s, after, date, pct in rows:
@@ -3811,7 +3826,7 @@ def bf_table(rows, day=None):
                         + ('<br><span class="small">applied by the buy link</span>' if applied_by_link(p, c) else ""))
                 aft = f'<strong>{money(after)}</strong><br><span class="small">cart test {date or "–"}</span>'
             else:
-                code, aft = "no code applies", price_text(p)
+                code, aft = "no code applies", no_code_cell(p)
         out += (f'<tr><td>{name}</td><td>{price}</td><td>{code}</td><td>{aft}</td><td>{bf_cm_html(p["brand"]) if day else bf_sale_html(p["brand"], short=True)}</td>'
                 f'<td>{buy_anchor(p)}</td></tr>')
     return (f'<div class="scroll"><table><tr><th>Product</th><th>Store price</th><th>Best tested code</th><th>Price after code</th>'
@@ -3895,13 +3910,13 @@ def bfcm_group_page(g):
         p = pick[0]
         head = (f"Black Friday and Cyber Monday 2026 are over. Of the {noun} deals still running" if bf_season() == "after"
                 else f"Of the {season} {noun} deals we track")
-        top = (f'{head}, the biggest discount confirmed at checkout is the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
+        top = (f'{head}, the biggest percentage discount from a code tested at checkout, among those that ship now, is on the {html.escape(bf_name(p))} at {html.escape(bf_deal_text(pick))}: '
                f'{buy_anchor(p)}.' + bf_also_html(g.get("also"), skip=p["slug"]))
     else:
         top = f"No {noun} code passed in a brand's cart on our last check."
     coded = sum(1 for r in rows if r[1])
     when = (f" {nsale} of these {len(brands)} brands " + ("still have a sale running" if bf_season() == "after" else "are running or have announced a Black Friday sale")
-            + (f"; {sale_label}: " + "; ".join(html.escape(x) for x in sales) if sales else "") + "." if nsale else
+            + (f"; {sale_label}" + (", among others" if len(sales) < nsale else "") + ": " + "; ".join(html.escape(x) for x in sales) if sales else "") + "." if nsale else
             f" None of these {len(brands)} brands had published 2026 Black Friday dates when we checked ({BFCM['checked']}).")
     concern = (f" {worry} Each morning's cart test runs at the store's live price, so the date beside each code is the last day it came off whatever the store charged.")
     lead = f'<p class="lead"><strong>Short answer.</strong> {html.escape(top) if not pick else top}{concern}{when}</p>'
@@ -3918,7 +3933,7 @@ def bfcm_group_page(g):
 <p class="small"><a href="/black-friday-deals">{"Deals" if over else "Black Friday deals"}</a> › {html.escape(g['crumb'])}</p>
 <h1>{html.escape(h1)}</h1>
 {lead}
-<p class="small">{coded} of the {len(rows)} {html.escape(g['noun_plural'])} below have a code that passed in the brand's own US cart; prices are each store's own, verified on the date shown.{"" if over else ' Cyber Monday (Nov 30) list: <a href="/cyber-monday-deals">Cyber Monday deals</a>.'}</p>
+<p class="small">{coded} of the {sum(1 for r in rows if not is_amazon(r[0])) + len(amazon)} {html.escape(g['noun_plural'])} below have a code that passed in the brand's own US cart; prices are each store's own, verified on the date shown.{"" if over else ' Cyber Monday (Nov 30) list: <a href="/cyber-monday-deals">Cyber Monday deals</a>.'}</p>
 <h2>Every {html.escape(noun)} deal, biggest discount first</h2>
 {bf_table([r for r in rows if not is_amazon(r[0])])}
 {amz}
@@ -4312,7 +4327,7 @@ def season_table(rows, eid, cyc):
             code = f'<code>{html.escape(c["code"])}</code>, {money(s)} ({bf_pct(pct)})' + (f'<br><span class="small">ends {c["expires"]}</span>' if c.get("expires") else "")
             aft = f'<strong>{money(after)}</strong><br><span class="small">cart test {date or "–"}</span>'
         else:
-            code, aft = "no code applies", price_text(p)
+            code, aft = "no code applies", no_code_cell(p)
         phs = SEAS.phases(p["brand"], SEASON, eid, cyc)
         sale = "; ".join(season_phase_html(p["brand"], ph) for ph in phs[:2]) or "none for this event"
         out += (f'<tr><td>{name}</td><td>{price}</td><td>{code}</td><td>{aft}</td><td>{sale}</td>'

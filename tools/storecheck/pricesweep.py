@@ -74,6 +74,10 @@ def main() -> int:
             t.close()
             for r, h, _ in items:
                 v = res.get(h)
+                d = (next((x for x in v if x[3]), v[0]) if isinstance(v, list) and v else None)
+                if d and "variant=" not in r["url"] and d[0] != r["variant"] and abs(d[1] - r["v_price"]) > 0.02:
+                    print(f"OPTION {r['slug']}: the link names no variant and opens a ${d[1]} option, not the ${r['v_price']} one; "
+                          f"add ?variant={r['variant']}", flush=True)   # blind audit 12-28: ten links opened another version
                 v = next((x for x in v if x[0] == r["variant"]), "gone") if isinstance(v, list) else v
                 rows.append({"slug": r["slug"], "then": [r["v_price"], r.get("v_compare"), r["v_avail"]], "now": v})
         except Exception as e:   # noqa: BLE001 - one store's failure must not stop the others
