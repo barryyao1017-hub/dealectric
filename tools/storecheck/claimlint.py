@@ -99,15 +99,40 @@ def known_prices(p: dict, B) -> set[float]:
     return {round(float(v), 2) for v in vals if v is not None}
 
 
+def record_lint(prods: list[dict], days: int, today: dt.date) -> list[dict]:
+    """Typed kit-against-parts sums in a buyable record that rest on part prices older than `days` (blind audit 12-28:
+    50 kits compared themselves with November's part prices). Use the record's "parts" field instead."""
+    out = []
+    for p in prods:
+        if p.get("in_stock") is False or p.get("track_only"):
+            continue
+        for text in [p.get("summary") or "", *(p.get("caveats") or [])]:
+            for sent in re.split(r"(?<=[.])\s+(?=[A-Z$])", text):
+                old = [d for d in re.findall(r"20\d\d-\d\d-\d\d", sent) if (today - dt.date.fromisoformat(d)).days > days]
+                if old and "$" in sent and re.search(r"separate|bought apart|\bparts\b", sent, re.I) and re.search(r"total|came to|come to|equals|cost|less|more|save", sent, re.I):
+                    out.append({"page": p["slug"], "kind": "oldparts", "product": p["slug"], "says": sent[:300],
+                                "record": f"part prices read {min(old)}; use the record's parts field"})
+    return out
+
+
 def lint(pages: list[str], days: int = 14) -> list[dict]:
     import build as B   # the generator's own view of every record: stock read, Amazon price, best offer
     today = dt.date.today()
     prods = [p for p in B.PRODUCTS + B.TRACKED if p.get("slug")]   # rival records too (DLC-429)
     pats = name_patterns(prods)
     amz = json.loads((ROOT / "src" / "amazon_prices.json").read_text())["asins"]
-    out = []
+    out = record_lint(prods, days, today)
+    # a listing whose price read worked again is back (the note is stale, not the link)
+    gone = {p["asin"]: p for p in prods if p.get("amz_redirect") and p.get("asin") and p["asin"] not in amz}
     for page in pages:
         f = DOCS / f"{page}.html"
+        if f.exists() and page not in {p["slug"] for p in gone.values()}:   # a typed link to a listing that now opens another product
+            raw = f.read_text()
+            for a, p in gone.items():
+                near = [raw[max(0, m.start() - 900):m.end() + 500] for m in re.finditer(rf"/dp/{a}", raw)]
+                if not page.endswith("discount-codes") and any(not re.search(r"now opens|opened|sold out|former|previously", x, re.I) for x in near):
+                    out.append({"page": page, "kind": "redirect", "product": p["slug"], "says": f"links amazon.com/dp/{a}",
+                                "record": f"that listing now opens {p['amz_redirect']}"})
         if not f.exists():
             continue
         prev_said = False

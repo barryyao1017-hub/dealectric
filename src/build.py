@@ -167,6 +167,27 @@ from urllib.parse import quote, unquote, urlsplit
 import html
 import sys
 
+
+
+def _parts_caveats():
+    """A kit record's "parts" ([(slug, count)], the same brand's own records) become one caveat comparing the kit with
+    its parts at today's record prices. The comparison used to be typed and kept November's part prices for six weeks
+    while the kits moved (blind audit 12-28); it is never typed now (claimlint "oldparts" flags one that is)."""
+    recs = {p["slug"]: p for p in PRODUCTS}
+    usd = lambda x: f"${x:,.2f}".replace(".00", "")
+    for p in PRODUCTS:
+        parts = [(recs.get(s), n) for s, n in p.get("parts") or []]
+        if not parts or p.get("price") is None or p.get("in_stock") is False or any(q is None or q.get("price") is None for q, _ in parts):
+            continue
+        total = round(sum(q["price"] * n for q, n in parts), 2)
+        listed = " and ".join((f'{n} × ' if n > 1 else "the ") + f'{q["model"].split(" (")[0]} ({usd(q["price"])}{" each" if n > 1 else ""}{", sold out on its own" if q.get("in_stock") is False else ""})' for q, n in parts)
+        diff = round(p["price"] - total, 2)
+        says = ("the same as this kit" if abs(diff) < 1 else f"{usd(abs(diff))} {'less' if diff > 0 else 'more'} than this kit") + f" at {usd(p['price'])}"
+        read = min(str(q.get("verified") or VERIFIED) for q in [p] + [q for q, _ in parts])
+        p["caveats"] = list(p.get("caveats") or []) + [f"Bought separately at {p['brand']}'s US store, {listed} come to {usd(total)}, {says} (store prices without a code, read {read} or later)."]
+
+
+_parts_caveats()
 LINKS = json.load(open(os.path.join(os.path.dirname(__file__), "links.json")))
 # Discount codes, each tested in the brand's own cart before it is published (tools/codecheck.py; raw runs in growth/codes/).
 COUPONS = json.load(open(os.path.join(os.path.dirname(__file__), "coupons.json")))
@@ -4118,8 +4139,27 @@ def bfbp_rows(spec):
         live, old = bfbp_live_row(p), static.get(p["slug"])
         r = live if live and (not old or live["tested"] >= old["tested"]) else old
         if r:
-            rows.append((p, r))
+            rows.append((p, bfbp_on_record(p, r)))
     return rows
+
+
+def bfbp_on_record(p, r):
+    """The row on the record's store price and codes_for(), like every other page and the /go/ link. The cart's subtotal
+    is not the store price: ALLPOWERS's cart adds its own purchase insurance on some days, and a price can move after
+    the test (blind audit 12-28: 19 of 45 rows wrong). Codes the cart refused on the latest test stay named."""
+    found = codes_for(p)
+    others = [{"code": c["code"], "pay": round(p["price"] - s, 2)} for c, s in found[1:]]
+    named = {c["code"] for c, _ in found}
+    others += [o for o in r.get("others", []) if o.get("note") == "not accepted" and o["code"] not in named and any(c["code"] == o["code"] for c in live_codes(p["brand"]))]
+    if found:
+        c, s = found[0]
+        base = no_code_price(p, c) if in_stock(p) else None
+        t = latest_test_on(c, p)
+        return {"slug": p["slug"], "store": p["price"], "auto": base if base is not None else p["price"], "others": others,
+                "best": {"how": "code", "code": c["code"], "pay": round(p["price"] - s, 2)}, "tested": t["date"] if t else r["tested"]}
+    auto = auto_total(p) or p["price"]
+    return {"slug": p["slug"], "store": p["price"], "auto": auto, "others": others,
+            "best": {"how": "auto" if auto < p["price"] - 0.004 else "none", "pay": auto}, "tested": r["tested"]}
 
 
 def bfbp_code(p, r):
@@ -4192,7 +4232,7 @@ def bfcm_brand_deal_page(spec):
 <h1>{html.escape(spec['h1'])}</h1>
 <p class="lead"><strong>Short answer.</strong> {lead} {spec['concern']} {sales}.</p>
 <h2>{html.escape(spec['table_head'])}</h2>
-<p class="small">Each price is what the cart charged for one unit on the test date, before tax and shipping. Where a code beat the store's own discount the row names the code; where it didn't, the row says to pay the store's price with no code, even though our code is listed elsewhere on this site.</p>
+<p class="small">Prices are for one unit, before tax and shipping. The store price is the one on the product's page at the store, and the code price is that price less what the code took off in the brand's own cart on the test date shown (its tested percentage where the store price has moved since). Any purchase insurance the cart adds is left out. Where no code beats the store's own discount, the row says to pay the store's price with no code.</p>
 {bfbp_table(rows, brand_col=len(brands) > 1)}
 {spec.get('sections_html', '')}{model_coupon_links(brands[0]) if len(brands) == 1 else ''}
 <h2>{"Sale dates" if bf_over() else "Black Friday and Cyber Monday 2026 dates"}</h2>
