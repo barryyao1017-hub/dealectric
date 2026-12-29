@@ -15,8 +15,9 @@ network had reversed stayed in earnings (CJ 3904957468, $31.06, reversed 2026-11
 
 `kept` is the orders that still earn, oldest first, each with its commission and sale after its corrections (a partial
 correction lowers them; a full one drops the order). `corrections` is every negative or suffixed row with the order it
-was matched to, or `original: None` when no order was found: an unmatched correction changes nothing, so the caller can
-flag it. Pure: no I/O, the input rows are not changed.
+was matched to (the same network and, for CJ, the same advertiser, order time and sub-ID), or `original: None` when no
+order was found: an unmatched correction changes nothing, so the caller can flag it. `excess` is what a correction took
+back beyond what its order still earned (0 normally); it lowers nothing, so the caller flags that too. Pure: no I/O, the input rows are not changed.
 """
 from __future__ import annotations
 
@@ -68,19 +69,22 @@ def net(rows: list[dict]) -> tuple[list[dict], list[dict]]:
                          and left[id(o)] > EPS and str(o.get("ts") or "") <= str(c.get("ts") or "")), None)
         elif c.get("event_date"):
             same = [o for o in orders if o.get("network") == netw and o.get("event_date") == c.get("event_date")
+                    and (o.get("advertiser") or "") == (c.get("advertiser") or "")   # never another brand's order (12-30 review)
                     and (o.get("sub_id") or "") == (c.get("sub_id") or "") and left[id(o)] > EPS
                     and str(o.get("ts") or "") <= str(c.get("ts") or "")]
             # the order this row negates exactly, else the oldest one it can come off
             orig = next((o for o in same if abs(left[id(o)] + _f(c.get("commission"))) <= EPS), None) or (same[0] if same else None)
+        excess = 0.0   # what the correction takes back beyond what its order still earned
         if orig is not None:
             if whole:
                 left[id(orig)] = 0.0
             else:
-                left[id(orig)] = round(left[id(orig)] + _f(c.get("commission")), 4)
+                after = round(left[id(orig)] + _f(c.get("commission")), 4)
+                excess, left[id(orig)] = (round(-after, 4), 0.0) if after < -EPS else (0.0, after)
                 if orig.get("sale") is not None and c.get("sale") is not None:
                     orig["sale"] = round(_f(orig.get("sale")) + _f(c.get("sale")), 4)
         corrections.append({**c, "original": None if orig is None else str(orig.get("txn_id")),
-                            "original_ts": None if orig is None else orig.get("ts")})
+                            "original_ts": None if orig is None else orig.get("ts"), "excess": excess})
     kept = []
     for o in orders:
         if left[id(o)] > EPS:

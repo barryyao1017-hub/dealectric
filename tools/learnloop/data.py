@@ -96,6 +96,9 @@ def late_corrections(first_day: str, errors: list) -> list[str]:
         if not c["original"]:
             out.append(f"correction with no order found: {who} on {c.get('day')} (row {c.get('txn_id')}); earnings were not lowered for it")
             continue
+        if c.get("excess"):
+            out.append(f"correction larger than its order: {who} on {c.get('day')} took back {c['excess']:.2f} USD more than order "
+                       f"{c['original']} still earned; earnings were not lowered for the rest")
         od = day_of.get((c.get("network"), c["original"]), "")
         if od and od < first_day:
             out.append(f"late correction: {who} taken back on {c.get('day')} for an order of {od}, a day this update no longer "

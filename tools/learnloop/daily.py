@@ -207,7 +207,9 @@ def flags(trend: dict, y: str, errors: list) -> list[str]:
     except Exception as e:  # noqa: BLE001
         out.append(f"data error: code flags not computed ({e})")
     try:   # corrections the rebuilt days cannot show (DLC-515): never a silent overstatement
-        out += D.late_corrections(D.day_add(y, -(REBUILT_DAYS - 1)), [])
+        lc_errors: list = []
+        out += D.late_corrections(D.day_add(y, -(REBUILT_DAYS - 1)), lc_errors)
+        out += [f"data error: late corrections not checked ({e})" for e in lc_errors]   # a failed read is never "no flag"
     except Exception as e:  # noqa: BLE001
         out.append(f"data error: late corrections not checked ({e})")
     if not yd.get("amazon"):
