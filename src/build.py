@@ -285,7 +285,14 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        # Signed Edition, so it uses the cart_variant checkout landing.
                        "anran-cctv.com", "www.geyoto.com", "vatrerpower.com", "www.vatrerpower.com",
                        # www.mangoal.com with MANGOAL5 through the Impact link: 302 to the product, im_ref kept, cookie set (2026-12-27).
-                       "www.mangoal.com"}
+                       "www.mangoal.com",
+                       # checked 2026-12-29 (inbox run, Agent Chrome): www.heybike.com with DEALECTRIC80 through the Impact link
+                       # (irclickid kept, cookie set) and mojawa.com / www.mojawa.com with DEALECTRIC10 (awc kept). All drop
+                       # ?variant=: Heybike's variants are colours at one price, and MOJAWA's records are each page's default edition.
+                       "www.heybike.com", "mojawa.com", "www.mojawa.com",
+                       # us.fossibot.com with IMPALL through the Impact link (irclickid kept, cookie set, 2026-12-29); drops ?variant=
+                       # too, and the in-stock records are each page's first variant (check the F1800 200 W kit when it is back).
+                       "us.fossibot.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
