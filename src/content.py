@@ -463,6 +463,14 @@ An earlier version of the app, in use until this update, recorded the tool name 
 <dt>Email</dt><dd>If you email us we keep the correspondence to respond to it.</dd>
 <dt>Analytics</dt><dd>We use Cloudflare Web Analytics, a cookie-free service that reports aggregate page views without identifying individuals.</dd>
 </dl>
+<h2>How long we keep it</h2>
+<ul>
+<li>What you ask through the assistant app: not stored. Store prices and stock it reads: up to ten minutes.</li>
+<li>Outbound link clicks: 13 months, then deleted.</li>
+<li>Hosting logs with IP addresses: up to 30 days.</li>
+<li>Page views, and the records of the earlier version of the app: for as long as we need them to compare traffic with earlier years. They hold no name, email or IP address.</li>
+<li>Feedback and email: until the matter is settled, and after that only while we need the record of it. Ask us and we delete it.</li>
+</ul>
 <h2>What we do not collect</h2>
 <p>No accounts, no newsletter list, no advertising trackers, no cross-site profiling, no sale or sharing of personal information for advertising.</p>
 <h2>Cookies</h2>
