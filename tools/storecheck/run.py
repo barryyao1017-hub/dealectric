@@ -894,6 +894,20 @@ def cmd_publish(argv: list[str]) -> int:
     if not push:
         log("--no-push: stopping before push and deploy")
         return 0
+    # DLC-515: the deploy is owed from before the push (a crash between the two used to leave nothing to retry), and a
+    # push that does not happen withdraws it.
+    import deploypending as DP
+    map_changed = (ROOT / "worker" / "src" / "links-map.json").read_bytes() != before
+    intent = map_changed and not DP.pending() and DP.intend("store check")
+    if map_changed and not intent and not DP.pending():
+        log("WARNING: could not write the Worker deploy marker; if this run stops after the push, deploy by hand")
+
+    def not_pushed(why: str) -> int:
+        if intent:
+            DP.withdraw()
+        log(why)
+        mark("end (exit 1)")
+        return 1
     p = sh(["git", "push", "-q", "origin", "HEAD:main"])
     for attempt in (1, 2):   # main moved during the run (page flow, another session): rebase, rebuild, push again
         if p.returncode == 0:
@@ -908,27 +922,23 @@ def cmd_publish(argv: list[str]) -> int:
             rb = sh(["git", "-c", "core.editor=true", "rebase", "--continue"])
         if rb.returncode != 0:
             sh(["git", "rebase", "--abort"])
-            log("the rebase onto origin/main did not apply: " + (rb.stdout + rb.stderr)[-500:] + "\nThe commit is in this worktree; resolve by hand.")
-            mark("end (exit 1)")
-            return 1
+            return not_pushed("the rebase onto origin/main did not apply: " + (rb.stdout + rb.stderr)[-500:] + "\nThe commit is in this worktree; resolve by hand.")
         b2 = sh([sys.executable, "tools/repolock.py", "run", "storecheck", "--", sys.executable, "src/build.py"], timeout=3600)
         if b2.returncode != 0:
-            log("rebuild after the rebase failed:\n" + (b2.stdout + b2.stderr)[-1500:])
-            mark("end (exit 1)")
-            return 1
+            return not_pushed("rebuild after the rebase failed:\n" + (b2.stdout + b2.stderr)[-1500:])
         rebuilt = ["docs", "worker/src", "growth/stock/page-index.json", "growth/stock/facts.json", "growth/stock/pending-pages.json"]
         if sh(["git", "status", "--porcelain", "--", *rebuilt]).stdout.strip():
             sh(["git", "add", *rebuilt])
-            sh(["git", "commit", "-q", "-m", f"store check: rebuild after rebase {d.day}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"])
+            c2 = sh(["git", "commit", "-q", "-m", f"store check: rebuild after rebase {d.day}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"])
+            if c2.returncode != 0 and sh(["git", "status", "--porcelain", "--", *rebuilt]).stdout.strip():
+                # 12-30 review: this commit's result was not checked, so a refused one let the push go out without the rebuilt docs
+                return not_pushed("the rebuild commit after the rebase did not land, so nothing was pushed: " + (c2.stdout + c2.stderr).strip()[-300:])
         p = sh(["git", "push", "-q", "origin", "HEAD:main"])
     if p.returncode != 0:
-        log("push failed: " + p.stderr[-500:])
-        mark("end (exit 1)")
-        return 1
+        return not_pushed("push failed: " + p.stderr[-500:])
     log("pushed")
     # DLC-515: a failed deploy used to be only logged, and the next publish, its map unchanged, never retried it. Now it
     # is tried twice, a failure leaves a marker every publish (this one and the page flow's) retries, and the run exits 2.
-    import deploypending as DP
     deploy_failed = ""
     if (ROOT / "worker" / "src" / "links-map.json").read_bytes() != before or DP.pending():
         tok = subprocess.run(["security", "find-generic-password", "-s", "cloudflare-workers-token", "-w"], capture_output=True, text=True).stdout.strip()

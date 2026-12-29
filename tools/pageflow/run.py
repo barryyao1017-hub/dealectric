@@ -88,6 +88,25 @@ def sh(*cmd, timeout: int | None = None) -> subprocess.CompletedProcess:
     return subprocess.CompletedProcess(list(cmd), p.returncode, out, err)
 
 
+def publish_main(timeout: int = 3600) -> tuple[subprocess.CompletedProcess, str]:
+    """publish.sh with the Worker deploy tied to it (DLC-515). The deploy is marked as owed before the push when this run's
+    link map differs from main's, so a crash after the push still leaves it owed; a push that fails withdraws that. After
+    a push it deploys when the map changed or a deploy is owed. Returns (publish.sh's result, the worker line or "")."""
+    before = sh("git", "rev-parse", "origin/main:worker/src/links-map.json").stdout.strip()
+    mine = sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip()
+    intent = bool(mine) and mine != before and not DP.pending() and DP.intend("page flow")
+    r = sh("bash", str(HERE / "publish.sh"), timeout=timeout)
+    if r.returncode:
+        if intent:
+            DP.withdraw()
+        return r, ""
+    worker = ""
+    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before or DP.pending():
+        ok, detail = DP.deploy("page flow")   # two tries; a failure stays owed for the next publish
+        worker = "deployed" if ok else "deploy failed, pending a retry: " + detail[-200:]
+    return r, worker
+
+
 def step(name: str, *args, timeout: int | None = None) -> tuple[int, str]:
     """One driver step as its own process (each step re-reads the run's files, so a crash loses that step only)."""
     say(name, *args)
@@ -186,8 +205,10 @@ def season_and_retire(publish: bool) -> dict:
         out["retire_error"] = str(e)[:300]
         say(f"retire rule: {e}")
     if publish and (out.get("seasonal_pages") or (out.get("retire") or {}).get("retired") or (out.get("retire") or {}).get("seasonal")):
-        r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
+        r, worker = publish_main()
         out["pushed"] = r.returncode == 0
+        if worker:
+            out["worker"] = worker
         if r.returncode == 0 and out.get("seasonal_pages"):
             urls = [f"https://dealectric.com/{s}" for s in out["seasonal_pages"]]
             for _ in range(20):
@@ -302,18 +323,16 @@ def do_publish(run: str) -> dict:
     commit_data(run)
     if not pages and sh("git", "status", "-sb").stdout.count("ahead") == 0:
         return out
-    before = sh("git", "rev-parse", "origin/main:worker/src/links-map.json").stdout.strip()
-    r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
+    r, worker = publish_main()
     print((r.stdout or "")[-1200:], (r.stderr or "")[-400:], flush=True)
     out["pushed"] = r.returncode == 0
     if r.returncode:
         out["error"] = f"publish exit {r.returncode}"
         return out
-    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before or DP.pending():
-        ok, detail = DP.deploy("page flow")   # DLC-515: two tries; a failure is left pending for the next publish to retry
-        out["worker"] = "deployed" if ok else "deploy failed, pending a retry: " + detail[-200:]
-        if not ok:
-            out["error"] = "worker deploy failed (pending): " + detail[-200:]
+    if worker:
+        out["worker"] = worker
+        if worker != "deployed":
+            out["error"] = "worker " + worker
     extra = [p for r in res for p in r.get("new_records") or []]   # product pages a comparison page's research added
     out["new_records"] = extra
     urls = [f"https://dealectric.com/{p}" for p in dict.fromkeys(pages + extra)]
@@ -490,18 +509,16 @@ def publish_group(runs: list[str], publish: bool, live_pending: list[str]) -> di
             sh("git", "commit", "-q", "-m", "pageflow: docs rebuilt after the turn's closes (map pages, facts snapshot)\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n")
     if not out["built"] and sh("git", "status", "-sb").stdout.splitlines()[0].count("ahead") == 0:
         return out
-    before = sh("git", "rev-parse", "origin/main:worker/src/links-map.json").stdout.strip()
-    r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
+    r, worker = publish_main()
     print((r.stdout or "")[-600:], (r.stderr or "")[-300:], flush=True)
     out["pushed"] = r.returncode == 0
     if r.returncode:
         out["error"] = f"publish exit {r.returncode}"
         return out
-    if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before or DP.pending():
-        ok, detail = DP.deploy("page flow")   # DLC-515: two tries; a failure is left pending for the next publish to retry
-        out["worker"] = "deployed" if ok else "deploy failed, pending a retry: " + detail[-200:]
-        if not ok:
-            out["error"] = "worker deploy failed (pending): " + detail[-200:]
+    if worker:
+        out["worker"] = worker
+        if worker != "deployed":
+            out["error"] = "worker " + worker
     if live_pending:
         i = sh("python3.12", "tools/indexnow.py", *live_pending)
         out["indexnow"] = (i.stdout or i.stderr).strip()[-120:]
@@ -808,8 +825,8 @@ def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batc
             L.build()
             commit_data(entry["run"])
             if sh("git", "status", "-sb").stdout.splitlines()[0].count("ahead"):
-                r = sh("bash", str(HERE / "publish.sh"), timeout=3600)
-                say("final push:", "ok" if r.returncode == 0 else f"failed ({r.returncode}): " + (r.stderr or r.stdout)[-300:])
+                r, worker = publish_main()
+                say("final push:", ("ok" + (f"; worker {worker}" if worker else "")) if r.returncode == 0 else f"failed ({r.returncode}): " + (r.stderr or r.stdout)[-300:])
         elif entry["runs"]:
             L.build()
             R.step()

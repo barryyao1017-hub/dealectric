@@ -5,8 +5,10 @@ The store check and the page flow each deployed the Worker only when their own p
 logged a failure. A failed deploy was then never retried: the next publish saw an unchanged map and skipped it, and the
 site's new or moved /go/ links kept opening old pages. Now both call deploy() here:
 
-    ok, detail = deploy("store check")      # worker/deploy.sh, a second try after a pause; on failure a marker is left
+    intend("store check")                   # before a push that changes the link map: the deploy is owed from now
+    ok, detail = deploy("store check")      # worker/deploy.sh, a second try after a pause; on failure the marker stays
     pending()                               # the marker, or None: a publish deploys when its map changed OR this is set
+    withdraw()                              # the announced push did not happen
 
 The marker lives in the shared git directory, so every worktree of this checkout sees the same one.
 
@@ -32,22 +34,61 @@ def path() -> Path:
 
 
 def pending() -> dict | None:
-    try:
-        return json.loads(path().read_text())
-    except (OSError, ValueError):
+    """The marker, None when there is none. A marker that cannot be read counts as a deploy owed: never as nothing."""
+    p = path()
+    if not p.exists():
         return None
+    try:
+        d = json.loads(p.read_text())
+        return d if isinstance(d, dict) else {"by": "unknown", "why": "the marker file is not a record; treated as owed"}
+    except (OSError, ValueError) as e:
+        return {"by": "unknown", "why": f"the marker file is unreadable ({e}); treated as owed"}
 
 
-def _set(by: str, why: str) -> None:
+def _head() -> str:
+    return subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+
+
+def _set(by: str, why: str, tried: bool = True) -> bool:
     old = pending() or {}
     try:
         path().write_text(json.dumps({"since": old.get("since") or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                                      "by": by, "why": why[-400:], "tries": int(old.get("tries") or 0) + 1}) + "\n")
+                                      "by": by, "why": why[-400:], "rev": _head(),
+                                      "tries": int(old.get("tries") or 0) + (1 if tried else 0)}) + "\n")
+        return True
+    except OSError:
+        return False
+
+
+def intend(by: str) -> bool:
+    """Before a push that changes the link map: the deploy is owed from now, so a crash between the push and the deploy
+    still leaves it owed. False when the marker could not be written (say so in the log)."""
+    return _set(by, "owed since before the push that changes the link map; not yet confirmed deployed", tried=False)
+
+
+def withdraw() -> None:
+    """The push that intend() announced did not happen: nothing new reached main, so nothing is owed for it."""
+    try:
+        path().unlink()
     except OSError:
         pass
 
 
+def _is_ancestor(rev: str, of: str) -> bool:
+    return subprocess.run(["git", "merge-base", "--is-ancestor", rev, of], cwd=ROOT, capture_output=True).returncode == 0
+
+
+def _newer_release(rev: str | None, head: str = "HEAD") -> bool:
+    """True when the marker's commit is on main but not in this checkout: someone pushed a release this deploy did not
+    carry. A commit that is not on main at all (rebased away, never pushed) does not count."""
+    return bool(rev) and _is_ancestor(rev, "origin/main") and not _is_ancestor(rev, head)
+
+
 def _clear() -> None:
+    """After a deploy from this checkout: clear the marker unless it names a commit this checkout does not hold (another
+    publish pushed a newer map meanwhile; its deploy is still owed)."""
+    if _newer_release((pending() or {}).get("rev")):
+        return
     try:
         path().unlink()
     except OSError:
@@ -70,7 +111,8 @@ def deploy(by: str, timeout: int = 900, env: dict | None = None, tries: int = 2,
             return True, "ok"
         if rc == 3:   # deploy.sh refused a checkout that is behind main: a second try cannot change that
             break
-    _set(by, detail)
+    if not _set(by, detail):
+        detail += " (and the pending marker could not be written: retry by hand, python3.12 tools/deploypending.py retry)"
     return False, detail
 
 
@@ -78,7 +120,8 @@ def main() -> int:
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     p = pending()
     if cmd == "status":
-        print("no Worker deploy is pending" if not p else f"Worker deploy PENDING since {p['since']} (from the {p['by']}, {p['tries']} failed publish(es)): {p['why']}")
+        print("no Worker deploy is pending" if not p else f"Worker deploy PENDING since {p.get('since') or '?'} (from the {p.get('by')}, "
+              f"{p.get('tries') or 0} failed tries): {p.get('why')}")
         return 0
     if cmd == "retry":
         if not p:
