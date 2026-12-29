@@ -10,6 +10,22 @@ export CLOUDFLARE_API_TOKEN="${CLOUDFLARE_API_TOKEN:-$(security find-generic-pas
 ZONE=2b54d0073973df64aa0e5b97b4054204
 PATTERN='dealectric.com/*'
 
+# This uploads the folder it runs in, not GitHub's copy, so a folder behind main would put back an old link map and break
+# the /go/ links added since (DLC-489, 2026-12-29). Refuse when main has worker/ changes this checkout lacks.
+# A deliberate rollback: DEPLOY_STALE_OK=1 bash worker/deploy.sh
+if [ "${DEPLOY_STALE_OK:-}" != 1 ]; then
+  if ! git fetch -q origin main; then
+    echo "Deploy refused: could not reach GitHub to check that this folder is current." >&2
+    exit 3
+  fi
+  missing=$(git rev-list --count HEAD..origin/main -- .)
+  if [ "$missing" -gt 0 ] && ! git diff --quiet HEAD origin/main -- .; then
+    echo "Deploy refused: this folder lacks $missing worker/ commit(s) that are on GitHub's main, so it would put back old links." >&2
+    echo "Bring it up to date first (main folder: python3.12 tools/mainsync.py; a worktree: git merge origin/main, rebuild)." >&2
+    exit 3
+  fi
+fi
+
 npx --yes wrangler deploy "$@"
 
 api="https://api.cloudflare.com/client/v4/zones/$ZONE/workers/routes"

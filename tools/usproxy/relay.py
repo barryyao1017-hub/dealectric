@@ -25,6 +25,7 @@ DIRECT = ("localhost", "127.0.0.1")
 # Instagram-feed widgets, store telemetry, and Chrome's own background beacons. Those are refused here with a 403 before
 # any tunnel opens (suffix match). Never list a network's tracking (awin, dwin1, cj, sjv.io, impact, linksynergy), a
 # store's own domain, cdn.shopify.com, or a popup tool that can show a discount (klaviyo, ecomsend, privy, justuno).
+BLOCK_DELAY_S = 5   # seconds before a blocked host gets its 403 (12-21 port storm)
 BLOCK = (
     # ads and analytics
     "doubleclick.net", "googletagmanager.com", "google-analytics.com", "analytics.google.com", "googleadservices.com",
@@ -152,6 +153,10 @@ async def handle(cr, cw):
     held = False
     if not direct and is_blocked(host):
         _count(_blocked, host)
+        # 12-21: answer a blocked host after a pause. A store widget (instafeed.nfcube.com on uperfect.com) retried its
+        # blocked call ~530 times a second; every refused connection left a socket in TIME_WAIT until the Mac ran out of
+        # local ports and nothing could reach the Agent Chrome or the stores. The pause caps such a loop.
+        await asyncio.sleep(BLOCK_DELAY_S)
         try:
             cw.write(b"HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n")
             await cw.drain()

@@ -19,7 +19,7 @@ Live site: https://dealectric.com (GitHub Pages, branch `main`, folder `/docs`, 
 ```bash
 python3.12 src/build.py        # writes src/dist/, docs/ and worker/src/links-map.json
 git add -A && git commit -m "..." && git push
-cd worker && npx wrangler deploy   # whenever a product, URL or price changed (links-map carries them); token: see worker/README.md
+bash worker/deploy.sh          # never bare `wrangler deploy`: this refuses a folder behind main; whenever a product, URL or price changed (links-map carries them); token: see worker/README.md
 python3 tools/indexnow.py          # tell Bing & co. which pages changed
 ```
 GitHub Pages redeploys in about a minute.

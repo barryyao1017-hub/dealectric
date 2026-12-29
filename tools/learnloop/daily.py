@@ -208,6 +208,14 @@ def flags(trend: dict, y: str, errors: list) -> list[str]:
     if not yd.get("amazon"):
         out.append("Amazon: no amazon_daily row for yesterday (read failed or Amazon not posted yet)")
     out += [f"data error: {e}" for e in errors]
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import mainsync
+        late = mainsync.behind_flag()
+        if late:
+            out.append(late)
+    except Exception as e:  # noqa: BLE001
+        out.append(f"main folder check failed ({e})")
     return out
 
 
