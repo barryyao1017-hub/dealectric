@@ -81,10 +81,14 @@ def traffic() -> dict:
     for r in rows:
         out["clicks"][r["page"] or ""][r["day"]] = int(r["n"])
     # Orders only: corrections (negative rows) and orders the network declined (a `<txn_id>:declined` row) don't count.
-    sales, err = E.d1_query("SELECT sub_id, advertiser, sale FROM sales WHERE commission > 0 AND txn_id NOT IN "
-                            "(SELECT substr(txn_id, 1, length(txn_id) - 9) FROM sales WHERE txn_id LIKE '%:declined')")
+    # tools/salesnet.py (DLC-515): also an order impact.com reversed or CJ or Rakuten corrected to nothing doesn't count.
+    sales, err = E.d1_query("SELECT ts, network, txn_id, sub_id, advertiser, sale, commission, event_date FROM sales ORDER BY ts")
     if err:
         out["errors"].append(f"sales: {err}")
+    if str(ROOT / "tools") not in sys.path:
+        sys.path.append(str(ROOT / "tools"))
+    import salesnet
+    sales, _ = salesnet.net(sales)
     ids = {}
     for s in sales:
         slug, _, cid = (s.get("sub_id") or "").rpartition(".")

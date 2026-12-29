@@ -9,7 +9,7 @@ One scheduled task, `dealectric-learning-loop`, every morning at 10:30 local (af
 Claude Fable 5.2:
 
 1. **Daily update** (every day, cheap): `python3.12 tools/learnloop/daily.py`. It reads every sales and traffic source
-   (Amazon in the Agent Chrome, ChatGPT's page reads, D1), rewrites the last 7 days of `trend.jsonl`, appends each open
+   (Amazon in the Agent Chrome, ChatGPT's page reads, D1), rewrites the last 14 days of `trend.jsonl` (the North Star's window; 7 until 12-30, DLC-515: a network takes an order back days later, and `tools/salesnet.py` nets every network's corrections out of the orders; a correction for an older day is flagged, since that day is no longer rebuilt), appends each open
    hypothesis's evidence in `watch.json`, flags events and writes `daily/<day>.md`. The task pushes the headline to
    Barry's phone and commits the files. On a day with no review due, it stops there.
    Amazon's sales reach the Sales Dashboard through this run (Barry 12-17): the Amazon read writes D1 `amazon_daily`,

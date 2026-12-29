@@ -145,13 +145,11 @@ def credit(sales: list[dict], codes: list[dict]) -> tuple[dict, dict]:
     by_brand: dict = defaultdict(list)
     for c in codes:
         by_brand[norm(c["brand"])].append(c)
-    declined = {str(r["txn_id"])[:-len(":declined")] for r in sales if str(r["txn_id"]).endswith(":declined")}
+    import salesnet   # an order a network declined, reversed or corrected to nothing earns nothing: leave its rows out (DLC-515)
+    sales, _ = salesnet.net(sales)
     per_code: dict = defaultdict(list)
     per_brand: dict = defaultdict(list)
     for r in sales:
-        tid = str(r["txn_id"])
-        if tid.endswith(":declined") or tid in declined:      # a declined order earns nothing: leave both rows out
-            continue
         b = norm(r.get("advertiser") or "")
         o = {"date": (r.get("event_date") or r.get("ts") or "")[:10], "sale": r.get("sale") or 0, "commission": r.get("commission") or 0}
         per_brand[b].append(o)

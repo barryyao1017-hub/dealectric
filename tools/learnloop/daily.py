@@ -25,6 +25,7 @@ import record as R
 STATE = D.LEARN / "state.json"
 GOAL_PER_DAY = 200   # North Star 1 (DLC-463, Barry 2026-12-18): dollars earned a day, averaged over 14 Pacific days
 NS_DAYS = 14
+REBUILT_DAYS = NS_DAYS   # days main() rebuilds each run (--days); flags() reads it for the late-correction check
 
 
 def state() -> dict:
@@ -205,6 +206,10 @@ def flags(trend: dict, y: str, errors: list) -> list[str]:
         out += code_flags(trend, y)
     except Exception as e:  # noqa: BLE001
         out.append(f"data error: code flags not computed ({e})")
+    try:   # corrections the rebuilt days cannot show (DLC-515): never a silent overstatement
+        out += D.late_corrections(D.day_add(y, -(REBUILT_DAYS - 1)), [])
+    except Exception as e:  # noqa: BLE001
+        out.append(f"data error: late corrections not checked ({e})")
     if not yd.get("amazon"):
         out.append("Amazon: no amazon_daily row for yesterday (read failed or Amazon not posted yet)")
     out += [f"data error: {e}" for e in errors]
@@ -312,11 +317,15 @@ def side_reads(no_amazon: bool) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-amazon", action="store_true")
-    ap.add_argument("--days", type=int, default=7)
+    # 14, the North Star's own window (was 7 until 12-30, DLC-515): a network takes an order back days later, and a
+    # correction for an order 8 to 14 days old left that order in the headline's earnings
+    ap.add_argument("--days", type=int, default=NS_DAYS)
     ap.add_argument("--no-canary", action="store_true", help="skip the citation canary (about 10 minutes of Codex CLI searches)")
     ap.add_argument("--replay-flags", type=int, metavar="N", help="print the code and missing-update flags for the last N "
                     "recorded days from trend.jsonl as it stands, then stop (no D1, no browser, nothing written)")
     a = ap.parse_args()
+    global REBUILT_DAYS
+    REBUILT_DAYS = a.days
     if a.replay_flags:
         trend, prods = R.load_trend(), D.catalog()["products"]
         for y in sorted(trend)[-a.replay_flags:]:

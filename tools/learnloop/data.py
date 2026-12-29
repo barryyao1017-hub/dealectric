@@ -6,7 +6,8 @@ Only outside shoppers count. The filters are the ones the dashboard and the ledg
   browsers carry bot_like = 2 (the /self-exclude cookie) and are already out.
 - /go/ clicks: D1 `dash_hc` (redirects a person made: tagged by an assistant, an outside referrer, or one of our pages
   the same browser opened; scanners, link checkers and our probes removed), with page, platform and brand.
-- sales: D1 `sales` (Awin callback, CJ, Rakuten and impact.com syncs); a declined order and its correction row drop out.
+- sales: D1 `sales` (Awin callback, CJ, Rakuten and impact.com syncs), netted by tools/salesnet.py: an order a network
+  declined, reversed or corrected to nothing drops out with its correction row; a partly corrected one keeps the rest.
 - Amazon: D1 `amazon_daily` (totals per day, no products; written by tools/amzsales.py --store, which the daily
   update runs each morning).
 - agents: D1 `mcp_calls` (the Dealectric MCP connector), `feedback` (/feedback), `landings` (utm-tagged page opens).
@@ -28,6 +29,7 @@ for _p in ("growth/evals", "src", "tools", "tools/pageflow"):
     if str(ROOT / _p) not in sys.path:
         sys.path.insert(0, str(ROOT / _p))
 import evallib as E  # noqa: E402
+import salesnet  # noqa: E402
 
 PT_SQL = "date(datetime({c}, '-8 hours'))"
 LEARN = ROOT / "growth/learnings"
@@ -64,16 +66,40 @@ def clicks(since: str, errors: list) -> list[dict]:
 
 
 def sales(since: str, errors: list) -> list[dict]:
-    """Credited network orders (commission > 0, not declined), oldest first."""
+    """Credited network orders, oldest first, after the networks' corrections (tools/salesnet.py, DLC-515): an order
+    a network declined or reversed drops out, a partly corrected one keeps what is left of its commission. The whole
+    table is read (a few hundred rows) because a correction arrives days after its order."""
+    kept, _ = _netted(errors)
+    return [r for r in kept if str(r["ts"]) >= since]
+
+
+def _netted(errors: list) -> tuple[list[dict], list[dict]]:
     rows = q("SELECT ts, " + PT_SQL.format(c="ts") + " AS day, network, txn_id, advertiser, commission, sale, sub_id, "
-             "event_date, voucher, click_time FROM sales WHERE commission > 0 AND txn_id NOT LIKE '%:declined' "
-             f"AND ts >= '{safe(since)}' AND txn_id NOT IN (SELECT substr(txn_id, 1, length(txn_id) - 9) FROM sales "
-             "WHERE txn_id LIKE '%:declined') ORDER BY ts", errors)
-    seen, out = set(), []
-    for r in rows:   # a network can send the same order twice under one id; keep the first
-        if (r["network"], r["txn_id"]) not in seen:
-            seen.add((r["network"], r["txn_id"]))
-            out.append(r)
+             "event_date, voucher, click_time FROM sales ORDER BY ts", errors)
+    return salesnet.net(rows)
+
+
+def late_corrections(first_day: str, errors: list) -> list[str]:
+    """Flag lines for corrections the stored trend cannot show: one that arrived on or after `first_day` (the oldest day
+    the daily update rebuilds) for an order of an earlier day, whose stored earnings therefore stay too high; and one
+    with no order found at all."""
+    kept, cors = _netted(errors)
+    del kept
+    day_of = {}
+    for r in q("SELECT network, txn_id, " + PT_SQL.format(c="ts") + " AS day FROM sales WHERE commission > 0", errors):
+        day_of[(r["network"], str(r["txn_id"]))] = r["day"]
+    out = []
+    for c in cors:
+        if str(c.get("day") or "") < first_day:
+            continue
+        who = f"{c.get('network')} {c.get('advertiser')} {abs(float(c.get('commission') or 0)):.2f} USD"
+        if not c["original"]:
+            out.append(f"correction with no order found: {who} on {c.get('day')} (row {c.get('txn_id')}); earnings were not lowered for it")
+            continue
+        od = day_of.get((c.get("network"), c["original"]), "")
+        if od and od < first_day:
+            out.append(f"late correction: {who} taken back on {c.get('day')} for an order of {od}, a day this update no longer "
+                       f"rebuilds; the stored earnings of {od} stay that much too high")
     return out
 
 
