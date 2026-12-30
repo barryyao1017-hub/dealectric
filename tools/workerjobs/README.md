@@ -44,6 +44,8 @@ latest version of each family is used.
 
 - **Worker on:** set `DLX_WORKER=1`, or put a `.dlx-worker` file (git-ignored) at the checkout's root. The worker
   routines create that file in their worktree. Without either, every call is the old `claude -p`.
+- **Claude first, for one run (Barry 12-30):** a `.dlx-claude-first` file (git-ignored) at the checkout's root makes jobs
+  try Claude first and Codex when Claude is out or held back. Off by default; it goes away with the worktree.
 - **Codex cutoff and capacity retry (Barry 12-13):** a Codex job is cut at 45 minutes. After OpenAI's "Selected model
   is at capacity" or a 429, it is retried once on Codex 2 minutes later. Only a real Codex limit reply is called a usage
   limit; any other failure says "error or timeout", so the page flow fails that one job and keeps going. (12-12: 7 of 91

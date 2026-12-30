@@ -26,6 +26,7 @@ checkout's root) it is plain subprocess.run, so the paused routines behave exact
 
 Switches (files in ~/.config/dealectric-worker/):
     codex-out.json     Codex is out of usage until its "until"; written on a Codex limit reply, deleted to retry early.
+    .dlx-claude-first  (checkout root, git-ignored) Claude first, then Codex, in that checkout only (Barry 12-30, one run).
     claude-hold.json   the master holds Claude back from worker jobs (its weekly usage passed the 95% reserve line; Barry 12-23, was 75%).
     jobs.jsonl         one line per job: time, label, tier, engine, model, seconds, tokens, outcome.
 
@@ -135,6 +136,12 @@ def no_fable() -> bool:
     worktree, keeps every Claude judge-tier job there on Opus: the reader audit, and the judge and code audit when Codex
     is out. Other workflows keep Fable."""
     return (ROOT / ".dlx-no-fable").exists()
+
+
+def claude_first() -> bool:
+    """Barry 12-30, for one run: a file .dlx-claude-first at the checkout's root (git-ignored) turns the order around there:
+    Claude first, Codex when Claude is out of usage, held or fails. It goes when the run's worktree is removed."""
+    return (ROOT / ".dlx-claude-first").exists()
 
 
 def claude_model(tier: str) -> str:
@@ -316,7 +323,13 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
     prompt = WORKER.format(job=job, root=ROOT) + prompt
     tried = []
     r = None
-    if engine == "auto" and not codex_out():
+    first = engine == "auto" and not no_claude and claude_first() and not claude_held()
+    if first:
+        r = _claude(job, cmd, prompt, tier, timeout, env)
+        tried.append(f"claude {r['model']}: {'ok' if not r['is_error'] else ('limit' if r['limit'] else 'error')}")
+    if first and not r["is_error"]:
+        pass
+    elif engine == "auto" and not codex_out():
         for attempt in (1, 2):   # Barry 12-13: one retry after OpenAI's "model at capacity" or a 429 (12-12: 7 jobs hung on it)
             r = _codex(job, prompt, o, tier, min(timeout, CODEX_CAP_S), env)
             tried.append(f"codex {r['model']}: {'ok' if not r['is_error'] else ('limit' if r['limit'] else 'error')}")
@@ -330,7 +343,7 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
                                              "until": (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=1)).isoformat()}) + "\n")
     elif engine == "auto":
         tried.append("codex: out of usage")
-    if r is None or r["is_error"]:
+    if not first and (r is None or r["is_error"]):
         held = (claude_held() or ("judge jobs kept off Claude, DLX_JUDGE_NO_CLAUDE" if no_claude else None)) if engine == "auto" else None
         if held:
             tried.append(f"claude: held for the master ({held})")
@@ -404,7 +417,8 @@ def summary(day: str | None = None) -> str:
 def status() -> str:
     lines = [f"DLX_WORKER {'on' if on() else 'off'} in this shell"]
     for t in ("gather", "research", "judge"):
-        lines.append(f"  {t:9} Codex {codex_model(t):16} then Claude {claude_model(t)}")
+        c, k = f"Codex {codex_model(t)}", f"Claude {claude_model(t)}"
+        lines.append(f"  {t:9} {k:24} then {c}" if claude_first() else f"  {t:9} {c:22} then {k}")
     lines.append(f"  Codex out: {codex_out() or 'no'}; Claude held: {claude_held() or 'no'}; Fable out: {fable_out() or 'no'}; "
                  f"no-Fable checkout: {'yes' if no_fable() else 'no'}")
     return "\n".join(lines)
