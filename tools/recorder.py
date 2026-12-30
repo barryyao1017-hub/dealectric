@@ -172,6 +172,14 @@ def start(routine: str, run: str | None = None) -> int:
     if (STORE / "OFF").exists():
         print(f"recording is switched off ({STORE / 'OFF'} exists); nothing is recorded")
         return 0
+    if run is None:   # a worktree reused after an interruption keeps recording into the run it began
+        try:
+            old = json.loads(MARK.read_text())
+            if old.get("routine") == routine and Path(old["dir"]).is_dir():
+                print(f"already recording {routine} run {old['run']} to {old['dir']} (carried on)")
+                return 0
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
     run = _safe(run or dt.datetime.now().strftime("%Y-%m-%d-%H%M%S"))
     d = STORE / _safe(routine) / run
     d.mkdir(parents=True, exist_ok=True)

@@ -15,6 +15,8 @@ what the answers mean**, retries what failed, retires codes, has every affected 
 The Claude scheduled task `dealectric-daily-store-check-w` (05:00 daily; prompt in
 `~/.claude/scheduled-tasks/dealectric-daily-store-check-w/SKILL.md`, one file since 2026-12-30: part 1 the worker changes,
 part 2 the full routine, folded in from the deleted task `dealectric-daily-store-check`) works in a fresh worktree of origin/main and calls
+Recording (since 2026-12-31, DLC-517): the run saves what it saw before each decision (the price sweep row by row, the agent's own looks at a store through `run.py note`, a snapshot of each stage's inputs, every model job's prompt and answer) to a private folder outside the repo, `~/.config/dealectric-recordings/store-check/<run>/`, kept 14 days. It is on only while the worktree carries the git-ignored marker `.dlx-record`, which `python3.12 tools/recorder.py start store-check` writes; a save that fails never stops the run. The flywheel's gray lane reruns a live run from this.
+
 `tools/storecheck/run.py`:
 
 | Step | Who | What |
