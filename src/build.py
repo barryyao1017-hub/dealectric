@@ -319,7 +319,11 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        "www.heybike.com", "mojawa.com", "www.mojawa.com",
                        # us.fossibot.com with IMPALL through the Impact link (irclickid kept, cookie set, 2026-12-29); drops ?variant=
                        # too, and the in-stock records are each page's first variant (check the F1800 200 W kit when it is back).
-                       "us.fossibot.com"}
+                       "us.fossibot.com",
+                       # checked 2026-12-30 (inbox run, Agent Chrome): www.gkutech.com with C600VIP45 and ipowerqueen.com with PQ6%
+                       # through Impact (click ID kept, cookie set), www.arzopa.com with AZPHOT (GoAffPro ref kept, cookie set).
+                       # ipowerqueen.com drops ?variant=: its records are each page's first variant, the 1-pack.
+                       "www.gkutech.com", "ipowerqueen.com", "www.arzopa.com", "arzopa.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
