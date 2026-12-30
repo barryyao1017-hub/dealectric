@@ -389,7 +389,9 @@ GAP_PAGES = [
  "published": '2026-11-02',
  "checked": '2026-11-08',
  "updated": '2026-11-29',
- "products": ['amazfit-active-2-round', 'amazfit-active-max', 'amazfit-bip-6', 'amazfit-bip-max']},
+ "products": ['amazfit-active-2-round', 'amazfit-active-max', 'amazfit-bip-6', 'amazfit-bip-max'],
+ "retired": {'date': '2026-12-30', 'to': 'best-fitness-tracker-or-smartwatch', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- best-golf-watch-under-300-with-fitness-tracking (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-golf-watch-under-300-with-fitness-tracking',
@@ -565,7 +567,9 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-08',
  "updated": '2026-11-12',
- "products": ['cable-matters-4-port-usb-a-usb-c-switch-with-remote-201160', 'ugreen-usb-c-switch-2-computers-4-port-10gbps']},
+ "products": ['cable-matters-4-port-usb-a-usb-c-switch-with-remote-201160', 'ugreen-usb-c-switch-2-computers-4-port-10gbps'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- thunderbolt-5-ssd-enclosure-worth-it-macbook-pro-m4 (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'thunderbolt-5-ssd-enclosure-worth-it-macbook-pro-m4',
@@ -662,7 +666,9 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['asustor-as6508t', 'qnap-ts-873a-8g', 'synology-ds1825-plus', 'synology-ds1825neo-plus', 'ugreen-nasync-dxp8800-plus']},
+ "products": ['asustor-as6508t', 'qnap-ts-873a-8g', 'synology-ds1825-plus', 'synology-ds1825neo-plus', 'ugreen-nasync-dxp8800-plus'],
+ "retired": {'date': '2026-12-30', 'to': 'best-nas-under-500-for-docker-immich-home-assistant', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- best-nas-under-500-for-plex-4k-transcoding (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-nas-under-500-for-plex-4k-transcoding',
@@ -814,7 +820,9 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['aoostar-wtr-max-intel-i5-1235u', 'aoostar-wtr-pro-ryzen-7-5825u', 'minisforum-ms-01-se-32-gb-1-tb', 'terramaster-f4-424-pro', 'terramaster-f4-425-pro', 'ugreen-nasync-dxp4800-plus', 'aoostar-wtr-pro-5825u-4-bay-nas-mini-pc-amazon']},
+ "products": ['aoostar-wtr-max-intel-i5-1235u', 'aoostar-wtr-pro-ryzen-7-5825u', 'minisforum-ms-01-se-32-gb-1-tb', 'terramaster-f4-424-pro', 'terramaster-f4-425-pro', 'ugreen-nasync-dxp4800-plus', 'aoostar-wtr-pro-5825u-4-bay-nas-mini-pc-amazon'],
+ "retired": {'date': '2026-12-30', 'to': 'best-nas-under-500-for-docker-immich-home-assistant', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- best-nas-for-proxmox-virtual-machines-home-lab (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'best-nas-for-proxmox-virtual-machines-home-lab',
@@ -1788,7 +1796,9 @@ GAP_PAGES = [
  "published": '2026-11-03',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['ceptics-lx-c2000', 'ceptics-lx2-m2000', 'ceptics-pu-200c', 'ceptics-vc-s2000', 'tessan-250w-voltage-converter-travel-adapter-tc03', 'tessan-universal-travel-adapter-220v-to-110v-with-4-usb-2000w-200w']},
+ "products": ['ceptics-lx-c2000', 'ceptics-lx2-m2000', 'ceptics-pu-200c', 'ceptics-vc-s2000', 'tessan-250w-voltage-converter-travel-adapter-tc03', 'tessan-universal-travel-adapter-220v-to-110v-with-4-usb-2000w-200w'],
+ "retired": {'date': '2026-12-30', 'to': 'best-65w-gan-universal-travel-adapter-under-50', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- power-station-as-a-ups-for-a-nas-usb-shutdown (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'power-station-as-a-ups-for-a-nas-usb-shutdown',
@@ -2490,7 +2500,9 @@ GAP_PAGES = [
  "published": '2026-11-05',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['apple-watch-se-3-gps-cellular-40mm', 'fitbit-inspire-3', 'garmin-lily-2-active', 'garmin-venu-4', 'garmin-vivoactive-6-amazon']},
+ "products": ['apple-watch-se-3-gps-cellular-40mm', 'fitbit-inspire-3', 'garmin-lily-2-active', 'garmin-venu-4', 'garmin-vivoactive-6-amazon'],
+ "retired": {'date': '2026-12-30', 'to': 'fitness-tracker-with-blood-pressure-monitor', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G129: best-cd-player-with-bluetooth ----------------
 # ---------------- best-cd-player-with-bluetooth (research method ab-2026-11, 2026-11-17) ----------------
@@ -2608,7 +2620,9 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-17',
  "updated": '2026-11-17',
- "products": ['avantree-ck11', 'jabra-drive-speakerphone', 'jbl-clip-5', 'soundcore-boom-go-3i', 'soundcore-select-4-go', 'tribit-stormbox-micro-3']},
+ "products": ['avantree-ck11', 'jabra-drive-speakerphone', 'jbl-clip-5', 'soundcore-boom-go-3i', 'soundcore-select-4-go', 'tribit-stormbox-micro-3'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G135: best-usb-xlr-microphone (gap mining daily) ----------------
 # ---------------- best-usb-xlr-microphone (research method ab-2026-11, 2026-11-17) ----------------
@@ -2752,7 +2766,9 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-17',
  "updated": '2026-12-01',
- "products": ['antlion-audio-modmic-uni-2-plus', 'eksa-e900-pro-7-1-gaming-headset', 'eksa-fenrir-s', 'hyperx-cloud-iii-wired', 'maono-pd200x-usb-xlr-dynamic-microphone', 'maono-dgm20-gamerwave', 'antlion-modmic-uni-2-plus-amazon']},
+ "products": ['antlion-audio-modmic-uni-2-plus', 'eksa-e900-pro-7-1-gaming-headset', 'eksa-fenrir-s', 'hyperx-cloud-iii-wired', 'maono-pd200x-usb-xlr-dynamic-microphone', 'maono-dgm20-gamerwave', 'antlion-modmic-uni-2-plus-amazon'],
+ "retired": {'date': '2026-12-30', 'to': 'best-gaming-headset-for-xbox', 'why': 'cleanup 2026-12-30 (Barry): no line of the headphones map fits it (best likeness 0.00)'}
+},
 {"slug": 'best-usb-c-charger-with-block-and-cable',
  "question": 'G141 (gap mining daily: usb c charger and cable bundle, 8650 Bing searches / 3 mo, coverage 0.04)',
  "method": 'ab-2026-11', "all_links": True,
@@ -2790,7 +2806,9 @@ GAP_PAGES = [
  "checked": '2026-11-17',
  "updated": '2026-12-13',
  "all_links": True,
- "products": ['synology-ds225-plus', 'ugreen-nasync-dh2300', 'ugreen-nasync-dh4300-plus']},
+ "products": ['synology-ds225-plus', 'ugreen-nasync-dh2300', 'ugreen-nasync-dh4300-plus'],
+ "retired": {'date': '2026-12-30', 'to': 'best-nas-for-unraid-truenas', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G143: best-camera-for-bird-feeder (gap mining daily) ----------------
 # ---------------- best-camera-for-bird-feeder (research method ab-2026-11, 2026-11-17) ----------------
@@ -2930,7 +2948,9 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-17',
  "updated": '2026-12-08',
- "products": ['amazfit-active-2-round', 'amazfit-helio-strap', 'fitbit-charge-6', 'garmin-vivoactive-6-amazon', 'fitbit-charge-6-amazon']},
+ "products": ['amazfit-active-2-round', 'amazfit-helio-strap', 'fitbit-charge-6', 'garmin-vivoactive-6-amazon', 'fitbit-charge-6-amazon'],
+ "retired": {'date': '2026-12-30', 'to': 'fitness-tracker-with-blood-pressure-monitor', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G150: best-3d-scanner-for-3d-printing (gap mining daily) ----------------
 # ---------------- best-3d-scanner-for-3d-printing (research method ab-2026-11, 2026-11-17) ----------------
@@ -3230,7 +3250,9 @@ GAP_PAGES = [
  "published": '2026-11-06',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": ['aurzen-120-inch-portable-projector-screen', 'aurzen-eazze-d1-max-google-tv-projector', 'aurzen-eazze-d1-smart-projector', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'vankyo-performance-h500r-roku-tv', 'xgimi-mogo-4', 'yaber-t2-plus-gtv']},
+ "products": ['aurzen-120-inch-portable-projector-screen', 'aurzen-eazze-d1-max-google-tv-projector', 'aurzen-eazze-d1-smart-projector', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'vankyo-performance-h500r-roku-tv', 'xgimi-mogo-4', 'yaber-t2-plus-gtv'],
+ "retired": {'date': '2026-12-30', 'to': 'best-portable-projector-screen', 'why': 'cleanup 2026-12-30 (Barry): no line of the projector map fits it (best likeness 0.25) and the map flags it'}
+},
 
 # ---------------- G165: best-mechanical-keyboard-for-typing (gap mining daily) ----------------
 # ---------------- best-mechanical-keyboard-for-typing (research method ab-2026-11, 2026-11-17) ----------------
@@ -3740,7 +3762,9 @@ GAP_PAGES = [
  "published": '2026-11-08',
  "checked": '2026-11-08',
  "updated": '2026-11-17',
- "products": ['keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-2-68', 'lofree-flow-2-84', 'lofree-flow-lite-2-84', 'keychron-q1-max']},
+ "products": ['keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-2-68', 'lofree-flow-2-84', 'lofree-flow-lite-2-84', 'keychron-q1-max'],
+ "retired": {'date': '2026-12-30', 'to': 'low-profile-mechanical-keyboards-with-factory-silent-switches', 'why': 'cleanup 2026-12-30 (Barry): nearest line lp-silent (Which low-profile mechanical keyboard comes with silent switches?) is already answered by /low-profile-mechanical-keyboards-with-factory-silent-swit'}
+},
 
 # ---------------- G192: electric-coolers-for-camping-battery-included (research method ab-2026-11, 2026-11-08) ----------------
 {"slug": 'electric-coolers-for-camping-battery-included',
@@ -3893,7 +3917,9 @@ GAP_PAGES = [
  "published": '2026-11-09',
  "checked": '2026-11-09',
  "updated": '2026-11-17',
- "products": ['bose-soundlink-flex-2nd-gen', 'bose-soundlink-flex-2nd-gen-2', 'jabra-speak2-55', 'jbl-clip-5', 'marshall-emberton-iii', 'tribit-stormbox-micro-3']},
+ "products": ['bose-soundlink-flex-2nd-gen', 'bose-soundlink-flex-2nd-gen-2', 'jabra-speak2-55', 'jbl-clip-5', 'marshall-emberton-iii', 'tribit-stormbox-micro-3'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G200: best-3d-printer-for-functional-parts (research method ab-2026-11, 2026-11-09) ----------------
 {"slug": 'best-3d-printer-for-functional-parts',
@@ -3949,7 +3975,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['amazfit-active-max', 'amazfit-balance-2', 'apple-watch-se-3-gps-cellular-40mm', 'garmin-venu-4']},
+ "products": ['amazfit-active-max', 'amazfit-balance-2', 'apple-watch-se-3-gps-cellular-40mm', 'garmin-venu-4'],
+ "retired": {'date': '2026-12-30', 'to': 'best-fitness-tracker-or-smartwatch', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G203: best-smart-plug-for-rv-30-amp-50-amp-shore-power (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-smart-plug-for-rv-30-amp-50-amp-shore-power',
@@ -3968,7 +3996,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-11',
- "products": ['hughes-power-watchdog-gen-ii-30a-wi-fi-epo-pwd30epow', 'hughes-power-watchdog-gen-ii-30a-wi-fi-pwd30w-no-epo', 'hughes-power-watchdog-gen-ii-50a-wi-fi-epo-pwd50epow', 'kasa-ep40-outdoor-smart-plug', 'minoston-mp22z-z-wave-800-outdoor-plug', 'tapo-p400m-matter-outdoor-smart-plug-amazon']},
+ "products": ['hughes-power-watchdog-gen-ii-30a-wi-fi-epo-pwd30epow', 'hughes-power-watchdog-gen-ii-30a-wi-fi-pwd30w-no-epo', 'hughes-power-watchdog-gen-ii-50a-wi-fi-epo-pwd50epow', 'kasa-ep40-outdoor-smart-plug', 'minoston-mp22z-z-wave-800-outdoor-plug', 'tapo-p400m-matter-outdoor-smart-plug-amazon'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G204: 3d-printer-with-scanner-combo-vs-separate (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": '3d-printer-with-scanner-combo-vs-separate', "buy_compare": True,
@@ -4196,7 +4226,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['pioneer-deh-s4220bt', 'sony-mex-n5300bt']},
+ "products": ['pioneer-deh-s4220bt', 'sony-mex-n5300bt'],
+ "retired": {'date': '2026-12-30', 'to': 'best-cd-player-for-car', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G216: bone-conduction-headphones-with-mic (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'bone-conduction-headphones-with-mic',
@@ -4234,7 +4266,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-01',
- "products": ['anywherecam-eagle-4g-pro', 'anywherecam-eagle-4g-trapper-edition', 'hog-trap-trigger-with-solar-charger-no-camera', 'hogeye-mini-camera-system', 'jager-pro-diy-conversion-kit-m-i-n-e-live-stream-camera-plus', 'jager-pro-m-i-n-e-live-stream-camera-camera-only']},
+ "products": ['anywherecam-eagle-4g-pro', 'anywherecam-eagle-4g-trapper-edition', 'hog-trap-trigger-with-solar-charger-no-camera', 'hogeye-mini-camera-system', 'jager-pro-diy-conversion-kit-m-i-n-e-live-stream-camera-plus', 'jager-pro-m-i-n-e-live-stream-camera-camera-only'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): no line of the security-camera map fits it (best likeness 0.06) and the map flags it'}
+},
 
 # ---------------- G218: best-8-port-kvm-switch (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-8-port-kvm-switch',
@@ -4253,7 +4287,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['tesmart-hks801-eb23', 'tesmart-hks801-l23', 'tesmart-hks801-m24', 'tesmart-hks801-p23']},
+ "products": ['tesmart-hks801-eb23', 'tesmart-hks801-l23', 'tesmart-hks801-m24', 'tesmart-hks801-p23'],
+ "retired": {'date': '2026-12-30', 'to': 'best-kvm-switch-for-laptop-and-desktop-dual-monitor', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G219: best-rechargeable-d-batteries (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-rechargeable-d-batteries',
@@ -4272,7 +4308,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['ebl-d-10-000-mah-retail-4-pack', 'powerex-precharged-d-10-000-mah-2-pack-mhrdp2', 'tenergy-centura-d-8000mah-4-pack', 'tenergy-premium-d-10-000-mah-4-pack-p-n-90424', 'tenergy-t9688-universal-charger', 'tenergy-tn480u-8-bay-nimh-charger', 'tenergy-centura-lite-d-3-000-mah-4-pack', 'tenergy-d-10-000-mah-nimh-4-pack-p-n-91119']},
+ "products": ['ebl-d-10-000-mah-retail-4-pack', 'powerex-precharged-d-10-000-mah-2-pack-mhrdp2', 'tenergy-centura-d-8000mah-4-pack', 'tenergy-premium-d-10-000-mah-4-pack-p-n-90424', 'tenergy-t9688-universal-charger', 'tenergy-tn480u-8-bay-nimh-charger', 'tenergy-centura-lite-d-3-000-mah-4-pack', 'tenergy-d-10-000-mah-nimh-4-pack-p-n-91119'],
+ "retired": {'date': '2026-12-30', 'to': 'best-rechargeable-lithium-aa-batteries-measured-vs-label', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G220: dash-cam-with-built-in-memory (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'dash-cam-with-built-in-memory',
@@ -4328,7 +4366,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['avantree-powerbyte-btsp-880', 'avantree-sp850-btsp-850', 'panasonic-sc-pm270', 'tivoli-audio-model-one-bt']},
+ "products": ['avantree-powerbyte-btsp-880', 'avantree-sp850-btsp-850', 'panasonic-sc-pm270', 'tivoli-audio-model-one-bt'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G223: best-lithium-trolling-motor-battery (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-lithium-trolling-motor-battery',
@@ -4385,7 +4425,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['aurzen-boom-mini', 'aurzen-eazze-d1-smart-projector', 'aurzen-zip-tri-fold-mini-projector', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'xgimi-mogo-4', 'xgimi-mogo-2-pro-new']},
+ "products": ['aurzen-boom-mini', 'aurzen-eazze-d1-smart-projector', 'aurzen-zip-tri-fold-mini-projector', 'nebula-soundcore-nebula-capsule-3-1080p-mini-google-tv', 'xgimi-mogo-4', 'xgimi-mogo-2-pro-new'],
+ "retired": {'date': '2026-12-30', 'to': 'best-mini-projector', 'why': 'cleanup 2026-12-30 (Barry): no line of the projector map fits it (best likeness 0.11) and the map flags it'}
+},
 
 # ---------------- G226: best-kvm-switch-docking-station (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-kvm-switch-docking-station',
@@ -4423,7 +4465,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-13',
- "products": ['anker-solix-e10-2-power-module-4-battery-power-dock', 'anker-solix-f3800-plus', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'sol-ark-60k-3p-480v']},
+ "products": ['anker-solix-e10-2-power-module-4-battery-power-dock', 'anker-solix-f3800-plus', 'ecoflow-delta-pro', 'ecoflow-delta-pro-ultra', 'ecoflow-delta-pro-ultra-x-inverter-plus-2-batteries', 'sol-ark-60k-3p-480v'],
+ "retired": {'date': '2026-12-30', 'to': 'best-5-kwh-solar-generator-kit-with-solar-panels', 'why': 'cleanup 2026-12-30 (Barry): no line of the power-station map fits it (best likeness 0.07)'}
+},
 
 # ---------------- G228: smart-plug-with-timer (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'smart-plug-with-timer',
@@ -4442,7 +4486,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-07',
- "products": ['kasa-ep40-outdoor-smart-plug', 'minoston-mp22z-z-wave-800-outdoor-plug', 'tapo-p400m-matter-outdoor-smart-plug-amazon', 'tp-link-tapo-p125-smart-plug-mini-2-pack', 'tp-link-tapo-p125m-smart-plug-mini-1-pack']},
+ "products": ['kasa-ep40-outdoor-smart-plug', 'minoston-mp22z-z-wave-800-outdoor-plug', 'tapo-p400m-matter-outdoor-smart-plug-amazon', 'tp-link-tapo-p125-smart-plug-mini-2-pack', 'tp-link-tapo-p125m-smart-plug-mini-1-pack'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G229: best-split-phase-inverter (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-split-phase-inverter',
@@ -4480,7 +4526,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['keychron-k3-he', 'keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-lite-2-84', 'logitech-g915-x-lightspeed-tkl', 'nuphy-air75-he']},
+ "products": ['keychron-k3-he', 'keychron-k3-max', 'keychron-k3-ultra-8k', 'lofree-flow-lite-2-84', 'logitech-g915-x-lightspeed-tkl', 'nuphy-air75-he'],
+ "retired": {'date': '2026-12-30', 'to': 'low-profile-mechanical-keyboards-with-factory-silent-switches', 'why': 'cleanup 2026-12-30 (Barry): nearest line lp-silent (Which low-profile mechanical keyboard comes with silent switches?) is already answered by /low-profile-mechanical-keyboards-with-factory-silent-swit'}
+},
 
 # ---------------- G231: best-triple-laptop-screen-extender (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'best-triple-laptop-screen-extender',
@@ -4537,7 +4585,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-12-03',
- "products": ['blink-solar-panel-mount', 'eufy-solar-panel-3-w-t8705011', 'eufy-solocam-s340', 'reolink-6w-solar-panel', 'reolink-argus-4-pro-solar-kit', 'reolink-argus-eco-ultra', 'ring-solar-panel-usb-c', 'wasserstein-solar-panel-blink-outdoor-4', 'reolink-argus-4-pro-with-6-w-solar-panel-amazon']},
+ "products": ['blink-solar-panel-mount', 'eufy-solar-panel-3-w-t8705011', 'eufy-solocam-s340', 'reolink-6w-solar-panel', 'reolink-argus-4-pro-solar-kit', 'reolink-argus-eco-ultra', 'ring-solar-panel-usb-c', 'wasserstein-solar-panel-blink-outdoor-4', 'reolink-argus-4-pro-with-6-w-solar-panel-amazon'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): no line of the security-camera map fits it (best likeness 0.23)'}
+},
 
 # ---------------- G234: refrigerator-backup-power-supply-battery-and-solar (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'refrigerator-backup-power-supply-battery-and-solar',
@@ -4610,7 +4660,9 @@ GAP_PAGES = [
  "published": '2026-11-10',
  "checked": '2026-11-10',
  "updated": '2026-11-17',
- "products": ['avaccess-4kex70-h2-hdbaset-extender', 'epson-elphd02-hdbaset-transmitter', 'epson-powerlite-l690u', 'panasonic-pt-vmz62', 'av-access-4kex100-h2']},
+ "products": ['avaccess-4kex70-h2-hdbaset-extender', 'epson-elphd02-hdbaset-transmitter', 'epson-powerlite-l690u', 'panasonic-pt-vmz62', 'av-access-4kex100-h2'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): no line of the projector map fits it (best likeness 0.12)'}
+},
 # ---------------- G238: sump-pump-backup-system-battery-kit (research method ab-2026-11, 2026-11-10) ----------------
 {"slug": 'sump-pump-backup-system-battery-kit',
  "question": 'G238 (gap mining daily 2026-11-10, research method ab-2026-11: sump pump backup system)',
@@ -4800,7 +4852,9 @@ GAP_PAGES = [
  "published": '2026-11-11',
  "checked": '2026-11-11',
  "updated": '2026-11-17',
- "products": ['ugreen-145w-power-bank-240w-cable-bundle', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-100w-charger-100w-cable-2-pack-bundle', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-65w-travel-charger-us-uk-eu', 'anker-prime-100w-3-port-a2688', 'ugreen-nexode-power-bank-20-000-mah-100w']},
+ "products": ['ugreen-145w-power-bank-240w-cable-bundle', 'ugreen-nexode-100w-4-port-gan-charger', 'ugreen-nexode-100w-charger-100w-cable-2-pack-bundle', 'ugreen-nexode-20000mah-100w-power-bank-cable-2-pack-bundle', 'ugreen-nexode-65w-travel-charger-us-uk-eu', 'anker-prime-100w-3-port-a2688', 'ugreen-nexode-power-bank-20-000-mah-100w'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): no line of the usb-c-charger map fits it (best likeness 0.09)'}
+},
 
 # ---------------- G248: apple-magsafe-charger-setup-home-and-car-kits (research method ab-2026-11, 2026-11-11) ----------------
 {"slug": 'apple-magsafe-charger-setup-home-and-car-kits',
@@ -5174,7 +5228,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-07',
- "products": ['sungoldpower-160a-dc-breaker', 'sungoldpower-250a-bus-bar', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-4-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'sungoldpower-6000w-48v-split-phase-inverter-charger']},
+ "products": ['sungoldpower-160a-dc-breaker', 'sungoldpower-250a-bus-bar', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-4-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-6510m', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'sungoldpower-6000w-48v-split-phase-inverter-charger'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G267: battery-charger-with-jump-starter-plug-in-vs-built-in-pack (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'battery-charger-with-jump-starter-plug-in-vs-built-in-pack',
@@ -5195,7 +5251,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-08',
- "products": ['schumacher-sc1281l-100-a-engine-start', 'schumacher-sc1353-wheeled-200-a-engine-start', 'schumacher-sc1281-6a-charger-100a-engine-start-amazon']},
+ "products": ['schumacher-sc1281l-100-a-engine-start', 'schumacher-sc1353-wheeled-200-a-engine-start', 'schumacher-sc1281-6a-charger-100a-engine-start-amazon'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G268: best-travel-tripod-for-camera (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-travel-tripod-for-camera',
@@ -5235,7 +5293,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-10k20e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'sungoldpower-250a-bus-bar', 'sungoldpower-8kw-48v-split-phase-inverter', 'sungoldpower-sg48100p-2-pack']},
+ "products": ['sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sgm-5k5e-off-grid-solar-kit', 'sungoldpower-sgr-10k20e-off-grid-solar-kit', 'sungoldpower-sgr-8k10e-off-grid-solar-kit', 'sungoldpower-250a-bus-bar', 'sungoldpower-8kw-48v-split-phase-inverter', 'sungoldpower-sg48100p-2-pack'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G270: home-backup-power-supply-idle-draw-multi-day-outage (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'home-backup-power-supply-idle-draw-multi-day-outage',
@@ -5296,7 +5356,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-12-03',
- "products": ['anywherecam-eagle-4g-pro', 'arenti-go3g-4g-lte-camera', 'eufy-solocam-s340', 'reolink-6w-solar-panel', 'reolink-argus-4-pro-solar-kit', 'reolink-argus-eco-ultra']},
+ "products": ['anywherecam-eagle-4g-pro', 'arenti-go3g-4g-lte-camera', 'eufy-solocam-s340', 'reolink-6w-solar-panel', 'reolink-argus-4-pro-solar-kit', 'reolink-argus-eco-ultra'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G273: doorbell-with-camera-and-monitor (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'doorbell-with-camera-and-monitor',
@@ -5379,7 +5441,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['eg4-12000xp', 'eg4-6000xp', 'eg4-flexboss21', 'sol-ark-15k-2p', 'sol-ark-15k-2p-n', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'sol-ark-15k-2p-hybrid-inverter-sa-15k-2p-n', 'sungoldpower-6000w-48v-split-phase-inverter-charger']},
+ "products": ['eg4-12000xp', 'eg4-6000xp', 'eg4-flexboss21', 'sol-ark-15k-2p', 'sol-ark-15k-2p-n', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter', 'sol-ark-15k-2p-hybrid-inverter-sa-15k-2p-n', 'sungoldpower-6000w-48v-split-phase-inverter-charger'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G277: best-lifepo4-battery-for-rv (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'best-lifepo4-battery-for-rv',
@@ -5604,7 +5668,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-29',
- "products": ['anywherecam-eagle-4g-pro', 'anywherecam-eagle-4g-trapper-edition', 'arenti-go3g-4g-lte-camera', 'reolink-go-pt-ultra-also-sold-as-go-series-g440']},
+ "products": ['anywherecam-eagle-4g-pro', 'anywherecam-eagle-4g-trapper-edition', 'arenti-go3g-4g-lte-camera', 'reolink-go-pt-ultra-also-sold-as-go-series-g440'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G288: portable-power-station-or-inverter (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'portable-power-station-or-inverter',
@@ -5665,7 +5731,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['aims-power-3000w-12v-split-phase-120-240vac-low-frequency', 'aims-power-4000w-12v-split-phase-inverter-charger-120vac-input', 'aims-power-4000w-12v-split-phase-inverter-charger-240vac-input', 'sungoldpower-4000w-12v-split-phase-inverter-charger', 'victron-energy-multiplus-ii-12-4k-160-50-2x120v']},
+ "products": ['aims-power-3000w-12v-split-phase-120-240vac-low-frequency', 'aims-power-4000w-12v-split-phase-inverter-charger-120vac-input', 'aims-power-4000w-12v-split-phase-inverter-charger-240vac-input', 'sungoldpower-4000w-12v-split-phase-inverter-charger', 'victron-energy-multiplus-ii-12-4k-160-50-2x120v'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G291: lifepo4-battery-with-heater-12v-100ah (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'lifepo4-battery-with-heater-12v-100ah',
@@ -5808,7 +5876,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['eg4-6000xp', 'rich-solar-nova-max-3k-2026-24v', 'sma-sunny-boy-sb5-0-1sp-us-41', 'sol-ark-5k-48v-all-in-one-split-phase', 'solis-s6-eh1p5k-h-us-5-kw-hybrid', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter']},
+ "products": ['eg4-6000xp', 'rich-solar-nova-max-3k-2026-24v', 'sma-sunny-boy-sb5-0-1sp-us-41', 'sol-ark-5k-48v-all-in-one-split-phase', 'solis-s6-eh1p5k-h-us-5-kw-hybrid', 'sungoldpower-sg48100p-2-pack', 'sungoldpower-sg48100p-48v-100ah', 'sungoldpower-sg48100p-51-2v-100ah-server-rack-battery', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter'],
+ "retired": {'date': '2026-12-30', 'to': '12v-300ah-lithium-battery-3000-watt-inverter', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G298: solar-inverter-that-works-without-battery (research method ab-2026-11, 2026-11-13) ----------------
 {"slug": 'solar-inverter-that-works-without-battery',
@@ -5828,7 +5898,9 @@ GAP_PAGES = [
  "published": '2026-11-13',
  "checked": '2026-11-13',
  "updated": '2026-11-17',
- "products": ['eg4-18kpv-12lv', 'eg4-6000xp', 'enphase-iq8-iq9-microinverters-with-sunlight-backup-iq-system', 'sma-sunny-boy-7-0-us-sb7-0-1sp-us-40-with-secure-power-supply', 'sol-ark-15k-2p', 'sol-ark-15k-2p-hybrid-inverter-sa-15k-2p-n', 'sol-ark-15k-2p-n', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter']},
+ "products": ['eg4-18kpv-12lv', 'eg4-6000xp', 'enphase-iq8-iq9-microinverters-with-sunlight-backup-iq-system', 'sma-sunny-boy-7-0-us-sb7-0-1sp-us-40-with-secure-power-supply', 'sol-ark-15k-2p', 'sol-ark-15k-2p-hybrid-inverter-sa-15k-2p-n', 'sol-ark-15k-2p-n', 'sungoldpower-sph6548p-6-5kw-48v-hybrid-inverter'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G299: best-solar-generator-for-off-grid-living (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-solar-generator-for-off-grid-living',
@@ -5971,7 +6043,9 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-11-14',
- "products": []},
+ "products": [],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G308: best-trail-camera-without-wifi-sd-card (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'best-trail-camera-without-wifi-sd-card',
@@ -6393,7 +6467,9 @@ GAP_PAGES = [
  "published": '2026-11-14',
  "checked": '2026-11-14',
  "updated": '2026-12-28',
- "products": ['nad-c-3050', 'wiim-amp', 'wiim-amp-ultra']},
+ "products": ['nad-c-3050', 'wiim-amp', 'wiim-amp-ultra'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G324: can-a-solar-generator-power-a-whole-house (research method ab-2026-11, 2026-11-14) ----------------
 {"slug": 'can-a-solar-generator-power-a-whole-house',
@@ -6544,7 +6620,9 @@ GAP_PAGES = [
  "checked": '2026-11-15',
  "updated": '2026-12-29',
  "all_links": True,
- "products": ['ecoflow-delta-2-max', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-3000-gen4', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'ecoflow-river-3-245wh', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'ecoflow-delta-3-classic-1-024-wh', 'ecoflow-river-2', 'ecoflow-delta-3-max-3', 'ecoflow-delta-3-ultra-plus', 'ecoflow-delta-3-max-plus']},
+ "products": ['ecoflow-delta-2-max', 'ecoflow-delta-3', 'ecoflow-delta-3-1024wh', 'ecoflow-delta-3-max', 'ecoflow-delta-3-max-2', 'ecoflow-delta-3-plus-1024wh', 'ecoflow-delta-3-ultra', 'ecoflow-delta-3-ultra-2', 'ecoflow-delta-3000-gen4', 'ecoflow-delta-pro', 'ecoflow-delta-pro-3', 'ecoflow-delta-pro-3-2', 'ecoflow-delta-pro-ultra', 'ecoflow-river-3-245wh', 'ecoflow-river-3-plus', 'ecoflow-river-3-plus-2', 'ecoflow-delta-3-classic-1-024-wh', 'ecoflow-river-2', 'ecoflow-delta-3-max-3', 'ecoflow-delta-3-ultra-plus', 'ecoflow-delta-3-max-plus'],
+ "retired": {'date': '2026-12-30', 'to': '', 'why': 'cleanup 2026-12-30 (Barry): 45+ days live with no shopper visit, click or sale, no ChatGPT read in 28 days, no product on it sold'}
+},
 
 # ---------------- G330: oupes-portable-power-station (research method ab-2026-11, 2026-11-15) ----------------
 {"slug": 'oupes-portable-power-station',
