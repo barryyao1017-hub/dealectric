@@ -27,23 +27,28 @@ Two things set our offer apart, and the site says each one wherever the code app
    issued it to Dealectric alone (ECTRIC18: ESR's affiliate manager, 2026-10-30). The site then calls it a
    "Dealectric-exclusive code" and says "<brand> issued it to Dealectric only". If the code turns up on a coupon site
    or the brand's own banner, remove the flag the same day: the claim must stay true for a week.
-2. **Pre-applied by the link.** Two ways, chosen by `landing()` in `src/build.py`:
-   - *Product page with the code attached* (preferred since 2026-11-02, Barry: the shopper should see the product,
-     not land straight on a payment form). For the Shopify stores in `DISCOUNT_LINK_HOSTS`, `/go/<slug>` opens the
-     store's share link `/discount/<code>?redirect=<product path>`: Shopify 302s to the product page, sets the
-     `discount_code` cookie (the code comes off at checkout without being typed) and keeps the network's click ID
-     (Awin `awc`, CJ `cjevent`) in the redirected URL. Checked with curl on 2026-11-02 for Baseus, ESR, ALLPOWERS
-     and Aurzen. Add a store to the set only after the same check: a 302 to the product path with the click ID
-     kept and `set-cookie: discount_code=<code>`. BLUETTI's `/discount/` answered 429 "Too many attempts" from
-     every non-residential IP tried (check it from a home connection first); Soundcore's headless storefront
-     returns 404 on it. The product page shows the store price; the saving appears at checkout.
-   - *Checkout with the product in the cart* (`cart_variant`, DLC-71): for a store not in the set, run
-     `python3.12 tools/preapply.py <slug>`: it follows our affiliate link to the cart permalink
-     `/cart/<variant>:1?discount=<code>` in the agent's Chrome and passes only when the page is the store's
-     checkout, the code shows with the expected saving and the click ID reached the store. On a pass, set the
-     printed `cart_variant` on the product in `src/products.py`; the build then sends `/go/<slug>` to checkout
-     with the code applied and says so. The daily sweep keeps testing the code; when no code passes, the link
-     still opens checkout with the product in the cart and the pre-applied wording drops out.
+2. **Pre-applied by the link.** No `/go/` link opens a checkout (Barry, 2026-12-30: the shopper should see the product,
+   not land on a payment form). `landing()` in `src/build.py` picks the best page the network and the store allow:
+   - *Product page, product in the cart, code applied* ("cart"): a record with `cart_variant` on a program that has
+     `landing_params` in `src/links.json`. The link is Shopify's
+     `/cart/update?updates[<variant>]=1&discount=<code>&return_to=<product page>`: one unit however often it is clicked,
+     nothing else in the shopper's cart touched. That hop drops the query the network adds, so `landing_params` carries
+     it to the product page with the click ID as Awin's own placeholder `!!!awc!!!`; without it the sale would not be
+     credited. Set up a store: `python3.12 tools/preapply.py --params awin:<key>` prints the value for links.json, then
+     `tools/preapply.py <slug>` follows the real link and passes only when the product page opens, the cart holds the
+     item, the code gives our printed total and the click ID arrived. On a pass set the printed `cart_variant` in
+     `src/products.py`. Awin only: CJ fills no placeholder (read 2026-12-30).
+   - *Product page with the code attached* ("applied"): the stores in `DISCOUNT_LINK_HOSTS`, through the share link
+     `/discount/<code>?redirect=<product path>&variant=<id>`. Shopify sets the `discount_code` cookie (the code comes off
+     at checkout without being typed) and keeps the click ID. `?variant=` goes beside `redirect`, never inside it: inside,
+     Shopify drops it as soon as the network adds its click ID. Add a store after checking a 302 to the product path with
+     the click ID and variant kept and `set-cookie: discount_code=<code>`. Soundcore's headless storefront returns 404 on it.
+   - *Plain product page* ("store"): everything else; the page says to enter the code at checkout.
+   - *Kits*: the first item's product page with every item in the cart; a CJ store's kit (UGREEN) opens the store's cart
+     page (`/cart/<variant>:<qty>,...?storefront=true`), which keeps CJ's click ID.
+   The daily sweep keeps testing the codes; when none passes, the link still fills the cart and the pre-applied wording
+   drops out. `tools/preapply.py --programs` checks one live link per program: the Monday store check runs it, because a
+   network or store that stops keeping the click ID would cost commission without any page looking wrong.
 
 **Our code alone when it at least matches** (2026-12-25; Barry approved it for the AOHi and Enabot pages, applied site-wide by the session that fixed them). When a Dealectric-exclusive code saves at least as
 much on a product as a public code does, the product page, `offers.json` `coupons` and the brand's codes page (lead,

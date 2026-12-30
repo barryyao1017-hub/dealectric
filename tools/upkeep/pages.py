@@ -60,9 +60,10 @@ on the page that the change says was refused. Rules:
   not, give the store price alone.
 - Never change a table row's 'slug', and never replace it with a 'url'.
 - State dates as the page already does (e.g. "(read {today})" or "on {today}"). Don't touch other products' facts.
-- Our buy-link lines are typed too ("$474.05 through this link, which opens BLUETTI's checkout with the discount already
-  applied (tested 2026-12-06). Buy: <a ...>"): when the product's price, code or stock moved, correct the figures, the
-  code, the tested date and the stock words in them, and keep the link as it is. Amazon prices carry their read date
+- Our buy-link lines are typed too ("$474.05 through this link, which opens the product page at BLUETTI with it in the
+  cart and the discount already applied (tested 2026-12-06). Buy: <a ...>"): when the product's price, code or stock moved, correct the figures, the
+  code, the tested date and the stock words in them, and keep the link as it is. No link of ours opens a checkout
+  (Barry 12-30): correct any sentence that says one does, and never write one. Amazon prices carry their read date
   ("$299.99 on Amazon (checked 2026-12-06)"): give the new figure with today's date.
 - Never write a {{buy:...}}, {{price:...}}, {{after:...}} or {{deal:...}} placeholder: the build refuses them.
 - Keep the source valid Python: the text you return goes inside the same string literal, so match its quoting and

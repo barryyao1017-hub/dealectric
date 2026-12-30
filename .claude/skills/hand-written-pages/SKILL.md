@@ -50,6 +50,9 @@ Steps for a new page:
 4. `python3.12 tools/pagelist.py fill <slug>`, then add any nickname the page uses to `"products"` by hand.
 5. Build, `python3.12 tools/pagelist.py check`, claimlint, commit and push under the repo lock (checklist, last part).
 
+Buy links never open a store's checkout, and no page says one does (Barry 2026-12-30): what each `/go/` link opens, the
+wording and the check are in the checklist, "Links and disclosure".
+
 Editing an existing page: a new row or a newly named product needs its record and a place in `"products"` (step 4
 again). Never change a record's price, stock or ship date by hand: `tools/setfact.py`.
 

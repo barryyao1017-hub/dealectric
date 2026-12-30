@@ -1407,11 +1407,12 @@ PRODUCTS = [
  "guide_read": '2026-12-22',
  "caveats": ["Records no history without Petcube Care. Wyze's Cam Pan v4 and TP-Link's Tapo pan cameras record to a microSD card.", "Corded; no battery."]},
 
-{"slug": "fopo-s788-16-inch-triple-laptop-screen-extender", "in_stock": True, "brand": "FOPO", "program": "awin:fopo", "cart_variant": 62934751248754, "category": "portable-monitor",
+{"slug": "fopo-s788-16-inch-triple-laptop-screen-extender", "in_stock": True, "brand": "FOPO", "program": "awin:fopo", "cart_variant": 62934751183218, "category": "portable-monitor",
  "name": "FOPO S788 16-inch Triple Laptop Screen Extender, 3× 1920×1200 IPS", "model": "S788",
  # DLC-310 (2026-11-18): FOPO merged the 14-inch S780 into this listing and re-issued the variants: 62934751183218 is the
  # 14-inch ($499.99), 62934751248754 the 16-inch S788 ($599.99). The old cart_variant 62712052089202 is gone, and the
  # 11-17 cart test put the 14-inch in the cart.
+ # 2026-12-30: the listing sells one option again, 62934751183218, now the 16-inch S788 (SKU S788, $599.99); 62934751248754 is deleted.
  "url": "https://www.fopomonitor.com/products/fopo-s788-16-triple-screen-extender?variant=62934751183218", "price": 599.99, "verified": '2026-12-28', "list_price": 759.99,
  "specs": [("Displays", "Three 16-inch IPS panels, 1920 × 1200 each, 16:10, non-touch"), ("Panel", "100% sRGB, 60 Hz, 25 ms, W-LED"), ("Fits", "12–18.5-inch laptops (physical fit, FOPO's range)"), ("Connection", "USB-C, or dual-head USB-A to USB-C; display driver (UsbDisplay) required; external PD power supply included"), ("Systems", "Windows 10/11; macOS from 2019 including M1, M2, M3 (FOPO's list)"), ("Size and weight", "388 × 244 × 41.3 mm folded; 2.64 kg"), ("In the box", "Extender, carrying case, PD power supply, cables, driver USB drive")],
  "warranty": "1 year on hardware; registered members get a second year", "returns": "30-day returns (FOPO)",

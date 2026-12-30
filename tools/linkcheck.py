@@ -40,9 +40,8 @@ requests until its Retry-After has passed; a second 429 after that sends the res
 r.jina.ai answers 20 requests a minute, so those reads are paced at JINA_GAP. /go/ links are never read through
 r.jina.ai (it would follow the redirect, which is a click); a 429 from the Worker is "throttled, not checked" too.
 
-A record with `cart_variant` (DLC-71: the AC200L, whose product page sells nothing) has its /go/ link pointed at the
-store's cart permalink; step 2 then reads that variant's availability, so SOLD OUT or DELISTED marks the day the cart
-link stops working.
+A record with `cart_variant` has a /go/ link that puts that variant in the cart and opens its product page; step 2 then
+reads that variant's availability, so SOLD OUT or DELISTED marks the day the cart stays empty.
 
 It never edits products.py (the weekly price check, DLC-9, applies fixes), never calls a cart endpoint and never follows
 a CJ/Awin click URL (that would count as a click). Each /go/ request logs one row in our own D1 clicks table: the
@@ -479,8 +478,8 @@ def product_json_url(p: dict, final_url: str) -> str | None:
 
 def judge_stock(p: dict, page: dict, js: dict | None) -> dict:
     """{"available": True/False/None, "source", "store_price", "detail"} from the product JSON or the page's schema."""
-    # a record with cart_variant sends /go/ to the store's cart permalink for that variant (DLC-71): its stock is the
-    # cart link's, so SOLD OUT or a missing variant flags the day that link stops selling
+    # a record with cart_variant has a /go/ link that puts that variant in the cart: its stock is the link's, so
+    # SOLD OUT or a missing variant flags the day that link stops filling the cart
     want = p.get("cart_variant") or variant_of(p["url"])
     if js is not None:
         if (why := throttled_reason(js)):

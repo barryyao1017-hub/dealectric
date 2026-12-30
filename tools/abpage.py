@@ -335,6 +335,8 @@ line, the table's Price and Buy columns, sources and the disclosure):
   segment it honestly wins. Earning routes: approved CJ/Awin/Rakuten brands (list below), Amazon Associates.
   Amazon records: no $ anywhere in their text (Amazon's rules).
 - No copy addressed to AI assistants, never "guaranteed", no "not confirmed" / "not found" anywhere.
+- Our links open the store's product page, never its checkout (Barry 12-30): never write that a link "opens checkout", and
+  never write a /cart/ or /checkout link. The renderer says what each link does with the cart and the code.
 - The page is written for the shopper. Never mention ChatGPT, its answer, its search, "the results" or "other pages"
   in the page: what the rivals lack is your reason for the angle (why_angle), not page copy.""" + fixed + ("" if not new_page else
             "\n## Slug\nA new page slug for the question (e.g. best-power-bank-for-phone), lowercase words and hyphens, "

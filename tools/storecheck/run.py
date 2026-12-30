@@ -354,6 +354,14 @@ def do_links(d: Day) -> None:
         step.update(line=data["summary_line"], findings=[str(f.get("line") or f)[:300] for f in data.get("findings", [])])
     except Exception as e:  # noqa: BLE001
         step["error"] = f"{type(e).__name__}: {e}; {(r.stderr or r.stdout)[-300:]}"
+    if not AR.W.on() or dt.date.fromisoformat(d.day[:10]).weekday() == 0:
+        # Mondays: one live buy link per program that fills carts (Barry 2026-12-30). A network or store that stops passing
+        # the click ID to the product page costs the commission while every page still looks right.
+        f = sh([sys.executable, "tools/preapply.py", "--programs"], timeout=20 * 60)
+        rows = [x for x in f.stdout.splitlines() if x.startswith(("OK", "FAIL", "NO ANSWER"))]
+        bad = [x[:300] for x in rows if not x.startswith("OK")]
+        step["line"] = f"{step.get('line') or 'links'}; filled-cart links: {len(rows) - len(bad)} of {len(rows)} programs pass"
+        step["findings"] = step.get("findings", []) + bad + ([f"filled-cart link check failed: {f.stderr[-200:]}"] if not rows else [])
     d.state["steps"]["links"] = step
     d.save()
     log(step.get("line") or f"links: check failed ({step.get('error')})")

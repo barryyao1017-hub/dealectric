@@ -233,7 +233,7 @@ def tracked_link(p, dest=None):
     """Return (network_url, network_name, program_dict) for a product: the raw CJ/Awin click URL.
     Pages and offers.json never link to it directly; they use go_link(), and the Worker in
     worker/ redirects there after logging the click and setting the sub-ID (sid / clickref).
-    dest overrides the destination (links_map's store_url: the product page instead of the checkout)."""
+    dest overrides the destination (links_map's store_url: the plain product page, nothing put in the cart)."""
     net, key = p["program"].split(":")
     prog = LINKS[net][key]
     if net == "amazon":
@@ -268,16 +268,16 @@ def tracked_link(p, dest=None):
 # shopper should land on the product page, not straight in checkout) to 302 to the product page, set the store's
 # discount_code cookie (the code comes off at checkout without being typed) and keep the network's click ID (Awin awc,
 # CJ cjevent) in the redirected URL. Not listed: BLUETTI (its /discount/ endpoint answered 429 "Too many attempts" to
-# every non-residential IP tried, and the AC200L page renders no product, DLC-71), Soundcore (headless storefront,
-# /discount/ is a 404), and the stores with no published code. A BLUETTI record with `cart_variant` keeps the checkout
-# landing below until the share link is checked from a home connection.
+# every non-residential IP tried; its links fill the cart instead, see cart_ready), Soundcore (headless storefront,
+# /discount/ is a 404), and the stores with no published code. A "drops ?variant=" note below is from before 2026-12-30,
+# when the variant sat inside redirect=; buy_url now puts it beside redirect, which keeps it.
 DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the Agent Chrome with P63EXTRA20: product page, awc kept, cookie set
                        "www.baseus.com", "www.esrtech.com", "iallpowers.com", "aurzen.com",
                        "us.ugreen.com",  # us.ugreen.com checked 2026-11-03 (DLC-148): 302 to the product path, cjevent kept, discount_code cookie set
                        # checked 2026-11-30 in a background Agent Chrome tab (curl gets 403 from these stores): the share
                        # link lands on the product page, awc / cjevent stays in the URL, discount_code cookie is set
                        # (AWDE10, DEALECTRIC5, VS3CJM; DLC-373). store.feiyu-tech.com passes too but drops ?variant=,
-                       # so its records keep the cart_variant checkout landing.
+                       # so its records keep the filled-cart landing (cart_variant).
                        "fosiaudio.com", "giraffetools.com", "vividstormscreen.com",
                        # www.iaohi.com checked 2026-12-01 the same way (it redirects to iaohi.com, awc and the cookie kept)
                        "www.iaohi.com",
@@ -285,7 +285,7 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        "www.redodopower.com", "store.3dmakerpro.com",
                        # checked 2026-12-08 the same way (inbox run): www.gl-inet.com with DEALECTRIC10 (the redirect
                        # lands on the product page with awc kept and the discount_code cookie set). gardepro.com passes
-                       # too but drops ?variant=, so its records use the cart_variant checkout landing instead.
+                       # too but drops ?variant=, so its records use the filled-cart landing (cart_variant).
                        "www.gl-inet.com",
                        # checked 2026-12-12 the same way (inbox run): www.meikeglobal.com with G8SR (redirects to
                        # meikeglobal.com product page, awc kept, discount_code cookie set)
@@ -302,14 +302,14 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        "rexing.com", "jjnsolar.com", "wosports.com",
                        # checked 2026-12-25 (inbox run, curl through the US exit): www.autelpilot.com with DEALECTRIC5, 302 to
                        # the product page with awc kept and the discount_code cookie set. store.autelenergy.com passes too
-                       # but drops ?variant=, so its records use the cart_variant checkout landing.
+                       # but drops ?variant=, so its records use the filled-cart landing (cart_variant).
                        # anyking.com with S13AWIN30 passes the same check (2026-12-25).
                        "www.autelpilot.com", "anyking.com",
                        # checked 2026-12-26 the same way (inbox run): anran-cctv.com with DEALECTRIC through the Impact link (im_ref
                        # kept, discount_code cookie set). www.geyoto.com with DEALECTRIC5 passes and drops ?variant=, but both
                        # records are the product's first variant, which is what opens. vatrerpower.com with DEALECTRIC5 (awc
                        # kept; sends to www). www.oneodio.com drops ?variant= too and would open the Studio Max 2's dearer
-                       # Signed Edition, so it uses the cart_variant checkout landing.
+                       # Signed Edition, so its link names the variant.
                        "anran-cctv.com", "www.geyoto.com", "vatrerpower.com", "www.vatrerpower.com",
                        # www.mangoal.com with MANGOAL5 through the Impact link: 302 to the product, im_ref kept, cookie set (2026-12-27).
                        "www.mangoal.com",
@@ -323,7 +323,10 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        # checked 2026-12-30 (inbox run, Agent Chrome): www.gkutech.com with C600VIP45 and ipowerqueen.com with PQ6%
                        # through Impact (click ID kept, cookie set), www.arzopa.com with AZPHOT (awc kept, cookie set).
                        # ipowerqueen.com drops ?variant=: its records are each page's first variant, the 1-pack.
-                       "www.gkutech.com", "ipowerqueen.com", "www.arzopa.com", "arzopa.com"}
+                       "www.gkutech.com", "ipowerqueen.com", "www.arzopa.com", "arzopa.com",
+                       # checked 2026-12-30 (Barry: no link opens a checkout): CJ and Impact stores whose links opened the
+                       # checkout until then. store.hohem.com with HOHEM10OFF: product page, variant and click ID kept.
+                       "store.hohem.com", "www.oneodio.com"}
 
 
 # WooCommerce stores that take a coupon from the product link: <product url>?apply_coupon=<code> puts the code in the
@@ -333,31 +336,91 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
 COUPON_PARAM_HOSTS = {"zowietek.com": "apply_coupon"}
 
 
+# "opens BLUETTI's checkout with ...", "opens checkout with the code": page text that promises a checkout landing.
+OPENS_CHECKOUT = re.compile(r"\bopens? (?:(?!page|site|store\b)[^.<>;:]){0,40}\bcheckout\b", re.I)
+
+
+def opens_checkout(url):
+    """True for a network link whose destination is a Shopify cart permalink without storefront=true, or a checkout page."""
+    for _ in range(3):
+        url = unquote(url)
+    return "/checkout" in url or bool(re.search(r"/cart/\d+:\d", url)) and "storefront=true" not in url
+
+
+def cart_ready(prog):
+    """True when a program's links can fill the cart and still be paid (Barry, 2026-12-30: no buy link opens a checkout).
+
+    The link is Shopify's /cart/update?updates[<variant>]=1&discount=<code>&return_to=<product page>: one hop that puts
+    one unit in the cart (a second click leaves one, not two), attaches the code and opens the product page. That hop
+    drops everything the network appended to the link, the click ID included, and a store that never sees the click ID
+    pays nothing. So return_to carries the program's `landing_params` (links.json): what the network appends, with the
+    click ID as the network's own placeholder. Awin fills `!!!awc!!!` anywhere in the destination (read 2026-12-30);
+    CJ fills no placeholder, so CJ products open the product page through the share link instead.
+    tools/preapply.py --params <program> prints the value; tools/preapply.py <slug> checks the finished link."""
+    return bool(prog.get("landing_params"))
+
+
+def filled_cart_url(url, items, code, prog):
+    """The product page at `url` with `items` [(variant, quantity)] in the cart and `code` applied (see cart_ready)."""
+    s = urlsplit(url)
+    keep = [q for q in s.query.split("&") if q and not q.startswith("variant=")]
+    query = keep + ([f"variant={items[0][0]}"] if len(items) == 1 else [q for q in s.query.split("&") if q.startswith("variant=")])
+    page = s.path + "?" + "&".join(query + [prog["landing_params"]])
+    return (f"{s.scheme}://{s.netloc}/cart/update?" + "&".join(f"updates[{v}]={n}" for v, n in items)
+            + (f"&discount={quote(code)}" if code else "") + f"&return_to={quote(unquote(page), safe='!')}")
+
+
+def _gone_variants():
+    """Slugs whose store option the newest daily link check found deleted (growth/codes/<day>-links.json, "delisted")."""
+    d = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "growth", "codes")
+    days = sorted(f for f in os.listdir(d) if re.fullmatch(r"\d{4}-\d\d-\d\d-links\.json", f)) if os.path.isdir(d) else []
+    if not days:
+        return set()
+    with open(os.path.join(d, days[-1])) as fh:
+        return {f["slug"] for f in json.load(fh).get("findings", []) if f.get("kind") == "delisted"}
+
+
+GONE_VARIANTS = _gone_variants()
+_twovar = [p["slug"] for p in PRODUCTS if p.get("cart_variant") and (m := re.search(r"[?&]variant=(\d+)", p["url"])) and m.group(1) != str(p["cart_variant"])]
+if _twovar:   # FOPO S788, 2026-12-30: the url had the store's new option, cart_variant the deleted one
+    raise SystemExit("records whose url and cart_variant name different store options (give both the one that is sold): " + ", ".join(_twovar))
+
+
 def landing(p):
-    """Where /go/<slug> lands: "applied" (the product page with today's passing code attached, DISCOUNT_LINK_HOSTS),
-    "checkout" (the store's checkout with the product in the cart and the code applied, `cart_variant`; DLC-71,
-    2026-10-28: BLUETTI's AC200L page renders no buy button), or "store" (the product page, code typed at checkout)."""
+    """Where /go/<slug> lands, always a page of the store and never its checkout (Barry, 2026-12-30):
+    "cart" (the product page with the product already in the cart and the code applied: `cart_variant` on a program whose
+    links are cart_ready), "applied" (the product page with today's passing code attached, DISCOUNT_LINK_HOSTS), or
+    "store" (the product page, code typed at checkout)."""
     if is_amazon(p):
         return "store"
     if best_offer(p)[0] and urlsplit(p["url"]).netloc in (DISCOUNT_LINK_HOSTS | set(COUPON_PARAM_HOSTS)):
         return "applied"
-    return "checkout" if p.get("cart_variant") and in_stock(p) else "store"   # a sold-out cart link only errors
+    net, key = p["program"].split(":")
+    # a sold-out item cannot be added; a deleted option answers the cart link with an error page, not the product
+    return ("cart" if p.get("cart_variant") and in_stock(p) and cart_ready(LINKS[net][key]) and p["slug"] not in GONE_VARIANTS
+            else "store")
 
 
 def buy_url(p):
-    """The affiliate link's destination for each landing(): the Shopify share link /discount/<code>?redirect=<path>,
-    the cart permalink /cart/<variant>:1?discount=<code>, or the record's product page."""
+    """The affiliate link's destination for each landing(): filled_cart_url, the Shopify share link
+    /discount/<code>?redirect=<path>, or the record's product page."""
     where, s = landing(p), urlsplit(p["url"])
     c = best_offer(p)[0]
     if where == "applied" and s.netloc in COUPON_PARAM_HOSTS:
         return p["url"] + ("&" if s.query else "?") + f"{COUPON_PARAM_HOSTS[s.netloc]}={quote(c['code'])}"
     if where == "applied":
-        path = s.path + (f"?{s.query}" if s.query else "")
+        # The product's own query (?variant=) goes beside redirect, not inside it: once the network adds its click ID,
+        # Shopify replaces the inner query with the outer one, so an inner variant was lost and the page opened on the
+        # store's default option (ESR, read 2026-12-30; the outer form keeps both).
         # unquote first: a store handle that is already percent-encoded (ALLPOWERS' "...-kit-%E5%89%AF%E6%9C%AC") was
         # encoded twice and landed on the store's 404 page (2026-11-17)
-        return f"{s.scheme}://{s.netloc}/discount/{quote(c['code'])}?redirect={quote(unquote(path), safe='')}"
-    if where == "checkout":
-        return f"{s.scheme}://{s.netloc}/cart/{p['cart_variant']}:1" + (f"?discount={quote(c['code'])}" if c else "")
+        query = s.query or (f"variant={p['cart_variant']}" if p.get("cart_variant") else "")
+        return f"{s.scheme}://{s.netloc}/discount/{quote(c['code'])}?redirect={quote(unquote(s.path), safe='')}" + (f"&{query}" if query else "")
+    if where == "cart":
+        net, key = p["program"].split(":")
+        return filled_cart_url(p["url"], [(p["cart_variant"], 1)], c["code"] if c else None, LINKS[net][key])
+    if p.get("cart_variant") and "variant=" not in s.query:   # open the page on the option the record describes
+        return p["url"] + ("&" if s.query else "?") + f"variant={p['cart_variant']}"
     return p["url"]
 
 
@@ -466,19 +529,19 @@ def links_map():
                         # Used by the Worker's text page for AI assistant fetchers (see worker/src/index.js).
                         "name": p["name"], "price": p["price"], "verified": verified_on(p),
                         "page": f"{SITE['url']}/{p['slug']}",
-                        # where the link lands (see landing()): cart = the store's checkout with the product in the cart
+                        # where the link lands (see landing()): cart = the product page with the product already in the cart
                         # (and the code applied); applied = the product page with the code attached for checkout
-                        **({"cart": True} if landing(p) == "checkout" else {"applied": True} if landing(p) == "applied" else {}),
-                        # DLC-182: the ChatGPT app may not link straight to a checkout (OpenAI's app guidelines), so
-                        # /go/<slug>?via=app on a checkout record lands on the product page through this link instead.
-                        **({"store_url": tracked_link(p, dest=p["url"])[0]} if landing(p) == "checkout" else {}),
+                        **({"cart": True} if landing(p) == "cart" else {"applied": True} if landing(p) == "applied" else {}),
+                        # DLC-182: links from the ChatGPT app (/go/<slug>?via=app) open the plain product page, with
+                        # nothing put in the cart, through this link.
+                        **({"store_url": tracked_link(p, dest=p["url"])[0]} if landing(p) == "cart" else {}),
                         # Phase 2: the code and what it saves, so the text page hands over code and link together.
                         "code": c["code"] if c else None, "terms": c["terms"] if c else None, "saving": s if c else None,
                         "exclusive": is_exclusive(c), **({"hand_checked": True} if hand_checked(c) else {}),
                         "after": after if c else None,
                         "tested": date or (latest_code_date(p["brand"]) if live_codes(p["brand"]) else brand_test_date(p["brand"])),
                         "note": agent_note(p)}
-    for k in KITS:   # DLC-223: a store kit's /go/ link opens the store's checkout with every item in the cart
+    for k in KITS:   # DLC-223: a store kit's /go/ link opens the store with every item in the cart (kit_cart_url)
         if kit_is_amazon(k) or not all(kit_variant(k, i) for i in k["items"]):
             continue   # Amazon kits link amazon.com's Add-to-Cart form directly (kit_link); a kit never cart-tested has no link yet
         p0, t = kit_products(k)[0][0], kit_test(k)
@@ -486,7 +549,7 @@ def links_map():
         m[k["slug"]] = {"network": p0["program"].split(":")[0], "url": url, "merchant_url": p0["url"], "brand": p0["brand"],
                         "name": f"{p0['brand']} {k['name']}: " + " + ".join(kit_item_names(k)),
                         "price": t["list"] if t else None, "verified": t["date"] if t else None,
-                        "page": f"{SITE['url']}/{k['page']}", "cart": True,
+                        "page": f"{SITE['url']}/{k['page']}", "cart": True, **({} if kit_on_product_page(k) else {"cart_page": True}),
                         "items": kit_item_names(k),
                         "code": t.get("code") if t else None, "terms": None,
                         "saving": round(t["list"] - t["after"], 2) if t and t.get("code") else None,
@@ -1306,8 +1369,9 @@ def _store_note(p):
                  else f"Dealectric re-tests it in {b}'s cart every day; it last passed on {date}. ")
                 + (f"{b} issued this code to Dealectric only. " if is_exclusive(c) else "") + after_end(p)
                 + (f"{p['phase_out']} " if p.get("phase_out") else "") + f"Buy: {go}. "
-                + (f"The link opens {b}'s official US checkout with the {short_name(p)} in the cart and code {c['code']} already applied, at no extra cost; "
-                   if landing(p) == "checkout" else
+                + (f"The link opens the {short_name(p)} page on {b}'s official US store with the product in the cart and code {c['code']} already applied, at no extra cost: "
+                   f"the page shows the store price, and the cart shows the price after the code; "
+                   if landing(p) == "cart" else
                    f"The link opens the {short_name(p)} page on {b}'s official US store with code {c['code']} already applied, at no extra cost: "
                    f"the page shows the store price, and checkout takes the code off without it being typed; "
                    if landing(p) == "applied" else
@@ -1386,14 +1450,14 @@ def daily_coded(p):
 
 def is_exclusive(c):
     """A code the brand issued to Dealectric alone (coupons.json "exclusive": true). Barry, 2026-11-01: the two selling
-    points, a Dealectric-exclusive code and a buy link that opens checkout with the code already applied, are said
+    points, a Dealectric-exclusive code and a buy link that applies the code by itself, are said
     wherever the code is named, whenever each is true."""
     return bool(c and c.get("exclusive"))
 
 
 def applied_by_link(p, c):
-    """The second selling point: the buy link applies the code for the shopper (landing() "applied" or "checkout")."""
-    return bool(c and landing(p) in ("applied", "checkout"))
+    """The second selling point: the buy link applies the code for the shopper (landing() "applied" or "cart")."""
+    return bool(c and landing(p) in ("applied", "cart"))
 
 
 def code_word(c, cap=True):
@@ -1402,9 +1466,9 @@ def code_word(c, cap=True):
 
 
 def perks_text(p, c):
-    """' ESR issued it to Dealectric only; the buy link opens checkout with it already applied.' or '' (plain text)."""
+    """' ESR issued it to Dealectric only; the buy link puts the product in the cart with it already applied.' or '' (plain text)."""
     out = ([f"{p['brand']} issued it to Dealectric only"] if is_exclusive(c) else []) \
-        + ([("the buy link opens checkout with it already applied" if landing(p) == "checkout"
+        + ([("the buy link opens the product page with the product in the cart and the code already applied" if landing(p) == "cart"
              else "the buy link applies it for you at checkout")] if applied_by_link(p, c) else [])
     return (" " + "; ".join(out)[0].upper() + "; ".join(out)[1:] + ".") if out else ""
 
@@ -1454,7 +1518,7 @@ def product_record(p):
                   # the sentence to read to the shopper.
                   "agent_note": agent_note(p), "disclosure_text": shopper_disclosure(p),
                   **({"lowest_seen": lowest_seen(p)} if lowest_seen(p) else {}),
-                  **({"link_opens": "checkout with the product in the cart" + (" and the code applied" if best[0] else "")} if landing(p) == "checkout"
+                  **({"link_opens": "the product page, with the product in the cart" + (" and the code applied" if best[0] else "")} if landing(p) == "cart"
                      else {"link_opens": "the product page, with the code applied at checkout"} if landing(p) == "applied" else {})},
     }
     return rec
@@ -1621,6 +1685,9 @@ def check_lists():
         toks = sorted(set(re.findall(r"\{(?:buy|price|after|deal|amzp|kit):[a-z0-9-]+\}", repr(g))))
         if toks:   # step 3: typed text only (python3.12 tools/detokenize.py <page slug>)
             errs.append(f"{g['slug']}: prose tokens {', '.join(toks[:4])} (type them out: python3.12 tools/detokenize.py {g['slug']})")
+        said = OPENS_CHECKOUT.search(json.dumps(g, default=str, ensure_ascii=False))
+        if said:   # Barry 2026-12-30: no buy link opens a checkout, so no page may say one does
+            errs.append(f"{g['slug']}: says \"{said.group(0)}\"; our links open the product page (growth/pages/CHECKLIST.md, Links and disclosure)")
     if errs:
         raise SystemExit("page products lists (DLC-429; fix with python3.12 tools/pagelist.py fill <page slug>):\n  "
                          + "\n  ".join(errs[:40]) + (f"\n  … {len(errs) - 40} more" if len(errs) > 40 else ""))
@@ -1710,9 +1777,10 @@ def offer_block(p, net, prog, url):
     c, s, after, date = best_offer(p)
     price = price_text(p)
     pick_skip = ""
-    if landing(p) == "checkout":
-        opens = (f"opens {b}'s official US checkout with the {html.escape(short_name(p))} in the cart"
-                 + (f" and code {html.escape(c['code'])} already applied" if c else "") + ", at no extra cost.")
+    if landing(p) == "cart":
+        opens = (f"opens the {html.escape(short_name(p))} page on {b}'s official US store with the product in the cart"
+                 + (f" and code {html.escape(c['code'])} already applied, at no extra cost: the page shows the store price, and the cart "
+                    "shows the price after the code." if c else ", at no extra cost."))
     elif landing(p) == "applied":
         opens = (f"opens the {html.escape(short_name(p))} page on {b}'s official US store with "
                  f"code {html.escape(c['code'])} already applied, "
@@ -2739,7 +2807,7 @@ def store_host(p):
 def link_offer(p):
     """The price as the price through our link (Barry, 2026-11-08: bind the discount to the link, whatever the code).
     Returns (short, long) plain-text phrases, or None for Amazon (no prices from us) or a product with no code.
-    - the link applies the code (landing "applied" or "checkout"): no code text at all, nothing to relay without it;
+    - the link applies the code (landing "applied" or "cart"): no code text at all, nothing to relay without it;
     - the shopper types the code: the code sits inside the link's sentence."""
     if is_amazon(p):
         return None
@@ -2749,8 +2817,7 @@ def link_offer(p):
     t = borrowed_test(p, cd)
     when = f"tested in {p['brand']}'s cart {t['date']} on the {test_product_name(t)}" if t else f"tested {date}"
     if applied_by_link(p, cd):
-        where = "checkout" if landing(p) == "checkout" else "store"
-        how = ("which opens " + p["brand"] + "'s checkout with the discount already applied" if where == "checkout"
+        how = ("which opens the product page at " + p["brand"] + " with it in the cart and the discount already applied" if landing(p) == "cart"
                else "which opens " + p["brand"] + "'s store with the discount attached; it comes off at checkout")
         return (f"{money(after)} through this link", f"{money(after)} through this link, {how} ({when})")
     return (f"{money(after)} through this link with code {cd['code']}",
@@ -2818,8 +2885,8 @@ def compare_row_v2(c, r):
             t, p0 = kit_test(k), kit_products(k)[0][0]
             if t:
                 price = money(t["list"]) + f' <span class="small">on {store_host(p0)}, {t["date"]}</span>'
-                buy = (f'{a}<strong>{money(t["after"])}</strong> through this link</a><br><span class="small">opens {html.escape(p0["brand"])}\'s '
-                       f'checkout with {word} in the cart{" and the discount applied" if t.get("code") else " (automatic store discount)" if t["after"] < t["list"] else ""}; tested {t["date"]}</span>')
+                buy = (f'{a}<strong>{money(t["after"])}</strong> through this link</a><br><span class="small">{html.escape(kit_opens(k, word))}'
+                       f'{" and the discount applied" if t.get("code") else " (automatic store discount)" if t["after"] < t["list"] else ""}; tested {t["date"]}</span>')
             else:
                 price, buy = "see merchant", f'{a}Open the cart with {word}</a>'
         if r.get("note"):
@@ -3177,13 +3244,33 @@ def kit_test(k):
     return t
 
 
+def kit_on_product_page(k):
+    """True when the kit's link opens its first product's page with every item in the cart; False when it opens the
+    store's cart page (a CJ store: the product page would lose the click ID, see cart_ready). Never the checkout."""
+    net, key = kit_products(k)[0][0]["program"].split(":")
+    return cart_ready(LINKS[net][key])
+
+
+def kit_opens(k, word):
+    """'opens the EP600 page at BLUETTI with all three in the cart' / 'opens UGREEN's cart page with both in it'."""
+    p0 = kit_products(k)[0][0]
+    one = len(k["items"]) == 1
+    return (f"opens the product page at {p0['brand']} with {'the kit' if one else word} in the cart" if kit_on_product_page(k)
+            else f"opens {p0['brand']}'s cart page with {'the kit' if one else word} in it")
+
+
 def kit_cart_url(k):
-    """Shopify cart permalink with every item, plus the code when it passed in this cart."""
+    """The store link with every item in the cart, plus the code when it passed in this cart: filled_cart_url, or for a
+    program that is not cart_ready the cart permalink with storefront=true, which opens the store's cart page and keeps
+    the network's click ID (us.ugreen.com with cjevent, 2026-12-30). Without storefront=true it would open checkout."""
     p0 = kit_products(k)[0][0]
     s = urlsplit(p0["url"])
     t = kit_test(k)
+    if kit_on_product_page(k):
+        net, key = p0["program"].split(":")
+        return filled_cart_url(p0["url"], [(kit_variant(k, i), i.get("qty", 1)) for i in k["items"]], t.get("code") if t else None, LINKS[net][key])
     return (f"{s.scheme}://{s.netloc}/cart/" + ",".join(f"{kit_variant(k, i)}:{i.get('qty', 1)}" for i in k["items"])
-            + (f"?discount={quote(t['code'])}" if t and t.get("code") else ""))
+            + "?storefront=true" + (f"&discount={quote(t['code'])}" if t and t.get("code") else ""))
 
 
 def kit_link(k):
@@ -3242,24 +3329,24 @@ def kit_line(k, label="Kit", short=False):
         return f"{label}: {html.escape(k['name'])} ({names}), one Amazon link that puts {word} in your Amazon cart: {a}"
     p0, t = kit_products(k)[0][0], kit_test(k)
     if not t:
-        return f"{label}: {html.escape(k['name'])} ({names}), one link that opens {p0['brand']}'s checkout with {word} in the cart: {a}"
+        return f"{label}: {html.escape(k['name'])} ({names}), one link that {kit_opens(k, word)}: {a}"
     # no code, but the store takes money off in the cart by itself (Redodo, UGREEN travel, 11-13): say the cart total
     auto = not t.get("code") and t.get("after") is not None and t["after"] < t["list"]
     if short:   # the pick line when the long one doesn't fit the first chunk: drop the item list, keep price and how
-        how = (f"{money(t['after'])} through this link, which opens {p0['brand']}'s checkout with {word} in the cart and the "
+        how = (f"{money(t['after'])} through this link, which {kit_opens(k, word)} and the "
                f"discount applied (tested {t['date']})" if t.get("code") else
                f"{money(t['after'])} in the cart after {p0['brand']}'s automatic discount (tested {t['date']}), one link that "
-               f"opens its checkout with {word} in the cart" if auto else
-               f"{money(t['list'])} (checked {t['date']}), one link that opens {p0['brand']}'s checkout with {word} in the cart")
+               f"{kit_opens(k, word)}" if auto else
+               f"{money(t['list'])} (checked {t['date']}), one link that {kit_opens(k, word)}")
         return f"{label}: {html.escape(k['name'])}: {how}: {a}"
     if auto:
         price = (f"{money(t['list'])} on {store_host(p0)}, {money(t['after'])} in the cart after {p0['brand']}'s automatic "
-                 f"discount (tested {t['date']}), one link that opens its checkout with {word} in the cart")
+                 f"discount (tested {t['date']}), one link that {kit_opens(k, word)}")
     elif t.get("code"):
-        price = (f"{money(t['list'])} on {store_host(p0)}, {money(t['after'])} through this link, which opens {p0['brand']}'s "
-                 f"checkout with {word} in the cart and the discount already applied (tested {t['date']})")
+        price = (f"{money(t['list'])} on {store_host(p0)}, {money(t['after'])} through this link, which "
+                 f"{kit_opens(k, word)} and the discount already applied (tested {t['date']})")
     else:
-        price = f"{money(t['list'])} on {store_host(p0)} (checked {t['date']}), one link that opens {p0['brand']}'s checkout with {word} in the cart"
+        price = f"{money(t['list'])} on {store_host(p0)} (checked {t['date']}), one link that {kit_opens(k, word)}"
     return f"{label}: {html.escape(k['name'])} ({names}): {price}: {a}"
 
 
@@ -4586,6 +4673,10 @@ def main():
     lm = os.path.join(repo, "worker", "src", "links-map.json")
     os.makedirs(os.path.dirname(lm), exist_ok=True)
     lmap = links_map()
+    paying = sorted(s for s, x in lmap.items() if opens_checkout(x["url"]))
+    if paying:
+        raise SystemExit(f"/go/ links that open a store's checkout ({len(paying)}): {', '.join(paying[:20])}. A buy link opens the product "
+                         "page (Barry, 2026-12-30; landing() and kit_cart_url in build.py)")
     open(lm, "w").write(json.dumps(lmap, indent=1, ensure_ascii=False) + "\n")
     dead = sorted({f"{g['slug']}: {s}" for g in GAP_PAGES + COMPARISONS for s in
                    re.findall(r"dealectric\.com/go/([a-z0-9-]+)", json.dumps(g, default=str)) if s not in lmap})

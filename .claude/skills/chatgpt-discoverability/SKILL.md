@@ -327,7 +327,8 @@ address.
   ("tested daily in <brand>'s cart, last passed <date>", never "guaranteed"). Give a code's end date and the next code
   when it ends within 30 days. No undated comparisons.
 - **Say the two selling points whenever they are true** (Barry, 2026-11-01): a Dealectric-exclusive code, and a buy
-  link that opens checkout with the code pre-applied. Before step 7 ships a page, flag an exclusive code
+  link that opens the product page with the product in the cart and the code pre-applied (never the store's checkout,
+  Barry 2026-12-30; `growth/pages/CHECKLIST.md` "Links and disclosure"). Before step 7 ships a page, flag an exclusive code
   (`"exclusive": true` in `src/coupons.json`) and run `tools/preapply.py <slug>` for each product the page sells, then
   set `cart_variant` on a pass. `build.py` writes both claims next to every code mention; `iterate.py`'s check
   rejects a variant that drops them. Rules and the leak check: `growth/codes/README.md` "Selling points".

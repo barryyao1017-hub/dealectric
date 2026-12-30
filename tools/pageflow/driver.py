@@ -96,6 +96,8 @@ PRICE_RULES = """## Prices on this page (read {today})
 - A product known only from its own listing does not win on that listing alone: prefer products a named reviewer tested,
   and say which figures are the maker's claims.
 - Never write "lowest price" or "cheapest anywhere": name only the sellers you read.
+- Our links open the store's product page, never its checkout (Barry 12-30). Never write that a link "opens checkout", and
+  never build a /cart/ or /checkout link; the renderer says what each link does with the cart and the code.
 - Dealectric does not test units. Say so once, plainly, in the after-section."""
 
 PAGE_RULES = """- Title and H1: the shopper's question in its own plain words, with its number or feature in it; no model numbers
@@ -438,7 +440,7 @@ opened", an HTTP code): what you could not read goes in "unread", and the flow r
         """## Output JSON
 {"status": "ok" | "skip", "reason": "<if skip>",
  "products": [{"slug": "<brand-model-words, lowercase and hyphens>", "brand": "", "program": "", "category": "", "name": "", "model": "", "url": "",
-               "price": 0.0, "list_price": null, "in_stock": true, "verified": "YYYY-MM-DD", "cart_variant": "<variant id when the listing has several>",
+               "price": 0.0, "list_price": null, "in_stock": true, "verified": "YYYY-MM-DD", "cart_variant": "<Shopify variant id of the exact option: the buy link opens the product page with it in the cart>",
                "specs": [["label", "value"]], "warranty": "", "returns": "", "summary": "", "fit": "", "ship_notes": [], "caveats": [""]}],
  "sources": [["<claim>", "<url>"]], "unread": ["<what you could not open or confirm on the maker's page>"]}""",
     ])
