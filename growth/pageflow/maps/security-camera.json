@@ -1,28 +1,33 @@
 {
  "cluster": "security-camera",
- "summary": "Shoppers pick the power source first (plug-in, battery or solar, or 4G with no Wi-Fi), then whether there is a monthly fee and a price per camera (under $50, under $100, about $200). Search suggestions add a few needs that decide the purchase on their own: no subscription, no Wi-Fi, a solar panel, cold weather, recording through a window, and 24/7 recording on battery. In the last 60 days eufy launched its $79.99 Window Camera E10 ($59.99 on Amazon today), which competes directly with our Botslab W101; Reolink's $89.99 Argus Eco Ultra and eufy's $139.99 S340 are now well below their usual prices on Amazon; and AnywhereCam's Trapper Edition page shows the Eagle 4G out of stock until about Feb 25.",
+ "summary": "Shoppers first settle how the camera gets power and internet (outlet, battery or solar, Ethernet, 4G), then whether saving video costs a monthly fee, then the price per camera or kit. Search suggestions also show steady demand for whole systems (with a monitor, with a hard drive, under $100, 8 cameras in 4K), which none of our pages answer and which OOSSXX, ZOSI, ANRAN and ARCCTV sell. Since 12-08 eufy has confirmed the eufyCam S3 Pro is gone from its US store, Reolink has announced a new Argus for CES (January 6-9), and the 2K plug-in Tapo C120 is in stock at $34.99, which gives us the top place on the open under-$50 line.",
  "axes": [
   {
    "id": "power",
-   "label": "How the camera is powered: plug-in, battery, solar or 4G",
-   "kind": "fit",
+   "label": "How the camera is powered",
+   "kind": "feature",
    "unit": "",
    "rank": 1,
-   "why": "ChatGPT asked about power in 3 of 6 chats ('Do you have power near the camera?') and split its picks by it. The power source also sets the recording mode: Reolink says its battery cameras 'typically do not support continuous recording due to power limitations'.",
+   "why": "ChatGPT asked about power in 3 of 6 broad chats. HomeGearLab notes that most solar cameras record only when motion triggers them, so power also decides how much footage is kept.",
    "sources": [
-    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/",
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20battery%20security%20camera"
+    "https://homegearlab.org/best-solar-security-camera",
+    "https://reolink.com/blog/can-security-cameras-work-without-internet/"
    ],
    "breakpoints": [
     {
-     "value": "battery",
-     "why": "Battery cameras record only on motion. Reolink names the exceptions: the Altas series, TrackMix LTE Plus, TrackMix LTE Plus 2 and Battery Video Doorbell (2nd Gen).",
-     "source": "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/"
+     "value": "battery or solar",
+     "why": "Most record motion clips only, to save power.",
+     "source": "https://homegearlab.org/best-solar-security-camera"
     },
     {
-     "value": "solar below 32°F",
-     "why": "Reolink Solar Panel, Solar Panel 2 and Solar Panel 3 charge only from 32°F to 113°F; 'the camera won't be charged if the temperature drops below 0°C (32°F)'. Solar Panel 2S charges down to 14°F (-10°C).",
-     "source": "https://support.reolink.com/articles/900000593746-Understanding-and-Optimizing-Reolink-Solar-Panel-Efficiency/"
+     "value": "PoE cable",
+     "why": "One Ethernet cable carries power and video to a recorder, which records 24/7 with or without internet. PoE cameras stop when the power goes out.",
+     "source": "https://reolink.com/blog/can-security-cameras-work-without-internet/"
+    },
+    {
+     "value": "32°F charging floor",
+     "why": "Tapo rates the C465 battery to charge only from 32°F to 113°F, so below freezing it runs on stored charge.",
+     "source": "https://www.tapo.com/us/product/smart-camera/tapo-c465/"
     }
    ]
   },
@@ -32,63 +37,127 @@
    "kind": "price",
    "unit": "$/month",
    "rank": 2,
-   "why": "'without subscription' is the top completion for 'best security camera', 'best outdoor security camera' and 'best 4k security camera'. Consumer Reports keeps a list of cameras that 'store video locally on a microSD card or built-in memory—no subscription required' (updated 2026-10-06).",
+   "why": "'best security camera without subscription' is the first Google suggestion for 'best security camera'.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20security%20camera",
-    "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/",
-    "https://ring.com/protect-plans"
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=best%20security%20camera%20",
+    "https://homegearlab.org/best-wireless-security-camera"
    ],
    "breakpoints": [
     {
      "value": "0",
-     "why": "Local microSD or built-in storage records with no plan. Consumer Reports no longer scores smart features that need a subscription.",
-     "source": "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/"
+     "why": "A microSD card, built-in storage or a recorder saves video with no plan.",
+     "source": "https://homegearlab.org/best-wireless-security-camera"
     },
     {
      "value": "4.99",
-     "why": "Ring Solo costs $4.99 a month or $49.99 a year. On Ring, video event history comes only with a plan.",
-     "source": "https://ring.com/protect-plans"
+     "why": "Ring Solo's monthly price. HomeGearLab lists Ring's battery camera as having no local save without a plan.",
+     "source": "https://homegearlab.org/best-wireless-security-camera"
     }
    ]
   },
   {
    "id": "price",
-   "label": "Price per camera",
+   "label": "Price of the camera or the whole kit",
    "kind": "price",
    "unit": "$",
    "rank": 3,
-   "why": "ChatGPT asked about budget per camera in 5 of 6 chats (under $50, under $100, $100–$200, $200+). Google completes 'best outdoor security camera under' with '$100'.",
+   "why": "ChatGPT offered budget tiers in 5 of 6 chats, and Google completes both 'security camera system under' and 'solar security camera under' with $100.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20"
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20under%20",
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=solar%20security%20camera%20under%20"
    ],
    "breakpoints": [
     {
      "value": "50",
-     "why": "Lowest budget tier ChatGPT offered. Consumer Reports prices its Tapo C225 pick 'Under $50'.",
-     "source": "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/"
+     "why": "ChatGPT's lowest budget tier. 2K plug-in cameras such as the Tapo C120 ($34.99) sit under it.",
+     "source": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera"
     },
     {
      "value": "100",
-     "why": "The only price Google suggests ('best outdoor security camera under $100'). Consumer Reports notes 'many highly rated models from our tests costing $100 or less'.",
-     "source": "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20"
+     "why": "The only dollar figure Google suggests for systems and for solar cameras.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=solar%20security%20camera%20under%20"
+    },
+    {
+     "value": "500",
+     "why": "A budget tier ChatGPT offered. An 8-camera 4K kit with cables and a 2 TB drive fits under it at OOSSXX ($449.99), while ZOSI's with the same contents is $554.99.",
+     "source": "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system"
     }
    ]
   },
   {
-   "id": "no_wifi",
-   "label": "Works with no Wi-Fi (4G LTE SIM)",
+   "id": "internet",
+   "label": "Works without Wi-Fi or without any internet",
    "kind": "feature",
    "unit": "",
    "rank": 4,
-   "why": "Searchers type 'best security cameras without wifi', 'best outdoor security camera without wifi or internet' and 'best solar security camera without wifi'. Our 4G page is the only page in this cluster that has drawn visits (5).",
+   "why": "Google suggests 'without wifi', 'without internet' and 'without internet or wifi'. Our most visited page in this cluster is the no-Wi-Fi 4G page (11 visits).",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20security%20camera%20without%20wifi"
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20without%20",
+    "https://securitycamlab.com/best/best-security-camera-without-wifi/"
    ],
    "breakpoints": [
     {
-     "value": "4G LTE with SIM",
-     "why": "Without Wi-Fi a camera needs a cellular SIM to send alerts. Reolink's Go PT Ultra SIM switches between AT&T and T-Mobile; eufy's S330 SIM works on AT&T, T-Mobile and Verizon (Amazon listings).",
-     "source": "https://www.amazon.com/dp/B0CZ6KW4NP"
+     "value": "recorder kit, no internet",
+     "why": "Cameras and recorder form a closed system that keeps recording. Phone viewing and alerts need internet.",
+     "source": "https://securitycamlab.com/best/best-security-camera-without-wifi/"
+    },
+    {
+     "value": "4G SIM",
+     "why": "Gives alerts and live view with no Wi-Fi, at the cost of a data plan. Security.org puts data at $10 to $40 per camera a month.",
+     "source": "https://www.security.org/security-cameras/no-wifi"
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "label": "Cameras in the kit, and whether a drive and a screen are included",
+   "kind": "number",
+   "unit": "cameras",
+   "rank": 5,
+   "why": "'security camera system with monitor' and 'with hard drive' are top suggestions, as is '8 camera security system 4k'. Kits at similar prices differ in whether the drive and cables are in the box.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20with%20",
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=8%20camera%20security%20system%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "4",
+     "why": "The usual kit size: GeniusDwell says most kits pair 4 cameras with an 8-channel recorder and a 2 TB drive, and advises more channels than cameras.",
+     "source": "https://geniusdwell.com/poe-security-camera-system/"
+    },
+    {
+     "value": "8",
+     "why": "Fills an 8-channel recorder, so adding a ninth camera means a larger one.",
+     "source": "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system"
+    },
+    {
+     "value": "2 TB",
+     "why": "At the 5,120 kbps ZOSI states for its C182 4K camera, 2 TB holds about 9 days of nonstop video from 4 cameras or about 4.5 days from 8 (our arithmetic).",
+     "source": "https://au.zositech.com/blogs/product-specifications/c182-poe-security-camera-specifcations"
+    }
+   ]
+  },
+  {
+   "id": "rec247",
+   "label": "Records around the clock instead of only on motion",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "ChatGPT asked about recording mode in 3 of 6 chats, and Google suggests 'solar security camera 24 7 recording'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%2024%2F7%20recording%20",
+    "https://the-gadgeteer.com/2024/10/25/reolink-altas-pt-ultra-4k-wifi-security-camera-review-camera-good-battery-not-so-much/"
+   ],
+   "breakpoints": [
+    {
+     "value": "96 hours on a 20,000 mAh battery",
+     "why": "Reolink's claim for the Altas PT Ultra. The Gadgeteer measured a 44% battery drop in one full day of continuous recording, which is closer to two days.",
+     "source": "https://the-gadgeteer.com/2024/10/25/reolink-altas-pt-ultra-4k-wifi-security-camera-review-camera-good-battery-not-so-much/"
+    },
+    {
+     "value": "interval snapshots",
+     "why": "Tapo's 24/7 Capture takes a still every 1 to 60 seconds and is not continuous video.",
+     "source": "https://www.tapo.com/us/product/smart-camera/tapo-c465/"
     }
    ]
   },
@@ -96,17 +165,37 @@
    "id": "res",
    "label": "Video resolution",
    "kind": "number",
-   "unit": "MP / K",
-   "rank": 5,
-   "why": "ChatGPT split its picks by 2K (budget), 3K and 4K (premium). Google completes 'best 4k security camera' with 'without subscription', 'outdoor' and 'wireless'.",
+   "unit": "MP",
+   "rank": 7,
+   "why": "Outdoor Life advises 3K or more to read plates and faces, and 'best 4k solar security camera' has its own suggestions.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%204k%20security%20camera"
+    "https://www.outdoorlife.com/gear/best-outdoor-security-cameras/",
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=best%204k%20solar%20security%20camera"
    ],
    "breakpoints": [
     {
-     "value": "4K",
-     "why": "The premium tier in searches. On dual-lens tracking models the headline resolution drops: eufy's S340 is 3K wide-angle but 2K on the telephoto lens.",
-     "source": "https://www.eufy.com/products/t81701w1"
+     "value": "4K (8 MP on one sensor)",
+     "why": "3840 x 2160. Some '8MP' solar cameras add two sensors together: ANRAN states its Q10M5 is 5 MP plus 3 MP.",
+     "source": "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera"
+    }
+   ]
+  },
+  {
+   "id": "wifi5",
+   "label": "Connects to 5 GHz Wi-Fi",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "Google suggests 'solar security camera 5ghz' and 'outdoor security camera 5ghz wifi'. HomeGearLab lists Wi-Fi bands for its picks, and several popular solar models are 2.4 GHz only.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%205ghz%20",
+    "https://homegearlab.org/best-solar-security-camera"
+   ],
+   "breakpoints": [
+    {
+     "value": "dual-band",
+     "why": "5 GHz carries more data with less congestion but has shorter range and weakens through brick and stucco, so a camera that takes both bands is the safe choice.",
+     "source": "https://reolink.com/blog/outdoor-5ghz-wifi-security-camera/"
     }
    ]
   },
@@ -115,421 +204,1073 @@
    "label": "Lowest rated operating temperature",
    "kind": "number",
    "unit": "°F",
-   "rank": 6,
-   "why": "Google completes 'best outdoor security camera for' with 'cold weather', 'cold weather canada' and 'canadian winters'.",
+   "rank": 9,
+   "why": "Ratings differ by more than 50 degrees between models at similar prices, and battery charging has a separate floor.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20"
+    "https://tapo.com/us/product/tapo-c120-security-camera/v1/specs/",
+    "https://reolink.com/us/product/argus-4-pro/"
    ],
    "breakpoints": [
     {
-     "value": "32",
-     "why": "Reolink's standard solar panels stop charging below this, so the camera runs on battery alone.",
-     "source": "https://support.reolink.com/articles/900000593746-Understanding-and-Optimizing-Reolink-Solar-Panel-Efficiency/"
-    },
-    {
      "value": "14",
-     "why": "Common battery-camera floor: Reolink Argus 4 Pro is rated '-10°C~55°C (14°F~131°F)'.",
+     "why": "Floor for the Reolink Argus 4 Pro and the cameras in Reolink's RLK8-800B4 kit.",
      "source": "https://reolink.com/us/product/argus-4-pro/"
     },
     {
      "value": "-4",
-     "why": "Next tier: eufy S340 is rated '-4°F - 122°F'; Arenti's plug-in O3 is rated -4 to 122°F.",
-     "source": "https://www.eufy.com/products/t81701w1"
-    }
-   ]
-  },
-  {
-   "id": "window",
-   "label": "Records outdoors through window glass",
-   "kind": "fit",
-   "unit": "",
-   "rank": 7,
-   "why": "Google suggests 'security camera through window glare' and 'best security camera through window'. eufy's own FAQ: 'IR reflects off multi-pane glass, causing glare'.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=security%20camera%20through%20window",
-    "https://www.eufy.com/products/t8404121"
-   ],
-   "breakpoints": [
+     "why": "Floor for the Reolink Altas PT Ultra.",
+     "source": "https://reolink.com/us/product/altas-pt-ultra/"
+    },
     {
-     "value": "no IR on the outward lens",
-     "why": "A camera that lights the scene with infrared reflects off the glass at night. Window cameras drop IR and rely on ambient light (eufy E10; Botslab W101's outward lens).",
-     "source": "https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/"
-    }
-   ]
-  },
-  {
-   "id": "rec247",
-   "label": "Records 24/7 instead of only on motion",
-   "kind": "feature",
-   "unit": "",
-   "rank": 8,
-   "why": "ChatGPT asked about recording mode in 3 of 6 chats. Google completes 'battery security camera 24/7 recording' and suggests 'best home security camera for 24 hour recording'.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=battery%20security%20camera%2024%2F7%20recording",
-    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/"
-   ],
-   "breakpoints": [
-    {
-     "value": "24/7 on battery",
-     "why": "Only a few battery models do it, all from Reolink's exception list. The Altas PT Ultra listing claims about 4 days of 24/7 recording per charge on a 20,000 mAh battery, versus 500 days on motion only.",
-     "source": "https://www.amazon.com/dp/B0D948YBFH"
+     "value": "-13",
+     "why": "Floor for the plug-in Tapo C120.",
+     "source": "https://tapo.com/us/product/tapo-c120-security-camera/v1/specs/"
     }
    ]
   }
  ],
- "rules": "Battery-life claims are not comparable across makers. eufy rates the S340 at 3 months on 300 s of recording a day, TP-Link rates the C425 at 300 days on 230 s a day (180 days at 360 s), and Reolink uses 300 s a day for the Altas. Restate claims on one basis, or use a named reviewer's measurement. 'No subscription' means video saves locally (microSD, built-in storage or a hub) with no plan, which is Consumer Reports' working definition. Ring needs a plan ($4.99 a month and up) for saved video. 'Solar' does not mean it keeps charging in winter: Reolink's 3/6/12 W panels stop charging below 32°F, and the operating rating (14°F or -4°F) is a separate figure. Battery cameras record on motion only unless the maker names an exception. Many cameras are 2.4 GHz only (eufy S340, Arenti O3/GO2T); the Argus 4 Pro is dual-band. On Amazon, quote the regular price and check that the selected set is a single camera with its panel. Reolink's US pages showed no price, so use Amazon's 'typical price' as the reference.",
+ "rules": "Four recording modes get confused: continuous video, always-on low-frame video (AOV), interval snapshots (Tapo's 24/7 Capture) and motion clips. The page names which one a camera uses and never treats '24/7 monitoring' as continuous recording. Kit prices are compared only with the same contents: cameras, drive size, cables and screen. Days of storage come from bitrate, drive size and camera count, not from the day counts in a store's option names. '4K' or '8MP' counts only when one sensor delivers it. Battery-life claims are comparable only at the same seconds of recording a day; a reviewer's measured drain outranks them. Operating temperature and battery-charging temperature are separate figures. A 4G camera's cost includes its data plan, and the page states whether the SIM can be replaced. 'Without Wi-Fi' and 'without internet' are different needs: a recorder works offline but sends no phone alerts. Maker spec tables decide specs, and a named tester decides performance. OOSSXX, ARCCTV and most ANRAN models have little independent testing, and the page says so. Dual-band Wi-Fi is quoted from the exact model's page.",
  "field": [
   {
-   "product": "Reolink Argus 4 Pro + 6 W solar panel",
+   "product": "TP-Link Tapo C120",
+   "brand": "TP-Link Tapo",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+   "price": "$34.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "plug-in, 9.8 ft cord",
+    "fee": "0 with microSD up to 512 GB",
+    "res": "2560 x 1440, 4 MP",
+    "wifi5": "2.4 GHz only",
+    "cold": "-13°F"
+   },
+   "tested_by": [
+    "Smart Home Matrix: named best overall Tapo, 24/7 microSD recording, from research rather than lab tests, https://smarthomematrix.com/tapo-camera/"
+   ]
+  },
+  {
+   "product": "TP-Link Tapo C320WS",
+   "brand": "TP-Link Tapo",
+   "ours": "tp-link-tapo-c320ws",
+   "link": "program",
+   "url": "https://us.store.tapo.com/products/tp-link-tapo-2k-qhd-security-camera-outdoor-wired-with-starlight-sensor-tapo-c320ws",
+   "price": "$41.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "plug-in, Ethernet for data",
+    "res": "2560 x 1440",
+    "rec247": "continuous to microSD"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Arenti O3",
+   "brand": "Arenti",
+   "ours": "arenti-o3-outdoor-security-camera",
+   "link": "program",
+   "url": "https://arenti.com/products/o3-outdoor-security-camera",
+   "price": "$35.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "plug-in",
+    "res": "2K, 4 MP",
+    "rec247": "supported",
+    "cold": "-4°F"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "TP-Link Tapo C560WS",
+   "brand": "TP-Link Tapo",
+   "ours": "tp-link-tapo-c560ws",
+   "link": "program",
+   "url": "https://us.store.tapo.com/products/4k-pan-tilt-outdoor-security-camera-tapo-c560ws",
+   "price": "$94.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "plug-in",
+    "res": "4K",
+    "wifi5": "2.4 and 5 GHz"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "TP-Link Tapo C465",
+   "brand": "TP-Link Tapo",
+   "ours": "tp-link-tapo-c465",
+   "link": "program",
+   "url": "https://us.store.tapo.com/products/outdoor-security-camera-tapo-c465",
+   "price": "$109.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "built-in solar, 7,800 mAh, 180 days claimed at 300 s a day",
+    "res": "4K",
+    "wifi5": "2.4 and 5 GHz",
+    "rec247": "snapshots every 1 to 60 s"
+   },
+   "tested_by": [
+    "HomeGearLab: best built-in panel, from research, https://homegearlab.org/best-solar-security-camera"
+   ]
+  },
+  {
+   "product": "TP-Link Tapo C425 Kit V2",
+   "brand": "TP-Link Tapo",
+   "ours": "tp-link-tapo-c425-kit-v2",
+   "link": "program",
+   "url": "https://us.store.tapo.com/products/tapo-c425kit",
+   "price": "$99.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "battery plus solar panel",
+    "res": "2K, 4 MP",
+    "wifi5": "2.4 GHz only"
+   },
+   "tested_by": [
+    "HomeGearLab: C425 Kit named best budget solar, from research, https://homegearlab.org/best-solar-security-camera"
+   ]
+  },
+  {
+   "product": "Reolink Argus 4 Pro with 6 W panel",
    "brand": "Reolink",
    "ours": "reolink-argus-4-pro-with-6-w-solar-panel-amazon",
    "link": "amazon",
    "url": "https://www.amazon.com/dp/B0D8HY411D",
-   "price": "$179.99",
-   "price_read": "2026-12-08",
+   "price": "$214.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "power": "battery + 6 W solar",
-    "res": "4K 180° dual-lens",
-    "cold": "14°F",
-    "fee": "$0 (microSD up to 512 GB)"
+    "power": "5,000 mAh plus 6 W solar",
+    "wifi5": "2.4 and 5 GHz",
+    "cold": "14°F"
    },
-   "tested_by": []
+   "tested_by": [
+    "HomeGearLab: best overall solar and wire-free, from research, https://homegearlab.org/best-solar-security-camera"
+   ]
   },
   {
-   "product": "Reolink Argus Eco Ultra (1-Cam with solar panel)",
+   "product": "Reolink Altas PT Ultra with 6 W panel",
    "brand": "Reolink",
-   "ours": "reolink-argus-eco-ultra",
+   "ours": "reolink-altas-pt-ultra-6w-black-amazon",
    "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0CFL6Z141",
-   "price": "$89.99",
-   "price_read": "2026-12-08",
+   "url": "https://www.amazon.com/dp/B0D9W5MVN1",
+   "price": "$186.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "power": "battery 21.6 Wh + solar panel in box",
-    "res": "4K",
-    "price": "$89.99 (typical $129.99)"
+    "power": "20,000 mAh plus 6 W solar",
+    "rec247": "up to 96 hours claimed",
+    "res": "4K at 15 fps",
+    "wifi5": "2.4 and 5 GHz",
+    "cold": "-4°F"
    },
-   "tested_by": []
-  },
-  {
-   "product": "Reolink Altas PT Ultra",
-   "brand": "Reolink",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0D948YBFH",
-   "price": "$197.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "rec247": "yes on battery (Reolink exception list)",
-    "res": "4K",
-    "power": "battery (20,000 mAh per listing) + solar"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Reolink Go PT Ultra 4G (Updated Ver.)",
-   "brand": "Reolink",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0GGZMBSF2",
-   "price": "$157.49",
-   "price_read": "2026-12-08",
-   "figures": {
-    "no_wifi": "4G LTE, SIM included",
-    "res": "4K",
-    "power": "battery + 6 W solar"
-   },
-   "tested_by": []
+   "tested_by": [
+    "The Gadgeteer: 44% battery drop in one day of continuous recording, https://the-gadgeteer.com/2024/10/25/reolink-altas-pt-ultra-4k-wifi-security-camera-review-camera-good-battery-not-so-much/"
+   ]
   },
   {
    "product": "eufy 4G LTE Cam S330",
    "brand": "eufy",
-   "ours": "",
+   "ours": "eufy-4g-lte-cam-s330-amazon",
    "link": "amazon",
    "url": "https://www.amazon.com/dp/B0CZ6KW4NP",
-   "price": "$199.98",
-   "price_read": "2026-12-08",
+   "price": "$199.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "no_wifi": "4G LTE or Wi-Fi, SIM for AT&T/T-Mobile/Verizon",
+    "internet": "4G and Wi-Fi",
+    "res": "4K",
+    "power": "battery plus 4.5 W solar"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "aosu SolarCam P1 Max",
+   "brand": "aosu",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.aosulife.com/products/solarcam-p1-max",
+   "price": "$99.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "built-in solar",
+    "res": "4K",
+    "fee": "0 with microSD up to 128 GB"
+   },
+   "tested_by": [
+    "Bob Vila: solar panel kept it charged, 4K footage clear at night, mounting hardware felt flimsy, https://www.bobvila.com/reviews/aosu-solar-camera-review/"
+   ]
+  },
+  {
+   "product": "ANRAN Q10M5",
+   "brand": "ANRAN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera",
+   "price": "$89.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "battery plus solar",
+    "rec247": "continuous and event modes listed",
+    "res": "5 MP plus 3 MP",
+    "wifi5": "2.4 GHz only"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANRAN QV4M5",
+   "brand": "ANRAN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+   "price": "$99.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "two 8,600 mAh batteries plus 8 W solar",
+    "rec247": "AOV (always-on)",
+    "res": "5 MP plus 3 MP",
+    "wifi5": "2.4 GHz only"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANRAN G3M3",
+   "brand": "ANRAN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio",
+   "price": "$49.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "internet": "4G LTE, SIM built in",
+    "power": "battery plus solar",
+    "res": "2304 x 1296"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ANRAN G1",
+   "brand": "ANRAN",
+   "ours": "anran-g1-2k-4g-lte-solar",
+   "link": "program",
+   "url": "https://anran-cctv.com/products/anran-g1-2k-3g-4g-lte-solar-battery-security-camera",
+   "price": "$69.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "internet": "4G LTE only, SIM with 100 MB",
+    "power": "battery plus solar panel in the box",
+    "res": "2K, 3 MP"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ARCCTV CellularCam G5 Max",
+   "brand": "ARCCTV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://arcctvlife.com/products/cellularcam-g5-max",
+   "price": "$73.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "internet": "cellular",
+    "res": "2K, 4 MP"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "ARCCTV SolarCam Q1 Ultra",
+   "brand": "ARCCTV",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://arcctvlife.com/products/solarcam-q1-ultra",
+   "price": "$82.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "power": "solar",
+    "res": "4K/8MP in the store title"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "OOSSXX 4K 8-camera PoE kit, black, 2 TB",
+   "brand": "OOSSXX",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+   "price": "$449.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "system": "8 cameras, 8 channels, 2 TB, eight 60 ft cables",
     "res": "4K"
    },
    "tested_by": []
   },
   {
-   "product": "Arenti GO3G 4G LTE",
-   "brand": "Arenti",
-   "ours": "arenti-go3g-4g-lte-camera",
-   "link": "program",
-   "url": "https://arenti.com/products/go3g-4g-lte-security-camera",
-   "price": "$39.99",
-   "price_read": "2026-12-08",
+   "product": "OOSSXX 4K dual-lens PoE kit with 10.2-inch monitor",
+   "brand": "OOSSXX",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor",
+   "price": "$359.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "no_wifi": "4G LTE only, SIM included",
-    "res": "2K 3 MP",
-    "price": "$36.00 with awin10 (cart test 2026-12-07)"
+    "system": "4 cameras, 8 channels, 1 TB, built-in screen, four 60 ft cables",
+    "res": "4K"
    },
    "tested_by": []
   },
   {
-   "product": "AnywhereCam Eagle 4G Pro",
-   "brand": "AnywhereCam",
-   "ours": "anywherecam-eagle-4g-pro",
-   "link": "program",
-   "url": "https://anywhere.cam/products/eagle-4g-pro",
-   "price": "$299.00",
-   "price_read": "2026-12-08",
+   "product": "OOSSXX Solar Floodlight Camera",
+   "brand": "OOSSXX",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection",
+   "price": "$49.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "no_wifi": "4G LTE",
-    "fee": "$18.67/month data plan",
-    "res": "1080p"
+    "power": "battery plus 2.2 W solar",
+    "res": "4 MP",
+    "wifi5": "2.4 and 5 GHz"
    },
    "tested_by": []
   },
   {
-   "product": "AnywhereCam Eagle 4G Trapper Edition (Standard)",
-   "brand": "AnywhereCam",
-   "ours": "anywherecam-eagle-4g-trapper-edition",
-   "link": "program",
-   "url": "https://anywhere.cam/products/eagle-4g-trapper-edition",
-   "price": "$457.00",
-   "price_read": "2026-12-08",
+   "product": "ZOSI C182 4K 4-camera PoE kit, 2 TB and cables",
+   "brand": "ZOSI",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+   "price": "$369.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "no_wifi": "4G LTE",
-    "fee": "$18.67/month"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Botslab W101 Window Camera",
-   "brand": "Botslab",
-   "ours": "botslab-w101-window-camera",
-   "link": "program",
-   "url": "https://www.botslab.com/products/botslab-w101-2-5k-dual-lens-window-security-camera",
-   "price": "$66.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "window": "outward lens color, no IR; inward IR lens",
-    "res": "2.5K x2",
-    "power": "plug-in USB-C"
+    "system": "4 cameras, 8 channels, 2 TB",
+    "res": "4K at 20 fps, 5,120 kbps",
+    "cold": "14°F"
    },
    "tested_by": [
-    "smartzone.de (Felix R., 2026-10-22): hands-on; anti-reflection held up on dirty or wet panes; outward color night view needs ambient light, https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/"
+    "MBReviews: sister C225 kit scored 7.7/10; good daytime image, app often failed to show live video, https://www.mbreviews.com/zosi-4k-poe-security-camera-system-c225-review/"
    ]
   },
   {
-   "product": "eufy Window Camera E10",
-   "brand": "eufy",
+   "product": "ANNKE H800 4-camera kit, 2 TB",
+   "brand": "ANNKE",
    "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0HL942FSW",
-   "price": "$59.99",
-   "price_read": "2026-12-08",
+   "link": "none",
+   "url": "https://www.annke.com/products/h800-8ch-4-cam-system",
+   "price": "$462.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "window": "no IR, anti-reflection stickers",
-    "res": "2.5K, 125° diagonal",
-    "rec247": "yes",
-    "power": "plug-in, 10 ft cable"
+    "system": "4 cameras, 8 channels, 2 TB",
+    "res": "4K"
    },
    "tested_by": [
-    "Gizmodo (Wes Davis, 2026-11-08): 3.5/5; night 'a lot muddier'; reflections on dual-pane windows, https://gizmodo.com/anker-eufy-window-camera-e10-review-2000831179"
+    "GeniusDwell: best budget kit, from research, https://geniusdwell.com/poe-security-camera-system/"
    ]
   },
   {
-   "product": "eufy SoloCam S340",
-   "brand": "eufy",
+   "product": "Reolink RLK8-800D4 4-camera kit, 2 TB",
+   "brand": "Reolink",
    "ours": "",
    "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0CCYP6KFM",
-   "price": "$139.99",
-   "price_read": "2026-12-08",
+   "url": "https://www.amazon.com/dp/B0811V48LG",
+   "price": "$584.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "cold": "-4°F",
-    "power": "battery + 2.2 W solar",
-    "res": "3K wide / 2K tele",
-    "fee": "$0 (8 GB built-in)"
+    "system": "4 cameras, 8 channels, 2 TB",
+    "res": "4K"
    },
    "tested_by": []
   },
   {
-   "product": "Tapo C120",
-   "brand": "TP-Link Tapo",
+   "product": "Hiseeu 8MP kit with 10-inch touchscreen, 1 TB",
+   "brand": "Hiseeu",
    "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0CH45HPZT",
-   "price": "$44.37",
-   "price_read": "2026-12-08",
+   "link": "none",
+   "url": "https://www.hiseeu.com/products/wireless-4k-10-lcd-monitor-nvr-8mp-wk-10ca-4hby08-at",
+   "price": "$279.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "power": "plug-in",
-    "res": "2K",
-    "fee": "$0 (microSD)"
+    "system": "4 cameras, 10 channels, 1 TB, built-in touchscreen",
+    "res": "4K",
+    "wifi5": "2.4 and 5 GHz"
    },
    "tested_by": []
   },
   {
-   "product": "Tapo C425 KIT (MagCam 2K+ with solar)",
-   "brand": "TP-Link Tapo",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0FFLF89TY",
-   "price": "$72.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "power": "battery + solar",
-    "res": "2K",
-    "fee": "$0 (microSD)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Tapo C660 KIT",
-   "brand": "TP-Link Tapo",
-   "ours": "",
-   "link": "amazon",
-   "url": "https://www.amazon.com/dp/B0F5LPQZPT",
-   "price": "$169.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "power": "battery + solar",
-    "res": "4K pan/tilt",
-    "fee": "$0 (microSD)"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Arenti O3 Outdoor",
-   "brand": "Arenti",
+   "product": "ANRAN 5MP Wi-Fi pan-tilt kit with 10.5-inch monitor, 2 TB",
+   "brand": "ANRAN",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://arenti.com/products/o3-outdoor-security-camera",
-   "price": "$35.99",
-   "price_read": "2026-12-08",
+   "url": "https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd",
+   "price": "$319.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "power": "plug-in",
-    "rec247": "yes",
-    "cold": "-4°F",
-    "res": "2K 4 MP"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Arenti GO2T Outdoor",
-   "brand": "Arenti",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://arenti.com/products/go2t-outdoor-security-camera",
-   "price": "$69.99",
-   "price_read": "2026-12-08",
-   "figures": {
-    "power": "battery 5,200 mAh + solar panel in box",
-    "cold": "14°F",
-    "res": "2K 3 MP"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Botslab W311 Outdoor Pan-Tilt",
-   "brand": "Botslab",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
-   "price": "$79.00",
-   "price_read": "2026-12-08",
-   "figures": {
-    "power": "plug-in or LAN",
-    "cold": "-40°F (store text: -40°C to 60°C)",
-    "res": "4 MP 360° PTZ"
+    "system": "4 cameras, up to 8, 2 TB, built-in screen",
+    "res": "5 MP"
    },
    "tested_by": []
   }
  ],
  "lines": [
   {
-   "id": "outdoor-no-fee-under-100",
+   "id": "outdoor-24-7-under-50",
    "ptype": "numbered",
-   "question": "What's the best outdoor security camera under $100 with no monthly fee?",
+   "shape": "",
+   "question": "What's the best outdoor security camera under $50 that records 24/7?",
    "axes": {
-    "price": "≤100",
-    "fee": "0"
+    "price": "50",
+    "rec247": "continuous",
+    "power": "plug-in"
    },
-   "why": "$100 is the only price Google suggests for outdoor cameras. Consumer Reports defines its no-subscription picks as cameras that save video locally with no plan.",
+   "why": "Under $50 is the lowest budget tier ChatGPT offers, and round-the-clock video at that price means a plug-in camera, since HomeGearLab notes most solar models record only on motion.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20",
-    "https://r.jina.ai/https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880/"
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "https://tapo.com/us/product/tapo-c120-security-camera/v1/specs/",
+    "https://smarthomematrix.com/tapo-camera/",
+    "https://homegearlab.org/best-solar-security-camera"
    ],
-   "asked": "Google suggestions 'best outdoor security camera under $100' and 'best outdoor security camera without subscription'; ChatGPT offered 'Under $100' and 'No monthly fees'.",
+   "asked": "ChatGPT offered 'Under $50' and '24/7 continuous recording'; Google suggests 'best security camera 24 7 recording': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%2024%2F7%20recording%20",
    "hunch": false,
    "top3": [
     {
-     "product": "Reolink Argus Eco Ultra",
-     "why": "4K, solar panel in the box, 21.6 Wh battery, $89.99 on Amazon (typical $129.99)."
+     "product": "TP-Link Tapo C120",
+     "why": "$34.99, 2K, IP66, rated to -13°F, up to 512 GB microSD; Smart Home Matrix credits it with free 24/7 microSD recording"
     },
     {
-     "product": "Tapo C425 KIT",
-     "why": "2K with solar panel, $72.99; TP-Link claims 300 days on 230 s a day."
+     "product": "TP-Link Tapo C320WS",
+     "why": "$41.99, 2K, continuous microSD recording, Wi-Fi or Ethernet"
     },
     {
-     "product": "Tapo C120",
-     "why": "2K wired, IP66, records to microSD, $44.37; needs an outlet."
+     "product": "Arenti O3",
+     "why": "$35.99, 2K, 24/7 recording, but rated only to -4°F and its adapter is not waterproof"
     }
    ],
    "ours": [
-    "reolink-argus-eco-ultra"
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "tp-link-tapo-c320ws",
+    "arenti-o3-outdoor-security-camera"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "No reviewer tested these three side by side, so the order rests on spec and price. Split the page by power source, the first question ChatGPT asks. The Eco Ultra drops from about $130 to $90 here, so re-read Amazon before publishing. Arenti GO2T ($69.99, panel included, 14°F floor) is the partner alternative but has no named review.",
+   "notes": "The C120 needs a record first. TP-Link's advisory lists a login-bypass flaw in the C120 V1, fixed in firmware 1.9.3 Build 260521 (https://www.tp-link.com/us/support/faq/5248/); say to update it. Confirm continuous recording in the C120 manual, since the US spec page does not list recording modes. Check whether the Wyze Cam v4 (Amazon $44.97 today) needs a separately sold outdoor power adapter, which would push it past $50.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
    "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "passed": true,
-    "ours": "reolink-argus-eco-ultra",
+    "ours": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera, tp-link-tapo-c320ws, arenti-o3-outdoor-security-camera",
+    "demand": 0.0,
+    "value": 0.4,
+    "prior": 0.61,
+    "score": 0.122
+   }
+  },
+  {
+   "id": "monitor-no-internet",
+   "ptype": "finder",
+   "order": "O-29",
+   "shape": "",
+   "question": "Which security camera system comes with its own monitor and works without internet?",
+   "axes": {
+    "system": "built-in screen",
+    "internet": "recorder kit"
+   },
+   "why": "A kit with a screen on the recorder shows and stores video with no phone, TV or internet. SecurityCamLab describes recorder kits as a closed system; phone viewing starts only once the recorder goes online.",
+   "sources": [
+    "https://securitycamlab.com/best/best-security-camera-without-wifi/",
+    "https://www.smarthomeperfected.com/security-camera-with-wireless-monitor/",
+    "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor"
+   ],
+   "asked": "'security camera system with monitor' is Google's first suggestion for 'security camera system with': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20with%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OOSSXX 4K dual-lens PoE kit, 10.2-inch monitor",
+     "why": "$359.99 with 4 cameras, 1 TB and four 60 ft cables; wired, so no radio link to drop"
+    },
+    {
+     "product": "Hiseeu 8MP Wi-Fi kit, 10-inch touchscreen",
+     "why": "$279.99 with 4 cameras and 1 TB; cheaper and touch-operated, but wireless"
+    },
+    {
+     "product": "ANRAN 5MP Wi-Fi pan-tilt kit, 10.5-inch monitor",
+     "why": "$319.99 with 4 pan-tilt cameras and the largest drive here, 2 TB"
+    }
+   ],
+   "ours": [
+    "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor",
+    "https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Confirm offline setup and recording in the OOSSXX and ANRAN manuals. OOSSXX also sells a 5 MP Wi-Fi kit with a 10.2-inch screen and 1 TB for $249.99. Cart-test ANRAN's code before stating a lower price. Smart Home Perfected (updated 2026-12-28) compares six such kits but tested none.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor, https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.36,
+    "score": 0.27,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "8-camera-4k-under-500",
+   "ptype": "numbered",
+   "order": "O-29",
+   "shape": "",
+   "question": "What's the best 8-camera 4K security system under $500?",
+   "axes": {
+    "system": "8",
+    "res": "4K",
+    "price": "500"
+   },
+   "why": "Eight cameras fill an 8-channel recorder, and $500 is where the drive decides it: OOSSXX includes 2 TB and cables for $449.99, while ZOSI's C182 with both is $554.99.",
+   "sources": [
+    "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "https://www.zositech.com/products/c180-4k-8ch-security-camera-system-2tb-hdd",
+    "https://www.annke.com/products/h800-8ch-system-with-4-bullet-and-4-turret-cameras"
+   ],
+   "asked": "'8 camera security system 4k' is Google's first suggestion: https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=8%20camera%20security%20system%20 ; ChatGPT offered an 'Under $500' tier",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OOSSXX 4K 8-camera kit, black, 2 TB",
+     "why": "$449.99 with drive and eight 60 ft cables, the only complete 4K kit under $500 among those checked"
+    },
+    {
+     "product": "ZOSI C182 8-camera kit, cables, no drive",
+     "why": "$469.99; publishes bitrate and temperature specs, but needs a drive to record"
+    },
+    {
+     "product": "ZOSI C180 8-camera kit, 2 TB",
+     "why": "$519.99, just over the cap, with the drive included"
+    }
+   ],
+   "ours": [
+    "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "https://www.zositech.com/products/c180-4k-8ch-security-camera-system-2tb-hdd"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "OOSSXX labels the 2 TB option '30-Day Storage'; at ZOSI's 5,120 kbps, eight cameras fill 2 TB in about 4.5 days of nonstop recording. ANNKE's H800 with 8 cameras and 2 TB is $724.99. No independent test of the OOSSXX kit was found; say so.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system, https://www.zositech.com/products/c182-4k-8ch-poe-security-system, https://www.zositech.com/products/c180",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.61,
+    "score": 0.458,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "4-camera-4k-poe-under-500",
+   "ptype": "numbered",
+   "order": "O-29",
+   "shape": "",
+   "question": "What's the best 4-camera 4K wired security system with a hard drive under $500?",
+   "axes": {
+    "system": "4",
+    "res": "4K",
+    "price": "500"
+   },
+   "why": "Four cameras on an 8-channel recorder with a 2 TB drive is the standard kit, per GeniusDwell. Under $500 with the drive included, OOSSXX, ZOSI and ANNKE qualify; Reolink's RLK8-800D4 is $584.99 on Amazon.",
+   "sources": [
+    "https://geniusdwell.com/poe-security-camera-system/",
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "https://oossxx.com/products/4-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "https://www.annke.com/products/h800-8ch-4-cam-system",
+    "https://www.amazon.com/dp/B0811V48LG"
+   ],
+   "asked": "Google suggests 'best 4 camera poe security system' and 'best 4 camera security system wired': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=best%204%20camera%20security%20system%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ZOSI C182 kit, 2 TB, cables",
+     "why": "$369.99, 4K at 20 fps, IP66, rated 14°F to 140°F, full spec sheet, and a sister kit reviewed by MBReviews"
+    },
+    {
+     "product": "OOSSXX 4K 4-camera kit, black, 2 TB",
+     "why": "$299.99 with four 60 ft cables, the lowest complete price, with no independent test found"
+    },
+    {
+     "product": "ANNKE H800, 2 TB",
+     "why": "$462.99, 4K with a 98 ft night range and person and vehicle detection"
+    }
+   ],
+   "ours": [
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "https://oossxx.com/products/4-camera-4k-8megapixels-outdoor-wired-home-security-camera-system"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Compare like with like: ZOSI's $229.99 headline price has no drive and no cables, and OOSSXX's $259.99 has cables but no drive. OOSSXX's 6-camera kit with 2 TB is also $299.99 today, so it is the better buy than its own 4-camera kit. MBReviews found ZOSI's app unreliable for live video.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.zositech.com/products/c182-4k-8ch-poe-security-system, https://oossxx.com/products/4-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.61,
+    "score": 0.458,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "system-under-100",
+   "ptype": "numbered",
+   "order": "O-29",
+   "shape": "",
+   "question": "What's the best security camera system under $100 with no subscription?",
+   "axes": {
+    "system": "2",
+    "price": "100",
+    "fee": "0"
+   },
+   "why": "$100 is the only US price Google suggests for a camera system. It buys two cameras with local storage; Blink's two-camera Outdoor 4 set is $129.99 on Amazon today.",
+   "sources": [
+    "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system",
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "https://arcctvlife.com/products/arcctv-p2-pro-2k-3mp-wifi-ptz-camera-with-360-view-cant-work-with-any-nvr-system-two-package",
+    "https://www.amazon.com/dp/B0DHLSWJXL"
+   ],
+   "asked": "'security camera system under $100' is Google's first suggestion: https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OOSSXX 4 MP solar kit, 2 cameras",
+     "why": "$99.99 with a mini recorder, so it is a real system, and the cameras need no wires"
+    },
+    {
+     "product": "Two TP-Link Tapo C120 cameras",
+     "why": "$69.98 for two 2K plug-in cameras rated to -13°F, each saving to its own microSD card"
+    },
+    {
+     "product": "ARCCTV P2 Pro two-pack",
+     "why": "$69.99 for two 2K pan-tilt cameras listed with 24/7 recording; they cannot join a recorder"
+    }
+   ],
+   "ours": [
+    "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system",
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "https://arcctvlife.com/products/arcctv-p2-pro-2k-3mp-wifi-ptz-camera-with-360-view-cant-work-with-any-nvr-system-two-package"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check what storage comes inside OOSSXX's mini recorder; the box list names none. MicroSD cards are extra for the Tapo pair. Also serves O-74 through the ARCCTV two-pack.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system, https://us.store",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.61,
+    "score": 0.458,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "solar-5ghz",
+   "ptype": "finder",
+   "order": "O-29",
+   "shape": "",
+   "question": "Which solar security camera works on 5 GHz Wi-Fi?",
+   "axes": {
+    "wifi5": "dual-band",
+    "power": "solar"
+   },
+   "why": "HomeGearLab lists popular solar picks such as the eufy S340 and Tapo C425 as 2.4 GHz only, so a shopper on a 5 GHz network has to check the exact model.",
+   "sources": [
+    "https://homegearlab.org/best-solar-security-camera",
+    "https://www.tapo.com/us/product/smart-camera/tapo-c465/",
+    "https://reolink.com/us/product/argus-4-pro/",
+    "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection"
+   ],
+   "asked": "Google suggests 'solar security camera 5ghz' and 'outdoor security camera 5ghz wifi': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%205ghz%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "TP-Link Tapo C465",
+     "why": "$109.99, 4K, both bands, built-in panel, 7,800 mAh, 180 days claimed without sun"
+    },
+    {
+     "product": "Reolink Argus 4 Pro with 6 W panel",
+     "why": "Both bands, 180-degree view, HomeGearLab's best overall solar pick, but dearer"
+    },
+    {
+     "product": "OOSSXX Solar Floodlight Camera",
+     "why": "$49.99, 4 MP, both bands and a floodlight; the cheapest, with only a 2.2 W panel"
+    }
+   ],
+   "ours": [
+    "tp-link-tapo-c465",
+    "reolink-argus-4-pro-with-6-w-solar-panel-amazon",
+    "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Reolink says 5 GHz has shorter range and weakens through brick and stucco (https://reolink.com/blog/outdoor-5ghz-wifi-security-camera/), so say when 2.4 GHz is better. Tapo's C460 Kit ($149.99) is also dual-band. Argus 4 Pro on Amazon is $214.99 today; see pages_to_fix.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "tp-link-tapo-c465, reolink-argus-4-pro-with-6-w-solar-panel-amazon, https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5",
     "demand": 0.0,
     "value": 0.3,
-    "prior": 2.02,
-    "score": 0.303
+    "prior": 0.36,
+    "score": 0.162,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "4k-solar-under-100",
+   "ptype": "numbered",
+   "order": "O-74",
+   "shape": "",
+   "question": "What's the best 4K solar security camera under $100?",
+   "axes": {
+    "res": "4K",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "Outdoor Life advises 3K or more to read plates and faces. Most solar cameras under $100 are 2K; the aosu P1 Max and ARCCTV Q1 Ultra are the two sold as 4K that we found under the cap.",
+   "sources": [
+    "https://www.outdoorlife.com/gear/best-outdoor-security-cameras/",
+    "https://www.aosulife.com/products/solarcam-p1-max",
+    "https://www.bobvila.com/reviews/aosu-solar-camera-review/",
+    "https://arcctvlife.com/products/solarcam-q1-ultra",
+    "https://us.store.tapo.com/products/outdoor-security-camera-tapo-c465"
+   ],
+   "asked": "Google suggests 'solar security camera under $100' (https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=solar%20security%20camera%20under%20) and 'best 4k solar security camera without subscription' (https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=best%204k%20solar%20security%20camera)",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "aosu SolarCam P1 Max",
+     "why": "$99.99, 4K, built-in panel, microSD with no plan; Bob Vila's tester found the panel kept it charged"
+    },
+    {
+     "product": "ARCCTV SolarCam Q1 Ultra",
+     "why": "$82.99, sold as 4K/8MP with motion tracking; no independent test found"
+    },
+    {
+     "product": "TP-Link Tapo C465",
+     "why": "$109.99, just over the cap, 4K with dual-band Wi-Fi and a 180-day claim"
+    }
+   ],
+   "ours": [
+    "https://www.aosulife.com/products/solarcam-p1-max",
+    "https://arcctvlife.com/products/solarcam-q1-ultra",
+    "tp-link-tapo-c465"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Confirm the Q1 Ultra delivers 3840 x 2160 from one sensor before calling it 4K; its store page has no spec text. Amazon lists an ARCCTV 8MP solar camera at $69.99 (B0HH9B11G6), so check whether it is the same model. Check the P1 Max's Wi-Fi band.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-74, explore): inbox 2026-12-29: linked, 0 ARCCTV records (needs_records) Leads: ARCCTV. We hold ARCCTV on Impact (arcctvlife.com) but list none of its products. Look at the cameras that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.aosulife.com/products/solarcam-p1-max, https://arcctvlife.com/products/solarcam-q1-ultra, tp-link-tapo-c465",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 0.61,
+    "score": 0.274,
+    "order": "O-74"
+   }
+  },
+  {
+   "id": "solar-24-7-under-100",
+   "ptype": "numbered",
+   "order": "O-100",
+   "shape": "",
+   "question": "Which solar security camera under $100 can record 24/7?",
+   "axes": {
+    "rec247": "continuous or always-on",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "HomeGearLab says most solar cameras record only on motion. The Gadgeteer measured a 44% daily battery drop on Reolink's 20,000 mAh camera in continuous mode, so an under-$100 model needs its recording mode and battery checked closely.",
+   "sources": [
+    "https://homegearlab.org/best-solar-security-camera",
+    "https://the-gadgeteer.com/2024/10/25/reolink-altas-pt-ultra-4k-wifi-security-camera-review-camera-good-battery-not-so-much/",
+    "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera",
+    "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+    "https://www.aosulife.com/products/solarcam-t2"
+   ],
+   "asked": "Google suggests 'solar security camera 24 7 recording' (https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%2024%2F7%20recording%20) and 'solar security camera under $100'",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANRAN Q10M5",
+     "why": "$89.99; its spec list names 24/7 continuous recording and event recording"
+    },
+    {
+     "product": "ANRAN QV4M5",
+     "why": "$99.99 with always-on AOV recording, two 8,600 mAh batteries and an 8 W panel"
+    },
+    {
+     "product": "aosu SolarCam T2",
+     "why": "$99.99; dual 3K lenses with all-day snapshots, not video"
+    }
+   ],
+   "ours": [
+    "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera",
+    "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+    "https://www.aosulife.com/products/solarcam-t2"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check first, from search leads not opened: Amazon listings reportedly say the Q10M5's 24/7 mode is off by default and drops to events below 20% battery, and ANRAN's QV4M5 page reportedly says it does not support 24/7 continuous recording. If either holds, the page must say so or re-rank. Overlaps our battery-or-plug-in page under $100; link the two.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-100, explore): own-code rule (Barry 12-29): ANRAN holds a working Dealectric-only code (DEALECTRIC, 10%) on 1 records and 1 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANRAN. List the ANRAN products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera, https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera, https://www.aosulife.com/products/solarcam-t2",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.61,
+    "score": 0.458,
+    "order": "O-100"
+   }
+  },
+  {
+   "id": "4g-solar-under-100",
+   "ptype": "numbered",
+   "order": "O-100",
+   "shape": "",
+   "question": "What's the best cellular security camera with a solar panel under $100?",
+   "axes": {
+    "internet": "4G SIM",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "Security.org calls $250 cellular cameras high-end and puts data at $10 to $40 a month, so under $100 the data plan soon costs more than the camera.",
+   "sources": [
+    "https://www.security.org/security-cameras/no-wifi",
+    "https://anran-cctv.com/products/anran-g1-2k-3g-4g-lte-solar-battery-security-camera",
+    "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio",
+    "https://arcctvlife.com/products/cellularcam-g5-max"
+   ],
+   "asked": "Google suggests 'cellular security camera with solar panel' and 'cellular security camera data plans': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=cellular%20security%20camera%20 ; our no-Wi-Fi 4G page is the cluster's most visited",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANRAN G1",
+     "why": "$69.99 with the panel and SIM in the box, pan-tilt, and ANRAN says an AT&T or T-Mobile SIM of your own works"
+    },
+    {
+     "product": "ANRAN G3M3",
+     "why": "$49.99, the cheapest with solar, 2K, SIM built in"
+    },
+    {
+     "product": "ARCCTV CellularCam G5 Max",
+     "why": "$73.99 and the sharpest here at 4 MP, with 360-degree coverage"
+    }
+   ],
+   "ours": [
+    "anran-g1-2k-4g-lte-solar",
+    "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio",
+    "https://arcctvlife.com/products/cellularcam-g5-max"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Lead with first-year cost including data. ANRAN's G1 page lists 3 GB for $19.99 a month. Shoppy Express puts the G3M3 at about $19.90 a month or $199.90 a year with a SIM that cannot be swapped (https://www.shoppy-express.com/technology/anran-g3m3-4g-lte-solar-security-camera-review/), not hands-on. Confirm the G5 Max includes a panel, its battery and its plans. Amazon lists ANRAN 4G solar cameras at $39.99 (B0H82XN6N4, B0F32TSNLW); check the model. Arenti's GO3G is $39.99 but its panel is separate. Also serves O-74.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-100, explore): own-code rule (Barry 12-29): ANRAN holds a working Dealectric-only code (DEALECTRIC, 10%) on 1 records and 1 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANRAN. List the ANRAN products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "anran-g1-2k-4g-lte-solar, https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio, https://arcctvlife.com/products/cellularcam-g5-max",
+    "demand": 0.0,
+    "value": 0.35,
+    "prior": 0.61,
+    "score": 0.32,
+    "order": "O-100"
+   }
+  },
+  {
+   "id": "outdoor-no-fee-under-100",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "What's the best outdoor security camera under $100 with no monthly fee?",
+   "axes": {
+    "price": "100",
+    "fee": "0"
+   },
+   "why": "$100 is the price shoppers type, and cameras that save to microSD need no plan.",
+   "sources": [
+    "https://homegearlab.org/best-wireless-security-camera",
+    "https://us.store.tapo.com/products/4k-pan-tilt-outdoor-security-camera-tapo-c560ws"
+   ],
+   "asked": "Google suggests 'outdoor security camera with no monthly fee': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=outdoor%20security%20camera%20with%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "TP-Link Tapo C560WS",
+     "why": "$94.99, 4K pan-tilt, plug-in, microSD"
+    },
+    {
+     "product": "TP-Link Tapo C425",
+     "why": "$89.99, wire-free 2K, 300 days claimed at 230 seconds a day; HomeGearLab's best value"
+    },
+    {
+     "product": "TP-Link Tapo C120",
+     "why": "$34.99, 2K plug-in, rated to -13°F"
+    }
+   ],
+   "ours": [
+    "tp-link-tapo-c560ws",
+    "tp-link-tapo-c425",
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera"
+   ],
+   "ours_rank": 1,
+   "covered_by": "best-outdoor-security-camera-under-100-no-monthly-fee",
+   "notes": "Consider adding the C120 once it has a record.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
    },
    "status": "built",
+   "page": "best-outdoor-security-camera-under-100-no-monthly-fee",
    "run": "2026-12-14-pf-34",
-   "reason": "left unfinished by 1 run(s), last 2026-12-14-pf-25 (growth/pageflow/runs/2026-12-14-pf-25)",
-   "page": "best-outdoor-security-camera-under-100-no-monthly-fee"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "4g-no-wifi",
    "ptype": "finder",
+   "shape": "",
    "question": "Which outdoor security camera works with no Wi-Fi at all?",
    "axes": {
-    "no_wifi": "4G LTE with SIM"
+    "internet": "4G SIM"
    },
-   "why": "Without Wi-Fi a camera needs a cellular SIM to send alerts and live video. The makers' SIMs cover different carriers (Reolink: AT&T/T-Mobile; eufy S330: AT&T/T-Mobile/Verizon).",
+   "why": "A 4G camera sends alerts and live view over a SIM, so it needs cell coverage and a data plan instead of Wi-Fi.",
    "sources": [
-    "https://www.amazon.com/dp/B0GGZMBSF2",
+    "https://www.security.org/security-cameras/no-wifi",
+    "https://reolink.com/us/product/reolink-go-pt-ultra/",
     "https://www.amazon.com/dp/B0CZ6KW4NP"
    ],
-   "asked": "Google suggestions 'best security cameras without wifi' and 'best outdoor security camera without wifi or internet' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20security%20camera%20without%20wifi); our 4G page drew 5 visits.",
+   "asked": "Google suggests 'security camera without wifi': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20without%20",
    "hunch": false,
    "top3": [
     {
-     "product": "Reolink Go PT Ultra 4G",
-     "why": "4K pan-tilt, SIM and 6 W panel included, $157.49."
-    },
-    {
      "product": "eufy 4G LTE Cam S330",
-     "why": "4K, falls back from Wi-Fi to 4G, SIM for three US carriers, $199.98."
+     "why": "$199.99 on Amazon, 4K, switches between 4G and Wi-Fi"
     },
     {
-     "product": "Arenti GO3G",
-     "why": "2K pan-tilt, SIM included, 10,400 mAh, $36 through our link."
+     "product": "Reolink Go PT Ultra",
+     "why": "4K, 21.6 Wh battery, 6 W panel option, rated to 14°F"
+    },
+    {
+     "product": "ANRAN G1",
+     "why": "$69.99 with solar panel and SIM, 2K"
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0GGZMBSF2",
-    "arenti-go3g-4g-lte-camera"
+    "eufy-4g-lte-cam-s330-amazon",
+    "anran-g1-2k-4g-lte-solar"
    ],
    "ours_rank": 1,
    "covered_by": "best-4g-lte-security-camera-no-wifi",
-   "notes": "Reolink's US store showed no price, so the 15% check for the Go PT Ultra rests on Amazon alone: confirm the maker price before linking. If it fails, Arenti GO3G at rank 3 is the linkable product. Amazon sells two 'Go PT Ultra' listings (B0GGZMBSF2 and B0HHMDVZV2, both $157.49). Botslab's store lists a W314 4G camera at $9.90 next to 'Sold Out - Notify me', so don't use it.",
+   "notes": "Reolink's December SIM prices are $5.39 a month for 1 GB and $8.49 for 2 GB (https://reolink.com/blog/reolink-subscription-cost/); add them if the page quotes data costs.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
    "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-4g-lte-security-camera-no-wifi"
@@ -538,93 +1279,103 @@
   {
    "id": "battery-24-7",
    "ptype": "finder",
+   "shape": "",
    "question": "Which battery-powered security camera can record 24/7?",
    "axes": {
-    "rec247": "24/7 on battery",
+    "rec247": "continuous",
     "power": "battery"
    },
-   "why": "Reolink says its battery cameras 'typically do not support continuous recording due to power limitations' and names only the Altas series, TrackMix LTE Plus and TrackMix LTE Plus 2 as exceptions.",
+   "why": "Reolink claims 96 hours for the Altas PT Ultra; The Gadgeteer's 44% drop in a day points to about two days without sun.",
    "sources": [
-    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/"
+    "https://reolink.com/us/product/altas-pt-ultra/",
+    "https://the-gadgeteer.com/2024/10/25/reolink-altas-pt-ultra-4k-wifi-security-camera-review-camera-good-battery-not-so-much/"
    ],
-   "asked": "Google suggestions 'battery powered security camera 24 7 recording' and 'what security cameras record 24/7' (https://suggestqueries.google.com/complete/search?client=firefox&q=battery%20security%20camera%2024%2F7%20recording); ChatGPT offered '24/7 continuous recording' in 3 of 6 chats.",
+   "asked": "Google suggests 'security camera 24 7 recording wireless': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%2024%2F7%20recording%20",
    "hunch": false,
    "top3": [
     {
-     "product": "Reolink Altas PT Ultra",
-     "why": "On Reolink's 24/7 list; 4K pan-tilt; listing claims about 4 days of 24/7 per charge (20,000 mAh) or 500 days on motion; $197.99."
+     "product": "Reolink Altas PT Ultra with 6 W panel",
+     "why": "20,000 mAh, continuous 4K video, $186.99 on Amazon"
     },
     {
-     "product": "Reolink TrackMix LTE Plus",
-     "why": "On Reolink's 24/7 battery list; 4G."
+     "product": "ANRAN QV4M5",
+     "why": "Always-on AOV recording, two 8,600 mAh batteries, 8 W panel, $99.99"
     },
     {
-     "product": "Reolink TrackMix LTE Plus 2",
-     "why": "On Reolink's 24/7 battery list; 4G."
+     "product": "ANRAN Q10M5",
+     "why": "Continuous mode in its spec list, $89.99"
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0D948YBFH"
+    "reolink-altas-pt-ultra-6w-black-amazon",
+    "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+    "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Only Reolink's list was read. Check eufy and Tapo for any battery model that records 24/7 before calling this Reolink-only. The Altas has four Amazon listings: B0D948YBFH, B0D9W5MVN1 and B0DWJVZ6SX at $197.99, and B0HMWCF4C4 at $219.99. Confirm which one includes the 6 W panel, and get the maker price for the 15% check. TrackMix LTE Plus prices were not read.",
-   "first_seen": "2026-12-08",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.amazon.com/dp/B0D948YBFH",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 1.01,
-    "score": 0.253
+   "covered_by": "battery-powered-security-camera-24-7-recording",
+   "notes": "The ANRAN recording modes need the check described on the solar line.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
    },
    "status": "built",
+   "page": "battery-powered-security-camera-24-7-recording",
    "run": "2026-12-19-pf-16",
-   "reason": "run 2026-12-15 paused by Barry 2026-12-16; research kept in its folder",
-   "page": "battery-powered-security-camera-24-7-recording"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "solar-below-freezing",
    "ptype": "numbered",
+   "shape": "",
    "question": "Which solar security camera keeps recording through winters below 32°F?",
    "axes": {
-    "cold": "32",
-    "power": "battery + solar"
+    "power": "32°F charging floor",
+    "cold": "32"
    },
-   "why": "Reolink's 3/6/12 W panels stop charging below 32°F, so in a freeze the camera runs on its battery alone. The rated floors differ: 14°F for Argus 4 Pro, -4°F for eufy S340.",
+   "why": "Tapo states 32°F to 113°F for charging the C465, so in a freeze the stored charge decides how long a solar camera lasts.",
    "sources": [
-    "https://support.reolink.com/articles/900000593746-Understanding-and-Optimizing-Reolink-Solar-Panel-Efficiency/",
-    "https://www.eufy.com/products/t81701w1",
-    "https://reolink.com/us/product/argus-4-pro/"
+    "https://www.tapo.com/us/product/smart-camera/tapo-c465/",
+    "https://reolink.com/us/product/altas-pt-ultra/"
    ],
-   "asked": "Google suggestions 'best outdoor security camera for cold weather' and 'for canadian winters' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20); 'security camera with solar panel' (https://suggestqueries.google.com/complete/search?client=firefox&q=security%20camera%20with).",
-   "hunch": false,
+   "asked": "Google suggests 'best solar security camera for home' and 'without wifi' but no temperature, so this rests on our own judgement",
+   "hunch": true,
    "top3": [
     {
-     "product": "eufy SoloCam S340",
-     "why": "Rated down to -4°F, the lowest of the solar kits read; 3 months on 300 s a day; $139.99 on Amazon versus $219.99 at eufy."
+     "product": "Reolink Altas PT Ultra with 6 W panel",
+     "why": "Rated to -4°F with 20,000 mAh in reserve"
     },
     {
-     "product": "Reolink Argus Eco Ultra",
-     "why": "Largest battery here (21.6 Wh), panel in the box, $89.99."
+     "product": "TP-Link Tapo C465",
+     "why": "180 days claimed without sun at 300 seconds a day"
     },
     {
-     "product": "Reolink Argus 4 Pro + 6 W panel",
-     "why": "Rated to 14°F; 4K 180°; $179.99."
+     "product": "TP-Link Tapo C425 Kit V2",
+     "why": "Tapo rates the C425 battery for 300 days at 230 seconds a day"
     }
    ],
    "ours": [
-    "https://www.amazon.com/dp/B0CCYP6KFM",
-    "reolink-argus-eco-ultra",
-    "reolink-argus-4-pro-with-6-w-solar-panel-amazon"
+    "reolink-altas-pt-ultra-6w-black-amazon",
+    "tp-link-tapo-c465",
+    "tp-link-tapo-c425-kit-v2"
    ],
    "ours_rank": 1,
    "covered_by": "security-camera-with-solar-panel",
-   "notes": "Our page already takes this angle. Its records cite techtest.org measuring about 1% a day of drain without sun for the Eco Ultra; re-open that before reuse. Re-check that the page's picks still hold now that the S340 is $139.99 on Amazon. Reolink Solar Panel 2S charges to 14°F and could close the gap.",
+   "notes": "",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
    "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /security-camera-with-solar-panel"
@@ -633,297 +1384,932 @@
   {
    "id": "cold-below-zero",
    "ptype": "numbered",
+   "shape": "",
    "question": "What's the best outdoor security camera for cold weather below 0°F?",
    "axes": {
-    "cold": "-4"
+    "cold": "0"
    },
-   "why": "Battery cameras are commonly rated to 14°F (Argus 4 Pro). Cameras rated to -4°F (eufy S340, Arenti O3) or lower are the ones a sub-zero winter allows.",
+   "why": "Reolink's Argus 4 Pro stops at 14°F and its Altas PT Ultra at -4°F, while plug-in models go lower.",
    "sources": [
+    "https://tapo.com/us/product/tapo-c120-security-camera/v1/specs/",
     "https://reolink.com/us/product/argus-4-pro/",
-    "https://r.jina.ai/https://arenti.com/products/o3-outdoor-security-camera",
-    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311"
+    "https://reolink.com/us/product/altas-pt-ultra/"
    ],
-   "asked": "Google suggestions 'best outdoor security camera for cold weather canada' and 'for canadian winters' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20).",
-   "hunch": false,
+   "asked": "Our cold-weather page has drawn a visit since 2026-12-11; no search suggestion was found",
+   "hunch": true,
    "top3": [
     {
      "product": "Botslab W311",
-     "why": "Plug-in 4 MP 360° PTZ with no battery to freeze; store text rates it -40°C to 60°C; $79."
+     "why": "-40°F in its store description, plug-in, 4 MP pan-tilt"
     },
     {
-     "product": "eufy SoloCam S340",
-     "why": "Battery + solar rated to -4°F; $139.99."
+     "product": "TP-Link Tapo C120",
+     "why": "-13°F in its US spec table, $34.99"
     },
     {
      "product": "Arenti O3",
-     "why": "Plug-in 2K rated -4°F to 122°F, records 24/7; $35.99."
+     "why": "-4°F, $35.99"
     }
    ],
    "ours": [
-    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
-    "https://www.amazon.com/dp/B0CCYP6KFM",
-    "https://arenti.com/products/o3-outdoor-security-camera"
+    "botslab-w311-outdoor-pan-tilt-camera",
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "arenti-o3-outdoor-security-camera"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "This ranking uses only the makers' ratings; no named reviewer has tested any of these in the cold. Confirm the W311's -40°C on its spec table or manual: it was read only in the store's search text. The page should explain why wired cameras survive colder than lithium battery ones.",
-   "first_seen": "2026-12-08",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": true,
-    "ours": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311, https://www.amazon.com/dp/B0CCYP6KFM, https://arenti.com/products/o3-outdoor-security-camera",
-    "demand": 0.0,
-    "value": 0.5,
-    "prior": 2.02,
-    "score": 0.505
+   "covered_by": "best-outdoor-security-camera-cold-weather-below-0f",
+   "notes": "The W311's quick-spec table gives no temperature, so its -40°F rests on store text.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
    },
    "status": "built",
+   "page": "best-outdoor-security-camera-cold-weather-below-0f",
    "run": "2026-12-11-pf-03",
-   "page": "best-outdoor-security-camera-cold-weather-below-0f"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "through-window",
    "ptype": "finder",
+   "shape": "",
    "question": "Which security camera can record outside through a window without glare at night?",
-   "axes": {
-    "window": "no IR on the outward lens"
-   },
-   "why": "Infrared reflects off glass ('IR reflects off multi-pane glass, causing glare', eufy). Window cameras drop IR on the outward lens and use color night view from ambient light.",
+   "axes": {},
+   "why": "Infrared light reflects off glass at night. The Botslab W101's outward lens has no infrared LEDs and uses ambient light, per its record.",
    "sources": [
-    "https://www.eufy.com/products/t8404121",
-    "https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/",
-    "https://gizmodo.com/anker-eufy-window-camera-e10-review-2000831179"
+    "https://www.botslab.com/products/botslab-w101-2-5k-dual-lens-window-security-camera"
    ],
-   "asked": "Google suggestions 'security camera through window glare' and 'best security camera through window' (https://suggestqueries.google.com/complete/search?client=firefox&q=security%20camera%20through%20window).",
-   "hunch": false,
+   "asked": "Carried over from the 2026-12-08 map; no new evidence found this time",
+   "hunch": true,
    "top3": [
     {
      "product": "Botslab W101",
-     "why": "Outward 2.5K F1.0 lens with no IR plus an inward IR lens. smartzone.de found the anti-reflection worked on dirty or wet panes. $54.94 through our link."
-    },
-    {
-     "product": "eufy Window Camera E10",
-     "why": "2.5K, no IR, anti-reflection stickers, 24/7 recording. Gizmodo: 3.5/5, nights 'a lot muddier', reflections on dual-pane windows. $59.99 on Amazon."
+     "why": "$51.99, 2.5K on both lenses, no infrared on the outward lens"
     }
    ],
    "ours": [
-    "botslab-w101-window-camera",
-    "https://www.amazon.com/dp/B0HL942FSW"
+    "botslab-w101-window-camera"
+   ],
+   "ours_rank": 1,
+   "covered_by": "security-camera-through-window-without-night-glare",
+   "notes": "Only the W101 was re-checked today; second and third places were not re-ranked.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "built",
+   "page": "security-camera-through-window-without-night-glare",
+   "run": "2026-12-14-pf-12",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "product-tapo-c120",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a $35 plug-in 2K camera good enough for outdoor security?",
+   "axes": {
+    "price": "50",
+    "res": "2K",
+    "cold": "-13"
+   },
+   "why": "It leads the under-$50 line: 2K, IP66 and a -13°F rating for $34.99.",
+   "sources": [
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "https://tapo.com/us/product/tapo-c120-security-camera/v1/specs/",
+    "https://www.tp-link.com/us/support/faq/5248/"
+   ],
+   "asked": "ChatGPT named this camera as its budget pick in our saved chats",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "TP-Link Tapo C120",
+     "why": "First on outdoor-24-7-under-50"
+    }
+   ],
+   "ours": [
+    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "Near-tie; W101 ranks first because it has the second lens, costs less through our link and is on a program. Confirm whether the W101 records 24/7: smartzone lists '24/7 Aufzeichnungen möglich' but also says it never records automatically. Both cameras need outside light at night. No third window camera was researched.",
-   "first_seen": "2026-12-08",
+   "notes": "State the firmware fix for CVE-2026-15315. Same price on Amazon today ($34.99, B0CH45HPZT).",
+   "product": {
+    "brand": "TP-Link Tapo",
+    "name": "Tapo C120 2K QHD Indoor/Outdoor Security Camera",
+    "url": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "variant": "Default",
+    "price": "$34.99",
+    "program": "impact:tapo"
+   },
+   "first_seen": "2026-12-30",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "passed": true,
-    "ours": "botslab-w101-window-camera, https://www.amazon.com/dp/B0HL942FSW",
-    "demand": 0.0,
-    "value": 0.7,
-    "prior": 1.01,
-    "score": 0.353
-   },
-   "status": "built",
-   "run": "2026-12-14-pf-12",
-   "page": "security-camera-through-window-without-night-glare"
-  },
-  {
-   "id": "outdoor-24-7-under-50",
-   "ptype": "numbered",
-   "question": "What's the best outdoor security camera under $50 that records 24/7?",
-   "axes": {
-    "price": "≤50",
-    "rec247": "yes",
-    "power": "plug-in"
-   },
-   "why": "$50 is ChatGPT's lowest budget tier. Only plug-in cameras record 24/7 at this price; battery cameras record on motion only (Reolink).",
-   "sources": [
-    "https://support.reolink.com/articles/900000502203-Can-Reolink-Battery-Powered-Cameras-Support-Continuous-Recording/",
-    "https://r.jina.ai/https://arenti.com/products/o3-outdoor-security-camera"
-   ],
-   "asked": "ChatGPT offered 'Under $50' and '24/7 continuous recording' in its budget and recording questions; Google suggests 'best home security camera for 24 hour recording' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20wireless%20security%20camera%20under%20).",
-   "hunch": true,
-   "top3": [
-    {
-     "product": "Tapo C120",
-     "why": "2K, IP66, microSD, 107,990 Amazon ratings, $44.37."
-    },
-    {
-     "product": "Arenti O3",
-     "why": "2K 4 MP, IP65, 24/7 per Arenti FAQ, -4°F floor, $35.99."
-    }
-   ],
-   "ours": [
-    "https://arenti.com/products/o3-outdoor-security-camera"
-   ],
-   "ours_rank": 2,
-   "covered_by": "",
-   "notes": "Marked hunch: the pairing of under $50 and 24/7 is ours, though each is asked separately. TP-Link's US page shows no price, so the C120's Amazon link can't pass the 15% check yet. Botslab C203 ($49) has not been read for specs. No named test of the O3.",
-   "first_seen": "2026-12-08",
-   "gate": {
-    "date": "2026-12-08",
-    "passed": false,
-    "failed": "demand",
-    "reason": "a hunch, and no search suggestion completes the question"
+    "ours": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
+    "demand": null,
+    "value": 0.3,
+    "prior": 0.17,
+    "score": 0.051
    }
   },
   {
-   "id": "product-botslab-w311",
+   "id": "product-oossxx-4k-8cam",
    "ptype": "product",
-   "question": "Is a wired pan-tilt outdoor camera rated to -40° worth it for cold winters?",
+   "order": "O-29",
+   "shape": "",
+   "question": "Is an 8-camera 4K wired security system for $450 any good?",
    "axes": {
-    "cold": "-40",
-    "power": "plug-in"
+    "system": "8",
+    "res": "4K",
+    "price": "500"
    },
-   "why": "Botslab W311 tops the below-0°F line on its rated floor (-40°C store text) and has no record yet.",
+   "why": "It is the only 8-camera 4K kit we found under $500 with both the drive and the cables.",
    "sources": [
-    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311"
+    "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system"
    ],
-   "asked": "Google suggestion 'best outdoor security camera for cold weather canada' (https://suggestqueries.google.com/complete/search?client=firefox&q=best%20outdoor%20security%20camera%20under%20).",
-   "hunch": true,
+   "asked": "'8 camera security system 4k': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=8%20camera%20security%20system%20",
+   "hunch": false,
    "top3": [
     {
-     "product": "Botslab W311",
-     "why": "-40°C to 60°C rated, 4 MP 360° PTZ, IP66, 2.4 GHz or LAN, microSD to 256 GB, $79."
+     "product": "OOSSXX 4K 8-camera kit",
+     "why": "First on 8-camera-4k-under-500"
     }
    ],
    "ours": [
-    "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311"
+    "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "Verify the temperature rating on the spec table, and the variant and price in the cart.",
+   "notes": "Correct the store's 30-day storage label with the bitrate arithmetic.",
    "product": {
-    "brand": "Botslab",
-    "name": "W311 Wireless Outdoor Camera",
-    "url": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
-    "variant": "Default",
-    "price": "$79.00",
-    "program": "awin:botslab"
+    "brand": "OOSSXX",
+    "name": "Black 4K 8MP 8-Camera PoE Security Camera System",
+    "url": "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "variant": "2TB Hard Drive",
+    "price": "$449.99",
+    "program": "impact:oossxx"
    },
-   "first_seen": "2026-12-08",
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "passed": true,
-    "ours": "https://www.botslab.com/products/botslab-outdoor-pan-tilt-camera-w311",
+    "ours": "https://oossxx.com/products/8-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
     "demand": null,
-    "value": 0.7,
-    "prior": 0.56,
-    "score": 0.274
-   },
-   "status": "failed:gates",
-   "run": "2026-12-15-pf-08",
-   "reason": "product botslab-w311-outdoor-pan-tilt-camera already exists"
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.255,
+    "order": "O-29"
+   }
   },
   {
-   "id": "product-arenti-o3",
+   "id": "product-oossxx-4k-6cam",
    "ptype": "product",
-   "question": "Is a $36 plug-in outdoor camera that records 24/7 good enough?",
+   "order": "O-29",
+   "shape": "",
+   "question": "Is a 6-camera 4K security system with a hard drive for $300 worth buying?",
    "axes": {
-    "price": "≤50",
-    "rec247": "yes",
-    "cold": "-4"
+    "system": "6",
+    "res": "4K"
    },
-   "why": "Arenti O3 places second on the under-$50 24/7 line and has no record yet.",
+   "why": "With 2 TB and six cables it is $299.99, against $469.99 for ZOSI's C182 with the same contents.",
    "sources": [
-    "https://r.jina.ai/https://arenti.com/products/o3-outdoor-security-camera"
+    "https://oossxx.com/products/6-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system"
    ],
-   "asked": "ChatGPT budget choice 'Under $50' and '24/7 continuous recording'.",
+   "asked": "O-29 asks for OOSSXX recorder kits; no search suggestion for six cameras was found",
    "hunch": true,
    "top3": [
     {
-     "product": "Arenti O3",
-     "why": "2K 4 MP, plug-in, 24/7, IP65, -4°F to 122°F, 2.4 GHz only, $35.99 (store: 'Only 59 left')."
+     "product": "OOSSXX 4K 6-camera kit",
+     "why": "$299.99 with 2 TB and cables, the lowest price found for six 4K cameras"
     }
    ],
    "ours": [
-    "https://arenti.com/products/o3-outdoor-security-camera"
+    "https://oossxx.com/products/6-camera-4k-8megapixels-outdoor-wired-home-security-camera-system"
    ],
    "ours_rank": 1,
    "covered_by": "",
-   "notes": "Check that awin10 applies in the cart. The 3 m cable 'cannot be extended'.",
+   "notes": "Same price as OOSSXX's 4-camera kit today, which may be a pricing slip or a sale; re-read before publishing.",
    "product": {
-    "brand": "Arenti",
-    "name": "O3 Outdoor Security Camera",
-    "url": "https://arenti.com/products/o3-outdoor-security-camera",
-    "variant": "Default",
-    "price": "$35.99",
-    "program": "awin:arenti"
+    "brand": "OOSSXX",
+    "name": "Black 4K 8MP 6-Camera PoE Security Camera System",
+    "url": "https://oossxx.com/products/6-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
+    "variant": "2TB Hard Drive",
+    "price": "$299.99",
+    "program": "impact:oossxx"
    },
-   "first_seen": "2026-12-08",
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
    "gate": {
-    "date": "2026-12-08",
+    "date": "2026-12-30",
     "passed": true,
-    "ours": "https://arenti.com/products/o3-outdoor-security-camera",
+    "ours": "https://oossxx.com/products/6-camera-4k-8megapixels-outdoor-wired-home-security-camera-system",
     "demand": null,
-    "value": 0.42,
-    "prior": 0.56,
-    "score": 0.165
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.178,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "product-oossxx-monitor-kit",
+   "ptype": "product",
+   "order": "O-29",
+   "shape": "",
+   "question": "Is a wired 4K camera system with a built-in 10-inch screen worth $360?",
+   "axes": {
+    "system": "built-in screen",
+    "res": "4K"
    },
-   "status": "failed:gates",
-   "run": "2026-12-19-pf-28",
-   "reason": "product arenti-o3-outdoor-security-camera already exists"
+   "why": "It leads the monitor line because the screen, drive, cameras and cables come together and the link is wired.",
+   "sources": [
+    "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor"
+   ],
+   "asked": "'wired security camera system with monitor': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20with%20monitor%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OOSSXX 4K dual-lens kit with monitor",
+     "why": "First on monitor-no-internet"
+    }
+   ],
+   "ours": [
+    "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Find the resolution of each lens; the page gives one 4K figure for a two-lens camera.",
+   "product": {
+    "brand": "OOSSXX",
+    "name": "4K 8MP 4-Camera Dual Lens PTZ PoE System with 10.2-inch Monitor and 1TB HDD",
+    "url": "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor",
+    "variant": "Default",
+    "price": "$359.99",
+    "program": "impact:oossxx"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://oossxx.com/products/oossxx-4k-8mp-4-camera-dual-lens-ptz-poe-system-10-2-monitor",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.255,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "product-oossxx-solar-2cam",
+   "ptype": "product",
+   "order": "O-29",
+   "shape": "",
+   "question": "Is a $100 two-camera solar security system with a recorder any good?",
+   "axes": {
+    "system": "2",
+    "price": "100",
+    "power": "solar"
+   },
+   "why": "It is the only kit we found at $100 that includes a recorder.",
+   "sources": [
+    "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system"
+   ],
+   "asked": "'security camera system under $100': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OOSSXX 4 MP solar kit, 2 cameras",
+     "why": "First on system-under-100"
+    }
+   ],
+   "ours": [
+    "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The 3-camera set is $159.99 and the 4-camera set $199.99. Check the included storage.",
+   "product": {
+    "brand": "OOSSXX",
+    "name": "4MP Solar Powered Security Camera System with 4-channel wireless recorder",
+    "url": "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system",
+    "variant": "2-Cam System",
+    "price": "$99.99",
+    "program": "impact:oossxx"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://oossxx.com/products/100-wire-free-wireless-solar-cameras-2-way-audio-2-antennas-enhance-battery-outdoor-wireless-security-camera-system-wifi-battery-video-surveillance-system",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.255,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "product-oossxx-solar-floodlight",
+   "ptype": "product",
+   "order": "O-29",
+   "shape": "",
+   "question": "Is a $50 solar floodlight camera that works on 5 GHz Wi-Fi worth it?",
+   "axes": {
+    "wifi5": "dual-band",
+    "power": "solar",
+    "price": "50"
+   },
+   "why": "It is the cheapest dual-band solar camera we found, with a floodlight and siren built in.",
+   "sources": [
+    "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection"
+   ],
+   "asked": "'outdoor security camera with floodlight': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=outdoor%20security%20camera%20with%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "OOSSXX Solar Floodlight Camera",
+     "why": "Third on solar-5ghz"
+    }
+   ],
+   "ours": [
+    "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "Find battery capacity and lumens; the store page gives neither.",
+   "product": {
+    "brand": "OOSSXX",
+    "name": "Solar Floodlight Security Camera 4MP",
+    "url": "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection",
+    "variant": "Default",
+    "price": "$49.99",
+    "program": "impact:oossxx"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-29, explore): inbox 2026-12-26: OOSSXX linked with 0 records (pipeline stage needs_records) Leads: OOSSXX. We hold OOSSXX's Impact link (oossxx.com, 10%) but list none of its products. Look at the PoE and Wi-Fi camera systems with a recorder that its store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://oossxx.com/products/4mp-solar-powered-camera-with-spotlight-outdoor-wireless-security-lighting-2-5k-color-night-vision-2-4-5ghz-wifi-battery-powered-pir-ai-detection",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.153,
+    "order": "O-29"
+   }
+  },
+  {
+   "id": "product-arcctv-q1-ultra",
+   "ptype": "product",
+   "order": "O-74",
+   "shape": "",
+   "question": "Is an $83 4K solar camera with motion tracking any good?",
+   "axes": {
+    "res": "4K",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "It is the cheaper of the two cameras we found sold as 4K solar under $100.",
+   "sources": [
+    "https://arcctvlife.com/products/solarcam-q1-ultra"
+   ],
+   "asked": "'arcctv solar security camera' and 'arcctv cameras review': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=arcctv%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ARCCTV SolarCam Q1 Ultra",
+     "why": "Second on 4k-solar-under-100"
+    }
+   ],
+   "ours": [
+    "https://arcctvlife.com/products/solarcam-q1-ultra"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Needs a spec sheet before a record: the store page has no text.",
+   "product": {
+    "brand": "ARCCTV",
+    "name": "SolarCam Q1 Ultra 4K/8MP",
+    "url": "https://arcctvlife.com/products/solarcam-q1-ultra",
+    "variant": "1 Pack",
+    "price": "$82.99",
+    "program": "impact:arcctv"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-74, explore): inbox 2026-12-29: linked, 0 ARCCTV records (needs_records) Leads: ARCCTV. We hold ARCCTV on Impact (arcctvlife.com) but list none of its products. Look at the cameras that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://arcctvlife.com/products/solarcam-q1-ultra",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.204,
+    "order": "O-74"
+   }
+  },
+  {
+   "id": "product-arcctv-g5-max",
+   "ptype": "product",
+   "order": "O-74",
+   "shape": "",
+   "question": "Is a $74 4 MP cellular security camera any good?",
+   "axes": {
+    "internet": "4G SIM",
+    "price": "100"
+   },
+   "why": "At 4 MP it is the sharpest cellular camera we found from a partner store under $100.",
+   "sources": [
+    "https://arcctvlife.com/products/cellularcam-g5-max"
+   ],
+   "asked": "'cellular security camera reviews': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=cellular%20security%20camera%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ARCCTV CellularCam G5 Max",
+     "why": "Third on 4g-solar-under-100"
+    }
+   ],
+   "ours": [
+    "https://arcctvlife.com/products/cellularcam-g5-max"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "Source the carriers, data plans, battery and panel first.",
+   "product": {
+    "brand": "ARCCTV",
+    "name": "CellularCam G5 Max 2K/4MP",
+    "url": "https://arcctvlife.com/products/cellularcam-g5-max",
+    "variant": "1-Pack",
+    "price": "$73.99",
+    "program": "impact:arcctv"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-74, explore): inbox 2026-12-29: linked, 0 ARCCTV records (needs_records) Leads: ARCCTV. We hold ARCCTV on Impact (arcctvlife.com) but list none of its products. Look at the cameras that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://arcctvlife.com/products/cellularcam-g5-max",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.153,
+    "order": "O-74"
+   }
+  },
+  {
+   "id": "product-arcctv-p2-pro-2pack",
+   "ptype": "product",
+   "order": "O-74",
+   "shape": "",
+   "question": "Are two plug-in pan-tilt security cameras for $70 worth it?",
+   "axes": {
+    "price": "100",
+    "rec247": "24/7"
+   },
+   "why": "Two 2K pan-tilt cameras listed with 24/7 recording cost $69.99 together.",
+   "sources": [
+    "https://arcctvlife.com/products/arcctv-p2-pro-2k-3mp-wifi-ptz-camera-with-360-view-cant-work-with-any-nvr-system-two-package"
+   ],
+   "asked": "'security camera system under $100': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ARCCTV P2 Pro two-pack",
+     "why": "Third on system-under-100"
+    }
+   ],
+   "ours": [
+    "https://arcctvlife.com/products/arcctv-p2-pro-2k-3mp-wifi-ptz-camera-with-360-view-cant-work-with-any-nvr-system-two-package"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "The store says it cannot join a recorder.",
+   "product": {
+    "brand": "ARCCTV",
+    "name": "P2 Pro 2K 3MP WiFi PTZ Camera, Two Package",
+    "url": "https://arcctvlife.com/products/arcctv-p2-pro-2k-3mp-wifi-ptz-camera-with-360-view-cant-work-with-any-nvr-system-two-package",
+    "variant": "Two Package",
+    "price": "$69.99",
+    "program": "impact:arcctv"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-74, explore): inbox 2026-12-29: linked, 0 ARCCTV records (needs_records) Leads: ARCCTV. We hold ARCCTV on Impact (arcctvlife.com) but list none of its products. Look at the cameras that store sells in the US now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://arcctvlife.com/products/arcctv-p2-pro-2k-3mp-wifi-ptz-camera-with-360-view-cant-work-with-any-nvr-system-two-package",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.17,
+    "score": 0.153,
+    "order": "O-74"
+   }
+  },
+  {
+   "id": "product-anran-q10m5",
+   "ptype": "product",
+   "order": "O-100",
+   "shape": "",
+   "question": "Can a $90 solar camera with two lenses really record 24/7?",
+   "axes": {
+    "rec247": "continuous",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "Its maker lists 24/7 continuous recording, which HomeGearLab says most solar cameras lack.",
+   "sources": [
+    "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera",
+    "https://homegearlab.org/best-solar-security-camera"
+   ],
+   "asked": "'solar security camera 24 7 recording': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%2024%2F7%20recording%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANRAN Q10M5",
+     "why": "First on solar-24-7-under-100"
+    }
+   ],
+   "ours": [
+    "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Name the 5 MP and 3 MP sensors separately. Cart-test the code on this product.",
+   "product": {
+    "brand": "ANRAN",
+    "name": "Q10M5 Dual-lens Solar Security Camera",
+    "url": "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera",
+    "variant": "1 Pack",
+    "price": "$89.99",
+    "program": "impact:anran"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-100, explore): own-code rule (Barry 12-29): ANRAN holds a working Dealectric-only code (DEALECTRIC, 10%) on 1 records and 1 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANRAN. List the ANRAN products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://anran-cctv.com/products/anran-q10m5-dual-lens-solar-security-camera",
+    "demand": null,
+    "value": 0.35,
+    "prior": 0.17,
+    "score": 0.178,
+    "order": "O-100"
+   }
+  },
+  {
+   "id": "product-anran-qv4m5",
+   "ptype": "product",
+   "order": "O-100",
+   "shape": "",
+   "question": "Is a $100 always-on solar camera with an 8 W panel worth it?",
+   "axes": {
+    "rec247": "AOV",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "It pairs always-on recording with two 8,600 mAh batteries and an 8 W panel.",
+   "sources": [
+    "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+    "https://anran-cctv.com/blogs/buyers-guide/what-is-aov-recording-in-security-cameras-a-complete-guide-to-always-on-video"
+   ],
+   "asked": "'solar security camera under $100': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=solar%20security%20camera%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANRAN QV4M5",
+     "why": "Second on solar-24-7-under-100"
+    }
+   ],
+   "ours": [
+    "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Settle what AOV records; ANRAN's guide gives no frame rate.",
+   "product": {
+    "brand": "ANRAN",
+    "name": "QV4M5 AOV 5MP Solar Battery Camera",
+    "url": "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+    "variant": "1 Pack",
+    "price": "$99.99",
+    "program": "impact:anran"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-100, explore): own-code rule (Barry 12-29): ANRAN holds a working Dealectric-only code (DEALECTRIC, 10%) on 1 records and 1 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANRAN. List the ANRAN products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://anran-cctv.com/products/anran-qv4m5-aov-5mp-solar-battery-camera",
+    "demand": null,
+    "value": 0.35,
+    "prior": 0.17,
+    "score": 0.143,
+    "order": "O-100"
+   }
+  },
+  {
+   "id": "product-anran-g3m3",
+   "ptype": "product",
+   "order": "O-100",
+   "shape": "",
+   "question": "Is a $50 cellular solar security camera worth it once you pay for data?",
+   "axes": {
+    "internet": "4G SIM",
+    "price": "50"
+   },
+   "why": "It is the cheapest partner-store camera we found with both 4G and solar power, and its data can cost more than the camera within months.",
+   "sources": [
+    "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio",
+    "https://www.shoppy-express.com/technology/anran-g3m3-4g-lte-solar-security-camera-review/"
+   ],
+   "asked": "'cellular security camera data plans': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=cellular%20security%20camera%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANRAN G3M3",
+     "why": "Second on 4g-solar-under-100"
+    }
+   ],
+   "ours": [
+    "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Get the current plan price from ANRAN and compare Amazon's $39.99 listings.",
+   "product": {
+    "brand": "ANRAN",
+    "name": "2K 4G Solar Outdoor Camera G3M3",
+    "url": "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio",
+    "variant": "US",
+    "price": "$49.99",
+    "program": "impact:anran"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-100, explore): own-code rule (Barry 12-29): ANRAN holds a working Dealectric-only code (DEALECTRIC, 10%) on 1 records and 1 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANRAN. List the ANRAN products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://anran-cctv.com/products/anran-2k-4g-solar-outdoor-camera-with-sim-card-two-way-audio",
+    "demand": null,
+    "value": 0.35,
+    "prior": 0.17,
+    "score": 0.143,
+    "order": "O-100"
+   }
+  },
+  {
+   "id": "product-anran-monitor-kit",
+   "ptype": "product",
+   "order": "O-100",
+   "shape": "",
+   "question": "Is a wireless pan-tilt camera system with a 10-inch monitor and 2 TB drive worth $320?",
+   "axes": {
+    "system": "built-in screen"
+   },
+   "why": "It has the largest drive of the three monitor kits we ranked, plus pan-tilt cameras.",
+   "sources": [
+    "https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd"
+   ],
+   "asked": "'wireless security camera system with monitor': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=security%20camera%20system%20with%20monitor%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ANRAN 5MP Wi-Fi kit with monitor",
+     "why": "Third on monitor-no-internet"
+    }
+   ],
+   "ours": [
+    "https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd"
+   ],
+   "ours_rank": 3,
+   "covered_by": "",
+   "notes": "The page says both '4 Channel NVR' and 'connect 8 cameras maximum'; settle which.",
+   "product": {
+    "brand": "ANRAN",
+    "name": "5MP Wifi PTZ Camera Kit with 10.5inch Monitor NVR 2TB HDD",
+    "url": "https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd",
+    "variant": "4Cams-2TB HDD",
+    "price": "$319.99",
+    "program": "impact:anran"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-100, explore): own-code rule (Barry 12-29): ANRAN holds a working Dealectric-only code (DEALECTRIC, 10%) on 1 records and 1 comparison pages, 0 orders in 28 days, and no coverage order yet. Leads: ANRAN. List the ANRAN products its US store sells now that we do not, one record per version a shopper searches by name, and build the lines where one honestly places in the top three. The code DEALECTRIC is cart-tested by the store check; state the price after it only where the record carries the code.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://anran-cctv.com/products/anran-5mp-wifi-ptz-kit-8ch-nvr-2tb-hdd",
+    "demand": null,
+    "value": 0.35,
+    "prior": 0.17,
+    "score": 0.107,
+    "order": "O-100"
+   }
+  },
+  {
+   "id": "product-aosu-p1-max",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a $100 4K solar camera with a built-in panel any good?",
+   "axes": {
+    "res": "4K",
+    "power": "solar",
+    "price": "100"
+   },
+   "why": "It leads the 4K solar line under $100 and has a named hands-on review.",
+   "sources": [
+    "https://www.aosulife.com/products/solarcam-p1-max",
+    "https://www.bobvila.com/reviews/aosu-solar-camera-review/"
+   ],
+   "asked": "'best 4k solar security camera without subscription': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=best%204k%20solar%20security%20camera",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "aosu SolarCam P1 Max",
+     "why": "First on 4k-solar-under-100"
+    }
+   ],
+   "ours": [
+    "https://www.aosulife.com/products/solarcam-p1-max"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Bob Vila says the panel needs about two hours of direct sun a day and the camera can be unscrewed if within reach.",
+   "product": {
+    "brand": "aosu",
+    "name": "SolarCam P1 Max",
+    "url": "https://www.aosulife.com/products/solarcam-p1-max",
+    "variant": "Default",
+    "price": "$99.99",
+    "program": "awin:aosu"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.aosulife.com/products/solarcam-p1-max",
+    "demand": null,
+    "value": 0.39,
+    "prior": 0.17,
+    "score": 0.066
+   }
+  },
+  {
+   "id": "product-zosi-c182",
+   "ptype": "product",
+   "shape": "",
+   "question": "Is a $370 4-camera 4K wired system with a 2 TB drive worth it?",
+   "axes": {
+    "system": "4",
+    "res": "4K",
+    "price": "500"
+   },
+   "why": "It leads the 4-camera line: a full spec sheet, drive and cables for $369.99.",
+   "sources": [
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "https://au.zositech.com/blogs/product-specifications/c182-poe-security-camera-specifcations"
+   ],
+   "asked": "'best 4 camera poe security system': https://suggestqueries.google.com/complete/search?client=firefox&gl=us&hl=en&q=best%204%20camera%20security%20system%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "ZOSI C182 4-camera kit",
+     "why": "First on 4-camera-4k-poe-under-500"
+    }
+   ],
+   "ours": [
+    "https://www.zositech.com/products/c182-4k-8ch-poe-security-system"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The spec sheet read is on ZOSI's Australian site; confirm it for the US kit.",
+   "product": {
+    "brand": "ZOSI",
+    "name": "C182 4K 8CH PoE Security Camera System",
+    "url": "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "variant": "Includes cables / Includes 2TB HDD / 4",
+    "price": "$369.99",
+    "program": "awin:zosi"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.zositech.com/products/c182-4k-8ch-poe-security-system",
+    "demand": null,
+    "value": 0.3,
+    "prior": 0.17,
+    "score": 0.051
+   }
   }
  ],
  "news": [
   {
-   "date": "2026-11-08",
-   "what": "eufy Window Camera E10 ($79.99 at eufy, $59.99 on Amazon 2026-12-08) reviewed by Gizmodo: 3.5/5, muddy nights, reflections on dual-pane windows.",
-   "source": "https://gizmodo.com/anker-eufy-window-camera-e10-review-2000831179",
-   "effect": "through-window: first strong rival to Botslab W101"
+   "date": "2026-12-07",
+   "what": "eufy's blog (updated this date, not seen in the 12-08 map) says the eufyCam S3 Pro, its add-on camera and its HomeBase kits are gone from eufy's US store; it points to the eufyCam S4, E40 and SoloCam E50.",
+   "source": "https://www.eufy.com/blogs/security-camera/eufycam-s3-pro-discontinued",
+   "effect": "ChatGPT's premium whole-house pick is no longer sold by its maker in the US; affects kit lines."
   },
   {
-   "date": "2026-10-22",
-   "what": "smartzone.de hands-on test of Botslab W101: glass reflections handled; color night view needs ambient light.",
-   "source": "https://www.smartzone.de/botslab-w101-im-test-2-in-1-fensterkamera-mit-nachtsicht-und-24-7-aufnahme/",
-   "effect": "through-window"
+   "date": "2026-12-16",
+   "what": "Residential Systems reports Reolink will show a new solar Argus outdoor camera, a new indoor camera and Home Hub 2 at CES, January 6-9, 2027, with no prices or dates.",
+   "source": "https://www.residentialsystems.com/technology/security/reolink-to-debut-new-indoor-and-outdoor-cameras-at-ces-2027",
+   "effect": "Could change the solar lines; recheck after January 9."
   },
   {
-   "date": "2026-11-30",
-   "what": "T3 roundup: Reolink OMVI X16 PoE (24 MP triple-lens) on sale in the US; eufy Tracklight Cam S1, Tapo C825, Ring Rover Cam launched.",
-   "source": "https://www.t3.com/home-living/smart-home/smart-home-launches-november-2026",
-   "effect": "none of our lines (PoE flagship and indoor models)"
+   "date": "2026-12-19",
+   "what": "TP-Link Systems' corporate parent is now called Arqorem; Tapo cameras keep their name.",
+   "source": "https://businessmodelanalyst.com/tp-link-arqorem-name-change-fcc-router-ban/",
+   "effect": "No line changes; explains the name if shoppers ask."
   },
   {
-   "date": "2026-12-08",
-   "what": "Reolink Argus Eco Ultra 1-Cam with panel $89.99 on Amazon (typical $129.99); eufy S340 $139.99 on Amazon versus $219.99 at eufy.",
-   "source": "https://www.amazon.com/dp/B0CFL6Z141",
-   "effect": "outdoor-no-fee-under-100, solar-below-freezing"
+   "date": "2026-12-21",
+   "what": "Reolink's cost guide lists December SIM plans at $5.39 a month for 1 GB, $8.49 for 2 GB and $17.59 for 5 GB.",
+   "source": "https://reolink.com/blog/reolink-subscription-cost/",
+   "effect": "Internet axis: sets a low data cost to compare ANRAN's $19.99 for 3 GB against."
   },
   {
-   "date": "2026-12-08",
-   "what": "AnywhereCam Trapper Edition page: 'Pre-Order', 'Eagle 4G is out of stock', 'Estimated ship date is February 25th'; refurbished Standard $409.",
-   "source": "https://r.jina.ai/https://anywhere.cam/products/eagle-4g-trapper-edition",
-   "effect": "hog-trap page ship date"
+   "date": "2026-12-26",
+   "what": "HomeGearLab rechecked prices: Argus 4 Pro with Solar Panel 2 at $169.99 on Reolink's US page, Tapo C425 at $89.99.",
+   "source": "https://homegearlab.org/best-wireless-security-camera",
+   "effect": "Puts Amazon's $214.99 Argus 4 Pro well above the maker's price."
+  },
+  {
+   "date": "2026-11-20",
+   "what": "TP-Link updated its advisory: the C120 V1 has a login-bypass flaw (CVE-2026-15315), fixed in firmware 1.9.3 Build 260521. Older than 12-08 but missing from the last map.",
+   "source": "https://www.tp-link.com/us/support/faq/5248/",
+   "effect": "The top pick on the under-$50 line needs a firmware note."
   }
  ],
  "pages_to_fix": [
   {
-   "page": "hog-trap-camera-with-remote-trigger",
-   "why": "Our record says the Trapper Edition ships Dec 21, 2026. The store now says Eagle 4G is out of stock with an estimated ship date of February 25, and also shows 'Back Order. Ships in 2 weeks'."
+   "page": "best-outdoor-security-camera-cold-weather-below-0f",
+   "why": "Check the Tapo C120: its US spec table rates it to -13°F and it is $34.99 today, lower than the Arenti O3's -4°F at $35.99."
   },
   {
-   "page": "best-4g-lte-security-camera-no-wifi",
-   "why": "Check that the Go PT Ultra link points to a current listing: Amazon now sells 'Updated Ver.' listings B0GGZMBSF2 and B0HHMDVZV2 at $157.49. eufy S330 is $199.98."
+   "page": "300-day-battery-life-or-plug-in-camera-busy-driveway",
+   "why": "Its plug-in half is capped at $40, where the $34.99 Tapo C120 now competes with the Arenti O3."
+  },
+  {
+   "page": "outdoor-security-camera-under-100-24-7-battery-or-plug-in",
+   "why": "ANRAN now sells solar cameras at $89.99 and $99.99 marketed for 24/7 or always-on recording; the answer should address them."
+  },
+  {
+   "page": "argus-eco-ultra-6w-solar-recharge-time",
+   "why": "Hours of sun to refill one battery with a 6 W panel is not a figure we found buyers choosing by: no search suggestion or reviewer line, and no visits. Fold it into the solar panel page."
+  },
+  {
+   "page": "security-camera-with-solar-panel",
+   "why": "If it links our Argus 4 Pro Amazon record, that listing is $214.99 today against $169.99 on Reolink's US page per HomeGearLab on 12-26, about 26% higher and past the 15% limit."
+  },
+  {
+   "page": "hog-trap-camera-with-remote-trigger",
+   "why": "AnywhereCam's store shows the Trapper Edition from $409.00 today while our record says $457.00 for the Standard; check the variant and price."
   }
  ],
  "unsourced": [
-  "Reolink US store prices for Argus 4 Pro, Argus Eco Ultra, Go PT Ultra and Altas PT Ultra: reolink.com product pages showed no price (direct and proxy). Needed for the 15% Amazon check.",
-  "Tapo C120 US maker price: tapo.com shows only 'Buy Now'.",
-  "Wirecutter, Tom's Guide, PCMag, CNET and RTINGS outdoor-camera guides: blocked, 403 or 404, so their picks and thresholds were not read.",
-  "Tapo C425 KIT operating temperature and panel wattage: not on the tapo.com page.",
-  "Whether the Botslab W101 records 24/7, and its Wi-Fi band: smartzone.de contradicts itself.",
-  "Botslab W314 4G real price and stock: page shows $9.90 next to 'Sold Out'.",
-  "Battery cameras from brands other than Reolink that record 24/7.",
-  "Prices for Arlo Pro 6, Blink Outdoor 4, Ring Outdoor Cam and Wyze Cam v4.",
-  "A named reviewer's cold-weather runtime test for any camera (opened during this session)."
+  "Independent tests of any OOSSXX or ARCCTV product, or of the ANRAN Q10M5, QV4M5 and G3M3: searched by model, found only listings and pages with no measurements.",
+  "Exact recording modes of the ANRAN Q10M5 and QV4M5: ANRAN's product page and Amazon refused the page reader, and the store tool returned only partial text; search summaries conflict on the QV4M5.",
+  "ARCCTV G5 Max battery, panel, carriers and data plans, and Q1 Ultra sensor resolution and Wi-Fi band (O-74): the store text omits them. The remaining ARCCTV indoor, solar and kit models were not made lines because no top-three place could be shown.",
+  "Battery capacity and lumens of the OOSSXX floodlight camera, and an OOSSXX statement that its recorder works offline (O-29).",
+  "ANRAN's other models (Q1 Max, Q3 Max, Q4 Max, Q7, C3, C5, P3 and the solar kits, O-100): on sale, but none could be shown in a top three.",
+  "Reolink's own store prices: its store refused the page reader, so Reolink prices are Amazon's or HomeGearLab's.",
+  "An Amazon listing confirmed as the Reolink Go PT Ultra: two Reolink 4K 4G listings appear ($188.99 and $229.99) without a model name in the title.",
+  "Consumer Reports, Wirecutter, PCMag, The Verge and CNN Underscored guides could not be opened, and Tom's Guide returned only menus, so none is cited.",
+  "A cellular data plan under $10 a month beyond Reolink's own SIM: EIOTCLUB's 24 GB for 360 days is $139.99, so that line was dropped.",
+  "The earlier product lines for the Botslab W311 and Arenti O3 are dropped because both now have records."
  ],
  "_meta": {
-  "model": "claude-opus-5-5",
+  "model": "claude-opus-5-6",
+  "engine": "claude",
   "effort": "high",
-  "turns": 76,
-  "cost_usd_list": 2.4077398
+  "turns": 249,
+  "cost_usd_list": 6.188775099999999
  },
- "built": "2026-12-08",
- "name": "home security cameras"
+ "built": "2026-12-30",
+ "name": "home security cameras",
+ "programs": [
+  "amazon:us",
+  "awin:anywherecam",
+  "awin:aosu",
+  "awin:arenti",
+  "awin:botslab",
+  "awin:enabot",
+  "awin:kawa",
+  "awin:zosi",
+  "cj:switchbot",
+  "impact:anran",
+  "impact:arcctv",
+  "impact:oossxx",
+  "impact:tapo"
+ ]
 }
