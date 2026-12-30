@@ -117,10 +117,24 @@ def list_contacts(prefix: str = "") -> dict:
         return {"error": str(e)}
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        _t = str(Path(__file__).resolve().parents[1] / "tools")
+        if _t not in sys.path:
+            sys.path.append(_t)
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def read(to: str) -> dict:
     try:
         with _Session() as S:
-            return _open(S, to)
+            p = _open(S, to)
+            _rec("impact-threads", {"to": to, "page": p})   # recording (private): the thread as read
+            return p
     except RuntimeError as e:
         return {"error": str(e)}
 
@@ -154,6 +168,8 @@ def send(to: str, body: str, brand: str, kind: str, dry_run: bool = False) -> di
                 return p
             if dry_run:
                 return {"dry_run": True, "contact": p["contact"], "messages": parts, "thread_before": p.get("thread", "")[-300:]}
+            # recording (private): the thread as it stood and the message, before the first part is sent
+            _rec("impact-out", {"to": to, "brand": brand, "kind": kind, "body": body, "thread_before": p.get("thread", "")})
             for part in parts:
                 S.ev('const ta=all("textarea").filter(vis).find(t=>/Write a message/.test(t.placeholder)); ta.focus(); return "{}"')
                 S.t.call("Input.insertText", text=part)
