@@ -277,10 +277,23 @@ def sweep_health(today: str) -> str:
 AMAZON_STORE = ""   # what the last amazon_read did to D1 amazon_daily, for the update's sources line
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        _t = str(Path(__file__).resolve().parents[1] / "tools")
+        if _t not in sys.path:
+            sys.path.append(_t)
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def amazon_read() -> tuple[dict | None, str | None]:
     try:
         import amzsales
         r, err = amzsales.read()
+        _rec("amazon-read", {"read": r, "error": err})   # recording: Amazon's answer as read, before it is written to D1 below
         if r:   # keep D1 amazon_daily current for the sales dashboard (2026-11-30)
             global AMAZON_STORE
             serr = amzsales.store(r) and amzsales.store(r)   # one retry
