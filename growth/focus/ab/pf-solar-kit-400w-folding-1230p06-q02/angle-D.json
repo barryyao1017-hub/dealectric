@@ -1,0 +1,197 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states how many watts each folding 400 W panel loses to a power station's solar amp limit: ALLPOWERS' SP037 V6.0 makes its 400 W at 30.5 V and 13.11 A, so a station capped at 10 A (BLUETTI AC180) can take at most about 305 W from it, while EcoFlow's original 41 V, 9.8 A panel fits under the same cap at its full rating.",
+ "standout": 2,
+ "standout_why": "Compared with the pages I could open. thisWATT (cited) lists Voc, Isc and operating current, and warns that the Renogy blanket's 13.1 A Isc exceeds the RIVER 3 Plus's 13 A limit. It gives no watts lost at an amp cap and no voltage-band step. homepowerup (cited) says only that a 400 W panel on a 300 W input charges at 300 W, and gives no amp figures. reaload tabulates Vmp and Imp but uses them for cold-weather over-voltage; its only current clamp is the 2-pin XT60 cable at 8 A. wattversus covers volts only. SolarReviews makes no statement about amps. The EcoFlow lightweight manual says the station may limit input when parallel panels exceed its current limit, with no station figures. ChatGPT's answer says amperage matters but gives no number. Scored 2, not 3, because thisWATT already has the general amp check. Not compared: The Verge (fetch blocked), Consumer Reports (HTTP 403), Renogy's product page (HTTP 429), Renogy's review blog (body truncated) and Renogy's G1 datasheet (PDF text unreadable).",
+ "decides": "It splits the pick by the station's solar amp limit. On an input of about 13 A or more, such as the EcoFlow DELTA 3 at 15 A, the SP037's full 400 W rating fits, and its 36.5 V Voc leaves the most room under a 60 V ceiling of the panels compared here. That supports the SP037 as the value pick there. On a 10 A input such as the BLUETTI AC180, a panel working near 40 V or higher wins: EcoFlow's original 400 W (41 V, 9.8 A) can pass about 95 W more than the SP037. On stations that cut current at low voltage, the SP037 sits close to the line: Anker's C1000 Gen 2 publishes 14.5 A from 29 V but 8.2 A up to 28 V. The page should tell the shopper to read the station's amp limit before choosing. It should also drop the old SP037 figures (45.3 V Voc, 37.4 V Vmp), which would hide this limit.",
+ "candidates": [
+  "ALLPOWERS SP037 V6.0 400W",
+  "EcoFlow 400W Portable (original)",
+  "EcoFlow 400W Lightweight (EF-FOLD-400-LW)",
+  "Renogy 400W Lightweight Suitcase G2",
+  "Renogy 400W N-Type Blanket",
+  "Anker SOLIX PS400",
+  "JJNSOLAR 400W Portable"
+ ],
+ "findings": [
+  {
+   "product": "ALLPOWERS SP037 V6.0",
+   "label": "Working and open-circuit figures",
+   "value": "Vmp 30.5 V, Imp 13.11 A, Voc 36.5 V, Isc 14.42 A",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037 400W Solar Panel)",
+   "read": "2026-12-30",
+   "note": "Maker's US store text, read with storecheck. 30.5 x 13.11 = 400 W. The page also says to check the station's solar-input voltage and current limits before connecting multiple panels. The panel's own page was read only through storecheck, which returns 30.5 V but no spec table."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0",
+   "label": "Weight and water rating",
+   "value": "13.8 kg (30.42 lb), IP66",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037 400W Solar Panel)",
+   "read": "2026-12-30",
+   "note": "Maker's figures. Folded size 93.5 x 60 x 6 cm."
+  },
+  {
+   "product": "ALLPOWERS SP037",
+   "label": "Store price",
+   "value": "$339.00",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "storecheck, shown as available. The job's record lists it as a pre-order shipping Dec 31, 2026; I did not confirm the date on the page."
+  },
+  {
+   "product": "BLUETTI AC180",
+   "label": "Solar input limits",
+   "value": "12-60 V, 10 A max, 500 W max",
+   "source": "https://www.manualslib.com/manual/3270655/Bluetti-Ac180.html",
+   "source_title": "Bluetti AC180 Portable Power Station Manual",
+   "read": "2026-12-30",
+   "note": "BLUETTI's manual text on ManualsLib: 'Input Current: 10A Max.'"
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 on BLUETTI AC180",
+   "label": "Most it can deliver through a 10 A input",
+   "value": "about 305 W",
+   "source": "https://www.manualslib.com/manual/3270655/Bluetti-Ac180.html",
+   "source_title": "Bluetti AC180 Portable Power Station Manual",
+   "read": "2026-12-30",
+   "note": "Our arithmetic, not a measurement: 30.5 V (ALLPOWERS) x 10 A (BLUETTI). About 95 W of the 400 W rating cannot get in, before heat, sun angle and cable losses."
+  },
+  {
+   "product": "BLUETTI AC180",
+   "label": "What happens above 10 A",
+   "value": "The controller limits current to 10 A",
+   "source": "https://powerstationlab.com/best-solar-panels-for-bluetti-ac180/",
+   "source_title": "Best Solar Panels for BLUETTI AC180 (2026 Guide)",
+   "read": "2026-12-30",
+   "note": "PowerStationLab: 'The MPPT controller will automatically limit excess current to 10A.' Third-party statement, not BLUETTI's."
+  },
+  {
+   "product": "EcoFlow 400W Portable (original)",
+   "label": "Working and open-circuit figures",
+   "value": "Vmp 41 V, Imp 9.8 A, Voc 48 V, Isc 11 A",
+   "source": "https://wattversus.com/reviews/ecoflow-400w-portable-solar-panel",
+   "source_title": "EcoFlow 400W Portable Solar Panel Review, Watt Versus",
+   "read": "2026-12-30",
+   "note": "Manufacturer ratings as listed by Watt Versus; thisWATT gives the same four figures from EcoFlow's Canadian table. 41 x 9.8 = 402 W, so its working current fits under a 10 A cap. Its 11 A Isc is above 10 A, and BLUETTI's manual text does not say whether its limit applies to Isc or working current."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight (EF-FOLD-400-LW)",
+   "label": "Working and open-circuit figures",
+   "value": "Vmp 34.5 V, Imp 11.7 A, Voc 39.3 V, Isc 12.2 A (STC)",
+   "source": "https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel User Manual",
+   "read": "2026-12-30",
+   "note": "At a 10 A cap: 34.5 x 10 = about 345 W (our arithmetic). Voc coefficient -0.25%/°C, weight 22.49 lb. EcoFlow's US store lists it at $699 and unavailable (storecheck, 2026-12-30)."
+  },
+  {
+   "product": "Renogy 400W Lightweight Suitcase G2",
+   "label": "Working figures of the G2 version",
+   "value": "Vmp 33.7 V, Imp 11.87 A, 24.7 lb",
+   "source": "https://stationarena.com/solar-panels/renogy-400w-lightweight-solar-suitcase-rsp400lsc-g2",
+   "source_title": "Renogy 400W Mono N-Type Lightweight Portable Solar Suitcase (RSP400LSC-G2)",
+   "read": "2026-12-30",
+   "note": "Third-party database. At a 10 A cap: about 337 W (our arithmetic). It still prints 47.2 V Voc, which is the older version's figure. The 40 V, 10 A, 47.2 V, 30.2 lb set quoted by ChatGPT and thisWATT may not describe the G2. Check Renogy's page before printing any G2 figure."
+  },
+  {
+   "product": "Renogy 400W Lightweight Suitcase",
+   "label": "Version, price and stock",
+   "value": "400W (G2), $495.99, out of stock, restocking in early January",
+   "source": "https://www.renogy.com/products/400w-lightweight-portable-solar-suitcase",
+   "source_title": "220/400W Lightweight Portable Solar Panel Suitcase",
+   "read": "2026-12-30",
+   "note": "storecheck variant list: every 400 W variant is named G2 and unavailable. The description still says 13.7 kg and asks for a station input above 48 V."
+  },
+  {
+   "product": "Renogy 400W N-Type Blanket",
+   "label": "Working and open-circuit figures",
+   "value": "33.6 V, 11.9 A working; Voc 39.2 V, Isc 13.1 A",
+   "source": "https://thiswatt.com/guides/best-400w-portable-solar-panels",
+   "source_title": "Best 400 Watt Portable Solar Panels for Power Stations, thisWATT",
+   "read": "2026-12-30",
+   "note": "At a 10 A cap: about 336 W (our arithmetic). Renogy's store lists the 400 W at $469.99, out of stock, restocking in early January (storecheck, 2026-12-30)."
+  },
+  {
+   "product": "Anker SOLIX PS400",
+   "label": "Working and open-circuit figures",
+   "value": "48 V, 8.33 A working; Voc 57.6 V, Isc 8.75 A",
+   "source": "https://service.ankersolix.com/product-description/a085g00000GjEP0AAN",
+   "source_title": "Anker SOLIX PS400 Portable Solar Panel",
+   "read": "2026-12-30",
+   "note": "Anker's service page. It fits under a 10 A cap at full rating, but its 57.6 V Voc leaves 2.4 V under a 60 V ceiling. The page does not say which PS400 generation it covers; thisWATT quotes 48 V / 8.33 A for the bifacial one."
+  },
+  {
+   "product": "EcoFlow DELTA 3",
+   "label": "Solar input limits",
+   "value": "11-60 V, 15 A, 500 W max; total Isc within 15 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Portable Power Station User Manual",
+   "read": "2026-12-30",
+   "note": "One SP037 V6.0 fits: 13.11 A working, 14.42 A Isc, 36.5 V Voc. Two do not: 73 V in series, 28.84 A Isc in parallel."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Solar input steps down at low voltage",
+   "value": "11-28 V at 8.2 A; 29-60 V at 14.5 A (600 W max)",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2",
+   "read": "2026-12-30",
+   "note": "Maker's page. The low band tops out at 28 x 8.2 = about 230 W (our arithmetic). The SP037's 30.5 V is only 1.5 V above the 29 V line. This is the band's ceiling, not a measured result; a tracker may hold the panel above 29 V and lose less."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Solar input steps down at low voltage",
+   "value": "11-30 V up to 8.2 A; above 30 V up to 20 A; advanced mode moves the line to 16 V",
+   "source": "https://ryzzun.com/bluetti-elite-200-v2-solar-charging/",
+   "source_title": "BLUETTI Elite 200 V2 Solar Charging: Panels & Limits",
+   "read": "2026-12-30",
+   "note": "Ryzzun attributes this to BLUETTI's user manual. I could not open the manual itself (the PDF was too large to fetch). In the default setting the SP037's 30.5 V is half a volt above the line, so the page should mention the app's advanced mode."
+  },
+  {
+   "product": "general",
+   "label": "Why heat matters here",
+   "value": "The hotter the cell, the lower the panel's voltage",
+   "source": "https://courses.ems.psu.edu/ae868/node/878",
+   "source_title": "Temperature and PV Performance Optimization, Penn State AE 868",
+   "read": "2026-12-30",
+   "note": "Formula given: V = V_STC + coefficient x (T_cell - 25 °C). Illustration only: with EcoFlow's -0.25%/°C Voc coefficient as a stand-in, 30.5 V falls to 29 V at a cell temperature of about 45 °C. ALLPOWERS' own coefficient was not found, so do not print that temperature as an SP037 spec."
+  },
+  {
+   "product": "general",
+   "label": "Maker's own words on the amp limit",
+   "value": "Two 400 W panels in parallel can exceed the station's input current limit, a '1+1=1 scenario'",
+   "source": "https://www.manualslib.com/manual/2608488/Ecoflow-400w.html?page=8",
+   "source_title": "EcoFlow 400W Solar Panel manual, FAQ",
+   "read": "2026-12-30",
+   "note": "EcoFlow says parallel is not recommended unless the station has a high input current limit."
+  },
+  {
+   "product": "JJNSOLAR 400W Portable",
+   "label": "Store price",
+   "value": "$499.00",
+   "source": "https://jjnsolar.com/products/400w-portable-solar-panel-lightweight-solar-suitcase-jjn",
+   "source_title": "400W Portable Solar Panel",
+   "read": "2026-12-30",
+   "note": "storecheck, available. No working voltage or current could be read, so its fit on a 10 A input cannot be stated."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR 400W Portable Vmp, Imp, Voc, Isc and weight: the maker's page returned HTTP 429 on every try, including a last retry after a longer wait, and storecheck text has no electrical figures. A search result showed 44.88 V Voc on reseller pages I did not open.",
+  "Renogy 400W Suitcase G2 Voc and Isc from Renogy: the product page returned HTTP 429 on every try, including the last retry. Search results showed 40.10 V and 12.30 A for the G2; not opened, so not reported as findings.",
+  "ALLPOWERS SP037 temperature coefficients: a search across the store, manual copies and reviews showed none, and the panel's own page returned HTTP 429 on every try.",
+  "ALLPOWERS P1800 solar amp limit from ALLPOWERS: storecheck text for two P1800 kits does not state it. The job's record says 13 A, which would pass about 396 W from the SP037 (30.5 x 13).",
+  "Jackery Explorer 1000 v2 per-port solar limit: search results showed 10.5 A and 200 W on one port, 21 A and 400 W on two, from Jackery's FAQ and manual. The parts I could read did not show the figures. Worth a manual check, since one port would halve any 400 W panel.",
+  "BLUETTI's own statement that the AC180 drops to about 8 A below 30 V: only a Slickdeals user comment says so, and BLUETTI's forum threads did not load.",
+  "FOSSiBOT SP400 Pro Vmp, Imp, Voc and Isc: the maker's page returned HTTP 429 and storecheck text has no electrical figures. The panel alone is $549 and out of stock (storecheck, 2026-12-30).",
+  "A named reviewer's measurement of an SP037 V6.0 on a 10 A input: none found. The 305 W figure is arithmetic from the two makers' numbers."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 4,
+  "cost_usd_list": 5.182607700000002
+ }
+}

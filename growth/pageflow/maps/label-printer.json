@@ -1,0 +1,2110 @@
+{
+ "cluster": "label-printer",
+ "summary": "Shoppers first split by job: 4 x 6 shipping labels (direct thermal, sorted by price tier, connection and resolution) or small product, pantry, bottle and cable labels (sorted by label width and whether the print survives water and handling). Price tiers shoppers type are under $100 for a 4 x 6 printer and under $25, $30 or $50 for a small label maker; after that Wi-Fi/AirPrint, 300 dpi, a battery, two-color printing and heat-shrink support each cut the field to a few models. In the last 60 days two December hands-on reviews covered the NIIMBOT M2 thermal transfer printer (one of them paid), and on 2026-12-30 Brother's US store showed the new QL-1110NWB out of stock.",
+ "axes": [
+  {
+   "id": "width",
+   "label": "widest label it prints",
+   "kind": "number",
+   "unit": "in",
+   "rank": 1,
+   "why": "Width decides whether a printer can do the job at all: PopSci says printers that handle 4 x 6 cover USPS, UPS and FedEx and smaller sizes generally will not work for shipping; printers.wiki rules the DYMO 550 out of shipping for its 2.2-inch limit.",
+   "sources": [
+    "https://www.popsci.com/reviews/best-label-printers/",
+    "https://printers.wiki/label-printers/"
+   ],
+   "breakpoints": [
+    {
+     "value": "4",
+     "why": "Takes 4 x 6 shipping labels for USPS, UPS and FedEx.",
+     "source": "https://www.popsci.com/reviews/best-label-printers/"
+    },
+    {
+     "value": "3",
+     "why": "Room for ingredient lists and care instructions, but not 4 x 6 shipping labels.",
+     "source": "https://phomemo.com/products/m220-label-maker"
+    },
+    {
+     "value": "2",
+     "why": "The usual limit of pocket Bluetooth label printers (20-50 mm rolls).",
+     "source": "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease"
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "label": "price of the printer",
+   "kind": "price",
+   "unit": "$",
+   "rank": 2,
+   "why": "ChatGPT brought up budget in 6 of 6 broad chats (under $100, under $150), and Google completes the category with 'under $100'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20thermal%20label%20printer",
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=label%20maker%20under%20"
+   ],
+   "breakpoints": [
+    {
+     "value": "100",
+     "why": "'best thermal label printer under $100' is a Google suggestion; Bluetooth 203 dpi 4 x 6 printers sit below it.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20thermal%20label%20printer"
+    },
+    {
+     "value": "150",
+     "why": "ChatGPT offers 'under $150' as a tier; three 300 dpi 4-inch printers now cost less than that. The source is one of them.",
+     "source": "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer"
+    },
+    {
+     "value": "25",
+     "why": "'label maker under $25' is the first suggestion for small label makers.",
+     "source": "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=label%20maker%20under%20"
+    }
+   ]
+  },
+  {
+   "id": "connection",
+   "label": "how it connects (USB, Bluetooth, Wi-Fi, AirPrint)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 3,
+   "why": "Raised in 6 of 6 ChatGPT chats. Shopify's guide separates USB for a fixed desk from Wi-Fi or Bluetooth for mobile printing and warns to check that Bluetooth is used for printing, not only setup.",
+   "sources": [
+    "https://www.shopify.com/blog/best-thermal-label-printers"
+   ],
+   "breakpoints": [
+    {
+     "value": "AirPrint",
+     "why": "Prints from iPhone, iPad and Mac over Wi-Fi with no driver.",
+     "source": "https://munbyn.com/products/airprint-thermal-printer-941ap"
+    },
+    {
+     "value": "Bluetooth",
+     "why": "Phone printing through the maker's app; computer support differs by model, and some makers limit Macs to USB.",
+     "source": "https://jadens.com/products/thermal-shipping-label-printer-468bt"
+    }
+   ]
+  },
+  {
+   "id": "method",
+   "label": "direct thermal or thermal transfer (does the print last)",
+   "kind": "feature",
+   "unit": "",
+   "rank": 4,
+   "why": "Zebra says direct thermal is extremely sensitive to heat and light, while a thermal transfer image cannot be rubbed off. Jim Reddy at gagadget wiped both with alcohol: the thermal transfer label was unmarked, the direct thermal one turned gray and streaky.",
+   "sources": [
+    "https://www.zebra.com/us/en/resource-library/faq/printing/difference-between-direct-thermal-and-thermal-transfer-printing.html",
+    "https://gagadget.com/en/738285-niimbot-m2-label-maker-review/"
+   ],
+   "breakpoints": [
+    {
+     "value": "thermal transfer",
+     "why": "Needed for labels that meet water, grease, alcohol or long storage.",
+     "source": "https://gagadget.com/en/738285-niimbot-m2-label-maker-review/"
+    }
+   ]
+  },
+  {
+   "id": "dpi",
+   "label": "print sharpness",
+   "kind": "number",
+   "unit": "dpi",
+   "rank": 5,
+   "why": "Shopify's guide says 203 dpi suits most shipping and product barcodes and 300 dpi suits small text, dense barcodes and fine graphics. TechRadar's Jim Hill asked for 300 dpi after testing the 203 dpi MUNBYN 403B.",
+   "sources": [
+    "https://www.shopify.com/blog/best-thermal-label-printers",
+    "https://www.techradar.com/pro/munbyn-realwriter-403b-thermal-printer-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "203",
+     "why": "Enough for shipping labels; smallest barcode bar is 5 mil on Zebra's ZT231.",
+     "source": "https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide/r-2x1-specifications/r-zt2x1-print-specifications.html"
+    },
+    {
+     "value": "300",
+     "why": "Smallest barcode bar drops to 3.3 mil on the same Zebra printer, so small codes and text hold up.",
+     "source": "https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide/r-2x1-specifications/r-zt2x1-print-specifications.html"
+    }
+   ]
+  },
+  {
+   "id": "labelcost",
+   "label": "what each label costs and whether other brands work",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "LabelPick checked 28 printers that take 4 x 6 labels: 21 take any direct thermal label, the DYMO 5XL refuses rolls without its chip, and Brother's QL-1100 family needs DK-format rolls.",
+   "sources": [
+    "https://labelpick.com/label-lock/"
+   ],
+   "breakpoints": [
+    {
+     "value": "any-brand labels",
+     "why": "At 50 labels a week LabelPick puts a year at $74.36-$156 on open printers, $193.70 on DYMO and $624 on Brother's own rolls.",
+     "source": "https://labelpick.com/label-lock/"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "label": "runs on a battery",
+   "kind": "feature",
+   "unit": "",
+   "rank": 7,
+   "why": "Most 4 x 6 printers need an outlet. Google completes 'battery powered 4x6 label printer', and ChatGPT names a rechargeable battery as a reason to pick a model.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=battery%20powered%20label%20printer"
+   ],
+   "breakpoints": [
+    {
+     "value": "battery",
+     "why": "Prints 4 x 6 labels without plugging in.",
+     "source": "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer"
+    }
+   ]
+  },
+  {
+   "id": "color",
+   "label": "prints a second color",
+   "kind": "feature",
+   "unit": "",
+   "rank": 8,
+   "why": "'two color thermal label printer' and 'color label printer 4x6' are Google suggestions. TechRadar found the color comes from dye in the paper, one extra color per roll.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=two%20color%20label%20printer",
+    "https://www.techradar.com/pro/munbyn-realwriter-405b-thermal-printer-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "black plus red or blue",
+     "why": "Works only on the maker's two-color rolls.",
+     "source": "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder"
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "label": "prints on heat-shrink tubing",
+   "kind": "feature",
+   "unit": "",
+   "rank": 9,
+   "why": "'heat shrink label maker for wires' is a Google suggestion, and Practical Guide Hub tells electricians to confirm heat-shrink support before buying.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=heat%20shrink%20label%20maker",
+    "https://practicalguidehub.com/best-label-maker-for-electricians/"
+   ],
+   "breakpoints": [
+    {
+     "value": "heat-shrink",
+     "why": "Only some handheld label makers feed tubing.",
+     "source": "https://homegearhq.com/best-heat-shrink-label-makers/"
+    }
+   ]
+  },
+  {
+   "id": "bin",
+   "label": "holds the label roll inside",
+   "kind": "number",
+   "unit": "labels",
+   "rank": 10,
+   "why": "TechRadar jammed the MUNBYN 403B through careless loading and recommends a roll holder; ChatGPT lists built-in label storage as an extra for a packing station.",
+   "sources": [
+    "https://www.techradar.com/pro/munbyn-realwriter-403b-thermal-printer-review"
+   ],
+   "breakpoints": [
+    {
+     "value": "350",
+     "why": "MUNBYN's internal roll limit on the RW411B.",
+     "source": "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer"
+    },
+    {
+     "value": "500",
+     "why": "A full 500-label roll sits inside the printer.",
+     "source": "https://phomemo.com/products/d520-bt-bluetooth-shipping-label-printer"
+    }
+   ]
+  }
+ ],
+ "rules": "Direct thermal darkens the label itself and fades with heat, light and rubbing; thermal transfer melts a ribbon onto it and lasts. Both are sold as inkless, and 'waterproof' on a direct thermal roll describes the paper, not the print. Label width and printable width differ: quote both. 'Bluetooth' may mean phones only, so state iPhone, Android, Windows and Mac separately, from the maker's current page. AirPrint needs Wi-Fi and is not the same as Wi-Fi printing through an app. Two-color printing means one extra color from special paper, never full color. Makers' speeds are maximums and often conflict between a page, FAQ and manual; count them only when a reviewer timed the printer. Label lifespans of 8-10 years and printhead lives of 970,000 labels are maker claims. Count price as the printer plus labels: a NIIMBOT B4 roll is $8.99 for 50 labels, far above fan-fold stock. NIIMBOT's store repeats one model under many use-case listings, so compare model names. Store and Amazon prices can differ widely for the same MUNBYN or MakeID printer; read both the same day.",
+ "field": [
+  {
+   "product": "MUNBYN RW403B",
+   "brand": "MUNBYN",
+   "ours": "munbyn-rw403b",
+   "link": "program",
+   "url": "https://munbyn.com/products/munbyn-rw403b-bluetooth-thermal-label-printer",
+   "price": "$79.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "4 x 6",
+    "dpi": "203",
+    "connection": "Bluetooth, USB",
+    "method": "direct thermal"
+   },
+   "tested_by": [
+    "TechRadar, Jim Hill: no misprints or jams, 4 x 6 barcodes scanned, setup under ten minutes, https://www.techradar.com/pro/munbyn-realwriter-403b-thermal-printer-review"
+   ]
+  },
+  {
+   "product": "MUNBYN RW130B",
+   "brand": "MUNBYN",
+   "ours": "munbyn-rw130b",
+   "link": "program",
+   "url": "https://munbyn.com/products/bluetooth-thermal-label-printer-p130b",
+   "price": "$79.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1.57-4.3 in",
+    "dpi": "203",
+    "connection": "Bluetooth, USB",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MUNBYN RW941BP",
+   "brand": "MUNBYN",
+   "ours": "munbyn-rw941bp",
+   "link": "program",
+   "url": "https://munbyn.com/products/bluetooth-thermal-label-printer-p941b",
+   "price": "$149.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1.57-4.3 in",
+    "dpi": "300",
+    "connection": "Bluetooth (phones), USB (Windows, Mac)",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MUNBYN RW941AP",
+   "brand": "MUNBYN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://munbyn.com/products/airprint-thermal-printer-941ap",
+   "price": "$199.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "4 x 6",
+    "connection": "Wi-Fi, AirPrint",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MUNBYN RW401AP",
+   "brand": "MUNBYN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap",
+   "price": "$229.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "40-110 mm",
+    "dpi": "300",
+    "connection": "Wi-Fi, AirPrint, USB",
+    "method": "direct thermal"
+   },
+   "tested_by": [
+    "John Hagensieker: AirPrint flawless on Mac, but Wi-Fi joined their MikroTik routers only with security off (March 2024), https://hagensieker.com/2024/03/27/munbyn-rw401ap-airprint-thermal-label-printer-review/",
+    "The Gadgeteer, Matt Gregersen: printed over Wi-Fi from Android, iOS and Windows 11 (January 2024), https://the-gadgeteer.com/2024/01/06/munbyn-rw401ap-thermal-label-printer-review-third-time-is-the-charm/"
+   ]
+  },
+  {
+   "product": "MUNBYN MC240",
+   "brand": "MUNBYN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer",
+   "price": "$129.99 (Amazon $75.99)",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1.57-4.3 in",
+    "dpi": "203",
+    "connection": "Bluetooth (phones), USB (Windows, Mac, Chromebook)",
+    "power": "battery",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MUNBYN RW405B",
+   "brand": "MUNBYN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder",
+   "price": "$159.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "4 x 6",
+    "dpi": "203",
+    "color": "black plus red or blue",
+    "connection": "Bluetooth, USB",
+    "method": "direct thermal"
+   },
+   "tested_by": [
+    "TechRadar, Jim Hill: no misprints or jams, faint ghosting of the second color, https://www.techradar.com/pro/munbyn-realwriter-405b-thermal-printer-review"
+   ]
+  },
+  {
+   "product": "MUNBYN RW411B",
+   "brand": "MUNBYN",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer",
+   "price": "$109.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1.57-4.3 in",
+    "bin": "350",
+    "connection": "Bluetooth (phones), USB (Windows, Mac)",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "NIIMBOT B4",
+   "brand": "NIIMBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker",
+   "price": "$79.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "0.78-4.33 in",
+    "dpi": "203",
+    "power": "battery, 2,000 mAh",
+    "connection": "Bluetooth, USB",
+    "labelcost": "$8.99 per 50 4 x 6 labels",
+    "method": "direct thermal"
+   },
+   "tested_by": [
+    "John Hagensieker: prints 4 x 6 labels, a couple of seconds slower than their networked printer, https://hagensieker.com/2025/10/30/niimbot-label-maker-review-m3-and-b4/"
+   ]
+  },
+  {
+   "product": "NIIMBOT B4 Pro",
+   "brand": "NIIMBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer",
+   "price": "$109.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "20-110 mm",
+    "dpi": "300",
+    "power": "battery, 2,000 mAh",
+    "connection": "Bluetooth, USB",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "NIIMBOT M2",
+   "brand": "NIIMBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker",
+   "price": "$92.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "20-50 mm",
+    "dpi": "300",
+    "method": "thermal transfer",
+    "power": "battery, 2,000 mAh",
+    "connection": "Bluetooth, USB-C"
+   },
+   "tested_by": [
+    "gagadget, Jim Reddy: six weeks in freezer, kitchen and garage; labels survived frost, soapy water, grease and an alcohol wipe, https://gagadget.com/en/738285-niimbot-m2-label-maker-review/",
+    "HighTechDad, Michael Sheehan (paid by the maker): about 6 cents a label with ribbon; Mac needed USB-C, https://www.hightechdad.com/articles/review/niimbot-m2-review-a-label-maker-that-lets-you-see-inside-boxes/"
+   ]
+  },
+  {
+   "product": "NIIMBOT N1",
+   "brand": "NIIMBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label",
+   "price": "$24.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "8-14 mm",
+    "dpi": "203",
+    "method": "thermal transfer",
+    "power": "battery, 1,200 mAh",
+    "connection": "Bluetooth"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "NIIMBOT B1",
+   "brand": "NIIMBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease",
+   "price": "$23.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "20-50 mm",
+    "dpi": "203",
+    "method": "direct thermal",
+    "power": "battery, 1,500 mAh",
+    "connection": "Bluetooth, USB"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "NIIMBOT B31",
+   "brand": "NIIMBOT",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses",
+   "price": "$52.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "3 (20-77 mm)",
+    "dpi": "203",
+    "method": "direct thermal",
+    "power": "battery",
+    "connection": "Bluetooth, USB"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MakeID EP53",
+   "brand": "MakeID",
+   "ours": "makeid-ep53-portable-industrial-label-maker",
+   "link": "program",
+   "url": "https://makeidstore.com/products/makeid-ep53-portable-industrial-label-maker",
+   "price": "$89.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "2",
+    "dpi": "300",
+    "method": "thermal transfer",
+    "power": "battery, 2,600 mAh",
+    "connection": "Bluetooth, USB"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MakeID P31S",
+   "brand": "MakeID",
+   "ours": "makeid-p31s-wire-label-printer",
+   "link": "program",
+   "url": "https://makeidstore.com/products/makeid-p31-industrial-label-maker-thermal-transfer-label-printer-portable-bluetooth-labeler",
+   "price": "$89.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1",
+    "dpi": "300",
+    "method": "thermal transfer",
+    "media": "heat-shrink",
+    "power": "battery, 2,000 mAh"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "MakeID EP71",
+   "brand": "MakeID",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://makeidstore.com/products/ep71-4-inch-industrial-label-printer",
+   "price": "$249.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "4.16",
+    "dpi": "300",
+    "method": "thermal transfer"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Rollo Wireless X1040",
+   "brand": "Rollo",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.rollo.com/product/rollo-wireless-printer/",
+   "price": "$279.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1.57-4.1 in",
+    "dpi": "203",
+    "connection": "Wi-Fi, AirPrint, USB",
+    "method": "direct thermal"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "JADENS C10",
+   "brand": "JADENS",
+   "ours": "",
+   "link": "none",
+   "url": "https://jadens.com/products/jadens-c10-bluetooth-thermal-label-printer",
+   "price": "$69.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "1-4.4 in",
+    "dpi": "203",
+    "connection": "Bluetooth (phones and Mac through the app), USB",
+    "bin": "built-in paper tray"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Phomemo PM344-WF",
+   "brand": "Phomemo",
+   "ours": "",
+   "link": "none",
+   "url": "https://phomemo.com/products/phomemo-pm-344-wf-300dpi-shipping-label-printer",
+   "price": "$144.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "25.4-118 mm",
+    "dpi": "300",
+    "connection": "Wi-Fi through the app"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Phomemo M421",
+   "brand": "Phomemo",
+   "ours": "",
+   "link": "none",
+   "url": "https://phomemo.com/products/m421-label-maker",
+   "price": "$111.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "40-106 mm",
+    "dpi": "203",
+    "power": "battery, 2,200 mAh"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Phomemo E50 Pro",
+   "brand": "Phomemo",
+   "ours": "",
+   "link": "none",
+   "url": "https://phomemo.com/products/phomemo-e50pro-bluetooth-portable-thermal-business-label-maker",
+   "price": "$89.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "20-50 mm",
+    "dpi": "300",
+    "method": "thermal transfer"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Phomemo D520-BT",
+   "brand": "Phomemo",
+   "ours": "",
+   "link": "none",
+   "url": "https://phomemo.com/products/d520-bt-bluetooth-shipping-label-printer",
+   "price": "$116.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "20-115 mm",
+    "dpi": "203",
+    "bin": "500",
+    "connection": "Bluetooth"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "DYMO Rhino 4200",
+   "brand": "DYMO",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B005MR516Y",
+   "price": "$129.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "0.75",
+    "media": "heat-shrink"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Brother PT-E310BTVP",
+   "brand": "Brother",
+   "ours": "",
+   "link": "none",
+   "url": "https://brother-usa.com/products/PTE310BTVP",
+   "price": "$203.00",
+   "price_read": "2026-12-30",
+   "figures": {
+    "width": "18 mm",
+    "media": "heat-shrink, 6-18 mm",
+    "power": "battery",
+    "connection": "Bluetooth"
+   },
+   "tested_by": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "4x6-under-100",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "best 4x6 thermal label printer under $100",
+   "axes": {
+    "width": "4",
+    "price": "100"
+   },
+   "why": "$100 is the tier shoppers type, and Bluetooth 203 dpi printers that take 4 x 6 shipping labels now sell well below it. Shopify's guide says 203 dpi works well for most shipping labels.",
+   "sources": [
+    "https://www.shopify.com/blog/best-thermal-label-printers",
+    "https://munbyn.com/products/munbyn-rw403b-bluetooth-thermal-label-printer",
+    "https://jadens.com/products/jadens-c10-bluetooth-thermal-label-printer",
+    "https://nelko.com/products/nelko-bluetooth-thermal-shipping-label-printer-pl70e"
+   ],
+   "asked": "Google suggests 'best thermal label printer under $100': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20thermal%20label%20printer ; ChatGPT offered 'under $100'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN RW403B",
+     "why": "$79.99, 203 dpi, Bluetooth and USB, 24-month warranty; TechRadar had no misprints or jams"
+    },
+    {
+     "product": "JADENS C10",
+     "why": "$69.99 with a built-in paper tray and app printing from iPhone, Android and Mac"
+    },
+    {
+     "product": "Nelko PL70E",
+     "why": "$84.99, Bluetooth and USB; Shopify's low-cost Bluetooth pick"
+    }
+   ],
+   "ours": [
+    "munbyn-rw403b"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Our link price for the RW403B is $73.60 (cart test 12-29). NIIMBOT B4 ($79.99) is the battery alternative, but its 4 x 6 rolls are $8.99 for 50. Check Bluetooth from a Mac on each: MUNBYN says any desktop, ChatGPT says USB only.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "munbyn-rw403b",
+    "demand": 0.0,
+    "value": 0.4,
+    "prior": 0.87,
+    "score": 0.174
+   }
+  },
+  {
+   "id": "300dpi-4x6-under-150",
+   "ptype": "numbered",
+   "order": "O-30",
+   "shape": "",
+   "question": "best 300 dpi 4x6 label printer under $150",
+   "axes": {
+    "dpi": "300",
+    "width": "4",
+    "price": "150"
+   },
+   "why": "At 300 dpi the smallest printable barcode bar falls from 5 to 3.3 mil on Zebra's ZT231, which matters for product stickers and small codes. Three 4-inch models now offer it below $150.",
+   "sources": [
+    "https://docs.zebra.com/us/en/printers/industrial/zt231-industrial-printer-user-guide/r-2x1-specifications/r-zt2x1-print-specifications.html",
+    "https://munbyn.com/products/bluetooth-thermal-label-printer-p941b",
+    "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer",
+    "https://phomemo.com/products/phomemo-pm-344-wf-300dpi-shipping-label-printer"
+   ],
+   "asked": "Google suggests '300 dpi label printer bluetooth' and 'best 300 dpi label printer': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=300%20dpi%20label%20printer ; ChatGPT offered 'under $150'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN RW941BP",
+     "why": "300 dpi at a stated 150-180 mm/s, Bluetooth and USB, $149.99"
+    },
+    {
+     "product": "NIIMBOT B4 Pro",
+     "why": "Cheapest at $109.99 and battery powered, but 40 mm/s at most"
+    },
+    {
+     "product": "Phomemo PM344-WF",
+     "why": "300 dpi, up to 100 mm/s, Wi-Fi through its app, $144.99"
+    }
+   ],
+   "ours": [
+    "munbyn-rw941bp",
+    "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "RW941BP is $138.00 through our link (cart test 12-29). MUNBYN states 150 and 180 mm/s in different places. Compare label cost: LabelPick found 21 of 28 4 x 6 printers take any brand.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "munbyn-rw941bp, https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer",
+    "demand": 0.0,
+    "value": 0.4,
+    "prior": 0.87,
+    "score": 0.522,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "airprint-4x6",
+   "ptype": "finder",
+   "shape": "",
+   "question": "which 4x6 label printer works with AirPrint",
+   "axes": {
+    "connection": "AirPrint",
+    "width": "4"
+   },
+   "why": "AirPrint prints from an iPhone, iPad or Mac on the same Wi-Fi with no driver. Most budget 4 x 6 printers have only Bluetooth and USB.",
+   "sources": [
+    "https://www.rollo.com/product/rollo-wireless-printer/",
+    "https://munbyn.com/products/airprint-thermal-printer-941ap",
+    "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap"
+   ],
+   "asked": "Google suggests 'airprint label printer 4x6' and 'best airprint label printer': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=airprint%20label%20printer ; ChatGPT offered 'Wi-Fi / AirPrint'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Rollo Wireless X1040",
+     "why": "Wi-Fi and AirPrint, about one 4 x 6 label a second, Mac, Windows, Chromebook, Linux, iOS and Android; Shopify's multi-device Wi-Fi pick; $279.99"
+    },
+    {
+     "product": "MUNBYN RW941AP",
+     "why": "AirPrint for $199.99, the lowest price of the group, stated 150 mm/s"
+    },
+    {
+     "product": "MUNBYN RW401AP",
+     "why": "AirPrint plus 300 dpi for $229.99"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/airprint-thermal-printer-941ap",
+    "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap",
+    "https://www.amazon.com/dp/B09VF4Z2WQ"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Rank 1 is Rollo through Amazon at the maker's price; the best partner product is second. Phomemo PM64Air ($229.99) also has AirPrint. Hagensieker found the 401AP joined their routers only with security off, and its app failed on iOS 17.3.1; check for current fixes.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/airprint-thermal-printer-941ap, https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap, https://www.amazon.com/dp/B09VF4Z2WQ",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.66,
+    "score": 0.165
+   }
+  },
+  {
+   "id": "airprint-300dpi",
+   "ptype": "numbered",
+   "shape": "",
+   "question": "300 dpi label printer with AirPrint for 4x6 labels",
+   "axes": {
+    "connection": "AirPrint",
+    "dpi": "300",
+    "width": "4"
+   },
+   "why": "The best-known AirPrint label printer, Rollo's, prints at 203 dpi. Sellers who also print small product labels need both features in one machine.",
+   "sources": [
+    "https://www.rollo.com/product/rollo-wireless-printer/",
+    "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap",
+    "https://phomemo.com/products/phomemo-pm643-shipping-label-printer",
+    "https://www.brother-usa.com/products/ql1110nwb"
+   ],
+   "asked": "Each half is asked separately ('best airprint label printer', 'best 300 dpi label printer'): https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=airprint%20label%20printer . The pairing is our judgement.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "MUNBYN RW401AP",
+     "why": "300 dpi and AirPrint for $229.99"
+    },
+    {
+     "product": "Phomemo PM643",
+     "why": "300 dpi, AirPrint, Bluetooth and USB, stated 180 mm/s, touchscreen; $319.99"
+    },
+    {
+     "product": "Brother QL-1110NWB",
+     "why": "300 dpi, AirPrint, Wi-Fi and Bluetooth, two-year warranty; $334.99, new unit out of stock today, needs DK-format rolls"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "LabelPick puts Brother's own 4 x 6 rolls at $624 a year for 50 labels a week.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": false,
+    "failed": "demand",
+    "reason": "a hunch, and no search suggestion completes the question"
+   }
+  },
+  {
+   "id": "battery-4x6",
+   "ptype": "finder",
+   "order": "O-30",
+   "shape": "",
+   "question": "battery powered 4x6 label printer for shipping labels",
+   "axes": {
+    "power": "battery",
+    "width": "4"
+   },
+   "why": "Most 4 x 6 printers need a wall outlet, so a rechargeable one is the only fit for markets, cars and stockrooms. MUNBYN, NIIMBOT and Phomemo each sell one.",
+   "sources": [
+    "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer",
+    "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker",
+    "https://phomemo.com/products/m421-label-maker"
+   ],
+   "asked": "Google suggests 'battery powered 4x6 label printer' and 'battery powered shipping label printer': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=battery%20powered%20label%20printer ; ChatGPT names a rechargeable battery as a pick reason.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN MC240",
+     "why": "Battery, built-in bin for small rolls, and MUNBYN lists other brands' 4 x 6 labels as compatible; $129.99 in its store, $75.99 on Amazon"
+    },
+    {
+     "product": "NIIMBOT B4",
+     "why": "$79.99, 757 g, 2,000 mAh, up to 80 mm/s; Hagensieker printed 4 x 6 labels on it"
+    },
+    {
+     "product": "Phomemo M421",
+     "why": "527 g and 2,200 mAh, but 22 mm/s and $111.99"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer",
+    "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker",
+    "https://www.amazon.com/dp/B0FMJWFG4T"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The MC240 gap between store and Amazon decides the link; at the store price the B4 is the better buy up front. B4 4 x 6 rolls are $8.99 for 50. B4 Pro adds 300 dpi at $109.99 but halves the speed. Get MC240 speed and labels per charge from its manual.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer, https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker, https://www.amazon.com/dp/B0FMJWFG4T",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.66,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "two-color",
+   "ptype": "finder",
+   "order": "O-30",
+   "shape": "",
+   "question": "which thermal label printer prints in two colors like red and black",
+   "axes": {
+    "color": "black plus red or blue"
+   },
+   "why": "A few thermal printers add red or blue without ink by using special paper. Width separates them: only one of the three below takes 4 x 6 labels.",
+   "sources": [
+    "https://www.techradar.com/pro/munbyn-realwriter-405b-thermal-printer-review",
+    "https://www.ardentseller.app/blog/best-label-printer-for-handmade-sellers",
+    "https://www.niimbot.com/us/blogs/how-to-choose-a-label-printer"
+   ],
+   "asked": "Google suggests 'two color thermal label printer' and 'color label printer 4x6': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=two%20color%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN RW405B",
+     "why": "Black plus red or blue, also handles 4 x 6 labels; TechRadar had no misprints or jams; $159.99"
+    },
+    {
+     "product": "Brother QL-820NWB",
+     "why": "Black and red on labels up to 2.4 inches, with wireless; $239.99 at The Consumer's Guide"
+    },
+    {
+     "product": "NIIMBOT B1 Pro",
+     "why": "Black and red on 2-inch labels at 300 dpi for about $39.99"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder",
+    "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Check which two-color roll widths MUNBYN sells; 4 x 6 in two colors is not established. TechRadar saw ghosting and called the software frustrating. B1 Pro is a variant on the B1 page. The B4 Pro listing has red-black in its web address, but the page text never says it prints red: do not claim it.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder, https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-la",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.66,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "waterproof-under-100",
+   "ptype": "numbered",
+   "order": "O-30",
+   "shape": "",
+   "question": "best waterproof label maker for bottles and jars under $100",
+   "axes": {
+    "method": "thermal transfer",
+    "width": "2",
+    "price": "100"
+   },
+   "why": "Zebra says a thermal transfer image cannot be rubbed off, while direct thermal is sensitive to heat and light. Three 2-inch, 300 dpi thermal transfer printers now cost under $100.",
+   "sources": [
+    "https://www.zebra.com/us/en/resource-library/faq/printing/difference-between-direct-thermal-and-thermal-transfer-printing.html",
+    "https://gagadget.com/en/738285-niimbot-m2-label-maker-review/",
+    "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker",
+    "https://makeidstore.com/products/makeid-ep53-portable-industrial-label-maker",
+    "https://phomemo.com/products/phomemo-e50pro-bluetooth-portable-thermal-business-label-maker"
+   ],
+   "asked": "Google suggests 'waterproof label maker for bottles': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=waterproof%20label%20 ; also 'best label maker for canning jars'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT M2",
+     "why": "$92.99; in gagadget's six-week test its labels survived frost, soapy water, grease and alcohol"
+    },
+    {
+     "product": "MakeID EP53",
+     "why": "$89.99, 300 dpi, 2,600 mAh battery, all-weather PET labels in cartridges"
+    },
+    {
+     "product": "Phomemo E50 Pro",
+     "why": "$89.99, 300 dpi, ribbon and label in one roll, stated -4 to 248 F"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker",
+    "makeid-ep53-portable-industrial-label-maker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "M2 is $89.99 on Amazon today. HighTechDad (paid) put labels at about 6 cents with ribbon. The 8-10 year life is NIIMBOT's claim. Compare cost per label for the EP53 cartridge. Brother PT-P710BT ($114.99) is the tape alternative just over the cap.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker, makeid-ep53-portable-industrial-label-maker",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 0.87,
+    "score": 0.392,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "vials-3ml",
+   "ptype": "numbered",
+   "order": "O-30",
+   "shape": "",
+   "question": "label printer for 3 ml vials",
+   "axes": {
+    "method": "thermal transfer",
+    "width": "2"
+   },
+   "why": "Small vials need short labels and print that survives handling and cold. NIIMBOT lists the M2 for 2, 3, 5 and 10 ml vials, with rolls such as 40 x 20 mm and 22 mm round.",
+   "sources": [
+    "https://www.niimbot.com/us/products/niimbot-m2-vial-bottle-label-printer",
+    "https://brightreviewhub.com/best-label-printer-for-peptide-vials/",
+    "https://phomemo.com/products/phomemo-e50-pro-thermal-transfer-paper"
+   ],
+   "asked": "Google suggests 'label printer for 3ml vials' and 'label printer for small vials': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=label%20printer%20for%20vials",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT M2",
+     "why": "Rolls down to 22 x 22 mm, sold with a vial applicator set; gagadget's alcohol wipe left no damage; $92.99"
+    },
+    {
+     "product": "Phomemo E50 Pro",
+     "why": "300 dpi thermal transfer with 25 x 38 mm PET labels; $89.99"
+    },
+    {
+     "product": "MakeID EP53",
+     "why": "300 dpi thermal transfer up to 2 inches; $89.99"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/niimbot-m2-vial-bottle-label-printer",
+    "makeid-ep53-portable-industrial-label-maker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Bright Review Hub also names the M2 its editor's choice but describes no tests. Find a sourced label height for a 3 ml vial and the smallest EP53 label. Keep the page about labels and storage; make no medical or sterility claims.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/niimbot-m2-vial-bottle-label-printer, makeid-ep53-portable-industrial-label-maker",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 0.87,
+    "score": 0.392,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "3-inch-under-75",
+   "ptype": "numbered",
+   "order": "O-30",
+   "shape": "",
+   "question": "best 3 inch label printer under $75 for ingredient labels",
+   "axes": {
+    "width": "3",
+    "price": "75"
+   },
+   "why": "A 3-inch label leaves room for ingredient lists that crowd a 2-inch one. Utah's cottage food guide, for example, asks for text at least 1/16 inch high and a 12-point 'Home Produced' line.",
+   "sources": [
+    "https://ag.utah.gov/wp-content/uploads/Basic-Labeling-Guidelines-for-Cottage-Foods.pdf",
+    "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses",
+    "https://phomemo.com/products/m220-label-maker",
+    "https://jadens.com/products/jadens-3x5-bluetooth-shipping-label-printer-328bt"
+   ],
+   "asked": "Google suggests '3 inch thermal label printer bluetooth' (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=3%20inch%20label%20printer) and 'best label maker for cottage bakery'. The $75 cap is our judgement.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT B31",
+     "why": "$52.99, 20-77 mm labels, battery, up to 80 mm/s"
+    },
+    {
+     "product": "Phomemo M220",
+     "why": "$66.99, 20-75 mm labels, battery, up to 50 mm/s, Windows and Mac by USB-C"
+    },
+    {
+     "product": "JADENS 328BT",
+     "why": "$49.99, 40-80 mm labels, also prints 3 x 5 shipping labels"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "NIIMBOT's B31 page gives two battery sizes (1,500 and 2,200 mAh). K3 ($79.99, up to 180 mm/s) is the plug-in step up. All are direct thermal, so chilled or greasy packs point to the M3 (3-inch thermal transfer, $159.99).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.87,
+    "score": 0.652,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "label-maker-under-25",
+   "ptype": "numbered",
+   "order": "O-30",
+   "shape": "",
+   "question": "best label maker under $25",
+   "axes": {
+    "price": "25"
+   },
+   "why": "$25 is the first price Google suggests for label makers. At that price the choice is between a 2-inch label, a sharper small label, or a print that does not fade.",
+   "sources": [
+    "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease",
+    "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label",
+    "https://www.niimbot.com/us/products/niimbot-d11-300dpi-thermal-label-maker-portable-bluetooth-for-home-school-office",
+    "https://nelko.com/products/nelko-p21-portable-bluetooth-label-printer"
+   ],
+   "asked": "Google suggests 'label maker under $25': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=label%20maker%20under%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT B1",
+     "why": "$23.99 and the only one of the three that prints 2-inch labels; Bluetooth and USB"
+    },
+    {
+     "product": "NIIMBOT N1",
+     "why": "$24.99 with thermal transfer print that NIIMBOT rates waterproof; labels up to 14 mm"
+    },
+    {
+     "product": "NIIMBOT D11_H",
+     "why": "$24.99 with 300 dpi on labels up to 15 mm; phone only"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease",
+    "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "NIIMBOT D110 ($15.99) is The Consumer's Guide's budget pick. Nelko P21 is $24.99 at up to 20 mm/s. SUPVAN T50M Pro is the rival to price on Amazon. NIIMBOT advertised the B1 at $13.99 with code labelmaker through 12-31.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease, https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.87,
+    "score": 0.652,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "heat-shrink",
+   "ptype": "finder",
+   "shape": "",
+   "question": "which label maker prints on heat shrink tubing for wires",
+   "axes": {
+    "media": "heat-shrink"
+   },
+   "why": "Only some handheld label makers feed heat-shrink tubing, and tube width limits the wire sizes they can mark.",
+   "sources": [
+    "https://homegearhq.com/best-heat-shrink-label-makers/",
+    "https://www.quill.com/dymo-rhino-4200-portable-label-maker-1801611/cbs/886792.html",
+    "https://brother-usa.com/products/PTE310BTVP",
+    "https://makeidstore.com/products/makeid-p31s-label-maker-with-hard-case"
+   ],
+   "asked": "Google suggests 'heat shrink label maker for wires': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=heat%20shrink%20label%20maker ; also 'best label maker for electricians'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "DYMO Rhino 4200",
+     "why": "Prints tubes up to 3/4 inch; Home Gear HQ's top score; $129.99 on Amazon"
+    },
+    {
+     "product": "MakeID P31S",
+     "why": "300 dpi, heat-shrink and self-laminating labels, $89.99, less than half the Brother's price"
+    },
+    {
+     "product": "Brother PT-E310BTVP",
+     "why": "QWERTY keyboard, Bluetooth, 6-18 mm tubes, two-year warranty; $203"
+    }
+   ],
+   "ours": [
+    "makeid-p31s-wire-label-printer",
+    "https://www.amazon.com/dp/B005MR516Y"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Rank 1 is DYMO through Amazon; our partner product is second. SUPVAN G15M with keyboard and Bluetooth is $75.99, but Home Gear HQ lists its tube at 4.8 mm. Get MakeID's tube sizes and cartridge prices.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "makeid-p31s-wire-label-printer, https://www.amazon.com/dp/B005MR516Y",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 0.66,
+    "score": 0.099
+   }
+  },
+  {
+   "id": "built-in-roll",
+   "ptype": "finder",
+   "shape": "",
+   "question": "4x6 label printer that holds the label roll inside",
+   "axes": {
+    "bin": "350",
+    "width": "4"
+   },
+   "why": "Most 4 x 6 printers feed from a stack or stand behind them. An internal bin saves desk space and keeps the roll straight.",
+   "sources": [
+    "https://phomemo.com/products/d520-bt-bluetooth-shipping-label-printer",
+    "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer",
+    "https://jadens.com/products/jadens-c10-bluetooth-thermal-label-printer",
+    "https://www.techradar.com/pro/munbyn-realwriter-403b-thermal-printer-review"
+   ],
+   "asked": "ChatGPT listed 'built-in storage for 250 labels (organized packing station)' as a reason to pick a model in the chats supplied with this job.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Phomemo D520-BT",
+     "why": "Holds 500 4 x 6 labels, takes 20-115 mm widths; $116.99"
+    },
+    {
+     "product": "MUNBYN RW411B",
+     "why": "Holds up to 350 labels and also feeds folded stacks from the back; $109.99"
+    },
+    {
+     "product": "JADENS C10",
+     "why": "Built-in tray for the lowest price, $69.99, but its maker's rolls hold 80 labels"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Phomemo D530 Pro adds 300 dpi and Ethernet with a 500-label bin at $171.99. Check roll core and outer diameter limits.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer",
+    "demand": 0.0,
+    "value": 0.5,
+    "prior": 0.66,
+    "score": 0.132
+   }
+  },
+  {
+   "id": "4in-thermal-transfer",
+   "ptype": "product",
+   "shape": "",
+   "question": "cheapest 4 inch thermal transfer label printer for durable labels",
+   "axes": {
+    "width": "4",
+    "method": "thermal transfer"
+   },
+   "why": "Durable 4-inch labels need a ribbon printer. MakeID sells one for $249.99, against $645 for a Zebra ZD421 thermal transfer model at Kenmore Label.",
+   "sources": [
+    "https://makeidstore.com/products/ep71-4-inch-industrial-label-printer",
+    "https://kenmorelabel.com/zebra-zd421-thermal-transfer-printer/"
+   ],
+   "asked": "Google suggests 'thermal transfer label printer 4 inch': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=thermal%20transfer%20label%20printer%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MakeID EP71",
+     "why": "4.16-inch print width, 300 dpi, one-piece cartridges; $249.99"
+    },
+    {
+     "product": "Zebra ZD421 thermal transfer",
+     "why": "4.09-inch print width, 203 dpi, 203 mm/s, two-year warranty; $645"
+    }
+   ],
+   "ours": [
+    "https://makeidstore.com/products/ep71-4-inch-industrial-label-printer"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only two are priced; look for TSC and iDPRT thermal transfer models before publishing. EP71 cartridge prices and speed are needed, since cartridges may erase the saving.",
+   "product": {
+    "brand": "MakeID",
+    "name": "MakeID EP71 4-Inch Industrial Thermal Transfer Label Printer",
+    "url": "https://makeidstore.com/products/ep71-4-inch-industrial-label-printer",
+    "variant": "Default",
+    "price": "$249.99",
+    "program": "awin:makeid"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://makeidstore.com/products/ep71-4-inch-industrial-label-printer",
+    "demand": null,
+    "value": 0.3,
+    "prior": 0.33,
+    "score": 0.099
+   }
+  },
+  {
+   "id": "p-niimbot-m2",
+   "ptype": "product",
+   "order": "O-30",
+   "shape": "",
+   "question": "2 inch label maker with labels that do not fade or smear",
+   "axes": {
+    "method": "thermal transfer",
+    "width": "2"
+   },
+   "why": "Wins the waterproof and vial lines: in gagadget's test its print survived an alcohol wipe that streaked a direct thermal label.",
+   "sources": [
+    "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker",
+    "https://gagadget.com/en/738285-niimbot-m2-label-maker-review/"
+   ],
+   "asked": "our sales: O-30 asks for NIIMBOT records; Google also suggests 'niimbot m2': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=niimbot%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT M2",
+     "why": "$92.99, 300 dpi, tested six weeks by gagadget"
+    },
+    {
+     "product": "MakeID EP53",
+     "why": "$89.99, 300 dpi, PET cartridges"
+    },
+    {
+     "product": "Phomemo E50 Pro",
+     "why": "$89.99, 300 dpi, ribbon built into the roll"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The store has many M2 listings by use; record this main one. Black and gold set is $104.99. White label rolls show $8.99. gagadget complains of paid app features and bulk (764 g).",
+   "product": {
+    "brand": "NIIMBOT",
+    "name": "NIIMBOT M2 Thermal Transfer Label Maker",
+    "url": "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker",
+    "variant": "Standard",
+    "price": "$92.99",
+    "program": "awin:niimbot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/m2-2-inch-thermal-transfer-label-maker",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.33,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "p-niimbot-b4",
+   "ptype": "product",
+   "order": "O-30",
+   "shape": "",
+   "question": "small rechargeable printer for 4x6 shipping labels under $100",
+   "axes": {
+    "power": "battery",
+    "width": "4",
+    "price": "100"
+   },
+   "why": "Second on the battery 4 x 6 line, and the cheapest of the three at its maker's store.",
+   "sources": [
+    "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker",
+    "https://hagensieker.com/2025/10/30/niimbot-label-maker-review-m3-and-b4/"
+   ],
+   "asked": "our sales: O-30 asks for NIIMBOT records; Google suggests 'battery powered 4x6 label printer': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=battery%20powered%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN MC240",
+     "why": "$75.99 on Amazon, lists other brands' 4 x 6 labels as compatible"
+    },
+    {
+     "product": "NIIMBOT B4",
+     "why": "$79.99, 2,000 mAh, up to 80 mm/s"
+    },
+    {
+     "product": "Phomemo M421",
+     "why": "$111.99, 22 mm/s; over the cap"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker",
+    "https://www.amazon.com/dp/B0FMJWFG4T"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The B4 itself is second. State the label cost: $8.99 for 50. NIIMBOT recommends its own chipped rolls; test or source what happens with others.",
+   "product": {
+    "brand": "NIIMBOT",
+    "name": "NIIMBOT B4 4-Inch Bluetooth Label Printer",
+    "url": "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker",
+    "variant": "B4 base unit",
+    "price": "$79.99",
+    "program": "awin:niimbot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/niimbot-b4-inkless-thermal-label-maker, https://www.amazon.com/dp/B0FMJWFG4T",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.33,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "p-niimbot-b4-pro",
+   "ptype": "product",
+   "order": "O-30",
+   "shape": "",
+   "question": "portable 300 dpi 4 inch label printer with a battery",
+   "axes": {
+    "dpi": "300",
+    "power": "battery",
+    "width": "4"
+   },
+   "why": "Second on the 300 dpi under $150 line, and the only one there with a battery.",
+   "sources": [
+    "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer"
+   ],
+   "asked": "our sales: O-30 asks for NIIMBOT records; Google suggests '300 dpi label printer bluetooth': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=300%20dpi%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT B4 Pro",
+     "why": "300 dpi, 2,000 mAh, 757 g, $109.99"
+    },
+    {
+     "product": "MUNBYN MC240",
+     "why": "Battery, but 203 dpi"
+    },
+    {
+     "product": "NIIMBOT B4",
+     "why": "Battery and faster, but 203 dpi"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only the B4 Pro meets both terms among models found. The US page lists Bluetooth and USB; NIIMBOT's Singapore page adds Wi-Fi. Do not state Wi-Fi or red printing without NIIMBOT's US confirmation.",
+   "product": {
+    "brand": "NIIMBOT",
+    "name": "NIIMBOT B4 Pro Wide-Format Label Printer",
+    "url": "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer",
+    "variant": "Standard",
+    "price": "$109.99",
+    "program": "awin:niimbot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/niimbot-b4-pro-wide-format-red-black-shipping-label-printer",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.33,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "p-niimbot-b31",
+   "ptype": "product",
+   "order": "O-30",
+   "shape": "",
+   "question": "portable 3 inch label printer for food and product labels",
+   "axes": {
+    "width": "3",
+    "power": "battery"
+   },
+   "why": "Wins the 3-inch line on price and stated speed.",
+   "sources": [
+    "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses",
+    "https://phomemo.com/products/m220-label-maker"
+   ],
+   "asked": "our sales: O-30 asks for NIIMBOT records; Google suggests '3 inch thermal label printer bluetooth': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=3%20inch%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT B31",
+     "why": "$52.99, up to 80 mm/s"
+    },
+    {
+     "product": "Phomemo M220",
+     "why": "$66.99, up to 50 mm/s"
+    },
+    {
+     "product": "NIIMBOT B3S_P",
+     "why": "$69.99, up to 40 mm/s"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Direct thermal: not for long storage. Resolve the battery and maximum width conflicts on NIIMBOT's page.",
+   "product": {
+    "brand": "NIIMBOT",
+    "name": "NIIMBOT B31 Bluetooth Thermal Label Maker",
+    "url": "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses",
+    "variant": "Standard",
+    "price": "$52.99",
+    "program": "awin:niimbot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/b31-bluetooth-thermal-label-maker-essential-tool-for-small-businesses",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.33,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "p-niimbot-b1",
+   "ptype": "product",
+   "order": "O-30",
+   "shape": "",
+   "question": "cheap 2 inch bluetooth label maker for home and small business",
+   "axes": {
+    "width": "2",
+    "price": "25"
+   },
+   "why": "Wins the under-$25 line because it is the widest of the three.",
+   "sources": [
+    "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease",
+    "https://www.niimbot.com/us/blogs/how-to-choose-a-label-printer"
+   ],
+   "asked": "our sales: O-30 asks for NIIMBOT records; Google also suggests 'niimbot b1': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=niimbot%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT B1",
+     "why": "$23.99, 20-50 mm labels"
+    },
+    {
+     "product": "Nelko PM220",
+     "why": "$39.99, 23-54 mm labels"
+    },
+    {
+     "product": "Phomemo M110",
+     "why": "$51.99, 20-50 mm labels, Windows and Mac by USB"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The same page sells the B1 Pro (300 dpi, black and red); NIIMBOT's December guide gives $39.99. Read the variant price before making a second record.",
+   "product": {
+    "brand": "NIIMBOT",
+    "name": "NIIMBOT B1 2-Inch Thermal Label Printer",
+    "url": "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease",
+    "variant": "B1 Standard, 1 roll",
+    "price": "$23.99",
+    "program": "awin:niimbot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/b1-2-inch-inkless-thermal-label-printer-create-professional-labels-with-ease",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.33,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "p-niimbot-n1",
+   "ptype": "product",
+   "order": "O-30",
+   "shape": "",
+   "question": "cheap label maker for waterproof plant and freezer labels",
+   "axes": {
+    "method": "thermal transfer",
+    "price": "25"
+   },
+   "why": "Second on the under-$25 line and the only thermal transfer model found at that price.",
+   "sources": [
+    "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label",
+    "https://phomemo.com/products/phomemo-a30-portable-home-label-maker"
+   ],
+   "asked": "our sales: O-30 asks for NIIMBOT records; Google suggests 'waterproof label maker': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=waterproof%20label%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "NIIMBOT N1",
+     "why": "$24.99, thermal transfer, labels stated for -30 to 120 C"
+    },
+    {
+     "product": "Phomemo A30",
+     "why": "$44.99, thermal transfer, built-in keyboard"
+    },
+    {
+     "product": "NIIMBOT M2",
+     "why": "$92.99, wider and 300 dpi"
+    }
+   ],
+   "ours": [
+    "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Labels are only 8-14 mm wide. Durability figures are NIIMBOT's; find a hands-on test. The page shows 'Coming Soon' text, so confirm it can be ordered.",
+   "product": {
+    "brand": "NIIMBOT",
+    "name": "NIIMBOT N1 Garden Bluetooth Label Maker",
+    "url": "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label",
+    "variant": "Standard",
+    "price": "$24.99",
+    "program": "awin:niimbot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-30, explore): inbox 2026-12-26: NIIMBOT linked with 0 records (pipeline stage needs_records) Leads: NIIMBOT. We hold NIIMBOT's Awin link (niimbot.com/us) but list none of its products. Look at the label printers its US store sells now and add the ones that honestly place.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.niimbot.com/us/products/niimbot-n1-garden-label-maker-waterproof-label",
+    "demand": null,
+    "value": 0.5,
+    "prior": 0.33,
+    "score": 0.495,
+    "order": "O-30"
+   }
+  },
+  {
+   "id": "p-munbyn-mc240",
+   "ptype": "product",
+   "shape": "",
+   "question": "cordless 4x6 label printer that takes any brand of labels",
+   "axes": {
+    "power": "battery",
+    "width": "4",
+    "labelcost": "any-brand labels"
+   },
+   "why": "Leads the battery 4 x 6 line because MUNBYN lists other brands' 4 x 6 labels as compatible.",
+   "sources": [
+    "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer"
+   ],
+   "asked": "Google suggests 'battery powered shipping label printer': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=battery%20powered%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN MC240",
+     "why": "Battery, built-in bin, Jadens and Phomemo 4 x 6 labels named as compatible"
+    },
+    {
+     "product": "Phomemo M421",
+     "why": "Battery, takes folded shipping labels, 22 mm/s, $111.99"
+    },
+    {
+     "product": "NIIMBOT B4",
+     "why": "Battery, $79.99, but NIIMBOT steers buyers to its own rolls"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer",
+    "https://www.amazon.com/dp/B0FMJWFG4T"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Store $129.99 against Amazon $75.99 today: compare again after testing code AFF8 on this product.",
+   "product": {
+    "brand": "MUNBYN",
+    "name": "MUNBYN MC240 Battery-Powered Wireless Label Printer",
+    "url": "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer",
+    "variant": "Default",
+    "price": "$129.99",
+    "program": "awin:munbyn"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/mc240-battery-powered-wireless-label-printer, https://www.amazon.com/dp/B0FMJWFG4T",
+    "demand": null,
+    "value": 0.4,
+    "prior": 0.33,
+    "score": 0.132
+   }
+  },
+  {
+   "id": "p-munbyn-rw941ap",
+   "ptype": "product",
+   "shape": "",
+   "question": "cheapest AirPrint label printer for 4x6 shipping labels",
+   "axes": {
+    "connection": "AirPrint",
+    "width": "4"
+   },
+   "why": "Lowest price among the AirPrint 4 x 6 printers read today.",
+   "sources": [
+    "https://munbyn.com/products/airprint-thermal-printer-941ap",
+    "https://www.rollo.com/product/rollo-wireless-printer/",
+    "https://phomemo.com/products/phomemo-pm64air-touchscreen-shipping-label-printer"
+   ],
+   "asked": "Google suggests 'airprint shipping label printer': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=airprint%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN RW941AP",
+     "why": "$199.99"
+    },
+    {
+     "product": "MUNBYN RW401AP",
+     "why": "$229.99 with 300 dpi"
+    },
+    {
+     "product": "Phomemo PM64Air",
+     "why": "$229.99 with a touchscreen"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/airprint-thermal-printer-941ap"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "KNAON sells an AirPrint model on Amazon (B0FMRKJBPY); its price was blocked, so check it before saying cheapest. Read the dpi from the manual.",
+   "product": {
+    "brand": "MUNBYN",
+    "name": "MUNBYN RW941AP AirPrint Thermal Label Printer",
+    "url": "https://munbyn.com/products/airprint-thermal-printer-941ap",
+    "variant": "White",
+    "price": "$199.99",
+    "program": "awin:munbyn"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/airprint-thermal-printer-941ap",
+    "demand": null,
+    "value": 0.4,
+    "prior": 0.33,
+    "score": 0.132
+   }
+  },
+  {
+   "id": "p-munbyn-rw401ap",
+   "ptype": "product",
+   "shape": "",
+   "question": "wireless label printer for Mac and iPhone with sharp small text",
+   "axes": {
+    "connection": "AirPrint",
+    "dpi": "300"
+   },
+   "why": "Wins the AirPrint plus 300 dpi line on price.",
+   "sources": [
+    "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap",
+    "https://hagensieker.com/2024/03/27/munbyn-rw401ap-airprint-thermal-label-printer-review/"
+   ],
+   "asked": "ChatGPT asked which device shoppers print from (iPhone, Mac) and offered Wi-Fi / AirPrint; Google: https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=airprint%20label%20printer",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN RW401AP",
+     "why": "300 dpi, AirPrint, $229.99"
+    },
+    {
+     "product": "Phomemo PM643",
+     "why": "300 dpi, AirPrint, $319.99"
+    },
+    {
+     "product": "Brother QL-1110NWB",
+     "why": "300 dpi, AirPrint, $334.99, out of stock new"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Both hands-on reviews are from early 2024; say so and look for newer firmware notes.",
+   "product": {
+    "brand": "MUNBYN",
+    "name": "MUNBYN RW401AP 300DPI AirPrint Thermal Label Printer",
+    "url": "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap",
+    "variant": "Blue / Printer",
+    "price": "$229.99",
+    "program": "awin:munbyn"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/voice-airprint-wireless-label-printer-rw401ap",
+    "demand": null,
+    "value": 0.4,
+    "prior": 0.33,
+    "score": 0.132
+   }
+  },
+  {
+   "id": "p-munbyn-rw405b",
+   "ptype": "product",
+   "shape": "",
+   "question": "4x6 label printer that can also print red or blue",
+   "axes": {
+    "color": "black plus red or blue",
+    "width": "4"
+   },
+   "why": "Leads the two-color line as the only one of its three that takes 4 x 6 labels.",
+   "sources": [
+    "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder",
+    "https://www.techradar.com/pro/munbyn-realwriter-405b-thermal-printer-review"
+   ],
+   "asked": "Google suggests 'color label printer 4x6': https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=color%20label%20printer%20",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "MUNBYN RW405B",
+     "why": "$159.99, black plus red or blue"
+    },
+    {
+     "product": "Brother QL-820NWB",
+     "why": "Black and red, labels up to 2.4 inches"
+    },
+    {
+     "product": "NIIMBOT B1 Pro",
+     "why": "Black and red, 2-inch labels"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Not a full-color printer. TechRadar paid attention to costly media and awkward software; quote both.",
+   "product": {
+    "brand": "MUNBYN",
+    "name": "MUNBYN RW405B Dual-Color Bluetooth Thermal Label Printer",
+    "url": "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder",
+    "variant": "Printer",
+    "price": "$159.99",
+    "program": "awin:munbyn"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/munbyn-realwriter-405b-bluetooth-thermal-label-printer-with-label-holder",
+    "demand": null,
+    "value": 0.4,
+    "prior": 0.33,
+    "score": 0.132
+   }
+  },
+  {
+   "id": "p-munbyn-rw411b",
+   "ptype": "product",
+   "shape": "",
+   "question": "compact 4x6 label printer with built in label storage",
+   "axes": {
+    "bin": "350",
+    "width": "4"
+   },
+   "why": "Second on the internal-roll line, holding up to 350 labels.",
+   "sources": [
+    "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer"
+   ],
+   "asked": "ChatGPT listed built-in label storage as a pick reason in the chats supplied with this job.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Phomemo D520-BT",
+     "why": "500 labels, $116.99"
+    },
+    {
+     "product": "MUNBYN RW411B",
+     "why": "350 labels, $109.99"
+    },
+    {
+     "product": "JADENS C10",
+     "why": "Built-in tray, $69.99"
+    }
+   ],
+   "ours": [
+    "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Bluetooth is for phones and tablets; Windows and Mac use USB. Test code AFF8.",
+   "product": {
+    "brand": "MUNBYN",
+    "name": "MUNBYN RW411B Bluetooth 4x6 Thermal Label Printer with Paper Tray",
+    "url": "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer",
+    "variant": "Default",
+    "price": "$109.99",
+    "program": "awin:munbyn"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://munbyn.com/products/munbyn-rw411b-bluetooth-thermal-label-printer",
+    "demand": null,
+    "value": 0.4,
+    "prior": 0.33,
+    "score": 0.106
+   }
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-17",
+   "what": "gagadget's Jim Reddy published a six-week NIIMBOT M2 test: labels survived frost, soapy water, grease and an alcohol wipe that streaked a direct thermal label.",
+   "source": "https://gagadget.com/en/738285-niimbot-m2-label-maker-review/",
+   "effect": "Puts the M2 first on waterproof-under-100 and vials-3ml."
+  },
+  {
+   "date": "2026-12-18",
+   "what": "HighTechDad's paid NIIMBOT M2 review: about 6 cents a label with ribbon, and Bluetooth failed from the author's Mac, so they used USB-C.",
+   "source": "https://www.hightechdad.com/articles/review/niimbot-m2-review-a-label-maker-that-lets-you-see-inside-boxes/",
+   "effect": "Adds a running cost and a Mac limit to the M2 lines."
+  },
+  {
+   "date": "2026-12-14",
+   "what": "NIIMBOT's guide sets the B1 (203 dpi, black) against the B1 Pro (300 dpi, black and red) and advertises the B1 at $13.99 with code labelmaker through 2026-12-31.",
+   "source": "https://www.niimbot.com/us/blogs/how-to-choose-a-label-printer",
+   "effect": "label-maker-under-25 and two-color; the promotion ends tomorrow."
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Shopify updated its label printer guide: DYMO 5XL best overall, Rollo Wireless for Wi-Fi, NELKO PL70e for low-cost Bluetooth, MUNBYN 403B for portable Bluetooth.",
+   "source": "https://www.shopify.com/blog/best-thermal-label-printers",
+   "effect": "4x6-under-100 and airprint-4x6."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "LabelPick's label-lock check (30 Nov to 29 Dec): the DYMO 5XL refuses rolls without its chip, 21 of 28 printers take any label, and the DYMO 4XL is no longer sold.",
+   "source": "https://labelpick.com/label-lock/",
+   "effect": "The labelcost axis on every 4 x 6 line."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Brother's US store shows the new QL-1110NWB out of stock at $334.99.",
+   "source": "https://www.brother-usa.com/products/ql1110nwb",
+   "effect": "Weakens the Brother on airprint-300dpi."
+  }
+ ],
+ "pages_to_fix": [
+  {
+   "page": "munbyn-rw130b",
+   "why": "The record says up to 150 mm/s; MUNBYN's product page now says 180 mm/sec, while its RW130B kit page still says 150. Check the manual and state whose figure is used."
+  }
+ ],
+ "unsourced": [
+  "O-30: a '300 dpi label maker under $50' line was dropped. NIIMBOT B1 Pro and D11_H fit, but no third model was found, and the B1 Pro's own variant price was not readable on the store page.",
+  "O-30: whether the NIIMBOT B4 Pro prints red. The web address says red-black; the page text does not.",
+  "O-30: NIIMBOT's store listing says 42 products but only 24 loaded, so some models may be missing. Pages show both 'Coming Soon' text and Add to Cart buttons, so stock was not confirmed.",
+  "O-30: how the NIIMBOT B4 behaves with other brands' 4 x 6 labels.",
+  "MUNBYN MC240 speed, battery size and labels per charge: the product page was rate-limited and the manual site refused access; search snippets conflict (50 and 150 mm/s).",
+  "MUNBYN RW941AP resolution: the store text read today does not state it.",
+  "Which two-color label widths the MUNBYN RW405B can use: a search snippet of Yahoo Tech's review says 2-inch rolls only, but the page returned 403.",
+  "MakeID EP71 speed, battery and cartridge prices, and MakeID P31S heat-shrink tube sizes: the product pages were rate-limited and the store tool's text omits them.",
+  "A third priced 4-inch thermal transfer printer; formuLABEL, TSC and iDPRT prices were not read on an opened page.",
+  "Recommended label size for a 3 ml vial: the two guides that give one could not be opened.",
+  "Amazon prices for KNAON AirPrint, Phomemo and SUPVAN models: Amazon blocked the reads. Those brands are marked 'none' under link only because no exact listing was verified.",
+  "PCMag, Wirecutter and Forbes pages could not be opened, so their picks are not used.",
+  "Code AFF8 on MUNBYN products without a record: not cart-tested in this job.",
+  "Arrvel's October 2026 4 x 6 printers: the press release returned 403, and it falls outside the 60-day window.",
+  "No recall or labeling-standard change for this category turned up in searches covering November and December 2026."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 205,
+  "cost_usd_list": 4.2140453
+ },
+ "built": "2026-12-30",
+ "name": "Label printers",
+ "programs": [
+  "amazon:us",
+  "awin:makeid",
+  "awin:munbyn",
+  "awin:niimbot"
+ ]
+}

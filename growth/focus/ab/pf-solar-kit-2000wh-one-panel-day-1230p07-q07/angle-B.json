@@ -1,0 +1,368 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got that I could open states in how many months of the year each single-panel kit gets enough sun to refill. On an average day in nine US cities (108 city-months), the 600 W / 1,920 Wh kit refills in 91, the 500 W / 2,009.6 Wh kit in 59, the 400 W / 1,920 Wh kit in 16, and the 350 W / 2,073.6 Wh kit in none.",
+ "standout": 3,
+ "standout_why": "Pages opened and compared:\n- Outbound Power (the only cited page) uses one flat 4-sun-hour day and panel watts x 4 x 0.75. It has no month or city data.\n- StormWatts uses one 4.5-sun-hour day and gives no winter numbers.\n- Station Arena says only 'three to six hours' of strong sun a day.\n- Power Bencher says about five sun hours falls to about three in winter. It names no single-panel kit by city or month.\n- T9 Wild Energy gives no hours for any kit.\n- Closest rival: a Power Bencher blog post linked from its result, but not itself in ChatGPT's results. It has annual output for one 400 W panel in nine cities plus December figures for Chicago, New York and Phoenix. It has no 500 W or 600 W panel and no 2,000 Wh refill by month.\n- Popular Mechanics could not be opened. The manuals, store pages and academic results on the list were not opened for this comparison.",
+ "decides": "Confirms ALLPOWERS R2500 V2 + SP039 (600 W) as the pick. It needs 4.27 sun hours, so it is the only kit computed here that refills on an average December day in Phoenix, Los Angeles, Denver, Miami and Dallas. BLUETTI Elite 200 mini + 500 W wins if 2,000 Wh is a hard minimum, but it is mainly a spring-to-early-fall one-day kit outside the Southwest (12 of 12 months in Phoenix, 9 in Denver, 1 in New York). The 400 W kits pass only in strong-sun months in sunny cities. The BLUETTI Elite 200 V2 + 350 W kit that sold this week passes in no month in any of the nine cities, so the page should say it takes more than a day. No kit is a one-day refill in a northern winter: the 600 W kit gets about 68% in New York and 63% in Chicago on an average December day.",
+ "candidates": [
+  "ALLPOWERS R2500 V2 + SP039 600 W",
+  "BLUETTI Elite 200 mini + 500 W",
+  "ALLPOWERS R2500 V2 + SP037 400 W",
+  "Anker SOLIX S2000 + 400 W Bifacial",
+  "BLUETTI Elite 200 V2 + 350 W"
+ ],
+ "findings": [
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Sun hours to refill from its own panel",
+   "value": "4.27 sun hours",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "1,920 Wh / (600 W x 0.75) = 4.27. Battery and panel watts are the maker's. The 75% factor is the cluster rule and also Outbound Power's method. Calculated, not measured."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + 500 W",
+   "label": "Sun hours to refill from its own panel",
+   "value": "5.36 sun hours",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-500w",
+   "source_title": "Elite 200 mini + 500W",
+   "read": "2026-12-30",
+   "note": "2,009.6 Wh / (500 W x 0.75) = 5.36. Calculated, not measured."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP037 400 W",
+   "label": "Sun hours to refill from its own panel",
+   "value": "6.40 sun hours",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + SP037 400W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "1,920 Wh / (400 W x 0.75) = 6.40. Calculated, not measured."
+  },
+  {
+   "product": "Anker SOLIX S2000 + 400 W Bifacial",
+   "label": "Sun hours to refill from its own panel",
+   "value": "6.70 sun hours",
+   "source": "https://www.ankersolix.com/blogs/solar/solar-panel-sizing-calculator-2000wh-power-station",
+   "source_title": "Anker SOLIX solar panel sizing calculator, 2,000 Wh power station",
+   "read": "2026-12-30",
+   "note": "2,010 Wh / (400 W x 0.75) = 6.70. Anker's page states 2,010 Wh and a 400 W maximum solar input, so a bigger panel cannot shorten this."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + 350 W",
+   "label": "Sun hours to refill from its own panel",
+   "value": "7.90 sun hours",
+   "source": "https://www.bluettipower.com/products/elite-200-v2-pv350",
+   "source_title": "BLUETTI Elite 200 V2+350W Solar",
+   "read": "2026-12-30",
+   "note": "2,073.6 Wh / (350 W x 0.75) = 7.90. Calculated, not measured."
+  },
+  {
+   "product": "general",
+   "label": "City-months out of 108 whose average day refills each kit",
+   "value": "600 W / 1,920 Wh: 91; 500 W / 2,009.6 Wh: 59; 400 W / 1,920 Wh: 16; 400 W / 2,010 Wh: 9; 350 W / 2,073.6 Wh: 0",
+   "source": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+   "source_title": "PVWatts V8 API documentation",
+   "read": "2026-12-30",
+   "note": "Count of months where PVWatts solrad_monthly (kWh/m2/day, the same as sun hours) is at least the kit's sun hours. Nine cities x 12 months. Panel faces south at a fixed tilt about equal to latitude. The values are monthly averages from typical-year weather, so a cloudless day will usually beat them. The city rows below hold the inputs."
+  },
+  {
+   "product": "general",
+   "label": "Months of 12 that refill, by city: 600 W / 1,920 Wh kit",
+   "value": "Phoenix 12, Los Angeles 12, Denver 12, Miami 12, Dallas 12, Atlanta 10, New York 8, Chicago 7, Seattle 6",
+   "source": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+   "source_title": "PVWatts V8 API documentation",
+   "read": "2026-12-30",
+   "note": "Months with at least 4.27 sun hours: 12+12+12+12+12+10+8+7+6 = 91."
+  },
+  {
+   "product": "general",
+   "label": "Months of 12 that refill, by city: 500 W / 2,009.6 Wh kit",
+   "value": "Phoenix 12, Los Angeles 10, Denver 9, Miami 9, Atlanta 7, Dallas 6, Chicago 3, Seattle 2, New York 1",
+   "source": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+   "source_title": "PVWatts V8 API documentation",
+   "read": "2026-12-30",
+   "note": "Months with at least 5.36 sun hours: 12+10+9+9+7+6+3+2+1 = 59. Miami's October clears by under 0.01 hour."
+  },
+  {
+   "product": "general",
+   "label": "Months of 12 that refill, by city: 400 W / 1,920 Wh kit",
+   "value": "Phoenix 8, Los Angeles 5, Dallas 2, Miami 1; Denver, Atlanta, Chicago, New York and Seattle 0",
+   "source": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+   "source_title": "PVWatts V8 API documentation",
+   "read": "2026-12-30",
+   "note": "Months with at least 6.40 sun hours: 8+5+2+1 = 16. Dallas's July and Miami's March clear by under 0.02 hour. Denver's best month is 6.37."
+  },
+  {
+   "product": "general",
+   "label": "Months of 12 that refill, by city: Anker S2000 + 400 W",
+   "value": "Phoenix 6, Los Angeles 3; the other seven cities 0",
+   "source": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+   "source_title": "PVWatts V8 API documentation",
+   "read": "2026-12-30",
+   "note": "Months with at least 6.70 sun hours: 6+3 = 9."
+  },
+  {
+   "product": "general",
+   "label": "Phoenix sun hours a day, Jan to Dec",
+   "value": "5.50, 6.06, 6.83, 7.51, 7.43, 7.41, 6.67, 6.78, 6.96, 6.50, 5.98, 5.44",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=33.45&lon=-112.07&system_capacity=0.6&azimuth=180&tilt=33&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Phoenix",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 33 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Los Angeles sun hours a day, Jan to Dec",
+   "value": "5.03, 5.42, 6.04, 6.63, 6.06, 6.63, 6.89, 7.26, 6.90, 6.15, 5.61, 4.62",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=34.05&lon=-118.24&system_capacity=0.6&azimuth=180&tilt=34&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Los Angeles",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 34 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Denver sun hours a day, Jan to Dec",
+   "value": "4.68, 5.55, 6.14, 6.20, 5.94, 6.31, 6.18, 6.17, 6.37, 5.65, 5.31, 4.58",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=39.74&lon=-104.99&system_capacity=0.6&azimuth=180&tilt=40&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Denver",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 40 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Dallas sun hours a day, Jan to Dec",
+   "value": "4.43, 4.70, 5.12, 5.57, 5.65, 6.31, 6.40, 6.43, 6.19, 5.34, 4.50, 4.38",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=32.78&lon=-96.80&system_capacity=0.6&azimuth=180&tilt=33&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Dallas",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 33 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Atlanta sun hours a day, Jan to Dec",
+   "value": "4.08, 4.55, 4.93, 5.69, 5.81, 5.47, 5.58, 5.57, 5.54, 5.45, 4.59, 3.88",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=33.75&lon=-84.39&system_capacity=0.6&azimuth=180&tilt=34&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Atlanta",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 34 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Miami sun hours a day, Jan to Dec",
+   "value": "5.02, 5.67, 6.42, 6.23, 5.89, 5.38, 5.71, 5.77, 5.56, 5.36, 5.16, 4.71",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=25.76&lon=-80.19&system_capacity=0.6&azimuth=180&tilt=26&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Miami",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 26 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Chicago sun hours a day, Jan to Dec",
+   "value": "2.99, 4.05, 4.35, 4.99, 5.09, 5.44, 5.94, 5.52, 5.21, 4.13, 3.27, 2.67",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=41.88&lon=-87.63&system_capacity=0.6&azimuth=180&tilt=42&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Chicago",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 42 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "New York sun hours a day, Jan to Dec",
+   "value": "3.58, 4.34, 4.54, 4.92, 5.04, 5.26, 5.39, 5.20, 5.04, 4.05, 3.27, 2.88",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=40.71&lon=-74.01&system_capacity=0.6&azimuth=180&tilt=41&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, New York",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 41 degree tilt."
+  },
+  {
+   "product": "general",
+   "label": "Seattle sun hours a day, Jan to Dec",
+   "value": "1.96, 2.83, 3.49, 4.76, 5.21, 4.98, 5.43, 5.89, 4.72, 3.24, 1.89, 1.60",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=47.61&lon=-122.33&system_capacity=0.6&azimuth=180&tilt=48&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, Seattle",
+   "read": "2026-12-30",
+   "note": "solrad_monthly, kWh/m2/day, south-facing, 48 degree tilt."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Average December day refill, New York",
+   "value": "about 1,297 Wh, 68% of the battery",
+   "source": "https://developer.nlr.gov/api/pvwatts/v8.json?api_key=DEMO_KEY&lat=40.71&lon=-74.01&system_capacity=0.6&azimuth=180&tilt=41&array_type=0&module_type=0&losses=14",
+   "source_title": "PVWatts V8, New York",
+   "read": "2026-12-30",
+   "note": "2.882 h x 600 W x 0.75 = 1,297 Wh; / 1,920 = 68%. Same sum: Chicago 1,200 Wh (63%), Denver 2,061 Wh (107%), Phoenix 2,449 Wh (128%)."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Cloudless December day, panel flat on the ground, Denver",
+   "value": "about 1,312 Wh, 68% of the battery",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=CLRSKY_SFC_SW_DWN,ALLSKY_SFC_SW_DWN&community=RE&longitude=-104.99&latitude=39.74&format=JSON",
+   "source_title": "NASA POWER climatology 2001-2025, Denver",
+   "read": "2026-12-30",
+   "note": "NASA clear-sky horizontal sun for December is 2.9158 kWh/m2/day; x 600 W x 0.75 = 1,312 Wh. Tilted to 40 degrees, Denver's average December day gives 2,061 Wh. Standing the panel up decides whether it refills in winter."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Cloudless December day, panel flat on the ground, Phoenix",
+   "value": "about 1,619 Wh, 84% of the battery",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=CLRSKY_SFC_SW_DWN,ALLSKY_SFC_SW_DWN&community=RE&longitude=-112.07&latitude=33.45&format=JSON",
+   "source_title": "NASA POWER climatology 2001-2025, Phoenix",
+   "read": "2026-12-30",
+   "note": "3.5974 h x 600 W x 0.75 = 1,619 Wh; / 1,920 = 84%."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Cloudless December day, panel flat on the ground, New York",
+   "value": "about 1,102 Wh, 57% of the battery",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=CLRSKY_SFC_SW_DWN,ALLSKY_SFC_SW_DWN&community=RE&longitude=-74.01&latitude=40.71&format=JSON",
+   "source_title": "NASA POWER climatology 2001-2025, New York",
+   "read": "2026-12-30",
+   "note": "2.4499 h x 600 W x 0.75 = 1,102 Wh; / 1,920 = 57%."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Store price per Wh refilled on a 4-sun-hour day",
+   "value": "$0.73 per Wh",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "$1,308.05 / (600 W x 0.75 x 4 h = 1,800 Wh) = $0.73. Lowest of the five kits. In stock, one variant."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP037 400 W",
+   "label": "Store price per Wh refilled on a 4-sun-hour day",
+   "value": "$0.87 per Wh",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + SP037 400W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "$1,048 / (400 W x 0.75 x 4 h = 1,200 Wh) = $0.87. Cheapest kit to buy. The 600 W kit costs $260.05 more and adds 600 Wh on the same day."
+  },
+  {
+   "product": "Anker SOLIX S2000 + 400 W Bifacial",
+   "label": "Store price per Wh refilled on a 4-sun-hour day",
+   "value": "$1.08 per Wh",
+   "source": "https://www.ankersolix.com/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "$1,299.99 bundle / (400 W x 0.75 x 4 h = 1,200 Wh) = $1.08. The page lists 6 to 8 weeks' shipping for orders placed Dec. 28 or later. The station weighs 35.7 lb."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + 500 W",
+   "label": "Store price per Wh refilled on a 4-sun-hour day",
+   "value": "$1.10 per Wh",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-500w",
+   "source_title": "Elite 200 mini + 500W",
+   "read": "2026-12-30",
+   "note": "$1,649 / (500 W x 0.75 x 4 h = 1,500 Wh) = $1.10. The page says stations ordered on or after Dec. 13 ship from Jan. 18. BLUETTI's 500 W panel page shows '1.20' as that panel's ship date."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 + 350 W",
+   "label": "Store price per Wh refilled on a 4-sun-hour day",
+   "value": "$1.48 per Wh",
+   "source": "https://www.bluettipower.com/products/elite-200-v2-pv350",
+   "source_title": "BLUETTI Elite 200 V2+350W Solar",
+   "read": "2026-12-30",
+   "note": "$1,549 / (350 W x 0.75 x 4 h = 1,050 Wh) = $1.48. The page says the station ships in late January."
+  },
+  {
+   "product": "BLUETTI SORA 500 (panel in the Elite 200 mini + 500 W kit)",
+   "label": "Measured panel output",
+   "value": "about 400 W of 500 W rated (80%)",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Impulse Gamer averaged 'closer to 400 W' into an Elite 300 in Australian midwinter. At that rate 2,009.6 Wh / 400 W = 5.0 hours. The review lists 28.4 lb and 49.1 V open-circuit."
+  },
+  {
+   "product": "BLUETTI SORA 500 (panel in the Elite 200 mini + 500 W kit)",
+   "label": "Second measured panel output",
+   "value": "401 W",
+   "source": "https://www.iphoneincanada.ca/2026/06/26/hands-on-bluetti-apex-300-sora-500-review/",
+   "source_title": "Hands-On: BLUETTI Apex 300 + SORA 500 Review",
+   "read": "2026-12-30",
+   "note": "A single reading by iPhone in Canada into an Apex 300. 401 / 500 = 80%, slightly better than the 75% used for the refill hours."
+  },
+  {
+   "product": "general",
+   "label": "Measured output of 200 W-class folding panels",
+   "value": "56% to 88% of rating; BLUETTI 200 W measured 150 W (75%)",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-portable-solar-panel",
+   "source_title": "OutdoorGearLab, Best Portable Solar Panels",
+   "read": "2026-12-30",
+   "note": "OutdoorGearLab measured on a clear day at 6,300 ft. Range is Grecell 112 / 200 W to EcoFlow 193 / 220 W. This supports 75% as a planning figure. It tested no panel above 220 W."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Panel weight, folded size and working voltage",
+   "value": "27.5 lb; 23.6 x 35.7 x 1.9 in folded; 44 V",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039",
+   "read": "2026-12-30",
+   "note": "Maker's figures. 600 W / 27.5 lb = 21.8 W per lb, against 500 W / 28.4 lb = 17.6 W per lb for the SORA 500. Sold alone at $449."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Station input limit against the panel",
+   "value": "572 W at 13 A, above the 450 W used for the refill hours",
+   "source": "https://www.nikktech.com/main/articles/gadgets/portable-batteries/16558-allpowers-r2500-v2-portable-power-station-review",
+   "source_title": "ALLPOWERS R2500 V2 Portable Power Station Review",
+   "read": "2026-12-30",
+   "note": "13 A x 44 V = 572 W. NikKTech lists 12-150 V / 13 A / 1,000 W and Andro-News also gives 13 A, while Dealectric's kit record says 20 A. Settle that before printing an amp figure. The refill hours hold either way."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Station weight",
+   "value": "24.5 kg (54 lb)",
+   "source": "https://andro-news.com/en/allpowers-r2500-v2-review/",
+   "source_title": "Allpowers R2500 V2 Review",
+   "read": "2026-12-30",
+   "note": "24.5 x 2.2046 = 54.0 lb. Station plus SP039 = 81.5 lb, or 1,920 / 81.5 = 23.6 Wh per lb."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Station weight and solar input",
+   "value": "18.8 kg (41.45 lb); 12-60 V, 25 A, 1,000 W max",
+   "source": "https://www.firstquadcopter.com/accessories/power-stations/bluetti-elite-200-mini/",
+   "source_title": "Bluetti Elite 200 Mini: 2kWh Portable Power Station in Just 18.8 kg",
+   "read": "2026-12-30",
+   "note": "Station plus SORA 500 = 41.45 + 28.4 = 69.9 lb, or 2,009.6 / 69.9 = 28.8 Wh per lb. That is 11.6 lb lighter than the ALLPOWERS kit."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + 500 W",
+   "label": "Cold-morning voltage check",
+   "value": "about 54 V, under the station's 60 V limit",
+   "source": "https://stationarena.com/products/bluetti-ac200l/solar-panels",
+   "source_title": "Solar Panels for the BLUETTI AC200L: Four Panels Max It Out",
+   "read": "2026-12-30",
+   "note": "49.1 V x 1.10 = 54.0 V, using Station Arena's 10% allowance at -10 C. One panel fits; two in series would not."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Measured usable capacity",
+   "value": "1.91 kWh of 2,073.6 Wh rated",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "Portable Power Meets Lab-Grade Reliability: BLUETTI Elite 200 V2 Review",
+   "read": "2026-12-30",
+   "note": "StorageReview measured it. 1,910 / 2,073.6 = 92%. $1,549 kit / 1,910 Wh = $0.81 per usable Wh. The only candidate with a measured capacity I could open."
+  }
+ ],
+ "unsourced": [
+  "A named reviewer's measured watts for the ALLPOWERS SP039 600 W panel. ALLPOWERS' listing gives ratings only, solargenerators.to has no measurement, and the DIY Solar Forum owner thread returned 403.",
+  "SP039 open-circuit voltage and maximum-power current. ALLPOWERS product pages returned 429, and the store data gives only 44 V.",
+  "ALLPOWERS' own statement of the R2500 V2 solar input amps. The US product page returned 429, two reviewers say 13 A, and Dealectric's record says 20 A.",
+  "Current SP037 V6.0 voltages and the manual's 260-320 W real-output line. manuals.plus and device.report returned 403.",
+  "Measured usable Wh for the R2500 V2, Elite 200 mini and Anker S2000, so cost per usable Wh is given only for the Elite 200 V2. NikKTech's result is in a chart image I could not read.",
+  "Anker PS400 open-circuit voltage and weight, and the S2000 input voltage range, from an opened page. The Anker panel page returned 404, B&H 403, and RV Parts Giant and Off Grid Source 429.",
+  "The B&H price ChatGPT showed for the Anker kit. B&H returned 403; Anker's own store price was read instead.",
+  "The Verge's 509 W reading for the SORA 500. It appeared only in search summaries, and the syndicated copy I tried returned 404.",
+  "OutdoorGearLab's refill table (500 W refills 2,000 Wh in 5.0 sun hours). It was not on the two OutdoorGearLab pages I opened.",
+  "An in-stock Jackery 2,000 Wh kit with one 500 W panel. Jackery's store shows Explorer 2000 v2 + SolarSaga 500W ($1,799) and HomePower 2000 Plus v2 + 500W ($1,889) as unavailable, so neither is a candidate."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 106,
+  "cost_usd_list": 3.5576532
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Anker's own S2000 limits (60 V open-circuit, 12.5 A short-circuit, 400 W) shut out every larger single folding panel here: BLUETTI's 500 W (13.31 A), ALLPOWERS' 600 W (14.99 A) and even ALLPOWERS' current 400 W (14.42 A). The ALLPOWERS R2500 V2 (12-150 V, 20 A, 1,000 W) takes any of the three.",
+ "standout": 2,
+ "standout_why": "Pages opened: Outbound Power (the cited page), StormWatts, StationArena's AC200L page, Powerbencher and T9 Wild Energy. Outbound Power has part of it: it says the S2000's 400 W panel already fills the station's solar input and that 400 W recovers about 60% of the battery a day at 4 sun hours. It gives no S2000 amp limit, tests no other panel against it, and does not mention the ALLPOWERS R2500 V2, SP039 or SORA 500. StormWatts names the SORA 500 but says it gives no separate electrical specs for it. StationArena's AC200L page lists the PS400 at 57.6 V and allows about 10% extra voltage at -10 C, but only against the AC200L's 145 V limit. Powerbencher gives no volt or amp limits at all. T9 Wild Energy checks volts and amps for other pairs, not these kits. The BLUETTI manuals and datasheets in the result list were not opened. Not a 3 because the S2000 kit already loses on refill hours; this explains why and shows it cannot be fixed later with a bigger panel.",
+ "decides": "It confirms ALLPOWERS R2500 V2 + SP039 as the pick. The panel fits on volts and on the US page's 20 A limit, the panel ships with an MC4 to XT60 cable, and the 150 V input leaves far more cold-weather room than a 60 V input. If the 13 A figure printed by two reviewers is right, the panel tops out near 572 W instead of 600 W and the refill moves only from about 4.3 to 4.5 sun hours. For a full 2,000 Wh, BLUETTI Elite 200 mini + 500 W fits, with room for a cold morning, but the shopper should confirm the MC4 to XT60 cable. The Anker S2000 + 400 W kit should be named as the one that cannot be upgraded to a bigger panel, and as a tight fit in the cold.",
+ "candidates": [
+  "ALLPOWERS R2500 V2 + SP039 600 W",
+  "BLUETTI Elite 200 mini + SORA 500 500 W",
+  "ALLPOWERS R2500 V2 + SP037 400 W",
+  "BLUETTI AC200PL + SORA 500 500 W",
+  "Anker SOLIX S2000 + PS400 400 W",
+  "Jackery Explorer 2000 v2 + SolarSaga 500 X",
+  "BLUETTI Elite 200 V2 + 350 W",
+  "EcoFlow DELTA 3 Max + one 400 W panel"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Solar input limits, Anker's statement",
+   "value": "400 W maximum; total open-circuit voltage up to 60 V; total short-circuit current up to 12.5 A; panels in parallel only, never in series",
+   "source": "https://service.ankersolix.com/article-description/How-do-I-connect-solar-panels-to-Anker-SOLIX-S2000-and-does-it-support-series-connections",
+   "source_title": "How do I connect solar panels to Anker SOLIX S2000, and does it support series connections? (Anker SOLIX support)",
+   "read": "2026-12-30",
+   "note": "Anker warns that series wiring pushes voltage above 60 V and can permanently damage the unit. Port is XT60i."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Panels over 400 W, Anker's exclusion",
+   "value": "Not recommended; input is capped at 400 W. Ranges: 11-28 V at 8.2 A max, or 28-60 V at 12.5 A max",
+   "source": "https://service.ankersolix.com/article-description/Can-I-use-solar-panels-rated-over-400W-to-charge-Anker-SOLIX-S2000",
+   "source_title": "Can I use solar panels rated over 400W to charge Anker SOLIX S2000? (Anker SOLIX support)",
+   "read": "2026-12-30",
+   "note": "Best case for one 400 W panel at the cluster's 75% rule: 2,010 / 300 = 6.7 sun hours. A bigger panel cannot shorten it below what a 400 W input allows."
+  },
+  {
+   "product": "Anker SOLIX PS400 400 W panel",
+   "label": "Panel electrical ratings",
+   "value": "57.6 V open-circuit, 8.75 A short-circuit, 48 V and 8.33 A operating",
+   "source": "https://service.ankersolix.com/product-description/a085g00000GjEP0AAN?recordId=a085g00000GjEP0AAN",
+   "source_title": "Anker SOLIX PS400 Portable Solar Panel (Anker SOLIX support)",
+   "read": "2026-12-30",
+   "note": "Fits the S2000 on paper with 2.4 V to spare (60 - 57.6), about 4%. A second PS400 breaks Anker's rule either way: 17.5 A in parallel, 115.2 V in series. The page does not label the panel Bifacial; Solar Gen Advisor lists the same 57.6 V and 8.75 A for the PS400 Bifacial."
+  },
+  {
+   "product": "Anker SOLIX S2000 + PS400",
+   "label": "Cold-morning voltage",
+   "value": "About 63 V at -10 C against a 60 V limit (our arithmetic)",
+   "source": "https://www.solargenadvisor.com/anker-solix-solar-panels/",
+   "source_title": "Anker SOLIX Solar Panels (2026): PS100, PS200, PS400 + Pairing (Solar Gen Advisor)",
+   "read": "2026-12-30",
+   "note": "Solar Gen Advisor puts the rise at roughly 10% at -10 C from a typical -0.3% per C coefficient and says Anker publishes no coefficient. 57.6 x 1.10 = 63.4 V. The same page still treats one PS400 per input as within Anker's design, so present this as a caution, not a ban."
+  },
+  {
+   "product": "Anker SOLIX S2000 + PS400",
+   "label": "Named site that rules the pair out",
+   "value": "StationArena puts the PS200 and PS400 Bifacial on its 'Solar panels that won't work' list for the S2000 because they cross 60 V in the cold",
+   "source": "https://stationarena.com/products/anker-solix-s2000/solar-panels",
+   "source_title": "Anker SOLIX S2000 Solar Panels: Why It Takes Five Hours on Solar (StationArena)",
+   "read": "2026-12-30",
+   "note": "StationArena's judgement from published specs, not a test, and it conflicts with stores that sell the pair as a kit. This page was not among ChatGPT's results."
+  },
+  {
+   "product": "Anker SOLIX S2000 + 400 W panel",
+   "label": "Refill time, named reviewer",
+   "value": "Anker quotes 3 to 4 hours from 20% to 80% with a 400 W panel; Off Grid Current estimates roughly 7 hours of strong sun from empty to full, more than one day in most places",
+   "source": "https://www.offgridcurrent.com/reviews/anker-solix-s2000/",
+   "source_title": "Anker SOLIX S2000 Review (2026) (Off Grid Current)",
+   "read": "2026-12-30",
+   "note": "Estimate, not a timed test."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Solar input limits, US store",
+   "value": "12-150 V, 20 A, 1,000 W max",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "Spec table on the 600 W kit page. The kit's store text names the XT60 port. AC and solar together up to 2,000 W."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Conflicting amp limit in reviews",
+   "value": "12-150 V at 13 A, 1,000 W",
+   "source": "https://www.nikktech.com/main/articles/gadgets/portable-batteries/16558-allpowers-r2500-v2-portable-power-station-review",
+   "source_title": "ALLPOWERS R2500 V2 Portable Power Station Review (Nikktech)",
+   "read": "2026-12-30",
+   "note": "Andro-news prints the same 13 A (https://andro-news.com/en/allpowers-r2500-v2-review/, read 2026-12-30). ALLPOWERS' US page says 20 A. At 13 A the SP039 tops out at 13 x 44 V = 572 W: 1,920 / (572 x 0.75) = 4.5 sun hours, against 1,920 / (600 x 0.75) = 4.3 at the full 600 W."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W panel",
+   "label": "Panel electrical ratings",
+   "value": "52.8 V open-circuit, 14.99 A short-circuit, 44 V and 13.63 A at maximum power, MC4",
+   "source": "https://mejbe.com/allpowers-sp-039-600w-mobile-photovoltaic-panel",
+   "source_title": "ALLPOWERS SP-039 (Mejbe, retailer)",
+   "read": "2026-12-30",
+   "note": "The retailer page names the S2000 Pro, R4000, R3500, R2500 and R1500 as working stations; it does not name the R2500 V2, which ALLPOWERS sells as a kit with this panel. The maker's US text confirms 44 V. Over Anker's 12.5 A S2000 limit."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W panel",
+   "label": "Cable in the box and panel-only price",
+   "value": "MC4 to XT60 cable and a 1.5 m MC4 extension cable included; $449.00, in stock",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool. No extra adapter is needed for the R2500 V2's XT60 port. Folded weight 27.5 lb."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039",
+   "label": "Fit and room for a second panel",
+   "value": "One panel: 52.8 V of 150 V and 14.99 A of 20 A. Two in series: 105.6 V and 14.99 A, inside the limits but capped at 1,000 W. Two in parallel: about 30 A, over the limit",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "Our arithmetic from the kit page's limits and the SP039 ratings above; ALLPOWERS does not state the two-panel case. A 10% cold rise takes one panel to about 58 V."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039",
+   "label": "Store price",
+   "value": "$1,308.05, in stock",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "Store check tool, single variant 48908323750041. Station and panel ship separately, per the page."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Solar cable with the bare station",
+   "value": "Not included; Andro-news lists only the station, AC cable and manual in the box",
+   "source": "https://andro-news.com/en/allpowers-r2500-v2-review/",
+   "source_title": "Allpowers R2500 V2 Review (Andro-news)",
+   "read": "2026-12-30",
+   "note": "Matters if the station and panel are bought apart; the SP039 brings its own XT60 cable."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400 W panel",
+   "label": "Panel electrical ratings, current version",
+   "value": "36.5 V open-circuit, 14.42 A short-circuit, 30.5 V and 13.11 A at maximum power",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037 400W Solar Panel)",
+   "read": "2026-12-30",
+   "note": "Fits the R2500 V2 (150 V, 20 A). Over Anker's 12.5 A S2000 limit despite being a 400 W panel. ALLPOWERS tells buyers to check a station's voltage and current limits before connecting several panels. The R2500 V2 + SP037 kit is $1,048.00 (store search, 2026-12-30)."
+  },
+  {
+   "product": "BLUETTI SORA 500 500 W panel",
+   "label": "Panel electrical ratings",
+   "value": "49.1 V open-circuit, 13.31 A short-circuit, 40.92 V and 12.22 A at maximum power",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review (Impulse Gamer, Andrew Paul, 2026-08-02)",
+   "read": "2026-12-30",
+   "note": "Solar Go Gear prints the same four figures. Over Anker's 12.5 A S2000 limit. A 10% cold rise takes it to about 54 V, still under a 60 V input."
+  },
+  {
+   "product": "BLUETTI SORA 500 500 W panel",
+   "label": "Measured output",
+   "value": "401 W into a BLUETTI Apex 300",
+   "source": "https://www.iphoneincanada.ca/2026/06/26/hands-on-bluetti-apex-300-sora-500-review/",
+   "source_title": "Hands-On: BLUETTI Apex 300 + SORA 500 Review (iPhone in Canada)",
+   "read": "2026-12-30",
+   "note": "Impulse Gamer averaged closer to 400 W, using an Elite 300. At a steady 401 W, 2,009.6 Wh takes about 5.0 hours before charging losses. Neither test used the Elite 200 mini."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Solar input limits",
+   "value": "12-60 V, 25 A, 1,000 W max, XT60",
+   "source": "https://tysonsgearlab.com/bluetti/elite-200-mini/",
+   "source_title": "BLUETTI Elite 200 Mini Review, Comparison & Specifications (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "First Quadcopter prints the same figures. BLUETTI's own page confirms only the 1,000 W. One SORA 500 fits: 49.1 V and 13.31 A. Two in parallel reach 26.62 A, just over 25 A; two in series reach 98.2 V, over 60 V."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Solar cable in the station's box",
+   "value": "None listed: station, AC cable, 2 Anderson terminals, 1 Anderson connector, grounding screw, quick start guide",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-portable-power-station",
+   "source_title": "Elite 200 mini portable power station (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "Impulse Gamer reports an MC4-to-XT60/DC adapter in the SORA 500's own box, but BLUETTI's US panel page did not show box contents. Tell the shopper to confirm the cable."
+  },
+  {
+   "product": "BLUETTI 20 A MC4 to XT60 solar cable",
+   "label": "Compatible models, BLUETTI's list",
+   "value": "Apex 200, Apex 300, Elite 100 V2, Elite 200 V2, Elite 300, Elite 400; the Elite 200 mini is not on the list; $29.00",
+   "source": "https://www.bluettipower.com/products/apex300-solar-charging-cable",
+   "source_title": "Apex 300 Solar Charging Cable (20A MC4 to XT60) (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "An omission, not a stated exclusion: the mini also uses XT60 and one SORA 500 stays under 20 A. Stock wording on the page is out of date, so stock is unclear."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + 500 W",
+   "label": "Store price and ship date",
+   "value": "$1,649.00; station orders ship starting Jan 18",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-500w",
+   "source_title": "Elite 200 mini + 500W (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "BLUETTI's 500 W panel page says the panel ships 1.20 for orders placed on or after Nov 17, so the kit completes when the panel arrives. 2,009.6 / (500 x 0.75) = 5.4 sun hours."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Panel exclusion, BLUETTI's manual",
+   "value": "Do not use solar panels with open-circuit voltage higher than 60 V; input is 12-60 V",
+   "source": "https://www.manualslib.com/manual/3601395/Bluetti-Elite-200-V2.html",
+   "source_title": "BLUETTI Elite 200 V2 User Manual (ManualsLib)",
+   "read": "2026-12-30",
+   "note": "StationArena lists the input at 20 A and 1,000 W, so one SORA 500 fits on paper. The one-panel kit we list uses 350 W: 2,073.6 / (350 x 0.75) = 7.9 sun hours, more than one day."
+  },
+  {
+   "product": "BLUETTI AC200PL",
+   "label": "Solar input limits",
+   "value": "12-145 V, 15 A, 1,200 W max, Aviation socket",
+   "source": "https://www.campingsolar.us/bluetti-ac200pl-solar-generator-review-rv-guide/",
+   "source_title": "BLUETTI AC200PL Review: 2,304Wh, 2,400W and a 145V Solar Input for RVs (CampingSolar)",
+   "read": "2026-12-30",
+   "note": "One SORA 500 fits: 49.1 V and 13.31 A. The panel has MC4 plugs, so it needs an MC4 to Aviation lead; Power Station Lab says BLUETTI includes the solar cable (https://powerstationlab.com/best-solar-panels-for-bluetti-ac200pl/, read 2026-12-30). A second SORA 500 must go in series (98.2 V), not parallel (26.62 A)."
+  },
+  {
+   "product": "BLUETTI AC200PL + SORA 500",
+   "label": "Kit price at the seller ChatGPT showed",
+   "value": "$2,025.00 with one 500 W panel",
+   "source": "https://powerfitshop.com/search?q=AC200PL+SORA500",
+   "source_title": "Power Fit Shop search results",
+   "read": "2026-12-30",
+   "note": "The listing does not say whether an MC4 to Aviation cable is in the kit. 2,304 / (500 x 0.75) = 6.1 sun hours."
+  },
+  {
+   "product": "Jackery Explorer 2000 v2 + SolarSaga 500 X",
+   "label": "Why a 500 W panel does not help here",
+   "value": "The station takes 400 W at most across both DC8020 ports, 12 A per port and 21 A combined",
+   "source": "https://stormwatts.com/articles/solar-generator-kits-compared-same-panel-watts/",
+   "source_title": "Solar Generator Kits Compared at the Same Panel Watts (StormWatts)",
+   "read": "2026-12-30",
+   "note": "Already in ChatGPT's results, so not new. The 500 X is six 85 W panels, not one folding panel. Jackery's kit variant is $1,799.00 and unavailable (https://www.jackery.com/products/jackery-solar-generator-2000-v2, store check 2026-12-30)."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Solar input limits",
+   "value": "One input: 11-60 V, 13 A, 500 W max",
+   "source": "https://backuppowerhub.com/ecoflow-solar-input-specs/",
+   "source_title": "EcoFlow Solar Input Specs: Every Model's Max Watts & Voltage (2026) (Backup Power Hub)",
+   "read": "2026-12-30",
+   "note": "StormWatts, citing the manual, gives total open-circuit voltage within 60 V and short-circuit current within 18 A. EcoFlow's 400 W portable panel (48 V, 11 A, per T9 Wild Energy) fits: 2,048 / (400 x 0.75) = 6.8 sun hours."
+  }
+ ],
+ "unsourced": [
+  "ALLPOWERS' own R2500 V2 manual, to settle 20 A (US kit page) against 13 A (Nikktech, Andro-news): ALLPOWERS' user guide page lists only the older R2500 guide, and the manuals.plus copy returned 403.",
+  "SP039 volts and amps from ALLPOWERS itself: the US product page was rate limited (429), and the manual PDF had no readable text. The figures come from a retailer page; the maker's US text confirms only 44 V.",
+  "Voltage temperature coefficients for the PS400, SORA 500 and SP039: absent from every page that opened, so the cold-voltage figures use Solar Gen Advisor's roughly 10% at -10 C.",
+  "Anker's S2000 user guide and datasheet PDFs (403), and any Anker statement on cold weather with the PS400.",
+  "BLUETTI's own statement of the Elite 200 mini's volt and amp limits, and its answer on third-party panels: the Tech Specs and FAQ text did not load.",
+  "Whether BLUETTI's US Elite 200 mini + 500 W kit includes an MC4 to XT60 cable.",
+  "A test of either pick as a pair (R2500 V2 with SP039, or Elite 200 mini with SORA 500), empty to full on solar. ZDNET's story on Yahoo, headlined that the SORA 500 recharged a 2,000 Wh station in a day, returned 403; a search summary mentioned a 463 W peak, but the page was not read, so do not use it.",
+  "Jackery's per-port rule for the Explorer 2000 v2: a search summary of Jackery's FAQ said one port alone takes 200 W, but the FAQ page returned 403, so do not use it.",
+  "Solar limits for Jackery's HomePower 2000 Plus v2 from Jackery's own page (429 or cut off). Its 500 W variant is $1,889.00 and unavailable in Jackery's store.",
+  "Today's price for the Anker S2000 + 400 W kit: B&H returned 403 and the store check tool returned 404 for Anker SOLIX's store."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 135,
+  "cost_usd_list": 4.0942108
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "angle": "B",
+ "gap": "None of the ChatGPT results I could read states how many of a panel's 400 W a power station can take at its amp limit: on a 10 A input the ALLPOWERS SP037 V6.0 tops out at 305 W, the current Renogy suitcase (G2) at 337 W and the EcoFlow Lightweight at 345 W, while a 48 V Anker PS400 passes its full 400 W.",
+ "standout": 2,
+ "standout_why": "Compared against thisWATT, Reaload, HomePowerUp, Watt Versus, SolarReviews and EcoFlow's manual, all read 2026-12-30. thisWATT screens panels by open-circuit volts and short-circuit amps and says a 220 W input cannot deliver 400 W, but computes no watts per panel at an amp limit. Reaload gives one amp-related loss (about 280-300 W), caused by a cable that forces 8 A car-charge mode, not by the panel's voltage. HomePowerUp only says a 400 W panel on a 300 W input charges at 300 W. thisWATT and Reaload use the older Renogy G1 figures (about 40 V, 10 A), and HomePowerUp lists the older 40.8 lb SP037. Not checked: Consumer Reports (HTTP 403), The Verge (fetch refused), the Renogy product page (HTTP 429), the Renogy CA datasheet (404), and the Renogy blog, whose review text did not come through. Outside ChatGPT's results, Power Station Arena lists watts per station for the Renogy G2 (288 W on most) but does not explain the method on its page. Scored 2, not 3, because the loss only appears in very strong sun: at 75% output the SP037 runs at 9.84 A, just inside a 10 A input.",
+ "decides": "It confirms the ALLPOWERS SP037 as the value pick and adds a condition. Its rated 13.11 A fits a 14.5 A, 15 A or 20 A solar input, and at a typical 300 W it also fits a 10 A input. Even capped at 305 W it costs less per watt than the Renogy suitcase or EcoFlow Lightweight, and both of those were sold out at their makers' stores on 2026-12-30. A shopper with a 10 A station who wants the full 400 W in peak sun should choose a panel working at 40 V or more. The SP037 does not win on weight: the Renogy blanket and EcoFlow Lightweight give more watts per pound.",
+ "candidates": [
+  "ALLPOWERS SP037 V6.0 400W",
+  "Renogy 400W Lightweight Suitcase (G2)",
+  "JJNSOLAR 400W Portable",
+  "Renogy 400W N-Type Blanket",
+  "EcoFlow 400W Lightweight",
+  "Anker SOLIX PS400 Bifacial",
+  "EcoFlow 400W (original)"
+ ],
+ "findings": [
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Electrical rating",
+   "value": "30.5 V working, 13.11 A; 36.5 V open-circuit, 14.42 A short-circuit",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "Maker's figures. 30.5 V x 13.11 A = 400 W."
+  },
+  {
+   "product": "BLUETTI AC180",
+   "label": "Solar input limit and battery",
+   "value": "12-60 V, 10 A, 500 W max; 1,152 Wh",
+   "source": "https://www.bluettipower.com/pages/ac180",
+   "source_title": "BLUETTI AC180",
+   "read": "2026-12-30",
+   "note": "Example of a 10 A station. The 500 W headline does not mean a 30 V panel can deliver 400 W."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Most a 10 A input can take",
+   "value": "305 W",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 30.5 V x 10 A = 305 W, 95 W under the rating. The 10 A limit is from BLUETTI's AC180 page. The cap starts at 10 / 13.11 = 76% of rated current."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Current at 75% output",
+   "value": "9.84 A",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 400 W x 75% = 300 W; 300 W / 30.5 V = 9.84 A, just inside a 10 A input. Assumes the working voltage holds; heat lowers it, which raises the current for the same watts."
+  },
+  {
+   "product": "Renogy 400W Lightweight Suitcase (G2)",
+   "label": "Most a 10 A input can take",
+   "value": "337 W",
+   "source": "https://stationarena.com/solar-panels/renogy-400w-lightweight-solar-suitcase-rsp400lsc-g2",
+   "source_title": "Renogy 400W Mono N-Type Lightweight Portable Solar Suitcase (RSP400LSC-G2) - Power Station Arena",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 33.7 V x 10 A = 337 W; rated current 11.87 A. Third-party source, because Renogy's page returned HTTP 429. Confirm on Renogy's page before publishing."
+  },
+  {
+   "product": "Renogy 400W Lightweight Suitcase (G1, older)",
+   "label": "Rating quoted by a cited rival",
+   "value": "40 V working, 10 A; 47.2 V open-circuit",
+   "source": "https://thiswatt.com/guides/best-400w-portable-solar-panels",
+   "source_title": "Best 400 Watt Portable Solar Panels for Power Stations | thisWATT",
+   "read": "2026-12-30",
+   "note": "40 V x 10 A = 400 W, so the older version lost nothing on a 10 A input. Renogy's store now labels its 400 W variants G2."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight",
+   "label": "Most a 10 A input can take",
+   "value": "345 W",
+   "source": "https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel User Manual",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 34.5 V x 10 A = 345 W; rated current 11.7 A front side, 12.9 A with rear light."
+  },
+  {
+   "product": "Renogy 400W N-Type Blanket",
+   "label": "Most a 10 A input can take",
+   "value": "336 W",
+   "source": "https://thiswatt.com/guides/best-400w-portable-solar-panels",
+   "source_title": "Best 400 Watt Portable Solar Panels for Power Stations | thisWATT",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 33.6 V x 10 A = 336 W; rated current 11.9 A."
+  },
+  {
+   "product": "Anker SOLIX PS400 Bifacial",
+   "label": "Most a 10 A input can take",
+   "value": "400 W",
+   "source": "https://thiswatt.com/guides/best-400w-portable-solar-panels",
+   "source_title": "Best 400 Watt Portable Solar Panels for Power Stations | thisWATT",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 48 V x 8.33 A = 400 W, under 10 A. thisWATT reports 48 V / 8.33 A as Anker's 'PV Output' and does not confirm it as the operating point."
+  },
+  {
+   "product": "Anker SOLIX PS400",
+   "label": "Cold-weather voltage risk",
+   "value": "57.6 V open-circuit; 60.02 V at +10 C",
+   "source": "https://www.reaload.com/guides/best-400w-portable-solar-panels-for-power-stations/",
+   "source_title": "Best 400W Portable Solar Panels for Power Stations (2026) - Reaload",
+   "read": "2026-12-30",
+   "note": "Reaload's calculation. The trade-off for low amps: it can pass a 60 V station limit in cool weather. Already in a result ChatGPT got, so not our gap."
+  },
+  {
+   "product": "EcoFlow 400W (original)",
+   "label": "Most a 10 A input can take",
+   "value": "402 W",
+   "source": "https://wattversus.com/reviews/ecoflow-400w-portable-solar-panel",
+   "source_title": "EcoFlow 400W Portable Solar Panel Review | Watt Versus",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 41 V x 9.8 A = 402 W, under 10 A. Maker's figures as reported by Watt Versus."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "Solar input that takes the full SP037",
+   "value": "11-60 V, 15 A, 500 W per port",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-plus?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Plus User Manual",
+   "read": "2026-12-30",
+   "note": "13.11 A is under 15 A, so the full 400 W rating fits."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Solar input that takes the full SP037",
+   "value": "29-60 V at 14.5 A; 11-28 V at 8.2 A; 600 W max",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2",
+   "read": "2026-12-30",
+   "note": "30.5 V and 13.11 A fit the upper band by 1.5 V. In the lower band the ceiling is 28 V x 8.2 A = 230 W. That a hot panel could drop into it is our inference; Anker's page does not say so."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Two panels on one 20 A, 60 V input",
+   "value": "610 W of 800 W in parallel; series not allowed",
+   "source": "https://www.bluettipower.com/products/elite-100-v2",
+   "source_title": "BLUETTI Elite 100 V2",
+   "read": "2026-12-30",
+   "note": "Elite 100 V2: 12-60 V, 20 A, 1,000 W. Parallel: 30.5 V x 20 A = 610 W. Series: 36.5 V x 2 = 73 V, over 60 V."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Price per rated watt",
+   "value": "$0.85 store; $0.76 through our link",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "$339.00 / 400 W = $0.85. $305.10 / 400 W = $0.76, using the job's cart-tested code price of 2026-12-28. Capped at 10 A: $305.10 / 305 W = $1.00. Pre-order, dispatch from Dec 31, 2026; the page also carries 'Sold out' text, while the store check shows it available."
+  },
+  {
+   "product": "Renogy 400W Lightweight Suitcase (G2)",
+   "label": "Price per watt",
+   "value": "$1.24 rated; $1.47 on a 10 A input",
+   "source": "https://www.renogy.com/products/400w-lightweight-portable-solar-suitcase",
+   "source_title": "220/400W Lightweight Portable Solar Panel Suitcase",
+   "read": "2026-12-30",
+   "note": "$495.99 / 400 W = $1.24; $495.99 / 337 W = $1.47. Read with the store check tool. Out of stock: 'Restocking in Early January'."
+  },
+  {
+   "product": "JJNSOLAR 400W Portable",
+   "label": "Price per rated watt",
+   "value": "$1.25",
+   "source": "https://www.jjnsolar.com/products/400w-portable-solar-panel-lightweight-solar-suitcase-jjn",
+   "source_title": "400W Portable Solar Panel",
+   "read": "2026-12-30",
+   "note": "$499.00 / 400 W = $1.25, before any code. Read with the store check tool; available."
+  },
+  {
+   "product": "Renogy 400W N-Type Blanket",
+   "label": "Price per watt",
+   "value": "$1.17 rated; $1.40 on a 10 A input",
+   "source": "https://www.renogy.com/products/renogy-400w-solar-panel-blanket",
+   "source_title": "200/400W N-Type Portable Solar Panel Blanket",
+   "read": "2026-12-30",
+   "note": "$469.99 / 400 W = $1.17; $469.99 / 336 W = $1.40. Read with the store check tool. Out of stock: 'Restocking in Early January'."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight",
+   "label": "Price per watt",
+   "value": "$1.75 rated; $2.03 on a 10 A input",
+   "source": "https://us.ecoflow.com/products/ecoflow-400w-lightweight-portable-solar-panel",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel (MC4-type Connector)",
+   "read": "2026-12-30",
+   "note": "$699.00 / 400 W = $1.75; $699.00 / 345 W = $2.03. Read with the store check tool. Sold out."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Rated watts per pound",
+   "value": "13.1 W/lb",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "400 W / 30.42 lb = 13.1. HomePowerUp's 40.8 lb is the older version, which works out to 9.8 W/lb."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight",
+   "label": "Rated watts per pound",
+   "value": "17.8 W/lb",
+   "source": "https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel User Manual",
+   "read": "2026-12-30",
+   "note": "400 W / 22.49 lb = 17.8. ChatGPT's answer already states this ratio."
+  },
+  {
+   "product": "Renogy 400W N-Type Blanket",
+   "label": "Rated watts per pound",
+   "value": "24.9 W/lb",
+   "source": "https://homepowerup.com/best-400w-portable-solar-panels/",
+   "source_title": "5 Best 400W Portable Solar Panels of 2026",
+   "read": "2026-12-30",
+   "note": "400 W / 16.09 lb = 24.9. ChatGPT's answer already states this ratio."
+  },
+  {
+   "product": "ALLPOWERS P1800 + SP037",
+   "label": "Refill from the kit's own panel",
+   "value": "3.4 hours of good sun",
+   "source": "https://iallpowers.com/products/allpowers-1800w-solar-generator-p1800-1024wh-with-400w-solar-panel",
+   "source_title": "ALLPOWERS 1800W Solar Generator P1800 1024Wh with 400W Solar Panel",
+   "read": "2026-12-30",
+   "note": "1,024 Wh / (400 W x 75%) = 3.4 h, using the cluster map's 75% rule. Estimate, not a test."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP037",
+   "label": "Refill from the kit's own panel",
+   "value": "6.4 hours of good sun",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-sp037-400w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + SP037 400W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "1,920 Wh / (400 W x 75%) = 6.4 h. Estimate, not a test."
+  },
+  {
+   "product": "BLUETTI AC180 with one SP037",
+   "label": "Refill on a 10 A input",
+   "value": "3.8 hours of good sun",
+   "source": "https://www.bluettipower.com/pages/ac180",
+   "source_title": "BLUETTI AC180",
+   "read": "2026-12-30",
+   "note": "1,152 Wh / 300 W = 3.84 h. The 10 A limit adds no time at 75% output, because 300 W is only 9.84 A."
+  },
+  {
+   "product": "ALLPOWERS SP037 (older 37.4 V version)",
+   "label": "Measured output",
+   "value": "329 W on a fairly cloudy day; 385 W on a semi-sunny day",
+   "source": "https://the-gadgeteer.com/2023/01/08/allpowers-400w-portable-solar-panel-review-more-power/",
+   "source_title": "ALLPOWERS 400W Portable Solar Panel review - More Power! - The Gadgeteer",
+   "read": "2026-12-30",
+   "note": "Mike Dixon, December in Michigan. He lists 37.4 V, 10.6 A and 40.8 lb, so this is not the V6.0. The older version would pass 37.4 V x 10 A = 374 W on a 10 A input, against 305 W for V6.0."
+  },
+  {
+   "product": "ALLPOWERS SP037",
+   "label": "Buyer-reported output",
+   "value": "about 360 W (Todd P., Oct 8, 2026); 330-360 W (Russ J., Jun 30, 2026)",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "Store reviews on the maker's page. Neither names the power station or the panel version. 360 W / 30.5 V = 11.8 A, which a 10 A input could not take from a V6.0."
+  },
+  {
+   "product": "Renogy 400W Blanket",
+   "label": "Measured output",
+   "value": "about 325 W peak",
+   "source": "https://windinmyface.com/blog/2025/20250928_0910-SolarPower-Renogy-400W-solar-blanket.html",
+   "source_title": "diglloyd WindInMyFace.com: FIELD TESTED: Renogy 400W Portable Solar Blanket",
+   "read": "2026-12-30",
+   "note": "Lloyd Chambers, September 2025, best orientation, EcoFlow Delta 2 Max with a 15 A input. The panel version is not stated."
+  },
+  {
+   "product": "EcoFlow 400W (original)",
+   "label": "Measured output",
+   "value": "348 W",
+   "source": "https://gridspeclab.com/review/best-solar-panels-for-portable-power-stations/",
+   "source_title": "Solar Panels for Portable Power Stations Review - GridSpecLab",
+   "read": "2026-12-30",
+   "note": "GridSpecLab, clear summer midday, into an EcoFlow DELTA Pro 3; method not described. The page's 48 V open-circuit and 35.3 lb identify the original panel, not the Lightweight."
+  }
+ ],
+ "unsourced": [
+  "Renogy G2 suitcase figures from Renogy itself: the product page returned HTTP 429 on every try, so working volts and amps rest on Power Station Arena. Open-circuit voltage is left out because that page's 47.2 V conflicts with a search summary of Renogy's own page.",
+  "Renogy G2 suitcase weight: Renogy's store text says 13.7 kg (30.2 lb), Power Station Arena says 24.7 lb. No watts-per-pound figure is given for it.",
+  "JJNSOLAR 400W Portable volts, amps and weight: the product page returned HTTP 429 and its Amazon page HTTP 503. No amp-limit or watts-per-pound figure is given for it.",
+  "ALLPOWERS P1800 solar input amps from the maker's page (HTTP 429 today), so no 13 A figure is given.",
+  "Any independent test of the SP037 V6.0, the Renogy G2 suitcase, the JJNSOLAR 400W Portable or the EcoFlow 400W Lightweight.",
+  "How far the SP037's working voltage falls in heat: ALLPOWERS' V6 manual is a scanned image I could not read, and the product page data I got gives no temperature coefficient.",
+  "Anker SOLIX PS400 Bifacial price, stock and full specs at Anker's US store: the product pages returned HTTP 404."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 138,
+  "cost_usd_list": 4.390842900000003
+ }
+}

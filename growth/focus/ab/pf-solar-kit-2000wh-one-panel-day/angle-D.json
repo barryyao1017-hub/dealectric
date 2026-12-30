@@ -1,0 +1,175 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the port's amp limit, not its watt limit, decides which 2,000 Wh stations can take a single 500 or 600 W folding panel: Anker's S2000 allows 12.5 A of short-circuit current and EcoFlow's DELTA 3 Max 13 A, while one BLUETTI SORA 500 is 13.31 A and one ALLPOWERS SP039 is 14.99 A.",
+ "standout": 2,
+ "standout_why": "Compared with the only cited page and four other results, all opened 2026-12-30. Outbound Power (cited) says 400 W is the most the S2000 accepts and that extra parallel panels add little at the amp limit; it gives no amp or volt figure for the S2000 and nothing about one large panel. T9 Wild Energy states the general rule (panel Isc at or below the station's maximum solar current) and lists amps for several stations, but tests no 500 or 600 W folding panel against a 2 kWh port. StormWatts lists the DELTA 3 Max at 13 A but quotes an 18 A Isc limit, where EcoFlow's US manual says 13 A. StationArena's AC200L page gives 15 A for that station only. PowerBencher says it does not reproduce volt or amp figures. Not a 3, because T9 has the general rule and the finding confirms ChatGPT's first pick instead of changing it.",
+ "decides": "It confirms the pick and explains why the better-known stations miss. One panel has to be about 500 W or more to put 2,000 Wh back inside a 4 to 6 sun-hour day, and the S2000 and DELTA 3 Max rule those panels out on current, so both stay at about 400 W (6.7 to 6.8 sun hours). ALLPOWERS R2500 V2 + SP039 (about 4.3 sun hours) stays first and BLUETTI Elite 200 mini + SORA 500 (about 5.4) is the pick for a full 2,000 Wh. The Elite 200 mini has the cleanest electrical match (13.31 A into 25 A, 49.1 V into 60 V). Caution on the first pick: ALLPOWERS' US page prints 20 A for the R2500 V2, but three other pages print 13 A. At 13 A the panel would top out near 572 W, which hardly changes the refill time.",
+ "candidates": [
+  "ALLPOWERS R2500 V2 + SP039 600 W",
+  "BLUETTI Elite 200 mini + SORA 500 W",
+  "Anker SOLIX S2000 + PS400 400 W",
+  "EcoFlow DELTA 3 Max"
+ ],
+ "findings": [
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Solar port current and voltage limit",
+   "value": "12.5 A total short-circuit current, 60 V total open-circuit voltage, 400 W",
+   "source": "https://service.ankersolix.com/article-description/How-do-I-connect-solar-panels-to-Anker-SOLIX-S2000-and-does-it-support-series-connections",
+   "source_title": "How do I connect solar panels to Anker SOLIX S2000, and does it support series connections?",
+   "read": "2026-12-30",
+   "note": "Anker's words: 'The total open-circuit voltage (Voc) must not exceed 60V and the total short-circuit current (Isc) must not exceed 12.5A.' A single SORA 500 (13.31 A) or SP039 (14.99 A) is over the limit."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "Solar input by voltage band",
+   "value": "11-28 V at 8.2 A; 28-60 V at 12.5 A; 400 W max",
+   "source": "https://ankersolix.com/s2000",
+   "source_title": "Anker SOLIX S2000 product page",
+   "read": "2026-12-30",
+   "note": "Below 28 V the port takes at most 8.2 A, so at most about 230 W (28 x 8.2). A low-voltage panel fills it more slowly than its watt rating suggests."
+  },
+  {
+   "product": "Anker SOLIX S2000",
+   "label": "A bigger array does not help",
+   "value": "400 W ceiling",
+   "source": "https://www.ankersolix.com/blogs/solar/solar-panel-sizing-calculator-2000wh-power-station",
+   "source_title": "Anker SOLIX solar panel sizing calculator, 2000Wh power station",
+   "read": "2026-12-30",
+   "note": "Anker: 'Even with an array rated above 400W, the S2000 cannot accept more than that limit.' The same page says of its own refill figures: 'This is not a six-hour full-charge promise.' Our arithmetic: 2,010 Wh / (400 W x 0.75) = 6.7 sun hours."
+  },
+  {
+   "product": "Anker SOLIX S2000 + 400 W bifacial panel",
+   "label": "Price and shipping",
+   "value": "$1,299.99",
+   "source": "https://www.ankersolix.com/products/s2000-portable-power-station",
+   "source_title": "Anker SOLIX S2000 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Shown as $400 off. The page lists shipping windows by order date, with 6-8 weeks for orders from Dec 28. Its FAQ says 20% to 80% takes about 3-4 hours with a 400 W panel in direct sun."
+  },
+  {
+   "product": "Anker PS400 400 W panel",
+   "label": "Panel electrical ratings",
+   "value": "57.6 V open-circuit, 8.75 A short-circuit, 48 V / 8.33 A at maximum power",
+   "source": "https://service.ankersolix.com/product-description/a085g00000GjEP0AAN",
+   "source_title": "Anker SOLIX PS400 Portable Solar Panel",
+   "read": "2026-12-30",
+   "note": "Fits the S2000 on current (8.75 A against 12.5 A), with 2.4 V to spare under the 60 V ceiling. This page is for the PS400; the kit ships the bifacial version, whose full datasheet could not be opened."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Solar port limit",
+   "value": "11-60 V, 13 A, 500 W max; total short-circuit current within 13 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "The manual says to keep total Voc within 60 V and total Isc within 13 A 'to avoid product damage'. The port is rated 500 W, yet one 500 W SORA 500 (13.31 A) is just over the current limit and one SP039 (14.99 A) is well over. StormWatts prints 18 A for this limit; the US manual read today says 13 A."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Panel electrical ratings",
+   "value": "49.1 V open-circuit, 13.31 A short-circuit, 40.92 V / 12.22 A at maximum power",
+   "source": "https://www.bluettipower.co.uk/products/500w-solar-panel",
+   "source_title": "BLUETTI SORA 500 Solar Panel (BLUETTI UK)",
+   "read": "2026-12-30",
+   "note": "BLUETTI's UK store; the US product page shows no values under Tech Specs. Impulse Gamer lists the same four figures."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Real output from one panel",
+   "value": "about 400 W average",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review - Impulse Gamer",
+   "read": "2026-12-30",
+   "note": "Impulse Gamer's testing averaged 'closer to 400 W' in an Australian winter, into a BLUETTI Elite 300. No irradiance or temperature given. At 400 W, 2,009.6 Wh takes about 5.0 hours before charging losses."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini",
+   "label": "Solar port limit",
+   "value": "12-60 V, 25 A, 1,000 W",
+   "source": "https://stationarena.com/products/bluetti-elite-200-mini",
+   "source_title": "BLUETTI Elite 200 mini (2026) - StationArena",
+   "read": "2026-12-30",
+   "note": "StationArena reads this off the label printed on the US unit's port; Tyson's Gear Lab lists the same limits. BLUETTI's own page confirms only the 1,000 W. One SORA 500 uses 13.31 A of the 25 A and 49.1 V of the 60 V."
+  },
+  {
+   "product": "BLUETTI Elite 200 mini + 500 W",
+   "label": "Kit price",
+   "value": "$1,649.00",
+   "source": "https://www.bluettipower.com/products/elite-200-mini-500w",
+   "source_title": "Elite 200 mini + 500W - BLUETTI US",
+   "read": "2026-12-30",
+   "note": "Variant 51406435713243, orderable. The page says orders placed on or after Dec 13 ship starting Jan 18. Our arithmetic: 2,009.6 Wh / (500 W x 0.75) = 5.4 sun hours."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Panel electrical ratings",
+   "value": "52.8 V open-circuit, 14.99 A short-circuit, 44 V / 13.63 A at maximum power",
+   "source": "https://mejbe.com/allpowers-sp-039-600w-mobile-photovoltaic-panel",
+   "source_title": "ALLPOWERS SP-039 600W mobile photovoltaic panel - mejbe",
+   "read": "2026-12-30",
+   "note": "Reseller spec table. ALLPOWERS' US listing confirms only the 44 V. The maker's own spec tables were rate-limited (HTTP 429)."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Solar port limit, maker's figure",
+   "value": "12-150 V, 20 A, 1,000 W max",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+   "source_title": "ALLPOWERS R2500 V2 Portable Power Station | 2500W 1920Wh",
+   "read": "2026-12-30",
+   "note": "On this figure one SP039 (14.99 A, 52.8 V) fits with room on both amps and volts. The 150 V ceiling leaves far more room for cold-weather voltage rise than a 60 V port."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Solar port limit, conflicting figure",
+   "value": "12-150 V, 13 A, 1,000 W",
+   "source": "https://www.nikktech.com/main/articles/gadgets/portable-batteries/16558-allpowers-r2500-v2-portable-power-station-review",
+   "source_title": "ALLPOWERS R2500 V2 Portable Power Station Review - NikKTech",
+   "read": "2026-12-30",
+   "note": "Andro-News and WattBench also print 13 A; Best Batteries prints 20 A like the maker. If 13 A is right, one SP039 tops out near 13 A x 44 V = 572 W instead of 600 W. At 75% of rating (450 W, about 10.2 A at 44 V) neither limit is reached."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2 + SP039 600 W",
+   "label": "Kit price",
+   "value": "$1,308.05",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel | 2500W Solar Generator Kit",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool; variant 48908323750041, available. Our arithmetic: 1,920 Wh / (600 W x 0.75) = 4.3 sun hours."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Reported solar charging complaints",
+   "value": "described as inconsistent by more than one reviewer",
+   "source": "https://us.best-batteries.com/power-stations/allpowers-r2500-v2/",
+   "source_title": "Allpowers R2500 V2 Review: Price & US Specs - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Best Batteries summarises buyer reviews and advises testing with your own panels. It also cites a CPAP user with roughly 300 W of panels who is full by mid-morning. Andro-News likewise mentions 'isolated user reports of finicky solar charging'."
+  },
+  {
+   "product": "general",
+   "label": "What happens above a controller's limits",
+   "value": "Excess power is limited; excess short-circuit current is a damage risk if the panel is connected with reversed polarity",
+   "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_100-30__100-50/en/technical-specifications.html",
+   "source_title": "Victron SmartSolar MPPT 100/30 & 100/50 manual, technical specifications",
+   "read": "2026-12-30",
+   "note": "Victron's words: 'The solar charger will limit input power if more PV power is connected' and 'A higher short circuit current may damage the solar charger in case of reverse polarity connection of the PV array.' This covers Victron's controllers, so it explains the principle only; Anker and EcoFlow set their own limits."
+  }
+ ],
+ "unsourced": [
+  "The SP039's Voc, Isc, Vmp and Imp from ALLPOWERS itself: the US, UK, EU, CA, AU, IE and ZA store pages returned HTTP 429 or 404 when opened (the EU page again after a wait), and the maker's PDF manual came back as unreadable binary.",
+  "Which R2500 V2 current limit is right, 20 A or 13 A: the maker's guide page lists no separate R2500 V2 manual, and the manuals.plus copy returned HTTP 403. Read the label on the unit or ask ALLPOWERS before printing either figure as settled.",
+  "The Elite 200 mini's 25 A and 12-60 V from a BLUETTI document: no official manual for the mini turned up, and BLUETTI's page gives watts only.",
+  "A named reviewer's measured watts from one SP039 into an R2500 V2: search results pointed to a DIY Solar Forum thread, but it returned HTTP 403, so its figures are left out.",
+  "A maker's temperature coefficient for the PS400, SORA 500 or SP039, needed to say how cold it must be before the PS400's 57.6 V passes the S2000's 60 V ceiling.",
+  "The Anker C2000 Gen 2 port limits from Anker's manual: the PDF was too large to open. StormWatts prints 11-60 V, 17 A, 800 W, and 8.2 A below 28 V.",
+  "The ALLPOWERS SP037 V6.0 current ratings: the product address tried returned HTTP 429."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 4.0381212
+ }
+}

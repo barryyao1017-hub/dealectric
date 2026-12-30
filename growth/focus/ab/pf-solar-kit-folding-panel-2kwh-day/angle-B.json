@@ -1,0 +1,322 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got that I could open states how often a folding panel refills 2,000 Wh on an average day: at 80% of rating, 600 W does it in 64 of 72 city-months, 500 W in 46 and 400 W in 20 (six US cities, NASA sunlight averages).",
+ "standout": 2,
+ "standout_why": "ChatGPT's own answer already has refill hours by panel rating (600 W in 4.2 to 4.4 peak sun hours), so the hours alone are not new. The new parts are the month-and-city count and the refill time worked from watts people report. Pages opened: Amphourly gives the method (75% of rating, capped by the station) but no 2,000 Wh example, 600 W panel, month or city. EcoFlow's 400W manual gives specs but no charge time or sun hours. EIA gives no peak sun hours. OutdoorGearLab, which was not in ChatGPT's results, has the 80% method and a 4 to 6 hour rule of thumb but no months or cities. NOT READ: the one cited rival, SFGATE (HTTP 402, and its Yahoo copy HTTP 403), and Renogy's US 400W page (HTTP 429). The remaining results were not opened. SFGATE's 463 W and one-day refill are known only through ChatGPT's answer, so the claim is not cleared against SFGATE.",
+ "decides": "It rules out a single 400 W panel for most of the year: it needs 6.25 sun hours, past OutdoorGearLab's 4 to 6. It supports the ALLPOWERS SP039 600 W on price and headroom, with a condition. The SP039 beats a 500 W panel only if it really delivers more than 400 W, which is 67% of its rating. Owner reviews on ALLPOWERS' own page mostly say 300 to 400 W, or 5.0 to 6.7 sun hours, not the 4.2 to 4.4 ChatGPT calculated. The BLUETTI SORA 500 was measured at 401 W by iPhone in Canada and averaged close to 400 W for Impulse Gamer, or about 5.0 hours. So the SP039 wins on dollars per Wh ($449 against $949), the SORA 500 wins on published test evidence, and the PECRON PV500 sits between them on price with no test reading found. Do not write that the SP039 is proven to refill 2,000 Wh in 4.2 hours.",
+ "candidates": [
+  "ALLPOWERS SP039 600 W",
+  "PECRON PV500 500 W",
+  "BLUETTI SORA 500",
+  "ALLPOWERS SP037 400 W",
+  "EcoFlow 400W Lightweight Portable"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Refill method",
+   "value": "80% of panel rating; 4 to 6 peak sun hours a day",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station/buying-advice",
+   "source_title": "How to Choose a Power Station - GearLab",
+   "read": "2026-12-30",
+   "note": "Page dated July 13, 2026. OutdoorGearLab says the best panels it has tested reach about 85%. Its table gives one 200 W panel about 12.5 h for 2,000 Wh, and one 500 W panel about 2.5 h for 1,000 Wh and 10 h for 4,000 Wh. The 500 W / 2,000 Wh cell was not returned to me; the same arithmetic gives 5.0 h."
+  },
+  {
+   "product": "general",
+   "label": "Peak sun hours needed for 2,000 Wh",
+   "value": "600 W: 4.2 h; 500 W: 5.0 h; 400 W: 6.25 h",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station/buying-advice",
+   "source_title": "How to Choose a Power Station - GearLab",
+   "read": "2026-12-30",
+   "note": "Our arithmetic with OutdoorGearLab's 80%: 2,000 / (600 x 0.8) = 4.17; 2,000 / (500 x 0.8) = 5.0; 2,000 / (400 x 0.8) = 6.25. The station must be idle and must accept the watts."
+  },
+  {
+   "product": "general",
+   "label": "City-months in which an average day refills 2,000 Wh (six cities x 12 months = 72)",
+   "value": "600 W: 64 of 72; 500 W: 46 of 72; 400 W: 20 of 72",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE&community=RE&longitude=-74.01&latitude=40.71&format=JSON",
+   "source_title": "NASA POWER climatology, equator-facing latitude tilt, 2001 to 2025",
+   "read": "2026-12-30",
+   "note": "Our count of months at or above 4.17, 5.0 and 6.25 kWh/m2/day (the same number as peak sun hours). The city findings below give each source URL. These are averages of all days, cloudy ones included, so a clear day does better. They assume a panel facing south, tilted at the latitude angle, unshaded all day. They assume 80% of rating, which owner reviews of the SP039 mostly do not reach."
+  },
+  {
+   "product": "general",
+   "label": "Denver: months out of 12",
+   "value": "600 W: 12; 500 W: 9; 400 W: 4",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE,SI_TILTED_AVG_LAT_PLUS15,CLRSKY_SFC_SW_DWN&community=RE&longitude=-104.99&latitude=39.74&format=JSON",
+   "source_title": "NASA POWER climatology, Denver",
+   "read": "2026-12-30",
+   "note": "Sun hours Jan to Dec: 4.45, 5.17, 5.83, 6.01, 6.02, 6.39, 6.37, 6.37, 6.36, 5.68, 4.82, 4.17. December clears the 600 W line only just (4.170 against 4.167)."
+  },
+  {
+   "product": "general",
+   "label": "Phoenix: months out of 12",
+   "value": "600 W: 12; 500 W: 11; 400 W: 8",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE&community=RE&longitude=-112.07&latitude=33.45&format=JSON",
+   "source_title": "NASA POWER climatology, Phoenix",
+   "read": "2026-12-30",
+   "note": "Sun hours Jan to Dec: 5.20, 5.95, 6.82, 7.39, 7.50, 7.37, 6.62, 6.67, 6.82, 6.50, 5.65, 4.87."
+  },
+  {
+   "product": "general",
+   "label": "Los Angeles: months out of 12",
+   "value": "600 W: 12; 500 W: 10; 400 W: 8",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE&community=RE&longitude=-118.24&latitude=34.05&format=JSON",
+   "source_title": "NASA POWER climatology, Los Angeles",
+   "read": "2026-12-30",
+   "note": "Sun hours Jan to Dec: 4.98, 5.64, 6.45, 6.90, 7.01, 7.14, 7.13, 7.39, 7.21, 6.48, 5.60, 4.76."
+  },
+  {
+   "product": "general",
+   "label": "Dallas: months out of 12",
+   "value": "600 W: 11; 500 W: 7; 400 W: 0",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE&community=RE&longitude=-96.80&latitude=32.78&format=JSON",
+   "source_title": "NASA POWER climatology, Dallas",
+   "read": "2026-12-30",
+   "note": "Sun hours Jan to Dec: 4.20, 4.22, 4.90, 5.33, 5.24, 5.78, 5.96, 5.89, 5.56, 5.14, 4.36, 3.93."
+  },
+  {
+   "product": "general",
+   "label": "Atlanta: months out of 12",
+   "value": "600 W: 10; 500 W: 6; 400 W: 0",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE&community=RE&longitude=-84.39&latitude=33.75&format=JSON",
+   "source_title": "NASA POWER climatology, Atlanta",
+   "read": "2026-12-30",
+   "note": "Sun hours Jan to Dec: 4.03, 4.20, 4.85, 5.52, 5.54, 5.32, 5.27, 5.10, 5.09, 4.97, 4.48, 3.58."
+  },
+  {
+   "product": "general",
+   "label": "New York City: months out of 12",
+   "value": "600 W: 7; 500 W: 3; 400 W: 0",
+   "source": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=SI_TILTED_AVG_LATITUDE&community=RE&longitude=-74.01&latitude=40.71&format=JSON",
+   "source_title": "NASA POWER climatology, New York City",
+   "read": "2026-12-30",
+   "note": "Sun hours Jan to Dec: 3.15, 3.95, 4.40, 4.94, 4.88, 5.15, 5.30, 5.03, 4.81, 4.02, 3.48, 2.76. 600 W clears March to September; 500 W clears June to August."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Store price",
+   "value": "$449.00",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039",
+   "read": "2026-12-30",
+   "note": "Compare-at $899. The store check returned it as available. The page text also contains PRE-ORDER with no date, OUT OF STOCK and Sold out labels next to Add to cart buttons, so check live stock before publishing. No price after code is given because the code was not cart-tested on this panel here."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Electrical specs and weight (maker's claims)",
+   "value": "52.8 V open-circuit, 44 V working, 13.63 A working, 14.99 A short-circuit; 12.5 kg (27.5 lb)",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039",
+   "read": "2026-12-30",
+   "note": "The 27.5 lb and the folded size of 23.6 x 35.7 x 1.9 in are in the store description."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Watts owners report",
+   "value": "300 to 400 W",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "Customer reviews on ALLPOWERS' SP039 page",
+   "read": "2026-12-30",
+   "note": "Owner reviews, not controlled tests. Brandon C. (Dec 2, 2026): not more than 300 W max. Kenneth J. (July 3, 2024): hit 380 W lying flat in full sun. Ralph F. (June 22, 2024): averaged at least 400 W. Fernando O. (Feb 28, 2024): over 300 W in mostly sun. Leif M. (Sept 11, 2024) counts on at least 400 W and once saw 965 W, which exceeds one panel's rating and he writes 'these', so it probably covers more than one panel; left out of the range."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Refill hours at the watts owners report",
+   "value": "5.0 to 6.7 h",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "Customer reviews on ALLPOWERS' SP039 page",
+   "read": "2026-12-30",
+   "note": "2,000 / 400 = 5.0; 2,000 / 380 = 5.3; 2,000 / 300 = 6.7. This assumes the reported watts hold for the whole period. The 80% method gives 4.2 h."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Break-even against a 500 W panel",
+   "value": "400 W delivered, 67% of its rating",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-power-station/buying-advice",
+   "source_title": "How to Choose a Power Station - GearLab (80% factor)",
+   "read": "2026-12-30",
+   "note": "500 x 0.8 = 400 W; 400 / 600 = 67%. Below that, the 600 W label gives no faster refill than a 500 W panel running at 80%."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Cost and weight per Wh in a 5-sun-hour day",
+   "value": "$0.19 per Wh; 87 Wh per lb",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039",
+   "read": "2026-12-30",
+   "note": "600 x 0.8 x 5 = 2,400 Wh; $449 / 2,400 = $0.187; 2,400 / 27.5 = 87. At the 400 W two owners report: 2,000 Wh, $0.22 per Wh, 73 Wh per lb."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Cold-weather voltage estimate against a 60 V input",
+   "value": "about 59.9 V at -4 °F",
+   "source": "https://amphourly.com/learn/power-station-solar-input-voltage-explained/",
+   "source_title": "Power Station Solar Input Explained: Voc, Watts, Amps",
+   "read": "2026-12-30",
+   "note": "Amphourly: crystalline silicon gains roughly 0.3% per °C below 25 °C. 52.8 x (1 + 0.003 x 45) = 59.9 V at -20 °C. This is a general coefficient, not the SP039's own. One panel only: two in series would exceed a 60 V input."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Measured output, iPhone in Canada",
+   "value": "401 W",
+   "source": "https://www.iphoneincanada.ca/2026/06/26/hands-on-bluetti-apex-300-sora-500-review/",
+   "source_title": "Hands-On: BLUETTI Apex 300 + SORA 500 Review",
+   "read": "2026-12-30",
+   "note": "80% of the 500 W rating, which matches OutdoorGearLab's factor. The review does not give the time of day."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Average output, Impulse Gamer",
+   "value": "close to 400 W",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Tested in the Australian winter. Same page: 28.4 lb, 49.1 V open-circuit, 40.92 V and 12.22 A working, 13.31 A short-circuit, folds to 570 x 445 x 85 mm."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Refill hours at measured output",
+   "value": "5.0 h",
+   "source": "https://www.iphoneincanada.ca/2026/06/26/hands-on-bluetti-apex-300-sora-500-review/",
+   "source_title": "Hands-On: BLUETTI Apex 300 + SORA 500 Review",
+   "read": "2026-12-30",
+   "note": "2,000 / 401 = 4.99 h, assuming that output holds."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Store price",
+   "value": "$949.00",
+   "source": "https://www.bluettipower.com/products/500w-portable-solar-panel",
+   "source_title": "BLUETTI 500W Solar Panel",
+   "read": "2026-12-30",
+   "note": "The page says orders placed on or after Nov 17 are expected to ship 1.20 (January 20)."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Cost and weight per Wh in a 5-sun-hour day",
+   "value": "$0.47 per Wh; 70 Wh per lb",
+   "source": "https://www.bluettipower.com/products/500w-portable-solar-panel",
+   "source_title": "BLUETTI 500W Solar Panel",
+   "read": "2026-12-30",
+   "note": "500 x 0.8 x 5 = 2,000 Wh; $949 / 2,000 = $0.475; 2,000 / 28.4 lb = 70. Weight from Impulse Gamer."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Store price",
+   "value": "$539.00",
+   "source": "https://www.pecron.com/products/pecron-pv500-500w-portable-solar-panel-waterproof-ip67",
+   "source_title": "PECRON PV500 500W Bifacial Portable Solar Panel Waterproof IP67",
+   "read": "2026-12-30",
+   "note": "Read with the store check; compare-at $799; available."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Possible Amazon listing",
+   "value": "$539.00 (ASIN B0H9LX5N67)",
+   "source": "https://www.amazon.com/dp/B0H9LX5N67",
+   "source_title": "PECRON 500W Portable Solar Panel, 25.1% High-Efficiency Monocrystalline Foldable Solar Panel, IP67",
+   "read": "2026-12-30",
+   "note": "Title and price read with amzcheck; the listing page itself returned HTTP 503. The title says neither PV500 nor bifacial, so confirm the model before linking."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Specs and bare weight (retailer's listing)",
+   "value": "49.3 V open-circuit, 42.5 V and 11.8 A working, 12.5 A short-circuit; 22.5 lb",
+   "source": "https://www.prelectricdirect.com/products/pecron-pv500-puerto-rico",
+   "source_title": "PECRON 500 Watt Foldable Bifacial Portable Solar Panel Waterproof IP67",
+   "read": "2026-12-30",
+   "note": "Folded size 34.6 x 32.5 x 3.4 in."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Weight with case",
+   "value": "26.6 lb",
+   "source": "https://projectswithdave.com/solar-panels/",
+   "source_title": "Solar Panels - Projects With Everyday Dave",
+   "read": "2026-12-30",
+   "note": "The page says it is the folding panel its author would buy and that the legs are weak with one height setting. It says the panel can produce more than 500 W in the right conditions but gives no reading in its text."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Cost and weight per Wh in a 5-sun-hour day",
+   "value": "$0.27 per Wh; 75 Wh per lb with case",
+   "source": "https://www.pecron.com/products/pecron-pv500-500w-portable-solar-panel-waterproof-ip67",
+   "source_title": "PECRON PV500 500W Bifacial Portable Solar Panel Waterproof IP67",
+   "read": "2026-12-30",
+   "note": "500 x 0.8 x 5 = 2,000 Wh; $539 / 2,000 = $0.27; 2,000 / 26.6 = 75. Based on the rating and the 80% factor, not on a test."
+  },
+  {
+   "product": "ALLPOWERS SP037 400 W",
+   "label": "Store price and refill hours",
+   "value": "$339.00; 6.25 h",
+   "source": "https://iallpowers.com/products/allpowers-400w-portable-solar-panel",
+   "source_title": "ALLPOWERS 400W Foldable Solar Panel SP037",
+   "read": "2026-12-30",
+   "note": "2,000 / (400 x 0.8) = 6.25 h, past OutdoorGearLab's 6-hour upper figure. In a 5-sun-hour day: 1,600 Wh, or 80% of the battery; $339 / 1,600 = $0.21 per Wh."
+  },
+  {
+   "product": "ALLPOWERS SP037 400 W",
+   "label": "V6.0 specs",
+   "value": "30.5 V working, 36.5 V open-circuit, 13.11 A working, 14.42 A short-circuit; 30.42 lb",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037 400W Solar Panel)",
+   "read": "2026-12-30",
+   "note": "From the kit's store description. 1,600 / 30.42 = 53 Wh per lb in a 5-sun-hour day. On paper the 600 W SP039 is lighter."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight Portable",
+   "label": "Store price and stock",
+   "value": "$699.00, unavailable in the store check",
+   "source": "https://us.ecoflow.com/products/ecoflow-400w-lightweight-portable-solar-panel",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel (MC4-type Connector)",
+   "read": "2026-12-30",
+   "note": "6.25 h by the same arithmetic. EcoFlow's manual (https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US, read the same day) gives 22.49 lb and 39.3 V open-circuit. ChatGPT showed a 400 W EcoFlow at Sam's Club for $649; that listing was not opened, and it may be a different version."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max (2,048 Wh station)",
+   "label": "Solar input limit",
+   "value": "500 W, 11 to 60 V, 13 A",
+   "source": "https://backuppowerhub.com/ecoflow-solar-input-specs/",
+   "source_title": "EcoFlow Solar Input Specs: Every Model's Max Watts & Voltage (2026)",
+   "read": "2026-12-30",
+   "note": "Third-party page; EcoFlow's own page returned HTTP 429. At 80%, the SP039's 480 W fits under the 500 W cap; anything above 500 W is lost. Fastest possible refill: 2,048 / 500 = 4.1 h."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 (2,073.6 Wh station)",
+   "label": "Solar input limit",
+   "value": "1,000 W, 12 to 60 V, 20 A",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "StorageReview: BLUETTI Elite 200 V2 review",
+   "read": "2026-12-30",
+   "note": "Takes one SP039 (44 V, 13.63 A) or one SORA 500 (40.92 V, 12.22 A) without clipping. SP039 at 80%: 2,073.6 / 480 = 4.3 h. SORA 500 at 401 W: 2,073.6 / 401 = 5.2 h."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2 (2,048 Wh station)",
+   "label": "Solar input limit",
+   "value": "800 W, 11 to 60 V, 17 A",
+   "source": "https://backuppowerhub.com/?p=10030",
+   "source_title": "Anker SOLIX C2000 Gen 2 vs EcoFlow DELTA 3 Max",
+   "read": "2026-12-30",
+   "note": "Third-party page. Takes one SP039 at its rated 600 W: 44 V and 13.63 A are inside the limits."
+  }
+ ],
+ "unsourced": [
+  "SFGATE's SORA 500 review (the one cited rival): HTTP 402 on SFGATE and 403 on the Yahoo copy. Its 463 W and one-day refill come only from ChatGPT's answer, so they are not listed as findings.",
+  "A named reviewer's test of the ALLPOWERS SP039: none found. Search summaries mention owner readings of 475 to 500 W and 493 W on Amazon UK and up to 560 W on DIY Solar Forum, but those pages returned HTTP 503 and 403, so they are not used. If they can be opened, they would raise the owner range above 300 to 400 W.",
+  "A measured output for the PECRON PV500. A YouTube video is titled 'This 500W Solar Panel Produced 560W' (https://www.youtube.com/watch?v=a5-3nyr2Sd8), but its test conditions could not be read. Todd Elfers' review gives no watts. PECRON's own page text returned HTTP 429, so its specs come from a retailer.",
+  "Watt-hours actually collected over a full day by any of these panels: no page I opened gives one.",
+  "The Verge's SORA 500 test was not accessible. BLUETTI's press release quotes up to 509 W from it; that is a maker quoting a reviewer, so it is not listed as a finding.",
+  "The SP039's own temperature coefficient: not found, so the cold-voltage figure uses Amphourly's general 0.3% per °C.",
+  "Jackery Explorer 2000 v2 solar input (400 W in the cluster map): Jackery's product page returned HTTP 429 and the manual PDF could not be read as text.",
+  "Anker SOLIX PS400 Bifacial price and specs: its product page returned HTTP 404.",
+  "Clear-day-only sun hours by month: the EU's PVGIS service was down and the NLR PVWatts demo key hit its limit after one city, so the count uses NASA averages of all days."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 108,
+  "cost_usd_list": 3.4301269000000025
+ }
+}

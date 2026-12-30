@@ -1,0 +1,223 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that EcoFlow's US manual for the 2,048 Wh DELTA 3 Max limits panels to 13 A short-circuit current, a limit the ALLPOWERS SP039 600 W (14.99 A), Jackery SolarSaga 500 X (13.02 A) and BLUETTI SORA 500 (13.31 A) all exceed, while the PECRON PV500 500 W (12.5 A) stays under it.",
+ "standout": 3,
+ "standout_why": "Compared with the results I could open. EcoFlow's 400 W panel manual (rank 1) gives only its own panel's figures. Amphourly (rank 15) covers cold voltage and watt capping, says generally that some stations have a maximum input current, and tests no 2,000 Wh station. The Renogy 400 W page text (rank 2) says nothing about station amps. ChatGPT's own answer tells the shopper to check input current but gives no amp figure for any station or panel. SFGATE (rank 5, the only cited page) returned HTTP 402, so I could not check its full text. The point is not unique on the wider web: Outbound Power's DELTA 3 Max review and backuppowerhub.com both state the 13 A limit. Neither was in ChatGPT's results, and neither passage I read matches it to these 500-600 W panels.",
+ "decides": "It confirms the ALLPOWERS SP039 600 W as the general pick and names the stations where it is wrong. At 75% of rating the SP039 gives about 450 W, or about 4.6 hours of full sun for a 2,048 Wh station that accepts its volts and amps (Anker C2000 Gen 2: 60 V, 17 A, 800 W; BLUETTI Elite 200 V2: 60 V, 20 A, 1,000 W). On an EcoFlow DELTA 3 Max the pick changes to the PECRON PV500, about 5.5 hours, because the SP039 and SORA 500 are over EcoFlow's 13 A limit. On an Anker S2000 the 400 W cap removes most of the 600 W panel's advantage: about 5.0 hours against 5.4 for a 500 W panel. On a Jackery Explorer 2000 v2 no single large panel does it in a day, because one port takes 200 W, about 10 hours. The table should show each panel's volts and short-circuit amps beside each station's limit, with the 13 A line as the footnote.",
+ "candidates": [
+  "ALLPOWERS SP039 600W",
+  "PECRON PV500 500W Bifacial",
+  "BLUETTI SORA 500",
+  "Jackery SolarSaga 500 X",
+  "EcoFlow 400W Lightweight Portable Solar Panel (EF-FOLD-400-LW)",
+  "ALLPOWERS SP037 V6.0 400W"
+ ],
+ "findings": [
+  {
+   "product": "EcoFlow DELTA 3 Max (2,048 Wh)",
+   "label": "Solar input limit, including panel short-circuit current",
+   "value": "11-60 V, 13 A, 500 W max; one XT60i port; total panel Voc within 60 V and total Isc within 13 A \"to avoid product damage\"",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Maker's US online manual. The EU online manual, also opened, gives the same 13 A. Search extracts showed other PDF copies saying 18 A; I could not open those. 18 A is the figure in the DELTA 3 Max Plus manual. Attribute the damage wording to EcoFlow; no test of it was found."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus",
+   "label": "Solar input limit (often confused with the DELTA 3 Max)",
+   "value": "11-60 V, 18 A max; two XT60i ports; total panel Isc within 18 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max-plus?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Plus Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "All candidate panels here are under 18 A and 60 V at their rated figures, so the problem applies to the Max, not the Max Plus."
+  },
+  {
+   "product": "ALLPOWERS SP039 600W",
+   "label": "Electrical ratings",
+   "value": "600 W ±5%; Vmp 44 V; Imp 13.63 A; Voc 52.8 V; Isc 14.99 A; 12.5 kg (27.5 lb)",
+   "source": "https://chargedreviews.com/panels/allpowers-sp039",
+   "source_title": "Charged Reviews: ALLPOWERS SP039",
+   "read": "2026-12-30",
+   "note": "Charged Reviews transcribes ALLPOWERS' manual and product page; maker's claims, not a test. Retailer mejbe.com, also opened, lists the same volts and amps. Isc is 1.99 A over the DELTA 3 Max limit."
+  },
+  {
+   "product": "ALLPOWERS SP039 600W",
+   "label": "Price and stock",
+   "value": "$449.00, in stock",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039 (US store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. The store text says \"provides 44V\", which is the working voltage; open-circuit voltage is 52.8 V. MC4-to-XT60 cable included. The store text shows no pre-order notice, but the rendered page was blocked (HTTP 429)."
+  },
+  {
+   "product": "PECRON PV500 500W Bifacial",
+   "label": "Electrical ratings",
+   "value": "500 W at STC; Vmp 42.5 V; Imp 11.8 A; Voc 49.3 V; Isc 12.5 A; about 10.2 kg (22.5 lb)",
+   "source": "https://chargedreviews.com/panels/pecron-pv500",
+   "source_title": "Charged Reviews: PECRON PV500",
+   "read": "2026-12-30",
+   "note": "Transcribed from PECRON's user manual, page 3. The only panel of 500 W or more among the four here that is under 13 A Isc and 60 V. Charged Reviews says no rear-side gain is documented."
+  },
+  {
+   "product": "PECRON PV500 500W Bifacial",
+   "label": "Price and stock",
+   "value": "$539.00, in stock",
+   "source": "https://www.pecron.com/products/pecron-pv500-500w-portable-solar-panel-waterproof-ip67",
+   "source_title": "PECRON PV500 500W Bifacial Portable Solar Panel (US store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. The rendered page was blocked (HTTP 429), so check it for a dispatch notice. No partner program, so this is a rival row; Amazon was not checked."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Electrical ratings",
+   "value": "500 W; Vmp 40.92 V; Imp 12.22 A; Voc 49.1 V; Isc 13.31 A; 12.9 kg (28.4 lb)",
+   "source": "https://chargedreviews.com/panels/bluetti-sora-500",
+   "source_title": "Charged Reviews: BLUETTI SORA 500",
+   "read": "2026-12-30",
+   "note": "Transcribed from BLUETTI's manual; Impulse Gamer lists the same figures. Isc is 0.31 A over the DELTA 3 Max limit."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Price and shipping",
+   "value": "$949.00; expected to ship 1.20 (January 20) for orders placed on or after November 17",
+   "source": "https://www.bluettipower.com/products/500w-portable-solar-panel",
+   "source_title": "BLUETTI 500W Solar Panel (US store)",
+   "read": "2026-12-30",
+   "note": "Store price before any code."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Measured output",
+   "value": "401 W, 80% of rating",
+   "source": "https://www.iphoneincanada.ca/2026/06/26/hands-on-bluetti-apex-300-sora-500-review/",
+   "source_title": "iPhone in Canada: BLUETTI Apex 300 + SORA 500 review",
+   "read": "2026-12-30",
+   "note": "401 / 500 = 80%. No irradiance or temperature given."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Measured output, winter",
+   "value": "averaged closer to 400 W",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "Impulse Gamer: The Bluetti Sora 500 Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Tested in the Australian winter; the reviewer expects more in summer."
+  },
+  {
+   "product": "Jackery SolarSaga 500 X",
+   "label": "Same panel, two ratings",
+   "value": "STC: 500 W, 13.02 A Isc. BNPI: 545 W, 13.86 A Isc. Voc 48.5 V STC, 49.2 V BNPI. All ±5%",
+   "source": "https://chargedreviews.com/panels/jackery-solarsaga-500-x",
+   "source_title": "Charged Reviews: Jackery SolarSaga 500 X",
+   "read": "2026-12-30",
+   "note": "From Jackery's manual, page 4. BNPI adds 135 W/m² on the rear. Compare panels on STC watts. At STC it is 0.02 A over the DELTA 3 Max limit. An older Jackery guide lists 12.92 A STC, so treat this one as borderline."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight Portable Solar Panel (EF-FOLD-400-LW)",
+   "label": "Same panel, two ratings",
+   "value": "STC: 400 W, 12.2 A Isc. BNPI: 445 W, 13.5 A Isc. Voc 39.3 V; about 10.2 kg (22.49 lb)",
+   "source": "https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel User Manual",
+   "read": "2026-12-30",
+   "note": "Within 13 A at STC, above it at the bifacial rating. At 75% of 400 W it gives 300 W, so 2,048 Wh takes about 6.8 hours of full sun."
+  },
+  {
+   "product": "ALLPOWERS SP037 V6.0 400W",
+   "label": "Electrical ratings",
+   "value": "400 W; Vmp 30.5 V; Voc 36.5 V; Imp 13.11 A; Isc 14.42 A; 13.8 kg (30.42 lb)",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037)",
+   "read": "2026-12-30",
+   "note": "The V6.0 trades voltage for current, so it is also over the DELTA 3 Max 13 A limit."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2 (2,048 Wh)",
+   "label": "Solar input limit",
+   "value": "11-60 V, 17 A max, 800 W",
+   "source": "https://www.ankersolix.com/products/c2000-gen2-with-expansion-battery",
+   "source_title": "Anker SOLIX C2000 Gen 2 + Expansion Battery (US)",
+   "read": "2026-12-30",
+   "note": "Accepts one SP039: 52.8 V and 14.99 A are inside the limits. 600 W x 75% = 450 W; 2,048 / 450 = 4.6 hours of full sun."
+  },
+  {
+   "product": "Anker SOLIX S2000 (2,010 Wh)",
+   "label": "Solar input limit",
+   "value": "11-28 V at 8.2 A; 28-60 V at 12.5 A; 400 W max",
+   "source": "https://ankersolix.com/s2000",
+   "source_title": "Anker SOLIX S2000 (US)",
+   "read": "2026-12-30",
+   "note": "A 600 W panel's 450 W is capped at 400 W: 2,010 / 400 = 5.0 hours. A 500 W panel at 375 W takes 5.4 hours. The page gives an input current rating, not a panel Isc limit."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2 (2,073.6 Wh)",
+   "label": "Solar input limit",
+   "value": "12-60 V, 20 A max, 1,000 W max",
+   "source": "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review",
+   "source_title": "StorageReview: BLUETTI Elite 200 V2 review",
+   "read": "2026-12-30",
+   "note": "Accepts one SP039: 2,073.6 / 450 = 4.6 hours. One 500 W panel at 375 W: 5.5 hours."
+  },
+  {
+   "product": "Jackery Explorer 2000 v2 (2,042 Wh)",
+   "label": "Solar input limit per port",
+   "value": "200 W per port; 400 W with both ports in use",
+   "source": "https://www.solartap.com/blogs/portable-power/jackery-solar-generator-review",
+   "source_title": "SolarTap: Jackery Solar Generator Review",
+   "read": "2026-12-30",
+   "note": "SolarTap attributes this to Jackery's FAQ and says a single 400 W panel is capped at 200 W. The Power Station Guide, also opened, lists 2 x DC8020, 16-60 V, 200 W each. 2,042 / 200 = 10.2 hours for any single panel on one port."
+  },
+  {
+   "product": "FOSSiBOT F2400 (2,048 Wh)",
+   "label": "Third-party panel voltage window",
+   "value": "11.5-50 V",
+   "source": "https://eu.fossibot.com/pages/general-questions-faq",
+   "source_title": "FOSSiBOT General Questions FAQ (EU)",
+   "read": "2026-12-30",
+   "note": "The SP039's 52.8 V is over 50 V. The PV500 (49.3 V) and SORA 500 (49.1 V) are under it at 25 °C with almost no margin for cold. This is the EU page; the US store showed the F2400 out of stock today."
+  },
+  {
+   "product": "general",
+   "label": "Measured output of folding 400 W panels in sun",
+   "value": "Zendure 359 W (90%); Anker SOLIX 330 W (83%); VTOMAN 295 W (74%)",
+   "source": "https://www.outdoorlife.com/gear/best-portable-solar-panels/",
+   "source_title": "Outdoor Life: Best Portable Solar Panels, Tested and Reviewed",
+   "read": "2026-12-30",
+   "note": "Read on power stations and adjusted against a control panel. Percentages are my arithmetic. The page is dated October 1, 2024. The 75% planning factor sits at the low end of this range."
+  },
+  {
+   "product": "ALLPOWERS SP039 600W",
+   "label": "Cold-weather voltage against a 60 V limit",
+   "value": "reaches 60 V at about -20 °C (-4 °F)",
+   "source": "https://amphourly.com/learn/power-station-solar-input-voltage-explained/",
+   "source_title": "Amphourly: Power Station Solar Input Explained",
+   "read": "2026-12-30",
+   "note": "Estimate: 52.8 V x (1 + 0.003 x 45) = 59.9 V, using Amphourly's general 0.3% per °C, not an ALLPOWERS coefficient."
+  },
+  {
+   "product": "general",
+   "label": "Panel size a station maker advises for 2,000 Wh",
+   "value": "around 400 W for six peak-sun hours; Anker adds this does not mean a 400 W panel fills it from 0% to 100% within six hours",
+   "source": "https://www.ankersolix.com/blogs/solar/solar-panel-sizing-calculator-2000wh-power-station",
+   "source_title": "Anker SOLIX: Solar Panel Sizing Calculator for a 2,000Wh Power Station",
+   "read": "2026-12-30",
+   "note": "Supports choosing 500 W or more for a one-day refill."
+  }
+ ],
+ "unsourced": [
+  "SFGATE's SORA 500 test (463 W peak, 2,000 Wh station refilled in a day): SFGATE returned HTTP 402 and the Yahoo copy HTTP 403. The figures appear only in the saved ChatGPT answer and search extracts, so I did not list them as a finding. The station model is not known to me.",
+  "An independent measured output for the ALLPOWERS SP039. Search extracts mention owner readings of 380 to 560 W, but the DIY Solar Forum thread returned HTTP 403 and the ALLPOWERS page HTTP 429.",
+  "ALLPOWERS' own statement of normal field output for the SP039, and its temperature coefficients. The V3.0 and V2.0 manual PDFs downloaded but their text could not be read here.",
+  "Jackery's own page for the 200 W per-port limit. Its help-center pages returned HTTP 403, the manual PDF was unreadable, and the FAQ blog text was cut off before the specs. Search extracts of the FAQ also give 12 A for one port and 21 A for both.",
+  "A measured output for the PECRON PV500. Only a YouTube title claiming 560 W turned up, with no conditions I could read. Todd Elfers' review gives no measured watts.",
+  "Whether Anker or BLUETTI, like EcoFlow, set a limit on panel short-circuit current as well as an input current rating. Their manual PDFs could not be read here.",
+  "OutdoorGearLab's refill table (500 W for 2,000 Wh in 5.0 sun hours): the solar generator page I opened did not contain it.",
+  "US price and stock today for the Jackery SolarSaga 500 X and the EcoFlow 400W Lightweight: the Jackery store returned HTTP 429, and I did not open an EcoFlow store page for the panel."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 128,
+  "cost_usd_list": 4.083132200000002
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got that I could open states that EcoFlow's DELTA 3 Max (2,048 Wh) manual limits solar panels to 13 A total short-circuit current 'to avoid product damage'. That puts the ALLPOWERS SP039 600 W (14.99 A) and the BLUETTI SORA 500 (13.31 A) outside its stated limit, while the PECRON PV500 500 W (12.5 A) is inside it.",
+ "standout": 3,
+ "standout_why": "Compared against two of ChatGPT's results that I opened. (1) Amphourly's solar input explainer gives voltage windows, the SORA 500's 49.1 V and a general 'check input current' rule. It gives no station amp limits, no short-circuit current for the SORA 500, and does not name the SP039, the PV500 or the DELTA 3 Max. (2) EcoFlow's 400W Lightweight panel manual lists the DELTA 3 Max only as '500W / 60V, 1 Panel', with no 13 A figure and no other brand's panel. ChatGPT's own answer said to check Voc, watts and amps but named no station that fails. NOT CHECKED: the one cited page, SFGATE, returned HTTP 402 (payment required), so I cannot say whether it covers compatibility. The Renogy pages returned 429, and the remaining results were not opened. Outside ChatGPT's results, Outbound Power's DELTA 3 Max review does state the 60 V / 13 A rule, but names no 500 W or 600 W panel against it.",
+ "decides": "The pick depends on the station. The SP039 600 W is the strongest single panel for 2 kWh stations with a 60 V input rated 17 A or more: Anker SOLIX C2000 Gen 2 (17 A), BLUETTI Elite 200 V2 (20 A) and EcoFlow DELTA 3 Max Plus (18 A). For the EcoFlow DELTA 3 Max, the PECRON PV500 is the only one of the three 500-600 W panels inside EcoFlow's stated volt and amp limits, and its 500 W rating matches the station's 500 W cap. The SORA 500 misses that limit by only 0.31 A but fits the 17 A, 18 A and 20 A stations. ALLPOWERS sells the SP039 in a kit with its own 1,920 Wh R2500 V2, so that pairing is the maker's own. Wording limit for the page: say 'outside EcoFlow's stated limit', not 'will damage it'. EcoFlow's panel manual says a station may simply limit the current when panels wired in parallel exceed its maximum.",
+ "candidates": [
+  "ALLPOWERS SP039 600 W",
+  "PECRON PV500 500 W",
+  "BLUETTI SORA 500",
+  "EcoFlow 400W Portable (foldable)",
+  "EcoFlow 400W Lightweight Portable"
+ ],
+ "findings": [
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Solar input limit",
+   "value": "11-60 V, 13 A, 500 W max, one XT60i port; 2,048 Wh",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "The Canadian manual page gives the same row."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Maker's exclusion rule for panels",
+   "value": "Total open-circuit voltage within 60 V and total short-circuit current within 13 A 'to avoid product damage'",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Step 2 of the 'From the Solar' section. The rule uses short-circuit current (Isc), not watts."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Electrical ratings",
+   "value": "52.8 V open-circuit, 44 V working, 13.63 A working, 14.99 A short-circuit",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039 (US store)",
+   "read": "2026-12-30",
+   "note": "Maker's claims. The '44 V' in the listing text is the working voltage; compare the 52.8 V figure with a station's limit."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Fit with EcoFlow DELTA 3 Max",
+   "value": "Outside the stated limit: 14.99 A against 13 A (52.8 V is inside 60 V)",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Our comparison: 14.99 - 13 = 1.99 A over, about 15%. Panel figures from the ALLPOWERS US page. The station also caps solar at 500 W."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Stations and cables the maker names",
+   "value": "R1500, R2500, R3500, R4000 and S2000 Pro; solar-to-XT60 cable and 1.5 m extension cable included",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039 (US store)",
+   "read": "2026-12-30",
+   "note": "For other brands the page tells buyers to check power, current and voltage against the station. No other brand's model is named."
+  },
+  {
+   "product": "ALLPOWERS SP039 600 W",
+   "label": "Price and stock",
+   "value": "$449.00",
+   "source": "https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel",
+   "source_title": "ALLPOWERS 600W Foldable Solar Panel SP039 (US store)",
+   "read": "2026-12-30",
+   "note": "Stock signals conflict: the store data says available, while the page text also carries 'Sold out' and 'PRE-ORDER' labels with no ship date. Recheck in a browser before publishing."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Electrical ratings",
+   "value": "49.1 V open-circuit, 40.92 V working, 12.22 A working, 13.31 A short-circuit; MC4; 28.4 lb",
+   "source": "https://bluettipower.co.uk/products/500w-solar-panel",
+   "source_title": "BLUETTI SORA 500 Solar Panel (BLUETTI UK)",
+   "read": "2026-12-30",
+   "note": "BLUETTI's US page shows a Tech Specs heading but no values came through. Impulse Gamer's review gives the same four figures."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Fit with EcoFlow DELTA 3 Max",
+   "value": "Just outside the stated limit: 13.31 A against 13 A (49.1 V is inside 60 V)",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Our comparison: 0.31 A over, about 2.4%. Panel figures from BLUETTI UK."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Maker's compatibility statement",
+   "value": "Works with third-party stations that have MC4 connectors and compatible voltage specs",
+   "source": "https://www.bluettipower.com/products/500w-portable-solar-panel",
+   "source_title": "BLUETTI 500W Solar Panel (US store)",
+   "read": "2026-12-30",
+   "note": "The statement mentions voltage only, not current. $949.00 today; the page says orders placed on or after Nov. 17 are expected to ship '1.20' (January 20)."
+  },
+  {
+   "product": "BLUETTI SORA 500",
+   "label": "Cable in the box",
+   "value": "MC4-to-XT60/DC adapter cable",
+   "source": "https://www.impulsegamer.com/the-bluetti-sora-500-solar-panel-review/",
+   "source_title": "The Bluetti Sora 500 Solar Panel Review (Impulse Gamer)",
+   "read": "2026-12-30",
+   "note": "The reviewer connected it to a BLUETTI Elite 300 and averaged closer to 400 W."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Electrical ratings",
+   "value": "49.3 V open-circuit, 42.5 V working, 11.8 A working, 12.5 A short-circuit; about 22.5 lb",
+   "source": "https://chargedreviews.com/panels/pecron-pv500",
+   "source_title": "PECRON PV500 500W Bifacial Portable Solar Panel (Charged Reviews, citing the maker's manual)",
+   "read": "2026-12-30",
+   "note": "PECRON's own page returned 429 on every try, so this is second-hand from the manual. Todd Elfers' hands-on review gives the same 49.3 V and 12.5 A (https://www.toddelfers.com/reviews/pecron-pv500-solar-panel/)."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Fit with EcoFlow DELTA 3 Max",
+   "value": "Inside the stated limits: 12.5 A against 13 A, 49.3 V against 60 V",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Our comparison, one panel only; two in parallel would be 25 A. Refill estimate at 75% of rating: 2,048 / 375 = about 5.5 hours of full sun. The panel is bifacial, and no rear-side gain figure is published in the sources read. I found no maker statement naming this pairing."
+  },
+  {
+   "product": "PECRON PV500 500 W",
+   "label": "Price and stock",
+   "value": "$539.00, in stock",
+   "source": "https://www.pecron.com/products/pecron-pv500-500w-portable-solar-panel-waterproof-ip67",
+   "source_title": "PECRON PV500 500W Bifacial Portable Solar Panel (PECRON US store)",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool; list price $799."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus",
+   "label": "Solar input limit (easily confused model)",
+   "value": "Two XT60i ports, 11-60 V, 18 A; total short-circuit current within 18 A; 2,048 Wh",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max-plus?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Plus Portable Power Station User Manual (US)",
+   "read": "2026-12-30",
+   "note": "All three 500-600 W panels are inside 60 V and 18 A here. EcoFlow's panel manual lists 500 W per port, so one SP039 on one port is still capped at 500 W."
+  },
+  {
+   "product": "EcoFlow DELTA 2 Max",
+   "label": "Solar input limit",
+   "value": "Two inputs, 11-60 V, 15 A; 500 W on one port, 1,000 W on both; 2,048 Wh",
+   "source": "https://manuals.ecoflow.com/us/product/delta-2-max-portable-power-station?lang=en_US",
+   "source_title": "EcoFlow DELTA 2 Max User Manual (US)",
+   "read": "2026-12-30",
+   "note": "This manual warns only about 60 V and gives no short-circuit rule. The SP039's 14.99 A sits right at 15 A, and one port still caps at 500 W."
+  },
+  {
+   "product": "Anker SOLIX C2000 Gen 2",
+   "label": "Solar input limit",
+   "value": "11-60 V, 17 A max, 800 W, XT-60i; 2,048 Wh",
+   "source": "https://www.ankersolix.com/c2000-gen2",
+   "source_title": "Anker SOLIX C2000 Gen 2 (US)",
+   "read": "2026-12-30",
+   "note": "The SP039 (52.8 V, 14.99 A, 600 W), SORA 500 and PV500 all fall inside these figures. Refill estimate with one SP039 at 75% of rating: 2,048 / 450 = about 4.6 hours of full sun."
+  },
+  {
+   "product": "BLUETTI Elite 200 V2",
+   "label": "Solar input limit",
+   "value": "1,000 W max, 12-60 V, 20 A max",
+   "source": "https://bluettipower.co.uk/products/bluetti-elite-200-v2-pv200d",
+   "source_title": "BLUETTI Elite 200 V2 + PV200D (BLUETTI UK)",
+   "read": "2026-12-30",
+   "note": "StorageReview's spec table gives the same limits (https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review). All three 500-600 W panels fall inside."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Maker's own SP039 pairing",
+   "value": "Sold as a kit with a 600 W panel, 1,920 Wh, up to 1,000 W solar input via XT60",
+   "source": "https://iallpowers.com/products/allpowers-r2500-v2-600w-solar-panel-2500w-solar-generator-kit",
+   "source_title": "ALLPOWERS R2500 V2 + 600W Solar Panel Kit (US store)",
+   "read": "2026-12-30",
+   "note": "Read with the store check tool. This is the clearest maker-approved match for the SP039 near 2,000 Wh."
+  },
+  {
+   "product": "ALLPOWERS R2500 V2",
+   "label": "Solar input amps (conflicts with our record)",
+   "value": "XT60, 12-150 V, 13 A, up to 1,000 W",
+   "source": "https://andro-news.com/en/allpowers-r2500-v2-review/",
+   "source_title": "Allpowers R2500 V2 Review (Andro News)",
+   "read": "2026-12-30",
+   "note": "Our record says 20 A. ALLPOWERS' station page returned 429, so this is unresolved. If 13 A is right, one SP039 at 44 V tops out near 44 x 13 = 572 W, so the one-day refill still holds."
+  },
+  {
+   "product": "Jackery Explorer 2000 v2",
+   "label": "Solar input limit",
+   "value": "Two DC8020 sockets, 11-60 V, up to 12 A each, 21 A and 400 W combined",
+   "source": "https://stationarena.com/products/jackery-explorer-2000-v2/solar-panels",
+   "source_title": "Solar Panels for the Jackery Explorer 2000 v2 (Station Arena)",
+   "read": "2026-12-30",
+   "note": "Any 500-600 W panel is capped at 400 W or less, and an MC4 panel needs an MC4-to-DC8020 adapter Jackery does not include. Per-socket watts are disputed; see unsourced."
+  },
+  {
+   "product": "EcoFlow 400W Portable (foldable)",
+   "label": "Electrical ratings and fit",
+   "value": "48 V open-circuit, 11 A short-circuit: inside the DELTA 3 Max limits",
+   "source": "https://amphourly.com/learn/power-station-solar-input-voltage-explained/",
+   "source_title": "Power Station Solar Input Explained: Voc, Watts, Amps (Amphourly)",
+   "read": "2026-12-30",
+   "note": "It fits, but at 75% of rating 2,048 / 300 = about 6.8 hours of full sun, past the 4-6 hour day. Outbound Power's DELTA 3 Max review also says the 48 V / 11 A panel fits (https://outboundpower.com/blogs/news/ecoflow-delta-3-max-review)."
+  },
+  {
+   "product": "EcoFlow 400W Lightweight Portable",
+   "label": "Maker's pairing table",
+   "value": "DELTA 3 Max: 1 panel; DELTA 3 Max Plus and DELTA 2 Max: 2 panels, one per port",
+   "source": "https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Panel ratings: 39.3 V open-circuit, 12.2 A short-circuit at standard conditions, 13.5 A at the BNPI rating. EcoFlow approves it on the 13 A station, so the standard-condition figure is the fair one to compare."
+  },
+  {
+   "product": "general",
+   "label": "What EcoFlow says happens above the amp limit",
+   "value": "With panels in parallel, the station 'may limit the input current, resulting in reduced charging power'; too much voltage may damage the solar port",
+   "source": "https://manuals.ecoflow.com/us/product/400w-lightweight-solar-panel?lang=en_US",
+   "source_title": "EcoFlow 400W Lightweight Portable Solar Panel User Manual (US)",
+   "read": "2026-12-30",
+   "note": "Softer than the DELTA 3 Max manual's 'to avoid product damage'. The page should report both."
+  },
+  {
+   "product": "general",
+   "label": "Cold-weather voltage margin",
+   "value": "Keep rated open-circuit voltage at least 10-15% below the station's maximum when charging below freezing",
+   "source": "https://amphourly.com/learn/power-station-solar-input-voltage-explained/",
+   "source_title": "Power Station Solar Input Explained: Voc, Watts, Amps (Amphourly)",
+   "read": "2026-12-30",
+   "note": "On a 60 V input that means 51-54 V. The SP039's 52.8 V is 12% below 60 V; the SORA 500 and PV500 are about 18% below. All three must be used one at a time or in parallel on a 60 V port, because two in series exceed 98 V."
+  }
+ ],
+ "unsourced": [
+  "SFGATE's SORA 500 review (the only page ChatGPT cited): HTTP 402 payment required. The station used, the 463 W peak and any compatibility note were not verified.",
+  "PECRON PV500 ratings, connector, box contents and compatible stations from PECRON's own page: HTTP 429 on every try. The store tool returned only price and stock.",
+  "ALLPOWERS R2500 V2 solar amps from ALLPOWERS' US page or US manual: 13 A in the review I opened against 20 A in our record.",
+  "Jackery Explorer 2000 v2 per-socket watts from Jackery: search summaries of Jackery's FAQ say 200 W on one port and 400 W on both, but Jackery's help centers returned 403 and its blog and product pages gave no readable spec. Station Arena says one socket can take 400 W. Do not publish a per-socket watt figure until Jackery's page is read.",
+  "BLUETTI Elite 200 V2 manual wording on a 60 V open-circuit limit: seen only in search summaries; the PDFs could not be read here.",
+  "Anker SOLIX C2000 Gen 2 manual rule on short-circuit current: the PDF was too large to open, so only the product page's 17 A input figure is used.",
+  "Jackery SolarSaga 500X ratings and whether it is approved for the Explorer 2000 v2: Jackery's product page returned 429, and search summaries conflict.",
+  "Voltage temperature coefficients for the SP039, SORA 500 and PV500: not in the sources read, so no exact cold-weather voltage is given.",
+  "A test of the SP039 or SORA 500 connected to an EcoFlow DELTA 3 Max, showing whether it clips, faults or charges normally: none found.",
+  "Independent output test of the SP039: only a DIY Solar Forum owner thread turned up, and it returned 403.",
+  "FOSSiBOT F2400 (2,048 Wh) solar limit from FOSSiBOT: search summaries say 50 V maximum, which would exclude the SP039 at 52.8 V, but I did not open a maker page. The station is out of stock at FOSSiBOT's US store today."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 119,
+  "cost_usd_list": 3.938661
+ }
+}

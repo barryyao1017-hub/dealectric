@@ -1,0 +1,242 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the L6000's 6,000 W is its battery rating only: on its included 120 V wall cord, Nature's Generator's own manual caps output at 1,800 W, and getting 6,000 W back while plugged in takes a separately sold $129.99 cable and a 240 V NEMA 14-50R wall outlet.",
+ "standout": 2,
+ "standout_why": "I read voltandtrail.com, list.solar, outagewatt.com, kilowattdesk.com, offgridcurrent.com, outboundpower.com, the first 100,000 characters of OutdoorGearLab's roundup, and the Nature's Generator help-center page and sale page. The two Nature's Generator product URLs ChatGPT cited returned HTTP 429, so I read that product through the store feed. voltandtrail.com has part of the idea: it says which stations lose 240 V on wall power, and gives a plugged-in watt drop for one 120 V EcoFlow (DELTA 3 Max, 2,400 W to about 1,560 W). It does not mention Nature's Generator. list.solar already covers two other normalisations: Power Lifting is not a surge rating, and 70% and 80% cycle ratings are not comparable. The help-center page lists 6,000 W with no plugged-in limit. The limit is public in the maker's manual and one of its help articles, but none of the pages I could read carries it. Our own page (dealectric.com/best-240v-portable-power-station) covers 240 V while charging but not the L6000's limit.",
+ "decides": "It confirms the L6000 for running 240 V loads from the battery: 6,000 W, 25 A at 240 V, with the station shown as available in the maker's store feed on 2026-12-30. It splits the pick for anyone who leaves the station plugged into an ordinary wall outlet as a standby supply. There the L6000 is a 1,800 W unit, the Jackery HomePower 3600 Pro Max is a 1,440 W unit on its 240 V output (retailer quoting Jackery), and the Anker F3800 Plus gives no 240 V at all. The BLUETTI Apex 300 honestly wins that segment: StorageReview and Outdoor Life both say it supplies 240 V while charging from 120 V. Its wall input is still capped at 1,800 W, and it is a pre-order. Budget effect: L6000 plus the cable is $2,409.98 using our $2,279.99-$2,280.00 code price for the station, but $2,529.98 at store prices, which is over $2,500.",
+ "candidates": [
+  "Nature's Generator L6000",
+  "BLUETTI Apex 300",
+  "Jackery HomePower 3600 Pro Max",
+  "OSCAL PowerMax 6000",
+  "Anker SOLIX F3800 Plus",
+  "Pecron F5000LFP",
+  "OUPES Guardian 6000 V2"
+ ],
+ "findings": [
+  {
+   "product": "Nature's Generator L6000",
+   "label": "AC output from the battery",
+   "value": "6,000 W continuous; L14-30R rated 120/240 V, 25 A, 6,000 W",
+   "source": "https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000",
+   "source_title": "Nature's Generator Lithium 6000 user manual",
+   "read": "2026-12-30",
+   "note": "Maker's figure, section 2.2.1. 25 A x 240 V = 6,000 W."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "AC output while plugged into a 120 V wall outlet",
+   "value": "Up to 1,800 W",
+   "source": "https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000",
+   "source_title": "Nature's Generator Lithium 6000 user manual",
+   "read": "2026-12-30",
+   "note": "Section 2.5, Power Relay Mode, with the included 120 V cord. Section 2.2.2 says a breaker trips if the load exceeds 15 A in this mode. 1,800 / 6,000 = 30% of the headline rating. The manual does not say whether the 240 V outlet stays live in this mode."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "What restores 6,000 W while plugged in",
+   "value": "Super Charge Cable, sold separately: up to 6,000 W relay capacity",
+   "source": "https://naturesgenerator.com/pages/manual/lithium-6000-does-power-relay-mode-affect-the-battery-life-of-the-natures-generator-lithium-6000",
+   "source_title": "Power Relay Mode for Nature's Generator Lithium 6000",
+   "read": "2026-12-30",
+   "note": "The maker's help article repeats the 1,800 W limit on the included cord. The manual, section 2.5, says the same."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "Price and requirement of that cable",
+   "value": "$129.99; needs a 240 V NEMA 14-50R wall outlet; supports 6,000 W (120/240 V) on the L6000",
+   "source": "https://naturesgenerator.com/products/lithium-super-charging-cable",
+   "source_title": "Nature's Generator Lithium 6ft Super Charging Cable",
+   "read": "2026-12-30",
+   "note": "Read through the store feed (storecheck.py); available. Whether DEALECTRIC5 also applies to the cable was not tested."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "Store price and stock",
+   "value": "$2,399.99, available",
+   "source": "https://naturesgenerator.com/products/lithium-6000-power-station",
+   "source_title": "Nature's Generator L6000 Expandable Power Station",
+   "read": "2026-12-30",
+   "note": "Read through the store feed, variant 'L6000 Power Station'; the web page itself returned HTTP 429, so any ship-date notice on it was not read. Station plus cable: $2,399.99 + $129.99 = $2,529.98. With our record's cart-tested $2,280.00: $2,409.99."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "120 V limits inside the 6,000 W",
+   "value": "2,400 W per 5-20R outlet (20 A); 3,000 W on the TT-30R (25 A)",
+   "source": "https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000",
+   "source_title": "Nature's Generator Lithium 6000 user manual",
+   "read": "2026-12-30",
+   "note": "Section 2.2.1. The TT-30R sits on Line 2 only, so its limit is half the headline rating."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "Cycle life: the maker publishes three figures",
+   "value": "4,000 cycles to 70%+ capacity (help center)",
+   "source": "https://naturesgenerator.com/pages/help-center/lithium-6000",
+   "source_title": "Lithium 6000 Specs, Product Manual and Support Guide",
+   "read": "2026-12-30",
+   "note": "The user manual says more than 3,000 cycles, and the Power Relay Mode article says about 6,000. Only the help center gives an end point. Use 4,000 to 70% and do not rank it against 80% ratings."
+  },
+  {
+   "product": "Nature's Generator L6000",
+   "label": "Peak rating, weight and warranty",
+   "value": "12,000 W peak; 112.4 lb; 12-month warranty",
+   "source": "https://naturesgenerator.com/pages/help-center/lithium-6000",
+   "source_title": "Lithium 6000 Specs, Product Manual and Support Guide",
+   "read": "2026-12-30",
+   "note": "No duration is given for the peak. ChatGPT's answer said 101 lb; the maker's spec says 112.4 lb."
+  },
+  {
+   "product": "BLUETTI Apex 300",
+   "label": "240 V output while charging from 120 V",
+   "value": "Yes",
+   "source": "https://www.storagereview.com/review/bluetti-apex-300-review-3840w-240v-grid-input-limit-ups",
+   "source_title": "StorageReview: BLUETTI Apex 300 review",
+   "read": "2026-12-30",
+   "note": "StorageReview: the inverter can be charged at 120 V while it supplies 240 V loads. It lists the standard cord at 1,800 W maximum including bypass, with a separately sold 50 A cord for larger bypass loads."
+  },
+  {
+   "product": "BLUETTI Apex 300",
+   "label": "240 V output while charging from 120 V, second named source",
+   "value": "Yes",
+   "source": "https://www.outdoorlife.com/gear/bluetti-apex-300-the-latest-entry-in-the-stackable-power-station-wars/",
+   "source_title": "Outdoor Life: Bluetti Apex 300",
+   "read": "2026-12-30",
+   "note": "Outdoor Life says it can charge from a 120 V outlet and discharge through a 240 V port at the same time. It measured 2,290 Wh delivered from 2,765 Wh (83%) in its high-draw test."
+  },
+  {
+   "product": "BLUETTI Apex 300",
+   "label": "240 V current behind the 50 A outlet",
+   "value": "16 A on battery; 50 A only in bypass",
+   "source": "https://www.manualslib.tech/guide/1033164/bluetti-apex-300-manual.html",
+   "source_title": "BLUETTI Apex 300 manual (ManualsLib.tech)",
+   "read": "2026-12-30",
+   "note": "14-50R at the 240 V setting. 16 A x 240 V = 3,840 W. Each pair of 120 V outlets is capped at 1,920 W. Third-party copy of the manual; BLUETTI's own PDF was too large to open."
+  },
+  {
+   "product": "BLUETTI Apex 300",
+   "label": "7,680 W is not a surge rating",
+   "value": "Power Lifting to 7,680 W, for resistive loads only; 3,840 W continuous",
+   "source": "https://list.solar/news/top-portable-power-stations/",
+   "source_title": "list.solar: Best Portable Power Stations 2026",
+   "read": "2026-12-30",
+   "note": "list.solar's footnote says lifting modes are not a motor-starting surge rating. A ChatGPT result already says this, so it is not new."
+  },
+  {
+   "product": "BLUETTI Apex 300",
+   "label": "Price, ship date and cycle life",
+   "value": "$1,699.00, pre-order, ships early February; up to 6,000 cycles with 80% capacity retention",
+   "source": "https://www.bluettipower.com/products/apex-300-home-battery-backup?country=US&currency=USD",
+   "source_title": "BLUETTI Apex 300 Home Battery Backup",
+   "read": "2026-12-30",
+   "note": "The page also shows Out of Stock beside the price, and the store feed marks the variant unavailable. An 80% rating is stricter than the L6000's 70% rating."
+  },
+  {
+   "product": "Jackery HomePower 3600 Pro Max",
+   "label": "240 V output while charging from 120 V",
+   "value": "Up to 1,440 W on the 240 V output, against 4,000 W rated",
+   "source": "https://invertersrus.com/product/jackery-homepower-3600-pro-max-home-backup-power-station-4000w-3584wh-120v-240v/",
+   "source_title": "Inverters R Us: Jackery HomePower 3600 Pro Max",
+   "read": "2026-12-30",
+   "note": "The retailer attributes the figure to Jackery and says the battery slowly discharges if the load exceeds the charging input. PowerLabPro also reports a 1,440 W limit while charging from Jackery's support article (https://powerlabpro.com/reviews/jackery-homepower-3600-pro-max-review/). Jackery's own product pages returned HTTP 429. 1,440 / 4,000 = 36%."
+  },
+  {
+   "product": "Jackery HomePower 3600 Pro Max",
+   "label": "Per-leg limit and measured surge",
+   "value": "2,000 W per leg; shut down in the 7,000 W range against 8,000 W advertised",
+   "source": "https://www.thesolarlab.com/review/jackery-homepower-3600-pro-max",
+   "source_title": "The Solar Lab: Jackery HomePower 3600 Pro Max",
+   "read": "2026-12-30",
+   "note": "Hands-on review. It also ran a 240 V mini-split while charging the battery from a 120 V generator."
+  },
+  {
+   "product": "Jackery HomePower 3600 Pro Max",
+   "label": "Price and stock",
+   "value": "$2,099.00, sold out",
+   "source": "https://www.jackery.com/products/jackery-homepower-3600-pro-max",
+   "source_title": "Jackery HomePower 3600 Pro Max",
+   "read": "2026-12-30",
+   "note": "Read through the store feed: every variant is unavailable. Inverters R Us lists 6,000 cycles to 70%+ capacity. ChatGPT had this model in its results but left it out of its answer."
+  },
+  {
+   "product": "Anker SOLIX F3800 Plus",
+   "label": "240 V output while plugged into a 120 V wall outlet",
+   "value": "None; 120 V output limited to 1,440 W, against 6,000 W on battery",
+   "source": "https://www.ankersolix.com/products/f3800-plus",
+   "source_title": "Anker SOLIX F3800 Plus",
+   "read": "2026-12-30",
+   "note": "Anker says the 240 V output cannot be used while charging via 120 V AC. 1,440 / 6,000 = 24%. Sold out. Anker lists 3,000+ cycles with no end-of-life percentage. The /products/f3800 address now shows F3800 Plus text, so these figures are not confirmed for the original F3800."
+  },
+  {
+   "product": "OUPES Guardian 6000 V2",
+   "label": "240 V output while plugged into a 120 V wall outlet",
+   "value": "None; charging input plus all outputs should not exceed 2,400 W in bypass",
+   "source": "https://oupes.com/pages/product-support",
+   "source_title": "OUPES Product Support",
+   "read": "2026-12-30",
+   "note": "On 240 V input, AC output is disabled altogether. The Solar Lab also reports it cannot take 120 V charging while running 240 V."
+  },
+  {
+   "product": "OUPES Guardian 6000 V2",
+   "label": "Price today",
+   "value": "$2,699.00, unit only",
+   "source": "https://oupes.com/products/oupes-guardian-6000-v2-portable-power-station",
+   "source_title": "OUPES Guardian 6000 V2 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Store feed. Over the $2,500 line, so it is a near miss. ChatGPT showed $1,899, and voltandtrail.com also lists $1,899."
+  },
+  {
+   "product": "Pecron F5000LFP",
+   "label": "240 V output while charging from 120 V",
+   "value": "Yes",
+   "source": "https://www.thesolarlab.com/review/pecron-f5000lfp",
+   "source_title": "The Solar Lab: Pecron F5000LFP",
+   "read": "2026-12-30",
+   "note": "The review gives no reduced watt figure for this mode. Pecron's store feed also says 120 V charging is supported during 240 V output."
+  },
+  {
+   "product": "Pecron F5000LFP",
+   "label": "Price, stock and cycle life",
+   "value": "$2,399.00, unavailable; 4,000+ cycles to 80%",
+   "source": "https://www.pecron.com/products/pecron-f5000lfp-portable-power-station",
+   "source_title": "PECRON F5000LFP Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Store feed. The listing title says pre-order, ships early to mid January, but every variant is marked unavailable."
+  },
+  {
+   "product": "OSCAL PowerMax 6000",
+   "label": "Surge and cycle life",
+   "value": "7,200 W surge; 3,500+ cycles to 80%",
+   "source": "https://csesolarusa.com/product/oscal-powermax-6000-high-capacity-portable-power-station/",
+   "source_title": "CSE Solar USA: OSCAL PowerMax 6000",
+   "read": "2026-12-30",
+   "note": "Dealer page quoting OSCAL; $1,699.00, contact for availability. OSCAL's own store title also says 7,200 W, while our Amazon record shows 9,000 W in its spec section. Use 7,200 W."
+  },
+  {
+   "product": "OSCAL PowerMax 6000",
+   "label": "Price and stock at the OSCAL store",
+   "value": "$1,799.99, sold out",
+   "source": "https://store.oscal.hk/products/oscal-powermax-6000-price",
+   "source_title": "OSCAL PowerMax 6000 Portable Power Station 6000W (Surge 7200W) 3600Wh",
+   "read": "2026-12-30",
+   "note": "Store feed, US Standard variant. The feed says up to 3,500 cycles with no percentage."
+  }
+ ],
+ "unsourced": [
+  "Whether the L6000's L14-30R still delivers 240 V while the station is on its 120 V cord: the manual, help center and Power Relay Mode article do not say. The page should state only the 1,800 W limit.",
+  "How long the L6000 holds its 12,000 W peak, or any overload time: not in the manual or help center.",
+  "Any independent hands-on test of the L6000 with figures.",
+  "OSCAL PowerMax 6000 output limit, and 240 V behaviour, while plugged into a 120 V wall outlet: the dealer page and store feed do not say; OSCAL's product page returned HTTP 429 and the manual mirror HTTP 403.",
+  "A stated maximum 240 V output for the Apex 300 while on 120 V input: sources confirm it works and give the 1,800 W input cap, but no output figure for that mode.",
+  "The 1,440 W Jackery limit on a Jackery page I could open (HTTP 429 and 403).",
+  "Amazon prices: amzcheck.py was blocked on the OSCAL listing and returned no exact match for the original Anker F3800 or the Jackery HomePower 3600 Pro Max.",
+  "Plugged-in output limits and cycle rating for the original Anker SOLIX F3800, as distinct from the F3800 Plus."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 120,
+  "cost_usd_list": 3.5899901999999995
+ }
+}

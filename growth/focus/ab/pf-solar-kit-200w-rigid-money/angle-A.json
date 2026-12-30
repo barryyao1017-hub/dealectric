@@ -1,0 +1,283 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got that I could read states how much of each panel's 200 W reaches a 12 V battery through a cheap PWM controller: at 13.5 V the ceiling is about 149 W for the $119.99 HQST, 123 W for the JJN bifacial and 92 W for the $179.99 Renogy N-type, and only the HQST and Newpowa's 12 V panel stay under the 25 V input limit in Renogy's own Wanderer 30A PWM manual.",
+ "standout": 2,
+ "standout_why": "Read in full: Newpowa's rigid-panel collection and its 200W 24V page. The collection does not mention PWM or MPPT, and neither page gives watts into a 12 V battery. For the HQST, Renogy and BougeRV product pages I could read only store data (title, price, short description), because the full pages returned HTTP 429 on every try. Search extracts, not opened pages, suggest these makers cover part of this for their own panel: Renogy asks for a controller rated at least 40 V, BougeRV says a proper controller is needed, HQST says a separate controller is needed without built-in MPPT. I saw no page putting the panels side by side in delivered watts, but the three blocked pages should be read before publishing 'no result states'. ChatGPT's answer already gives HQST's 22.2% module efficiency, so cell versus module efficiency is a supporting column, not the gap. It lists 19.02 V and 31.3 V but never says what they change.",
+ "decides": "It confirms the HQST 200W N-Type as the value pick for a 12 V battery on a PWM controller: lowest price of the 200 W panels priced here, highest PWM ceiling, and 22.4 V open-circuit fits a 25 V input. It rules out the Renogy N-type for that setup: 37.44 V exceeds both the 25 V Wanderer limit and the 30 V limit Morningstar gives for many of its PWM controllers on 12 V. The JJNSOLAR 200W bifacial (28.1 V) also exceeds 25 V, so it needs an MPPT controller or a power station whose volt and amp limits fit. With MPPT the gap largely closes, and JJN's case is its test: OutdoorGearLab measured 182 W. I found no independent measured output for the HQST from a named tester, so its win rests on price and maker specs. Suggested split: HQST for 12 V PWM and lowest price; JJNSOLAR as the tested pick for MPPT or a power station.",
+ "candidates": [
+  "HQST 200W N-Type 16BB",
+  "HQST 200W N-Type Bifacial",
+  "JJNSOLAR 200W N-Type Bifacial",
+  "JJNSOLAR 215W N-Type Bifacial",
+  "Renogy 200W N-Type",
+  "Renogy 200W N-Type Bifacial",
+  "BougeRV 200W N-Type Bifacial",
+  "BougeRV 200W ShadePower",
+  "Newpowa 200W 12V",
+  "Newpowa 200W 24V",
+  "ECO-WORTHY 195W N-Type Bifacial (just short of 200 W)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What a PWM controller does to panel voltage",
+   "value": "The array voltage is pulled down to near battery voltage",
+   "source": "https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-pwm-or-mppt/",
+   "source_title": "Victron Energy: Which solar charge controller: PWM or MPPT?",
+   "read": "2026-12-30",
+   "note": "Volts above battery voltage are not turned into extra charging amps."
+  },
+  {
+   "product": "general",
+   "label": "Victron's worked example, and the method used here",
+   "value": "100 W, 36-cell panel at 25°C cells: 81 W with PWM (13.5 V × 6 A), 100 W with MPPT; at 75°C cells: 77 W against 77.5 W",
+   "source": "https://boondockmaps.com/blog/mppt-versus-pwm-array-voltage-temperature/",
+   "source_title": "Boondock Maps: MPPT versus PWM, citing Victron's white paper",
+   "read": "2026-12-30",
+   "note": "Read through this article and WattBuild's page, which quotes '13.5 V x 6 A = 81 W'; the Victron PDF did not open as text. A calculation, not a measurement. For 36-cell (about 18 V) panels the PWM loss shrinks with heat."
+  },
+  {
+   "product": "general",
+   "label": "PWM controllers and panels of about 30 V working voltage",
+   "value": "Many Morningstar PWM controllers have a 30 V maximum input on a 12 V battery; a 60-cell module (about 36 V open-circuit, about 30 V working) exceeds it; damage from an array above 30 V open-circuit on a 12 V bank is not covered by warranty",
+   "source": "https://www.morningstarcorp.com/support/support-faqs/",
+   "source_title": "Morningstar Corporation: Support FAQs",
+   "read": "2026-12-30",
+   "note": "Morningstar 'does not recommend using 60 cell modules for charging a battery system with a PWM controller.' The Renogy N-type has 52 cells but similar volts, so applying this to it is our inference from voltage."
+  },
+  {
+   "product": "Renogy Wanderer 30A PWM controller",
+   "label": "Maximum panel input",
+   "value": "25 V DC",
+   "source": "https://www.manualslib.com/manual/2863261/Renogy-Wanderer-30a-Pwm.html",
+   "source_title": "Renogy Wanderer 30A PWM manual (ManualsLib)",
+   "read": "2026-12-30",
+   "note": "Manual: 'Ensure input voltage does not exceed 25 VDC to prevent permanent damage.' Limits differ by controller, so name the controller when using this figure."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Electrical figures",
+   "value": "19.02 V working, 10.50 A working, 22.4 V open-circuit, 11.04 A short-circuit, each ±3%",
+   "source": "https://www.offgridbenchmark.com/solar-panels/reviews/hqst-200w-mono/",
+   "source_title": "Off Grid Benchmark: HQST 200W N-Type Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "HQST's published specs as repeated by a reviewer who says they did not test the unit. HQST's own page was blocked (HTTP 429)."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Ceiling into a 12 V battery on PWM",
+   "value": "About 149 W (75% of the rating)",
+   "source": "https://www.offgridbenchmark.com/solar-panels/reviews/hqst-200w-mono/",
+   "source_title": "Off Grid Benchmark: HQST 200W N-Type Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 11.04 A × 13.5 V = 149.0 W. Short-circuit amps make it a ceiling in full test-lab sun; working amps give 141.8 W. 22.4 V open-circuit is under the 25 V limit with 2.6 V to spare; cold raises voltage."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Module efficiency against the advertised cell figure",
+   "value": "About 22.2% for the whole panel, against up to 25.4% advertised for the cells",
+   "source": "https://www.offgridbenchmark.com/solar-panels/reviews/hqst-200w-mono/",
+   "source_title": "Off Grid Benchmark: HQST 200W N-Type Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 46.3 × 30.1 in = 0.899 m²; 200 ÷ 899 = 22.2%. Weight 20.17 lb; 5-year materials and workmanship warranty."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Price",
+   "value": "$119.99, one panel, in stock",
+   "source": "https://hqsolarpower.com/products/hqst-200w-16bb-n-type-high-efficiency-monocrystalline-solar-panel",
+   "source_title": "HQST 200W N-Type Solar Panel (HQST US store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; listed as $40 off $159.99; no sale end date read. $0.60 per rated watt, about $0.81 per PWM-ceiling watt."
+  },
+  {
+   "product": "HQST 200W N-Type 16BB",
+   "label": "Amazon price",
+   "value": "$119.99, ASIN B0GJZZVNHV",
+   "source": "https://www.amazon.com/dp/B0GJZZVNHV",
+   "source_title": "HQST 200W Solar Panel, N-Type, 16BB, up to 25.4% Efficiency, IP65",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck.py; 134 ratings. Same price as HQST's store. HQST is not on our program list, so this would be the linkable row."
+  },
+  {
+   "product": "HQST 200W N-Type Bifacial",
+   "label": "Price",
+   "value": "$129.99 at HQST, in stock; $145.03 on Amazon (ASIN B0GL88FCYB)",
+   "source": "https://hqsolarpower.com/products/hqst-compact-bifacial-200w-n-type-16bb-solar-panel-with-all-black-design",
+   "source_title": "HQST Bifacial 200W Compact N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py and amzcheck.py. solarpowerpicks.com lists the same electrical figures as the standard panel (19.02 V, 10.50 A, 22.4 V, 11.04 A) and says it did not test the unit."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Electrical figures",
+   "value": "28.1 V open-circuit, 9.12 A short-circuit",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-power-station/jjn-bifacial-200w",
+   "source_title": "OutdoorGearLab: JJN Bifacial 200W Review",
+   "read": "2026-12-30",
+   "note": "28.1 V is over the Wanderer's 25 V limit and under Morningstar's 30 V before any cold-weather rise."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Ceiling into a 12 V battery on PWM",
+   "value": "About 123 W (62% of the rating)",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-power-station/jjn-bifacial-200w",
+   "source_title": "OutdoorGearLab: JJN Bifacial 200W Review",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 9.12 A × 13.5 V = 123.1 W, before any rear-side gain. Only for a controller whose input limit allows 28.1 V plus cold-weather rise."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Measured output",
+   "value": "182 W of 200 W claimed (91%)",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-portable-solar-panel",
+   "source_title": "OutdoorGearLab: Best Portable Solar Panels",
+   "read": "2026-12-30",
+   "note": "Two hours charging a Jackery 1000 on a clear day at 6,300 ft, 55 to 65°F. A power-station result, not PWM. Measured weight 25.0 lb; list price $130."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Is the tested panel the current one?",
+   "value": "Not settled",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jjn-bifacial-200w",
+   "source_title": "OutdoorGearLab: JJN Bifacial 200W Review (dated July 13, 2026)",
+   "read": "2026-12-30",
+   "note": "The review calls the cells 23% efficient and never says N-type, but links to Amazon ASIN B0DHZBLZSV, now titled '25% High-Efficiency' ($149.99 by amzcheck.py on 2026-12-30). JJNSOLAR's store sells its 200 W panel as N-type and triple-cut."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Module efficiency",
+   "value": "About 19.1% for the whole panel",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-power-station/jjn-bifacial-200w",
+   "source_title": "OutdoorGearLab: JJN Bifacial 200W Review",
+   "read": "2026-12-30",
+   "note": "Our arithmetic from OutdoorGearLab's 53.7 × 30.3 in: 1.050 m²; 200 ÷ 1,050 = 19.1%. About 17% more roof area than the HQST for the same rated watts."
+  },
+  {
+   "product": "JJNSOLAR 200W N-Type Bifacial",
+   "label": "Price",
+   "value": "$169.00, one panel, in stock",
+   "source": "https://www.jjnsolar.com/products/200w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "200W N-Type Bifacial Solar Panels (JJNSOLAR store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. The job's record gives $155.48 with DEALECTRIC6, cart-tested 2026-12-29; I did not retest the code. The record price is about $0.78 per rated watt."
+  },
+  {
+   "product": "JJNSOLAR 215W N-Type Bifacial",
+   "label": "Module efficiency and price",
+   "value": "About 20.8% for the whole panel, against up to 25.6% advertised; $185.00, in stock",
+   "source": "https://www.jjnsolar.com/products/jjn-bifacial-200-watt-solar-panel",
+   "source_title": "215W N-Type Bifacial Solar Panels (JJNSOLAR store)",
+   "read": "2026-12-30",
+   "note": "Our arithmetic from the maker's 30.31 × 52.76 in: 1.032 m²; 215 ÷ 1,032 = 20.8%. Maker claims 21 lb. $0.86 per rated watt before any code. Store data read with storecheck.py; it has no volts or amps."
+  },
+  {
+   "product": "Renogy 200W N-Type",
+   "label": "Electrical figures",
+   "value": "31.03 V working, 6.45 A working, 37.44 V open-circuit, 6.85 A short-circuit; 20.7% module efficiency",
+   "source": "https://ultimatepreppersguide.com/power/renogy-200w-n-type-rigid-solar-panel-review/",
+   "source_title": "Ultimate Preppers Guide: Renogy 200W N-Type Rigid Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "The article cites Renogy's RSP200DC-G1 datasheet. I fetched Renogy's PDF but could not extract its text. Power falls 0.32% per °C."
+  },
+  {
+   "product": "Renogy 200W N-Type",
+   "label": "Ceiling into a 12 V battery on PWM",
+   "value": "About 92 W (46% of the rating)",
+   "source": "https://ultimatepreppersguide.com/power/renogy-200w-n-type-rigid-solar-panel-review/",
+   "source_title": "Ultimate Preppers Guide: Renogy 200W N-Type Rigid Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 6.85 A × 13.5 V = 92.5 W; working amps give 87.1 W. An illustration only: 37.44 V open-circuit is over both the 25 V and 30 V limits above, so do not wire it to those controllers."
+  },
+  {
+   "product": "Renogy 200W N-Type",
+   "label": "Price",
+   "value": "$179.99 for the N-Type, one panel; $239.99 for the ShadowFlux version",
+   "source": "https://www.renogy.com/products/200w-n-type-high-efficiency-solar-panel",
+   "source_title": "200W N-Type High Efficiency Solar Panel (Renogy US store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; both in stock. The N-Type is $0.90 per rated watt."
+  },
+  {
+   "product": "Renogy 200W N-Type Bifacial",
+   "label": "Electrical figures and PWM ceiling",
+   "value": "29.6 V open-circuit, 8.7 A short-circuit, 19.9% module efficiency; about 117 W ceiling on PWM",
+   "source": "https://chargedreviews.com/panels/renogy-rsp200dct-us",
+   "source_title": "Charged Reviews: Renogy RSP200DCT-US",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 8.7 × 13.5 = 117.5 W. Over the 25 V limit. The site says no rear-side gain rating is published. Renogy's store lists the 200 W single at $199.99 (storecheck.py, 2026-12-30)."
+  },
+  {
+   "product": "Newpowa 200W 12V (NPA200S-12J)",
+   "label": "Electrical figures and PWM ceiling",
+   "value": "20.74 V working, 9.68 A working, 24.34 V open-circuit, 10.31 A short-circuit; about 139 W ceiling on PWM",
+   "source": "https://www.newpowa.com/new-200w-12v-monocrystalline-solar-panel/",
+   "source_title": "Newpowa: 200W 12V Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 10.31 × 13.5 = 139.2 W. Under 25 V by only 0.66 V at 25°C; at Newpowa's -0.36% per °C it passes 25 V with cells near 17°C (63°F). Tolerance 0 to 3%. Price $219.99."
+  },
+  {
+   "product": "Newpowa 200W 24V (NPA200S-24J)",
+   "label": "Electrical figures and PWM ceiling",
+   "value": "41.48 V working, 48.68 V open-circuit, 5.15 A short-circuit; about 70 W ceiling on PWM",
+   "source": "https://www.newpowa.com/new-200w-24v-monocrystalline-solar-panel/",
+   "source_title": "Newpowa: New 200W 24V Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 5.15 × 13.5 = 69.5 W, illustration only, since the voltage is far over both 12 V limits. Price $199.50. One of ChatGPT's results; read in full."
+  },
+  {
+   "product": "BougeRV 200W panels",
+   "label": "Prices",
+   "value": "$179.99 for the N-Type Bifacial, 12V or 24V version",
+   "source": "https://www.bougerv.com/products/topcon-16bb-200-watt-solar-panel",
+   "source_title": "BougeRV N-Type 12V/24V 200 Watt Bifacial 16BB Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; both versions in stock. The store search also returned the ShadePower rigid panel at $209.99. The buyer must choose the voltage version. Volts and amps are in 'unsourced'."
+  },
+  {
+   "product": "ECO-WORTHY 195W N-Type Bifacial",
+   "label": "Just short of the line",
+   "value": "195 W, 19.60% module efficiency, $130.00",
+   "source": "https://www.eco-worthy.com/products/eco-worthy-195w-n-type-18bb-bifacial-solar-panel-with-25-high-conversion-efficiency-ideal-for-rv-boat-roof-farm-home-off-grid-applications",
+   "source_title": "ECO-WORTHY 195W N-Type 18BB Bifacial Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py. The title says 25% while the spec text says 19.60% for the module. Working voltage is listed at 20.2 V against 21.2 V open-circuit, an unusually small gap; check it with the maker before using either. Under 200 W, so left out."
+  },
+  {
+   "product": "BougeRV 200W 9BB, 12V (older model)",
+   "label": "Real PWM result on a 12 V-class 200 W panel",
+   "value": "107 to 145 W into a LiFePO4 battery at peak hours",
+   "source": "https://climatebiz.com/bougerv-200w-solar-panel-review/",
+   "source_title": "Climatebiz: BougeRV 200W 12V Solar Panel Review",
+   "read": "2026-12-30",
+   "note": "Used a Renogy 30A PWM controller. This panel is 17.98 V and 11.12 A, not a current candidate, but it shows the PWM ceiling is the right size. The reviewer's own estimate was 14 V × 11.12 A, about 156 W."
+  },
+  {
+   "product": "Charge controllers",
+   "label": "Cost of avoiding the PWM loss",
+   "value": "Wanderer Li 30A PWM $32.99; Rover 2 MPPT from $89.99",
+   "source": "https://www.renogy.com/products/rover-2-20a-30a-40a-50a-mppt-solar-charge-controller",
+   "source_title": "Renogy: Rover 2 12V/24V 20A/30A Compact MPPT Charge Controller",
+   "read": "2026-12-30",
+   "note": "Both from storecheck.py search; the Wanderer is at renogy.com/products/wanderer-li-30a-pwm-charge-controller. The gap is $57.00. HQST plus PWM is $152.98; Renogy N-type plus MPPT is $269.98. The 25 V limit was read in the Wanderer 30A PWM manual, so confirm it for the Li version."
+  }
+ ],
+ "unsourced": [
+  "Full product pages at hqsolarpower.com, jjnsolar.com, renogy.com and bougerv.com: every fetch returned HTTP 429. Only store data (price, stock, short description) was read there. Before publishing, open the three cited brands' pages and check for PWM or controller wording.",
+  "JJNSOLAR 200W working volts and amps: search extracts of jjnsolar.com show 23.4 V and 8.55 A, and say JJN strongly recommends MPPT; I could not open the page.",
+  "JJNSOLAR 215W volts and amps: not in the store data; page blocked.",
+  "BougeRV ShadePower volts and amps: the job's record gives 36.4 V open-circuit, 31 V working and 6.77 A short-circuit, which would put it at about 91 W on PWM and over 25 V; I could not open BougeRV's page. The same applies to the 12V and 24V bifacial versions.",
+  "Power temperature coefficient for the HQST compact panel: a search extract shows -0.29% per °C on an HQST bifacial page, not opened or matched to this model.",
+  "Independent measured output for the HQST 200W N-Type from a named tester: looked at two reviews, both say they did not test it; other figures appeared only in search extracts.",
+  "A measured PWM result for any of the current candidate panels: none found, so the PWM figures are arithmetic ceilings.",
+  "SolarHorizon 200W (ChatGPT's $109 Walmart card): one search found no spec page or maker page.",
+  "Amazon listing for the JJNSOLAR 200W: price and title read by amzcheck.py, but the page itself returned HTTP 503, so its spec table was not checked."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 141,
+  "cost_usd_list": 4.9202343000000015
+ }
+}
