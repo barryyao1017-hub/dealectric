@@ -1,0 +1,222 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got that I could open states that the ALLPOWERS S2000 Pro's 1,000 W solar input is capped at 13 A, so 100 W panels like the one in the under-$700 kit stop at about 270 W when wired side by side (parallel) and need a series string of about 77 V or more to reach 1,000 W.",
+ "standout": 2,
+ "standout_why": "Compared with both Dealectric pages, wattrated.com and pecronpower.com, plus store data for the pecron.com, iallpowers.com and jackery.com listings. Dealectric's 1,500 Wh page prints '1,000 W (150 V, 13 A)' and '500 W (12-70 V, 18 A)', but never says what the amps mean for added panels. Dealectric's under-$700 page gives watts only for the ALLPOWERS stations. wattrated.com gives no input volts, amps or wiring, and pecronpower.com lists no solar volts or amps. ChatGPT's answer lists 'max solar input' in watts only (650 W for the Pro). Not a 3: the raw volts and amps are already on our own page, and the limit only matters once the buyer adds panels. The rendered spec sections on iallpowers.com and pecron.com returned HTTP 429, Popular Mechanics could not be fetched, and the OUPES, ShopSolar collection and Walmart results were not opened.",
+ "decides": "It splits the two in-stock kits near 1,500 Wh under $700; it does not name one winner. Both come with one 100 W panel, which needs about 19 to 20 hours of good sun to refill the battery, so adding panels is the natural next step. S2000 + SF100 ($648.99 store price): its 18 A input suits simple parallel wiring, and four SF100 panels draw 16.7 A for about 400 W, but it stops at 500 W and 70 V. S2000 Pro + SE100 ($748.60 store price, $673.74 through our link per the job's December 28 cart test): the better pick for a buyer who will wire panels in series, because its 150 V window takes five SE100 in one string. In parallel it takes only two SE100 before the 13 A cap bites. The Pro also has the higher AC rating, 2,400 W, falling to 2,000 W at about 60% battery. Against the Pro: StorageReview got 920 Wh out of it, while three testers got 1,050 to 1,195 Wh of AC energy from the S2000, at different loads. ChatGPT's own recommendation, a $549 Pecron E1500LFP plus a third-party 200 W panel, could not be bought today: the station was sold out at Pecron, ShopSolar and Outbound Power.",
+ "candidates": [
+  "ALLPOWERS S2000 Pro + SE100",
+  "ALLPOWERS S2000 + SF100",
+  "ALLPOWERS S2000 Pro + SF100",
+  "PECRON E1500LFP + 200W Solar Kit (sold out)",
+  "ALLPOWERS P1800 + SP037 (1,024 Wh, short of the 1,500 Wh line)"
+ ],
+ "findings": [
+  {
+   "product": "ALLPOWERS S2000 Pro",
+   "label": "Solar input limits (current manual)",
+   "value": "12-150 V, 13 A, 1,000 W max",
+   "source": "https://chargedreviews.com/power-stations/allpowers-s2000-pro",
+   "source_title": "Charged Reviews: ALLPOWERS S2000 Pro",
+   "read": "2026-12-30",
+   "note": "Charged Reviews quotes the ALLPOWERS manual: 'Solar Input: (12~150)V 13A, 1000W Max'. The manual PDF on ALLPOWERS' Shopify CDN was too large for me to open, so this is second-hand. The page does not say whether 150 V is a working or open-circuit limit; treat it as open-circuit to be safe."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro + SE100",
+   "label": "Most power from SE100 panels wired in parallel",
+   "value": "about 270 W",
+   "source": "https://chargedreviews.com/power-stations/allpowers-s2000-pro",
+   "source_title": "Charged Reviews: ALLPOWERS S2000 Pro",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 13 A x 20.8 V (SE100 working voltage) = 270 W. Two SE100 draw 9.6 A and fit; three would offer 14.4 A and get clipped. Reaching 1,000 W at 13 A needs 1,000 / 13 = 77 V or more."
+  },
+  {
+   "product": "ALLPOWERS SE100",
+   "label": "Panel electrical figures",
+   "value": "20.8 V working, 24.48 V open-circuit, 4.8 A working, 5.33 A short-circuit",
+   "source": "https://offgridowo.pl/en/product/allpowers-solax-se100-100w-foldable-solar-panel/",
+   "source_title": "Offgridowo: ALLPOWERS SOLAX SE100 100W",
+   "read": "2026-12-30",
+   "note": "Retailer page; ALLPOWERS' own SE100 page returned HTTP 429. Our arithmetic for the Pro: five in series = 122.4 V open-circuit, 104 V working, 4.8 A, about 500 W. Six = 146.9 V, only 3.1 V under the limit, and cold raises panel voltage, so stop at five."
+  },
+  {
+   "product": "ALLPOWERS SF100",
+   "label": "Panel electrical figures",
+   "value": "25.5 V working, 30.6 V open-circuit, 4.17 A working, 4.58 A short-circuit (each ±5%)",
+   "source": "https://offgridowo.pl/en/product/allpowers-sf100-100w-flexible-solar-panel/",
+   "source_title": "Offgridowo: ALLPOWERS SF100 100W",
+   "read": "2026-12-30",
+   "note": "Retailer page. Our arithmetic for the S2000: four in parallel = 16.7 A, inside its 18 A limit, about 400 W. Two in series = 61.2 V open-circuit, inside 70 V; three = 91.8 V, over it."
+  },
+  {
+   "product": "ALLPOWERS S2000",
+   "label": "Solar input limits",
+   "value": "500 W, 12-70 V, 18 A max",
+   "source": "https://poweroffgrid.com/portable-power-stations/product-review/allpowers-s2000-review/",
+   "source_title": "Power Off Grid: ALLPOWERS S2000 review",
+   "read": "2026-12-30",
+   "note": "Charged Reviews, citing the ALLPOWERS product page, found the same '12-70 V, 18 A max' in the spec table but '18V-70V' in the FAQ. The kit's SF100 works at 25.5 V, so it clears either floor."
+  },
+  {
+   "product": "ALLPOWERS S2000",
+   "label": "Measured solar input from a 200 W panel",
+   "value": "165 W",
+   "source": "https://poweroffgrid.com/portable-power-stations/product-review/allpowers-s2000-review/",
+   "source_title": "Power Off Grid: ALLPOWERS S2000 review",
+   "read": "2026-12-30",
+   "note": "Measured on a sunny day; 165 / 200 = 82.5% of rating. The battery rose from 78% to 83% in 30 minutes. With this page's 75% rule, one 100 W panel needs 1,500 / 75 = 20 hours of good sun for the S2000 and 1,451 / 75 = 19.3 hours for the Pro."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro",
+   "label": "Older units have a different solar input",
+   "value": "18-70 V, 18 A, 650 W max",
+   "source": "https://storagereview.com/?p=121561",
+   "source_title": "StorageReview: ALLPOWERS S2000 Pro review",
+   "read": "2026-12-30",
+   "note": "The Gadgeteer's January 2024 review prints the same figures. Buyers must read the label before wiring: a string built for the 150 V version would exceed 70 V on an older unit."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro",
+   "label": "ALLPOWERS' kit listing still carries the old limit",
+   "value": "650 W max",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037)",
+   "read": "2026-12-30",
+   "note": "The SP037 kit text says '650W max, 3 hours to full', while the S2000 Pro station and 100 W kit listings say '1000W Max Solar Input'. Read through storecheck."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro",
+   "label": "AC output drops as the battery drains",
+   "value": "2,400 W, then 2,000 W max from about 60% battery",
+   "source": "https://chargedreviews.com/power-stations/allpowers-s2000-pro",
+   "source_title": "Charged Reviews: ALLPOWERS S2000 Pro",
+   "read": "2026-12-30",
+   "note": "Manual footnote quoted there: 'When the battery drops to ≈60%, the rated AC output is 2000W Max.' The Solar Lab reports 2,400 W only above 70% and a 2,050 W cap below; its 2,250 W load shut the unit off at 55% (https://www.thesolarlab.com/review/allpowers-s2000-pro-review)."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro",
+   "label": "Charging temperature range",
+   "value": "32-104 °F (0-40 °C)",
+   "source": "https://chargedreviews.com/power-stations/allpowers-s2000-pro",
+   "source_title": "Charged Reviews: ALLPOWERS S2000 Pro",
+   "read": "2026-12-30",
+   "note": "Manual figure quoted there. Discharge is listed separately as 14-104 °F, so a station below freezing can still run loads but is outside its rated range for solar charging."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro",
+   "label": "Energy delivered in a test",
+   "value": "920 Wh at a 350 W load",
+   "source": "https://storagereview.com/?p=121561",
+   "source_title": "StorageReview: ALLPOWERS S2000 Pro review",
+   "read": "2026-12-30",
+   "note": "The unit powered off with 22% still showing. StorageReview also says it uses the older NCM (ternary) battery, not LiFePO4."
+  },
+  {
+   "product": "ALLPOWERS S2000",
+   "label": "AC energy delivered in three tests",
+   "value": "1,050 Wh, 1,090 Wh and 1,195 Wh",
+   "source": "https://www.smartzone.de/allpowers-s2000-im-test-1500wh-und-2000w-dauerleistung/",
+   "source_title": "SmartZone: Allpowers S2000 Test",
+   "read": "2026-12-30",
+   "note": "SmartZone averaged 1,195 Wh (1,244 Wh at 220 W, 1,145 Wh at 1,800 W). Beyond The Tent got 1,090 Wh (https://www.beyondthetent.com/allpowers-s2000-solar-generator-review/). Power Off Grid got 1,050 Wh (poweroffgrid.com review above). Loads differ from StorageReview's Pro test, so this is not a like-for-like comparison."
+  },
+  {
+   "product": "ALLPOWERS S2000 Pro + SE100",
+   "label": "Store price and stock",
+   "value": "$748.60, in stock",
+   "source": "https://iallpowers.com/products/s2000-pro-100w-solar-panel",
+   "source_title": "ALLPOWERS S2000 Pro + 100W Solar Panel",
+   "read": "2026-12-30",
+   "note": "storecheck, variant 43450328678553. The $624 headline price belongs to the SP027 version, which is sold out. The SF100 version is $777.10, in stock."
+  },
+  {
+   "product": "ALLPOWERS S2000 + SF100",
+   "label": "Store price and stock",
+   "value": "$648.99, in stock",
+   "source": "https://iallpowers.com/products/allpowers-s2000-solar-generator-portable-power-station-2000w-1500wh-with-sf100-100w-flexible-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2000W (S2000 + SF100)",
+   "read": "2026-12-30",
+   "note": "storecheck, variant 43450312392857. The version with two SF100 is $747, in stock. This listing promises '1000+ life cycles', while Charged Reviews records 2,500+ to 80% from ALLPOWERS' station page. I did not test a code on this kit."
+  },
+  {
+   "product": "ALLPOWERS S2000 or S2000 Pro with a 200 W panel",
+   "label": "200 W kits under $700 after our code are out of stock",
+   "value": "S2000 + SF200 $681 sold out; S2000 Pro + SF200 $731 sold out; S2000 Pro + SP033 $709 sold out",
+   "source": "https://iallpowers.com/products/s2000-pro-200w-solar-panel",
+   "source_title": "ALLPOWERS S2000 Pro + 200W Solar Panel",
+   "read": "2026-12-30",
+   "note": "The only 200 W S2000 Pro version in stock is SE200 at $843.60. The S2000 + SF200 price and stock come from its own listing, the one ChatGPT cited."
+  },
+  {
+   "product": "PECRON E1500LFP",
+   "label": "Station and kits sold out",
+   "value": "$549 station and $728 kit with 200 W panel, both sold out",
+   "source": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "source_title": "PECRON E1500LFP Expandable Portable Power Station V3 Version",
+   "read": "2026-12-30",
+   "note": "storecheck shows every variant unavailable. Also sold out at ShopSolar ($549) and Outbound Power ($549.69). ChatGPT recommended this station without saying it was sold out."
+  },
+  {
+   "product": "PECRON E1500LFP V3",
+   "label": "Solar input window, current version",
+   "value": "11-60 V, 1,000 W max",
+   "source": "https://chargedreviews.com/power-stations/pecron-e1500lfp-v3",
+   "source_title": "Charged Reviews: PECRON E1500LFP V3",
+   "read": "2026-12-30",
+   "note": "Quoted there from Pecron's V3 manual. If it restocks, a single 12 V-class 200 W panel falls inside this window."
+  },
+  {
+   "product": "PECRON E1500LFP (original version)",
+   "label": "Two solar ports, and the main one starts at 32 V",
+   "value": "32-95 V, 700 W, 15 A main port; 12-25 V, 100 W, 7 A second port",
+   "source": "https://shopsolarkits.com/products/pecron-e1500-lfp",
+   "source_title": "ShopSolar: Pecron E1500 LFP",
+   "read": "2026-12-30",
+   "note": "ShopSolar's listing, sold out. A single panel with an open-circuit voltage under 32 V cannot use the main port on this version and is held to 100 W on the second, so ChatGPT's 'compatible third-party 200W panel' depends on the version."
+  },
+  {
+   "product": "ALLPOWERS P1800 + SP037",
+   "label": "One SP037 V6.0 already fills the station's amps",
+   "value": "13.11 A from the panel against a 13 A input, about 397 W",
+   "source": "https://iallpowers.com/products/allpowers-solar-generator-kit-2400w-s2000-pro-sp037-400w-solar-panel",
+   "source_title": "ALLPOWERS Solar Generator Kit 2400W (S2000 Pro + SP037)",
+   "read": "2026-12-30",
+   "note": "Panel figures from this listing: 30.5 V working, 36.5 V open-circuit, 13.11 A working, 14.42 A short-circuit. P1800 input from https://chargedreviews.com/power-stations/allpowers-p1800: 650 W, 11-60 V, 95 V open-circuit, 13 A. Our arithmetic: 30.5 V x 13 A = 397 W, so a second SP037 in parallel adds almost nothing. The kit is $698, in stock, but 1,024 Wh."
+  },
+  {
+   "product": "general",
+   "label": "What series and parallel wiring change",
+   "value": "Series raises voltage; parallel raises current",
+   "source": "https://community.jackery.com/us/knowledge/solar-panels/series-and-parallel-connections",
+   "source_title": "Jackery Community: Series and Parallel Connections",
+   "read": "2026-12-30",
+   "note": "Jackery: 'In a series connection, the charging voltage is increased'; 'In a parallel connection, the charging current is increased'. It adds that power beyond the input limit cannot be used, and that too much voltage triggers overvoltage protection."
+  },
+  {
+   "product": "Jackery Solar Generator 1500 v2",
+   "label": "Price, over the $700 cap",
+   "value": "$949.00",
+   "source": "https://www.jackery.com/products/jackery-solar-generator-1500-v2",
+   "source_title": "Jackery Solar Generator 1500 v2",
+   "read": "2026-12-30",
+   "note": "storecheck search, in stock, 1,536 Wh LiFePO4. The Explorer 1500 v2 station alone is also $949, so this default price may not include a panel; check the variant before using it."
+  }
+ ],
+ "unsourced": [
+  "AC-on idle draw for the ALLPOWERS S2000, S2000 Pro and P1800 and the Pecron E1500LFP: ran English and German searches and opened StorageReview, The Solar Lab, The Gadgeteer, Power Off Grid, SmartZone, Beyond The Tent and Charged Reviews; none gives a measured no-load wattage. It matters because idle draw comes off what one 100 W panel makes in a day.",
+  "ALLPOWERS' own wording for the volt and amp limits: iallpowers.com, its UK, German, EU and South African stores all returned HTTP 429, manuals.plus returned 403, and the S2000 Pro manual PDF was over the fetch size limit. The figures come from Charged Reviews' quotes of the manual and from reviewers.",
+  "Pecron's own page for the V3 solar voltage window: HTTP 429 on each try; the figure comes from Charged Reviews' quote of the V3 manual.",
+  "Temperature coefficients for the SE100 and SF100: not on the retailer pages opened, so there is no exact cold-weather voltage for a string.",
+  "Charging temperature range for the base S2000: not stated on the pages opened.",
+  "The S2000 or S2000 Pro driven to its amp limit with panels in parallel: no reviewer found who measured it, so the 270 W ceiling is arithmetic from published figures.",
+  "Pecron E1500LFP on amazon.com: one amzcheck search returned no Pecron listing.",
+  "pecronpower.com, one of ChatGPT's results, shows the E1500LFP kit at $436.80. It is a different domain from the pecron.com store, and I could not confirm Pecron runs it. Do not use that price or link to it."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 101,
+  "cost_usd_list": 3.4196009000000003
+ }
+}
