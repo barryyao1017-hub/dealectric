@@ -11,7 +11,7 @@ def title(slug):
 out={}
 for slug in sys.argv[1:]:
     h=A.jload(A.pdir(slug)/'harvest.json'); ex=A._existing(slug); cid=rows[slug]['cluster']
-    q=LINEQ.get(slug) or A.query_for(slug,h)
+    q=LINEQ.get(slug) or next((c['typed'] for c in (h or {}).get('chats',[]) if c.get('typed')), None) or (A._existing(slug) or {}).get('h1') or slug.replace('-',' ')
     angles='\n'.join(f'- **{k}. {n}**: {w}' for k,(n,w) in A.ANGLES.items())
     b=f"""# Research brief: rework of dealectric.com/{slug}
 

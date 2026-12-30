@@ -21,3 +21,13 @@ iphone-17-25w-wireless-charger, best-power-station-for-12v-fridge
 - Researchers' price reads of brand stores from this Mac drew 429 and 403 answers while the store check was running:
   later waves take our brands' prices from the records and do not read those stores.
 - No researcher may retry a refused page with a browser user agent, or touch another agent's scratch files.
+
+## Wave 2 (published 2026-12-31)
+best-trolling-motor-with-battery, power-station-to-run-a-chest-freezer-for-3-days, best-power-station-for-travel-trailer,
+solar-generator-that-can-run-a-well-pump, can-a-power-station-be-a-ups-for-a-gaming-pc
+
+## Notes from wave 2
+- The chest freezer page's pick (a Pecron pair) is a product we do not link: applied with `keep_pick`, so the page opens
+  with no buy link of ours. The gate's first refusal ("/go/ link cut") was this, not a fault.
+- Brand stores still answered this Mac's price tool with 429 when researchers were told to leave our brands' stores
+  alone, so the limit was on the Mac that day, not caused by one wave.

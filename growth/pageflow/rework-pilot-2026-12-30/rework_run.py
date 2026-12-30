@@ -14,7 +14,7 @@ def cluster_rules(cid):
             f"- What buyers of {c['name']} decide on, in order: {axes}.\n"+D.PAGE_RULES.format(noun=c["noun"],name=c["name"])+"\n\n"+D.PRICE_RULES.format(today=C.today()))
 def draft(slug,title):
     d=A.pdir(slug); cid=rows[slug]['cluster']; A.REWORK.add(slug); D._REG[slug]={"cid":cid}
-    h=A.jload(d/'harvest.json'); q=LINEQ.get(slug) or A.query_for(slug,h)
+    h=A.jload(d/'harvest.json'); q=LINEQ.get(slug) or next((c['typed'] for c in (h or {}).get('chats',[]) if c.get('typed')), None) or (A._existing(slug) or {}).get('h1') or slug.replace('-',' ')
     keep=d/'history'/datetime.datetime.now().strftime('%Y-%m-%dT%H%M')
     for f in list(d.glob('angle-*.json'))+[d/n for n in('compose.json','verify.json','draft.json')]:
         if f.exists(): keep.mkdir(parents=True,exist_ok=True); f.rename(keep/f.name)
