@@ -1,155 +1,197 @@
 {
  "status": "ok",
- "angle": "C",
- "why_angle": "The cited BLUETTI comparison says only that panel use 'requires compatible integration or transfer equipment', and the cited product pages name no kit. None of them says that BLUETTI's single-unit panel kit fits only the Apex 300 ($699, 'Compatible Models: Apex300') or that the Apex 200 reaches a home backup kit only in a $5,699 two-unit Hub A1 bundle. This page names the kit, what it fits, what it contains and what it costs, and prices both routes today.",
+ "angle": "E",
+ "why_angle": "BLUETTI's comparison page uses a different runtime formula for each station (no idle draw for the Apex 200, 20 W for the Apex 300) and cites no independent test. Backup Power Hub and ChatGPT's own answer both assume 85% usable energy for both stations and ignore idle draw. This page puts both stations and three alternatives on one reviewer's measured efficiency and idle draw, which shows the two last about equally long, so the choice comes down to 240V.",
  "slug": "bluetti-apex-200-vs-apex-300",
  "must": [
-  "the Apex 300 wins, with 240V output",
-  "the only single-unit panel kit ($699, Apex 300 only)"
+  "Pick the Apex 200 for 120V essentials",
+  "20.4 hours against 19.6"
  ],
  "products": [],
  "page": {
-  "title": "BLUETTI Apex 200 vs Apex 300 for home backup (2026): which one, by what you need to run",
-  "h1": "BLUETTI Apex 200 vs Apex 300 for home backup (2026)",
-  "desc": "Apex 200 vs Apex 300 for home backup: 120V vs 240V, the $699 panel kit BLUETTI sells only for the Apex 300, capacity, output, UPS switchover and today's prices ($1,099 vs $1,499).",
-  "answer": "<p class=\"lead\"><strong>Short answer.</strong> BLUETTI Apex 200 vs Apex 300 for home backup wired to your panel: the Apex 300 wins, with 240V output and the only single-unit panel kit ($699, Apex 300 only). The 120V Apex 200 costs $400 less and suits plug-in essentials; both take the same expansion batteries.</p>",
+  "title": "BLUETTI Apex 200 vs Apex 300 for Home Backup: 240V Output, Battery Capacity, Expansion and Hours",
+  "h1": "BLUETTI Apex 200 vs Apex 300 for home backup: 240V output, capacity, expansion and how long each runs",
+  "desc": "BLUETTI Apex 200 vs Apex 300 for home backup, compared on 240V output, battery capacity, expansion and hours at a 100 W load, using The Solar Lab's measured efficiency and idle draw.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> For home backup, the BLUETTI Apex 200 vs Apex 300 choice is about 240V, not capacity. Pick the Apex 200 for 120V essentials: it runs a 100 W load about 20.4 hours against 19.6. Only the Apex 300 has 240V output and a single-unit panel kit. Both take expansion batteries.</p>",
   "columns": [
    [
-    "volts",
-    "Output voltage"
-   ],
-   [
-    "panel",
-    "Panel hookup BLUETTI sells"
-   ],
-   [
-    "wh",
+    "battery",
     "Battery capacity"
    ],
    [
-    "ac",
+    "output",
     "Continuous AC output"
    ],
    [
-    "ups",
-    "UPS switchover"
+    "v240",
+    "240V output"
+   ],
+   [
+    "measured",
+    "Efficiency and idle draw, measured by The Solar Lab"
+   ],
+   [
+    "hours",
+    "Hours at a 100 W load (arithmetic)"
    ]
   ],
   "rows": [
    {
-    "slug": "bluetti-apex-300",
-    "model": "BLUETTI Apex 300",
-    "cells": {
-     "volts": "120/240 V split-phase (NEMA 14-50R + TT-30R)",
-     "panel": "Apex 300 Home Integration Kit, $699 single-unit ('Compatible Models: Apex300')",
-     "wh": "2,764.8 Wh LiFePO4",
-     "ac": "3,840 W",
-     "ups": "20 ms in 120 V mode, 16 ms measured (StorageReview); 0 ms on two outlets in 240 V mode"
-    }
-   },
-   {
-    "slug": "bluetti-apex-300-b300k-home-backup-kit-single",
-    "model": "BLUETTI Apex 300 + B300K + Home Backup Kit (single Apex 300)",
-    "cells": {
-     "volts": "120/240 V split-phase (NEMA 14-50R + TT-30R)",
-     "panel": "Home Backup Kit included",
-     "wh": "5,529.6 Wh LiFePO4",
-     "ac": "3,840 W",
-     "ups": "20 ms in 120 V mode; 0 ms on two outlets in 240 V mode"
-    }
-   },
-   {
     "slug": "bluetti-apex-200",
-    "model": "BLUETTI Apex 200",
+    "model": "Apex 200",
     "cells": {
-     "volts": "120 V only (TT-30R, no 14-50R)",
-     "panel": "No single-unit kit; only a 2× Apex 200 + Hub A1 bundle at $5,699",
-     "wh": "2,560 Wh LiFePO4",
-     "ac": "3,200 W alone; 3,600 W with an expansion battery or live input",
-     "ups": "≤15 ms, off until enabled in the app"
+     "battery": "2,560 Wh",
+     "output": "3,200 W; 3,600 W with an expansion battery",
+     "v240": "No, 120 V only",
+     "measured": "90%, 12.8 W idle",
+     "hours": "20.4 h"
+    }
+   },
+   {
+    "slug": "bluetti-apex-300",
+    "model": "Apex 300",
+    "cells": {
+     "battery": "2,764.8 Wh",
+     "output": "3,840 W",
+     "v240": "Yes, from one unit",
+     "measured": "About 85%, about 20 W idle",
+     "hours": "19.6 h"
+    }
+   },
+   {
+    "slug": "bluetti-apex-200-b300k",
+    "model": "Apex 200 + B300K expansion battery",
+    "cells": {
+     "battery": "5,324.8 Wh",
+     "output": "3,600 W",
+     "v240": "No, 120 V only",
+     "measured": "Station alone: 90%, 12.8 W idle",
+     "hours": "42.5 h (assumes the pack adds no idle draw)"
     }
    },
    {
     "slug": "bluetti-apex-300-b300k",
-    "model": "BLUETTI Apex 300 + B300K",
+    "model": "Apex 300 + B300K expansion battery",
     "cells": {
-     "volts": "120/240 V split-phase (NEMA 14-50R + TT-30R)",
-     "panel": "Home Integration Kit sold separately, $699",
-     "wh": "5,529.6 Wh LiFePO4",
-     "ac": "3,840 W",
-     "ups": "20 ms in 120 V mode; 0 ms on two outlets in 240 V mode"
+     "battery": "5,529.6 Wh",
+     "output": "3,840 W",
+     "v240": "Yes, from one unit",
+     "measured": "Station alone: about 85%, about 20 W idle",
+     "hours": "39.2 h (assumes the pack adds no idle draw)"
     }
    },
    {
-    "brand": "BLUETTI",
-    "model": "Apex 200 + B300K",
-    "url": "https://www.bluettipower.com/products/apex-200-b300k",
+    "slug": "bluetti-elite-300",
+    "model": "Elite 300",
     "cells": {
-     "volts": "120 V only (TT-30R, no 14-50R)",
-     "panel": "No single-unit kit; only a 2× Apex 200 + Hub A1 bundle at $5,699",
-     "wh": "5,324.8 Wh LiFePO4",
-     "ac": "3,600 W with the B300K attached",
-     "ups": "≤15 ms, off until enabled in the app",
-     "price": "$2,199 (maker, 2026-11-17)"
+     "battery": "3,014.4 Wh",
+     "output": "2,400 W",
+     "v240": "No, 120 V only",
+     "measured": "About 86%, about 15 W idle",
+     "hours": "22.5 h"
+    }
+   },
+   {
+    "slug": "ecoflow-delta-3-ultra-plus",
+    "model": "DELTA 3 Ultra Plus",
+    "cells": {
+     "battery": "3,072 Wh",
+     "output": "3,600 W",
+     "v240": "No, 120 V only",
+     "measured": "About 85%, about 24 W idle with all outlets on",
+     "hours": "21.1 h"
+    }
+   },
+   {
+    "slug": "anker-solix-s5000",
+    "model": "SOLIX S5000",
+    "cells": {
+     "battery": "5,024 Wh",
+     "output": "4,500 W",
+     "v240": "Yes, from one unit",
+     "measured": "91.4%, 8.8 W idle at 120 V (13.7 W at 240 V)",
+     "hours": "42.2 h at 120 V"
     }
    }
   ],
-  "after": "<h2>What the differences mean</h2><ul><li><strong>Price gap:</strong> $1,499 − $1,099 = $400 on the base units. The gap is also $400 with one B300K: $2,599 − $2,199.</li><li><strong>What the $400 buys:</strong> 240 V output, plus 3,840 − 3,200 = 640 W more continuous output when each unit runs alone. You also get 2,764.8 − 2,560 = 204.8 Wh more battery, which is 8%.</li><li><strong>Panel-ready cost:</strong> Apex 300 $1,499 + Home Integration Kit $699 = $2,198. In BLUETTI's B300K bundle the kit adds $3,199 − $2,599 = $600.</li><li><strong>Cost per Wh:</strong> Apex 200 $1,099 ÷ 2,560 Wh = $0.43. Apex 300 $1,499 ÷ 2,764.8 Wh = $0.54. The Apex 200's $1,099 is an early-bird price that ends Nov 18. At its $1,399 regular price it is $1,399 ÷ 2,560 = $0.55/Wh.</li><li><strong>Usable energy:</strong> StorageReview drew 2.39 kWh from a full Apex 300: 2.39 ÷ 2.7648 = 86% of the rated capacity.</li><li><strong>Idle drain:</strong> The Solar Lab measured the Apex 200 at 12.8 W idle: 12.8 W × 24 h = 307 Wh a day. ESS News measured the Apex 300 at 19.5 W: 19.5 W × 24 h = 468 Wh a day.</li></ul><table><thead><tr><th>Your backup plan</th><th>Fits</th></tr></thead><tbody><tr><td>Fridge, router and lights on extension cords</td><td>Apex 200</td></tr><tr><td>Essential home circuits through a sub panel</td><td>Apex 300 + Home Integration Kit</td></tr><tr><td>240 V well pump, dryer or other 240 V circuits</td><td>Apex 300</td></tr><tr><td>RV TT-30 hookup plus plug-in home essentials</td><td>Apex 200</td></tr><tr><td>More hours of runtime on either unit</td><td>Add a B300K or B500K (both units take them)</td></tr></tbody></table><h2>Connecting to the house panel: what BLUETTI sells for each</h2><p><strong>Apex 300.</strong> BLUETTI's Apex 300 Home Integration Kit costs $699 for one Apex 300 and $799 for parallel setups. Its listing says 'Compatible Models: Apex300'. The kit contains a Reliance sub panel with a 50 A SS2-50 inlet box, a 50 A outlet box, a NEMA 14-50 to SS2-50R cable and a 50 A fast-charging cable. That cable route uses the Apex 300's 120/240 V NEMA 14-50R, so one unit can feed both legs of a split-phase panel. {buy:bluetti-apex-300-home-integration-kit} The sub panel wires into your home's electrical system, so plan for an electrician to install it.</p><p><strong>Apex 200.</strong> BLUETTI's Apex 200 page lists B300K and B500K batteries (up to six per unit), the Hub A1, Charger 2 and a TT-30 charging cable. It lists no transfer switch or panel kit. The only Apex 200 home backup listing on BLUETTI's store is a $5,699 bundle of two Apex 200s, two B300Ks, a Hub A1 and a Home Backup Kit. The Hub A1 manual (V1.2) covers only Apex 300 units. The Solar Lab says 'the Apex 200 doesn't offer the same 240V split-phase capabilities that the Apex 300 offers'. BLUETTI's own article on split-phase power says that with only 120 volts, you would be powering 'half your home'.</p><p><strong>Switchover during an outage.</strong> BLUETTI advertises 0 ms for the Apex 300. StorageReview reports that 0 ms applies only to two outlets in 240 V mode. In 120 V mode the unit is rated at 20 ms, and StorageReview measured 16 ms. The Apex 200 is rated at ≤15 ms, but its UPS mode is off until you turn it on in the BLUETTI app.</p><p><strong>Shipping.</strong> BLUETTI's US pages say both units are expected to ship in late January. For the Apex 200, that applies to orders placed on or after Nov 14.</p>",
+  "after": "<h2>What the differences mean</h2><p>The Apex 300 has 8% more battery than the Apex 200, but it wastes more of it. Dealectric does not test units; the figures come from the named reviewers, the makers' manuals and pages, or the arithmetic shown. The Solar Lab reviewed all five stations in the table, so their efficiency and idle figures come from one reviewer. All pages were read on 2026-12-30.</p><ul><li><strong>Apex 200:</strong> 2,560 Wh × 0.90 = 2,304 Wh; 2,304 ÷ (100 + 12.8) = 20.4 hours.</li><li><strong>Apex 300:</strong> 2,764.8 Wh × 0.85 = 2,350 Wh; 2,350 ÷ (100 + 20) = 19.6 hours.</li><li><strong>Apex 200 + B300K:</strong> 5,324.8 × 0.90 ÷ 112.8 = 42.5 hours.</li><li><strong>Apex 300 + B300K:</strong> 5,529.6 × 0.85 ÷ 120 = 39.2 hours.</li><li><strong>Elite 300:</strong> 3,014.4 × 0.86 ÷ 115 = 22.5 hours.</li><li><strong>DELTA 3 Ultra Plus:</strong> 3,072 × 0.85 ÷ 124 = 21.1 hours.</li><li><strong>SOLIX S5000:</strong> 5,024 × 0.914 ÷ 108.8 = 42.2 hours.</li></ul><p><strong>Treat the two Apex stations as a tie on hours.</strong> The runtime formula in both BLUETTI manuals uses 95% depth of discharge, 90% inverter efficiency, and about 10 W of self-consumption for the Apex 200 or 20 W for the Apex 300. It gives 19.9 hours against 19.7 at 100 W. If The Solar Lab's efficiency already includes idle draw, the result is 23.0 hours against 23.5. At 500 W both last about 4.5 hours.</p><p>As a check on the Apex 300, StorageReview measured 2.39 kWh delivered from a full charge, close to the 2,350 Wh used here.</p><p>The 100 W load stands for a refrigerator plus a router and a few LED lights. ENERGY STAR's certified 18 to 28 cu ft refrigerators average 522 kWh a year, which is about 60 W around the clock. The other 40 W is our allowance.</p><table><thead><tr><th>What you need to run</th><th>Which fits</th><th>Why</th></tr></thead><tbody><tr><td>Fridge, router and lights on extension cords</td><td>Apex 200</td><td>About the same hours as the Apex 300 at a lower list price: {price:bluetti-apex-200} against {price:bluetti-apex-300}</td></tr><tr><td>The same loads for more than a day</td><td>Apex 200 + B300K</td><td>About 42.5 hours at 100 W</td></tr><tr><td>A 240V circuit, or circuits wired to your panel</td><td>Apex 300</td><td>One unit makes 120/240 V, and BLUETTI sells a panel kit for it</td></tr><tr><td>More 120V hours for less money</td><td>Elite 300</td><td>22.5 hours at {price:bluetti-elite-300}, but only 2,400 W of output</td></tr><tr><td>120V backup this winter</td><td>DELTA 3 Ultra Plus</td><td>EcoFlow's store said \"In stock now, with limited quantities available\" on 2026-12-30</td></tr></tbody></table><p><strong>Check the ship date first.</strong> On 2026-12-30 BLUETTI's page said Apex 200 orders placed on or after December 14 ship starting early March. The Apex 300 was marked out of stock, although its page also mentioned a limited pre-order shipping in early February.</p><p>If you need 240V sooner, the Nature's Generator L6000 was available to order at its maker's store that day at {price:natures-generator-l6000-expandable-power-station}. It is rated at 3,840 Wh and 6,000 W at 120/240 V. It has no hours in the table because we have no reviewer's efficiency or idle figure for it. {buy:natures-generator-l6000-expandable-power-station}</p><h2>240V output, expansion and your electrical panel</h2><p>A 240V appliance connects across two opposite 120V lines. The Apex 200 makes only one, at any battery size, and The Solar Lab confirms that connecting two Apex units does not give 240V output. The Apex 300 makes both lines itself.</p><table><thead><tr><th>Setup</th><th>Apex 200</th><th>Apex 300</th></tr></thead><tbody><tr><td>One unit</td><td>3,200 W at 120 V</td><td>3,840 W at 120 V or 120/240 V</td></tr><tr><td>Two units on BLUETTI's Hub A1</td><td>6,000 W</td><td>7,680 W</td></tr><tr><td>Three units on Hub A1</td><td>6,000 W</td><td>11,520 W</td></tr><tr><td>Expansion batteries per unit</td><td>Up to 6</td><td>Up to 6</td></tr><tr><td>Switchover to battery</td><td>15 ms or less, once UPS mode is enabled in the app</td><td>20 ms; 0 ms only on two outlets, in 240V mode, fed by the 15 A cord</td></tr><tr><td>Weight</td><td>59.3 lb</td><td>83.78 lb</td></tr></tbody></table><ul><li><strong>240V mode has a cost.</strong> The Apex 300's household outlets drop to 1,920 W per pair, and its TT-30 outlet drops from 30 A to 16 A. Leave it in 120V mode unless you need 240V.</li><li><strong>Having 240V does not mean it will start your pump.</strong> A Franklin 1 hp well pump draws 230 V × 10.4 A = 2,392 VA while running. BLUETTI warns that motors may start at 2 to 4 times their rated power, which can pass the Apex 300's 3,840 W.</li><li><strong>Wiring to the panel.</strong> BLUETTI's Home Integration Kit, {price:bluetti-apex-300-home-integration-kit} for a single unit, lists the Apex 300 as its compatible model. BLUETTI's own panel bundle for the Apex 200 starts at two stations and two batteries, {price:bluetti-2-apex-200-2-b300k-hub-a1-home-backup-kit}, and stays at 120V. The manual for BLUETTI's AT1 whole-home panel names the Apex 300 and not the Apex 200. Have an electrician install any of these, and never feed a house through a wall outlet. {buy:bluetti-apex-300-home-integration-kit}</li><li><strong>Starting small is not a dead end.</strong> The Apex 200 manual lets you connect one Apex 300 to it, or the reverse, as an extra battery. The Solar Lab notes that their outputs do not combine.</li><li><strong>Turn off ECO mode for a refrigerator.</strong> It is on by default on the Apex 300 and shuts the AC off after 4 hours under 10 W. Both manuals say to disable it for refrigerators.</li></ul><h2>Not recommended</h2><ul><li><strong>The Apex 300 just for longer runtime.</strong> At essentials loads it lasts about as long as the Apex 200. An expansion battery is what adds hours. {buy:bluetti-b300k-expansion-battery}</li><li><strong>A third Apex 200 for more power.</strong> Two units give 6,000 W and so do three; the third adds only battery.</li><li><strong>One unit of either for a 4,500 W water heater.</strong> That is above the Apex 300's 3,840 W, and the Apex 200 has no 240V output.</li></ul>",
   "sources": [
    [
-    "Apex 300 price ($1,499, was $1,699), 0 ms or 20 ms switching, 3,840 W output, late-January shipping",
-    "https://www.bluettipower.com/products/apex-300-home-battery-backup"
-   ],
-   [
-    "Apex 200 price ($1,099 early-bird, was $1,399, ends Nov 18), 3,200 W standalone / 3,600 W conditional, ≤15 ms UPS off by default, listed accessories, late-January shipping",
-    "https://www.bluettipower.com/products/apex-200-expandable-power-station"
-   ],
-   [
-    "Apex 300 Home Integration Kit: $699 single / $799 parallel, 'Compatible Models: Apex300', kit contents",
-    "https://www.bluettipower.com/products/apex-300-home-integration-kit"
-   ],
-   [
-    "Apex 300 + B300K + Home Backup Kit (single Apex 300) $3,199; Apex 300 + B300K $2,599",
-    "https://www.bluettipower.com/products/apex-300-b300k-home-backup-kit-single-apex-300"
-   ],
-   [
-    "Apex 200 + B300K $2,199, 5,324.8 Wh",
-    "https://www.bluettipower.com/products/apex-200-b300k"
-   ],
-   [
-    "2× Apex 200 + 2× B300K + Hub A1 + Home Backup Kit, $5,699",
-    "https://www.bluettipower.com/products/2-apex-200-2-b300k-hub-a1-home-integration-kit"
-   ],
-   [
-    "Hub A1 manual V1.2 covers 1–3 Apex 300 units only",
-    "https://www.manualslib.com/manual/4077166/Bluetti-Hub-A1.html"
-   ],
-   [
-    "Capacities, 120 V vs 120/240 V, TT-30R vs NEMA 14-50R, shared B300K/B500K expansion",
-    "https://www.bluettipower.com/blogs/buying-guide/apex-200-vs-apex-300"
-   ],
-   [
-    "120 V-only source means 'half your home'",
-    "https://www.bluettipower.com/blogs/knowledge/everything-about-120-240v-split-phase-power"
-   ],
-   [
-    "Apex 300 measured 16 ms transfer in 120 V mode, 0 ms limited to two outlets in 240 V mode, 2.39 kWh delivered",
-    "https://www.storagereview.com/review/bluetti-apex-300-review-3840w-240v-grid-input-limit-ups"
-   ],
-   [
-    "Apex 200 measured 12.8 W idle; no 240 V split-phase",
+    "Apex 200: 90% measured efficiency, 12.8 W idle, no 240V from two Apex units, outputs do not combine with an Apex 300 (The Solar Lab)",
     "https://www.thesolarlab.com/review/bluetti-apex-200"
    ],
    [
-    "Apex 300 measured 19.5 W idle with inverters on",
-    "https://www.ess-news.com/2025/09/17/hands-on-with-the-bluetti-apex-300-portable-power-station/"
+    "Apex 300: about 85% efficiency and about 20 W idle (The Solar Lab)",
+    "https://www.thesolarlab.com/review/bluetti-apex-300"
+   ],
+   [
+    "Elite 300: about 86% efficiency and about 15 W idle (The Solar Lab)",
+    "https://www.thesolarlab.com/review/bluetti-elite-300"
+   ],
+   [
+    "DELTA 3 Ultra Plus: about 85% efficiency and about 24 W idle, 3,600 W at 120 V (The Solar Lab)",
+    "https://www.thesolarlab.com/review/ecoflow-delta-3-ultra-plus"
+   ],
+   [
+    "SOLIX S5000: 91.4% efficiency, 8.8 W idle at 120 V and 13.7 W at 240 V (The Solar Lab)",
+    "https://www.thesolarlab.com/review/anker-solix-s5000"
+   ],
+   [
+    "Apex 200 output, outlets, weight, switchover, two and three units at 6,000 W, joining an Apex 300, ECO mode (BLUETTI manual)",
+    "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/5f5a4b06-226d-4493-8bb9-8fce43730a84.pdf"
+   ],
+   [
+    "Apex 200 runtime formula and about 10 W self-consumption (BLUETTI manual)",
+    "https://s4.bluettipower.com/bluetti_lgf/cms/2026/11/e3a67d1b-5699-4265-8bc7-6378153b7474.pdf"
+   ],
+   [
+    "Apex 300 runtime formula and about 20 W self-consumption, 240V mode limits, two and three units, 0 ms conditions, ECO mode, motor starting (BLUETTI manual)",
+    "https://s4.bluettipower.com/bluetti/purchasePageBiz/2025/12/Apex%20300%20User%20%20Manual%20US%20EN-FR-1764555919287-cde9.pdf"
+   ],
+   [
+    "Apex 300: 2.39 kWh delivered, measured (StorageReview)",
+    "https://www.storagereview.com/review/bluetti-apex-300-review-3840w-240v-grid-input-limit-ups"
+   ],
+   [
+    "Apex 200 ship date and UPS mode setting (BLUETTI store)",
+    "https://www.bluettipower.com/products/apex-200-expandable-power-station"
+   ],
+   [
+    "Apex 300 stock and pre-order wording (BLUETTI store)",
+    "https://www.bluettipower.com/products/apex-300-home-battery-backup"
+   ],
+   [
+    "Home Integration Kit: compatible model and single-unit version (BLUETTI store)",
+    "https://www.bluettipower.com/products/apex-300-home-integration-kit"
+   ],
+   [
+    "AT1 panel: compatible storage models (BLUETTI manual)",
+    "https://s4.bluettipower.com/bluetti_lgf/support/2026/02/0a3ea0ff-7aac-487d-8ca7-f2005e7423a0.pdf"
+   ],
+   [
+    "Refrigerator average of 522 kWh a year (ENERGY STAR data)",
+    "https://data.energystar.gov/resource/p5st-her9.json"
    ]
   ]
  },
+ "unsourced": [
+  "Measured full-discharge energy, switchover time or noise for the Apex 200: no named test in the reviews read.",
+  "Which voltage mode The Solar Lab used for the Apex 300, and whether its efficiency figure already includes idle draw. The page shows both readings.",
+  "Idle draw of a B300K attached to either station. The two B300K rows are labelled with that assumption.",
+  "Efficiency or idle draw of the Nature's Generator L6000: searched its maker's pages and for reviews. It is in the text, not the table.",
+  "The end date of Nature's Generator's current sale: the product page returned HTTP 429 twice on 2026-12-30, so the page gives no end date."
+ ],
+ "notes": [
+  "Amazon re-read 2026-12-30 with amzcheck: B0FJ1XXXGD and B0FJ1SV6JR both returned 'BLUETTI Expansion Battery B300K×2' at $2,400, not an Apex 300. A direct fetch of the first listing returned HTTP 503. Neither listing is used on this page, and both Amazon records need a manual check.",
+  "The Apex 200 record and its bundle records say 4× 120 V 20 A outlets; BLUETTI's manual lists 3× NEMA 5-20R plus 1× TT-30R.",
+  "The Franklin 1 hp pump figure (230 V, 10.4 A) comes from the research notes' read of https://www.franklinwater.com/products/submersible-well-pumps/residential-duty-submersible-well-pumps/3200-series-4-inch-submersible-well-pumps/fps-3200-series-submersible-well-pump/fps-3200-2-wire-thermoplastic-sku-collection/96211020 and was not reopened for this page. The Apex 300's 83.78 lb weight and six-battery limit are also from the notes' manual read.",
+  "Store reads 2026-12-30: Apex 200 $1,399 available; Apex 300 $1,699 unavailable; Home Integration Kit $699 single and $799 parallel, available; L6000 $2,399.99 available; Elite 300 $1,299 available as a pre-order shipping early February; DELTA 3 Ultra Plus $1,699 in stock."
+ ],
  "_meta": {
-  "model": "claude-opus-5-5",
+  "model": "claude-opus-5-6",
+  "engine": "claude",
   "effort": "high",
-  "turns": 11,
-  "cost_usd_list": 1.0317385
+  "turns": 46,
+  "cost_usd_list": 3.1114520999999997
  }
 }
