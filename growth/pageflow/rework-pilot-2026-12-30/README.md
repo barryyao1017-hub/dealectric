@@ -31,3 +31,18 @@ solar-generator-that-can-run-a-well-pump, can-a-power-station-be-a-ups-for-a-gam
   with no buy link of ours. The gate's first refusal ("/go/ link cut") was this, not a fault.
 - Brand stores still answered this Mac's price tool with 429 when researchers were told to leave our brands' stores
   alone, so the limit was on the Mac that day, not caused by one wave.
+
+## Wave 3 (published 2026-12-30 Pacific)
+best-4patriots-solar-generator-alternative, power-station-to-keep-reptile-heat-on-in-a-power-outage,
+bluetti-apex-200-vs-apex-300, best-power-station-for-window-air-conditioner
+
+## Notes from wave 3
+- The Mac's clock moved from JST to Pacific time mid-wave: every build then differed from the committed docs by its
+  dates, and `abpage.apply` skipped pages over "uncommitted changes" until one clean rebuild was committed.
+- Two openings were edited by hand after the text-budget gate (fastloop, ranks 3 and 6) cut them: 4Patriots (search
+  words Patriot Power Generator, specifications, price added) and Apex 200 vs 300 (specifications, expansion). Facts
+  unchanged; each draft.json carries a `hand_edit` note. Cause on the Apex page: a pre-order pick's stock line and
+  ships-now alternative sit above the opening and share its chunk.
+- The window air conditioner page's pick (Pecron F3000LFP) is not linked: `keep_pick`. Pecron also won the chest
+  freezer page.
+- Found for the records, not fixed here: the Apex 200 has three 20 A outlets plus a TT-30, not four (14 records).

@@ -41,6 +41,12 @@ def draft(slug,title):
     A.jsave(d/'draft.json',dr)
     return {"slug":slug,"status":"drafted","angle":dr["angle"],"title":(dr.get("page") or {}).get("title"),"changed":dr["verified_changes"],"removed":dr["verified_removed"],
             "models":[(comp.get('_meta') or {}).get('model'),(ver.get('_meta') or {}).get('model')]}
+_sh=A.sh
+def BUILDLOG(*cmd,**kw):
+    r=_sh(*cmd,**kw)
+    if any('src/build.py' in str(c) for c in cmd) and r.returncode: open('/private/tmp/claude-501/s/449021717577/scratchpad/an/buildfail.log','w').write((r.stdout or '')+'\n=====STDERR\n'+(r.stderr or ''))
+    return r
+A.sh=BUILDLOG
 if sys.argv[1]=='draft': print(json.dumps(draft(sys.argv[2],sys.argv[3]),ensure_ascii=False))
 elif sys.argv[1]=='apply':
     s=sys.argv[2]; A.REWORK.add(s); D._REG[s]={"cid":rows[s]['cluster']}; print(json.dumps(A.apply(s,local=True),ensure_ascii=False)[:1500])
