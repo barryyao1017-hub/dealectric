@@ -1,0 +1,23 @@
+# Rework pilot, 2026-12-30 (Barry; DLC-518)
+
+Question: does rebuilding a dead comparison page at the same URL, from deep research, bring shoppers to it?
+
+- **Pages**: from the cleanup's rework bucket (45+ days live, no shopper in 28 days), the ones that carry a brand with an
+  exclusive code and that ChatGPT fetched in the last 28 days: 25 candidates, 20 to be treated, in waves of five.
+- **Control**: the other rework-bucket pages, left as they are (growth/cleanup-2026-12-30.csv, bucket "rework").
+- **Method**: per page, the deep-research skill on Opus 5.6 high (three researchers covering the page builder's six
+  angles in pairs: A+B, C+D, E+F; then a report writer), then `tools/abpage.py`'s own compose, verify and apply (Opus 5.6
+  high) with the page in `abpage.REWORK`: same URL, new title, h1 and opening. Same gates as every page.
+- **Files**: `briefs/` (what each researcher was given), `research_notes/<title>/`, `reports/<title>.md`,
+  `brief.py` and `rework_run.py` (the two scripts as run from a scratchpad; they read the cleanup's page table).
+- **Read on**: 2027-01-27 (28 days): shopper visits, clicks and sales per treated page against the control, and whether
+  ChatGPT's reads of them changed.
+
+## Wave 1 (published 2026-12-30)
+best-self-heating-lithium-battery, best-2000wh-power-station, best-power-banks-for-flying,
+iphone-17-25w-wireless-charger, best-power-station-for-12v-fridge
+
+## Notes from wave 1
+- Researchers' price reads of brand stores from this Mac drew 429 and 403 answers while the store check was running:
+  later waves take our brands' prices from the records and do not read those stores.
+- No researcher may retry a refused page with a browser user agent, or touch another agent's scratch files.
