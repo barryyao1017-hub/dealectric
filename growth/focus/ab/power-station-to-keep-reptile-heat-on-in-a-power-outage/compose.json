@@ -1,185 +1,188 @@
 {
  "status": "ok",
- "angle": "E",
- "why_angle": "The cited reptile-outage pages (animalstart.com, pets.co.uk) give only a 'Wh ÷ watts' formula and name no station figures, and the runtime tables built from them use a flat 85% factor with no idle draw. This page gives each station's measured idle draw (9.5–27 W) and delivered Wh. With a 24–50 W reptile heater that idle draw roughly halves the runtime, and it reorders same-size stations: about 56 h vs about 32 h on a 24 W mat for two 2 kWh units.",
+ "reason": "",
+ "angle": "D",
+ "why_angle": "None of the five reptile outage pages from the search results that could be opened mentions auto-off, a watt threshold or idle draw. This page sets each named station's factory auto-off rule against real heat mat wattages (Jackery: all outputs off after 12 hours at 25 W or less; Zoo Med mats: 4 to 24 W), then gives runtimes with measured idle draw subtracted.",
  "slug": "power-station-to-keep-reptile-heat-on-in-a-power-outage",
  "must": [
-  "the LiFePO4 BLUETTI Elite 200 V2 idles near 10 W",
-  "runs a 24 W heat mat about 56 h"
+  "Anker SOLIX S2000",
+  "12 hours at 25 W or less"
  ],
  "products": [],
  "page": {
-  "title": "Power station to keep reptile heat on in a power outage (2026): heat mat and emitter runtimes",
-  "h1": "What power station keeps a reptile enclosure's heat on during a power outage?",
-  "desc": "Hours of heat-mat and ceramic-heat-emitter backup for seven power stations. Each figure counts the station's measured idle draw. Also covers the ECO and auto-off settings to turn off before the power goes.",
-  "answer": "<p class=\"lead\"><strong>Short answer.</strong> A portable power station to keep reptile heat on in a power outage must idle low: the LiFePO4 BLUETTI Elite 200 V2 idles near 10 W, so it runs a 24 W heat mat about 56 h, or a 100 W ceramic heat emitter that a thermostat cycles half the time about 32 h.</p>",
+  "title": "Power Station to Keep Reptile Heat On in a Power Outage",
+  "h1": "Which power station keeps reptile heat on in a power outage?",
+  "desc": "Portable LiFePO4 power stations compared for a reptile heat mat or ceramic heat emitter in an outage: calculated hours, idle draw, and the auto-off setting that can cut the heat.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> The power station to keep reptile heat on in a power outage is the Anker SOLIX S2000: a calculated 83 hours on a 16 W heat mat, 33 on a 100 W ceramic heat emitter cycling at 50%. Set auto-off to Never: Jackery's 1000 v2 ships set to cut power after 12 hours at 25 W or less.</p>",
   "columns": [
    [
-    "delivered",
-    "Usable energy (measured)"
+    "autooff",
+    "Auto-off as shipped (maker's document)"
    ],
    [
     "idle",
-    "Idle draw, AC on, nothing plugged in"
+    "Idle draw, AC on (tester, read 2026-12-30)"
    ],
    [
-    "mat",
-    "24 W heat mat"
+    "usable",
+    "Usable energy (tester, read 2026-12-30)"
    ],
    [
-    "emitter",
-    "100 W emitter, thermostat at 50%"
+    "h16",
+    "16 W heat mat, nonstop (calculated)"
    ],
    [
-    "ups",
-    "UPS transfer time"
+    "h24",
+    "24 W heat mat, nonstop (calculated)"
+   ],
+   [
+    "h50",
+    "100 W ceramic emitter, on half the time (calculated)"
    ]
   ],
   "rows": [
    {
+    "slug": "anker-solix-s2000",
+    "model": "SOLIX S2000 (2,010 Wh)",
+    "cells": {
+     "autooff": "On: shuts down after 12 h if all output ports stay inactive. Set to Never in the app",
+     "idle": "6 W (The Solar Lab)",
+     "usable": "1,829 Wh (91%, The Solar Lab)",
+     "h16": "83 h",
+     "h24": "61 h",
+     "h50": "33 h"
+    }
+   },
+   {
     "slug": "bluetti-elite-200-v2",
-    "model": "BLUETTI Elite 200 V2 (2,073.6 Wh)",
+    "model": "Elite 200 V2 (2,073.6 Wh)",
     "cells": {
-     "delivered": "1,910 Wh (StorageReview)",
-     "idle": "About 10 W (The Gadgeteer); 9.5 W (The Solar Lab)",
-     "mat": "About 56 h",
-     "emitter": "About 32 h",
-     "ups": "15 ms (BLUETTI spec)"
+     "autooff": "On: ECO cuts AC after a period of low or no load. BLUETTI says disable it under 60 W",
+     "idle": "9.5 W (The Solar Lab)",
+     "usable": "1,910 Wh (StorageReview)",
+     "h16": "75 h",
+     "h24": "57 h",
+     "h50": "32 h"
     }
    },
    {
-    "brand": "EcoFlow",
+    "slug": "ecoflow-delta-3-max",
     "model": "DELTA 3 Max (2,048 Wh)",
-    "url": "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
     "cells": {
-     "delivered": "About 1,618 Wh (79% efficiency, The Solar Lab)",
-     "idle": "About 27 W (The Solar Lab)",
-     "mat": "About 32 h",
-     "emitter": "About 21 h",
-     "ups": "10 ms (EcoFlow spec)",
-     "price": "$879 (maker, 2026-11-08)"
+     "autooff": "On: AC turns off if the port is idle for a certain period. Set to Never in the app",
+     "idle": "27 W (The Solar Lab)",
+     "usable": "1,618 Wh (79%, The Solar Lab)",
+     "h16": "38 h",
+     "h24": "32 h",
+     "h50": "21 h"
     }
    },
    {
-    "slug": "bluetti-ac180",
-    "model": "BLUETTI AC180 (1,152 Wh)",
+    "slug": "anker-solix-c1000-gen-2-ankersolix",
+    "model": "SOLIX C1000 Gen 2 (1,024 Wh)",
     "cells": {
-     "delivered": "1,030 Wh at 350 W (StorageReview)",
-     "idle": "About 15 W (BLUETTI manual)",
-     "mat": "About 26 h",
-     "emitter": "About 16 h",
-     "ups": "≤20 ms (BLUETTI manual)"
+     "autooff": "On: looks for a plug, not watts. Off if no plug is detected for 15 min",
+     "idle": "13.8 W (The Solar Lab)",
+     "usable": "881 Wh (86%, The Solar Lab)",
+     "h16": "30 h",
+     "h24": "23 h",
+     "h50": "14 h"
     }
    },
    {
-    "slug": "anker-solix-c1000-gen-2",
-    "model": "Anker SOLIX C1000 Gen 2 (1,024 Wh)",
+    "slug": "ecoflow-delta-3-classic-1-024-wh",
+    "model": "DELTA 3 Classic (1,024 Wh)",
     "cells": {
-     "delivered": "907 Wh at 1 kW (The Technology Man)",
-     "idle": "About 17 W, Smart AC off (The Technology Man)",
-     "mat": "About 22 h",
-     "emitter": "About 13.5 h",
-     "ups": "Under 10 ms, measured (The Technology Man)"
+     "autooff": "On: AC turns off if the port is idle for a certain period. Set to Never in the app",
+     "idle": "17 W (The Solar Lab)",
+     "usable": "850 Wh (83%, The Solar Lab)",
+     "h16": "26 h",
+     "h24": "21 h",
+     "h50": "13 h"
     }
    },
    {
     "slug": "jackery-explorer-1000-v2",
-    "model": "Jackery Explorer 1000 v2 (1,070 Wh)",
+    "model": "Explorer 1000 v2 (1,024 Wh version)",
     "cells": {
-     "delivered": "902 Wh (nextpit)",
-     "idle": "18 W standby (Jackery)",
-     "mat": "About 21 h",
-     "emitter": "About 13 h",
-     "ups": "≤20 ms (Jackery)"
-    }
-   },
-   {
-    "slug": "bluetti-elite-100-v2",
-    "model": "BLUETTI Elite 100 V2 (1,024 Wh)",
-    "cells": {
-     "delivered": "About 819 Wh (80% inverter efficiency, The Solar Lab)",
-     "idle": "About 16 W (The Solar Lab)",
-     "mat": "About 20 h",
-     "emitter": "About 12 h",
-     "ups": "10 ms (BLUETTI spec)"
-    }
-   },
-   {
-    "slug": "bluetti-elite-30-v2",
-    "model": "BLUETTI Elite 30 V2 (288 Wh)",
-    "cells": {
-     "delivered": "231 Wh on AC (The Technology Man)",
-     "idle": "About 19 W, Eco off (The Technology Man)",
-     "mat": "About 5 h",
-     "emitter": "About 3 h",
-     "ups": "Under 10 ms, measured (The Technology Man)"
+     "autooff": "On: all outputs off after 12 h at 25 W or less on AC",
+     "idle": "18 W (Jackery's figure)",
+     "usable": "871 Wh (scaled from GearLab's 910 Wh on the 1,070 Wh version)",
+     "h16": "26 h, or 12 h as shipped",
+     "h24": "21 h, or 12 h as shipped",
+     "h50": "13 h"
     }
    }
   ],
-  "after": "<h2>What the differences mean</h2><p>Every runtime above is usable energy ÷ (heater watts + the station's idle draw). With a heat mat that draws 24 W, the station's own draw is close to the heater's, so it decides the hours as much as the battery size does.</p><ul><li><strong>Elite 200 V2 vs DELTA 3 Max, both about 2 kWh:</strong> 1,910 ÷ (24 + 10) ≈ 56 h, against (2,048 × 0.79) ÷ (24 + 27) ≈ 32 h. That is about 24 more hours on a mat for $20 more.</li><li><strong>How much of the battery heats nothing:</strong> Jackery 1000 v2: 18 ÷ (24 + 18) ≈ 43%. Elite 200 V2: 10 ÷ (24 + 10) ≈ 29%.</li><li><strong>Ceramic heat emitter on a thermostat:</strong> 100 W at 50% duty averages 50 W. Elite 200 V2: 1,910 ÷ (50 + 10) ≈ 32 h. AC180: 1,030 ÷ (50 + 15) ≈ 16 h.</li><li><strong>Emitter or heat lamp running nonstop:</strong> Elite 200 V2: 1,910 ÷ (100 + 10) ≈ 17 h.</li><li><strong>Cost per hour of mat heat (maker stores, 2026-11-08):</strong> Elite 200 V2: $899 ÷ 56 h ≈ $16 per hour. DELTA 3 Max: $879 ÷ 32 h ≈ $27 per hour.</li></ul><p>The usable-energy figures were measured at loads of 350 W to 1 kW. Inverters lose a larger share at 24–50 W, so treat these hours as upper limits and keep a reserve.</p><table><thead><tr><th>Your setup</th><th>Fits</th></tr></thead><tbody><tr><td>One 24 W heat mat, overnight outage</td><td>BLUETTI AC180, about 26 h</td></tr><tr><td>One 100 W emitter on a thermostat, a full day</td><td>BLUETTI Elite 200 V2, about 32 h</td></tr><tr><td>Two enclosures (mat plus emitter at half duty, 74 W average)</td><td>Elite 200 V2: 1,910 ÷ (74 + 10) ≈ 23 h</td></tr><tr><td>Blackouts under 4 h, one small mat</td><td>BLUETTI Elite 30 V2, about 5 h</td></tr></tbody></table><h2>Idle draw and auto-off: the two settings that decide reptile heat runtime</h2><p>A power station uses power for itself whenever its AC outlet is on, whether or not anything is drawing from it. The measured figures: The Gadgeteer found about 10 W on the Elite 200 V2 with AC and DC on, and The Solar Lab found 9.5 W. The Solar Lab calculated about 27 W for the DELTA 3 Max and about 16 W for the Elite 100 V2. The Technology Man saw an Anker SOLIX C1000 Gen 2 fall from 100% to 80% in 12 h with no load, which is about 17 W. He saw an Elite 30 V2 fall from 100% to 19% in 12 h with AC on, about 19 W, although BLUETTI advertises 4.5 W standby. BLUETTI's AC180 manual gives about 15 W, and Jackery lists 18 W standby for the Explorer 1000 v2.</p><p>The modes that cut idle draw can also cut the heat. When a thermostat switches a heater off, the outlet's load drops to almost nothing, and that is the condition auto-off modes look for. Before an outage:</p><ul><li><strong>BLUETTI (AC180, Elite series):</strong> turn ECO mode off for AC. The AC180 manual says ECO turns AC off when the load stays below a threshold you set (15–30 W) for 1–4 hours, and a 24 W mat falls inside that range. StorageReview notes that the Elite 200 V2 has ECO settings for its AC and DC outputs.</li><li><strong>Anker SOLIX C1000 Gen 2:</strong> turn Smart AC Output Mode off. The Technology Man reports that by default it switches the inverter off after 15 minutes below 20 W.</li><li><strong>Jackery Explorer 1000 v2:</strong> Jackery says Energy Saving Mode can be turned off and auto power-off can be set in the app.</li><li><strong>EcoFlow:</strong> for the DELTA 3, EcoFlow says an intermittent load can trigger automatic AC shutdown and recommends setting AC timeout to Never. Set the same option on the DELTA 3 Max.</li></ul><p>None of these stations has a 0 ms UPS. Jackery says so outright for the 1000 v2 (switchover within 20 ms). Plug the thermostat and heater in through the station's AC outlet, pull the wall plug, and check that the thermostat keeps its setting and the heater comes back on. Keep the station outside the enclosure and away from water. {buy:bluetti-elite-200-v2} For a single mat overnight, {buy:bluetti-ac180}</p><h2>Not recommended</h2><p><strong>BLUETTI Elite 30 V2 for an overnight outage.</strong> The Technology Man measured 231 Wh usable on AC and about 19 W idle with Eco off. That is 231 ÷ (24 + 19) ≈ 5.4 h on a 24 W mat and about 3 h with a 100 W emitter at half duty. It is fine for a short blackout and one small mat, but it won't last a winter night.</p>",
+  "after": "<h2>What the differences mean</h2>\n<p>Heat mats are such small loads that the station's own electronics can use as much power as the mat. So the hours come from this sum, not from battery size alone: <strong>usable Wh ÷ (average heater watts + the station's idle watts)</strong>. Dealectric does not test units. The figures come from the named reviewers, the makers' manuals and the arithmetic shown.</p>\n<ul>\n<li><strong>Anker SOLIX S2000, 16 W mat:</strong> 2,010 × 0.91 = 1,829 Wh; 1,829 ÷ (16 + 6) = 83 h</li>\n<li><strong>BLUETTI Elite 200 V2, 16 W mat:</strong> 1,910 ÷ (16 + 9.5) = 75 h</li>\n<li><strong>EcoFlow DELTA 3 Max, 16 W mat:</strong> 2,048 × 0.79 = 1,618 Wh; 1,618 ÷ (16 + 27) = 38 h</li>\n<li><strong>Anker SOLIX C1000 Gen 2, 16 W mat:</strong> 1,024 × 0.86 = 881 Wh; 881 ÷ (16 + 13.8) = 30 h</li>\n<li><strong>EcoFlow DELTA 3 Classic, 16 W mat:</strong> 1,024 × 0.83 = 850 Wh; 850 ÷ (16 + 17) = 26 h</li>\n<li><strong>Jackery Explorer 1000 v2, 16 W mat:</strong> 910 × 1,024 ÷ 1,070 = 871 Wh; 871 ÷ (16 + 18) = 26 h with Energy Saving Mode turned off</li>\n</ul>\n<p>Read these as \"about\". No reviewer we found timed a reptile heater on any of these stations, and most of the capacity tests do not state a load as small as a heat mat. Delivery at 16 W may be lower. <a href=\"https://techtest.org/anker-solix-s2000-test-kompakte-2000-wh-powerstation-mit-extrem-effizientem-usv-modus/\">Techtest</a> measured the S2000 at 1,778 to 1,969 Wh depending on load, and found its AC outlets less efficient at very low loads.</p>\n<table>\n<thead><tr><th>Your setup</th><th>What fits</th><th>What to know</th></tr></thead>\n<tbody>\n<tr><td>One heat mat, two to three days</td><td>Anker SOLIX S2000 ({after:anker-solix-s2000})</td><td>Add 5 W for a thermostat and 83 h becomes 68 h: 1,829 ÷ (21 + 6). Ships Feb 23, 2027.</td></tr>\n<tr><td>The same, a few weeks sooner</td><td>BLUETTI Elite 200 V2 ({after:bluetti-elite-200-v2})</td><td>Ships late January 2027. Turn ECO off before you rely on it.</td></tr>\n<tr><td>One heat mat for about a day, needed soon</td><td>EcoFlow DELTA 3 Classic ({after:ecoflow-delta-3-classic-1-024-wh})</td><td>EcoFlow's store data listed it as available on 2026-12-30 with no ship date. Confirm the date on the product page. With a 5 W thermostat, plan on about 22 h.</td></tr>\n<tr><td>100 W ceramic heat emitter overnight</td><td>S2000 or Elite 200 V2</td><td>About 24 h if a cold room keeps the emitter on 70% of the time: 1,829 ÷ (70 + 6). About 17 h if it never cycles off.</td></tr>\n<tr><td>100 W ceramic heat emitter, about three days</td><td>BLUETTI Apex 200 + B300K ({after:bluetti-apex-200-b300k})</td><td>About 76 h with the emitter on half the time: 5,324.8 × 0.90 ÷ (50 + 12.8). <a href=\"https://www.thesolarlab.com/review/bluetti-apex-200\">The Solar Lab</a> measured the Apex 200 without the extra battery. Ships early March 2027.</td></tr>\n</tbody>\n</table>\n<p>Plan on more than half-time heating in winter. UDPOWER, which sells power stations, says a properly sized emitter <a href=\"https://udpwr.com/blogs/portable-power-station-knowledge/reptile-tank-terrarium-power-outage-backup\">commonly cycles around 65% to 75%</a> in a cool winter house.</p>\n<p>The three soonest picks are not all quick. Amazon's C1000 Gen 2 listing, sold by AnkerDirect, showed January 26 delivery on 2026-12-30. That is sooner than Anker's own store, and it was priced lower that day. Amazon's Jackery listing showed January 12 to 14.</p>\n<p>{buy:anker-solix-s2000} {buy:bluetti-elite-200-v2} {buy:ecoflow-delta-3-classic-1-024-wh} {buy:bluetti-apex-200-b300k}</p>\n<h2>The auto-off setting that can cut the heat</h2>\n<p>Many power stations switch themselves off when they think nothing is plugged in. A heat mat can look like nothing. Zoo Med's under-tank heaters are rated at 4, 8, 16 and 24 W. Jackery's manual says the Explorer 1000 v2 turns off all outputs after 12 hours when the AC load is 25 W or less, and that this mode is on by default.</p>\n<p>By that rule, a 16 W mat would lose power at hour 12 with about half the battery unused: 12 × (16 + 18) = 408 Wh used of 871 Wh. A thermostat adds 2 to 5 W by UDPOWER's figure, which leaves a 16 W mat under the line. A 24 W mat with a thermostat can sit just above 25 W while it heats, so treat it as borderline.</p>\n<p><strong>How to stop it on each station:</strong></p>\n<ul>\n<li><strong>Anker SOLIX S2000:</strong> set the auto-shutdown time to Never in the Anker app. Anker says it shuts down when all ports are \"inactive\" and gives no watt figure, so do not assume a small mat counts as active.</li>\n<li><strong>BLUETTI Elite 200 V2:</strong> turn AC-ECO off. BLUETTI's <a href=\"https://s4.bluettipower.com/bluetti_lgf/support/2025/05/996c1d0c-4ed7-4fbd-a24b-ccbbfd0b8c68.pdf\">app manual</a> says the AC switch must be turned on again after an ECO shutdown.</li>\n<li><strong>EcoFlow DELTA 3 Max and DELTA 3 Classic:</strong> set the AC timeout to Never in the EcoFlow app. EcoFlow warns that loads which cycle on and off may trigger it (<a href=\"https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US\">DELTA 3 Max manual</a>).</li>\n<li><strong>Anker SOLIX C1000 Gen 2:</strong> leave the thermostat plugged in. The manual for the closely related <a href=\"https://pdf.lowes.com/productdocuments/2dac64af-3ebe-4cfb-859d-59c83663305e/79158562.pdf\">C1000X Gen 2</a> also lists a 12-hour standby time set in the app, so check that setting too.</li>\n<li><strong>Jackery Explorer 1000 v2:</strong> hold the AC button and the main power button until the Energy Saving Mode icon disappears.</li>\n</ul>\n<p><strong>Test it on battery.</strong> BLUETTI says AC-ECO does not work while the station is charging from the wall, so a plugged-in trial can hide the problem. Unplug the station, run your real thermostat and heater, and check the enclosure after more than 12 hours.</p>\n<p>One keeper's record shows why a trial matters. In 2021 a <a href=\"https://ball-pythons.net/forums/showthread.php?p=2766371\">ball-pythons.net member</a> ran a heat mat and controller from an EcoFlow RIVER Plus for 19 hours, from 95% to 12%. A year later the same keeper wrote that it had switched off AC power in the middle of the night. The post names no cause.</p>\n<p><strong>Match the thermostat to the power source.</strong> Spyder Robotics, which makes Herpstat thermostats, says a proportional (dimming) thermostat needs a true sine wave. On a modified sine wave, the part that dims the heater typically \"stays stuck ON\", which means too much heat. Anker lists pure sine wave output for the S2000, and EcoFlow does for the DELTA 3 Classic. Many computer battery backups and car inverters are modified sine wave.</p>\n<p><strong>Know your target temperature.</strong> LafeberVet's <a href=\"https://lafeber.com/vet/wp-content/uploads/Hosp-caging-Table-1-pdf-take-3.pdf\">caging table for hospitalized reptiles</a> gives night lows of 70 to 75°F for ball pythons, 65 to 72°F for corn snakes, 60 to 70°F for bearded dragons and the low 70s°F for leopard geckos. Those are ordinary overnight figures, not survival limits. Ask your own veterinarian what your animal needs, and whether a mat alone is enough heat in your room.</p>\n<h2>Not recommended for a heat mat</h2>\n<p><strong>Jackery Explorer 1000 v2, left on its factory setting.</strong> It works once Energy Saving Mode is off, but a forgotten setting can end the heat overnight. Its idle draw is also higher than the C1000 Gen 2's.</p>\n<p><strong>EcoFlow DELTA 3 Max, for one mat.</strong> The Solar Lab measured about 27 W at idle, more than a 24 W mat uses. That is 27 ÷ (24 + 27) = 53% of the delivered energy. It has twice the DELTA 3 Classic's rated battery but adds only about 12 hours on a 16 W mat. It makes more sense for several enclosures or an emitter.</p>",
   "sources": [
    [
-    "Elite 200 V2 price $899, in stock (BLUETTI US store, read 2026-11-08)",
-    "https://www.bluettipower.com/products/elite-200-v2-portable-power-station"
+    "Anker SOLIX S2000 auto-shutdown: 12 hours by default when all output ports are inactive, adjustable to Never (read 2026-12-30)",
+    "https://service.ankersolix.com/article-description/Why-does-Anker-SOLIX-S2000-shut-down-automatically"
    ],
    [
-    "Elite 200 V2 delivered 1.91 kWh; ECO mode can be set on AC/DC outputs; 15 ms UPS spec (StorageReview, read 2026-11-08)",
-    "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review"
+    "Anker SOLIX S2000 pure sine wave output and shipping estimate (read 2026-12-30)",
+    "https://www.ankersolix.com/products/s2000-portable-power-station"
    ],
    [
-    "Elite 200 V2 idle about 10 W with AC and DC on; about 2,000 Wh delivered; UPS held an 800 W load (The Gadgeteer, read 2026-11-08)",
-    "https://the-gadgeteer.com/2025/01/06/BLUETTI-elite-200-v2-portable-power-station-review-power-your-gear-through-winter-storms-and-more/"
+    "Anker SOLIX S2000 idle draw of about 6 W and 91% efficiency, The Solar Lab (read 2026-12-30)",
+    "https://www.thesolarlab.com/review/anker-solix-s2000"
    ],
    [
-    "Elite 200 V2 idle 9.5 W and 94% efficiency (The Solar Lab, read 2026-11-08)",
+    "BLUETTI Elite 200 V2 ECO mode on by default, disable under 60 W, not available while charging from AC (read 2026-12-30)",
+    "https://s4.bluettipower.com/bluetti_lgf/support/2025/05/2e595f43-44bf-471a-8eff-da42abfbbcca.pdf"
+   ],
+   [
+    "BLUETTI Elite 200 V2 idle draw of 9.5 W, The Solar Lab (read 2026-12-30)",
     "https://www.thesolarlab.com/review/bluetti-elite-200-v2-review"
    ],
    [
-    "DELTA 3 Max idle about 27 W with AC on and no load; 79% efficiency (The Solar Lab, read 2026-11-08)",
+    "BLUETTI Elite 200 V2 delivered 1,910 Wh, StorageReview (read 2026-12-30)",
+    "https://www.storagereview.com/review/portable-power-meets-lab-grade-reliability-bluetti-elite-200-v2-review"
+   ],
+   [
+    "EcoFlow DELTA 3 Max idle draw of about 27 W and 79% efficiency, The Solar Lab (read 2026-12-30)",
     "https://www.thesolarlab.com/review/ecoflow-delta-3-max"
    ],
    [
-    "DELTA 3 Max price $879 and 10 ms auto-switch (EcoFlow US store, read 2026-11-08)",
-    "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh"
+    "EcoFlow DELTA 3 Classic idle draw of about 17 W and 83% efficiency, The Solar Lab (read 2026-12-30)",
+    "https://www.thesolarlab.com/review/ecoflow-delta-3-classic"
    ],
    [
-    "AC180 self-consumption about 15 W; ECO thresholds 15–30 W for 1–4 h; switching ≤20 ms (BLUETTI AC180 manual, ManualsLib copy, read 2026-11-08)",
-    "https://www.manualslib.com/manual/3270655/Bluetti-Ac180.html"
+    "EcoFlow DELTA 3 Classic AC timeout and pure sine wave output, EcoFlow US manual (read 2026-12-30)",
+    "https://manuals.ecoflow.com/us/product/delta-3-classic?lang=en_US"
    ],
    [
-    "AC180 delivered 1,030 Wh at 350 W (StorageReview, read 2026-11-08)",
-    "https://www.storagereview.com/review/bluetti-ac180-portable-power-station-review"
+    "Anker SOLIX C1000 Gen 2 idle draw of 13.8 W and 86% efficiency, The Solar Lab (read 2026-12-30)",
+    "https://www.thesolarlab.com/review/anker-solix-c1000-gen-2"
    ],
    [
-    "Elite 100 V2 idle about 16 W with AC on; about 80% inverter efficiency (The Solar Lab, read 2026-11-08)",
-    "https://www.thesolarlab.com/review/bluetti-elite-100-v2"
+    "Anker SOLIX C1000 Gen 2 plug detection, off after 15 minutes with no plug, copy of Anker's guide (read 2026-12-30)",
+    "https://manuals.plus/anker-solix/c1000-gen-2-portable-power-station-manual.pdf"
    ],
    [
-    "C1000 Gen 2: about 17 W idle with Smart AC off; default inverter-off after 15 min below 20 W; 907 Wh at 1 kW; transfer under 10 ms (The Technology Man, read 2026-11-08)",
-    "https://thetechnologyman.com/record-breaking-charge-speed-anker-solix-c1000-gen-2-power-station-review"
+    "Jackery Explorer 1000 v2 Energy Saving Mode: all outputs off after 12 hours at 25 W or less, on by default (read 2026-12-30)",
+    "https://www.mrsolar.com/content/pdf/jackery/jackery-1000-v2.pdf"
    ],
    [
-    "Explorer 1000 v2: 1,070 Wh, 18 W standby, switchover within 20 ms and not a 0 ms UPS, Energy Saving Mode can be turned off (Jackery, read 2026-11-08)",
-    "https://faq.jackery.com/hc/en-us/articles/52303615153051-Explorer-1000-V2-Basic-Information"
+    "Jackery Explorer 1000 v2: GearLab's 910 Wh on the 1,070 Wh version and Jackery's 18 W idle figure, collected by powerstations.reviews (read 2026-12-30)",
+    "https://powerstations.reviews/power-station-test-results"
    ],
    [
-    "Explorer 1000 v2 delivered 902 Wh (nextpit, read 2026-11-08)",
-    "https://www.nextpit.de/tests/jackery-explorer-1000-v2-test"
+    "Zoo Med ReptiTherm under-tank heaters rated 4, 8, 16 and 24 W (read 2026-12-30)",
+    "https://zoomed.com/?p=1491"
    ],
    [
-    "Elite 30 V2: about 19 W AC idle with Eco off; 231 Wh usable on AC; transfer under 10 ms (The Technology Man, read 2026-11-08)",
-    "https://thetechnologyman.com/this-189-bluetti-elite-30-v2-power-station-is-better-than-i-expected/"
-   ],
-   [
-    "DELTA 3: intermittent load can trigger automatic AC shutdown; set AC timeout to Never (EcoFlow, read 2026-11-08)",
-    "https://www.ecoflow.com/ph/blog/ecoflow-delta-3-faq"
+    "Proportional thermostats need a true sine wave, Spyder Robotics (read 2026-12-30)",
+    "https://spyderrobotics.com/index.php?main_page=page&id=11&chapter=1"
    ]
   ]
  },
  "_meta": {
-  "model": "claude-opus-5-5",
+  "model": "claude-opus-5-6",
+  "engine": "claude",
   "effort": "high",
-  "turns": 17,
-  "cost_usd_list": 1.0231503000000002
+  "turns": 48,
+  "cost_usd_list": 3.063366200000002
  }
 }
