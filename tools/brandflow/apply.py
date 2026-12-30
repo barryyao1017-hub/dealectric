@@ -128,6 +128,7 @@ def apply_cj(rows: list[dict], read_terms: bool = True) -> list[dict]:
             try:
                 s, txt = _get(t, f"/member/publisher/{C.CJ_PUB}/advertiser/{r['id']}/defaultProgramTerms.json")
                 terms = json.loads(txt) if s == 200 else {}
+                C.rec("terms", {"net": "cj", "id": r["id"], "k": r["k"], "status": s, "text": txt})
                 join = (f"https://members.cj.com/member/accounts/publisher/affiliations/joinprograms.do?onJoin=clickSearch"
                         f"&advertiserId={r['id']}&publisherId={C.CJ_PUB}&norefresh=true")
                 if s != 200 or "hasSpecialTerms" not in terms:
@@ -139,11 +140,13 @@ def apply_cj(rows: list[dict], read_terms: bool = True) -> list[dict]:
                         t.call("Page.navigate", url=join)
                         time.sleep(7)
                         text = t.eval("document.body ? document.body.innerText : ''") or ""
+                        C.rec("terms", {"net": "cj", "id": r["id"], "k": r["k"], "special": True, "text": text})
                         if "Accept" in text and len(text) > 400:
                             res["terms"] = judge_terms("CJ", r["k"], text)
                         t.call("Page.navigate", url=home)
                         time.sleep(3)
                 else:
+                    C.rec("apply-intent", {"net": "cj", "id": r["id"], "k": r["k"], "name": r["name"]})   # before the click: results are logged only after it
                     t.call("Page.navigate", url=join)
                     time.sleep(7)
                     t.call("Page.navigate", url=home)
@@ -174,15 +177,18 @@ def apply_rakuten(rows: list[dict], read_terms: bool = True) -> list[dict]:
             try:
                 s, txt = _get(t, f"/api/advertisers/{r['id']}/default-terms")
                 d = json.loads(txt) if s == 200 else {}
+                C.rec("terms", {"net": "rakuten", "id": r["id"], "k": r["k"], "status": s, "text": txt})
                 if s != 200 or "defaultTerms" not in d:
                     res.update(result="error", note=f"default-terms answered {s}")
                 elif not d["defaultTerms"]:
                     res["result"] = "held_custom_terms"
                     if read_terms:
                         s2, text = _get(t, f"/api/advertisers/{r['id']}/terms")
+                        C.rec("terms", {"net": "rakuten", "id": r["id"], "k": r["k"], "special": True, "status": s2, "text": text})
                         if s2 == 200 and len(text) > 400:
                             res["terms"] = judge_terms("Rakuten Advertising", r["k"], text)
                 else:
+                    C.rec("apply-intent", {"net": "rakuten", "id": r["id"], "k": r["k"], "name": r["name"]})
                     s3, _txt = _get(t, f"/api/partnerships/{r['id']}", {"method": "POST", "headers": {"content-type": "application/json"},
                                                                         "body": json.dumps({"siteID": int(C.RAKUTEN_SITE)})})
                     s4, txt4 = _get(t, f"/api/partnerships/{r['id']}")
@@ -284,6 +290,7 @@ def apply_awin(rows: list[dict], read_terms: bool = True) -> list[dict]:
                                {"headers": {"X-Requested-With": "XMLHttpRequest"}})
                 text = t.eval("(h=>new DOMParser().parseFromString(h,'text/html').body.innerText)(%s)" % json.dumps(html)) if s == 200 else ""
                 text = re.sub(r"\n{3,}", "\n\n", (text or "").strip())
+                C.rec("terms", {"net": "awin", "id": r["id"], "k": r["k"], "status": s, "text": text})   # short answers too: they were never saved
                 if s != 200:
                     res.update(result="error", note=f"terms answered {s}")
                 else:
@@ -298,6 +305,7 @@ def apply_awin(rows: list[dict], read_terms: bool = True) -> list[dict]:
                         t.call("Page.navigate", url=f"https://ui.awin.com/awin/affiliate/{pub}/merchant-profile/{r['id']}")
                         time.sleep(9)
                         note = _note(r)
+                        C.rec("apply-intent", {"net": "awin", "id": r["id"], "k": r["k"], "name": r["name"], "note": note})
                         d = json.loads(t.call("Runtime.evaluate", _timeout=60, returnByValue=True, awaitPromise=True,
                                               expression=AWIN_JOIN_JS % {"promo": json.dumps(AWIN_PROMO), "note": json.dumps(note)})["result"]["value"])
                         if d.get("error"):
@@ -396,6 +404,7 @@ def _apply_impact_one(r: dict) -> list[dict]:
                                                 f"marketplace-bulk-apply-flow.ihtml?c={f['eid']}")
                     time.sleep(10)
                     text = (t.eval("document.body ? document.body.innerText : ''") or "").strip()
+                    C.rec("terms", {"net": "impact", "id": r.get("id"), "k": r["k"], "text": text})
                     if len(text) < 300 or "Payout" not in text:
                         res.update(result="error", note=f"contract page read {len(text)} chars")
                     else:
@@ -409,6 +418,7 @@ def _apply_impact_one(r: dict) -> list[dict]:
                             t.call("Page.navigate", url=MARKET)
                             time.sleep(12)
                             note = _note(r)
+                            C.rec("apply-intent", {"net": "impact", "id": r.get("id"), "k": r["k"], "name": r["name"], "note": note})
                             a = ev(IMPACT_APPLY_JS % {"act": json.dumps(f["apply"]), "note": json.dumps(note)}, 60)
                             if a.get("error"):
                                 res.update(result="error", note=a["error"])
@@ -434,6 +444,7 @@ APPLIERS = {"cj": apply_cj, "rakuten": apply_rakuten, "awin": apply_awin, "impac
 
 def run(cap: int = C.APPLY_CAP, only: str | None = None) -> dict:
     todo = plan()
+    C.rec("apply-plan", {"cap": cap, "only": only, "todo": todo})   # recording: whom it decided to apply to; only a count was kept
     done = []
     for net, fn in APPLIERS.items():
         if only and only != net:
