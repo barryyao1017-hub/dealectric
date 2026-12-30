@@ -77,6 +77,31 @@ def log(m: str) -> None:
     print(f"{time.strftime('%H:%M:%S')} {m}", flush=True)
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _snap(stage: str, d) -> None:
+    """Flywheel recording: what this stage is about to decide on. Hashes of every input; a copy of the files a later step
+    overwrites, so a rerun can start from this point. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        if not rec.on():
+            return
+        s = d.stock_dir
+        keep = [d.state_f, s / "agent-status.json", s / "judge-status.json", s / "status-script.json", s / "status.json", s / "status-final.json",
+                ROOT / "growth" / "stock" / "pending-pages.json", ROOT / "growth" / "stock" / "facts.json",
+                ROOT / "src" / "coupons.json", ROOT / "src" / "products.py", ROOT / "src" / "amazon_prices.json", ROOT / "src" / "seasonal.json"]
+        rec.snap(stage, [d.reads_f, d.checks_f, s / "agent-reads.jsonl", ROOT / "src" / "gaps.py", ROOT / "src" / "compare.py"], keep=keep)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def mark(text: str) -> None:
     """Start and end lines the daily update reads (tools/dailyupdate.py), like the sweep's own log."""
     try:
@@ -234,7 +259,9 @@ def do_cart(d: Day) -> None:
     if not C.browser_ok():
         raise SystemExit("no browser on localhost:9222; start it: uv --directory ~/Desktop/agent-vault run agent-vault browser")
     codes = live_codes(d)
-    checks, stats = P.plan(codes, d.codes_day, d.reads(), demand_slugs())
+    demand = demand_slugs()
+    checks, stats = P.plan(codes, d.codes_day, d.reads(), demand)
+    _rec("cart-plan", {"demand": sorted(demand), "checks": checks, "stats": stats})   # the click-and-sale list is read live and kept nowhere
     slugs = (d.state.get("selection") or {}).get("slugs")
     if slugs:
         checks = [c for c in checks if c["slug"] in slugs]
@@ -327,6 +354,14 @@ def do_links(d: Day) -> None:
         step.update(line=data["summary_line"], findings=[str(f.get("line") or f)[:300] for f in data.get("findings", [])])
     except Exception as e:  # noqa: BLE001
         step["error"] = f"{type(e).__name__}: {e}; {(r.stderr or r.stdout)[-300:]}"
+    if not AR.W.on() or dt.date.fromisoformat(d.day[:10]).weekday() == 0:
+        # Mondays: one live buy link per program that fills carts (Barry 2026-12-30). A network or store that stops passing
+        # the click ID to the product page costs the commission while every page still looks right.
+        f = sh([sys.executable, "tools/preapply.py", "--programs"], timeout=20 * 60)
+        rows = [x for x in f.stdout.splitlines() if x.startswith(("OK", "FAIL", "NO ANSWER"))]
+        bad = [x[:300] for x in rows if not x.startswith("OK")]
+        step["line"] = f"{step.get('line') or 'links'}; filled-cart links: {len(rows) - len(bad)} of {len(rows)} programs pass"
+        step["findings"] = step.get("findings", []) + bad + ([f"filled-cart link check failed: {f.stderr[-200:]}"] if not rows else [])
     d.state["steps"]["links"] = step
     d.save()
     log(step.get("line") or f"links: check failed ({step.get('error')})")
@@ -530,6 +565,8 @@ def status_text(d: Day) -> str:
     pg = d.state.get("pages")
     if pg:
         L.append(f"Pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg.get('deferred', 0)} over the cap, {len(pg.get('carry', []))} waiting.")
+        if pg.get("full"):
+            L.append(full_line(pg["full"]))
     return "\n".join(L)
 
 
@@ -585,6 +622,7 @@ def cmd_retest(argv: list[str]) -> int:
 
 def cmd_settle(argv: list[str]) -> int:
     d = Day()
+    _snap("settle", d)
     sel, reads = selection(d.state), d.reads()
     by = {p["slug"]: p for p in U.fresh_products()}
     before = KC.offers()
@@ -707,6 +745,8 @@ def cmd_settle(argv: list[str]) -> int:
 
 def cmd_retire(argv: list[str]) -> int:
     d = Day()
+    _snap("retire", d)
+    _rec("retire-calls", {"argv": argv})
     brand, code, reason = argv[0], argv[1], opt(argv, "--reason")
     if not reason:
         raise SystemExit("--reason is required: what the cart answered and when")
@@ -730,8 +770,18 @@ def cmd_retire(argv: list[str]) -> int:
 
 # ---------------------------------------------------------------- pages
 
+def full_line(f: dict) -> str:
+    """The report's one line on the whole-page checks (DLC-521)."""
+    if f.get("error"):
+        return "WARNING: " + f["error"]
+    return (f"Whole-page checks: {f['pages']} pages ({f['rolling']} of them the longest unchecked), {f['edits']} corrections, {len(f['held'])} held"
+            + (f" ({', '.join(f['held'][:5])})" if f["held"] else "") + f"; {f['never_checked']} pages never checked yet"
+            + (f", oldest check {f['oldest']}" if f["oldest"] else "") + ".")
+
+
 def cmd_pages(argv: list[str]) -> int:
     d = Day()
+    _snap("pages", d)
     import evallib as E
     changed = d.state.get("changed") or {}
     # DLC-429 step 4: every move goes to today's reread, including those the settle step does not list (Amazon prices,
@@ -751,7 +801,11 @@ def cmd_pages(argv: list[str]) -> int:
         # about 2 minutes a page per worker (12-06: 48 pages in 33 min on 3 workers)
         # Barry 12-12: with the worker on (DLX_WORKER=1, rereads on Codex Sol) there is no cap.
         cap = int(opt(argv, "--max-pages") or (100000 if AR.W.on() else 600))
-        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10), today=d.day)
+        # Barry 12-30 (DLC-521): each reread checks the whole page against today's records, and the 30 pages checked longest
+        # ago are added (tools/upkeep/fullcheck.py). Off: --no-full, or a file growth/stock/FULLCHECK_OFF.
+        full = "--no-full" not in argv and not (ROOT / "growth" / "stock" / "FULLCHECK_OFF").exists()
+        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10), today=d.day,
+                     full=full, rolling=int(opt(argv, "--rolling") or 30) if full else 0)
     else:
         pg = U.G.run(changed, index, carry=carry, max_pages=0, today=d.day)
         pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})
@@ -764,6 +818,8 @@ def cmd_pages(argv: list[str]) -> int:
         m = sh([sys.executable, "src/facts.py", "mark", *sorted(changed)])
         log((m.stdout or m.stderr).strip()[-200:])
     log(f"pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg['deferred']} over the cap, {len(pg['carry'])} carried to the next run")
+    if pg.get("full"):
+        log(full_line(pg["full"]))
     for x in pg["failed"]:
         print(f"  FAILED {x['page']}: {x['why']}")
     return 0
@@ -989,7 +1045,18 @@ def cmd_seasonal_apply(argv: list[str]) -> int:
     return _harvest().cmd_apply(argv)
 
 
-CMDS = {"check": cmd_check, "seasonal": cmd_seasonal, "seasonal-apply": cmd_seasonal_apply, "status": cmd_status, "retry": cmd_retry, "retest": cmd_retest, "settle": cmd_settle,
+def cmd_note(argv: list[str]) -> int:
+    """`note SLUG --saw "<what the store showed>" [--url U] [--for STEP]`: the agent's own look at a store, saved before it
+    acts on it (flywheel recording, DLC-517). Until now such a visit survived only as the edit it led to."""
+    if not argv or not opt(argv, "--saw"):
+        raise SystemExit('usage: run.py note SLUG --saw "<what the store showed>" [--url URL] [--for STEP]')
+    import rec
+    ok = rec.rec("hand-visits", {"slug": argv[0], "saw": opt(argv, "--saw"), "url": opt(argv, "--url"), "for": opt(argv, "--for")})
+    print("noted" if ok else "this run is not recording; nothing noted (carry on)")
+    return 0
+
+
+CMDS = {"note": cmd_note, "check": cmd_check, "seasonal": cmd_seasonal, "seasonal-apply": cmd_seasonal_apply, "status": cmd_status, "retry": cmd_retry, "retest": cmd_retest, "settle": cmd_settle,
         "retire": cmd_retire, "pages": cmd_pages, "lint": cmd_lint, "publish": cmd_publish}
 
 if __name__ == "__main__":

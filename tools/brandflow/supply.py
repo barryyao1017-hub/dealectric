@@ -405,6 +405,7 @@ def pull(only: str | None = None) -> dict:
         for r in d["rows"]:
             r["first_seen"] = prev.get(r["id"], {}).get("first_seen") or C.today()
         C.jsave(C.SUPPLY / f"{net}.json", {"pulled": C.today(), "rows": d["rows"]})
+        C.rec_copy(C.SUPPLY / f"{net}.json", "supply")   # recording: a run pulls up to three times and each pull overwrites this file
         counts: dict = {}
         for r in d["rows"]:
             counts[r["status"]] = counts.get(r["status"], 0) + 1
@@ -413,6 +414,7 @@ def pull(only: str | None = None) -> dict:
     for net, why in NO_READER.items():
         if not only:
             res[net] = {"error": why}
+    C.rec("supply-pulls", res)
     return res
 
 

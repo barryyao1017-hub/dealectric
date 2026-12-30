@@ -109,3 +109,27 @@ def linked_programs() -> list[dict]:
                 out.append({"net": net, "key": k, "name": v.get("name") or k, "home": v.get("home"), "clusters": v.get("clusters") or [],
                             "mid": str(v.get("mid") or v.get("cid") or v.get("id") or "")})
     return out
+
+
+def rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        t = str(ROOT / "tools")
+        if t not in sys.path:
+            sys.path.append(t)
+        import rec as _r
+        _r.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def rec_copy(path, kind: str) -> None:
+    """Flywheel recording: a copy of a file as it stands now, numbered so the next save cannot overwrite it."""
+    try:
+        t = str(ROOT / "tools")
+        if t not in sys.path:
+            sys.path.append(t)
+        import rec as _r
+        _r.copy(path, kind)
+    except Exception:  # noqa: BLE001
+        pass

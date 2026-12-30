@@ -495,8 +495,35 @@ def _wrangler(args: list[str], timeout: int = 180) -> tuple[str, str | None]:
     return p.stdout, None
 
 
+_REC_MARK = Path(__file__).resolve().parents[2] / ".dlx-record"
+
+
+def _rec(kind: str, row, name: str | None = None) -> None:
+    """Flywheel recording (tools/recorder.py, DLC-517): save what this run saw. A no-op unless the checkout carries the
+    .dlx-record marker that a recording run writes, and it can never raise: recording must not break a run."""
+    try:
+        if not _REC_MARK.exists():
+            return
+        m = sys.modules.get("dlx_recorder")
+        if m is None:
+            import importlib.util as _iu
+            sp = _iu.spec_from_file_location("dlx_recorder", _REC_MARK.parent / "tools" / "recorder.py")
+            m = _iu.module_from_spec(sp)
+            sp.loader.exec_module(m)
+            sys.modules["dlx_recorder"] = m
+        m.record(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def d1_query(sql: str) -> tuple[list[dict], str | None]:
     """Read-only query against the Worker's D1 database through wrangler. Returns (rows, error)."""
+    res = _d1_query(sql)
+    _rec("d1", {"sql": sql, "rows": res[0], "error": res[1]})   # the rows as read: a later read returns later corrections
+    return res
+
+
+def _d1_query(sql: str) -> tuple[list[dict], str | None]:
     out, err = _wrangler(["d1", "execute", "dealectric", "--remote", "--json", "--command", sql])
     if err:
         return [], err

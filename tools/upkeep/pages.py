@@ -8,6 +8,10 @@ src/products.py), one `claude -p` call (llm.DEEP) gets the page's whole source e
 run's changes for the products on it, and returns exact text replacements. Each replacement must match exactly once
 inside that entry; the file must still parse afterwards, or the page's edits are dropped and it is listed for a hand
 pass. Picks, row order and the page's structure stay as they are.
+
+run(full=True) (the store check, since 2026-12-30, DLC-521) makes the reread of a comparison page a whole-page check: every
+product on it is held against today's records, not only the changed ones, and `rolling` adds the pages that have waited
+longest. See fullcheck.py.
 """
 from __future__ import annotations
 
@@ -60,9 +64,10 @@ on the page that the change says was refused. Rules:
   not, give the store price alone.
 - Never change a table row's 'slug', and never replace it with a 'url'.
 - State dates as the page already does (e.g. "(read {today})" or "on {today}"). Don't touch other products' facts.
-- Our buy-link lines are typed too ("$474.05 through this link, which opens BLUETTI's checkout with the discount already
-  applied (tested 2026-12-06). Buy: <a ...>"): when the product's price, code or stock moved, correct the figures, the
-  code, the tested date and the stock words in them, and keep the link as it is. Amazon prices carry their read date
+- Our buy-link lines are typed too ("$474.05 through this link, which opens the product page at BLUETTI with it in the
+  cart and the discount already applied (tested 2026-12-06). Buy: <a ...>"): when the product's price, code or stock moved, correct the figures, the
+  code, the tested date and the stock words in them, and keep the link as it is. No link of ours opens a checkout
+  (Barry 12-30): correct any sentence that says one does, and never write one. Amazon prices carry their read date
   ("$299.99 on Amazon (checked 2026-12-06)"): give the new figure with today's date.
 - Never write a {{buy:...}}, {{price:...}}, {{after:...}} or {{deal:...}} placeholder: the build refuses them.
 - Keep the source valid Python: the text you return goes inside the same string literal, so match its quoting and
@@ -258,8 +263,8 @@ def describe(slug: str, items: list[str]) -> str:
     return f"- {slug}: " + "; ".join(items + ([offer] if offer else []))
 
 
-def _ask(key, chmap, today) -> tuple:
-    """chmap: {slug: [change, ...]} for the changed products on this page."""
+def _ask(key, chmap, today, F=None) -> tuple:
+    """chmap: {slug: [change, ...]} for the changed products on this page. F (fullcheck.Facts): check the whole page."""
     source, entry, page = key
     lines = (ROOT / source).read_text().split("\n")
     if source == "src/focus.py":
@@ -270,6 +275,14 @@ def _ask(key, chmap, today) -> tuple:
             return key, {"status": "error", "reason": f"entry {entry} not found in {source}"}
         src = "\n".join(lines[sp[0]:sp[1]])
     ch = "\n".join(describe(s, chmap[s]) for s in sorted(chmap))
+    if F is not None and source in ("src/gaps.py", "src/compare.py"):
+        import fullcheck
+        c = fullcheck.check(F, entry, source, src, page_text(page), ch, today)
+        if c.get("status") == "error":
+            return key, c
+        why = "; ".join(sorted({x["dropped"] for x in c["dropped"] if x["dropped"].startswith(fullcheck.HARD)}))[:200]
+        return key, ({"status": "error", "reason": f"held whole, the answer failed the script's checks twice: {why}", "full": c} if c["held"]
+                     else {"edits": c["edits"], "notes": "; ".join(c["answer"].get("unsure") or [])[:600], "full": c})
     res = llm.ask(PROMPT.format(today=today, changes=ch, source=source, entry=entry, src=src[:60000], page=page_text(page)),
                   models=llm.DEEP, schema=SCHEMA, tier="research", label=f"page-{key}"[:60])   # 12-12: rereads on Sol (Barry)
     return key, res
@@ -284,10 +297,11 @@ def _urgent(chmap: dict) -> bool:
 
 
 def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None, max_pages: int | None = None,
-        today: str | None = None) -> dict:
+        today: str | None = None, full: bool = False, rolling: int = 0) -> dict:
     """changed: {slug: ["stock: in stock → sold out", "price: 549 → 499", "alternative line added: ...", ...]}.
     carry: pages earlier runs left undone ({"source", "entry", "page", "changes": {slug: [...]}, "since", "tries"}), merged
-    with today's. Pages over max_pages, or whose edits failed, come back in report["carry"] for the next run: the record
+    with today's. full: whole-page checks (fullcheck.py) for comparison pages, plus the `rolling` pages checked longest ago; they
+    are extra, so one that fails is not carried: its date stays old and it comes up again. Pages over max_pages, or whose edits failed, come back in report["carry"] for the next run: the record
     is already updated, so a page edit not made today would otherwise never be made."""
     today = today or dt.date.today().isoformat()   # the store check passes its run day: a run past midnight stamped 12-13 reads "12-14"
     work: dict = {}   # (source, entry, page) -> {"changes": {slug: [...]}, "since", "tries"}
@@ -305,13 +319,27 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
     order = sorted(work, key=lambda k: (not _urgent(work[k]["changes"]), work[k]["since"], k))
     todo = order[:max_pages] if max_pages is not None else order
     report = {"pages": [], "failed": [], "carry": [], "deferred": 0}
+    F, extra = None, set()
+    if full and max_pages != 0:
+        try:
+            import fullcheck
+            F = fullcheck.Facts()
+            for src_, entry_ in fullcheck.rolling(F, rolling, {k[1] for k in work if k[0] != "src/products.py"}):
+                k = (src_, entry_, "/" + entry_)
+                extra.add(k)
+                work[k] = {"changes": {}, "since": today, "tries": 0}
+        except (Exception, SystemExit) as err:  # noqa: BLE001  the day's changes must still reach the pages
+            F, extra = None, set()
+            report["full"] = {"error": f"whole-page checks off this run, plain rereads instead: {type(err).__name__}: {err}"[:300]}
     for k in order[len(todo):]:
         report["carry"].append({"source": k[0], "entry": k[1], "page": k[2], **work[k]})
         report["deferred"] += 1
 
     def fail(k, why):
         w = work[k]
-        if w["tries"] + 1 >= MAX_TRIES:
+        if k in extra:
+            report["failed"].append({"page": k[2], "source": k[0], "why": f"{why} (rolling check; comes up again next run)"})
+        elif w["tries"] + 1 >= MAX_TRIES:
             report["failed"].append({"page": k[2], "source": k[0], "why": f"{why} ({w['tries'] + 1} runs in a row; needs a hand pass)"})
         else:
             report["failed"].append({"page": k[2], "source": k[0], "why": f"{why} (retried next run)"})
@@ -319,8 +347,19 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
 
     load_offers()
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        results = list(ex.map(lambda k: _ask(k, work[k]["changes"], today), todo))
+        results = list(ex.map(lambda k: _ask(k, work[k]["changes"], today, F), todo + sorted(extra)))
+    st = {"pages": 0, "rolling": len(extra), "suspects": 0, "edits": 0, "held": [], "second_tries": 0}
     for (source, entry, page), res in results:
+        c = res.get("full")
+        if c:
+            st["pages"] += 1
+            st["suspects"] += len(c["suspects"])
+            st["edits"] += len(c["edits"])
+            st["second_tries"] += c["tries"] > 1
+            if c["held"]:
+                st["held"].append(page)
+            else:
+                fullcheck.remember(F, entry, c["suspects"], c["answer"], today)
         if res.get("status") == "error":
             fail((source, entry, page), res.get("reason", "")[:200])
             continue
@@ -352,11 +391,17 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
         try:
             ast.parse(new)
         except SyntaxError as err:
+            if c:
+                F.ledger["pages"].pop(entry, None)   # not checked after all
             fail((source, entry, page), f"edits broke the file ({err.msg}); dropped")
             continue
         f.write_text(new)
-        report["pages"].append({"page": page, "source": source, "edits": len(kept), "skipped": bad,
+        report["pages"].append({"page": page, "source": source, "edits": len(kept), "skipped": bad, **({"full": True} if c else {}),
                                 "notes": res.get("notes", ""), "log": [{"old": e["old"][:300], "new": e["new"][:300], "why": e.get("why", "")} for e in kept]})
+    if F is not None:
+        fullcheck.save(F)
+        never, oldest = fullcheck.oldest_check(F)
+        report["full"] = {**st, "never_checked": never, "oldest": oldest}
     edited = sorted({p["page"].strip("/") for p in report["pages"] if p["source"] in ("src/gaps.py", "src/compare.py")})
     if edited:   # an edit that names another product (a {buy:} token, a link) adds it to the page's products list (DLC-429)
         import sys as _sys

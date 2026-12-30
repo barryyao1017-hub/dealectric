@@ -148,6 +148,15 @@ def compare(cands: list[dict], day: str, d: dict) -> list[dict]:
     return list(best.values())
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def cmd_run(argv) -> int:
     day = opt(argv, "--day") or S.today()
     d = S.load()
@@ -164,6 +173,7 @@ def cmd_run(argv) -> int:
             offers += B.awin()
         except BaseException as e:  # noqa: BLE001  (SystemExit when Awin is signed out)
             errs.append(f"awin: {e}")
+    _rec("sale-offers", {"day": day, "errors": errs, "offers": offers})   # recording: only the candidates drawn from these were kept
     net, other, codes = from_network(offers, day, d)
     store = from_store(day, d)
     if not store:

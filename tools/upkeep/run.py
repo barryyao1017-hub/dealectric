@@ -51,6 +51,15 @@ def fresh_products():
     return [p for p in getattr(products, "ALL_PRODUCTS", products.PRODUCTS) if p["slug"] not in products.RETIRED]   # rivals too (DLC-429)
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def verify_read(rec: dict) -> dict:
     """Read one product live now and classify it (used for an alternative we don't list yet)."""
     import codesweep as C
@@ -64,6 +73,7 @@ def verify_read(rec: dict) -> dict:
         return {"status": "unknown", "evidence": f"{type(e).__name__}: {e}"}
     finally:
         t.close()
+    _rec("alt-reads", row)   # recording: the live read behind an alternative; only the verdict was kept
     return K.classify([row], {rec["slug"]: rec}).get(rec["slug"], {"status": "unknown"})
 
 
@@ -73,8 +83,10 @@ def d1(sql: str) -> list[dict]:
                        capture_output=True, text=True, timeout=300, cwd=ROOT / "worker", env={**os.environ, "CLOUDFLARE_API_TOKEN": tok})
     try:
         out = json.loads(p.stdout[p.stdout.find("["):])
+        _rec("d1", {"sql": sql, "rows": out[0]["results"], "error": None})
         return out[0]["results"]
     except Exception:
+        _rec("d1", {"sql": sql, "rows": [], "error": (p.stderr or p.stdout)[-300:]})
         return []
 
 

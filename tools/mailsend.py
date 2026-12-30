@@ -93,6 +93,18 @@ def _resend_key() -> str:
 
 # ---------- the message we reply to ----------
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        _t = str(Path(__file__).resolve().parents[1] / "tools")
+        if _t not in sys.path:
+            sys.path.append(_t)
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def fetch_original(gmail_id: str, pw: str) -> email.message.EmailMessage:
     """The Gmail message with this hex id (X-GM-MSGID), parsed."""
     m = imaplib.IMAP4_SSL("imap.gmail.com")
@@ -110,6 +122,7 @@ def fetch_original(gmail_id: str, pw: str) -> email.message.EmailMessage:
             m.logout()
         except Exception:
             pass
+    _rec("mail-read", {"gmail_id": gmail_id, "raw": raw.decode("utf-8", "replace")}, name=f"answered-{gmail_id}")   # private: the mail being answered
     return email.message_from_bytes(raw, policy=email.policy.default)
 
 
@@ -301,7 +314,12 @@ def cmd_send(args) -> None:
     if n >= DAILY_CAP:
         sys.exit(f"mailsend: {n} sends today, cap {DAILY_CAP} (Resend free plan: 100/day); send the rest tomorrow")
     pw = pw or _app_password()
+    # recording (private): the message and an "about to send" line BEFORE the send. The log below is written only after
+    # the Sent copy is filed, so a failure there used to leave a sent mail with no trace on this Mac.
+    _rec("mail-out", {**meta, "eml": bytes(msg).decode("utf-8", "replace")}, name=f"out-{datetime.now():%H%M%S}")
+    _rec("mail-intent", meta)
     meta["resend_id"], mid = relay(msg, meta["to"] + meta["cc"])
+    _rec("mail-relayed", {**meta, "message_id": mid})
     if mid != msg["Message-ID"]:
         msg.replace_header("Message-ID", mid)
     meta["message_id"] = mid
@@ -354,6 +372,7 @@ def cmd_status(args) -> None:
                     "last_event": e.get("last_event"), "brand": (r or {}).get("brand"),
                     "via": "mailsend" if r else "other"})
     bad = [o for o in out if o["last_event"] in ("bounced", "complained", "failed", "suppressed")]
+    _rec("mail-status", {"days": args.days, "rows": out})   # recording (private): Resend's bounce report as read
     print(json.dumps({"days": args.days, "sends": len(out), "problems": bad,
                       "by_event": {k: sum(1 for o in out if o["last_event"] == k)
                                    for k in sorted({o["last_event"] for o in out})},

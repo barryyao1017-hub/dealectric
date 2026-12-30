@@ -273,6 +273,20 @@ def _claude(job: Path, cmd: list[str], prompt: str, tier: str, timeout: int, env
             "secs": round(time.time() - t0)}
 
 
+def _rec(kind: str, row) -> None:
+    """Flywheel recording (tools/recorder.py, DLC-517): the full prompt and answer of a model job, which nothing kept
+    before. A no-op unless this checkout carries the .dlx-record marker; it can never raise."""
+    try:
+        if not (ROOT / ".dlx-record").exists():
+            return
+        if str(ROOT / "growth" / "evals") not in sys.path:
+            sys.path.append(str(ROOT / "growth" / "evals"))
+        import evallib
+        evallib._rec(kind, row)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 # ---------------------------------------------------------------- run
 
 def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", outputs: dict | None = None, label: str = "",
@@ -282,7 +296,9 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
     (Codex, then Claude) or claude (the master's own checks, which stay on Claude). `outputs`: {path the prompt names:
     path to copy the file to}; the worker writes it in its job folder."""
     if not on():
-        return subprocess.run(cmd, timeout=timeout, env=env, cwd=cwd, **kw)
+        p = subprocess.run(cmd, timeout=timeout, env=env, cwd=cwd, **kw)
+        _rec("model-jobs", {"label": label, "engine": "claude (worker off)", "cmd": cmd, "rc": p.returncode, "stdout": getattr(p, "stdout", None)})
+        return p
     o = _parse(cmd)
     tier = tier or tier_for(o.get("model"))
     no_claude = tier == "judge" and os.environ.get("DLX_JUDGE_NO_CLAUDE") == "1"   # Barry 12-21: judge jobs on Codex only, none on Claude
@@ -354,6 +370,8 @@ def run(cmd: list[str], *, tier: str | None = None, engine: str = "auto", output
                         prompt=label or tier, fetched=r["dealectric_urls"])
         except Exception:  # noqa: BLE001
             pass
+    _rec("model-jobs", {"label": label, "tier": tier, "engine": out["_engine"], "model": out["_model"], "tried": tried,
+                        "job": str(job), "prompt": prompt, "error": out["is_error"], "result": res})
     return subprocess.CompletedProcess(cmd, 0 if not out["is_error"] else 1, stdout=json.dumps(out), stderr="")
 
 

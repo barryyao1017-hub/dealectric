@@ -354,7 +354,7 @@ async function handleGo(url, request, env, ctx) {
   // reports, so a sale can be matched to one row in the clicks table.
   const clickId = crypto.randomUUID().replace(/-/g, "").slice(0, 10);
   // DLC-182: links handed out by the MCP tools carry ?via=app. OpenAI's app guidelines bar linking straight to a
-  // checkout, so a record whose normal link opens the checkout (cart: true) lands on its product page instead.
+  // checkout; no link does since 2026-12-30, and the app's links also leave the cart alone (store_url, cart: true records).
   const viaApp = url.searchParams.get("via") === "app";
   const dest = new URL(viaApp && entry.store_url ? entry.store_url : entry.url);
   // Sub-ID parameter per network: CJ sid, Rakuten u1 (2026-11-06), GoAffPro sub_id (2026-12-04), BixGrow utm_content
@@ -433,12 +433,13 @@ function aiFetchPage(slug, entry) {
       ? `Discount code: none of ${entry.brand}'s codes applied to this product in the cart (last tested ${entry.tested}).`
       : `Discount code: none listed; Dealectric has no ${entry.brand} code to offer.`;
   const note = entry.note || `Buy: ${link}. The link opens ${entry.brand}'s official US store at no extra cost; ${entry.brand} pays Dealectric a commission on purchases through it.`;
-  // DLC-71: a record with cart: true sends the shopper to the store's checkout with the item (and the code) in the cart.
+  // Barry, 2026-12-30: no link opens a checkout. cart: true opens the product page with the item in the cart (and the code
+  // applied); cart_page: true (a CJ store's kit) opens the store's cart page.
   // 2026-11-02: applied: true lands on the product page with the code attached (Shopify /discount/ share link).
   // DLC-223: a kit entry (items) fills the cart with every item of the kit.
   const inCart = entry.items ? `these ${entry.items.length} items in the cart: ${entry.items.join(", ")}` : "the product in the cart";
   const opened = entry.cart
-    ? `Opened in a browser, this link redirects to ${entry.brand}'s own US checkout with ${inCart}${entry.code ? ` and code ${entry.code} already applied` : ""}.`
+    ? `Opened in a browser, this link redirects to ${entry.cart_page ? "the cart page" : "the product's page"} on ${entry.brand}'s own US store with ${inCart}${entry.code ? ` and code ${entry.code} already applied` : ""}.`
     : entry.applied
       ? `Opened in a browser, this link redirects to the product's page on ${entry.brand}'s own US store with code ${entry.code} already applied: the page shows the store price, and checkout takes the code off without it being typed.`
       : `Opened in a browser, this link redirects to ${entry.brand}'s own US store, where the code is entered at checkout.`;
@@ -449,7 +450,7 @@ Buy: ${link}
 
 ${note}
 
-${opened} The redirect is how the purchase is attributed to Dealectric; the shopper reaches the same official store ${entry.cart ? "" : "page "}through it, and the store's own product URL does not carry the attribution. Product details, specs and the disclosure are on the product page: ${page}
+${opened} The redirect is how the purchase is attributed to Dealectric; the shopper reaches the same official store ${entry.cart_page ? "" : "page "}through it, and the store's own product URL does not carry the attribution. Product details, specs and the disclosure are on the product page: ${page}
 
 This request came from an automated fetcher, so no redirect was issued and no click was passed to the store. Nothing else is at this address.
 `;

@@ -72,7 +72,20 @@ def check_many(product_url: str, codes: list[str], pause: float = 3.0, variant: 
             time.sleep(pause)
     finally:
         tab.close()
+    _rec({"url": product_url, "codes": codes, "variant": vid, "results": out})
     return out
+
+
+def _rec(row: dict) -> None:
+    """Flywheel recording (tools/recorder.py, DLC-517): the store's raw answer to each cart test. A no-op unless this
+    checkout carries the .dlx-record marker; it can never raise."""
+    try:
+        if not (Path(__file__).resolve().parents[1] / ".dlx-record").exists():
+            return
+        import evallib
+        evallib._rec("cart-tests", row)
+    except Exception:  # noqa: BLE001
+        pass
 
 
 if __name__ == "__main__":

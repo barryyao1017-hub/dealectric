@@ -70,6 +70,14 @@ items marked **(build)**; the rest are rules the daily store check, its audit an
 ## Links and disclosure
 - [ ] Our offers go through `/go/<slug>` (the build writes them from `slug` rows and tokens); Amazon records link
       `amazon.com/dp/<ASIN>?tag=dealectric-20` directly. Affiliate links carry `rel="sponsored nofollow"` (the build).
+- [ ] **No buy link opens a store's checkout** (Barry 2026-12-30: the shopper should see the product first). `/go/<slug>`
+      opens the product page with the product in the cart and our code applied wherever the network lets us (Awin
+      programs with `landing_params` in `src/links.json`, records with `cart_variant`); else the product page with the
+      code attached (`DISCOUNT_LINK_HOSTS`); else the plain product page. A kit link opens its first product's page with
+      every item in the cart (a CJ store's kit: the store's cart page). Never write a `/cart/<variant>:1` link, and never
+      write that a link "opens checkout": say "opens the product page with it in the cart and code X already applied", and
+      only when `landing()` in `src/build.py` says so. Check a link with `python3.12 tools/preapply.py <slug>`.
+      **(build: refuses a link that opens a checkout, and page text that says one does)**
 - [ ] A rival row's `url` is the maker's product page for the exact variant; `tools/storecheck/rowlinks.py` checks it daily.
 - [ ] The disclosure page and the Amazon Associates line appear wherever Amazon links do (the build).
 
