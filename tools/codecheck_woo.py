@@ -63,6 +63,12 @@ try:
     d = json.loads(t.eval(JS % (json.dumps(codes), json.dumps(WANT))))
 finally:
     t.close()
+try:   # flywheel recording (tools/recorder.py, DLC-517): the raw answer; a no-op without the .dlx-record marker
+    if (Path(__file__).resolve().parents[1] / ".dlx-record").exists():
+        import evallib
+        evallib._rec("cart-tests", {"url": url, "codes": codes, "variation": WANT, "woo": True, "result": d})
+except Exception:  # noqa: BLE001
+    pass
 if d.get("error"): print("  ERROR", d)
 else:
     c=d["cart"]; print("  item:", c["items"][0][:70].replace("&amp;","&"), "| subtotal", c["subtotal"], "| auto discount", c["auto_discount"], "| total", c["total"], "| variation", d["product"]["variation"])
