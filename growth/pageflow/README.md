@@ -111,7 +111,8 @@ drafts only. `--model opus` keeps every research call (maps, records, six angles
 rewrites) on Opus 5.6 high (since 12-22); without it the tools' own order applies (Fable, then Opus when Fable is out). Every run
 appends a line to `log.jsonl`; each batch writes `runs/<run>/report.md`.
 
-**Scheduled** (since 2026-11-29): the Claude scheduled task `dealectric-page-flow`, nightly at 23:00, separate from the
+**Scheduled** (since 2026-11-29): the Claude scheduled task `dealectric-page-flow-w` (named `dealectric-page-flow` until that
+original was folded into the worker version's prompt and deleted on 2026-12-30), nightly at 23:00, separate from the
 cart sweep and the daily update (Barry: its own task, so it can be questioned and improved by itself). It runs
 `run.py daily --publish --model opus --until 04:15` in a fresh worktree `pageflow-<date>`, supervises it, verifies the
 new pages and sends one push notification. The night hours keep its usage and its ChatGPT chats away from the day's

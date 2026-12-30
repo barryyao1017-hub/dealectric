@@ -27,6 +27,6 @@ before acting. In short:
 
 Tools: `python3.12 tools/upkeep/run.py [--brands A,B] [--slugs x,y] [--no-push] [--max-research N] [--max-pages N]` runs it all;
 `read.py`, `classify.py`, `apply.py`, `alts.py`, `pages.py` are its steps. The Claude scheduled task
-`dealectric-weekly-upkeep` ("Dealectric daily catalog upkeep") runs it every day at 10:00 (weekly until 11-29). It is the only stock read: never flip a
+`dealectric-weekly-upkeep` ("Dealectric daily catalog upkeep") ran it every day at 10:00 until 2026-11-29; since 2026-11-30 the daily store check calls this code instead, and that task was deleted on 2026-12-30. It is the only stock read: never flip a
 product's stock alone, because the rest of its pages would contradict it. Page edits
 left over (cap, failures) wait in `growth/stock/pending-pages.json`.

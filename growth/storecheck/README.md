@@ -12,8 +12,9 @@ what the answers mean**, retries what failed, retires codes, has every affected 
 
 ## The run
 
-The Claude scheduled task `dealectric-daily-store-check` (05:00 daily; prompt in
-`~/.claude/scheduled-tasks/dealectric-daily-store-check/SKILL.md`) works in a fresh worktree of origin/main and calls
+The Claude scheduled task `dealectric-daily-store-check-w` (05:00 daily; prompt in
+`~/.claude/scheduled-tasks/dealectric-daily-store-check-w/SKILL.md`, one file since 2026-12-30: part 1 the worker changes,
+part 2 the full routine, folded in from the deleted task `dealectric-daily-store-check`) works in a fresh worktree of origin/main and calls
 `tools/storecheck/run.py`:
 
 | Step | Who | What |
@@ -371,7 +372,9 @@ Cart calls and reads all run inside Agent Chrome tabs. Requests outside the brow
 ## Trial and the legacy jobs
 
 Paused 2026-11-30: `launchctl disable gui/501/com.jiayiyao.dealectric.codesweep` (and booted out), and the scheduled
-task `dealectric-weekly-upkeep` switched off. To go back: `launchctl enable gui/501/com.jiayiyao.dealectric.codesweep &&
-launchctl bootstrap gui/501 ~/Library/LaunchAgents/com.jiayiyao.dealectric.codesweep.plist`, switch the upkeep task on,
-and switch `dealectric-daily-store-check` off. Never run a legacy job and the store check on the same day. Gap mining,
+task `dealectric-weekly-upkeep` switched off. The upkeep task was deleted on 2026-12-30 (Barry, DLC-403), so there is no
+one-step way back any more: going back would mean `launchctl enable gui/501/com.jiayiyao.dealectric.codesweep &&
+launchctl bootstrap gui/501 ~/Library/LaunchAgents/com.jiayiyao.dealectric.codesweep.plist`, a new scheduled task for
+`tools/upkeep/run.py` (its old prompt is kept as a recovery copy in `~/.claude/scheduled-tasks/dealectric-weekly-upkeep/`),
+and switching `dealectric-daily-store-check-w` off. Never run a legacy job and the store check on the same day. Gap mining,
 which the sweep's shell script ran after it, is off with it (the page flow replaced it).

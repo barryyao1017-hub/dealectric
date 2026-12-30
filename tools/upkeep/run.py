@@ -3,7 +3,8 @@
 page that mentions a changed product, keep each sold-out or long-pre-order product's alternative right, rebuild,
 commit, deploy and check the links, and write the day's report for the daily update.
 
-Run every day (10:00) by the Claude scheduled task dealectric-weekly-upkeep ("Dealectric daily catalog upkeep"), in a fresh worktree of origin/main,
+Until 2026-11-29 run every day (10:00) by the Claude scheduled task dealectric-weekly-upkeep (deleted 2026-12-30; the daily
+store check, tools/storecheck/run.py, calls this code since 2026-11-30), in a fresh worktree of origin/main,
 after the daily code sweep. It is the only stock read. By hand:
     python3.12 tools/upkeep/run.py [--brands BLUETTI,OSCAL] [--slugs a,b] [--no-push] [--max-research 15]
                                    [--max-pages 60] [--tabs 3]

@@ -26,6 +26,9 @@ the link check and the Amazon price refresh.
 
 ## When and where it runs
 
+**Not scheduled any more:** the daily store check has done this work since 2026-11-30 and calls this code; the task
+below was switched off then and deleted on 2026-12-30 (Barry, DLC-403). What follows describes how it ran.
+
 Every day at 10:00, from the Claude scheduled task `dealectric-weekly-upkeep` (titled "Dealectric daily catalog upkeep"; the ID is from its weekly start) (Barry, 2026-11-27: visible in the app's
 Scheduled list, and a Claude session supervises the run; weekly until 11-29, daily since), after the daily cart sweep
 (launchd 06:37). It works in a
