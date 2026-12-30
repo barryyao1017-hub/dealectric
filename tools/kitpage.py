@@ -95,7 +95,8 @@ fit, return status "skip" with the reason.
 - The page's rows are the kit's items first (each its own row with the item's role in a column), then the alternatives
   the shopper would consider (other kits or the parts a rival recommends), so the table shows why this set works.
 - answer: names the kit's items and carries the one fact that makes the set work (the angle's finding). The renderer puts
-  the kit's single buy link, with what it costs through the link, under the H1; put {kit:<kit slug>} once in "after"
+  the kit's single buy link, with what it costs through the link, under the H1. That link opens the store's product page
+  with every item in the cart, never the checkout (Barry 12-30): never write that it "opens checkout"; put {kit:<kit slug>} once in "after"
   where the page explains the set ("The kit: ..." line).
 - "must": phrases from the answer that carry the kit and its deciding fact."""
     return base.replace("## Today", kit + "\n\n## Today", 1).replace(
@@ -123,6 +124,8 @@ tradeoff and the shopper can find their own row. Rules:
   optionally 1-3 rows for sets the shopper would otherwise assemble that we don't sell ({"brand", "model", "url",
   "cells"} with cells.price dated). Columns carry the tradeoff: who each kit is for and the deciding figures.
 - answer: names the best kit for most people and the one figure that decides between the kits, in the question's words.
+- A kit's link opens the store's product page (or its cart page) with every item in the cart, never the checkout (Barry
+  12-30): never write that it "opens checkout".
 - after: put {kit:<slug>} once for each kit where the page explains who should pick it.
 - "must": phrases from the answer carrying the best kit and the deciding figure.
 

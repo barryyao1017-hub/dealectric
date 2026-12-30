@@ -5,6 +5,7 @@
   "amazon": "Amazon Associates (store ID dealectric-20, since 2026-11-03): link = https://www.amazon.com/dp/<ASIN>?tag=dealectric-20, placed directly on the page (never through /go/: Program Policies disqualify purchases via a Redirecting Link). No price or stock on our pages (prices only from Amazon's feed). Required statement in every footer. 3 qualifying sales by 2027-05-02 or the account closes.",
   "awin_joined_unused": "Also joined on Awin 2026-11-03 but not linked yet: hansmaker (mid 118139; its store shows $8,999/$9,999 on machines resellers list at $2,199-2,999 and tags them Pre-Order, so no page until the prices make sense), Minoston (117721), OM Digital (129303). Awin's My Offers table never loaded in a background tab on 11-03; the brands' My Creative pages list no voucher creatives. 2026-11-06: hansmaker still parked (prices); Zendure marked unused (US store sold out, DLC-170). Yose Power (CJ) never linked (e-bike batteries, DLC-140). 2026-11-17: hansmaker still parked (store lists $9,999 on items with a $299 compare price); Engwe (65774) joined 11-13 but its Awin program tracks only the EU store engwe-bikes-eu.com, so it is left out as non-US. Also joined and not linked (2026-11-17 research): Coolzy (78638; US store coolzy.com/us had the Coolzy-Pro sold out with restock 'late 2026 or early 2027', only a bed tent and a hose in stock, and 74% 1-star on Trustpilot), NothingProjector (75408; the host Awin credits, nothingprojector.com, is the European store priced in euros, the US store is elsewhere).",
   "rakuten": "Rakuten Advertising (since 2026-11-06): link = https://click.linksynergy.com/deeplink?id=<publisher id>&mid=<advertiser mid>&murl=<urlencoded destination>&u1=<sub-ID>. Publisher id 5ip7Zy3Dkto (site 613226). Deep links made in Links -> Deep Links.",
+  "landing_params": "What Awin appends to a program's landing URL, with the click ID as Awin's own placeholder !!!awc!!! (Awin fills it anywhere in the destination; read 2026-12-30). With it, the program's cart_variant records and store kits open the product page with the cart filled and the code applied (build.py cart_ready, filled_cart_url): that link's first hop drops the query Awin adds, so the click ID is carried to the product page here. Read it with tools/preapply.py --params <program>; without it the link opens the plain product page. Awin only: CJ fills no placeholder.",
   "goaffpro": "GoAffPro (since 2026-12-04, Attack Shark): one portal per store (<store>.goaffpro.com). Link = <store product URL>?ref=<referral code>&sub_id=<sub-ID>; tracking is the store's own JS (no redirect host), so a plain HTTP request records nothing. Worker writes the sub-ID into sub_id.",
   "bixgrow": "BixGrow brand portal (Shopify app; 2026-12-08, Lumary at affiliate.lumarysmart.com). No click host: link = <any store URL>?bg_ref=<ref>; the store's BixGrow tracker sets bgaffilite_id=<ref> with a 30-day expiry and a bgclick_id. The Worker writes its sub-ID into utm_content (BixGrow does not report it back; it only keeps the slug/click visible in the store's analytics). Sales show in the portal only; nothing syncs them to D1.",
   "impact": "impact.com (partner account 7945788 'Dealectric (Agentify LLC)', since 2026-12-08: the appeal, ticket #937555, opened the Marketplace and the pre-qualified brands joined at once, DLC-424). Each brand has its own tracking base https://<brand tracking host>/c/7945788/<ad id>/<campaign id> (shown in Brands -> Active Contracts, column Tracking Link; the host is sjv.io / pxf.io or the brand's own vanity domain). Deep link: append ?subId1=<sub-ID>&u=<urlencoded destination>; Impact 301s to the destination with im_ref / irclickid (checked 2026-12-08 for all 11 with curl; a first visit hops through ojrq.net for its cookie sync). A u= host the brand does not allow falls back to its default landing page without the click id (JMGO: us.jmgo.com), so destinations must be on 'home'. The Worker writes its sub-ID into subId1. Sales: Partner API GET /Mediapartners/<AccountSID>/Actions (Basic auth SID:token), polled by the Worker cron once Worker secrets IMPACT_SID and IMPACT_TOKEN exist (the account had no API token on 12-08; creating one is Barry's: Settings -> API -> Create Access Token). Terms per brand from its contract (Brands -> Active Contracts -> Terms)."
@@ -245,6 +246,7 @@
  },
  "awin": {
   "bluetti_us": {
+   "landing_params": "source=aw&utm_source=Awin&utm_medium=affiliate&sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "BLUETTI US",
    "mid": "59271",
    "home": "https://www.bluettipower.com/",
@@ -256,6 +258,7 @@
    ]
   },
   "baseus_us": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&utm_source=ShareASale&utm_medium=Affiliate&utm_campaign=3120687_0&sscid=!!!awc!!!&awc=!!!awc!!!",
    "mid": "38962",
    "home": "https://www.baseus.com/",
    "rate": "8-15%",
@@ -266,6 +269,7 @@
    ]
   },
   "esr_us": {
+   "landing_params": "source=aw&utm_source=AWUS&utm_medium=affiliate&utm_campaign=3120687-Dealectric&sv1=affiliate&sv_campaign_id=3120687&awc=!!!awc!!!",
    "mid": "24915",
    "home": "https://www.esrgear.com/",
    "rate": "12-15%",
@@ -310,6 +314,7 @@
    ]
   },
   "fopo": {
+   "landing_params": "aw_affid=3120687&awc=!!!awc!!!",
    "name": "FOPOMonitor (US)",
    "mid": "42800",
    "home": "https://www.fopomonitor.com/",
@@ -447,6 +452,7 @@
    ]
   },
   "maono": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Maono",
    "mid": "83571",
    "home": "https://www.maono.com/",
@@ -466,6 +472,7 @@
    "note": "Joined on Awin (listed under Joined, 2026-11-06). Added 2026-11-06 (DLC-192). No active Awin voucher on 11-06."
   },
   "birdfy": {
+   "landing_params": "sscid=!!!awc!!!&source=aw&utm_source=awin&utm_medium=affiliate&utm_campaign=awin-3120687&awc=!!!awc!!!",
    "name": "Birdfy",
    "mid": "63888",
    "home": "https://www.birdfy.com/",
@@ -506,6 +513,7 @@
    ]
   },
   "redodo": {
+   "landing_params": "source=aw&sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Redodo",
    "mid": "97969",
    "home": "https://www.redodopower.com/",
@@ -514,6 +522,7 @@
    "note": "Joined on Awin (listed under Joined, 2026-11-06). Added 2026-11-06 (DLC-192). Active Awin vouchers 11-06: AW10 (Redodo Black Friday Sale 2026 Celebrate Black Frid; ends 11/4/2026 )"
   },
   "sungoldpower": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Sun Gold Power",
    "mid": "66184",
    "home": "https://sungoldpower.com/",
@@ -583,6 +592,7 @@
    ]
   },
   "arenti": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Arenti",
    "mid": "58779",
    "home": "https://arenti.com/",
@@ -602,6 +612,7 @@
    "note": "Joined on Awin (listed under Joined, 2026-11-06). Added 2026-11-06 (DLC-192). Active Awin vouchers 11-06: DEAL15 (15% Off (Sitewide) at kentfaith.co.uk 15% Off (Sit; ends 8/6/2025 1), KFDEAL15 (15% OFF Sitewide | K&F 15th Anniversary & Prime Da; ends 8/4/2025 8)"
   },
   "revopoint": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&utm_source=shareasale&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Revopoint",
    "mid": "73435",
    "home": "https://www.revopoint3d.com/",
@@ -633,6 +644,7 @@
    "note": "Joined on Awin (listed under Joined, 2026-11-06). Added 2026-11-06 (DLC-192). Active Awin vouchers 11-06: EASYSMX (12% off Discount code for EasySMX Gamers! Use code; ends 11/11/2025)"
   },
   "botslab": {
+   "landing_params": "source=aw&utm_source=awin&sv1=affiliate&sv_campaign_id=3120687&awc=!!!awc!!!",
    "name": "Botslab",
    "mid": "127059",
    "home": "https://www.botslab.com/",
@@ -656,6 +668,7 @@
    ]
   },
   "qidi": {
+   "landing_params": "source=aw&sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "QIDI Tech",
    "mid": "33397",
    "home": "https://us.qidi3d.com/",
@@ -678,6 +691,7 @@
    "note": "Bambu Lab US on Awin: applied 2026-11-03, approved 2026-12-11 by Hedy Zhang (hedy.zhang@bambulab.com) after our direct email (Awin welcome mail the same day). Rate not read (the profile lists different rates by product: printers, filaments, build plates); attribution 15 days (public merchant profile). Deep link checked 2026-12-12 in a background Agent Chrome tab (US exit): ued=us.store.bambulab.com/products/h2d lands on that product page with awc; the bare click lands on bambulab.com/en-us. Hedy, 12-11: no exclusive affiliate codes ('the price shown is the lowest available online'), so no code ask."
   },
   "wuben": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&source=aw&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Wuben",
    "mid": "92053",
    "home": "https://www.wubenlight.com/",
@@ -708,6 +722,7 @@
    "note": "Joined Nov 10. No Awin vouchers listed 11-10. Added 2026-11-10 (Barry: onboard the 10 new Awin brands)."
   },
   "gardepro": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "GardePro",
    "mid": "49085",
    "home": "https://gardepro.com/",
@@ -876,6 +891,7 @@
    "note": "Approved on application 2026-11-11 (DLC-260/265). Program terms list no discount-code partner type: publish no codes for Lectron. No active Awin offers on 2026-11-11."
   },
   "alorair": {
+   "landing_params": "source=aw&utm_source=awin&awc=!!!awc!!!",
    "name": "AlorAir",
    "mid": "124284",
    "home": "https://thedryair.com/",
@@ -955,6 +971,7 @@
    "note": "Approved 11-11..11-13; added 2026-11-14 (Barry: onboard all of them). No active Awin offers 11-14."
   },
   "vantrue": {
+   "landing_params": "source=aw&sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "Vantrue",
    "mid": "72617",
    "home": "https://www.vantrue.com/",
@@ -993,6 +1010,7 @@
    "note": "Approved 11-11..11-13; added 2026-11-14 (Barry: onboard all of them). Active Awin code 11-14: WIN10OFF (10% off sitewide, ends 12/30/2028)."
   },
   "autelenergy": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&utm_source=awin&utm_medium=affiliate&utm_campaign=3120687&awc=!!!awc!!!",
    "name": "Autel Energy",
    "mid": "72577",
    "home": "https://store.autelenergy.com/",
@@ -1001,6 +1019,7 @@
    "note": "Approved 11-12..11-17; added 2026-11-17 (Barry: onboard all new approvals). Home EV chargers (Autel MaxiCharger). Awin codes 11-17: BACK5 (5% off all EV chargers, to 12/31/2027), HELLO5 (5% off first order), 5SC4EWXKHRV1 (5% off orders over $100, to 12/31/2026); store auto-applies $80 off $1,000+ and $130 off $1,500+ to 12/31/2026. Not the Autelpilot (drones) program. From 2027-01-01 the commission is tiered per calendar month: 7% on sales 1-15, 10% on 16-30, 12% after 30 (Awin notice 2026-12-24). Code DEALECTRIC5 (5%, to 2027-12-31) is ours; attribution by tracked link only."
   },
   "himiway": {
+   "landing_params": "source=aw&sv1=affiliate&sv_campaign_id=3120687&utm_source=awin&utm_medium=affiliate&utm_campaign=3120687&awc=!!!awc!!!",
    "name": "Himiway",
    "mid": "128329",
    "home": "https://himiwaybike.com/",
@@ -1076,6 +1095,7 @@
    ]
   },
   "bougerv": {
+   "landing_params": "utm_source=aw&utm_medium=affiliate&utm_campaign=3120687&utm_content=Comparison+Engine&awc=!!!awc!!!",
    "name": "BougeRV",
    "mid": "52765",
    "home": "https://www.bougerv.com/",
@@ -1084,6 +1104,7 @@
    "note": "Joined on Awin 2026-11-20; added 2026-11-21 (Barry: onboard). Store www.bougerv.com (USD); Awin click sets _awc_52765 on the store (checked 11-21). Commission 6-15% per Awin commission manager; validation 50 days, avg payment 71 days. Active Awin vouchers 11-21: BVBF07 (7% site-wide, to 12-30), RVLIFE8 (8% solar panels, accessories and kits), BK08 (8% 200W ShadePower), ESAP08 (Arch Pro panels), HEAT10/HEAT269/coffeeday/ROVER333/wintercart (other lines)."
   },
   "litime": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&source=aw&awc=!!!awc!!!",
    "name": "LiTime (US)",
    "mid": "71451",
    "home": "https://www.litime.com/",
@@ -1092,6 +1113,7 @@
    "note": "Joined on Awin 2026-11-22 (US program 71451; applied 11-21, DLC-340); added 2026-11-25 (Barry: onboard new brands). The earlier approval 82429 is LiTime Canada (ca.litime.com, CAD) and is not used. Awin default link lands on www.litime.com with awc=71451 (checked 11-25). Shopify store, ships to the continental US only. Commission 5-6% (profile), 30-day cookie, 50-day auto validation, avg payment 71 days. Contact affiliates@litime.com / marketing.us@litime.com. Active Awin voucher 11-25: TOPKF10 (10% off, LiTime website store, to 2030-11-08); it stacks with the store's automatic Black Friday discounts (Nov 19-30), except on the 48V pack where it replaces the automatic 6% tier on $799+."
   },
   "longer": {
+   "landing_params": "source=aw&sv1=affiliate&sv_campaign_id=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "LONGER",
    "mid": "75738",
    "home": "https://www.longer.net/",
@@ -1104,6 +1126,7 @@
    ]
   },
   "feiyutech": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&source=shareasale&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "FeiyuTech",
    "mid": "77214",
    "home": "https://store.feiyu-tech.com/",
@@ -1115,6 +1138,7 @@
    ]
   },
   "enabot": {
+   "landing_params": "source=aw&sv1=affiliate&sv_campaign_id=3120687&awc=!!!awc!!!",
    "name": "Enabot US",
    "mid": "120221",
    "home": "https://store.enabot.com/",
@@ -1127,6 +1151,7 @@
    ]
   },
   "munbyn": {
+   "landing_params": "sv1=affiliate&sv_campaign_id=3120687&utm_source=affiliate&utm_medium=awin&utm_campaign=3120687&sscid=!!!awc!!!&awc=!!!awc!!!",
    "name": "MUNBYN",
    "mid": "93215",
    "home": "https://munbyn.com/",
@@ -1405,6 +1430,7 @@
    "note": "Joined on Awin 2026-12-01 (30-day cookie; commission not stated on the profile summary (rate left empty); contact wosports.marketing@gmail.com, Awin profile). Trail cameras, golf rangefinders and night vision, USD store. The Awin link lands on the store with awc kept (checked 2026-12-23). No products on our pages yet. Onboarded by the inbox routine 2026-12-23."
   },
   "euhomy": {
+   "landing_params": "source=aw&utm_source=awin&awc=!!!awc!!!",
    "name": "Euhomy",
    "mid": "123988",
    "home": "https://www.euhomy.com/",

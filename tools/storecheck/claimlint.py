@@ -100,11 +100,13 @@ def known_prices(p: dict, B) -> set[float]:
 
 
 def record_lint(prods: list[dict], days: int, today: dt.date) -> list[dict]:
-    """Typed kit-against-parts sums in a buyable record that rest on part prices older than `days` (blind audit 12-28:
-    50 kits compared themselves with November's part prices). Use the record's "parts" field instead."""
+    """Typed kit-against-parts sums in a record that rest on part prices older than `days` (blind audit 12-28: 50 kits
+    compared themselves with November's part prices). Use the record's "parts" field instead. Sold-out kits count too: their
+    pages stay up, and 24 BLUETTI Apex 300 kits kept a $1,499 station in their sums for a month after it went to $1,699
+    (Barry 2026-12-30). The build writes no comparison while a kit is sold out."""
     out = []
     for p in prods:
-        if p.get("in_stock") is False or p.get("track_only"):
+        if p.get("track_only"):
             continue
         for text in [p.get("summary") or "", *(p.get("caveats") or [])]:
             for sent in re.split(r"(?<=[.])\s+(?=[A-Z$])", text):

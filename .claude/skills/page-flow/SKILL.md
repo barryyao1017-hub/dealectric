@@ -26,6 +26,8 @@ checklist as a hand-written one, `growth/pages/CHECKLIST.md` (records for every 
 - **No page cap** (Barry 11-29): a run builds every queued line, best score first, in batches of six that are each
   published before the next starts. It stops by itself when the queue is empty, research is out of usage, ChatGPT gives
   no full-model answer for a batch, `--until` passes or a push fails; unfinished lines go back to the queue.
+- **Buy links open the product page, never the store's checkout** (Barry 2026-12-30): the checklist, "Links and
+  disclosure". The build refuses a link or a sentence that breaks it.
 - **Rival products** (a product of a brand we have no program with; Barry 12-07, cheapest-wins 12-08; details in `growth/pages/CHECKLIST.md`). Every page
   builder follows these, in this order:
   0. **Check `src/links.json` for the brand before treating a product as a rival** (Barry 12-08). A brand we

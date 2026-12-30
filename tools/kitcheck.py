@@ -7,8 +7,9 @@ Store kit (Shopify): in a background tab of the agent's Chrome (localhost:9222) 
 gets every item of the kit (/cart/add.js), then each of the brand's published codes in turn (/cart/update.js), and
 /cart.js is read: every variant must be in the cart and available, and the code that takes the most off wins. The
 result {date, pass, list, after, code, lines} is written for the build. --link then opens the real buy link (the
-network deep link with the cart permalink as its destination, as the Worker redirects) and reports whether it reached
-the checkout with every item, the code and the network's click ID (Awin awc / CJ cjevent): one test click.
+network deep link, as the Worker redirects) and reports whether it opened the store's product page (a CJ store: its cart
+page), never the checkout (Barry, 2026-12-30), with every item in the cart, the code applied and the network's click ID
+kept (tools/preapply.py): one test click.
 
 Amazon kit: opens the amazon.com Add-to-Cart link under the test tracking ID dealectrictest-20 (links.json
 amazon.us.test_tag, created 2026-11-11), so test visits stay out of dealectric-20's clicks, and reports whether Amazon
@@ -135,29 +136,10 @@ def store_kit_plain(k: dict, host: str, codes: list[str]) -> dict:
 
 
 def link_check(k: dict) -> bool:
-    url = B.links_map()[k["slug"]]["url"]
-    print(f"buy link: {url[:160]}")
-    t = C.Tab(url)
-    try:
-        href = ""
-        for _ in range(30):
-            time.sleep(2)
-            href = t.eval("location.href") or ""
-            if "/checkouts/" in href:
-                time.sleep(6)
-                break
-        href = t.eval("location.href") or ""
-        txt = t.eval("document.body.innerText") or ""
-        ck = (t.eval("document.cookie") or "").lower()
-    finally:
-        t.close()
-    tt = B.kit_test(k) or {}
-    # the store's own line titles from the cart test (first 3 words; checkout pages shorten variant suffixes)
-    names_ok = all(" ".join(l["title"].split()[:3]).lower() in txt.lower() for l in tt.get("lines", []))
-    code_ok = not tt.get("code") or tt["code"] in txt
-    click = any(x in href.lower() or x in ck for x in ("awc=", "cjevent", "ranmid", "ransiteid"))
-    print(f"checkout: {'/checkouts/' in href} ({href.split('?')[0]}); every item named: {names_ok}; code shown: {code_ok}; click ID: {click}")
-    return "/checkouts/" in href and code_ok and click
+    import preapply
+    _, verdict, notes = preapply.job(k["slug"])
+    print(f"buy link: {verdict}: {'; '.join(notes)}")
+    return verdict == "OK"
 
 
 def test_tagged(url: str) -> str:

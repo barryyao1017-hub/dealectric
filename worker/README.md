@@ -112,8 +112,8 @@ GitHub Pages unchanged (since 2026-10-28 the Worker is routed for `dealectric.co
   with no redeploy. ALLPOWERS, Aurzen, Lofree and Creality get a plain store link and no code (CJ "software" terms,
   DLC-183); Amazon rows get an untagged link and the dated research price. Cloudflare blocks the `Python-urllib` user
   agent with 403, so test scripts must send their own. Amazon records are left out. Buy links carry `?via=app`,
-  and `/go/<slug>?via=app` on a checkout record (`cart: true`) lands on the product page through `store_url`, because
-  OpenAI's app rules bar linking straight to a checkout. Each tool call writes a row to D1 `mcp_calls` (tool, args
+  and `/go/<slug>?via=app` on a record whose link fills the cart (`cart: true`) opens the plain product page through
+  `store_url` (OpenAI's app rules bar linking straight to a checkout; no `/go/` link does since 2026-12-30). Each tool call writes a row to D1 `mcp_calls` (tool, args
   minus recommend's free-text `situation`, result count, client name, user agent, country; no IP). `/.well-known/openai-apps-challenge` serves the Worker secret
   `OPENAI_APPS_CHALLENGE` once it is set (OpenAI's domain check at submission).
   Test locally: `python3 -m http.server 8799 --directory ../docs` and

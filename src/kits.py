@@ -1,8 +1,9 @@
 """Kits (DLC-223, Barry 2026-11-10): researched bundles behind one buy link that opens a filled cart.
 
 A kit is a set of products from src/products.py that are bought together for one need and sold through ONE cart:
-- one brand's own Shopify store (network cj / awin / rakuten): /go/<kit slug> opens the store's checkout with every
-  item in the cart (Shopify cart permalink /cart/<variant>:<qty>,...) and, when it passed the cart test, the code applied;
+- one brand's own Shopify store (network cj / awin / rakuten): /go/<kit slug> opens the first item's product page with every
+  item in the cart and, when it passed the cart test, the code applied (build.py kit_cart_url); a CJ store's kit opens the
+  store's cart page instead. Never the checkout (Barry, 2026-12-30);
 - or Amazon (every item `program: "amazon:us"`, any brand): one amazon.com Add-to-Cart link with our tag that puts every
   item in the shopper's Amazon cart after one confirmation click (no /go/ hop: Amazon pays nothing through a redirect).
 A link that opens two stores' affiliate links from one click is a forced click (CJ, Awin, Rakuten rules), so a kit never
