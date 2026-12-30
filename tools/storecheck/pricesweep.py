@@ -35,8 +35,18 @@ def moved(then: list, now) -> bool:
     return isinstance(now, list) and (abs(now[1] - then[0]) > 0.02 or bool(now[3]) != bool(then[2]))
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def main() -> int:
     import codesweep as C
+    sweep_id = time.strftime("%Y-%m-%dT%H:%M:%S")   # one id per sweep: a run can sweep more than once
     day = opt("--day") or sorted((ROOT / "growth" / "stock").glob("2*/reads.jsonl"))[-1].parent.name
     folder = ROOT / "growth" / "stock" / day
     last = {}
@@ -78,8 +88,12 @@ def main() -> int:
                 if d and "variant=" not in r["url"] and d[0] != r["variant"] and abs(d[1] - r["v_price"]) > 0.02:
                     print(f"OPTION {r['slug']}: the link names no variant and opens a ${d[1]} option, not the ${r['v_price']} one; "
                           f"add ?variant={r['variant']}", flush=True)   # blind audit 12-28: ten links opened another version
+                    _rec("sweep-options", {"sweep": sweep_id, "slug": r["slug"], "opens": d, "record_variant": r["variant"], "record_price": r["v_price"]})
                 v = next((x for x in v if x[0] == r["variant"]), "gone") if isinstance(v, list) else v
                 rows.append({"slug": r["slug"], "then": [r["v_price"], r.get("v_compare"), r["v_avail"]], "now": v})
+                # recording: saved as read. sweep.jsonl below is written once at the end and overwritten by the next sweep,
+                # and the 12-28 run's file never reached main though it moved 85 facts
+                _rec("sweep", {"sweep": sweep_id, "host": host, **rows[-1]})
         except Exception as e:   # noqa: BLE001 - one store's failure must not stop the others
             print(f"  store {host}: {str(e)[:100]}", flush=True)
         finally:

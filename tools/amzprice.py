@@ -81,6 +81,14 @@ def parse_price(t: str | None) -> float | None:
     return v if v > 0 else None
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
 def read_one(tab, asin: str) -> dict:
     tab.call("Page.navigate", url=f"https://www.amazon.com/dp/{asin}")
     end = time.monotonic() + LOAD_WAIT_S
@@ -118,6 +126,7 @@ def main(argv: list[str]) -> int:
                     pass
                 tab = codesweep.Tab("about:blank")
                 r = {}
+            _rec("amazon-reads", {"asin": a, **r})
             if r.get("captcha"):
                 blocked += 1
             price = parse_price(r.get("price"))
