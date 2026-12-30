@@ -321,7 +321,7 @@ DISCOUNT_LINK_HOSTS = {"iniushop.com",  # checked 2026-12-28 (inbox run) in the 
                        # too, and the in-stock records are each page's first variant (check the F1800 200 W kit when it is back).
                        "us.fossibot.com",
                        # checked 2026-12-30 (inbox run, Agent Chrome): www.gkutech.com with C600VIP45 and ipowerqueen.com with PQ6%
-                       # through Impact (click ID kept, cookie set), www.arzopa.com with AZPHOT (GoAffPro ref kept, cookie set).
+                       # through Impact (click ID kept, cookie set), www.arzopa.com with AZPHOT (awc kept, cookie set).
                        # ipowerqueen.com drops ?variant=: its records are each page's first variant, the 1-pack.
                        "www.gkutech.com", "ipowerqueen.com", "www.arzopa.com", "arzopa.com"}
 
