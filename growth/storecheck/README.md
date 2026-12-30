@@ -28,7 +28,7 @@ Recording (since 2026-12-31, DLC-517): the run saves what it saw before each dec
 | `settle` | script, then agent review | Reads become record changes (`tools/upkeep` classify + apply); cart answers are recorded (`codes.py`, never retiring a code); alternatives researched; every product whose facts changed is listed. The agent checks the flagged items (a price move of 30%+, a moved or delisted listing) before going on. Any stock or shipping fact the agent writes beyond the status (dispatch or delivery time, a variant or bundle part out of stock, regions, parcels) goes in the record's dated `ship_notes`, which product pages show at the top beside the price, never in `caveats` (Barry 12-20). |
 | `retire BRAND CODE --reason` | agent | The decommission. The products that showed the code join the page reread. |
 | `seasonal`, `seasonal-apply` | script, then agent | The brands' sale events (Barry 12-16, growth/seasonal/README.md): CJ and Awin promotions plus the `store_sale` banners the agent readers saw, filed by shopping event. The agent works the CHECK flags and the NEW CODES list, then `seasonal-apply` writes `src/seasonal.json`; the build turns the phases into dated sale lines and the page flow into event pages. |
-| `pages` | script (one model call per page) + agent review | Whole-page reread of every page naming a product whose stock, ship date, price, alternative **or code** changed. The agent then greps for any retired code still named in hand-written text. |
+| `pages` | script (one model call per page) + agent review | Whole-page reread of every page naming a product whose stock, ship date, price, alternative **or code** changed. Since 12-30 (Barry, DLC-521) each reread of a comparison page checks **every** product on it against today's records, and the 30 pages checked longest ago are added (`tools/upkeep/fullcheck.py`; "Whole-page checks" below). The agent then greps for any retired code still named in hand-written text. |
 | `lint` | script, then agent | Builds, then `tools/storecheck/claimlint.py` lists every sentence on today's pages that contradicts the records (see Mistake patterns). The agent fixes each flag in `src/` or confirms it, and runs `lint` again until only confirmed flags remain. |
 | `publish` | script | One build, commit, push (rebase and rebuild if main moved), Worker deploy when the link map changed, IndexNow, /go/ check, report. Since 12-30 (DLC-515): it stops with exit 1 before any push when the day's commit did not land; the Worker deploy is tried twice and a failure exits 2 after the pages are live and leaves a marker (`python3.12 tools/deploypending.py status`) that every later publish, the page flow's too, retries. The deploy is marked as owed before the push that changes the link map, so a run that stops between the two leaves it owed; the rebuild commit after a rebase is checked like the first one. |
 | code tracker | script, then agent | After a published run: `tools/codetracker.py` rebuilds the code rows (state, end date, last check, orders by code) and the agent uploads them to the Dealectric Code Tracker dashboard (`growth/codes/tracker/README.md`). It reads only, and a failure here never fails the run. |
@@ -277,6 +277,7 @@ scheduled task's SKILL.md) before the next run.**
 | 103 | 12-28 (blind audit): a multi-option product's link named no variant, so the store opened a cheaper or different version (Kiwibit Beako Pro, BougeRV CRX3, TRAIL 300 DC kit, QIDI Q2 and Plus5 Combo, MetroY; ten links). | `pricesweep.py` prints an OPTION line with the variant to add. |
 | 104 | 12-28 (blind audit): the deals hubs' "no code applies" rows showed the page price although the store takes money off in the cart by itself (ALLWEI 8%, Renogy, EcoFlow); test records whose subtotal already had the code off read as a second price. | `no_code_cell()` and the subtotal correction beside COUPONS in build.py. |
 | 105 | 12-28 (blind audit): stores the price sweep cannot read (ankersolix.com) kept their sale prices after the sale ended Dec 28. | After a sale's end date, reread that brand's records with `upkeep/read.py` in the same run; the sweep's list of stores it could not answer is the to-do list. |
+| 106 | 12-30 (Barry's question on a kit price): the Apex 300's old $1,499 stood on 12 comparison pages and in 24 kit records a month after it went to $1,699, with sums and a "not recommended" resting on it. Rereads only corrected the day's changed products, and the kit-against-parts lint skipped sold-out kits. | Whole-page checks on every reread plus 30 rolling pages (`tools/upkeep/fullcheck.py`); claimlint `oldparts` covers sold-out kits. |
 
 ## Rival records (`track_only`, DLC-429, since 2026-12-07)
 
@@ -370,6 +371,28 @@ Cart calls and reads all run inside Agent Chrome tabs. Requests outside the brow
 - No answer at all for 3 days running: listed for the agent to find out why (that is how DLC-392 would have surfaced).
 - **Code ask**: only when a code issued to Dealectric alone (`exclusive`) stops before its agreed end date. The agent
   drafts the email for Barry and never sends it. A code that ended on its date is left alone.
+
+## Whole-page checks (Barry, 2026-12-30, DLC-520/521)
+
+- **Why:** a reread was told what changed that day and to leave other products alone, so an old price survived every
+  reread. The BLUETTI Apex 300 stayed at $1,499 for a month on a page reread 11 times.
+- **What the model gets on top of the day's changes:** a fact sheet (price, price with our code, stock, ship note, earlier
+  prices) for every product on the page, and the figures on the page that match an old price of one of them. Old prices
+  come from the git history of `src/products.py`.
+- **What the script refuses:** an edit that only re-dates or rewords; a code-test date the page did not have; a new dollar
+  figure that is not on the page, in the records or the result of a sum that holds. After one retry a page with a refused
+  figure is held whole ("FAILED ... held whole"), because half a correction makes a page contradict itself.
+- **Memory:** `growth/stock/fullcheck.json` keeps each page's last check and the figures two checks on different days called
+  right; a figure comes up again when its sentence or the product's price changes.
+- **Report:** the "Whole-page checks" line under "Pages" in REPORT.md: pages, corrections, held pages, pages never checked.
+- **Off:** `run.py pages --no-full`, or a file `growth/stock/FULLCHECK_OFF`. `--rolling N` changes the 30. If the check cannot
+  load, the run does plain rereads and says so.
+- **Not covered:** products with no record, and a record that is itself wrong (it trusts the records, so a misread price
+  spreads to every page that names the product).
+- **Trial (12-30):** 50 pages, 78 edits read by hand, none false; 35 of 38 known errors fixed.
+- **First run (12-30, by hand, 49 pages):** every edit read and the large price moves checked at the stores. Three faults, each now a
+  rule in the prompt: an older record overwrote a figure the page had read later (EcoFlow DELTA 3 Max); a store's "6–8 weeks" became
+  a worked-out date (Anker S2000); an automatic cart discount that had ended became the price (Nature's Generator L6000, LENZ).
 
 ## Trial and the legacy jobs
 
