@@ -565,6 +565,8 @@ def status_text(d: Day) -> str:
     pg = d.state.get("pages")
     if pg:
         L.append(f"Pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg.get('deferred', 0)} over the cap, {len(pg.get('carry', []))} waiting.")
+        if pg.get("full"):
+            L.append(full_line(pg["full"]))
     return "\n".join(L)
 
 
@@ -768,6 +770,15 @@ def cmd_retire(argv: list[str]) -> int:
 
 # ---------------------------------------------------------------- pages
 
+def full_line(f: dict) -> str:
+    """The report's one line on the whole-page checks (DLC-521)."""
+    if f.get("error"):
+        return "WARNING: " + f["error"]
+    return (f"Whole-page checks: {f['pages']} pages ({f['rolling']} of them the longest unchecked), {f['edits']} corrections, {len(f['held'])} held"
+            + (f" ({', '.join(f['held'][:5])})" if f["held"] else "") + f"; {f['never_checked']} pages never checked yet"
+            + (f", oldest check {f['oldest']}" if f["oldest"] else "") + ".")
+
+
 def cmd_pages(argv: list[str]) -> int:
     d = Day()
     _snap("pages", d)
@@ -790,7 +801,11 @@ def cmd_pages(argv: list[str]) -> int:
         # about 2 minutes a page per worker (12-06: 48 pages in 33 min on 3 workers)
         # Barry 12-12: with the worker on (DLX_WORKER=1, rereads on Codex Sol) there is no cap.
         cap = int(opt(argv, "--max-pages") or (100000 if AR.W.on() else 600))
-        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10), today=d.day)
+        # Barry 12-30 (DLC-521): each reread checks the whole page against today's records, and the 30 pages checked longest
+        # ago are added (tools/upkeep/fullcheck.py). Off: --no-full, or a file growth/stock/FULLCHECK_OFF.
+        full = "--no-full" not in argv and not (ROOT / "growth" / "stock" / "FULLCHECK_OFF").exists()
+        pg = U.G.run(changed, index, carry=carry, max_pages=cap, workers=int(opt(argv, "--workers") or 10), today=d.day,
+                     full=full, rolling=int(opt(argv, "--rolling") or 30) if full else 0)
     else:
         pg = U.G.run(changed, index, carry=carry, max_pages=0, today=d.day)
         pg["failed"].append({"page": "-", "source": "-", "why": "claude CLI not logged in; every page waits for the next run"})
@@ -803,6 +818,8 @@ def cmd_pages(argv: list[str]) -> int:
         m = sh([sys.executable, "src/facts.py", "mark", *sorted(changed)])
         log((m.stdout or m.stderr).strip()[-200:])
     log(f"pages: {len(pg['pages'])} edited, {len(pg['failed'])} failed, {pg['deferred']} over the cap, {len(pg['carry'])} carried to the next run")
+    if pg.get("full"):
+        log(full_line(pg["full"]))
     for x in pg["failed"]:
         print(f"  FAILED {x['page']}: {x['why']}")
     return 0
