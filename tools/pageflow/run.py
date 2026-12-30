@@ -100,6 +100,7 @@ def publish_main(timeout: int = 3600) -> tuple[subprocess.CompletedProcess, str]
         if intent:
             DP.withdraw()
         return r, ""
+    _snap("after-publish")   # publish.sh merged main into this run: the queue, orders and ledger may have moved
     worker = ""
     if sh("git", "rev-parse", "HEAD:worker/src/links-map.json").stdout.strip() != before or DP.pending():
         ok, detail = DP.deploy("page flow")   # two tries; a failure stays owed for the next publish
@@ -147,6 +148,7 @@ def sense(n_clusters: int, only: str | None, chats: bool = True) -> dict:
     import ask
     out = {"refreshed": [], "errors": []}
     led = L.build()
+    _snap("sense")   # the ledger the map and line choices below are made on; later builds overwrite it
     say(f"ledger: {len(led['pages'])} pages" + ("" if led["d1"] else f" (D1 not read: {led['errors']})"))
     try:   # the learning loop's orders (orders.py): new clusters and reworks first, then the ordered clusters' maps below
         out["orders"] = {"clusters_added": O.apply_clusters(), "reworks_queued": O.queue_reworks(), "searches_queued": O.queue_searches(), "mapped": []}
@@ -433,6 +435,34 @@ def next_run(date: str) -> str:
     return f"{date}-pf-{n:02d}"
 
 
+def _rec(kind: str, row, name=None) -> None:
+    """Flywheel recording (tools/rec.py, DLC-517): save what this run saw. A no-op without the .dlx-record marker."""
+    try:
+        _t = str(Path(__file__).resolve().parents[2] / "tools")
+        if _t not in sys.path:
+            sys.path.append(_t)
+        import rec
+        rec.rec(kind, row, name)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _snap(tag: str) -> None:
+    """Flywheel recording: the state this run is about to decide on (queue, orders, ledger, clusters, the retire plan),
+    each copied, since every later build and publish overwrites them. A no-op without the .dlx-record marker."""
+    try:
+        import rec
+        if not rec.on():
+            return
+        head = subprocess.run(["git", "rev-parse", "HEAD", "origin/main"], cwd=ROOT, capture_output=True, text=True).stdout.split()
+        _rec("state", {"tag": tag, "head": head[:1], "origin_main": head[1:2], "autopublish": (C.DATA / "AUTOPUBLISH").exists(),
+                       "retire_on": (C.DATA / "RETIRE_ON").exists()})
+        rec.snap(tag, [], keep=[C.QUEUE, C.DATA / "orders.json", C.LEDGER, C.DATA / "clusters.json", C.DATA / "retire.json",
+                                ROOT / "growth" / "stock" / "pending-pages.json"])
+    except Exception:  # noqa: BLE001
+        pass
+
+
 def store_check_published(date: str) -> str | None:
     """Barry 12-06: the page flow runs only on a day the daily store check finished and published, since pages are
     built from the product records it refreshes. Returns None when it did, else why not."""
@@ -440,6 +470,9 @@ def store_check_published(date: str) -> str | None:
     # the publish step's own commit; its state.json "published" stamp is written after the push and never reaches main
     r = subprocess.run(["git", "log", "-1", "--format=%h %ci", "--fixed-strings", f"--grep=store check: daily run {date}", "origin/main"],
                        cwd=ROOT, capture_output=True, text=True)
+    # recording: the gate's own reading of main; until now it was only printed, and a refusal left no record at all
+    _rec("gate", {"date": date, "matched": r.stdout.strip() or None, "skip_env": os.environ.get("DLX_PF_SKIP_GATE_ONCE"),
+                  "origin_main": subprocess.run(["git", "rev-parse", "origin/main"], cwd=ROOT, capture_output=True, text=True).stdout.strip()})
     if r.stdout.strip():
         return None
     return f"no \"store check: daily run {date}\" commit on main (it failed, is still running, or did not run)"
@@ -744,6 +777,7 @@ def daily(cluster: str | None, publish: bool, n_clusters: int, chats: bool, batc
     if lock is None:
         say("another routine run holds the lock: nothing started")
         return 3
+    _snap("start")   # before P.release() and the orders intake below change the queue
     start, date = _dt.datetime.now(), C.today()
     stop_at = deadline(until, start)
     mark = Path(tempfile.gettempdir()) / f"pageflow-usage-{os.getpid()}"
