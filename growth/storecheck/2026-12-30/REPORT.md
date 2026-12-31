@@ -95,7 +95,7 @@ Row links: row links: weekly, next on Monday (worker routine)
 ## Settled
 
 Record changes: 3. Codes: 2 strike candidates, 6 pairs newly refused, 0 pairs excluded, 0 codes with a partial answer, 0 codes silent for 3+ days. Products with changed facts for the page reread: 325.
-Publish build (changes made outside this run, queued for the next page step): facts: 1 products changed since the last build; their pages joined the reread queue (4 new queue entries): snapmaker-u1-amazon
+Publish build (changes made outside this run, queued for the next page step): facts: nothing queued
   - CANDIDATE ESR DEALECTRIC18: refused on all 11 products, strike 1, last passed 2026-12-29, EXCLUSIVE, agreed end 2026-12-31
   - CANDIDATE UGREEN ULX860: refused on all 1 products, strike 2, last passed 2026-12-27, ends not dated
   - CHECK oupes-mega-1: IDENTITY Amazon opened another listing: B0HV3ZS37K (OUPES Mega 2 V2 Lite Portable Power Station 2048Wh (Solar panels optional)), not B0DG8JQNS4. Nothing was recorded from this read. If it is another product, mark the record sold out with tools/setfact.py and set amz_redirect on it to what the listing opens now ("the Elite 30 mini station alone (B0HMJ527CS, $249.99, sold by Bluetti), with no solar panel"), so its page says that once instead of "unavailable" + "sold out" + "no new unit" (pattern 52); if it is ours, add amz_title_ok
