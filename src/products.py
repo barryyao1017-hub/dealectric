@@ -19938,6 +19938,24 @@ PRODUCTS = [
  "ship_notes": ["In stock at DDPAI's store on 2026-12-31", "DDPAI's shipping page: orders ship within 24-48 hours on business days, 7-15 business days for delivery, free from $100 (read 2026-12-31)"],
  "caveats": ['The rear camera records 1080p, a step below the 4K front', 'The kit connects at the fuse box, and DDPAI recommends professional installation', 'Remote viewing over 4G needs a different variant']},
 
+{"slug": 'gku-type-c-acc-multi-size-hardwire-kit',
+ "brand": 'GKU',
+ "program": 'impact:gkutech',
+ "asin": None,
+ "category": 'dash-cam',
+ "name": 'GKU ACC Multi-Size Hardwire Kit, USB-C, with four types of fuse tap',
+ "model": 'ACC Multi-Size Hardwire Kit (Type-C)',
+ "url": 'https://gkutech.com/products/gku-type-c-dash-cam-hardwire-kit',
+ "price": 33.99,
+ "verified": '2026-12-31',
+ "specs": [('Red wire', 'ACC (GKU)'), ('Yellow wire', 'BATT, constant power (GKU)'), ('Black wire', 'GND, any metal part of the vehicle (GKU)'), ('Fuse taps', 'Two each of low-profile mini, mini, ATO and micro2'), ('Output', '5 V, 2.5 A from 12-24 V'), ('Low-voltage cutoff', '11.8 V (±0.2)'), ('Fits', 'GKU D200, D600, D600Pro, D600ProMax, D700, D900, D1000 and E200')],
+ "warranty": '1 year on the hardwire kit (GKU product page)',
+ "returns": 'Unopened products only, with authorization from GKU first (GKU refund policy)',
+ "summary": "GKU's USB-C hardwire kit with eight fuse taps in four sizes. Red goes to ACC and yellow to the battery feed.",
+ "fit": "Owners of a GKU camera on the kit's list who want fuse taps for most fuse boxes in the box.",
+ "ship_notes": ["In stock at GKU's store on 2026-12-31."],
+ "caveats": ["GKU says it is not compatible with other brands' devices.", 'GKU strongly recommends professional installation.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
