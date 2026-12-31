@@ -18924,6 +18924,24 @@ PRODUCTS = [
  "ship_notes": ["Sold out at EcoFlow's US store on 2026-12-30."],
  "caveats": ['The 445 W figure needs light on the back of the panel. Compare it with one-sided panels at 400 W.']},
 
+{"slug": 'renogy-400w-n-type-portable-solar-panel-blanket',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "asin": None,
+ "category": 'solar-panel',
+ "name": 'Renogy 400W N-Type Portable Solar Panel Blanket',
+ "model": '400W N-Type Blanket',
+ "url": 'https://www.renogy.com/products/renogy-400w-solar-panel-blanket',
+ "price": 469.99,
+ "verified": '2026-12-30',
+ "specs": [('Rated power', '400 W'), ('Open-circuit voltage (Voc)', '39.2 V (thisWATT)'), ('Short-circuit current (Isc)', '13.1 A (thisWATT)'), ('Working voltage / current', '33.6 V / 11.9 A (thisWATT)'), ('Weight', "16.09 lb (thisWATT, from Renogy's manual)"), ('Folded size', '16.54 × 15.83 × 4.13 in'), ('Connector', 'MC4; station charging cable sold separately')],
+ "warranty": "2 years (the '2-Year Warranty' badge on Renogy's product page)",
+ "returns": '30 days; items must be unused in the original packaging with an RMA number; 10% restocking fee on change-of-mind returns',
+ "summary": 'A folding 400 W solar blanket at 16.09 lb, the lightest 400 W panel in this comparison.',
+ "fit": 'Shoppers who carry the panel and can lay it flat or hang it.',
+ "ship_notes": ["The 400 W version was out of stock on 2026-12-30; Renogy's store says restocking in early January."],
+ "caveats": ['Renogy describes ground, vehicle and hanging use; thisWATT points buyers who want a freestanding panel to a kickstand model.', 'The manual asks for a station that accepts more than 13.1 A and at least 400 W of solar input (thisWATT).']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
