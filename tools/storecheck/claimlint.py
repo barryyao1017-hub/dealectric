@@ -165,7 +165,7 @@ def lint(pages: list[str], days: int = 14) -> list[dict]:
                     out.append({"page": page, "kind": "stock", "product": p["slug"], "says": sent[:300], "record": "in stock"})
                 if INSTOCK.search(sent) and not ins and not SOLD.search(sent) and not aside:
                     out.append({"page": page, "kind": "stock", "product": p["slug"], "says": sent[:300], "record": "sold out"})
-                if PRE.search(sent) and (lead or (ins and not pre)) and not re.search(r"no longer|not a pre-?order|ended", sent, re.I):
+                if PRE.search(sent) and not pre and (lead or ins) and not re.search(r"no longer|not a pre-?order|ended", sent, re.I):
                     out.append({"page": page, "kind": "preorder", "product": p["slug"], "says": sent[:300],
                                 "record": f"not a pre-order: {lead}" if lead else "in stock, not a pre-order"})
                 # prices: only undated ones, or ones dated on or after the record's last read (older dated

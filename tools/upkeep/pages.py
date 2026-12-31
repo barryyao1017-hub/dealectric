@@ -158,6 +158,9 @@ PAIR_KEYS = {"instead", "newer", "sold_out_alt"}   # (slug, text): the text may 
 ALT_PROSE = {"note", "reason"}
 
 
+MANAGED = re.compile(r"""["']Checked 20\d\d-\d\d-\d\d on [^:]{2,60}: """)
+
+
 def _record(text: str) -> dict | None:
     """The record dict literal that `text` starts with (a src/products.py entry span), or None if it does not parse."""
     try:
@@ -382,6 +385,8 @@ def run(changed: dict, index: dict, workers: int = 3, carry: list | None = None,
                 continue
             nxt = seg.replace(e["old"], e["new"], 1)
             why = _fact_change(_record(seg), _record(nxt)) if source == "src/products.py" else None
+            if not why and source == "src/products.py" and MANAGED.findall(seg) != MANAGED.findall(nxt):
+                why = "the managed Checked line"   # 12-31: eleven records lost it to a rewrite; settle and setfact own it
             if why:
                 bad.append(f"fact field ({why}): " + e["old"][:70])   # the page step edits prose only (PROSE_KEYS)
                 continue

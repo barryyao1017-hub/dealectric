@@ -91,6 +91,20 @@ def main(argv: list[str]) -> int:
         if not changes:
             print(f"{slug}: the record already says that; nothing changed")
             return 0
+        # 12-31: the store check's managed line "Checked <date> on <store>: sold out." stood under a record just set to
+        # pre-order, and a cart total measured at the old price stayed on after a price change; both contradicted the page
+        fresh = {**p, **{k: v for k, v in (("in_stock", None if opt(argv, "--stock") == "in" else False),) if opt(argv, "--stock")}}
+        if opt(argv, "--preorder"):
+            fresh["preorder"] = None if opt(argv, "--preorder") == "none" else opt(argv, "--preorder")
+        if opt(argv, "--stock") or opt(argv, "--preorder"):
+            body = ("sold out." if fresh.get("in_stock") is False else
+                    f"pre-order; the page says ships {fresh['preorder']}." if fresh.get("preorder") else
+                    "ships now (no pre-order label or ship date on the page).")
+            line = f"Checked {today} on {U.A.store_name(p)}: {body}"
+            new = U.A.MANAGED_LIT.sub(lambda m: (", " if m.group(0).startswith(",") else "") + repr(line), new, count=1)
+        if opt(argv, "--price") and (p.get("deal") or {}).get("auto_total") and any(c.startswith("price:") for c in changes):
+            new = U.A.DEAL.sub("", new, count=1)
+            changes.append(f"automatic cart discount removed (${p['deal']['auto_total']} was measured at the old price)")
         new = re.sub(r'"verified": [\'"][\d-]+[\'"]', f'"verified": {today!r}', new, count=1)
         U.A.PRODUCTS_PY.write_text(txt[:a] + new + txt[b:])
         changes = [f"{c} ({why})" for c in changes]
