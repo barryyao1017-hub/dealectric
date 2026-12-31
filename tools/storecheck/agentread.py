@@ -251,6 +251,8 @@ def to_status(r: dict) -> dict:
     ev = str(r.get("evidence") or "")[:600]
     if ident != "match":
         why = f"{ident}: {r.get('identity_note') or r.get('page_product') or ''}".strip()
+        if ident in ("blocked", "unclear"):   # 12-30: a page that did not load says nothing about the product; settle keeps the script's answer
+            return {"status": "unknown", "evidence": ev or why, "how": "haiku-agent"}
         return {"status": "unknown", "evidence": ev or why, "how": "haiku-agent", "store_identity": why[:300]}
     st = STATUS.get(r.get("availability"), "unknown")
     usd = r.get("usd_us_store") is not False
