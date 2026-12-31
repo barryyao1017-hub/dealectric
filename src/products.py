@@ -19849,6 +19849,24 @@ PRODUCTS = [
  "ship_notes": ["In stock at ACOPOWER's store on 2026-12-31"],
  "caveats": ["ACOPOWER's two pages disagree on the controller: the store page describes MPPT, the kit page lists a 20A ProteusX PWM. Ask ACOPOWER which one ships.", "It is already at the 200 W panel limit that ACOPOWER's 100 W kit manual sets."]},
 
+{"slug": 'fossibot-f7200-2x420w-solar-kit',
+ "brand": 'FOSSiBOT',
+ "program": 'impact:fossibot',
+ "asin": None,
+ "category": 'solar-kit',
+ "name": 'FOSSiBOT F7200 + 2 × 420 W Solar Generator Kit (5,222.4 Wh, 7,200 W, 840 W of panels)',
+ "model": 'F7200 + 2 × 420 W',
+ "url": 'https://us.fossibot.com/products/fossibot-f7200?variant=51542241444162',
+ "price": 3697.0,
+ "verified": '2026-12-31',
+ "specs": [('US store variant', '51542241444162'), ('Battery', '5,222.4 Wh LiFePO4 with EVE cells, expandable to 15.66 kWh (FOSSiBOT)'), ('Cycle life', "6,500+ cycles to 80%+ capacity (FOSSiBOT's US store)"), ('AC output', '7,200 W continuous, 9,000 W surge (FOSSiBOT)'), ('UPS mode', '1,800 W max at 120 V, 7,200 W max at 240 V (FOSSiBOT)'), ('Panels', '2 × 420 W'), ('Solar input', "Up to 3,700 W in total (FOSSiBOT); one 120–450 V port at 2,500 W and one 12–55 V port at 1,200 W (FOSSiBOT's US launch release)"), ('AC charging', '3,000 W max at 240 V, 0 to 100% within 2.2 hours (FOSSiBOT)')],
+ "warranty": "5 years, only for buyers who order directly from FOSSiBOT's official website (FOSSiBOT)",
+ "returns": "30-day return window, as reported by Marketliva; check FOSSiBOT's policy before ordering",
+ "summary": 'A 5.2 kWh, 7,200 W power station with two 420 W panels. FOSSiBOT rates this battery at 6,500+ cycles to 80%+ capacity, the highest maker rating to 80% on our cycle-life page.',
+ "fit": 'For a home that will cycle a large battery every day and needs 240 V output.',
+ "ship_notes": ["FOSSiBOT's US store listed this kit as available on 2026-12-31. The panels and the power station ship separately."],
+ "caveats": ["The 6,500-cycle figure is FOSSiBOT's own rating. The two F7200 reviews we opened work from specifications, not hands-on tests.", "Check the panel wiring with FOSSiBOT before connecting. Two 420 W panels in series work at about 64 V, which is above the 12–55 V port's range and below the 120 V minimum of the high-voltage port."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
