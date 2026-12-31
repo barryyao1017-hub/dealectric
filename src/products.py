@@ -18802,6 +18802,23 @@ PRODUCTS = [
  "ship_notes": ['The US storefront showed the With 14500 Battery kit in stock at its sale price on 2026-12-27.', 'Lumintop lists a typical dispatch window of 1–3 working days for stocked orders. Policy read 2026-12-27. https://www.lumintoponline.com/pages/shipping-policy'],
  "caveats": ['The beam is UV only. Remove the cell to reach its USB-C charging port.']},
 
+{"slug": 'allpowers-sp039-600w-solar-panel',
+ "brand": 'ALLPOWERS',
+ "program": 'cj:allpowers',
+ "category": 'solar-panel',
+ "name": 'ALLPOWERS SP039 600 W Foldable Solar Panel',
+ "model": 'SP039',
+ "url": 'https://iallpowers.com/products/allpowers-sp039-600w-monocrystalline-portable-solar-panel',
+ "price": 449.0,
+ "verified": '2026-12-30',
+ "specs": [('Rated power', '600 W (ALLPOWERS)'), ('Open-circuit voltage (Voc)', '52.8 V'), ('Working voltage (Vmp)', '44 V'), ('Short-circuit current (Isc)', '14.99 A'), ('Working current (Imp)', '13.63 A'), ('Weight', '27.5 lb (ALLPOWERS)'), ('Folded size', '23.6 × 35.7 × 1.9 in'), ('Water resistance', 'IP67 (ALLPOWERS)'), ('In the box', 'Panel, MC4 to XT60 cable, 1.5 m MC4 extension cable, user guide')],
+ "warranty": '24 months (ALLPOWERS)',
+ "returns": '30 days after delivery; the buyer pays return shipping unless the item arrives damaged or incorrect (ALLPOWERS refund policy)',
+ "summary": 'A 600 W folding panel with six sections that weighs 27.5 lb and works at 44 V. It needs a station whose solar input accepts more than 52.8 V and at least 15 A.',
+ "fit": 'For a power station of about 2,000 Wh with a 60 V solar input rated 17 A or more, such as the Anker SOLIX C2000 Gen 2 or BLUETTI Elite 200 V2.',
+ "ship_notes": ["ALLPOWERS' US store data showed the panel available on 2026-12-30.", "ALLPOWERS' P1800 + 600 W kit listed this panel as a pre-order shipping Jan 11, 2027 (read 2026-12-28), so check the dispatch date on the panel's own page before ordering."],
+ "caveats": ["Its 14.99 A short-circuit current is over the 13 A limit in EcoFlow's DELTA 3 Max manual.", "The 600 W figure is ALLPOWERS' rating. Owner reviews on its product page mostly report 300 to 400 W.", 'Use one panel on a 60 V input: two in series would reach 105.6 V.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
