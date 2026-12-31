@@ -901,6 +901,13 @@ def write_reports(d: Day, extra: dict) -> None:
 def cmd_publish(argv: list[str]) -> int:
     d = Day()
     push = "--no-push" not in argv
+    # 12-31: this commit takes src, docs, worker/src and growth only. A tool fixed during the run and left uncommitted let
+    # it commit and push, then stopped the rebase when main had moved ("You have unstaged changes").
+    left = [x[3:] for x in sh(["git", "status", "--porcelain", "--untracked-files=no"]).stdout.splitlines()
+            if not x[3:].startswith(("src/", "docs/", "worker/src/", "growth/stock/", "growth/codes/", "growth/storecheck/"))]
+    if left and push:
+        log("these edits are outside what publish commits; commit them on their own first, then publish: " + ", ".join(left[:12]))
+        return 1
     # The committed map, not the file: `lint` has already rebuilt the file, so comparing with it found no change on
     # 12-07 and the Worker kept sending the day's moved links (QIDI Plus4, DDPAI) to their old pages.
     before = subprocess.run(["git", "show", "HEAD:worker/src/links-map.json"], cwd=ROOT, capture_output=True).stdout
