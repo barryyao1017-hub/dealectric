@@ -7,60 +7,7 @@
   "$549 sale page",
   "10% off the $649 listing would still be $584.10"
  ],
- "products": [
-  {
-   "slug": "creality-k1-max-flash-sale",
-   "brand": "Creality",
-   "program": "cj:creality",
-   "asin": null,
-   "category": "3d-printer",
-   "name": "Creality K1 Max Enclosed CoreXY 3D Printer (Creality US flash-sale listing), 300 × 300 × 300 mm",
-   "model": "K1 Max (flash-sale listing, printer only)",
-   "url": "https://store.creality.com/products/creality-k1-max-3d-printer",
-   "price": 549.0,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Build volume",
-     "300 × 300 × 300 mm (27 L)"
-    ],
-    [
-     "Enclosure",
-     "Enclosed frame"
-    ],
-    [
-     "Max nozzle temperature",
-     "300 °C, hardened steel nozzle with titanium-alloy heatbreak"
-    ],
-    [
-     "Print speed",
-     "300 mm/s typical, 600 mm/s maximum in Creality's own lab test"
-    ],
-    [
-     "First-layer check",
-     "AI LiDAR, plus an AI camera for failed prints and time-lapses"
-    ],
-    [
-     "Chamber while printing ABS",
-     "About 47 °C with the lid closed (HowToMechatronics)"
-    ]
-   ],
-   "warranty": "Up to 12 months (Creality US store)",
-   "returns": "14-day return and refund (Creality US store)",
-   "summary": "The K1 Max on Creality's year-end sale page: $549.00 for the printer alone, with $899.00 crossed out. Creality's regular K1 Max 2025 page showed $649.00 the same day.",
-   "fit": "For a Creality owner who wants a 300 mm enclosed printer and does not want to wait for an upgrade code.",
-   "ship_notes": [
-    "Creality's sale page says the Year-End Sale ends December 31, 2026 at 23:59 EDT (read 2026-12-31).",
-    "Add To Cart was shown, with an estimated shipping date of Dec 29 - Dec 31 (read 2026-12-31).",
-    "Free standard shipping to the 48 contiguous states. Creality does not ship to Alaska or Hawaii (read 2026-12-31)."
-   ],
-   "caveats": [
-    "This listing gives no model year. Creality's $649 listing is the one labeled K1 Max 2025.",
-    "Creality's coupon page lists the K1 Max among products that may not be eligible for coupon use, so check the cart total before paying.",
-    "The K1 Max is loud with PLA when the lid is off, and its spool holder is hard to reach (HowToMechatronics)."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "Creality Upgrade Program: Can Existing Printer Owners Get a 10% Discount on a K1 Max?",
   "h1": "I already own a Creality printer. Can I get 10% off a new K1 Max through the upgrade program?",
@@ -161,7 +108,7 @@
     "https://store.creality.com/uk/blogs/buying-guides/creality-step-up-program-guide"
    ],
    [
-    "K1 Max sale page: $549.00, $899.00 crossed out, estimated shipping Dec 29 - Dec 31",
+    "K1 Max sale page: $549.00, $899.00 crossed out, Add To Cart shown, estimated shipping Dec 29 - Dec 31 (re-read 2026-12-31)",
     "https://store.creality.com/products/creality-k1-max-3d-printer"
    ],
    [
@@ -239,6 +186,29 @@
   "Creality upgrade program 10% discount K1 Max existing printer eligibility 2026"
  ],
  "query": "I already own a Creality printer, can I get 10% off a new K1 Max through Creality's upgrade program?",
- "verified_changes": 1,
- "verified_removed": 0
+ "verified_changes": 0,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 6,
+ "fix_pass": {
+  "errors": [
+   "product creality-k1-max-flash-sale already exists"
+  ],
+  "log": [
+   "Removed the new creality-k1-max-flash-sale record from products because the checker reports that slug already exists in the product database; the row and the {price:}/{buy:} tokens in the page body keep referencing the existing slug, and no slug was renamed because that would create a duplicate product for the same listing.",
+   "Rewrote note (1) in why_angle so it no longer says the flash-sale listing is added as its own record; it now says the existing creality-k1-max-flash-sale record is reused.",
+   "Set verified_changes from 1 to 0 because the draft no longer adds or changes a product record.",
+   "Re-read https://store.creality.com/products/creality-k1-max-3d-printer on 2026-12-31: title 'Flash Sale - Creality K1 Max 3D Printer', $549.00 with $899.00 compare price (Save $350.00), Add To Cart shown, estimated shipping Dec 29 - Dec 31. The page figures ($549, $494.10, $35.10) still hold; updated the matching sources entry to note the re-read and Add To Cart.",
+   "Blocked: the repository at /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/pageflow-2026-12-30 could not be read from this sandbox (ls and grep denied), so I could not confirm the existing creality-k1-max-flash-sale record's stored price, URL or program. The job owner should confirm that record shows $549.00 and the sale URL above before publishing, since the page's hard-coded figures assume it.",
+   "Blocked: storecheck.py returned HTTP 404 for every store.creality.com product and search request, so prices were read by opening the page directly instead."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1532
+ }
 }
