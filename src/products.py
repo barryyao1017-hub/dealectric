@@ -20180,6 +20180,24 @@ PRODUCTS = [
  "ship_notes": ["Creality's US store showed Add To Cart and an estimated shipping date of Dec 29 - Dec 31 (read 2026-12-31).", 'Standard shipping is free on printer orders of $59 or more in the 48 contiguous states.'],
  "caveats": ['The listing does not show spool colors, a color choice or spool weight. Ask Creality before ordering if the colors matter.', "The listing says K1 MAX without a model year. Creality's standard printer listing is labeled K1 Max 2025.", "Creality's coupon page names the K1 Max among products that may not take coupons."]},
 
+{"slug": 'autel-ac-lite-home-50a-hardwired-nacs',
+ "brand": 'Autel Energy',
+ "program": 'awin:autelenergy',
+ "asin": None,
+ "category": 'ev-charger',
+ "name": 'Autel AC Lite Home 50A Hardwired EV Charger, NACS',
+ "model": 'AC Lite 50A NACS',
+ "url": 'https://store.autelenergy.com/products/ac-lite-home-50a-12kw-ev-charger-nacs',
+ "price": 599.0,
+ "verified": '2026-12-31',
+ "specs": [('Maximum output', '50 A, 12 kW at 240 V'), ('Circuit', '70 A for the full 50 A; 60 A for a 48 A setting; 40 A for a 32 A setting'), ('Vehicle connector', 'NACS'), ('Installation', 'Hardwired'), ('Cable', '25 ft'), ('Current range', '6 to 50 A'), ('Load management', "Adaptive load management needs additional compatible hardware, per EVDANCE's comparison"), ('US store variant', '52081273667904')],
+ "warranty": "3 years, per Qmerit's review of the MaxiCharger Lite and EVDANCE's comparison of the NACS version",
+ "returns": '30 days from delivery. No restocking fee on eligible returns. The buyer pays return freight for a change of mind.',
+ "summary": "A hardwired 50 A home charger with a NACS plug and a 25 ft cable. It is the simpler of Autel's two NACS home chargers and comes without household current sensors.",
+ "fit": 'A Tesla or other car that takes home AC charging through a NACS port, in a house whose panel has room for the circuit without load management.',
+ "ship_notes": ["In stock at Autel's US store on 2026-12-31.", 'Free standard shipping in 3 to 8 business days after 1 to 2 business days of processing, read 2026-12-31. Autel does not ship to Alaska, Hawaii, Puerto Rico or P.O. boxes.', "The $599 price is a sale price. Autel's sale page gives the end as 2027-01-02, 4:00 AM (UTC-5)."],
+ "caveats": ['Hardwired only, so it does not plug into a NEMA 14-50 outlet.', 'The full 50 A needs a 70 A circuit. On a 60 A breaker, set it to 48 A.', "Tom Moloughney's 83-point ChargerRater score is for the J1772 version, not this one.", "The 2026 Nissan LEAF's NACS port takes DC fast charging only, so this charger does not suit it."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
