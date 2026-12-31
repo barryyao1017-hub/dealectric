@@ -19544,6 +19544,24 @@ PRODUCTS = [
  "ship_notes": ['In stock at botslab.com on 2026-12-30.'],
  "caveats": ["Two reviewers give the G980H hardwire kit's low-voltage cutoff as 11.8 V, a low setting for a 12 V starter battery.", 'Sentry mode detects a person up to 5 m in front, so an approach from the side or rear relies on impact detection or time-lapse.', 'SafeDriveSolutions measured a 10 to 12 second wake-up after an impact on the 4K version of the G980H, a different kit from this 3K 4-camera one.']},
 
+{"slug": 'azdome-m550-max',
+ "brand": 'AZDOME',
+ "program": 'goaffpro:azdome',
+ "asin": None,
+ "category": 'dash-cam',
+ "name": 'AZDOME M550 Max 3-Channel Dash Cam, 4K-labelled front, 1080p cabin, 2.5K rear, 64 GB card included',
+ "model": 'M550 Max',
+ "url": 'https://www.azdomevip.com/products/azdome-m550-max-4k-3-channel-dash-cam',
+ "price": 169.99,
+ "verified": '2026-12-30',
+ "specs": [('Channels', '3: front, cabin, rear'), ('Resolution as labelled', '4K front, 1080p cabin, 2.5K rear (AZDOME)'), ('Sensors', "Sony STARVIS 2 IMX675 and IMX662 named for the kit (AZDOME); 5.12 MP and 2.12 MP (DDPAI's sensor guide)"), ('Cabin night view', 'Six infrared LEDs (AZDOME)'), ('Rear camera', '2.5K, IP68 (AZDOME)'), ('GPS and Wi-Fi', 'Both built in; AZDOME app'), ('Storage', '64 GB card included'), ('Parking mode', 'Motion, collision and time-lapse; 24-hour loop recording requires the AZDOME hardwire kit'), ('Screen', '3.19-inch')],
+ "warranty": '12-month limited warranty on products bought from azdomevip.com (AZDOME policy, read 2026-12-30)',
+ "returns": '30 days from receiving the order; the buyer pays return shipping unless there is a confirmed manufacturing defect (AZDOME policy, read 2026-12-30)',
+ "summary": 'A three-camera kit with a 64 GB card in the box, a 2.5K rear camera and six infrared LEDs for the cabin. The two sensors AZDOME names hold 5.12 MP and 2.12 MP, so its 4K front video is upscaled.',
+ "fit": 'Drivers who want front, cabin and rear recording with a card included and do not need native 4K.',
+ "ship_notes": ["In stock at AZDOME's store on 2026-12-30"],
+ "caveats": ['The 4K front frame is 8.29 MP and the larger sensor AZDOME names is 5.12 MP, so the 4K is upscaled about 1.6 times.', 'AZDOME names two STARVIS 2 sensors for three cameras, and the listing text we read does not say which camera has which.', "24-hour parking mode with loop recording needs AZDOME's hardwire kit."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
