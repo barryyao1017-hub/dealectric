@@ -54,53 +54,6 @@
     "The listing says K1 MAX without a model year. Creality's standard printer listing is labeled K1 Max 2025.",
     "Creality's coupon page names the K1 Max among products that may not take coupons."
    ]
-  },
-  {
-   "slug": "creality-k1-max-flash-sale",
-   "brand": "Creality",
-   "program": "cj:creality",
-   "asin": null,
-   "category": "3d-printer",
-   "name": "Creality K1 Max 3D Printer, flash-sale listing (printer only)",
-   "model": "Flash Sale - Creality K1 Max 3D Printer",
-   "url": "https://store.creality.com/products/creality-k1-max-3d-printer",
-   "price": 549.0,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Variant",
-     "Printer only, the listing's first option"
-    ],
-    [
-     "Build volume",
-     "300 × 300 × 300 mm (27 L)"
-    ],
-    [
-     "Frame",
-     "Enclosed, with no chamber heater"
-    ],
-    [
-     "Max nozzle temperature",
-     "300 °C, per Creality"
-    ],
-    [
-     "Sale window",
-     "Year-End Sale, December 26 to December 31, 2026, 23:59 EDT as Creality writes it"
-    ]
-   ],
-   "warranty": "Up to 12 months, per Creality's product page",
-   "returns": "14 calendar days from the day after receipt. The buyer pays return shipping on personal-reason returns.",
-   "summary": "The K1 Max on Creality's separate flash-sale page, $100 below the standard K1 Max 2025 listing on the day both were read.",
-   "fit": "Buyers who already own filament or want to choose their own spools.",
-   "ship_notes": [
-    "Creality's US store showed Add To Cart and an estimated shipping date of Dec 29 - Dec 31 (read 2026-12-31).",
-    "Standard shipping is free on printer orders of $59 or more in the 48 contiguous states."
-   ],
-   "caveats": [
-    "This is a sale price. Creality ends its Year-End Sale on December 31, 2026 and says some models have shorter windows.",
-    "The listing gives no model year. The standard listing is labeled K1 Max 2025, so ask Creality which version ships if that matters to you.",
-    "Creality's coupon page names the K1 Max among products that may not take coupons."
-   ]
   }
  ],
  "page": {
@@ -175,7 +128,7 @@
     "https://store.creality.com/products/k1-max-ai-fast-mega-filament-pack-1"
    ],
    [
-    "K1 Max flash-sale listing: $549.00 printer only, no model year shown (read 2026-12-31)",
+    "K1 Max flash-sale listing: $549.00 printer only, $899.00 crossed out, no model year shown, Up to 12-Month Warranty (read 2026-12-31)",
     "https://store.creality.com/products/creality-k1-max-3d-printer"
    ],
    [
@@ -229,13 +182,15 @@
   ]
  },
  "unsourced": [
-  "Cart price of the $623.97 bundle and whether CREAFF5-US passes on the bundle, the flash-sale listing or the standard K1 Max: not tested. The job names no cart tool, and storecheck.py returned HTTP 404 for the Creality store. Run this before publishing. The renderer should not print a code price for the two new records until it passes.",
+  "Cart price of the $623.97 bundle and whether CREAFF5-US passes on the bundle, the flash-sale listing or the standard K1 Max: not tested. The job names no cart tool, and storecheck.py returned HTTP 404 for the Creality store. Run this before publishing. The renderer should not print a code price for the new bundle record until it passes.",
   "Bundle spool weight, colors and printer revision: the bundle page's Combo Details section loaded empty.",
   "Spool count and colors of the 5 kg Hyper PLA pack: its page gives the pack weight in the title only.",
   "K1 Max price in Creality's flagship printer + 4 Hyper PLA RFID bundle: the page shows one price, $891.00, without tying it to a printer.",
   "Owner note: the fixed angle's $9.98 saving holds only against single spools at $16.99. Against Creality's $74.99 5 kg pack the bundle saves 2 cents, and the page says so.",
   "Owner note: the $549.00 flash-sale price is due to end December 31, 2026 at 23:59 EDT. Re-read it before publishing, because the answer paragraph depends on it. If it has ended and the other prices hold, the bundle beats the $649.00 printer outright by $25.03.",
-  "Owner note: the creality-k2-pro record says pre-order, ships Jan 27, 2027. Both K2 Pro pages showed one Dec 29 - Dec 31 estimate without tying it to an option, so recheck the K2 Pro option."
+  "Owner note: the creality-k2-pro record says pre-order, ships Jan 27, 2027. Both K2 Pro pages showed one Dec 29 - Dec 31 estimate without tying it to an option, so recheck the K2 Pro option.",
+  "Owner note: the page now relies on the catalogue's existing creality-k1-max-flash-sale record for its {price:} and {buy:} tokens. The fix job's sandbox blocked every read of the repository, so that record's stored price was not compared with the $549.00 read on the store today. If the stored price differs, the hard-coded $549.00 arithmetic in the prose will disagree with the rendered token; re-verify the record before publishing.",
+  "Owner note: the flash-sale page today lists the K1 MAX+Hyper PLA*5 bundle as a $623.97 variant of the same listing, matching the bundle record's price (read 2026-12-31)."
  ],
  "new_page": true,
  "searched_as": [
@@ -243,5 +198,27 @@
  ],
  "query": "Is the Creality K1 Max bundle with 5 spools of Hyper PLA a better deal than buying the printer alone?",
  "verified_changes": 0,
- "verified_removed": 0
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "product creality-k1-max-flash-sale already exists"
+  ],
+  "log": [
+   "Removed the creality-k1-max-flash-sale record from products because the check reports that slug already exists in the catalogue. Its row, {price:creality-k1-max-flash-sale} and {buy:creality-k1-max-flash-sale} tokens stay in place and resolve against the existing record, the same way the creality-k1-max and creality-k2-pro rows already do.",
+   "Re-read https://store.creality.com/products/creality-k1-max-3d-printer on 2026-12-31: title 'Flash Sale - Creality K1 Max 3D Printer', $549.00 with $899.00 crossed out, 'Up to 12-Month Warranty', estimated shipping Dec 29 - Dec 31, Add To Cart shown, no model year. The page's $549.00 figures are unchanged; added the crossed-out price and warranty wording to that source line.",
+   "Could not open the repository copy of the existing creality-k1-max-flash-sale record: the sandbox blocked ls, grep, find and python reads outside the job folder. Added an owner note to unsourced asking that the stored price be compared with today's $549.00 before publishing.",
+   "Adjusted the first unsourced note so it refers to one new record (the bundle) instead of two.",
+   "No other errors were listed, so no other content was changed."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1533
+ }
 }

@@ -20162,6 +20162,24 @@ PRODUCTS = [
  "ship_notes": ['Creality showed an estimated shipping date of Dec 29 - Dec 31, with Add To Cart active and no pre-order notice (read 2026-12-31).', 'Standard shipping is free to the 48 contiguous states and takes 3-7 business days once shipped (read 2026-12-31).', "Creality's Year-End Sale is listed to end December 31, 2026 at 23:59 EDT, and select prices may end sooner."],
  "caveats": ['The listing does not say whether the printer is the 2025 version. Ask Creality before ordering if you need root access or plan to add a multicolor kit.', "Creality's coupon page names the K1 Max among products that may not be eligible for coupons."]},
 
+{"slug": 'creality-k1-max-hyper-pla-5-bundle',
+ "brand": 'Creality',
+ "program": 'cj:creality',
+ "asin": None,
+ "category": '3d-printer',
+ "name": 'Creality K1 Max + 5 Hyper PLA bundle (K1 Max 3D printer and five spools of Hyper PLA)',
+ "model": 'K1 MAX+Hyper PLA*5',
+ "url": 'https://store.creality.com/products/k1-max-ai-fast-mega-filament-pack-1',
+ "price": 623.97,
+ "verified": '2026-12-31',
+ "specs": [('In the bundle', 'One K1 Max 3D printer and five Hyper PLA spools, per the listing name K1 MAX+Hyper PLA*5'), ('Build volume', '300 × 300 × 300 mm (27 L)'), ('Frame', 'Enclosed, with no chamber heater'), ('Max nozzle temperature', '300 °C, per Creality'), ('Filament cost inside the bundle', "$74.97 over the store's $549 flash-sale printer, about $14.99 a spool (read 2026-12-31)")],
+ "warranty": "Up to 12 months, per Creality's product page",
+ "returns": '14 calendar days from the day after receipt. The buyer pays return shipping on personal-reason returns and the cost of any filament used.',
+ "summary": "The K1 Max with five spools of Hyper PLA in one order. It costs less than the flash-sale printer plus five single spools, and almost exactly the same as that printer plus Creality's 5 kg pack.",
+ "fit": 'Buyers who want a K1 Max and will print through several spools of PLA.',
+ "ship_notes": ["Creality's US store showed Add To Cart and an estimated shipping date of Dec 29 - Dec 31 (read 2026-12-31).", 'Standard shipping is free on printer orders of $59 or more in the 48 contiguous states.'],
+ "caveats": ['The listing does not show spool colors, a color choice or spool weight. Ask Creality before ordering if the colors matter.', "The listing says K1 MAX without a model year. Creality's standard printer listing is labeled K1 Max 2025.", "Creality's coupon page names the K1 Max among products that may not take coupons."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
