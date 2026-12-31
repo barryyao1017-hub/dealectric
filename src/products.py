@@ -18960,6 +18960,24 @@ PRODUCTS = [
  "ship_notes": ["Two-panel version listed as available at $2,077.00 on FOSSiBOT's US store, read 2026-12-30.", 'FOSSiBOT ships the panels and the power station separately (read 2026-12-30).', 'Our record for the one-panel version of this listing carries a January 10, 2027 dispatch date (read 2026-12-28).'],
  "caveats": ['The station weighs 92.6 lb (42 kg).', 'Best Batteries reports app connection problems and mixed support experiences.', "The 5-year station warranty applies only to purchases from FOSSiBOT's own store."]},
 
+{"slug": 'fossibot-f1800-sp400-pro-solar-kit',
+ "brand": 'FOSSiBOT',
+ "program": 'impact:fossibot',
+ "asin": '',
+ "category": 'solar-kit',
+ "name": 'FOSSiBOT F1800 + SP400 Pro 400 W Solar Generator Kit (1,024 Wh, 1,800 W)',
+ "model": 'F1800 + SP400 Pro',
+ "url": 'https://us.fossibot.com/products/fossibot-f1800-solar-generator?variant=69393127440706',
+ "price": 868.0,
+ "verified": '2026-12-30',
+ "specs": [('Battery', '1,024 Wh LiFePO4, 4,000 cycles to over 80% (FOSSiBOT)'), ('AC output', '1,800 W continuous'), ('Panel', '1× SP400 Pro 400 W bifacial folding panel, 32.6 V and 12.3 A at maximum power, 39.1 V open-circuit (Best Batteries)'), ('Solar input', '500 W max, 12–60 V, 15 A (Best Batteries)'), ('Solar recharge with this kit', "About 3.4 hours of good sun (our estimate, at 75% of the panel's rating)"), ('Wall recharge', '0–100% in 68 minutes at 1,200 W (FOSSiBOT)'), ('Weight', 'Station 24.8 lb; panel 9 kg (19.8 lb) with its stand')],
+ "warranty": "5 years on the station when bought from FOSSiBOT's own store; 2 years on the SP400 Pro panel",
+ "returns": "30 days from delivery. The item must be unused and in its original packaging, and the return must be requested first. The buyer pays return shipping unless the fault is FOSSiBOT's.",
+ "summary": "A 1,024 Wh, 1,800 W station with one 400 W bifacial folding panel. The panel's 12.3 A working current fits the station's 15 A solar input.",
+ "fit": 'Someone who wants a light 1,000 Wh class station and a 400 W panel from one brand.',
+ "ship_notes": ["The F1800 + SP400 Pro option showed as available at FOSSiBOT's US store on 2026-12-30. The SP400 Pro panel sold on its own showed as out of stock the same day, so check the delivery date on the product page."],
+ "caveats": ['The product page also sells 200 W and 420 W panel options, so choose the SP400 Pro (400W) option.', "FOSSiBOT's two-hour solar figure is for the station's full 500 W input, more than this kit's one 400 W panel is rated to supply.", "FOSSiBOT's claim of 10–15% extra output from the back of the panel applies to reflective ground such as snow, sand or concrete."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
