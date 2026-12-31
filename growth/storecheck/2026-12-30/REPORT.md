@@ -231,3 +231,20 @@ Pages: 894 edited, 1 failed, 0 over the cap, 1 waiting.
 Whole-page checks: 998 pages (30 of them the longest unchecked), 3252 corrections, 0 held; 417 pages never checked yet, oldest check 2026-12-30.
 
 Record, alternative and page detail: growth/stock/2026-12-30/CHANGES.md
+
+## What the agent did (hand notes)
+
+- **Worker:** this run used Claude first, then Codex (Barry's instruction for this run only; `.dlx-claude-first`). See `worker.py summary` for 2026-12-30 and 2026-12-31. Those lines include the page flow's jobs. Claude weekly usage: 71% at the start (19:38 on 12-30), 84% before the reset, 42% of the new week at 03:40 on 12-31 (shared with the page flow).
+- **Timeline (PST clock):** the 05:07 run died at about 05:13 when the proxy refused connections; resumed by hand that evening; switched to Claude first at 20:48; check done 00:03; published 02:47, 03:30 and 03:38 on 12-31.
+- **The headline's "3 record changes" is only the second settle.** The first made 252, and about 60 records were fixed by hand.
+- **Reads:** 500 of 1,892 agent reads came back blocked (slow connection, 429s). The judge read 424 of them itself, 82 were read again, and 48 stayed unread: about 20 Tenergy products sit behind a bot check, which we don't bypass. They keep their last confirmed facts.
+- **Judge:** 637 of 643 disagreements settled (Opus): Haiku right 122, script right 480, each partly 2, neither 33. The last batch (5 products) died and went by the second read. Status lines name Fable; the jobs ran on Opus.
+- **Price sweep after settle:** 3DMakerpro's Christmas sale ended overnight (8 products), about 20 other prices moved, and BLUETTI reopened the Elite 400 family (late February) and the Elite 10 mini (mid-March) for pre-order.
+- **Codes retired:** ESR DEALECTRIC18 (refused on all 11 products and again on the retest; ends 12-31; ESR already gave DEALECTRIC15, so no code ask is needed) and UGREEN ULX860 (refused 12-27, 12-30, 12-31). BougeRV BVBF07 reached its end date (12-30) and the cart now refuses it.
+- **Seasonal:** 81 phases found, 16 skipped as stale, duplicate or code-only, 9 more dropped after review. Awin was signed out, so its offers were not read. Left for the inbox: ALLPOWERS AFFAP12 and XMAS10.
+- **Page sample:** 20 read, 0 reverted. Best 3D scanner under $300 now leads with the Fox; the Moose Lite went over the cap.
+- **Lint left as confirmed:** about 2,950 dated older figures (`stale`), and about 240 flags that pair a figure with the wrong product or describe delisted kits.
+- **Docs guard:** the merge commit was pushed although the guard had printed a refusal, because the commands were chained. Checked straight after: it had counted 585 conflicted files three times (7,135 + 1,170 = 8,305); the guard passes, and no file was lost.
+- **Blind audit on Opus:** 262 claims on 14 pages, 51 wrong or inconsistent (43 wrong, 8 inconsistent), all fixed except one auditor error. Causes: miss, drift (pre-orders and sales ending on 12-31) and one bad fix from this run (Bambu Lab H2D price).
+- **Tools changed:** blocked reads keep the script's answer; protection plans leave the auditor's totals; deposits are not discounts; waits counted from the order are not dates; setfact updates the checked line; the page step can't rewrite it; publish refuses up front when other edits are uncommitted.
+- Not recorded for the flywheel (the run began before recording was switched on).
