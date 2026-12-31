@@ -6,7 +6,8 @@ This opens one background tab per store, asks the store's own product data for e
 products whose price or availability differs from the run's read. It decides nothing: reread the products it lists
 (upkeep/read.py), fix their records, then run `pages`.
 
-    python3.12 tools/storecheck/pricesweep.py [--day 2026-12-28] [--stores 3]
+    python3.12 tools/storecheck/pricesweep.py [--day 2026-12-28] [--stores 3] [--only host,host]
+        --only: just these stores (the ones a first pass printed as "timed out"); their rows are added to the day's sweep
 Writes growth/stock/<day>/sweep.jsonl ({slug, then, now}: price, crossed-out price, available) and prints MOVE lines.
 """
 from __future__ import annotations
@@ -60,6 +61,9 @@ def main() -> int:
         m = re.search(r"https?://[^/]+((?:/[^?#]*)?/products/[^/?#]+)", u)   # keep /en-us/ (DDPAI): the bare path is another market
         if m:
             by[urllib.parse.urlsplit(u).netloc].append((r, m.group(1), u))
+    only = set((opt("--only") or "").split(",")) - {""}
+    if only:
+        by = {h: v for h, v in by.items() if h in only}
     rows: list[dict] = []
 
     def store(item):
@@ -102,7 +106,8 @@ def main() -> int:
     stores = int(opt("--stores") or 3)
     with ThreadPoolExecutor(stores) as ex:
         list(ex.map(store, sorted(by.items(), key=lambda x: -len(x[1]))))
-    (folder / "sweep.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    with (folder / "sweep.jsonl").open("a" if only else "w") as f:
+        f.write("".join(json.dumps(r) + "\n" for r in rows))
     mv = [r for r in rows if moved(r["then"], r["now"])]
     for r in mv:
         print(f"MOVE {r['slug']}: ${r['then'][0]} → ${r['now'][1]}, {'available' if r['now'][3] else 'not available'}")

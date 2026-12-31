@@ -288,7 +288,9 @@ def to_status(r: dict) -> dict:
         cart = money(r.get("cart_total"))
         if cart is not None and price is not None:
             autos = [a for a in (r.get("auto_discounts") or []) if isinstance(a, dict) and a.get("applies_in_cart") is not False]
-            if cart < price - 0.01:
+            if cart < price * 0.25:
+                pass   # 12-31: a reservation deposit ($30 toward QIDI's $679 Q3D Combo) is not a discount; the record keeps what it had
+            elif cart < price - 0.01:
                 x["auto"] = {"label": (autos[0].get("label") if autos else None) or "automatic discount", "total": cart,
                              "first_order": any(a.get("first_order") for a in autos)}
             else:
