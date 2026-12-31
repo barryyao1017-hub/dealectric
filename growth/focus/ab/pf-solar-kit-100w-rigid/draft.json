@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "reason": "Read before publishing: (1) JJNSOLAR's product pages returned HTTP 429 on every try. Its prices and stock come from the store check tool. The P-Type's voltage and current come from GearRanking's page for the matching 10-busbar, 23%, half-cut panel. The N-Type's come from Tactical Gear Guy. (2) No cart test of DEALECTRIC6 was run on either 100 W panel, so neither record claims a code price. (3) Renogy's return and shipping policy pages opened without their text, so its record gives no return terms. (4) The HQST row carries both prices, with its Amazon listing in the asin field.",
+ "reason": "Read before publishing: (1) JJNSOLAR's product pages returned HTTP 429 on every try. Its prices and stock come from the store check tool. The P-Type's voltage and current come from GearRanking's page for the matching 10-busbar, 23%, half-cut panel. The N-Type's come from Tactical Gear Guy. (2) No cart test of DEALECTRIC6 was run on either 100 W panel, so neither record claims a code price. (3) Renogy's return and shipping policy pages opened without their text, so its record gives no return terms. (4) The HQST row carries both prices, with its Amazon listing in the asin field. (5) The JJNSOLAR 100W N-Type record already exists in the catalog, so this draft adds no record for it; its row and price placeholder point at the existing slug. The store check tool read the single panel at $79.00 and in stock on 2026-12-31, which matches the page's $12.31 per amp.",
  "angle": "D",
  "why_angle": "The cited pages rank 100 W panels by price per rated watt, or list voltage and current without pricing them. This page prices each panel per amp of rated current, adds HQST's $10 store shipping, and shows which panels suit a controller with a 25 V limit.",
  "slug": "best-100-watt-rigid-solar-panel-for-the-money",
@@ -66,65 +66,6 @@
     "The electrical figures are GearRanking's, for the JJN panel with the same 23% half-cut cells and 30-year performance warranty. Check the label on the panel you receive.",
     "GearRanking lists no independent output test of this panel.",
     "Its 20.8 V is low for some MPPT controllers: Victron's SmartSolar models need battery voltage plus 5 V to start."
-   ]
-  },
-  {
-   "slug": "jjnsolar-100w-n-type-solar-panel",
-   "brand": "JJNSOLAR",
-   "program": "awin:jjnsolar",
-   "category": "solar-panel",
-   "name": "JJNSOLAR 100W N-Type Solar Panel (single panel)",
-   "model": "100W N-Type, 100Wx1",
-   "url": "https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs?variant=52890765787352",
-   "price": 79.0,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W (JJNSOLAR)"
-    ],
-    [
-     "Cells",
-     "N-type, 25% efficiency claimed (JJNSOLAR); 16 busbar, half-cut (Tactical Gear Guy)"
-    ],
-    [
-     "Maximum voltage",
-     "20.8 V (Tactical Gear Guy)"
-    ],
-    [
-     "Maximum current",
-     "6.42 A (Tactical Gear Guy)"
-    ],
-    [
-     "Size and weight",
-     "38.2 × 22.7 × 1.2 in, 13.7 lb (Tactical Gear Guy)"
-    ],
-    [
-     "Load rating",
-     "2,400 Pa wind, 5,400 Pa snow (Tactical Gear Guy)"
-    ],
-    [
-     "Weather protection",
-     "IP65 junction box, IP67 MC4 connectors (Tactical Gear Guy)"
-    ],
-    [
-     "Build",
-     "Low-iron glass, aluminum frame (JJNSOLAR)"
-    ]
-   ],
-   "warranty": "Rigid panels: 5 to 10 years on materials and workmanship depending on the series, and output above 80% for 30 years (JJNSOLAR warranty page)",
-   "returns": "Contact JJNSOLAR within 30 days of receipt. A change-of-mind return carries a 10% restocking fee and the buyer pays return shipping (JJNSOLAR refund policy, read 2026-12-31).",
-   "summary": "JJNSOLAR's N-type 100 W rigid panel, with the same 20.8 V and 6.4 A class figures as its P-Type.",
-   "fit": "A 12 V battery on a basic PWM controller, for a buyer who wants N-type cells.",
-   "ship_notes": [
-    "The single panel was in stock on 2026-12-31; the 2, 3 and 4 packs were sold out.",
-    "JJNSOLAR's policy gives 1 business day for processing and typically 4 to 8 business days for delivery of in-stock items (read 2026-12-31).",
-    "JJNSOLAR ships many products free by ground and marks them on the product page; other shipping is calculated at checkout (read 2026-12-31)."
-   ],
-   "caveats": [
-    "The voltage, current, size and weight are Tactical Gear Guy's figures for JJN's 16-busbar N-type 100 W panel. Check the label on the panel you receive.",
-    "Its length and width match the P-Type's, so the higher cell efficiency does not save roof space.",
-    "Tactical Gear Guy notes that some units arrive with scratches or light surface damage."
    ]
   },
   {
@@ -429,5 +370,21 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 5
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product jjnsolar-100w-n-type-solar-panel already exists"
+  ],
+  "log": [
+   "Removed the duplicate product record for jjnsolar-100w-n-type-solar-panel from products, since the catalog already has that slug. The table row and the {price:jjnsolar-100w-n-type-solar-panel} placeholder still reference the existing record by slug, the same way the renogy-wanderer-li-30a-pwm-charge-controller placeholder does.",
+   "Re-read the JJNSOLAR 100W N-Type with tools/storecheck.py product https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs?variant=52890765787352 on 2026-12-31: variant 100Wx1 at $79.00 and in stock; the 2, 3 and 4 packs sold out. That matches the $79 behind the page's $12.31 per amp.",
+   "Added point (5) to the reason note recording that the N-Type record exists already and that its price was re-checked today. No other field changed. The N-Type sources (JJNSOLAR product page, JJNSOLAR warranty page, Tactical Gear Guy) stay because the row still cites them.",
+   "Not verified: the existing catalog record's own price field. The job sandbox blocked reading the repository, so if that record does not show $79.00 the per-amp line for the N-Type should be checked against the rendered price."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1516
+ }
 }
