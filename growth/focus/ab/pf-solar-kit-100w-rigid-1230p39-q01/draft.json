@@ -1,6 +1,6 @@
 {
  "status": "ok",
- "reason": "Notes, not page copy: JJNSOLAR's product pages returned HTTP 429 on every page fetch, so prices and stock come from the store check tool and the P-Type's volts and amps come from GearRanking. The JJNSOLAR 100W N-Type has no row or record because I could not open a page with its volts and amps. The WindyNation figures come from DIY Solar Shack (2021) because WindyNation's page also returned 429. Amazon's product pages returned 503, so Amazon prices come from the Amazon check tool, and the Newpowa flexible listing was matched by title only. Renogy's return policy page opened without its terms. DEALECTRIC6 was not cart-tested on the P-Type here. A shell syntax check of this JSON was blocked, so parse it before the build.",
+ "reason": "Notes, not page copy: JJNSOLAR's product pages returned HTTP 429 on every page fetch, so prices and stock come from the store check tool and the P-Type's volts and amps come from GearRanking. The JJNSOLAR 100W N-Type has no row or record because I could not open a page with its volts and amps. The WindyNation figures come from DIY Solar Shack (2021) because WindyNation's page also returned 429. Amazon's product pages returned 503, so Amazon prices come from the Amazon check tool, and the Newpowa flexible listing was matched by title only. Renogy's return policy page opened without its terms. DEALECTRIC6 was not cart-tested on the P-Type here. A shell syntax check of this JSON was blocked, so parse it before the build. The two product records (jjnsolar-100w-p-type-solar-panel and renogy-100w-n-type-solar-panel) already exist in the catalog, so this draft creates no new product records; the two slug rows and the {price:jjnsolar-100w-p-type-solar-panel} placeholder point at the existing records.",
  "angle": "A",
  "why_angle": "The cited pages explain that PWM wastes a panel's extra voltage, or list volts and amps, but none I could open turns each 100 W panel into watts and charging hours at a 12 V battery. This page does that for eight panels priced today, using 13.5 V, the operating point in Victron's worked example.",
  "slug": "fastest-100-watt-solar-panel-for-12v-battery-pwm-controller",
@@ -8,113 +8,7 @@
   "JJNSOLAR's 100W P-Type (17.5V, 5.7A Imp) is our pick",
   "about 77W delivered"
  ],
- "products": [
-  {
-   "slug": "jjnsolar-100w-p-type-solar-panel",
-   "brand": "JJNSOLAR",
-   "program": "awin:jjnsolar",
-   "category": "solar-panel",
-   "name": "JJNSOLAR 100W P-Type Solar Panel, 12 V, half-cut cells (single panel)",
-   "model": "100W P-Type (100Wx1)",
-   "url": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs?variant=52892751069400",
-   "price": 75.0,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W (JJNSOLAR)"
-    ],
-    [
-     "Working voltage / current (Vmp / Imp)",
-     "17.5 V / 5.7 A (GearRanking)"
-    ],
-    [
-     "Open-circuit voltage (Voc)",
-     "20.8 V (GearRanking)"
-    ],
-    [
-     "Short-circuit current (Isc)",
-     "6.4 A (GearRanking)"
-    ],
-    [
-     "Into a 12 V battery through PWM",
-     "About 77 W (our arithmetic: 5.7 A × 13.5 V)"
-    ],
-    [
-     "Cells",
-     "Monocrystalline P-type, half-cut, 10 busbar; 23% efficiency claimed (JJNSOLAR; busbars from GearRanking)"
-    ],
-    [
-     "Size and weight",
-     "38.2 × 22.7 × 1.2 in, 13.4 lb (GearRanking)"
-    ],
-    [
-     "Protection",
-     "IP68 (JJNSOLAR)"
-    ]
-   ],
-   "warranty": "5 to 10 years on materials and workmanship, depending on the panel series, and 30 years of performance above 80% output (JJNSOLAR's warranty page). GearRanking lists 5 years for this panel.",
-   "returns": "Contact JJNSOLAR within 30 days of delivery; the panel must be unused and in its original packaging. Preference returns carry a 10% restocking fee and the buyer pays return shipping.",
-   "summary": "A 17.5 V, 5.7 A rigid 100 W panel. Its low working voltage and high current suit a 12 V battery on a basic PWM controller.",
-   "fit": "Best for one 12 V battery on a PWM controller. With an MPPT controller, its current advantage over higher-voltage 100 W panels goes away.",
-   "ship_notes": [
-    "Single panel in stock on 2026-12-31; the 2, 3 and 4 packs were sold out.",
-    "JJNSOLAR states 1 business day of processing and typically 4 to 8 business days for delivery of in-stock items (read 2026-12-31)."
-   ],
-   "caveats": [
-    "The volts and amps are GearRanking's figures for JJN's 100 W half-cut panel, matched to this listing by its cells, efficiency and performance warranty. Check them against the label on the panel you receive.",
-    "GearRanking lists no independent output test for it."
-   ]
-  },
-  {
-   "slug": "renogy-100w-n-type-solar-panel",
-   "brand": "Renogy",
-   "program": "impact:renogy",
-   "category": "solar-panel",
-   "name": "Renogy 100W N-Type Solar Panel, 12 V (single panel)",
-   "model": "RSP100DC",
-   "url": "https://www.renogy.com/products/renogy-n-type-solar-panel?variant=43232667795571",
-   "price": 109.99,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W"
-    ],
-    [
-     "Working voltage / current (Vmp / Imp)",
-     "19.97 V / 5.01 A (Renogy datasheet, via Charged Reviews)"
-    ],
-    [
-     "Open-circuit voltage (Voc)",
-     "22.79 V (Renogy datasheet, via Charged Reviews)"
-    ],
-    [
-     "Short-circuit current (Isc)",
-     "5.31 A (Renogy datasheet, via Charged Reviews)"
-    ],
-    [
-     "Into a 12 V battery through PWM",
-     "About 68 W (our arithmetic: 5.01 A × 13.5 V)"
-    ],
-    [
-     "Size and weight",
-     "34.1 × 22.8 × 1.2 in, 13 lb (Renogy datasheet, via Charged Reviews)"
-    ]
-   ],
-   "warranty": "10-year product warranty and 80% output at 25 years (Renogy).",
-   "returns": "Renogy's US return policy sets the terms; read it at renogy.com/policies/refund-policy before ordering.",
-   "summary": "A compact 100 W N-type panel. Renogy pairs its 100 W N-type panel with the 30 A Wanderer PWM controller in its 12 V kit.",
-   "fit": "Best for a 12 V system where roof length is tight, or one that may move to an MPPT controller later.",
-   "ship_notes": [
-    "Single 100 W panel in stock on 2026-12-31."
-   ],
-   "caveats": [
-    "The product page also sells 175 W and 200 W versions: choose 100W / 1 Piece.",
-    "Through PWM it delivers about 9 W less than a 5.7 A panel (our arithmetic)."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "Which 100 Watt Solar Panel Charges a 12 Volt Battery Fastest With a Cheap PWM Controller?",
   "h1": "Which 100 watt solar panel charges a 12 volt battery fastest with a cheap PWM controller?",
@@ -359,5 +253,22 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 2
+ "linkable_rows": 2,
+ "fix_pass": {
+  "errors": [
+   "product jjnsolar-100w-p-type-solar-panel already exists",
+   "product renogy-100w-n-type-solar-panel already exists"
+  ],
+  "log": [
+   "Removed the product record jjnsolar-100w-p-type-solar-panel from products: the check reports it already exists in the catalog, so the draft must not create it again. Its table row keeps the slug and the {price:jjnsolar-100w-p-type-solar-panel} placeholder in the body resolves against the existing record. No page fact changed, so no source was added or removed.",
+   "Removed the product record renogy-100w-n-type-solar-panel from products for the same reason; its slug row stays and points at the existing catalog record. No page fact changed.",
+   "Added one sentence to the notes field (reason) stating that both records pre-exist and the draft adds no new product records. Nothing else was touched.",
+   "Blocked: the sandbox refused every read of the code repository (ls, grep and python on /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/pageflow-2026-12-30 were all denied), so I could not confirm the existing records' catalog prices against the draft's 2026-12-31 figures ($75.00 JJNSOLAR P-Type, $109.99 Renogy N-Type) or check whether the repo expects a different field for pre-existing products. Writing a scratch copy of the JSON to the job folder was also refused, so parse this output before the build."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1520
+ }
 }
