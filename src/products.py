@@ -19724,6 +19724,23 @@ PRODUCTS = [
  "ship_notes": ["In stock at VIOFO's store on 2026-12-30.", "VIOFO's shipping policy (read 2026-12-30): free Registered Post on orders over $9.90, about 8-12 business days and faster for North America; orders usually leave within 2 business days."],
  "caveats": ['No rear camera in this kit.', 'The telephoto records 2K beside a 4K wide camera, so 4× zoom works out to about 2.7× the pixels across a plate.', 'The return window is 3 days from delivery.']},
 
+{"slug": 'ddpai-z100-master-front-rear',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z100 Master Front & Rear Dash Cam, 4K wide front + 2K telephoto + 4K rear',
+ "model": 'Z100 Master Front & Rear',
+ "url": 'https://www.ddpai.com/en-us/products/z100-master',
+ "price": 349.0,
+ "verified": '2026-12-30',
+ "specs": [('Cameras recording at once', '3 views: 4K wide front, 2K telephoto front and 4K rear'), ('Telephoto lens', '2560 × 1440, 28° field of view, F1.6 (DDPAI manual)'), ('Wide front lens', '3840 × 2160, 131°, F1.0 / F2.0 (DDPAI manual)'), ('Sensor', 'Sony IMX678 front and rear (DDPAI)'), ("Plate distance, maker's claim", "Up to 60 m (197 ft) in DDPAI's blog on the Z100 line, which describes this model's F1.0 / F2.0 lens and 2K telephoto; DDPAI says its distances were measured under controlled conditions"), ('Pixels across a 12-inch plate at 100 ft', "About 52, worked out from DDPAI's resolution and angle")],
+ "warranty": "1 year limited warranty from DDPAI's online store; 3 months on accessories",
+ "returns": '14 days from delivery, unused and in original packaging; request the return first',
+ "summary": "DDPAI's top Z100: the same telephoto resolution and angle as the Z100 Pro, with a variable-aperture wide lens.",
+ "fit": 'Drivers who want the F1.0 wide lens for night scenes as well as a telephoto for plates.',
+ "ship_notes": ["In stock at DDPAI's US store on 2026-12-30, on sale from a listed $379", 'DDPAI ships orders of $100 or more free (read 2026-12-30)'],
+ "caveats": ["Its telephoto puts no more pixels on a plate than the Z100 Pro's", 'The hardwire kit is a separate, dearer variant']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
