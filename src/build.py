@@ -163,6 +163,7 @@ for _g in GAP_PAGES:
 from focus import BUYBOX, DEAL_ROW, BUY_FIRST
 from products import PRODUCTS, CATEGORIES, VERIFIED, RETIRED, ALL_PRODUCTS, TRACKED
 from kits import KITS
+import modelcodes as MC
 from urllib.parse import quote, unquote, urlsplit
 import html
 import sys
@@ -2328,7 +2329,20 @@ def brand_codes_page(brand):
 # keeps them true. A station with no code that applies gets no page.
 MODEL_COUPON_PAGES = {"BLUETTI": ["bluetti-ac180", "bluetti-elite-100-mini", "bluetti-elite-100-v2", "bluetti-elite-200-v2",
                                   "bluetti-elite-30-v2", "bluetti-elite-300", "bluetti-elite-400", "bluetti-apex-200",
-                                  "bluetti-pioneer-na"]}
+                                  "bluetti-pioneer-na", "bluetti-apex-300"],
+                      "Vantrue": ["vantrue-s1-pro-max"]}
+
+
+def model_coupon_head(base):
+    """The record a model coupon page opens with: the station, or the lead version of a line (src/modelcodes.py LINES)."""
+    return BY_SLUG[MC.LINES[base]["head"] if base in MC.LINES else base]
+
+
+def model_coupon_model(base):
+    """'Elite 300', 'S1 Pro Max': the model a page is about."""
+    if base in MC.LINES:
+        return MC.LINES[base]["model"]
+    return BY_SLUG[base].get("model") or short_name(BY_SLUG[base])
 
 
 def model_coupon_path(base):
@@ -2345,7 +2359,8 @@ def model_members(base):
 def model_coupon_bases(brand=None):
     """[(brand, base slug)] of the model coupon pages that get built (a code applies to at least one member)."""
     return [(b, s) for b, ss in MODEL_COUPON_PAGES.items() if brand in (None, b) for s in ss
-            if s in BY_SLUG and any(best_offer(p)[0] for p in model_members(s))]
+            if (s in BY_SLUG or s in MC.LINES) and any(best_offer(p)[0] for p in model_members(s))
+            and not (s in MC.STATION_ONLY and in_stock(BY_SLUG[s]) is False)]
 
 
 def model_coupon_links(brand):
@@ -2353,9 +2368,9 @@ def model_coupon_links(brand):
     bases = model_coupon_bases(brand)
     if not bases:
         return ""
-    links = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(brand)} {html.escape(BY_SLUG[s].get("model") or short_name(BY_SLUG[s]))} coupon code</a>'
+    links = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(brand)} {html.escape(model_coupon_model(s))} {MC.WORD.get(s, "coupon code")}</a>'
                       for _, s in bases)
-    return f"\n<p><strong>{html.escape(brand)} coupon code by model</strong> (each station with every kit and bundle, the price after the code and the buy link): {links}.</p>"
+    return f"\n<p><strong>{html.escape(brand)} coupon code by model</strong> (each model with every version, kit and bundle, the price after the code and the buy link): {links}.</p>"
 
 
 def code_off(c):
@@ -2363,21 +2378,28 @@ def code_off(c):
 
 
 def model_coupon_page(brand, base):
-    st = BY_SLUG[base]
-    model = st.get("model") or short_name(st)
+    model, line, word = model_coupon_model(base), base in MC.LINES, MC.WORD.get(base, "coupon code")
+    lead_slug = model_coupon_head(base)["slug"]
     bm_ = f"{brand} {model}"
     b, m = html.escape(brand), html.escape(bm_)
     ms = model_members(base)
     offers = [(p, *best_offer(p)) for p in ms]
-    head = next((o for o in offers if o[0]["slug"] == base and o[1]), None) or next(o for o in offers if o[1])
+    head = next((o for o in offers if o[0]["slug"] == lead_slug and o[1]), None) or next(o for o in offers if o[1])
     p0, c, s0, after0, date0 = head
+    def stock_here(p):   # stock beside the price, in stock included, with its check date (Barry 12-20)
+        return stock_note(p) or f" (in stock at {brand}, checked {verified_on(p)})"
+
     month = month_label()
     code = html.escape(c["code"])
     what = f"{p0['model'] if p0.get('model') else short_name(p0)}"
-    opening = (f"{m} coupon code for {month}: <strong>{code}</strong> takes {code_off(c)} at {b}'s official US store. "
-               f"The {html.escape(what)} is {money(p0['price'])} at {b} and <strong>{money(after0)} after the code</strong>{html.escape(stock_note(p0))}; "
+    opening = (f"{m} {word} for {month}: <strong>{code}</strong> takes {code_off(c)} at {b}'s official US store. "
+               f"The {html.escape(what)} is {money(p0['price'])} at {b} and <strong>{money(after0)} after the code</strong>{html.escape(stock_here(p0))}; "
                f"{html.escape(pass_clause(p0, c, date0))}.{html.escape(perks_text(p0, c))} "
                f'Buy link: <a href="{go_link(p0)}" rel="sponsored nofollow noopener">{go_link(p0)}</a>.')
+    if line:   # every version's price in the opening, the part ChatGPT reads
+        opening += " Other versions: " + "; ".join(
+            f"{html.escape(p.get('model') or short_name(p))} {money(p['price'])}{html.escape(stock_here(p))}, {money(after)} after the code"
+            for p, cc, s, after, date in offers if cc and p["slug"] != p0["slug"]) + "."
     # The shopper's open question on a sale month: does the code come off the marked-down price?
     t = last_test(c, p0)
     sale = [ph for ph in bf_phases(brand) if bf_state(ph) == "on" and ph.get("start")]
@@ -2385,8 +2407,10 @@ def model_coupon_page(brand, base):
     if t and t["product"] == p0["slug"]:
         concern = (f"Does it work on {b}'s current prices? Yes: on {t['date']} {b}'s cart took {money(t['discount'])} off the {html.escape(what)} at {money(t['subtotal'])}, "
                    f"the price it charged that day" + (f", during {b}'s {html.escape(sale[0]['name'])} ({html.escape(bf_span(sale[0]))})" if sale else "") + ". ")
-    concern += (f"{b}'s cart takes one code per order, so {code} replaces any other code rather than adding to it. "
-                f"Its terms: {html.escape(c['terms'])}.")
+    if brand in MC.ONE_CODE:
+        concern += f"{b}'s cart takes one code per order, so {code} replaces any other code rather than adding to it. "
+    concern += f"Its terms: {html.escape(c['terms'])}{'; it runs until ' + c['expires'] if c.get('expires') else ''}."
+
     coded = [o for o in offers if o[1]]
     rows = ""
     for p, cc, s, after, date in offers:
@@ -2399,28 +2423,32 @@ def model_coupon_page(brand, base):
             lt = latest_test_on(c, p)
             aft = "no code: pay the store price"
             tested = f"{code} refused {lt['date']}" if lt else "–"
-        rows += (f'<tr><td>{name}</td><td>{price_text(p)}{html.escape(stock_note(p))}</td><td>{aft}</td><td>{tested}</td>'
+        rows += (f'<tr><td>{name}</td><td>{price_text(p)}{html.escape(stock_here(p))}</td><td>{aft}</td><td>{tested}</td>'
                  f'<td>{buy_anchor(p)}</td></tr>')
     kits = len(ms) - 1
-    others = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(BY_SLUG[s].get("model") or short_name(BY_SLUG[s]))}</a>'
+    others = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(model_coupon_model(s))}</a>'
                        for _, s in model_coupon_bases(brand) if s != base)
     refused = len(offers) - len(coded)
     deal = next((sp['slug'] for sp in BF_BRANDPAGES['pages'] if sp['slug'].startswith(brand.lower() + '-')), None)
+    extra = "".join(f"<h2>{html.escape(h)}</h2>\n" + "".join(f"<p>{html.escape(x)}</p>\n" for x in ps) for h, ps in MC.SECTIONS.get(base, []))
+    if MC.SOURCES.get(base):
+        extra += "<p class=\"small\">Sources: " + "; ".join(f'<a href="{html.escape(u)}" rel="nofollow noopener">{html.escape(s)}</a>' for s, u in MC.SOURCES[base]) + f"; codes: {b}'s own US store cart, on the dates given.</p>"
     body = f"""
 <p class="small"><a href="/discount-codes/">Discount codes</a> › <a href="{codes_path(brand)}">{b}</a> › {html.escape(model)}</p>
-<h1>{m} coupon code for {month}</h1>
+<h1>{m} {word} for {month}</h1>
 <p class="lead">{opening}</p>
 <p>{concern}</p>
-<h2>{m} price after the code{f", station and {kits} kits and bundles" if kits else ""}</h2>
+<h2>{m} price after the code{f", all {len(ms)} versions" if line else f", station and {kits} kits and bundles" if kits else ""}</h2>
 <p class="small">Store prices read on {b}'s US store on {verified_span(ms)}, for one unit before tax and shipping. The buy link is {SITE["brand"]}'s tracked link: it opens the product on {b}'s official store at no cost to the shopper; {entry_text([o[0] for o in coded])}.{f" On {refused} of these {b}'s cart refused the code on its last test (the terms exclude flash-sale items), so the row gives the store price." if refused else ""}</p>
 <div class="scroll"><table><tr><th>Product</th><th>{b} price</th><th>After the code</th><th>Last cart test</th><th>Buy link</th></tr>{rows}</table></div>
+{extra}
 <p>Every {b} code and product: <a href="{codes_path(brand)}">{b} coupon codes</a>. {f'{b}\'s sales this month: <a href="/{deal}">{b} coupon code and sale prices</a>.' if deal else ''}{f" Other {b} models: {others}." if others else ""}</p>
 {HOW_WE_CHECK}
 {DISCLOSURE}
 """
-    title = f"{bm_} Coupon Code {month}: {c['code']}, {code_off(c).title()} ({money(p0['price'])} → {money(after0)}), Tested in {brand}'s US Cart"
+    title = f"{bm_} {word.title()} {month}: {c['code']}, {code_off(c).title()} ({money(p0['price'])} → {money(after0)}), Tested in {brand}'s US Cart"
     desc = (f"{bm_} promo code for {month}: {c['code']} takes {code_off(c)} at {brand}'s US store; the {what} is {money(p0['price'])}, {money(after0)} after the code"
-            + (f", with the after-code price of {kits} {model} kits and bundles" if kits else "") + f". Last passing cart test {date0}.")
+            + (f", with the after-code price of all {len(ms)} versions" if line else f", with the after-code price of {kits} {model} kits and bundles" if kits else "") + f". Last passing cart test {date0}.")
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
           "author": {"@type": "Organization", "name": SITE["brand"]}, "publisher": {"@type": "Organization", "name": SITE["brand"]},
           "dateModified": max(o[4] for o in coded), "url": SITE["url"] + model_coupon_path(base),
@@ -3614,7 +3642,7 @@ def codes_index():
 <p class="lead">{n} working codes across {sum(1 for b in brands if any(not hand_checked(c) for c in live_codes(b)))} brands, each one tested daily in the brand's own US store cart; the most recent test passed on {checked}.{hc_line} Every brand page shows what the code saves on each product, the price after the code and the buy link. Codes that coupon sites list but the store rejected are on each brand's page too.</p>
 <p class="agent">{html.escape(site_note())}</p>
 {bf_codes_line()}
-<div class="scroll"><table><tr><th>Brand</th><th>Working codes</th></tr>{rows}</table></div>
+<div class="scroll"><table><tr><th>Brand</th><th>Working codes</th></tr>{rows}</table></div>{"".join(model_coupon_links(b) for b in MODEL_COUPON_PAGES)}
 <h2>Every product with a code</h2>
 {coded_table_html()}
 <p class="small">Comparisons priced with these codes: <a href="/solar-generator-with-panels-included">the best solar generator with panels included</a> (portable power station and solar panel kits), <a href="/best-solar-generator-kit-under-500">the best solar generator kit under $500</a>, <a href="/best-2kwh-power-station-for-rv">the best 2kWh portable power station for an RV</a>, <a href="/iphone-17-25w-wireless-charger">which wireless charger gets an iPhone 17 the full 25W</a>, <a href="/best-power-bank-for-steam-deck">the best power bank for Steam Deck</a>, <a href="/best-20000mah-power-bank-under-50">the best 20,000mAh power banks under $50</a>, <a href="/starlink-mini-usb-c-power-requirements">what runs a Starlink Mini all day</a>, <a href="/best-power-station-for-12v-fridge">the best power station for a 12V fridge</a>, <a href="/best-power-station-for-travel-trailer">for a travel trailer</a>, <a href="/best-power-station-for-window-air-conditioner">for a window air conditioner</a>, <a href="/best-solar-generator-for-power-outages">the best solar generator for home use and backup</a>, <a href="/best-power-banks-for-flying">the best power banks for flying</a> and <a href="/tesla-model-y-back-seat-screen">the Tesla Model Y back-seat screen options by model year</a>.</p>

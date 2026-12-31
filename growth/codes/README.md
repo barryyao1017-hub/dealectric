@@ -95,6 +95,15 @@ Every new product and every new code goes through both checks before its page sh
    public twin back by hand. Public codes stay in `src/coupons.json` and keep being cart-tested, because rule 4
    needs them.
 
+## Model coupon pages (DLC-434; extended 2026-12-31, DLC-536)
+
+`MODEL_COUPON_PAGES` in `src/build.py` lists the models that get their own code page (`/<base>-coupon-code`). ChatGPT gives
+our code when a shopper names the product (19 of 25 "<product> discount code" chats on 12-31, against 4 of 9 for the bare
+brand), so add a model when its products sell and a chat with that question misses our code. Prices, stock and tests come
+from the records at every build. `src/modelcodes.py` holds the rest: a line of versions with no record of its own
+(`LINES`), pages that wait for the station to be back in stock (`STATION_ONLY`, the Apex 300), and hand-written sections,
+which carry only dated cart answers and lasting facts, because the store check does not reread them.
+
 ## Re-checking: the daily sweep (since 2026-10-22, DLC-46)
 
 **Since 2026-11-30 the cart checks run inside the daily store check (`growth/storecheck/README.md`), which orders them, records the answers and leaves retiring a code to its agent; the 06:37 launchd sweep is paused. The pacing and cart mechanics below still hold.**

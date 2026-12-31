@@ -135,7 +135,9 @@ def main(logs):
             c["result"] = "inconclusive"
         else:
             c["result"] = "works" if any(t["discount"] > 0 for t in c["tests"]) else "rejected"
-    order = {"works": 0, "rejected": 1, "inconclusive": 2, "pending": 3}   # pending: added untested (DLC-192), first sweep decides
+    order = {"works": 0, "rejected": 1, "inconclusive": 2, "pending": 3, "untested": 3}   # pending / untested: added before a cart test (DLC-192), first sweep decides
+    for c in data["codes"]:   # a status written by hand must not stop the day's merge (Phrozen AFF5 "untested", 2026-12-31)
+        order.setdefault(c["result"], 4)
     data["codes"].sort(key=lambda c: (order[c["result"]], not c.get("publish"), c["brand"], c["code"].upper()))
     with open(path, "w") as f:
         f.write('{\n "_notes": ' + json.dumps(data["_notes"], ensure_ascii=False) + ',\n "checked": ' + json.dumps(data["checked"]) + ',\n "codes": [\n')
