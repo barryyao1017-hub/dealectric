@@ -1,0 +1,206 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Autel's US store sells only two of its 50 A home chargers with a native NACS plug, the AC Lite NACS at $599 and the AC Single LoadAware NACS at $619, while the AC Single and AC Elite are listed only in J1772, so a NACS driver pays $20 more for load management, or buys the $439 AC Single plus a J1772-to-NACS adapter.",
+ "standout": 2,
+ "standout_why": "Compared with the ChatGPT answer, the Autel product listings (store text only, not the full pages), the Autel store home page, the two LoadAware blog posts, the autelenergy.us lineup page and innovativeautomotives.com. Each NACS listing states only its own connector. The store home page shows all the models and prices but never draws the conclusion. The LoadAware posts cover only that model. The autelenergy.us lineup page says the AC Single comes in J1772 and NACS, which could send a NACS buyer after a plain AC Single NACS that the US store does not list. innovativeautomotives.com says NACS is a separate SKU and names only the AC Lite. ChatGPT recommended the AC Single without saying it is J1772 only, then asked which EV the shopper owns. Not scored 3 because the raw prices sit on Autel's own pages, and the finding changes the pick only for NACS cars.",
+ "decides": "J1772 car: it confirms the AC Single 50A at $439, with the LoadAware J1772 at $609 for a tight panel. NACS car: the plain AC Single needs an adapter. With Lectron's 80 A UL 2252 J1772-to-NACS adapter it comes to $484.99, which is $114.01 less than the AC Lite NACS. If the buyer wants a native NACS plug, the LoadAware NACS beats the AC Lite NACS, because $20 more adds two CT sensors and a 5-year charger warranty. Two chargers on one circuit: choose the AC Elite over the AC Lite, because sources conflict on whether the Lite supports charger-to-charger balancing.",
+ "candidates": [
+  "Autel AC Single 50A J1772",
+  "Autel AC Single LoadAware 50A J1772",
+  "Autel AC Single LoadAware 50A NACS",
+  "Autel AC Lite 50A J1772",
+  "Autel AC Lite 50A NACS",
+  "Autel AC Lite 40A NEMA 14-50 J1772",
+  "Autel AC Elite 50A J1772",
+  "Lectron J1772 to Tesla (NACS) 80 A UL 2252 adapter"
+ ],
+ "findings": [
+  {
+   "product": "Autel AC Single 50A",
+   "label": "Vehicle connector and price",
+   "value": "J1772 only in the US store, hardwired, $439.00, in stock",
+   "source": "https://store.autelenergy.com/products/ac-single-charger-50a-ev-charger",
+   "source_title": "AC Single 50A Hardwired J1772 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. One variant (68269002228032). Store searches for 'NACS' and 'AC Single NACS' returned no plain AC Single with a NACS plug."
+  },
+  {
+   "product": "Autel AC Elite 50A",
+   "label": "Vehicle connector and price",
+   "value": "J1772 only in the US store; $459.00 in-body holster, $479.00 separate holster",
+   "source": "https://store.autelenergy.com/products/ac-elite-home-50a-ev-charger",
+   "source_title": "AC Elite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. The only two variants are the holster choices. evchargerlab.com says the Elite 50A also comes in NACS, but a store search for 'AC Elite' returned no such listing."
+  },
+  {
+   "product": "Autel AC Lite 50A NACS",
+   "label": "Native NACS price",
+   "value": "$599.00, in stock",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-12kw-ev-charger-nacs",
+   "source_title": "AC Lite 50A Hardwired NACS Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. The J1772 AC Lite 50A starts at $449.00, so the NACS plug adds $150 on this model."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A NACS",
+   "label": "Native NACS price",
+   "value": "$619.00, in stock",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-nacs-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired NACS Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py. $619 - $599 = $20 more than the AC Lite NACS, and $10 more than the $609 J1772 LoadAware."
+  },
+  {
+   "product": "Autel AC Lite 50A J1772",
+   "label": "Price by finish",
+   "value": "$449.00 Dark Gray or Silver; $459.00 Wood Grain or Sierra Blue",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-50a-ev-charger",
+   "source_title": "AC Lite 50A Hardwired J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read with storecheck.py."
+  },
+  {
+   "product": "Autel AC Lite 40A",
+   "label": "The plug-in version",
+   "value": "NEMA 14-50 plug, J1772, 40 A / 9.6 kW, $409.00",
+   "source": "https://store.autelenergy.com/products/ac-lite-home-40a-ev-charger",
+   "source_title": "AC Lite 40A Plug-In J1772 Level 2 EV Charger",
+   "read": "2026-12-31",
+   "note": "Read through storecheck.py search. It is the only plug-in unit those searches returned; every 50 A listing they returned is titled Hardwired."
+  },
+  {
+   "product": "general",
+   "label": "Autel's own page listing connector by model",
+   "value": "NACS: AC Lite 50A NACS and AC Single LoadAware 50A NACS. J1772: AC Single 50A, AC Lite 50A, AC Elite 50A, AC Single LoadAware 50A, AC Maxi 80A, AC Lite 40A",
+   "source": "https://store.autelenergy.com/blogs/blog/nacs-vs-j1772-which-home-ev-charger-should-you-buy",
+   "source_title": "NACS vs J1772: Which Home EV Charger Should You Buy?",
+   "read": "2026-12-31",
+   "note": "Taken from the product listings on the page. Its body text says Autel offers both versions 'across its home charging lineup', which the listings do not bear out."
+  },
+  {
+   "product": "Autel AC Single",
+   "label": "Conflicting connector claim on Autel's second US site",
+   "value": "'Both J1772 and NACS connector options available'",
+   "source": "https://autelenergy.us/pages/autel-energy-full-product-lineup",
+   "source_title": "Autel Energy | Full Product Lineup",
+   "read": "2026-12-31",
+   "note": "Covers the AC Single family for public, commercial and home use. In the US store, the NACS version found is the LoadAware kit."
+  },
+  {
+   "product": "general",
+   "label": "Sale end date on Autel's sale page",
+   "value": "January 2, 2027, 04:00 (UTC-5)",
+   "source": "https://store.autelenergy.com/pages/autelenergy-christmas-sales",
+   "source_title": "Christmas EV Charger Sale",
+   "read": "2026-12-31",
+   "note": "From the page's terms. The sale prices listed there match those read today: AC Single $439, AC Lite from $449, AC Lite NACS $599, LoadAware $609 / $619, AC Elite $459 / $479."
+  },
+  {
+   "product": "Lectron J1772 to Tesla (NACS) 80 A UL 2252 adapter",
+   "label": "Adapter that lets a J1772 Autel charge a NACS car",
+   "value": "80 A at 240 V AC, UL 2252 certified, $45.99",
+   "source": "https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp",
+   "source_title": "Lectron J1772 to Tesla (NACS) EV Adapter | 240V | 80 Amp | UL 2252 Certified",
+   "read": "2026-12-31",
+   "note": "Read through storecheck.py search. For Level 1 and Level 2 J1772 chargers. Lectron names Tesla Model S, 3, X and Y plus other NACS cars. $439.00 + $45.99 = $484.99, which is $114.01 below the AC Lite NACS. The adapter changes the plug only, not the current limit."
+  },
+  {
+   "product": "general",
+   "label": "Autel on Tesla adapters",
+   "value": "'Most Tesla owners already receive a compact J1772-to-NACS adapter with their vehicle.'",
+   "source": "https://store.autelenergy.com/blogs/blog/nacs-vs-j1772-which-home-ev-charger-should-you-buy",
+   "source_title": "NACS vs J1772: Which Home EV Charger Should You Buy?",
+   "read": "2026-12-31",
+   "note": "Autel's claim. An owner who already has one can use the $439 AC Single with nothing extra."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A",
+   "label": "What load management needs",
+   "value": "Two CT sensors included, wired straight to the charger; no separate smart meter, and no Wi-Fi for ongoing balancing",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Maker's claim, read with storecheck.py. J1772 version $609.00. The charger has a 5-year replacement warranty and the CT sensors a separate 3-year one."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A",
+   "label": "CT sensor lead limit",
+   "value": "16.4 ft (5 m) leads included; up to 98 ft (30 m) with compatible extension cables sold separately",
+   "source": "https://store.autelenergy.com/blogs/blog/autel-single-ct-home-ev-charger-review-50-amp-smart-load-management",
+   "source_title": "Autel Single CT Home EV Charger Review: 50 Amp Smart Load Management",
+   "read": "2026-12-31",
+   "note": "Decides whether the charger can sit far from the main panel. A store search for 'extension cable' returned no such cable."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A",
+   "label": "Current settings and circuit",
+   "value": "Hardware limit 16 A to 50 A; app 6 A to 50 A within that limit; full 50 A needs a 70 A circuit",
+   "source": "https://store.autelenergy.com/products/ac-single-ct-50a-j1772-ev-charger-200a-dual-ct",
+   "source_title": "AC Single LoadAware 50A Hardwired J1772 Level 2 EV Charger with Dual CT",
+   "read": "2026-12-31",
+   "note": "Autel's breaker article (https://store.autelenergy.com/blogs/blog/why-does-my-ev-charger-keep-tripping-the-breaker) gives 48 A on a 60 A breaker and 40 A on a 50 A breaker."
+  },
+  {
+   "product": "Autel AC Single LoadAware 50A",
+   "label": "Solar surplus charging",
+   "value": "Autel's solar article ties it to the Single CT charger, in 50 A NACS and J1772 versions",
+   "source": "https://store.autelenergy.com/blogs/blog/how-to-use-excess-solar-power-to-charge-your-ev-at-home",
+   "source_title": "How to Use Excess Solar Power to Charge Your EV at Home",
+   "read": "2026-12-31",
+   "note": "The article limits it to 'compatible solar setups' and names no inverter. It does not say the AC Lite, AC Elite or AC Single lack the feature."
+  },
+  {
+   "product": "Autel AC Elite 50A",
+   "label": "Load management support",
+   "value": "'ALM requires compatible additional hardware, while DLB works between chargers without additional hardware.'",
+   "source": "https://slickdeals.net/f/20507958-autel-ac-elite-home-50a-12kw-ev-charger-w-separate-holster-459-free-shipping?p=188647266",
+   "source_title": "Autel AC Elite Home 50A 12kW EV Charger w/ Separate Holster",
+   "read": "2026-12-31",
+   "note": "Second-hand: a deal post of December 10, 2026 that appears to repeat Autel's listing copy. ALM adjusts to the house; DLB splits power between chargers. ChatGPT's table gave the Elite a plain 'No' for built-in load management, which leaves this out. The hardware is not named."
+  },
+  {
+   "product": "Autel AC Lite 50A / AC Elite 50A",
+   "label": "Independent reading of ALM and DLB",
+   "value": "Both 50 A models are advertised with ALM (extra hardware required) and DLB; the guide says not to extend this to older, regional or plug-in Lite units",
+   "source": "https://evchargingnation.com/autel-home-charger-buying-guide/",
+   "source_title": "Autel Home Charger Guide: Lite, Elite and Installation",
+   "read": "2026-12-31",
+   "note": "The guide checked Autel's pages in November 2026. It also reports that the 40 A Lite page contradicts itself: a newer description advertises DLB while a lower FAQ says the model has neither."
+  },
+  {
+   "product": "Autel AC Lite 50A",
+   "label": "Disputed: two Lites sharing one circuit",
+   "value": "Owner Jason Gross ran two units with DLB for about a month, while Autel support told them DLB was only on the Elite",
+   "source": "https://evchargingstations.com/chargerreviews/autel-maxicharger-lite-50-amp/",
+   "source_title": "Autel MaxiCharger Lite 50-Amp EV Charging Station Review",
+   "read": "2026-12-31",
+   "note": "Reader comment of November 23, 2025, not verified by the site. The review itself says the Lite can power share with up to 6 other MaxiChargers. evchargerlab.com says the Lite has no DLB. Get Autel's answer in writing before buying two."
+  },
+  {
+   "product": "Autel AC Lite 50A",
+   "label": "Cold cable result and score",
+   "value": "Cable came out stiff at -16 °F and did not pass the cold-cable test; 83 ChargerRater points",
+   "source": "https://evchargingstations.com/chargerreviews/autel-maxicharger-lite-50-amp/",
+   "source_title": "Autel MaxiCharger Lite 50-Amp EV Charging Station Review",
+   "read": "2026-12-31",
+   "note": "Tom Moloughney's test of the hardwired 50 A Lite. It did pass the cold-weather power test. The score does not carry over to the AC Single, LoadAware or AC Elite."
+  }
+ ],
+ "unsourced": [
+  "Full text of the Autel product pages, including FAQs, spec tables and comparison blocks: the store returned HTTP 429 on every page read, so product-page facts come from the store's listing text through storecheck.py.",
+  "Manual text for the AC Single (UL V1.0 and V2.2), AC Lite and AC Elite, and Autel's 'DLB and ALM V2' guide: the PDFs were found, but their text could not be extracted with the tools allowed in this job. No manual-based cell is given.",
+  "Whether a plain AC Single can be upgraded later with CT sensors, or supports ALM or DLB: searches found no retrofit kit or Autel statement.",
+  "Which energy meter Autel approves for ALM on a US split-phase AC Lite or AC Elite: search excerpts pointed to Eastron meters in Autel's DLB/ALM guide and in a customer review, but no US document could be opened to confirm it.",
+  "The largest main service the LoadAware CT sensors are rated for: '200a' appears only in the product URL, and none of the Autel text read gives a rating.",
+  "Compatible solar inverters for the LoadAware: Autel says only 'compatible' solar setups.",
+  "A named independent test of the AC Single or LoadAware: none found."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 104,
+  "cost_usd_list": 3.7012783000000007
+ }
+}

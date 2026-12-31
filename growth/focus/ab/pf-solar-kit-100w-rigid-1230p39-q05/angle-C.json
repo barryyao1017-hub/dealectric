@@ -1,0 +1,243 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that Renogy's $32.99 Wanderer Li 30A controller, the one Renogy packs with its own 100 W N-type panel, takes 25 V at most from the panel. That rules out the Callsun (26.02 V open-circuit) and Renogy's 100 W bifacial (28.5 V) by label, and leaves the HQST pick (24.3 V) only 0.7 V of room before cold weather raises its voltage.",
+ "standout": 2,
+ "standout_why": "Compared against these pages:\n- Off Grid Ninja (cited) lists every panel's Voc and says cold raises it. It names no controller's voltage limit and no power station limit, and does not mention JJN. It calls a cheap PWM controller fine for the HQST.\n- GearRanking's HQST page (cited) says the panel 'works with any common PWM or MPPT controller', which a 25 V limit contradicts in cold weather.\n- GearRanking's 27-panel ranking lists no Voc or Vmp.\n- SolarGenAdvisor gives the Wanderer's 400 W limit but not its 25 V limit. It does cover the 12-28 V and 60 V station limits, so the station half of this angle is only partly new.\n- Own Your Watts (Renogy, ECO-WORTHY and versus pages) and SolarReviews give no controller voltage figure.\n- The Callsun and HQST store pages were rate-limited (HTTP 429), so only their product feed text was read. It has no controller voltage limit.\nNot rated 3 because the finding decides the pick only for shoppers using a 25 V controller or a 28-30 V power station.",
+ "decides": "It splits the pick by what the panel plugs into.\n- HQST: still the cheapest listed panel read today ($59.99). Pair it with a controller rated well above 25 V, such as a 75 V Victron or the 100 V Renogy Rover 2. On the 25 V Wanderer it reaches the limit at a cell temperature of about 60 F.\n- 25 V Wanderer: the safe matches are the Renogy 100W N-Type (22.79 V, the pairing Renogy sells) and the JJN 100 W (20.8 V, the most headroom). The JJN also has the highest working current of the panels compared (5.7 A), which is what a PWM controller passes to a 12 V battery.\n- Callsun and the Renogy bifacial: both need a higher-voltage controller, ideally MPPT. ChatGPT's third pick should carry that warning.\n- JJN honestly wins the 'cheap 12 V PWM setup' segment, not the whole question. First confirm 20.8 V on JJNSOLAR's current $79 N-type listing. The figure opened here is for the 23% JJN panel, which matches the $75 P-type.",
+ "candidates": [
+  "JJNSOLAR 100W N-Type",
+  "JJNSOLAR 100W P-Type",
+  "HQST 100W 9BB (HSP100DL-36)",
+  "Renogy 100W N-Type (RSP100DC)",
+  "Renogy 100W N-Type Bifacial (RSP100DCT)",
+  "Callsun 100W N-Type 16BB (DB100W)",
+  "ECO-WORTHY 100W N-Type"
+ ],
+ "findings": [
+  {
+   "product": "Renogy Wanderer Li 30A PWM controller",
+   "label": "Maximum panel (PV) input voltage",
+   "value": "25 V DC",
+   "source": "https://www.manualslib.com/manual/2863261/Renogy-Wanderer-30a-Pwm.html",
+   "source_title": "Renogy Wanderer 30A PWM Manual (ManualsLib copy)",
+   "read": "2026-12-30",
+   "note": "Manual text: 'Ensure input voltage does not exceed 25 VDC to prevent permanent damage', and use the panel's open-circuit voltage (Voc) to check. The copy is titled Wanderer 30A PWM; Crimp Studio's Wanderer 30A page also gives 25 V."
+  },
+  {
+   "product": "Renogy Wanderer Li 30A PWM controller",
+   "label": "Second source for the 25 V limit, and battery type",
+   "value": "25 V open-circuit limit; 12 V batteries only",
+   "source": "https://crimp.studio/component/mppt-renogy-wanderer-30/",
+   "source_title": "Renogy Wanderer 30A wiring diagram, cable & fuse size (Crimp Studio)",
+   "read": "2026-12-30",
+   "note": "The page also advises checking the array's cold-weather open-circuit voltage."
+  },
+  {
+   "product": "Renogy Wanderer Li 30A PWM controller",
+   "label": "Price",
+   "value": "$32.99, in stock",
+   "source": "https://www.renogy.com/products/wanderer-li-30a-pwm-charge-controller",
+   "source_title": "Wanderer Li 30A PWM Charge Controller",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. Dealectric already lists it as renogy-wanderer-li-30a-pwm-charge-controller."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Maker's own pairing",
+   "value": "Renogy's 100W 12V kit ($159.99) packs the 100 W N-type panel with the Wanderer Li 30A, expandable to 400 W with 'more of the same solar panels'",
+   "source": "https://www.renogy.com/products/100w-12v-solar-panel-kit",
+   "source_title": "100W 12V Solar Panel Kit",
+   "read": "2026-12-30",
+   "note": "Description read with storecheck. By the 25 V limit, extra panels must go in parallel: two in series would be 45.58 V."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Voltage and headroom on the 25 V controller",
+   "value": "22.79 V open-circuit, 19.97 V working; 2.21 V under the limit",
+   "source": "https://chargedreviews.com/panels/renogy-rsp100dc-us",
+   "source_title": "Renogy 100/175/200W N-Type Solar Panel - 100W / 1 Piece (Charged Reviews, citing Renogy's datasheet)",
+   "read": "2026-12-30",
+   "note": "Voc coefficient -0.26%/C. Our arithmetic: 2.21/22.79 = 9.7%; 9.7/0.26 = 37 C below 25 C, so it reaches 25 V at a cell temperature of about -12 C (10 F). Also listed: 15 A maximum series fuse, 600 V maximum system voltage."
+  },
+  {
+   "product": "Renogy 100W N-Type (RSP100DC)",
+   "label": "Price",
+   "value": "$109.99 for one, in stock",
+   "source": "https://www.renogy.com/products/renogy-n-type-solar-panel",
+   "source_title": "100/175/200W N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "100W / 1 Piece variant, read with storecheck. GearRanking showed $90.99 at Amazon on 2026-12-30; Amazon blocked our own check."
+  },
+  {
+   "product": "HQST 100W 9BB (HSP100DL-36)",
+   "label": "Voltage and headroom on the 25 V controller",
+   "value": "24.3 V open-circuit, 20.4 V working; 0.7 V under the limit",
+   "source": "https://www.gearranking.com/rigid-solar-panels/hqst-100w-rigid/",
+   "source_title": "HQST 100W 12V Rigid Review: Rating, Price per Watt & Specs (GearRanking)",
+   "read": "2026-12-30",
+   "note": "Voc coefficient -0.3%/C as GearRanking lists it (rounded). Our arithmetic: 0.7/24.3 = 2.9%; 2.9/0.3 = 9.6 C below 25 C, so it reaches 25 V at a cell temperature of about 15 C (60 F). Off Grid Ninja gives the same 24.3 V and 20.4 V."
+  },
+  {
+   "product": "HQST 100W 9BB (HSP100DL-36)",
+   "label": "Price and maker's compatibility claim",
+   "value": "$59.99 for one, in stock; HQST says it works with '12V battery systems and most standard solar charge controllers'",
+   "source": "https://hqsolarpower.com/products/100-watt-12-volt-9bb-cell-monocrystalline-solar-panel",
+   "source_title": "HQST 100W 12V 9BB Monocrystalline Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; compare-at price $109.99. The description text gives no open-circuit voltage."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB (DB100W)",
+   "label": "Over the 25 V controller limit by label",
+   "value": "26.02 V open-circuit, 22.68 V working, 4.41 A",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026): Real Prices, Specs and Daily Output (Off Grid Ninja)",
+   "read": "2026-12-30",
+   "note": "1.02 V over the Wanderer's 25 V before any cold-weather rise. Off Grid Ninja advises MPPT for this panel because PWM wastes its extra voltage, but does not mention a controller voltage limit."
+  },
+  {
+   "product": "Callsun 100W N-Type 16BB (DB100W)",
+   "label": "Price and stock",
+   "value": "$74.99 for one, available",
+   "source": "https://callsunsolar.com/products/100watt-solar-panel-n-type-16bb",
+   "source_title": "100W N-Type Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; the store feed marks it available. ChatGPT called it backordered. The page itself was rate-limited, so check it for a dispatch notice."
+  },
+  {
+   "product": "Renogy 100W N-Type Bifacial (RSP100DCT)",
+   "label": "Over the 25 V controller limit by label",
+   "value": "28.5 V open-circuit, 23.6 V working, 4.24 A",
+   "source": "https://chargedreviews.com/panels/renogy-rsp100dct-us",
+   "source_title": "Renogy 100/200W N-Type Bifacial Solar Panel - 100W / 1 Piece (Charged Reviews, citing Renogy's datasheet)",
+   "read": "2026-12-30",
+   "note": "3.5 V over the limit of Renogy's own Wanderer 30A, and 0.5 V over the 28 V limit of small stations such as the BLUETTI Elite 30 V2. Voc coefficient -0.26%/C."
+  },
+  {
+   "product": "Renogy 100W N-Type Bifacial (RSP100DCT)",
+   "label": "Price",
+   "value": "$111.99 for one, in stock",
+   "source": "https://www.renogy.com/products/100-200w-n-type-bifacial-solar-panel",
+   "source_title": "100/200W N-Type Bifacial Solar Panel",
+   "read": "2026-12-30",
+   "note": "100W / 1 Piece variant, read with storecheck."
+  },
+  {
+   "product": "JJNSOLAR 100W (23%, 10BB version)",
+   "label": "Voltage and headroom on the 25 V controller",
+   "value": "20.8 V open-circuit, 17.5 V working, 5.7 A working, 6.4 A short-circuit; 4.2 V under the limit",
+   "source": "https://www.gearranking.com/compare/jjn-100w-rigid-vs-renogy-100w-rigid/",
+   "source_title": "Renogy 100W N-Type Rigid vs JJN 100W 12V Rigid (GearRanking)",
+   "read": "2026-12-30",
+   "note": "Lowest voltage and highest working current of the panels compared here. GearRanking describes the 10BB, 23% panel, which matches JJNSOLAR's P-type listing, not the 25% N-type. No Voc coefficient is listed. Our arithmetic: voltage would have to rise 20% to reach 25 V."
+  },
+  {
+   "product": "JJNSOLAR 100W N-Type",
+   "label": "Price and stock",
+   "value": "$79.00 for one, in stock; the 2, 3 and 4 packs are sold out",
+   "source": "https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs",
+   "source_title": "100W N-Type Solar Panels",
+   "read": "2026-12-30",
+   "note": "Variant 100Wx1, id 52890765787352, read with storecheck. The description gives no voltage."
+  },
+  {
+   "product": "JJNSOLAR 100W P-Type",
+   "label": "Price and stock",
+   "value": "$75.00 for one, in stock; the 2, 3 and 4 packs are sold out",
+   "source": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs",
+   "source_title": "100W P-Type Solar Panels",
+   "read": "2026-12-30",
+   "note": "Variant 100Wx1, id 52892751069400, read with storecheck."
+  },
+  {
+   "product": "ECO-WORTHY 100W N-Type",
+   "label": "Two different voltages published for its 100 W N-type panel",
+   "value": "22.7 V open-circuit on the single panel (Off Grid Ninja); 24.5 V open-circuit, 20.2 V working in ECO-WORTHY's 4 x 100 W N-type kit",
+   "source": "https://www.eco-worthy.com/products/400w-12v-4-100w-panel-off-grid-solar-panel-kits-with-1-2kwh-lithium-battery",
+   "source_title": "ECO-WORTHY 400W 12V (4x100W) Off Grid Solar Kit",
+   "read": "2026-12-30",
+   "note": "Kit text read with storecheck; same size and weight as the single panel (35.24 x 23.03 x 1.37 in, 14.55 lb). Kit Voc coefficient -0.38%/C. Our arithmetic, using that coefficient for both: a 24.5 V panel reaches 25 V at about 20 C (67 F) cell temperature, a 22.7 V panel at about -2 C (29 F). Buyers should read the label on the panel they receive. The single panel is $89.00 at ECO-WORTHY today."
+  },
+  {
+   "product": "general",
+   "label": "What a PWM controller delivers from each panel into a 12 V battery",
+   "value": "At 13.3 V: JJN about 76 W, Renogy N-Type 67 W, HQST 65 W, Callsun 59 W, Renogy bifacial 56 W",
+   "source": "https://offgridninja.com/blog/best-100-watt-solar-panels",
+   "source_title": "Best 100 Watt Solar Panels (2026): Real Prices, Specs and Daily Output (Off Grid Ninja)",
+   "read": "2026-12-30",
+   "note": "Our estimate, not a test: working current x 13.3 V (5.7, 5.01, 4.91, 4.41 and 4.24 A). Off Grid Ninja states the principle that PWM pulls the panel down to battery voltage, and gives the HQST, Callsun and Renogy currents. The JJN current is from GearRanking's comparison page. Ignores heat and wiring loss."
+  },
+  {
+   "product": "Victron SmartSolar MPPT 75/10 and 75/15",
+   "label": "Controller limits that fit every panel here",
+   "value": "75 V maximum open-circuit; 145 W (75/10) and 220 W (75/15) of panel at 12 V; the panel must exceed battery voltage + 5 V to start",
+   "source": "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/technical-specifications.html",
+   "source_title": "9. Technical specifications (Victron SmartSolar MPPT manual)",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: with the battery at 14.2 V the panel needs 19.2 V to start. A single JJN clears that by only 1.6 V at 25 C and loses voltage in heat, so one JJN suits PWM better than this MPPT; the Renogy N-Type clears it by 3.6 V."
+  },
+  {
+   "product": "Renogy Rover 2 20A MPPT controller",
+   "label": "Controller limits that fit every panel here",
+   "value": "100 V DC maximum, 15-100 V DC input range, 300 W of panel at 12 V",
+   "source": "https://www.caravanrvcamping.com.au/product/renogy-rover-2-20a-compact-mppt-charge-controller-with-bluetooth",
+   "source_title": "Renogy Rover 2 20A Compact MPPT Charge Controller with Bluetooth (Caravan RV Camping)",
+   "read": "2026-12-30",
+   "note": "Australian retailer's spec list; Renogy's US page was not opened. Dealectric lists it as renogy-rover-2-20a-mppt-charge-controller."
+  },
+  {
+   "product": "BLUETTI Elite 30 V2",
+   "label": "Which outside panels it accepts",
+   "value": "Third-party panels with 12-28 V open-circuit and MC4 connectors; 200 W maximum",
+   "source": "https://www.manua.ls/bluetti/elite-30-v2/manual",
+   "source_title": "User manual Bluetti Elite 30 V2 (manua.ls)",
+   "read": "2026-12-30",
+   "note": "Excludes the Renogy bifacial (28.5 V) by label. The Callsun has 1.98 V of room. The HQST reaches 28 V at about -26 C (-14 F) cell temperature by the same arithmetic. The 10 A input limit is on Charged Reviews' Elite 30 V2 page, citing the manual."
+  },
+  {
+   "product": "EcoFlow RIVER 2",
+   "label": "Panel voltage limit",
+   "value": "11-30 V, 8 A, 110 W maximum; panel output must be under 30 V 'to avoid product damage'",
+   "source": "https://manuals.ecoflow.com/us/product/river-2-portable-power-station?lang=en_US",
+   "source_title": "EcoFlow RIVER 2 & RIVER 2 240 Portable Power Station User Manual",
+   "read": "2026-12-30",
+   "note": "The Renogy bifacial fits at 25 C but reaches 30 V at about 5 C (41 F) cell temperature: 1.5/28.5 = 5.3%; 5.3/0.26 = 20 C below 25 C."
+  },
+  {
+   "product": "Anker SOLIX C300 DC",
+   "label": "Panel voltage limit",
+   "value": "11-28 V, 8.2 A, 100 W maximum, XT60 connector",
+   "source": "https://citedspecs.com/products/portable-power-stations/anker-solix-c300-dc/",
+   "source_title": "Anker SOLIX C300 DC Specs and Solar Panel Compatibility (Cited Specs)",
+   "read": "2026-12-30",
+   "note": "Attributed to Anker by the page. Same exclusion as the Elite 30 V2. An MC4 rigid panel needs an MC4-to-XT60 cable."
+  },
+  {
+   "product": "general",
+   "label": "How many of these panels fit in series on a 60 V power station",
+   "value": "Two of any of them, never three",
+   "source": "https://www.solargenadvisor.com/best-100-watt-solar-panel/",
+   "source_title": "Best 100W Portable Solar Panel & 100 Watt Solar Panel Kit 2026 (SolarGenAdvisor)",
+   "read": "2026-12-30",
+   "note": "SolarGenAdvisor says most 1 kWh-class stations top out at 60 V. Our arithmetic at 25 C, two in series: JJN 41.6 V, Renogy N-Type 45.6 V, HQST 48.6 V, Callsun 52.0 V, Renogy bifacial 57.0 V (reaches 60 V at about 5 C / 41 F cell temperature). Three of the lowest-voltage panel, the JJN, make 62.4 V. SolarGenAdvisor already covers the Renogy N-Type case."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR 100W N-Type, open-circuit voltage on the maker's current $79 listing: jjnsolar.com returned HTTP 429 on every page fetch. A search result quoted 20.8 V open-circuit from an older JJNSOLAR N-type page that is now a 404 in the store feed, so it was not opened. Confirm before publishing a JJN N-type cell.",
+  "JJN 100 W voltage temperature coefficient: looked at GearRanking, search results and the store feed; no figure found, so no cold-weather temperature is given for it.",
+  "Callsun voltage temperature coefficient: search results quote -0.25%/K from its manual on manuals.plus, but that page and the device.report copy returned 403, so no cold-weather temperature is given for it.",
+  "HQST's own datasheet or manual with the voltage coefficient and series fuse rating: none found; the coefficient used is GearRanking's.",
+  "Renogy's own web page stating the Wanderer's 25 V limit: search results quote 25 V from Renogy's product and FAQ pages, but the product page returned 429 and the FAQ pages loaded without their body text. One search summary also says a copy of the Wanderer Li manual has a safety line reading 50 V DC against the 25 V spec; that copy was not opened.",
+  "Renogy Adventurer Li 30A ($82.99 today) panel input limit: search results say 50 V DC, but no page stating it could be opened, so it is not offered as the fix.",
+  "ECO-WORTHY's single-panel page (voltage, coefficient, fuse): HTTP 429.",
+  "Amazon prices for JJN, HQST, Callsun and the Wanderer: Amazon blocked the check.",
+  "A documented case of a single 100 W panel tripping or damaging a 25 V controller in cold weather: searched, none found. The cold-weather temperatures here are our arithmetic from published coefficients."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 141,
+  "cost_usd_list": 5.075878800000001
+ }
+}

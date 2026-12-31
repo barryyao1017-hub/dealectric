@@ -1,0 +1,240 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got states that ACOPOWER contradicts itself on the PTK 200W's controller: the store page ChatGPT cited says MPPT, but ACOPOWER's own HY-PTK-2x100 page lists '20A ProteusX Waterproof PWM' as the one controller in the kit, and ACOPOWER sells the ProteusX 20A as a PWM controller.",
+ "standout": 3,
+ "standout_why": "Compared with the ACOPOWER PTK store page (cited; description read through the store feed), which says only 'Advanced MPPT Technology' and lists '1 x 20A charge controller' without a model. ChatGPT repeated that as '20A MPPT' and built its 'Best for charging efficiency' pick on it. ACOPOWER's PLK kit page (result 25) names a 20A controller but not PWM or MPPT. The contradicting ACOPOWER page, https://www.acopower.com/pages/hy-ptk-2x100, is not in ChatGPT's result list. Limits: the Camping World PTK page returned only menus to my reader, Home Depot returned 403, and the full Renogy, ACOPOWER and ZOUPW product pages returned 429 on every try, so I read those three stores' titles, prices and any description text through the store feed only. Not every rival page was read in full.",
+ "decides": "It removes the reason to pay $399 for the ACOPOWER PTK over the Renogy at $322.99: the MPPT claim is contradicted by the maker's own kit page, so the PTK should not be ranked or labelled as the MPPT pick until ACOPOWER confirms which controller ships. The Renogy 200W N-Type kit stays first for a 12 V battery on price and on a published controller limit its panel stays under. If the PTK keeps a row, describe the controller as 'ACOPOWER's pages disagree: MPPT on the store page, ProteusX PWM on the kit page'. For a shopper who wants MPPT, the Lensun 200W foldable panel with the 20A MPPT controller option ($329) is the one I found whose store sells the controller by that name, but it is a folding laminated panel with a plug-in controller, not a framed suitcase with one mounted. Second pairing rule: these controllers are for batteries. ACOPOWER's 100W and 120W kit manuals send power stations to the MC4 leads instead, and Rich Solar sells a separate no-controller version for power stations.",
+ "candidates": [
+  "Renogy 200W 12V N-Type Portable Solar Panel Suitcase Kit (RNG-KIT-STCS200DC-VOY20)",
+  "ACOPOWER PTK 200W Portable Solar Panel Kit Briefcase (HY-PTK-2x100)",
+  "ACOPOWER PLK 200W Portable Solar Panel Kit",
+  "Rich Solar MEGA 200 Portable Briefcase Charging Kit",
+  "ZOUPW 200W Portable Solar Suitcase",
+  "Lensun 200W 12V Waterproof Foldable Solar Panel + 20A MPPT Solar Controller"
+ ],
+ "findings": [
+  {
+   "product": "ACOPOWER PTK 200W (HY-PTK-2x100)",
+   "label": "Controller, per ACOPOWER's kit page",
+   "value": "20A ProteusX Waterproof PWM, quantity 1, with 2 x 100 Watt Eclipse Solar Suitcase",
+   "source": "https://www.acopower.com/pages/hy-ptk-2x100",
+   "source_title": "HY-PTK-2x100 | ACOPOWER",
+   "read": "2026-12-30",
+   "note": "Opened twice. The page also says 'With utilizing smart PWM technology, the ACOPower controller provides efficient, stable, and safe charging', and does not mention MPPT. I saw no date on it, so which page is newer is not known."
+  },
+  {
+   "product": "ACOPOWER PTK 200W (HY-PTK-2x100)",
+   "label": "Controller, per ACOPOWER's store page",
+   "value": "'Advanced MPPT Technology with High Tracking Efficiency up to 99.5%'; package list says '1 x 20A charge controller' with no model",
+   "source": "https://www.acopower.com/products/hy-ptk-2x100",
+   "source_title": "ACOPower Ptk 200W Portable Solar Panel Kit Briefcase",
+   "read": "2026-12-30",
+   "note": "Description text read through the store feed (storecheck.py). This is the page ChatGPT cited. It conflicts with ACOPOWER's kit page above."
+  },
+  {
+   "product": "ACOPOWER ProteusX 20A controller",
+   "label": "Controller type",
+   "value": "PWM, 12 V / 24 V, sold as 'ProteusX 20A PWM Solar Charge Controller', $65.90",
+   "source": "https://www.acopower.com/products/proteus-20a-solar-charge-controller",
+   "source_title": "ProteusX 20A PWM Solar Charge Controller",
+   "read": "2026-12-30",
+   "note": "Read through the store feed. ACOPOWER calls it its 'first waterproof PWM charge controller'."
+  },
+  {
+   "product": "ACOPOWER PTK 200W (HY-PTK-2x100)",
+   "label": "Battery types, per ACOPOWER's kit page",
+   "value": "8 types: Lithium-ion, LiFePO4, LTO, Gel, AGM, Flooded, Crystal and Calcium",
+   "source": "https://www.acopower.com/pages/hy-ptk-2x100",
+   "source_title": "HY-PTK-2x100 | ACOPOWER",
+   "read": "2026-12-30",
+   "note": "Maker's claim. The setting has to be changed by hand; see the default setting below."
+  },
+  {
+   "product": "ACOPOWER foldable kits (ProteusX 20A)",
+   "label": "Default battery setting",
+   "value": "AGM; hold BATTERY TYPE for 3 seconds to change it, and the controller remembers the choice",
+   "source": "https://support.acopower.com/kb/portable-solar-panels/faq-foldable-solar-panel-kit-suitcase",
+   "source_title": "FAQ: Foldable Solar Panel Kit Suitcase / Briefcase",
+   "read": "2026-12-30",
+   "note": "A LiFePO4 owner must change this before first use. ACOPOWER's 120W kit manual warns that an incorrect battery type setting may damage the battery."
+  },
+  {
+   "product": "ACOPOWER foldable kits (ProteusX 20A)",
+   "label": "Connection order",
+   "value": "Battery first, then panel; the reverse order shows error b03",
+   "source": "https://support.acopower.com/kb/portable-solar-panels/faq-foldable-solar-panel-kit-suitcase",
+   "source_title": "FAQ: Foldable Solar Panel Kit Suitcase / Briefcase",
+   "read": "2026-12-30",
+   "note": "The error appears when the controller sees a panel before it has identified the battery."
+  },
+  {
+   "product": "ACOPOWER PTK 120W (HY-PTK-120WPX20A manual)",
+   "label": "12 V battery versus power station",
+   "value": "The controller 'must be used to charge 12V batteries'; for solar generators with a built-in controller, use the supplied MC4 cables instead",
+   "source": "https://support.acopower.com/kb/portable-solar-panels/user-manual-of-hy-ptk-120wpx20a",
+   "source_title": "User Manual of HY-PTK-120WPX20A",
+   "read": "2026-12-30",
+   "note": "Manual for the 120W sibling. ACOPOWER's support site lists no PTK 200W manual, so attribute this to the 120W kit. It says an adapter may be needed from the power station's seller."
+  },
+  {
+   "product": "ACOPOWER PTK 100W (HY-PTK-100WPX20A manual)",
+   "label": "Exclusions and expansion ceiling",
+   "value": "200 W of panel maximum; solar generators that need 24 V are not supported",
+   "source": "https://support.acopower.com/kb/portable-solar-panels/user-manual-of-hy-ptk-100wp20a",
+   "source_title": "User Manual of HY-PTK-100WPX20A",
+   "read": "2026-12-30",
+   "note": "Manual for the 100W sibling, which it calls a 20A PWM waterproof charge controller. If the same ceiling applies to the 200W kit, it is already at it (inference)."
+  },
+  {
+   "product": "Renogy 200W suitcase (Voyager 20A PWM)",
+   "label": "Controller input limits",
+   "value": "12 V battery: 25 V open-circuit and 260 W maximum; 24 V battery: 55 V and 520 W",
+   "source": "https://www.manualslib.com/manual/3650274/Renogy-Rng-Kit-Stcs100d-Voy20.html?page=20",
+   "source_title": "Renogy RNG-KIT-STCS100D-VOY20 User Manual, page 20, Technical Specifications",
+   "read": "2026-12-30",
+   "note": "Renogy's 2024 manual for the earlier 100W/200W suitcase (STCS100D and STCS200D). offgridpowerboom.com, citing Renogy's manual for the current G1 kit, gives the same limits. Arithmetic: two 200 W suitcases are 400 W, over the 260 W limit on a 12 V battery."
+  },
+  {
+   "product": "Renogy 200W N-Type (RNG-KIT-STCS200DC-VOY20-US)",
+   "label": "Panel voltage and current",
+   "value": "21.47 V open-circuit, 18.65 V and 11.05 A at maximum power, 11.89 A short-circuit; 28.46 lb",
+   "source": "https://offgridpowerboom.com/solar-dc-well-pump-suitcase-voc/",
+   "source_title": "Solar DC well pump path: suitcase Voc and 12-30 V sizing",
+   "read": "2026-12-30",
+   "note": "Off Grid Power Boom, quoting Renogy's product page and G1 manual (rechecked by them 2026-09-11). 3.53 V under the Voyager's 25 V limit for a 12 V battery at test conditions; cold raises panel voltage."
+  },
+  {
+   "product": "Renogy 200W, earlier non-N-Type suitcase",
+   "label": "Panel voltage of the older version",
+   "value": "24.3 V open-circuit",
+   "source": "https://en.best-batteries.com/reviews/renogy-valise-solaire-200w/",
+   "source_title": "Renogy Solar Suitcase 200W: review, weight, PWM - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Only 0.7 V under the 25 V limit, against 3.53 V for the N-Type. Old and new versions are easy to mix up in listings. Best Batteries lists the older one at 16.3 kg."
+  },
+  {
+   "product": "Renogy 200W suitcase (2024 manual, STCS200D-VOY20)",
+   "label": "Adding a second panel",
+   "value": "'For a 200W solar suitcase, direct parallel connection of solar panels is not permitted'; it needs a different controller",
+   "source": "https://www.manualslib.com/manual/3650274/Renogy-Rng-Kit-Stcs100d-Voy20.html?page=11",
+   "source_title": "Renogy RNG-KIT-STCS100D-VOY20 User Manual, page 11, Solar Suitcase Expansion",
+   "read": "2026-12-30",
+   "note": "Same page: a panel of another model or brand may damage the Voyager and void the warranty. This is the earlier version's manual; the G1 N-Type manual could not be read, so date and name the manual if quoted."
+  },
+  {
+   "product": "Renogy 200W suitcase (2024 manual, STCS200D-VOY20)",
+   "label": "24 V battery pairing",
+   "value": "Needs one 200W no-controller suitcase (RNG-KIT-STCS200D-NC) wired in series, for 40.8 V and 400 W",
+   "source": "https://www.manualslib.com/manual/3650274/Renogy-Rng-Kit-Stcs100d-Voy20.html?page=12",
+   "source_title": "Renogy RNG-KIT-STCS100D-VOY20 User Manual, page 12, Expansion for 24V Systems",
+   "read": "2026-12-30",
+   "note": "Earlier version's manual. 40.8 V is the working voltage of two 20.4 V panels in series."
+  },
+  {
+   "product": "Renogy 200W suitcase (Voyager 20A PWM)",
+   "label": "Lithium battery setup",
+   "value": "Set the battery type to LI; the controller can then wake a sleeping lithium battery. A 24 V lithium battery must be set to 24 V by hand or it will not activate",
+   "source": "https://www.manualslib.com/manual/3650274/Renogy-Rng-Kit-Stcs100d-Voy20.html?page=18",
+   "source_title": "Renogy RNG-KIT-STCS100D-VOY20 User Manual, page 18, Activate Lithium Batteries",
+   "read": "2026-12-30",
+   "note": "Earlier version's manual. Supported types on page 20: SLD/AGM, GEL, FLD and LI."
+  },
+  {
+   "product": "Renogy 200W suitcase (Voyager 20A PWM)",
+   "label": "Power station use",
+   "value": "DotWatts' Chris Tsitouris had to 'create a bypass' around the controller to charge a Jackery Explorer 1000",
+   "source": "https://dotwatts.com/renogy-200w-solar-suitcase-review/",
+   "source_title": "Renogy 200w Solar Suitcase Review",
+   "read": "2026-12-30",
+   "note": "Page last updated 2023-05-01, so an earlier version of the suitcase; the author also reports 160 W at peak sun. Best Batteries says an MC4-to-station adapter is not included: https://en.best-batteries.com/reviews/renogy-valise-solaire-200w/. The Camping Nerd describes a bypass that means cutting the output cable and says it voids the warranty: https://thecampingnerd.com/bypass-solar-charge-controller-renogy/"
+  },
+  {
+   "product": "Rich Solar MEGA 200 Portable Briefcase Charging Kit",
+   "label": "Which version for which battery",
+   "value": "Kit with 20A PWM controller: 12 V batteries, $449.99. Separate MEGA 200 briefcase without a controller: power stations and solar generators, $399.99",
+   "source": "https://richsolar.com/products/mega-200-portable-briefcase-charging-kit-200-watt-12-volt-portable-solar-panel-kit",
+   "source_title": "MEGA 200 Portable Briefcase Charging Kit",
+   "read": "2026-12-30",
+   "note": "Read through the store feed; both in stock. The no-controller version is https://richsolar.com/products/mega-200-portable-briefcase-solar-panel-200-watt-12-volt-portable-solar-panel. Both list 19.8 V working and 23.1 V open-circuit. Controller warranty is 2 years."
+  },
+  {
+   "product": "ZOUPW 200W Portable Solar Suitcase",
+   "label": "Power station and battery pairing",
+   "value": "Includes a 5-in-1 cable for named Jackery, EcoFlow, Anker, BLUETTI and other stations, plus a 20A PWM controller with an SAE-to-alligator-clip cable for 12 V batteries; sold out at $203.99",
+   "source": "https://zoupw.com/products/200-watt-solar-suitcase-with-pwm-controller",
+   "source_title": "ZOUPW 200W Portable Solar Suitcase | Built-in 20A PWM Controller",
+   "read": "2026-12-30",
+   "note": "Read through the store feed; the only variant shows unavailable. ZOUPW warns that a station's own input limit caps the power, for example 42 W on the Jackery Explorer 160."
+  },
+  {
+   "product": "Lensun 200W 12V Waterproof Foldable Solar Panel",
+   "label": "MPPT alternative",
+   "value": "$329 with the 20A MPPT Solar Controller option; $229 for the panel only",
+   "source": "https://lensunsolar.com/products/lensun-200w-waterproof-foldable-solar-panel",
+   "source_title": "Lensun 200W 12V Waterproof Foldable Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read through the store feed; both variants in stock. Lensun says the waterproof controller is plug-and-play, pre-wired with fuses, and works with sealed, AGM, gel and lithium batteries; 12.7 lb. The first-listed variant has no controller. It is a folding laminated panel, not a framed suitcase. Maker's claims only."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type suitcase kit",
+   "label": "Price",
+   "value": "$322.99, in stock (200W variant)",
+   "source": "https://www.renogy.com/products/200w-12v-n-type-portable-solar-panel-suitcase-kit-with-20a-pwm-controller",
+   "source_title": "100/200W 12V N-Type Portable Solar Panel Suitcase Kit with 20A PWM Controller",
+   "read": "2026-12-30",
+   "note": "Variant 44583759446131, read through the store feed. ChatGPT showed $260.99 at FactoryPure, which I did not open."
+  },
+  {
+   "product": "ACOPOWER PTK 200W (HY-PTK-2x100)",
+   "label": "Price",
+   "value": "$399.00, in stock",
+   "source": "https://www.acopower.com/products/hy-ptk-2x100",
+   "source_title": "ACOPower Ptk 200W Portable Solar Panel Kit Briefcase",
+   "read": "2026-12-30",
+   "note": "Read through the store feed."
+  },
+  {
+   "product": "ACOPOWER PLK 200W",
+   "label": "Price",
+   "value": "$389.00, in stock (200W, charge controller included)",
+   "source": "https://www.acopower.com/products/acopower-plk-portable-solar-panel-kit-100w-200w",
+   "source_title": "ACOPOWER PLK Portable Solar Panel Kit, Lightweight 20A Charge Controller, 200W, 100W",
+   "read": "2026-12-30",
+   "note": "Variant 46064710451452, read through the store feed."
+  },
+  {
+   "product": "ACOPOWER 200W Portable Solar Panel Kit on Amazon (B07D4PHKLP)",
+   "label": "Amazon price",
+   "value": "$278.50",
+   "source": "https://www.amazon.com/dp/B07D4PHKLP",
+   "source_title": "ACOPOWER 200W Portable Solar Panel Kit, Waterproof 20A Charge Controller for 12V Battery and Solar Generator for RV, Camper Trailer & Marine Black",
+   "read": "2026-12-30",
+   "note": "Title and price from amzcheck.py; the full page returned 503. $120.50 under ACOPOWER's $399 PTK price if it is the same kit, but the model number was not confirmed."
+  },
+  {
+   "product": "ACOPOWER PLK 200W on Amazon (B09FPQ7Z2P)",
+   "label": "Amazon price",
+   "value": "$279.00",
+   "source": "https://www.amazon.com/dp/B09FPQ7Z2P",
+   "source_title": "ACOPOWER 200W Mono Lightweight Portable Solar Panel Kit, 200 Watt Solar Suitcase, Waterproof 20A 12V LCD Charge Controller",
+   "read": "2026-12-30",
+   "note": "Title and price from amzcheck.py; the listing URL carries HY-PLK-200W20A. $110 under ACOPOWER's $389."
+  }
+ ],
+ "unsourced": [
+  "Which controller physically ships in a PTK 200W bought today: ACOPOWER's two pages disagree, I found no PTK 200W manual on its support site or download page, and no owner photo or teardown turned up. ACOPOWER support (support@acopower.com) would settle it.",
+  "Expansion and power-station wording in the current Renogy N-Type (G1) manual of November 13, 2025: the Lowe's PDF downloaded but its text could not be extracted, so the expansion rules above come from the 2024 manual for the earlier suitcase.",
+  "A Renogy statement on using this suitcase with a power station: Renogy's product page returned 429 on every try and its FAQ pages returned only menus. A search summary quoted a Renogy FAQ on this, but I could not open the text, so it is left out.",
+  "Controller type in the ACOPOWER PLK 200W from a page I opened: the ACOPOWER PLK kit page gives only '20A Charge Controller', linked to the ProteusX product, and B&H returned 403.",
+  "Rich Solar's supported battery list from its own page or manual: only retailers (RecPro, Inverters R Us) list lithium, AGM, gel and flooded.",
+  "Amazon price for the Renogy 200W N-Type kit (B07RFQVB9M): Amazon blocked the read twice.",
+  "Independent measured output of the current versions of these kits through their own controllers into a 12 V battery."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 4,
+  "cost_usd_list": 4.761727199999999
+ }
+}

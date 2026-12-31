@@ -1,0 +1,176 @@
+{
+ "status": "ok",
+ "reason": "Not a skip. Flags for the build: (1) The brief's $699.00 U1 price and $107.55 gap are out of date. On 2026-12-31 storecheck.py read the U1 at $749.00 at Snapmaker's US store, Snapmaker's Christmas sale page also showed $749.00, and amzcheck.py read $749.00 at Amazon (B0GYP89RTN). The page uses a $100.00 gap at store prices, or $57.55 if a 5% code works on the K3. (2) Cart-test CREAFF5-US on the K3 before the row prints a price with it. The angle agents read Dealhack on 2026-12-30 as saying the code excludes the K3 and expires Dec 30. When I read the same page on 2026-12-31, the code was no longer listed. I did not run a cart test, because the job names none. (3) The body of both Tom's Hardware reviews and the Micro Center page (HTTP 403) could not be read, so nothing from them is used. (4) The waste comparison rests on one tester and one run per printer, and the page says so. (5) The Original Prusa XL (about 40 g) is in the text but has no row, because the Prusa page I opened sells the second-generation XL+. (6) Anycubic's store labels the $299.00 Kobra X variant 'Region: Other', so check that it ships to the US. Amazon's Kobra X (B0GQGHVJBS) was $329.99 on 2026-12-31. (7) Bambu Lab's store returned HTTP 402, so the H2C and P3C prices must come from your records.",
+ "angle": "E",
+ "why_angle": "Printer Hub, which ChatGPT cited, already gives 77 g against 76 g. This page adds the same tester's results for the H2C, P3C and Kobra X, the waste as a share of the 185.9 g part, and the cost of the 1 g difference (about 2 cents) against today's $100 price gap. It also explains why small prints waste proportionally more.",
+ "slug": "creality-k3-vs-snapmaker-u1-4-color-filament-waste",
+ "must": [
+  "Pick the Snapmaker U1",
+  "the Creality K3 left about 77 g of filament waste and the Snapmaker U1 about 76 g"
+ ],
+ "products": [],
+ "page": {
+  "title": "Does the Creality K3 Waste Less Filament Than the Snapmaker U1? 4-Color Waste in Grams",
+  "h1": "Does the Creality K3 waste less filament on 4-color prints than the Snapmaker U1?",
+  "desc": "On the same 4-color print, Uno Laboratory reported about 77 g of waste on the Creality K3 and 76 g on the Snapmaker U1. Compare print times, prime tower waste and prices.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> No. On the same 4-color print, the Creality K3 left about 77 g of filament waste and the Snapmaker U1 about 76 g (Uno Laboratory). Most of the K3's was prime tower, not purge waste. Pick the Snapmaker U1: it finished in just over 10 hours, against 11 h 47 min for the K3.</p>",
+  "columns": [
+   [
+    "waste",
+    "Waste on the same 4-color print (Uno Laboratory)"
+   ],
+   [
+    "time",
+    "Print time"
+   ],
+   [
+    "swap",
+    "One color change, timed"
+   ],
+   [
+    "method",
+    "How it changes color"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "snapmaker-u1-amazon",
+    "model": "Snapmaker U1",
+    "cells": {
+     "waste": "About 76 g",
+     "time": "Just over 10 h",
+     "swap": "About 12 s",
+     "method": "4 separate toolheads"
+    }
+   },
+   {
+    "slug": "creality-k3",
+    "model": "Creality K3",
+    "cells": {
+     "waste": "About 77 g (73.6 g prime tower + 3.5 g purge)",
+     "time": "11 h 47 min",
+     "swap": "About 16 s",
+     "method": "4 swappable nozzles"
+    }
+   },
+   {
+    "slug": "bambu-lab-h2c-ams-combo",
+    "model": "Bambu Lab H2C AMS Combo",
+    "cells": {
+     "waste": "About 74 g",
+     "time": "About 17 h",
+     "swap": "About 42 s",
+     "method": "Swaps hotends from a rack (Vortek)"
+    }
+   },
+   {
+    "slug": "bambu-lab-p3c-combo",
+    "model": "Bambu Lab P3C Combo",
+    "cells": {
+     "waste": "About 77 g (75.9 g prime tower + 0.9 g purge)",
+     "time": "8 h 24 min",
+     "swap": "About 8 s",
+     "method": "Swaps whole tools"
+    }
+   },
+   {
+    "brand": "Anycubic",
+    "model": "Kobra X (4 Colors)",
+    "url": "https://store.anycubic.com/products/kobra-x",
+    "cells": {
+     "waste": "About 330 g (266 g purge, the rest purge tower)",
+     "time": "About 26 h",
+     "swap": "About 67 s",
+     "method": "One print head fed by 4 filament tubes",
+     "price": "$299.00 (maker, 2026-12-31)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>All five waste figures come from one tester, Uno Laboratory in Japan, printing the same four-color model, the BenchBin. Each is a single run. Creality supplied the K3 and Snapmaker supplied the U1. A 1 g gap between single runs is a tie, not a win for either printer.</p><ul><li><strong>Waste compared with the part:</strong> the finished BenchBin weighed 185.9 g on the P3C. 76 ÷ 185.9 = 41% for the U1, and 77 ÷ 185.9 = 41% for the K3. The Kobra X threw away more than the part weighs: 330 ÷ 185.9 = 178%.</li><li><strong>What 1 g costs:</strong> Creality's Hyper PLA RFID was $21.00 per kg on 2026-12-31. 0.001 kg × $21.00 is about 2 cents per print.</li><li><strong>Time:</strong> the U1 changed color about 4 seconds faster. Over 1,000 changes, 4 s × 1,000 = 4,000 s, or about 1 h 7 min. Uno Laboratory counted more than 1,000 changes in this model on the P3C.</li><li><strong>Against one nozzle:</strong> the same tester's Bambu Lab X1-Carbon wasted 640 g in 44 hours. (640 − 77) ÷ 640 = 88% less on the K3, and the U1 also comes to 88% less.</li></ul><p>The K3's run was not clean. It stopped at 70% and had to be resumed, which left a visible line in the part. Treat its 11 h 47 min as one result, not a fixed speed.</p><table><thead><tr><th>Your use</th><th>Which fits</th><th>Why</th></tr></thead><tbody><tr><td>4-color PLA prints with low waste</td><td>Snapmaker U1</td><td>Tied on waste with the K3, with a shorter print time and a lower store price</td></tr><tr><td>Fastest 4-color print</td><td>Bambu Lab P3C Combo</td><td>8 h 24 min with about 77 g of waste</td></tr><tr><td>Room to go past four colors within Creality's system</td><td>Creality K3</td><td>Creality says it can connect a CFS filament unit through an additional CFS Hub</td></tr><tr><td>Lowest purchase price, with few color changes</td><td>Anycubic Kobra X</td><td>Cheapest here, but it wasted over four times as much on this model</td></tr></tbody></table><p>The Kobra X was $299.00 at Anycubic and $329.99 at Amazon on 2026-12-31. The U1 saves 330 − 76 = 254 g per BenchBin, or about $5.33 of filament at $21.00 per kg. At that rate, the U1's $450 higher price takes about 85 prints of this size to earn back, before counting the roughly 16 hours saved on each one.</p><p>The lowest figure in Uno Laboratory's list was the Original Prusa XL, at about 40 g in about 11 hours. The Prusa store page we opened now sells its second-generation successor, the XL+, and showed the five-head version at $3,610.18 on 2026-12-31.</p><p>{buy:snapmaker-u1-amazon}</p><h2>Why both printers still waste filament on 4-color prints</h2><p>Neither printer has to flush the old color out of a shared nozzle at every change, because each color has its own hotend. What remains is the prime tower, a block printed beside the model. A nozzle waiting its turn can ooze, so it restarts on the tower before it touches your part.</p><p>On the K3, that tower was 73.6 g of the 77 g. Creality's product page says &ldquo;No Waste&rdquo; and claims up to 85% less filament used. The second claim is in line with this test when the comparison is a single-nozzle printer. The first is not.</p><p>The model you print can matter far more than choosing between these two:</p><ul><li><strong>K3, rainbow-and-clouds model:</strong> the part weighed 93.9 g and its prime tower 92.9 g (Uno Laboratory).</li><li><strong>U1, small four-color dragon:</strong> the part weighed 22.5 g, and the tower plus calibration waste came to about 25 g (Uno Laboratory).</li><li><strong>U1, a different four-color dragon:</strong> Snapmaker's own lab lists 80.68 g of total waste, against 309.75 g on a shared-nozzle printer. That is 74% less.</li></ul><p>These are different models, so do not rank the printers from this list. They do show that small pieces waste the most for their size. Uno Laboratory notes that the U1's tower stands out more on small prints and small batches than on large ones, so fill the plate when you can.</p><p>Keep the tower switched on. Uno Laboratory turned it off for a BenchBin on the P3C and cut the time to 6 h 39 min, but judged the print quality unacceptable, with under-extrusion and stringing.</p><h2>Not recommended: paying more for the K3 to save filament</h2><p>The K3 is {price:creality-k3} at Creality's US store. On 2026-12-31 the U1 was $749.00 at Snapmaker's US store, and Amazon listed it at the same price. That puts the K3 $100 higher for the same amount of waste.</p><p>A 5% code narrows the gap but does not close it. 5% of $849.00 is $42.45, which leaves the K3 $57.55 above the U1. 3DPrinting.com says its reader code, 3dPrinting5, covers the K3 through December 31, 2026. Creality codes can exclude particular printers, so check that the discount appears in your cart before you pay.</p><p>The K3 still makes sense if you want to stay with Creality or plan to add a CFS later. Uno Laboratory recommends it for low-waste four-color PLA and PETG, but warns that its firmware still has many bugs.</p><p>{buy:creality-k3}</p><p>Dealectric does not test printers. The measurements here belong to the testers named beside them, and the prices were read on 2026-12-31.</p>",
+  "sources": [
+   [
+    "Creality K3: about 77 g of waste (73.6 g prime tower, 3.5 g purge) in 11 h 47 min; the stop at 70%; U1 and H2C waste and times; Prusa XL result; 16 s, 12 s and 42 s color changes; 93.9 g part with a 92.9 g tower; firmware warning (Uno Laboratory)",
+    "https://unolaboratory.com/creality-k3-review/"
+   ],
+   [
+    "Bambu Lab P3C: 185.9 g part, 75.9 g tower, 0.9 g purge, 8 h 24 min, more than 1,000 changes, and the result with the tower off (Uno Laboratory)",
+    "https://unolaboratory.com/bambu-p3c-review/"
+   ],
+   [
+    "Snapmaker U1: 22.5 g dragon with about 25 g of tower and calibration waste; unit supplied by Snapmaker (Uno Laboratory)",
+    "https://unolaboratory.com/snapmaker-u1-review/"
+   ],
+   [
+    "Anycubic Kobra X: 266 g of purge, 330 g with the tower, about 26 h, 67 s color change; Bambu Lab X1-Carbon: 640 g in 44 h (Uno Laboratory)",
+    "https://unolaboratory.com/anycubic-kobra-x/"
+   ],
+   [
+    "Bambu Lab H2C: Vortek hotend rack, about 42 s per change and about 17 h for the BenchBin (Uno Laboratory)",
+    "https://unolaboratory.com/bambu-lab-h2c-review/"
+   ],
+   [
+    "Creality K3 price of $849.00 and Creality's waste claims (Creality US store, read 2026-12-31)",
+    "https://store.creality.com/products/k3-multi-material-multicolor-3d-printer"
+   ],
+   [
+    "Snapmaker U1 price of $749.00 (Snapmaker US store, read 2026-12-31)",
+    "https://us.snapmaker.com/products/snapmaker-u1-3d-printer"
+   ],
+   [
+    "Snapmaker U1 price at Amazon (read 2026-12-31)",
+    "https://www.amazon.com/dp/B0GYP89RTN"
+   ],
+   [
+    "Snapmaker's lab figures for a four-color dragon: 80.68 g against 309.75 g (Snapmaker)",
+    "https://www.snapmaker.com/en-US/snapmaker-u1"
+   ],
+   [
+    "Why a parked nozzle needs a prime tower (Printer Hub)",
+    "https://printer-hub.com/posts/creality-k3-klitek-explained"
+   ],
+   [
+    "Creality Hyper PLA RFID at $21.00 for 1 kg (Creality US store, read 2026-12-31)",
+    "https://store.creality.com/products/hyper-pla-rfid-3d-printing-filament-1kg"
+   ],
+   [
+    "5% reader code said to cover the K3 through December 31, 2026 (3DPrinting.com)",
+    "https://3dprinting.com/news/creality-christmas-deals-2026/"
+   ],
+   [
+    "Connecting a CFS to the K3 through a CFS Hub (Creality)",
+    "https://www.creality.com/blog/k3-questions-answered"
+   ],
+   [
+    "Prusa XL+ five-head price and its place as the XL's successor (Prusa, read 2026-12-31)",
+    "https://www.prusa3d.com/product/original-prusa-xl-assembled-5-toolhead-3d-printer/"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "Creality K3 Snapmaker U1 4-color filament waste purge volume comparison 2026",
+  "Creality K3 4 color filament waste purge comparison Snapmaker U1 purge waste multicolor prints"
+ ],
+ "query": "Does the Creality K3 waste less filament on 4-color prints than the Snapmaker U1?",
+ "verified_changes": 4,
+ "verified_removed": 0,
+ "program_rows": [],
+ "amazon_links": [
+  {
+   "row": "Anycubic Kobra X (4 Colors)",
+   "brand": "Anycubic",
+   "model": "Kobra X (4 Colors)",
+   "asin": null,
+   "title": "ANYCUBIC Kobra X Multicolor 3D Printer, Easy Setup, Native 4-Color Up 19 Color, 600mm/s Fast 3D Printing, AI Camera, Quiet 45dB, 260mm³, FDM for Beginners Family Makers Professional",
+   "verified": true,
+   "why": "Same Kobra X printer, native 4-color, sold alone; 19-color is only expansion capability",
+   "amazon_price": 459.99,
+   "seller_price": 299.0,
+   "price_check": "Amazon 459.99 vs seller 299.0: the seller is cheaper, its link kept",
+   "rejected": "B0GQGSQNF8"
+  }
+ ],
+ "all_links": true,
+ "keep_pick": false,
+ "linkable_rows": 4
+}

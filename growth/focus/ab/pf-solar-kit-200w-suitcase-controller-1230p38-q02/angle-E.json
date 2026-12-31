@@ -1,0 +1,205 @@
+{
+ "angle": "E",
+ "gap": "No result ChatGPT got that I could read states a measured charging current for any 200 W suitcase. A Grand Design RV owner's Victron BMV-712 battery monitor read 11.2 A net into the battery while the Renogy 200 W suitcase's built-in PWM controller displayed 13.4 A, with some lights drawing power at the time.",
+ "standout": 2,
+ "standout_why": "Compared against ACOPOWER PTK and PLK, Rich Solar MEGA 200, ZOUPW, Renogy's product record and Renogy's suitcase FAQ page. ACOPOWER, Rich Solar and ZOUPW gave ratings and claims in the text I could read, with no independent measurement. ACOPOWER only claims its MPPT controller makes '10~20%' more than PWM. ChatGPT's own answer calls its 9-11 A (PWM) and 11-14 A (MPPT) figures 'illustrative estimates, not independently measured'. Limits: Renogy's full product page and its customer reviews returned HTTP 429 on every try, Home Depot returned 403, and ZOUPW's full page returned 429. A search summary mentions an owner quoting 11.5 A, so an owner-reported amp figure may already sit in those reviews. Not a 3, because the evidence is one owner's reading on the older suitcase plus one 2018 forum comparison, not a lab test of a current model.",
+ "decides": "It supports the Renogy 200 W N-Type suitcase as the value pick, with an honest expectation of about 11 A, or roughly 145 W at 13 V, rather than 200 W. It does not prove the pick, because the reading is from the older Renogy suitcase. It also shows when MPPT is worth paying for: in one owner's side-by-side of two 200 W portable sets, MPPT gave 11.5 A against 8.5 A for PWM with the battery in the low 12 V range, and 11.5 A against 9.2 A at 13 V. That makes the ACOPOWER PTK the candidate for shoppers who recharge a well-drained battery, at $399.00 against $322.99. No measured output for the PTK turned up, so its MPPT advantage must be written as ACOPOWER's claim.",
+ "candidates": [
+  "Renogy 200W 12V N-Type Suitcase Kit (20 A PWM)",
+  "ACOPOWER PTK 200W Briefcase Kit (20 A, MPPT per ACOPOWER)",
+  "ACOPOWER PLK 200W Lightweight Kit (20 A controller)",
+  "Rich Solar MEGA 200 Briefcase Charging Kit (20 A PWM)",
+  "ZOUPW 200W Solar Suitcase (20 A PWM, sold out)"
+ ],
+ "findings": [
+  {
+   "product": "Renogy 200W suitcase (older model, 20 A PWM controller)",
+   "label": "Net current into the battery, read on a separate battery monitor",
+   "value": "11.2 A",
+   "source": "https://www.mygrandrv.com/threads/200-watt-off-grid-portable-foldable-solar-panel-suitcase.60760/",
+   "source_title": "200 Watt Off Grid Portable Foldable Solar Panel Suitcase (MyGrandRV forum)",
+   "read": "2026-12-30",
+   "note": "Owner TerryH, post #17, May 17, 2021. Victron BMV-712, read during a break in the clouds on a mostly cloudy weekend. The figure is net of some lights and other small loads. Battery voltage and state of charge were not recorded. This is the pre-N-Type suitcase, so do not present it as a test of the current kit."
+  },
+  {
+   "product": "Renogy 200W suitcase (older model, 20 A PWM controller)",
+   "label": "Current shown on the suitcase's own controller at the same time",
+   "value": "13.4 A",
+   "source": "https://www.mygrandrv.com/threads/200-watt-off-grid-portable-foldable-solar-panel-suitcase.60760/",
+   "source_title": "200 Watt Off Grid Portable Foldable Solar Panel Suitcase (MyGrandRV forum)",
+   "read": "2026-12-30",
+   "note": "TerryH, post #17. The gap to the monitor is 2.2 A (13.4 - 11.2). Lights and other loads explain part of it, so it is not proof of a 2.2 A display error. In post #9 of the same thread, RV Sailor puts Renogy's full-sun rating at 10.3 A, below what the controller displayed."
+  },
+  {
+   "product": "Renogy 200W suitcase (older model, 20 A PWM controller)",
+   "label": "Approximate charging power from the monitor reading",
+   "value": "about 146 W, 73% of the 200 W rating",
+   "source": "https://www.mygrandrv.com/threads/200-watt-off-grid-portable-foldable-solar-panel-suitcase.60760/",
+   "source_title": "200 Watt Off Grid Portable Foldable Solar Panel Suitcase (MyGrandRV forum)",
+   "read": "2026-12-30",
+   "note": "Our arithmetic, not a measurement: 11.2 A x 13.0 V = 145.6 W; 145.6 / 200 = 73%. The 13.0 V is our assumption because the owner gave no voltage. Excludes the power the lights were using."
+  },
+  {
+   "product": "Renogy Eclipse 200W suitcase (Voyager 20 A PWM)",
+   "label": "Owner's full-sun reading",
+   "value": "10 A",
+   "source": "http://www.rpod-owners.com/forum_posts.asp?TID=13789&title=renogy-ripoff-please-tell-me-otherwise",
+   "source_title": "Renogy RipOff - please tell me otherwise (R-pod Owners Forum)",
+   "read": "2026-12-30",
+   "note": "Owner fwunder, July 17, 2020: 10 A in full sun with a battery 'that needed that much'. Meter not stated. Older Eclipse model, not the N-Type."
+  },
+  {
+   "product": "general",
+   "label": "PWM against MPPT, two 200 W portable sets, battery in the low 12 V range",
+   "value": "8.5 A PWM against 11.5 A MPPT",
+   "source": "https://vanlivingforum.com/threads/mppt-vs-pwm-test.29811/",
+   "source_title": "MPPT vs PWM test (Van Living Forum)",
+   "read": "2026-12-30",
+   "note": "Owner jimindenver, February 25, 2018. Eco-Worthy 20 A MPPT with two panels in series, against a Solar30 PWM with parallel panels. Read on the controllers' own displays. The four panels were not all the same. Our arithmetic: 11.5 / 8.5 = 35% more current. None of the candidate suitcases was tested."
+  },
+  {
+   "product": "general",
+   "label": "PWM against MPPT, same test, battery at 13 V",
+   "value": "9.2 A PWM against 11.5 A MPPT",
+   "source": "https://vanlivingforum.com/threads/mppt-vs-pwm-test.29811/",
+   "source_title": "MPPT vs PWM test (Van Living Forum)",
+   "read": "2026-12-30",
+   "note": "Same owner, date and setup. Our arithmetic: 11.5 / 9.2 = 25% more current, so the MPPT lead shrank as battery voltage rose. I read page 1 of 3 of the thread."
+  },
+  {
+   "product": "general",
+   "label": "Counter-example: PWM ahead once the panels were hot",
+   "value": "14.5 A PWM against 13.5 A MPPT at a 51 °C panel; 14.5 A PWM against 15.5 A MPPT at a 44 °C panel",
+   "source": "https://community.goodsam.com/discussions/technicalissues/mppt-or-pwm-an-opinion-from-victron/1570339",
+   "source_title": "MPPT or PWM, an opinion from Victron (Good Sam Community)",
+   "read": "2026-12-30",
+   "note": "Owner BFL13, December 27-28, 2014. 230 W a side, but different panels: two 115 W on PWM against one 230 W panel of about 30 V on MPPT. Not like for like; use it only to show that the MPPT lead is not constant."
+  },
+  {
+   "product": "general",
+   "label": "When MPPT gains most, per Victron",
+   "value": "10% to 40% more when cells are below 45 °C or above 75 °C, or when irradiance is very low",
+   "source": "https://www.victronenergy.com/blog/2020/03/30/which-solar-charge-controller-pwm-or-mppt/",
+   "source_title": "Which solar charge controller: PWM or MPPT? (Victron Energy)",
+   "read": "2026-12-30",
+   "note": "Published July 21, 2014 by John Rushworth; paper compiled by Reinout Vader. Guidance from a company that sells MPPT controllers, not a suitcase test. It calls PWM suitable for small systems between 45 °C and 75 °C."
+  },
+  {
+   "product": "Goal Zero Boulder 200 Briefcase",
+   "label": "Closest editorial test of a hard-sided 200 W briefcase, charging a power station",
+   "value": "166 W, 83% of rating; 43.3 lb measured",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/goal-zero-boulder-200-briefcase",
+   "source_title": "Goal Zero Boulder 200 Briefcase Review (OutdoorGearLab)",
+   "read": "2026-12-30",
+   "note": "Sam Schild, July 13, 2026. Panels ran side by side into identical Jackery stations for two hours. The review mentions no built-in charge controller, so this is a benchmark, not a candidate. It measures power into a station, not amps into a 12 V battery."
+  },
+  {
+   "product": "Renogy 200W Portable (folding panel, NOT the suitcase)",
+   "label": "Lab figure that must not be credited to the suitcase",
+   "value": "177 W, 88% of rating; 14.8 lb",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-power-station/renogy-200w-portable",
+   "source_title": "Renogy 200W Portable Review (OutdoorGearLab)",
+   "read": "2026-12-30",
+   "note": "Sam Schild, July 13, 2026. A four-section folding panel with a magnetic latch; no controller mentioned. The suitcase kit is listed at 28.46 lb, so this is a different product."
+  },
+  {
+   "product": "ZOUPW 200W Foldable (NOT the PWM suitcase)",
+   "label": "Lab figure that must not be credited to the ZOUPW suitcase",
+   "value": "144 W, 72% of rating; 18.3 lb",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/zoupw-200w-foldable",
+   "source_title": "ZOUPW 200W Foldable Review (OutdoorGearLab)",
+   "read": "2026-12-30",
+   "note": "Sam Schild, July 13, 2026. Tested at 65 °F under clear skies. Folds to 25.0 x 21.1 x 1.9 in with a magnetic handle, and the review mentions no controller. That it differs from the aluminum-frame PWM suitcase is our reading of the size, weight and description."
+  },
+  {
+   "product": "Renogy 200W suitcase (older model)",
+   "label": "Reviewer's stated peak-sun output",
+   "value": "160 W",
+   "source": "https://dotwatts.com/renogy-200w-solar-suitcase-review/",
+   "source_title": "Renogy 200w Solar Suitcase Review (DotWatts)",
+   "read": "2026-12-30",
+   "note": "Chris Tsitouris, page updated May 1, 2023. No meter, method or conditions given. The author stores the power in a Jackery Explorer 1000, so do not treat this as output through the built-in controller to a 12 V battery. Weak evidence."
+  },
+  {
+   "product": "Two ACOPOWER 100W suitcases in parallel (NOT the 200W PTK or PLK)",
+   "label": "Owner's bright-sun reading",
+   "value": "about 120 W from 200 W of panels",
+   "source": "https://tab-rv.vanillacommunity.com/discussion/10731/acopower-200w-solar-suitcases",
+   "source_title": "ACOPOWER 200w solar suitcases (T@B Forum)",
+   "read": "2026-12-30",
+   "note": "Owner Tundra57, April 2020, 'bright sunny day', through 30 ft of 12-gauge cable. Controller and battery state not given with the reading. Our arithmetic: 120 / 200 = 60%."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type Suitcase Kit",
+   "label": "Rated current, voltage and weight",
+   "value": "11.05 A at 18.65 V; 28.46 lb",
+   "source": "https://campaddict.com/products/renogy-100w-vs-200w-portable-solar-suitcase-sizing-controller-limits-and-the-wind-problem",
+   "source_title": "Renogy 100W vs 200W Portable Solar Suitcase (Camp Addict)",
+   "read": "2026-12-30",
+   "note": "Renogy's published figures as quoted by Justin W Boggs, updated December 1, 2026. Ratings, not measurements. Our arithmetic: a PWM controller passes roughly the panel's current, so 11.05 A x 13.0 V = about 144 W, close to the 146 W worked out from the older suitcase. Re-read on Renogy's own page before publishing."
+  },
+  {
+   "product": "Renogy 200W 12V N-Type Suitcase Kit",
+   "label": "Store price, 200W variant",
+   "value": "$322.99, in stock",
+   "source": "https://www.renogy.com/products/200w-12v-n-type-portable-solar-panel-suitcase-kit-with-20a-pwm-controller",
+   "source_title": "100/200W 12V N-Type Portable Solar Panel Suitcase Kit with 20A PWM Controller (Renogy US)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py, variant 44583759446131. The page text was empty in that tool, so any shipping notice still needs checking."
+  },
+  {
+   "product": "ACOPOWER PTK 200W Briefcase Kit",
+   "label": "Controller type and claimed gain over PWM",
+   "value": "MPPT; '10~20% Higher than the PWM Solar Charge Controller' (ACOPOWER's claim)",
+   "source": "https://www.acopower.com/products/hy-ptk-2x100",
+   "source_title": "ACOPower Ptk 200W Portable Solar Panel Kit Briefcase (ACOPOWER)",
+   "read": "2026-12-30",
+   "note": "Price $399.00, in stock. The MPPT claim rests on this page. ACOPOWER's downloads page (https://www.acopower.com/pages/downloads) lists no 200W PTK manual to confirm it, and the controller on several of its other portable kits is the ProteusX 20A, which that page lists as PWM."
+  },
+  {
+   "product": "ACOPOWER PLK 200W Lightweight Kit",
+   "label": "Store price, 200W variant with controller",
+   "value": "$389.00, in stock",
+   "source": "https://www.acopower.com/products/acopower-plk-portable-solar-panel-kit-100w-200w",
+   "source_title": "ACOPOWER PLK Portable Solar Panel Kit, Lightweight 20A Charge Controller (ACOPOWER)",
+   "read": "2026-12-30",
+   "note": "Variant 46064710451452. ACOPOWER's PLK page (https://www.acopower.com/pages/hy-plk-200w20a) says '20A charge controller' without saying PWM or MPPT."
+  },
+  {
+   "product": "Rich Solar MEGA 200 Briefcase Charging Kit",
+   "label": "Rated current, voltage, weight, controller and price",
+   "value": "11.2 A at 19.8 V; 26.5 lb; 20 A PWM; $449.99, in stock",
+   "source": "https://richsolar.com/products/mega-200-portable-briefcase-charging-kit-200-watt-12-volt-portable-solar-panel-kit",
+   "source_title": "MEGA 200 Portable Briefcase Charging Kit (Rich Solar)",
+   "read": "2026-12-30",
+   "note": "Maker's ratings, not measurements. Its rated current is 0.15 A above the Renogy's (11.2 - 11.05), so with PWM on both, the ratings give no sign of a real charging gain for $127.00 more ($449.99 - $322.99)."
+  },
+  {
+   "product": "ZOUPW 200W Solar Suitcase (20 A PWM)",
+   "label": "Price and stock",
+   "value": "$203.99, sold out",
+   "source": "https://zoupw.com/products/200-watt-solar-suitcase-with-pwm-controller",
+   "source_title": "ZOUPW 200W Portable Solar Suitcase | Built-in 20A PWM Controller (ZOUPW)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py; the only variant shows as unavailable."
+  }
+ ],
+ "unsourced": [
+  "A named lab or magazine test of any 200 W suitcase through its built-in controller into a 12 V battery. I searched for Renogy, ACOPOWER, Rich Solar, ZOUPW, Zamp, Go Power, Newpowa, HQST, ECO-WORTHY and Lensun. Best Batteries (Julien De Jurquet, September 8, 2026) also says it found no independent measurement for the Renogy kit's controller.",
+  "Measured output for the current Renogy N-Type suitcase. Renogy's US and Canadian product pages returned HTTP 429 on every try, and both Home Depot listings returned 403, so their customer reviews were not read.",
+  "Measured output for the ACOPOWER PTK or PLK 200 W kits. Amazon's review page returned 503. Two YouTube videos (JvEMve3NTdg and -dik6Fl7maM) opened without a description, transcript or figures; someone should watch them.",
+  "Independent confirmation that the ACOPOWER PTK 200 W ships with an MPPT controller. The Camping World page text I could read held only menus.",
+  "Measured output for the Rich Solar MEGA 200. Search summaries mention owner claims of 190 W and 200 W, but I did not open a page carrying them.",
+  "A before-and-after test of a Renogy suitcase with its PWM controller swapped for MPPT. The closest DIY Solar Forum thread (71291) returned 403.",
+  "Side-by-side PWM and MPPT results from Footprint Hero (HTTP 402) and the Northern Arizona Wind & Sun forum (403), seen only in search summaries. SunForge Lab reports 27% more energy from MPPT on two 200 W panels but gives no watt-hours and does not name the PWM controller, so I left it out of the findings.",
+  "The acfc.org claim of 165 W, or 82% of rating, for the Renogy 200 W suitcase. I left it out because the page names no author and contradicts itself on test length (30 days against two months).",
+  "The battery voltage behind the 11.2 A Victron reading. The owner did not record it, so the 146 W figure is our arithmetic at an assumed 13.0 V."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 107,
+  "cost_usd_list": 3.5345941000000005
+ }
+}
