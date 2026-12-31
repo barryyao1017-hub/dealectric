@@ -19401,6 +19401,23 @@ PRODUCTS = [
  "ship_notes": ["In stock at DDPAI's US store on 2026-12-30"],
  "caveats": ["The resolution figures are DDPAI's own; the manual does not name the image sensors", 'The manual tells buyers to purchase a memory card separately', "Remote 4G viewing needs DDPAI's 4G Cloud Box, which is not part of this variant", 'DDPAI recommends having the hardwire kit fitted by a professional auto shop']},
 
+{"slug": 'ddpai-z60-master-2ch',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z60 Master 2CH Front and Rear Dash Cam, 4K front (Sony IMX678) + 2K rear, supercapacitor',
+ "model": 'Z60 Master 2CH',
+ "url": 'https://www.ddpai.com/en-us/products/z60-master?variant=52587778113823',
+ "price": 199.0,
+ "verified": '2026-12-30',
+ "specs": [('Channels', '2: front (road ahead) + rear (road behind)'), ('Front camera', '3840 × 2160 at 30 fps, F1.75, 140°, Sony IMX678 (DDPAI)'), ('Rear camera', '2K at 25 fps, digital transmission (DDPAI)'), ('Operating temperature', '-20 to 70 °C (-4 to 158 °F) (DDPAI manual)'), ('Storage temperature', '-40 to 85 °C (-40 to 185 °F) (DDPAI manual)'), ('Power backup', 'Supercapacitor (DDPAI manual)'), ('Storage', 'microSD up to 512 GB, U3 or faster recommended (DDPAI manual)'), ('Parked recording', "Needs DDPAI's intelligent hardwire kit or OBD power cable; not in this variant")],
+ "warranty": '1-year limited warranty from delivery; accessories 3 months (DDPAI)',
+ "returns": "14 days from delivery, unused and in original packaging, after an email request; the buyer pays return shipping unless the error is DDPAI's",
+ "summary": "A two-camera kit with a 4K Sony IMX678 front camera and a 2K rear camera. DDPAI's manual prints a 158 °F working limit and, separately, a 185 °F storage limit.",
+ "fit": "For drivers in hot climates who want front and rear views only, a 2K rear picture and a heat rating printed in the manual's specifications.",
+ "ship_notes": ["Z60 Master 2CH variant in stock at DDPAI's US store on 2026-12-30", 'DDPAI ships free on orders of $100 or more, sends orders within 24 to 48 hours on business days and states 7 to 15 business days for delivery (read 2026-12-30)'],
+ "caveats": ['Parked recording needs a hardwire kit or OBD cable; the 2CH + Hardwire Kit variant was $209 on 2026-12-30', 'The rear camera records at 25 fps, against 30 fps at the front', "The 158 °F limit is DDPAI's rating, not an independent test"]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
