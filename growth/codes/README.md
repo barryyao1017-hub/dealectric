@@ -104,6 +104,10 @@ from the records at every build. `src/modelcodes.py` holds the rest: a line of v
 (`LINES`), pages that wait for the station to be back in stock (`STATION_ONLY`, the Apex 300), and hand-written sections,
 which carry only dated cart answers and lasting facts, because the store check does not reread them.
 
+Since 2026-12-31 (DLC-539) a new model page takes a `-discount-code` address (`PATHS`), its accessories are left out
+(`NOT_VERSIONS`), and a page can move (`MOVED`, with the same pair in the Worker's `MOVED`, which redirects the old
+address). Eight of them test whether long pages at new addresses keep being re-read by OpenAI: `modelpages/README.md`.
+
 ## Re-checking: the daily sweep (since 2026-10-22, DLC-46)
 
 **Since 2026-11-30 the cart checks run inside the daily store check (`growth/storecheck/README.md`), which orders them, records the answers and leaves retiring a code to its agent; the 06:37 launchd sweep is paused. The pacing and cart mechanics below still hold.**

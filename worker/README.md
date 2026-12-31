@@ -86,6 +86,12 @@ GitHub Pages unchanged (since 2026-10-28 the Worker is routed for `dealectric.co
     is base64 of the Developer Portal app "dealectric-sales-sync"'s `client_id:client_secret` (Worker secret
     `RAKUTEN_TOKEN_KEY`; keychain `rakuten-token-key`, plus `rakuten-client-id` / `rakuten-client-secret`). Rows land in
     `sales` with network `rakuten`, txn_id `<etransaction_id>:<sku>:<process_date>` and sub_id = the click's `u1`.
+  - GoAffPro (since 2026-12-31, DLC-538): one affiliate account covers every GoAffPro store we joined, so the same cron
+    reads one feed, `api.goaffpro.com/v1/user/feed/orders` (last 35 days, header `x-goaffpro-affiliate-token`; key
+    "dealectric-sales-sync" from goaffpro.com/affiliate/settings → API Keys, Worker secret `GOAFFPRO_TOKEN`, keychain
+    `goaffpro-api-key`; without the secret it does nothing). Rows land in `sales` with network `goaffpro`, the shopper's
+    code in `voucher`, and a cancelled order as a second, negative `<id>:declined` row. The orders of 12-30 and 12-31
+    (Lumintop) were put in by hand from the dashboard with the ids the sync uses, so it does not repeat them.
   - Amazon Associates has no alert or API for this; check its dashboard.
   - `tools/dailyupdate.py` reads the CJ API itself (same token, from the keychain) and the Awin rows from D1 `sales`,
     so the daily update's North Star count covers both networks (since 2026-11-08).

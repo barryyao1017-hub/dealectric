@@ -44,6 +44,7 @@ export default {
     ctx.waitUntil(pollCj(env).catch((e) => console.error("cj poll failed", e)));
     ctx.waitUntil(pollRakuten(env).catch((e) => console.error("rakuten poll failed", e)));
     ctx.waitUntil(pollImpact(env).catch((e) => console.error("impact poll failed", e)));
+    ctx.waitUntil(pollGoaffpro(env).catch((e) => console.error("goaffpro poll failed", e)));
     ctx.waitUntil(syncMeta(env).catch((e) => console.error("dashboard meta sync failed", e)));
     ctx.waitUntil(refreshDashCache(env).catch((e) => console.error("dashboard cache refresh failed", e)));
     ctx.waitUntil(dropOldClicks(env, event.scheduledTime).catch((e) => console.error("old clicks not deleted", e)));
@@ -70,8 +71,13 @@ async function dropOldClicks(env, now) {
 // the /go/ click after it (clicks.referrer is the landing URL) and a sale line up. If anything here throws, the
 // request falls through to the origin as if the Worker weren't there; the route is also set to fail open on the
 // daily request limit (worker/README.md).
+// Pages that moved to a new address (src/modelcodes.py MOVED, which also keeps a short noindex page at the old one).
+const MOVED = { "/bluetti-elite-300-coupon-code": "/bluetti-elite-300-discount-code" };
+
 async function passThrough(url, request, env, ctx) {
   ctx.passThroughOnException();
+  const moved = MOVED[url.pathname.replace(/\/$/, "")];
+  if (moved) return Response.redirect(`${url.origin}${moved}${url.search}`, 301);
   const res = await fetch(request);
   const utm = url.searchParams.get("utm_source");
   const src = utm !== null ? utm : untaggedSource(request, res);
@@ -708,6 +714,59 @@ async function pollImpact(env) {
     }
     next = body["@nextpageuri"] || "";
   }
+}
+
+// GoAffPro (2026-12-31, DLC-538): one affiliate account over all the stores we joined, so one read covers every brand. The
+// cron reads the affiliate API's order feed over the last 35 days (header x-goaffpro-affiliate-token, Worker secret
+// GOAFFPRO_TOKEN, keychain goaffpro-api-key, key "dealectric-sales-sync"; until it exists this does nothing). An order
+// carries our sub_id when it came through our link and the shopper's coupon in its line items; only those, the amounts and
+// the store are kept, never the buyer's address or browser. An order the store rejects later keeps its id, so it is stored
+// as the original line plus a negative "<id>:declined" line,
+// the ending the Sales Dashboard subtracts from its order count.
+async function pollGoaffpro(env) {
+  if (!env.GOAFFPRO_TOKEN) return;
+  const day = (ms) => new Date(ms).toISOString().slice(0, 10);
+  const brands = goaffproBrands();
+  for (let page = 0; page < 10; page++) {
+    const q = new URLSearchParams({ limit: "100", offset: String(page * 100), created_at_min: day(Date.now() - 35 * 864e5),
+      created_at_max: day(Date.now() + 2 * 864e5) });
+    const r = await fetch(`https://api.goaffpro.com/v1/user/feed/orders?${q}`, {
+      headers: { "x-goaffpro-affiliate-token": env.GOAFFPRO_TOKEN, accept: "application/json" },
+    });
+    if (!r.ok) throw new Error(`goaffpro orders ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    const rows = (await r.json()).orders;
+    if (!Array.isArray(rows)) throw new Error("goaffpro orders: no orders list");
+    for (const o of rows) for (const s of goaffproSales(o, brands)) await recordSale(env, s);
+    if (rows.length < 100) break;
+  }
+}
+
+// One GoAffPro order -> its `sales` lines.
+function goaffproSales(o, brands) {
+  const host = String(o.website || "").toLowerCase().replace(/^www\./, "");
+  const codes = [...new Set((o.line_items || []).flatMap((l) => l.coupons || []))];
+  const when = Date.parse(o.created_at || "");
+  const commission = num(o.commission), sale = num(o.subtotal ?? o.total);
+  const base = {
+    network: "goaffpro", advertiser: brands[host] || o.store_name || host || `goaffpro ${o.site_id}`, currency: o.currency || "USD",
+    sub_id: clip(o.sub_id || "", 200), event_date: Number.isNaN(when) ? String(o.created_at || "") : new Date(when).toISOString(),
+    voucher: clip(codes.join(","), 60),
+  };
+  const out = [{ ...base, txn_id: clip(String(o.id), 200), commission, sale }];
+  if (/reject|cancel|declin|refund/i.test(o.status || "") && commission) {
+    out.push({ ...base, txn_id: clip(`${o.id}:declined`, 200), commission: -commission, sale: sale == null ? null : -sale });
+  }
+  return out;
+}
+
+// Store host -> brand, from the GoAffPro links in the generated link map.
+function goaffproBrands() {
+  const out = {};
+  for (const v of Object.values(LINKS)) {
+    if (v.network !== "goaffpro" || !v.brand) continue;
+    try { out[new URL(v.url).hostname.toLowerCase().replace(/^www\./, "")] = v.brand; } catch { /* not a URL */ }
+  }
+  return out;
 }
 
 // Advertiser id (Rakuten "mid") -> brand, from the Rakuten links in the generated link map.

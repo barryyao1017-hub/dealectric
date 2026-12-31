@@ -1,0 +1,85 @@
+{
+ "sections": [
+  {
+   "h": "Should I buy the Flint 2 or Flint 3?",
+   "ps": [
+    "Choose the Flint 2 (GL-MT6000) if your devices mainly use 2.4 or 5 GHz and one 2.5 GbE LAN port is enough. It has dual-band Wi-Fi 6, one dedicated 2.5 GbE internet port, another 2.5 GbE port you can use for internet or LAN, and four gigabit LAN ports.",
+    "Skip the Flint 2 if you need 6 GHz Wi-Fi or several 2.5 GbE devices wired straight to the router. The Flint 3 (GL-BE9300) adds tri-band Wi-Fi 7 and has five 2.5 GbE ports, four usable for LAN with one internet connection.",
+    "Check that the listing says Flint 2. GL.iNet also uses GL-MT6000 for Fortify, an ExpressVPN edition built on the same hardware."
+   ]
+  },
+  {
+   "h": "How fast is the Flint 2 on Wi-Fi and VPN?",
+   "ps": [
+    "The Flint 2 approached gigabit throughput in separate local Wi-Fi and WireGuard tests. CNX Software measured 943 Mbps up and 890 Mbps down with one 5 GHz Wi-Fi 6 client. KrZ, an owner on GL.iNet’s forum, reported topping out at 550 Mbps over Wi-Fi on a 1,000 Mbps internet line. CNX Software timed traffic within its own test network, so the results reflect different setups.",
+    "GL.iNet reports local VPN client maxima of 900 Mbps on WireGuard and 880 Mbps on OpenVPN with Data Channel Offload. It rates the Flint 3 at up to 680 Mbps on either protocol. CNX Software measured 888 and 899 Mbps in opposite directions with the Flint 2 as a local WireGuard client. A busy commercial VPN server can slow either protocol, and a provider without OpenVPN offload can limit the benefit of that feature.",
+    "If you want to connect back home, the Flint 2 can host WireGuard or OpenVPN. Check that your home connection has a public IP. If the Flint 2 sits behind another router with that address, GL.iNet’s documentation calls for port forwarding on the upstream router."
+   ]
+  },
+  {
+   "h": "Can I run official OpenWrt on the Flint 2?",
+   "ps": [
+    "Yes. The OpenWrt project publishes a stable installation image for the Flint 2. The Flint 3 runs GL.iNet’s OpenWrt-based software, and Voltarum lists no official OpenWrt image for it.",
+    "Keep GL.iNet’s firmware if you want its VPN dashboard and built-in AdGuard Home controls. The stock firmware also gives you access to LuCI, OpenWrt’s web interface for advanced settings. Switching to upstream OpenWrt replaces the GL.iNet dashboard. A reply on GL.iNet’s forum says to use the model’s sysupgrade image without carrying over your settings, so plan to set up your network again.",
+    "If you stay on GL.iNet’s firmware, install the latest stable version for the Flint 2 during setup. GL.iNet’s November security notice lists 4.11.2 as the minimum for this model."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Flint 2 port layout (2.5 GbE WAN, 2.5 GbE WAN/LAN, four 1 GbE) and LuCI access on stock firmware",
+   "url": "https://www.cachem.fr/test-gl-inet-flint-2-gl-mt6000/"
+  },
+  {
+   "claim": "Fortify shares the GL-MT6000 model number and Flint 2 hardware; dual-band Wi-Fi 6; 900/880 Mbps VPN client figures from local tests",
+   "url": "https://www.gl-inet.com/en-eu/blogs/blog/glinet-and-expressvpn-launch-fortify-vpn-router"
+  },
+  {
+   "claim": "Flint 3 tri-band Wi-Fi 7, five 2.5 GbE ports, 680 Mbps WireGuard and OpenVPN-DCO, OpenWrt-based software",
+   "url": "https://static.gl-inet.com/www/images/products/datasheet/be9300_datasheet_20250526.pdf"
+  },
+  {
+   "claim": "Flint 2 local Wi-Fi and WireGuard client test results",
+   "url": "https://www.cnx-software.com/2024/01/15/gl-inet-flint-2-router-review-part-2-wifi-6-2-5gbe-wireguard-performance/"
+  },
+  {
+   "claim": "Owner KrZ's report of 550 Mbps over Wi-Fi on a 1,000 Mbps line",
+   "url": "https://forum.gl-inet.com/t/flint-2-slow-wifi-speed/66296"
+  },
+  {
+   "claim": "Official OpenWrt 25.12.7 images for the GL-MT6000",
+   "url": "https://downloads.openwrt.org/releases/25.12.7/targets/mediatek/filogic/"
+  },
+  {
+   "claim": "No official OpenWrt image for the Flint 3; stock firmware is OpenWrt-based",
+   "url": "https://www.voltarum.com/homelab/openwrt/routers/glinet-flint-3/"
+  },
+  {
+   "claim": "Install the sysupgrade image without keeping the configuration; the GL.iNet admin panel is replaced",
+   "url": "https://forum.gl-inet.com/t/flint-2-from-glinet-to-openwrt/68176"
+  }
+ ],
+ "changes": [
+  {
+   "was": "RTINGS found the Flint 3 reached higher peak speeds on 6 GHz, while the Flint 2 did better at long range on 5 GHz.",
+   "now": "CUT",
+   "why": "The RTINGS comparison and review pages showed only navigation or a login prompt, with no verdict text. A search summary repeated the claim, but I could not confirm it on a page I opened."
+  },
+  {
+   "was": "GL.iNet support says to use the model’s sysupgrade image without carrying over your settings, so plan to set up your network again.",
+   "now": "A reply on GL.iNet’s forum says to use the model’s sysupgrade image without carrying over your settings, so plan to set up your network again.",
+   "why": "The thread supports the advice, but it shows no staff title for will.qiu and the profile page returned a 404, so I could not confirm that it came from GL.iNet support."
+  }
+ ],
+ "unopened": [
+  "https://www.gl-inet.com/products/gl-mt6000/",
+  "https://www.gl-inet.com/products/gl-be9300/",
+  "https://www.rtings.com/router/tools/compare/gl-inet-flint-3-gl-be9300-gl-inet-flint-2-gl-mt6000/102910/49250",
+  "https://www.rtings.com/router/tools/compare/gl-inet-flint-2-gl-mt6000-gl-inet-flint-3-gl-be9300/49250/102910",
+  "https://rtings.com/router/reviews/gl-inet/flint-3-gl-be9300",
+  "https://rtings.com/router/reviews/gl-inet/flint-2-gl-mt6000",
+  "https://static.gl-inet.com/docs/router/en/4/user_manual/gl-mt6000_user_manual.pdf",
+  "https://openwrt.org/toh/gl.inet/gl-mt6000",
+  "https://forum.gl-inet.com/u/will.qiu/summary"
+ ]
+}

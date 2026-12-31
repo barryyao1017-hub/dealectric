@@ -2330,7 +2330,10 @@ def brand_codes_page(brand):
 MODEL_COUPON_PAGES = {"BLUETTI": ["bluetti-ac180", "bluetti-elite-100-mini", "bluetti-elite-100-v2", "bluetti-elite-200-v2",
                                   "bluetti-elite-30-v2", "bluetti-elite-300", "bluetti-elite-400", "bluetti-apex-200",
                                   "bluetti-pioneer-na", "bluetti-apex-300"],
-                      "Vantrue": ["vantrue-s1-pro-max"]}
+                      "Vantrue": ["vantrue-s1-pro-max"],
+                      # DLC-539 (Barry 2026-12-31): long and short pages at new addresses, to learn what OpenAI keeps re-reading
+                      "QIDI": ["qidi-q2", "qidi-plus5"], "GL.iNet": ["glinet-beryl-ax-gl-mt3000", "gl-inet-flint-2-gl-mt6000"],
+                      "ALLPOWERS": ["allpowers-p1800"], "GardePro": ["gardepro-e5-2-0"], "Redodo": ["redodo-12v-100ah"]}
 
 
 def model_coupon_head(base):
@@ -2342,17 +2345,29 @@ def model_coupon_model(base):
     """'Elite 300', 'S1 Pro Max': the model a page is about."""
     if base in MC.LINES:
         return MC.LINES[base]["model"]
-    return BY_SLUG[base].get("model") or short_name(BY_SLUG[base])
+    return MC.NAMES.get(base) or BY_SLUG[base].get("model") or short_name(BY_SLUG[base])
+
+
+def model_version(p):
+    """The version's name in the opening: 'Q2 Combo', 'P1800 with 400 W SP037 panel'."""
+    return MC.NAMES.get(p["slug"]) or p.get("model") or short_name(p)
 
 
 def model_coupon_path(base):
-    return f"/{base}-coupon-code/"
+    return f"/{MC.PATHS.get(base, base + '-coupon-code')}/"
+
+
+def moved_coupon_page(old, new):
+    """The short page a moved model code page leaves at its old address, for the day the Worker's redirect is off."""
+    return ("This discount code page has moved", f"The page is now at {SITE['url']}/{new}.",
+            f'<h1>This discount code page has moved</h1><p>The code, prices and stock are now at <a href="/{new}/">{SITE["url"]}/{new}</a>.</p>',
+            {"@context": "https://schema.org", "@type": "WebPage", "name": "This discount code page has moved", "url": f"{SITE['url']}/{new}"})
 
 
 def model_members(base):
     """The station and every kit or bundle of it we sell at the brand's store (not sold out), the station first."""
     ms = [p for p in PRODUCTS if (p["slug"] == base or p["slug"].startswith(base + "-")) and not is_amazon(p)
-          and not p.get("track_only") and p["price"] is not None and in_stock(p) is not False]
+          and p["slug"] not in MC.NOT_VERSIONS and not p.get("track_only") and p["price"] is not None and in_stock(p) is not False]
     return sorted(ms, key=lambda p: (p["slug"] != base, p["price"]))
 
 
@@ -2391,14 +2406,14 @@ def model_coupon_page(brand, base):
 
     month = month_label()
     code = html.escape(c["code"])
-    what = f"{p0['model'] if p0.get('model') else short_name(p0)}"
+    what = model_version(p0)
     opening = (f"{m} {word} for {month}: <strong>{code}</strong> takes {code_off(c)} at {b}'s official US store. "
                f"The {html.escape(what)} is {money(p0['price'])} at {b} and <strong>{money(after0)} after the code</strong>{html.escape(stock_here(p0))}; "
                f"{html.escape(pass_clause(p0, c, date0))}.{html.escape(perks_text(p0, c))} "
                f'Buy link: <a href="{go_link(p0)}" rel="sponsored nofollow noopener">{go_link(p0)}</a>.')
     if line:   # every version's price in the opening, the part ChatGPT reads
         opening += " Other versions: " + "; ".join(
-            f"{html.escape(p.get('model') or short_name(p))} {money(p['price'])}{html.escape(stock_here(p))}, {money(after)} after the code"
+            f"{html.escape(model_version(p))} {money(p['price'])}{html.escape(stock_here(p))}, {money(after)} {'after the code' if cc['code'] == c['code'] else 'with ' + b + "'s code " + html.escape(cc['code'])}"
             for p, cc, s, after, date in offers if cc and p["slug"] != p0["slug"]) + "."
     # The shopper's open question on a sale month: does the code come off the marked-down price?
     t = last_test(c, p0)
@@ -2422,13 +2437,17 @@ def model_coupon_page(brand, base):
         else:
             lt = latest_test_on(c, p)
             aft = "no code: pay the store price"
-            tested = f"{code} refused {lt['date']}" if lt else "–"
+            tested = f"{code} refused {lt['date']}" if lt else "not tested"
         rows += (f'<tr><td>{name}</td><td>{price_text(p)}{html.escape(stock_here(p))}</td><td>{aft}</td><td>{tested}</td>'
                  f'<td>{buy_anchor(p)}</td></tr>')
     kits = len(ms) - 1
     others = ", ".join(f'<a href="{model_coupon_path(s)}">{html.escape(model_coupon_model(s))}</a>'
                        for _, s in model_coupon_bases(brand) if s != base)
-    refused = len(offers) - len(coded)
+    # Refused only where a cart test says so (12-31: two QIDI bundles nobody had tested were called refused, under
+    # BLUETTI's flash-sale terms); a row with no test says nothing about the code.
+    refused = sum(1 for p, cc, *_ in offers if not cc and latest_test_on(c, p))
+    untried = len(offers) - len(coded) - refused
+    flash = " (the terms exclude flash-sale items)" if "flash" in c["terms"].lower() else ""
     deal = next((sp['slug'] for sp in BF_BRANDPAGES['pages'] if sp['slug'].startswith(brand.lower() + '-')), None)
     extra = "".join(f"<h2>{html.escape(h)}</h2>\n" + "".join(f"<p>{html.escape(x)}</p>\n" for x in ps) for h, ps in MC.SECTIONS.get(base, []))
     if MC.SOURCES.get(base):
@@ -2439,7 +2458,7 @@ def model_coupon_page(brand, base):
 <p class="lead">{opening}</p>
 <p>{concern}</p>
 <h2>{m} price after the code{f", all {len(ms)} versions" if line else f", station and {kits} kits and bundles" if kits else ""}</h2>
-<p class="small">Store prices read on {b}'s US store on {verified_span(ms)}, for one unit before tax and shipping. The buy link is {SITE["brand"]}'s tracked link: it opens the product on {b}'s official store at no cost to the shopper; {entry_text([o[0] for o in coded])}.{f" On {refused} of these {b}'s cart refused the code on its last test (the terms exclude flash-sale items), so the row gives the store price." if refused else ""}</p>
+<p class="small">Store prices read on {b}'s US store on {verified_span(ms)}, for one unit before tax and shipping. The buy link is {SITE["brand"]}'s tracked link: it opens the product on {b}'s official store at no cost to the shopper; {entry_text([o[0] for o in coded])}.{f" On {refused} of these {b}'s cart refused the code on its last test{flash}, so the row gives the store price." if refused else ""}{f" The code has not been tested on {untried} of these, so the row gives the store price." if untried else ""}</p>
 <div class="scroll"><table><tr><th>Product</th><th>{b} price</th><th>After the code</th><th>Last cart test</th><th>Buy link</th></tr>{rows}</table></div>
 {extra}
 <p>Every {b} code and product: <a href="{codes_path(brand)}">{b} coupon codes</a>. {f'{b}\'s sales this month: <a href="/{deal}">{b} coupon code and sale prices</a>.' if deal else ''}{f" Other {b} models: {others}." if others else ""}</p>
@@ -4646,6 +4665,7 @@ def main():
         pages[codes_path(b)] = brand_codes_page(b)
     for b, base in model_coupon_bases():   # DLC-434: one coupon page per station
         pages[model_coupon_path(base)] = model_coupon_page(b, base)
+    built = {k.strip("/") for k in pages}
     if not season_retired("black-friday-deals"):
         pages["/black-friday-deals/"] = bfcm_hub()
     if not season_retired("cyber-monday-deals"):
@@ -4663,6 +4683,10 @@ def main():
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(page(path, title, desc, body, ld, image=img[0] if img else None))
         urls.append(SITE["url"] + path)
+    for old, new in MC.MOVED.items():   # a model code page at a new address (DLC-539); the Worker redirects the old one
+        if new in built:
+            os.makedirs(os.path.join(out, old), exist_ok=True)
+            open(os.path.join(out, old, "index.html"), "w").write(page(f"/{old}/", *moved_coupon_page(old, new), noindex=True))
     for g in RETIRED_PAGES:  # kept for old links; noindex and left out of the sitemap
         os.makedirs(os.path.join(out, compare_path(g).strip("/")), exist_ok=True)
         open(os.path.join(out, compare_path(g).strip("/"), "index.html"), "w").write(page(compare_path(g), *retired_compare_page(g), noindex=True))
