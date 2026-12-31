@@ -233,6 +233,7 @@ def cmd_run(argv: list[str]) -> int:
 
 # ---------------------------------------------------------------- merge
 
+AFTER_ORDER = re.compile(r"\bafter (?:the |your |an )?(?:order|payment|full payment|purchase)", re.I)
 STATUS = {"in_stock": "now", "ships_later": "pre", "preorder": "pre", "sold_out": "sold", "unavailable": "sold"}
 
 
@@ -251,6 +252,8 @@ def to_status(r: dict) -> dict:
     ev = str(r.get("evidence") or "")[:600]
     if ident != "match":
         why = f"{ident}: {r.get('identity_note') or r.get('page_product') or ''}".strip()
+        if ident in ("blocked", "unclear"):   # 12-30: a page that did not load says nothing about the product; settle keeps the script's answer
+            return {"status": "unknown", "evidence": ev or why, "how": "haiku-agent"}
         return {"status": "unknown", "evidence": ev or why, "how": "haiku-agent", "store_identity": why[:300]}
     st = STATUS.get(r.get("availability"), "unknown")
     usd = r.get("usd_us_store") is not False
@@ -263,6 +266,8 @@ def to_status(r: dict) -> dict:
         if wi and not wi.lower().startswith("the "):   # the record's caveat reads "pre-order; the page says the ... ships"
             wi = "the " + wi
         x.update(ships_text=r.get("ships_text"), ships_date=r.get("ships_date"), waiting_item=wi)
+        if AFTER_ORDER.search(str(x["ships_text"] or "")):
+            x["ships_date"] = None   # audit 12-31: a wait counted from the shopper's own order is not a date (QIDI Q3D: it crept a day each day)
         if x["ships_date"]:
             try:
                 sd = dt.date.fromisoformat(x["ships_date"])
@@ -286,7 +291,9 @@ def to_status(r: dict) -> dict:
         cart = money(r.get("cart_total"))
         if cart is not None and price is not None:
             autos = [a for a in (r.get("auto_discounts") or []) if isinstance(a, dict) and a.get("applies_in_cart") is not False]
-            if cart < price - 0.01:
+            if cart < price * 0.25:
+                pass   # 12-31: a reservation deposit ($30 toward QIDI's $679 Q3D Combo) is not a discount; the record keeps what it had
+            elif cart < price - 0.01:
                 x["auto"] = {"label": (autos[0].get("label") if autos else None) or "automatic discount", "total": cart,
                              "first_order": any(a.get("first_order") for a in autos)}
             else:

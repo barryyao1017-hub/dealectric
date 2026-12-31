@@ -257,6 +257,25 @@ def cmd_run(argv: list[str]) -> int:
     return 0
 
 
+def without_addons(row: dict, code: dict | None) -> dict:
+    """The auditor reports the cart as it stood. When its subtotal still counts a protection plan the store ticked by itself
+    (Seel's "Worry-Free Purchase" at LiTime, BougeRV, Heybike), take the plan out of the subtotal, the total and a percentage
+    code's saving, the way codesweep.strip_addons does, or the pages quote a price the product never had (12-30: 26 rows)."""
+    ls = [x for x in row.get("lines") or [] if isinstance(x, dict) and x.get("price")]
+    plan = sum(float(x["price"]) * (x.get("qty") or 1) for x in ls if C.ADDON_LINE.search(str(x.get("title") or "")))
+    sub = row.get("subtotal")
+    if not plan or not sub or plan >= sub or abs(sum(float(x["price"]) * (x.get("qty") or 1) for x in ls) - sub) > 0.02:
+        return row
+    new, off = round(sub - plan, 2), row.get("code_amount") or 0.0
+    code = code or {}
+    on_all = code.get("type") != "fixed" and (code.get("value") is None or abs(off / sub - float(code["value"]) / 100) < 0.0006)
+    off2 = round(off * new / sub, 2) if on_all else off   # some codes never touched the plan (BougeRV DEC10): their saving stands
+    other = round((row.get("discount") or 0) - off, 2)
+    return {**row, "subtotal": new, "code_amount": off2, "discount": round(off2 + other, 2), "total": round(new - off2 - other, 2),
+            "applications": [{**a, "amount": off2} if a.get("title") == row["code"] else a for a in row.get("applications") or []],
+            "plan_removed": round(plan, 2)}
+
+
 def cmd_apply(argv: list[str]) -> int:
     """Each definite auditor answer becomes the pair's newest row in the day's checks file (P.latest picks it)."""
     day = opt(argv, "--day") or dt.datetime.now(dt.timezone.utc).date().isoformat()
@@ -265,6 +284,7 @@ def cmd_apply(argv: list[str]) -> int:
     sig = {x["id"]: x for x in aud if x.get("id")} | {x["key"]: x for x in aud}
     bare = {re.sub(r"\?[^|]*", "", x["key"]): x for x in aud}
     new = P.latest(P.rows_of(day))
+    known = {(c["brand"], c["code"]): c for c in json.loads((ROOT / "src" / "coupons.json").read_text())["codes"]}
     applied, disagree = [], []
     lines = []
     for f in sorted(d.glob("a*-results.md")):
@@ -287,7 +307,7 @@ def cmd_apply(argv: list[str]) -> int:
                    "matches_terms": a.get("matches_terms")}
             if a["verdict"] == "inconclusive":
                 row["inconclusive"] = True
-            lines.append(row)
+            lines.append(without_addons(row, known.get((x["brand"], x["code"]))))
             applied.append(x["key"])
             if P.verdict(old) != a["verdict"]:
                 disagree.append(f"{x['brand']} {x['code']} on {x['product']}: script {P.verdict(old)}, auditor {a['verdict']} ({row['audit_evidence'][:160]})")

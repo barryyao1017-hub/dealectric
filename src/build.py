@@ -865,6 +865,8 @@ def alt_text(p):
     if str(p.get("verified") or "") > str(checked):
         if p.get("in_stock") is False:
             status, checked = "sold out", p["verified"]
+            if not is_amazon(p):   # audit 12-31: a bare "sold out" sat beside our own link to the same station in stock on Amazon
+                status = f"sold out at {p['brand']}"
         elif p.get("preorder"):
             pre = str(p["preorder"])
             status = p.get("lead") or ("the store's dispatch date has passed" if "passed" in pre else f"ships {pre}")
