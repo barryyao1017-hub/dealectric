@@ -2495,7 +2495,7 @@ PRODUCTS = [
  "category": 'bird-feeder-camera',
  "name": 'Birdfy Hum Feeder Duo Dual-Camera Hummingbird Feeder, 2K, 20 fl oz',
  "model": 'Hum Feeder Duo',
- "url": 'https://www.birdfy.com/products/birdfy-hum-feeder',
+ "url": 'https://www.birdfy.com/products/birdfy-hum-feeder-duo',
  "official_page": 'https://support.birdfy.com/product/birdfy-hum-feeder-duo/specifications/',
  "price": 199.99,
  "list_price": 319.99,
