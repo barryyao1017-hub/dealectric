@@ -18819,6 +18819,24 @@ PRODUCTS = [
  "ship_notes": ["ALLPOWERS' US store data showed the panel available on 2026-12-30.", "ALLPOWERS' P1800 + 600 W kit listed this panel as a pre-order shipping Jan 11, 2027 (read 2026-12-28), so check the dispatch date on the panel's own page before ordering."],
  "caveats": ["Its 14.99 A short-circuit current is over the 13 A limit in EcoFlow's DELTA 3 Max manual.", "The 600 W figure is ALLPOWERS' rating. Owner reviews on its product page mostly report 300 to 400 W.", 'Use one panel on a 60 V input: two in series would reach 105.6 V.']},
 
+{"slug": 'bluetti-elite-200-mini-500w-solar-kit',
+ "brand": 'BLUETTI',
+ "program": 'awin:bluetti_us',
+ "asin": None,
+ "category": 'solar-kit',
+ "name": 'BLUETTI Elite 200 mini + 500 W Solar Panel Kit (2,009.6 Wh, 1,500 W)',
+ "model": 'Elite 200 mini + 500W',
+ "url": 'https://www.bluettipower.com/products/elite-200-mini-500w',
+ "price": 1649.0,
+ "verified": '2026-12-30',
+ "specs": [('Battery', '2,009.6 Wh LiFePO4; 6,000+ cycles with at least 80% capacity retained (BLUETTI)'), ('AC output', '1,500 W combined from four 120 V outlets'), ('Panel', '1× BLUETTI 500 W folding panel (SORA 500: 49.1 V open-circuit, 13.31 A short-circuit, 40.92 V and 12.22 A at maximum power, MC4, 28.4 lb; Impulse Gamer)'), ('Solar input', 'XT60, 12–60 V, 25 A, 1,000 W max (port label, Station Arena)'), ('Solar recharge with this kit', "About 5.4 hours of good sun, one sunny day (our estimate, at 75% of the panel's rating)"), ('Measured panel output', '401 W (iPhone in Canada) and about 400 W on average (Impulse Gamer), both on other BLUETTI stations'), ('Station weight', '41.45 lb (First Quadcopter)')],
+ "warranty": '3 years on the Elite 200 mini station (Station Arena)',
+ "returns": '30 days from purchase, complete, unused and in original packaging; the customer pays return shipping (BLUETTI refund policy, read 2026-12-30)',
+ "summary": "A 2,009.6 Wh, 1,500 W station with one 500 W folding panel. At 75% of the panel's rating it refills in about 5.4 hours of good sun.",
+ "fit": 'For shoppers who want a full 2,000 Wh and one folding panel that can refill it on a clear day. Look elsewhere if you need more than 1,500 W of AC output.',
+ "ship_notes": ['Stations ordered on or after December 13 ship from January 18, 2027, in order of purchase (BLUETTI, read 2026-12-30)', "BLUETTI's 500 W panel page gives 1.20 (January 20, 2027) as the panel's ship date, so the kit is complete only when the panel arrives (read 2026-12-30)"],
+ "caveats": ["BLUETTI's 107-minute solar time is for 0 to 80% with up to 1,000 W of solar, twice what this kit includes.", "Reviewed's tester peaked at 270 W from the 500 W panel in New England in October; at that rate a refill takes about 7.4 hours.", "The station's own box list has no solar cable. Impulse Gamer lists an MC4-to-XT60 adapter in the panel's box, so check the cable with BLUETTI before ordering."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
