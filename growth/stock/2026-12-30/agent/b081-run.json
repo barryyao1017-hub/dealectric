@@ -1,0 +1,48 @@
+{
+ "batch": "b081",
+ "n": 20,
+ "model": "claude-haiku-5-5",
+ "rc": 0,
+ "is_error": false,
+ "result": "- **Store responses (curl):** most stores returned no response (000). Attack Shark, EcoFlow DELTA Pro 3 and Jackery HomePower 3000 returned HTTP 429. Kefeya returned 200 once, then 000 on the next check.\n- **Not attempted:** growatt-infinity-2000-pro-1-200-w-solar-panel. My status check started one item too late and skipped it.\n\nExample.com still answered, so the network is up and the blocks look like the stores or the browser refusing my requests. I stopped after the failed retries instead of hammering the stores further. The browser and the stores need to be checked before this job is rerun.",
+ "usage": {
+  "input_tokens": 46,
+  "cache_creation_input_tokens": 32298,
+  "cache_read_input_tokens": 530626,
+  "output_tokens": 15627,
+  "output_tokens_details": {
+   "thinking_tokens": 5943
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 32298,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 539,
+    "cache_read_input_tokens": 35653,
+    "cache_creation_input_tokens": 995,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 995
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "cost_usd_list": 0.01958396,
+ "turns": 23,
+ "engine": "claude",
+ "worker_model": "haiku",
+ "secs": 901,
+ "answered": 20
+}

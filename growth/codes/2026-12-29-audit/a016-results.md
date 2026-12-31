@@ -1,0 +1,111 @@
+```json
+{
+ "items": [
+  {
+   "id": "c024",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": "No message about the code; the store said: \"Your connection needs to be verified before you can proceed\"",
+   "evidence": "Product page opened in US/USD, variant 45902957052143 available at $899.11, but /cart/add.js returned 429 with a 'Verifying your connection' bot check on all 3 tries (last 2026-12-31T03:03:07Z, after 10 and 20 min cool-downs); the item never entered a cart and the code was not tested.",
+   "checked_at": "2026-12-31T03:03:07Z"
+  },
+  {
+   "id": "c109",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": null,
+   "evidence": "Not attempted: thedryair.com blocked add-to-cart with a 429 bot check on all 3 tries for c024, the first pair in the list (last 2026-12-31T03:03:07Z), so this pair's page and cart were not opened; the code was not tested.",
+   "checked_at": null
+  },
+  {
+   "id": "c146",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": null,
+   "evidence": "Not attempted: thedryair.com blocked add-to-cart with a 429 bot check on all 3 tries for c024, the first pair in the list (last 2026-12-31T03:03:07Z), so this pair's page and cart were not opened; the code was not tested.",
+   "checked_at": null
+  },
+  {
+   "id": "c177",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": null,
+   "evidence": "Not attempted: thedryair.com blocked add-to-cart with a 429 bot check on all 3 tries for c024, the first pair in the list (last 2026-12-31T03:03:07Z), so this pair's page and cart were not opened; the code was not tested.",
+   "checked_at": null
+  },
+  {
+   "id": "c127",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": null,
+   "evidence": "Not attempted: thedryair.com blocked add-to-cart with a 429 bot check on all 3 tries for c024, the first pair in the list (last 2026-12-31T03:03:07Z), so this pair's page and cart were not opened; the code was not tested.",
+   "checked_at": null
+  },
+  {
+   "id": "c144",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": null,
+   "evidence": "Not attempted: thedryair.com blocked add-to-cart with a 429 bot check on all 3 tries for c024, the first pair in the list (last 2026-12-31T03:03:07Z), so this pair's page and cart were not opened; the code was not tested.",
+   "checked_at": null
+  },
+  {
+   "id": "c179",
+   "verdict": "inconclusive",
+   "code_amount": null,
+   "subtotal": null,
+   "total": null,
+   "auto_total": null,
+   "lines": [],
+   "addons": [],
+   "discounts": [],
+   "matches_terms": null,
+   "message": null,
+   "evidence": "Not attempted: thedryair.com blocked add-to-cart with a 429 bot check on all 3 tries for c024, the first pair in the list (last 2026-12-31T03:03:07Z), so this pair's page and cart were not opened; the code was not tested.",
+   "checked_at": null
+  }
+ ]
+}
+```

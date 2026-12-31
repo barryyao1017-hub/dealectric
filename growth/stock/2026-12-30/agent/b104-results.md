@@ -1,0 +1,553 @@
+# b104 results
+
+```json
+{
+ "items": [
+  {
+   "slug": "aula-mini60-he",
+   "page_product": "AULA MINI60 HE, Standard Version / Black (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "URL variant 42374480461920 = Standard Version / Black, selected on the page and available; the Max Version / Black Contour variant is a different variant",
+   "price": 41.39,
+   "list_price": 45.99,
+   "cart_total": 41.39,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Estimated Delivery:Jan 18 - Jan 22"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "page: 'Sale price $41.39 Regular price $45.99'; .js variant 42374480461920 price 41.39 compare_at 45.99 available true; cart: 'AULA MINI60 HE - Standard Version / Black' line 4139, total 4139, total_discount 0",
+   "read_at": "2026-12-30T15:27:46Z"
+  },
+  {
+   "slug": "redragon-fizz-k617-he",
+   "page_product": "FIZZ K617 HE (Magnetic Hall Effect Keyboard), Black (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on Black (variant 48322289500382); Gradient Black is a different variant at $44.99",
+   "price": 39.99,
+   "list_price": null,
+   "cart_total": 39.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "HOLIDAY SALE",
+    "headline": "15% OFF with code HOLIDAY15 (a code, not automatic)",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "nav '🎁HOLIDAY SALE'; page: '15% OFF Use code HOLIDAY15at checkout'"
+   },
+   "evidence": "page: 'Regular price $39.99 USD Sale price $39.99 USD'; .js Black 48322289500382 price 39.99 available true; cart: 'FIZZ K617 HE (Magnetic Hall Effect Keyboard) - Black' 3999, total 3999, total_discount 0",
+   "read_at": "2026-12-30T15:30:33Z"
+  },
+  {
+   "slug": "epomaker-he68-lite",
+   "page_product": "EPOMAKER HE68 Lite, ANSI / Black / Epomaker Clear Mag Switch (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on ANSI, Black, Epomaker Clear Mag Switch (variant 48624030023988), available",
+   "price": 42.49,
+   "list_price": 49.99,
+   "cart_total": 42.49,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Ships from our U.S. warehouse. Free shipping on orders over $69 for U.S. in-stock products."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Xmas & EOY Sale",
+    "headline": null,
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "banner: 'Xmas & EOY Sale ends in 2d 00h 26m 30s Shop now'"
+   },
+   "evidence": "page: '$42.49 USD $49.99 USD SALE'; .js 48624030023988 price 42.49 compare_at 49.99 available true; cart: 'EPOMAKER HE68 Lite - ANSI / Black / Epomaker Clear Mag Switch' 4249, total 4249, total_discount 0",
+   "read_at": "2026-12-30T15:33:25Z"
+  },
+  {
+   "slug": "yunzii-rt75-pro-2",
+   "page_product": "YUNZII RT75 PRO Dual-8K Rapid Trigger Wireless Gaming Magnetic Keyboard, Black / Outemu Magnetic Red Switch (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "URL variant 48044292899058 = Black / Outemu Magnetic Red Switch, selected on the page and available",
+   "price": 79.99,
+   "list_price": 94.99,
+   "cart_total": 76.0,
+   "auto_discounts": [
+    {
+     "label": "5% OFF ON ALL",
+     "amount": 3.99,
+     "applies_in_cart": true,
+     "first_order": false
+    }
+   ],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "BIG SALE",
+    "headline": null,
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "nav item 'BIG SALE'; banner 'Discounts will automatically appear in your cart and at checkout'"
+   },
+   "evidence": "page: '16% off Sale price $79.99 USD Regular price $94.99 USD'; .js 48044292899058 price 79.99 compare_at 94.99 available true; cart: 'YUNZII RT75 PRO ... - Black / Outemu Magnetic Red Switch' 7999, discount '5% OFF ON ALL' 399, total 7600",
+   "read_at": "2026-12-30T17:38:25Z"
+  },
+  {
+   "slug": "epomaker-he75-v2",
+   "page_product": "EPOMAKER HE75 V2, Black / EPOMAKER Creamy Jade Magnetic Switch (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on Black with Creamy Jade Magnetic switch (variant 49131623088436), available; White is a different variant",
+   "price": 76.49,
+   "list_price": 89.99,
+   "cart_total": 71.49,
+   "auto_discounts": [
+    {
+     "label": "XMAS-SPEND60, SAVE5",
+     "amount": 5.0,
+     "applies_in_cart": true,
+     "first_order": false
+    }
+   ],
+   "availability": "in_stock",
+   "ship_words": [
+    "Free shipping on orders over $69 for U.S. in-stock products - Click and Shop Now."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Xmas & EOY Sale",
+    "headline": null,
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "banner: 'Xmas & EOY Sale ends in 1d 22h 19m 01s Shop now'"
+   },
+   "evidence": "page: '$76.49 $89.99'; .js 49131623088436 price 76.49 compare_at 89.99 available true; cart: 'EPOMAKER HE75 V2 - Black / EPOMAKER Creamy Jade Magnetic Switch' 7649, discount 'XMAS-SPEND60, SAVE5' 500 (no code entered; discount_codes empty), total 7149",
+   "read_at": "2026-12-30T17:40:58Z"
+  },
+  {
+   "slug": "epomaker-he80",
+   "page_product": "EPOMAKER HE80, Black / EPOMAKER MagneX Switch (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on Black with MagneX switch (variant 48617034121524), available; White is a different variant",
+   "price": 59.49,
+   "list_price": 69.99,
+   "cart_total": 59.49,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Xmas & EOY Sale",
+    "headline": null,
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "banner: 'Xmas & EOY Sale ends in 1d 22h 10m 06s Shop now'"
+   },
+   "evidence": "page: '$59.49 $69.99'; .js 48617034121524 price 59.49 compare_at 69.99 available true; cart: 'EPOMAKER HE80 - Black / EPOMAKER MagneX Switch' 5949, total 5949, total_discount 0",
+   "read_at": "2026-12-30T17:49:53Z"
+  },
+  {
+   "slug": "atk-a87-wireless",
+   "page_product": "ATK A87 Wireless Mechanical Gaming TKL Keyboard, A87 / Black Plum Pro / Sea Salt (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on A87 / Black Plum Pro / Sea Salt (variant 46581497331930), available; A87 Pro variants are different products/models",
+   "price": 44.98,
+   "list_price": 49.98,
+   "cart_total": 44.98,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Standard: 5–10 days after dispatch · Taxes & duties included",
+    "Express: 2–5 days after dispatch · Taxes & duties excluded"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "ATK Christmas Specials 2026",
+    "headline": "Up to 50% Off",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "banner: 'ATK Christmas Specials 2026 Up to 50% Off | Free Shipping on Orders $50+ | Double Reward Points' with countdown 01 Days 14 Hours 07 Minutes 14 Seconds"
+   },
+   "evidence": "page: 'Sale price $44.98 USD Regular price $49.98 USD In Stock'; .js 46581497331930 price 44.98 compare_at 49.98 available true; cart: 'ATK A87 Wireless Mechanical Gaming TKL Keyboard - A87 / Black Plum Pro / Sea Salt' 4498, total 4498, total_discount 0 (no gift line added)",
+   "read_at": "2026-12-30T17:51:45Z"
+  },
+  {
+   "slug": "redragon-draconic-k530-pro-white",
+   "page_product": "DRACONIC K530 PRO WHITE (Brown Switches) (page opens on this item)",
+   "identity": "match",
+   "identity_note": "Page opens on the white K530 Pro with Brown Switch; the .js has one variant (Default Title), so the switch picker does not change the item",
+   "price": 49.99,
+   "list_price": 59.99,
+   "cart_total": 49.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "HOLIDAY SALE",
+    "headline": "15% OFF with code HOLIDAY15 (a code, not automatic)",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "nav '🎁HOLIDAY SALE'; page: '15% OFF Use code HOLIDAY15at checkout'"
+   },
+   "evidence": "page: 'Sale price $49.99 USD Regular price $59.99 USD'; .js 31750187286577 price 49.99 compare_at 59.99 available true; cart: 'DRACONIC K530 PRO WHITE (Brown Switches)' 4999, total 4999, total_discount 0",
+   "read_at": "2026-12-30T17:53:41Z"
+  },
+  {
+   "slug": "royal-kludge-rk61-single-color-backlit",
+   "page_product": "RK61 60% Wireless Mechanical Keyboard (Single Color Backlit), Black / Blue Switch (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on Color Black, Switch Blue (variant 42772957233373), the only available variant; White and Black Brown/Red variants are sold out",
+   "price": 49.99,
+   "list_price": null,
+   "cart_total": 49.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "page: 'Regular price $49.99 USD' and '50% Off with Code XMAS50' (a code, not automatic); .js 42772957233373 price 49.99 compare_at null available true; cart: 'RK61 60% Wireless Mechanical Keyboard (Single Color Backlit) - Black / Blue Switch' 4999, total 4999, total_discount 0",
+   "read_at": "2026-12-30T17:57:12Z"
+  },
+  {
+   "slug": "keychron-j5-qmk-wireless",
+   "page_product": "Keychron J5 QMK Wireless Mechanical Keyboard, Black / RGB Backlight (Hot-Swappable) / Keychron Super Brown (page opens on this variant)",
+   "identity": "match",
+   "identity_note": "Page opens on Black, RGB Backlight (Hot-Swappable), Keychron Super Brown (variant 42639202615385); the main button reads Sold out",
+   "price": 55.99,
+   "list_price": 69.99,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Holiday Sale",
+    "headline": "Save Up to 40% Plus $30 OFF $300+",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "top banner: 'Holiday Sale is Live! Save Up to 40% Plus $30 OFF $300+'"
+   },
+   "evidence": "page: 'Sold out' main button; 'Sale price $55.99 Regular price $69.99'; .js 42639202615385 price 55.99 compare_at 69.99 available false; not carted (sold out)",
+   "read_at": "2026-12-30T18:00:54Z"
+  },
+  {
+   "slug": "rosewill-neon-s96",
+   "page_product": "Rosewill Neon S96 Wireless Mechanical Gaming Keyboard, Black / Blue Switch (page opens on this option; Newegg URL redirected to the slug neon-k75-...-n82e16823201145, same item)",
+   "identity": "match",
+   "identity_note": "Newegg item N82E16823201145 opens on Color Black, Option Blue Switch; Brown and Red Switch options exist, not read as the item",
+   "price": 59.99,
+   "list_price": 79.99,
+   "cart_total": 59.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Free Shipping",
+    "Ships to Select delivery location",
+    "Shipped by Newegg"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "page: '$59.99 $79.99 Save: $20.00 (25%)'; 'Free Shipping Ships to Select delivery location' 'Shipped by Newegg'; cart: 'Selected Subtotal $59.99', 'Tax Calculated at checkout', 'Est. Total TBD' (cart line removed afterwards; cart verified empty)",
+   "read_at": "2026-12-30T18:05:24Z"
+  },
+  {
+   "slug": "keychron-k3-ultra-8k",
+   "page_product": "Keychron K3 Ultra 8K Wireless Custom Mechanical Keyboard, Fully Assembled / Black / Keychron Milk POM Brown (page opens on Fully Assembled, Black, Milk POM Red; this item is the Brown switch variant from the URL)",
+   "identity": "match",
+   "identity_note": "URL variant 43170727395417 = Fully Assembled / Black / Milk POM Brown; available. The page opens on Milk POM Red (variant 43170727362649, also available, same price)",
+   "price": 98.99,
+   "list_price": 109.99,
+   "cart_total": 98.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Holiday Sale",
+    "headline": "Save Up to 40% Plus $30 OFF $300+",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "top banner: 'Holiday Sale is Live! Save Up to 40% Plus $30 OFF $300+'"
+   },
+   "evidence": "page: 'Sale price $98.99 Regular price $109.99'; .js 43170727395417 price 98.99 compare_at 109.99 available true; cart: 'Keychron K3 Ultra 8K Wireless Custom Mechanical Keyboard - Fully Assembled / Black / Keychron Milk POM Brown' 9899, total 9899, total_discount 0",
+   "read_at": "2026-12-30T18:11:30Z"
+  },
+  {
+   "slug": "keychron-k3-max-se",
+   "page_product": "Keychron K3 Max SE QMK Wireless Custom Mechanical Keyboard, Black / Keychron Milk POM Brown (variant from the URL)",
+   "identity": "match",
+   "identity_note": "URL variant 43034635206745 = Black / Keychron Milk POM Brown, available; Milk POM Red and Banana are other variants",
+   "price": 78.74,
+   "list_price": 104.99,
+   "cart_total": 78.74,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "🚛 Stocked in the US warehouse.",
+    "✈️ Free shipping from the USA, no surprise tariffs!",
+    "📦 Delivery within 2–5 days."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Holiday Sale",
+    "headline": "Save Up to 40% Plus $30 OFF $300+",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "top banner: 'Holiday Sale is Live! Save Up to 40% Plus $30 OFF $300+'"
+   },
+   "evidence": "page: 'Sale price $78.74 Regular price $104.99'; .js 43034635206745 price 78.74 compare_at 104.99 available true; cart: 'Keychron K3 Max SE QMK Wireless Custom Mechanical Keyboard - Black / Keychron Milk POM Brown' 7874, total 7874, total_discount 0",
+   "read_at": "2026-12-30T18:14:03Z"
+  },
+  {
+   "slug": "keychron-k3-version-3",
+   "page_product": "Keychron K3 QMK Wireless Mechanical Keyboard (Version 3), White Backlight / Keychron Milk POM Switch / Red (the URL variant; page opens on it)",
+   "identity": "match",
+   "identity_note": "URL variant 41897349447769 = White Backlight / Milk POM Red; the main button reads Sold out and the variant is not available. Other variants on the page: RGB Backlight (Hot-Swappable) / Banana is available (73.49, compare 104.99), not read as the named item",
+   "price": 59.49,
+   "list_price": 84.99,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "Holiday Sale",
+    "headline": "Save Up to 40% Plus $30 OFF $300+",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": false,
+    "evidence": "top banner: 'Holiday Sale is Live! Save Up to 40% Plus $30 OFF $300+'"
+   },
+   "evidence": "page: 'Sold out' main button; 'Sale price $59.49 Regular price $84.99'; 'No discount code can be used for the K3 Version 3'; .js 41897349447769 price 59.49 compare_at 84.99 available false; not carted (sold out)",
+   "read_at": "2026-12-30T18:16:30Z"
+  },
+  {
+   "slug": "logitech-g515-lightspeed-tkl",
+   "page_product": "G515 LIGHTSPEED TKL Wireless Low Profile Gaming Keyboard, Color White, Style Tactile (the page opens with no style selected; Tactile was picked, Linear is unavailable)",
+   "identity": "match",
+   "identity_note": "Page sells the G515 LIGHTSPEED TKL in White; it opens with Style unselected. Tactile is the only selectable style (Linear is greyed out 'unavailable'); the item was carted as Tactile, White",
+   "price": 129.99,
+   "list_price": 159.99,
+   "cart_total": 129.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "In stock. Ready to ship",
+    "Free shipping (3-5 business days) on all orders."
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "GREAT GIFTS, BETTER DEALS",
+    "headline": "BOGO 30%",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "top banner: 'GREAT GIFTS, BETTER DEALS | BOGO 30%'; cart: 'Add 1 or more Eligible items for 30% Off'"
+   },
+   "evidence": "page: '$129.99 $159.99 $30.00 off'; 'In stock. Ready to ship'; cart: 'G515 LIGHTSPEED TKL | White | Tactile | In Stock | $129.99 | $159.99'; 'Subtotal $159.99', 'Total Savings -$30.00', 'Total $129.99'; line removed afterwards (cart verified $0.00)",
+   "read_at": "2026-12-30T18:19:48Z"
+  },
+  {
+   "slug": "redragon-ucal-k673-he",
+   "page_product": "UCAL K673 HE Rapid Trigger Gaming Keyboard (single variant)",
+   "identity": "match",
+   "identity_note": "Single product with one variant (Default Title), available",
+   "price": 59.99,
+   "list_price": 64.99,
+   "cart_total": 59.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "HOLIDAY SALE",
+    "headline": "15% OFF with code HOLIDAY15 (a code, not automatic)",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "nav '🎁HOLIDAY SALE'; page: '15% OFF Use code HOLIDAY15at checkout'"
+   },
+   "evidence": "page: 'Sale price $59.99 USD, Regular price $64.99 USD'; .js 47529664446686 price 59.99 compare_at 64.99 available true; cart: 'UCAL K673 HE Rapid Trigger Gaming Keyboard' 5999, total 5999, total_discount 0",
+   "read_at": "2026-12-30T18:24:38Z"
+  },
+  {
+   "slug": "monsgeek-fun60-ultra",
+   "page_product": "FUN60 Ultra, Tri-mode (ANSI) / Shine-through PBT-OEM (Black) / MagMech: Supported (TMR Sensor) (the options the page opens on)",
+   "identity": "match",
+   "identity_note": "Page opens on Tri-mode (ANSI), Shine-through PBT-OEM (Black), TMR sensor; the page's price range is $69.99-$89.99 and the selected config is $89.99. Other colours and the HE sensor option are other configurations",
+   "price": 89.99,
+   "list_price": null,
+   "cart_total": 89.99,
+   "auto_discounts": [],
+   "availability": "preorder",
+   "ship_words": [
+    "Pre-order products will begin shipping gradually in late January.",
+    "On Backorder",
+    "I understand that this is a Pre-Ordered Product so it will not ship instantly."
+   ],
+   "ships_text": "late January",
+   "ships_date": "2027-01-25",
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "page: 'FUN60 Ultra TMR Black: Pre-Orders Are Now Open!' banner; 'Pre-order products will begin shipping gradually in late January.'; 'On Backorder $89.99'; cart: 'FUN60 Ultra Tri-mode (ANSI) Shine-through PBT-OEM (Black) Supported (TMR Sensor) $89.99' qty 1, Total $89.99 (checkout page shows Subtotal $89.99, Total $89.99 before the line was removed); line removed afterwards, cart verified empty",
+   "read_at": "2026-12-30T18:27:10Z"
+  },
+  {
+   "slug": "lamtto-dc21",
+   "page_product": "LAMTTO DC21 360° View 1080p FHD 4 Channel Dash Cam for Cars with 128GB Card, Classic Version (Do not support 5G Wifi) (the URL variant; page opens on it)",
+   "identity": "match",
+   "identity_note": "URL variant 51982326923580 = Classic Version (no 5G WiFi), the page's selected style and available. The 5G Wifi Version is a different variant at $139.99",
+   "price": 129.99,
+   "list_price": null,
+   "cart_total": 129.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Fast&free shipping direct from Lamtto's Warehouses in the US, EU, CA, AU, JP, and CN"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "NEW YEAR SALE",
+    "headline": "15% OFF | CODE: GIFT15 (a code, not automatic)",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "top banner: '🎆 NEW YEAR SALE | 15% OFF | CODE: GIFT15'"
+   },
+   "evidence": "page: 'Sale price $129.99'; .js 51982326923580 price 129.99 compare_at 129.99 available true; cart: 'LAMTTO DC21 360° View 1080p FHD 4 Channel Dash Cam for Cars with 128GB Card - Classic Version (Do not support 5G Wifi）' 12999, total 12999, total_discount 0",
+   "read_at": "2026-12-30T18:34:26Z"
+  },
+  {
+   "slug": "lamtto-dc25",
+   "page_product": "LAMTTO DC25 4-Channel Dash Cam with WiFi 360° Car Camera (single variant)",
+   "identity": "match",
+   "identity_note": "Single product with one variant (Default Title), available",
+   "price": 149.99,
+   "list_price": null,
+   "cart_total": 149.99,
+   "auto_discounts": [],
+   "availability": "in_stock",
+   "ship_words": [
+    "Fast&Free shipping from US,EU,CA,AU,JP,CN Warehouse"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": {
+    "name": "NEW YEAR SALE",
+    "headline": "15% OFF | CODE: GIFT15 (a code, not automatic)",
+    "start": null,
+    "end": null,
+    "url": null,
+    "announced": null,
+    "evidence": "top banner: '🎆 NEW YEAR SALE | 15% OFF | CODE: GIFT15'; page: 'New Year Sale · Extra 15% OFF … with code GIFT15'"
+   },
+   "evidence": "page: 'Sale price $149.99'; .js 52943209824572 price 149.99 compare_at null available true; cart: 'LAMTTO DC25 4-Channel Dash Cam with WiFi 360° Car Camera' 14999, total 14999, total_discount 0",
+   "read_at": "2026-12-30T18:35:30Z"
+  },
+  {
+   "slug": "viofo-a229-plus-3ch",
+   "page_product": "VIOFO A229 Plus 3-Channel 2K Front, 2K Rear and Infrared Cabin Dash Cam (single variant, sold out)",
+   "identity": "match",
+   "identity_note": "Single product with one variant (Default Title), not available",
+   "price": 259.99,
+   "list_price": null,
+   "cart_total": null,
+   "auto_discounts": [],
+   "availability": "sold_out",
+   "ship_words": [
+    "Normally ships within 2 business days",
+    "Free shipping with tracking number"
+   ],
+   "ships_text": null,
+   "ships_date": null,
+   "waiting_item": null,
+   "usd_us_store": true,
+   "store_sale": null,
+   "evidence": "page: 'SOLD OUT' under 'Sale price $259.99' (buy box 'Sold Out'); .js 41181446242367 price 259.99 compare_at null available false; not carted (sold out)",
+   "read_at": "2026-12-30T18:37:26Z"
+  }
+ ]
+}
+```
