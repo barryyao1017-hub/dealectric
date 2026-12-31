@@ -20008,6 +20008,24 @@ PRODUCTS = [
  "ship_notes": ['Single panel and the 2 and 4 packs in stock (Renogy store, 2026-12-31).'],
  "caveats": ['Two in series pass 60 V once the cells drop below about 41 °F.', "One panel's 28.5 V is already over the 28 V limit of some small power stations."]},
 
+{"slug": 'renogy-shadowflux-200w-rigid-solar-panel',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "asin": None,
+ "category": 'solar-panel',
+ "name": 'Renogy ShadowFlux 200W N-Type Anti-Shading Rigid Solar Panel (single panel)',
+ "model": 'RSP200DC-ASR-US',
+ "url": 'https://www.renogy.com/products/renogy-200w-shadowflux-anti-shading-n-type-solar-panel?variant=43178668818547',
+ "price": 239.99,
+ "verified": '2026-12-31',
+ "specs": [('Rated power', '200 W'), ('Measured output', '168 W at baseline and 177 W later in the same test, on inline meters in Texas sun (Scott Link Media, via GridSteps)'), ('Voc / Vmp', '36.5 V / 31.3 V (Renogy datasheet, via Charged Reviews)'), ('Isc / Imp', '6.86 A / 6.38 A (Renogy datasheet, via Charged Reviews)'), ('Temperature coefficient', '-0.29% power per °C (Renogy datasheet, via Charged Reviews)'), ('Bypass diodes', '28, against 3 on a conventional panel (Best Batteries)'), ('Size and weight', '49.7 × 30.1 × 1.2 in, 23.8 lb (Charged Reviews)')],
+ "warranty": "5 years on materials and workmanship and 25 years on output, 80% at year 25 (Charged Reviews and Best Batteries). Renogy's store text says 10 years on workmanship.",
+ "returns": "See Renogy's return policy before ordering: https://www.renogy.com/pages/return-refund-policy",
+ "summary": 'A rigid 200 W panel with 28 bypass diodes, built to keep working when part of it is shaded. On inline meters in Texas sun it read 168 to 177 W unshaded.',
+ "fit": 'RV, van and cabin roofs where a vent, antenna or branch shades part of the panel.',
+ "ship_notes": ['Single 200 W panel shown as available on renogy.com on 2026-12-31.'],
+ "caveats": ["Charged Reviews and Best Batteries list a 5-year product warranty, while Renogy's store text says 10 years. Confirm it with Renogy before buying.", 'A wide shadow still cuts output sharply: Best Batteries reports a pair falling to about 35 W, from more than 300 W in full sun.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

@@ -60,54 +60,6 @@
     "Charged Reviews and Best Batteries list a 5-year product warranty, while Renogy's store text says 10 years. Confirm it with Renogy before buying.",
     "A wide shadow still cuts output sharply: Best Batteries reports a pair falling to about 35 W, from more than 300 W in full sun."
    ]
-  },
-  {
-   "slug": "renogy-100w-n-type-rigid-solar-panel",
-   "brand": "Renogy",
-   "program": "impact:renogy",
-   "asin": null,
-   "category": "solar-panel",
-   "name": "Renogy 100W N-Type Rigid Solar Panel (single panel)",
-   "model": "RSP100DC-US",
-   "url": "https://www.renogy.com/products/renogy-n-type-solar-panel?variant=43232667795571",
-   "price": 109.99,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W"
-    ],
-    [
-     "Published readings",
-     "74 to 76 W (Dinesh Chauhan, Rosenberry Rooms) and 100 to 108 W per panel (Sarah Lee Guthrie); neither names a meter"
-    ],
-    [
-     "Voc / Vmp",
-     "22.79 V / 19.97 V (Renogy datasheet, via Charged Reviews)"
-    ],
-    [
-     "Isc / Imp",
-     "5.31 A / 5.01 A (Renogy datasheet, via Charged Reviews)"
-    ],
-    [
-     "Temperature coefficient",
-     "-0.32% power per °C (Renogy datasheet, via Charged Reviews)"
-    ],
-    [
-     "Size and weight",
-     "34.1 × 22.8 × 1.2 in, 13 lb (Charged Reviews)"
-    ]
-   ],
-   "warranty": "10 years on materials and workmanship; 25 years on output, 80% at year 25 (Renogy's warranty document, via Charged Reviews)",
-   "returns": "See Renogy's return policy before ordering: https://www.renogy.com/pages/return-refund-policy",
-   "summary": "A 13 lb rigid 100 W panel for a single small roof slot. Published readings run from 74 W to 108 W, and neither reviewer names a meter.",
-   "fit": "Small vans, sheds and boats with room for one 34 × 23 in panel.",
-   "ship_notes": [
-    "Single 100 W panel shown as available on renogy.com on 2026-12-31."
-   ],
-   "caveats": [
-    "The two published output readings disagree by about 25 to 35 W, so plan on the lower one."
-   ]
   }
  ],
  "page": {
@@ -175,7 +127,7 @@
     }
    },
    {
-    "slug": "renogy-100w-n-type-rigid-solar-panel",
+    "slug": "renogy-100w-n-type-solar-panel",
     "model": "Renogy 100W N-Type",
     "cells": {
      "measured": "74 to 76 W of 100 W in one review; 100 to 108 W in another",
@@ -272,5 +224,22 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 5
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product renogy-100w-n-type-rigid-solar-panel already exists as renogy-100w-n-type-solar-panel (same store page): name renogy-100w-n-type-solar-panel instead of adding a record; (another version has another price or size, or its own ?variant= where that record's link has one too)",
+   "row slug renogy-100w-n-type-rigid-solar-panel names no product"
+  ],
+  "log": [
+   "Removed the new product record renogy-100w-n-type-rigid-solar-panel from products: the error says the same Renogy store page (renogy.com/products/renogy-n-type-solar-panel) already exists as renogy-100w-n-type-solar-panel, so no record is added.",
+   "Renamed the fifth table row's slug from renogy-100w-n-type-rigid-solar-panel to the existing renogy-100w-n-type-solar-panel; the row's model name and cells are unchanged, and the page text on the 100W panel (34.1 × 22.8 in, about 75 W) stays sourced to Charged Reviews and Rosenberry Rooms in the page sources.",
+   "Confirmed the store page today with storecheck.py product https://www.renogy.com/products/renogy-n-type-solar-panel (2026-12-31): title '100/175/200W N-Type Solar Panel', 100W / 1 Piece variant 43232667795571 at $109.99, available. Added that note to why_angle for the editor.",
+   "Could not open the existing renogy-100w-n-type-solar-panel record itself: listing and searching the code repository was blocked in this session, so I did not compare its ?variant= or price against the dropped record. The dropped record's link was the 100W / 1 Piece variant 43232667795571 at $109.99 on 2026-12-31; if the existing record points at a 2- or 4-pack variant, the editor should decide whether the row should carry a variant note."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1519
+ }
 }
