@@ -12,7 +12,7 @@
   "title": "Can a 390 mm 3D Printer Print a Part the Full 390 mm Wide?",
   "h1": "Can a 390 mm 3D printer actually print a part the full 390 mm wide?",
   "desc": "Yes, up to 361 mm deep. The actual printable area of a 390 mm 3D printer after blocked bed edges, brim and skirt, and which bed size fits a full 390 mm square.",
-  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, if the part is no deeper than 361 mm. The 390 mm QIDI Max4's slicer blocks strips at the bed edges, so its actual printable area holds 390 × 361 mm, or a 374 mm square, before any brim or skirt. For a full 390 mm square, choose a 420 mm bed size 3D printer.</p>",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, if the part is no deeper than 361 mm. The 390 mm QIDI Max4's slicer blocks strips at the bed edges, so its actual printable area holds 390 × 361 mm, or a 374 mm square, before any brim or skirt. The QIDI Max4 is our pick for wide parts in ABS or ASA. Only a full 390 mm square needs a wider bed, such as the Ender-3 V3 Mega's 420 mm plate.</p>",
   "columns": [
    [
     "wide390",
@@ -182,5 +182,20 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 6
+ "linkable_rows": 6,
+ "fix_pass": {
+  "errors": [
+   "the answer recommends 'none named; the answer recommends a 420 mm bed size 3D printer' but the table's first row is 'QIDI Max4': the pick must be the first row (add its row, sourced, if it is missing)"
+  ],
+  "log": [
+   "Rewrote the last sentences of page.answer so the pick named is the QIDI Max4, the table's first row: 'The QIDI Max4 is our pick for wide parts in ABS or ASA. Only a full 390 mm square needs a wider bed, such as the Ender-3 V3 Mega's 420 mm plate.' This replaces 'For a full 390 mm square, choose a 420 mm bed size 3D printer', which the checker read as the recommendation. It matches the body's existing 'The Max4 is our pick for wide ABS and ASA parts' and the fit table. Both must-phrases kept verbatim. No facts added, so no new sources; rows, columns, after and sources unchanged."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": false,
+  "errors": [
+   "answer is 358 characters (max ~300)"
+  ]
+ }
 }
