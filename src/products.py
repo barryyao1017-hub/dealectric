@@ -20260,6 +20260,23 @@ PRODUCTS = [
  "ship_notes": ['In stock on 2026-12-31; EVIQO says free shipping, sent in 1 to 2 business days'],
  "caveats": ['The unit in the freezer test was the 40 A plug-in version with a J1772 cable, not this hardwired NACS version.', 'State of Charge lists a basic app and no advanced smart features among its misses.']},
 
+{"slug": 'qidi-plus5-polar-cooler-bundle',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Plus5 Polar Cooler Bundle, Enclosed CoreXY 3D Printer, 65 °C active chamber heating, 320 × 320 × 300 mm',
+ "model": 'Plus5 / Polar Cooler Bundle',
+ "url": 'https://us.qidi3d.com/products/plus5?variant=52902142083392',
+ "price": 799.0,
+ "verified": '2026-12-31',
+ "specs": [('In the package', 'One Plus5 printer and one QIDI Polar Cooler. The QIDI Box is not part of this package.'), ('Build volume', '320 × 320 × 300 mm (30.7 L)'), ('Chamber heating', 'Active, up to 65 °C (550 W heater), per QIDI'), ('Max nozzle temperature', '370 °C, per QIDI'), ('Default blocked area', '9 × 13 mm at the lower left of the plate. QIDI says to remove the cutter for full-plate printing.'), ('Polar Cooler', "60 W external unit that cools the extruder's cold side and the filament path. QIDI caps the chamber at 45 °C for PLA."), ('Size and weight', '500 × 488 × 558 mm, 29 kg net (printer)')],
+ "warranty": 'QIDI states a one-year warranty on its 3D printers covering manufacturing defects.',
+ "returns": 'QIDI accepts 3D printer returns within 30 days of delivery. The buyer pays return shipping unless the cause is transport damage, a product problem, wrong goods or a seller fault.',
+ "summary": "The Plus5 printer with QIDI's Polar Cooler in one package, for buyers who want a 65 °C heated chamber and the cooler but not the four-spool QIDI Box.",
+ "fit": 'Parts up to 320 × 320 × 300 mm in ABS, ASA, nylon or PLA, fed from one spool at a time.',
+ "ship_notes": ["QIDI's product page marks the bundle's Polar Cooler as a pre-sale item, 'Shipped within a month', and ships the bundle's items separately (read 2026-12-31).", "The Polar Cooler Bundle variant was available to order at QIDI's US store on 2026-12-31."],
+ "caveats": ['The lower-left 9 × 13 mm of the plate is blocked by default for the filament cutter.', "The 65 °C chamber figure is QIDI's rated maximum. For PLA, QIDI caps the chamber at 45 °C even with the cooler.", "China-Gadgets measured its Plus5's bed up to 17 °C off target at a 90 °C setting and saw deformation on a large ASA part. 3DWork reported no warping in ABS."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
