@@ -18978,6 +18978,24 @@ PRODUCTS = [
  "ship_notes": ["The F1800 + SP400 Pro option showed as available at FOSSiBOT's US store on 2026-12-30. The SP400 Pro panel sold on its own showed as out of stock the same day, so check the delivery date on the product page."],
  "caveats": ['The product page also sells 200 W and 420 W panel options, so choose the SP400 Pro (400W) option.', "FOSSiBOT's two-hour solar figure is for the station's full 500 W input, more than this kit's one 400 W panel is rated to supply.", "FOSSiBOT's claim of 10–15% extra output from the back of the panel applies to reflective ground such as snow, sand or concrete."]},
 
+{"slug": 'renogy-400w-lightweight-portable-solar-suitcase',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "asin": None,
+ "category": 'solar-panel',
+ "name": 'Renogy 400W Lightweight Portable Solar Suitcase (G2, 1 Pack)',
+ "model": '400W (G2) - 1 Pack',
+ "url": 'https://www.renogy.com/products/400w-lightweight-portable-solar-suitcase?variant=43178651582579',
+ "price": 495.99,
+ "verified": '2026-12-30',
+ "specs": [('Rated power', '400 W'), ('Published test readings', "444 W (Love Your RV), 375 W (Shari & Hutch), 366 W (jd1923, Oliver owners' forum)"), ('Weight', '30.2 lb (Love Your RV)'), ('Cell efficiency', '22.7% (Renogy)'), ('Protection', 'IP67 or better, ETFE coating (Renogy)'), ('Station input', "Renogy says the power station's DC input must accept more than 48 V")],
+ "warranty": '5 years on materials and workmanship (Renogy)',
+ "returns": "See Renogy's return policy on its store",
+ "summary": "A folding 400 W suitcase panel with kickstands and a protective case. Love Your RV's test peaked at 444 W.",
+ "fit": "For RV owners who want a 400 W suitcase and can wait for Renogy's restock.",
+ "ship_notes": ["The 400W (G2) 1 Pack was out of stock on 2026-12-30. Renogy's listing says it is restocking in early January."],
+ "caveats": ['The same store page also sells a 220W version at a lower price. Choose the 400W (G2) option.', 'Two of the three published tests we read stayed below 400 W.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
