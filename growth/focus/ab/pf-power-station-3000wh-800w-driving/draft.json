@@ -7,63 +7,7 @@
   "BLUETTI Elite 300 with its 800 W Charger 2",
   "about 4.2 hours of driving"
  ],
- "products": [
-  {
-   "slug": "bluetti-elite-300-charger-2-bundle",
-   "brand": "BLUETTI",
-   "program": "awin:bluetti_us",
-   "asin": null,
-   "category": "power-station",
-   "name": "BLUETTI Elite 300 + Charger 2 Bundle (3,014.4 Wh, 2,400 W)",
-   "model": "Elite 300 + Charger 2",
-   "url": "https://www.bluettipower.com/products/elite-300-chrager-2",
-   "price": 1699.0,
-   "verified": "2026-12-30",
-   "specs": [
-    [
-     "Battery",
-     "3,014.4 Wh; 6,000+ cycles to 80% (StorageReview)"
-    ],
-    [
-     "AC output",
-     "2,400 W continuous at 120 V (4,800 W Power Lifting, for heating loads)"
-    ],
-    [
-     "Alternator + solar charger",
-     "Charger 2: up to 800 W from the alternator, up to 600 W from solar, 1,200 W combined (BLUETTI)"
-    ],
-    [
-     "Driving recharge",
-     "About 4.2 hours from empty at 712 W arriving, the rate Create A Van Life read from Charger 2 on an Elite 200 V2 (our arithmetic); 3.8 hours at the 800 W rating"
-    ],
-    [
-     "Station DC input",
-     "1,200 W max, 12–60 V, 22 A (StorageReview)"
-    ],
-    [
-     "Delivered energy",
-     "2.67 kWh from a full charge (StorageReview)"
-    ],
-    [
-     "Station weight",
-     "57.98 lb (StorageReview)"
-    ]
-   ],
-   "warranty": "Elite 300: 5 years (StorageReview). Charger 2: 2 years on the spec sheet Tyson's Gear Lab published; BLUETTI's warranty policy page gives 12 months for chargers and cables.",
-   "returns": "BLUETTI's warranty page describes a 30-day money-back policy; read the store's refund policy before ordering.",
-   "summary": "A 3,014.4 Wh, 2,400 W power station sold with BLUETTI's 800 W alternator charger, for refilling a 3 kWh battery in a little over four hours of driving.",
-   "fit": "Vans, RVs and trucks that drive about four hours between camps and have an alternator with capacity to spare.",
-   "ship_notes": [
-    "Pre-order: BLUETTI says orders placed on or after Nov 30 ship starting early February, in order of purchase (read 2026-12-30)."
-   ],
-   "caveats": [
-    "The 1,200 W figure is alternator plus solar; the alternator alone supplies up to 800 W.",
-    "The Solar Lab could not get more than 500 W from an alternator with two Charger 2 units in Canada, and says people in the United States don't seem to have the same issue.",
-    "Station Arena reports that BLUETTI wants a 133 A alternator for 800 W, and that the charger does not suit electric cars.",
-    "The Elite 300 charges between 32 and 104°F (Powersized)."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "Which 3,000 Wh Power Station Refills in About Four Hours of Driving?",
   "h1": "Which 3,000 Wh power station can I refill in about four hours of driving?",
@@ -263,5 +207,20 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "product bluetti-elite-300-charger-2-bundle already exists"
+  ],
+  "log": [
+   "Error 'product bluetti-elite-300-charger-2-bundle already exists': removed the new product record for that slug from `products` (now an empty list), because the catalog already holds a product under that slug and the draft must not create it a second time. The table row, the {price:bluetti-elite-300-charger-2-bundle} placeholder and both {buy:...} placeholders keep the same slug and now resolve against the existing catalog record, the same way the draft's other three rows (ecoflow-delta-3-ultra-plus, dabbsson-3000l-portable-power-station-amazon, anker-solix-f3000) already reference existing products without a record in `products`.",
+   "The BLUETTI kit page source (https://www.bluettipower.com/products/elite-300-chrager-2) stays in the page sources because the page text still cites it for the kit price placeholder and the early-February shipping note.",
+   "Nothing else in the draft was changed. The job's sandbox blocked reading the repository (grep, ls and a Python file walk under /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/pageflow-2026-12-30 were all denied), so I could not compare the existing catalog record's name, URL, price or warranty text against the dropped record. If the existing record is stale (the dropped record had price 1699.0 verified 2026-12-30 from BLUETTI's US store), that is a separate price-refresh job, not part of this fix."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1462
+ }
 }
