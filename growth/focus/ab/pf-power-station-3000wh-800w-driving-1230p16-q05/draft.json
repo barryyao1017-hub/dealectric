@@ -7,61 +7,7 @@
   "BLUETTI Elite 300 + Charger 2",
   "$1,699 with the station, charger and cables"
  ],
- "products": [
-  {
-   "slug": "bluetti-elite-300-charger-2-bundle",
-   "brand": "BLUETTI",
-   "program": "awin:bluetti_us",
-   "category": "power-station",
-   "name": "BLUETTI Elite 300 + Charger 2 Bundle (3,014.4 Wh, 2,400 W)",
-   "model": "Elite 300 + Charger 2",
-   "url": "https://www.bluettipower.com/products/elite-300-chrager-2",
-   "price": 1699.0,
-   "verified": "2026-12-30",
-   "specs": [
-    [
-     "Battery",
-     "3,014.4 Wh LiFePO4; 6,000+ cycles to 80% (BLUETTI's rating, per StorageReview)"
-    ],
-    [
-     "AC output",
-     "2,400 W continuous at 120 V; 4,800 W Power Lifting for resistive loads only"
-    ],
-    [
-     "Delivered energy",
-     "2.67 kWh from a full charge (StorageReview)"
-    ],
-    [
-     "Alternator charger",
-     "Charger 2, up to 800 W from the alternator; 1,200 W only with solar added"
-    ],
-    [
-     "Station DC input",
-     "1,200 W max, 12–60 V, 22 A, XT60"
-    ],
-    [
-     "Charger 2 wiring in the box",
-     "5 m 6 AWG battery cables, 75 A fuse, MC4 output cable, MC4 to XT60 cable (BLUETTI; sizes from Tyson's Gear Lab)"
-    ],
-    [
-     "Weight",
-     "57.98 lb (station)"
-    ]
-   ],
-   "warranty": "5 years on the Elite 300 (StorageReview, Powersized)",
-   "returns": "30 days from purchase, unused and in the original package; the buyer bears the return shipping cost (BLUETTI refund policy)",
-   "summary": "A 3,014.4 Wh power station and an 800 W alternator charger sold as one bundle, with the vehicle battery cables, fuse and station lead in the charger's box.",
-   "fit": "Drivers of gas or diesel vans, trucks and RVs who want a 3 kWh station and 800 W-rated alternator charging in one order.",
-   "ship_notes": [
-    "BLUETTI's page, read 2026-12-30: orders placed on or after Nov. 30 ship starting early February, in order of purchase."
-   ],
-   "caveats": [
-    "The D+ signal wire for smart alternators is sold separately at BLUETTI.",
-    "The Solar Lab could not get more than about 500 W from an alternator with two Charger 2 units tested in Canada; it says US users don't seem to have the same issue.",
-    "The two station-side leads are 7.87 in each on Tyson's Gear Lab's list, so a station mounted farther away needs an MC4 extension."
-   ]
-  }
- ],
+ "products": [],
  "page": {
   "title": "What 800 W Alternator Charging on a 3 kWh Power Station Really Costs (2026)",
   "h1": "What does it really cost to set up 800 W alternator charging on a 3 kWh power station, cables and adapters included?",
@@ -282,5 +228,20 @@
  "amazon_links": [],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 4
+ "linkable_rows": 4,
+ "fix_pass": {
+  "errors": [
+   "product bluetti-elite-300-charger-2-bundle already exists"
+  ],
+  "log": [
+   "Removed the new product record for bluetti-elite-300-charger-2-bundle from \"products\" (now empty) because the checker reports that slug already exists in the catalog; the page row, {price:...} and {buy:...} placeholders keep pointing at the existing slug, the same way the draft's other three rows already reference existing products without a record.",
+   "Re-checked the bundle price today (2026-12-31) with storecheck.py product on https://www.bluettipower.com/products/elite-300-chrager-2: $1,699, available, so the page's hard-coded $1,699 figures and the $378/$49 arithmetic still hold. No other text, rows or sources changed.",
+   "Blocked: the sandbox refused every read of the code repository (ls, cat, grep on /Users/jiayiyao/Desktop/dealectric/.claude/worktrees/pageflow-2026-12-30), so I could not compare the existing catalog record's price, specs or warranty against this draft's removed record. If the existing record differs from $1,699, the page's fixed price text would need a follow-up."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1467
+ }
 }
