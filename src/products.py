@@ -19706,6 +19706,24 @@ PRODUCTS = [
  "ship_notes": ['In stock at DDPAI on 2026-12-30.', 'DDPAI ships within 24 to 48 hours on business days and says delivery generally takes 7 to 15 business days (policy read 2026-12-30).'],
  "caveats": ['The second camera films inside the car, not the road behind.', 'DDPAI recommends professional installation for the fuse-box wiring.']},
 
+{"slug": 'viofo-a229-pro-tele-2ch',
+ "brand": 'VIOFO',
+ "program": 'impact:viofo',
+ "asin": None,
+ "category": 'dash-cam',
+ "name": 'VIOFO A229 Pro Tele 2CH Dash Cam, 4K front + 2K telephoto with 4× optical zoom, Sony STARVIS 2',
+ "model": 'A229 Pro Tele 2CH',
+ "url": 'https://www.viofo.com/products/viofo-a229-pro-tele-2ch-4k-hdr-front-2k-hdr-telephoto-camera-with-4xoptical-zoom-dual-sony-starvis-2-sensors',
+ "price": 389.99,
+ "verified": '2026-12-30',
+ "specs": [('Cameras recording at once', '2: a wide front camera and a telephoto camera, both facing the road ahead'), ('Front camera', '4K, HDR, Sony STARVIS 2 (VIOFO)'), ('Telephoto camera', '2K, HDR, Sony STARVIS 2, fixed lens sold as 4× optical zoom (VIOFO)'), ('Rear camera', 'None in this kit; VIOFO sells a rear camera and a 3CH version with a 1080p rear camera')],
+ "warranty": '18 months on the camera, 24 months with product registration; 12 months on accessories (VIOFO warranty policy, read 2026-12-30)',
+ "returns": "Within 3 days of delivery; the buyer pays shipping both ways unless the mistake is VIOFO's (VIOFO policy, read 2026-12-30)",
+ "summary": 'A two-camera kit that points both lenses at the road ahead: a 4K wide view and a 2K telephoto that VIOFO sells as 4× optical zoom.',
+ "fit": 'For a driver who wants a VIOFO wide and telephoto pair and can do without a rear view, or will add one later.',
+ "ship_notes": ["In stock at VIOFO's store on 2026-12-30.", "VIOFO's shipping policy (read 2026-12-30): free Registered Post on orders over $9.90, about 8-12 business days and faster for North America; orders usually leave within 2 business days."],
+ "caveats": ['No rear camera in this kit.', 'The telephoto records 2K beside a 4K wide camera, so 4× zoom works out to about 2.7× the pixels across a plate.', 'The return window is 3 days from delivery.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
