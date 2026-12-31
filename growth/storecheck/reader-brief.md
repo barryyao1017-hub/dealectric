@@ -48,7 +48,7 @@ it lands on.
   notice including footnotes; for a free gift or included part that ships later, its notice too).
 - ships_text and ships_date (only when ships_later or preorder): ships_text as "Jan 19" (three-letter month, no year)
   or "late January" / "mid-February" / "early December", or the store's own wait ("within 7–13 weeks"); ships_date
-  your best ISO date (early = 5th, mid = 15th, late = 25th; a date with no year is the next one after today; for a
+  your best ISO date (early = 5th, mid = 15th, late = the month's last day; a date with no year is the next one after today; for a
   wait, today plus the longest figure), null if none given. For a kit, the date its LAST part ships, and
   waiting_item names that part ("the 200 W panel").
 - usd_us_store: false if you could only read another currency or region.

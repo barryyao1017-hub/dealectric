@@ -32,6 +32,8 @@ def preorder_text(s: dict) -> str | None:
     if s["status"] != "pre":
         return None
     t, d = s.get("ships_text") or "", s.get("ships_date")
+    if not d and re.search(r"\bafter (?:the |your |an )?(?:order|payment|full payment|purchase)", t, re.I):
+        return re.sub(r"^approximately\b", "about", t.strip(), flags=re.I)   # the store's own wait, with no date made up from it
     if not d:
         return "an unannounced date; the store's dispatch date has passed" if "passed" in t else "no date given"
     day = dt.date.fromisoformat(d)

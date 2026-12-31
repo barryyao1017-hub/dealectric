@@ -233,6 +233,7 @@ def cmd_run(argv: list[str]) -> int:
 
 # ---------------------------------------------------------------- merge
 
+AFTER_ORDER = re.compile(r"\bafter (?:the |your |an )?(?:order|payment|full payment|purchase)", re.I)
 STATUS = {"in_stock": "now", "ships_later": "pre", "preorder": "pre", "sold_out": "sold", "unavailable": "sold"}
 
 
@@ -265,6 +266,8 @@ def to_status(r: dict) -> dict:
         if wi and not wi.lower().startswith("the "):   # the record's caveat reads "pre-order; the page says the ... ships"
             wi = "the " + wi
         x.update(ships_text=r.get("ships_text"), ships_date=r.get("ships_date"), waiting_item=wi)
+        if AFTER_ORDER.search(str(x["ships_text"] or "")):
+            x["ships_date"] = None   # audit 12-31: a wait counted from the shopper's own order is not a date (QIDI Q3D: it crept a day each day)
         if x["ships_date"]:
             try:
                 sd = dt.date.fromisoformat(x["ships_date"])
