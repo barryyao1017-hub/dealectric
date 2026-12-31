@@ -1,0 +1,288 @@
+{
+ "status": "ok",
+ "reason": "",
+ "notes": [
+  "The Victron SmartSolar 75/15 read $38.13 on Amazon (ASIN B075NQQRPD) on three amzcheck runs, against $67.15 to $72.62 at four US solar dealers. The Amazon page itself returned 503, so seller and condition are unchecked. Confirm before the links step sends shoppers there; the answer's $39 step uses the $72.07 dealer price.",
+  "The Renogy US product pages returned HTTP 429 on every try. The Rover 2's 100 V limit and 97% efficiency come from Made to Explore. Its rated solar watts and warranty term were seen only in search snippets, so they are left out. Price and stock came from storecheck.",
+  "Footprint Hero's side-by-side PWM and MPPT test returned HTTP 402 and was not opened. A search snippet says it logged 284.4 Wh on PWM and 292.2 Wh on MPPT, a much smaller gap than the arithmetic here. Someone should read it before publishing.",
+  "The BougeRV Sunflow 30A MPPT ($109.99, partner store) was left out because its panel-voltage limit could not be read on a page that opened.",
+  "The pick row carries an extra 'asin' key so the links step can compare Amazon with the dealer price.",
+  "The answer length (about 287 characters) was counted by hand."
+ ],
+ "angle": "A",
+ "why_angle": "The cited rivals explain that PWM pulls a panel down to battery voltage, and one gives a generic 200 W estimate. None that could be read shows how the loss changes between real 200 W panels (149 W, 123 W or 92 W at 13.5 V), or sets that against today's controller prices and each controller's panel-voltage limit.",
+ "slug": "mppt-or-pwm-for-one-200-watt-solar-panel-12v-battery",
+ "must": [
+  "Victron SmartSolar MPPT 75/15",
+  "PWM passes at most 149 W"
+ ],
+ "products": [
+  {
+   "slug": "renogy-rover-2-20a-mppt-charge-controller",
+   "brand": "Renogy",
+   "program": "impact:renogy",
+   "category": "charge-controller",
+   "name": "Renogy Rover 2 20A MPPT Solar Charge Controller with Bluetooth, 12V/24V",
+   "model": "Rover 2 20A",
+   "url": "https://www.renogy.com/products/rover-2-20a-30a-40a-50a-mppt-solar-charge-controller?variant=45492507738227",
+   "price": 89.99,
+   "verified": "2026-12-30",
+   "specs": [
+    [
+     "Type",
+     "MPPT solar charge controller"
+    ],
+    [
+     "Battery systems",
+     "12 V and 24 V"
+    ],
+    [
+     "Charge current",
+     "20 A"
+    ],
+    [
+     "Solar input voltage",
+     "Up to 100 V DC (Rover 2 series, Made to Explore)"
+    ],
+    [
+     "Peak conversion efficiency",
+     "97% (Renogy's figure, quoted by Made to Explore)"
+    ],
+    [
+     "Battery types",
+     "Lithium, AGM, gel and flooded lead-acid, plus custom profiles (Made to Explore)"
+    ],
+    [
+     "Monitoring",
+     "Built-in Bluetooth and an LCD screen"
+    ]
+   ],
+   "warranty": "See Renogy's product page for the current term",
+   "returns": "See Renogy's US refund policy",
+   "summary": "A compact 20 A MPPT controller with Bluetooth and a screen built in. It accepts the higher-voltage 200 W panels that a 25 V PWM controller cannot.",
+   "fit": "One 200 W panel of any common voltage on a 12 V battery, for a buyer who wants a screen on the controller as well as an app.",
+   "ship_notes": [
+    "20A and 30A versions in stock at Renogy US on 2026-12-30",
+    "40A and 50A versions listed as available mid-January (read 2026-12-30)"
+   ],
+   "caveats": [
+    "At 13.5 V, 20 A is about 270 W, so it cannot pass the full output of two 200 W panels.",
+    "Lithium batteries need the charging settings their maker specifies."
+   ]
+  },
+  {
+   "slug": "renogy-wanderer-li-30a-pwm-charge-controller",
+   "brand": "Renogy",
+   "program": "impact:renogy",
+   "category": "charge-controller",
+   "name": "Renogy Wanderer Li 30A PWM Charge Controller, 12V",
+   "model": "Wanderer Li 30A",
+   "url": "https://www.renogy.com/products/wanderer-li-30a-pwm-charge-controller",
+   "price": 32.99,
+   "verified": "2026-12-30",
+   "specs": [
+    [
+     "Type",
+     "PWM solar charge controller"
+    ],
+    [
+     "Battery system",
+     "12 V"
+    ],
+    [
+     "Charge current",
+     "30 A"
+    ],
+    [
+     "Maximum solar voltage",
+     "25 V (Renogy FAQ)"
+    ],
+    [
+     "Maximum solar power",
+     "400 W on a 12 V battery (Renogy FAQ)"
+    ],
+    [
+     "Battery types",
+     "Sealed/AGM, gel, flooded and lithium"
+    ],
+    [
+     "Weight",
+     "0.27 lb"
+    ],
+    [
+     "Operating temperature",
+     "-20°F to 113°F"
+    ]
+   ],
+   "warranty": "2-year material and workmanship (Renogy)",
+   "returns": "See Renogy's US refund policy",
+   "summary": "A low-cost 12 V PWM controller for panels under 25 V open-circuit, including lithium battery setups.",
+   "fit": "A 200 W panel of about 19 V working voltage that keeps a mostly full 12 V battery topped up.",
+   "ship_notes": [
+    "In stock at Renogy US on 2026-12-30"
+   ],
+   "caveats": [
+    "Panels above 25 V open-circuit are over its limit, which rules out many current 200 W panels.",
+    "Bluetooth monitoring needs Renogy's separate BT-1 module."
+   ]
+  }
+ ],
+ "page": {
+  "title": "Is an MPPT controller worth the extra money for one 200 watt solar panel on a 12 volt battery?",
+  "h1": "Is an MPPT controller worth the extra money for one 200 watt solar panel on a 12 volt battery?",
+  "desc": "MPPT vs PWM for one 200 watt solar panel on a 12 volt battery: the watts each controller passes by panel voltage, the voltage limits and today's prices.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, an MPPT controller is worth the extra money unless the battery stays full: on a 12 volt battery, PWM passes at most 149 W from a 19 V, 200 watt solar panel, MPPT up to 196 W. The pick, the Victron SmartSolar MPPT 75/15 charge controller, costs about $39 more than PWM.</p>",
+  "columns": [
+   [
+    "w19",
+    "Most it passes from a 19 V, 200 W panel"
+   ],
+   [
+    "w31",
+    "Most it passes from a 31 V, 200 W panel"
+   ],
+   [
+    "maxv",
+    "Panel voltage limit"
+   ],
+   [
+    "solar",
+    "Solar watts on a 12 V battery"
+   ],
+   [
+    "type",
+    "Type"
+   ]
+  ],
+  "rows": [
+   {
+    "brand": "Victron Energy",
+    "model": "SmartSolar MPPT 75/15",
+    "url": "https://store.solarcellzusa.com/products/victron-energy-smartsolar-mppt-75-15",
+    "asin": "B075NQQRPD",
+    "cells": {
+     "w19": "196 W",
+     "w31": "196 W",
+     "maxv": "75 V",
+     "solar": "220 W (Victron)",
+     "type": "MPPT, 15 A, Bluetooth",
+     "price": "$72.07 (Solar Cellz USA, 2026-12-30)"
+    }
+   },
+   {
+    "brand": "ECO-WORTHY",
+    "model": "20A MPPT with Bluetooth",
+    "url": "https://www.eco-worthy.com/products/eco-worthy-mppt-solar-charge-controller-12v-24v-20a-with-bluetooth",
+    "cells": {
+     "w19": "198 W, at the maker's 99% peak claim",
+     "w31": "198 W, at the maker's 99% peak claim",
+     "maxv": "60 V",
+     "solar": "325 W (ECO-WORTHY)",
+     "type": "MPPT, 20 A, Bluetooth and LCD",
+     "price": "$60.00 (ECO-WORTHY, 2026-12-30)"
+    }
+   },
+   {
+    "slug": "renogy-rover-2-20a-mppt-charge-controller",
+    "model": "Rover 2 20A MPPT",
+    "cells": {
+     "w19": "194 W",
+     "w31": "194 W",
+     "maxv": "100 V (Made to Explore)",
+     "solar": "About 270 W (20 A × 13.5 V)",
+     "type": "MPPT, 20 A, Bluetooth and LCD"
+    }
+   },
+   {
+    "brand": "Victron Energy",
+    "model": "SmartSolar MPPT 100/20",
+    "url": "https://store.solarcellzusa.com/products/victron-energy-smartsolar-mppt-100-20",
+    "cells": {
+     "w19": "196 W",
+     "w31": "196 W",
+     "maxv": "100 V",
+     "solar": "290 W (Victron)",
+     "type": "MPPT, 20 A, Bluetooth",
+     "price": "$125.63 (Solar Cellz USA, 2026-12-30)"
+    }
+   },
+   {
+    "slug": "renogy-wanderer-li-30a-pwm-charge-controller",
+    "model": "Wanderer Li 30A PWM",
+    "cells": {
+     "w19": "149 W",
+     "w31": "Do not connect: 37.4 V open-circuit is over its limit",
+     "maxv": "25 V",
+     "solar": "400 W (Renogy)",
+     "type": "PWM, 30 A"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>200 watts is about where MPPT starts to pay. Solarcraft puts the benefit at roughly 150 to 200 W and up, and VoltPlan recommends MPPT for a van or boat with 200 W or more. Every controller in the table accepts one 200 W panel on a 12 V battery. Four carry the maker's own watt rating; the Rover 2's figure is our arithmetic from its 20 A. Victron's smaller SmartSolar 75/10 is left out because Victron rates it for 145 W at 12 V.</p><p>The watts are our arithmetic from published ratings at a 13.5 V battery, in full test-lab sun. Dealectric does not test units, and none of these five rows rests on a named bench test of its output.</p><ul><li><strong>PWM:</strong> panel short-circuit amps × 13.5 V. For the 19 V HQST, 11.04 A × 13.5 V = 149 W.</li><li><strong>MPPT:</strong> panel watts × conversion efficiency. For Victron, 200 W × 98% = 196 W. For the Rover 2, 200 W × 97% = 194 W.</li><li><strong>What the Victron costs over PWM:</strong> $72.07 at Solar Cellz USA less $32.99 for the Wanderer Li is about $39. That buys up to 47 W more from a 19 V panel, or about $0.83 per extra watt. Amazon listed the same Victron at $38.13 on 2026-12-30, which cuts the step to about $5.</li><li><strong>What the Rover 2 costs over PWM:</strong> $57 for up to 45 W more, or about $1.27 per extra watt.</li><li><strong>The alternative:</strong> a second HQST 200 W panel was $119.99 on 2026-12-30. On the same PWM controller that is about $0.81 per added watt, if you have the roof space.</li></ul><table><thead><tr><th>Your setup</th><th>What fits</th></tr></thead><tbody><tr><td>19 V panel, battery often run down, or cool weather</td><td>Victron SmartSolar MPPT 75/15</td></tr><tr><td>Panel of 28 V open-circuit or more</td><td>Any MPPT row; the 25 V Wanderer Li is ruled out</td></tr><tr><td>You want a screen on the controller as well as an app</td><td>Renogy Rover 2 20A or ECO-WORTHY 20A</td></tr><tr><td>19 V panel that only keeps a full battery topped up, mostly in hot weather</td><td>Renogy Wanderer Li 30A PWM</td></tr><tr><td>A second 200 W panel is coming</td><td>A 30 A or larger MPPT: 20 A × 13.5 V is only 270 W</td></tr></tbody></table><p>The Victron leads because it costs less than the Rover 2, takes panels up to 75 V and has a 5-year warranty, as listed by Northern Arizona Wind &amp; Sun. ECO-WORTHY's controller costs $60, but its 99% figure is the maker's own peak claim and its limit is 60 V. The Victron's own limit is 15 A: at 12.8 V that is 192 W, so it can trim a few watts when the battery is low and the sun is perfect.</p><h2>Your panel's voltage decides how much MPPT adds</h2><p>Victron describes a PWM controller as a switch that pulls the panel's voltage down to near the battery's. The panel's amps get through and its extra volts are lost. An MPPT controller turns those volts into charging amps. So two panels with the same 200 W label can deliver very different power through PWM.</p><table><thead><tr><th>200 W panel</th><th>Open-circuit volts</th><th>Most through PWM</th><th>Most through 98% MPPT</th><th>MPPT adds</th></tr></thead><tbody><tr><td>HQST N-Type (19 V working)</td><td>22.4 V</td><td>149 W</td><td>196 W</td><td>47 W</td></tr><tr><td>JJN Bifacial (version OutdoorGearLab tested)</td><td>28.1 V</td><td>123 W</td><td>196 W</td><td>73 W</td></tr><tr><td>Renogy N-Type (31 V working)</td><td>37.44 V</td><td>92 W</td><td>196 W</td><td>104 W</td></tr></tbody></table><p>The last two PWM figures show the loss only. Both panels are over the Wanderer Li's 25 V limit.</p><p><strong>Heat shrinks the gain on a 19 V panel.</strong> With the cells at 149°F, the HQST's rating falls to about 170 W (0.37% per °C), so MPPT passes about 167 W, only 18 W more than PWM. The 31 V Renogy still gains about 79 W, because it has far more voltage to spare. Victron gives the same picture: PWM is adequate with cells between about 45°C and 75°C, while MPPT gains 10% to 40% when they are colder.</p><p><strong>What that means over a day.</strong> SolarVeri modelled 200 W of 18 V panels in Phoenix. MPPT made 1,045 Wh a day in July against 899 Wh for PWM, and 471 Wh against 350 Wh in December. That is a model, not a measurement.</p><p><strong>A measured PWM result.</strong> Climatebiz ran an 18 V BougeRV 200 W panel through a Renogy 30A PWM controller and saw 107 to 145 W into a lithium battery at peak hours. That fits the ceiling above.</p><p><strong>If you still need the panel:</strong> a bifacial 200 W panel is where MPPT earns its price most clearly. OutdoorGearLab measured 182 W from the JJN Bifacial 200W while charging a power station. JJNSOLAR's current N-type version is {after:jjnsolar-200w-n-type-bifacial-solar-panel} through our link. {buy:jjnsolar-200w-n-type-bifacial-solar-panel} The tested unit may be an earlier version, so check the open-circuit voltage on the label of the panel you receive.</p><h2>Not recommended</h2><p><strong>A 25 V PWM controller with a panel of 28 V or more.</strong> Renogy's Wanderer manual says input above 25 V DC can cause permanent damage. A panel sold for 12 V systems can still exceed that, so read the open-circuit voltage (Voc) on the label, not the \"12 V\" in the title. Cold weather raises it further.</p><p><strong>Paying for MPPT when the battery is rarely used.</strong> If the panel only tops up a nearly full battery, the extra watts have nowhere to go. With a 19 V panel, the Wanderer Li at {price:renogy-wanderer-li-30a-pwm-charge-controller} does that job.</p>",
+  "sources": [
+   [
+    "PWM pulls the panel's voltage down to near the battery's; MPPT gains 10% to 40% with cold cells, and PWM is adequate from about 45°C to 75°C",
+    "https://www.victronenergy.com/blog/2020/03/30/which-solar-charge-controller-pwm-or-mppt/"
+   ],
+   [
+    "SmartSolar 75/15: 220 W at 12 V, 75 V, 15 A, 98% peak efficiency; 75/10: 145 W; 100/20: 290 W",
+    "https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/technical-specifications.html"
+   ],
+   [
+    "Victron SmartSolar 75/15 price, $72.07 in stock, read 2026-12-30",
+    "https://store.solarcellzusa.com/products/victron-energy-smartsolar-mppt-75-15"
+   ],
+   [
+    "Victron SmartSolar 75/15: 5-year warranty",
+    "https://www.solar-electric.com/victron-energy-smartsolar-mppt-75-15-charge-controller.html"
+   ],
+   [
+    "ECO-WORTHY 20A MPPT: $60.00, 60 V limit, 325 W at 12 V, 99% peak claim, read 2026-12-30",
+    "https://www.eco-worthy.com/products/eco-worthy-mppt-solar-charge-controller-12v-24v-20a-with-bluetooth"
+   ],
+   [
+    "Renogy Rover 2: up to 100 V solar input, 97% peak conversion, built-in Bluetooth and LCD",
+    "https://www.madetoexplore.ca/renogy-rover-2/"
+   ],
+   [
+    "Renogy Wanderer Li 30A: 25 V maximum solar voltage and 400 W on a 12 V battery",
+    "https://jp.renogy.com/pages/wanderer-li-30a-pwm-charge-controller-faq"
+   ],
+   [
+    "Renogy Wanderer 30A manual: input over 25 V DC can cause permanent damage",
+    "https://www.manualslib.com/manual/2863261/Renogy-Wanderer-30a-Pwm.html"
+   ],
+   [
+    "HQST 200W N-Type: 11.04 A short-circuit, 22.4 V open-circuit, -0.37% per °C",
+    "https://chargedreviews.com/panels/hqst-hsp200n-64l"
+   ],
+   [
+    "Renogy 200W N-Type: 31.03 V working, 6.85 A short-circuit, 37.44 V open-circuit, -0.32% per °C",
+    "https://chargedreviews.com/panels/renogy-rsp200dc-us"
+   ],
+   [
+    "JJN Bifacial 200W: 182 W measured, 28.1 V open-circuit, 9.12 A short-circuit",
+    "https://www.outdoorgearlab.com/reviews/camping-and-hiking/portable-solar-panel/jjn-bifacial-200w"
+   ],
+   [
+    "MPPT benefits generally start at about 150 to 200 W",
+    "https://www.solarcraft.net/resources/articles/pwm-vs-mppt-solar-charge-controllers"
+   ],
+   [
+    "Modelled daily output of 200 W on PWM and MPPT in Phoenix, July and December",
+    "https://www.solarveri.com/en/blog/mppt-vs-pwm-charge-controller"
+   ],
+   [
+    "107 to 145 W measured from an 18 V, 200 W panel through a Renogy 30A PWM controller",
+    "https://climatebiz.com/bougerv-200w-solar-panel-review/"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 95,
+  "cost_usd_list": 3.8118186999999986
+ }
+}
