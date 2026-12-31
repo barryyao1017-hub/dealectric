@@ -19171,6 +19171,23 @@ PRODUCTS = [
  "ship_notes": ['Free shipping within the contiguous US; remote areas may add $50 to $200 (store policy, read 2026-12-30)', 'All packs from 2 to 20 panels in stock (read 2026-12-30)'],
  "caveats": ['No single-panel option', 'The pair costs about $0.99 a watt, against $0.70 in the four-pack']},
 
+{"slug": 'natures-generator-440w-rigid-bifacial-solar-panels-2-pack',
+ "brand": "Nature's Generator",
+ "program": 'awin:naturesgenerator',
+ "category": 'solar-panel',
+ "name": "Nature's Generator Rigid 440 Watt Bifacial Solar Panels (2-pack)",
+ "model": 'Rigid 440 Watt Bifacial, 2 Pack',
+ "url": 'https://naturesgenerator.com/products/440-watt-monocrystalline-solar-panel-2-packs',
+ "price": 1099.99,
+ "verified": '2026-12-30',
+ "specs": [('Rated power', "440 W per panel, 880 W for the pair (Nature's Generator)"), ('Cells', 'N-type TOPCon, bifacial'), ('Connectors', 'MC4-compatible, IP68'), ('Listed systems', "2 in series on the L3600, L6000, their Power Pods and the Powerhouse 7200; at least 4 in series on the MyGrid 10K (Nature's Generator's chart)"), ('Size', "About 67.8 × 44.6 in per panel (Nature's Generator)"), ('Weight', "54 lb per panel (Nature's Generator)")],
+ "warranty": "See Nature's Generator's product page",
+ "returns": "30 days when bought from Nature's Generator's own site. Return shipping and handling come off the refund for a change of mind, and a 15% fee applies if the item is not in original condition.",
+ "summary": "Two 440 W rigid bifacial panels that Nature's Generator wires as a pair in series on its own L3600 and L6000 stations.",
+ "fit": "Best for owners of a Nature's Generator L3600, L6000 or Powerhouse 7200. Poor value for a station with one 60 V, 500 W port.",
+ "ship_notes": ["In stock at Nature's Generator on 2026-12-30.", 'Ships by freight, curbside delivery only; the buyer moves the panels from the curb.'],
+ "caveats": ['Not sold as a single panel in this listing.', 'Mounting hardware is sold separately.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
