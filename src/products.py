@@ -20277,6 +20277,23 @@ PRODUCTS = [
  "ship_notes": ["QIDI's product page marks the bundle's Polar Cooler as a pre-sale item, 'Shipped within a month', and ships the bundle's items separately (read 2026-12-31).", "The Polar Cooler Bundle variant was available to order at QIDI's US store on 2026-12-31."],
  "caveats": ['The lower-left 9 × 13 mm of the plate is blocked by default for the filament cutter.', "The 65 °C chamber figure is QIDI's rated maximum. For PLA, QIDI caps the chamber at 45 °C even with the cooler.", "China-Gadgets measured its Plus5's bed up to 17 °C off target at a 90 °C setting and saw deformation on a large ASA part. 3DWork reported no warping in ABS."]},
 
+{"slug": 'qidi-q2-polar-cooler-bundle',
+ "brand": 'QIDI',
+ "program": 'awin:qidi',
+ "category": '3d-printer',
+ "name": 'QIDI Q2 Polar Cooler Bundle, Enclosed 3D Printer with 65 °C active chamber heating, 270 × 270 × 256 mm (no QIDI Box)',
+ "model": 'Q2 / Polar Cooler Bundle / In Stock',
+ "url": 'https://us.qidi3d.com/products/qidi-q2?variant=52712456880448',
+ "price": 549.0,
+ "verified": '2026-12-31',
+ "specs": [('In the bundle', 'One Q2 printer and one QIDI Polar Cooler. The QIDI Box is not included.'), ('Build volume', '270 × 270 × 256 mm'), ('Chamber heating', 'Active, up to 65 °C (280 W heater), per QIDI'), ('Chamber limit for PLA with the cooler', '45 °C, per QIDI'), ('Max nozzle temperature', '370 °C, per QIDI'), ('Max bed temperature', '120 °C, per QIDI'), ('Polar Cooler', '60 W external unit, 5–10 °C air at the outlet, 54 dB at 1 m, per QIDI'), ('Net weight', '18.1 kg (printer)')],
+ "warranty": "1-year coverage, per QIDI's US product page",
+ "returns": "14-day no-reason return, per QIDI's US product page",
+ "summary": "The Q2 with QIDI's Polar Cooler and no multicolor box. The cooler blows cold air on the extruder's cold side to prevent heat creep. It does not cool the chamber, so PLA still needs the lid vented.",
+ "fit": 'Buyers who print mostly ABS, ASA or nylon in parts up to 270 mm and want fewer PLA clogs between those jobs.',
+ "ship_notes": ['The Polar Cooler ships separately, within 1 month (QIDI US, read 2026-12-31).', 'In-stock printers ship from the US warehouse within 3 business days of processing (QIDI US, read 2026-12-31).'],
+ "caveats": ['Vent the lid or turn chamber heating off for PLA, as 3D Tech Valley advises for the Q2.', 'The cooler needs its own power supply and space beside the printer.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
