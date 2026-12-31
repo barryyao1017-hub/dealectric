@@ -19314,6 +19314,24 @@ PRODUCTS = [
  "ship_notes": ["The 100W version with charge controller showed as available at ACOPOWER's US store on 2026-12-30."],
  "caveats": ['The controller ships set to AGM, so a LiFePO4 owner must change the battery type before charging.', 'The store page sells 100W and 200W versions; choose 100W (Charge Controller included).']},
 
+{"slug": 'ddpai-n4t-pro',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "asin": None,
+ "category": 'dash-cam',
+ "name": 'DDPAI N4T Pro 3-Channel Dash Cam, 4K front + 1080p rear + 1080p infrared cabin',
+ "model": 'N4T Pro (camera kit, no hardwire kit)',
+ "url": 'https://www.ddpai.com/en-us/products/n4t-pro',
+ "price": 139.0,
+ "verified": '2026-12-30',
+ "specs": [('Channels', '3: front, cabin and rear (DDPAI)'), ('Front resolution', '3840 × 2160 (DDPAI N4T Series manual)'), ('Rear and cabin resolution', '1080p each (DDPAI)'), ('Cabin camera', 'Infrared; DDPAI lists a 166° ultra-wide view'), ('Front lens', 'F1.8, 143° (DDPAI manual)'), ('Power backup', 'Supercapacitor (DDPAI manual)'), ('Operating temperature', '-20 to 70 °C (-4 to 158 °F) (DDPAI manual)'), ('Storage', 'microSD up to 512 GB, U3 or faster recommended (DDPAI manual)'), ('Wi-Fi and GPS', '2.4 GHz Wi-Fi; GPS, BDS and GLONASS (DDPAI manual)'), ('Parking', "Needs DDPAI's Intelligent Hardwire Kit or OBD power cable, both sold separately from this version")],
+ "warranty": 'One-year limited warranty on dash cams bought from the DDPAI online store; 3 months on accessories',
+ "returns": 'Refund or exchange within 14 days of delivery, unused and in the original packaging; the buyer pays return shipping unless DDPAI made the error',
+ "summary": "A three-camera kit that records the road ahead in 4K and the cabin and rear in 1080p, with an infrared cabin camera. The 4K figure is DDPAI's own; its manual lists the resolution without a sensor model.",
+ "fit": "Drivers who want front, cabin and rear views in one kit and accept the maker's 4K figure.",
+ "ship_notes": ["In stock at DDPAI's US store on 2026-12-30.", 'DDPAI ships orders of $100 or more free, sends them within one to two business days and quotes 7 to 15 business days for delivery (read 2026-12-30).'],
+ "caveats": ["DDPAI's N4T Series manual gives the front resolution and no sensor model, so the 4K is the maker's claim.", 'This version does not include the hardwire kit that parked recording needs; DDPAI sells a separate version with the kit.', 'The plain N4T is a different model with a 2560 × 1440 front camera.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
