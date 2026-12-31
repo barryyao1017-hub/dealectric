@@ -19921,6 +19921,23 @@ PRODUCTS = [
  "ship_notes": ['3DMakerpro says orders usually leave its US or German warehouse in 2-5 business days, and US delivery takes 5-10 business days in total (read 2026-12-31).', 'US shipping is free over $150, so it is free on this module (read 2026-12-31).', 'Express couriers generally do not accept P.O. boxes; 3DMakerpro asks for a street address (read 2026-12-31).'],
  "caveats": ['The Control Pad is not included. 3DMakerpro lists a single module with its battery base and a USB-C cable, and names a charger only in the Control Pad bundles.', "3DMakerpro says actual accuracy depends on scanning conditions and the object's surface.", 'The Technology Man lost tracking on a cordless drill with the Control Pad, even with decoys around it; a wired PC connection gave a decent scan.', "The Technology Man found the M Module's field of view too small for a bicycle frame, which the L Module tracked fairly easily.", 'Reflective parts ideally need scanning spray, according to The Technology Man.', 'JMStudio does not use GPU acceleration, and The Technology Man found its texture mapping very slow.', 'The Technology Man notes that the module has no protective cover and the battery in its base is not user-replaceable.']},
 
+{"slug": 'ddpai-z60-pro-hardwire-kit',
+ "brand": 'DDPAI',
+ "program": 'awin:ddpai',
+ "category": 'dash-cam',
+ "name": 'DDPAI Z60 Pro 4K Dash Cam, Dual-Channel Set (front + rear) + Hardwire Kit',
+ "model": 'Z60 Pro Dual-Channel Set + Hardwire Kit',
+ "url": 'https://www.ddpai.com/en-us/products/z60-pro-4k-dash-cam?variant=50619162558751',
+ "price": 199.0,
+ "verified": '2026-12-31',
+ "specs": [('Channels', '2: front (road ahead) + rear (road behind)'), ('Front camera', '4K (3840 × 2160) at 30 fps, Sony STARVIS 2 IMX678, 138°'), ('Rear camera', '1080p, Sony STARVIS 2 IMX662'), ('Hardwire kit', "Included in this variant; DDPAI's manual requires it for parking monitoring"), ('Parking modes', 'Time-lapse, normal recording, or sleep with a 30-second clip after a collision (DDPAI manual)'), ('Storage', '32 GB built-in eMMC, plus microSD up to 512 GB'), ('Operating temperature', '-20 to 70 °C (-4 to 158 °F) (DDPAI manual)')],
+ "warranty": "1 year from DDPAI's online store; accessories 3 months",
+ "returns": '14 days from delivery, unused and in original packaging; the buyer pays return shipping unless the item arrived damaged or wrong',
+ "summary": "The two-camera Z60 Pro with DDPAI's hardwire kit in the same variant: 4K front, 1080p rear and 32 GB of built-in memory.",
+ "fit": 'Drivers who want a front and rear camera with the parking kit in the set and a store price under $200 before any code.',
+ "ship_notes": ["In stock at DDPAI's store on 2026-12-31", "DDPAI's shipping page: orders ship within 24-48 hours on business days, 7-15 business days for delivery, free from $100 (read 2026-12-31)"],
+ "caveats": ['The rear camera records 1080p, a step below the 4K front', 'The kit connects at the fuse box, and DDPAI recommends professional installation', 'Remote viewing over 4G needs a different variant']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
