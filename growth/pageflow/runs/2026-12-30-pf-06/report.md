@@ -2,14 +2,14 @@
 
 | Line | Type | Result | Page or reason |
 |---|---|---|---|
-| What's the best 400 watt portable folding solar panel? | numbered | pending |  |
+| What's the best 400 watt portable folding solar panel? | numbered | built | [400-watt-folding-solar-panel-for-bluetti-ac180](https://dealectric.com/400-watt-folding-solar-panel-for-bluetti-ac180), [does-allpowers-400w-solar-panel-work-with-ecoflow-delta-3](https://dealectric.com/does-allpowers-400w-solar-panel-work-with-ecoflow-delta-3), [two-400w-folding-solar-panels-one-power-station](https://dealectric.com/two-400w-folding-solar-panels-one-power-station), [400-watt-solar-panel-1000wh-solar-generator-charging-time](https://dealectric.com/400-watt-solar-panel-1000wh-solar-generator-charging-time) |
 
-Queue after the run: 337 queued, 0 failed:real, 17 failed:ours, 88 failed:uncovered, 9 failed:demand, 25 skipped, 341 built
+Queue after the run: 341 queued, 0 failed:real, 17 failed:ours, 88 failed:uncovered, 9 failed:demand, 25 skipped, 344 built
 
 Retire rule (off: nothing is reworked or retired yet), ledger of 2026-12-30:
 - comparison pages 45+ days at zero: 155; planned: due 13, hold 32, retire 65, retired 39, rework 19
 - 0 more are at zero but OpenAI's crawler never fetched them (an indexing problem, not counted against the page)
-- the growth guard allows 438 comparison retirements now; at most 4 reworks are queued a run
+- the growth guard allows 442 comparison retirements now; at most 4 reworks are queued a run
 - held: 42 × no decision map for cluster -; 3 × kit page; 2 × no decision map for cluster amplifier; 1 × no decision map for cluster dehumidifier; 1 × no decision map for cluster travel-adapter
   rework: /iphone-17-25w-wireless-charger: answers line 25w-full-speed (Which wireless charger gives my 25 W iPhone its full 25 W?) but drew nobody: new title and opening in the search words
   rework: /best-power-station-for-12v-fridge: nearest line under-100 (What is the best portable power station under $100?, likeness 0.38) has no page of ours
