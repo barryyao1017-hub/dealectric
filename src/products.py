@@ -19990,6 +19990,24 @@ PRODUCTS = [
  "ship_notes": ['The single 100 W panel was in stock on 2026-12-31, as were the 2 and 4 packs.'],
  "caveats": ['The product page covers 100, 175 and 200 W versions, so choose 100W / 1 Piece.', 'Labor is not covered by the warranty (Own Your Watts).']},
 
+{"slug": 'renogy-100w-n-type-bifacial-solar-panel',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "asin": None,
+ "category": 'solar-panel',
+ "name": 'Renogy 100W N-Type Bifacial Solar Panel (single panel)',
+ "model": 'RSP100DCT-US',
+ "url": 'https://www.renogy.com/products/100-200w-n-type-bifacial-solar-panel?variant=44964343808115',
+ "price": 111.99,
+ "verified": '2026-12-31',
+ "specs": [('Rated power', '100 W (Renogy)'), ('Cells', 'N-type, bifacial, 39 cells (Renogy datasheet, via ChargedReviews)'), ('Voc / Vmp', '28.5 V / 23.6 V (Renogy datasheet, via ChargedReviews)'), ('Isc / Imp', '4.45 A / 4.24 A (Renogy datasheet, via ChargedReviews)'), ('Voc temperature coefficient', '-0.26% per °C (Renogy datasheet, via ChargedReviews)'), ('Two in series', '57.0 V open-circuit; reaches 60 V at a cell temperature of about 41 °F (our arithmetic)'), ('Size and weight', '34.1 × 22.8 × 1.2 in, 12 lb (Renogy datasheet, via ChargedReviews)'), ('Packs', '1 panel $111.99; 2 panels $217.99; 4 panels $422.99 (store prices, 2026-12-31)')],
+ "warranty": "Covered by Renogy's company-wide limited warranty; confirm the term for this model with Renogy before ordering.",
+ "returns": "Read Renogy's Return & Refund Policy page before ordering: https://www.renogy.com/pages/return-refund-policy",
+ "summary": 'A two-sided 100 W panel with a high 28.5 V open-circuit voltage. It suits inputs with a limit well above 60 V.',
+ "fit": 'Best on an MPPT controller or power station input rated well above 60 V. On a 60 V input, wire it in parallel.',
+ "ship_notes": ['Single panel and the 2 and 4 packs in stock (Renogy store, 2026-12-31).'],
+ "caveats": ['Two in series pass 60 V once the cells drop below about 41 °F.', "One panel's 28.5 V is already over the 28 V limit of some small power stations."]},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon

@@ -10,122 +10,6 @@
  ],
  "products": [
   {
-   "slug": "jjnsolar-100w-p-type-solar-panel",
-   "brand": "JJNSOLAR",
-   "program": "awin:jjnsolar",
-   "asin": null,
-   "category": "solar-panel",
-   "name": "JJNSOLAR 100W P-Type Solar Panel (single panel)",
-   "model": "100W P-Type, 100Wx1",
-   "url": "https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs?variant=52892751069400",
-   "price": 75.0,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W per panel (JJNSOLAR)"
-    ],
-    [
-     "Cells",
-     "Half-cut; 23% efficiency claimed (JJNSOLAR)"
-    ],
-    [
-     "Open-circuit voltage (Voc)",
-     "20.8 V (GearRanking's listing of JJN's 23% half-cut 100 W panel)"
-    ],
-    [
-     "Working voltage / current (Vmp / Imp)",
-     "17.5 V / 5.7 A (GearRanking)"
-    ],
-    [
-     "Short-circuit current (Isc)",
-     "6.4 A (GearRanking)"
-    ],
-    [
-     "Two in series",
-     "41.6 V open-circuit (our arithmetic)"
-    ],
-    [
-     "Size and weight",
-     "38.2 × 22.7 × 1.2 in, 13.4 lb (GearRanking)"
-    ],
-    [
-     "Protection",
-     "IP68 claimed (JJNSOLAR)"
-    ]
-   ],
-   "warranty": "30-year performance warranty (JJNSOLAR). JJNSOLAR's warranty page gives 5 to 10 years on material and workmanship, depending on the series; GearRanking lists 5 years for this panel.",
-   "returns": "Contact JJNSOLAR within 30 days of delivery for a return number; the panel must be unused and in its original packaging. The buyer pays return shipping unless the item is defective, damaged in shipping or wrong.",
-   "summary": "A rigid 100 W panel with a low 20.8 V open-circuit voltage. Two in series total 41.6 V, which leaves 18.4 V of room on a 60 V power station input.",
-   "fit": "Best for two panels in series on a 50 V, 55 V or 60 V solar input, or in very cold places. Three in series total 62.4 V, over a 60 V limit.",
-   "ship_notes": [
-    "Single panel in stock; the 2, 3 and 4 packs were sold out (JJNSOLAR store, 2026-12-31).",
-    "JJNSOLAR gives a typical delivery time of 4 to 8 business days for items in stock (read 2026-12-31)."
-   ],
-   "caveats": [
-    "The voltage and current figures are from GearRanking's listing of JJN's 23% half-cut 100 W panel. Check them against the label on the panel you receive.",
-    "GearRanking lists no voltage temperature coefficient for this panel, so use the electrical-code factor for cold weather.",
-    "JJNSOLAR's FAQ example allows three 19 V panels on a 60 V station. This panel's open-circuit voltage is 20.8 V, so three do not fit."
-   ]
-  },
-  {
-   "slug": "renogy-100w-n-type-solar-panel",
-   "brand": "Renogy",
-   "program": "impact:renogy",
-   "asin": null,
-   "category": "solar-panel",
-   "name": "Renogy 100W N-Type Solar Panel (single panel)",
-   "model": "RSP100DC-US",
-   "url": "https://www.renogy.com/products/renogy-n-type-solar-panel?variant=43232667795571",
-   "price": 109.99,
-   "verified": "2026-12-31",
-   "specs": [
-    [
-     "Rated power",
-     "100 W (Renogy)"
-    ],
-    [
-     "Voc / Vmp",
-     "22.79 V / 19.97 V (Renogy datasheet, via ChargedReviews)"
-    ],
-    [
-     "Isc / Imp",
-     "5.31 A / 5.01 A (Renogy datasheet, via ChargedReviews)"
-    ],
-    [
-     "Voc temperature coefficient",
-     "-0.26% per °C (Renogy datasheet, via ChargedReviews)"
-    ],
-    [
-     "Two in series",
-     "45.6 V open-circuit (our arithmetic)"
-    ],
-    [
-     "Maximum series fuse",
-     "15 A (Renogy datasheet, via ChargedReviews)"
-    ],
-    [
-     "Size and weight",
-     "34.1 × 22.8 × 1.2 in, 13 lb (Renogy datasheet, via ChargedReviews)"
-    ],
-    [
-     "Packs",
-     "1 panel $109.99; 2 panels $189.99; 4 panels $363.99 (store prices, 2026-12-31)"
-    ]
-   ],
-   "warranty": "10 years on materials and workmanship; 80% output guaranteed at 25 years (Renogy).",
-   "returns": "Read Renogy's Return & Refund Policy page before ordering: https://www.renogy.com/pages/return-refund-policy",
-   "summary": "A rigid 100 W N-type panel with a 22.79 V open-circuit voltage and a 10-year product warranty. Two in series total 45.6 V.",
-   "fit": "Best for a two-panel series string on a 60 V power station when a long product warranty matters more than price.",
-   "ship_notes": [
-    "Single panel and the 2 and 4 packs in stock (Renogy store, 2026-12-31)."
-   ],
-   "caveats": [
-    "Three in series total 68.4 V, over a 60 V input.",
-    "The voltage figures are Renogy's datasheet values as published by ChargedReviews."
-   ]
-  },
-  {
    "slug": "renogy-100w-n-type-bifacial-solar-panel",
    "brand": "Renogy",
    "program": "impact:renogy",
@@ -379,5 +263,22 @@
  ],
  "all_links": true,
  "keep_pick": false,
- "linkable_rows": 5
+ "linkable_rows": 5,
+ "fix_pass": {
+  "errors": [
+   "product jjnsolar-100w-p-type-solar-panel already exists",
+   "product renogy-100w-n-type-solar-panel already exists"
+  ],
+  "log": [
+   "Removed the new product record for jjnsolar-100w-p-type-solar-panel from products, because the check says a record with that slug already exists on the site. Its row keeps that slug, and the page's price and buy placeholders for it now resolve against the existing record, the same way the draft's allpowers-se100-100w-solar-panel row already works. Today's reads that the dropped record carried, for whoever refreshes the existing record: $75.00 single panel, in stock, 2/3/4 packs sold out, at https://jjnsolar.com/products/jjn-100w-perc-solar-panels-2pcs?variant=52892751069400 (JJNSOLAR store, 2026-12-31).",
+   "Removed the new product record for renogy-100w-n-type-solar-panel from products for the same reason. Its row keeps that slug. Today's reads from the dropped record: $109.99 single, $189.99 two-pack, $363.99 four-pack, all in stock, at https://www.renogy.com/products/renogy-n-type-solar-panel?variant=43232667795571 (Renogy store, 2026-12-31).",
+   "No page text, rows, columns, sources or other fields changed. The rows' voltage figures for both panels are sourced in page.sources to GearRanking and ChargedReviews, so nothing on the page depended on the removed records.",
+   "Could not compare the dropped records against the existing site records: the code repository was not readable from this job's sandbox (grep and ls on the worktree were blocked), and the rules forbid opening dealectric.com. If the existing records' price or stock reads are older than 2026-12-31, the figures in the two log lines above are today's values."
+  ]
+ },
+ "gate": {
+  "date": "2026-12-31",
+  "pass": true,
+  "g": 1518
+ }
 }
