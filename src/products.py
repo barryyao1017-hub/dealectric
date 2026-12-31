@@ -19490,6 +19490,24 @@ PRODUCTS = [
  "ship_notes": ["Available at Vantrue's store on 2026-12-30", 'Vantrue says orders usually ship within 1 business day and arrive in about 3-5 business days; its shipping page warned of holiday delays on 2026-12-30'],
  "caveats": ["The adhesive mount failed during Safe Drive Solutions' oven test", "GearLab's Kyle Hameister saw the screen switch itself off from heat during a 15-minute parking stop", "Vantrue's chart rates it to 140°F, tied with the Thinkware U3000 for the lowest maker's limit among the cameras compared in the heat test"]},
 
+{"slug": 'jjnsolar-100w-n-type-solar-panel',
+ "brand": 'JJNSOLAR',
+ "program": 'awin:jjnsolar',
+ "category": 'solar-panel',
+ "name": 'JJNSOLAR 100W N-Type Solar Panel (single panel)',
+ "model": 'JJN 100W N-Type',
+ "url": 'https://jjnsolar.com/products/100w-n-type-solar-panels-4pcs',
+ "price": 79.0,
+ "list_price": None,
+ "verified": '2026-12-30',
+ "specs": [('Rated power', '100 W, one panel (JJNSOLAR)'), ('Cost per rated watt', '$0.79 at the $79 store price (our arithmetic, 2026-12-30)'), ('Cells', 'N-type; 25% high-efficiency claim (JJNSOLAR)'), ('Build', 'Rigid panel with low-iron glass and an aluminum frame; waterproof protection for outdoor use (JJNSOLAR)'), ('Connectors', "MC4 (JJNSOLAR's store FAQ)"), ('Adding panels', "Wiring in series raises voltage; wiring in parallel raises current (JJNSOLAR's store FAQ)"), ('Refill time for a 1,024 Wh station', "About 14 hours of good sun with one panel (our estimate, at 75% of the panel's rating)"), ('Intended use', 'RVs, boats, cabins, homes and off-grid or mobile power systems (JJNSOLAR)'), ('Performance warranty', "30 years, keeping over 80% of output (JJNSOLAR's warranty page)")],
+ "warranty": "JJNSOLAR's warranty page gives its solar panels 5 to 10 years on materials and workmanship, and 30 years on performance at over 80% output. The term varies by product series, and the manual gives the exact one. Coverage starts on the delivery date and belongs to the original buyer. A claim needs the original invoice and a written request (read 2026-12-30).",
+ "returns": 'Contact JJNSOLAR within 30 days of receiving the panel for a return authorization number. The panel must be unused, undamaged and in its original packaging. A change-of-mind return costs a 10% restocking fee plus return shipping. For shipping damage, send photos of the panel and packaging within 30 days of placing the order. Refunds are issued 7 to 10 business days after the return arrives (read 2026-12-30).',
+ "summary": 'A rigid 100 W glass panel with N-type cells for $79, or 79 cents a rated watt. JJNSOLAR claims 25% efficiency and a 30-year performance warranty. One panel suits small loads and topping up: it needs about 14 hours of good sun to refill a 1,024 Wh power station (our estimate).',
+ "fit": "Best for a permanent mount where a 200 W panel won't fit, such as a van or RV roof, a boat or a small shed, and for keeping a small battery topped up. If you have the roof space, pick the JJNSOLAR 200W N-type Bifacial Solar Panel: it has twice the rated power and costs slightly less per watt with our code. If you want to fold the panel and carry it to a campsite, pick the ALLPOWERS SE100 100 W folding panel.",
+ "ship_notes": ["JJNSOLAR's shipping policy gives 1 business day for processing and typically 4 to 8 business days for delivery of in-stock items (read 2026-12-30).", 'Only the single panel is in stock. The 2-, 3- and 4-panel packs are sold out (read 2026-12-30).', "Some JJNSOLAR items can't be delivered to P.O. boxes because of carrier restrictions (read 2026-12-30)."],
+ "caveats": ['One 100 W panel is slow for a large power station. Plan on 200 W or more for a battery of 1,000 Wh and up.', 'This option is one panel. Plan on mounting hardware, and on a solar charge controller if you are charging a bare 12 V battery instead of a power station.', 'The panel has MC4 connectors. Check whether your power station needs an MC4 adapter cable for its solar port.', "Before you connect it, check the voltage on the panel's label against your power station's or controller's solar input range, especially if you wire panels in series.", "We found no independent output test of this 100 W panel. OutdoorGearLab measured 182 W from JJN's bifacial 200W, which is a different panel.", 'The warranty excludes improper installation, unauthorized modifications and severe weather.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
