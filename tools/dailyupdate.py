@@ -160,18 +160,18 @@ def awin_sales(now: datetime) -> tuple[list[dict], str | None]:
 
 
 def polled_sales(now: datetime) -> tuple[list[dict], str | None]:
-    """Rakuten and impact.com orders the Worker cron polls into D1 `sales` (Rakuten since 2026-11-13, impact.com since
-    2026-12-10). A Rakuten correction is its own negative row; an impact.com reversal is a negative `<id>:REVERSED` row,
+    """Rakuten, impact.com and GoAffPro orders the Worker cron polls into D1 `sales` (Rakuten since 2026-11-13, impact.com
+    since 2026-12-10, GoAffPro since 2026-12-31). A Rakuten correction is its own negative row; an impact.com reversal is a negative `<id>:REVERSED` row,
     and the order it reverses is marked declined so it leaves the credited count."""
     since = (now - timedelta(days=30)).strftime("%Y-%m-%dT%H:%M:%S")
     rows, err = E.d1_query("SELECT ts, network, txn_id, advertiser, commission, sale, sub_id, event_date, voucher FROM sales "
-                           f"WHERE network IN ('rakuten','impact') AND ts >= '{since}' ORDER BY ts")
-    reversed_ = {str(r["txn_id"])[:-len(":REVERSED")] for r in rows if str(r["txn_id"]).endswith(":REVERSED")}
-    label = {"rakuten": "Rakuten", "impact": "Impact"}
+                           f"WHERE network IN ('rakuten','impact','goaffpro') AND ts >= '{since}' ORDER BY ts")
+    reversed_ = {str(r["txn_id"]).rsplit(":", 1)[0] for r in rows if str(r["txn_id"]).endswith((":REVERSED", ":declined"))}
+    label = {"rakuten": "Rakuten", "impact": "Impact", "goaffpro": "GoAffPro"}
     out = []
     for r in rows:
         tid = str(r["txn_id"])
-        status = ("reversal" if tid.endswith(":REVERSED") or money(r.get("commission")) < 0
+        status = ("reversal" if tid.endswith((":REVERSED", ":declined")) or money(r.get("commission")) < 0
                   else "reversed by the brand" if tid in reversed_ else "recorded (pending the brand's lock)")
         out.append({"network": label.get(r["network"], r["network"]), "id": tid, "advertiser": r.get("advertiser") or "?",
                     "sale": r.get("sale"), "commission": r.get("commission"), "status": status,
