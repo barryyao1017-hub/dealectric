@@ -19867,6 +19867,24 @@ PRODUCTS = [
  "ship_notes": ["FOSSiBOT's US store listed this kit as available on 2026-12-31. The panels and the power station ship separately."],
  "caveats": ["The 6,500-cycle figure is FOSSiBOT's own rating. The two F7200 reviews we opened work from specifications, not hands-on tests.", "Check the panel wiring with FOSSiBOT before connecting. Two 420 W panels in series work at about 64 V, which is above the 12–55 V port's range and below the 120 V minimum of the high-voltage port."]},
 
+{"slug": 'renogy-800w-12v-complete-solar-kit-3-6kwh',
+ "brand": 'Renogy',
+ "program": 'impact:renogy',
+ "asin": None,
+ "category": 'solar-kit',
+ "name": 'Renogy 800W 12V Complete Solar Panel Kit with 3.6 kWh Core Mini Battery and 3,000 W Inverter',
+ "model": '800W 12V Complete Solar Panel Kit, 3.6kWh Core Mini Lithium Battery / 3000W 12V Pure Sine Wave Inverter',
+ "url": 'https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery?variant=44228041179251',
+ "price": 2299.99,
+ "verified": '2026-12-31',
+ "specs": [('US store variant', '44228041179251'), ('Battery', '3.6 kWh as Renogy labels it: 3 × 12 V 100 Ah Core Mini lithium, self-heating'), ('Inverter', '3,000 W, 12 V, pure sine wave'), ('Panels', '4 × 200 W rigid N-type, 16 busbar (800 W)'), ('Charge controller', 'Rover 60 A MPPT with LCD'), ('Mounting', '4 × 2 sets of Z-brackets'), ('Solar recharge with this kit', "About 6 hours of good sun (our estimate, at 75% of the panels' rating)")],
+ "warranty": "Renogy lists a 25-year performance warranty; read the store's terms for the battery and electronics.",
+ "returns": "Read Renogy's return policy on its store before ordering.",
+ "summary": 'A component kit with four rigid 200 W panels, a 3.6 kWh lithium battery bank, a 60 A MPPT controller and a 3,000 W inverter, for a shed, cabin or RV you wire yourself.',
+ "fit": 'Fits a permanent off-grid install where you are comfortable wiring batteries, a controller and an inverter. For a station you only plug in, choose a ready-built kit.',
+ "ship_notes": ["Listed as available on Renogy's US store, 2026-12-31."],
+ "caveats": ['It arrives as separate parts, not as one power station: the batteries, controller and inverter must be wired together.', 'The same listing has other battery and inverter options, and one has no inverter, so check the option name.', 'The refill time is our arithmetic, not a test.']},
+
 # Brands whose own programs declined us or never answered. "program": "amazon:us" means: a plain tagged amazon.com link on
 # the page (never through /go/), Amazon's price with its read date (src/amazon_prices.json, refreshed daily), and the
 # Amazon Associates statement in every footer. `url` is the Amazon listing (the bare unit, sold by the brand's Amazon
