@@ -1,0 +1,212 @@
+{
+ "angle": "B",
+ "gap": "No result ChatGPT got states how long the drive takes at the watts measured arriving at a station: Create A Van Life read 712 W reaching a BLUETTI station from Charger 2 with no solar (760 W off the alternator), which works out to 4.2 hours for the 3,014 Wh Elite 300, while a true four-hour refill needs 754 W arriving.",
+ "standout": 2,
+ "standout_why": "I opened the two cited web pages plus RV Parts Giant and Off Grid Power Boom. I could not open the cited Jackery PDF (HTTP 403). Station Arena divides capacity by charger rating (3.8 h for both the Elite 300 and F3000) and assumes no slowdown near full. It carries owner reports (567 W drawn for 500 W delivered, about 750 W from Charger 2) but does not turn them into hours for a 3 kWh station. PowerSized gives only its own estimate of about 4 hours for Charger 2. RV Parts Giant works from ratings. Off Grid Power Boom has a watts x hours table at ratings and gives no measured output. None shows the arriving watts needed for four hours, or the percent refilled after four hours at measured watts. It is a 2, not a 3, because Station Arena has part of the raw evidence and the finding confirms the likely pick instead of overturning it.",
+ "decides": "It confirms BLUETTI Elite 300 + Charger 2 ($1,699) as the pick, with an honest answer of about 4.2 hours on a good installation, 4.7 hours at GoRV's 640 W and 6.0 hours at The Solar Lab's 500 W. It is the only 3 kWh kit here whose charger has a published reading of watts arriving at a station, although that reading was on an Elite 200 V2, not the Elite 300. EcoFlow DELTA 3 Ultra Plus + 800 W charger is the strongest alternative: 3.8 hours at 800 W, and The Solar Lab saw that charger hold 800 W on a DELTA Pro. It costs $2,077 with the cable it needs, and EcoFlow's store shows that cable unavailable until mid-January. Anker SOLIX F3000 is 3.8 hours at the charger's rating, or 4.5 hours at the pace implied by Anker's own '2 kWh in 3 hours' line, with no measured watts found; Anker's store page shows the station temporarily out of stock. DELTA 3000 Gen4 misses the line at 6.1 hours because its DC input is limited to 500 W. Apex 200 + Charger 2 fills in 3.6 hours at 712 W and exactly 4.0 hours at 640 W, but it holds 2,560 Wh, so it is the 'sure four-hour refill, under 3 kWh' segment and not the winner.",
+ "candidates": [
+  "BLUETTI Elite 300 + Charger 2",
+  "EcoFlow DELTA 3 Ultra Plus + 800W Alternator Charger",
+  "Anker SOLIX F3000 + 800W Alternator Charger",
+  "EcoFlow DELTA 3000 Gen4 + EcoFlow alternator charger",
+  "BLUETTI Apex 200 + Charger 2 (2,560 Wh, under the line)"
+ ],
+ "findings": [
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Measured watts arriving at the station, alternator only",
+   "value": "712 W arriving from 760 W drawn",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations (Create A Van Life)",
+   "read": "2026-12-30",
+   "note": "Table columns are Alternator / Solar / Reaching the station; the 760 / 0 / 712 row appears twice among five readings taken 2026-09-03. Station was an Elite 200 V2, not an Elite 300. The site's Charger 1 review names its van as a 2017 ProMaster. 712 / 760 = 94%. The same article also says 760 W returns 'closer to 646 Wh' per hour after losses; that matches 760 x 0.85, a formula and not a meter reading, so do not mix the two."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Hours of driving to full at the measured 712 W",
+   "value": "4.2 hours",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations (Create A Van Life)",
+   "read": "2026-12-30",
+   "note": "3,014.4 Wh / 712 W = 4.23 h. Our arithmetic from empty. It assumes the Elite 300 takes the same watts as the Elite 200 V2 did, steady output, no slowdown near full and no loss inside the station, so treat it as a floor. Capacity from BLUETTI's page: https://www.bluettipower.com/products/elite-300-chrager-2"
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Charge regained in four hours of driving at 712 W",
+   "value": "94% (2,848 Wh)",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations (Create A Van Life)",
+   "read": "2026-12-30",
+   "note": "712 W x 4 h = 2,848 Wh; 2,848 / 3,014.4 = 94%. Same assumptions as the hours figure."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Watts that must arrive for a true four-hour refill",
+   "value": "754 W",
+   "source": "https://www.bluettipower.com/products/elite-300-chrager-2",
+   "source_title": "Elite 300 + Charger 2 (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "3,014.4 Wh / 4 h = 753.6 W, or 94% of Charger 2's 800 W alternator rating. A 3,072 Wh station needs 768 W, or 96%."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Hours at the most GoRV's tester saw",
+   "value": "4.7 hours (85% after four hours)",
+   "source": "https://www.gorv.com.au/dc-dc-charger-test-bluetti-charger-2/",
+   "source_title": "DC-DC Charger Test: Bluetti Charger 2 (GoRV, Marty Ledwich, 2026-02-24)",
+   "read": "2026-12-30",
+   "note": "GoRV reached a maximum of 640 W in a LandCruiser and blamed poor battery connections and other loads on the alternator. 3,014.4 / 640 = 4.71 h; 640 x 4 = 2,560 Wh = 85%."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Hours at The Solar Lab's ceiling",
+   "value": "6.0 hours (66% after four hours)",
+   "source": "https://www.thesolarlab.com/review/bluetti-charger-2",
+   "source_title": "BLUETTI Charger 2 Review: Too Good to Be True? (The Solar Lab)",
+   "read": "2026-12-30",
+   "note": "Two Charger 2 units never passed about 500 W in several vehicles. 3,014.4 / 500 = 6.03 h; 500 x 4 = 2,000 Wh = 66%. Carry the qualifier: The Solar Lab tested in Canada, could not install BLUETTI's fix, and says people in the United States 'don't seem to have the same issue'."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Other named readings between 500 W and 800 W",
+   "value": "660-700 W from the alternator (Love Your RV); 643 W into an AC200L from 724 W drawn (Zelpio); 790 W (Tyson's Gear Lab)",
+   "source": "https://www.loveyourrv.com/bluetti-charger-2-dc-dc-power-station-charger-review/",
+   "source_title": "Bluetti Charger 2 DC-DC Power Station Charger Review (Love Your RV)",
+   "read": "2026-12-30",
+   "note": "Love Your RV: Ram 3500 diesel with 220 A alternator into an Elite 100 V2; it also reports 800 W from the alternator with a B300K battery. Zelpio was a bench test, 643 / 724 = 89%: https://www.zelpio.com/blog/bluetti-charger-2-review/ . Tyson's 790 W falls to 265 W in Silent Charging mode: https://tysonsgearlab.com/bluetti/charger-2/"
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Extra solar that closes the four-hour gap",
+   "value": "about 42 W average while driving",
+   "source": "https://www.createavanlife.com/blog/alternator-charging-for-power-stations/",
+   "source_title": "Alternator Charging for Portable Power Stations (Create A Van Life)",
+   "read": "2026-12-30",
+   "note": "754 W needed - 712 W arriving = 42 W through Charger 2's solar input. Our arithmetic. The same van recorded 864 W arriving with 118 W of solar. The author says a 2026 firmware update holds the combined total near 800 W on the Elite 200 V2."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Kit price and ship date",
+   "value": "$1,699.00; ships early February 2027",
+   "source": "https://www.bluettipower.com/products/elite-300-chrager-2",
+   "source_title": "Elite 300 + Charger 2 (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "Exact variant 'Elite 300+Charger 2' read with storecheck, in stock to order. The page says orders placed on or after Nov 30 ship starting early February, in order of purchase."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Kit cost per delivered kWh",
+   "value": "$636 per kWh",
+   "source": "https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box",
+   "source_title": "BLUETTI Elite 300 Review (StorageReview)",
+   "read": "2026-12-30",
+   "note": "$1,699 / 2.67 kWh, the energy StorageReview drew from a full charge with a Kill A Watt meter. Store price before any code."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Battery per pound",
+   "value": "52 Wh per lb (57.98 lb)",
+   "source": "https://www.storagereview.com/review/bluetti-elite-300-review-3014wh-2400w-and-an-8ms-ups-switchover-in-a-58-pound-box",
+   "source_title": "BLUETTI Elite 300 Review (StorageReview)",
+   "read": "2026-12-30",
+   "note": "3,014.4 Wh / 57.98 lb = 52.0, station only. PowerSized notes Reviewed's scale photo shows 61.6 lb."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 800W Alternator Charger",
+   "label": "Hours of driving to full",
+   "value": "3.8 hours at 800 W; 3.9 hours at EcoFlow's '1 kWh in 1.3 hours'",
+   "source": "https://www.thesolarlab.com/review/ecoflow-800w-alternator-charger-review",
+   "source_title": "EcoFlow 800W Alternator Charger Review: Worth It? (The Solar Lab)",
+   "read": "2026-12-30",
+   "note": "3,072 Wh / 800 W = 3.84 h. The Solar Lab saw 800 W 'almost instantly' and no dip below it, on a DELTA Pro in a Jeep Wrangler, not on this station. EcoFlow pace: 3 x 1.3 h = 3.9 h, from https://us.ecoflow.com/products/800w-alternator-charger"
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 800W Alternator Charger",
+   "label": "Cable needed for 800 W, and its stock",
+   "value": "Custom Fit Output Cable, $109, unavailable; ships mid-January",
+   "source": "https://us.ecoflow.com/products/ecoflow-alternator-charger-custom-fit-output-cable-2m",
+   "source_title": "EcoFlow Alternator Charger Custom Fit Output Cable (2m)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; the listing names DELTA 3 Ultra Plus as compatible. The alternative adapter ($69) is also unavailable: https://us.ecoflow.com/products/delta-pro-to-smart-generator-adapter . Tyson's Gear Lab lists the XT60 connection at 500 W, which makes it 3,072 / 500 = 6.1 h: https://tysonsgearlab.com/ecoflow/alternator-chargers/800w-500w/compatibility/"
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 800W Alternator Charger",
+   "label": "Full kit price",
+   "value": "$2,077",
+   "source": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-plus-portable-power-station-3072wh",
+   "source_title": "EcoFlow DELTA 3 Ultra Plus Portable Power Station (3072Wh)",
+   "read": "2026-12-30",
+   "note": "$1,699 station + $269 charger + $109 cable = $2,077. The store says the station is in stock in limited quantities with no confirmed restock date. Station Arena shows the charger at $259; the store read $269 today."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus + 800W Alternator Charger",
+   "label": "Kit cost per delivered kWh, and battery per pound",
+   "value": "$796 per kWh; 41 Wh per lb (74.3 lb)",
+   "source": "https://www.storagereview.com/review/ecoflow-delta-3-max-plus-ultra-plus-review-scalable-portable-power-stations-for-home-and-off-grid-use",
+   "source_title": "EcoFlow DELTA 3 Max Plus & Ultra Plus Review (StorageReview)",
+   "read": "2026-12-30",
+   "note": "$2,077 / 2.61 kWh delivered in StorageReview's test = $796. 3,072 Wh / 74.3 lb = 41.3."
+  },
+  {
+   "product": "Anker SOLIX F3000 + 800W Alternator Charger",
+   "label": "Hours of driving to full",
+   "value": "3.8 hours at the rating; 4.5 hours at Anker's '2 kWh in 3 hours' pace",
+   "source": "https://www.ankersolix.com/products/alternator-charger",
+   "source_title": "Anker SOLIX Alternator Charger (Anker SOLIX US)",
+   "read": "2026-12-30",
+   "note": "3,072 / 800 = 3.84 h. Anker's overview says a 2 kWh station takes 'only 3 hours' and its FAQ says 2.6 hours. At 3 hours, 2,048 / 3 = 683 W and 3,072 / 683 = 4.5 h. The page names F3000 as compatible and shows 'Sold Out' beside the product options."
+  },
+  {
+   "product": "Anker SOLIX F3000 + 800W Alternator Charger",
+   "label": "Price and stock",
+   "value": "$1,899.99 on Amazon for the listing titled 'with Alternator Charger'",
+   "source": "https://www.amazon.com/dp/B0GF1RJV1J",
+   "source_title": "Anker SOLIX F3000 Portable Power Station with Alternator Charger (Amazon)",
+   "read": "2026-12-30",
+   "note": "Title and price read with amzcheck; the page itself returned HTTP 503, so box contents, seller and stock need a check. If the title is right, the charger is included, not $399.99 extra as the cluster map has it. The station alone (B0F8BC2LFS) is also $1,899.99 and the charger alone (B0GQ2PFNQ5) $419.99. Anker's own F3000 page shows it temporarily out of stock: https://www.ankersolix.com/products/f3000 . Anker is a program brand, so this is not an Amazon row."
+  },
+  {
+   "product": "Anker SOLIX F3000",
+   "label": "Measured energy, and battery per pound",
+   "value": "about 2,500 Wh at 200 W and almost 2,800 Wh at 1,800 W; 34 Wh per lb (91.5 lb)",
+   "source": "https://www.notebookcheck.net/Powerhouse-with-3-6-kW-and-3-kWh-Anker-Solix-F3000-review.1230949.0.html",
+   "source_title": "Powerhouse with 3.6 kW and 3 kWh: Anker Solix F3000 review (Notebookcheck)",
+   "read": "2026-12-30",
+   "note": "3,072 Wh / 91.5 lb = 33.6; weight from Anker's F3000 page. A search summary of the review says the unit tested was the European version."
+  },
+  {
+   "product": "EcoFlow DELTA 3000 Gen4",
+   "label": "Hours of driving to full",
+   "value": "6.1 hours",
+   "source": "https://digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review",
+   "source_title": "EcoFlow DELTA 3800 and 3000 Gen4 review (Digital Trends)",
+   "read": "2026-12-30",
+   "note": "3,072 Wh / 500 W = 6.14 h. Digital Trends says alternator charging is limited to 500 W through the solar/DC input, citing documentation. The 3,072 Wh used here was not read on EcoFlow's page, which calls it 3kWh capacity in the store text; confirm it. $1,499; orders from Dec 7 ship before Jan 31, 2027."
+  },
+  {
+   "product": "BLUETTI Apex 200 + Charger 2",
+   "label": "Hours of driving to full (under 3 kWh)",
+   "value": "3.6 hours at 712 W; 4.0 hours at 640 W; 5.1 hours at 500 W",
+   "source": "https://www.bluettipower.com/products/apex-200-charger-2",
+   "source_title": "Apex 200 + Charger 2 (BLUETTI US)",
+   "read": "2026-12-30",
+   "note": "2,560 Wh / 712 = 3.60 h; / 640 = 4.0 h; / 500 = 5.12 h. Watts from Create A Van Life, GoRV and The Solar Lab, none measured on an Apex 200. Kit $1,799; orders on or after Dec 14 ship starting early March. It holds 2,560 Wh, so it does not meet the question's 3,000 Wh."
+  }
+ ],
+ "unsourced": [
+  "A timed empty-to-full drive on any 3 kWh station: searched for Elite 300, DELTA 3 Ultra Plus and F3000 and found none. Every hours figure here is arithmetic.",
+  "Measured watts from Anker's 800 W alternator charger into an F3000: pv magazine's S5000 review says it did not test alternator charging, and Notebookcheck repeats the 800 W rating.",
+  "Measured watts from EcoFlow's 800 W charger into a DELTA 3 Ultra Plus: The Solar Lab's test used a DELTA Pro.",
+  "EcoFlow's product pages for the 800 W charger, the cable and DELTA 3000 Gen4 returned HTTP 429, so prices, stock and text come from storecheck's store data.",
+  "US price for EcoFlow's 1,000 W Alternator Charger Plus: EcoFlow's US store search did not return it, and Station Arena lists it as not sold in the US. StorageReview lists 0-80% in 142 minutes at 1,000 W for the DELTA 3 Ultra Plus, but that kit could not be priced.",
+  "BLUETTI's Charger 2 manual was too large to open, so the 133 A alternator figure for 800 W was read only on Station Arena.",
+  "The energy lost between a station's DC input and its cells while charging from an alternator: none of the sources opened measured it, so real hours will run somewhat longer than shown."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 105,
+  "cost_usd_list": 3.6095060000000005
+ }
+}

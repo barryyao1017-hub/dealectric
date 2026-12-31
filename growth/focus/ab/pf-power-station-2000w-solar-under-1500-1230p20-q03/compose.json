@@ -1,0 +1,187 @@
+{
+ "status": "ok",
+ "angle": "D",
+ "why_angle": "The cited Victron and SMA pages, and the results I opened, explain cold-weather Voc in general. None puts four- and five-panel strings of 400 W-class panels against named power stations' printed voltage limits, and this page does. Two corrections to the brief: (1) its 1.16 multiplier belongs to -11 to -15 °C. IAEI and the reproduced Table 690.7(A) both give 1.18 at -17 °C, so the page uses 184 V and 230 V instead of 181 V and 227 V; the conclusions hold. (2) The angle reports had the Pecron E3600LFP sold out, but its station-only variant read as available at $999 on 2026-12-30. The reference panel is a 425 W model at 38.95 V, matching the brief's 156 V string; a true 400 W panel (37.04 V) and a 48 V folding 400 W panel are worked out beside it. The angle D report was cut off in the job text, so I reopened the pages behind the deciding figures. The Amazon check for both Pecrons returned nothing, so those rows use Pecron's own store.",
+ "slug": "four-or-five-400w-solar-panels-in-series-power-station-voltage-limit",
+ "must": [
+  "BLUETTI Apex 200's 280 V maximum PV voltage",
+  "from 156 V to 184 V"
+ ],
+ "products": [],
+ "page": {
+  "title": "Will Four or Five 400 W Solar Panels in Series Go Over a Power Station's Voltage Limit in the Cold?",
+  "h1": "Will four or five 400 W solar panels in series go over my power station's solar voltage limit on a freezing morning?",
+  "desc": "Cold-weather open circuit voltage for four and five 400 W-class solar panels in series, worked out against the printed limits of six power stations that take 2,000 W or more of solar.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> Yes, on a 150 V or 160 V limit. At 1°F, cold temperature lifts the open circuit voltage of four 39 V, 400 W-class solar panels in series from 156 V to 184 V. Five reach 230 V, inside the BLUETTI Apex 200's 280 V maximum PV voltage.</p>",
+  "columns": [
+   [
+    "limit",
+    "Maximum PV voltage"
+   ],
+   [
+    "four",
+    "Four 39 V panels at 1°F (184 V)"
+   ],
+   [
+    "five",
+    "Five 39 V panels at 1°F (230 V)"
+   ],
+   [
+    "longest",
+    "Longest 39 V string at 1°F"
+   ],
+   [
+    "solar",
+    "Solar input (maker's figure)"
+   ],
+   [
+    "battery",
+    "Battery (rated)"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "bluetti-apex-200",
+    "model": "Apex 200",
+    "cells": {
+     "limit": "280 V (MC4 port, 60 V minimum)",
+     "four": "Fits, 96 V to spare",
+     "five": "Fits, 50 V to spare",
+     "longest": "6 panels (276 V)",
+     "solar": "2,000 W on the MC4 port, plus 1,000 W on XT60",
+     "battery": "2,560 Wh"
+    }
+   },
+   {
+    "slug": "ecoflow-titan-5000-classic-amazon",
+    "model": "TITAN 5000 Classic",
+    "cells": {
+     "limit": "250 V",
+     "four": "Fits, 66 V to spare",
+     "five": "Fits, 20 V to spare",
+     "longest": "5 panels (230 V)",
+     "solar": "3,200 W on one port",
+     "battery": "5 kWh"
+    }
+   },
+   {
+    "slug": "ecoflow-titan-5000-plus",
+    "model": "TITAN 5000 Plus",
+    "cells": {
+     "limit": "450 V (60 V to start)",
+     "four": "Fits, 266 V to spare",
+     "five": "Fits, 220 V to spare",
+     "longest": "9 panels (414 V)",
+     "solar": "8,000 W over two 4,000 W ports",
+     "battery": "5 kWh"
+    }
+   },
+   {
+    "brand": "Pecron",
+    "model": "E3800LFP",
+    "url": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+    "cells": {
+     "limit": "150 V on each of two ports",
+     "four": "Over by 34 V",
+     "five": "Over by 80 V",
+     "longest": "3 panels (138 V)",
+     "solar": "3,000 W over two 1,500 W ports",
+     "battery": "3,840 Wh",
+     "price": "$1,399 (maker, 2026-12-30)"
+    }
+   },
+   {
+    "brand": "Pecron",
+    "model": "E3600LFP",
+    "url": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+    "cells": {
+     "limit": "150 V on each of two ports",
+     "four": "Over by 34 V",
+     "five": "Over by 80 V",
+     "longest": "3 panels (138 V)",
+     "solar": "2,400 W over two 1,200 W ports",
+     "battery": "3,072 Wh",
+     "price": "$999 (maker, 2026-12-30)"
+    }
+   },
+   {
+    "slug": "fossibot-f3600-pro",
+    "model": "F3600 Pro",
+    "cells": {
+     "limit": "160 V",
+     "four": "Over by 24 V",
+     "five": "Over by 70 V",
+     "longest": "3 panels (138 V)",
+     "solar": "2,000 W",
+     "battery": "3,840 Wh"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>Four 400 W panels make 1,600 W and five make 2,000 W, so every station here takes at least 2,000 W of solar by its maker's figure. That is a useful line because FOSSiBOT says 2,000 W fills its 3,840 Wh station in about two hours of sun. The stations split on voltage, because panels in series add their volts.</p><ul><li><strong>Four in series:</strong> 4 × 38.95 V = 155.8 V on the label. At 32°F, × 1.10 = 171 V. At 1°F, × 1.18 = 184 V.</li><li><strong>Five in series:</strong> 5 × 38.95 V = 194.8 V on the label. At 32°F, × 1.10 = 214 V. At 1°F, × 1.18 = 230 V.</li><li><strong>Three in series:</strong> 3 × 38.95 V = 116.9 V on the label. At 1°F, × 1.18 = 138 V, which stays under 150 V.</li></ul><p>The BLUETTI Apex 200 is the pick because five of these panels fit on one port with 50 V to spare. It also costs less than either EcoFlow TITAN here: {after:bluetti-apex-200} through our link, against {price:ecoflow-titan-5000-classic-amazon} for the Classic and {price:ecoflow-titan-5000-plus} for the Plus. The Solar Lab reports reaching the Apex 200's full 3,000 W in its test with both solar inputs running. The catch is timing: BLUETTI says orders placed on or after December 14 start shipping in early March. {buy:bluetti-apex-200}</p><table><thead><tr><th>Your plan</th><th>What fits</th><th>Why</th></tr></thead><tbody><tr><td>Five rigid panels in one string</td><td>BLUETTI Apex 200</td><td>230 V at 1°F against 280 V</td></tr><tr><td>Five rigid panels and a bigger battery</td><td>EcoFlow TITAN 5000 Classic</td><td>230 V against 250 V, with 5 kWh</td></tr><tr><td>Five 48 V folding panels in one string</td><td>EcoFlow TITAN 5000 Plus</td><td>283 V at 1°F against 450 V</td></tr><tr><td>Five rigid panels split over two ports</td><td>Pecron E3800LFP or E3600LFP</td><td>Three on one port (138 V) and two on the other (92 V)</td></tr></tbody></table><p>The Pecron E3600LFP is the budget route at $999 on Pecron's store on 2026-12-30, if you are happy to split the panels. Pecron's listing title says the E3800LFP ships in mid-January.</p><p>Left out for falling short on one string: the EcoFlow DELTA Pro 3 (150 V) and Anker SOLIX F3000 (165 V) each take 1,600 W on their high-voltage port, and both were sold out at their makers' stores on 2026-12-30. If you already own either one, four 39 V panels in series are too many at 32°F. The EcoFlow DELTA 3000 Gen4 and DELTA 3800 Gen4 stop at 60 V per port, so even two of these panels in series (78 V on the label) are too many.</p><h2>How cold temperature raises open circuit voltage</h2><p>A panel's label voltage is measured at 77°F (25°C). Colder cells make more voltage, and a panel at sunrise in winter has had no sun to warm it. Victron warns that going over the input range damages a charge controller permanently, and Pecron's manual says the same of its station: above 150 V open circuit \"will damage the unit\".</p><p>Use the panel's open circuit voltage (Voc), not its working voltage (Vmp). The multipliers here come from the US electrical code's Table 690.7(A) for silicon panels: 1.10 for 32 to 39°F, 1.14 for 14 to 21°F and 1.18 for -4 to 3°F. IAEI Magazine works the same 1.18 at -17°C (1°F).</p><p>The type of panel changes the answer:</p><table><thead><tr><th>Panel</th><th>Voc each</th><th>Four at 32°F</th><th>Four at 1°F</th><th>Five at 32°F</th><th>Five at 1°F</th></tr></thead><tbody><tr><td>Maxeon 400 W rigid</td><td>37.04 V</td><td>163 V</td><td>175 V</td><td>204 V</td><td>219 V</td></tr><tr><td>Jinko 425 W rigid (used in the main table)</td><td>38.95 V</td><td>171 V</td><td>184 V</td><td>214 V</td><td>230 V</td></tr><tr><td>EcoFlow 400 W folding</td><td>48.0 V</td><td>211 V</td><td>227 V</td><td>264 V</td><td>283 V</td></tr></tbody></table><p><strong>Check folding panels twice.</strong> Five 48 V folding panels reach 283 V at 1°F, which is over the Apex 200's 280 V. Stop at four of them on that station. On a 150 V port, stop at two: three make 158 V at 32°F. The Backyard Mag gives the same warning about three 400 W panels in series on the Pecron E3800LFP.</p><p><strong>For a closer figure, use your panel's own temperature coefficient.</strong> IAEI calls that method more accurate than the table. Multiply the label Voc by 1 + (coefficient ÷ 100 × degrees C below 25). We read the retailer's listed Voc coefficients as percent per °C: 0.28 for the Maxeon and 0.25 for the Jinko.</p><ul><li>Four Maxeon panels at 32°F: 148.2 V × 1.07 = 158.5 V, only 1.5 V under a 160 V limit. At 1°F they reach 166 V and go over.</li><li>Four Jinko panels at 32°F: 155.8 V × 1.0625 = 165.5 V, already over 160 V.</li></ul><p>To check your own station, find the maximum PV voltage in its manual, use the record low for your area, and leave some room. Voltage is only one limit: the string's current also has to suit the port, and the Apex 200's MC4 port is rated 16 A.</p><p>Dealectric does not test power stations or panels. The string voltages on this page are our arithmetic from published panel and station figures.</p><h2>Not recommended: four in series on a 150 V or 160 V station</h2><p>The FOSSiBOT F3600 Pro is the easy one to get wrong. FOSSiBOT's FAQ gives a 160 V limit and says you can connect up to four of its SP420 panels. A retailer lists that panel at 38.4 V, so four in series are 153.6 V on the label. With the code table's 1.06 multiplier for 50 to 57°F, that is already 163 V. Keep this station to three panels in series. It is still a lot of battery for the money at {after:fossibot-f3600-pro} through our link.</p><p>On the Pecron E3800LFP, four 39 V panels are over the limit before it gets cold: 155.8 V against 150 V. Its manual prints \"DO NOT WIRE FOUR SOLAR PANELS IN SERIES\". Two panels on each of its two ports keep every string at 92 V at 1°F.</p>",
+  "sources": [
+   [
+    "BLUETTI Apex 200 solar ports: MC4 60-280 V, 16 A, 2,000 W; XT60 12-60 V, 25 A, 1,000 W (read 2026-12-30)",
+    "https://www.reviewed.com/tech/content/bluetti-apex-200-power-station-review"
+   ],
+   [
+    "BLUETTI Apex 200: 60-280 V range for panels in series and early March shipping (read 2026-12-30)",
+    "https://www.bluettipower.com/products/apex-200-expandable-power-station"
+   ],
+   [
+    "The Solar Lab reached the Apex 200's full 3,000 W using both solar inputs (read 2026-12-30)",
+    "https://www.thesolarlab.com/review/bluetti-apex-200"
+   ],
+   [
+    "EcoFlow TITAN 5000 Classic: 30-250 V, 16 A, 3,200 W; string must not exceed 250 V (read 2026-12-30)",
+    "https://manuals.ecoflow.com/us/product/titan-5000-classic?lang=en_US"
+   ],
+   [
+    "EcoFlow TITAN 5000 Plus: 40-450 V, 60 V start-up, 4,000 W per port, two ports (read 2026-12-30)",
+    "https://manuals.ecoflow.com/ca/product/titan-5000-plus?lang=en_US"
+   ],
+   [
+    "Pecron E3800LFP: over 150 V open circuit damages the unit; do not wire four panels in series (read 2026-12-30)",
+    "https://www.manualslib.com/manual/4375341/Pecron-E3800-Lfp.html?page=24"
+   ],
+   [
+    "Pecron E3600LFP: $999 station only, 2,400 W over two 32-150 V ports (read 2026-12-30)",
+    "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh"
+   ],
+   [
+    "FOSSiBOT F3600 Pro: 2,000 W, 160 V limit, four SP420 panels maximum (read 2026-12-30)",
+    "https://eu.fossibot.com/blogs/news/fossibot-f3600-pro-faq"
+   ],
+   [
+    "FOSSiBOT SP420 panel: 38.4 V open circuit (read 2026-12-30)",
+    "https://thebatteryshop.eu/Fossibot-SP420-Solar-Panel"
+   ],
+   [
+    "Table 690.7(A) cold-temperature multipliers by temperature band (read 2026-12-30)",
+    "https://conversionstech.com/blogs/resources/pv-string-sizing-record-low-temperature-voc-correction-nec-690-7"
+   ],
+   [
+    "IAEI Magazine: 1.18 at -17°C, and panel coefficients are more accurate than the table (read 2026-12-30)",
+    "https://iaeimagazine.org/columns/photovoltaic/pv-systems-math-sample-calculations/"
+   ],
+   [
+    "Jinko 425 W panel: 38.95 V open circuit, Voc coefficient -0.25 (read 2026-12-30)",
+    "https://www.greentechrenewables.com/product/jinko-solar-425w-108-half-cell-1000v-blkblk-solar-panel-jkm425n-54hl4-b"
+   ],
+   [
+    "Maxeon 400 W panel: 37.04 V open circuit, Voc coefficient -0.28 (read 2026-12-30)",
+    "https://www.greentechrenewables.com/product/maxeon-400w-108-hc-1000v-blk-bifacial-solar-panel-powerx-400r-4t"
+   ],
+   [
+    "EcoFlow 400 W folding panel: 48.0 V open circuit (read 2026-12-30)",
+    "https://326energy.com/product/ecoflow-400w"
+   ]
+  ]
+ },
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 73,
+  "cost_usd_list": 3.2250085
+ }
+}

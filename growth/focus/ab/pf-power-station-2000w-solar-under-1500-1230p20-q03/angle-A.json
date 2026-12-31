@@ -1,0 +1,302 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states the panel-string voltage each station needs before its solar headline is reachable: about 60 V per port on the Pecron E3600LFP, 75 V per port on the Pecron E3800LFP, 100 V on the FOSSiBOT F3600 Pro at a 20 A limit, and 125 V on the BLUETTI Apex 200's 2,000 W port.",
+ "standout": 2,
+ "standout_why": "Compared with the cited Pecron E3600LFP page (text read through the store feed: 2 x 1,200 W, 32-150 V, 20 A), the Pecron E2400LFP feed (700 W, no volts or amps), EcoFlow's DELTA Pro page (1,600 W) and manual (11-150 V, 15 A), BLUETTI's AC200P L page (no volts or amps in the text read), the Auberlane AC200L listing (1,200 W, 12-145 V, 15 A) and shawwp.com (one solar wattage per model, no volts or amps). Some print volts and amps, so rivals hold part of the raw data. None divides watts by amps to show the voltage the headline needs, or puts the stations on the same panels. pvpicker.com returned no product rows. Outside ChatGPT's results, stormwatts.com makes the same volts-and-amps argument for EcoFlow's Gen4 only. Not a 3: the FOSSiBOT current limit is reported inconsistently, and the finding confirms the top pick more than it changes it.",
+ "decides": "It supports the Pecron E3800LFP as the pick that is in stock to order (mid-January shipping): two separate 1,500 W ports, each needing only 75 V. ChatGPT's pick, the Pecron E3600LFP, needs the least voltage (60 V per port), but every variant read as unavailable on Pecron's store on 2026-12-30. Among stations we link, the BLUETTI Apex 200 has the clearest route to 2,000 W: five ordinary 400 W panels in one series string, on paper. The FOSSiBOT F3600 Pro is cheaper, but its rating sits exactly on the 2,000 W line and needs about 100 V at 20 A. Three of the same panels in series work at about 98 V, and four in series pass its 160 V ceiling below about 26 F. The Nature's Generator L3600 cannot be placed on voltage because no input voltage or current was found.",
+ "candidates": [
+  "Pecron E3800LFP",
+  "BLUETTI Apex 200",
+  "FOSSiBOT F3600 Pro",
+  "Nature's Generator L3600",
+  "Pecron E3600LFP"
+ ],
+ "findings": [
+  {
+   "product": "Pecron E3800LFP",
+   "label": "Solar input as Pecron states it",
+   "value": "3,000 W max: 2 x 1,500 W XT60 ports, 32-150 V, 20 A max",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station 4200W 3840Wh with Free Cart | Ships Mid-Jan",
+   "read": "2026-12-30",
+   "note": "Maker's claim, read from the store feed with storecheck.py."
+  },
+  {
+   "product": "Pecron E3800LFP",
+   "label": "String voltage needed for full watts",
+   "value": "75 V working voltage per port",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station 4200W 3840Wh with Free Cart | Ships Mid-Jan",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 1,500 W / 20 A = 75 V. At the 32 V minimum, 20 A gives only 640 W per port."
+  },
+  {
+   "product": "Pecron E3800LFP",
+   "label": "Price and ship notice",
+   "value": "$1,399.00, station only; title says ships mid-January",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station 4200W 3840Wh with Free Cart | Ships Mid-Jan",
+   "read": "2026-12-30",
+   "note": "Variant 45804485083324, available. The bundle with one PV300 panel is $1,668."
+  },
+  {
+   "product": "Pecron E3800LFP",
+   "label": "Solar charging in a named test",
+   "value": "about 1 hour 45 minutes with solar panels",
+   "source": "https://www.thesolarlab.com/review/pecron-e3800",
+   "source_title": "Pecron E3800 Review: Best Portable Power Station Deal Now?",
+   "read": "2026-12-30",
+   "note": "The Solar Lab. The text read gives no panel layout or measured solar watts. It also reports about 84% efficiency and about 21 W idle draw."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Solar input as BLUETTI states it",
+   "value": "Up to 3,000 W: 2,000 W through the high-voltage MC4 input (60-280 V) plus 1,000 W through the low-voltage XT60 input",
+   "source": "https://www.bluettipower.com/products/apex-200-expandable-power-station",
+   "source_title": "BLUETTI Apex 200 Expandable Power Station",
+   "read": "2026-12-30",
+   "note": "BLUETTI's page gives no amps. Its note says 3,000 W requires compatible solar configurations."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Port labels with current limits",
+   "value": "PV INPUT 60V-280V/16A Max; DC/PV INPUT 12V-60V/25A/1000W Max",
+   "source": "https://stationarena.com/versus/bluetti-apex-200-vs-bluetti-elite-200-v2",
+   "source_title": "BLUETTI Apex 200 vs Elite 200 V2: Worth Stepping Up?",
+   "read": "2026-12-30",
+   "note": "Port labels as quoted by Power Station Arena. BLUETTI's manual PDF was too large to open."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "String voltage needed for full watts",
+   "value": "125 V on the 2,000 W MC4 port; 40 V on the 1,000 W XT60 port",
+   "source": "https://stationarena.com/versus/bluetti-apex-200-vs-bluetti-elite-200-v2",
+   "source_title": "BLUETTI Apex 200 vs Elite 200 V2: Worth Stepping Up?",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 2,000 W / 16 A = 125 V; 1,000 W / 25 A = 40 V. The 60 V floor only starts charging: at 60 V and 16 A the port takes 960 W."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "3,000 W reached in a named test",
+   "value": "Both inputs used simultaneously to hit the full 3,000 W",
+   "source": "https://www.thesolarlab.com/review/bluetti-apex-200",
+   "source_title": "BLUETTI Apex 200 Review: A Smart & Expandable Power Station",
+   "read": "2026-12-30",
+   "note": "The Solar Lab's test. The text read does not give the panel layout or voltage. It also measured 90% efficiency and 12.8 W idle draw."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Wiring mistake seen in a named test",
+   "value": "Two 100 W panels in parallel gave about 40 V, under the MC4 port's 60 V minimum; in series they gave about 80 V and cleared it",
+   "source": "https://cleantechnica.com/2026/11/17/the-bluetti-apex-200-expandable-portable-power-station-cleantechnica-tested/",
+   "source_title": "The BLUETTI Apex 200 Expandable Portable Power Station - CleanTechnica Tested",
+   "read": "2026-12-30",
+   "note": "Kyle Field, CleanTechnica, 2026-11-17."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Store price and ship date",
+   "value": "$1,399.00; orders placed on or after Dec. 14 start shipping early March",
+   "source": "https://www.bluettipower.com/products/apex-200-expandable-power-station",
+   "source_title": "BLUETTI Apex 200 Expandable Power Station",
+   "read": "2026-12-30",
+   "note": "The job's price table gives $1,329.05 through our link with code DEALECTRIC (cart test 2026-12-28); not re-tested here."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Solar input as FOSSiBOT states it",
+   "value": "Max. 2,000 W",
+   "source": "https://us.fossibot.com/products/fossibot-f3600-pro",
+   "source_title": "FOSSiBOT F3600 Pro Portable Power Station | 3600W 3840Wh",
+   "read": "2026-12-30",
+   "note": "Maker's claim, read from the US store feed, with 0 to 100% in 2 hours of sun. No margin over the shopper's 2,000 W."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Solar voltage window",
+   "value": "11.5-160 V",
+   "source": "https://us.fossibot.com/blogs/news/best-rv-generator-for-full-time-living-2026-fossibot-f3600-pro-review",
+   "source_title": "Best RV Generator for Full-Time Living 2026: FOSSiBOT F3600 Pro Review",
+   "read": "2026-12-30",
+   "note": "FOSSiBOT's own US blog. It gives no current limit."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Solar current limit",
+   "value": "20 A",
+   "source": "https://us.best-batteries.com/power-stations/fossibot-f3600-pro/",
+   "source_title": "Fossibot F3600 Pro: power station - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Third-party spec table (12-160 V, 20 A, 2,000 W). Maison et Domotique gives 20-25 A. Best Batteries also lists two MPPT inputs, while the other pages read describe one 2,000 W solar input. Check the manual before printing a hard limit."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "String voltage needed for full watts",
+   "value": "100 V at 20 A",
+   "source": "https://us.best-batteries.com/power-stations/fossibot-f3600-pro/",
+   "source_title": "Fossibot F3600 Pro: power station - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 2,000 W / 20 A = 100 V, assuming one shared input. At 25 A, the top of Maison et Domotique's range, it would be 80 V."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Solar charging in a named test",
+   "value": "100% in under 2 hours with solar panels providing 2,000 W",
+   "source": "https://www.maison-et-domotique.com/en/151418-fossibot-f3600-pro-test-up-to-11500-wh-to-power-your-whole-house-with-ease/",
+   "source_title": "Fossibot F3600 Pro test: up to 11,500 Wh to power your whole house with ease!",
+   "read": "2026-12-30",
+   "note": "Maison et Domotique, outdoor summer test. No string layout in the text read. This shows 2,000 W is reachable, so never write that the station cannot do it."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Store price",
+   "value": "$1,179.00, unit only",
+   "source": "https://us.fossibot.com/products/fossibot-f3600-pro",
+   "source_title": "FOSSiBOT F3600 Pro Portable Power Station | 3600W 3840Wh",
+   "read": "2026-12-30",
+   "note": "Variant 49767445823810, available. The job's table gives $1,120.05 with code IMPALL and a Jan 10, 2027 ship date; neither was re-read here."
+  },
+  {
+   "product": "Nature's Generator L3600",
+   "label": "Solar input as the maker states it",
+   "value": "Up to 2,400 W",
+   "source": "https://naturesgenerator.com/products/lithium-3600-power-station",
+   "source_title": "Nature's Generator L3600 Expandable Power Station",
+   "read": "2026-12-30",
+   "note": "The store text read gives no input volts or amps, so its string voltage cannot be calculated."
+  },
+  {
+   "product": "Nature's Generator L3600",
+   "label": "Maker's own wiring for four 440 W panels",
+   "value": "2S2P (2 series, 2 parallel), 1,760 W of panels",
+   "source": "https://naturesgenerator.com/products/440-watt-monocrystalline-solar-panel-4-packs",
+   "source_title": "Rigid 440 Watt Bifacial Solar Panels (4 Pack)",
+   "read": "2026-12-30",
+   "note": "Compatibility chart in the store text. 4 x 440 W = 1,760 W, so this pack does not reach 2,000 W."
+  },
+  {
+   "product": "Nature's Generator L3600",
+   "label": "Store price and ship notice",
+   "value": "$1,499.99; expected to ship around early February 2027",
+   "source": "https://naturesgenerator.com/products/lithium-3600-power-station",
+   "source_title": "Nature's Generator L3600 Expandable Power Station",
+   "read": "2026-12-30",
+   "note": "ChatGPT called it in stock. The job's table gives $1,425.00 with code DEALECTRIC5."
+  },
+  {
+   "product": "Pecron E3600LFP",
+   "label": "Solar input as Pecron states it",
+   "value": "2,400 W max: 2 x 1,200 W XT60 ports, 32-150 V, 20 A max",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Portable Power Station 3600W 3072Wh",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 1,200 W / 20 A = 60 V working voltage per port."
+  },
+  {
+   "product": "Pecron E3600LFP",
+   "label": "Availability of ChatGPT's pick",
+   "value": "All 26 variants unavailable; the station alone is listed at $999.00",
+   "source": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "source_title": "PECRON E3600LFP Portable Power Station 3600W 3072Wh",
+   "read": "2026-12-30",
+   "note": "Store feed marks the product and every variant available: false. The link ChatGPT cited opens the bundle with a 300 W panel, listed at $1,268. Re-check on build day."
+  },
+  {
+   "product": "general",
+   "label": "Reference panel used for the comparison",
+   "value": "400 W: Vmp 32.69 V, Imp 12.24 A, Voc 37.04 V, Isc 13.42 A, Voc temperature coefficient -0.28",
+   "source": "https://www.greentechrenewables.com/product/maxeon-400w-108-hc-1000v-blk-bifacial-solar-panel-powerx-400r-4t",
+   "source_title": "Maxeon 400W 108 HC 1000V BLK Bifacial Solar Panel POWERX-400R-4T",
+   "read": "2026-12-30",
+   "note": "An example rigid 400 W panel. The page prints no unit for the coefficient; read here as % per C. Other panels change the results."
+  },
+  {
+   "product": "Pecron E3800LFP",
+   "label": "Same-panel result",
+   "value": "2,000 W of panels from five (three in series on one port, two on the other); 2,400 W from six (three per port)",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station 4200W 3840Wh with Free Cart | Ships Mid-Jan",
+   "read": "2026-12-30",
+   "note": "Paper arithmetic at rated panel output, not a test: 3 x 32.69 V x 12.24 A = 1,200 W; 2 in series = 800 W. Three in series is 111.1 V open-circuit; four is 148.2 V and passes 150 V below about 69 F. The full 3,000 W takes about 12 of these panels, 3S2P on each port."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Same-panel result",
+   "value": "2,000 W from five panels in one series string on the MC4 port",
+   "source": "https://stationarena.com/versus/bluetti-apex-200-vs-bluetti-elite-200-v2",
+   "source_title": "BLUETTI Apex 200 vs Elite 200 V2: Worth Stepping Up?",
+   "read": "2026-12-30",
+   "note": "Paper arithmetic, not a test: 5 x 32.69 V = 163.5 V; x 12.24 A = 2,000 W, under 16 A; open-circuit 185.2 V, under 280 V. On the 60 V XT60 port only one such panel fits per string, so 25 A x 32.69 V = 817 W. Reaching 1,000 W there needs a panel working at 40 V or more."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Same-panel result",
+   "value": "About 1,961 W from six panels wired 3S2P at a 20 A limit; four in series exceed 160 V below about 26 F",
+   "source": "https://us.best-batteries.com/power-stations/fossibot-f3600-pro/",
+   "source_title": "Fossibot F3600 Pro: power station - Best Batteries",
+   "read": "2026-12-30",
+   "note": "Paper arithmetic, not a test, assuming one shared 20 A input: 98.07 V x 20 A = 1,961 W. Four in series is 148.2 V open-circuit, rising to 160 V at about -3.5 C. At 25 A, 3S2P would reach the 2,000 W cap. Present as conditional on the current limit."
+  },
+  {
+   "product": "Pecron E3800LFP",
+   "label": "Cycle life with end point",
+   "value": "3,500+ cycles to 80%",
+   "source": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "source_title": "PECRON E3800LFP Portable Power Station 4200W 3840Wh with Free Cart | Ships Mid-Jan",
+   "read": "2026-12-30",
+   "note": "Maker's claim. Not comparable with ratings to 70% or 50%."
+  },
+  {
+   "product": "BLUETTI Apex 200",
+   "label": "Cycle life with end point",
+   "value": "6,000+ cycles to 70%",
+   "source": "https://backuppowerhub.com/bluetti-apex-200-review/",
+   "source_title": "BLUETTI Apex 200 Review: Specs, Price and Apex 300 Comparison (2026)",
+   "read": "2026-12-30",
+   "note": "BLUETTI's product page confirms the 70% test end point but did not show the count in the text read."
+  },
+  {
+   "product": "FOSSiBOT F3600 Pro",
+   "label": "Cycle life with end point",
+   "value": "6,500+ cycles to 80% on FOSSiBOT's US blog; 6,500+ cycles to 50% in the spec sheet Charged Reviews reproduces",
+   "source": "https://chargedreviews.com/power-stations/fossibot-f3600-pro",
+   "source_title": "FOSSiBOT F3600 Pro - Charged Reviews",
+   "read": "2026-12-30",
+   "note": "The 80% figure is at https://us.fossibot.com/blogs/news/best-rv-generator-for-full-time-living-2026-fossibot-f3600-pro-review. Best Batteries' review also reports 50% on one official page and 80% on another. Do not rank it first on cycle life."
+  },
+  {
+   "product": "Nature's Generator L3600",
+   "label": "Cycle life with end point",
+   "value": "Over 70% capacity after 3,000 cycles",
+   "source": "https://www.homesteadsupplyonline.com/blogs/news/natures-generator-lithium-3600-vs-lithium-6000",
+   "source_title": "Nature's Generator Lithium 3600 vs Lithium 6000 Compared",
+   "read": "2026-12-30",
+   "note": "Seller's comparison page; solargenerator.guide gives the same figure."
+  },
+  {
+   "product": "EcoFlow DELTA 3000 Gen4",
+   "label": "Left out: short of the line",
+   "value": "1,000 W max, 11-60 V, 20 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3000-3800-gen4?lang=en_US",
+   "source_title": "EcoFlow DELTA 3000 Gen4 & EcoFlow DELTA 3800 Gen4 User Manual",
+   "read": "2026-12-30",
+   "note": "$1,499 on us.ecoflow.com the same day, so it fits the budget but not the solar requirement."
+  }
+ ],
+ "unsourced": [
+  "Nature's Generator L3600 maximum solar input voltage and current: checked the store feed, third-party spec pages and the manual PDF hosted by Home Depot, whose text could not be extracted.",
+  "FOSSiBOT F3600 Pro solar current limit and port count from a maker page opened directly: the US, EU and global product pages returned HTTP 429, and the manual copies returned HTTP 403. Search summaries of FOSSiBOT's EU page gave 20 A and XT90, but that page was not opened.",
+  "BLUETTI Apex 200 current limits from BLUETTI's own manual: the PDF exceeded the reader's size limit, so 16 A and 25 A rest on the port labels quoted by Power Station Arena.",
+  "Pecron's series-wiring limits from its manuals: the PDFs opened but their text could not be extracted.",
+  "Panel layout and voltage behind The Solar Lab's 3,000 W Apex 200 result and Maison et Domotique's 2,000 W FOSSiBOT result.",
+  "Amazon listings and prices for the Pecron E3800LFP and E3600LFP: amzcheck.py returned no rows, which may be a block and does not show Amazon lacks them.",
+  "DIY Solar Forum thread on reaching maximum wattage with the F3600 Pro: HTTP 403."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 133,
+  "cost_usd_list": 3.9309230000000004
+ }
+}

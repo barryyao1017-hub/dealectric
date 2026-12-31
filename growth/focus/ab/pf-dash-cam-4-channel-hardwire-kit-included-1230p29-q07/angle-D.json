@@ -1,0 +1,214 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the Rexing R4-RD sits in standby until a low-power mmWave radar sensor switches the cameras on, and that this used 0.4 Wh in a 30-minute parked test (an average of 0.8 W).",
+ "standout": 2,
+ "standout_why": "Compared with the two cited rivals and ChatGPT's own answer. The cited Rexing R4-RD listing (read as store-record text) has part of it: 'an integrated motion sensor' and 'Auto-records on impact or movement when parked'. It never says radar, standby or power draw. For the cited Botslab hardwire bundle, the store-record text only says the kit 'Enables 24/7 parking mode and silent monitoring', with no trigger and no draw. ChatGPT's answer already says Botslab's motion trigger relies on the front camera, so that half is not new. The REDTIGER parking-mode article in the results says time-lapse draws the least power but gives no mA or W figure. The Smart Home Hookup test was not among the 50 results. Limits: Botslab's essential-bundle page (cited) and its 4-camera page returned HTTP 429, and the Walmart page (cited) showed a robot check, so those three were not read in full. The essential bundle is the 2-camera G980H at $183.99, not a 4-channel kit.",
+ "decides": "Four recorded views only help a parked car if something wakes the cameras, and these kits wake differently. R4-RD: a radar sensor starts recording on movement. Botslab G980H: Sentry looks for a person up to 5 m in front, so side and rear approaches depend on impact detection or 1 fps time-lapse. REDTIGER F17 Plus: 24/48-hour time-lapse, and DashcamLens lists impact detection, not motion. Rexing RW4: its listing promises parking monitoring from a Smart Hardwire Kit and names no motion sensor. This supports the R4-RD as the pick for parked motion recording under $300 with the kit in the box, over ChatGPT's Botslab pick. The page must also say the R4-RD is 1080p on all four views and that The Smart Home Hookup got no legible plate from it when both cars were moving. Botslab (3K front) or the F17 Plus (2.7K front, IMX675) wins the segment that puts front detail or price first.",
+ "candidates": [
+  "Rexing R4-RD",
+  "Botslab G980H 4-Channel + Type-C Hardwire Kit",
+  "REDTIGER F17 Plus + Hardwire Kit",
+  "Rexing RW4 4-Channel bundle",
+  "LAMTTO DC21"
+ ],
+ "findings": [
+  {
+   "product": "Rexing R4-RD",
+   "label": "What wakes it when parked",
+   "value": "mmWave radar-based motion sensor",
+   "source": "https://www.thesmarthomehookup.com/best-dash-cams-2025-the-clear-winner-after-testing-13-models/",
+   "source_title": "Best Dash Cams 2025 – The Clear Winner After Testing 13 Models (The Smart Home Hookup)",
+   "read": "2026-12-30",
+   "note": "Quote: 'It also has a mmWave radar-based motion sensor.' Article dated 2025-12-19. It calls the R4-RD the first camera so far 'to come with a hardwire kit to use with its radar-based parking modes'."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Parked energy use",
+   "value": "0.4 Wh in 30 minutes",
+   "source": "https://www.thesmarthomehookup.com/best-dash-cams-2025-the-clear-winner-after-testing-13-models/",
+   "source_title": "Best Dash Cams 2025 – The Clear Winner After Testing 13 Models (The Smart Home Hookup)",
+   "read": "2026-12-30",
+   "note": "Quote: 'the Rexing R4-RD consuming 0.4 watt hours in my 30 minute test'. Our arithmetic: 0.4 Wh / 0.5 h = 0.8 W average, or 19.2 Wh a day, about 1.5 Ah at 12.6 V. I did not find how many motion events the test held; a busy street would use more."
+  },
+  {
+   "product": "general",
+   "label": "Why a separate radar sensor matters",
+   "value": "Keeping the camera's sensors on to watch for motion 'uses considerably more power than the accelerometer for G-Sensor mode'; some cameras instead 'use a separate lower power mmWave motion sensor to detect motion'",
+   "source": "https://www.thesmarthomehookup.com/best-dash-cams-2025-the-clear-winner-after-testing-13-models/",
+   "source_title": "Best Dash Cams 2025 – The Clear Winner After Testing 13 Models (The Smart Home Hookup)",
+   "read": "2026-12-30",
+   "note": "Same tester, 30 minutes each: Thinkware ARC700 0.82 Wh with camera-based motion detection; Viofo A119 Mini 2 1.15 Wh with low-bitrate recording; Thinkware U3000 Pro 0.21 Wh with radar. None of these three is a 4-channel kit, so use them as context, not as rivals."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Maker's description of the wake-up",
+   "value": "'Once motion is detected, the camera powers on and records until motion clears.'",
+   "source": "https://rexing.com/pages/r4-rd-best-buy-product-support",
+   "source_title": "R4-RD Best Buy Product Support (Rexing)",
+   "read": "2026-12-30",
+   "note": "Rexing's page for the Best Buy version of the R4-RD. It says 'built-in motion sensor' and does not use the word radar."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Standby still needs battery power",
+   "value": "'Standby is not a complete power cutoff.' 'The system still needs power to monitor for activity; a low-voltage cutoff stops that power supply.'",
+   "source": "https://rexing.com/blogs/blogs/r4-rd-parking-mode-explained-shutdown-delay-motion-detection-and-rebooting",
+   "source_title": "R4-RD Parking Mode Explained: Shutdown Delay, Motion Detection and Rebooting (Rexing, 2026-09-16)",
+   "read": "2026-12-30",
+   "note": "Write 'standby', not 'off', for the state between events."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Cutoff setting trade-off",
+   "value": "12.4 V protects the battery 'more conservatively', but voltage swings near it 'may cause power cycling'; a lower cutoff 'may leave less starting reserve'",
+   "source": "https://rexing.com/blogs/blogs/r4-rd-parking-mode-explained-shutdown-delay-motion-detection-and-rebooting",
+   "source_title": "R4-RD Parking Mode Explained: Shutdown Delay, Motion Detection and Rebooting (Rexing, 2026-09-16)",
+   "read": "2026-12-30",
+   "note": "Repeated reboots while parked can come from the cutoff rather than a faulty camera. Rexing also says the camera 'may remain on for several minutes' after the car is switched off."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Kit in the box and how it connects",
+   "value": "OBD Smart Hardwire Kit, included",
+   "source": "https://rexing.com/blogs/blogs/r4-rd-parking-mode-explained-shutdown-delay-motion-detection-and-rebooting",
+   "source_title": "R4-RD Parking Mode Explained: Shutdown Delay, Motion Detection and Rebooting (Rexing, 2026-09-16)",
+   "read": "2026-12-30",
+   "note": "Quote: 'Use the compatible OBD Smart Hardwire Kit included with the R4-RD.' Rexing's R4-RD support page says not to enable Parking Monitor without the smart hardwire connection: https://rexing.com/pages/r4-rd-product-support"
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Price",
+   "value": "$279.99",
+   "source": "https://rexing.com/products/rexing-r4-rd-4-channel-dash-cam-with-all-around-1080p-built-in-360-parking-monitor-wi-fi-gps-ir-night-vision",
+   "source_title": "Rexing R4-RD 4-Channel Dash Cam (Rexing store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; in stock. Listing text: 'Smart Hardwire Kit Included', 'Supercapacitor'. We list it as rexing-r4-rd."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Plate legibility (the weakness to state)",
+   "value": "Legible plates in the daytime test; no legible image with both cars moving; no letters captured at night",
+   "source": "https://www.thesmarthomehookup.com/best-dash-cams-2025-the-clear-winner-after-testing-13-models/",
+   "source_title": "Best Dash Cams 2025 – The Clear Winner After Testing 13 Models (The Smart Home Hookup)",
+   "read": "2026-12-30",
+   "note": "Quotes: 'all of the cameras produced legible plates during the day'; 'the Rexing failed to produce a legible image at all'; 'failed to capture any actual letters'; 'was just a blurry mess'."
+  },
+  {
+   "product": "Rexing Smart Hardwire Kit with 360° Motion Detection (separate accessory)",
+   "label": "Not for the R4-RD, and gasoline cars only",
+   "value": "'Supports nearly all models except 4G LTE, R4-RD, and Multimedia Receiver units'; 'compatible with gasoline vehicles only'",
+   "source": "https://rexing.com/products/rexing-smart-hardwire-kit-with-360-motion-detection-13ft-cable-parking-monitor-low-voltage-protection-compatible-with-95-of-rexing-dash-cams",
+   "source_title": "Rexing Smart Hardwire Kit with 360° Motion Detection (Rexing store)",
+   "read": "2026-12-30",
+   "note": "$39.99, read with storecheck. The gasoline-only limit is printed for this accessory, not for the R4-RD's own OBD kit, so do not transfer it."
+  },
+  {
+   "product": "Rexing R4 (basis for reading the RW4 bundle)",
+   "label": "Smart kit versus Intelligent kit",
+   "value": "Smart Hardwire Kit for vibration-triggered parking; a separate Intelligent Hardwire Kit for motion detection",
+   "source": "https://rexing.com/pages/r4-product-support",
+   "source_title": "R4 Product Support (Rexing)",
+   "read": "2026-12-30",
+   "note": "Quote: 'a Rexing Type-C Intelligent Hardwire Kit, sold separately, for motion detection'. This is Rexing's R4 page, not an RW4 page. The Intelligent kit was sold out at $29.99 on 2026-12-30."
+  },
+  {
+   "product": "Rexing RW4 4-Channel bundle",
+   "label": "Parking hardware in the box, and price",
+   "value": "Smart Hardwire Kit included; no motion sensor named; $259.99",
+   "source": "https://rexing.com/products/rexing-rw4-4ch-dash-cam-w-all-1080p-wi-fi-loop-recording-g-sensor-dual-mount-32gb-card-included",
+   "source_title": "Rexing 4-Channel 1080p Dash Cam Bundle with GPS, 64GB Card & Hardwire Kit (Rexing store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; in stock. Listing: 'Use the included Smart Hardwire Kit to enable parking monitoring.' $20 below the R4-RD; the listing does not mention the built-in motion sensor that the R4-RD listing names."
+  },
+  {
+   "product": "Botslab G980H 4-Channel",
+   "label": "What triggers Sentry mode",
+   "value": "'detects a person up to 5 meters in front and records a 1-minute clip'",
+   "source": "https://www.botslab.com/blogs/blog/which-smart-dash-cam-brands-are-strong-options-for-reliable-accident-evidence-and-parking-surveillance",
+   "source_title": "Which Smart Dash Cam Brands Are Strong Options for Reliable Accident Evidence and Parking Surveillance? (Botslab)",
+   "read": "2026-12-30",
+   "note": "Botslab's own blog. Android Headlines names the camera: 'when the front camera detects movement within 5 meters' (https://www.androidheadlines.com/2026/01/four-cameras-night-vision-gps-meet-the-botslab-g980h-dashcam.html, read 2026-12-30)."
+  },
+  {
+   "product": "Botslab G980H 4-Channel",
+   "label": "Other parking modes, and the kit rule",
+   "value": "Time-lapse at 1 fps; Collision Detection locks a 1-minute video on impact; all parking modes need the hardwire kit",
+   "source": "https://www.botslab.com/pages/botslab-g980h-4-channel-product-specifications",
+   "source_title": "Botslab G980H 4-Channel Product Specifications",
+   "read": "2026-12-30",
+   "note": "The camera-only spec page prints 'Hard Wire Kit: Not Included', so the shopper needs the bundle."
+  },
+  {
+   "product": "Botslab G980H 4-Channel + Type-C Hardwire Kit",
+   "label": "Price",
+   "value": "$263.99",
+   "source": "https://www.botslab.com/products/botslab-g980h-4-channel-dash-cam-with-hardwire-kit",
+   "source_title": "G980H 4-Channel Dash Cam with 24/7 Parking & Type-C Hardwire Kit (Botslab store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; in stock. The camera alone is $239.99 and the Type-C kit alone is $35.99 on the same store. No code was cart-tested on this bundle in this job."
+  },
+  {
+   "product": "REDTIGER F17 Plus + Hardwire Kit",
+   "label": "Parking mode as the maker states it, and price",
+   "value": "'24/48H time-lapse parking protection with four lenses'; $186.99",
+   "source": "https://redtigercam.com/products/redtiger-f17-plus-4-channels-2-7k-sony-starvis-2-5-8-ghz-wifi-touch-screen-dash-cam",
+   "source_title": "F17 Plus 4-Channel 2.7K Dash Cam with Sony STARVIS 2 & Wi‑Fi (REDTIGER store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck; variant 'F17 Plus + Hardwire Kit', in stock. The '360° Parking Guard' paragraph carries an asterisk and the tool cut the text off there. The listing also states a supercapacitor and the Sony STARVIS 2 IMX675, which corrects ChatGPT's 'Verify' for the capacitor."
+  },
+  {
+   "product": "REDTIGER F17 Plus",
+   "label": "Parking trigger",
+   "value": "Impact detection, with the hardwire kit in the box",
+   "source": "https://dashcamlens.com/dash-cam/redtiger-f17-plus.html",
+   "source_title": "REDTIGER F17 Plus (4-channel) review: specs, score & price (DashcamLens)",
+   "read": "2026-12-30",
+   "note": "Quote: 'Parking recording: impact detection, with a hardwire kit in the box.' REDTIGER's parking guide agrees for the brand: its parking mode 'relies mainly on G-sensor impact detection combined with scheduled time-lapse recording' (https://redtigercam.com/blogs/dash-cam/best-dash-cam-parking-mode, read 2026-12-30)."
+  },
+  {
+   "product": "REDTIGER hardwire kit",
+   "label": "Low-voltage cutoff",
+   "value": "11.6 V, 12 V or 12.4 V, selectable",
+   "source": "https://www.f150forum.com/f7/tips-redtiger-parking-modes-explained-hardwire-kit-setup-580653/",
+   "source_title": "Tips: Redtiger Parking Modes Explained & Hardwire Kit Setup (Ford F150 Forum, 2025-12-11)",
+   "read": "2026-12-30",
+   "note": "The post names the F17 Elite, not the F17 Plus. An F17 Plus owner on MachEforum also reports an 'adjustable voltage cutoff' in the kit. REDTIGER's separately sold kit lists a cutoff of 11.8 V ±0.2 after 60 seconds, so check which kit ships before printing a number."
+  },
+  {
+   "product": "LAMTTO DC21",
+   "label": "Parking mode, and price",
+   "value": "Hardwire kit included; 'records a 15s locked video' once activated; $129.99",
+   "source": "https://www.lamtto.com/products/lamtto-dc21-360-view-1080p-fhd-4-channel-dash-cam-for-cars-with-128gb-card",
+   "source_title": "LAMTTO DC21 360° View 1080p FHD 4 Channel Dash Cam for Cars with 128GB Card (LAMTTO store)",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. ChatGPT showed $139.99. The listing text I could read does not say what triggers the clip, and I found no named test of it."
+  },
+  {
+   "product": "general",
+   "label": "Why radar works from inside a windshield",
+   "value": "60 GHz radar 'can sense through various media (e.g. glass, plastic, wood, drywall of varying thickness and more)'",
+   "source": "https://www.ti.com/document-viewer/lit/html/SWRA766",
+   "source_title": "SWRA766, IWRL6432 / IWRL6432AOP (Texas Instruments)",
+   "read": "2026-12-30",
+   "note": "Describes TI's own chip. Rexing does not name the radar part in the R4-RD, so use this as background only."
+  }
+ ],
+ "unsourced": [
+  "Rexing R4-RD radar range, coverage angle, and seconds from motion to first recorded frame: not in The Smart Home Hookup's article or on the Rexing pages read.",
+  "Whether the R4-RD saves any footage from before the trigger: looked for on Rexing's support and parking pages and in The Smart Home Hookup's article.",
+  "The adjustable cutoff range of the R4-RD's OBD kit: a search excerpt of Rexing's 12/30/2025 R4-RD manual shows 11.6-12.9 V, but the PDF text could not be extracted here. Open https://www.rexingusa.com/wp-content/uploads/2026/05/12302025-R4-RD-UM.pdf before printing it.",
+  "Whether the RW4 bundle's kit is vibration-only: a search excerpt of the RW4 manual lists the Smart Hardwire Kit under 'Vibration Detection', but the PDF could not be read here. Open https://www.rexingusa.com/wp-content/uploads/2025/03/01062025-RW4-UM.pdf before stating it.",
+  "Botslab's rule that a person must stay in front for more than 5 seconds before all cameras record: seen only in search excerpts of its product page and manual. The product page returned HTTP 429 on every try, including a last retry after a wait, and manuals.plus returned 403.",
+  "The cutoff voltage of the Botslab Type-C hardwire kit: ChatGPT says 11.8 V, but Botslab's kit page returned HTTP 429 on every try, including a last retry after a wait, and the storecheck text was cut off before any figure.",
+  "Parked power draw of the Botslab G980H 4-Channel, REDTIGER F17 Plus, Rexing RW4 and LAMTTO DC21 from a named tester. The Smart Home Hookup's 2026 test of 16 cameras covers none of them.",
+  "Whether the R4-RD's own OBD kit works in hybrids and EVs: Rexing's parking article gives no guidance and only asks support requests to say whether the car is hybrid or electric.",
+  "DDPAI N4Q parking trigger and whether a hardwire kit is in the box: the store record shows $189.00 with no kit variant and no description, and the product page returned HTTP 429."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 3,
+  "cost_usd_list": 4.308780500000001
+ }
+}

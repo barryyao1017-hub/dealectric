@@ -1,0 +1,258 @@
+{
+ "angle": "D",
+ "gap": "No result ChatGPT got states that the station's charging port decides this: EcoFlow's 3,072 Wh DELTA 3000 Gen4 has no battery port, so an alternator charger must use its solar/DC input, where charging is held to 500 W (about 6.1 hours), while the BLUETTI Elite 300 and Anker SOLIX F3000 have DC inputs rated for 800 W or more.",
+ "standout": 2,
+ "standout_why": "I opened four of the 30 results: Station Arena and Powersized (both cited), RV Parts Giant and OffGridPowerBoom. The other 26, including the cited Jackery DC-DC manual (HTTP 403), were not read, so 'no result' rests on these four plus the result titles. Station Arena says EcoFlow's 800 W charger works through an XT60 cable at up to 500 W, and OffGridPowerBoom says both EcoFlow chargers top out at 500 W over XT60. So the bare 500 W cap is not new. Neither applies it to a 3 kWh EcoFlow station. Station Arena's hours list has the DELTA Pro 3 but not the DELTA 3 Ultra, DELTA 3 Ultra Plus or DELTA 3000 Gen4. Powersized gives the Elite 300's input (12-60 V, 22 A, 1,200 W) but does not compare it with other stations' ports. Already covered by Station Arena, so not new: 3.8 hours for the Elite 300 and F3000, the 133 A alternator advice, and quiet mode cutting Charger 2 to about 240 W.",
+ "decides": "It confirms the BLUETTI Elite 300 + Charger 2 and the Anker SOLIX F3000 + Anker 800 W charger as the two that fit about four hours on ratings. It rules out the EcoFlow DELTA 3000 Gen4 and DELTA 3 Ultra at about 6.1 hours, even with EcoFlow's 800 W charger. The DELTA 3 Ultra Plus is the EcoFlow exception, because its extra-battery port takes 800 W. It needs a special cable, which EcoFlow showed as sold out on 2026-12-30 with a mid-January ship note. The page should say 'about four hours at the full 800 W rating': filling 3,014 Wh in 4.0 hours needs about 754 W the whole way, and named testers of Charger 2 saw from about 500 W to 790 W. Stock also matters: the Elite 300 ships from early February, and the F3000 is out of stock at Anker's own store but listed on Amazon at $1,899.99.",
+ "candidates": [
+  "BLUETTI Elite 300 + Charger 2",
+  "Anker SOLIX F3000 + Anker SOLIX 800W Alternator Charger",
+  "EcoFlow DELTA 3 Ultra Plus + 800W Alternator Charger",
+  "EcoFlow DELTA 3000 Gen4 (ruled out)",
+  "EcoFlow DELTA 3 Ultra (ruled out)"
+ ],
+ "findings": [
+  {
+   "product": "EcoFlow 800W Alternator Charger",
+   "label": "Limit through an XT60 input, EcoFlow's words",
+   "value": "\"With this cable, the charger only supports Charge Mode and offers a maximum output power of 500W (subject to the ratings of the XT60 input port).\"",
+   "source": "https://us.ecoflow.com/products/ecoflow-alternator-charger-xt60-output-cable-1m",
+   "source_title": "EcoFlow Alternator Charger XT60 Output Cable (1m)",
+   "read": "2026-12-30",
+   "note": "Product text read with storecheck. Cable $79, available."
+  },
+  {
+   "product": "EcoFlow DELTA 3000 Gen4",
+   "label": "Alternator charging limit",
+   "value": "500 W through the solar/DC input",
+   "source": "https://www.digitaltrends.com/home/ecoflow-delta-3800-and-3000-gen4-review/",
+   "source_title": "EcoFlow DELTA 3800 and 3000 Gen4 review (Digital Trends)",
+   "read": "2026-12-30",
+   "note": "Digital Trends attributes this to EcoFlow's documentation. It is a stated limit, not a measurement."
+  },
+  {
+   "product": "EcoFlow DELTA 3000 Gen4",
+   "label": "Driving time at the 500 W limit",
+   "value": "about 6 hours before losses",
+   "source": "https://www.4wdtalk.com/ecoflow-delta-gen4-truck-alternator-charging/",
+   "source_title": "Recharge Your EcoFlow DELTA Gen4 From Your Truck Alternator With One Add-On (4WD Talk)",
+   "read": "2026-12-30",
+   "note": "4WD Talk's estimate. Check: 3,072 Wh / 500 W = 6.14 hours. The page also says EcoFlow limits this route to 500 W."
+  },
+  {
+   "product": "EcoFlow DELTA 3000 Gen4",
+   "label": "Why the 800 W route is closed",
+   "value": "3,072 Wh, non-expandable; 1,000 W solar input",
+   "source": "https://www.thesolarlab.com/review/ecoflow-delta-3000-gen4",
+   "source_title": "EcoFlow DELTA 3000 Gen4 Review (The Solar Lab)",
+   "read": "2026-12-30",
+   "note": "The Solar Lab says it does not support expansion batteries. EcoFlow's 800 W route uses the extra-battery port. Inference: the input is rated for 1,000 W of solar, so the 500 W alternator cap comes from the charger connection, not from the battery."
+  },
+  {
+   "product": "EcoFlow DELTA 3000 Gen4",
+   "label": "Price and shipping",
+   "value": "$1,499; orders from Dec. 7 ship before Jan. 31, 2027",
+   "source": "https://us.ecoflow.com/products/delta-3000-gen4",
+   "source_title": "EcoFlow DELTA 3000 Gen4 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Read through the storecheck search result; the full product page returned HTTP 429."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra, DELTA 3 Ultra Plus and DELTA 3000 Gen4",
+   "label": "Alternator charging by port",
+   "value": "DELTA 3 Ultra: 500 W, XT60 only. DELTA 3 Ultra Plus: 500 W by XT60, 800 W by its 4+8 battery port. DELTA 3000 Gen4: 500 W, with an XT60-to-LP60 adapter",
+   "source": "https://tysonsgearlab.com/ecoflow/alternator-chargers/800w-500w/compatibility/",
+   "source_title": "EcoFlow Alternator Charger Compatibility: 500W & 800W Models (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Third-party compatibility table, updated November 6, 2026. It lists the Gen4 under the 500 W charger and shows no figure for the 800 W charger; Digital Trends and 4WD Talk cover that pairing."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus",
+   "label": "Driving time through the battery port",
+   "value": "about 3.8 hours at the 800 W rating",
+   "source": "https://tysonsgearlab.com/ecoflow/alternator-chargers/800w-500w/compatibility/",
+   "source_title": "EcoFlow Alternator Charger Compatibility: 500W & 800W Models (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 3,072 Wh / 800 W = 3.84 hours, before losses and slowing near full. Through XT60: 3,072 / 500 = 6.14 hours."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus",
+   "label": "Adapter requirement, EcoFlow's words",
+   "value": "\"A DELTA Pro to Smart Generator Adapter is required to connect the Alternator Charger with DELTA 3 Max Plus, DELTA 3 Ultra Plus, DELTA Pro and DELTA Pro 3.\"",
+   "source": "https://us.ecoflow.com/products/800w-alternator-charger",
+   "source_title": "EcoFlow 800W Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Read with storecheck. Charger alone $269, available. Amazon listed the same charger (ASIN B0DSBZVPS6) at $259.00 the same day."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus",
+   "label": "Direct cable for the battery port",
+   "value": "Custom Fit Output Cable (2m), $109, not available; page says \"It will ship in Mid-January\"",
+   "source": "https://us.ecoflow.com/products/ecoflow-alternator-charger-custom-fit-output-cable-2m",
+   "source_title": "EcoFlow Alternator Charger Custom Fit Output Cable (2m)",
+   "read": "2026-12-30",
+   "note": "EcoFlow names the DELTA 3 Ultra Plus as compatible. A search of its US store for the Smart Generator Adapter did not return that adapter."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus",
+   "label": "Another EcoFlow part named for this pairing",
+   "value": "Extra Battery Expansion Adapter, $199, available",
+   "source": "https://us.ecoflow.com/products/ecoflow-extra-battery-expansion-adapter",
+   "source_title": "EcoFlow Extra Battery Expansion Adapter",
+   "read": "2026-12-30",
+   "note": "EcoFlow lists the 800W Alternator Charger as working with the DELTA 3 Ultra Plus here. The page text does not name the connectors or a wattage, so do not promise 800 W through it."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra Plus",
+   "label": "Station price and stock",
+   "value": "$1,699; \"In stock now, with limited quantities available\"",
+   "source": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-plus-portable-power-station-3072wh",
+   "source_title": "EcoFlow DELTA 3 Ultra Plus Portable Power Station (3072Wh)",
+   "read": "2026-12-30",
+   "note": "Station-only variant. EcoFlow gives no confirmed restock date once sold out."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "DC input",
+   "value": "1,200 W, 12-60 V, 22 A, one XT60 port",
+   "source": "https://powersized.com/reviews/bluetti-elite-300/",
+   "source_title": "BLUETTI Elite 300 Review (Powersized)",
+   "read": "2026-12-30",
+   "note": "Cited by ChatGPT. Off Grid Current gives the same figures. Arithmetic: 800 W / 22 A = 36.4 V, so the port accepts 800 W from a charger putting out about 37 V or more."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator-side and station-side ratings",
+   "value": "ALT port 800 W max, 12.8 V 62.5 A or 25.6 V 31.3 A; CHG port 1,200 W max, 12-56 V, 24 A",
+   "source": "https://tysonsgearlab.com/bluetti/charger-2/",
+   "source_title": "BLUETTI Charger 2 Review (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "The 800 W is rated at the vehicle-side port, so somewhat less reaches the station. The same page lists power decreasing above 104°F (40°C)."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Driving time at the full rating",
+   "value": "about 3.8 hours",
+   "source": "https://stationarena.com/news/alternator-charger-for-power-station",
+   "source_title": "Alternator Chargers for Power Stations (Station Arena)",
+   "read": "2026-12-30",
+   "note": "Station Arena's arithmetic, not a road test. Check: 3,014.4 Wh / 800 W = 3.77 hours. Four hours flat needs about 754 W."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "BLUETTI's own time",
+   "value": "3.2 hours, alternator and solar combined",
+   "source": "https://www.bluettipower.com/pages/power-station-fast-vehicle-charge",
+   "source_title": "Fast Road Trip Charging: BLUETTI Alternator Chargers",
+   "read": "2026-12-30",
+   "note": "BLUETTI's blog repeats 3.2 hours of driving without the solar condition (https://www.bluettipower.com/blogs/buying-guide/bluetti-charger-2-alternator-charger-road-trips). Do not quote it as an alternator-only time."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator watts, Tyson Matanich",
+   "value": "790 W, falling to 265 W in Silent Charging mode",
+   "source": "https://tysonsgearlab.com/bluetti/charger-2/",
+   "source_title": "BLUETTI Charger 2 Review (Tyson's Gear Lab)",
+   "read": "2026-12-30",
+   "note": "Vehicle and station not stated. Arithmetic for 3,014.4 Wh: 3.8 hours at 790 W, 11.4 hours at 265 W."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator watts, Love Your RV",
+   "value": "660-700 W at 53 A",
+   "source": "https://www.loveyourrv.com/bluetti-charger-2-dc-dc-power-station-charger-review/",
+   "source_title": "Bluetti Charger 2 DC-DC Power Station Charger Review (Love Your RV)",
+   "read": "2026-12-30",
+   "note": "Ram 3500 with the optional 220 A alternator, charging an Elite 100 V2. At that rate 3,014.4 Wh would take about 4.3-4.6 hours by arithmetic."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator watts, GoRV",
+   "value": "640 W maximum",
+   "source": "https://www.gorv.com.au/?p=229598",
+   "source_title": "DC-DC Charger Test: Bluetti Charger 2 (GoRV)",
+   "read": "2026-12-30",
+   "note": "LandCruiser with ordinary battery connections; GoRV blames the connections and other alternator loads. About 4.7 hours for 3,014.4 Wh by arithmetic."
+  },
+  {
+   "product": "BLUETTI Charger 2",
+   "label": "Alternator watts, The Solar Lab",
+   "value": "about 500 W maximum on two units",
+   "source": "https://www.thesolarlab.com/review/bluetti-charger-2",
+   "source_title": "BLUETTI Charger 2 Review (The Solar Lab)",
+   "read": "2026-12-30",
+   "note": "Tested in Canada. The Solar Lab says people in the United States do not seem to have the same issue and guesses at a regional software update. Any use of the 500 W caveat should carry that context."
+  },
+  {
+   "product": "BLUETTI Elite 300",
+   "label": "Charging temperature limit",
+   "value": "32 to 104°F",
+   "source": "https://powersized.com/reviews/bluetti-elite-300/",
+   "source_title": "BLUETTI Elite 300 Review (Powersized)",
+   "read": "2026-12-30",
+   "note": "A battery below freezing will not take the charge while you drive. Off Grid Current gives the same range."
+  },
+  {
+   "product": "BLUETTI Elite 300 + Charger 2",
+   "label": "Bundle price",
+   "value": "$1,699.00",
+   "source": "https://www.bluettipower.com/products/elite-300-chrager-2",
+   "source_title": "Elite 300+Charger 2",
+   "read": "2026-12-30",
+   "note": "Exact bundle variant. Orders placed on or after Nov. 30 ship starting early February."
+  },
+  {
+   "product": "Anker SOLIX F3000",
+   "label": "DC inputs",
+   "value": "Low-PV 11-60 V, 17 A max, 800 W; High-PV 11-165 V, 17 A max, 1,600 W",
+   "source": "https://www.ankersolix.com/products/f3000",
+   "source_title": "Anker SOLIX F3000 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Arithmetic: 800 W / 17 A = 47.1 V. The Solar Lab says the two inputs are an XT60 and a proprietary port. Inference: with the alternator charger on the low-voltage port, the 1,600 W port stays free for solar. Out of stock on Anker's store."
+  },
+  {
+   "product": "Anker SOLIX 800W Alternator Charger",
+   "label": "Rating and connection",
+   "value": "up to 800 W; 1 m PPS XT-60i station cable, 7 m battery cable; pairs with the F3000",
+   "source": "https://www.ankersolix.com/products/alternator-charger",
+   "source_title": "Anker SOLIX Alternator Charger",
+   "read": "2026-12-30",
+   "note": "Anker says about 3 hours for a 2 kWh station, and 2.6 hours in its FAQ. Scaled to 3,072 Wh, that is about 4.0-4.6 hours by our arithmetic. Options showed Sold Out."
+  },
+  {
+   "product": "Anker SOLIX 800W Alternator Charger",
+   "label": "Amazon price",
+   "value": "$419.99",
+   "source": "https://www.amazon.com/dp/B0GQ2PFNQ5",
+   "source_title": "Anker SOLIX 800W Alternator Charger, 8X Faster, for 99% RVs & Gas Vehicles",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck, ASIN B0GQ2PFNQ5. Shipping date not read."
+  },
+  {
+   "product": "Anker SOLIX F3000",
+   "label": "Amazon price",
+   "value": "$1,899.99",
+   "source": "https://www.amazon.com/dp/B0F8BC2LFS",
+   "source_title": "Anker SOLIX F3000 Portable Power Station",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck, ASIN B0F8BC2LFS. Station only; shipping date not read."
+  }
+ ],
+ "unsourced": [
+  "EcoFlow's 500 W sentence on its own DELTA 3000 Gen4 page: a search result showed it, but the page returned HTTP 429 on every try. The limit is sourced to Digital Trends and 4WD Talk instead.",
+  "BLUETTI's own page or manual for the 133 A alternator figure: only Station Arena was found stating it.",
+  "The Elite 300 and Charger 2 manuals: the PDFs were too large or came back without readable text, so the port ratings rest on Powersized, Off Grid Current and Tyson's Gear Lab.",
+  "A road test of the Elite 300 being filled from empty by Charger 2.",
+  "Measured watts from Anker's alternator charger into an F3000.",
+  "Station-side volts and amps for Anker's charger from a page I could open.",
+  "Which connectors EcoFlow's Extra Battery Expansion Adapter exposes, and whether it passes the full 800 W with no extra battery attached.",
+  "Alternator watts for the Jackery Explorer 3000 v2 and HomePower 3000 from a page I opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 2,
+  "cost_usd_list": 4.719127900000001
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got states that the parking-power cutoffs on these kits are not equivalent: the kit in the Rexing R4-RD box can be set to 12.4 V (about 69% charge at rest), while the Botslab G980H kit is reported at a fixed 11.8 V, below the 11.89 V that Battery University lists as 0% for a 12 V starter battery.",
+ "standout": 2,
+ "standout_why": "Compared with the results ChatGPT got. The cited Rexing R4-RD page says a Smart Hardwire Kit is included but gives no cutoff voltage. Botslab's 4-channel specification and support pages give none either. The REDTIGER post on f150forum lists 11.6, 12 or 12.4 V but does not name the F17 Plus. The dashcamlens F17 Plus page has no cutoff. The macheforum F17 Plus review says 'adjustable' with no number. TechReport on the G980H has no cutoff. ChatGPT's own answer already gave Botslab's 11.8 V and advised 12.2-12.4 V, so part of this is out there. It gave no cutoff for Rexing, REDTIGER or LAMTTO, did not convert volts to battery charge, and did not note that the Rexing kit meets its own advice. Not compared: the cited Botslab bundle pages were read only as store data (the full pages returned HTTP 429), the Walmart page showed a human check, and the dashcamtalk copy of the REDTIGER post did not load.",
+ "decides": "It moves the parked-recording pick from ChatGPT's Botslab G980H to the Rexing R4-RD ($279.99 with the kit in the box). The R4-RD is the only one of the four whose maker discusses a 12.4 V setting for the kit included with that exact camera, and The Smart Home Hookup measured 0.4 Wh in 30 minutes with its radar parking mode. SafeDriveSolutions found a G980H woke 10 to 12 seconds after an impact. Botslab still wins on front resolution (3K against 1080p), and The Smart Home Hookup could not read plates from the R4-RD in its moving tests. The REDTIGER F17 Plus kit at $186.99 is the close call: an owner says its cutoff is adjustable, but REDTIGER's own kit page says 11.8 V. The page must also say that a higher cutoff ends parked recording sooner, because the camera cannot wake once the kit cuts power.",
+ "candidates": [
+  "Rexing R4-RD",
+  "Botslab G980H 4-channel + Type-C hardwire kit",
+  "REDTIGER F17 Plus + Hardwire Kit",
+  "Rexing 4-Channel 1080p Bundle (RW4)",
+  "LAMTTO DC21"
+ ],
+ "findings": [
+  {
+   "product": "Rexing R4-RD",
+   "label": "Low-voltage cutoff of the included kit",
+   "value": "Selectable; Rexing discusses 12.4 V and 11.6 V settings",
+   "source": "https://rexing.com/blogs/blogs/r4-rd-parking-mode-explained-shutdown-delay-motion-detection-and-rebooting",
+   "source_title": "R4-RD Parking Mode Explained: Shutdown Delay, Motion Detection and Rebooting",
+   "read": "2026-12-30",
+   "note": "Maker's statement, article dated Sep 16, 2026. Rexing says 12.4 V 'protects the vehicle battery more conservatively' and 'A lower cutoff allows deeper battery discharge and may leave less starting reserve.' It refers to the OBD Smart Hardwire Kit 'included with the R4-RD'. The article does not list every step."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "What happens at the cutoff",
+   "value": "Parked recording stops: 'Motion cannot wake a camera without power.'",
+   "source": "https://rexing.com/blogs/blogs/r4-rd-parking-mode-explained-shutdown-delay-motion-detection-and-rebooting",
+   "source_title": "R4-RD Parking Mode Explained: Shutdown Delay, Motion Detection and Rebooting",
+   "read": "2026-12-30",
+   "note": "This is the trade-off footnote: a higher cutoff protects the battery but ends parking coverage sooner. Rexing adds that a busy parking area brings the battery to the cutoff sooner, because passing cars and people trigger recording."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Parked energy use, measured",
+   "value": "0.4 Wh in 30 minutes",
+   "source": "https://www.thesmarthomehookup.com/best-dash-cams-2025-the-clear-winner-after-testing-13-models/",
+   "source_title": "Best Dash Cams 2025 - The Clear Winner After Testing 13 Models (The Smart Home Hookup)",
+   "read": "2026-12-30",
+   "note": "Radar-based motion mode. Arithmetic: 0.4 Wh / 0.5 h = 0.8 W; x 24 h = 19.2 Wh a day; / 12 V = 1.6 Ah a day, assuming the same trigger rate all day. The article does not describe the meter or say whether anything triggered the camera during the test. For scale, the same article gives a VIOFO A119 Mini 2 about 1.15 Wh per 30 minutes in low-bitrate continuous parking recording."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Plate reading, tested",
+   "value": "No legible image in the daytime plate test; 'just a blurry mess' at night with cars moving",
+   "source": "https://www.thesmarthomehookup.com/best-dash-cams-2025-the-clear-winner-after-testing-13-models/",
+   "source_title": "Best Dash Cams 2025 - The Clear Winner After Testing 13 Models (The Smart Home Hookup)",
+   "read": "2026-12-30",
+   "note": "The R4-RD's main drawback; it must sit beside the parking result."
+  },
+  {
+   "product": "Rexing R4-RD",
+   "label": "Price and kit",
+   "value": "$279.99, Smart Hardwire Kit included, in stock",
+   "source": "https://rexing.com/products/rexing-r4-rd-4-channel-dash-cam-with-all-around-1080p-built-in-360-parking-monitor-wi-fi-gps-ir-night-vision",
+   "source_title": "Rexing R4-RD 4-Channel Dash Cam with All-Around 1080p, Built-in 360° Parking Monitor, Wi-Fi, GPS, IR Night Vision",
+   "read": "2026-12-30",
+   "note": "Read with the store check. Front, rear, left and right all 1080p; supercapacitor. The page does not say a memory card is included."
+  },
+  {
+   "product": "Botslab G980H (series)",
+   "label": "Low-voltage cutoff of the hardwire cable",
+   "value": "11.8 V; the camera may not shut down until around 11.6 V",
+   "source": "https://safedrivesolutions.com/blogs/resources/botslab-g980h-real-world-test-results",
+   "source_title": "Botslab G980H Dash Cam Test: Real-World Plate & Glare Performance (SafeDriveSolutions)",
+   "read": "2026-12-30",
+   "note": "Reviewer's statement, article dated August 3, 2026, about the cable in a G980H hardwire package. The unit is described as true 4K, so it is not the 3K 4-camera kit. Botslab sells one Type-C kit for the series, but whether the 4-camera bundle's cable is identical was not read on a Botslab page."
+  },
+  {
+   "product": "Botslab G980H (series)",
+   "label": "Low-voltage cutoff, second reviewer",
+   "value": "11.8 V",
+   "source": "https://bestforandroid.com/botslab-g980h-dash-cam-review/",
+   "source_title": "Botslab G980H Dash Cam Review: Six Months on the Road (BestForAndroid)",
+   "read": "2026-12-30",
+   "note": "'Battery drain protection cuts off at 11.8V.' The reviewer says it prevented battery problems during a week of airport parking, which is fair to report beside the finding."
+  },
+  {
+   "product": "Botslab G980H (series)",
+   "label": "Wake-up delay after an impact, tested",
+   "value": "10 to 12 seconds",
+   "source": "https://safedrivesolutions.com/blogs/resources/botslab-g980h-real-world-test-results",
+   "source_title": "Botslab G980H Dash Cam Test: Real-World Plate & Glare Performance (SafeDriveSolutions)",
+   "read": "2026-12-30",
+   "note": "SafeDriveSolutions' result on the true-4K G980H package, not the 3K 4-camera kit. State that when using it."
+  },
+  {
+   "product": "Botslab G980H 4-channel",
+   "label": "What '24/7 parking' means",
+   "value": "Three modes, all needing the hardwire kit: time-lapse at 1 fps; Sentry, a 1-minute clip on motion within 5 m; collision, a locked 1-minute clip",
+   "source": "https://www.botslab.com/pages/botslab-g980h-4-channel-product-specifications",
+   "source_title": "Botslab G980H 4-Channel Product Specifications",
+   "read": "2026-12-30",
+   "note": "Maker's claims. The page lists the hardwire kit as 'Not Included' with the base camera, the bundled card as 128 GB, and video as 3K+1080P+1080P+1080P. It gives no cutoff voltage or power draw."
+  },
+  {
+   "product": "Botslab G980H 4-channel + Type-C hardwire kit",
+   "label": "Price",
+   "value": "$263.99, in stock",
+   "source": "https://www.botslab.com/products/botslab-g980h-4-channel-dash-cam-with-hardwire-kit",
+   "source_title": "G980H 4-Channel Dash Cam with 24/7 Parking & Type-C Hardwire Kit",
+   "read": "2026-12-30",
+   "note": "Read with the store check. This is the bundle, not the $239.99 camera-only listing. The AA18 cart test in our records is for the camera-only listing, so no code price is claimed for the bundle."
+  },
+  {
+   "product": "REDTIGER F17 Plus + Hardwire Kit",
+   "label": "Low-voltage cutoff, REDTIGER kit page",
+   "value": "11.8 V (±0.2), power cut after 60 seconds",
+   "source": "https://redtigercam.com/products/redtiger-t27-f4-f8-f9-f17-f77-a4-a6-dash-cam-hardwire-kit-for-parking-monitor",
+   "source_title": "Redtiger Dash Cam Hardwire Kit For Parking Monitor",
+   "read": "2026-12-30",
+   "note": "Read with the store check. This is the kit sold separately ($35.99), described as 'compatible with all Redtiger dash cams'. It may not be the kit packed with the F17 Plus."
+  },
+  {
+   "product": "REDTIGER F17 Plus + Hardwire Kit",
+   "label": "Low-voltage cutoff, owner report",
+   "value": "'The hardwire kit includes an adjustable voltage cutoff, which works well.'",
+   "source": "https://www.macheforum.com/site/threads/redtiger-f17-plus-4-channel-dashcam-%E2%80%93-honest-review-after-installation-testing.50765/",
+   "source_title": "Redtiger F17 Plus 4-Channel Dashcam - Honest Review After Installation & Testing (MachEforum)",
+   "read": "2026-12-30",
+   "note": "Conflicts with REDTIGER's 11.8 V kit page. No voltages are given, so report the conflict and do not pick a figure."
+  },
+  {
+   "product": "REDTIGER hardwire kit (F17 Plus not named)",
+   "label": "Low-voltage settings, REDTIGER forum post",
+   "value": "11.6 V, 12 V or 12.4 V",
+   "source": "https://www.clublexus.com/forums/lexus-audio-video-security-and-electronics/1046842-tips-redtiger-parking-modes-explained-and-hardwire-kit-setup.html",
+   "source_title": "Tips: Redtiger Parking Modes Explained and Hardwire Kit Setup (ClubLexus)",
+   "read": "2026-12-30",
+   "note": "Posted by the REDTIGER account on Dec 11, 2025. The post names the F17 Elite and ViewClear 70, not the F17 Plus. The same text is on f150forum, which ChatGPT got."
+  },
+  {
+   "product": "REDTIGER F17 Plus + Hardwire Kit",
+   "label": "Price and parking claim",
+   "value": "$186.99 for the 'F17 Plus + Hardwire Kit' variant; '24/48H time-lapse parking protection with four lenses'",
+   "source": "https://redtigercam.com/products/redtiger-f17-plus-4-channels-2-7k-sony-starvis-2-5-8-ghz-wifi-touch-screen-dash-cam",
+   "source_title": "F17 Plus 4-Channel 2.7K Dash Cam with Sony STARVIS 2 & Wi-Fi",
+   "read": "2026-12-30",
+   "note": "Read with the store check. The maker describes parked coverage as 24- or 48-hour time-lapse, not motion wake. It also claims a Sony STARVIS 2 IMX675 sensor and a supercapacitor. The parking line carries an asterisk whose footnote was not readable."
+  },
+  {
+   "product": "Rexing 4-Channel 1080p Bundle (RW4)",
+   "label": "Price and kit",
+   "value": "$259.99 with GPS, 64 GB card and Smart Hardwire Kit",
+   "source": "https://rexing.com/products/rexing-rw4-4ch-dash-cam-w-all-1080p-wi-fi-loop-recording-g-sensor-dual-mount-32gb-card-included",
+   "source_title": "Rexing 4-Channel 1080p Dash Cam Bundle with GPS, 64GB Card & Hardwire Kit",
+   "read": "2026-12-30",
+   "note": "Read with the store check. The listing gives no cutoff voltage and does not claim the R4-RD's built-in 360° motion sensor."
+  },
+  {
+   "product": "Rexing Type-C Smart Hardwire Kit (sold separately)",
+   "label": "Low-voltage cutoff",
+   "value": "11.8 V on 12 V vehicles",
+   "source": "https://rexing.com/products/rexing-dash-cam-hardwire-kit-type-c-hard-wire-kit-fuse-only-for-r4-dashcam-rexing-12v-30v-to-5v-2a-type-c-port-charger-power-cord-gift-8-fuse-tap-cable-and-installation-tool-11-5ft",
+   "source_title": "Rexing Dash Cam Smart Hardwire Kit, Type-C Hard Wire Kit Fuse Only for R4, DT2, M3, M2 Max, M2-4, M4-4, and RH2 Series",
+   "read": "2026-12-30",
+   "note": "Read with the store check; $29.99. A kit named 'Smart Hardwire Kit' is therefore not always adjustable, even within Rexing. The store does not say which kit is in the RW4 bundle, so do not assign this figure to it."
+  },
+  {
+   "product": "LAMTTO DC21",
+   "label": "Low-voltage cutoff of the kit",
+   "value": "Preset level, 'e.g., 11.8V'",
+   "source": "https://lamtto.com/blogs/news/parking-monitoring-made-easy-how-to-use-the-lamtto-dc21-dash-cam-hardwire-kit",
+   "source_title": "Parking Monitoring Made Easy: How to Use the Lamtto DC21 Dash Cam Hardwire Kit",
+   "read": "2026-12-30",
+   "note": "The maker gives it as an example, not a specification. The store check showed the DC21 at $129.99 with a 128 GB card and hardwire kit on 2026-12-30."
+  },
+  {
+   "product": "general",
+   "label": "What the cutoff volts mean in battery charge",
+   "value": "12.65 V = 100%, 12.45 V = 75%, 12.24 V = 50%, 12.06 V = 25%, 11.89 V = 0%",
+   "source": "https://batteryuniversity.com/article/bu-903-how-to-measure-state-of-charge",
+   "source_title": "BU-903: How to Measure State-of-charge (Battery University)",
+   "read": "2026-12-30",
+   "note": "BCI standard for starter batteries with antimony, at 26 °C after 24 h rest; AGM batteries read differently. Arithmetic: 12.4 V = 50% + 25% x (12.40 - 12.24) / (12.45 - 12.24) = about 69%. 11.8 V and 11.6 V are both below the 0% line. A battery feeding a load reads a little lower than at rest, so treat the percentages as a guide."
+  },
+  {
+   "product": "general",
+   "label": "Proposed table: kit | cutoff | charge left at rest",
+   "value": "Rexing R4-RD: selectable, 12.4 V (about 69%) or 11.6 V (below 0%) | Botslab G980H: 11.8 V (below 0%) | REDTIGER F17 Plus: maker's kit page 11.8 V, owner says adjustable | LAMTTO DC21: 'e.g., 11.8V' (below 0%)",
+   "source": "https://batteryuniversity.com/article/bu-903-how-to-measure-state-of-charge",
+   "source_title": "BU-903: How to Measure State-of-charge (Battery University)",
+   "read": "2026-12-30",
+   "note": "Combines the rows above; each cutoff keeps its own source. Suggested footnote: 'All four sell parking mode with low-voltage protection. At 11.8 V a resting 12 V starter battery is already past empty on Battery University's table. Set the R4-RD's kit to 12.4 V, and expect parked recording to stop sooner.'"
+  }
+ ],
+ "unsourced": [
+  "The full range of cutoff steps on the R4-RD's kit. A search result quoted the manual as 11.6-12.9 V, but the text of Rexing's manual PDFs could not be read here, so only the 12.4 V and 11.6 V settings in Rexing's article are used.",
+  "Botslab's own page for the 11.8 V figure. The Type-C kit page returned HTTP 429 on every try. A search result quoted it as 11.8 V ±0.2 V; the findings rest on two reviewers instead.",
+  "Whether Botslab's OBD kit has an adjustable cutoff, as ChatGPT said. Its product page returned HTTP 429.",
+  "Which camera triggers Botslab's Sentry mode. ChatGPT and search results say the front camera only, but the manuals.plus page returned HTTP 403, its PDF text was unreadable, and Botslab's specification page does not say.",
+  "Measured parked power draw for the Botslab G980H 4-channel, REDTIGER F17 Plus, Rexing RW4 bundle and LAMTTO DC21. None was found in the maker pages and reviews opened.",
+  "Which channels record during a parked event on the R4-RD. Rexing's product page and parking article do not say outright.",
+  "The cutoff of the kit packed in the Rexing RW4 bundle. Rexing's own pages give 11.8 V for one Type-C kit and 11.4 V for another, and the bundle page names neither.",
+  "The $219.99 Walmart price for the Botslab bundle and any Amazon price. Walmart showed a human check and the Amazon pages tried returned HTTP 503."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 117,
+  "cost_usd_list": 3.7364892999999997
+ }
+}

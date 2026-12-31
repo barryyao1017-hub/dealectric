@@ -1,0 +1,211 @@
+{
+ "angle": "A",
+ "gap": "No result ChatGPT got that I could open states what a \"100 W\" suitcase puts into a 12 V battery through its PWM controller. By rated current it is about 5.6 A, or roughly 76 W at 13.5 V, and it is practically the same for the ACOPOWER ($189), the Renogy N-Type kit ($229.99) and the Rich Solar kit ($249.99).",
+ "standout": 2,
+ "standout_why": "Opened: Earthtech (panel volts and amps only), Off Grid Power Depot's Renogy panel page (panel ratings, plus '20A Voyager takes up to 260 W on 12 V'), Off Grid Power Depot's portable category page (controller ratings, no output into a battery) and Renogy's solar-panels collection (visible part only, nothing on output). The store reader also returned Outbound Power's text, cut off before the end: it gives 5.602 A and 18.65 V but no battery watts in the part I read. None of these converts panel watts to battery watts or compares brands on amps. Held at 2 for three reasons. First, both cited pages were blocked today (Renogy's kit page HTTP 429, VindHav HTTP 403), so I cannot confirm they lack it. Home Depot, Walmart, Wellbots' product page and RV Parts Giant's collection were blocked too. Second, ChatGPT's own answer already gives a generic 5-6 A peak, though not per product and not as 'the dearer kits deliver the same'. Third, the general PWM arithmetic is already published elsewhere, for example by Boondock Maps.",
+ "decides": "It supports the $200 line and the ACOPOWER 100W suitcase as the pick. The two dearer kits have no more rated charging current, so the extra $40.99 (Renogy) or $60.99 (Rich Solar) over ACOPOWER's $189 store price buys no extra charge into a 12 V battery by rating. What the extra buys is mainly less weight: 17.42 lb for the Renogy kit and 14.3 lb for Rich Solar's panel, against 33.1 lb for the ACOPOWER. A shopper who carries the panel far has a real reason to go over $200; one chasing faster charging does not. The 20 A controller rating should not rank these kits, because one 100 W panel supplies under 6 A.",
+ "candidates": [
+  "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+  "Renogy 100W 12V N-Type Suitcase Kit with Voyager 20A (over the cap)",
+  "Rich Solar MEGA 100 Briefcase Charging Kit 10A (over the cap)",
+  "DOKIO 110W Portable Folding Kit (fabric, not a rigid suitcase)"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "Why 100 W shrinks on a PWM controller",
+   "value": "The controller connects the array directly to the battery and pulls the panel's voltage down to battery voltage",
+   "source": "https://www.morningstarcorp.com/faq/what-are-the-different-types-of-solar-charge-controllers/",
+   "source_title": "Morningstar: MPPT vs PWM",
+   "read": "2026-12-30",
+   "note": "Paraphrase. Morningstar also says MPPT raises harvest 5 to 30% over PWM depending on climate conditions. Basis for the sum used below: battery watts = panel rated current (Imp) x battery voltage."
+  },
+  {
+   "product": "general",
+   "label": "Published worked example of the same sum",
+   "value": "13.5 V x 5.38 A = about 73 W from a 100 W panel, about 27% lost",
+   "source": "https://boondockmaps.com/gear/charge-controllers/",
+   "source_title": "Boondock Maps: Solar Charge Controllers, PWM vs MPPT",
+   "read": "2026-12-30",
+   "note": "Uses a Rich Solar MEGA 100 panel, not a suitcase kit. Page updated 2026-07-18. The 13.5 V battery figure in our table follows this example."
+  },
+  {
+   "product": "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+   "label": "Rated current and watts into a 12 V battery",
+   "value": "about 5.62 A, about 76 W at 13.5 V",
+   "source": "https://www.asolarmove.com/100-watt-foldable-solar-panel.html",
+   "source_title": "A Solar Move: Acopower 100 Watt Foldable Solar Panel",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 100 W / 17.8 V = 5.62 A; 5.62 x 13.5 = 75.8 W. The page lists two 50 W modules, 17.8 V working, 22.3 V open-circuit. Its printed working current, 3.62 A per module, does not fit 50 W at 17.8 V (that is 2.81 A), so it is not used. This is a third-party page. The maker's PDF was fetched but could not be read; check it before printing: https://cdn.shopify.com/s/files/1/0095/7431/8146/files/HY-PTK-100WPX20A_NEW.pdf?v=1729212259"
+  },
+  {
+   "product": "Renogy 100W 12V N-Type Suitcase Kit with Voyager 20A",
+   "label": "Rated current and watts into a 12 V battery",
+   "value": "5.602 A, about 76 W at 13.5 V",
+   "source": "https://outboundpower.com/products/renogy-100-200w-12v-n-type-portable-solar-panel-suitcase-kit-with-20a-pwm-controller",
+   "source_title": "Outbound Power: Renogy 100/200W N-Type Suitcase Kit with 20A PWM Controller",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 5.602 x 13.5 = 75.6 W. Listed: 18.65 V working, 21.47 V open-circuit, 6.029 A short-circuit. Read with the store tool; Renogy's own page returned HTTP 429."
+  },
+  {
+   "product": "Rich Solar MEGA 100 Briefcase Charging Kit",
+   "label": "Rated current and watts into a 12 V battery",
+   "value": "5.59 A, about 75 W at 13.5 V",
+   "source": "https://richsolar.com/products/mega-100-portable-briefcase-charging-kit-100-watt-12-volt-portable-solar-panel-kit",
+   "source_title": "Rich Solar: MEGA 100 Portable Briefcase Charging Kit",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 5.59 x 13.5 = 75.5 W. Maker's figures: 18.0 V working, 21.0 V open-circuit, 5.76 A short-circuit, 10 A PWM controller."
+  },
+  {
+   "product": "Renogy 100W suitcase (2016 version, 10 A PWM controller)",
+   "label": "Measured charging current in full sun",
+   "value": "5.7 A at 14.4 V, about 82 W",
+   "source": "http://texasvanagons.com/review-renogy-100w-solar-panel-suitcase/",
+   "source_title": "Texas Vanagons (Abel Longoria): Renogy 100w Solar Panel Suitcase review",
+   "read": "2026-12-30",
+   "note": "Port Aransas, Texas, no clouds, 1:20 pm, battery at 46%. Watts are our arithmetic; 14.4 V is the panel voltage shown. Current fell to 3.9 A at 91% charge and 2.8 A at 100%. Older model, so it supports the method, not the current kit's score."
+  },
+  {
+   "product": "Renogy 100W suitcase (2016 version, 10 A PWM controller)",
+   "label": "Second measured charging current",
+   "value": "5.8 A into a 12 V battery",
+   "source": "https://www.truckcamperadventure.com/the-renogy-solar-suitcase/",
+   "source_title": "Truck Camper Adventure (Mello Mike): Review of the Renogy 100 Watt Solar Suitcase",
+   "read": "2026-12-30",
+   "note": "Sunny January afternoon, against a rated 5.71 A. On a hazy winter afternoon it gave 2.8 A. Reviewed January 21, 2016."
+  },
+  {
+   "product": "general",
+   "label": "What a 20 A controller rating means at 12 V",
+   "value": "Renogy Voyager 20A: up to 260 W of panels on 12 V",
+   "source": "https://offgridpowerdepot.com/products/renogy-n-type-portable-lightweight-solar-suitcase/",
+   "source_title": "Off Grid Power Depot: 100W N-Type Portable Solar Suitcase",
+   "read": "2026-12-30",
+   "note": "260 W / 20 A = 13 V, the same battery-voltage arithmetic. One 100 W panel at about 5.6 A uses 28% of a 20 A controller and 56% of a 10 A one, so 20 A is room to add panels, not faster charging."
+  },
+  {
+   "product": "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+   "label": "Same 20 A stated differently",
+   "value": "20 A, 'up to 12V/360watts'; kit expandable to 200 W",
+   "source": "https://acopower.com/products/100w-monocrystalline-solar-panel-proteus-20a-charge-controller",
+   "source_title": "ACOPOWER: 100W 12V Portable Solar Panel Kit, ProteusX 20A",
+   "read": "2026-12-30",
+   "note": "ACOPOWER's 360 W and Renogy's 260 W describe controllers with the same 20 A rating. At 13.5 V, 20 A is 270 W (our arithmetic). Use the kit's 200 W expansion limit, not 360 W."
+  },
+  {
+   "product": "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+   "label": "Controller type",
+   "value": "PWM, 20 A, 12/24 V",
+   "source": "https://www.acopower.com/products/proteus-20a-solar-charge-controller",
+   "source_title": "ACOPOWER: ProteusX 20A PWM Solar Charge Controller",
+   "read": "2026-12-30",
+   "note": "The kit page's own text does not say PWM; the controller's page does. Sold alone at $65.90."
+  },
+  {
+   "product": "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+   "label": "Store price",
+   "value": "$189.00, in stock",
+   "source": "https://acopower.com/products/100w-monocrystalline-solar-panel-proteus-20a-charge-controller",
+   "source_title": "ACOPOWER: 100W 12V Portable Solar Panel Kit, ProteusX 20A",
+   "read": "2026-12-30",
+   "note": "$2.49 per watt reaching the battery (189 / 75.8)."
+  },
+  {
+   "product": "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+   "label": "Amazon price",
+   "value": "$169.00",
+   "source": "https://www.amazon.com/dp/B07SKGJ5LJ",
+   "source_title": "Amazon: ACOPOWER 100Watt 12 Volt Portable Solar Panel with Waterproof 20A Charger Controller",
+   "read": "2026-12-30",
+   "note": "Read with amzcheck; seller, stock and delivery not read. $1.10 less than the $170.10 link price supplied in the job (cart test 2026-12-29). Amazon also lists a version with a 20 ft cable and adapters at $189.00 (B0DHKJV968)."
+  },
+  {
+   "product": "Renogy 100W 12V N-Type Suitcase Kit with Voyager 20A",
+   "label": "Store price",
+   "value": "$229.99, in stock",
+   "source": "https://www.renogy.com/products/200w-12v-n-type-portable-solar-panel-suitcase-kit-with-20a-pwm-controller-copy",
+   "source_title": "Renogy US: 100W 12V N-Type Suitcase Kit with 20A PWM Controller",
+   "read": "2026-12-30",
+   "note": "Read with the store tool. $3.04 per watt reaching the battery (229.99 / 75.6). Amazon also showed $229.99 (B0GRVY1Y39)."
+  },
+  {
+   "product": "Rich Solar MEGA 100 Briefcase Charging Kit",
+   "label": "Store price",
+   "value": "$249.99, in stock",
+   "source": "https://richsolar.com/products/mega-100-portable-briefcase-charging-kit-100-watt-12-volt-portable-solar-panel-kit",
+   "source_title": "Rich Solar: MEGA 100 Portable Briefcase Charging Kit",
+   "read": "2026-12-30",
+   "note": "$3.31 per watt reaching the battery (249.99 / 75.5). Rich Solar's $199.99 MEGA 100 Briefcase is the panel without a controller."
+  },
+  {
+   "product": "ACOPOWER 100W Foldable Suitcase with ProteusX 20A",
+   "label": "Weight",
+   "value": "33.1 lb",
+   "source": "https://www.asolarmove.com/100-watt-foldable-solar-panel.html",
+   "source_title": "A Solar Move: Acopower 100 Watt Foldable Solar Panel",
+   "read": "2026-12-30",
+   "note": "Third-party page. A Camping World listing seen only in search results gives 26 lb, so confirm against the maker's PDF before printing."
+  },
+  {
+   "product": "Renogy 100W 12V N-Type Suitcase Kit with Voyager 20A",
+   "label": "Weight",
+   "value": "17.42 lb",
+   "source": "https://outboundpower.com/products/renogy-100-200w-12v-n-type-portable-solar-panel-suitcase-kit-with-20a-pwm-controller",
+   "source_title": "Outbound Power: Renogy 100/200W N-Type Suitcase Kit with 20A PWM Controller",
+   "read": "2026-12-30",
+   "note": "15.68 lb lighter than the ACOPOWER's listed 33.1 lb. This is the clearest thing the higher price buys."
+  },
+  {
+   "product": "Rich Solar MEGA 100 Briefcase Charging Kit",
+   "label": "Weight, panel",
+   "value": "14.3 lb",
+   "source": "https://richsolar.com/products/mega-100-portable-briefcase-charging-kit-100-watt-12-volt-portable-solar-panel-kit",
+   "source_title": "Rich Solar: MEGA 100 Portable Briefcase Charging Kit",
+   "read": "2026-12-30",
+   "note": "Rich Solar labels this 'Solar Panel Weight'; the controller, bag and cable may not be included."
+  },
+  {
+   "product": "DOKIO 110W Portable Folding Kit",
+   "label": "Measured output against its 110 W rating",
+   "value": "about 55 W in direct sun, swinging between 50 and 60 W",
+   "source": "https://solarplace.io/dokio-110w-18v-portable-kit-review-outdoor-gear-lab/",
+   "source_title": "Solar Place: Dokio 110W 18V Portable Kit Review (Outdoor Gear Lab)",
+   "read": "2026-12-30",
+   "note": "57.6 Wh into a 240 Wh power station on a hot, sunny Colorado day; dated July 15, 2024. This is a repost of the OutdoorGearLab review; the GearLab address now shows an index page. The test charged a power station, so do not compare it directly with the 12 V battery figures above."
+  },
+  {
+   "product": "Renogy 100W Foldable (not the suitcase kit)",
+   "label": "GearLab's result for a 100 W folding panel",
+   "value": "49.7 W average in direct sun, about 70 W at peak",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-camping/renogy-100w-foldable",
+   "source_title": "GearLab (Sam Schild): Renogy 100W Foldable review",
+   "read": "2026-12-30",
+   "note": "Dated October 19, 2023, at 5,000 ft, into a 240 Wh power station. Different product; it shows 100 W-class folding panels averaging about half their rating in GearLab's test."
+  },
+  {
+   "product": "Renogy 100W N-Type Lightweight Suitcase (no controller)",
+   "label": "Under-$200 near miss",
+   "value": "$144.99 but sold out at Renogy; 5.4 A, about 73 W at 13.5 V",
+   "source": "https://offgridpowerdepot.com/products/renogy-n-type-portable-lightweight-solar-suitcase/",
+   "source_title": "Off Grid Power Depot: 100W N-Type Portable Solar Suitcase",
+   "read": "2026-12-30",
+   "note": "8.86 lb. No controller or adapter cables included, so it fails the question as sold. Renogy's store showed the 100W variant unavailable at $144.99 on 2026-12-30. Our arithmetic: 5.4 x 13.5 = 72.9 W."
+  }
+ ],
+ "unsourced": [
+  "ACOPOWER's own printed working current and weight for this kit. The maker's PDF downloaded but could not be read here, and the product page returned HTTP 429. Search results repeat 2 x 2.81 A and 33.1 lb.",
+  "Any named reviewer's measured output for the ACOPOWER 100W ProteusX kit. Search results mention an owner seeing no more than 80 W at midday, but the Amazon and Woot review pages were blocked.",
+  "Any measured output for the current Renogy N-Type suitcase kit. An AirForums test of the older Eclipse suitcase with a Voyager controller (6.0 A average, per search results) returned HTTP 403.",
+  "VindHav's $199.99 price, stock and exact Renogy version, which ChatGPT made its top pick. The page returned HTTP 403 and the store tool could not reach it. On Amazon, a Renogy 100 W mono suitcase with 20A Voyager was $278.50 (B0HJRQTY83).",
+  "Whether the cited Renogy US kit page says anything about real output or PWM loss. HTTP 429 on every try, and the store tool returned an empty description.",
+  "DOKIO 110W working voltage and current, and today's Walmart price. Walmart showed a robot check, and the reseller page opened (siennasolar.com) lists only 110 W, 18 V and an unclear 6.1 A field.",
+  "An ECO-WORTHY 100 W suitcase with a controller. A search of the ECO-WORTHY US store for 'suitcase' returned only home-storage bundles."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 155,
+  "cost_usd_list": 4.116283999999999
+ }
+}
