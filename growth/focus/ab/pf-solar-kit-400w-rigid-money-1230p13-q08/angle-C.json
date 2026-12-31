@@ -1,0 +1,282 @@
+{
+ "angle": "C",
+ "gap": "No result ChatGPT got that I could open states which power stations accept one 400 W-class rigid panel by both volts and amps: a single panel (Voc about 38-39 V) fits a 60 V input, is over 28-30 V inputs, two in series break 60 V, and at about 13-14 A short-circuit it is over the 13 A limit in EcoFlow's DELTA 3 Max manual but inside the 15 A limit of the DELTA 3, DELTA 3 Classic and DELTA 3 Plus.",
+ "standout": 2,
+ "standout_why": "Of ChatGPT's nine results I could read only A1 SolarStore's Arizona page. It lists price and Voc per panel, but no Isc, no power station pairing and no series/parallel limit. SanTan (3 results) and Home Depot returned 403, and Renogy (product page) and Power Fit Shop returned 429. The Renogy collection page and A1's Phoenix page were not tried. What those pages lack is therefore not confirmed. ChatGPT's own answer said it had not confirmed compatibility and asked which station the shopper owns. Outside ChatGPT's results, stationarena.com already has a voltage-only fit list for the Renogy 400W (48 stations fit, 8 are over the limit). It gives no current limits and lists the DELTA 3 Max as working, while EcoFlow's manual asks for total Isc within 13 A and that panel is 13.06 A. The amp column and the 'second panel' rule are the new parts. Scored 2, not 3, because most cited pages could not be read and the JJNSOLAR store page with its spec table could not be opened.",
+ "decides": "It supports the JJNSOLAR 425W as the pick for a shopper with one portable power station. One panel is all a single 60 V, 13-20 A input can take within its limits, and JJNSOLAR sells one for $349, while Renogy's smallest pack is two for $659.99 and BougeRV's single is $499.99. The pair prices ($650 JJNSOLAR, $659.99 Renogy) only pay off with two solar ports (DELTA 3 Plus: one panel per port), a high-voltage input, or a separate charge controller. It also weakens ChatGPT's 'best price per watt' pick: A1's $145.20 Sunpro 440W has a 10-panel minimum. Before ranking the JJNSOLAR 450W for power stations, open its spec table, because search extracts put its Isc above 15 A (see unsourced).",
+ "candidates": [
+  "JJNSOLAR 425W N-Type Bifacial",
+  "JJNSOLAR 450W N-Type Bifacial",
+  "Renogy 400W N-Type Bifacial (RSP400DCT-108x2)",
+  "BougeRV 400W N-Type Rigid Bifacial 16BB",
+  "Sunpro Power 440W SPDG440-N108M10 (A1 SolarStore, 10-panel minimum)",
+  "Q CELLS 410W Q.PEAK DUO HQC-410-QPD-BKML-G10.C+ (A1 SolarStore, 10-panel minimum)"
+ ],
+ "findings": [
+  {
+   "product": "JJNSOLAR 425W N-Type Bifacial",
+   "label": "Store price by pack",
+   "value": "$349 for 1, $650 for 2, $960 for 3, $1,280 for 4; all in stock",
+   "source": "https://jjnsolar.com/products/400w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "425W N-Type Bifacial Solar Panels",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py product. $0.82/W for one, $0.76/W as a pair. The 3- and 4-panel prices differ from our record ($849 and $1,124, seen 2026-12-23). Shipping not read."
+  },
+  {
+   "product": "JJNSOLAR 425W N-Type Bifacial",
+   "label": "Voltage and current (third-party page)",
+   "value": "38 V maximum voltage, 31.05 V output voltage, 13.78 A",
+   "source": "https://ecogardenhouse.com/jjn-425w-bifacial-solar-panel-review/",
+   "source_title": "JJN 425W Bifacial Solar Panel Review 2026",
+   "read": "2026-12-30",
+   "note": "Listing figures repeated by a review site, not measured. The page calls 13.78 A 'amperage capacity' and does not say whether it is Isc or Imp. Confirm on JJNSOLAR's own spec table before printing."
+  },
+  {
+   "product": "JJNSOLAR 425W N-Type Bifacial",
+   "label": "Size, weight and system voltages",
+   "value": "67.8 x 44.7 x 1.2 in, 51.6 lb; suits 12 V, 24 V and 48 V systems 'when paired with correctly rated equipment'",
+   "source": "https://ecogardenhouse.com/jjn-425w-bifacial-solar-panel-review/",
+   "source_title": "JJN 425W Bifacial Solar Panel Review 2026",
+   "read": "2026-12-30",
+   "note": "Same page: the panel is sold alone, so controller, wiring and mounting must be matched to it."
+  },
+  {
+   "product": "JJNSOLAR 450W N-Type Bifacial",
+   "label": "Store price by pack",
+   "value": "$699 for 2, $1,340 for 4 (in stock); 6- and 8-packs out of stock; no single-panel option",
+   "source": "https://jjnsolar.com/products/425w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "450W N-Type Bifacial Solar Panels UL Certified",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py product. $0.78/W as a pair. The page text says UL 61730 certified."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial",
+   "label": "Store price by pack",
+   "value": "$659.99 for 2 (smallest pack), $1,293.99 for 4, $1,880.99 for 6; in stock",
+   "source": "https://www.renogy.com/products/400w-n-type-bifacial-solar-panel",
+   "source_title": "400W N-Type Bifacial Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py product. $0.82/W. The 10-pack and the mounting bracket are out of stock."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial",
+   "label": "Voc, Isc and fuse",
+   "value": "39.42 V open-circuit, 13.06 A short-circuit, 25 A maximum series fuse",
+   "source": "https://crimp.studio/component/solar-renogy-400-bifacial/",
+   "source_title": "Renogy 400W Bifacial wiring diagram, cable & fuse size",
+   "read": "2026-12-30",
+   "note": "The page attributes the 25 A fuse to the datasheet. Renogy's own datasheet PDF downloaded but its text could not be read here, so confirm there: https://uk.renogy.com/cdn/shop/files/RSP400DCT-108x2-Datasheet.pdf"
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial",
+   "label": "Operating voltage, current, plug and weight",
+   "value": "34 V Vmp, 11.76 A Imp, MC4, 45.42 lb",
+   "source": "https://stationarena.com/solar-panels/renogy-400w-n-type-bifacial-rsp400dct",
+   "source_title": "Renogy 400W N-Type Bifacial Solar Panel (RSP400DCT-108)",
+   "read": "2026-12-30",
+   "note": "Third-party page. It shows the panel sold out at Renogy; the store showed the 2-pack in stock on 2026-12-30."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial",
+   "label": "Stations one panel is over the voltage limit for",
+   "value": "Anker SOLIX C200 DC and C300 (28 V), BLUETTI Elite 10 Mini and Elite 30 V2 (28 V), EcoFlow RIVER 2 and RIVER 3 (30 V), DJI Power 1000 and Power 2000 (30 V)",
+   "source": "https://stationarena.com/solar-panels/renogy-400w-n-type-bifacial-rsp400dct",
+   "source_title": "Renogy 400W N-Type Bifacial Solar Panel (RSP400DCT-108)",
+   "read": "2026-12-30",
+   "note": "Third-party list. I confirmed only the RIVER 3 against the maker's manual. By voltage the same applies to any 37-39 V panel. The page gives no current limits."
+  },
+  {
+   "product": "BougeRV 400W N-Type Rigid Bifacial 16BB",
+   "label": "Store price",
+   "value": "$499.99 for 1, $999.99 for 2; in stock",
+   "source": "https://www.bougerv.com/products/bougerv-400-watt-16bb-mono-solar-panel",
+   "source_title": "BougeRV 400 Watt N-Type Rigid Bifacial 16BB Mono Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read with storecheck.py product. $1.25/W, sold singly."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max",
+   "label": "Solar input limit in the maker's manual",
+   "value": "One solar port, 11-60 V, 13 A, 500 W max; total Voc within 60 V and total Isc within 13 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max User Manual",
+   "read": "2026-12-30",
+   "note": "The manual gives these limits to avoid product damage. Renogy's 13.06 A Isc is just over 13 A. JJNSOLAR's 13.78 A is also over if that figure is Isc. Voltage fits. Say 'over the manual's limit', not 'will damage it'."
+  },
+  {
+   "product": "EcoFlow DELTA 3",
+   "label": "Solar input limit in the maker's manual",
+   "value": "11-60 V, 15 A, 500 W max; total Voc within 60 V and total Isc within 15 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 User Manual",
+   "read": "2026-12-30",
+   "note": "One Renogy 400W (39.42 V, 13.06 A) is inside every limit. Two in series are 78.8 V; two in parallel are 26.1 A. Both are over."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Classic",
+   "label": "Solar input limit in the maker's manual",
+   "value": "11-60 V, 15 A, 500 W max; total Voc within 60 V and total Isc within 15 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-classic?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Classic User Manual",
+   "read": "2026-12-30",
+   "note": "Same result as the DELTA 3: one panel, not two."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "Solar input limit in the maker's manual",
+   "value": "11-60 V, 15 A, 500 W max per port, 1,000 W total; total Voc within 60 V and total Isc within 15 A",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-plus?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Plus User Manual",
+   "read": "2026-12-30",
+   "note": "Two solar ports, so a 2-pack fits with one panel on each port. This is the clearest case where the pair price makes sense."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Plus",
+   "label": "Maker on third-party panels and wiring",
+   "value": "DELTA Series stations 'support various solar panels from third-party manufacturers'; suggested setup is two 400 W panels, one per port",
+   "source": "https://www.ecoflow.com/ca/blog/ecoflow-delta-3-plus-faq",
+   "source_title": "EcoFlow DELTA 3 Plus FAQ: Everything You Need to Know",
+   "read": "2026-12-30",
+   "note": "EcoFlow's Canadian blog. The suggested setup is for its own 400W portable panels. It also says parallel wiring of its 220W panels would exceed the port's maximum amperage."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Max Plus",
+   "label": "Solar input limit in the maker's manual",
+   "value": "11-60 V, 18 A max; total Voc within 60 V and total Isc within 18 A; two XT60i inputs",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-max-plus?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Max Plus User Manual",
+   "read": "2026-12-30",
+   "note": "One panel fits. The manual does not list separate limits for each port, so do not claim one panel per port here."
+  },
+  {
+   "product": "EcoFlow DELTA 3 Ultra",
+   "label": "Solar input limit in the maker's manual",
+   "value": "11-60 V, 18 A max, 800 W",
+   "source": "https://manuals.ecoflow.com/us/product/delta-3-ultra?lang=en_US",
+   "source_title": "EcoFlow DELTA 3 Ultra User Manual",
+   "read": "2026-12-30",
+   "note": "One panel fits. Two in series (78.8 V) or in parallel (26.1 A) exceed the input."
+  },
+  {
+   "product": "EcoFlow RIVER 3",
+   "label": "Excluded by the maker's manual",
+   "value": "11-30 V, 8 A, 110 W max; panel output voltage must be under 30 V",
+   "source": "https://manuals.ecoflow.com/us/product/river-3?lang=en_US",
+   "source_title": "EcoFlow RIVER 3 User Manual",
+   "read": "2026-12-30",
+   "note": "Every candidate here with a sourced voltage is 38-45 V open-circuit, so do not connect one."
+  },
+  {
+   "product": "EcoFlow RIVER 3 Plus",
+   "label": "Fits by voltage, wastes the panel",
+   "value": "11-55 V, 13 A, 220 W max; panel output voltage must be under 55 V",
+   "source": "https://manuals.ecoflow.com/us/product/river-3-plus?lang=en_US",
+   "source_title": "EcoFlow RIVER 3 Plus User Manual",
+   "read": "2026-12-30",
+   "note": "The station takes at most 220 W, about half of a 400-425 W panel. The manual does not say whether 13 A refers to Isc."
+  },
+  {
+   "product": "BLUETTI AC180",
+   "label": "Solar input limit in the maker's manual",
+   "value": "12-60 V open-circuit, 10 A max, 500 W max; over 60 V can damage the unit and is not covered by the warranty",
+   "source": "https://www.manualslib.com/manual/3270655/Bluetti-Ac180.html",
+   "source_title": "Bluetti AC180 - Portable Power Station Manual",
+   "read": "2026-12-30",
+   "note": "ManualsLib copy of the manual. One panel fits by voltage, but its rated current is over 10 A. Our estimate: 10 A x 34 V (Renogy's Vmp) is about 340 W at most from a 400 W panel."
+  },
+  {
+   "product": "BLUETTI Elite 100 V2",
+   "label": "Solar input limit",
+   "value": "12-60 V, 20 A max, 1,000 W, single XT input",
+   "source": "https://www.notebookcheck.net/good-power-station-or-just-green-marketing-bio-based-bluetti-elite-100-v2-with-1-kwh-reviewed.1198030.0.html",
+   "source_title": "Notebookcheck: Bluetti Elite 100 V2 with 1 kWh reviewed",
+   "read": "2026-12-30",
+   "note": "Notebookcheck's spec table, not a measurement. One panel fits. Two Renogy panels exceed it in series (78.8 V) and in parallel (26.1 A)."
+  },
+  {
+   "product": "Anker SOLIX C1000 Gen 2",
+   "label": "Solar input limit on the maker's page",
+   "value": "11-28 V at 8.2 A; 29-60 V at 14.5 A; 600 W max",
+   "source": "https://www.ankersolix.com/c1000-gen2",
+   "source_title": "Anker SOLIX C1000 Gen 2",
+   "read": "2026-12-30",
+   "note": "One panel falls in the 29-60 V range. The page does not say whether third-party panels are supported."
+  },
+  {
+   "product": "general",
+   "label": "Two panels on one 60 V port",
+   "value": "78.8 V in series, 26.1 A in parallel (two Renogy 400W)",
+   "source": "https://crimp.studio/component/solar-renogy-400-bifacial/",
+   "source_title": "Renogy 400W Bifacial wiring diagram, cable & fuse size",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 2 x 39.42 V and 2 x 13.06 A. Series is over 60 V, and parallel is over the 10-20 A limits listed here."
+  },
+  {
+   "product": "general",
+   "label": "Cold-weather margin for one panel",
+   "value": "Table factor runs from 1.02 at 24°C to 1.25 at -40°C, so a 39.42 V panel stays at or below about 49.3 V",
+   "source": "https://iaeimagazine.org/2009/january2009/pv-math/",
+   "source_title": "PV Math, IAEI Magazine",
+   "read": "2026-12-30",
+   "note": "Our arithmetic: 39.42 x 1.25 = 49.3 V, under 60 V. The article covers the 2008 NEC table and says to use the panel maker's own coefficient where available."
+  },
+  {
+   "product": "general",
+   "label": "EcoFlow support on panels over the amp limit",
+   "value": "Support first said the port limits input to 15 A, then said an oversized setup could damage the device, and ended by strongly recommending use only within the product specifications",
+   "source": "https://windinmyface.com/blog/2024/20241222_1000-SolarPower-Ecoflow-Overpaneling.html",
+   "source_title": "diglloyd WindInMyFace.com: Solar Power Overpaneling: Ecoflow",
+   "read": "2026-12-30",
+   "note": "Emails from December 2024 quoted by diglloyd; the station model is not named. The author argues that voltage is the real risk. This is why the 13 A finding should be worded as the manual's limit."
+  },
+  {
+   "product": "Sunpro Power 440W SPDG440-N108M10",
+   "label": "Price and minimum order",
+   "value": "$145.20 a panel, minimum order 10 panels, 38.53 V open-circuit, limited stock",
+   "source": "https://a1solarstore.com/sunpro-power-440w-solar-panel-108-cell-topcon-bifacial-all-black-spdg440-n108m10-clearance.html",
+   "source_title": "Sunpro Power 440W Solar Panel 108 Cell TOPCon Bifacial All-Black (clearance)",
+   "read": "2026-12-30",
+   "note": "ChatGPT called this the best price per watt. Ten panels come to $1,452 before tax. Isc is not on the page."
+  },
+  {
+   "product": "Q CELLS 410W HQC-410-QPD-BKML-G10.C+",
+   "label": "Price and minimum order",
+   "value": "$340.87 a panel, minimum order 10 panels, 45.37 V open-circuit, 48.5 lb",
+   "source": "https://a1solarstore.com/q-cells-410w-solar-panel-132-cell-q.antum-q.peak-duo-hqc-410-qpd-bkml-g10.c-domestic-content.html",
+   "source_title": "Q CELLS 410W Solar Panel 132 Cell Q.ANTUM Q.PEAK DUO HQC-410-QPD-BKML-G10.C+",
+   "read": "2026-12-30",
+   "note": "Not a one-panel buy at this store."
+  },
+  {
+   "product": "Alexus Solar 400W ALEX-400-B-54-S",
+   "label": "A1 SolarStore clearance listing",
+   "value": "Out of stock; 37.21 V open-circuit",
+   "source": "https://a1solarstore.com/alexus-solar-400w-solar-panel-108-cell-perc-all-black-alex-400-b-54-s-clearance.html",
+   "source_title": "Alexus Solar 400W Solar Panel 108 Cell PERC All-Black (clearance)",
+   "read": "2026-12-30",
+   "note": "This is A1's listing, not the $145 SanTan listing ChatGPT showed; SanTan's site returned 403."
+  }
+ ],
+ "unsourced": [
+  "JJNSOLAR 425W on the maker's page: every WebFetch request to jjnsolar.com returned 429. Search extracts of the store page showed Voc 38.59 V, Isc 13.81 A, Vmp 32.15 V, Imp 13.22 A, a 30 A fuse, and an FAQ giving 37 V. Open the page before printing any of these.",
+  "JJNSOLAR 450W electrical specs: search extracts of its store page showed Voc 35.77 V and Isc 15.83 A. If confirmed, the 450W is over the 15 A limit on the DELTA 3, DELTA 3 Classic and DELTA 3 Plus, where the 425W fits. That would favor the 425W for power stations, so check it first.",
+  "A DIY Solar Forum thread (403) appears in search extracts with a JJN 425W label reading Isc 17.55 A. I could not read it to tell whether it is another version or a bifacial rating.",
+  "BougeRV 400W 16BB electrical specs: the store page returned 429. Search extracts showed Voc 39.7 V, Isc 13.5 A, Vmp 33.16 V and Imp 12.36 A.",
+  "Renogy's own 400W datasheet: the PDF downloaded, but text extraction was not permitted in this job. The Voc temperature coefficient is also unsettled: crimp.studio gives both -0.3%/°C and -0.26%/°C.",
+  "Q CELLS 410W short-circuit current: a search extract showed 11.20 A, which would fit a 13 A input, but the page it came from returned 403.",
+  "BLUETTI Elite 30 V2 28 V limit in BLUETTI's own manual: seen only in search extracts and on stationarena.com.",
+  "Jackery Explorer 1000 v2 solar limits: Jackery's product page returned 429 and the manual PDF was unreadable. Search extracts showed 16-60 V, 10.5 A per port, 400 W total.",
+  "BLUETTI Elite 200 V2, EcoFlow RIVER 2 Pro, DELTA 2, DELTA 2 Max and DELTA Pro 3 limits from the maker's manual: the EcoFlow US manual addresses I tried returned 404, and I did not find a readable BLUETTI manual.",
+  "SanTan Solar prices, minimum order and shipping for the Alexus 400W and JA Solar 455W: the site returned 403.",
+  "Amazon prices for the JJN and Renogy panels: amzcheck.py reported it was blocked.",
+  "Shipping cost for one JJNSOLAR, Renogy or BougeRV panel: not read.",
+  "Any statement by JJNSOLAR, Renogy or BougeRV naming a power station these 400 W-class panels work with: their product pages could not be opened."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 155,
+  "cost_usd_list": 4.446155300000002
+ }
+}

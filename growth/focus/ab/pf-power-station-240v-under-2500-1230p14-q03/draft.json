@@ -1,0 +1,197 @@
+{
+ "status": "ok",
+ "reason": "Not a skip. Limits on this page: (1) The L6000, Pecron, Jackery and EcoFlow DELTA Pro Ultra product pages returned HTTP 429. L6000, Pecron and Jackery prices and stock come from the store check tool, so any notice shown only on the web page was not read. (2) The NEEA dryer report PDFs could not be read, so NEEA's 915 kWh over 311 loads is credited to WattRunway, which quotes it. (3) The PlugPenny heat pump median was cross-checked against ENERGY STAR's own dataset (27 models, median CEF 9.75). (4) The product records in the repository could not be read. Check that the OSCAL record prints as sold out, as its store showed today. (5) The angle reports were cut off partway through D, so the E and F reports were not seen. (6) The arithmetic and the answer's length (282 characters) were worked by hand, not by script.",
+ "angle": "B",
+ "why_angle": "The rivals I opened give a dryer's kWh per load, and one (Power Bencher) gives about 1.5 loads for the Anker F3800 from an assumed 85%. None gives loads per charge for the 240 V stations under $2,500, checks them against measured output, or shows which cannot hold a 5,600 W heater.",
+ "slug": "electric-dryer-loads-240v-power-station-under-2500",
+ "must": [
+  "the Nature's Generator L6000",
+  "1.8 loads at most"
+ ],
+ "products": [],
+ "page": {
+  "title": "How Many Loads Can a Battery Power Station Run an Electric Clothes Dryer? (240V, Under $2,500)",
+  "h1": "How many loads can a battery power station run an electric clothes dryer for before it's empty?",
+  "desc": "Electric clothes dryer loads per charge for five 240V portable power stations under $2,500: kWh per load, battery capacity, and which can hold a 5,600 W heater.",
+  "answer": "<p class=\"lead\"><strong>Short answer.</strong> One full load, not two. An electric clothes dryer uses about 2.15 kWh per load, so a 240 volt, 6,000 watt portable power station with a 3,840 Wh battery capacity, the Nature's Generator L6000, is empty after 1.8 loads at most. With a heat pump dryer it is 4.4 at most.</p>",
+  "columns": [
+   [
+    "loads",
+    "Standard electric dryer loads per charge (2.15 kWh each)"
+   ],
+   [
+    "hploads",
+    "Heat pump dryer loads per charge (0.87 kWh each)"
+   ],
+   [
+    "carries",
+    "Can it hold a 5,600 W dryer heater?"
+   ],
+   [
+    "output",
+    "Continuous output at 240 V (maker)"
+   ],
+   [
+    "energy",
+    "Battery energy used for the math"
+   ],
+   [
+    "stock",
+    "Maker's store on Dec 30, 2026"
+   ]
+  ],
+  "rows": [
+   {
+    "slug": "natures-generator-l6000-expandable-power-station",
+    "model": "Nature's Generator L6000",
+    "cells": {
+     "loads": "1.8 at most",
+     "hploads": "4.4 at most",
+     "carries": "Yes by rating: 25 A, 6,000 W outlet",
+     "output": "6,000 W",
+     "energy": "3,840 Wh rated",
+     "stock": "Available"
+    }
+   },
+   {
+    "brand": "Pecron",
+    "model": "F5000LFP",
+    "url": "https://www.pecron.com/products/pecron-f5000lfp-portable-power-station",
+    "cells": {
+     "loads": "2.0",
+     "hploads": "4.9",
+     "carries": "Yes by rating",
+     "output": "7,200 W",
+     "energy": "4,301 Wh (5,120 Wh at the 84% The Solar Lab measured)",
+     "stock": "Unavailable; listing says pre-order, ships early to mid January",
+     "price": "$2,399 (maker, 2026-12-30)"
+    }
+   },
+   {
+    "slug": "oscal-powermax-6000-3600wh-240v",
+    "model": "OSCAL PowerMax 6000",
+    "cells": {
+     "loads": "1.7 at most",
+     "hploads": "4.1 at most",
+     "carries": "Only for 5 minutes, then 5,000 W",
+     "output": "6,000 W for 5 minutes, then 5,000 W",
+     "energy": "3,600 Wh rated",
+     "stock": "Sold out"
+    }
+   },
+   {
+    "slug": "bluetti-apex-300",
+    "model": "BLUETTI Apex 300",
+    "cells": {
+     "loads": "None: too few watts",
+     "hploads": "2.7",
+     "carries": "No",
+     "output": "3,840 W",
+     "energy": "2,390 Wh (StorageReview, measured)",
+     "stock": "Out of stock; pre-orders ship early February"
+    }
+   },
+   {
+    "brand": "Jackery",
+    "model": "HomePower 3600 Pro Max",
+    "url": "https://www.jackery.com/products/jackery-homepower-3600-pro-max",
+    "cells": {
+     "loads": "None: too few watts",
+     "hploads": "3.8",
+     "carries": "No",
+     "output": "4,000 W",
+     "energy": "3,333 Wh (3,584 Wh at the 93% The Solar Lab measured)",
+     "stock": "Sold out",
+     "price": "$2,099 (maker, 2026-12-30)"
+    }
+   }
+  ],
+  "after": "<h2>What the differences mean</h2><p>A full-size electric dryer sets the line at 240 V and roughly 6,000 W. GE rates its electric dryers at 5,000 to 5,600 W and 24 to 25 A at 240 V, so a 120 V station cannot run one, and a smaller 240 V station cannot hold the heater on. Under $2,500, the L6000 is the only station in this table that is rated for that load and showed as available at its maker's store on December 30, 2026.</p><ul><li><strong>Energy per load: 2.15 kWh.</strong> ENERGY STAR's test load is 8.45 lb and its minimum for a full-size electric dryer is 3.93 lb per kWh. 8.45 / 3.93 = 2.15.</li><li><strong>L6000: 1.8 loads at most.</strong> 3,840 Wh / 2,150 Wh = 1.8. That uses the full label with nothing taken off for losses, so expect less.</li><li><strong>Pecron F5000LFP: 2.0 loads.</strong> 5,120 Wh x 0.84 = 4,301 Wh, and 4,301 / 2,150 = 2.0. It wins on loads per charge, so it is the one to wait for if you need two and can wait for stock.</li><li><strong>Heat pump dryer: 0.87 kWh per load.</strong> That is PlugPenny's median for 27 ENERGY STAR certified full-size models. 3,840 / 870 = 4.4 loads at most on the L6000.</li></ul><p>Figures marked \"at most\" come from the battery label. The others use energy measured by the reviewer named in the table. Dealectric does not test units.</p><table><thead><tr><th>Your laundry</th><th>What fits</th></tr></thead><tbody><tr><td>One full-size load in an outage</td><td>L6000, {after:natures-generator-l6000-expandable-power-station} through our link. {buy:natures-generator-l6000-expandable-power-station}</td></tr><tr><td>Two loads on one charge, and you can wait</td><td>Pecron F5000LFP, $2,399 at Pecron on 2026-12-30, unavailable that day</td></tr><tr><td>Two or three loads in a row</td><td>L6000 with a Power Pod, 7,680 Wh: 3.6 loads at most. It is over $2,500, at {after:natures-generator-l6000-power-pod} through our link. {buy:natures-generator-l6000-power-pod}</td></tr><tr><td>Regular laundry on battery or solar</td><td>A heat pump dryer, which uses about 60% less energy per load (0.87 against 2.15 kWh)</td></tr></tbody></table><h2>Why it is one load in practice</h2><p>At its full 6,000 W, the L6000 would be empty in 38 minutes at best: 3,840 Wh / 6,000 W x 60 = 38. A dryer gets further than that because its heater switches off and on. ENERGY STAR's vented electric models average a 67-minute test cycle, so 2.15 kWh works out to about 1,900 W on average.</p><p>The closest real-world check is the original Anker SOLIX F3800, which has the same 3,840 Wh and 6,000 W ratings. The Solar Lab ran it for 37 minutes at 5,100 W, or 3,145 Wh. StorageReview got 2,980 Wh from it. Divided by 2,150 Wh, that is 1.5 and 1.4 loads. If the L6000 delivers a similar share of its battery, it finishes one load and stops partway through the second.</p><p>Bigger or wetter loads use more. This is how the count moves:</p><table><thead><tr><th>Energy per load</th><th>Where the figure comes from</th><th>L6000, full label</th><th>Same-size battery at StorageReview's 2,980 Wh</th></tr></thead><tbody><tr><td>2.15 kWh</td><td>ENERGY STAR test load and minimum efficiency</td><td>1.8</td><td>1.4</td></tr><tr><td>2.26 kWh</td><td>23 metered Northeast homes: 993 kWh / 439 loads a year (NEEP)</td><td>1.7</td><td>1.3</td></tr><tr><td>2.9 kWh</td><td>NEEA figures quoted by WattRunway: 915 kWh / 311 loads</td><td>1.3</td><td>1.0</td></tr></tbody></table><p>At 2.9 kWh a load, one load takes nearly the whole charge. Start with a full battery and keep other appliances off it.</p><h2>Check these before you plug a dryer in</h2><ul><li><strong>Amps.</strong> The L6000's 240 V outlet is limited to 25 A and 6,000 W. GE lists 24 A for most of its electric dryers and 25 A for its 7.8 cu ft top-loader and its 8.1 and 8.3 cu ft front-loaders, which leaves little or no room. Read the rating plate on yours.</li><li><strong>Plug.</strong> The L6000 has a locking L14-30R outlet. GE dryers use a 3- or 4-prong dryer receptacle, so you need a matching 30 A adapter.</li><li><strong>The maker's advice.</strong> Nature's Generator's December sale page points dryer owners to its larger Powerhouse Gen 2 and MyGrid 10K Gen 2, and does not name the L6000 for dryers. The L6000's ratings cover a 5,600 W, 24 A dryer, but ask the maker about your model before buying it for this job.</li></ul><h2>Not recommended for a full-size dryer</h2><p><strong>OSCAL PowerMax 6000.</strong> OSCAL's spec note says it runs at 6,000 W for 5 minutes, then drops to a constant 5,000 W. That is below the 5,600 W rating on most GE electric dryers. It suits a dryer rated at 5,000 W or less.</p><p><strong>BLUETTI Apex 300 and Jackery HomePower 3600 Pro Max.</strong> Both supply 240 V, but at 3,840 W and 4,000 W they are too small for a 5,000 to 5,600 W dryer. BLUETTI also lists 7,680 W of Lifting Power. That is not its continuous rating, so the table uses 3,840 W. Either can suit a heat pump dryer if the dryer's rating plate is within those limits.</p><p><strong>Left out.</strong> The OUPES Guardian 6000 V2 (4,608 Wh, 6,000 W) would manage 2.1 loads at most, but it cost $2,699 at OUPES on 2026-12-30, $199 over the line. Anker's F3800 Plus showed as sold out with no price that day.</p>",
+  "sources": [
+   [
+    "ENERGY STAR dryer criteria: 8.45 lb test load, 3.93 lb per kWh minimum for full-size electric dryers",
+    "https://www.energystar.gov/products/clothes_dryers/key_product_criteria"
+   ],
+   [
+    "GE electric dryer ratings: 5,000 to 5,600 W, 24 to 25 A at 240 V",
+    "https://products.geappliances.com/appliance/gea-support-search-content?contentId=34592"
+   ],
+   [
+    "GE dryer circuit and 3- or 4-prong receptacle",
+    "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21726"
+   ],
+   [
+    "ENERGY STAR certified dryer data: 67-minute average test cycle for vented electric models",
+    "https://data.energystar.gov/resource/t9u7-4d2j.json?$select=product_type,count(*),avg(combined_energy_factor_cef),min(combined_energy_factor_cef),max(combined_energy_factor_cef),avg(estimated_energy_test_cycle_time_min)&$group=product_type"
+   ],
+   [
+    "Heat pump dryer median of 0.87 kWh per load, 27 certified models (PlugPenny)",
+    "https://plugpenny.com/appliance-costs/clothes-dryer-running-cost/"
+   ],
+   [
+    "Metered homes: 993 kWh and 439 loads a year (NEEP)",
+    "https://neep.org/blog/new-study-unearths-energy-baseline-clothes-dryers-northeast"
+   ],
+   [
+    "NEEA figures of 915 kWh across 311 loads, quoted by WattRunway",
+    "https://wattrunway.com/appliances/electric-dryer-wattage/"
+   ],
+   [
+    "L6000 battery and output ratings",
+    "https://naturesgenerator.com/pages/help-center/lithium-6000"
+   ],
+   [
+    "L6000 240 V outlet limit of 25 A and 6,000 W, and Power Pod capacity",
+    "https://naturesgenerator.com/pages/manuals/natures-generator-lithium-6000"
+   ],
+   [
+    "Nature's Generator's advice on 240 V appliances and dryers",
+    "https://naturesgenerator.com/pages/power-through-the-holidays-sale"
+   ],
+   [
+    "Anker F3800 run of 37 minutes at 5,100 W (The Solar Lab)",
+    "https://www.thesolarlab.com/review/testing-the-anker-f3800"
+   ],
+   [
+    "Anker F3800 delivered 2,980 Wh (StorageReview)",
+    "https://www.storagereview.com/review/anker-solix-f3800-do-we-really-need-gas-generators"
+   ],
+   [
+    "Pecron F5000LFP 84% efficiency and 7,200 W output (The Solar Lab)",
+    "https://www.thesolarlab.com/review/pecron-f5000lfp"
+   ],
+   [
+    "OSCAL PowerMax 6000 drop to 5,000 W after 5 minutes",
+    "https://www.oscal.hk/powermax6000"
+   ],
+   [
+    "BLUETTI Apex 300: 3,840 W output, 7,680 W Lifting Power, preorders ship early February",
+    "https://www.bluettipower.com/products/apex-300-home-battery-backup"
+   ],
+   [
+    "BLUETTI Apex 300 delivered 2.39 kWh, 86% of its 2,764.8 Wh rating (StorageReview)",
+    "https://www.storagereview.com/review/bluetti-apex-300-review"
+   ],
+   [
+    "Jackery HomePower 3600 Pro Max 3,584 Wh, 4,000 W and 93% efficiency (The Solar Lab)",
+    "https://www.thesolarlab.com/review/jackery-homepower-3600-pro-max"
+   ],
+   [
+    "OUPES Guardian 6000 V2 price and 240 V 6,000 W output",
+    "https://www.oupes.com/products/oupes-guardian-6000-v2-portable-power-station"
+   ],
+   [
+    "Anker SOLIX F3800 Plus shown as Sold Out with no price",
+    "https://www.ankersolix.com/products/f3800-plus"
+   ]
+  ]
+ },
+ "new_page": true,
+ "searched_as": [
+  "electric clothes dryer kWh per load heat pump dryer energy use 240 volts watts energy star",
+  "portable power station 240V 7200W battery capacity inverter efficiency EcoFlow Delta Pro Ultra dryer"
+ ],
+ "query": "How many loads can a battery power station run an electric clothes dryer for before it's empty?",
+ "verified_changes": 3,
+ "verified_removed": 0
+}

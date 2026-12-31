@@ -1,0 +1,191 @@
+{
+ "angle": "E",
+ "gap": "None of the results ChatGPT got that I could open states a named lab-based rating beside the maker's watts: in the NREL SAM copy of the California Energy Commission module list, the Alexus 400 W panel is 370 W at PTC (92.5%), LONGi's 400 W bifacials 373 to 374 W, JA Solar's 440 W 417.5 W and Sunpro's 440 W 418.3 W (95.1%), while the JJNSOLAR panels and Renogy's 400 W N-type bifacial have no entry I could find.",
+ "standout": 2,
+ "standout_why": "Read on 2026-12-30: A1 SolarStore's Arizona page (one of ChatGPT's cited pages, read in two parts) and its Sunpro 440 W and JA 440 W product pages (first 100,000 characters of each). They give rated watts, Voc and price; the text I read shows no PTC figure and no named test. SanTan's cited pages returned 403, Renogy's product page returned 429, and I did not open the cited Home Depot page or the uncited Power Fit Shop page, so those are not cleared. Two 'best 400 W' pages from my own searches (triedtestedreviewed.com, ecogardenhouse.com) name no tester and give no measured watts. Scored 2, not 3: PTC is calculated from lab data rather than an outdoor test, and it cannot rank JJNSOLAR against Renogy because neither exact panel has a figure.",
+ "decides": "It supports wholesale panels on value and limits what can be said for the ones we link. At A1's prices the Sunpro 440 W costs about $0.35 per PTC watt and the JA 440 W about $0.41, but A1 sets a 10-panel minimum on both, about $1,452 and $1,731 before any extras. ChatGPT showed the Sunpro at $145.20 without mentioning that. A shopper who wants one or two panels cannot buy at those prices from A1. JJNSOLAR sells the 425 W singly and Renogy sells its 400 W from a 2-pack, so either can win the one-or-two-panel segment on price per rated watt, with the page saying plainly that no independent output figure was found for the exact panel. The nearest named test for JJNSOLAR is OutdoorGearLab's 182 W from the 200 W rigid bifacial, a different panel. It should not be scaled up to the 425 W.",
+ "candidates": [
+  "JJNSOLAR 425W N-Type Bifacial",
+  "JJNSOLAR 450W N-Type Bifacial",
+  "Renogy 400W N-Type Bifacial (RSP400DCT)",
+  "BougeRV 400W N-Type Rigid Bifacial",
+  "Alexus Solar ALEX-400-B-54-S",
+  "Sunpro Power SPDG440-N108M10",
+  "JA Solar JAM54D41-440/MB",
+  "JA Solar 455W N-Type Bifacial (SanTan)",
+  "LONGi LR5-54HABB-400M / LR5-54HABD-400M"
+ ],
+ "findings": [
+  {
+   "product": "general",
+   "label": "What PTC measures",
+   "value": "1,000 W/m² sun, 20 °C air, 1 m/s wind; STC, the box rating, uses 1,000 W/m² with the cell held at 25 °C",
+   "source": "https://courses.ems.psu.edu/ae868/book/export/html/879",
+   "source_title": "Penn State AE 868, Interpreting PV Manufacturer Datasheet",
+   "read": "2026-12-30",
+   "note": "PTC lets the panel warm up, so it is lower than the box rating. Call it a calculated rating, not a field measurement. Search excerpts of the Energy Commission's list pages say PTC is calculated from laboratory-tested parameter values; I could not display that sentence on an opened page."
+  },
+  {
+   "product": "general",
+   "label": "Limits of the California list",
+   "value": "The Commission reviews submissions before listing but does not independently verify manufacturer-supplied data",
+   "source": "https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists",
+   "source_title": "California Energy Commission, Solar Equipment Lists",
+   "read": "2026-12-30",
+   "note": "The page says the module list includes PTC values, that the lists are updated three times a month, and that it gives no warranty on safety, performance or durability. Do not write that California tested the panels."
+  },
+  {
+   "product": "Alexus Solar ALEX-400-B-54-S",
+   "label": "PTC rating",
+   "value": "370 W of 400 W (92.5%)",
+   "source": "https://raw.githubusercontent.com/NREL/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+   "source_title": "NREL System Advisor Model, CEC Modules library (version 2026.7.3, rows dated 6/23/2026)",
+   "read": "2026-12-30",
+   "note": "370/400 = 92.5%. Temperature coefficient -0.36%/°C, listed as not bifacial. ChatGPT's exact-400 W pick; A1 sells the model under this number. I could not open SanTan's page to confirm its model number or $145 price."
+  },
+  {
+   "product": "Sunpro Power SPDG440-N108M10",
+   "label": "PTC rating",
+   "value": "418.3 W of 440 W (95.1%)",
+   "source": "https://raw.githubusercontent.com/NREL/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+   "source_title": "NREL System Advisor Model, CEC Modules library (version 2026.7.3, rows dated 6/23/2026)",
+   "read": "2026-12-30",
+   "note": "418.3/440 = 95.07%. Listed under Zhejiang Sunpro Power Technology Co Ltd. Temperature coefficient -0.295%/°C. 48.3 PTC watts more than the Alexus."
+  },
+  {
+   "product": "Sunpro Power SPDG440-N108M10",
+   "label": "Price and minimum order",
+   "value": "$145.20 a panel, minimum order 10 panels",
+   "source": "https://a1solarstore.com/sunpro-power-440w-solar-panel-108-cell-topcon-bifacial-all-black-spdg440-n108m10-clearance.html",
+   "source_title": "A1 SolarStore, Sunpro Power 440W clearance",
+   "read": "2026-12-30",
+   "note": "10 x $145.20 = $1,452. $145.20/418.3 = about $0.35 per PTC watt. Labeled limited stock. The page says free LTL curbside delivery but also that the delivery fee shows at checkout, so read freight in the cart. ChatGPT did not mention the minimum."
+  },
+  {
+   "product": "JA Solar JAM54D41-440/MB",
+   "label": "PTC rating",
+   "value": "417.5 W of 440 W (94.9%)",
+   "source": "https://raw.githubusercontent.com/NREL/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+   "source_title": "NREL System Advisor Model, CEC Modules library (version 2026.7.3, rows dated 6/23/2026)",
+   "read": "2026-12-30",
+   "note": "417.5/440 = 94.9%. Temperature coefficient -0.273%/°C. This is the 440 W /MB model, not the 455 W panel ChatGPT chose at SanTan."
+  },
+  {
+   "product": "JA Solar JAM54D41-440/MB",
+   "label": "Price and minimum order",
+   "value": "$173.07 a panel, minimum order 10 panels",
+   "source": "https://a1solarstore.com/ja-solar-440w-solar-panel-108-cell-n-type-bifacial-ja-jam54-d41-440mb-clearance.html",
+   "source_title": "A1 SolarStore, JA Solar 440W clearance",
+   "read": "2026-12-30",
+   "note": "10 x $173.07 = $1,730.70. $173.07/417.5 = about $0.41 per PTC watt. Labeled limited stock."
+  },
+  {
+   "product": "LONGi LR5-54HABB-400M / LR5-54HABD-400M",
+   "label": "PTC rating",
+   "value": "374.1 W (HABB, 93.5%) and 373.1 W (HABD, 93.3%) of 400 W",
+   "source": "https://raw.githubusercontent.com/NREL/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+   "source_title": "NREL System Advisor Model, CEC Modules library (version 2026.7.3, rows dated 6/23/2026)",
+   "read": "2026-12-30",
+   "note": "Both are listed as bifacial. I could not confirm which LONGi model Geosol Global sells at the $175 ChatGPT showed."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial (RSP400DCT)",
+   "label": "Exact model on the California list",
+   "value": "RSP400DCT is not among the listed names I read; the older one-sided RSP400D-108 is listed at 377.2 W PTC of 400 W (94.3%)",
+   "source": "https://raw.githubusercontent.com/NREL/SAM/develop/deploy/libraries/CEC%20Modules.csv",
+   "source_title": "NREL System Advisor Model, CEC Modules library (version 2026.7.3, rows dated 6/23/2026)",
+   "read": "2026-12-30",
+   "note": "The rows sit under RNG International Inc. Search results tie that name to Renogy's terms of service, but I could not display it on an opened page. I also checked the model names on solarequipment.energy.ca.gov/Home/PVModuleList: it shows RSP400D-108 and RSP440DCG-WB-108, no DCT. Do not give 377.2 W as the bifacial panel's figure."
+  },
+  {
+   "product": "JJNSOLAR 425W and 450W N-Type Bifacial",
+   "label": "Presence on the California list",
+   "value": "No JJN or JJNSOLAR entry in the manufacturer menu",
+   "source": "https://solarequipment.energy.ca.gov/Home/PVModuleList?page=266",
+   "source_title": "California Energy Commission, PV Module List",
+   "read": "2026-12-30",
+   "note": "The NREL file also goes from Jinzhou Jinmao straight to Jolywood, with no JJN between them. The panels could be listed under a factory's name, so write 'we found no entry under the JJN name', not 'untested' or 'uncertified'. The store itself claims UL 61730 for the 450 W."
+  },
+  {
+   "product": "JJNSOLAR 200W Bifacial (smaller rigid panel)",
+   "label": "Measured output, named tester",
+   "value": "182 W of 200 W (91%)",
+   "source": "https://www.outdoorgearlab.com/reviews/camping-and-hiking/solar-power-station/jjn-bifacial-200w",
+   "source_title": "OutdoorGearLab, JJN Bifacial 200W review (Sam Schild)",
+   "read": "2026-12-30",
+   "note": "Review dated July 13, 2026; sunny day in California at 6,500 ft. The only named measurement of a JJN rigid panel I found. High altitude helps output. It does not transfer to the 425 W or 450 W."
+  },
+  {
+   "product": "general",
+   "label": "OutdoorGearLab side by side",
+   "value": "JJN rigid 200 W: 182 W (91%); Renogy 200 W folding: 177 W (88%); EcoFlow 220 W: 193 W (88%); Anker PS200: 166 W (83%); BLUETTI 200 W: 150 W (75%)",
+   "source": "https://www.outdoorgearlab.com/topics/camping-and-hiking/best-solar-power-station",
+   "source_title": "OutdoorGearLab, Best Portable Solar Panels",
+   "read": "2026-12-30",
+   "note": "Updated July 13, 2026. All panels charged identical batteries at the same time for two hours, clear day, 6,300 ft, 55 to 65 °F. The JJN was the only rigid panel in the test and had the highest measured share of its rating. No 400 W panel was tested."
+  },
+  {
+   "product": "Sunpro Power SPxxx-N108M10 (glass/backsheet)",
+   "label": "Kiwa PVEL 2026 lab reliability listing",
+   "value": "Listed as a Top Performer model type, 430-475 W class",
+   "source": "https://scorecard.pvel.com/top-performers/",
+   "source_title": "Kiwa PVEL, 2026 Top Performers Search Tool",
+   "read": "2026-12-30",
+   "note": "The listed build is glass over backsheet. A1's SPDG440 is the maker's double-glass series, and I did not see that model listed, so do not give it the award. I saw no Renogy, JJN or Alexus rows. The page text does not show which test each tick belongs to."
+  },
+  {
+   "product": "JJNSOLAR 425W N-Type Bifacial",
+   "label": "Store price by pack",
+   "value": "$349 for 1, $650 for 2, $960 for 3, $1,280 for 4",
+   "source": "https://jjnsolar.com/products/400w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "JJNSOLAR, 425W N-Type Bifacial Solar Panels",
+   "read": "2026-12-30",
+   "note": "Before our code. $349/425 = $0.82 a rated watt; $650/850 = $0.76. All four packs in stock. Our record's 2-, 3- and 4-pack prices ($569, $849, $1,124, seen 2026-12-23) are out of date."
+  },
+  {
+   "product": "JJNSOLAR 450W N-Type Bifacial",
+   "label": "Store price by pack",
+   "value": "$699 for 2, $1,340 for 4",
+   "source": "https://jjnsolar.com/products/425w-n-type-bifacial-solar-panels-2pcs",
+   "source_title": "JJNSOLAR, 450W N-Type Bifacial Solar Panels UL Certified",
+   "read": "2026-12-30",
+   "note": "$699/900 = $0.78 a rated watt. No single-panel option; the 6- and 8-packs are sold out. The store's 'up to 35%' rear-side gain is its own claim."
+  },
+  {
+   "product": "Renogy 400W N-Type Bifacial (RSP400DCT)",
+   "label": "Store price by pack",
+   "value": "$659.99 for 2, $1,293.99 for 4, $1,880.99 for 6",
+   "source": "https://www.renogy.com/products/400w-n-type-bifacial-solar-panel",
+   "source_title": "Renogy, 400W N-Type Bifacial Solar Panel",
+   "read": "2026-12-30",
+   "note": "Read through the store check. $659.99/800 = $0.82 a rated watt. No single-panel option; the 10-pack is sold out."
+  },
+  {
+   "product": "BougeRV 400W N-Type Rigid Bifacial",
+   "label": "Store price",
+   "value": "$499.99 for 1, in stock",
+   "source": "https://www.bougerv.com/products/bougerv-400-watt-16bb-mono-solar-panel",
+   "source_title": "BougeRV, 400 Watt N-Type Rigid Bifacial 16BB Mono Solar Panel",
+   "read": "2026-12-30",
+   "note": "$499.99/400 = $1.25 a rated watt. BougeRV is not in the California list's manufacturer menu."
+  }
+ ],
+ "unsourced": [
+  "Measured output of the JJNSOLAR 425 W or 450 W by a named reviewer or lab. YouTube has 'JJN 400WATT BIFACIAL SOLAR PANEL INITIAL REVIEW!' and 'JJN and Epoch Solar Panel and Cart Review', but the pages gave me only the titles.",
+  "Measured output of the Renogy 400 W rigid bifacial (RSP400DCT) by a named reviewer or lab. The Renogy 400 W tests my searches found cover the folding blanket, the suitcase or a 4 x 100 W kit.",
+  "Measured output of the BougeRV 400 W rigid bifacial: none came up in the general 400 W searches; I did not run a BougeRV-only search.",
+  "PTC rating for the JA Solar 455 W panel ChatGPT chose at SanTan. The JAM54D41 rows I read stop at 440 W, and I could not confirm SanTan's exact model number.",
+  "SanTan's live prices, stock and pickup terms: its category and brand pages and its eBay store returned 403. Search excerpts disagreed with each other and with ChatGPT's $145 and $169, so none is reported.",
+  "JJNSOLAR and Renogy spec tables, certification numbers and customer output readings: both sites returned 429 on every product-page read, so only the store check's prices and descriptions were read. Owner watt readings appeared only in search excerpts and are left out.",
+  "Shipping cost in the cart for any panel: not checked.",
+  "A named field measurement of rear-side gain for a 400 W-class bifacial panel. The NREL pages would not load, and the secondary articles gave no links to their sources.",
+  "Which Kiwa PVEL tests each listed Sunpro model passed: the tool's text loses the column positions."
+ ],
+ "_meta": {
+  "model": "claude-opus-5-6",
+  "engine": "claude",
+  "effort": "high",
+  "turns": 129,
+  "cost_usd_list": 4.312027200000001
+ }
+}

@@ -1,6 +1,6 @@
 {
  "cluster": "pet-camera",
- "summary": "Shoppers first decide what must work without a monthly fee, then choose between a camera for checking in and one that can dispense treats, with $50 and $100 serving as budget gates (https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20; https://www.digitalcameraworld.com/buying-guides/best-pet-camera). For a camera on wheels, scheduled patrols, two-way video, and the ability to get back to the charger matter more than the resolution label (https://store.enabot.com/products/ebo-air-2s-familybot; https://www.enabot.com/support/ebo-air-2-plus). Since December 8, new tests have strengthened the case for multi-angle and slow-motion bird feeders, while the December 21 store check found two Tapo single-camera variants out of stock and the $119 original EBO SE available with 5 GHz and infrared docking (https://www.digitalcameraworld.com/buying-guides/the-best-bird-feeder-camera; https://www.gardeningknowhow.com/garden-how-to/shop/kiwibit-bird-feeder-2-pro-review; https://us.store.tapo.com/products/tapo-c220-camera.js; https://us.store.tapo.com/products/tapo-c216.js; https://store.enabot.com/products/ebo-se-familybot.js).",
+ "summary": "Shoppers first decide whether they will accept a monthly fee, then whether they want treats, tracking or only a view, and then set a budget (under $50, $50-100, $100-200). Search suggestions also show demand for cameras with a laser, a GPS tracker, a temperature sensor, or no Wi-Fi. Since 2026-12-21 the Petcube Bites 2 Lite has gone from $69.99 to $99.99, Furbo's no-plan 360 is $129 on Amazon against $169 at Furbo, other US stores undercut Enabot's own price on the EBO Air 2 Plus, and Enabot's store sells an EBO Mini Sport and a ROLA PetTracker that we do not list.",
  "axes": [
   {
    "id": "subscription",
@@ -8,435 +8,408 @@
    "kind": "feature",
    "unit": "",
    "rank": 1,
-   "why": "The supplied ChatGPT sample raised subscriptions in five of six chats. Google US suggested no-subscription variants, and WIRED’s Molly Higgins found that paid event history and detection materially change the value of a basic pet camera.",
+   "why": "Google completes 'best pet camera' with 'without subscription reddit', 'with no subscription' and 'for cats without subscription'. ChatGPT asked about fees in 5 of 6 chats. HomeCamCafe judges cameras on free pet, bark and meow detection plus microSD recording.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20",
-    "https://www.wired.com/gallery/best-pet-cameras/"
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=best+pet+camera+",
+    "https://www.homecamcafe.com/best-pet-camera-without-subscription/"
    ],
    "breakpoints": [
     {
-     "value": "$0 for local playback",
-     "why": "A compatible microSD card preserves recordings without a cloud plan. Check whether the card is included and whether clip exports work when the owner is away.",
-     "source": "https://www.tp-link.com/us/support/faq/3610/"
+     "value": "$0 for recorded video",
+     "why": "The Tapo C260 records to a microSD card up to 512 GB. Cloud storage needs Tapo Care.",
+     "source": "https://www.tapo.com/us/product/tapo-c260-security-camera/specs"
     },
     {
-     "value": "$0 for live interaction",
-     "why": "Standalone Furbo includes live view, two-way talk, basic bark or meow notifications and treat tossing where the camera has a dispenser. Event history is a separate entitlement.",
-     "source": "https://help.furbo.com/hc/en-us/articles/17462722245785-Basic-Features-you-can-use-without-Furbo-Nanny"
+     "value": "$0 for live view only",
+     "why": "Petcube says that without Petcube Care the Cam 360 stores no video and sends no smart alerts.",
+     "source": "https://petcube.com/cam-360/"
     },
     {
-     "value": "$9.99 per month for at least 12 months",
-     "why": "The Petcube Bites 2 Lite Care Bundle commits $119.88 in scheduled payments for the first year. A shopper can instead buy the camera outright for $69.99.",
+     "value": "12 months of required payments",
+     "why": "The Bites 2 Lite bundle costs $9.99 a month for at least 12 months. Stopping early triggers the camera's full price.",
      "source": "https://petcube.com/care-bundle/"
     }
    ]
   },
   {
    "id": "treat",
-   "label": "Remote treat tossing, hopper size and scheduling",
-   "kind": "fit",
+   "label": "Tosses treats, how many it holds and what size",
+   "kind": "feature",
    "unit": "",
    "rank": 2,
-   "why": "Google US suggests treat dispensers, the supplied ChatGPT sample raised them in four of six chats, and Lauren Scott picked the Bites 2 Lite after using it with her dog.",
+   "why": "ChatGPT asked about treats in 4 of 6 chats, and Google's first completion of 'pet camera with' is 'treat dispenser'.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
-    "https://www.digitalcameraworld.com/buying-guides/best-pet-camera"
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+with+"
    ],
    "breakpoints": [
     {
-     "value": "About 10 bite-sized treats",
-     "why": "Furbo Mini 360° fits a few rewards between refills.",
+     "value": "About 10 treats",
+     "why": "The Furbo Mini 360 has lite treat tossing with room for about 10 bite-sized treats.",
      "source": "https://www.furbo.com/blog/en/article/furbo-mini-360-launch"
     },
     {
-     "value": "About 100 pieces",
-     "why": "The full-size Furbo 360° offers a larger hopper for roughly 1 cm round treats.",
+     "value": "100 pieces",
+     "why": "This is the capacity of the full-size Furbo 360, for round treats about 1 cm across.",
      "source": "https://shopus.furbo.com/products/furbo-360-dog-cam-only"
     },
     {
      "value": "1.5 lb, treats up to 1 inch",
-     "why": "Bites 2 Lite supports larger crunchy pieces and has a removable, dishwasher-safe hopper. The weight capacity depends on the treat.",
+     "why": "The Petcube Bites 2 Lite takes larger crunchy pieces and has a removable container.",
      "source": "https://petcube.com/bites-2-lite/"
     },
     {
-     "value": "Under 12 mm, 3–5 freeze-dried pieces per release",
-     "why": "The ROLA PetPal dispenser module has a published small-snack limit and portion. Select the US bundle with that module.",
-     "source": "https://store.enabot.com/products/rola-petpal-robot-pet-companion"
+     "value": "Under 12 mm",
+     "why": "This is the ROLA PetPal limit. Wet food and long jerky strips do not work.",
+     "source": "https://www.enabot.com/support/rola-petpal"
     }
    ]
   },
   {
    "id": "price",
-   "label": "Upfront price and required first-year payments",
+   "label": "Price to own it, including required payments",
    "kind": "price",
    "unit": "$",
    "rank": 3,
-   "why": "Budgets came up in four of six supplied chats. Current storefronts show a tier below $50 for viewing and talk, and a separate tier below $100 with a usable treat dispenser.",
+   "why": "ChatGPT offered shoppers under $50, $50-100, $100-200 and $200 as budgets in 4 of 6 chats.",
    "sources": [
-    "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
-    "https://petcube.com/bites-2-lite/",
-    "https://shopus.furbo.com/products/furbo-mini-360-cam"
+    "https://petcube.com/",
+    "https://shopus.furbo.com/products/furbo-360-dog-cam-only"
    ],
    "breakpoints": [
     {
-     "value": "$50",
-     "why": "The $27.49 Wyze Cam Pan v3, $34.99 Tapo C120 and $34.99 Petcube Cam 360 all fit the shopper’s under-$50 tier.",
-     "source": "https://www.wyze.com/products/wyze-cam-pan?variant=43754711711906"
+     "value": "50",
+     "why": "A 2K fixed camera with microSD recording, the Tapo C120, is $34.99.",
+     "source": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera"
     },
     {
-     "value": "$100",
-     "why": "A full-size Bites 2 Lite and the Arenti Pet 3T fit this cap as outright purchases. A mandatory plan can move a discounted camera above it.",
-     "source": "https://arenti.com/products/pet-3t-camera-treat-dispenser"
+     "value": "100",
+     "why": "This is the ceiling for treat cameras bought outright. The Bites 2 Lite is $99.99 at Petcube.",
+     "source": "https://petcube.com/bites-2-lite/"
     },
     {
-     "value": "$169",
-     "why": "The current US price for the full-size Furbo 360° Dog Camera Standalone is a market reference for rotating coverage and a larger hopper. The earlier $130 breakpoint drops out of the map.",
-     "source": "https://shopus.furbo.com/products/furbo-360-dog-cam-only"
+     "value": "200",
+     "why": "Robots that dock themselves start well below this. The EBO SE is $139 and the SE 2 is $159.99.",
+     "source": "https://store.enabot.com/products/ebo-se-2-familybot"
+    },
+    {
+     "value": "300",
+     "why": "This is where a robot that maps the home with V-SLAM starts in Enabot's range: the EBO Air 2S at $299.",
+     "source": "https://store.enabot.com/products/ebo-air-2s-familybot"
     }
    ]
   },
   {
    "id": "view",
-   "label": "One fixed view, a camera that turns, or a camera that drives",
+   "label": "Fixed view, a head that turns, or a camera that drives",
    "kind": "feature",
    "unit": "",
    "rank": 4,
-   "why": "Lauren Scott uses field of view, tracking and room coverage to distinguish a fixed treat camera from a rotating camera and a drivable camera. Her test found the EBO Air 2 useful for checking more than one room.",
+   "why": "'Pet camera that moves around' and 'pet camera multiple rooms' are live suggestions. Tapo's own guide splits fixed cameras from pan and tilt by whether the pet roams.",
    "sources": [
-    "https://www.digitalcameraworld.com/buying-guides/best-pet-camera"
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+that+",
+    "https://www.tapo.com/us/blog/security-cameras/indoor-pet-camera"
    ],
    "breakpoints": [
     {
-     "value": "160° fixed lens",
-     "why": "The Bites 2 Lite can frame a wide part of one room from a single placement.",
-     "source": "https://petcube.com/bites-2-lite/"
+     "value": "160 degrees fixed",
+     "why": "One placement covers a wide part of one room.",
+     "source": "https://petcube.com/play-2/"
     },
     {
-     "value": "360° horizontal room coverage",
-     "why": "A pan camera can turn toward a pet that moves around the room. Coverage describes the sweep, while lens angle describes what fits in one frame.",
-     "source": "https://www.wyze.com/products/wyze-cam-pan"
+     "value": "360 degrees pan",
+     "why": "The camera can turn toward a pet anywhere in the room.",
+     "source": "https://www.homecamcafe.com/tapo-c260-review/"
     },
     {
-     "value": "Drivable between rooms",
-     "why": "A rolling camera can change its viewpoint when line of sight from a single mount is interrupted. Doorway clearance and the route back to the dock determine where it can go.",
-     "source": "https://store.enabot.com/products/ebo-air-2s-familybot"
+     "value": "Drives between rooms, one floor only",
+     "why": "No Enabot robot climbs stairs.",
+     "source": "https://botplanet.io/robots/pet-camera-robots/enabot/"
     }
    ]
   },
   {
-   "id": "bark_alert",
-   "label": "A free alert specifically for barking",
+   "id": "alerts",
+   "label": "Knows a bark, a meow or a pet, not just motion",
    "kind": "feature",
    "unit": "",
    "rank": 5,
-   "why": "Google US suggests bark alerts explicitly. TP-Link documents individual sound-detection toggles and sensitivity, which let shoppers distinguish a bark classifier from a generic sound notification.",
+   "why": "'Pet camera that detects barking' and 'dog camera with bark detection' are live suggestions.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
-    "https://www.tp-link.com/us/support/faq/3895/"
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=dog+camera+with+"
    ],
    "breakpoints": [
     {
-     "value": "Free basic bark notification",
-     "why": "Standalone Furbo includes the basic notification. The Tapo C120 also lists dog-bark detection among its onboard features.",
-     "source": "https://help.furbo.com/hc/en-us/articles/17462722245785-Basic-Features-you-can-use-without-Furbo-Nanny"
+     "value": "Free bark, meow and pet detection",
+     "why": "HomeCamCafe lists these as free on the Tapo C260.",
+     "source": "https://www.homecamcafe.com/tapo-c260-review/"
     },
     {
-     "value": "Paid smart alert or recorded event history",
-     "why": "Petcube distinguishes regular sound and motion alerts from Care Smart Alerts and video history. A free generic sound alert serves a different purpose.",
-     "source": "https://petcube.com/care-bundle/"
+     "value": "Tells pets apart",
+     "why": "The Petlibro Scout includes multi-pet recognition without a plan, but it cannot classify barking or meowing.",
+     "source": "https://meowbay.com/petlibro-scout-smart-camera-review/"
+    },
+    {
+     "value": "Robot that sorts people from pets",
+     "why": "The EBO Mini Sport has this. The standard EBO Mini does not.",
+     "source": "https://www.enabot.com/support/ebo-mini-sport"
+    }
+   ]
+  },
+  {
+   "id": "play",
+   "label": "Laser play from the phone",
+   "kind": "feature",
+   "unit": "",
+   "rank": 6,
+   "why": "'Cat camera with laser' is Google's second completion of 'cat camera with'.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=cat+camera+with+"
+   ],
+   "breakpoints": [
+    {
+     "value": "Has a laser",
+     "why": "The EBO SE 2, Mini and Mini Sport have one. Enabot answers no for the Air 2S and Air 2 Plus.",
+     "source": "https://www.enabot.com/support/ebo-air-2s"
+    },
+    {
+     "value": "Laser runs by itself",
+     "why": "The EBO Mini Sport can schedule a 3-minute patrol that runs the laser and records. The Petcube Play 2 has an autoplay mode.",
+     "source": "https://www.enabot.com/support/ebo-mini-sport"
     }
    ]
   },
   {
    "id": "mobility",
-   "label": "How the robot gets back to charge and where it can drive",
-   "kind": "feature",
-   "unit": "",
-   "rank": 6,
-   "why": "Google US suggests robot pet cameras. Lauren Scott found room-to-room control was the reason to buy the EBO Air 2, and the supplied O-12 sales make its siblings worth checking.",
+   "label": "How the robot gets home and what it can cross",
+   "kind": "fit",
+   "unit": "mm",
+   "rank": 7,
+   "why": "Reviewers report robots stranded off the dock or stopped at thresholds, and The Irish Times often found the EBO Max away from its dock.",
    "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20",
-    "https://www.digitalcameraworld.com/buying-guides/best-pet-camera",
-    "https://store.enabot.com/products/ebo-se-2-familybot"
+    "https://www.irishtimes.com/technology/consumer-tech/review/2026/06/27/enabot-ebo-max-review-part-companion-part-security-guard-for-your-home/",
+    "https://robotsrated.com/robots/enabot-ebo-max/"
    ],
    "breakpoints": [
     {
-     "value": "Infrared, route memory plus infrared, or map-assisted return",
-     "why": "The EBO SE uses infrared, the SE 2 adds route memory, and the Air 2S uses V-SLAM and infrared. The PetPal maker limits its return promise to close range.",
-     "source": "https://store.enabot.com/products/ebo-air-2s-familybot"
+     "value": "6",
+     "why": "This is the limit of the EBO SE 2, Mini and Mini Sport. Enabot says thick pile may stop them moving smoothly.",
+     "source": "https://www.enabot.com/support/ebo-se-2"
     },
     {
-     "value": "6 mm, 10 mm, 12 mm and 15 mm",
-     "why": "These are published obstacle limits for the SE 2, Air 2S and Air 2 Plus, Max and PetPal respectively. A measured doorway lip can rule out a model.",
-     "source": "https://store.enabot.com/products/ebo-max-familybot"
+     "value": "10",
+     "why": "This is the carpet height Enabot states for the EBO Air 2S.",
+     "source": "https://www.enabot.com/support/ebo-air-2s"
     },
     {
-     "value": "Scheduled route from the dock",
-     "why": "The Air 2 Plus can run a route at a scheduled time. Enabot’s support page says the run starts on the dock.",
-     "source": "https://www.enabot.com/support/ebo-air-2-plus"
+     "value": "12",
+     "why": "This is the EBO Max obstacle limit.",
+     "source": "https://www.enabot.com/support/ebo-max"
+    },
+    {
+     "value": "15",
+     "why": "This is the ROLA PetPal limit.",
+     "source": "https://robotsrated.com/robots/enabot-rola-petpal/"
+    },
+    {
+     "value": "Within 2 m of the dock",
+     "why": "The EBO SE's automatic return has to start this close to the dock.",
+     "source": "https://www.enabot.com/home-robot/ebo-se"
     }
    ]
   },
   {
-   "id": "wifi_band",
-   "label": "Which Wi-Fi band the exact camera can join",
+   "id": "height",
+   "label": "Fits under the sofa or bed",
    "kind": "fit",
-   "unit": "GHz",
-   "rank": 7,
-   "why": "The existing Dealectric pages give this question a concrete shopper use. The eufy E30 specifies 2.4 GHz only, while Tapo C260 and Arenti Pet 3T support both bands.",
+   "unit": "inches",
+   "rank": 8,
+   "why": "Enabot publishes furniture clearance as a feature: 9 cm on the small robots and 11 cm on the Air 2 Plus.",
    "sources": [
-    "https://www.eufy.com/products/t8417121",
-    "https://www.tapo.com/us/product/smart-camera/tapo-c260/",
-    "https://arenti.com/products/pet-3t-camera-treat-dispenser"
+    "https://www.enabot.com/home-robot/ebo-mini",
+    "https://www.enabot.com/home-robot/ebo-air-2-plus"
+   ],
+   "breakpoints": [
+    {
+     "value": "3.5",
+     "why": "The EBO Mini and SE 2 bodies are 89 mm tall, and Enabot asks for 9 cm of clearance.",
+     "source": "https://robotsrated.com/robots/enabot-ebo-mini/"
+    },
+    {
+     "value": "4.3",
+     "why": "The Air 2 Plus needs 11 cm.",
+     "source": "https://robotsrated.com/robots/enabot-ebo-air-2-plus/"
+    }
+   ]
+  },
+  {
+   "id": "noise",
+   "label": "How loud the robot is when it drives",
+   "kind": "number",
+   "unit": "dB",
+   "rank": 9,
+   "why": "How-To Geek called the EBO SE's wheels loud like an RC car. Enabot sells the Mini Sport on its quieter brushless motor.",
+   "sources": [
+    "https://www.howtogeek.com/80464/ebo-se-review-a-cute-fun-and-misguided-toy-for-cat-owners/",
+    "https://www.enabot.com/support/ebo-mini-sport"
+   ],
+   "breakpoints": [
+    {
+     "value": "48.5",
+     "why": "This is Enabot's tested figure for the brushless Mini Sport.",
+     "source": "https://www.enabot.com/support/ebo-mini-sport"
+    },
+    {
+     "value": "61",
+     "why": "This is the listed figure for the EBO Mini and SE 2. The Mini has a brushed motor.",
+     "source": "https://robotsrated.com/robots/enabot-ebo-mini/"
+    }
+   ]
+  },
+  {
+   "id": "connection",
+   "label": "Wi-Fi band, or no Wi-Fi at all",
+   "kind": "feature",
+   "unit": "",
+   "rank": 10,
+   "why": "'Pet camera without wifi', 'for car', 'for hotel room' and 'for rv' are live suggestions.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+without+",
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+for+"
    ],
    "breakpoints": [
     {
      "value": "2.4 GHz only",
-     "why": "A 5 GHz-only network excludes the E30 and other cameras with this band limit.",
+     "why": "The eufy E30 and Petcube's cameras cannot join a 5 GHz-only network.",
      "source": "https://www.eufy.com/products/t8417121"
     },
     {
      "value": "2.4 and 5 GHz",
-     "why": "Tapo C260 supports both bands. Wi-Fi 6, band support and router security mode each need separate verification.",
-     "source": "https://www.tapo.com/us/product/smart-camera/tapo-c260/"
+     "why": "The Tapo C260 supports both bands and WPA3-Personal.",
+     "source": "https://www.tapo.com/us/product/tapo-c260-security-camera/specs"
+    },
+    {
+     "value": "4G with a paid plan",
+     "why": "Waggle's 4G cameras need a plan from $24.99 a month or $199 a year for each device.",
+     "source": "https://mywaggle.com/pages/waggle-subscription-explained"
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "label": "Warns you about room temperature",
+   "kind": "feature",
+   "unit": "",
+   "rank": 11,
+   "why": "'Pet camera with temperature sensor' is a live suggestion.",
+   "sources": [
+    "https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+with+"
+   ],
+   "breakpoints": [
+    {
+     "value": "40-90 F alert range",
+     "why": "Blink Outdoor 4 alerts can only be set inside this range. The plug-in Blink Mini models have no sensor.",
+     "source": "https://smartcamguide.com/blink-outdoor-4-temperature-alerts-calibration-limits/"
     }
    ]
   },
   {
    "id": "resolution",
-   "label": "Video detail at the setting the shopper can actually use",
+   "label": "Picture detail",
    "kind": "number",
    "unit": "pixels",
-   "rank": 8,
-   "why": "The supplied ChatGPT picks used resolution to segment the field. In EL PAÍS’s pet-camera comparison, the reviewer favored Tapo C260 for small visible details, coverage and tracking.",
-   "sources": [
-    "https://elpais.com/escaparate/comparativas/mejor-camara-para-vigilar-mascotas.html",
-    "https://www.tapo.com/us/product/smart-camera/tapo-c260/"
-   ],
-   "breakpoints": [
-    {
-     "value": "1920 × 1080",
-     "why": "An affordable baseline for checking in. Wyze specifies 20 fps in daytime and 15 fps at night on Cam Pan v3.",
-     "source": "https://www.wyze.com/products/wyze-cam-pan"
-    },
-    {
-     "value": "2304 × 1296 or 2560 × 1440",
-     "why": "Both appear under 2K-family labels. Compare the pixel dimensions for the actual stream or capture mode.",
-     "source": "https://www.tapo.com/us/product/smart-camera/tapo-c216/"
-    },
-    {
-     "value": "3840 × 2160",
-     "why": "Native 4K is available on indoor pet-tracking cameras. Reolink also offers 3× optical zoom, which changes the comparison for a pet at the far end of a room.",
-     "source": "https://reolink.com/us/product/e1-zoom/"
-    }
-   ]
-  },
-  {
-   "id": "talk",
-   "label": "Talk back, or let the pet see the caller too",
-   "kind": "feature",
-   "unit": "",
-   "rank": 9,
-   "why": "Google suggests cameras with a speaker and with two-way audio. Lauren Scott calls out talking to an anxious pet, and the Air 2 Plus adds a display for face-to-face calls.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
-    "https://www.digitalcameraworld.com/buying-guides/best-pet-camera"
-   ],
-   "breakpoints": [
-    {
-     "value": "Two-way audio",
-     "why": "The owner can listen and speak while watching the robot’s video. Enabot lists this on the original Air 2.",
-     "source": "https://store.enabot.com/products/ebo-air-2-familybot"
-    },
-    {
-     "value": "Two-way video",
-     "why": "The Air 2 Plus has built-in screens for showing the caller as well as a camera for the return feed.",
-     "source": "https://www.enabot.com/home-robot/ebo-air-2-plus"
-    }
-   ]
-  },
-  {
-   "id": "drive_time",
-   "label": "Continuous driving time between dock visits",
-   "kind": "number",
-   "unit": "hours",
-   "rank": 10,
-   "why": "O-12 asks for battery and self-charging. Enabot publishes separate movement and standby or recording ratings on the Air 2S, Air 2 Plus and Max.",
-   "sources": [
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-air-2-plus-familybot",
-    "https://store.enabot.com/products/ebo-max-familybot"
-   ],
-   "breakpoints": [
-    {
-     "value": "Up to 3 hours driving",
-     "why": "The Max is rated for 3 hours of movement and 4–6 hours of standby or recording.",
-     "source": "https://store.enabot.com/products/ebo-max-familybot"
-    },
-    {
-     "value": "Up to 4 hours driving",
-     "why": "The Air 2S and Air 2 Plus share a 4-hour movement rating and a separate 9–10-hour standby or recording rating.",
-     "source": "https://store.enabot.com/products/ebo-air-2-plus-familybot"
-    }
-   ]
-  },
-  {
-   "id": "bird_id",
-   "label": "Automatic species ID on feeder visits without a plan",
-   "kind": "feature",
-   "unit": "",
-   "rank": 11,
-   "why": "Google US suggests feeder cameras with bird identification and without subscriptions. Birdfy offers automatic ID on the free tier, while Birdbuddy Home lists manual ID on Basic.",
-   "sources": [
-    "https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20bird%20feeder%20camera%20with%20",
-    "https://www.birdfy.com/blogs/news/birdfy-bird-id-is-now-free-for-life-no-strings-just-wings",
-    "https://www.mybirdbuddy.com/product/birdbuddy-home/?plan=basic"
-   ],
-   "breakpoints": [
-    {
-     "value": "Free manual ID or paid automatic ID",
-     "why": "Birdbuddy Home’s Basic offer lets the owner identify birds manually. Family Premium automatically identifies visitors.",
-     "source": "https://www.mybirdbuddy.com/product/birdbuddy-home/?plan=basic"
-    },
-    {
-     "value": "Automatic ID included for the life of the device",
-     "why": "Birdfy includes unlimited automatic species ID across its line. Kiwibit sells specific Lifetime AI variants, so variant selection decides the entitlement.",
-     "source": "https://www.birdfy.com/blogs/news/birdfy-bird-id-is-now-free-for-life-no-strings-just-wings"
-    }
-   ]
-  },
-  {
-   "id": "bird_capture",
-   "label": "Wide view, tracked close-up, or slow motion at the feeder",
-   "kind": "feature",
-   "unit": "",
    "rank": 12,
-   "why": "Digital Camera World’s updated feeder guide distinguishes the perspectives from separate lenses. Amy Draiss tested the Kiwibit 2 Pro for seeing fast-moving visitors.",
+   "why": "Security.org's baseline is 1080p with two-way audio and a 120-degree view. ChatGPT's picks split at 1080p, 2K and 4K.",
    "sources": [
-    "https://www.digitalcameraworld.com/buying-guides/the-best-bird-feeder-camera",
-    "https://www.gardeningknowhow.com/garden-how-to/shop/kiwibit-bird-feeder-2-pro-review"
+    "https://www.security.org/security-cameras/best/pet/"
    ],
    "breakpoints": [
     {
-     "value": "Two front lenses or front and side cameras",
-     "why": "Feeder 2 Pro combines a front overview with a tracking portrait lens. Feeder 2 Duo adds a physically separate side camera.",
-     "source": "https://www.birdfy.com/products/birdfy-feeder-2-duo"
+     "value": "1920 x 1080",
+     "why": "This is the baseline for checking in.",
+     "source": "https://www.security.org/security-cameras/best/pet/"
     },
     {
-     "value": "120 fps at 1080p or 720p",
-     "why": "The Kiwibit 2 Pro offers 1080p at 120 fps. The Metal 2 4K reaches 120 fps at 720p, or records 4K at 20 fps.",
-     "source": "https://www.birdfy.com/products/birdfy-feeder-metal-4k"
+     "value": "3840 x 2160",
+     "why": "The Tapo C260 records true 4K at 15, 20 or 25 fps, with 20 fps as the default.",
+     "source": "https://www.tapo.com/us/product/tapo-c260-security-camera/specs"
     }
    ]
   },
   {
-   "id": "bird_build",
-   "label": "Metal body, suet support and solar placement",
-   "kind": "fit",
+   "id": "bird",
+   "label": "Bird feeders: metal body, free bird ID, slow motion",
+   "kind": "feature",
    "unit": "",
    "rank": 13,
-   "why": "A shopper asked for a squirrel-resistant smart feeder. Tom’s Guide found the Metal 2 4K held up to squirrels but preferred video from a cheaper model, making construction a separate buying decision.",
+   "why": "Kept only for the bird pages already in this cluster. New bird questions belong to the bird-feeder-camera cluster.",
    "sources": [
-    "https://www.reddit.com/r/Birdfy/comments/1yjycar/squirrel_proof_smart_feeder/",
-    "https://www.tomsguide.com/home/outdoors/the-birdfy-4k-feeder-is-tough-on-squirrels-but-i-got-better-video-from-a-feeder-thats-usd100-less"
+    "https://www.birdfy.com/products/birdfy-feeder-metal-4k"
    ],
    "breakpoints": [
     {
-     "value": "All-metal body or just a metal seed guard",
-     "why": "The Metal 2 uses a metal housing. The Feeder 2 Pro has a metal seed guard, which protects a smaller part of the feeder.",
-     "source": "https://www.birdfy.com/products/birdfy-feeder-metal-4k"
+     "value": "All-metal body",
+     "why": "The Birdfy Metal 2 4K, Metal A and Metal V are metal. The Feeder 2 Pro only has a metal seed guard.",
+     "source": "https://www.birdfy.com/products/birdfy-feeder-metal-a"
     },
     {
-     "value": "Integrated roof or separate panel",
-     "why": "A separate panel can be aimed independently of the camera and feeder. An integrated panel needs sun at the feeder’s mounting position.",
-     "source": "https://www.birdfy.com/products/birdfy-feeder-2-pro"
+     "value": "1080p at 120 fps",
+     "why": "The Kiwibit 2 Pro records this, and needs an SD card or cloud storage to do it.",
+     "source": "https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel-lifetime-ai"
     }
    ]
   }
  ],
- "rules": "All linked sources were read on 2026-12-21. Researchers should price the exact US model and variant, then count every mandatory payment before calling it under budget. They should check local playback, remote clip export, basic bark alerts and advanced event history individually. An SD slot establishes storage capacity. The maker’s hardware and firmware table establishes whether a saved clip can be downloaded away from home. A sound alert and a bark classifier answer different questions. Treat recommendations should state maximum piece dimensions, hopper size and whether dispensing is manual, scheduled or triggered by recognition. Auto-docking claims should specify close-range infrared, route memory or mapped return, plus where a scheduled run starts. Standby, recording and driving time should stay in their published modes. Resolution comparisons should use pixel dimensions, frame rate and the mode that produces them. Feeder research should check automatic species ID on the purchased tier, lens count, physical viewpoints, and the exact Wi-Fi revision. Named tests should decide image quality and real-world navigation claims.",
+ "rules": "'No subscription' has three levels: live view, alerts, and saved video. State which one each camera gives. Petcube's cameras stream without a plan but keep no history. Furbo sells the same body as a Standalone Edition and as a Nanny Edition that must have a plan, so match the exact listing. Robot battery figures come in two kinds: standby or recording hours, and driving hours. The maker's driving figure decides roaming questions. Obstacle height (6, 10, 12, 15 mm) is what a robot climbs; clearance (9 or 11 cm) is the gap it fits under. Noise figures are the maker's and are not measured alike: the PetPal's 56.4-63.7 dB was taken within 30 cm in a 44.7 dB room, and the EBO X's 26 dB claim has no independent test. Tracking can mean a head that turns or a robot that follows. The EBO SE has no laser; the SE 2 does. Petcube calls the Play 2 laser class 3R in the US, while MeowPod says every laser it covers is Class II. Enabot's store price is often not the lowest: compare Chewy, Best Buy and Walmart before calling our price best. Bird feeder questions go to the bird-feeder-camera cluster.",
  "field": [
   {
-   "product": "Tapo C120",
+   "product": "TP-Link Tapo C260",
+   "brand": "TP-Link Tapo",
+   "ours": "tp-link-tapo-c260",
+   "link": "program",
+   "url": "https://us.store.tapo.com/products/4k-ultra-hd-pan-tilt-indoor-security-camera-tapo-c260",
+   "price": "$59.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "subscription": "microSD up to 512 GB",
+    "view": "360 pan, 116 tilt",
+    "alerts": "pet, bark and meow",
+    "connection": "2.4 and 5 GHz",
+    "resolution": "3840 x 2160"
+   },
+   "tested_by": [
+    "HomeCamCafe: several weeks in a kitchen, 4.5/5, https://www.homecamcafe.com/tapo-c260-review/"
+   ]
+  },
+  {
+   "product": "TP-Link Tapo C120",
    "brand": "TP-Link Tapo",
    "ours": "tp-link-tapo-c120",
    "link": "program",
    "url": "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
    "price": "$34.99",
-   "price_read": "2026-12-21",
+   "price_read": "2026-12-30",
    "figures": {
-    "subscription": "Local microSD up to 512 GB with a separately purchased card",
-    "bark_alert": "Free dog-bark detection",
-    "resolution": "2560 × 1440",
-    "view": "Fixed, IP66, white-light color night mode and infrared"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Tapo C260",
-   "brand": "TP-Link Tapo",
-   "ours": "tp-link-tapo-c260",
-   "link": "program",
-   "url": "https://us.store.tapo.com/products/4k-ultra-hd-pan-tilt-indoor-security-camera-tapo-c260",
-   "price": "$74.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "resolution": "3840 × 2160",
-    "wifi_band": "2.4 and 5 GHz",
-    "view": "360° room coverage with tracking",
-    "subscription": "microSD up to 512 GB, optional cloud plan",
-    "bark_alert": "Dog bark and cat meow detection listed on the US spec at https://www.tapo.com/us/product/smart-camera/tapo-c260/"
+    "subscription": "microSD up to 512 GB",
+    "view": "fixed",
+    "resolution": "2560 x 1440"
    },
    "tested_by": [
-    "EL PAÍS Escaparate’s four-camera pet comparison favored it for visible fine detail, coverage and tracking. https://elpais.com/escaparate/comparativas/mejor-camara-para-vigilar-mascotas.html"
+    "HomeCamCafe: ranked third among no-fee pet cameras, https://www.homecamcafe.com/best-pet-camera-without-subscription/"
    ]
-  },
-  {
-   "product": "Wyze Cam Pan v3",
-   "brand": "Wyze",
-   "ours": "",
-   "link": "none",
-   "url": "https://www.wyze.com/products/wyze-cam-pan?variant=43754711711906",
-   "price": "$27.49",
-   "price_read": "2026-12-21",
-   "figures": {
-    "price": "White single camera",
-    "subscription": "Continuous microSD recording available",
-    "resolution": "1080p, 20 fps day and 15 fps night",
-    "view": "360° horizontal pan",
-    "wifi_band": "2.4 GHz"
-   },
-   "tested_by": []
   },
   {
    "product": "eufy Indoor Cam E30",
    "brand": "eufy",
    "ours": "",
-   "link": "none",
-   "url": "https://www.eufy.com/products/t8417121",
-   "price": "$69.99",
-   "price_read": "2026-12-21",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0FMKCP7TG",
+   "price": "$59.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "resolution": "3840 × 2160",
-    "view": "360° pan, pet tracking and color night vision",
-    "subscription": "Local microSD up to 128 GB",
-    "wifi_band": "2.4 GHz only"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Reolink E1 Zoom 4K",
-   "brand": "Reolink",
-   "ours": "",
-   "link": "none",
-   "url": "https://reolink.com/us/product/e1-zoom/",
-   "price": "$109.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "resolution": "3840 × 2160, 3× optical zoom",
-    "view": "Pan and tilt with pet detection and tracking",
-    "subscription": "Continuous local recording to microSD up to 512 GB or to a compatible NVR",
-    "wifi_band": "2.4 and 5 GHz"
+    "subscription": "microSD up to 128 GB",
+    "alerts": "pet detection and tracking",
+    "connection": "2.4 GHz only",
+    "resolution": "4K"
    },
    "tested_by": []
   },
@@ -446,17 +419,15 @@
    "ours": "petcube-cam-360",
    "link": "program",
    "url": "https://petcube.com/cam-360/",
-   "price": "$34.99",
-   "price_read": "2026-12-21",
+   "price": "$46.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "view": "Pan and tilt with 360° room coverage and lens-blocking privacy mode",
-    "resolution": "1080p",
-    "talk": "Two-way audio",
-    "subscription": "Live view and talk included, Care for video history and Smart Alerts"
+    "subscription": "live view only without a plan",
+    "view": "350 pan, 55 tilt",
+    "connection": "2.4 GHz only",
+    "resolution": "1080p"
    },
-   "tested_by": [
-    "Molly Higgins, WIRED, picked it as the compact rotating budget camera and found that Care determines automatic recordings and pet detection. https://www.wired.com/gallery/best-pet-cameras/"
-   ]
+   "tested_by": []
   },
   {
    "product": "Petcube Bites 2 Lite",
@@ -464,17 +435,33 @@
    "ours": "petcube-bites-2-lite",
    "link": "program",
    "url": "https://petcube.com/bites-2-lite/",
-   "price": "$69.99",
-   "price_read": "2026-12-21",
+   "price": "$99.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "treat": "1.5 lb detachable hopper, crunchy uniform pieces up to 1 inch, adjustable toss",
-    "view": "160° fixed",
-    "resolution": "1080p",
-    "subscription": "Live check-ins and remote tossing with the outright purchase, Care for history and Smart Alerts",
-    "wifi_band": "2.4 GHz"
+    "treat": "1.5 lb, up to 1 inch",
+    "view": "160 fixed",
+    "connection": "2.4 GHz only"
    },
    "tested_by": [
-    "Lauren Scott, Digital Camera World, used it with her dog and made it her overall pick for price and performance. https://www.digitalcameraworld.com/buying-guides/best-pet-camera"
+    "Reviewed: tested by Rachel Murphy and Camryn Rabideau, https://reviewed.com/tech/best-right-now/the-best-smart-pet-cameras"
+   ]
+  },
+  {
+   "product": "Petcube Play 2",
+   "brand": "Petcube",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://petcube.com/play-2/",
+   "price": "$79.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "play": "laser with autoplay",
+    "view": "160 fixed",
+    "connection": "2.4 GHz only",
+    "resolution": "1080p"
+   },
+   "tested_by": [
+    "Technomeow: best interactive cat cam, https://technomeow.com/best-cat-cameras/"
    ]
   },
   {
@@ -484,67 +471,92 @@
    "link": "program",
    "url": "https://arenti.com/products/pet-3t-camera-treat-dispenser",
    "price": "$79.99",
-   "price_read": "2026-12-21",
+   "price_read": "2026-12-30",
    "figures": {
-    "treat": "Dry treats or kibble smaller than 15 × 15 × 10 mm",
-    "subscription": "microSD up to 256 GB, with cloud and NVR options listed",
-    "wifi_band": "2.4 and 5 GHz",
-    "bark_alert": "Bark detection listed"
+    "treat": "0.5 L hopper, pieces under 15 x 15 x 10 mm (our record)"
    },
    "tested_by": []
   },
   {
-   "product": "Furbo Mini 360°",
+   "product": "Furbo 360 Dog Camera Standalone Edition",
+   "brand": "Furbo",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B09GDQZLD1",
+   "price": "$129.00",
+   "price_read": "2026-12-30",
+   "figures": {
+    "treat": "100 pieces",
+    "view": "360 rotating",
+    "alerts": "barking alerts and dog tracking",
+    "connection": "2.4 GHz only",
+    "resolution": "1080p"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Furbo Mini 360",
    "brand": "Furbo",
    "ours": "",
    "link": "none",
    "url": "https://shopus.furbo.com/products/furbo-mini-360-cam",
    "price": "$79.00",
-   "price_read": "2026-12-21",
+   "price_read": "2026-12-30",
    "figures": {
-    "treat": "About 10 small treats per fill",
-    "view": "360° pan with pet tracking",
-    "resolution": "2K QHD per the model launch at https://www.furbo.com/blog/en/article/furbo-mini-360-launch",
-    "price": "US outright SKU 44026777501741"
+    "treat": "about 10 treats",
+    "view": "360 rotating",
+    "resolution": "2K"
    },
-   "tested_by": [
-    "Molly Higgins, WIRED, picked it for its rotating coverage and compact dispenser and described activity summaries as a subscription feature. https://www.wired.com/gallery/best-pet-cameras/"
-   ]
+   "tested_by": []
   },
   {
-   "product": "Furbo 360° Dog Camera Standalone",
-   "brand": "Furbo",
+   "product": "Petlibro Scout Smart Camera",
+   "brand": "Petlibro",
    "ours": "",
-   "link": "none",
-   "url": "https://shopus.furbo.com/products/furbo-360-dog-cam-only",
-   "price": "$169.00",
-   "price_read": "2026-12-21",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0F93Z2V7C",
+   "price": "$79.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "treat": "About 100 round treats, around 1 cm each",
-    "view": "360° rotating coverage and dog tracking",
-    "resolution": "1080p",
-    "bark_alert": "Basic barking alerts included",
-    "subscription": "Live view, talk and remote tossing included with Standalone"
+    "subscription": "no microSD, saved video needs the cloud plan",
+    "alerts": "multi-pet recognition, no bark or meow detection",
+    "view": "360 tracking",
+    "resolution": "1080p"
    },
-   "tested_by": [
-    "Lauren Scott, Digital Camera World, found clear footage and useful barking notifications, and heard the rotation motor in a quiet room. https://www.digitalcameraworld.com/buying-guides/best-pet-camera"
-   ]
+   "tested_by": []
+  },
+  {
+   "product": "SiiPet PawTrack",
+   "brand": "SiiPet",
+   "ours": "",
+   "link": "amazon",
+   "url": "https://www.amazon.com/dp/B0G1S9MDM2",
+   "price": "$47.49",
+   "price_read": "2026-12-30",
+   "figures": {
+    "alerts": "multi-pet ID",
+    "view": "360 pan",
+    "resolution": "4K"
+   },
+   "tested_by": []
   },
   {
    "product": "Enabot EBO SE",
    "brand": "Enabot",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://store.enabot.com/products/ebo-se-familybot?variant=53956816666942",
-   "price": "$119.00",
-   "price_read": "2026-12-21",
+   "ours": "enabot-ebo-se",
+   "link": "program",
+   "url": "https://store.enabot.com/products/ebo-se-familybot",
+   "price": "$139.00",
+   "price_read": "2026-12-30",
    "figures": {
-    "mobility": "Infrared auto-return, 5–6 mm obstacle limit at normal speed",
-    "wifi_band": "2.4 and 5 GHz",
-    "resolution": "1080p",
-    "talk": "Two-way audio"
+    "mobility": "6 mm, infrared docking",
+    "height": "89 mm",
+    "play": "no laser",
+    "resolution": "1080p"
    },
-   "tested_by": []
+   "tested_by": [
+    "How-To Geek: wheels loud, weak camera in daylight, good night vision, https://www.howtogeek.com/80464/ebo-se-review-a-cute-fun-and-misguided-toy-for-cat-owners/"
+   ]
   },
   {
    "product": "Enabot EBO SE 2",
@@ -553,32 +565,82 @@
    "link": "program",
    "url": "https://store.enabot.com/products/ebo-se-2-familybot",
    "price": "$159.99",
-   "price_read": "2026-12-21",
+   "price_read": "2026-12-30",
    "figures": {
-    "mobility": "Route memory plus infrared docking, 6 mm obstacle limit",
-    "wifi_band": "Wi-Fi 6, 2.4 and 5 GHz",
-    "resolution": "2304 × 1296",
-    "subscription": "32 GB card pre-inserted",
-    "talk": "Two-way audio"
+    "mobility": "6 mm, infrared plus route memory",
+    "height": "89 mm",
+    "play": "laser",
+    "noise": "61 dB",
+    "resolution": "2304 x 1296"
    },
    "tested_by": []
   },
   {
    "product": "Enabot EBO Mini",
    "brand": "Enabot",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://store.enabot.com/products/ebo-mini-familybot?variant=53961737142590",
-   "price": "$179.99",
-   "price_read": "2026-12-21",
+   "ours": "enabot-ebo-mini",
+   "link": "program",
+   "url": "https://store.enabot.com/products/ebo-mini-familybot",
+   "price": "$199.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "mobility": "Route memory plus infrared docking, 6 mm obstacle limit",
-    "wifi_band": "Wi-Fi 6, 2.4 and 5 GHz",
-    "resolution": "2304 × 1296",
-    "subscription": "32 GB card pre-inserted",
-    "talk": "Two-way audio"
+    "mobility": "6 mm",
+    "height": "89 mm",
+    "play": "laser",
+    "noise": "61 dB"
    },
    "tested_by": []
+  },
+  {
+   "product": "Enabot EBO Mini Sport",
+   "brand": "Enabot",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://store.enabot.com/products/ebo-mini-sport-familybot",
+   "price": "$249.99",
+   "price_read": "2026-12-30",
+   "figures": {
+    "mobility": "6 mm, infrared plus route memory",
+    "play": "laser",
+    "noise": "48.5 dB",
+    "alerts": "recognizes people and pets"
+   },
+   "tested_by": []
+  },
+  {
+   "product": "Enabot ROLA Mini",
+   "brand": "Enabot",
+   "ours": "enabot-rola-mini",
+   "link": "program",
+   "url": "https://store.enabot.com/products/rola-mini-pet-monitor",
+   "price": "$169.00",
+   "price_read": "2026-12-30",
+   "figures": {
+    "mobility": "10 mm, no dock",
+    "height": "110 mm",
+    "play": "no laser"
+   },
+   "tested_by": [
+    "The AU Review, via Robots Rated: 4.5/5, stopped at raised surfaces a few times, https://robotsrated.com/robots/enabot-rola-mini/"
+   ]
+  },
+  {
+   "product": "Enabot ROLA PetPal with Treat Dispenser",
+   "brand": "Enabot",
+   "ours": "enabot-rola-petpal",
+   "link": "program",
+   "url": "https://store.enabot.com/products/rola-petpal-robot-pet-companion",
+   "price": "$179.00",
+   "price_read": "2026-12-30",
+   "figures": {
+    "treat": "under 12 mm, 3-5 pieces",
+    "mobility": "15 mm, infrared docking",
+    "noise": "56.4-63.7 dB"
+   },
+   "tested_by": [
+    "PetsRadar: Megan Milstead, seven months with cats, https://www.petsradar.com/reviews/enabot-rola-petpal",
+    "Digital Camera World, via Robots Rated: docked about 90% of the time, https://robotsrated.com/robots/enabot-rola-petpal/"
+   ]
   },
   {
    "product": "Enabot EBO Air 2S",
@@ -586,14 +648,13 @@
    "ours": "enabot-ebo-air-2s",
    "link": "program",
    "url": "https://store.enabot.com/products/ebo-air-2s-familybot",
-   "price": "$239.99",
-   "price_read": "2026-12-21",
+   "price": "$299.00",
+   "price_read": "2026-12-30",
    "figures": {
-    "mobility": "Scheduled patrol, V-SLAM plus infrared docking, 10 mm obstacle limit",
-    "drive_time": "Up to 4 h moving, 9–10 h standby or recording",
-    "talk": "Two-way video",
-    "resolution": "2560 × 1440",
-    "subscription": "Local SD recording, optional cloud storage"
+    "mobility": "10 mm, V-SLAM plus infrared",
+    "height": "111 mm",
+    "play": "no laser",
+    "resolution": "2560 x 1440"
    },
    "tested_by": []
   },
@@ -603,228 +664,1213 @@
    "ours": "enabot-ebo-air-2-plus",
    "link": "program",
    "url": "https://store.enabot.com/products/ebo-air-2-plus-familybot",
-   "price": "$329.00",
-   "price_read": "2026-12-21",
+   "price": "$399.00",
+   "price_read": "2026-12-30",
    "figures": {
-    "price": "US Lunar White marked out of stock and listed to ship by December 24. The US color variants share the posted price.",
-    "mobility": "Scheduled patrol from dock, V-SLAM return, 10 mm obstacle limit",
-    "drive_time": "Up to 4 h moving, 9–10 h standby or recording",
-    "talk": "Two-way video with built-in screens",
-    "resolution": "2880 × 1620",
-    "subscription": "32 GB included, expandable to 256 GB"
+    "mobility": "10 mm, V-SLAM plus infrared",
+    "height": "111 mm",
+    "noise": "55 dB",
+    "alerts": "tracks people and pets",
+    "play": "no laser",
+    "resolution": "2880 x 1620"
    },
-   "tested_by": []
+   "tested_by": [
+    "The Scotsman, via Robots Rated: tracking sometimes lost the dog, docking unreliable in low light, https://robotsrated.com/robots/enabot-ebo-air-2-plus/"
+   ]
   },
   {
    "product": "Enabot EBO Max",
    "brand": "Enabot",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950",
-   "price": "$539.99",
-   "price_read": "2026-12-21",
+   "ours": "enabot-ebo-max",
+   "link": "program",
+   "url": "https://store.enabot.com/products/ebo-max-familybot",
+   "price": "$599.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "mobility": "Scheduled patrol, marked-point navigation, map-assisted docking, 12 mm obstacle limit",
-    "drive_time": "Up to 3 h moving, 4–6 h standby or recording",
-    "resolution": "4K",
-    "talk": "Two-way video calls",
-    "subscription": "32 GB card included, expandable to 256 GB"
+    "mobility": "12 mm, V-SLAM",
+    "height": "117 mm",
+    "noise": "53 dB",
+    "alerts": "tracks people and pets",
+    "resolution": "3840 x 2160"
    },
    "tested_by": [
-    "Namerah Saud Fatmi, Android Central, tested it as a mobile monitor and pet companion with her cat and documented the separate runtime modes. https://www.androidcentral.com/accessories/smart-home/enabot-ebo-max-review"
+    "Android Central: Namerah Saud Fatmi, https://www.androidcentral.com/accessories/smart-home/enabot-ebo-max-review",
+    "The Irish Times: Ciara O'Brien, sometimes marooned away from the dock, https://www.irishtimes.com/technology/consumer-tech/review/2026/06/27/enabot-ebo-max-review-part-companion-part-security-guard-for-your-home/"
    ]
   },
   {
-   "product": "Enabot ROLA PetPal with Treat Dispenser",
+   "product": "Enabot ROLA PetTracker",
    "brand": "Enabot",
-   "ours": "enabot-rola-petpal",
-   "link": "program",
-   "url": "https://store.enabot.com/products/rola-petpal-robot-pet-companion?variant=49917248471358",
-   "price": "$179.00",
-   "price_read": "2026-12-21",
+   "ours": "",
+   "link": "store-no-record",
+   "url": "https://store.enabot.com/products/rola-pettracker-gps-tracker-for-pets",
+   "price": "$59.00",
+   "price_read": "2026-12-30",
    "figures": {
-    "treat": "US dispenser bundle, scheduled and remote treats, under 12 mm, 3–5 freeze-dried pieces per release",
-    "mobility": "15 mm obstacle limit and close-range infrared docking",
-    "wifi_band": "2.4 and 5 GHz",
-    "resolution": "2880 × 1620",
-    "talk": "Two-way audio"
+    "connection": "needs a Nano SIM",
+    "view": "camera worn on the collar"
    },
    "tested_by": [
-    "Digital Camera World’s hands-on reviewer used the ROLA app’s manual and scheduled dispensing and found advanced AI features carried subscription costs. https://www.digitalcameraworld.com/reviews/enabot-rola-petpal-review"
+    "The Gadgeteer: Julie Strietelmeier, 13 lb cat found it large, https://the-gadgeteer.com/2025/01/16/rola-pettracker-review-gps-tracker-with-camera-for-your-cat-or-dog/",
+    "Digital Camera World: Beth Nicholls, tested on a goldendoodle, https://www.digitalcameraworld.com/photography/pet-photography/enabot-rola-pet-tracker-review"
    ]
   },
   {
-   "product": "Birdfy Feeder 2K with Solar Panel",
-   "brand": "Birdfy",
-   "ours": "birdfy-feeder-solar-2k",
-   "link": "program",
-   "url": "https://www.birdfy.com/products/birdfy-feeder-with-solar-panel",
-   "price": "$99.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "bird_id": "Free automatic species ID",
-    "bird_capture": "2304 × 1296 at 20 fps",
-    "bird_build": "IP65, 5,200 mAh, solar-panel bundle, 1.5 L seed capacity"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Birdfy Feeder Metal A",
-   "brand": "Birdfy",
+   "product": "Arenti AInanny A4 camera",
+   "brand": "Arenti",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472",
-   "price": "$109.99",
-   "price_read": "2026-12-21",
+   "url": "https://arenti.com/products/ainanny-a4-baby-monitor-1-camera",
+   "price": "$69.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "bird_build": "IP66 metal body, separate seed compartment and detachable side suet feeder",
-    "bird_capture": "2K side-profile camera",
-    "bird_id": "Free automatic species ID"
+    "environment": "temperature and humidity change alerts",
+    "view": "355 pan, 60 tilt",
+    "connection": "2.4 and 5 GHz",
+    "subscription": "SD card, not included"
    },
    "tested_by": []
   },
   {
-   "product": "Birdfy Feeder Metal 2 2K",
-   "brand": "Birdfy",
+   "product": "Arenti GO3G 4G LTE camera",
+   "brand": "Arenti",
    "ours": "",
    "link": "store-no-record",
-   "url": "https://www.birdfy.com/products/birdfy-feeder-metal-2-2k",
-   "price": "$179.99",
-   "price_read": "2026-12-21",
+   "url": "https://arenti.com/products/go3g-4g-lte-security-camera",
+   "price": "$39.99",
+   "price_read": "2026-12-30",
    "figures": {
-    "bird_build": "Metal body, integrated 2 W roof, 5,200 mAh",
-    "bird_capture": "2K",
-    "bird_id": "Free automatic species ID"
+    "connection": "4G LTE"
    },
    "tested_by": []
   },
   {
-   "product": "Birdfy Feeder Metal 2 4K",
-   "brand": "Birdfy",
-   "ours": "birdfy-feeder-metal-2-4k",
-   "link": "program",
-   "url": "https://www.birdfy.com/products/birdfy-feeder-metal-4k",
-   "price": "$199.99",
-   "price_read": "2026-12-21",
+   "product": "Waggle RV 4G Mini Camera",
+   "brand": "Waggle",
+   "ours": "",
+   "link": "none",
+   "url": "https://mywaggle.com/products/rv-4g-mini-camera",
+   "price": "$79.00",
+   "price_read": "2026-12-30",
    "figures": {
-    "bird_build": "IP66 metal body, 9,000 mAh, integrated 2 W roof",
-    "bird_capture": "4K at 20 fps, 1080p at 60 fps, 720p at 120 fps",
-    "bird_id": "Free automatic species ID",
-    "wifi_band": "2.4 and 5 GHz"
+    "connection": "4G, plan from $24.99 a month or $199 a year"
    },
    "tested_by": [
-    "Tom’s Guide’s hands-on tester found it resisted squirrel damage but preferred footage from a cheaper feeder. https://www.tomsguide.com/home/outdoors/the-birdfy-4k-feeder-is-tough-on-squirrels-but-i-got-better-video-from-a-feeder-thats-usd100-less"
+    "The Wayward Home: Kristin Hanes, missed distant motion and loaded clips slowly, https://www.thewaywardhome.com/waggle-pet-camera-review/"
    ]
-  },
-  {
-   "product": "Birdfy Feeder 2 Pro",
-   "brand": "Birdfy",
-   "ours": "birdfy-feeder-2-pro",
-   "link": "program",
-   "url": "https://www.birdfy.com/products/birdfy-feeder-2-pro",
-   "price": "$199.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "bird_capture": "1536 × 1536 tracking portrait lens, separate wide lens, 768 × 768 at 100 fps in fast mode",
-    "bird_build": "9,000 mAh, separate 3 W panel, metal seed guard",
-    "bird_id": "Free automatic species ID",
-    "wifi_band": "5 GHz on newer revisions according to Birdfy"
-   },
-   "tested_by": []
-  },
-  {
-   "product": "Birdfy Feeder 2 Duo",
-   "brand": "Birdfy",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://www.birdfy.com/products/birdfy-feeder-2-duo?variant=49055202246936",
-   "price": "$299.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "bird_capture": "Three lenses across two camera units, with front overview, tracking portrait and separate side angle",
-    "bird_build": "5 W solar panel",
-    "bird_id": "Free automatic species ID"
-   },
-   "tested_by": [
-    "Digital Camera World’s updated guide verified the two front perspectives and the separate side view and found the side mount limited to one position. https://www.digitalcameraworld.com/buying-guides/the-best-bird-feeder-camera"
-   ]
-  },
-  {
-   "product": "Kiwibit Bird Feeder 2 Pro Lifetime AI",
-   "brand": "Kiwibit",
-   "ours": "kiwibit-bird-feeder-2-pro-lifetime-ai-included",
-   "link": "program",
-   "url": "https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel-lifetime-ai",
-   "price": "$259.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "price": "Feeder-only offer advertised with a $20 automatic discount from the $279.99 variant price",
-    "bird_capture": "4K autofocus, 1080p at 120 fps with SD card or cloud storage",
-    "bird_build": "5 W solar roof, 1.7 L dual-compartment hopper",
-    "bird_id": "Lifetime automatic ID on this exact variant"
-   },
-   "tested_by": [
-    "Amy Draiss, Gardening Know How, used automatic species ID and documented the 120 fps mode and 512 GB microSD option. https://www.gardeningknowhow.com/garden-how-to/shop/kiwibit-bird-feeder-2-pro-review"
-   ]
-  },
-  {
-   "product": "Birdfy Cam 4K",
-   "brand": "Birdfy",
-   "ours": "",
-   "link": "store-no-record",
-   "url": "https://www.birdfy.com/products/birdfy-cam-2-4k?variant=53088226902296",
-   "price": "$99.99",
-   "price_read": "2026-12-21",
-   "figures": {
-    "bird_capture": "Standalone camera for an existing feeder, 4K at 20 fps, 720p at 120 fps",
-    "bird_build": "IP66, integrated 2 W panel and 9,000 mAh battery",
-    "bird_id": "Free automatic species ID",
-    "wifi_band": "2.4 and 5 GHz"
-   },
-   "tested_by": []
   }
  ],
  "lines": [
+  {
+   "id": "no-subscription-overall",
+   "ptype": "finder",
+   "shape": "",
+   "question": "What is the best pet camera with no subscription?",
+   "axes": {
+    "subscription": "$0 for recorded video",
+    "alerts": "free bark, meow and pet detection"
+   },
+   "why": "Many cameras stream for free but charge for saved clips or pet alerts. The Tapo C260 records to a microSD card up to 512 GB, and HomeCamCafe lists its pet, bark and meow detection as free.",
+   "sources": [
+    "https://www.homecamcafe.com/tapo-c260-review/",
+    "https://www.tapo.com/us/product/tapo-c260-security-camera/specs",
+    "https://www.eufy.com/products/t8417121"
+   ],
+   "asked": "Google completes 'best pet camera' with 'without subscription reddit', 'with no subscription' and 'for cats without subscription': https://suggestqueries.google.com/complete/search?client=firefox&q=best+pet+camera+ . ChatGPT asked about fees in 5 of 6 chats.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "TP-Link Tapo C260",
+     "why": "$59.99, 4K, 360-degree coverage, microSD to 512 GB, 2.4 and 5 GHz, and free pet, bark and meow detection."
+    },
+    {
+     "product": "eufy Indoor Cam E30",
+     "why": "$59.99 on Amazon, 4K with pet tracking and local recording, but the card limit is 128 GB and it is 2.4 GHz only."
+    },
+    {
+     "product": "TP-Link Tapo C120",
+     "why": "$34.99, 2K with microSD to 512 GB, but the view is fixed."
+    }
+   ],
+   "ours": [
+    "tp-link-tapo-c260",
+    "tp-link-tapo-c120",
+    "https://www.amazon.com/dp/B0FMKCP7TG"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "This is the most searched question here and we only answer narrower versions (4K, under $50, treats, robots). Say plainly that the microSD card costs extra. HomeCamCafe notes the C260's IR glows faintly red and that setup took about 15 minutes of firmware updates. The Reolink E1 Pro is HomeCamCafe's second pick; check its price.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "tp-link-tapo-c260, tp-link-tapo-c120, https://www.amazon.com/dp/B0FMKCP7TG",
+    "demand": 0.0,
+    "value": 0.3,
+    "prior": 0.12,
+    "score": 0.018
+   }
+  },
+  {
+   "id": "product-petcube-play-2",
+   "ptype": "product",
+   "shape": "",
+   "question": "What is the best cat camera with a laser under $100?",
+   "axes": {
+    "play": "has a laser",
+    "price": "100"
+   },
+   "why": "Few cameras have a laser you can steer from a phone. The Petcube Play 2 does, with an autoplay mode, and is $79.99 today.",
+   "sources": [
+    "https://petcube.com/play-2/",
+    "https://technomeow.com/best-cat-cameras/",
+    "https://thewearify.com/best-cat-cam/"
+   ],
+   "asked": "'Cat camera with laser' is the second Google completion: https://suggestqueries.google.com/complete/search?client=firefox&q=cat+camera+with+ . 'petcube play 2' is third for 'petcube'.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Petcube Play 2",
+     "why": "$79.99, laser with live control and autoplay, 160-degree 1080p view."
+    },
+    {
+     "product": "ZUMIMALL Pet Camera with Laser Toy",
+     "why": "$41.99 on Amazon, 2K, with a custom laser path. The Wearify says the dot is hard to see in bright rooms."
+    }
+   ],
+   "ours": [
+    "https://petcube.com/play-2/",
+    "https://www.amazon.com/dp/B0F1TMFNLZ"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only two current products under $100 were confirmed. The eufy D605 appears in laser lists, but Reviewed lists it as unavailable. Without Petcube Care there is no video history. MeowPod's $199.99 price for the Play 2 is out of date.",
+   "product": {
+    "brand": "Petcube",
+    "name": "Petcube Play 2",
+    "url": "https://petcube.com/play-2/",
+    "variant": "",
+    "price": "$79.99",
+    "program": "awin:petcube"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://petcube.com/play-2/, https://www.amazon.com/dp/B0F1TMFNLZ",
+    "demand": null,
+    "value": 0.3,
+    "prior": 0.17,
+    "score": 0.051
+   }
+  },
+  {
+   "id": "robot-laser",
+   "ptype": "finder",
+   "shape": "",
+   "question": "Which robot pet camera has a laser that plays with my cat while I'm out?",
+   "axes": {
+    "play": "laser runs by itself",
+    "view": "drives"
+   },
+   "why": "In Enabot's range the cheaper robots have the laser and the dearer ones do not. The Air 2S and Air 2 Plus FAQs both answer no.",
+   "sources": [
+    "https://www.enabot.com/support/ebo-se-2",
+    "https://www.enabot.com/support/ebo-mini-sport",
+    "https://www.enabot.com/support/ebo-air-2s",
+    "https://store.enabot.com/pages/support-ebo-air-2-plus"
+   ],
+   "asked": "'Cat camera with laser': https://suggestqueries.google.com/complete/search?client=firefox&q=cat+camera+with+ . Enabot's FAQs answer the laser question for the Mini, Mini Sport, Air 2S, Air 2 Plus and ROLA Mini.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "$159.99, or $150.40 with our code: laser during Pet Fun Patrol, records the reaction, docks itself."
+    },
+    {
+     "product": "Enabot EBO Mini Sport",
+     "why": "$249.99: scheduled 3-minute laser patrol, 48.5 dB, recognizes pets."
+    },
+    {
+     "product": "Enabot EBO Mini",
+     "why": "$199.99, or $188.00 with our code: the same scheduled laser patrol, 61 dB."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-se-2",
+    "https://store.enabot.com/products/ebo-mini-sport-familybot",
+    "enabot-ebo-mini"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "State clearly that the original EBO SE has no laser. The patrol lasts 3 minutes, so it is a play session and not all-day play.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-se-2, https://store.enabot.com/products/ebo-mini-sport-familybot, enabot-ebo-mini",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.054
+   }
+  },
+  {
+   "id": "product-ebo-mini-sport",
+   "ptype": "product",
+   "order": "O-51",
+   "shape": "",
+   "question": "Which robot pet camera under $250 can tell my dog from a person?",
+   "axes": {
+    "alerts": "robot that sorts people from pets",
+    "price": "250"
+   },
+   "why": "Enabot says the Mini Sport recognizes people and pets, filters irrelevant footage and organizes recordings, and that the standard EBO Mini lacks this.",
+   "sources": [
+    "https://www.enabot.com/support/ebo-mini-sport",
+    "https://www.prnewswire.com/news-releases/enabot-introduces-ebo-mini--mini-sport-familybots-302772171.html"
+   ],
+   "asked": "Our sales: Enabot had 6 orders in 28 days (order O-51 asks for its unlisted models). 'Pet camera robot' is completed ten ways by Google: https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+robot+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO Mini Sport",
+     "why": "$249.99, sorts people from pets, 48.5 dB, laser, 32 GB card included."
+    },
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "$179.00: the store lists AI pet recognition, but smart alerts sit in the paid Cloud+ plan."
+    },
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "$159.99: no recognition, listed as the cheaper fallback."
+    }
+   ],
+   "ours": [
+    "https://store.enabot.com/products/ebo-mini-sport-familybot",
+    "enabot-rola-petpal",
+    "enabot-ebo-se-2"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "US variant 53969899258174, in stock at $249.99 today, the same as Amazon (B0HNVK4GB7). DEALECTRIC6 has not been cart-tested on this product. Launched 2026-05-19. No independent review was found, so credit the figures to Enabot.",
+   "product": {
+    "brand": "Enabot",
+    "name": "EBO Mini Sport FamilyBot",
+    "url": "https://store.enabot.com/products/ebo-mini-sport-familybot",
+    "variant": "US Plug (53969899258174)",
+    "price": "$249.99",
+    "program": "awin:enabot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-51, explore): Enabot: 6 orders in 28 days, 4 this week, on 11 records; two orders fit two products each. Leads: Enabot. List what Enabot's US store sells that we do not: every current EBO and ROLA model and bundle, and the accessories sold with them.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://store.enabot.com/products/ebo-mini-sport-familybot, enabot-rola-petpal, enabot-ebo-se-2",
+    "demand": null,
+    "value": 0.9,
+    "prior": 0.17,
+    "score": 0.459,
+    "order": "O-51"
+   }
+  },
+  {
+   "id": "robot-quiet-under-250",
+   "ptype": "finder",
+   "order": "O-38",
+   "shape": "",
+   "question": "What is the quietest robot pet camera under $250 for a nervous cat?",
+   "axes": {
+    "noise": "48.5",
+    "price": "250"
+   },
+   "why": "Enabot rates the brushless Mini Sport at 48.5 dB. The Mini and SE 2 are listed at 61 dB.",
+   "sources": [
+    "https://www.enabot.com/support/ebo-mini-sport",
+    "https://robotsrated.com/robots/enabot-ebo-mini/",
+    "https://robotsrated.com/robots/enabot-ebo-se-2/",
+    "https://www.enabot.com/support/rola-petpal"
+   ],
+   "asked": "How-To Geek's EBO SE review complains that the wheels are loud like an RC car: https://www.howtogeek.com/80464/ebo-se-review-a-cute-fun-and-misguided-toy-for-cat-owners/ . The PetPal FAQ answers whether its noise will disturb the family.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO Mini Sport",
+     "why": "48.5 dB, brushless motor, $249.99."
+    },
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "61 dB, $159.99."
+    },
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "56.4-63.7 dB within 30 cm in a 44.7 dB room, $179.00."
+    }
+   ],
+   "ours": [
+    "https://store.enabot.com/products/ebo-mini-sport-familybot",
+    "enabot-ebo-se-2",
+    "enabot-rola-petpal"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "All figures are the maker's. Above $250, the EBO Max is listed at 53 dB and the Air 2 Plus at 55 dB. The EBO X's 26 dB claim is far below the rest and has no independent test. No dB figure was found for the SE or Air 2S.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://store.enabot.com/products/ebo-mini-sport-familybot, enabot-ebo-se-2, enabot-rola-petpal",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.162,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-under-200",
+   "ptype": "numbered",
+   "order": "O-38",
+   "shape": "",
+   "question": "What is the best robot pet camera under $200?",
+   "axes": {
+    "price": "200",
+    "view": "drives"
+   },
+   "why": "$200 is a budget ChatGPT offers shoppers. Four Enabot robots that dock themselves cost less than that today, and they differ on laser, treats and picture.",
+   "sources": [
+    "https://store.enabot.com/products/ebo-se-2-familybot",
+    "https://store.enabot.com/products/rola-petpal-robot-pet-companion",
+    "https://store.enabot.com/products/ebo-se-familybot"
+   ],
+   "asked": "ChatGPT offered $100-200 and $200 as budgets in 4 of 6 chats. 'Best pet camera robot' is a Google completion: https://suggestqueries.google.com/complete/search?client=firefox&q=best+pet+camera+ . Our sales: the EBO SE sold on 2026-12-25 (O-38).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "$150.40 with our code: 2K, laser, route memory for docking, Wi-Fi 6, 32 GB card."
+    },
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "$168.26 with our code: drops treats, 2.5K, crosses 15 mm."
+    },
+    {
+     "product": "Enabot EBO SE",
+     "why": "$130.66 with our code: cheapest that docks itself, 1080p, no laser."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-se-2",
+    "enabot-rola-petpal",
+    "enabot-ebo-se",
+    "enabot-rola-mini",
+    "enabot-ebo-mini"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Give one pick per need: play, treats, lowest price. The ROLA Mini has no dock. The EBO Air 2 is out of stock at Enabot today but listed at $199.00 on Amazon (B0DZHG4LZK).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-se-2, enabot-rola-petpal, enabot-ebo-se, enabot-rola-mini, enabot-ebo-mini",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.43,
+    "score": 0.581,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-300-vs-400",
+   "ptype": "numbered",
+   "order": "O-38",
+   "shape": "",
+   "question": "Is a $400 robot pet camera worth it over a $300 one?",
+   "axes": {
+    "price": "300",
+    "alerts": "tracks pets"
+   },
+   "why": "The two robots at these prices share a 5,000 mAh battery, a 10 mm obstacle limit and nine custom routes. The dearer one adds 3K video, tracking of pets and one-tap privacy.",
+   "sources": [
+    "https://www.enabot.com/home-robot/ebo-air-2s",
+    "https://www.enabot.com/home-robot/ebo-air-2-plus",
+    "https://robotsrated.com/robots/enabot-ebo-air-2-plus/"
+   ],
+   "asked": "'enabot ebo air 2 plus vs air 2s' is a Google completion: https://suggestqueries.google.com/complete/search?client=firefox&q=enabot+ebo+air+2+plus+vs+ . Our sales: the Air 2 Plus sold twice and the Air 2S once in 28 days (O-38).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO Air 2S",
+     "why": "$281.06 with our code: same battery, routes and obstacle limit, 2.5K."
+    },
+    {
+     "product": "Enabot EBO Air 2 Plus",
+     "why": "$375.06 with our code: 3K, follows people and pets, one-tap privacy."
+    },
+    {
+     "product": "Enabot EBO Max",
+     "why": "$564.00 with our code: 4K and 12 mm, but up to 3 hours of driving against 4."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-air-2s",
+    "enabot-ebo-air-2-plus",
+    "enabot-ebo-max"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Chewy listed the Air 2 Plus at $319.99 and Best Buy at $349.99 on 2026-12-28, both below our code price, which shrinks the real gap. Recheck both. HomeRobotHQ read the Air 2S as low as $239 in the prior 90 days.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-air-2s, enabot-ebo-air-2-plus, enabot-ebo-max",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.43,
+    "score": 0.581,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-follows-pet",
+   "ptype": "finder",
+   "order": "O-38",
+   "shape": "",
+   "question": "Which robot pet camera follows my dog around by itself?",
+   "axes": {
+    "alerts": "tracks pets",
+    "view": "drives"
+   },
+   "why": "Most robots have to be driven from the phone. Enabot says the Air 2 Plus recognizes people and pets and can follow as they move.",
+   "sources": [
+    "https://www.enabot.com/support/ebo-air-2-plus",
+    "https://www.enabot.com/home-robot/ebo-max",
+    "https://robotsrated.com/robots/enabot-ebo-air-2-plus/"
+   ],
+   "asked": "'Pet camera that moves around': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+that+ . ChatGPT lists automatic pet tracking as a feature to choose. Our sales: the Air 2 Plus sold twice (O-38).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO Air 2 Plus",
+     "why": "Follows people and pets, 3K, up to 4 hours of driving, $375.06 with our code."
+    },
+    {
+     "product": "Enabot EBO Max",
+     "why": "AI tracking follows pets, 4K, up to 3 hours of driving, $564.00 with our code."
+    },
+    {
+     "product": "Enabot EBO Air 2S",
+     "why": "AI tracking, though Enabot's page describes it following a person, $281.06 with our code."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-air-2-plus",
+    "enabot-ebo-max",
+    "enabot-ebo-air-2s"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Lead with the honest limit: The Scotsman's tester, as reported by Robots Rated, said tracking now and then lost his dog and he had to restart it. Open the original review. Enabot's EBO X FAQ calls pet following planned.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-air-2-plus, enabot-ebo-max, enabot-ebo-air-2s",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.162,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-under-4-inch-sofa",
+   "ptype": "numbered",
+   "order": "O-38",
+   "shape": "",
+   "question": "Which robot pet camera fits under a sofa with 4 inches of space?",
+   "axes": {
+    "height": "4"
+   },
+   "why": "The small EBO robots are 3.5 inches tall and Enabot asks for 9 cm of clearance. The Air 2 Plus needs 11 cm, about 4.3 inches, so a 4-inch gap rules it out.",
+   "sources": [
+    "https://www.enabot.com/home-robot/ebo-se-2",
+    "https://www.enabot.com/home-robot/ebo-mini",
+    "https://www.enabot.com/home-robot/ebo-air-2-plus",
+    "https://robotsrated.com/robots/enabot-ebo-se-2/",
+    "https://petsmartify.com/enabot-ebo-se-ultimate-pet-camera-robot/"
+   ],
+   "asked": "Bot Planet recommends the EBO SE for pets that hide because it fits under sofas: https://botplanet.io/robots/pet-camera-robots/enabot/ . Our sales: the EBO SE sold on 2026-12-25 (O-38).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "89 mm tall, 9 cm clearance, 2K, laser, $150.40 with our code."
+    },
+    {
+     "product": "Enabot EBO SE",
+     "why": "89 mm tall, 1080p, $130.66 with our code."
+    },
+    {
+     "product": "Enabot EBO Mini",
+     "why": "89 mm tall, 9 cm clearance, $188.00 with our code."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-se-2",
+    "enabot-ebo-se",
+    "enabot-ebo-mini"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Explain that clearance is not climbing height. The Air 2S is 111 mm and the ROLA Mini 110 mm, both over 4 inches. The page on driving around rugs and low furniture is a sibling; link the two.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-se-2, enabot-ebo-se, enabot-ebo-mini",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.43,
+    "score": 0.581,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-carpet-10mm",
+   "ptype": "numbered",
+   "order": "O-38",
+   "shape": "",
+   "question": "Which robot pet camera can drive on 10 mm carpet?",
+   "axes": {
+    "mobility": "10"
+   },
+   "why": "Enabot rates the small EBO robots for 6 mm and warns that thick pile may slow them. It states 10 mm for the Air 2S, 12 mm for the Max and 15 mm for the PetPal.",
+   "sources": [
+    "https://www.enabot.com/support/ebo-air-2s",
+    "https://www.enabot.com/support/ebo-se-2",
+    "https://www.enabot.com/support/ebo-max",
+    "https://robotsrated.com/robots/enabot-rola-petpal/",
+    "https://cameralookout.com/enabot-rola-petpal-review/"
+   ],
+   "asked": "Enabot's FAQs answer the carpet question for the SE, SE 2, Mini, Mini Sport, Air 2S and Air 2 Plus: https://www.enabot.com/support/ebo-air-2s . Our sales: the Air 2S and Air 2 Plus sold (O-38).",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "15 mm obstacle limit. Camera Lookout says The AU Review found good carpet performance."
+    },
+    {
+     "product": "Enabot EBO Max",
+     "why": "12 mm limit, but the Irish Examiner still needed ramps over saddle boards."
+    },
+    {
+     "product": "Enabot EBO Air 2S",
+     "why": "Enabot says it runs on carpet and crosses surfaces up to 10 mm."
+    }
+   ],
+   "ours": [
+    "enabot-rola-petpal",
+    "enabot-ebo-max",
+    "enabot-ebo-air-2s",
+    "enabot-ebo-air-2-plus"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The carpet answer on the Air 2 Plus FAQ names the Air 2, while the Air 2's own FAQ says 6 mm. Do not quote it as a Plus figure. The doorway-lip page covers hard thresholds; keep this one on pile.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-rola-petpal, enabot-ebo-max, enabot-ebo-air-2s, enabot-ebo-air-2-plus",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.43,
+    "score": 0.581,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-finds-dock-under-300",
+   "ptype": "numbered",
+   "order": "O-38",
+   "shape": "",
+   "question": "Which robot pet camera under $300 can find its charger from another room?",
+   "axes": {
+    "price": "300",
+    "mobility": "V-SLAM return"
+   },
+   "why": "Cheap robots dock by infrared at short range: Enabot says the EBO SE has to start within 2 meters. The Air 2S maps the home with V-SLAM and is $299.",
+   "sources": [
+    "https://www.enabot.com/home-robot/ebo-se",
+    "https://www.enabot.com/home-robot/ebo-air-2s",
+    "https://www.enabot.com/support/ebo-se-2"
+   ],
+   "asked": "Our sales: the Air 2S sold on 2026-12-19 (O-38). The price cap is our judgement.",
+   "hunch": true,
+   "top3": [
+    {
+     "product": "Enabot EBO Air 2S",
+     "why": "V-SLAM plus infrared, 5,000 mAh, $281.06 with our code."
+    },
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "Infrared plus route memory, $150.40 with our code."
+    },
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "Infrared docking. Digital Camera World, via Robots Rated, saw it dock about 90% of the time. $168.26 with our code."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-air-2s",
+    "enabot-ebo-se-2",
+    "enabot-rola-petpal"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Mapping is not a guarantee: The Irish Times found the V-SLAM EBO Max marooned away from its dock. The broad self-docking page exists; this one is about distance from the dock.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-air-2s, enabot-ebo-se-2, enabot-rola-petpal",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.43,
+    "score": 0.406,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "robot-dock-or-long-battery",
+   "ptype": "finder",
+   "order": "O-38",
+   "shape": "",
+   "question": "Should I get a robot pet camera that docks itself or one that lasts weeks on a charge?",
+   "axes": {
+    "mobility": "dock or no dock"
+   },
+   "why": "The ROLA Mini has no dock and Enabot claims up to 25 days per charge. The EBO SE and SE 2 claim 4 to 7 hours but return to a dock.",
+   "sources": [
+    "https://www.enabot.com/support/rola-mini",
+    "https://robotsrated.com/robots/enabot-rola-mini/",
+    "https://robotsrated.com/robots/enabot-ebo-se-2/"
+   ],
+   "asked": "'enabot rola mini vs ebo se' and 'enabot rola vs ebo' are Google completions: https://suggestqueries.google.com/complete/search?client=firefox&q=enabot+rola+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "Docks itself with infrared and route memory, $150.40 with our code."
+    },
+    {
+     "product": "Enabot ROLA Mini",
+     "why": "Up to 25 days claimed, no dock, crosses 10 mm, $158.86 with our code."
+    },
+    {
+     "product": "Enabot EBO SE",
+     "why": "Docks itself by infrared, $130.66 with our code."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-se-2",
+    "enabot-rola-mini",
+    "enabot-ebo-se"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Enabot does not state the use behind the 25-day figure, so do not present it as driving time. The ROLA Mini is $161.99 on Amazon today (B0DDC9DZKK).",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-se-2, enabot-rola-mini, enabot-ebo-se",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.162,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "moving-vs-treat-camera",
+   "ptype": "finder",
+   "order": "O-38",
+   "shape": "",
+   "question": "My dog wanders between rooms all day. Do I need a camera that drives or a treat camera?",
+   "axes": {
+    "view": "drives",
+    "treat": "yes"
+   },
+   "why": "A treat camera covers the room it sits in. A robot can change rooms, and one Enabot model also drops treats.",
+   "sources": [
+    "https://store.enabot.com/products/rola-petpal-robot-pet-companion",
+    "https://www.enabot.com/home-robot/ebo-air-2-plus",
+    "https://shopus.furbo.com/products/furbo-360-dog-cam-only"
+   ],
+   "asked": "'Pet camera multiple rooms': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+multiple+ . 'Pet camera robot with treat dispenser': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+robot+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "Drives and drops treats, $168.26 with our code, but no pre-set patrol route."
+    },
+    {
+     "product": "Enabot EBO Air 2 Plus",
+     "why": "Scheduled routes through rooms and pet tracking, no treats, $375.06 with our code."
+    },
+    {
+     "product": "Furbo 360 Standalone Edition",
+     "why": "Stays in one room but turns, tracks, sends barking alerts and tosses treats, $129.00 on Amazon."
+    }
+   ],
+   "ours": [
+    "enabot-rola-petpal",
+    "enabot-ebo-air-2-plus",
+    "https://www.amazon.com/dp/B09GDQZLD1"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "If the dog stays in one room, the Furbo is the better buy and the page should say so. Doors, stairs and thresholds end the case for a robot.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-rola-petpal, enabot-ebo-air-2-plus, https://www.amazon.com/dp/B09GDQZLD1",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.162,
+    "order": "O-38"
+   }
+  },
+  {
+   "id": "product-rola-pettracker",
+   "ptype": "product",
+   "order": "O-51",
+   "shape": "",
+   "question": "Is there a pet GPS tracker with a camera so I can see where my cat is?",
+   "axes": {
+    "connection": "needs a SIM",
+    "view": "worn on the collar"
+   },
+   "why": "Trackers such as the Fi Series 3+ have GPS and no camera. The ROLA PetTracker has both, weighs 70 g and needs a Nano SIM.",
+   "sources": [
+    "https://the-gadgeteer.com/2025/01/16/rola-pettracker-review-gps-tracker-with-camera-for-your-cat-or-dog/",
+    "https://www.digitalcameraworld.com/photography/pet-photography/enabot-rola-pet-tracker-review",
+    "https://petsciencereview.com/blog/best-dog-gps-camera-collar/"
+   ],
+   "asked": "'Cat camera with gps' and 'cat camera with tracker': https://suggestqueries.google.com/complete/search?client=firefox&q=cat+camera+with+ . 'enabot rola pettracker': https://suggestqueries.google.com/complete/search?client=firefox&q=enabot+rola+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot ROLA PetTracker",
+     "why": "$59.00, GPS plus live camera, 3-5 days of battery stated."
+    },
+    {
+     "product": "Fi Series 3+",
+     "why": "GPS only, no camera, membership required."
+    }
+   ],
+   "ours": [
+    "https://store.enabot.com/products/rola-pettracker-gps-tracker-for-pets"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Only one product with both functions was confirmed. The Gadgeteer says the SIM includes 100 MB, top-ups expire after 30 days, and recording must be started by hand. Its reviewer's 13 lb cat found it large, so small cats are a no. Video is 480p in The Gadgeteer and 480p to 1080p in Digital Camera World. Find Enabot's US data prices and minimum pet weight before publishing.",
+   "product": {
+    "brand": "Enabot",
+    "name": "ROLA PetTracker GPS Tracker with Camera",
+    "url": "https://store.enabot.com/products/rola-pettracker-gps-tracker-for-pets",
+    "variant": "Moonlight White / US Version (49945825083710)",
+    "price": "$59.00",
+    "program": "awin:enabot"
+   },
+   "first_seen": "2026-12-30",
+   "order_brief": "Ordered by the learning loop (O-51, explore): Enabot: 6 orders in 28 days, 4 this week, on 11 records; two orders fit two products each. Leads: Enabot. List what Enabot's US store sells that we do not: every current EBO and ROLA model and bundle, and the accessories sold with them.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://store.enabot.com/products/rola-pettracker-gps-tracker-for-pets",
+    "demand": null,
+    "value": 0.9,
+    "prior": 0.17,
+    "score": 0.459,
+    "order": "O-51"
+   }
+  },
+  {
+   "id": "product-arenti-a4-temperature",
+   "ptype": "product",
+   "shape": "",
+   "question": "Which pet camera warns me if the room gets too hot or cold?",
+   "axes": {
+    "environment": "temperature alerts"
+   },
+   "why": "Most indoor pet cameras have no temperature sensor, and Blink says its plug-in Mini has none. Arenti's A4 camera sends alerts for room temperature and humidity changes.",
+   "sources": [
+    "https://arenti.com/products/ainanny-a4-baby-monitor-1-camera",
+    "https://smartcamguide.com/blink-outdoor-4-temperature-alerts-calibration-limits/",
+    "https://support.blinkforhome.com/camera-settings/new-app-layout"
+   ],
+   "asked": "'Pet camera with temperature sensor': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+with+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Arenti AInanny A4 (camera only)",
+     "why": "$69.99, temperature and humidity alerts, 355-degree pan, tracking, SD card, 2.4 and 5 GHz."
+    },
+    {
+     "product": "Blink Outdoor 4",
+     "why": "$69.99 on Amazon, alerts limited to 40-90 F, needs a Sync Module that is not included."
+    },
+    {
+     "product": "Waggle 4G Pet Monitor Lite and Camera Bundle",
+     "why": "$170.56 on Amazon, sends temperature alerts without Wi-Fi, but needs a paid 4G plan."
+    }
+   ],
+   "ours": [
+    "https://arenti.com/products/ainanny-a4-baby-monitor-1-camera",
+    "https://www.amazon.com/dp/B0B1N7LJD3",
+    "https://www.amazon.com/dp/B0FBMBPZ47"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "The A4 is sold as a baby camera; say so. Check that it works from the phone app away from home without the screen, and its alert thresholds. A Wi-Fi camera goes silent in a power or internet cut, which matters for a pet's safety.",
+   "product": {
+    "brand": "Arenti",
+    "name": "AInanny A4 Baby Monitor (1 camera)",
+    "url": "https://arenti.com/products/ainanny-a4-baby-monitor-1-camera",
+    "variant": "62856283783327",
+    "price": "$69.99",
+    "program": "awin:arenti"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://arenti.com/products/ainanny-a4-baby-monitor-1-camera, https://www.amazon.com/dp/B0B1N7LJD3, https://www.amazon.com/dp/B0FBMBPZ47",
+    "demand": null,
+    "value": 0.4,
+    "prior": 0.17,
+    "score": 0.068
+   }
+  },
+  {
+   "id": "no-wifi-4g",
+   "ptype": "finder",
+   "shape": "",
+   "question": "Which pet camera works without Wi-Fi in a car, RV or hotel room?",
+   "axes": {
+    "connection": "4G with a paid plan"
+   },
+   "why": "Live view away from Wi-Fi needs a camera with its own cellular plan. Waggle's 4G plans run from $24.99 a month or $199 a year for each camera.",
+   "sources": [
+    "https://mywaggle.com/pages/waggle-subscription-explained",
+    "https://www.thewaywardhome.com/waggle-pet-camera-review/",
+    "https://arenti.com/products/go3g-4g-lte-security-camera"
+   ],
+   "asked": "'Pet camera without wifi' and 'pet camera for car / hotel room / rv': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+without+ and https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+for+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Waggle RV 4G Mini Camera",
+     "why": "$79.00 plus the plan. Tested by The Wayward Home, which found slow clips and short motion range."
+    },
+    {
+     "product": "Arenti GO3G",
+     "why": "$39.99, the lowest camera price of the three, 4G LTE."
+    },
+    {
+     "product": "Waggle 4G TravelCam",
+     "why": "$79.00 plus the same plan."
+    }
+   ],
+   "ours": [
+    "https://arenti.com/products/go3g-4g-lte-security-camera"
+   ],
+   "ours_rank": 2,
+   "covered_by": "",
+   "notes": "Do not publish until Arenti's US data plan price is read on its own page or app, because the plan decides the total cost. Ours could move to first if it is cheaper than $199 a year. Explain the hotspot option, and never suggest a camera makes a hot car safe.",
+   "product": {
+    "brand": "Arenti",
+    "name": "GO3G 4G LTE Security Camera",
+    "url": "https://arenti.com/products/go3g-4g-lte-security-camera",
+    "variant": "62817539424415",
+    "price": "$39.99",
+    "program": "awin:arenti"
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://arenti.com/products/go3g-4g-lte-security-camera",
+    "demand": 0.0,
+    "value": 0.4,
+    "prior": 0.12,
+    "score": 0.019
+   }
+  },
+  {
+   "id": "tells-pets-apart",
+   "ptype": "finder",
+   "shape": "",
+   "question": "Which pet camera can tell my two cats apart?",
+   "axes": {
+    "alerts": "tells pets apart"
+   },
+   "why": "Pet detection only says that an animal moved. MeowBay reports that the Petlibro Scout includes multi-pet recognition without a plan.",
+   "sources": [
+    "https://meowbay.com/petlibro-scout-smart-camera-review/",
+    "https://techcrunch.com/2025/06/27/petlibros-new-smart-camera-uses-ai-to-describe-your-pets-movements-and-its-adorable",
+    "https://www.enabot.com/home-robot/ebo-max"
+   ],
+   "asked": "ChatGPT used 'recognizes individual pets' and 'multiple cats' to split its picks in the broad chats supplied with this job.",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Petlibro Scout Smart Camera",
+     "why": "$79.99, free multi-pet recognition and tracking, but saved video needs the cloud plan."
+    },
+    {
+     "product": "SiiPet PawTrack",
+     "why": "$47.49 on Amazon, 4K, listed with multi-pet ID."
+    },
+    {
+     "product": "Enabot EBO Max",
+     "why": "Tracks pets, but Enabot warns that similar-looking pets may not always be distinguishable."
+    }
+   ],
+   "ours": [
+    "https://www.amazon.com/dp/B0F93Z2V7C",
+    "https://www.amazon.com/dp/B0G1S9MDM2",
+    "enabot-ebo-max"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "TechCrunch reported two pet profiles in June 2025; get the current limit from Petlibro. Confirm on SiiPet's page whether multi-pet ID is free. Neither has an independent accuracy test that was found. Petlibro also has a $38.00 Amazon listing (B0F93ZBTZB); check that it is the same camera.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "first_seen": "2026-12-30",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "https://www.amazon.com/dp/B0F93Z2V7C, https://www.amazon.com/dp/B0G1S9MDM2, enabot-ebo-max",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.054
+   }
+  },
+  {
+   "id": "product-ebo-se-2",
+   "ptype": "finder",
+   "order": "O-38",
+   "shape": "",
+   "question": "What is the cheapest robot pet camera that docks itself and works on 5 GHz Wi-Fi?",
+   "axes": {
+    "price": "lowest",
+    "mobility": "self-docking",
+    "connection": "2.4 and 5 GHz"
+   },
+   "why": "Enabot's own comparison says the EBO SE supports 5 GHz and returns to its dock by infrared, so the $139 SE wins this and not the $159.99 SE 2.",
+   "sources": [
+    "https://www.enabot.com/support/ebo-mini",
+    "https://store.enabot.com/products/ebo-se-familybot",
+    "https://www.enabot.com/home-robot/ebo-se"
+   ],
+   "asked": "Our sales: the EBO SE sold on 2026-12-25 (O-38). 'Pet camera robot with wi fi': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+robot+",
+   "hunch": false,
+   "top3": [
+    {
+     "product": "Enabot EBO SE",
+     "why": "$130.66 with our code, 5 GHz, infrared docking from within 2 m."
+    },
+    {
+     "product": "Enabot EBO SE 2",
+     "why": "$150.40 with our code, Wi-Fi 6 and route memory."
+    },
+    {
+     "product": "Enabot ROLA PetPal",
+     "why": "$168.26 with our code, 2.4 or 5 GHz, infrared docking."
+    }
+   ],
+   "ours": [
+    "enabot-ebo-se",
+    "enabot-ebo-se-2",
+    "enabot-rola-petpal"
+   ],
+   "ours_rank": 1,
+   "covered_by": "",
+   "notes": "Corrected from the earlier map: same id and question, now a finder led by the EBO SE. The old product line failed its gates.",
+   "product": {
+    "brand": "",
+    "name": "",
+    "url": "",
+    "variant": "",
+    "price": "",
+    "program": ""
+   },
+   "status": "failed:gates",
+   "run": "2026-12-21-pf-55",
+   "first_seen": "2026-12-08",
+   "order_brief": "Ordered by the learning loop (O-38, exploit): Enabot: 4 orders this week against 1 (6 and $91 in 28 days), all code-only, starting the day after last week's 34 pet-camera pages went live; ChatGPT read those pages 14 times, the most of any ordered finder set. Leads: enabot-ebo-air-2-plus; enabot-ebo-air-2s; enabot-ebo-se. Pages whose honest answer is an Enabot robot that sold (EBO Air 2 Plus twice, Air 2S, SE): which EBO for which home (the models against each other on battery, treat tossing, night vision, floor type), a moving camera against a fixed treat camera for one named need, and what works without a subscription. Price after DEALECTRIC6 on each. Bird feeder questions belong to the bird-feeder-camera cluster, not here.",
+   "gate": {
+    "date": "2026-12-30",
+    "passed": true,
+    "ours": "enabot-ebo-se, enabot-ebo-se-2, enabot-rola-petpal",
+    "demand": 0.0,
+    "value": 0.9,
+    "prior": 0.12,
+    "score": 0.162,
+    "order": "O-38"
+   }
+  },
   {
    "id": "treat-no-subscription",
    "ptype": "finder",
    "shape": "",
    "question": "Which pet camera with a treat dispenser works without a monthly subscription?",
    "axes": {
-    "treat": "Remote dispensing",
-    "subscription": "Outright purchase and no plan for the core feature"
+    "treat": "yes",
+    "subscription": "$0"
    },
-   "why": "Arenti adds local playback to the core camera and dispenser functions. Petcube and Furbo support remote interaction on their outright purchase paths, with advanced service features sold separately.",
+   "why": "Petcube and Furbo both sell versions that need no plan beside versions that require one.",
    "sources": [
-    "https://arenti.com/products/pet-3t-camera-treat-dispenser",
-    "https://arenti.com/pages/faq-product-pet-3t",
-    "https://petcube.com/bites-2-lite/",
-    "https://shopus.furbo.com/products/furbo-mini-360-cam",
-    "https://help.furbo.com/hc/en-us/articles/17462722245785-Basic-Features-you-can-use-without-Furbo-Nanny"
+    "https://petcube.com/care-bundle/",
+    "https://shopus.furbo.com/products/furbo-360-dog-cam-only"
    ],
-   "asked": "The supplied ChatGPT sample repeatedly offered subscription and treat-dispensing choices. Google US suggests both phrases. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
+   "asked": "'Dog camera with treats no subscription': https://suggestqueries.google.com/complete/search?client=firefox&q=dog+camera+with+",
    "hunch": false,
    "top3": [
     {
-     "product": "Arenti Pet 3T",
-     "why": "$79.99, remote dispensing and microSD up to 256 GB for replay without cloud storage."
-    },
-    {
      "product": "Petcube Bites 2 Lite",
-     "why": "$69.99, remote tossing and a 1.5 lb hopper. Recorded history is a Care feature."
+     "why": "1.5 lb hopper, $99.99 at Petcube and $79.99 on Amazon."
     },
     {
-     "product": "Furbo Mini 360°",
-     "why": "$79.00 on the outright store SKU, rotating view and about 10 small treats."
+     "product": "Furbo 360 Standalone Edition",
+     "why": "100 pieces, rotates, barking alerts, $129.00 on Amazon."
+    },
+    {
+     "product": "Arenti Pet 3T",
+     "why": "$72.00 with our code, 0.5 L hopper."
     }
    ],
    "ours": [
-    "arenti-pet-3t",
-    "petcube-bites-2-lite"
+    "petcube-bites-2-lite",
+    "https://www.amazon.com/dp/B09GDQZLD1",
+    "arenti-pet-3t"
    ],
    "ours_rank": 1,
    "covered_by": "pet-camera-with-treat-dispenser-no-subscription",
-   "notes": "Ranked by what the household retains without paying. Compare the $169 Furbo Dog Standalone if a rotating view and a larger hopper matter more than price.",
+   "notes": "Prices changed since the page was built; see pages_to_fix. Amazon's $19.99 Bites 2 Lite listing requires a subscription.",
    "product": {
     "brand": "",
     "name": "",
@@ -844,31 +1890,29 @@
    "shape": "",
    "question": "What is the best pet camera with a treat dispenser under $100?",
    "axes": {
-    "price": "Under $100 including mandatory payments",
-    "treat": "Remote dispensing"
+    "treat": "yes",
+    "price": "100"
    },
-   "why": "A $100 cap buys a full-size treat dispenser outright. Petcube’s $9.99 monthly Care Bundle requires a 12-month commitment, which totals $119.88.",
+   "why": "Three treat cameras can be bought outright under $100 today, and they hold very different amounts.",
    "sources": [
     "https://petcube.com/bites-2-lite/",
-    "https://petcube.com/care-bundle/",
     "https://arenti.com/products/pet-3t-camera-treat-dispenser",
-    "https://shopus.furbo.com/products/furbo-mini-360-cam",
-    "https://www.furbo.com/blog/en/article/furbo-mini-360-launch"
+    "https://shopus.furbo.com/products/furbo-mini-360-cam"
    ],
-   "asked": "The supplied ChatGPT sample offered the $50–$100 budget and the treat-dispenser choice. The brief reports two visits to the existing page. Google US suggests the dispenser feature. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
+   "asked": "'Best pet camera with treat dispenser': https://suggestqueries.google.com/complete/search?client=firefox&q=best+pet+camera+",
    "hunch": false,
    "top3": [
     {
      "product": "Petcube Bites 2 Lite",
-     "why": "$69.99 and a 1.5 lb hopper for crunchy treats up to 1 inch."
+     "why": "1.5 lb, 160-degree view, $99.99."
     },
     {
      "product": "Arenti Pet 3T",
-     "why": "$79.99, local playback and dual-band Wi-Fi, with a tighter 15 × 15 × 10 mm treat limit."
+     "why": "0.5 L, $72.00 with our code."
     },
     {
-     "product": "Furbo Mini 360°",
-     "why": "$79.00 outright and rotating coverage, with room for about 10 small treats."
+     "product": "Furbo Mini 360",
+     "why": "About 10 treats, 2K rotating view, $79.00."
     }
    ],
    "ours": [
@@ -877,7 +1921,7 @@
    ],
    "ours_rank": 1,
    "covered_by": "best-pet-camera-with-treat-dispenser-under-100",
-   "notes": "Use the current outright Furbo SKU. The $25 Nanny Edition is a different offer with a required service purchase.",
+   "notes": "The Bites 2 Lite is one cent under the cap at Petcube.",
    "product": {
     "brand": "",
     "name": "",
@@ -888,7 +1932,7 @@
    },
    "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-21",
+    "date": "2026-12-30",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /best-pet-camera-with-treat-dispenser-under-100"
@@ -900,42 +1944,37 @@
    "shape": "",
    "question": "What is the best pet camera under $50?",
    "axes": {
-    "price": "Under $50",
-    "view": "Fixed or rotating",
-    "subscription": "Live check-ins and useful recording"
+    "price": "50"
    },
-   "why": "The budget covers a fixed 2K camera with local recording, a low-cost rotating camera, or a compact pet-branded rotating camera. Availability changes which of them can be recommended today.",
+   "why": "Under $50 a shopper can get 2K video and local recording without a plan.",
    "sources": [
     "https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera",
-    "https://www.wyze.com/products/wyze-cam-pan?variant=43754711711906",
-    "https://petcube.com/cam-360/",
-    "https://us.store.tapo.com/products/tapo-c220-camera.js",
-    "https://us.store.tapo.com/products/tapo-c216.js",
-    "https://www.wired.com/gallery/best-pet-cameras/"
+    "https://petcube.com/cam-360/"
    ],
-   "asked": "The supplied ChatGPT sample offered under $50, and WIRED has a rotating budget pick. https://www.wired.com/gallery/best-pet-cameras/",
+   "asked": "ChatGPT offered 'Under $50' as a budget.",
    "hunch": false,
    "top3": [
     {
-     "product": "Tapo C120",
-     "why": "$34.99 for 2560 × 1440, local recording and onboard barking alerts when a fixed view works."
+     "product": "TP-Link Tapo C120",
+     "why": "$34.99, 2K, microSD to 512 GB, fixed view."
     },
     {
-     "product": "Wyze Cam Pan v3",
-     "why": "$27.49 for 360° movement and continuous microSD recording when the pet moves around one room."
+     "product": "SiiPet PawTrack",
+     "why": "$47.49 on Amazon, 4K, tracks pets."
     },
     {
      "product": "Petcube Cam 360",
-     "why": "$34.99 for compact pan and tilt, two-way talk and a physical privacy position. Care adds the event history."
+     "why": "$46.99, 1080p, pans, no saved video without a plan."
     }
    ],
    "ours": [
     "tp-link-tapo-c120",
+    "https://www.amazon.com/dp/B0G1S9MDM2",
     "petcube-cam-360"
    ],
    "ours_rank": 1,
    "covered_by": "best-pet-camera-under-50",
-   "notes": "C220 and C216 single-camera US variants were out of stock. The Amazon checks did not yield an eligible new offer for either.",
+   "notes": "The Wyze Cam Pan v3 price could not be read today; check it before re-ranking.",
    "product": {
     "brand": "",
     "name": "",
@@ -955,40 +1994,38 @@
    "shape": "",
    "question": "Which pet camera sends barking alerts without a subscription?",
    "axes": {
-    "bark_alert": "Free bark-specific notification",
-    "subscription": "No required plan for the alert"
+    "alerts": "free bark detection"
    },
-   "why": "A separate dog-bark detection toggle can produce an alert specifically for barking. TP-Link calls its bark classifier a beta feature and documents a sensitivity control.",
+   "why": "The Tapo C260 lists dog bark detection, and HomeCamCafe says sound detection needs no plan.",
    "sources": [
-    "https://www.tp-link.com/us/support/faq/3895/",
-    "https://www.tapo.com/us/product/smart-camera/tapo-c120/",
-    "https://www.tapo.com/us/product/smart-camera/tapo-c260/",
-    "https://shopus.furbo.com/products/furbo-360-dog-cam-only",
-    "https://help.furbo.com/hc/en-us/articles/17462722245785-Basic-Features-you-can-use-without-Furbo-Nanny"
+    "https://www.tapo.com/us/product/tapo-c260-security-camera/specs",
+    "https://www.homecamcafe.com/tapo-c260-review/",
+    "https://shopus.furbo.com/products/furbo-360-dog-cam-only"
    ],
-   "asked": "Google US suggests best pet camera with bark alert. The supplied chats also distinguish free alerts from paid ones. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
+   "asked": "'Pet camera that detects barking': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+that+",
    "hunch": false,
    "top3": [
     {
-     "product": "Tapo C120",
-     "why": "$34.99, onboard dog-bark detection and local storage."
+     "product": "TP-Link Tapo C260",
+     "why": "Bark and meow detection, $59.99."
     },
     {
-     "product": "Tapo C260",
-     "why": "$74.99, dog-bark and cat-meow detection with pan and tilt."
+     "product": "TP-Link Tapo C120",
+     "why": "Bark detection in our record, $34.99."
     },
     {
-     "product": "Furbo 360° Dog Camera Standalone",
-     "why": "$169.00 with basic barking notifications and a dispenser included in the standalone feature set."
+     "product": "Furbo 360 Standalone Edition",
+     "why": "Barking alerts plus treats, $129.00 on Amazon."
     }
    ],
    "ours": [
+    "tp-link-tapo-c260",
     "tp-link-tapo-c120",
-    "tp-link-tapo-c260"
+    "https://www.amazon.com/dp/B09GDQZLD1"
    ],
    "ours_rank": 1,
    "covered_by": "pet-cameras-with-free-barking-alerts",
-   "notes": "A push alert, a saved event clip and a barking-duration report each need their own verification.",
+   "notes": "Tapo's C120 overview page did not mention bark detection when read today; re-source it from the C120 spec page.",
    "product": {
     "brand": "",
     "name": "",
@@ -1008,29 +2045,28 @@
    "shape": "",
    "question": "Which pet camera can drive around the house and dock itself to recharge?",
    "axes": {
-    "mobility": "Automatic return after roaming"
+    "mobility": "self-docking",
+    "view": "drives"
    },
-   "why": "The important difference is how the camera gets back. The Air 2S and Air 2 Plus offer mapped return, while the SE 2 uses route memory and infrared at a lower price.",
+   "why": "Docking ranges from infrared at short range to a V-SLAM map of the home.",
    "sources": [
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-air-2-plus-familybot",
-    "https://store.enabot.com/products/ebo-se-2-familybot",
-    "https://store.enabot.com/products/rola-petpal-robot-pet-companion"
+    "https://www.enabot.com/home-robot/ebo-air-2s",
+    "https://www.enabot.com/support/ebo-se-2"
    ],
-   "asked": "The supplied brief reports one visit to the existing docking finder. Lauren Scott explains why driving through multiple rooms is useful. https://www.digitalcameraworld.com/buying-guides/best-pet-camera",
+   "asked": "'Pet camera robot that moves': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+robot+",
    "hunch": false,
    "top3": [
     {
      "product": "Enabot EBO Air 2S",
-     "why": "$239.99, mapped return and a 10 mm obstacle limit. Lowest priced model of the two mapped Air siblings."
+     "why": "V-SLAM plus infrared, $281.06 with our code."
     },
     {
      "product": "Enabot EBO Air 2 Plus",
-     "why": "$329.00, mapped return and the same 10 mm limit, with two-way video and a higher-resolution feed."
+     "why": "V-SLAM plus infrared and scheduled patrols, $375.06 with our code."
     },
     {
      "product": "Enabot EBO SE 2",
-     "why": "$159.99, route memory plus infrared guidance, with a lower 6 mm obstacle limit."
+     "why": "Infrared plus route memory, $150.40 with our code."
     }
    ],
    "ours": [
@@ -1040,7 +2076,7 @@
    ],
    "ours_rank": 1,
    "covered_by": "pet-camera-robot-that-docks-itself-to-recharge",
-   "notes": "Use the base EBO SE at $119 as the lower-cost infrared reference. PetPal’s close-range return is suited to a tighter layout.",
+   "notes": "Add the reviewers' docking failures: The Scotsman in low light, The Irish Times on the Max.",
    "product": {
     "brand": "",
     "name": "",
@@ -1060,38 +2096,38 @@
    "shape": "",
    "question": "Which pet camera works on 5 GHz Wi-Fi?",
    "axes": {
-    "wifi_band": "5 GHz connection on a currently buyable US model"
+    "connection": "2.4 and 5 GHz"
    },
-   "why": "A camera needs explicit 5 GHz radio support to join a 5 GHz-only network. The manufacturer’s US spec identifies that radio on all three picks.",
+   "why": "Petcube's cameras and the eufy E30 are 2.4 GHz only. The Tapo C260 lists both bands.",
    "sources": [
-    "https://www.tapo.com/us/product/smart-camera/tapo-c260/",
-    "https://reolink.com/us/product/e1-zoom/",
-    "https://arenti.com/products/pet-3t-camera-treat-dispenser",
+    "https://www.tapo.com/us/product/tapo-c260-security-camera/specs",
+    "https://www.eufy.com/products/t8416121",
     "https://www.eufy.com/products/t8417121"
    ],
-   "asked": "The supplied brief identifies this as an existing Dealectric question. The maker contrast between C260 and the 2.4 GHz-only E30 establishes the actual compatibility breakpoint. https://www.eufy.com/products/t8417121",
+   "asked": "'Pet camera with wi-fi': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+with+",
    "hunch": false,
    "top3": [
     {
-     "product": "Tapo C260",
-     "why": "$74.99, dual-band and 4K with pet tracking and local storage."
+     "product": "TP-Link Tapo C260",
+     "why": "2.4 and 5 GHz, WPA3-Personal, $59.99."
     },
     {
-     "product": "Reolink E1 Zoom 4K",
-     "why": "$109.99, dual-band, 4K and 3× optical zoom for a farther-away pet."
+     "product": "eufy Indoor Cam S350",
+     "why": "Dual-band Wi-Fi 6, $99.99 on Amazon."
     },
     {
-     "product": "Arenti Pet 3T",
-     "why": "$79.99, dual-band with a treat dispenser and local storage."
+     "product": "Enabot EBO SE 2",
+     "why": "Dual-band Wi-Fi 6 and drives, $150.40 with our code."
     }
    ],
    "ours": [
     "tp-link-tapo-c260",
-    "arenti-pet-3t"
+    "https://www.amazon.com/dp/B0CD7F1M9R",
+    "enabot-ebo-se-2"
    ],
    "ours_rank": 1,
    "covered_by": "pet-camera-that-works-on-5ghz-wifi",
-   "notes": "These picks cover the base stationary camera question. The linked 5 GHz robot comparison answers a separate mobility requirement.",
+   "notes": "",
    "product": {
     "brand": "",
     "name": "",
@@ -1111,30 +2147,38 @@
    "shape": "",
    "question": "Is there a robot pet camera that dispenses treats on a schedule?",
    "axes": {
-    "mobility": "Remote driving",
-    "treat": "Time-based dispensing"
+    "treat": "yes",
+    "view": "drives"
    },
-   "why": "The PetPal’s US dispenser bundle has a documented scheduled mode and a small-snack size limit. It already has a Dealectric product record.",
+   "why": "The ROLA PetPal drives and drops treats under 12 mm.",
    "sources": [
-    "https://store.enabot.com/products/rola-petpal-robot-pet-companion",
-    "https://store.enabot.com/products/rola-petpal-robot-pet-companion.js",
-    "https://www.digitalcameraworld.com/reviews/enabot-rola-petpal-review",
-    "https://www.petsradar.com/reviews/skymee-owl-robot-review"
+    "https://www.enabot.com/support/rola-petpal",
+    "https://store.enabot.com/products/rola-petpal-robot-pet-companion"
    ],
-   "asked": "The supplied brief already has a scheduled freeze-dried-treat finder, and Digital Camera World tested scheduled dispensing on a robot. https://www.digitalcameraworld.com/reviews/enabot-rola-petpal-review",
+   "asked": "'Pet camera robot with treat dispenser': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+robot+",
    "hunch": false,
    "top3": [
     {
-     "product": "Enabot ROLA PetPal with Treat Dispenser",
-     "why": "$179.00 for the in-stock US treat bundle, with scheduled dispensing of 3–5 freeze-dried pieces under 12 mm."
+     "product": "Enabot ROLA PetPal",
+     "why": "Drives and dispenses, $168.26 with our code."
+    },
+    {
+     "product": "Arenti Pet 3T",
+     "why": "Automatic feeding plan in our record, but does not drive, $72.00 with our code."
+    },
+    {
+     "product": "Furbo 360 Standalone Edition",
+     "why": "Rotates and tosses treats, but does not drive, $129.00 on Amazon."
     }
    ],
    "ours": [
-    "enabot-rola-petpal"
+    "enabot-rola-petpal",
+    "arenti-pet-3t",
+    "https://www.amazon.com/dp/B09GDQZLD1"
    ],
    "ours_rank": 1,
    "covered_by": "pet-camera-scheduled-freeze-dried-treats",
-   "notes": "Retained as a narrow case for the existing scheduled-treat page. The Skymee Owl review establishes moving and remote dispensing. A second or third current US candidate with a verified timed schedule could not be ranked.",
+   "notes": "The variant with the dispenser is 49917248471358 at $179.00. The version with toys added is sold out.",
    "product": {
     "brand": "",
     "name": "",
@@ -1147,79 +2191,11 @@
    "run": "2026-12-13-pf-48",
    "first_seen": "2026-12-08",
    "gate": {
-    "date": "2026-12-21",
+    "date": "2026-12-30",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /pet-camera-scheduled-freeze-dried-treats"
    }
-  },
-  {
-   "id": "product-ebo-se-2",
-   "ptype": "product",
-   "order": "O-12",
-   "shape": "",
-   "question": "What is the cheapest robot pet camera that docks itself and works on 5 GHz Wi-Fi?",
-   "axes": {
-    "wifi_band": "5 GHz",
-    "mobility": "Auto-docking",
-    "price": "Lowest available US price"
-   },
-   "why": "The original EBO SE’s US spec lists both 5 GHz and infrared return. Its $119 US single-unit price puts it ahead of the SE 2.",
-   "sources": [
-    "https://store.enabot.com/products/ebo-se-familybot",
-    "https://store.enabot.com/products/ebo-se-familybot.js",
-    "https://store.enabot.com/products/ebo-se-2-familybot",
-    "https://store.enabot.com/products/rola-petpal-robot-pet-companion",
-    "https://store.enabot.com/products/ebo-air-2-familybot.js",
-    "https://store.enabot.com/products/ebo-mini-familybot"
-   ],
-   "asked": "Our sales: O-12 reports two EBO Air 2 or Air 2 Plus orders across 28 days and asks for the same purchase questions for sibling models. The docking finder has one visit in the supplied brief. https://store.enabot.com/products/ebo-se-familybot",
-   "hunch": false,
-   "top3": [
-    {
-     "product": "Enabot EBO SE",
-     "why": "$119.00, 5 GHz and infrared return."
-    },
-    {
-     "product": "Enabot EBO SE 2",
-     "why": "$159.99, 5 GHz on Wi-Fi 6 and route memory plus infrared return."
-    },
-    {
-     "product": "Enabot ROLA PetPal with Treat Dispenser",
-     "why": "$179.00, 5 GHz and close-range auto-recharge. The EBO Mini is $179.99 and is the alternative for route-memory docking."
-    }
-   ],
-   "ours": [
-    "https://store.enabot.com/products/ebo-se-familybot?variant=53956816666942",
-    "enabot-ebo-se-2",
-    "enabot-rola-petpal"
-   ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The original Air 2 is listed at $149.99 but all checked US variants were out of stock. The existing docking finder does not ask which 5 GHz option costs least.",
-   "product": {
-    "brand": "Enabot",
-    "name": "EBO SE FamilyBot",
-    "url": "https://store.enabot.com/products/ebo-se-familybot?variant=53956816666942",
-    "variant": "US Plug, 53956816666942",
-    "price": "$119.00",
-    "program": "awin:enabot"
-   },
-   "status": "failed:gates",
-   "run": "2026-12-21-pf-55",
-   "first_seen": "2026-12-08",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "https://store.enabot.com/products/ebo-se-familybot?variant=53956816666942, enabot-ebo-se-2, enabot-rola-petpal",
-    "demand": null,
-    "value": 0.84,
-    "prior": 0.21,
-    "score": 0.529,
-    "order": "O-12"
-   },
-   "reason": "product enabot-ebo-se already exists"
   },
   {
    "id": "4k-local-pet-tracking",
@@ -1227,40 +2203,39 @@
    "shape": "",
    "question": "Which 4K pet camera tracks my pet and records without a subscription?",
    "axes": {
-    "resolution": "3840 × 2160",
-    "view": "Pet tracking",
-    "subscription": "Local recording"
+    "resolution": "3840 x 2160",
+    "subscription": "$0 for recorded video"
    },
-   "why": "Native 4K and local playback coexist on several indoor options. Lens zoom, tracking, card limits and Wi-Fi then decide the purchase.",
+   "why": "The Tapo C260 records 4K to a card up to 512 GB. The eufy E30 stops at 128 GB.",
    "sources": [
-    "https://www.tapo.com/us/product/smart-camera/tapo-c260/",
-    "https://us.store.tapo.com/products/4k-ultra-hd-pan-tilt-indoor-security-camera-tapo-c260",
+    "https://www.tapo.com/us/product/tapo-c260-security-camera/specs",
     "https://www.eufy.com/products/t8417121",
-    "https://reolink.com/us/product/e1-zoom/",
-    "https://elpais.com/escaparate/comparativas/mejor-camara-para-vigilar-mascotas.html"
+    "https://www.eufy.com/products/t8416121"
    ],
-   "asked": "The supplied ChatGPT picks repeatedly used 4K and no-fee local storage. EL PAÍS explicitly compared pet cameras on 4K detail and pet tracking. https://elpais.com/escaparate/comparativas/mejor-camara-para-vigilar-mascotas.html",
+   "asked": "ChatGPT split its picks by 4K and by local storage.",
    "hunch": false,
    "top3": [
     {
-     "product": "Tapo C260",
-     "why": "$74.99, 4K pet tracking, 512 GB local card capacity and dual-band Wi-Fi."
+     "product": "TP-Link Tapo C260",
+     "why": "4K, 512 GB, $59.99."
     },
     {
      "product": "eufy Indoor Cam E30",
-     "why": "$69.99, 4K pet tracking and color night vision, with 128 GB local storage and 2.4 GHz Wi-Fi."
+     "why": "4K, 128 GB, $59.99 on Amazon."
     },
     {
-     "product": "Reolink E1 Zoom 4K",
-     "why": "$109.99, 4K and 3× optical zoom with local recording. The extra optical reach is its reason to cost more."
+     "product": "eufy Indoor Cam S350",
+     "why": "4K plus a 2K telephoto lens, $99.99 on Amazon."
     }
    ],
    "ours": [
-    "tp-link-tapo-c260"
+    "tp-link-tapo-c260",
+    "https://www.amazon.com/dp/B0FMKCP7TG",
+    "https://www.amazon.com/dp/B0CD7F1M9R"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The C260’s $5 premium over E30 buys dual-band connectivity and a higher card limit. Rank Reolink first only for a question that prioritizes optical zoom.",
+   "covered_by": "best-4k-pet-camera-tracking-no-subscription",
+   "notes": "The SiiPet PawTrack is $47.49 on Amazon, but its listing says daily recording is 1080p.",
    "product": {
     "brand": "",
     "name": "",
@@ -1269,19 +2244,10 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "tp-link-tapo-c260",
-    "demand": 0.0,
-    "value": 0.3,
-    "prior": 0.65,
-    "score": 0.098
-   },
    "status": "built",
+   "page": "best-4k-pet-camera-tracking-no-subscription",
    "run": "2026-12-22-pf-41",
-   "page": "best-4k-pet-camera-tracking-no-subscription"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "robot-scheduled-room-patrol",
@@ -1290,41 +2256,39 @@
    "shape": "",
    "question": "Which pet camera robot can check more than one room on a schedule?",
    "axes": {
-    "view": "Moves between rooms",
-    "mobility": "Scheduled mapped route"
+    "view": "drives",
+    "mobility": "scheduled routes"
    },
-   "why": "A saved route with a scheduled start lets the robot check a pet’s usual rooms without someone steering on a phone. Enabot’s Air 2 Plus support says scheduled routes start at the dock.",
+   "why": "The Air 2S and Air 2 Plus store up to 9 routes of up to 20 m. The PetPal cannot follow a pre-drawn route.",
    "sources": [
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-air-2-plus-familybot",
-    "https://www.enabot.com/support/ebo-air-2-plus",
-    "https://store.enabot.com/products/ebo-max-familybot",
-    "https://www.reddit.com/r/smarthome/comments/1u3icre/is_a_roaming_pet_robot_actually_more_useful_than/"
+    "https://www.enabot.com/home-robot/ebo-air-2-plus",
+    "https://www.enabot.com/home-robot/ebo-air-2s",
+    "https://cameralookout.com/enabot-rola-petpal-review/"
    ],
-   "asked": "Our sales: O-12 reports two Air 2 or Air 2 Plus orders in 28 days on eight visits. A shopper also compares using a roaming robot with using two fixed cameras. https://www.reddit.com/r/smarthome/comments/1u3icre/is_a_roaming_pet_robot_actually_more_useful_than/",
+   "asked": "'Best pet camera for multiple rooms': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+multiple+",
    "hunch": false,
    "top3": [
     {
      "product": "Enabot EBO Air 2S",
-     "why": "$239.99 for scheduled routes, mapped navigation and a 10 mm threshold rating."
+     "why": "Scheduled patrols, 9 routes, $281.06 with our code."
     },
     {
      "product": "Enabot EBO Air 2 Plus",
-     "why": "$329.00 for scheduled routes, higher pixel count and the same 10 mm limit. The starting point is the dock."
+     "why": "The same routes plus pet tracking, $375.06 with our code."
     },
     {
      "product": "Enabot EBO Max",
-     "why": "$539.99 for scheduled patrols and extra marked-point and full-house navigation modes."
+     "why": "Scheduled patrols with multiple waypoints, $564.00 with our code."
     }
    ],
    "ours": [
     "enabot-ebo-air-2s",
     "enabot-ebo-air-2-plus",
-    "https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950"
+    "enabot-ebo-max"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The older Air 2 lacks scheduled route patrol according to Enabot’s comparison. Quote exact color and dispatch timing for the Plus.",
+   "covered_by": "pet-camera-robot-scheduled-multi-room-patrol",
+   "notes": "Air 2 Plus scheduled patrols must start on the dock.",
    "product": {
     "brand": "",
     "name": "",
@@ -1333,21 +2297,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "enabot-ebo-air-2s, enabot-ebo-air-2-plus, https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950",
-    "demand": 0.0,
-    "value": 0.84,
-    "prior": 0.48,
-    "score": 0.605,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "pet-camera-robot-scheduled-multi-room-patrol",
    "run": "2026-12-21-pf-50",
-   "page": "pet-camera-robot-scheduled-multi-room-patrol"
+   "first_seen": "2026-12-21",
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "robot-two-way-video",
@@ -1356,41 +2310,37 @@
    "shape": "",
    "question": "Which pet camera robot lets my pet see me while I talk to them?",
    "axes": {
-    "talk": "Caller visible on the robot",
-    "view": "Drivable"
+    "view": "drives"
    },
-   "why": "Two-way video adds a screen on the robot for the incoming picture. Two-way audio alone lets the pet hear the owner.",
+   "why": "Two-way video shows the caller on the robot. The EBO Air 2 has two-way audio only.",
    "sources": [
-    "https://www.enabot.com/home-robot/ebo-air-2s",
-    "https://www.enabot.com/home-robot/ebo-air-2-plus",
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-air-2-plus-familybot",
-    "https://store.enabot.com/products/ebo-max-familybot"
+    "https://store.enabot.com/pages/support-ebo-air-2-plus",
+    "https://www.enabot.com/home-robot/ebo-air-2s"
    ],
-   "asked": "Our sales: O-12’s matched Air 2 Plus order was on December 18 and the order specifically asks for other questions its buyers ask about two-way talk. Google US also suggests pet cameras with two-way audio. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
+   "asked": "'Pet camera with screen' and 'pet camera with video screen': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+with+",
    "hunch": false,
    "top3": [
     {
      "product": "Enabot EBO Air 2S",
-     "why": "$239.99 for face-to-face calls from a moving camera, the lowest price in this three-model comparison."
+     "why": "Two-way video, $281.06 with our code."
     },
     {
      "product": "Enabot EBO Air 2 Plus",
-     "why": "$329.00 with two built-in screens and a 2880 × 1620 camera."
+     "why": "Two-way video, 3K, $375.06 with our code."
     },
     {
      "product": "Enabot EBO Max",
-     "why": "$539.99 for two-way video calls, 4K camera and sound localization."
+     "why": "Two-way video, 4K, $564.00 with our code."
     }
    ],
    "ours": [
     "enabot-ebo-air-2s",
     "enabot-ebo-air-2-plus",
-    "https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950"
+    "enabot-ebo-max"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The maker documents face-to-face video. The pet’s response to the screen is a separate test.",
+   "covered_by": "pet-camera-robot-with-two-way-video",
+   "notes": "Shoppers type 'screen', so use that word on the page. The Tapo C825 is a non-robot rival with a 4-inch screen.",
    "product": {
     "brand": "",
     "name": "",
@@ -1399,21 +2349,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "enabot-ebo-air-2s, enabot-ebo-air-2-plus, https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950",
-    "demand": 0.0,
-    "value": 0.84,
-    "prior": 0.48,
-    "score": 0.605,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "pet-camera-robot-with-two-way-video",
    "run": "2026-12-21-pf-51",
-   "page": "pet-camera-robot-with-two-way-video"
+   "first_seen": "2026-12-21",
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "robot-local-playback",
@@ -1422,40 +2362,38 @@
    "shape": "",
    "question": "Which pet camera robot saves video I can watch without paying for cloud storage?",
    "axes": {
-    "subscription": "SD recording with no mandatory cloud plan",
-    "view": "Drivable"
+    "subscription": "$0 for recorded video",
+    "view": "drives"
    },
-   "why": "A rolling camera with local recording retains video without a cloud plan. Enabot explicitly separates these entitlements for the Air 2S, and the SE 2 and Mini list a pre-inserted 32 GB card.",
+   "why": "Enabot says SD storage on the Air 2S needs no subscription, and that SE 2 recordings play in the app without downloading first.",
    "sources": [
-    "https://store.enabot.com/products/ebo-se-2-familybot",
-    "https://store.enabot.com/products/ebo-mini-familybot",
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-air-2-plus-familybot"
+    "https://www.enabot.com/support/ebo-air-2s",
+    "https://www.enabot.com/support/ebo-se-2"
    ],
-   "asked": "Our sales: O-12 asks for no-subscription camera questions for the Air family and reports two orders across its leads. The supplied ChatGPT sample raised fees in five of six chats. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20pet%20camera%20with%20",
+   "asked": "'Pet camera that records' and 'pet camera without monthly fee': https://suggestqueries.google.com/complete/search?client=firefox&q=pet+camera+without+",
    "hunch": false,
    "top3": [
     {
      "product": "Enabot EBO SE 2",
-     "why": "$159.99 with a pre-inserted 32 GB card and 2K video."
-    },
-    {
-     "product": "Enabot EBO Mini",
-     "why": "$179.99 with an included 32 GB card and 2K video."
+     "why": "32 GB card included, in-app playback, $150.40 with our code."
     },
     {
      "product": "Enabot EBO Air 2S",
-     "why": "$239.99, with the manufacturer explicitly confirming that SD storage works without a subscription."
+     "why": "32 GB card included, no plan for local storage, $281.06 with our code."
+    },
+    {
+     "product": "Enabot EBO Mini",
+     "why": "32 GB card included, 24/7 recording, $188.00 with our code."
     }
    ],
    "ours": [
     "enabot-ebo-se-2",
-    "https://store.enabot.com/products/ebo-mini-familybot?variant=53961737142590",
-    "enabot-ebo-air-2s"
+    "enabot-ebo-air-2s",
+    "enabot-ebo-mini"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Ranked by upfront cost for the requested function. Verify app playback and export independently of file storage. The existing live-save page asks about capturing the current stream to a phone.",
+   "covered_by": "pet-camera-robots-local-video-no-cloud-subscription",
+   "notes": "",
    "product": {
     "brand": "",
     "name": "",
@@ -1464,21 +2402,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "enabot-ebo-se-2, https://store.enabot.com/products/ebo-mini-familybot?variant=53961737142590, enabot-ebo-air-2s",
-    "demand": 0.0,
-    "value": 0.84,
-    "prior": 0.48,
-    "score": 0.605,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "pet-camera-robots-local-video-no-cloud-subscription",
    "run": "2026-12-21-pf-52",
-   "page": "pet-camera-robots-local-video-no-cloud-subscription"
+   "first_seen": "2026-12-21",
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "robot-doorway-lip",
@@ -1487,39 +2415,38 @@
    "shape": "",
    "question": "Which pet camera robot can cross a 10 mm doorway lip and recharge itself?",
    "axes": {
-    "mobility": "Rated for a 10 mm lip or higher and auto-recharge"
+    "mobility": "10"
    },
-   "why": "A 10 mm lip exceeds the SE 2’s 6 mm limit. Air 2S is rated at 10 mm, Max at 12 mm and PetPal at 15 mm, with different return-to-dock systems.",
+   "why": "The SE 2, Mini and Mini Sport stop at 6 mm. The Air 2S, Air 2 Plus, Max and PetPal are rated for 10 mm or more.",
    "sources": [
-    "https://store.enabot.com/products/ebo-se-2-familybot",
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-max-familybot",
-    "https://store.enabot.com/products/rola-petpal-robot-pet-companion"
+    "https://www.enabot.com/support/ebo-max",
+    "https://www.enabot.com/home-robot/ebo-air-2s",
+    "https://robotsrated.com/robots/enabot-rola-petpal/"
    ],
-   "asked": "Our sales: O-12 asks for the other deciding figures of the Air 2 Plus and its siblings. A shopper’s roaming-versus-fixed question supplies the multi-room use case. https://www.reddit.com/r/smarthome/comments/1u3icre/is_a_roaming_pet_robot_actually_more_useful_than/",
-   "hunch": true,
+   "asked": "Robots Rated tells buyers to skip the Air 2 Plus if raised thresholds separate the rooms: https://robotsrated.com/robots/enabot-ebo-air-2-plus/",
+   "hunch": false,
    "top3": [
     {
+     "product": "Enabot ROLA PetPal",
+     "why": "15 mm, $168.26 with our code."
+    },
+    {
      "product": "Enabot EBO Air 2S",
-     "why": "$239.99, meets the 10 mm rating and has mapped return for a multi-room layout."
+     "why": "10 mm with V-SLAM docking, $281.06 with our code."
     },
     {
      "product": "Enabot EBO Max",
-     "why": "$539.99, 12 mm allowance and mapped return. The extra 2 mm leaves more margin at the stated lip."
-    },
-    {
-     "product": "Enabot ROLA PetPal with Treat Dispenser",
-     "why": "$179.00 and the highest stated clearance at 15 mm. The maker promises automatic return within close range."
+     "why": "12 mm, $564.00 with our code."
     }
    ],
    "ours": [
+    "enabot-rola-petpal",
     "enabot-ebo-air-2s",
-    "https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950",
-    "enabot-rola-petpal"
+    "enabot-ebo-max"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The Air 2 Plus matches the Air 2S’s clearance and docking class at $329.00. The precise 10 mm question comes from a device limit and is a hunch about demand. Ratings are claims under maker test conditions.",
+   "covered_by": "pet-camera-robot-10-mm-doorway-lip-self-recharge",
+   "notes": "",
    "product": {
     "brand": "",
     "name": "",
@@ -1528,21 +2455,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "enabot-ebo-air-2s, https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950, enabot-rola-petpal",
-    "demand": 0.0,
-    "value": 0.84,
-    "prior": 0.48,
-    "score": 0.423,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "pet-camera-robots-3-hours-driving-live-video",
    "run": "2026-12-22-pf-02",
-   "page": "pet-camera-robots-3-hours-driving-live-video"
+   "first_seen": "2026-12-21",
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "robot-driving-time-auto-recharge",
@@ -1551,40 +2468,38 @@
    "shape": "",
    "question": "Which self-charging pet camera robot is rated for at least 3 hours of actual driving?",
    "axes": {
-    "drive_time": "At least 3 h on the maker’s continuous-movement rating",
-    "mobility": "Automatic docking"
+    "mobility": "driving hours"
    },
-   "why": "Enabot’s 3-hour and 4-hour figures are for continuous movement. The longer standby or recording ratings describe separate operating modes.",
+   "why": "The Air 2S and Air 2 Plus are rated for up to 4 hours of driving and the Max for up to 3.",
    "sources": [
-    "https://store.enabot.com/products/ebo-air-2s-familybot",
-    "https://store.enabot.com/products/ebo-air-2-plus-familybot",
-    "https://store.enabot.com/products/ebo-max-familybot",
-    "https://www.androidcentral.com/accessories/smart-home/enabot-ebo-max-review"
+    "https://homerobothq.com/robots/enabot-ebo-air-2s",
+    "https://robotsrated.com/robots/enabot-ebo-air-2-plus/",
+    "https://robotsrated.com/robots/enabot-ebo-max/"
    ],
-   "asked": "Our sales: O-12 reports sales in the EBO Air family and specifically asks for battery and self-charging questions. Android Central includes both runtime modes in its Max review. https://www.androidcentral.com/accessories/smart-home/enabot-ebo-max-review",
+   "asked": "PetSmartify's comparison ranks EBO models by battery life: https://petsmartify.com/enabot-ebo-air-2-vs-ebo-air-2-plus-review/",
    "hunch": false,
    "top3": [
     {
      "product": "Enabot EBO Air 2S",
-     "why": "$239.99, up to 4 hours of movement with mapped return."
+     "why": "Up to 4 hours, $281.06 with our code."
     },
     {
      "product": "Enabot EBO Air 2 Plus",
-     "why": "$329.00, the same up-to-4-hour movement rating and a higher-resolution camera."
+     "why": "Up to 4 hours, $375.06 with our code."
     },
     {
      "product": "Enabot EBO Max",
-     "why": "$539.99, up to 3 hours moving and automatic docking."
+     "why": "Up to 3 hours, $564.00 with our code."
     }
    ],
    "ours": [
     "enabot-ebo-air-2s",
     "enabot-ebo-air-2-plus",
-    "https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950"
+    "enabot-ebo-max"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "SE 2 and PetPal advertise broader usage ranges. Leave them out of a continuous-driving ranking until a comparable mode is documented.",
+   "covered_by": "pet-camera-robots-3-hours-driving-live-video",
+   "notes": "",
    "product": {
     "brand": "",
     "name": "",
@@ -1593,21 +2508,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "enabot-ebo-air-2s, enabot-ebo-air-2-plus, https://store.enabot.com/products/ebo-max-familybot?variant=53961807429950",
-    "demand": 0.0,
-    "value": 0.84,
-    "prior": 0.48,
-    "score": 0.605,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "pet-camera-charging-dock-clearance-small-apartment",
    "run": "2026-12-21-pf-53",
-   "page": "pet-camera-charging-dock-clearance-small-apartment"
+   "first_seen": "2026-12-21",
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "bird-feeder-metal-squirrels",
@@ -1616,40 +2521,38 @@
    "shape": "",
    "question": "Which bird feeder camera has a metal body that can stand up to squirrels?",
    "axes": {
-    "bird_build": "Metal feeder body",
-    "bird_id": "Automatic species ID included"
+    "bird": "all-metal body"
    },
-   "why": "A metal housing addresses chewing on the feeder itself. Tom’s Guide tested the Metal 2 4K against squirrels, and Birdfy lists two cheaper metal bodies for shoppers who need less video detail.",
+   "why": "Birdfy now sells three metal feeders with cameras. Its Feeder 2 Pro only has a metal seed guard.",
    "sources": [
     "https://www.birdfy.com/products/birdfy-feeder-metal-4k",
     "https://www.birdfy.com/products/birdfy-feeder-metal-a",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-2-2k",
-    "https://www.tomsguide.com/home/outdoors/the-birdfy-4k-feeder-is-tough-on-squirrels-but-i-got-better-video-from-a-feeder-thats-usd100-less"
+    "https://www.birdfy.com/products/birdfy-feeder-metal-v"
    ],
-   "asked": "Our sales: O-12 includes the Metal 2 4K as a lead and reports two unmatched Birdfy orders across 28 days. A shopper asked specifically for a squirrel-resistant smart feeder. https://www.reddit.com/r/Birdfy/comments/1yjycar/squirrel_proof_smart_feeder/",
-   "hunch": false,
+   "asked": "Carried over from the earlier map; not re-researched because bird questions belong to the bird-feeder-camera cluster.",
+   "hunch": true,
    "top3": [
     {
      "product": "Birdfy Feeder Metal 2 4K",
-     "why": "$199.99, tested metal build, IP66 and a 9,000 mAh battery with an integrated roof."
+     "why": "All-metal, 4K, 9,000 mAh, $199.99."
     },
     {
      "product": "Birdfy Feeder Metal A",
-     "why": "$109.99, IP66 metal construction and a removable suet cage."
+     "why": "Metal, 2K, seed and suet, $129.99."
     },
     {
-     "product": "Birdfy Feeder Metal 2 2K",
-     "why": "$179.99 for the Metal 2 design, 2K footage and an integrated solar roof."
+     "product": "Birdfy Feeder Metal V",
+     "why": "Full metal, IP66, seed and suet, $159.99."
     }
    ],
    "ours": [
     "birdfy-feeder-metal-2-4k",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-2-2k"
+    "https://www.birdfy.com/products/birdfy-feeder-metal-a",
+    "https://www.birdfy.com/products/birdfy-feeder-metal-v"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Ranked for housing and a measured-in-use squirrel result first. State that squirrels can still reach seed and describe the mounting configuration.",
+   "covered_by": "metal-bird-feeder-cameras-for-squirrels",
+   "notes": "Move to the bird-feeder-camera cluster.",
    "product": {
     "brand": "",
     "name": "",
@@ -1658,88 +2561,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "birdfy-feeder-metal-2-4k, https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472, https://www.birdfy.com/products/birdfy-feeder-metal-2-2k",
-    "demand": 0.0,
-    "value": 0.55,
-    "prior": 0.48,
-    "score": 0.396,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "metal-bird-feeder-cameras-for-squirrels",
    "run": "2026-12-22-pf-10",
-   "reason": "left unfinished by 1 run(s), last 2026-12-21-pf-74 (growth/pageflow/runs/2026-12-21-pf-74)",
-   "page": "metal-bird-feeder-cameras-for-squirrels"
-  },
-  {
-   "id": "bird-metal-a-value",
-   "ptype": "product",
-   "order": "O-12",
-   "shape": "",
-   "question": "What is the cheapest metal bird feeder camera with free automatic bird ID?",
-   "axes": {
-    "price": "Lowest available US price among ranked metal feeders",
-    "bird_build": "Metal housing",
-    "bird_id": "Free automatic ID"
-   },
-   "why": "The $109.99 Metal A is the lowest priced priced-in-stock metal feeder in the comparison. It adds a detachable side suet feeder and includes Birdfy’s free species ID.",
-   "sources": [
-    "https://www.birdfy.com/products/birdfy-feeder-metal-a",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-2-2k",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-4k",
-    "https://www.birdfy.com/blogs/news/birdfy-bird-id-is-now-free-for-life-no-strings-just-wings"
-   ],
-   "asked": "Our sales: O-12 asks for Birdfy models with no product record after two brand-level orders could not be assigned. A Birdfy shopper asked for a feeder that withstands squirrels, and Google suggests bird identification without a subscription. https://www.reddit.com/r/Birdfy/comments/1yjycar/squirrel_proof_smart_feeder/ https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20bird%20feeder%20camera%20with%20",
-   "hunch": false,
-   "top3": [
-    {
-     "product": "Birdfy Feeder Metal A",
-     "why": "$109.99, IP66 metal body, 2K side view and included automatic ID."
-    },
-    {
-     "product": "Birdfy Feeder Metal 2 2K",
-     "why": "$179.99, metal body, automatic ID and an integrated 2 W roof."
-    },
-    {
-     "product": "Birdfy Feeder Metal 2 4K",
-     "why": "$199.99, metal body and automatic ID, with 4K capture and a larger battery."
-    }
-   ],
-   "ours": [
-    "https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-2-2k",
-    "birdfy-feeder-metal-2-4k"
-   ],
-   "ours_rank": 1,
-   "covered_by": "",
-   "notes": "The maker’s Metal A page gives conflicting Wi-Fi specifications. Keep the recommendation on price, materials and bird ID until the US hardware revision is resolved.",
-   "product": {
-    "brand": "Birdfy",
-    "name": "Feeder Metal A",
-    "url": "https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472",
-    "variant": "US feeder only, 52937120776472",
-    "price": "$109.99",
-    "program": "awin:birdfy"
-   },
    "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472, https://www.birdfy.com/products/birdfy-feeder-metal-2-2k, birdfy-feeder-metal-2-4k",
-    "demand": null,
-    "value": 0.55,
-    "prior": 0.21,
-    "score": 0.347,
-    "order": "O-12"
-   },
-   "status": "failed:gates",
-   "run": "2026-12-22-pf-14",
-   "reason": "product birdfy-feeder-metal-a already exists"
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "bird-feeder-slow-motion",
@@ -1748,29 +2574,27 @@
    "shape": "",
    "question": "Which bird feeder camera can record wingbeats in slow motion at 100 fps or more?",
    "axes": {
-    "bird_capture": "At least 100 fps in a documented recording mode"
+    "bird": "100 fps or more"
    },
-   "why": "Kiwibit’s 120 fps mode retains 1080p, while Birdfy’s Metal 2 4K drops to 720p at 120 fps and the Feeder 2 Pro uses a square 768-pixel portrait clip at 100 fps.",
+   "why": "The Kiwibit 2 Pro records 1080p at 120 fps, and the Birdfy Feeder 2 Pro supports 100 fps.",
    "sources": [
     "https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel-lifetime-ai",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-4k",
-    "https://www.birdfy.com/products/birdfy-feeder-2-pro",
-    "https://www.gardeningknowhow.com/garden-how-to/shop/kiwibit-bird-feeder-2-pro-review"
+    "https://www.birdfy.com/products/birdfy-feeder-2-pro"
    ],
-   "asked": "Our sales: O-12 names Metal 2 4K and Feeder 2 Pro as leads. Amy Draiss highlights 120 fps for fast visitors in her December 18 hands-on review. https://www.gardeningknowhow.com/garden-how-to/shop/kiwibit-bird-feeder-2-pro-review",
-   "hunch": false,
+   "asked": "Carried over from the earlier map; not re-researched because bird questions belong to the bird-feeder-camera cluster.",
+   "hunch": true,
    "top3": [
     {
-     "product": "Kiwibit Bird Feeder 2 Pro Lifetime AI",
-     "why": "$259.99 after the posted automatic discount, 1080p at 120 fps with SD or cloud storage."
+     "product": "Kiwibit Bird Feeder 2 Pro",
+     "why": "1080p at 120 fps, $269.99 with lifetime AI."
     },
     {
      "product": "Birdfy Feeder Metal 2 4K",
-     "why": "$199.99, 720p at 120 fps with a 60 fps 1080p option."
+     "why": "720p at 120 fps in our record, $199.99."
     },
     {
      "product": "Birdfy Feeder 2 Pro",
-     "why": "$199.99, 768 × 768 at 100 fps on the tracking portrait lens."
+     "why": "100 fps on the tracking lens, $239.99."
     }
    ],
    "ours": [
@@ -1779,8 +2603,8 @@
     "birdfy-feeder-2-pro"
    ],
    "ours_rank": 1,
-   "covered_by": "",
-   "notes": "Ranked by the resolution of the fast recording mode. State that no pick here records 4K at 120 fps.",
+   "covered_by": "bird-feeder-camera-100-fps-slow-motion",
+   "notes": "Move to the bird-feeder-camera cluster.",
    "product": {
     "brand": "",
     "name": "",
@@ -1789,21 +2613,11 @@
     "price": "",
     "program": ""
    },
-   "first_seen": "2026-12-21",
-   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging.",
-   "gate": {
-    "date": "2026-12-21",
-    "passed": true,
-    "ours": "kiwibit-bird-feeder-2-pro-lifetime-ai-included, birdfy-feeder-metal-2-4k, birdfy-feeder-2-pro",
-    "demand": 0.0,
-    "value": 0.63,
-    "prior": 0.48,
-    "score": 0.454,
-    "order": "O-12"
-   },
    "status": "built",
+   "page": "bird-feeder-camera-100-fps-slow-motion",
    "run": "2026-12-21-pf-61",
-   "page": "bird-feeder-camera-100-fps-slow-motion"
+   "first_seen": "2026-12-21",
+   "order_brief": "Ordered by the learning loop (O-12, exploit): Enabot EBO Air 2 and Air 2 Plus: 2 orders in 28 days, 1 this week, on 8 visits; Birdfy's unmatched orders may belong here too. Leads: enabot-ebo-air-2-plus; Birdfy; birdfy-feeder-solar-2k; birdfy-feeder-metal-2-4k; birdfy-feeder-2-pro. More pages whose honest answer is an Enabot robot camera: moving camera against fixed, no subscription, treat tossing, two-way talk, battery and self-charging."
   },
   {
    "id": "bird-feeder-free-auto-id",
@@ -1811,40 +2625,37 @@
    "shape": "",
    "question": "Which bird feeder camera automatically identifies visiting birds without a subscription?",
    "axes": {
-    "bird_id": "Automatic species ID included"
+    "bird": "free automatic ID"
    },
-   "why": "Birdfy’s free plan automatically identifies visits. Birdbuddy Home Basic lists manual identification, while Kiwibit requires checking the exact Lifetime AI variant.",
+   "why": "Birdfy includes lifetime bird ID. Kiwibit includes it only on its Lifetime AI versions.",
    "sources": [
-    "https://www.birdfy.com/blogs/news/birdfy-bird-id-is-now-free-for-life-no-strings-just-wings",
-    "https://www.mybirdbuddy.com/product/birdbuddy-home/?plan=basic",
-    "https://www.birdfy.com/products/birdfy-feeder-with-solar-panel",
     "https://www.birdfy.com/products/birdfy-feeder-metal-a",
-    "https://kiwibit.com/products/bird-feeder-2-pro-with-solar-panel-lifetime-ai"
+    "https://kiwibit.com/products/bird-feeder-2-with-solar-panel-lifetime-ai"
    ],
-   "asked": "Google US suggests best bird feeder camera with bird identification and without subscription. https://suggestqueries.google.com/complete/search?client=firefox&hl=en&gl=us&q=best%20bird%20feeder%20camera%20with%20",
-   "hunch": false,
+   "asked": "Carried over from the earlier map; not re-researched because bird questions belong to the bird-feeder-camera cluster.",
+   "hunch": true,
    "top3": [
     {
-     "product": "Birdfy Feeder 2K with Solar Panel",
-     "why": "$99.99 for the solar bundle and automatic ID on a mainstream feeder."
-    },
-    {
      "product": "Birdfy Feeder Metal A",
-     "why": "$109.99 for an inexpensive metal option with the same free ID and a separate suet cage."
+     "why": "Free ID for life, $129.99."
     },
     {
-     "product": "Kiwibit Bird Feeder 2 Pro Lifetime AI",
-     "why": "$259.99 for the 4K autofocus and high-frame-rate option with the automatic ID entitlement included."
+     "product": "Birdfy Feeder Metal 2 4K",
+     "why": "Free lifetime ID, 4K, $199.99."
+    },
+    {
+     "product": "Kiwibit Bird Feeder 2 4K (Lifetime AI)",
+     "why": "Lifetime AI, $219.99."
     }
    ],
    "ours": [
-    "birdfy-feeder-solar-2k",
-    "https://www.birdfy.com/products/birdfy-feeder-metal-a?variant=52937120776472",
-    "kiwibit-bird-feeder-2-pro-lifetime-ai-included"
+    "https://www.birdfy.com/products/birdfy-feeder-metal-a",
+    "birdfy-feeder-metal-2-4k",
+    "kiwibit-bird-feeder-2-4k-with-solar-panel-lifetime-ai"
    ],
    "ours_rank": 1,
    "covered_by": "smart-bird-feeder-camera-ai-bird-id-no-subscription",
-   "notes": "These are value, metal and premium-video picks. A cheapest-only comparison needs a fresh check of the Beako Lifetime AI variants.",
+   "notes": "Move to the bird-feeder-camera cluster.",
    "product": {
     "brand": "",
     "name": "",
@@ -1855,7 +2666,7 @@
    },
    "first_seen": "2026-12-21",
    "gate": {
-    "date": "2026-12-21",
+    "date": "2026-12-30",
     "passed": false,
     "failed": "uncovered",
     "reason": "covered by /smart-bird-feeder-camera-ai-bird-id-no-subscription"
@@ -1864,101 +2675,149 @@
  ],
  "news": [
   {
-   "date": "2026-12-10",
-   "what": "Digital Camera World refreshed its hands-on feeder guide. Its Feeder 2 Duo test describes a tracking portrait lens, a wide front view and a separate side camera, with the side mount limited to one position.",
-   "source": "https://www.digitalcameraworld.com/buying-guides/the-best-bird-feeder-camera",
-   "effect": "Adds named testing for bird_capture and gives the unlisted $299.99 Duo a credible premium multi-view comparison."
+   "date": "2026-12-30",
+   "what": "Petcube lists the Bites 2 Lite at $99.99; the earlier map had it at $69.99 to buy outright. Amazon lists it at $79.99.",
+   "source": "https://petcube.com/bites-2-lite/",
+   "effect": "treat-under-100 and treat-no-subscription: it is now one cent under the $100 cap at Petcube."
   },
   {
-   "date": "2026-12-18",
-   "what": "Amy Draiss published a hands-on Kiwibit Bird Feeder 2 Pro review covering automatic bird ID, 4K autofocus and 1080p at 120 fps.",
-   "source": "https://www.gardeningknowhow.com/garden-how-to/shop/kiwibit-bird-feeder-2-pro-review",
-   "effect": "The Kiwibit Lifetime AI variant leads bird-feeder-slow-motion on video resolution at the qualifying frame rate."
+   "date": "2026-12-30",
+   "what": "The Petcube Cam 360 is $46.99; the earlier map had $34.99.",
+   "source": "https://petcube.com/cam-360/",
+   "effect": "under-50: still under the cap, but no longer the same price as the Tapo C120."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "The Furbo 360 Standalone Edition is $129.00 on Amazon, against $169.00 at Furbo.",
+   "source": "https://www.amazon.com/dp/B09GDQZLD1",
+   "effect": "treat-no-subscription, free-bark-alerts and moving-vs-treat-camera: a stronger rival that we can link."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Furbo's US store lists a Furbo Mini 360 at $79.00 apart from the $25.00 Nanny Edition that requires a plan.",
+   "source": "https://shopus.furbo.com/products/furbo-mini-360-cam",
+   "effect": "treat-under-100: enters the top three with about 10 treats."
+  },
+  {
+   "date": "2026-12-28",
+   "what": "The EBO Air 2 Plus was $319.99 at Chewy and $349.99 at Best Buy, as read by Robots Rated.",
+   "source": "https://robotsrated.com/robots/enabot-ebo-air-2-plus/",
+   "effect": "robot-300-vs-400 and every Air 2 Plus page: our $375.06 code price is not the lowest."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Enabot's store sells the EBO Mini Sport ($249.99) and ROLA PetTracker ($59.00), which we do not list. The EBO Air 2 is out of stock there.",
+   "source": "https://store.enabot.com/products/ebo-mini-sport-familybot",
+   "effect": "product-ebo-mini-sport, product-rola-pettracker, robot-under-200."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "MeowBay's check found the Petlibro Scout at $79.99 and its annual video cloud plan starting at $47.99, down from $95.99 in September.",
+   "source": "https://meowbay.com/petlibro-scout-smart-camera-review/",
+   "effect": "tells-pets-apart: lowers the Scout's yearly cost."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Camera Lookout published a ROLA PetPal review: no pre-drawn patrol route, limited obstacle avoidance, and a dock that can shift on hard floors.",
+   "source": "https://cameralookout.com/enabot-rola-petpal-review/",
+   "effect": "moving-vs-treat-camera, robot-carpet-10mm, product-rola-petpal."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Birdfy lists the Metal 2 4K at $199.99 and the solar Feeder at $99.99, below our records of $229.99 and $119.99, and sells a Feeder Metal V at $159.99 that we do not list.",
+   "source": "https://www.birdfy.com/products/birdfy-feeder-metal-4k",
+   "effect": "All bird lines; pass to the bird-feeder-camera cluster."
   },
   {
    "date": "2026-12-19",
-   "what": "Max Slater-Robins at Tom’s Guide named the Tapo C120 and eufy Indoor Cam C220 as inexpensive alternatives with local recording and smart detection without a mandatory subscription.",
-   "source": "https://www.tomsguide.com/home/smart-home/dont-buy-a-smart-home-gift-this-christmas-until-you-do-these-5-checks-from-matter-compatibility-to-ring-subscription-traps",
-   "effect": "Adds current independent evidence for subscription and under-50. The cited eufy C220 is a different model from the Tapo C220."
+   "what": "Business Model Analyst reports that TP-Link Systems renamed its corporate parent Arqorem. The Tapo brand keeps its name, and the FCC action described covers routers, not cameras.",
+   "source": "https://businessmodelanalyst.com/tp-link-arqorem-name-change-fcc-router-ban/",
+   "effect": "No line changes. Shoppers may ask whether Tapo cameras are affected."
   },
   {
-   "date": "2026-12-21",
-   "what": "The current maker listing shows the $119 EBO SE US variant in stock. The earlier EBO Air 2’s $149.99 US variants all show unavailable.",
-   "source": "https://store.enabot.com/products/ebo-se-familybot.js",
-   "effect": "The EBO SE leads product-ebo-se-2 on today’s buyable price. The Air 2 availability check is at https://store.enabot.com/products/ebo-air-2-familybot.js."
+   "date": "2026-12-16",
+   "what": "Ring's Rover Cam patrol robot was due to ship. Karmactive reports a 1.375-inch threshold limit, one floor only, a plan for scheduled patrols, and that it is not suitable for small pets.",
+   "source": "https://www.karmactive.com/ring-drone-cam-rover-cam-price-specs-fcc-hold",
+   "effect": "robot-scheduled-room-patrol: a new rival name, but not a pet pick."
   },
   {
-   "date": "2026-12-21",
-   "what": "The $29.99 Tapo C220 and $31.99 C216 single-camera US variants both show unavailable.",
-   "source": "https://us.store.tapo.com/products/tapo-c220-camera.js",
-   "effect": "Removes both from the buyable under-50 ranking and changes the candidates for several narrower pages. The C216 status is at https://us.store.tapo.com/products/tapo-c216.js."
-  },
-  {
-   "date": "2026-12-21",
-   "what": "Furbo’s US store lists the full-size Dog Camera Standalone at $169 and the Mini 360° outright SKU at $79.",
-   "source": "https://shopus.furbo.com/products/furbo-360-dog-cam-only",
-   "effect": "Replaces the earlier map’s $130 standalone reference and puts the Mini outright SKU on treat-under-100. The Mini price is at https://shopus.furbo.com/products/furbo-mini-360-cam."
+   "date": "2026-12-22",
+   "what": "The first page of CPSC's recall list showed no December recall or warning for cameras or pet products.",
+   "source": "https://www.cpsc.gov/Recalls",
+   "effect": "None."
   }
  ],
  "pages_to_fix": [
   {
-   "page": "best-pet-camera-under-50",
-   "why": "Refresh the buyable top three. The single C220 and C216 are out of stock at Tapo US. The fixed C120 still sells for $34.99. https://us.store.tapo.com/products/tapo-c220-camera.js https://us.store.tapo.com/products/tapo-c216.js https://us.store.tapo.com/products/tapo-c120-indoor-outdoor-wired-security-camera"
-  },
-  {
-   "page": "best-pet-camera-under-50-color-night-vision",
-   "why": "Keep the $50 cap and verify the 15-foot color claim with a test that uses color mode at that distance. The maker documents separate spotlight and infrared modes. The C216 single is currently out of stock. https://www.tapo.com/us/product/smart-camera/tapo-c216/ https://us.store.tapo.com/products/tapo-c216.js"
-  },
-  {
-   "page": "will-a-pet-camera-hear-dog-barking-ten-feet-from-crate",
-   "why": "Treat 10 feet as the shopper’s placement, pending evidence for a reliability breakpoint. TP-Link documents sensitivity settings and varying detection accuracy. https://www.tp-link.com/us/support/faq/3895/"
-  },
-  {
-   "page": "pet-camera-under-50-remote-clip-download",
-   "why": "Use TP-Link’s exact US hardware and minimum firmware table. For external-network SD downloads it lists C120 V1/1.60/1.20/1.26 from 1.9.4 Build 260813, and C220 V2/2.60 from 1.2.1 Build 251221. The US C220 single is currently unavailable. https://www.tp-link.com/us/support/faq/3610/ https://us.store.tapo.com/products/tapo-c220-camera.js"
+   "page": "december-22-flash-sale-3k-pet-camera-robot",
+   "why": "The sale is over: Enabot's store shows $399.00 with no discount. Chewy was at $319.99 on 2026-12-28, below our $375.06 code price."
   },
   {
    "page": "best-pet-camera-with-treat-dispenser-under-100",
-   "why": "Replace the old $35 Mini example with today’s $79 outright SKU and the separately listed $25 Nanny Edition. Preserve the product-specific Care minimum for the Petcube bundle. https://shopus.furbo.com/products/furbo-mini-360-cam https://shopus.furbo.com/products/furbo-mini-360-nanny-edition https://petcube.com/care-bundle/"
+   "why": "The Bites 2 Lite is now $99.99, and a $79.00 Furbo Mini 360 is sold apart from the plan edition. That weakens the page's argument that Furbo's Mini costs $118.92."
   },
   {
-   "page": "dog-barking-duration-camera-no-monthly-fee",
-   "why": "Check whether the page promises elapsed barking time. The sourced Tapo feature establishes classified alerts and adjustable sensitivity. A count of alerts cannot establish total duration. https://www.tp-link.com/us/support/faq/3895/"
+   "page": "pet-camera-with-treat-dispenser-no-subscription",
+   "why": "Recheck the prices: Bites 2 Lite $99.99 at Petcube and $79.99 on Amazon, and Furbo Standalone $129.00 on Amazon."
   },
   {
-   "page": "bird-feeder-camera-5ghz-wpa3-wifi",
-   "why": "Recheck the exact revision before adding Metal A. Birdfy’s summary gives both bands and the detailed table gives 2.4 GHz. Keep Feeder 2 Pro’s newer-revision qualification and verify the router security mode separately. https://www.birdfy.com/products/birdfy-feeder-metal-a https://www.birdfy.com/products/birdfy-feeder-2-pro https://support.birdfy.com/faq-troubleshooting/"
+   "page": "best-pet-camera-under-50",
+   "why": "The Petcube Cam 360 is $46.99, and the SiiPet PawTrack at $47.49 on Amazon is a new rival under the cap."
+  },
+  {
+   "page": "is-4k-metal-bird-feeder-worth-20-more-than-2k",
+   "why": "The Metal 2 4K is $199.99 today, so the $27 gap in the title needs rechecking."
   },
   {
    "page": "solar-powered-smart-bird-feeder-camera",
-   "why": "Label any calculated refill hours as full-rated theoretical input. A 2 W roof and a 3 W separate panel also differ in placement and losses. The published electrical specs do not establish how many real days the battery stays full or takes to refill. https://www.birdfy.com/products/birdfy-feeder-metal-4k https://www.birdfy.com/products/birdfy-feeder-2-pro"
+   "why": "The Birdfy Feeder with solar panel is $99.99 today, not $119.99."
+  },
+  {
+   "page": "pet-camera-5000-vs-2500-mah-battery-capacity",
+   "why": "Battery capacity is not what buyers decide on. Driving hours are, and pet-camera-robots-3-hours-driving-live-video already answers that."
+  },
+  {
+   "page": "4k-pet-cameras-25-fps",
+   "why": "No source was found that treats 25 fps as a buying line. The Tapo C260 offers 15, 20 or 25 fps and defaults to 20."
+  },
+  {
+   "page": "pet-camera-charging-dock-clearance-small-apartment",
+   "why": "It answers nearly the same question as pet-camera-charging-dock-floor-clearance; consider merging them."
+  },
+  {
+   "page": "pet-camera-robot-with-two-way-video",
+   "why": "Shoppers search for a pet camera 'with screen' or 'with video screen'; the page should use those words."
   }
  ],
  "unsourced": [
-  "Amazon eligibility: the exact-candidate checks for Wyze Cam Pan v3, Tapo C220 and C216 singles, Reolink E1 Zoom 4K, eufy E30, Skymee Owl, and the Furbo models either withheld a usable new-offer price or returned a different edition. A title or zero returned by the listing tool did not establish the new-condition price test. https://www.amazon.com/dp/B0B9TWY11Q https://www.amazon.com/dp/B0CWD7D41R https://www.amazon.com/dp/B0F5G33SPF https://www.amazon.com/dp/B07Z841XYD https://www.amazon.com/dp/B0DJVGZQW7 https://www.amazon.com/dp/B07YHN8R8T https://www.amazon.com/dp/B0GTS1MT4K https://www.amazon.com/dp/B0BWN22T25",
-  "O-12 scheduled treats: the PetPal US bundle is the sole current robot for which the maker and a hands-on review both document a timed dispenser. Skymee’s Owl review documents remote dispensing, and its exact US listing checks did not supply an eligible offer or enough evidence to rank a timed mode. The scheduled-treat result stays with the existing page. https://store.enabot.com/products/rola-petpal-robot-pet-companion https://www.digitalcameraworld.com/reviews/enabot-rola-petpal-review https://www.petsradar.com/reviews/skymee-owl-robot-review https://www.amazon.com/dp/B07YHN8R8T",
-  "O-12 rival patrols: the Moorebot Scout manual documents timer-triggered patrols. Its maker, US retailer checks and Amazon search did not yield a usable current US offer for that exact indoor model. https://www.moorebot.com/products/moorebot-scout https://phoenix-h.com/scout/Scout%20User%20Mannual%20V2.pdf https://www.officedepot.com/a/products/8158237/Moorebot-Scout-Tiny-AI-Powered-Mobile/",
-  "O-12 battery and doorway limits: comparable continuous-driving times for the SE 2 and PetPal and a named same-surface test of the three doorway picks. The maker usage ranges and obstacle heights establish different claims. https://store.enabot.com/products/ebo-se-2-familybot https://store.enabot.com/products/rola-petpal-robot-pet-companion https://store.enabot.com/products/ebo-air-2s-familybot",
-  "O-12 solar and standalone upgrade leads: a controlled same-site solar refill test and a complete current US top three for separate add-on feeder cameras. Birdfy’s $99.99 Cam 4K is a valid partner-store lead to fold into the existing feeder retrofit page. Digital Camera World’s case review shows why fitting a case alone does not establish good close focus. https://www.birdfy.com/products/birdfy-cam-2-4k https://www.digitalcameraworld.com/reviews/wasserstein-bird-feeder-smart-case-review-bird-watching-made-easy",
-  "Furbo’s current all-in Mini Nanny checkout price. Its $25 US camera listing identifies the required service, but the previous $83.92 plan charge was not carried forward without a current checkout total. No cart was submitted. https://shopus.furbo.com/products/furbo-mini-360-nanny-edition https://help.furbo.com/hc/en-us/articles/17462256333849-Subscription-Required-Furbo-Plans-and-Pricing",
-  "Metal A’s US Wi-Fi band and the Feeder 2 Pro’s exact seed capacity. Birdfy’s Metal A heading copy and spec table disagree, and Feeder 2 Pro pairs 42.3 fluid ounces with 2.5 L. Neither disputed value decides a pick. https://www.birdfy.com/products/birdfy-feeder-metal-a https://www.birdfy.com/products/birdfy-feeder-2-pro",
-  "A priced current US checkout for eufy D605. Its maker FAQ establishes 16 GB local storage, and the Amazon check did not surface a usable exact new offer. https://service.eufy.com/article-description/eufy-Pet-Dog-Camera-D605-FAQ",
-  "A dated post-December 8 recall, standards change or brand-new pet-camera launch that demonstrably changes a ranked line. The Enabot US white Air 2 Plus shipping message is availability for an existing model. https://www.cpsc.gov/Recalls https://store.enabot.com/products/ebo-air-2-plus-familybot https://www.youtube.com/watch?v=VDaAxqjdsg8"
+  "Enabot store product pages: the page reader was refused (HTTP 429) on every try, so store prices and stock come from the store check tool, and specs from Enabot's support and product pages on enabot.com or from Robots Rated, which cites the store.",
+  "O-51: a full list of the store could not be opened; the range comes from store searches. Unlisted robots and trackers found: EBO Mini Sport, ROLA PetTracker, EBO Air 2 (out of stock) and a ROLA Mini FamilyBot listing at the same $169.00 as the ROLA Mini we list. Also a PetPal plus Water Fountain set at $229.00, and second-unit listings for the Air 2S and Air 2 Plus that are priced like single robots.",
+  "O-51 accessories read today: Cat Teaser Set $14.99 (ROLA Mini, Air 2S, Air 2 Plus), DIY Feather $4.99 (SE 2, Air, Air 2, Mini series), EBO Max Style Pack $29.99, Rubber Tracks $5.99, ROLA Mini cable $9.99, docks $21.99 to $32.99, wheel sets $18.99 to $29.99. No product lines were added because no shopper question was found for them.",
+  "DEALECTRIC6 on the EBO Mini Sport and ROLA PetTracker: no cart test was run, so only store prices are given.",
+  "ROLA PetTracker US data plan prices and minimum pet weight: The Gadgeteer shows its prices only in an image, and the store page would not open.",
+  "Arenti GO3G data plan price, battery and storage on Arenti's own page: the page would not open, and search snippets of Amazon listings disagreed.",
+  "Operating noise for the EBO SE and EBO Air 2S: looked on Enabot's support and product pages, HomeRobotHQ and How-To Geek.",
+  "Independent reviews of the EBO Mini Sport, SE 2 and Air 2S: none found. The Scotsman's Air 2 Plus review was read only through Robots Rated.",
+  "Wyze Cam Pan v3 price today: Wyze's page would not open.",
+  "Wirecutter and PCMag guides could not be opened, and CNN Underscored returned an error, so none of them is used for rankings.",
+  "Whether SiiPet's multi-pet ID is free, and Petlibro's current limit on pets recognized: both makers' pages would not open.",
+  "The earlier line bird-metal-a-value was dropped here because the order sends bird questions to the bird-feeder-camera cluster. The Metal A is $129.99 today and is the cheapest metal Birdfy found."
  ],
  "_meta": {
-  "model": "gpt-6.2-sol",
-  "engine": "codex",
+  "model": "claude-opus-5-6",
+  "engine": "claude",
   "effort": "high",
-  "turns": null,
-  "cost_usd_list": null
+  "turns": 275,
+  "cost_usd_list": 5.578488900000002
  },
- "built": "2026-12-21",
+ "built": "2026-12-30",
  "name": "pet cameras",
  "programs": [
   "awin:arenti",
   "awin:birdfy",
   "awin:enabot",
   "awin:petcube",
+  "cj:switchbot",
   "impact:kiwibit",
   "impact:tapo"
  ]
